@@ -20,6 +20,7 @@ Key files:
 | `prefix-year.mjs` | Prepends release years to game titles for nav ordering. |
 | `generate-redirect-stubs.mjs` | Emits redirect stubs for ambiguous wikilinks. |
 | `fix-graph-links.mjs` | Remaps graph/backlink targets in `contentIndex.json` to real page slugs. |
+| `write-headers.mjs` | Writes `public/_headers` (security response headers + CSP). |
 | `src/worker.js` | Cloudflare Worker: redirects old Obsidian Publish URLs. |
 | `wrangler.jsonc` | Cloudflare Workers config (Worker + static-asset binding). |
 | `mirror-rebuild.sh` | Cron rebuild for the self-hosted mirror. |
@@ -117,7 +118,17 @@ Some entities exist in **more than one folder** — e.g. Dynamix appears under b
 node fix-graph-links.mjs
 ```
 
-The graph view and backlinks read `public/static/contentIndex.json`, whose per-node `links` hold the raw, un-collapsed wikilink targets (e.g. `1995---torin's-passage`). Those don't match the collapsed, full-path node slugs (e.g. `games/standalone/1995-torin's-passage`), so the graph would draw no edges. This final step remaps every link target to the real node slug, using the same canonical preference as the redirect stubs for ambiguous names.
+The graph view and backlinks read `public/static/contentIndex.json`, whose per-node `links` hold the raw, un-collapsed wikilink targets (e.g. `1995---torin's-passage`). Those don't match the collapsed, full-path node slugs (e.g. `games/standalone/1995-torin's-passage`), so the graph would draw no edges. This step remaps every link target to the real node slug, using the same canonical preference as the redirect stubs for ambiguous names.
+
+### 10. `write-headers.mjs` (security headers)
+
+```bash
+node write-headers.mjs "$QUARTZ_OUT"
+```
+
+Writes `public/_headers`, a [Workers static-assets headers file](https://developers.cloudflare.com/workers/static-assets/headers/) applying HSTS (`max-age=31536000`, no `includeSubDomains`/`preload`), `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy` and an enforced `Content-Security-Policy` to `/*`. Two exact-path rules, for `/static/splash/` and `/static/splash/index.html` (the animated splash that `vault/splash.md` embeds in a same-origin iframe), detach the inherited `X-Frame-Options` and CSP with Cloudflare's `! Name` syntax and set `X-Frame-Options: SAMEORIGIN` plus the same CSP with `frame-ancestors 'self'` instead of `'none'`. They are deliberately not a `/static/splash/*` wildcard: Cloudflare applies `_headers` by the original request path even when it serves the `404.html` fallback, so a wildcard would make the 404 page frameable at any missing URL under that directory. It has to be a `_headers` file because static assets are served without running `src/worker.js` (no `run_worker_first`), and it has to be the **last** step because Quartz empties the output dir and the passes above rewrite the HTML.
+
+The CSP allows Quartz's inline `<script>` blocks by `sha256` hash. They differ by page depth (e.g. `fetch("../../static/contentIndex.json")`), so the script hashes every distinct inline JavaScript block across all built HTML; nothing is hardcoded. `'unsafe-eval'` is required by the pixi.js graph renderer and the Explorer; the two `cdn.jsdelivr.net` entries are exact file paths and must match the graph plugin's URLs byte-for-byte. Cloudflare caps a `_headers` line at 2,000 characters: if the CSP line with hashes would exceed 1,900, the hash list in `script-src` is replaced by `'unsafe-inline'` (everything else unchanged, still enforced) and the build log prints a `WARNING` with the hash count. The script asserts the final line is under 2,000 characters and fails the build only if even that fallback were too long (it is ~500). The log line reports the hash count and CSP length. Any `_headers` already in the output is kept and appended after these rules. Inline script text is extracted with `parse5` (a real HTML parser), so the hash covers exactly the browser's `textContent`. The non-CSP header values live in `src/security-headers.js`, shared with `src/worker.js`, which attaches them to its legacy-URL 301s (Worker-built responses bypass `_headers`). The Caddy mirror ignores the file. Tests: `src/write-headers.test.mjs`, `src/worker.test.mjs`.
 
 ## `markdownLinkResolution: absolute`
 
@@ -139,7 +150,7 @@ Quartz slugs are lowercase and single-dashed:
 
 The Worker guards on a leading capital letter (`/^\/[A-Z]/`). If matched, it lowercases the path, converts `&` → `-and-`, `+` → `-` (preserving literal `+`), collapses dash-runs, and **301-redirects** to the new slug. **New (already-lowercase) URLs don't match the guard**, so they fall straight through to the static assets via the `ASSETS` binding.
 
-`wrangler.jsonc` wires this up: `main` is `src/worker.js`, and the `assets` block binds the built `./public` directory as `ASSETS` with `not_found_handling: "404-page"`. So the Worker runs on every request, redirects the legacy URLs, and serves the static site for everything else.
+`wrangler.jsonc` wires this up: `main` is `src/worker.js`, and the `assets` block binds the built `./public` directory as `ASSETS` with `not_found_handling: "404-page"`. Requests that match a static asset are served directly and never invoke the Worker (no `run_worker_first`); the Worker only runs for requests that don't match an asset, where it redirects the legacy URLs and otherwise hands off to `ASSETS` (which serves the 404 page).
 
 ## Deploy (Cloudflare Workers)
 

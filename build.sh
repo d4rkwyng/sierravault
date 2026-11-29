@@ -62,3 +62,8 @@ node generate-redirect-stubs.mjs
 
 # graph edges: remap contentIndex link targets to real (collapsed, full-path) slugs
 node fix-graph-links.mjs
+
+# Security headers: write $QUARTZ_OUT/_headers (Workers static-assets headers,
+# incl. a CSP with sha256 hashes of every inline <script>). Must be the LAST
+# step: Quartz empties the output dir, and the passes above rewrite the HTML.
+node write-headers.mjs "$QUARTZ_OUT"
