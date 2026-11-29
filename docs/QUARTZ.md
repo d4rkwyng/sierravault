@@ -20,6 +20,7 @@ Key files:
 | `prefix-year.mjs` | Prepends release years to game titles for nav ordering. |
 | `generate-redirect-stubs.mjs` | Emits redirect stubs for ambiguous wikilinks. |
 | `fix-graph-links.mjs` | Remaps graph/backlink targets in `contentIndex.json` to real page slugs. |
+| `write-headers.mjs` | Writes `public/_headers` (security response headers + CSP). |
 | `src/worker.js` | Cloudflare Worker: redirects old Obsidian Publish URLs. |
 | `wrangler.jsonc` | Cloudflare Workers config (Worker + static-asset binding). |
 | `mirror-rebuild.sh` | Cron rebuild for the self-hosted mirror. |
@@ -117,7 +118,17 @@ Some entities exist in **more than one folder** — e.g. Dynamix appears under b
 node fix-graph-links.mjs
 ```
 
-The graph view and backlinks read `public/static/contentIndex.json`, whose per-node `links` hold the raw, un-collapsed wikilink targets (e.g. `1995---torin's-passage`). Those don't match the collapsed, full-path node slugs (e.g. `games/standalone/1995-torin's-passage`), so the graph would draw no edges. This final step remaps every link target to the real node slug, using the same canonical preference as the redirect stubs for ambiguous names.
+The graph view and backlinks read `public/static/contentIndex.json`, whose per-node `links` hold the raw, un-collapsed wikilink targets (e.g. `1995---torin's-passage`). Those don't match the collapsed, full-path node slugs (e.g. `games/standalone/1995-torin's-passage`), so the graph would draw no edges. This step remaps every link target to the real node slug, using the same canonical preference as the redirect stubs for ambiguous names.
+
+### 10. `write-headers.mjs` (security headers)
+
+```bash
+node write-headers.mjs "$QUARTZ_OUT"
+```
+
+Writes `public/_headers`, a [Workers static-assets headers file](https://developers.cloudflare.com/workers/static-assets/headers/) applying HSTS (`max-age=31536000`, no `includeSubDomains`/`preload`), `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy` and an enforced `Content-Security-Policy` to `/*`. It has to be a `_headers` file because static assets are served without running `src/worker.js` (no `run_worker_first`), and it has to be the **last** step because Quartz empties the output dir and the passes above rewrite the HTML.
+
+The CSP allows Quartz's inline `<script>` blocks by `sha256` hash. They differ by page depth (e.g. `fetch("../../static/contentIndex.json")`), so the script hashes every distinct inline JavaScript block across all built HTML; nothing is hardcoded. `'unsafe-eval'` is required by the pixi.js graph renderer and the Explorer; the two `cdn.jsdelivr.net` entries are exact file paths and must match the graph plugin's URLs byte-for-byte. Cloudflare caps a `_headers` line at 2,000 characters: if the CSP line would exceed 1,900, the same policy is emitted as `Content-Security-Policy-Report-Only` with a `WARNING` in the build log instead of failing the deploy. The log line reports the hash count and CSP length. Any `_headers` already in the output is kept and appended after these rules. The Caddy mirror ignores the file. Tests: `src/write-headers.test.mjs`.
 
 ## `markdownLinkResolution: absolute`
 
