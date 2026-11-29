@@ -8,7 +8,7 @@ import path from "node:path"
 import {
   CSP_HARD_LIMIT,
   CSP_LINE_LIMIT,
-  SPLASH_PATH,
+  SPLASH_PATHS,
   buildCsp,
   buildHeaders,
   collectHashes,
@@ -122,7 +122,7 @@ test("buildHeaders output is a valid _headers rule for /* with the full header s
     .split("\n")
     .filter((l) => !l.startsWith("#"))
   assert.equal(lines[0], "/*")
-  const names = lines.slice(1, lines.indexOf(SPLASH_PATH)).map((l) => l.trim().split(":")[0])
+  const names = lines.slice(1, lines.indexOf(SPLASH_PATHS[0])).map((l) => l.trim().split(":")[0])
   assert.deepEqual(names, [
     "Strict-Transport-Security",
     "X-Content-Type-Options",
@@ -146,40 +146,49 @@ function rules(text) {
   return out
 }
 
-test("splash rule: detaches inherited X-Frame-Options and CSP, then allows same-origin framing only", () => {
+test("splash rules: exact paths only; detach inherited X-Frame-Options and CSP, then allow same-origin framing only", () => {
   const hashes = [cspHash("a()"), cspHash("b()")]
   const { text } = buildHeaders(hashes)
   assertValidHeadersFile(text)
-  assert.equal(SPLASH_PATH, "/static/splash/*")
-  const [global, splash, ...rest] = rules(text)
-  assert.equal(rest.length, 0)
+  // Exact paths, never a wildcard: a /static/splash/* rule would also match a
+  // missing URL there, which Cloudflare serves as 404.html under the original
+  // request path, making the 404 document frameable.
+  assert.deepEqual(SPLASH_PATHS, ["/static/splash/", "/static/splash/index.html"])
+  const [global, ...splashRules] = rules(text)
   assert.equal(global.path, "/*")
+  assert.deepEqual(
+    splashRules.map((r) => r.path),
+    SPLASH_PATHS,
+  )
+  for (const r of rules(text)) assert.ok(r.path === "/*" || !r.path.includes("*"), `no wildcard: ${r.path}`)
+  assert.ok(!text.includes("/static/splash/*"))
   assert.ok(global.lines.includes("X-Frame-Options: DENY"))
   assert.ok(global.lines.includes(`Content-Security-Policy: ${buildCsp(hashes)}`))
   assert.ok(buildCsp(hashes).includes("frame-ancestors 'none'"))
-  assert.equal(splash.path, SPLASH_PATH)
-  assert.deepEqual(splash.lines, [
-    "! X-Frame-Options",
-    "! Content-Security-Policy",
-    "X-Frame-Options: SAMEORIGIN",
-    `Content-Security-Policy: ${buildCsp(hashes, { frameAncestors: "'self'" })}`,
-  ])
-  // Identical to the global CSP except frame-ancestors.
-  const g = buildCsp(hashes).split("; ")
-  const sp = splash.lines[3].slice("Content-Security-Policy: ".length).split("; ")
-  assert.equal(sp.length, g.length)
-  for (let i = 0; i < g.length; i++) {
-    if (g[i].startsWith("frame-ancestors ")) assert.equal(sp[i], "frame-ancestors 'self'")
-    else assert.equal(sp[i], g[i])
+  for (const splash of splashRules) {
+    assert.deepEqual(splash.lines, [
+      "! X-Frame-Options",
+      "! Content-Security-Policy",
+      "X-Frame-Options: SAMEORIGIN",
+      `Content-Security-Policy: ${buildCsp(hashes, { frameAncestors: "'self'" })}`,
+    ])
+    // Identical to the global CSP except frame-ancestors.
+    const g = buildCsp(hashes).split("; ")
+    const sp = splash.lines[3].slice("Content-Security-Policy: ".length).split("; ")
+    assert.equal(sp.length, g.length)
+    for (let i = 0; i < g.length; i++) {
+      if (g[i].startsWith("frame-ancestors ")) assert.equal(sp[i], "frame-ancestors 'self'")
+      else assert.equal(sp[i], g[i])
+    }
+    // Non-framing headers are inherited from /*, not repeated or detached.
+    for (const name of [
+      "Strict-Transport-Security",
+      "X-Content-Type-Options",
+      "Referrer-Policy",
+      "Permissions-Policy",
+    ])
+      assert.ok(!splash.lines.some((l) => l.includes(name)), name)
   }
-  // Non-framing headers are inherited from /*, not repeated or detached.
-  for (const name of [
-    "Strict-Transport-Security",
-    "X-Content-Type-Options",
-    "Referrer-Policy",
-    "Permissions-Policy",
-  ])
-    assert.ok(!splash.lines.some((l) => l.includes(name)), name)
   // No blank line inside our block (main() uses the first blank line as its end).
   assert.ok(!text.trimEnd().includes("\n\n"))
 })
@@ -189,11 +198,13 @@ test("splash rule follows the global rule into the 'unsafe-inline' fallback", ()
   const { text, unsafeInline } = buildHeaders(hashes)
   assert.equal(unsafeInline, true)
   assertValidHeadersFile(text)
-  const [, splash] = rules(text)
-  assert.equal(
-    splash.lines[3],
-    `Content-Security-Policy: ${buildCsp(["'unsafe-inline'"], { frameAncestors: "'self'" })}`,
-  )
+  const [, ...splashRules] = rules(text)
+  assert.equal(splashRules.length, SPLASH_PATHS.length)
+  for (const splash of splashRules)
+    assert.equal(
+      splash.lines[3],
+      `Content-Security-Policy: ${buildCsp(["'unsafe-inline'"], { frameAncestors: "'self'" })}`,
+    )
   assert.ok(!text.includes("'sha256-"))
 })
 
@@ -280,8 +291,8 @@ test("main() scans nested HTML, writes _headers, merges an existing file and is 
   assert.ok(first.includes(cspHash(`fetch("./static/contentIndex.json")`)))
   assert.ok(first.includes(cspHash(`fetch("../../static/contentIndex.json")`)))
   assert.ok(!first.includes(cspHash("ignored()")))
-  // Each hash appears in both the global and the splash CSP.
-  assert.equal((first.match(/'sha256-/g) || []).length, 4)
+  // Each hash appears in the global CSP and in both splash rules' CSPs.
+  assert.equal((first.match(/'sha256-/g) || []).length, 6)
 
   main(dir)
   assert.equal(
