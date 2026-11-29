@@ -8,6 +8,7 @@ import path from "node:path"
 import {
   CSP_HARD_LIMIT,
   CSP_LINE_LIMIT,
+  SPLASH_PATH,
   buildCsp,
   buildHeaders,
   collectHashes,
@@ -92,12 +93,14 @@ test("CSP keeps the exact jsdelivr file paths and puts hashes in script-src", ()
 })
 
 // Valid _headers: optional "#" comment lines, a path line starting with "/",
-// then two-space-indented "Name: value" lines.
+// then two-space-indented "Name: value" or "! Name" (detach) lines. Every
+// line, path and comment lines included, is under Cloudflare's 2,000-char limit.
 function assertValidHeadersFile(text) {
   const lines = text.split("\n")
   assert.equal(lines.at(-1), "", "ends with a newline")
   let sawPath = false
   for (const line of lines.slice(0, -1)) {
+    assert.ok(line.length < 2000, `Cloudflare 2,000-char line limit (${line.length})`)
     if (line === "" || line.startsWith("#")) continue
     if (!line.startsWith(" ")) {
       assert.match(line, /^\/\S*$/, `path line: ${line}`)
@@ -105,8 +108,7 @@ function assertValidHeadersFile(text) {
       continue
     }
     assert.ok(sawPath, "header line before any path line")
-    assert.match(line, /^ {2}[A-Za-z0-9-]+: \S.*$/, `header line: ${line}`)
-    assert.ok(line.length <= 2000, "Cloudflare 2,000-char line limit")
+    assert.match(line, /^ {2}(?:[A-Za-z0-9-]+: \S.*|! [A-Za-z0-9-]+)$/, `header line: ${line}`)
   }
   assert.ok(sawPath)
 }
@@ -120,7 +122,7 @@ test("buildHeaders output is a valid _headers rule for /* with the full header s
     .split("\n")
     .filter((l) => !l.startsWith("#"))
   assert.equal(lines[0], "/*")
-  const names = lines.slice(1).map((l) => l.trim().split(":")[0])
+  const names = lines.slice(1, lines.indexOf(SPLASH_PATH)).map((l) => l.trim().split(":")[0])
   assert.deepEqual(names, [
     "Strict-Transport-Security",
     "X-Content-Type-Options",
@@ -131,6 +133,68 @@ test("buildHeaders output is a valid _headers rule for /* with the full header s
   ])
   assert.ok(text.includes("  Strict-Transport-Security: max-age=31536000\n"))
   assert.ok(!text.includes("includeSubDomains"))
+})
+
+// Parse our generated block into [{ path, lines }] rules.
+function rules(text) {
+  const out = []
+  for (const line of text.trimEnd().split("\n")) {
+    if (line.startsWith("#") || line === "") continue
+    if (line.startsWith("/")) out.push({ path: line, lines: [] })
+    else out.at(-1).lines.push(line.trim())
+  }
+  return out
+}
+
+test("splash rule: detaches inherited X-Frame-Options and CSP, then allows same-origin framing only", () => {
+  const hashes = [cspHash("a()"), cspHash("b()")]
+  const { text } = buildHeaders(hashes)
+  assertValidHeadersFile(text)
+  assert.equal(SPLASH_PATH, "/static/splash/*")
+  const [global, splash, ...rest] = rules(text)
+  assert.equal(rest.length, 0)
+  assert.equal(global.path, "/*")
+  assert.ok(global.lines.includes("X-Frame-Options: DENY"))
+  assert.ok(global.lines.includes(`Content-Security-Policy: ${buildCsp(hashes)}`))
+  assert.ok(buildCsp(hashes).includes("frame-ancestors 'none'"))
+  assert.equal(splash.path, SPLASH_PATH)
+  assert.deepEqual(splash.lines, [
+    "! X-Frame-Options",
+    "! Content-Security-Policy",
+    "X-Frame-Options: SAMEORIGIN",
+    `Content-Security-Policy: ${buildCsp(hashes, { frameAncestors: "'self'" })}`,
+  ])
+  // Identical to the global CSP except frame-ancestors.
+  const g = buildCsp(hashes).split("; ")
+  const sp = splash.lines[3].slice("Content-Security-Policy: ".length).split("; ")
+  assert.equal(sp.length, g.length)
+  for (let i = 0; i < g.length; i++) {
+    if (g[i].startsWith("frame-ancestors ")) assert.equal(sp[i], "frame-ancestors 'self'")
+    else assert.equal(sp[i], g[i])
+  }
+  // Non-framing headers are inherited from /*, not repeated or detached.
+  for (const name of [
+    "Strict-Transport-Security",
+    "X-Content-Type-Options",
+    "Referrer-Policy",
+    "Permissions-Policy",
+  ])
+    assert.ok(!splash.lines.some((l) => l.includes(name)), name)
+  // No blank line inside our block (main() uses the first blank line as its end).
+  assert.ok(!text.trimEnd().includes("\n\n"))
+})
+
+test("splash rule follows the global rule into the 'unsafe-inline' fallback", () => {
+  const hashes = Array.from({ length: 60 }, (_, i) => cspHash(`s${i}()`))
+  const { text, unsafeInline } = buildHeaders(hashes)
+  assert.equal(unsafeInline, true)
+  assertValidHeadersFile(text)
+  const [, splash] = rules(text)
+  assert.equal(
+    splash.lines[3],
+    `Content-Security-Policy: ${buildCsp(["'unsafe-inline'"], { frameAncestors: "'self'" })}`,
+  )
+  assert.ok(!text.includes("'sha256-"))
 })
 
 test("over the line limit the CSP stays enforced with 'unsafe-inline' instead of the hashes", () => {
@@ -144,7 +208,7 @@ test("over the line limit the CSP stays enforced with 'unsafe-inline' instead of
   assert.ok(!text.includes("'sha256-"))
   const cspLine = text.split("\n").find((l) => l.startsWith("  Content-Security-Policy: "))
   assert.equal(cspLine, `  Content-Security-Policy: ${buildCsp(["'unsafe-inline'"])}`)
-  assert.equal(cspLine.length, cspLineLength)
+  assert.equal(cspLine.length, cspLineLength) // 'none' and 'self' are the same length
   // Only the hash list changed: every other directive is identical to the hashed policy.
   const dirs = (csp) => csp.split("; ")
   const hashed = dirs(buildCsp(hashes))
@@ -216,7 +280,8 @@ test("main() scans nested HTML, writes _headers, merges an existing file and is 
   assert.ok(first.includes(cspHash(`fetch("./static/contentIndex.json")`)))
   assert.ok(first.includes(cspHash(`fetch("../../static/contentIndex.json")`)))
   assert.ok(!first.includes(cspHash("ignored()")))
-  assert.equal((first.match(/'sha256-/g) || []).length, 2)
+  // Each hash appears in both the global and the splash CSP.
+  assert.equal((first.match(/'sha256-/g) || []).length, 4)
 
   main(dir)
   assert.equal(
