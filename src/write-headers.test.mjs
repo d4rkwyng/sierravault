@@ -6,6 +6,7 @@ import fs from "node:fs"
 import os from "node:os"
 import path from "node:path"
 import {
+  CSP_HARD_LIMIT,
   CSP_LINE_LIMIT,
   buildCsp,
   buildHeaders,
@@ -16,7 +17,10 @@ import {
 } from "../write-headers.mjs"
 
 test("cspHash matches the known CSP example hash (MDN / CSP spec)", () => {
-  assert.equal(cspHash("alert('Hello, world.');"), "'sha256-qznLcsROx4GACP2dm0UCKCzCG+HiZ1guq6ZZDob/Tng='")
+  assert.equal(
+    cspHash("alert('Hello, world.');"),
+    "'sha256-qznLcsROx4GACP2dm0UCKCzCG+HiZ1guq6ZZDob/Tng='",
+  )
 })
 
 test("cspHash hashes UTF-8 bytes, not UTF-16 code units", () => {
@@ -27,6 +31,23 @@ test("cspHash hashes UTF-8 bytes, not UTF-16 code units", () => {
 test("inlineScripts returns the exact text between the tags, whitespace included", () => {
   const html = `<head><script>\n  let a = 1\n</script><script type="module">import x from "/y.js"</script></head>`
   assert.deepEqual(inlineScripts(html), ["\n  let a = 1\n", `import x from "/y.js"`])
+})
+
+test("a '>' inside a quoted attribute does not end the opening tag", () => {
+  const html = `<script data-x="a>b" data-y='c>d'>real()</script><script type="application/json" data-z="1>0">{"a":1}</script>`
+  assert.deepEqual(inlineScripts(html), ["real()"])
+})
+
+test("CRLF and lone CR in a script body are normalized to LF, as the browser's textContent is", () => {
+  const html = "<script>\r\n  let a = 1\r\n  let b = 2\r</script>"
+  assert.deepEqual(inlineScripts(html), ["\n  let a = 1\n  let b = 2\n"])
+  assert.equal(collectHashes([html])[0], cspHash("\n  let a = 1\n  let b = 2\n"))
+})
+
+test("script text is raw: entities and markup-like text are not decoded or parsed", () => {
+  assert.deepEqual(inlineScripts(`<script>if (a &amp;&amp; b < c) x("</div>")</script>`), [
+    `if (a &amp;&amp; b < c) x("</div>")`,
+  ])
 })
 
 test("scripts with src, non-JS types and empty bodies are skipped", () => {
@@ -91,10 +112,13 @@ function assertValidHeadersFile(text) {
 }
 
 test("buildHeaders output is a valid _headers rule for /* with the full header set", () => {
-  const { text, reportOnly } = buildHeaders([cspHash("a()"), cspHash("b()")])
+  const { text, unsafeInline } = buildHeaders([cspHash("a()"), cspHash("b()")])
   assertValidHeadersFile(text)
-  assert.equal(reportOnly, false)
-  const lines = text.trimEnd().split("\n").filter((l) => !l.startsWith("#"))
+  assert.equal(unsafeInline, false)
+  const lines = text
+    .trimEnd()
+    .split("\n")
+    .filter((l) => !l.startsWith("#"))
   assert.equal(lines[0], "/*")
   const names = lines.slice(1).map((l) => l.trim().split(":")[0])
   assert.deepEqual(names, [
@@ -109,29 +133,77 @@ test("buildHeaders output is a valid _headers rule for /* with the full header s
   assert.ok(!text.includes("includeSubDomains"))
 })
 
-test("over the line limit the CSP falls back to Report-Only with the same policy", () => {
+test("over the line limit the CSP stays enforced with 'unsafe-inline' instead of the hashes", () => {
   const hashes = Array.from({ length: 60 }, (_, i) => cspHash(`s${i}()`))
-  const { text, reportOnly, cspLineLength } = buildHeaders(hashes)
-  assert.ok(cspLineLength > CSP_LINE_LIMIT)
-  assert.equal(reportOnly, true)
-  assert.ok(!/^ {2}Content-Security-Policy:/m.test(text))
-  assert.ok(text.includes(`  Content-Security-Policy-Report-Only: ${buildCsp(hashes)}\n`))
+  assert.ok(`  Content-Security-Policy: ${buildCsp(hashes)}`.length > CSP_LINE_LIMIT)
+  const { text, unsafeInline, cspLineLength } = buildHeaders(hashes)
+  assert.equal(unsafeInline, true)
+  assertValidHeadersFile(text)
+  assert.ok(cspLineLength < CSP_HARD_LIMIT)
+  assert.ok(!text.includes("Report-Only"))
+  assert.ok(!text.includes("'sha256-"))
+  const cspLine = text.split("\n").find((l) => l.startsWith("  Content-Security-Policy: "))
+  assert.equal(cspLine, `  Content-Security-Policy: ${buildCsp(["'unsafe-inline'"])}`)
+  assert.equal(cspLine.length, cspLineLength)
+  // Only the hash list changed: every other directive is identical to the hashed policy.
+  const dirs = (csp) => csp.split("; ")
+  const hashed = dirs(buildCsp(hashes))
+  const fallback = dirs(cspLine.slice("  Content-Security-Policy: ".length))
+  assert.equal(fallback.length, hashed.length)
+  for (let i = 0; i < hashed.length; i++) {
+    if (hashed[i].startsWith("script-src ")) {
+      assert.equal(
+        fallback[i],
+        "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js https://cdn.jsdelivr.net/npm/pixi.js@8/dist/pixi.js https://static.cloudflareinsights.com",
+      )
+    } else assert.equal(fallback[i], hashed[i])
+  }
 })
 
-test("at or under the limit the CSP is enforced", () => {
+test("mode switch: hashes up to the limit, 'unsafe-inline' one char past it", () => {
   const hashes = [cspHash("x()")]
-  const { cspLineLength } = buildHeaders(hashes)
-  assert.equal(buildHeaders(hashes, { limit: cspLineLength }).reportOnly, false)
-  assert.equal(buildHeaders(hashes, { limit: cspLineLength - 1 }).reportOnly, true)
+  const { cspLineLength, unsafeInline } = buildHeaders(hashes)
+  assert.equal(unsafeInline, false)
+  assert.ok(buildHeaders(hashes).text.includes(hashes[0]))
+  assert.equal(buildHeaders(hashes, { limit: cspLineLength }).unsafeInline, false)
+  const over = buildHeaders(hashes, { limit: cspLineLength - 1 })
+  assert.equal(over.unsafeInline, true)
+  assert.ok(!over.text.includes(hashes[0]))
+  assert.ok(over.text.includes("'unsafe-inline'"))
+})
+
+test("hard limit: the final CSP line must be under 2,000 chars, else buildHeaders throws", () => {
+  assert.equal(CSP_HARD_LIMIT, 2000)
+  const fallbackLen = `  Content-Security-Policy: ${buildCsp(["'unsafe-inline'"])}`.length
+  assert.ok(fallbackLen < CSP_HARD_LIMIT, `fallback line is ${fallbackLen} chars`)
+  // Thousands of hashes still produce a deployable line.
+  const many = Array.from({ length: 5000 }, (_, i) => cspHash(`m${i}()`))
+  assert.ok(buildHeaders(many).cspLineLength < CSP_HARD_LIMIT)
+  // If even the fallback were too long, fail loudly rather than ship a line Cloudflare drops.
+  assert.equal(buildHeaders([], { hardLimit: fallbackLen + 1 }).unsafeInline, false)
+  assert.throws(
+    () => buildHeaders(many, { hardLimit: fallbackLen }),
+    /even with the 'unsafe-inline' fallback/,
+  )
+  assert.throws(() => buildHeaders([], { limit: 0, hardLimit: fallbackLen }), /must be < /)
 })
 
 test("main() scans nested HTML, writes _headers, merges an existing file and is idempotent", (t) => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "write-headers-"))
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }))
   fs.mkdirSync(path.join(dir, "games", "kq"), { recursive: true })
-  fs.writeFileSync(path.join(dir, "index.html"), `<script>fetch("./static/contentIndex.json")</script>`)
-  fs.writeFileSync(path.join(dir, "games", "kq", "a.html"), `<script>fetch("../../static/contentIndex.json")</script>`)
-  fs.writeFileSync(path.join(dir, "games", "kq", "b.html"), `<script>fetch("../../static/contentIndex.json")</script>`)
+  fs.writeFileSync(
+    path.join(dir, "index.html"),
+    `<script>fetch("./static/contentIndex.json")</script>`,
+  )
+  fs.writeFileSync(
+    path.join(dir, "games", "kq", "a.html"),
+    `<script>fetch("../../static/contentIndex.json")</script>`,
+  )
+  fs.writeFileSync(
+    path.join(dir, "games", "kq", "b.html"),
+    `<script>fetch("../../static/contentIndex.json")</script>`,
+  )
   fs.writeFileSync(path.join(dir, "games", "x.js"), `<script>ignored()</script>`)
   const existing = "/static/*\n  Cache-Control: public, max-age=3600\n"
   fs.writeFileSync(path.join(dir, "_headers"), existing)
@@ -147,5 +219,9 @@ test("main() scans nested HTML, writes _headers, merges an existing file and is 
   assert.equal((first.match(/'sha256-/g) || []).length, 2)
 
   main(dir)
-  assert.equal(fs.readFileSync(path.join(dir, "_headers"), "utf8"), first, "re-run does not duplicate")
+  assert.equal(
+    fs.readFileSync(path.join(dir, "_headers"), "utf8"),
+    first,
+    "re-run does not duplicate",
+  )
 })

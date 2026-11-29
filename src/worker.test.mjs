@@ -89,3 +89,32 @@ test("fetch() leaves lowercase (already-Quartz) paths alone", async () => {
   assert.equal(assetsCalled, true)
   assert.equal(await res.text(), "ok")
 })
+
+test("legacy 301 keeps its status and Location and carries the security headers", async () => {
+  const worker = (await import("./worker.js")).default
+  const { SECURITY_HEADERS } = await import("./security-headers.js")
+  const env = {
+    ASSETS: { fetch: async () => new Response("should not be called", { status: 500 }) },
+  }
+  const src = "https://sierravault.net/Designers/Al+Lowe?x=1"
+  const res = await worker.fetch(new Request(src), env)
+  assert.equal(res.status, 301)
+  assert.equal(res.headers.get("location"), "https://sierravault.net/designers/al-lowe?x=1")
+  // Same Location the previous Response.redirect() implementation produced.
+  assert.equal(
+    res.headers.get("location"),
+    Response.redirect("https://sierravault.net/designers/al-lowe?x=1", 301).headers.get("location"),
+  )
+  assert.equal(res.headers.get("strict-transport-security"), "max-age=31536000")
+  assert.equal(res.headers.get("x-content-type-options"), "nosniff")
+  assert.equal(res.headers.get("x-frame-options"), "DENY")
+  assert.equal(res.headers.get("referrer-policy"), "strict-origin-when-cross-origin")
+  assert.equal(
+    res.headers.get("permissions-policy"),
+    "camera=(), microphone=(), geolocation=(), payment=()",
+  )
+  for (const [name, value] of Object.entries(SECURITY_HEADERS))
+    assert.equal(res.headers.get(name), value)
+  assert.equal(res.headers.get("content-security-policy"), null)
+  assert.equal(await res.text(), "")
+})
