@@ -7,12 +7,12 @@ first_release: 1986
 last_release: 1995
 total_games: 7
 genre: "Adventure, Comedy"
-last_updated: '2026-11-12'
+last_updated: '2026-11-30'
 ---
 
 # Space Quest Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: November 30, 2026</small>
 
 ## Overview
 
@@ -85,6 +85,10 @@ Sierra started a seventh Space Quest in early 1997, with Scott Murphy as directo
 
 ### SpaceVenture
 Mark Crowe and Scott Murphy reunited for a Kickstarter-funded spiritual successor, *SpaceVenture*. The campaign reached its goal in its final hours in June 2012,[^ref-7] but the game, promised for February 2013, spent about a decade in development.[^ref-19][^ref-20] It reached Kickstarter backers on September 16, 2022,[^ref-19] entered Steam Early Access on April 1, 2025,[^ref-20][^ref-21] and had its full release on December 23, 2025.[^ref-21]
+
+## New Space Quest (Guillotine Games)
+
+On October 12, 2026, MMMera, Inc. announced a new, original *Space Quest*, developed by Guillotine Games for PC via Steam.[^ref-35][^ref-36] The first teaser had premiered the day before, October 11, at Portland Retro Gaming Expo, with voice work by [[Josh Mandel]].[^ref-35][^ref-37] The player character is a new hero, Mayday McCoy, not Roger Wilco.[^ref-38][^ref-39] Steam lists the release date as "Coming soon" as of November 30, 2026; Adventure Game Hotspot lists 2027.[^ref-38][^ref-39] Gamesfinity notes that the announcement does not name series creators [[Mark Crowe]] or [[Scott Murphy]].[^ref-35] The Steam page's AI disclosure says, "Some marketing and key art was created with AI assistance."[^ref-38]
 
 ## Legacy
 
@@ -190,3 +194,9 @@ Mark Crowe and Scott Murphy reunited for a Kickstarter-funded spiritual successo
 [^ref-32]: [AGD Interactive Forums - Space Quest II is available to download!](https://www.agdinteractive.com/forum/viewtopic.php?t=15596) – Broomie, posted Dec 31, 2011: "DECEMBER 30th, 2011 - After more than five years of working on the game... has released their remake"
 [^ref-33]: [Space Quest: The Lost Chapter official site - news archive (Wayback, March 2001)](https://web.archive.org/web/20010309100622/http://frostbytei.com:80/space/2001_01_28_archive.html) – Thursday, February 01, 2001: "The finished version of Space Quest: The Lost Chapter is now available for download."
 [^ref-34]: [Space Quest: The Lost Chapter official site - news archive (Wayback, February 2001)](https://web.archive.org/web/20010210034105/http://frostbytei.com:80/space/2000_11_26_archive.html) – Nov 2000 entries: "Current Demo Release Features (29/11/00)"
+
+[^ref-35]: [Games Finity - New Space Quest announced for PC, with Josh Mandel in the teaser](https://www.gamesfinity.com/news/space-quest-new-game-announced/) – Rex Cartridge, Oct 13, 2026: MMMera, Inc. "announced on October 12, 2026"; teaser "premiered on Sunday, October 11, at Portland Retro Gaming Expo"; "Josh Mandel ... does the voice work in it"; "The release does not name Crowe or Murphy"
+[^ref-36]: [Games Press - MMMera, Inc. Announces Federal SPACE QUEST Trademark Registration and First Teaser for Original New Game (Wayback, October 14, 2026)](https://web.archive.org/web/20261014072236/https://www.gamespress.com/MMMera-Inc-Announces-Federal-SPACE-QUEST-Trademark-Registration-and-Fi) – press release dated "Monday, October 12, 2026"; "New York, NY (October 12, 2026) - MMMera, Inc. announced"; "original new SPACE QUEST game under development at Guillotine Games"; teaser "premiered Sunday, October 11, at Portland Retro Gaming Expo"; "voice work by Josh Mandel"
+[^ref-37]: [Proven Gamer - Space Quest Is Back! Mayday McCoy in a Brand-New Adventure](https://provengamer.com/2026/10/13/space-quest-is-back-roger-wilco-returns-in-a-brand-new-adventure/) – Aurum, October 13, 2026: "The first teaser for the new game premiered on October 11 at the Portland Retro Gaming Expo"; "developed by Guillotine Games"; "voice work from Josh Mandel"
+[^ref-38]: [Steam - Space Quest](https://store.steampowered.com/app/5361810/Space_Quest/) – Developer Guillotine Games; Publisher MMMera, Inc; Release Date: "Coming soon" (store page as of 2026-11-30); "You play Mayday McCoy a reluctant hero"; AI disclosure: "Some marketing and key art was created with AI assistance."
+[^ref-39]: [Adventure Game Hotspot - Space Quest brand to relaunch in 2027 with original installment](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) – Jack Allin, October 13, 2026: "Release date 2027"; "players won't be walking in the space boots of Roger Wilco this time. Instead it's pilot Mayday McCoy"
