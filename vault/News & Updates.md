@@ -18,22 +18,22 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 >
 > [BackerKit update "Re-animating the History of Sierra On-Line!"](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates)
 
-> [!note] Wet Dreams Games Delisted from Steam and GOG (October 23)
-> **October 8, 2026** — Publisher Assemble Entertainment announced that [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Wet Dreams Don't Dry]] and [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] will be sold on Steam **only until October 23, 2026**, after which both will be removed from the store. No reason was given ("we can't share anything about his future"), and the notice mentions Steam only. The classic titles — LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude — already left Steam after Assemble's earlier **April 30, 2025** announcement; existing owners kept them.
->
-> [Steam announcement (Oct 8, 2026)](https://store.steampowered.com/news/app/765870/view/1846018067930701) · [Earlier classic-titles notice (Apr 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791)
->
-> **Update, October 23, 2026** — Both games were removed from Steam and GOG on October 23; GOG confirmed it would remove them that day as well. — [Delisted Games (Oct 23 update)](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) · Steam: [Don't Dry](https://store.steampowered.com/app/765870/), [Dry Twice](https://store.steampowered.com/app/1373430/) ("no longer available on the Steam store")
+> [!example] October 2026
+> - **Oct 31** — Craig Harman of Point and Click Studios released *Sierra Quest*, a free, unofficial fan-made adventure for Windows, macOS and Linux (date per the developer). Roger Wilco and King Graham travel through Sierra's worlds; Laura Bow, Sonny Bonds and others appear. About 5–6 hours of play. Adventure Game Hotspot notes that it reuses "background artwork, animations, and music ripped directly from Sierra's games." — [Developer post (Oct 31)](https://pointandclick.studio/news/sierra-quest-is-finally-here) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7741/sierra-quest-lands-as-a-free-downloadable-adventure)
+> - **Oct 11** — ScummVM 2026.4.0 "Never-slop" released on the project's 25th anniversary; no Sierra titles among its newly supported games — [Announcement](https://www.scummvm.org/news/20261011/)
+> - **Oct 2–4** — [[Infamous Quests]] announced a booth at RetroGameCon in Syracuse ("RetroGameCon in Syracuse is this weekend and we have a booth!"); SierraVault has found no post-show source confirming attendance. [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] remains unreleased — [Bluesky (Sep 28)](https://bsky.app/profile/infamousquests.bsky.social/post/3mwlj77fgcs2r)
 
 > [!tip] New Space Quest — Guillotine Games / MMMera, Inc.
 > **October 12, 2026** — MMMera, Inc. announced a new, original [[Space Quest Series|Space Quest]], developed by Guillotine Games for PC via Steam. The first teaser had premiered October 11 at Portland Retro Gaming Expo, with voice work by [[Josh Mandel]]. The player character is a new hero, Mayday McCoy, not Roger Wilco. Steam lists the release as "Coming soon" as of November 30, 2026; Adventure Game Hotspot lists 2027. Gamesfinity notes that the announcement does not name series creators [[Mark Crowe]] or [[Scott Murphy]]. The Steam page discloses that "Some marketing and key art was created with AI assistance."
 >
 > [Gamesfinity (Oct 13)](https://www.gamesfinity.com/news/space-quest-new-game-announced/) · [Proven Gamer (Oct 13)](https://provengamer.com/2026/10/13/space-quest-is-back-roger-wilco-returns-in-a-brand-new-adventure/) · [Steam](https://store.steampowered.com/app/5361810/Space_Quest/) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) · [Games Press release (Wayback, Oct 14)](https://web.archive.org/web/20261014072236/https://www.gamespress.com/MMMera-Inc-Announces-Federal-SPACE-QUEST-Trademark-Registration-and-Fi)
 
-> [!example] October 2026
-> - **Oct 31** — Craig Harman of Point and Click Studios released *Sierra Quest*, a free, unofficial fan-made adventure for Windows, macOS and Linux (date per the developer). Roger Wilco and King Graham travel through Sierra's worlds; Laura Bow, Sonny Bonds and others appear. About 5–6 hours of play. Adventure Game Hotspot notes that it reuses "background artwork, animations, and music ripped directly from Sierra's games." — [Developer post (Oct 31)](https://pointandclick.studio/news/sierra-quest-is-finally-here) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7741/sierra-quest-lands-as-a-free-downloadable-adventure)
-> - **Oct 11** — ScummVM 2026.4.0 "Never-slop" released on the project's 25th anniversary; no Sierra titles among its newly supported games — [Announcement](https://www.scummvm.org/news/20261011/)
-> - **Oct 2–4** — [[Infamous Quests]] announced a booth at RetroGameCon in Syracuse ("RetroGameCon in Syracuse is this weekend and we have a booth!"); SierraVault has found no post-show source confirming attendance. [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] remains unreleased — [Bluesky (Sep 28)](https://bsky.app/profile/infamousquests.bsky.social/post/3mwlj77fgcs2r)
+> [!note] Wet Dreams Games Delisted from Steam and GOG (October 23)
+> **October 8, 2026** — Publisher Assemble Entertainment announced that [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Wet Dreams Don't Dry]] and [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] will be sold on Steam **only until October 23, 2026**, after which both will be removed from the store. No reason was given ("we can't share anything about his future"), and the notice mentions Steam only. The classic titles — LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude — already left Steam after Assemble's earlier **April 30, 2025** announcement; existing owners kept them.
+>
+> [Steam announcement (Oct 8, 2026)](https://store.steampowered.com/news/app/765870/view/1846018067930701) · [Earlier classic-titles notice (Apr 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791)
+>
+> **Update, October 23, 2026** — Both games were removed from Steam and GOG on October 23; GOG confirmed it would remove them that day as well. — [Delisted Games (Oct 23 update)](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) · Steam: [Don't Dry](https://store.steampowered.com/app/765870/), [Dry Twice](https://store.steampowered.com/app/1373430/) ("no longer available on the Steam store")
 
 ---
 
@@ -77,23 +77,18 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 
 ## 🔥 Q2 2026 (Apr–Jun)
 
+> [!example] June 2026
+> - **Jun 20** — ScummVM 2026.3.0 "Carousels & Killer Whales" released (Nancy Drew 8–9, Noctropolis; no Sierra-specific changes) — [Announcement](https://www.scummvm.org/news/20260620)
+
 > [!success] Johnny Castaway Comes to Modern macOS
 > **June 10–11, 2026** — A native Swift recreation of [[1992 - Johnny Castaway|Johnny Castaway]], the classic 1992 Sierra/Dynamix screensaver, shipped its first public releases (v0.1.0 through v0.2.5) — real-time story arcs, gags, and holiday events on modern Macs. *(Developed by SierraVault's maintainer.)*
 >
 > [GitHub Releases](https://github.com/d4rkwyng/johnny-castaway-mac/releases)
 
-> [!example] June 2026
-> - **Jun 20** — ScummVM 2026.3.0 "Carousels & Killer Whales" released (Nancy Drew 8–9, Noctropolis; no Sierra-specific changes) — [Announcement](https://www.scummvm.org/news/20260620)
-
 > [!success] Gobliiins Collection Comes to Consoles
 > **May 27, 2026** — Red Art Games shadow-released the **Gobliiins Collection** for PS5, Xbox Series, and Switch ($24.99), bundling [[1991 - Gobliiins|Gobliiins]], [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]], [[1993 - Goblins Quest 3|Goblins Quest 3]], [[2009 - Gobliiins 4|Gobliiins 4]], and [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]]. Extras include a **new Pierre Gilhodes interview**, a mini-series gallery, and a music player. A physical PS5 edition was announced for September 2026 (Limited Game News gave September 24); SierraVault has not confirmed that it shipped.
 >
 > [Gematsu](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available) · [Limited Game News (physical)](https://limitedgamenews.com/2026/06/05/gobliiins-collection-playstation-5/)
-
-> [!example] SpaceVenture — Adventure Game Hotspot Review: 73%
-> **April 3, 2026** — Adventure Game Hotspot reviewed the full release of [[2022 - SpaceVenture|SpaceVenture]] at **73%** — "a fairly entertaining experience tailored especially for Space Quest fans," praising the voice work and Ken Allen's soundtrack. The game continues to receive fixes (v2.08.11, June 10).
->
-> [AGH Review](https://adventuregamehotspot.com/review/6234/spaceventure) · [Steam announcements](https://steamcommunity.com/app/1374960/announcements/)
 
 > [!note] GOG Delists The Incredible Machine Mega Pack
 > **Between March 13 and May 4, 2026** — GOG removed *The Incredible Machine Mega Pack*, the bundle that included [[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]]. A Wayback Machine capture of its store page from March 13, 2026 shows it live; a capture from May 4, 2026 shows the page redirecting (HTTP 302). SierraVault has found no announcement explaining the removal.
@@ -105,9 +100,17 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > 
 > [Infamous Quests Patreon (Apr 4, 2026)](https://www.patreon.com/posts/154760603) · [Earlier RtR / Fortress of Fire update (Oct 15, 2025)](https://www.patreon.com/posts/141274312)
 
+> [!example] SpaceVenture — Adventure Game Hotspot Review: 73%
+> **April 3, 2026** — Adventure Game Hotspot reviewed the full release of [[2022 - SpaceVenture|SpaceVenture]] at **73%** — "a fairly entertaining experience tailored especially for Space Quest fans," praising the voice work and Ken Allen's soundtrack. The game continues to receive fixes (v2.08.11, June 10).
+>
+> [AGH Review](https://adventuregamehotspot.com/review/6234/spaceventure) · [Steam announcements](https://steamcommunity.com/app/1374960/announcements/)
+
 ---
 
 ## 🔥 Q1 2026 (Jan–Mar)
+
+> [!example] March 2026
+> - **Mar 28** — ScummVM 2026.2.0 "Railmonicon" released, with improved PC-Speaker emulation and a faster Gob engine for Gobliiins and Ween — [Announcement](https://www.scummvm.org/news/20260328/) · [Release notes](https://github.com/scummvm/scummvm/blob/master/NEWS.md)
 
 > [!success] Gobliins 6: The Madmen of the Year 1000 — RELEASED!
 > **February 10, 2026** — [[2026 - Gobliins 6|Gobliins 6]] is out! Pierre Gilhodes brings back Fingus & Winkle 30+ years after Gobliins 2.
@@ -132,9 +135,6 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > 
 > [Kickstarter Update](https://www.kickstarter.com/projects/pierregilhodes/gobliins6/posts/4600616)
 
-> [!example] March 2026
-> - **Mar 28** — ScummVM 2026.2.0 "Railmonicon" released, with improved PC-Speaker emulation and a faster Gob engine for Gobliiins and Ween — [Announcement](https://www.scummvm.org/news/20260328/) · [Release notes](https://github.com/scummvm/scummvm/blob/master/NEWS.md)
-
 > [!tip] ScummVM v2026.1.0 "Like a Version"
 > **January 31, 2026** — Massive release with 12 new engines and "at least 194 titles"!
 > 
@@ -145,19 +145,19 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > 
 > [ScummVM Release Notes](https://www.scummvm.org/news/20260131/) · [GamingOnLinux Coverage](https://www.gamingonlinux.com/2026/02/scummvm-v2026-1-0-is-a-huge-new-release-with-tons-of-new-supported-games/)
 
+> [!success] SCP Amiga Enhancements
+> **January 2026** — The [[2025 - SCP Sierra Conversion Project|Sierra Conversion Project (SCP)]] showed and released enhanced Amiga versions:
+> - ✅ **[[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV]] OCS Enhanced** — Released Jan 15, 2026 (EAB thread opened Jan 14; IndieRetroNews, Jan 15)
+> - 🎬 **[[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] OCS Remaster** — Released Jan 4, announced on the English Amiga Board as the second remastered game; improved palettes, MT-32 MIDI
+> - ✅ **[[1991 - Police Quest III - The Kindred|Police Quest III]] Enhancement** — Released Jan 3, 2026; first fully completed SCP project
+> - 🚧 **[[1991 - Conquests of the Longbow - The Legend of Robin Hood|Conquests of the Longbow]]** — 90% complete
+> 
+> Sources (not linked, because these posts point to full builds of Sierra games that are still sold): English Amiga Board, "King Quest V enhanced by SCP" (Jan 4, 2026) · IndieRetroNews, "King's Quest V - A great adventure game by Sierra gets an Amiga OCS remaster" (Jan 4, 2026) · IndieRetroNews, "Police Quest III - Another Amiga Adventure game by Sierra gets an enhancement by SCP" (Jan 5, 2026) · IndieRetroNews, "Space Quest IV gets an Amiga OCS Enhanced version via DaRaSCo / SCP" (Jan 15, 2026) · English Amiga Board, "Space Quest IV enhanced by SCP" (Jan 14, 2026)
+
 > [!example] Infamous Adventures — KQ4 Remake Development Update
 > **January 11, 2026** — A "Small Development Update" was posted on the [[Infamous Quests]] Patreon about [[Infamous Adventures]]' [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake]]. The post is patron-only, so SierraVault cannot verify its contents publicly; it reportedly said the remake had resumed active development.
 > 
 > [Infamous Quests Patreon (Jan 11, 2026)](https://www.patreon.com/posts/147963671)
-
-> [!success] SCP Amiga Enhancements
-> **January 2026** — The [[2025 - SCP Sierra Conversion Project|Sierra Conversion Project (SCP)]] showed and released enhanced Amiga versions:
-> - 🎬 **[[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] OCS Remaster** — Released Jan 4, announced on the English Amiga Board as the second remastered game; improved palettes, MT-32 MIDI
-> - ✅ **[[1991 - Police Quest III - The Kindred|Police Quest III]] Enhancement** — Released Jan 3, 2026; first fully completed SCP project
-> - ✅ **[[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV]] OCS Enhanced** — Released Jan 15, 2026 (EAB thread opened Jan 14; IndieRetroNews, Jan 15)
-> - 🚧 **[[1991 - Conquests of the Longbow - The Legend of Robin Hood|Conquests of the Longbow]]** — 90% complete
-> 
-> Sources (not linked, because these posts point to full builds of Sierra games that are still sold): English Amiga Board, "King Quest V enhanced by SCP" (Jan 4, 2026) · IndieRetroNews, "King's Quest V - A great adventure game by Sierra gets an Amiga OCS remaster" (Jan 4, 2026) · IndieRetroNews, "Police Quest III - Another Amiga Adventure game by Sierra gets an enhancement by SCP" (Jan 5, 2026) · IndieRetroNews, "Space Quest IV gets an Amiga OCS Enhanced version via DaRaSCo / SCP" (Jan 15, 2026) · English Amiga Board, "Space Quest IV enhanced by SCP" (Jan 14, 2026)
 
 ---
 
