@@ -1,11 +1,11 @@
 ---
 title: "News & Updates"
 type: guide
-last_updated: "2026-11-12"
+last_updated: "2026-11-30"
 ---
 # 📰 News & Updates
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: November 30, 2026</small>
 
 Latest releases, updates, and announcements for Sierra games and fan projects.
 
@@ -25,7 +25,13 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 >
 > **Update, October 23, 2026** — Both games were removed from Steam and GOG on October 23; GOG confirmed it would remove them that day as well. — [Delisted Games (Oct 23 update)](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) · Steam: [Don't Dry](https://store.steampowered.com/app/765870/), [Dry Twice](https://store.steampowered.com/app/1373430/) ("no longer available on the Steam store")
 
+> [!tip] New Space Quest — Guillotine Games / MMMera, Inc.
+> **October 12, 2026** — MMMera, Inc. announced a new, original [[Space Quest Series|Space Quest]], developed by Guillotine Games for PC via Steam. The first teaser had premiered October 11 at Portland Retro Gaming Expo, with voice work by [[Josh Mandel]]. The player character is a new hero, Mayday McCoy, not Roger Wilco. Steam lists the release as "Coming soon" as of November 30, 2026; Adventure Game Hotspot lists 2027. Gamesfinity notes that the announcement does not name series creators [[Mark Crowe]] or [[Scott Murphy]]. The Steam page discloses that "Some marketing and key art was created with AI assistance."
+>
+> [Gamesfinity (Oct 13)](https://www.gamesfinity.com/news/space-quest-new-game-announced/) · [Proven Gamer (Oct 13)](https://provengamer.com/2026/10/13/space-quest-is-back-roger-wilco-returns-in-a-brand-new-adventure/) · [Steam](https://store.steampowered.com/app/5361810/Space_Quest/) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) · [Games Press release (Wayback, Oct 14)](https://web.archive.org/web/20261014072236/https://www.gamespress.com/MMMera-Inc-Announces-Federal-SPACE-QUEST-Trademark-Registration-and-Fi)
+
 > [!example] October 2026
+> - **Oct 31** — Craig Harman of Point and Click Studios released *Sierra Quest*, a free, unofficial fan-made adventure for Windows, macOS and Linux (date per the developer). Roger Wilco and King Graham travel through Sierra's worlds; Laura Bow, Sonny Bonds and others appear. About 5–6 hours of play. Adventure Game Hotspot notes that it reuses "background artwork, animations, and music ripped directly from Sierra's games." — [Developer post (Oct 31)](https://pointandclick.studio/news/sierra-quest-is-finally-here) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7741/sierra-quest-lands-as-a-free-downloadable-adventure)
 > - **Oct 11** — ScummVM 2026.4.0 "Never-slop" released on the project's 25th anniversary; no Sierra titles among its newly supported games — [Announcement](https://www.scummvm.org/news/20261011/)
 > - **Oct 2–4** — [[Infamous Quests]] announced a booth at RetroGameCon in Syracuse ("RetroGameCon in Syracuse is this weekend and we have a booth!"); SierraVault has found no post-show source confirming attendance. [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] remains unreleased — [Bluesky (Sep 28)](https://bsky.app/profile/infamousquests.bsky.social/post/3mwlj77fgcs2r)
 
