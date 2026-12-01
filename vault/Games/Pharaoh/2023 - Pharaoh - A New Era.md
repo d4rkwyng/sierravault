@@ -11,7 +11,7 @@ series: Pharaoh
 engine: Unity
 protagonist: null
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: "Pharaoh: A New Era is a 2023 remake of the classic 1999 city-building game Pharaoh, developed by Triskell Interactive and published by Dotemu under license from Activision."
 tags:
   - 2020s
@@ -22,7 +22,7 @@ tags:
 ---
 # Pharaoh: A New Era
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -136,7 +136,7 @@ Triskell's game designer Théophile Noiré said the team saw little to expand on
 
 ### Technical Specifications
 
-Pharaoh: A New Era is built on the Unity game engine[^ref-2][^ref-23]. It features redrawn 2D graphics with 4K support and zoom[^ref-3][^ref-24]. The minimum requirements are 64-bit Windows 10 and 8 GB of RAM[^ref-5].
+Pharaoh: A New Era is built on the Unity game engine[^ref-2]. It features redrawn 2D graphics with 4K support and zoom[^ref-3][^ref-24]. The minimum requirements are 64-bit Windows 10 and 8 GB of RAM[^ref-5].
 
 ### Technical Achievements
 
@@ -173,7 +173,7 @@ Reviewers praised the art for staying faithful to the original. Gamepressure sai
 ## References
 
 [^ref-1]: [Wikipedia – Pharaoh: A New Era](https://en.wikipedia.org/wiki/Pharaoh:_A_New_Era) – Release date, developer, publisher, platform, global pool "like in Zeus: Master of Olympus"
-[^ref-2]: [MobyGames – Pharaoh: A New Era](https://www.mobygames.com/game/199619/pharaoh-a-new-era/) – "Unity engine remake" of Pharaoh and Cleopatra, release date February 15, 2023; description (read via the MobyGames API) notes new animated cutscenes and that the ability to rotate the view has been removed
+[^ref-2]: [MobyGames – Pharaoh: A New Era](https://www.mobygames.com/game/199619/pharaoh-a-new-era/) – "Unity engine remake" of Pharaoh and Cleopatra, release date February 15, 2023; description notes new animated cutscenes and that the ability to rotate the view has been removed
 [^ref-3]: [Rock Paper Shotgun – Pharaoh A New Era review](https://www.rockpapershotgun.com/pharaoh-a-new-era-review) – "Definitive version" verdict, zoom, Nilometer, global worker pool, recreated soundtrack
 [^ref-4]: [Shacknews – Pharaoh: A New Era review](https://www.shacknews.com/article/134182/pharaoh-a-new-era-review-score) – 8/10, "an excellent spin on a classic"
 [^ref-5]: [Steam – Pharaoh: A New Era store page](https://store.steampowered.com/app/1351080/Pharaoh_A_New_Era/) – Feature list, 50+ missions / 100+ hours, system requirements, user review summary
@@ -195,17 +195,17 @@ Reviewers praised the art for staying faithful to the original. Gamepressure sai
 [^ref-28]: [WayTooManyGames – Review: Pharaoh: A New Era (Leo Faria, Feb 14, 2023)](https://waytoomany.games/2023/02/14/review-pharaoh-a-new-era/) – Final verdict 7.0; Gameplay 8.0, Sound 8.5
 [^ref-29]: [Third Coast Review – A Beloved Classic Returns With Pharaoh: A New Era (Antal Bokor, Feb 15, 2023)](https://thirdcoastreview.com/2023/02/15/review-a-beloved-classic-returns-with-pharaoh-a-new-era) – Campaign includes missions originally only in the Cleopatra expansion; sandbox mode
 [^ref-30]: [Gamepressure – Pharaoh: A New Era first reviews roundup](https://www.gamepressure.com/newsroom/pharaoh-a-new-era-in-first-reviews/z250f7) – Launch-week scores: EIP 8/10, GameGrin 9/10, Gaming Nexus 8/10, TheGamer 4/5, Shacknews 8/10, The Games Machine 7.8/10, Gameblog 8/10
-[^ref-31]: [Steam News – PHARAOH: A NEW ERA - 1.0 HOTFIX (Feb 17, 2023)](https://store.steampowered.com/news/app/1351080/view/5059268099240369429) – First hotfix (post text read via the Steam News API)
-[^ref-32]: [Steam News – PHARAOH: A NEW ERA – NEW PATCH 1.1.0 AVAILABLE NOW! (Mar 21, 2023)](https://store.steampowered.com/news/app/1351080/view/5125698536872118683) – Mini-map, balancing, city sentiment rework (post text read via the Steam News API)
-[^ref-33]: [Steam News – PHARAOH: A NEW ERA - 1.1.1 HOTFIX (Mar 27, 2023)](https://store.steampowered.com/news/app/1351080/view/5143713753743057737) – Corrupted-save fix (post text read via the Steam News API)
-[^ref-34]: [Steam News – PHARAOH: A NEW ERA - NEW PATCH 1.2.0 AVAILABLE NOW (Apr 5, 2023)](https://store.steampowered.com/news/app/1351080/view/5121196841284709084) – Ultra-wide support, balancing, UI changes (post text read via the Steam News API)
-[^ref-35]: [Steam News – PHARAOH: A NEW ERA - NEW PATCH 1.3.0 AVAILABLE NOW (Jun 6, 2023)](https://store.steampowered.com/news/app/1351080/view/5151601211244422786) – New overlays, event management, flat mode (post text read via the Steam News API)
-[^ref-36]: [Steam News – PHARAOH: A NEW ERA - 1.3.0 HOTFIX (Jun 8, 2023)](https://store.steampowered.com/news/app/1351080/view/5129083846339187353) – Monument Rating fix (post text read via the Steam News API)
-[^ref-37]: [Steam News – NEW UPDATE 1.4.0 AVAILABLE ON PHARAOH: A NEW ERA (Aug 16, 2023)](https://store.steampowered.com/news/app/1351080/view/5127964289169387770) – Defense System, military fixes (post text read via the Steam News API)
-[^ref-38]: [Steam News – PHARAOH: A NEW ERA - NEW HOTFIX 1.4.1 LIVE (Aug 29, 2023)](https://store.steampowered.com/news/app/1351080/view/5141475722344737252) – Fire overlay tooltip and achievement fixes (post text read via the Steam News API)
-[^ref-39]: [Steam News – MISSION EDITOR MODE AVAILABLE NOW - UPDATE 1.5.0 (Oct 9, 2023)](https://store.steampowered.com/news/app/1351080/view/5220292521195366344) – Mission Editor mode available with update 1.5.0 (post text read via the Steam News API)
-[^ref-40]: [Steam News – Hotfix 1.5.1 (Oct 10, 2023)](https://store.steampowered.com/news/app/1351080/view/5220292521199010461) – Tax Rate crash fix (post text read via the Steam News API)
-[^ref-41]: [Steam News – HOTFIX 1.5.2 (Oct 13, 2023)](https://store.steampowered.com/news/app/1351080/view/6438516944123525745) – Khmun mission and Royal Burial Tombs fixes (post text read via the Steam News API)
-[^ref-42]: [Steam News – PHARAOH: A NEW ERA - NEW HOTFIX 1.5.3 LIVE (Oct 30, 2023)](https://store.steampowered.com/news/app/1351080/view/5229301621591007812) – Save-load, performer school and custom-map fixes (post text read via the Steam News API)
-[^ref-43]: [Steam News – First Year Anniversary Celebration! (Feb 15, 2024)](https://store.steampowered.com/news/app/1351080/view/8033928544493063570) – "over 150,000 players began their reign" since launch (post text read via the Steam News API)
-[^ref-44]: [Steam News – Pharaoh Joins Theos: Cities of Myth in a New Bundle! (Nov 4, 2026)](https://store.steampowered.com/news/app/1351080/view/1848557880479750) – Pharaoh x Theos bundle at -10%; Theos "available now" (post text read via the Steam News API)
+[^ref-31]: [Steam News – PHARAOH: A NEW ERA - 1.0 HOTFIX (Feb 17, 2023)](https://store.steampowered.com/news/app/1351080/view/5059268099240369429) – First hotfix
+[^ref-32]: [Steam News – PHARAOH: A NEW ERA – NEW PATCH 1.1.0 AVAILABLE NOW! (Mar 21, 2023)](https://store.steampowered.com/news/app/1351080/view/5125698536872118683) – Mini-map, balancing, city sentiment rework
+[^ref-33]: [Steam News – PHARAOH: A NEW ERA - 1.1.1 HOTFIX (Mar 27, 2023)](https://store.steampowered.com/news/app/1351080/view/5143713753743057737) – Corrupted-save fix
+[^ref-34]: [Steam News – PHARAOH: A NEW ERA - NEW PATCH 1.2.0 AVAILABLE NOW (Apr 5, 2023)](https://store.steampowered.com/news/app/1351080/view/5121196841284709084) – Ultra-wide support, balancing, UI changes
+[^ref-35]: [Steam News – PHARAOH: A NEW ERA - NEW PATCH 1.3.0 AVAILABLE NOW (Jun 6, 2023)](https://store.steampowered.com/news/app/1351080/view/5151601211244422786) – New overlays, event management, flat mode
+[^ref-36]: [Steam News – PHARAOH: A NEW ERA - 1.3.0 HOTFIX (Jun 8, 2023)](https://store.steampowered.com/news/app/1351080/view/5129083846339187353) – Monument Rating fix
+[^ref-37]: [Steam News – NEW UPDATE 1.4.0 AVAILABLE ON PHARAOH: A NEW ERA (Aug 16, 2023)](https://store.steampowered.com/news/app/1351080/view/5127964289169387770) – Defense System, military fixes
+[^ref-38]: [Steam News – PHARAOH: A NEW ERA - NEW HOTFIX 1.4.1 LIVE (Aug 29, 2023)](https://store.steampowered.com/news/app/1351080/view/5141475722344737252) – Fire overlay tooltip and achievement fixes
+[^ref-39]: [Steam News – MISSION EDITOR MODE AVAILABLE NOW - UPDATE 1.5.0 (Oct 9, 2023)](https://store.steampowered.com/news/app/1351080/view/5220292521195366344) – Mission Editor mode available with update 1.5.0
+[^ref-40]: [Steam News – Hotfix 1.5.1 (Oct 10, 2023)](https://store.steampowered.com/news/app/1351080/view/5220292521199010461) – Tax Rate crash fix
+[^ref-41]: [Steam News – HOTFIX 1.5.2 (Oct 13, 2023)](https://store.steampowered.com/news/app/1351080/view/6438516944123525745) – Khmun mission and Royal Burial Tombs fixes
+[^ref-42]: [Steam News – PHARAOH: A NEW ERA - NEW HOTFIX 1.5.3 LIVE (Oct 30, 2023)](https://store.steampowered.com/news/app/1351080/view/5229301621591007812) – Save-load, performer school and custom-map fixes
+[^ref-43]: [Steam News – First Year Anniversary Celebration! (Feb 15, 2024)](https://store.steampowered.com/news/app/1351080/view/8033928544493063570) – "over 150,000 players began their reign" since launch
+[^ref-44]: [Steam News – Pharaoh Joins Theos: Cities of Myth in a New Bundle! (Nov 4, 2026)](https://store.steampowered.com/news/app/1351080/view/1848557880479750) – Pharaoh x Theos bundle at -10%; Theos "available now"
