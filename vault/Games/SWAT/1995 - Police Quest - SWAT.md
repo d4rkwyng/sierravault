@@ -10,7 +10,7 @@ series: Police Quest / SWAT
 engine: SCI 2.1
 protagonist: Unnamed SWAT Recruit ('SWAT-Pup')
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 composer: [Dan Kehler]
 description: 'Police Quest: SWAT (Daryl F. Gates'' Police Quest: SWAT) is the fifth
   Police Quest game and the first of the SWAT series: a 1995 full-motion-video tactical
@@ -19,7 +19,7 @@ tags: [1990s, police-quest-swat, sci, sierra, simulation]
 ---
 # Police Quest: SWAT
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -77,7 +77,7 @@ The game emphasizes teamwork and proper procedure above action, with violations 
 
 Police Quest: SWAT received mixed to negative reviews on release, with critics crediting its authenticity while faulting its interface and execution. PC Gamer (US) awarded the game 70%, with reviewer Mike Wolf concluding that "the emphasis on procedure over gameplay brings an intriguing idea to a halt. Only wannabe police officers need apply."[^ref-18] Next Generation (issue 16, April 1996) gave the game two stars out of five, praising how much information Sierra fit into one package but concluding: "All in all, this is a decent attempt at a police simulation, but your lack of control leaves much to be desired."[^ref-38]
 
-Computer Game Review's March 1996 review carried editor scores of 62, 61 and 80 from Frank Snyder, Ted Chapman and Scott Gehrs, and concluded "Good concept, disappointing execution," predicting that "fans of the Police Quest series will be disappointed with the new look."[^ref-7] GameSpot's Ron Dulin (posted May 1, 1996) scored it 3.7 out of 10, calling the training areas repetitive and the missions "more like restrictive puzzles than strategic simulations."[^ref-44][^ref-12]
+Computer Game Review's March 1996 review by Frank Snyder, Ted Chapman and Scott Gehrs carried scores of 62, 61 and 80, and concluded "Good concept, disappointing execution," predicting that "fans of the Police Quest series will be disappointed with the new look."[^ref-7][^ref-1] GameSpot's Ron Dulin (posted May 1, 1996) scored it 3.7 out of 10, calling the training areas repetitive and the missions "more like restrictive puzzles than strategic simulations."[^ref-44][^ref-12]
 
 PC Games gave the game a grade of C, with Peter Olafson writing that "Daryl F. Gates' Police Quest: SWAT is, well... something of a bust."[^ref-15][^ref-1] Olafson praised the cinéma vérité presentation ("You're right there--providing cover for the unit scouts, checking out possible hiding places, confronting suspects and hostages"), but his copy also crashed repeatedly, and he ended: "The verdict? Busted."[^ref-15]
 
@@ -97,9 +97,9 @@ On IMDb, reviewer euroasiangenetic wrote that "this is a swat simulation not act
 - **Next Generation (1996):** 2/5[^ref-38]
 - **GameSpot (1996):** 3.7/10[^ref-12][^ref-44]
 - **MobyGames:** 61% (Critics Average, 19 ratings); Players 3.4/5 (45 ratings)[^ref-2]
-- **IMDb:** 6.9/10 (26 ratings; June 2026 capture, not re-checked live)[^ref-17]
+- **IMDb:** 6.9/10 (26 ratings, as of December 2026)[^ref-17]
 - **Metacritic User Score:** 6.2/10 (5 ratings)[^ref-21]
-- **Steam:** Mixed (55% of 63 reviews)[^ref-22]
+- **Steam:** Mixed (54% of 64 reviews, as of December 2026)[^ref-22]
 - **GOG.com (SWAT 1+2 bundle):** 3.6/5 (43 reviews)[^ref-3]
 
 ## Development
@@ -193,7 +193,7 @@ IMDb's full credits list 29 cast entries, with Eric Flom as the SWAT Pup and Ste
 
 | Character | Actor |
 |-----------|-------|
-| Narrator | Carol Bach-y-Rita (credited as Carol Bach Rita) |
+| Narrator | Carol Bach-y-Rita (credited as Carol Bach Rita)[^ref-17] |
 | Sgt. Rooker | Steve Barkley |
 | Militia Member | Billy Bates (credited as Billy Bob Bates) |
 | Militia Member | Bobbie Bates (credited as Bobby Joe Bates) |
@@ -285,7 +285,7 @@ The title "truly did signal the end of the franchise" in terms of adventure gami
 
 ## References
 
-[^ref-1]: [Wikipedia – Police Quest: SWAT](https://en.wikipedia.org/wiki/Police_Quest:_SWAT) – release dates, platforms, PQ5 naming, four CDs, 1998 full-year sales (citing PC Gamer US, April 1999), technical details
+[^ref-1]: [Wikipedia – Police Quest: SWAT](https://en.wikipedia.org/wiki/Police_Quest:_SWAT) – release dates, platforms, PQ5 naming, four CDs, 1998 full-year sales (citing PC Gamer US, April 1999), Computer Game Review authors and PC Games grade of C, technical details
 [^ref-2]: [MobyGames – Daryl F. Gates' Police Quest: SWAT](https://www.mobygames.com/game/150/daryl-f-gates-police-quest-swat/) – critics 61% (19), players 3.4/5 (45), compilations
 [^ref-3]: [GOG.com – Police Quest: SWAT 1+2](https://www.gog.com/en/game/police_quest_swat_1_2) – product description, 3.6/5 from 43 reviews, user review posted October 19, 2022 by a user named ScottyWixel (who says he played Officer Wixell)
 [^ref-5]: [Gamasutra – Postmortem: Sierra's SWAT3 Close Quarters Battle, by Jim Napier (March 6, 2000), Wayback Machine](https://web.archive.org/web/20121110234059/http://www.gamasutra.com/view/feature/3436/postmortem_sierras_swat3_close_.php) – sales of over a million units, Fung and Dargan on original SWAT, SWAT 2 as a 2D RTS
@@ -305,7 +305,7 @@ The title "truly did signal the end of the franchise" in terms of adventure gami
 [^ref-19]: [GameSpot – User Review by ccooke (Wayback Machine, 2019)](https://web.archive.org/web/20191212103112/https://www.gamespot.com/police-quest-swat/user-reviews/2200-472775/) – "one of my favourite games mainly because of its authenticy and realism"
 [^ref-20]: [IMDb – Police Quest: SWAT User Reviews](https://www.imdb.com/title/tt5463140/reviews/) – euroasiangenetic and refinedsugar reviews (also shown on the main title page)
 [^ref-21]: [Metacritic – Police Quest: SWAT](https://www.metacritic.com/game/police-quest-swat/) – user score
-[^ref-22]: [Steam Store – Police Quest: SWAT](https://store.steampowered.com/app/560350/Police_Quest_SWAT/) – September 30, 1995 release date, system requirements, 55% of 63 user reviews
+[^ref-22]: [Steam Store – Police Quest: SWAT](https://store.steampowered.com/app/560350/Police_Quest_SWAT/) – September 30, 1995 release date, system requirements, 54% of 64 user reviews
 [^ref-23]: [Adventure Gamer Blog – Police Quest: Open Season Introduction](https://advgamer.blogspot.com/2024/10/game-149-police-quest-open-season.html) – Jim Walls' departure after PQ3
 [^ref-24]: [The Digital Antiquarian – "Chief Gates Comes to Oakhurst (or, A Cop Drama)" (2019)](https://www.filfre.net/2019/07/chief-gates-comes-to-oakhurst-a-cop-drama/) – background on Gates and Police Quest: Open Season (1993), including the Los Angeles Urban League criticism
 [^ref-25]: [SCI Wiki – Police Quest: SWAT](http://sciwiki.sierrahelp.com/index.php/Police_Quest:_SWAT) – version numbers, interpreter versions
