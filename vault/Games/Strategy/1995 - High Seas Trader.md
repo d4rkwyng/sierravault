@@ -10,14 +10,14 @@ series: Standalone
 engine: null
 protagonist: Ship Captain (player-named)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: High Seas Trader is a naval strategy and trading simulation game that
   puts players in the role of a young impoverished nobleman who must take to the high seas to regain fame and fortune.
 tags: [1990s, sierra, standalone, strategy]
 ---
 # High Seas Trader
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -82,7 +82,7 @@ Johnny L. Wilson of *Computer Gaming World* wrote that he "wanted to like this g
 
 ### Modern Assessment
 
-Modern opinions are mixed. MyAbandonware users rate the game 4.47/5, and its reviewer HOTUD praised the "reasonable economic model" but felt the game "tacked on fancy graphics and a first person perspective sailing segment, to a big spreadsheet program"[^ref-3]. OldGames.sk lists a 70% "OldGames score"[^ref-13], and MobyGames lists a critic average of 63% from 18 ratings (as of a February 2026 snapshot)[^ref-8]. Squakenet called the trading "extremely well implemented" but found "combat and sailing are awkward and dull"[^ref-18].
+Modern opinions are mixed. MyAbandonware users rate the game 4.48/5 (46 votes, as of December 2026), and its reviewer HOTUD praised the "reasonable economic model" but felt the game "tacked on fancy graphics and a first person perspective sailing segment, to a big spreadsheet program"[^ref-3]. OldGames.sk lists a 70% "OldGames score"[^ref-13], and MobyGames lists a critic average of 63% from 18 ratings (as of a February 2026 snapshot)[^ref-8]. Squakenet called the trading "extremely well implemented" but found "combat and sailing are awkward and dull"[^ref-18].
 
 One GOG wishlist commenter wrote: "I learned so much about the spice trades, world geography, geopolitics, and just general life for people on the high seas"[^ref-5]. Another wrote: "A true classic that has aged better on nostalgia than in playability"[^ref-5]. A Lemon Amiga commenter (fyl2049, 2025) wrote that it was "clearly inspired by the classic Pirates game" but rated it 3/10[^ref-20].
 
@@ -98,7 +98,7 @@ Sierra On-Line announced in 1995 that it had acquired Impressions Software, "cre
 
 ### Production
 
-MobyGames credits David Lester with the concept, Christopher J. Foster and David Lester with the design, Chris Gurski with programming, Chris Beatrice with art direction, and Jeremy A. Bell and Jason P. Rinaldi with sound and music; Foster also produced[^ref-8]. Speech was recorded by PolyLang Multimedia[^ref-8]. MobyGames also credits Christopher Bamford as development manager and Todd Capute with documentation and research, and Chin-Mei Yu, Julie Airoldi and Heidi Mann with graphics and animation[^ref-8]. For the Amiga version, Lemon Amiga lists Tony Hosier for the conversion, Chris Bamford as manager and Chris Gurski as coder, with the same three graphics artists and Jason P. Rinaldi and Jeremy A. Bell as musicians[^ref-43]. MobyGames lists the AIL/Miles Sound System as the game's sound engine[^ref-8].
+MobyGames credits David Lester with the concept, Christopher J. Foster and David Lester with the design, Chris Gurski with programming, [[Chris Beatrice]] with art direction, and Jeremy A. Bell and Jason P. Rinaldi with sound and music; Foster also produced[^ref-8]. Speech was recorded by PolyLang Multimedia[^ref-8]. MobyGames also credits Christopher Bamford as development manager and Todd Capute with documentation and research, and Chin-Mei Yu, Julie Airoldi and Heidi Mann with graphics and animation[^ref-8]. For the Amiga version, Lemon Amiga lists Tony Hosier for the conversion, Chris Bamford as manager and Chris Gurski as coder, with the same three graphics artists and Jason P. Rinaldi and Jeremy A. Bell as musicians[^ref-43]. MobyGames lists the AIL/Miles Sound System as the game's sound engine[^ref-8].
 
 According to *Dragon*, the designers' notes explained that the player commands only one ship because they "didn't want anything to interfere with the game's 'first-person' perspective"[^ref-38].
 
@@ -179,11 +179,11 @@ After the acquisition, Sierra sold the CD-ROM version for $24.95 in its Holiday 
 [^ref-35]: [InterAction, Holiday 1995 (Sierra On-Line), scan page 52](https://archive.org/details/InterAction_Magazine_Holiday_1995_1995_Sierra_On-Line_US/page/n51) – "Current Sierra Products" list: High Seas Trader, DOS CD, $24.95
 [^ref-36]: [InterAction, Spring 1996 (Sierra On-Line), p. 31](https://archive.org/details/InterAction_Magazine_Spring_1996_1996_Sierra_On-Line_US/page/n34) – "Swashbuckling Strategy" feature
 [^ref-37]: [PC Games (UK) #11 (June 1995), scan page 52](https://archive.org/details/pc-games-issue-11-june-1995/page/n51) – Alex Simmons review, 73%
-[^ref-38]: [Dragon #221 (September 1995), pp. 115–118](https://archive.org/details/dragon-magazine/Dragon%20Magazine%20%23221%5Bocr%5D/page/n116) – "Eye of the Monitor" (Jay & Dee); review by John Brunkhart, Overall Rating shows two stars on p. 118 and the "Ratings at a glance" table on p. 115 shows 2, both read from the page image; the scan does not print the scale maximum, so "of 5" rests on Wikipedia
+[^ref-38]: [Dragon #221 (September 1995), pp. 115–118](https://archive.org/details/dragon-magazine/Dragon%20Magazine%20%23221%5Bocr%5D/page/n116) – "Eye of the Monitor" (Jay & Dee); review by John Brunkhart, Overall Rating shows two stars on p. 118 and the "Ratings at a glance" table on p. 115 shows 2; the scan does not print the scale maximum (Wikipedia gives it as out of 5)
 [^ref-39]: [High Seas Trader Game Manual (Impressions, 1995)](https://archive.org/details/high-seas-trader-manual) – pp. 6, 9, 12, 15, 22: setting, ranks, nationality, crew, rations
 [^ref-40]: [High Seas Trader Technical Supplement and Tutorial (Impressions, 1995), p. 5](https://archive.org/details/extras_msdos_High_Seas_Trader_1995) – Installation sizes (p. 5); keyboard commands
 [^ref-41]: [MobyGames - Impressions Games (company 102), Wayback snapshot October 2026](https://web.archive.org/web/20261004061547/https://www.mobygames.com/company/102/impressions-games/) – "founded in 1989 by David Lester"; "With a stable of partners and freelancers, including Edward Grabowski and Simon Bradbury"
-[^ref-42]: [Computer Gaming World #130 (May 1995), p. 156](https://archive.org/details/Computer_Gaming_World_Issue_130/page/n157) – "The Editors Speak" box for High Seas Trader: two full stars, one half star, two empty (2½ of 5), read from the page image
+[^ref-42]: [Computer Gaming World #130 (May 1995), p. 156](https://archive.org/details/Computer_Gaming_World_Issue_130/page/n157) – "The Editors Speak" box for High Seas Trader: two full stars, one half star, two empty (2½ of 5)
 [^ref-43]: [Lemon Amiga – High Seas Trader](https://www.lemonamiga.com/games/details.php?id=1573) – Amiga credits (conversion, manager, coder, graphics, musicians, documentation); hardware AGA, 4 disks
 [^ref-44]: [High Seas Trader 1.02 (CD-version) Patch (Internet Archive)](https://archive.org/details/HSTCD102_ZIP) – item title and date 1995; archive contains HST.EXE only
 [^ref-45]: [High Seas Trader 1.02 Patch (Internet Archive)](https://archive.org/details/HSTDK102_ZIP) – item title and date 1995; archive contains HST.EXE only
