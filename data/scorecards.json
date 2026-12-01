@@ -42,6 +42,51 @@
    "report": "reviews/2026-12-01-swat-4-stetchkov-rolling-r2.md",
    "reviewed": "2026-11-30",
    "unsupported_claims": 0
+  },
+  "Games/Standalone/1988 - Silpheed.md": {
+   "corrections": 3,
+   "embarrassing_links": 0,
+   "page": "Games/Standalone/1988 - Silpheed.md",
+   "refs_contradicts": 0,
+   "refs_now": 43,
+   "refs_partial": 2,
+   "refs_supports": 40,
+   "refs_total": 43,
+   "refs_unchecked": 1,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-silpheed-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 3
+  },
+  "Games/Standalone/1995 - Torin's Passage.md": {
+   "corrections": 5,
+   "embarrassing_links": 0,
+   "page": "Games/Standalone/1995 - Torin's Passage.md",
+   "refs_contradicts": 0,
+   "refs_now": 39,
+   "refs_partial": 5,
+   "refs_supports": 34,
+   "refs_total": 39,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-torins-passage-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 0
+  },
+  "Games/Strategy/1995 - High Seas Trader.md": {
+   "corrections": 2,
+   "embarrassing_links": 0,
+   "page": "Games/Strategy/1995 - High Seas Trader.md",
+   "refs_contradicts": 0,
+   "refs_now": 40,
+   "refs_partial": 1,
+   "refs_supports": 35,
+   "refs_total": 40,
+   "refs_unchecked": 0,
+   "refs_unreachable": 4,
+   "report": "reviews/2026-12-01-high-seas-trader-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 0
   }
  },
  "schema": 1
