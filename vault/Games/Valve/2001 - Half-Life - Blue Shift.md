@@ -10,7 +10,7 @@ series: Half-Life
 engine: GoldSrc
 protagonist: Barney Calhoun
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: 'Half-Life: Blue Shift is the second expansion pack to Valve''s acclaimed
   1998 first-person shooter Half-Life, developed by Gearbox Software and published by
   Sierra Entertainment in 2001.'
@@ -18,7 +18,7 @@ tags: [2000s, half-life, shooter, sierra]
 ---
 # Half-Life: Blue Shift
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -75,7 +75,7 @@ Blue Shift features no new weapons or enemies compared to the original Half-Life
 
 ### Contemporary Reviews
 
-Half-Life: Blue Shift received mixed reviews upon release, with critics consistently praising the gameplay quality while criticizing the expansion's brevity and perceived lack of value[^ref-4]. The game earned a Metacritic score of 71/100, placing it notably below both the original Half-Life and the Opposing Force expansion[^ref-25].
+Half-Life: Blue Shift received mixed reviews upon release, with critics consistently praising the gameplay quality while criticizing the expansion's brevity and perceived lack of value[^ref-4]. The game earned a Metacritic score of 71/100, placing it below the original Half-Life, which holds a Metascore of 96[^ref-25][^ref-61].
 
 IGN awarded the game 7/10, noting "Blue Shift was a lot of fun, but it was just over too quick" and declaring that "selling a six-hour expansion Half-Life to PC gamers for $30 seems a little excessive"[^ref-26]. Eurogamer was harsher, giving only 6/10 and observing that "Blue Shift is downright tiny, taking a mere three hours to complete for hardened Half-Life players"[^ref-4]. GameSpot's Greg Kasavin gave it 7/10, writing "It's not that the game is easy so much that it's extremely short" and "The bad news is that Blue Shift, the actual game, doesn't amount to much on its own terms"[^ref-27].
 
@@ -93,8 +93,8 @@ Reddit discussions from the patient gaming community have noted that "Blue Shift
 
 **Aggregate Scores:**
 - **Metacritic:** 71/100[^ref-25]
-- **IMDb:** 7.5/10 (2.2K ratings)[^ref-31]
-- **MobyGames:** 7.1/10 Moby Score from 171 votes (read via the MobyGames API on November 1, 2026)[^ref-20]
+- **IMDb:** 7.5/10 (2.3K ratings)[^ref-8]
+- **MobyGames:** 7.1/10 Moby Score from 171 votes[^ref-20]
 - **My Abandonware:** 4.02/5 (45 votes)[^ref-32]
 
 ## Development
@@ -103,7 +103,7 @@ Reddit discussions from the patient gaming community have noted that "Blue Shift
 
 Half-Life: Blue Shift began development not as a PC expansion, but as exclusive bonus content for the Sega Dreamcast port of Half-Life[^ref-2]. While the Dreamcast port itself was developed by Captivation Digital Laboratories, Blue Shift was developed by Gearbox Software, fresh from Half-Life: Opposing Force[^ref-1]. The expansion was originally titled "Half-Life: Guard Duty" during early development before being renamed Blue Shift[^ref-2].
 
-Marc Laidlaw, Valve's writer responsible for the original Half-Life narrative, contributed to Blue Shift's story to ensure consistency with the established Half-Life universe[^ref-35]. The developers were careful about maintaining canon, with one source noting the difficulty as "It's like screwing with Star Wars"[^ref-35]. The goal was to provide additional context for the Black Mesa incident without contradicting or overshadowing Gordon Freeman's journey[^ref-35].
+IGN's ECTS 2000 hands-on reported that Marc Laidlaw, "the fella who's been behind the Half-Life story from the get go has penned the story for the expansion"[^ref-35]. IGN added that Gearbox "has taken care to not introduce any side characters to the original scenario for fear of pissing off the Half-Life fanatics out there"; one comment IGN heard was that "it's like screwing with Star Wars"[^ref-35].
 
 Sierra Studios promoted the Dreamcast version heavily, announcing that "the Dreamcast version of the award-winning PC title Half-Life will be more spectacular than the original" with enhanced characters, improved weapon details, and "articulate animations to showcase the power of the Dreamcast"[^ref-36]. Eurogamer's September 2000 preview described the episode as spanning "roughly 1/3 the size of the original game"[^ref-37], and IGN's ECTS hands-on reported an estimated 6–10 hours of gameplay across 27 new missions[^ref-35].
 
@@ -223,7 +223,7 @@ Note: Mike Shapiro, credited here for the security guards and scientists, is lis
 
 Half-Life: Blue Shift sold approximately 800,000 retail copies, a respectable figure that nonetheless fell short of Opposing Force's 1.1 million units[^ref-7]. The expansion sold for $30 at launch in North America; Sierra offered a $10 rebate to owners who sent in their Opposing Force CD, bringing it to around $20[^ref-25][^ref-26]. In the UK, a Virgin Megastores advertisement in PC Zone's September 2001 issue listed Blue Shift at an RRP of £14.99 (or £29.99 bundled with Half-Life: Generation), and the same issue's Virgin Megastores PC chart had it as a new entry at number one for August[^ref-52]. Despite criticism of its length relative to price, the High Definition Pack[^ref-6] and, in the U.S. release, a full stand-alone version of Opposing Force helped justify the purchase for many consumers; the international edition instead contained only the multiplayer-only Opposing Force CTF[^ref-2].
 
-PC Zone framed it as "a stopgap before Half-Life 2" that "H-L addicts with cash to burn should certainly give it a go"[^ref-29]. At the same time, the game's reception also established that fans expected substantial new content in expansion packs, not merely additional levels[^ref-28].
+PC Zone framed it as "a stopgap before Half-Life 2" that "H-L addicts with cash to burn should certainly give it a go"[^ref-29]. GameSpy's Jamie Madigan listed what "gamers expect from an expansion for first-person shooters" (new single-player levels, multiplayer levels, weapons, enemies and multiplayer game modes) and found Blue Shift supplied only the first[^ref-28].
 
 ### Collections
 
@@ -240,8 +240,9 @@ The modding community has produced various modifications for Blue Shift, includi
 - **Dreamcast Soundtrack Mod:** Restores the original Half-Life soundtrack by Kelly Bailey that was intended for the Dreamcast version[^ref-33]
 - **Half-Life: Blue Shift HL1 OST Mod:** Provides options for both the original Dreamcast soundtrack and revised track placements[^ref-48]
 - **The Infinite Shift:** A fan-made continuation that picks up where Blue Shift ended, with Barney being teleported to the alien dimension due to a computer error[^ref-49]
+- **Black Mesa: Blue Shift:** A remake of the expansion by the HECU Collective, built with Black Mesa's resources and released chapter by chapter; PC Gamer reported the fourth chapter, Captive Freight, in December 2022, with four chapters still to come[^ref-62]
 
-The speedrunning community has embraced Blue Shift, with dedicated leaderboards tracking completion times[^ref-50]. The current world record for Any% on Easy difficulty stands at 24 minutes 21 seconds[^ref-50]. As of November 2026, the game has 432 followers on Speedrun.com, with 302 runs from 83 players[^ref-50].
+The speedrunning community has embraced Blue Shift, with dedicated leaderboards tracking completion times[^ref-50]. The current world record for Any% on Easy difficulty stands at 24 minutes 21 seconds[^ref-50]. As of December 2026, the game has 432 followers on Speedrun.com, with 303 runs from 83 players[^ref-50].
 
 ### Related Publications
 
@@ -289,7 +290,7 @@ According to the Half-Life Wiki, it is the only game in the original Half-Life s
 [^ref-5]: [Metrocop – Blue Shift Review](https://metrocop.net/articles/half-life-blue-shift-review/) – modern retrospective, gameplay analysis
 [^ref-6]: [GameRevolution – Blue Shift Review](https://www.gamerevolution.com/review/32729-half-life-blue-shift-review) – HD Pack details, review score
 [^ref-7]: [Game Developer – Valve Sales Analysis](https://www.gamedeveloper.com/game-platforms/analysis-valve-s-lifetime-retail-sales-for-i-half-life-counter-strike-i-franchises) – sales figures
-[^ref-8]: [IMDb – Half-Life: Blue Shift](https://www.imdb.com/title/tt0363259/) – credits, designers, voice cast
+[^ref-8]: [IMDb – Half-Life: Blue Shift](https://www.imdb.com/title/tt0363259/) – credits, designers, voice cast, user rating (7.5/10)
 [^ref-9]: [Steam Community Walkthrough](https://steamcommunity.com/sharedfiles/filedetails/?id=167384989) – story details, gameplay guide
 [^ref-10]: [IGN – Half-Life Week: Blue Shift](https://www.ign.com/articles/2001/05/08/half-life-week-day-2-the-half-life-blues-shift) – Barney character quotes
 [^ref-11]: [Sierra Chest – Blue Shift Easter Eggs](https://sierrachest.com/index.php?a=games&id=59&title=half-life-blue-shift&fld=eggs) – Gordon sightings, easter eggs
@@ -299,8 +300,8 @@ According to the Half-Life Wiki, it is the only game in the original Half-Life s
 [^ref-16]: [GameFAQs Walkthrough](https://gamefaqs.gamespot.com/pc/475304-half-life-blue-shift/faqs/27164) – gameplay guide
 [^ref-17]: [SourceRuns Wiki – HLBS 2811](https://wiki.sourceruns.org/wiki/HLBS_2811) – technical specifications, FPS differences
 [^ref-19]: [UHS Hints – Blue Shift](https://www.uhs-hints.com/uhsweb/hlbshift.php) – chapter list
-[^ref-20]: [MobyGames – Half-Life: Blue Shift](https://www.mobygames.com/game/4376/half-life-blue-shift/) – Moby Score 7.1 from 171 votes, read via the MobyGames API on November 1, 2026
-[^ref-21]: [MobyGames – Half-Life: Blue Shift](https://www.mobygames.com/game/4376/half-life-blue-shift/) – game description (goal, no new weapons, HEV suit absence, HD Pack) and platform dates, read via the MobyGames API
+[^ref-20]: [MobyGames – Half-Life: Blue Shift](https://www.mobygames.com/game/4376/half-life-blue-shift/) – Moby Score 7.1 from 171 votes
+[^ref-21]: [MobyGames – Half-Life: Blue Shift](https://www.mobygames.com/game/4376/half-life-blue-shift/) – game description (goal, no new weapons, HEV suit absence, HD Pack) and platform dates
 [^ref-23]: [The Cutting Room Floor – Blue Shift](https://tcrf.net/Half-Life:_Blue_Shift_(Windows)) – cut content, version history, technical details
 [^ref-24]: [Reddit – Patient Gamers Blue Shift Discussion](https://www.reddit.com/r/patientgamers/comments/ch4vbm/halflife_blue_shift/) – fan perspectives, easter eggs
 [^ref-25]: [Metacritic – Blue Shift](https://www.metacritic.com/game/half-life-blue-shift/) – aggregate scores, review excerpts
@@ -309,7 +310,6 @@ According to the Half-Life Wiki, it is the only game in the original Half-Life s
 [^ref-28]: [GameSpy – Blue Shift Review (Archive)](https://web.archive.org/web/20020418221457/http://www.gamespy.com/reviews/June01/blueshift/index.shtm) – detailed review
 [^ref-29]: [PC Zone review by Mark Hill, republished on Computer and Video Games (Archive)](https://web.archive.org/web/20090315015941/http://www.computerandvideogames.com/article.php?id=3790) – review score, analysis
 [^ref-30]: [Neoseeker – Blue Shift Review](https://www.neoseeker.com/Articles/Games/Reviews/halflifeblueshift/) – critical review
-[^ref-31]: [IMDb – Blue Shift User Reviews](https://www.imdb.com/title/tt0363259/reviews/) – user ratings
 [^ref-32]: My Abandonware – Blue Shift *(download link removed: the game is sold commercially)* – availability status, ratings
 [^ref-33]: [ModDB – Blue Shift Dreamcast Soundtrack](https://www.moddb.com/games/half-life-blue-shift/addons/dreamcast-soundtrack) – soundtrack mod information
 [^ref-35]: [IGN – ECTS 2000 Hands-On (Archive)](https://web.archive.org/web/20221029231631/https://www.ign.com/articles/2000/09/02/ects-2000-hands-on-with-half-life) – Marc Laidlaw involvement, development details
@@ -335,3 +335,5 @@ According to the Half-Life Wiki, it is the only game in the original Half-Life s
 [^ref-58]: [Eurogamer – Free Half-Life 1 expansion (news, August 25, 2005)](https://www.eurogamer.net/news250805blueshift) – Blue Shift now available on Steam
 [^ref-59]: [Combine OverWiki – Barney Calhoun](https://combineoverwiki.net/wiki/Barney_Calhoun) – voice actor, speaking-role note
 [^ref-60]: [PC Zone #105 (August 2001), Dennis Publishing – Internet Archive scan](https://archive.org/details/PC_Zone_Issue_105_2001-08_Dennis_Publishing_GB) – Blue Shift review, p. 72: "doesn't even have an end of game boss"
+[^ref-61]: [Metacritic – Half-Life](https://www.metacritic.com/game/half-life/) – Metascore 96 from 24 critic reviews
+[^ref-62]: [PC Gamer – Black Mesa: Blue Shift releases its fourth chapter (Jody Macgregor, December 12, 2022)](https://www.pcgamer.com/black-mesa-blue-shift-releases-its-fourth-chapter) – HECU Collective remake, chapter 4: Captive Freight
