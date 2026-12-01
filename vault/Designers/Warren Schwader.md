@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Threshold", "Hoyle Official Book of Games series", "Jones in the Fast Lane", "Jewel Quest series"]
 companies: ["On-Line Systems", "Sierra On-Line", "ImagiNation Network", "iWin", "Solitaire Network"]
-last_updated: "2026-11-12"
+last_updated: '2026-12-01'
 ---
 # Warren Schwader
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -99,7 +99,7 @@ On the games industry itself, Schwader observed in his *Halcyon Days* interview 
 
 Warren Schwader's credits span the Apple II era through modern casual games.[^ref-mobygames] He counted Bill Budge and Nasir Gebelli as the programmers who impressed him most at the time, and later added Ken Williams to that list.[^ref-halcyon]
 
-Solitaire Network's own page says that *Jewel Quest II* won the Zeeby Award for People's Choice Award for Best Puzzle Game of 2007, that *Jewel Quest* was RealArcade's 2004 Puzzle Game of the Year and stayed in its Top 10 for over eight months, and that it was a finalist for the 2004 Billboard Digital Entertainment Awards Downloadable Game of the Year. These are the company's own claims, and no independent record of them was found.[^ref-solitaire-network]
+Solitaire Network's own page says that *Jewel Quest II* won the Zeeby Award for People's Choice Award for Best Puzzle Game of 2007, that *Jewel Quest* was RealArcade's 2004 Puzzle Game of the Year and stayed in its Top 10 for over eight months, and that it was a finalist for the 2004 Billboard Digital Entertainment Awards Downloadable Game of the Year. Gamezebo's published Zeeby results confirm the first: they list *Jewel Quest II* as the winner of the People's Choice Award for Best Puzzle Game of 2007.[^ref-gamezebo-zeeby] The other two are the company's own claims; no independent record of them was found.[^ref-solitaire-network]
 
 The Hoyle series that began with his Volume 1 continued from 1989 to 2016.[^ref-wikipedia-hoyle] His later Jewel Quest work carried his card-and-puzzle experience into casual games.[^ref-mobygames]
 
@@ -161,6 +161,7 @@ Credits from MobyGames.[^ref-mobygames] James Hague's *Giant List of Classic Gam
 [^ref-wikipedia-hoyle]: [Wikipedia - Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle's_Official_Book_of_Games) — Technical details of the Hoyle series development and sales figures
 [^ref-archive-hoyle]: [Internet Archive - Hoyle Official Book of Games Volume 1](https://archive.org/details/msdos_Hoyle_Official_Book_of_Games_-_Volume_1_1989) — Documentation of computer opponents including Schwader as a character
 [^ref-solitaire-network]: [Solitaire Network - Contact Us](https://www.solitairenetwork.com/contactus.html) — Schwader's company history and post-Sierra career details
+[^ref-gamezebo-zeeby]: [Gamezebo - Zeeby Awards: The Results Are In](https://www.gamezebo.com/news/zeeby-awards-the-results-are-in/) — "People's Choice Award for Best Puzzle Game of 2007 Winner: Jewel Quest II (Developer & Publisher: iWin)"
 [^ref-linkedin]: [LinkedIn - Warren Schwader](https://www.linkedin.com/in/warren-schwader-0b11661/) — Dwain Theobald recommendation
 [^ref-softalk]: [Softalk, Vol. 2 No. 4 (December 1981), Threshold review (Internet Archive)](https://archive.org/details/softalkv2n04dec1981) — "the epitome of home-arcade gaming yet devised. Threshold by Warren Schwader and Ken Williams"
 [^ref-sierranews1990]: [The Sierra News Magazine, Vol. 3 No. 3 (Fall 1990) (Internet Archive)](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) — Hi-Res Cribbage (1981); Hoyle Vol. 1 over 250,000 copies; Hoyle II's 28 solitaire games; Schwader put on Jones with Bill Davis and Bill Skirvin
@@ -174,5 +175,5 @@ Credits from MobyGames.[^ref-mobygames] James Hague's *Giant List of Classic Gam
 [^ref-wikipedia-sammy]: [Wikipedia - Sammy Lightfoot](https://en.wikipedia.org/wiki/Sammy_Lightfoot) — Apple II and C64 1983, ColecoVision 1984, PC-88 1985; unfinished sequel Sammy's Icehouse
 [^ref-wikipedia-bowling]: [Wikipedia - Bowling (solitaire)](https://en.wikipedia.org/wiki/Bowling_(solitaire)) — "designed by Warren Schwader" for Hoyle Official Book of Games Vol 2: Solitaire (Wikipedia gives 1988)
 [^ref-retro365-sammy]: [Retro365 - Sammy Lightfoot: from violence to light-hearted action (2022)](https://retro365.blog/2022/08/17/bits-from-my-personal-collection-sammy-lightfoot-from-violence-to-light-hearted-action/) — Threshold royalties of nearly a hundred thousand dollars; Sammy Lightfoot development notes
-[^ref-mobygames-jones]: [MobyGames - Jones in the Fast Lane](https://www.mobygames.com/game/370/) — DOS release dated 1991 (read via the MobyGames API)
+[^ref-mobygames-jones]: [MobyGames - Jones in the Fast Lane](https://www.mobygames.com/game/370/) — DOS release dated 1991
 [^ref-giantlist]: [Hague - Giant List of Classic Game Programmers](https://dadgum.com/giantlist/) — Index entry for Schwader, Warren: Hi-Res Cribbage (1980), Thrilogy (1981), Threshold, Sammy Lightfoot, Hoyle 1–3, Jones in the Fast Lane
