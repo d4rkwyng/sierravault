@@ -11,7 +11,7 @@ series: Standalone
 engine: null
 protagonist: Duke Garland
 sierra_lineage: Third-Party Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: Zeliard is a side-scrolling action role-playing game developed by Game
   Arts for the NEC PC-8801 in 1987 and published for MS-DOS in North America and
   Europe by Sierra On-Line in 1990.
@@ -20,7 +20,7 @@ composer: [Fumihito Kasatani, Nobuyuki Aoshima]
 ---
 # Zeliard
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -99,7 +99,7 @@ MobyGames user reviews call it "an impressive action adventure game from the mak
 
 **Aggregate Scores:**
 - **MobyGames:** 7.1 (Moby Score), 51% (Critics, 3 ratings), 3.7/5 (Players, 35 ratings)[^ref-2]
-- **MyAbandonware:** 4.68/5 (91 votes, as of November 2026)[^ref-6]
+- **MyAbandonware:** 4.69/5 (92 votes, as of December 2026)[^ref-6]
 - **Comma Eight Comma One:** 7/10[^ref-4]
 - **PixelatedArcade:** A[^ref-23]
 
@@ -115,7 +115,7 @@ The game was originally designed for the NEC PC-8801mkII SR. The main character 
 
 On a 1986 trip to Japan, Ken Williams acquired the rights to publish a DOS port of Game Arts' Thexder; in the following years Sierra also ported Fire Hawk: Thexder 2, Silpheed and Zeliard[^ref-3]. The DOS port was the first lead project at Sierra for [[Josh Mandel]][^ref-3], who is credited as producer of the English version[^ref-11]. After obtaining the PC-88 version, Sierra made considerable changes to the game engine[^ref-7], including changes that reduced the difficulty[^ref-3].
 
-The localization introduced notable changes: enemies give more experience points, the Alma:Gold exchange rates are more favorable, health regenerates by standing still, and the death penalty is less severe[^ref-3]. Most object and place names in the English version are Spanish: "Alma" means "soul", the caverns Malicia, Peligro and Madera mean malice, danger and wood, the town Bosque means forest, and the spell Espada means sword[^ref-21]. The DOS version dropped the digitized voices of the Japanese original, including the sound of falling rain and Felicia's scream in the introduction[^ref-2][^ref-7].
+The localization introduced notable changes: enemies give more experience points, the Alma:Gold exchange rates are more favorable, health regenerates by standing still, and the death penalty is less severe, though a character who dies now respawns in the first town rather than the last one visited[^ref-3]. Most object and place names in the English version are Spanish: "Alma" means "soul", the caverns Malicia, Peligro and Madera mean malice, danger and wood, the town Bosque means forest, and the spell Espada means sword[^ref-21]. The DOS version dropped the digitized voices of the Japanese original, including the sound of falling rain and Felicia's scream in the introduction[^ref-2][^ref-7].
 
 **Development Credits (DOS manual):**[^ref-11]
 - **Producer (Japanese version):** Mitsuhiro Mazda
