@@ -10,7 +10,7 @@ series: Team Fortress
 engine: GoldSrc
 protagonist: Various Classes
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: Team Fortress Classic is a class-based multiplayer first-person shooter
   developed by Valve and published by Sierra Studios in April 1999 as a free add-on
   for Half-Life, ported from the Quake Team Fortress mod by its original creators.
@@ -18,7 +18,7 @@ tags: [1990s, shooter, sierra, team-fortress]
 ---
 # Team Fortress Classic
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -66,7 +66,7 @@ Unlike most deathmatch games of its generation, players in Team Fortress Classic
 
 ### Puzzles and Mechanics
 
-Team Fortress Classic's core mechanics revolve around class-based teamwork and objective completion. Each of the nine playable classes offers distinct tactical opportunities:[^ref-14]
+Team Fortress Classic's core mechanics revolve around class-based teamwork and objective completion. Each of the nine classes, plus the escort-only Civilian, offers distinct tactical opportunities:[^ref-14]
 
 - **Scout:** Very fast with light armor, excellent for flag grabbing. Can unmask enemy spies and defuse detpacks on contact.[^ref-14]
 - **Sniper:** Medium speed with a powerful sniper rifle[^ref-15] whose shots must be charged to do maximum damage.[^ref-14] Best suited for defensive positions.[^ref-15]
@@ -91,14 +91,14 @@ At E3 1999 the Game Critics Awards for Best Action Game and Best Online Multipla
 
 ### Modern Assessment
 
-Modern retrospectives have been more divided. Writing for Rock, Paper, Shotgun, Graham Smith said TFC was "unfairly dumped in a bin called 'a team-based multiplayer shooter like Counter-Strike only messy and guff,'" but admitted, "I never ever joined a Team Fortress Classic server and had a good experience."[^ref-19][^ref-1] Steam users remain positive: as of November 2026, 86% of the 4,289 user reviews shown on the English-language store page are positive.[^ref-6]
+Modern retrospectives have been more divided. Writing for Rock, Paper, Shotgun, Graham Smith said TFC was "unfairly dumped in a bin called 'a team-based multiplayer shooter like Counter-Strike only messy and guff,'" but admitted, "I never ever joined a Team Fortress Classic server and had a good experience."[^ref-19][^ref-1] Steam users remain positive: as of December 2026, 86% of the 4,294 user reviews shown on the English-language store page are positive.[^ref-6]
 
 **Aggregate Scores:**
 - **GameRankings:** 85%[^ref-1]
 - **MobyGames Critics:** 87%[^ref-7]
-- **Steam User Reviews:** 86% positive (4,289 reviews, as of November 2026)[^ref-6]
-- **Metacritic User Score:** 7.2/10 (49 ratings)[^ref-22]
-- **IMDB:** 6.6/10 (112 ratings)[^ref-3]
+- **Steam User Reviews:** 86% positive (4,294 reviews, as of December 2026)[^ref-6]
+- **Metacritic User Score:** 7.2/10 (52 ratings, as of December 2026)[^ref-22]
+- **IMDB:** 6.7/10 (113 ratings, as of December 2026)[^ref-3]
 
 ## Development
 
@@ -179,7 +179,7 @@ The Cutting Room Floor documents numerous unused assets remaining in the game fi
 
 ### Technical Issues
 
-Steam updates have occasionally caused compatibility problems with the game. In October 2008, users of the Half-Life dedicated server reported that a Steam update replaced their liblist.gam file; one Team Fortress Classic server owner fixed the problem by restoring a backup of the file.[^ref-28]
+Steam updates have occasionally caused compatibility problems with the game. In October 2008, after a Steam update, a Team Fortress Classic server owner running AMX Mod X reported that the update had replaced his liblist.gam file, and fixed the problem by pointing the file back at the Metamod DLL.[^ref-28]
 
 A 2002 MobyGames user review noted that "if somebody on the server has a high ping the game will lag pretty bad."[^ref-44] The game's age means modern players may encounter compatibility challenges on contemporary systems.
 
@@ -205,7 +205,7 @@ Sierra Studios was the original publisher of Team Fortress Classic; Valve is the
 
 ### Sales and Commercial Impact
 
-Team Fortress Classic was initially distributed free to Half-Life owners.[^ref-10][^ref-43] In February 2001 the Puget Sound Business Journal reported that Valve's "Team Fortress" had sold 2.5 million copies.[^ref-47]
+Team Fortress Classic was initially distributed free to Half-Life owners.[^ref-10][^ref-43] In February 2001 the Puget Sound Business Journal listed "Team Fortress" among Valve's better-known titles, saying it "also sold 2.5 million copies"; the article does not say whether this meant Team Fortress Classic.[^ref-47]
 
 In April 2003 GameSpy named Team Fortress Classic alongside Counter-Strike, Day of Defeat and Natural Selection as the mods that kept Half-Life "the most played first-person shooter online."[^ref-46] The game still has a small player base on Steam: monthly average concurrent players ran between about 46 and 55 from October 2025 to September 2026, with an all-time peak of 210.[^ref-30]
 
@@ -221,7 +221,7 @@ Team Fortress Classic appeared in several Half-Life compilation packages:
 
 **Fortress Forever:** A Source engine mod inspired by Team Fortress Classic and QuakeWorld Team Fortress, developed by community volunteers since 2004 and released on September 13, 2007.[^ref-33][^ref-34] The mod features gameplay ranging from "fast-paced, competitive, and deep to absurd and chaotic."[^ref-33] At its tenth anniversary in 2017, the project counted 88 volunteer developers, 3,948 code commits and 7,860 asset commits.[^ref-34]
 
-**Team Fortress 2 Classified (formerly Team Fortress 2 Classic):** A mod for Team Fortress 2 by EMINOMA, first released in 2014, which brings back older series ideas such as the Civilian and VIP mode. A Steam open beta was announced for October 2025.[^ref-35] In December 2025 the team renamed it Team Fortress 2 Classified, citing new rules from Valve, and it was released on Steam on January 30, 2026.[^ref-48]
+**Team Fortress 2 Classified (formerly Team Fortress 2 Classic):** A mod for Team Fortress 2 by EMINOMA, first released in 2014, A Steam open beta was announced for October 2025.[^ref-35] In December 2025 the team renamed it Team Fortress 2 Classified, citing new rules from Valve, and set a Steam release date of January 30, 2026; its Steam page describes a Civilian class based on the legacy Team Fortress character and a VIP mode.[^ref-48]
 
 Speedrun.com carries a Team Fortress Classic leaderboard with a "Default maps" category, per-map "Any Class" categories, and four custom-map categories (Blue%, Red%, Green% and Yellow%), with a class option covering all ten classes. As of November 2026 it lists 26 verified runs by 7 players, the most recent dated September 9, 2024.[^ref-36]
 
@@ -268,7 +268,7 @@ Today, the Team Fortress Wiki notes, the game "is not very active": few servers 
 
 [^ref-1]: [Wikipedia – Team Fortress Classic](https://en.wikipedia.org/wiki/Team_Fortress_Classic) – release dates, awards, ratings, development history
 [^ref-2]: [Engadget – Valve's Strange History of Talent Acquisitions](https://www.engadget.com/valves-strange-history-of-talent-acquisitions--this-weeks-gaming-news-153020318.html) – Valve acquisition of Team Fortress developers
-[^ref-3]: [IMDB – Team Fortress Classic](https://www.imdb.com/title/tt5044604/) – user rating (6.6/10, 112 ratings, checked 2026-10-14)
+[^ref-3]: [IMDB – Team Fortress Classic](https://www.imdb.com/title/tt5044604/) – user rating (6.7/10, 113 ratings, as of December 2026)
 [^ref-4]: [GameSpot – Team Fortress Full Speed Ahead](http://www.gamespot.com/articles/team-fortress-full-speed-ahead/1100-2463316/) – Robin Walker and Scott Lynch quotes on building TF2 on Half-Life
 [^ref-5]: [Wikipedia – GoldSrc](https://en.wikipedia.org/wiki/GoldSrc) – GoldSrc as a heavily modified Quake engine; TFC developed primarily by two of the Quake Team Fortress developers
 [^ref-6]: [Steam Store – Team Fortress Classic](https://store.steampowered.com/app/20/Team_Fortress_Classic/) – system requirements, pricing, user reviews
@@ -287,13 +287,13 @@ Today, the Team Fortress Wiki notes, the game "is not very active": few servers 
 [^ref-19]: [Rock, Paper, Shotgun – Team Fortress Classic Was Rubbish](https://www.rockpapershotgun.com/team-fortress-classic-was-rubbish) – retrospective criticism, gameplay mechanics
 [^ref-20]: [Game Critics Awards – 1999 Winners](http://www.gamecriticsawards.com/1999winners.html) – E3 awards for Team Fortress
 [^ref-21]: [IGN – Team Fortress Classic Arrives Tomorrow (April 1999 news item)](http://www.ign.com/articles/1999/04/07/team-fortress-classic-arrivestomorrow) – release announcement, gameplay philosophy
-[^ref-22]: [Metacritic – Team Fortress Classic User Reviews](https://www.metacritic.com/game/team-fortress-classic/user-reviews/) – user score 7.2 from 49 ratings (checked 2026-10-14)
+[^ref-22]: [Metacritic – Team Fortress Classic User Reviews](https://www.metacritic.com/game/team-fortress-classic/user-reviews/) – user score 7.2 from 52 ratings (22 positive, 23 mixed, 7 negative; as of December 2026)
 [^ref-23]: [Shacknews – Threading the Needle: The Making of Quake Team Fortress](https://www.shacknews.com/article/103827/threading-the-needle-the-making-of-quake-team-fortress) – developer interviews, origins
 [^ref-24]: [Team Fortress Wiki – Team Fortress (Original)](https://wiki.teamfortress.com/wiki/Team_Fortress) – mod origins, version history, John Cook quote
 [^ref-25]: [Blue's News – Team Fortress Classic Release Date Changes](https://www.bluesnews.com/s/947/team-fortress-classic-release-date-changes) – delay announcement
 [^ref-26]: [PCGamingWiki – Team Fortress Classic](https://www.pcgamingwiki.com/wiki/Team_Fortress_Classic) – technical specifications, version info
-[^ref-28]: AlliedMods Forums – Steam Update Issues (forum archive, thread t-79403, October 2008; cited as text only) – liblist.gam file replaced during an update; a TFC server owner restored a backup
-[^ref-30]: [Steam Charts – Team Fortress Classic](https://steamcharts.com/app/20) – monthly average concurrent players and all-time peak (checked 2026-10-14)
+[^ref-28]: AlliedMods Forums – Steam Update Issues (forum archive, thread t-79403, October 2008; cited as text only) – liblist.gam file replaced during an update; the poster fixed it by pointing liblist.gam back at the Metamod DLL
+[^ref-30]: [Steam Charts – Team Fortress Classic](https://steamcharts.com/app/20) – monthly average concurrent players and all-time peak
 [^ref-31]: [MobyGames – Half-Life Platinum](https://www.mobygames.com/game/2727/half-life-platinum/) – compilation contents
 [^ref-32]: [MobyGames – Half-Life Platinum Collection](https://www.mobygames.com/game/6130/half-life-platinum-collection/) – expanded compilation
 [^ref-33]: [Steam Store – Fortress Forever](https://store.steampowered.com/app/253530/Fortress_Forever/) – Source mod details
@@ -310,7 +310,7 @@ Today, the Team Fortress Wiki notes, the game "is not very active": few servers 
 [^ref-45]: [Team Fortress Wiki – Demoman (Classic)](https://wiki.teamfortress.com/wiki/Demoman_(Classic)) – Demoman named Greg in the TF2 comic A Cold Day in Hell
 [^ref-46]: [GameSpy – Top Ten Half-Life Mods You Aren't Playing (April 20, 2003; archived)](https://web.archive.org/web/20040615020426/http://archive.gamespy.com/top10/april03/hlmods/) – Kevin Bowen; TFC among the mods keeping Half-Life the most played online FPS
 [^ref-47]: [Puget Sound Business Journal – Small Eastside video game firms plan new offerings (February 16, 2001; archived)](https://web.archive.org/web/20010219200627/http://seattle.bcentral.com/seattle/stories/2001/02/19/focus5.html) – "Team Fortress," which also sold 2.5 million copies
-[^ref-48]: [GamingOnLinux – Team Fortress 2 Classic becomes Team Fortress 2 Classified and arrives January 30 (December 9, 2025)](https://www.gamingonlinux.com/2025/12/team-fortress-2-classic-becomes-team-fortress-2-classified-and-arrives-january-30/) – rename and Steam release date
+[^ref-48]: [GamingOnLinux – Team Fortress 2 Classic becomes Team Fortress 2 Classified and arrives January 30 (December 9, 2025)](https://www.gamingonlinux.com/2025/12/team-fortress-2-classic-becomes-team-fortress-2-classified-and-arrives-january-30/) – rename, Steam release date, Civilian class and VIP mode
 [^ref-49]: [GameSpot – Team Fortress Classic Releases (1999)](https://www.gamespot.com/articles/team-fortress-classic-releases/1100-2451542/) – shipped with Half-Life 1.0.0.9 as an 18 MB download, alongside the final SDK
 [^ref-50]: [Steam Community – Team Fortress Classic: October 2, 2024 Update](https://steamcommunity.com/games/20/announcements/detail/4666382742856475397) – "Rebuilt for client and server for improved compatibility with the Half-Life 25th Anniversary Update"
 [^ref-51]: [Sierra Studios – Team Fortress Classic news (April 1999; archived)](https://web.archive.org/web/19990508090854/http://www.sierrastudios.com:80/games/tfclassic/news.html) – April 8, 1999 USA Today 4/4 score and quote; April 13, 1999 Gabe Newell Next Generation Online interview; Sierra Studios and Valve launch events
