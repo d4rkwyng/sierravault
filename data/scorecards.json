@@ -1,5 +1,20 @@
 {
  "pages": {
+  "Games/Monolith/2000 - No One Lives Forever.md": {
+   "corrections": 9,
+   "embarrassing_links": 0,
+   "page": "Games/Monolith/2000 - No One Lives Forever.md",
+   "refs_contradicts": 0,
+   "refs_now": 55,
+   "refs_partial": 7,
+   "refs_supports": 47,
+   "refs_total": 55,
+   "refs_unchecked": 1,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-no-one-lives-forever-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 2
+  },
   "Games/Pharaoh/2023 - Pharaoh - A New Era.md": {
    "corrections": 2,
    "embarrassing_links": 0,
@@ -118,6 +133,21 @@
    "reviewed": "2026-12-01",
    "unsupported_claims": 0
   },
+  "Games/Standalone/2001 - Arcanum.md": {
+   "corrections": 7,
+   "embarrassing_links": 0,
+   "page": "Games/Standalone/2001 - Arcanum.md",
+   "refs_contradicts": 0,
+   "refs_now": 52,
+   "refs_partial": 4,
+   "refs_supports": 48,
+   "refs_total": 52,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-arcanum-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 3
+  },
   "Games/Strategy/1995 - High Seas Trader.md": {
    "corrections": 2,
    "embarrassing_links": 0,
@@ -160,6 +190,21 @@
    "refs_unchecked": 0,
    "refs_unreachable": 0,
    "report": "reviews/2026-12-01-counter-strike-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 2
+  },
+  "Games/Valve/2001 - Half-Life - Blue Shift.md": {
+   "corrections": 6,
+   "embarrassing_links": 0,
+   "page": "Games/Valve/2001 - Half-Life - Blue Shift.md",
+   "refs_contradicts": 0,
+   "refs_now": 54,
+   "refs_partial": 7,
+   "refs_supports": 46,
+   "refs_total": 53,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-half-life-blue-shift-rolling-r2.md",
    "reviewed": "2026-12-01",
    "unsupported_claims": 2
   },
