@@ -22,7 +22,7 @@
     "components": {
       "SourceCheck": {
         "displayName": "Source Check",
-        "defaultPosition": "beforeBody",
+        "defaultPosition": "afterBody",
         "defaultPriority": 20
       }
     }

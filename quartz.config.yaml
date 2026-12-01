@@ -190,7 +190,7 @@ plugins:
   - source: ./plugins/source-check
     enabled: true
     layout:
-      position: beforeBody
+      position: afterBody
       priority: 20
       condition: not-index
   - source: github:quartz-community/content-meta

@@ -3,7 +3,7 @@ import { loadScorecards, indexBySlug, wantsSourceCheck, formatSourceCheck } from
 
 const css = `
 .source-check {
-  margin: 0 0 1rem 0;
+  margin: 1rem 0 0 0;
   color: var(--darkgray);
   font-size: 0.8rem;
 }
