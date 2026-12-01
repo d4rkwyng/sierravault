@@ -11,7 +11,7 @@ series: Thexder
 engine: null
 protagonist: Thexder (transforming robot)
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: Thexder is a transforming robot action game developed by Game Arts for
   the NEC PC-8801 in 1985 and published in North America by Sierra On-Line, which
   imported it from Japan and ported it to several computers.
@@ -19,7 +19,7 @@ tags: [1980s, sierra, thexder]
 ---
 # Thexder
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -67,6 +67,7 @@ Much of the game depends on switching between robot and jet forms to suit the te
 | The Games Machine #7 (Jun 1988) | 74% | Amiga[^ref-19] |
 | Commodore User (Jun 1988) | 3/10 | Amiga; Gary Whitta[^ref-18] |
 | ST Amiga Format #1 (Jul 1988) | 61% | Amiga; Andy Storer[^ref-18] |
+| Amiga User International Vol 2 No 7 (Jul 1988) | 4/10 | Amiga; Tony Horgan[^ref-51] |
 | Génération 4 (Summer 1988) | 79% | Amiga/Atari ST listing; Robert Franchi, Marc Djan[^ref-18] |
 | Your Amiga (Aug–Sep 1988) | 50% | Fred Reid[^ref-18] |
 | Amiga Computing (Aug 1988) | 30% | Mark Luckham[^ref-18] |
@@ -79,13 +80,13 @@ In its Spring 1988 newsletter, Sierra reported that Thexder had "already sold mo
 
 ### Modern Assessment
 
-As of February 2026, MobyGames listed a critics' average of 59% from 14 reviews and a player average of 3.7 out of 5 from 73 ratings; its API later returned a Moby Score of 6.9 from 76 votes[^ref-1]. A GameFAQs user review of the Apple II version gave it 4/10, saying "Nonsensical controls ruin what could have been a decent Transformers rip-off"[^ref-23].
+As of February 2026, MobyGames listed a critics' average of 59% from 14 reviews and a player average of 3.7 out of 5 from 73 ratings, and the site shows a Moby Score of 6.9 from 76 votes[^ref-1]. A GameFAQs user review of the Apple IIgs version gave it 4/10, saying "Nonsensical controls ruin what could have been a decent Transformers rip-off"[^ref-23].
 
 ## Development
 
 ### Origins
 
-Thexder was designed by two Game Arts developers, Hibiki Godai and Satoshi Uesaka[^ref-1][^ref-8]. In the 1985 interview they described three ideas behind the game: a transforming-robot game, a high-speed scrolling game and a "new type" game. Godai said the robot theme was chosen for its commercial appeal to elementary and middle school children, and that no PC-88 game had yet offered high-speed scrolling. Uesaka added that they had seen "a certain not-to-be-named transforming robot game and thought, 'that's not how you do it!!'", which was "another inspiration"[^ref-8]. The PC-8801mkIISR version came out in April 1985[^ref-1][^ref-11]. GameSpot reports that Takeshi Miyaji founded Game Arts in 1985 with his brother Yoichi Miyaji[^ref-44]. Sierra said the company started in a small garage, "by Miyaji and 6 employees", and that Thexder was its first product[^ref-39][^ref-25]. Japanese advertising billed Thexder as a "new type action game" with "超高速スクロールと美しいアニメーショングラフィックス" (ultra-high-speed scrolling and beautiful animation graphics)[^ref-11].
+Thexder was designed by two Game Arts developers, Hibiki Godai and Satoshi Uesaka[^ref-1][^ref-8]. In the 1985 interview they described three ideas behind the game: a transforming-robot game, a high-speed scrolling game and a "new type" game. Godai said the robot theme was chosen for its commercial appeal to elementary and middle school children, and that no PC-88 game had yet offered high-speed scrolling. Uesaka added that they had seen "a certain not-to-be-named transforming robot game and thought, 'that's not how you do it!!'", which was "another inspiration"[^ref-8]. IGN's Travis Fahs reports that Thexder's programmer "credited Major Havoc as his inspiration"[^ref-45]. The PC-8801mkIISR version came out in April 1985[^ref-1][^ref-11]. GameSpot reports that Takeshi Miyaji founded Game Arts in 1985 with his brother Yoichi Miyaji[^ref-44]. Sierra said the company started in a small garage, "by Miyaji and 6 employees", and that Thexder was its first product[^ref-39][^ref-25]. Japanese advertising billed Thexder as a "new type action game" with "超高速スクロールと美しいアニメーショングラフィックス" (ultra-high-speed scrolling and beautiful animation graphics)[^ref-11].
 
 Extra Lives, citing Sierra's Tenth Anniversary catalog, says Ken Williams found Thexder on a 1986 trip to Japan. He was "politely shooed out of three Japanese computer stores" for spending too much time playing it, and he bought an NEC PC-88 and a copy of the game to take home[^ref-6]. Sierra's accounts of the US release date disagree. The 1990 *Sierra News Magazine* says Thexder "debuted in U.S. computer stores just in time for Christmas 1986"[^ref-39] (the same issue elsewhere says Sierra "released in the U.S. in 1987" and that it was "imported and released for U.S. gamers by Sierra in 1987"[^ref-39]), and the *Fire Hawk* box says "In 1986, Sierra released the original Thexder"[^ref-48]. Ken Williams's Spring 1988 newsletter article, written closer to the event, says Thexder "was released in September of 1987"[^ref-41]. MobyGames dates the Apple IIgs release to September 1987 and the DOS release to October 1987[^ref-1]. Sierra's port from the NEC machine to the IBM PC "required a major rewrite"[^ref-41].
 
@@ -93,11 +94,11 @@ Extra Lives, citing Sierra's Tenth Anniversary catalog, says Ken Williams found 
 
 Godai said development took "about two months", and Uesaka said that one of those months "was just spent brainstorming"[^ref-8]. Asked about his hours, Godai said: "when I'm into it, I'm fine working three days straight without sleep"[^ref-8]. Uesaka said that "Thexder himself has 48 animation patterns, and the 72 different enemies are also animated". He also built a balsa-wood model to check that the transformation animation worked[^ref-8]. In a 2022 Game Watch interview, excerpted on the same page, Uesaka said none of Game Arts' founding members could draw, so he did all of Thexder's design "from the concept sketches to the pixel art". He had never drawn mecha before, so he bought and built many plastic model kits, taking notes and using them as reference[^ref-8]. The PC-8801 version advertised "15 frames per second" high-speed eight-directional scrolling (毎秒15枚の高速8方向スクロール)[^ref-11].
 
-Hibiki Godai (the pen name of programmer Kohei Ikeda) composed the opening theme. The ending and game-over music is Beethoven's "Moonlight Sonata"[^ref-11], although MobyGames trivia instead says the title theme was "Beethoven's Moonlight Sonata"[^ref-1]. Both "THEXDER" and "Moonlight Sonata" appear on Game Arts' 1985 cassette *MICOM GAME MUSIC VOL.1*, which credits Godai as composer and arranger[^ref-26]. One player later wrote: "I still hear Moonlight Sonata in my head to this day from all the times I died playing this game"[^ref-27].
+Hibiki Godai (the pen name of programmer Kohei Ikeda) composed the opening theme[^ref-11][^ref-1]. The ending and game-over music is Beethoven's "Moonlight Sonata"[^ref-11], although MobyGames trivia instead says the title theme was "Beethoven's Moonlight Sonata"[^ref-1]. Both "THEXDER" and "Moonlight Sonata" appear on Game Arts' 1985 cassette *MICOM GAME MUSIC VOL.1*, which credits Godai as composer and arranger[^ref-26]. One player later wrote: "I still hear Moonlight Sonata in my head to this day from all the times I died playing this game"[^ref-27].
 
 ### Technical Achievements
 
-Compute! noted that, "according to Sierra On-Line", Thexder was "the first game to support IBM PS/2's MCGA color mode"[^ref-20]. Square Enix's page for the 2009 remake recalls the original's "smooth animation and high-speed scrolling"[^ref-29]. The DOS version uses 640×200 EGA graphics with dithering to simulate 64 colours[^ref-46]. It supports CGA, EGA, MCGA and Tandy/PCjr video modes[^ref-47], and three-channel sound on PCjr and Tandy hardware[^ref-31].
+Compute! noted that, "according to Sierra On-Line", Thexder was "the first game to support IBM PS/2's MCGA color mode"[^ref-20]. Square Enix's page for the 2009 remake recalls the original's "smooth animation and high-speed scrolling"[^ref-29]. The DOS version uses 640×200 EGA graphics with dithering to simulate 64 colours[^ref-46]. It supports CGA, EGA, MCGA and Tandy/PCjr video modes[^ref-47], and three-channel sound on PCjr and Tandy hardware[^ref-31]. MobyGames trivia says that because the game used a tile-based playfield, only the tiles that changed needed to be redrawn, giving scrolling that was "quick, even for a 4.77MHz machine"[^ref-46].
 
 **Platform Releases:**[^ref-1]
 
@@ -107,7 +108,7 @@ Compute! noted that, "according to Sierra On-Line", Thexder was "the first game 
 | PC-8001 | June 1985 | Game Arts |
 | Sharp X1 | August 1985 | Square |
 | FM-7 | October 1985 | Game Arts |
-| Famicom | 19 December 1985 | Square (ported by Bits Laboratory)[^ref-36] |
+| Famicom | 19 December 1985 | Square[^ref-36] (ported by Bits Laboratory[^ref-1]) |
 | Sharp MZ-2500 | March 1986 | Game Arts |
 | PC-9801 | April 1986 | Game Arts |
 | MSX | 1986 | Game Arts (ported by Compile) |
@@ -118,6 +119,7 @@ Compute! noted that, "according to Sierra On-Line", Thexder was "the first game 
 | TRS-80 Color Computer 3 | 1988 | Sierra On-Line (ported by Synergistic Software)[^ref-1] |
 | Macintosh | 1990 | Sierra On-Line |
 | Nintendo Switch | 26 October 2023 | D4 Enterprise (EGG Console)[^ref-4] |
+| Nintendo Switch (MSX edition) | 19 November 2026 | D4 Enterprise (EGG Console)[^ref-49] |
 
 An Atari ST version is not listed by MobyGames or StrategyWiki[^ref-1][^ref-9].
 
@@ -127,13 +129,18 @@ In the same 2022 interview, Uesaka said there was once talk of making "Thexder 3
 
 Thexder was followed by *Fire Hawk: Thexder The Second Contact* (1989)[^ref-32], *Thexder 95* (1995)[^ref-33] and the remake *Thexder Neo*, released for PSP in 2009 and PlayStation 3 in 2010[^ref-34]. Square licensed the game for its Famicom conversion[^ref-38][^ref-36], and Sierra On-Line handled the North American releases on several home computers[^ref-1]. In 1990 Sierra announced a long-term alliance with Game Arts, under which it would convert and distribute all Game Arts products in the U.S. and Europe[^ref-39].
 
-D4 Enterprise re-released the PC-8801mkIISR version on Nintendo Switch through its EGG Console line in October 2023[^ref-37][^ref-4].
+D4 Enterprise re-released the PC-8801mkIISR version on Nintendo Switch through its EGG Console line in October 2023[^ref-37][^ref-4]. A second EGG Console edition, EGGCONSOLE THEXDER MSX, based on Game Arts' 1986 MSX release, followed on Nintendo Switch on 19 November 2026[^ref-49].
+
+### Collections
+
+MobyGames lists Thexder as included in the Sierra Value Pack (1988), Disc Station Special 4: Autumn Edition (1989) and Action Five (1992)[^ref-1]. One owner's account describes the Sierra Value Pack as containing Thexder, Helicopter Simulator and Space Quest II[^ref-50].
 
 ## Downloads
 
 **Purchase / Digital Stores**
 - Not currently available on GOG or Steam
 - [Nintendo eShop (Switch)](https://www.nintendo.com/us/store/products/eggconsole-thexder-pc-8801mkiisr-switch/)
+- [Nintendo eShop (Switch, MSX edition)](https://www.nintendo.com/us/store/products/eggconsole-thexder-msx-switch/)
 
 ## See Also
 
@@ -157,7 +164,7 @@ D4 Enterprise re-released the PC-8801mkIISR version on Nintendo Switch through i
 [^ref-18]: [Amiga Magazine Rack – Thexder review list](https://amr.abime.net/review_17838) – ST Amiga Format review page with list of Amiga reviews and scores
 [^ref-19]: [Amiga Magazine Rack – The Games Machine 7](https://amr.abime.net/review_22769) – The Games Machine review, 74%
 [^ref-20]: [Compute! #94, March 1988, p. 21 – Thexder (James V. Trunzo)](https://www.atarimagazines.com/compute/issue94/P21_1_REVIEWS_THEXDER.php) – "first true arcade game for the Apple IIGS", "excellent play value for your dollar", Sierra's MCGA claim
-[^ref-23]: [GameFAQs – user review](https://gamefaqs.gamespot.com/nes/578267-thexder/reviews/150441) – Apple II version, 4/10
+[^ref-23]: [GameFAQs – user review](https://gamefaqs.gamespot.com/nes/578267-thexder/reviews/150441) – Apple IIgs version ("the 1988 Apple II GS version I played"), 4/10
 [^ref-25]: [MobyGames – Game Arts](https://www.mobygames.com/company/29/game-arts-co-ltd/) – company founded March 1985, beginning with Thexder
 [^ref-26]: [VGMdb – MICOM GAME MUSIC VOL.1](https://vgmdb.net/album/146078) – 1985 Game Arts cassette; Hibiki Godai composer/arranger
 [^ref-27]: [GOG Wishlist – Thexder](https://www.gog.com/wishlist/games/thexder) – user comment, December 2012
@@ -180,3 +187,6 @@ D4 Enterprise re-released the PC-8801mkIISR version on Nintendo Switch through i
 [^ref-46]: [MobyGames – Thexder trivia](https://www.mobygames.com/game/49/thexder/trivia/) – 640x200 EGA dithering to simulate 64 colours
 [^ref-47]: [MobyGames – Thexder specs](https://www.mobygames.com/game/49/thexder/specs/) – DOS video modes CGA, EGA, MCGA, Tandy/PCjr
 [^ref-48]: [Fire Hawk: Thexder – The Second Encounter, DOS box back (1990), via MobyGames](https://cdn.mobygames.com/covers/3958178-fire-hawk-thexder-the-second-contact-dos-back-cover.jpg) – "In 1986, Sierra released the original Thexder"; "over one million units sold worldwide"
+[^ref-49]: [Nintendo eShop – EGGCONSOLE THEXDER MSX](https://www.nintendo.com/us/store/products/eggconsole-thexder-msx-switch/) – D4 Enterprise; release date November 19, 2026; "Originally released by Game Arts in 1986"
+[^ref-50]: [Steve's Blog – Sierra AGI: 68k Macintosh and Sierra AGI games (2019)](https://www.savagetaylor.com/2019/12/15/68k-macintosh-and-sierra-agi-games/) – "the Sierra Value Pack with Thexder, Helicopter Simulator, and Space Quest II"
+[^ref-51]: [Amiga Magazine Rack – AUI Vol 2 No 7 review](https://amr.abime.net/review_25747) – Amiga User International, July 1988, Tony Horgan, 4/10
