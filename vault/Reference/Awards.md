@@ -1,14 +1,14 @@
 ---
 title: "Awards"
 type: reference
-last_updated: "2026-11-12"
+last_updated: "2026-12-01"
 description: "Verified industry awards and honours for Sierra On-Line games and creators: Computer Gaming World awards and Hall of Fame, SPA Excellence in Software Awards, Interactive Achievement / DICE Awards, BAFTA nominations, the World Video Game Hall of Fame, The Game Awards, GDCA, the AGS Awards, the Gerald Lawson Award and the Adventure Game Hall of Fame."
 tags: [reference, awards, recognition, hall-of-fame]
 ---
 
 # Awards
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -52,7 +52,7 @@ The Academy of Interactive Arts & Sciences' Interactive Achievement Awards (late
 
 ## Computer Gaming World Awards
 
-*Computer Gaming World* ran annual Game of the Year awards (renamed the Premier Awards in 1994)[^ref-cgw-119] and kept a reader-driven Hall of Fame. Sierra won the adventure category in the 1990 and 1991 awards and shared it in 1994, and took the overall Game of the Year in 1996 and 1999 (the latter with the Sierra-published Half-Life); it also won repeatedly in sports, simulation and role-playing through its Dynamix studio.
+*Computer Gaming World* ran annual Game of the Year awards (renamed the Premier Awards in 1994)[^ref-cgw-119] and kept a Hall of Fame. Sierra won the adventure category in the 1990 and 1991 awards and shared it in 1994, and took the overall Game of the Year in 1996 and 1999 (the latter with the Sierra-published Half-Life); it also won repeatedly in sports, simulation and role-playing through its Dynamix studio.
 
 ### CGW Game of the Year / Premier Awards
 
@@ -142,7 +142,7 @@ The Software Publishers Association presented its Excellence in Software Awards 
 
 ### Adventure Gamers Top 100 (2011)
 
-Adventure Gamers' 2011 list of the 100 best adventure games, as reproduced by Kotaku, ranked *Gabriel Knight: The Beast Within* #3, *King's Quest VI* #13 and *Gabriel Knight: Sins of the Fathers* #16.[^ref-kotaku-ag100]
+Adventure Gamers' list of the 100 best adventure games, as reproduced by Kotaku in January 2012, ranked *Gabriel Knight: The Beast Within* #3, *King's Quest VI* #13 and *Gabriel Knight: Sins of the Fathers* #16.[^ref-kotaku-ag100]
 
 ### CGW retrospective rankings
 
@@ -183,7 +183,7 @@ Several primary documents are useful for verifying specific award claims:
 
 ## References
 
-[^ref-strong]: [The Strong Museum of Play](https://www.museumofplay.org) — Hall of Fame inductions
+[^ref-strong]: [The Strong Museum of Play — World Video Game Hall of Fame: Inducted Games](https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/) — Hall of Fame inductions
 [^ref-strong-criteria]: [Wikipedia — World Video Game Hall of Fame](https://en.wikipedia.org/wiki/World_Video_Game_Hall_of_Fame) — Four eligibility criteria; inductee and finalist lists by year (King's Quest finalist 2018, inducted 2020)
 [^ref-strong-half-life]: [Wikipedia — World Video Game Hall of Fame](https://en.wikipedia.org/wiki/World_Video_Game_Hall_of_Fame) — Half-Life listed as a 2018 and 2019 finalist; not among inductees
 [^ref-iaa-2]: [Wikipedia — 2nd Annual Interactive Achievement Awards](https://en.wikipedia.org/wiki/2nd_Annual_Interactive_Achievement_Awards) — May 13, 1999: Half-Life won Computer Game of the Year and PC Action Game of the Year; KQ: Mask of Eternity nominated for PC Adventure and Character or Story
