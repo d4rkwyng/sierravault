@@ -10,13 +10,13 @@ series: Phantasmagoria
 engine: SCI32
 protagonist: Curtis Craig
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: "Phantasmagoria: A Puzzle of Flesh is a 1996 psychological horror adventure game from Sierra On-Line, designed by Lorelei Shannon. It shares only its name with Roberta Williams' 1995 game Phantasmagoria."
 tags: [1990s, adventure, phantasmagoria, sci, sierra]
 ---
 # Phantasmagoria: A Puzzle of Flesh
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -51,9 +51,9 @@ The game follows Sierra's traditional chapter-by-chapter structure, divided into
 
 ### Structure and Progression
 
-The game spans five chapters[^ref-23]. Players progress through the story by triggering specific plot events and completing mostly simple puzzles[^ref-33], though Adventure Classic Gaming found some of them, such as the alien circuit board puzzle, "simply illogical"[^ref-24]. The therapy sessions with Dr. Harburg serve as a unique gameplay element where inventory objects are used to bring up discussion topics, providing backstory and character development[^ref-25].
+The game spans five chapters[^ref-23]. Players progress through the story by triggering specific plot events and completing mostly simple puzzles[^ref-33], though Adventure Classic Gaming found some of them, such as the alien circuit board puzzle, "simply illogical"[^ref-24]. In the sessions with Dr. Harburg, the player shows her inventory objects to bring up topics of conversation[^ref-25]; Game Revolution describes conversations as either "something scripted for the current plot point" or a case where "you suggest a topic using an inventory item"[^ref-86].
 
-Much of the game's running time is spent watching video rather than playing; Adventure Gamers noted that "a good share" of its length "will be spent watching the videos rather than actually playing"[^ref-26]. The game includes multiple possible endings based on player choices, though the overall story arc remains largely fixed[^ref-27]. Easter eggs are scattered throughout the game, with a total of 480 possible Easter Egg points that can be discovered through exploration[^ref-28].
+Much of the game's running time is spent watching video rather than playing; Adventure Gamers noted that "a good share" of its length "will be spent watching the videos rather than actually playing"[^ref-26]. The game has two endings, between which the player chooses at the close[^ref-1][^ref-40][^ref-27]. Easter eggs are scattered throughout the game, with a total of 480 possible Easter Egg points that can be discovered through exploration[^ref-28].
 
 ### Puzzles and Mechanics
 
@@ -65,13 +65,15 @@ The inventory is kept along the bottom of the screen, and Adventure Gamers found
 
 ### Contemporary Reviews
 
-Phantasmagoria: A Puzzle of Flesh received largely negative reviews from critics. In a review published in 2000, GameSpot gave the game a harsh 3.7/10, with reviewer Ron Dulin stating, "As the credits rolled, all I felt was regret—regret that I had spent a good chunk of my life in this ugly world, with annoying, unappealing characters and their silly problems"[^ref-35]. The review particularly criticized the story quality, noting that "technical achievements don't amount to much when it seems like the story was written for the Halloween issue of a junior high school newspaper"[^ref-36].
+Phantasmagoria: A Puzzle of Flesh received largely negative reviews from critics. In a review published in 2000, GameSpot gave the game a harsh 3.7/10, with reviewer Ron Dulin stating, "As the credits rolled, all I felt was regret - regret that I had spent a good chunk of my life in this ugly world, with annoying, unappealing characters and their silly problems"[^ref-35]. The review particularly criticized the story quality, noting that "technical achievements don't amount to much when it seems like the story was written for the Halloween issue of a junior high school newspaper"[^ref-36].
+
+In the March 1997 issue of Computer Gaming World, Petra Schlunk wrote that "if one can grace this morally reprehensible product with such happy terms as 'play' and 'game,' is extremely unpleasant," and closed: "You have been duly warned."[^ref-78]
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | GameSpot | 3.7/10 | Harsh criticism of story and characters[^ref-35] |
 | GameRankings | 55.88% | Aggregate score[^ref-37] |
-| Computer Gaming World | 1.5/5 | Petra Schlunk, March 1997[^ref-37][^ref-78] |
+| Computer Gaming World | 1.5/5 | Petra Schlunk, March 1997; "You have been duly warned"[^ref-37][^ref-78] |
 | PC Games | C+ | Peter Olafson[^ref-38] |
 | Game Revolution | C- | Described as "short and meaningless"[^ref-39] |
 | Adventure Classic Gaming | 2/5 | Called it a "failed effort"[^ref-40] |
@@ -138,7 +140,8 @@ The video files were stored as DUK (Duck) movies, played in 16-bit color under W
 | Original | November 26, 1996 | DOS/Windows | North American release; November 26 per CNET Gamecenter, Wikipedia and PCGamingWiki[^ref-66][^ref-1][^ref-62]. GameSpot and the Sierra Chest give November 30, 1996[^ref-35][^ref-13]; GOG's store page gives December 3, 1996[^ref-82] |
 | French and German | After the US release | PC | Re-dubbed French and German versions were made after the US release (Sierra Chest)[^ref-13]. Wikipedia lists the European release as 1997[^ref-1]; German Wikipedia says the German version appeared in autumn 1996[^ref-83] |
 | Mac CD | Mid-February 1997 (planned) | Macintosh | Sierra's December 1996 page listed a Macintosh CD as "available mid-February 1997"; MobyGames records only DOS and Windows releases[^ref-69][^ref-9] |
-| GOG | March 2, 2010 | Windows (ScummVM) | Digital release; PCGamingWiki gives March 2, 2010 for the Windows (ScummVM) release[^ref-62] |
+| GOG | March 2, 2010 | Windows | Digital release; PCGamingWiki's release-date table gives March 2, 2010, under its own label "Windows (ScummVM)", and cites a GOG.com new-release post[^ref-62] |
+| Steam | August 29, 2016 | Windows | Digital release published by Activision, sold as Phantasmagoria 2: A Puzzle of Flesh; Steam's store data gives August 29, 2016, while the store page itself displays December 3, 1996 as the release date[^ref-87][^ref-88] |
 
 ## Legacy
 
@@ -154,7 +157,7 @@ The Sierra Chest lists the game as also included in the compilation Phantasmagor
 
 **Purchase / Digital Stores**
 - [GOG](https://www.gog.com/en/game/phantasmagoria_2) - Digital release (sold as Phantasmagoria 2: A Puzzle of Flesh); powered by ScummVM as of November 2026[^ref-82]
-- [Steam](https://store.steampowered.com/app/501970/) - Digital release (sold as Phantasmagoria 2: A Puzzle of Flesh)
+- [Steam](https://store.steampowered.com/app/501970/) - Digital release (sold as Phantasmagoria 2: A Puzzle of Flesh)[^ref-88]
 
 ## See Also
 
@@ -185,9 +188,9 @@ The Sierra Chest lists the game as also included in the compilation Phantasmagor
 [^ref-22]: http://www.adventureclassicgaming.com/index.php/site/reviews/11/ - Gameplay criticism and movie comparison
 [^ref-23]: https://gamefaqs.gamespot.com/pc/198286-phantasmagoria-a-puzzle-of-flesh/faqs/2194 - Chapter structure from complete walkthrough
 [^ref-24]: http://www.adventureclassicgaming.com/index.php/site/reviews/11/ - "Some puzzles, such as the alien circuit board puzzle, are simply illogical"
-[^ref-25]: https://www.justadventure.com/walkthrough/phantasmagoria2/ - Therapy session mechanics description
+[^ref-25]: https://www.justadventure.com/walkthrough/phantasmagoria2/ - Walkthrough steps in Dr. Harburg's office: "Show Dr. Harburg both photos. Show Dr. Harburg postcard from Therese. Show Dr. Harburg the folder."
 [^ref-26]: https://web.archive.org/web/20120625140629/http://www.adventuregamers.com/articles/view/18190 - Adventure Gamers review (2008, archived): length and time spent watching video
-[^ref-27]: https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/PhantasmagoriaAPuzzleOfFlesh - Multiple endings information
+[^ref-27]: https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/PhantasmagoriaAPuzzleOfFlesh - Endings: "Whichever way you choose at the end, things turn out glum."
 [^ref-28]: https://sierrachest.com/index.php?a=games&id=41&title=phantasmagoria-2&fld=eggs - Easter egg documentation and point system
 [^ref-29]: https://www.gamespot.com/reviews/phantasmagoria-2-a-puzzle-of-flesh-review/1900-2545835/ - Puzzle design criticism
 [^ref-30]: https://web.archive.org/web/19970711131644/http://www.pcgames.com/reviews/adventure/phant.html - Specific puzzle criticism example
@@ -232,11 +235,14 @@ The Sierra Chest lists the game as also included in the compilation Phantasmagor
 [^ref-74]: https://en.wikipedia.org/wiki/Phantasmagoria:_A_Puzzle_of_Flesh - Phantasmagoria 3 plans and cancellation
 [^ref-75]: https://glaad.org/commemorating-piece-lgbtq-gaming-history-phantasmagoria-puzzle-flesh/ - Renewed popularity and cult following
 [^ref-77]: https://en.wikipedia.org/wiki/Phantasmagoria:_A_Puzzle_of_Flesh - Regional censorship; banned in Singapore, heavily censored in Australia
-[^ref-78]: https://archive.org/download/Computer_Gaming_World_Issue_152/Computer_Gaming_World_Issue_152_djvu.txt - Computer Gaming World #152 (March 1997), p. 86, review by Petra Schlunk: 1.5-star rating (checked on the page image) and spec-box system requirements
+[^ref-78]: https://archive.org/details/Computer_Gaming_World_Issue_152 - Computer Gaming World #152 (March 1997), pp. 86-88, review by Petra Schlunk: 1.5-star rating and spec-box system requirements (p. 86); "morally reprehensible product" and "You have been duly warned" (p. 88)
 [^ref-79]: https://www.refused-classification.com/censorship/game/precensored/#phantasmagoria-a-puzzle-of-flesh - Australian classification history
 [^ref-80]: https://www.adventure-treff.de/interviews/11802-lorelei-shannon - Adventure-Treff interview with Lorelei Shannon (2011): several designers wrote Phantasmagoria II proposals; "My proposal was more urban horror"; "I was given my own project, Phantasmagoria 2"
 [^ref-81]: https://web.archive.org/web/20231012171315/https://www.mobygames.com/game/1216/phantasmagoria-a-puzzle-of-flesh/credits/dos/ - MobyGames DOS credits (Wayback, October 12, 2023): "Project Manager Tammy Dargan"
-[^ref-82]: https://www.gog.com/en/game/phantasmagoria_2 - GOG store page (checked November 12, 2026): "This game is powered by ScummVM"; release date listed as 1996-12-03
+[^ref-82]: https://www.gog.com/en/game/phantasmagoria_2 - GOG store page: "This game is powered by ScummVM"; release date listed as 1996-12-03
 [^ref-83]: https://de.wikipedia.org/wiki/Phantasmagoria:_A_Puzzle_of_Flesh - German Wikipedia: indexed "Von März 1998 bis Februar 2023" despite USK 18; German and American versions uncut, British version spared; five CDs; German version autumn 1996
 [^ref-84]: https://web.archive.org/web/20101126155915/http://anthonylarme.tripod.com/phantas/p2intls.html - Lorelei Shannon email interview, conducted January to August 1997 (Wayback copy of a fan site): "I was the first"; script originally "five hundred pages", "a little over two hundred" shot; "There was no plan to ship on 7 CDs"
 [^ref-85]: https://web.archive.org/web/20221202035600/https://www.mobygames.com/developer/sheet/view/developerId,3683/ - MobyGames Andy Hoyos credit sheet (Wayback, December 2022): Phantasmagoria: A Puzzle of Flesh, "Director" and "Creature Design"
+[^ref-86]: https://web.archive.org/web/19971022230858/http://www.game-revolution.com/games/pc/p2.htm - Game Revolution review: "you suggest a topic using an inventory item"; a button is needed "to initiate a certain topic of conversation" at the psychiatrist's office
+[^ref-87]: https://store.steampowered.com/api/appdetails?appids=501970&cc=us&l=english - Steam store data: "Phantasmagoria 2: A Puzzle of Flesh", release date "Aug 29, 2016", publisher Activision, Windows
+[^ref-88]: https://store.steampowered.com/app/501970/ - Steam store page: Phantasmagoria 2: A Puzzle of Flesh, publisher Activision, release date displayed as "Dec 3, 1996"
