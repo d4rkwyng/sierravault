@@ -1,13 +1,13 @@
 ---
 title: "Projects in Progress"
 type: guide
-last_updated: "2026-11-12"
+last_updated: "2026-12-01"
 ---
 # Projects in Progress
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
-Sierra-affiliated games currently in development or recently updated. Statuses checked November 11, 2026.
+Sierra-affiliated games currently in development or recently updated. Statuses checked December 1, 2026.
 
 ## At a Glance
 
@@ -76,7 +76,7 @@ Sierra-affiliated games currently in development or recently updated. Statuses c
 - **Page:** [[TBD - King's Quest IV Remake (Infamous Adventures)]]
 - **Series:** Remake of [[1988 - King's Quest IV - The Perils of Rosella|KQ4]]
 - **Team:** [[Infamous Adventures]] (coordinated via [[Infamous Quests]] Patreon)
-- **Status:** Unverified, as of Jan 2026; no public mention since (checked Oct 26, 2026). The only source for recent activity is a patron-only post. No release date announced. Separate from DrSlash's [[2021 - King's Quest IV Retold|KQ4 Retold]] and Magic Quest Entertainment's VGA + Talkie version of it.
+- **Status:** Unverified, as of Jan 2026; no public mention since (as of December 2026). The only source for recent activity is a patron-only post. No release date announced. Separate from DrSlash's [[2021 - King's Quest IV Retold|KQ4 Retold]] and Magic Quest Entertainment's VGA + Talkie version of it.
 - **Latest:** (Jan 2026) [Patreon "Small Development Update"](https://www.patreon.com/posts/small-update-147963671) is patron-only, so its contents can't be publicly checked. No public Infamous Quests post since has named the remake.
 - **Follow:** [Patreon](https://www.patreon.com/InfamousQuests)
 
@@ -134,7 +134,7 @@ Sierra-affiliated games currently in development or recently updated. Statuses c
 - **Page:** [[2021 - King's Quest IV Retold]]
 - **Series:** Remake of [[1988 - King's Quest IV - The Perils of Rosella|KQ4]]
 - **Team:** Jorge Pecador / Magic Quest Entertainment
-- **Released:** (Nov 29, 2025) [AGS Forums announcement](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/): "a new version of King's Quest IV Retold patched with 256 colored graphics and voices," made "by courtesy of Dr Slash, the author of King's Quest IV Retold". Standalone; separate from the Infamous Adventures project. Thread first post last edited Nov 7, 2026 (reason given: "Adding download links and additional content").
+- **Released:** (Nov 29, 2025) [AGS Forums announcement](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/): "a new version of King's Quest IV Retold patched with 256 colored graphics and voices," made "by courtesy of Dr Slash, the author of King's Quest IV Retold". Standalone; separate from the Infamous Adventures project. Thread first post last edited Nov 21, 2026 (reason given: "Adding download links and additional content").
 
 ---
 
