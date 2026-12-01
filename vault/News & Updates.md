@@ -1,11 +1,11 @@
 ---
 title: "News & Updates"
 type: guide
-last_updated: "2026-11-30"
+last_updated: "2026-12-01"
 ---
 # 📰 News & Updates
 
-<small style="color: gray">Last updated: November 30, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 Latest releases, updates, and announcements for Sierra games and fan projects.
 
@@ -18,15 +18,16 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 >
 > [BackerKit update "Re-animating the History of Sierra On-Line!"](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates)
 
-> [!example] October 2026
-> - **Oct 31** — Craig Harman of Point and Click Studios released *Sierra Quest*, a free, unofficial fan-made adventure for Windows, macOS and Linux (date per the developer). Roger Wilco and King Graham travel through Sierra's worlds; Laura Bow, Sonny Bonds and others appear. About 5–6 hours of play. Adventure Game Hotspot notes that it reuses "background artwork, animations, and music ripped directly from Sierra's games." — [Developer post (Oct 31)](https://pointandclick.studio/news/sierra-quest-is-finally-here) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7741/sierra-quest-lands-as-a-free-downloadable-adventure)
-> - **Oct 11** — ScummVM 2026.4.0 "Never-slop" released on the project's 25th anniversary; no Sierra titles among its newly supported games — [Announcement](https://www.scummvm.org/news/20261011/)
-> - **Oct 2–4** — [[Infamous Quests]] announced a booth at RetroGameCon in Syracuse ("RetroGameCon in Syracuse is this weekend and we have a booth!"); SierraVault has found no post-show source confirming attendance. [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] remains unreleased — [Bluesky (Sep 28)](https://bsky.app/profile/infamousquests.bsky.social/post/3mwlj77fgcs2r)
+> [!example] Sierra Quest — Free Fan-Made Crossover Released
+> **October 31, 2026** — Craig Harman of Point and Click Studios released *Sierra Quest*, a free, unofficial fan-made adventure for Windows, macOS and Linux (date per the developer). Roger Wilco and King Graham travel through Sierra's worlds; Laura Bow, Sonny Bonds and others appear. About 5–6 hours of play. Adventure Game Hotspot notes that it reuses "background artwork, animations, and music ripped directly from Sierra's games." — [Developer post (Oct 31)](https://pointandclick.studio/news/sierra-quest-is-finally-here) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7741/sierra-quest-lands-as-a-free-downloadable-adventure)
 
 > [!tip] New Space Quest — Guillotine Games / MMMera, Inc.
 > **October 12, 2026** — MMMera, Inc. announced a new, original [[Space Quest Series|Space Quest]], developed by Guillotine Games for PC via Steam. The first teaser had premiered October 11 at Portland Retro Gaming Expo, with voice work by [[Josh Mandel]]. The player character is a new hero, Mayday McCoy, not Roger Wilco. Steam lists the release as "Coming soon" as of November 30, 2026; Adventure Game Hotspot lists 2027. Gamesfinity notes that the announcement does not name series creators [[Mark Crowe]] or [[Scott Murphy]]. The Steam page discloses that "Some marketing and key art was created with AI assistance."
 >
 > [Gamesfinity (Oct 13)](https://www.gamesfinity.com/news/space-quest-new-game-announced/) · [Proven Gamer (Oct 13)](https://provengamer.com/2026/10/13/space-quest-is-back-roger-wilco-returns-in-a-brand-new-adventure/) · [Steam](https://store.steampowered.com/app/5361810/Space_Quest/) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) · [Games Press release (Wayback, Oct 14)](https://web.archive.org/web/20261014072236/https://www.gamespress.com/MMMera-Inc-Announces-Federal-SPACE-QUEST-Trademark-Registration-and-Fi)
+
+> [!example] ScummVM 2026.4.0 "Never-slop"
+> **October 11, 2026** — ScummVM 2026.4.0 "Never-slop" released on the project's 25th anniversary; no Sierra titles among its newly supported games — [Announcement](https://www.scummvm.org/news/20261011/)
 
 > [!note] Wet Dreams Games Delisted from Steam and GOG (October 23)
 > **October 8, 2026** — Publisher Assemble Entertainment announced that [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Wet Dreams Don't Dry]] and [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] will be sold on Steam **only until October 23, 2026**, after which both will be removed from the store. No reason was given ("we can't share anything about his future"), and the notice mentions Steam only. The classic titles — LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude — already left Steam after Assemble's earlier **April 30, 2025** announcement; existing owners kept them.
@@ -34,6 +35,9 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > [Steam announcement (Oct 8, 2026)](https://store.steampowered.com/news/app/765870/view/1846018067930701) · [Earlier classic-titles notice (Apr 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791)
 >
 > **Update, October 23, 2026** — Both games were removed from Steam and GOG on October 23; GOG confirmed it would remove them that day as well. — [Delisted Games (Oct 23 update)](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) · Steam: [Don't Dry](https://store.steampowered.com/app/765870/), [Dry Twice](https://store.steampowered.com/app/1373430/) ("no longer available on the Steam store")
+
+> [!example] Infamous Quests at RetroGameCon
+> **October 2–4, 2026** — [[Infamous Quests]] announced a booth at RetroGameCon in Syracuse ("RetroGameCon in Syracuse is this weekend and we have a booth!"); SierraVault has found no post-show source confirming attendance. [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] remains unreleased — [Bluesky (Sep 28)](https://bsky.app/profile/infamousquests.bsky.social/post/3mwlj77fgcs2r)
 
 ---
 
@@ -77,8 +81,8 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 
 ## 🔥 Q2 2026 (Apr–Jun)
 
-> [!example] June 2026
-> - **Jun 20** — ScummVM 2026.3.0 "Carousels & Killer Whales" released (Nancy Drew 8–9, Noctropolis; no Sierra-specific changes) — [Announcement](https://www.scummvm.org/news/20260620)
+> [!example] ScummVM 2026.3.0 "Carousels & Killer Whales"
+> **June 20, 2026** — ScummVM 2026.3.0 "Carousels & Killer Whales" released (Nancy Drew 8–9, Noctropolis; no Sierra-specific changes) — [Announcement](https://www.scummvm.org/news/20260620)
 
 > [!success] Johnny Castaway Comes to Modern macOS
 > **June 10–11, 2026** — A native Swift recreation of [[1992 - Johnny Castaway|Johnny Castaway]], the classic 1992 Sierra/Dynamix screensaver, shipped its first public releases (v0.1.0 through v0.2.5) — real-time story arcs, gags, and holiday events on modern Macs. *(Developed by SierraVault's maintainer.)*
@@ -109,8 +113,8 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 
 ## 🔥 Q1 2026 (Jan–Mar)
 
-> [!example] March 2026
-> - **Mar 28** — ScummVM 2026.2.0 "Railmonicon" released, with improved PC-Speaker emulation and a faster Gob engine for Gobliiins and Ween — [Announcement](https://www.scummvm.org/news/20260328/) · [Release notes](https://github.com/scummvm/scummvm/blob/master/NEWS.md)
+> [!example] ScummVM 2026.2.0 "Railmonicon"
+> **March 28, 2026** — ScummVM 2026.2.0 "Railmonicon" released, with improved PC-Speaker emulation and a faster Gob engine for Gobliiins and Ween — [Announcement](https://www.scummvm.org/news/20260328/) · [Release notes](https://github.com/scummvm/scummvm/blob/master/NEWS.md)
 
 > [!success] Gobliins 6: The Madmen of the Year 1000 — RELEASED!
 > **February 10, 2026** — [[2026 - Gobliins 6|Gobliins 6]] is out! Pierre Gilhodes brings back Fingus & Winkle 30+ years after Gobliins 2.
