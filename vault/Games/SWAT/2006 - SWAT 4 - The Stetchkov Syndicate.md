@@ -10,7 +10,7 @@ series: SWAT
 engine: Vengeance Engine (Unreal Engine 2)
 protagonist: SWAT Team Leader
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 composer: [Antonio Gambale]
 description: 'SWAT 4: The Stetchkov Syndicate is the 2006 expansion pack for the tactical
   first-person shooter SWAT 4, developed by Irrational Games and published by Sierra
@@ -19,7 +19,7 @@ tags: [2000s, shooter, sierra, swat]
 ---
 # SWAT 4: The Stetchkov Syndicate
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -100,7 +100,7 @@ The expansion has maintained its positive reputation over the years, with the co
 The ModDB community has rated the expansion 9.2/10 based on 47 votes, reflecting strong ongoing appreciation from the tactical shooter community.[^ref-25] Community member Argeomer wrote in 2018: "For it's time it's a perfect game! The gameplay, the missions, the mission creator, all the multiplayer fun, coop or pvp."[^ref-25]
 
 **Aggregate Scores:**
-- **Metacritic:** 80/100 (19 critic reviews), 8.5 user score (73 ratings, as of November 2026)[^ref-26]
+- **Metacritic:** 80/100 (19 critic reviews), 8.5 user score (74 ratings, as of December 2026)[^ref-26]
 - **MobyGames:** 7.8/10[^ref-21]
 - **IMDb:** 7.6/10 (142 ratings, as of October 2026)[^ref-27]
 - **Glitchwave:** about 4.0/5 (4.02 from 28 ratings as of October 2026; the weighted average shifts as ratings are added)[^ref-28]
@@ -194,7 +194,7 @@ The GOG.com release notes that official online multiplayer servers were shut dow
 
 ### Easter Eggs and Trivia
 
-- **2112 Geddy Avenue:** One mission location references the rock band Rush, combining their album "2112" with bassist Geddy Lee's name[^ref-21]
+- **2112 Geddy Avenue:** One mission location references the rock band Rush, combining "2112" with bassist Geddy Lee's name[^ref-21]
 - **In-game advertising:** The original SWAT 4's first patch added advertisements for real-world TV series, criticized by GameSpot, and data on how players treated the product placement was sent to the developers[^ref-1]
 - **Computer interactivity:** Computers in levels exhibit dynamic behavior—going to screensaver if players take too long, or displaying blue screens if damaged by bullets or explosions[^ref-12]
 - **Fake advertisements:** The fake ads located around levels were noted as "actually pretty funny"[^ref-12]
@@ -312,11 +312,11 @@ The expansion was not the last SWAT game: SWAT: Target Liberty, a tactical shoot
 [^ref-20]: [Eurogamer – SWAT 4 Review](https://www.eurogamer.net/articles/r_swat4_pc) – "Kill Them All" quote, 8/10 score
 [^ref-21]: [MobyGames – SWAT 4: The Stetchkov Syndicate](https://www.mobygames.com/game/21450/swat-4-the-stetchkov-syndicate/) – 7.8/10 rating, Rush easter egg, GameSpy shutdown
 [^ref-23]: [IGN – SWAT 4: The Stetchkov Syndicate Review](https://www.ign.com/articles/2006/03/07/swat-4-the-stetchkov-syndicate) – 8.5 score, $19.99 price point, Tom McNamara quotes
-[^ref-24]: [GamesRadar+ – Review](https://www.gamesradar.com/swat-4-the-stetchkov-syndicate-review/) – bug fixes, taser anecdote
+[^ref-24]: [GamesRadar+ – Review](https://www.gamesradar.com/swat-4-the-stetchkov-syndicate-review/) – bug fixes
 [^ref-25]: [ModDB – SWAT 4: The Stetchkov Syndicate](https://www.moddb.com/games/swat-4-the-stetchkov-syndicate) – 9.2/10 community rating, user comments
-[^ref-26]: [Metacritic – SWAT 4: The Stetchkov Syndicate](https://www.metacritic.com/game/swat-4-the-stetchkov-syndicate/) – 80 Metascore (19 critics), 8.5 user score (73 ratings), checked November 12, 2026
-[^ref-27]: [IMDb – SWAT 4: The Stetchkov Syndicate (2006)](https://www.imdb.com/title/tt0808452/) – 7.6/10 from 142 ratings, checked October 14, 2026
-[^ref-28]: [Glitchwave – Game Page](https://glitchwave.com/game/swat-4-the-stetchkov-syndicate/) – weighted rating 4.02/5 from 28 ratings, checked October 14, 2026
+[^ref-26]: [Metacritic – SWAT 4: The Stetchkov Syndicate](https://www.metacritic.com/game/swat-4-the-stetchkov-syndicate/) – 80 Metascore (19 critics), 8.5 user score (74 ratings)
+[^ref-27]: [IMDb – SWAT 4: The Stetchkov Syndicate (2006)](https://www.imdb.com/title/tt0808452/) – 7.6/10 from 142 ratings
+[^ref-28]: [Glitchwave – Game Page](https://glitchwave.com/game/swat-4-the-stetchkov-syndicate/) – weighted rating 4.02/5 from 28 ratings
 [^ref-30]: [MobyGames – Technical Specs](https://www.mobygames.com/game/21450/swat-4-the-stetchkov-syndicate/specs/) – system requirements, supported resolutions
 [^ref-32]: GamePressure – SEF Community Mod, gamepressure.com (link removed: the page's patch sidebar promotes 18+ uncensor patches) – mod description, bug mentions, cut content restoration
 [^ref-34]: [IGN – SWAT 4 Review](https://www.ign.com/articles/2005/03/31/swat-4) – AI inconsistency quote, sound glitch, 9/10 score
