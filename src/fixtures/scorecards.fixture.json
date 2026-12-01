@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "pages": {
+    "Games/Space Quest/1986 - Space Quest I.md": {
+      "page": "1986 - Space Quest I", "reviewed": "2026-12-01",
+      "refs_total": 20, "refs_supports": 15, "refs_partial": 2, "refs_unreachable": 1,
+      "refs_contradicts": 0, "refs_unchecked": 2, "unsupported_claims": 0, "embarrassing_links": 0,
+      "report": "fixture", "corrections": 3, "refs_now": 99
+    },
+    "Games/King's Quest/1990 - King's Quest V.md": {
+      "page": "1990 - King's Quest V", "reviewed": "2026-11-09",
+      "refs_total": 18, "refs_supports": 18, "refs_partial": 0, "refs_unreachable": 0,
+      "refs_contradicts": 0, "refs_unchecked": 0, "unsupported_claims": 0, "embarrassing_links": 0,
+      "report": "fixture", "corrections": 1
+    },
+    "Games/Strategy/1996 - The Rise & Rule of Ancient Empires.md": {
+      "page": "1996 - The Rise & Rule of Ancient Empires", "reviewed": "2026-01-31",
+      "refs_total": 16, "refs_supports": 10, "refs_partial": 0, "refs_unreachable": 4,
+      "refs_contradicts": 2, "refs_unchecked": 0, "unsupported_claims": 1, "embarrassing_links": 0,
+      "report": "fixture", "corrections": 0
+    }
+  }
+}

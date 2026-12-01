@@ -1,0 +1,30 @@
+{
+  "name": "source-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Per-page 'Source check' line, read from data/scorecards.json at build time",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": { "import": "./index.js" },
+    "./components": { "import": "./components/index.js" },
+    "./package.json": "./package.json"
+  },
+  "quartz": {
+    "name": "source-check",
+    "displayName": "Source Check",
+    "category": ["component"],
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 50,
+    "defaultEnabled": true,
+    "components": {
+      "SourceCheck": {
+        "displayName": "Source Check",
+        "defaultPosition": "beforeBody",
+        "defaultPriority": 20
+      }
+    }
+  }
+}

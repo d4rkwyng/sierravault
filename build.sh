@@ -12,6 +12,10 @@ export QUARTZ_OUT="${QUARTZ_OUT:-public}"
 # ~1s. Explicit file glob: works on every Node >=18 test runner.
 node --test src/*.test.mjs
 
+# Source-check scorecards (data/scorecards.json): absent is fine ("not yet scored");
+# present-but-invalid or wrong schema fails the build here, before anything renders.
+node check-scorecards.mjs
+
 rm -rf content; mkdir content; cp -R "$VAULT_SRC"/. content/; rm -rf content/.obsidian
 mkdir -p quarantine
 # Exits non-zero (failing the build) if any page had to be quarantined.

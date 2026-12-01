@@ -187,6 +187,12 @@ plugins:
     layout:
       position: beforeBody
       priority: 10
+  - source: ./plugins/source-check
+    enabled: true
+    layout:
+      position: beforeBody
+      priority: 20
+      condition: not-index
   - source: github:quartz-community/content-meta
     enabled: false
     layout:
