@@ -1,6 +1,6 @@
 ---
 title: "Welcome to Sierra Vault"
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 ---
 # Welcome, Fellow Adventure Seeker
 <img src="sg-logo-roger-graham-400x400.webp" alt="Sierra Vault" width="200" style="float: right; margin: 0 0 10px 10px;">
@@ -132,18 +132,11 @@ Every page follows a consistent structure—overview, story, gameplay, developme
 > SierraVault grew out of **Sierra Classic Gaming**, my first Sierra fan site back in 2013. You can still see its animated [[splash|splash screen]], and the original site is preserved at **[old.sierraclassicgaming.com](https://old.sierraclassicgaming.com)**.
 
 > [!info] How It's Built
-> This archive evolved through several generations of AI tooling, with human editorial review at every stage:
+> SierraVault is researched and written with the help of a combination of AI models, across several generations of tooling since the project began, with human editorial review throughout.
 > 
-> 1. **Grok** — Initial game page drafts and research gathering
-> 2. **ChatGPT** — Expanded content generation and source synthesis
-> 3. **ChatGPT Codex** — Batch processing scripts and validation tooling
-> 4. **Claude Code** — Quality scoring systems and automated fixes
-> 5. **OpenClaw + Claude** — Autonomous content generation, dual-model scoring (Claude + GPT), and continuous quality monitoring with local Ollama models (Llama, Qwen) for validation
-> 6. **Claude Code** — Current system: research, content updates, and news monitoring with dual-model scoring (Claude + GPT) and human editorial review
+> **Human oversight:** Every change is checked against its sources before publishing.
 > 
-> **Human oversight:** Every page reviewed and approved before publishing.
-> 
-> **Research Tools:** Brave Search API, ScraperAPI, DuckDuckGo, Kagi FastGPT, MobyGames, Wikipedia, fan wikis, magazine archives
+> **Research Tools:** Web search and archive tools, MobyGames, Wikipedia, fan wikis, magazine archives
 > 
 > **Publishing:** Obsidian vault → GitHub → [sierravault.net](https://sierravault.net) via Quartz | Mirror: [mirror.sierravault.net](https://mirror.sierravault.net)
 > 

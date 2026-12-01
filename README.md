@@ -133,8 +133,8 @@ flowchart LR
 |-------|---------|-------|
 | **Discovery** | Find sources for each game | Brave Search, MobyGames API |
 | **Crawling** | Extract content from sources | ScraperAPI, custom scrapers |
-| **Enrichment** | Cross-reference and verify | Claude, GPT-4o, Kagi FastGPT |
-| **Generation** | Write comprehensive pages | Claude Opus (AI-assisted) |
+| **Enrichment** | Cross-reference and verify | A combination of AI models |
+| **Generation** | Write comprehensive pages | AI-assisted, using a combination of models |
 | **Scoring** | Structural score + source verification | Consistency checker (95% flagship / 90% other) + per-reference source check |
 | **Review** | Human editorial approval | Manual verification |
 | **Publish** | Deploy to live site | Git push → Cloudflare Workers (Quartz build) |
