@@ -10,13 +10,13 @@ series: Standalone
 engine: Unknown
 protagonist: SA-08 Silpheed pilot
 sierra_lineage: Third-Party Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: Silpheed is a polygon-based vertical scrolling shooter by Game Arts that debuted on the Japanese NEC PC-8801 in 1986 and was published in North America by Sierra On-Line in 1988-1989.
 tags: [1980s, shooter, sierra, standalone]
 ---
 # Silpheed
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ Players can equip different weapons on the left and right sides of their ship, c
 
 ### Contemporary Reviews
 
-Contemporary reviews were positive. Dragon (issue #151, November 1989) gave the DOS version five stars, the top "Superb" rating on its scale, and concluded that "Silpheed is highly addictive, extremely colorful, and requires hours of enjoyable practice to master."[^ref-55] ACE (Advanced Computer Entertainment) scored the game 905 out of 1000 in its September 1989 issue.[^ref-1][^ref-29]
+Dragon (issue #151, November 1989) gave the DOS version five stars, the top "Superb" rating on its scale, and concluded that "Silpheed is highly addictive, extremely colorful, and requires hours of enjoyable practice to master."[^ref-55] ACE (Advanced Computer Entertainment) scored the game 905 out of 1000 in its September 1989 issue.[^ref-1][^ref-29]
 
 Computer Gaming World's August 1989 review by Sheila A. Carter, "Samurai Space Pilot," praised the score: "With the expertise of Bob Siebenberg of Supertramp, the accompanying score is better than the music one usually hears on arcade machines." It found the background scenes changed "very little from area to area" and concluded: "Silpheed is exhilarating, nerve racking on the screen excitement."[^ref-54]
 
@@ -105,7 +105,7 @@ AllGame reviewer Kyle Knight called the DOS version "a decent enough PC shooter"
 
 Silpheed was developed by Game Arts, a Japanese studio that, in John Szczepaniak's words, was formed when "several members who created AX branded games went on to form Game Arts." In the Akira Takiguchi interview he translated, Masakuni Mitsuhashi is named among the University of Tokyo Microcomputer Club (UTMC) members who signed up to make games for ASCII's AX series.[^ref-32] Game historian John Szczepaniak wrote: "The consensus was that Game Arts was born from the passion and camaraderie of the AX series. During my trip to Japan I interviewed AX developers Akira Takiguchi (see below), Masakuni Mitsuhashi (Silpheed), and Kohei Ikeda (Thexder)."[^ref-32]
 
-The game was inspired in part by the 3D shooting section of the arcade game Major Havoc. An annotation to Szczepaniak's translated interview with Akira Takiguchi says: "Like Theseus, Thexder and The Quest of Ki were influenced by the latter part of Major Havoc. In addition, the 3D shooting part in the first half was apparently the inspiration for Silpheed."[^ref-32]
+The game was apparently inspired in part by the 3D shooting section of the arcade game Major Havoc. An annotation to Szczepaniak's translated interview with Akira Takiguchi says: "Like Theseus, Thexder and The Quest of Ki were influenced by the latter part of Major Havoc. In addition, the 3D shooting part in the first half was apparently the inspiration for Silpheed."[^ref-32]
 
 Joseph Redon, co-founder of the Game Preservation Society, emphasized the efficiency of Game Arts' work: "Silpheed is only two disks. Really it's a marvel, that kind of game on only two discs."[^ref-33] He also praised the studio's consistent quality: "There's no crappy game from Game Arts. It's a team, from the beginning, of people who want to make great games."[^ref-33]
 
@@ -182,7 +182,7 @@ On DOS, music plays through the supported sound hardware, but sound effects alwa
 
 The original PC-88 release disk contained two hidden minigames: a text-based game and an ASCII-based vertical shooter.[^ref-16][^ref-38] The fan site Silpheed.org also notes that the plot says Xacalite stole "missiles capable of destroying entire planets," but they never appear in the game.[^ref-38]
 
-The TRS-80 CoCo versions were significantly reduced from the original, missing fortress and planetside level types entirely, as well as lacking the game's signature music.[^ref-16] This severe downgrade was necessary to fit the game onto the limited cartridge format.
+The TRS-80 CoCo versions were significantly reduced from the original. On a CoCo 1 or 2 every mission appears to be set in space, with no fortress or planetside levels and no music; on a CoCo 3 the fortress levels become a plain trench run, and there still appear to be no planetside missions.[^ref-16] This severe downgrade was necessary to fit the game onto the limited cartridge format.
 
 ### Version History
 
