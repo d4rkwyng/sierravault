@@ -10,7 +10,7 @@ series: Freddy Pharkas
 engine: SCI1.1
 protagonist: Freddy Pharkas
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: '**Freddy Pharkas: Frontier Pharmacist** is a comic Old West adventure
   game created by Al Lowe and Josh Mandel at Sierra On-Line, released in 1993 for
   DOS, Windows and Macintosh.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, al-lowe, freddy-pharkas, sci, sierra]
 ---
 # Freddy Pharkas: Frontier Pharmacist
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -75,11 +75,12 @@ Players have noted that the game can be quite challenging, with one MobyGames pl
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | Computer Gaming World | No score | Charles Ardai review, August 1993[^ref-35] |
+| Computer Game Review | 86% | Reviewed by Alex, Rick and Steve, July 1993, pp. 24-25[^ref-44] |
 | Compute! | No score | Paul C. Schuytema review, November 1993[^ref-37] |
 | Critics average (MobyGames) | 79% | Aggregate of 16 critic ratings (October 2026)[^ref-6] |
 | DOSGames.com | 4/5 | Site rating[^ref-31] |
 
-Sierra's own preview had pitched it a year earlier as "Imagine Blazing Saddles meets Sierra"[^ref-38]. Contemporary reviews celebrated the game's humor and setting. Charles Ardai's Computer Gaming World review made the "'Blazing Saddles' of computer games" comparison, which later appeared on the box cover[^ref-35][^ref-25], and wrote that it "contains more concentrated hilarity than any of the Leisure Suit Larry games, plus better puzzles"[^ref-35]. Compute!'s Paul C. Schuytema called it "the first truly fresh idea for an adventure game that I've seen for quite some time"[^ref-37]. Sierra's Holiday 1993 InterAction listed among its critical honors "Best State-of-the-Art Adventure" from *Electronic Games* (printed "Electronics Games")[^ref-39]. A later MobyGames player review agreed that "The game is better than the LSL series when it comes to humor"[^ref-30].
+Sierra's own preview had pitched it a year earlier as "Imagine Blazing Saddles meets Sierra"[^ref-38]. Contemporary reviews celebrated the game's humor and setting. Charles Ardai's Computer Gaming World review made the "'Blazing Saddles' of computer games" comparison, which later appeared on the box cover[^ref-35][^ref-25], and wrote that it "contains more concentrated hilarity than any of the Leisure Suit Larry games, plus better puzzles"[^ref-35]. Compute!'s Paul C. Schuytema called it "the first truly fresh idea for an adventure game that I've seen for quite some time"[^ref-37]. Sierra's Holiday 1993 InterAction listed among its critical honors "Best State-of-the-Art Adventure" from *Electronic Games* (printed "Electronics Games")[^ref-39]. Computer Game Review's July 1993 issue gave it an overall 86%, and one of its three reviewers wrote: "From a humorous standpoint, Freddy Pharkas is one of the most entertaining games I have ever seen"; another called it "a funny game, not as much in what you do and the puzzles you solve, but in the asides and items you can look at and manipulate"[^ref-44]. All three also noted bugs: one found a missing message and some trouble with the sound and was told a patch disk was being prepared, and another reported that a missing message early in the second act "comes to a quick halt" without it, calling the game "a touch buggy"[^ref-44]. A later MobyGames player review agreed that "The game is better than the LSL series when it comes to humor"[^ref-30].
 
 ### Modern Assessment
 
@@ -188,7 +189,7 @@ By using the Keypad keys with activated NumLock, players can play goofy noises f
 [^ref-23]: [Al Lowe Website – The Ballad](https://allowe.com/games/fpfp/the-ballad.html) – lyrics by Josh Mandel, music by Al Lowe, MIDI by Aubrey Hodges; Lowe as singer
 [^ref-24]: [Adventure Classic Gaming](http://www.adventureclassicgaming.com/index.php/site/interviews/124/) – Al Lowe quote about sequel
 [^ref-25]: [Al Lowe Website](https://allowe.com/games/fpfp/about-freddy.html) – Al Lowe assessment
-[^ref-26]: [Hardcore Gaming 101](http://www.hardcoregaming101.net/freddy-pharkas-frontier-pharmacist/) – Game's influence assessment
+[^ref-26]: [Hardcore Gaming 101 (Wayback, 3 January 2024)](https://web.archive.org/web/20240103224708/http://www.hardcoregaming101.net/freddy-pharkas-frontier-pharmacist/) – Game's influence assessment
 [^ref-27]: [Retro365 – Freddy Pharkas, Frontier Pharmacist](https://retro365.blog/2020/10/15/bits-from-my-personal-collection-freddy-pharkas-frontier-pharmacist/) – "breath of fresh air" retrospective; Ken Williams parodied as Kenny the Kid
 [^ref-28]: [Al Lowe Website – Walk Through](https://allowe.com/games/fpfp/walkthrough-freddy.html) – act titles ("Living the Coarsegold Dream" through "Showdown at the Hallelujah Corral")
 [^ref-29]: [GameBoomers – Freddy Pharkas walkthrough](http://www.gameboomers.com/wtcheats/pcFf/FreddyPharkas.htm) – "PLAY the Arcade sequence by using the Sword on Penelope"
@@ -197,7 +198,7 @@ By using the Keypad keys with activated NumLock, players can play goofy noises f
 [^ref-32]: [Al Lowe interview, larry.adventuregamer.com (Wayback, 2001)](https://web.archive.org/web/20010128170800/http://larry.adventuregamer.com/allinterview.html) – genre-spoof plan; "Freddy would be so easy to sequelize"
 [^ref-33]: [Applelinks Moofie Awards interview with Al Lowe (Wayback)](https://web.archive.org/web/20170709064112/http://allowe.com/images/moofie/Interview6.htm) – written so voices could be added later; 150,000 then 500,000+ sales; word of mouth
 [^ref-34]: [The Cutting Room Floor – Freddy Pharkas (Wayback, 2025)](https://web.archive.org/web/20250520131353/https://tcrf.net/Freddy_Pharkas:_Frontier_Pharmacist) – debug script intact in foreign releases; unused Dagger of Amon Ra ending sprites
-[^ref-35]: [Computer Gaming World #109 (August 1993), pp. 50–52](https://archive.org/details/Computer_Gaming_World_Issue_109) – Charles Ardai, "Sierra's Freddy Pharkas, Frontier Pharmacist"; "Blazing Saddles" of computer games; "more concentrated hilarity"
+[^ref-35]: [Computer Gaming World #109 (August 1993), pp. 50–52](https://archive.org/details/Computer_Gaming_World_Issue_109) – Charles Ardai, "Prescription for Laughter: Al Lowe's Freddie Pharkas: Frontier Pharmacist"; "Blazing Saddles" of computer games; "more concentrated hilarity"
 [^ref-36]: [Computer Gaming World #148 (November 1996), p. 113](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The 15 Funniest Computer Games": #13 Freddy Pharkas, Frontier Pharmacist
 [^ref-37]: [Compute! #158 (November 1993), p. 116](https://archive.org/details/1993-11-compute-magazine) – Paul C. Schuytema, "Romp on the Wild Side"; 1888 setting; "hitherto untapped niche"; Mandel wrote gags and dialogue
 [^ref-38]: [InterAction Vol. V No. 3 (Fall 1992), p. 19](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) – Sierra preview: "Imagine Blazing Saddles meets Sierra"; "up and running programming-wise"
@@ -206,3 +207,4 @@ By using the Keypad keys with activated NumLock, players can play goofy noises f
 [^ref-41]: [Adventure Gamers – Top 100 All-Time Adventure Games, page 6 (Wayback, January 2013)](https://web.archive.org/web/20130118232856/http://www.adventuregamers.com/articles/view/18643/page6/) – "#78 – Freddy Pharkas: Frontier Pharmacist"
 [^ref-42]: [Le journal du lapin – L'Easter Egg de Freddy Pharkas: Frontier Pharmacist sur Mac](https://www.journaldulapin.com/2024/11/08/easter-egg-freedy-pharkas/) – Pierre Dandumont, 8 November 2024; Mac-only Easter egg in the abandoned mine
 [^ref-43]: [Sawbones: Freddy Pharkas, Frontier Pharmacist (Episode 550, 5 August 2025)](https://maximumfun.org/episodes/sawbones/sawbones-freddy-pharkas-frontier-pharmacist/) – Maximum Fun; Justin and Dr. Sydnee McElroy on the game's real and fake medicine
+[^ref-44]: [Computer Game Review and CD-ROM Entertainment, Vol. 2 No. 12 (July 1993), pp. 24–25](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-volume-2-issue-12-july-1993) – "Freddy Pharkas: Frontier Pharmacist by Sierra", Overall Rating 86%; reviews signed Alex, Rick and Steve
