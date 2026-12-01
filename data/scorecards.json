@@ -252,6 +252,21 @@
    "report": "reviews/2026-12-01-counter-strike-condition-zero-rolling-r2.md",
    "reviewed": "2026-12-01",
    "unsupported_claims": 2
+  },
+  "Reference/Sales Figures.md": {
+   "corrections": 6,
+   "embarrassing_links": 0,
+   "page": "Reference/Sales Figures.md",
+   "refs_contradicts": 0,
+   "refs_now": 0,
+   "refs_partial": 3,
+   "refs_supports": 17,
+   "refs_total": 21,
+   "refs_unchecked": 0,
+   "refs_unreachable": 1,
+   "report": "reviews/2026-12-01-sales-figures-rolling-r3.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 3
   }
  },
  "schema": 1
