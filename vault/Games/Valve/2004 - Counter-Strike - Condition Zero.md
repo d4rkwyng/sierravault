@@ -10,7 +10,7 @@ series: Counter-Strike
 engine: GoldSrc
 protagonist: Counter-Terrorist Operative
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: 'Counter-Strike: Condition Zero is a tactical first-person shooter released
   in March 2004, representing the only game in the Counter-Strike franchise to feature a
   dedicated single-player campaign.'
@@ -18,7 +18,7 @@ tags: [2000s, counter-strike, shooter, sierra]
 ---
 # Counter-Strike: Condition Zero
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -55,7 +55,7 @@ The terrorist factions profiled in Prima's official guide include the "Aun Shinr
 
 ### Interface and Controls
 
-Counter-Strike: Condition Zero utilizes the familiar first-person shooter control scheme established by its predecessor, with WASD movement, mouse aiming, and a comprehensive buy menu system for acquiring weapons and equipment at the start of each round.[^ref-11] The game supports keyboard and mouse input with fully customizable key bindings.
+Counter-Strike: Condition Zero utilizes the familiar first-person shooter control scheme established by its predecessor, with WASD movement, mouse aiming, and a comprehensive buy menu system for acquiring weapons and equipment at the start of each round.[^ref-11]
 
 The interface includes voice command options accessible through the Z, X, and C keys, allowing players to issue tactical communications to teammates.[^ref-11] A microphone key (K) enables voice chat during multiplayer sessions, while quick weapon switching (Q) provides rapid access to previously selected weapons during combat.
 
@@ -142,7 +142,7 @@ Rogue Entertainment initiated development, but after producer Jim Molinets annou
 **Phase 2: Gearbox Software (May 2001 - July 2002)**
 Gearbox Software, fresh from developing Half-Life expansions, took over and completely reimagined the project. President Randy Pitchford described their vision: "The fundamental game design is completely different than anything we've seen in a first person action game so far - it's more akin to Tony Hawk's Pro Skater 3, than to, say, Opposing Force."[^ref-6]
 
-Gearbox planned an arcade-style experience with separate Terrorist and Counter-Terrorist campaigns, 16+ maps with 10+ objectives each, and a cash reward system for upgrading squad members.[^ref-6] The studio recruited community designers and modders, including bot creator Markus Klinge.[^ref-6] Gearbox then withdrew, possibly after Valve pushed for a more linear design (the Counter-Strike Wiki says this was "likely"), stating they would "[refocus] its efforts on future technology and more interesting and innovative game play."[^ref-6]
+Gearbox planned an arcade-style experience with separate Terrorist and Counter-Terrorist campaigns, more than 16 maps with around 10 objectives each, and a cash reward system for upgrading squad members.[^ref-6] The studio recruited community designers and modders, including bot creator Markus Klinge.[^ref-6] Gearbox then withdrew, possibly after Valve pushed for a more linear design (the Counter-Strike Wiki says this was "likely"), stating they would "[refocus] its efforts on future technology and more interesting and innovative game play."[^ref-6]
 
 **Phase 3: Ritual Entertainment (August 2002 - June 2003)**
 Ritual Entertainment redesigned the game, with 30 people devoted to Condition Zero according to GameSpot. In late 2002 it planned a series of "20 or so unconnected scenarios," with the polygonal detail of weapons and player models increased by roughly 66 percent.[^ref-28] PCGamingWiki puts Ritual's finished count at 18 missions.[^ref-30] However, internal playtesting at Valve and early press reviews revealed significant shortcomings.[^ref-5] European magazines published mediocre reviews based on review copies,[^ref-50] and Eurogamer later described those pre-release versions as ones "that felt like cheap knock-off copies."[^ref-18]
@@ -200,7 +200,7 @@ Significant content was cut or altered throughout the development cycle:
 - Gas grenade
 - M72 LAW rocket launcher
 - Arcade-style campaign with Tony Hawk-inspired objectives
-- Separate Terrorist and Counter-Terrorist story campaigns
+- Separate Terrorist and Counter-Terrorist single-player campaigns (planned, then cut to a Counter-Terrorist-only campaign)
 
 **Ritual Entertainment Version:**[^ref-30]
 - Six of Ritual's 18 single-player missions were left out of the retail Deleted Scenes and later re-added via updates
@@ -278,7 +278,7 @@ Counter-Strike: Condition Zero has been included in various Counter-Strike and V
 - Counter-Strike Complete (Steam bundle; Condition Zero and Counter-Strike: Source)[^ref-21]
 - Counter-Strike 1 Anthology (Steam bundle; Condition Zero, Day of Defeat, Deathmatch Classic and Ricochet)[^ref-21]
 - Valve Complete Pack (Steam bundle)[^ref-21]
-- The game continues to be sold on Steam as a standalone title
+- The game continues to be sold on Steam as a standalone title[^ref-21]
 
 ### Fan Projects
 
@@ -367,4 +367,4 @@ Its bot AI was one of the most praised aspects of the game,[^ref-50] and its cre
 [^ref-49]: [ModDB – Counter-Strike: Condition Zero 25th Anniversary Patch](https://www.moddb.com/games/counter-strike-condition-zero/addons/counter-strike-condition-zero-25th-anniversary-patch) – fan menu/UI update with HD background and animated logo
 [^ref-50]: [Wikipedia – Counter-Strike: Condition Zero](https://en.wikipedia.org/wiki/Counter-Strike:_Condition_Zero) – release dates, review scores, development history, critical reception; infobox developers Ritual Entertainment, Turtle Rock Studios and Valve; Gearbox ceased development in July 2002
 [^ref-51]: [Steam Community – Counter-Strike: Condition Zero announcements (Wayback Machine, Mar 2013)](https://web.archive.org/web/20130315061707/https://steamcommunity.com/games/80/announcements) – Feb 21, 2013 beta "adds Linux and OS X support"; Mar 6, 2013 update "Added support for Mac OS X and Linux operating systems"
-[^ref-52]: [MobyGames – Counter-Strike: Condition Zero](https://www.mobygames.com/game/13487/counter-strike-condition-zero/) – regional release dates, publishers and distributors (read via the MobyGames API)
+[^ref-52]: [MobyGames – Counter-Strike: Condition Zero](https://www.mobygames.com/game/13487/counter-strike-condition-zero/) – regional release dates, publishers and distributors
