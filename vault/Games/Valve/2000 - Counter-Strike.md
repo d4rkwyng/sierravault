@@ -10,7 +10,7 @@ series: Counter-Strike
 engine: GoldSrc
 protagonist: Player-controlled Terrorist or Counter-Terrorist operatives
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: 'Half-Life: Counter-Strike is a 2000 tactical first-person shooter developed
   by Valve Corporation and published by Sierra Studios, which began life as a free
   Half-Life modification created by Minh Le and Jess Cliffe.'
@@ -18,7 +18,7 @@ tags: [2000s, counter-strike, shooter, sierra]
 ---
 # Half-Life: Counter-Strike
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -62,9 +62,9 @@ Counter-Strike matches are structured as round-based competitions where players 
 The game includes several distinct map types, each with different objectives:
 
 - **Bomb Defusal (de_):** Terrorists attempt to plant a bomb at designated sites while Counter-Terrorists must prevent the bombing or defuse planted explosives.[^ref-50]
-- **Hostage Rescue (cs_):** Counter-Terrorists must locate and rescue hostages held by Terrorists.[^ref-18]
+- **Hostage Rescue (cs_):** Counter-Terrorists must locate and rescue hostages held by Terrorists.[^ref-18][^ref-1]
 - **Assassination (as_):** Counter-Terrorists must escort a VIP player to safety while Terrorists attempt assassination.[^ref-3]
-- **Escape (es_):** Featured in early versions, later removed from official rotation.[^ref-1]
+- **Escape:** Featured in early versions, later removed from official rotation.[^ref-1]
 
 The retail release also added three new weapons designed by Minh Le, updated player models from Valve, and a single-player training map.[^ref-1]
 
@@ -98,8 +98,7 @@ Counter-Strike's legacy has only grown over time, and Computer Gaming World indu
 - **IMDb:** 8.5/10 (4,100+ ratings)[^ref-26]
 - **GameSpot:** 8.4/10[^ref-60]
 - **IGN:** 8.9/10[^ref-20]
-- **Steam User Reviews:** 9.7/10[^ref-12]
-- **My Abandonware:** 4.22/5 (51 votes)[^ref-27]
+- **My Abandonware:** 4.25/5 (67 votes, as of December 2026)[^ref-27]
 
 ## Development
 
@@ -193,7 +192,7 @@ The Escape scenario mode, which appeared in early beta versions, was eventually 
 
 ### Technical Issues
 
-Early beta versions suffered from numerous crashing bugs due to Le's inexperience with the Half-Life codebase.[^ref-28] On modern systems the retail version can fail with a memory detection error ("Your system reported only -0.00K of physical memory"), which PCGamingWiki documents a fix for.[^ref-7] In one Spanish release, the localized edition's updater never worked, because it only updated the English version and there was no website for updating the Spanish release.[^ref-39]
+Early beta versions suffered from numerous crashing bugs due to Le's inexperience with the Half-Life codebase.[^ref-28] On modern systems the retail version can fail with a memory detection error ("Your system reported only -0.00K of physical memory"), which PCGamingWiki documents a fix for.[^ref-7] PCGamingWiki also warns that the macOS (OS X) release "does not work on macOS Catalina (version 10.15) or later due to the removal of support for 32-bit-only apps," and Steam's store page notes that "Starting February 15, 2024, the Steam Client will no longer support 32-bit games or macOS 10.14 or lower."[^ref-7][^ref-69] In one Spanish release, the localized edition's updater never worked, because it only updated the English version and there was no website for updating the Spanish release.[^ref-39]
 
 The original retail version (1.0–1.5) is separate from the Steam version (1.6 and newer), and the two have different system requirements.[^ref-7] A Steam update of November 22, 2023 brought many features of the Half-Life 25th Anniversary update to Counter-Strike; Valve suggested the "steam_legacy" beta branch for players still seeing compatibility or stability issues.[^ref-70]
 
@@ -225,7 +224,7 @@ Counter-Strike also became a cornerstone of early e-sports. GameStar reported th
 
 Counter-Strike appeared in numerous compilations and bundles:
 
-- **Half-Life: Counter-Strike Retail** (2000): Stand-alone package including CS, Team Fortress Classic, Opposing Force multiplayer, and mods Wanted, Redemption, and Firearms[^ref-20]
+- **Half-Life: Counter-Strike Retail** (2000): Stand-alone package including Half-Life deathmatch, Opposing Force Capture the Flag, Counter-Strike, Team Fortress Classic, Ricochet, Deathmatch Classic (as of patch 1.0.0.2), and the exclusive mods Wanted, Absolute Redemption, and Firearms[^ref-20][^ref-2]
 - **Half-Life Platinum Collection** (2002): Comprehensive bundle including Half-Life GOTY Edition, Opposing Force, Counter-Strike, Blue Shift, Uplink demo, and Team Fortress Classic[^ref-39]
 - **Counter-Strike 1 Anthology:** Steam bundle priced at $14.99 (2018 listing)[^ref-34]
 - **Counter-Strike Complete Bundle:** Steam package priced at $29.99 (2018 listing)[^ref-34]
@@ -280,7 +279,7 @@ Community efforts have preserved online play functionality. The Insignia project
 ## References
 
 [^ref-1]: [Wikipedia – Counter-Strike (video game)](https://en.wikipedia.org/wiki/Counter-Strike_(video_game)) – development history, version info, sales, Xbox port developers, Brazil and Germany controversies
-[^ref-2]: [MobyGames – Half-Life: Counter-Strike](https://www.mobygames.com/game/2726/half-life-counter-strike/) – publisher and developer credits (read via the MobyGames API), ratings, awards, hidden-map secrets
+[^ref-2]: [MobyGames – Half-Life: Counter-Strike](https://www.mobygames.com/game/2726/half-life-counter-strike/) – publisher and developer credits, ratings, awards, hidden-map secrets
 [^ref-3]: [GameSpot – Greatest Games Feature (Archived)](https://web.archive.org/web/20071012131015/http://www.gamespot.com/gamespot/features/all/greatestgames/p-12.html) – historical significance, weekly player average, economy
 [^ref-5]: [GameRevolution – Counter-Strike Review (Archived, January 2001)](https://web.archive.org/web/20010125115200/http://www.game-revolution.com:80/games/pc/action/half-life_counterstrike.htm) – Joe Dodson's review, "A" report-card grade, cheating
 [^ref-7]: [PCGamingWiki – Half-Life: Counter-Strike](https://www.pcgamingwiki.com/wiki/Half-Life:_Counter-Strike) – engine, release dates, player count, retail vs Steam versions, fixes
@@ -327,6 +326,6 @@ Community efforts have preserved online play functionality. The Insignia project
 [^ref-65]: [Computer Gaming World #204 (July 2001), "Army of One"](https://archive.org/details/Computer_Gaming_World_Issue_204) – "250,000 Number of retail versions of Counter-Strike sold since it was released in November 2000"
 [^ref-66]: [Gamasutra – Analysis: Valve's Lifetime Retail Sales For Half-Life, Counter-Strike Franchises (Archived)](https://web.archive.org/web/2010/http://www.gamasutra.com/php-bin/news_index.php?story=21319) – December 3, 2008; Valve's retail estimates: Counter-Strike 4.2 million, Condition Zero 2.9 million, Source 2.1 million
 [^ref-67]: [CS-Nation – Steam Update, February 26, 2002 (Archived)](https://web.archive.org/web/20020605065615/http://csnation.counter-strike.net/comments.php?id=4065) – "The first phase of Anti-Cheating is now implemented and integrated into CS 1.4" (beta-tester email from Valve)
-[^ref-68]: [Steam News – Counter-Strike 1.6 update released, February 14, 2013](https://store.steampowered.com/news/app/10/view/2904214312357638787) – Valve: "Converted Counter-Strike 1.6 to the new SteamPipe content system" and "Added support for Mac OS X and Linux operating systems" (text read via Steam's news feed API)
+[^ref-68]: [Steam News – Counter-Strike 1.6 update released, February 14, 2013](https://store.steampowered.com/news/app/10/view/2904214312357638787) – Valve: "Converted Counter-Strike 1.6 to the new SteamPipe content system" and "Added support for Mac OS X and Linux operating systems"
 [^ref-69]: [Steam Store – Counter-Strike](https://store.steampowered.com/app/10/) – current store listing: developer and publisher Valve, release date Nov 1, 2000
 [^ref-70]: [Steam News – November 22, 2023 Update](https://store.steampowered.com/news/app/10/view/3889483182499845804) – Valve: "Counter-Strike has been updated to support many of the features from the Half-Life 25th Anniversary update."
