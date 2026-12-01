@@ -73,6 +73,21 @@
    "reviewed": "2026-11-30",
    "unsupported_claims": 0
   },
+  "Games/Sierra Sports/1998 - Grand Prix Legends.md": {
+   "corrections": 8,
+   "embarrassing_links": 0,
+   "page": "Games/Sierra Sports/1998 - Grand Prix Legends.md",
+   "refs_contradicts": 0,
+   "refs_now": 49,
+   "refs_partial": 8,
+   "refs_supports": 41,
+   "refs_total": 49,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-grand-prix-legends-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 9
+  },
   "Games/Standalone/1988 - Silpheed.md": {
    "corrections": 3,
    "embarrassing_links": 0,
@@ -117,6 +132,34 @@
    "report": "reviews/2026-12-01-high-seas-trader-rolling-r2.md",
    "reviewed": "2026-12-01",
    "unsupported_claims": 0
+  },
+  "Games/Valve/1999 - Team Fortress Classic.md": {
+   "embarrassing_links": 0,
+   "page": "Games/Valve/1999 - Team Fortress Classic.md",
+   "refs_contradicts": 0,
+   "refs_partial": 5,
+   "refs_supports": 43,
+   "refs_total": 48,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-team-fortress-classic-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 1
+  },
+  "Games/Valve/2000 - Counter-Strike.md": {
+   "corrections": 5,
+   "embarrassing_links": 0,
+   "page": "Games/Valve/2000 - Counter-Strike.md",
+   "refs_contradicts": 0,
+   "refs_now": 51,
+   "refs_partial": 4,
+   "refs_supports": 47,
+   "refs_total": 51,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-counter-strike-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 2
   },
   "Games/Valve/2004 - Counter-Strike - Condition Zero.md": {
    "corrections": 4,
