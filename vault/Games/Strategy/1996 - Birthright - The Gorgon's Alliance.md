@@ -10,14 +10,14 @@ series: Birthright
 engine: Nova engine
 protagonist: Regent of Anuire (choice of 34 regents)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 description: 'Birthright: The Gorgon''s Alliance is a 1997 Sierra strategy game based on TSR''s
   Birthright setting, combining turn-based realm management, real-time battles and first-person adventures.'
 tags: [1990s, birthright, rpg, sierra, strategy]
 ---
 # Birthright: The Gorgon's Alliance
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -33,14 +33,14 @@ Computer Games Strategy Plus described the game as "effectively three products i
 > **Platforms:** DOS, Windows 95[^ref-62]
 > **Release Year:** 1997[^ref-34]
 > **Series:** Birthright
-> **Protagonist:** Regent of Anuire (choice of 34 regents)[^ref-78]
+> **Protagonist:** Regent of Anuire (choice of 34 regents)[^ref-77]
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
 The game's synopsis, as reproduced by Collection Chamber, opens: "The morning sun rose like flames of a funeral pyre, but its light brought no warmth to the ashen faces and icy spirits of Anuire's battle-weary army"[^ref-1]. The empire of Anuire has fractured into competing kingdoms, and the Gorgon builds his power through bloodtheft, killing the kings of Anuire and consuming their divinely granted bloodlines[^ref-1][^ref-24].
 
-In the Birthright setting, the gods have died and passed their powers to their descendants through their bloodlines[^ref-20]. The tabletop setting won the Origins Award for Best Roleplaying Supplement of 1995, presented in 1996[^ref-83]; PC Gamer's review says the game "won the 1996 Origins award for best fantasy game"[^ref-33], and the box copy advertises it as a winner of the 1996 Origins Award[^ref-1]. Sierra's promotional copy put the player in the role of a king "descended from the bloodlines of heroes and gods," whose blood may grant "significant powers or magical abilities" that develop with experience[^ref-77].
+In the Birthright setting, the gods have died and passed their powers to their descendants through their bloodlines[^ref-20]. The tabletop setting won the Origins Award for Best Roleplaying Supplement of 1995, presented in 1996[^ref-83]; PC Gamer's review says the game "won the 1996 Origins award for best fantasy game"[^ref-33], and the box copy advertises it as a winner of the 1996 Origins Award[^ref-1]. The Academy of Adventure Gaming Arts and Design's winners lists name other computer games in those years, among them MechWarrior II (presented at Origins 1996)[^ref-89], Master of Orion II (Best Fantasy or Science Fiction Computer Game of 1996)[^ref-90] and Final Fantasy VII (Best Roleplaying Computer Game of 1997)[^ref-91]. Sierra's promotional copy put the player in the role of a king "descended from the bloodlines of heroes and gods," whose blood may grant "significant powers or magical abilities" that develop with experience[^ref-77].
 
 ## Gameplay
 
@@ -92,7 +92,7 @@ Technical issues persist on modern systems. A 2018 user report said "the game wi
 
 ### Origins
 
-Birthright was the part of the D&D license that went to Sierra, and GameSpy's 2004 retrospective called The Gorgon's Alliance Sierra's "one and only D&D game"[^ref-20]. Sierra's InterAction magazine described the license as exclusive to Sierra, and Computer Gaming World called it Sierra's "first game based on the Advanced Dungeons and Dragons Birthright world licensed from TSR"[^ref-77][^ref-79]. The developer, Synergistic Software, was owned by Sierra: InterAction introduced its president, Bob Clardy, as head of "the newest member of the Sierra family"[^ref-77]. Synergistic also developed Hellfire, the 1997 expansion for Blizzard's Diablo[^ref-84][^ref-65].
+Birthright was the part of the D&D license that went to Sierra, and GameSpy's 2004 retrospective called The Gorgon's Alliance Sierra's "one and only D&D game"[^ref-20]. Sierra's InterAction magazine described the license as exclusive to Sierra, and Computer Gaming World called it Sierra's "first game based on the Advanced Dungeons and Dragons Birthright world licensed from TSR"[^ref-77][^ref-79]. Sierra's January 1997 advertisement for the game called it the "first game in the Birthright trilogy"[^ref-92]. The developer, Synergistic Software, was owned by Sierra: InterAction introduced its president, Bob Clardy, as head of "the newest member of the Sierra family"[^ref-77]. Synergistic also developed Hellfire, the 1997 expansion for Blizzard's Diablo[^ref-84][^ref-65].
 
 The tabletop Birthright setting was created by Rich Baker and Colin McComb, who are credited as "Birthright Author" in the game[^ref-76][^ref-83]. The setting included rules for ruling realms and fighting army battles[^ref-25].
 
@@ -144,8 +144,8 @@ MobyGames lists the game as included in three compilations: Dragon Stories (2000
 ## Downloads
 
 **Purchase / Digital Stores**
-- Currently not sold on any digital storefront[^ref-65]
-- [GOG Dreamlist](https://www.gog.com/dreamlist/game/birthright-the-gorgon-s-alliance) - Community Dreamlist
+- Currently not sold on any digital storefront as of December 2026[^ref-65]
+- [GOG Dreamlist](https://www.gog.com/dreamlist/game/birthright-the-gorgon-s-alliance) - Community Dreamlist[^ref-64]
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/birthright-the-gorgon-s-alliance-cov)[^ref-41]
@@ -196,3 +196,7 @@ MobyGames lists the game as included in three compilations: Dragon Stories (2000
 [^ref-86]: GOG.com Community Wishlist. "Birthright: The Gorgon's Alliance." Accessed November 12, 2026. https://www.gog.com/wishlist/games/birthright_the_gorgons_alliance
 [^ref-87]: MobyGames. "Birthright: The Gorgon's Alliance reviews." Accessed November 12, 2026. https://www.mobygames.com/game/1410/birthright-the-gorgons-alliance/reviews/
 [^ref-88]: GitHub - birthrightnet/BirP. "Releases." Accessed November 12, 2026. https://github.com/birthrightnet/BirP/releases
+[^ref-89]: Wayback Machine - Academy of Adventure Gaming Arts and Design. "1995 List of Winners, Presented at Origins 1996" (captured October 4, 2008). Accessed December 1, 2026. https://web.archive.org/web/20081004064828/http://www.originsgamefair.com/awards/1995
+[^ref-90]: Wayback Machine - Academy of Adventure Gaming Arts and Design. "1996 Awards, Presented at Origins 1997" (captured February 13, 2009). Accessed December 1, 2026. https://web.archive.org/web/20090213205541/http://www.originsgamefair.com/awards/1996
+[^ref-91]: Wayback Machine - Academy of Adventure Gaming Arts and Design. "1997 Awards, Presented at Origins 1998" (captured May 4, 2009). Accessed December 1, 2026. https://web.archive.org/web/20090504042524/http://www.originsgamefair.com/awards/1997
+[^ref-92]: Computer Gaming World #150 (January 1997). Sierra On-Line advertisement, "Birthright". Accessed December 1, 2026. https://archive.org/details/Computer_Gaming_World_Issue_150/page/n111/mode/2up
