@@ -10,7 +10,7 @@ series: Standalone
 engine: Sierra Creative Interpreter (SCI)
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 composer: [Chance Thomas]
 description: 'The Realm Online is one of the earliest graphical MMORPGs, launched by
   Sierra On-Line in December 1996 and still online today under Digital Alchemy.'
@@ -18,7 +18,7 @@ tags: [1990s, rpg, sierra, standalone]
 ---
 # The Realm Online
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ The Realm Online stands as one of the pioneering graphical massively multiplayer
 What makes The Realm Online particularly remarkable is its longevity—it holds the distinction of being the longest running graphical MMORPG of all time, edging out both Tibia and Ultima Online;[^ref-2] as early as 2012 it was described as "one of the longest continuously operating graphical MMOs in existence."[^ref-17] The game is also generally credited as the first MMORPG to use instances, because its battles took place on a separate map outside the open world.[^ref-1][^ref-2] Development began at Sierra's Oakhurst, California facility in 1995.[^ref-1] Despite being mostly remembered as a waypoint for players awaiting Ultima Online and EverQuest, The Realm Online has maintained an active player community through multiple ownership changes spanning nearly three decades.[^ref-2]
 
 > [!info]- Game Info
-> **Developer:** [[Sierra On-Line]] / Yosemite Entertainment[^ref-1][^ref-4]
+> **Developer:** [[Sierra On-Line]] / [[Yosemite Entertainment]][^ref-1][^ref-4]
 > **Designer:** Stephen Nichols, David Slayback (original concept)[^ref-3][^ref-17]
 > **Publisher:** Sierra On-Line[^ref-1]
 > **Engine:** Sierra Creative Interpreter (SCI)[^ref-1]
@@ -43,7 +43,7 @@ The Realm Online is set in a medieval fantasy world where players create their o
 
 The high-fantasy setting draws on Dungeons & Dragons and The Lord of the Rings; players choose a race (elf, giant, or human) and a class (warrior, adventurer, wizard, or thief).[^ref-1][^ref-4] Players can organize in-game guilds[^ref-1] and confront one another in player-versus-player skirmishes.[^ref-4] Combat is turn-based.[^ref-1] When players confront each other, their skirmishes are shown as cartoonish fights with "limbs sticking out of a cloud of dust," after which the combatants move to a tactical fighting screen; the winner takes the loser's possessions.[^ref-4]
 
-Recent content updates have expanded the game's lore significantly. The "Avalon Awoken" update introduced new areas including the Crystal Caverns open world zone and an archaeology-themed dungeon called The Dig.[^ref-6] More recently, the "Crusade Unveiled" content patch opened the Holy Caves, featuring the complex tale of the Righteous Iron Order and battles against cunning new mobs with unique combat strategies.[^ref-7] These ongoing content additions demonstrate the game's continued evolution nearly three decades after its original release.
+Recent content updates have expanded the game's lore significantly. The "Avalon Awoken" update introduced new areas including the Crystal Caverns open world zone and an archaeology-themed dungeon called The Dig.[^ref-6] More recently, the "Crusade Unveiled" content patch opened the Holy Caves, featuring the complex tale of the Righteous Iron Order and battles against cunning new mobs with unique combat strategies.[^ref-7]
 
 ## Gameplay
 
@@ -76,7 +76,7 @@ Character creation is notably unforgiving—players who make non-optimal choices
 
 Contemporary coverage was thin. Computer Gaming World's August 1996 preview called it "Sierra's multiplayer role-playing game on the Internet" and "a slicker version of the standard Sierra graphic adventure" that was "significantly more open-ended than that."[^ref-20] PC Gamer's June 1998 cover-disc entry offered a free 30-day trial and noted "as many as 2,500 people online at any one time."[^ref-21] In its September 2001 issue PC Zone's Chris Anderson reviewed it as "EverQuest's least dangerous rival," calling the graphics "at best rudimentary and at worst laughable" and the combat system "truly awful," and gave it one star out of five with the verdict "It's not very good."[^ref-19] MobyGames lists a single critic score of 40% (its public page does not name the outlet), with players averaging 3.1 out of 5 across four ratings.[^ref-4] The game launched during a transitional period for online gaming, when the infrastructure and design conventions for MMORPGs were still being established. Its 2D graphics were later compared unfavorably with 3D games such as EverQuest.[^ref-1]
 
-Whatever its critical standing, the game built a sizeable subscriber base in its early years. Sierra's InterAction reported in summer 1998 "more than 15,000 permanent residents" with "forty new immigrants" arriving daily,[^ref-23] and a May 1998 Yosemite Entertainment release described The Realm as having "over 15,000 subscribers, hosting as many as 3,000 players simultaneously."[^ref-25] A 2008 blog post says accounts fell "from about 25,000 at its peak to about 3,000."[^ref-28]
+Whatever its critical standing, the game built a sizeable subscriber base in its early years. Sierra's InterAction reported in summer 1998 "more than 15,000 permanent residents" with "forty new immigrants" arriving daily,[^ref-23] and a May 1998 [[Yosemite Entertainment]] release described The Realm as having "over 15,000 subscribers, hosting as many as 3,000 players simultaneously."[^ref-25] A 2008 blog post says accounts fell "from about 25,000 at its peak to about 3,000."[^ref-28]
 
 ### Modern Assessment
 
@@ -103,7 +103,7 @@ Slayback and Nichols had previously worked on The Sierra Network (TSN), Sierra's
 
 An intriguing aspect of the game's development involved its near-connection to the Quest for Glory franchise.
 
-After Sierra's management changed, Lori Cole recalled, she "was approached by the new Sierra to co-design a multiplayer on-line game with another designer using the QG name."[^ref-13] As Corey Cole later revealed: "Yes, the game was The Realm. It was quite far along at that point, but Sierra was looking at 'branding' it as 'World of Quest for Glory.' That sounded exciting, and they wanted us to create quests for it."[^ref-13] However, when the Coles asked about tools and support for creating quests, the developers admitted they hadn't created anything along those lines yet, assuming they could add quests at the end of the project.[^ref-13] This meeting ultimately led to the Coles working on Quest for Glory V instead.
+After Sierra's management changed, [[Lori Ann Cole|Lori Cole]] recalled, she "was approached by the new Sierra to co-design a multiplayer on-line game with another designer using the QG name."[^ref-13] As [[Corey Cole]] later revealed: "Yes, the game was The Realm. It was quite far along at that point, but Sierra was looking at 'branding' it as 'World of Quest for Glory.' That sounded exciting, and they wanted us to create quests for it."[^ref-13] However, when the Coles asked about tools and support for creating quests, the developers admitted they hadn't created anything along those lines yet, assuming they could add quests at the end of the project.[^ref-13] This meeting ultimately led to the Coles working on Quest for Glory V instead.
 
 **Development Credits** (original credit roll as posted in 2006 on the Sierra Gamers forum):[^ref-3]
 - **Original Concept:** David Slayback (called the original designer and lead programmer, as "Slaybeck," in Ken Williams' recollection)
@@ -113,10 +113,10 @@ After Sierra's management changed, Lori Cole recalled, she "was approached by th
 - **Art:** Linda Lubken, Mike Cicchi, Deanna Yhalkee, Tim Loucks, Dan Peters, Scott Multer, Al Eufrasio, Ananda Linde, Robin Phanco, Jason Piel, Barry T. Smith, Clayton Larabie, Michael Hutchison, Christopher Willis
 - **Music:** Victor Crews, Dan Kehler
 - **Writing:** [[Leslie Balfour]] (who recalls being hired as a writer for The Realm by David Slayback[^ref-36]), Nancy Grimsley
-- **Composer:** Chance Thomas[^ref-1]
+- **Composer:** Chance Thomas[^ref-1][^ref-37]
 - **In-world map:** Richard Powell, who drew the map as the in-game cartographer "Ricky Paulo" and had worked on Space Quest, Lighthouse, Gabriel Knight 2 and Outpost 2[^ref-23]
 
-**MobyGames credits** (read via the MobyGames API):[^ref-4] Executive Producers [[Ken Williams]] and Craig Alexander; Producer Mark Zechiel; Art Director Linda Lubken; Designer and System Architect Stephen Nichols; and Assistant Designer and Programmer Janus Anderson. MobyGames' entry for The Realm lists [[Leslie Balfour]] under Special Thanks To;[^ref-35] her own account is that David Slayback hired her as a writer for The Realm.[^ref-36]
+**MobyGames credits**:[^ref-4] Executive Producers [[Ken Williams]] and Craig Alexander; Producer Mark Zechiel; Art Director Linda Lubken; Designer and System Architect Stephen Nichols; and Assistant Designer and Programmer Janus Anderson. MobyGames' entry for The Realm lists [[Leslie Balfour]] under Special Thanks To;[^ref-35] her own account is that David Slayback hired her as a writer for The Realm.[^ref-36]
 
 **Later-era contributors:** Jordan Neville, a member of Rat Labs LLC, which acquired the rights to develop and maintain the game in the late 2010s, was not part of the Sierra-era team; Wikipedia's infobox also lists him as a designer, which is not supported by the original credit roll.[^ref-30][^ref-3]
 
@@ -144,6 +144,7 @@ A key technical consideration was accommodating the limitations of mid-1990s int
 - **Maximum Level:** 1000 (Despothes Grove); 300 (Mabon's Gamble, after Whispers in the Woods)
 - **Launcher:** Digital Alchemy Launcher (current)
 - **Client:** the rebuilt client released 30 March 2026 lifts the old 16-bit limit of 65,535 objects to over one million[^ref-32]
+- **Client consolidation:** as of 12 November 2026 both Mabon's Gamble and Despothes' Grove are moving to the new cross-platform client, with a Despothes' Grove release-candidate build in the RC tab; the two clients share most of their codebase[^ref-38]
 
 ### Cut Content
 
@@ -165,6 +166,7 @@ Additionally, Ken Williams wrote in 2003, "I think that after the sale, AT&T mad
 | Whispers in the Woods | 6 Mar 2026 | Windows | Expansion patch: Zenders Woods, Devon Forest, town of Wen, four dungeons, level cap 300[^ref-31] |
 | Client rebuild | 30 Mar 2026 | Windows | New client officially released; object limit raised from 65,535 to over one million[^ref-32] |
 | Cross-platform beta | Nov 2026 | macOS, Linux | Native macOS and Linux launcher and client in beta[^ref-33] |
+| Client consolidation | 12 Nov 2026 | Cross-platform client | Mabon's Gamble and Despothes' Grove transition to the new cross-platform client[^ref-38] |
 
 **Engine Information:**[^ref-1][^ref-4]
 The game was built on a modified version of Sierra's Creative Interpreter (SCI) engine, the same technology powering Sierra's adventure games.[^ref-17] A C++ rewrite Ken Williams recalled seeing is not known to have shipped.[^ref-3][^ref-12]
@@ -193,7 +195,7 @@ Character creation has also been criticized as unforgiving: a character that is 
 
 ## Voice Cast
 
-No voice cast is credited for The Realm Online. Player communication runs through text, including private messages and chat rooms.[^ref-1] Music is credited to composer Chance Thomas,[^ref-1] with Victor Crews and Dan Kehler listed for music in the game's credits.[^ref-3]
+No voice cast is credited for The Realm Online. Player communication runs through text, including private messages and chat rooms.[^ref-1] Music is credited to composer Chance Thomas,[^ref-1][^ref-37] with Victor Crews and Dan Kehler listed for music in the game's credits.[^ref-3]
 
 ## Legacy
 
@@ -210,7 +212,7 @@ However, the game struggled to maintain its player base as competition emerged. 
 The Realm Online has passed through numerous corporate hands, reflecting the turbulent nature of the early online gaming industry:[^ref-1][^ref-12]
 
 1. **Sierra On-Line / Yosemite Entertainment (1996-1999):** Original developer and publisher; the May 1998 release still presents The Realm as a Yosemite Entertainment (Sierra FX) product[^ref-25]
-2. **World Opponent Network:** Sierra's online gaming division, listed by Wikipedia as an owner without dates[^ref-1]
+2. **World Opponent Network:** Sierra's online gaming division, listed by Wikipedia as publisher 1998-1999[^ref-1]
 3. **Codemasters (1999-2003):** British games publisher; its December 1999 release says the transition from Sierra happened "this fall"[^ref-27]
 4. **Norseman Games (2003-2018 developer; publisher until 2023):** Family-owned company led by a former player[^ref-1][^ref-29]; a forum poster in 2003 described the buyers as "a group of loyal fans"[^ref-12]
 5. **Rat Labs / Realm Worlds (2018-2023):** Community operators
@@ -265,6 +267,7 @@ Ken Williams later said the game "needed an engineer to lead it more than a crea
 
 - [[1991 - The Shadow of Yserbius]]
 - [[1993 - Fates of Twinion]]
+- [[Sierra Network Series]]
 
 ## References
 
@@ -304,3 +307,5 @@ Ken Williams later said the game "needed an engineer to lead it more than a crea
 [^ref-34]: [Engadget – The Game Archaeologist: Steve Nichols' The Realm Online debriefing, part 2 (2012)](https://www.engadget.com/2012-12-01-the-game-archaeologist-steve-nichols-the-realm-online-debriefi.html) – Nichols on the version 2.x to 3.x upgrade and "a limited character wipe"
 [^ref-35]: [MobyGames – Leslie Balfour (Wayback copy, Dec 27, 2023)](https://web.archive.org/web/20231227165842/https://www.mobygames.com/person/42242/leslie-balfour/) – The Realm (1997, Windows): Special Thanks To
 [^ref-36]: [Campo Santo Quarterly – Selected stories from the days of Laura Bow (Wayback copy, Mar 30, 2020)](https://web.archive.org/web/20200330012511/https://quarterly.camposanto.com/selected-stories-from-the-days-of-laura-bow-5302099438a7) – Leslie Balfour: "David Slayback hired me as a writer for The Realm"
+[^ref-37]: [Game Developer – Interview with Chance Thomas, game composer](https://www.gamedeveloper.com/audio/interview-with-chance-thomas-game-composer) – Credits list "The Realm Online (music composition)"; "I worked on The Realm, Quest for Glory V: Dragon Fire, SWAT 2"
+[^ref-38]: [The Realm Server – Client & Server Updates – Another Big Step Forward! (12 Nov 2026)](https://www.realmserver.com/post/client-server-updates-another-big-step-forward) – "transitioning both Mabon's Gamble (MG) and Despothes' Grove (DG) to the new cross-platform client"; "share most of their codebase"
