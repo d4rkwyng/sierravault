@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: 3-D Ultra Pinball engine (improved; up to 800x600, 256 colors)
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: "2026-12-01"
 description: '3-D Ultra NASCAR Pinball is a virtual pinball game that combines two
   of America''s favorite pastimes: energetic pinball and high-speed car racing. Released
   in late 1998 by Dynamix and Sierra Attractions, it is the fourth game in the 3-D
@@ -20,7 +20,7 @@ last_modified: 2026-11-12T08:50:00-07:00
 ---
 # 3-D Ultra NASCAR Pinball
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -168,7 +168,7 @@ The game was included in several compilations[^ref-13][^ref-19]:
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold on GOG or Steam (checked November 12, 2026).
+- Not currently sold on GOG or Steam (as of November 2026).
 
 **Download / Preservation**
 - [MobyGames](https://www.mobygames.com/game/4085/3-d-ultra-nascar-pinball/)
@@ -204,7 +204,7 @@ The game was included in several compilations[^ref-13][^ref-19]:
 [^ref-3]: [Wikipedia – 3-D Ultra NASCAR Pinball](https://en.wikipedia.org/wiki/3-D_Ultra_NASCAR_Pinball) – publisher, European title, review scores, driver selection, motion capture, awards; its "greater color depth" engine claim
 [^ref-6]: [Amazon India – 3D Ultra Nascar Pinball](https://www.amazon.in/3D-Ultra-Nascar-Pinball-PC/dp/B000042OKW) – product description, user reviews (4.4/5 from 5 ratings)
 [^ref-8]: [Collection Chamber – 3D Ultra NASCAR Pinball](https://collectionchamber.blogspot.com/p/3d-ultra-nascar-pinball-aka-3d-ultra.html) – series position, back-of-box text, table count discrepancy, modern assessment
-[^ref-9]: [GameOver – 3D NASCAR Review](https://www.game-over.net/review/november/3dnascar/index.html) – review score, gameplay details, championship goal, missing driver, difficulty criticism
+[^ref-9]: [GameOver – 3D NASCAR Review](https://www.game-over.net/review/november/3dnascar/index.html) ([archived](https://web.archive.org/web/19990429182205/http://game-over.net/review/november/3dnascar/index.html)) – review score, gameplay details, championship goal, missing driver, difficulty criticism
 [^ref-10]: [IGN – 3D Ultra NASCAR Pinball Review](https://www.ign.com/articles/1999/01/28/3d-ultra-nascar-pinball) – Jason Bates review (January 28, 1999), score, criticism, pricing, installation size
 [^ref-11]: [The Daily Downforce – 1998 3D Ultra NASCAR Pinball](https://dailydownforce.com/1998-3d-ultra-nascar-pinball/) – developer/publisher relationship, modern assessment
 [^ref-12]: [MyAbandonware – 3-D Ultra NASCAR Pinball](https://www.myabandonware.com/game/3-d-ultra-nascar-pinball-3ff) – user ratings (4.84/5, 19 votes), download versions, user comments, technical issues

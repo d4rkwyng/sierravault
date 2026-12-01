@@ -10,14 +10,14 @@ series: Homeworld
 engine: Homeworld 2 Engine
 protagonist: Karan S'jet / Fleet Command
 sierra_lineage: Sierra Published
-last_updated: '2026-11-14'
+last_updated: "2026-12-01"
 composer: [Paul Ruskay]
 description: "Homeworld Remastered Collection is Gearbox Software's 2015 restoration of Relic Entertainment's space real-time strategy games Homeworld and Homeworld 2, released on February 25, 2015 alongside the original Classic versions."
 tags: [2010s, homeworld, sierra, strategy]
 ---
 # Homeworld Remastered Collection
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -367,7 +367,7 @@ The Remastered Collection demonstrated how to properly preserve gaming history. 
 [^ref-20]: [GameSpot – Original Homeworld Review](http://www.gamespot.com/reviews/homeworld-review/1900-2537718/) – 9/10 score, mission count, multiplayer details
 [^ref-21]: [Game Informer – Homeworld Remastered Review](https://www.gameinformer.com/games/homeworld_remastered/b/pc/archive/2015/03/03/reliving-the-sci-fi-past.aspx) – 8/10 score, persistent fleet, technical issues
 [^ref-22]: [GameFAQs – Homeworld Walkthrough](https://gamefaqs.gamespot.com/pc/141615-homeworld/faqs/45211) – mission details, Adagio for Strings info, bugs
-[^ref-24]: [Game-Over.net – Homeworld Review](https://www.game-over.net/review/oct99/homeworld/) – 92% score, ship counts, playable races
+[^ref-24]: [Game-Over.net – Homeworld Review](https://www.game-over.net/review/oct99/homeworld/) ([archived](https://web.archive.org/web/20030305015513/http://www.game-over.net/review/oct99/homeworld/)) – 92% score, ship counts, playable races
 [^ref-25]: [GOG.com – Homeworld Remastered Collection](https://www.gog.com/en/game/homeworld_remastered_collection) – technical specs, multiplayer details, content list
 [^ref-26]: [Gearbox Entertainment Support – Update Information](https://support.gearboxsoftware.com/hc/en-us/articles/205281840-Homeworld-Remastered-Collection-Update-Information) – patch notes, formation rewrite, update history
 [^ref-27]: [PC Gamer – Homeworld Remastered Review](http://www.pcgamer.com/homeworld-remastered-review/) – 92/100 score, Tom Senior quotes

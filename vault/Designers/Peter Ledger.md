@@ -5,11 +5,11 @@ birth_year: 1945
 death_year: 1994
 notable_games: ["Conquests of Camelot: The Search for the Grail", "Ringworld: Revenge of the Patriarch", "Blue Force"]
 companies: ["Sierra On-Line, Inc.", "Tsunami Media, Inc.", "Interplay Productions"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-01"
 ---
 # Peter Ledger
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -101,7 +101,7 @@ Eliot R. Brown, remembering the 1979 Marvel offices, wrote that Ledger "was one 
 [^ref-23]: [MobyGames - Peter Ledger (Wayback, 2023-04-04)](https://web.archive.org/web/20230404224032/https://www.mobygames.com/person/14232/peter-ledger/) — Ringworld "Backgrounds", Blue Force "Background Renderings", Blood & Magic "Background Illustrator (Howl of Vengence)"
 [^ref-24]: [Wikipedia - Conquests of Camelot](https://en.wikipedia.org/wiki/Conquests_of_Camelot:_The_Search_for_the_Grail) — "Marx did the majority of the design work while Ledger created the game and package art"
 [^ref-25]: [Christy Marx - Peter Ledger Biography (Wayback, 2016-09-03)](https://web.archive.org/web/20160903115126/http://www.christymarx.com/ledger/plbio.htm) — "25 Oct. 1945 - 18 Nov. 1994"; born in Sydney; 1988 Sierra deal; Warriors of the Shadow Realm; death and burial in Oakhurst
-[^ref-26]: [Christy Marx - Biography](https://christymarx.com/writing/cmbio.htm) — "He hated it and quit after the first game"
+[^ref-26]: [Christy Marx - Biography](https://christymarx.com/writing/cmbio.htm) ([archived](https://web.archive.org/web/20161011031203/https://christymarx.com/writing/cmbio.htm)) — "He hated it and quit after the first game"
 [^ref-27]: [Polygon - From G.I. Joe to Zynga: the three-decade career of Christy Marx (2013)](https://www.polygon.com/features/2013/6/26/4429774/gi-joe-zynga-christy-marx/) — Headhunter call; "hired as a writer/designer team"; 16-colour limits "proved frustrating"; death on 18 November 1994
 [^ref-28]: [Hardcore Gaming 101 - Conquests of Camelot (Wayback, 2022-12-10)](https://web.archive.org/web/20221210063747/http://www.hardcoregaming101.net/conquests-of-camelot/) — "with artwork provided by her husband Peter Ledger"
 [^ref-29]: [Wikipedia - Weirdworld](https://en.wikipedia.org/wiki/Weirdworld) — "airbrush colorist Peter Ledger" on "Warriors of the Shadow Realm", Marvel Super Special #11–13 (1979)

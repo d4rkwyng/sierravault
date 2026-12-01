@@ -10,14 +10,14 @@ series: Pharaoh
 engine: Caesar III engine
 protagonist: Player's family lineage (player-named)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: "2026-12-01"
 description: Pharaoh is an isometric city-building game set in ancient Egypt, developed
   by Impressions Games and published by Sierra Studios for Windows around the turn of October and November 1999.
 tags: [1990s, impressions-city-building-series, sierra]
 ---
 # Pharaoh
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -203,7 +203,7 @@ A remake, Pharaoh: A New Era, was released by Triskell Interactive and Dotemu on
 [^ref-26]: [Steam – Pharaoh + Cleopatra](https://store.steampowered.com/app/564530/) – original game currently sold as Pharaoh + Cleopatra
 [^ref-27]: [GameSpot – Pharaoh (game page)](https://www.gamespot.com/games/pharaoh/) – first release date listed as October 31, 1999
 [^ref-28]: [GameSpot – Pharaoh Development-Team Chat (Wayback Machine, 7 July 2001 capture)](https://web.archive.org/web/20010707020507/http://gamespot.com:80/gamespot/stories/news/0,10870,2446690,00.html) – news item updated 11/02/99: retail release and the November 4 developer chat with Chris Beatrice, Darrin Horbal, Jon Payne, Greg Sheppard and Ken Parker
-[^ref-29]: [Game-Over – Pharaoh review (December 1999)](https://www.game-over.net/review/dec99/pharaoh/) – 90% score, category ratings, roadblocks, festival squares and monuments
+[^ref-29]: [Game-Over – Pharaoh review (December 1999)](https://www.game-over.net/review/dec99/pharaoh/) ([archived](https://web.archive.org/web/20011112223922/http://www.game-over.net/review/dec99/pharaoh/)) – 90% score, category ratings, roadblocks, festival squares and monuments
 [^ref-30]: [PC Gamer – Pharaoh review by Andrew S. Bub (Wayback Machine, 29 March 2008 capture)](https://web.archive.org/web/20080329000815/http://www.pcgamer.com/archives/2005/07/pharaoh.html) – 83% score, highs, lows and bottom line
 [^ref-31]: [The Sierra Help Pages – Pharaoh Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/PharaohSeriesUpdates.html) – Pharaoh 1.1 to 1.2 update and 1.1 patches in several languages
 [^ref-32]: [Impressions Games Wiki – Pharaoh](https://impressionsgames.fandom.com/wiki/Pharaoh) – patch 1.1 (1 March 2000) and patch 1.2 (5 April 2000) contents

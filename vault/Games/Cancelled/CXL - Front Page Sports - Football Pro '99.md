@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: 3D-arcade engine (Direct3D support)
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: "2026-12-01"
 description: NFL Football Pro '99 (developed as Front Page Sports Football Pro 99)
   was released on December 22, 1998 and recalled on January 21, 1999; its planned
   successor, NFL Football Pro 2000, was cancelled.
@@ -18,7 +18,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports Football Pro 99
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -224,7 +224,7 @@ The recall's long-term impact on Sierra Sports was significant. The planned NFL 
 [^ref-1]: [Wikipedia – Front Page Sports Football](https://en.wikipedia.org/wiki/Front_Page_Sports_Football) – series history, version information, reception, sales data, awards, development notes, trivia, bugs
 [^ref-2]: [IGN – Name Change for Sierra Games](https://www.ign.com/articles/1998/09/17/name-change-for-sierra-games) – rebranding information, Ken Schramm quotes, release date
 [^ref-3]: [Wikipedia – NFL Football Pro '99](https://en.wikipedia.org/wiki/NFL_Football_Pro_%2799) – release date, developer, publisher, 3D engine announcement, recall information, David Grenewetzki statement, PC Accelerator review
-[^ref-4]: [GameOver – NFL Football Pro 99 Review](https://www.game-over.net/review/jan99/nfl99/) – gameplay details, technical specifications, Howard David voice acting (spelled "Howard Davis" in the review), extensive bug documentation, review score
+[^ref-4]: [GameOver – NFL Football Pro 99 Review](https://www.game-over.net/review/jan99/nfl99/) ([archived](https://web.archive.org/web/20251031072725/https://www.game-over.net/review/jan99/nfl99/)) – gameplay details, technical specifications, Howard David voice acting (spelled "Howard Davis" in the review), extensive bug documentation, review score
 [^ref-5]: [MobyGames – NFL Football Pro '99](https://www.mobygames.com/game/219695/nfl-football-pro-99/) – December 22, 1998 Windows release, developer Synergistic Software, publisher Sierra On-Line, box feature list, recall date
 [^ref-6]: [Sports Business Journal – July 1999](https://www.sportsbusinessjournal.com/Journal/Issues/1999/07/19/No-Topic-Name/Shoe-Market-Gives-Sudden-Cold-Shoulder-To-New-Grizzly-Steve-Francis/) – Jerry Maguire League usage
 [^ref-7]: [Sports Business Journal – July 1999](https://www.sportsbusinessjournal.com/Journal/Issues/1999/07/26/No-Topic-Name/Joel-Bell-Sues-Ex-Employer-Advantage-Pre-Draft-Training-Facility-Loses-Chief/) – Jerry Maguire League details
@@ -246,13 +246,13 @@ The recall's long-term impact on Sierra Sports was significant. The planned NFL 
 
 [^ref-19]: [CNET Gamecenter – What's in Stores Next Week (Dec. 18, 1998, Wayback)](https://web.archive.org/web/20000817181118/http://www.gamecenter.com/News/Item/0,3,0-2355,00.html) – "waiting until December 22 for games ... such as Sierra's NFL Football Pro 1999"
 
-[^ref-20]: [MobyGames – Front Page Sports: Football Pro '98](https://www.mobygames.com/game/41377/front-page-sports-football-pro-98/) – Windows release November 3, 1997 (read via the MobyGames API)
+[^ref-20]: [MobyGames – Front Page Sports: Football Pro '98](https://www.mobygames.com/game/41377/front-page-sports-football-pro-98/) – Windows release November 3, 1997
 
-[^ref-21]: [MobyGames – Front Page Sports: Football Pro '95](https://www.mobygames.com/game/116779/front-page-sports-football-pro-95/) – DOS release October 25, 1994 (read via the MobyGames API)
+[^ref-21]: [MobyGames – Front Page Sports: Football Pro '95](https://www.mobygames.com/game/116779/front-page-sports-football-pro-95/) – DOS release October 25, 1994
 
-[^ref-22]: [MobyGames – Front Page Sports: Football Pro '96 Season](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/) – DOS release 1995 (read via the MobyGames API)
+[^ref-22]: [MobyGames – Front Page Sports: Football Pro '96 Season](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/) – DOS release 1995
 
-[^ref-23]: [MobyGames – Front Page Sports: Football Pro '97](https://www.mobygames.com/game/145353/front-page-sports-football-pro-97/) – Windows release 1996 (read via the MobyGames API)
+[^ref-23]: [MobyGames – Front Page Sports: Football Pro '97](https://www.mobygames.com/game/145353/front-page-sports-football-pro-97/) – Windows release 1996
 
 [^ref-24]: [Web Archive – Sierra press release, "Front Page Sports: Football Pro '98" (Business Wire via MPOG.COM, Nov. 3, 1997)](https://web.archive.org/web/19990901152908/http://www.idle.com/~mpogpr/viewpr.cgi?item=68) – correct spelling of the announcer's name: "play-by-play commentary from CBS radio's Howard David" (Football Pro '98)
 

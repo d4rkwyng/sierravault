@@ -10,7 +10,7 @@ series: Krondor
 engine: True3D
 protagonist: Squire James
 sierra_lineage: Core Sierra
-last_updated: '2026-11-13'
+last_updated: "2026-12-01"
 composer: [Chuck Mitchell]
 description: Return to Krondor is a 1998 fantasy role-playing game by PyroTechnix and
   7th Level, published by Sierra Studios as the sequel to Betrayal at Krondor.
@@ -18,7 +18,7 @@ tags: [1990s, krondor, rpg, sierra]
 ---
 # Return to Krondor
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -287,12 +287,12 @@ No download is listed: the game is sold on GOG.com and Steam.
 ## References
 
 [^ref-1]: [Wikipedia – Return to Krondor](https://en.wikipedia.org/wiki/Return_to_Krondor) – release date, developer, publisher, reviews, awards, development history
-[^ref-2]: [GOG.com – Return to Krondor](https://www.gog.com/en/game/return_to_krondor) – plot summary, user ratings, system requirements; page lists release date 1998-11-30 and publisher Activision (checked November 11, 2026)
+[^ref-2]: [GOG.com – Return to Krondor](https://www.gog.com/en/game/return_to_krondor) – plot summary, user ratings, system requirements; page lists release date 1998-11-30 and publisher Activision (as of November 2026)
 [^ref-3]: [Computer Games Strategy Plus Review (Archived)](https://web.archive.org/web/20050208084731/http://www.cdmag.com/articles/016/083/return_krondor_review.html) – John Altman review quotes
 [^ref-4]: [GOG.com Forum – New Release Announcement](https://www.gog.com/forum/general_archive/new_release_return_to_krondor/page1) – GOG.com release, March 4, 2010
 [^ref-5]: [MobyGames – Return to Krondor](https://www.mobygames.com/game/458/return-to-krondor/) – credits, trivia, user reviews, aggregate score (critics 75% from 31 ratings, Moby Score 7.2, as of November 11, 2026), release date November 30, 1998, "Included in" compilations, gameplay description
 [^ref-6]: [ModDB – Return to Krondor](https://www.moddb.com/games/return-to-krondor) – feature highlights
-[^ref-7]: [Steam Store Page](https://store.steampowered.com/app/564960/Return_to_Krondor/) – plot description, system requirements; checked November 11, 2026: Mixed, 65% of 104 user reviews positive, release date Nov 30, 1998, publisher Activision, member of the 52-item Activision Collection bundle
+[^ref-7]: [Steam Store Page](https://store.steampowered.com/app/564960/Return_to_Krondor/) – plot description, system requirements; as of November 2026: Mixed, 65% of 104 user reviews positive, release date Nov 30, 1998, publisher Activision, member of the 52-item Activision Collection bundle
 [^ref-8]: [Amazon UK Product Page](https://www.amazon.co.uk/Sierra-UK-Return-To-Krondor/dp/B00004UA0N) – game features, character descriptions
 [^ref-9]: [Prima Strategy Guide (Amazon)](https://www.amazon.com/Return-Krondor-Primas-Official-Strategy/dp/0761507094) – character names, chapter count
 [^ref-10]: [TV Tropes – Return to Krondor](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/ReturntoKrondor) – trivia, character dialogue, development notes
@@ -303,7 +303,7 @@ No download is listed: the game is sold on GOG.com and Steam.
 [^ref-16]: [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Return_to_Krondor) – technical issues, controls, compatibility
 [^ref-17]: [Crydee.com – Return to Krondor](https://www.crydee.com/raymond-feist/games/computer-based/return-to-krondor) – features, system requirements
 [^ref-19]: [Angelfire Walkthrough](https://web.archive.org/web/20250904022449/https://www.angelfire.com/hero/tjekanefir/rkrondor.htm) – gameplay details, chapter structure
-[^ref-20]: [IGN Review](https://www.ign.com/articles/1999/01/29/return-to-krondor) – score, gameplay features; page header shows "Initial Release: Nov 8, 1998" (checked November 11, 2026)
+[^ref-20]: [IGN Review](https://www.ign.com/articles/1999/01/29/return-to-krondor) – score, gameplay features; page header shows "Initial Release: Nov 8, 1998"
 [^ref-21]: [GameSpot Review](https://www.gamespot.com/reviews/return-to-krondor-review/1900-2532792/) – score, technical assessment
 [^ref-22]: [CNET Gamecenter Review (Archived)](https://web.archive.org/web/20000823093208/http://gamecenter.com/Reviews/Item/0,6,0-2367,00.html) – Arinn Dembo review; Jazhara, William, Kendaric and Solon described
 [^ref-23]: [Computer Gaming World Review (Archived)](https://web.archive.org/web/20000816011313/http://www.gamespot.com/rpg/returnto/review_cgw.html) – Petra Schlunk review, system requirements
@@ -327,10 +327,10 @@ No download is listed: the game is sold on GOG.com and Steam.
 [^ref-43]: [GameSpot Sales Figures](https://www.gamespot.com/articles/latest-pc-sales-figures/1100-2619252/) – sales chart ranking
 [^ref-44]: [Sierra Chest](https://sierrachest.com/index.php?a=games&id=209&title=return-to-krondor&fld=box) – packaging variants, included demos, first release 1998-11-30
 [^ref-45]: [GameFAQs](https://gamefaqs.gamespot.com/pc/90603-return-to-krondor/faqs) – alternate title, guides; release listed as November 30, 1998 on the game page
-[^ref-46]: [Speedrun.com Guide](https://www.speedrun.com/return_to_krondor/guides/g6i9r) – speedrunning strategies; the game's speedrun.com page (checked November 11, 2026) shows one Any% leaderboard, 13 runs, 2 players, 2 followers
+[^ref-46]: [Speedrun.com Guide](https://www.speedrun.com/return_to_krondor/guides/g6i9r) – speedrunning strategies; the game's speedrun.com page shows (as of November 2026) one Any% leaderboard, 13 runs, 2 players, 2 followers
 [^ref-47]: [Ataniel.org Fan Site](http://www.ataniel.org/rkrondor3.htm) – fan resources
 [^ref-48]: [Narkive Forum – Soundtrack Discussion](https://comp.sys.ibm.pc.games.rpg.narkive.com/jfRmTQ8C/crosspost-return-to-krondor-soundtrack) – fan testimonials, Raymond Feist response
-[^ref-50]: [Game-Over.net Review](https://www.game-over.net/review/december/rtk/) – series intentions
+[^ref-50]: [Game-Over.net Review](https://www.game-over.net/review/december/rtk/) ([archived](https://web.archive.org/web/20031101083049/http://www.game-over.net/review/december/rtk/)) – series intentions
 [^ref-51]: [MobyGames – Return to Krondor Windows credits](https://www.mobygames.com/game/458/return-to-krondor/credits/windows/) – full credits with role labels, voice talent
 [^ref-52]: [GameSpot – New Releases, November 24, 1998 (Archived)](https://web.archive.org/web/20000606102406/http://headline.gamespot.com/news/98_11/24_pc_new/index.html) – North American release date
 [^ref-53]: [Computer Gaming World #117 (April 1994), letter "New Riftwar In Krondor?" (archive.org scan)](https://archive.org/details/Computer_Gaming_World_Issue_117) – p. 142: Dynamix "elected to terminate both the project and the project's guiding force on the computer side, John Cutter"

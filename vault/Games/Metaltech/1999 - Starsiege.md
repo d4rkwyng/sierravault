@@ -10,7 +10,7 @@ series: Earthsiege / Metaltech
 engine: Darkstar
 protagonist: Harabec Weathers (Human Campaign) / Prometheus (Cybrid Campaign)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-13'
+last_updated: "2026-12-01"
 composer: [Timothy Steven Clarke (Loudmouth Studios)]
 description: Starsiege is a mecha-style vehicle simulation game developed by Dynamix
   and published by Sierra On-Line, released in March 1999 for Microsoft Windows.
@@ -18,7 +18,7 @@ tags: [1990s, earthsiege-metaltech, sierra, simulation]
 ---
 # Starsiege
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -282,7 +282,7 @@ The game's legacy is complicated by its commercial failure, which CNET Gamecente
 [^ref-15]: [Internet Archive – Prima's Official Strategy Guide](https://archive.org/details/starsiege-primas-official-strategy-guide) – Blake Hutchins contribution, strategy guide details
 [^ref-16]: [Starsiege Compendium – Backstory](https://starsiegecompendium.com/writersguide/wg-backstory.html) – Chris Cole backstory, timeline details
 [^ref-18]: [IGN – Starsiege (Archive)](https://web.archive.org/web/20210501234053/https://www.ign.com/articles/1999/04/07/starsiege) – Tal Blevins review, control praise, vehicle/weapon counts
-[^ref-19]: [GameOver – Starsiege Review](https://www.game-over.net/review/mar99/starsiege/) – 82% score, OpenGL criticism, MechWarrior comparison
+[^ref-19]: [GameOver – Starsiege Review](https://www.game-over.net/review/mar99/starsiege/) ([archived](https://web.archive.org/web/20211129112524/http://www.game-over.net/review/mar99/starsiege/)) – 82% score, OpenGL criticism, MechWarrior comparison
 [^ref-20]: [GameRevolution – Starsiege Review](https://www.gamerevolution.com/review/32827-starsiege-review) – B+ score, multiplayer praise, sequel mention
 [^ref-21]: [Dynamix Press Release (Archive)](https://web.archive.org/web/19980627112604/http://www.dynamix.com/pr/starsiege-pr.html) – Jeff Tunnell quote, mission/weapon counts, engine features
 [^ref-23]: [GameFAQs – Starsiege FAQ](https://gamefaqs.gamespot.com/pc/89815-starsiege/faqs/36621) – progression system, technology access

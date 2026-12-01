@@ -10,14 +10,14 @@ series: K.A.A. series
 engine: Unknown
 protagonist: Player-selected fighter
 sierra_lineage: Core Sierra
-last_updated: '2026-11-21'
+last_updated: "2026-12-01"
 description: CyberGladiators is a one-on-one 3D fighting game released in November
   1996 for Windows 95, developed by Dynamix, Inc. under its short-lived k.a.a. action label and published by Sierra On-Line.
 tags: [1990s, k-a-a-series, sierra]
 ---
 # CyberGladiators
 
-<small style="color: gray">Last updated: November 21, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -281,7 +281,7 @@ Reviewers mostly agreed on the game's strengths and weaknesses. Its 3D graphics 
 [^ref-7]: [Sierra Chest – CyberGladiators Walkthrough](https://sierrachest.com/index.php?a=games&id=216&title=cybergladiators&fld=walkthrough) – Background story, controls, roster, arenas, boss code rules, windowed-mode requirement
 [^ref-8]: [GameFAQs – CyberGladiators FAQ](https://gamefaqs.gamespot.com/pc/197019-cybergladiators/faqs/17775) – Controls, gameplay mechanics, unlock conditions, boss abilities
 [^ref-9]: [Cheatbook.de – CyberGladiators Walkthrough](https://www.cheatbook.de/wfiles/cybergladiators.htm) – Story background, narrative quotes
-[^ref-10]: [Lutris – Cyber Gladiators](https://lutris.net/games/cyber-gladiators/) – Story summary, installation notes
+[^ref-10]: [Lutris – Cyber Gladiators](https://lutris.net/games/cyber-gladiators/) ([archived](https://web.archive.org/web/20230402001309/https://lutris.net/games/cyber-gladiators/)) – Story summary, installation notes
 [^ref-11]: [NeverDieMedia – Cyber Gladiators](https://www.neverdiemedia.com/products/cyber-gladiators) – Plot summary
 [^ref-13]: [Neoseeker – CyberGladiators](https://www.neoseeker.com/cybergladiators/) – System requirements, roster size (text reprinted from GameSpot's review)
 [^ref-15]: [MyAbandonware – CyberGladiators](https://www.myabandonware.com/game/cybergladiators-gwm) – User rating, download size, compatibility issues, user comments

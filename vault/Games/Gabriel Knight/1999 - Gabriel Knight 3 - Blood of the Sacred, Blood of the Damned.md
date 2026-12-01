@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: G-Engine
 protagonist: Gabriel Knight
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: "2026-12-01"
 description: 'Gabriel Knight 3: Blood of the Sacred, Blood of the Damned is the third
   and final installment in Jane Jensen''s Gabriel Knight adventure series, a 1999 3D
   adventure set in Rennes-le-Château.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, gabriel-knight, jane-jensen, sierra]
 ---
 # Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -220,7 +220,7 @@ The game was re-released as part of Sierra's Best Seller Series in 2001[^ref-15]
 [^ref-93]: [The Digital Antiquarian — The Mystery of Rennes-le-Château, Part 4: Non-Fiction Meets Fiction](https://www.filfre.net/2026/04/the-mystery-of-rennes-le-chateau-part-4-non-fiction-meets-fiction/) — Apr 17, 2026 follow-up examining GK3's engagement with the real-world Rennes-le-Château mystery
 [^ref-94]: [The Digital Antiquarian — The Mystery of Rennes-le-Château, Part 5: The Man Behind the Curtain](https://www.filfre.net/2026/05/the-mystery-of-rennes-le-chateau-part-5-the-man-behind-the-curtain/) — May 1, 2026 follow-up unwinding the historical hoax that GK3 dramatized
 [^ref-20]: https://gabrielknight.fandom.com/wiki/Gabriel_Knight_3:_Blood_of_the_Sacred,_Blood_of_the_Damned - Comprehensive wiki entry with detailed plot synopsis and cast list
-[^ref-21]: https://www.game-over.net/review/dec99/gk3/index.html - Contemporary Game Over review from December 1999
+[^ref-21]: https://www.game-over.net/review/dec99/gk3/index.html ([archived](https://web.archive.org/web/20011226044706/http://www.game-over.net/review/dec99/gk3/index.html)) - Contemporary Game Over review from December 1999
 [^ref-27]: https://www.gamerevolution.com/review/32896-gabriel-knight-3-review - Contemporary GameRevolution review (January 2000)
 [^ref-28]: https://www.gamespot.com/reviews/gabriel-knight-3-blood-of-the-sacred-blood-of-the-/1900-2536249/ - Primary GameSpot review with detailed criticism
 [^ref-34]: http://gkpages.altervista.org/Interviews/DesignerDiaries_04.html - Primary development diary from Jane Jensen, June 1998

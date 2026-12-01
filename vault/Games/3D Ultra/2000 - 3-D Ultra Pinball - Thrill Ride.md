@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: "2026-12-01"
 description: '3-D Ultra Pinball: Thrillride is a Hersheypark-themed pinball game developed
   by Dynamix and published by Sierra On-Line in 2000 for Windows and Macintosh, with a Game Boy Color version by Left Field Productions.'
 tags: [2000s, 3-d-ultra-pinball, sierra]
@@ -18,7 +18,7 @@ last_modified: 2026-11-12T12:00:00-07:00
 ---
 # 3-D Ultra Pinball: Thrillride
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -275,7 +275,7 @@ The Game Boy Color port demonstrated the challenges of translating pinball physi
 [^ref-3]: [IGN – 3D Ultra Pinball: Thrill Ride (PC Review)](https://www.ign.com/articles/2000/09/02/3d-ultra-pinball-thrill-ride) – review score 7.9, gameplay analysis, simulation quality
 [^ref-4]: [Amazon UK – 3D Ultra Pinball Thrillride](https://www.amazon.co.uk/Empire-Xplosiv-Ultra-3D-Pinball/dp/B00008V5Q1) – UK release date, publisher, features, customer reviews
 [^ref-5]: [Software Informer – 3D Ultra Pinball Thrillride](https://3d-ultra-pinball-thrillride.software.informer.com/) – version history, file size, user ratings, gameplay features
-[^ref-6]: [Game Over Online – 3D Ultra Pinball: Thrill Ride](https://www.game-over.net/reviews/pc/3D_Ultra_Pinball:_Thrill_Ride.html) – review score 68%, system requirements, difficulty criticism
+[^ref-6]: [Game Over Online – 3D Ultra Pinball: Thrill Ride](https://www.game-over.net/reviews/pc/3D_Ultra_Pinball:_Thrill_Ride.html) ([archived](https://web.archive.org/web/20251102085652/https://www.game-over.net/reviews/pc/3D_Ultra_Pinball:_Thrill_Ride.html)) – review score 68%, system requirements, difficulty criticism
 [^ref-7]: [IGN – 3D Ultra Pinball: Thrill Ride (GBC Review)](https://www.ign.com/articles/2001/02/03/3d-ultra-pinball-thrill-ride-2) – GBC review score 5/10, engine details, technical issues
 [^ref-8]: [Bunny Gamer – First Impressions](https://bunnygamer.com/3d-ultra-pinball-thrillride-game-first-impressions/) – gameplay mechanics, controls, modern compatibility
 [^ref-9]: [Retrospekt – Game Boy Color Version](https://retrospekt.com/products/3-d-ultra-pinball-thrillride-game-boy-color-game) – product specifications, table count, features
@@ -290,6 +290,6 @@ The Game Boy Color port demonstrated the challenges of translating pinball physi
 [^ref-19]: [MobyGames – 3-D Ultra Pinball: Thrillride (2000)](https://www.mobygames.com/game/2706/3-d-ultra-pinball-thrillride/) – Windows/Macintosh 2000 release, Sierra On-Line publisher, Dynamix developer
 [^ref-20]: [Kotaku – 3-D Ultra Pinball: Thrillride](https://kotaku.com/games/3-d-ultra-pinball-thrillride) – database entry with game overview and features list
 [^ref-21]: [GameSpot – 3D Ultra Pinball Thrillride Review](https://www.gamespot.com/reviews/3d-ultra-pinball-thrillride-review/1900-2617851/) – Ron Dulin, 6.3 "Fair"; ease and length criticism
-[^ref-22]: [3-D Ultra Pinball: Thrillride manual (Internet Archive)](https://archive.org/details/3D_Ultra_Pinball-_Thrillride_-_Manual) – Flying Falcon three-ball multiball, Chocolate World fifty snacks and "special surprise", four difficulty levels incl. Custom, default keys, starting balls (text read via the item's OCR file)
+[^ref-22]: [3-D Ultra Pinball: Thrillride manual (Internet Archive)](https://archive.org/details/3D_Ultra_Pinball-_Thrillride_-_Manual) – Flying Falcon three-ball multiball, Chocolate World fifty snacks and "special surprise", four difficulty levels incl. Custom, default keys, starting balls
 [^ref-23]: [Adrenaline Vault – 3-D Ultra Pinball Thrillride review (Bob Mandel, October 16, 2000)](http://web.archive.org/web/20050206044836/http://avault.com/reviews/review_temp.asp?game=thrilr) – single table, 15 rides, fifty Chocolate World items, three-ball Flying Falcon multiball
 [^ref-24]: [AllGame – 3-D Ultra Pinball: Thrillride (PC) review by Jason White](https://web.archive.org/web/20101119145815/http://www.allgame.com/game.php?id=26756&tab=review) – Hersheypark advertisement criticism, keyboard-only controls, slowdown

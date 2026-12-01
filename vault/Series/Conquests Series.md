@@ -7,12 +7,12 @@ first_release: 1990
 last_release: 1991
 total_games: 2
 genre: "Adventure, Historical / Mythological"
-last_updated: '2026-11-12'
+last_updated: "2026-12-01"
 ---
 
 # Conquests Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -97,7 +97,7 @@ The Conquests series occupies a distinctive niche in Sierra's catalog — Marx's
 - [GOG.com — Conquests of Camelot](https://www.gog.com/en/game/conquests_of_camelot) — listed with a release date of 4 May 2017 and Activision as publisher[^ref-13]
 - [GOG.com — Conquests of the Longbow](https://www.gog.com/en/game/conquests_of_the_longbow) — likewise listed with a 4 May 2017 release date and Activision as publisher[^ref-14]
 
-Neither game has a Steam store listing (checked 2026-11-11).
+Neither game has a Steam store listing (as of November 2026).
 
 ### Compatibility
 
@@ -128,9 +128,9 @@ ScummVM's compatibility list rates both games ("Conquests of Camelot: The Search
 [^ref-17]: [Adventure Classic Gaming — Conquests of the Longbow walkthrough](https://www.adventureclassicgaming.com/index.php/site/cheats/492/) — Day-by-day walkthrough; disguises
 [^ref-18]: [Computer Gaming World #100 (November 1992), full text (Internet Archive)](https://archive.org/stream/Computer_Gaming_World_Issue_100/Computer_Gaming_World_Issue_100_djvu.txt) — Adventure Game of the Year nominees and winner
 [^ref-19]: [Polygon — From G.I. Joe to Zynga: the three-decade career of Christy Marx](https://www.polygon.com/features/2013/6/26/4429774/gi-joe-zynga-christy-marx/) — Wes Fenlon's career profile (2013); used only for the "aren't as well-remembered" assessment (its release years for the games are incorrect and are not used)
-[^ref-20]: [Christy Marx — Biography](https://christymarx.com/writing/cmbio.htm) — her autobiography: Peter Ledger "hated it and quit after the first game"
+[^ref-20]: [Christy Marx — Biography](https://christymarx.com/writing/cmbio.htm) ([archived](https://web.archive.org/web/20161011031203/https://christymarx.com/writing/cmbio.htm)) — her autobiography: Peter Ledger "hated it and quit after the first game"
 [^ref-21]: [COMPUTE! Issue 140 (May 1992), p. 86 — Clayton Walnum, review of Conquests of the Longbow](https://www.atarimagazines.com/compute/issue140/86_Conquests_of_the_Lon.php) — arcade sequences, adjustable arcade level, Nine Men's Morris
 [^ref-22]: [Adventure Gamers — Conquests of the Longbow review (Andrea Morstabilini, 2 January 2009), Wayback copy](https://web.archive.org/web/20230115122019/https://adventuregamers.com/articles/view/18204) — 4.5 stars; VGA graphics, music
-[^ref-23]: [MobyGames — Conquests of Camelot: The Search for the Grail](https://www.mobygames.com/game/1408/) — platforms and dates (DOS, Amiga, Atari ST 1990; Windows 2017-05-04); read via the MobyGames API
-[^ref-24]: [MobyGames — Conquests of the Longbow: The Legend of Robin Hood](https://www.mobygames.com/game/1967/) — platforms and dates (DOS 1991; Amiga 1992; Windows 2017-05-04); read via the MobyGames API
+[^ref-23]: [MobyGames — Conquests of Camelot: The Search for the Grail](https://www.mobygames.com/game/1408/) — platforms and dates (DOS, Amiga, Atari ST 1990; Windows 2017-05-04)
+[^ref-24]: [MobyGames — Conquests of the Longbow: The Legend of Robin Hood](https://www.mobygames.com/game/1967/) — platforms and dates (DOS 1991; Amiga 1992; Windows 2017-05-04)
 [^ref-25]: [ScummVM — Compatibility list](https://www.scummvm.org/compatibility/) — sci:camelot and sci:longbow both "Excellent"

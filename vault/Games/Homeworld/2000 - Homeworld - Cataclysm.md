@@ -10,14 +10,14 @@ series: Homeworld
 engine: Modified Homeworld engine
 protagonist: Kiith Somtaaw Fleet Commander
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: "2026-12-01"
 description: 'Homeworld: Cataclysm is a standalone real-time strategy sequel to the
   acclaimed Homeworld, developed by Barking Dog Studios and published by Sierra...'
 tags: [2000s, homeworld, sierra, strategy]
 ---
 # Homeworld: Cataclysm
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -159,7 +159,7 @@ The game's canonical status within the Homeworld universe remains ambiguous. Dan
 
 [^ref-1]: [Wikipedia - Homeworld: Cataclysm](https://en.wikipedia.org/wiki/Homeworld:_Cataclysm) – Basic game information and development details; review scores (PC Gamer US, NextGen); source-code quote
 [^ref-2]: [Homeworld Fandom Wiki](https://homeworld.fandom.com/wiki/Homeworld:_Cataclysm) – Development history from expansion to standalone game; voice cast list (the separate Credits subpage has been removed)
-[^ref-3]: [GOG.com - Homeworld: Emergence](https://www.gog.com/game/homeworld_emergence) – Story summary, setting, user rating (4.6/5 from 200 reviews), US$9.99 price and Gearbox Software listed as developer and publisher, all checked 2026-11-11; no Steam listing for Cataclysm or Emergence found 2026-11-11
+[^ref-3]: [GOG.com - Homeworld: Emergence](https://www.gog.com/game/homeworld_emergence) – Story summary, setting, user rating (4.6/5 from 200 reviews), US$9.99 price and Gearbox Software listed as developer and publisher, as of November 2026; no Steam listing for Cataclysm or Emergence as of November 2026
 [^ref-4]: [PCGamingWiki - Homeworld: Cataclysm](https://www.pcgamingwiki.com/wiki/Homeworld:_Cataclysm#Multiplayer) – system requirements (Pentium II 266 / 250 MB), multiplayer
 [^ref-5]: [GameSpot Review](https://www.gamespot.com/reviews/homeworld-cataclysm-review/1900-2628735/) – Gameplay comparison to original Homeworld; command ship "can actually move"
 [^ref-6]: [MobyGames](https://www.mobygames.com/game/2321/homeworld-cataclysm/) – Development credits; description of the Beast, Mimic and Ramming Frigate; trivia on the WON server shutdown (1 November 2008)
@@ -168,7 +168,7 @@ The game's canonical status within the Homeworld universe remains ambiguous. Dan
 [^ref-9]: [GameFAQs Strategy Guide](https://gamefaqs.gamespot.com/pc/303756-homeworld-cataclysm/faqs/46638) – Kuun-Lan vessel description
 [^ref-10]: [Homeworld Fandom - Series Overview](https://homeworld.fandom.com/wiki/Homeworld_(series)) – Plot summary and Beast description
 [^ref-11]: [IGN Review](https://www.ign.com/articles/2000/09/13/homeworld-cataclysm) – Beast mechanics and gameplay description
-[^ref-12]: [Game Over Review](https://www.game-over.net/reviews/pc/Homeworld:_Cataclysm.html) – Story coherence and narrative assessment
+[^ref-12]: [Game Over Review](https://www.game-over.net/reviews/pc/Homeworld:_Cataclysm.html) ([archived](https://web.archive.org/web/20251107062703/https://www.game-over.net/reviews/pc/Homeworld:_Cataclysm.html)) – Story coherence and narrative assessment
 [^ref-13]: [Game Industry Review](https://www.gameindustry.com/reviews/game-review/homeworld-cataclysm-is-a-stunning-sequel/) – Tutorial system description
 [^ref-15]: [GameFAQs Strategy Analysis](https://gamefaqs.gamespot.com/pc/303756-homeworld-cataclysm/faqs/75064) – Strategic options comparison
 [^ref-18]: [Metacritic Aggregation](https://www.metacritic.com/game/homeworld-cataclysm/) – Adrenaline Vault perfect score; summary: 18 ships, 25 technologies, 17 single-player missions

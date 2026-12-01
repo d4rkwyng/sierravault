@@ -10,14 +10,14 @@ series: Half-Life
 engine: GoldSrc
 protagonist: Gordon Freeman
 sierra_lineage: Sierra Published
-last_updated: '2026-11-14'
+last_updated: "2026-12-01"
 composer: [Kelly Bailey]
 description: "Half-Life is a science fiction first-person shooter developed by Valve Corporation and published by Sierra Studios, released on November 19, 1998 for Microsoft Windows."
 tags: [1990s, half-life, shooter, sierra]
 ---
 # Half-Life
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -344,7 +344,7 @@ Yet Half-Life's legacy extends beyond design influence to its role in establishi
 [^ref-17]: [Internet Archive – Half-Life Manual](https://archive.org/stream/Half-Life_Manual/Half-Life_Manual_djvu.txt) – system requirements, gameplay instructions
 [^ref-19]: [Den of Geek – Half-Life Changed PC Gaming](https://www.denofgeek.com/games/half-life-changed-pc-gaming/) – technical innovations, modding impact
 [^ref-22]: [Amazon UK – Half-Life Sierra Best Sellers](https://www.amazon.co.uk/Sierra-Best-Sellers-Half-Life-Packaging/dp/B00005NZSL) – product description, customer reviews, technical specs
-[^ref-24]: [Game-Over.net – Half-Life Review](https://www.game-over.net/review/november/halflife/index.html) – contemporary review scores
+[^ref-24]: [Game-Over.net – Half-Life Review](https://www.game-over.net/review/november/halflife/index.html) ([archived](https://web.archive.org/web/20001023210626/http://www.game-over.net/review/november/halflife/index.html)) – contemporary review scores
 [^ref-25]: Jason Bates. [IGN – Half-Life Review (UK)](https://web.archive.org/web/20071126130226/http://uk.pc.ign.com/articles/153/153107p1.html) – contemporary professional review with detailed scoring
 [^ref-27]: [Digital Spy – Half-Life Retrospective](https://www.digitalspy.com/videogames/retro-gaming/a464285/half-life-retrospective-the-game-that-changed-shooters-forever/) – development history
 [^ref-28]: [MobyGames – Half-Life](https://www.mobygames.com/game/155/half-life/) – user reviews, ratings, comprehensive database entry

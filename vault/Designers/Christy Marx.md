@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Conquests of Camelot", "Conquests of the Longbow"]
 companies: ["Sierra On-Line", "Marvel Comics", "Sunbow Productions", "Zynga"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-01"
 ---
 # Christy Marx
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -112,7 +112,7 @@ She writes the Substack publication "Remarks by Marx."[^ref-17] MobyGames descri
 [^ref-7]: [Game Developer - Narrative tips for mobile games](https://www.gamedeveloper.com/design/narrative-tips-for-mobile-games) — Leigh Alexander, March 3, 2015: CastleVille Legends as her first mobile game; "a very similar form of visual storytelling"
 [^ref-8]: [Black Gate - A Brief History of Comics, Animation, and Video Games with Christy Marx](https://www.blackgate.com/2012/12/18/a-brief-history-of-comics-animation-and-video-games-with-christy-marx/) — "one of the most powerful and influential women in video games and comics"
 [^ref-9]: [Women In Comics Wiki - Christy Marx](https://womenincomics.fandom.com/wiki/Christy_Marx) — early life in Danville, Illinois and comics career
-[^ref-10]: [Christy Marx Official Website - Biography](https://christymarx.com/writing/cmbio.htm) — her autobiography: Danville, Illinois; arts at the University of Illinois
+[^ref-10]: [Christy Marx Official Website - Biography](https://christymarx.com/writing/cmbio.htm) ([archived](https://web.archive.org/web/20161011031203/https://christymarx.com/writing/cmbio.htm)) — her autobiography: Danville, Illinois; arts at the University of Illinois
 [^ref-11]: [Christy Marx Official Website - Writing Credits](https://christymarx.com/writing.htm) — her credits page: game roles, award claims (Longbow "for Amiga version"), Project Redwood 2007–2009, Zynga Dec 2010–2017
 [^ref-12]: [Rediscover the 80s Interview](https://www.rediscoverthe80s.com/2019/01/interview-with-writer-christy-marx.html) — animation career beginnings and Fantastic Four
 [^ref-13]: [Wikipedia - Conquests of the Longbow](https://en.wikipedia.org/wiki/Conquests_of_the_Longbow:_The_Legend_of_Robin_Hood) — VGA graphics and icon interface; White Wolf #31 quote on adjustable difficulty

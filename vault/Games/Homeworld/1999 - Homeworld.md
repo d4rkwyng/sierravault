@@ -10,14 +10,14 @@ series: Homeworld
 engine: Custom 3D engine (audio mixed with Relic Audio Tool)
 protagonist: Karan S'jet / The Kushan Fleet
 sierra_lineage: Sierra Published
-last_updated: '2026-11-13'
+last_updated: "2026-12-01"
 description: Homeworld is a groundbreaking real-time strategy game released on September
   28, 1999, that revolutionized the RTS genre by introducing fully three-dimensional space combat.
 tags: [1990s, homeworld, sierra, strategy]
 ---
 # Homeworld
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
@@ -323,7 +323,7 @@ Series composer Paul Ruskay created the atmospheric score with minimal resources
 [^ref-14]: [Eurogamer – Homeworld Review](http://www.eurogamer.net/articles/homeworld) – score, Battlestar Galactica comparison, AI issues
 [^ref-15]: [GameSpot – Homeworld Review](http://www.gamespot.com/reviews/homeworld-review/1900-2537718/) – review by Michael E., October 7, 1999; score, mission count, multiplayer, ship detail and graphics quotes
 [^ref-16]: [Game Informer – Homeworld Remastered Review](https://www.gameinformer.com/games/homeworld_remastered/b/pc/archive/2015/03/03/reliving-the-sci-fi-past.aspx) – persistent fleet mechanic
-[^ref-18]: [Game-Over.net – Homeworld Review](https://www.game-over.net/review/oct99/homeworld/) – score, system requirements, ship counts
+[^ref-18]: [Game-Over.net – Homeworld Review](https://www.game-over.net/review/oct99/homeworld/) ([archived](https://web.archive.org/web/20030305015513/http://www.game-over.net/review/oct99/homeworld/)) – score, system requirements, ship counts
 [^ref-19]: [IGN – Homeworld Review](http://www.ign.com/articles/1999/10/01/homeworld) – score, Vincent Lopez quotes
 [^ref-20]: [Metacritic – Homeworld Critic Reviews](https://www.metacritic.com/game/homeworld/critic-reviews/?platform=pc) – aggregate score, All Game Guide and GameSpy quotes
 [^ref-21]: [GOG – Homeworld Remastered Collection](https://www.gog.com/en/game/homeworld_remastered_collection) – PC Gamer score, collection contents, user reviews
@@ -352,7 +352,7 @@ Series composer Paul Ruskay created the atmospheric score with minimal resources
 [^ref-46]: [MobyGames – Relic Entertainment](https://www.mobygames.com/company/278/) – nightclub office, April 1998 move to Yaletown
 [^ref-47]: [Engadget – THQ Auction Results](https://www.engadget.com/2013/04/22/thq-auction-darksiders-red-faction-homeworld/) – Gearbox's $1.35M winning bid for Homeworld
 [^ref-48]: [GamingBolt – Homeworld Remastered Collection to Include Original Games](https://gamingbolt.com/homeworld-remastered-collection-to-include-original-games-supports-4k-resolutions) – Gearbox blog quote on fans, mod makers and series veterans
-[^ref-49]: [Steam – Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) – user review summary (87% of 7,833 English reviews as checked November 11, 2026), Steam Workshop feature
+[^ref-49]: [Steam – Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) – user review summary (87% of 7,833 English reviews as of November 2026), Steam Workshop feature
 [^ref-50]: [MobyGames – Homeworld Credits (Windows)](https://www.mobygames.com/game/296/homeworld/credits/windows/) – full development credits
 [^ref-51]: [GameSpy – Developer Origins: Relic (Wayback, June 2007)](https://web.archive.org/web/20070609133126/http://www.gamespy.com/articles/697/697083p6.html) – Alex Garden: "Relic was founded in May of 1997 by Alex Garden, Luke Moloney, Erin Daly, Aaron Kambeitz, Rob Cunningham, Gary Shaw, and Shane Alfreds"
 [^ref-52]: [Gamasutra – Relic Entertainment Celebrates 15th Anniversary (archived)](https://web.archive.org/web/20161010173251/http://www.gamasutra.com/view/pressreleases/171655/RELIC_ENTERTAINMENTreg_CELEBRATES_15TH_ANNIVERSARY.php) – THQ press release dated June 1, 2012: "Founded in 1997 on a personal credit card and based out of a 1,600 sq. ft. office above a night club"
