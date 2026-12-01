@@ -10,7 +10,7 @@ series: Arcanum
 engine: Custom in-house engine
 protagonist: The Living One
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-01'
 composer: [Ben Houge]
 description: 'Arcanum: Of Steamworks & Magick Obscura is a notable role-playing
   game that merges Tolkienian high fantasy with Victorian-era steampunk, creating
@@ -19,13 +19,13 @@ tags: [2000s, arcanum, rpg, sierra]
 ---
 # Arcanum: Of Steamworks & Magick Obscura
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 1, 2026</small>
 
 ## Overview
 
 Arcanum: Of Steamworks & Magick Obscura is a notable role-playing game that merges Tolkienian high fantasy with Victorian-era steampunk, creating a unique world where "magic and technology hold equal sway, and an adventurer might just as easily wield a flintlock pistol as a flaming sword."[^ref-1] Released in August 2001, it was the debut title from Troika Games, a studio founded by former Interplay Entertainment developers Tim Cain, Leonard Boyarsky, and Jason D. Anderson—the core creative team behind the original Fallout games.[^ref-2] MobyGames user reviewer Unicorn Lynx wrote that the game "directly continues the role-playing tradition of Fallout games, creating a similar RPG experience in its own original world."[^ref-3]
 
-The game is set in a fantasy realm that has undergone an industrial revolution, pitting "technological devices such as steam engines and pistols against the ancient ways of magic."[^ref-4] This magic/technology dichotomy forms the central mechanical and thematic tension of the game, as "technology and magic do not mix in our game because they are polar opposites with respect to natural physical law."[^ref-5] Players can create characters ranging from "Half-Orc Air Elementalists to Human Pirates and Dwarven Shotgun-wielding Necromancers,"[^ref-1] with unprecedented freedom allowing them to kill any NPC—including major quest characters—and still complete the game.[^ref-7][^ref-2]
+The game is set in a fantasy realm that has undergone an industrial revolution, pitting "technological devices such as steam engines and pistols against the ancient ways of magic."[^ref-4] This magic/technology dichotomy forms the central mechanical and thematic tension of the game, as "technology and magic do not mix in our game because they are polar opposites with respect to natural physical law."[^ref-5] Players can create characters ranging from "Half-Orc Air Elementalists to Human Pirates and Dwarven Shotgun-wielding Necromancers,"[^ref-1] with freedom that is unusual for a role-playing game, allowing them to kill any NPC—including major quest characters—and still complete the game.[^ref-7][^ref-2]
 
 Despite launching with numerous technical issues—a hallmark of Troika's ambitious projects—Arcanum earned critical acclaim and multiple awards, including PC Gamer's Role-Playing Game of the Year.[^ref-2] TV Tropes' overview of the game says it "retains a cult following similar to its cousin Fallout 1, and is additionally often very favorably compared to Baldur's Gate II and Planescape: Torment."[^ref-45] The game remains beloved by RPG enthusiasts: Computer Games Magazine called it "phenomenally well-written,"[^ref-2] and RPGreats praises the way the experience differs with the character you begin with, even if "its comparatively mediocre level design, poor balance, myriad bugs and clunky combat severely hamper its enjoyability."[^ref-9]
 
@@ -44,9 +44,9 @@ Despite launching with numerous technical issues—a hallmark of Troika's ambiti
 
 The story begins dramatically aboard the IFS Zephyr, a passenger airship traveling across the continent of Arcanum. Without warning, the Zephyr is attacked by two monoplanes piloted by half-ogre bandits and shot down over the mountains.[^ref-17][^ref-2] The player character crawls out of the wreckage as the sole survivor.[^ref-11] A dying gnome with his last breath utters "find the boy" and presses a silver ring into the player's hands, setting in motion an epic adventure across a world in turmoil.[^ref-17]
 
-The player, dubbed "The Living One," soon discovers they have become entangled in the religious beliefs of the Panarii faith, whose scriptures prophesy that "The Living One shall be reborn on wings of fire."[^ref-11] This mysterious identity, combined with the gnome's cryptic dying words, leads the player across the industrialized cities and magical wilderness of Arcanum. The investigation eventually reveals a conspiracy involving the powerful industrialist Gilbert Bates—a character whose name is a reference to Bill Gates[^ref-17]—the ancient elven civilization, and a threat that reaches beyond the mortal world into the realm known as the Void.
+The player, dubbed "The Living One," soon discovers they have become entangled in the religious beliefs of the Panarii faith, whose scriptures prophesy that "The Living One shall be reborn on wings of fire."[^ref-11] This mysterious identity, combined with the gnome's cryptic dying words, leads the player across the industrialized cities and magical wilderness of Arcanum. Over the course of the game the player uncovers more about the history of the continent, the motivation of the assassins trying to kill them, and the identity of the one threatening to end all life in the land.[^ref-2] The IGN walkthrough relates that the Black Mountain Clan was banished to the Void so that they could construct a means for Arronax to break down the wards guarding the Ring of Brodgar and return to the world.[^ref-16]
 
-The narrative encompasses political intrigue between the technological and magical factions, racial tensions between humans, elves, dwarves, and other races, and philosophical questions about progress and tradition. The main antagonist, Kerghan, is notably complex—he "explains his motives in great detail, invoking the arguments that even several of the hero's followers find to be legitimate."[^ref-8] The game can be completed in remarkably different ways: entirely pacifist, entirely violent, or through diplomacy, and, if certain conditions are fulfilled, the final confrontation with Kerghan can even be resolved without combat.[^ref-2]
+The conflict between magic and technology is a prominent motif throughout the narrative.[^ref-9] The main antagonist, Kerghan, is notably complex—he "explains his motives in great detail, invoking the arguments that even several of the hero's followers find to be legitimate."[^ref-8] The game can be completed in remarkably different ways: entirely pacifist, entirely violent, or through diplomacy, and, if certain conditions are fulfilled, the final confrontation with Kerghan can even be resolved without combat.[^ref-2]
 
 The game world features an in-game date system beginning on January 1, 1885, and contains "vast amounts of political backstory in the game's libraries, newspapers, and legends."[^ref-45] Newspapers feature headlines like "Technology Protest Claims 3 Lives," reflecting the world's ongoing conflict between tradition and progress.[^ref-15]
 
@@ -54,11 +54,11 @@ The game world features an in-game date system beginning on January 1, 1885, and
 
 ### Interface and Controls
 
-Arcanum employs an isometric perspective with a tile-based graphical system featuring real-time lighting effects and a day/night cycle.[^ref-15] The interface uses mouse-driven controls with keyboard shortcuts; Tim Cain said the team was designing it so that "nothing important is more than two mouse clicks away."[^ref-5] The game offers three combat modes: real-time, turn-based, and fast turn-based.[^ref-50][^ref-2] Real-time is the default, and the manual explains that the player can switch to turn-based combat "by pressing the space bar."[^ref-50][^ref-51] MobyGames reviewer Unicorn Lynx found the real-time combat "way too fast and confusing,"[^ref-3] while Eurogamer judged the turn-based mode "too slow and plodding to provide any kind of excitement."[^ref-15]
+Arcanum is rendered in an isometric perspective,[^ref-2][^ref-17] with a tile-based graphical system featuring real-time lighting effects and a day/night cycle.[^ref-15] The interface uses mouse-driven controls with keyboard shortcuts; Tim Cain said the team was designing it so that "nothing important is more than two mouse clicks away."[^ref-5] The game offers three combat modes: real-time, turn-based, and fast turn-based.[^ref-50][^ref-2] Real-time is the default, and the manual explains that the player can switch to turn-based combat "by pressing the space bar."[^ref-50][^ref-51] MobyGames reviewer Unicorn Lynx found the real-time combat "way too fast and confusing,"[^ref-3] while Eurogamer judged the turn-based mode "too slow and plodding to provide any kind of excitement."[^ref-15]
 
 ### Structure and Progression
 
-The game world is entirely open from nearly the beginning, allowing players to "walk anywhere in the world."[^ref-7] The main quest can be pursued in various orders, with multiple entry points and contingencies built into every quest to account for the unprecedented player freedom.[^ref-7] Experience is mostly based on damage dealt rather than simply participating in a fight, and character points arrive at a rate of one per level (two on levels that are multiples of five),[^ref-22] for a total of 64 character points if the character reaches level 50.[^ref-16]
+The game world is entirely open from nearly the beginning, allowing players to "walk anywhere in the world."[^ref-7] The main quest can be pursued in various orders, with multiple entry points and contingencies built into every quest to account for the player's freedom to kill any NPC.[^ref-7] Experience is mostly based on damage dealt rather than simply participating in a fight, and character points arrive at a rate of one per level (two on levels that are multiples of five),[^ref-22] for a total of 64 character points if the character reaches level 50.[^ref-16]
 
 **Major Locations:**
 - **Crash Site** – Where the Zephyr goes down, in the Stonewall mountain range[^ref-11]
@@ -76,7 +76,7 @@ The game world is entirely open from nearly the beginning, allowing players to "
 
 The central gameplay mechanic is the magic/technology aptitude system, where "the more an inhabitant knows of magic, the less they're able to use a technology-based item effectively."[^ref-1] This creates meaningful character building choices—players must commit to one path or the other. Magic is tied to fatigue instead of mana, and dwarves "make lousy magicians because it costs them twice as much Fatigue as any other race to cast a spell."[^ref-18]
 
-Character creation offers extraordinary depth with 8 playable races (Human, Elf, Dwarf, Halfling, Gnome, Half-Elf, Half-Orc, Half-Ogre) and 64 character backgrounds,[^ref-16] plus "80 Spells with 16 Colleges of Magick" and "56 technological degrees within 8 disciplines."[^ref-47] Female characters are restricted to four races (Human, Elf, Half-Elf, and Half-Orc).[^ref-9] Dialogue options are filtered by the character's statistics: the manual notes that responses may require "a minimum (or maximum) Intelligence to speak," and that "a person of low Intelligence has distinctly limited choices in dialog."[^ref-51]
+Character creation offers 8 playable races (Human, Elf, Dwarf, Halfling, Gnome, Half-Elf, Half-Orc, Half-Ogre) and 64 character backgrounds,[^ref-9] plus "80 Spells with 16 Colleges of Magick" and "56 technological degrees within 8 disciplines."[^ref-47] Female characters are restricted to four races (Human, Elf, Half-Elf, and Half-Orc).[^ref-9] Dialogue options are filtered by the character's statistics: the manual notes that responses may require "a minimum (or maximum) Intelligence to speak," and that "a person of low Intelligence has distinctly limited choices in dialog."[^ref-51]
 
 Tim Cain explained that almost every object in the world can be damaged and destroyed, "meaning the player can break down doors or even walls if he is missing a key to a room."[^ref-5]
 
@@ -103,13 +103,13 @@ A 2024 Grindingcast retrospective by Manoel Nogueira, written in Portuguese, rat
 - **GameRankings:** 78%[^ref-2]
 - **MobyGames Critics Average:** 79%[^ref-17]
 - **Discogs (Soundtrack):** 4.57/5[^ref-24]
-- **Amazon Customer Reviews:** 3.8/5 stars (149 ratings)[^ref-1]
+- **Amazon Customer Reviews:** 3.8/5 stars (134 ratings, as of December 2026)[^ref-1]
 
 ## Development
 
 ### Origins
 
-Troika Games was founded on April 1, 1998, by Tim Cain, Leonard Boyarsky, and Jason Anderson after they left Interplay Entertainment;[^ref-49] RPGreats describes them as having become dissatisfied with the direction Interplay was taking.[^ref-9] The three had been instrumental in creating the original Fallout, and sought to continue making deep, open-ended role-playing games. Cain said he was trying to make "a world which contains a story" rather than "a story set in a world,"[^ref-5] emphasizing player agency and systemic interaction.
+Troika Games was founded on April 1, 1998, by Tim Cain, Leonard Boyarsky, and Jason Anderson after they left Interplay Entertainment;[^ref-49] RPGreats describes them as having become dissatisfied with the direction Interplay was taking.[^ref-9] The three were, in Wikipedia's words, "the three key developers behind the critically acclaimed Fallout,"[^ref-49] and RPGreats says their first game "placed heavy focus on storytelling, player choice and character customization."[^ref-9] Cain said he was trying to make "a world which contains a story" rather than "a story set in a world,"[^ref-5] emphasizing player agency and systemic interaction.
 
 The concept merged fantasy with the Industrial Revolution; Tim Cain described a world where technology and magic had reached an unstable equilibrium, "with technology being on the rise in the last 70 years, and magic being in decline from its once penultimate position in the world."[^ref-5] The team drew inspiration from various sources, ultimately creating what fans describe as having "a steampunk meets Fallout meets Lord of the Rings meets Shadowrun feel."[^ref-10]
 
@@ -204,7 +204,7 @@ Arcanum contains numerous references and hidden content:[^ref-17]
 
 ### Multiple Endings
 
-The game offers extraordinary flexibility in how it can be completed:
+The game can be completed in several different ways:
 
 - **Pacifist Completion:** The game can be completed entirely without violence[^ref-2]
 - **Violent Completion:** Alternatively, every NPC can be killed and the game still completed[^ref-2]
@@ -290,7 +290,7 @@ The official online multiplayer servers were shut down on November 1, 2008.[^ref
 
 ### Related Publications
 
-- **Official Strategy Guide:** Prima Games, 240 pages, rated 4.7/5 stars. Described as providing "great breakdown of the character builds and how to proceed on each quest."[^ref-43]
+- **Official Strategy Guide:** Prima Games, 240 pages, rated 4.9/5 stars (19 ratings, as of December 2026). A customer review calls it a "Great breakdown of the character builds and how to proceed on each quest."[^ref-43]
 - **Manual:** Includes gameplay instructions, lore, and "Grandma Cookhill's Three Bowl Bread recipe"[^ref-17]
 - **Quick Reference Card:** Available as PDF[^ref-30]
 - **World Map:** MobyGames lists a world map as physical bonus content[^ref-17]; a Map PDF is also available on Sierra Help[^ref-30]
@@ -340,7 +340,7 @@ As MobyGames user reviewer MasterMegid summarized: "At the end of the day Arcanu
 [^ref-10]: [Destructoid Archive – Best Overlooked RPG](https://web.archive.org/web/20130416023426/http://www.destructoid.com/blogs/CaffeinePowered/point-counterpoint-8-best-overlooked-rpg-arcanum-73288.phtml) – genre analysis, technical issues, setting description
 [^ref-11]: [Lilura1 – Arcanum Walkthrough](https://lilura1.blogspot.com/2020/05/Arcanum-Walkthrough-Guide-Part-I-Crash-Site-Arbalahs-House-Spirit-of-Brehgo-Fahrkus-Shack.html) – opening sequence, gameplay mechanics
 [^ref-15]: [Eurogamer Archive – Arcanum Preview](https://web.archive.org/web/20130412015857/http://www.eurogamer.net/articles/p_arcanum_ho) – graphics critique, newspaper headline, technical details
-[^ref-16]: [IGN – Arcanum Walkthrough](https://www.ign.com/articles/2004/01/07/arcanum-of-steamworks-and-magick-obscura-walkthrough-374394) – races, backgrounds, 64 character points at level 50
+[^ref-16]: [IGN – Arcanum Walkthrough](https://www.ign.com/articles/2004/01/07/arcanum-of-steamworks-and-magick-obscura-walkthrough-374394) – 64 character points at level 50, Ring of Brodgar and the Void
 [^ref-17]: [MobyGames – Arcanum Main Page](https://www.mobygames.com/game/4498/arcanum-of-steamworks-magick-obscura/) – plot description ("find the boy"), trivia, easter eggs, critics average, server shutdown
 [^ref-18]: [Metzomagic – Arcanum Walkthrough](https://www.metzomagic.com/showArticle.php?index=638) – dwarf magic penalty
 [^ref-19]: [Grindingcast – Arcanum Review (Manoel Nogueira, April 14, 2024, in Portuguese)](https://grindingcast.com.br/review-de-arcanum-of-steamworks-magick-obscura-isometria-magico-tecnologica/) – 75/100 score and verdict (translated)
