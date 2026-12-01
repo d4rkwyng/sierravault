@@ -1,5 +1,20 @@
 {
  "pages": {
+  "Designers/Warren Schwader.md": {
+   "corrections": 2,
+   "embarrassing_links": 0,
+   "page": "Designers/Warren Schwader.md",
+   "refs_contradicts": 0,
+   "refs_now": 0,
+   "refs_partial": 1,
+   "refs_supports": 20,
+   "refs_total": 22,
+   "refs_unchecked": 0,
+   "refs_unreachable": 1,
+   "report": "reviews/2026-12-01-warren-schwader-rolling-r3.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 0
+  },
   "Games/Monolith/2000 - No One Lives Forever.md": {
    "corrections": 9,
    "embarrassing_links": 0,
