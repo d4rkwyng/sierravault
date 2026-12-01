@@ -14,6 +14,34 @@
    "report": "reviews/2026-12-01-pharaoh-a-new-era-rolling-r2.md",
    "reviewed": "2026-12-01",
    "unsupported_claims": 0
+  },
+  "Games/SWAT/1998 - Police Quest - SWAT 2.md": {
+   "embarrassing_links": 0,
+   "page": "Games/SWAT/1998 - Police Quest - SWAT 2.md",
+   "refs_contradicts": 0,
+   "refs_partial": 0,
+   "refs_supports": 37,
+   "refs_total": 37,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-police-quest-swat-2-rolling-r2.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 0
+  },
+  "Games/SWAT/2006 - SWAT 4 - The Stetchkov Syndicate.md": {
+   "corrections": 3,
+   "embarrassing_links": 0,
+   "page": "Games/SWAT/2006 - SWAT 4 - The Stetchkov Syndicate.md",
+   "refs_contradicts": 0,
+   "refs_now": 38,
+   "refs_partial": 2,
+   "refs_supports": 36,
+   "refs_total": 38,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-01-swat-4-stetchkov-rolling-r2.md",
+   "reviewed": "2026-11-30",
+   "unsupported_claims": 0
   }
  },
  "schema": 1
