@@ -1,6 +1,9 @@
 {
   "name": "sierravault",
   "main": "src/worker.js",
+  // No public per-version/per-branch preview URLs: branch builds were publishing
+  // unreviewed drafts. HK-47 2026-12-01 (Rosella content OK).
+  "preview_urls": false,
   "compatibility_date": "2026-07-07",
   "assets": {
     "directory": "./public",
