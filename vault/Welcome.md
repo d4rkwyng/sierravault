@@ -78,7 +78,9 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 > | Date | Project | Team | Status |
 > |------|---------|------|--------|
 > | Nov 2026 | [[Sierra Documentary - Legends of Adventure\|Legends of Adventure]] | Documentary team | Update: animated AGI-style vignettes, CNN archive footage licensed, picture lock targeted by year-end |
+> | Oct 2026 | Sierra Quest | Point and Click Studios (Craig Harman) | Released Oct 31 — free, unofficial fan-made crossover adventure |
 > | Oct 2026 | [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry\|Wet Dreams Don't Dry]] & [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice\|Wet Dreams Dry Twice]] | Assemble Entertainment | Delisted from Steam and GOG (Oct 23) |
+> | Oct 2026 | [[Space Quest Series\|Space Quest]] (new game) | Guillotine Games / MMMera, Inc. | Announced Oct 12 — original game with a new hero; Steam lists it as coming soon |
 > | Sep 2026 | AGI-64 & AGI-ANTIC | Mean Hamster Software | Released — Sierra's AGI games on Commodore 64 and Atari 8-bit (bring your own game files) |
 > | Aug 2026 | Tim Curry (1946–2026) | Voice of Gabriel Knight | Died Aug 25; voiced [[1993 - Gabriel Knight - Sins of the Fathers\|Sins of the Fathers]] and [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned\|Gabriel Knight 3]] |
 > | Aug 2026 | Gobliiins Collection (Nintendo Switch 2) | Red Art Games | Released — 4K, free upgrade for Switch owners |
@@ -91,7 +93,7 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 > | Nov 2025 | [[2021 - King's Quest IV Retold\|KQ4 Retold VGA + Talkie]] | Magic Quest Entertainment | Voice acting added |
 > | Jul 2024 | [[2001 - King's Quest I VGA Remake\|KQ1 VGA v4.2 RC1]] | AGD Interactive | Engine upgrade, modern OS compatibility |
 > | May 2024 | [[2024 - Homeworld 3\|Homeworld 3]] | Blackbird Interactive | Released |
-> | Mar 2024 | [[2024 - Tribes 3 - Rivals\|Tribes 3: Rivals]] | Prophecy Games | Released |
+> | Mar 2024 | [[2024 - Tribes 3 - Rivals\|Tribes 3: Rivals]] | Prophecy Games | Early Access (Steam, Mar 12) |
 > | May 2023 | [[2023 - Gobliiins 5 - The Morgloton Invasion\|Gobliiins 5]] | Pierre Gilhodes | Released (Windows May 2, Steam Jul 20) |
 > | Mar 2023 | [[2023 - Summer Daze - Tilly's Tale\|Summer Daze: Tilly's Tale]] | Lori & Corey Cole | Released (PC, Mar 28) |
 > | Feb 2023 | [[2023 - Pharaoh - A New Era\|Pharaoh: A New Era]] | Triskell Interactive | Released |
