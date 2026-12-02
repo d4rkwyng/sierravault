@@ -114,6 +114,21 @@
    "reviewed": "2026-12-01",
    "unsupported_claims": 0
   },
+  "Designers/Richard Tunnell.md": {
+   "corrections": 2,
+   "embarrassing_links": 0,
+   "page": "Designers/Richard Tunnell.md",
+   "refs_contradicts": 0,
+   "refs_now": 20,
+   "refs_partial": 2,
+   "refs_supports": 15,
+   "refs_total": 20,
+   "refs_unchecked": 2,
+   "refs_unreachable": 1,
+   "report": "reviews/2026-12-02-richard-tunnell-rolling-r3.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 1
+  },
   "Designers/Warren Schwader.md": {
    "corrections": 2,
    "embarrassing_links": 0,
