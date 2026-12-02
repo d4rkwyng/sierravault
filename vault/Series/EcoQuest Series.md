@@ -7,7 +7,7 @@ first_release: 1991
 last_release: 1993
 total_games: 2
 genre: "Adventure, Educational"
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 
 # EcoQuest Series
@@ -71,7 +71,7 @@ ScummVM's compatibility chart rates both games "Excellent": *EcoQuest: The Searc
 [^ref-8]: [Compute! #158 (November 1993), p. 156 — full text](https://archive.org/details/1993-11-compute-magazine) — Lisa Young's review of *Lost Secret of the Rainforest*: "young users may find some of the problems frustrating; however, the thrill of solving a difficult problem is rewarding and may encourage them to continue"
 [^ref-12]: [Adventure Game Hotspot — An interview with Jane Jensen](https://adventuregamehotspot.com/interview/381/an-interview-with-jane-jensen-legendary-designer-of-the-gabriel-knight-trilogy-a) — "Police Quest III and EcoQuest were my first projects at Sierra"
 [^ref-14]: [PCGamingWiki — EcoQuest: The Search for Cetus](https://www.pcgamingwiki.com/wiki/EcoQuest:_The_Search_for_Cetus) — Engines: SCI1; DOS 1991
-[^ref-16]: [MobyGames — EcoQuest: The Search for Cetus](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/) — DOS 1991. Sequel: [MobyGames — Lost Secret of the Rainforest](https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/) — DOS, Windows 16-bit, PC-98, 1993; description (read via the MobyGames API): Adam's "pursuit of a remedy for the Grove People"
+[^ref-16]: [MobyGames — EcoQuest: The Search for Cetus](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/) — DOS 1991. Sequel: [MobyGames — Lost Secret of the Rainforest](https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/) — DOS, Windows 16-bit, PC-98, 1993; description: Adam's "pursuit of a remedy for the Grove People"
 [^ref-17]: [The Digital Antiquarian — The Sierra Discovery Adventures](https://www.filfre.net/2018/10/the-sierra-discovery-adventures/) — Jimmy Maher, October 19, 2018: Haine's pitch; "Haine was assigned Jane Jensen … to work with her as co-designer"; "all-female design team"; Adam; Marine Mammal Center; Lost Secret "bureaucrats, poachers, and clear-cutters"; "leaving the entirety of the game in the hands of Gano Haine"
 [^ref-18]: [MobyGames — EcoQuest: The Search for Cetus credits (Wayback, December 2024)](https://web.archive.org/web/20241209104911/https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/credits/dos/) — "Design: Gano Haine, Jane Jensen"
 [^ref-19]: [MobyGames — Lost Secret of the Rainforest credits (Wayback, January 2025)](https://web.archive.org/web/20250103214916/https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/credits/dos/) — "Director: Gano Haine"
