@@ -5,11 +5,11 @@ birth_year: 1926
 death_year: 2010
 notable_games: ["Police Quest: Open Season", "Police Quest: SWAT", "Police Quest: SWAT 2", "SWAT 3: Close Quarters Battle"]
 companies: ["Los Angeles Police Department", "Sierra On-Line"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Daryl Gates
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -59,7 +59,7 @@ Gates was credited as "Content Consultant" on [[1998 - Police Quest - SWAT 2|Pol
 
 ## Legacy
 
-The Guardian's obituary notes that after leaving the force he "helped create two video games, Police Quest: Open Season and Swat"[^ref-4]. The New York Times obituary describes his approach to policing as "both admired for its innovation and criticized for the racial unrest it provoked"[^ref-27]. Of the games, Kotaku's 2010 obituary says both were "considered disappointments"[^ref-10]; Sierra marketing director John Williams said in 1993, as quoted by VICE, that Ken Williams had come to think that Gates "had been pinned as the fall guy for the whole LA Riot thing"[^ref-5]. Gates himself presented the SWAT games as a way to show the challenges of police work[^ref-18]. As of November 2026 GOG sells *Police Quest: SWAT 1+2*[^ref-29]. After leaving the force he also set up his own investigation company and a security and surveillance consultancy, Global ePoint, and worked briefly as a radio talk-show host, according to the Guardian[^ref-4]. Gates died of cancer on April 16, 2010, at his home in Dana Point, California, aged 83[^ref-2][^ref-3][^ref-4][^ref-27].
+The Guardian's obituary notes that after leaving the force he "helped create two video games, Police Quest: Open Season and Swat"[^ref-4]. The New York Times obituary describes his approach to policing as "both admired for its innovation and criticized for the racial unrest it provoked"[^ref-27]. Of the games, Kotaku's 2010 obituary says both were "considered disappointments"[^ref-10]; Sierra marketing director John Williams said in 1993, as quoted by VICE, that Ken Williams had come to think that Gates "had been pinned as the fall guy for the whole LA Riot thing"[^ref-5]. Gates himself presented the SWAT games as a way to show the challenges of police work[^ref-18]. As of November 2026 GOG sells *Police Quest: SWAT 1+2*[^ref-29]. After leaving the force he also set up his own investigation company and a security and surveillance consultancy, Global ePoint, and worked briefly as a radio talk-show host, according to the Guardian[^ref-4]; Prima's SWAT 3 strategy guide adds that he "actively toured the lecture circuit"[^ref-18]. Gates died of cancer on April 16, 2010, at his home in Dana Point, California, aged 83[^ref-2][^ref-3][^ref-4][^ref-27].
 
 ## Games
 
@@ -90,7 +90,7 @@ The Guardian's obituary notes that after leaving the force he "helped create two
 [^ref-24]: [MobyGames – SWAT 3: Close Quarters Battle Credits (Archived September 2005)](http://web.archive.org/web/20050912074406/http://www.mobygames.com:80/game/swat-3-close-quarters-battle/credits) — "Consultant: Daryl F. Gates (LAPD Ret.)"
 [^ref-25]: [LAPD Online – SWAT](https://www.lapdonline.org/swat/) — "Officer John Nelson presented the special weapons and tactics concept to a young inspector by the name of Darryl F. Gates"
 [^ref-26]: [MobyGames – Police Quest: SWAT 2](https://www.mobygames.com/game/153/police-quest-swat-2/) — Trivia: as in Open Season, Gates "will show up from time to time to give you some helpful in-game hints"
-[^ref-27]: [The New York Times – Daryl F. Gates, L.A.P.D. Chief in Rodney King Era, Dies at 83](https://www.nytimes.com/2010/04/17/us/17gates.html) — Keith Schneider, April 16, 2010 (preview text read via ScraperAPI): "forced to resign in June 1992"; "helped develop the Special Weapons and Tactics, or SWAT, unit"
+[^ref-27]: [The New York Times – Daryl F. Gates, L.A.P.D. Chief in Rodney King Era, Dies at 83](https://www.nytimes.com/2010/04/17/us/17gates.html) — Keith Schneider, April 16, 2010: "forced to resign in June 1992"; "helped develop the Special Weapons and Tactics, or SWAT, unit"
 [^ref-28]: [Chief: My Life in the L.A.P.D. (Internet Archive)](https://archive.org/details/chiefmylifeinl00gate) — Gates, Daryl F.; New York: Bantam Books, 1992 (catalogue record)
-[^ref-29]: [GOG – Police Quest: SWAT 1+2](https://www.gog.com/en/game/police_quest_swat_1_2) — Store page, checked 2026-11-11
+[^ref-29]: [GOG – Police Quest: SWAT 1+2](https://www.gog.com/en/game/police_quest_swat_1_2) — Store page
 [^ref-30]: [Vibe, April 1994 (Internet Archive)](https://archive.org/details/bub_gb_1SsEAAAAMBAJ) — Joseph V. Tirella, "Video Vigilante": Gates on the Open Season dialogue ("I told [Sierra] that these people use the same language that you and I use. A lot of that was changed.")
