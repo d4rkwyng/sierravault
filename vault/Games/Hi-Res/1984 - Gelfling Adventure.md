@@ -10,13 +10,13 @@ series: Hi-Res Adventure
 engine: Custom (Al Lowe's interpreter)
 protagonist: Jen
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: "Gelfling Adventure is a 1984 Apple II children's adventure from Sierra On-Line, a simplified, multiple-choice version of Hi-Res Adventure #6 The Dark Crystal programmed by Al Lowe with text by Michael and Rae Lynn MacChesney."
 tags: [1980s, adventure, al-lowe, hi-res-adventures, sierra]
 ---
 # Gelfling Adventure
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -24,7 +24,7 @@ Gelfling Adventure is an adventure game published by Sierra On-Line in 1984 for 
 
 Rather than requiring players to type text commands, Gelfling Adventure uses a multiple-choice interface: "The entire game is controlled with the space bar and return key," and players do not need to know how to type.[^ref-22] The game reuses The Dark Crystal's graphics and storyline with simpler, menu-oriented puzzles and options.[^ref-1] Lowe built it with an interpreter he had already written for his earlier games, describing the result as "multiple choice questions for little kids."[^ref-3]
 
-The Museum of Computer Adventure Game History calls it "one of the rarest Sierra On-Line games ever produced, presumably due to low sales."[^ref-23] The collector site Vintage-Sierra likewise rated it "probably one of the rarest of all the Sierra titles."[^ref-33]
+The Museum of Computer Adventure Game History calls it "one of the rarest Sierra On-Line games ever produced, presumably due to low sales."[^ref-23] The collector site Vintage-Sierra likewise rated it "probably one of the rarest of all the Sierra titles," adding that it "was released with virtually no marketing/advertising and sold very poorly."[^ref-33]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]] (with Henson Associates and Christopher Cerf Associates)[^ref-22]
@@ -134,7 +134,7 @@ Original copies are scarce. In a 2018 video tour of his collection, Lowe produce
 ## Downloads
 
 **Purchase / Digital Stores**
-- No GOG or Steam listing (as of November 12, 2026)
+- No GOG or Steam listing (as of December 2026)
 
 **Download / Preservation**
 - [Internet Archive - Gelfling Adventure](https://archive.org/details/GelflingAdventure4amCrack) - Playable via Apple IIe emulator[^ref-11]
