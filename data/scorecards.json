@@ -282,6 +282,21 @@
    "report": "reviews/2026-12-01-sales-figures-rolling-r3.md",
    "reviewed": "2026-12-01",
    "unsupported_claims": 3
+  },
+  "Reference/Voice Cast Index.md": {
+   "corrections": 5,
+   "embarrassing_links": 0,
+   "page": "Reference/Voice Cast Index.md",
+   "refs_contradicts": 0,
+   "refs_now": 0,
+   "refs_partial": 2,
+   "refs_supports": 46,
+   "refs_total": 48,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-02-voice-cast-index-rolling-r3.md",
+   "reviewed": "2026-12-02",
+   "unsupported_claims": 0
   }
  },
  "schema": 1
