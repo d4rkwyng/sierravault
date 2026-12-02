@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Front Page Sports: Football Pro", "Outpost 2: Divided Destiny", "Microsoft Flight Simulator X"]
 companies: ["Cinemaware", "Dynamix", "Sierra On-Line", "Microsoft Game Studios"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Patrick Cook
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ MobyGames lists Microsoft credits for Cook from 2000, beginning with Motocross M
 
 He is credited as Studio Manager on NBA Inside Drive 2003 and NFL Fever 2003 (both 2002), then as Creative Director on NFL Fever 2004 (2003).[^ref-13][^ref-20]
 
-On Microsoft Flight Simulator X (2006) he is credited with Design, and on its Deluxe Edition as ACES Group Design Manager.[^ref-14][^ref-20] He was later a Studio Manager on Microsoft Flight, released on February 29, 2012.[^ref-15][^ref-19][^ref-20] (MobyGames' database now gives the Windows release date as January 6, 2010, read via the MobyGames API on 2026-11-11, while its earlier public credits page listed 2012; this page follows the 2012 date in the Wikipedia article.)[^ref-15]
+On Microsoft Flight Simulator X (2006) he is credited with Design, and on its Deluxe Edition as ACES Group Design Manager.[^ref-14][^ref-20] He was later a Studio Manager on Microsoft Flight, released on February 29, 2012.[^ref-15][^ref-19][^ref-20] (MobyGames' database now gives the Windows release date as January 6, 2010, while its earlier public credits page listed 2012; this page follows the 2012 date in the Wikipedia article.)[^ref-15]
 
 ### Later credits (2012–2013)
 
