@@ -5,15 +5,15 @@ birth_year: null
 death_year: null
 notable_games: ["Front Page Sports: Baseball '94", "Front Page Sports: Football", "Outpost 2: Divided Destiny", "Microsoft Baseball 2001"]
 companies: ["Sierra On-Line", "Cinemaware", "Dynamix", "Viacom New Media", "Synergistic Software", "Microsoft", "Exile Interactive"]
-last_updated: "2026-11-13"
+last_updated: "2026-12-02"
 ---
 # Allen McPheeters
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
-L. Allen McPheeters is an American game designer and producer who worked in the games industry from 1987 to about 2005, mostly on sports simulations.[^ref-1][^ref-10] He attended Purdue University, where [[Patrick Cook]], his later collaborator, was a fraternity brother.[^ref-1] With Cook he created Dynamix's Front Page Sports series.[^ref-1][^ref-2] He was lead designer of Front Page Sports: Baseball '94 and co-designer of the real-time strategy game Outpost 2: Divided Destiny.[^ref-7][^ref-13][^ref-18]
+L. Allen McPheeters is a game designer and producer who worked in the games industry from 1987 to about 2005, mostly on sports simulations.[^ref-1] He attended Purdue University, where [[Patrick Cook]], his later collaborator, was a fraternity brother.[^ref-1] With Cook he created Dynamix's Front Page Sports series.[^ref-1][^ref-2] He was lead designer of Front Page Sports: Baseball '94 and co-designer of the real-time strategy game Outpost 2: Divided Destiny.[^ref-7][^ref-13][^ref-18]
 
 His career ran from Sierra On-Line and Cinemaware in the late 1980s, through Dynamix and [[Synergistic Software]] in the 1990s, to Microsoft (1999–2001) and Exile Interactive (2004–2005).[^ref-1][^ref-10]
 
@@ -69,7 +69,7 @@ At Microsoft he designed Microsoft Baseball 2001, combining Baseball Mogul's car
 
 ## Legacy
 
-McPheeters is best remembered for his work on the Front Page Sports series with Cook. In a 1997 interview about Cinemaware's influence, he said of the series: "FPS: Football changed the face of computer sports by putting all the elements of the game (play design, lots of statistics, arcade play) into one package. All of those elements had existed before, but you'd have to buy two or three games to get all of them."[^ref-20] Contemporary Computer Gaming World named Front Page Sports: Football its 1993 Sports Game of the Year and Football Pro its Premier Sports Game of the Year in 1994, and inducted Football Pro into its Hall of Fame in March 1996.[^ref-11][^ref-12][^ref-22] His MobyGames biography singles out Career Play, which let users run multiple seasons with players aging, retiring and being replaced by rookies, as his most important contribution to the line.[^ref-1]
+McPheeters is best remembered for his work on the Front Page Sports series with Cook. In a Just Adventure interview about Cinemaware's influence, he said of the series: "FPS: Football changed the face of computer sports by putting all the elements of the game (play design, lots of statistics, arcade play) into one package. All of those elements had existed before, but you'd have to buy two or three games to get all of them."[^ref-20] Contemporary Computer Gaming World named Front Page Sports: Football its 1993 Sports Game of the Year and Football Pro its Premier Sports Game of the Year in 1994, and inducted Football Pro into its Hall of Fame in March 1996.[^ref-11][^ref-12][^ref-22] His MobyGames biography singles out Career Play, which let users run multiple seasons with players aging, retiring and being replaced by rookies, as his most important contribution to the line.[^ref-1]
 
 ## Games
 
