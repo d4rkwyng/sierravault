@@ -10,7 +10,7 @@ series: Order of the Thorne
 engine: Adventure Game Studio
 protagonist: Patrick (Addy)
 sierra_lineage: Fan Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: 'Order of the Thorne: Fortress of Fire is an unreleased point-and-click
   adventure game by Infamous Quests, intended as the second and likely final installment
   in the Order of the Thorne anthology series.'
@@ -18,7 +18,7 @@ tags: [adventure, order-of-the-thorne, sierra]
 ---
 # Order of the Thorne: Fortress of Fire
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -172,7 +172,7 @@ Interest in the game has outlasted its development. Fans were already discussing
 - [itch.io – Fortress of Fire](https://infamousquests.itch.io/ootf-fortress-of-fire) — official itch.io project page; offers early access to Patreon supporters[^ref-3]
 
 **Purchase / Digital Stores**
-- Not yet released; commercial release remains TBD as of the October 2025 update[^ref-5]. The itch.io page still shows the status "In development" (checked 2026-11-12)[^ref-3]
+- Not yet released; commercial release remains TBD as of the October 2025 update[^ref-5]. The itch.io page still shows the status "In development" (as of December 2026)[^ref-3]
 
 ## See Also
 
