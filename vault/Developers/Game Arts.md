@@ -6,17 +6,17 @@ defunct: null
 headquarters: "Tokyo, Japan"
 notable_games: ["Lunar: The Silver Star", "Grandia", "Thexder"]
 parent_company: "GungHo Online Entertainment"
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Game Arts
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
 Game Arts Co., Ltd. is a Japanese video game developer and publisher based in Chiyoda, Tokyo, founded in 1985. It began with the action game Thexder and is best known in the West for the Lunar and Grandia role-playing series and the Gungriffon vehicle-simulation games.[^ref-1] The company was co-founded by brothers Yoichi and Takeshi Miyaji.[^ref-1][^ref-23][^ref-24] A 1998 interview translated by Shmuplations introduces Yoichi Miyaji, alongside Chunsoft founder Koichi Nakamura, as one of the two founders of their respective companies, and notes that Yoichi is less well known than his late brother Takeshi.[^ref-40]
 
-Sierra On-Line licensed several of its early computer games for the North American market, including Thexder and Silpheed.[^ref-1][^ref-26][^ref-31] GungHo Online Entertainment acquired Game Arts in 2005.[^ref-25] Japanese Wikipedia currently lists GungHo Online Entertainment as the sole shareholder (「ガンホー・オンライン・エンターテイメント株式会社 100.0%」 [GungHo Online Entertainment Co., Ltd. 100.0%]) and the company's representative as Kazuki Morishita (「森下一喜（代表取締役社長）」 [Kazuki Morishita (Representative Director and President)]); it dates the start of the consolidated-subsidiary relationship to 「2005年10月17日より」 [from October 17, 2005].[^ref-33] No Game Arts or GungHo corporate profile page could be fetched to confirm the officer name or ownership share, so those two details rest on Wikipedia alone.
+Sierra On-Line licensed several of its early computer games for the North American market, including Thexder and Silpheed.[^ref-1][^ref-26][^ref-31] GungHo Online Entertainment acquired Game Arts in 2005.[^ref-25] Japanese Wikipedia currently lists GungHo Online Entertainment as the sole shareholder (「ガンホー・オンライン・エンターテイメント株式会社 100.0%」 [GungHo Online Entertainment Co., Ltd. 100.0%]) and the company's representative as Kazuki Morishita (「森下一喜（代表取締役社長）」 [Kazuki Morishita (Representative Director and President)]); it dates the start of the consolidated-subsidiary relationship to 「2005年10月17日より」 [from October 17, 2005].[^ref-33]
 
 ## History
 
@@ -127,8 +127,8 @@ Listed by Japanese release year; years are given as Japanese release / US releas
 [^ref-33]: [ゲームアーツ - Wikipedia (Japanese)](https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%A2%E3%83%BC%E3%83%84) — founded March 2, 1985; Thexder released April 1985; NEC supplied a PC-8801mkII SR during development
 [^ref-34]: [Shmuplations - Thexder developer interview (Wayback, April 18, 2026)](https://web.archive.org/web/20260418142346/https://shmuplations.com/thexder/) — "Hibiki Godai - Director/Designer", "Satoshi Uesaka - Designer"
 [^ref-35]: [Game Arts - official news feed (Wayback, copy dated April 18, 2025)](https://web.archive.org/web/2026/https://www.gamearts.co.jp/en/rss/news.xml) — Grandia PS Plus (Nov 21, 2023), Silpheed EGG Switch (Dec 21, 2023), GRANDIA HD Collection (Mar 26, 2024), LUNAR Remastered Collection (Apr 18, 2025)
-[^ref-36]: [MobyGames - Silpheed](https://www.mobygames.com/game/167/silpheed/) — first-release dates by platform: TRS-80 CoCo 1988, DOS 1989, Apple IIgs 1989-07 (read via the MobyGames API)
-[^ref-37]: [MobyGames - Rise of the Dragon](https://www.mobygames.com/game/98/rise-of-the-dragon/) — SEGA CD version first released 1992-09-25 (Japan); Game Arts Co., Ltd. credited "Ported by", Dynamix "Developed by" (read via the MobyGames API)
-[^ref-38]: [MobyGames - Thexder (Windows, 1995)](https://www.mobygames.com/game/2857/thexder/) — Windows version 1995; Synergistic Software, Inc. credited "Developed by" (read via the MobyGames API)
+[^ref-36]: [MobyGames - Silpheed](https://www.mobygames.com/game/167/silpheed/) — first-release dates by platform: TRS-80 CoCo 1988, DOS 1989, Apple IIgs 1989-07
+[^ref-37]: [MobyGames - Rise of the Dragon](https://www.mobygames.com/game/98/rise-of-the-dragon/) — SEGA CD version first released 1992-09-25 (Japan); Game Arts Co., Ltd. credited "Ported by", Dynamix "Developed by"
+[^ref-38]: [MobyGames - Thexder (Windows, 1995)](https://www.mobygames.com/game/2857/thexder/) — Windows version 1995; Synergistic Software, Inc. credited "Developed by"
 [^ref-39]: [Grandia (video game) - Wikipedia](https://en.wikipedia.org/wiki/Grandia_(video_game)) — Saturn Japan December 18, 1997; PlayStation Japan June 24, 1999, North America October 28, 1999
 [^ref-40]: [Shmuplations - Game Arts x Chunsoft, 1998 developer interview (Wayback, 2026-10-30)](https://web.archive.org/web/20261030011908/https://shmuplations.com/miyajixnakamura/) — introduces Koichi Nakamura and Yoichi Miyaji as the founders of Chunsoft and Game Arts; Yoichi "is not as well known as his brother Takeshi, who passed away in 2011"
