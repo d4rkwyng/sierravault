@@ -30,6 +30,19 @@
    "reviewed": "2026-12-01",
    "unsupported_claims": 1
   },
+  "Designers/Gano Haine.md": {
+   "embarrassing_links": 0,
+   "page": "Designers/Gano Haine.md",
+   "refs_contradicts": 0,
+   "refs_partial": 3,
+   "refs_supports": 8,
+   "refs_total": 19,
+   "refs_unchecked": 8,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-02-gano-haine-rolling-r3.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 0
+  },
   "Designers/Warren Schwader.md": {
    "corrections": 2,
    "embarrassing_links": 0,
