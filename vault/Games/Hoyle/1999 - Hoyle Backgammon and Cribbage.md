@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 composer: [Evan Schiller]
 description: Hoyle Backgammon & Cribbage is a digital adaptation of two classic board
   and card games, released by Sierra On-Line in 1999 for Windows and Macintosh.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle, sierra]
 ---
 # Hoyle Backgammon & Cribbage
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -79,7 +79,7 @@ Due to the limited availability of contemporary gaming magazine reviews in the r
 Modern retrospective assessments of Hoyle Backgammon & Cribbage have been modest. GameFAQs users rated the PC version "Fair" based on 2 ratings;[^ref-5] the Mac version is unrated there.[^ref-29] Metacritic lists no critic or user reviews.[^ref-15]
 
 **Aggregate Scores:**
-- **MobyGames:** 85% critic average (a single unnamed critic rating); players 2.0 out of 5 (2 ratings)[^ref-27]
+- **MobyGames:** 85% critic average (a single critic rating, from Deaf Gamers); players 2.0 out of 5 (2 ratings)[^ref-27]
 - **GameFAQs:** Fair (2 ratings)[^ref-5]
 - **Metacritic:** tbd (no reviews)[^ref-15]
 
@@ -179,12 +179,12 @@ The game was associated with the broader Hoyle brand, which had connections to E
 
 ### Critical Perspective
 
-Hoyle Backgammon & Cribbage was released after Sierra had passed from independent ownership to CUC International and then Cendant.[^ref-4][^ref-7] Little critical writing about the game survives: MobyGames records a single critic rating from an unnamed critic,[^ref-27] and Metacritic has no reviews.[^ref-15] Its internet play ran on WON.NET; the original retail Hoyle servers closed on February 29, 2000, after Sierra moved online Hoyle play to the free Hoyle Channel.[^ref-24][^ref-31]
+Hoyle Backgammon & Cribbage was released after Sierra had passed from independent ownership to CUC International and then Cendant.[^ref-4][^ref-7] Little critical writing about the game survives: MobyGames records a single critic rating, from Deaf Gamers,[^ref-27] and Metacritic has no reviews.[^ref-15] Its internet play ran on WON.NET; the original retail Hoyle servers closed on February 29, 2000, after Sierra moved online Hoyle play to the free Hoyle Channel.[^ref-24][^ref-31]
 
 ## Purchase
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam (checked November 11, 2026)
+- Not sold on GOG or Steam (as of December 2026)
 
 ## Downloads
 
