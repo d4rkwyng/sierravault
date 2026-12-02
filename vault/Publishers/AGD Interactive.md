@@ -5,11 +5,11 @@ founded: 2001
 headquarters: "United States / Australia"
 parent_company: null
 related_companies: ["Himalaya Studios"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 ---
 # AGD Interactive
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -25,12 +25,12 @@ The remakes were made with the knowledge of Sierra's owner. In 2006 Brimhall sai
 
 ## Games Published
 
-- **2001** — [[2001 - King's Quest I VGA Remake|King's Quest I VGA Remake]] — Notes: First release, August 7, 2001; self-published freeware[^ref-3][^ref-25]
-- **2002** — [[2002 - King's Quest II+ - Romancing the Stones|King's Quest II: Romancing the Stones]] — Notes: Expanded remake with new content, first released December 3, 2002[^ref-6][^ref-20][^ref-21]
+- **2001** — [[2001 - King's Quest I VGA Remake|King's Quest I VGA Remake]] — Notes: First release, August 7, 2001 per AGDI (Wikipedia gives August 8)[^ref-25][^ref-3]; self-published freeware
+- **2002** — [[2002 - King's Quest II+ - Romancing the Stones|King's Quest II: Romancing the Stones]] — Notes: Expanded remake with new content[^ref-6]; first released December 3, 2002, with version 1.1 following on December 17, 2002[^ref-20][^ref-21][^ref-28]
 - **2008** — [[2008 - Quest for Glory II VGA Remake|Quest for Glory II VGA Remake]] — Notes: Released August 24, 2008[^ref-26], "after nearly 8 years in development"; Warren began it in late 2000[^ref-17]; Engadget described it as "in development off and on for nearly seven years"[^ref-23]
-- **2011** — [[2011 - King's Quest III Redux - To Heir is Human|King's Quest III Redux: To Heir is Human]] — Notes: Released February 24, 2011[^ref-1]; described by AGDI as its "most polished remake ever"[^ref-1][^ref-7]
+- **2011** — [[2011 - King's Quest III Redux - To Heir is Human|King's Quest III Redux: To Heir is Human]] — Notes: Released February 24, 2011 per AGDI[^ref-1] (MobyGames lists February 20, 2011)[^ref-7]; described by AGDI as its "most polished remake ever"[^ref-1]
 
-As of November 2026, AGD Interactive has not announced a remake since King's Quest III Redux in February 2011; the newest post on its homepage is "Mage's Initiation Released," dated January 30, 2019.[^ref-1]
+As of November 2026, AGD Interactive has not announced a remake since King's Quest III Redux in February 2011; the newest post on its homepage is "Mage's Initiation Released," dated January 30, 2019.[^ref-1] AGDI did release King's Quest I version 4.2 Release Candidate 1 on July 21, 2024, saying it had decided to update its remakes, starting with King's Quest I.[^ref-27]
 
 ## Related
 
@@ -42,8 +42,8 @@ As of November 2026, AGD Interactive has not announced a remake since King's Que
 [^ref-1]: [AGD Interactive - Official Site](https://www.agdinteractive.com/) - "Download free King's Quest remakes"; February 2011 update calling King's Quest III Redux "AGD Interactive's most polished remake ever"
 [^ref-2]: [MobyGames - AGD Interactive, LLC](https://www.mobygames.com/company/2734/agd-interactive-llc/) - Moby ID 2734; AKA Tierra Entertainment (from 2001 to 2003-12-09) ([Wayback, Aug 2025](https://web.archive.org/web/20250807033844/https://www.mobygames.com/company/2734/agd-interactive-llc/))
 [^ref-3]: [Wikipedia - AGD Interactive](https://en.wikipedia.org/wiki/AGD_Interactive) - Founded 2001 by Brimhall and Warren as Tierra Entertainment; renamed December 10, 2003; "non-profit company"
-[^ref-6]: [MobyGames - King's Quest II: Romancing the Stones](https://www.mobygames.com/game/8028/kings-quest-ii-romancing-the-stones/) - Game entry (ID 8028)
-[^ref-7]: [MobyGames - King's Quest III Redux: To Heir is Human](https://www.mobygames.com/game/50631/kings-quest-iii-redux-to-heir-is-human/) - Game entry (ID 50631)
+[^ref-6]: [MobyGames - King's Quest II: Romancing the Stones](https://www.mobygames.com/game/8028/kings-quest-ii-romancing-the-stones/) - Game entry (ID 8028); description of additional locations, expanded dialogue and new characters
+[^ref-7]: [MobyGames - King's Quest III Redux: To Heir is Human](https://www.mobygames.com/game/50631/kings-quest-iii-redux-to-heir-is-human/) - Game entry (ID 50631); lists a February 20, 2011 release for Windows and Macintosh
 [^ref-10]: [Giant Bomb - AGD Interactive (Wayback, Jan 2021)](https://web.archive.org/web/20210122001119/https://www.giantbomb.com/agd-interactive/3010-2225/) - "all their releases are completely free to download from the company's website"
 [^ref-16]: [Adventure Classic Gaming - Britney Brimhall Interview (May 26, 2006)](http://www.adventureclassicgaming.com/index.php/site/interviews/210/) - "a nonprofit independent game development team"; Vivendi Universal contact and "we now have permission to create these games"
 [^ref-17]: [Adventure Classic Gaming - Chris Warren and Stijn van Empel interview (September 7, 2008)](http://www.adventureclassicgaming.com/index.php/site/interviews/403/) - Quest for Glory II released August 2008 "after nearly 8 years in development"; begun "back in late 2000"
@@ -56,3 +56,5 @@ As of November 2026, AGD Interactive has not announced a remake since King's Que
 [^ref-24]: [Wikipedia - Himalaya Studios](https://en.wikipedia.org/wiki/Himalaya_Studios) - LLC "established in 2004 in Chandler, Arizona by Britney K. Brimhall and Christopher T. Warren"
 [^ref-25]: [AGD Interactive - King's Quest I Release History](https://www.agdinteractive.com/games/kq1/about/aboutrelease.html) - Initial release "August 7th, 2001"
 [^ref-26]: [AGD Interactive - Quest for Glory II FAQ](https://www.agdinteractive.com/games/qfg2/about/faq/about_faq.html) - "The Quest for Glory II remake was released on the 24th of August 2008."
+[^ref-27]: [AGD Interactive Forum - King's Quest I Remake v4.2 Release Candidate 1 - Available for Testing](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) - Post dated Sun Jul 21, 2024: "we've decided to update our remakes, starting with King's Quest I"
+[^ref-28]: [AGD Interactive - King's Quest II Release Information](https://www.agdinteractive.com/games/kq2/about/aboutrelease.html) - "The King's Quest II Remake (v1.0) was released December 3rd, 2002. The King's Quest II Remake (v1.1) was released December 17th, 2002."
