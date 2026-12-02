@@ -9,16 +9,16 @@ status: "Post-production (~2-hour cut, July 2026; picture lock targeted by end o
 announced: 2024
 expected_release: 2026
 subjects: [Ken Williams, Roberta Williams, Sierra On-Line, Adventure Games]
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 ---
 
 # Sierra Documentary — Legends of Adventure
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
-*Legends of Adventure: The Story of Sierra On-Line* is a feature-length documentary about [[Ken Williams]], [[Roberta Williams]], and the story of [[Sierra On-Line]] — the company whose first product, Mystery House, is "widely regarded as the first adventure game with graphics",[^ref-23] and which trained a generation of designers whose work the vault catalogs. It comes "From the team behind the Prime Video docuseries Gamebreakers"[^ref-1][^ref-3] and is directed by Dave Hodgson, who also produces it with Cade Peterson (CEO of MidBoss) and Will Perkins (Creative Director at CONTINUE).[^ref-19][^ref-20] The producers describe it as the first time "in a documentary format" that the Williamses tell how they founded Sierra, their departure from the industry for more than two decades, "and why they have decided to return to it" — a return that came with [[2023 - Colossal Cave 3D Adventure|Colossal Cave 3D Adventure]].[^ref-7][^ref-13]
+*Legends of Adventure: The Story of Sierra On-Line* is a feature-length documentary about [[Ken Williams]], [[Roberta Williams]], and the story of [[Sierra On-Line]] — the company whose first product, Mystery House, is "widely regarded as the first adventure game with graphics",[^ref-23] and which trained a generation of designers whose work the vault catalogs. It comes "From the team behind the Prime Video docuseries Gamebreakers"[^ref-1][^ref-3] and is directed by Dave Hodgson, who also produces it with his "co-executive producers Will Perkins and Cade Peterson".[^ref-20][^ref-26] The producers describe it as the first time "in a documentary format" that the Williamses tell how they founded Sierra, their departure from the industry for more than two decades, "and why they have decided to return to it" — a return that came with [[2023 - Colossal Cave 3D Adventure|Colossal Cave 3D Adventure]].[^ref-7][^ref-13]
 
 Ken Williams revealed the project on Twitter in May 2024.[^ref-9] Its crowdfunding ran on BackerKit only, from July 9 to August 6, 2024, and raised $357,557 from 2,514 backers against a $75,000 goal.[^ref-19][^ref-3] As of July 2026 the film is in post-production with a "nearly completed two hour cut".[^ref-18]
 
@@ -26,7 +26,7 @@ This page is a vault-side tracker for the documentary's interviewees, production
 
 > [!info]- Production Info
 > **Director:** Dave Hodgson[^ref-19][^ref-20]
-> **Producers:** Cade Peterson, Will Perkins, Dave Hodgson[^ref-19]
+> **Producers:** Cade Peterson, Will Perkins, Dave Hodgson[^ref-19][^ref-26]
 > **Production Company:** Decently Creative / CONTINUE, with MidBoss[^ref-7][^ref-19]
 > **Editor:** Adam Schoales[^ref-6]
 > **Crowdfunding:** BackerKit, July 9 – August 6, 2024: $357,557 of a $75,000 goal from 2,514 backers[^ref-19][^ref-3]
@@ -76,8 +76,8 @@ Related vault pages:
 - [[Roberta Williams]] — primary subject
 - [[Sierra On-Line]] — primary subject
 - [[2023 - Colossal Cave 3D Adventure|Colossal Cave 3D Adventure]] — the Williamses' return project
-- [[Bibliography|Bibliography]] — Sierra-history canonical sources
-- [[Timeline 2000-present|Timeline 2000-present]] — Sierra's post-acquisition / Williams-return era
+- [[Bibliography]] — Sierra-history canonical sources
+- [[Timeline 2000-present]] — Sierra's post-acquisition / Williams-return era
 
 ## References
 
@@ -93,7 +93,7 @@ Related vault pages:
 [^ref-13]: [Backerkit Update #32612 — "Thanksgiving Update with More Exciting Interviews" (November 25, 2025)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/32612) — interviews with Josh Mandel, Mark Seibert, Laine Nooney and Marcus Mera; "still targeting a 2026 release"
 [^ref-14]: [Legends of Adventure — Official First Look (YouTube)](https://www.youtube.com/watch?v=0WqaPCJRwko) — "Legends of Adventure | Official First Look"; release date per the July 9, 2024 press release
 [^ref-15]: [BlizzardWatch — Sierra On-Line documentary crowdfunding (Aug 5, 2024)](https://blizzardwatch.com/2024/08/05/sierra-online-documentary/) — last day; "a full original soundtrack, a six-part mini-documentary series… and a Legends of Adventure book"
-[^ref-17]: [Legends of Adventure on Bluesky](https://bsky.app/profile/gamelegendsdoc.bsky.social) — update announcements dated November 25, 2025, February 24, 2026, June 19, 2026 and July 18, 2026 (dates from the public Bluesky API)
+[^ref-17]: [Legends of Adventure on Bluesky](https://bsky.app/profile/gamelegendsdoc.bsky.social) — update announcements dated November 25, 2025, February 24, 2026, June 19, 2026 and July 18, 2026
 [^ref-18]: [Will Perkins on Bluesky (July 9, 2026)](https://bsky.app/profile/williamhperkins.bsky.social/post/3mq7qauk6gs2i) — "We launched the crowdfund for @gamelegendsdoc.bsky.social two years ago today and now we have a nearly completed two hour cut of the documentary in hand"; profile: "EP @gamelegendsdoc"
 [^ref-19]: [Game Developer / Games Press — Legends of Adventure Now Live on BackerKit (July 9, 2024)](https://www.gamedeveloper.com/press-release/legends-of-adventure-now-live-on-backerkit) — produced by Cade Peterson, Will Perkins and Dave Hodgson; "Legends of Adventure is also directed by Hodgson"; interviewees; campaign "will run for 28 days and end on August 6, targeting a $75,000 funding goal"
 [^ref-20]: [Letterboxd — Legends of Adventure: The Story of Sierra On-Line](https://letterboxd.com/film/legends-of-adventure-the-story-of-sierra/) — "Directed by Dave Hodgson"; executive producers Cade Peterson, William Perkins
@@ -102,3 +102,4 @@ Related vault pages:
 [^ref-23]: [Laine Nooney, "Let's Begin Again: Sierra On-Line and the Origins of the Graphical Adventure Game", American Journal of Play 10:1 (The Strong)](https://www.museumofplay.org/app/uploads/2022/01/10-1-Article-3-Lets-begin-again.pdf) — "Sierra On-Line and its historic first product, the graphical adventure game Mystery House"; note 45: "Mystery House is widely regarded as the first adventure game with graphics"
 [^ref-24]: [Ars Technica — Roberta and Ken Williams open up about their first video game in 25 years (April 8, 2022)](https://arstechnica.com/gaming/2022/04/roberta-and-ken-williams-open-up-about-their-first-video-game-in-25-years/) — "The artist in question, Marcus Maximus Mera… eventually joining the Colossal Cave 3D team"
 [^ref-25]: [Backerkit Update #56463 — "Project Update: Re-animating the History of Sierra On-Line!" (November 2026)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/56463) — "Ernst will produce a series of animated vignettes for the doc in the style of Sierra's classic AGI"; "our goal is to complete picture lock of the documentary by the end of this year"
+[^ref-26]: [Decently Creative — "Adventuring to the End of a Legendary Campaign" (Dave Hodgson, August 1, 2024)](https://www.decently.co/newsfeed/sierra-online-documentary-legends-of-adventure) — "Together, with my co-executive producers Will Perkins and Cade Peterson, we created a crowdfunding campaign on BackerKit"
