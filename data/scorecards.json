@@ -15,6 +15,21 @@
    "reviewed": "2026-12-01",
    "unsupported_claims": 2
   },
+  "Designers/Andy Hoyos.md": {
+   "corrections": 1,
+   "embarrassing_links": 0,
+   "page": "Designers/Andy Hoyos.md",
+   "refs_contradicts": 0,
+   "refs_now": 20,
+   "refs_partial": 1,
+   "refs_supports": 15,
+   "refs_total": 20,
+   "refs_unchecked": 1,
+   "refs_unreachable": 3,
+   "report": "reviews/2026-12-02-andy-hoyos-rolling-r3.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 0
+  },
   "Designers/Brian Hahn.md": {
    "corrections": 1,
    "embarrassing_links": 0,
