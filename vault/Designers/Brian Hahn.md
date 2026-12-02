@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["The Incredible Machine", "Sid & Al's Incredible Toons", "The Adventures of Willy Beamish", "Johnny Castaway"]
 companies: ["Dynamix", "Sierra On-Line", "GarageGames", "Spotkin"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Brian Hahn
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -148,12 +148,12 @@ Roles follow MobyGames' credit wording unless another source is cited.[^ref-16] 
 [^ref-16]: [MobyGames - Brian Hahn credit sheet (Wayback, September 2022)](https://web.archive.org/web/20220922074720/https://www.mobygames.com/developer/sheet/view/developerId,422/) — Full credits with role wording and biography
 [^ref-17]: [Contraption Maker blog - Old Team, Exciting New Product (Wayback)](https://web.archive.org/web/20140727015927/http://contraptionmaker.com/old-team-exciting-new-product/) — Jeff Tunnell, May 13, 2013: "Kevin Ryan and Brian Hahn are both working on the project"
 [^ref-18]: [MobyGames - Brian Hahn (Wayback, January 2025)](https://web.archive.org/web/20250116182226/https://www.mobygames.com/person/422/brian-hahn/) — Profile snapshot with game count
-[^ref-19]: [MobyGames - David Wolf: Secret Agent](https://www.mobygames.com/game/1610/david-wolf-secret-agent/) — "merges digitized cinematic cutscenes with bitmap and 3D animation" (ID 1610, via MobyGames API)
-[^ref-20]: [MobyGames - Contraption Maker](https://www.mobygames.com/game/83394/contraption-maker/) — Windows/Macintosh release August 28, 2013 (ID 83394, via MobyGames API)
+[^ref-19]: [MobyGames - David Wolf: Secret Agent](https://www.mobygames.com/game/1610/david-wolf-secret-agent/) — "merges digitized cinematic cutscenes with bitmap and 3D animation" (ID 1610)
+[^ref-20]: [MobyGames - Contraption Maker](https://www.mobygames.com/game/83394/contraption-maker/) — Windows/Macintosh release August 28, 2013 (ID 83394)
 [^ref-21]: [Contraption Maker blog - Goodbye Early Access, Hello 1.0! (Wayback)](https://web.archive.org/web/20140727012407/http://contraptionmaker.com/goodbye-early-access-hello-1-0/) — July 7, 2014: "Today is the day that we shed the Early Access name and move to our 1.0 Release!"
 [^ref-22]: [MobyGames - David Wolf: Secret Agent credits (Wayback, July 2010)](https://web.archive.org/web/20100716191040/http://www.mobygames.com:80/game/dos/david-wolf-secret-agent/credits) — "Animation Brian Hahn"; cast "Brian Hahn (as Dr. Johnson)"
 [^ref-23]: [MobyGames - A-10 Tank Killer credits (Wayback, October 2015)](https://web.archive.org/web/20151024034846/http://www.mobygames.com/game/dos/a-10-tank-killer/credits) — Cast "Brian Hahn (as Lieutenant Jake Styles)"
 [^ref-24]: [MobyGames - Sid & Al's Incredible Toons credits (Wayback, April 2016)](https://web.archive.org/web/20160409132045/http://www.mobygames.com/game/dos/sid-als-incredible-toons/credits) — Designers, Art Director, "Animation Brian Hahn, Sherry Wheeler", Music / Sound Effects, Manual Art
-[^ref-25]: [MobyGames - Heart of China](https://www.mobygames.com/game/164/heart-of-china/) — Windows release 2017-11-08; Brian Hahn in the credits (ID 164, via MobyGames API and page copy of 2026-11-11)
-[^ref-26]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — Windows 1995; alternate title "The Incredible Machine Version 3.0"; Brian Hahn credited as designer and art director (ID 1605, via MobyGames API)
+[^ref-25]: [MobyGames - Heart of China](https://www.mobygames.com/game/164/heart-of-china/) — Windows release 2017-11-08; Brian Hahn in the credits (ID 164)
+[^ref-26]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — Windows 1995; alternate title "The Incredible Machine Version 3.0"; Brian Hahn credited as designer and art director (ID 1605)
 [^ref-27]: [Steam - Contraption Maker](https://store.steampowered.com/app/241240/) — Release date Jul 7, 2014; developer Kevin Ryan
