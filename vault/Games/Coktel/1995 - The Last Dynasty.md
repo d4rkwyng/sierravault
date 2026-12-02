@@ -10,7 +10,7 @@ series: Coktel
 engine: Gob
 protagonist: Mel Raauq
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: The Last Dynasty is a hybrid action-adventure game developed by Coktel
   Vision and published by Sierra On-Line in 1995, combining space combat with first-person
   adventure segments.
@@ -18,7 +18,7 @@ tags: [1990s, adventure, coktel, sierra]
 ---
 # The Last Dynasty
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -202,7 +202,7 @@ In March 2021, a preservation milestone was achieved when the previously unrelea
 
 ### Critical Perspective
 
-Computer Gaming World saw the game as a product of mid-1990s multimedia excess, saying its "endless video clips leave the player feeling like flotsam carried away on the raging current of unchecked multimedia," and likened it to Coktel's Inca.[^ref-1]
+Computer Gaming World saw the game as a product of mid-1990s multimedia excess, saying its "endless video clips leave the player feeling like flotsam carried away on the raging current of unchecked multimedia," and, while noting the game claimed no official connection to Coktel's Inca games, suspected a "direct lineage" and found most of what had made Inca annoying present in it.[^ref-1]
 
 The Collection Chamber argued that the game's "'action-packed' and 'adventure' elements are mutually exclusive," leaving a game that "has something of an identity crisis."[^ref-10]
 
@@ -243,7 +243,7 @@ The Last Dynasty is not currently sold digitally on GOG or Steam.
 [^ref-10]: [The Collection Chamber – The Last Dynasty](https://collectionchamber.blogspot.com/2017/01/the-last-dynasty.html) – 2017 retrospective review, character analysis, movement, DOSBox installer
 [^ref-11]: [Behind The Voice Actors – The Last Dynasty](https://www.behindthevoiceactors.com/video-games/the-last-dynasty/) – English voice cast
 [^ref-17]: [Sega Saturn Shiro – The Last Dynasty](https://www.segasaturnshiro.com/2021/04/01/unreleased-last-dynasty-dumped-no-april-fools/) – unreleased Saturn port, cancellation, prototype dump
-[^ref-12]: [MobyGames – The Last Dynasty Releases](https://www.mobygames.com/game/1230/the-last-dynasty/releases/) – US/UK/German releases, Limited Edition with baseball cap, Sierra Originals release (1995, Germany); read via the MobyGames API
+[^ref-12]: [MobyGames – The Last Dynasty Releases](https://www.mobygames.com/game/1230/the-last-dynasty/releases/) – US/UK/German releases, Limited Edition with baseball cap, Sierra Originals release (1995, Germany)
 [^ref-13]: [MobyGames – The Last Dynasty (Wayback Machine, 13 December 2025)](http://web.archive.org/web/20251213210656/https://www.mobygames.com/game/1230/the-last-dynasty/) – critic average 64% based on 10 ratings
 [^ref-14]: [GameFAQs – The Last Dynasty](https://gamefaqs.gamespot.com/pc/918466-the-last-dynasty) – user ratings, difficulty, length, similar games
 [^ref-15]: [Sierra Gamers Forum](https://www.sierragamers.com/forums/topic/where-does-quot-sierra-quot-end/) – Coktel Vision acquisition, game catalog
