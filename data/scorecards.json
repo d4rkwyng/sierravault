@@ -423,6 +423,21 @@
    "reviewed": "2026-12-02",
    "unsupported_claims": 0
   },
+  "Games/Hoyle/2004 - Hoyle Casino.md": {
+   "corrections": 7,
+   "embarrassing_links": 0,
+   "page": "Games/Hoyle/2004 - Hoyle Casino.md",
+   "refs_contradicts": 0,
+   "refs_now": 21,
+   "refs_partial": 3,
+   "refs_supports": 17,
+   "refs_total": 21,
+   "refs_unchecked": 0,
+   "refs_unreachable": 1,
+   "report": "reviews/2026-12-02-hoyle-casino-2004-rolling-r3.md",
+   "reviewed": "2026-12-02",
+   "unsupported_claims": 3
+  },
   "Games/Monolith/2000 - No One Lives Forever.md": {
    "corrections": 9,
    "embarrassing_links": 0,
