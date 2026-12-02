@@ -1,5 +1,20 @@
 {
  "pages": {
+  "Designers/Allen Mcpheeters.md": {
+   "corrections": 3,
+   "embarrassing_links": 0,
+   "page": "Designers/Allen Mcpheeters.md",
+   "refs_contradicts": 0,
+   "refs_now": 19,
+   "refs_partial": 1,
+   "refs_supports": 16,
+   "refs_total": 19,
+   "refs_unchecked": 2,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-02-allen-mcpheeters-rolling-r3.md",
+   "reviewed": "2026-12-01",
+   "unsupported_claims": 2
+  },
   "Designers/Warren Schwader.md": {
    "corrections": 2,
    "embarrassing_links": 0,
