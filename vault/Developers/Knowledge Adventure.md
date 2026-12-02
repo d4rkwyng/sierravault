@@ -6,11 +6,11 @@ defunct: 2023
 headquarters: "Glendale, California, USA (1990s); later Torrance, California, USA"
 notable_games: ["JumpStart Series", "3-D Body Adventure", "Space Adventure"]
 parent_company: "CUC Software (1997), Cendant Software, Havas Interactive, Vivendi Universal Games (to 2004), Knowledge Holdings (from 2004), NetDragon Websoft (from 2017)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Knowledge Adventure
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -44,15 +44,11 @@ The first title, *JumpStart Kindergarten*, was released on 14 November 1994.[^re
 
 ### 3-D Body Adventure (1994)
 
-*3-D Body Adventure* was released for DOS in 1994, followed by Windows and Macintosh versions in 1995.[^ref-26] The *Los Angeles Times* named it as one of the company's science exploration programs.[^ref-22]
+*3-D Body Adventure* was released for DOS in 1994, followed by Windows and Macintosh versions in 1995.[^ref-26] The *Los Angeles Times* named it as one of the company's science exploration programs.[^ref-22] An edition for Windows, Mac and Linux, credited to Knowledge Adventure, Wanderful Edutainment and the Jordan Freeman Group and published by Wanderful Edutainment and ZOOM Platform Media, was released on Steam on April 17, 2026.[^ref-34]
 
 ### Space Adventure (1992)
 
 *Space Adventure* was released for DOS in 1992 and for Macintosh in 1994. It was re-released for Windows in 2014.[^ref-25]
-
-## Legacy
-
-Davidson & Associates, which CUC had bought in 1996, was merged into Knowledge Adventure in October 1998.[^ref-5] In March 2014 JumpStart Games bought Neopets from Viacom, and Neopets was the one property excluded when support for the company's games ended in 2023.[^ref-5]
 
 ## Key People
 
@@ -60,6 +56,10 @@ Davidson & Associates, which CUC had bought in 1996, was merged into Knowledge A
 - **Larry Gross** — co-founder; chief executive officer at the time of the CUC purchase, and he was to continue in that role.[^ref-14][^ref-21]
 - **Rick Gibson** — named by MobyGames as a co-founder in 1991.[^ref-14]
 - **Jim Winstead Jr.** — lead programmer of *Dr. Brain Thinking Games: IQ Adventure*, in the Knowledge Adventure games group.[^ref-17]
+
+## Legacy
+
+Davidson & Associates, which CUC had bought in 1996, was merged into Knowledge Adventure in October 1998.[^ref-5] In March 2014 JumpStart Games bought Neopets from Viacom, and Neopets was the one property excluded when support for the company's games ended in 2023.[^ref-5]
 
 ## Games
 
@@ -91,8 +91,9 @@ Knowledge Adventure titles covered in the vault (the full catalogue is listed on
 [^ref-26]: [MobyGames - 3-D Body Adventure](https://www.mobygames.com/game/6163/3-d-body-adventure/) — DOS 1994; Windows/Macintosh 1995
 [^ref-27]: [MobyGames - JumpStart Kindergarten](https://www.mobygames.com/game/149958/jumpstart-kindergarten/) — DOS release 14 November 1994
 [^ref-28]: [Cendant Corporation - Form 10-K/A for fiscal 1998 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0000723612/000095013699001310/0000950136-99-001310.txt) — "On January 12, 1999, we completed the sale of Software to Paris based Havas SA, a subsidiary of Vivendi SA"
-[^ref-29]: [Smith, Gambrell & Russell - "SGR Represents NetDragon Websoft Inc. in Acquisition of JumpStart Games, Inc." (11 Aug 2017)](https://www.sgrlaw.com/press-releases/smith-gambrell-russell-represents-netdragon-websoft-inc-in-acquisition-of-jumpstart-games-inc) — NetDragon's counsel: "The transaction, which closed on July 1, 2017"
+[^ref-29]: [Smith, Gambrell & Russell - "SGR Represents NetDragon Websoft Inc. in Acquisition of JumpStart Games, Inc." (11 Aug 2017)](https://www.sgrlaw.com/newsroom/publications/smith-gambrell-russell-represents-netdragon-websoft-inc-in-acquisition-of-jumpstart-games-inc) — NetDragon's counsel: "The transaction, which closed on July 1, 2017"
 [^ref-30]: [Hercules Capital - Form 8-K Exhibit 99.1 (14 Jul 2017)](https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-17-228350/d422873dex991.htm) — JumpStart's lender: "The acquisition was completed by NetDragon in Hong Kong on July 4, 2017"
 [^ref-31]: [MobyGames - Dr. Brain: Action Reaction](https://www.mobygames.com/game/38944/dr-brain-action-reaction/) — Windows 1999 releases in Germany, France and Spain published by Sierra On-Line; US release by Knowledge Adventure
 [^ref-32]: [MobyGames - Dr. Brain Thinking Games: IQ Adventure](https://www.mobygames.com/game/38942/dr-brain-thinking-games-iq-adventure/) — French Windows release 1 Sep 1999 published by Sierra On-Line
 [^ref-33]: [The Cutting Room Floor - Adiboo: Magical Playland (Wayback, 18 Oct 2025)](https://web.archive.org/web/20251018053920/https://tcrf.net/Adiboo:_Magical_Playland) — developer Coktel Vision; publishers listed as Coktel Vision (EU), Sierra On-Line (US), Knowledge Adventure (US); released 1996
+[^ref-34]: [Steam - 3D Body Adventure](https://store.steampowered.com/app/4395360/) — store listing: released April 17, 2026; Windows, Mac, Linux; developers Knowledge Adventure, Wanderful Edutainment, Jordan Freeman Group; publishers Wanderful Edutainment, ZOOM Platform Media
