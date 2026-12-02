@@ -7,17 +7,17 @@ headquarters: null
 notable_games: ["King's Quest I VGA Remake", "King's Quest II: Romancing the Stones", "Quest for Glory II VGA Remake", "King's Quest III Redux"]
 parent_company: null
 related_companies: ["Himalaya Studios"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # AGD Interactive
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
 AGD Interactive (AGDI, "Anonymous Game Developers Interactive") is an independent, non-commercial game development group founded in 2001 that has made enhanced remakes of classic Sierra On-Line adventure games and released them as free downloads.[^ref-8][^ref-10] It began as Tierra Entertainment and adopted the AGD Interactive name on December 10, 2003.[^ref-8][^ref-14][^ref-30] Wikipedia describes it as an LLC and a "non-profit company," and Adventure Classic Gaming called it "a nonprofit independent game development team."[^ref-8][^ref-23]
 
-AGDI was founded by Britney K. Brimhall and Christopher T. Warren.[^ref-8] Its remakes, King's Quest I VGA (2001), King's Quest II: Romancing the Stones (2002), Quest for Glory II: Trial by Fire (2008) and King's Quest III Redux: To Heir is Human (2011), are all built with Adventure Game Studio and released as freeware.[^ref-8][^ref-10] Its last remake came in February 2011, and the newest post on its website, dated 30 January 2019, announces *Mage's Initiation: Reign of the Elements*; no later remake or news was found when checked on 2026-11-11.[^ref-4] Its stated aim is "to remake classic Sierra On-Line adventure games, enhance them to modern standards, and then offer them as free downloads."[^ref-10]
+AGDI was founded by Britney K. Brimhall and Christopher T. Warren.[^ref-8] Its remakes, King's Quest I VGA (2001), King's Quest II: Romancing the Stones (2002), Quest for Glory II: Trial by Fire (2008) and King's Quest III Redux: To Heir is Human (2011), are all built with Adventure Game Studio and released as freeware.[^ref-8][^ref-10] Its last remake came in February 2011, and the newest post on its website, dated 30 January 2019, announces *Mage's Initiation: Reign of the Elements*.[^ref-4] No new remake has followed, but on July 21, 2024 AGDI posted a test build of King's Quest I version 4.2 (Release Candidate 1) on its forum, saying "we've decided to update our remakes, starting with King's Quest I".[^ref-36] Its stated aim is "to remake classic Sierra On-Line adventure games, enhance them to modern standards, and then offer them as free downloads."[^ref-10]
 
 In 2004, the same founders established **[[Himalaya Studios]]**, a commercial company that makes original adventure games, while AGD Interactive went on to release its remakes for free.[^ref-21][^ref-23] Himalaya's titles include *Al Emmo and the Lost Dutchman's Mine* (2006) and *Mage's Initiation: Reign of the Elements* (2019).[^ref-21][^ref-22]
 
@@ -43,7 +43,7 @@ AGDI released King's Quest III Redux: To Heir is Human on February 24, 2011.[^re
 
 ### Later Years
 
-AGDI's FAQ says that once the team had finished its current project, "we will not be remaking any more Sierra games."[^ref-34] A January 2011 press release on bit-tech described King's Quest III Redux as "AGDI's final Sierra remake; after this, the team will move their focus to commercial games."[^ref-35] On January 20, 2011, AGDI announced a Mac release of its Quest for Glory II remake together with version 2.0 of the game for PC and Mac.[^ref-4] The AGDI home page now presents *Mage's Initiation: Reign of the Elements* (2019) as its "latest game."[^ref-4]
+AGDI's FAQ says that once the team had finished its current project, "we will not be remaking any more Sierra games."[^ref-34] A January 2011 press release on bit-tech described King's Quest III Redux as "AGDI's final Sierra remake; after this, the team will move their focus to commercial games."[^ref-35] The 2024 King's Quest I update revisits an existing remake rather than starting a new one.[^ref-36] On January 20, 2011, AGDI announced a Mac release of its Quest for Glory II remake together with version 2.0 of the game for PC and Mac.[^ref-4] The AGDI home page now presents *Mage's Initiation: Reign of the Elements* (2019) as its "latest game."[^ref-4]
 
 ### Cancelled Projects
 
@@ -108,3 +108,4 @@ The founding of [[Himalaya Studios]] in 2004 let the team pursue original games,
 [^ref-33]: [AGD Interactive – King's Quest II: Release Information](https://www.agdinteractive.com/games/kq2/about/aboutrelease.html) — v1.0 Dec 3, 2002; v1.1 Dec 17, 2002; v2.0 Apr 2, 2003; v3.0 Mar 14, 2009; v3.1 Sep 1, 2010
 [^ref-34]: [AGD Interactive – Game FAQ](https://www.agdinteractive.com/faqs/gamefaq.html) — "we will not be remaking any more Sierra games"
 [^ref-35]: [bit-tech – "King's Quest III Redux coming in February" (press release, January 26, 2011)](https://bit-tech.net/press-releases/gaming/pc/king-s-quest-iii-redux-coming-in-february-f/1/) — "This will be AGDI's final Sierra remake"
+[^ref-36]: [AGD Interactive Forum - King's Quest I Remake v4.2 Release Candidate 1 - Available for Testing](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) — Post dated Sun Jul 21, 2024: "we've decided to update our remakes, starting with King's Quest I"
