@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Wasteland", "Neuromancer", "The Dagger of Amon Ra", "Outpost"]
 companies: ["Interplay Productions", "Sierra On-Line", "NASA Ames Research Center"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Bruce Balfour
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -47,7 +47,7 @@ In 2018, Balfour moved to Phoenix, Arizona; as of 2025, his site describes him a
 
 ### Wasteland (1988)
 
-Balfour is credited with scenario design on Wasteland,[^ref-14] and the Wasteland wiki lists him as one of the game's map designers.[^ref-2] He has described his work as "scenario design, writing, and coding of maps", including much of the Temple of the Mushroom Cloud.[^ref-4] The game's success helped establish Interplay as a major force in RPG development and would later inspire the Fallout series.[^ref-8]
+Balfour is credited with scenario design on Wasteland,[^ref-14] and the Wasteland wiki lists him as one of the game's map designers.[^ref-2] He has described his work as "scenario design, writing, and coding of maps", including much of the Temple of the Mushroom Cloud.[^ref-4] The game was the forerunner to the Fallout series.[^ref-8]
 
 ### Neuromancer (1988)
 
@@ -57,7 +57,7 @@ Working with Michael Stackpole, Balfour contributed to the design of Neuromancer
 
 As producer, director, designer, and writer on [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]], Balfour wrote the script and puzzles, with Roberta Williams as creative consultant; MobyGames credits Balfour as Director and Bill Davis as Creative Director.[^ref-5][^ref-9][^ref-18] Set in 1926 New York, the game featured Laura Bow as a cub reporter investigating murders at a museum during a fundraiser for a new Egyptian exhibit. Balfour designed the game with characters moving on their own schedules in pursuit of hidden agendas, requiring players to take notes and track events throughout.[^ref-4]
 
-The game's 600-page script required extensive voice recording for the CD-ROM version, with Balfour himself voicing three characters.[^ref-5] He also wrote the lyrics for "The Archaeologist Song" featured in the game.[^ref-5] While the concluding coroner's inquest—which tested whether players had solved the mysteries—proved challenging for some, many players appreciated the interconnected storylines and multiple playthroughs required to see different endings.[^ref-4]
+The game's script, over 600 pages long,[^ref-9] required extensive voice recording for the CD-ROM version, with Balfour himself voicing three characters.[^ref-5] He also wrote the lyrics for "The Archaeologist Song" featured in the game.[^ref-5] While the concluding coroner's inquest—which tested whether players had solved the mysteries—proved challenging for some, many players appreciated the interconnected storylines and multiple playthroughs required to see different endings.[^ref-4]
 
 ### Outpost (1994)
 
@@ -132,5 +132,5 @@ Roles follow MobyGames unless another source is cited.[^ref-14]
 [^ref-15]: [Henadzi Matuts - Behind the Neuromancer Game: An Interview with Troy Miles](https://henadzimatuts.github.io/2018/09/10/behind-the-neuromancer-game.html) — "Bruce Balfour was the producer and a writer. He was the glue that kept us together."
 [^ref-16]: [Computer Gaming World No. 64 (October 1989)](http://pdf.textfiles.com/zines/CGW/1989_10_issue64.pdf) — "And the WINNER of CGW's Adventure Game of the Year is: Interplay for Neuromancer"; designers Balfour, Fargo, Miles, Stackpole
 [^ref-17]: [Bruce Balfour Official Website - Books](https://brucebalfour.com/books-bruce-balfour) — Lists the Carla Cruz thriller series (A Memory of Fire, Shooting Stars) and the four-book Egyptian series
-[^ref-18]: [MobyGames - The Dagger of Amon Ra, DOS credits](https://www.mobygames.com/game/462/the-dagger-of-amon-ra/credits/dos/) — "Creative Director Bill Davis"; "Director Bruce J. Balfour" (read via the MobyGames API and credits page)
+[^ref-18]: [MobyGames - The Dagger of Amon Ra, DOS credits](https://www.mobygames.com/game/462/the-dagger-of-amon-ra/credits/dos/) — "Creative Director Bill Davis"; "Director Bruce J. Balfour"
 [^ref-19]: [Maricopa Community Colleges - GateWay Community College's Phoenix Forge makerspace projected to create $3.6 million in economic output (2023)](https://www.maricopa.edu/news/2023/gateway-community-colleges-phoenix-forge-makerspace-projected-create-36-million-economic-output) — Quotes "Dr. Bruce Balfour, Executive Director of Phoenix Forge"
