@@ -12,14 +12,14 @@ protagonist: Johnny Castaway
 sierra_lineage: Sierra Label (Dynamix)
 series: Johnny Castaway
 created: 2026-02-12
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: 'Johnny Castaway is a 1992 Windows screensaver from Dynamix and Sierra that depicts a man stranded on a tiny desert island, marketed as the world''s first story-telling screen saver.'
 tags: [screensaver, dynamix, sierra]
 ---
 
 # Johnny Castaway
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -163,7 +163,7 @@ In *Computer Gaming World*'s January 1993 review, Alan Emrich and Johnny L. Wils
 In an interview, [[Ken Williams]] named Johnny Castaway among a string of cheap-to-build Dynamix products, alongside Pinball and *[[1992 - The Incredible Machine]]*, that he called "All BIG money makers."[^ref-35] Tunnell likewise called it one of the best ROI products ever created at Dynamix.[^ref-3] Sierra later bundled Johnny Castaway with *Conquests of the Longbow*, *Gobliiins* and *Hoyle: Official Book of Games – Volume 3* in the *Family Fun Pack* compilation.[^ref-13]
 
 **Aggregate Scores:**
-- **Screensavers Planet (users):** 4.5 stars from 447 votes (as of November 2026)[^ref-1]
+- **Screensavers Planet (users):** 4.5 stars from 448 votes (as of December 2026)[^ref-1]
 - **Computer Gaming World:** Positive recommendation — "great launch" for Screen Antics line (no numeric score in original review)[^ref-40]
 - **COMPUTE!:** Mixed — "mildly amusing" but "pretty boring rather quickly" (no numeric score)[^ref-33]
 
@@ -191,13 +191,13 @@ Several more open-source recreations appeared from late 2025 through 2026, many 
 
 ### Preservation
 
-The screensaver remains freely available through Screensavers Planet, whose download has been fetched 73,732 times (as of November 2026).[^ref-1] Fan sites such as the Johnny Castaway Home Page, online since 1996, have documented its activities and story scenes.[^ref-31][^ref-32]
+The screensaver remains freely available through Screensavers Planet, whose download has been fetched 73,966 times (as of December 2026).[^ref-1] Fan sites such as the Johnny Castaway Home Page, online since 1996, have documented its activities and story scenes.[^ref-31][^ref-32]
 
 ## Downloads
 
 **Purchase / Digital Stores**
 
-Not currently available for purchase. No Steam or GOG listing as of November 2026. As abandonware, Johnny Castaway can be downloaded freely from screensaver archive sites.
+Not currently available for purchase. No Steam or GOG listing as of December 2026. As abandonware, Johnny Castaway can be downloaded freely from screensaver archive sites.
 
 - [Screensavers Planet](https://www.screensaversplanet.com/screensavers/johnny-castaway-237/) – Download with installation guides for modern systems
 
@@ -230,5 +230,5 @@ Not currently available for purchase. No Steam or GOG listing as of November 202
 [^ref-37]: [Johnny Reborn HD – GitHub (bigfnj)](https://github.com/bigfnj/johnny-castaway-rebornHD) – Cross-platform C engine (Win32/Cocoa/X11/Web); repository created June 2026, v1.0.0 released September 2026
 [^ref-38]: [Wilson Reborn – GitHub (antigerme)](https://github.com/antigerme/wilson-reborn) – Rust clone aiming at full parity with the original; v0.3.2 released June 2026
 [^ref-39]: [Johnny Castaway PS1 – GitHub (huntergdavis)](https://github.com/huntergdavis/johnny-castaway-ps1) – PlayStation 1 port with all 63 scenes validated; v1.0.0 released July 5, 2026
-[^ref-40]: [Computer Gaming World Issue 102 (January 1993) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_102) – Scan of "Islands In A Screen: The Misadventures of Johnny Castaway" by Alan Emrich and Johnny L. Wilson, page 16: "great launch… for Dynamix' Screen Antics series", *Gilligan's Island*, missed rescues
+[^ref-40]: [Computer Gaming World Issue 102 (January 1993) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_102) – Scan of "Carusoe-ing For A Bruising: Gilligan has Nothing on Dynamix' Johnny Castaway" by Alan Emrich and Johnny L. Wilson, page 16: "great launch… for Dynamix' Screen Antics series", *Gilligan's Island*, missed rescues
 [^ref-41]: [johnny-castaway-mac – GitHub (d4rkwyng)](https://github.com/d4rkwyng/johnny-castaway-mac) – Project README: native Swift recreation for macOS Sonoma and later, ported from jc_reborn, 11-day story arc, .saver bundle and app; repository created June 9, 2026
