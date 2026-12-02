@@ -12,7 +12,7 @@ last_updated: "2026-12-02"
 
 # EcoQuest Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
