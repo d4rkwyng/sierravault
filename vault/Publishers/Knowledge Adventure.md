@@ -5,11 +5,11 @@ founded: 1991
 defunct: 2023
 headquarters: "Glendale, California, USA (1990s); later Torrance, California, USA"
 parent_company: "CUC Software (1997), Cendant Software, Havas Interactive, Vivendi Universal Games (to 2004), Knowledge Holdings (from 2004), NetDragon Websoft (from 2017)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Knowledge Adventure
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 > [!note] Full history
 > This page covers Knowledge Adventure as a publisher of Dr. Brain games. The company's full, sourced history is on the developer page: [[Developers/Knowledge Adventure|Knowledge Adventure (developer)]].
@@ -25,9 +25,9 @@ The *Dr. Brain* series was created at Sierra by [[Corey Cole]], who designed the
 ## Games Published (Sierra Archive)
 
 - **1996** — [[1996 - Adiboo - Magical Playland|Adiboo: Magical Playland]] — Series: Adiboo. Knowledge Adventure was US co-publisher with Sierra On-Line; this predates the 1997 CUC purchase.[^ref-30]
-- **1998** — [[1998 - Dr. Brain Thinking Games - IQ Adventure|Dr. Brain Thinking Games: IQ Adventure]] — Series: Dr. Brain. Sierra On-Line published the game in France (September 1999).[^ref-20]
+- **1998** — [[1998 - Dr. Brain Thinking Games - IQ Adventure|Dr. Brain Thinking Games: IQ Adventure]] — Series: Dr. Brain. Sierra On-Line published the game in France (September 1999).[^ref-20] On October 7, 2023, it was re-released on the ZOOM Platform, published by the Jordan Freeman Group with JumpStart Games credited as co-publisher.[^ref-33]
 - **1998** — [[1998 - Dr. Brain Thinking Games - Puzzle Madness|Dr. Brain Thinking Games: Puzzle Madness]] — Series: Dr. Brain[^ref-21][^ref-7]
-- **1999** — [[1999 - Dr. Brain - Action Reaction|Dr. Brain: Action Reaction]] — Series: Dr. Brain[^ref-22]
+- **1999** — [[1999 - Dr. Brain - Action Reaction|Dr. Brain: Action Reaction]] — Series: Dr. Brain[^ref-22]. Re-released on the ZOOM Platform on October 7, 2023 by the same publishers.[^ref-34]
 - **2011** — [[2011 - JumpStart Advanced 3rd-5th Grade - Adventures of Dr. Brain|JumpStart Advanced 3rd-5th Grade: Adventures of Dr. Brain]] — Series: Dr. Brain[^ref-24][^ref-23]
 
 ## Related
@@ -59,3 +59,5 @@ The *Dr. Brain* series was created at Sierra by [[Corey Cole]], who designed the
 [^ref-30]: [The Cutting Room Floor - Adiboo: Magical Playland](https://tcrf.net/Adiboo:_Magical_Playland) - Page is filed under "Games published by Knowledge Adventure" and "Games published by Sierra On-Line"
 [^ref-31]: [Wikipedia - Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) - CUC Software consolidated manufacturing, distribution and sales for its labels, including Sierra, Davidson, Blizzard and Knowledge Adventure
 [^ref-32]: [Wikipedia - Vivendi Games](https://en.wikipedia.org/wiki/Vivendi_Games) - CUC announced the Knowledge Adventure acquisition in November 1996; "The acquisition was completed on February 3, 1997"
+[^ref-33]: [MobyGames - Dr. Brain Thinking Games: IQ Adventure, Releases](https://www.mobygames.com/game/38942/dr-brain-thinking-games-iq-adventure/releases/) - Oct 7, 2023 release, published by Jordan Freeman Group, LLC and Jumpstart Games, Inc.; "Zoom Platform release"
+[^ref-34]: [MobyGames - Dr. Brain: Action Reaction, Releases](https://www.mobygames.com/game/38944/dr-brain-action-reaction/releases/) - Oct 7, 2023 release, published by Jordan Freeman Group, LLC and Jumpstart Games, Inc.; distributed by Jordan Freeman Group
