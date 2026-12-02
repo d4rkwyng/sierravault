@@ -1,18 +1,18 @@
 ---
 title: "Voice Cast Index"
 type: reference
-last_updated: '2026-11-12'
+last_updated: "2026-12-02"
 description: "A selection of voice actors who appeared in two or more Sierra games, indexed by performer with their sourced Sierra-catalogue credits, plus notable screen actors with a single Sierra voice role."
 tags: [reference, voice-acting, cast, performers]
 ---
 
 # Voice Cast Index
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
-Among Sierra's first talkies was the *King's Quest V* CD-ROM, voiced by members of the Sierra staff,[^ref-kq5] with Roberta Williams herself voicing the Rat, Amanda and a Woman in Town.[^ref-imdb-kq5] Another early talkie was the CD-ROM edition of *Mixed-Up Mother Goose*, which Wikipedia calls the first multimedia PC game released on CD-ROM and which had full digital speech.[^ref-mumg] Accounts of its cast differ. Sierra's own 1990 preview promised "actual digitized actors' voices playing all the parts",[^ref-snm-mumg] and The Digital Antiquarian writes that "professional actors were hired to voice every line of dialog".[^ref-filfre-mumg] Yet the credited voices also include Sierra staff: creative director Bill Davis and CD-ROM producer Josh Mandel, both also in the *King's Quest V* CD cast,[^ref-imdb-mumg][^ref-moby-mumg][^ref-imdb-kq5] and a 1992 InterAction reader's letter praised Davis "as the crooked, crotchety old man in Mixed-Up Mother Goose (CD, of course)".[^ref-interaction-mumg] Sierra then moved to professional casts: Robby Benson voiced Prince Alexander in *King's Quest VI*,[^ref-kq6-vc] and *Gabriel Knight: Sins of the Fathers* starred Tim Curry, Leah Remini and Mark Hamill in its CD-ROM version.[^ref-gk1-vc] Decades later, the 2015 *King's Quest* cast Christopher Lloyd as the elderly King Graham.[^ref-gi-kq-vc]
+Among Sierra's first talkies was the *King's Quest V* CD-ROM, many of whose voices were the game's own developers rather than professional actors,[^ref-kq5] with Roberta Williams herself voicing the Rat, Amanda and a Woman in Town.[^ref-imdb-kq5] Another early talkie was the CD-ROM edition of *Mixed-Up Mother Goose*, which Wikipedia calls the first multimedia PC game released on CD-ROM and which had full digital speech.[^ref-mumg] Accounts of its cast differ. Sierra's own 1990 preview promised "actual digitized actors' voices playing all the parts",[^ref-snm-mumg] and The Digital Antiquarian writes that "professional actors were hired to voice every line of dialog".[^ref-filfre-mumg] Yet the credited voices also include Sierra staff: creative director Bill Davis and CD-ROM producer Josh Mandel, both also in the *King's Quest V* CD cast,[^ref-imdb-mumg][^ref-moby-mumg][^ref-imdb-kq5] and a 1992 InterAction reader's letter praised Davis "as the crooked, crotchety old man in Mixed-Up Mother Goose (CD, of course)".[^ref-interaction-mumg] Sierra then moved to professional casts: Robby Benson voiced Prince Alexander in *King's Quest VI*,[^ref-kq6-vc] and *Gabriel Knight: Sins of the Fathers* starred Tim Curry, Leah Remini and Mark Hamill in its CD-ROM version.[^ref-gk1-vc] Decades later, the 2015 *King's Quest* cast Christopher Lloyd as the elderly King Graham.[^ref-gi-kq-vc]
 
 This page indexes a selection of performers with two or more Sierra-catalogue voice credits, then lists well-known actors with a single Sierra role. Every credit below comes from a cast list (MobyGames, IMDb, Behind The Voice Actors) or a published article, and names the role wherever the source does; credits that could not be traced to a source naming the actor in that game have been left out.
 
@@ -218,7 +218,7 @@ Sources disagree on who voiced the Harpy in the *King's Quest V* CD-ROM. IMDb cr
 
 ## Sierra staff in the King's Quest V CD cast
 
-The *King's Quest V* talkie was voiced by members of the Sierra staff.[^ref-kq5] Besides Roberta Williams, Josh Mandel, Mark Seibert and Barry T. Smith (above), the IMDb cast list includes:[^ref-imdb-kq5]
+Many of the *King's Quest V* talkie's voices were the game's own developers rather than professional actors.[^ref-kq5] Besides Roberta Williams, Josh Mandel, Mark Seibert and Barry T. Smith (above), the IMDb cast list includes:[^ref-imdb-kq5]
 
 | Performer | Sierra role | KQ5 CD voice credit |
 |-----------|-------------|---------------------|
@@ -232,7 +232,7 @@ Hoyos later voiced Mordack's brother, the wizard Manannan, in [[2006 - King's Qu
 
 ## Voice Acting Eras at Sierra
 
-1. **CD-ROM speech debut (1991–1992)** — The *King's Quest V* CD talkie was voiced by Sierra staff;[^ref-kq5] *Space Quest IV*'s CD cast mixed staff (Josh Mandel, Mark Seibert, Stuart Moulder) with Gary Owens as narrator.[^ref-imdb-sq4]
+1. **CD-ROM speech debut (1991–1992)** — The *King's Quest V* CD talkie was voiced largely by its own developers;[^ref-kq5] *Space Quest IV*'s CD cast mixed staff (Josh Mandel, Mark Seibert, Stuart Moulder) with Gary Owens as narrator.[^ref-imdb-sq4]
 2. **Professional casts (1993–1996)** — the *King's Quest VI* CD-ROM (Robby Benson, 1993)[^ref-kq6-vc], *Gabriel Knight* (Tim Curry, Mark Hamill, Leah Remini), *Quest for Glory IV* (John Rhys-Davies, Jennifer Hale) and the *Leisure Suit Larry* and *Freddy Pharkas* casts drew on professional voice actors such as Neil Ross, Jan Rabson, Jeff Bennett and Mary Kay Bergman.[^ref-imdb-kq6][^ref-moby-gk1][^ref-imdb-qfg4][^ref-btva-lsl6]
 3. **Activision-era revival (2015–2016)** — Christopher Lloyd, Josh Keaton, Loretta Devine, Zelda Williams, Maggie Elizabeth Jones and Tom Kenny in [[2015 - King's Quest|King's Quest (2015)]].[^ref-gi-kq-vc][^ref-rps]
 
@@ -267,10 +267,10 @@ Discrepancies between sources should be noted with "(per Source X)" annotations 
 [^ref-clarke]: [Wikipedia — Cam Clarke](https://en.wikipedia.org/wiki/Cam_Clarke) — Leonardo in the 1987 Teenage Mutant Ninja Turtles; Prince Adam / He-Man in He-Man and the Masters of the Universe (2002–04); "1994 Freddy Pharkas: Frontier Pharmacist … CD-ROM version"
 [^ref-hale]: [Wikipedia — Jennifer Hale](https://en.wikipedia.org/wiki/Jennifer_Hale) — Guinness World Records 2013 "most prolific female video game voice actor"; Commander Shepard; "Rosalind Lutece in BioShock Infinite"; record "held until it was broken by Lani Minella in 2024"
 [^ref-gi-kq-vc]: [Game Informer — Great Scott! Christopher Lloyd And Other Famous Voices Join King's Quest Cast (May 11, 2015)](https://gameinformer.com/games/kings_quest/b/xbox360/archive/2015/05/11/great-scott-christopher-lloyd-and-other-famous-voices-join-king-s-quest-cast) — "Christopher Lloyd… plays the elderly King Graham, while Josh Keaton… plays the King in his younger years"
-[^ref-kq6-vc]: [Wikipedia — King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) — "Actor Robby Benson provided the voice for Prince Alexander"; "A CD-ROM version of the game was released in 1993, including more character voices"
+[^ref-kq6-vc]: [Wikipedia — King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) — "an enhanced CD-ROM version and ports to Windows and Amiga computers released in 1993"; the CD voice cast "includes actor Robby Benson as Prince Alexander"
 [^ref-gk1-vc]: [Wikipedia — Gabriel Knight: Sins of the Fathers](https://en.wikipedia.org/wiki/Gabriel_Knight:_Sins_of_the_Fathers) — "featuring the voices of Tim Curry, Leah Remini, and Mark Hamill in the CD-ROM version"
 [^ref-moulder]: [IMDb — Stuart Moulder (Wayback, February 17, 2017)](https://web.archive.org/web/20170217100032/http://www.imdb.com/name/nm1723305/) — Voice credits: Space Quest IV (Roger Wilco, Jr.), Laura Bow 2: The Dagger of Amon Ra (Blue Person), Nancy Drew: The Silent Spy (Additional Voices)
-[^ref-kq5]: [Wikipedia — King's Quest V](https://en.wikipedia.org/wiki/King%27s_Quest_V) — CD-ROM "talkie… done by members of the Sierra staff"
+[^ref-kq5]: [The Adventurer's Guild — Game 52: King's Quest V – Introduction (March 2015)](https://advgamer.blogspot.com/2015/03/game-52-kings-quest-v-absence-makes.html) — "Rather than hire professional actors, many of the voice actors in this game were also the game's developers"
 [^ref-imdb-kq5]: [IMDb — King's Quest V: Absence Makes the Heart Go Yonder, full cast](https://www.imdb.com/title/tt0212279/fullcredits) — Josh Mandel "King Graham / Innkeeper's Pal"; Roberta Williams "The Rat / Amanda / Woman in Town / Harpy"; Barbara Eicker "Harpy"; Nancy Zdenek "Elf / Harpy"; Richard Aronson "Cedric the Owl"; Bill Davis "Hermit"; Mark Seibert, Barry T. Smith, Lori Ann Cole, Bill Davis, Andy Hoyos; Sarah Long as the Witch
 [^ref-imdb-kq6]: [IMDb — King's Quest VI: Heir Today, Gone Tomorrow, full cast](https://www.imdb.com/title/tt0214857/fullcredits) — Robby Benson "Prince Alexander"; Josh Mandel "King Graham / Shamir Shamazel / Oxymoron / Druid / Guard Dog"; Bernstein, Fennoy, Gary, Ross, Taylor
 [^ref-imdb-sq4]: [IMDb — Space Quest IV: Roger Wilco and the Time Rippers, full cast](https://www.imdb.com/title/tt0448772/fullcredits) — Gary Owens "Narrator"; Stuart Moulder "Roger Wilco, Jr."; Josh Mandel "Monolith Burger Manager"; Scott Murphy "Sludge Vohaul / The Mustard"; Kelli Spurgeon "Zondra"; Jane Jensen "Maebot"; Mark Seibert "Sequel Police 1"; Barry T. Smith
