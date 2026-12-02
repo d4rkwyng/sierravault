@@ -10,7 +10,7 @@ series: Tribes
 engine: null
 protagonist: J. Ransom
 sierra_lineage: Sierra Published
-last_updated: "2026-12-01"
+last_updated: '2026-12-02'
 composer: [Timothy Steven Clark]
 description: 'Tribes: Aerial Assault is a 2002 online first-person shooter for the PlayStation
   2, developed by Inevitable Entertainment and published by Sierra Entertainment as
@@ -19,7 +19,7 @@ tags: [2000s, shooter, sierra, tribes]
 ---
 # Tribes: Aerial Assault
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -143,7 +143,7 @@ Sierra's November 1, 2008 shutdown of online servers for 21 older games covered 
 - MobyGames calls it the first and so far only commercially released PS2 game to become freeware[^ref-4]
 - Set in the same universe as the Earthsiege/Starsiege franchise[^ref-2]
 - Inevitable's 2003 PC server software raised the player cap from 16 to 32[^ref-18]
-- The fan community says it runs the game on PC, Xbox and Steam Deck as well as PS2[^ref-6]
+- The fan community said (as of 2026) that it ran the game on PC, Xbox and Steam Deck as well as PS2[^ref-6]
 
 ## Legacy
 
@@ -157,7 +157,7 @@ Hi-Rez Studios, the current Tribes rights owner, released Tribes: Aerial Assault
 
 ### Fan Projects
 
-AADS was officially released to the public on May 12, 2004, and version 0.4.1 followed on May 13.[^ref-30] A fan site, tribesaerialassault.com, maintains online play through AADS servers on cloud-based AWS hosting. It reports almost 100% uptime and says it expanded the servers from 16 to 32 players.[^ref-6] The community also says it has made the game playable on PC, Xbox and Steam Deck. In the site's own words, "Community interaction is what made Tribes: Aerial Assault special. The game itself is a wonderful platform but the people made it special."[^ref-6]
+AADS was officially released to the public on May 12, 2004, and version 0.4.1 followed on May 13.[^ref-30] As of April 2026, a fan site, tribesaerialassault.com, maintained online play through AADS servers on cloud-based AWS hosting. It reported almost 100% uptime and said it had expanded the servers from 16 to 32 players.[^ref-6] The community also said it had made the game playable on PC, Xbox and Steam Deck. In the site's own words, "Community interaction is what made Tribes: Aerial Assault special. The game itself is a wonderful platform but the people made it special."[^ref-6]
 
 ### Critical Perspective
 
@@ -194,7 +194,7 @@ Critics generally saw Aerial Assault as a capable but compromised translation of
 [^ref-3]: [GameSpot – Tribes: Aerial Assault](https://www.gamespot.com/games/tribes-aerial-assault/) – release date, review score summary, news index
 [^ref-4]: [MobyGames – Tribes: Aerial Assault](https://www.mobygames.com/game/13459/tribes-aerial-assault/) – release date, publishers, designers, technical specifications, freeware trivia, critics aggregate score
 [^ref-5]: [Neoseeker – Tribes: Aerial Assault](https://www.neoseeker.com/tribes-aerial/) – release date, 11-mission campaign, user reviews, server options, network adapter information
-[^ref-6]: [Tribes Aerial Assault Community Website](https://tribesaerialassault.com/) ([archived](https://web.archive.org/web/20251010033823/https://tribesaerialassault.com/?blogcategory=%28DIK%29)) – designer nicknames, composer credit, tribe lore, community servers, expanded platform support
+[^ref-6]: [Tribes Aerial Assault Community Website](https://tribesaerialassault.com/) ([archived](https://web.archive.org/web/20251010033823/https://tribesaerialassault.com/?blogcategory=%28DIK%29); [home page archived April 2026](https://web.archive.org/web/20260418011555/https://tribesaerialassault.com/)) – designer nicknames, composer credit, tribe lore, community servers, expanded platform support
 [^ref-7]: [Internet Archive – Tribes: Aerial Assault](https://archive.org/details/tribes-aerial-assault) – disc preservation, original media
 [^ref-9]: [Wikipedia – Tribes (video game series)](https://en.wikipedia.org/wiki/Tribes_(video_game_series)) – series plot role, Inevitable Entertainment port summary
 [^ref-10]: [IGN – Tribes: Aerial Assault review](https://www.ign.com/articles/2002/09/26/tribes-aerial-assault) – David Smith, 7.2/10, online-focused design, single-player assessment
