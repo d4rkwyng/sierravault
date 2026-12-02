@@ -6,11 +6,11 @@ defunct: "1999 (merged into Sierra On-Line)"
 headquarters: "Bellevue, Washington"
 notable_games: ["Spelling Jungle", "The Lost Mind of Dr. Brain", "Ready, Set, Read with Bananas & Jack"]
 parent_company: "Sierra On-Line"
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Bright Star Technology
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -101,7 +101,7 @@ Per Wikipedia, Discover ABC and 123 with Hickory & Me was also sold as separate 
 [^ref-31]: [Popular Science, May 1993, p. 43 (Suzanne Kantra; Google Books)](https://books.google.com/books?id=vBaRlzJ2LKkC&pg=PA43) — "Bright Star Technology's Alphabet Blocks, a program for both DOS and Macintosh systems designed to teach alphabet letters and sounds"; "Hyperanimation enables the alphabet-sounds tutor to display humanlike facial movements while speaking"
 [^ref-32]: [ST Report 18-Feb-94 #1008 (Frank Sereno review; atarimax archive, Wayback, February 2025)](https://web.archive.org/web/20250221090123/https://www.atarimax.com/freenet/freenet_material/6.16and32-BitComputersSupportArea/8.OnlineMagazines/showarticle.php?437) — A.J.'s World of Discovery "was developed by Sierra's subsidiaries Coktel Vision and Bright Star Technology"
 [^ref-33]: [Sierra On-Line Form 10-Q, quarter ended June 30, 1995, filed 1995-08-14 (SEC accession 0000891020-95-000357; Wayback)](https://web.archive.org/web/2020/https://www.sec.gov/Archives/edgar/data/724991/0000891020-95-000357.txt) — "On July 6, 1992, the Company acquired Bright Star… for an initial purchase price of $1,000,000 plus transaction costs of $87,000"; earn-out "up to $2,500,000 in cash or… up to 400,000 shares"
-[^ref-34]: [MobyGames - Math and Spelling with Monker (Moby ID 91615; read via the MobyGames API)](https://www.mobygames.com/game/91615/math-and-spelling-with-monker/) — Windows 16-bit and Macintosh, 1994; two-game bundle (Monker's Math Factory, Monker's Spelling Submarine)
+[^ref-34]: [MobyGames - Math and Spelling with Monker (Moby ID 91615)](https://www.mobygames.com/game/91615/math-and-spelling-with-monker/) — Windows 16-bit and Macintosh, 1994; two-game bundle (Monker's Math Factory, Monker's Spelling Submarine)
 [^ref-35]: [InterAction Magazine, Vol. VI No. 2, Summer 1993 (Sierra On-Line; archive.org scan)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) — Ken Williams: Bright Star "had spent nearly a decade wrestling with lip synching"; Gasper "a genius ex-college professor specializing in linguistics"; News Notes: "will maintain its present offices in Bellevue, WA"; A.J.'s World of Discovery, "a Bright Star product"
 [^ref-36]: [The New York Times - Peripherals; Ways to Make Learning Feel More Like a Game (L. R. Shannon, October 5, 1993)](https://www.nytimes.com/1993/10/05/science/peripherals-ways-to-make-learning-feel-more-like-a-game.html) — "Bright Star Technology of Bellevue, Wash., has produced a sequel to its successful Alphabet Blocks"
 [^ref-37]: [Computer Gaming World issue 110, September 1993](https://archive.org/details/Computer_Gaming_World_Issue_110) — Leisure Suit Larry 6 uses a "talker technology" from "Bright Star (Sierra's wholly-owned subsidiary)"
