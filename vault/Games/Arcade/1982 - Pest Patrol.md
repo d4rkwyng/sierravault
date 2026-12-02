@@ -10,14 +10,14 @@ series: Standalone
 engine: Apple II Assembly
 protagonist: None (player controls a can of insecticide)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: Pest Patrol is a fixed shooter written by Mark Allen and published by
   Sierra On-Line under its SierraVision label in 1982 for the Apple II.
 tags: [1980s, shooter, sierra, standalone]
 ---
 # Pest Patrol
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -97,7 +97,7 @@ Softalk's October 1982 software review, written a year earlier, described Pest P
 
 **Aggregate Scores:**
 - **MyAbandonware:** No user ratings yet[^ref-1]
-- **MobyGames:** 1 rating, no score displayed (read via the MobyGames API, 2026-11-11)[^ref-3]
+- **MobyGames:** 1 rating, no score displayed (as of November 2026)[^ref-3]
 
 Retro365's 2025 retrospective credits Allen with "crisp control with interesting enemy design and tight animation", saying the game "felt fast and reactive" on the Apple II.[^ref-22] It also argues that the Space Invaders concept "had largely exhausted itself", that the game "struggled to stand out", and that it "became one of Sierra's more obscure releases, a clever, well-made game that never had a chance to find its place in the market."[^ref-22]
 
@@ -220,7 +220,7 @@ Sierra produced numerous action games for the Apple II during the early 1980s. P
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not sold on GOG, Steam or other modern storefronts (checked 2026-11-11)
+- Not sold on GOG, Steam or other modern storefronts (as of December 2026)
 
 **Digital Availability**
 - Various preservation archives maintain the game[^ref-7]
