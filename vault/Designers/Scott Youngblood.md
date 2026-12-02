@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Starsiege: Tribes", "Front Page Sports: Ski Racing", "Firefall"]
 companies: ["Dynamix", "Electronic Arts", "Pipeworks Software", "Sony Computer Entertainment America", "Red 5 Studios"]
-last_updated: '2026-11-13'
+last_updated: '2026-12-02'
 ---
 # Scott Youngblood
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -51,7 +51,7 @@ Youngblood is credited with lead design on Starsiege: Tribes.[^ref-17] A team of
 
 ### Front Page Sports: Ski Racing (1997)
 
-Ski Racing was the first game to credit Youngblood with the title Designer; he already had design credits on the Front Page Sports line, from additional design and direction on Football Pro (1993) to direction and design on Football Pro '97 (1996).[^ref-17][^ref-23][^ref-26] He is also credited with its video script and game documentation.[^ref-17][^ref-27] The Ringer notes that he came to Tribes "just after completing an actual skiing game."[^ref-21]
+Ski Racing credits Youngblood as Designer; he already had design credits on the Front Page Sports line, from additional design and direction on Football Pro (1993) to direction and design on Football Pro '97 (1996).[^ref-17][^ref-23][^ref-26] He is also credited with its video script and game documentation.[^ref-17][^ref-27] The Ringer notes that he came to Tribes "just after completing an actual skiing game."[^ref-21]
 
 ### Firefall (2014)
 
@@ -114,7 +114,7 @@ Credits follow MobyGames.[^ref-17]
 [^ref-22]: [MobyGames - Scott Youngblood (Wayback Machine, April 6, 2024)](https://web.archive.org/web/20240406093243/https://www.mobygames.com/person/40327/scott-youngblood/) — Archived profile: biography (Tribes and Tribes 2 lead designer, Dark Mirror, Red 5 in April 2007) and credits
 [^ref-23]: [MobyGames - Front Page Sports: Football Pro (1993) DOS credits (Wayback Machine, June 11, 2022)](https://web.archive.org/web/20220611231127/https://www.mobygames.com/game/dos/front-page-sports-football-pro/credits) — Designer and Director Patrick Cook; Additional Design and Direction Scott Youngblood
 [^ref-24]: [MobyGames - Front Page Sports: Baseball '94 DOS credits (Wayback Machine, December 23, 2024)](https://web.archive.org/web/20241223134718/https://www.mobygames.com/game/4437/front-page-sports-baseball-94/credits/dos/) — Associate Producer and Additional Design: Scott Youngblood
-[^ref-25]: [MobyGames - Front Page Sports: Football Pro '96 Season](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/) — DOS credits: Associate Producer and Additional Design, Scott Youngblood (read from a January 2026 copy; game ID confirmed via the MobyGames API)
+[^ref-25]: [MobyGames - Front Page Sports: Football Pro '96 Season](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/) — DOS credits: Associate Producer and Additional Design, Scott Youngblood
 [^ref-26]: [MobyGames - Front Page Sports: Football Pro '97 Windows credits (Wayback Machine, June 25, 2024)](https://web.archive.org/web/20240625091314/https://www.mobygames.com/game/145353/front-page-sports-football-pro-97/credits/windows/?autoplatform=true) — Direction and Design: Scott Youngblood
 [^ref-27]: [MobyGames - Front Page Sports: Ski Racing Windows credits (Wayback Machine, March 9, 2024)](https://web.archive.org/web/20240309095705/https://www.mobygames.com/game/41426/front-page-sports-ski-racing/credits/windows/) — Designer, Video Production Script and Game Documentation: Scott Youngblood
 [^ref-19]: [Ten Ton Hammer - Interview with Red 5's Scott Youngblood and Rob Garrett (September 17, 2007)](https://www.tentonhammer.com/articles/an-interview-with-red-5-s-scott-youngblood-and-rob-garrett) — Golden Ticket recruiting program
