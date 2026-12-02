@@ -1,6 +1,6 @@
 ---
 title: "Welcome to Sierra Vault"
-last_updated: '2026-12-01'
+last_updated: "2026-12-02"
 ---
 # Welcome, Fellow Adventure Seeker
 <img src="sg-logo-roger-graham-400x400.webp" alt="Sierra Vault" width="200" style="float: right; margin: 0 0 10px 10px;">
@@ -70,7 +70,7 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 
 ---
 
-## What's New (2022–2026)
+## What's New (2023–2026)
 
 *See [[News & Updates]] for further detail on releases and project updates.*
 
@@ -107,8 +107,7 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 > | [[TBD - King's Quest IV Remake (Infamous Adventures)\|King's Quest IV Remake]] | Infamous Adventures | Unverified — only source is a patron-only post (Jan 2026) |
 > | [[TBD - Order of the Thorne - Fortress of Fire\|Order of the Thorne: Fortress of Fire]] | Infamous Quests | In limbo — no team or budget to finish (Oct 2025) |
 > | [[TBD - Gabriel Knight 4 - Five Hearts\|Gabriel Knight 4: Five Hearts]] | Jane Jensen | Pitch only; no Microsoft approval as of Dec 2025 |
-> | Hero-U Sequel | Corey & Lori Cole | Shelved — Coles making Summer Daze games instead (Sep 2026) |
-> | *Questing for Glory* (Quest for Glory history book) | Bitmap Books | Bitmap Books lists a 2026 release |
+> | Hero-U Sequel | Corey & Lori Cole | Not in production — the Coles changed course to the smaller Summer Daze series (Sep 2026) |
 
 ---
 
@@ -148,7 +147,7 @@ Every page follows a consistent structure—overview, story, gameplay, developme
 > - **Core Sierra** (1980–1999): The golden age of adventure games
 > - **Post-Sierra continuations**: Vivendi and Activision-era sequels
 > - **Acquired studios**: Dynamix, Impressions, Papyrus, Coktel Vision, and more
-> - **Partner studios**: Where Sierra funded development or had creative involvement (Valve, Monolith, Massive, Troika)
+> - **Partner studios**: Where Sierra funded development or had creative involvement (Valve, Monolith, Relic, Troika)
 > - **Fan projects**: VGA remakes, fan sequels, and community-driven games
 > - **Alumni successors**: Original games by Sierra veterans
 >
@@ -169,7 +168,7 @@ Every page follows a consistent structure—overview, story, gameplay, developme
 ## Browsing Tips
 
 > [!hint] Navigation
-> - Use **Series Continuity** links at the bottom of each page to follow franchises chronologically
+> - Use the **See Also** links at the bottom of each page to follow franchises chronologically
 > - Check the [[Cancelled Games]] section for lost legends like [[CXL - Space Quest VII - Return to Roman Numerals|Space Quest 7]], [[CXL - King's Quest IX|King's Quest IX]], [[CXL - Leisure Suit Larry 8|LSL8]], and [[CXL - Precinct (2013)|Precinct]]
 > - Designer pages link to every game they worked on with their specific role
 > - Save often, look behind waterfalls, and don't forget to check the trash can
