@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest V", "Phantasmagoria", "Quest for Glory III", "Space Quest I VGA", "The Matrix Online"]
 companies: ["NBC", "Calico Productions", "Sierra On-Line", "Origin Systems", "Monolith Productions", "iWin", "Pinkerton Road", "Phoenix Online Studios"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Andy Hoyos
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -138,10 +138,10 @@ Roles follow MobyGames' credit wording unless another source is cited.[^ref-13] 
 [^ref-14]: [Andy Hoyos - About the Artist (Wayback, October 2016)](https://web.archive.org/web/20161013142653/http://andyhoyos.com/about-the-artist.html) — Born in Los Angeles; Art Center College of Design; Shadowrun, Forza 4; retired from gaming in 2013
 [^ref-15]: [Wikipedia - Denver, the Last Dinosaur](https://en.wikipedia.org/wiki/Denver,_the_Last_Dinosaur) — Production companies: World Events Productions, Calico Entertainment
 [^ref-16]: [Sierra Wiki - Leisure Suit Larry 5 Credits](https://sierra.fandom.com/wiki/Leisure_Suit_Larry_5:_Passionate_Patti_Does_a_Little_Undercover_Work) — "Production: Andy Hoyos"; "Art Director: Jane Cardinal, Cheryl Loyd"; Hoyos under Graphics / Artwork
-[^ref-17]: [MobyGames - Moebius: Empire Rising](https://www.mobygames.com/game/67586/moebius-empire-rising/) — Developed by Phoenix Online Studios and Pinkerton Road (ID 67586, via MobyGames API)
+[^ref-17]: [MobyGames - Moebius: Empire Rising](https://www.mobygames.com/game/67586/moebius-empire-rising/) — Developed by Phoenix Online Studios and Pinkerton Road
 [^ref-18]: [Wikipedia - Moebius: Empire Rising](https://en.wikipedia.org/wiki/Moebius:_Empire_Rising) — Developers Phoenix Online Studios and Pinkerton Road Studio; designer Jane Jensen
 [^ref-19]: [Infamous Adventures – "King's Quest III 2.0 + Voice Pack" (August 20, 2006; Wayback, September 2, 2006)](https://web.archive.org/web/20060902220604/http://www.infamous-adventures.com/) — "The long awaited patch and voicepack"; "Andy Hoyos' performance of about half of the Manannan files" lost, "re-recording was required on some parts"
 [^ref-20]: [MobyGames – King's Quest III: To Heir Is Human (Infamous Adventures, 2006; Moby ID 23393; Wayback, November 28, 2024)](https://web.archive.org/web/20241128102105/https://www.mobygames.com/game/23393/kings-quest-iii-to-heir-is-human/) — "Released June 19, 2006"; Andy Hoyos "bringing life to Mordack's wicked brother Manannan"
 [^ref-21]: [Wikipedia – Jewel Quest](https://en.wikipedia.org/wiki/Jewel_Quest) — "a tile-matching puzzle video game created and published by iWin"
-[^ref-22]: [Internet Archive – Jones in the Fast Lane Manual](https://archive.org/details/Jones_in_the_Fast_Lane_-_Manual) — Credits page: "Artists: Jim Larsen, Andy Hoyos" (text read from the scan's OCR)
+[^ref-22]: [Internet Archive – Jones in the Fast Lane Manual](https://archive.org/details/Jones_in_the_Fast_Lane_-_Manual) — Credits page: "Artists: Jim Larsen, Andy Hoyos"
 [^ref-23]: [MobyGames – Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work, DOS credits](https://www.mobygames.com/game/408/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-w/credits/dos/) — "Graphics / Artwork … Andy Hoyos"; "Production: Andy Hoyos" (ID 408)
