@@ -350,6 +350,21 @@
    "reviewed": "2026-12-02",
    "unsupported_claims": 0
   },
+  "Games/Hi-Res/1984 - Gelfling Adventure.md": {
+   "corrections": 2,
+   "embarrassing_links": 1,
+   "page": "Games/Hi-Res/1984 - Gelfling Adventure.md",
+   "refs_contradicts": 0,
+   "refs_now": 21,
+   "refs_partial": 4,
+   "refs_supports": 17,
+   "refs_total": 21,
+   "refs_unchecked": 0,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-02-gelfling-adventure-1984-rolling-r3.md",
+   "reviewed": "2026-12-02",
+   "unsupported_claims": 0
+  },
   "Games/Hoyle/1993 - Hoyle Official Book of Games - Volume 5.md": {
    "embarrassing_links": 0,
    "page": "Games/Hoyle/1993 - Hoyle Official Book of Games - Volume 5.md",
@@ -362,6 +377,21 @@
    "report": "reviews/2026-12-02-hoyle-5-1993-rolling-r3.md",
    "reviewed": "2026-12-02",
    "unsupported_claims": 3
+  },
+  "Games/Hoyle/1999 - Hoyle Backgammon and Cribbage.md": {
+   "corrections": 2,
+   "embarrassing_links": 0,
+   "page": "Games/Hoyle/1999 - Hoyle Backgammon and Cribbage.md",
+   "refs_contradicts": 0,
+   "refs_now": 21,
+   "refs_partial": 1,
+   "refs_supports": 18,
+   "refs_total": 21,
+   "refs_unchecked": 0,
+   "refs_unreachable": 2,
+   "report": "reviews/2026-12-02-hoyle-backgammon-cribbage-rolling-r3.md",
+   "reviewed": "2026-12-02",
+   "unsupported_claims": 1
   },
   "Games/Monolith/2000 - No One Lives Forever.md": {
    "corrections": 9,
