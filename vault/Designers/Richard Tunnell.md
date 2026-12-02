@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["The Incredible Machine 2", "3-D Ultra Pinball", "3-D Ultra Radio Control Racers"]
 companies: ["Dynamix", "Sierra On-Line", "Jeff Tunnell Productions", "GarageGames", "Zynga"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Richard Tunnell
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ On the Incredible Machine games he was one of the "Puzzlomaniacs" and wrote the 
 
 He then worked on the 3-D Ultra Pinball games. On [[1995 - 3-D Ultra Pinball|3-D Ultra Pinball]] (1995) he is credited for additional design help and as one of the programmers. On [[1996 - 3-D Ultra Pinball - Creep Night|Creep Night]] (1996) and [[1999 - 3-D Ultra Pinball - Power|Power!]] (1999) he did additional design help and additional programming. On [[1997 - 3-D Ultra Pinball - The Lost Continent|The Lost Continent]] (1997) and [[1998 - 3-D Ultra NASCAR Pinball|3-D Ultra NASCAR Pinball]] he was Game Logic Programmer.[^ref-3] He was also a quality analyst on [[1995 - Trophy Bass|Trophy Bass]] (1995)[^ref-20], a scriptor on [[1996 - Hunter Hunted|Hunter Hunted]] (1996), and designer and documentation writer on Field & Stream: Trophy Hunting 4 (2000).[^ref-2][^ref-3]
 
-His later Dynamix credits are game design on [[1999 - 3-D Ultra Radio Control Racers|3-D Ultra Radio Control Racers]] (1999) and on [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] (2000), where the credit is shared with Shawn Bird and Jonathan Paton.[^ref-3][^ref-2] He also did contraption design for [[2000 - Return of The Incredible Machine - Contraptions|Return of The Incredible Machine: Contraptions]] (2000) and [[2001 - The Incredible Machine - Even More Contraptions|The Incredible Machine: Even More Contraptions]] (2001).[^ref-3] Sierra closed Dynamix on August 14, 2001.[^ref-11]
+His later Dynamix credits are game design on [[1999 - 3-D Ultra Radio Control Racers|3-D Ultra Radio Control Racers]] (1999) and on [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] (2000).[^ref-3][^ref-2] He also did contraption design for [[2000 - Return of The Incredible Machine - Contraptions|Return of The Incredible Machine: Contraptions]] (2000) and [[2001 - The Incredible Machine - Even More Contraptions|The Incredible Machine: Even More Contraptions]] (2001).[^ref-3] Sierra closed Dynamix on August 14, 2001.[^ref-11]
 
 ### After Dynamix
 
@@ -75,7 +75,7 @@ Roles follow MobyGames, except Johnny Castaway, which MobyGames does not list an
 - **1999** — [[1999 - 3-D Ultra Radio Control Racers|3-D Ultra Radio Control Racers]] — Role: Game Design[^ref-21]
 - **2000** — Field & Stream: Trophy Hunting 4 — Role: Designer, Documentation[^ref-2]
 - **2000** — [[2000 - Return of The Incredible Machine - Contraptions|Return of The Incredible Machine: Contraptions]] — Role: Contraption Design
-- **2000** — [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] — Role: Game Design (shared with Shawn Bird and Jonathan Paton)
+- **2000** — [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] — Role: Game Design
 - **2001** — [[2001 - The Incredible Machine - Even More Contraptions|The Incredible Machine: Even More Contraptions]] — Role: Contraption Design
 
 ### After Dynamix
@@ -89,7 +89,7 @@ Roles follow MobyGames, except Johnny Castaway, which MobyGames does not list an
 [^ref-1]: [Sierra Wiki - Richard Tunnell](https://wiki.sierrahelp.com/index.php/Richard_Tunnell) — Profile stub: a.k.a. Rich Tunnell; credit list (not reachable on 2026-11-11: HTTP 511 / bot challenge, no Wayback copy)
 [^ref-2]: [MobyGames - Richard Tunnell (Wayback, February 2026)](https://web.archive.org/web/20260214045605/https://www.mobygames.com/person/16748/richard-tunnell/) — "Credited on 21 games"; "18 games with Jeffrey Tunnell"; Trophy Bass Quality Analysts; RC Racers Deluxe Game Design
 [^ref-3]: [MobyGames - Richard Tunnell credits (Wayback, December 2020)](http://web.archive.org/web/20201209084041/https://www.mobygames.com/developer/sheet/view/developerId,16748/) — Full credit list by role
-[^ref-4]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — Game ID 1605 (verified via the MobyGames API); developers Jeff Tunnell Productions and Dynamix; also known as "The Incredible Machine Version 3.0" (Windows/Mac hybrid version)
+[^ref-4]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — Game ID 1605; developers Jeff Tunnell Productions and Dynamix; also known as "The Incredible Machine Version 3.0" (Windows/Mac hybrid version)
 [^ref-5]: [Wikipedia - GarageGames](https://en.wikipedia.org/wiki/GarageGames) — Founded in Eugene in 2000 by Jeff Tunnell, Tim Gift, Rick Overman and Mark Frohnmayer
 [^ref-6]: [LinkedIn - Richard Tunnell](https://www.linkedin.com/in/richard-tunnell-aa86b714/) — Public profile: Zynga; projects Social City, ESPN Return Man, Disney City Girl
 [^ref-7]: [Wikipedia - Jeff Tunnell](https://en.wikipedia.org/wiki/Jeff_Tunnell) — Founded Dynamix with Damon Slye in Eugene in 1984; "PushButton Labs led development on… Playdom's Social City"
@@ -97,7 +97,7 @@ Roles follow MobyGames, except Johnny Castaway, which MobyGames does not list an
 [^ref-9]: [GameSpot - InstantAction out of action](https://www.gamespot.com/articles/instantaction-out-of-action/1100-6283937/) — November 11, 2010: the company formerly known as GarageGames shuts down InstantAction.com
 [^ref-11]: [Wikipedia - Dynamix](https://en.wikipedia.org/wiki/Dynamix) — Defunct August 14, 2001; headquarters Eugene, Oregon
 [^ref-12]: [GDC Online Awards Archive (Wayback)](https://web.archive.org/web/20190513070919/http://gdconlineawards.com/archive/gdcoa_1st.html) — Best Social Network Game 2010: "Social City (Playdom)"
-[^ref-13]: [MobyGames - PlayLegions](https://www.mobygames.com/game/41574/playlegions/) — Browser game, 2009 (ID 41574; API: developed and published by GarageGames, released July 7, 2009)
+[^ref-13]: [MobyGames - PlayLegions](https://www.mobygames.com/game/41574/playlegions/) — Browser game, 2009 (ID 41574; developed and published by GarageGames, released July 7, 2009)
 [^ref-14]: [Dynamix Wiki - The Incredible Machine 2](https://dynamix.fandom.com/wiki/The_Incredible_Machine_2) — Staff list: "Puzzle Director: Richard Tunnell"
 [^ref-15]: [MobyGames – Dynamix, Inc. (Wayback, June 2023)](https://web.archive.org/web/20230606025610/https://www.mobygames.com/company/42/dynamix-inc/) — "Jeff Tunnell had left the company after finishing The Adventures of Willy Beamish (1991), to start his own company Jeff Tunnell Productions"
 [^ref-16]: [The Digital Antiquarian – The Incredible Machine](https://www.filfre.net/2018/06/the-incredible-machine/) — Jimmy Maher: Tunnell founded Jeff Tunnell Productions in early 1992
