@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Malmö, Sweden (based in Ronneby in 1999)"
 notable_games: ["Ground Control", "World in Conflict", "Tom Clancy's The Division"]
 parent_company: "Ubisoft"
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Massive Entertainment
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -48,7 +48,7 @@ The sequel was released in North America on 23 June 2004 and credited to Vivendi
 
 ### World in Conflict (2007)
 
-*World in Conflict* is an alternate-history Cold War game that Sierra Entertainment released for Windows in North America on 18 September 2007.[^ref-26] Walfisz said it "started out as a pure multiplayer project" and that the single-player campaign was added as the ambition of the project grew.[^ref-32] See [[2007 - World in Conflict|World in Conflict]].
+*World in Conflict* is an alternate-history Cold War game for Windows. When it went gold in August 2007, Sierra Entertainment set its North American retail date as 18 September 2007.[^ref-26] Walfisz said it "started out as a pure multiplayer project" and that the single-player campaign was added as the ambition of the project grew.[^ref-32] See [[2007 - World in Conflict|World in Conflict]].
 
 ### Tom Clancy's The Division (2016)
 
@@ -58,10 +58,10 @@ Massive's page describes the first *Division* as "the fastest selling game in Ub
 
 - **Martin Walfisz**: founder (1997) and CEO. He left in March 2009.[^ref-13][^ref-22][^ref-21][^ref-27][^ref-28] In 2008 he told Rock Paper Shotgun: "I'm the president and founder of the company. I founded Massive in 1997 with a business associate."[^ref-32]
 - **Christian Pérez**: named by Walfisz as the person with whom he originally started the company ("Originally I started the company with Christian Pérez, who I met when I finished my software engineering studies in 1996").[^ref-32]
-- **David Polfeldt**: described by Walfisz in 2008 as "our VP and director of marketing"; Rock Paper Shotgun reported that he "joined Massive in 1995", while the studio's founding is given as 1997 elsewhere on this page.[^ref-32] By 2020 he was managing director.[^ref-34] In July 2021 Ubisoft announced that he had stepped down to take a sabbatical.[^ref-33]
-- **Thomas Andrén**: appointed managing director in July 2021, effective October 2021, coming from Red Bee Media.[^ref-33]
+- **David Polfeldt**: described by Walfisz in 2008 as "our VP and director of marketing"; Rock Paper Shotgun reported that he "joined Massive in 1995".[^ref-32] By 2020 he was managing director.[^ref-34] In July 2021 Ubisoft announced that he had stepped down to take a sabbatical.[^ref-33]
+- **Thomas Andrén**: appointed managing director in July 2021, effective October 2021, coming from Red Bee Media.[^ref-33] By September 2026 he had been appointed General Manager for Ubisoft's Creative Network.[^ref-37]
 - **Christoph Hartmann**: general manager of Massive Entertainment since June 2026, after leaving Amazon Game Studios; GamesIndustry.biz notes he previously founded and led 2K Games.[^ref-30]
-- **Natalie Francis**: studio manager of the Malmö office, announced in September 2026 after senior roles at Avalanche Studios and DICE.[^ref-30]
+- **Natalie Francis**: appointed studio managing director on 24 September 2026, effective 1 October 2026. She joined from Avalanche Studios, and her earlier roles include leadership posts at EA DICE.[^ref-37]
 
 ## Legacy
 
@@ -110,3 +110,4 @@ Massive made its name with *Ground Control* and *World in Conflict*, then with t
 [^ref-34]: [Massive Entertainment - "Welcome to Kvarteret Eden: A Massive New Beginning" (Emilia Drakeus, 9 Apr 2020)](https://www.massive.se/blog/news/massive/welcome-to-kvarteret-eden-a-massive-new-beginning/) — move to Drottninggatan in December 2007 at around 130 people; "David Polfeldt, MD"
 [^ref-35]: [Shacknews - "World in Conflict Patch 10 Arrives, Removes DRM" (Chris Faylor, 10 Mar 2009)](https://www.shacknews.com/article/57584/world-in-conflict-patch-10) — stand-alone Soviet Assault expansion as a digital download and the Complete Edition to retailers "this week"
 [^ref-36]: [Wikipedia - Ground Control II: Operation Exodus](https://en.wikipedia.org/wiki/Ground_Control_II:_Operation_Exodus) — publisher Vivendi Universal Games, "Released under the Sierra Entertainment brand name"; North America 23 Jun 2004
+[^ref-37]: [Massive Entertainment - "Natalie Francis Appointed as New Managing Director for Massive Entertainment" (24 Sep 2026)](https://www.massive.se/article/natalie-francis-appointed-as-new-managing-director-for-massive-entertainment/) — Francis Studio MD effective 1 October 2026, from Avalanche Studios, previously EA DICE; Andrén appointed General Manager for the Creative Network
