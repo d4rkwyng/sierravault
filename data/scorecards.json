@@ -114,6 +114,21 @@
    "reviewed": "2026-12-01",
    "unsupported_claims": 0
   },
+  "Designers/Mark Seibert.md": {
+   "corrections": 3,
+   "embarrassing_links": 0,
+   "page": "Designers/Mark Seibert.md",
+   "refs_contradicts": 0,
+   "refs_now": 21,
+   "refs_partial": 1,
+   "refs_supports": 19,
+   "refs_total": 21,
+   "refs_unchecked": 1,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-02-mark-seibert-rolling-r3.md",
+   "reviewed": "2026-12-02",
+   "unsupported_claims": 1
+  },
   "Designers/Peter Ledger.md": {
    "corrections": 1,
    "embarrassing_links": 0,
