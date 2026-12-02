@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: Proprietary (Windows)
 protagonist: Player Avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: 'Hoyle Casino 2004 is a casino simulation game developed and published
   by Sierra Entertainment, released on September 2, 2003 for Windows PC, with
   a drink reward system, talking opponents and character creation.'
@@ -18,7 +18,7 @@ tags: [2000s, hoyle-s-official-book-of-games, sierra]
 ---
 # Hoyle Casino 2004
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -45,11 +45,11 @@ Hoyle Casino 2004 drew mixed reactions from Amazon customers, some of whom felt 
 
 Hoyle Casino 2004 featured an easy-to-use interface designed to make gameplay fun for players of all skill levels, from beginners to experienced gamblers.[^ref-8] The game provided in-game tutorials to help novice players learn the rules and strategies of various casino games, teaching them to "play like a high roller."[^ref-1] Players could customize their experience through character creation, with the ability to make avatars that looked exactly like themselves or create completely different personas.[^ref-9]
 
-The game utilized a status progression system represented by different colored playing cards, with players starting at the green card and working their way through the other colors.[^ref-9] One notable technical requirement was that the CD must remain in the drive for the game to work, and the game would pause whenever the window lost focus.[^ref-3]
+The game utilized a status progression system represented by different colored playing cards, with players starting at the green card and working their way through the other colors.[^ref-9] One notable technical requirement was that the CD must remain in the drive for the game to work, and one reviewer noted that the AI players stopped playing whenever the program window lost focus.[^ref-3]
 
 ### Structure and Progression
 
-Players began their casino journey with $5,000 in starting money and could create their own accounts and character appearances before entering the virtual casino.[^ref-6] The game tracked player progress and allowed them to work toward accumulating larger bankrolls, with the ultimate goal of "striking it rich" in the Las Vegas-style environment.[^ref-6]
+Players began their casino journey with $5,000 in starting money and could create their own accounts and character appearances before entering the virtual casino.[^ref-6] LaunchBox describes players entering the casino "ready to strike it rich."[^ref-6]
 
 The experience was enhanced by interactive characters that "speak their minds" as players challenged opponents, and a reward system that allowed players to upgrade their virtual drinks from "a simple soda to a big-time beverage" as they raised their bets.[^ref-1] MobyGames singles out the drinks system and the ability to talk back to the other characters at the table as new in this release.[^ref-23] Sierra's product page lists two features as new: a Drink Reward System, where "now your character can order drinks on the house," and a BackTalk feature, "get your feelings out on the table." It also advertises 10 interactive 3D opponents, "Over 500 game variations," a Hoyle Hall of Fame that "tracks your winning for proof that you're a pro," and a free Hoyle Rulebook and Strategy Guide.[^ref-24] MobyGames lists one to four offline players.[^ref-23]
 
@@ -67,7 +67,7 @@ Beginners and experts alike could enjoy the variety of games available, with the
 
 ### Contemporary Reviews
 
-Hoyle Casino 2004 received little press coverage; MobyGames records a single critic score of 74%.[^ref-11] User opinion was mixed. GameFAQs user "wizard1" gave the game an 8/10 overall score on April 29, 2004, with component scores of 8/10 for graphics, 7/10 for sound, and a perfect 10/10 for gameplay.[^ref-9] The reviewer praised the game enthusiastically: "What could be better than to risk millions of fake dollars? Probably a lot of things but still this game is the greatest gambling sim that I have ever played."[^ref-9]
+Hoyle Casino 2004 received little press coverage; MobyGames records a single critic score of 74%, from GameZone.[^ref-11] User opinion was mixed. GameFAQs user "wizard1" gave the game an 8/10 overall score on April 29, 2004, with component scores of 8/10 for graphics, 7/10 for sound, and a perfect 10/10 for gameplay.[^ref-9] The reviewer praised the game enthusiastically: "What could be better than to risk millions of fake dollars? Probably a lot of things but still this game is the greatest gambling sim that I have ever played."[^ref-9]
 
 Amazon customer D. Gookin found the game to be "remarkably diverse and charmingly addicting."[^ref-3] However, not all reviews were positive. Amazon reviewer Lynn B. Bigelow criticized the release, stating "The makers of this software managed to take a good product and make it bad."[^ref-3] User Paul M noted that Sierra had added new games or modes each year, but "The 2004 release of Hoyle Casino breaks this trend. Hoyle Casino 2004 adds no new games into the mix, and offers little value compared to the 2003 edition."[^ref-3]
 
@@ -104,7 +104,7 @@ The ESRB's ratings entry lists both Windows PC and Pocket PC as platforms.[^ref-
 - **Minimum requirements:** Intel Pentium class CPU, Windows 95, 16 MB RAM, 4x CD-ROM drive, 640x480 full-screen video[^ref-23]
 - **Australian rating:** ACB G8+[^ref-23]
 
-The game required the CD to remain in the drive during play and would pause execution when the application window lost focus.[^ref-3]
+The game required the CD to remain in the drive during play, and AI players did not play while the application window lacked focus.[^ref-3]
 
 ### Version History
 
@@ -113,21 +113,21 @@ The game required the CD to remain in the drive during play and would pause exec
 | 1.0 | September 2, 2003 | Windows PC | Initial release[^ref-1][^ref-2][^ref-12] |
 | 1.1 | Unknown | Windows PC | Patch 1.1 (update file hoylecasino2004_update_en_10_11)[^ref-13] |
 
-RAWG lists an alternate release date of August 1, 2003.[^ref-18] The game was eventually discontinued by the manufacturer.[^ref-3]
+RAWG lists an alternate release date of August 1, 2003.[^ref-18] The game was eventually discontinued by the manufacturer.[^ref-16]
 
 ### Technical Issues
 
 Several technical and gameplay issues were reported by users:
 
 - **CD Requirement:** The game required the CD to remain in the drive during play[^ref-3]
-- **Focus Issue:** Game would pause when the window lost focus[^ref-3]
+- **Focus Issue:** AI players stopped playing when the window lost focus[^ref-3]
 - **RNG Concerns:** Some players reported a "skewed random number generator" affecting game outcomes[^ref-3]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-No sales figures for Hoyle Casino 2004 are documented in the sources consulted. Its retail packaging repeated the manufacturer's claim that Hoyle Casino Games was "the best-selling casino game of all time."[^ref-3]
+No sales figures for Hoyle Casino 2004 are documented in the sources consulted. Its retail listings repeated the manufacturer's claim that Hoyle Casino Games was "the best-selling casino game of all time."[^ref-3]
 
 ### Series Transition
 
@@ -148,8 +148,8 @@ Hoyle Casino 2004 is a modest, little-documented entry in a long-running series.
 ## Downloads
 
 **Purchase / Digital Stores**
-- GOG: No GOG listing found (GOG store search, checked October 29, 2026)
-- Steam: No Steam listing found (Steam store search, checked October 29, 2026)
+- GOG: No GOG listing found (as of December 2026)
+- Steam: No Steam listing found (as of December 2026)
 
 **Download / Preservation**
 - [MobyGames](https://www.mobygames.com/game/11804/hoyle-casino-2004/)
@@ -233,5 +233,5 @@ Hoyle Casino 2004 is a modest, little-documented entry in a long-running series.
 [^ref-18]: [RAWG – Hoyle Casino 2004](https://rawg.io/games/hoyle-casino-2004) – alternate release date listing, developer attribution
 [^ref-21]: [IGDB – Hoyle Casino 2004](https://www.igdb.com/games/hoyle-casino-2004) — Internet Games Database entry; platform PC (Microsoft Windows), release 9/2/2003
 [^ref-22]: [GameSpy – Hoyle Casino (2005)](http://pc.gamespy.com/pc/hoyle-casino-2005/) – Sierra developer/publisher, US release December 1, 2004
-[^ref-23]: [MobyGames – Hoyle Casino 2004](https://www.mobygames.com/game/11804/hoyle-casino-2004/) – Windows release September 2, 2003, ESRB Teen, CD-ROM, 1-4 offline players, drinks system and talk-back new in this release, no credits listed, system requirements, ACB G8+ rating (read via the MobyGames API)
+[^ref-23]: [MobyGames – Hoyle Casino 2004](https://www.mobygames.com/game/11804/hoyle-casino-2004/) – Windows release September 2, 2003, ESRB Teen, CD-ROM, 1-4 offline players, drinks system and talk-back new in this release, no credits listed, system requirements, ACB G8+ rating
 [^ref-24]: [Sierra Entertainment – Hoyle Casino product page (archived October 3, 2003)](https://web.archive.org/web/20031003033349/http://www.sierra.com/product.do?gamePlatformId=548) – Drink Reward System, BackTalk, 10 opponents, Facemaker, Hall of Fame, over 500 game variations, up to 4 players on one computer, free rulebook
