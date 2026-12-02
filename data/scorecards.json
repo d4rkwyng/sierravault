@@ -204,6 +204,19 @@
    "reviewed": "2026-12-02",
    "unsupported_claims": 0
   },
+  "Games/Hoyle/1993 - Hoyle Official Book of Games - Volume 5.md": {
+   "embarrassing_links": 0,
+   "page": "Games/Hoyle/1993 - Hoyle Official Book of Games - Volume 5.md",
+   "refs_contradicts": 0,
+   "refs_partial": 4,
+   "refs_supports": 14,
+   "refs_total": 20,
+   "refs_unchecked": 2,
+   "refs_unreachable": 0,
+   "report": "reviews/2026-12-02-hoyle-5-1993-rolling-r3.md",
+   "reviewed": "2026-12-02",
+   "unsupported_claims": 3
+  },
   "Games/Monolith/2000 - No One Lives Forever.md": {
    "corrections": 9,
    "embarrassing_links": 0,
