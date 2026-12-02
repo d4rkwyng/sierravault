@@ -11,7 +11,7 @@ series: Hoyle Series
 engine: Unknown/unnamed
 protagonist: Player-created avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: Hoyle Kids Games 2000 is a collection of twelve classic children's games
   released by Sierra On-Line on September 7, 2000 for Windows and Macintosh as part
   of the Hoyle series.
@@ -19,7 +19,7 @@ tags: [2000s, hoyle-series, sierra]
 ---
 # Hoyle Kids Games 2000
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -190,7 +190,7 @@ Sierra followed it with Hoyle Kids Games 2002, which GameFAQs dates to September
 ## Downloads
 
 **Purchase / Digital Stores**
-- This game is not currently available on major digital storefronts (Steam, GOG; checked November 11, 2026)
+- This game is not currently available on major digital storefronts (Steam, GOG; as of December 2026)
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/hoyle-kids-games-dpu) - Free download (Windows version)
@@ -229,4 +229,4 @@ Sierra followed it with Hoyle Kids Games 2002, which GameFAQs dates to September
 [^ref-26]: [MobyGames – Hoyle Kids Games tech specs (Windows), archived March 2025 (Wayback Machine)](https://web.archive.org/web/20250309141029/https://www.mobygames.com/game/49352/hoyle-kids-games/specs/windows/) – minimum requirements, 640×480, player counts, ESRB Everyone, ELSPA 3+
 [^ref-27]: [GameFAQs – Hoyle Kids Games 2002 release data](https://gamefaqs.gamespot.com/pc/565479-hoyle-kids-games-2002/data) – follow-up edition, US PC release 09/25/01, 15 games including Bump'em!
 [^ref-28]: [Sierra Chest – Hoyle Kids Games 2](https://sierrachest.com/index.php?a=games&id=826&title=hoyle-kids-games-2&fld=general) – follow-up edition listed separately, first release 2001-10-26
-[^ref-29]: [MobyGames – Hoyle Kids Games, Macintosh platform data (read via the MobyGames API, November 11, 2026)](https://www.mobygames.com/game/49352/hoyle-kids-games/) – Mac minimum OS, RAM, CD-ROM speed, input, ESRB rating
+[^ref-29]: [MobyGames – Hoyle Kids Games, Macintosh platform data](https://www.mobygames.com/game/49352/hoyle-kids-games/) – Mac minimum OS, RAM, CD-ROM speed, input, ESRB rating
