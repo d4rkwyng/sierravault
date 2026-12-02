@@ -5,11 +5,11 @@ birth_year: 1945
 death_year: 1994
 notable_games: ["Conquests of Camelot: The Search for the Grail", "Ringworld: Revenge of the Patriarch", "Blue Force"]
 companies: ["Sierra On-Line, Inc.", "Tsunami Media, Inc.", "Interplay Productions"]
-last_updated: "2026-12-01"
+last_updated: "2026-12-02"
 ---
 # Peter Ledger
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -76,9 +76,9 @@ Eliot R. Brown, remembering the 1979 Marvel offices, wrote that Ledger "was one 
 
 | Year | Title | Company | Role |
 |------|-------|---------|------|
-| 1992 | Ringworld: Revenge of the Patriarch | Tsunami Media, Inc. | Backgrounds (credit per MobyGames;[^ref-23] box confirms the Tsunami logo[^ref-33]) |
+| 1992 | Ringworld: Revenge of the Patriarch | Tsunami Media, Inc. | Backgrounds (credit per MobyGames;[^ref-23] Christy Marx's biography of Ledger also names Ringworld among his game paintings;[^ref-8] box confirms the Tsunami logo[^ref-33]) |
 | 1993 | [[1993 - Blue Force\|Blue Force]] | Tsunami Media, Inc. | Background Renderings (credit per MobyGames;[^ref-23] manual confirms the company[^ref-31]) |
-| 1996 | Blood & Magic | Interplay Productions | Background Illustrator (Howl of Vengeance campaign; posthumous; credit per MobyGames,[^ref-23] box confirms the publisher and developer[^ref-32]) |
+| 1996 | Blood & Magic | Interplay Productions | Background Illustrator (Howl of Vengeance campaign; posthumous; credit per MobyGames;[^ref-23] Marx's biography also names Blood and Magic;[^ref-8] box confirms the publisher and developer[^ref-32]) |
 
 ### Posthumous Tributes (2021–2023)
 
