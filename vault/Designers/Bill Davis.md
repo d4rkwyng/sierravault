@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest V", "Space Quest IV", "Jones in the Fast Lane", "Slater & Charlie Go Camping", "Obsidian"]
 companies: ["Sierra On-Line", "Rocket Science Games", "Mother Productions", "iWin"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Bill Davis
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ After Sierra, Davis was vice president of product development at Rocket Science 
 
 Davis was born in downtown Los Angeles and raised in the coastal community of Venice; both his mother and his maternal grandfather were artists.[^ref-7] He graduated with high honors from the Chouinard Art School (CalArts) with a BFA.[^ref-8][^ref-7]
 
-He was lead graphic artist for NBC studios, and the Emmy he won in 1978 came from an in-house NBC project, "The First 50 Years".[^ref-8][^ref-3] He later said the Emmy brought him back into animation, and that Kurtz and Friends, one of the companies that had bid on the project, became his employer.[^ref-8] He spent eleven years as a designer/director at Kurtz and Friends, a Los Angeles producer of animated commercials.[^ref-8] Sierra News Magazine said he had designed and directed or co-directed "over 150 animated television commercials" for clients including McDonalds, Dole, Burger King and Toyota, and had done children's illustrations for Sesame Street,[^ref-8] and the 1996 Rocket Science announcement likewise credited him with "more than 150 animated television commercials".[^ref-5]
+He was lead graphic artist for NBC studios, and the Emmy he won in 1978 came from an in-house NBC project, "The First 50 Years".[^ref-8][^ref-3] He later said the Emmy brought him back into animation, and that Kurtz and Friends, one of the companies that had bid on the project, became his employer.[^ref-8] He spent eleven years as a designer/director at Kurtz and Friends, a Los Angeles producer of animated commercials,[^ref-8] a stretch Boards Magazine later put at "about 12 years".[^ref-6] While there he designed, animated and directed the short film "Logo Interruptus", which was part of the Annecy89 International Animation Festival in France.[^ref-8] Sierra News Magazine said he had designed and directed or co-directed "over 150 animated television commercials" for clients including McDonalds, Dole, Burger King and Toyota, and had done children's illustrations for Sesame Street,[^ref-8] and the 1996 Rocket Science announcement likewise credited him with "more than 150 animated television commercials".[^ref-5]
 
 ### Sierra Years (1989–1996)
 
@@ -91,13 +91,13 @@ Adventure Gamers' Sierra retrospective calls Davis "Sierra's first Creative Dire
 
 ### Sierra On-Line (1989–1996)
 
-Roles follow MobyGames' credit wording.[^ref-11] MobyGames counts 36 credits for him; the two it lists beyond the rows below are thanks-only credits (Deal or No Deal, 2011, and Three Dirty Dwarves, 1996).[^ref-18]
+Roles follow MobyGames' credit wording.[^ref-11] MobyGames counts 65 credits on 39 games for him; the three it lists beyond the rows below are thanks-only credits (Deal or No Deal, 2011; Three Dirty Dwarves, 1996; and [[1993 - EcoQuest - Lost Secret of the Rainforest|Lost Secret of the Rainforest]], 1993).[^ref-26]
 
 - **1990** — [[1990 - Oils Well|Oil's Well]] — Role: Creative Director
 - **1990** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II: Trial by Fire]] — Role: Creative Director
 - **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder]] — Role: Creative Director; voice of the Hermit
 - **1990** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] — Role: Creative Director (MobyGames dates it 1991)
-- **1991** — Mixed-Up Mother Goose (VGA/CD) — Role: Creative Director; character voice (CD-ROM)[^ref-20]
+- **1991** — [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] (VGA/CD) — Role: Creative Director; character voice (CD-ROM)[^ref-20]
 - **1991** — [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle: Official Book of Games - Volume 3]] — Role: Creative Director
 - **1991** — [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I VGA]] — Role: Creative Director
 - **1991** — [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV: Roger Wilco and the Time Rippers]] — Role: Creative Director
@@ -108,6 +108,7 @@ Roles follow MobyGames' credit wording.[^ref-11] MobyGames counts 36 credits for
 - **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest: The Search for Cetus]] — Role: Creative Director
 - **1991** — [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]] — Role: Creative Director
 - **1991** — [[1991 - Conquests of the Longbow - The Legend of Robin Hood|Conquests of the Longbow]] — Role: Creative Director; Manual Illustrations
+- **1992** — Jones in the Fast Lane: CD-ROM — Role: Creative Director[^ref-26]
 - **1992** — [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]] — Role: Creative Director
 - **1992** — [[1992 - Police Quest - In Pursuit of the Death Angel VGA|Police Quest 1 VGA]] — Role: Creative Director
 - **1992** — [[1992 - Quest for Glory I - So You Want to Be a Hero VGA|Quest for Glory I VGA]] — Role: Creative Director
@@ -118,6 +119,7 @@ Roles follow MobyGames' credit wording.[^ref-11] MobyGames counts 36 credits for
 - **1992** — [[1992 - Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack|Crazy Nick's: Roger Wilco's Spaced Out Game Pack]] — Role: Director
 - **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Role: Original Concept
 - **1993** — [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping]] — Role: Written, Produced and Directed by; Gag writers; Art Direction
+- **1996** — [[1996 - Leisure Suit Larry 7 - Love for Sail|Leisure Suit Larry: Love for Sail!]] — Role: Key Animation[^ref-26]
 
 ### Post-Sierra (1996–2011)
 
@@ -156,8 +158,9 @@ Other people named Bill or William Davis appear in game credits. MobyGames lists
 [^ref-18]: [MobyGames - Bill Davis (Wayback, August 2025)](https://web.archive.org/web/20250831014954/https://www.mobygames.com/person/40190/bill-davis/) — Recent credits incl. Jewel Quest titles; "Credited on 36 games"
 [^ref-19]: [InterAction Magazine Vol. V No. 2 (Summer 1992)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) — "Bill Davis, Vice President of Creative Development for Sierra, voiced the hermit on the beach in King's Quest V"; reader letter on his Mixed-Up Mother Goose CD voice
 [^ref-20]: [MobyGames - Mixed-Up Mother Goose (1991) (Wayback, August 2025)](https://web.archive.org/web/20250822201438/https://www.mobygames.com/game/1085/mixed-up-mother-goose/) — DOS credits: "Creative Director Bill Davis"; Bill Davis listed under "Character Voices (CD-ROM)"
-[^ref-21]: [The Digital Antiquarian - So You Want to Be a Hero? (2016)](https://www.filfre.net/2016/09/09/) – Davis hired as Sierra's "Creative Director" in July 1989; "rigidly formulated Hollywood-style production pipeline"
+[^ref-21]: [The Digital Antiquarian - So You Want to Be a Hero? (2016)](https://www.filfre.net/2016/09/so-you-want-to-be-a-hero/) – Davis hired as Sierra's "Creative Director" in July 1989; "rigidly formulated Hollywood-style production pipeline"
 [^ref-22]: [The Digital Antiquarian - The Sierra Discovery Adventures (2018)](https://www.filfre.net/2018/10/the-sierra-discovery-adventures/) – Davis proposed "Twisty History"; Pepper Pumpernickel "sketched by Bill Davis"
 [^ref-23]: [Adventure Classic Gaming - Scott Murphy interview](http://www.adventureclassicgaming.com/index.php/site/interviews/234/) – Murphy's account of the Space Quest IV point-and-click decision
 [^ref-24]: [MobyGames - Bill Davis Jr. (Wayback, December 2023)](https://web.archive.org/web/20231227165721/https://www.mobygames.com/person/285807/bill-davis-jr/) – Separate MobyGames entry (ID 285807) with QA credits on EcoQuest, Quest for Glory III and King's Quest VII
 [^ref-25]: [InterAction Magazine Vol. V No. 3 (Fall 1992)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) – "The original concept for Twisty History was created by Bill Davis"; Lockjaw in the earliest drafts
+[^ref-26]: [MobyGames - Bill Davis credits](https://www.mobygames.com/person/40190/bill-davis/credits/) – "65 credits on 39 games"; Jones in the Fast Lane: CD-ROM (1992), Leisure Suit Larry: Love for Sail! (1996, Key Animation), Lost Secret of the Rainforest (1993, Special Thanks)
