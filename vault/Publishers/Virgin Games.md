@@ -5,11 +5,11 @@ founded: 1983
 defunct: 2005
 headquarters: "London, United Kingdom / Irvine, California, United States"
 parent_company: "Virgin Group (1983–1994); Blockbuster (1994); Spelling Entertainment (1994–1998); Titus Interactive (1999–2005)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Virgin Games
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -48,7 +48,7 @@ Virgin Games published titles developed by studios that later became part of Sie
 [^ref-17]: [Wikipedia - Vengeance of Excalibur](https://en.wikipedia.org/wiki/Vengeance_of_Excalibur) - Synergistic Software; Virgin Games, 1991
 [^ref-18]: [Wikipedia - Conan the Cimmerian (video game)](https://en.wikipedia.org/wiki/Conan_the_Cimmerian_(video_game)) - Synergistic Software; "published by Virgin Games in 1991"
 [^ref-19]: [Wikipedia - NASCAR Racing (video game)](https://en.wikipedia.org/wiki/NASCAR_Racing_(video_game)) - "published in 1994 by Virgin for MS-DOS"
-[^ref-20]: [MobyGames - NASCAR Racing](https://www.mobygames.com/game/1571/nascar-racing/) - Release data: Virgin Interactive (US and Europe), 1994; also a Papyrus Publishing US release distributed by Virgin, and a US release credited jointly to Sierra On-Line, Inc. and Virgin Interactive Entertainment, Inc. (read via the MobyGames API)
+[^ref-20]: [MobyGames - NASCAR Racing](https://www.mobygames.com/game/1571/nascar-racing/) - Release data: Virgin Interactive (US and Europe), 1994; also a Papyrus Publishing US release distributed by Virgin, and a US release credited jointly to Sierra On-Line, Inc. and Virgin Interactive Entertainment, Inc.
 [^ref-21]: [MobyGames - IndyCar Racing](https://www.mobygames.com/game/983/indycar-racing/) - Release data: Virgin Interactive Entertainment (Europe) published UK/DE/FR 1993; US release published by Papyrus Publishing, distributed by Virgin
 [^ref-22]: [MobyGames - Spirit of Excalibur](https://www.mobygames.com/game/2539/spirit-of-excalibur/) - Release data: Virgin Mastertronic (Europe), Virgin Games, Inc. (US), 1990
 [^ref-23]: [MobyGames - Vengeance of Excalibur](https://www.mobygames.com/game/1751/vengeance-of-excalibur/) - Release data: Virgin Games, Inc., 1991
@@ -60,5 +60,5 @@ Virgin Games published titles developed by studios that later became part of Sie
 [^ref-29]: [Sega Retro - Virgin Interactive Entertainment (United States)](https://web.archive.org/web/20260218001856/https://segaretro.org/Virgin_Interactive_Entertainment_(United_States)) - "Mastertronic established a U.S. office in Irvine, California in 1986"; Virgin acquired Mastertronic in 1988; Virgin acquired Westwood Associates in 1992
 [^ref-30]: [Wikipedia - Westwood Studios](https://en.wikipedia.org/wiki/Westwood_Studios) - Renamed Westwood Studios "when Virgin Games (later Virgin Interactive Entertainment) bought the company in 1992"; bought by Electronic Arts with Virgin Interactive's North American operations in 1998
 [^ref-31]: [Wikipedia - Titus Interactive](https://en.wikipedia.org/wiki/Titus_Interactive) - "In late 1999, the company acquired shares in struggling publisher Interplay Entertainment, including a stake in publisher/distributor Virgin Interactive"
-[^ref-32]: [MobyGames - Shannara](https://www.mobygames.com/game/3208/shannara/) - Release data (read via the MobyGames API): 1995 UK, Germany and France releases "Distributed by" Virgin Interactive Entertainment (Europe) Ltd., (Deutschland) GmbH and SARL
+[^ref-32]: [MobyGames - Shannara](https://www.mobygames.com/game/3208/shannara/) - Release data: 1995 UK, Germany and France releases "Distributed by" Virgin Interactive Entertainment (Europe) Ltd., (Deutschland) GmbH and SARL
 [^ref-33]: [Computer Games Strategy Plus, February 1996](https://archive.org/details/computer-games-strategy-plus-1996-02) - "IndyCar Racing II was just released at press time by Papyrus' at that time current distributor, Virgin Interactive" (OCR text; "II" read as "Il")
