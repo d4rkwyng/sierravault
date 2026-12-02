@@ -26,7 +26,7 @@ SierraVault is a comprehensive Obsidian-based wiki documenting Sierra On-Line's 
 | **Dynamix** | 50+ | Flight sims, Incredible Machine, Tribes |
 | **Impressions** | 20+ | Caesar, Pharaoh, Zeus city builders |
 | **Coktel Vision** | 15+ | Gobliiins, educational titles |
-| **Sierra Partners** | 30+ | Valve, Relic, Monolith (creative partnerships) |
+| **Sierra Partners** | 30+ | Outside studios' games Sierra funded or published: Valve, Relic, Monolith, Massive, Irrational, Troika, Game Arts and others |
 | **Fan Games** | 15+ | VGA remakes, fan sequels |
 | **Alumni Successors** | 15+ | Hero-U, SpaceVenture, Gray Matter |
 
