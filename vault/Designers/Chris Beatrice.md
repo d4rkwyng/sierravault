@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Zeus: Master of Olympus", "Pharaoh", "Caesar IV", "Children of the Nile"]
 companies: ["Legend Entertainment", "Impressions Games", "Tilted Mill Entertainment", "Sierra Entertainment"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Chris Beatrice
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -53,7 +53,7 @@ According to Wikipedia's article on Tilted Mill, on May 21, 2025 Beatrice, as on
 
 Beatrice was first paid for a painting around 2004, for a series of Christmas pieces for a small UK publisher, and he turned to illustration full time in 2009.[^ref-14] As of January 2016 he counted "15 full books."[^ref-14] He illustrated Oscar Wilde's *The Selfish Giant* (Noteworthy Books, 2011), and his work has appeared in Spectrum, Exposé, Exotiqué and Painter.[^ref-2][^ref-3]
 
-He did background art for Mayan Mysteries (Fablevision/DigiT! Games, 2013), returned to full-time game work as art director for Infinigods in 2022, and now serves as art director and director of game development for Resolute Games.[^ref-8]
+He did background art for Mayan Mysteries (Fablevision/DigiT! Games, 2013), returned to full-time game work as art director for Infinigods in 2022, and his own site lists him as art director and director of game development for Resolute Games.[^ref-8] In June 2025, UploadVR removed a quote from Beatrice from its Eldramoor article after "Resolute Games informed UploadVR that they are no longer working with the studio."[^ref-27]
 
 ## Notable Works
 
@@ -165,3 +165,4 @@ Beatrice has said he feels "so lucky, honored, blessed to have been part of a ne
 [^ref-24]: [MobyGames - Impressions Games (company 102)](https://www.mobygames.com/company/102/impressions-games/) — "a management shake-up ended with the departure of Beatrice and much of the company's leadership"; studio closed April 2004
 [^ref-25]: [GameSpot - "Tilted Mill Entertainment founded" (Wayback snapshot 2005; page shows an auto-stamp of May 17, 2006)](https://web.archive.org/web/2005/https://www.gamespot.com/articles/tilted-mill-entertainment-founded/1100-2852451/) — "has left Sierra's Impressions Games to found his own game development studio"; "nine years at Impressions"
 [^ref-26]: [MobyGames - Chris Beatrice Credits (Wayback snapshot, March 23, 2025)](http://web.archive.org/web/20250323015120/https://www.mobygames.com/person/6592/chris-beatrice/credits/) — Quality Assurance: Testing on Lords of the Realm (1994 DOS/Amiga, 1997 Windows) and Front Lines (1994); Internal Testers on Breach 3 (1995); Casino De Luxe Graphics and Art Direction
+[^ref-27]: [UploadVR - "VR MMORPG Eldramoor: Haven In The Mist Teases Gameplay, Kickstarter Now Live"](https://www.uploadvr.com/eldramoor-haven-in-the-mists-vr-mmorpg-trailer/) — published April 24, 2025; update notice of June 24, 2025 on the removed Beatrice quote
