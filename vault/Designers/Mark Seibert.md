@@ -5,12 +5,12 @@ birth_year: 1960
 death_year: null
 notable_games: ["King's Quest V", "King's Quest VI", "Phantasmagoria", "King's Quest: Mask of Eternity"]
 companies: ["Sierra On-Line", "Gentle Revolution Software", "Breakaway Games"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 
 # Mark Seibert
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -141,12 +141,12 @@ Credits follow MobyGames unless noted.[^ref-2]
 
 | Year | Title | Company | Role |
 |------|-------|---------|------|
-| 2004 | SpaceStationSim | Gentle Revolution Software | Director of Development (studio role; in 2003 he expected the game to ship in 2004)[^ref-12] |
+| 2004 | SpaceStationSim | Gentle Revolution Software | Director of Development (studio role; in 2003 he expected the game to ship in 2004)[^ref-1][^ref-12] |
 | 2006 | A Force More Powerful: The Game of Nonviolent Strategy | Breakaway Games | Sound Effects |
 | 2006 | King's Quest Collection | Vivendi | Music (compilation) |
 | 2006 | The Lord of the Rings: The Battle for Middle-earth II - The Rise of the Witch-king | Breakaway Games / EA | Audio Director |
 | 2008 | Command & Conquer 3: Kane's Wrath | Breakaway Games / EA | Audio Engineer |
-| 2008 | Quest for Glory II: Trial by Fire | — | Music by |
+| 2008 | [[2008 - Quest for Glory II VGA Remake\|Quest for Glory II: Trial by Fire]] (VGA fan remake) | AGD Interactive | Music by |
 | 2015 | Homeworld: Remastered Collection | — | Engineers |
 | — | Arabian Lords | — | Producer (self-reported; year and company not given)[^ref-9] |
 
@@ -161,7 +161,7 @@ Credits follow MobyGames unless noted.[^ref-2]
 [^ref-10]: [Adventure Classic Gaming - Mark Seibert Interview](http://www.adventureclassicgaming.com/index.php/site/interviews/103/) — Joppe Bos, conducted a few months before Mask of Eternity's release (first posted June 30, 1999): "Back in 1988 I responded to an ad", "first and foremost an adventure game", "People love stories"
 [^ref-11]: [Next Generation Magazine Issue 30 (June 1997)](https://archive.org/stream/NextGeneration30Jun1997/Next_Generation_30_Jun_1997#page/n77/mode/2up) — Period scan: interview with Roberta Williams and Mark Seibert, "I always get halfway through and get stuck someplace"
 [^ref-12]: [Game Nostalgia - Mark Seibert Interview (2003, Wayback)](https://web.archive.org/web/20190105093338/http://www.game-nostalgia.com/laura_bow_2/interviews/ugarte_seibert.htm) — Omega Sunrise in his words, Fresno Vineyard, Phantasmagoria choirs and "one of my best efforts", Gentle Revolution/NASA, family
-[^ref-14]: [MobyGames - King's Quest V](https://www.mobygames.com/game/130/kings-quest-v-absence-makes-the-heart-go-yonder/) — Game entry (ID 130 checked against the MobyGames API)
+[^ref-14]: [MobyGames - King's Quest V](https://www.mobygames.com/game/130/kings-quest-v-absence-makes-the-heart-go-yonder/) — Game entry; composers Ken Allen and Mark Seibert
 [^ref-16]: [RPGFan - Quest for Glory V: Dragon Fire Original Music Soundtrack](https://www.rpgfan.com/music-review/quest-for-glory-v-dragon-fire-original-music-soundtrack/) — "Composed By: Chance Thomas, Mark Seibert (1, 11, 15)"; arranged by Chance Thomas
 [^ref-17]: [Sierra Help - Sierra Soundtrack Collection](https://sierrahelp.com/Music/SierraSoundtrackCollection.html) — 1992 CD: 20 tracks selected by Seibert; liner notes on Cassima's Theme and "Girl in the Tower"
 [^ref-18]: [InterAction Magazine, Vol. V No. 2, Summer 1992](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) — Period scan: "Mark Seibert, Music Director and head of Sierra's professional in-house recording studio"
