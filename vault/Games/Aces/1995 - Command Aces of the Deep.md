@@ -3,20 +3,20 @@ title: Command Aces of the Deep
 release_year: 1995
 developer: Dynamix
 designer: [Alan Roberts, Dennis A. Kilgore, Langdon Beeck, Mike Jones]
-publisher: Sierra
+publisher: Sierra On-Line
 genre: Vehicle Simulation
 platforms: [Windows 95]
 series: Aces
 engine: Unconfirmed
 protagonist: German U-boat Commander (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: "Command Aces of the Deep is the 1995 Windows 95 CD-ROM edition of Dynamix's World War II U-boat simulation Aces of the Deep, adding new textures, SVGA graphics, voice commands and the Expansion Disk missions."
 tags: [1990s, aces, sierra, simulation]
 ---
 # Command Aces of the Deep
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ The enhanced "Command" version, released for Windows 95 in 1995, added new textu
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-7]
 > **Designer:** Alan Roberts, Dennis A. Kilgore, Langdon Beeck, Mike Jones[^ref-22]
-> **Publisher:** Sierra[^ref-7]
+> **Publisher:** [[Sierra On-Line]][^ref-7][^ref-34]
 > **Engine:** Unconfirmed; Sierra Chest groups the game under Unknown/unnamed engines[^ref-32]
 > **Platforms:** Windows 95[^ref-7][^ref-18]
 > **Release Year:** 1995
