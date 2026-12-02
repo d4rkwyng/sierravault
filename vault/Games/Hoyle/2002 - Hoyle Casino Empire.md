@@ -10,7 +10,7 @@ series: Hoyle Casino
 engine: null
 protagonist: Player (casino manager)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: Hoyle Casino Empire (Casino Empire in Europe) is a 2002 Windows casino-management
   simulation developed in-house and published by Sierra Entertainment, in which the
   player builds and runs a series of Las Vegas casinos.
@@ -18,7 +18,7 @@ tags: [2000s, simulation, hoyle-casino, sierra]
 ---
 # Hoyle Casino Empire
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -225,7 +225,7 @@ Reviewers at the time treated Casino Empire as Sierra's first try at taking the 
 [^ref-17]: [Wikipedia – Hoyle Casino Empire](https://en.wikipedia.org/wiki/Hoyle_Casino_Empire) – in-house Sierra development, release dates, genre, series, game modes and mechanics, review scores
 [^ref-18]: [MobyGames – Hoyle Casino Empire](https://www.mobygames.com/game/8033/hoyle-casino-empire/) – release date, credits count, genre/perspective, ESRB, middleware, alternate titles, game description
 [^ref-19]: [MobyGames – Hoyle Casino Empire credits (Windows)](https://www.mobygames.com/game/8033/hoyle-casino-empire/credits/windows/) – full development credits, composer, voice cast, licensed music
-[^ref-20]: [MobyGames – Hoyle Casino Empire releases](https://www.mobygames.com/game/8033/hoyle-casino-empire/releases/) – regional release dates and distributors, 2004 UK Sold Out re-release, 2008 iWin download release, system requirement attributes, USK/ELSPA/ACB/SELL ratings (read via the MobyGames API)
+[^ref-20]: [MobyGames – Hoyle Casino Empire releases](https://www.mobygames.com/game/8033/hoyle-casino-empire/releases/) – regional release dates and distributors, 2004 UK Sold Out re-release, 2008 iWin download release, system requirement attributes, USK/ELSPA/ACB/SELL ratings
 [^ref-21]: [MobyGames – Hoyle Casino Empire reviews](https://www.mobygames.com/game/8033/hoyle-casino-empire/reviews/) – 14 critic scores, 65% average, CGW 60%, player average
 [^ref-22]: [GameSpy – Casino Empire review, Kevin Rice, October 30, 2002 (Wayback)](https://web.archive.org/web/20120101191715/http://pc.gamespy.com/pc/casino-empire/582653p1.html) – pros/cons, "first building sim-type game with the Hoyle name", ESRB descriptors, release date
 [^ref-23]: [GameSpot – Casino Empire review, Andrew Park, October 4, 2002 (Wayback)](https://web.archive.org/web/20070930230411/http://www.gamespot.com/pc/strategy/casinoempire/review.html) – 5.9 score, "Sierra Attractions", missing interface features, celebrity spoofs, licensed music, $40 price
