@@ -10,13 +10,13 @@ series: King's Quest
 engine: Unconfirmed
 protagonist: Princess Rosella
 sierra_lineage: Fan Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 description: 'King''s Quest IV Remake is an unreleased fan remake of Sierra''s 1988 King''s Quest IV: The Perils of Rosella attributed to Infamous Adventures. Its only recent progress report is a patron-only January 2026 Patreon post, and no release date has been announced.'
 tags: [adventure, king-s-quest, sierra]
 ---
 # King's Quest IV Remake (Infamous Adventures)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -104,7 +104,7 @@ The original King's Quest IV: The Perils of Rosella (1988) remains available for
 
 Infamous Adventures was founded in 2004 by Shawn Mills and Steven Alexander to make games in the classic Sierra and LucasArts adventure style. Its games were built in Adventure Game Studio (AGS).[^ref-9] Its King's Quest III remake, released on June 19, 2006, replaced the original's text parser with a point-and-click interface and updated VGA graphics. A voice pack followed on August 20, 2006, according to the studio's own announcement (Wikipedia gives August 21).[^ref-24][^ref-9] Infamous Adventures confirmed its Space Quest II VGA remake on April 1, 2007, and released it on December 30, 2011.[^ref-9] That remake featured hand-drawn graphics meant to emulate VGA and a voice pack of 4,000 recorded lines.[^ref-17]
 
-In July 2012 the founders announced that Infamous Adventures would no longer produce games and that they had started Infamous Quests to make original adventure games.[^ref-9] *Quest for Infamy*, an adventure RPG inspired by Sierra's Quest for Glory series, was released on July 7, 2014.[^ref-9][^ref-23] Infamous Adventures later updated its free Space Quest II remake to version 2.0 on January 1, 2020.[^ref-18]
+Its other King's Quest project, *King's Quest: Kingdom of Sorrow*, an adventure based on the King's Quest novel of the same name, was revealed in June 2010 as the studio's secret "Project X" and cancelled on July 27, 2012.[^ref-9] In July 2012 the founders announced that Infamous Adventures would no longer produce games and that they had started Infamous Quests to make original adventure games.[^ref-9] *Quest for Infamy*, an adventure RPG inspired by Sierra's Quest for Glory series, was released on July 7, 2014.[^ref-9][^ref-23] Infamous Adventures later updated its free Space Quest II remake to version 2.0 on January 1, 2020.[^ref-18]
 
 When work on the KQ4 remake began is not documented publicly, and the team working on it has not been publicly named. A King's Quest IV VGA remake has been linked to Infamous Adventures since at least 2005. That April, an AGDI forum thread noted that the Sponge Factory's KQ4 VGA project was "on Infamous Adventures". The project's lead wrote that he had not decided "whether I'll ever find the time in my busy life to work on this anymore."[^ref-19] No public source connects that project to the current one.
 
@@ -175,7 +175,7 @@ Whether the activity described in patron-only posts leads to a release is unknow
 [^ref-17]: [GameWatcher – Space Quest II remake released for free](https://www.gamewatcher.com/2012-01-01-space-quest-ii-remake-released-for-free) – Jan 1, 2012: "hand-drawn graphics intended to emulate VGA, as well as a full voice pack containing 4000 recorded lines"
 [^ref-18]: [Space Quest II VGA Remake by Infamous Adventures – itch.io](https://infamousadventures.itch.io/space-quest-ii-vga-remake) – "Rated 4.8 out of 5 stars (22 total ratings)"; version 2.0 released January 1, 2020; Universal Binary Mac build September 10, 2024
 [^ref-19]: [AGDInteractive Forums – King's Quest IV: The Perils of Rosella VGA](http://www.agdinteractive.com/forum/viewtopic.php?t=9856) – April 2005 thread: Sponge Factory's KQ4 VGA remake "is on Infamous Adventures"; project lead unsure he will find time to continue
-[^ref-20]: [Unicorn Tales – King's Quest Remakes](https://unicorntales.org/kq4-perilsofrosella-remake/category/kings-quest-remakes/) ([archived copy of the "King's Quest IV Remakes" post](http://web.archive.org/web/20161117235600/http://unicorntales.org/kq4-perilsofrosella-remake/2013/kings-quest-remakes/kings-quest-iv-remakes/): Unicorn Tales "remaking the game in 3D graphics"; Magic Mirror Games listed as a separate KQ4 remake party) – Unicorn Tales "remaking the game in 3D graphics"; Magic Mirror "stopped dev on it and the project got killed"
+[^ref-20]: [Unicorn Tales – King's Quest Remakes](https://unicorntales.org/kq4-perilsofrosella-remake/category/kings-quest-remakes/) ([archived copy of the "King's Quest IV Remakes" post](http://web.archive.org/web/20161117235600/http://unicorntales.org/kq4-perilsofrosella-remake/2013/kings-quest-remakes/kings-quest-iv-remakes/): Unicorn Tales "remaking the game in 3D graphics"; Magic Mirror Games listed as a separate KQ4 remake party) – Unicorn Tales "remaking the game in 3D graphics"; a reader comment on the live category page says Magic Mirror "stopped dev on it and the project got killed"
 [^ref-21]: [Infamous Quests Patreon – Oh man](https://www.patreon.com/posts/149935749) – Public post, February 4, 2026, teasing an Easter egg "in one of our games"; does not name King's Quest IV
 [^ref-22]: [Infamous Quests Patreon – update (April 4, 2026)](https://www.patreon.com/posts/154760603) – Public post, April 4, 2026: "lots of other people that have been scurrying behind the scenes to make some amazing things"; does not name King's Quest IV
 [^ref-23]: [Wikipedia – Infamous Quests](https://en.wikipedia.org/wiki/Infamous_Quests) – Founded 2012 by Steven Alexander and Shawn Mills; Quest for Infamy "an adventure RPG made with Adventure Game Studio"
