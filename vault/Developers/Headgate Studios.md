@@ -6,15 +6,15 @@ defunct: 2017
 headquarters: "Bountiful, Utah, United States (Salt Lake City from 2010)"
 notable_games: ["Front Page Sports: Golf", "PGA Championship Golf series", "Tiger Woods PGA Tour (Windows versions)"]
 parent_company: "Sierra On-Line (1996-1999); Electronic Arts (2006-2017)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-02"
 ---
 # Headgate Studios
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
-Headgate Studios was an American game developer founded in 1992 in Bountiful, Utah, by Vance Cook, a programmer who had worked for years at golf-simulation developer Access Software.[^ref-19][^ref-21][^ref-22] Sierra On-Line bought the studio in 1996, and Headgate made Sierra's Front Page Sports: Golf and PGA Championship Golf games.[^ref-1][^ref-19][^ref-20][^ref-21] After Cook regained ownership, Headgate developed the Windows versions of EA Sports' Tiger Woods PGA Tour.[^ref-26][^ref-24] [[Electronic Arts]] acquired the studio at the end of 2006 and renamed it EA Salt Lake.[^ref-7][^ref-19][^ref-27]
+Headgate Studios was an American game developer founded in 1992 in Bountiful, Utah, by Vance Cook, a programmer who had worked for years at golf-simulation developer Access Software.[^ref-19][^ref-21][^ref-22] Sierra On-Line bought the studio in 1996, and Headgate made Sierra's Front Page Sports: Golf and PGA Championship Golf games.[^ref-1][^ref-19][^ref-20][^ref-21] After Cook regained ownership, Headgate developed the Windows versions of EA Sports' Tiger Woods PGA Tour.[^ref-26][^ref-24] [[Electronic Arts]] acquired the studio at the end of 2006 and renamed it EA Salt Lake.[^ref-2][^ref-7][^ref-19][^ref-27]
 
 ## History
 
@@ -45,7 +45,7 @@ The vault's pages for PGA Championship Golf 2000, its Titanium Edition and the 2
 
 From 2000, Headgate worked with Electronic Arts.[^ref-19][^ref-27] Its own website said in 2007: "In 2000, Headgate Studios Teamed up with EA SPORTS", and that it had developed Tiger Woods PGA TOUR 2001 to 2006.[^ref-26] It developed every Windows version of EA Sports' Tiger Woods PGA Tour from 2000 to 2007, starting with Tiger Woods PGA Tour 2001, along with PC versions of Madden NFL and The Godfather.[^ref-19][^ref-7] GameSpot called it "the developer of the last six PC installments in the Tiger Woods PGA Tour franchise and Madden NFL 07."[^ref-24] Tiger Woods PGA Tour 2003 was nominated for the Academy of Interactive Arts & Sciences' 2003 Computer Sports Game of the Year award.[^ref-18]
 
-EA announced on November 30, 2006 that the Headgate development team had joined EA; terms were not disclosed.[^ref-2][^ref-27][^ref-24] On December 1, 2006, Game Developer reported that the team had joined EA "following a six year partnership between the two firms." The studio stayed in Bountiful, and "Vance Cook, CEO and founder of Headgate will continue to lead the studio team as executive producer."[^ref-7][^ref-25] Renamed EA Salt Lake, it was redirected toward games for Nintendo's Wii.[^ref-19][^ref-27]
+EA announced on November 30, 2006 that the Headgate development team had joined EA; terms were not disclosed.[^ref-27][^ref-24] On December 1, 2006, Game Developer reported that the team had joined EA "following a six year partnership between the two firms." The studio stayed in Bountiful, and "Vance Cook, CEO and founder of Headgate will continue to lead the studio team as executive producer."[^ref-7][^ref-25] Renamed EA Salt Lake, it was redirected toward games for Nintendo's Wii.[^ref-19][^ref-27]
 
 As EA Salt Lake, the studio made Tiger Woods PGA Tour 07 and 08 versions, Madden NFL 08 for PC and Mac, Littlest Pet Shop games and Nerf N-Strike.[^ref-19] In 2011 it moved into EA's Maxis division and developed four expansion packs for The Sims 3: Showtime and Supernatural (2012), University Life and Into the Future (2013).[^ref-19] Its Wii-era work also included Monopoly Streets, and its last credits were two mobile games, Minions Paradise (2015) and The Secret Life of Pets: Unleashed (2016).[^ref-19] After a restructuring toward mobile games, EA confirmed layoffs at the studio on January 30, 2014.[^ref-19][^ref-15][^ref-23] CBR says Cook left in 2010.[^ref-14] Wikipedia says EA closed the studio in April 2017, though that sentence is marked "citation needed"; CBR says only that it shut down three years after the 2014 shift to mobile.[^ref-19][^ref-14]
 
@@ -59,13 +59,13 @@ Headgate's first game for Sierra, released in 1997.[^ref-19][^ref-21]
 
 Headgate developed the Windows versions of EA Sports' Tiger Woods PGA Tour, starting with Tiger Woods PGA Tour 2001.[^ref-26][^ref-19]
 
-## Legacy
-
-Headgate developed every Windows version of EA Sports' Tiger Woods PGA Tour from 2000 to 2007.[^ref-19][^ref-7] Its TrueSwing mouse swing debuted in Front Page Sports: Golf (1997).[^ref-21] The studio passed from Sierra to independence and then to Electronic Arts in 2006, and as EA Salt Lake it later developed four expansion packs for The Sims 3.[^ref-19]
-
 ## Key People
 
 - **Vance Cook**: founder and president of Headgate; formerly project director and lead programmer of Links at Access Software.[^ref-19][^ref-21] He stayed on as executive producer after EA's acquisition in 2006.[^ref-7][^ref-27]
+
+## Legacy
+
+Headgate developed every Windows version of EA Sports' Tiger Woods PGA Tour from 2000 to 2007.[^ref-19][^ref-7] Its TrueSwing mouse swing debuted in Front Page Sports: Golf (1997).[^ref-21] The studio passed from Sierra to independence and then to Electronic Arts in 2006, and as EA Salt Lake it later developed four expansion packs for The Sims 3.[^ref-19]
 
 ## Games
 
@@ -86,7 +86,7 @@ Other work (not Sierra-published): Tiger Woods PGA Tour for Windows (EA Sports, 
 ## References
 
 [^ref-1]: [Game Developer - The End Game: How Top Developers Sold Their Studios - Part One](https://www.gamedeveloper.com/business/the-end-game-how-top-developers-sold-their-studios---part-one) — Sierra bought Headgate in 1996 before it had shipped a game; restricted stock; restrictions lifted after the CUC sale
-[^ref-2]: [EA Investor Relations - Headgate Studios Team Joins EA](https://ir.ea.com/press-releases/press-release-details/2006/Headgate-Studios-Team-Joins-EA/default.aspx) — Official EA announcement (November 30, 2006)
+[^ref-2]: [GamesIndustry.biz - Headgate Studios acquired by EA](https://www.gamesindustry.biz/headgate-studios-acquired-by-ea) — Matt Martin, December 1, 2006: EA acquires its partner since 2000; rebranded EA Salt Lake, Wii focus
 [^ref-7]: [Game Developer - EA Acquires Headgate; Focuses Studio On Wii](https://www.gamedeveloper.com/game-platforms/ea-acquires-headgate-focuses-studio-on-wii) — six-year partnership; Tiger Woods PGA Tour, Madden NFL and The Godfather PC work; stays in Bountiful; Cook continues as executive producer
 [^ref-14]: [CBR - Developers Electronic Arts Bought Then Closed](https://www.cbr.com/developers-electronic-arts-bought-then-closed/) — sold back to Cook in 1999; Cook left in 2010
 [^ref-15]: [MobyGames - EA Salt Lake](https://www.mobygames.com/company/1769/ea-salt-lake/) — Sierra purchase April 1996; EA acquisition; January 2014 layoffs
@@ -101,7 +101,7 @@ Other work (not Sierra-published): Tiger Woods PGA Tour for Windows (EA Sports, 
 [^ref-26]: [Headgate Studios - Company Info (Wayback, September 2007)](https://web.archive.org/web/20070915034531/http://www.headgatestudios.com/company.html) — "Since it's creation in 1992"; "In 2000, Headgate Studios Teamed up with EA SPORTS"; developed Tiger Woods PGA TOUR 2001 - 2006
 [^ref-27]: [Electronic Arts - Headgate Studios Team Joins EA (Business Wire, November 30, 2006; PDF)](https://s204.q4cdn.com/701424631/files/doc_news/2006/11/1/313912.pdf) — partnered since 2000; team remains in Bountiful, Utah; Cook continues as Executive Producer; "will focus on development for the Nintendo Wii"
 [^ref-28]: Gust - Headgate Studios, Inc. company summary (startup listing, not linked; the page now promotes Cook's later Bivy app) — "Sold it to Sierra Online in 1996. Bought it back in 2000. Entered into contractual relationship with EA Sports in 2001"
-[^ref-29]: [MobyGames - Front Page Sports: Golf - Add on Course: Coeur D' Alene](https://www.mobygames.com/game/247559/front-page-sports-golf-add-on-course-coeur-d-alene/) — 1997, Windows (read via the MobyGames API)
-[^ref-30]: [MobyGames - Front Page Sports: Golf - Add on Course: Black Diamond Ranch](https://www.mobygames.com/game/247557/front-page-sports-golf-add-on-course-black-diamond-ranch/) — 1997, Windows (read via the MobyGames API)
-[^ref-31]: [MobyGames - Front Page Sports: Golf - Add on Course: Pasatiempo Golf Club](https://www.mobygames.com/game/247558/front-page-sports-golf-add-on-course-pasatiempo-golf-club/) — 1997, Windows (read via the MobyGames API)
-[^ref-32]: [MobyGames - PGA Championship Golf](https://www.mobygames.com/game/32505/pga-championship-golf/) — Windows, 1998 (read via the MobyGames API)
+[^ref-29]: [MobyGames - Front Page Sports: Golf - Add on Course: Coeur D' Alene](https://www.mobygames.com/game/247559/front-page-sports-golf-add-on-course-coeur-d-alene/) — 1997, Windows
+[^ref-30]: [MobyGames - Front Page Sports: Golf - Add on Course: Black Diamond Ranch](https://www.mobygames.com/game/247557/front-page-sports-golf-add-on-course-black-diamond-ranch/) — 1997, Windows
+[^ref-31]: [MobyGames - Front Page Sports: Golf - Add on Course: Pasatiempo Golf Club](https://www.mobygames.com/game/247558/front-page-sports-golf-add-on-course-pasatiempo-golf-club/) — 1997, Windows
+[^ref-32]: [MobyGames - PGA Championship Golf](https://www.mobygames.com/game/32505/pga-championship-golf/) — Windows, 1998
