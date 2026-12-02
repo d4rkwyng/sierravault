@@ -5,11 +5,11 @@ founded: 2004
 headquarters: "United States"
 parent_company: null
 related_companies: ["AGD Interactive"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 ---
 # Himalaya Studios
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 2, 2026</small>
 
 ## Overview
 
@@ -51,7 +51,7 @@ As of November 11, 2026, the newest item on Himalaya's own news page is dated Ma
 [^ref-4]: [GOG - Mage's Initiation](https://www.gog.com/game/mages_initiation_reign_of_the_elements) - Digital distribution
 [^ref-5]: [Adventure Gamers - Al Emmo and the Lost Dutchman's Mine review (Wayback 2012)](https://web.archive.org/web/20121121014738/http://www.adventuregamers.com/articles/view/17815) - "Al Emmo is the first retail game from Himalaya Studios"
 [^ref-6]: [Adventure Gamers - Mage's Initiation: Reign of the Elements review (Wayback 2019)](https://web.archive.org/web/20190603085211/https://adventuregamers.com/articles/view/37028) - "a game more than a full decade in the making"
-[^ref-7]: [MobyGames - Al Emmo and the Lost Dutchman's Mine](https://www.mobygames.com/game/25432/al-emmo-and-the-lost-dutchmans-mine/) - Windows 2006-09-06, self-published; later releases by rondomedia (2007), Meridian4 (2008), United Independent Entertainment (2012); media types listed include CD-ROM and Download; Desura (2011-07-21) and Valve (2014-05-09) as distributors (read via the MobyGames API)
+[^ref-7]: [MobyGames - Al Emmo and the Lost Dutchman's Mine](https://www.mobygames.com/game/25432/al-emmo-and-the-lost-dutchmans-mine/) - Windows 2006-09-06, self-published; later releases by rondomedia (2007), Meridian4 (2008), United Independent Entertainment (2012); media types listed include CD-ROM and Download; Desura (2011-07-21) and Valve (2014-05-09) as distributors
 [^ref-8]: [Kickstarter - Mage's Initiation: A Classic Sierra-style Adventure/RPG](https://www.kickstarter.com/projects/2112639455/mages-initiation-a-classic-sierra-style-adventure) - 3,157 backers pledged $125,174; funding period Feb 19 - Mar 23, 2013
 [^ref-9]: [PC Invasion - Mage's Initiation: Reign Of The Elements Review – A Sparkle Of Magic (Wayback 2019)](https://web.archive.org/web/20190720040043/https://www.pcinvasion.com/mages-initiation-reign-elements-review/) - Tim McDonald, January 2019: "You might know them better as the commercial side of AGD Interactive"
 [^ref-16]: [MobyGames - Mage's Initiation: Reign of the Elements](https://www.mobygames.com/game/121392/mages-initiation-reign-of-the-elements/) - Windows/Mac/Linux 2019-01-30; published and developed by Himalaya Studios, LLC
