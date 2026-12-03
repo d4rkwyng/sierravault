@@ -11,7 +11,7 @@ engine: 3Space
 composer: [Alan McKean, Chris Stevens, Mark Riley]
 protagonist: A-10 Warthog Pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: 'A-10 Tank Killer v1.5 is the 1991 update of Dynamix''s combat flight simulation
   of the A-10 Thunderbolt II "Warthog", adding Gulf War missions and improved graphics
   and sounds.'
@@ -19,7 +19,7 @@ tags: [1990s, a-10-tank-killer-series, sierra, simulation]
 ---
 # A-10 Tank Killer v1.5
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -102,7 +102,7 @@ DOS Days lists the game's authors, without roles, as Lincoln Hutton, David McClu
 - **Amiga v1.5 credits (Lemon Amiga):**[^ref-15]
   - **Producer:** Lloyd Madden
   - **Coders:** Christopher Reese, David McClurg, Lincoln Hutton, Nels Bruckner, Peter Heinrich, Randy Thompson, Rhett Anderson, Stephen Cordon
-  - **Graphics:** Cyrus Kanga, Damon Mitchell, Ian Gilliland, Kerrie Abbott, Mark Brenneman, Mark Peasley, Mark Vearrier, Randy Dersham, Rhonda Conley, Ron Clayborn (MobyGames credits Randy Dersham as "Director of Image Production"[^ref-19])
+  - **Graphics:** Cyrus Kanga, Damon Mitchell, Ian Gilliland, Kerrie Abbott, Mark Brenneman, Mark Peasley, Mark Vearrier, Randy Dersham, Rhonda Conley, Ron Clayborn (MobyGames' DOS credits list Randy Dersham as "Director of Image Production"[^ref-19])
   - **Musicians:** Alan McKean, Chris Stevens, Mark Riley
 - **Authors listed by DOS Days (roles not stated):** Lincoln Hutton, David McClurg, Mark Brenneman, Cyrus Kanga, Kobi Miller, Damon Slye, Alan McKean, Bryce Morcello, Piotr Lukaszuk, Jerry Luttrell, Randy Dersham, Christopher Reese, Nels Bruckner[^ref-4]
 
@@ -117,8 +117,8 @@ According to Damon Slye, as reported by MobyGames, the original A-10 Tank Killer
 | 1.0 | December 1989 | Initial DOS release, with 6 missions[^ref-4] |
 | 1.1 | May 14, 1990 | 3.5" disk release[^ref-4] |
 | 1.5 | July 1, 1991 | DOS; 21 missions including 7 new Iraq scenarios[^ref-4][^ref-25] |
-| 1.5 (Amiga) | October 30, 1991 | Amiga release[^ref-25] |
 | 1.51 | August 22, 1991 | Minor patch release[^ref-4] |
+| 1.5 (Amiga) | October 30, 1991 | Amiga release[^ref-25] |
 | 1.52 | March 19, 1992 | Updated joystick driver for faster computers and updated mouse driver detection[^ref-4] |
 
 Sources differ on the later patches: DOS Days dates 1.51 to August 22, 1991 and 1.52 to March 19, 1992[^ref-4], while the Sierra Help Wiki dates a version 1.51 release with a joystick/mouse disk patch to March 19, 1992[^ref-25].
