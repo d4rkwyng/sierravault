@@ -1,7 +1,7 @@
 ---
 title: "Cancelled Games"
 type: guide
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: "Sierra's most significant cancelled projects, from Space Quest VII and King's Quest IX to the 2013 Kickstarters, with what the sources say about why each one ended and what survives."
 tags: [guide, cancelled, never-released]
 ---
@@ -262,7 +262,7 @@ Sierra's cancelled games offer cautionary tales about:
 [^ref-13]: [Frontier Forums – Babylon 5: Into the Fire Discussion (Wayback, Aug 2025)](http://web.archive.org/web/20250817100927/https://forums.frontier.co.uk/threads/babylon-5-into-the-fire-abandoned-1999-space-game.61329/) – 2014 fan post relaying cast claims second-hand (unverified)
 [^ref-14]: [Kicktraq – Precinct Campaign](https://www.kicktraq.com/projects/precinctgame/precinct/) – "Funded: $85,756 of $500,000"; launched Jul 16, 2013, cancelled by its creators Aug 6 (scheduled to run to Aug 16); Lindsley on the playable pilot
 [^ref-15]: [Polygon – The Red Baron is Ready to Fly Again](https://www.polygon.com/2015/9/22/9354153/the-red-baron-is-ready-to-fly-again/) – Damon Slye interview on Kickstarter failures
-[^ref-16]: [Police Quest Omnipedia – SWAT: Urban Justice](https://policequest.fandom.com/wiki/SWAT:_Urban_Justice_(cancelled_game)) – cancellation details, SWAT 4 easter egg
+[^ref-16]: [Police Quest Omnipedia – SWAT: Urban Justice](https://policequest.fandom.com/wiki/SWAT:_Urban_Justice) – cancellation details, SWAT 4 easter egg
 [^ref-17]: [UOL Start – SWAT: Urban Justice Preview](https://www.uol.com.br/start/previas/2002/02/22/swat-urban-justice.htm) – Takedown 3D engine specifications
 [^ref-18]: [Engadget – The Game Archaeologist: Middle-earth Online](https://www.engadget.com/2011-06-21-the-game-archaeologist-and-the-what-ifs-middle-earth-online.html) – Sierra development history
 [^ref-19]: [The One Ring – Game Reviews: Middle-Earth Online](http://haven.theonering.net/reviews/games/middleearth.html) – permanent death analysis, magic restrictions

@@ -10,7 +10,7 @@ series: SWAT
 engine: Takedown 3D
 protagonist: SWAT Officer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-20'
+last_updated: '2026-12-03'
 description: 'SWAT: Urban Justice was a tactical shooter developed by Sierra Entertainment
   as the fourth installment in the SWAT franchise; work on it was discontinued in
   April 2004 in favor of SWAT 4.'
@@ -18,7 +18,7 @@ tags: [shooter, sierra, swat]
 ---
 # SWAT: Urban Justice
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -192,7 +192,7 @@ GameSpot's report was that work on Urban Justice was discontinued in favor of SW
 
 ## References
 
-[^ref-1]: [Police Quest Omnipedia – SWAT: Urban Justice](https://policequest.fandom.com/wiki/SWAT:_Urban_Justice_(cancelled_game)) – cancellation, SWAT 4 arcade easter egg ("Victory Imports Auto Center"), NOLF2 Disc 2 trailer
+[^ref-1]: [Police Quest Omnipedia – SWAT: Urban Justice](https://policequest.fandom.com/wiki/SWAT:_Urban_Justice) – cancellation, SWAT 4 arcade easter egg ("Victory Imports Auto Center"), NOLF2 Disc 2 trailer
 [^ref-2]: [IGN – SWAT: Urban Justice](https://www.ign.com/games/swat-urban-justice) – game setting, designer credits, feature descriptions
 [^ref-3]: [GameSpy – SWAT: Urban Justice](http://pc.gamespy.com/pc/swat-urban-justice/) – mission count, "mission, career or multiplayer modes" wording, ESRB rating, gang warfare setting
 [^ref-4]: [Gamekult – S.W.A.T. Urban Justice](https://www.gamekult.com/jeux/s-w-a-t-urban-justice-17850.html) – development delays ("en suspens ?" 10/03/04, "pas avant 2004" 05/03/03, "Sierra retarde Urban Justice avec Malice" 03/10/02), "l'épisode le plus décalé" description (04/09/02)
