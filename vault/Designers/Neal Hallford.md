@@ -5,11 +5,11 @@ birth_year: 1966
 death_year: null
 notable_games: ["Betrayal at Krondor", "Dungeon Siege", "Might & Magic III: Isles of Terra"]
 companies: ["New World Computing", "Dynamix", "7th Level", "Cavedog Entertainment", "Gas Powered Games", "Rapid Eye Entertainment", "Sony Computer Entertainment America"]
-last_updated: '2026-11-12'
+last_updated: "2026-12-03"
 ---
 # Neal Hallford
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -63,6 +63,8 @@ Betrayal at Krondor, whose story he developed with Raymond E. Feist and John Cut
 Another colleague's recommendation reads: "It is a strange experience to recommend genius. Neal is not your usual cup of tea... Look out for a different lump of sugar. If you have a desire to improve your game world you have picked the right person."[^ref-5]
 
 For the 30th anniversary of Heroes of Might & Magic, Ubisoft and Dark Horse Books approached him to become "the official chronicler of the franchise."[^ref-6] The result, *Heroes of Might and Magic: 30th Anniversary Retrospective*, was published by Dark Horse Books as a 192-page hardcover on November 25, 2025, with an ebook following on December 23, 2025.[^ref-30] Dark Horse's announcement, which Hallford republished on his newsletter in May 2025, described it as taking fans behind the scenes of the making of each main Heroes installment, with never-before-seen art, documentation and interviews with key members of the creative teams.[^ref-32]
+
+He is also building an independent game, *Planet's Edge: Fractured Frontier*. In a July 2026 progress update he described the original *Planet's Edge: The Point of No Return* as "originally developed and published by New World Computing in 1992," with himself as "both the lead narrative designer and RPG lead level designer," and noted that Ziggurat Interactive holds the Planet's Edge licenses and trademarks and is "not involved with nor responsible for" the new project.[^ref-35]
 
 Hallford maintains a website and Substack newsletter offering "insights and behind-the-scenes history from the many worlds of author, game designer, filmmaker, audio producer, and musician Neal Hallford."[^ref-1]
 
@@ -119,3 +121,4 @@ Further work described in his MobyGames biography:[^ref-4] *Elysium* (1997-98, C
 [^ref-32]: [Neal Hallford – "HEROES OF MIGHT & MAGIC: 30th Anniversary Retrospective Announced!", The Many Worlds of Neal Hallford (May 19, 2025)](https://www.nealhallford.com/p/heroes-of-might-and-magic-30th-anniversary) — Dark Horse press release as republished by Hallford
 [^ref-33]: [RPG Codex – Check out Neal Hallford's Betrayal at Krondor: Remastered Tech Demo (Mar 18, 2016)](https://rpgcodex.net/article.php?id=10244) – Hallford teaching himself Amazon Lumberyard by remaking a small portion of Betrayal at Krondor
 [^ref-34]: [Retro365 – Betrayal at Krondor: Celebrating 30 Years (May 18, 2023)](https://retro365.blog/2023/05/18/betrayal-at-krondor-celebrating-30-years/) – Dynamix's offices in Eugene, Oregon (Atrium Building, later Riverfront Research Park)
+[^ref-35]: [Neal Hallford – "Returning to the Edge: Build Progress Update #5" (20 July 2026)](https://www.nealhallford.com/p/returning-to-the-edge-build-progress-6a1) — Planet's Edge: Fractured Frontier; 1992 original, his roles; Ziggurat holds the licenses
