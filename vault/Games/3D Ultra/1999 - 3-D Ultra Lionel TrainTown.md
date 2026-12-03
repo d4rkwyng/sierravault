@@ -10,16 +10,16 @@ series: 3D Ultra
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 composer: [Christopher Stevens]
 description: 3D Ultra Lionel Traintown is a third-person railroading puzzle game developed
   by Dynamix and published by Sierra Attractions for Windows PC in 1999.
 tags: [1990s, 3d-ultra, puzzle, sierra]
-last_modified: 2026-11-12T12:00:00-07:00
+last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3D Ultra Lionel Traintown
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -92,7 +92,7 @@ The game features over 30 different Lionel model trains with animations[^ref-3][
 
 Gamezilla's Christine and Mike Messersmith gave the game a score of **89** in a review posted on 27 March 2000[^ref-22]. They praised the smoke effects, "ultra smooth" animation, and the "simple, yet intuitive control interface," and wrote that they "struggled with giving this game a score in the 90's, but since it may not appeal to players in all genres, we both happily give this game a score of 89"[^ref-22].
 
-The Academy of Interactive Arts and Sciences honored it as Family Entertainment Title of the Year (personal computer category) at the 3rd Annual Interactive Achievement Awards[^ref-6][^ref-23].
+The Academy of Interactive Arts and Sciences honored it as Family Entertainment Title of the Year (personal computer category) at the 3rd Annual Interactive Achievement Awards[^ref-23][^ref-24]; the Academy's own game database describes it as the "2000 Family Game of the Year"[^ref-6].
 
 A description of the Deluxe edition reproduced on MyAbandonware calls it potentially "everything both a parent and a child could want," and says that "though its approach is low-key, it's also very educational"[^ref-14].
 
@@ -107,7 +107,7 @@ The game keeps nostalgic appeal among those who played it as children. One GOG D
 **Aggregate Scores:**
 - **Gamezilla:** 89 (contemporary review)[^ref-22]
 - **Metacritic:** 6.0/10 (4 user ratings)[^ref-7]
-- **MyAbandonware (Deluxe edition):** 4.41/5 (46 votes)[^ref-14]
+- **MyAbandonware (Deluxe edition):** 4.4/5 (48 votes)[^ref-14]
 - **MMO Central Forums (Deluxe edition):** 9/10 (single review)[^ref-10]
 
 ## Development
