@@ -11,7 +11,7 @@ series: King's Quest
 engine: Unknown / reportedly Unreal Engine 3 (Silicon Knights)
 protagonist: [Alexander, Rosella]
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: '"King''s Quest IX" is an umbrella term for multiple cancelled attempts
   to continue Sierra''s flagship adventure game series following King''s Quest VIII:
   Mask of Eternity.'
@@ -19,7 +19,7 @@ tags: [adventure, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest IX (Cancelled)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 
 ## Overview
@@ -46,6 +46,7 @@ As with KQ8, a sequel would not have carried a numeral in its title. Twins of Ch
 > **Engine:** Unknown / reportedly Unreal Engine 3 (Silicon Knights)[^ref-1]
 > **Platforms:** Never released[^ref-20]
 > **Release Year:** Cancelled (1998–2013)[^ref-1][^ref-20]
+> **Genre:** Adventure
 > **Series:** King's Quest[^ref-20]
 > **Protagonist:** Alexander, Rosella (Twins of Change)[^ref-1][^ref-2]
 > **Sierra Lineage:** Core Sierra
@@ -66,7 +67,7 @@ As with KQ8, a sequel would not have carried a numeral in its title. Twins of Ch
 
 ### 2. King's Quest: Twins of Change (c. 1999–2002)
 
-The most documented cancelled sequel, **King's Quest: Twins of Change**, was developed at Sierra Studios Seattle under Vivendi Games.[^ref-2] Its dates are estimates. The Omnipedia says work "probably began around 1999-2001" and that the game was being designed in 2002, while Wikipedia dates Vivendi's version to 2001–2002.[^ref-2][^ref-20]
+The most documented cancelled sequel, **King's Quest: Twins of Change**, was developed at Sierra Studios Seattle under Vivendi Games.[^ref-2] Its dates are estimates. The Omnipedia says work "probably began around 1999-2001" and that the game was being designed in 2002, while Wikipedia dates Vivendi's version to 2001–2002.[^ref-2][^ref-20] Adventure Gamers reported in 2008 that "in 2001 Sierra On-Line's new management decided to reboot its dormant King's Quest, Space Quest and Leisure Suit Larry series with new 'reinvented' sequels."[^ref-29]
 
 **Development Team:**
 - **Director:** Mark Seibert (KQ8 veteran)
@@ -103,15 +104,15 @@ No story, gameplay, or visual details from this version have ever surfaced publi
 
 ### 4. Telltale Games (2011–2013)
 
-Telltale Games announced its King's Quest project at a press event on **February 17, 2011**, as part of an agreement with Activision to make episodic games based on classic Sierra properties.[^ref-4][^ref-16]
+Telltale Games announced its King's Quest project at a press event on **February 17, 2011**, as part of an agreement with Activision to make episodic games based on classic Sierra properties.[^ref-4][^ref-27][^ref-16]
 
 **Development Details:** Telltale approached [[Roberta Williams]] to see if she was interested in working on the new game. Williams declined, saying she had retired from games, but she offered advice that developer Dave Grossman called "very valuable."[^ref-16][^ref-20] The game was to follow Telltale's episodic format, like *Tales of Monkey Island*, and fit the series canon. Grossman said it would "preserve those elements of peril, challenge, and yes, death", while trying to address the frustration that often came with them.[^ref-16][^ref-24]
 
-**Why It Failed:** On **April 3, 2013**, Telltale's Steve Allison confirmed the project had been cancelled and the rights had returned to Activision:[^ref-17][^ref-20]
+**Why It Failed:** On **April 3, 2013**, Telltale's Steve Allison confirmed the project had been cancelled and the rights had returned to Activision:[^ref-28][^ref-17][^ref-20]
 
-> "While we deeply love King's Quest here at Telltale, we can confirm that we are no longer working on the franchise. There was a time last year that we investigated partnering with third party developers to produce the game as a partnership but decided against outsourcing."[^ref-17]
+> "While we deeply love King's Quest here at Telltale, we can confirm that we are no longer working on the franchise. There was a time last year that we investigated partnering with third party developers to produce the game as a partnership but decided against outsourcing."[^ref-28][^ref-17]
 
-Activision then took the series to The Odd Gentlemen for the 2015 reboot.[^ref-6][^ref-8]
+Activision then took the series to The Odd Gentlemen for the 2015 reboot.[^ref-8]
 
 ---
 
@@ -185,7 +186,7 @@ Each official attempt took a fundamentally different approach to the series. Wil
 
 ### The 2015 Reboot
 
-In 2015, The Odd Gentlemen released [[2015 - King's Quest|King's Quest]] (also known as *Adventures of Graham*),[^ref-1] an episodic re-imagining published by Activision under the revived Sierra label.[^ref-6][^ref-8] The developers said it would not be a point-and-click game, but clarified that it was "very much an adventure game".[^ref-10]
+In 2015, The Odd Gentlemen released [[2015 - King's Quest|King's Quest]] (also known as *Adventures of Graham*),[^ref-1] an episodic re-imagining published by Activision under the revived Sierra label.[^ref-8] Sierra announced that the first chapter would be available in North America on July 28, 2015 for PS4, PS3 and PC, and a day later on Xbox.[^ref-6] Activision's MacLean Marshall said in 2014 that it was "not a point-and-click game", and Game Informer reported it would not be point-and-click "in the traditional sense"; The Odd Gentlemen clarified that it was "very much an adventure game".[^ref-10]
 
 The developers explicitly said this was **not** King's Quest IX. "The game is completely reimagined; it's not King's Quest IX or anything like that," said The Odd Gentlemen's Matt Korba. As one developer put it, quoted by the Omnipedia: "It's going to be hard to make a King's Quest IX because everyone's so attached. The directive was to do a reimagining anyway."[^ref-1]
 
@@ -195,7 +196,7 @@ The 2015 game was the next King's Quest actually published after KQ8, but its de
 
 Despite never receiving a traditional ninth installment, King's Quest is widely considered a classic series from the golden era of adventure games. It was largely responsible for building Sierra's reputation.[^ref-20] The original games (1984–1998) pioneered animation and pseudo-3D environments in graphic adventures.[^ref-20]
 
-The 2015 reboot received positive reviews[^ref-13][^ref-15] across its five-episode run, which ended in October 2016.[^ref-14]
+The 2015 reboot received positive reviews[^ref-13][^ref-15] across its five-chapter run, which concluded with Chapter 5 on October 25, 2016.[^ref-14][^ref-8] An optional Epilogue, listed for December 20, 2016, was included only in the Complete Collection edition.[^ref-8]
 
 ### Fan Projects
 
@@ -262,3 +263,6 @@ Much of what is known about these cancelled projects comes from fan community ef
 [^ref-24]: [Adventure Gamers – Telltale Games: Dave Grossman and Dave Felton interview (Emily Morganti, March 14, 2011; Wayback 2012)](https://web.archive.org/web/20120320054106/http://www.adventuregamers.com/article/id,1286) – design director Dave Grossman: "preserve those elements of peril, challenge, and yes, death, but also hopefully do something to address the frustration"
 [^ref-25]: [Phoenix Online Studios – The Silver Lining: Haunted Castle Experience Available Now and Episode 5 Coming in 2017 (November 10, 2016)](https://www.postudios.com/blog/the-silver-lining-haunted-castle-experience-available-now-and-episode-5-coming-in-2017/) – "we're finally at a point where we feel we can confidently promise it will be out next year"
 [^ref-26]: [Phoenix Online Studios – The Silver Lining Updates (January 31, 2019)](https://www.postudios.com/blog/the-silver-lining-updates/) – "No, this isn't a release date announcement"; Episode 5 still in development
+[^ref-27]: [Adventure Gamers – Telltale announces King's Quest revival and new partnerships (Emily Morganti, February 18, 2011; Wayback)](https://web.archive.org/web/20160303222716/http://www.adventuregamers.com/news/view/21058) – "Telltale has entered into an agreement with Activision, current owner of the rights to the classic Sierra On-Line adventure franchises, to create new episodic games based on these series. The first will be King's Quest."
+[^ref-28]: [Digital Trends – Activision is planning something for 'King's Quest' after recovering the rights from Telltale Games (Adam Rosenberg, April 3, 2013)](https://www.digitaltrends.com/gaming/activision-is-planning-something-for-kings-quest-franchise-rights-reportedly-recovered-from-telltale-games/) – word from senior VP of publishing Steve Allison that King's Quest is back in Activision's hands; Telltale's statement quoted in full
+[^ref-29]: [Adventure Gamers – Leaked pictures reveal cancelled King's Quest 9 (Marek Bronstring, January 24, 2008; Wayback)](https://web.archive.org/web/20101119115445/http://adventuregamers.com/blogitem.php?id=26) – 2001 Sierra management decision to reboot King's Quest, Space Quest and Leisure Suit Larry
