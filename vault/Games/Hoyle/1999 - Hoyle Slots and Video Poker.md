@@ -10,7 +10,7 @@ series: Hoyle Series
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: Hoyle Slots & Video Poker is a Hoyle-branded casino game from Sierra,
   first released in 1999 under the Sierra Attractions label, with slot machines,
   video poker machines and a bonus horse racing game.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle-series, sierra]
 ---
 # Hoyle Slots and Video Poker
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -168,7 +168,7 @@ According to Wikipedia, publication of the Hoyle Casino series moved from Sierra
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on GOG or Steam (checked 2026-11-12)
+- Not currently available on GOG or Steam
 - No known digital distribution currently available. Encore's *Hoyle Slots & Video Poker 3* is a different product[^ref-29]
 
 **Download / Preservation**
@@ -261,6 +261,6 @@ According to Wikipedia, publication of the Hoyle Casino series moved from Sierra
 [^ref-27]: [Redump – Hoyle Slots & Video Poker (USA, v1.0.0.0)](http://redump.org/disc/98584/) – original Windows disc, ring "S7076010 … VIDEO POKER W 95/98", volume dates 1999-02-22 and 1999-03-11, contents and demos
 [^ref-28]: [Redump – Hoyle Slots & Video Poker (USA, v1.0.0.1)](http://redump.org/disc/59827/) – PC/Mac hybrid, ring S7076011, volume dates 1999-11-08 and 2000-02-04, playable demos
 [^ref-29]: [Redump – Hoyle Slots & Video Poker 3 (USA, Encore)](http://redump.org/disc/10785/) – Encore edition, barcode 7 05381 33026 4, volume date 2005-06-28
-[^ref-30]: [MobyGames – Hoyle Slots & Video Poker releases and specs](https://www.mobygames.com/game/79577/hoyle-slots-video-poker/releases/) – read via the MobyGames API: UK release 2000, Sierra On-Line, EAN 3348542114265, Windows 95, Pentium, 16 MB RAM, 2X CD-ROM, 256 colours, 640×480
+[^ref-30]: [MobyGames – Hoyle Slots & Video Poker releases and specs](https://www.mobygames.com/game/79577/hoyle-slots-video-poker/releases/) – UK release 2000, Sierra On-Line, EAN 3348542114265, Windows 95, Pentium, 16 MB RAM, 2X CD-ROM, 256 colours, 640×480
 [^ref-31]: [Sierra Chest – Hoyle Slots & Video Poker (1999) (Wayback, 20 Apr 2023)](https://web.archive.org/web/20230420023444/https://www.sierrachest.com/index.php?a=games&id=821&title=hoyle-slots-video-poker&fld=general) – first release 1999-01-01, publisher Sierra Attractions, platforms IBM PC and Macintosh, group Hoyle Series
 [^ref-32]: [Macintosh Repository – Hoyle Slots & Video Poker](https://www.macintoshrepository.org/65159-hoyle-slots-video-poker) – year 1999, author Sierra, hybrid Mac/PC archives, PowerPC, Mac OS 7.5 up to 9.2
