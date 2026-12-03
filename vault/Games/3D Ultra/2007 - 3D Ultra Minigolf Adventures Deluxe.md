@@ -10,7 +10,7 @@ series: 3-D Ultra Minigolf
 engine: null
 protagonist: Hector, Rosie, Joe, or Kate (player-selected)
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: '*3D Ultra Minigolf Adventures Deluxe* is an arcade-style miniature golf
   game developed by Wanako Games and published by Activision, released on July 23,
   2009 for Windows PC via Steam, combining the 2006 game with its Lost Island expansion.'
@@ -19,7 +19,7 @@ last_modified: 2026-03-15T15:49:44-07:00
 ---
 # 3D Ultra Minigolf Adventures Deluxe
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -27,13 +27,13 @@ last_modified: 2026-03-15T15:49:44-07:00
 
 The hole count is reported differently by different sources. The Steam store text and Kotaku describe 36 holes across three themes (Classic Carnival, Old West and Outer Space)[^ref-16][^ref-7], while Sierra Chest lists those 36 holes plus 18 from the Lost Island expansion, totaling 54[^ref-20]. Demo disks sold for one dollar apiece at Taco Bell restaurants from May 24 to June 27, 2007 each previewed four holes of one of the game's themes[^ref-19]. Players can choose from four playable characters, each featuring distinctive personalities and animations, and compete in matches for up to four players[^ref-7][^ref-12]. The game features carefully crafted 3D courses with sweeping panoramic views, mind-bending course designs, elevated greens, bunkers, bridges, and water hazards among other creative obstacles[^ref-7].
 
-What sets *3D Ultra Minigolf Adventures Deluxe* apart from typical minigolf games is its creative game additions, including over-the-top power-ups and imaginative traps that keep gameplay exciting and unpredictable[^ref-7]. The game also includes a customizable course editor, allowing players to build their own course designs by mixing and matching combinations of tees, straights, corners, cups, junctions, and ramps[^ref-7]. On Steam the game holds a "Mostly Positive" rating, with 70% of its 117 user reviews positive as of October 2026[^ref-16].
+What sets *3D Ultra Minigolf Adventures Deluxe* apart from typical minigolf games is its creative game additions, including over-the-top power-ups and imaginative traps that keep gameplay exciting and unpredictable[^ref-7]. The game also includes a customizable course editor, allowing players to build their own course designs by mixing and matching combinations of tees, straights, corners, cups, junctions, and ramps[^ref-7]. On Steam the game holds a "Mostly Positive" rating, with 71% of its 118 user reviews positive as of December 2026[^ref-16].
 
 > [!info]- Game Info
 > **Developer:** Wanako Games[^ref-1]
 > **Publisher:** [[Activision]] (PC), Vivendi Universal Games/Sierra On-Line (original release)[^ref-1][^ref-5][^ref-22]
 > **Platforms:** Windows PC[^ref-1][^ref-21]
-> **Release Year:** 2009 (Steam release of the Deluxe edition)[^ref-1][^ref-21]; the Deluxe name first appeared on 2007 Taco Bell demo disks[^ref-19]
+> **Release Year:** 2009 (Steam release of the Deluxe edition)[^ref-1][^ref-21]; Sierra Chest lists 2007 Taco Bell demo disks under the Deluxe title[^ref-19]
 > **Series:** 3-D Ultra Minigolf Series
 > **Protagonist:** Player-selected character (Hector, Rosie, Joe, or Kate)
 > **Sierra Lineage:** Post-Sierra
@@ -50,7 +50,7 @@ The Lost Island expansion adds a fourth theme, featuring courses named Whale Of 
 
 ### Interface and Controls
 
-The game offers two different control schemes for setting up shots and putting the ball, allowing players to choose their preferred method of play[^ref-19]. Players can control the direction and power of their shots, with the game featuring sweeping, panoramic views of each hole to help plan strategies[^ref-7]. The interface supports both single-player and local multiplayer modes for up to four players[^ref-7].
+The game offers two different control schemes for setting up shots and putting the ball, allowing players to choose their preferred method of play[^ref-19]. Players can control the direction and power of their shots, with the game featuring sweeping, panoramic views of each hole to help plan strategies[^ref-7]. The game offers a single-player mode and a multi-player mode for up to four players[^ref-7].
 
 The Steam version supports Windows PC with single-player functionality and family sharing features[^ref-2]. The Xbox 360 version of *3D Ultra Minigolf Adventures* was released on Xbox Live Arcade on April 18, 2007[^ref-24]; its current Xbox store listing supports multiple languages including English, Chinese, Danish, Dutch, Finnish, French, German, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, and Turkish[^ref-9].
 
@@ -81,14 +81,14 @@ No press reviews of the 2009 Steam Deluxe edition itself were found. Critics rev
 
 ### Modern Assessment
 
-On Steam the Deluxe release holds a "Mostly Positive" rating, with 70% of its 117 user reviews positive as of October 2026[^ref-16].
+On Steam the Deluxe release holds a "Mostly Positive" rating, with 71% of its 118 user reviews positive as of December 2026[^ref-16].
 
-Steam user reviews indicate satisfaction with the game's content delivery, with one forum user confirming that the Lost Island expansion is included in the Deluxe package, addressing a common question among potential buyers[^ref-13]. Community discussions have expressed interest in potential sequels, with players asking about the possibility of *Minigolf 2* coming to Steam[^ref-12].
+In a January 2014 post on the Steam discussion forum, one user answering a question about the Lost Island expansion wrote that it is included in the Deluxe package[^ref-13]. Community discussions have expressed interest in potential sequels, with players asking about the possibility of *Minigolf 2* coming to Steam[^ref-12].
 
 The game is listed in gaming databases and tracking services such as Cybersouls[^ref-14].
 
 **Aggregate Scores:**
-- **Steam:** 70% positive (117 user reviews, October 2026)[^ref-16]
+- **Steam:** 71% positive (118 user reviews, December 2026)[^ref-16]
 
 ## Development
 
@@ -100,7 +100,7 @@ The development history of *3D Ultra Minigolf Adventures Deluxe* traces back to 
 
 ### Production
 
-Wanako Games, a Chilean developer[^ref-23], eventually completed development of the title, releasing it as *3D Ultra Minigolf Adventures* on December 20, 2006 for Windows PC and April 18, 2007 for Xbox 360[^ref-3][^ref-24]. The majority of the original *Minigolf Maniacs* content was preserved in the final product, with graphical tweaks to existing holes, replacement of the original animal characters with human players, and additional hole designs[^ref-20].
+Wanako Games, a Chilean developer[^ref-23] founded in 2002, was acquired by Vivendi Games in February 2007 and ended up under Artificial Mind and Movement in December 2008[^ref-27]. The studio eventually completed development of the title, releasing it as *3D Ultra Minigolf Adventures* on December 20, 2006 for Windows PC and April 18, 2007 for Xbox 360[^ref-3][^ref-24]. The majority of the original *Minigolf Maniacs* content was preserved in the final product, with graphical tweaks to existing holes, replacement of the original animal characters with human players, and additional hole designs[^ref-20].
 
 The original unfinished *Minigolf Maniacs* has since received a fan completion in collaboration with the original Dynamix developers, released as freeware in 2007[^ref-3]. The *Lost Island* expansion pack was released for Xbox Live on July 25, 2007, adding an 18-hole course[^ref-24].
 
@@ -114,7 +114,7 @@ The original unfinished *Minigolf Maniacs* has since received a fan completion i
 
 The game features fully 3D-rendered courses with dynamic camera angles providing sweeping panoramic views of each hole[^ref-7]. The physics engine handles ball movement, bounces, and interactions with various course elements including power-ups, obstacles, and environmental features[^ref-5].
 
-The course editor represents a significant technical feature, allowing players to construct custom holes using a variety of components including tees, straights, corners, cups, junctions, and ramps[^ref-7]. The multiplayer system supports up to four simultaneous players in local multiplayer mode[^ref-7].
+The course editor represents a significant technical feature, allowing players to construct custom holes using a variety of components including tees, straights, corners, cups, junctions, and ramps[^ref-7]. The game's multi-player mode supports up to four players[^ref-7].
 
 ### Technical Specifications
 
@@ -144,7 +144,7 @@ The course editor represents a significant technical feature, allowing players t
 
 ### Promotional Materials
 
-From May 24 until June 27, 2007, Taco Bell restaurants distributed four different demo disks of *3D Ultra Minigolf Adventures Deluxe*, each covering four holes of one of the full game's themes[^ref-19]. The demo disks could be purchased separately from a kids meal for one dollar apiece and also included a Freestyle Street Basketball preview and various kids puzzles including a simplified Sudoku puzzle[^ref-19].
+From May 24 until June 27, 2007, Taco Bell restaurants distributed four different demo disks of *3D Ultra Minigolf Adventures*, which Sierra Chest lists under its Deluxe entry, each covering four holes of one of the full game's themes[^ref-19]. The demo disks could be purchased separately from a kids meal for one dollar apiece and also included a Freestyle Street Basketball preview and various kids puzzles including a simplified Sudoku puzzle[^ref-19].
 
 The four demo disk variants were:
 - **Wild West Demo Disk:** Graveyard Shift, Prairie Dogs, Dead Man's Creek, Tipi Camp
@@ -219,7 +219,7 @@ The game has a listing on GOG's Dreamlist from users hoping to see the title add
 ## References
 
 [^ref-1]: [SteamDB – 3D Ultra Minigolf Adventures Deluxe](https://steamdb.info/app/10140/) – release date, developer, publisher, app details
-[^ref-2]: [Raijin.gg – 3D Ultra Minigolf Adventures Reviews](https://raijin.gg/app/10140/3D_Ultra_Minigolf_Adventures_Deluxe/reviews) – estimated units sold and wishlists (third-party estimates, read November 11, 2026), Steam release date
+[^ref-2]: [Raijin.gg – 3D Ultra Minigolf Adventures Reviews](https://raijin.gg/app/10140/3D_Ultra_Minigolf_Adventures_Deluxe/reviews) – estimated units sold and wishlists (third-party estimates, as of November 11, 2026), Steam release date
 [^ref-3]: [Wikipedia – 3D Ultra Minigolf (game series)](https://en.wikipedia.org/wiki/3D_Ultra_Minigolf_(game_series)) – series history, development, releases, GameSpot review
 [^ref-4]: [Dynamix Fandom Wiki – 3-D Ultra (series)](https://dynamix.fandom.com/wiki/3-D_Ultra_(series)) – series games list, compilations, release dates
 [^ref-5]: [Sierra Chest – 3D Ultra Minigolf Adventures Deluxe: Walkthrough](https://sierrachest.com/index.php?a=games&id=344&title=minigolf-adventures-deluxe&fld=walkthrough&pid=102) – gameplay mechanics, hole strategies, puzzle details; Space theme holes 25-36 (Teleporter, Laseriffic, Pinball, Planetoid, Two Planets, Rocket Man, Pistons, Tubular, Turntables, Space Station, Galactic Maze, Space Bar)
@@ -230,7 +230,7 @@ The game has a listing on GOG's Dreamlist from users hoping to see the title add
 [^ref-13]: [Steam Community Discussions – Lost Island Expansion?](https://steamcommunity.com/app/10140/discussions/0/648814844423043714/) – confirmation of Lost Island inclusion
 [^ref-14]: [Cybersouls.io – 3D Ultra Minigolf Adventures Deluxe](https://cybersouls.io/en/games/3d-ultra-minigolf-adventures-deluxe) – release date, platform information
 [^ref-15]: [MyAbandonware – 3D Ultra Minigolf Deluxe](https://www.myabandonware.com/game/3-d-ultra-minigolf-deluxe-duw) – 1998 version details, alternate titles, technical specs
-[^ref-16]: [Steam Store – 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/3D_Ultra_Minigolf_Adventures/) – Steam release date, developer, publisher, price, minimum system requirements and supported language; user review score (70% of 117, read October 27, 2026)
+[^ref-16]: [Steam Store – 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/3D_Ultra_Minigolf_Adventures/) – Steam release date, developer, publisher, price, minimum system requirements and supported language; user review score (71% of 118)
 [^ref-17]: [Sierra Gamers – 3D Ultra](https://www.sierragamers.com/3d-ultra/) – series game list, release years
 [^ref-19]: [Sierra Chest – 3D Ultra Minigolf Adventures Deluxe: Demos](https://sierrachest.com/index.php?a=games&id=344&title=minigolf-adventures-deluxe&fld=demos) – Taco Bell demo promotion, hole names, demo features
 [^ref-20]: [Sierra Chest – 3D Ultra Minigolf Adventures Deluxe: General](http://web.archive.org/web/20250311183537/https://sierrachest.com/index.php?a=games&id=344&title=minigolf-adventures-deluxe&fld=general) – Wayback Machine copy, March 11, 2025; 54-hole content, Minigolf Maniacs origins, engine listed as unknown
@@ -238,5 +238,6 @@ The game has a listing on GOG's Dreamlist from users hoping to see the title add
 [^ref-22]: [LaunchBox Games Database – 3D Ultra Minigolf Adventures Deluxe](https://gamesdb.launchbox-app.com/games/details/115898-3d-ultra-minigolf-adventures-deluxe) — community-curated metadata; publisher Activision Publishing, platform Windows
 [^ref-23]: [Behaviour Interactive Chile Ltda. (formerly Wanako Games) – MobyGames](https://www.mobygames.com/company/9116/behaviour-interactive-chile-ltda/) — developer company history; founded as Wanako Games in 2002
 [^ref-24]: [Wikipedia – 3D Ultra Minigolf Adventures](https://en.wikipedia.org/wiki/3D_Ultra_Minigolf_Adventures) — Xbox 360 release April 18, 2007; Lost Island expansion added for Xbox Live July 25, 2007
-[^ref-25]: [MobyGames – 3D Ultra Mini Golf Adventures 2](https://www.mobygames.com/game/53716/3d-ultra-mini-golf-adventures-2/) – Xbox 360 release 2010-10-27, PlayStation 3 release 2010-11-16 (read via the MobyGames API)
+[^ref-25]: [MobyGames – 3D Ultra Mini Golf Adventures 2](https://www.mobygames.com/game/53716/3d-ultra-mini-golf-adventures-2/) – Xbox 360 release 2010-10-27, PlayStation 3 release 2010-11-16
 [^ref-26]: [Xbox Wire – Arcade: 3D Ultra MiniGolf Adventures 2 (October 27, 2010)](https://news.xbox.com/en-us/2010/10/27/arcade-3d-ultra-minigolf-adventures-2/) – Microsoft's Xbox 360 launch listing dated October 27, 2010
+[^ref-27]: [Wikipedia – Behaviour Santiago](https://en.wikipedia.org/wiki/Behaviour_Santiago) – Wanako Games founded 2002; acquired by Vivendi Games February 2007; under Artificial Mind and Movement December 2008
