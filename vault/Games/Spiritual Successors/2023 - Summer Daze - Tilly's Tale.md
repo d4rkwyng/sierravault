@@ -3,14 +3,14 @@ title: 'Summer Daze: Tilly''s Tale'
 release_year: 2023
 developer: Transolar Games
 designer: [Lori Ann Cole, Corey Cole]
-publisher: Transolar Games
+publisher: [Transolar Games, Silesia Games]
 genre: Visual Novel
 platforms: [Windows, macOS, Linux, Nintendo Switch]
 series: Hero-U
 engine: Unity and Ink
 protagonist: Tilly Appleberry
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-17'
+last_updated: '2026-12-03'
 composer: [Brandon Blume, Paul Korman, Ryan Grogan]
 description: '*Summer Daze: Tilly''s Tale* is a visual novel set at Hero University,
   designed by Lori Ann Cole and Corey Cole and released by Transolar Games on March
@@ -19,7 +19,7 @@ tags: [2020s, coles, hero-u, sierra]
 ---
 # Summer Daze: Tilly's Tale
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 
 ## Overview
@@ -105,7 +105,7 @@ The project was originally conceived as *Summer Daze at Hero-U*, featuring two p
 
 ### Production
 
-The Kickstarter campaign launched in 2019 and was successfully funded on November 6, 2019, with 1,639 backers pledging $106,155 USD[^ref-7]. The Coles chose the visual novel format because it allowed them to create a quality experience "with fixed sets and minimal animation" while keeping their development budget "slightly more reasonable"[^ref-17].
+The Kickstarter campaign ran from October 1 to November 5, 2019, and was successfully funded, with 1,639 backers pledging $106,155 USD[^ref-7][^ref-25]. The Coles chose the visual novel format because it allowed them to create a quality experience "with fixed sets and minimal animation" while keeping their development budget "slightly more reasonable"[^ref-17].
 
 Choicest Games' reviewer gave the development time as four years[^ref-8], while Corey Cole's September 2026 BackerKit update says Tilly's Tale took "another three years" after the more than five years spent on *Hero-U: Rogue to Redemption*[^ref-24]. The Coles say Lori finished writing the game in under a year[^ref-20]. In January 2022 the game was announced for a March 31, 2022 release[^ref-7], but it did not ship until March 28, 2023[^ref-1]. Cole wrote that the original schedule was "close to accurate until we decided to add professional voiceovers"[^ref-24]. Choicest Games' reviewer noted that many studios struggled with development during COVID-19[^ref-8]. Voice acting management was handled by Dave Gilbert of Wadjet Eye Games, ensuring professional quality across the fully voiced cast[^ref-8].
 
@@ -273,3 +273,4 @@ Jimmy Maher of The Digital Antiquarian, writing about the Coles' return to game-
 [^ref-22]: [Wikipedia – Hero-U: Rogue to Redemption](https://en.wikipedia.org/wiki/Hero-U:_Rogue_to_Redemption) – commercial release July 10, 2018; total budget exceeded $1 million as of April 2018
 [^ref-23]: [Steam Community – Summer Daze: Tilly's Tale user reviews](https://steamcommunity.com/app/1139490/reviews/) – one reviewer completed the game in roughly 2 hours, as of November 6, 2026
 [^ref-24]: [BackerKit – Summer Daze at Hero-U project updates](https://summerdaze.backerkit.com/hosted_preorders/project_updates) – Corey Cole, "What We Did Last Summer... and What We're Doing for Next Summer", September 16, 2026; Ifeyo's Adventure timing, three games, Sami as a Corgi, development time, team size, endgame update, voiceovers
+[^ref-25]: [Kickstarter – Summer Daze at Hero-U (Wayback Machine, December 2019)](https://web.archive.org/web/20191216093500/https://www.kickstarter.com/projects/transolargames/summer-daze-at-hero-u/) – funding period Oct 1 – Nov 5, 2019; 1,639 backers
