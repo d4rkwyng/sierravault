@@ -5,11 +5,11 @@ birth_year: 1955
 death_year: null
 notable_games: ["Quest for Glory series", "Castle of Dr. Brain", "Hero-U: Rogue to Redemption"]
 companies: ["Sierra On-Line", "FAR Productions", "Transolar Games"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 ---
 # Corey Cole
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -114,7 +114,7 @@ Summing up their Sierra years in 2024, the Coles wrote: "Every game was an adven
 
 ## References
 
-[^ref-1]: [Adventure Game Fan Fair - Corey Cole](https://adventuregamefanfair.com/guests/corey-cole/) — guest blurb: the Coles went from D&D to designing role-playing adventures for Sierra; Quest for Glory, Castle of Dr. Brain, Hero-U
+[^ref-1]: [Adventure Game Fan Fair - Corey Cole (Wayback Machine, February 2025)](https://web.archive.org/web/20250219222717/https://adventuregamefanfair.com/guests/corey-cole/) — guest blurb: the Coles went from D&D to designing role-playing adventures for Sierra; Quest for Glory, Castle of Dr. Brain, Hero-U
 [^ref-2]: [Patreon - Our First Years (Corey and Lori Cole, January 27, 2024)](https://www.patreon.com/posts/our-first-years-97270318) — the Coles' own account: Atari ST hire at 40% less pay, lead programmer offer, practice-makes-perfect, 100,000 copies in first month, music remark, "Every game was an adventure"
 [^ref-3]: [Quest for Glory Fandom - Corey Cole](https://questforglory.fandom.com/wiki/Corey_Cole) — fan wiki: educational group and Dr. Brain sequels, co-designer-only credit on QFG III, QFG IV as full-time designer/writer, FAR Productions, 1997 return
 [^ref-5]: [Classic Let's Play - Interview with Lori Ann and Corey Cole (conducted by email April 2008; posted May 5, 2008)](http://classiclp.blogspot.com/2008/05/interview-with-lori-ann-and-corey-cole.html) — Q&A: John Rhys-Davies, Hero's Quest name change, "sandbox", Lori's 95% of dialogue
@@ -130,8 +130,8 @@ Summing up their Sierra years in 2024, the Coles wrote: "Every game was an adven
 [^ref-19]: [Hardcore Gaming 101 - Interview with Corey Cole (Kurt Kalata, July 31, 2017)](http://www.hardcoregaming101.net/interview-with-corey-cole/) — QFG IV CD version and John Rhys-Davies as narrator
 [^ref-20]: [Hero-U: Rogue to Redemption (Transolar Games)](https://www.hero-u.com/RtR/) — release date July 9, 2018; three-year development; Corey Cole as Transolar president, designer and producer
 [^ref-21]: [Computer Gaming World #74 (September 1990), "Game of the Year Awards", p. 70](https://archive.org/details/Computer_Gaming_World_Issue_74) — period scan: "Sierra for Hero's Quest— Lori Ann and Corey Cole (designers)"; "the WINNER of CGW's Adventure Game of the Year is; Sierra for Hero's Quest"
-[^ref-22]: [MobyGames - Hoyle Casino (Game Boy Color, 2000)](https://www.mobygames.com/game/43644/hoyle-casino/) — read via the MobyGames API: developed by Pulsar Interactive, published by Sierra On-Line, October 2000
-[^ref-23]: [MobyGames - Barbie: Fashion Pack Games (Game Boy Color, 2000)](https://www.mobygames.com/game/173410/barbie-fashion-pack-games/) — read via the MobyGames API: developed by Pulsar Interactive, published by Mattel Interactive
+[^ref-22]: [MobyGames - Hoyle Casino (Game Boy Color, 2000)](https://www.mobygames.com/game/43644/hoyle-casino/) — developed by Pulsar Interactive, published by Sierra On-Line, October 2000
+[^ref-23]: [MobyGames - Barbie: Fashion Pack Games (Game Boy Color, 2000)](https://www.mobygames.com/game/173410/barbie-fashion-pack-games/) — developed by Pulsar Interactive, published by Mattel Interactive
 [^ref-24]: [InterAction #17 (Spring 1993), Hoyle Classic Card Games feature by Kurt Busch](https://archive.org/details/inter-action-issue-17-spring-1993) — period scan: Richard Aronson "recruited fellow programmer and Bridge champ Corey Cole" to help design a Bridge strategy for the VGA revision of Hoyle 1
 [^ref-25]: [DekuDeals - Hero-U: Rogue to Redemption](https://www.dekudeals.com/items/hero-u-rogue-to-redemption) – developer Transolar Games, publisher Silesia Games; Switch February 9, 2021; PS4 and PS5 April 24, 2025
 [^ref-26]: [PlayStation Store - Hero-U: Rogue to Redemption (PS4)](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048) – publisher Silesia Games Sp. z o.o.; April 24, 2025; "© Transolar Games. Licensed by Silesia Games Sp. z o.o."
