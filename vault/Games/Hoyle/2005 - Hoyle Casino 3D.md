@@ -10,14 +10,14 @@ series: Hoyle Casino
 engine: RenderWare
 protagonist: Player-created avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: Hoyle Casino 3D is a Windows casino game with a fully rendered 3D casino,
   released in the US by Encore Software on January 3, 2005.
 tags: [2000s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 3D
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -159,7 +159,7 @@ Hoyle Casino 3D sits at the handover of the Hoyle brand from Vivendi/Sierra to E
 
 ## Purchase
 
-- Not currently sold on GOG or Steam (checked 2026-11-11)
+- Not currently sold on GOG or Steam
 
 ## Downloads
 
