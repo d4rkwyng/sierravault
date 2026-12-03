@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: Proprietary Dynamix 3D engine
 protagonist: Ski Racer (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: '**Front Page Sports: Ski Racing** is a 1997 skiing simulation game developed
   by Dynamix and published by Sierra On-Line, simulating four World Cup alpine
   skiing events.'
@@ -18,11 +18,11 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports: Ski Racing
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
-**Front Page Sports: Ski Racing** is a 1997 skiing simulation game developed by Dynamix and published by Sierra On-Line[^ref-1][^ref-5] for Windows 95, selling for $49.95 in early 1998[^ref-8][^ref-26]. GameSpot lists its first release as November 30, 1997[^ref-10], while the Sierra Chest gives December 10, 1997[^ref-6]. The game simulates the four World Cup skiing variants: Slalom, Giant Slalom, Super Giant Slalom and Downhill, focusing on realistic gameplay rather than arcade-style action[^ref-2]. Sierra enlisted world champion skier Picabo Street to help with the game[^ref-13]; she is credited as "The Star" of its video production and appears in video tips throughout[^ref-25][^ref-7]. MobyGames also lists the game under the German title "DSF Ski" and the French title "Sierra Sports Ski Racing"[^ref-5].
+**Front Page Sports: Ski Racing** is a 1997 skiing simulation game developed by Dynamix and published by Sierra On-Line[^ref-1][^ref-5] for Windows 95[^ref-26]. Computer Gaming World listed its price as $54.95[^ref-23], and the Los Angeles Times gave $49.95 in early 1998[^ref-8]. GameSpot lists its first release as November 30, 1997[^ref-10], while the Sierra Chest gives December 10, 1997[^ref-6]. The game simulates the four World Cup skiing variants: Slalom, Giant Slalom, Super Giant Slalom and Downhill, focusing on realistic gameplay rather than arcade-style action[^ref-2]. Sierra enlisted world champion skier Picabo Street to help with the game[^ref-13]; she is credited as "The Star" of its video production and appears in video tips throughout[^ref-25][^ref-7]. MobyGames also lists the game under the German title "DSF Ski" and the French title "Sierra Sports Ski Racing"[^ref-5].
 
 Unlike the snowboarding games popular on console systems at the time, Front Page Sports: Ski Racing was designed as "a racing simulation through and through"[^ref-4]. The game features six courses based on real-world locations: Whistler, Aspen Mountain, Vail, Mt. Bachelor, Val d'Isère and Garmisch[^ref-7]. Players can compete in single races, multiple events at one resort, or an entire season on all six mountains[^ref-3].
 
@@ -71,8 +71,8 @@ The game also includes tricks such as daffies, back-scratchers, helicopters and 
 |-------------|-------|-------|
 | GameSpot | 8/10 | "Great" rating, praised graphics and sound[^ref-10] |
 | Gamezilla | 75% | "Graphically one of the best sports sims available" (if it runs on your system)[^ref-7] |
-| PC Player | 62% | German magazine[^ref-1] |
-| PC Joker | 33% | German magazine[^ref-1][^ref-29] |
+| PC Player | 62% | German magazine; reviewed the US import, noting the German edition was due as *DSF Ski*[^ref-1][^ref-31] |
+| PC Joker | 33% | German magazine; listed as *DSF Ski*[^ref-1][^ref-29] |
 | GameStar | 28% | German magazine; "Kaufen Sie sich lieber einen Skipass"[^ref-1][^ref-27] |
 | Computer Gaming World | 2/5 | "Moderately fun arcade racing game"[^ref-1][^ref-23] |
 | Computer Games Magazine | 2/5 | "Mildly entertaining game"[^ref-1][^ref-13] |
@@ -130,7 +130,7 @@ Gamezilla listed the system requirements as a Pentium 90, 16 MB RAM, 4X CD-ROM d
 
 ## Legacy
 
-According to Wikipedia, the game was later repackaged by publisher Sierra Sports as simply *Ski Racing*[^ref-1]. It was followed by [[1998 - Sierra Sports Skiing 1999 Edition]] (*Skiing, 1999 Edition*)[^ref-1][^ref-24], and its German edition is covered at [[1999 - Front Page Sports - Ski Racing 99]][^ref-30].
+According to Wikipedia, the game was later repackaged by publisher Sierra Sports as simply *Ski Racing*[^ref-1]. It was followed by [[1998 - Sierra Sports Skiing 1999 Edition]] (*Skiing, 1999 Edition*)[^ref-1], and its German edition is covered at [[1999 - Front Page Sports - Ski Racing 99]][^ref-30].
 
 The game filled a niche in PC gaming, as "skiing games are something of a rarity on the PC"[^ref-13]. It is preserved on the Internet Archive[^ref-2] and catalogued in databases such as IGDB[^ref-18].
 
@@ -186,4 +186,5 @@ The game filled a niche in PC gaming, as "skiing games are something of a rarity
 [^ref-27]: [GameStar, May 1998 (issue 8), p. 102 – DSF Ski Racing review, full text (Internet Archive)](https://archive.org/download/GameStar.N008.1998.05/GameStar.N008.1998.05-gamestar_djvu.txt) – German version reviewed as "DSF Ski Racing"; score 28; "Kaufen Sie sich lieber einen Skipass."
 [^ref-28]: [Sierra Sports – "Mt. Dynamix" patch page (Wayback, 6 Dec 1998)](https://web.archive.org/web/19981206053704/http://www.sierrasports.com/mt-dynamix.html) – "This patch will upgrade registered owners of Ski Racing to version 1.2. This patch includes Mt. Dynamix, 3DFX Rush support, and numerous fixes."
 [^ref-29]: [PC Joker 3/99 (archive.org full text)](https://archive.org/details/PCJoker0399) – review index: "DSF Ski" 5/98 Sport 33%
-[^ref-30]: [MobyGames – Front Page Sports: Ski Racing '99](https://www.mobygames.com/game/243406/front-page-sports-ski-racing-99/) – 1999 German release (DSF Ski '99: Extreme Edition) (read via the MobyGames API)
+[^ref-30]: [MobyGames – Front Page Sports: Ski Racing '99](https://www.mobygames.com/game/243406/front-page-sports-ski-racing-99/) – 1999 German release (DSF Ski '99: Extreme Edition)
+[^ref-31]: [PC Player, April 1998, p. 102 – "Ski Racing (DSF Ski)" review by Heinrich Lenhardt, full text (Internet Archive)](https://archive.org/download/PC-Player-German-Magazine-1998-04/PC-Player-1998-04_djvu.txt) – tested the US import; German edition due as »DSF Ski«
