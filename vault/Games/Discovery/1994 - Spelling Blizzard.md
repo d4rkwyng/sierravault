@@ -10,7 +10,7 @@ series: Spelling Tricks
 engine: Unknown
 protagonist: Wali
 sierra_lineage: Sierra Label (Bright Star)
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 composer: [Gordon van Ekström]
 description: Spelling Blizzard is an educational adventure game developed by Bright
   Star Technology and published by Sierra On-Line in 1994 for Windows 3.x and Macintosh,
@@ -20,7 +20,7 @@ tags: [1990s, educational, sierra, spelling-tricks]
 ---
 # Spelling Blizzard
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -47,7 +47,7 @@ In the Arctic, the Mighty Spelling River has flooded its banks, threatening the 
 
 Players take the role of Wali, Yobi's young protégé, who must paddle 100 miles upstream on Yobi's raft to discover the cause of the flood[^ref-30][^ref-31]. Along the way Wali meets animals, ice, fire tricksters, glaciers and "the dreaded abominable snowman"[^ref-31]. Yobi is accompanied by his parrot Crackers, who wears a scarf and earmuffs against the arctic cold[^ref-10].
 
-Yobi acts as the player's animated coach, giving phonics clues and "MagicSpells" — mnemonics to help remember how to spell each tricky word[^ref-31]. TV Tropes notes that Yobi speaks largely in proverbs, such as "To spell a single word correctly is to avoid many mistakes"[^ref-12]. When the player is caught by an enemy, Yobi says "Let's try that one again" before restarting the level[^ref-10].
+Yobi acts as the player's animated coach, giving phonics clues and "MagicSpells" — mnemonics to help remember how to spell each tricky word[^ref-31]. TV Tropes notes that across the series Yobi speaks largely in proverbs, such as "To spell a single word correctly is to avoid many mistakes"[^ref-12]. When the player is caught by an enemy, Yobi says "Let's try that one again" before restarting the level[^ref-10].
 
 At the end of the river, Wali discovers why it is flooding; according to TV Tropes, a giant heater at the top of the mountain is melting the ice, and unplugging it lets the water refreeze[^ref-12][^ref-31].
 
@@ -148,7 +148,7 @@ Macintosh Repository lists its Mac disk images as compatible with System 6.x thr
 | — | 1994 | Windows 3.x | Initial release[^ref-1][^ref-2] |
 | — | 1994 | Macintosh | Initial release[^ref-1][^ref-2] |
 
-MobyGames, GameFAQs and MacUser's December 1994 issue support a 1994 release[^ref-1][^ref-2][^ref-32]. Sierra Chest lists the first release as 1993[^ref-30], and Macintosh Repository gives the year of its Mac disc image as 1993[^ref-17]. Electronics Boutique's December 1993 catalog listed Bright Star's "Advanced Spelling Tricks", "a spelling game for children between 9 and 12", so the game was on sale in retail under that title before the 1994 Sierra release[^ref-37].
+MobyGames, GameFAQs and MacUser's December 1994 issue support a 1994 release[^ref-1][^ref-2][^ref-32]. Sierra Chest lists the first release as 1993[^ref-30], and Macintosh Repository gives the year of its Mac disc image as 1993[^ref-17]. Electronics Boutique's December 1993 catalog listed Bright Star's "Advanced Spelling Tricks", "a spelling game for children between 9 and 12", so the game was listed for sale under that title in December 1993[^ref-37].
 
 ### Easter Eggs and Trivia
 
@@ -162,7 +162,7 @@ MobyGames, GameFAQs and MacUser's December 1994 issue support a 1994 release[^re
 
 ### Sierra and Bright Star
 
-Spelling Blizzard came out of Sierra's run of acquisitions between 1992 and 1995, which brought in Bright Star Technology (1992), Coktel Vision (1993) and Impressions Games (1995)[^ref-25]. Wikipedia describes Bright Star as "a cornerstone of Sierra's educational games department"[^ref-22].
+Spelling Blizzard came out of Sierra's acquisitions, which from 1990 included Bright Star Technology (1992), Coktel Vision (1993) and Impressions Games (1995)[^ref-25]. Wikipedia describes Bright Star as "a cornerstone of Sierra's educational games department"[^ref-22].
 
 The game was aimed at children ages 9 to 12 and designed to strengthen reading, spelling, and logic skills[^ref-30].
 
@@ -217,8 +217,8 @@ Spelling Blizzard belongs to the educational line Sierra gained when it acquired
 [^ref-26]: [GOG Dreamlist – Spelling Blizzard](https://www.gog.com/dreamlist/game/spelling-blizzard-1994) – Dreamlist request entry (not on sale)
 [^ref-29]: [Sierra Chest – Spelling Blizzard Walkthrough](https://sierrachest.com/index.php?a=games&id=563&title=spelling-blizzard&fld=walkthrough) – story overview, map and puzzle mechanics
 [^ref-30]: [Sierra Chest – Spelling Blizzard General](https://sierrachest.com/index.php?a=games&id=563&title=spelling-blizzard&fld=general) – story, Wali, ages 9 to 12, Talking Tutor series, engine "Unknown/unnamed", first release listed as 1993
-[^ref-31]: [Spelling Blizzard manual (PDF on the game disc, via Internet Archive)](https://archive.org/download/spelling-blizzard/Spelling%20Blizzard%20%281996%29%28Sierra%29%5BMac-PC%5D.iso/DOCO%2FSPBLIZRD.PDF) – story, controls, obstacles, spell down, system requirements, credits line
-[^ref-32]: [MacUser, December 1994, p. 99 (Internet Archive)](https://archive.org/details/eu_Macuser-1994-12_OCR) – children's software capsule listing Sierra On-Line, ages 9–12, $49.95, and the quoted verdict (OCR text checked against the scan's djvu text)
+[^ref-31]: [Spelling Blizzard manual (PDF on the game disc, via Internet Archive)](https://archive.org/download/spelling-blizzard/Spelling%20Blizzard%20%281996%29%28Sierra%29%5BMac-PC%5D.iso/DOCO%2FSPBLIZRD.PDF) – story, controls, obstacles, spell down, system requirements, credits line; the manual itself is undated, and the Internet Archive item dates the disc image 1996
+[^ref-32]: [MacUser, December 1994, p. 99 (Internet Archive)](https://archive.org/details/eu_Macuser-1994-12_OCR) – children's software capsule listing Sierra On-Line, ages 9–12, $49.95, and the quoted verdict
 [^ref-33]: [Computer Gaming World #137 (December 1995), Sierra "Buy 2 Get 1 Free" offer (Internet Archive djvu text)](https://archive.org/download/Computer_Gaming_World_Issue_137/Computer_Gaming_World_Issue_137_djvu.txt) – free-game list includes "Talking Tutor: Spelling Blizzard"
 [^ref-34]: [LP Archive – Spelling Jungle](https://lparchive.org/Spelling-Jungle/) – introduction names the sequel "Yobi's Advanced Spelling Tricks", "better known under another name: 'Spelling Blizzard'"
 [^ref-35]: [MobyGames – Bright Star Technology, Inc. (Wayback, December 2024)](https://web.archive.org/web/20241207093539/https://www.mobygames.com/company/809/bright-star-technology-inc/) – "July 1992 Company acquired by Sierra On-Line, Inc."
