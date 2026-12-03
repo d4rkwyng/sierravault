@@ -2,7 +2,7 @@
 title: 'Manhunter 2: San Francisco'
 release_year: 1989
 developer: Evryware
-designer: [Barry Murry, Dave Murry, Dee Dee Murry]
+designer: [Barry Murry, Dave Murry]
 publisher: Sierra On-Line
 genre: Adventure
 platforms: [DOS, Amiga, Atari ST, Mac]
@@ -10,7 +10,7 @@ series: Manhunter
 engine: Adventure Game Interpreter (AGI)
 protagonist: Unnamed Manhunter
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 composer: [Barry Murry]
 description: 'Manhunter 2: San Francisco is a 1989 science fiction adventure game
   developed by Evryware and published by Sierra On-Line. Picking up immediately where
@@ -20,7 +20,7 @@ tags: [1980s, adventure, agi, manhunter, sierra]
 ---
 # Manhunter 2: San Francisco
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -32,7 +32,7 @@ Many of the things the Manhunter games did would later become popular in adventu
 
 > [!info]- Game Info
 > **Developer:** [[Evryware]][^ref-15]
-> **Designer:** Barry Murry, Dave Murry, Dee Dee Murry[^ref-15]
+> **Designer:** Barry Murry, Dave Murry[^ref-15]
 > **Publisher:** [[Sierra On-Line]][^ref-15]
 > **Engine:** Adventure Game Interpreter (AGI)[^ref-15]
 > **Platforms:** MS-DOS, Amiga, Atari ST, Macintosh[^ref-15]

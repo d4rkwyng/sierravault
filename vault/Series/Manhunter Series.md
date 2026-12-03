@@ -7,12 +7,12 @@ first_release: 1988
 last_release: 1989
 total_games: 2
 genre: "Adventure, Science Fiction"
-last_updated: "2026-11-12"
+last_updated: "2026-12-03"
 ---
 
 # Manhunter Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -37,7 +37,7 @@ The series is unusual within the Sierra catalog for three reasons:
 | Year | Title | Designer | Engine | Setting |
 |------|-------|----------|--------|---------|
 | 1988 | [[1988 - Manhunter - New York\|Manhunter: New York]] | Dave Murry, Barry Murry[^ref-13] | AGI v3[^ref-14] | Orb-ruled New York City, 2004[^ref-1] |
-| 1989 | [[1989 - Manhunter - San Francisco\|Manhunter 2: San Francisco]] | Barry Murry, Dave Murry, Dee Dee Murry | AGI v3[^ref-14] | Orb-ruled San Francisco, immediately after the first game[^ref-17] |
+| 1989 | [[1989 - Manhunter - San Francisco\|Manhunter 2: San Francisco]] | Barry Murry, Dave Murry[^ref-6] | AGI v3[^ref-14] | Orb-ruled San Francisco, immediately after the first game[^ref-17] |
 | (Cancelled) | [[CXL - Manhunter 3\|Manhunter 3: London]] | — | — | London, teased by in-game posters[^ref-16] |
 
 ## Manhunter: New York (1988)
@@ -115,7 +115,7 @@ ScummVM supports both titles through its AGI engine, rating each "Good".[^ref-15
 [^ref-3]: [MobyGames — Manhunter: New York](https://www.mobygames.com/game/24/manhunter-new-york/) — "speaking is a capital offense"; MAD overhead map; first-person investigation
 [^ref-4]: [Adventure Classic Gaming — Manhunter: New York review](https://web.archive.org/web/20160123051849/http://www.adventureclassicgaming.com/index.php/site/reviews/162/) (archived) — Arcade sequences "bear little ties to the plot"; "sickeningly linear"
 [^ref-5]: [Computer Gaming World #54 (December 1988) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_54) — Scorpia's "Scorpion's Tale" on Manhunter: New York; Central Park minefield
-[^ref-6]: [Wikipedia — Manhunter 2: San Francisco](https://en.wikipedia.org/wiki/Manhunter_2:_San_Francisco) — Sequel overview, ending, CVG 61%
+[^ref-6]: [Wikipedia — Manhunter 2: San Francisco](https://en.wikipedia.org/wiki/Manhunter_2:_San_Francisco) — Sequel overview, designers, ending, CVG 61%
 [^ref-7]: [Adventure Classic Gaming — Manhunter 2: San Francisco review](https://web.archive.org/web/20130508065520/http://www.adventureclassicgaming.com/index.php/site/reviews/183/) (archived) — 3 of 5; fewer arcade sequences
 [^ref-8]: [Games Domain — Interview with Evryware (Part 1), Orchun Kolcu, 1 June 1997 (Wayback)](https://web.archive.org/web/20020213224051/http://www.gamesdomain.com/gdreview/depart/jun97/evryware.html) — The Murrys on Manhunter's design, tone, Sierra's role, sales over 100,000 each
 [^ref-9]: [Hardcore Gaming 101 — Manhunter: New York (Wayback, 2026-05-14)](https://web.archive.org/web/20260514125210/https://www.hardcoregaming101.net/manhunter-new-york/) — Landmarks investigated

@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Sunnyvale, California (1982); Olympia, Washington (by 1997)"
 notable_games: ["Sierra Championship Boxing", "Manhunter: New York", "Manhunter 2: San Francisco"]
 parent_company: null
-last_updated: "2026-11-12"
+last_updated: "2026-12-03"
 ---
 # Evryware
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -64,7 +64,7 @@ Brøderbund published The Ancient Art of War in 1984, and the Murrys said it "wa
 
 ### Manhunter: New York (1988) and Manhunter 2: San Francisco (1989)
 
-Evryware developed both for Sierra On-Line. Wikipedia credits Barry Murry, Dave Murry and Dee Dee Murry as designers of Manhunter: New York, with Ken Williams as producer, and gives its release as September 1988; its entry for Manhunter 2 dates that game to mid-1989 and lists the same three designers.[^ref-31][^ref-32] Wikipedia credits Barry Murry as composer of both games, and lists Barry and Dave Murry as programmers.[^ref-31][^ref-32] See the Sierra Era section for the Murrys' account of how the games were made.
+Evryware developed both for Sierra On-Line. Wikipedia credits Barry Murry and Dave Murry as designers of Manhunter: New York, with Ken Williams as producer, and gives its release as September 1988; its entry for Manhunter 2 dates that game to mid-1989 and lists the same two designers. Both entries list Barry and Dee Dee Murry as artists.[^ref-31][^ref-32] Wikipedia credits Barry Murry as composer of both games, and lists Barry and Dave Murry as programmers.[^ref-31][^ref-32] See the Sierra Era section for the Murrys' account of how the games were made.
 
 ## Key People
 
@@ -106,10 +106,10 @@ Other Evryware games (not Sierra-published): The Ancient Art of War (Brøderbund
 [^ref-28]: [Computer Entertainer, Vol. 3 No. 4, July 1984 (Internet Archive)](https://archive.org/details/computer-entertainer-3-4) — "It's planned shortly for IBM PC/PCjr, Apple, and later for C64 (retail $34.95)"; July schedule for PCjr and Apple, August for C64
 [^ref-29]: [Wikipedia - The Ancient Art of War](https://en.wikipedia.org/wiki/The_Ancient_Art_of_War) — "designed by Dave and Barry Murry of Evryware and published by Broderbund in 1984"; "one of the first real-time strategy or real-time tactics games"
 [^ref-30]: [Wikipedia - The Ancient Art of War in the Skies](https://en.wikipedia.org/wiki/The_Ancient_Art_of_War_in_the_Skies) — MicroProse, MS-DOS 1992; designers Joe Gargiulo, Barry, Dave and Dee Dee Murry
-[^ref-31]: [Wikipedia - Manhunter: New York](https://en.wikipedia.org/wiki/Manhunter:_New_York) — developer Evryware, publisher Sierra On-Line, September 1988; designers Barry, Dave and Dee Dee Murry; producer Ken Williams
-[^ref-32]: [Wikipedia - Manhunter 2: San Francisco](https://en.wikipedia.org/wiki/Manhunter_2:_San_Francisco) — mid-1989; same three designers; "The rights to Manhunter are held by Activision following their acquisition of Sierra's intellectual property in 2008"
+[^ref-31]: [Wikipedia - Manhunter: New York](https://en.wikipedia.org/wiki/Manhunter:_New_York) — developer Evryware, publisher Sierra On-Line, September 1988; designers Barry and Dave Murry; artists Barry and Dee Dee Murry; producer Ken Williams
+[^ref-32]: [Wikipedia - Manhunter 2: San Francisco](https://en.wikipedia.org/wiki/Manhunter_2:_San_Francisco) — mid-1989; same two designers and artists; "The rights to Manhunter are held by Activision following their acquisition of Sierra's intellectual property in 2008"
 [^ref-33]: [Retro365 Blog - The Manhunter series](https://retro365.blog/2021/01/09/bits-from-my-personal-collection-the-manhunter-series-two-sierra-adventure-game-deviants/) — "In late 1987 Sierra had reached out to Evryware, Inc."; offer to use the AGI framework
-[^ref-34]: [MobyGames - The Ancient Art of War 2](https://www.mobygames.com/game/105406/the-ancient-art-of-war-2/) — Windows and Mac 2014, Android 2014-08-15, iPhone and iPad 2014-09-06 (read via the MobyGames API)
+[^ref-34]: [MobyGames - The Ancient Art of War 2](https://www.mobygames.com/game/105406/the-ancient-art-of-war-2/) — Windows and Mac 2014, Android 2014-08-15, iPhone and iPad 2014-09-06
 [^ref-35]: [The Ancient Art of War in the Skies manual, "A Word from the Authors" (Internet Archive)](https://archive.org/details/ancientartofwarintheskiesmanual) — Evryware "formed ... in 1980"; "eleven products for CP/M"; Championship Boxing in 1984; Dee Dee joined 1987; Joe Gargiulo returned 1988
 [^ref-36]: [Pyrosaurus manual, Evryware Inc., 1997 (Internet Archive)](https://archive.org/details/pyrosaurus) — "developed and is distributed by: Evryware Inc.", Olympia, WA; credits Dave, Barry and Dee Dee Murry, Jason Glover, Sean Farley, Todd Bishopp
 [^ref-37]: [Sextant Issue 2, Summer 1982 (Internet Archive)](https://archive.org/details/sextantissue2summer1982) — Evryware advertisement: Interactive Fiction for H/Z89 and H8/H19; Dragons of Hong Kong $21.50; Six Micro-Stories $17.50; Sunnyvale, CA
