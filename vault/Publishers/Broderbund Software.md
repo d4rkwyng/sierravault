@@ -5,11 +5,11 @@ founded: 1980
 defunct: 1998
 headquarters: "Novato, California, United States"
 parent_company: "The Learning Company (1998), Mattel (1999), Gores Technology Group (2000), Riverdeep (2002); brand licensed to Encore"
-last_updated: "2026-11-12"
+last_updated: "2026-12-03"
 ---
 # Broderbund Software
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -54,7 +54,7 @@ Riverdeep later licensed the Broderbund product line to Encore. A Navarre Corpor
 [^ref-9]: [The Digital Antiquarian - Brøderbund](https://www.filfre.net/2012/08/broderbund/) - Founding history; "forged a special bond with On-Line Systems"; 1981 rafting-trip merger talk; Starcraft partnership from the March 1980 West Coast Computer Faire; *Apple Galaxian*
 [^ref-11]: [Company Histories - Broderbund Software](https://www.company-histories.com/Broderbund-Software-Company-History.html) - 1991 merger agreement with Sierra "for a stock swap worth nearly $90 million" that was called off; TLC and Mattel
 [^ref-12]: [Wikipedia - Mattel Interactive](https://en.wikipedia.org/wiki/Mattel_Interactive) - Gores split; GAME Studios sold to Ubi Soft March 2001; Riverdeep bought The Learning Company September 2001 and "all of Broderbund in August 2002"
-[^ref-14]: [Broderbund Official Site](https://www.broderbund.com/) - Current brand presence; "© Copyright 2026 Encore Software LLC"
+[^ref-14]: [Broderbund Official Site](https://www.broderbund.com/) - Current brand presence; "© 2026 Encore Software, LLC"
 [^ref-16]: [Computer Gaming World #82 (May 1991), p. 58 - "Inside the Industry: Sierra/Broderbund Merger Intent Announced"](https://archive.org/details/Computer_Gaming_World_Issue_82) - "On March 8, 1991 ... announced the signing of a letter of intent to merge ... expected to be called Sierra-Broderbund, Inc."
 [^ref-17]: [Computer Gaming World #83 (June 1991), p. 62 - "Inside the Industry: Sierra/Broderbund Merger Off"](https://archive.org/details/Computer_Gaming_World_Issue_83) - "Merger talks ... were terminated on March 27, 1991"; quotes from Ed Auer and Ken Williams
 [^ref-18]: [Wikipedia - Myst](https://en.wikipedia.org/wiki/Myst) - "Myst was the best-selling PC game for nearly a decade"
