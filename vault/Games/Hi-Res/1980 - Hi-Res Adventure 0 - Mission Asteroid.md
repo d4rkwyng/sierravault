@@ -10,7 +10,7 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: Astronaut
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: 'Hi-Res Adventure #0: Mission Asteroid is a 1980 Apple II graphic adventure
   by Ken and Roberta Williams for On-Line Systems, an easier introduction to the Hi-Res
   Adventure series in which an astronaut must destroy an asteroid headed for Earth.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, hi-res-adventure, roberta-williams, sierra]
 ---
 # Hi-Res Adventure #0: Mission Asteroid
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -55,7 +55,7 @@ Each location is shown as a color picture with a brief description of the room b
 
 ### Structure and Progression
 
-The game is single-player and uses fixed, flip-screen presentation[^ref-7]. Gaming After 40 describes it as "fairly brief," with puzzles "so straightforward they scarcely count as such," though "efficient execution is a must"[^ref-4]. That playthrough moves from a security desk and briefing room through pre-flight preparations to an airfield where the rocket waits[^ref-4].
+The game is single-player[^ref-12][^ref-14] and uses fixed, flip-screen presentation[^ref-7]. Gaming After 40 describes it as "fairly brief," with puzzles "so straightforward they scarcely count as such," though "efficient execution is a must"[^ref-4]. That playthrough moves from a security desk and briefing room through pre-flight preparations to an airfield where the rocket waits[^ref-4].
 
 ### Puzzles and Mechanics
 
@@ -71,7 +71,7 @@ Mark Marlow reviewed Mission: Asteroid together with Mystery House and The Wizar
 
 ### Sales Chart
 
-Softalk's Top Thirty list for March 1981 included Hi-Res Adventure #0: Mission: Asteroid, credited to Roberta and Ken Williams, alongside On-Line Systems stablemates The Wizard and the Princess, Hi-Res Football and Mystery House[^ref-27].
+Softalk's Top Thirty in its March 1981 issue, reporting January 1981 sales, placed Hi-Res Adventure #0: Mission: Asteroid, credited to Roberta and Ken Williams, sixth with an index of 31.45, a new entry that month. Its On-Line Systems stablemates ranked as follows: The Wizard and the Princess fifth, Hi-Res Football seventh and Mystery House eleventh. Softalk noted that Ken and Roberta Williams "dominated the Top Thirty with four programs in the top eleven"[^ref-27].
 
 ### Modern Assessment
 
@@ -79,7 +79,7 @@ Softalk's Top Thirty list for March 1981 included Hi-Res Adventure #0: Mission: 
 |-------------|-------|-------|
 | MobyGames | 7.0 | Moby Score, 33 ratings[^ref-6] |
 | MyAbandonware | 4/5 | 10 votes[^ref-8] |
-| Glitchwave | 2.01/5 | 10 ratings[^ref-14] |
+| Glitchwave | 2.06/5 | 10 ratings[^ref-14] |
 | IGDB | 6.0/10 | 6 ratings[^ref-19] |
 
 The single MobyGames player review calls it a "short game introducing users to Hi-Res adventures" and says its color graphics were "a refreshing change to other black-and-white, text-only adventures at the time"[^ref-6].
@@ -90,19 +90,19 @@ The single MobyGames player review calls it a "short game introducing users to H
 
 Softalk's February 1981 profile of Roberta and Ken Williams says that "Mission: Asteroid was based on Lucifer's Hammer," the novel by Larry Niven and Jerry Pournelle. The same passage says Mystery House drew on Agatha Christie's *Ten Little Indians* (*And Then There Were None*) and the board game Clue, and that The Wizard and the Princess drew on traditional fairy tales. The profile adds that Ken's graphics interpreter "required considerable expansion to include the real-time feature of Mission: Asteroid"[^ref-26].
 
-The manual is signed "KEN AND ROBERTA WILLIAMS," and MobyGames credits the game to Ken Williams and Roberta Williams, with cover artwork by Don Dixon[^ref-12][^ref-22]. Gaming After 40 found credits hard to pin down. It notes that "programming is credited to Chris Iden by some sources," and it reasons that Roberta must have had a hand in the game because it was included in the Roberta Williams Anthology[^ref-4]. On the art, the blog's author writes that "my understanding is that Ken Williams did the artwork himself using an early graphics tablet"[^ref-4].
+The manual is signed "KEN AND ROBERTA WILLIAMS," and MobyGames credits the game to Ken Williams and Roberta Williams, with cover artwork by Don Dixon[^ref-12][^ref-22]. Wikipedia's infobox lists Roberta Williams as designer and Ken Williams as programmer[^ref-3]. Chris Iden is credited with the Atari 8-bit port: the Dadgum Giant List of Classic Game Programmers lists "Mission: Asteroid (1980, A8, On-Line)" under his name as a conversion from the Apple II version[^ref-28], and Atarimania credits him as coder of the Atari release[^ref-29]. Gaming After 40 found credits hard to pin down. It notes that "programming is credited to Chris Iden by some sources," and it reasons that Roberta must have had a hand in the game because it was included in the Roberta Williams Anthology[^ref-4]. On the art, the blog's author writes that "my understanding is that Ken Williams did the artwork himself using an early graphics tablet"[^ref-4].
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original release | 1980 | Apple II | On-Line Systems, US[^ref-9][^ref-12] |
-| Atari 8-bit | 1980 | Atari 8-bit | On-Line Systems, US; port credited to Yosemite Software Products, Inc.; Pixelated Arcade credits the Atari version to Chris Iden[^ref-7][^ref-9][^ref-12] |
+| Atari 8-bit | 1980 (MobyGames)[^ref-12]; 1982 (Atarimania, Wikipedia)[^ref-3][^ref-29] | Atari 8-bit | MobyGames: On-Line Systems, US, port credited to Yosemite Software Products, Inc.[^ref-9][^ref-12]; Atarimania: Sierra On-Line release, developer Yosemite Software Products, coder Chris Iden, serial HOD-121, noting that it "Includes early On-Line Systems release (requires OS-B) and Sierra On-Line version"[^ref-29]; Pixelated Arcade also credits the Atari version to Chris Iden[^ref-7] |
 | Commodore 64 | December 1983 | C64 | On-Line Systems, US[^ref-9][^ref-12] |
 | Japanese release | April 1983 | FM-7, PC-88, PC-98 | StarCraft, Inc.[^ref-9][^ref-12] |
 | UK release | 1985 | Apple II, C64 | All American Adventures; Apple II in 1985, C64 in October 1985[^ref-9][^ref-12] |
 
-SierraGamers lists two alternate Apple II releases, a "White Folder" and a "Black Box" edition[^ref-15]. Besides "Mission Asteroid," MobyGames records the alternate titles "Hi-Res Adventure #0: Mission: Asteroid" and "Mission: Asteroide"[^ref-12].
+SierraGamers lists two alternate releases, a "White Folder" and a "Black Box" edition[^ref-15]. Besides "Mission Asteroid," MobyGames records the alternate titles "Hi-Res Adventure #0: Mission: Asteroid" and "Mission: Asteroide"[^ref-12].
 
 ### Technical Specifications
 
@@ -114,9 +114,9 @@ SierraGamers lists two alternate Apple II releases, a "White Folder" and a "Blac
 | Input | Keyboard (one- or two-word commands)[^ref-22] |
 | Memory | 48K (Apple II and Apple II Plus)[^ref-21][^ref-22] |
 | Save Slots | 15, on a separate disk[^ref-4] |
-| Media | 5.25" Floppy Disk[^ref-7] |
+| Media | 5.25" Floppy Disk[^ref-12][^ref-14] |
 | Original Price | $19.95[^ref-21] |
-| Players | Single-player[^ref-7] |
+| Players | Single-player[^ref-12][^ref-14] |
 
 ## Legacy
 
@@ -138,7 +138,7 @@ The game is catalogued by databases including IGDB[^ref-19], and its manual and 
 
 **Purchase / Digital Stores**
 - Currently not available on major digital distribution platforms
-- [GOG Dreamlist](https://www.gog.com/wishlist/games/hires_adventure_0_mission_asteroid) - Community Dreamlist entry for this game
+- [GOG Dreamlist](https://www.gog.com/wishlist/games/hires_adventure_0_mission_asteroid) - Legacy community wishlist entry for this game
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/hi-res-adventure-0-mission-asteroid-4yl)
@@ -176,7 +176,7 @@ The game is catalogued by databases including IGDB[^ref-19], and its manual and 
 [^ref-10]: [Lutris](https://lutris.net/games/hi-res-adventure-0-mission-asteroid/) – Game plot description
 [^ref-11]: [Retro Games Trove](https://www.retrogamestrove.com/game/hi-res-adventure-0-mission-asteroid/) – Mission Control and asteroid plot
 [^ref-12]: [MobyGames](https://www.mobygames.com/game/15282/hi-res-adventure-0-mission-asteroid/) – Credits, alternate titles, compilations, description, Carl Muckenhoupt trivia
-[^ref-14]: [Glitchwave](https://glitchwave.com/game/mission-asteroid/) – User rating (2.01/5, 10 ratings)
+[^ref-14]: [Glitchwave](https://glitchwave.com/game/mission-asteroid/) – User rating (2.06/5, 10 ratings); single-player; 1x Floppy 5.25" media
 [^ref-15]: [SierraGamers](https://www.sierragamers.com/mission-asteroid/) – Alternate releases (White Folder, Black Box)
 [^ref-16]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – Hi-Res Adventure series history; calls Mission Asteroid the second release
 [^ref-19]: [IGDB](https://www.igdb.com/games/mission-asteroid) – Game database entry; user rating (6.0/10, 6 ratings)
@@ -188,3 +188,5 @@ The game is catalogued by databases including IGDB[^ref-19], and its manual and 
 [^ref-25]: [Softalk, January 1981 (Internet Archive)](https://archive.org/details/softalkv1n05jan1981) – New-product item: number taken from "intended level of difficulty"; "the best graphics yet from the company"; 48K, disk, $19.95; On-Line Systems advertisement: "It is your mission, as an Astronaut, to rocket to the Asteroid and blow it up"
 [^ref-26]: [Softalk, February 1981 (Internet Archive)](https://archive.org/details/softalkv1n06feb1981) – Profile of Roberta and Ken Williams: "Mission: Asteroid was based on Lucifer's Hammer"
 [^ref-27]: [Softalk, March 1981 (Internet Archive)](https://archive.org/details/softalkv1n07mar1981) – Top Thirty list entry for Hi-Res Adventure #0: Mission: Asteroid; On-Line Systems advertisement ("over a hundred hi-res pictures")
+[^ref-28]: [The Giant List of Classic Game Programmers (Dadgum)](https://dadgum.com/giantlist/) – Chris Iden entry: "Mission: Asteroid (1980, A8, On-Line) from AP2"
+[^ref-29]: [Atarimania – Hi-Res Adventure #0 - Mission: Asteroid](http://www.atarimania.com/game-atari-400-800-xl-xe-hi-res-adventure-0-mission-asteroid_2465.html) – Atari 8-bit, Sierra On-Line, 1982; developer Yosemite Software Products; coder Chris Iden; serial HOD-121
