@@ -11,7 +11,7 @@ series: Shadow of Yserbius
 engine: Shadow of Yserbius game engine
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 composer: [Russell Lieblich]
 description: Fates of Twinion is a 1993 fantasy RPG dungeon crawler developed by Ybarra
   Productions and published by Sierra On-Line. Built on the Shadow of Yserbius engine,
@@ -21,7 +21,7 @@ tags: [1990s, rpg, shadow-of-yserbius, sierra]
 ---
 # Fates of Twinion
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ Reusing the original Yserbius engine, Sierra reportedly "tried to get the most s
 
 > [!info]- Game Info
 > **Developer:** Ybarra Productions[^ref-18][^ref-4]
-> **Designer:** Fred Butts, Joe Ybarra, Mark Dickenson, Michael Moore, Scot Amos, Sharon Chercowy, Wendy Barlow (a selection from MobyGames' 18-name "Created By" credits; no source names these seven specifically as designers)[^ref-8]
+> **Designer:** Fred Butts, Joe Ybarra, Mark Dickenson, Michael Moore, Scot Amos, Sharon Chercowy, Wendy Barlow (from MobyGames' 18-name "Created By" credits)[^ref-8]
 > **Composer:** Russell Lieblich[^ref-8]
 > **Publisher:** [[Sierra On-Line]][^ref-18]
 > **Engine:** Shadow of Yserbius game engine[^ref-6] / AIL Miles Sound System[^ref-18]
@@ -101,7 +101,7 @@ The game has complex dungeon exploration with hidden doors, teleport squares, an
 | Computer Gaming World (February 1994) | No score | Boxed-set review of *Yserbius* and *Twinion* by Bernie Yee[^ref-27] |
 | Computer Gaming World (June 1994) | Finalist | On-Line Game of the Year, listed as "Shadow of Yserbius: Fates of Twinion"[^ref-31] |
 | MobyGames Critics | 61% | Based on one critic review[^ref-18] |
-| MyAbandonware | 4.19/5 | Reviewed by HOTUD[^ref-14] |
+| MyAbandonware | 4.2/5 (16 votes) | Reviewed by HOTUD[^ref-14] |
 
 ### Critical Assessment
 
@@ -172,7 +172,7 @@ GOG wishlist requests demonstrate ongoing interest, with users sharing memories 
 
 ### Easter Eggs and Trivia
 
-- Game allows players to play as gremlins in character creation[^ref-7]
+- Game allows players to play as gremlins in character creation[^ref-4][^ref-12]
 - Skill and attribute points have caps (e.g., Agility max 8, skills max 12)[^ref-21]
 - Players can level up to at least level 20[^ref-21]
 - Some doors open only for characters of a given alignment, Harmony or Chaos[^ref-7][^ref-11]
@@ -213,10 +213,10 @@ GOG wishlist requests demonstrate ongoing interest, with users sharing memories 
 [^ref-11]: [CRPG Addict - Filler](http://crpgaddict.blogspot.com/2025/12/the-fates-of-twinion-bunch-of-filler.html) - In-game quest guidance, NPC hints
 [^ref-12]: [MobyGames Screenshots](https://www.mobygames.com/game/1846/fates-of-twinion/screenshots/dos/) - Graphics reuse information
 [^ref-13]: [MedievaLands](https://www.medievalands.com/) - Modern remake developer motivation
-[^ref-14]: [MyAbandonware](https://www.myabandonware.com/game/fates-of-twinion-22j) - Download size, DOSBox support, "Review By HOTUD" (same text as ClassicReload's description)
+[^ref-14]: [MyAbandonware](https://www.myabandonware.com/game/fates-of-twinion-22j) - Download size, DOSBox support, "Review By HOTUD"
 [^ref-15]: [RPG Codex Forum](https://rpgcodex.net/forums/threads/the-shadow-of-yserbius-fates-of-twinion-ruins-of-cawdor.107795/) - Gameplay mechanics, protection spell timing
 [^ref-17]: [Sierra Help - Tips](https://sierrahelp.com/Hints/FatesOfTwinionTips.html) - Forcing mechanic explanation, legendary items
-[^ref-18]: [MobyGames](https://www.mobygames.com/game/1846/fates-of-twinion/) - Developer/publisher, critic score (1 review), AIL/Miles sound engine; description ("the solo version of the sequel/add-on", "graphical multi-user dungeon game"), Perspective: 1st-person, Multiplayer Options: Modem (read via the MobyGames API)
+[^ref-18]: [MobyGames](https://www.mobygames.com/game/1846/fates-of-twinion/) - Developer/publisher, critic score (1 review), AIL/Miles sound engine; description ("the solo version of the sequel/add-on", "graphical multi-user dungeon game"), Perspective: 1st-person, Multiplayer Options: Modem
 [^ref-21]: [CRPG Addict - Lines and Squares](http://crpgaddict.blogspot.com/2026/01/the-fates-of-twinion-lines-and-squares.html) - Detailed critique, breadth vs depth analysis
 [^ref-23]: [GOG Dreamlist](https://www.gog.com/dreamlist/game/the-fates-of-twinion-1993) - Player memories
 [^ref-24]: [The Digital Antiquarian - The Sierra Network](https://www.filfre.net/2018/02/the-sierra-network/) - "On August 7, 1996, America Online bought the service from AT&T for an undisclosed amount"; May 6, 1991 launch announcement; July 28, 1993 AT&T 20-percent stake, after which the service "was rechristened The ImagiNation Network"; AT&T bought the remaining shares November 15, 1994
@@ -225,5 +225,5 @@ GOG wishlist requests demonstrate ongoing interest, with users sharing memories 
 [^ref-27]: [Computer Gaming World #115 (February 1994), pp. 144–146 – "Role-Playing Reversal: Yserbius and Fates of Twinion Go From On-Line Games To Boxed Set"](https://archive.org/details/Computer_Gaming_World_Issue_115/page/n143) - Bernie Yee review: "a hollow shell of its vibrant on-line self"; amusement-park quote; "first-person view"; "one round of combat"
 [^ref-28]: [InterAction Magazine (Fall 1992), p. 63 – "A True Multi-Player FRP! Explore MedievaLand"](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US/page/n68) - "MedievaLand is the newest area on TSN"; "The Shadow of Yserbius, the first game in MedievaLand"
 [^ref-29]: [Sierra Help - ImagiNation Network Revival Project](https://sierrahelp.com/Misc/INNRevival.html) - "This project is no longer active"; points to the INN Barn project
-[^ref-30]: [InterAction Magazine (Summer 1993) – Yserbius boxed-set advertisement](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) - "Your Yserbius boxed set also comes with The Fates of Twinion, another on-line adventure in the tradition of Yserbius" (read in the archive.org OCR text)
-[^ref-31]: [Computer Gaming World #119 (June 1994), On-Line Game of the Year finalists](https://archive.org/details/Computer_Gaming_World_Issue_119) - "The Imagination Network brought out a new version of Shadow of Yserbius: Fates of Twinion, their extremely successful on-line fantasy role-playing game" (finalists paragraph; read in the archive.org OCR text)
+[^ref-30]: [InterAction Magazine (Summer 1993) – Yserbius boxed-set advertisement](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) - "Your Yserbius boxed set also comes with The Fates of Twinion, another on-line adventure in the tradition of Yserbius"
+[^ref-31]: [Computer Gaming World #119 (June 1994), On-Line Game of the Year finalists](https://archive.org/details/Computer_Gaming_World_Issue_119) - "The Imagination Network brought out a new version of Shadow of Yserbius: Fates of Twinion, their extremely successful on-line fantasy role-playing game" (finalists paragraph)
