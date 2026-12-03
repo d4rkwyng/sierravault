@@ -10,14 +10,14 @@ series: Bolt Riley
 engine: Unity
 protagonist: Bolt Riley
 sierra_lineage: Alumni Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 composer: [Omri Lahav]
 description: 'Bolt Riley: A Reggae Adventure is a classic 2D point-and-click adventure game co-designed by Quest for Glory creators Corey and Lori Cole, following a poor Jamaican boy on his pathway to reggae stardom.'
 tags: [2010s, adventure, coles, alumni, kickstarter, reggae]
 ---
 # Bolt Riley: A Reggae Adventure
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -58,7 +58,7 @@ Bolt Riley uses a traditional point-and-click interface[^ref-1], built in Unity 
 
 The game was planned as an episodic adventure, with each chapter focusing on a different aspect of Bolt's journey to reggae stardom[^ref-1]. Rock Paper Shotgun reported three planned chapters, each stand-alone[^ref-5]; by 2018 Sharon wanted the whole story told in "either 2 or 3 chapters"[^ref-28]. Chapter 2 was planned with almost all new screens and characters, including the Trench Town market, a local DJ and a back alley, while Chapter 3 would revisit earlier scenes with new goals, puzzles and dialog[^ref-28].
 
-According to Just Adventure's review, Chapter 1 opens with a concert tutorial, then offers two interactive scenes and a single quest: Bolt, pressured by Rude Boys leader Demonde, must obtain a radio from an old man, with Smokey accompanying him. It ends with an animated "to be continued" sequence. The reviewer describes "find and use" puzzles and lengthy dialog trees, and noted that inventory items and "inspiration" items can be combined[^ref-34].
+According to Just Adventure's review, Chapter 1 opens with a concert tutorial, then offers two interactive scenes and a single quest: Bolt, pressured by Rude Boys leader Demonde, must obtain a radio from an old man, with Smokey accompanying him. It ends with an animated "to be continued" sequence. The reviewer describes "find and use" puzzles and lengthy dialog trees, and notes that "inspiration" can be applied to an inventory item, turning it into a feeling that can then be used on another character[^ref-34].
 
 ### Puzzles and Mechanics
 
@@ -82,7 +82,7 @@ Chapter 1 debuted as an Early Access title on April 20, 2016, on Steam, the Humb
 Steam user reviews are mixed[^ref-1]. Reviewers consistently criticise how short Chapter 1 is, while opinions on the art and music are split: some praise an "Excellent reggae soundtrack" and call the art style "really cool", others call the music "repetitive and boring"[^ref-30].
 
 **Aggregate Scores:**
-- **Steam User Reviews:** "Mixed": 41% of 24 user reviews positive on the store page (checked 2026-11-11)[^ref-1]
+- **Steam User Reviews:** "Mixed": 41% of 24 user reviews positive on the store page[^ref-1]
 - **Metacritic:** No critic reviews listed[^ref-29]
 - **Just Adventure:** Grade C+ (Cindy Kyser, March 6, 2018)[^ref-34]
 - **Episodic completion:** Only Chapter 1 of a planned two- or three-chapter story was released[^ref-28]
@@ -120,7 +120,7 @@ A second campaign in August 2014 ran for only a week and asked for a single chap
 
 Adventure Mob built Bolt Riley in Unity 3D[^ref-6]. As Sharon explained: "We want the game to be everywhere and moreover that you can start playing it on one platform and finish it on another. That includes desktop, mobile and even consoles"[^ref-6]. In 2014, Sharon planned to distribute the game on Ouya first and then on desktop and tablets[^ref-25]; MobyGames lists an Ouya release in September 2016 and Windows, Mac, Linux, iPhone, iPad and Android releases on February 8, 2018[^ref-9].
 
-The game was built with the Adventure Creator and Dialog System plugins for Unity; by 2018 Sharon wrote that the code needed upgrading to Unity 2017 or 2018 "and an additional upgrade to Adventure Creator, Dialog System and other plugins will be required"[^ref-28]. The Steam store notes that the game "is not compatible with macOS 10.15 Catalina or above"[^ref-1].
+The game was built with the Adventure Creator and Dialog System plugins for Unity; by 2018 Sharon wrote that the code needed upgrading to Unity 2017 or 2018 "and an additional upgrade to Adventure Creator, Dialog System and other plugins will be required"[^ref-28].
 
 The art was made in-house by artists who were all graduates of Bezalel, "the leading school for art and design in Israel"[^ref-6]. GamesBeat identified Oran Bar-Tal as art director, and Sharon compared the style to the TV show Archer[^ref-25]. Commenting on Rock Paper Shotgun in 2013, Sharon said the team "had 10 of the most talented 2d graphic artists in Israel"[^ref-5].
 
@@ -188,7 +188,7 @@ Bolt Riley: A Reggae Adventure - Chapter 1 is available for purchase on:
 
 ## References
 
-[^ref-1]: [Steam – Bolt Riley: A Reggae Adventure](https://store.steampowered.com/app/331210/Bolt_Riley_A_Reggae_Adventure/) — Official store page, release date, developer/publisher, description, user reviews, macOS compatibility notice
+[^ref-1]: [Steam – Bolt Riley: A Reggae Adventure](https://store.steampowered.com/app/331210/Bolt_Riley_A_Reggae_Adventure/) — Official store page, release date, developer/publisher, description, user reviews
 [^ref-2]: [Kickstarter – Bolt Riley - A Reggae Adventure Game (first campaign, Wayback Machine)](https://web.archive.org/web/20260318091211/https://www.kickstarter.com/projects/soundguy/bolt-riley-a-reggae-adventure-game) — Oct 25–Nov 25, 2013; $120,000 goal; $51,668 pledged by 1,082 backers; failed; creator biography
 [^ref-4]: [MobyGames – Leisure Suit Larry: Reloaded](https://www.mobygames.com/game/61088/leisure-suit-larry-reloaded/) — Crowdfunded enhanced remake of Leisure Suit Larry
 [^ref-5]: [Rock Paper Shotgun – Bolt Riley Is A Reggae Adventure Game Kickstartering](https://web.archive.org/web/20131102021912/http://www.rockpapershotgun.com/2013/10/31/bolt-riley-is-a-reggae-adventure-game-kickstartering/) — Cole involvement details, second-chapter collaboration, Hero-U focus, three chapters, Sharon comment on art team
