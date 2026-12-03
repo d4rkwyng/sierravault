@@ -10,15 +10,15 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: "2026-12-01"
+last_updated: "2026-12-03"
 description: '3-D Ultra Pinball: Thrillride is a Hersheypark-themed pinball game developed
   by Dynamix and published by Sierra On-Line in 2000 for Windows and Macintosh, with a Game Boy Color version by Left Field Productions.'
 tags: [2000s, 3-d-ultra-pinball, sierra]
-last_modified: 2026-11-12T12:00:00-07:00
+last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3-D Ultra Pinball: Thrillride
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ Despite receiving mixed critical reviews that praised its visual presentation wh
 > **Designer:** Kyle Miller (PC)[^ref-16]
 > **Publisher:** [[Sierra On-Line]], Empire (UK budget release)[^ref-4]
 > **Engine:** Not documented (PC), Same engine as [[Disney]]'s Little Mermaid Pinball (GBC)[^ref-7]
-> **Platforms:** Windows, Macintosh, Game Boy Color[^ref-1][^ref-20]
+> **Platforms:** Windows, Macintosh[^ref-1][^ref-19], Game Boy Color[^ref-1][^ref-20]
 > **Release Year:** 2000
 > **Series:** 3-D Ultra Pinball
 > **Protagonist:** N/A
@@ -85,7 +85,7 @@ GameSpot's Ron Dulin awarded the PC version a score of 6.3/10, noting that the g
 
 Game Over Online's Dick Ritchie scored the game at 68%, praising the presentation while criticizing the difficulty: "The audio and visuals in 3D Ultra Pinball: Thrill Ride are spectacular" but noted "it's not difficult in the least. I was able to complete half of the events in just my first game"[^ref-6]. Ritchie concluded with a pointed comparison: "Think of 3D Ultra Pinball: Thrill Ride as that new rollercoaster that just opened up at your local amusement park... Now imagine having paid $30 for such a short ride... a little hard to swallow"[^ref-6].
 
-Bob Mandel's October 16, 2000 review for Adrenaline Vault noted that Sierra's series had no entry in 1999, and that Thrillride "offers a single table with a wide variety of 15 amusement park rides"[^ref-23]. AllGame's Jason White found it "a fairly decent game" that "doesn't do anything special to further the pinball genre," said "at times it seems like just one huge advertisement for Hershypark," and faulted keyboard-only play for lacking nudge controls and the occasional slowdown[^ref-24].
+Bob Mandel's October 16, 2000 review for Adrenaline Vault noted that Sierra's series had no entry in 1999, and that Thrillride "offers a single table with a wide variety of 15 amusement park rides"[^ref-23]. Computer Games' October 2000 issue (#119) covered the demo on its cover disc, calling it "colorful," "loud," and "in your face," and saying "it is pretty fun"; it described the game as "RollerCoaster Tycoon Pinball, minus the tycoon bit"[^ref-25]. AllGame's Jason White found it "a fairly decent game" that "doesn't do anything special to further the pinball genre," said "at times it seems like just one huge advertisement for Hershypark," and faulted keyboard-only play for lacking nudge controls and the occasional slowdown[^ref-24]. Wikipedia's review table lists Adrenaline Vault at 4/5 and AllGame at 2.5/5 for the PC version, and AllGame at 3/5 for the Game Boy Color version[^ref-1].
 
 The Game Boy Color version received significantly lower scores. IGN's Nix awarded it only 5/10, harshly criticizing the visuals: "3D Ultra Pinball is an absolute misnomer -- the visuals are flat as a pinball table's glass"[^ref-7]. AllGame's Jon Thompson criticized the portable version's physics, noting "the physics of the table are not great...as the ball is quite floaty and reacts oddly to many hits and shots"[^ref-1].
 
@@ -100,7 +100,7 @@ Nostalgic user comments still appear alongside reports of technical bugs. One fa
 **Aggregate Scores:**
 - **MobyGames:** 64% critic average (9 reviews), 4.2/5 player average (6 ratings)[^ref-11]
 - **MyAbandonware:** 4.6/5 (51 votes, as of November 11, 2026)[^ref-10]
-- **Amazon UK:** 5.0/5 stars (customer reviews)[^ref-4]
+- **Amazon UK:** 5.0/5 stars (3 ratings)[^ref-4]
 - **Software Informer (users):** 4/5 stars (3 votes)[^ref-5]
 
 ## Development
@@ -111,7 +111,7 @@ Nostalgic user comments still appear alongside reports of technical bugs. One fa
 
 ### Production
 
-The PC and Macintosh versions were developed by Dynamix, Inc.[^ref-10][^ref-19] The Game Boy Color version was outsourced to Left Field Productions, who utilized the same engine they had developed for Disney's Little Mermaid Pinball[^ref-7].
+The PC and Macintosh versions were developed by Dynamix, Inc.[^ref-10][^ref-19] Adrenaline Vault and AllGame both name Sierra Attractions as the PC publisher, and AllGame gives the release date as August 2000[^ref-23][^ref-24]. The Game Boy Color version was outsourced to Left Field Productions, who utilized the same engine they had developed for Disney's Little Mermaid Pinball[^ref-7].
 
 The partnership with Hersheypark provided authentic ride names and theming, including its new Lightning Racer coaster by Great Coasters International, which the park was promoting at the time[^ref-2].
 
@@ -126,20 +126,26 @@ The partnership with Hersheypark provided authentic ride names and theming, incl
 - **Pinball Design Consultant:** Jerry Carathers
 - **Lead 3D Artists:** Jon Lanz, Jared Keller
 - **Original Music & Sound Effects:** Timothy Steven Clarke (as Tim Clarke, Score! Music & Sound Design)
+- **Game Dialog:** Kyle Miller
+- **Voice Talents:** Bill Barrett, Storm Kennedy, Nick Smith
+- **Voice Recording & Processing:** Christopher Stevens
+- **Conceptual Art:** Kyle Miller, Don Carson, Kelle DeForrest, Anthony Lewis
+- **WON.NET Producer:** Ross Perez
 
 **Companies:**
 - **Developer (PC/Mac):** Dynamix, Inc.[^ref-10]
 - **Developer (Game Boy Color):** Left Field Productions[^ref-1]
 - **Publisher (Original):** Sierra On-Line, Inc.[^ref-10]
+- **Publisher (PC imprint):** Sierra Attractions, as listed by Adrenaline Vault and AllGame[^ref-23][^ref-24]
 - **Publisher (Budget UK):** Empire[^ref-4]
-- **Publisher (Germany):** Dice Multi Media Europe B.V.[^ref-10]
+- **Publisher (Germany):** Dice Multi Media Europe B.V.[^ref-10][^ref-19]
 - **Publisher (GBC):** Havas Interactive[^ref-12] (IGN credits Sierra Attractions[^ref-7])
 
 ### Technical Achievements
 
 Software Informer's listing describes the PC version's "top-rate colorful graphics" and "a sort of Disney-like fun"[^ref-5]. Jason Song of IGN noted: "Though parts of the visual presentation are grainy, Bally would kill to get their hands on a machine this eye-catching"[^ref-3]. The physics simulation was praised for its quality, with balls rolling convincingly and responding to momentum according to realistic physics rules[^ref-3].
 
-The game was noted for having improved ball physics compared to its predecessors, contributing to what some reviewers considered the best-playing entry in the series[^ref-2]. The audio presentation matched the visual quality, with authentic pinball sounds and thematic amusement park music contributing to the atmosphere[^ref-6].
+The game was noted for having improved ball physics compared to its predecessors, contributing to what some reviewers considered the best-playing entry in the series[^ref-2]. Game Over Online noted the screams of the patrons and the musical interludes of the carousel[^ref-6]; IGN praised the "light, cheerful compositions" and a narrator and enthusiastic tourist who "engage in random banter"[^ref-3].
 
 ### Technical Specifications
 
@@ -190,7 +196,7 @@ The Collection Chamber has tested the game with DxWind for Windows 10 compatibil
 ### Easter Eggs and Trivia
 
 - **Snack collection:** Collecting all fifty Chocolate World snacks earns a "special surprise," per the manual[^ref-22]; Wikipedia separately names a Hershey's Hide and Seek event triggered by hitting the Snack Bar target 50 times[^ref-1]
-- **Extra Bonus:** Additional hidden content available for skilled players who explore the tables thoroughly[^ref-7]
+- **Extra Bonus:** IGN's Game Boy Color review mentions "an extra bonus hidden deep if you're a good player"[^ref-7]
 - **Real Rides Featured:** The Great Bear, Sidewinder, SooperDooperLooper, and Tidal Force from Hersheypark[^ref-2]
 - **Night-time Fantasy:** Complete all rides to unlock a fireworks celebration[^ref-4]
 - **Multiball Colors:** The Flying Falcon ride is a three-ball multiball with colored balls, where yellow is wild[^ref-22][^ref-23]; Bunny Gamer's first-impressions post describes four colors[^ref-8]
@@ -224,7 +230,7 @@ User communities continue to share solutions for running the game on modern syst
 
 ### Related Publications
 
-- **Game Manual:** Original manual included with retail releases, available as 718 KB PDF download[^ref-10]
+- **Game Manual:** 36-page instruction manual in the original package[^ref-24]; a scan is on the Internet Archive[^ref-22], and MyAbandonware lists a 718 KB manual file[^ref-10]
 
 ### Critical Perspective
 
@@ -293,3 +299,4 @@ The Game Boy Color port demonstrated the challenges of translating pinball physi
 [^ref-22]: [3-D Ultra Pinball: Thrillride manual (Internet Archive)](https://archive.org/details/3D_Ultra_Pinball-_Thrillride_-_Manual) – Flying Falcon three-ball multiball, Chocolate World fifty snacks and "special surprise", four difficulty levels incl. Custom, default keys, starting balls
 [^ref-23]: [Adrenaline Vault – 3-D Ultra Pinball Thrillride review (Bob Mandel, October 16, 2000)](http://web.archive.org/web/20050206044836/http://avault.com/reviews/review_temp.asp?game=thrilr) – single table, 15 rides, fifty Chocolate World items, three-ball Flying Falcon multiball
 [^ref-24]: [AllGame – 3-D Ultra Pinball: Thrillride (PC) review by Jason White](https://web.archive.org/web/20101119145815/http://www.allgame.com/game.php?id=26756&tab=review) – Hersheypark advertisement criticism, keyboard-only controls, slowdown
+[^ref-25]: [Computer Games – Issue 119, October 2000 (Internet Archive)](https://archive.org/details/computer-games-issue-119-october-2000/page/n49) – cover-disc demo write-up, page A16
