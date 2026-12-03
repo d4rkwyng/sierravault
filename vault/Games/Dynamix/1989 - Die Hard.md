@@ -11,7 +11,7 @@ series: null
 engine: null
 protagonist: "John McClane"
 sierra_lineage: "Sierra Label (Dynamix)"
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: "Die Hard is a 1989 MS-DOS action game based on the 1988 film, developed by Dynamix and published by Activision before Sierra acquired Dynamix. The Commodore 64, NES and PC Engine Die Hard games are different products by other developers."
 tags: [1980s, action, licensed, die-hard, ms-dos, dynamix, activision, jerry-luttrell]
 composer: ["Bryce Morcello"]
@@ -19,7 +19,7 @@ composer: ["Bryce Morcello"]
 
 # Die Hard
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -88,7 +88,7 @@ Paul Rand of *Computer and Video Games* scored it 89% for graphics, 62% for soun
 
 Writing for Hardcore Gaming 101 in 2022, Cassidy called the MS-DOS game "an admirably ambitious title with a ton of potential behind it". The review criticized its controls, repetitive grey corridors, scarce health and ammunition, and melee timing. It concluded that the Silent Software C64 conversion was "a better realization of the PC release's gameplay mechanics".[^ref-11] GameRevolution called the 1989 game "the action series' first foray into gaming", and "largely faithful to the first movie".[^ref-12]
 
-On MobyGames, the DOS entry averages 71% from nine critic ratings.[^ref-5]
+On MobyGames, the DOS entry averages 70% from ten critic ratings.[^ref-5]
 
 ## Development
 
@@ -156,11 +156,11 @@ Die Hard comes from Dynamix's year of work for Activision, between its Electroni
 
 ## References
 
-[^ref-1]: [MobyGames – Die Hard (DOS, 1989)](https://www.mobygames.com/game/5469/die-hard/) – December 1989 US release; Activision publisher, Dynamix developer, Mediagenic distributor; system requirements, media, graphics, sound and input specs; description. Retrieved via the MobyGames API, 2026-10-09
+[^ref-1]: [MobyGames – Die Hard (DOS, 1989)](https://www.mobygames.com/game/5469/die-hard/) – December 1989 US release; Activision publisher, Dynamix developer, Mediagenic distributor; system requirements, media, graphics, sound and input specs; description
 [^ref-2]: [MobyGames – Die Hard credits (DOS)](https://www.mobygames.com/game/5469/die-hard/credits/dos/) – design/direction, graphics, 3D art, music, producers, product management, playtesting, players guide
-[^ref-3]: [MobyGames – Die Hard (Commodore 64, 1990)](https://www.mobygames.com/game/60598/die-hard/) – C64 version developed by Silent Software, published by Activision, made into a side-scroller. Retrieved via the MobyGames API, 2026-10-09
+[^ref-3]: [MobyGames – Die Hard (Commodore 64, 1990)](https://www.mobygames.com/game/60598/die-hard/) – C64 version developed by Silent Software, published by Activision, made into a side-scroller
 [^ref-4]: [MobyGames – Die Hard MobyRank page (Wayback Machine, 2010)](http://web.archive.org/web/20100310114823/http://www.mobygames.com:80/game/die-hard/mobyrank) – press scores: The Games Machine 86 (DOS), Power Play 33 (DOS); C64 credits
-[^ref-5]: [MobyGames – Die Hard (DOS) reviews](https://www.mobygames.com/game/5469/die-hard/reviews/) – critic average 71% from nine ratings ([Wayback copy, Dec 2024](http://web.archive.org/web/20241221083656/https://www.mobygames.com/game/5469/die-hard/reviews/))
+[^ref-5]: [MobyGames – Die Hard (DOS) reviews](https://www.mobygames.com/game/5469/die-hard/reviews/) – critic average 70% from ten ratings
 [^ref-6]: [The Games Machine #26 (January 1990), Die Hard "stop press" review, p. 10 – Internet Archive](https://archive.org/details/the-games-machine-26) – plot set-up, 32nd floor start, 20-minute limit, movement, combat, items, displays, PC panel, verdict, £24.99, C64 version expected in January
 [^ref-7]: [The Games Machine #28 (March 1990), letters page – Internet Archive](https://archive.org/details/the-games-machine-28) – reply on an Amiga version: "due to its US development"
 [^ref-8]: [Computer and Video Games #99 (February 1990), Paul Rand, Die Hard review, p. 18 – Internet Archive](https://archive.org/details/ComputerAndVideoGamesIssue099Jan90) – seven vaults, route through floors 32–34 and the roof, health, 3D system, sub-scores, 80% overall, £24.95, Activision USA converting to C64
@@ -172,10 +172,10 @@ Die Hard comes from Dynamix's year of work for Activision, between its Electroni
 [^ref-14]: [Wikipedia – Dynamix](https://en.wikipedia.org/wiki/Dynamix) – Dynamix's use of digitized graphics, animation and sound, "most notably" in Die Hard and Ghostbusters II
 [^ref-15]: [Internet Archive – Die Hard (MS-DOS, 1989)](https://archive.org/details/msdos_Die_Hard_1989) – listing: developed by Dynamix, published by Activision, 1989
 [^ref-16]: [Dynamix Wiki (Fandom) – Die Hard (DOS game)](https://dynamix.fandom.com/wiki/Die_Hard_(DOS_game)) – December 1989 release, credits, review summaries, "3Space Games" category
-[^ref-17]: [MobyGames – Die Hard (NES, 1991)](https://www.mobygames.com/game/16429/die-hard/) – separate top-down NES game. Retrieved via the MobyGames API, 2026-10-09
-[^ref-18]: [MobyGames – Die Hard (TurboGrafx-16, 1990)](https://www.mobygames.com/game/16442/die-hard/) – separate top-down TurboGrafx-16 game with ten stages. Retrieved via the MobyGames API, 2026-10-09
+[^ref-17]: [MobyGames – Die Hard (NES, 1991)](https://www.mobygames.com/game/16429/die-hard/) – separate top-down NES game
+[^ref-18]: [MobyGames – Die Hard (TurboGrafx-16, 1990)](https://www.mobygames.com/game/16442/die-hard/) – separate top-down TurboGrafx-16 game with ten stages
 [^ref-19]: [The Digital Antiquarian – "The Dynamic Interactive Narratives of Dynamix" (Jimmy Maher, 2018)](https://www.filfre.net/2018/05/the-dynamic-interactive-narratives-of-dynamix/) – Sierra acquired Dynamix on March 27, 1990
 [^ref-20]: [Computer Gaming World #58 (April 1989), "Dynamix Joins Roster of Mediagenic Affiliates" – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_58) – February 14, 1989 agreement; Dynamix planning several projects for Activision
 [^ref-21]: [MobyGames – Die Hard (DOS) credits (Wayback Machine, March 2010)](https://web.archive.org/web/20100309191357/http://www.mobygames.com:80/game/dos/die-hard/credits) – "Music and Sound Effects: Bryce Morcello"; "Produced by: Steven Ackrich, John A. S. Skeel"
-[^ref-22]: [MobyGames – Die Hard: Nakatomi Plaza (Windows, 2002)](https://www.mobygames.com/game/6262/die-hard-nakatomi-plaza/) – published by Fox Interactive and Sierra Entertainment, developed by Piranha Games; US release 2002-04-24. Retrieved via the MobyGames API, 2026-10-22
+[^ref-22]: [MobyGames – Die Hard: Nakatomi Plaza (Windows, 2002)](https://www.mobygames.com/game/6262/die-hard-nakatomi-plaza/) – published by Fox Interactive and Sierra Entertainment, developed by Piranha Games; US release 2002-04-24
 [^ref-23]: [Wikipedia – Die Hard Trilogy](https://en.wikipedia.org/wiki/Die_Hard_Trilogy) – developed by the UK studio Probe Entertainment
