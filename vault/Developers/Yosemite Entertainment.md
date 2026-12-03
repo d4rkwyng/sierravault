@@ -6,12 +6,12 @@ defunct: 1999
 headquarters: "Oakhurst, California, USA"
 notable_games: ["Police Quest: SWAT 2", "Quest for Glory V: Dragon Fire", "The Realm Online", "Babylon 5: Into the Fire"]
 parent_company: "Sierra On-Line"
-last_updated: "2026-11-12"
+last_updated: "2026-12-03"
 ---
 
 # Yosemite Entertainment
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ Police Quest: SWAT 2 was "the first game to ship under the new Sierra FX brand,"
 
 Yosemite Entertainment's most significant completed project was Quest for Glory V: Dragon Fire, released on December 8, 1998 (some databases list November 30, 1998).[^ref-5][^ref-31] Lori Ann Cole designed it; Wikipedia lists Eric Lengyel and Larry Scott as programmers and says Corey Cole was "preoccupied with programming on the game."[^ref-5] Wikipedia notes that it was the first game in the series to use polygonal 3D for its characters, and says the game "would not have been produced if not for fans' enthusiasm and their pleas to Sierra On-Line."[^ref-5]
 
-The Realm Online, which Sierra had released in December 1996, was also run from Oakhurst: after the closure, a few support personnel for The Realm were the only people left in the building, and its servers stayed there.[^ref-1][^ref-19] The studio's March 2000 Realm fact sheet listed "Version 3.0 Available Now," a price of US $49.95 per year, and room for up to 3,000 players at once on its single server.[^ref-30] The game outlived the studio: its own site was still taking subscriptions in 2026, copyrighted to Digital Alchemy Studios.[^ref-32]
+The Realm Online, which Sierra had released in December 1996, was also run from Oakhurst: after the closure, a few support personnel for The Realm were the only people left in the building, and its servers stayed there.[^ref-1][^ref-19] A Realm fact sheet on the studio's website, archived in March 2000, listed "Version 3.0 Available Now," a price of US $49.95 per year, and room for up to 3,000 players at once on its single server.[^ref-30] The game outlived the studio: its own site still sells subscriptions, from $4.49 a month, under a © 2023 Digital Alchemy Studios footer.[^ref-32]
 
 ### Cancelled Projects
 
@@ -90,6 +90,6 @@ Chance Thomas's Quest for Glory V soundtrack was released alongside a demo befor
 [^ref-29]: [GameSpot - More Sierra Staffers Laid Off](https://www.gamespot.com/articles/more-sierra-staffers-laid-off/1100-2452414/) — Ken Williams's open letter: "20-year operating history in Oakhurst, which at one time represented over 550 Oakhurst-based employees"; page metadata dated 1999-02-27
 [^ref-30]: [Yosemite Entertainment - The Realm Product Fact Sheet (Wayback copy of yosemite-entertainment.com)](https://web.archive.org/web/20000311085055fw_/http://www.yosemite-entertainment.com/news/pressrelease/prtherealm.html) — "Version 3.0 Available Now"; "US $49.95/year"; "Up to 3,000 players may join in simultaneously"; "The Realm exists entirely on one server"
 [^ref-31]: [Metacritic - Quest for Glory V: Dragon Fire](https://www.metacritic.com/game/quest-for-glory-v-dragon-fire/) — "Released On: Nov 30, 1998"; publisher Sierra On-Line
-[^ref-32]: [The Realm Server - FAQ](https://www.realmserver.com/faq) — Mabons Gamble subscription instructions; footer "The Realm Online © 2023 - Digital Alchemy Studios, LLC"
+[^ref-32]: [The Realm Server - FAQ](https://www.realmserver.com/faq) — Mabons Gamble subscription instructions; "1 month subscription at $4.49 per month"; footer "The Realm Online © 2023 - Digital Alchemy Studios, LLC"
 [^ref-33]: [TheOneRing.net - Sierra's Middle-earth Online Game Cancelled (18 December 2000, Wayback)](https://web.archive.org/web/20210420154657/https://www.theonering.com/news/games/sierras-middle-earth-online-game-cancelled-rights-to-the-massively-multi-player-online-game-likely-to-have-reverted-to-tolkien-enterprises/) — relaying Xenite.org: GameSpot lists the game as cancelled (unconfirmed); "in September 1999 Sierra, under new management, fired the entire development team and started developing... over again"
 [^ref-34]: [RPG Vault - David Grenewetzki (Sierra) Tolkien License Interview (24 August 2000, Wayback)](https://web.archive.org/web/20090220025338/http://rpgvaultarchive.ign.com/features/interviews/sierratolkien.shtml) — "The original Middle Earth development team was released and a redesign and restaffing of the development team were announced around that time."
