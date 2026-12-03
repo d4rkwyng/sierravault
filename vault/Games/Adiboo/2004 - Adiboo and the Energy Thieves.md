@@ -10,7 +10,7 @@ series: Adiboo
 engine: RenderWare
 protagonist: Adiboo
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: Adiboo and the Energy Thieves is an educational action-adventure game
   released in 2004, developed by Coktel Vision and published by Vivendi Universal
   Games International S.A.
@@ -18,13 +18,13 @@ tags: [2000s, adiboo, educational, sierra]
 ---
 # Adiboo and the Energy Thieves
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
-Adiboo and the Energy Thieves is an educational action-adventure game released in 2004, developed by [[Coktel Vision]] and published by Vivendi Universal Games International S.A.[^ref-1][^ref-20] It was the second 3D action-adventure in the series, after *Adiboo & Paziral's Secret* (2003)[^ref-21]. Designed for children aged five and up, it mixes a freely explorable 3D hub world with 2D side-scrolling platforming sections and races[^ref-1]. The title was released for Windows PC and PlayStation 2[^ref-20][^ref-16].
+Adiboo and the Energy Thieves is an educational action-adventure game released in 2004, developed by [[Coktel Vision]] and published by Vivendi Universal Games International S.A.[^ref-1][^ref-20] It followed *Adiboo & Paziral's Secret* (2003), also a 3D action-adventure[^ref-21]. Designed for children aged five and up, it mixes a freely explorable 3D hub world with 2D side-scrolling platforming sections and races[^ref-1]. The title was released for Windows PC and PlayStation 2[^ref-20][^ref-16].
 
-The game casts players in the role of Adiboo, a character described by one nostalgic reviewer (writing in French) as "the famous character of our first steps on computers"[^ref-3]. Set on the planet Celesta[^ref-8], the adventure tasks young players with stopping a mysterious robot from stealing the planet's vital natural resources[^ref-4]. Despite being designed as edutainment to "stimulate the minds of a child while also giving them a fun time," the game received mixed reception, with one retrospective writer questioning whether it succeeded in either goal[^ref-5].
+The game casts players in the role of Adiboo, a character described by one nostalgic reviewer (writing in French) as "the famous character of our first steps on computers"[^ref-3]. Set on the planet Celesta[^ref-8], the adventure tasks young players with stopping a mysterious robot from stealing the planet's vital natural resources[^ref-4]. Despite being designed as edutainment to "stimulate the minds of a child while also giving them a fun time," the game received mixed reception, with one retrospective writer judging that "this game was a failure in both regards"[^ref-5].
 
 One retrospective blogger felt the franchise lost much of its distinctive charm in the move to 3D, lamenting that "all the creativity, inventiveness, and bizarre art have disappeared, and we're left with an uninspired, terribly modelled copy"[^ref-6]. Nevertheless, the game found its audience among younger players, with one contemporary review noting "the kids loved it"[^ref-7].
 
@@ -98,7 +98,7 @@ One retrospective blogger relayed a suggestion, "pointed out to me" rather than 
 
 ### Production
 
-Development was handled by Coktel Vision, the French studio founded in 1984 that had become synonymous with educational software and adventure games[^ref-12][^ref-17][^ref-18]. The studio employed a substantial team for this project, with 182 people credited on the game—146 developers and 36 additional thanks[^ref-1].
+Development was handled by Coktel Vision, the French studio founded in 1984 that had become synonymous with educational software and adventure games[^ref-12][^ref-17][^ref-18]. MobyGames lists 182 people in the game's credits (146 professional roles and 36 thanks)[^ref-23].
 
 **Development Credits:**[^ref-1]
 - **Lead Game Designer:** Philippe Blanchet
@@ -164,7 +164,7 @@ Retrospectively, the game serves as a nostalgic touchstone for a generation who 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on major digital platforms (checked 2026-11-11)
+- Not currently available on major digital platforms
 
 ## See Also
 
@@ -180,7 +180,7 @@ Retrospectively, the game serves as a nostalgic touchstone for a generation who 
 [^ref-2]: [GameFAQs – Adiboo and the Energy Thieves](https://gamefaqs.gamespot.com/ps2/919615-adiboo-and-the-energy-thieves) – release date, user ratings, user-polled length
 [^ref-3]: [HowLongToBeat – User Review](https://howlongtobeat.com/game/31529/reviews/latest/1) – user review (in French, 95%), gameplay description
 [^ref-4]: [IGN – Adiboo and the Energy Thieves](https://www.ign.com/games/adiboo-and-the-energy-thieves) – developer, publisher, game summary
-[^ref-5]: [TheGamer – Terrible Bad Games I Played](https://www.thegamer.com/terrible-bad-games-i-played-weirdly-nostalgic-for/) – retrospective review, edutainment context
+[^ref-5]: [TheGamer – Hilton Webster, "Bad Games I Played That I Can't Forget About" (June 26, 2025)](https://www.thegamer.com/terrible-bad-games-i-played-weirdly-nostalgic-for/) – retrospective review, edutainment context
 [^ref-6]: [The Casual Gamer Blog – Adiboo](https://thecasualgamernet.wordpress.com/tag/adiboo/) – retrospective criticism, development context, competition analysis
 [^ref-7]: [Every Game Going – OPS2M Review](https://www.everygamegoing.com/larticle/adiboo-and-the-energy-thieves/58125) – Official UK PlayStation 2 Magazine review quote
 [^ref-8]: [PSX DataCenter – SLES-52521](https://psxdatacenter.com/psx2/games2/SLES-52521.html) – technical specifications, release date, gameplay features, manufacturer description
