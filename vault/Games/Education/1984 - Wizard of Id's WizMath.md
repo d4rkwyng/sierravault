@@ -10,7 +10,7 @@ series: N/A
 engine: Machine Language
 protagonist: Spook
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 composer: [Paul Butler]
 description: Wizard of Id's WizMath is a 1984 educational mathematics game published
   by Sierra On-Line and developed by Sydney Development Corp., starring Spook from
@@ -19,15 +19,15 @@ tags: [1980s, educational, sierra]
 ---
 # Wizard of Id's WizMath
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
 Wizard of Id's WizMath is an educational mathematics game released in 1984 by Sierra On-Line, built around characters from The Wizard of Id, the comic strip created by Brant Parker and Johnny Hart.[^ref-1][^ref-12][^ref-16][^ref-19][^ref-20] The game was developed by Sydney Development Corp., with design credited to Jewell Couch, Rick Banks, and Steve Armstrong and sound by Paul Butler.[^ref-2][^ref-7] Mental Floss describes it as an "edutainment program" produced by Sierra, which later became known for King's Quest and Leisure Suit Larry.[^ref-25]
 
-MobyGames lists 1984 releases on ColecoVision, Commodore 64, and Apple II, all published by Sierra On-Line; the Commodore 64 version was ported by Sigma Development Group.[^ref-2][^ref-22] Players control Spook, who is trying to escape from the King of Id's dungeons while the jailer Turnkey pursues him.[^ref-4] Lemon64 user Frightmare summed it up as "Educational math game meets sokoban puzzler."[^ref-5]
+MobyGames lists 1984 releases on ColecoVision, Commodore 64, and Apple II, all published by Sierra On-Line; the Commodore 64 version was ported by Sigma Development Group.[^ref-2][^ref-22] Players control Spook, who is trying to escape from the King of Id's dungeons while the jailer Turnkey pursues him.[^ref-4] Lemon64 user Frightmare summed it up as "Educational math game meets sokoban puzzler."[^ref-5] The Apple II box billed it as "A MATH GAME FOR AGES 8 & UP".[^ref-23]
 
-WizMath and Wizard of Id's WizType are the only two educational games built on the strip's characters in 1984 known to have shipped, although Sierra and Sydney also announced Wizworld, Wizlab and Wizspell.[^ref-20][^ref-31] It was not Sierra's first game based on a Johnny Hart strip: Sydney Development's B.C.'s Quest for Tires, designed by Rick Banks and Michael Bate and published by Sierra, came out in 1983.[^ref-24] The ColecoVision cartridge is scarce today; ColecoVision Addict rates it 8 out of 10 for rarity as a loose cartridge and 9 out of 10 complete in box.[^ref-4]
+WizMath and Wizard of Id's WizType are the only two educational games built on the strip's characters in 1984 known to have shipped, although Sierra and Sydney also announced Wizworld, Wizlab and Wizspell.[^ref-20][^ref-31] It was not Sierra's first game based on a Johnny Hart strip: Sydney Development's B.C.'s Quest for Tires, designed by Rick Banks and Michael Bate[^ref-32] and published by Sierra, came out in 1983.[^ref-24] The ColecoVision cartridge is scarce today; ColecoVision Addict gives it rarity ratings of 8 as a loose cartridge and 9 complete in box.[^ref-4]
 
 > [!info]- Game Info
 > **Developer:** Sydney Development Corp.[^ref-2]
@@ -90,7 +90,7 @@ Blocks also work against the jailers. "If you kick a block into a Turnkey, you'l
 
 ### Contemporary Reviews
 
-ROM Magazine's August 1984 report from the Summer Consumer Electronics Show singled out WizMath among Sierra's new Wizard of Id educational games. The writer said the line had "good graphics and gameplay" and that "One that impressed me was 'Wizard of ID'S Wizmath' which makes addition through algebra more enjoyable."[^ref-30]
+ROM Magazine's report from the Summer Consumer Electronics Show (vol. 1 no. 7, which the Internet Archive dates to August 1984) singled out WizMath among Sierra's new Wizard of Id educational games. The writer said the line had "good graphics and gameplay" and that "One that impressed me was 'Wizard of ID'S Wizmath' which makes addition through algebra more enjoyable."[^ref-30]
 
 ### Modern Assessment
 
@@ -227,10 +227,11 @@ WizMath and WizType are the only two Wizard of Id educational games known to hav
 [^ref-21]: [MobyGames – Wizard of Id's WizMath Specs](https://www.mobygames.com/game/41277/wizard-of-ids-wizmath/specs/) – ColecoVision 1-2 players; Commodore 64 floppy, keyboard/joystick, 1-6 players
 [^ref-22]: [MobyGames – Wizard of Id's WizMath Releases](https://www.mobygames.com/game/41277/wizard-of-ids-wizmath/releases/) – 1984 releases on Apple II, ColecoVision, Commodore 64; C64 ported by Sigma Development Group
 [^ref-23]: [Internet Archive – Sierra On-Line Wizard of Id's WizMath (Apple II box, reference card and manual)](https://archive.org/details/stx_Sierra_On-Line_Wizard_of_Ids_WizMath) – Apple II requirements, Chuck Benton credit, Floor Directory, copyright lines
-[^ref-24]: [Wikipedia – B.C.'s Quest for Tires](https://en.wikipedia.org/wiki/B.C.%27s_Quest_for_Tires) – 1983 Sydney Development/Sierra game designed by Rick Banks and Michael Bate
+[^ref-24]: [Wikipedia – B.C.'s Quest for Tires](https://en.wikipedia.org/wiki/B.C.%27s_Quest_for_Tires) – 1983 Sydney Development/Sierra game
 [^ref-25]: [Mental Floss – 8 Things You Might Not Know About The Wizard of Id](https://www.mentalfloss.com/entertainment/comics/facts-about-the-wizard-of-id) – "edutainment program" produced by Sierra in 1984
 [^ref-27]: [Wikipedia – Sydney Development Corporation](https://en.wikipedia.org/wiki/Sydney_Development_Corporation) – Vancouver-based software company founded 1978, early microcomputer game publisher; bankruptcy 23 May 1989
 [^ref-28]: [Wikipedia – B.C. II: Grog's Revenge](https://en.wikipedia.org/wiki/B.C._II:_Grog%27s_Revenge) – 1984 Sydney Development game, sequel to B.C.'s Quest for Tires; publishers include Sierra On-Line
 [^ref-29]: [MobyGames – B.C. II: Grog's Revenge](https://www.mobygames.com/game/10328/bc-ii-grogs-revenge/) – Commodore 64 US release December 1984, published by Sierra On-Line, developed by Sydney Development Corp.
 [^ref-30]: [Internet Archive – ROM Magazine, vol. 1 no. 7 (August 1984)](https://archive.org/details/ROM_Magazine_v1i7) – summer CES report; "Wizard of ID'S Wizmath" comment
 [^ref-31]: [Internet Archive – Computer Games, February 1984](https://archive.org/details/computer_games_feb84) – "Video Game Gazette" item on the Sierra On-Line and Sydney Development Corp. Johnny Hart agreement and the eight announced titles
+[^ref-32]: [CollectorVision – B.C.'s Quest for Tires](https://www.collectorvision.com/games/bcquest.php) – "The video game was first designed by Rick Banks and Michael Bate."
