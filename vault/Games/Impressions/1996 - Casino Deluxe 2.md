@@ -10,7 +10,7 @@ series: Casino Deluxe
 engine: Unknown
 protagonist: Player Avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: Casino Deluxe 2 is a 1996 casino gambling simulation for Windows, developed
   by Impressions Games and published by Sierra On-Line, offering eighteen casino games
   with on-screen strategy advice and a Gambling Academy.
@@ -18,11 +18,11 @@ tags: [1990s, casino-deluxe, sierra, simulation]
 ---
 # Casino Deluxe 2
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
-Casino Deluxe 2 is a gambling simulation game for Windows, developed by [[Impressions Games]] and published by [[Sierra On-Line]] in autumn 1996[^ref-1][^ref-24]. Sierra previewed it as "the upcoming Casino Deluxe II" in the Summer 1996 issue of its InterAction magazine[^ref-20], a mail-order advertisement in the November 1996 issue of Computer Games Strategy Plus listed it at $25[^ref-24], and Sierra's website offered the Windows CD at $29.95 as "available now" in December 1996[^ref-18]. Sierra Chest dates its release to October 22, 1996[^ref-1]. Its box copy invites players to face the "intensity, allure and passion of authentic casino gambling," under the tagline "Beat the odds...to a pulp!"[^ref-2]. The sequel to [[1995 - Casino De Luxe|Casino De Luxe]] (1995), it advertises 3-D SVGA graphics and eighteen casino games[^ref-2][^ref-19].
+Casino Deluxe 2 is a gambling simulation game for Windows, developed by [[Impressions Games]] and published by [[Sierra On-Line]] in autumn 1996[^ref-1][^ref-24][^ref-27]. Sierra previewed it as "the upcoming Casino Deluxe II" in the Summer 1996 issue of its InterAction magazine[^ref-20], a mail-order advertisement in the November 1996 issue of Computer Games Strategy Plus listed it at $25[^ref-24], and Sierra's website offered the Windows CD at $29.95 as "available now" in December 1996[^ref-18]. Sierra Chest dates its release to October 22, 1996[^ref-1]. Its box copy invites players to face the "intensity, allure and passion of authentic casino gambling," under the tagline "Beat the odds...to a pulp!"[^ref-2]. The sequel to [[1995 - Casino De Luxe|Casino De Luxe]] (1995), it advertises 3-D SVGA graphics and eighteen casino games[^ref-2][^ref-19].
 
 The game lets players gamble without risking real money[^ref-4]. Its headline feature is on-screen professional advice, described on the box as "like having a casino expert right by your side"[^ref-2]. A Gambling Academy offers lessons on the games and their histories[^ref-4].
 
@@ -64,17 +64,17 @@ The game offers eighteen casino games[^ref-2]. Sierra's 1996 product page lists 
 - **Table Poker:** 5 Card Draw, 5 Card Stud, and 7 Card Stud[^ref-11] (Sierra's page calls the last "7 Card Draw"[^ref-18])
 - **Table Games:** Blackjack, Craps, Pai Gow Poker, Red Dog[^ref-11], and Roulette[^ref-18]
 
-Players can move between games and floors freely; there is no linear progression[^ref-9].
+Players choose which floor and game to visit[^ref-9].
 
 ### Puzzles and Mechanics
 
-As a gambling simulation, Casino Deluxe 2 has no traditional puzzles[^ref-4]. The Gambling Academy teaches the rules of each game, with tips and game histories[^ref-9]. Sierra's 1.01 patch notes show the game tracks the player's cash and chips across saved games, and that version 1.0 let players split, double down or raise without sufficient funds[^ref-13].
+As a gambling simulation, Casino Deluxe 2 has no traditional puzzles[^ref-4]. The Gambling Academy teaches the rules of each game, with tips and game histories[^ref-9]. Sierra's 1.01 patch notes warn that version 1.0 saved games affected by the money errors will not work with 1.01, and show that version 1.0 let players split, double down or raise without sufficient funds[^ref-13].
 
 ## Reception
 
 ### Contemporary Reviews
 
-The critic reviews known for Casino Deluxe 2 are the two MobyGames lists: two critic reviews: All Game Guide, scored at 70%, and an unscored review from GamePower[^ref-17].
+MobyGames lists two critic reviews: All Game Guide (70%) and an unscored review from GamePower[^ref-17].
 
 In Italy, PC Game Parade's January 1997 news column described it as a gambling simulator with six slot machines and four video poker machines, adding (in the Italian, "ma vi deve piacere il genere", roughly "but you have to like the genre") that it should already be in shops[^ref-25].
 
@@ -98,7 +98,7 @@ Sierra's Summer 1996 preview promised "eight gaming categories with 18 unique ga
 
 ### Production
 
-The box lists 3-D SVGA graphics, "movie quality music" and dealer voices as features[^ref-2][^ref-19]. The CD-ROM included a free laptop version[^ref-5][^ref-19]. Its internet play was limited to Blackjack: Sierra's catalogue described "a Blackjack Internet version for head-to-head play"[^ref-21]. A modern reseller's compatibility listing notes that internet play is not supported[^ref-11].
+The box lists 3-D SVGA graphics, "movie quality music" and dealer voices as features[^ref-2][^ref-19]. The CD-ROM included a free laptop version[^ref-5][^ref-19]. Sierra's catalogue described "a Blackjack Internet version for head-to-head play"[^ref-21]. A modern reseller's compatibility listing notes that internet play is not supported[^ref-11].
 
 ### Technical Specifications
 
@@ -130,7 +130,7 @@ The 256-color palette causes images to "wash out" momentarily when the game swit
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | Autumn 1996 (Sierra Chest: 1996-10-22) | Windows 3.1/95 | Initial release[^ref-1][^ref-24] |
-| 1.01 | By August 1997 | Windows 3.1/95 | Patch fixing Craps, Blackjack, Red Dog, Video Poker bugs and chip problems over $40,000[^ref-13]; listed in PC Gamer's August 1997 patch column as cd2w95.zip[^ref-23] |
+| 1.01 | By August 1997 | Windows 3.1/95 | Patch fixing Craps, Blackjack, Red Dog, Video Poker bugs and chip problems over $40,000[^ref-13]; listed in PC Gamer's August 1997 patch column as cd2w95.zip[^ref-23]; Sierra Help lists separate Windows 3.1 (cd2win31) and Windows 95 (cd2win95) updates[^ref-13] |
 
 ### Easter Eggs and Trivia
 
@@ -210,4 +210,4 @@ The game has been preserved through multiple Internet Archive uploads[^ref-8][^r
 [^ref-24]: [Computer Games Strategy Plus, Issue 72 (November 1996), mail-order advertisement](https://archive.org/details/computer-games-strategy-plus-issue-072-november-1996) – "Casino Deluxe 2 $25"
 [^ref-25]: [PC Game Parade, No. 48 (January 1997, Italian), news item](https://archive.org/details/PCGameParade48) – "Un simulatore di giochi d'azzardo … Si chiama Casino Deluxe 2"; 6 slot machines, 4 video poker; "lo dovreste già trovare in vetrina"
 [^ref-26]: [Sierra Chest – Casino Deluxe 2, packaging & content](https://sierrachest.com/index.php?a=games&id=401&title=casino-deluxe-2&fld=box) – PC CD-ROM, US, large flip-top box; "The manual is included on the CD-ROM as a HLP file, including video clips."
-[^ref-27]: [PriceCharting – Casino Deluxe 2](https://www.pricecharting.com/game/pc-games/casino-deluxe-2) – database entry: ESRB rating "Kids to Adults"
+[^ref-27]: [PriceCharting – Casino Deluxe 2](https://www.pricecharting.com/game/pc-games/casino-deluxe-2) – database entry: ESRB rating "Kids to Adults"; release date October 22, 1996
