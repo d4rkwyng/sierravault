@@ -10,7 +10,7 @@ series: Standalone
 engine: WinG
 protagonist: Player as Powerhouse CEO
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: PowerHouse is a 1995 Windows business simulation about competing energy
   megacorporations, developed by Edward Grabowski Communications Ltd. and published
   by Impressions Games.
@@ -18,7 +18,7 @@ tags: [1990s, impressions, sierra, simulation, standalone]
 ---
 # PowerHouse
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -106,7 +106,7 @@ The design team of Edward Grabowski, David Lester and Chris Foster drew inspirat
 
 ### Production
 
-Development of PowerHouse was completed in May 1995[^ref-2][^ref-3]. Sierra Chest lists the game's first release as June 12, 1995[^ref-13]. On June 20, 1995, Sierra On-Line merged with Software Inspiration Ltd., the parent company of Impressions, in a share exchange[^ref-23]. The game represented a significant technical milestone for Impressions Games, being their first product developed for Microsoft Windows rather than DOS[^ref-5][^ref-8][^ref-11].
+Development of PowerHouse was completed in May 1995[^ref-2][^ref-3]. Sierra Chest lists the game's first release as June 12, 1995[^ref-13]. On June 20, 1995, Sierra On-Line merged with Software Inspiration Ltd., the parent company of Impressions, in a share exchange[^ref-23]. PC Gamer's September 1995 news pages reported the acquisition, naming Powerhouse among Impressions' titles and as part of its fall lineup, "backed by Sierra's big-time marketing resources"[^ref-25]. The game represented a significant technical milestone for Impressions Games, being their first product developed for Microsoft Windows rather than DOS[^ref-5][^ref-8][^ref-11].
 
 The team's solution was to utilize the WinG interface, which allowed PowerHouse to bypass Windows' graphics overhead problems while still taking advantage of the operating system's features[^ref-5]. The developers emphasized their philosophy of creating engaging games rather than mere "spreadsheets with graphics," striving to make the complex economic simulation accessible and entertaining[^ref-5].
 
@@ -251,3 +251,4 @@ PowerHouse appeared in the following compilation:
 [^ref-22]: [Hyper – September 1995 (Issue 22)](https://archive.org/details/hyper-022/page/67/mode/1up) – Chris Wheeler review, p. 67: overall 75, "nine different power sources", presentation praise
 [^ref-23]: [Sierra On-Line Form 10-K for fiscal year ended March 31, 1996 (SEC EDGAR, Wayback Machine)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "On June 20, 1995 the Company also merged with Inspiration, a developer of strategy games, in exchange for 730,352 shares of Sierra's common stock"
 [^ref-24]: [Internet Archive – PowerHouse Manual, credits page](https://archive.org/details/powerhouse-manual/page/n3/mode/1up) – manual credits: designers, producer, programming, graphics, sound and music, voice cast, research and documentation, testing
+[^ref-25]: [PC Gamer, Issue 16 (September 1995), "Sierra acquires Impressions Software" (Internet Archive)](https://archive.org/details/pc-gamer-issue-16-september-1995) – Sierra "recently announced they've acquired Impressions Software, creators of the popular strategy titles Front Lines, High Seas Trader, and Powerhouse"
