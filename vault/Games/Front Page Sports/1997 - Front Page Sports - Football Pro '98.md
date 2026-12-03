@@ -23,7 +23,7 @@ tags: [1990s, front-page-sports, sierra]
 
 ## Overview
 
-Front Page Sports: Football Pro '98 is a comprehensive American football simulation game that in which, as the box put it, players could "Play as Commissioner, General Manager, Coach, or Player"[^ref-6]. Developed by Synergistic Software and published by Sierra On-Line, it shipped for Windows 95 in November 1997, and MobyGames dates the release to November 3, 1997[^ref-2][^ref-5][^ref-8][^ref-9]. Sierra put Miami Dolphins quarterback Dan Marino on the box[^ref-3]. According to Sierra's launch press release, the Front Page Sports: Football series had by then "sold well over half a million units worldwide"[^ref-9].
+Front Page Sports: Football Pro '98 is a comprehensive American football simulation game in which, as the box put it, players could "Play as Commissioner, General Manager, Coach, or Player"[^ref-6]. Developed by Synergistic Software and published by Sierra On-Line, it shipped for Windows 95 in November 1997, and MobyGames dates the release to November 3, 1997[^ref-2][^ref-5][^ref-8][^ref-9]. Sierra put Miami Dolphins quarterback Dan Marino on the box[^ref-3]. According to Sierra's launch press release, the Front Page Sports: Football series had by then "sold well over half a million units worldwide"[^ref-9].
 
 Sierra's own pitch was that "Physics-based ball dynamics, motion-captured movement and individual player AI deliver the most accurate gameplay results of any football simulation"[^ref-5]. The game launched at a street price of $29.95, with a $5 rebate for registered owners of Football Pro '97[^ref-9].
 
