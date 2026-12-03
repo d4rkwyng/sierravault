@@ -11,19 +11,19 @@ series: Front Page Sports
 engine: Unnamed 3D engine (unchanged from previous edition)
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: 'Front Page Sports: Football Pro ''98 is a comprehensive American football
-  simulation game from Synergistic Software and Sierra On-Line that puts players in
-  both the coach''s headset and the quarterback''s cleats.'
+  simulation game from Synergistic Software and Sierra On-Line, played as commissioner,
+  general manager, coach or player.'
 tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports Football Pro 98
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
-Front Page Sports: Football Pro '98 is a comprehensive American football simulation game that puts players in both the coach's headset and the quarterback's cleats[^ref-1]. Developed by Synergistic Software and published by Sierra On-Line, the game shipped for Windows 95 on November 3, 1997[^ref-5][^ref-8][^ref-9]. Sierra put Miami Dolphins quarterback Dan Marino on the box[^ref-3]. According to Sierra's launch press release, the Front Page Sports: Football series had by then "sold well over half a million units worldwide"[^ref-9].
+Front Page Sports: Football Pro '98 is a comprehensive American football simulation game that in which, as the box put it, players could "Play as Commissioner, General Manager, Coach, or Player"[^ref-6]. Developed by Synergistic Software and published by Sierra On-Line, it shipped for Windows 95 in November 1997, and MobyGames dates the release to November 3, 1997[^ref-2][^ref-5][^ref-8][^ref-9]. Sierra put Miami Dolphins quarterback Dan Marino on the box[^ref-3]. According to Sierra's launch press release, the Front Page Sports: Football series had by then "sold well over half a million units worldwide"[^ref-9].
 
 Sierra's own pitch was that "Physics-based ball dynamics, motion-captured movement and individual player AI deliver the most accurate gameplay results of any football simulation"[^ref-5]. The game launched at a street price of $29.95, with a $5 rebate for registered owners of Football Pro '97[^ref-9].
 
@@ -157,7 +157,7 @@ MobyGames classifies the game's perspective as 3rd-person[^ref-2].
 
 ### End of the Front Page Sports Brand
 
-Football Pro '98 was the last football game released under the Front Page Sports banner, but not the last in the series. Computer Games Magazine's review already mentioned "the looming threat of an all-new Football 99"[^ref-13]. Sierra retired the Front Page Sports logo for *NFL Football Pro '99*, which was released on December 22, 1998[^ref-27] and recalled on January 21, 1999 because of its many bugs[^ref-31]. Wikipedia describes *NFL Football Pro '99* as "the seventh and final version of the Front Page Sports Football franchise"; a planned 2000 version was cancelled after the recall[^ref-28].
+Football Pro '98 was the last football game released under the Front Page Sports banner, but not the last in the series. Computer Games Magazine's review already mentioned "the looming threat of an all-new Football 99"[^ref-13]. Sierra retired the Front Page Sports logo for *NFL Football Pro '99*, which was released on December 22, 1998[^ref-27] and had been recalled by January 21, 1999 because of its many bugs[^ref-31]. Wikipedia describes *NFL Football Pro '99* as "the seventh and final version of the Front Page Sports Football franchise"; a planned 2000 version was cancelled after the recall[^ref-28].
 
 The community still remembers the '98 edition fondly. One GOG fan noted: "after that we stopped playing because nobody wanted to play anything else"[^ref-18]. Years later, a Steam community member wrote of "the Original FPS Football 98": "Incredible after all these years we still have nothing that can come close"[^ref-26].
 
@@ -201,7 +201,6 @@ These community efforts:
 
 ## References
 
-[^ref-1]: [Retro Replay](https://retro-replay.com/db/windows/front-page-sports-football-pro-98/) - Game description
 [^ref-2]: [MobyGames](https://www.mobygames.com/game/41377/front-page-sports-football-pro-98/) - Credits (108 people), description, perspective, critic score
 [^ref-3]: [Web Archive - GameSpot News](https://web.archive.org/web/19990220003852/http://headline.gamespot.com/news/97_08/15_football/index.html) - Dan Marino cover announcement
 [^ref-5]: [ESPN / GameSpot Review Index](https://www.espn.com/vgr/pc_fpsfbp98.html) - Developer, Sierra company line, requirements, SpotScore
