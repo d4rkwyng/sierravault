@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: 'Not documented (sound engine by Human Machine Interfaces)'
 protagonist: Team Manager (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-13'
+last_updated: '2026-12-03'
 description: 'Front Page Sports: Baseball ''94 is a 1994 DOS baseball simulation developed
   by Dynamix and published by Sierra On-Line, the first baseball game in the Front Page
   Sports line, combining career-league management with physics-based on-field play.'
@@ -18,7 +18,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports: Baseball '94
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -121,7 +121,7 @@ MobyGames lists 63 people in the credits (48 developers, 15 thanks)[^ref-19]. Ke
 | Role | Credit |
 |------|--------|
 | Lead Designer | [[Allen Mcpheeters\|L. Allen McPheeters]] |
-| Additional Design | [[Scott Youngblood]], Doug Johnson |
+| Additional Design | [[Scott Youngblood]], [[Doug Johnson]] |
 | Associate Producer | [[Scott Youngblood]] |
 | Original Concept / Executive Producer | [[Patrick Cook]] |
 | Lead Simulation Programmer | David McClurg |
@@ -138,7 +138,7 @@ Bill James is among those listed under special thanks[^ref-20]. CGW's spec box n
 
 | Version | Date | Notes |
 |---------|------|-------|
-| 1.0 | 1994 | DOS release, floppy and CD-ROM; US and UK[^ref-22] |
+| 1.0 | 1994 | DOS release, floppy and CD-ROM[^ref-4]; US and UK[^ref-22] |
 | 1.01 | 12/2/94 (listed in CGW, February 1995) | "fixes many reported problems, including crash bugs and General Manager AI"[^ref-28] |
 | 1.02 | 2/3/95 (listed in CGW, April 1995) | Also fixes "roster handling bugs"[^ref-29] |
 
@@ -158,6 +158,8 @@ CGW reported in May 1995 that a *Front Page Sports: Baseball '95* had been in th
 - [Old-Games.com](https://www.old-games.com/download/4645/front-page-sports-baseball-pro) (game and manual)[^ref-18]
 
 ## See Also
+
+- [[Front Page Sports Series]]
 
 - [[1993 - Front Page Sports - Football Pro|← Previous: Front Page Sports - Football Pro]]
 - [[1994 - Front Page Sports - Football Pro '95|→ Next: Front Page Sports - Football Pro '95]]
