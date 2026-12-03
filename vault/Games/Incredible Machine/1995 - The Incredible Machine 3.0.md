@@ -10,7 +10,7 @@ series: The Incredible Machine
 engine: Custom (Dynamix)
 protagonist: N/A (Player-controlled contraptions)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 composer: [Jan Paul Moorhead (LoudMouth Productions)]
 description: The Incredible Machine 3.0 (also referred to as The Incredible Machine
   Version 3.0) is a 1995 puzzle video game for Windows and Macintosh, developed by
@@ -19,7 +19,7 @@ tags: [1990s, dynamix, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Machine 3.0
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 

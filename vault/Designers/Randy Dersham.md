@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Rise of the Dragon", "Trophy Bass", "Front Page Sports: Trophy Rivers", "Social City"]
 companies: ["Dynamix", "Jeff Tunnell Productions", "Sierra On-Line", "Electronic Arts", "Acclaim", "Playdom", "Disney Interactive", "Zynga"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-03"
 ---
 # Randy Dersham
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -21,7 +21,7 @@ After Dynamix he worked at Electronic Arts and Acclaim, ran Playdom's Eugene stu
 
 ### Dynamix
 
-Dersham studied photography at the University of Oregon: "I graduated from the University of Oregon as a photography major. Later, I got into the computer game business starting off building an art department for a new studio in Eugene, OR."[^ref-20] His earliest MobyGames credits are for photography: an "Artists' Photo" credit on Arcticfox (1986) and photography on *Deathtrack* (1989).[^ref-21][^ref-8]
+Dersham studied photography at the University of Oregon: "I graduated from the University of Oregon as a photography major. Later, I got into the computer game business starting off building an art department for a new studio in Eugene, OR."[^ref-20] His earliest MobyGames credits are for photography: an "Artists' Photo" credit on Arcticfox (1986) and photography on *Deathtrack* (1989).[^ref-21] IMDb lists Arcticfox under its Camera and Electrical Department.[^ref-8]
 
 He was Director of Image Production on [[1989 - A-10 Tank Killer|A-10 Tank Killer]] and [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]] (both 1989), [[1990 - Red Baron|Red Baron]] (1990) and [[1992 - Aces of the Pacific|Aces of the Pacific]] (1992), and Image Department Director on [[1990 - Stellar 7|Stellar 7]] (1990).[^ref-21] On [[1990 - Rise of the Dragon|Rise of the Dragon]] he was art director: "Under the art direction of Randy Dersham, Robert Caracol created all the concept art and characters," Dynamix co-owner Kevin Ryan recalled in a 2007 history of the studio's adventure games.[^ref-11] On [[1991 - Heart of China|Heart of China]] (1991) he is credited for image production and the Hong Kong video, and IMDb lists him in the role of "Old salt."[^ref-21][^ref-8]
 
@@ -53,13 +53,13 @@ Dersham designed and produced [[1995 - Trophy Bass|Trophy Bass]], directed and w
 
 ## Personal Life and Other Interests
 
-Around 2009 Dersham described himself as co-owner of Tatman Wooden Boats, adding: "My day job is as an executive in the computer games industry helping great games get made by very talented people."[^ref-4][^ref-6] Explaining modern wooden drift boats that year, he said: "Today, using polyurethanes, you essentially have a fiberglass encapsulated boat."[^ref-6] His profile lists him as executive director of the McKenzie River Drift Boat Museum from 2006 to 2018.[^ref-16]
+In his WoodenBoatPeople profile Dersham described himself as co-owner of Tatman Wooden Boats, adding: "My day job is as an executive in the computer games industry helping great games get made by very talented people."[^ref-4] Explaining modern wooden drift boats in a January 2009 interview, he said: "Today, using polyurethanes, you essentially have a fiberglass encapsulated boat."[^ref-6] His profile lists him as executive director of the McKenzie River Drift Boat Museum from 2006 to 2018, and then executive director of the McKenzie River Discovery Center from 2018 to 2020.[^ref-16]
 
 His documentary *Oregon's Boat* premiered in late 2024; its Springfield debut at the Wildish Theater drew an overflow crowd.[^ref-19] The film runs 35 minutes, according to its official site.[^ref-30] It was "one of four finalists for Best Documentary Feature of the Winter 2025 Oregon Documentary Film Festival,"[^ref-19] and the film's official site lists it as the festival's winner for Best Documentary Feature, along with awards including Best of Show: Biography at the Nature Without Borders International Film Festival and Best Documentary Short at the Wild Rivers Film Festival 2025.[^ref-31] Fly Fish Journal carries the film with a description credited to Dersham.[^ref-29] By April 2025 a Travel McKenzie River interviewer wrote that it had "won several awards and honorable mentions."[^ref-20]
 
 ## Design Philosophy
 
-Dersham has published little about design theory, so this section gives only his own words. On the fishing games, he said: "We can say without a doubt that it's taken real fishermen to make a series of fishing titles this good."[^ref-23] Around 2009 he wrote that his "day job is as an executive in the computer games industry helping great games get made by very talented people."[^ref-4] Describing his documentary *Oregon's Boat*, he called it "an expository documentary that explores the evolution and enduring influence of the McKenzie River Drift Boat."[^ref-29]
+Dersham has published little about design theory, so this section gives only his own words. On the fishing games, he said: "We can say without a doubt that it's taken real fishermen to make a series of fishing titles this good."[^ref-23] In his WoodenBoatPeople profile he wrote that his "day job is as an executive in the computer games industry helping great games get made by very talented people."[^ref-4] Describing his documentary *Oregon's Boat*, he called it "an expository documentary that explores the evolution and enduring influence of the McKenzie River Drift Boat."[^ref-29]
 
 ## Legacy
 
@@ -119,24 +119,24 @@ Roles follow MobyGames.[^ref-21] A blank company cell means the source used here
 
 [^ref-2]: [MobyGames - Randy Dersham (Wayback, September 2025)](http://web.archive.org/web/20250907062544/https://www.mobygames.com/person/410/randy-dersham/) — "Credited on 35 games"
 [^ref-3]: [Sierra Gamers - Questions for Ken](https://www.sierragamers.com/forums/topic/questions-for-ken/) — Ken Williams, March 2007: "the head of our Dynamix subsidiary in Oregon. An incredibly creative guy!… still running Dynamix when we sold the company"; a forum user notes his later Acclaim credits
-[^ref-4]: [Wooden Boat People Profile](http://woodenboatpeople.org/profile/2he24akna7y2z) — Self-written profile (ca. 2009): "hooked on helping people build their own wooden boat", Tatman co-ownership, "day job"
+[^ref-4]: [Wooden Boat People Profile](http://woodenboatpeople.org/profile/2he24akna7y2z) — Self-written profile (undated): "hooked on helping people build their own wooden boat", Tatman co-ownership, "day job"
 [^ref-6]: [Oregon Fly Fishing Blog Interview](https://oregonflyfishingblog.com/2009/01/30/qa-wooden-mckenzie-drift-boats-with-randy-dersham/) — January 30, 2009: polyurethane quote; Tatman Wooden Boats
-[^ref-8]: [IMDb Profile](https://www.imdb.com/name/nm1715854/) — Arcticfox (1986) photographer, Rise of the Dragon art director, Heart of China "Old salt" (dossier copy, January 2026)
+[^ref-8]: [IMDb Profile](https://www.imdb.com/name/nm1715854/) — Arcticfox (1986) listed under Camera and Electrical Department, Rise of the Dragon art director, Heart of China "Old salt"
 [^ref-11]: [Adventure Classic Gaming - A short personal history of Dynamix's adventure games](http://www.adventureclassicgaming.com/index.php/site/features/268/) — By Kevin Ryan, Dynamix owner-partner, first posted 23 October 2007: "Under the art direction of Randy Dersham, Robert Caracol created all the concept art and characters"
 [^ref-13]: [Sierra Gamers Forum – Sierra History Questions](https://www.sierragamers.com/forums/topic/sierra-history-questions/) — Ken Williams, 2008: "Randy Dersham – He was the studio head for Dynamix (In Oregon)"
 [^ref-14]: [Oregon Business Magazine - Game designers adapt to changing market](https://oregonbusiness.com/2532-game-designers-adapt-to-changing-market/) — April 4, 2011 news brief summarizing a Register-Guard story: Playdom "a Disney company"; opened Playdom's Eugene office in August 2009; about 40 employees; "another high-growth time"
 [^ref-15]: [GDC Online Awards Archive (Wayback)](https://web.archive.org/web/20190513070919/http://gdconlineawards.com/archive/gdcoa_1st.html) — Best Social Network Game, 2010: "WINNER: Social City (Playdom) Alex Swanson, Dan Yue, Randy Dersham"
-[^ref-16]: [LinkedIn Profile](https://www.linkedin.com/in/randydersham/) — Recommendations (Janosov; FrontierVille "five consecutive quarters"); McKenzie River Drift Boat Museum 2006–2018 (dossier copy, January 2026)
+[^ref-16]: [LinkedIn Profile](https://www.linkedin.com/in/randydersham/) — Recommendations (Janosov; FrontierVille "five consecutive quarters"); McKenzie River Drift Boat Museum 2006–2018; Executive Director, McKenzie River Discovery Center 2018–2020
 [^ref-19]: [McKenzie River Reflections (Wayback, January 2025)](http://web.archive.org/web/20250119073348/https://www.mckenzieriverreflectionsnewspaper.com/story/2024/12/05/news/oregons-boat-premieres/7474.html) — December 5, 2024: "Oregon's Boat" premiere at the Wildish Theater "last week", overflow crowd; "one of four finalists for Best Documentary Feature of the Winter 2025 Oregon Documentary Film Festival"; "shifted his focus to filmmaking after a long career in the video game industry"
 [^ref-20]: [Travel McKenzie River Interview (Wayback)](https://web.archive.org/web/20250517112659/https://travelmckenzieriver.com/2025/04/25/interview-with-randy-dersham-director-of-oregons-boat/) — April 2025: University of Oregon photography major; built an art department for a new Eugene studio; interviewer: film "has won several awards and honorable mentions"
 [^ref-21]: [MobyGames - Randy Dersham credits (Wayback, September 2022)](http://web.archive.org/web/20220922060013/https://www.mobygames.com/developer/sheet/view/developerId,410/) — Full credit list by role
 [^ref-22]: [Adweek - New hires in social gaming: King.com, Wooga, Zynga](https://www.adweek.com/performance-marketing/new-hires-in-social-gaming-king-com-wooga-zynga/) — Kathleen De Vere, January 5, 2012: Zynga hires "Disney/Playdom's former VP-executive producer Randy Dersham as general manager"
-[^ref-23]: [InterAction Magazine, Vol. 10 No. 4 (Holiday 1997) – Internet Archive](https://archive.org/details/033_interaction_volume_10_number_4_holiday_1997) — John Sauer, "The Perfect Fishing", p. 64: "Says Trophy Bass originator Randy Dersham… it's taken real fishermen to make a series of fishing titles this good" (checked against page image)
-[^ref-24]: [MobyGames - Turbo Learning: Mega Math](https://www.mobygames.com/game/3415/turbo-learning-mega-math/) — DOS release: developed by Jeff Tunnell Productions, published by Sierra On-Line (read via the MobyGames API, October 2026)
-[^ref-25]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — DOS release: developed by Jeff Tunnell Productions, published by Sierra On-Line (read via the MobyGames API, October 2026)
-[^ref-26]: [MobyGames - The Incredible Toon Machine](https://www.mobygames.com/game/9601/the-incredible-toon-machine/) — Windows 3.x releases: developed by Jeff Tunnell Productions (read via the MobyGames API, October 2026)
+[^ref-23]: [InterAction Magazine, Vol. 10 No. 4 (Holiday 1997) – Internet Archive](https://archive.org/details/033_interaction_volume_10_number_4_holiday_1997) — John Sauer, "The Perfect Fishing", p. 64: "Says Trophy Bass originator Randy Dersham… it's taken real fishermen to make a series of fishing titles this good"
+[^ref-24]: [MobyGames - Turbo Learning: Mega Math](https://www.mobygames.com/game/3415/turbo-learning-mega-math/) — DOS release: developed by Jeff Tunnell Productions, published by Sierra On-Line
+[^ref-25]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — DOS release: developed by Jeff Tunnell Productions, published by Sierra On-Line
+[^ref-26]: [MobyGames - The Incredible Toon Machine](https://www.mobygames.com/game/9601/the-incredible-toon-machine/) — Windows 3.x releases: developed by Jeff Tunnell Productions
 [^ref-27]: [MobyGames - Lode Runner: The Legend Returns credits, Windows 3.x (Wayback, February 2018)](http://web.archive.org/web/20180211215452/http://www.mobygames.com:80/game/win3x/lode-runner-the-legend-returns/credits) — "JEFF TUNNELL PRODUCTIONS Executive Producer Jeffrey Tunnell Producer Randy Dersham"; developed by Presage Software
-[^ref-28]: [GameDev.net - At the Indie Games Con 2002](https://www.gamedev.net/tutorials/industry/event-coverage/at-the-indie-games-con-2002-r1868/) — Event coverage: "industry veterans like Jeff Tunnell and Randy Dersham"; "Publishers View of Developers. Presenter: Randy Dersham… formerly of Electronic Arts" (read via ScraperAPI, November 2026)
+[^ref-28]: [GameDev.net - At the Indie Games Con 2002](https://www.gamedev.net/tutorials/industry/event-coverage/at-the-indie-games-con-2002-r1868/) — Event coverage: "industry veterans like Jeff Tunnell and Randy Dersham"; "Publishers View of Developers. Presenter: Randy Dersham… formerly of Electronic Arts"
 [^ref-29]: [The Fly Fish Journal - Oregon's Boat](https://theflyfishjournal.com/blogs/curated-content/oregons-boat) — Film page with a description "From Randy Dersham": "an expository documentary that explores the evolution and enduring influence of the McKenzie River Drift Boat"
 [^ref-30]: [Oregon's Boat - official site](https://oregonsboat.org/) — "Play Movie (Run time: 35 minutes)"; five-act story of the McKenzie River Drift Boat
 [^ref-31]: [Oregon's Boat - Film Awards & Accolades](https://oregonsboat.org/awards) — Film's official site: "Oregon Documentary Film Festival (Winter 2025) Winner — Best Documentary Feature"; also lists Best of Show — Biography (Nature Without Borders) and Winner — Best Documentary Short (Wild Rivers Film Festival 2025)
