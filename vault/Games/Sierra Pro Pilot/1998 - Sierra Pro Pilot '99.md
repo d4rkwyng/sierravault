@@ -10,14 +10,14 @@ series: Pro Pilot
 engine: null
 protagonist: null
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: 'Pro Pilot ''99: The Complete Flight Simulator was Dynamix''s 1998 follow-up to Pro Pilot 98,
   adding 3Dfx graphics, a pop-up Operator''s Handbook, NAFI-developed tutorials, the Cessna 172R and Western European scenery.'
 tags: [1990s, pro-pilot, sierra, dynamix, simulation]
 ---
 # Sierra Pro Pilot '99
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -209,7 +209,7 @@ MobyGames lists Pro Pilot '99 as included in *Sierra's Fliegende Asse* (2001), a
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold. There's no GOG or Steam listing (checked November 12, 2026).
+- Not currently sold. There's no GOG or Steam listing.
 
 **Download / Preservation**
 - [Internet Archive – Pro Pilot '99 Demo](https://archive.org/details/PP99DEMO)
