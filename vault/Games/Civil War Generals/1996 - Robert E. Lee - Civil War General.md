@@ -9,14 +9,14 @@ platforms: [Microsoft Windows]
 series: Civil War Generals
 protagonist: Robert E. Lee
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: 'Robert E. Lee: Civil War General is a turn-based strategy wargame developed
   by Impressions Games and released by Sierra On-Line on August 24, 1996, for Windows 3.1 and Windows 95.'
 tags: [1990s, civil-war-generals, sierra, strategy]
 ---
 # Robert E. Lee: Civil War General
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -51,7 +51,7 @@ The game features three difficulty levels and includes a tutorial[^ref-17]. Indi
 
 ### Structure and Progression
 
-Robert E. Lee: Civil War General employs a campaign system "similar to SSI's popular Panzer General"[^ref-48], with the campaign mode only playable from the Confederate perspective[^ref-8][^ref-48]. As one player noted, "If you win battles you gain more resources, if you lose you run out"[^ref-18], creating a resource management element that drives strategic decision-making.
+Robert E. Lee: Civil War General employs "a similar campaign system to SSI's popular Panzer General"[^ref-48], with the campaign mode only playable from the Confederate perspective[^ref-8][^ref-48]. As one player noted, "If you win battles you gain more resources, if you lose you run out"[^ref-18], creating a resource management element that drives strategic decision-making.
 
 The game includes eight battles: seven historical and one hypothetical[^ref-57]. Players can also fight individual battles from either the Union or Confederate perspective, providing flexibility beyond the main campaign[^ref-8][^ref-48]. Old-Games.com's review praised the game's "solid game play, a high degree of historical accuracy and superb background notes in the manual"[^ref-35].
 
@@ -65,7 +65,7 @@ Historical depth was a selling point: the CGSP preview promised "a complete mult
 
 ### Contemporary Reviews
 
-Reviews were mostly favorable, with one prominent dissent: Computer Games Strategy Plus found the game overly shallow[^ref-9][^ref-63]. It was a finalist for Computer Gaming World's 1996 "Wargame of the Year" award (won by Battleground 4: Shiloh) and a finalist for the Codie award for "Best Strategy Software Game"[^ref-9]. Online Gaming Review reported that "general impressions on Civil War General have been almost entirely favorable"[^ref-52]. Computer Gaming World's Terry Coleman reviewed it alongside SSI's Age of Rifles under the headline "Rebel Generals", observing that "Lee is meant to be simpler to play, but it has a lot of subtleties"[^ref-62]. Computer Games Strategy Plus reviewer Robert Mayer was less impressed, calling it "another one of the Panzer General's androgynous offspring" and "a good introduction to wargaming, but one that barely hints at the joys of complexity and detail that make up the heart of true wargaming"[^ref-63].
+Reviews were mostly favorable, with one prominent dissent: Computer Games Strategy Plus found the game overly shallow[^ref-9][^ref-63]. It was a finalist for Computer Gaming World's 1996 "Wargame of the Year" award (won by Battleground 4: Shiloh) and a finalist for the Codie award for "Best Strategy Software Game"[^ref-9]. Online Gaming Review reported that "general impressions on Civil War General have been almost entirely favorable"[^ref-52]. Computer Gaming World's Terry Coleman reviewed it alongside SSI's Age of Rifles under the headline "Rebel Generals", observing that "Lee is meant to be simpler to play, but it has a lot of subtleties"[^ref-62]. Coleman credited it with "the most entertaining Civil War campaign" but pointed to "curious omissions in terms of battles", and the review listed a price of $59.95[^ref-62][^ref-9]. Computer Games Strategy Plus reviewer Robert Mayer was less impressed, calling it "another one of the Panzer General's androgynous offspring" and "a good introduction to wargaming, but one that barely hints at the joys of complexity and detail that make up the heart of true wargaming"[^ref-63].
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
@@ -74,7 +74,7 @@ Reviews were mostly favorable, with one prominent dissent: Computer Games Strate
 | PC Gamer | 84% | "A serious wargame, wrapped in a friendly multimedia package"[^ref-54] |
 | GameSpot | 8.2/10 | "If you like Civil War games, this one deserves a place by your computer"[^ref-17] |
 | MobyGames | 73% | Critics average, based on 14 ratings (as of October 2026)[^ref-31] |
-| My Abandonware | 4.29/5 | Based on 56 user votes[^ref-34] |
+| My Abandonware | 4.3/5 | Based on 57 user votes[^ref-34] |
 
 ### Sales
 
@@ -100,7 +100,7 @@ Next Generation's report on Sierra's 1996 schedule listed the game for June as "
 
 The game was designed by Jeffrey Fiske with music composed by Jason P. Rinaldi, Keith Zizza, and Steven Serafino[^ref-9][^ref-59]. MobyGames credits Impressions founder [[David Lester]] as executive producer and Chris Beatrice as art director[^ref-61]. The team researched the war through history books and, increasingly, the Internet, and worked to reproduce the historical battlefields, including the exact placement of each brigade[^ref-9]. It worked with documentary maker Jay Wertz to obtain full motion video of Civil War reenactments, and licensed artwork by Civil War painter Mort Künstler[^ref-9].
 
-The final game ran on Windows 3.1 or Windows 95[^ref-57]. Bull Run (First Manassas) was included despite Lee's absence from that engagement because of the battle's importance[^ref-7][^ref-57].
+The final game ran on Windows 3.1 or Windows 95[^ref-57]. Bull Run (First Manassas) was included despite Lee's absence from that engagement because of the battle's importance[^ref-7][^ref-57][^ref-62].
 
 ### Technical Achievements
 
