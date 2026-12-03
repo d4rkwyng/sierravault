@@ -10,14 +10,14 @@ series: N/A
 engine: Machine Language
 protagonist: Rebel Soldier
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: Cannonball Blitz is a 1982 action platformer developed by Olaf Lubeck
   and published by On-Line Systems, the company that would later become Sierra On-Line.
 tags: [1980s, sierra]
 ---
 # Cannonball Blitz
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -50,7 +50,7 @@ The game's promotional materials emphasized the dire odds facing the player: "Ro
 
 ### Interface and Controls
 
-Cannonball Blitz can be played with either a joystick or the keyboard; at startup the game asks which the player wants to use, and one MobyGames reviewer found it "much easier with joystick."[^ref-2] John Romero, who played with the keyboard, wrote that "The only problems with the game were its keyboard control, but that was typical of the Apple II."[^ref-2] The single-player game required precise timing to navigate obstacles and jump over or avoid the rolling cannonballs descending from the castle above.[^ref-5]
+Cannonball Blitz can be played with either a joystick or the keyboard; at startup the game asks which the player wants to use, and one MobyGames reviewer found it "much easier with joystick."[^ref-2] John Romero wrote that "The only problems with the game were its keyboard control, but that was typical of the Apple II."[^ref-2] The single-player game required precise timing to navigate obstacles and jump over or avoid the rolling cannonballs descending from the castle above.[^ref-5]
 
 ### Structure and Progression
 
@@ -78,7 +78,7 @@ Cannonball Blitz received positive attention from gaming publications of its era
 
 ### Modern Assessment
 
-The game has received retrospective analysis from notable industry figures. John Romero, who would go on to co-create DOOM and Quake, wrote a short player review of Cannonball Blitz on MobyGames in 2005, praising it as "the best Donkey Kong clone on the Apple II when it debuted."[^ref-2] He noted that "the sounds were charming and the animation was decent" for its time.[^ref-2]
+The game has received retrospective analysis from notable industry figures. John Romero, who went on to co-found id Software and design Doom and Quake,[^ref-28] wrote a short player review of Cannonball Blitz on MobyGames in 2005, praising it as "the best Donkey Kong clone on the Apple II when it debuted."[^ref-2] He noted that "the sounds were charming and the animation was decent" for its time.[^ref-2]
 
 However, not all modern assessments have been as favorable. One MobyGames player review, by ClarkBHM in 2004, found the game fell short of its potential: "A good idea for a game in theory, but CannonBall Blitz fell much too far short of the mark."[^ref-2]
 
@@ -106,7 +106,7 @@ The game was written in machine language.[^ref-4] Sources disagree on the year: 
 
 ### Technical Achievements
 
-The game reproduced the three-screen structure of Donkey Kong while implementing unique mechanical twists appropriate for home computer hardware.[^ref-2] The balloon mechanic, allowing players to catch and ride balloons to higher platforms, was called an innovation by one MobyGames reviewer.[^ref-2][^ref-24]
+The game reproduced the three-screen structure of Donkey Kong while adding its own mechanical twists.[^ref-2] The balloon mechanic, allowing players to catch and ride balloons to higher platforms, was called an innovation by one MobyGames reviewer.[^ref-2][^ref-24]
 
 After the game loads, an animation shows a soldier shooting a cannonball at the castle, which is destroyed to reveal the author.[^ref-2] *Ahoy!*'s 1984 review of the VIC-20 cartridge called the animation "lovely to behold—if drab" and the sound effects "unbelievable",[^ref-25] and John Romero later recalled of the Apple II original that "the sounds were charming and the animation was decent."[^ref-2]
 
@@ -138,7 +138,7 @@ No documented cut content has been identified in the available research material
 | VIC-20 Port | 1983 | VIC-20 | Cartridge, released under Sierra's short-lived SierraVision label[^ref-23][^ref-25] |
 | TI-99/4A Port | 1984 | TI-99/4A | Published by Sierra On-Line[^ref-5] |
 
-**Platform Notes:** The VIC-20 version was also catalogued under the alternate name "Balloon Blitz" according to TOSEC databases.[^ref-14]
+**Platform Notes:** Games Database lists a Commodore VIC-20 version alongside the Apple II original.[^ref-14][^ref-21]
 
 ### Technical Issues
 
@@ -224,14 +224,14 @@ On-Line Systems had published action games from its start, but the company "was 
 [^ref-2]: [MobyGames – Cannonball Blitz Reviews](https://www.mobygames.com/game/9300/cannonball-blitz/reviews/) – John Romero review, development history, contemporary analysis
 [^ref-3]: [Wikipedia – Cannonball Blitz](https://en.wikipedia.org/wiki/Cannonball_Blitz) – gameplay description, reviews, copy protection notoriety
 [^ref-4]: [Sierra Chest – Cannonball Blitz](https://www.sierrachest.com/index.php?a=games&id=442&title=cannonball-blitz&fld=general) – original promotional text, engine details, platform list
-[^ref-5]: [MobyGames – Cannonball Blitz Main Page](https://www.mobygames.com/game/9300/cannonball-blitz/) – credits, technical specs, ratings, platform releases, level descriptions (read via the MobyGames API)
+[^ref-5]: [MobyGames – Cannonball Blitz Main Page](https://www.mobygames.com/game/9300/cannonball-blitz/) – credits, technical specs, ratings, platform releases, level descriptions
 [^ref-6]: [LaunchBox Games Database – Cannonball Blitz](https://gamesdb.launchbox-app.com/games/details/83426-cannonball-blitz) – gameplay mechanics, platform information
 [^ref-7]: [GOG Dreamlist – Cannonball Blitz](https://www.gog.com/dreamlist/game/cannonball-blitz-1982) – community wishlist entry (not sold); gameplay description
 [^ref-9]: [Glitchwave – Cannonball Blitz](https://glitchwave.com/game/cannonball-blitz/) – aggregate rating
 [^ref-10]: [My Abandonware – Cannonball Blitz](https://www.myabandonware.com/game/cannonball-blitz-74f) – file sizes, user ratings, release dates
 [^ref-12]: [Internet Archive – 4am Crack Collection](https://archive.org/details/CannonballBlitz_4amCrack) – crack number, preservation details
 [^ref-13]: [Internet Archive – Apple II Compilation](https://archive.org/details/a2_cple_Cannonball_Blitz_Night_Crawler_Snack_Attack_Sn0ggle_Tranquility_Base) – disk format specifications
-[^ref-14]: [Games Database – VIC-20 Version](https://www.gamesdatabase.org/game/commodore-vic-20/cannonball-blitz) – alternate naming, platform availability
+[^ref-14]: [Games Database – VIC-20 Version](https://www.gamesdatabase.org/game/commodore-vic-20/cannonball-blitz) – VIC-20 version listing
 [^ref-15]: [The Cutting Room Floor – Cannonball Blitz](https://tcrf.net/Cannonball_Blitz) – hidden copy protection message
 [^ref-17]: [Internet Archive – Choplifter Compilation](https://archive.org/details/Compilation_Choplifter_Cannonball_Blitz_Zenith) – compilation appearance
 [^ref-19]: [Internet Archive – Games Collection](https://archive.org/details/Games_Sneakers_Cannonball_Blitz_Asteroids_Centepede) – compilation appearance
@@ -243,3 +243,4 @@ On-Line Systems had published action games from its start, but the company "was 
 [^ref-25]: [Ahoy! #1 (January 1984)](https://archive.org/stream/ahoy_magazine/Ahoy-001_djvu.txt) – E.C. Meade review of the VIC-20 cartridge
 [^ref-26]: [Internet Archive – Cannonball Blitz physical preservation](https://archive.org/details/on-line-cannonball-blitz-a2-ph) – On-Line Systems original disk, item dated 1981
 [^ref-27]: [Krakowicz's Kracking Korner: The Basics of Kracking II (textfiles.com)](http://www.textfiles.com/100/krckwczt.app) – cracking tutorial quoting Lubeck's track 17, sector D challenge "YOU'LL NEVER CRACK IT"
+[^ref-28]: [Wikipedia – John Romero](https://en.wikipedia.org/wiki/John_Romero) – co-founded id Software; designed Doom (1993) and Quake (1996)
