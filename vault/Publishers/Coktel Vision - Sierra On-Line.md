@@ -5,11 +5,11 @@ founded: 1984
 defunct: 2011
 headquarters: "Paris, France"
 parent_company: "Sierra On-Line (1993-1996); CUC Software, Havas and Vivendi Universal (1996-2005); Mindscape (2005-2011)"
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 ---
 # Coktel Vision
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -23,7 +23,7 @@ For detailed information about the studio's development history, see [[Coktel Vi
 
 According to Wikipedia, as part of the deal Sierra published Coktel's French titles worldwide, while Coktel localised Sierra's games and published them through its own Tomahawk label.[^ref-1] French magazines of 1993 do not bear that out: *Tilt* credited Sierra's French releases to Sierra as publisher, with Ubi Soft as distributor.[^ref-25][^ref-26][^ref-27][^ref-28] Sierra On-Line also published the Gobliiins series, and when Sierra became involved with the third game, Goblins 3 was renamed Goblins Quest 3 to align it with Sierra's King's Quest, Police Quest and Space Quest series.[^ref-7][^ref-3] Sierra published Goblins Quest 3 in the United States in March 1994.[^ref-24]
 
-In February 1996 CUC International agreed to buy Sierra, and the purchase was completed on 24 July 1996; Coktel became part of CUC's software branch.[^ref-18][^ref-22][^ref-1] That branch was sold to Havas, by then a subsidiary of Vivendi, in a deal announced in November 1998 and completed on 12 January 1999.[^ref-20][^ref-21][^ref-23] After Urban Runner became a commercial failure in 1996, Coktel turned from adventure games to educational titles, focusing on the European market.[^ref-1]
+In February 1996 CUC International agreed to buy Sierra, and the purchase was completed on 24 July 1996; Coktel became part of CUC's software branch.[^ref-18][^ref-22][^ref-1] CUC then merged with HFS Incorporated to form Cendant,[^ref-1] and the software branch was sold to Havas, by then a subsidiary of Vivendi, in a deal announced in November 1998 and completed on 12 January 1999.[^ref-20][^ref-21][^ref-23] After Urban Runner became a commercial failure in 1996, Coktel turned from adventure games to educational titles, focusing on the European market.[^ref-1]
 
 ## Games Published (Sierra Archive)
 
@@ -56,7 +56,7 @@ Adventure Gamers keeps a fuller catalogue of Coktel's adventure games.[^ref-8] A
 
 ## References
 
-[^ref-1]: [Wikipedia - Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) - Founded 1984 by Oskian; Tomahawk label; CUC, Havas and Vivendi; switch to educational titles for Europe after Urban Runner; sold to Mindscape October 2005, brand kept until 2011
+[^ref-1]: [Wikipedia - Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) - Founded 1984 by Oskian; Tomahawk label; CUC, Cendant, Havas and Vivendi; switch to educational titles for Europe after Urban Runner; sold to Mindscape October 2005, brand kept until 2011
 [^ref-2]: [MobyGames - Coktel Vision](https://www.mobygames.com/company/1127/coktel-vision/) - Company profile ("founded in 1985 and located in Paris")
 [^ref-3]: [MobyGames - Gobliiins](https://www.mobygames.com/game/1154/gobliiins/) - Game entry (1991)
 [^ref-7]: [Wikipedia - Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) - Series published by Coktel Vision and Sierra On-Line; "Quest" suffix added to Goblins 3 to match Sierra's Quest series
@@ -70,11 +70,11 @@ Adventure Gamers keeps a fuller catalogue of Coktel's adventure games.[^ref-8] A
 [^ref-21]: [Cendant Corporation - Form 10-K/A for fiscal 1998 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0000723612/000095013699001310/0000950136-99-001310.txt) - "On January 12, 1999, we completed the sale of Software to Paris based Havas SA, a subsidiary of Vivendi SA"
 [^ref-22]: [CUC International - Form 8-K, filed 5 August 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/723612/0000909518-96-000251.txt) - Period of report 24 July 1996; CUC "consummated a merger" in which its subsidiary was merged into Sierra On-Line, Sierra surviving as a wholly owned subsidiary
 [^ref-23]: [Wikipedia - Havas](https://en.wikipedia.org/wiki/Havas) - Compagnie Générale des Eaux, renamed Vivendi in 1998, bought a third of Havas in February 1997 and the remainder in March 1998
-[^ref-24]: [MobyGames - Goblins Quest 3](https://www.mobygames.com/game/2870/goblins-quest-3/) - DOS releases (read via the MobyGames API): Sierra On-Line, Inc. publisher in the United States (18 March 1994) and UK; international title "Goblins 3"
+[^ref-24]: [MobyGames - Goblins Quest 3](https://www.mobygames.com/game/2870/goblins-quest-3/) - DOS releases: Sierra On-Line, Inc. publisher in the United States (18 March 1994) and UK; international title "Goblins 3"
 [^ref-25]: [Tilt n°111 (February 1993)](https://archive.org/details/Tilt111) - *The Incredible Machine* review: "Editeur : Sierra; Distributeur : Ubi Soft" [publisher: Sierra; distributor: Ubi Soft]; *Front Page Sports Football*: "Editeur : Sierra/Dynamix ; Distributeur : Ubi Soft" [publisher: Sierra/Dynamix; distributor: Ubi Soft]
 [^ref-26]: [Tilt n°114 (May 1993)](https://archive.org/details/Tilt114) - *EcoQuest 2* review: "Editeur : Sierra On-Line / Distributeur : Ubi Soft" [publisher: Sierra On-Line / distributor: Ubi Soft]
 [^ref-27]: [Tilt n°116 (July 1993)](https://archive.org/details/Tilt116) - *King's Quest VI*: "Editeur : Sierra On Line. Distributeur : Ubi Soft." [publisher: Sierra On Line. Distributor: Ubi Soft.]
 [^ref-28]: [Tilt n°120 (November 1993)](https://archive.org/details/Tilt120) - *King's Quest VI* listing: "Editeur: Sierra / Distributeur: Ubi Soft" [publisher: Sierra / distributor: Ubi Soft]
 [^ref-29]: [Sierra On-Line Form 10-K, filed 1 July 1996 (SEC, Wayback), Note 2 "Coktel"](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) - "This business combination was accounted for as a purchase"; "During fiscal years 1995 and 1994, approximately $1,562,000 and $1,313,000 was earned and paid under this plan"; "In December 1995, the Company amended the Coktel acquisition agreement whereby it issued 150,000 shares of Common Stock in exchange for each former Coktel shareholder relinquishing their rights to receive any further incentive payments"
-[^ref-30]: [Tilt n°121 (December 1993)](https://archive.org/details/Tilt121) - News item "Coktel et Sierra s'associent !" (read in the OCR text, which is partly garbled): the group is to be led by Roland Oskian and to distribute Coktel, Sierra, Dynamix and Bright Star Technology products in Europe
+[^ref-30]: [Tilt n°121 (December 1993)](https://archive.org/details/Tilt121) - News item "Coktel et Sierra s'associent !": the group is to be led by Roland Oskian and to distribute Coktel, Sierra, Dynamix and Bright Star Technology products in Europe
 [^ref-31]: [GOG.com - Gobliiins pack](https://www.gog.com/en/game/gobliiins_pack) - Store page, listed for sale (checked 12 November 2026)
