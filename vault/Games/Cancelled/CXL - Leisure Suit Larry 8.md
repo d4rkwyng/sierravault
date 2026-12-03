@@ -10,13 +10,13 @@ series: Leisure Suit Larry
 engine: Unknown (planned 3D)
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: '**Leisure Suit Larry 8: Lust in Space**, also known as **Leisure Suit Larry Explores Uranus**, was Al Lowe''s planned 3D sequel to Love for Sail!, cancelled by Sierra at the end of 1998 during contract negotiations.'
 tags: [adventure, al-lowe, leisure-suit-larry, sierra, cancelled]
 ---
 # Leisure Suit Larry 8: Lust in Space
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -121,7 +121,6 @@ No technical issues were documented, as the game never reached a playable state.
 ### Easter Eggs and Trivia
 
 - *Love for Sail!* referenced the full title of the game and its teaser in an easter egg triggered after completing the game.[^ref-1] Its ending advertised the sequel as "coming in 1998."[^ref-15]
-- Both titles were puns: "Lust in Space" on *Lost in Space*, and "Leisure Suit Larry Explores Uranus".[^ref-2]
 - Lowe describes two stages: contract talks that were still under way "at the end of 1998" when Sierra cancelled production,[^ref-17][^ref-18] and a notice on February 22, 1999, when "Sierra informed me they were going to stop development."[^ref-24] His bio, by contrast, dates his departure only to the year: "Since I left Sierra On-Line in 1998".[^ref-21] Game Developer says he was laid off "during a massive layoff in February, 1999."[^ref-22] Unseen64 also gives February 22, 1999, citing Wikipedia, and Josh Mandel's "R.I.P. Sierra" column, written three days later, still placed Lowe in Bellevue, where he and others "still labor diligently on games."[^ref-1][^ref-19]
 - In 2020, *Wet Dreams Dry Twice* nodded to the cancelled game with mentions of Uranus and UFO wreckage containing Larry-like aliens.[^ref-10]
 
@@ -231,4 +230,4 @@ Fan discussion has sometimes confused *Magna Cum Laude* with "Larry 8". In a 200
 
 [^ref-25]: [Time Extension – Get Them Now Or Never: Leisure Suit Larry's Last Releases To Be Delisted From Steam And GOG This Month](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) – Wet Dreams Don't Dry and Wet Dreams Dry Twice delisted from Steam and GOG on October 23, 2026
 
-[^ref-26]: [Steam – Leisure Suit Larry: Wet Dreams Don't Dry](https://store.steampowered.com/app/765870/) – Store page notice (checked November 12, 2026): "is no longer available on the Steam store"
+[^ref-26]: [Steam – Leisure Suit Larry: Wet Dreams Don't Dry](https://store.steampowered.com/app/765870/) – Store page notice: "is no longer available on the Steam store"
