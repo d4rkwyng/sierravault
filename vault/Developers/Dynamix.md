@@ -6,11 +6,11 @@ defunct: 2001
 headquarters: "Eugene, Oregon, USA"
 notable_games: ["Red Baron", "The Incredible Machine", "Tribes"]
 parent_company: "Sierra On-Line"
-last_updated: "2026-11-12"
+last_updated: "2026-12-03"
 ---
 # Dynamix
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -123,10 +123,10 @@ A selection of notable Dynamix-developed titles that have SierraVault pages, not
 [^ref-27]: [Computer Gaming World #88 (November 1991), "Computer Gaming World's 1991 Games of the Year Awards"](https://archive.org/details/Computer_Gaming_World_Issue_88) — "the winner of 1991's Simulation of the Year is: Red Baron from Sierra/Dynamix (Damon Slye, designer)"
 [^ref-28]: [Computer Gaming World #106 (May 1993), "CGW Hall of Fame"](https://archive.org/details/Computer_Gaming_World_Issue_106) — Red Baron "still stands as the high watermark of realistic air combat for many gamers"; "recently inducted into the CGW Hall of Fame"
 [^ref-29]: [Computer Gaming World #148 (November 1996), "The Top 150 Games Of All Time"](https://archive.org/details/Computer_Gaming_World_Issue_148) — "4. Red Baron, Sierra, 1990"
-[^ref-30]: [MobyGames – F-14 Tomcat](https://www.mobygames.com/game/59771/f-14-tomcat/) — read via the MobyGames API: Commodore 64, 1989-02; developed by Dynamix, published by Activision
-[^ref-31]: [MobyGames – Ghostbusters II](https://www.mobygames.com/game/481/ghostbusters-ii/) — read via the MobyGames API: DOS, 1989; developed by Dynamix, published by Activision
-[^ref-32]: [MobyGames – Die Hard](https://www.mobygames.com/game/5469/die-hard/) — read via the MobyGames API: DOS, 1989-12; developed by Dynamix, published by Activision
-[^ref-33]: [MobyGames – The Incredible Machine](https://www.mobygames.com/game/2473/the-incredible-machine/) — read via the MobyGames API: DOS, 1992; "Developed by Dynamix, Inc.", published by Sierra On-Line
+[^ref-30]: [MobyGames – F-14 Tomcat](https://www.mobygames.com/game/59771/f-14-tomcat/) — Commodore 64, 1989-02; developed by Dynamix, published by Activision
+[^ref-31]: [MobyGames – Ghostbusters II](https://www.mobygames.com/game/481/ghostbusters-ii/) — DOS, 1989; developed by Dynamix, published by Activision
+[^ref-32]: [MobyGames – Die Hard](https://www.mobygames.com/game/5469/die-hard/) — DOS, 1989-12; developed by Dynamix, published by Activision
+[^ref-33]: [MobyGames – The Incredible Machine](https://www.mobygames.com/game/2473/the-incredible-machine/) — DOS, 1992; "Developed by Dynamix, Inc.", published by Sierra On-Line
 [^ref-34]: [The Digital Antiquarian - The End of Sierra as We Knew It, Part 4: Chainsaw Monday](https://www.filfre.net/2025/05/the-end-of-sierra-as-we-knew-it-part-4-chainsaw-monday/) — "On November 20, 1998 … it was announced that the now-former Cendant software division had become a new subsidiary of the Vivendi empire, under the name of Havas Interactive."
 [^ref-35]: [Cendant Corporation Form 10-K for 1998 (SEC EDGAR, via Wayback)](https://web.archive.org/web/20250430200024/https://www.sec.gov/Archives/edgar/data/723612/0000950136-99-000391.txt) — "on January 12, 1999, we completed the sale of our consumer software division, Cendant Software and its subsidiaries, to Paris-based Havas SA"
 [^ref-36]: [Game Developer – Garage Games (Quang Hong, July 21, 2000)](https://www.gamedeveloper.com/game-platforms/garage-games) — "Tribes 2 veteran Rick Overman is starting a new company. Along with fellow Dynamix alumni Jeff Tunnell and Tim Gift…"; "Garage Games CEO Jeff Tunnell"
