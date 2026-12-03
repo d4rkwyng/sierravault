@@ -10,14 +10,14 @@ series: 3D Ultra Minigolf
 engine: Unknown
 protagonist: Customizable Golfer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: "3D Ultra Minigolf Adventures is an arcade-style miniature golf video game developed by Wanako Games and published by Vivendi Games under the Sierra Online label, released for Windows in 2006 and Xbox 360 in 2007."
 tags: [2000s, 3d-ultra-minigolf, sierra]
-last_modified: 2026-11-12T00:00:00-07:00
+last_modified: 2026-12-03T00:00:00-07:00
 ---
 # 3D Ultra Minigolf Adventures
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -68,7 +68,7 @@ The game offers several modes of play including single-player tournaments and mu
 
 Single-player matches function similarly to practice sessions, as players never see other competitors on the course simultaneously.[^ref-6] However, mastering par on the three courses requires considerable practice, making solo play a valuable learning experience.[^ref-6]
 
-Multiplayer supports 2-4 players both locally on the same console and online through Xbox Live.[^ref-5] The multiplayer experience adds power-ups to the competitive mix, allowing players to affect their opponents' gameplay.[^ref-6]
+Multiplayer supports 2-4 players both locally and online.[^ref-1] The multiplayer experience adds power-ups to the competitive mix, allowing players to affect their opponents' gameplay.[^ref-6]
 
 ### Puzzles and Mechanics
 
@@ -104,13 +104,13 @@ GamesRadar praised the game's "inspired hole design" and "fun multiplayer setup"
 
 ### Modern Assessment
 
-As of October 2026, the Steam store page rates the game "Mostly Positive", with 70% of 117 user reviews positive.[^ref-4]
+As of December 2026, the Steam store page rates the game "Mostly Positive", with 71% of 118 user reviews positive.[^ref-4]
 
 **Aggregate Scores:**
 - **Metacritic (Xbox 360):** 66/100 based on 13 critic reviews[^ref-7]
 - **Metacritic User Score:** 5.9/10 based on 13 user ratings[^ref-7]
 - **MobyGames:** 66% critic average (13 ratings)[^ref-18]; 6.4/10 user score (15 votes)[^ref-16]
-- **Steam:** 70% positive (117 reviews, October 2026)[^ref-4]
+- **Steam:** 71% positive (118 reviews, December 2026)[^ref-4]
 - **IGN:** 7.5/10[^ref-9]
 - **Metacritic (PC):** 35/100[^ref-1]
 - **GameSpot:** 5.5/10[^ref-1][^ref-3]
@@ -171,7 +171,7 @@ MobyGames lists Dolby Digital and Dolby Digital 5.1 among the Xbox 360 version's
 
 ### Technical Issues
 
-Several reviewers noted issues with the game's physics engine, describing it as "erratic" and "shoddy."[^ref-3][^ref-10] The ball behavior was sometimes unpredictable, which could frustrate players attempting precise shots. Camera angles were also criticized for making it difficult to properly assess putting surfaces and plan shots.[^ref-3][^ref-10]
+Several reviewers noted issues with the game's physics engine, with GameSpot calling it "erratic" and GamesRadar listing "crappy physics" among the game's faults.[^ref-3][^ref-10] The ball behavior was sometimes unpredictable, which could frustrate players attempting precise shots. Camera angles were also criticized for making it difficult to properly assess putting surfaces and plan shots.[^ref-3][^ref-10]
 
 Two reviewers advised against the music: X-ONE Magazine UK told readers to "turn the bloody sound off,"[^ref-7] and ZTGD suggested having "your own soundtracks handy" because the music "gets old real quick."[^ref-8] Others were milder: IGN said the three themed songs "don't annoy you for at least a few hours,"[^ref-9] and GameSpot found the audio bare bones but, apart from the carnival course's "grating theme," not bad.[^ref-3]
 
@@ -195,7 +195,7 @@ The game was released on Steam on July 23, 2009, published by Activision.[^ref-2
 
 ### Sequel
 
-3D Ultra Minigolf Adventures 2 was produced by Artificial Mind and Movement Inc. and released by Konami Digital Entertainment on October 27, 2010 for Xbox 360 and November 16, 2010 for PlayStation 3.[^ref-24][^ref-25] The sequel, also developed by Wanako Games, featured over 50 minigolf holes for up to four players and expanded to the Sony PlayStation 3 in addition to Xbox 360.[^ref-2]
+3D Ultra Minigolf Adventures 2 was produced by Artificial Mind and Movement Inc. and released by Konami Digital Entertainment on October 27, 2010 for Xbox 360 and November 16, 2010 for PlayStation 3.[^ref-2][^ref-24][^ref-25] The sequel, also developed by Wanako Games, featured over 50 minigolf holes for up to four players and expanded to the Sony PlayStation 3 in addition to Xbox 360.[^ref-2]
 
 ### Lost Island Expansion
 
@@ -254,13 +254,13 @@ GameSpot summed the game up as "a bit of fun when played with friends, but the s
 [^ref-12]: [Eurogamer – 3D Ultra Minigolf Adventures Review](https://www.eurogamer.net/3d-ultra-minigolf-adventures-review) – critical assessment, character options
 [^ref-13]: [TrueAchievements – 3D Ultra Minigolf Adventures Reviews](https://www.trueachievements.com/game/3D-Ultra-Minigolf-Adventures/reviews) – achievement guidance, save system exploit
 [^ref-14]: [IGN – 3D Ultra Minigolf Adventures](https://www.ign.com/games/3d-ultra-minigolf-adventures) – Dolby Digital 5.1 feature listing, Vivendi acquisition news
-[^ref-16]: [MobyGames – 3D Ultra Mini Golf Adventures](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/) – Moby ID 27662; publisher Sierra Online, developer Wanako Studios Ltd.; read via the MobyGames API (October 2026): platforms Windows 2006-12-20, Xbox 360 2007-04-18, Xbox One 2017-04-20; Xbox 360 specs list Dolby Digital and Dolby Digital 5.1
+[^ref-16]: [MobyGames – 3D Ultra Mini Golf Adventures](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/) – Moby ID 27662; publisher Sierra Online, developer Wanako Studios Ltd.; platforms Windows 2006-12-20, Xbox 360 2007-04-18, Xbox One 2017-04-20; Xbox 360 specs list Dolby Digital and Dolby Digital 5.1
 [^ref-17]: [MobyGames – 3D Ultra Mini Golf Adventures credits](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/credits/) – Windows credits: Wanako Games, Level Design Lead Eduardo Andres Carter Soto, music and sound by SomaTone Interactive Audio
 [^ref-18]: [MobyGames – 3D Ultra Mini Golf Adventures reviews](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/reviews/) – critic average 66% (13 ratings)
 [^ref-19]: [MobyGames – 3D Ultra Mini Golf Adventures screenshots](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/screenshots/) – Windows screenshots, including a scorpion colliding with the ball
 [^ref-20]: [Steam Community – 3D Ultra Minigolf Adventures Deluxe](https://steamcommunity.com/app/10140) – Community hub, titled "3D Ultra Minigolf Adventures Deluxe"
 [^ref-21]: [MobyGames – 3D Ultra Mini Golf Adventures releases](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/releases/) – Windows Dec 20, 2006 (GameTap, US/Canada); Xbox 360 Apr 18, 2007; Steam Jul 23, 2009 (Activision)
 [^ref-23]: [Wikipedia – Behaviour Santiago](https://en.wikipedia.org/wiki/Behaviour_Santiago) – formerly Wanako Games Chile; "a Chilean video game developer based in Santiago", founded 2002, acquired by Vivendi Games 2007
-[^ref-24]: [MobyGames – 3D Ultra Mini Golf Adventures 2](https://www.mobygames.com/game/53716/3d-ultra-mini-golf-adventures-2/) – Xbox 360 release 2010-10-27, PlayStation 3 release 2010-11-16 (read via the MobyGames API)
+[^ref-24]: [MobyGames – 3D Ultra Mini Golf Adventures 2](https://www.mobygames.com/game/53716/3d-ultra-mini-golf-adventures-2/) – Xbox 360 release 2010-10-27, PlayStation 3 release 2010-11-16
 [^ref-25]: [Xbox Wire – Arcade: 3D Ultra MiniGolf Adventures 2 (October 27, 2010)](https://news.xbox.com/en-us/2010/10/27/arcade-3d-ultra-minigolf-adventures-2/) – Microsoft's Xbox 360 launch listing dated October 27, 2010
 [^ref-26]: [3D Ultra Minigolf Adventures official site (Internet Archive, May 18, 2007)](http://web.archive.org/web/20070518185011/http://www.3dultraminigolf.com:80/) – archived official site advertising the free trial and 36 holes across the Classic Carnival, Old West and Outer Space
