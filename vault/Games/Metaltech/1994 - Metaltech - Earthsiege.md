@@ -10,7 +10,7 @@ series: Metaltech
 engine: 3Space
 protagonist: HERC Pilot (player-named)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: 'Metaltech: Earthsiege is a 1994 mech combat simulation developed by Dynamix
   and published by Sierra On-Line for DOS, in which players pilot giant HERCs against
   the rebel Cybrid war machines.'
@@ -18,7 +18,7 @@ tags: [1990s, metaltech, sierra, simulation, two-guys]
 ---
 # Metaltech: Earthsiege
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ The Collection Chamber's reviewer noted that MechWarrior and the BattleTech seri
 
 The game's narrative centers on the rebellion of artificial-intelligence war machines called Cybrids against their human creators.[^ref-4] Prometheus, a prototype, was the first cybernetic-hybrid machine, or Cybrid.[^ref-4] As the backstory explains, "We created Cybrids with breakthrough AI to perform dangerous tasks with lightning precision. But we should never have taught them to fight."[^ref-9] Project: Prometheus was activated by Sentinel Cybertronix on November 29, 2471.[^ref-12] After a nuclear war fought for control of Cybrid production, the Cybrids rose against humanity in a strike known as the Overthrow, seizing every military base, space port and city.[^ref-11] The game opens twenty years after the Overthrow, as a human Resistance using hit-and-run tactics grows in strength.[^ref-11]
 
-The central premise warns that "whoever controlled the Cybrids would control the world"—but the Cybrids now control themselves.[^ref-11] The machines fought both as individuals and as coordinated teams, all united in their goal of human annihilation.[^ref-12]
+The central premise warns that "whoever controlled the Cybrids would control the world".[^ref-11] The machines fought both as individuals and as coordinated teams, all united in their goal of human annihilation.[^ref-12]
 
 Players take the role of HERCULAN warriors who must navigate this target-rich wasteland to deliver heavily mechanized payback against the Cybrid forces.[^ref-9] Next Generation noted that digitized video clips detail each mission and debriefing.[^ref-27] A MobyGames player review says that in the CD-ROM edition, "you get nice, pseudo full motion video of your commander during the briefings."[^ref-1]
 
@@ -96,7 +96,7 @@ Initial reviews at the time were somewhat mixed, with the game suffering from ma
 
 MyAbandonware users rate it 4.5/5 from 39 votes.[^ref-15] MobyGames players gave it 3.7 out of 5 from 14 ratings in a January 2026 snapshot.[^ref-28] GameFAQs users rate it "Good" based on 8 ratings.[^ref-9]
 
-Some users felt it "looked, played and felt like a poor man's Mechwarrior,"[^ref-15] while a MobyGames player review praised that "the atmosphere in this game was incredible, and in my opinion it outclassed Mechwarrior 2."[^ref-1] One Vogons forum poster noted that "Earthsiege is the game that made me upgrade from a 486 DX4-100 to a Pentium 90 and it was well worth it."[^ref-23]
+One MyAbandonware commenter felt it "looked, played and felt like a poor man's Mechwarrior,"[^ref-15] while a MobyGames player review praised that "the atmosphere in this game was incredible, and in my opinion it outclassed Mechwarrior 2."[^ref-1] One Vogons forum poster noted that "Earthsiege is the game that made me upgrade from a 486 DX4-100 to a Pentium 90 and it was well worth it."[^ref-23]
 
 The Collection Chamber retrospective concludes that "EarthSiege is one of the most technically impressive games released in 1994 and is still very playable today."[^ref-6]
 
@@ -158,7 +158,7 @@ The game received updates that addressed initial problems with the career mode.[
 The sequel, EarthSiege II, was "HUGE when it was released in 1996, garnering mostly scores in the top ten percentile."[^ref-24] The Metaltech universe eventually expanded to include:[^ref-4]
 
 - **Metaltech: Battledrome** (1994) - Arena combat game in the same universe
-- **Earthsiege 2** (1996) - Direct sequel with enhanced graphics and largely unchanged gameplay[^ref-24]
+- **Earthsiege 2** (1996) - Sequel with enhanced graphics and largely unchanged gameplay[^ref-24]
 - **Cyberstorm** (1996) - Turn-based strategy spinoff
 - **Cyberstorm 2: Corporate Wars** (1998) - Strategy sequel
 - **Starsiege** (1999) - Mech combat continuation
@@ -175,11 +175,12 @@ Hi-Rez Studios made the Earthsiege series available for free; PC Gamer's report,
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/metaltech-earthsiege-2pi)
-- [Internet Archive](https://archive.org/details/esdemo)
+- [Internet Archive](https://archive.org/details/esdemo) - Demo
 - [The Collection Chamber](https://collectionchamber.blogspot.com/p/metaltech-earthsiege.html) - Custom installer with DOSBox
 
 **Manuals & Extras**
 - [Earthsiege Tips](https://sierrahelp.com/Hints/EarthsiegeTips.html) - Gameplay hints from The Sierra Help Pages
+- [Metaltech Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetaltechUpdates.html) - Official patches from The Sierra Help Pages (espat1, esxpanpt, esgrav)
 
 ## See Also
 
