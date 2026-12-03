@@ -6,11 +6,11 @@ defunct: 2025
 headquarters: "Kirkland, Washington, USA (founded in Redmond, Washington)"
 notable_games: ["Blood", "No One Lives Forever", "F.E.A.R.", "Middle-earth: Shadow of Mordor"]
 parent_company: "Warner Bros. Games"
-last_updated: "2026-11-12"
+last_updated: "2026-12-03"
 ---
 # Monolith Productions
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -104,5 +104,5 @@ Years follow Wikipedia's list of Monolith-developed games.[^ref-2] F.E.A.R. 3 (2
 [^ref-31]: [Wikipedia - Blood II: The Chosen](https://en.wikipedia.org/wiki/Blood_II:_The_Chosen) — developer Monolith; publisher GT Interactive; NA release November 25, 1998
 [^ref-32]: [Wikipedia - Condemned: Criminal Origins](https://en.wikipedia.org/wiki/Condemned:_Criminal_Origins) — developer Monolith; publishers Sega and Warner Bros. Interactive Entertainment; Xbox 360 NA release November 22, 2005
 [^ref-33]: [LevelUp - "Anuncian la preservación de F.E.A.R. y más videojuegos del extinto estudio Monolith Productions" (26 Feb 2025)](https://www.levelup.com/noticias/anuncian-la-preservacion-de-fear-y-mas-videojuegos-del-extinto-estudio-monolith-productions/) — GOG to preserve F.E.A.R. Platinum and more Monolith games
-[^ref-34]: [MobyGames - Contract J.A.C.K.](https://www.mobygames.com/game/11245/contract-jack/) — Windows release 2003-11-11 (read via the MobyGames API)
-[^ref-35]: [MobyGames - The Operative: No One Lives Forever](https://www.mobygames.com/game/2617/the-operative-no-one-lives-forever/) — Windows release 2000-11-09 (read via the MobyGames API)
+[^ref-34]: [MobyGames - Contract J.A.C.K.](https://www.mobygames.com/game/11245/contract-jack/) — Windows release 2003-11-11
+[^ref-35]: [MobyGames - The Operative: No One Lives Forever](https://www.mobygames.com/game/2617/the-operative-no-one-lives-forever/) — Windows release 2000-11-09
