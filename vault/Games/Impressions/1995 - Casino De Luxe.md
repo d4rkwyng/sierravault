@@ -10,7 +10,7 @@ series: Casino Deluxe
 engine: Unknown
 protagonist: N/A (Player)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: Casino De Luxe is a casino gambling simulation game developed and published
   by Impressions Games in 1995 for Windows 3.x. Conceived by Impressions founder David
   Lester, it collects seven casino games in a single SVGA virtual casino.
@@ -18,7 +18,7 @@ tags: [1990s, casino-deluxe, impressions, sierra]
 ---
 # Casino De Luxe
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -69,26 +69,28 @@ The 1995 reviews in Computer Game Review, PC Gamer and Next Generation all list 
 
 ### Strategy Help
 
-Each game comes with on-line strategy tips[^ref-14]. Reviewers found them thin: PC Gamer said "the online strategies... offer minimal advice to novice gamers" and could not be opened while a game was in progress[^ref-18], and Next Generation said the strategy guides "cover only the basics"[^ref-10]. The game is single-player only, which PC Gamer listed among its lows[^ref-18].
+Each game comes with on-line strategy tips[^ref-14]. Reviewers found them thin: PC Gamer said "the online strategies... offer minimal advice to novice gamers" and could not be opened while a game was in progress[^ref-18], and Next Generation said the strategy guides "cover only the basics"[^ref-10]. PC Gamer listed the lack of multiplayer options among its lows[^ref-18].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Wikipedia summarizes the game's reception as mixed[^ref-3]. US reviews were mostly favorable, while European ones were cooler.
+Wikipedia summarizes the game's reception as mixed[^ref-3]. US reviews were mostly favorable, while several European ones were more reserved.
 
 Computer Game Review gave the game 85/100 in its September 1995 issue, with reviewers Frank Snyder, Ted Chapman and Tasos Kaiafas[^ref-14][^ref-3]. Its verdict: "A dealer that makes you feel like you are in a real casino," against "Not enough variety to make you feel like you are in a real casino"[^ref-14]. PC Gamer awarded 80% in its October 1995 review by Todd Vaughn, praising "beautiful graphics" and "accurate representations of popular casino games" and summing it up as "a great way to get your gambling fix without taking a big hit to your wallet"[^ref-18].
 
+Computer Game Review's text also said "Casino De Luxe is to computer casino games what a Rolls Royce is to a drive around town: you get to the same place but in much nicer surroundings," though one reviewer added that it "suffers from an overall feeling of incompleteness, though; there ought to be more games included"[^ref-14].
+
 Next Generation gave the game 3 out of 5 stars in its November 1995 issue: "Still, if you're into these games, this is one of the best around"[^ref-10].
 
-European publications were cooler. In Joystick's November 1995 issue, reviewer Moulinex dismissed casino games of this kind as hopelessly dated, giving it 50 for interest and 50 for technique[^ref-17]. Génération 4 gave 59% in November 1995[^ref-3]. German magazine PC Joker, reviewing it in April 1996, called the graphics more functional than glamorous and found the croupiers' comments quickly repetitive[^ref-19]; Wikipedia records PC Joker's score as 43%[^ref-3]. Computer Gaming World Spain's March 1996 review ran under the headline "Un juego de niños... Casino de Luxe" ("A children's game...")[^ref-20]. The Spanish magazine PC Top Player gave 61, summing up: "La banca te ha robado la diversión" ("The bank has robbed you of the fun")[^ref-21][^ref-3].
+European publications were more mixed. In Joystick's November 1995 issue, reviewer Moulinex dismissed casino games of this kind as hopelessly dated, giving it 50 for interest and 50 for technique[^ref-17]. Génération 4's November 1995 Test Express called it "sans doute le meilleur « jeux de casino » réalisé à ce jour" ("undoubtedly the best casino game made to date") but scored it 59%, noting that the real losses and hopes of winning that make casino games thrilling cannot be reproduced by software[^ref-25][^ref-3]. German magazine PC Joker, reviewing it in April 1996, called the graphics more functional than glamorous and found the croupiers' comments quickly repetitive[^ref-19]; Wikipedia records PC Joker's score as 43%[^ref-3]. Computer Gaming World Spain's March 1996 review ran under the headline "Un juego de niños... Casino de Luxe" ("Child's play...")[^ref-20]. The Spanish magazine PC Top Player gave 61, summing up: "La banca te ha robado la diversión" ("The bank has robbed you of the fun")[^ref-21][^ref-3].
 
 ### Modern Assessment
 
-The game holds a MobyGames critic average of 58% based on 5 ratings, and a player average of 2.2 out of 5 based on 3 ratings[^ref-2]. My Abandonware users rate it 4.92 out of 5[^ref-11], and GameFAQs users rate it "Great" based on 4 ratings[^ref-5].
+The game holds a MobyGames critic average of 58% based on 5 ratings[^ref-2]. My Abandonware users rate it 4.92 out of 5[^ref-11], and GameFAQs users rate it "Great" based on 4 ratings[^ref-5].
 
 **Aggregate Scores:**
-- **MobyGames:** 58% critics (5 ratings) / 2.2/5 players (3 ratings)[^ref-2]
+- **MobyGames:** 58% critics (5 ratings)[^ref-2]
 - **My Abandonware:** 4.92/5[^ref-11]
 - **GameFAQs:** "Great" (4 ratings)[^ref-5]
 - **Metacritic:** no critic scores listed[^ref-6]
@@ -103,7 +105,7 @@ Casino De Luxe was conceived by [[David Lester]], the founder of Impressions Gam
 
 MobyGames credits Dean Lawson with design and programming and Glenn Oliver with design and production, with art direction by [[Chris Beatrice]][^ref-2]. The game ran under Windows 3.1 on a 386 with 4 MB of RAM, SVGA and a CD-ROM drive, with a 486 and 8 MB recommended[^ref-14]. Computer Game Review noted that its SVGA graphics did not use much hard drive space[^ref-14].
 
-The game was first released in July 1995 for Windows 3.x on CD-ROM, according to Sierra Chest[^ref-7]. Computer Game Review's September 1995 review listed Impressions as the distributor and a street price of $69.95[^ref-14].
+The game was first released in July 1995 for Windows 3.x on CD-ROM, according to Sierra Chest[^ref-7]. Computer Game Review's September 1995 review listed Impressions as the distributor and a street price of $69.95[^ref-14]. Sierra's Summer 1996 Buyer's Guide listed it at $24.95 and marked it "Works with Windows 95"[^ref-24].
 
 **Development Credits:**[^ref-2]
 
@@ -250,7 +252,7 @@ Casino De Luxe was a departure for Impressions, a studio better known for strate
 ## References
 
 [^ref-1]: [Internet Archive – Casino De Luxe](https://archive.org/details/casino-de-luxe) – CD-ROM image "Casino De Luxe (1995)(Sierra).iso" (26,140,672 bytes); description lists Red Dog Poker among the seven games
-[^ref-2]: [MobyGames – Casino De Luxe](https://www.mobygames.com/game/1145/casino-de-luxe/) – Full development credits, ratings (critics 58% from 5, players 2.2/5 from 3), specs, Best of Sierra Nr. 7 inclusion
+[^ref-2]: [MobyGames – Casino De Luxe](https://www.mobygames.com/game/1145/casino-de-luxe/) – Full development credits, ratings (critics 58% from 5), specs, Best of Sierra Nr. 7 inclusion
 [^ref-3]: [Wikipedia – Casino De Luxe](https://en.wikipedia.org/wiki/Casino_De_Luxe) – Review scores, David Lester concept, sale of Impressions to Sierra, Sierra-branded re-releases and international distribution
 [^ref-5]: [GameFAQs – Casino De Luxe](https://gamefaqs.gamespot.com/pc/227504-casino-de-luxe) – Game description, marketing copy, user ratings
 [^ref-6]: [Metacritic – Casino De Luxe](https://www.metacritic.com/game/casino-de-luxe/) – Promotional description, publisher/developer information
@@ -271,3 +273,5 @@ Casino De Luxe was a departure for Impressions, a studio better known for strate
 [^ref-21]: [PC Top Player – Issue 11 (Spanish magazine)](https://archive.org/details/pcplayerspain011/page/n39/mode/1up) – Review by V. Sánchez, p. 40; "Sierra / Coktel Ed."; names "Red dog Poker y Pai Gow Poker"; score 61, "La banca te ha robado la diversión"
 [^ref-22]: [Internet Archive – Casino De Luxe back cover scan](https://archive.org/download/casino-de-luxe/scan2-back.jpg) – Sierra-branded box (© 1995 Sierra On-Line): "the best-looking gaming collection on the market"; game list includes Red Dog Poker
 [^ref-23]: [Computer Game Review – September 1995, news item on Sierra's purchase of Impressions](https://archive.org/details/computer-game-review-september-1995) – Impressions products distributed in the U.S. by Davidson and Associates until the transaction; Sierra to begin publishing Impressions titles with Breach 3; David Lester: "We look forward to working together and delivering high quality titles under the Sierra brand name."
+[^ref-24]: [Sierra Buyer's Guide Summer 1996](https://archive.org/details/RetroGamingProductCatalogs/Sierra%20Buyer%27s%20Guide%20%28Summer%201996%29) – Official Sierra catalog listing: "Casino De Luxe.$24.95", "WORKS WITH WINDOWS 95", "KIDS TO ADULTS • AGES 6+"
+[^ref-25]: [Génération 4 – November 1995 (issue 82), Test Express, p. 150](https://download.abandonware.org/magazines/Generation%204/generation4_numero082/Generation%204%20-%20082%20-%20Page%20150.jpg) – Page scan; Casino De Luxe, 59%, "Sierra/Impressions"
