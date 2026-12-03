@@ -10,22 +10,22 @@ series: 3D Ultra
 engine: Unknown
 protagonist: Customizable Golfer
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: "3-D Ultra MiniGolf Adventures 2 is a sports game developed by Wanako Games and published by Konami Digital Entertainment, released on October 27, 2010 for Xbox Live Arcade and on November 16, 2010 for PlayStation Network."
 tags: [2010s, 3d-ultra, sierra]
-last_modified: 2026-03-15T15:49:44-07:00
+last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3-D Ultra MiniGolf Adventures 2
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
-3-D Ultra MiniGolf Adventures 2 is a sports game developed by Wanako Games and published by Konami Digital Entertainment[^ref-5][^ref-12][^ref-21], released on October 27, 2010 for Xbox Live Arcade at 800 Microsoft Points[^ref-12][^ref-13] and on November 16, 2010 for PlayStation 3 via PlayStation Network[^ref-12]. It is the sequel to 3D Ultra Minigolf Adventures in a series that began with 3-D Ultra MiniGolf in 1997[^ref-5]. Adventures 2 built upon the foundation established by 3D Ultra Minigolf Adventures (2006/2007), expanding to 54 holes across three new themed environments: Haunted Manor, Manic Museum, and Winter Wonderland[^ref-13][^ref-14].
+3-D Ultra MiniGolf Adventures 2 is a sports game developed by Wanako Games and published by Konami Digital Entertainment[^ref-5][^ref-12][^ref-21], released on October 27, 2010 for Xbox Live Arcade at 800 Microsoft Points[^ref-12][^ref-13] and on November 16, 2010 for PlayStation 3 via PlayStation Network[^ref-12]. It is the sequel to 3D Ultra Minigolf Adventures in a series that began with 3-D Ultra MiniGolf in 1997[^ref-5]. Adventures 2 built upon the foundation established by 3D Ultra Minigolf Adventures (2006/2007)[^ref-5][^ref-12], expanding to 54 holes across three new themed environments: Haunted Manor, Manic Museum, and Winter Wonderland[^ref-13].
 
 The franchise's history stretches back to Dynamix's original 3-D Ultra MiniGolf, which promised players "mini golf just the way you remember it... only much, much cooler" with "the most realistic physics and accurate ball movement of any computer mini golf game"[^ref-3]. After Dynamix closed, the planned "Minigolf Maniacs" for PC and PlayStation 2 was left unfinished, and many of its level designs and mechanics were re-used in the Adventures series[^ref-5], which was developed by Wanako Games (renamed Behaviour Santiago in November 2010, and shut down on 20 November 2017)[^ref-22].
 
-Adventures 2 expanded the course count from Adventures 1's 36 holes[^ref-15] to 54 holes total[^ref-13] and added new themed environments while maintaining the accessible gameplay that characterized the series[^ref-13]. The Xbox 360 version has since been removed from the Xbox Marketplace[^ref-23][^ref-24]. The game featured four-player multiplayer matches with sabotaging power-ups, and introduced character customization with accessories like diving helmets, elf ears, and Roman sandals[^ref-13][^ref-14] — plus Xbox 360 players could use their Xbox Avatar[^ref-12].
+Adventures 2 expanded the course count from Adventures 1's 36 holes[^ref-15] to 54 holes total[^ref-13] and added new themed environments while maintaining the accessible gameplay that characterized the series[^ref-13]. The Xbox 360 version has since been removed from the Xbox Marketplace[^ref-23][^ref-24]. The game featured four-player multiplayer matches with sabotaging power-ups, and introduced character customization with accessories like diving helmets, elf ears, and Roman sandals[^ref-13] — plus Xbox 360 players could use their Xbox Avatar[^ref-12].
 
 > [!info]- Game Info
 > **Developer:** Wanako Games[^ref-5]
@@ -88,13 +88,13 @@ Adventures 2 received mixed critical reception with too few aggregated reviews o
 
 ### Modern Assessment
 
-The Collection Chamber called the 1997 original "a worthy experiment in the 3D Ultra series - one that would see the series through to this day"[^ref-3]. The 2006 Adventures game is still sold on Steam, where its user reviews are rated "Mostly Positive" (70% of 117 reviews, as of October 2026)[^ref-19].
+The Collection Chamber called the 1997 original "a worthy experiment in the 3D Ultra series - one that would see the series through to this day"[^ref-3]. The 2006 Adventures game is still sold on Steam, where its user reviews are rated "Mostly Positive" (71% of 118 reviews)[^ref-19].
 
 ## Development
 
 ### Origins
 
-The 3D Ultra MiniGolf franchise emerged from Sierra's successful 3D Ultra series, with marketing materials proclaiming it came "From the makers of the Best Selling 3D Ultra Pinball series"[^ref-8]. Dynamix developed the original 1997 game, branching out from their established pinball expertise into miniature golf simulation[^ref-3]. The company's approach emphasized pre-rendered CGI static screenshots rather than true real-time 3D graphics[^ref-3].
+The 3D Ultra MiniGolf franchise emerged from Sierra's successful 3D Ultra series, and GameFirst's reviewer introduced the 1997 game with "From the makers of the Best Selling 3D Ultra Pinball series comes the first ever Minigolf game"[^ref-8]. Dynamix developed the original 1997 game, branching out from their established pinball expertise into miniature golf simulation[^ref-3]. The company's approach emphasized pre-rendered CGI static screenshots rather than true real-time 3D graphics[^ref-3].
 
 ### Series History
 
@@ -104,7 +104,7 @@ The 3D Ultra MiniGolf franchise emerged from Sierra's successful 3D Ultra series
 | 3-D Ultra MiniGolf Deluxe | 1998 | Dynamix | Windows[^ref-5] |
 | 3D Ultra Minigolf Adventures | Dec 20, 2006 (Windows); Apr 18, 2007 (Xbox 360) | Wanako Games | Windows, Xbox 360[^ref-5] |
 | Lost Island expansion | Jul 25, 2007 | Wanako Games | Xbox 360[^ref-4] |
-| 3D Ultra Minigolf Adventures Deluxe | Jul 23, 2009 | Wanako Games (published by Activision) | Windows (Steam)[^ref-19] |
+| 3D Ultra Minigolf Adventures Deluxe | Jul 23, 2009[^ref-25] | Wanako Games (published by Activision)[^ref-19] | Windows (Steam)[^ref-25] |
 | 3D Ultra Minigolf Adventures 2 | Oct 27, 2010 (Xbox 360); Nov 16, 2010 (PS3) | Wanako Games | Xbox 360, PS3[^ref-12] |
 
 ### Version History
@@ -112,11 +112,11 @@ The 3D Ultra MiniGolf franchise emerged from Sierra's successful 3D Ultra series
 | Version | Platform | Release date | Price / notes |
 |---------|----------|--------------|---------------|
 | Xbox Live Arcade | Xbox 360 | October 27, 2010[^ref-12][^ref-13] | 800 Microsoft Points; free trial available[^ref-13] |
-| PlayStation Network | PlayStation 3 | November 16, 2010[^ref-12] | Digital release via PlayStation Network[^ref-12] |
+| PlayStation Network | PlayStation 3 | November 16, 2010[^ref-12] | Digital release via PlayStation Network[^ref-12]; Delisted Games lists a European release of August 3, 2011[^ref-23] |
 
 ### Production
 
-The series faced significant development challenges following Dynamix's closure in 2001. The planned sequel "Minigolf Maniacs" for PC and PlayStation 2 was left unfinished[^ref-5]. Sierra On-Line announced the development of 3D Ultra Minigolf Adventures on September 27, 2006[^ref-4]; it was developed by Wanako, whose previous Xbox Live Arcade game was Assault Heroes[^ref-6]. Many level designs and mechanics from the cancelled Maniacs were retrofitted for Adventures[^ref-5].
+The series faced significant development challenges following Dynamix's closure in 2001[^ref-26]. The planned sequel "Minigolf Maniacs" for PC and PlayStation 2 was left unfinished[^ref-5]. Sierra On-Line announced the development of 3D Ultra Minigolf Adventures on September 27, 2006[^ref-4]; it was developed by Wanako, whose previous Xbox Live Arcade game was Assault Heroes[^ref-6]. Many level designs and mechanics from the cancelled Maniacs were retrofitted for Adventures[^ref-5].
 
 Adventures 2 was again developed by Wanako Games and produced by Artificial Mind and Movement, but was published by Konami Digital Entertainment rather than Sierra; Konami announced the sequel in March 2010 for Xbox Live Arcade and PlayStation Network, with four-player online play and a map editor[^ref-5][^ref-21].
 
@@ -201,3 +201,5 @@ Adventures 2 is documented across multiple gaming databases including MobyGames[
 [^ref-22]: [Wikipedia – Behaviour Santiago](https://en.wikipedia.org/wiki/Behaviour_Santiago) – Wanako Games' history: acquired by Artificial Mind and Movement in December 2008, renamed Behaviour Santiago on 8 November 2010, shut down on 20 November 2017
 [^ref-23]: [Delisted Games – 3D Ultra Minigolf Adventures 2](https://delistedgames.com/3d-ultra-minigolf-adventures-2/) – Community delisting tracker: last confirmed available on Xbox 360 on 5 September 2012; PS3 version likely delisted around the same time
 [^ref-24]: [TrueAchievements – 3D Ultra Minigolf Adventures 2](https://www.trueachievements.com/game/3D-Ultra-Minigolf-Adventures-2) – Community tracker: game page lists it as removed from the Microsoft Store and not backward compatible; news item reports it delisted from the Xbox LIVE Marketplace
+[^ref-25]: [SteamDB – 3D Ultra Minigolf Adventures Deluxe (app 10140)](https://steamdb.info/app/10140/info/) – Steam release date 23 July 2009; original release date 20 December 2006
+[^ref-26]: [Wikipedia – Dynamix](https://en.wikipedia.org/wiki/Dynamix) – Dynamix history: studio closed by Sierra On-Line on August 14, 2001
