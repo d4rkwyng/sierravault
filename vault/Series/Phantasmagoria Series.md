@@ -7,12 +7,12 @@ first_release: 1995
 last_release: 1996
 total_games: 2
 genre: "Horror, FMV Adventure"
-last_updated: "2026-11-12"
+last_updated: "2026-12-03"
 ---
 
 # Phantasmagoria Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -39,7 +39,7 @@ The story follows Adrienne Delaney, a novelist who moves with her husband Don in
 - **Original score** by Mark Seibert and Jay Usher, whose opening theme features a neo-Gregorian chant performed in studio by a 135-voice choir.[^ref-1][^ref-6]
 - **7 CD-ROM distribution** — far more than the four or five discs originally expected.[^ref-1]
 
-The game was also released for the Macintosh (August 1995) and, in Japan, for the Sega Saturn (8 August 1997).[^ref-1][^ref-5]
+The game was also released for the Macintosh in 1995 (November according to Wikipedia, August according to MobyGames) and, in Japan, for the Sega Saturn (8 August 1997).[^ref-1][^ref-5]
 
 **Reception:** Reviews were mixed, praising the graphics and suspenseful tone while criticizing the slow pacing and easy puzzles. The game drew controversy: CompUSA and other retailers declined to carry it, religious organizations and politicians condemned it, it was refused classification in Australia, and it received mature ratings in Germany and the United Kingdom.[^ref-1]
 
@@ -110,4 +110,4 @@ Both games are on sale on GOG.com and Steam (see Legacy); the Steam store lists 
 [^ref-25]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR, Wayback copy)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — filed July 1, 1996; Item 1: "More than 600,000 copies of this product have been sold"
 [^ref-26]: [Adventure Classic Gaming — Interview with Roberta Williams (Philip Jong, July 16, 2006; Wayback)](https://web.archive.org/web/20130310053850/http://www.adventureclassicgaming.com/index.php/site/interviews/198/) — "It sold more than a million copies in less than a year, which, in those days, was phenomenal"
 [^ref-27]: [Adventure-Treff – Interview with Lorelei Shannon (2011)](https://www.adventure-treff.de/interviews/11802-lorelei-shannon) – "I was co-designer on the game" (King's Quest VII); "I mostly just wrote dialog for Dagger of Amon Ra"
-[^ref-28]: [ScummVM — Game compatibility list](https://www.scummvm.org/compatibility/) — sci:phantasmagoria rated Good; sci:phantasmagoria2 rated Excellent (checked 2026-11-11)
+[^ref-28]: [ScummVM — Game compatibility list](https://www.scummvm.org/compatibility/) — sci:phantasmagoria rated Good; sci:phantasmagoria2 rated Excellent
