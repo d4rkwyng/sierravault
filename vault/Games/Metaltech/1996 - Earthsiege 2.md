@@ -10,7 +10,7 @@ series: Earthsiege
 engine: 3Space
 protagonist: HERC Pilot (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-03'
 description: Earthsiege 2 is a mech simulation game developed by Dynamix and published
   by Sierra On-Line for Windows in 1996. Set in 2624, it puts players in command of
   HERC war machines fighting off a renewed Cybrid offensive staged from the Moon.
@@ -18,7 +18,7 @@ tags: [1990s, earthsiege, sierra, simulation]
 ---
 # Earthsiege 2
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 3, 2026</small>
 
 ## Overview
 
@@ -75,7 +75,7 @@ The game adds an air-capable HERC called the "Razor," which GameSpot's Chris Hud
 
 ### Modern Assessment
 
-MobyGames lists a critics' average of 81%, based on 18 ratings, and a player score of 7.6 out of 10 from 22 votes (as retrieved via the MobyGames API on 9 October 2026)[^ref-9]. A Collection Chamber retrospective recalled that "EarthSiege II was HUGE when it was released in 1996, garnering mostly scores in the top ten percentile"[^ref-14]. Its stability has drawn criticism, however, with one GameFAQs reviewer writing that "Earthsiege 2 also crashes to the desktop more than any other game that was released probably ever"[^ref-20].
+MobyGames lists a critics' average of 81%, based on 18 ratings, and a player score of 7.6 out of 10 from 22 votes[^ref-9]. A Collection Chamber retrospective recalled that "EarthSiege II was HUGE when it was released in 1996, garnering mostly scores in the top ten percentile"[^ref-14]. Its stability has drawn criticism, however, with one GameFAQs reviewer writing that "Earthsiege 2 also crashes to the desktop more than any other game that was released probably ever"[^ref-20].
 
 ## Development
 
@@ -101,7 +101,7 @@ The game's video files use an unusual mix of codecs: Indeo 3, Indeo 4, MS RLE Vi
 
 ### Technical Specifications
 
-MobyGames lists the following requirements, read via the MobyGames API[^ref-9]:
+MobyGames lists the following requirements[^ref-9]:
 
 | | Windows (Windows 95) | Windows 3.x (listed as Windows 16-bit) |
 |---|---|---|
@@ -131,7 +131,7 @@ The RBXIT project notes that "there are no official Sierra updates for EarthSieg
 
 Earthsiege 2 is the precursor to Starsiege, which set the stage for Starsiege: Tribes and the rest of the Tribes universe[^ref-25]. As the Sierra Wiki notes, "Metaltech: Battledrome, the first game in the new MetalTech series, was released within that same year. A giant robot combat game with similarities to the BattleTech universe and games, the MetalTech series later spawned the Earthsiege, Cyberstorm, and Tribes series"[^ref-21].
 
-In 2015, Hi-Rez Studios (who had acquired the rights to the Tribes franchise) released the game as freeware, making it freely available to modern audiences[^ref-26]. PC Gamer reported that "Hi-Rez has made all the Tribes games available for free, as well as the Earthsiege series that predated it"[^ref-26]. One MobyGames player review summed the game up as having "challenged the mighty MechWarrior 2 series for the giant robot sim crown"[^ref-9].
+In 2015, Hi-Rez Studios released the game as freeware, making it freely available to modern audiences[^ref-26]. PC Gamer reported that "Hi-Rez has made all the Tribes games available for free, as well as the Earthsiege series that predated it"[^ref-26]. One MobyGames player review summed the game up as having "challenged the mighty MechWarrior 2 series for the giant robot sim crown"[^ref-9].
 
 ### Collections
 
@@ -178,9 +178,9 @@ Stability problems were also reported on period hardware. A GameFAQs reviewer wr
 [^ref-4]: [Internet Archive - ES2 Demo](https://archive.org/details/es2demo) – Story background and universe context
 [^ref-5]: [PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/Earthsiege_2) – Platforms (Windows, Windows 3.x), release date, launch errors
 [^ref-8]: [ModDB - Earthsiege 2](https://www.moddb.com/games/earthsiege-2/downloads/earthsiege-2-music-files) – Cybrid motivation description
-[^ref-9]: [MobyGames - Earthsiege 2](https://www.mobygames.com/game/327/earthsiege-2/) – Critics average (81%), player score (7.6 from 22 votes, retrieved 2026-10-09), player review quotes; description (nine HERCs), system requirements and release list, read via the MobyGames API
+[^ref-9]: [MobyGames - Earthsiege 2](https://www.mobygames.com/game/327/earthsiege-2/) – Critics average (81%), player score (7.6 from 22 votes), player review quotes; description (nine HERCs), system requirements and release list
 [^ref-10]: [MobyGames - Earthsiege 2 Reviews](https://www.mobygames.com/game/327/earthsiege-2/reviews/) – Control system critique
-[^ref-14]: [Collection Chamber Blog](https://collectionchamber.blogspot.com/p/metaltech-earthsiege-ii.html) – Mission structure analysis
+[^ref-14]: [Collection Chamber Blog](https://collectionchamber.blogspot.com/p/metaltech-earthsiege-ii.html) – Retrospective
 [^ref-16]: [MobyGames - Earthsiege 2 Reviews](https://www.mobygames.com/game/327/earthsiege-2/reviews/windows/) – Graphics quality comparison
 [^ref-18]: [GameSpot - Earthsiege 2 Review](https://www.gamespot.com/reviews/earthsiege-2-review/1900-2535791/) – GameSpot review score and recommendation
 [^ref-19]: [Web Archive - Computer Games Review](https://web.archive.org/web/19961221184619/http://www.nuke.com/cgr/reviews/9607/earths/earths.htm) – 1996 review score
