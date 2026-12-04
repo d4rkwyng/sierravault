@@ -5,17 +5,17 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest V", "Space Quest I VGA", "Space Quest IV", "The Colonel's Bequest", "Descent", "Ringworld: Revenge of the Patriarch"]
 companies: ["Sierra On-Line", "Tsunami Media", "Interplay Productions", "Westwood Studios", "Realtime Associates", "Electronic Arts", "Atari", "THQ", "Midway Games", "Trion Worlds"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-04"
 ---
 # Ken Allen
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
 Kenneth Allen is an American video game composer, sound designer and producer. He worked at Sierra On-Line from April 1989 to October 1991.[^ref-5][^ref-7] According to the Adventure Game Fan Fair, he became a musician at age 10, learning the French horn because his school was "all out of trumpets".[^ref-1] By his own account he went to college to become a music teacher. After leaving Sierra he took film-scoring classes at UCLA, including an all-day session taught by Jerry Goldsmith.[^ref-5] He entered the games industry by answering a classified ad in the Fresno Bee for a "Musician needed for video games" at Sierra.[^ref-5]
 
-Allen composed for games in series including King's Quest, Space Quest, Star Trek and Descent.[^ref-1][^ref-18] On his about.me page he says he wrote "more than 300 pieces for over two dozen games", and that by the mid-1990s he had composed "over 900 minutes of music for games, or roughly 15 hours of scoring."[^ref-2] After leaving Sierra in October 1991 he worked at Tsunami Media. There he composed for games such as Ringworld: Revenge of the Patriarch and Blue Force, did level design on Protostar, and was lead designer and producer on Return to Ringworld.[^ref-5][^ref-7][^ref-15]
+Allen composed for games in series including King's Quest, Space Quest, Star Trek and Descent.[^ref-1][^ref-18] On his about.me page he says he wrote "more than 300 pieces for over two dozen games", and that by the mid-1990s he had composed "over 900 minutes of music for games, or roughly 15 hours of scoring."[^ref-2] According to VGMPF, after leaving Sierra in October 1991 he worked at Tsunami Media. There he composed for games such as Ringworld: Revenge of the Patriarch and Blue Force, did level design on Protostar, and was lead designer and producer on Return to Ringworld.[^ref-5][^ref-7][^ref-15]
 
 He later worked mainly as a producer, at companies including Interplay Productions, Westwood Studios, Midway Games, Atari, THQ and Trion Worlds. His titles include Nox, RollerCoaster Tycoon 3 and the MMO Rift.[^ref-5][^ref-7][^ref-18] He still composed for Parallax Software's Descent (1994).[^ref-18][^ref-10] In January 2013, the month he launched an album Kickstarter, he agreed to be the main composer for SpaceVenture, the spiritual successor to Space Quest by his former collaborators Mark Crowe and Scott Murphy. The game reached Kickstarter backers in September 2022 and was released publicly on Steam on December 23, 2025.[^ref-3][^ref-10][^ref-20][^ref-29]
 
@@ -41,15 +41,15 @@ Allen left Sierra in October 1991 over the unresolved salary agreement.[^ref-5][
 
 ### Tsunami Media & Freelance Period (1991–1994)
 
-After leaving Sierra, Allen worked as a freelance composer for companies including Accolade, Disney Interactive, Futurescape, Tachyon and Interplay before joining Tsunami Media.[^ref-5] Tsunami was started by several ex-Sierra employees under former Sierra CFO Ed Heinbockle, who had helped take Sierra public. Allen accepted Tsunami's offer on the condition that he could also become a game designer, and the company agreed.[^ref-5]
+By Allen's account, after leaving Sierra he worked as a freelance composer for companies including Accolade, Disney Interactive, Futurescape, Tachyon and Interplay before joining Tsunami Media.[^ref-5] VGMPF gives a different order: it has him leaving Sierra "to work for Tsunami Media" in October 1991 and going freelance as a composer in April 1993.[^ref-7] Tsunami was started by several ex-Sierra employees under former Sierra CFO Ed Heinbockle, who had helped take Sierra public. Allen accepted Tsunami's offer on the condition that he could also become a game designer, and the company agreed.[^ref-5]
 
 At Tsunami, Allen earned the nickname "Tsunami Renaissance Man" for his diverse contributions including music, sound design, directing voice talent, designing, writing, writing user guides, and even IT work.[^ref-5] His initial work included composing for Ringworld: Revenge of the Patriarch (1992), set in Larry Niven's "Known Space" universe,[^ref-7][^ref-23] as well as Blue Force (1993), the police procedural adventure designed by former Police Quest creator Jim Walls.[^ref-15][^ref-24][^ref-25]
 
 Allen also did level design on Protostar: War on the Frontier (1993), a game originally intended as a sequel to Star Control, and composed its music.[^ref-5][^ref-18] His biggest role at Tsunami was as lead designer and producer of Return to Ringworld (1994), the sequel to the original Ringworld. MobyGames credits him as its designer, director, story writer and composer.[^ref-5][^ref-18]
 
-He also scored two more of Tsunami's own titles, Wacky Funsters! The Geekwad's Guide to Gaming (1992) and Man Enough (1994).[^ref-18][^ref-27][^ref-28] Outside Tsunami, his freelance work in this period included Les Manley in: Lost in L.A. (1991), Road & Track Presents Grand Prix Unlimited (1992) and WarpSpeed for SNES and Genesis (1992–1993).[^ref-7][^ref-18]
+He also scored two more of Tsunami's own titles, Wacky Funsters! The Geekwad's Guide to Gaming (1992) and Man Enough (1994).[^ref-18][^ref-27] Outside Tsunami, his freelance work in this period included Les Manley in: Lost in L.A. (1991), Road & Track Presents Grand Prix Unlimited (1992) and WarpSpeed for SNES and Genesis (1992–1993).[^ref-7][^ref-18]
 
-A lesser-known fact from this period: Allen actually composed the complete score and sound effects for Space Quest V for Mark Crowe at Dynamix. As Allen heard it, Ken Williams learned of his involvement on returning from a vacation at the Barcelona Olympics, and ordered the music replaced with compositions by Sierra employee Chris Stevens. Allen was paid in full for his work. His SQ5 score was never used, though he believes most of his sound effects survived.[^ref-5]
+A lesser-known episode from this period, by Allen's account: he composed the complete score and sound effects for Space Quest V for Mark Crowe at Dynamix. As Allen heard it, Ken Williams learned of his involvement on returning from a vacation at the Barcelona Olympics, and ordered the music replaced with compositions by Sierra employee Chris Stevens. Allen was paid in full for his work. His SQ5 score was never used, though he believes most of his sound effects survived.[^ref-5]
 
 ### Interplay & Parallax Era (1994–1998)
 
@@ -67,7 +67,7 @@ Over the following decade he worked for various studios, primarily as a producer
 
 In 2013, Allen launched a Kickstarter campaign for "Under the Half Dome", an album of new arrangements of his game music. It passed its $10,000 goal, raising $21,090 from 575 backers.[^ref-9][^ref-15] The album was never completed. In January 2016, about three years on, with roughly a third of it scored, Allen shelved the project, citing his SpaceVenture work and personal matters, and offered refunds to backers starting that February.[^ref-17] In a December 2025 update to backers he wrote that the project "ultimately didn't move forward, and refunds were provided to those who requested them."[^ref-26]
 
-In January 2013 Allen agreed to be the main composer for SpaceVenture.[^ref-10] He told The Grig Post at the time that he "hadn't composed music in 15 years".[^ref-10] SpaceVenture was released to Kickstarter backers in September 2022, with Allen credited for composition and audio production,[^ref-20] and the full public release on Steam followed on December 23, 2025.[^ref-29] In the same December 2025 update he said he had "recently completed and released the official SpaceVenture soundtrack", and in July 2026 he announced the SpaceVenture Original Soundtrack on digital marketplaces and Bandcamp.[^ref-26] The album is listed on his Bandcamp page, with a release date of July 14, 2026.[^ref-31]
+In January 2013 Allen agreed to be the main composer for SpaceVenture.[^ref-10] He told The Grig Post at the time that he "hadn't composed music in 15 years".[^ref-10] SpaceVenture was released to Kickstarter backers in September 2022, with Allen credited for composition and audio production,[^ref-20] and the full public release on Steam followed on December 23, 2025.[^ref-29] In the same December 2025 update he said he had "recently completed and released the official SpaceVenture soundtrack", and in July 2026 he announced the SpaceVenture Original Soundtrack on digital marketplaces and Bandcamp, so the album itself reached storefronts that month.[^ref-26] The album is listed on his Bandcamp page, with a release date of July 14, 2026.[^ref-31]
 
 ## Notable Works
 
@@ -131,14 +131,14 @@ Of hearing that Mark Crowe and Scott Murphy were reuniting to make SpaceVenture,
 - 1992 — Road & Track Presents Grand Prix Unlimited — Accolade — Music
 - 1992 — Wacky Funsters! The Geekwad's Guide to Gaming — Tsunami Media — Music
 - 1992 — WarpSpeed (SNES) — Accolade — Music
-- **1992** — [[1992 - The Island of Dr. Brain|The Island of Dr. Brain]] — Company: Sierra On-Line, Role: Music (per Allen; uncredited on MobyGames)
+- **1992** — [[1992 - The Island of Dr. Brain|The Island of Dr. Brain]] — Company: Sierra On-Line, Role: "Sierra Logo Fanfare"[^ref-32]
 - **1993** — [[1993 - Blue Force|Blue Force]] — Company: Tsunami Media, Role: Music
 - 1993 — Protostar: War on the Frontier — Tsunami Media — Music, Level Design
 - 1993 — The Geekwad: Games of the Galaxy — Tsunami Media — Sound Effects
 - **1993** — [[1993 - Take a Break! Pinball|Take a Break! Pinball]] — Company: Sierra On-Line, Role: Music
 - 1993 — WarpSpeed (Genesis) — Accolade — Music
 - 1994 — Return to Ringworld — Tsunami Media — Designer, Director, Story, Musical Score
-- 1994 — Man Enough — Tsunami Media — Original Music
+- 1994 — Man Enough — Tsunami Media — Original Music[^ref-18]
 - **1994** — [[1994 - Outpost|Outpost]] — Company: Sierra On-Line, Role: "Sierra Logo Fanfare"[^ref-30]
 
 ### Interplay, Parallax & Later Work (1994–2022)
@@ -149,18 +149,23 @@ Of hearing that Mark Crowe and Scott Murphy were reuniting to make SpaceVenture,
 - 1995 — Star Trek: Judgment Rites (Limited CD-ROM Collector's Edition) — Interplay — Producer; voice of Capt. Luke Rayner
 - 1995 — Frankenstein: Through the Eyes of the Monster — Interplay — Supervising Producer
 - 1996 — Mummy: Tomb of the Pharaoh — Interplay — Producer
-- 1997 — Star Trek: Secret of Vulcan Fury — Interplay — Producer (unreleased)
+- Unreleased — Star Trek: Secret of Vulcan Fury — Interplay — Producer[^ref-5]
 - 2000 — Destruction Derby: Raw — Publishing Producer[^ref-18]
 - 2000 — Nox — Westwood Studios — Producer
 - 2001 — Arctic Thunder — Producer[^ref-18]
 - 2002 — Zapper: One Wicked Cricket! — Senior Producer[^ref-18]
 - 2003 — RollerCoaster Tycoon 2: Time Twister — Senior Producer[^ref-18]
+- 2003 — Wheel of Fortune (Windows) — Senior Producer[^ref-18]
+- 2003 — Jeopardy! (PlayStation 2) — Senior Producer[^ref-18]
 - **2001** — [[2001 - King's Quest I VGA Remake|King's Quest I VGA Remake]] (Fan) — Company: AGD Interactive, Role: Original Music (his 1990 SCI score)
 - 2004 — RollerCoaster Tycoon 3 — Atari — Senior Producer
 - 2004 — Trivial Pursuit: Unhinged — Senior Producer[^ref-18]
 - 2005 — RollerCoaster Tycoon 3: Soaked! — Producer[^ref-18]
 - 2006 — Driver: Parallel Lines — Republishing Senior Producer[^ref-18]
+- 2006 — Dungeons & Dragons Online: Stormreach — Partner Manager[^ref-18]
+- 2007 — The Lord of the Rings Online: Shadows of Angmar — Additional Publishing[^ref-18]
 - 2008 — Destroy All Humans! Big Willy Unleashed — THQ — Senior Producer
+- 2009 — Dungeons & Dragons Online: Eberron Unlimited — Publishing[^ref-18]
 - 2011 — Rift — Trion Worlds — Producer
 - 2012 — Rift: Storm Legion — Producer[^ref-18]
 - **2015** — [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape From The Planet of The Poultroid]] — Company: Guys From Andromeda, Role: Intro and Cluck Theme
@@ -184,12 +189,12 @@ Of hearing that Mark Crowe and Scott Murphy were reuniting to make SpaceVenture,
 [^ref-20]: [MobyGames - SpaceVenture](https://www.mobygames.com/game/192353/spaceventure/) — Game entry (MobyGames ID 192353): Windows, September 16, 2022; Allen credited for composition and audio production
 [^ref-21]: [MobyGames - Return to Ringworld](https://www.mobygames.com/game/4552/return-to-ringworld/) — Game entry (MobyGames ID 4552): DOS 1994
 [^ref-22]: [MobyGames - Space Quest IV: Roger Wilco and the Time Rippers](https://www.mobygames.com/game/143/space-quest-iv-roger-wilco-and-the-time-rippers/) — Game entry (MobyGames ID 143): DOS 1991
-[^ref-23]: [MobyGames - Ringworld: Revenge of the Patriarch](https://www.mobygames.com/game/2559/ringworld-revenge-of-the-patriarch/) — Game entry (MobyGames ID 2559, DOS 1992; read via the MobyGames API): "A graphical adventure set in Larry Niven's 'Known Space' universe"
-[^ref-24]: [MobyGames - Blue Force credits](https://www.mobygames.com/game/1478/blue-force/credits/) — MobyGames ID 1478: "Designer/Writer: Jim Walls"
+[^ref-23]: [MobyGames - Ringworld: Revenge of the Patriarch](https://www.mobygames.com/game/2559/ringworld-revenge-of-the-patriarch/) — Game entry (MobyGames ID 2559, DOS 1992): "A graphical adventure set in Larry Niven's 'Known Space' universe"
+[^ref-24]: [MobyGames - Blue Force credits](https://www.mobygames.com/game/1478/blue-force/credits/) — MobyGames ID 1478: "Music Score: Ken Allen"; "Design: James Walls"
 [^ref-25]: [Wikipedia - Blue Force](https://en.wikipedia.org/wiki/Blue_Force) — "It was designed by Jim Walls, known for creating the Police Quest series, with music composed by Ken Allen"
 [^ref-26]: [Kickstarter - Under the Half Dome: updates](https://www.kickstarter.com/projects/mrkenallen/under-the-half-dome-an-album-by-sierra-composer-ke/posts) — Allen's backer updates: #43 (December 23, 2025) on refunds and the SpaceVenture soundtrack; #44 and #45 (July 12 and 14, 2026) announcing the SpaceVenture Original Soundtrack
-[^ref-27]: [MobyGames - Wacky Funsters! The Geekwad's Guide to Gaming](https://www.mobygames.com/game/20210/wacky-funsters-the-geekwads-guide-to-gaming/) — MobyGames ID 20210, DOS 1992 (read via the MobyGames API): developed and published by Tsunami Media, Inc.
-[^ref-28]: [MobyGames - Man Enough](https://www.mobygames.com/game/29122/man-enough/) — MobyGames ID 29122, DOS 1994 (read via the MobyGames API): developed and published by Tsunami Media, Inc.
-[^ref-29]: [Steam - SpaceVenture](https://store.steampowered.com/app/1374960/SpaceVenture/) — Steam app 1374960; release date December 23, 2025 (read via the Steam appdetails API)
+[^ref-27]: [MobyGames - Wacky Funsters! The Geekwad's Guide to Gaming](https://www.mobygames.com/game/20210/wacky-funsters-the-geekwads-guide-to-gaming/) — MobyGames ID 20210, DOS 1992: developed and published by Tsunami Media, Inc.
+[^ref-29]: [Steam - SpaceVenture](https://store.steampowered.com/app/1374960/SpaceVenture/) — Steam app 1374960; release date December 23, 2025
 [^ref-30]: [Xeen Music - Outpost 1 Official Soundtrack (SC-55)](https://xeenmusic.bandcamp.com/album/outpost-1-official-soundtrack-sc-55) — Music by Neal Grandstaff and Mark Seibert, "except for 'Sierra Logo Fanfare' originally composed by Ken Allen"
 [^ref-31]: [Ken Allen - SpaceVenture Original Soundtrack (Bandcamp)](https://kenallen.bandcamp.com/album/spaceventure-original-soundtrack) — Album page on Allen's Bandcamp: released July 14, 2026
+[^ref-32]: [Xeen Music - Island of Dr. Brain Soundtrack (SC-55)](https://xeenmusic.bandcamp.com/album/island-of-dr-brain-soundtrack-sc-55) — Music composed, arranged and programmed by Rob Atesalp, "except 'Sierra Logo Fanfare' by Ken Allen"
