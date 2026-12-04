@@ -10,7 +10,7 @@ series: N/A
 engine: Machine Language
 protagonist: Unnamed pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Crossfire is a multidirectional arcade shooter by Jay Sullivan, published
   by On-Line Systems (later Sierra On-Line) for the Apple II in 1981 and ported to
   the Atari 8-bit, VIC-20, Commodore 64, IBM PC and IBM PCjr.
@@ -18,7 +18,7 @@ tags: [1980s, shooter, sierra]
 ---
 # Crossfire
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -75,7 +75,7 @@ Crossfire was generally well received on release. *Softline* magazine called it 
 
 *Softalk*'s full review in January 1982 called Crossfire "the best home-arcade game to cross our screens since Alien Rain," said it "offers much opportunity for strategy—far more than normal in a shoot-'em-up," and concluded: "With Crossfire and the recent Threshold, On-Line moves firmly into the same league as Sirius, Broderbund, Cavalier, and the like as a purveyor of outstanding home-arcade fun."[^ref-23]
 
-Not all reviews were uniformly positive. *PC Magazine* found the IBM version merely "adequate, but nothing spectacular."[^ref-1] *Ahoy!* magazine was more critical of the VIC-20 version, asking "do we really need a bare bones grid shooting game (the VIC graphics are absolutely starved), with no character or atmosphere?"[^ref-1] *InfoWorld* was more positive about the IBM PCjr version, calling it "an engrossing waste of time."[^ref-1]
+Not all reviews were uniformly positive. *PC Magazine* called the alien-attack scenario overused, described the IBM PC version's graphics as "adequate, but nothing spectacular," and found the controls imprecise.[^ref-1] *Ahoy!* magazine was more critical of the VIC-20 version, asking "do we really need a bare bones grid shooting game (the VIC graphics are absolutely starved), with no character or atmosphere?"[^ref-1] *InfoWorld* was more positive about the IBM PCjr version, calling it "an engrossing waste of time."[^ref-1]
 
 The *Addison-Wesley Book of Atari Software 1984* awarded the game a B+ rating, calling it "one of the best strategy shoot-'em-ups to come along in a long while."[^ref-1][^ref-20]
 
@@ -84,7 +84,7 @@ The *Addison-Wesley Book of Atari Software 1984* awarded the game a B+ rating, c
 Modern retrospective assessments have been generally favorable. User "dmsph" on Abandonware DOS declared: "I think this game is much better than most of the games today! Agility and strategy are key."[^ref-5] The Data Driven Gamer blog concluded that "for its time, this was arguably the best arcade-at-home experience."[^ref-4]
 
 **Aggregate Scores:**
-- **MobyGames:** 6.9/10 Moby Score, 79% Critics Average (3 ratings), 3.4/5 Players Average (34 ratings, 3 reviews)[^ref-2]
+- **MobyGames:** 6.9/10 Moby Score, 79% Critics Average (3 ratings), about 3.4/5 Players Average[^ref-2]
 - **Abandonware DOS:** 3.70/5.00 (33 votes)[^ref-5]
 - **MyAbandonware:** 3.5/5 (8 votes)[^ref-9]
 - **Lemon64 (C64 version):** 41 votes (no overall average stated)[^ref-11]
@@ -93,7 +93,7 @@ Modern retrospective assessments have been generally favorable. User "dmsph" on 
 
 ### Origins
 
-Crossfire was inspired by the arcade game *Targ*.[^ref-2] The *Addison-Wesley Book of Atari Software 1984* said it "has its roots in the arcade game, Targ," but noted that where *Targ* let players shoot only in their direction of travel, Crossfire let them stop at any intersection and shoot in any of four directions.[^ref-20] Retro365 adds that Sullivan drew on both *Targ* and *Space Invaders*, and that the game was first marketed as "Cross Fire."[^ref-18] On-Line Systems' January 1982 *Softline* advertisement spelled the name "CROSS FIRE" and billed it as "a unique new game by JAY SULLIVAN."[^ref-16] Jay Sullivan designed and programmed the original Apple II version, which Data Driven Gamer identifies as the original and, judging from footage, the most advanced of the three early versions.[^ref-4] The game was originally published under Sierra's earlier name, On-Line Systems, in a small folder before being re-released in a small SierraVision box.[^ref-6]
+Crossfire was inspired by the arcade game *Targ*.[^ref-2] The *Addison-Wesley Book of Atari Software 1984* said it "has its roots in the arcade game, Targ," but noted that where *Targ* let players shoot only in their direction of travel, Crossfire let them stop at any intersection and shoot in any of four directions.[^ref-20] Retro365 adds that Sullivan drew on both *Targ* and *Space Invaders*, and that the game was first marketed as "Cross Fire."[^ref-18] On-Line Systems' January 1982 *Softline* advertisement spelled the name "CROSS FIRE" and billed it as "a unique new game by JAY SULLIVAN."[^ref-16] Jay Sullivan designed and programmed the Apple II version, which Data Driven Gamer believes to be the original and, judging from footage, the most advanced of the three early versions.[^ref-4] The game was originally published under Sierra's earlier name, On-Line Systems, in a small folder before being re-released in a small SierraVision box.[^ref-6]
 
 ### Production
 
