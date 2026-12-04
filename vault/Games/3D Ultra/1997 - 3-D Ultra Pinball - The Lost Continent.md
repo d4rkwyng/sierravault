@@ -10,15 +10,15 @@ series: 3-D Ultra Pinball
 engine: 3D Ultra Pinball physics-based game engine
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: '3-D Ultra Pinball: The Lost Continent is an arcade-style pinball game
   underscored by an action-adventure story line that was released in 1997 by Sierra On-Line, developed by Dynamix.'
 tags: [1990s, 3-d-ultra-pinball, sierra]
-last_modified: 2026-11-12T12:00:00-07:00
+last_modified: 2026-12-04T12:00:00-07:00
 ---
 # 3-D Ultra Pinball: The Lost Continent
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -67,12 +67,12 @@ Dinosaurs interact with the ball occasionally, and notably, the T. Rex can be ki
 
 ### Contemporary Reviews
 
-The Lost Continent received mixed to positive ratings from critics and players over the years. A GameSpot user review dated June 21, 2004 scored the game 8.1 out of 10[^ref-4], while IMDb users gave it a score of 6.8/10[^ref-19]. Critics on MobyGames provided an aggregate score of 68% from 17 ratings[^ref-18], and MyAbandonware users rated it 4.79/5[^ref-20].
+The Lost Continent received mixed to positive ratings from critics and players over the years. A GameSpot user review dated June 21, 2004 scored the game 8.1 out of 10[^ref-4], while IMDb users give it 6.1/10 (as of December 2026)[^ref-19]. Critics on MobyGames provided an aggregate score of 68% from 17 ratings[^ref-18], and MyAbandonware users rated it 4.79/5[^ref-20].
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | GameSpot (User) | 8.1/10 | Single user review, June 21, 2004[^ref-4] |
-| IMDb (User) | 6.8/10 | User rating[^ref-19] |
+| IMDb (User) | 6.1/10 | User rating, December 2026[^ref-19] |
 | MobyGames (Critics) | 68% | Average of 17 critic ratings[^ref-18] |
 | MyAbandonware (User) | 4.79/5 | User rating[^ref-20] |
 
@@ -136,7 +136,7 @@ MobyGames lists the game as included in these compilations: 3-D Ultra Pinball (C
 
 ### Alternate Titles and Player Score
 
-MobyGames records German ("3-D Ultra Pinball: Der Vergessene Kontinent"), Brazilian ("3-D Ultra Pinball: O Continente Perdido") and French ("3D Ultra Pinball: Le Continent Perdu") titles[^ref-9]. It also shows a Moby Score of 7.1 from 15 player votes, alongside the 68% critic average[^ref-9][^ref-18].
+MobyGames records German ("3-D Ultra Pinball: Der Vergessene Kontinent"), Brazilian ("3-D Ultra Pinball: O Continente Perdido") and French ("3D Ultra Pinball: Le Continent Perdu") titles[^ref-9]. It also shows a Moby Score of 7.1, alongside the 68% critic average; 15 player ratings average 4.0 out of 5[^ref-9][^ref-18].
 
 ## Downloads
 
@@ -150,6 +150,9 @@ MobyGames records German ("3-D Ultra Pinball: Der Vergessene Kontinent"), Brazil
 - [Internet Archive - Original CD](https://archive.org/details/3dultrapinball_thelostcontinent) - Preservation copy of original release[^ref-23]
 - [Internet Archive - Super Games 2000 nº 4 (Brazil) edition](https://archive.org/details/3-d-ultra-pinball-the-lost-continent) - Magazine-bundle preservation copy[^ref-25]
 - [Collection Chamber](https://collectionchamber.blogspot.com/p/3d-ultra-pinball-lost-continent.html) - Modified version for modern compatibility[^ref-7]
+
+**Manuals & Extras**
+- [Internet Archive - Manual](https://archive.org/details/3D_Ultra_Pinball-_the_Lost_Continent_-_Manual) - Scanned manual, including installation guide
 
 ## See Also
 
