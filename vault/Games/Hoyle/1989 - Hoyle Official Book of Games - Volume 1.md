@@ -10,7 +10,7 @@ series: Hoyle
 engine: SCI0
 protagonist: None (card game collection)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 composer: [Robert Atesalp]
 description: 'Hoyle Official Book of Games: Volume 1 is a 1989 Sierra On-Line collection
   of six card games, designed by Warren Schwader, in which players face 18 computer
@@ -19,7 +19,7 @@ tags: [1980s, hoyle, sci, sierra]
 ---
 # Hoyle Official Book of Games: Volume 1
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -46,7 +46,7 @@ As a card game collection, Hoyle Official Book of Games: Volume 1 has no traditi
 
 The game's charm lies in its character interactions rather than plot. Players choose from 18 opponents, divided between nine "not-so-serious" and nine "serious" players[^ref-3]. The cast mixes characters from Sierra games, Sierra staff such as Warren Schwader and Jerry Moore, their children, and others, including a card-playing dog named Bulldog[^ref-1][^ref-32][^ref-21].
 
-If a game is left idle, the computer players start talking amongst themselves[^ref-29]; *Computer Gaming World* noted that "Roger Wilco complains of being in the wrong game" and characters recount "their adventures in other Sierra games"[^ref-21]. The conversations can be toggled off from the Sierra menu[^ref-28].
+If a game is left idle, the computer players start talking amongst themselves[^ref-29]; *Computer Gaming World* noted that "Roger Wilco complains of being in the wrong game" and characters recount "their adventures in other Sierra games"[^ref-21]. The conversations can be toggled off from the Game menu[^ref-28].
 
 ## Gameplay
 
@@ -73,13 +73,13 @@ The Game menu's "Start a New Game" option lets players leave the current game to
 
 Rather than adventure-game puzzles, Volume 1 offers straightforward card play[^ref-5]. The opponents play the different games at different skill levels[^ref-1], and Old-Games.ru's reviewer notes that the difficulty against the "serious" characters is fairly high[^ref-6].
 
-Players can select multiple opponents for games that support more than two players, mixing serious and humorous characters[^ref-1]. According to Wikipedia, opponents can be chosen for every game except Klondike Solitaire, the last of the six[^ref-4].
+Players can select multiple opponents for games that support more than two players, drawn from the "Serious" and "Not-So-Serious" groups[^ref-1]. According to Wikipedia, opponents can be chosen for every game except Klondike Solitaire, the last of the six[^ref-4].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Contemporary critical response to Volume 1 was mixed. *Computer Gaming World*'s Michael S. Lasky reviewed the game in January 1990, complaining of its "incredible plodding speed" and writing that apart from Cribbage the games "are really children's games and offer no great excitement." He called the humor of the Sierra characters "the best part of the game for most people," but added: "Those of us who prefer competition over comedy may find the humor grating, however." He judged Klondike "the package's best executed game" and concluded the $39.95 price was "reasonable enough to make the package worth considering"[^ref-21]. On rules, he wrote that Cribbage was "the obvious culprit" among the games not following the exact rules of Hoyle's Book of Rules, "with scoring techniques that are absolutely unique to this package," and for players who wanted Cribbage and Gin Rummy "with all the bells and whistles, as well as tournament play capability," he said Software Toolworks' Cribbage King/Gin King "has more to offer"[^ref-21]. *Computer Gaming World* had teased the game in its October 1989 Rumor Bag as a card game letting players "compete against characters from other Sierra games"[^ref-24].
+Contemporary critical response to Volume 1 was mixed. *Computer Gaming World*'s Michael S. Lasky reviewed the game in January 1990, complaining of its "incredible plodding speed" and writing that apart from Cribbage the games "are really children's games and offer no great excitement." He called the humor of the Sierra characters "the best part of the game for most people," but added: "Those of us who prefer competition over comedy may find the humor grating, however." He judged Klondike "the package's best executed game" and concluded the $39.95 price was "reasonable enough to make the package worth considering"[^ref-21]. On rules, he wrote that one of the games did not follow the exact rules of Hoyle's Book of Rules and that Cribbage was "the obvious culprit", "with scoring techniques that are absolutely unique to this package," and for players who wanted Cribbage and Gin Rummy "with all the bells and whistles, as well as tournament play capability," he said Software Toolworks' Cribbage King/Gin King "has more to offer"[^ref-21]. *Computer Gaming World* had teased the game in its October 1989 industry news as a card game letting players "compete against characters from other Sierra games"[^ref-24].
 
 European publications provided varied assessments. *The Games Machine* awarded the game 67% in its December 1989 issue, calling it "not a release to excite" but "handy to have if you need a change in your gaming diet"[^ref-23][^ref-5]. *Power Play* gave 63/100 in December 1989[^ref-5]. French magazine *Tilt* rated the game 13/20 (65%) in November 1989[^ref-5]. German publication *ASM (Aktueller Software Markt)* was notably harsh, awarding only 2/12 (16%) in issue 37 from 1989[^ref-5].
 
@@ -176,7 +176,7 @@ No documented cut content has been identified in available sources.
 
 | Game Version | Interpreter | Type | Notes |
 |--------------|-------------|------|-------|
-| 1.0 | SCI0 | SCI Version 0 | Original DOS release |
+| Original release | SCI0 | SCI Version 0 | Original DOS release |
 
 ### Technical Issues
 
@@ -252,7 +252,7 @@ Some modern players view Volume 1 more favorably than its contemporary reviews, 
 [^ref-21]: [Computer Gaming World #67 (January 1990), p. 48 – "These Characters Are Real Cards" by Michael S. Lasky](https://archive.org/download/Computer_Gaming_World_Issue_67/Computer_Gaming_World_Issue_67_djvu.txt) – review text, price, system requirements, opponents
 [^ref-22]: [Sierra News Magazine Vol. 3 No. 3 (Fall 1990)](https://archive.org/download/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US_djvu.txt) – sales of over 250,000, Hi-Res Cribbage (1981 per Sierra), Ken Williams' Klondike remark leading to Volume 2
 [^ref-23]: [The Games Machine #25 (December 1989)](https://archive.org/download/The_Games_Machine_Issue_025/The_Games_Machine_Issue_025_djvu.txt) – review, 67% overall, "a little bit of diversification for Sierra"
-[^ref-24]: [Computer Gaming World #64 (October 1989) – Rumor Bag](https://archive.org/download/Computer_Gaming_World_Issue_64/Computer_Gaming_World_Issue_64_djvu.txt) – pre-release mention of Hoyle's Book of Games
+[^ref-24]: [Computer Gaming World #64 (October 1989) – Industry News](https://archive.org/download/Computer_Gaming_World_Issue_64/Computer_Gaming_World_Issue_64_djvu.txt) – pre-release mention of Hoyle's Book of Games
 [^ref-25]: [Computer Gaming World #70 (April 1990) – Conversions Received](https://archive.org/download/Computer_Gaming_World_Issue_70/Computer_Gaming_World_Issue_70_djvu.txt) – Amiga conversion of Hoyle Book of Games received
 [^ref-26]: [MobyGames – Hoyle: Official Book of Games - Volume 1 credits](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/credits/) – DOS credits
 [^ref-27]: [MobyGames – Hoyle: Official Book of Games - Volume 1 releases](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/releases/) – per-platform release years and publishers, 1994 Kixx XL re-release
@@ -261,4 +261,4 @@ Some modern players view Volume 1 more favorably than its contemporary reviews, 
 [^ref-30]: [MobyGames – Hoyle: Official Book of Games - Volume 1 reviews](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/reviews/) – critic and player averages
 [^ref-31]: [Sierra InterAction, Issue 6 (Fall 1989) – "Hoyles Book of Games" by Bridget McKenna (fan transcription)](http://sierrainteraction.wikidot.com/hoyles-book-of-games) – "Designer/Programmer: Warren Schwader Graphics: Jerry Moore"
 [^ref-32]: [MobyGames – Hoyle: Official Book of Games - Volume 1 (Wayback, October 2023)](http://web.archive.org/web/20231021195937/https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/) – description: opponents include "Sierra employees (Warren Schwader and Jerry Moore) and their children"
-[^ref-33]: [MobyGames – Hi-Res Cribbage](https://www.mobygames.com/game/45146/hi-res-cribbage/) – Apple II release year 1980 (read via the MobyGames API)
+[^ref-33]: [MobyGames – Hi-Res Cribbage](https://www.mobygames.com/game/45146/hi-res-cribbage/) – Apple II release year 1980
