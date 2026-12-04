@@ -178,7 +178,7 @@ The Eight Ball demo was included as bonus content with several Sierra products[^
 
 The game was also bundled with its successor in a later Internet Archive record titled "3D Ultra Maximum Cueball + Ultra Cool Pool" (2000), listing a Maximum Cueball disc image and a Cool Pool disc image[^ref-27].
 
-Sierra also released *3-D Ultra Cool Pool: Christmas 8 Ball Table* (December 1999), which MobyGames describes as "a free downloadable table for the original game with a holiday theme"[^ref-30].
+MobyGames also lists an add-on, *3-D Ultra Cool Pool: Christmas 8 Ball Table* (December 1999), which it describes as "a free downloadable table for the original game with a holiday theme"[^ref-30].
 
 ### Fan Projects
 
