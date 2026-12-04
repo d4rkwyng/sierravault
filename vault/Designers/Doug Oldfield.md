@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Space Quest III", "Police Quest III", "Police Quest: Open Season", "Phantasmagoria"]
 companies: ["Sierra On-Line"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-04"
 ---
 # Doug Oldfield
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ According to Scott Murphy, Oldfield first "got a job at a fledgling company call
 
 His earliest MobyGames credits are the Apple II version of Manhunter: New York (1988) and "Found the trickier bugs" on King's Quest IV: The Perils of Rosella (1988).[^ref-1] On Space Quest III (1989) he was one of the core programmers; the manual reads "Programmed by [[Mark Crowe]], [[Scott Murphy]], Doug Oldfield, Ken Koch and Chris Smith".[^ref-14][^ref-4]
 
-In 1990 he was one of the programmers on Code-Name: Iceman, King's Quest V and Conquests of Camelot, and did the 1990 Apple II conversion of the 1987 game Mixed-Up Mother Goose.[^ref-1][^ref-6][^ref-24][^ref-19][^ref-15][^ref-9][^ref-25] He was lead programmer on Police Quest III: The Kindred (1991); the game's manual also lists him in its credits.[^ref-11][^ref-26] He had an "Additional Programming" credit on King's Quest VI (1992), alongside [[Carlos Escobar]].[^ref-5][^ref-17] [[Al Lowe]] recalls that Robert Lindsley wrote a batch file that showed a random Carlos Escobar quip at startup, and that it "was later turned into a program by Doug Oldfield which floated around the company for years".[^ref-20]
+In 1990 he was one of the programmers on Code-Name: Iceman, King's Quest V and Conquests of Camelot, and did the 1990 Apple II conversion of the 1987 game Mixed-Up Mother Goose.[^ref-1][^ref-6][^ref-24][^ref-19][^ref-15][^ref-9][^ref-25] He was lead programmer on Police Quest III: The Kindred (1991); the game's manual also lists him in its credits.[^ref-11][^ref-26] On Space Quest IV: Roger Wilco and the Time Rippers (1991) MobyGames credits him with Programming.[^ref-1] He had an "Additional Programming" credit on King's Quest VI (1992), alongside [[Carlos Escobar]].[^ref-5][^ref-17] [[Al Lowe]] recalls that Robert Lindsley wrote a batch file that showed a random Carlos Escobar quip at startup, and that it "was later turned into a program by Doug Oldfield which floated around the company for years".[^ref-20]
 
 ### Later Projects
 
@@ -49,11 +49,11 @@ On [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]],
 
 ### Conquests of Camelot: The Search for the Grail (1990)
 
-On [[1990 - Conquests of Camelot - The Search for the Grail|Conquests of Camelot]], Oldfield worked as part of the programming team alongside Robert Fischbach, Jerry Shaw and Eric Hart.[^ref-9] The game's manual lists "Programmers: Bob Fischbach, Jerry Shaw, Eric Han, Doug Oldfield" (the OCR text reads "Han"; MobyGames gives Hart).[^ref-25]
+On [[1990 - Conquests of Camelot - The Search for the Grail|Conquests of Camelot]], Oldfield worked as part of the programming team alongside Robert Fischbach, Jerry Shaw and Eric Hart.[^ref-9] The game's manual also lists him among its programmers.[^ref-25]
 
 ### Police Quest III: The Kindred (1991)
 
-On [[1991 - Police Quest III - The Kindred|Police Quest III]] MobyGames credits Oldfield as lead programmer.[^ref-11] The game's manual lists him in its credits, but its OCR text does not preserve the role heading, so the manual alone does not confirm "lead".[^ref-26]
+On [[1991 - Police Quest III - The Kindred|Police Quest III]] MobyGames credits Oldfield as lead programmer.[^ref-11] The game's manual also lists him in its credits.[^ref-26]
 
 ### King's Quest VI: Heir Today, Gone Tomorrow (1992)
 
@@ -79,7 +79,6 @@ Murphy said of Oldfield that "I don't think he ever got enough credit."[^ref-13]
 
 ### Sierra On-Line (1988–1998)
 
-Roles follow MobyGames' credit wording unless another source is cited.[^ref-1]
 
 | Year | Title | Role |
 |------|-------|------|
@@ -111,9 +110,9 @@ Roles follow MobyGames' credit wording unless another source is cited.[^ref-1]
 [^ref-6]: [MobyGames - Codename: Iceman Credits](https://www.mobygames.com/game/436/code-name-iceman/) — Iceman programming team
 [^ref-8]: [MobyGames - King's Quest V Credits](https://www.mobygames.com/game/130/kings-quest-v-absence-makes-the-heart-go-yonder/) — KQ5 programming credits
 [^ref-9]: [MobyGames - Conquests of Camelot Credits](https://www.mobygames.com/game/1408/conquests-of-camelot-the-search-for-the-grail/) — Camelot development team
-[^ref-10]: [MobyGames - EcoQuest 2 Credits](https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/) — Lead Programming: Robert Fischbach, Doug Oldfield (game ID 619 checked via MobyGames API)
+[^ref-10]: [MobyGames - EcoQuest 2 Credits](https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/) — Lead Programming: Robert Fischbach, Doug Oldfield
 [^ref-11]: [MobyGames - Police Quest III Credits](https://www.mobygames.com/game/148/police-quest-3-the-kindred/) — PQ3 lead programmer credit
-[^ref-12]: [MobyGames - Phantasmagoria Credits](https://www.mobygames.com/game/1164/roberta-williams-phantasmagoria/) — Lead Programming (game ID 1164 checked via MobyGames API)
+[^ref-12]: [MobyGames - Phantasmagoria Credits](https://www.mobygames.com/game/1164/roberta-williams-phantasmagoria/) — Lead Programming
 [^ref-13]: [Adventure Classic Gaming - Scott Murphy Interview](https://www.adventureclassicgaming.com/index.php/site/interviews/234/) — First posted 10 November 2006: Oldfield copying disks at On-Line Systems; "the actual creator of Astro Chicken and Ms. Astro Chicken"
 [^ref-14]: [Space Quest III Manual (Internet Archive)](https://archive.org/stream/Space_Quest_3_-_Manual/Space_Quest_3_-_Manual_djvu.txt) — "Programmed by Mark Crowe, Scott Murphy, Doug Oldfield, Ken Koch and Chris Smith"
 [^ref-15]: [King's Quest V Manual (Internet Archive)](https://archive.org/stream/Kings_Quest_5_-_Manual/Kings_Quest_5_-_Manual_djvu.txt) — Programmers list including Doug Oldfield
@@ -122,9 +121,9 @@ Roles follow MobyGames' credit wording unless another source is cited.[^ref-1]
 [^ref-18]: [MobyGames - Daryl F. Gates Police Quest: Open Season](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/) — Credits: Lead Programmer Doug Oldfield
 [^ref-19]: [Sierra News Magazine, Vol. 2 No. 2, Autumn 1989 (Internet Archive)](https://archive.org/details/Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989/page/n6/mode/2up) — Codename: Iceman preview, page 7: "Programmers: Pablo Ghenis, Mark Hood, and Doug Oldfield"
 [^ref-20]: [Al Lowe - Carlos Says](http://allowe.com/laughs/book/Carlos%20Says.htm) — Lindsley's Carlos Escobar quote batch file "was later turned into a program by Doug Oldfield which floated around the company for years"
-[^ref-21]: [Phantasmagoria Manual (Internet Archive)](https://archive.org/details/Phantasmagoria_-_Manual) — credits: "Lead Programmer / Doug Oldfield"; programmers list "Doug Oldfield, Dave Artis, Vana Baker, Adam Bentley, Chris Carr, Carlos Escobar, Bryan Waters" (OCR text read for this entry)
-[^ref-22]: [Lighthouse: The Dark Being Manual (Internet Archive)](https://archive.org/details/Lighthouse_-_Manual) — credits: "Programmers: William R. Shockley, Chris Carr, Doug Oldfield" (OCR text read for this entry)
-[^ref-23]: [Freddy Pharkas: Frontier Pharmacist Manual (Internet Archive)](https://archive.org/details/Freddy_Pharkas_Frontier_Pharmacist_-_Manual) — credits: "ADDITIONAL PROGRAMMING: Carlos Escobar, Doug Oldfield" (OCR text read for this entry)
-[^ref-24]: [Code-Name: Iceman Manual (Internet Archive)](https://archive.org/details/Codename_Iceman_Manual) — credits: "PROGRAMMING: Mark Hood, Pablo Ghenis, Doug Oldfield" (OCR text read for this entry)
-[^ref-25]: [Conquests of Camelot Manual (Internet Archive)](https://archive.org/details/Conquests_of_Camelot_-_The_Search_for_the_Grail_-_Manual) — credits: "PROGRAMMERS: Bob Fischbach, Jerry Shaw, Eric Han [sic, OCR], Doug Oldfield"
-[^ref-26]: [Police Quest III Manual (Internet Archive)](https://archive.org/details/Police_Quest_3_-_Manual) — credits block lists Doug Oldfield (role heading garbled in OCR text)
+[^ref-21]: [Phantasmagoria Manual (Internet Archive)](https://archive.org/details/Phantasmagoria_-_Manual) — credits: "Lead Programmer / Doug Oldfield"; programmers list "Doug Oldfield, Dave Artis, Vana Baker, Adam Bentley, Chris Carr, Carlos Escobar, Bryan Waters"
+[^ref-22]: [Lighthouse: The Dark Being Manual (Internet Archive)](https://archive.org/details/Lighthouse_-_Manual) — credits: "Programmers: William R. Shockley, Chris Carr, Doug Oldfield"
+[^ref-23]: [Freddy Pharkas: Frontier Pharmacist Manual (Internet Archive)](https://archive.org/details/Freddy_Pharkas_Frontier_Pharmacist_-_Manual) — credits: "ADDITIONAL PROGRAMMING: Carlos Escobar, Doug Oldfield"
+[^ref-24]: [Code-Name: Iceman Manual (Internet Archive)](https://archive.org/details/Codename_Iceman_Manual) — credits: "PROGRAMMING: Mark Hood, Pablo Ghenis, Doug Oldfield"
+[^ref-25]: [Conquests of Camelot Manual (Internet Archive)](https://archive.org/details/Conquests_of_Camelot_-_The_Search_for_the_Grail_-_Manual) — credits: programmers list including Bob Fischbach, Jerry Shaw and Doug Oldfield
+[^ref-26]: [Police Quest III Manual (Internet Archive)](https://archive.org/details/Police_Quest_3_-_Manual) — credits list Doug Oldfield
