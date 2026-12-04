@@ -10,21 +10,21 @@ series: 3-D Ultra
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: 3-D Ultra Cool Pool is a billiards simulation game developed by Dynamix
   and published by Sierra Attractions in 1999.
 tags: [1990s, 3-d-ultra, sierra]
-last_modified: 2026-11-12T12:00:00-06:00
+last_modified: 2026-12-04T12:00:00-07:00
 ---
 # 3-D Ultra Cool Pool
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
 3-D Ultra Cool Pool is a billiards simulation game developed by [[Dynamix]] (Sierra Chest credits [[Jeff Tunnell Productions]]) and published by Sierra Attractions in 1999[^ref-24][^ref-22][^ref-2]. Its box carried the tagline "It's Pool with Attitude!"[^ref-6][^ref-11], and Wikipedia counts it as the ninth game in Sierra's 3-D Ultra series[^ref-3]. The series, created through the creative and commercial partnership between Dynamix and Sierra, was dedicated to carefree entertainment games where fun dominated above all else[^ref-4].
 
-The game distinguished itself from traditional pool simulations by combining realistic physics with fantastical gameplay elements that could only exist in a video game[^ref-5]. While offering five classic billiards games on gorgeously-rendered tables, Cool Pool also featured five completely original "cool" games with specially shaped tables, exploding balls, and flying coins[^ref-6]. Contemporary critics were split: *FamilyPC* concluded that "At just under $20, Cool Pool deserves a place in any family game library"[^ref-20], while *Computer Games Strategy Plus* called it "a merely serviceable recreation of billiards"[^ref-18]. IGN, reviewing the enhanced successor [[2000 - Maximum Pool|Maximum Pool]] in 2000, described Cool Pool as "undeservedly overlooked"[^ref-7].
+The game distinguished itself from traditional pool simulations by pairing classic pool with fantastical gameplay elements that could only exist in a video game[^ref-5]. While offering five classic billiards games on gorgeously-rendered tables, Cool Pool also featured five completely original "cool" games with specially shaped tables, exploding balls, and flying coins[^ref-6]. Contemporary critics were split: *FamilyPC* concluded that "At just under $20, Cool Pool deserves a place in any family game library"[^ref-20], while *Computer Games Strategy Plus* called it "a merely serviceable recreation of billiards"[^ref-18]. IGN, reviewing the enhanced successor [[2000 - Maximum Pool|Maximum Pool]] in 2000, described Cool Pool as "undeservedly overlooked"[^ref-7].
 
 Contemporary reviewers credited its physics: *Computer Games Strategy Plus* wrote that "Balls move across the felt in convincing fashion"[^ref-18], and *FamilyPC* called the physics "ultra-realistic"[^ref-20]. The game supported online multiplayer with text-based chat during play, though Sierra shut down the public servers on August 16, 2007[^ref-3]. Community efforts through the "Online Forever" project at PAuth.com aimed to keep Cool Pool running online, though this service has since ceased operations[^ref-3].
 
@@ -73,7 +73,7 @@ The game is structured around two main categories of pool games[^ref-11]:
 
 ### Puzzles and Mechanics
 
-*FamilyPC* wrote that players can add English to the cue ball, "making it roll backward after hitting its target, or even jump over an obstacle"[^ref-20]; the same reseller's description also mentions realistic ball physics[^ref-8]. Players must master traditional pool techniques including 45-degree bank shots and pinch kisses[^ref-6]. The cool games introduce unique mechanics impossible in real life, such as Chameleon balls that take on the color of the ball that strikes them, and explosive elements in Mad Bomber mode[^ref-5][^ref-6].
+*FamilyPC* wrote that players can add English to the cue ball, "making it roll backward after hitting its target, or even jump over an obstacle"[^ref-20]; the same reseller's description also mentions realistic ball physics[^ref-8]. The box copy also mentions practising standard 45-degree bank shots and pinch kisses[^ref-6]. The cool games introduce unique mechanics impossible in real life, such as Chameleon balls that take on the color of the ball that strikes them, and explosive elements in Mad Bomber mode[^ref-5][^ref-6].
 
 Special effects include exploding balls and flying coins on specially shaped tables that deviate from the traditional rectangular format[^ref-6]. Sound effects add to the atmosphere: when a ball flies off the table, a frightened girl sometimes squeals[^ref-4].
 
@@ -87,7 +87,7 @@ Critical reception was mixed. MobyGames lists eight critic ratings averaging 62%
 
 Brett Todd of *Computer Games Strategy Plus* gave it 2.5 out of 5. He conceded that "From a physics standpoint, it's hard to argue with what the designers of Cool Pool have done," but faulted the "poor control system," the need to reposition the camera every shot, and the absence of background settings, concluding "Give this one a pass and check out the much better Expert Pool"[^ref-18]. *Electric Playground*'s Chris Hudak framed it as "Fantasy Pool Lite": "not up in the frowning, serious sim ranks with Interplay's Virtual Pool 2 or Psygnosis' Expert Pool, but it's not meant to be"[^ref-22].
 
-GameSpot user DemonKyoto gave the game 7/10 in April 2005, calling it "A great pool representation" and noting that "The game does a great job of giving a realistic Pool experiance [sic], and comes with enough multiplayer and game choices to keep even non-serious pool players happy"[^ref-13]. Another GameSpot user, atticus443, praised it as the "Most realistic billiard game on the market as far as I'm concerned. Grahics [sic] are fantastic. I strongly recommend it"[^ref-13].
+GameSpot user DemonKyoto gave the game 7/10 in April 2005, calling it "A great pool representation" and noting that "The game does a great job of giving a realistic Pool experiance [sic], and comes with enough multiplayer and game choices to keep even non-serious pool players happy"[^ref-13]. Another GameSpot user, atticus443, praised it as the "Most realistic billiard game on the market as far as I'm concerned. Grahics [sic] are fantastic. I strongly recommend it" (rated February 1, 2006)[^ref-28].
 
 ### Modern Assessment
 
@@ -178,9 +178,11 @@ The Eight Ball demo was included as bonus content with several Sierra products[^
 
 The game was also bundled with its successor in a later Internet Archive record titled "3D Ultra Maximum Cueball + Ultra Cool Pool" (2000), listing a Maximum Cueball disc image and a Cool Pool disc image[^ref-27].
 
+Sierra also released *3-D Ultra Cool Pool: Christmas 8 Ball Table* (December 1999), which MobyGames describes as "a free downloadable table for the original game with a holiday theme"[^ref-30].
+
 ### Fan Projects
 
-The "Online Forever" project was started at PAuth.com to keep Cool Pool running online after Sierra's server shutdown[^ref-3]. While this official fan project has since shut down, community patches continue to allow the game to connect to player-hosted servers[^ref-3].
+The "Online Forever" project was started at PAuth.com to keep Cool Pool running online after Sierra's server shutdown[^ref-3]; its site described it as "dedicated to keeping the Maximum Pool and Cool Pool games online forever, by running private servers, after Sierra shut down the pool room servers on Aug 16, 2007"[^ref-29]. While this official fan project has since shut down, community patches continue to allow the game to connect to player-hosted servers[^ref-3].
 
 The game is preserved through various abandonware sites including My Abandonware (offering both 121 MB Full-Rip and 503 MB Disc Image versions)[^ref-12], the Internet Archive[^ref-6], and the Collection Chamber preservation project[^ref-11].
 
@@ -241,7 +243,7 @@ Reviewers consistently placed Cool Pool on the casual side of the billiards genr
 [^ref-12]: [My Abandonware – 3D Ultra Cool Pool](https://www.myabandonware.com/game/3-d-ultra-cool-pool-hur) – user ratings, user review, version information, file sizes
 [^ref-13]: [GameSpot – 3D Ultra Cool Pool User Reviews (Wayback, 2014)](https://web.archive.org/web/20140321013715/http://www.gamespot.com:80/3d-ultra-cool-pool/user-reviews/2200-37820/) – DemonKyoto review (10 April 2005, 7/10), user quotes; live page no longer shows review text
 [^ref-14]: [Old-Games.RU Downloads](https://www.old-games.ru/game/download/8288.html) – patch version information
-[^ref-15]: [1UP Retrogaming](https://www.1upretrogaming.com/products/3d-ultra-cool-pool-pc-games) – used complete-in-box listing, £5.00 (checked 2026-11-12)
+[^ref-15]: [1UP Retrogaming](https://www.1upretrogaming.com/products/3d-ultra-cool-pool-pc-games) – used complete-in-box listing, £5.00
 [^ref-16]: [MobyGames – 3-D Ultra Cool Pool Reviews](https://www.mobygames.com/game/38902/3-d-ultra-cool-pool/reviews/) – critic average 62% from 8 ratings; per-outlet scores
 [^ref-18]: [Computer Games Strategy Plus – 3-D Ultra Cool Pool Review (Wayback)](https://web.archive.org/web/20050406122955/http://www.cdmag.com/articles/024/170/ultracpool_review.html) – Brett Todd, posted 12/08/1999, 2.5 of 5; requirements and multiplayer options
 [^ref-19]: [Absolute Games – Обзор игры 3-D Ultra Cool Pool (Wayback)](https://web.archive.org/web/20180316050114/http://www.ag.ru/games/3-d-ultra-cool-pool/review) – Andrey Martynov, 07.10.1999, AG score 70%; release date 11 September 1999
@@ -249,7 +251,10 @@ Reviewers consistently placed Cool Pool on the casual side of the billiards genr
 [^ref-21]: [Hot Games – 3D Ultra Cool Pool Review (Wayback)](http://web.archive.org/web/19991128144156/http://www.hotgames.com:80/games/ultrac/review.htm) – 1999 editor review
 [^ref-22]: [Electric Playground – 3-D Ultra Cool Pool (Wayback)](https://web.archive.org/web/20040705125543/http://www.elecplay.com/reviews_article.php?article=1903) – review by Chris Hudak; score 7/10; info box "Developer: Dynamix", "Publisher: Sierra Attractions"
 [^ref-23]: [Sierra Chest – Cool Pool Walkthrough](https://sierrachest.com/index.php?a=games&id=112&fld=walkthrough) – game menus, windowed-mode requirement, server-fix Registry Key patch "available in the downloads section"; engine "Unknown/unnamed"
-[^ref-24]: [MobyGames – 3-D Ultra Cool Pool](https://www.mobygames.com/game/38902/3-d-ultra-cool-pool/) – Windows 1999 release: "Developed by Dynamix, Inc.", "Published by Sierra On-Line, Inc."; no individual credits (read via the MobyGames API, 27 October 2026)
+[^ref-24]: [MobyGames – 3-D Ultra Cool Pool](https://www.mobygames.com/game/38902/3-d-ultra-cool-pool/) – Windows 1999 release: "Developed by Dynamix, Inc.", "Published by Sierra On-Line, Inc."; no individual credits
 [^ref-25]: [Sierra Chest – 3-D Ultra Cool Pool](https://sierrachest.com/index.php?a=games&id=112&title=cool-pool) – game page: series "designed by Jeff Tunnell Productions, part of Dynamix"
-[^ref-26]: [Metacritic – 3D Ultra Cool Pool](https://www.metacritic.com/game/3d-ultra-cool-pool/) – Initial Release Date Sep 20, 1999; "Rated E for Everyone" (checked 2026-11-11)
+[^ref-26]: [Metacritic – 3D Ultra Cool Pool](https://www.metacritic.com/game/3d-ultra-cool-pool/) – Initial Release Date Sep 20, 1999; "Rated E for Everyone"
 [^ref-27]: [Internet Archive – 3D Ultra Maximum Cueball + Ultra Cool Pool](https://archive.org/details/3-d-ultra-maximum-cueball) – 2000 record of the bundle; lists "3D Ultra Maximum Cueball.iso" and "CoolPool.iso"; Sierra On-Line / Dynamix (cited as a record, not a download link)
+[^ref-28]: [GameSpot – 3D Ultra Cool Pool reviews (Wayback, March 2014)](https://web.archive.org/web/20140319045901/http://www.gamespot.com/3d-ultra-cool-pool/reviews/) – atticus443 user review, "Rated on February 01, 2006"
+[^ref-29]: [PAuth.com – Online Forever (Wayback, January 2014)](https://web.archive.org/web/20140110001732/http://pauth.com/) – project description; Sierra pool room servers shut down Aug 16, 2007
+[^ref-30]: [MobyGames – 3-D Ultra Cool Pool: Christmas 8 Ball Table](https://www.mobygames.com/game/261290/3-d-ultra-cool-pool-christmas-8-ball-table/) – add-on, released December 15, 1999; "a free downloadable table for the original game with a holiday theme"
