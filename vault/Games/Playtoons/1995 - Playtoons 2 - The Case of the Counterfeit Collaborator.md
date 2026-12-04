@@ -10,7 +10,7 @@ series: Playtoons
 engine: Gob
 protagonist: Spirou and Fantasio
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 composer: [Charles Callet]
 description: 'Playtoons 2: The Case of the Counterfeit Collaborator is an interactive
   storybook and creativity game developed by Coktel Vision and published by Sierra On-Line in 1995.'
@@ -18,7 +18,7 @@ tags: [1990s, coktel, educational, playtoons, sierra]
 ---
 # Playtoons 2: The Case of the Counterfeit Collaborator
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -96,7 +96,7 @@ The game runs on Coktel Vision's Gob engine[^ref-5].
 - **Graphics:** Jean-Christophe Charter, Jacques Dimier, Joseph Kluytmans, Kaki Chapoullié, Pascal Pautrot
 - **Music & Sound:** Studio Big wheels, Charles Callet
 - **Programming Lead:** Arnaud Delrue
-- **Voices (German version):** Brigitta Scholtz, Peter Semmler
+- **Voices (Stimmen):** Brigitta Scholtz, Peter Semmler
 
 ### Technical Achievements
 
@@ -148,12 +148,7 @@ The Internet Archive hosts a disc image of the French release[^ref-7]. ScummVM's
 
 ## Voice Cast
 
-| Character | Voice Actor | Notes |
-|-----------|-------------|-------|
-| German Characters | Brigitta Scholtz | German Version[^ref-8] |
-| German Characters | Peter Semmler | German Version[^ref-8] |
-
-Sierra Chest says the story uses the same voice actors as the original cartoon[^ref-22]. The German version's credits list Brigitta Scholtz and Peter Semmler for voices[^ref-8].
+Sierra Chest says the story uses the same voice actors as the original cartoon[^ref-22]. MobyGames' credits, taken from the manual, list Brigitta Scholtz and Peter Semmler under "Voices (Stimmen)" without naming the characters they voice[^ref-8].
 
 ## Legacy
 
@@ -176,7 +171,7 @@ The one contemporary review on record, from *Fun Online*, focused on the constru
 
 ## Purchase
 
-- Not currently sold on GOG or Steam (checked 2026-11-12)
+- Not currently sold on GOG or Steam
 
 ## Downloads
 
