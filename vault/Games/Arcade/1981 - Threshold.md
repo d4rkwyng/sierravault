@@ -11,14 +11,14 @@ series: Standalone
 engine: Machine Language
 protagonist: Earth Federation Pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Threshold is a space-themed fixed shooter by Warren Schwader and Ken Williams,
   developed by On-Line Systems (later Sierra On-Line) and released in 1981 for the Apple II.
 tags: [1980s, arcade, shooter, sierra]
 ---
 # Threshold
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -92,11 +92,11 @@ ColecoVision Addict rates the ColecoVision cartridge's rarity at 6 loose and 7 c
 
 Threshold began as [[Warren Schwader]]'s attempt to bring the Astro Blaster arcade experience to home computers. Rather than creating a direct port, Schwader took a creative approach to the adaptation. "Instead of trying to duplicate the game in every detail, I set out to just take the concept and run with it"[^ref-16]. The result kept Astro Blaster's core design but with its own creatures and wave patterns; as Schwader put it, "There were always more new creatures to discover"[^ref-2][^ref-16].
 
-The project began when [[Ken Williams]], co-founder of On-Line Systems, saw an *Astro Blaster* machine at the Ahwahnee Tack and Feed store and phoned Schwader[^ref-16]. Williams then spent two weeks working with Schwader at the start of the project to write the animation engine; Schwader called them "a crucial two weeks because with his help the animation was fast enough to produce a marketable product"[^ref-16].
+The project began when [[Ken Williams]], co-founder of On-Line Systems, saw an *Astro Blaster* machine at the Ahwahnee Tack and Feed store and phoned Schwader[^ref-16]. Williams then spent two weeks working with Schwader at the start to write the animation engine; Schwader called them "a crucial two weeks because with his help the animation was fast enough to produce a marketable product"[^ref-16].
 
 ### Production
 
-Schwader said Threshold "took about four months to write start to finish," including the two weeks with Ken Williams on the animation engine[^ref-16]. The game was programmed in machine language to achieve the performance necessary for smooth action gameplay on the limited hardware of early 1980s computers[^ref-3]. Ken Williams wanted Atari 800 and Atari 2600 versions because it was his goal "to make On-Line Systems more than just an Apple company"[^ref-16].
+Schwader said Threshold "took about four months to write start to finish," including the two weeks with Ken Williams on the animation engine[^ref-16]. The game was programmed in machine language[^ref-3]. Ken Williams wanted Atari 800 and Atari 2600 versions because it was his goal "to make On-Line Systems more than just an Apple company"[^ref-16].
 
 On-Line Systems, which would rename itself Sierra On-Line in 1982[^ref-9], was based in Coarsegold, California, at the time of the game's early reviews[^ref-12][^ref-13]. The company had been founded by Ken and [[Roberta Williams]] in 1979, and its early hit was the graphic adventure Mystery House (1980)[^ref-9].
 
@@ -176,11 +176,11 @@ In 1986 Sierra paired the Commodore 64 disk version with Frogger in a two-game *
 
 ### Fan Projects
 
-No fan remakes or modifications of Threshold appear in the Wikipedia article or the Lemon64 entry as of 2026-11-11[^ref-2][^ref-15]. The game remains primarily of historical interest as an early example of On-Line Systems' output before the company became primarily known for adventure games.
+No fan remakes or modifications of Threshold appear in the Wikipedia article or the Lemon64 entry[^ref-2][^ref-15]. The game remains primarily of historical interest as an early example of On-Line Systems' output before the company became primarily known for adventure games.
 
 ### Related Publications
 
-- **Original Game Manual:** Included with retail copies, containing backstory and instructions[^ref-3]
+- **Original Game Manual:** The Atari computer version's manual survives as a scan[^ref-19]
 - **Atari 2600 Box Text:** Describes commanding "an exploring space attack ship" against up to 10 enemy forces and narrow tunnels[^ref-5]
 
 ### Critical Perspective
@@ -190,7 +190,7 @@ Threshold occupies an interesting position in Sierra's history as a representati
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on GOG or Steam (checked 2026-11-11)
+- Not currently available on GOG or Steam
 
 **Download / Preservation**
 - [Internet Archive – Apple II Version](https://archive.org/details/a2_Threshold_1981_On_Line_Systems)
