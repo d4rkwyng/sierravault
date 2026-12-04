@@ -1,14 +1,14 @@
 ---
 title: "Sierra Game Versions"
 type: reference
-last_updated: "2026-11-12"
+last_updated: "2026-12-04"
 description: "Game-version and interpreter-build matrices for Sierra adventure games as sold on GOG.com and in Sierra's 1994–2006 compilation discs, transcribed from a 2015 Sierra Classic Gaming wiki snapshot and checked against ScummVM's file data."
 tags: [reference, versions, agi, sci, collections]
 ---
 
 # Sierra Game Versions
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 This note captures the version matrices compiled on the Sierra Classic Gaming (SCG) Wiki page "Sierra Game Versions", last modified in June 2015 and preserved in a 2019 Wayback Machine copy.[^ref-1] All release numbers, interpreter builds, and dates retain the source's formatting except where marked. Values were cross-checked against the ScummVM wiki's Sierra Game Versions list[^ref-2] and ScummVM's SCI detection tables, which record the VERSION files and executable build dates of specific copies, including several GOG releases.[^ref-3] Where those sources disagree with SCG, the correction is noted.
 
@@ -170,7 +170,7 @@ Same versions of KQ1–6 as the 1994 set, plus the full King's Quest 7 (2.00b, w
 
 - **Greatest Hits & Misses (1994)** already includes the Laffer Utilities, Larry's Big Score: Pinball, Softporn 2.2, the Official Book of Leisure Suit Larry and demos; SCG also lists a Leisure Suit Larry 7 demo here, which is doubtful for a 1994 disc (LSL7 is a 1996 game). The **Collection (1997)** keeps that base and adds Larry 6 CD and HiRes and [[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino|Crazy Nick's Software Picks: Leisure Suit Larry's Casino]] (the 1992 game, SCI 1.001.029, not the 1998 *Leisure Suit Larry's Casino*).[^ref-1] MobyGames lists that 1992 Casino game already among the 1994 disc's bonuses, along with a DOS remake of Softporn Adventure and a Freddy Pharkas demo, and lists no Larry 7 demo.[^ref-21]
 - **The Ultimate Pleasure Pack (2000)** adds Larry 7 (DOS 1.01 dated 10/18/96, Windows 1.01 dated 10/21/96) and a LightHouse demo.[^ref-1] MobyGames dates the pack 1999 rather than 2000, and lists both the 1992 Crazy Nick's Casino and the 1998 *Leisure Suit Larry's Casino* in it; SCG lists only the 1992 game.[^ref-22]
-- **Collection (2006)** includes Larry 1 (SCI), 2, 3, 5 and 6 (floppy and Windows); there is no Larry 4.[^ref-1]
+- **Collection (2006)** includes Larry 1 (SCI), 2, 3, 5 and 6 (floppy and Windows); SCG lists no Larry 4 in it.[^ref-1]
 
 ### Police Quest Sets
 
@@ -296,7 +296,7 @@ SCG's table lists QFG1 EGA 1.200 (SCI 0.000.629) and VGA 2.000 (SCI L.rry.021), 
 [^ref-18]: [GOG.com — Space Quest 4+5+6](https://www.gog.com/en/game/space_quest_4_5_6) — current GOG listing
 [^ref-19]: [GOG.com — SWAT 3: Tactical Game of the Year Edition](https://www.gog.com/en/game/swat_3_tactical_game_of_the_year_edition) — current GOG listing
 [^ref-20]: [GOG.com — Torin's Passage](https://www.gog.com/en/game/torins_passage) — current GOG listing
-[^ref-21]: [MobyGames — Leisure Suit Larry's Greatest Hits and Misses!](https://www.mobygames.com/game/3807/leisure-suit-larrys-greatest-hits-and-misses/) — read via the MobyGames API; DOS 1994; bonuses include "Leisure Suit Larry's Casino (an earlier, completely different game from the 1998 one…)", "Softporn Adventure (the DOS remake)", "Demo version of Freddy Pharkas"
-[^ref-22]: [MobyGames — Leisure Suit Larry: Ultimate Pleasure Pack](https://www.mobygames.com/game/1734/leisure-suit-larry-ultimate-pleasure-pack/) — read via the MobyGames API; DOS/Windows 1999; contents list both "Crazy Nick's Software Picks: Leisure Suit Larry's Casino" and "Leisure Suit Larry's Casino"
+[^ref-21]: [MobyGames — Leisure Suit Larry's Greatest Hits and Misses!](https://www.mobygames.com/game/3807/leisure-suit-larrys-greatest-hits-and-misses/) — DOS 1994; bonuses include "Leisure Suit Larry's Casino (an earlier, completely different game from the 1998 one…)", "Softporn Adventure (the DOS remake)", "Demo version of Freddy Pharkas"
+[^ref-22]: [MobyGames — Leisure Suit Larry: Ultimate Pleasure Pack](https://www.mobygames.com/game/1734/leisure-suit-larry-ultimate-pleasure-pack/) — DOS/Windows 1999; contents list both "Crazy Nick's Software Picks: Leisure Suit Larry's Casino" and "Leisure Suit Larry's Casino"
 [^ref-23]: [SCI Wiki — Sierra SCI Release List](https://sciwiki.sierrahelp.com/index.php/Sierra_SCI_Release_List) — Game / Game version / Interpreter version / Date columns; "Gabriel Knight 2 | 1.1 | 2.100.002 | 1997/03/17"; "Police Quest: SWAT | 1.0c | 2.100.002 | 1997/04/03"; "King's Quest VII | 1.4 | 2.100.002 | 1994/11/17"
 [^ref-24]: [SCI Wiki — King's Quest VII: The Princeless Bride](http://sciwiki.sierrahelp.com/index.php/King's_Quest_VII:_The_Princeless_Bride) — version table: "King's Quest VII | 2.00b | 2.100.002 | 1995/10/20" and "King's Quest VII (Win) | 2.00b | 2.100.002 | 1995/10/20"
