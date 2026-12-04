@@ -10,7 +10,7 @@ series: Caesar
 engine: null
 protagonist: Roman Governor (player-named)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Caesar is a 1992 city-building game developed and published by Impressions,
  casting the player as a Roman provincial governor; Sierra reissued it in 1996.
 tags: [1990s, caesar, impressions, sierra]
@@ -18,7 +18,7 @@ composer: [Christopher J. Denman]
 ---
 # Caesar
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -34,7 +34,7 @@ Ars Technica's 2015 history of the city-building genre credits the game as a fir
 > **Release Year:** 1992[^ref-26]
 > **Series:** Caesar
 > **Protagonist:** Roman Governor (player-named)
-> **Programmer:** [[Simon Bradbury]][^ref-26][^ref-54]
+> **Programmer:** [[Simon Bradbury]] (also credited with additional design assistance)[^ref-26][^ref-54][^ref-58]
 > **Artist:** Jon Baker, Erik Casey[^ref-54]
 > **Composer:** Christopher J. Denman[^ref-38]
 > **Sierra Lineage:** Sierra Label (Impressions)
@@ -89,11 +89,14 @@ The German magazines were cooler, and one German reviewer dismissed it as "ein f
 
 Retrospectives emphasise the game's role in starting the historical city-building line. Chris Beatrice, who worked on the later Impressions games, has said: "Of course I did not invent the Caesar series – that was (Impressions founder) David Lester, and Simon Bradbury. They hit that magic formula that inspired so much down the road"[^ref-32]. Josh Bycer wrote that "the Impressions city builders are considered the highlight of this style"[^ref-19]. Lilura's 2022 review calls Caesar "one of the most impressive computer games of the early 90s"[^ref-54].
 
+**Aggregate Scores:**
+- MobyGames: Moby Score 6.8; critics 71% (21 ratings), as of 2026[^ref-55]
+
 ## Development
 
 ### Origins
 
-Caesar was designed by David Lester and programmed by Simon Bradbury, with graphics by Jon Baker and Erik Casey and audio by Chris Denman[^ref-54][^ref-26]. Lester founded Impressions and, in his own words, "produced and published" the Caesar games there[^ref-3].
+Caesar was designed by David Lester and programmed by Simon Bradbury, whom MobyGames also credits with "Additional Design Assistance"[^ref-58], with graphics by Jon Baker and Erik Casey and audio by Chris Denman[^ref-54][^ref-26]. Lester founded Impressions and recalled that it "produced and published" the Caesar games[^ref-3].
 
 Bradbury worked for Impressions on a freelance basis. As he explained, "I always worked for Impressions (Sierra) on a freelance basis, so I was never actually employed by them. I did however work daily across the Atlantic with their lead producer Eric Ouellette on both the Caesar series and Lords of the Realm"[^ref-36]. The composer credit for Christopher J. Denman is also recorded on IMDb[^ref-38].
 
@@ -102,6 +105,7 @@ Bradbury worked for Impressions on a freelance basis. As he explained, "I always
 **Development Credits:**
 - Design: David Lester[^ref-54]
 - Programming: Simon Bradbury[^ref-54]
+- Additional design assistance: Simon Bradbury[^ref-58]
 - Graphics: Jon Baker, Erik Casey[^ref-54]
 - Music/audio: Christopher J. Denman[^ref-54][^ref-38]
 
@@ -177,6 +181,7 @@ Caesar is the first game in the Caesar series of city-building games. The series
 [^ref-50]: https://en.wikipedia.org/wiki/Caesar_(video_game) - Sequels and spin-offs forming the City Building series
 [^ref-53]: https://www.gog.com/en/game/caesar - GOG.com store page ($5.99; "Company: Impressions Games / Activision")
 [^ref-54]: https://lilura1.blogspot.com/2022/04/Caesar-IBM-PC-MS-DOS-1992-Impressions-Games-Original-Version.html - Lilura review of the DOS version: credits, technical details, city-building rules
-[^ref-55]: https://www.mobygames.com/game/3146/caesar/ - MobyGames overview: perspective, pacing and game description
+[^ref-55]: https://www.mobygames.com/game/3146/caesar/ - MobyGames overview: perspective, pacing, game description; Moby Score 6.8, critics 71% (21)
 [^ref-56]: [PCGamingWiki – Caesar](https://www.pcgamingwiki.com/wiki/Caesar) – original publisher Sierra On-Line, DOS 1992, Mac OS (Classic) 1993, Windows (DOSBox) 9 February 2017; GOG package holds US and European versions; can link to Cohort II
 [^ref-57]: [The Sierra Chest – Caesar](https://www.sierrachest.com/index.php?a=games&id=89&fld=general) – first release 1992-10-12, publishers Sierra On-Line and Impressions Games, compilations Best of Sierra Nr.5 and Caesar Collection
+[^ref-58]: https://www.mobygames.com/game/3146/caesar/credits/ - MobyGames DOS credits: Design David Lester; Programming and Additional Design Assistance Simon Bradbury; Graphics Jon Baker, Erik Casey
