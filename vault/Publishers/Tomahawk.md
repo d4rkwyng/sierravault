@@ -4,11 +4,11 @@ type: publisher
 founded: null
 headquarters: "France"
 parent_company: "Coktel Vision"
-last_updated: "2026-11-12"
+last_updated: "2026-12-04"
 ---
 # Tomahawk
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ Tomahawk's own titles came out between 1988 and 1991; MobyGames credits it on 14
 ### Other Tomahawk Releases (not in archive)
 
 - **1988** — African Raiders-01 — Developer: Coktel Vision / Inférence[^ref-7]
-- **1989** — Emmanuelle — Developer: Coktel Vision[^ref-8]
+- **1989** — Emmanuelle — Developers: Coktel Vision, Inférence, MDO[^ref-8]
 - **1989** — ESS: European Space Simulator — Developer: Coktel Vision (with Inférence on Amiga and Atari ST)[^ref-5][^ref-23]
 - **1989** — Legend of Djel — Developer: Coktel Vision, Inférence[^ref-9]
 - **1989** — Skidoo — Developer: Coktel Vision[^ref-29]
