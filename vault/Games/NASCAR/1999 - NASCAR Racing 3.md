@@ -10,7 +10,7 @@ series: NASCAR Racing
 engine: Modified NASCAR 2 engine
 protagonist: NASCAR Driver (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: NASCAR Racing 3 is a stock car racing simulation developed by Papyrus
   Design Group and published by Sierra Sports for Windows in September 1999, covering
   the Winston Cup and Busch Grand National circuits on a modified NASCAR 2 engine.
@@ -18,7 +18,7 @@ tags: [1990s, nascar-racing, racing, sierra]
 ---
 # NASCAR Racing 3
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -78,7 +78,7 @@ Not every licence was in place. GameSpot noted that the game lacked the full lin
 
 ### Awards and Sales
 
-NASCAR Racing 3 won GameSpot's 1999 Driving Game of the Year award, which called it "Papyrus' greatest achievement to date"[^ref-17]. It earned IGN's Editors' Choice[^ref-10] and was a nominee for CNET Gamecenter's Best Racing Game award[^ref-22]. Citing Edge, Wikipedia reports that the game sold at least 100,000 units in the US[^ref-22].
+NASCAR Racing 3 won GameSpot's 1999 Driving Game of the Year award, which called it "Papyrus' greatest achievement to date"[^ref-17]. It earned IGN's Editors' Choice[^ref-10] and was a nominee for CNET Gamecenter's Best Racing Game award[^ref-22]. Edge's 2006 list of the top PC games of the 21st century named it among the "Other Franchise Hits" in its entry for NASCAR Racing 4, without giving a figure for it[^ref-32].
 
 ### Modern Assessment
 
@@ -103,9 +103,9 @@ NASCAR Racing 3 runs on a modified version of the NASCAR 2 engine[^ref-7]. It su
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original release | September 16, 1999 | Windows | North American retail release[^ref-22][^ref-27] |
-| 1.2.0.4 | April 4, 2000 | Windows | Final official patch for the base game[^ref-26][^ref-31] |
+| 1.2.0.4 | April 4, 2000 | Windows | Latest official patch for the base game[^ref-26][^ref-31] |
 | Craftsman Truck Series Expansion Pack | 2000 | Windows | Expansion pack[^ref-25] |
-| 1.2.1.7 | June 5, 2000 | Windows | Final official patch for the expansion pack; the soggi.org patch listing dates it June 5, 2000[^ref-31], while GameSpot's patch page lists it as 06/26/00[^ref-12] |
+| 1.2.1.7 | June 5, 2000 | Windows | Latest official patch for the expansion pack; the soggi.org patch listing dates it June 5, 2000[^ref-31], while GameSpot's patch page lists it as 06/26/00[^ref-12] |
 
 ## Legacy
 
@@ -117,7 +117,7 @@ Sold Out Software issued a budget retail re-release of the game[^ref-26]; MobyGa
 
 ### Post-Launch Support and Expansion
 
-The game received the Craftsman Truck Series Expansion Pack in 2000[^ref-25], featuring content from the 1999 NASCAR Craftsman Truck Series[^ref-22]. The final official patches were version 1.2.0.4 for the base game and version 1.2.1.7 for the expansion pack[^ref-26].
+The game received the Craftsman Truck Series Expansion Pack in 2000[^ref-25], featuring content from the 1999 NASCAR Craftsman Truck Series[^ref-22]. The latest official patches were version 1.2.0.4 for the base game and version 1.2.1.7 for the expansion pack[^ref-26].
 
 ### Community Content
 
@@ -164,11 +164,12 @@ At launch, reviewers expected players to fill the licensing gaps themselves: Gam
 [^ref-15]: [PC Gamer – NASCAR Racing 3 review (Wayback Machine)](https://web.archive.org/web/20060315141455/http://www.pcgamer.com/archives/2005/07/nascar_racing_3.html) – 81% score, 32 players on WON.NET, sway bars and grille tape, 3D audio, highs and lows
 [^ref-16]: [GOG Dreamlist – NASCAR Racing 3 (1999)](https://www.gog.com/dreamlist/game/nascar-racing-3-1999) – community re-release request
 [^ref-17]: [GameSpot – Best & Worst of 1999: Driving Game of the Year (Wayback Machine)](https://web.archive.org/web/20000823200831/http://www.gamespot.com/features/1999/p3_03a.html) – 1999 Driving Game of the Year, 45 drivers and 28 tracks
-[^ref-22]: [Wikipedia – NASCAR Racing 3](https://en.wikipedia.org/wiki/NASCAR_Racing_3) – release date, credits, cancelled GPL-physics version, expansion, Edge sales figure, awards
+[^ref-22]: [Wikipedia – NASCAR Racing 3](https://en.wikipedia.org/wiki/NASCAR_Racing_3) – release date, credits, cancelled GPL-physics version, expansion, awards
 [^ref-25]: [MyAbandonware – NASCAR Racing 3: Craftsman Truck Series Expansion Pack](https://www.myabandonware.com/game/nascar-racing-3-craftsman-truck-series-expansion-pack-dpv) – expansion pack release year (2000)
-[^ref-26]: [PCGamingWiki – NASCAR Racing 3](https://www.pcgamingwiki.com/wiki/NASCAR_Racing_3) – final patch versions, minimum system requirements, Sold Out Software retail re-release
+[^ref-26]: [PCGamingWiki – NASCAR Racing 3](https://www.pcgamingwiki.com/wiki/NASCAR_Racing_3) – latest patch versions, minimum system requirements, Sold Out Software retail re-release
 [^ref-27]: [CDMag – NASCAR 3 Ships (Wayback Machine)](https://web.archive.org/web/20030524191116/http://www.cdmag.com/articles/022/185/nascar3.html) – shipped to North American retail, posted 09/16/1999; paintkit, Direct3D/Glide, Busch Grand National content
 [^ref-28]: [Race Sim Central – NASCAR Racing 3: The Sim That Never Was](https://racesimcentral.net/nascar-racing-3-the-sim-that-never-was/) – original GPL-physics NR3 due Q4 1998 per NR2 Busch expansion teaser, cancelled; GPL physics arrived in NASCAR Racing 4
 [^ref-29]: [Computer Gaming World – Issue 188, March 2000 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_188) – review "You Couldn't Ask for Anything More" by Brett Todd, p. 132; four of five stars (CGW Rated panel), "must-buy" verdict, 28 tracks, "Up to 44 players" multiplayer spec line, publisher Sierra Sports, $50
 [^ref-30]: [PC Accelerator – Issue 17, January 2000 (Internet Archive)](https://archive.org/details/PCXL17Jan2000) – review, p. 93; RATING 8 (score panel), pluses and minuses, multiplayer "sadly lacking" remark, no Daytona or Pocono
 [^ref-31]: [soggi.org – 3dfx Voodoo game patches](https://soggi.org/misc/3dfx-voodoo-game-patches.htm) – NASCAR Racing 3 1.2.0.4 patch dated 2000/04/04; Craftsman Truck Expansion Pack 1.2.1.7 patch dated 2000/06/05
+[^ref-32]: [Edge – The Top 100 PC Games of the 21st Century, page 3 (Wayback)](https://web.archive.org/web/20121019052748/http://www.edge-online.com/features/top-100-pc-games-21st-century/3/) – NASCAR Racing 4 entry, "Other Franchise Hits: NASCAR Racing 3, NASCAR Racing 2002 Season, NASCAR Racing 2003 Season"
