@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: SCI2.1
 protagonist: Player
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 composer: [Johnathan Cunningham]
 description: Hoyle Bridge is a 1996 contract bridge game for Windows 3.x and Windows
   95 from Sierra On-Line, a Sierra Originals release derived from Hoyle Classic Games
@@ -19,7 +19,7 @@ tags: [1990s, hoyle-s-official-book-of-games, sci, sierra]
 ---
 # Hoyle Bridge
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -78,7 +78,7 @@ Player ratings are few:
 
 **Aggregate Scores:**
 - **MobyGames:** 3.2/5, from 2 player ratings and no written reviews[^ref-1]
-- **MyAbandonware:** 4/5, from 6 votes[^ref-10]
+- **MyAbandonware:** 4.1/5, from 7 votes (December 2026)[^ref-10]
 - **Amazon (Sierra Originals listing):** 1.0/5, from a single rating[^ref-2]
 
 The only written user review found is on eBay's product page for the Sierra Originals release. That reviewer gave it one star and wrote: "This product will not work on my computer. Requires 64 bit."[^ref-12]
@@ -131,7 +131,7 @@ One version is a Windows 16-bit release[^ref-1], and a modern buyer reported it 
 
 ### Content Rating
 
-MobyGames lists the ESRB rating as Kids to Adults[^ref-1]. The ESRB's own database lists Hoyle Bridge (Sierra Entertainment, Windows PC) as rated E for Everyone, with no content descriptors[^ref-34].
+MobyGames lists the ESRB rating as Kids to Adults[^ref-1]. The ESRB's own database lists Hoyle Bridge (Sierra Entertainment, Windows PC) as rated E for Everyone, with no content descriptors; the entry is undated[^ref-34].
 
 ### Easter Eggs and Trivia
 
@@ -165,7 +165,7 @@ Hoyle Bridge was derived from Hoyle Classic Games (1995), which included bridge 
 
 ### Fan Projects
 
-Hoyle Bridge is preserved on abandonware sites including MyAbandonware and Old-Games.com[^ref-7][^ref-10]. It is not sold on modern digital stores; a Steam search returns no results[^ref-23]. ScummVM detects the Windows release (`hoyle5bridge`)[^ref-28], but its compatibility list has no entry for Hoyle Bridge (checked November 11, 2026)[^ref-39]; PCGamingWiki says only that the Windows 3.x version "might be playable" that way[^ref-5].
+Hoyle Bridge is preserved on abandonware sites including MyAbandonware and Old-Games.com[^ref-7][^ref-10]. It is not sold on modern digital stores; a Steam search returns no results[^ref-23]. ScummVM detects the Windows release (`hoyle5bridge`)[^ref-28], but its compatibility list has no entry for Hoyle Bridge[^ref-39]; PCGamingWiki says only that the Windows 3.x version "might be playable" that way[^ref-5].
 
 ### Critical Perspective
 
@@ -247,11 +247,11 @@ Hoyle Bridge was a budget-priced spinoff of Hoyle Classic Games[^ref-3][^ref-26]
 [^ref-3]: [ScummVM Wiki – Hoyle Classic Games (Wayback, 16 June 2024)](http://web.archive.org/web/20240616145319/https://wiki.scummvm.org/index.php/Hoyle_Classic_Games) – derivation of Hoyle Bridge and Hoyle Children's Collection, "Sierra Original" blurb, Attitude Meter
 [^ref-5]: [PCGamingWiki – Hoyle Bridge](https://www.pcgamingwiki.com/wiki/Hoyle_Bridge) – engine, system requirements, ScummVM compatibility
 [^ref-7]: [Old-Games.com – Hoyle Bridge](https://www.old-games.com/download/10282/hoyle-bridge) – description: character options, rubber play, bidding conventions, save/load/replay
-[^ref-10]: [MyAbandonware – Hoyle Bridge](https://www.myabandonware.com/game/hoyle-bridge-dk1) – archived file sizes (316 MB / 332 MB), user rating 4/5 from 6 votes
+[^ref-10]: [MyAbandonware – Hoyle Bridge](https://www.myabandonware.com/game/hoyle-bridge-dk1) – archived file sizes (316 MB / 332 MB), user rating 4.14/5 from 7 votes
 [^ref-12]: [eBay – Hoyle Bridge: Sierra Originals](https://www.ebay.com/p/128176800) – product page with single 1-star user review (64-bit incompatibility)
 [^ref-14]: [MobyGames – Hoyle's Official Book of Games Volume 1](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/) – series origin (1989), credits, 18 opponents
 [^ref-15]: [The Digital Antiquarian – The Sierra Network](https://www.filfre.net/2018/02/the-sierra-network/) – TSN testing (Oct 1990) and launch (May 1991), Ken Williams's bridge-playing mother
-[^ref-23]: No Steam listing found (Steam store search, checked October 29, 2026) – no results for Hoyle Bridge
+[^ref-23]: No Steam listing found for Hoyle Bridge
 [^ref-24]: [LaunchBox Games Database – Hoyle Bridge](https://gamesdb.launchbox-app.com/games/details/105629-hoyle-bridge) – 1996 Windows 3.x entry, character details
 [^ref-26]: [eBay Listing – Sealed 1996](https://www.ebay.com/itm/184974204908) – sealed 1996 box with Sierra Originals branding
 [^ref-28]: [ScummVM – SCI detection tables](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) – "hoyle5bridge" Windows entry and its resource files
@@ -265,4 +265,4 @@ Hoyle Bridge was a budget-priced spinoff of Hoyle Classic Games[^ref-3][^ref-26]
 [^ref-36]: [MobyGames – Hoyle Children's Collection](https://www.mobygames.com/game/19773/hoyle-childrens-collection/) – 1996 Windows release; checkers, crazy eights and old maid
 [^ref-37]: [InterAction Magazine, Fall 1995 (Internet Archive OCR text)](https://archive.org/download/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US_djvu.txt) – Hoyle Classic Games feature listing its eight card games and two board games
 [^ref-38]: [InterAction Magazine, Spring 1998 (Internet Archive scan)](https://archive.org/details/InterAction_Magazine_Spring_1998_1998_Sierra_On-Line_US/page/n8/) – Sierra introduces Hoyle Bridge and Euchre (1998); "Bridge has four" variations
-[^ref-39]: [ScummVM – Game compatibility list (DEV)](https://www.scummvm.org/compatibility/DEV/) – lists hoyle1–hoyle4, hoyle5 and hoyle5solitaire; no hoyle5bridge entry (checked 2026-11-11)
+[^ref-39]: [ScummVM – Game compatibility list (DEV)](https://www.scummvm.org/compatibility/DEV/) – lists hoyle1–hoyle4, hoyle5 and hoyle5solitaire; no hoyle5bridge entry
