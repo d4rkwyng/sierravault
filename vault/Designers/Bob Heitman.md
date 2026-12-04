@@ -5,15 +5,15 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest IV", "Space Quest III", "Manhunter: New York", "Ringworld: Revenge of the Patriarch", "Blue Force"]
 companies: ["Sierra On-Line", "Tsunami Media", "Triton Interactive", "Legend Entertainment"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 ---
 # Bob Heitman
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
-Robert Eric Heitman, known professionally as Bob Heitman, was one of Sierra On-Line's first employees and co-developed the company's SCI game engine.[^ref-1] He is also named among the designers of Sierra's earlier Adventure Game Interpreter (AGI),[^ref-7] and MobyGames credits him with the interpreter or development system on dozens of Sierra games from the mid-1980s into the early 1990s.[^ref-16] He directed the group that added the 256-color VGA extensions to SCI.[^ref-3]
+Robert Eric Heitman, known professionally as Bob Heitman, was one of Sierra On-Line's first employees and co-developed the company's SCI game engine.[^ref-1] A hobbyist account of reverse-engineering Sierra's earlier Adventure Game Interpreter (AGI) also names him among its designers,[^ref-7] and MobyGames credits him with the interpreter or development system on dozens of Sierra games from the mid-1980s into the early 1990s.[^ref-16] He directed the group that added the 256-color VGA extensions to SCI.[^ref-3]
 
 Heitman's career at Sierra began in 1982 as a conversion programmer, porting Sierra's early graphics adventures to the Commodore 64.[^ref-3] He later served as VP of Engineering, VP of Product Development, and acting General Manager for The Sierra Network before departing in late 1991.[^ref-3]
 
@@ -159,22 +159,22 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 [^ref-1]: [MobyGames - Robert Eric Heitman](https://www.mobygames.com/person/2200/robert-eric-heitman/) — Biography: one of Sierra's first employees, SCI co-developer, Tsunami technology, Passport2
 [^ref-3]: [Adventure Game Fan Fair - Robert Heitman](https://adventuregamefanfair.com/guests/robert-heitman/) — Biography, Sierra management roles, and Triton Interactive founding ([Wayback copy, 2026-06-17](https://web.archive.org/web/20260617002802/https://adventuregamefanfair.com/guests/robert-heitman/) carries the full bio)
 [^ref-5]: [LaunchBox - Robert Heitman Games](https://gamesdb.launchbox-app.com/developers/games/29876-robert-heitman) — Ultima II Atari ST port
-[^ref-7]: [Edenwaith - Reverse Engineering AGI](https://www.edenwaith.com/blog/index.php?p=87) — Names Heitman among the designers of AGI ([Wayback copy, 2026-06-14](https://web.archive.org/web/20260614215742/https://www.edenwaith.com/blog/index.php?p=87), used because the live site failed TLS on 2026-11-11)
+[^ref-7]: [Edenwaith - Reverse Engineering AGI](https://www.edenwaith.com/blog/index.php?p=87) — Names Heitman among the designers of AGI ([Wayback copy, 2026-06-14](https://web.archive.org/web/20260614215742/https://www.edenwaith.com/blog/index.php?p=87))
 [^ref-8]: [MobyGames - Game Engine: Sierra's Creative Interpreter (SCI), sorted by date (Wayback, October 2023)](https://web.archive.org/web/20231030174919/https://www.mobygames.com/group/6528/game-engine-sierras-creative-interpreter-sci/sort:date/) — SCI "from 1988 to 1996"; date-sorted list opens with King's Quest IV (1988)
 [^ref-9]: [The Adventurers' Guild - Interview with Corey Cole](https://advgamer.blogspot.com/2018/07/interview-with-corey-cole.html) — "Bob Heitman, who had been my boss at Sierra, programmed the map and combat"
-[^ref-11]: [MobyGames - Ringworld: Revenge of the Patriarch](https://www.mobygames.com/game/2559/ringworld-revenge-of-the-patriarch/) — Game entry (ID 2559, confirmed via MobyGames API)
+[^ref-11]: [MobyGames - Ringworld: Revenge of the Patriarch](https://www.mobygames.com/game/2559/ringworld-revenge-of-the-patriarch/) — Game entry
 [^ref-12]: [ScummVM Wiki - TsAGE (Wayback, May 2023)](https://web.archive.org/web/20230522174109/https://wiki.scummvm.org/index.php?title=TsAGE) — Nine Tsunami games built on TsAGE, 1992–1996
-[^ref-13]: [MobyGames - Star Trek: Judgment Rites](https://www.mobygames.com/game/3492/star-trek-judgment-rites/) — Game entry (ID 3492, confirmed via MobyGames API)
+[^ref-13]: [MobyGames - Star Trek: Judgment Rites](https://www.mobygames.com/game/3492/star-trek-judgment-rites/) — Game entry
 [^ref-16]: [MobyGames - Robert Eric Heitman credit sheet (Wayback, January 2023)](https://web.archive.org/web/20230121165831/http://www.mobygames.com/developer/sheet/view/developerId,2200/) — Full game credits with role wording
 [^ref-17]: [ScummVM source - engines/tsage/detection.cpp](https://github.com/scummvm/scummvm/blob/master/engines/tsage/detection.cpp) — Game titles detected by ScummVM's TsAGE engine
-[^ref-18]: [MobyGames - Return to Ringworld](https://www.mobygames.com/game/4552/return-to-ringworld/) — Game entry (ID 4552, confirmed via MobyGames API)
-[^ref-19]: [MobyGames - Dinonauts: Animated Adventures in Space](https://www.mobygames.com/game/200390/dinonauts-animated-adventures-in-space/) — Developed by Orbital Studios, published by Virgin Sound and Vision (via MobyGames API)
-[^ref-20]: [MobyGames - Barbie: Fashion Pack Games](https://www.mobygames.com/game/173410/barbie-fashion-pack-games/) — Game Boy Color, 2000; Pulsar Interactive / Mattel Interactive (via MobyGames API)
-[^ref-21]: [MobyGames - *NSYNC: Get to the Show](https://www.mobygames.com/game/142763/nsync-get-to-the-show/) — Game Boy Color, 2001; Stunt Puppy, NuvoStudios / Infogrames (via MobyGames API)
-[^ref-22]: [MobyGames - Dora the Explorer: Lost City Adventure](https://www.mobygames.com/game/30689/dora-the-explorer-lost-city-adventure/) — Windows/Macintosh, 2002; Stunt Puppy / Infogrames (via MobyGames API)
+[^ref-18]: [MobyGames - Return to Ringworld](https://www.mobygames.com/game/4552/return-to-ringworld/) — Game entry
+[^ref-19]: [MobyGames - Dinonauts: Animated Adventures in Space](https://www.mobygames.com/game/200390/dinonauts-animated-adventures-in-space/) — Developed by Orbital Studios, published by Virgin Sound and Vision
+[^ref-20]: [MobyGames - Barbie: Fashion Pack Games](https://www.mobygames.com/game/173410/barbie-fashion-pack-games/) — Game Boy Color, 2000; Pulsar Interactive / Mattel Interactive
+[^ref-21]: [MobyGames - *NSYNC: Get to the Show](https://www.mobygames.com/game/142763/nsync-get-to-the-show/) — Game Boy Color, 2001; Stunt Puppy, NuvoStudios / Infogrames
+[^ref-22]: [MobyGames - Dora the Explorer: Lost City Adventure](https://www.mobygames.com/game/30689/dora-the-explorer-lost-city-adventure/) — Windows/Macintosh, 2002; Stunt Puppy / Infogrames
 [^ref-23]: [MobyGames - Robert Eric Heitman (Wayback, October 2025)](https://web.archive.org/web/20251012055930/https://www.mobygames.com/person/2200/robert-eric-heitman/) — "Credited on 54 games"; recent credits incl. Dinonauts and Barbie
 [^ref-24]: [Ars Technica - A truly graphic adventure: the 25-year rise and fall of a beloved genre (Richard Moss, January 2011)](https://arstechnica.com/gaming/2011/01/history-of-graphic-adventures/) — "Sierra replaced the AGI scripting language with SCI (Sierra's Creative Interpreter) in 1988, with King's Quest again used to demonstrate the latest technology"
-[^ref-25]: [MobyGames - Shannara](https://www.mobygames.com/game/3208/shannara/) — DOS, 1995; developed by Triton Interactive and FAR Productions (7 of 8 release records; one lists Triton only), published by Legend Entertainment, which is also listed for additional development and game engine (read via the MobyGames API)
+[^ref-25]: [MobyGames - Shannara](https://www.mobygames.com/game/3208/shannara/) — DOS, 1995; developed by Triton Interactive and FAR Productions (7 of 8 release records; one lists Triton only), published by Legend Entertainment, which is also listed for additional development and game engine
 [^ref-26]: [ScummVM source - engines/tsage/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/tsage/detection_tables.h) — Protostar entries flagged "Demo" / ADGF_DEMO
 [^ref-27]: [MobyGames - King's Quest III: To Heir is Human (Wayback, July 2026)](https://web.archive.org/web/20260730071115/https://www.mobygames.com/game/126/kings-quest-iii-to-heir-is-human/) — Credits list "Bob Kernaghan" among the programmers (Moby ID 126)
 [^ref-28]: [PC Gamer - From floppy disks to the crowdfunding revolution, adventure RPG pioneers Lori and Corey Cole have seen it all](https://www.pcgamer.com/from-floppy-disks-to-the-crowdfunding-revolution-adventure-rpg-pioneers-lori-and-corey-cole-have-seen-it-all/) — "Programming manager Bob Heitman nixed that idea"; Cole's account of the animation-system objection
