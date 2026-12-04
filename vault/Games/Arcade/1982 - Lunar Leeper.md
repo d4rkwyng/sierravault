@@ -10,7 +10,7 @@ series: None
 engine: Machine Language
 protagonist: Unnamed spaceship pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: 'Lunar Leeper is a horizontally scrolling arcade shooter written by Chuck
   Bueche for the Apple II and published by Sierra On-Line under its SierraVision label in 1982,
   in which a pilot rescues stranded crewmates from the one-eyed Leepers before descending into a cave to destroy a giant eyeball.'
@@ -18,7 +18,7 @@ tags: [1980s, shooter, sierra]
 ---
 # Lunar Leeper
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -50,7 +50,7 @@ The rescue mission plays out in two scenes: once all the crew members are rescue
 
 ### Interface and Controls
 
-The Commodore 64 version is controlled via joystick; its manual tells players to plug the joystick "into either port on the right side of the computer"[^ref-25] (Lemon64 lists Port 2[^ref-8]). The Apple II version offered "a keyboard, joystick or Atari joyport options for controls," with player-defined keys if the keyboard was chosen[^ref-26]. Players navigate their spaceship in all cardinal directions—up, down, forward, and back—while managing a fire button for their weapons[^ref-6]. The game presents action from a side-view perspective with 2D scrolling graphics that move horizontally as the player traverses the lunar landscape[^ref-1].
+The Commodore 64 version is controlled via joystick; its manual tells players to plug the joystick "into either port on the right side of the computer"[^ref-25] (Lemon64 lists Port 2[^ref-8]). The Apple II version offered "a keyboard, joystick or Atari joyport options for controls," with player-defined keys if the keyboard was chosen[^ref-26]. Players navigate their spaceship in all cardinal directions—up, down, forward, and back—while managing a fire button for their weapons[^ref-25]. The game presents action from a side-view perspective with 2D scrolling graphics that move horizontally as the player traverses the lunar landscape[^ref-1].
 
 ### Structure and Progression
 
@@ -73,7 +73,7 @@ The Leepers themselves present a dynamic threat. Lemon64 reviewer Northlander re
 
 ### Contemporary Reviews
 
-Lunar Leeper received generally positive reviews on release, according to Retro365, though some players found its difficulty curve steep[^ref-21]. Coverage was not uniformly positive: *Ahoy!*'s review of the Commodore 64 version was lukewarm[^ref-24].
+Period coverage of the Apple II version was favorable: *Softline*[^ref-22], *Personal Computer News*[^ref-26] and *Personal Computer Games*[^ref-28] all praised it. *Ahoy!* was friendly toward the VIC-20 cartridge[^ref-23] but lukewarm about the Commodore 64 version[^ref-24].
 
 *Softline* (January 1983) reviewed the Apple II version and found the game "very addictive, and you'll probably lose hours of sleep over it"[^ref-22].
 
@@ -85,14 +85,14 @@ Lunar Leeper received generally positive reviews on release, according to Retro3
 
 Lemon64 reviewer Northlander (June 2014) gave the Commodore 64 version 5/10 overall, writing that it "is basically made up of one fairly good sequence and one kind of slow and pokey" and would be "an entirely forgettable game if not for its one novelty"[^ref-9]. User comments on the same page are split: one (Spector, 2011) called it "Basically two uncompelling minigames looped with increasing difficulty," while another (Pjallabais, 2003) described it as an "Early defender-like game with parallax scrolling (in 1983!)"[^ref-9].
 
-User reviews on MyAbandonware have been more charitable, with one player noting: "Don't let the simplicity and the small file size fool you... This Game Is HARD!!! and Fun!"[^ref-12]. The site aggregates a user score of 4/5 for the title[^ref-12].
+User reviews on MyAbandonware have been more charitable, with one player noting: "Don't let the simplicity and the small file size fool you... This Game Is HARD!!! and Fun!"[^ref-12]. The site aggregates a user score of 4/5 (2 votes) for the title[^ref-12].
 
 Glitchwave users provided a more critical assessment, with the Commodore 64 version holding a weighted average of 2.18/5 from 3 user ratings[^ref-13]. Reviewer Clownboss characterized it as "a Defender clone, somewhat also reminiscent of Choplifter where you have to shoot at ground-based leapers and lead hostages into a safety zone"[^ref-13].
 
 **Aggregate Scores:**
 - **MobyGames:** 7.1/10 (13 votes)[^ref-5]
 - **Lemon64:** 5/10 (Northlander review)[^ref-9]
-- **MyAbandonware:** 4/5 (user rating)[^ref-12]
+- **MyAbandonware:** 4/5 (2 votes)[^ref-12]
 - **Glitchwave:** 2.18/5 (3 ratings)[^ref-13]
 - **C64Online:** 1/5 (2 votes)[^ref-14]
 
@@ -100,7 +100,7 @@ Glitchwave users provided a more critical assessment, with the Commodore 64 vers
 
 ### Origins
 
-Lunar Leeper was written by Chuck Bueche, known by his nickname "Chuckles," for the Apple II; Sierra's January 1983 *Softline* advertisement billed *Lunar Leepers* as "a fantastic new APPLE arcade game from CHUCKLES, creator of Laff Pak"[^ref-22]. That advertisement priced the game at $29.95 (the same price *Softline*'s review listed for the Apple II disk) and announced it for the Atari 800 (40K disk) as well as the Apple II and II Plus (48K disk)[^ref-22]. Bueche, a University of Texas roommate of Richard Garriott, had earlier published *Laf Pak* through On-Line Systems[^ref-21]. He later co-founded Origin Systems, in 1983[^ref-21].
+Lunar Leeper was written by Chuck Bueche, known by his nickname "Chuckles," for the Apple II; Sierra's January 1983 *Softline* advertisement billed *Lunar Leepers* as "a fantastic new APPLE arcade game from CHUCKLES, creator of Laff Pak"[^ref-22]. That advertisement priced the game at $29.95 (the same price *Softline*'s review listed for the Apple II disk) and announced it for the Atari 800 (40K disk) as well as the Apple II and II Plus (48K disk)[^ref-22]. Bueche, a University of Texas roommate of Richard Garriott, had earlier published *Laf Pak* through On-Line Systems[^ref-21]. He later co-founded Origin Systems, in 1983[^ref-21]. In a ROM magazine interview (issue 9, December/January 1985) he listed *Lunar Leepers* among the programs he had written, alongside *Laugh Pack*, *Jawbreaker* and *Caverns of Callisto*, and said he picked up the nickname Chuckles at high school and thought it "appropriate for arcade game type of stuff"[^ref-30].
 
 Sierra's software catalog describes the game as: "Keep up with the fast pace of this colorful game or your comrades are goners! The leepers don't really mean any harm; they're just hungry!"[^ref-29] In autumn 1982 Sierra introduced SierraVision, a brand aimed at action and cartridge-based games, and Lunar Leeper was part of its first batch[^ref-21]. The game "blended elements of Williams Electronics' Defender with its own unique twists"; Retro365 reports that Ken Williams admired *Defender*'s technical ingenuity and saw potential in Bueche's work[^ref-21].
 
@@ -153,8 +153,8 @@ An interesting visual quirk appeared in the Commodore 64 port: Sierra On-Line's 
 |---------|------|----------|-------|
 | 1.0 | Late 1982 | Apple II | Original by Chuck Bueche; box back and title screen read "Lunar Leepers"[^ref-21][^ref-22] |
 | 1.0 | c. 1982–83 | Atari 8-bit | Port by Kevin Hunt; "Lunar Leepers" on box back only[^ref-21] (already advertised as available in *Softline*'s January 1983 issue[^ref-22]) |
-| 1.0 | 1983 | VIC-20 | Cartridge by Robert Rassmussen; sold only a small number of copies[^ref-5][^ref-21][^ref-16] |
-| 1.0 | 1983 | Commodore 64 | By Robert Rassmussen; new box art by Mark Crowe[^ref-5][^ref-21][^ref-16] |
+| 1.0 | 1983 | VIC-20 | Cartridge by Robert Rassmussen[^ref-5][^ref-16]; sold only a small number of copies[^ref-21] |
+| 1.0 | November 1983 | Commodore 64 | By Robert Rassmussen[^ref-5][^ref-16]; new box art by Mark Crowe[^ref-21] |
 
 Note: MobyGames lists the VIC-20 version as 1981[^ref-5], and Rassmussen recalled writing it "early in 1981"[^ref-16], but he also says he "was given access to the Apple ][ source code" (though he could not use any of it), which implies the Apple II game already existed[^ref-16], *Ahoy!* called it "one of the newer VIC cartridges" in March 1984[^ref-23], and Retro365 dates the VIC-20 release to 1983[^ref-21].
 
@@ -175,7 +175,7 @@ Retro365 reports that the VIC-20 version, released when the machine was already 
 
 ### Collections
 
-The original versions are preserved through Internet Archive collections, abandonware archives and browser emulation[^ref-1][^ref-12][^ref-14]. Independent developer and publisher CollectorVision later released a ColecoVision cartridge of Lunar Leeper, programmed by Nanochess (product code LLQ-901)[^ref-27]. The sources disagree on the year: CollectorVision's product page lists a 2020 release date[^ref-27], while Retro365 says it was released in 2019[^ref-21].
+The original versions are preserved through Internet Archive collections, abandonware archives and browser emulation[^ref-1][^ref-12][^ref-14]. Independent developer and publisher CollectorVision later released a ColecoVision cartridge of Lunar Leeper, programmed by Nanochess (product code LLQ-901)[^ref-27]. Nanochess developed the ColecoVision version in 2019, and CollectorVision sold it in 2020[^ref-27][^ref-31].
 
 ### Spin-offs and Related Games
 
@@ -256,4 +256,5 @@ Modern user assessments are mixed: Glitchwave reviewer Clownboss called it "a De
 [^ref-27]: [CollectorVision – Lunar Leeper](https://collectorvision.com/games/lunarleeper.php) – ColecoVision cartridge, programmer Nanochess, product code LLQ-901, release date 2020
 [^ref-28]: [Personal Computer Games, issue 1, 1983 (Internet Archive)](https://archive.org/details/personalcomputergames-magazine-01) – first-issue coverage and software listing: "GAME: LUNAR LEEPER, SUPPLIER: SIERRA VISION, PRICE: £19.95, MACHINE: APP"
 [^ref-29]: [Sierra On-Line Software Catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) – official game blurb; announcement of the educational title starring Lunar Leeper and Dusty Dog
-
+[^ref-30]: [ROM magazine, issue 9, December/January 1985 – Interview: Chuckles (Charles Bueche)](https://www.atarimagazines.com/rom/issue9/interview.php) – Bueche lists *Lunar Leepers* among his programs; the Chuckles nickname; Origin Systems co-founder
+[^ref-31]: [Nanochess – Archive](https://nanochess.org/archive.html) – ColecoVision *Lunar Leeper* developed (update of May 3, 2019); on sale at CollectorVision and sold out in a day (update of Aug 29, 2020)
