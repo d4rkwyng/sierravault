@@ -10,17 +10,17 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 composer: [LoudMouth Productions]
 description: 3-D Ultra Pinball is a pinball game developed by Dynamix and published
   by Sierra On-Line in 1995, built around three tables themed on Sierra's space game
   Outpost.
 tags: [1990s, 3-d-ultra-pinball, sierra]
-last_modified: 2026-11-12T12:00:00-06:00
+last_modified: 2026-12-04T12:00:00-07:00
 ---
 # 3-D Ultra Pinball
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ last_modified: 2026-11-12T12:00:00-06:00
 
 NewTechReview wrote that the game was created "with the help of real pinball pros in order to capture the true arcade table feel, targetability, visual perspective and bumper and flipper friction"[^ref-2], wording that closely follows Sierra's own product description, which says it was "Designed with help from pinball pros" for "true arcade table feel, targetability, visual perspective and bumper and flipper friction"[^ref-26]. Its three main tables—Colony, Mine and Command Post—have a theme, graphics and sound inspired by Sierra's 1994 space simulation game Outpost[^ref-1][^ref-17][^ref-21]. Tanks can attack the ball, and comets can fly in and create a crater in the middle of the board[^ref-1].
 
-Sierra reported that the game sold more than 250,000 copies in its fiscal year ending March 31, 1996[^ref-22], and PC Data ranked it the 18th-best-selling computer game in the United States for 1996[^ref-21]. The series as a whole sold more than half a million copies by 1998[^ref-4][^ref-18]; Sierra's product description for The Lost Continent billed it as "the bestselling pinball series of all time"[^ref-5].
+Sierra reported that the game sold more than 250,000 copies in its fiscal year ending March 31, 1996[^ref-22], and PC Data ranked it the 18th-best-selling computer game in the United States for 1996[^ref-21][^ref-28]. The series as a whole sold more than half a million copies by 1998[^ref-4][^ref-18]; Sierra's product description for The Lost Continent billed it as "the bestselling pinball series of all time"[^ref-5].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-1]
@@ -72,7 +72,7 @@ Fantasy elements that could not exist on a physical table—attacking tanks, cra
 
 Arinn Dembo reviewed the game in *Computer Gaming World*'s January 1996 pinball roundup "Blazing Paddles." She praised the three-in-one table formation as "something I've never seen before" and wrote that "this is the first pinball title I've seen that integrates so many strategy elements, and that can be 'won' per se"[^ref-17]. On the downside, she found the shots and combinations "extremely easy to make" and the center of each table "surprisingly sparse," concluding that it "is recommended more for newcomers than old pros, but for those who want a pinball trainer, this game is the best I've seen"[^ref-17].
 
-Todd Vaughn of *PC Gamer* (December 1995) called it "a surprisingly good one," listing "Great graphics; innovative table design" as positives but warning that its "physics model may be too forgiving for pinball purists"[^ref-24].
+Todd Vaughn of *PC Gamer* (December 1995) called it "a surprisingly good one," listing "Great graphics; innovative table design" as positives but warning that its "physics model may be too forgiving for pinball purists"[^ref-24]. MobyGames records the review's score as 86%[^ref-10].
 
 Reviewing the Macintosh version, *Next Generation* wrote that "3-D Ultra Pinball works, and it works very well," yet gave it two out of five stars; *MacUser* rated it 3.5 out of 5, and *CNET* called it "a great twist on an old classic"[^ref-21].
 
@@ -192,7 +192,7 @@ In his GameSpot review of Thrillride, Ron Dulin contrasted the series with Empir
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on GOG or Steam (checked 2026-11-12)
+- Not currently available on GOG or Steam
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/3-d-ultra-pinball-1995) - Community Dreamlist
 
 **Download / Preservation**
@@ -244,7 +244,8 @@ In his GameSpot review of Thrillride, Ron Dulin contrasted the series with Empir
 [^ref-21]: [Wikipedia – 3-D Ultra Pinball (video game)](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball_(video_game)) — Tables Colony, Command Post, Mine; Next Generation 2/5, MacUser 3.5/5, CNET; PC Data #18 for 1996; cancelled Saturn port
 [^ref-22]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — "3D ULTRA PINBALL ... Released in fiscal 1996, this title has sold more than 250,000 copies." ([Wayback Machine copy](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt))
 [^ref-23]: [Computer Gaming World Issue 150 (January 1997)](https://archive.org/details/Computer_Gaming_World_Issue_150) — Sierra advertisement: "last year's best-selling 3D Ultra Pinball"
-[^ref-24]: [PC Gamer Vol. 2 No. 12 (December 1995), Internet Archive](https://archive.org/details/UneditedPCGamer_marktrade) — Todd Vaughn review, p. 237 (file PC_Gamer_019u): "Sierra's first foray into the world of computerized pinball since Take a Break Pinball"; verdict box pros and cons; "Product Information" listing: requirements and M.S.R.P. $39.95 (price read from OCR text)
+[^ref-24]: [PC Gamer Vol. 2 No. 12 (December 1995), Internet Archive](https://archive.org/details/UneditedPCGamer_marktrade) — Todd Vaughn review, p. 237 (file PC_Gamer_019u): "Sierra's first foray into the world of computerized pinball since Take a Break Pinball"; verdict box pros and cons; "Product Information" listing: requirements and M.S.R.P. $39.95
 [^ref-25]: [Hardcore Gaming 101 – 3-D Ultra Pinball](https://web.archive.org/web/20260120000606/http://www.hardcoregaming101.net/3d-ultra-pinball/) — Kurt Kalata, November 29, 2011 (Wayback Machine copy): Play All colony-building layer, "bozo ball," two-mouse-button play, ball physics, Windows MIDI stuck notes
 [^ref-26]: [Sierra On-Line – 3D Ultra Pinball product page (Wayback Machine, 1998)](https://web.archive.org/web/19980214125503fw_/http://sierra.com/titles/3dupb/cindex.html) — "Designed with help from pinball pros"; "four different playfields"; goal "build a starship to send life to another world"
 [^ref-27]: [Jeff Tunnell – Johnny Castaway: Common Questions (Wayback Machine copy)](http://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) — Tunnell: "3D Ultra Pinball was labeled Sierra, but it was a JTP game, and was the biggest seller ever for Dynamix"
+[^ref-28]: [Next Generation – "1996 PC Best Sellers" (February 26, 1997, Wayback)](https://web.archive.org/web/19970606030526/http://www.next-generation.com/news/022697a.chtml) — PC Data list: "18 3D Ultra Pinball Sierra"
