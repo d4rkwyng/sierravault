@@ -10,13 +10,13 @@ series: Hoyle
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Hoyle Classic Board Games is a 1997 Windows collection of ten traditional board games, plus two bonus card games, developed and published by Sierra On-Line under its Hoyle brand.
 tags: [1990s, hoyle, sierra, board-games]
 ---
 # Hoyle Classic Board Games
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -95,7 +95,7 @@ Computer Games Strategy Plus was the most enthusiastic: "Lacking any glitches to
 
 GameSpot concluded: "All in all, the games were faithful to their tangible counterparts – and often as addictive. And since you're launched into a new game each time the old one ends, you may find saying 'Just one more game' to be way too easy"[^ref-3].
 
-SuperKids was more reserved. Its young testers "all agreed that they prefer playing the games away from the computer"; one complained, "I can't blow on my dice for luck!"[^ref-26]. Testers liked Yacht best, and the review reported intermittent sound dropouts under Windows 3.1 and occasionally unresponsive game pieces[^ref-26].
+SuperKids was more reserved. Its young testers "all agreed that they prefer playing the games away from the computer"; one complained, "I can't blow on my dice for luck!"[^ref-26]. Testers "especially liked Yacht", and the review reported intermittent sound dropouts under Windows 3.1 and occasionally unresponsive game pieces[^ref-26].
 
 TechnoFILE's Jim Bray wrote that "They've actually done a pretty neat job with this collection" and been "quite witty along the way." He noted that Battleship is "called Battling Ships here, undoubtedly for copyright reasons," and that one Zen Bones tile setup is called "Roswell" and looks like a "Gray" alien's head. The Backgammon opponent he chose insulted his speed of play, and he named Battling Ships as his favourite of the collection[^ref-33].
 
@@ -103,7 +103,7 @@ TechnoFILE's Jim Bray wrote that "They've actually done a pretty neat job with t
 
 | Source | Score | Notes |
 |--------|-------|-------|
-| MyAbandonware | 4.35/5 | 17 votes[^ref-17] |
+| MyAbandonware | 4.4/5 | 19 votes[^ref-17] |
 | Amazon Customer Reviews | 2.8/5 | 2 ratings[^ref-11] |
 | RAWG | "Exceptional" | Based on 2 ratings; RAWG shows "Not rated yet" for an overall score[^ref-16] |
 
@@ -121,7 +121,7 @@ The soundtrack includes the tracks "Intro", "Anticipation", "Battling Ships", "C
 
 A demo with playable Checkers and Zen Bones was bundled on other Sierra CDs, including After Dark Totally Twisted, Grand Casino Deluxe, Hoyle Casino 2 and Hoyle Classic Card Games[^ref-29].
 
-In 1998, ahead of that year's E3, Sierra (then a member of the Cendant Software group) announced a "Sierra Attractions" brand to "feature family and board-style games, stemming mostly from Berkeley Systems' famous brand titles and Sierra's Hoyle license," including "a few Hoyle Classic games"[^ref-30]. Sierra belonged to Cendant only from December 1997 until its sale to Havas was announced in November 1998[^ref-32].
+An undated GameSpot article, published as E3 approached while Sierra was part of the Cendant Software group, reported that Sierra had announced a "Sierra Attractions" brand to "feature family and board-style games, stemming mostly from Berkeley Systems' famous brand titles and Sierra's Hoyle license," including "a few Hoyle Classic games"; the article does not name this game[^ref-30]. CUC merged with HFS to form Cendant in December 1997, and the sale of the consumer software division to Havas was announced on November 20, 1998[^ref-32]. Sierra's Holiday 1998 InterAction magazine said that "Sierra Attractions is introducing all-new versions of these game collections just in time for the holidays"[^ref-36].
 
 ### Technical Specifications
 
@@ -140,9 +140,9 @@ The game also reached players through food-brand promotions. An Amazon reviewer 
 
 ### Series Evolution
 
-MobyGames lists Hoyle Board Games (1998) as the next entry in its Hoyle Board Games series[^ref-7]; its record for that game shows a Windows release in 1998 and a Macintosh release in June 1999[^ref-35]. Wikipedia lists later releases including Hoyle Board Games (1998, 1999, 2000, 2001, 2002) and Hoyle Puzzle & Board Games (2004, 2008, 2009)[^ref-1]. Wikipedia also lists a later Hoyle Classic Board Games Collection series (2012–2015)[^ref-1].
+MobyGames lists Hoyle Board Games (1998) as the next entry in its Hoyle Board Games series[^ref-7]; its record for that game shows a Windows release in 1998 and a Macintosh release in June 1999[^ref-35]. Sierra's Holiday 1998 InterAction magazine said Hoyle Board Games had been "completely revamped, adding four new games to the ten existing classics", naming the same ten games as this release[^ref-36]. Wikipedia lists later releases including Hoyle Board Games (1998, 1999, 2000, 2001, 2002) and Hoyle Puzzle & Board Games (2004, 2008, 2009)[^ref-1]. Wikipedia also lists a later Hoyle Classic Board Games Collection series (2012–2015)[^ref-1].
 
-Fans have not always counted these later titles as core Sierra. One Sierra Gamers forum member wrote that "Hoyle" meant "the first three in the series which I played a lot. Definitely Sierra classics," and added that the many later titles "aren't really an important part of the Sierra we know and love"[^ref-23].
+Not every fan counts these later titles as core Sierra: one Sierra Gamers forum member wrote that "Hoyle" meant "the first three in the series which I played a lot. Definitely Sierra classics," and added that the many later titles "aren't really an important part of the Sierra we know and love"[^ref-23].
 
 ### Preservation
 
@@ -229,7 +229,7 @@ The game is not sold digitally. GOG lists it only on its Dreamlist[^ref-20]. MyA
 [^ref-11]: [Amazon Customer Reviews](https://www.amazon.com/Hoyle-Classic-Board-Games-Windows/dp/087177402X) - 2.8/5 from 2 ratings; Tang giveaway and 32-bit compatibility comments
 [^ref-15]: [Giant Bomb](https://www.giantbomb.com/hoyle-classic-board-games/3030-22594/) - PC; developer and publisher Sierra (lists the release date as November 3, 1997)
 [^ref-16]: [RAWG](https://rawg.io/games/hoyle-classic-board-games) - "Exceptional" from 2 ratings
-[^ref-17]: [MyAbandonware](https://www.myabandonware.com/game/hoyle-classic-board-games-hzm) - Windows 1997, Sierra On-Line; 4.35/5 (17 votes); CountryTime promotional CD; 16-bit setup notes
+[^ref-17]: [MyAbandonware](https://www.myabandonware.com/game/hoyle-classic-board-games-hzm) - Windows 1997, Sierra On-Line; 4.4/5 (19 votes); CountryTime promotional CD; 16-bit setup notes
 [^ref-20]: [GOG Dreamlist](https://www.gog.com/dreamlist/game/hoyle-classic-board-games) - Dreamlist entry (not sold on GOG)
 [^ref-21]: [Sierra Chest - Music](https://sierrachest.com/index.php?a=games&id=520&title=hoyle-classic-board-games-1&fld=music) - Track list, seasonal audio, tracks reused from Hoyle Solitaire (1996)
 [^ref-23]: [Sierra Gamers Forum](https://www.sierragamers.com/forums/topic/where-does-quot-sierra-quot-end/) - Fan view of the Hoyle series' place in Sierra's catalog
@@ -244,4 +244,5 @@ The game is not sold digitally. GOG lists it only on its Dreamlist[^ref-20]. MyA
 [^ref-32]: [Wikipedia - Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) - CUC merged with HFS to form Cendant in December 1997; sale of the consumer software division to Havas announced November 20, 1998
 [^ref-33]: [TechnoFILE - Going to Hoyle in a Handcart](https://www.technofile.com/articles/classicgames.html) - Jim Bray; undated review; ten games, a dozen computerized opponents, Battling Ships naming, "Roswell" Zen Bones layout
 [^ref-34]: [Internet Archive - Hoyle Classic Board Games (Sierra Originals)](https://archive.org/details/Hoyle_Classic_Board_Games_Sierra_Originals_1996) - Item title only; shows a Sierra Originals edition exists (the item's own "1996" label conflicts with 1997 elsewhere and is not used)
-[^ref-35]: [MobyGames - Hoyle Board Games](https://www.mobygames.com/game/977/hoyle-board-games/) - Hoyle Board Games (1998): Windows 1998, Macintosh 1999-06
+[^ref-35]: [MobyGames - Hoyle Board Games releases](https://www.mobygames.com/game/977/hoyle-board-games/releases/) - Hoyle Board Games (1998): Windows 1998, Macintosh 1999-06
+[^ref-36]: [InterAction Magazine, Holiday 1998 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Holiday_1998_1998_Sierra_On-Line_US) - Hoyle Board Games "completely revamped, adding four new games to the ten existing classics"; Sierra Attractions "all-new versions of these game collections"
