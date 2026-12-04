@@ -5,15 +5,15 @@ founded: 1984
 defunct: 2001
 headquarters: "Eugene, Oregon, United States"
 parent_company: "Sierra On-Line (acquired 1990)"
-last_updated: "2026-11-12"
+last_updated: '2026-12-04'
 ---
 # Dynamix
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
-Dynamix was an American video game developer founded in Eugene, Oregon, in 1984 by Jeff Tunnell and Damon Slye.[^ref-1][^ref-2] Their first title, Stellar 7, came out before the company was founded.[^ref-1] On March 27, 1990, Sierra announced its intent to acquire Dynamix.[^ref-19][^ref-15] Retro365 reports that the agreement valued the company at $1.5 million,[^ref-15] and MobyGames gives August 1990 for the completed sale.[^ref-2] Under Sierra it became one of Sierra's largest development teams, making flight simulators, sports games, puzzle games and adventures, until Sierra closed the studio on August 14, 2001.[^ref-16][^ref-1][^ref-17]
+Dynamix was an American video game developer founded in Eugene, Oregon, in 1984 by Jeff Tunnell and Damon Slye.[^ref-1][^ref-2] Their first title, Stellar 7, came out before the company was founded.[^ref-1] On March 27, 1990, Sierra announced its intent to acquire Dynamix.[^ref-19][^ref-15] Retro365 reports that the agreement valued the company at $1.5 million,[^ref-15] and MobyGames gives August 1990 for the completed sale.[^ref-2] Under Sierra it became one of Sierra's largest development teams, making flight simulators, sports games, puzzle games and adventures, until Sierra closed the studio in August 2001.[^ref-16][^ref-17] IGN reported on August 13, 2001 that a Sierra representative had confirmed the shutdown of the studio, which had a staff of 97;[^ref-33] Wikipedia and MobyGames give August 14.[^ref-1][^ref-2]
 
 For detailed information about the studio's development history and notable games, see [[Developers/Dynamix|Dynamix (Developer)]].
 
@@ -39,7 +39,7 @@ After the acquisition most Dynamix-developed games carried Sierra On-Line as pub
 - **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports: Football Pro]] (DOS) — Notes: published and developed by Dynamix[^ref-28]
 - **1993** — [[1993 - Stellar 7 - Draxon's Revenge|Stellar 7: Draxon's Revenge]] (3DO) — Notes: US release published and developed by Dynamix; the 1994 Japanese release was published by T&E Soft[^ref-27]
 
-Some adventures were credited to Dynamix in part. MobyGames lists the 1990 DOS release of [[1990 - Rise of the Dragon|Rise of the Dragon]] as published by Sierra On-Line, but its 1993 US Sega CD release as published by Dynamix, while the earlier Japanese Sega CD release (September 1992) was published by Sega.[^ref-29] It lists [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] with Dynamix as publisher on some 1991 DOS releases (US and Canada) and Sierra On-Line on others, with Sega of America publishing the Sega CD version.[^ref-30]
+Some adventures were credited to Dynamix in part. MobyGames lists the 1990 DOS release of [[1990 - Rise of the Dragon|Rise of the Dragon]] as published by Sierra On-Line, but its 1993 US Sega CD release as published by Dynamix, while the earlier Japanese Sega CD release (September 1992) was published by Sega.[^ref-29] It lists [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] with Dynamix as publisher on some 1991 DOS releases (US and Canada) and Sierra On-Line on others, with Sega of America publishing the Sega CD version.[^ref-30] MobyGames lists the 1991 DOS releases of [[1991 - Heart of China|Heart of China]] in the US, UK and Spain as published by Dynamix, and the Amiga release as published by Sierra On-Line.[^ref-34]
 
 The Dynamix label ended with the company itself: a restructuring of Sierra On-Line in September 1999 "resulted in the end of Dynamix as a brand and a separate business entity."[^ref-2]
 
@@ -83,3 +83,5 @@ Dynamix developed numerous franchises for Sierra:[^ref-1][^ref-18]
 [^ref-30]: [MobyGames - The Adventures of Willy Beamish](https://www.mobygames.com/game/1916/the-adventures-of-willy-beamish/) - DOS 1991 releases (US and Canada) published by Dynamix, Inc. and others by Sierra On-Line, Inc.; Sega CD 1993 published by SEGA of America
 [^ref-31]: [Jeff Tunnell - Johnny Castaway Common Questions (Wayback, 2026-09-27)](https://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) - Tunnell: "3D Ultra Pinball was labeled Sierra, but it was a JTP game, and was the biggest seller ever for Dynamix (of which JTP was still a part of)."
 [^ref-32]: [Wikipedia - Stellar 7](https://en.wikipedia.org/wiki/Stellar_7) - Infobox lists "Dynamix (remake)"; "then remade in the early 1990s for MS-DOS, Amiga, and Classic Mac OS"
+[^ref-33]: [IGN - Sierra Shuts Down Dynamix](https://www.ign.com/articles/2001/08/13/sierra-shuts-down-dynamix) - August 13, 2001; Sierra representative confirmed "the rumors are true"; Eugene studio "with a staff of 97, has been shut down"
+[^ref-34]: [MobyGames - Heart of China releases](https://www.mobygames.com/game/164/heart-of-china/releases/) - DOS 1991 (US, UK, Spain) published by Dynamix, Inc.; Amiga 1991 published by Sierra On-Line, Inc.
