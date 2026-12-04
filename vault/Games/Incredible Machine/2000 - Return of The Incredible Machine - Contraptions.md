@@ -10,16 +10,16 @@ series: The Incredible Machine
 engine: Physics simulation engine
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: '**Return of the Incredible Machine: Contraptions** is a 2000 puzzle
-  game from Dynamix and Sierra, the first new Incredible Machine game in five years,
+  game from Dynamix and Sierra, called by the New York Times the first new Incredible Machine game in five years,
   with about 250 Rube Goldberg-style puzzles, a freeform invention mode and a two-player
   mode.'
 tags: [2000s, puzzle, sierra, the-incredible-machine]
 ---
 # Return of the Incredible Machine: Contraptions
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -149,7 +149,7 @@ An expansion pack, *The Incredible Machine: Even More Contraptions*, followed in
 
 Contraptions was later included in The Incredible Machine Mega Pack, released on GOG.com on October 1, 2009[^ref-52], alongside The Even More Incredible Machine, The Incredible Machine 3 and Even More Contraptions[^ref-18]. That pack is no longer sold.
 
-[[Kevin Ryan]], co-creator of the original Incredible Machine with Jeff Tunnell, was involved with Contraptions at first, but a family medical emergency kept him away during its development; in his words, "ultimately I wasn't all that involved"[^ref-48]. (Of the original game, Ryan said: "Jeff presented the concept to me, but he didn't do the design except for feedback as dev went along"[^ref-50].) He later made *Contraption Maker*, which he described as "a modern update made in the spirit of The Incredible Machine"[^ref-9].
+[[Kevin Ryan]], who developed the original Incredible Machine from Jeff Tunnell's concept, was involved with Contraptions at first, but a family medical emergency kept him away during its development; in his words, "ultimately I wasn't all that involved"[^ref-48]. (Of the original game, Ryan said: "Jeff presented the concept to me, but he didn't do the design except for feedback as dev went along"[^ref-50].) He later made *Contraption Maker*, which he described as "a modern update made in the spirit of The Incredible Machine"[^ref-9].
 
 ## Downloads
 
