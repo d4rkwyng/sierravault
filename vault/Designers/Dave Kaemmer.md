@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Indianapolis 500", "NASCAR Racing", "Grand Prix Legends"]
 companies: ["Papyrus Design Group", "Sierra On-Line", "iRacing"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 ---
 # Dave Kaemmer
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -126,6 +126,6 @@ From the BD Jogos copy of his MobyGames credit list.[^ref-33]
 [^ref-33]: [BD Jogos – David Kaemmer](https://en.bdjogos.com.br/person.php?id=34556) — mirror of MobyGames credit data (not MobyGames itself): Riders of Rohan, Nomad, SODA Off-Road Racing
 [^ref-34]: [iRacing and INDYCAR Announce Name, Logo and Launch Plan for Standalone INDYCAR Game](https://www.iracing.com/iracing-announce-launch-plan-for-indycar-game/) — July 10, 2026: officially called "INDYCAR Racing The Game"; PlayStation 5, Xbox Series X|S and PC via Steam; early 2027
 [^ref-35]: [INDYCAR: iRacing console game announcement](https://www.indycar.com/news/2025/08/08-26-iracing-console-game) — August 26, 2025: iRacing Studios to produce standalone INDYCAR titles under a long-term licensing agreement
-[^ref-36]: [MobyGames – IndyCar Racing II](https://www.mobygames.com/game/4082/indycar-racing-ii/) — Release data (read via the MobyGames API): DOS, Windows and Macintosh all 1996
+[^ref-36]: [MobyGames – IndyCar Racing II](https://web.archive.org/web/2025/https://www.mobygames.com/game/4082/indycar-racing-ii/) — Release data: DOS, Windows and Macintosh all 1996
 [^ref-37]: [iRacing: Ownership History](https://www.iracing.com/ownership-history/) — Kaemmer "won 19 races in the Skip Barber Racing Championship and held the series' lap record at Lime Rock Park"
-[^ref-38]: [BSIM Racing: A Decade of iRacing – David Kaemmer Interview](https://bsimracing.com/?p=75894) — August 26, 2018: iRacing boilerplate, "was founded in September of 2004 by David Kaemmer, co-founder of Papyrus Racing Games, and John Henry"
+[^ref-38]: [BSIM Racing: A Decade of iRacing – David Kaemmer Interview](https://web.archive.org/web/2018/https://www.bsimracing.com/a-decade-of-iracing-david-kaemmer-interview/) — August 26, 2018: iRacing boilerplate, "was founded in September of 2004 by David Kaemmer, co-founder of Papyrus Racing Games, and John Henry"
