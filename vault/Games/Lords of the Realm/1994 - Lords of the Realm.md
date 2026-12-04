@@ -10,7 +10,7 @@ series: Lords of the Realm
 engine: 'Unknown (sound: AIL / Miles Sound System)'
 protagonist: Player-controlled Lord
 sierra_lineage: Acquired Franchise
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Lords of the Realm is a 1994 medieval strategy game by Impressions Games
   in which six lords compete for the empty English throne through farming, castle-building
   and real-time battles.
@@ -18,7 +18,7 @@ tags: [1990s, lords-of-the-realm, sierra, strategy]
 ---
 # Lords of the Realm
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -94,7 +94,7 @@ Games Nostalgia designated it as a "must-play for any strategy fan" and "a good 
 **Aggregate Scores:**
 - **MobyGames:** 7.6/10[^ref-6]
 - **MyAbandonware:** 4.46/5 (72 votes)[^ref-5]
-- **Steam User Reviews:** Very Positive (81% of 122 reviews)[^ref-18]
+- **Steam User Reviews:** Very Positive (82% of 123 reviews)[^ref-18]
 - **GOG.com User Reviews:** 4.5/5 (96 reviews)[^ref-11]
 - **Lemon Amiga Magazine Average:** 83% (based on 3 magazine reviews)[^ref-23]
 - **Games Nostalgia:** 81%[^ref-2]
@@ -206,7 +206,7 @@ David Lester sold Impressions Games to Sierra On-Line in 1995.[^ref-13]
 
 Lords of the Realm has appeared in several compilation releases:
 
-- **Lords of the Realm Complete** – Bundled with sequel content[^ref-33]
+- **Lords of the Realm Complete** – Steam bundle of Lords of the Realm, Lords of the Realm II, Lords of the Realm III and Lords of Magic: Special Edition[^ref-18]
 - **Lords of the Realm II: Royal Edition** (1997) – Included the original game alongside Lords of the Realm II and the Siege Pack expansion[^ref-34]
 - **Lords of the Realm Royal Edition** – GOG.com bundle containing Lords of the Realm, Lords of the Realm II, and Lords of the Realm II Siege Pack expansion[^ref-11]
 
@@ -255,7 +255,6 @@ Lords of the Realm pairs turn-based kingdom management with real-time battles,[^
 [^ref-25]: [VOGONS Forums – Lords of the Realm 1: graphical mess](https://www.vogons.org/viewtopic.php?t=104795) – Holy Roman Empire scenario on the original CD
 [^ref-26]: [Microsoft Learn – 16-bit Application Support](https://learn.microsoft.com/en-us/answers/questions/2410263/unsupported-16-bit-application-lords-of-the-realm) – compatibility information
 [^ref-30]: [Metacritic – Lords of the Realm II](https://www.metacritic.com/game/lords-of-the-realm-ii/) – TotalGames.net quote about sales
-[^ref-33]: [MobyGames – Lords of the Realm Series](https://www.mobygames.com/group/262/lords-of-the-realm-series/) – series compilations
 [^ref-34]: [PCGamingWiki – Lords of the Realm II](https://www.pcgamingwiki.com/wiki/Lords_of_the_Realm_II) – Royal Edition contents
 [^ref-37]: [Internet Archive – Lords of the Realm Manual](https://archive.org/details/Lords_of_the_Realm_-_Manual) – 29-page manual scan
 [^ref-39]: [VOGONS Forums – Lords of the Realm (1994) CD Version](https://www.vogons.org/viewtopic.php?t=65888) – Windows CD extras, LORDSDDR.EXE sound issue, LORDS.INF
