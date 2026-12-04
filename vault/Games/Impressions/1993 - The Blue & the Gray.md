@@ -11,14 +11,14 @@ series: "Micro Miniatures"
 engine: null
 protagonist: null
 sierra_lineage: "Sierra Label (Impressions)"
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: "Edward Grabowski's The Blue & The Gray is a 1993 American Civil War wargame from Impressions that combines a turn-based strategic campaign with real-time Micro Miniatures battles; Sierra later reissued it for Windows 95."
 tags: [1990s, impressions, strategy, wargame, civil-war, micro-miniatures, edward-grabowski]
 composer: ["William Sherman Barnard"]
 ---
 # Edward Grabowski's The Blue & The Gray
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -62,7 +62,7 @@ Computer Gaming World described the game as two separate games in one package:[^
 
 ### Puzzles and Mechanics
 
-In battle, units can be grouped into large formations or used individually. Amiga Computing noted that they can form two-deep lines, skirmish formations or squares, and that each unit has firepower, attack, defence, quality and morale ratings.[^ref-11] Troop quality matters a great deal: Brooks advised players to fight small, lopsided battles to "see the elephant" and raise their troops' quality.[^ref-6] The battle display is limited to 115 units regardless of army size.[^ref-6] With "over 100 battles to fight", Brooks found it "all too easy to use the 'Autoplay' function".[^ref-6] Players can also customise the colours of their troops' uniforms, a cosmetic touch that Brooks said reveals "the designer's eye for detail".[^ref-6]
+In battle, units can be grouped into large formations or used individually. Amiga Computing noted that they can form two-deep lines, skirmish formations or squares, and that each unit has firepower, attack, defence, quality and morale ratings.[^ref-11] Troop quality matters a great deal: Brooks advised players to fight small, lopsided battles to "see the elephant" and raise their troops' quality.[^ref-6] The battle display is limited to 115 units regardless of army size.[^ref-6] With "over 100 battles to fight", Brooks found it "all too easy to use the 'Autoplay' function".[^ref-6] Players can also vary their troops' uniforms within certain parameters, a cosmetic touch that Brooks said reveals "the designer's eye for detail".[^ref-6]
 
 ## Reception
 
@@ -96,7 +96,7 @@ The game appeared at number 10 in the PC Research list of top-selling software p
 
 ### Modern Assessment
 
-Home of the Underdogs calls it "Probably one of the worst Civil War games ever made" and quotes a later synopsis by Brooks: "As a game, it could be fun; as history, it was a disaster."[^ref-13] MobyGames lists a critic average of 57% from 13 ratings, and Lemon Amiga calculates an average of 51% across eight Amiga reviews.[^ref-1][^ref-12]
+Home of the Underdogs calls it "Probably one of the worst Civil War games ever made" and quotes a synopsis by Brooks: "As a game, it could be fun; as history, it was a disaster."[^ref-13] MobyGames lists a critic average of 57% from 13 ratings, and Lemon Amiga calculates an average of 51% across eight Amiga reviews.[^ref-1][^ref-12]
 
 ## Development
 
@@ -147,7 +147,7 @@ After Sierra acquired Impressions, the game returned under the Sierra name. *The
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available; no GOG or Steam listing was found when checked on 2026-11-11.
+- Not currently sold on GOG or Steam.
 
 **Download / Preservation**
 - [Internet Archive – Edward Grabowski's The Blue & The Gray (DOS)](https://archive.org/details/msdos_Edward_Grabowskis_The_Blue__The_Gray_1993)[^ref-22]
