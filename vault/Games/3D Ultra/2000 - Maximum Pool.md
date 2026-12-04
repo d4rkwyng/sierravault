@@ -7,24 +7,24 @@ publisher: Sierra On-Line
 genre: Sports
 platforms: [Windows, Dreamcast, Mac OS, Mac OS X]
 series: 3D Ultra
-engine: 3D Ultra Engine
+engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Maximum Pool is a pool simulation video game developed by Dynamix and
   published by Sierra On-Line under their Sierra Sports label for Windows, Macintosh and Dreamcast...
 tags: [2000s, 3d-ultra, sierra]
-last_modified: 2026-11-12T12:00:00-06:00
+last_modified: 2026-12-04T12:00:00-07:00
 ---
 # Maximum Pool
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
 Maximum Pool is a pool simulation video game developed by Dynamix (Sierra Chest credits [[Jeff Tunnell Productions]][^ref-34]) and published by Sierra On-Line under their Sierra Sports label in 2000[^ref-1]. It was released for Windows, Macintosh and Sega Dreamcast[^ref-5]. Sierra Chest also lists the game as "Maximum Cueball"[^ref-34], and MobyGames records the alternate titles "3-D Ultra Maximum cueball" and "Maximum Pool: The Pool Hall Comes Home"[^ref-2]. The game is part of the [[3D Ultra Series]] and serves as the successor to the 1999 game Cool Pool[^ref-1]. GameSpot's Stephen Poole wrote that "Dynamix's 3D Ultra Group clearly set out to make Maximum Pool a fast, friendly, and inviting pool simulation"[^ref-16], and GameZone found it "an entertaining and challenging experience for newbie and casual gamers alike"[^ref-3].
 
-The game features an entertaining mix of classic and novel pool games, offering a total of 12 types with several table variations[^ref-4]. At the Dreamcast launch, Senior Producer Randy Thompson said: "We're extremely excited to be one of the first video games in history to support online play between Dreamcast, Windows, and Macintosh players"[^ref-5]. He added that the game "shows the flexibility of the SegaNet network and how well designed it is for multiple platforms and a variety of game types"[^ref-5].
+The game features an entertaining mix of classic and novel pool games, offering a total of 12 types with several table variations[^ref-4]. In Sierra's 16 November 2000 press release, Senior Producer Randy Thompson said: "We're extremely excited to be one of the first video games in history to support online play between Dreamcast, Windows, and Macintosh players"[^ref-5]. He added that the game "shows the flexibility of the SegaNet network and how well designed it is for multiple platforms and a variety of game types"[^ref-5].
 
 The game includes seven classic pool games and five unlockable "unique pool games" that add a twist to the standard fare[^ref-5]. IGN wrote that despite its "colorful, family oriented presentation, you won't find a better simulation of the table sport on shelves, with the possible exception of Interplay's soon to be released Virtual Pool 3"[^ref-7].
 
@@ -37,7 +37,7 @@ The game includes seven classic pool games and five unlockable "unique pool game
 > **Release Dates:** Windows (US) 8 September 2000 per Computer Games Strategy Plus[^ref-32]; Windows and Macintosh 14 September 2000, Dreamcast 16 November 2000 per MobyGames[^ref-8]
 > **Series:** 3D Ultra
 > **Sierra Lineage:** Core Sierra
-> **Engine:** 3D Ultra Engine
+> **Engine:** Unknown[^ref-34]
 > **Protagonist:** N/A
 
 ## Gameplay
@@ -66,7 +66,7 @@ Beyond traditional pool, Maximum Pool features five "cool games," which can be p
 
 **Rocket Ball**: Several "turbo-injected" balls zoom around the table when struck; if a rocket ball drops, you lose your turn and your opponents earn double points on their next shot[^ref-16].
 
-These modes drew praise, with GameSpot noting that "these quirky diversions potentially serve to give Maximum Pool a long life on your hard drive"[^ref-16].
+GameSpot wrote of the modes that "these quirky diversions potentially serve to give Maximum Pool a long life on your hard drive"[^ref-16].
 
 ### AI Opponents and Multiplayer
 
@@ -137,7 +137,7 @@ Computer Games Strategy Plus reported on 8 September 2000 that the game had "fou
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| IGN (PC), 28 Sep 2000 | 7.9/10 | Praised graphics and physics model, called it a "winner"[^ref-7] |
+| IGN (PC), 29 Sep 2000 | 7.9/10 | Praised graphics and physics model, called it a "winner"[^ref-7] |
 | IGN (Dreamcast), 15 Dec 2000 | 7.8/10 | "Quite enjoyable" and easy to get into[^ref-22] |
 | GameZone (PC), 18 Jul 2000 | 8.6/10 | Called it "surprisingly good," praised meaningful features[^ref-3] |
 | GameZone (DC), 15 Jan 2001 | 8.5/10 | Praised combination of challenge, skill and fun[^ref-17] |
@@ -146,7 +146,7 @@ Computer Games Strategy Plus reported on 8 September 2000 that the game had "fou
 | PC Zone (UK) | 59% | "A decent alternative" to real pool, reviewed by Scott Steinberg[^ref-31] |
 | Metacritic (PC) | 71/100 | Mixed or average reviews[^ref-6] |
 | Metacritic (Dreamcast) | 59/100 | Mixed or average reviews[^ref-13] |
-| Amazon Customer Reviews | 4.0/5 | Based on 9 ratings[^ref-25] |
+| Amazon Customer Reviews | 4.0/5 | Average customer rating[^ref-25] |
 
 ### Critical Analysis
 
@@ -248,4 +248,4 @@ Modern players can run the Windows version, though manual cue control may cause 
 [^ref-31]: [PC Zone #95, November 2000, p. 81 (Internet Archive scan)](https://archive.org/details/PC_Zone_95_November_2000/page/n80/mode/1up) - Maximum Pool short review, 59% verdict
 [^ref-32]: [Web Archive - Computer Games Strategy Plus, "Maximum Pool Ships" (snapshot 20030709154835)](https://web.archive.org/web/20030709154835/http://www.cdmag.com:80/articles/029/129/mp.html) - Posted 09/08/2000; U.S. retail ship date
 [^ref-33]: [Sierra Help Pages - Maximum Pool Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MaximumPoolUpdates.html) - PC 1.06 update, US version only, 684 KB
-[^ref-34]: [Sierra Chest - Maximum Pool](https://sierrachest.com/index.php?a=games&id=573&title=maximum-pool) - Lists Jeff Tunnell Productions as developer
+[^ref-34]: [Sierra Chest - Maximum Pool](https://sierrachest.com/index.php?a=games&id=573&title=maximum-pool) - Lists Jeff Tunnell Productions as developer; engine "Unknown/unnamed"
