@@ -10,7 +10,7 @@ series: Space Quest
 engine: Adventure Game Studio
 protagonist: Roger Wilco
 sierra_lineage: Fan Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: 'Space Quest: Vohaul Strikes Back is a non-commercial fan-made sequel
   to Sierra On-Line''s Space Quest series, developed by the volunteer Team VSB in
   Adventure Game Studio. Released free on December 22, 2011 after more than nine
@@ -20,7 +20,7 @@ tags: [2010s, adventure, sierra, space-quest]
 ---
 # Space Quest: Vohaul Strikes Back
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -247,7 +247,7 @@ Space Quest: Vohaul Strikes Back was released as part of a cluster of Space Ques
 - **Space Quest II VGA:** "An excellent remake of a deeply awful game" by Infamous Adventures, featuring modernized graphics and interface[^ref-5]
 - **Space Quest: Incinerations:** A project that "completely re-imagines the whole Space Quest series as a sci-fi action thriller"[^ref-5]
 
-Several authors from Team VSB, most notably Chris Ushko, also worked on Space Quest: Incinerations, which was released a few weeks later.[^ref-1] Incinerations was notably designed so that "the Space Quest characters and references could be ripped out and replaced with original ones in the event of a Cease and Desist" from the rights holders.[^ref-5]
+Several authors from Team VSB, most notably Chris Ushko, also worked on Space Quest: Incinerations, which was released a few weeks later.[^ref-1] Rock, Paper, Shotgun reported that, "supposedly", Incinerations was designed so that "the Space Quest characters and references could be ripped out and replaced with original ones in the event of a Cease and Desist".[^ref-5]
 
 ### Related Publications
 
@@ -264,7 +264,7 @@ Just Adventure's Greg Collins described it as a "professionally wrought AGS adve
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on GOG or Steam (checked November 12, 2026)
+- Not currently available on GOG or Steam
 - [Adventure Game Studio](https://www.adventuregamestudio.co.uk/play/game/1509/) – Free download
 
 **Download / Preservation**
