@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: '3-D Ultra Pinball: Creep Night is the second installment in Sierra''s
   3-D Ultra Pinball series, developed by Dynamix and published by Sierra On-Line in
   1996 for Windows and Mac OS.'
@@ -19,13 +19,13 @@ last_modified: 2026-11-11T12:00:00-06:00
 ---
 # 3-D Ultra Pinball: Creep Night
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
 3-D Ultra Pinball: Creep Night is the second installment in Sierra's 3-D Ultra Pinball series, developed by Dynamix and published by Sierra On-Line in 1996[^ref-1]. MobyGames lists a Japanese title, *3D Ultra Pinball 2: Goblin no Gyakushū*, as an alternate name[^ref-20]. The game embraces a gothic horror theme with what sources describe as a "cartoonish 'Disney Haunted House' quality"[^ref-2], featuring animated skeletons, ghosts, and various creepy crawlies across its haunted castle setting[^ref-3]. Sierra's advertising blurb, reproduced by The Collection Chamber, opened: "Do you like dead things? Watching horror movies? Playing an exciting game of pinball? Burying bodies in your crawl space? Hey, we can help you with the first three"[^ref-4].
 
-Unlike traditional pinball simulations of its era, Creep Night deliberately took advantage of being a video pinball game, incorporating elements that would be impossible on a physical pinball table[^ref-2]. The game featured three main tables - the Castle grounds, Tower top, and Dungeon depths - plus a bonus fourth table that a mini-game leads to, described as a re-jigged, much harder variant of the first[^ref-4]. Despite advertising claims of "realistic pinball physics," reviewers noted that "the truth is somewhat the opposite," with the game's ball gravitating towards points of no return and frequent losses to outlanes or untouchable spaces between flippers[^ref-4]. Each of the three tables is split into three sections, each with its own pair of flippers[^ref-17].
+Unlike other video pinball games of the time, such as Crystal Caliburn and Last Gladiators, Creep Night takes advantage of being a video pinball game and includes things that would be impossible on a physical pinball table[^ref-2]. The game featured three main tables - the Castle grounds, Tower top, and Dungeon depths - plus a bonus fourth table that a mini-game leads to, described as a re-jigged, much harder variant of the first[^ref-4]. Despite the blurb's boasting of "realistic pinball physics," the Collection Chamber's reviewer wrote that "the truth is somewhat the opposite": "all too often will the ball gravitate towards the points of no return," and "I lost many to the outlane or untouchable space between the two flippers"[^ref-4]. The same reviewer added that "It's not exactly broken - hitting the ball at certain points on the flipper will give commendably predictable results"[^ref-4]. Each of the three tables is split into three sections, each with its own pair of flippers[^ref-17].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-1]
@@ -45,15 +45,15 @@ The premise is that, after a hundred years of dormancy, a vortex to the Underwor
 
 ### Interface and Controls
 
-Creep Night utilizes standard pinball controls adapted for computer play, with players controlling flippers to keep the ball in play while attempting to complete various objectives[^ref-4]. The game offers "a belfry of configurable preferences, multiple skill-level adjustments, and a brood of toggleable detail options" that make it "one of the most adaptable pinball games to scare up attention," according to Gamecenter's Chuck Miller[^ref-29].
+The game offers "a belfry of configurable preferences, multiple skill-level adjustments, and a brood of toggleable detail options" that make it "one of the most adaptable pinball games to scare up attention," according to Gamecenter's Chuck Miller[^ref-29].
 
 ### Structure and Progression
 
-The game is structured around three main tables arranged in what sources describe as "3 smaller tables arranged horizontally"[^ref-2]. Each table represents a different area of the haunted castle theme, and players work through mission-based objectives with five tasks per table[^ref-4]. A hidden fourth table, reached through a mini-game, provides additional content for dedicated players[^ref-2][^ref-4][^ref-27]. Finishing all the challenges on one table lets the player travel to the others, and after all three tables are beaten a changed Castle table appears with five new challenges[^ref-12]. Tables can be played individually or all together as a campaign[^ref-20].
+The game is structured around three main tables, and each of the tables is split into three smaller tables arranged horizontally on the screen[^ref-2][^ref-17]. Each table represents a different area of the haunted castle theme, and players work through mission-based objectives with five tasks per table[^ref-4]. A hidden fourth table also lurks somewhere in the game[^ref-2]; the Collection Chamber says a mini-game leads to a bonus fourth table[^ref-4], while Wikipedia's series article says that after all three tables are finished a changed Castle table with five new challenges appears[^ref-12], and TV Tropes says to defeat the denizens on all three tables, then unlock the secret table[^ref-22]. Finishing all the challenges on one table lets the player travel to the others[^ref-12]. Tables can be played individually or all together as a campaign[^ref-20].
 
 ### Puzzles and Mechanics
 
-The series features animation, more than one table at once, and "temporary targets" such as goblins appearing on the table[^ref-12]. Some challenges have creatures that go after the ball directly: on the Castle a magnetic ghost, the Wraith, tries to capture it, and in the Dungeon the Gobbler chases it to eat it[^ref-12]. There are also cutaways to mini-video games for bonus points[^ref-20]. The game takes advantage of its video format to include "things that would be impossible on a physical pinball table"[^ref-2]. However, the physics were criticized as unrealistic, with the ball frequently gravitating "towards points of no return" and players experiencing "frequent losses to outlane or untouchable space between flippers"[^ref-4].
+The series features animation, more than one table at once, and "temporary targets" such as goblins appearing on the table[^ref-12]. Some challenges have creatures that go after the ball directly: on the Castle a magnetic ghost, the Wraith, tries to capture it, and in the Dungeon the Gobbler chases it to eat it[^ref-12]. There are also cutaways to mini-video games for bonus points[^ref-20]. The game takes advantage of its video format to include "things that would be impossible on a physical pinball table"[^ref-2]. However, the Collection Chamber's reviewer found the physics unrealistic, writing that "all too often will the ball gravitate towards the points of no return" and "I lost many to the outlane or untouchable space between the two flippers"[^ref-4].
 
 ## Reception
 
@@ -157,7 +157,7 @@ An archived Portuguese (PT-PT) version also includes other languages[^ref-7]. Di
 [^ref-4]: [The Collection Chamber - 3D Ultra Pinball 2: Creep Night](https://collectionchamber.blogspot.com/p/3d-ultra-pinball-2-creep-night.html) - Retro gaming preservation blog with gameplay analysis
 [^ref-5]: [My Abandonware - 3-D Ultra Pinball: Creep Night](https://www.myabandonware.com/game/3-d-ultra-pinball-creep-night-3fh) - User reviews and technical compatibility information
 [^ref-7]: [Internet Archive - 3-D Ultra Pinball: Creep Night PT-PT](https://archive.org/details/3-d-ultra-pinball-creep-night-pt-pt) - Archive preservation page with Portuguese version metadata
-[^ref-8]: [Steam Community Discussion](https://steamcommunity.com/app/262470/discussions/0/620700960827777660/) - User discussion comparing Sierra pinball games
+[^ref-8]: [Steam Community Discussion](https://steamcommunity.com/app/262470/discussions/0/620700960827777660/) - 2015 Steam forum post (Rollers of the Realm) recalling the Sierra pinball games
 [^ref-9]: [GOG Dreamlist - 3-D Ultra Pinball: Creep Night](https://www.gog.com/dreamlist/game/3-d-ultra-pinball-creep-night-1996) - Community request for digital re-release
 [^ref-10]: [Internet Archive - 3-D Ultra Pinball Creep Night Sierra 1996](https://archive.org/details/3-D_Ultra_Pinball_Creep_Night_Sierra_1996) - Original game preservation with download statistics
 [^ref-12]: [3-D Ultra Pinball Wikipedia](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball) - Series overview information
