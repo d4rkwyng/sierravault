@@ -179,7 +179,7 @@ The original versions are preserved through Internet Archive collections, abando
 
 ### Spin-offs and Related Games
 
-The Leeper character reappeared in an educational spin-off title in 1983[^ref-4]. Sierra's own software catalog announced it as "our first educational production development now, starring the lovable Lunar Leeper and his new friend, Dusty Dog"[^ref-29]. *[[1983 - Learning with Leeper|Learning with Leeper]]* was developed by Sierra On-Line and designed by Nancy Anderton, featuring one of the Leeper creatures as a friendly mascot guiding children through four educational mini-games combining matching, logic, and creativity exercises[^ref-4].
+The Leeper character reappeared in an educational spin-off title in 1983[^ref-4]. Sierra's own software catalog appears to refer to it: "our first educational production development now, starring the lovable Lunar Leeper and his new friend, Dusty Dog"[^ref-29]. *[[1983 - Learning with Leeper|Learning with Leeper]]* was developed by Sierra On-Line and designed by Nancy Anderton, featuring one of the Leeper creatures as a friendly mascot guiding children through four educational mini-games combining matching, logic, and creativity exercises[^ref-4].
 
 *Learning with Leeper* was released across numerous platforms including Apple II, Commodore 64, Atari 8-bit, ColecoVision, DOS, and ZX Spectrum[^ref-4]. The MobyGames description notes: "In Lunar Leeper, one of Sierra's earlier arcade games, players had to rescue prisoners on a planet's surface while avoiding the 'Leepers', who would leap into the air in an attempt to grab them, and one of the Leepers feature in this game"[^ref-7].
 

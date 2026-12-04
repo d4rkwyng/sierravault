@@ -10,7 +10,7 @@ series: Leeper
 engine: Machine Language
 protagonist: Leeper
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Learning with Leeper is a 1983 educational game developed and published
   by Sierra On-Line for children aged three to six, offering four activities that need no reading
   (counting, shape matching, a maze and screen painting) and winning the 1984 Arkie
@@ -19,7 +19,7 @@ tags: [1980s, educational, leeper, sierra]
 ---
 # Learning with Leeper
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -57,15 +57,15 @@ The game is aimed at children aged three to six[^ref-3][^ref-7], and is single-p
 The game has four mini-games. On the menu they are shown as a dog (counting), a balloon (shape matching), a frog (hand-eye coordination) and an overturned paint can (creativity)[^ref-1]. The C64 manual names them[^ref-18]:
 
 - **Dog Count:** The child feeds the correct number of bones to the matching number of dogs, counting concrete objects and linking them to numerals[^ref-18][^ref-3]
-- **Balloon Pop:** The child matches the displayed shape by moving the balloon to the corresponding shape at the bottom. The items include letters, shapes, people and three-letter words[^ref-5][^ref-18]
-- **Leap Frog:** The child guides a frog through a maze with as few wall collisions as possible. The mazes are randomly generated[^ref-5][^ref-18]
-- **Screen Painting:** The child paints a picture with an animated paint brush. The pictures range from a house and mountains to a human figure[^ref-5][^ref-18]
+- **Balloon Pop:** The child matches the displayed shape by moving the balloon to the corresponding shape at the bottom. The items include letters, shapes, people and three-letter words[^ref-5]
+- **Leap Frog:** The child guides a frog through a maze with as few wall collisions as possible. The mazes are randomly generated[^ref-5]
+- **Screen Painting:** The child paints a picture with an animated paint brush. The pictures range from a house and mountains to a human figure[^ref-5]
 
 Higher levels stay hidden until the child is ready for them. In Balloon Pop, levels 2–6 appear only after a passable score on the level before[^ref-18]. In Leap Frog, a more challenging maze awaits a successful player the next time the game is chosen[^ref-3][^ref-18].
 
 ### Puzzles and Mechanics
 
-The activities cover early math (counting) and spelling or recognition skills[^ref-9]. In the counting and matching games, the correct answer flashes if the child picks a wrong one[^ref-5]. The game does not record performance scores[^ref-1].
+The Commodore 64 manual says the counting game develops "number concepts" and the matching game "reading readiness" skills[^ref-18]; UVList tags it as math and spelling education[^ref-9]. In the counting and matching games, the correct answer flashes if the child picks a wrong one[^ref-5]. The game does not record performance scores[^ref-1].
 
 The manual describes the matching game as building reading readiness, since children learn to tell apart the many shapes that letters and numerals take. It says the maze trains eye-hand coordination needed for writing[^ref-18]. Screen Painting is meant to enhance creative play by letting children "express their own ideas graphically"[^ref-18].
 
@@ -73,7 +73,7 @@ The manual describes the matching game as building reading readiness, since chil
 
 ### Contemporary Reviews
 
-Learning with Leeper won "1984 Best Educational Video Game/Computer Game" at the 5th annual Arkie Awards[^ref-1]. Bill Kunkel and Arnie Katz announced the award in *Video* magazine (February 1984). They called it "a painless way for youngsters to learn such tricky concepts as counting and shape recognition", and added that "children too young to read will have a fine time with this entertaining and educational game"[^ref-4].
+Learning with Leeper won "1984 Best Educational Video Game/Computer Game" at the 5th annual Arkie Awards[^ref-1]; the citation names the Apple II version[^ref-4]. Bill Kunkel and Arnie Katz announced the award in *Video* magazine (February 1984). They called it "a painless way for youngsters to learn such tricky concepts as counting and shape recognition", and added that "children too young to read will have a fine time with this entertaining and educational game"[^ref-4].
 
 Betsy Staples of the Gifted Children Newsletter wrote that "all in all, we think [it] is an excellent package", as quoted on Wikipedia[^ref-1]. The French magazine *Tilt* listed the ColecoVision cartridge as entry 235 in the annual buyers' guide of its December 1984 issue (no. 17), at 380 F. On the magazine's six-star scale it received four stars for graphics and five for animation, and the verdict read: "Jeux très bien conçus et agrémentés d'un excellent graphisme (de 3 à 6 ans)" (very well designed games with excellent graphics, ages 3 to 6)[^ref-19]. UVList records Tilt's score as 4/6[^ref-9].
 
