@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Stronghold", "Caesar III", "Lords of the Realm II", "CivCity: Rome"]
 companies: ["Firefly Studios", "Impressions Games", "Sierra On-Line", "Tynesoft"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 ---
 # Simon Bradbury
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -43,13 +43,13 @@ Beyond the Stronghold series, Firefly developed Space Colony (2003), a real-time
 
 Devolver Digital acquired Firefly Studios on 24 June 2021;[^ref-1] the deal was announced in November 2021 as Devolver went public.[^ref-17] Firefly says that in the following years Stronghold veterans Paul Harris and Nick Tannahill were made studio heads.[^ref-2] Recent releases have included Stronghold: Definitive Edition (2023) and Stronghold Crusader: Definitive Edition, released on Steam on 15 July 2025.[^ref-2][^ref-7][^ref-36]
 
-On 7 June 2026 Firefly announced Stronghold 4, a real-time strategy and city-builder sequel for PC (Steam), with a demo due on 23 June and a launch planned for 2026; Gematsu's report quotes studio head Nick Tannahill and does not mention Bradbury.[^ref-37] Firefly's About page also lists Stronghold 4 as set for release in 2026, and says it "gained a quarter of a million wishlists in just 2 weeks and hundreds of thousands of demo downloads since then."[^ref-2] None of the sources found states what role, if any, Bradbury has on Stronghold 4, so this is reported as Firefly news, not as a credit for him.
+On 7 June 2026 Firefly announced Stronghold 4, a real-time strategy and city-builder sequel for PC (Steam), with a demo due on 23 June and a launch planned for 2026; Gematsu's report quotes studio head Nick Tannahill and does not mention Bradbury.[^ref-37] Firefly's About page also lists Stronghold 4 as set for release in 2026, and says it "gained a quarter of a million wishlists in just 2 weeks and hundreds of thousands of demo downloads since then."[^ref-2] Steam's store page for Stronghold 4 now gives a release date of April 20, 2027.[^ref-40] None of the sources found states what role, if any, Bradbury has on Stronghold 4, so this is reported as Firefly news, not as a credit for him.
 
 ## Notable Works
 
 ### Caesar III (1998)
 
-[[1998 - Caesar III|Caesar III]] was the third of Impressions' Roman city builders; Bradbury is credited with its programming, on both the 1998 Windows release and the 1999 Macintosh version.[^ref-7] Its art director was Darrin Horbal, with whom Bradbury later worked again on Romans: Age of Caesar.[^ref-5]
+[[1998 - Caesar III|Caesar III]] was the third of Impressions' Roman city builders; Bradbury is credited with its programming, on both the 1998 Windows release and the 1999 Macintosh version.[^ref-7] Its art director was Darrin Horbal,[^ref-39] with whom Bradbury later worked again on Romans: Age of Caesar.[^ref-5]
 
 Bradbury has described Caesar III as his favorite game in the series, praising its polish and the benefit of lessons learned from the previous two installments.[^ref-5]
 
@@ -136,7 +136,7 @@ Stronghold 4 (announced June 2026) is not listed: no source found names Bradbury
 
 [^ref-1]: [Wikipedia - Firefly Studios](https://en.wikipedia.org/wiki/Firefly_Studios) — Company history and Simon Bradbury's role as co-founder
 [^ref-2]: [Firefly Studios - About Us](https://fireflyworlds.com/about-us/) — Studio background, Stronghold series sales figures
-[^ref-3]: [MobyGames - Simon Bradbury](https://www.mobygames.com/person/16533/simon-bradbury/) — Complete career timeline and 130 credits across 29 games
+[^ref-3]: [MobyGames - Simon Bradbury](https://www.mobygames.com/person/16533/simon-bradbury/) — Career timeline; 135 credits on 31 games
 [^ref-4]: [Trendy Gamers - An Interview With: Simon Bradbury, Lead Designer and CEO of Firefly Studios (Aidan Gibbons, February 25, 2012; Wayback copy)](http://web.archive.org/web/20130401211653/http://trendygamers.com/2012/02/25/interview-with-simon-bradbury-lead-designer-ceo-firefly-studios/) — Interview introducing Bradbury as Firefly's lead designer and CEO; Stronghold 3's difficulty and added Easy mode
 [^ref-5]: [Arcade Attack - Simon Bradbury (Sierra/Firefly) Interview (posted 28 October 2019, interview held May 2019; Wayback copy)](https://web.archive.org/web/20191113070429/https://www.arcadeattack.co.uk/simon-bradbury-sierra/) — Comprehensive career retrospective covering Sierra years and Firefly founding
 [^ref-7]: [MobyGames - Simon Bradbury Credits](https://www.mobygames.com/person/16533/simon-bradbury/credits/) — Detailed role breakdown across all credited games
@@ -154,7 +154,9 @@ Stronghold 4 (announced June 2026) is not listed: no source found names Bradbury
 [^ref-32]: [Pocket Gamer - Romans: Age of Caesar is now available on Steam (April 28, 2022)](https://www.pocketgamer.com/romans-age-of-caesar/released-on-pc-steam/) — Steam launch after open beta; Bradbury quoted as Firefly co-founder
 [^ref-33]: [Firefly Studios - Romans – Open Beta Now Live! (September 7, 2021)](https://fireflyworlds.com/2021/09/07/romans-open-beta/) — Open beta launch of the co-op strategy MMO from Caesar III alumni Bradbury and Ouellette
 [^ref-34]: [MobyGames - Impressions Games (Wayback, October 4, 2026)](https://web.archive.org/web/20261004061547/https://www.mobygames.com/company/102/impressions-games/) — "a stable of partners and freelancers, including Edward Grabowski and Simon Bradbury"
-[^ref-35]: [MobyGames - Legend of the Lost (1990)](https://www.mobygames.com/game/54320/legend-of-the-lost/) – Amiga/Atari ST release, developed by Video Vulture, published by Impressions; read via the MobyGames API. Bradbury's "Thanks" credit is on his MobyGames credits page (ref-7)
+[^ref-35]: [MobyGames - Legend of the Lost (1990)](https://www.mobygames.com/game/54320/legend-of-the-lost/) – Amiga/Atari ST release, developed by Video Vulture, published by Impressions. Bradbury's "Thanks" credit is on his MobyGames credits page (ref-7)
 [^ref-36]: [Stronghold Crusader: Definitive Edition - Steam](https://store.steampowered.com/app/3024040/Stronghold_Crusader_Definitive_Edition/) – Developer and publisher Firefly Studios; released Jul 15, 2025
 [^ref-37]: [Gematsu - Stronghold 4 announced for PC (Sal Romano, June 7, 2026)](https://www.gematsu.com/2026/06/stronghold-4-announced-for-pc) – Firefly Studios announcement of Stronghold 4 for PC (Steam); demo June 23; launch in 2026; Nick Tannahill quoted; Bradbury not mentioned
-[^ref-38]: [Wikipedia – Lords of the Realm II](https://en.wikipedia.org/wiki/Lords_of_the_Realm_II) – infobox: designer David Lester, Chris Beatrice, Simon Bradbury, Eric Ouellette (checked 2026-11-11)
+[^ref-38]: [Wikipedia – Lords of the Realm II](https://en.wikipedia.org/wiki/Lords_of_the_Realm_II) – infobox: designer David Lester, Chris Beatrice, Simon Bradbury, Eric Ouellette
+[^ref-39]: [MobyGames - Caesar III credits](https://www.mobygames.com/game/1567/caesar-iii/credits/) – "Art Director: Darrin Horbal"
+[^ref-40]: [Steam - Stronghold 4](https://store.steampowered.com/app/2153760/) – release date shown as Apr 20, 2027
