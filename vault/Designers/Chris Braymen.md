@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest VI", "Quest for Glory II", "EcoQuest"]
 companies: ["Sierra On-Line", "Sculptured Software", "Kodiak Interactive", "Sony", "Disney Interactive", "WB Games"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-04"
 ---
 # Chris Braymen
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -88,7 +88,7 @@ Braymen's King's Quest VI score has since been rearranged in two fan-produced re
 - **1990** — Quest for Glory I (Amiga) — Role: with Mark Seibert (Arranger?)[^ref-1]
 - **1990** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II: Trial by Fire]] — Role: Music, Sound (with Mark Seibert)[^ref-5][^ref-1]
 - **1991** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II: Trial by Fire]] (Amiga) — Role: with Mark Seibert[^ref-1]
-- **1991** — [[1991 - Leisure Suit Larry 1 - In the Land of the Lounge Lizards (VGA)|Leisure Suit Larry 1 VGA]] — Role: Lead Composer; arranged Al Lowe's main theme[^ref-1][^ref-24]
+- **1991** — [[1991 - Leisure Suit Larry 1 - In the Land of the Lounge Lizards (VGA)|Leisure Suit Larry 1 VGA]] — Role: Lead Composer; arranged Al Lowe's main theme; MobyGames also credits him for sound effects, with Orpheus Hanley and Mark Seibert[^ref-1][^ref-24][^ref-30]
 - **1991** — [[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|Leisure Suit Larry 5]] — Role: Arrangement and Additional Music[^ref-1]
 - **1991** — Leisure Suit Larry 5 (Amiga) — Role: Arrangement and Additional Music[^ref-1]
 - **1991** — [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Role: Music arranged and performed (with Mark Seibert and Paul Aleman)[^ref-26]
@@ -139,7 +139,7 @@ Braymen's King's Quest VI score has since been rearranged in two fan-produced re
 ## References
 
 [^ref-1]: [VGMPF - Chris Braymen](https://vgmpf.com/Wiki/index.php?title=Chris_Braymen) — biography (Sierra Feb 1990; Sculptured Dec 1993; Kodiak Aug 1998; Sony May 2002; Disney Oct 2013 to June 2016; WB Games Aug 2016) and gameography with per-game roles
-[^ref-2]: [MobyGames - Christopher G. Braymen](https://www.mobygames.com/person/3087/christopher-g-braymen/) — credit list (Wayback 2026-04-07 used): MLB The Show 23/24, Hogwarts Legacy, Cars 3, Toy Box 2.0 (2015), QFG II remake (2008) "Music by"
+[^ref-2]: [MobyGames - Christopher G. Braymen](https://www.mobygames.com/person/3087/christopher-g-braymen/) — credit list: MLB The Show 23/24, Hogwarts Legacy, Cars 3, Toy Box 2.0 (2015), QFG II remake (2008) "Music by"
 [^ref-3]: [Choicest Games - Where Are They Now: Chris Braymen (Mark Goninon, November 2015)](https://www.choicestgames.com/2015/11/where-are-they-now-chris-braymen.html) — Eastman 1977–1981, DeAnza 1986–1987, "aka Chris Brayman"; Kodiak 1998–2001, Sony 2002–2013, Disney Interactive from 2013
 [^ref-4]: [Diggers Factory - Magic Map Studio: King's Quest VI: An Ode to the Isles](https://www.diggersfactory.com/vinyl/316541/magic-map-studio-kings-quest-vi-an-ode-to-the-isles) — 2LP (Two Guys Records with Magic Map Studio); music "remastered and enhanced by … Magic Map Studio"; Chris Braymen in "Special thanks to"
 [^ref-5]: [MobyGames - Quest for Glory II: Trial by Fire (DOS) credits](https://www.mobygames.com/game/169/quest-for-glory-ii-trial-by-fire/credits/dos/) — Music and Sound: Christopher G. Braymen, Mark Seibert
@@ -147,18 +147,19 @@ Braymen's King's Quest VI score has since been rearranged in two fan-produced re
 [^ref-7]: [MobyGames - King's Quest VI (DOS) credits](https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/credits/dos/) — "Composer: Christopher G. Braymen"
 [^ref-9]: [MobyGames - King's Quest VI Trivia](https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/trivia/) — Dies Irae quoted in the Catacombs capture theme
 [^ref-11]: [MobyGames - Gabriel Knight: Sins of the Fathers (DOS) credits](https://www.mobygames.com/game/116/gabriel-knight-sins-of-the-fathers/credits/dos/) — Sound Effects and Music Conversions credits
-[^ref-14]: [IMDb - Chris Braymen](https://www.imdb.com/name/nm1057297/) — (Wayback 2022-12-22 used) Laura Bow 2 "Composer"; Gabriel Knight "Sound Department"
+[^ref-14]: [IMDb - Chris Braymen](https://www.imdb.com/name/nm1057297/) — Laura Bow 2 "Composer"; Gabriel Knight "Sound Department"
 [^ref-16]: [Space Quest Historian - King's Quest VI: A Fair and Balanced EP (March 14, 2021)](https://spacequesthistorian.bandcamp.com/album/kings-quest-vi-a-fair-and-balanced-ep) — track composers; "Thanks to Chris Braymen for the appropriate credits!"; reorchestrated by Troels Pleimert
-[^ref-17]: [blipblop - Chris Braymen](https://blipblop.net/composer/chris-braymen/) — An Ode to the Isles: preorders opened March 11, 2024, released late June 2024 (Discogs lists 2024-03-09)
+[^ref-17]: [blipblop - Chris Braymen](https://blipblop.net/composer/chris-braymen/) — An Ode to the Isles: preorders opened March 11, 2024, released late June 2024
 [^ref-18]: [GameRevolution - Disney Infinity Discontinued, Avalanche Software Closed (May 10, 2016)](https://www.gamerevolution.com/news/12518-disney-infinity-discontinued-avalanche-software-closed) — Disney ends Disney Infinity and closes Avalanche
 [^ref-19]: [Wikipedia - King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) — infobox: Composer Chris Braymen
 [^ref-20]: [Wikipedia - The Dagger of Amon Ra](https://en.wikipedia.org/wiki/The_Dagger_of_Amon_Ra) — infobox: Composers Chris Braymen, Mark Seibert
 [^ref-21]: [MobyGames - The Dagger of Amon Ra (DOS) credits](https://www.mobygames.com/game/462/the-dagger-of-amon-ra/credits/dos/) — "Composer: Christopher G. Braymen"; The Archaeologist Song: "Music Christopher G. Braymen … Trombone Christopher G. Braymen"
-[^ref-22]: [MobyGames - The Dagger of Amon Ra Trivia](https://www.mobygames.com/game/462/the-dagger-of-amon-ra/trivia/) — (Wayback 2025-06-11 used) "The tune was composed by Chris Braymen, who also plays the trombone in the song"; lyrics by Bruce Balfour
-[^ref-23]: [MobyGames - Leisure Suit Larry 6: Shape Up or Slip Out! (DOS) credits](https://www.mobygames.com/game/407/leisure-suit-larry-6-shape-up-or-slip-out/credits/dos/) — (Wayback 2025-12-10 used) "MIDIfied Musicians: Christopher G. Braymen (trombone solos)"
+[^ref-22]: [MobyGames - The Dagger of Amon Ra Trivia](https://www.mobygames.com/game/462/the-dagger-of-amon-ra/trivia/) — "The tune was composed by Chris Braymen, who also plays the trombone in the song"; lyrics by Bruce Balfour
+[^ref-23]: [MobyGames - Leisure Suit Larry 6: Shape Up or Slip Out! (DOS) credits](https://www.mobygames.com/game/407/leisure-suit-larry-6-shape-up-or-slip-out/credits/dos/) — "MIDIfied Musicians: Christopher G. Braymen (trombone solos)"
 [^ref-24]: [MobyGames - Leisure Suit Larry 1: In the Land of the Lounge Lizards (1991)](https://www.mobygames.com/game/413/leisure-suit-larry-1-in-the-land-of-the-lounge-lizards/) — VGA remake, DOS credits: "Composer: Christopher G. Braymen"
 [^ref-25]: [MobyGames - Oil's Well (1990)](https://www.mobygames.com/game/1416/oils-well/) — DOS credits: "Cartoon Sound Effects: Christopher G. Braymen, Mark Seibert"
 [^ref-26]: [MobyGames - Mixed Up Fairy Tales (1991)](https://www.mobygames.com/game/6880/mixed-up-fairy-tales/) — DOS credits: "Music Arranged and Performed by Mark Seibert, Paul Aleman, Christopher G. Braymen"
 [^ref-27]: [MobyGames - Castle of Dr. Brain (DOS) credits](https://www.mobygames.com/game/1523/castle-of-dr-brain/credits/dos/) — "Music and Sound Effects by Ken Allen, Robert Atesalp, Christopher G. Braymen, Orpheus Hanley, Mark Seibert"
 [^ref-28]: [MobyGames - Conquests of the Longbow: The Legend of Robin Hood (1991)](https://www.mobygames.com/game/1967/conquests-of-the-longbow-the-legend-of-robin-hood/) — DOS credits: "Synthesized Score & Sounds: Ken Allen, Christopher G. Braymen, Orpheus Hanley, Aubrey Hodges"
-[^ref-29]: [Discogs - King's Quest VI: An Ode to the Isles](https://www.discogs.com/release/31112489) — (read via the Discogs API) "Original soundtrack composed by Chris Braymen"; released 2024-03-09; Two Guys Records / Magic Map Studio
+[^ref-29]: [Discogs - King's Quest VI: An Ode to the Isles](https://www.discogs.com/release/31112489) — "Original soundtrack composed by Chris Braymen"; Two Guys Records / Magic Map Studio
+[^ref-30]: [MobyGames - Leisure Suit Larry 1: In the Land of the Lounge Lizards (DOS, 1991) credits](https://www.mobygames.com/game/413/leisure-suit-larry-1-in-the-land-of-the-lounge-lizards/credits/dos/) — "Sound Effects: Christopher G. Braymen, Orpheus Hanley, Mark Seibert"
