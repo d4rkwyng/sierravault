@@ -10,7 +10,7 @@ series: SierraVision
 engine: Machine Language
 protagonist: Spider
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Apple Cider Spider is a 1983 action platformer by Ivan Strand, published
   by Sierra On-Line for the Apple II, in which a spider climbs through an apple cider
   factory; a Commodore 64 port followed.
@@ -18,13 +18,13 @@ tags: [1980s, sierra, sierravision]
 ---
 # Apple Cider Spider
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
-Apple Cider Spider is a 1983 action platformer developed by Ivan Strand and published by [[Sierra On-Line]] for the Apple II computer, requiring a minimum of 48K of RAM[^ref-1]. The game casts players as a spider navigating through the hazardous machinery of an apple cider factory[^ref-2][^ref-20]. One MobyGames player reviewer wrote that, before King's Quest, Sierra On-Line "created some excellent arcade games," most of them clones of arcade hits, and counted Apple Cider Spider among the few original ones[^ref-3].
+Apple Cider Spider is a 1983 action platformer written by Ivan Strand and published by [[Sierra On-Line]] for the Apple II computer, requiring a minimum of 48K of RAM[^ref-1]. The game casts players as a spider navigating through the hazardous machinery of an apple cider factory[^ref-2][^ref-20]. One MobyGames player reviewer wrote that, before King's Quest, Sierra On-Line "created some excellent arcade games," most of them clones of arcade hits, and counted Apple Cider Spider among the few original ones[^ref-3].
 
-A Commodore 64 port followed[^ref-2]; sources disagree on its date (1984 per Lemon64 and C64-Wiki, September 1983 per GameFAQs and MobyGames, 1983 per PixelatedArcade), and Lemon64 credits R.B. Stuart with its coding and music[^ref-4][^ref-12][^ref-14][^ref-29]. Apple User's reviewer called it "well written and well animated," though he thought it better suited to children because the predators move in predictable patterns[^ref-5]. One Glitchwave user review called it, of all the home-computer Donkey Kong clones, "by far the most creative and forward-thinking"[^ref-6].
+A Commodore 64 port followed[^ref-2]; sources disagree on its date (1984 per Wikipedia, Lemon64, C64-Wiki and the Commodore Games Network[^ref-2][^ref-4][^ref-12][^ref-15], and the Internet Archive's C64 disk image is titled "(1984)(Sierra Online)"[^ref-19]; September 1983 per GameFAQs and MobyGames[^ref-14][^ref-3]; 1983 per PixelatedArcade[^ref-29]), and Lemon64 credits R.B. Stuart with its coding and music[^ref-4]. Apple User's reviewer called it "well written and well animated," though he thought it better suited to children because the predators move in predictable patterns[^ref-5]. One Glitchwave user review called it, of all the home-computer Donkey Kong clones, "by far the most creative and forward-thinking"[^ref-6].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
@@ -39,11 +39,11 @@ A Commodore 64 port followed[^ref-2]; sources disagree on its date (1984 per Lem
 
 ## Story Summary
 
-Apple Cider Spider places the player in the role of a spider in an apple cider factory[^ref-2]. The spider's goal is deceptively simple: navigate through the dangerous factory machinery to reach the top of the factory[^ref-2], where Sierra's own advertising has it "crawl into your attic web for a final hurrah"[^ref-24]. The journey requires ascending through three distinct screens, each representing a different stage of the cider production process[^ref-2].
+Apple Cider Spider places the player in the role of a spider in an apple cider factory[^ref-2]. The spider's goal is deceptively simple: navigate through the dangerous factory machinery to reach the top of the factory[^ref-2], where Sierra's own advertising has it "crawl into your attic web for a final hurrah"[^ref-24]. The journey requires ascending through three distinct screens, each representing a different stage of the cider production process[^ref-2]. Softalk's September 1983 review describes the spider making its way up to the cider factory attic, dodging "random frogs, thrushes, and hang-gliding wasps" while "apples are plunking down chutes, getting cored, pared, diced, juiced, and bottled" and the player is "hopping nimbly amongst the conveyor belts," using "convenient prehung webs dangling from strategic places" to reach the top of each screen[^ref-23].
 
 The game's structure follows the apple cider production cycle in reverse order[^ref-2]. The spider begins at the bottling and sealing area, where finished cider is being prepared for distribution. As the spider climbs higher, it passes the juice-extraction machinery and then the area where apples are split and crushed, finally reaching the delivery zone where fresh whole apples are first brought into the factory[^ref-2][^ref-24]. This clever design means that while the spider struggles upward, apples are carried downward past it on conveyor belts[^ref-2].
 
-Throughout the journey, the spider must avoid various hazards including the apples themselves rolling down conveyors, mechanical squeezing mechanisms, and living creatures that prey on spiders[^ref-9]. Frogs, birds, and wasps patrol the factory, each presenting unique threats to the arachnid protagonist[^ref-5]; Sierra's November 1983 advertisement likewise lists "hungry frogs, birds and wasps" among hazards that increase with each level[^ref-24]. Upon successfully completing the three screens, the spider reaches the attic, and the cycle begins again at increased difficulty[^ref-2][^ref-10].
+Throughout the journey, the spider must avoid various hazards including the apples themselves rolling down conveyors, mechanical squeezing mechanisms, and living creatures that prey on spiders[^ref-9]. Frogs, birds, and wasps also populate the factory and prey on the spider[^ref-5]; Sierra's November 1983 advertisement likewise lists "hungry frogs, birds and wasps" among hazards that increase with each level[^ref-24]. Upon successfully completing the three screens, the spider reaches the attic[^ref-23][^ref-24], and the game starts again with added dangers[^ref-2] at a higher level of difficulty[^ref-10].
 
 ## Gameplay
 
@@ -67,9 +67,9 @@ The game features seven difficulty levels, numbered 0 through 6[^ref-12]. Level 
 
 ### Puzzles and Mechanics
 
-The factory layout works as a fixed puzzle: Softalk's 1983 review found that "the path through the industrial maze of each of the Cider scenarios is preset. In each case, there is only one way to go," and that straying from it makes jumps overshoot and footing give way[^ref-23]. Moving belts carry objects through the factory, and players must time their movements to avoid being swept away or crushed[^ref-5].
+The factory layout works as a fixed puzzle: Softalk's 1983 review found that "the path through the industrial maze of each of the Cider scenarios is preset. In each case, there is only one way to go," and that straying from it makes jumps overshoot and footing give way[^ref-23]. Apple User's reviewer found "a fair amount of skill involved in negotiating the moving belts"[^ref-5].
 
-The game features drop-lines that the spider can use to descend between platforms, adding a vertical dimension to navigation[^ref-5]. The spider has to travel along the conveyor belts against the direction in which the cider and apples move[^ref-2]. The mechanical squeezing mechanisms present timing-based obstacles that require precise movement to bypass safely[^ref-9].
+The game features drop-lines that the spider can use to descend between platforms, adding a vertical dimension to navigation[^ref-5]. The spider has to travel along the conveyor belts against the direction in which the cider and apples move[^ref-2]. The squeezing mechanisms, like the apples on the conveyor and the living creatures, disturb the player[^ref-9].
 
 A scoring system rewards players for progress and skill, with a Hall of Fame tracking the top ten scores[^ref-5]. The game includes a score wiping facility for those who wish to reset the leaderboard[^ref-5].
 
@@ -119,7 +119,7 @@ The game was released under Sierra's SierraVision label, which was used for thei
 
 ### Technical Achievements
 
-The original Apple II version was written in machine language[^ref-7] and was listed at $33.33 in Softalk's September, October, November and December 1983 issues[^ref-23][^ref-26][^ref-24][^ref-27]. Softalk's December 1983 gift guide listed it at $34.95, describing it as a game in which, as "a little spider, you can have lots of fun on your way through a cider factory" but "rolling apples, moving blades, conveyor belts, and apple mashers can smash you like a bug"[^ref-27]. Optional Mockingboard sound support was part of the Apple II release[^ref-5][^ref-23]. Sierra's November 1983 Softalk advertisement carried an "ATARI • COM 64 • COLEC[O]" format line[^ref-24], but no Atari 8-bit or ColecoVision release is documented: Wikipedia, C64-Wiki and Wikidata list only the Apple II and Commodore 64 versions[^ref-2][^ref-12][^ref-20], so those formats remain unconfirmed.
+The original Apple II version was written in machine language[^ref-7] and was listed at $33.33 in Softalk's September, October, November and December 1983 issues[^ref-23][^ref-26][^ref-24][^ref-27]. Softalk's December 1983 gift guide listed it at $34.95, describing it as a game in which, as "a little spider, you can have lots of fun on your way through a cider factory" but "rolling apples, moving blades, conveyor belts, and apple mashers can smash you like a bug"[^ref-27]. Optional Mockingboard sound support was part of the Apple II release[^ref-5][^ref-23]. Sierra's November 1983 Softalk advertisement carried an "ATARI • COM 64 • COLEC[O]" format line[^ref-24], but no Atari 8-bit or ColecoVision release is documented: Wikipedia and C64-Wiki list only the Apple II and Commodore 64 versions[^ref-2][^ref-12], and Wikidata's platform statement lists only the Commodore 64[^ref-20], so those formats remain unconfirmed.
 
 ### Technical Specifications
 
@@ -131,7 +131,6 @@ The original Apple II version was written in machine language[^ref-7] and was li
 **Commodore 64 Version:**[^ref-4][^ref-12]
 - **Format:** PAL (Commodore Games Network copy)[^ref-15]
 - **Resolution:** Hi-Res with unicolored game figures
-- **Audio:** SID chip
 - **Media:** Disk[^ref-19]
 - **Control:** Joystick (Port 1)
 - **Players:** 1 or 2
@@ -141,7 +140,7 @@ The original Apple II version was written in machine language[^ref-7] and was li
 | Date | Platform | Notes |
 |------|----------|-------|
 | 1983 (on sale by autumn; reviewed in Softalk, September 1983) | Apple II | Written by Ivan Strand[^ref-1]; reviewed in Softalk's September 1983 issue[^ref-23] and listed in its October 1983 buyer's guide[^ref-26] |
-| 1983 or 1984 (sources disagree) | Commodore 64 | Port credited to R.B. Stuart by Lemon64[^ref-4][^ref-12][^ref-14][^ref-3]; PixelatedArcade lists 1983[^ref-29] |
+| 1983 or 1984 (sources disagree) | Commodore 64 | Port credited to R.B. Stuart by Lemon64[^ref-4] and the Commodore Games Network[^ref-15], which both give 1984[^ref-4][^ref-15], as do Wikipedia and C64-Wiki[^ref-2][^ref-12]; GameFAQs and MobyGames give September 1983[^ref-14][^ref-3]; PixelatedArcade lists 1983[^ref-29] |
 
 **Preservation Notes:**
 A cracked Apple II version by 4am and san inc was archived on the Internet Archive in January 2017[^ref-25]. In 2018 the "woz-a-day" collection preserved an uncracked disk image (.woz, with an .a2r flux capture)[^ref-1].
@@ -150,7 +149,7 @@ A cracked Apple II version by 4am and san inc was archived on the Internet Archi
 
 The Commodore 64 version has some documented issues with different cracked releases. The version released by German Cracking Service has a broken highscore saver[^ref-12]. The Desperado (ASS) version from Gamebase64 has been verified to work correctly with no mistakes found and proper highscore saving functionality[^ref-12].
 
-Some users noted the controls as "slightly fiddly" and the gameplay "perhaps somewhat unfair here and there"[^ref-4]. The game's short length (completable in approximately 15 minutes) was seen as both a positive for casual play and a negative for those seeking longer experiences[^ref-6][^ref-14].
+Some users noted the controls as "slightly fiddly" and the gameplay "perhaps somewhat unfair here and there"[^ref-4]. Users report the game's length differently: one Glitchwave review calls it "easily beatable in 15 minutes"[^ref-6], while GameFAQs users rate its length at 2 hours[^ref-14].
 
 ### Easter Eggs and Trivia
 
@@ -178,7 +177,7 @@ The game has been preserved through multiple community efforts. 4am and san inc 
 
 ### Critical Perspective
 
-Apple Cider Spider represents an interesting footnote in Sierra On-Line's history, showcasing the company's range before they became synonymous with graphic adventure games. While King's Quest would launch in 1984 and define Sierra's future direction, titles like Apple Cider Spider demonstrate the experimental nature of the early home computer game market[^ref-3].
+Apple Cider Spider represents an interesting footnote in Sierra On-Line's history, showcasing the company's range before they became synonymous with graphic adventure games. Before they became famous for King's Quest, Sierra's titles like Apple Cider Spider demonstrate the experimental nature of the early home computer game market[^ref-3].
 
 The game's creative premise—controlling a spider through cider factory machinery—drew comment from several reviewers[^ref-4][^ref-12]. Softalk judged its three preset-path screens charming but limited for repeat play[^ref-23], and one Glitchwave user found it "short and sweet, and easily beatable in 15 minutes"[^ref-6]. The game stands as an example of the inventive hi-res games of the early 1980s, when programmers were still discovering what home computers could achieve and compensated for technical limitations with creative concepts[^ref-12].
 
@@ -223,7 +222,7 @@ Not currently sold by any digital store. A [GOG Dreamlist entry](https://www.gog
 
 [^ref-1]: [Internet Archive – Apple Cider Spider (woz-a-day)](https://archive.org/details/wozaday_Apple_Cider_Spider) – release date, developer, publisher, system requirements, preservation information
 [^ref-2]: [Wikipedia – Apple Cider Spider](https://en.wikipedia.org/wiki/Apple_Cider_Spider) – plot summary, game structure, screen descriptions
-[^ref-3]: [MobyGames – Apple Cider Spider](https://www.mobygames.com/game/9291/apple-cider-spider/) – critic score, developer info, user review, historical context; Moby Score 7.3 from 11 votes and C64 release date 1983-09 (read via the MobyGames API, 2026-10-27)
+[^ref-3]: [MobyGames – Apple Cider Spider](https://www.mobygames.com/game/9291/apple-cider-spider/) – critic score, developer info, user review, historical context; Moby Score 7.3 from 11 votes and C64 release date 1983-09
 [^ref-4]: [Lemon64 – Apple Cider Spider](https://www.lemon64.com/game/apple-cider-spider) – C64 credits, user ratings, community reviews
 [^ref-5]: [Apple User – January 1984 Review](https://www.everygamegoing.com/larticle/Apple-Cider-Spider-000/40706) – Cliff McKnight review, gameplay features, Mockingboard support
 [^ref-6]: [Glitchwave – Apple Cider Spider](https://glitchwave.com/game/apple-cider-spider/) – user rating, Clownboss review comparing to Donkey Kong
@@ -233,12 +232,12 @@ Not currently sold by any digital store. A [GOG Dreamlist entry](https://www.gog
 [^ref-12]: [C64-Wiki – Apple Cider Spider](https://www.c64-wiki.com/wiki/Apple_Cider_Spider) – user ratings, difficulty levels, version issues, user reviews
 [^ref-13]: [My Abandonware – Apple Cider Spider](https://www.myabandonware.com/game/apple-cider-spider-4i1) – user ratings, reviews, file sizes
 [^ref-14]: [GameFAQs – Apple Cider Spider](https://gamefaqs.gamespot.com/c64/564622-apple-cider-spider) – user ratings, developer attribution, length/difficulty ratings
-[^ref-15]: [Commodore Games Network](https://www.commodoregames.net/Commodore64/Apple-Cider-Spider-340.html) – PAL format, platform type
+[^ref-15]: [Commodore Games Network](https://www.commodoregames.net/Commodore64/Apple-Cider-Spider-340.html) – PAL format, platform type, C64 year (1984), developer R.B. Stuart
 [^ref-17]: [GOG Dreamlist – Apple Cider Spider](https://www.gog.com/dreamlist/game/apple-cider-spider-1983) – fan vote page for a re-release; not a store listing
 [^ref-18]: [Virtual Apple](http://www.virtualapple.org/appleciderspiderdisk.html) – Apple II/IIgs compatibility, disk format
 [^ref-19]: [Internet Archive – C64 Version](https://archive.org/details/Apple_Cider_Spider_1984_Sierra_Online) – C64 technical specs, file format
-[^ref-20]: [Wikidata – Apple Cider Spider](https://www.wikidata.org/wiki/Q4781143) – country of origin, genre classification
-[^ref-23]: [Softalk – September 1983](https://archive.org/details/softalkv4n01sep1983) – review of Apple Cider Spider by Ivan Strand ("there is only one way to go", $33.33); Mockingboard ad listing the game
+[^ref-20]: [Wikidata – Apple Cider Spider](https://www.wikidata.org/wiki/Q4781143) – country of origin, genre classification, platform
+[^ref-23]: [Softalk – September 1983](https://archive.org/details/softalkv4n01sep1983) – review of Apple Cider Spider by Ivan Strand ("there is only one way to go", $33.33); description of the hazards and webs; Mockingboard ad listing the game
 [^ref-24]: [Softalk – November 1983](https://archive.org/details/softalkv4n03nov1983) – buyer's guide entry ("Three preset levels ... $33.33. 9/83"; the 9/83 tag marks the Softalk issue that reviewed the game, not a release date); Sierra ad (floor-by-floor hazards: "slice smasher on the first floor", "the slicer on the second floor", "falling fruit on the third floor") with "ATARI • COM 64 • COLEC" format line; the ad also cites "hungry frogs, birds and wasps" and "a teddy-bear mode"
 [^ref-26]: [Softalk – October 1983](https://archive.org/details/softalkv4n02oct1983) – buyer's guide entry ("Good but limited hopping and dodging game. Three preset levels", $33.33); game also appears in a Sierra title list
 [^ref-27]: [Softalk – December 1983](https://archive.org/details/softalkv4n04dec1983) – "Stocking Stuffers" holiday gift guide: Apple Cider Spider at $34.95 with Sierra's blurb; the same issue's buyer's guide still lists it at $33.33
