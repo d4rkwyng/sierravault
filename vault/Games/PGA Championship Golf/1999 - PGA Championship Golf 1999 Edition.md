@@ -10,7 +10,7 @@ series: PGA Championship Golf
 engine: Custom (TrueSwing and TriClick swing models)
 protagonist: Custom Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: PGA Championship Golf 1999 Edition is a 1999 Windows golf simulation
   developed by Headgate Studios and published by Sierra Sports, the sequel to Front
   Page Sports Golf, with eight courses, the TrueSwing mouse swing, ReadyPlay and a
@@ -20,7 +20,7 @@ composer: [Chuck Barth]
 ---
 # PGA Championship Golf 1999 Edition
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -69,7 +69,7 @@ The eight courses are:[^ref-1]
 
 GameSpot noted that five of the real courses were carried over from Sierra's earlier golf game, and that Pasatiempo and Royal Birkdale were new.[^ref-9] Each real course opens with a short narrated introductory film.[^ref-8][^ref-13]
 
-Multiplayer supports hot seat, LAN and modem play. Internet play goes only through WON.net, Sierra's online gaming service, with no direct TCP/IP support.[^ref-1][^ref-3][^ref-5][^ref-9] On WON.net, the Sierra Sports Golf Association (SGA) ran organized online tours and tournaments.[^ref-17][^ref-18]
+Multiplayer supports hot seat, LAN and modem play. Internet play goes only through WON.net, Sierra's online gaming service, with no direct TCP/IP support.[^ref-1][^ref-3][^ref-5][^ref-9] MobyGames gives up to four players over LAN or modem, and up to 64 on WON.net.[^ref-1] On WON.net, the Sierra Sports Golf Association (SGA) ran organized online tours and tournaments.[^ref-17][^ref-18]
 
 ### Puzzles and Mechanics
 
