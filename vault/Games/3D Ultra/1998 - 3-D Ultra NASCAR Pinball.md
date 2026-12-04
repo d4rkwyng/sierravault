@@ -10,17 +10,17 @@ series: 3-D Ultra Pinball
 engine: 3-D Ultra Pinball engine (improved; up to 800x600, 256 colors)
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: "2026-12-01"
+last_updated: "2026-12-04"
 description: '3-D Ultra NASCAR Pinball is a virtual pinball game that combines two
   of America''s favorite pastimes: energetic pinball and high-speed car racing. Released
   in late 1998 by Dynamix and Sierra Attractions, it is the fourth game in the 3-D
   Ultra Pinball series.'
 tags: [1990s, 3-d-ultra-pinball, dynamix, sierra]
-last_modified: 2026-11-12T08:50:00-07:00
+last_modified: 2026-12-04T12:00:00-07:00
 ---
 # 3-D Ultra NASCAR Pinball
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -55,7 +55,7 @@ The Pitstop table introduces the element of racing strategy: if the player shoot
 
 3-D Ultra NASCAR Pinball employs landscape-shaped pinball tables, where some of the action occurs to the right and left of the main play area rather than in the traditional vertical layout[^ref-23]. The game features standard virtual pinball controls with flipper buttons and a plunger to launch the ball into play[^ref-31]. Players can nudge the table to influence ball trajectory, though nudging too hard triggers a voice comment: "Hey, take it easy, it's only pinball!"[^ref-23]. MacHome's review of the Macintosh version adds that players can customize the flipper, plunger and table-nudge controls, choose "easy" or "hard" play options, and consult a context-sensitive online manual[^ref-33].
 
-The interface includes flashing crosshairs that light up the next target, a helpful feature for players unfamiliar with pinball strategy that can be toggled off by more experienced players[^ref-23]. The game runs at up to 800x600 pixels in 256 colors using the Windows palette[^ref-23][^ref-10]; IGN allowed that the resolution had "been improved this time around"[^ref-10], though IGN noted that the series as a whole failed to employ basic techniques such as scrolling the screen[^ref-10].
+The interface includes flashing crosshairs that light up the next target, a helpful feature for players unfamiliar with pinball strategy that can be toggled off by more experienced players[^ref-23]. The game runs at up to 800x600 pixels in 256 colors using the Windows palette[^ref-23]; IGN allowed that the resolution had "been improved this time around"[^ref-10], though IGN noted that the series as a whole failed to employ basic techniques such as scrolling the screen[^ref-10].
 
 ### Structure and Progression
 
@@ -79,7 +79,7 @@ Sierra's InterAction article describes four race events held at Bristol Motor Sp
 
 3-D Ultra NASCAR Pinball received mixed reviews upon release, with scores ranging from harsh criticism to moderate approval. IGN gave the game a notably low 3 out of 10, with reviewer Jason Bates calling it "a barebones pinball game with a bankable license" that delivers "the logos of NASCAR, its drivers and its corporate sponsors, but nothing of its striving and thunder"[^ref-10]. Bates said Sierra's pinball series as a whole "is known for its mushy physics, flat presentation, fuzzy detail," and concluded of this game, "It's certainly not worth $20, or your attention"[^ref-10].
 
-Computer Gaming World offered a more moderate assessment with a 3 out of 5 score in its April 1999 issue, where Gordon Goble concluded that "as a short-term novelty, it's reasonable entertainment"[^ref-29]. PC Gamer US rated the game 65 out of 100[^ref-3][^ref-24], while Gamezilla! gave it 79%[^ref-24]. Gamezilla's Suzanne Houghton wrote that "3-D Ultra NASCAR Pinball is a good, solidly-constructed game that is fun to play," adding, "It doesn't break any significant ground in the gaming world, but it is entertaining"[^ref-23]. Happy Puppy's Pablo Garcia awarded a middling 5 out of 10 in his February 10, 1999 review[^ref-28]. In Germany, Power Play's January 1999 review of the game under its European title, *3D Ultra Pinball: Turbo Racing*, scored it 39% solo and 42% multiplayer and judged that "Die Tische sind furchtbar mager, das Gameplay entsprechend fad" ("the tables are terribly thin, the gameplay correspondingly dull")[^ref-32]. MacHome's Art Jones reviewed the Macintosh version in July 1999 and wrote that it "is as addictive as the arcade versions and requires the same kind of dexterity and concentration to score points"[^ref-33].
+Computer Gaming World offered a more moderate assessment with a 3 out of 5 score in its April 1999 issue, where Gordon Goble concluded that "as a short-term novelty, it's reasonable entertainment"[^ref-29]. PC Gamer US rated the game 65 out of 100[^ref-3][^ref-24], while Gamezilla! gave it 79%[^ref-24]. Gamezilla's Suzanne Houghton wrote that "3-D Ultra NASCAR Pinball is a good, solidly-constructed game that is fun to play," adding, "It doesn't break any significant ground in the gaming world, but it is entertaining"[^ref-23]. Happy Puppy's Pablo Garcia awarded a middling 5 out of 10 in a review dated 02/10/1999 on the page[^ref-28]. In Germany, Power Play's January 1999 review of the game under its European title, *3D Ultra Pinball: Turbo Racing*, scored it 39% solo and 42% multiplayer and judged that "Die Tische sind furchtbar mager, das Gameplay entsprechend fad" ("the tables are terribly thin, the gameplay correspondingly dull")[^ref-32]. MacHome's Art Jones reviewed the Macintosh version in July 1999 and wrote that it "is as addictive as the arcade versions and requires the same kind of dexterity and concentration to score points"[^ref-33].
 
 GameOver provided a 70% score, with reviewer cyrus expressing pleasant surprise: "You can only imagine my surprise when I found Nascar Pinball by Sierra to be an enjoyable experience," though he noted significant concerns about difficulty, stating "this game is way too easy. I was able to win the championship on my first try and I am not a pinball wizard by any means"[^ref-9]. In the Chicago Tribune on December 3, 1998, Kraig Kujawa gave the game two stars overall, writing that it "does a great job of presenting the sport by implementing the various stages of race day" but that "only die-hard NASCAR fans will enjoy NASCAR Pinball"[^ref-30].
 
@@ -87,7 +87,7 @@ GameOver provided a 70% score, with reviewer cyrus expressing pleasant surprise:
 
 The Collection Chamber ranks 3-D Ultra NASCAR Pinball last in the 3-D Ultra Pinball series. Its retrospective declared that "NASCAR Pinball (aka Turbo Racing) crosses the finish line at last place in the 3D Ultra race," criticizing that "the problem with this set up is that it offers the least amount of variety in any entry to the series"[^ref-8]. The Daily Downforce described it as "basically just pinball with a NASCAR skin, but it's an interesting novelty to say the least"[^ref-11].
 
-Despite critical reservations, the game has found appreciation among nostalgic players. User reviews on My Abandonware average 4.84 out of 5 from 19 votes[^ref-12], with one commenter noting "this brings back over 50 years of memories"[^ref-12]. Amazon India shows a 4.4 out of 5 customer rating based on only five ratings[^ref-6], and individual experiences varied widely—one fan described it as "Nice computer pinball game, not great but nice" while another pinball enthusiast found it offered "little challenge" with "the same movements for the ball over and over again"[^ref-6].
+Despite critical reservations, the small number of user ratings online is favorable. User reviews on My Abandonware average 4.84 out of 5 from 19 votes[^ref-12], with one commenter noting "this brings back over 50 years of memories"[^ref-12]. Amazon India shows a 4.4 out of 5 customer rating based on only five ratings[^ref-6], and individual experiences varied widely—one fan described it as "Nice computer pinball game, not great but nice" while another pinball enthusiast found it offered "little challenge" with "the same movements for the ball over and over again"[^ref-6].
 
 **Critic Scores:**
 - **IGN:** 3/10[^ref-10]
@@ -120,7 +120,7 @@ IGN's reviewer noted the game uses the Windows palette, with a full installation
 
 ### Technical Achievements
 
-The improved engine raised the resolution to 800x600[^ref-2][^ref-10], and the pit crew was animated with motion capture[^ref-3]. The landscape-oriented table design differentiated the game from traditional vertical pinball layouts[^ref-23], though critics like IGN's Jason Bates felt the technical execution fell short, calling the game's physics and graphics "so dated"[^ref-10].
+The improved engine raised the resolution to 800x600[^ref-2][^ref-23], and the pit crew was animated with motion capture[^ref-3]. The landscape-oriented table design differentiated the game from traditional vertical pinball layouts[^ref-23], though critics like IGN's Jason Bates felt the technical execution fell short, calling the game's physics and graphics "so dated"[^ref-10].
 
 ### Technical Specifications
 
@@ -147,7 +147,7 @@ The game has been reported to have some compatibility challenges with modern sys
 
 - **Nudge Warning:** When players nudge the table too hard, a voice comments: "Hey, take it easy, it's only pinball!"[^ref-23]
 - **Missing Driver:** Jeff Gordon was absent from the playable driver roster, an omission GameOver's reviewer found odd[^ref-9]
-- **Table Deception:** The game's packaging claimed 12 tables, but the actual game contains only three tables with four background variations each[^ref-8]
+- **Table count:** The packaging claimed 12 tables; Collection Chamber notes the game has three table layouts with four background variations each[^ref-8]
 
 ## Legacy
 
@@ -168,7 +168,7 @@ The game was included in several compilations[^ref-13][^ref-19]:
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold on GOG or Steam (as of November 2026).
+- Not currently sold on GOG or Steam (as of December 2026).
 
 **Download / Preservation**
 - [MobyGames](https://www.mobygames.com/game/4085/3-d-ultra-nascar-pinball/)
@@ -217,10 +217,10 @@ The game was included in several compilations[^ref-13][^ref-19]:
 [^ref-25]: [IGN – News Briefs, December 1, 1998 (Wayback Machine)](https://web.archive.org/web/19990827040311/http://pc.ign.com/news/5920.html) – "Sierra has released 3-D Ultra NASCAR Pinball"; list price just under $30
 [^ref-26]: [Academy of Interactive Arts & Sciences – Second Interactive Achievement Awards PC finalists (Wayback Machine)](https://web.archive.org/web/19991104003923/http://www.interactive.org/iaa/finalists_pc.html) – Family Title of the Year finalist
 [^ref-27]: [MobyGames – 3-D Ultra NASCAR Pinball releases](https://www.mobygames.com/game/4085/3-d-ultra-nascar-pinball/releases/) – Macintosh: Feb 1999, United States; Windows: 1998 (United States, Germany, United Kingdom)
-[^ref-28]: [Happy Puppy – 3D Ultra NASCAR Pinball review by Pablo Garcia (Wayback Machine)](https://web.archive.org/web/20001119004100/http://www.happypuppy.com/win/reviews/3dultrapin1.html) – review dated 02/10/1999 (Happy Puppy dates are month first), score 5/10
+[^ref-28]: [Happy Puppy – 3D Ultra NASCAR Pinball review by Pablo Garcia (Wayback Machine)](https://web.archive.org/web/20001119004100/http://www.happypuppy.com/win/reviews/3dultrapin1.html) – review dated 02/10/1999, score 5/10
 [^ref-29]: [Computer Gaming World #177, April 1999, p. 174 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_177/page/n177/mode/2up) – Gordon Goble's review, 3 of 5 stars, price $29.95
 [^ref-30]: [Chicago Tribune, December 3, 1998 – "DVD game flops; NASCAR runs out of gas" by Kraig Kujawa (Newspapers.com clipping)](https://www.newspapers.com/article/chicago-tribune/108804715/) – NASCAR Pinball (Windows, $30), overall two stars; quotes on race day and die-hard fans
 [^ref-31]: [InterAction Magazine, Holiday 1998 – "NASCAR turns, tilts and flips the tables" by Candi Strecker (Internet Archive)](https://archive.org/details/InterAction_Magazine_Holiday_1998_1998_Sierra_On-Line_US) – Sierra's own magazine: Kyle Miller quote, 1-4 players, four tracks, ten Special Events, Winner's Circle, motion-capture pit crew claim, $29.95, order #70489
-[^ref-32]: [Power Play, January 1999 (Internet Archive)](https://archive.org/details/powerplaymagazine-1999-01) – German review of *3D Ultra Pinball: Turbo Racing*: SOLO 39% / MULTI 42%, graphics 56%, sound 52%, about 50 DM
+[^ref-32]: [Power Play, January 1999 (Internet Archive)](https://archive.org/details/powerplaymagazine-1999-01) – German review of *3D Ultra Pinball: Turbo Racing*: SOLO 39% / MULTI 42%, about 50 DM
 [^ref-33]: [MacHome Journal – 3D Ultra NASCAR Pinball review by Art Jones, July 1999 (Wayback Machine)](https://web.archive.org/web/20001010185613/http://database.machome.com/action.lasso?-database=reviews&-layout=search&-response=/reviews/detail.html&-recid=33923&-search) – Macintosh review, $20, three venues named, Input Sprockets support
 [^ref-34]: [GRY-Online.pl – 3D Ultra NASCAR Pinball / Turbo Racing](https://www.gry-online.pl/gry/3d-ultra-nascar-pinball/) – PC release date listed as September 30, 1998 ("30 września 1998"); European title Turbo Racing
