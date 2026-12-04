@@ -7,12 +7,12 @@ first_release: 1991
 last_release: 1995
 total_games: 3
 genre: "MMO / Online Gaming Platform"
-last_updated: "2026-11-12"
+last_updated: "2026-12-04"
 ---
 
 # Sierra Network / ImagiNation Network Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -31,7 +31,7 @@ The vault catalogs the three TSN/INN role-playing games — *The Shadow of Yserb
 | 1990 | Testing announced | On October 31, 1990, Sierra announces it has begun testing; Sierra later cited 1,000 users in the Los Angeles area[^ref-4][^ref-21] |
 | 1991 | TSN launches | Announced May 6, 1991 as a wholly-owned Sierra subsidiary; opens in California first, after testing with about 800 players[^ref-2][^ref-4] |
 | 1992 | [[1991 - The Shadow of Yserbius\|Shadow of Yserbius]] launches | First of three graphical MUDs (Ybarra Productions / Sierra On-Line); debuts online as the first game in MedievaLand, which Sierra's Fall 1992 magazine calls "the newest area on TSN" (Wikipedia gives 1991)[^ref-7][^ref-19] |
-| 1993 | [[1993 - Fates of Twinion\|Fates of Twinion]] launches | Yserbius sequel[^ref-7] |
+| 1993 | [[1993 - Fates of Twinion\|Fates of Twinion]] launches | Yserbius follow-up on the same engine[^ref-7][^ref-25] |
 | 1993 | AT&T investment | AT&T and General Atlantic Partners each buy 20%; service renamed The ImagiNation Network[^ref-3][^ref-4] |
 | 1994 | AT&T buyout | AT&T buys the remaining shares for $40 million (November 15)[^ref-4] |
 | 1995 | [[1995 - The Ruins of Cawdor\|The Ruins of Cawdor]] launches | Third MUD, same engine, plot based on *Macbeth*[^ref-7][^ref-15] |
@@ -49,7 +49,7 @@ The centerpiece of MedievaLand, which Jimmy Maher describes as "a more limited b
 
 ### [[1993 - Fates of Twinion|Fates of Twinion]] (1993)
 
-The sequel/add-on to Yserbius, using the same engine. MobyGames' entry describes a solo version of the sequel/add-on, noting that by then the network "had become known as the Imagination Network."[^ref-8] Sierra's Summer 1993 magazine says the boxed *Shadow of Yserbius* set "also comes with The Fates of Twinion," which it calls "another on-line adventure in the tradition of Yserbius."[^ref-20]
+A follow-up to Yserbius, using the same engine. MobyGames calls its solo version "the sequel/add-on" and notes that by then the network "had become known as the Imagination Network."[^ref-8] *Computer Gaming World* (February 1994) judged it "not so much a sequel to Yserbius as a parallel game", finding "no plot relation between the two".[^ref-25] Sierra's Summer 1993 magazine says the boxed *Shadow of Yserbius* set "also comes with The Fates of Twinion," which it calls "another on-line adventure in the tradition of Yserbius."[^ref-20]
 
 ### [[1995 - The Ruins of Cawdor|The Ruins of Cawdor]] (1995)
 
@@ -91,10 +91,10 @@ The sources point to a few causes. The service was expensive to run and unreliab
 
 TSN/INN's historical importance is twofold:
 
-1. **As MMO progenitor** — *Yserbius* and its sequels were early commercial graphical multiplayer CRPGs, launched years before *Ultima Online* (1997) and *EverQuest* (1999), on a network Wikipedia describes as a "land-based" precursor to MMORPGs.[^ref-4][^ref-13]
+1. **As MMO progenitor** — *Yserbius* and its sequels were early commercial graphical multiplayer CRPGs, on a network Wikipedia describes as a "land-based" precursor to MMORPGs.[^ref-4][^ref-13]
 2. **As Sierra's first online-gaming venture** — Sierra announced TSN as a wholly-owned subsidiary and planned for nationwide reach within a year of launch.[^ref-4]
 
-The platform has been revived by fans more than once. In late 2007 the ImagiNation Revival Project brought the network back using the original client software under DOSBox, with *Yserbius* playable online again until the server was shut down in early 2016.[^ref-7] PC Gamer's Richard Cobbett notes later revival efforts, now the INN Barn Project.[^ref-14] The INN Barn site describes it as an ImagiNation Network host re-creation with a proxy that supports client version 2.4 from 1995, running since May 2019 and created by James "Jim" Leiterman.[^ref-23] *MedievaLands* is a full remake of *Yserbius* and *Twinion* for modern Windows and macOS.[^ref-7][^ref-18]
+The platform has been revived by fans more than once. In late 2007 the ImagiNation Revival Project brought the network back using the original client software under DOSBox, with *Yserbius* playable online again; Wikipedia, without citing a source, says the server was shut down in early 2016.[^ref-7] PC Gamer's Richard Cobbett notes later revival efforts, now the INN Barn Project.[^ref-14] The INN Barn site describes it as an ImagiNation Network host re-creation with a proxy that supports client version 2.4 from 1995, running since May 2019 and created by James "Jim" Leiterman.[^ref-23] *MedievaLands* is a full remake of *Yserbius* and *Twinion* for modern Windows and macOS.[^ref-7][^ref-18]
 
 ## Setting
 
@@ -147,3 +147,4 @@ TSN presented itself as a "cyberspace theme park,"[^ref-1] divided into themed a
 [^ref-22]: [Computer Gaming World #95 (June 1992)](https://archive.org/details/Computer_Gaming_World_Issue_95) — "Sierra has finally launched their long-anticipated multi-player Red Baron on The Sierra Network"
 [^ref-23]: [INN Barn — Home](https://www.innbarn.com) — "An ImagiNation Network host re-creation w/proxy, which supports the client version 2.4 from 1995"; "running since May of 2019"; created by James "Jim" Leiterman
 [^ref-24]: [The Realm Online — Cross-Platform Client & Launcher Beta Release](https://www.realmserver.com/post/cross-platform-client-launcher-beta-release) — Posted 2026-11-10; "now available in BETA for macOS and Linux"
+[^ref-25]: [Computer Gaming World #115 (February 1994), pp. 144–146](https://archive.org/details/Computer_Gaming_World_Issue_115/page/n143) — Bernie Yee: Twinion is "not so much a sequel to Yserbius as a parallel game. There appears to be no plot relation between the two"
