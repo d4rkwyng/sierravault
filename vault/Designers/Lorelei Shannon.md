@@ -4,12 +4,12 @@ type: designer
 birth_year: null
 death_year: null
 notable_games: ["Phantasmagoria: A Puzzle of Flesh", "King's Quest VII: The Princeless Bride", "Pepper's Adventures in Time"]
-companies: ["Sierra On-Line", "Seagull Scientific"]
-last_updated: '2026-11-12'
+companies: ["Sierra On-Line"]
+last_updated: '2026-12-04'
 ---
 # Lorelei Shannon
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -21,7 +21,7 @@ Lorelei Shannon is a game designer and writer who co-designed [[1994 - King's Qu
 
 Before Sierra, Shannon did writing and editing at Flying Buffalo in Arizona.[^ref-12] After moving to Oakhurst, she was hired as a writer for Sierra's in-house magazine, *InterAction*: "I worked on the magazine for close to a year. It was a lot of fun—I spent a lot of time playing games and writing about them. Then a spot on the design team opened up."[^ref-12] She is listed among the magazine's contributors in the Fall 1991 issue.[^ref-25] MobyGames also lists her under Special Thanks on Tunnels & Trolls: Crusaders of Khazan (1990).[^ref-3]
 
-### Sierra Years (from 1991)
+### Sierra Years
 
 On the design team she began by writing dialog: "I started out just writing dialog for various games, including Police Quest and Dagger of Amon Ra."[^ref-12] MobyGames credits her with additional written material on [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]] (1992), where she also voiced Stinky, and on the VGA remake of Police Quest (1992), and with technical documentation for Quest for Glory III.[^ref-3] Of Dagger she said: "I mostly just wrote dialog for Dagger of Amon Ra. The game designer on that project was Bruce Balfour."[^ref-12] The credits of the [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI: Heir Today, Gone Tomorrow]] (1992) hint book list her as Hintbook Writer, with Mark Empey as Hintbook Designer.[^ref-39]
 
@@ -31,9 +31,9 @@ Shannon moved to Seattle just after completing her work on Pepper's, and Sierra 
 
 "After successfully co-designing the game, I was given my own project, Phantasmagoria 2," she said.[^ref-12] MobyGames credits her as "Game Designer and Screenwriter" on [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria: A Puzzle of Flesh]] (1996), as well as documentation author and "Rat Wrangler."[^ref-3] In a Fall 1996 InterAction piece she introduced herself: "Hi. I'm Lorelei, the designer of Phantasmagoria: A Puzzle of Flesh."[^ref-30]
 
-### Later Career
+### Post-Sierra Career
 
-Shannon has published horror and dark fantasy fiction and non-fiction (see Bibliography).[^ref-1][^ref-24] She has also worked as a technical writer and editor; her LinkedIn profile describes her as "a seasoned technical content specialist with over 15 years of experience in the industry," and a colleague's recommendation there places her on the technical documentation team at Seagull Scientific.[^ref-5] Asked in 2011 whether FMV had been dismissed too early, she said: "Yes, I think FMV was dismissed much too early. I think it could still make a comeback."[^ref-12]
+Shannon has published horror and dark fantasy fiction and non-fiction (see Bibliography).[^ref-1][^ref-24] She has also worked as a technical writer and editor; her LinkedIn profile describes her as "a seasoned technical content specialist with over 15 years of experience in the industry."[^ref-5] Asked in 2011 whether FMV had been dismissed too early, she said: "Yes, I think FMV was dismissed much too early. I think it could still make a comeback."[^ref-12]
 
 ## Notable Works
 
@@ -101,7 +101,7 @@ Books with Shannon as author or co-author, per Open Library and ISFDB:[^ref-24][
 
 [^ref-1]: [Amazon Author Biography](https://www.amazon.com/Lorelei-Shannon/e/B001JP8HYQ) — Author bio: born in the Arizona desert, the praying mantis, "banned from three countries and Sears stores everywhere", interests
 [^ref-3]: [MobyGames Credits](https://www.mobygames.com/person/4547/lorelei-shannon/credits/) — 37 credits on 14 games (dossier copy): Dagger, PQ1 VGA, QFG III, GK1, Pepper's, PQ4, KQ VII, Phantasmagoria 2; Special Thanks on Tunnels & Trolls: Crusaders of Khazan (1990)
-[^ref-5]: [LinkedIn Profile](https://www.linkedin.com/in/lorelei-shannon-1858835/) — "A seasoned technical content specialist with over 15 years of experience"; colleague recommendation from the Seagull Scientific documentation team
+[^ref-5]: [LinkedIn Profile](https://www.linkedin.com/in/lorelei-shannon-1858835/) — "A seasoned technical content specialist with over 15 years of experience"
 [^ref-8]: [The Adventure Gamer – Game 136: Pepper's Adventures in Time (2024)](https://advgamer.blogspot.com/2024/05/game-136-peppers-adventures-in-time.html) — Pepper's "was the first bigger job at Sierra" for Shannon
 [^ref-11]: [Only Solitaire – Game Review: Phantasmagoria: A Puzzle of Flesh](https://onlysolitaire.substack.com/p/game-review-phantasmagoria-a-puzzle) — Reviewer on her dialogue: "behaving like real people in a real environment"
 [^ref-12]: [Adventure-Treff Interview with Lorelei Shannon (2011)](https://www.adventure-treff.de/interviews/11802-lorelei-shannon) — Flying Buffalo, InterAction, dialog for PQ and Dagger, Pepper's, KQ VII co-design and voice direction, Phantasmagoria 2, FMV
