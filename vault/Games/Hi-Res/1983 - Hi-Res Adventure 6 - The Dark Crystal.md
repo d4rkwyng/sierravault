@@ -10,7 +10,7 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: Jen
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: 'Roberta Williams'' 1983 graphic adventure adaptation of Jim Henson''s film
   The Dark Crystal, the sixth and final Hi-Res Adventure, made with art direction
   from Henson Associates.'
@@ -18,11 +18,11 @@ tags: [1980s, adventure, hi-res-adventure, roberta-williams, sierra]
 ---
 # Hi-Res Adventure #6: The Dark Crystal
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
-Hi-Res Adventure #6: The Dark Crystal is a 1983 graphic adventure by Sierra On-Line, designed by Roberta Williams and based on Jim Henson's 1982 fantasy film[^ref-2][^ref-11]. The game missed the 1982 Christmas season: it was previewed at the American Toy Fair in February 1983 and appears to have reached shelves soon after[^ref-4], and Creative Computing covered it alongside the film in its March 1983 issue[^ref-40]. As Williams said in a 1982 TV interview, "it follows the storyline of the Dark Crystal really really close"[^ref-4].
+Hi-Res Adventure #6: The Dark Crystal is a 1983 graphic adventure by Sierra On-Line, designed by Roberta Williams and based on Jim Henson's 1982 fantasy film[^ref-2][^ref-11]. The game missed the 1982 Christmas season: it was previewed at the American Toy Fair in February 1983 and appears to have reached shelves soon after[^ref-4], and Creative Computing covered it alongside the film in its March 1983 issue[^ref-40]. Softalk's bestseller chart for March 1983 shows it as the only new entertainment product in the Apple Top Thirty, at number 29[^ref-46]. As Williams said in a 1982 TV interview, "it follows the storyline of the Dark Crystal really really close"[^ref-4].
 
 Creative Computing called it "the first computer adventure to be based on a feature film"[^ref-40], and Hi-Res magazine described it as Sierra's "first motion picture tie-in"[^ref-41]. It was not the first licensed movie game overall (Raiders of the Lost Ark and E.T. for the Atari 2600 came out in 1982), but, as Jason Dyer notes, it was the first on a platform where the player could follow a film's plot step by step[^ref-4]. Henson Associates supplied art direction, character sheets and extensive backstory material[^ref-4]. Hardcore Gaming 101's 2021 retrospective concluded: "Games based on movies often have a wretched reputation. By this metric, The Dark Crystal does better than most"[^ref-5].
 
@@ -75,18 +75,21 @@ The ending asks the player to choose between saving Kira and healing the Crystal
 
 ### Contemporary Reviews
 
-Contemporary reviews were mixed. UVList collects four external scored reviews, with an average of 65.3% and a median of 66.5%[^ref-12].
+Contemporary reviews were mixed to positive. UVList collects five scored external reviews, with an average of 72.2% and a median of 83%[^ref-12].
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | The Book of Atari Software (1984) | A- | "The plot is exceptional"[^ref-13] |
 | Personal Computer News (UK, 1983 / 1984) | 9/20; 10/20 | Two reviews listed by UVList[^ref-12] |
+| Micro 7 (France, May 1983) | Unscored | Listed by UVList[^ref-12] |
 | Micro 7 (France, Jan 1985) | 5/6 | Listed by UVList[^ref-12] |
 | Tilt (France, Jan 1985) | 5/6 | Listed by UVList[^ref-12] |
+| Jeux & Strategie Hors-Serie 3 (France, 1986) | 5/5 | Listed by UVList[^ref-12] |
+| Softalk (April 1983) | Unscored | "Actually better as a computer adventure than as a movie"[^ref-45] |
 | Softline (May–June 1983) | Unscored | Graphics make the game "delightful"[^ref-42] |
 | Hi-Res (March 1984) | Unscored | Negative review of the Atari version[^ref-41] |
 
-Softline opened its review with "In a way, it's better than the movie," arguing that "the thin story that failed to serve the movie well is comparatively top-drawer material in the game." It praised Jim Mahon's "sketch-type painterly style that gives greater depth and more variation to the scenes than most other adventures have achieved"[^ref-42].
+Softalk's April 1983 review called the game "immense, occupying four disk sides" and said that "Dark Crystal is actually better as a computer adventure than as a movie"[^ref-45]. Softline opened its review with "In a way, it's better than the movie," arguing that "the thin story that failed to serve the movie well is comparatively top-drawer material in the game." It praised Jim Mahon's "sketch-type painterly style that gives greater depth and more variation to the scenes than most other adventures have achieved"[^ref-42].
 
 Mark S. Murley of Hi-Res was harsher about the Atari version: "If the narrowness of the game and the disk-swapping problem were the only negative aspects of The Dark Crystal, then I might be tempted to at least recommend it, however, to novice Adventurers. The graphics themselves are a little lackluster, and the color is not the best"[^ref-41].
 
@@ -104,15 +107,15 @@ In the 1982 TV interview, Roberta Williams said of Henson Associates: "Their art
 
 ### Production
 
-Creative Computing reported that "The Dark Crystal project took her a little over a month." Williams told the magazine, "It was easier because the map was mostly already there, though we've added some surprises"[^ref-40]. In another interview she described the art pipeline: "Jim Mahon, the art director at Henson Associates, sketches each page of the action and sends it to me. My people translate the sketches onto the Apple with graphics tablets"[^ref-4]. MobyGames credits Mahon as graphics director, Carl Potts, Michelle Prichard and Greg Rowland as graphic artists, and Ken Williams and Chris Iden with program development[^ref-39].
+Creative Computing reported that "The Dark Crystal project took her a little over a month." Williams told the magazine, "It was easier because the map was mostly already there, though we've added some surprises"[^ref-40]. In another interview she described the art pipeline: "Jim Mahon, the art director at Henson Associates, sketches each page of the action and sends it to me. My people translate the sketches onto the Apple with graphics tablets"[^ref-4]. MobyGames credits Mahon as graphics director, Carl Potts, Michelle Prichard and Greg Rowland as graphic artists, and Ken Williams and Chris Iden with program development[^ref-39]. Softalk reported that each panel was drawn on paper by Mahon and then transcribed to the Apple by Sierra "via graphic tablets," and that "every aspect of the story and graphics was personally approved by Jim Henson to ensure authenticity"[^ref-45].
 
 Cerf called the result "interactive fiction"[^ref-4]. Ken Williams told Creative Computing that Sierra intended the game "to be available for the Apple, Atari, IBM, and Commodore 64 machines"[^ref-40]. MobyGames, however, lists no IBM PC or Commodore 64 release[^ref-7].
 
 ### Technical Notes
 
-Wikipedia and Bevilacqua, both drawing on MobyGames' cover data, describe it as the first Hi-Res Adventure released directly under the SierraVenture label[^ref-11][^ref-2]. The Atari 8-bit port is credited to Yosemite Software Products, with Chris Iden as programmer[^ref-7][^ref-13]. Hi-Res noted that copy protection was light: "Sierra has eschewed any sort of copy protection for all but Side A," so players could back up the data disks[^ref-41].
+Wikipedia (citing MobyGames cover art) and Bevilacqua both describe it as the first Hi-Res Adventure released directly under the SierraVenture label[^ref-11][^ref-2]. The manual's back page reads "SIERRAVENTURE and HI-RES ADVENTURE are trademarks of Sierra On-Line, Inc."[^ref-44] The Atari 8-bit port is credited to Yosemite Software Products, with Chris Iden as programmer[^ref-7][^ref-13]. Hi-Res noted that copy protection was light: "Sierra has eschewed any sort of copy protection for all but Side A," so players could back up the data disks[^ref-41].
 
-The official manual (stock number DCD-001) lists the Apple II requirements as an Apple II or II+ with 48K, a disk drive and a monitor, colour for the best effect, and states that "Side A of Disk 1 is copy-protected. Side B of Disk 1 and both sides of Disk 2 are not"[^ref-44]. It credits Mary Ann Horstmeyer (Henson Associates) and Roberta Williams (Sierra) as project managers, and describes the game as produced by Sierra On-Line "in Great Conjunction with the Muppet Labs Division of Henson Associates, Inc., and Christopher Cerf Associates, Inc."[^ref-44] The instruction manual is credited to Doug van Aman and John Williams, and Aughra's Song to Professor J.J. Llewellyn, an abridged excerpt from The World of the Dark Crystal (Alfred A. Knopf)[^ref-44]. The manual states that the game is based on the film produced by Jim Henson and Gary Kurtz and directed by Jim Henson and Frank Oz, with story by Jim Henson, screenplay by David Odell and conceptual design by Brian Froud, and carries a "Copyright © 1982 by Henson Associates, Inc." notice[^ref-44].
+The official manual (stock number DCD-001) lists the Apple II requirements as an Apple II or II+ with 48K, a disk drive and a monitor, colour for the best effect, and states that "Side A of Disk 1 is copy-protected. Side B of Disk 1 and both sides of Disk 2 are not"[^ref-44]. It credits Mary Ann Horstmeyer (Henson Associates) and Roberta Williams (Sierra) as project managers, and describes the game as produced by Sierra On-Line "in Great Conjunction with the Muppet Labs Division of Henson Associates, Inc., and Christopher Cerf Associates, Inc."[^ref-44] The instruction manual is credited to Doug van Aman and John Williams, and Aughra's Song to Professor J.J. Llewellyn, an abridged excerpt from The World of the Dark Crystal (Alfred A. Knopf)[^ref-44][^ref-39]. The manual states that the game is based on the film produced by Jim Henson and Gary Kurtz and directed by Jim Henson and Frank Oz, with story by Jim Henson, screenplay by David Odell and conceptual design by Brian Froud, and carries a "Copyright © 1982 by Henson Associates, Inc." notice, with "Copyright © 1983 by Henson Associates, Inc." on the back page[^ref-44].
 
 According to MobyGames, the Apple II and Atari 8-bit editions contain the same adventure and differ mainly in palette, screen layout and visual presentation. The Japanese versions were localized and published by StarCraft[^ref-7].
 
@@ -179,7 +182,7 @@ The Jim Henson Company hosts a free official re-creation of the game on the Dark
 [^ref-9]: [Dark Crystal Wiki - The Dark Crystal (computer game)](https://darkcrystal.fandom.com/wiki/The_Dark_Crystal_%28computer_game%29) – official product description; Kira and Fizzgig
 [^ref-10]: [GameFAQs - The Dark Crystal walkthrough](https://gamefaqs.gamespot.com/appleii/564085-the-dark-crystal/faqs/1542) – walkthrough by Spy, under 'The Elven Adventurer' header: no-score note, movie hint, ending
 [^ref-11]: [Wikipedia - The Dark Crystal (video game)](https://en.wikipedia.org/wiki/The_Dark_Crystal_%28video_game%29) – SierraVenture label, Gelfling Adventure (1984)
-[^ref-12]: [UVList - Hi-Res Adventure #6: The Dark Crystal](https://www.uvlist.net/game-154099-Hi+Res+Adventure+6+The+Dark+Crystal) – external review scores (average 65.3%, median 66.5%), single player, keyboard
+[^ref-12]: [UVList - Hi-Res Adventure #6: The Dark Crystal](https://www.uvlist.net/game-154099-Hi+Res+Adventure+6+The+Dark+Crystal) – external review scores (average 72.2%, median 83%), single player, keyboard
 [^ref-13]: [Atarimania - Hi-Res Adventure #6: The Dark Crystal](https://www.atarimania.com/game-atari-400-800-xl-xe-hi-res-adventure-6-the-dark-crystal_2468.html) – Atari 8-bit entry; programmer Chris Iden; reprints The Book of Atari Software (1984) review, rated A-
 [^ref-14]: [MyAbandonware - Hi-Res Adventure #6: The Dark Crystal](https://www.myabandonware.com/game/hi-res-adventure-6-the-dark-crystal-7nz) – user rating 5/5 (9 votes)
 [^ref-16]: [Glitchwave - The Dark Crystal](https://glitchwave.com/game/the-dark-crystal/) – Apple II release on 2x 5.25" floppy
@@ -193,3 +196,5 @@ The Jim Henson Company hosts a free official re-creation of the game on the Dark
 [^ref-42]: [Softline, May–June 1983 (Internet Archive)](https://archive.org/details/Softline_1983_05_06) – review: "In a way, it's better than the movie"; Jim Mahon's graphics; "delightful"
 [^ref-43]: [The Dark Crystal (official site) - Play, archived July 2013](http://web.archive.org/web/20130721162232/http://www.darkcrystal.com/play/) – "We invite you to play our re-creation of The Dark Crystal computer game"; © 2013 The Jim Henson Company
 [^ref-44]: [The Dark Crystal (official site) - Computer Game Instruction Manual (PDF)](https://www.darkcrystal.com/game-assets/DarkCrystalManual.pdf) – Apple II/II+ with 48K; Disk 1 Side A copy-protected; stock number DCD-001; project managers Mary Ann Horstmeyer and Roberta Williams; Muppet Labs / Christopher Cerf Associates production credit; "two Gelfling, and two Gelfling alone, survived"; graphic artist spelled "Gregg Rowland" in the manual
+[^ref-45]: [Softalk, April 1983, pp. 156-157 - Dark Crystal review (Internet Archive)](https://archive.org/details/softalkv3n08apr1983) – review: "actually better as a computer adventure than as a movie"; four disk sides; Mahon's panels transcribed via graphic tablets; approved by Jim Henson
+[^ref-46]: [Softalk, May 1983 - The Bestsellers, March 1983 (Internet Archive)](https://archive.org/details/softalkv3n09may1983) – only new entertainment product in the Top Thirty, twenty-ninth
