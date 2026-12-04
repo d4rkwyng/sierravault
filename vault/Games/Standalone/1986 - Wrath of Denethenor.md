@@ -10,14 +10,14 @@ series: Standalone
 engine: ASSM (6502 assembly)
 protagonist: Unnamed adventurer/scoundrel
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Wrath of Denethenor is a fantasy role-playing game developed by Christopher
   Crim and published by Sierra On-Line in 1986 for the Apple II and Commodore 64, in which an unnamed scoundrel explorer travels five lands of Deledain to defeat the evil Lord Denethenor.
 tags: [1980s, rpg, sierra, standalone]
 ---
 # Wrath of Denethenor
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Wrath of Denethenor is a fantasy role-playing game developed by Christopher Crim
 
 The CRPG Addict called it "the most competent Ultima clone that we've seen,"[^ref-4] and Giant Bomb describes it as "an early fantasy RPG in the vein of the Ultima games".[^ref-16] It draws heavily on Richard Garriott's Ultima II and III, using a similar top-down graphic tile perspective while adding its own complexities and expanded scope.[^ref-5] The developer later acknowledged this influence, noting "It's easy to see the influence of Ultima II and III, games which led me to want to make a game using a similar graphic tile style."[^ref-5] Its box copy promoted a role-playing system that "doesn't limit you to a set character class" and "10 different magic spells with unique visual effects",[^ref-8] and dimension doors carry the player between lands.[^ref-6][^ref-9]
 
-The Apple II version sold for $24.95 and the Commodore 64 version for $19.95.[^ref-21] The low price was at the designer's request, with Crim saying "I honestly think Sierra will sell three times as many copies of my game at $25 as opposed to $50."[^ref-3] He also asked Sierra to release the game without copy protection, and Sierra presented the cheap, unprotected release as an experiment.[^ref-5] By spring 1988, Sierra's newsletter reported that the experiment "wasn't successful when tried with Wrath of Denethenor", because calls to customer service were "way out of proportion to the number of games actually sold".[^ref-22]
+The Apple II version sold for $24.95 and the Commodore 64 version for $19.95.[^ref-21] The low price was at the designer's request, with Crim saying "I honestly think Sierra will sell three times as many copies of my game at $25 as opposed to $50."[^ref-3] He also asked Sierra to release the game without copy protection, and Sierra presented the cheap, unprotected release as an experiment.[^ref-5] By spring 1988, a QuestBusters review of Police Quest, reprinted in Sierra's newsletter, reported that Sierra said the experiment "wasn't successful when tried with Wrath of Denethenor", because calls to its customer service line were "way out of proportion to the number of games actually sold".[^ref-22]
 
 > [!info]- Game Info
 > **Developer:** Christopher Crim[^ref-1]
@@ -82,7 +82,7 @@ Stamina is the resource that matters most. The CRPG Addict wrote that it "is boo
 
 The magic system includes ten different spells, each with unique visual effects.[^ref-6][^ref-8] Some spells require components to cast, adding a resource management element to gameplay.[^ref-11] Players can interact with townsfolk for information, though attacking them triggers law enforcement responses.[^ref-11]
 
-The CRPG Addict counted "maybe 8 weapons, ranging in quality from whip to rapier", and four types of armor, from cloaks to plate.[^ref-4] The game writes character and world state to all four of its disk sides, so NPC deaths are permanent.[^ref-4][^ref-21]
+The CRPG Addict counted "maybe 8 weapons, ranging in quality from whip to rapier", and four types of armor, from cloaks to plate.[^ref-4] The game writes character and world state to all four of its disks, so NPC deaths are permanent.[^ref-4][^ref-3]
 
 **Enemy Types (as described on the box):**[^ref-8]
 - **Orcs:** Savage but stupid creatures who attack any wandering adventurer
@@ -99,15 +99,17 @@ Scorpia reviewed the game in the May 1987 issue of Computer Gaming World. She ca
 
 A review in InterAction, Sierra's own newsletter (Issue 2, 1987), called it "a quality program" despite its low price.[^ref-3][^ref-23] The reviewer said that at the going rate of about $50 "I'd give it an 8 out of 10", but because it cost half that and was not copy-protected, "it easily earns a 10 out of 10."[^ref-3][^ref-23] The same reviewer's "biggest complaint" was the day-night cycle, "an interesting idea, but can get irritating fast", while the closing sequence was praised: "The grand finale is a masterpiece of programming."[^ref-3] The CRPG Addict later pointed out that "this glowing review came from Sierra's own magazine."[^ref-4]
 
+Computist (issue 49, November 1987) reviewed the Apple II version and opened its verdict with "Clever and well-planned", describing the game as adventuring on a grand scale. It said the game offered more castle, town, dungeon and countryside than Ultima IV and Questron combined, and that its sound was adequate.[^ref-26]
+
 Saul Cohen reviewed the game in Info No. 23 (Nov/Dec 1988, p. 66), and Lemon64 records his rating as 2/5.[^ref-11][^ref-24] He found character creation's disk swaps "confusing and time-consuming" and concluded that "there are other role-playing games I would much rather play than this one."[^ref-24]
 
 ### Modern Assessment
 
 Chester Bolingbroke of the CRPG Addict blog played the game in March 2017, calling it "the most competent Ultima clone that we've seen, perhaps excepting, if we're extending that term to it, Questron."[^ref-4] He rated it 31/100 on his GIMLET scale, writing that "Difficult and complicated, it at times exceeds Ultima I-II, although that might be faint praise for 1986."[^ref-4]
 
-GameFAQs contributor ASchultz provided a walkthrough in 2007, noting that "Wrath of Denethenor is a fun retro 1-player RPG despite its faults."[^ref-12] In a 2008 Lemon64 forum thread, one user called it a "Real solid Ultima clone. Its a bit better than the first few actually..."[^ref-13]
+GameFAQs contributor ASchultz provided a walkthrough in 2007, noting that "Wrath of Denethenor is a fun retro 1-player RPG despite its faults."[^ref-12] In a December 2009 HonestGamers review, aschultz called it "Sierra's attempt to do Ultima II right the second time" and found the keyboard controls "bizarre alphabet soup even by 80s standards".[^ref-27] In a 2008 Lemon64 forum thread, one user called it a "Real solid Ultima clone. Its a bit better than the first few actually..."[^ref-13]
 
-**Aggregate Scores (as of November 11, 2026):**
+**Aggregate Scores (as of December 2026):**
 - **MobyGames Critics:** 58% (2 ratings)[^ref-15]
 - **MyAbandonware:** 4.29/5 (7 votes)[^ref-14]
 
@@ -160,7 +162,7 @@ One Lemon64 commenter, who admitted never having played the game, wrote: "This g
 
 ### Technical Issues
 
-Some players reported crashes on the Commodore 64 version. One Lemon64 forum user wrote: "I think I got to the final stronghold and then the game just crashed."[^ref-13] Crim later found three corrupt files on disk 3 and one on disk 4 of his original C64 masters. Sierra had apparently reproduced and distributed those files, and he says this "may explain a random crashing bug on the C64 version".[^ref-5] The original source code is no longer available.[^ref-5][^ref-13]
+Some players reported crashes on the Commodore 64 version. One Lemon64 forum user wrote: "I think I got to the final stronghold and then the game just crashed."[^ref-13] Crim later found three corrupt files on disk 3 and one on disk 4 of his original C64 masters. Sierra had apparently reproduced and distributed those files, and he says this "may explain a random crashing bug on the C64 version".[^ref-5] Even with the corrected files, Crim could not get the game to run in Virtual C64 on macOS or in VICE on macOS or Windows; in his words it "quits before you can actually enter the world".[^ref-5] The original source code is no longer available.[^ref-5][^ref-13]
 
 One walkthrough author found the combat controls hard to master: they require the control key plus a direction, followed by choosing where to strike.[^ref-12] Scorpia thought combat "fairly simple" once learned.[^ref-21]
 
@@ -191,6 +193,10 @@ By spring 1988, Sierra's order form listed the Apple II version at $14.95.[^ref-
 
 Crim later started a more ambitious adventure game with a friend and coworker in the early 1990s, but the effort "petered out fairly quickly with work distractions."[^ref-5]
 
+### Recent Attention
+
+In July 2026, forty years after the game's release, Crim came across a full gameplay recording by a streamer named BillBull. He wrote that he had never watched anyone play the whole game and "was up all night watching". Seeing the playthrough, he said he regretted not tuning the rest command to pass time much faster and not making torches available for sale in the first town.[^ref-5]
+
 ### Collections
 
 The game is preserved through disk images on the Internet Archive, and Crim offers Apple IIe and C64 disk images on his own website.[^ref-2][^ref-5]
@@ -209,13 +215,15 @@ No fan remakes, ports or mods turned up in the sources consulted for this page. 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on Steam, GOG, or other modern digital storefronts (checked 2026-11-12)
+- Not currently available on Steam, GOG, or other modern digital storefronts
 
 **Download / Preservation**
 - [MyAbandonware – Wrath of Denethenor](https://www.myabandonware.com/game/wrath-of-denethenor-56w) — abandonware preservation download[^ref-14]
 - [Internet Archive – C64 Disk Images](https://archive.org/details/d64_Wrath_of_Denethenor_The_1986_Sierra_Online_Disk_1_of_2_Side_A) — C64 disk-image preservation[^ref-2]
-- [Internet Archive – Apple II Manual Scan](https://archive.org/details/wrathofdenethenormanual) — original manual scan[^ref-17]
 - [Crimdom.net – Developer Website](https://crimdom.net/wrath-of-denethenor/) — Christopher Crim's official developer site with downloads, walkthrough, and design notes[^ref-5]
+
+**Manuals & Extras**
+- [Internet Archive – Apple II Manual Scan](https://archive.org/details/wrathofdenethenormanual) — original manual scan[^ref-17]
 
 ## See Also
 
@@ -242,12 +250,14 @@ No fan remakes, ports or mods turned up in the sources consulted for this page. 
 [^ref-12]: [GameFAQs – Walkthrough](https://gamefaqs.gamespot.com/appleii/941616-wrath-of-denethenor/faqs/49071) – gameplay analysis, criticism, combat details
 [^ref-13]: [Lemon64 – Forum Discussion](https://www.lemon64.com/forum/viewtopic.php?t=27106) – user experiences, technical issues, source code status
 [^ref-14]: [MyAbandonware](https://www.myabandonware.com/game/wrath-of-denethenor-56w) – user ratings, download sizes, platform details
-[^ref-15]: [MobyGames – Wrath of Denethenor](https://www.mobygames.com/game/29990/wrath-of-denethenor/) – critic ratings (Critics 58% from 2 ratings, read 2026-11-11), release dates, credits
+[^ref-15]: [MobyGames – Wrath of Denethenor](https://www.mobygames.com/game/29990/wrath-of-denethenor/) – critic ratings (Critics 58% from 2 ratings), release dates, credits
 [^ref-16]: [Giant Bomb](https://www.giantbomb.com/wrath-of-denethenor/3030-11966/) – game description ("An early fantasy RPG in the vein of the Ultima games"), 1986 release year, Apple II and Commodore 64 platforms
 [^ref-17]: [Internet Archive – Manual Scan](https://archive.org/details/wrathofdenethenormanual) – platform confirmation, publisher details
 [^ref-18]: [IGDB – Wrath of Denethenor](https://www.igdb.com/games/wrath-of-denethenor) — Internet Games Database entry, Apple II / C64 platform confirmation, release-year metadata
 [^ref-21]: [Computer Gaming World #37 (May 1987)](https://archive.org/details/Computer_Gaming_World_Issue_37) – Scorpia's review (from p. 30, continued later in the issue): prices ($24.95 Apple, $19.95 C-64), "two double-sided diskettes", verdict
-[^ref-22]: [Sierra Newsletter Vol. 1 No. 3 (Spring 1988)](https://archive.org/details/003_Sierra_Newsletter_Volume_1_Number_3_Spring_1988) – outcome of the no-copy-protection experiment, five-continent order, Apple II order-form price $14.95
+[^ref-22]: [Sierra Newsletter Vol. 1 No. 3 (Spring 1988)](https://archive.org/details/003_Sierra_Newsletter_Volume_1_Number_3_Spring_1988) – outcome of the no-copy-protection experiment (in a reprinted QuestBusters Police Quest review), five-continent order, Apple II order-form price $14.95
 [^ref-23]: [Sierra Newsletter Vol. 1 No. 2 (1987)](https://archive.org/details/Sierra_Newsletter_The_Volume_1_Number_2_1987_Sierra_On-Line_US) – original scan of the issue carrying the "Wrath of Denethenor: A Fantasy Role-Playing Game" feature (box-copy story text) and "Wrath of Denethenor: A Review" (the InterAction review transcribed at ref-3; OCR is noisy, wording per the page images)
 [^ref-24]: [Info No. 23 (Nov/Dec 1988)](https://archive.org/details/Info_Issue_23_1988-11_Info_Publications_US) – Saul Cohen's review, p. 66
 [^ref-25]: [Crimdom.net – Developer Website (Wayback Machine, July 2025)](https://web.archive.org/web/20250717070811/https://crimdom.net/wrath-of-denethenor/) – earlier wording: "written in 6502 assembly instructions, compiled with Merlin and hand-linked"
+[^ref-26]: [Computist Issue #49 (November 1987)](https://archive.org/details/computist-scan-49) – review of the Apple II version, p. 35
+[^ref-27]: [HonestGamers – Wrath of Denethenor (Apple II) review](https://www.honestgamers.com/8585/apple-ii/wrath-of-denethenor/review.html) – aschultz, December 29, 2009
