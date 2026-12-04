@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Caesar", "Caesar II", "Caesar III", "Lords of the Realm", "Lords of the Realm II"]
 companies: ["Impressions Games", "Sierra On-Line", "Firefly Studios", "Crimson Publishing"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-04"
 ---
 # David Lester
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -107,7 +107,7 @@ Impressions grew from a hobby business started with friends into a studio that C
 | 1998 | [[1998 - Caesar III\|Caesar III]] | Designer |
 | 1998 | [[1998 - Ultimate Soccer Manager 98\|Ultimate Soccer Manager 98]] | Executive Producer |
 
-All roles as credited on MobyGames.[^ref-16][^ref-6]
+Design, production and executive roles as credited on MobyGames; MobyGames also lists him for testing, conversion and special-thanks credits not shown here.[^ref-16][^ref-6]
 
 ## References
 
@@ -118,8 +118,8 @@ All roles as credited on MobyGames.[^ref-16][^ref-6]
 [^ref-6]: [MobyGames - David Lester (Archived December 2024)](https://web.archive.org/web/20241227194234/https://www.mobygames.com/person/4430/david-lester/) — Biography (General Manager of the Impressions Division until 1998; returned to UK 1996; Business Community Connections; Watford FC), Stronghold Special Thanks credits, Kenny Dalglish Soccer Match photo caption
 [^ref-9]: [Wikipedia - Caesar III](https://en.wikipedia.org/wiki/Caesar_III) — Designer David Lester; 400,000 sold by January 1999; "according to designer David Lester, around 2.5 million"
 [^ref-10]: [Wikipedia - Lords of the Realm II](https://en.wikipedia.org/wiki/Lords_of_the_Realm_II) — Lester as "general manager and lead designer"; "more multiplayer friendly"
-[^ref-11]: [MobyGames - Caesar III Credits](https://www.mobygames.com/game/1567/caesar-iii/credits/) — Game ID 1567 (ID checked via MobyGames API)
-[^ref-12]: [MobyGames - Lords of the Realm II Credits](https://www.mobygames.com/game/998/lords-of-the-realm-ii/credits/) — Game ID 998 (ID checked via MobyGames API)
+[^ref-11]: [MobyGames - Caesar III Credits](https://www.mobygames.com/game/1567/caesar-iii/credits/) — Game ID 1567
+[^ref-12]: [MobyGames - Lords of the Realm II Credits](https://www.mobygames.com/game/998/lords-of-the-realm-ii/credits/) — Game ID 998
 [^ref-13]: [GOG - Caesar 3](https://www.gog.com/en/game/caesar_3) — Current store listing
 [^ref-14]: [GOG - Lords of the Realm: Royal Edition](https://www.gog.com/en/game/lords_of_the_realm_royal_edition) — Store listing; includes Lords of the Realm II
 [^ref-15]: [Wikipedia - Stronghold (series)](https://en.wikipedia.org/wiki/Stronghold_(series)) — Firefly Studios' Stronghold franchise
