@@ -10,14 +10,14 @@ series: k.a.a.
 engine: Proprietary
 protagonist: Jake / Garathe Den
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: Hunter Hunted is a side-scrolling action computer game developed by Dynamix
   under its k.a.a. label and published by Sierra On-Line in November 1996.
 tags: [1990s, dynamix, k.a.a., sierra]
 ---
 # Hunter Hunted
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -91,7 +91,7 @@ MobyGames contributor Tomer Gabel called it "an innovative platform game with ma
 One Reddit player posted in 2023 about finally finishing the game 27 years after first owning it on CD-ROM[^ref-9].
 
 **Aggregate Scores:**
-- **MobyGames:** Moby Score 7.1; critics 70% (22 ratings, checked November 11, 2026)[^ref-27]
+- **MobyGames:** Moby Score 7.3; critics 72% (18 ratings) as of December 2025[^ref-5]
 - **IMDB:** 8.2/10 (9 votes)[^ref-14]
 - **MyAbandonware (user rating):** 4.64/5 (50 votes)[^ref-17]
 
@@ -101,7 +101,7 @@ One Reddit player posted in 2023 about finally finishing the game 27 years after
 
 Hunter Hunted was developed by Sierra's Dynamix subsidiary[^ref-8], and released under the k.a.a. label[^ref-1]. Sierra's InterAction magazine described k.a.a. as "a militant group of developers" who "decided it was time to shake Sierra out of a mid-life crisis"[^ref-23]. Sierra CEO Ken Williams recalled that his first reaction was to shut them down, but that he relented: "OK, k.a.a. Give it your best shot."[^ref-23] Hunter Hunted and CyberGladiators were the first two k.a.a. titles[^ref-23].
 
-According to Wikipedia, whose account of this connection is marked as needing a citation, the story of Hunter Hunted was tied into the Metaltech: Earthsiege universe as a prequel of sorts[^ref-1]. While Hunter Hunted and the first two Earthsiege games make little reference to each other, the later Starsiege storyline retroactively makes Hunter Hunted a major part of the backstory, and characters in that universe reference a religious figure named "Jake Hunter" who, according to his followers, saved humanity from aliens[^ref-1].
+According to Wikipedia, citing the Starsiege Compendium Project, the story of Hunter Hunted was tied into the Metaltech: Earthsiege universe as a prequel of sorts[^ref-1][^ref-31]. While Hunter Hunted and the first two Earthsiege games make little reference to each other, the later Starsiege storyline retroactively makes Hunter Hunted a major part of the backstory, and characters in that universe reference a religious figure named "Jake Hunter" who, according to his followers, saved humanity from aliens[^ref-1].
 
 ### Production
 
@@ -155,7 +155,7 @@ No significant cut content has been documented in available sources.
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | November 8, 1996 | Windows | US release[^ref-1]; Sierra Chest gives October 18, 1996 as the first release date[^ref-7] |
+| 1.0 | November 8, 1996 | Windows | US release[^ref-1]; Online Gaming Review's news for November 8, 1996 reported that Sierra On-Line "has released Hunter Hunted, a Windows 95 side-scrolling shooter"[^ref-30]; Sierra Chest gives October 18, 1996 as the first release date[^ref-7] |
 | UK Release | 1996 | Windows | Distributed by Sierra On-Line Ltd.[^ref-26] |
 | Germany Release | January 16, 1997 | Windows | German release[^ref-26] |
 | Italy Release | 1997 | Windows | Distributed by Leader S.p.a.[^ref-26] |
@@ -241,7 +241,7 @@ Critics gave the game moderately positive reviews[^ref-1]; MobyGames contributor
 [^ref-1]: [Wikipedia – Hunter Hunted (video game)](https://en.wikipedia.org/wiki/Hunter_Hunted_(video_game)) – release date, developer label, designer, mission counts, parallel planes, Earthsiege/Starsiege connection, GameSpot review summary
 [^ref-2]: [A Games Room – Hunter Hunted](https://www.agamesroom.com/game/hh) – gameplay description, setting details
 [^ref-3]: [Internet Archive – Hunter Hunted Win EN ISO Version](https://archive.org/details/hunter-hunted-win-en-iso-version) – item description reproducing the Home of the Underdogs review ("the third dimention of 2D")
-[^ref-5]: [MobyGames – Hunter Hunted](https://www.mobygames.com/game/656/hunter-hunted/) – publisher, developer, specs
+[^ref-5]: [MobyGames – Hunter Hunted](https://www.mobygames.com/game/656/hunter-hunted/) – publisher, developer, specs, Moby Score and critic average
 [^ref-6]: [Amazon – Hunter Hunted](https://www.amazon.com/Hunter-Hunted/dp/B007ON5Y2A) – story setting, ESRB rating, technical specs
 [^ref-7]: [Sierra Chest – Hunter Hunted](https://www.sierrachest.com/index.php?a=games&id=183) – first release date (1996-10-18), backstory details, mission counts, compilations
 [^ref-8]: [Collection Chamber – Hunter Hunted](https://collectionchamber.blogspot.com/p/hunter-hunted.html) – box copy, retrospective assessment
@@ -260,6 +260,8 @@ Critics gave the game moderately positive reviews[^ref-1]; MobyGames contributor
 [^ref-24]: [Next Generation #27 (March 1997)](https://archive.org/details/NextGeneration27Mar1997) – Hunter Hunted review, three stars
 [^ref-25]: [InterAction Magazine, Summer 1996 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US) – "First Look: Hunter/Hunted" preview, Z-plane movement
 [^ref-26]: [MobyGames – Hunter Hunted releases](https://www.mobygames.com/game/656/hunter-hunted/releases/) – regional releases (US, UK, Germany, Italy, Japan via Sierra Pioneer, 2005 Dice Multi Media)
-[^ref-27]: [MobyGames – Hunter Hunted reviews](https://www.mobygames.com/game/656/hunter-hunted/reviews/) – Moby Score, critic average (70%, 22 ratings, checked 2026-11-11), user reviews (Tomer Gabel; Mortal Kombat reference; Survival Guide)
+[^ref-27]: [MobyGames – Hunter Hunted reviews](https://www.mobygames.com/game/656/hunter-hunted/reviews/) – user reviews (Tomer Gabel; Mortal Kombat reference; Survival Guide)
 [^ref-28]: [GameSpot – Hunter Hunted Review (Chris Hudak, 12/17/96), Wayback copy](http://web.archive.org/web/20041205053642/http://www.gamespot.com/pc/action/hunterhunted/review.html) – score 7.0 and subscores, door/layer description, split-screen sneak-up, closing verdict
 [^ref-29]: [Computer Gaming World, Issue 150 (January 1997)](https://archive.org/details/Computer_Gaming_World_Issue_150) – Hunter/Hunted advertisement; closing editorial doubting the designers' "rebel underground" claim
+[^ref-30]: [Online Gaming Review – News, November 1996 (Wayback Machine)](https://web.archive.org/web/19970227065708/http://www.ogr.com/news/news1196.html) – "News for November 8, 1996: Sierra On-Line has released Hunter Hunted, a Windows 95 side-scrolling shooter"
+[^ref-31]: [Starsiege Compendium Project – Backstory, by Chris Cole](https://starsiegecompendium.com/writersguide/wg-backstory.html) – Jake Hunter backstory in the Starsiege universe
