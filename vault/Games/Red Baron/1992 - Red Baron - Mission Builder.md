@@ -10,14 +10,14 @@ series: Red Baron
 engine: 3-Space
 protagonist: Player-created WWI pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-04'
 description: 'Red Baron: Mission Builder is a 1992 add-on for Dynamix''s World War I
   flight simulator Red Baron that adds a custom mission editor, new planes and new aces.'
 tags: [1990s, dynamix, red-baron, sierra, simulation]
 ---
 # Red Baron: Mission Builder
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 4, 2026</small>
 
 ## Overview
 
@@ -53,7 +53,7 @@ One GOG user review of the Red Baron Pack recalls the base game's campaign this 
 
 The Mission Builder is an enhancement of the original Red Baron program, and its manual leaves basic flight controls to the Red Baron manual[^ref-23]. MobyGames lists keyboard, mouse and digital joystick support[^ref-24]. The editor uses a point-and-click interface. The manual recommends a mouse, but the joystick or keypad also work (Insert and Delete act as the two buttons)[^ref-23].
 
-The manual's launch steps are to type "BARONCD" from the Baron directory and press Enter, then choose "Fly Single Mission" from the Main Menu and "Build A Custom Mission". Finished missions are played the same way, under "Fly A Custom Mission"[^ref-23]. The archive.org copy of the manual carries no date, so those steps may come from the CD-era package rather than the 1992 floppy release. The 1997 compilation *Red Baron with Mission Builder* is different. There, MobyGames notes, "the mission builder is not integrated into the menu of the main game, it is installed as a separate .exe file"[^ref-10].
+The manual's launch steps are to type "BARONCD" from the Baron directory and press Enter, then choose "Fly Single Mission" from the Main Menu and "Build A Custom Mission". Finished missions are played the same way, under "Fly A Custom Mission"[^ref-23]. The archive.org copy of the manual is undated. The 1997 compilation *Red Baron with Mission Builder* is different. There, MobyGames notes, "the mission builder is not integrated into the menu of the main game, it is installed as a separate .exe file"[^ref-10].
 
 ### Structure and Progression
 
@@ -117,7 +117,7 @@ Today the add-on is sold as part of the Red Baron Pack on GOG.com and Steam. GOG
 
 Red Baron was developed during a turning point for [[Dynamix]]: Sierra On-Line acquired the studio while the game was in development[^ref-6]. Designer [[Damon Slye]] has described Red Baron as "a time machine. By that I mean, it transports the experience of being a pilot in world war one onto your PC today"[^ref-15].
 
-The original game shipped on December 31, 1990, after the sales force had warned that missing the earlier release window doomed it. "We outsold all the competitors combined by a wide margin," Slye recalled[^ref-15].
+Slye recalled that the team shipped the original game on "Dec.31", after competing games had come out first and the sales force had told them they were "now doomed". "We outsold all the competitors combined by a wide margin," Slye recalled[^ref-15].
 
 ### Production
 
@@ -222,7 +222,7 @@ In 2013, Mad Otter Games, where [[Damon Slye]] was then working, launched a Kick
 
 ### Critical Perspective
 
-Mission Builder made one change to Red Baron that mattered more than any other: players could build their own missions, rather than flying only the scenarios Dynamix wrote. The manual's tips on trading mission files with friends show that sharing was expected[^ref-23]. Its own reviews were good rather than great. CGW gave it four stars[^ref-27], while the base game earned five[^ref-6], and MobyGames' critic average is 76%[^ref-2]. It has stayed in print because it travels with Red Baron. It was bundled in 1997 and again in the Red Baron Pack sold on GOG and Steam[^ref-10][^ref-12][^ref-13].
+Mission Builder made one change to Red Baron that mattered more than any other: players could build their own missions, rather than flying only the scenarios Dynamix wrote. The manual's tips on trading mission files with friends show that sharing was expected[^ref-23]. Its own reviews were good rather than great. CGW gave it four stars[^ref-27], while the base game earned five[^ref-6], and MobyGames' critic average is 76%[^ref-2]. It was bundled in 1997 and again in the Red Baron Pack sold on GOG and Steam[^ref-10][^ref-12][^ref-13].
 
 ## Downloads
 
@@ -250,8 +250,8 @@ Mission Builder made one change to Red Baron that mattered more than any other: 
 ## References
 
 [^ref-2]: [MobyGames – Red Baron: Mission Builder](https://www.mobygames.com/game/2722/red-baron-mission-builder/) – developer, publisher, release date, credits
-[^ref-3]: MyAbandonware – Red Baron: Mission Builder (myabandonware.com; text citation only, the game is sold commercially) – user rating 4.86/5 from 7 votes (October 26, 2026); "an addon for Red Baron, you will need the original game to play"
-[^ref-4]: MyAbandonware – Red Baron (myabandonware.com; text citation only, the game is sold commercially) – Home of the Underdogs review: "Arguably the best WW1 flight sim ever made"; "Sierra released this game as freeware in 1997 to promote the sequel, but did not also release the rarer Mission Builder add-on disk"
+[^ref-3]: MyAbandonware – Red Baron: Mission Builder (myabandonware.com) – user rating 4.86/5 from 7 votes (October 26, 2026); "an addon for Red Baron, you will need the original game to play"
+[^ref-4]: MyAbandonware – Red Baron (myabandonware.com) – review signed "HOTUD": "Arguably the best WW1 flight sim ever made"; "Sierra released this game as freeware in 1997 to promote the sequel, but did not also release the rarer Mission Builder add-on disk"
 [^ref-5]: [Internet Archive – Red Baron Manual Collection](https://archive.org/details/red_baron1_manual/rb3d_manual) – developer, documentation
 [^ref-6]: [Wikipedia – Red Baron (1990 video game)](https://en.wikipedia.org/wiki/Red_Baron_(1990_video_game)) – awards, CGW four-star Mission Builder rating, 500,000 sales, Slye paraphrase, Spector quote, physics
 [^ref-8]: [SEC.gov – Sierra On-Line Form 10-K (1996)](https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – series sales data, flight simulation series details
@@ -262,7 +262,7 @@ Mission Builder made one change to Red Baron that mattered more than any other: 
 [^ref-14]: [MobyGames – Red Baron (1990)](https://www.mobygames.com/game/1766/red-baron/) – awards, credits, ratings, version history
 [^ref-15]: [Rock Paper Shotgun – The Flare Path: Slye and the Familiar Stone](https://www.rockpapershotgun.com/2013/10/25/the-flare-path-slye-and-the-familiar-stone/) – Damon Slye interview, development history
 [^ref-17]: [Glitchwave – Red Baron Franchise](https://glitchwave.com/franchise/red-baron/) – user rating
-[^ref-18]: Internet Archive – Red Baron Mission Builder (German) *(download link removed: the game is sold commercially)* – media type, platform, genre
+[^ref-18]: Internet Archive – Red Baron Mission Builder (German) – media type, platform, genre
 [^ref-21]: [Kickstarter – Red Baron by Mad Otter Games](https://web.archive.org/web/20251118153333/https://www.kickstarter.com/projects/madottergames/red-baron) – campaign dates, developer, goal and amount pledged (Wayback copy)
 [^ref-22]: [Sierra Chest – Red Baron: Mission Builder](https://sierrachest.com/index.php?a=games&id=382&title=red-baron-mission-builder&fld=general) – engine, release date, series information
 [^ref-23]: [Internet Archive – Red Baron Mission Builder manual](https://archive.org/details/red_baron1_manual) – launch steps, new features, mission conditions, groups, orders, limits, tips
