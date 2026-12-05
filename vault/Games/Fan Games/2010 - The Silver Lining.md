@@ -10,7 +10,7 @@ series: King's Quest (unofficial fan game)
 engine: Torque Game Engine
 protagonist: King Graham
 sierra_lineage: Fan Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: The Silver Lining (TSL) is an episodic fan-made adventure game based
   on Sierra's King's Quest series, released in four free episodes by Phoenix Online
   Studios between 2010 and 2011.
@@ -18,7 +18,7 @@ tags: [2010s, adventure, king-s-quest-unofficial-fan-game, sierra]
 ---
 # The Silver Lining
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -59,10 +59,10 @@ Phoenix described the game as "screen-to-screen," and King Graham is controlled 
 
 The game was designed as an episodic adventure divided into multiple chapters:[^ref-4]
 
-- **Episode 1: What Is Decreed Must Be** – Released July 10, 2010; introduces the curse and Graham's initial investigation[^ref-4][^ref-21]
-- **Episode 2: Two Households** – Released September 18, 2010; adds new locations such as Chess Land and Nymph Island, plus interface improvements[^ref-4][^ref-22]
-- **Episode 3: My Only Love Sprung from My Only Hate** – Released February 17, 2011; contains more puzzles than the first two episodes[^ref-4][^ref-19]
-- **Episode 4: 'Tis in My Memory Locked, And You Yourself Shall Keep the Key of It** – Released November 6, 2011; the final released episode[^ref-4][^ref-27]
+- **Episode 1: What Is Decreed Must Be** – Released July 10, 2010; introduces the curse and Graham's initial investigation[^ref-5][^ref-21]
+- **Episode 2: Two Households** – Released September 18, 2010; adds new locations such as Chess Land and Nymph Island, plus interface improvements[^ref-5][^ref-22]
+- **Episode 3: My Only Love Sprung from My Only Hate** – Released February 17, 2011; contains more puzzles than the first two episodes[^ref-5][^ref-19]
+- **Episode 4: 'Tis in My Memory Locked, And You Yourself Shall Keep the Key of It** – Released November 6, 2011; the final released episode[^ref-5][^ref-27]
 - **Episode 5: A Thousand Times Good Night** – Announced but never released; remains unreleased; see Legacy for Phoenix's later announcements[^ref-19][^ref-5][^ref-31][^ref-32]
 
 ### Puzzles and Mechanics
@@ -130,10 +130,10 @@ The game presents the Green Isles as a 3D world built with the Torque Game Engin
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Demo RC1 | July 30, 2006 | Windows | Public demonstration release[^ref-2] |
-| Episode 1 | July 10, 2010 | Windows | "What Is Decreed Must Be"[^ref-4] |
-| Episode 2 | September 18, 2010 | Windows | "Two Households"[^ref-4] |
-| Episode 3 | February 17, 2011 | Windows | "My Only Love Sprung from My Only Hate"[^ref-4] |
-| Episode 4 | November 6, 2011 | Windows | "'Tis in My Memory Locked..."[^ref-4][^ref-27] |
+| Episode 1 | July 10, 2010 | Windows | "What Is Decreed Must Be"[^ref-5][^ref-21] |
+| Episode 2 | September 18, 2010 | Windows | "Two Households"[^ref-5] |
+| Episode 3 | February 17, 2011 | Windows | "My Only Love Sprung from My Only Hate"[^ref-5] |
+| Episode 4 | November 6, 2011 | Windows | "'Tis in My Memory Locked..."[^ref-5][^ref-27] |
 
 ### Technical Issues
 
@@ -165,12 +165,12 @@ After Episodes 3 and 4, many team members moved to paid work on the studio's sec
 
 ### Critical Perspective
 
-The Silver Lining represents roughly a decade of volunteer effort to continue a beloved series. It never reached completion. On November 10, 2016 Phoenix released the free Haunted Castle Experience teaser and announced that Episode 5 "will be releasing in 2017"; that did not happen.[^ref-31] The last progress report on Phoenix's site, dated January 31, 2019, stated "No, this isn't a release date announcement. It's a progress report!"[^ref-32] The Omnipedia describes the project as on indefinite hold since 2021.[^ref-5] MTV News reported its 2005 rescue from Vivendi's cease-and-desist as "evidence that fan campaigns to save a scuttled project or canceled series sometimes do have happy endings."[^ref-23] Reviews of the released episodes were mixed.[^ref-19][^ref-18]
+The Silver Lining represents roughly a decade of volunteer effort to continue a beloved series. It never reached completion. On November 10, 2016 Phoenix released the free Haunted Castle Experience teaser and announced that Episode 5 "will be releasing in 2017"; that did not happen.[^ref-31] The last progress report on Phoenix's site, dated January 31, 2019, stated "No, this isn't a release date announcement. It's a progress report!"[^ref-32] The Omnipedia calls it likely cancelled, citing a December 2021 forum comment that the project was "more sleeping right now" but not cancelled.[^ref-5] MTV News reported its 2005 rescue from Vivendi's cease-and-desist as "evidence that fan campaigns to save a scuttled project or canceled series sometimes do have happy endings."[^ref-23] Reviews of the released episodes were mixed.[^ref-19][^ref-18]
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on GOG or Steam (checked 2026-11-11)
+- Not currently available on GOG or Steam
 - [GOG Dreamlist – The Silver Lining](https://www.gog.com/dreamlist/game/the-silver-lining-2010)
 - Free fan game – never sold commercially[^ref-10][^ref-28]
 - [Phoenix Online Store – The Silver Lining, Episodes 1-4](https://store.postudios.com/products/the-silver-lining) – Free ($0.00); all four episodes in one installer[^ref-28]
@@ -202,7 +202,7 @@ The Silver Lining represents roughly a decade of volunteer effort to continue a 
 ## References
 
 [^ref-2]: [Phoenix Online Studios Archive – TSL Trilogy](https://www.postudios.com/archivedTSL/trilogy/) – Technical specifications, download statistics, production scope, demo release date
-[^ref-4]: [MobyGames – The Silver Lining series](https://www.mobygames.com/group/9365/the-silver-lining-series/) – Lists all four Silver Lining episodes with release dates (July 10, 2010; September 18, 2010; February 17, 2011; November 6, 2011)
+[^ref-4]: [MobyGames – The Silver Lining series](https://www.mobygames.com/group/9365/the-silver-lining-series/) – Lists the four released Silver Lining episodes
 [^ref-5]: [King's Quest Omnipedia – The Silver Lining](https://kingsquest.fandom.com/wiki/The_Silver_Lining) – Plot opening (Rosella and Edgar's wedding), episode dates, reception, unfinished status
 [^ref-6]: [PCGamingWiki – The Silver Lining](https://www.pcgamingwiki.com/wiki/The_Silver_Lining) – Engine (Torque Game Engine), freeware, genre classification
 [^ref-7]: [Wikidata – Q7764297](https://www.wikidata.org/wiki/Q7764297) – Publication date, country of origin, official website, database identifiers
