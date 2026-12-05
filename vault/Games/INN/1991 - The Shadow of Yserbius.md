@@ -10,7 +10,7 @@ series: Shadow of Yserbius
 engine: Multiplayer graphical MUD engine
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: The Shadow of Yserbius was an early graphical multi-user dungeon (MUD)
   developed by Ybarra Productions that launched on The Sierra Network in 1991 or 1992
   depending on the source, with an offline single-player version released by Sierra
@@ -19,7 +19,7 @@ tags: [1990s, rpg, shadow-of-yserbius, sierra]
 ---
 # The Shadow of Yserbius
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -44,7 +44,7 @@ A single-player, non-networked boxed version followed, though critics were far l
 
 The Shadow of Yserbius takes place on Twinion, an island whose history the manual traces back centuries to a "thriving and prosperous port city, ruled by the human Galabryan dynasty", whose kings "welcomed all races and Guilds to the island"[^ref-9]. They lured an ancient wizard, Arnakkian Slowfoot, to Twinion with the offer of a castle near the sea in exchange for the use of his magic[^ref-9]. Strange beasts then began to appear, King Leowyn Galabryan was assassinated, and his weak-minded son Theowayen became king while Arnakkian gained control of him and became the real ruler of the island[^ref-9].
 
-The manual says that the wizard, searching for immortality, tested the powers of the Elementals; on the night of a great feast at his castle, an Elemental he had tried to bind broke free and unleashed magma that buried his palace and almost destroyed the rest of Twinion[^ref-9]. The volcano Yserbius remains active, and its fury makes the waters around the island almost unnavigable[^ref-9]. The CRPG Addict's summary of the game's introductory cinematic names the creature as the Time Elemental En-Li-Kil, which Arnakkian summoned to learn its knowledge before it escaped its bonds and, with demonic help, raised the volcano beside the royal palace[^ref-2].
+According to the manual's legend, the wizard's search for immortality "it is said" led him to test the powers of the Elementals; on the night of a great feast at his castle, an Elemental he had tried to bind broke free and unleashed magma that buried his palace and almost destroyed the rest of Twinion[^ref-9]. The volcano Yserbius remains active, and its fury makes the waters around the island almost unnavigable[^ref-9]. The CRPG Addict's summary of the game's introductory cinematic names the creature as the Time Elemental En-Li-Kil, which Arnakkian summoned to learn its knowledge before it escaped its bonds and, with demonic help, raised the volcano beside the royal palace[^ref-2].
 
 Later, Cleowyn the Cruel, the last of the Galabryan kings, had Dwarf miners carve a palace for him in the top of the volcano; as his wealth grew, so did his paranoia and cruelty[^ref-9]. One night the palace was found empty, with the king, his court, guards, Dwarf miners and prisoners all gone[^ref-9]. Rumors of the riches gathered by Cleowyn and of Arnakkian's magic still draw the natives of Twinion into the volcano, from which few return alive[^ref-9]. Players "create a character and journey as a solo adventurer into the dungeons and depths of the volcano Yserbius"[^ref-9]. The goal of the game is to kill an evil elemental creature called En-li-Kil[^ref-1].
 
@@ -84,7 +84,7 @@ As MobyGames user reviewer Travis Owens put it: "If you had played this online, 
 | Computer Gaming World (May 1993) | Positive (online version) | Samuel Baker: "Those who possess the money would be well served to try out TSN and Yserbius"[^ref-17] |
 | Computer Gaming World (Feb 1994) | Negative (offline version) | Bernie Yee: "the boxed set is a hollow shell of its vibrant on-line self"[^ref-37][^ref-5] |
 | MobyGames | 6.4/10 | Moby Score[^ref-6] |
-| MyAbandonware | 4.67/5 | User rating, 24 votes[^ref-18] |
+| MyAbandonware | 4.7/5 | User rating, 25 votes[^ref-18] |
 | Abandonware DOS | 3.72/5 | User rating, 32 votes[^ref-8] |
 | GameSpot | 7.6/10 | User review by TheDervish[^ref-14] |
 
@@ -198,6 +198,7 @@ The Shadow of Yserbius was the first of three graphical MUDs for the online comm
 
 - [[Sierra Network Series]]
 - [[1993 - Fates of Twinion]]
+- [[1995 - The Ruins of Cawdor]]
 - [[1996 - The Realm Online]]
 
 ## References
@@ -215,7 +216,7 @@ The Shadow of Yserbius was the first of three graphical MUDs for the online comm
 [^ref-17]: [Computer Gaming World Issue 106 (May 1993)](https://archive.org/details/Computer_Gaming_World_Issue_106) – Samuel Baker, "A Trip Into the Fiery Environs of TSN's Yserbius", p. 78
 [^ref-18]: [MyAbandonware](https://www.myabandonware.com/game/shadow-of-yserbius-2aw) – User rating and HOTUD review
 [^ref-21]: [Abandonware France](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=4857) – French review
-[^ref-22]: [Reddit](https://www.reddit.com/r/Sierra/comments/weq5zl/speedruns_of_shadows_of_yserbius/) – Speedrunning information
+[^ref-22]: [Reddit r/Sierra, "Speedruns of Shadows of Yserbius" (archived August 2022)](https://web.archive.org/web/20220803002000/https://www.reddit.com/r/Sierra/comments/weq5zl/speedruns_of_shadows_of_yserbius/) – Speedrunning information
 [^ref-23]: [The Digital Antiquarian – The Sierra Network](https://www.filfre.net/2018/02/the-sierra-network/) – Oct 31, 1990 test announcement, Ken Williams press release
 [^ref-24]: [MassivelyOP](https://massivelyop.com/2019/06/22/the-game-archaeologist-sierras-fates-of-twinion-and-ruins-of-cawdor/) – Brian Thomson and Richard Aronson quotes; Ruins of Cawdor and Macbeth
 [^ref-25]: [MobyGames (Wayback, May 2022)](http://web.archive.org/web/20220520191635/https://www.mobygames.com/game-group/shadow-of-yserbius-series) – Series information
