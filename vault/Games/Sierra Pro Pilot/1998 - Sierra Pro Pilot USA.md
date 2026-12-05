@@ -10,7 +10,7 @@ series: Pro Pilot
 engine: Dynamix proprietary 3D tool set
 protagonist: Player Pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: Sierra Pro Pilot USA, billed by Sierra as the second title in its Pro Pilot
   series of civilian flight simulators, was released by Dynamix on October 1, 1998 for Windows
   95 at $19.95 as a beginner-friendly, US-only version of Pro Pilot '98 with a Pilot
@@ -19,7 +19,7 @@ tags: [1990s, pro-pilot, sierra, simulation]
 ---
 # Sierra Pro Pilot USA
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -32,7 +32,7 @@ Dynamix's launch press release for the original had billed it as "The Most Authe
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-24]
 > **Publisher:** [[Sierra On-Line]], Inc.[^ref-24]
-> **Engine:** Dynamix proprietary 3D tool set[^ref-2]
+> **Engine:** Dynamix 3D tool set, as built for the original Pro Pilot[^ref-2]
 > **Platforms:** Windows 95[^ref-17]
 > **Release Year:** 1998 (October 1)[^ref-17]
 > **Series:** Pro Pilot
@@ -139,7 +139,7 @@ The original Pro Pilot was built with Dynamix's proprietary 3-D tool set rather 
 - **CD-ROM:** 2X
 - **Price (SRP):** $19.95
 
-**Platform data (per MobyGames):**[^ref-24]
+**Platform data (per MobyGames):**[^ref-29]
 - **Video:** 640×480, full screen, 256 colors required
 - **Input:** keyboard, mouse; analog and digital joystick supported
 - **Players:** 1 (offline)
@@ -222,8 +222,8 @@ Pro Pilot USA was Sierra's attempt to widen that niche: rather than overhaul the
 [^ref-5]: [GOG.COM – Dreamlist Entry](https://www.gog.com/dreamlist/game/sierra-pro-pilot-98-the-complete-flight-simulator-1997) – Pro Pilot '98 wishlist, 71 votes as of October 14, 2026
 [^ref-6]: [Airliners.net Forum Discussion](https://www.airliners.net/forum/viewtopic.php?t=793785) – "Pro Pilot USA: Need Help!" thread, September–October 2001: full-screen image quality, purchase price
 [^ref-7]: [Redump Wiki – Sierra/Vivendi Publisher List](https://web.archive.org/web/20260615183649/http://wiki.redump.org/index.php?title=Sierra_/_Vivendi_USA_-_Publisher_List) – catalog row for "Sierra Pro Pilot (USA)"
-[^ref-8]: No Steam listing (checked October 29, 2026) – digital availability status
-[^ref-9]: No GOG listing (checked October 29, 2026) – digital availability status
+[^ref-8]: No Steam listing – digital availability status
+[^ref-9]: No GOG listing – digital availability status
 [^ref-10]: [Dynamix Press Release (Archived)](https://web.archive.org/web/19980627112336/http://www.dynamix.com/pr/pp-pr.html) – December 5, 1997 announcement of the original Pro Pilot
 [^ref-11]: [GameSpot – Pro Pilot Review (Archived)](https://web.archive.org/web/20161108022053/https://www.gamespot.com/reviews/pro-pilot-review/1900-2545909/) – Denny Atkin review of Pro Pilot '98, February 9, 1998
 [^ref-12]: [GameSpot – Pro Pilot '99 Review (Archived)](https://web.archive.org/web/20241204001616/https://www.gamespot.com/reviews/pro-pilot-99-review/1900-2545908/) – Denny Atkin; retrospective comments on Pro Pilot '98's state at release
@@ -240,3 +240,4 @@ Pro Pilot USA was Sierra's attempt to widen that niche: rather than overhaul the
 [^ref-26]: [PC Gamer – Sierra Pro Pilot review (Archived)](https://web.archive.org/web/20000226143907/http://www.pcgamer.com/reviews/945.html) – Marc Saltzman, May 1998, review of Pro Pilot '98: 53%, bugs and patch v.1.01
 [^ref-27]: [Computer Games Magazine – Pro Pilot review (Archived)](https://web.archive.org/web/20030704220145/http://www.cdmag.com/articles/009/178/pro_pilot_review.html) – Jim Pedicord, review of Pro Pilot '98
 [^ref-28]: [Games Domain – Pro Pilot review (Archived)](https://web.archive.org/web/20000817231211/http://www.gamesdomain.com/gdreview/zones/reviews/pc/mar98/prop.html) – Craig Strachan, review of Pro Pilot '98
+[^ref-29]: [MobyGames – Pro Pilot USA tech specs](https://www.mobygames.com/game/72322/pro-pilot-usa/specs/) – Windows 95, Pentium, 16 MB, CD-ROM 2X, 640×480 full screen 256 colors, keyboard, mouse, analog and digital joystick, 1 player
