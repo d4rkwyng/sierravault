@@ -10,13 +10,13 @@ series: None
 engine: Machine Language
 protagonist: Player-created Boxer
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: Sierra Championship Boxing is a boxing simulation developed by Evryware's Dave and Barry Murry and published by Sierra On-Line for the IBM PC, later ported to the Commodore 64, Macintosh and Apple II.
 tags: [1980s, sports, boxing, evryware, sierra]
 ---
 # Sierra Championship Boxing
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 
 ## Overview
@@ -93,10 +93,10 @@ A HOTUD review on MyAbandonware called it "A great first game by any standard." 
 **Aggregate Scores:**
 - **MobyGames:** 81% (critics, 1 rating)[^ref-7]
 - **Abandonware DOS:** 3.88/5.00[^ref-1]
-- **MobyGames players:** 3.8/5 (11 votes, checked November 12, 2026)[^ref-7]
-- **MyAbandonware:** 4.75/5 (8 votes, checked October 29, 2026)[^ref-10]
+- **MobyGames players:** 3.8/5 (11 votes)[^ref-7]
+- **MyAbandonware:** 4.8/5 (8 votes)[^ref-10]
 - **Vizzed.com:** 7.5/10[^ref-13]
-- **IMDB:** 5.0/10 (10 ratings, checked October 29, 2026)[^ref-14]
+- **IMDB:** 5.0/10 (10 ratings)[^ref-14]
 
 ## Development
 
@@ -104,7 +104,7 @@ A HOTUD review on MyAbandonware called it "A great first game by any standard." 
 
 Dave and Barry Murry began making computer games together in 1979. Around 1980 they started writing arcade-style games for Heathkit's H89 computer, and they made about a dozen before switching to the IBM PC.[^ref-20] In their words, "Our first game for the PC was called Championship Boxing."[^ref-20] Retro365 says the brothers, as fans of the sport, wanted to create "the most elaborate boxing game to date."[^ref-6] Data Driven Gamer described Evryware as "A literal Mom & Pop shop."[^ref-12]
 
-The release date is reported inconsistently. The Murrys date Sierra's release to 1983, and Guinness World Records likewise calls it "Sierra On-Line's 1983 boxing game." IMDb, GameFAQs and Sierra Chest give 1984.[^ref-20][^ref-24][^ref-14][^ref-16][^ref-9] A Computer Outlet mail-order advertisement in PCjr Magazine's April 1984 issue already listed "Championship Boxing" at $22 among its PCjr recreation titles, so the game was on sale by early 1984.[^ref-29] Most surviving copies carry in-game copyrights from 1985, and MobyGames dates its releases from 1985 on.[^ref-12][^ref-26]
+The release date is reported inconsistently. The Murrys date Sierra's release to 1983, and Guinness World Records likewise calls it "Sierra On-Line's 1983 boxing game." IMDb, GameFAQs and Sierra Chest give 1984.[^ref-20][^ref-24][^ref-14][^ref-16][^ref-9] A Computer Outlet mail-order advertisement in PCjr Magazine's April 1984 issue already listed "Championship Boxing" at $22 among its PCjr recreation titles,[^ref-29] although Computer Entertainer's July 1984 issue still described the game as "planned shortly for IBM PC/PCjr, Apple, and later for C64".[^ref-31] Most surviving copies carry in-game copyrights from 1985, and MobyGames dates its releases from 1985 on.[^ref-12][^ref-26]
 
 ### Production
 
@@ -151,7 +151,7 @@ Data Driven Gamer notes that the game looks much better in composite mode than i
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| PC | 1983–1984 | IBM PC/PCjr | Sierra release dated 1983 by the developers[^ref-20]; advertised for $22 in PCjr Magazine (April 1984)[^ref-29]; reviewed by InfoWorld (June 1984) and PC Magazine (November 1984)[^ref-30][^ref-23] |
+| PC | 1983–1984 | IBM PC/PCjr | Sierra release dated 1983 by the developers[^ref-20]; listed at $22 in a mail-order advertisement in PCjr Magazine (April 1984)[^ref-29]; reviewed by InfoWorld (June 1984) and PC Magazine (November 1984)[^ref-30][^ref-23] |
 | Mac | 1985 | Macintosh | MobyGames lists September 1985; reviewed in Computer Entertainer's October 1985 issue[^ref-26][^ref-25] |
 | C64 | 1985 | Commodore 64 | Reviewed in Computer Entertainer's December 1985 issue[^ref-25] |
 | Apple II | 1986 | Apple II | Listed as due January 1986 by Computer Entertainer; MobyGames lists February 1986[^ref-25][^ref-26] |
@@ -230,3 +230,4 @@ Sierra Championship Boxing is not sold on GOG or Steam. The following preservati
 [^ref-28]: [MobyGames – Ringside Seat](https://www.mobygames.com/game/51276/ringside-seat/) – SSI boxing simulation, Apple II and Commodore 64, 1983; "over 45 great fighters past and present"
 [^ref-29]: [PCjr Magazine, April 1984 (Vol. 1 No. 3) – Computer Outlet advertisement (Internet Archive scan)](https://archive.org/details/pcjr-magazine-1984-volume-1) – "Championship Boxing ...$22" in the P.C. JR. recreation list (file "198404 - Volume 1 Number 3")
 [^ref-30]: [Google Books – InfoWorld, June 25, 1984 issue](https://books.google.com/books?id=wS4EAAAAMBAJ) – review text: "by far the most extensive sports game created for a microcomputer", "could usher in a new era of sports simulation games", "53 real" (Murry credit, $34.95)
+[^ref-31]: [Computer Entertainer, Vol. 3 No. 4 (July 1984) (Internet Archive)](https://archive.org/details/computer-entertainer-3-4) – Sierra Championship Boxing "planned shortly for IBM PC/PCjr, Apple, and later for C64 (retail $34.95)"
