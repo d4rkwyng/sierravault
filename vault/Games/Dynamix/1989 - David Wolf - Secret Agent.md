@@ -10,23 +10,23 @@ series: David Wolf
 engine: 3Space
 protagonist: David Wolf
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: 'David Wolf: Secret Agent is a 1989 DOS spy action game from Dynamix, billed as an "interactive movie": a James Bond-style story told in digitized still photographs of real actors, broken up by six polygon-graphics action sequences.'
 tags: [1980s, david-wolf, sierra]
 ---
 # David Wolf: Secret Agent
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-David Wolf: Secret Agent is a spy action game developed and published by Dynamix for DOS in December 1989[^ref-3][^ref-19][^ref-20]. Billed as an "interactive movie," the game was designed to have "the look and feel of a James Bond film"[^ref-2]. Dynamix's own designer notes describe the goal as "an adult oriented story that contained interesting characters with personalities," told with real actors photographed in an in-house image production studio[^ref-6]. Players use what Dynamix called a "VCR Interface" to fast-forward, rewind, skip scenes and adjust difficulty[^ref-2][^ref-4].
+David Wolf: Secret Agent is a spy action game developed and published by Dynamix for DOS in December 1989[^ref-3][^ref-19][^ref-20]. Billed as an "interactive movie," the game was described by Compute! as having "the look and feel of a James Bond film"[^ref-2]. Dynamix's own designer notes describe the goal as "an adult oriented story that contained interesting characters with personalities," told with real actors photographed in an in-house image production studio[^ref-6]. Players use what Dynamix called a "VCR Interface" to fast-forward, rewind, skip scenes and adjust difficulty[^ref-2][^ref-4].
 
 Dynamix's designer notes describe it as one of the first titles the company released as an affiliated publisher, and as "by far the biggest project Dynamix has ever developed"[^ref-6]. It was distributed by Activision[^ref-2]. According to the Dynamix wiki, it was the company's first game to use digitized actors and electronically rotoscoped animation[^ref-4]. Its action sequences were drawn in polygon-filled 3D graphics[^ref-2].
 
 The game appeared a few months before Sierra moved on Dynamix: Sierra announced its intent to acquire Dynamix on March 27, 1990[^ref-27][^ref-17]. Sierra's own news magazine for Summer 1990 reported that Sierra had begun distributing the game, and listed it at $49.95 in its price list[^ref-27].
 
-The story is told almost entirely through still images and text, and there are only six places in the game where the player uses the keyboard or joystick[^ref-7][^ref-17]. Estimates of its length vary from about half an hour[^ref-5] to "an hour or so"[^ref-17] to a little over two hours[^ref-2]. Computer Gaming World's reviewer put the story scenes alone at "about a half-hour of 'footage'"[^ref-21]. Reception was divided: The Games Machine gave it 97%, according to the Dynamix wiki[^ref-4], while Computer Gaming World later named it one of the worst games of all time[^ref-6][^ref-22].
+The story is told almost entirely through still images and text, and there are only six places in the game where the player uses the keyboard or joystick[^ref-7][^ref-11]. Estimates of its length vary from about half an hour[^ref-5] to "an hour or so"[^ref-17] to a little over two hours[^ref-2]. Computer Gaming World's reviewer put the story scenes alone at "about a half-hour of 'footage'"[^ref-21]. Reception was divided: The Games Machine gave it 97%, according to the Dynamix wiki[^ref-4], while Computer Gaming World later named it one of the worst games of all time[^ref-6][^ref-22].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-3]
@@ -140,7 +140,7 @@ To shoot the story scenes, Dynamix built an image production studio. It had phot
 - Package Illustration: Michael Rogan; Logo Design and Documentation Layout: Kobi Miller
 - Documentation: [[Jeff Tunnell]], Cyrus Kanga
 - Special Thanks include the University of Oregon Theatrical Department and the Oregon Air National Guard
-- Musical Score: Alan McKean; Sound Effects and Music Editing: Bryce Morsello, as spelled in the game's own credits[^ref-1][^ref-23] (a 2017 version of MobyGames' credits spelled it "Morcello"[^ref-26])
+- Musical Score: Alan McKean; Sound Effects and Music Editing: Bryce Morsello, as spelled in the game's own credits per MobyGames[^ref-23] (a 2017 version of MobyGames' credits spelled it "Morcello"[^ref-26])
 
 ### Technical Specifications
 
@@ -206,7 +206,7 @@ The program disks came sealed in a manila envelope. It carried the Peregrine log
 
 ## References
 
-[^ref-1]: [Internet Archive](https://archive.org/details/msdos_David_Wolf_-_Secret_Agent_1989) – Game metadata and official description (Bruno Vasto, SF-2 stealth fighter); the archived game's executable (AGENT.EXE) holds the in-game credits, incl. "SOUND EFFECTS AND MUSIC EDITING Bryce Morsello"
+[^ref-1]: [Internet Archive](https://archive.org/details/msdos_David_Wolf_-_Secret_Agent_1989) – Game metadata and official description (Bruno Vasto, SF-2 stealth fighter)
 [^ref-2]: [COMPUTE! #117 (Feb 1990), Richard Sheffield review – Atari Magazines](https://www.atarimagazines.com/compute/issue117/pp106_reviews1_DAVID_WOLF_SECRET_AGENT.php) – James Bond comparison, six simulation sequences, VCR-style interface, automatic setup, length, $49.95 price, Activision distribution
 [^ref-3]: [MobyGames](https://www.mobygames.com/game/1610/david-wolf-secret-agent/) – Release date (Dec 1989, DOS), official description, critic average
 [^ref-4]: [Dynamix Fandom](https://dynamix.fandom.com/wiki/David_Wolf:_Secret_Agent) – VCR Interface, 3Space engine, digitized actors, cancelled VGA version, The Games Machine 97% score
