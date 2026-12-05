@@ -6,11 +6,11 @@ defunct: 2000
 headquarters: "Berkeley, California, USA"
 notable_games: ["After Dark", "You Don't Know Jack", "Head Rush"]
 parent_company: "Sierra On-Line (CUC International), acquired 1997"
-last_updated: "2026-11-12"
+last_updated: "2026-12-05"
 ---
 # Berkeley Systems
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -54,7 +54,7 @@ After Dark is a series of screen savers; see [[1989 - After Dark|After Dark]] an
 
 ### Head Rush (1998)
 
-Head Rush (You Don't Know Jack HeadRush) is a teen spin-off of You Don't Know Jack, released on August 31, 1998.[^ref-24] MobyGames describes it as keeping the series' format with "a shift from sexual humor to toilet humor and a change in art style to cartoons".[^ref-23] The vault's [[1998 - Head Rush|Head Rush]] page covers its development by Berkeley Systems and Jellyvision and its release under Sierra's Sierra Attractions label. Jackbox Games, Jellyvision's successor company, re-released it on Steam on November 5, 2013, as YOU DON'T KNOW JACK HEADRUSH.[^ref-36]
+Head Rush (You Don't Know Jack HeadRush) is a teen spin-off of You Don't Know Jack, released on August 31, 1998.[^ref-24] MobyGames describes it as keeping the series' format with "a shift from sexual humor to toilet humor and a change in art style to cartoons".[^ref-23] The vault's [[1998 - Head Rush|Head Rush]] page covers its development by Berkeley Systems and Jellyvision and its release under Sierra's Sierra Attractions label. Jackbox Games, Jellyvision's successor company, sells it on Steam as YOU DON'T KNOW JACK HEADRUSH.[^ref-36]
 
 ## Key People
 
@@ -97,7 +97,7 @@ Berkeley Systems titles with SierraVault pages; MobyGames lists the company's fu
 [^ref-23]: [MobyGames - Head Rush](https://www.mobygames.com/game/3639/head-rush/) — teen-angled YDKJ trivia game; "a shift from sexual humor to toilet humor and a change in art style to cartoons"
 [^ref-24]: [You Don't Know Jack (franchise) - Wikipedia](https://en.wikipedia.org/wiki/You_Don%27t_Know_Jack_(franchise)) — hosts Nate Shapiro (Harry Nathan Gottlieb) and Cookie Masterson (Tom Gottlieb); HeadRush "a teen spin-off game", August 31, 1998
 [^ref-25]: [Cookie Masterson - Jackbox Games Wiki](https://jackboxgames.fandom.com/wiki/Cookie_Masterson) — "For the first three installments, he served as the sign-in host for players. Starting with Movies, Cookie began hosting games"
-[^ref-26]: [More After Dark: Volume 1 - MobyGames](https://www.mobygames.com/game/137264/more-after-dark-volume-1/) — read via the MobyGames API: Macintosh, 1991
+[^ref-26]: [More After Dark: Volume 1 - MobyGames (Wayback, November 26, 2024)](https://web.archive.org/web/20241126182408/https://www.mobygames.com/game/137264/more-after-dark-volume-1/) — released 1991 on Macintosh; publisher Berkeley Systems
 [^ref-27]: [Aggressively Stupid: The Story Behind After Dark - Low End Mac (2007)](https://lowendmac.com/2007/aggressively-stupid-the-story-behind-after-dark/) — "two people, Jack Eastman and Patrick Beard, After Dark was born"; Eastman: "My sleep-deprived brain put wings on it"
 [^ref-28]: [After Dark (software) - Wikipedia](https://en.wikipedia.org/wiki/After_Dark_(software)) — "Sierra Attractions and Berkeley Systems released After Dark Games in 1998"
 [^ref-29]: [Sierra Plans for the Future - GameSpot, 18 May 1998](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) — Sierra Attractions "stemming mostly from Berkeley Systems' famous brand titles"; After Dark Game Pack (November), HeadRush (August)
@@ -107,6 +107,6 @@ Berkeley Systems titles with SierraVault pages; MobyGames lists the company's fu
 [^ref-33]: [Afterglow: Classic After Dark Screen Savers on Today's MacOS - Daring Fireball, 27 August 2026](https://daringfireball.net/linked/2026/08/27/afterglow) — Jeff Halter's Afterglow: "the original 68k module code, not a remake or port"
 [^ref-34]: [Afterglow Brings Classic After Dark Screen Savers to Modern macOS - MacRumors, 28 August 2026](https://www.macrumors.com/2026/08/28/after-dark-screen-savers-on-modern-macos/) — Halter has released Afterglow; "no dependencies on ROMs or classic Mac OS"
 [^ref-35]: [Sierra Entertainment - Wikipedia](https://en.wikipedia.org/wiki/Sierra_Entertainment) — CUC merged with HFS in December 1997 to become Cendant; sale of consumer software division to Havas announced 20 November 1998
-[^ref-36]: [YOU DON'T KNOW JACK HEADRUSH - Steam](https://store.steampowered.com/app/260060/) — published by Jackbox Games, Inc.; Steam release date Nov 5, 2013
+[^ref-36]: [YOU DON'T KNOW JACK HEADRUSH - Steam](https://store.steampowered.com/app/260060/) — developer and publisher Jackbox Games, Inc.
 [^ref-37]: [MobyGames - Sierra Entertainment, Inc. (Wayback, December 2024)](https://web.archive.org/web/20241217195137/https://www.mobygames.com/company/17/sierra-entertainment-inc/) — "Sierra completed two acquisitions in April of 1997. The first was Berkeley Systems"
 [^ref-38]: [Berkeley and NBC Team on Celebrity Interactive Game Show - Tech Monitor, 24 September 1997](https://techmonitor.ai/?p=190157) — Berkeley "was quietly acquired by giant software publisher CUC International Inc earlier this year"; NBC-themed You Don't Know Jack edition on beZerk, week of September 29
