@@ -10,7 +10,7 @@ series: The Incredible Machine
 engine: The Incredible Machine engine
 protagonist: Sid E. Mouse / Al E. Cat
 sierra_lineage: Core Sierra
-last_updated: '2026-11-21'
+last_updated: '2026-12-05'
 description: Sid & Al's Incredible Toons is a cartoon-themed puzzle spin-off of The
   Incredible Machine, developed by Jeff Tunnell Productions (credited to Dynamix in
   some sources) and published by Sierra On-Line in 1993 for MS-DOS.
@@ -18,7 +18,7 @@ tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # Sid & Al's Incredible Toons
 
-<small style="color: gray">Last updated: November 21, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -128,7 +128,7 @@ The Sierra Chest dates the release to November 5, 1993[^ref-28], while GamePress
 
 ### Voice Cast
 
-The DOS original has no voiced cutscenes, though some sound effects are spoken (a gun says "Bang")[^ref-6]. The Incredible Toon Machine added fully voiced cutscenes, and its CD-ROM release has voice-over animations before each puzzle[^ref-11][^ref-34].
+In the DOS original some sound effects are spoken (a gun says "Bang")[^ref-6]. The CD-ROM release of The Incredible Toon Machine has voice-over animations before each puzzle[^ref-34].
 
 ### Technical Achievements
 
@@ -168,8 +168,6 @@ No cut content is documented in the available sources.
 
 Players with STB video cards could get a blank screen, which the STBVID update fixed[^ref-35][^ref-22]. The game uses manual-based "Toon Box" copy protection: you fill in empty windows using the manual[^ref-28][^ref-19].
 
-MyAbandonware lists the game as fully supported in DOSBox 0.70[^ref-5].
-
 ### Easter Eggs and Trivia
 
 - **Quarky Balloon Character:** The character inside the balloons is Quarky from *Quarky and Quaysoo's Turbo Science*[^ref-13].
@@ -180,7 +178,7 @@ MyAbandonware lists the game as fully supported in DOSBox 0.70[^ref-5].
 
 - **Tom & Jerry Comparison:** MobyGames' description and The Digital Antiquarian both compare Sid and Al to Tom & Jerry[^ref-1][^ref-9].
 
-- **Japanese Crossover:** In 1996 a Japan-only version of this game for PlayStation and Sega Saturn[^ref-1] replaced the toon characters and objects with monsters and items from Capcom's *Ghosts 'n Goblins*[^ref-11]; see [[1996 - Arthur to Astaroth no Nazo Makaimura - Incredible Toons]].
+- **Japanese Crossover:** In 1996 a Japan-only version of this game for PlayStation and Sega Saturn replaced the toon characters and objects with monsters and items from Capcom's *Ghosts 'n Goblins*[^ref-11]; see [[1996 - Arthur to Astaroth no Nazo Makaimura - Incredible Toons]].
 
 ## Legacy
 
@@ -209,7 +207,7 @@ Writing about the whole series, Jimmy Maher says it was "more than just one of t
 ## Downloads
 
 **Purchase / Digital Stores**
-- As of November 2026, not sold on GOG or Steam.
+- As of December 2026, not sold on GOG or Steam.
 
 **Download / Preservation**
 - [Internet Archive – MS-DOS Version](https://archive.org/details/msdos_Sid__Als_Incredible_Toons_1993)
@@ -235,7 +233,7 @@ Writing about the whole series, Jimmy Maher says it was "more than just one of t
 
 ## References
 
-[^ref-1]: [MobyGames – Sid & Al's Incredible Toons](https://www.mobygames.com/game/3116/sid-als-incredible-toons/) – developer/publisher, game description (Tom & Jerry comparison, piano example), ratings, awards, specs, packaging contents, related games (1996 PlayStation/Saturn Incredible Toons)
+[^ref-1]: [MobyGames – Sid & Al's Incredible Toons](https://www.mobygames.com/game/3116/sid-als-incredible-toons/) – developer/publisher, game description (Tom & Jerry comparison, piano example), ratings, awards, specs, packaging contents, related games
 [^ref-2]: [Wikipedia – Sid & Al's Incredible Toons](https://en.wikipedia.org/wiki/Sid_%26_Al%27s_Incredible_Toons) – developer, review scores (Electronic Entertainment, PC Games, Wiz), CGW award, PC Gamer UK ranking
 [^ref-4]: [Internet Archive – MS-DOS Version](https://archive.org/details/msdos_Sid__Als_Incredible_Toons_1993) – game description: ~100 puzzles, parts list, supporting characters, editor
 [^ref-5]: [MyAbandonware – Sid & Al's Incredible Toons](https://www.myabandonware.com/game/sid-al-s-incredible-toons-1md) – user rating, Home of the Underdogs review text, DOSBox compatibility
