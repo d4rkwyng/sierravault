@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: Physics-based simulation engine
 protagonist: N/A (Player-controlled teams)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 composer: [Charles Barth]
 description: 'Front Page Sports: Baseball Pro ''98 is a physics-based baseball simulation
   developed by Dynamix and published by Sierra On-Line for Windows 95 in May 1997,
@@ -19,7 +19,7 @@ tags: [1990s, front-page-sports-baseball, sierra]
 ---
 # Front Page Sports: Baseball Pro '98
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ Front Page Sports: Baseball Pro '98 is a baseball sports simulation video game d
 
 Contemporary reviewers found its depth overwhelming. GameSpot's Stephen Poole wrote that "if you can think it up, there's a 99 percent chance that there's a way to do it"[^ref-14]. PC Gamer noted that, unlike EA's Triple Play, the series aimed for "a more mature, contemplative, 'expert' audience by offering many gameplay features and reams of in-depth statistics"[^ref-5].
 
-The game was licensed by the Major League Baseball Players Association, with players from the 1996 and 1997 MLBPA rosters[^ref-3]. Its feature list promised all 28 major league ballparks in 3D and player statistics in over 2,000 categories[^ref-7]. Randy Johnson appeared on the cover, as he had on the '96 edition[^ref-2].
+The game was licensed by the Major League Baseball Players Association[^ref-34], with players from the 1996 and 1997 MLBPA rosters[^ref-3]. Its feature list promised all 28 major league ballparks in 3D and player statistics in over 2,000 categories[^ref-7][^ref-34]. Randy Johnson appeared on the cover, as he had on the '96 edition[^ref-2].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-3]
@@ -81,7 +81,7 @@ Team management covers trades, drafts, lineup construction and in-game tactical 
 
 ### Contemporary Reviews
 
-GameSpot's Stephen Poole awarded the game 8 out of 10 in a review dated July 3, 1997[^ref-14][^ref-1]. He wrote that "the game looks and feels a lot like real baseball – the animations are dead-on without looking canned and the ball physics seem to be about right"[^ref-14]. He also noted that "if it's on-field action that gets you pumped, you'll probably be a little disappointed with BB Pro '98 – but if you're looking to take on the role of general manager and guide your favorite team to the World Series, there's no better game in town"[^ref-14].
+GameSpot's Stephen Poole awarded the game 8 out of 10 in a review dated July 3, 1997[^ref-14][^ref-1][^ref-21]. He wrote that "the game looks and feels a lot like real baseball – the animations are dead-on without looking canned and the ball physics seem to be about right"[^ref-14]. He also noted that "if it's on-field action that gets you pumped, you'll probably be a little disappointed with BB Pro '98 – but if you're looking to take on the role of general manager and guide your favorite team to the World Series, there's no better game in town"[^ref-14].
 
 PC Gamer gave a more critical assessment with a 60% score in its September 1997 issue (vol. 4 no. 9)[^ref-5][^ref-1]. Reviewer Gary Whitta acknowledged that "Sierra's commitment to excellence and authenticity in this area is admirable" but lamented that "it's just a shame that it has to come at the expense of good, old-fashioned fun"[^ref-5]. The review's bottom line stated the game "achieves what it sets out to do, but baseball has never looked less inviting"[^ref-5].
 
@@ -147,7 +147,7 @@ The game's physics engine set it apart from games driven by predetermined statis
 
 The CAMS camera system offered multiple viewing perspectives, and a VCR feature allowed play review from any angle in the ballpark[^ref-7]. The feature list promised all 28 major league ballparks rendered in 3D[^ref-7]. GameSpot, however, noted that the Braves' Turner Field was missing[^ref-14].
 
-The Remote Manager utility automatically sends and receives league data files over the Internet for league commissioners[^ref-12]. Poole noted that the lack of modem support meant head-to-head play between league members was only possible at the same keyboard[^ref-14]. The game also added support for interleague play[^ref-10].
+The Remote Manager utility automatically sends and receives league data files over the Internet for league commissioners[^ref-12]. Poole noted that the lack of modem support meant head-to-head play between league members was only possible at the same keyboard[^ref-14]. The game also added support for interleague play[^ref-10]. Earlier Baseball Pro games allowed American League vs National League matchups only in exhibition play; the '98 edition allowed interleague games all season long[^ref-34].
 
 ### Technical Specifications
 
@@ -281,3 +281,4 @@ Front Page Sports: Baseball Pro '98 shows the split in 1990s sports gaming betwe
 [^ref-31]: [MobyGames – Front Page Sports: Baseball Pro '98 Releases](https://www.mobygames.com/game/8275/front-page-sports-baseball-pro-98/releases/) – Windows releases for US, UK and Germany; CUC Software International distributed the UK and German releases
 [^ref-32]: [Internet Archive – Computer Gaming World Issue 159 (October 1997)](https://archive.org/details/Computer_Gaming_World_Issue_159) – Robert Coffey, "Minor Leaguer": 2.5/5, bug fixes, Fast Sim, Earl Weaver Baseball comparison
 [^ref-33]: [Internet Archive – Game Informer Issue 52 (August 1997)](https://archive.org/details/Game_Informer_Issue_052_August_1997) – Baseball Pro '98 capsule, 7.25
+[^ref-34]: [Internet Archive – Sierra InterAction, Vol. 10 No. 2 (Summer 1997)](https://archive.org/details/031_interaction_volume_10_number_2_summer_1997) – Baseball Pro '98 feature and catalogue entry: MLBPA licensed players, 2,000 stat categories, 28 ballparks, season-long interleague play
