@@ -7,12 +7,12 @@ first_release: 1993
 last_release: 1998
 total_games: 3
 genre: "Role-Playing"
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 ---
 
 # Krondor Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -71,7 +71,7 @@ The series finale, and the officially licensed sequel to *Betrayal at Krondor*.[
 - **Alchemy and lockpicking**: players brew custom potions and disarm locks in a timed mouse-click minigame.[^ref-8]
 - **Party**: James, the player character, with Jazhara, William, Kendaric and Solon.[^ref-8]
 
-**Reception:** Above-average reviews overall. *Computer Games Strategy Plus* called it "a stunning return to form for the Krondor series" with "some of the juiciest turn-based battles ever to grace a role-playing game", while *Computer Gaming World*'s Petra Schlunk found it "a lightweight RPG" that failed to match *Betrayal at Krondor*. CNET Gamecenter reported in December 1998 that it was "selling well".[^ref-8] Available on GOG.com[^ref-10] and on Steam (store page checked November 11, 2026).[^ref-27]
+**Reception:** Above-average reviews overall. *Computer Games Strategy Plus* called it "a stunning return to form for the Krondor series" with "some of the juiciest turn-based battles ever to grace a role-playing game", while *Computer Gaming World*'s Petra Schlunk found it "a lightweight RPG" that failed to match *Betrayal at Krondor*. CNET Gamecenter reported in December 1998 that it was "selling well".[^ref-8] Available on GOG.com[^ref-10] and on Steam.[^ref-27]
 
 ## Technical Evolution
 
@@ -79,7 +79,7 @@ The series finale, and the officially licensed sequel to *Betrayal at Krondor*.[
 
 ## Rights History
 
-The license changed hands several times. Floppy-disk sales of *Betrayal at Krondor* were slow, so Sierra sold the *Riftwar* rights back to Feist. The game became a hit once it was re-released on CD-ROM.[^ref-1] In 1994 Dynamix cancelled a planned sequel, *Thief of Dreams*.[^ref-8] *Next Generation* wrote in December 1995 that Dynamix "fumbled badly when it decided to stop work on the Krondor sequel", leading Feist "to promptly take Midkemia, his fantasy world, over to 7th Level".[^ref-24] Without the license, Sierra made *Betrayal in Antara* in its own world.[^ref-6] 7th Level licensed the rights in 1995 and renamed the game *Return to Krondor*.[^ref-8] The Digital Antiquarian dates the 7th Level deal to 1996, though *Next Generation*'s December 1995 issue already has Feist at 7th Level.[^ref-15][^ref-24] When 7th Level ran into financial difficulties, Sierra bought back the rights along with PyroTechnix's development contract.[^ref-8][^ref-15][^ref-22] *Return to Krondor* was the last game in the series. Feist kept writing Midkemia novels until 2013, ending with *Magician's End*.[^ref-15]
+The license changed hands several times. Dynamix's contract gave it the right to make Midkemia games until January 1, 1995, with Feist holding final approval or rejection of each title before release.[^ref-15] Floppy-disk sales of *Betrayal at Krondor* were slow, so Sierra sold the *Riftwar* rights back to Feist. The game became a hit once it was re-released on CD-ROM.[^ref-1] In 1994 Dynamix cancelled a planned sequel, *Thief of Dreams*.[^ref-8] *Next Generation* wrote in December 1995 that Dynamix "fumbled badly when it decided to stop work on the Krondor sequel", leading Feist "to promptly take Midkemia, his fantasy world, over to 7th Level".[^ref-24] Without the license, Sierra made *Betrayal in Antara* in its own world.[^ref-6] 7th Level licensed the rights in 1995 and renamed the game *Return to Krondor*.[^ref-8] The Digital Antiquarian dates the 7th Level deal to 1996, though *Next Generation*'s December 1995 issue already has Feist at 7th Level.[^ref-15][^ref-24] When 7th Level ran into financial difficulties, Sierra bought back the rights along with PyroTechnix's development contract.[^ref-8][^ref-15][^ref-22] *Return to Krondor* was the last game in the series. Feist kept writing Midkemia novels until 2013, ending with *Magician's End*.[^ref-15]
 
 ## Critical Legacy
 
@@ -106,7 +106,7 @@ Fan work centers on the first game; see Fan Remakes below.[^ref-28][^ref-29]
 - [Steam: Betrayal Collection](https://store.steampowered.com/app/559640/Betrayal_Collection/) — the same two games[^ref-19]
 - [Steam: Return to Krondor](https://store.steampowered.com/app/564960/Return_to_Krondor/)[^ref-27]
 
-Availability was checked on November 11, 2026. Prices vary by store and over time, so none are listed here.
+As of December 2026, all three games are sold on GOG.com and Steam.[^ref-5][^ref-10][^ref-19][^ref-27] Prices vary by store and over time, so none are listed here.
 
 ### Fan Remakes
 
@@ -142,7 +142,7 @@ Availability was checked on November 11, 2026. Prices vary by store and over tim
 [^ref-24]: [Next Generation #12 (December 1995), Internet Archive](https://archive.org/details/NEXT_Generation_12/page/n27/mode/2up) — Dynamix stopped work on the Krondor sequel; Feist took Midkemia to 7th Level
 [^ref-25]: [MobyGames — Return to Krondor credits, Windows (Wayback, 2017-06-21)](https://web.archive.org/web/20170621212024/http://www.mobygames.com:80/game/windows/return-to-krondor/credits) — "Original Story Concept: Neal Hallford"; Special Thanks "for their vision in creating Betrayal at Krondor": John Cutter, Neal Hallford
 [^ref-26]: [Computer Gaming World #139 (February 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_139) — Hall of Fame "Induction Ceremony": "We do hereby induct Betrayal at Krondor (BAK) into this august collection of classics"
-[^ref-27]: [Steam — Return to Krondor](https://store.steampowered.com/app/564960/Return_to_Krondor/) — Store page, checked 2026-11-11; Windows XP/Vista minimum requirements listed
+[^ref-27]: [Steam — Return to Krondor](https://store.steampowered.com/app/564960/Return_to_Krondor/) — Store page; Windows XP/Vista minimum requirements listed
 [^ref-28]: [xBaK project site](https://xbak.sourceforge.net/) — "A fan-made remake of 'Betrayal at Krondor'", alpha stage, GPL, xbak-0.1.5 released 2010-02-17
 [^ref-29]: [RPG Codex — Check out Neal Hallford's Betrayal at Krondor: Remastered Tech Demo](https://rpgcodex.net/article.php?id=10244) — March 18, 2016 news post: Hallford's remake of a small portion of the game in Amazon Lumberyard
 [^ref-30]: [Computer Gaming World #119 (June 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_119) — "the winner of the PREMIER Role-Playing Game of the Year award is Betrayal at Krondor"; "bold use of the company's proprietary 3-Space (3-D) technology"
