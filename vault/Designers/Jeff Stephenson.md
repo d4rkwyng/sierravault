@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest IV", "Space Quest III", "Police Quest II", "King's Quest V"]
 companies: ["Sierra On-Line"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-05"
 ---
 # Jeff Stephenson
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -23,7 +23,7 @@ One of Sierra On-Line's first employees, Stephenson spent about eleven years the
 
 According to the Sierra fan wiki, Stephenson began his career in 1980 at Software Arts in Cambridge, Massachusetts, porting VisiCalc to the 8086 for the IBM PC prototype, and was hired by Sierra about a year later.[^ref-4] The Digital Antiquarian, drawing on Steven Levy's *Hackers* (1984), likewise records that his last employer before On-Line Systems had been Software Arts, the developer of VisiCalc, and that his first assignment there was to join Bob Davis as co-head of the struggling *Time Zone* project.[^ref-23] He was one of the company's first employees, "struggling through the down times when Sierra almost went under."[^ref-6]
 
-His first Sierra credits are for IBM versions of the Hi-Res Adventures: MobyGames credits him with "Implemented by" on *The Wizard and the Princess* and *Ulysses and the Golden Fleece* (1982).[^ref-2] The IBM version of The Wizard and the Princess was released as [[1982 - Adventure in Serenia|Adventure in Serenia]], whose title screen reads "Implemented by Jeff Stephenson."[^ref-26][^ref-27] On Roberta Williams's *Time Zone* (1982) he and Bob Davis are credited as "Program Development Coordinators."[^ref-2] In a 1984 *PCjr Magazine* profile, Ken Williams said that he and Stephenson, "a programmer at Sierra," developed HomeWord for the PCjr while sitting in an airport five hours before a meeting with IBM.[^ref-30] The fan wiki adds that Stephenson led a team of four programmers on HomeWord, a word processor IBM released with the PCjr.[^ref-4]
+His first Sierra credits are for IBM versions of the Hi-Res Adventures: MobyGames credits him with "Implemented by" on *The Wizard and the Princess* and *Ulysses and the Golden Fleece* (1982), and the Sierra fan wiki says he ported both games to the PCjr.[^ref-2][^ref-4] The IBM version of The Wizard and the Princess was released as [[1982 - Adventure in Serenia|Adventure in Serenia]], whose title screen reads "Implemented by Jeff Stephenson."[^ref-26][^ref-27] On Roberta Williams's *Time Zone* (1982) he and Bob Davis are credited as "Program Development Coordinators."[^ref-2] In a 1984 *PCjr Magazine* profile, Ken Williams said that he and Stephenson, "a programmer at Sierra," developed HomeWord for the PCjr while sitting in an airport five hours before a meeting with IBM.[^ref-30] The fan wiki adds that Stephenson led a team of four programmers on HomeWord, a word processor IBM released with the PCjr.[^ref-4]
 
 He then worked on the Adventure Game Interpreter (AGI), first used for [[1984 - King's Quest - Quest for the Crown|King's Quest]] (1984), the game IBM commissioned to show off its PCjr. The PCjr's Video Gate Array could display up to 16 colors at a time.[^ref-8] The Digital Antiquarian writes that IBM flew Ken Williams and Stephenson to its offices in Boca Raton, Florida, to brief them on the PCjr, and that, with Ken busy running the company, the work of turning the proposal into a game engine "largely fell to Jeff Stephenson." The engine was first called the Game Adaptation Language (GAL) before being renamed AGI.[^ref-25] MobyGames credits him with the "New version" and the Apple version of King's Quest.[^ref-2]
 
@@ -87,7 +87,7 @@ Stephenson has described the goal of SCI in his own words: "The whole goal was f
 
 ## Legacy
 
-SCI games remain playable today through [[ScummVM]], which supports Sierra's engines.[^ref-19] The separate FreeSCI project merged into ScummVM in 2009.[^ref-20]
+SCI games remain playable today through [[ScummVM]], which supports Sierra's engines.[^ref-29] The separate FreeSCI project merged into ScummVM in 2009.[^ref-20]
 
 ## Games
 
@@ -155,7 +155,7 @@ Years in this list are MobyGames' credit years; some linked game pages file unde
 
 | Year | Title | Role |
 |------|-------|------|
-| 1991 | The Sierra Network (TSN) | Lead Programmer |
+| 1991 | The Sierra Network (TSN) | Lead Programmer[^ref-5] |
 
 ## References
 
@@ -173,7 +173,6 @@ Years in this list are MobyGames' credit years; some linked game pages file unde
 [^ref-15]: [Wikipedia - Sierra Creative Interpreter](https://en.wikipedia.org/wiki/Sierra_Creative_Interpreter) — SCI introduced with King's Quest IV
 [^ref-17]: [Laine Nooney - Sierra On-Line Origins](https://files.eric.ed.gov/fulltext/EJ1166784.pdf) — TSN as "tragically ahead of its time"
 [^ref-18]: [The Digital Antiquarian - Sierra Gets Creative](https://www.filfre.net/2016/08/sierra-gets-creative/) — Analysis of SCI's object-oriented design
-[^ref-19]: [ScummVM](https://www.scummvm.org/) — Modern SCI engine preservation and emulation
 [^ref-20]: [Linux.com - FreeSCI Merges Into ScummVM](https://www.linux.com/training-tutorials/news-you-might-have-missed-freesci-merges-scummvm-project/) — FreeSCI merger in 2009
 [^ref-21]: [Al Lowe - Larryland, OR: How We (re)Invented the Internet](https://allowe.com/games/larry/inside-stories/larryland.html) — First-hand: Ken assigned Jeff to a language for "modem gaming"; "Jeff called it LSCI"; "Jeff originally called it SCI simply because it ran scripts"; "Jeff was reinventing the entire SCI code base"
 [^ref-22]: [The Digital Antiquarian - The Sierra Network (February 2018)](https://www.filfre.net/2018/02/the-sierra-network/) — "On May 6, 1991, Sierra announced that The Sierra Network was officially a go"
