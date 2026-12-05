@@ -9,14 +9,14 @@ platforms: [Windows, Windows 3.x, Mac]
 series: Dr. Brain
 protagonist: Player (rescuing Dr. Brain)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: The Time Warp of Dr. Brain is an educational puzzle game developed by
   Sierra On-Line in 1996, the fourth installment in the Dr. Brain series.
 tags: [1990s, dr-brain, educational, sierra]
 ---
 # The Time Warp of Dr. Brain
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -158,7 +158,7 @@ Collection Chamber's review noted the opening presentation "lulled me into a fal
 
 ### Technical Achievements
 
-The Time Warp of Dr. Brain was released with comprehensive language support, available in English, German, and French[^ref-43]. The Monkey See Monkey Do word game "can be played entirely with sign language letters at the genius level"[^ref-45]. As Electric Playground noted, "if you found that the puzzles weren't difficult enough at the genius level (unlikely), you might want to go back to the beginning and play them all in German or French and brush up your language skills"[^ref-45]. Under Windows 95, "network play is available"[^ref-45], and Giant Bomb notes "support for online multiplayer"[^ref-39]; MobyGames lists offline play as one player[^ref-1].
+The Time Warp of Dr. Brain was released in English, German and French versions[^ref-43]. The Monkey See Monkey Do word game "can be played entirely with sign language letters at the genius level"[^ref-45]. As Electric Playground noted, "if you found that the puzzles weren't difficult enough at the genius level (unlikely), you might want to go back to the beginning and play them all in German or French and brush up your language skills"[^ref-45]. Under Windows 95, "network play is available"[^ref-45], and Giant Bomb notes "support for online multiplayer"[^ref-39]; MobyGames lists offline play as one player[^ref-1].
 
 Technical specifications included support for 68K and PowerPC architectures on Mac[^ref-3], with minimum requirements of a 486/DX66 processor, 8MB RAM, SVGA display at 640x480 with 256 colors, and a 2x CD-ROM drive[^ref-46]. The Windows version required Windows 3.1 or Windows 95[^ref-46].
 
@@ -170,9 +170,9 @@ Technical specifications included support for 68K and PowerPC architectures on M
 
 ## Legacy
 
-The Time Warp of Dr. Brain represents the end of an era for the original Dr. Brain series, as it was "the final game in Sierra's entries of the Dr. Brain series"[^ref-39]. A direct sequel to The Lost Mind of Dr. Brain[^ref-39], it is credited to Sierra On-Line as developer by MobyGames and on its box[^ref-1][^ref-55]. Giant Bomb notes that "three additional games were created in a revival by Knowledge Adventure"[^ref-39]; Wikipedia says Knowledge Adventure "later released four games based on the original series"[^ref-49], and TV Tropes also lists four[^ref-52]. Knowledge Adventure joined Sierra's corporate family through CUC International, which already owned Sierra: CUC announced in November 1996 that it would buy Knowledge Adventure[^ref-51] and completed the purchase on January 31, 1997, placing it in the CUC Software division alongside Sierra On-Line[^ref-50].
+The Time Warp of Dr. Brain was "the final game in Sierra's entries of the Dr. Brain series"[^ref-39]. A direct sequel to The Lost Mind of Dr. Brain[^ref-39], it is credited to Sierra On-Line as developer by MobyGames and on its box[^ref-1][^ref-55]. Giant Bomb notes that "three additional games were created in a revival by Knowledge Adventure"[^ref-39]; Wikipedia says Knowledge Adventure "later released four games based on the original series"[^ref-49], and TV Tropes also lists four[^ref-52]. Knowledge Adventure joined Sierra's corporate family through CUC International, which already owned Sierra: CUC announced in November 1996 that it would buy Knowledge Adventure[^ref-51] and completed the purchase on January 31, 1997, placing it in the CUC Software division alongside Sierra On-Line[^ref-50].
 
-Upon completing all 10 puzzles, "Dr. Brain is seen passing the starting screen in his time travelling machine, and returning home through a space-time rift"[^ref-40]. Despite mixed modern reception, the game has found preservation through various abandonware sites and continues to be remembered fondly by some players who experienced it as children[^ref-41]. One player noted "I feel like this is definitely one of the forgotten entries in this series, which is a shame"[^ref-41].
+Upon completing all 10 puzzles, "Dr. Brain is seen passing the starting screen in his time travelling machine, and returning home through a space-time rift"[^ref-40]. Despite mixed modern reception, the game is preserved on abandonware sites such as MyAbandonware[^ref-15], and some players on GOG's Dreamlist remember it fondly from childhood[^ref-41]. One player noted "I feel like this is definitely one of the forgotten entries in this series, which is a shame"[^ref-41].
 
 The game's educational approach incorporated "Gardner's theory of multiple intelligences"[^ref-8].
 
@@ -188,7 +188,7 @@ Original Sierra marketing materials preserved in the Wayback Machine showcase th
 
 ## Availability
 
-No GOG or Steam store listing for the game was found on 2026-11-11. The game had 300 votes on GOG's Dreamlist as of November 12, 2026 requesting its release[^ref-41]. One supporter asked: "I'm quite surprised that a Dr. Brain game would even be on the Dreamlist. The series should all be on GoG already!"[^ref-41]
+The game is not sold on GOG or Steam; it has a GOG Dreamlist entry requesting its release[^ref-41]. One supporter asked: "I'm quite surprised that a Dr. Brain game would even be on the Dreamlist. The series should all be on GoG already!"[^ref-41]
 
 ## Downloads
 
