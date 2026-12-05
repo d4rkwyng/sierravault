@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: SCI2.1
 protagonist: Gabriel Knight
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: 'The Beast Within: A Gabriel Knight Mystery is a 1995 full-motion video
  adventure game by Sierra On-Line. Jimmy Maher wrote that "at its best and judged in
  the context of its time, it was one of the most impressive interactive narratives
@@ -19,11 +19,11 @@ tags: [1990s, adventure, gabriel-knight, jane-jensen, sci, sierra]
 ---
 # The Beast Within: A Gabriel Knight Mystery
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-The Beast Within: A Gabriel Knight Mystery is a 1995 full-motion video adventure game by Sierra On-Line. Jimmy Maher wrote that "at its best and judged in the context of its time, it was one of the most impressive interactive narratives yet attempted on a computer by 1995", while cautioning that "it isn't always this best version of itself"[^ref-15]. Unlike its hand-drawn predecessor, this supernatural mystery was produced entirely in full-motion video (FMV)[^ref-12]. Created by Jane Jensen, the game follows Gabriel Knight's second case as a Schattenjäger (shadow hunter), investigating a series of killings around Munich believed to be the work of a werewolf[^ref-12].
+The Beast Within: A Gabriel Knight Mystery is a 1995 full-motion video adventure game by Sierra On-Line. Jimmy Maher wrote that "at its best and judged in the context of its time, it was one of the most impressive interactive narratives yet attempted on a computer by 1995", while cautioning that "it isn't always this best version of itself"[^ref-15]. Unlike its predecessor, this supernatural mystery was produced entirely in full-motion video (FMV)[^ref-12]. Created by Jane Jensen, the game follows Gabriel Knight's second case as a Schattenjäger (shadow hunter), investigating a series of killings around Munich believed to be the work of a werewolf[^ref-12].
 
 The game was a direct sequel to Gabriel Knight: Sins of the Fathers, continuing the story of bookstore owner Gabriel Knight who discovers his heritage as the last in a line of supernatural investigators[^ref-15]. Set several months after the first game, Gabriel has moved to his ancestral castle, Schloss Ritter in Rittersberg, to write a novel[^ref-15][^ref-12], only to be drawn into a new supernatural mystery involving werewolves, the composer Richard Wagner, and King Ludwig II of Bavaria[^ref-15], whose mysterious death the investigation eventually reaches[^ref-59]. Computer Gaming World's Johnny L. Wilson declared it "a graphic adventure benchmark", and PC Gamer US wrote that it "sets a new standard — within the graphic adventure genre, at any rate — for interactive entertainment"[^ref-12].
 
@@ -87,7 +87,7 @@ Computer Gaming World's June 1996 Premier Awards issue (#143), recognizing the b
 
 Retrospective reviews have been equally positive. HonestGamers' retrospective declared that the game "merely settles for being the greatest FMV game of all time" — noting that while it may not surpass its predecessor in that reviewer's eyes, it remains the finest example of the format[^ref-27]. The game's lasting appeal was demonstrated when AdventureGamers.com awarded it 4.5 out of 5 stars in 2004, calling it "an incredible achievement" and "one of the few computer games to actually involve personal, meaningful growth in a player-character"[^ref-60].
 
-Modern critics have praised the game's progressive themes, with VICE describing it as "a subversively campy adventure, bursting at the seams with ambition"[^ref-55]. The game's commercial performance was evidenced by its ranking as the fourth-best-selling computer game in the United States during January 1996[^ref-12] and the 17th-best-selling of the first six months of 1996[^ref-12]. Gabriel Knight: Sins of the Fathers and The Beast Within together sold a combined 300,000 copies by December 1998, which Leslie Gornstein of the *Orange County Register* wrote was "considered a success in the world of adventures, according to Jensen"[^ref-12]. In a contemporary online interview, Sierra programmer Greg Tomko-Pavia said that Phantasmagoria had sold over 700,000 copies, "more than any other Sierra game", and that he did not understand why Gabriel Knight 2, "to my mind superior in every detail", was not doing nearly so well[^ref-15]. IMDb users rate the game 8.9/10 (as of October 2026)[^ref-31].
+A 2021 VICE retrospective called it "a subversively campy adventure, bursting at the seams with ambition" and the game's "queer bromance" "a decidedly progressive development in a big-budget game from the 1990s", while noting that it "falls back on some tired tropes along the way"[^ref-55]. The game's commercial performance was evidenced by its ranking as the fourth-best-selling computer game in the United States during January 1996[^ref-12] and the 17th-best-selling of the first six months of 1996[^ref-12]. Gabriel Knight: Sins of the Fathers and The Beast Within together sold a combined 300,000 copies by December 1998, which Leslie Gornstein of the *Orange County Register* wrote was "considered a success in the world of adventures, according to Jensen"[^ref-12]. In a contemporary online interview, Sierra programmer Greg Tomko-Pavia said that Phantasmagoria had sold over 700,000 copies, "more than any other Sierra game", and that he did not understand why Gabriel Knight 2, "to my mind superior in every detail", was not doing nearly so well[^ref-15]. IMDb users rate the game 8.9/10 (as of October 2026)[^ref-31].
 
 ## Development
 
@@ -244,6 +244,6 @@ The game reached fourth place among US computer-game sales in January 1996[^ref-
 [^ref-68]: [SteamDB – The Beast Within: A Gabriel Knight Mystery](https://steamdb.info/app/496760/) – Steam release date 29 August 2016
 [^ref-69]: [PC Games – Gabriel Knight 2: FMV, Schauspiel & deutsche Fassung](https://www.pcgames.de/Gabriel-Knight-2-The-Beast-Within-Spiel-2918/Specials/Retro-Adventure-Legende-1483735/4/) – German retro feature on the localization: main characters in standard German, locals in Bavarian dialect
 [^ref-70]: [MobyGames – The Beast Within credits (DOS), Wayback February 2025](https://web.archive.org/web/20250214133442/https://www.mobygames.com/game/118/the-beast-within-a-gabriel-knight-mystery/credits/dos/) – "Main Themes Composed by Robert Holmes"; "Additional Orchestration and Arrangement by Jay D. Usher"
-[^ref-71]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Top 150 Games Of All Time", p. 65: "17. Gabriel Knight 2 … A haunting tale from Jane Jensen, the interactive Ann Rice" (spelling checked on the page image)
+[^ref-71]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Top 150 Games Of All Time", p. 65: "17. Gabriel Knight 2 … A haunting tale from Jane Jensen, the interactive Ann Rice"
 [^ref-72]: [Computer Gaming World #143 (June 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_143) – Premier Awards: "GAME OF THE YEAR Gabriel Knight 2: The Beast Within"; "This year's winner was a clear-cut choice"; "Gabriel Knight II is the continuation of a brilliant tradition— the graphic adventure as art"
 [^ref-73]: [GOG – Gabriel Knight 2: The Beast Within changelog](https://api.gog.com/products/1207658837?expand=changelog) – "[WIN] Internal Update (23 April 2018): replaced DOSBox with ScummVM 2.0; enabled Cloud Saves support"
