@@ -10,7 +10,7 @@ series: Space Quest
 engine: Adventure Game Studio
 protagonist: Roger Wilco
 sierra_lineage: Fan Project
-last_updated: '2026-12-04'
+last_updated: '2026-12-05'
 description: 'Space Quest: Vohaul Strikes Back is a non-commercial fan-made sequel
   to Sierra On-Line''s Space Quest series, developed by the volunteer Team VSB in
   Adventure Game Studio. Released free on December 22, 2011 after more than nine
@@ -20,7 +20,7 @@ tags: [2010s, adventure, sierra, space-quest]
 ---
 # Space Quest: Vohaul Strikes Back
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ Space Quest: Vohaul Strikes Back is a non-commercial fan-made sequel to Sierra O
 
 By the team's own estimate, the game is "larger than any installment of the original Space Quest series."[^ref-8] It contains approximately 90 playable rooms, 70 speaking characters, 8,000 lines of dialogue, 7,700 sprites, 50 pieces of music, 80 inventory items, and 60-70 unique ways for Roger Wilco to die.[^ref-1] Rock, Paper, Shotgun praised it as "an excellent tribute to the series and a very enjoyable game in its own right," while GameCola's Nathaniel Hoover went so far as to call it "the best adventure game I've ever played."[^ref-5][^ref-6]
 
-The game was distributed entirely free of charge, as Team VSB never obtained official licensing rights from Activision, the current rights holder of the Space Quest property.[^ref-7] As the developers stated in their FAQ: "Vohaul Strikes Back was made by the fans for the fans. It has never been the intention of Team VSB to gain money from this project."[^ref-8]
+The game was distributed entirely free of charge, as Team VSB never obtained official licensing rights to Space Quest;[^ref-7] the team's FAQ named Activision as the rights holder.[^ref-8] As the developers stated in their FAQ: "Vohaul Strikes Back was made by the fans for the fans. It has never been the intention of Team VSB to gain money from this project."[^ref-8]
 
 > [!info]- Game Info
 > **Developer:** Team VSB[^ref-1]
@@ -47,9 +47,9 @@ Adventure Gamers' Rob Murrant places the game "immediately after Vohaul's defeat
 
 Vohaul, having been defeated twice before by the bumbling janitor, embarks on his most ambitious revenge scheme yet.[^ref-26] Roger takes it upon himself to travel to the ice world of Radon, where Vohaul has established his new base of operations with an army of simian commandos at his disposal.[^ref-26][^ref-3] On arrival, the Aluminum Mallard is destroyed during an accidental missile launch and Beatrice is kidnapped by Vohaul's new right-hand man, Never Kenezer, leaving Roger to wander the desolate surface with his sidekick, The Narrator.[^ref-26] The robot body housing Vohaul's consciousness is humorously powered by a hamster running in a wheel, maintaining the series' tradition of absurdist comedy.[^ref-13]
 
-As Roger navigates the treacherous frozen landscape and infiltrates Vohaul's fortress, he encounters the planet's natives, the Furkunz, who have been oppressed by the mad scientist's regime.[^ref-15] The janitor-turned-hero must rally these natives in revolution while solving puzzles and avoiding the countless deadly traps that await him at every turn. A choice will ultimately be made as "Roger delves into the depths of madness to challenge Vohaul in the ultimate mind game and restore peace to the planet."[^ref-26]
+As Roger navigates the treacherous frozen landscape and infiltrates Vohaul's fortress, he encounters the planet's natives, the Furkunz, who have been oppressed by the mad scientist's regime.[^ref-15] The janitor-turned-hero must lead the natives in a revolution to take back the planet.[^ref-14] A choice will ultimately be made as "Roger delves into the depths of madness to challenge Vohaul in the ultimate mind game and restore peace to the planet."[^ref-26]
 
-The game has two main endings, "Paragon" and "Renegade," depending on player choices.[^ref-7] The short Renegade ending is a serious one that leads into fellow fan game Space Quest: Incinerations, while the Paragon path adds a further set of puzzles in which Roger tries to redeem Vohaul.[^ref-7] In that ending Vohaul makes a "Heel-Face Turn" and he and Roger become friends, which TV Tropes files under "Lighter and Softer" compared to the canon Space Quest games.[^ref-12]
+The game has two main endings, "Paragon" and "Renegade," depending on player choices.[^ref-7] The short Renegade ending is a serious one that leads into fellow fan game Space Quest: Incinerations, while the Paragon path adds a further set of puzzles in which Roger tries to redeem Vohaul.[^ref-7][^ref-12] In that ending Vohaul makes a "Heel-Face Turn" and he and Roger become friends, which TV Tropes files under "Lighter and Softer" compared to the canon Space Quest games.[^ref-12]
 
 ## Gameplay
 
@@ -57,7 +57,7 @@ The game has two main endings, "Paragon" and "Renegade," depending on player cho
 
 According to Sierra Chest, the gameplay "was modeled after the original mouse interface from the Sierra series (minus a smell function), with a few design elements borrowed from LucasArts games such as floating text and multiple dialog options."[^ref-26] As GameCola's Nathaniel Hoover observed, the developers "have come up against all the moon logic, loopy interfaces, timer glitches, obnoxious characters, dopey backtracking, misleading feedback, drastic shifts in tone, and convoluted plot twists the Sierra and LucasArts adventure game catalogs have to offer—and they've learned all the right lessons from them."[^ref-6]
 
-The game presents itself in third-person perspective with 2D animated graphics, using stylized art throughout.[^ref-14] All dialogue is text-driven, as the planned voice pack was never completed, though the developers stated their intention to add speech as a future add-on.[^ref-15] The control scheme uses standard point-and-click mechanics with an inventory system containing up to 80 different items players can collect and combine.[^ref-1]
+The game uses a third-person perspective and what Adventure Gamers classes as stylized art,[^ref-14] with fixed, flip-screen views[^ref-15] and hand-painted backgrounds mixed with Flash animation.[^ref-26] All dialogue is text-driven, as the planned voice pack was never completed, though the developers stated their intention to add speech as a future add-on.[^ref-15] The control scheme uses standard point-and-click mechanics with an inventory system containing up to 80 different items players can collect and combine.[^ref-1]
 
 ### Structure and Progression
 
@@ -108,7 +108,6 @@ Even positive community reviews had reservations. GOG forum user cbingham, who r
 
 **Aggregate Scores:**
 - **MobyGames:** 81% critics (3 ratings), 4.4/5 players (2 ratings)[^ref-15]
-- **IMDB:** 7.1/10 (11 votes)[^ref-20]
 - **Adventure Game Studio:** 91% Overall Enjoyment (11 user ratings, as of April 2013)[^ref-27]
 
 ## Development
@@ -213,7 +212,7 @@ Space Quest: Vohaul Strikes Back contains numerous Easter eggs and pop culture r
 
 The game features multiple endings depending on player choices throughout the adventure:[^ref-7]
 
-- **Paragon Ending:** An additional chapter with more puzzles in which Roger tries to redeem Vohaul[^ref-7]
+- **Paragon Ending:** An additional chapter with more puzzles in which Roger tries to redeem Vohaul[^ref-7][^ref-12]
 - **Renegade Ending:** The short, serious ending that segues into Space Quest: Incinerations[^ref-7]
 - **Secret Developer's Ending:** Unlocked by showing the Highly-Reflective Octuple-Thick Pseudo-Morphed Windshield Glass to every character in the game[^ref-24]
 
@@ -317,7 +316,6 @@ Adventure Gamers' Rob Murrant likened its visuals to "a combination of SQ5 and 6
 [^ref-10]: [Sierra Chest – Music Tracks](https://sierrachest.com/index.php?a=games&id=426&title=space-quest-vohaul-strikes-back&fld=music) – complete soundtrack listing, location names
 [^ref-18]: [Just Adventure – Fan Games Review (Archived)](http://web.archive.org/web/20120318231725/http://justadventure.com/article/99/reviews-roger-these-two-space-quest-fan-made-games-the-sequel) – Greg Collins review, score, technical issues
 [^ref-19]: [IndieGames.com (Archived)](https://web.archive.org/web/20120109033007/http://indiegames.com/2012/01/space_quest_fans_this_is_where.html) – Cassandra Khaw review, voice pack development announcement
-[^ref-20]: [IMDB – Space Quest: Vohaul Strikes Back](https://www.imdb.com/title/tt2879564/) – user rating, cast credits, release information
 [^ref-21]: [Metacritic – Space Quest: Vohaul Strikes Back](https://www.metacritic.com/game/space-quest-vohaul-strikes-back/details/) – release date, publisher info, series significance
 [^ref-22]: [AGS Awards 2011 (Archived)](https://web.archive.org/web/20131113155221/http://www.adventuregamestudio.co.uk/wiki/AGS_Awards_2011) – award wins and nominations, file size
 [^ref-23]: [MobyGames – Screenshots](https://www.mobygames.com/game/space-quest-vohaul-strikes-back/screenshots) – Easter egg documentation, visual commentary
