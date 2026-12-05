@@ -6,15 +6,15 @@ defunct: 2004
 headquarters: "United Kingdom; US studio in Cambridge, Massachusetts"
 notable_games: ["Caesar III", "Pharaoh", "Zeus: Master of Olympus"]
 parent_company: "Sierra On-Line (1995-2004)"
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 ---
 # Impressions Games
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-Impressions Games was a British game developer and publisher founded by David Lester with his partner Edward Grabowski, best known for historical strategy games and its City Building series: Caesar, Pharaoh, Zeus: Master of Olympus and Emperor: Rise of the Middle Kingdom.[^ref-9][^ref-36][^ref-37] Sierra On-Line bought the company in June 1995, and Vivendi Universal Games closed it in spring 2004 (May per CNN/Money; April per MobyGames and Wikipedia).[^ref-23][^ref-27][^ref-24][^ref-20][^ref-9]
+Impressions Games was a British game developer and publisher founded by David Lester, best known for historical strategy games and its City Building series: Caesar, Pharaoh, Zeus: Master of Olympus and Emperor: Rise of the Middle Kingdom.[^ref-9][^ref-37] Computer Gaming World's 1993 profile says Lester and Edward Grabowski "established their company" together.[^ref-36] Sierra On-Line bought the company in June 1995, and Vivendi Universal Games closed it in spring 2004 (May per CNN/Money; April per MobyGames and Wikipedia).[^ref-23][^ref-27][^ref-24][^ref-20][^ref-9]
 
 The studio's early catalog was strategy and business games, among them The Charge of the Light Brigade (1991), and its US division moved from Farmington, Connecticut to Cambridge, Massachusetts.[^ref-9][^ref-20] Its two biggest successes, according to MobyGames, were the Lords of the Realm and Caesar series, both from the collaboration of David Lester and programmer/designer Simon Bradbury.[^ref-20] In June 1999 CNET Gamecenter reported that Impressions had made "$20 million in profits" the year before with "only 40 employees."[^ref-29]
 
@@ -75,7 +75,7 @@ The Impressions name outlived the studio on storefronts: Steam lists Caesar 3 wi
 
 ## Games
 
-Years for linked titles follow their SierraVault pages. Unlinked titles are pre-Sierra releases that have no page under the archive's Sierra-era inclusion rule; their years were carried over from the archive's earlier pages. Merchant Colony, Cohort, Cohort II and Breach 3 appear in Wikipedia's list of games Impressions *published* rather than developed.[^ref-9] PC Gamer counted PowerHouse among Impressions' titles in 1995.[^ref-28] Tornado Ground Attack, Great Napoleonic Battles, Warriors of Releyne, Discovery: In the Steps of Columbus and When Two Worlds War are on Wikipedia's list of games Impressions developed;[^ref-9] their years and genres come from MobyGames.[^ref-39][^ref-40][^ref-41][^ref-42][^ref-43] This table is not exhaustive: Wikipedia's list also names add-ons and data disks, and further published titles such as Emperor of the Mines, Breach 2, Rorke's Drift, The Final Conflict, Crime City, Paladin II and Rules of Engagement 2.[^ref-9]
+Years for linked titles follow their SierraVault pages. Unlinked titles are pre-Sierra releases that have no page under the archive's Sierra-era inclusion rule; their years were carried over from the archive's earlier pages. Merchant Colony, Cohort, Cohort II and Breach 3 appear in Wikipedia's list of games Impressions *published* rather than developed.[^ref-9] MobyGames credits Discovery: In the Steps of Columbus to developer Golden Sector, with Impressions as publisher.[^ref-42] PC Gamer counted PowerHouse among Impressions' titles in 1995.[^ref-28] Tornado Ground Attack, Great Napoleonic Battles, Warriors of Releyne, Discovery: In the Steps of Columbus and When Two Worlds War are on Wikipedia's list of games Impressions developed;[^ref-9] their years and genres come from MobyGames.[^ref-39][^ref-40][^ref-41][^ref-42][^ref-43] This table is not exhaustive: Wikipedia's list also names add-ons and data disks, and further published titles such as Emperor of the Mines, Breach 2, Rorke's Drift, The Final Conflict, Crime City, Paladin II and Rules of Engagement 2.[^ref-9]
 
 | Year | Game | Genre |
 |------|------|-------|
@@ -155,6 +155,6 @@ Years for linked titles follow their SierraVault pages. Unlinked titles are pre-
 [^ref-39]: [MobyGames - Tornado Ground Attack](https://www.mobygames.com/game/70432/tornado-ground-attack/) – Amiga and Atari ST, 1991; Action / Shooter
 [^ref-40]: [MobyGames - Great Napoleonic Battles](https://www.mobygames.com/game/32025/great-napoleonic-battles/) – DOS, Amiga and Atari ST, 1991; turn-based strategy
 [^ref-41]: [MobyGames - Warriors of Releyne](https://www.mobygames.com/game/50154/warriors-of-releyne/) – Amiga and Atari ST, 1992; turn-based strategy
-[^ref-42]: [MobyGames - Discovery: In the Steps of Columbus](https://www.mobygames.com/game/27734/discovery-in-the-steps-of-columbus/) – DOS, Amiga and Atari ST, 1992; turn-based strategy
+[^ref-42]: [MobyGames - Discovery: In the Steps of Columbus](https://www.mobygames.com/game/27734/discovery-in-the-steps-of-columbus/) – DOS, Amiga and Atari ST, 1992; turn-based strategy; developer Golden Sector, publisher Impressions
 [^ref-43]: [MobyGames - When Two Worlds War](https://www.mobygames.com/game/7689/when-two-worlds-war/) – DOS (June 1993) and Amiga (1993); strategy
 [^ref-44]: [Caesar 3 on Steam](https://store.steampowered.com/app/517790/) – Developer: Impressions Games; Publisher: Activision
