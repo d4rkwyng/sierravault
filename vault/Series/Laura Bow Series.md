@@ -7,12 +7,12 @@ first_release: 1989
 last_release: 1992
 total_games: 2
 genre: "Adventure, Mystery"
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 ---
 
 # Laura Bow Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -155,7 +155,7 @@ The series ended after two entries. No source gives a reason; Williams was not t
 
 - [[Roberta Williams]] - Series creator
 - [[Bruce Balfour]] - Designer of The Dagger of Amon Ra
-- [[Josh Mandel]] - Co-writer of The Dagger of Amon Ra
+- [[Josh Mandel]] - Writer of The Dagger of Amon Ra
 - [[King's Quest Series]] - Williams' flagship fantasy series
 - [[Gabriel Knight Series]] - Another Sierra mystery franchise
 - [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] - Williams' first mystery game
@@ -165,7 +165,7 @@ The series ended after two entries. No source gives a reason; Williams was not t
 
 ## References
 
-[^ref-1]: [MobyGames - Laura Bow Mystery series](https://www.mobygames.com/group/62/laura-bow-mystery-series/) – Series group 62 (verified via MobyGames API): "Graphical adventure games by Sierra in the mystery idiom"; CGW November 1996, #13 Most Memorable Game Hero; group lists The Colonel's Bequest, The Dagger of Amon Ra and Parlor Games with Laura Bow (MobyGames 95473)
+[^ref-1]: [MobyGames - Laura Bow Mystery series](https://www.mobygames.com/group/62/laura-bow-mystery-series/) – Series group 62: "Graphical adventure games by Sierra in the mystery idiom"; CGW November 1996, #13 Most Memorable Game Hero; group lists The Colonel's Bequest, The Dagger of Amon Ra and Parlor Games with Laura Bow (MobyGames 95473)
 [^ref-2]: [Adventure Gamers - The Colonel's Bequest review (Wayback, June 9, 2025)](https://web.archive.org/web/20250609194755/https://adventuregamers.com/article/laura_bow_the_colonels_bequest) – 4 stars; "Original sort of game, high replayability"
 [^ref-3]: [Hardcore Gaming 101 - The Colonel's Bequest (Wayback, November 20, 2021)](http://web.archive.org/web/20211120020835/http://www.hardcoregaming101.net/the-colonels-bequest/) – Mystery House lineage; eight acts in fifteen-minute quarters; "The clock does not operate in real time"; hidden points; Psycho reference
 [^ref-4]: [Lemon Amiga - The Colonel's Bequest Review (Wayback, January 26, 2025)](http://web.archive.org/web/20250126084946/https://www.lemonamiga.com/games/reviews/view.php?id=326) – "an early computer version of the classic book 'And then there were none'"; clock "went forward every 15 minutes when you stumbled upon a new clue"
@@ -189,5 +189,5 @@ The series ended after two entries. No source gives a reason; Williams was not t
 [^ref-22]: [Computer Gaming World #117 (April 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_117) – CD-ROM notice: "Audibly enhanced from the original floppy release and featuring a competent cast of voice actors"; "…combine to make this multimedia game a winner"
 [^ref-23]: [Campo Santo Quarterly - Selected Stories from the Days of Laura Bow (Wayback, March 30, 2020)](https://web.archive.org/web/20200330012511/https://quarterly.camposanto.com/selected-stories-from-the-days-of-laura-bow-5302099438a7) – Duncan Fyfe, April 2, 2018: Balfour "the game's director, designer, writer, producer and supporting voice actor"; Josh Mandel on Williams wanting him to write Laura Bow 2 and his Dagger of Amon Ra proposal
 [^ref-24]: [The Games Machine, Issue 29 (April 1990), Internet Archive](https://archive.org/details/the-games-machine-29) – Strategy section, "The Colonel's Bequest" (Sierra), PC, £24.99: "ADVENTURE 89%"; "I thoroughly enjoyed The Colonel's Bequest"
-[^ref-25]: [The One, Issue 18 (March 1990), Internet Archive](https://archive.org/details/theone-magazine-18) – Review of The Colonel's Bequest (Sierra), £24.95: Graphics 80%, Sound 82%, Playability 79%, Value 82%, Overall 80%; sidebar notes no Commodore or Atari ST conversion planned yet
-[^ref-26]: [CU Amiga, Issue 7 (September 1990), Internet Archive](https://archive.org/details/cuamiga-magazine-007) – Keith Campbell's review of the Amiga version (£34.99); the 84% score is as listed in the Wikipedia article's review table
+[^ref-25]: [The One, Issue 18 (March 1990), Internet Archive](https://archive.org/details/theone-magazine-18) – Review of The Colonel's Bequest (Sierra), £24.95: Graphics 80%, Sound 82%, Playability 79%, Value 82%, Overall 80%
+[^ref-26]: [CU Amiga, Issue 7 (September 1990), Internet Archive](https://archive.org/details/cuamiga-magazine-007) – Keith Campbell's review of the Amiga version, p. 57 (Activision/Sierra On-Line, £34.99): Graphics 82%, Sound 77%, Lastability 80%, Playability 69%, Overall 84%
