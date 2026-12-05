@@ -5,12 +5,12 @@ developer: Dynamix, Inc.
 designer: null
 publisher: Sierra On-Line
 genre: Educational
-platforms: [Windows 95, Windows 98]
+platforms: [Windows 95]
 series: Sierra's Driver's Education
 engine: null
 protagonist: Student Driver
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: Driver's Education '98 is an educational driving simulator developed
   by Dynamix and published by Sierra On-Line in 1998, pairing a test-prep Driving
   Academy with a 3D Virtual City and a virtual driving instructor.
@@ -18,11 +18,11 @@ tags: [1990s, educational, sierra, sierra-s-driver-s-education, simulation]
 ---
 # Driver's Education '98
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-Driver's Education '98 is an educational driving simulator developed by [[Dynamix]] and published by [[Sierra On-Line]] for Windows in 1998.[^ref-1][^ref-11][^ref-12] It was among the titles on Sierra's E3 1997 press CD (dated June 10, 1997), where it was listed as "Drivers Education".[^ref-25] The software was designed to help prepare aspiring drivers for both the written examination and the practical driving test.[^ref-1] Its box described it as "TWO-PRODUCTS-IN-ONE", with an interactive test-prep Driving Academy and a 3D Virtual City with real-world physics.[^ref-3]
+Driver's Education '98 is an educational driving simulator developed by [[Dynamix]] and published by [[Sierra On-Line]] for Windows in 1998.[^ref-1][^ref-11][^ref-12] It was among the titles on Sierra's E3 1997 press CD (dated June 10, 1997), where it was listed as "Drivers Education".[^ref-25] MobyGames describes it as a simulator "to help prepare you for the driver's test and examination".[^ref-1] Its box described it as "TWO-PRODUCTS-IN-ONE", with an interactive test-prep Driving Academy and a 3D Virtual City with real-world physics.[^ref-3]
 
 Players drive around a virtual city with a talkative virtual driving instructor. The MobyGames credits name him "Driver Ed", voiced by Jim Waid, while abandonware descriptions call him "Ed".[^ref-23][^ref-4] The program took into account the driving laws of different U.S. states, offering lessons and tests appropriate to the state the user selected at the start.[^ref-4]
 
@@ -33,7 +33,7 @@ Driver's Education was sold with a money-back guarantee.[^ref-4][^ref-7] Accordi
 > **Director:** Bill Money[^ref-23]
 > **Publisher:** Sierra On-Line[^ref-11]
 > **Engine:** Described by Wired (1997) as a simulation engine "built nearly from scratch"[^ref-28]
-> **Platforms:** Windows 95, Windows 98[^ref-3]
+> **Platforms:** Windows 95[^ref-3][^ref-24]
 > **Release Year:** 1998[^ref-1][^ref-12]
 > **Rating:** ESRB E for Everyone (Edutainment, Informational)[^ref-29]
 > **Series:** Sierra's Driver's Education
@@ -171,7 +171,7 @@ Lessons and tests were customized to the user's state.[^ref-4] Kids Domain noted
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Driver's Education '98 | 1998 | Windows 95/98 | Initial release[^ref-1] |
+| Driver's Education '98 | 1998 | Windows 95 | Initial release[^ref-1][^ref-24] |
 | Driver's Education 99 | 1998 | Windows | Improved graphics and more driving simulations; 65 lessons; force-feedback support[^ref-5][^ref-7][^ref-9] |
 
 The 1999 edition offered improved graphics and more driving simulations.[^ref-4][^ref-7] Its CodeWeavers listing adds new lessons on graduated licensing and road rage, force-feedback support, and an on-line parents' guide.[^ref-9]
@@ -287,7 +287,7 @@ Driver's Education '98 is an example of educational software built by a studio b
 [^ref-16]: [Internet Archive – DRIVERED](https://archive.org/details/DRIVERED) – preservation upload, Windows 10 note
 [^ref-17]: [IGCD – Vehicle Database](https://www.igcd.net/game.php?id=100003078) – vehicle list, no damage modeling
 [^ref-18]: [Reddit r/retrogaming](https://www.reddit.com/r/retrogaming/comments/1286hjr/anyone_ever_play_the_pc_game_drivers_education/) – middle school library recollection
-[^ref-19]: No Steam listing found (Steam store search, checked October 29, 2026) – game not available on Steam
+[^ref-19]: No Steam listing – game not available on Steam
 [^ref-23]: [MobyGames – Driver's Education '98 Credits](https://www.mobygames.com/game/21374/drivers-education-98/credits/) – full credits incl. Driver Ed Voice (Jim Waid), Classroom Instructor Voice (Jane Chase), special thanks
 [^ref-24]: [Sierra.com – Drivers Education '98 System Requirements (Wayback, Feb 1998)](http://web.archive.org/web/19980214125954/http://sierra.com:80/titles/driversed/showroomsystemreq.html) – minimum/recommended specs, 256-color SVGA, controller and 3Dfx support
 [^ref-25]: [Internet Archive – Sierra E3 1997 Screen Shot CD (1997-06-10)](https://archive.org/details/SierraE31997ScreenShotCD19970610) – Driver's Education 98 among the titles on Sierra's E3 1997 press disc
