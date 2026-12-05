@@ -11,7 +11,7 @@ series: IndyCar Racing
 engine: Racing simulation technology
 protagonist: Racing Driver (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: IndyCar Racing II is a racing simulation of the 1995 CART IndyCar season,
   developed by Papyrus Design Group and published by Sierra On-Line for DOS, Windows 95
   and Macintosh.
@@ -19,7 +19,7 @@ tags: [1990s, indycar-racing, racing, sierra]
 ---
 # IndyCar Racing II
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -120,7 +120,7 @@ Sierra posted a Windows 95 upgrade on September 4, 1996, which let owners of the
 
 ## Legacy
 
-Computer Gaming World's February 1996 review named IndyCar Racing II the "latest inductee" of its Racing Sim Hall of Fame, after Indianapolis 500: The Simulation (1989), World Circuit (1992), IndyCar Racing (1993) and NASCAR Racing (1994)[^ref-34]. TV Tropes calls IndyCar Racing II "likely the most realistic indycar simulation ever made"[^ref-24]. Macworld gave it its "Best Sports Game" award in the 1997 Macintosh Game Hall of Fame, where Steven Levy wrote that "this champion of race games has just about everything"[^ref-28][^ref-1].
+Computer Gaming World's February 1996 review named IndyCar Racing II the "latest inductee" of its Racing Sim Hall of Fame, after Indianapolis 500: The Simulation (1989), World Circuit (1992), IndyCar Racing (1993) and NASCAR Racing (1994)[^ref-34]. TV Tropes calls IndyCar Racing II "likely the most realistic indycar simulation ever made"[^ref-24]. Macworld gave it its "Best Sports Game" award in the 1997 Macintosh Game Hall of Fame, where Steven Levy wrote that "this champion of race games has just about everything else"[^ref-28][^ref-1].
 
 ### Awards
 

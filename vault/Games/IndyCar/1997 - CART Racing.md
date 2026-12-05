@@ -7,16 +7,16 @@ publisher: Sierra On-Line
 genre: Racing
 platforms: [DOS, Windows]
 series: IndyCar Racing
-engine: Papyrus physics engine
+engine: Papyrus in-house engine (no specific name given in sources)
 protagonist: Player-created driver
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: CART Racing is Sierra's 1997 re-release of Papyrus Design Group's IndyCar Racing II, renamed after CART lost the IndyCar name and bundled with Rendition 3D acceleration support and patches.
 tags: [1990s, indycar-racing, racing, sierra]
 ---
 # CART Racing
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -31,7 +31,7 @@ MobyGames notes that the re-release "had some trouble finding an audience": its 
 > **Designer:** Original IndyCar Racing II design team, including David Kaemmer, Adam Levesque and Matt Sentell[^ref-11]
 > **Producer (CART Racing):** Mike Lescault[^ref-3]
 > **Publisher:** [[Sierra On-Line]][^ref-3]
-> **Engine:** Papyrus physics engine[^ref-4]
+> **Engine:** Papyrus in-house engine (no specific name given in sources)
 > **Platforms:** DOS, Windows[^ref-3]
 > **Release Year:** 1997
 > **Series:** IndyCar Racing
@@ -66,9 +66,9 @@ CART Racing has no puzzles. Its challenge is car setup and racecraft. GameRevolu
 
 Most contemporary reviews covered the game under its original IndyCar Racing II title. GameSpot gave it 7.8 out of 10, and Computer Games Magazine gave it 4 out of 5[^ref-5]. PC Games graded it B in a review by Bill Meyer in its December 1995 issue[^ref-5].
 
-Computer Gaming World's editors wrote that the game "takes the already excellent IndyCar design and adds much-improved driver AI"[^ref-5]. MobyGames lists a Computer Gaming World 1997 Sports Game of the Year award for this game, but the award text in Computer Gaming World #164 (March 1998) names Microsoft's CART Precision Racing, co-winner with Baseball Mogul[^ref-30][^ref-3]. Steven Levy of Macworld wrote that "this champion of race games has just about everything," and the game received Macworld's 1996 "Best Sports Game" award[^ref-5].
+Gordon Goble reviewed IndyCar Racing II in Computer Gaming World #139 (February 1996), calling it "abundantly tougher than the original IndyCar" and "authentic to the point of distraction", and the issue's racing-sim feature named it the "latest inductee" of its Racing Sim Hall of Fame, after Indianapolis 500: The Simulation (1989), World Circuit (1992), IndyCar Racing (1993) and NASCAR Racing (1994)[^ref-33]. An earlier preview in the December 1995 issue said the game would be available in DOS, Windows 95 and Mac versions[^ref-34]. In its 1996 Premier Awards, Computer Gaming World's editors wrote that the game "takes the already excellent IndyCar design and adds much-improved driver AI"[^ref-32]. MobyGames lists a Computer Gaming World 1997 Sports Game of the Year award for this game, but the award text in Computer Gaming World #164 (March 1998) names Microsoft's CART Precision Racing, co-winner with Baseball Mogul[^ref-30][^ref-3]. Steven Levy of Macworld wrote that "this champion of race games has just about everything else," and the game received "Best Sports Game" in Macworld's 1997 Macintosh Game Hall of Fame (January 1997 issue), a review of the Mac version[^ref-31].
 
-Computer Games Strategy Plus named IndyCar Racing II the best computer racing simulation of 1995[^ref-5]. It was also the runner-up for Computer Gaming World's 1995 "Simulation of the Year" award[^ref-5].
+Computer Games Strategy Plus named IndyCar Racing II the best computer racing simulation of 1995[^ref-5]. Computer Gaming World's 1996 Premier Awards (June 1996) named it one of the finalists for "Simulation of the Year"; EF2000 won[^ref-32].
 
 ### Modern Assessment
 
@@ -77,7 +77,7 @@ MobyGames user Twilightseer titled a review "One of the greatest racing games of
 The game still has an active fan community at CART Racing Headquarters (icr2.net), which continues to release car sets, tracks and tools[^ref-2].
 
 **Aggregate Scores:**
-- **MobyGames (IndyCar Racing II):** 83% critic average[^ref-11]
+- **MobyGames (IndyCar Racing II):** 82% critic average (21 ratings)[^ref-11]
 - **MobyGames (CART Racing):** 3.3/5 player rating[^ref-3]
 - **MyAbandonware:** 4.83/5 (12 votes)[^ref-13]
 - **Amazon:** 5.0/5 (1 rating)[^ref-14]
@@ -175,15 +175,18 @@ MobyGames notes that the CART Racing re-release struggled to find buyers. Its Re
 ### Awards
 
 - Computer Games Strategy Plus: Best Computer Racing Simulation of 1995 (as IndyCar Racing II)[^ref-5]
-- Macworld 1996 Best Sports Game Award (as IndyCar Racing II)[^ref-5]
-- Computer Gaming World 1995 Simulation of the Year: runner-up (as IndyCar Racing II)[^ref-5]
+- Macworld 1997 Macintosh Game Hall of Fame: Best Sports Game (as IndyCar Racing II, Mac version)[^ref-31]
+- Computer Gaming World 1996 Premier Awards, Simulation of the Year: finalist; EF2000 won (as IndyCar Racing II)[^ref-32]
 
 ### Collections
 
 CART Racing appeared in several compilation releases:
 - PC Gamer Editors' Choice Collection[^ref-22]
 - Best of Sierra Nr.12[^ref-22]
-- An entry Sierra Chest lists only as "German release"[^ref-22]
+- Sierra's Editor's Choice Collection, whose CART Racing disc includes the Rendition files; the set also holds Front Page Sports Golf, Caesar II, You Don't Know Jack and Rama[^ref-18]
+- 3 Hot Sierra Games (Australia), with CART Racing, Front Page Pro Golf 98 and Caesar II[^ref-18]
+
+MobyGames also lists IndyCar Racing II as included in Le Meilleur de Sierra II (1998), USA Racing Power (1997) and Die Ultimative PC-Spielesammlung für die ganze Familie (2000)[^ref-11].
 
 ### Fan Projects
 
@@ -204,7 +207,7 @@ David Noonan's track converter can turn CART Racing tracks into tracks for Grand
 
 ### Critical Perspective
 
-CART Racing was Papyrus's last game based on modern-day open-wheel racing. GameSpot describes it as "Papyrus' parting nod to modern-day, open-wheeled automotive competition"[^ref-4]. It has not been re-released on modern storefronts. In a GOG forum discussion of sports and racing games, one participant wrote that "old racing and sports games with licenses are 99% no-go" for digital re-releases. Another said that "negotiating about rights which involve companies that [no] longer exist, people who are no longer alive, digital platforms that no longer have commercial life, is unfortunately a big task that is often not worth the effort"[^ref-23].
+CART Racing was Papyrus's last game based on modern-day open-wheel racing. GameSpot describes it as "Papyrus' parting nod to modern-day, open-wheeled automotive competition"[^ref-4]. It has not been re-released on modern storefronts. In a GOG forum discussion of sports and racing games, users gave their opinions on why: one participant wrote that "old racing and sports games with licenses are 99% no-go" for digital re-releases, and another said that "negotiating about rights which involve companies that [no] longer exist, people who are no longer alive, digital platforms that no longer have commercial life, is unfortunately a big task that is often not worth the effort"[^ref-23].
 
 ## Note on Related Titles
 
@@ -217,7 +220,7 @@ This page covers the Papyrus/Sierra CART Racing (1997). Several other games use 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on Steam, GOG, or other modern digital storefronts. Licensing complications make a commercial re-release unlikely[^ref-23] (checked 2026-11-12)
+- As of December 2026 it has no GOG or Steam listing. GOG forum users have suggested that licensing makes re-releases of old licensed sports games unlikely[^ref-23]
 - [GOG Dreamlist – IndyCar Racing II](https://www.gog.com/dreamlist/game/indycar-racing-ii-1995): community Dreamlist entry for re-release requests
 
 **Download / Preservation**
@@ -240,7 +243,7 @@ This page covers the Papyrus/Sierra CART Racing (1997). Several other games use 
 [^ref-1]: [Internet Archive – Super Games 2000 nº 1: CART Racing](https://archive.org/details/cart-racing-cdrom) – "Super Games 2000" edition of the CD; description "1997 re-release of IndyCar Racing II"; the 1997-11-04 date was entered by the uploader
 [^ref-2]: [CART Racing Headquarters (ICR2.net)](https://www.icr2.net/) – game description, platform information, fan community, Second Wind patch
 [^ref-3]: [MobyGames – CART Racing](https://www.mobygames.com/game/4534/cart-racing/) – description, credits, title-change and OEM-bundle trivia, specs
-[^ref-4]: [GameSpot – History of Papyrus Racing Games](https://www.gamespot.com/articles/history-of-papyrus-racing-games/1100-6103365/) – David Kaemmer quotes, company history, development philosophy
+[^ref-4]: [GameSpot – History of Papyrus Racing Games (Wayback Machine)](https://web.archive.org/web/20200104210717/https://www.gamespot.com/articles/history-of-papyrus-racing-games/1100-6103365/) – David Kaemmer quotes, company history, development philosophy
 [^ref-5]: [Wikipedia – IndyCar Racing II](https://en.wikipedia.org/wiki/IndyCar_Racing_II) – review scores, sales data, awards, designers, technical specifications
 [^ref-6]: [Amazon – CART Racing Manual](https://www.amazon.com/Cart-Racing-Papyrus-Design-Group/dp/B000I8BR6A) – manual contents, publisher
 [^ref-7]: [Squakenet – CART Racing](https://www.squakenet.com/game/cart-racing/) – gameplay description, car speeds
@@ -264,3 +267,7 @@ This page covers the Papyrus/Sierra CART Racing (1997). Several other games use 
 [^ref-28]: [Grand Prix 2 Racing – Windy gets a second wind](https://grandprix2.racing/file/misc/view/windy-gets-a-second-wind) – Second Wind patch for the Windows version; Wide 0.70, Basic 0.41
 [^ref-29]: [Golden Era Sim Racing – ICR2 Rendition](https://www.goldenerasimracing.com/indycar-racing-ii/indycar-ii-rendition) – Rendition install guide; special game version and Microsoft Store wrapper
 [^ref-30]: [Computer Gaming World, issue 164 (March 1998) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_164) – Premier Awards, Sports Games of the Year feature (Baseball Mogul and Microsoft's CART Precision Racing)
+[^ref-31]: [Macworld, "1997 Macintosh Game Hall of Fame" by Steven Levy, January 1997, p. 130 (Wayback Machine)](https://web.archive.org/web/20030108183053/http://www.macworld.com/1997/01/features/3158.html) – Best Sports Game: IndyCar II; Mac-only radio feature
+[^ref-32]: [Computer Gaming World, issue 143 (June 1996) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_143) – CG Premier Awards 1996, Simulation of the Year: EF2000 won; IndyCar 2 named among the finalists
+[^ref-33]: [Computer Gaming World, issue 139 (February 1996) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_139) – Gordon Goble's IndyCar Racing II review, "Lapping It Up"; Racing Sim Hall of Fame feature
+[^ref-34]: [Computer Gaming World, issue 137 (December 1995) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_137) – IndyCar Racing II preview; DOS, Windows 95 and Mac versions
