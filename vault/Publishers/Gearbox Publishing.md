@@ -5,11 +5,11 @@ founded: 2015
 headquarters: "Frisco, Texas, United States"
 parent_company: "The Gearbox Entertainment Company (Take-Two Interactive / 2K, since June 2024)"
 related_companies: ["Gearbox Software"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-05"
 ---
 # Gearbox Publishing
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -28,6 +28,7 @@ After THQ's bankruptcy, Gearbox Software won Homeworld at THQ's final asset auct
 ## Games Published
 
 - **2016** — [[2016 - Homeworld - Deserts of Kharak|Homeworld: Deserts of Kharak]] — Notes: Prequel, developed by Blackbird Interactive[^ref-19]
+- **2022** — Homeworld Mobile — Notes: Free-to-play MMO for Android and iOS, developed by Stratosphere Games; launched globally October 11, 2022[^ref-32]
 - **2024** — [[2024 - Homeworld 3|Homeworld 3]] — Notes: New mainline entry, developed by Blackbird Interactive[^ref-21][^ref-2]
 
 [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] (2015) was published by Gearbox Software, according to MobyGames and GOG; Steam now lists Gearbox Publishing and 2K as its publishers.[^ref-20][^ref-6][^ref-5] Steam also lists Gearbox Publishing and 2K as publishers of Homeworld: Deserts of Kharak and Homeworld 3, while the Epic Games Store lists 2K Games, Inc. as publisher of Homeworld 3.[^ref-29][^ref-28][^ref-31]
@@ -67,3 +68,4 @@ Beyond Homeworld, 2K's Gearbox history page credits Gearbox Publishing with laun
 [^ref-29]: [Steam - Homeworld: Deserts of Kharak](https://store.steampowered.com/app/281610/Homeworld_Deserts_of_Kharak/) - Blackbird Interactive; published by Gearbox Publishing and 2K; released January 20, 2016
 [^ref-30]: [2K - Gearbox history](https://2k.com/en-US/studios/gearbox/history/) - 2023: Remnant 2 "launched by Gearbox Publishing"; Blanc and Relic Hunters Legend introduced by Gearbox Publishing
 [^ref-31]: [Epic Games Store - Homeworld 3](https://store.epicgames.com/en-US/p/homeworld-3) - Developer Blackbird Interactive; Publisher 2K Games, Inc.
+[^ref-32]: [Gearbox Publishing – Homeworld Mobile launches globally on iOS and Android (Wayback)](https://web.archive.org/web/20221209233229/https://www.gearboxpublishing.com/press_release/homeworld-mobile-launches-globally-on-ios-and-android/) – October 11, 2022 press release
