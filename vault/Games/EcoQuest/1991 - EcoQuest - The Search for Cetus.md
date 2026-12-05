@@ -10,14 +10,14 @@ series: EcoQuest
 engine: SCI1
 protagonist: Adam Greene
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: '**EcoQuest: The Search for Cetus** is an educational adventure game
   that teaches environmental ethics and marine conservation.'
 tags: [1990s, ecoquest, educational, jane-jensen, sci, sierra]
 ---
 # EcoQuest: The Search for Cetus
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -99,7 +99,7 @@ Collection Chamber's retrospective review notes that "Adam does shuffle a little
 
 ### Origins
 
-According to the Digital Antiquarian, Gano Haine pitched EcoQuest when Sierra invited designers to propose ideas for its new Discovery line. The idea grew from a teenage memory of a beach she visited with children's summer camps, which she later found covered with litter and with sewage running into the ocean[^ref-27]. After the idea was accepted, Sierra assigned Jane Jensen to work with her as co-designer, making EcoQuest "the first computer game in history that was the product of an all-female design team"[^ref-27]. Bill Davis is credited as the game's Creative Director[^ref-30]; Wikipedia credits him with the original concept[^ref-1], but the Digital Antiquarian's more detailed account attributes the idea to Haine[^ref-27].
+According to the Digital Antiquarian, Gano Haine pitched EcoQuest when Sierra invited designers to propose ideas for its new Discovery line. The idea grew from a teenage memory of a beach she visited with children's summer camps, which she later found covered with litter and with sewage running into the ocean[^ref-27]. After the idea was accepted, Sierra assigned Jane Jensen to work with her as co-designer; the Digital Antiquarian's Jimmy Maher calls EcoQuest "the first computer game in history that was the product of an all-female design team"[^ref-27]. Bill Davis is credited as the game's Creative Director[^ref-30]; Wikipedia credits him with the original concept[^ref-1], but the Digital Antiquarian's more detailed account attributes the idea to Haine[^ref-27].
 
 Jimmy Maher places the game alongside the wave of environmental media attention that followed the first international Earth Day on April 22, 1990[^ref-27].
 
@@ -195,7 +195,7 @@ The Digital Antiquarian judges that "the science behind the two games still hold
 [^ref-18]: [IGN Walkthrough](https://www.ign.com/articles/2003/11/14/ecoquest-the-search-for-cetus-walkthrough-435827) – Introduction describing the game
 [^ref-19]: [Just Adventure – EcoQuest points list by Avi Machness](https://www.justadventure.com/walkthrough/eco-quest-2/) – 725-point scoring
 [^ref-20]: [Abandonware DOS](https://www.abandonwaredos.com/abandonware-game.php?abandonware=EcoQuest:+The+Search+for+Cetus&gid=2593) – Community rating, SCI engine, PC Review Issue 8 excerpt
-[^ref-21]: [IMDb – EcoQuest 1: The Search for Cetus (Video Game 1991)](https://www.imdb.com/title/tt1654817/) – User rating 8.0/10 from 23 votes (read November 11, 2026)
+[^ref-21]: [IMDb – EcoQuest 1: The Search for Cetus (Video Game 1991)](https://www.imdb.com/title/tt1654817/) – User rating 8.0/10 from 23 votes (November 2026)
 [^ref-23]: [MobyGames](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/) – Description (twelve-year-old Adam, no death or unwinnable states), DOS release, critic and player scores
 [^ref-24]: [Sierra Music Central](http://www.sierramusiccentral.com/eq.html) – "Composer: Chris Braymen"
 [^ref-25]: [Collection Chamber](https://collectionchamber.blogspot.com/p/ecoquest-search-for-cetus.html) – Box text, series legacy assessment, review
