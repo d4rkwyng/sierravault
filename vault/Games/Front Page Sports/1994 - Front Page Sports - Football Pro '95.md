@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: null
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: 'Front Page Sports: Football Pro ''95 is the third version of Dynamix''s
   Front Page Sports: Football simulation series, released for DOS on October 25, 1994
   with an official NFL licence, the CAMS camera system and an expanded play editor.'
@@ -18,11 +18,11 @@ tags: [1990s, dynamix, front-page-sports, sierra]
 ---
 # Front Page Sports: Football Pro '95
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-Front Page Sports: Football Pro '95 is the third version of [[Dynamix]]'s Front Page Sports: Football simulation series, released on October 25, 1994 for DOS[^ref-1]. It was officially licensed by the NFL, featuring the complete rosters of all 28 NFL teams with the 1994/95 NFLPA players and their stats[^ref-1]; it was the first game in the series with an NFL team licence, Sierra's licensing agreement being with both the NFL and the NFLPA[^ref-1][^ref-30]. The 1993 *Football Pro* had already added real player names under an NFLPA agreement, but with fictional team names[^ref-24][^ref-33]. The game was published by [[Sierra On-Line]][^ref-1].
+Front Page Sports: Football Pro '95 is the third version of [[Dynamix]]'s Front Page Sports: Football simulation series, released on October 25, 1994 for DOS[^ref-1]. It was officially licensed by the NFL, featuring the complete rosters of all 28 NFL teams with the 1994/95 NFLPA players and their stats[^ref-1]; it was the first game in the series with an NFL team licence, Sierra's licensing agreement being with both the NFL and the NFLPA[^ref-1][^ref-30][^ref-33]. The 1993 *Football Pro* had already added real player names under an NFLPA agreement, but with fictional team names[^ref-24][^ref-33]. The game was published by [[Sierra On-Line]][^ref-1].
 
 The '95 edition was released during a transitional period for Sierra On-Line, with [[Dynamix]], "the most consistent of Sierra's subsidiary studios", delivering "solid performers" in non-adventure games including Football Pro '95[^ref-3]. Home of the Underdogs called it "the definitive version of Dynamix' excellent FPS: Football series -- at least until Internet play was included with the FPS: Football Pro '97 version"[^ref-4]. It was available in both diskette and CD-ROM formats, with the CD-ROM version containing more stock plays (10,000 against the floppy's 3,000)[^ref-1][^ref-6].
 
@@ -151,7 +151,7 @@ A forum user describes the fully patched version as "v1.03"[^ref-15].
 - The game is started by typing "hike", according to a user comment on MyAbandonware[^ref-17]
 - On Android DOSBox ports, the unpatched game "tends to crash at half-time", while the patched version triggers manual look-up copy protection[^ref-15]
 
-MyAbandonware lists the game as supported on DOSBox 0.61[^ref-17]. Patched versions require looking up codes in the manual[^ref-15].
+Patched versions require looking up codes in the manual[^ref-15].
 
 ### Easter Eggs and Trivia
 
@@ -233,7 +233,7 @@ The series as a whole influenced later sports games: Wikipedia credits it with f
 [^ref-13]: [Steam Community – "Original Front Page Sports Football Sierra" thread (Front Page Sports Football, 2014, Cyanide)](https://steamcommunity.com/app/316700/discussions/0/613937942917550178/) – user Wolf's post (Oct 2, 2014) on the original series
 [^ref-14]: [IGN – Front Page Sports: Football Pro '95](https://www.ign.com/games/front-page-sports-football-pro-95) – game page linking "Ten Sports Games That Need To Be Remade"
 [^ref-15]: [Football Idiot Forum](https://www.footballidiot.com/forum/viewtopic.php?t=5242) – tablet emulation, patched v1.03, manual look-up copy protection
-[^ref-17]: My Abandonware – Front Page Sports: Football Pro '95 Season (myabandonware.com) – user rating 4.54/5 from 13 votes (October 26, 2026); DOSBox "Supported on 0.61"; a user comment (2018-11-13) says to type "hike" to run the game
+[^ref-17]: My Abandonware – Front Page Sports: Football Pro '95 Season (myabandonware.com) – user rating 4.54/5 from 13 votes (October 26, 2026); a user comment (2018-11-13) says to type "hike" to run the game
 [^ref-19]: [Sierra Help – FPS Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/FPSSeriesUpdates.html) – fbp95 (1.02) and fbp95_13 update files
 [^ref-20]: [Steam – Front Page Sports Football (Cyanide Studio, 2014)](https://store.steampowered.com/app/316700/) – unrelated 2014 game; developer Cyanide Studio, released Oct 2, 2014
 [^ref-21]: [GM Games Forum – VPNFL Mod](https://web.archive.org/web/20260131055418/https://forums.gmgames.org/files/file/60-fb-pro-98-essential-mod-fix-stats-vpnfl99/) – Football Pro '98 modding community, VPNFL mod description
