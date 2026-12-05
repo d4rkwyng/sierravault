@@ -10,20 +10,20 @@ series: Jawbreaker
 engine: Machine Language
 protagonist: Animated Jaws/Teeth
 sierra_lineage: Core Sierra
-last_updated: '2026-11-14'
+last_updated: '2026-12-05'
 description: Jawbreaker is a 1981 maze-chase action game by John Harris for the Atari
   8-bit computers, published by On-Line Systems, later Sierra On-Line.
 tags: [1980s, jawbreaker, sierra]
 ---
 # Jawbreaker
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-Jawbreaker is a maze-chase action game originally developed by John Harris for the Atari 8-bit computers and published by On-Line Systems (later Sierra On-Line) in 1981[^ref-5]. The game is essentially a Pac-Man clone that tasks players with controlling a small yellow set of animated jaws through a maze, collecting dots while avoiding enemy "jawbreakers" that patrol the corridors[^ref-10][^ref-28]. *Computer Gaming World*'s reviewer called it Pac-Man "though there are a couple of amusing and original alterations," concluding: "This is not merely an arcade game transplant"[^ref-24].
+Jawbreaker is a maze-chase action game originally developed by John Harris for the Atari 8-bit computers and published by On-Line Systems (later Sierra On-Line) in 1981[^ref-5]. The game is essentially a Pac-Man clone that tasks players with controlling a set of animated jaws through a maze, collecting dots while avoiding enemy "jawbreakers" that patrol the corridors[^ref-10][^ref-28]. *Computer Gaming World*'s reviewer called it Pac-Man "though there are a couple of amusing and original alterations," concluding: "This is not merely an arcade game transplant"[^ref-24].
 
-The game became notable for being one of the first third-party titles for the Atari 800 to make good use of the machine's special hardware[^ref-4]. It was widely lauded by contemporary reviewers, with *Computer Gaming World* noting that "when I first saw the program, I could not bring myself to believe the game was not written by Atari"[^ref-5][^ref-24]. Jawbreaker became a major seller for Sierra On-Line and won Best Computer Action Game at the 3rd annual Arkie Awards in 1982[^ref-5]. The story of its creation forms a portion of Steven Levy's 1984 book *Hackers*[^ref-4][^ref-5].
+The game became notable for being one of the first third-party titles for the Atari 800 to make good use of the machine's special hardware[^ref-4]. It was widely lauded by contemporary reviewers, with *Computer Gaming World* noting that "when I first saw the program, I could not bring myself to believe the game was not written by Atari"[^ref-5][^ref-24]. Jawbreaker became a major seller for Sierra On-Line and won Best Computer Action Game in the third annual Arkie Awards, which honored 1981 and were announced in 1982[^ref-31][^ref-5]. The story of its creation forms a portion of Steven Levy's 1984 book *Hackers*[^ref-4][^ref-5].
 
 Jawbreaker's history is intertwined with one of the early video game industry's notable legal disputes. Atari took On-Line Systems to court over the game's similarity to Pac-Man, but failed to win a preliminary injunction, and Jawbreaker stayed on sale[^ref-23][^ref-24]. Legal issues made Harris's different Atari 2600 design the template for later versions, sold as both Jawbreaker and Jawbreaker II[^ref-5].
 
@@ -40,9 +40,9 @@ Jawbreaker's history is intertwined with one of the early video game industry's 
 
 ## Story Summary
 
-Jawbreaker does not feature a traditional narrative storyline, instead presenting players with an arcade-style gameplay experience set in a candy-themed maze environment[^ref-23]. The player controls a set of animated jaws—represented as a small yellow chomping mouth—navigating through corridors filled with purple dots to collect[^ref-9]. The antagonists are the titular "jawbreakers," which take the place of Pac-Man's ghosts[^ref-23] and appear as smiley faces that pursue the player through the maze[^ref-9][^ref-11].
+Jawbreaker does not feature a traditional narrative storyline, instead presenting players with an arcade-style gameplay experience set in a candy-themed maze environment[^ref-23]. The player controls a set of animated jaws—represented as a mouthful of chomping teeth—navigating through corridors filled with purple dots to collect[^ref-9][^ref-31]. The antagonists are the titular "jawbreakers," which take the place of Pac-Man's ghosts[^ref-23] and appear as smiley faces that pursue the player through the maze[^ref-9][^ref-11].
 
-The candy store theme permeates the game's visual design and power-up items[^ref-10]. Rather than fruit bonuses as in Pac-Man, Jawbreaker features candy-themed bonus items including candy canes, lollipops, and candy hearts that appear for additional points[^ref-11]. A sailing boat also rarely appears in the maze as a special bonus item[^ref-9]. In the death sequence, when a jawbreaker catches the player, the player's teeth fall out[^ref-9][^ref-10].
+The candy store theme permeates the game's visual design and power-up items[^ref-10]. Rather than fruit bonuses as in Pac-Man, Jawbreaker features candy-themed bonus items including candy canes, lollipops, and candy hearts that appear for additional points[^ref-11]. A sailing boat is also listed as a bonus item worth 500 points, although the Sierra Chest walkthrough's author notes that after countless plays of the Apple II release he had yet to see it[^ref-9]; *Electronic Games* (March 1982) lists "toy sailboats" among the bonus objects, worth 100 to 500 points[^ref-31]. In the death sequence, when a jawbreaker catches the player, the player's teeth fall out[^ref-9][^ref-10].
 
 Between levels, the game displays an intermission in which an animated toothbrush brushes the player character's teeth[^ref-10][^ref-23]. *Computer Gaming World*'s reviewer thought the theme "holds together better than even the arcade game itself"[^ref-24].
 
@@ -68,9 +68,9 @@ The maze design varies across different versions of the game, with the original 
 
 ### Contemporary Reviews
 
-Jawbreaker received critical acclaim on release[^ref-13]. *Computer Gaming World* reviewer John Anderson gave it four stars, writing: "As for the graphics and sound, when I first saw the program, I could not bring myself to believe the game was not written by Atari"[^ref-5][^ref-24]. Atarimania user Jim Kuchera wrote in a 2006 comment: "I just can't say enough good about this fantastic Pac-Clone. It is fast, has wonderful graphics, cute between scenes 'tooth brushing', and serves up superb sound effects"[^ref-6]. Reviewing it alongside *Snack Attack* in *Creative Computing Video & Arcade Games* (Spring 1983), a reviewer signing as DHA noted that the people who own the coin-op rights to *Pac-Man* had taken legal action against such games but that "for PacMan fans, either is recommended"[^ref-28].
+Jawbreaker received critical acclaim on release[^ref-13]. *Computer Gaming World* reviewer John Anderson gave it four stars, writing: "As for the graphics and sound, when I first saw the program, I could not bring myself to believe the game was not written by Atari"[^ref-5][^ref-24]. Atarimania user Jim Kuchera wrote in a 2006 comment: "I just can't say enough good about this fantastic Pac-Clone. It is fast, has wonderful graphics, cute between scenes 'tooth brushing', and serves up superb sound effects"[^ref-6]. *Electronic Games* reviewer Arnie Katz (March 1982) wrote that Jawbreaker "introduces gobble games to the Atari computer in grand style" and that it "does, indeed, set standards for computer game visuals"[^ref-31]. In *Electronic Games*' reader-vote "Most Popular Computer Software Programs" chart, it stood third in the June 1982 issue and second in the July 1982 issue, behind only Star Raiders[^ref-37][^ref-32]. Reviewing it alongside *Snack Attack* in *Creative Computing Video & Arcade Games* (Spring 1983), a reviewer signing as DHA noted that the people who own the coin-op rights to *Pac-Man* had taken legal action against such games but that "for PacMan fans, either is recommended"[^ref-28].
 
-The game's popularity was validated by industry recognition when it won Best Computer Action Game at the 3rd annual Arkie Awards in 1982[^ref-5]. In 1983, readers of *Softline Magazine* placed it second on a Top 30 list of popular Atari 8-bit programs, behind only Star Raiders[^ref-13].
+The game's popularity was validated by industry recognition when it won Best Computer Action Game in the third annual Arkie Awards (the awards for 1981, announced in 1982). *Electronic Games* (March 1982) called it "the program that, more than any other, demonstrates the excellence of the Atari computers as game-players"[^ref-31][^ref-5]. In 1983, readers of *Softline Magazine* placed it second on a Top 30 list of popular Atari 8-bit programs, behind only Star Raiders; *Softline* (March 1983) wrote that Star Raiders "appeared on approximately 45 percent more ballots than the second-place contender, Jawbreaker, from Sierra On-Line"[^ref-34][^ref-13].
 
 ### Modern Assessment
 
@@ -87,7 +87,7 @@ Some retrospective analysis has been more critical, with one reviewer noting tha
 
 ### Origins
 
-Harris met [[Ken Williams]] by chance at the Sixth Annual West Coast Computer Faire in early April 1981, when Harris was 19; he had spent about a year at San Diego State University and had founded and led a San Diego Atari user group[^ref-25]. *Softline*'s May 1982 interview reported that "Jawbreaker was originally Harris's idea," though he "got a lot of suggestions from various people, particularly John Williams"; Harris began writing the game in spring 1981, and after several changes it reached the market in summer[^ref-25].
+Harris met [[Ken Williams]] by chance at the Sixth Annual West Coast Computer Faire in early April 1981, when Harris was 19; he had spent about a year at San Diego State University and had formed a San Diego Atari user group[^ref-25]. *Softline*'s May 1982 interview reported that "Jawbreaker was originally Harris's idea," though he "got a lot of suggestions from various people, particularly John Williams"; Harris began writing the game in spring 1981, and after several changes it reached the market in summer[^ref-25].
 
 John Harris was only 19 years old when he developed Jawbreaker for On-Line Systems[^ref-13]. Harris was brought to the company by Williams, who gave him an opportunity to prove himself with a tight deadline—according to Retro365, Williams told him that if he hadn't finished a game in two months, he wouldn't make it in the industry anyway[^ref-13]. Harris was paid $1,500 per month for two months during development and lived in company houses while creating the game[^ref-13].
 
@@ -95,7 +95,7 @@ While Harris loved the Atari computer as a platform, he notably despised Atari a
 
 ### Production
 
-The Apple II version was by Olaf Lubeck, whom MobyGames credits as "Written by" for that version[^ref-1][^ref-10]. The game's intro music features a chiptune rendition of "The Candy Man," reinforcing the candy store theme[^ref-5].
+The Apple II version was by Olaf Lubeck, whom MobyGames credits as "Written by" for that version[^ref-1][^ref-10]. The game's intro music features a chiptune rendition of "The Candy Man," reinforcing the candy store theme[^ref-5]; *Electronic Games* (March 1982) described it as a "multi-voice rendition of 'The Candy Man'" that "could not have been done on any other micro"[^ref-31].
 
 Sierra On-Line began as On-Line Systems, founded in 1979 by Ken and Roberta Williams[^ref-29]. Jawbreaker was part of that early catalog.
 
@@ -129,7 +129,7 @@ Atarimania lists the game's language as machine language[^ref-6]. *Computer Gami
 
 ### Legal Challenges and Modifications
 
-Atari, which had paid millions for the home rights to Pac-Man, went after clone makers, and in the fall of 1981 obtained a temporary restraining order in federal court in Fresno against On-Line's [[1981 - Gobbler|Gobbler]] and Jawbreaker[^ref-13]. *Softline* reported in January 1982 that On-Line distributed Gobbler in the Apple market and Jawbreaker in the Atari market, and that the Fresno federal judge "found no reason to grant Atari's request for an injunction prohibiting the sale of Jawbreaker"[^ref-26]. At the hearing on a preliminary injunction, the judge applied the "ten-foot rule" and decided Jawbreaker looked different enough from Pac-Man to refuse Atari's motion[^ref-23]. *Computer Gaming World* reported in early 1982 that Atari had lost the preliminary injunction and that Jawbreaker was still being shipped[^ref-24]. [[Ken Williams]] was far from triumphant: "If this opens the door to other programmers ripping off my software, what happened here was a bad thing," he mused immediately after the judge announced the decision[^ref-26][^ref-23]. *Softline*'s May 1982 interview with Harris added that Midway, the original manufacturer of Pac-Man, had since threatened On-Line with legal action if the game remained on the shelf[^ref-25]. Atari's claims were dismissed, appealed and dismissed again, and the two companies settled out of court before a full trial[^ref-13].
+According to Retro365, Atari, which had paid millions for the home rights to Pac-Man, went after clone makers, and in the fall of 1981 obtained a temporary restraining order in federal court in Fresno against On-Line's [[1981 - Gobbler|Gobbler]] and Jawbreaker[^ref-13]. *Softline* reported in January 1982 that On-Line distributed Gobbler in the Apple market and Jawbreaker in the Atari market, and that the Fresno federal judge "found no reason to grant Atari's request for an injunction prohibiting the sale of Jawbreaker"[^ref-26]. At the hearing on a preliminary injunction, the judge applied the "ten-foot rule" and decided Jawbreaker looked different enough from Pac-Man to refuse Atari's motion[^ref-23]. *Computer Gaming World* reported in early 1982 that Atari had lost the preliminary injunction and that Jawbreaker was still being shipped[^ref-24]. [[Ken Williams]] was far from triumphant: "If this opens the door to other programmers ripping off my software, what happened here was a bad thing," he mused immediately after the judge announced the decision[^ref-26][^ref-23]. *Softline*'s May 1982 interview with Harris added that Midway, Pac-Man's US arcade distributor, had since threatened On-Line with legal action if the game remained on the shelf[^ref-25][^ref-23]. According to Retro365, Atari's claims were dismissed, appealed and dismissed again, and the two companies settled out of court before a full trial[^ref-13]. *Electronic Games* reported in July 1982 that "On-Line Systems, maker of Jawbreaker for the Atari 400/800, has settled its litigation with Atari," and that the publisher "is believed to have negotiated a licensing agreement that will allow it to continue to market its much-praised maze chase"[^ref-32]. A July–August 1983 *Softline* review of the later versions states that "After the court decided in favor of Sierra On-Line, the company decided it had made its point and retired Jawbreaker"[^ref-35].
 
 During the lawsuit, a trial hybrid version was created that blended elements of Head On with Pac-Man gameplay, with a maze closer to Head On's[^ref-13]. This version was essentially broken when it was accidentally released—a demo version was mistakenly copied over the masters and sold to the public; Harris then completed a final version with an original maze[^ref-13].
 
@@ -152,7 +152,7 @@ The Atari 2600 version of Jawbreaker had to be written considerably differently 
 
 Harris and two other programmers were flown to Chicago to learn 2600 programming[^ref-4]. A SYM 6502 board served as the 2600 cartridge emulator; while the other programmers made do with its hex keypad and LED display, Harris wrote his own remote screen-oriented debugging tools that ran on the Atari 800[^ref-4]. Tiger Electronic Toys had reverse-engineered the 2600 hardware for the port[^ref-4].
 
-The 2600 game, published by Tigervision (model 7-002) and programmed by John Harris, has only one power pellet instead of Pac-Man's four, placed in the center of the screen, and uses rows instead of a maze, with moving holes on each row that allow a quick getaway; the jawbreakers "simply drift randomly along the rows" rather than chase the player[^ref-30]. It is played on horizontal lanes rather than a Pac-Man maze; a 1983 *Creative Computing Video & Arcade Games* listing describes it as "Horizontal corridors with moving doors"[^ref-12]. The same issue calls it one of five titles introduced by Tiger Electronic Toys' new Tigervision line, "licensed from On-Line Systems" and "much different" from the computer versions[^ref-12].
+The 2600 game, published by Tigervision (model 7-002) and programmed by John Harris, has only one power pellet instead of Pac-Man's four, placed in the center of the screen, and uses rows instead of a maze, with moving holes on each row that allow a quick getaway; the jawbreakers "simply drift randomly along the rows" rather than chase the player[^ref-30]. It is played on horizontal lanes rather than a Pac-Man maze; a 1983 *Creative Computing Video & Arcade Games* listing describes it as "Horizontal corridors with moving doors"[^ref-12]. The same issue calls it one of five titles introduced by Tiger Electronic Toys' new Tigervision line, "licensed from On-Line Systems" and "much different" from the computer versions[^ref-12]. *Electronic Games* (October 1982) wrote of the Tigervision adaptation that "Jawbreaker is perhaps the most original maze-chase game ever seen"[^ref-33]. MobyGames lists the Atari 2600 edition with a Moby Score of 6.9 and a critic score of 70% from 9 critic reviews[^ref-36].
 
 When Harris saw the home computer versions that were created by other programmers (including the later C64 port), he was reportedly appalled at the quality compared to his original vision[^ref-13].
 
@@ -164,7 +164,7 @@ The Apple II version archived at Asimov has some known bugs, with copies labeled
 
 - An Atarimania commenter says the original name was two separate words: "Jaw Breaker"[^ref-6]
 - The intro music is a chiptune version of "The Candy Man"[^ref-5]
-- A sailing boat rarely appears in the maze as a special bonus[^ref-9]
+- A sailing boat is a 500-point bonus item, though the Sierra Chest walkthrough's author reports never having seen it appear[^ref-9]
 - When the player is caught, the player character's teeth fall out[^ref-9][^ref-10]
 - An Atarimania user recalls paying $39.95 for the game[^ref-6]
 
@@ -172,7 +172,7 @@ The Apple II version archived at Asimov has some known bugs, with copies labeled
 
 ### Sales and Commercial Impact
 
-Jawbreaker became an instant bestseller for On-Line Systems[^ref-13]. It achieved second place on *Softline Magazine's* Top 30 list of popular Atari 8-bit programs in 1983, surpassed only by Star Raiders[^ref-13]. The game won Best Computer Action Game at the 3rd annual Arkie Awards in 1982[^ref-5].
+Jawbreaker became an instant bestseller for On-Line Systems[^ref-13]. It achieved second place on *Softline Magazine's* Top 30 list of popular Atari 8-bit programs in 1983, surpassed only by Star Raiders[^ref-13]. The game won Best Computer Action Game in the third annual Arkie Awards, the awards for 1981 announced in 1982[^ref-31][^ref-5].
 
 The story of its creation forms a portion of Steven Levy's 1984 book *Hackers: Heroes of the Computer Revolution*, which chronicled Harris's exploits[^ref-4][^ref-5].
 
@@ -194,7 +194,7 @@ The Atari 2600 version has a small speedrunning board on Speedrun.com. The recor
 
 Jawbreaker was a third-party bestseller on Atari's own computers[^ref-13][^ref-23], and *Computer Gaming World*'s reviewer could not believe it was not written by Atari[^ref-5][^ref-24].
 
-Atari failed to win a preliminary injunction and the case was settled out of court[^ref-13][^ref-23]. Jimmy Maher places the case at the point where the industry changed: "Thanks to Atari's legal muscling, blatant clones of popular arcade games dried up," and "intellectual property was starting to become a big deal"[^ref-23]. He also sees the later, authorized 2600 version as a sign that On-Line was becoming a "real" company[^ref-23].
+Atari failed to win a preliminary injunction[^ref-23][^ref-24], and the case was settled before a full trial[^ref-32][^ref-13]. Jimmy Maher places the case at the point where the industry changed: "Thanks to Atari's legal muscling, blatant clones of popular arcade games dried up," and "intellectual property was starting to become a big deal"[^ref-23]. He also sees the later, authorized 2600 version as a sign that On-Line was becoming a "real" company[^ref-23].
 
 Harris was 19, living in a company house on a two-month deadline, when he wrote the bestselling game[^ref-13], and his story is told in Steven Levy's *Hackers*[^ref-4][^ref-5].
 
@@ -247,3 +247,10 @@ Harris was 19, living in a company house on a two-month deadline, when he wrote 
 [^ref-28]: [Atari Magazines – Creative Computing Video & Arcade Games, Spring 1983, Apple games roundup](https://www.atarimagazines.com/cva/v1n1/applegames.php) – Jawbreaker and Snack Attack review (DHA); "for PacMan fans, either is recommended"
 [^ref-29]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – founded 1979 as On-Line Systems by Ken and Roberta Williams
 [^ref-30]: [AtariProtos – Jawbreaker (Tigervision, 1982)](https://www.atariprotos.com/2600/software/jawbreaker/jawbreaker.htm) – model 7-002, programmer John Harris, single center power pellet, rows with moving holes, randomly drifting enemies
+[^ref-31]: [Internet Archive – Electronic Games, Vol. 1 No. 2 (March 1982)](https://archive.org/details/Electronic_Games_Volume_01_Number_02_1982-03_Reese_Communications_US) – "1981 Arcade Awards" (Best Computer Action Game: Jawbreaker); Arnie Katz's Computer Playland review; bonus objects including toy sailboats
+[^ref-32]: [Internet Archive – Electronic Games, Vol. 1 No. 5 (July 1982)](https://archive.org/details/Electronic_Games_Volume_01_Number_05_1982-07_Reese_Communications_US) – On-Line settled its litigation with Atari; "Most Popular Computer Software Programs" chart, Jawbreaker second
+[^ref-33]: [Internet Archive – Electronic Games, Vol. 1 No. 8 (October 1982)](https://archive.org/details/Electronic_Games_Volume_01_Number_08_1982-10_Reese_Communications_US) – Tigervision 2600 Jawbreaker "perhaps the most original maze-chase game ever seen"
+[^ref-34]: [Internet Archive – Softline, March 1983](https://archive.org/details/Softline_1983_03) – Most Popular Atari Program poll results; Jawbreaker second behind Star Raiders
+[^ref-35]: [Internet Archive – Softline, July–August 1983](https://archive.org/details/Softline_1983_07_08) – review of the all-new Jawbreaker versions; "the court decided in favor of Sierra On-Line"
+[^ref-36]: [MobyGames – Jawbreaker (Atari 2600)](https://www.mobygames.com/game/51492/jawbreaker/) – Atari 2600 edition: Tigervision, 1982, Moby Score 6.9, critics 70% (9)
+[^ref-37]: [Internet Archive – Electronic Games, Vol. 1 No. 4 (June 1982)](https://archive.org/details/Electronic_Games_Volume_01_Number_04_1982-06_Reese_Communications_US) – "Most Popular Computer Software Programs" chart, Jawbreaker third
