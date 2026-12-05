@@ -10,13 +10,13 @@ series: Front Page Sports
 engine: Unknown/unnamed
 protagonist: null
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: 'Three separate 18-hole course disks for Front Page Sports: Golf (Coeur d''Alene, Black Diamond Ranch and Pasatiempo), developed by Headgate Studios and published by Sierra On-Line in 1997, plus the free Sahalee download of 1998.'
 tags: [1990s, front-page-sports, sierra, golf, add-on]
 ---
 # Front Page Sports: Golf – Add-on Courses
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -137,7 +137,7 @@ Sierra's catalogues and the Dynamix wiki list three retail add-on courses for Fr
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold on GOG or Steam (checked 2026-11-12).
+- Not currently sold on GOG or Steam.
 
 **Download / Preservation**
 - The free Sahalee add-on was distributed by Sierra as sahalee.exe; the original Sierra download page survives only as a Wayback Machine capture[^ref-23].
