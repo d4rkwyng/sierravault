@@ -10,17 +10,17 @@ series: The Incredible Machine
 engine: Integer-based physics engine
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: The Incredible Machine is a physics-based puzzle game in which players build Rube Goldberg-style contraptions from a supplied set of parts to complete simple tasks.
 tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Machine
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-The Incredible Machine is a puzzle game in which players create Rube Goldberg machines, arranging collections of objects in a complex fashion to perform a simple task such as "put the ball into a box" or "start a mixer and turn on a fan"[^ref-1]. It was made by Jeff Tunnell Productions, the small studio Jeff Tunnell set up near Dynamix in early 1992, with Kevin Ryan programming[^ref-17][^ref-49]. Sierra On-Line published it, and the game came out at the very end of 1992: Sierra Chest gives a first release of November 19, 1992, and The Digital Antiquarian gives December 1, 1992[^ref-13][^ref-17]. (Wikipedia dates the DOS release to 1993[^ref-1].)
+The Incredible Machine is a puzzle game in which players create Rube Goldberg machines, arranging collections of objects in a complex fashion to perform a simple task such as "put the ball into a box" or "start a mixer and turn on a fan"[^ref-1]. It was made by Jeff Tunnell Productions, the small studio Jeff Tunnell set up near Dynamix in early 1992, with Kevin Ryan programming[^ref-17][^ref-49]. Sierra On-Line published it, and the game came out in late 1992: Sierra Chest gives a first release of November 19, 1992, and The Digital Antiquarian gives December 1, 1992[^ref-13][^ref-17]. (Wikipedia dates the DOS release to 1993[^ref-1].)
 
 The game challenges players to build elaborate contraptions using a variety of objects that obey simulated physics[^ref-4]. Computer Gaming World's review found that it "does a nice job of modeling physics, as objects behave as one's naive notions say they should, though it is not perfect": its trampoline "generates much more force than is applied to them, allowing one to create perpetual motion devices"[^ref-47]. The series' engine does not use a random number generator in its physics simulation, so the results for any given machine are deterministic[^ref-38].
 
@@ -73,7 +73,7 @@ An Internet Archive listing uploaded in 2012, whose only game file is a Windows 
 
 ### Modern Assessment
 
-The game sold over 800,000 units[^ref-1]. On release it was nearly Dynamix's best-selling game to date, beaten only by *Aces of the Pacific*, which came out days earlier and sold a few more units but cost far more to make[^ref-17]. Computer Gaming World named it the 62nd best game ever in 1996[^ref-1].
+Tunnell said in 2002 that the game "went on to sell over 800,000 units"[^ref-54]. On release it was nearly Dynamix's best-selling game to date, beaten only by *Aces of the Pacific*, which came out days earlier and sold a few more units but cost far more to make[^ref-17]. Computer Gaming World named it the 62nd best game ever in 1996[^ref-1].
 
 As of November 11, 2026, MyAbandonware users rate it 4.4/5 from 709 votes[^ref-22], and IMDb users rate it 8.4/10 from 82 ratings[^ref-45]. It appears in the book *1001 Video Games You Must Play Before You Die*, edited by Tony Mott[^ref-8][^ref-2]. In September 2006 Computer Gaming World inducted it into its Hall of Fame: "we reserve a special place for TIM"[^ref-48][^ref-8].
 
@@ -87,7 +87,7 @@ Jeff Tunnell stepped down as head of Dynamix to found Jeff Tunnell Productions i
 Ryan later described his part in a comment on The Digital Antiquarian: "Jeff presented the concept to me, but he didn't do the design except for feedback as dev went along." He went to the University of Oregon library to study Rube Goldberg books, and said *Lemmings* influenced the game's progression; the character Mel is "Lem" spelled backward[^ref-17].
 
 ### Production
-Kevin Ryan programmed The Incredible Machine in nine months on a $36,000 budget (Wikipedia notes that other sources say $35,000)[^ref-1]. Ryan drew on the coding expertise, and even the actual code, from the vehicular simulators he had built at Dynamix, and had the basic engine working within a handful of months[^ref-17]. Ryan has written that the physics engine used integers "because floating point just wasn't fast enough back then"[^ref-39]. The finished game fit on a single floppy disk[^ref-17].
+Kevin Ryan recalled that he "put the design away and got coding" on March 17 and finished "mid-September", on a budget he put at $37,500[^ref-53]; Tunnell later said the game was "developed for $35,000"[^ref-54]. Ryan drew on the coding expertise, and even the actual code, from the vehicular simulators he had built at Dynamix, and had the basic engine working within a handful of months[^ref-17]. Ryan has written that the physics engine used integers "because floating point just wasn't fast enough back then"[^ref-39]. The finished game fit on a single floppy disk[^ref-17].
 
 ### Technical Achievements
 PCGamingWiki lists the DOS minimum requirements as DOS 3.10, an Intel 386SX, 640 KB of RAM and VGA graphics[^ref-30]. MobyGames gives an Intel 80286, DOS 3.0 to 3.3 and 640 KB of RAM as the minimum, on 3.5" floppy disk[^ref-46]. The game simulates not only collisions between objects but also gravity and air pressure, which players can change in Free-Form Mode[^ref-9][^ref-38].
@@ -163,7 +163,7 @@ The Incredible Machine Mega Pack, released on GOG.com on October 1, 2009, contai
 [^ref-9]: [Internet Archive - The Incredible Machine Manual](https://archive.org/details/the-incredible-machine-dos-manual) – Parts Bin, handles, copy protection, passwords, Free-Form Mode, gravity and air pressure
 [^ref-13]: [Sierra Chest - The Incredible Machine: Walkthrough](https://www.sierrachest.com/index.php?a=games&id=228&title=incredible-machine&fld=walkthrough) – First release 1992-11-19, developer, platforms, "a total of 87 premade puzzles", "Puzzles 1 to 21: Tutorial Puzzles"
 [^ref-17]: [The Digital Antiquarian - The Incredible Machine](https://www.filfre.net/2018/06/the-incredible-machine/) – Founding of Jeff Tunnell Productions, Kevin Ryan's engine, December 1, 1992 release, sales against Aces of the Pacific; comments by Kevin Ryan and Alex Smith
-[^ref-22]: [MyAbandonware - The Incredible Machine](https://www.myabandonware.com/game/the-incredible-machine-1mg) – User rating 4.4/5 (709 votes), read 2026-11-11
+[^ref-22]: [MyAbandonware - The Incredible Machine](https://www.myabandonware.com/game/the-incredible-machine-1mg) – User rating 4.4/5 (709 votes, November 2026)
 [^ref-30]: [PCGamingWiki - The Incredible Machine](https://www.pcgamingwiki.com/wiki/The_Incredible_Machine) – DOS minimum requirements, Mac OS (Classic) release, retail-only availability
 [^ref-32]: [MobyGames - Credits](https://www.mobygames.com/game/2473/the-incredible-machine/credits/dos/) – DOS credits: producer, designers, programmer, art, music director
 [^ref-37]: [Steam - Contraption Maker](https://store.steampowered.com/app/241240/Contraption_Maker/) – Spiritual successor, released Jul 7, 2014
@@ -180,5 +180,7 @@ The Incredible Machine Mega Pack, released on GOG.com on October 1, 2009, contai
 [^ref-48]: [Computer Gaming World Issue 266 (September 2006) – CGW Hall of Fame](https://archive.org/details/Computer_Gaming_World_Issue_266/page/n66/mode/1up) – Hall of Fame entry for The Incredible Machine: "we reserve a special place for TIM"
 [^ref-49]: [InterAction Magazine Vol. V No. 2 (Summer 1992)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US/page/n31/mode/1up) – Jeff Tunnell Productions as Dynamix's first spin-off; "new office only a few blocks from Dynamix's main headquarters in Eugene, Oregon"
 [^ref-50]: [Presage Software - The Even More Incredible Machine (Wayback Machine, June 1997)](https://web.archive.org/web/19970614015215/http://www.presage.com/pTEMIM.html) – "Presage developed both the Macintosh and Windows versions of The Even More Incredible Machine"
-[^ref-51]: [Jeff Tunnell - personal website](https://jefftunnell.com/) – "Last updated November 7, 2026"; "co-created The Incredible Machine with Kevin Ryan"; PlayWorlds described as "a web based, much expanded version of TIM", pre-production, with an AI companion named Fidget (read 2026-11-11)
+[^ref-51]: [Jeff Tunnell - personal website](https://jefftunnell.com/) – "Last updated November 7, 2026"; "co-created The Incredible Machine with Kevin Ryan"; PlayWorlds described as "a web based, much expanded version of TIM", pre-production, with an AI companion named Fidget
 [^ref-52]: [Electronic Gaming Monthly Issue 59 (June 1994), Review Crew: Incredible Machine, p. 38](https://archive.org/details/Electronic_Gaming_Monthly_59) – 3DO review: "it's even better on the 3DO"; "Needs a mouse"
+[^ref-53]: [Steemit – "Interesting People #25: Kevin Ryan on The Incredible Machine" (June 2017)](https://steemit.com/gaming/@badastroza/interesting-people-25-kevin-ryan-on-the-incredible-machine) – Ryan: "Yeah – 37,500 dollars! It was March 17th when I put the design away and got coding, and I think it was mid-September when I finished it up"
+[^ref-54]: [PC Gameworld – GarageGames interview with Jeff Tunnell (2002, Internet Archive)](https://web.archive.org/web/20020110220023/http://www.pcgameworld.com/features/articles/garagegamesinterview/index.htm) – "The original Incredible Machine was developed for $35,000, and went on to sell over 800,000 units"
