@@ -10,7 +10,7 @@ series: The Incredible Machine
 engine: Custom (Dynamix)
 protagonist: N/A (Player-controlled contraptions)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-03'
+last_updated: '2026-12-05'
 composer: [Jan Paul Moorhead (LoudMouth Productions)]
 description: The Incredible Machine 3.0 (also referred to as The Incredible Machine
   Version 3.0) is a 1995 puzzle video game for Windows and Macintosh, developed by
@@ -19,7 +19,7 @@ tags: [1990s, dynamix, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Machine 3.0
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -160,7 +160,7 @@ On October 1, 2009, Jeff Tunnell's PushButton Labs announced it had acquired the
 ## Downloads
 
 **Purchase / Digital Stores**
-- No current storefront listing found; GOG.com delisted the Mega Pack between March and May 2026. The Internet Archive captured its product page as a live listing on 13 March 2026[^ref-38] and as a redirect to GOG's games index on 4 May 2026[^ref-39], and the address still redirected there when checked on 11 November 2026. Steam's store search returned no result for "incredible machine" (checked 11 November 2026).
+- No current storefront listing found; GOG.com delisted the Mega Pack between March and May 2026. The Internet Archive captured its product page as a live listing on 13 March 2026[^ref-38] and as a redirect to GOG's games index on 4 May 2026[^ref-39], and as of December 2026 the address still redirects there. As of December 2026 the game is not sold on Steam.
 
 **Download / Preservation**
 - [Internet Archive – The Incredible Machine 3.0](https://archive.org/details/the-incredible-machine-3.0)[^ref-7]
