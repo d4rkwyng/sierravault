@@ -1,14 +1,14 @@
 ---
 title: "ScummVM"
 type: technology
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: "The open-source program that re-implements LucasArts' SCUMM and Sierra's AGI and SCI engines, letting modern systems run most of the classic Sierra adventure catalogue."
 tags: [technology, scummvm, agi, sci, preservation, emulation]
 ---
 
 # ScummVM
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -52,7 +52,7 @@ From 2026.1.0, ScummVM switched from 2.x version numbers to year-based releases 
 
 ## Sierra Games Supported
 
-The current ScummVM compatibility list includes the following Sierra catalogue (non-exhaustive; checked 2026-11-11):[^ref-2]
+The current ScummVM compatibility list includes the following Sierra catalogue (non-exhaustive):[^ref-2]
 
 ### AGI-engine titles (1984–1989)
 [[1984 - King's Quest - Quest for the Crown|King's Quest 1]], [[1985 - King's Quest II - Romancing the Throne|King's Quest 2]], [[1986 - King's Quest III - To Heir Is Human|King's Quest 3]], [[1988 - King's Quest IV - The Perils of Rosella|King's Quest 4 (AGI)]], [[1986 - Space Quest - The Sarien Encounter|Space Quest 1]], [[1987 - Space Quest II - Vohaul's Revenge|Space Quest 2]], [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest 1]], [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry 1]], [[1986 - The Black Cauldron|The Black Cauldron]], Donald Duck's Playground, [[1988 - Manhunter - New York|Manhunter NY]], [[1989 - Manhunter - San Francisco|Manhunter SF]], [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose AGI]], [[1988 - Gold Rush|Gold Rush!]]
@@ -112,7 +112,7 @@ As an open-source project, ScummVM also shares its technical knowledge openly: d
 ## References
 
 [^ref-1]: [Wikipedia — ScummVM](https://en.wikipedia.org/wiki/ScummVM) — Work began September 2001 (Strigeus, Hamm); "AGI support was added in 2006 by incorporating efforts from the Sarien project"; GPL-3.0-or-later
-[^ref-2]: [ScummVM Compatibility List](https://www.scummvm.org/compatibility/) — Supported games and ratings, incl. `adl:hires1` Mystery House; DGDS games rated "Good"; no QFG5 or Shivers 2 entry (checked 2026-10-16)
+[^ref-2]: [ScummVM Compatibility List](https://www.scummvm.org/compatibility/) — Supported games and ratings, incl. `adl:hires1` Mystery House; DGDS games rated "Good"; no QFG5 or Shivers 2 entry
 [^ref-4]: [ScummVM Wiki — SCI Specifications](https://wiki.scummvm.org/index.php?title=SCI/Specifications) — Reverse-engineered SCI documentation from the FreeSCI project
 [^ref-5]: [ScummVM Wiki — AGI](https://wiki.scummvm.org/index.php?title=AGI) — Engine developers "Sarien Team, stu, dsymonds, sev, aquadran, md5, Buddha^, m_kiewitz"
 [^ref-6]: [ScummVM News — FreeSCI merged (February 15, 2009)](https://www.scummvm.org/news/20090215/) — "FreeSCI code now lives under engines/sci"
