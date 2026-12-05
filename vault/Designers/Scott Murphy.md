@@ -5,11 +5,11 @@ death_year: null
 notable_games: ["Space Quest: The Sarien Encounter", "Space Quest II: Vohaul's Revenge", "Space Quest III: The Pirates of Pestulon", "Space Quest IV: Roger Wilco and the Time Rippers"]
 companies: ["Sierra On-Line", "Guys from Andromeda"]
 birth_year: null
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 ---
 # Scott Murphy
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ Murphy left the games industry. In 2012 he described the exit this way: "I was a
 
 ### Guys from Andromeda (2012–present)
 
-In March 2012 Murphy and Crowe announced on the official Two Guys site that they were working together again; Rock Paper Shotgun and Adventure Classic Gaming covered the reunion later that spring.[^ref-55][^ref-28][^ref-3] With Chris Pope they formed Guys From Andromeda LLC[^ref-54] and launched a Kickstarter campaign for SpaceVenture, a spiritual successor to Space Quest.[^ref-15][^ref-27] In 2015, while Murphy was away from the project, Crowe and Pope released part of it as a standalone game, [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape From The Planet of The Poultroid]]; a Kickstarter update written by Crowe, Murphy and Pope together said Murphy was "unable to be part of the team" at the time.[^ref-49][^ref-53] [[2022 - SpaceVenture|SpaceVenture]] went to Kickstarter backers on September 16, 2022,[^ref-47][^ref-45] reached Steam Early Access on April 1, 2025, after a troubled development,[^ref-45] and had its full release on December 23, 2025.[^ref-48]
+In April 2012 Murphy and Crowe announced on the official Two Guys site that they were working together again; Rock Paper Shotgun and Adventure Classic Gaming covered the reunion that spring.[^ref-55][^ref-28][^ref-3] With Chris Pope they formed Guys From Andromeda LLC[^ref-54] and launched a Kickstarter campaign for SpaceVenture, a spiritual successor to Space Quest.[^ref-15][^ref-27] In 2015, while Murphy was away from the project, Crowe and Pope released part of it as a standalone game, [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape From The Planet of The Poultroid]]; a Kickstarter update written by Crowe, Murphy and Pope together said Murphy was "unable to be part of the team" at the time.[^ref-49][^ref-53] [[2022 - SpaceVenture|SpaceVenture]] went to Kickstarter backers on September 16, 2022,[^ref-47][^ref-45] reached Steam Early Access on April 1, 2025, after a troubled development,[^ref-45] and had its full release on December 23, 2025.[^ref-48]
 
 ## Notable Works
 
@@ -99,7 +99,7 @@ MobyGames also lists smaller credits not shown above: Mickey's Space Adventure (
 [^ref-5]: [Best of AMA - Scott Murphy](https://bestofama.com/ops/scott-murphy-video-game-designer) — Archive of the joint Guys From Andromeda Reddit AMA ("IAm (We are) Guys From Andromeda"), June 7, 2012; the Roger answer is Murphy's ("It was more like me. Not as much Mark"): "Roger was the antithesis of all other game characters of the time…"
 [^ref-6]: [Choicest Games - Where Are They Now: Scott Murphy](https://www.choicestgames.com/2014/08/where-are-they-now-scott-murphy.html) — 2014: SQ6 "the only Space Quest game that Scott worked on without Mark"; programmed Police Quest, Mixed-Up Mother Goose, EcoQuest, Dagger of Amon Ra; SQ7 work from 1997
 [^ref-7]: [Adventure Classic Gaming – Interview with Scott Murphy (2006)](http://www.adventureclassicgaming.com/index.php/site/interviews/234/) — Dealer returns, self-taught, "SQ4 showed how dark we'd become", parser interface, "dumped a month and a half" before Chainsaw Monday, office jobs after Sierra
-[^ref-8]: [MobyGames - Scott Murphy credits (Wayback, April 2021)](https://web.archive.org/web/20210429193614/https://www.mobygames.com/developer/sheet/view/developerId,4525/) — Credits list (also checked against the January 2026 dossier copy, 98 credits on 34 games)
+[^ref-8]: [MobyGames - Scott Murphy credits (Wayback, April 2021)](https://web.archive.org/web/20210429193614/https://www.mobygames.com/developer/sheet/view/developerId,4525/) — Credits list
 [^ref-10]: [Wiw.org – Catching Up With Scott Murphy (2000)](https://wiw.org/~jess/scott112900.html) — Decaffeinated Jedi interview, 2000: "Nah, not anymore. Not in any way, shape or form…"
 [^ref-15]: [Wikipedia – Scott Murphy (video game designer)](https://en.wikipedia.org/wiki/Scott_Murphy_(video_game_designer)) — Born 1954 (tier-4, uncited there); Crowe "developed Space Quest V without Murphy's input"; Guys from Andromeda with Chris Pope
 [^ref-19]: [Game Developer - The 20-Year Estrangement of the Two Guys from Andromeda](https://www.gamedeveloper.com/business/the-20-year-estrangement-of-the-two-guys-from-andromeda) — Leigh Alexander, June 1, 2012: "1991's Space Quest IV was the last game the Two Guys would make together"; Crowe left for Dynamix
@@ -119,5 +119,5 @@ MobyGames also lists smaller credits not shown above: Mickey's Space Adventure (
 [^ref-52]: [Wiw.org – Space Quest 7 Archive](https://wiw.org/~jess/sq7.html) — "Early 1997: Sierra greenlights a seventh Space Quest game… led by Scott Murphy and Leslie Balfour"; "February 1998: News leaks that Sierra has laid off SQ7 designer Scott Murphy. He remains under contract…"
 [^ref-53]: [Kickstarter - SpaceVenture Update #104 (Wayback, July 2016)](https://web.archive.org/web/20160720183246/https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que/posts/1367531) — September 30, 2015, "written by Mark Crowe, Scott Murphy, and Chris Pope together": Crowe and Pope focused on Cluck Yegger "with Scott being unable to be part of the team"
 [^ref-54]: [Guys From Andromeda - official site](http://guysfromandromeda.com/) — "Guys From Andromeda LLC co-founder Chris Pope"
-[^ref-55]: [Guys From Andromeda - Scott and Mark in their Epic new SpaceVenture](https://guysfromandromeda.com/uncategorized/new-game/) — Chris Pope, March 25, 2012: "After a brief 25+ year hiatus we (Mark and Scott) have joined forces once again"
+[^ref-55]: [Guys From Andromeda - Scott and Mark in their Epic new SpaceVenture](https://guysfromandromeda.com/uncategorized/new-game/) — Chris Pope; reader comments from April 15, 2012: "After a brief 25+ year hiatus we (Mark and Scott) have joined forces once again"
 [^ref-56]: [MobyGames - Scott Murphy credits](https://www.mobygames.com/person/4525/scott-murphy/credits/) — Space Quest II (2011, Windows): "Designed by"; King's Quest Collection (2006), Collection Series (1997) and Collector's Edition (1994): "Programming and Interface"
