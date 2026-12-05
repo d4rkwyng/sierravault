@@ -10,7 +10,7 @@ series: SpaceVenture
 engine: Unity
 protagonist: Ace Hardway
 sierra_lineage: Alumni Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: SpaceVenture is a science fiction comedy adventure game developed by
   the Two Guys from Andromeda, the original creators of Sierra's classic Space Quest
   series, funded through Kickstarter in 2012 and released to backers in 2022.
@@ -18,14 +18,14 @@ tags: [2020s, adventure, sierra, spaceventure, two-guys]
 ---
 # SpaceVenture
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 
 ## Overview
 
 SpaceVenture is a science fiction comedy adventure game developed by the Two Guys from Andromeda, the original creators of Sierra's classic Space Quest series[^ref-1]. Announcing their return, Mark Crowe and Scott Murphy joked that "after a brief 25+ year hiatus" they had "joined forces once again" to make a new space adventure[^ref-2], intended as a spiritual successor to the Space Quest series[^ref-5]. The game follows Ace Hardway, a "Life Support Systems technician" (essentially a space plumber), and his robotic dog Rooter on an epic intergalactic misadventure[^ref-3].
 
-Originally announced on March 25, 2012[^ref-2] and funded through a Kickstarter campaign that ran from May 8 to June 12, 2012, raising $539,767[^ref-4][^ref-23], SpaceVenture experienced a tumultuous decade-long development cycle marked by numerous delays, technical challenges, and personal setbacks for the developers[^ref-5]. The game finally released to Kickstarter backers on September 16, 2022[^ref-6]. Its first public release came on April 1, 2025, through Steam Early Access[^ref-3][^ref-5], after the team moved the game to the latest version of Unity and ran several rounds of QA and backer beta testing[^ref-18]. The full release, v2.08.01, followed on Steam on December 23, 2025[^ref-3][^ref-21].
+Originally announced in April 2012[^ref-2][^ref-30] and funded through a Kickstarter campaign that ran from May 8 to June 12, 2012, raising $539,767[^ref-4][^ref-23], SpaceVenture experienced a tumultuous decade-long development cycle marked by numerous delays, technical challenges, and personal setbacks for the developers[^ref-5]. The game finally released to Kickstarter backers on September 16, 2022[^ref-6]. Its first public release came on April 1, 2025, through Steam Early Access[^ref-3][^ref-5], after the team moved the game to the latest version of Unity and ran several rounds of QA and backer beta testing[^ref-18]. The full release, v2.08.01, followed on Steam on December 23, 2025[^ref-3][^ref-21].
 
 > [!info]- Game Info
 > **Developer:** Guys from Andromeda[^ref-7]
@@ -199,12 +199,12 @@ The team has continued supporting the game after its full release, with patches 
 ## References
 
 [^ref-1]: [Adventure Game Hotspot – SpaceVenture Review (2022)](http://web.archive.org/web/20260305155004/https://adventuregamehotspot.com/review/20/spaceventure) – Shawn Mills's 65% review of the 2022 backer release
-[^ref-2]: [Guys from Andromeda – Join Scott and Mark in their Epic new SpaceVenture](https://guysfromandromeda.com/uncategorized/new-game/) – Official announcement post, March 25, 2012
+[^ref-2]: [Guys from Andromeda – Join Scott and Mark in their Epic new SpaceVenture](https://guysfromandromeda.com/uncategorized/new-game/) – Official announcement post (reader comments from April 15, 2012)
 [^ref-3]: [Steam Store](https://store.steampowered.com/app/1374960/SpaceVenture/) – Official description, release dates (Early Access Apr 1, 2025; full Dec 23, 2025), Windows, price, user reviews
 [^ref-4]: [EverybodyWiki – Two Guys from Andromeda](https://en.everybodywiki.com/Two_Guys_from_Andromeda) – Mirror of the Wikipedia article on the studio: Kickstarter dates and funding, cast, Gary Owens, Ken Allen (primary Kickstarter updates cited alongside as refs 24–26)
 [^ref-5]: [Wikipedia – Space Quest](https://en.wikipedia.org/wiki/Space_Quest) – SpaceVenture section: development hell, Early Access, reception
 [^ref-6]: [Time Extension](https://www.timeextension.com/news/2022/08/spaceventure-releasing-to-backers-next-month-after-a-decade-in-development) – Backer release on September 16, 2022; other platforms planned later
-[^ref-7]: [MobyGames](https://www.mobygames.com/game/192353/spaceventure/) – Developer/publisher, genre and interface, ad blurb, Windows release September 16, 2022, critic average 68% from 3 ratings (checked November 11, 2026)
+[^ref-7]: [MobyGames](https://www.mobygames.com/game/192353/spaceventure/) – Developer/publisher, genre and interface, ad blurb, Windows release September 16, 2022, critic average 68% from 3 ratings (as of November 2026)
 [^ref-8]: [Game Developer](https://www.gamedeveloper.com/business/the-20-year-estrangement-of-the-two-guys-from-andromeda) – Designer credits and reunion story
 [^ref-9]: [Guys from Andromeda](https://guysfromandromeda.com/) – Game features description; DRM-free version sold on itch.io
 [^ref-10]: [Impulse Gamer](https://www.impulsegamer.com/space-venture-pc-review/) – Chris O'Connor's 4/5 review of the Early Access build (April 2025)
@@ -218,7 +218,7 @@ The team has continued supporting the game after its full release, with patches 
 [^ref-19]: [itch.io – SpaceVenture](https://guysfromandromeda.itch.io/spaceventure) – Windows version, $14.99, comes with a Steam key
 [^ref-20]: [Adventure Game Hotspot – SpaceVenture Review (2026)](https://adventuregamehotspot.com/review/6234/spaceventure) – Sam Amiotte-Beaulieu's 73% review of the post-Early Access full release
 [^ref-21]: [Steam – SpaceVenture Announcements](https://steamcommunity.com/app/1374960/announcements/) – Official patch notes, Early Access patches (Apr 2025) and v2.08.01 full release (Dec 23, 2025) through v2.08.11 (2026)
-[^ref-22]: [MobyGames – SpaceVenture credits (Windows)](https://www.mobygames.com/game/192353/spaceventure/credits/windows/) – Voice actor roles, writing, programming, art and music credits (41 people; checked November 11, 2026)
+[^ref-22]: [MobyGames – SpaceVenture credits (Windows)](https://www.mobygames.com/game/192353/spaceventure/credits/windows/) – Voice actor roles, writing, programming, art and music credits (41 people)
 [^ref-23]: [Kickstarter – Two Guys SpaceVenture - by the creators of Space Quest](https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que) – Campaign page: $539,767 pledged of a $500,000 goal by 10,809 backers; funding period May 8 – Jun 12, 2012
 [^ref-24]: [Kickstarter Update 67 – It's a SpaceVenture update bonanza!](https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que/posts/387826) – Ken Allen welcomed as main composer; paperwork signed the day before; Sierra 1989–1992
 [^ref-25]: [Kickstarter Update 101 – February 2015 SpaceVenture Update: Gary Owens, Clucky Bird, Scrapyard, Cranepit update and more!](https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que/posts/1144974) – Gary Owens passed away on February 12th; was to be the narrator; team to find the right talent
@@ -226,3 +226,4 @@ The team has continued supporting the game after its full release, with patches 
 [^ref-27]: [Kickstarter Update 136 – SpaceVenture Is Coming to Linux & Mac, Plus DVD and Soundtrack News!](https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que/posts/4767801) – Linux and Mac builds, DVDs ordered, soundtrack completed (August 12, 2026)
 [^ref-28]: [Guys from Andromeda – SpaceVenture: ANNOUNCING The Soundtrack That May Save the Galaxy!](https://guysfromandromeda.com/uncategorized/spaceventure-announcing-the-soundtrack-that-may-save-the-galaxy/) – Official announcement, November 24, 2025; 40+ tracks by Ken Allen
 [^ref-29]: [Ken Allen – SpaceVenture Original Soundtrack (Bandcamp)](https://kenallen.bandcamp.com/album/spaceventure-original-soundtrack) – Album page: released July 14, 2026
+[^ref-30]: [Adventure Classic Gaming – Interview with Mark Crowe and Scott Murphy](https://www.adventureclassicgaming.com/index.php/site/interviews/729/) – June 10, 2012: SpaceVenture "announced by Crowe & Murphy in April 2012"

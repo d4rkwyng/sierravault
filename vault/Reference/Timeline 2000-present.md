@@ -1,14 +1,14 @@
 ---
 title: "Timeline 2000–present"
 type: reference
-last_updated: "2026-11-14"
+last_updated: "2026-12-05"
 description: "Post-acquisition Sierra catalog timeline — Vivendi era through Activision Blizzard mothballing, alumni studios continuing the lineage, and Microsoft Gaming acquisition. Year by year through 2026."
 tags: [reference, timeline, post-sierra-history]
 ---
 
 # Timeline 2000–present
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -138,7 +138,7 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 **Major releases:**
 - [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] (Phoenix Online — Jane Jensen as story consultant)[^ref-39]
 
-**Corporate:** On April 5, 2012, Jane Jensen and Robert Holmes announce Pinkerton Road Studio.[^ref-39] Scott Murphy and Mark Crowe announce SpaceVenture on March 25, 2012 and fund it on Kickstarter later that year.[^ref-40][^ref-41]
+**Corporate:** On April 5, 2012, Jane Jensen and Robert Holmes announce Pinkerton Road Studio.[^ref-39] Scott Murphy and Mark Crowe announce SpaceVenture in April 2012 and fund it on Kickstarter later that year.[^ref-40][^ref-41]
 
 ## 2013
 
@@ -302,7 +302,7 @@ Three patterns characterize this period:
 [^ref-37]: [Wikipedia — Homeworld 3](https://en.wikipedia.org/wiki/Homeworld_3) — "developed by Blackbird Interactive and published by Gearbox Software"; released May 13, 2024; "After their victory over the Vaygr (as played out in Homeworld 2), Hiigara entered a golden age that lasted for over a century"
 [^ref-38]: [The Digital Antiquarian — The End of Sierra as We Knew It, Part 4: Chainsaw Monday](https://www.filfre.net/2025/05/the-end-of-sierra-as-we-knew-it-part-4-chainsaw-monday/) — Oakhurst office known as Yosemite Entertainment; layoffs "February 22, 1999"
 [^ref-39]: [Wikipedia — Jane Jensen](https://en.wikipedia.org/wiki/Jane_Jensen_(video_game_designer)) — story consultant on Cognition (2012); "On April 5, 2012, Jensen and her husband… Robert Holmes, announced the formation of Pinkerton Road Studio"
-[^ref-40]: [Guys from Andromeda — Join Scott and Mark in their Epic new SpaceVenture (March 25, 2012)](https://guysfromandromeda.com/uncategorized/new-game/) — announcement post
+[^ref-40]: [Guys from Andromeda — Join Scott and Mark in their Epic new SpaceVenture](https://guysfromandromeda.com/uncategorized/new-game/) — announcement post (reader comments from April 15, 2012)
 [^ref-41]: [Time Extension — SpaceVenture Releasing To Backers Next Month After A Decade In Development (August 24, 2022)](https://www.timeextension.com/news/2022/08/spaceventure-releasing-to-backers-next-month-after-a-decade-in-development) — "Back in 2012… took to Kickstarter"; Windows version to backers "Friday 16th September"
 [^ref-42]: [Time Extension — Leisure Suit Larry's last releases to be delisted from Steam and GOG this month (October 2026)](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) — "Electronic Arts' 2021 purchase of Codemasters"
 [^ref-43]: [Worthplaying — Vivendi Passes On 'Hoyle' Brand to Encore (December 21, 2004)](https://www.worthplaying.com/article/2004/12/21/news/21356-vivendi-passes-on-hoyle-brand-to-encore/) — "assignment of the Hoyle games license"; "Effective December 23, 2004, Encore will be responsible for sales, distribution and marketing"
