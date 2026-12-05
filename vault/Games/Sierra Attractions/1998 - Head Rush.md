@@ -10,7 +10,7 @@ series: You Don't Know Jack
 engine: null
 protagonist: N/A
 sierra_lineage: Sierra Published
-last_updated: '2026-11-16'
+last_updated: '2026-12-05'
 description: Head Rush, also known as You Don't Know Jack HeadRush, is a 1998 teen-oriented
   trivia spin-off of the You Don't Know Jack series, developed by Berkeley Systems and
   Jellyvision and published by Sierra On-Line under its Sierra Attractions label.
@@ -18,7 +18,7 @@ tags: [1990s, sierra, you-don-t-know-jack]
 ---
 # Head Rush
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -88,7 +88,7 @@ In a 2001 player review on MobyGames, Adam Baratz was more critical: "Head Rush 
 - **MobyGames:** 78% (Critics Average, 9 ratings)[^ref-5]
 - **My Abandonware:** 5/5 (2 votes)[^ref-9]
 
-Jackbox Games, Inc. re-released the game on Steam on November 5, 2013, as *YOU DON'T KNOW JACK HEADRUSH*[^ref-10]. Jackbox Games is the former Jellyvision Games, which rebranded in 2013[^ref-18]. My Abandonware no longer hosts the game because it is commercially available again[^ref-9].
+Jackbox Games, Inc. sells the game on Steam as *YOU DON'T KNOW JACK HEADRUSH*[^ref-10]. Jackbox Games is the former Jellyvision Games, which rebranded in 2013[^ref-18]. My Abandonware no longer hosts the game because it is commercially available again[^ref-9].
 
 ## Development
 
@@ -152,7 +152,7 @@ Compared to the main *You Don't Know Jack* games, Head Rush changed its art styl
 |---------|------|----------|-------|
 | Original | August 31, 1998 | Windows | Release date per Wikipedia and Metacritic[^ref-14][^ref-3]; Sierra's May 1998 lineup listed it for August[^ref-23]; PCGamingWiki lists April 20, 1998[^ref-11] |
 | Original | 1998 | Macintosh | Mac release[^ref-4] |
-| Steam | November 5, 2013 | Windows | Digital re-release by Jackbox Games[^ref-10] |
+| Steam | Undated | Windows | Digital re-release by Jackbox Games[^ref-10] |
 
 ### Technical Issues
 
@@ -179,7 +179,7 @@ A Head Rush demo with a short set of sample questions was included on several ot
 - Hoyle Word Games (1999)
 - You Don't Know Jack: Volume 4: The Ride
 
-Since November 5, 2013 the game has been sold on its own on Steam, for $2.99 as of November 2026[^ref-10]. It is also available in the YOU DON'T KNOW JACK Classic Pack, a bundle with eight other *You Don't Know Jack* games[^ref-27].
+The game is sold on its own on Steam, for $2.99 as of November 2026[^ref-10]. It is also available in the YOU DON'T KNOW JACK Classic Pack, a bundle with eight other *You Don't Know Jack* games[^ref-27].
 
 ### Collections
 
@@ -218,7 +218,7 @@ The Steam store pitches the game to players who were teens in the late 1990s, as
 [^ref-6]: [Never Die Media – Head Rush](https://www.neverdiemedia.com/products/head-rush) – retailer listing: resemblance to The Ride, color assignment, six icons, question values, eleven questions, compatibility note
 [^ref-7]: [Washington Apple Pi Journal – Head Rush: A Review (Jan/Feb 2001)](https://www.wap.org/journal/headrush/headrush.html) – Brian Mason's review: question types, Bite Your Neighbor™, Mac requirements and installed size, CD audio tracks, box warning, 6/8 rating
 [^ref-9]: [My Abandonware – Head Rush](https://www.myabandonware.com/game/head-rush-d94) – alternate title, no longer abandonware, user rating
-[^ref-10]: [Steam – YOU DON'T KNOW JACK HEADRUSH](https://store.steampowered.com/app/260060/) – Nov 5, 2013 release by Jackbox Games, price, system requirements, store description
+[^ref-10]: [Steam – YOU DON'T KNOW JACK HEADRUSH](https://store.steampowered.com/app/260060/) – Jackbox Games release, price, system requirements, store description
 [^ref-11]: [PCGamingWiki – You Don't Know Jack: Head Rush](https://www.pcgamingwiki.com/wiki/You_Don't_Know_Jack:_Head_Rush) – April 20, 1998 date, bundle availability, regional restrictions on the developer-website shop
 [^ref-14]: [Wikipedia – You Don't Know Jack (franchise)](https://en.wikipedia.org/wiki/You_Don%27t_Know_Jack_(franchise)) – Aug 31, 1998 teen spin-off, Bob voiced by Andy Poland
 [^ref-18]: [Wikipedia – Jackbox Games](https://en.wikipedia.org/wiki/Jackbox_Games) – formerly Jellyvision Games, based in Chicago, rebranded in 2013
