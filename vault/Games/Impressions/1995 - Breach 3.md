@@ -10,7 +10,7 @@ series: Breach
 engine: AIL / Miles Sound System
 protagonist: Federated Worlds Special Forces Squad Leader
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: Breach 3 is a 1995 real-time squad tactics game for MS-DOS, designed by
   Omnitrend Software and published by Impressions Games, with Sierra On-Line distributing.
 tags: [1990s, breach, sierra]
@@ -18,7 +18,7 @@ composer: [Jeremy A. Bell, Jay Rinaldi]
 ---
 # Breach 3
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -59,10 +59,10 @@ The game features a real-time environment that permits stopping time to plan str
 
 Breach 3 features multiple distinct campaigns; strategy tips compiled by the game's playtesting squad (reproduced on ClassicReload) describe them as follows:[^ref-10]
 
-- **Foxhunt:** A less combat-intensive campaign featuring wide-open country and city complexes, serving as an accessible introduction to the game's systems.
-- **X Campaign:** A moderately difficult campaign involving cooperation with the mysterious X-Group to stop an alien threat.
+- **Foxhunt:** A less combat-intensive campaign featuring wide-open country and city complexes; the tips call it "not as combat intensive as the other missions".
+- **X Campaign:** A moderately difficult campaign involving cooperation with the X-Group to stop an alien threat.
 - **Owls Campaign:** Described as a very hard campaign requiring substantial resources including many medkits, rockets, and grenades for survival.
-- **Dole Campaign:** Considered the hardest campaign of all, featuring over 34 possible endings and requiring multiple playthroughs for even experienced squad leaders to achieve complete victory.[^ref-10]
+- **Dole Campaign:** Described as "debatably the hardest campaign of all", featuring over 34 possible endings and requiring multiple playthroughs for even experienced squad leaders to achieve complete victory.[^ref-10]
 
 The playtesters' tips note that "Any squad leader who can successfully complete both Owls and Dole deserves a week vacation on the planet Humidor," emphasizing the extreme difficulty of the later campaigns.[^ref-10]
 
@@ -90,7 +90,7 @@ Breach 3's reception was largely negative, with critics noting that while the ga
 
 *PC Games* (January 1996; listed by Wikipedia as *PC Entertainment*, with a C− grade) was considerably more critical.[^ref-7] Reviewer Christopher Lindquist delivered a harsh assessment: "Breach 3's big problem is that the merc-gaming world has become much richer in the past couple of years, but Breach has not."[^ref-12] He elaborated that "Games like X-COM and Jagged Alliance have set a new standard for what to expect in merc-style games: compelling storylines, sophisticated artificial intelligence, good graphics, and deep game play. Breach 3 contains none of the above."[^ref-12] Lindquist concluded with the dismissive recommendation to "Let this one rest in peace."[^ref-12]
 
-The earlier games had fared better: in a 1992 survey *Computer Gaming World* called Breach 2 "Easy to learn and fun to play,"[^ref-8] and the Home of the Underdogs database later described the original Breach and Breach 2 as "definitely ahead of its time."[^ref-6]
+The earlier games had fared better: in a 1992 survey *Computer Gaming World* called Breach 2 "Easy to learn and fun to play,"[^ref-8] and the Home of the Underdogs database later described Breach 2 as "Easy to learn and fun to play" and "definitely ahead of its time."[^ref-6]
 
 ### Modern Assessment
 
@@ -164,7 +164,7 @@ The interlocking game system represented an ambitious technical achievement, all
 - Marines occasionally got lost and wandered through doors without orders
 - Selected marines inconsistently acknowledged orders
 
-Modern players running the game in DOSBox have reported further problems in user comments on the Internet Archive and MyAbandonware. These concern today's downloadable copies rather than the original release:[^ref-5][^ref-14]
+Modern players running the game in DOSBox have reported further problems in the uploader's note on the Internet Archive item and in MyAbandonware user comments. These concern today's downloadable copies rather than the original release:[^ref-5][^ref-14]
 
 - Installation difficulties in DOSBox environments[^ref-5]
 - A sound error when running the CD version, even after setup (MyAbandonware user report)[^ref-14]
@@ -210,7 +210,7 @@ The game's scenario builder and campaign creator features encouraged user-genera
 
 ### Critical Perspective
 
-Breach 3 occupies an unfortunate position in tactical gaming history, arriving at precisely the wrong moment. Released in 1995, it competed directly against landmark titles like X-COM: UFO Defense (1994) and Jagged Alliance (1994), both of which had dramatically raised expectations for the genre.[^ref-7] Where those games featured isometric graphics, sophisticated AI, compelling narratives, and deep strategic systems, Breach 3 offered a competent but aging engine that critics felt had failed to evolve with the times.
+Breach 3 occupies an unfortunate position in tactical gaming history, arriving at precisely the wrong moment. Released in 1995, it has been compared with UFO: Enemy Unknown (X-COM: UFO Defense, 1994) and Jagged Alliance, which Sir-Tech released for MS-DOS in April 1995.[^ref-7][^ref-28] Where those games featured isometric graphics, sophisticated AI, compelling narratives, and deep strategic systems, Breach 3 offered a competent but aging engine that critics felt had failed to evolve with the times.
 
 The game represents both the ambition and the tragedy of Omnitrend Software's vision. Their concept of interlocking games that could share data across titles drew attention as early as 1992.[^ref-21] However, Breach 3 arrived years behind schedule, and reviewers judged that the delay had cost it its competitive prospects.[^ref-9][^ref-19]
 
@@ -272,3 +272,4 @@ Many of its signature features were not new to the series: the 1987 Breach had a
 [^ref-25]: [GOG.com – Breach 2](https://www.gog.com/en/game/breach_2) – on sale; developer Omnitrend Software, publisher Throwback Entertainment
 [^ref-26]: [The Sierra Help Pages – Breach Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/BreachSeriesUpdates.html) – Breach 3 Update (B3PATCH) "updates version 1.00 of Breach 3 to version 1.01" and its fix list
 [^ref-27]: [Computer Game Review – September 1995 (Internet Archive)](https://archive.org/details/computer-game-review-september-1995) – news item on Sierra's purchase of Impressions: Sierra "will begin publishing Impressions titles"; Breach 3 "scheduled to ship this summer"
+[^ref-28]: [Wikipedia – Jagged Alliance (video game)](https://en.wikipedia.org/wiki/Jagged_Alliance_(video_game)) – MS-DOS release April 1995, Sir-Tech
