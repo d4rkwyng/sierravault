@@ -10,7 +10,7 @@ series: Aces
 engine: null
 protagonist: U-Boat Commander
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: Aces of the Deep is a World War II U-boat simulator developed by Dynamix
   and published by Sierra On-Line for MS-DOS in 1994, set in the Battle of the Atlantic
   and the last game in Dynamix's Aces series.
@@ -18,11 +18,11 @@ tags: [1990s, aces-series, sierra, simulation]
 ---
 # Aces of the Deep
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-Aces of the Deep is a World War II submarine simulator developed by Dynamix for MS-DOS and published by Sierra On-Line in 1994[^ref-1][^ref-14]. It was the last installment of Dynamix's Aces series, after the flight simulators Red Baron, Aces of the Pacific and Aces Over Europe[^ref-14]. The game puts players in command of German U-boats in the period between September 1939 and May 1945, when "Germany launched over 1,000 U-boats into combat against the Allies"[^ref-2]. Computer Gaming World said that "Aces of the Deep sets the standard for submarine simulations, perhaps even simulations in general"[^ref-2], and in 1996 ranked it the 71st best game of all time[^ref-14][^ref-29].
+Aces of the Deep is a World War II submarine simulator developed by Dynamix for MS-DOS and published by Sierra On-Line in 1994[^ref-1][^ref-14]. It was the last installment of Dynamix's Aces series, after the flight simulators Red Baron, Aces of the Pacific and Aces Over Europe[^ref-14]. The game puts players in command of German U-boats in the period between September 1939 and May 1945, when "Germany launched over 1,000 U-boats into combat against the Allies"[^ref-2]. In a July 1994 preview, written before the game was finished, Computer Gaming World said it was "evident" that Aces of the Deep "will set the new standard for submarine simulations, perhaps even simulations in general"[^ref-34]. The magazine named it co-winner, with NASCAR Racing, of its Premier Simulation of the Year award in May 1995[^ref-35], and in 1996 ranked it the 71st best game of all time[^ref-14][^ref-29].
 
 Players take the role of a U-boat commander, stalking enemy convoys in what the game describes as "a battle where the hunter quickly becomes the hunted"[^ref-2]. As a GOG Dreamlist summary puts it, players "take command of one of seven German U-Boats during WWII and hunt down and destroy allied convoys," with campaigns that can span the entire war[^ref-4]. The game is single-player only[^ref-8].
 
@@ -84,7 +84,7 @@ The German Videospiele Wiki calls it "spielerisch der Vorläufer aller modernere
 
 Mike Jones was producer and lead designer, and one of the programmers[^ref-11]. He told SUBSIM that a submarine simulation was one of the projects he proposed when he joined Dynamix in 1992, and that the team chose the Battle of the Atlantic because "I didn't think that the few titles out that modeled U-boats had come close to doing justice to that side of the war"[^ref-11]. He said: "Working on a product like AOD was labor of love. Our entire development team was immersed in the history of the U-boat campaign for two years"[^ref-11].
 
-For the CD version the team interviewed U-boat veterans. MobyGames credits list the interviewees as Admiral Erich Topp, Reinhard Hardegen, Admiral Otto Kretschmer, Gerd Thäter, Hans-Georg Hess, Jürgen Oesten, Otto Westphalen and Wilhelm Grap, with translation by Barbara Beyer, Kai Brinkmann and Mireille Wheeldon[^ref-1]. Jones described going to Germany to interview Topp, Kretschmer and others as "an amazing experience for the team members that went"[^ref-11].
+For the CD version the team interviewed U-boat veterans. MobyGames credits list the interviewees as Admiral Erich Topp, Reinhard Hardegen, Admiral Otto Kretschmer, Gerd Thäter (spelled "Thater" by MobyGames), Hans-Georg Hess, Jürgen Oesten, Otto Westphalen and Wilhelm Grap, with translation by Barbara Beyer, Kai Brinkmann and Mireille Wheeldon[^ref-1]. Jones described going to Germany to interview Topp, Kretschmer and others as "an amazing experience for the team members that went"[^ref-11].
 
 ### Production
 
@@ -112,7 +112,7 @@ SUBSIM Review's 1998 introduction to its Mike Jones interview said: "In the area
 
 Jones gave the Leader Board as an example of the team's research: "So when you see your name up there with Prien or Kretschmer, know that you are tracking with their actual tonnage sunk at that moment in the war." He added that convoys sail "when and where they should be"[^ref-11]. He said there was no collaboration with Silent Hunter, though he was "flattered that Silent Hunter has some elements of the AOD interface in it"[^ref-11].
 
-The series did not continue. Wikipedia describes Aces of the Deep as "the last installment of Dynamix's Aces series"[^ref-14]. Jones said: "I would have liked to see the AOD line continue, but it didn't"[^ref-11]. Sierra had planned more: a preliminary list of Sierra products expected to be licensed to its joint venture with Pioneer Electronic Corporation for the Japanese market, filed with Sierra's 1996 annual report, includes "Aces of the Deep II" and "Aces over Mountains", both marked Windows only[^ref-30].
+The series did not continue. Wikipedia describes Aces of the Deep as "the last installment of Dynamix's Aces series"[^ref-14]. Jones said: "I would have liked to see the AOD line continue, but it didn't"[^ref-11]. Sierra had listed more: a preliminary list of Sierra products expected to be licensed to its joint venture with Pioneer Electronic Corporation for the Japanese market, filed with Sierra's 1996 annual report, includes "Aces of the Deep II" and "Aces over Mountains", both marked Windows only[^ref-30].
 
 That same report says the Aces series (Red Baron, Aces of the Pacific, Aces Over Europe and Aces of the Deep, plus an anthology) "sold more than 1 million copies"[^ref-30]. Computer Gaming World wrote in 1996 that Aces of the Pacific, Aces Over Europe and Aces of the Deep "were all extensions of the lessons learned and technologies developed for Red Baron"[^ref-29].
 
@@ -146,7 +146,7 @@ That same report says the Aces series (Red Baron, Aces of the Pacific, Aces Over
 ## References
 
 [^ref-1]: [MobyGames Game Credits](https://www.mobygames.com/game/aces-of-the-deep/credits) – Credits, interviewees, translators, audio technology
-[^ref-2]: [Internet Archive Demo Version](https://archive.org/details/AcesoftheDeep_1020) – Demo description and CGW quote
+[^ref-2]: [Internet Archive Demo Version](https://archive.org/details/AcesoftheDeep_1020) – Demo description
 [^ref-3]: [Videospiele Wiki (German)](https://videospiele.fandom.com/wiki/Aces_of_the_Deep) – Setting, U-boat classes, technology, system requirements
 [^ref-4]: [GOG Dreamlist Page](https://www.gog.com/dreamlist/game/aces-of-the-deep-1994) – Game synopsis and user stories
 [^ref-5]: [Command Manual Archive](https://archive.org/stream/Command_Aces_Of_The_Deep_-_Manual/Command_Aces_Of_The_Deep_-_Manual_djvu.txt) – Command: Aces of the Deep VoiceType and Windows requirements
@@ -172,3 +172,5 @@ That same report says the Aces series (Red Baron, Aces of the Pacific, Aces Over
 [^ref-31]: [MobyGames - Aces of the Deep](https://www.mobygames.com/game/1171/aces-of-the-deep/) – Alternate titles ("aka") "Atlantic Wolves" and "Seawolf"; CD-ROM version's video interviews, on-line manual and historical maps
 [^ref-32]: [Computer Gaming World Issue 128 (March 1995)](https://archive.org/details/Computer_Gaming_World_Issue_128) – "Playing lately?" reader poll, results for CGW #126 (January 1995): #10 Aces of the Deep (Dynamix)
 [^ref-33]: [Computer Gaming World Issue 129 (April 1995)](https://archive.org/details/Computer_Gaming_World_Issue_129) – "A Wargaming Tour Of WWII In Europe" survey grid: Aces of the Deep, 1994, War At Sea; A-, A, A, N/A, A, A
+[^ref-34]: [Computer Gaming World, Issue 120 (July 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_120) – Kevin Turner's preview of Aces of the Deep: "will set the new standard for submarine simulations, perhaps even simulations in general"
+[^ref-35]: [Computer Gaming World, Issue 130 (May 1995), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_130) – CGW Premier Awards: "And the winners are: NASCAR Racing and Aces of the Deep… winners of the Premier Simulations of the Year"
