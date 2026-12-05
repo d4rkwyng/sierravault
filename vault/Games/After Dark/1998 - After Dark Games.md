@@ -10,18 +10,18 @@ series: After Dark
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Sierra Label (Sierra Attractions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: A 1998 Berkeley Systems collection of eleven mini-games starring characters
   from the After Dark screensaver series, released under Sierra's Attractions label.
 tags: [1990s, after-dark, puzzle, sierra]
 ---
 # After Dark Games
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-After Dark Games represents a unique entry in Sierra's catalog - a collection of eleven mini-games based on the beloved After Dark screensaver series.[^ref-1] Released for Windows on October 29, 1998[^ref-8][^ref-34] by Sierra Attractions and [[Berkeley Systems]][^ref-1][^ref-3], this CD-ROM compilation transformed iconic screensaver characters into interactive gaming experiences for both Windows 95 and Macintosh platforms.[^ref-3] The collection featured games modeled after previously released screensavers from the After Dark series[^ref-1], including the famous Flying Toasters, Bad Dog, and Hula Girl characters.[^ref-1][^ref-31]
+After Dark Games represents a unique entry in Sierra's catalog - a collection of eleven mini-games based on the beloved After Dark screensaver series.[^ref-1] Released for Windows on October 29, 1998[^ref-8][^ref-34] by Sierra Attractions and [[Berkeley Systems]][^ref-1][^ref-3], this CD-ROM compilation transformed iconic screensaver characters into interactive gaming experiences for both Windows 95 and Macintosh platforms.[^ref-3] The collection featured games modeled after previously released screensavers from the After Dark series[^ref-1], including the Flying Toasters and Bad Dog; Hula Girl was based on the "Hula Twins" module.[^ref-1][^ref-31]
 
 J.C. Herz of The New York Times called it "a candy box of games and puzzles" and wrote that "these vest-pocket video games are, in their own way, as engaging and addictive as the mega-selling 40-hour sagas with souped-up 3-D sound and state-of-the-art computer graphics. Part of their appeal is sheer simplicity."[^ref-31] Computer Gaming World judged it "an interesting collection that will appeal to a wide audience."[^ref-32] Jack Eastman, who had co-created the screensaver, later said Berkeley Systems' philosophy "was to remain 'aggressively stupid'".[^ref-7]
 
@@ -83,7 +83,7 @@ One reviewer spent "two hours after I first popped the After Dark Games CD into 
 | GameSpot (Apr 29, 2000) | 5.5/10 | Nicole Freeman | "Unless you have an enormous crush on Hula Girl, you can do better elsewhere"[^ref-17] |
 | Computer Gaming World (#177, Apr 1999) | 3/5 stars | Samuel Baker II | "If nothing else, it makes for a good time-killer"[^ref-32] |
 | The New York Times | Positive | J.C. Herz | Praised simplicity and addictiveness[^ref-31] |
-| MobyGames Score | 7.6/10 (76%) | User average | 16 votes[^ref-18] |
+| MobyGames | 76% | Critics average | 9 ratings; players 4.0/5 from 16 ratings[^ref-18] |
 | Amazon | 4.2/5 | Users | 41 global ratings (as of October 27, 2026)[^ref-9] |
 | MyAbandonware | 4.24/5 | Community | 253 votes (as of October 27, 2026)[^ref-14] |
 | GameFAQs | Great | Users | 17 ratings[^ref-8] |
@@ -135,7 +135,7 @@ After Dark Games turned screensaver characters (Flying Toasters, Bad Dog, Mowin'
 **File Information (preservation copies):**
 | Platform | Size | Format |
 |----------|------|--------|
-| Mac | 24.2MB | .sit[^ref-21] |
+| Mac | 24.2 MiB (25.38 MB) | .sit[^ref-21] |
 | Windows | 32 MB | Not stated[^ref-14] |
 
 ### Version History
