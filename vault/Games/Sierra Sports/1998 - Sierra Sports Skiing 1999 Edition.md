@@ -10,7 +10,7 @@ series: Sierra Sports
 engine: Unknown
 protagonist: Player-controlled skier
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: 'Sierra Sports Skiing 1999 Edition is a 1998 alpine skiing simulation
   for Windows, developed by Dynamix as a lightly updated follow-up to Front Page Sports:
   Ski Racing.'
@@ -18,7 +18,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Sierra Sports Skiing 1999 Edition
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -111,7 +111,7 @@ Modern documentation of Sierra Sports Skiing 1999 Edition is limited. The Metacr
 
 Sierra Sports Skiing 1999 Edition was one of the titles published under Sierra Sports, which Sierra had unveiled at the 1998 Daytona 500 and described as "one of Sierra's six best-selling brands"[^ref-8]. The game built upon the foundation established by Front Page Sports: Ski Racing, which Dynamix had developed and released in late 1997[^ref-2][^ref-23].
 
-The Dynamix studio, based in Eugene, Oregon, was known for pushing the edge of technology and created most of Sierra's simulations and sports titles[^ref-6]. The Higher Intellect Vintage Wiki's entry on Dynamix describes Red Baron II and EarthSiege 3 as works in progress. It also mentions "upcoming sequels to Trophy Bass and other Front Page Sports titles, including one on skiing"[^ref-6].
+A period description of the Dynamix studio, based in Eugene, Oregon, said it was known for pushing the edge of technology and created most of Sierra's simulations and sports titles[^ref-6]. The Higher Intellect Vintage Wiki's entry on Dynamix describes Red Baron II and EarthSiege 3 as works in progress. It also mentions "upcoming sequels to Trophy Bass and other Front Page Sports titles, including one on skiing"[^ref-6].
 
 Picabo Street had already appeared in video clips in the predecessor[^ref-2], and she returned in the 1999 Edition[^ref-17].
 
@@ -136,7 +136,7 @@ The weather and snow conditions affected racing. PC Gamer wrote that "weather, t
 
 ### Technical Specifications
 
-**Windows Version:**[^ref-3][^ref-19]
+**Windows Version:**
 - **Requirements:** Windows 95/98, 90 MHz Pentium, 16 MB RAM, 4X CD-ROM[^ref-19]
 - **Resolution:** Undocumented; 3D acceleration supported[^ref-17]
 - **Players:** Sources differ: none[^ref-17]; 2–9 hotseat only[^ref-19]; 1–8 including IPX LAN and Internet (UK listing)[^ref-26]
@@ -180,9 +180,9 @@ Sierra Sports Skiing 1999 Edition does not appear to have been included in any m
 
 ### Critical Perspective
 
-Sierra Sports Skiing 1999 Edition was released during Sierra's late-1990s push into sports and simulation games. In that period, Sierra's Dynamix studio created most of the company's simulations and sports titles[^ref-6][^ref-7].
+Sierra Sports Skiing 1999 Edition was a Dynamix game; a period description of the studio said it created most of Sierra's simulations and sports titles[^ref-6].
 
-Computer Gaming World suggested that Papyrus, Sierra's racing-simulation studio, might have made a more realistic skiing game[^ref-2]. Reviewers of the 1999 Edition mainly objected that it was a re-release of the earlier game[^ref-16][^ref-17][^ref-19].
+Computer Gaming World suggested that Papyrus, the developer of Sierra's NASCAR racing simulations[^ref-8], might have made a more realistic skiing game[^ref-2]. Reviewers of the 1999 Edition mainly objected that it was a re-release of the earlier game[^ref-16][^ref-17][^ref-19].
 
 Sierra closed Dynamix in August 2001, as part of restructuring under Vivendi Universal ownership[^ref-7].
 
@@ -208,18 +208,18 @@ Sierra closed Dynamix in August 2001, as part of restructuring under Vivendi Uni
 ## References
 
 [^ref-2]: [Wikipedia – Front Page Sports: Ski Racing](https://en.wikipedia.org/wiki/Front_Page_Sports:_Ski_Racing) – predecessor game details, Dynamix development, course locations, racing types, Picabo Street videos, later repackaging as "Ski Racing", sequel confirmation ("It was followed by Skiing, 1999 Edition")
-[^ref-3]: [Metacritic – Sierra Sports Skiing 1999 Edition](https://www.metacritic.com/game/sierra-sports-skiing-1999-edition/) – ESRB rating, platform, developer attribution, lack of review scores
+[^ref-3]: [Metacritic – Sierra Sports Skiing 1999 Edition](https://www.metacritic.com/game/sierra-sports-skiing-1999-edition/) – ESRB rating, no critic review scores
 [^ref-4]: [HandWiki – Front Page Sports: Ski Racing](https://handwiki.org/wiki/Software:Front%20Page%20Sports:%20Ski%20Racing) – comprehensive review scores, Picabo Street tutorial description, gameplay features
 [^ref-5]: [MobyGames – Front Page Sports: Ski Racing '99 (German release, aka DSF Ski '99: Extreme Edition)](https://www.mobygames.com/game/243406/front-page-sports-ski-racing-99/) – 1999 German Windows release by Dynamix/Sierra On-Line; six World Cup slopes named; no Moby Score
 [^ref-6]: [Higher Intellect Vintage Wiki – Dynamix](https://wiki.preterhuman.net/Dynamix) – Dynamix studio description, Eugene Oregon location, mention of an upcoming Front Page Sports skiing title (the 1997 original)
 [^ref-7]: [The Sierra Chest – Dynamix](https://sierrachest.com/index.php?a=devs&id=3&title=dynamix&fld=general) – Dynamix company information, Sierra acquisition, 2001 closure
 [^ref-8]: [Race Sim Central – NASCAR Racing 1999 Edition Announcement](https://racesimcentral.net/sierra-announce-nascar-racing-1999-edition/) – Sierra Sports unveiled at the 1998 Daytona 500, "six best-selling brands"
-[^ref-9]: No Steam listing found (Steam store search, checked October 29, 2026) – game not available on Steam
-[^ref-10]: No GOG listing found (GOG store search, checked October 29, 2026) – game not available on GOG
+[^ref-9]: No Steam store listing – game not sold on Steam
+[^ref-10]: No GOG store listing – game not sold on GOG
 
 [^ref-11]: [Wikipedia – Sierra Sports Skiing 1999 Edition](https://en.wikipedia.org/wiki/Sierra_Sports:_Skiing_1999_Edition) – alternate and European titles, release information, review scores table (GameRankings, Gamecenter, CGSP, IGN, PC Accelerator, PC Gamer)
 
-[^ref-12]: [HandWiki – Sierra Sports Skiing 1999 Edition](https://handwiki.org/wiki/Software:Sierra_Sports:_Skiing_1999_Edition) – technical documentation and platform information
+[^ref-12]: [HandWiki – Sierra Sports Skiing 1999 Edition](https://handwiki.org/wiki/Software:Sierra_Sports:_Skiing_1999_Edition) – alternate titles, 1998 Windows release (mirror of Wikipedia)
 
 [^ref-14]: [Amazon – Sierra Sports Skiing 1999 Edition PC](https://www.amazon.com/Sierra-Sports-Skiing-99-PC/dp/B00001JJLQ) – retail listing titled "Sierra Sports Skiing 99 - PC"; Windows 95, rated Everyone
 
