@@ -5,17 +5,17 @@ birth_year: null
 death_year: null
 notable_games: ["Gabriel Knight: Sins of the Fathers", "The Beast Within: A Gabriel Knight Mystery", "Gray Matter"]
 companies: ["Sierra On-Line", "Pinkerton Road Studio"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-05"
 ---
 # Robert Holmes
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
 Robert Holmes is a composer and producer best known for the music of the Gabriel Knight adventure games, the series created by [[Jane Jensen]].[^ref-5][^ref-10] At Sierra On-Line he was producer and composer on [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] (1993) and wrote the main themes for its two sequels.[^ref-5][^ref-4] He grew up in California, played in bands around Los Angeles[^ref-11] and studied Film Scoring and Cinema History at UCLA.[^ref-5]
 
-MobyGames credits him on 22 games and lists 19 games on which both he and Jensen are credited.[^ref-3] He is married to Jensen.[^ref-21][^ref-25] In 2012 the two launched the adventure studio Pinkerton Road.[^ref-21]
+MobyGames credits him on 23 games and lists 19 games on which both he and Jensen are credited.[^ref-3] He is married to Jensen.[^ref-21][^ref-25] In 2012 the two launched the adventure studio Pinkerton Road.[^ref-21]
 
 ## Career
 
@@ -35,7 +35,7 @@ For [[1995 - The Beast Within - A Gabriel Knight Mystery|The Beast Within: A Gab
 
 Holmes scored the casual games Inspector Parker (2003) and Inspector Parker in Betrapped! (2004), the latter with Ashif Hakik.[^ref-10][^ref-4] He wrote the song "Young Goodman Brown" for Charlaine Harris: Dying for Daylight (2011), with Raleigh Holmes, Buck Wilcox and Tom Chan.[^ref-10]
 
-He composed the music for Jensen's [[2010 - Gray Matter|Gray Matter]] (2010), "both as composer of the general score and as a musician with his band The Scarlet Furies."[^ref-11] MobyGames credits him for the game's music, the Scarlet Furies music and the song "To Forgive or to Forget".[^ref-4] He described the band's songs as "Gothic Folk": he, Buck Wilcox, Ian Francisco and Steve Hilstein had played together since school, and later re-formed the band around lead singer Raleigh Holmes. Its EP *Dark Clad Company* was produced by Rusty Anderson.[^ref-11][^ref-2] Raleigh Holmes said in 2012 that Robert Holmes "really spearheaded the core feel of all of the music in Gray Matter."[^ref-22] For Phoenix Online's [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] he wrote one song, "The Taking."[^ref-4][^ref-10] Through Pinkerton Road he was executive producer and composer on [[2014 - Moebius - Empire Rising|Moebius: Empire Rising]] and [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|Gabriel Knight: Sins of the Fathers – 20th Anniversary Edition]] (both 2014), and scored Lola and Lucy's Big Adventure.[^ref-4][^ref-2]
+He composed the music for Jensen's [[2010 - Gray Matter|Gray Matter]] (2010), "both as composer of the general score and as a musician with his band The Scarlet Furies."[^ref-11] MobyGames credits him for the game's music, the Scarlet Furies music and the song "To Forgive or to Forget".[^ref-4] He described the band's songs as "Gothic Folk": he, Buck Wilcox, Ian Francisco and Steve Hilstein grew up playing in bands together and went separate ways, and years later re-formed the band around lead singer Raleigh Holmes. Its EP *Dark Clad Company* was produced by Rusty Anderson.[^ref-11][^ref-2] Raleigh Holmes said in 2012 that Robert Holmes "really spearheaded the core feel of all of the music in Gray Matter."[^ref-22] For Phoenix Online's [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] he wrote one song, "The Taking."[^ref-4][^ref-10] Through Pinkerton Road he was executive producer and composer on [[2014 - Moebius - Empire Rising|Moebius: Empire Rising]] and [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|Gabriel Knight: Sins of the Fathers – 20th Anniversary Edition]] (both 2014), and scored Lola and Lucy's Big Adventure.[^ref-4][^ref-2]
 
 He has since produced albums of game themes, including *A Simple Refrain*, solo-piano versions of his themes played by Roger Hooper, and *Sequel*, an album of new themes "in the style of Gabriel Knight" launched on Kickstarter in late 2021.[^ref-7][^ref-15][^ref-20][^ref-6] By January 2023 the CD and vinyl editions were out, and he named Troels Pleimert (drums), Marco Machera (fretless bass) and Roger Hooper (piano and string arrangements) as guests on the album.[^ref-29] His Bandcamp page also lists *Second Cousin of SEQUEL* (Robert Holmes with George Napier), released October 4, 2024,[^ref-28] and *A Simple Refrain II* (Roger Hooper and Robert Holmes), a 14-track album released November 5, 2026.[^ref-27] A second Kickstarter, for *Son of Sequel*, was running in April 2023;[^ref-23] the album was released in April 2024 with 20 tracks and "an incredible reunion of The Scarlet Furies."[^ref-24] Jensen wrote a new Gabriel Knight short story, "Five Hearts," as a reward for the campaign's backers.[^ref-25][^ref-26] He has talked about his game music in video interviews with Adventure Game Hotspot and the Adventure Games Podcast.[^ref-17][^ref-18]
 
@@ -73,7 +73,7 @@ Roles follow MobyGames and VGMPF.[^ref-4][^ref-10]
 
 | Year | Title | Role |
 |------|-------|------|
-| 1992 | [[1992 - The Dagger of Amon Ra\|The Dagger of Amon Ra]] | Voice (Writing Man) |
+| 1992 | [[1992 - The Dagger of Amon Ra\|The Dagger of Amon Ra]] | Voice (Writing Man), on the 1993 CD-ROM version |
 | 1993 | [[1993 - Hoyle Classic Card Games\|Hoyle Classic Card Games]] | Producer, Director, Composer, Voice Talent |
 | 1993 | [[1993 - Gabriel Knight - Sins of the Fathers\|Gabriel Knight: Sins of the Fathers]] | Producer, Composer, Sound Effects |
 | 1994 | King's Quest: Collector's Edition | Producer and Director, Research, Video Editing, Music |
@@ -104,8 +104,8 @@ Kirkus Reviews gives Lola and Lucy's Big Adventure a publication date of October
 
 
 [^ref-2]: [Robert Holmes Music Biography](https://robertholmesmusic.com/biography/) — Joined "Sierra's stellar Composer group"; GK1–3; later scores incl. Gray Matter, Lola and Lucy's Big Adventure, Moebius, GK 20th Anniversary
-[^ref-3]: [MobyGames Profile](https://www.mobygames.com/person/6003/robert-holmes/) — "Credited on 22 games"; "19 games with Jane Jensen" (dossier copy, January 2026)
-[^ref-4]: [MobyGames Credits](https://www.mobygames.com/person/6003/robert-holmes/credits/) — 67 credits on 22 games (dossier copy, January 2026): GK1 Producer/Composer; GK2 Main Themes and Opera Sequences; GK3 Main Themes; Hoyle CCG Producer, Director & Composer; KQ collections; Cognition "The Taking"
+[^ref-3]: [MobyGames Profile (Wayback, October 31, 2026)](https://web.archive.org/web/20261031061829/https://www.mobygames.com/person/6003/robert-holmes/) — "Credited on 23 games"; "19 games with Jane Jensen"
+[^ref-4]: [MobyGames Credits](https://www.mobygames.com/person/6003/robert-holmes/credits/) — GK1 Producer/Composer; GK2 Main Themes and Opera Sequences; GK3 Main Themes; Hoyle CCG Producer, Director & Composer; KQ collections; Cognition "The Taking"
 [^ref-5]: [Adventure Game Hotspot – An interview with musician/composer Robert Holmes](https://adventuregamehotspot.com/interview/362/an-interview-with-musiciancomposer-robert-holmes) — Jack Allin, March 29, 2023: $35 gig, UCLA, Mark Seibert, Hoyle as first producer job, GK producer and composer, Wagner's grave, "few and the critical", influences
 [^ref-6]: [Bandcamp – A Simple Refrain: The Game Themes of Robert Holmes](https://robertholmessoundtracks.bandcamp.com/album/a-simple-refrain-the-game-themes-of-robert-holmes) — Album page; fan comment by "deathanee"
 [^ref-7]: [Alternative Magazine Interview 2021](https://alternativemagazineonline.co.uk/2021/12/22/interview-in-conversation-with-robert-holmes-composer-sequel-a-collection-of-new-game-themes-by-robert-holmes-kickstarter/) — Marty Mulrooney, December 22, 2021: launch of the Sequel Kickstarter; A Simple Refrain played by pianist Roger Hooper
@@ -122,8 +122,8 @@ Kirkus Reviews gives Lola and Lucy's Big Adventure a publication date of October
 [^ref-24]: [Robert Holmes Music – New Album Release: 'Son of Sequel'](https://robertholmesmusic.com/son-of-sequel-new-album-release/) — April 25, 2024: "officially released", "20 fresh tracks, featuring an incredible reunion of The Scarlet Furies"
 [^ref-25]: [Time Extension – Jane Jensen Has Written A Story For Gabriel Knight 4](https://www.timeextension.com/news/2024/07/i-had-this-dream-with-the-complete-plot-jane-jensen-has-written-a-story-for-gabriel-knight-4) — Jack Yarwood, July 2, 2024: Son of Sequel rewards made "with her husband, the composer Robert Holmes"; the short story goes to backers
 [^ref-26]: [Robert Holmes Music – Five Hearts](https://robertholmesmusic.com/five-hearts/) — "the exclusive new Gabriel Knight short story 'Five Hearts' by Jane Jensen along with some early concept sketches"
-[^ref-27]: [Bandcamp – A Simple Refrain II](https://robertholmessoundtracks.bandcamp.com/album/a-simple-refrain-ii) – "A Simple Refrain II, by Roger Hooper and Robert Holmes"; "released November 5, 2026"; 14 tracks (checked November 11, 2026)
-[^ref-28]: [Bandcamp – Second Cousin of SEQUEL](https://robertholmessoundtracks.bandcamp.com/album/second-cousin-of-sequel) – "Second Cousin of SEQUEL, by Robert Holmes with George Napier"; "released October 4, 2024" (checked November 11, 2026)
+[^ref-27]: [Bandcamp – A Simple Refrain II](https://robertholmessoundtracks.bandcamp.com/album/a-simple-refrain-ii) – "A Simple Refrain II, by Roger Hooper and Robert Holmes"; "released November 5, 2026"; 14 tracks
+[^ref-28]: [Bandcamp – Second Cousin of SEQUEL](https://robertholmessoundtracks.bandcamp.com/album/second-cousin-of-sequel) – "Second Cousin of SEQUEL, by Robert Holmes with George Napier"; "released October 4, 2024"
 [^ref-29]: [Alternative Magazine Online – In Conversation With Robert Holmes (Composer, Sequel)](https://alternativemagazineonline.co.uk/2023/01/10/interview-in-conversation-with-robert-holmes-composer-sequel/) – Marty Mulrooney, January 10, 2023: "Troels Pleimert providing killer drums, Marco Machera on fretless bass, and piano and string arrangements by Roger Hooper"; CDs and "now the vinyl versions" produced
 [^ref-30]: [Kirkus Reviews – Lola and Lucy's Big Adventure](https://www.kirkusreviews.com/book-reviews/jane-jensen-1/lola-and-lucys-big-adventure/) – Credits Jane Jensen and Robert Holmes, developed by Signus Labs and Pinkerton Road; "Pub Date: Oct. 25, 2012"; "iPad storybook app"
 [^ref-31]: [Metacritic – Lola and Lucy's Big Adventure details](https://www.metacritic.com/game/lola-and-lucys-big-adventure/details/) – "Initial Release Date: May 9, 2013"; iOS (iPhone/iPad), PC; publisher Fingerprint Digital
