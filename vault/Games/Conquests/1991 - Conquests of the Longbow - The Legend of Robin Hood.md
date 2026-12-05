@@ -10,7 +10,7 @@ series: Conquests
 engine: SCI1
 protagonist: Robin Hood
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: '*Conquests of the Longbow: The Legend of Robin Hood* is a graphic adventure
   game developed and published by Sierra On-Line in 1991, the second and final installment
   in the Conquests series.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, conquests, sci, sierra]
 ---
 # Conquests of the Longbow: The Legend of Robin Hood
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -70,7 +70,7 @@ The game structure includes:
 The game reduces traditional inventory-based puzzles in favor of exploration and varied tasks, incorporating combat, puzzles, and arcade sequences that can be "set to whatever degree of difficulty you like."[^ref-1][^ref-12] Designer Christy Marx incorporated medieval knowledge and lore into the puzzles, requiring players to know "what properties gemstones have or learning to identify and name druid trees."[^ref-9]
 
 Mini-games include:
-- **Combat sequences:** Quarterstaff battles and sword fighting
+- **Combat sequences:** Quarterstaff fighting[^ref-33]
 - **Archery contests:** Skill-based challenges at the fair
 - **Nine Men's Morris:** A traditional board game[^ref-12]
 - **Druid hand-code system:** A puzzle system where each phalanx represents a letter[^ref-8]
@@ -83,26 +83,26 @@ The copy protection was innovatively integrated into gameplay rather than using 
 
 *Conquests of the Longbow* received strong reviews upon release, particularly for the DOS version. French gaming magazine *Génération 4* awarded the PC version 93% in December 1991.[^ref-16] *Joystick* gave it 92% the same month.[^ref-16] *ACE: Advanced Computer Entertainment* awarded a score of 985 in February 1992 (reviewer Gary Whitta).[^ref-16]
 
-*Dragon* magazine (issue #179, March 1992) gave the game a perfect 5 out of 5 stars, with reviewers Hartley Lesser, Patricia Lesser, and Kirk Lesser praising its quality.[^ref-1] *White Wolf* magazine's Jim Trunzo wrote in the May/June 1992 issue: "Most impressive is the game's diversity. Combat, puzzles, and arcade sequences (set to whatever degree of difficulty you like) all add to the overall feel of the product."[^ref-1]
+*Dragon* magazine (issue #179, March 1992) gave the game 5 out of 5 stars; the review, "The Role of Computers", was by Hartley Lesser, Patricia Lesser and Kirk Lesser.[^ref-1] *White Wolf* magazine's Jim Trunzo wrote in the May/June 1992 issue: "Most impressive is the game's diversity. Combat, puzzles, and arcade sequences (set to whatever degree of difficulty you like) all add to the overall feel of the product."[^ref-1]
 
 Swedish publication *Datormagazin* awarded the PC version 4/5 in May 1992 (reviewer Göran Fröjdh) and the Amiga version 90% in September 1992 (reviewer Pia Wester).[^ref-16] *Amiga Games* gave the Amiga version 87% in November 1992.[^ref-16]
 
 *COMPUTE!* reviewed the game in its May 1992 issue (reviewer Clayton Walnum), saying that "the graphics, the text, and even the story line ring with an authenticity that inexorably draws the player into the game," and calling it "a challenging adventure" and "a toughie." He noted that the game is divided into days and that the arcade level can be set to 0, which "assures that you'll win all arcade sequences on your first attempt."[^ref-31]
 
-The Amiga version received notably lower scores due to technical issues with the port. *Amiga Joker* awarded just 62%, with reviewer C. Borgmeier criticizing the conversion: "ohne Harddisk ist diese PC-Konvertierung mal wieder hart an der Grenze zur Unspielbarkeit" ("without a hard disk, this PC conversion is once again on the verge of being unplayable").[^ref-17]
+The Amiga version's reception was mixed. *Datormagazin* (90%) and *Amiga Games* (87%) scored it well,[^ref-16] but *Amiga Joker* (October 1992) awarded 62%, with reviewer C. Borgmeier criticizing the conversion: "ohne Harddisk ist diese PC-Konvertierung mal wieder hart an der Grenze zur Unspielbarkeit" ("without a hard disk, this PC conversion is once again on the verge of being unplayable").[^ref-17] Lemon Amiga's Steve Wilkins gave it 6/10 and called it "a bitter disappointment for the proud owners of an Amiga."[^ref-18]
 
 ### Modern Assessment
 
 Retrospective reviews have been overwhelmingly positive. Adventure Gamers awarded the game 4.5 out of 5 stars in a January 2, 2009 review by Andrea Morstabilini, who wrote: "Too often forgotten in the midst of more famous Sierra series, with its captivating plot and appealing characters, this game is a true classic that deserves to be in every adventurer's collection."[^ref-8] The review praised Christy Marx's writing as "top-notch" and called Robin "one of the most appealing characters to ever appear in an adventure game."[^ref-8]
 
 **Aggregate Scores:**
-- **MobyGames Critics Average:** 82% (based on 19 ratings, as of February 5, 2026)[^ref-12]
+- **MobyGames Critics Average:** 82% (based on 20 ratings, as of December 2026)[^ref-12]
 - **GOG.com User Reviews:** 4.6/5 (47 reviews, as of November 11, 2026)[^ref-3]
 - **IMDB:** 7.9/10 (40 votes)[^ref-11]
-- **MyAbandonware:** 4.57/5 (92 votes)[^ref-6]
-- **Abandonware DOS:** 4.10/5 (72 votes)[^ref-2]
-- **Glitchwave:** 3.82/5 (17 ratings)[^ref-7]
-- **OldGames.sk:** 72%[^ref-10]
+- **MyAbandonware:** 4.6/5 (97 votes, as of December 2026)[^ref-6]
+- **Abandonware DOS:** 4.07/5 (74 votes, as of December 2026)[^ref-2]
+- **Glitchwave:** 3.90/5 (17 ratings, as of December 2026)[^ref-7]
+- **OldGames.sk:** 78% (31 votes, as of December 2026)[^ref-10]
 - **Lemon Amiga:** 6/10 (Amiga version)[^ref-18]
 
 **Awards:**
@@ -162,7 +162,7 @@ The original soundtrack was later re-orchestrated by Mark Seibert in summer 1992
 - **Notes:** Hard drive installable; faster Amiga recommended
 
 **Windows Version (GOG.com):**[^ref-3]
-- **Release Date:** May 4, 2017
+- **Release Date:** May 4, 2017[^ref-34]
 - **OS:** Windows 7/8/10
 - **CPU:** 1.8 GHz
 - **RAM:** 512 MB
@@ -171,7 +171,7 @@ The original soundtrack was later re-orchestrated by Mark Seibert in summer 1992
 
 ### Cut Content
 
-A CD-ROM version with full speech was planned for distribution around 1993 but was never fully completed.[^ref-12] Guy of Gisbourne, a traditional Robin Hood antagonist, is mentioned in the manual but does not appear in the actual game.[^ref-1]
+A CD-ROM version with full speech was planned for distribution around 1993 but was never fully completed.[^ref-12] Guy of Gisbourne, a traditional Robin Hood antagonist, is mentioned in the manual but does not appear in the actual game.[^ref-1][^ref-33]
 
 ### Version History
 
@@ -181,7 +181,7 @@ A CD-ROM version with full speech was planned for distribution around 1993 but w
 | 1.1 | Unknown | DOS | Later revision; the version distributed by GOG[^ref-26] |
 | N/A | 1992 | Amiga | Amiga port; Lemon Amiga calls it Sierra's last title for the Amiga[^ref-18] |
 | N/A | 1992 | Macintosh | Mac port; MobyGames records no Mac release, and the sources for it are Wikipedia's infobox and a *Computer Gaming World* #100 mail-order ad[^ref-1][^ref-30] |
-| N/A | May 4, 2017 | Windows | GOG.com digital release, run with ScummVM[^ref-3][^ref-26] |
+| N/A | May 4, 2017 | Windows | GOG.com digital release, run with ScummVM[^ref-3][^ref-26][^ref-34] |
 
 ### Technical Issues
 
@@ -243,7 +243,7 @@ Lemon Amiga describes the Amiga version as Sierra On-Line's last title for the A
 ### Collections
 
 The game is still sold digitally:
-- **GOG.com:** Released May 4, 2017[^ref-3]
+- **GOG.com:** Released May 4, 2017[^ref-3][^ref-34]
 
 ### Fan Projects
 
@@ -292,7 +292,7 @@ The game's focus on historical accuracy and cultural research also distinguishes
 [^ref-8]: [Adventure Gamers – Review (Archived)](https://web.archive.org/web/20230115122019/https://adventuregamers.com/articles/view/18204) – retrospective review, score, analysis
 [^ref-9]: [Choicest Games – Review](https://www.choicestgames.com/2022/01/conquests-of-longbow-legend-of-robin.html) – engine details, composer credits, gameplay analysis
 [^ref-10]: OldGames.sk – Conquests of the Longbow *(download link removed: the game is sold commercially)* – ratings, platform info, series info
-[^ref-11]: [IMDB – Conquests of the Longbow](https://www.imdb.com/title/tt0455403/) – release date, ratings, plot summary, easter eggs
+[^ref-11]: [IMDB – Conquests of the Longbow](https://www.imdb.com/title/tt0455403/) – ratings, plot summary, easter eggs
 [^ref-12]: [MobyGames – Conquests of the Longbow](https://www.mobygames.com/game/1967/conquests-of-the-longbow-the-legend-of-robin-hood/) – credits, aggregate rating, technical specs, easter eggs, cut content
 [^ref-13]: [Sierra Help Wiki – Technical](http://wiki.sierrahelp.com/index.php/Conquests_of_the_Longbow:_The_Legend_of_Robin_Hood_Technical) – system requirements, patches, known bugs
 [^ref-15]: [The Adventure Gamer – Christy Marx Interview](https://advgamer.blogspot.com/2016/05/conquests-of-pop-culture-interview-with.html) – development insights, designer quotes, research details
@@ -306,7 +306,9 @@ The game's focus on historical accuracy and cultural research also distinguishes
 [^ref-25]: [The Digital Antiquarian – Sierra at the Cusp of the Multimedia Age](https://www.filfre.net/2018/01/sierra-at-the-cusp-of-the-multimedia-age/) – spring 1992 sales chart, Prince of Thieves context
 [^ref-26]: [Speedrun.com – Guide](https://www.speedrun.com/conquests_of_the_longbow_the_legend_of_robin_hood/guides/5px6w) – speedrun strategies, Snowy Skips, version 1.1/pixie note
 [^ref-27]: [Reddit r/Sierra – 4K Rendering Post](https://www.reddit.com/r/Sierra/comments/16g07ln/conquests_of_the_longbow_rendered_in_4k_simulated/) – fan project
-[^ref-29]: [MobyGames – Conquests of the Longbow credits (DOS)](https://www.mobygames.com/game/1967/conquests-of-the-longbow-the-legend-of-robin-hood/credits/dos/) – production credits
+[^ref-29]: [MobyGames – Conquests of the Longbow credits](https://www.mobygames.com/game/1967/conquests-of-the-longbow-the-legend-of-robin-hood/credits/) – production credits
 [^ref-31]: [COMPUTE! Issue 140, May 1992, p. 86](https://www.atarimagazines.com/compute/issue140/86_Conquests_of_the_Lon.php) – Clayton Walnum review (p. 86): research bibliography, authenticity, days structure, arcade level
 [^ref-30]: [Computer Gaming World #100, November 1992 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_100) – Adventure Game of the Year nomination and winner; mail-order ad listing a Mac version
 [^ref-32]: [Sierra Music Central – Conquests of the Longbow](http://www.sierramusiccentral.com/longbow.html) – fan-site composer credit
+[^ref-33]: [Conquests of the Longbow Manual (Internet Archive)](https://archive.org/details/Conquests_of_the_Longbow_-_Manual) – Quarterstaff Fighting section (p. 18), legend essay mentioning Guy of Gisborne
+[^ref-34]: [PCGamingWiki – Conquests of the Longbow](https://www.pcgamingwiki.com/wiki/Conquests_of_the_Longbow:_The_Legend_of_Robin_Hood) – Windows (ScummVM) release date, engine
