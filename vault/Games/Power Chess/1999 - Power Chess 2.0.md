@@ -10,7 +10,7 @@ series: Power Chess
 engine: WChess
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: Power Chess 2.0 is a chess game published by Sierra On-Line for Windows,
   dated 1999 by MobyGames and 1998 by Sierra UK's 1998/99 catalog. Players
   call it a light update of Power Chess 98, using David Kittinger's WChess engine.
@@ -18,7 +18,7 @@ tags: [1990s, power-chess, sierra]
 ---
 # Power Chess 2.0
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ The original Power Chess was released on September 30, 1996 for Windows 95[^ref-
 
 ### Production
 
-MobyGames credits Sierra On-Line as both developer and publisher of Power Chess 2.0, and lists a German release[^ref-1]. The Sierra Help Pages host a German "Power Chess 2 Patch 2.0" for the game[^ref-18]. A TalkChess forum member, Sylwy (Silvian Rucsandescu), describes it as a light update of Power Chess 98, also known as "Power Chess 99"[^ref-6]. PC Player's March 1999 review also found the changes limited, but listed several: a stronger opponent, optional written game analysis, a tree view of played games with variations, a "Tip des Tages" (tip of the day) and some new overview windows[^ref-19].
+MobyGames credits Sierra On-Line as both developer and publisher of Power Chess 2.0, and lists a German release[^ref-1]. The Sierra Help Pages list the game as Power Chess II and host a German "Power Chess 2 Patch 2.0" for it[^ref-18]. A TalkChess forum member, Sylwy, describes it as a light update of Power Chess 98, also known as "Power Chess 99"[^ref-6]. PC Player's March 1999 review also found the changes limited, but listed several: a stronger opponent, optional written game analysis, a tree view of played games with variations, a "Tip des Tages" (tip of the day) and some new overview windows[^ref-19].
 
 **Development Credits:**
 - **Chess Engine:** David Kittinger (WChess)[^ref-7]
@@ -129,7 +129,7 @@ On native hardware, a TalkChess user reported that Power Chess 2.0 "works great 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Power Chess | September 30, 1996 | Windows 95 | Initial release[^ref-5] |
-| Power Chess 98 | 1997 | Windows 95/98 | Updated version[^ref-5] |
+| Power Chess 98 | 1997 | Windows | Updated version[^ref-5] |
 | Power Chess 2.0 | 1999 (1998 per Sierra UK catalog) | Windows | Also called Power Chess 99; Abandonware France also dates it to 1999[^ref-1][^ref-3][^ref-5][^ref-6] |
 
 ### Easter Eggs and Trivia
@@ -144,7 +144,7 @@ On native hardware, a TalkChess user reported that Power Chess 2.0 "works great 
 
 | Character | Voice Actor |
 |-----------|-------------|
-| Queen (English/French) | Natacha LaFerriere[^ref-5][^ref-24] |
+| Queen (English/French; series, original release) | Natacha LaFerriere[^ref-5][^ref-24] |
 
 The Queen narrates and tutors throughout the series, giving post-game analysis to help players improve[^ref-5]. Natacha LaFerriere's own website presents her as the voice of the Power Chess Queen and says she recorded the game "in the beginning of my career"[^ref-24].
 
@@ -160,7 +160,7 @@ The original Power Chess was part of Sierra's Complete Chess compilation (1998),
 
 ### Critical Perspective
 
-Abandonware France lists Power Chess 98 and Power Chess 2.0 as the series' two sequels[^ref-3], and a French chess site says the series was abandoned after a 1998 version and then a version 2.0[^ref-27]. Sierra later published [[2003 - Hoyle Majestic Chess|Hoyle Majestic Chess]] (2003), which teaches chess through a fantasy quest[^ref-21][^ref-22]. The Power Chess series introduced adaptive opponents, the Queen's voiced post-game analysis and a library of historic games[^ref-5]. By the time of 2.0, forum users saw little that was new[^ref-6][^ref-14]. PC Player agreed the changes were limited, while noting a stronger opponent and new analysis features[^ref-19].
+Abandonware France lists Power Chess 98 and Power Chess 2.0 as the series' two sequels[^ref-3], and a French chess site says the series was abandoned after a 1998 version and then a version 2.0[^ref-27]. Sierra later published [[2003 - Hoyle Majestic Chess|Hoyle Majestic Chess]] (2003), which teaches chess through a fantasy quest[^ref-21][^ref-22]. The Power Chess series introduced adaptive opponents and the Queen's voiced post-game analysis, and included a library of famous games narrated by the Queen[^ref-5]. By the time of 2.0, forum users saw little that was new[^ref-6][^ref-14]. PC Player agreed the changes were limited, while noting a stronger opponent and new analysis features[^ref-19].
 
 At least one modern user still praises the Queen's voice and the post-game tutoring[^ref-4]. Running it on current Windows has meant using a Windows 9x virtual machine[^ref-4][^ref-12]; the community patch's commit history names Power Chess 98[^ref-17].
 
