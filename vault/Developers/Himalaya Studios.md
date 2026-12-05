@@ -7,11 +7,11 @@ headquarters: "United States"
 notable_games: ["Al Emmo and the Lost Dutchman's Mine", "Mage's Initiation: Reign of the Elements"]
 parent_company: null
 related_companies: ["AGD Interactive"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 ---
 # Himalaya Studios
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -31,7 +31,7 @@ The studio's first game, Al Emmo and the Lost Dutchman's Mine, was released in S
 
 ### Al Emmo's Postcards from Anozira (2010)
 
-In August 2010 Himalaya released *Al Emmo's Postcards from Anozira*, a hidden-object game made with the AGS engine and based on Al Emmo, with five playable characters and 145 postcards to collect. It came to Steam on June 2, 2015, with Himalaya as developer and publisher.[^ref-25][^ref-24][^ref-23]
+In August 2010 Himalaya released *Al Emmo's Postcards from Anozira*, a hidden-object game made with the AGS engine and based on Al Emmo, with five playable characters and 145 postcards to collect. It is sold on Steam, which lists Himalaya as developer and publisher.[^ref-25][^ref-24][^ref-23]
 
 ### Mage's Initiation (2013–2019)
 
@@ -77,22 +77,22 @@ Al Emmo and the Lost Dutchman's Mine carries a Metacritic score of 77 on its Ste
 [^ref-18]: [Indie Retro News - Himalaya Studios Coverage](https://www.indieretronews.com/search/label/Himalaya%20Studios) — Mage's Initiation: four classes (Fire, Earth, Air, Water Mage), Quest for Glory tradition
 [^ref-21]: [Adventure Classic Gaming - Al Emmo and the Lost Dutchman's Mine review](https://adventureclassicgaming.com/index.php/site/reviews/629/) — plot set-up, Adventure Game Studio, 640x400 resolution, hand-drawn graphics, 2010 high-resolution update
 [^ref-22]: [Adventure Classic Gaming - Britney Brimhall interview (2006)](http://www.adventureclassicgaming.com/index.php/site/interviews/210/) — Chairman and CEO; co-founded Himalaya with Warren in 2004; "a for-profit game creation company"; move to Australia
-[^ref-23]: [Steam - Al Emmo's Postcards from Anozira](https://store.steampowered.com/app/375020/) — developer and publisher Himalaya Studios; released Jun 2, 2015
+[^ref-23]: [Steam - Al Emmo's Postcards from Anozira](https://store.steampowered.com/app/375020/) — developer and publisher Himalaya Studios; release date shown as Aug 2, 2010
 [^ref-24]: [Himalaya Studios - Postcards from Anozira](https://www.himalayastudios.com/postcards.php) — product page: hidden-object game, 5 playable characters, 145 postcards to collect
 [^ref-25]: [Himalaya Studios - News (Wayback 2011)](https://web.archive.org/web/20111204093620/http://www.himalayastudios.com:80/news.php) — "New game: Postcards from Anozira, August 02, 2010"; "a Hidden Object Game with the AGS engine, based on Al Emmo"
-[^ref-26]: [Steam - Al Emmo and the Lost Dutchman's Mine](https://store.steampowered.com/app/296850/) — developer and publisher Himalaya Studios; released May 9, 2014; Metacritic 77 shown (read November 2026)
+[^ref-26]: [Steam - Al Emmo and the Lost Dutchman's Mine](https://store.steampowered.com/app/296850/) — developer and publisher Himalaya Studios; release date shown as Sep 5, 2006; Metacritic 77 shown
 [^ref-27]: [Himalaya Studios forum - Al Emmo Enhanced Out Now!](http://www.himalayastudios.com/forum/index.php?topic=1002.0) — November 26, 2013: "version 4.0 has been released"
 [^ref-28]: [Himalaya Studios - About](https://www.himalayastudios.com/about.php) — "a C Corporation established in 2011 in Delaware"; founders "previously co-established AGDInteractive, LLC"
 [^ref-29]: [IndieDB - Himalaya Studios, Inc](https://www.indiedb.com/company/himalaya-studios) — Developer & Publisher profile; Delaware 2011 (same text as the About page)
 [^ref-30]: [PC Invasion - Mage's Initiation: Reign Of The Elements Review (Wayback 2019)](https://web.archive.org/web/20190720040043/https://www.pcinvasion.com/mages-initiation-reign-elements-review/) — Tim McDonald: "the commercial side of AGD Interactive"
 [^ref-31]: [Kickstarter - Mage's Initiation: A Classic Sierra-style Adventure/RPG](https://www.kickstarter.com/projects/2112639455/mages-initiation-a-classic-sierra-style-adventure) — 3,157 backers pledged $125,174; Feb 19 - Mar 23, 2013
-[^ref-32]: [MobyGames - Al Emmo and the Lost Dutchman's Mine](https://www.mobygames.com/game/25432/al-emmo-and-the-lost-dutchmans-mine/) — Windows 2006-09-06, published and developed by Himalaya Studios, LLC (read via the MobyGames API)
+[^ref-32]: [MobyGames - Al Emmo and the Lost Dutchman's Mine](https://www.mobygames.com/game/25432/al-emmo-and-the-lost-dutchmans-mine/) — Windows 2006-09-06, published and developed by Himalaya Studios, LLC
 [^ref-33]: [Steam - Mage's Initiation](https://store.steampowered.com/app/270610/Mages_Initiation_Reign_of_the_Elements/) — developer and publisher Himalaya Studios; released Jan 30, 2019
-[^ref-34]: [MobyGames - Mage's Initiation: Reign of the Elements](https://www.mobygames.com/game/121392/mages-initiation-reign-of-the-elements/) — Windows 2019-01-30, published and developed by Himalaya Studios, LLC (read via the MobyGames API)
+[^ref-34]: [MobyGames - Mage's Initiation: Reign of the Elements](https://www.mobygames.com/game/121392/mages-initiation-reign-of-the-elements/) — Windows 2019-01-30, published and developed by Himalaya Studios, LLC
 [^ref-35]: [Adventure Gamers - Al Emmo and the Lost Dutchman's Mine review (Wayback 2012)](https://web.archive.org/web/20121121014738/http://www.adventuregamers.com/articles/view/17815) — "Al Emmo is the first retail game from Himalaya Studios"
 [^ref-36]: [Himalaya Studios - Press Releases (Wayback 2006-10-27)](https://web.archive.org/web/20061027055921/http://www.himalayastudios.com:80/press_releases.htm) — "Classic Adventure Gaming is back - Al Emmo ships! Phoenix, Arizona - September 6, 2006"; "Order fulfillment commenced on Wednesday morning"
 [^ref-37]: [Gust - Himalaya Studios, Inc. (Wayback 2019-12-09)](https://web.archive.org/web/20191209085305/https://gust.com/companies/himalaya_studios_inc) — "Christopher Warren CEO"; founded August 2011
-[^ref-38]: [Himalaya Studios - News](https://www.himalayastudios.com/news.php) — newest item "Cross Promo Cosplay Contest with Transolar Games and Himalaya Studios", March 23, 2019 (read November 11, 2026)
+[^ref-38]: [Himalaya Studios - News](https://www.himalayastudios.com/news.php) — newest item "Cross Promo Cosplay Contest with Transolar Games and Himalaya Studios", March 23, 2019
 [^ref-39]: [Himalaya Studios - News (Wayback 2026-03-18)](https://web.archive.org/web/20260318075458/http://www.himalayastudios.com/news.php) — same page as captured March 18, 2026; top item still March 23, 2019
 [^ref-9]: [Wikipedia - Mage's Initiation: Reign of the Elements](https://en.wikipedia.org/wiki/Mage's_Initiation:_Reign_of_the_Elements) — infobox designer: Daniel Stacey, Chris Warren
 [^ref-40]: [Himalaya Studios Forum - Happy 10th Anniversary Al Emmo! (September 5, 2016)](http://www.himalayastudios.com/forum/index.php?topic=1115.0) — "Al Emmo and the Lost Dutchman's Mine was first released on September 5th 2006!"
