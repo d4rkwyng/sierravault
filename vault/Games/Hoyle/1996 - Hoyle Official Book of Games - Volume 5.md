@@ -11,7 +11,7 @@ series: Hoyle's Official Book of Games
 engine: SCI2.1
 protagonist: N/A (Single Player Card Game)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: 'Hoyle Official Book of Games Volume 5, more commonly known as Hoyle
   Solitaire, is a 1996 collection of 28 solitaire games developed and published by
   Sierra On-Line for Windows and Macintosh.'
@@ -19,7 +19,7 @@ tags: [1990s, hoyle-s-official-book-of-games, sci, sierra]
 ---
 # Hoyle Official Book of Games Volume 5 (Hoyle Solitaire)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ Each solitaire variant presents its own strategic challenge, requiring players t
 - **Tableau Management:** Arranging cards in descending sequences, often alternating colors
 - **Stock and Waste:** Drawing cards from the stock pile and managing the waste pile effectively
 
-The game includes comprehensive tutorials and a glossary to help players learn unfamiliar variants[^ref-8]. This educational component made Hoyle Solitaire valuable not just as entertainment but as a learning tool for card game enthusiasts.
+Sierra's catalogue said "the on-line tutorial makes learning each game a snap"[^ref-28]; a Tutorial button toggles messages when the player tries an invalid move, and the game includes a glossary[^ref-8].
 
 The Card Flick mini-game provides an arcade-style diversion, offering a different type of challenge from the strategic thinking required by traditional solitaire[^ref-2].
 
@@ -112,7 +112,7 @@ Development was handled internally at Sierra On-Line, with the game built using 
 - **Composer/Audio Engineer:** Johnathan Cunningham
 - **Associate Composers:** Jim Love, Evan Schiller
 
-The game used Brown & Bigelow card trademarks under license, connecting it to the established Hoyle brand of playing cards[^ref-3]. This licensing arrangement lent authenticity to the digital card collection and aligned it with physical Hoyle products familiar to card game enthusiasts.
+Some titles in the Hoyle series used trademarks and designs from the Hoyle brand of playing cards under license from Brown & Bigelow[^ref-3].
 
 ### Technical Achievements
 
@@ -142,7 +142,7 @@ The game offered two installation options: a CD version that ran primarily from 
 |---------|------|----------|-------|
 | 1.0 | June 1996 | Windows 3.x | Initial release[^ref-5]; listed as "Available Now" at $14.95 (Windows 95 CD, Windows 3.1 CD) in Sierra's Summer 1996 *InterAction*[^ref-28] |
 | 1.0 | 1997 | Macintosh | Mac OS release[^ref-2] |
-| 1998 Edition (Rerelease) | January 19, 1998 | Windows | Windows re-release on CD[^ref-19]; the date comes from the Internet Archive item ID[^ref-6], and MobyGames lists a January 1998 Windows release[^ref-2] |
+| 1998 Edition (Rerelease) | January 19, 1998 | Windows | Internet Archive disc image titled "Hoyle Solitaire (Sierra On-Line) (1998)"[^ref-19]; the date comes from the Internet Archive item ID[^ref-6], and MobyGames lists a January 1998 Windows release[^ref-2] |
 | Hoyle Solitaire (2000) | 2000 | Windows 95/98 | Sierra On-Line release catalogued separately as "Hoyle Solitaire (2000)" for Windows 95/98[^ref-20][^ref-25] |
 
 ### Technical Issues
@@ -300,6 +300,6 @@ From a preservation standpoint, Hoyle Solitaire represents an era when major gam
 [^ref-25]: [MyAbandonware – Hoyle Solitaire (2000)](https://www.myabandonware.com/game/hoyle-solitaire-hzh) – Windows, 2000, published by Sierra On-Line, Inc.
 [^ref-26]: [Sierra Chest – Hoyle Solitaire & Mahjong Tiles 2 (2000)](https://sierrachest.com/index.php?a=games&id=794&title=hoyle-solitaire-mahjong-tiles-2&fld=box) – first release 2000-04-05, PC/Mac CD-ROM, Sierra Attractions
 [^ref-27]: [InterAction Magazine, Spring 1996 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Spring_1996_1996_Sierra_On-Line_US) – Sierra's own magazine: "a suite of 28 Hoyle Solitaire games", due out late spring 1996
-[^ref-28]: [InterAction Magazine, Summer 1996 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US/page/n38) – Hoyle Solitaire "Available Now", $14.95, WIN95 CD, WIN 3.1 CD (magazine p. 39; read from the page image)
+[^ref-28]: [InterAction Magazine, Summer 1996 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US/page/n38) – Hoyle Solitaire "Available Now", $14.95, WIN95 CD, WIN 3.1 CD (magazine p. 39)
 [^ref-29]: [InterAction Magazine, Holiday 1996 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Holiday_1996_1996_Sierra_On-Line_US) – Hoyle series article: Solitaire and Blackjack "both hits with critics as well as gamers" (Sierra's own description)
 [^ref-30]: [MobyGames – Hoyle Official Book of Games Volume 1, trivia (Wayback Machine copy)](https://web.archive.org/web/20251012082719/https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/trivia/) – "If a running game is left alone for a while, the computer players will start talking amongst themselves"
