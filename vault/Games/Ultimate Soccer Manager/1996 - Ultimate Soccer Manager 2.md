@@ -10,7 +10,7 @@ series: Ultimate Soccer Manager
 engine: null
 protagonist: Football Club Manager
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: Ultimate Soccer Manager 2 is a 1996 football management game for DOS,
   developed by Impressions and published by Sierra On-Line, with English, French and
   German leagues, a tactics editor for set plays and hotseat play for up to eight managers.
@@ -18,7 +18,7 @@ tags: [1990s, sierra, impressions, ultimate-soccer-manager, sports-management]
 ---
 # Ultimate Soccer Manager 2
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -86,7 +86,7 @@ Reviewing the budget re-release in July 1997, PC Format called USM2 "Sierra's hi
 
 ### Modern Assessment
 
-Little has been written about USM2 since the late 1990s. No modern critical retrospective could be found, and Games That Weren't's 2020 article on the cancelled USM 2000 concerns the sequel, not this game[^ref-18]. MobyGames shows a critic average of 61% from 10 ratings and a player average of 4.1 out of 5 (January 2026)[^ref-33]. The game is not sold today; it survives through preservation copies on the Internet Archive and DOS Zone[^ref-3][^ref-21].
+Little has been written about USM2 since the late 1990s. No modern critical retrospective could be found, and Games That Weren't's 2020 article on the cancelled USM 2000 concerns the sequel, not this game[^ref-18]. MobyGames shows a critic average of 62% from 11 ratings and a player average of 4.1 out of 5 (November 2026)[^ref-33]. The game is not sold today; it survives through preservation copies on the Internet Archive and DOS Zone[^ref-3][^ref-21].
 
 ## Development
 
@@ -107,7 +107,7 @@ MobyGames' DOS credits list the following team[^ref-32]:
 - **European co-ordination:** Frederic Tibout, Frank Matzke and Laurent Jorda
 - **Cast:** Dennis Povey plays the chairman and Richard Charge the bank manager
 
-The Sierra Chest's credits list matches[^ref-17]. The Sierra Chest lists the game's engine as "Unknown/unnamed"; no engine name is documented[^ref-17].
+The Sierra Chest's credits list is similar; it spells the European co-ordinator's name "Frank Matze"[^ref-17]. The Sierra Chest lists the game's engine as "Unknown/unnamed"; no engine name is documented[^ref-17].
 
 The README lists these minimum requirements: a 486 DX 33, a double-speed CD-ROM drive, 8 MB of RAM, MS-DOS 5.0 or later, an SVGA card, a Sound Blaster Pro or compatible, 22 MB of hard disk space, and a mouse with a Microsoft-compatible DOS driver[^ref-8]. It also gives steps for starting the game from Windows 3.1 or Windows 95[^ref-8]. UK prices varied: PC Zone listed £39.95, PC Review £34.99, and Games Domain gave a street price of £25[^ref-24][^ref-25][^ref-22]. In January and February 1997 PC Zone's "Our Price" chart box listed USM2 (Sierra) at £29.99, and the January issue noted that the game had "the added attraction of a free Fantasy Football Diary". The chart was PC Zone's own selection of titles it expected to sell well, not a sales ranking[^ref-37][^ref-38].
 
@@ -134,7 +134,7 @@ A playable demo appeared on the cover CD of PC Gamer UK #38 (Christmas 1996). It
 
 ## Legacy
 
-Series: USM2 followed [[1995 - Ultimate Soccer Manager]] and was followed by [[1998 - Ultimate Soccer Manager 98]] and [[1999 - Ultimate Soccer Manager 98-99]][^ref-34]. A later USM 2000 was cancelled. Games That Weren't reports that Sierra wanted it for Christmas 2000 and "were not willing to give the team more time beyond that"[^ref-18].
+Series: USM2 followed [[1995 - Ultimate Soccer Manager]] and was followed by [[1998 - Ultimate Soccer Manager 98]] and [[1999 - Ultimate Soccer Manager 98-99]][^ref-34]. A later USM 2000 was cancelled. According to an unnamed developer quoted by Games That Weren't, Sierra wanted it for Christmas 2000 and "were not willing to give the team more time beyond that"[^ref-18].
 
 The game is not sold today. It is preserved on the Internet Archive and playable in a browser on DOS Zone[^ref-3][^ref-21].
 
@@ -178,7 +178,7 @@ The game is not sold today. It is preserved on the Internet Archive and playable
 [^ref-30]: [PC Format (July 1997), "Price Busters"](https://archive.org/details/pcformat_july1997/page/n95/mode/2up) – Sierra Originals, £9.99; PC Format rating 79%; "Sierra's hit management sim"
 [^ref-31]: [PC Zone #60 (February 1998), "First Encounter: Ultimate Soccer Manager 98", p. 38](https://archive.org/details/PC_Zone_60_February_1998/page/n39/mode/2up) – Steve Hill on USM2 continuing the series
 [^ref-32]: [MobyGames – Ultimate Soccer Manager 2 credits (DOS)](https://www.mobygames.com/game/20701/ultimate-soccer-manager-2/credits/dos/) – production, design, programming, art, music and cast credits
-[^ref-33]: [MobyGames – Ultimate Soccer Manager 2 reviews](https://www.mobygames.com/game/20701/ultimate-soccer-manager-2/reviews/) – critic average 61% from 10 ratings; player average 4.1/5 (read from the Wayback Machine copy of 2 January 2026, since the live site blocks automated reads; game ID 20701 confirmed via the MobyGames API)
+[^ref-33]: [MobyGames – Ultimate Soccer Manager 2 (Wayback, November 4, 2026)](https://web.archive.org/web/20261104034722/https://www.mobygames.com/game/20701/ultimate-soccer-manager-2/) – critic average 62% from 11 ratings; player average 4.1/5
 [^ref-34]: [MobyGames – Ultimate Soccer Manager series](https://www.mobygames.com/group/4584/ultimate-soccer-manager-series/) – series membership and order
 [^ref-35]: [PC Gamer (US) #16 (September 1995), "Sierra acquires Impressions Software"](https://archive.org/details/pc-gamer-issue-16-september-1995/page/n41/mode/2up) – Sierra's acquisition of Impressions
 [^ref-36]: [Old-Games.com – Ultimate Soccer Manager 2](https://www.old-games.com/download/4980/ultimate-soccer-manager-2) – player review: betting on matches, including against your own team
