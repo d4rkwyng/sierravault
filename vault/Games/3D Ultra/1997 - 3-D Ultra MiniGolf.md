@@ -10,16 +10,16 @@ series: 3D Ultra
 engine: Unknown
 protagonist: Player-controlled golfer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: 3D Ultra Minigolf is a miniature golf game released in 1997 by Sierra
   On-Line, developed by Dynamix and Jeff Tunnell Productions, and the first entry in
   the 3D Ultra Minigolf series.
 tags: [1990s, 3d-ultra, sierra]
-last_modified: 2026-11-11T12:00:00-06:00
+last_modified: 2026-12-04T22:00:00-07:00
 ---
 # 3D Ultra Minigolf
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -58,7 +58,7 @@ The Sierra Chest's catalog description says the game uses "true-to-life ball dyn
 
 ### Structure and Progression
 
-The original release contains 18 different courses divided into two distinct 9-hole sections:[^ref-17]
+The original release has 18 holes, divided into two distinct nine-hole sections:[^ref-17]
 
 - **Classic Holes (9 holes):** Traditional miniature golf designs such as the Windmill, Lighthouse, Fairytale Castle and Lost Mine[^ref-17]
 - **Out-of-This-World Holes (9 holes):** Fantasy-themed holes such as the Moon Base, Dinosaur Hole, Abominable Snowman and Volcanoes[^ref-17]
@@ -94,7 +94,7 @@ Critics took issue with the fixed camera angles. Sengstack wrote that "Lining up
 
 The Collection Chamber's retrospective was more favorable, calling the game "a worthy experiment in the 3D Ultra series - one that would see the series through to this day" and noting that "despite its age, it remains an insane amount of fun."[^ref-3]
 
-GameSpot's Aaron Thomas, reviewing the 2006 sequel in 2007, wrote that "The original 3D Ultra Minigolf was a forgettable PC game from Sierra released in 1997," and found it curious that a follow-up arrived ten years later.[^ref-7] Players have kept raising the camera complaint; one MyAbandonware commenter wrote that "my only real grip with this game is the fixed camera angels" (sic).[^ref-6]
+GameSpot's Aaron Thomas, reviewing the 2006 sequel in 2007, wrote that "The original 3D Ultra Minigolf was a forgettable PC game from Sierra released in 1997," and found it curious that a follow-up arrived ten years later.[^ref-7] Later players raised the camera complaint too; one MyAbandonware commenter wrote that "my only real grip with this game is the fixed camera angels" (sic).[^ref-6]
 
 **Aggregate Scores:**
 - **GameSpot (1997):** 4.3/10[^ref-21]
@@ -184,7 +184,7 @@ Specific sales figures for the original 1997 release are not available. Sierra c
 
 - **3D Ultra Minigolf Deluxe** (July 1998) – Windows 95 release with nine additional holes, announced at $29.95[^ref-5][^ref-23]
 - **3D Ultra Minigolf Adventures** (December 2006 PC; April 2007 Xbox 360)[^ref-8][^ref-5]
-- **3D Ultra Minigolf Adventures 2** (September 2010) – Xbox 360 and PlayStation 3[^ref-5]
+- **3D Ultra Minigolf Adventures 2** (October 2010 on Xbox Live Arcade) – Xbox 360 and PlayStation 3[^ref-5][^ref-28]
 
 ### Collections
 
@@ -205,7 +205,7 @@ The closure of Dynamix in 2001 and the subsequent gap before 3D Ultra Minigolf A
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not listed on GOG or Steam (checked 2026-11-12)[^ref-27]
+- Not listed on GOG or Steam[^ref-27]
 - [Steam – 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/3D_Ultra_Minigolf_Adventures/)[^ref-8] – 2006 sequel
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/3d-ultra-minigolf-1997)
 
@@ -241,7 +241,7 @@ The closure of Dynamix in 2001 and the subsequent gap before 3D Ultra Minigolf A
 [^ref-3]: [The Collection Chamber - 3D Ultra Minigolf](https://collectionchamber.blogspot.com/p/3d-ultra-mini-golf.html) — Preservation and retrospective analysis
 [^ref-4]: [GameSpot - 3D Ultra Minigolf Adventures](https://www.gamespot.com/games/3d-ultra-minigolf-adventures/) — Series overview and franchise history
 [^ref-5]: [Wikipedia - 3D Ultra Minigolf (game series)](https://en.wikipedia.org/wiki/3D_Ultra_Minigolf_(game_series)) — Franchise history, sequels, and fan completion of Minigolf Maniacs
-[^ref-6]: [MyAbandonware - 3-D Ultra Minigolf](https://www.myabandonware.com/game/3-d-ultra-minigolf-db6) — Preservation download, description, user comments and 4.38/5 rating (63 votes, checked 2026-10-11)
+[^ref-6]: [MyAbandonware - 3-D Ultra Minigolf](https://www.myabandonware.com/game/3-d-ultra-minigolf-db6) — Preservation download, description, user comments and 4.38/5 rating (63 votes)
 [^ref-7]: [GameSpot - 3D Ultra Minigolf Adventures Review](https://www.gamespot.com/reviews/3d-ultra-minigolf-adventures-review/1900-6169380/) — Aaron Thomas review (April 19, 2007) mentioning the 1997 original
 [^ref-8]: [Steam - 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/3D_Ultra_Minigolf_Adventures/) — 2006 sequel Steam page
 [^ref-9]: [Internet Archive - 3-D Ultra Minigolf (1997)](https://archive.org/details/3-d-ultra-minigolf) — Preservation copy of the original 1997 Dynamix/Sierra release
@@ -262,4 +262,5 @@ The closure of Dynamix in 2001 and the subsequent gap before 3D Ultra Minigolf A
 [^ref-24]: [ELI Software Encyclopedia – 3-D Ultra Minigolf (PC, CD-ROM) Sierra, 1997 USA/Canada release](https://elisoftware.org/wiki/3-D_Ultra_Minigolf_(PC,_CD-ROM)_Sierra_-_1997_USA,_Canada_Release) — Box data: Windows 3.1/95, 486-66, 8 MB RAM, 2X CD-ROM, SVGA 256 color, audio
 [^ref-25]: [MobyGames – 3-D Ultra Minigolf (Wayback Machine, 2026-09-12)](http://web.archive.org/web/20260912081458/https://www.mobygames.com/game/2295/3-d-ultra-minigolf/) — Full 17-person Windows credit list, Windows and Windows 16-bit releases, "Included in" compilations
 [^ref-26]: [MobyGames – 3-D Ultra Minigolf specs (Wayback Machine, 2023-06-12)](http://web.archive.org/web/20230612144444/https://www.mobygames.com/game/2295/3-d-ultra-minigolf/specs/) — Minimum Intel i486 DX2, 8 MB RAM, 2X CD-ROM
-[^ref-27]: Steam store search and GOG catalog search (checked 2026-11-12) — no listing for the 1997 *3-D Ultra Minigolf*; Steam returns only *3D Ultra Minigolf Adventures* (app 10140)
+[^ref-27]: Steam store and GOG catalog — no listing for the 1997 *3-D Ultra Minigolf*; Steam returns only *3D Ultra Minigolf Adventures* (app 10140)
+[^ref-28]: [Xbox Wire - Arcade: 3D Ultra MiniGolf Adventures 2](https://news.xbox.com/en-us/2010/10/27/arcade-3d-ultra-minigolf-adventures-2/) — October 27, 2010 Xbox Live Arcade release
