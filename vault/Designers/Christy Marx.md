@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Conquests of Camelot", "Conquests of the Longbow"]
 companies: ["Sierra On-Line", "Marvel Comics", "Sunbow Productions", "Zynga"]
-last_updated: "2026-12-01"
+last_updated: "2026-12-05"
 ---
 # Christy Marx
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
@@ -31,7 +31,7 @@ Through the Comic Art Professional Society in Los Angeles, Marx transitioned int
 
 Marx's path to Sierra On-Line came through an unexpected phone call late in 1988, when a headhunter looking for artists called about her husband, Australian artist [[Peter Ledger]].[^ref-5][^ref-27] Marx asked "whether Sierra would be interested in a writer/artist team," and the couple drove to Oakhurst, California, met Ken and Roberta Williams, and "made a deal on the spot."[^ref-5]
 
-Marx spent her first months at Sierra playing every company game and interviewing programmers, artists, and designers to understand the technology's capabilities and limitations.[^ref-5] She put it all together "into what would now be called a game design document … and they didn't know what hit them."[^ref-2] In the initial interview she had asked Ken and Roberta whether she and Ledger would have any ownership of an original IP; they wanted full ownership, so Marx declined to create one, and they proposed a King Arthur game instead.[^ref-5]
+Marx spent her first months at Sierra playing every company game and talking to programmers, artists, and other designers to understand the technology's capabilities and limitations.[^ref-5] She put it all together "into what would now be called a game design document … and they didn't know what hit them."[^ref-2] In the initial interview she had asked Ken and Roberta whether she and Ledger would have any ownership of an original IP; they wanted full ownership, so Marx declined to create one, and they proposed a King Arthur game instead.[^ref-5]
 
 Conquests of Camelot: The Search for the Grail (1990) became Marx's debut game, featuring extensive research into Arthurian legends, real locations like the Chalice Well and Glastonbury Tor,[^ref-5] and goddess mythology woven into the story.[^ref-2][^ref-15] Ledger could use only sixteen colours, which Marx said "drove Peter crazy."[^ref-5] VideoGames & Computer Entertainment's February 1991 awards issue named it the winner of its Best Computer Adventure category for 1990, crediting "a hot new design team, Kristy [sic] Marx and Peter Ledger."[^ref-21][^ref-11] Ledger did not stay for the sequel: Marx's own biography says of the Sierra work, "He hated it and quit after the first game."[^ref-10] *Longbow*'s credited artist is Kenn Nishiuye.[^ref-13]
 
@@ -53,7 +53,7 @@ In November 2026 Marx returned to Conan with "Child of Cimmeria" in *The Savage 
 
 ### Conquests of Camelot: The Search for the Grail (1990)
 
-[[1990 - Conquests of Camelot - The Search for the Grail|Conquests of Camelot]] (March 1990) was Marx's first game; Wikipedia lists her as designer and Peter Ledger as artist.[^ref-15] Players control King Arthur on his quest for the Grail, travelling from Camelot to Jerusalem; Marx used real places such as the Chalice Well, Glastonbury Tor and the Pool of Siloam.[^ref-5][^ref-15] "[Writing Conquests of Camelot], I wove some of the goddess mythology into it," she said.[^ref-2]
+[[1990 - Conquests of Camelot - The Search for the Grail|Conquests of Camelot]] (1990) was Marx's first game; Wikipedia lists her as designer and Peter Ledger as artist.[^ref-15] Players control King Arthur on his quest for the Grail, travelling from Camelot to Jerusalem; Marx used real places such as the Chalice Well, Glastonbury Tor and the Pool of Siloam.[^ref-5][^ref-15] "[Writing Conquests of Camelot], I wove some of the goddess mythology into it," she said.[^ref-2]
 
 ### Conquests of the Longbow: The Legend of Robin Hood (1991)
 
@@ -120,7 +120,7 @@ She writes the Substack publication "Remarks by Marx."[^ref-17] MobyGames descri
 [^ref-15]: [Wikipedia - Conquests of Camelot](https://en.wikipedia.org/wiki/Conquests_of_Camelot:_The_Search_for_the_Grail) — March 1990 release; designer Christy Marx, artist Peter Ledger; Chalice Well, Glastonbury Tor, Pool of Siloam
 [^ref-16]: [Storybeat Podcast - Christy Marx](https://www.storybeat.net/christy-marx/) — transmedia career discussion
 [^ref-17]: [Remarks by Marx Substack](https://christymarx.substack.com/) — current writing and publications
-[^ref-18]: [MobyGames - Christy Marx (Wayback 2024-12-26)](https://web.archive.org/web/20241226170744/https://www.mobygames.com/person/14231/christy-marx/) — live page: https://www.mobygames.com/person/14231/christy-marx/ ; bio and credits: Camelot Game Designer, Longbow Lead Design, Alon D'ar (2001) Lead Writer, Two Towers Special Thanks, Tao Feng Additional Story
+[^ref-18]: [MobyGames - Christy Marx (Wayback 2024-12-26)](https://web.archive.org/web/20241226170744/https://www.mobygames.com/person/14231/christy-marx/) — bio and credits: Camelot Game Designer, Longbow Lead Design, Alon D'ar (2001) Lead Writer, Two Towers Special Thanks, Tao Feng Additional Story
 [^ref-19]: [COMPUTE! #140 (May 1992), p. 86 - Conquests of the Longbow review](https://www.atarimagazines.com/compute/issue140/86_Conquests_of_the_Lon.php) — "an authentic ancient English game called Nine Men's Morris"; arcade level can be set to 0
 [^ref-20]: [Writers Guild of America West - Previous AWC Animation Writing Award recipients (Wayback 2018)](https://web.archive.org/web/20180115001925/http://awards.wga.org/wga-awards/previous-awc-animation) — "2000 - Christy Marx  1999 - Paul Dini  1998 - Gordon Bressack"
 [^ref-21]: [Video Games & Computer Entertainment, February 1991, p. 96 (Internet Archive scan)](https://archive.org/details/video-games-computer-entertainment-february-1991/page/n95/mode/1up) — 1990 awards, "Best Computer Adventure": Conquest of Camelot is the category winner, ahead of honorable mentions Ultima VI, Circuit's Edge and Secret of the Silver Blades
