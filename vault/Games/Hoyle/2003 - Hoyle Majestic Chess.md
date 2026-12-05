@@ -12,7 +12,7 @@ series: Hoyle
 engine: WChess 2000
 protagonist: The King
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 composer: [Clockwork Productions]
 description: Hoyle Majestic Chess is a chess video game developed by Fluent Entertainment,
   Inc. and published by Sierra Entertainment in North America in 2003. Its Chess
@@ -21,13 +21,13 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Majestic Chess
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
 Hoyle Majestic Chess is a chess video game developed by Fluent Entertainment, Inc. and published by Sierra Entertainment in North America in 2003.[^ref-1] Alongside standard single- and multiplayer chess, it offers a "Chess Adventure" mode designed to teach chess "from the very basics to complicated middle game strategies" through a fantasy quest;[^ref-1] GameSpot called it "an innovative chess tutorial in the form of a story-driven adventure game."[^ref-23] Vivendi's product description said it came "from members of the original Chessmaster team,"[^ref-3] and Fluent's launch press release described the developers as including "key members from the team that developed titles for the first major PC chess franchise."[^ref-25]
 
-Vivendi's blurb promised "hours of fun for both the expert as well as the casual gamer who enjoys puzzles and board games" and claimed the game "can go head to head with Chessmaster on any feature point."[^ref-3] GameZone described three modes: Single Player, Adventure and Multiplayer, with the adventure's map holding tutorials, speed drills and puzzles.[^ref-22][^ref-1] The game received generally positive reviews from critics, earning an aggregate score of 78.25% from 16 reviews on GameRankings.[^ref-28]
+Vivendi's blurb promised "hours of fun for both the expert as well as the casual gamer who enjoys puzzles and board games" and claimed the game "can go head to head with Chessmaster on any feature point."[^ref-3] GameZone described three modes: Single Player, Adventure and Multiplayer.[^ref-22] The adventure's map holds tutorials, speed drills and puzzles.[^ref-1] The game received generally positive reviews from critics, earning an aggregate score of 78.25% from 16 reviews on GameRankings.[^ref-28]
 
 European releases came later, from JoWooD under the shortened title "Majestic Chess": PC Games (Germany) lists a November 26, 2004 release,[^ref-29] and Amazon UK gives a UK release date of February 25, 2005.[^ref-31] An Xbox version was announced in April 2003 but was ultimately canceled, leaving Windows as the only full release,[^ref-2] although specially marked launch boxes also came with a free handheld version for Pocket PC devices.[^ref-25]
 
@@ -95,7 +95,7 @@ A MobyGames player review described the game as "the ideal chess game for casual
 **Aggregate Scores:**
 - **GameRankings:** 78.25% (16 reviews)[^ref-28]
 - **MobyGames Critics:** 76% (11 ratings)[^ref-1]
-- **MyAbandonware:** 4.44/5 (34 votes as of October 2026)[^ref-5]
+- **MyAbandonware:** 4.4/5 (34 votes)[^ref-5]
 - **PC Games (DE):** 78% (January 21, 2005)[^ref-29]
 
 ## Development
@@ -181,7 +181,7 @@ An Xbox version of Hoyle Majestic Chess was announced in April 2003[^ref-2] and 
 | 1.0 | August 2003 (databases list Aug 7–15); retail launch announced September 8, 2003 | Windows | NA | Sierra Entertainment / Vivendi Universal Games | Initial release; specially marked boxes included a free Pocket PC version[^ref-1][^ref-4][^ref-24][^ref-25] |
 | EU | November 26, 2004 | Windows | Germany | JoWooD | Released as "Majestic Chess"[^ref-29] |
 | EU | February 25, 2005 | Windows | UK | JoWooD | Released as "Majestic Chess"[^ref-31] |
-| Reissue | Unknown | Windows | NA | ValuSoft/THQ | Multiplayer removed, jewel case packaging[^ref-5] |
+| Reissue | Unknown | Windows | NA | ValuSoft/THQ (per a user comment) | Reportedly multiplayer removed, jewel case packaging[^ref-5] |
 
 ### Technical Issues
 
@@ -191,7 +191,7 @@ The game has experienced compatibility issues with modern operating systems, pre
 - CreateDevice failed errors when running through CrossOver on macOS[^ref-5]
 - Crashes after the first task on Linux without disabling DXVK and VKD3D[^ref-5]
 
-The ValuSoft/THQ reissue reportedly works on Windows 10 but has multiplayer functionality removed.[^ref-5] One GOG Dreamlist commenter wrote of having to "maintain a Windows 7 Computer" to run it.[^ref-9]
+A 2024 MyAbandonware user comment says a later ValuSoft/THQ reissue works on Windows 10 but has multiplayer removed.[^ref-5] One GOG Dreamlist commenter wrote of having to "maintain a Windows 7 Computer" to run it.[^ref-9]
 
 ### Easter Eggs and Trivia
 
@@ -206,11 +206,11 @@ The ValuSoft/THQ reissue reportedly works on Windows 10 but has multiplayer func
 
 ### Sales and Commercial Impact
 
-The game was later released in Europe by JoWooD in 2004–2005[^ref-29][^ref-31] and reissued in North America by ValuSoft/THQ.[^ref-5]
+The game was later released in Europe by JoWooD in 2004–2005[^ref-29][^ref-31]; a MyAbandonware user comment also mentions a later ValuSoft/THQ reissue.[^ref-5]
 
 ### Collections
 
-The ValuSoft/THQ reissue represented a budget re-release of the title, featuring simplified jewel case packaging with cardboard sleeve but notably removing multiplayer functionality.[^ref-5] The game is not sold on GOG.com, where it is listed on the community Dreamlist of requested titles.[^ref-9]
+According to a MyAbandonware user comment, a later ValuSoft/THQ reissue came in a jewel case with a cardboard sleeve and had multiplayer removed; no other source for this reissue has been found.[^ref-5] The game is not sold on GOG.com, where it is listed on the community Dreamlist of requested titles.[^ref-9]
 
 ### Community Interest
 
