@@ -10,7 +10,7 @@ series: Gobliiins
 engine: Adventure Game Studio
 protagonist: Oups, Asgard, and Ignatius
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-05'
 description: 'Gobliiins 5: The Morgloton Invasion (titled GOBLiiiNS5 on Steam) is a 2D
   point-and-click adventure game by Pierre Gilhodes, released in 2023 as the first
   new Gobliiins game since 2009.'
@@ -18,13 +18,13 @@ tags: [2020s, adventure, coktel, gobliiins, puzzle, sierra]
 ---
 # Gobliiins 5: The Morgloton Invasion
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 5, 2026</small>
 
 ## Overview
 
-Gobliiins 5: The Morgloton Invasion (stylized as GOBLiiiNS5) is a 2D point-and-click adventure game released in 2023, the first new entry in the Gobliiins series since the 3D Gobliiins 4 of 2009[^ref-1][^ref-25]. It was made independently by [[Pierre Gilhodes]], the artist and co-creator behind the original Coktel Vision games, and self-published under his Schnibble Productions label; Coktel Vision itself had long since closed, and neither it nor Sierra had any part in this game[^ref-5][^ref-11][^ref-20]. Development was crowdfunded through campaigns on Ulule and Kickstarter in 2022[^ref-2][^ref-26]. The game brings back the three goblins of the 1991 original—Oups, Asgard, and Ignatius—on a mission to find the source of a magic ray that turns people into anthropomorphic potatoes[^ref-1].
+Gobliiins 5: The Morgloton Invasion (stylized as GOBLiiiNS5) is a 2D point-and-click adventure game released in 2023, the first new entry in the Gobliiins series since the 3D Gobliiins 4 of 2009[^ref-1][^ref-25]. It was made independently by [[Pierre Gilhodes]], the artist and co-creator behind the original Coktel Vision games, and self-published under his Schnibble Productions label[^ref-20]; Coktel Vision itself had long since closed[^ref-11]. Development was crowdfunded through campaigns on Ulule and Kickstarter in 2022[^ref-2][^ref-26]. The game brings back the three goblins of the 1991 original—Oups, Asgard, and Ignatius—on a mission to find the source of a magic ray that turns people into anthropomorphic potatoes[^ref-1].
 
-Following the series' naming convention, the three 'i's in the title match the number of goblins the player controls[^ref-3]. The player directs one goblin at a time and switches between them, with each goblin bringing different abilities to the puzzles[^ref-1][^ref-5]. The game was first released on itch.io in May 2023 (May 2 per MobyGames) and on Steam on July 20, 2023[^ref-1][^ref-8][^ref-15][^ref-20]. Unlike the poorly received 3D Gobliiins 4, it returns to the series' 2D look, with hand-drawn art at 640×480[^ref-2][^ref-5].
+Following the series' naming convention, the three 'i's in the title match the number of goblins the player controls[^ref-3]. The player directs one goblin at a time and switches between them, with each goblin bringing different abilities to the puzzles[^ref-1][^ref-5]. The game was first released on itch.io on May 2, 2023 (MobyGames gives May 3)[^ref-34][^ref-8] and on Steam on July 20, 2023[^ref-1][^ref-15][^ref-20]. Unlike the poorly received 3D Gobliiins 4, it returns to the series' 2D look, with hand-drawn art at 640×480[^ref-2][^ref-5].
 
 The game was largely a solo effort, with Gilhodes handling the scenario, graphics, animation and programming in the Adventure Game Studio engine[^ref-8]. Fans on forums noted that he was not a programmer by trade[^ref-6]. As one itch.io commenter put it, "I honestly can't believe I got to play a new Gobliiins game after 30 years - very very happy!"[^ref-7]
 
@@ -43,7 +43,7 @@ The game was largely a solo effort, with Gilhodes handling the scenario, graphic
 
 In the kingdom of King Angoulafre, the mad scientist Morglott plans to turn all of the king's subjects into potatoes with a mysterious magic ray[^ref-8][^ref-29]. Oups, Asgard, and Ignatius—the original trio from the first Gobliiins game—set out to find the source of the ray and stop him[^ref-1][^ref-8].
 
-The adventure runs across sixteen levels in four parts[^ref-2][^ref-5]. Along the way the goblins visit Flatus Square, the king's chamber, a giant snail-boat, Morglot's kitchen and laboratory, and a greenhouse[^ref-14]. In Part 3 they enter Morglot's memories of his school days, where they deal with figures such as Ademard and Frippone (spelled Friponne in the walkthrough) and settle the grievances he has carried since his school days[^ref-14][^ref-16][^ref-25]. The last level, "The Wedding of the King," centres on a royal wedding: the goblins use an "unpotatotizer" to restore the potato-fied guests and finally King Angoulafre himself[^ref-14]. As is usual for the series, the plot mainly serves as a framework for the puzzles[^ref-11]. Riot Pixels found the story thin, with no coherent introduction or ending, and noted that the tale breaks off with a new global problem just as the main task is done[^ref-25].
+The adventure runs across sixteen levels in four parts[^ref-2][^ref-5]. Along the way the goblins visit Flatus Square, the king's chamber, a giant snail-boat, Morglot's kitchen and laboratory, and a greenhouse[^ref-14]. In Part 3 they enter Morglot's memories of his school days, where they deal with figures such as Ademard and Frippone[^ref-7] (spelled Friponne in the walkthrough) and settle the grievances he has carried since his school days[^ref-14][^ref-16][^ref-25]. The last level, "The Wedding of the King," centres on a royal wedding: the goblins use an "unpotatotizer" to restore the potato-fied guests and finally King Angoulafre himself[^ref-14]. As is usual for the series, the plot mainly serves as a framework for the puzzles[^ref-11]. Riot Pixels found the story thin, with no coherent introduction or ending, and noted that the tale breaks off with a new global problem just as the main task is done[^ref-25].
 
 ## Gameplay
 
@@ -121,9 +121,9 @@ The game runs at a fixed 640×480 resolution with 2D hand-drawn art[^ref-2][^ref
 - **Resolution:** 640×480; windowed or full-screen via winsetup.exe[^ref-2][^ref-10]
 - **Graphics Style:** 2D scrolling, hand-drawn art[^ref-5][^ref-8]
 - **Input:** Mouse-driven point-and-select interface[^ref-8]
-- **OS (Steam requirements):** Windows Vista, 7, 8, 10; Windows only[^ref-20][^ref-32]
-- **Minimum requirements (Steam):** DirectX 11, 2 GB RAM, 915 MB storage[^ref-32]
-- **Languages:** French and English (German, Spanish, Russian announced as planned on itch.io); the Steam listing offers English and French[^ref-10][^ref-32]
+- **OS (Steam requirements):** Windows Vista, 7, 8, 10; Windows only[^ref-20]
+- **Minimum requirements (Steam):** DirectX 11, 2 GB RAM, 915 MB storage[^ref-20]
+- **Languages:** French and English (German, Spanish, Russian announced as planned on itch.io); the Steam listing offers English and French[^ref-10][^ref-20]
 
 **Distribution:**
 - **File Structure:** 4 separate executable files (one per game part)[^ref-2][^ref-10]
@@ -142,7 +142,7 @@ Gilhodes released post-launch updates, for example fixing a major bug in Part 3'
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Initial | May 2, 2023 | itch.io | First public release[^ref-8][^ref-15] |
+| Initial | May 2, 2023 | itch.io | First public release[^ref-34][^ref-15] |
 | Steam Release | July 20, 2023 | Steam | Steam launch with demo[^ref-20] |
 | Patches | Ongoing | Windows | Bug fixes; F5 quick-save removed[^ref-7] |
 
@@ -228,5 +228,5 @@ Its return to 2D after the poorly received 3D Gobliiins 4 was welcomed by review
 [^ref-29]: [Gematsu – Gobliiins Collection announced for PS5, Xbox Series, and Switch](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available) – May 27, 2026 collection of the first five games
 [^ref-30]: [Gematsu – Gobliiins Collection now available for Switch 2](https://www.gematsu.com/2026/08/gobliiins-collection-now-available-for-switch-2) – Aug 17, 2026; free upgrade from the Switch version, mouse controls, all five games in 4K
 [^ref-31]: [Nintendo UK – Gobliiins Collection (Nintendo Switch 2)](https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Gobliiins-Collection-3156165.html) – release date 06/08/2026 (6 August 2026)
-[^ref-32]: [Steam Store API – GOBLiiiNS5](https://store.steampowered.com/api/appdetails?appids=2475980) – supported languages English and French; Windows only; minimum DirectX 11, 2 GB RAM, 915 MB
 [^ref-33]: [New Game Old Flame – Interview with Pierre Gilhodes](https://www.newgameoldflame.com/episodes/2025/66-interview-pierre-gilhodes/) – episode of 10 May 2025 about "the creative madness behind Gobliiins 5"
+[^ref-34]: [itch.io – GOBLiiiNS5 (archived 2 May 2023)](https://web.archive.org/web/20230502134953/https://pierre-gilhodes.itch.io/gobliiins5) – capture of 2 May 2023 showing the game "Published 1 hour ago", status Released
