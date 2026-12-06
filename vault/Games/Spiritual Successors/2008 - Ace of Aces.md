@@ -25,7 +25,7 @@ Ace of Aces is a 2008 browser-based World War I dogfighting game developed by Ma
 
 Ace of Aces marked Slye's return to game development after a 12-year hiatus[^ref-9][^ref-23]. Having left Dynamix in 1994, he earned a degree in mathematics and learned to fly[^ref-1][^ref-9][^ref-7]. He founded Mad Otter Games in 2007 with ex-Dynamix employees; the studio is based in Eugene, Oregon[^ref-7][^ref-9][^ref-18]. Polygon describes Ace of Aces as one of the studio's "fairly low budget titles", "a multiplayer flight-sim"[^ref-9]. In 2013 Mad Otter described its planned Red Baron as the successor to Ace of Aces, one that would "still feature multiplayer world war one air combat"[^ref-36].
 
-The game was part of InstantAction's catalogue, with single-player tutorials and multiplayer battle modes[^ref-10]. InstantAction took its game portal offline in March 2010 and announced it was "winding down" operations on November 11, 2010[^ref-10]. Mad Otter announced plans to re-release the game[^ref-10] but as of November 2026 the game is not sold on Steam or GOG.
+The game was part of InstantAction's catalogue, with single-player tutorials and multiplayer battle modes[^ref-10]. InstantAction took its game portal offline in March 2010 and announced it was "winding down" operations on November 11, 2010[^ref-10]. Mad Otter announced plans to re-release the game[^ref-10], but as of November 2026 the game is not sold on Steam or GOG.
 
 > [!info]- Game Info
 > **Developer:** Mad Otter Games[^ref-10]
