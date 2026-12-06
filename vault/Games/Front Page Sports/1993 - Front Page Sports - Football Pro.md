@@ -10,14 +10,14 @@ series: Front Page Sports
 engine: Front Page Sports engine
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 description: 'Front Page Sports: Football Pro is a classic sports simulation game
   that was first released in 1993 for DOS. Developed and published by Dynamix, a Sierra subsidiary, it added real NFL player names and statistics to the series and won Computer Gaming World''s Premier Sports Game of the Year award in 1994.'
 tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports Football Pro
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -115,9 +115,9 @@ The Football Pro '98 release suffered notable technical issues, with reviewer St
 
 The series continued through yearly releases: Football Pro '95 (1994), '96 (1995), '97 (1996) and '98 (1997)[^ref-20], followed by NFL Football Pro '99 in December 1998[^ref-31]. Its influence outlasted the line itself: Wikipedia credits the series with forcing "EA Sports to adopt management options in the Madden NFL series" and spawning "a host of imitators"[^ref-13].
 
-The game maintained an active modding community. GM Games hosts an essential community mod-and-fix package for Football Pro '98 with extensive stats and roster corrections that continues to circulate among players[^ref-10].
+The series kept a modding community. For the later Football Pro '98, the GM Games forums hosted VPNFL99, described on its file page as "an essential mod" that "adjusts the player ratings to work with the VPNFL plays"[^ref-33].
 
-A new Front Page Sports Football was released on Steam in October 2014 by Cyanide Studio, drawing on the brand's legacy[^ref-22]. Fans of the original Sierra games still post on its Steam community hub; one, under the heading "Original Front Page Sports Football Sierra," wrote that "All a developer has to do is use similar engine as the Original FPS Football 98, update the graphics, add more options to Leagues, teams, update to current rules and you have a hit"[^ref-22]. Active community patching for the classic Dynamix releases also continues through the Sierra Help patch archive[^ref-19].
+A new Front Page Sports Football was released on Steam in October 2014 by Cyanide Studio, drawing on the brand's legacy[^ref-22]. Fans of the original Sierra games still post on its Steam community hub; one, under the heading "Original Front Page Sports Football Sierra," wrote that "All a developer has to do is use similar engine as the Original FPS Football 98, update the graphics, add more options to Leagues, teams, update to current rules and you have a hit"[^ref-22]. Sierra's official 1.01 and 1.02 updates for the game remain archived at Sierra Help[^ref-19].
 
 Wikipedia's series article concludes that Front Page Sports Football "made it possible for later football management games to thrive"[^ref-13].
 
@@ -180,3 +180,4 @@ Wikipedia's series article concludes that Front Page Sports Football "made it po
 [^ref-30]: [Electronic Entertainment, January 1994, p. 124 – Internet Archive scan](https://archive.org/details/ElectronicEntertainment01Jan1994/page/n127) – Wayne Kawamoto, "Front Page Sports: Football Pro": fictional teams, real players, 200 to 1,000 stock plays, nine camera angles, 2,500 coaching-profile situations, 28-team leagues
 [^ref-31]: [MobyGames – NFL Football Pro '99](https://www.mobygames.com/game/219695/nfl-football-pro-99/) – Windows release 22 December 1998
 [^ref-32]: [CNNfn – "Sierra recalls popular game" (January 21, 1999), Wayback Machine](https://web.archive.org/web/20021023224738/http://money.cnn.com/1999/01/21/life/sierra/) – NFL Football Pro '99, "which shipped to retailers just four weeks ago, has been pulled from retail shelves"
+[^ref-33]: [GM Games forums - FB Pro 98 Essential Mod Fix Stats VPNFL99 (Wayback)](http://web.archive.org/web/20260131055418/https://forums.gmgames.org/files/file/60-fb-pro-98-essential-mod-fix-stats-vpnfl99/)
