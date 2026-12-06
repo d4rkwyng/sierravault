@@ -10,7 +10,7 @@ series: B.C.
 engine: N/A
 protagonist: Thor
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [Paul Butler]
 description: 'B.C. II: Grog''s Revenge is a 1984 action game developed by Sydney Development
   Corp. and published by Sierra On-Line for the Commodore 64, ColecoVision, Coleco Adam and MSX.'
@@ -18,7 +18,7 @@ tags: [1980s, b-c, sierra]
 ---
 # B.C. II: Grog's Revenge
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ B.C. II: Grog's Revenge is a 1984 action game developed by Sydney Development Co
 
 The game features the character Thor, who rides a stone unicycle through a maze of mountains in search of the "Meaning of Life"[^ref-4]. Unlike its predecessor, which featured a more linear, Moon Patrol-style gameplay[^ref-10], Grog's Revenge offers players greater freedom of movement across interconnected mountain paths[^ref-5]. *Zzap!64* rated it 75% in June 1985, calling it an "Amusing new scenario on the collect and dodge theme"[^ref-24], and *Compute!'s Gazette* called it "an equally good sequel"[^ref-16]. Some players have found it repetitive: one C64-Wiki user review faults "its monotony", saying "You do not have to do more than collecting clams and avoiding obstacles"[^ref-3].
 
-The game was released on multiple platforms through various international publishers, including U.S. Gold in Europe, Comptiq in Japan, and Erbe Software in Spain[^ref-1]. Ports advertised for the Atari 8-bit computers, ZX Spectrum, BBC Micro, and Amstrad CPC were never released[^ref-6].
+The game was released on multiple platforms through various international publishers, including U.S. Gold in the UK, Comptiq in Japan (an MSX release on ROM cartridge), and Erbe Software in Spain (1986)[^ref-1][^ref-13][^ref-30]. Ports advertised for the Atari 8-bit computers, ZX Spectrum, BBC Micro, and Amstrad CPC were never released[^ref-6].
 
 > [!info]- Game Info
 > **Developer:** Sydney Development Corp.[^ref-1]
@@ -59,7 +59,7 @@ The stone unicycle's physics create a distinctive feel, with "the toddling unicy
 
 ### Structure and Progression
 
-The game structure varies significantly between platform versions. The Commodore 64 and Coleco ADAM versions feature the most content with 15 stages organized into three sets of 5 mountains each[^ref-6]. The MSX and ColecoVision versions contain only 5 stages total[^ref-6].
+The game structure varies significantly between platform versions. The Commodore 64 and Coleco ADAM versions feature the most content with 15 stages organized into three sets of 5 mountains each[^ref-6]. Wikipedia gives the MSX and ColecoVision versions only 5 stages[^ref-6], whereas the MSX warp codes documented in The MSX Channel's longplay notes run from Level A to Level F[^ref-13].
 
 Players can choose from three mountains of increasing difficulty at the start[^ref-10]. Each mountain features:
 
@@ -70,7 +70,7 @@ Players can choose from three mountains of increasing difficulty at the start[^r
 
 Levels are lettered. On the Commodore 64 the mountains of each chain are marked A to E, with the Meaning of Life on the peak of mountain E; on the easy chain the warp codes are 2 pressed twice (A to B), 3 twice (B to C) and 4 twice (C to D)[^ref-3].
 
-The MSX version runs to a Level F, with these warp tunnel codes documented by players:
+The MSX Channel's longplay notes list the MSX version's levels as A to F, with these warp tunnel codes:
 - Level A: Code 22 (to Level B)
 - Level B: Code 23 (to Level C)
 - Level C: Code 44 (to Level D)
@@ -85,19 +85,19 @@ The game lacks continues and has no pause feature, creating significant challeng
 
 Two enemies pursue Thor. The wheel-munching Tiredactyl chases him on sight, hoping to consume his tire, and costs him a life if it catches him[^ref-6][^ref-16]. Grog is the second: when he and Thor are on the same level an alarm melody plays, and if he catches Thor he shouts "GROG" and launches him skyward, ending the game[^ref-6].
 
-The caves change the rules. Inside a cave the screen is dark except for a beam of light from Thor's position, and Thor moves from side to side, avoiding stalagmites[^ref-6]. Compute!'s Gazette lists the dangerous caves alongside the Tiredactyls, the toll attendants and the twisting mountain paths among the things in Thor's way[^ref-16]. Notably, "the strength and appeal of Grog's Revenge is also its weakness, because it's much more fun getting killed off than collecting clams and freewheeling round the mountain"[^ref-14]—the cartoon death animations proving particularly entertaining to players[^ref-15].
+The caves change the rules. Inside a cave the screen is dark except for a beam of light from Thor's position, and Thor moves from side to side, avoiding stalagmites[^ref-6]. Compute!'s Gazette lists the dangerous caves alongside the Tiredactyls, the toll attendants and the twisting mountain paths among the things in Thor's way[^ref-16]. Notably, "the strength and appeal of Grog's Revenge is also its weakness, because it's much more fun getting killed off than collecting clams and freewheeling round the mountain"[^ref-14]—one MyAbandonware commenter likewise recalled enjoying "the cartoony style of death animations (hitting the wall & falling off the edges)"[^ref-15].
 
 ## Reception
 
 ### Contemporary Reviews
 
-The game received generally positive reviews from the gaming press of the mid-1980s, with particular praise for its graphics and animation.
+The game received mixed to positive reviews from the gaming press of the mid-1980s, with scores ranging from 2/5 (*Your 64*) to 4/5 (*Commodore User*) and particular praise for its graphics and animation. MobyGames lists critic scores of 92% (*Input MSX*), 83% (*Tilt*), 80% each for *CVG*, *Pixel* and *Commodore User*, 75% (*Zzap!*), 70% (*Commodore Format*) and 0% (The Video Game Critic, ColecoVision), with *Happy Computer* unscored[^ref-10]. For *C&VG*, MobyGames gives 80%, while Lemon64 and C64-Wiki record 6/10[^ref-11][^ref-3].
 
 *Zzap!64* reviewed the game on pp. 24-25 of its June 1985 issue (#2), with Gary Penn, Julian Rignall and Bob Wade on the panel[^ref-11]. One reviewer's comment read: "This is the first game where I have laughed every time I died," calling it "an addictive and amusing game"[^ref-24]. The issue mistakenly printed *Shadowfire*'s ratings box (91%, "Stunningly impressive program") beside the review; the same issue's "Apology Corner" admitted the swap and reprinted Grog's Revenge's real box, which gave 75% for value for money, with the verdicts "Amusing new scenario on the collect and dodge theme" and "Wonderful sense of humour keeps you laughing and playing"[^ref-24][^ref-3]. Some secondary sources, including Wikipedia, still repeat the 91% figure[^ref-6].
 
 *Computer and Video Games*' 1989 *Complete Guide to Consoles* rated the ColecoVision version 87%: "Hilarious graphical touches and jolly gameplay makes this a game that's both addictive and highly amusing"[^ref-25].
 
-*Commodore User* provided multiple scores: 4/5 in June 1985 from reviewer Mike Pattenden, and a later 8/10 in June 1988[^ref-11]. The original review stated: "The joy about this game is the graphics which are marvellous. It's like being in a cartoon, because the whole thing is superbly animated"[^ref-14]. The review concluded that "that would have made it a classic instead of just plain great"[^ref-14].
+*Commodore User* provided multiple scores: 4/5 in June 1985 from reviewer Mike Pattenden, and a later 8/10 in June 1988[^ref-11]. The original review stated: "The joy about this game is the graphics which are marvellous. It's like being in a cartoon, because the whole thing is superbly animated"[^ref-14]. It also found that "Some vital element of achievement is missing," adding that this missing element "would have made it a classic instead of just plain great"[^ref-14].
 
 *Commodore Format* gave the game 70% in March 1994 (issue 42)[^ref-11], calling it "definitely a game of the old school" and "a fun little diversion"[^ref-6].
 
@@ -116,7 +116,7 @@ Modern retrospectives have maintained generally favorable opinions of the game, 
 **Aggregate Scores:**
 - **MobyGames Critics:** 70% average (8 reviews)[^ref-2]
 - **MobyGames Players:** 3.5/5 (26 ratings)[^ref-2]
-- **Lemon64:** 7.7/10 (85 votes, as recorded by C64-Wiki in July 2014)[^ref-3]; 138 votes as of 2026[^ref-11]
+- **Lemon64:** 7.7/10 (85 votes, as recorded by C64-Wiki in July 2014)[^ref-3]; 138 votes as of 2026[^ref-11]; average magazine rating 66% (8 reviews)[^ref-11]
 - **C64-Wiki:** 7.26/10 (27 votes)[^ref-3]
 - **C64games.de:** 9/10 (July 2014 snapshot)[^ref-3]
 - **Kultboy.com:** 6.67/10 (3 votes, July 2014 snapshot)[^ref-3]
@@ -130,13 +130,13 @@ Community members continue to appreciate the game's qualities. A Lemon64 comment
 
 B.C. II: Grog's Revenge emerged as a direct sequel to the successful B.C.'s Quest for Tires, released in 1983[^ref-2]. The original game had won several awards[^ref-26], and the sequel kept its connection to Johnny Hart's comic strip[^ref-3].
 
-The development was handled by the Canadian developer Sydney Development Corp.[^ref-1] The Vancouver company was formed in 1978 by Tarrnie Williams[^ref-28] and has been described as the first publicly traded software company in Canada; it filed for bankruptcy on 23 May 1989[^ref-27]. The team opted to move away from the Moon Patrol-style side-scrolling of the original, instead creating a more open exploration-based experience that gave players greater agency in how they navigated the prehistoric landscape[^ref-10].
+The development was handled by the Canadian developer Sydney Development Corp.[^ref-1] The Vancouver company was formed in 1978 by Tarrnie Williams[^ref-28] and has been described as the first publicly traded software company in Canada; it filed for bankruptcy on 23 May 1989[^ref-27]. One MobyGames user review says that, "instead of reusing the Moon Patrol type of gameplay, the authors opted for a more difficult game"[^ref-10].
 
 ### Production
 
 Rick Banks is credited as designer by MobyGames ("Design: Rick Banks" in the Commodore 64 credits) and by Wikipedia[^ref-2][^ref-6]. C64-Wiki lists Rick Banks and Michael Bates as developers of the game[^ref-3]. The game maintained the comic aesthetic of its predecessor but employed "more restrained colors" in its visual presentation, primarily featuring grey and blue tones rather than the brighter palette of the first game[^ref-3].
 
-The programming team included J. Stuart Easterbrook, P.C. Kelly, and Tris Orendorff as coders, while J. Meinert and Scott Fiander handled the graphics[^ref-11]. The Game Base 64 "Game of the Week" page likewise credits the programming to T. Orendorff, P.C. Kelly and J.S. Easterbrook[^ref-29]. The result preserved the cartoon-like quality that made the original notable while adapting it to the new gameplay structure.
+The programming team included J. Stuart Easterbrook, P.C. Kelly, and Tris Orendorff as coders, while J. Meinert and Scott Fiander handled the graphics[^ref-11]. The Game Base 64 "Game of the Week" page likewise credits the programming to T. Orendorff, P.C. Kelly and J.S. Easterbrook[^ref-29]. Credits differ between sources: MobyGames' Commodore 64 credits (from the back of the box) list PC Kelly, Tris Orendorff, Kevin P. Pickell and John Harley as coders and do not list Easterbrook[^ref-31], while Lemon64 lists Artech as developer, with Sydney Development as producer[^ref-11]. The result preserved the cartoon-like quality that made the original notable while adapting it to the new gameplay structure.
 
 **Development Credits:**[^ref-11]
 - **Design:** Rick Banks[^ref-2][^ref-6]
@@ -147,13 +147,13 @@ The programming team included J. Stuart Easterbrook, P.C. Kelly, and Tris Orendo
 
 ### Cancelled ZX Spectrum Version
 
-A ZX Spectrum port was in development at U.S. Gold, being worked on by programmer Dougie Burns[^ref-17]. The version was reportedly progressing well before being cancelled. As Burns later reflected: "I'll always regret not finishing Grog's Revenge for US Gold, because it was looking good"[^ref-2]. The game was advertised in UK magazines during 1985 with a planned price of £7.95[^ref-17], but Burns was ultimately switched onto other projects before completion[^ref-2]. The Spectrum version was never released[^ref-18].
+A ZX Spectrum port was in development at U.S. Gold, being worked on by programmer Doug Burns[^ref-17] (MobyGames spells the name "Dougie Burns"[^ref-2]). The version was reportedly progressing well before being cancelled. As Burns later reflected: "I'll always regret not finishing Grog's Revenge for US Gold, because it was looking good"[^ref-2]. The game was advertised in UK magazines during 1985 with a planned price of £7.95[^ref-17], but Burns was ultimately switched onto other projects before completion[^ref-2]. The Spectrum version was never released[^ref-18].
 
 ### Technical Achievements
 
-The game's animation system was particularly celebrated, continuing the visual excellence established in the original. The cartoon-style graphics impressed contemporary reviewers—"It's like being in a cartoon, because the whole thing is superbly animated"[^ref-14]. The death animations proved especially memorable, with players recalling decades later how they enjoyed "the cartoony style of death animations (hitting the wall & falling off the edges)"[^ref-15].
+The game's animation system was particularly celebrated, continuing the visual excellence established in the original. The cartoon-style graphics impressed contemporary reviewers—"It's like being in a cartoon, because the whole thing is superbly animated"[^ref-14]. One MyAbandonware commenter, writing in 2019, recalled how they enjoyed "the cartoony style of death animations (hitting the wall & falling off the edges)"[^ref-15].
 
-The MSX version was notable for being "one of the few games that is not a direct Spectrum conversion and takes good advantage of MSX1 capabilities"[^ref-19].
+The author of the MSX patch blog, writing in Spanish, expressed his fondness for the MSX version because it "es de los pocos que no es una conversión directa de Spectrum y aprovecha bastante bien las posibilidades de los MSX1" (translated: it is one of the few that is not a direct Spectrum conversion and takes quite good advantage of the MSX1's possibilities)[^ref-19].
 
 ### Technical Specifications
 
@@ -203,7 +203,7 @@ The game is infamous for containing critical bugs that prevented completion on c
 **MSX Version Bug:**
 All MSX releases contain a programming error that makes the game impossible to complete[^ref-6]. "There's a spot in the final level (Level F) where the road corner doesn't take you to the spot where it should, but instead takes you back to the very beginning of the level, therefore making it impossible to make any more progress/beat the game"[^ref-22]. The bug was documented by Generation MSX: "The MSX version has a bug which makes it impossible to finish level F"[^ref-23].
 
-Technical analysis revealed the bug was caused by incorrect byte values in the phase connection lists. The Phase F connection list contained byte value 00h instead of 04h, causing an inaccessible area needed to progress. Additionally, Phase B contained a bug (04h instead of 14h) causing delayed cave exits and VRAM corruption[^ref-19].
+Technical analysis revealed the bug was caused by incorrect byte values in the phase connection lists. In the Phase F connection list, a 00h had crept in where an 04h belonged, taking the player to a screen it should not and leaving a place needed to pass the phase inaccessible. Additionally, Phase B contained a bug (04h instead of 14h) causing delayed cave exits and VRAM corruption[^ref-19].
 
 **ColecoVision Version Bug:**
 The ColecoVision version suffered from the same issue, "although it was fixed for the Coleco Canada release"[^ref-6]. The Canadian version remains the only bug-free ColecoVision release.
@@ -237,8 +237,8 @@ The game was distributed through various publishers and budget lines:
 - Original Sierra On-Line release (1984)[^ref-1]
 - U.S. Gold European distribution (1984-1985)[^ref-11]
 - The Power House budget re-release (1988)[^ref-11]
-- Comptiq Japanese release (1985)[^ref-2]
-- Erbe Software Spanish release[^ref-2]
+- Comptiq Japanese release (1985)[^ref-30]
+- Erbe Software Spanish release (1986)[^ref-30]
 
 ### Fan Projects
 
@@ -327,3 +327,7 @@ The game is not currently sold on any digital store.
 [^ref-28]: [Georgia Straight – Video game family tree](https://www.straight.com/article-198534/video-game-family-tree) – Sydney Development formed 1978; Tarrnie Williams; publisher of Evolution
 
 [^ref-29]: [Game Base 64 – Game of the Week: B.C. II – Grog's Revenge (Wayback, 2025-02-23)](https://web.archive.org/web/20250223074327/http://www.gb64.com/oldsite/gameofweek/2/gotw_grogsrevenge.htm) – programmer credits (T. Orendorff, P.C. Kelly, J.S. Easterbrook)
+
+[^ref-30]: [MobyGames – B.C. II: Grog's Revenge releases](https://www.mobygames.com/game/10328/bc-ii-grogs-revenge/releases/) – MSX: Comptiq (Japan, 1985); Erbe Software, S.A. (Spain, 1986)
+
+[^ref-31]: [MobyGames – B.C. II: Grog's Revenge credits](https://www.mobygames.com/game/10328/bc-ii-grogs-revenge/credits/) – Commodore 64 credits (source: back of the box): code, graphics, sound
