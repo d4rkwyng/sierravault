@@ -10,7 +10,7 @@ series: SpaceVenture
 engine: Unity 4
 protagonist: Cluck Yegger
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [Ken Allen]
 description: '*Cluck Yegger in Escape from the Planet of the Poultroid* is a survival
   horror point-and-click game developed and published by Guys From Andromeda LLC, released
@@ -19,13 +19,13 @@ tags: [2010s, sierra, spaceventure, two-guys]
 ---
 # Cluck Yegger in Escape from the Planet of the Poultroid
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
 *Cluck Yegger in Escape from the Planet of the Poultroid* is a survival horror point-and-click game developed and published by Guys From Andromeda LLC, released on November 9, 2015[^ref-1]. Its store page calls it "a Five Nights at Freddy's style parody game," featuring similar survival horror mechanics with a humorous science fiction twist involving mutant chickens[^ref-3]. Created by [[Mark Crowe]] and Chris Pope[^ref-1]—with Crowe being one half of the "Two Guys from Andromeda" who created the *Space Quest* series at Sierra On-Line—the game draws on characters from the duo's then-upcoming adventure *SpaceVenture*[^ref-3].
 
-The game was developed as an offshoot of the much larger *SpaceVenture* project, which was successfully funded through Kickstarter in June 2012[^ref-6] with $539,767 from 10,809 backers[^ref-4]. With [[Scott Murphy]] needing time away from *SpaceVenture* for personal reasons, Crowe and Pope built the Cluck Yegger sequence as a playable game and decided to sell it publicly to raise additional funding for the main project[^ref-1][^ref-32]. Since *SpaceVenture* v2.08.01 on December 23, 2025, the full *Cluck Yegger* has also been playable inside that game[^ref-31]. The mini-game was released privately to Kickstarter backers on October 29, 2015—"just in time for Halloween," as Rock Paper Shotgun put it[^ref-6]—and then, after being Greenlit, was released publicly on Steam on November 9, 2015[^ref-1].
+The game was developed as an offshoot of the much larger *SpaceVenture* project, which was successfully funded through a Kickstarter campaign that ran from May 8 to June 12, 2012[^ref-35] with $539,767 from 10,809 backers[^ref-4]. With [[Scott Murphy]] needing time away from *SpaceVenture* for personal reasons, Crowe and Pope built the Cluck Yegger sequence as a playable game and decided to sell it publicly to raise additional funding for the main project[^ref-1][^ref-32]. Since *SpaceVenture* v2.08.01 on December 23, 2025, the full *Cluck Yegger* has also been playable inside that game[^ref-31]. The mini-game was released privately to Kickstarter backers on October 29, 2015—"just in time for Halloween," as Rock Paper Shotgun put it[^ref-6]—and then, after being Greenlit, was released publicly on Steam on November 9, 2015[^ref-1].
 
 Despite its origins as a small side project, *Cluck Yegger* drew a mostly positive response from players. The game features voice acting, original music, and a "Tame Mode" option that replaces the jump scares with a picture of a cat dressed in a chicken costume[^ref-1]; the store listing describes the game as "kid-friendly(playtest with ages 10 and up)"[^ref-3]. One Steam reviewer called it "one of those parodies that's better than the original product," and another summed it up as "Cheaper than FNAF, Better than FNAF"[^ref-7].
 
@@ -116,7 +116,7 @@ The game was released first to Kickstarter backers on October 29, 2015, "just in
 
 ### Technical Achievements
 
-The game was built on the Unity 4 engine[^ref-8] and released on Windows, macOS and Linux[^ref-18]; Wikipedia also lists an iOS version[^ref-1]. The developers included a "Tame Mode" that replaces jump scares with humorous imagery[^ref-1]. Update #104 said that once the computer versions were out, the team would rework the game for iPad and Android tablets, and might eventually release it on smartphones as well[^ref-32].
+The game was built on the Unity 4 engine[^ref-8] and released on Windows, macOS and Linux[^ref-18]; Wikipedia also lists an iOS version[^ref-1], though the iTunes "Cluck Yegger" app that Guys from Andromeda promoted was a separate game made by Titan Base Productions, and the studio noted that "not one Buckazoid of backer funds went into the making of this app"[^ref-36]. The developers included a "Tame Mode" that replaces jump scares with humorous imagery[^ref-1]. Update #104 said that once the computer versions were out, the team would rework the game for iPad and Android tablets, and might eventually release it on smartphones as well[^ref-32].
 
 The intro and Cluck theme were provided by Ken Allen[^ref-18], one of the composers of Sierra's *King's Quest V*[^ref-25]. The voice acting was highlighted by reviewers, with one describing the lead as "Patrick Warburton styled voice acting"[^ref-7]. The game included radio segments with a singer and newscaster[^ref-18].
 
@@ -184,7 +184,7 @@ The game achieved Steam Greenlight approval before its public release[^ref-1]. I
 
 ### Fan Projects
 
-The character of Cluck Yegger has been adopted by the fan community in unexpected ways. A fan wiki for the *Universe of Smash Bros. Lawl* crossover gives him a fan-written moveset based on the original game[^ref-13]. The fan moveset gives him taunts such as turning into a cat and the line "Great! I hate prime numbers," a victory line "I survived the night. Because of course I did.", a "Zoner" playtype, a cowardice rating of "0/10", and the note that he takes no damage from an ion storm because he "is THAT awesome"[^ref-13]. These lines belong to the fan project, not the original game.
+The character of Cluck Yegger has been adopted by the fan community in unexpected ways. A fan wiki for the *Universe of Smash Bros. Lawl* crossover gives him a fan-written moveset based on the original game[^ref-13]. The fan moveset gives him taunts such as turning into a cat and the line "Great! I hate prime numbers," a victory line "I survived the night. Because of course I did.", a cowardice rating of "0/10", and the note that he takes no damage from an ion storm because he "is THAT awesome"[^ref-13]. These lines belong to the fan project, not the original game.
 
 ### Related Publications
 
@@ -242,3 +242,5 @@ Linux users have reported technical issues with camera displays and movement con
 [^ref-32]: [Kickstarter – Two Guys SpaceVenture, Update #104 (Sep. 30, 2015), Wayback Machine](http://web.archive.org/web/20160720183246/https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que/posts/1367531) – "planned since the beginning", reasons for the public release, tablet plans, backer builds
 [^ref-33]: [Kickstarter – Two Guys SpaceVenture, Update #106 (Oct. 29, 2015), Wayback Machine](http://web.archive.org/web/20160513204200/https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que/posts/1397704) – backer release and DRM-free builds, Tame Mode and Space Quest IV arcade-skip comparison, chicken tradition
 [^ref-34]: [Kickstarter – Two Guys SpaceVenture, Update #102 (May 7, 2015), Wayback Machine](http://web.archive.org/web/20160513194121/https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que/posts/1223285) – Cluck Yegger as a fictional video game character in the Ace Hardway universe; "Clucky Bird" mini-game
+[^ref-35]: [Kickstarter – Two Guys SpaceVenture campaign page (Wayback Machine, 2016)](https://web.archive.org/web/20161121015821/https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que) – funding period May 8, 2012 – Jun 12, 2012
+[^ref-36]: [Guys from Andromeda – "The new Cluck Y'egger game from Titanbase Productions"](https://guysfromandromeda.com/blog/cluck-yegger-game-titanbase-productions/) – iTunes Cluck Yegger app by Titan Base Productions; no backer funds used
