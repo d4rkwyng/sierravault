@@ -10,7 +10,7 @@ series: Fester Mudd
 engine: Unity
 protagonist: Fester Mudd
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 description: 'Fester Mudd: Curse of the Gold is a 2013 point-and-click adventure game
   developed by Finnish indie studio Prank Ltd. and published by Replay Games, the only
   released episode of a planned Wild West trilogy.'
@@ -18,13 +18,13 @@ tags: [2010s, adventure, fester-mudd, sierra]
 ---
 # Fester Mudd: Curse of the Gold
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
 Fester Mudd: Curse of the Gold is a point-and-click adventure game developed by Finnish indie studio Prank Ltd. and published by Replay Games in 2013.[^ref-2] Conceived as the first episode of a planned trilogy, the game serves as a loving tribute to the golden age of adventure gaming, deliberately emulating the style and sensibilities of classic Sierra and LucasArts titles; ACG says it "pays homage to the golden age of the adventure genre,"[^ref-2] and GamesBeat described it as "a throwback to the old-school adventure games that dominated gaming in the '80s and '90s."[^ref-24] The game features a SCUMM-style verb interface, pixelated retro graphics, and MIDI music that authentically recreates the look and feel of adventure games from that era.[^ref-3][^ref-13]
 
-Set in the American Wild West, the game follows the misadventures of the titular Fester Mudd, a dimwitted farmer searching for his long-lost treasure-seeking brother Bud.[^ref-4] The collaboration brought together Finnish designer Paavo Härkönen with industry veteran [[Josh Mandel]], who had previously created Freddy Pharkas: Frontier Pharmacist with [[Al Lowe]] at Sierra On-Line.[^ref-5] Replay's announcement said the company was "happy to be carrying on the adventure gaming torch."[^ref-6]
+Set in the American Wild West, the game follows the misadventures of the titular Fester Mudd, a dimwitted, cowardly and lazy hero searching for his treasure-seeking brother, Bud.[^ref-4][^ref-18] The collaboration brought together Finnish designer Paavo Härkönen with industry veteran [[Josh Mandel]], who had previously created Freddy Pharkas: Frontier Pharmacist with [[Al Lowe]] at Sierra On-Line.[^ref-5] Replay's announcement said the company was "happy to be carrying on the adventure gaming torch."[^ref-6]
 
 Despite generally favorable reviews praising its authentic retro aesthetic and clever puzzles, the game was short, at under a couple of hours,[^ref-2] and the planned trilogy was cancelled after the first episode.[^ref-18] User-contributed GameFAQs trivia attributes the cancellation to insufficient sales and gives Episode 2's title as "Injun Trouble."[^ref-21] No further episode was released,[^ref-8] leaving the series' story unresolved after its first chapter, subtitled "A Fistful of Pocket Lint."[^ref-2][^ref-14]
 
@@ -92,7 +92,7 @@ The game maintains positive aggregate scores on Metacritic, with the PC version 
 **Aggregate Scores:**
 - **Metacritic (PC):** 76/100 (5 reviews)[^ref-16]
 - **Metacritic (iOS):** 83/100 (4 reviews)[^ref-16]
-- **Steam (user reviews):** Mostly Positive, 76% of 26 user reviews (checked November 12, 2026)[^ref-18]
+- **Steam (user reviews):** Mostly Positive, 76% of 26 user reviews as of December 2026[^ref-18]
 - **GamersGate:** 4.00/5 (3 reviews)[^ref-11]
 - **Pocket Gamer:** 8/10 (Silver Award)[^ref-7]
 - **148Apps:** 4/5[^ref-7]
@@ -151,7 +151,7 @@ The audio design follows the same retro philosophy, utilizing MIDI music that au
 - **Graphics:** OpenGL compatible graphics card
 - **Storage:** 300 MB available space
 
-**iOS Version:**[^ref-4]
+**iOS Version:**[^ref-7]
 - Universal build for iPhone and iPad
 - iCloud save support
 
@@ -221,8 +221,8 @@ Riot Pixels was more reserved: "Yep, we've already seen everything Fester Mudd h
 - [GamersGate](https://www.gamersgate.com/product/fester-mudd-curse-of-the-gold/) - DRM-Free, USD 9.99[^ref-11]
 
 **Mobile**
-- App Store (iOS) - No longer listed. It launched at $0.99 in 2013;[^ref-4] Apple's lookup for app ID 620797866 returned no results when checked on October 29, 2026.
-- Google Play (Android) - No longer listed. The store page for package com.replay.festermudd1 returned "not found" when checked on October 29, 2026.
+- App Store (iOS) - No longer listed. It launched at $0.99 in 2013;[^ref-4] Apple's lookup for app ID 620797866 returns no results.
+- Google Play (Android) - No longer listed. The store page for package com.replay.festermudd1 returns "not found".
 
 ## See Also
 
@@ -253,7 +253,7 @@ Riot Pixels was more reserved: "Yep, we've already seen everything Fester Mudd h
 [^ref-8]: [Steam Community – Fester Mudd](https://steamcommunity.com/app/253310) – cancellation notice: "designed to be part of a trilogy… the other two episodes won't become available"
 [^ref-9]: [Polygon – Fester Mudd Release](https://www.polygon.com/2013/3/11/4088460/fester-mudd-curse-of-the-gold-is-available-now-for-pc-mac-and-linux/) – designer credits, development collaboration
 [^ref-10]: [Wikipedia – Fester Mudd: Curse of the Gold](https://en.wikipedia.org/wiki/Fester_Mudd:_Curse_of_the_Gold) – platforms, Metacritic scores, awards, cancellation during Episode 2 development
-[^ref-11]: [GamersGate – Fester Mudd](https://www.gamersgate.com/es/product/fester-mudd-curse-of-the-gold/) – technical specifications, game description; price listed as USD 9.99, DRM-free, when checked November 11, 2026
+[^ref-11]: [GamersGate – Fester Mudd](https://www.gamersgate.com/es/product/fester-mudd-curse-of-the-gold/) – technical specifications, game description; price listed as USD 9.99, DRM-free
 [^ref-12]: [Jay Is Games – Fester Mudd: Curse of the Gold Episode One (Wayback Machine archive, 2015)](https://web.archive.org/web/20150317052307/http://jayisgames.com/review/fester-mudd-curse-of-the-gold-episode-one.php) – character names, humor description, inventory issues
 [^ref-13]: [Pocket Gamer – Fester Mudd Review](https://www.pocketgamer.com/fester-mudd-curse-of-the-gold/review/) – Mark Brown, April 4, 2013; interface (verbs "Look" and "Give"), graphics and audio details, review quotes
 [^ref-14]: [TV Tropes – Fester Mudd](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/FesterMuddCurseOfTheGold) – developer background, episode subtitle, cancellation, Adventure Game Studio mention
