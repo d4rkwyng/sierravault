@@ -1,14 +1,14 @@
 ---
 title: "Engine History"
 type: reference
-last_updated: "2026-11-12"
+last_updated: "2026-12-06"
 description: "The technical evolution of Sierra On-Line's game engines from 1980 to 2015 — ADL (Hi-Res Adventures), AGI, SCI0/SCI1/SCI1.1/SCI2/SCI2.1/SCI3, the ThreeSpace-based Mask of Eternity, and the engines used by acquired studios and the 2015 Odd Gentlemen reboot."
 tags: [reference, engines, technology, agi, sci, sci32]
 ---
 
 # Engine History
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -201,7 +201,7 @@ Modern preservation depends on projects re-implementing these engines:
 [^ref-3]: [The Strong National Museum of Play — King's Quest (World Video Game Hall of Fame)](https://www.museumofplay.org/games/kings-quest/) — "Originally released in 1984 for IBM's ill-fated PCjr"; AGI "a scripting engine that made it easier to port previous software to different platforms"
 [^ref-5]: [Wikipedia — Adventure Game Interpreter](https://en.wikipedia.org/wiki/Adventure_Game_Interpreter) — Authors Ken Williams and Jeff Stephenson; developed for King's Quest (1984) for the IBM PCjr; Game Adaptation Language compiled to bytecode; used "in 14 of their games between 1984 and 1989"; 160×200; platforms
 [^ref-8]: [Wikipedia — Sierra Creative Interpreter](https://en.wikipedia.org/wiki/Sierra_Creative_Interpreter) — Authors Jeff Stephenson and Robert Heitman; released September 1988; Smalltalk influence; SCI1 with KQ V in 1990; SCI1.1 1992; SCI2 1993 640×480; SCI3 1996 native Windows 95; latest release November 30, 1996; FreeSCI merged 2009
-[^ref-19]: [ScummVM Compatibility List](https://www.scummvm.org/compatibility/) — adl:hires0–hires6, agi:mickey, agi:troll, agi:winnie, sci:kq1sci, sci:kq7, sci:lsl7, sci:phantasmagoria2, sci:rama, gob titles; no Mask of Eternity, Quest for Glory V or Gabriel Knight 3 (checked 2026-10-16)
+[^ref-19]: [ScummVM Compatibility List](https://www.scummvm.org/compatibility/) — adl:hires0–hires6, agi:mickey, agi:troll, agi:winnie, sci:kq1sci, sci:kq7, sci:lsl7, sci:phantasmagoria2, sci:rama, gob titles; no Mask of Eternity, Quest for Glory V or Gabriel Knight 3
 [^ref-20]: [ScummVM Wiki — Sierra Game Versions (Wayback, May 2024)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) — per-game interpreter versions AGI0–AGI3, SCI0–SCI3; platform table; "SCI2, SCI21, and SCI3 can be collectively referred to as SCI32"; Robot and VMD videos; Shivers II "Not SCI"; "After 1997, the SCI engine… was abandoned"
 [^ref-21]: [ScummVM Wiki — ADL (Wayback, 2024)](http://web.archive.org/web/2024/https://wiki.scummvm.org/index.php?title=ADL) — "ADL stands for 'Adventure Development Language'. It was created by Ken Williams"; Hi-Res Adventure #0–#6
 [^ref-22]: [The Digital Antiquarian — Sierra Gets Creative (2016)](https://www.filfre.net/2016/08/sierra-gets-creative/) — Stephenson "had created AGI on IBM's dime"; 160×200 to 320×200; no MCGA/VGA in the first SCI; language "reminiscent of C++"; MT-32, Ad Lib, Game Blaster; KQ IV score "arguably the first such ever to be written for a computer game"
@@ -211,7 +211,7 @@ Modern preservation depends on projects re-implementing these engines:
 [^ref-26]: [ScummVM source — engines/agi/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/agi/detection_tables.h) — Pre-AGI games detected as GType_PreAGI
 [^ref-27]: [ScummVM source — engines/sci/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) — "Shivers 2 doesn't contain SCI scripts… which classifies Shivers 2 as 'not SCI'"; GAME_NOT_IMPLEMENTED
 [^ref-28]: [The Sierra Chest — Engine: 3-Space (Wayback, May 2019)](https://web.archive.org/web/20190512155308/http://sierrachest.com/index.php?a=engines&id=30) — Damon Slye's list of 3Space games
-[^ref-29]: [PCGamingWiki — Engine: Darkstar](https://www.pcgamingwiki.com/wiki/Engine:Darkstar) — Starsiege (1999-03-24) and Starsiege: Tribes (1998-12-23), developer Dynamix
+[^ref-29]: [PCGamingWiki — Engine: Darkstar](https://www.pcgamingwiki.com/wiki/Engine:Darkstar) — Starsiege (March 23, 1999) and Starsiege: Tribes (December 22, 1998), developer Dynamix
 [^ref-30]: [The Sierra Chest — Engine: Unknown/unnamed (Wayback, May 2019)](https://web.archive.org/web/20190512153148/http://sierrachest.com/index.php?a=engines&id=15) — lists Nascar Racing titles, IndyCar Racing 2 and Grand Prix Legends
 [^ref-31]: [Wikipedia — Caesar IV](https://en.wikipedia.org/wiki/Caesar_IV) — developed by Tilted Mill Entertainment, published by Sierra Entertainment, 2006
 [^ref-32]: [Wikipedia — Emperor: Rise of the Middle Kingdom](https://en.wikipedia.org/wiki/Emperor:_Rise_of_the_Middle_Kingdom) — developers BreakAway Games and Impressions Games; "the last of the series to use the same 2D-sprite game engine as seen in the earlier titles"
