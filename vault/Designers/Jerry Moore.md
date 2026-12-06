@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest IV", "King's Quest V", "Quest for Glory I VGA", "Space Quest IV", "The Colonel's Bequest"]
 companies: ["Sierra On-Line"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-06"
 ---
 # Jerry Moore
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ According to his MobyGames biography, Moore graduated from Point Loma College in
 
 ### Sierra On-Line (1986–1993)
 
-Moore's earliest documented credits come from Sierra's mid-1980s games. He is one of four graphics artists credited on the DOS version of [[1986 - The Black Cauldron|The Black Cauldron]] (1986), alongside Mark Crowe, Karen Nugent and Terry Pierce.[^ref-16][^ref-17] With Al Lowe and Doug MacNeill he worked on the Apple II (1986) and TRS-80 CoCo (1987) conversions of [[1984 - Donald Duck's Playground|Donald Duck's Playground]], which Lowe originally wrote for the Commodore 64 in 1984.[^ref-3] MobyGames credits Moore and MacNeill with the graphics of the CoCo release.[^ref-4] MobyGames carries no credits for the C64 release.[^ref-18]
+Moore's earliest documented Sierra credits date from the mid-1980s. He is one of four graphics artists credited on the DOS version of [[1986 - The Black Cauldron|The Black Cauldron]] (1986), alongside Mark Crowe, Karen Nugent and Terry Pierce.[^ref-16][^ref-17] With Al Lowe and Doug MacNeill he worked on the Apple II (1986) and TRS-80 CoCo (1987) conversions of [[1984 - Donald Duck's Playground|Donald Duck's Playground]], which Lowe originally wrote for the Commodore 64 in 1984.[^ref-3] MobyGames credits Moore and MacNeill with the graphics of the CoCo release,[^ref-4] and also of the original 1984 Commodore 64 release; those C64 credits, taken from the manual, name Chuck Benton as the C64 programmer.[^ref-18]
 
 MobyGames credits him with graphics on [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest: In Pursuit of the Death Angel]] and [[1987 - Mixed-Up Mother Goose|Roberta Williams' Mixed-Up Mother Goose]] (both 1987).[^ref-2][^ref-30] Sierra's own InterAction magazine described his Police Quest part as a small one: Greg Rowland handled much of the coding and graphic design, "with Al Lowe helping on the programming and Jerry Moore adding a few pictures".[^ref-19]
 
@@ -80,7 +80,7 @@ MobyGames credits Jerry Moore on 23 games. MobyGames lists 18 of them with Sierr
 ### Sierra On-Line (1986–1993)
 
 - **1986** — [[1986 - The Black Cauldron|The Black Cauldron]] — Role: Graphics (DOS)
-- **1986/1987** — [[1984 - Donald Duck's Playground|Donald Duck's Playground]] — Role: Graphics (Apple II and TRS-80 CoCo conversions)
+- **1984–1987** — [[1984 - Donald Duck's Playground|Donald Duck's Playground]] — Role: Graphics (Commodore 64 original per MobyGames; Apple II and TRS-80 CoCo conversions)
 - **1987** — [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest: In Pursuit of the Death Angel]] — Role: Graphics ("adding a few pictures", per InterAction)
 - **1987** — [[1987 - Mixed-Up Mother Goose|Roberta Williams' Mixed-Up Mother Goose]] — Role: Graphics
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Role: Animation
@@ -124,7 +124,7 @@ MobyGames credits Jerry Moore on 23 games. MobyGames lists 18 of them with Sierr
 [^ref-15]: [MobyGames - Fables & Fiends: Hand of Fate Credits](https://www.mobygames.com/game/871/fables-fiends-hand-of-fate/credits/dos/) — Graphics and artwork credit for the Westwood Studios game (MobyGames ID 871)
 [^ref-16]: [MobyGames - The Black Cauldron Credits (DOS)](https://web.archive.org/web/20121221232555/http://www.mobygames.com/game/dos/black-cauldron/credits) — Wayback, December 2012: "Graphics: Mark Crowe, Gerald Moore, Karen Nugent, Terry Pierce"
 [^ref-17]: [MobyGames - The Black Cauldron](https://www.mobygames.com/game/194/the-black-cauldron/) — Game entry (MobyGames ID 194): DOS 1986
-[^ref-18]: [MobyGames - Donald Duck's Playground Credits (Commodore 64)](https://web.archive.org/web/20201028000000/https://www.mobygames.com/game/c64/donald-ducks-playground/credits) — Wayback, October 2020: "There are no credits for the Commodore 64 release of this game"
+[^ref-18]: [MobyGames - Donald Duck's Playground Credits (Commodore 64)](https://www.mobygames.com/game/3491/donald-ducks-playground/credits/c64/) — "Graphics by: Gerald Moore, Doug MacNeill"; "Commodore 64 program by: Chuck Benton"; source: manual
 [^ref-19]: [Sierra InterAction, Issue 2 (1987) – "Spotlight: Behind the Disk – Jim Walls, Police Quest Designer" (fan transcription)](http://sierrainteraction.wikidot.com/spotlight:behind-the-disk-jim-walls-police-quest-designer) — "Al Lowe helping on the programming and Jerry Moore adding a few pictures"
 [^ref-20]: [Sierra InterAction, Issue 6 (Fall 1989) – "Hero's Quest I: So You Want to be a Hero" (fan transcription)](http://sierrainteraction.wikidot.com/hero-s-quest-i:so-you-want-to-be-a-hero) — "Graphics: Jerry Moore, Cindy Walker, Kenn Nishiuye, Jeff Crowe"
 [^ref-21]: [Sierra InterAction, Issue 6 (Fall 1989) – "Hoyles Book of Games" by Bridget McKenna (fan transcription)](http://sierrainteraction.wikidot.com/hoyles-book-of-games) — "Designer/Programmer: Warren Schwader Graphics: Jerry Moore"
