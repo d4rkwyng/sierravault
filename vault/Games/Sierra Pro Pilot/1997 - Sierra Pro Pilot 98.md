@@ -10,7 +10,7 @@ series: Pro Pilot
 engine: Dynamix proprietary 3D tool set
 protagonist: Pilot (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 description: 'Sierra Pro Pilot 98: The Complete Flight Simulator is a 1997 civilian
   flight simulator for Windows 95, developed by Dynamix with former Sub-Logic staff
   and published by Sierra as a challenger to Microsoft Flight Simulator.'
@@ -18,11 +18,11 @@ tags: [1990s, pro-pilot, sierra, simulation]
 ---
 # Sierra Pro Pilot 98
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
-**Sierra Pro Pilot 98: The Complete Flight Simulator** (released simply as *Sierra Pro Pilot*, and also known as *Pro Pilot '98*) is a civilian flight simulator developed by Dynamix and published by Sierra On-Line, released on CD-ROM for Windows 95. Sources give different release dates: Dynamix's launch press release, Wikipedia and LaunchBox give December 5, 1997, GameSpot lists November 30, 1997, Games Domain's review header reads "Released: 01/12/97," and IGDB lists December 31, 1997[^ref-1][^ref-4][^ref-22][^ref-30][^ref-31][^ref-21]. It was Sierra's direct challenge to Microsoft Flight Simulator; producer Graeme Bayless told GameSpot that "Microsoft has gotten a little lazy"[^ref-2]. The team aimed to "combine Dynamix's proprietary 3-D tool set with the sharp minds and massive data of Sub-Logic"[^ref-2].
+**Sierra Pro Pilot 98: The Complete Flight Simulator** (released simply as *Sierra Pro Pilot*, and also known as *Pro Pilot '98*) is a civilian flight simulator developed by Dynamix and published by Sierra On-Line, released on CD-ROM for Windows 95. Sources give different release dates: Dynamix's launch press release, Wikipedia and LaunchBox give December 5, 1997, GameSpot lists November 30, 1997, Games Domain's review header reads "Released: 01/12/97," and IGDB lists late December 1997[^ref-1][^ref-4][^ref-22][^ref-30][^ref-31][^ref-21]. It was Sierra's direct challenge to Microsoft Flight Simulator; producer Graeme Bayless told GameSpot that "Microsoft has gotten a little lazy"[^ref-2]. The team aimed to "combine Dynamix's proprietary 3-D tool set with the sharp minds and massive data of Sub-Logic"[^ref-2].
 
 It was the first edition in the Pro Pilot civilian flight simulation series[^ref-12]. Dynamix's launch press release billed it as "The Most Authentic and Accurate Flight Simulator for Home PCs" and promised that it "combines visual beauty with instruction for a fabulous flight experience all in one box!"[^ref-4]
 
@@ -78,7 +78,7 @@ The game has five aircraft[^ref-4][^ref-5]:
 **Jet:**
 - **Cessna CitationJet 525**[^ref-5].
 
-MobyGames' description lists both the 172P and 172R Skyhawks[^ref-12]. However, Sierra's October 1998 release names the 1997 Cessna 172R as "New in this title" for Pro Pilot USA[^ref-19]. IGN's review of Pro Pilot '99 says that version "adds only one new plane, and it's just a more recent version of the original game's Cessna 172"[^ref-15].
+MobyGames' description lists both the 172P and 172R Skyhawks[^ref-12]. However, Sierra's October 1998 release names the 1997 Cessna 172R as "New in this title" for Pro Pilot USA[^ref-19]. Games Domain reported that a beta of the game's second patch "added a new version of the Cessna 172"[^ref-31]. IGN's review of Pro Pilot '99 says that version "adds only one new plane, and it's just a more recent version of the original game's Cessna 172"[^ref-15].
 
 ### World and Scenery
 
@@ -120,7 +120,7 @@ On PC Data's list of top-selling games for February 1998, Sierra Pro Pilot ranke
 
 ### Modern Assessment
 
-MyAbandonware users rate the game 4.67/5 from 9 votes[^ref-16]. As read on November 11, 2026, MobyGames lists a critic average of 62% from 14 ratings[^ref-17].
+MyAbandonware users rate the game 4.67/5 from 9 votes[^ref-16]. As of November 2026, MobyGames listed a critic average of 62% from 14 ratings[^ref-17].
 
 ## Development
 
@@ -154,7 +154,7 @@ Computer Gaming World noted that the "Typical" install was 52MB and that install
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | December 1997 | Windows 95 | Launch release; Dynamix's press release is dated December 5, 1997[^ref-4]; GameSpot lists November 30, 1997[^ref-30]; Games Domain lists "01/12/97"[^ref-31]; IGDB lists December 31, 1997[^ref-21] |
+| 1.0 | December 1997 | Windows 95 | Launch release; Dynamix's press release is dated December 5, 1997[^ref-4]; GameSpot lists November 30, 1997[^ref-30]; Games Domain lists "01/12/97"[^ref-31]; IGDB lists late December 1997[^ref-21] |
 | First patch (v.1.01 per PC Gamer) | By early 1998 | Windows 95 | Computer Gaming World's sidebar said its README detailed "34 bugs that were stomped"; PC Gamer said 34 of more than 90 bugs were repaired[^ref-24][^ref-25] |
 | 1.2 Beta | By March 1998 | Windows 95 | Version reviewed by Games Domain[^ref-31] |
 | 1.1, 1.2, 1.3a | n/a | Windows 95 | Updates hosted on MyAbandonware; 1.3a installs only over 1.2[^ref-16] |
@@ -176,7 +176,7 @@ Updates 1.1, 1.2 and 1.3a survive; 1.3a installs only over version 1.2[^ref-16].
 The series order is described two ways. Dynamix's July 30, 1998 press release announced Pro Pilot '99 as "the second title in the company's general aviation simulation product line," while Sierra's October 1, 1998 release called Pro Pilot USA "the second Pro Pilot title"; Computer Games Magazine repeated that wording for USA[^ref-32][^ref-19][^ref-33].
 
 - **Pro Pilot USA** (October 1998) was a $19.95 budget version with "the full functionality of Pro Pilot '98." It added an 80-page "Pilot Guide," a "Scenic Flights" option and the Cessna 172R[^ref-19]. IGN described it as "a modified version of Sierra Pro Pilot, with extra help for novices"[^ref-27]. Kate Kloos said: "We want to offer our realistic, civilian flight simulator to a larger user base by taking our successful product and adding a few new 'getting started' features to take users off the runways faster"[^ref-19].
-- **Pro Pilot '99** (1998) added support for Glide (3Dfx) accelerators[^ref-15]. GameSpot called it "a dramatic improvement over that first release." It added 3Dfx graphics, better flight models, more complete ATC, NAFI-created tutorials, Western European terrain and over 3,500 airports[^ref-7][^ref-11]. IGN was less kind, calling it "less a sequel than an attempt to address the original game's shortcomings"[^ref-15].
+- **Pro Pilot '99** (1998) added support for Glide (3Dfx) accelerators[^ref-15]. GameSpot called it "a dramatic improvement over that first release." It added 3Dfx graphics, better flight models, more complete ATC, tutorials created in cooperation with NAFI, Western European terrain and over 3,500 airports[^ref-7][^ref-11]. IGN was less kind, calling it "less a sequel than an attempt to address the original game's shortcomings"[^ref-15].
 
 ### Collections
 
@@ -216,7 +216,7 @@ The game was included in Gold Games 4 (1999) and X:Treme Flight Pack (1998)[^ref
 [^ref-12]: [MobyGames](https://www.mobygames.com/game/58186/sierra-pro-pilot-98-the-complete-flight-simulator/) - Series placement, developers (Dynamix, subLOGIC), map installation CDs
 [^ref-15]: [IGN – Pro Pilot '99 Review (Archive)](https://web.archive.org/web/20020611073421/http://pc.ign.com/articles/154/154019p1.html) - Luke Shannon, October 23, 1998; describes the original's lack of 3D support and loop problem
 [^ref-16]: [MyAbandonware](https://www.myabandonware.com/game/sierra-pro-pilot-98-the-complete-flight-simulator-gxy) - User rating; updates 1.1, 1.2, 1.3a
-[^ref-17]: [MobyGames Reviews](https://www.mobygames.com/game/58186/sierra-pro-pilot-98-the-complete-flight-simulator/reviews/windows/) - 62% critic average from 14 ratings (read November 11, 2026)
+[^ref-17]: [MobyGames Reviews](https://www.mobygames.com/game/58186/sierra-pro-pilot-98-the-complete-flight-simulator/reviews/windows/) - 62% critic average from 14 ratings (November 2026)
 [^ref-19]: [Sierra Press Release – Pro Pilot USA (Archive)](https://web.archive.org/web/19991005024949/http://www.sierra.com:80/corp/mr/release/0,2760,91,00.html) - October 1, 1998; Kate Kloos quotes; Pro Pilot '98 "sold over 275,000 units"; $19.95 Pro Pilot USA
 [^ref-20]: [Internet Archive](https://archive.org/details/sierra-pro-pilot-98-the-complete-flight-simulator) - Digital preservation
 [^ref-21]: [IGDB – Sierra Pro Pilot 98](https://www.igdb.com/games/sierra-pro-pilot-98-the-complete-flight-simulator) — Internet Games Database entry, platform listing, release-year confirmation, developer attribution
