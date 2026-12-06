@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: SCI0
 protagonist: Larry Laffer / Passionate Patti
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 description: 'The third Leisure Suit Larry adventure (Sierra On-Line, 1989), designed
   by Al Lowe, in which the player controls both Larry Laffer and Passionate Patti
   on the resort island of Nontoonyt.'
@@ -19,13 +19,13 @@ composer: [Mike Dana]
 ---
 # Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
 Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals is the third installment in Sierra On-Line's adult-oriented adventure game series, released in November 1989[^ref-13][^ref-43]. Designed by Al Lowe, it introduced a second playable character, and Adventure Gamers called it "an adult game, much more than the previous stories"[^ref-2]. Built on Sierra's Creative Interpreter (SCI0), it has a graphic style similar to its immediate predecessor and a larger repertoire of MIDI music, with music by Mike Dana (with sound programming by Mark Seibert)[^ref-3][^ref-13].
 
-Sources differ on how it was planned. SierraChest says the series was originally planned as a trilogy with this game as its final part[^ref-36], while Adventure Classic Gaming calls the first three games an "unplanned trilogy" that Lowe's team initially decided to close[^ref-1].
+Al Lowe has written that he "always assumed the series would be a trilogy" and so "made the ending of Larry 3 air tight"[^ref-53]. SierraChest likewise says the series was originally planned as a trilogy with this game as its final part[^ref-36], while Adventure Classic Gaming calls the first three games an "unplanned trilogy" that Lowe's team initially decided to close[^ref-1].
 
 However, the series continued, and Wikipedia reports that Al Lowe has said each Larry game, including this one, sold over 250,000 copies[^ref-13].
 
@@ -49,7 +49,7 @@ The title is also known by alternate names including "LSL3," "Larry 3," and in G
 
 ## Story Summary
 
-The story begins five years after the events of Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)[^ref-13]. Nontoonyt Island, the tropical setting of the previous game, has become a holiday resort reminiscent of Honolulu, Hawaii, and Larry Laffer's wife Kalalau leaves him for another woman[^ref-7][^ref-13]. Larry's boss at "Natives Inc." is Kalalau's father, Chief Keneewauwau (now renamed "Chairman Kenneth")[^ref-13], and Larry soon loses that job too; in the game, Chairman Kenneth fires him and throws him out of his office[^ref-7][^ref-36]. Ducking into a phone booth, Larry swaps his aloha shirt for his signature white leisure suit and returns to the singles scene[^ref-13].
+The story begins five years after the events of Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)[^ref-13]. Nontoonyt Island, the tropical setting of the previous game, has become a holiday resort reminiscent of Honolulu, Hawaii, and Larry Laffer's wife Kalalau leaves him for another woman[^ref-7][^ref-13]. Larry's boss at "Natives Inc." is Kalalau's father, Chief Keneewauwau (now renamed "Chairman Kenneth")[^ref-13], and Larry soon loses that job too; in the game, Chairman Kenneth fires him and throws him out of his office[^ref-7]. Ducking into a phone booth, Larry swaps his aloha shirt for his signature white leisure suit and returns to the singles scene[^ref-13].
 
 The game has two player characters. In Adventure Gamers' words, "Users play the first half of the game as Larry, and the second half of the game as the lovestruck Patti"[^ref-2]. Passionate Patti is a pianist who becomes romantically involved with Larry[^ref-1][^ref-43].
 
@@ -83,7 +83,7 @@ The game begins with an age verification quiz that determines the "filth level" 
 
 ### Structure and Progression
 
-The Sierra Fandom wiki notes that some consider the game a return to form, since it abandons the linear progression of Leisure Suit Larry Goes Looking for Love in favor of the dating-sim aspects of the original title[^ref-17]. The game confines players to one large explorable area for most of the experience, allowing for more freedom than its immediate predecessor[^ref-16]. While Nontoonyt Island is essentially the same tropical setting from the previous game, it has been transformed into a resort with hotels, health spas, and casinos[^ref-36].
+The Sierra Fandom wiki notes that some consider the game a return to form, since it abandons the linear progression of Leisure Suit Larry Goes Looking for Love in favor of the dating-sim aspects of the original title[^ref-17][^ref-16]. The game confines players to one large explorable area for most of the experience, allowing for more freedom than its immediate predecessor[^ref-3]. While Nontoonyt Island is essentially the same tropical setting from the previous game, it has been transformed into a resort with hotels, health spas, and casinos[^ref-36].
 
 Patti's half plays much like Larry's; as Adventure Gamers put it, "even as Patti, you will still get to experience all of the humor" and the frustrating deaths[^ref-2]. The game features various female characters Larry encounters including Tawni (a beach sunbather more interested in souvenirs), Cherri Tart (a showgirl at the casino), Suzi Cheatem (a lawyer at the firm "Dewey, Cheatem & Howe"), and Bambi (an aerobics instructor at Fat City gym)[^ref-7][^ref-13].
 
@@ -117,8 +117,8 @@ Conversely, Adventure Gamers' Rob Michaud awarded the game 4 out of 5 stars in 2
 - **MobyGames critics:** 75% (29 ratings)[^ref-3]
 - **MobyGames players:** 3.7 out of 5 (86 ratings)[^ref-3]; Moby Score 7.4 based on 86 votes[^ref-43]
 - **My Abandonware users:** 4.44 out of 5[^ref-22]
-- **IMDb:** 7.3 out of 10 based on 147 user votes (October 2026)[^ref-46]
-- **Metacritic users:** 6.0 ("Mixed or Average") from 5 ratings[^ref-23]
+- **IMDb:** 7.3 out of 10 based on 147 user votes as of October 2026[^ref-46]
+- **Metacritic users:** 6.0 ("Mixed or Average") from 6 ratings as of December 2026[^ref-23]
 
 ## Development
 
@@ -250,13 +250,14 @@ The game was included in several compilations: the Leisure Suit Larry Triple Pac
 [^ref-24]: [Al Lowe Official Website](https://allowe.com/games/larry/tips-manuals/larry-manuals.html) – Copy protection in the documentation, Nontoonyt Tonite magazine
 [^ref-25]: [Internet Archive Manual](https://archive.org/details/Leisure_Suit_Larry_3_-_Manual) – Documentation preservation
 [^ref-26]: [Al Lowe Archive Article](https://web.archive.org/web/20040203141037/http://www.allowe.com/AL/adventuredead.htm) – Sales figures
-[^ref-27]: [Speedrun.com Leaderboards](https://www.speedrun.com/larry3) – Leaderboard: 28 runs, 6 players (checked October 2026)
+[^ref-27]: [Speedrun.com Leaderboards](https://www.speedrun.com/larry3) – Leaderboard: 28 runs, 6 players
 [^ref-28]: [GOG Support Page](https://support.gog.com/hc/en-us/articles/213523609-Leisure-Suit-Larry-3-Passionate-Patti-in-Pursuit-of-the-Pulsating-Pectorals) – Digital distribution
 [^ref-30]: [Steam Community Hub](https://steamcommunity.com/app/765850) – Steam app for the 2017 re-release; community thread announcing the December 2022 point-and-click patch
 [^ref-32]: [MobyGames – Leisure Suit Larry Collection (2006)](https://www.mobygames.com/game/27943/leisure-suit-larry-collection/) – Compilation including LSL3
 [^ref-36]: [SierraChest Database](https://www.sierrachest.com/index.php?a=games&id=26&fld=general) – Development history, plot details, and compilation information
-[^ref-43]: [MobyGames API Data](https://www.mobygames.com/game/412/) – MobyGames API v1, game 412: technical specifications, platform releases, Moby Score 7.4 based on 86 votes
-[^ref-46]: [IMDB Game Entry](https://www.imdb.com/title/tt0273734/) – IMDB rating 7.3/10 based on 147 votes (October 2026), "M" in IMDb's content-rating field
+[^ref-43]: [MobyGames – Leisure Suit Larry III](https://www.mobygames.com/game/412/) – Release list, technical specifications, platform releases, Moby Score 7.4 based on 86 votes
+[^ref-46]: [IMDB Game Entry](https://www.imdb.com/title/tt0273734/) – IMDB rating 7.3/10 based on 147 votes, "M" in IMDb's content-rating field
 [^ref-50]: [MobyGames Screenshots](https://www.mobygames.com/game/412/leisure-suit-larry-iii-passionate-patti-in-pursuit-of-the-pulsat/screenshots/) – Boss Key feature screenshot
-[^ref-51]: [GOG.com – Leisure Suit Larry (store page)](https://www.gog.com/en/game/leisure_suit_larry) – Sold as "Leisure Suit Larry's Greatest Hits and Misses" (five adventures, LSL3 included), $9.99 (checked October 2026)
-[^ref-52]: [Steam – Leisure Suit Larry 3 - Passionate Patti in Pursuit of the Pulsating Pectorals](https://store.steampowered.com/app/765850/) – Release date Dec 18, 2017; publisher Assemble Entertainment; no purchase option or price listed (checked October 2026)
+[^ref-51]: [GOG.com – Leisure Suit Larry (store page)](https://www.gog.com/en/game/leisure_suit_larry) – Sold as "Leisure Suit Larry's Greatest Hits and Misses" (five adventures, LSL3 included), $9.99
+[^ref-52]: [Steam – Leisure Suit Larry 3 - Passionate Patti in Pursuit of the Pulsating Pectorals](https://store.steampowered.com/app/765850/) – Release date Dec 18, 2017; publisher Assemble Entertainment; no purchase option or price listed
+[^ref-53]: [Al Lowe – "Is LSL5 LSL4?" (allowe.com)](https://allowe.com/games/larry/inside-stories/is-lsl5-lsl4.html) – Lowe on planning the series as a trilogy and the "air tight" ending of Larry 3
