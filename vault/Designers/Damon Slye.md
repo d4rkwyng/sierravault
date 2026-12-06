@@ -5,11 +5,11 @@ birth_year: 1962
 death_year: null
 notable_games: ["Red Baron", "Stellar 7", "Arcticfox", "Aces of the Pacific"]
 companies: ["Dynamix", "Mad Otter Games"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 ---
 # Damon Slye
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -121,7 +121,7 @@ Roles follow MobyGames' credit list for Slye[^ref-2] unless another source is gi
 [^ref-6]: [IndieGameBusiness - Running a Successful Indie Studio with Damon Slye (January 2, 2024)](https://indiegamebusiness.com/running-a-successful-indie-studio-with-industry-veteran-and-dynamix-co-founder-damon-slye/) — writer's summary of his podcast advice on scope and features
 [^ref-7]: [Damon Slye - Dynamix Wiki](https://dynamix.fandom.com/wiki/Damon_Slye) — fan wiki; cited only for the uncredited Sword of Kadash room design
 [^ref-8]: [Damon Slye LinkedIn Profile](https://www.linkedin.com/in/damonslye/) — (login-walled; dossier copy 2026-01-14) recommendations by David McClurg and a LinkedIn user
-[^ref-9]: [Damon Slye Chapter I - Talkin'Games (August 20, 2018)](https://talkingames.com/damon-slye-chapter-i/) — met Tunnell at his store; EA/Sierra/Broderbund quote; Tunnell's failed partnership with "Software Entertainment Company", then "that's how we founded Dynamix"
+[^ref-9]: [Damon Slye Chapter I - Talkin'Games (August 20, 2018)](https://web.archive.org/web/20220524162409/https://talkingames.com/damon-slye-chapter-i/) — met Tunnell at his store; EA/Sierra/Broderbund quote; Tunnell's failed partnership with "Software Entertainment Company", then "that's how we founded Dynamix"
 [^ref-10]: [Dynamix's Adventures - Retro365 Blog (August 23, 2024)](https://retro365.blog/2024/08/23/dynamixs-adventures/) — Dynamix founded 1984; Project Firestart designed by Tunnell and Slye, "considered the first survival horror game"
 [^ref-12]: [Gamasutra - Interview: Slye and the Dynamix of Game Development (Alexander Brandon, September 2, 2010)](https://www.gamedeveloper.com/game-platforms/interview-slye-and-the-dynamix-of-game-development) — 3Space; idealism and risk quotes; Great Warplanes letter; Ken Williams; burnout; Bunten; goals
 [^ref-13]: [Adventure Classic Gaming - Dynamix feature (Kevin Ryan)](http://www.adventureclassicgaming.com/index.php/site/features/268/) — Slye showed Tunnell Stellar 7 at his shop; publishing company renamed Dynamix within a year (Ryan spells the first name "Software Entertainment Corporation"); Ryan "one of the 4 original owner-partners"
@@ -132,7 +132,7 @@ Roles follow MobyGames' credit list for Slye[^ref-2] unless another source is gi
 [^ref-21]: [Mad Otter Games - Damon Slye (Wayback, September 2008)](https://web.archive.org/web/20080907033139/http://www.madottergames.com/about/damon-slye/) — "After a twelve year hiatus from game development, I've returned."
 [^ref-22]: [MobyGames - Red Baron (DOS) credits (Wayback, November 2024)](https://web.archive.org/web/20241130134350/https://www.mobygames.com/game/1766/red-baron/credits/dos/?autoplatform=true) — "Directed and Designed by Damon Slye"; "Lead Programmer Paul Bowman"; "Flight model programmed by Damon Slye"
 [^ref-23]: [Villagers & Heroes - Wikipedia](https://en.wikipedia.org/wiki/Villagers_%26_Heroes) — released October 27, 2011; developer and publisher Mad Otter Games; director Damon Slye
-[^ref-24]: [MobyGames – Sword of Kadash](https://www.mobygames.com/game/70210/sword-of-kadash/) — read via the MobyGames API: Apple II 1985, Commodore 64 1985; Atari ST and Macintosh 1986
+[^ref-24]: [MobyGames – Sword of Kadash](https://www.mobygames.com/game/70210/sword-of-kadash/) — Apple II 1985, Commodore 64 1985; Atari ST and Macintosh 1986
 [^ref-25]: [Sierra Chest – Engine: 3-Space (Wayback, May 12, 2019)](https://web.archive.org/web/20190512155308/http://sierrachest.com/index.php?a=engines&id=30) — Damon Slye: "yes, I designed the Dynamix 3Space engine, along with David McClurg"
 [^ref-26]: [Polygon - The Red Baron is ready to fly again (Colin Campbell, September 22, 2015)](https://www.polygon.com/2015/9/22/9354153/the-red-baron-is-ready-to-fly-again) — "In 2013, Slye attempted to raise $250,000 on Kickstarter... The campaign failed."
 [^ref-27]: [Sierra News Magazine, Vol. 3 No. 2 (Summer 1990) — Internet Archive scan](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990) — Dynamix "was founded as Dynamix Software Development in 1984 by Jeff Tunnell… and Damon Slye"; "In September of 1986, Dynamix Software Development became Dynamix, Inc."
