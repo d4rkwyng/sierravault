@@ -3,13 +3,13 @@ title: "Sierra Creative Interpreter (SCI)"
 type: technology
 developer: "Sierra On-Line"
 years_active: "1988-1996"
-last_updated: "2026-11-12"
+last_updated: "2026-12-06"
 description: "The Sierra Creative Interpreter (SCI) was the bytecode game engine Sierra On-Line used for its adventure games from 1988 to 1996, carrying them from EGA text parsers to VGA point-and-click and CD-ROM speech."
 ---
 
 # Sierra Creative Interpreter (SCI)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -69,7 +69,6 @@ SCI1's VGA debut was King's Quest V in 1990, which "combined 256-color VGA graph
 | Resolution | 320×200 pixels |
 | Color Depth | 256 colors (VGA); EGA versions of many games |
 | Interface | Point-and-click with icon bar |
-| Audio | Wider sound card support, digitized sound; CD-ROM speech in later releases |
 
 ### Point-and-Click Interface
 SCI1's VGA debut, [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] (1990), introduced Sierra's icon-driven point-and-click interface, which replaced the text parser;[^ref-1] [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II]] used an earlier, EGA-only SCI1 build (interpreter 1.000.041, against King's Quest V's 1.000.058)[^ref-2] and kept the text parser.[^ref-19]
@@ -99,7 +98,6 @@ SCI1.1 (1992) "added enhanced animation and sprite scaling".[^ref-1] CD and Wind
 | Resolution | 320×200 pixels |
 | Color Depth | 256 colors |
 | Interface | Refined point-and-click |
-| Audio | Digitized speech on CD-ROM releases |
 | New Features | Lip-sync technology (King's Quest VI) |
 
 ### Production Values Rise
@@ -175,16 +173,15 @@ Sierra's programmers wrote SCI games in the proprietary SCI Script language and 
 
 ## Sound System Support
 
-SCI supported "a variety of sound hardware, including AdLib, Sound Blaster, and Roland MT-32."[^ref-1] From SCI0 on, Sierra supported the Roland MT-32, Ad Lib and Game Blaster.[^ref-3]
+SCI supported "a variety of sound hardware, including AdLib, Sound Blaster, and Roland MT-32."[^ref-1] Alongside the MT-32, Sierra added Ad Lib support to King's Quest IV and the other early SCI games before they shipped, and later took up Creative Music Systems' cheaper Game Blaster as well.[^ref-3]
 
 | Device | Type |
 |--------|------|
-| Roland MT-32 / LAPC-I | MIDI synthesizer[^ref-22][^ref-3] |
+| Roland MT-32 | MIDI synthesizer[^ref-22][^ref-3] |
 | AdLib | FM synthesis card[^ref-22][^ref-3] |
 | Sound Blaster family | Sound card[^ref-1] |
 | Game Blaster | Sound card[^ref-3] |
-| PC Speaker | Internal speaker |
-| General MIDI | MIDI standard (later games) |
+| PC Speaker | Internal speaker, monophonic[^ref-28] |
 | Tandy 3-voice | Built-in audio (three channels)[^ref-28] |
 
 ## Technical Achievements
@@ -255,7 +252,7 @@ SCI Companion, described on GitHub as "an editor for Sierra SCI games," is hoste
 [^ref-7]: [Wikipedia — Space Quest III](https://en.wikipedia.org/wiki/Space_Quest_III) — "one of the first games to support the new Sound Blaster sound card"
 [^ref-8]: [Wikipedia — Phantasmagoria (video game)](https://en.wikipedia.org/wiki/Phantasmagoria_(video_game)) — Budgeted at $800,000, "ultimately cost $4.5 million"; released on seven discs
 [^ref-9]: [Wikipedia — Rama (video game)](https://en.wikipedia.org/wiki/Rama_(video_game)) — Developer Dynamix (1996)
-[^ref-10]: [ScummVM Compatibility List](https://www.scummvm.org/compatibility/) — SCI game support ratings (checked 2026-10-16)
+[^ref-10]: [ScummVM Compatibility List](https://www.scummvm.org/compatibility/) — SCI game support ratings
 [^ref-11]: [The New York Times — Sound Bytes; The Queen of Gaming Reigns at Sierra On-Line (December 20, 1992)](https://www.nytimes.com/1992/12/20/business/sound-bytes-the-queen-of-gaming-reigns-at-sierra-on-line.html) — Roberta Williams: "Q: How much King's Quest VI cost? A: About $700,000."
 [^ref-12]: [Wikipedia — Gabriel Knight: Sins of the Fathers](https://en.wikipedia.org/wiki/Gabriel_Knight:_Sins_of_the_Fathers) — CD-ROM voices of Tim Curry, Leah Remini and Mark Hamill
 [^ref-13]: [ScummVM News — FreeSCI merged (February 15, 2009)](https://www.scummvm.org/news/20090215/) — "FreeSCI code now lives under engines/sci"
@@ -273,4 +270,4 @@ SCI Companion, described on GitHub as "an editor for Sierra SCI games," is hoste
 [^ref-25]: [GitHub — icefallgames/SCICompanion](https://github.com/icefallgames/SCICompanion) — Not archived; last commit April 28, 2021 ("Fix: random pen patterns can corrupt pics"); no releases
 [^ref-26]: [ScummVM News — ScummVM 2026.4.0 "Never-slop" (October 11, 2026)](https://www.scummvm.org/news/20261011/) — Release announcement for ScummVM 2026.4.0 (the scummvm.org downloads page also lists 2026.4.0)
 [^ref-27]: [ScummVM — NEWS.md](https://github.com/scummvm/scummvm/blob/master/NEWS.md) — 1.2.0 "FaSCInating release" (2010-10-15), "New Games (Sierra SCI0 - SCI1.1)"
-[^ref-28]: [ScummVM Wiki — SCI0 Sound Resource Format](https://wiki.scummvm.org/index.php?title=SCI/Specifications/Sound/SCI0_Resource_Format) — "Another is the Tandy speaker with 3 channels"
+[^ref-28]: [ScummVM Wiki — SCI0 Sound Resource Format](https://wiki.scummvm.org/index.php?title=SCI/Specifications/Sound/SCI0_Resource_Format) — "The most common device is the PC speaker, which is monophonic. Another is the Tandy speaker with 3 channels"
