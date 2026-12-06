@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: Unknown/unnamed
 protagonist: Custom Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [Charles Barth]
 description: 'Front Page Sports: Golf is a 1997 golf simulation for Windows 95, developed
   by Headgate Studios and published by Sierra On-Line, best known for its mouse-driven
@@ -19,7 +19,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports: Golf
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -47,7 +47,7 @@ As a sports simulation, Front Page Sports: Golf has no traditional narrative str
 
 Players can compete in formats including stroke play, match play, skins, four-ball, greensome, bloodsome, scramble, shootout, Ryder Cup and Stableford.[^ref-3] The game shipped with two default players, so Quick Start could be used the very first time the game was loaded.[^ref-8]
 
-Professional golfer Tom Lehman appears as a playable character.[^ref-1] GameSpot's preview nonetheless noted the game's "lack of any professional golf endorsement" and its more "regular guy" feel compared with rivals.[^ref-3]
+Wikipedia, citing a Summer 1997 InterAction Magazine article, says professional golfer Tom Lehman appears as a playable character.[^ref-1] GameSpot's preview noted the game's "lack of any professional golf endorsement" and its more "regular guy" feel compared with rivals.[^ref-3]
 
 ## Gameplay
 
@@ -90,7 +90,7 @@ Sierra described the courses as recreated "down to each clubhouse, tree and brea
 
 Front Page Sports: Golf was critically acclaimed on release.[^ref-1] GameSpot awarded it 8.1 out of 10, and reviewer Tasos Kaiafas wrote that it "certainly has some fun surprises, taking the stuffiness out of your typical golf sim."[^ref-6] The review also called TrueSwing "the one critical component" of the simulation.[^ref-6]
 
-Game Revolution gave the game an A-, calling it "a gem of a golf sim" and "a strong title in every sense."[^ref-7] Reviewer Dr. Moo praised "a smooth interface, an excellent swing mechanism, beautiful graphics and crisp sounds."[^ref-7] CNET Gamecenter awarded it 8 out of 10.[^ref-1] Its reviewer, Gordon Goble, wrote that TrueSwing "feels unrestrained, and yes, natural--I can't say I've enjoyed computer golf more."[^ref-9] Scott A. May of Computer Gaming World gave it four out of five stars and wrote that the game had "been worth the wait."[^ref-30] He concluded that "Sierra's first golf sim is a winner," listing its pros as a superb graphics and intuitive interface and TrueSwing as "the best alternative yet to traditional swing meter," and its cons as "No course editor; balls can be difficult to track."[^ref-30]
+Game Revolution gave the game an A-, calling it "a gem of a golf sim" and "a strong title in every sense."[^ref-7] Reviewer Dr. Moo praised "a smooth interface, an excellent swing mechanism, beautiful graphics and crisp sounds."[^ref-7] CNET Gamecenter awarded it 8 out of 10.[^ref-1] Its reviewer, Gordon Goble, wrote that TrueSwing "feels unrestrained, and yes, natural--I can't say I've enjoyed computer golf more."[^ref-9] Scott A. May of Computer Gaming World gave it four out of five stars and wrote that the game had "been worth the wait."[^ref-30] He concluded that "Sierra's first golf sim is a winner," listing its pros as superb graphics and an intuitive interface and TrueSwing as "the best alternative yet to traditional swing meter," and its cons as "No course editor; balls can be difficult to track."[^ref-30]
 
 Jeff Lackey of Computer Games Strategy Plus headlined his review "A breakthrough in PC golf sims." He wrote that the game "has done what the like-minded SimGolf failed to do; revolutionize the swing interface."[^ref-5] John Zhaski of InterAction Magazine, Sierra's own publication, called it "the most playable and realistic golf game available for the PC."[^ref-1][^ref-28] Not every critic agreed: T. Liam McDonald of PC Magazine was disappointed with TrueSwing and called the game a "modest golf game."[^ref-1]
 
@@ -107,7 +107,7 @@ MobyGames user Overmann wrote that the game "Introduced mouse-swing and set the 
 - **Computer Games Strategy Plus:** 4.5/5[^ref-1]
 - **Computer Gaming World:** 4/5[^ref-1][^ref-30]
 - **PC Magazine:** 2/5[^ref-1]
-- **MobyGames:** Moby Score 6.8 (3 votes, as of November 11, 2026)[^ref-2]; as of January 2026, critics 74% (9 ratings) and players 2.7/5 (3 ratings)[^ref-31]
+- **MobyGames:** Moby Score 6.8 (3 votes) and critics 69% (12 ratings), as of December 2026[^ref-2]; as of January 2026, critics 74% (9 ratings) and players 2.7/5 (3 ratings)[^ref-31]
 - **GameFAQs:** "Great" (7 ratings)[^ref-14]
 - **MyAbandonware:** 5/5 (4 votes)[^ref-13]
 
@@ -138,7 +138,7 @@ Multiplayer was not initially planned and was implemented late in development.[^
   - Sam A. Mowry
 - **Recording Studio:** TeleScene Inc., Loudmouth Inc.
 
-Tom Lehman appears as a playable golfer.[^ref-1]
+According to Wikipedia, citing InterAction Magazine, Tom Lehman appears as a playable golfer.[^ref-1]
 
 ### Voice Cast
 
@@ -254,6 +254,7 @@ The base game and its add-on disks covered these courses:
 - Pete Dye Golf Club in Bridgeport, West Virginia[^ref-3]
 - Coeur d'Alene Resort, Idaho (free add-on at launch)[^ref-1][^ref-30]
 - Black Diamond Ranch (later add-on)[^ref-1][^ref-30]
+- Pasatiempo Golf Club (add-on, 1997)[^ref-2]; see [[1997 - Front Page Sports Golf - Tour Course Add-On]]
 
 ### Critical Perspective
 
@@ -295,7 +296,7 @@ Headgate went on to develop golf games for Sierra, starting with Front Page Spor
 ## References
 
 [^ref-1]: [Wikipedia – Front Page Sports: Golf](https://en.wikipedia.org/wiki/Front_Page_Sports%3A_Golf) – development history, TrueSwing vs SimGolf, critical reception and review scores, PGA Championship Golf 1999 reuse
-[^ref-2]: [MobyGames – Front Page Sports: Golf](https://www.mobygames.com/game/3147/front-page-sports-golf/) – Moby Score (6.8, 3 votes, November 11, 2026), alternate titles, compilations, user reviews
+[^ref-2]: [MobyGames – Front Page Sports: Golf](https://www.mobygames.com/game/3147/front-page-sports-golf/) – Moby Score 6.8 (3 votes) and critics 69% (12 ratings) as of December 2026, alternate titles, compilations, add-on courses incl. Pasatiempo Golf Club, user reviews
 [^ref-3]: [GameSpot – Front Page Sports: Golf Preview](https://web.archive.org/web/20050408120428/http://www.gamespot.com/pc/sports/frontpagesportsgolf/preview_2563196.html) – Tasos Kaiafas preview (April 1997): Vance Cook history, TrueSwing vs SimGolf, game types, courses
 [^ref-5]: [Computer Games Strategy Plus – Jeff Lackey Review](https://web.archive.org/web/20030704203910/http://www.cdmag.com/articles/002/066/fps_golf_review.html) – TrueSwing praise, bugs, system requirements, multiplayer
 [^ref-6]: [GameSpot – Front Page Sports: Golf Review](https://www.gamespot.com/reviews/front-page-sports-golf-review/1900-2536105/) – 8.1/10 score, Tasos Kaiafas review, technical issues, gameplay details
@@ -310,7 +311,7 @@ Headgate went on to develop golf games for Sierra, starting with Front Page Spor
 [^ref-17]: [Sierra Help – Patches](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/FPSSeriesUpdates.html) – FPS: Golf Update (golfpt15) details
 [^ref-18]: [ESRB – Front Page Sports: Golf Rating](https://www.esrb.org/ratings/2418/front-page-sports-golf/) – E for Everyone rating
 [^ref-20]: [AllGame Archive](https://web.archive.org/web/20141114185413/http://www.allgame.com/game.php?id=6474) – first golf title under Sierra's sports label, controls, motion capture, manual, game types
-[^ref-21]: No Steam listing found (Steam store search, checked October 29, 2026) – game not available on Steam
+[^ref-21]: No Steam listing found (December 2026) – game not available on Steam
 [^ref-22]: [Sierra Official Site Archive](https://web.archive.org/web/19970216055215/http://www.sierra.com/entertainment/golf/) – $54.95 price, ball dynamics, 3D stereo sound, free Coeur d'Alene add-on
 [^ref-23]: [Metacritic – Front Page Sports: Golf](https://www.metacritic.com/game/front-page-sports-golf/) – release date Apr 30, 1997, developer, publisher
 [^ref-24]: [Amazon – Product Page](https://www.amazon.com/Front-Page-Sports-GOLF/dp/B0009H75IE) – Windows 95 platform, rated Everyone
