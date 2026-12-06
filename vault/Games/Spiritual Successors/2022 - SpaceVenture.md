@@ -10,7 +10,7 @@ series: SpaceVenture
 engine: Unity
 protagonist: Ace Hardway
 sierra_lineage: Alumni Project
-last_updated: '2026-12-05'
+last_updated: '2026-12-06'
 description: SpaceVenture is a science fiction comedy adventure game developed by
   the Two Guys from Andromeda, the original creators of Sierra's classic Space Quest
   series, funded through Kickstarter in 2012 and released to backers in 2022.
@@ -18,14 +18,14 @@ tags: [2020s, adventure, sierra, spaceventure, two-guys]
 ---
 # SpaceVenture
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 
 ## Overview
 
 SpaceVenture is a science fiction comedy adventure game developed by the Two Guys from Andromeda, the original creators of Sierra's classic Space Quest series[^ref-1]. Announcing their return, Mark Crowe and Scott Murphy joked that "after a brief 25+ year hiatus" they had "joined forces once again" to make a new space adventure[^ref-2], intended as a spiritual successor to the Space Quest series[^ref-5]. The game follows Ace Hardway, a "Life Support Systems technician" (essentially a space plumber), and his robotic dog Rooter on an epic intergalactic misadventure[^ref-3].
 
-Originally announced in April 2012[^ref-2][^ref-30] and funded through a Kickstarter campaign that ran from May 8 to June 12, 2012, raising $539,767[^ref-4][^ref-23], SpaceVenture experienced a tumultuous decade-long development cycle marked by numerous delays, technical challenges, and personal setbacks for the developers[^ref-5]. The game finally released to Kickstarter backers on September 16, 2022[^ref-6]. Its first public release came on April 1, 2025, through Steam Early Access[^ref-3][^ref-5], after the team moved the game to the latest version of Unity and ran several rounds of QA and backer beta testing[^ref-18]. The full release, v2.08.01, followed on Steam on December 23, 2025[^ref-3][^ref-21].
+Announced by Chris Pope on the Guys from Andromeda site on March 25, 2012[^ref-2] (Adventure Classic Gaming dates the announcement to April 2012[^ref-30]) and funded through a Kickstarter campaign that ran from May 8 to June 12, 2012, raising $539,767[^ref-4][^ref-23], SpaceVenture experienced a tumultuous decade-long development cycle marked by numerous delays, technical challenges, and personal setbacks for the developers[^ref-5]. The game finally released to Kickstarter backers on September 16, 2022[^ref-6]. Its first public release came on April 1, 2025, through Steam Early Access[^ref-3][^ref-5], after the team moved the game to the latest version of Unity and ran several rounds of QA and backer beta testing[^ref-18]. The full release, v2.08.01, followed on Steam on December 23, 2025[^ref-3][^ref-21].
 
 > [!info]- Game Info
 > **Developer:** Guys from Andromeda[^ref-7]
@@ -48,10 +48,10 @@ SpaceVenture takes players on a sci-fi comedy adventure that combines interplane
 SpaceVenture utilizes a traditional point-and-click adventure game interface reminiscent of classic Sierra titles, built around a Sierra-style icon wheel[^ref-1][^ref-10]. The game features a "point and select" control scheme with a third-person perspective[^ref-7]. However, reviewers have noted significant issues with the user interface, with one critic describing it as "a daft user interface" that detracts from the overall experience[^ref-11].
 
 ### Structure and Progression
-The developers described the Early Access version as offering "a cohesive adventure game experience and story that is playable from start to finish"[^ref-18]. Players navigate through various sci-fi environments solving puzzles in the traditional adventure game style. The developers have maintained their philosophy that "this is a Two Guys From Andromeda game, and that means one thing for sure, you're going to need a keycard if you want to get through a closed door at some point!"[^ref-13]
+The developers described the Early Access version as offering "a cohesive adventure game experience and story that is playable from start to finish"[^ref-18]. Players navigate through various sci-fi environments solving puzzles in the traditional adventure game style. The official hint guide jokes that "this is a Two Guys From Andromeda game, and that means one thing for sure, you're going to need a keycard if you want to get through a closed door at some point!"[^ref-13]
 
 ### Puzzles and Mechanics
-SpaceVenture incorporates the quirky puzzles and offbeat humor that characterized the original Space Quest series[^ref-9]. The game includes memorable death sequences, a retro adventure gaming interface, and hand-crafted artwork designed to make players "feel right at home"[^ref-9]. However, technical implementation has been problematic, with one reviewer noting that "the biggest flaw with the interface, however, is the save system. What a hot mess."[^ref-1]
+SpaceVenture incorporates the quirky puzzles and offbeat humor that characterized the original Space Quest series[^ref-9]. The game includes memorable death sequences, a retro adventure gaming interface, and hand-crafted artwork; the developers wrote that "we truly believe you'll feel right at home"[^ref-9]. However, technical implementation has been problematic, with one reviewer noting that "the biggest flaw with the interface, however, is the save system. What a hot mess."[^ref-1]
 
 ## Reception
 
@@ -63,7 +63,7 @@ SpaceVenture incorporates the quirky puzzles and offbeat humor that characterize
 | Adventure Game Hotspot (2026 full release) | 73% | Re-review of the post-Early Access release: "a fairly entertaining experience tailored especially for Space Quest fans that's still plagued by a significant number of unfortunate caveats"[^ref-20] |
 | Chordian.net | 6/10 | Called it "a buggy mess with a daft user interface"[^ref-11] |
 | Impulse Gamer | 4/5 | Reviewed the Early Access build; liked the pop culture references and easter eggs but found the controls and UI clunky[^ref-10] |
-| Steam User Reviews | 87% Very Positive | 87% of 82 user reviews positive (as of November 11, 2026)[^ref-3] |
+| Steam User Reviews | 86% Very Positive | 86% of 83 user reviews positive (as of December 6, 2026)[^ref-3] |
 | MobyGames (critic average) | 68% | Average of 3 critic ratings (as of November 11, 2026)[^ref-7] |
 
 ### Modern Assessment
@@ -146,7 +146,7 @@ The v2 development cycle involved four phases: transitioning to the latest Unity
 
 ## Legacy
 
-Frank Cifaldi's comment on the backer release, that "Kickstarter money doesn't stretch very far in a dev cycle of literally a decade", sums up how SpaceVenture is often remembered[^ref-16]. Despite its troubled development and mixed critical reception, the game has found appreciation among Steam users, 87% of whose 82 reviews are positive (as of November 11, 2026)[^ref-3].
+Commenting on the backer release, Frank Cifaldi wrote that "Kickstarter money doesn't stretch very far in a dev cycle of literally a decade"[^ref-16]. Despite its troubled development and mixed critical reception, the game has found appreciation among Steam users, 86% of whose 83 reviews are positive (as of December 6, 2026)[^ref-3].
 
 ### Lessons Learned
 
@@ -206,7 +206,7 @@ The team has continued supporting the game after its full release, with patches 
 [^ref-6]: [Time Extension](https://www.timeextension.com/news/2022/08/spaceventure-releasing-to-backers-next-month-after-a-decade-in-development) – Backer release on September 16, 2022; other platforms planned later
 [^ref-7]: [MobyGames](https://www.mobygames.com/game/192353/spaceventure/) – Developer/publisher, genre and interface, ad blurb, Windows release September 16, 2022, critic average 68% from 3 ratings (as of November 2026)
 [^ref-8]: [Game Developer](https://www.gamedeveloper.com/business/the-20-year-estrangement-of-the-two-guys-from-andromeda) – Designer credits and reunion story
-[^ref-9]: [Guys from Andromeda](https://guysfromandromeda.com/) – Game features description; DRM-free version sold on itch.io
+[^ref-9]: [Guys from Andromeda (Wayback, December 22, 2025)](https://web.archive.org/web/20251222053115/https://guysfromandromeda.com/) – game features description; "purchase SpaceVenture as DRM free on the itch.io platform"
 [^ref-10]: [Impulse Gamer](https://www.impulsegamer.com/space-venture-pc-review/) – Chris O'Connor's 4/5 review of the Early Access build (April 2025)
 [^ref-11]: [Chordian.net](https://blog.chordian.net/2023/04/23/spaceventure/) – Interface criticism
 [^ref-13]: [Guys from Andromeda Hint Guide](https://guysfromandromeda.com/spaceventure-hint-guide/) – Design philosophy quote
