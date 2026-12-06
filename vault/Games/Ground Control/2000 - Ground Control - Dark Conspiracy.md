@@ -10,7 +10,7 @@ series: Ground Control
 engine: Custom (DirectX 7)
 protagonist: Major Sarah Parker
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [Ola Strandh]
 description: 'Ground Control: Dark Conspiracy is a 2000 expansion pack for the real-time
   tactics game Ground Control, developed by High Voltage Software with Massive Entertainment
@@ -19,7 +19,7 @@ tags: [2000s, ground-control, sierra]
 ---
 # Ground Control: Dark Conspiracy
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -62,7 +62,7 @@ The interface emphasizes tactical positioning over economic management: the orig
 
 The expansion features 15 all-new single-player scenarios that continue the storyline from the original game[^ref-7]. It also adds new multiplayer options and maps, and a skirmish mode that was absent from the base game[^ref-29]. These missions take place across new environments and terrain types not seen in the base game, including one completely new environment[^ref-11]. Players control the new Phoenix mercenary faction for most of the campaign[^ref-6], fighting both Order of the New Dawn and Crayven Corporation forces along the way[^ref-1].
 
-Mission structure follows the tactical deployment model established in the original game—players are generally stuck with whichever units they initially deploy into battle[^ref-18]. According to GameFAQs user data, a complete playthrough takes approximately 35 hours and is considered "Tough" in difficulty[^ref-13].
+Mission structure follows the tactical deployment model established in the original game—players are generally stuck with whichever units they initially deploy into battle[^ref-18]. According to GameFAQs user data, a complete playthrough takes about 32 hours (from five users' ratings) and is considered "Tough" in difficulty[^ref-13].
 
 ### Puzzles and Mechanics
 
@@ -96,7 +96,7 @@ Génération 4, a French gaming publication, scored the expansion **15/20 (75%)*
 
 **Aggregate Scores:**
 - **Metacritic:** 77/100 (7 critic reviews: 5 positive, 2 mixed, 0 negative)[^ref-21]
-- **MobyGames:** 79% (critics, 19 ratings)[^ref-29]
+- **MobyGames:** 79% (critics, 20 ratings)[^ref-29]
 - **Gamepressure:** 7.0/10 (editors); 6.2 (users)[^ref-23]
 - **User Score (Metacritic):** 6.7 (6 user ratings)[^ref-21]
 - **GameFAQs User Rating:** "Outstanding"[^ref-13]
@@ -121,7 +121,7 @@ The expansion was developed to continue the Ground Control saga with substantial
 - **Voice Director:** Jeff Pobst
 - **Composer:** Ola Strandh
 
-The development team totaled 178 people across all contributing studios, accumulating 200 total credits[^ref-9].
+MobyGames credits 172 people across all contributing studios[^ref-9].
 
 ### Animation Production
 
@@ -185,7 +185,7 @@ Online multiplayer servers were operated through WON.net, which was shut down on
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | December 14, 2000 (US) | Windows | Initial release[^ref-1][^ref-21][^ref-26] |
+| 1.0 | December 14, 2000 (US) | Windows | Initial release[^ref-21][^ref-26] |
 | Anthology | 2001 | Windows | Bundled with original Ground Control[^ref-22] |
 | GOG Release | July 8, 2009 | Windows | Bundled with Ground Control on GOG.com, by Rebellion[^ref-10] |
 | Steam Release | July 8, 2015 | Windows | Ground Control Anthology on Steam, published by Rebellion, $4.99[^ref-34] |
@@ -209,7 +209,7 @@ No sales figures for Dark Conspiracy have been found. Sierra gave the expansion 
 The expansion was bundled with the original Ground Control in the **Ground Control: Anthology**, released in 2001[^ref-22]. Related releases:
 - **GOG.com:** Released July 8, 2009, by Rebellion, bundled with Ground Control[^ref-10]
 - The original Ground Control (not the expansion) was made a free download by Vivendi Universal on June 25, 2004, to promote Ground Control II[^ref-8]
-- **Steam:** Released July 8, 2015, as Ground Control Anthology, published by Rebellion, with the original Ground Control and the Dark Conspiracy expansion; the store listed it at $4.99 (checked 2026-11-11)[^ref-34]
+- **Steam:** Released July 8, 2015, as Ground Control Anthology, published by Rebellion, with the original Ground Control and the Dark Conspiracy expansion; the store listed it at $4.99[^ref-34]
 - Rebellion Developments is listed as distributor of Dark Conspiracy on Wikidata[^ref-27] and as a publisher of Ground Control: Anthology on MobyGames[^ref-22]
 
 ### Fan Projects
