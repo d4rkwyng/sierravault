@@ -10,7 +10,7 @@ series: Bucks
 engine: null
 protagonist: Airline CEO (Player Character)
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [Christopher J. Denman (credited as Chris Denman on Atari ST version)]
 description: Air Bucks is a business simulation game developed and published by Impressions
   Games in 1992 that tasks players with building a successful airline empire, starting
@@ -19,7 +19,7 @@ tags: [1990s, bucks, sierra, simulation]
 ---
 # Air Bucks
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ Air Bucks is a business simulation game developed and published by [[Impressions
 
 MobyGames describes it as a simulation that "tries to capture the ins and outs of the airline industry without bogging the player down with details"[^ref-4], and MyAbandonware calls it "one of the first airline company simulation game[s]"[^ref-18]. Players manage various aspects of airline operations including purchasing landing rights at airports, arranging seat configurations for first and economy class passengers, determining in-flight food quality and entertainment, designing global routes, and setting ticket fares for each leg of travel[^ref-5]. The game also features special events similar to those found in Sid Meier's Railroad Tycoon, which require quick adjustments to plane operations to accommodate them[^ref-6].
 
-Air Bucks was part of Impressions Games' early catalog of strategy and business simulations, released when the company was still a fledgling studio before its acquisition by Sierra On-Line in 1995[^ref-34]. The game received mixed contemporary reviews[^ref-28][^ref-29] and was followed by an enhanced version 1.2, which COMPUTE! said reflected "a host of user-suggested changes"[^ref-8]; Impressions advertised the upgrade as offering better VGA graphics, interface, computer AI and economic model[^ref-10]. The game was also published under the titles "Air Buck$" (the title used in the manual), "Air Bucks v.1.2." (the Sierra Originals re-release title) and "Air Bucks: Build Your Own Airline" (a tag-lined title)[^ref-4]. A spiritual successor, [[1996 - Space Bucks|Space Bucks]], was later released in 1996, applying similar business simulation mechanics to an interstellar trading context[^ref-9].
+Air Bucks was part of Impressions Games' early catalog of strategy and business simulations, released when the company was still a fledgling studio before its acquisition by Sierra On-Line in 1995[^ref-34]. The game received mixed contemporary reviews[^ref-28][^ref-29] and was followed by an enhanced version 1.2, which COMPUTE! said reflected "a host of user-suggested changes"[^ref-8]; Impressions advertised the upgrade as offering better VGA graphics, interface, computer AI and economic model[^ref-10]. The game was also published under the titles "Air Buck$" (the title used in the manual), "Air Bucks v.1.2." (the Sierra Originals re-release title) and "Air Bucks: Build Your Own Airline" (a tag-lined title)[^ref-4]. Impressions later released [[1996 - Space Bucks|Space Bucks]] (1996), a space trading simulation[^ref-9].
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-10]
@@ -58,7 +58,7 @@ The DOS version supports various display modes including EGA and VGA graphics, w
 
 ### Structure and Progression
 
-The game spans 40 years of simulated time, beginning in October 1946 and continuing until the player's character retires[^ref-12]. Time progresses with each turn, and PC users receive newspaper updates at the end of each game year to inform them of significant events and industry developments[^ref-3]. The structure allows for both short-term tactical decisions and long-term strategic planning as the airline industry evolves over decades.
+The game spans 40 years of simulated time, beginning in October 1946 and continuing until the player's character retires[^ref-12]. The game runs in real time rather than in turns, at a selectable game speed, and PC users receive newspaper updates at the end of each game year to inform them of significant events and industry developments[^ref-3]. The structure allows for both short-term tactical decisions and long-term strategic planning as the airline industry evolves over decades.
 
 **Aircraft introduction dates (from the manual's plane table, which lists year, cost, range, capacity and speed for 22 planes):**[^ref-3]
 - **Douglas DC-3 (1936):** the starting plane, 1,000-mile range, 21 seats
@@ -95,7 +95,7 @@ The Amiga version received varied scores from multiple publications[^ref-28]:
 
 Amiga Action's Alan Bunker concluded that "Air Bucks is reasonably comfortable second class entertainment," adding that it "isn't intricate enough to attract your attention for months to come"[^ref-30].
 
-In the same issue, Jennifer Schlickbernd's strategy feature "The High & Dry Way to Fly: Stealthy Strategies for Happier Landings in Air Bucks" (headed "Soaring Profits Strategy for Impression's Air Bucks") advised concentrating on large cities early and opening with New York-Miami runs[^ref-29].
+In the same CGW issue, Jennifer Schlickbernd's strategy feature "The High & Dry Way to Fly: Stealthy Strategies for Happier Landings in Air Bucks" (headed "Soaring Profits Strategy for Impression's Air Bucks") advised concentrating on large cities early and opening with New York-Miami runs[^ref-29].
 
 Computer Gaming World's January 1993 review by M. Evan Brooks recalled that Alan Emrich had christened the game "Railroad Tycoon with Wings" in an earlier sneak preview, but Brooks's own verdict was "a resounding negative," even though, as he noted, "Other magazines have rated the simulation highly." He criticised the minimalist graphics, slow pace and confusing economic model, praised Impressions' customer support, and concluded: "Right now, my feeling is that this flight has been delayed"[^ref-29].
 
@@ -109,8 +109,7 @@ Users have noted both strengths and weaknesses in hindsight. One Lemon Amiga use
 - **MobyGames Critics:** 62% (16 reviews)[^ref-4]
 - **MobyGames Players:** 3.3/5 (13 ratings)[^ref-13]
 - **MyAbandonware:** 4.45/5 (51 votes)[^ref-18]
-- **Abandonware DOS:** 4.19/5 (16 votes)[^ref-23]
-- **Giant Bomb:** 4.0 stars[^ref-20]
+- **Abandonware DOS:** 4.24/5 (17 votes, December 2026)[^ref-23]
 - **Gamepressure.com:** 6.4[^ref-12]
 
 ## Development
@@ -193,7 +192,7 @@ The original version 1.0 suffered from several notable issues that were addresse
 - Poor computer AI decision-making
 - Flawed economic model
 
-Additional issues reported by players include[^ref-13]:
+One MobyGames player review adds[^ref-13]:
 - Game slows down exponentially after a year or two of play
 - Competing airlines cut their fleets drastically when jet planes are invented and fail to replace them
 - The two-airline-per-airport limitation becomes a significant drag after 10 years of gameplay
@@ -213,7 +212,7 @@ No easter eggs have been documented for Air Bucks. The items below are trivia.
 
 ### Sales and Commercial Impact
 
-No sales figures for Air Bucks have been found. Impressions followed it with the free version 1.2 upgrade[^ref-8] and later returned to the formula with Space Bucks (1996)[^ref-9]. Impressions itself was acquired by Sierra On-Line in 1995[^ref-34].
+No sales figures for Air Bucks have been found. Impressions followed it with the free version 1.2 upgrade[^ref-8] and later released Space Bucks (1996), a space trading simulation that one reviewer saw as having "the obvious connection to Air bucks v1.2"[^ref-9]. Impressions itself was acquired by Sierra On-Line in 1995[^ref-34].
 
 The game later received a re-release as part of Sierra's "Sierra Originals" budget line on CD-ROM[^ref-11].
 
@@ -235,7 +234,7 @@ No significant fan remake or modification projects have been documented in the a
 
 Air Bucks was an early airline business simulation[^ref-18]. The game attempted to fill a niche for players interested in the commercial aviation industry, offering an accessible yet engaging management experience that could consume hours of play[^ref-8].
 
-The game's legacy is somewhat mixed. Contemporary reviews were mixed[^ref-28][^ref-29], though the game retains nostalgia value—with one commenter noting "This was my first PC game... what a nostalgic moment I just had..."[^ref-26]—and players have noted limited replay value[^ref-28]. The spiritual successor Space Bucks (1996) fared poorly with Next Generation, which awarded it 1 out of 5 stars[^ref-9].
+The game's legacy is somewhat mixed. Contemporary reviews were mixed[^ref-28][^ref-29], though the game retains nostalgia value—with one commenter noting "This was my first PC game... what a nostalgic moment I just had..."[^ref-26]—and players have noted limited replay value[^ref-28]. Space Bucks (1996) fared poorly with Next Generation, which awarded it 1 out of 5 stars[^ref-9].
 
 ## Purchase
 
