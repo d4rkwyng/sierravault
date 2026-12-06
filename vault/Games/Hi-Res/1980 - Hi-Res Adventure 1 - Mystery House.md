@@ -11,7 +11,7 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: Unnamed protagonist
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 description: Mystery House is the 1980 Apple II murder-mystery adventure designed and
   illustrated by Roberta Williams and programmed by Ken Williams, released by On-Line
   Systems in May 1980 and widely regarded as the first graphical adventure game.
@@ -19,13 +19,13 @@ tags: [1980s, adventure, hi-res-adventure, roberta-williams, sierra]
 ---
 # Hi-Res Adventure #1: Mystery House
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
-Mystery House is an adventure game for the Apple II, released by On-Line Systems in May 1980[^ref-6]. HistoryLink gives the exact date as May 5, 1980[^ref-27]. It was designed, written and illustrated by [[Roberta Williams]] and programmed by [[Ken Williams]][^ref-2]. It was the couple's first game, and its success launched their business, On-Line Systems, which was later renamed [[Sierra On-Line]][^ref-27]. Mystery House is widely regarded as the first adventure game with graphics[^ref-6][^ref-24]. Sierra's own 1987 public-domain notice called it "THE FIRST GRAPHIC ADVENTURE"[^ref-13], and later sources state this as plain fact[^ref-16][^ref-17][^ref-18][^ref-27]. Others qualify it: Wikipedia notes that graphical dungeon-crawl role-playing games such as *pedit5* (1975) used graphics earlier, though no earlier story-based adventure game did[^ref-1]. In his essay on the history of horror in video games, Richard Rouse III names Mystery House as "one of the first graphical adventures" on the path of the genre after *Zork*[^ref-4].
+Mystery House is an adventure game for the Apple II, released by On-Line Systems in May 1980[^ref-6]. HistoryLink gives the exact date as May 5, 1980[^ref-27]. It was designed, written and illustrated by [[Roberta Williams]] and programmed by [[Ken Williams]][^ref-2]. It was the couple's first game, and its success launched their business, On-Line Systems, which was later renamed [[Sierra On-Line]][^ref-27]. Mystery House is widely regarded as the first adventure game with graphics[^ref-6][^ref-24]. Sierra's own 1987 public-domain notice called it "THE FIRST GRAPHIC ADVENTURE"[^ref-13], and later sources state this as plain fact[^ref-16][^ref-17][^ref-27]. Others qualify it: Wikipedia notes that graphical dungeon-crawl role-playing games such as *pedit5* (1975) used graphics earlier, though no earlier story-based adventure game did[^ref-1]. In his essay on the history of horror in video games, Richard Rouse III names Mystery House as "one of the first graphical adventures" on the path of the genre after *Zork*[^ref-4].
 
-The player is locked inside an abandoned Victorian mansion with seven other people[^ref-1]. A note found in the entry hall points to a treasure hunt for hidden jewels, but the other guests soon turn up dead around the house[^ref-24]. Accounts of the period link the setting and story to Agatha Christie's *And Then There Were None* and the board game *Clue*[^ref-6]. *Softalk* reported in February 1981 that Roberta based Mystery House on Christie's *Ten Little Indians* (*And Then There Were None*) and the board game *Clue*[^ref-30], and in a 1988 *Computer Gaming World* interview she confirmed both: "Yes, as well as the game, Clue"[^ref-31].
+The player is locked inside an abandoned Victorian mansion with seven other people[^ref-1]. A note found in the entry hall points to a treasure hunt for hidden jewels, but the other guests soon turn up dead around the house[^ref-24]. Writers have linked the setting and story to Agatha Christie's *And Then There Were None* and the board game *Clue*[^ref-6]. *Softalk* reported in February 1981 that Roberta based Mystery House on Christie's *Ten Little Indians* (*And Then There Were None*) and the board game *Clue*[^ref-30], and in a 1988 *Computer Gaming World* interview she confirmed both: "Yes, as well as the game, Clue"[^ref-31].
 
 The game was packaged in Ziploc bags holding a floppy disk and a photocopied instruction sheet, and sold for $24.95[^ref-6][^ref-27]. Sales figures for the game vary widely between sources (see [Sales Performance](#sales-performance)).
 
@@ -69,6 +69,7 @@ The player collects objects, finds concealed passages and gets past obstacles wh
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | Computer Gaming World (Jan–Feb 1982) | No score | "Considerably more difficult and provides many traps for the unwary in a wonderfully Victorian setting"[^ref-5] |
+| Softalk (October 1980) | Bestseller list | Ranked seventh: "Hi-Res Adventure: Mystery House was a clear-cut and strong seventh"[^ref-34] |
 
 Mark Marlow reviewed Mystery House for *Computer Gaming World*'s January–February 1982 issue, alongside Mission: Asteroid and The Wizard and the Princess. He wrote that "Mystery House is considerably more difficult and provides many traps for the unwary in a wonderfully Victorian setting"[^ref-5].
 
@@ -105,7 +106,7 @@ Sources differ on whose idea the pictures were:
 - **Maher** tells it as Ken's idea. Looking for an angle to make the game stand out, "then came the brainstorm: he could use the Apple's hi-res mode to include pictures with the text"[^ref-25].
 
 ### Production
-The Williamses bought a VersaWriter, a tracing tablet for the Apple II, from Peripherals Plus[^ref-30]. A sketch is placed under its transparent surface and traced with a stylus[^ref-9]. Ken wrote his own software to drive it[^ref-9].
+The Williamses bought a VersaWriter, a tracing tablet for the Apple II, from Peripherals Plus[^ref-30][^ref-9]. A sketch is placed under its transparent surface and traced with a stylus[^ref-9]. Ken wrote his own software to drive it[^ref-9].
 
 Sources disagree on the number of pictures:
 - **Maher:** Ken and Roberta provided pictures for every location, "amounting to some 30 illustrations in all"[^ref-9].
@@ -214,3 +215,4 @@ A new game titled *Mystery House*, from Guillotine Games and published by MMMera
 [^ref-31]: [Computer Gaming World No. 54, December 1988 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_54) – Interview with Roberta Williams, p. 21
 [^ref-32]: [Steam – Mystery House (Guillotine Games)](https://store.steampowered.com/app/3108560/Mystery_House/) – Store listing, Windows, coming 2027; publisher MMMera, Inc
 [^ref-33]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – "about 15,000 copies sold, earning US$167,000" (mail order, May 1980)
+[^ref-34]: [Softalk, October 1980 (Internet Archive)](https://archive.org/details/softalkv1n02oct1980) – bestseller report: Mystery House "a clear-cut and strong seventh"
