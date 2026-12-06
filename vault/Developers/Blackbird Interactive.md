@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Vancouver, British Columbia, Canada"
 notable_games: ["Homeworld: Deserts of Kharak", "Hardspace: Shipbreaker", "Homeworld 3"]
 parent_company: "Independent"
-last_updated: "2026-11-12"
+last_updated: "2026-12-06"
 ---
 # Blackbird Interactive
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -38,7 +38,7 @@ A Fig crowdfunding campaign launched in 2019 raised over $1.5 million from more 
 
 Outside the *Homeworld* franchise, Blackbird has developed:
 
-- **Hardspace: Shipbreaker** (2022) — A spaceship salvage simulation, released May 24, 2022 and originally published by Focus Entertainment; it entered Steam early access on June 16, 2020.[^ref-15][^ref-20] On August 14, 2025 Blackbird announced that it had reacquired the full IP rights from Focus, with "multiple Hardspace projects" in development, and Steam now lists Blackbird as publisher.[^ref-20][^ref-27][^ref-28][^ref-15]
+- **Hardspace: Shipbreaker** (2022) — A spaceship salvage simulation, released May 24, 2022 and originally published by Focus Entertainment; it entered Steam early access on June 16, 2020.[^ref-15][^ref-20] On August 14, 2025 Blackbird announced that it had reacquired the full IP rights from Focus, and GamesIndustry.biz reported the studio confirming "multiple" Hardspace projects in development;[^ref-20] Steam now lists Blackbird as publisher.[^ref-20][^ref-27][^ref-28][^ref-15]
 - **Crossfire: Legion** (2022) — A real-time strategy game set in the *Crossfire* universe, published by Prime Matter and Smilegate; early access May 24, 2022, full release December 8, 2022, delisted from Steam on August 18, 2025.[^ref-19][^ref-22]
 - **Minecraft Legends** (2023) — An action-strategy spin-off of *Minecraft*, developed by Mojang Studios and Blackbird Interactive, published by Xbox Game Studios and released April 18, 2023.[^ref-21][^ref-6]
 
@@ -103,7 +103,7 @@ Blackbird links the *Homeworld* series back to its origins: it was founded by Re
 [^ref-24]: [GamesIndustry.biz — Blackbird Interactive cuts staff again (14 February 2024)](https://www.gamesindustry.biz/blackbird-interactive-cuts-staff-again) — "laid off staff for the second time in six months"; "currently at work on Earthless and Homeworld 3"
 [^ref-25]: [Unity Made With — Blackbird's epic road trip (Yossarian King; Wayback, February 2016)](https://web.archive.org/web/20160207030650/http://madewith.unity.com/stories/blackbirds-epic-road-trip) — "In 2007, Rob founded Blackbird Interactive"; "I met Rob over coffee in late 2009"; "five of us set up shop in Rob's garage in October 2010"
 [^ref-26]: [Techcouver — Blackbird Interactive restructures for growth amid industry shifts (Techcouver Newsdesk, 13 March 2025)](https://techcouver.com/2025/03/13/blackbird-interactive-restructures-for-growth-amid-industry-shifts/) — Torin "has assumed the role of CEO"; Cunningham "transitioning to chair of the board of directors"; McGuire "now also serves as chief creative officer"; "a minority investment from London-based Emona Capital"
-[^ref-27]: [Blackbird Interactive — Acquires Full Ownership of Hardspace: Shipbreaker (press release, 14 August 2025)](https://www.gamespress.com/Blackbird-Interactive-Acquires-Full-Ownership-of-Hardspace-Shipbreaker) — "multiple Hardspace projects are currently in development"
+[^ref-27]: [Blackbird Interactive — Acquires Full Ownership of Hardspace: Shipbreaker (press release, 14 August 2025)](https://www.gamespress.com/Blackbird-Interactive-Acquires-Full-Ownership-of-Hardspace-Shipbreaker) — announcement of the reacquisition from Focus Entertainment
 [^ref-28]: [Gamereactor — Blackbird Interactive reacquires the rights to Hardspace: Shipbreaker (15 August 2025)](https://www.gamereactor.eu/blackbird-interactive-reacquires-the-rights-to-hardspace-shipbreaker-1586143/) — agreement with Focus Entertainment "to reacquire the rights to the Hardspace: Shipbreaker series"
 [^ref-29]: [Gematsu — Lyrical Media establishes independent games publisher Lyrical Games (4 August 2025)](https://www.gematsu.com/2025/08/lyrical-media-establishes-independent-games-publisher-lyrical-games) — three titles in production with "top-tier developers," including Blackbird Interactive
 [^ref-30]: [Gematsu — Escape the Backrooms for PS5 and Xbox Series now available (28 May 2026)](https://www.gematsu.com/2026/05/escape-the-backrooms-for-ps5-xbox-series-now-available) — publisher Secret Mode; developers Fancy Games and Blackbird Interactive; console versions available May 28, 2026
