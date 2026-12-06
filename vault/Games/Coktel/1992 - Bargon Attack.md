@@ -11,7 +11,7 @@ engine: Gob
 composer: [Charles Callet]
 protagonist: Bob
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 description: Bargon Attack is a French point-and-click adventure game released in
   1992 by Coktel Vision, one of the lesser-known titles from the studio best remembered
   for the Gobliiins series.
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coktel, sierra]
 ---
 # Bargon Attack
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -49,7 +49,7 @@ Bob hopes the guys at the micro club (a computer enthusiasts' club) in Paris wil
 
 The story incorporates meta-narrative elements, as Bob himself is a video game enthusiast—during one arcade sequence, he even remarks "it's like I'm in a video game".[^ref-12] The game features nods to Coktel's own Fascination and to Delphine Software's Operation Stealth, the latter apparently a friendly nod to a competitor.[^ref-11] Eventually, Bob tracks the aliens through the streets of Paris, down through their secret underground lairs, and finally to their home planet.[^ref-6]
 
-The game's plot was described by scholar Neal Roger Tringham in his book "Science Fiction Video Games" as "largely incomprehensible," though this may be partially attributed to the notoriously poor English translation rather than the original French narrative.[^ref-2] The story draws heavy inspiration from B-movie science fiction, with one reviewer noting it was "evidently inspired by 'B' science fiction series (Dr. Who comes to mind), as it has a lot of cheesy jokes and weird aliens in Latex."[^ref-13]
+The game's plot was described by scholar Neal Roger Tringham in his book "Science Fiction Video Games" as "largely incomprehensible."[^ref-2] The story draws heavy inspiration from B-movie science fiction, with one reviewer noting it was "evidently inspired by 'B' science fiction series (Dr. Who comes to mind), as it has a lot of cheesy jokes and weird aliens in Latex."[^ref-13]
 
 ## Gameplay
 
@@ -97,7 +97,7 @@ Hardcore Gaming 101's retrospective emphasized the game's flaws: "filled with ti
 - **MobyGames Critics:** 76%[^ref-1]
 - **Home of the Underdogs:** 8.08/10 (60 votes)[^ref-13]
 - **My Abandonware:** 4.08/5 (24 votes)[^ref-19]
-- **Abandonware DOS:** 3.58/5 (33 votes, checked 2026-11-11)[^ref-3]
+- **Abandonware DOS:** 3.62/5 (34 votes, December 2026)[^ref-3]
 - **Atari Legend:** 2.50 out of 5 (1 vote)[^ref-7]
 - **Alex Bevilacqua Review:** 21%[^ref-18]
 
@@ -196,13 +196,13 @@ For modern players, the game runs successfully under ScummVM (supported since ve
 
 ### Sales and Commercial Impact
 
-Bargon Attack remained one of Coktel Vision's lesser-known titles, overshadowed by the more successful Gobliiins series.[^ref-1] The game was released in Spain and France in 1992, with distribution expanding to other European territories including Germany, Italy, and the United Kingdom.[^ref-14] No sales figures have been publicly documented.
+MobyGames calls Bargon Attack "one of the less known adventures" from Coktel Vision.[^ref-1] MobyGames lists 1992 releases in Spain and France, and Atari ST releases in Germany, Italy and the United Kingdom.[^ref-14] No sales figures have been publicly documented.
 
 Coktel Vision was acquired by Sierra on October 29, 1993.[^ref-26] In October 2005, Vivendi Universal Games sold Coktel and its Adibou licences to Mindscape.[^ref-27] Mr. Bill's Adventureland notes the game was "later published by Sierra On-Line",[^ref-17] and the ScummVM wiki lists Sierra as publisher.[^ref-8]
 
 ### Collections
 
-No compilation release of Bargon Attack has been documented. The ScummVM wiki lists it as not available for purchase,[^ref-8] and as of 12 November 2026 it is not sold on Steam or GOG.com. The Amiga version was reportedly available cheaply and often found in game lots during the 1990s.[^ref-20]
+No compilation release of Bargon Attack has been documented. The ScummVM wiki lists it as not available for purchase,[^ref-8] and as of December 2026 it is not sold on Steam or GOG.com.
 
 ### Fan Projects
 
@@ -215,7 +215,7 @@ Due to the game's obscurity, fan engagement has been limited primarily to preser
 
 ### Related Publications
 
-No official hint books, strategy guides, or novelizations for Bargon Attack have been documented. The game's manual was required for some puzzles but has proven difficult to locate online, with one reviewer noting this created additional frustration.[^ref-17]
+No official hint books, strategy guides, or novelizations for Bargon Attack have been documented. One reviewer wrote that a few puzzles "apparently rely on being able to look up things in the manual", which the reviewer could not find online.[^ref-17]
 
 The original comic strip that inspired the game was published in Micro News magazine between 1989 and 1990/91 (sources differ).[^ref-2][^ref-10] The comic's artist, Rasheed, and the Marc brothers are also credited on the game, for graphics and concept respectively.[^ref-7]
 
@@ -225,7 +225,7 @@ Bargon Attack occupies an interesting position in adventure gaming history as a 
 
 The game represents both the ambitions and the limitations of Coktel Vision's approach to adventure game design. While the studio was innovative in introducing new interface paradigms and early FMV technology, the game also exemplifies the kind of "tiny, nearly invisible objects" and insta-death puzzle design that would eventually fall out of favor.[^ref-6] Its English localization was poor,[^ref-6] and modern reviewers range from Home of the Underdogs' "fun, campy adventure" to Alex Bevilacqua's "the game really isn't fun".[^ref-13][^ref-18]
 
-For French gamers of a certain generation, Bargon Attack holds nostalgic significance. As one reviewer noted, "My youth as a French adventure gamer who couldn't speak English was strictly limited to a few games"—and Bargon Attack was one of the accessible titles for non-English speakers in an era dominated by American adventure games.[^ref-10] The game's adaptation from a computer magazine comic strip also represents a unique origin story in gaming history, highlighting the interconnected nature of computer culture and gaming in France during the early 1990s.[^ref-20]
+For French gamers of a certain generation, Bargon Attack holds nostalgic significance. As one reviewer noted, "My youth as a French adventure gamer who couldn't speak English was strictly limited to a few games"—and Bargon Attack was one of the accessible titles for non-English speakers in an era dominated by American adventure games.[^ref-10] The game's adaptation from a computer magazine comic strip also gives it an unusual origin, highlighting the interconnected nature of computer culture and gaming in France during the early 1990s.[^ref-20]
 
 ## Downloads
 
@@ -251,7 +251,7 @@ For French gamers of a certain generation, Bargon Attack holds nostalgic signifi
 
 [^ref-1]: [MobyGames – Bargon Attack](https://www.mobygames.com/game/13178/bargon-attack/) – developer info, platform details, interface innovations, FMV technology
 [^ref-2]: [Wikipedia – Bargon Attack](https://en.wikipedia.org/wiki/Bargon_Attack) – comic origins, review scores, critical assessments
-[^ref-3]: [Abandonware DOS – Bargon Attack](https://www.abandonwaredos.com/abandonware-game.php?abandonware=Bargon+Attack&gid=1738) – user rating (3.58/5, 33 votes, checked 2026-11-11)
+[^ref-3]: [Abandonware DOS – Bargon Attack](https://www.abandonwaredos.com/abandonware-game.php?abandonware=Bargon+Attack&gid=1738) – user rating
 [^ref-4]: [Classic Reload / Mr Bill's Adventure Land](https://classicreload.com/bargon-attack.html) – gameplay mechanics, structure, mini-games
 [^ref-5]: [Obligement – Génération 4 Review](http://obligement.free.fr/articles/bargonattack.php) – French review, Didier Latil quotes, contemporary reception
 [^ref-6]: [Hardcore Gaming 101 – Bargon Attack](http://www.hardcoregaming101.net/bargon-attack/) ([archived 2025-01-21](https://web.archive.org/web/20250121052629/http://www.hardcoregaming101.net/bargon-attack/)) – English translation quality, puzzle criticism, gameplay analysis
