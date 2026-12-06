@@ -10,13 +10,13 @@ series: Standalone
 engine: Custom
 protagonist: Drill Bit/Robotic Arm
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 description: Oil's Well is an arcade-style maze game written by Thomas J. Mitchell and published by Sierra On-Line in 1983 for the Atari 8-bit, then ported to the Commodore 64, Apple II, ColecoVision, IBM PC, MSX and Sharp X1.
 tags: [1980s, sierra, standalone]
 ---
 # Oil's Well
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -67,7 +67,7 @@ The strategic element comes from deciding how far to extend the drill and when t
 
 ### Contemporary Reviews
 
-In *ANALOG Computing* (issue 16), Patrick J. Kelley wrote that the cartridge "may appear to be just another variation on the 'gobble the dots' theme, but this arcade-style game offers action that is both truly different and challenging," adding that it was "very difficult, offering fast play, good graphics".[^ref-29] Dave Stone in *Computer Gaming World* (April 1984) wrote that "The action's well-paced, the difficulty progressive. While getting to a higher level is somewhat dependent on getting the right breaks — good eye-hand coordination, timing, and strategy are essential".[^ref-30] *Ahoy!* found the Commodore version's graphics and sound only "serviceable" but called the gameplay "unique ... Recommended".[^ref-1][^ref-24] *InfoWorld* called the IBM PCjr version "a clever, basic game".[^ref-1] *InfoWorld's Essential Guide to Atari Computers* (1984) called it "Sierra's trickiest arcade game."[^ref-32]
+In *ANALOG Computing* (issue 16), Patrick J. Kelley wrote that the cartridge "may appear to be just another variation on the 'gobble the dots' theme, but this arcade-style game offers action that is both truly different and challenging," adding that it was "very difficult, offering fast play, good graphics".[^ref-29] Dave Stone in *Computer Gaming World* (April 1984) wrote that "The action's well-paced, the difficulty progressive. While getting to a higher level is somewhat dependent on getting the right breaks — good eye-hand coordination, timing, and strategy are essential".[^ref-30] *Ahoy!* found the Commodore version's graphics and sound only "serviceable" but called the gameplay "unique ... Recommended".[^ref-1][^ref-24] *InfoWorld* called the IBM PCjr version "a clever, basic game".[^ref-1] *InfoWorld's Essential Guide to Atari Computers* (1984) called it "Sierra's trickiest arcade game."[^ref-32] In its May 1984 software profile, *Creative Computing* reported that "all players agreed that Oil's Well had an interesting, new concept, and was delightfully addictive."[^ref-34] Bill Kunkel's *Electronic Games* review of the IBM PCjr version (December 1984) said, "If you own a PCjr and like arcade-style games, I would recommend this one unhesitatingly," though he found that the PCjr joysticks "cause more trouble than they should."[^ref-33]
 
 *Antic* (March 1984), in a combined review with *BC's Quest for Tires*, had Harvey Bernstein call the Atari version "an addicting game" and credit the pipe retraction, "accompanied by a convincing sound effect," with raising it "above the level of the dozens of Pac-Man clones on the market"; he concluded, "I can recommend ... Oil's Well for its game play."[^ref-26] *Computer Entertainer* (April 1984) rated the ColecoVision version "Recommended," writing, "This is one of those games that you find yourself saying 'just one more round.'" and "Oil's Well is just good fun!"[^ref-27] *Computer Games* (June 1984) graded the Commodore 64 version "A," telling "fans of Jawbreaker" it was an "incredibly addicting eat-the-dots maze game" in which "you can get killed even if the oozies don't touch you— they just have to touch the line."[^ref-28]
 
@@ -135,7 +135,7 @@ One Lemon64 user reported that on the Commodore 64 the enemies freeze completely
 ### Easter Eggs and Trivia
 
 - The title is a pun on "all's well". FRGCB notes that "Oil's Well" is also the title of a 1929 Oswald the Lucky Rabbit short.[^ref-1][^ref-4]
-- The Japanese title is オイルズ・ウェル, and the MSX in-game credits misspell the title as "Oil's Wall".[^ref-2]
+- The Japanese title is オイルズ・ウェル, and MobyGames lists "Oil's Wall" as an alternate title.[^ref-2]
 - Clones that borrowed the oil theme include *Pipeline Run* for the Commodore 64 (1990) and *Oilmania* for the Atari ST (1991).[^ref-1]
 - Atarimania credits *Oilmania* for the Atari ST to programmers Michael Buetepage and Michael Leonhardt, with game design by "Marcer" Wolter; FRGCB gives the designer as Marcel Wolter.[^ref-21][^ref-4]
 
@@ -143,7 +143,7 @@ One Lemon64 user reported that on the Commodore 64 the enemies freeze completely
 
 ### Sales and Commercial Impact
 
-*Computer Games* magazine gave Oil's Well its 1984 Golden Floppy Award for Excellence in the "Maze Game of the Year" category.[^ref-1] Its December 1984 issue called the Apple II version "the dot-gobbler that won our Golden Floppy Award for Best Maze Game of the Year" and "best mazer since Pac-Man".[^ref-25] The game was ported to most major home systems of the period, from the Apple II, Atari 8-bit and Commodore 64 to the Japanese MSX and Sharp X1.[^ref-2] The same issue judged the Commodore 64 game *Ardy* "Nearly identical to Sierra's excellent Oil's Well," but gave Oil's Well "the nod for graphics and gameplay."[^ref-25] No sales figures have been found.
+*Computer Games* magazine gave Oil's Well its 1984 Golden Floppy Award for Excellence in the "Maze Game of the Year" category.[^ref-1] Its December 1984 issue called the Apple II version "the dot-gobbler that won our Golden Floppy Award for Best Maze Game of the Year" and "best mazer since Pac-Man".[^ref-25] The game was ported to many home systems of the period, from the Apple II, Atari 8-bit and Commodore 64 to the Japanese MSX and Sharp X1.[^ref-2] The same issue judged the Commodore 64 game *Ardy* "Nearly identical to Sierra's excellent Oil's Well," but gave Oil's Well "the nod for graphics and gameplay."[^ref-25] In December 1984 *Electronic Games* wrote that "Sierra's Oil's Well has proven to be the dark horse of gaming in 1984," noting that it "was released in cartridge form for the Atari computer with a minimum of fanfare" before appearing on "more and more home systems."[^ref-33] The magazine had also listed it among the nominees for 1985 Computer Game of the Year in its Arcade Awards, alongside *Jack Attack*, *The Heist*, *One on One* and *Ultima III*.[^ref-35] No sales figures have been found.
 
 ### 1990 Remake
 
@@ -211,3 +211,6 @@ In 2013 NOP Software made an unofficial Oil's Well demake for the Commodore PET/
 [^ref-30]: [Computer Gaming World – Vol. 4 No. 2, April 1984 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_4.2) – Dave Stone's review
 [^ref-31]: [Internet Archive – Tubopac](https://archive.org/details/Tubopac_game) – Bloody Monkey, 2006 remake of Oils Well
 [^ref-32]: [InfoWorld's Essential Guide to Atari Computers (Internet Archive)](https://archive.org/details/InfoWorlds_Essential_Guide_to_Atari) – p. 75: "Sierra's trickiest arcade game is Oil's Well, where you must drill for treasure but have to retract your line and bit in a split second to avoid danger."
+[^ref-33]: [Electronic Games – Vol. 2 No. 17, December 1984 (Internet Archive)](https://archive.org/details/Electronic_Games_Volume_02_Number_17_1984-12_Reese_Communications_US) – Bill Kunkel's review of the IBM PCjr version: "the dark horse of gaming in 1984"
+[^ref-34]: [Creative Computing – Vol. 10 No. 5, May 1984 (Internet Archive)](https://archive.org/details/sim_creative-computing_creative-computing_1984-05_10_5) – software profile of Oil's Well: "delightfully addictive"
+[^ref-35]: [Electronic Games – Vol. 2 No. 15, October 1984 (Internet Archive)](https://archive.org/details/Electronic_Games_Volume_02_Number_15_1984-10_Reese_Communications_US) – Arcade Awards nominees for 1985 Computer Game of the Year
