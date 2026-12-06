@@ -10,14 +10,14 @@ series: Oil's Well
 engine: Unknown/unnamed
 protagonist: Slater the Petrosaur
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [Ken Allen]
 description: "Oil's Well (1990) is an arcade-style action game published by Sierra On-Line and developed by Banana Development, Inc., an enhanced remake of the 1983 original with 256-color VGA graphics and animated cartoons between levels."
 tags: [1990s, oil-s-well, sierra]
 ---
 # Oil's Well (1990)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ The original 1983 version became a solid hit and won Computer Games Magazine's 1
 
 Oil's Well presents a straightforward arcade premise centered on resource extraction rather than a narrative-driven story.[^ref-7] Players guide a drilling bit through the underground tunnels and collect the dots of oil, avoiding the underground pests in each level, as MobyGames' description puts it;[^ref-5] one MobyGames player review calls it a game "where you control a robotic arm trying to mine oil in the underground tunnels."[^ref-5]
 
-Between levels, players are treated to animated cartoon sequences featuring Slater the Petrosaur, a dinosaur character who finds himself frequently inconvenienced by a drillbit in various comedic situations.[^ref-1][^ref-5][^ref-12] These short movies provide entertainment rewards for completing each of the eight levels.[^ref-1][^ref-22] The final cartoon features a limousine with the words "Oils Well That Ends Well"[^ref-5] – a further pun on the game's title, which itself is a play on the phrase "all's well."[^ref-3]
+Between levels, players are treated to animated cartoon sequences featuring Slater the Petrosaur, a dinosaur character who finds himself frequently inconvenienced by a drillbit in various comedic situations.[^ref-1][^ref-5][^ref-12] These short movies provide entertainment rewards for completing each of the eight levels.[^ref-1][^ref-22] The final cartoon features a limousine with the words "Oils Well That Ends Well"[^ref-5]. The game's title is itself a play on the phrase "all's well."[^ref-3]
 
 Slater went on to star in his own game, Slater & Charlie Go Camping.[^ref-5]
 
@@ -68,7 +68,7 @@ The game supports 1-2 players; the two-player mode is alternating, not co-operat
 
 ### Puzzles and Mechanics
 
-The core mechanic involves navigating the drill head through pre-existing tunnel networks to collect all oil pellets scattered throughout each level.[^ref-9][^ref-10] The gameplay combines elements of maze navigation with the strategic considerations of managing an extending appendage – similar to the classic Snake game mechanic but with the added complexity of enemy avoidance.[^ref-6]
+The core mechanic involves navigating the drill head through each level's maze to collect all of the oil before time runs out.[^ref-12] The gameplay combines elements of maze navigation with the strategic considerations of managing an extending appendage – similar to the classic Snake game mechanic but with the added complexity of enemy avoidance.[^ref-6]
 
 Players must carefully time their movements and plan their routes to avoid the various underground pests that patrol the tunnels.[^ref-1][^ref-3] The action is "well-paced" with "progressive difficulty," requiring good "eye-hand coordination, timing, and strategy" to succeed at higher levels, as Computer Gaming World said of the 1983 original.[^ref-3]
 
@@ -93,7 +93,7 @@ On MyAbandonware, one 2010 commenter called the 1990 game "frustrating, annoying
 **Aggregate Scores:**
 - **MobyGames (1990 version):** Moby Score 5.9, Critics: 47% (3 ratings), Players: 2.8/5 (14 ratings)[^ref-5]
 - **MobyGames (1983 original):** Moby Score 7.6, Critics: 81% (7 ratings), Players: 3.8/5 (46 ratings)[^ref-8]
-- **MyAbandonware (1990 version):** 4.25/5 (12 votes)[^ref-9]
+- **MyAbandonware (1990 version):** 4.31/5 (13 votes)[^ref-9]
 - **MyAbandonware (1983 original):** 4.25/5 (8 votes)[^ref-11]
 
 **Historical Review Scores (1983 original):**[^ref-8]
@@ -115,7 +115,7 @@ The original game was released under Sierra's short-lived "SierraVision" label b
 
 ### Production
 
-In 1989 Sierra got together with Banana Development after seeing Bananoid, which Retro365 calls "a brilliant public domain 256-color arcade game"; a remake of Oil's Well was then in the conceptual stage at Sierra.[^ref-6][^ref-22] Sierra's own Sierra News Magazine (Fall 1990) tells the same story, and adds that Sierra's Bill Davis "directed the redesign" and decided that new 256-color graphics were not enough: "We decided to create 'reward' cartoons between levels."[^ref-22] The French magazine PCompatibles Informatique (September 1990) likewise called it another arcade game "conçu avec Banana Development" ("designed with Banana Development"), with "des graphismes en 256 couleurs et une bande sonore tonitruante" ("256-color graphics and a thunderous soundtrack").[^ref-28] Banana Development built the enhanced version, adding 256-color VGA graphics, mouse control and a new soundtrack for DOS.[^ref-1][^ref-6] Notably, the remake was produced without the involvement of original creator Thomas J. Mitchell.[^ref-3]
+In 1989 Sierra got together with Banana Development after seeing Bananoid, which Retro365 calls "a brilliant public domain 256-color arcade game"; a remake of Oil's Well was then in the conceptual stage at Sierra.[^ref-6][^ref-22] Sierra's own Sierra News Magazine (Fall 1990) tells the same story, and adds that Sierra's Bill Davis "directed the redesign" and decided that new 256-color graphics were not enough: "We decided to create 'reward' cartoons between levels."[^ref-22] The French magazine PCompatibles Informatique (September 1990) likewise called it another arcade game "conçu avec Banana Development" ("designed with Banana Development"), with "des graphismes en 256 couleurs et une bande sonore tonitruante" ("256-color graphics and a thunderous soundtrack").[^ref-28] Sierra developed the enhanced version in conjunction with Banana Development, adding 256-color VGA graphics, mouse control and a new soundtrack for DOS.[^ref-22][^ref-1][^ref-6] Wikipedia states that the remake was produced without the involvement of original creator Thomas J. Mitchell.[^ref-3]
 
 The enhanced graphics were created by Nancy Hoffelmeyer (Art Director) and Andy Hoyos (Assistant Art Director), who the same year worked on King's Quest V.[^ref-5][^ref-6] The programming for the IBM version was handled by William Rieder.[^ref-5]
 
@@ -123,7 +123,7 @@ The enhanced graphics were created by Nancy Hoffelmeyer (Art Director) and Andy 
 - **Executive Producer:** [[Ken Williams]]
 - **Creative Director:** [[Bill Davis]]
 - **Producer:** [[Guruka Singh Khalsa]]
-- **Original Game Concept:** Thomas J. Mitchell (credit carried over from the 1983 game; he was not involved in the remake[^ref-3])
+- **Original Game Concept:** Thomas J. Mitchell (MobyGames credits him for "Original Game Concept"; Wikipedia says the remake was produced without his involvement[^ref-3])
 - **IBM Version Programmed By:** William Rieder
 - **Art Director:** Nancy Hoffelmeyer
 - **Assistant Art Director:** [[Andy Hoyos]]
@@ -138,6 +138,8 @@ The 1990 remake featured significant technical improvements over the original ve
 One of the most notable additions was the inclusion of animated cartoon sequences between levels.[^ref-5][^ref-6] These featured Slater the Petrosaur in various comedic situations involving drillbits, providing entertainment incentives for level completion beyond simple score advancement.[^ref-1][^ref-5]
 
 ### Technical Specifications
+
+Sierra News Magazine (Fall 1990) announced: "Look for Oil's Well in a 256-color (VGA) version with major sound card support, in the fall of 1990."[^ref-22]
 
 **DOS Version (1990):**[^ref-5][^ref-6][^ref-9]
 - **Graphics:** 256-color VGA
@@ -159,8 +161,8 @@ No documented cut content has been identified in research for the 1990 remake.
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.14 | 1990 | DOS | VGA Remake - instruction manual for this version listed; release order not documented[^ref-12] |
-| 1.15 | 1990 | DOS | VGA Remake - instruction manual for this version listed; changes not documented[^ref-12] |
+| 1.14 | n/d | DOS | VGA Remake - instruction manual for this version listed; release order not documented[^ref-12] |
+| 1.15 | n/d | DOS | VGA Remake - instruction manual for this version listed; changes not documented[^ref-12] |
 | n/a | 1991 | DOS | US re-release; MobyGames lists it as a separate release with Sierra On-Line as publisher and Banana Development as developer[^ref-29] |
 
 For versions of the original 1983 game, see [[1983 - Oils Well|Oil's Well (1983)]].
@@ -186,9 +188,9 @@ Users have reported several compatibility issues with the 1990 DOS version:[^ref
 
 The original 1983 Oil's Well "managed to do what Anteater couldn't and became a solid hit."[^ref-6] The game's success earned it Computer Games Magazine's 1984 Golden Floppy Award for Excellence in the Maze Game of the Year category.[^ref-3][^ref-6]
 
-The 1990 remake was part of the run of enhanced remakes Sierra produced as the 1980s closed; most were adventure games, and Oil's Well was one of the few arcade titles given the treatment.[^ref-5][^ref-12] No sales figures for the remake have been found. Sierra's own Sierra News Magazine (Fall 1990) said the game was "released in October of this year" and listed it as new at $34.95;[^ref-22] a Sierra advertisement in the 26 November 1990 MicroTimes pitched "eight levels of arcade action, dodging dozens of land mines and underground critters" and promised "the time of your life mining black gold in your very own full color oil field";[^ref-24] and the order form in Sierra's InterAction magazine (Fall 1991, prices effective 11/1/91 to 3/31/92) still listed the MS-DOS version at $34.95.[^ref-25]
+The 1990 remake was part of the run of enhanced remakes Sierra produced as the 1980s closed; most were adventure games, and Oil's Well was one of the few arcade titles given the treatment.[^ref-5][^ref-12] No sales figures for the remake have been found. Sierra's own Sierra News Magazine (Fall 1990) said the game was "released in October of this year" and listed it as new at $34.95;[^ref-22] a Sierra advertisement in the 26 November 1990 MicroTimes pitched "eight levels of arcade action, dodging dozens of land mines and underground critters" and promised "the time of your life mining black gold in your very own full color oil field";[^ref-24] and the order form in Sierra's InterAction magazine (Fall 1991, prices effective 11/1/91 to 3/31/92) still listed Oil's Well at $34.95.[^ref-25]
 
-Sierra's marketing manager, John Williams, offered a period explanation for the original game's fate in Sierra News Magazine (Fall 1990): Oil's Well "was born at the end of an era; 8-bit computers took a dive, and Oil's Well went with them." He called it the victim of bad timing, a great game that everyone who saw it loved but few had the chance to see: "it was the right game at the wrong time."[^ref-22]
+Sierra News Magazine (Fall 1990) offered a period explanation for the original game's fate. Its own narration said that Oil's Well was born at the end of an era, and that 8-bit computers took a dive and the game went with them; the magazine then quoted Sierra's marketing manager, John Williams, who called it the victim of bad timing: it was "a great game; everyone who saw it loved it. Unfortunately, few people had the opportunity to see it", and "the right game at the wrong time."[^ref-22]
 
 The GameFAQs entry for the 1990 game reproduces the game's description text, which opens "FOR A GOOD TIME PLAY THIS GAME! We're not being crude, Oil's Well is good clean fun! It's silly, it's absurd, it's mindless entertainment for your home computer," and promises a "jazzy, original soundtrack" and "eight levels of fast-paced arcade action."[^ref-2]
 
@@ -197,10 +199,6 @@ The GameFAQs entry for the 1990 game reproduces the game's description text, whi
 Oil's Well (1990) was included in the compilation **Action Five** released in 1992.[^ref-5] Software-dealer games price lists in COMPUTE! (July and October 1992) list "Action 5" as a bundle containing Silpheed, Thexder, FireHawk, Zeliard and Oil's Well.[^ref-26][^ref-27]
 
 The game is currently preserved and playable through the Internet Archive's DOS game collection, which hosts thousands of classic games through browser-based DOSBox emulation.[^ref-1]
-
-### Fan Projects
-
-An unofficial conversion of Oil's Well for the Commodore PET/CBM appeared in 2013.[^ref-5][^ref-8]
 
 ### Related Publications
 
@@ -247,7 +245,6 @@ The remake shows Sierra updating its back catalog in the same year its art staff
 [^ref-7]: [ClassicReload – Oil's Well](https://classicreload.com/oils-well.html) – gameplay description, platform information
 [^ref-8]: [MobyGames – Oil's Well (1983)](https://www.mobygames.com/game/1427/oils-well/) – original version info, review scores, technical specs
 [^ref-9]: [MyAbandonware – Oil's Well (1990)](https://www.myabandonware.com/game/oil-s-well-z1) – user reviews, technical issues, ratings
-[^ref-10]: [SquakeNet – Oil's Well Remake](https://www.squakenet.com/game/oil-s-well-remake/) – gameplay description, genre classification
 [^ref-11]: [MyAbandonware – Oil's Well (1984)](https://www.myabandonware.com/game/oil-s-well-2jg) – version comparisons, user reviews
 [^ref-12]: [Pixelated Arcade – Oil's Well (1990)](https://www.pixelatedarcade.com/games/oil-s-well-1990) – version numbers, technical specs, credits, Petromin and goblet description, level design
 [^ref-13]: [VOGONS Forum – Compatibility Testing](https://www.vogons.org/viewtopic.php?t=93423) – vintage hardware compatibility issues
@@ -258,10 +255,10 @@ The remake shows Sierra updating its back catalog in the same year its art staff
 [^ref-18]: [VGTimes.ru – System Requirements](https://vgtimes.ru/games/oils-well-1990/system-requirements/) – developer/publisher confirmation
 [^ref-21]: [The Sierra Chest – Oil's Well (VGA): Walkthrough](https://sierrachest.com/index.php?a=games&id=367&fld=walkthrough) – controllers, difficulty levels, drill bits, two-player mode, engine listed as unknown/unnamed
 [^ref-22]: [Sierra News Magazine, Vol. 3 No. 3 (Fall 1990) – Internet Archive](https://archive.org/details/Sierra_Vol_03_03_News_Magazine_1990_Fall) – Sierra's own customer magazine; Banana Development and Bananoid origin, 256 colors, Slater and the reward cartoons, Bill Davis, eight levels, October 1990 release, $34.95 order-list entry
-[^ref-23]: [Power Play 35 (February 1991) – Internet Archive](https://archive.org/details/Power.Play.N35.1991.02-kultpower) – German review of the MS-DOS version, "Öl im Getriebe" (PDF page 135); 33% score box read from the page image
+[^ref-23]: [Power Play 35 (February 1991) – Internet Archive](https://archive.org/details/Power.Play.N35.1991.02-kultpower) – German review of the MS-DOS version, "Öl im Getriebe" (PDF page 135)
 [^ref-24]: [MicroTimes Issue 76 (26 November 1990) – Internet Archive](https://archive.org/details/microtimesfallis00unse_13) – Sierra advertisement on p. 143 (ad text read from OCR)
-[^ref-25]: [Sierra InterAction, Vol. 4 No. 3 (Fall 1991) – Internet Archive](https://archive.org/details/Sierra_Vol_04_03_InterAction_1991_Fall) – Sierra's own customer magazine; order form (PDF page 70) lists Oil's Well MS-DOS at $34.95, prices effective 11/1/91 to 3/31/92
+[^ref-25]: [Sierra InterAction, Vol. 4 No. 3 (Fall 1991) – Internet Archive](https://archive.org/details/Sierra_Vol_04_03_InterAction_1991_Fall) – Sierra's own customer magazine; order form (PDF page 70) lists Oil's Well at $34.95, prices effective 11/1/91 to 3/31/92
 [^ref-26]: [COMPUTE! Magazine Issue 142 (July 1992) – Internet Archive](https://archive.org/details/1992-07-compute-magazine) – dealer price list entry for the Action 5 bundle (OCR; price not relied on)
 [^ref-27]: [COMPUTE! Magazine Issue 145 (October 1992) – Internet Archive](https://archive.org/details/1992-10-compute-magazine) – dealer price list entry for the Action 5 bundle (OCR; price not relied on)
-[^ref-28]: [PCompatibles Informatique 42 (September 1990) – Internet Archive](https://archive.org/details/pcompatibles-informatique-42-septembre-1990) – French news item on Sierra's new releases (printed p. 16): Banana Development, 256-color graphics
+[^ref-28]: [PCompatibles Informatique 42 (September 1990) – Internet Archive](https://archive.org/details/pcompatibles-informatique-42-septembre-1990) – French news item on Sierra's new releases: Banana Development, 256-color graphics
 [^ref-29]: [MobyGames – Oil's Well: Releases](https://www.mobygames.com/game/1416/oils-well/releases/) – lists a 1990 DOS release and a 1991 US re-release
