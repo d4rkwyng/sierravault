@@ -1,11 +1,11 @@
 ---
 title: "Engine Index"
 type: index
-last_updated: "2026-11-12"
+last_updated: "2026-12-06"
 ---
 # Engine Index
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 A listing of Sierra games organized by engine, with technical specifications and compatibility information. It is not exhaustive: some vault games are not listed yet, and games whose engine no source documents are grouped at the end. Use ScummVM for most adventure games, DOSBox for simulations and sports titles.
 
@@ -91,7 +91,7 @@ First SCI version, doubling AGI's resolution with sound card support.[^ref-7]
 | Resolution | 320×200 |
 | Colors | 16 (EGA) |
 | Interface | Enhanced text parser + mouse movement |
-| Audio | PC Speaker, AdLib, Roland MT-32, Game Blaster |
+| Audio | SCI as a whole supported a variety of sound hardware, including AdLib, Sound Blaster and Roland MT-32[^ref-7] |
 
 **Play with:** ScummVM (recommended), DOSBox
 
@@ -122,7 +122,6 @@ First VGA engine, with 256 colors and point-and-click interfaces. SCI1 games wer
 | Resolution | 320×200 |
 | Colors | 256 (VGA); 16 (EGA) versions too |
 | Interface | Point-and-click icon bar (QfG II kept the text parser)[^ref-26] |
-| Audio | AdLib, Sound Blaster, Roland MT-32 |
 | CD-ROM | Mixed-Up Mother Goose CD and King's Quest V CD were SCI1 releases[^ref-1] |
 
 **Play with:** ScummVM (recommended), DOSBox
@@ -154,7 +153,6 @@ Revised SCI1 with enhanced animation and sprite scaling; many SCI1.1 games also 
 | Resolution | 320×200 |
 | Colors | 256 (VGA) |
 | Interface | Point-and-click (refined) |
-| Audio | Sound Blaster |
 
 **Play with:** ScummVM (recommended), DOSBox
 
@@ -550,7 +548,7 @@ These games were listed under an engine above in earlier versions of this index,
 [^ref-2]: [ScummVM source – engines/agi/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/agi/detection_tables.h) – "Mickey's Space Adventure // Preagi game"; Troll's Tale and Winnie the Pooh in the Hundred Acre Wood (GAMEpre_P("winnie"…)) detected as Pre-AGI (GType_PreAGI) games
 [^ref-3]: [ScummVM source – engines/sci/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) – "Shivers 2 doesn't contain SCI scripts… classifies Shivers 2 as 'not SCI'"
 [^ref-4]: [ScummVM source – engines/dgds/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/dgds/detection_tables.h) – detection entries for Rise of the Dragon, Willy Beamish, Heart of China, Quarky & Quaysoo's Turbo Science and the Johnny Castaway screensaver
-[^ref-5]: [ScummVM – Compatibility list](https://www.scummvm.org/compatibility/) – checked 2026-10-16: agi:mickey, agi:troll; agi:winnie and adl:hires0–hires6, all "Good" (checked 2026-10-26); dgds:rise, dgds:china, dgds:beamish; Gob titles listed (no Inca, Inca II or Last Dynasty)
+[^ref-5]: [ScummVM – Compatibility list](https://www.scummvm.org/compatibility/) – agi:mickey, agi:troll; agi:winnie and adl:hires0–hires6, all "Good"; dgds:rise, dgds:china, dgds:beamish; Gob titles listed (no Inca, Inca II or Last Dynasty)
 [^ref-6]: [Wikipedia – Adventure Game Interpreter](https://en.wikipedia.org/wiki/Adventure_Game_Interpreter) – developed for King's Quest (1984) for the IBM PCjr; used "in 14 of their games between 1984 and 1989"; 160×200; KQ IV "Sierra released an AGI version of the game at the same time"
 [^ref-7]: [Wikipedia – Sierra Creative Interpreter](https://en.wikipedia.org/wiki/Sierra_Creative_Interpreter) – SCI0 1988 "320 × 200, 16-color EGA", text parser; SCI1 1990 256-color VGA; SCI1.1 1992 "enhanced animation and sprite scaling"; SCI2 1993 640×480 SVGA, 256 colors; SCI3 1996 "native Windows 95 support"; latest release 1996
 [^ref-8]: [Next Generation #30 (June 1997), Internet Archive scan](https://archive.org/details/NextGeneration30Jun1997) – King's Quest: Mask of Eternity feature: "ThreeSpace is the 3D engine that Dynamix, a Sierra subsidiary, contributed to the project"
