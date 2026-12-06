@@ -10,14 +10,14 @@ series: Lords of the Realm
 engine: Full 3D engine
 protagonist: Medieval Lord (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 description: '**Lords of the Realm III** is a 2004 medieval real-time strategy game developed by Impressions Games and published by Sierra Entertainment, the third entry in the series and the last game Impressions made.'
 tags: [2000s, lords-of-the-realm, sierra, strategy]
 composer: [Henry Beckett]
 ---
 # Lords of the Realm III
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -71,7 +71,7 @@ Castle building and siege are central: the product description lists "castle bui
 |-------------|-------|-------|
 | GameSpot | 8.4/10 | "One of the freshest, most satisfying games produced by Impressions in years"[^ref-11] |
 | IGN | 6.4/10 | Called it "best understood as an arcade-like answer to Activision's Medieval Total War"[^ref-18] |
-| Metacritic | 65/100 | Aggregate score indicating "mixed reviews"[^ref-2][^ref-15] |
+| Metacritic | 65/100 | Aggregate score labelled "Mixed or Average"[^ref-15] |
 | GameSpy | 3/5 (75 on Metacritic) | "Doesn't look like a budget game ... but at times it certainly plays like one"[^ref-28][^ref-2][^ref-15] |
 | Computer Games Magazine | 70/100 | Praised innovative genre blending despite manual issues[^ref-15] |
 | PC Gamer (US) | 66/100 | Expressed disappointment given series heritage[^ref-15] |
@@ -111,7 +111,7 @@ Audio uses the Miles Sound System[^ref-4]. An update patch (version 1.01; Worthp
 
 ## Legacy
 
-Lords of the Realm III was the final game produced by Impressions Games; Vivendi Universal Games closed the studio in April 2004, about a month after the game's release[^ref-2][^ref-19].
+Lords of the Realm III was the final game produced by Impressions Games; Vivendi Universal Games closed the studio in spring 2004: MobyGames gives April 2004[^ref-19], while CNN/Money reported on June 21, 2004 that Impressions had been "closed last month"[^ref-33].
 
 It is also the last game in the Lords of the Realm series. Computer Gaming World summed it up as "A clumsy, series-ending combo of real-time and strategy"[^ref-31][^ref-32][^ref-29]. The series was later sold to Rebellion Developments[^ref-19], which now publishes the game on Steam[^ref-26]; it is also sold on GOG[^ref-8]. GOG added a Mac version in 2013[^ref-7][^ref-8], though that build is 32-bit only and will not work on macOS 10.15 and up[^ref-8].
 
@@ -158,3 +158,4 @@ It is also the last game in the Lords of the Realm series. Computer Gaming World
 [^ref-30]: [GameSpot - Lords of the Realm III announced](https://www.gamespot.com/articles/lords-of-the-realm-iii-announced/1100-2817681/) – Trey Walker, October 12, 2001: announcement, new real-time 3D engine, late-2002 target
 [^ref-31]: [Computer Gaming World #240, July 2004 (Wayback PDF)](https://web.archive.org/web/20130510022448/http://www.cgwmuseum.org/galleries/issues/cgw_240.pdf) – p. 72: Tom Chick's review, one star of five, verdict quote
 [^ref-32]: [Computer Gaming World #240, July 2004 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_240) – p. 72: Tom Chick's review; verdict quote and publisher line (Vivendi Universal)
+[^ref-33]: [CNN/Money – VU Games job cuts, June 21, 2004 (Wayback Machine)](https://web.archive.org/web/20041204223605/http://money.cnn.com/2004/06/21/technology/vugames/index.htm) – Papyrus and Impressions "closed last month"
