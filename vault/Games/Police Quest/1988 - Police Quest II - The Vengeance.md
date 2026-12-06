@@ -10,7 +10,7 @@ series: Police Quest
 engine: SCI0
 protagonist: Sonny Bonds
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [Mark Seibert]
 description: 'Police Quest II: The Vengeance is a 1988 Sierra On-Line adventure game
   designed by Jim Walls and the direct sequel to Police Quest: In Pursuit of the Death
@@ -19,7 +19,7 @@ tags: [1980s, adventure, police-quest, sci, sierra]
 ---
 # Police Quest II: The Vengeance
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -247,10 +247,8 @@ Adventure Gamers called it "the best game of its series,"[^ref-3] and Hardcore G
 - [GOG.com – Police Quest Collection](https://www.gog.com/en/game/police_quest_collection) - Digital collection including Police Quest II
 - [Steam – Police Quest Collection](https://store.steampowered.com/app/494740/) - Digital collection including Police Quest II
 
-**Manuals**
-- [Internet Archive](https://archive.org/details/Police_Quest_2_Manual_JAP) - Japanese PC-98 manual
-
 **Manuals & Extras**
+- [Internet Archive](https://archive.org/details/Police_Quest_2_Manual_JAP) - Japanese PC-98 manual
 - [MOCAGH – Police Quest 2 Manual](https://www.mocagh.org/sierra/pq2-manual.pdf)
 - [Quest Studios – Digital Soundtrack](https://www.midimusicadventures.com/queststudios/digital-soundtracks/pq2/) ([Wayback copy](http://web.archive.org/web/20260828061620/https://www.midimusicadventures.com/queststudios/digital-soundtracks/pq2/))
 
@@ -267,7 +265,7 @@ Adventure Gamers called it "the best game of its series,"[^ref-3] and Hardcore G
 [^ref-1]: [Wikipedia – Police Quest II: The Vengeance](https://en.wikipedia.org/wiki/Police_Quest_II:_The_Vengeance) – release dates, platforms, artists, composer, sales data, reviews (incl. CGW #56 Chaut quote), plot finale, development history, Japanese version details
 [^ref-3]: [Adventure Gamers – Police Quest 2: The Vengeance](https://web.archive.org/web/20250609145841/https://adventuregamers.com/article/police_quest_2_the_vengeance) – retrospective review, SCI engine details, Easter eggs, Jim Walls typing ability
 [^ref-6]: [MobyGames – Police Quest 2: The Vengeance](https://www.mobygames.com/game/147/police-quest-2-the-vengeance/) – credits, ratings, platforms, Easter eggs, official description
-[^ref-8]: [IGN – Police Quest 2: The Vengeance](https://www.ign.com/games/police-quest-2-the-vengeance) – user rating, game description
+[^ref-8]: [IGN – Police Quest 2: The Vengeance](https://www.ign.com/games/police-quest-2-the-vengeance) – game description
 [^ref-9]: [TV Tropes – Police Quest 2: The Vengeance](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/PoliceQuest2TheVengeance) – Easter eggs, Japanese version details, in-game quotes
 [^ref-11]: My Abandonware – Police Quest 2 *(download link removed: the game is sold commercially)* – user reviews, technical details, release versions
 [^ref-12]: [WalkthroughKing – Police Quest 2](https://www.walkthroughking.com/text/policequest2.aspx) – plot summary, game description
