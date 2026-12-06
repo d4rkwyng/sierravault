@@ -10,7 +10,7 @@ series: Transylvania
 engine: COMPREHEND
 protagonist: The Hero of Transylvania
 sierra_lineage: Third-Party Published
-last_updated: '2026-11-18'
+last_updated: '2026-12-06'
 description: 'The Crimson Crown (Transylvania II), Antonio Antiochia''s 1985 illustrated
   text adventure for Polarware and the sequel to Transylvania, with an IBM PC port
   by Dynamix.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, sierra, transylvania]
 ---
 # The Crimson Crown
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ The Crimson Crown, also known as *Transylvania II: The Crimson Crown* and *Furth
 
 The game renders the current location as a picture, which Giant Bomb says gives the player "a sense of presence" that the more common text adventures of the era lacked.[^ref-4] The player sets out to defeat a magical vampire with the help of Princess Sabrina, now a fledgling magician, and Prince Erik, the heir to the throne.[^ref-5] Giant Bomb calls the game "unique among graphical text adventures of the era, in that companions interact with, and accompany the player."[^ref-4]
 
-The game was later released as freeware.[^ref-13] Wikipedia says the rights to the old Penguin Software and Polarware titles were bought back after Merit Software acquired Polarware in 1988.[^ref-24]
+The Graphics Magician archive site, which hosts the old Penguin and Polarware programs, states that their copyrights are held by Mark Pelczarski, except that Antonio Antiochia holds copyright to the game portions of Transylvania, Crimson Crown and Transylvania III.[^ref-31] Wikipedia says the rights to the old Penguin Software and Polarware titles were bought back after Merit Software acquired Polarware in 1988.[^ref-24]
 
 > [!info]- Game Info
 > **Developer:** Polarware[^ref-1]
@@ -57,7 +57,7 @@ Input is by keyboard.[^ref-1] The COMPREHEND engine handles the parser. Giant Bo
 
 ### Structure and Progression
 
-The game is split into two parts, and the Digital Antiquarian calls it effectively two adventure games, one on each side of its disk, with a bottleneck at the midpoint where the player loses their inventory and is moved to an entirely new area.[^ref-27] The first half takes place in much the same world as the first *Transylvania*.[^ref-7][^ref-10] One retrospective reviewer estimated that there are no more than 30 screens in the game.[^ref-15] Most of the gameplay is item collection and backtracking.[^ref-16] Players have to say which character should perform an action, because Princess Sabrina and Prince Erik have abilities the hero lacks.[^ref-16]
+The game is split into two parts, and the Digital Antiquarian calls it effectively two adventure games, one on each side of its disk, with a bottleneck at the midpoint where the player loses their inventory and is moved to an entirely new area.[^ref-27] The first half takes place in much the same world as the first *Transylvania*.[^ref-7][^ref-10] One retrospective reviewer estimated that there are there are no more than 30 screens in either Transylvania or The Crimson Crown.[^ref-15] Most of the gameplay is item collection and backtracking.[^ref-16] Players have to say which character should perform an action, because Princess Sabrina and Prince Erik have abilities the hero lacks.[^ref-16]
 
 The main goal is to reach and defeat the Vampire Lord Drakul before he unlocks the secrets of the Crimson Crown.[^ref-1] Players must:
 
@@ -77,7 +77,9 @@ The copy protection is part of the gameplay. A Gryphon tells the player to answe
 
 *Page 6* (issue 20, March/April 1986) reviewed the Atari ST version, priced at £39.95 and requiring a colour monitor. The reviewer called it "an interesting adventure but it is not in the class of Infocom" and noted that the mouse is used for movement, loading, saving and quitting. The graphics were "good, but no better than on an 8-bit system" and "hardly live up to the box description of 'beautifully detailed'". The review concluded: "Definitely one for Adventure addicts but Graphics freaks should wait awhile."[^ref-28]
 
-Period scans also show the game on sale. A Polarware advertisement in *Antic* (May 1986) promoted The Crimson Crown among its "Interactive Novels" that "bring your journey to life with stunning graphics," and a mail-order discounter in the same issue listed "Crimson Crown 520ST" for the Atari ST at $25.[^ref-25]
+*Antic*'s April 1986 "ST Product News" reviewed the Atari ST version at $34.95 alongside Transylvania. Mike Fleischmann rated The Crimson Crown "definitely harder" than Transylvania, "especially if you have trouble with riddles," and found its screens "somewhat superior". He wrote that the Comprehend parser "has a vocabulary of over 1,000 words" and understood what he wanted "about 80 percent of the time".[^ref-32]
+
+Period scans also show the game on sale. A Polarware advertisement in *Antic* (May 1986) promoted The Crimson Crown among its "Interactive Novels", advertising their "stunning graphics", and a mail-order discounter in the same issue listed "Crimson Crown 520ST" for the Atari ST at $25.[^ref-25]
 
 ### Modern Assessment
 
@@ -87,7 +89,7 @@ DOSGames.com gives the game a site rating of 3.5 out of 5.[^ref-13] GameFAQs use
 
 **Aggregate Scores:**
 - **MobyGames:** 7.0/10 Moby Score from 37 player ratings; critic average 73% from 2 ratings[^ref-1]
-- **MyAbandonware (users):** 4.33/5 from 12 votes[^ref-12]
+- **MyAbandonware (users):** 4.38/5 from 13 votes (December 2026)[^ref-12]
 - **Gamepressure (users):** 4.8/10 from 5 ratings[^ref-8]
 - **DOSGames.com (site rating):** 3.5/5[^ref-13]
 
@@ -208,7 +210,7 @@ As of November 2026 the game has no digital storefront listing. GOG does not sel
 [^ref-10]: [GameFAQs – Walkthrough](https://gamefaqs.gamespot.com/appleii/976646-the-crimson-crown/faqs/59450) – version differences, frog transformation, story quotes, Part 2 disk prompt
 [^ref-11]: [Gaming After 40 – Adventure of the Week](http://gamingafter40.blogspot.com/2014/01/adventure-of-week-crimson-crown-1985.html) – copy-protection parchment, vector-and-fill graphics, mixed-case text, Erik quote, Kadash sword
 [^ref-12]: [MyAbandonware – The Crimson Crown](https://www.myabandonware.com/game/the-crimson-crown-9b) – HOTUD review text, MyAbandonware user rating, DOS download size
-[^ref-13]: [DOSGames.com – The Crimson Crown](https://dosgames.com/game/crimson-crown-the/) – site rating, review description, freeware status, resolution
+[^ref-13]: [DOSGames.com – The Crimson Crown](https://dosgames.com/game/crimson-crown-the/) – site rating, review description, resolution
 [^ref-15]: [Daemon Master – Retro PC Review](https://daemonmaster.wordpress.com/2022/11/01/retro-pc-review-transylvania-the-crimson-crown/) – Gryphon copy protection, screen-count estimate
 [^ref-16]: [Alex Bevilacqua – The Crimson Crown Review](https://alexbevi.com/blog/2023/02/15/the-crimson-crown-further-adventures-in-transylvania/) – rating, gameplay criticism, character commands, Atari ST save slots
 [^ref-17]: [MobyGames Screenshots – PC-88](https://www.mobygames.com/game/86/the-crimson-crown/screenshots/pc88/507354/) – Gryphon riddle screenshot
@@ -225,3 +227,5 @@ As of November 2026 the game has no digital storefront listing. GOG does not sel
 [^ref-29]: [ScummVM Compatibility – The Crimson Crown: Further Adventures in Transylvania](https://scummvm.org/compatibility/DEV/glk:crimsoncrown/) – ID glk:crimsoncrown, support level "Good", DOS, animations note
 [^ref-26]: [MechWarrior manual (Activision/Dynamix, 1989)](https://archive.org/details/Mechwarrior) – "The Developers of MECHWARRIOR": Paul Bowman's previous Dynamix projects include "Crimson Crown"
 [^ref-30]: [The Digital Antiquarian – The Magnificent Penguin Hangs Up His Tuxedo](https://www.filfre.net/2014/09/the-magnificient-penguin-hangs-up-his-tuxedo/) – Jimmy Maher, September 12, 2014: Penguin Software began introducing the Polarware name as 1985 drew to a close; final agreement severing the Penguin name signed in 1986
+[^ref-31]: [Graphics Magician – Polarware archive](http://graphicsmagician.com/polarware/archive.htm) – copyright holders of the archived Penguin/Polarware programs
+[^ref-32]: [Antic, April 1986 – "ST Product News" (AtariMagazines.com)](https://www.atarimagazines.com/v4n12/STProductNews.php) – Mike Fleischmann on Transylvania and Crimson Crown for the Atari ST
