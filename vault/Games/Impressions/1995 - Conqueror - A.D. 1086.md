@@ -10,7 +10,7 @@ series: Standalone
 engine: Proprietary (DOS)
 protagonist: Player-created Knight
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [David Milner]
 description: 'Conqueror: A.D. 1086 is an ambitious hybrid strategy, role-playing,
   and action game released in 1995, developed by Software Sorcery and published by
@@ -19,7 +19,7 @@ tags: [1990s, rpg, sierra, standalone, strategy]
 ---
 # Conqueror: A.D. 1086
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -42,7 +42,7 @@ The game distinguished itself through its multi-genre approach, combining strate
 
 ## Story Summary
 
-The game is set in 1086, twenty years after William the Conqueror captured England in 1066[^ref-8]. *Computer Gaming World* describes play opening in March 1086 with the player as "a young lord assigned to a piddling castle"[^ref-23]. The narrative framework allows for significant player agency in determining their character's path through the turbulent political landscape of Norman England.
+The game is set in 1086, twenty years after William the Conqueror captured England in 1066[^ref-8]. *Computer Gaming World* explained that the game "is named for the year prior to William the Conqueror's death in which he ordered an elaborate survey of his conquered realm", the survey recorded in the Domesday Book[^ref-24]. *Computer Gaming World* describes play opening in March 1086 with the player as "a young lord assigned to a piddling castle"[^ref-23]. The narrative framework allows for significant player agency in determining their character's path through the turbulent political landscape of Norman England.
 
 Players face the fundamental choice of how to rise to power within this medieval world[^ref-9]. One path involves forming a powerful army, conquering neighboring fiefs, and eventually marching on London to challenge and overthrow William the Conqueror himself, seizing the crown of England[^ref-4][^ref-26]. This path requires building up the fief's economy and army to a force capable of defeating the established monarch[^ref-26].
 
@@ -99,7 +99,6 @@ One GameFAQs guide author wrote that "Despite the various flaws of the game, it 
 
 **Aggregate Scores:**
 - **MobyGames:** 65% critic average (14 ratings); players 2.5/5 (6 ratings), as of 28 November 2025[^ref-32]
-- **Giant Bomb:** 4.0 Stars (user reviews)[^ref-15]
 - **GameFAQs:** "Good" (14 user ratings), estimated 42 hours gameplay length[^ref-4]
 
 ## Development
@@ -160,7 +159,7 @@ The real-time first-person combat system allowed players to engage in melee comb
 
 ### Technical Issues
 
-Several notable bugs and balance issues affected gameplay[^ref-3]. 336GameReviews found castle combat "wildly unbalanced in your favor once you get a good weapon"[^ref-3]. MobyGames' trivia describes a related flaw: if a single knight was left behind to guard a territory, an invading army triggered first-person combat, and "As long as you were good enough to win in this mode, one could repel even the largest of armies from invading your lands"[^ref-1]. Players could therefore "literally traipse around England conquering all in your path with a huge, lumbering army without having to worry about securing your castles"[^ref-1].
+Reviewers noted several balance and design issues[^ref-3]. 336GameReviews found castle combat "wildly unbalanced in your favor once you get a good weapon"[^ref-3]. MobyGames' trivia describes a related flaw: if a single knight was left behind to guard a territory, an invading army triggered first-person combat, and "As long as you were good enough to win in this mode, one could repel even the largest of armies from invading your lands"[^ref-1]. Players could therefore "literally traipse around England conquering all in your path with a huge, lumbering army without having to worry about securing your castles"[^ref-1].
 
 The soldiers accompanying the player into castles ignore orders after around eight seconds, and in field battles the AI "really does not listen to you"[^ref-3]. Many buildings in the castle-building system lacked descriptions and served no functional purpose[^ref-3]. The castle layout created by players had no effect during actual invasion sequences[^ref-3]. The game notably lacks an inventory system despite its RPG elements[^ref-3], and no pause button is available during gameplay[^ref-12].
 
@@ -274,7 +273,7 @@ Conqueror has maintained a fan following. The 2017 digital re-release drew long-
 [^ref-9]: [NeverDieMedia – Product Listing](https://www.neverdiemedia.com/products/conqueror-a-d-1086-w-manual) – gameplay sections, combat descriptions
 [^ref-12]: [GameFAQs – Fan Guide by mikel123456](https://gamefaqs.gamespot.com/pc/574792-conqueror-1086-ad/faqs/66730) – character attributes, DOSBox settings, pricing, gameplay length, fan assessment
 [^ref-14]: [IGN – Conqueror 1086 A.D. Cheats](https://www.ign.com/wikis/pc-cheats/Conqueror_1086_A.D._Cheats) – jousting exploit, life after death exploit
-[^ref-15]: [Giant Bomb – Conqueror: A.D. 1086](https://www.giantbomb.com/conqueror-ad-1086/3030-7086/) – user ratings, victory conditions, basic game description
+[^ref-15]: [Giant Bomb – Conqueror: A.D. 1086](https://www.giantbomb.com/conqueror-ad-1086/3030-7086/) – victory conditions, basic game description
 [^ref-16]: [MobyGames – Covers/Releases](https://www.mobygames.com/game/4658/conqueror-ad-1086/covers/) – regional releases, packaging formats
 [^ref-18]: [IMDB – Conqueror: A.D. 1086](https://www.imdb.com/title/tt0427090/) – voice cast listing
 [^ref-20]: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/details/85600-conqueror-ad-1086) – ESRB rating, gameplay description, genre
