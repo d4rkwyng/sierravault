@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["The Incredible Machine", "Rise of the Dragon", "The Adventures of Willy Beamish", "3-D Ultra Pinball", "Starsiege: Tribes"]
 companies: ["Dynamix", "Jeff Tunnell Productions", "Monster Studios", "GarageGames", "PushButton Labs", "Playdom", "Spotkin", "Monster Ideas"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 ---
 # Jeff Tunnell
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -66,7 +66,7 @@ GarageGames built "a large and vibrant development community of over 30,000 memb
 
 Sources date PushButton Labs differently. Wikipedia says Tunnell founded it in 2009 with former partners from GarageGames and Dynamix, and that it led development on Playdom's Social City (2010), which reached more than 10 million monthly active users.[^ref-2] MobyGames' biography says he left GarageGames on June 2, 2008, and that "his new startup Push Button Labs was announced" on November 5, 2008.[^ref-8] Tunnell joined Playdom in 2010.[^ref-17] Disney published The Incredible Machine for iOS in 2011. TouchArcade wrote that its roughly 75 puzzles were "designed, in part, by Jeff Tunnel".[^ref-17][^ref-18] According to Wikipedia, Disney acquired PushButton Labs' IP in 2011.[^ref-2]
 
-Wikipedia says Tunnell founded Spotkin in 2012.[^ref-2] Its Contraption Maker came out on Steam on July 7, 2014.[^ref-25] On March 22, 2017, Tunnell announced his retirement from game development, citing market saturation as a deciding factor. In the same post he wrote that "Kevin Ryan's Top Meadow company will be officially taking over Contraption Maker, and Spotkin will go away."[^ref-9] Steam now lists Kevin Ryan as the game's developer and Top Meadow as its publisher.[^ref-25] In June 2020 he announced his return to game making with a new company, Monster Ideas, Inc.[^ref-10]
+Wikipedia says Tunnell founded Spotkin in 2012.[^ref-2] Its Contraption Maker came out on Steam on July 7, 2014.[^ref-25] On March 22, 2017, Tunnell announced his retirement from game development, writing that "this past round of consolidation of platforms into app stores and literally millions of games coming to market caught me flat footed". In the same post he wrote that "Kevin Ryan's Top Meadow company will be officially taking over Contraption Maker, and Spotkin will go away."[^ref-9] Steam now lists Kevin Ryan as the game's developer and Top Meadow as its publisher.[^ref-25] In June 2020 he announced his return to game making with a new company, Monster Ideas, Inc.[^ref-10]
 
 Tunnell's own website, last updated November 7, 2026, names PlayWorlds as his current project: "Today we are building PlayWorlds, a web based, much expanded version of TIM." The site describes it as a 2D physics sandbox in which young makers build contraptions and invent worlds, with an AI companion named Fidget, and labels the image shown "pre, pre, pre-production".[^ref-31]
 
@@ -156,6 +156,7 @@ Special Thanks only (not production roles): Take a Break! Crosswords (1992), [[1
 
 - **1996** — [[1996 - 3-D Ultra Pinball - Creep Night|3-D Ultra Pinball: Creep Night]] — Role: Executive Producer
 - **1996** — [[1996 - Hunter Hunted|Hunter Hunted]] — Role: Executive Producer
+- **1996** — [[1996 - CyberGladiators|CyberGladiators]] — Role: Executive Producer[^ref-34]
 - **1997** — [[1997 - 3-D Ultra MiniGolf|3-D Ultra MiniGolf]] — Role: Co-Designer, Executive Producer
 - **1997** — [[1997 - 3-D Ultra Pinball - The Lost Continent|3-D Ultra Pinball: The Lost Continent]] — Role: Executive Producer[^ref-26]
 - **1998** — [[1997 - Driver's Education '98|Driver's Education '98]] — Role: Executive Producer (vault page)
@@ -163,7 +164,7 @@ Special Thanks only (not production roles): Take a Break! Crosswords (1992), [[1
 - **1998** — [[1998 - 3-D Ultra NASCAR Pinball|3-D Ultra NASCAR Pinball]] — Role: Executive Producer
 - **1998** — [[1998 - Starsiege - Tribes|Starsiege: Tribes]] — Role: Executive Producer
 - **1999** — [[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball: Power]] — Role: Executive Producer
-- 1999 — 3-D Ultra Radio Control Racers — Executive Producer
+- **1999** — [[1999 - 3-D Ultra Radio Control Racers|3-D Ultra Radio Control Racers]] — Role: Executive Producer
 - **1999** — [[1999 - Starsiege|Starsiege]] — Role: Executive Producer
 - **2000** — [[2000 - Return of The Incredible Machine - Contraptions|Return of The Incredible Machine: Contraptions]] — Role: Original Concept, Additional Design
 - **2001** — [[2001 - The Incredible Machine - Even More Contraptions|The Incredible Machine: Even More Contraptions]] — Role: Additional Design
@@ -190,11 +191,11 @@ Special Thanks only (not production roles): Take a Break! Crosswords (1992), [[1
 [^ref-14]: [Google Patents - US5577185A, Computerized puzzle gaming method and apparatus](https://patents.google.com/patent/US5577185A/en) — Inventors Jeffrey A. Tunnell and Christopher M. Cole; assignee Dynamix; filed 1994-11-10, granted 1996-11-19
 [^ref-15]: [MobyGames - The Incredible Machine 2 / 3.0 credits (Windows, 1995)](https://web.archive.org/web/20201026195141/https://www.mobygames.com/game/windows/incredible-machine-2/credits) — Wayback, October 2020: Windows credits list Producer Ken Embery and "Executive Producer Jeffrey Tunnell"
 [^ref-16]: [MobyGames - The Incredible Toon Machine credits (Windows)](https://web.archive.org/web/20090331013638/http://www.mobygames.com:80/game/windows/incredible-toon-machine/credits) — Wayback, March 2009: "Executive Producer Jeffrey Tunnell"; Original Designers; Puzzlomaniacs
-[^ref-17]: [TouchArcade - 'The Incredible Machine' Gets A Heavy Dose of Retro](https://toucharcade.com/2011/07/05/the-incredible-machine-gets-a-heavy-dose-of-retro/) — Brad Nicholson, July 5, 2011: puzzles "designed, in part, by Jeff Tunnel"; joined Playdom in 2010
+[^ref-17]: [TouchArcade - 'The Incredible Machine' Gets A Heavy Dose of Retro (Wayback)](https://web.archive.org/web/20240915075639/https://toucharcade.com/2011/07/05/the-incredible-machine-gets-a-heavy-dose-of-retro/) — Brad Nicholson, July 5, 2011: puzzles "designed, in part, by Jeff Tunnel"; joined Playdom in 2010
 [^ref-18]: [Engadget (TUAW) - Daily iOS App: The Incredible Machine](https://www.engadget.com/2011-06-10-tuaws-daily-iphone-app-the-incredible-machine.html) — June 10, 2011: Tunnell at Playdom; Disney publishing (calls him a "programmer"; not used for his role)
 [^ref-20]: [MobyGames - Trophy Bass credits (Windows 3.x)](https://web.archive.org/web/20210614074204/https://www.mobygames.com/game/win3x/trophy-bass/credits) — Wayback, June 2021: "Executive Producer Jeffrey Tunnell"; Producer and Designer Randy Dersham
 [^ref-19]: [The Digital Antiquarian - The Incredible Machine](https://www.filfre.net/2018/06/the-incredible-machine/) — Jimmy Maher, June 2018: JTP founded early 1992; machine-construction-set idea; Kevin Ryan's engine
-[^ref-21]: [Talkin'Games - Damon Slye, Chapter I](https://talkingames.com/damon-slye-chapter-i/) — Slye interview: "Jeff owned a computer store in Eugene called Computertutor and it was one of the first software-only stores"
+[^ref-21]: [Talkin'Games - Damon Slye, Chapter I](https://web.archive.org/web/20220524162409/https://talkingames.com/damon-slye-chapter-i/) — Slye interview: "Jeff owned a computer store in Eugene called Computertutor and it was one of the first software-only stores"
 [^ref-22]: [Sierra News Magazine, Vol. 3 No. 2, Summer 1990, pp. 43–44](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990) — "founded as Dynamix Software Development in 1984 by Jeff Tunnell, owner of a Eugene software store"; 3Space licensed mid-1989; March 27, 1990 announcement
 [^ref-23]: [InterAction Magazine, Vol. V No. 2, Summer 1992, p. 32](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) — Jerry Luttrell, "Are you ready to get Tunnell vision?": "new office only a few blocks from Dynamix's main headquarters"
 [^ref-24]: [Game Developer - GarageGames CEO Talks IAC Deal](https://www.gamedeveloper.com/game-platforms/garagegames-ceo-talks-iac-deal) — Leigh Alexander, September 18, 2007: "Barry Diller's IAC has acquired a majority stake in GarageGames"
@@ -207,3 +208,4 @@ Special Thanks only (not production roles): Take a Break! Crosswords (1992), [[1
 [^ref-31]: [Jeff Tunnell - official website](https://jefftunnell.com/) — "Last updated November 7, 2026": "Today we are building PlayWorlds, a web based, much expanded version of TIM"; PlayWorlds as current build, AI companion Fidget
 [^ref-32]: [MobyGames - Dynamix, Inc. (Wayback, June 2023)](https://web.archive.org/web/20230606025610/https://www.mobygames.com/company/42/dynamix-inc/) — "expanding from around 30 people to more than 100 in 1993"
 [^ref-33]: [Wikipedia - Dynamix](https://en.wikipedia.org/wiki/Dynamix) — Studio "closed by Sierra On-Line on August 14, 2001, as part of Sierra's restructuring under Vivendi Universal Interactive Publishing"
+[^ref-34]: [MobyGames - CyberGladiators credits](https://www.mobygames.com/game/2858/cybergladiators/credits/) — "Executive Producer: Jeffrey Tunnell"
