@@ -7,18 +7,18 @@ first_release: 1989
 last_release: 2016
 total_games: 50
 genre: "Card Games, Casino, Board Games, Puzzle"
-last_updated: "2026-11-12"
+last_updated: "2026-12-06"
 ---
 
 # Hoyle Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
 *Hoyle's Official Book of Games* (later *Hoyle Classic*, *Hoyle Card Games* or simply the Hoyle series) is a series of computer games released from 1989 to 2016, initially developed and published by Sierra On-Line. It focuses on playing cards, but has also included board games, puzzles, dice and dominoes.[^ref-1] The series is named after the 18th-century card expert Edmond Hoyle, author of *A Short Treatise on the Game of Whist* (1742),[^ref-2] and some titles also used trademarks and designs from the Hoyle brand of playing cards under licence from Brown & Bigelow.[^ref-1]
 
-The original concept was submitted to Ken Williams by [[Warren Schwader]], On-Line Systems' first hired programmer, who had returned to Sierra in March 1988 to work with its new SCI language.[^ref-1][^ref-3] Schwader designed and programmed Volume 1 (1989) and Volume 2 (1990), led programming on Volume 3 (1991), and designed *Hoyle Classic Card Games* (1993), which Sierra Chest and Wikipedia number as Hoyle 4.[^ref-1][^ref-4][^ref-7] Early games had volume numbers and included humorous computer opponents drawn from other Sierra series.[^ref-1]
+The original concept was submitted to Ken Williams by [[Warren Schwader]], one of On-Line Systems' first programmers, who had returned to Sierra in March 1988 to work with its new SCI language.[^ref-1][^ref-3] Schwader designed and programmed Volume 1 (1989) and Volume 2 (1990), led programming on Volume 3 (1991), and designed *Hoyle Classic Card Games* (1993), which Sierra Chest and Wikipedia number as Hoyle 4.[^ref-1][^ref-4][^ref-7] Early games had volume numbers and included humorous computer opponents drawn from other Sierra series.[^ref-1]
 
 By the mid-1990s new versions were published yearly, with some variants for particular types of games, and the series spawned the *Hoyle Casino* spin-off in 1996.[^ref-1][^ref-17] In December 2004 VU Games assigned the Hoyle games licence to Encore, which published the series from 2005 to 2016.[^ref-18][^ref-1]
 
@@ -109,7 +109,7 @@ After the 1996 sale of [[Sierra On-Line]] (see [[Corporate Lineage]]) the series
 
 ## Playing Today
 
-*Hoyle Official Card Games* (Webfoot Games, published by Viva Media; Steam app 397420, released November 18, 2015) and *Hoyle Official Casino Games* (Encore; Steam app 532950, released October 14, 2016) are both unlisted on the Steam store at the publisher's request. The 2015 page describes a collection of "over 70 new and classic card games".[^ref-29][^ref-13]
+*Hoyle Official Card Games* (Webfoot Games, published by Viva Media; Steam app 397420, released November 18, 2015) and *Hoyle Official Casino Games* (Encore; Steam app 532950, released October 14, 2016) are both unlisted on the Steam store at the publisher's request. The 2015 page describes a collection of "over 70 new and classic card games".[^ref-29][^ref-13] The Encore re-releases of 2019 and 2020 (Encore Card Games Collection, Encore Casino Games Collection, and the Encore Classic card, casino, and puzzle and board game collections) remain on sale on Steam.[^ref-30][^ref-31][^ref-32][^ref-33][^ref-34]
 
 ## Technical Evolution
 
