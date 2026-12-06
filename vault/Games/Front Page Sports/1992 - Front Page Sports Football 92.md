@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: null
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-13'
+last_updated: '2026-12-06'
 description: 'Front Page Sports: Football (often referred to as Front Page Sports
   Football 92 or simply FPS Football) was the inaugural entry in Dynamix''s Front
   Page Sports football series, released for DOS in 1992.'
@@ -18,7 +18,7 @@ tags: [1990s, dynamix, front-page-sports, sierra]
 ---
 # Front Page Sports: Football
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ The game did not include a player editor, but the community produced shareware u
 
 ### Contemporary Reviews
 
-Computer Gaming World's October 1993 issue (#111) announced: "The winner of 1993 Sports Game of the Year is: Front Page Sports: Football (Dynamix), Patrick Cook, designer. This football game literally brought an extra dimension to the look of computer football games and extra depth to such games with the ability to design and implement custom plays."[^ref-28][^ref-25] In February 2026 MobyGames listed a critics' average of 78% from 7 ratings[^ref-32]; as of October 2026 its Moby Score is 7.7[^ref-25].
+Computer Gaming World's October 1993 issue (#111) announced: "The winner of 1993 Sports Game of the Year is: Front Page Sports: Football (Dynamix), Patrick Cook, designer. This football game literally brought an extra dimension to the look of computer football games and extra depth to such games with the ability to design and implement custom plays."[^ref-28][^ref-37] As of December 2026 MobyGames lists a critics' average of 80% from 9 ratings and a Moby Score of 7.7[^ref-25].
 
 Computer Gaming World's March 1993 issue (#104) reviewed it alongside two other football games. Wallace Poulter wrote that it "represents the first foray into sports by the Dynamix, part of the Sierra stable. A better debut would be harder to imagine," and called the play editor "the real breakthrough," since "both offensive and defensive plays can be crafted"[^ref-33]. He also listed problems: "With a 386/33 and 2 megs of RAM, the animation speed was slow," the program "takes forever to simulate a single game and simulating an entire weekly schedule is terribly slow," and the 120-page manual "could actually use more information and more diagrams." He concluded that with some fine tuning it "will be a contender for best Sports game on the market"[^ref-33].
 
@@ -93,8 +93,8 @@ The series' reputation grew with its sequels. Computer Gaming World named the 19
 Retrospective attention has mostly focused on the later Football Pro editions rather than the 1992 original. On VOGONS, in a thread about Front Page Sports Football Pro '96, one user called it "the BEST American Football Sim ever"[^ref-9], and a MyAbandonware user wrote of Football Pro '96, "This was the greatest game I ever had"[^ref-10].
 
 **Aggregate Scores:**
-- **MobyGames (Critics):** 78% (7 ratings), as of February 2026[^ref-32]
-- **MobyGames (Moby Score):** 7.7, as of October 2026[^ref-25]
+- **MobyGames (Critics):** 80% (9 ratings), as of December 2026[^ref-25]
+- **MobyGames (Moby Score):** 7.7, as of December 2026[^ref-25]
 
 ## Development
 
@@ -149,7 +149,8 @@ The series was re-released and updated annually. Later editions are covered on t
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | 1992 | MS-DOS | Initial release with fictional teams[^ref-1] |
+| Original release | 1992 | MS-DOS | Initial release with fictional teams[^ref-1] |
+| Re-release | 1993 | MS-DOS | Re-release by Dynamix[^ref-38] |
 | Pro (1993) | 1993 | MS-DOS | NFLPA license for real player names; about one thousand stock plays[^ref-3]; online league play[^ref-1] |
 | Pro '95 | 1994 | DOS | Real NFL players and teams; 3,000 stock plays (10,000 on CD)[^ref-1] |
 | Pro '96 | 1995 | DOS | High-res SVGA graphics, expansion teams added[^ref-11] |
@@ -161,7 +162,7 @@ The series was re-released and updated annually. Later editions are covered on t
 
 No patch history or technical problems specific to the 1992 release were found in the sources consulted. Later editions had well-documented issues: Football Pro (1993) used manual page-number copy protection[^ref-13], the Pro '96 v1.01 patch fixed problems such as excessive punt and field-goal blocks[^ref-16], and Pro '98 shipped with enough bugs that three patches appeared within weeks of release[^ref-7].
 
-Players have also reported graphics and VESA-mode problems running the later DOS editions on newer Windows systems[^ref-9].
+In a 2002 VOGONS thread, a player reported garbled graphics when running Front Page Sports Football 96 under Windows XP[^ref-9].
 
 ### Easter Eggs and Trivia
 
@@ -242,15 +243,16 @@ Front Page Sports: Football stands out for trying to unite arcade play, coaching
 [^ref-18]: [Internet Archive – FPS Football Pro '96 Full](https://archive.org/details/msdos_Front_Page_Sports_Football_Pro_96_Season_1995) – Pro '96 preservation
 [^ref-19]: [GM Games Forum – VPNFL99 Mod](https://web.archive.org/web/20260131055418/https://forums.gmgames.org/files/file/60-fb-pro-98-essential-mod-fix-stats-vpnfl99/) – Pro '98 mod details, contributors
 [^ref-20]: [Football Idiot Forum](https://www.footballidiot.com/forum/viewtopic.php?t=5242) – Pro '95 on Android tablets via DOSBox
-[^ref-25]: [MobyGames – Front Page Sports: Football (1992)](https://www.mobygames.com/game/18574/front-page-sports-football/) – description, ~200 stock plays, nine camera angles, CGW Oct 1993 award, Moby Score 7.7 (as of October 2026)
+[^ref-25]: [MobyGames – Front Page Sports: Football (1992)](https://www.mobygames.com/game/18574/front-page-sports-football/) – description, ~200 stock plays, nine camera angles, critics 80% (9 ratings) and Moby Score 7.7 (as of December 2026)
 [^ref-26]: [MobyGames – Front Page Sports: Football credits (DOS, 1992)](https://www.mobygames.com/game/18574/front-page-sports-football/credits/dos/) – full 28-person credits
 [^ref-27]: [MobyGames – Front Page Sports: Football specs](https://www.mobygames.com/game/18574/front-page-sports-football/specs/) – DOS system requirements, sound and input devices
 [^ref-28]: [Computer Gaming World #111 (October 1993), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_111) – "The winner of 1993 Sports Game of the Year is: Front Page Sports: Football (Dynamix), Patrick Cook, designer"
 [^ref-29]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) – best games of all time: "11. FPS Football 1995 Sierra, 1994"
 [^ref-30]: [MobyGames – NFL Football Pro '99](https://www.mobygames.com/game/219695/nfl-football-pro-99/) – Windows release 22 December 1998
 [^ref-31]: [CNNfn – "Sierra recalls popular game" (January 21, 1999), Wayback Machine](https://web.archive.org/web/20021023224738/http://money.cnn.com/1999/01/21/life/sierra/) – NFL Football Pro '99, "which shipped to retailers just four weeks ago, has been pulled from retail shelves"
-[^ref-32]: [MobyGames – Front Page Sports: Football (Wayback, 19 February 2026)](https://web.archive.org/web/20260219033342/https://www.mobygames.com/game/18574/front-page-sports-football/) – "Critics 78% (7)", Moby Score 7.5 at that date
 [^ref-33]: [Computer Gaming World #104 (March 1993), p. 48, Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_104) – Wallace Poulter, "Three Computer Football Games": "A better debut would be harder to imagine"; animation speed, simulation speed and manual criticisms
 [^ref-34]: [COMPUTE! #156 (September 1993), p. 80, Scott A. May review](https://www.atarimagazines.com/compute/issue156/80_Front_Page_Sports_F.php) – playbook editor "logic boxes", nine fixed cameras plus a free-floating replay camera, slow weekly simulation; scan at [Internet Archive](https://archive.org/details/1993-09-compute-magazine/page/80)
 [^ref-35]: [Computer Gaming World #119 (June 1994) – Internet Archive scan](https://archive.org/details/Computer_Gaming_World_Issue_119/page/n56/mode/1up) – "The winner of the PREMIER Sports Game of the Year is Front Page Sports Football Pro from Dynamix"
 [^ref-36]: [Computer Gaming World #140 (March 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_140) – Hall of Fame, "Front Page Sports Football Pro (Sierra/Dynamix, 1993)": "Welcome to the Cooperstown of Computer Games"; "Project leader Patrick Cook"; "he founded a dynasty"
+[^ref-37]: [MobyGames – Front Page Sports: Football trivia](https://www.mobygames.com/game/18574/front-page-sports-football/trivia/) – Awards: Computer Gaming World, October 1993 (Issue #111), Sports Game of the Year
+[^ref-38]: [MobyGames – Front Page Sports: Football releases](https://www.mobygames.com/game/18574/front-page-sports-football/releases/) – 1993 DOS release by Dynamix, Inc., comment "Re-release"
