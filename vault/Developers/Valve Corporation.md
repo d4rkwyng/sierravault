@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Bellevue, Washington, United States"
 notable_games: ["Half-Life", "Counter-Strike", "Portal"]
 parent_company: null
-last_updated: "2026-11-12"
+last_updated: "2026-12-06"
 ---
 # Valve Corporation
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ Newell and Harrington founded Valve, L.L.C. in Kirkland, Washington, on August 2
 
 ### Sierra Era
 
-After struggling to find a publisher, Valve signed with Sierra On-Line.[^ref-16] Sources differ on the date: Wikipedia's Valve article gives 1997,[^ref-16] while its Sierra article dates the negotiation to November 1996, when Ken Williams secured Sierra's exclusive rights to Half-Life from Valve's founders; the game debuted at E3 in May 1997.[^ref-26] Under the agreement, Sierra owned the Half-Life intellectual property and held exclusive publishing rights to future Valve games.[^ref-16] Sierra Studios published Half-Life for Windows on November 19, 1998.[^ref-23] In 1998 Valve acquired TF Software, the Australian makers of the Team Fortress mod for Quake; GameSpot reported that Sierra Studios and Valve planned to ship Team Fortress 2 as a Half-Life expansion.[^ref-39] Valve later had Gearbox Software develop three Half-Life expansions: Opposing Force (1999), Blue Shift (2001) and Half-Life: Decay (2001), which was published by Sierra On-Line and released with the PlayStation 2 version of Half-Life.[^ref-16][^ref-40] Harrington sold his stake in Valve to Newell in 2000.[^ref-16]
+After struggling to find a publisher, Valve signed with Sierra On-Line.[^ref-16] Sources differ on the date: Wikipedia's Valve article gives 1997,[^ref-16] while its Sierra article dates the negotiation to November 1996, when Ken Williams secured Sierra's exclusive rights to Half-Life from Valve's founders; the game debuted at E3 in May 1997.[^ref-26] Under the agreement, Sierra owned the Half-Life intellectual property and held exclusive publishing rights to future Valve games.[^ref-16] Sierra Studios published Half-Life for Windows on November 19, 1998.[^ref-23] In 1998 Valve acquired TF Software, the Australian makers of the Team Fortress mod for Quake;[^ref-16] GameSpot reported that Sierra Studios and Valve planned to ship Team Fortress 2 as a Half-Life expansion.[^ref-39] Valve later had Gearbox Software develop three Half-Life expansions: Opposing Force (1999), Blue Shift (2001) and Half-Life: Decay (2001), which was published by Sierra On-Line and released with the PlayStation 2 version of Half-Life.[^ref-16][^ref-40] Harrington sold his stake in Valve to Newell in 2000.[^ref-16]
 
 On March 29, 2001, Valve signed a new Software Publishing Agreement with Sierra and its affiliates.[^ref-18] The amended deal gave Valve the Half-Life intellectual property and online distribution rights for its games. It licensed Sierra/Vivendi to distribute Valve games in the "Retail Channel" solely as "Retail Packaged Product."[^ref-16][^ref-18] Valve built Steam to distribute its games digitally and first showed it at the Game Developers Conference in March 2002. This was before any lawsuit was filed.[^ref-16][^ref-27]
 
