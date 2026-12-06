@@ -10,14 +10,14 @@ series: None
 engine: TsAGE
 protagonist: Jake Ryan
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: [Ken Allen]
 description: 'Blue Force is a police procedural adventure game designed by Jim Walls, creator of the Police Quest series, representing his only Tsunami project.'
 tags: [1990s, adventure, jim-walls, police, spiritual-successor, tsunami]
 ---
 # Blue Force
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -111,7 +111,7 @@ Reddit's r/patientgamers community has discussed Blue Force nostalgically, with 
 | The Adventurers Guild | 2023 | 37 (PISSED) | Critical of puzzles[^ref-12] |
 | My Abandonware | - | 4.35/5 (40 user votes) | Hosts Home of the Underdogs review: "Best game from... ex-Sierra employees"[^ref-8] |
 
-MobyGames lists a Moby Score of 6.3/10 from 27 player ratings[^ref-6].
+MobyGames gives it a Moby Score of 6.3, based on 13 critic reviews and 27 player ratings[^ref-30].
 
 Despite the harsh critical reception, the game shipped 20,000 units in its first month, indicating commercial viability even as critics panned it[^ref-1][^ref-14].
 
@@ -238,3 +238,4 @@ Despite its troubled reception, Blue Force remains historically significant as a
 [^ref-27]: [Tsunami Media - Blue Force product page (Archived January 1998)](https://web.archive.org/web/19980122185337/http://www.tsunamimedia.com:80/blue.htm) — Publisher line "Tsunami Media, Inc., Oakhurst, CA"; "Ten years have passed since the brutal, unsolved murders"
 [^ref-28]: [Precinct project site (Wayback, 11 Oct 2013)](https://web.archive.org/web/20131011002353/http://fund.precinctgame.com/) — "Goal $400,000 3% $11,961 Raised 431 Supporters Project Closed"
 [^ref-29]: [Adventure Classic Gaming - Blue Force review](http://www.adventureclassicgaming.com/index.php/site/reviews/346/) — Davide Tomei, first posted 5 April 2009 (updated 17 July 2010); Overall 2 of 5 (Fair); CD stereo soundtrack; later floppy release with 2 patch disks
+[^ref-30]: [MobyGames - Blue Force](https://www.mobygames.com/game/1478/blue-force/) — Moby Score, critic and player counts
