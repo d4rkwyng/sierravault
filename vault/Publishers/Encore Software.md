@@ -4,11 +4,11 @@ type: publisher
 founded: 1994
 headquarters: "San Francisco Bay Area, California, United States"
 parent_company: "Navarre Corporation (2002-2014); Wynit Distribution / WD Navarre Holdings (2014-2017); Sereno Ventures, LLC (2017)"
-last_updated: "2026-12-01"
+last_updated: "2026-12-06"
 ---
 # Encore Software
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -36,7 +36,7 @@ On November 11 (2008, per Wikipedia), Navarre announced an expanded agreement gi
 
 ### After Navarre (2014-2017)
 
-On July 9, 2014, Speed Commerce, Inc., as Navarre Corporation had been renamed, sold substantially all of the assets of its retail distribution and software publishing business (the "Navarre Business Assets") to Wynit Distribution, LLC.[^ref-25] Wikipedia says the company changed its name from Navarre Corporation to Speed Commerce after a 2013 merger, and that the July 2014 sale included Encore.[^ref-26] By 2017 the business was held as WD Encore Software, LLC, one of the Wynit companies that filed for Chapter 11 bankruptcy in Minnesota on September 8, 2017. On November 9, 2017, the court approved the sale of Encore's business and assets to Sereno Ventures, LLC for $1.7 million; the sale closed on November 13, 2017.[^ref-27] In between, Encore's Hoyle store (captured July 2017) described the publisher as "WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC".[^ref-35]
+On July 9, 2014, Speed Commerce, Inc. sold substantially all of the assets of its retail distribution and software publishing business (the "Navarre Business Assets") to Wynit Distribution, LLC.[^ref-25] Wikipedia says the company changed its name from Navarre Corporation to Speed Commerce after a 2013 merger, and that the July 2014 sale included Encore.[^ref-26] By 2017 the business was held as WD Encore Software, LLC, one of the Wynit companies that filed for Chapter 11 bankruptcy in Minnesota on September 8, 2017. On November 9, 2017, the court approved the sale of Encore's business and assets to Sereno Ventures, LLC for $1.7 million; the sale closed on November 13, 2017.[^ref-27] In between, Encore's Hoyle store (captured July 2017) described the publisher as "WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC".[^ref-35]
 
 ## Sierra Connection
 
@@ -71,7 +71,7 @@ The Hoyle line has stayed on sale under Encore's own name. In December 2019 the 
 ## References
 
 [^ref-1]: [Wikipedia - Encore, Inc.](https://en.wikipedia.org/wiki/Encore,_Inc.) - Delaware LLC; "In November 2008, Encore announced an expanded license with Riverdeep"; Broderbund family of products
-[^ref-2]: [Encore Software About Page](https://www.encore.com/about-us) - History: 1994 founding by Mike Bell and Michael Wegmann in Venice; 2000 original content, Math Advantage, Inc. Magazine list; 2002 Navarre
+[^ref-2]: [Encore Software About Page (Wayback Machine, September 2026)](https://web.archive.org/web/20260911102531/https://www.encore.com/about-us) - History: 1994 founding by Mike Bell and Michael Wegmann in Venice; 2000 original content, Math Advantage, Inc. Magazine list; 2002 Navarre
 [^ref-3]: [RPGWatch - Encore Software Inc.](https://rpgwatch.com/publishers/encore-software-inc-1180.html) - Company profile (same text as MobyGames): 80% average yearly growth
 [^ref-4]: [MobyGames - Encore, Inc. (Wayback, April 2023)](https://web.archive.org/web/20230411080121/https://www.mobygames.com/company/1334/encore-inc/) - Moby ID 1334; founded October 1994; 1998 original content; August 2002 Navarre; March 31, 2003 JoWooD agreement
 [^ref-8]: [Duke Gifted Letter – Product Tips: Math Software (Spring 2001)](https://dukegiftedletter.com/articles/vol1no3_pt.html) ([archived](https://web.archive.org/web/20071013114452/http://www.dukegiftedletter.com/articles/vol1no3_pt.html)) - Math Advantage 2001 by Encore Software
@@ -93,7 +93,7 @@ The Hoyle line has stayed on sale under Encore's own name. In December 2019 the 
 [^ref-29]: [IGN - Hoyle Board Games [2005]](https://www.ign.com/games/hoyle-board-games-2005) - Encore; initial release Jul 13, 2005
 [^ref-30]: [MobyGames - Hoyle Card Games 2005 Releases](https://www.mobygames.com/game/178234/hoyle-card-games-2005/releases/) - Retail release published by Sierra Entertainment, Inc. (2005); slipcase release published by Encore, Inc. (2005)
 [^ref-31]: [GameFAQs - Hoyle Official Card Games Collection (PC) Release Data](https://gamefaqs.gamespot.com/pc/203237-hoyle-official-card-games-collection/data) - US release published by Encore Software, 11/06/15, barcode 705381412502
-[^ref-32]: [Steam - Encore Card Games Collection (App 906240)](https://store.steampowered.com/app/906240/) - Publisher and developer listed as Encore Software; release December 2019
+[^ref-32]: [Steam - Encore Card Games Collection (App 906240)](https://store.steampowered.com/app/906240/) - Developer Webfoot; publisher Encore Software; released December 20, 2019
 [^ref-33]: [Wikipedia - Hoyle Casino](https://en.wikipedia.org/wiki/Hoyle_Casino) - "re-released as Encore Casino Games Collection (2019)"; Hoyle Casino Games (2011) "re-released as Encore Classic Casino Games (2020)"
 [^ref-34]: [Steam - Encore Casino Games Collection (App 906250)](https://store.steampowered.com/app/906250/) - Release date Dec 24, 2019; publisher Encore Software
 [^ref-35]: [Hoyle Gaming (Encore) - Hoyle Official Casino Games Collection product page (Wayback Machine, July 6, 2017)](https://web.archive.org/web/20170706024035/http://www.hoylegaming.com/p-153-hoyle-official-casino-games-collection.aspx?utm_source=Home-Page&utm_medium=Banner&utm_campaign=Casino%20Games&utm_nooverride=1) - "Published by WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC"
