@@ -10,14 +10,14 @@ series: None
 engine: Torque
 protagonist: Unnamed pilot
 sierra_lineage: Alumni Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 composer: []
 description: 'Ace of Aces is a browser-based World War I flight combat game developed by Mad Otter Games and designed by Damon Slye, co-founder of Dynamix and creator of the Red Baron and Aces of the Pacific series.'
 tags: [2000s, flight-sim, damon-slye, browser-game, alumni-project, mad-otter-games, wwi]
 ---
 # Ace of Aces
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Ace of Aces is a 2008 browser-based World War I dogfighting game developed by Ma
 
 Ace of Aces marked Slye's return to game development after a 12-year hiatus[^ref-9][^ref-23]. Having left Dynamix in 1994, he earned a degree in mathematics and learned to fly[^ref-1][^ref-9][^ref-7]. He founded Mad Otter Games in 2007 with ex-Dynamix employees; the studio is based in Eugene, Oregon[^ref-7][^ref-9][^ref-18]. Polygon describes Ace of Aces as one of the studio's "fairly low budget titles", "a multiplayer flight-sim"[^ref-9]. In 2013 Mad Otter described its planned Red Baron as the successor to Ace of Aces, one that would "still feature multiplayer world war one air combat"[^ref-36].
 
-The game was part of InstantAction's catalogue, with single-player tutorials and multiplayer battle modes[^ref-10]. InstantAction took its game portal offline in March 2010 and announced it was "winding down" operations on November 11, 2010[^ref-10]. Mad Otter announced plans to re-release the game[^ref-10], but the Ace of Aces website's domain had lapsed by November 23, 2015[^ref-38], and as of November 2026 the game is not sold on Steam or GOG.
+The game was part of InstantAction's catalogue, with single-player tutorials and multiplayer battle modes[^ref-10]. InstantAction took its game portal offline in March 2010 and announced it was "winding down" operations on November 11, 2010[^ref-10]. Mad Otter announced plans to re-release the game[^ref-10] but as of November 2026 the game is not sold on Steam or GOG.
 
 > [!info]- Game Info
 > **Developer:** Mad Otter Games[^ref-10]
@@ -122,11 +122,11 @@ Ace of Aces itself arrived later that year. On December 11, 2008, a CombatACE fo
 
 InstantAction did not last long. Louis Castle, co-founder of Westwood Studios, became CEO on July 15, 2009[^ref-21]. On March 13, 2010, InstantAction.com was taken down as a gaming portal, and the company switched to supporting embedded 3D games on external websites[^ref-10].
 
-On November 11, 2010, InstantAction announced it was "winding down" operations[^ref-10]. InstantAction's original games, including Ace of Aces, had already been offline since the portal closed in March[^ref-10].
+On November 11, 2010, InstantAction announced it was "winding down" operations[^ref-10]. After the portal closed in March, Wikipedia says, "the previous games, known as the Arcade, remained offline"[^ref-10].
 
 ### Re-release Efforts
 
-Wikipedia reports that Mad Otter Games planned to re-release Ace of Aces after InstantAction's closure[^ref-10]. The game's website, aceofacesgame.com, posted its first news item on November 17, 2010: "the website is ready to take her maiden flight!"[^ref-11] A Wayback Machine capture of November 23, 2015 shows the site's registrar notice: "The domain aceofacesgame.com has expired."[^ref-38] The game is not sold on Steam or GOG as of November 2026, and no physical releases are known.
+Wikipedia reports that Mad Otter Games planned to re-release Ace of Aces after InstantAction's closure[^ref-10]. The game's website, aceofacesgame.com, posted its first news item on November 17, 2010: "the website is ready to take her maiden flight!"[^ref-11] The game is not sold on Steam or GOG as of November 2026, and no physical releases are known.
 
 ### Technical Achievements
 
@@ -172,7 +172,7 @@ The connections:
 
 **Purchase / Digital Stores**
 
-- Not currently available. Mad Otter planned to re-release the game after InstantAction's closure[^ref-10]; the game's website domain had lapsed by November 2015[^ref-38].
+- Not currently available. Mad Otter planned to re-release the game after InstantAction's closure[^ref-10].
 
 ## See Also
 
@@ -214,7 +214,7 @@ Ace of Aces sits within the broader **Sierra diaspora** of post-Sierra projects 
 [^ref-2]: [GamesIndustry.biz – IAC and GarageGames Announce InstantAction.com](https://www.gamesindustry.biz/iac-and-garagegames-announce-instantactioncom-the-first-browser-based-action-game-network) – September 18, 2007 press release: IAC majority stake, Barry Diller quote, "core-oriented mechanics and high-end visuals"
 [^ref-5]: [Wikipedia – Red Baron (1990 video game)](https://en.wikipedia.org/wiki/Red_Baron_(1990_video_game)) – Dynamix flight simulation series and Hall of Fame entry
 [^ref-6]: [Polygon – Two decades after he vanished, Red Baron's creator is back](https://www.polygon.com/2013/10/25/5027564/two-decades-after-he-vanished-red-barons-creator-is-back) – Slye interview: Tunnell encounter before 2007, 2013 Red Baron Kickstarter goal
-[^ref-7]: [Mad Otter Games – Our Team](http://www.madottergames.com/our-team/) – Slye bio: Dynamix co-founded 1983, Sierra purchase 1989, pilot's license, studio founded 2007, Ace of Aces 2008, Villagers and Heroes 2011 and "twenty people to over 20,000", Eugene address
+[^ref-7]: [Mad Otter Games – Our Team (Wayback Machine)](https://web.archive.org/web/20250817145149/http://www.madottergames.com/our-team/) – Slye bio: Dynamix co-founded 1983, Sierra purchase 1989, pilot's license, studio founded 2007, Ace of Aces 2008, Villagers and Heroes 2011 and "twenty people to over 20,000", Eugene address
 [^ref-8]: [Wikipedia – Dynamix](https://en.wikipedia.org/wiki/Dynamix) – founded 1984 in Eugene, closed by Sierra August 14, 2001, veterans stayed in Eugene with GarageGames
 [^ref-9]: [Polygon – The Red Baron prepares to fly again](https://www.polygon.com/2015/9/22/9354153/the-red-baron-is-ready-to-fly-again) – Slye 2015 interview: 12-year hiatus, mathematics degree, "fun until about 2007", Ace of Aces as multiplayer flight-sim, Mad Otter "bought the rights to MMO Villagers and Heroes", $50,000 prototype goal
 [^ref-10]: [Wikipedia – InstantAction](https://en.wikipedia.org/wiki/InstantAction) – platform history, open beta, shutdown; Ace of Aces description, tutorials, five multiplayer modes and planned re-release
@@ -228,12 +228,11 @@ Ace of Aces sits within the broader **Sierra diaspora** of post-Sierra projects 
 [^ref-25]: [Wikipedia – GarageGames](https://en.wikipedia.org/wiki/GarageGames) – founded in Eugene in 2000 by Tunnell, Gift, Overman and Frohnmayer; Torque released 2001; IAC acquisition 2007
 [^ref-29]: [Wikipedia – Villagers & Heroes](https://en.wikipedia.org/wiki/Villagers_%26_Heroes) – originally titled A Mystical Land, released October 27, 2011, still in active development
 [^ref-30]: [Worthplaying – 'Red Baron' Kickstarter Canceled, Will Return In 2014](https://worthplaying.com/article/2013/10/31/news/90568/) – October 31, 2013 report quoting Mad Otter's cancellation notice
-[^ref-31]: [Kicktraq – Red Baron by Mad Otter Games](https://www.kicktraq.com/projects/madottergames/red-baron/) – Funding Unsuccessful: $40,493 of $250,000, 1,118 backers
+[^ref-31]: [Kicktraq – Red Baron by Mad Otter Games (Wayback Machine)](https://web.archive.org/web/20260528062635/http://www.kicktraq.com/projects/madottergames/red-baron/) – Funding Unsuccessful: $40,493 of $250,000, 1,118 backers
 [^ref-32]: [Giant Bomb – Mad Otter Games](https://giantbomb.com/wiki/Companies/Mad_Otter_Games) – studio formed 2007; Ace of Aces built on GarageGames' Torque engine, available on InstantAction
 [^ref-33]: [Giant Bomb – Ace of Aces (Wayback, June 2013 capture)](https://web.archive.org/web/20130628092553/http://www.giantbomb.com/ace-of-aces/3030-31893/) – "built on Garage Game's 'Torque' engine"; first released December 19, 2008; up to 12 players; Marksmanship and Ground Attack training, Balloon Madness, Turkey Shoot; eight aircraft at release
 [^ref-34]: [InstantAction Blog – InstantAction Advent Calendar: Ace of Aces (Wayback)](https://web.archive.org/web/20090202192228/http://blog.instantaction.com/2008/12/instantaction-advent-calendar-ace-of-aces.html) – December 17, 2008: "Ace of Aces is now open beta! Free for everyone to play!"
 [^ref-35]: [InstantAction Blog – Ace of Aces Updates (Wayback)](https://web.archive.org/web/20100419155749/http://blog.instantaction.com/2009/02/ace-of-aces-updates.html) – February 27, 2009 developer update: Team Dogfight fix, aircraft score values, Spy pickup fix
 [^ref-36]: [aceofacesgame.com – Archive for October 2013 (Wayback)](https://web.archive.org/web/20150327044033/http://www.aceofacesgame.com/2013/10/) – "Red Baron is Back!", October 22, 2013: "a great successor to Ace of Aces"
 [^ref-37]: Note on GarageGames' founding year: IAC's own September 18, 2007 release (ref-2) says "GarageGames was founded in 1999 by four industry veterans", while Wikipedia (ref-25) gives 2000. This page follows Wikipedia.
-[^ref-38]: [Archive.org – aceofacesgame.com (November 2015 capture)](https://web.archive.org/web/20151123175732/http://aceofacesgame.com/) – registrar notice: "The domain aceofacesgame.com has expired."
 [^ref-39]: [CombatACE forum – InstantAction: Ace of Aces (forum post)](https://combatace.com/forums/topic/34755-instantaction-ace-of-aces/) – DrWiley, December 11, 2008: private beta announcement, "available exclusively on InstantAction.com", promotional-code access
