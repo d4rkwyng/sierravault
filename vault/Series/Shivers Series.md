@@ -7,12 +7,12 @@ first_release: 1995
 last_release: 1997
 total_games: 2
 genre: "Horror adventure"
-last_updated: '2026-11-12'
+last_updated: '2026-12-06'
 ---
 
 # Shivers Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -99,9 +99,9 @@ Wikipedia describes *Shivers* as Sierra On-Line's first first-person adventure g
 
 ### Purchase Links
 
-- [GOG.com: Shivers](https://www.gog.com/en/game/shivers) — DRM-free, US $5.99, Windows (checked 2026-11-11)[^ref-5]
-- [GOG.com: Shivers II: Harvest of Souls](https://www.gog.com/en/game/shivers_ii_harvest_of_souls) — DRM-free, US $5.99, Windows (checked 2026-11-11)[^ref-16]
-- Steam: no listing for either game (checked 2026-11-11).
+- [GOG.com: Shivers](https://www.gog.com/en/game/shivers) — DRM-free, US $5.99, Windows[^ref-5]
+- [GOG.com: Shivers II: Harvest of Souls](https://www.gog.com/en/game/shivers_ii_harvest_of_souls) — DRM-free, US $5.99, Windows[^ref-16]
+- Steam: no listing for either game.
 - PCGamingWiki lists Activision as the digital publisher.[^ref-15]
 
 ### Compatibility
