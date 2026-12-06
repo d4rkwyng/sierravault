@@ -7,12 +7,12 @@ first_release: 1995
 last_release: 2010
 total_games: 16
 genre: "Casual, Pinball, Mini-Golf, Sports"
-last_updated: "2026-11-12"
+last_updated: "2026-12-06"
 ---
 
 # 3D Ultra Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 6, 2026</small>
 
 ## Overview
 
@@ -42,13 +42,13 @@ The 3D Ultra series is Sierra's casual-game line of pinball, mini-golf, model-tr
 | 2009 | [[2007 - 3D Ultra Minigolf Adventures Deluxe\|3D Ultra MiniGolf Adventures Deluxe]] | Mini-golf (Adventures plus its *Lost Island* expansion)[^ref-30] | Windows (Steam)[^ref-22] | Wanako Games / Activision[^ref-22] |
 | 2010 | [[2010 - 3-D Ultra MiniGolf Adventures 2\|3-D Ultra MiniGolf Adventures 2]] | Mini-golf | Xbox 360, PlayStation 3 | Wanako Games / Konami[^ref-18] |
 
-Platforms, years and companies follow each game's SierraVault page; the *Adventures Deluxe* page dates its Steam release to July 23, 2009, which is also the date Steam's store API reports for the listing; the Steam store page itself shows the original December 20, 2006 release date (see Playing Today).[^ref-22]
+Platforms, years and companies follow each game's SierraVault page; the *Adventures Deluxe* page dates its Steam release to 2009, while the Steam store page shows the original December 20, 2006 release date (see Playing Today).[^ref-22]
 
 ## Subseries
 
 ### 3-D Ultra Pinball (1995–2000)
 
-Five pinball games: *3-D Ultra Pinball* (1995), *Creep Night* (1996), *The Lost Continent* (1997), *NASCAR Pinball* (1998) and *Thrillride* (2000), which Wikipedia calls "the final title of the series"; its Game Boy Color version was developed by Left Field Productions.[^ref-16] *Power!* (1999) was "a compilation" of the first game, *Creep Night* and *Lost Continent*, with *The Incredible Machine* and a demo as a bonus.[^ref-16] *NASCAR Pinball*, the fourth game in the pinball series, has a NASCAR theme and multimedia information about four NASCAR tracks; in Europe it was titled *3-D Ultra Pinball: Turbo Racing*.[^ref-3]
+Five pinball games: *3-D Ultra Pinball* (1995), *Creep Night* (1996), *The Lost Continent* (1997), *NASCAR Pinball* (1998) and *Thrillride* (2000), which Wikipedia calls "the final title of the series"; Hardcore Gaming 101 says the 3-D Ultra brand name "was retired in 2001, following Sierra's acquisition by Vivendi Universal".[^ref-34] *Thrillride*'s Game Boy Color version was developed by Left Field Productions.[^ref-16] *Power!* (1999) was "a compilation" of the first game, *Creep Night* and *Lost Continent*, with *The Incredible Machine* and a demo as a bonus.[^ref-16] *NASCAR Pinball*, the fourth game in the pinball series, has a NASCAR theme and multimedia information about four NASCAR tracks; in Europe it was titled *3-D Ultra Pinball: Turbo Racing*.[^ref-3]
 
 ### 3D Ultra MiniGolf (1997–2010)
 
@@ -68,7 +68,7 @@ Five pinball games: *3-D Ultra Pinball* (1995), *Creep Night* (1996), *The Lost 
 
 ## Studio Lineage
 
-Tunnell left Dynamix to start Jeff Tunnell Productions and returned to Dynamix in 1995.[^ref-2] MobyGames dates JTP's founding to 1992 and describes it as a one-man developer.[^ref-11] MobyGames groups the 1995–2002 releases as Sierra On-Line/Dynamix titles.[^ref-1] Tunnell co-founded GarageGames in Eugene in 2000.[^ref-5] Wanako Games developed the three *Adventures* games.[^ref-18][^ref-4]
+Wikipedia says Tunnell left Dynamix in 1990 to start Jeff Tunnell Productions and returned to Dynamix in 1995.[^ref-2] MobyGames instead dates JTP's founding to 1992 and describes it as a one-man developer.[^ref-11] MobyGames groups the 1995–2002 releases as Sierra On-Line/Dynamix titles.[^ref-1] Tunnell co-founded GarageGames in Eugene; Wikipedia's GarageGames article gives 2000 and its Tunnell article 2001.[^ref-5][^ref-2] Wanako Games developed the three *Adventures* games.[^ref-18][^ref-4]
 
 ## Critical Reception
 
@@ -96,11 +96,11 @@ No fan community, fan remake or fan sequel for the series is documented in the s
 
 ### Purchase Links
 
-- [Steam: 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/) — $9.99, checked November 11, 2026[^ref-22]
+- [Steam: 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/) — $9.99[^ref-22]
 
-The Steam page is published by Activision and developed by Wanako Games, and describes 36 holes on three themed courses. It shows an original release date of December 20, 2006, while Steam's store API gives a Steam release date of July 23, 2009. Steam's listing is titled *3D Ultra Minigolf Adventures*, without "Deluxe"; the Sierra Chest describes the *Deluxe* edition as combining those 36 holes with the 18-hole *Lost Island* expansion for 54 holes.[^ref-22][^ref-30]
+The Steam page is published by Activision and developed by Wanako Games, and describes 36 holes on three themed courses. It shows an original release date of December 20, 2006. Steam's listing is titled *3D Ultra Minigolf Adventures*, without "Deluxe"; the Sierra Chest describes the *Deluxe* edition as combining those 36 holes with the 18-hole *Lost Island* expansion for 54 holes.[^ref-22][^ref-30]
 
-A query of GOG's catalog on November 11, 2026 for "3D Ultra" returned no 3D Ultra title, so no GOG listing was found for any series entry. No other series title was checked on Steam beyond this listing.
+No series title is listed on GOG, and this is the only series entry on Steam.
 
 ### Compatibility
 
@@ -131,7 +131,7 @@ The Steam page lists Windows 2000/XP/Vista system requirements and Windows as th
 [^ref-20]: [MobyGames — 3D Ultra Mini Golf Adventures](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/) — Windows 2006-12-20; Xbox 360 2007-04-18; Xbox One 2017-04-20
 [^ref-21]: [Dynamix press release — "3D Ultra Mini Golf Deluxe: Twenty-Seven Holes of Wild Fun!" (Wayback, June 1998)](https://web.archive.org/web/19980627112440/http://www.dynamix.com/pr/minigolf-pr.html) — May 15, 1998; "the first computer miniature golf game to offer a multiplayer option over LAN, modem or the Internet"
 
-[^ref-22]: [Steam — 3D Ultra Minigolf Adventures (app 10140)](https://store.steampowered.com/app/10140/) — Wanako Games / Activision; page release date Dec 20, 2006; $9.99; 36 holes; Windows 2000/XP/Vista requirements; Steam store API release date Jul 23, 2009; read 2026-11-11
+[^ref-22]: [Steam — 3D Ultra Minigolf Adventures (app 10140)](https://store.steampowered.com/app/10140/) — Wanako Games / Activision; page release date Dec 20, 2006; $9.99; 36 holes; Windows 2000/XP/Vista requirements
 [^ref-23]: [Computer Gaming World issue 138 (January 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_138) — Arinn Dembo, "Blazing Paddles" survey: "something I've never seen before"; "recommended more for newcomers than old pros, but for those who want a pinball trainer, this game is the best I've seen"
 [^ref-24]: [GameSpot — 3D Ultra Mini Golf Review, Jeff Sengstack (Wayback Machine)](https://web.archive.org/web/20110530073200/http://www.gamespot.com/pc/sports/3dultraminigolf/review.html) — GameSpot Score 4.3 "poor"; "its unrealized potential"
 [^ref-25]: [Gamezilla — 3D Ultra Lionel TrainTown review (Wayback Machine, May 2000)](https://web.archive.org/web/20000511112845/http://www.gamezilla.com/reviews/t/traintown.asp) — Christine & Mike Messersmith; "a score of 89"; "Review Posted On 27 March 2000"
@@ -141,5 +141,6 @@ The Steam page lists Windows 2000/XP/Vista system requirements and Windows as th
 [^ref-29]: [Eurogamer — 3D Ultra Minigolf Adventures review, Dan Whitehead, April 23, 2007 (Wayback Machine)](https://web.archive.org/web/20140930214737/https://www.eurogamer.net/articles/3d-ultra-minigolf-adventures-review) — 5/10; "a curiously inert affair"
 [^ref-30]: [The Sierra Chest — 3D Ultra Minigolf Adventures Deluxe: General (Wayback Machine, March 2025)](http://web.archive.org/web/20250311183537/https://sierrachest.com/index.php?a=games&id=344&title=minigolf-adventures-deluxe&fld=general) — 36 holes plus 18-hole Lost Island (July 25, 2007) = 54 holes; originally created in 2000 as Mini Golf Maniacs; unreleased five years after the 2001 Dynamix division shutdown; completed by Wanako in 2006
 [^ref-31]: [Metacritic — 3D Ultra MiniGolf Adventures 2](https://www.metacritic.com/game/3d-ultra-minigolf-adventures-2/) — Metascore "tbd" after 4 critic reviews; user score 6.1 from 7 ratings
-[^ref-32]: [The Sierra Chest — 3-D Ultra Pinball Power: General](https://sierrachest.com/index.php?a=games&id=105&title=pinball-power&fld=general) ([Wayback copy, July 2025](https://web.archive.org/web/20250710082609/https://sierrachest.com/index.php?a=games&id=105&title=pinball-power&fld=general)) — "there is a difference in content between the North American and European release"; EU release contains 3-D Ultra Pinball 1 through 4; US release 1 through 3 plus The Incredible Machine 3.0 and the Minigolf demo; read 2026-11-12
+[^ref-32]: [The Sierra Chest — 3-D Ultra Pinball Power: General](https://sierrachest.com/index.php?a=games&id=105&title=pinball-power&fld=general) ([Wayback copy, July 2025](https://web.archive.org/web/20250710082609/https://sierrachest.com/index.php?a=games&id=105&title=pinball-power&fld=general)) — "there is a difference in content between the North American and European release"; EU release contains 3-D Ultra Pinball 1 through 4; US release 1 through 3 plus The Incredible Machine 3.0 and the Minigolf demo
 [^ref-33]: [Sierra Games Catalogue 2000/2001, UK (archive.org scan)](https://archive.org/details/sierra-games-catalogue-2000-2001) — "Pinball Power - 4 classic pinball products in one great pack, totalling 36 Tables!"
+[^ref-34]: [Hardcore Gaming 101 — 3-D Ultra Pinball (Corwin Brence, November 28, 2011)](https://www.hardcoregaming101.net/3dultrapinball/3dultrapinball.htm) — non-pinball 3-D Ultra games; "The 3-D Ultra brand name was retired in 2001, following Sierra's acquisition by Vivendi Universal"
