@@ -10,7 +10,7 @@ series: Cyberstorm
 engine: Turn-based tactical combat engine with optional real-time mode
 protagonist: Corporation Commander (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: 'Cyberstorm 2: Corporate Wars is a 1998 tactical strategy game developed
   by Dynamix and published by Sierra On-Line, in which rival corporations fight with
   customizable HERCs.'
@@ -18,7 +18,7 @@ tags: [1990s, cyberstorm, sierra, strategy]
 ---
 # Cyberstorm 2: Corporate Wars
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -68,7 +68,7 @@ The core gameplay revolves around tactical combat with HERCs and other vehicles,
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | GameSpot | 6.8/10 | Mixed reception with technical criticisms[^ref-17] |
-| MobyGames | 60% | Critic average from 15 ratings; players average 2.5/5 from 5 ratings[^ref-7] |
+| MobyGames | 61% | Critic average from 16 ratings; players average 2.5/5 from 5 ratings[^ref-7] |
 | Computer Gaming World | 2/5 stars | Tim Carter, October 1998 (issue 171, p. 270), "Split Personality": "another half-baked sequel"; listed pros "Mech building and tactical real-time combat are okay"[^ref-29] |
 | CombatSim | 63 (overall rating) | Maurice Fitzgerald, July 15, 1998: interface "deep and covers pretty much all angles of asset management and research", but "real-time is a real letdown"[^ref-30] |
 | GameRevolution | C+ | Reviewed by Calvin Hubble, 8/98: "There's nothing extremely horrid about Cyberstorm 2, but there's nothing extremely good either"[^ref-27] |
@@ -76,7 +76,7 @@ The core gameplay revolves around tactical combat with HERCs and other vehicles,
 | MyAbandonware | 4.13/5 | Community rating[^ref-15] |
 | GameFAQs | Great | Based on 4 user ratings[^ref-16] |
 
-MobyGames lists 15 critic scores for the game, ranging from 90% (Electric Games) and 80% (Gamecenter) at the top down to 40% each for All Game Guide, Computer Gaming World and GameGenie[^ref-7].
+MobyGames lists 16 critic scores for the game, ranging from 90% (Electric Games) and 80% (Gamecenter) at the top down to 40% each for All Game Guide, Computer Gaming World and GameGenie[^ref-7].
 
 ### Critical Analysis
 
@@ -98,7 +98,7 @@ Cyberstorm 2: Corporate Wars was developed by Dynamix as a sequel to MissionForc
 
 ### Production
 
-MobyGames credits 82 people on the game, including designer/director Graeme Bayless, producer Neil Haldar, lead software engineer Stephen Cordon, and art director Mary Ann Fernandes[^ref-7]. Thomas Van Velkinburgh rendered and organized the animations for the corporate fighting robots and worked with the lead programmer to create the combat and other effects in the game[^ref-20]. In his words, "The lights on the robots were rendered in a 2nd pass and combined real time allowing flickers and blinks from all angles and frames"[^ref-20].
+MobyGames credits 81 people on the game, including designer/director Graeme Bayless, producer Neil Haldar, lead software engineer Stephen Cordon, and art director Mary Ann Fernandes[^ref-7]. Thomas Van Velkinburgh rendered and organized the animations for the corporate fighting robots and worked with the lead programmer to create the combat and other effects in the game[^ref-20]. In his words, "The lights on the robots were rendered in a 2nd pass and combined real time allowing flickers and blinks from all angles and frames"[^ref-20].
 
 Version 1.01 fixed "some timing problems that affected some new machines with 100-mhz bus speeds"[^ref-21]. Its July 2, 1998 readme added: "We are paying close attention to the user feedback we are getting and will look into doing further updates in the future"[^ref-21].
 
@@ -159,7 +159,7 @@ Some retrospectives rate it below its predecessor. One review stated that "it is
 
 ### Preservation and Community
 
-The game is not sold on any digital store; its GOG Dreamlist entry collects player votes and stories recalling its customization depth[^ref-14]. On modern Windows it needs a 32-bit version of the 1.01 patch to update[^ref-25]. ModDB hosts both Sierra's patch and the 32-bit redo[^ref-21].
+The game is not sold on any digital store; its GOG Dreamlist entry collects player votes and stories recalling its customization depth[^ref-14]. On modern Windows it needs a 32-bit version of the 1.01 patch to update[^ref-25]. ModDB hosts the 32-bit redo of Sierra's patch, whose original 16-bit version ran only on Windows XP and earlier[^ref-21].
 
 ### Impact on the Franchise
 
@@ -176,7 +176,7 @@ Cyberstorm 2 is the last entry in the Cyberstorm series; MobyGames lists no late
 
 **Manuals & Extras**
 - [Cyberstorm 2: Corporate Wars manual (Internet Archive)](https://archive.org/details/CyberStorm_2-_Corporate_Wars_-_Manual)
-- [Patch 1.01 and 32-bit redo (ModDB)](https://www.moddb.com/downloads/cyberstorm2-corporate-wars-patch-v101)
+- [32-bit redo of the 1.01 patch (ModDB)](https://www.moddb.com/downloads/cyberstorm2-corporate-wars-patch-v101)
 
 ## See Also
 
@@ -202,7 +202,7 @@ Cyberstorm 2 is the last entry in the Cyberstorm series; MobyGames lists no late
 [^ref-4]: [GamePressure](https://www.gamepressure.com/games/cyberstorm-2-corporate-wars/z5186f) – Description giving unit and component counts
 [^ref-5]: [AbeBooks Strategy Guide](https://www.abebooks.com/9780761515746/Cyberstorm-Corporate-Wars-Primas-Official-0761515747/plp) – Prima guide by Shane Mooney; game premise
 [^ref-6]: [GameSpot Review](https://www.gamespot.com/reviews/cyberstorm-2-corporate-wars-review/1900-2538492/) – Greg Kasavin's review
-[^ref-7]: [MobyGames](https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/) – Description, critic (60%, 15 ratings) and player (2.5/5) scores, series listing
+[^ref-7]: [MobyGames](https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/) – Description, critic (61%, 16 ratings) and player (2.5/5) scores, series listing
 [^ref-8]: [Archive.org Manual](https://archive.org/details/CyberStorm_2-_Corporate_Wars_-_Manual) – Prologue, system requirements, multiplayer modes
 [^ref-11]: [MobyGames Reviews](https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/reviews/) – Battlefield system changes
 [^ref-12]: [GameRevolution](https://www.gamerevolution.com/review/33208-cyberstorm-2-corporate-wars-review) – Review text (current site repost)
@@ -221,7 +221,7 @@ Cyberstorm 2 is the last entry in the Cyberstorm series; MobyGames lists no late
 [^ref-25]: [GitHub Repository](https://github.com/juanitogan/rbxit) – Preservation patches
 [^ref-26]: [Web Archive GameSpot News – New Releases](https://web.archive.org/web/20000612113807/http://headline.gamespot.com/news/98_06/04_release/index.html) – 06/04/98: "Cyberstorm 2: Corporate Wars from Sierra On-Line has made it to retailers"
 [^ref-27]: [Web Archive GameRevolution Review (1998)](https://web.archive.org/web/19990221065521/http://www.game-revolution.com:80/games/pc/strategy/cyberstorm.htm) – Original review by Calvin Hubble, 8/98, grade C+
-[^ref-28]: [MobyGames Credits](https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/credits/) – Windows credits (1998): 82 people, 94 credits
+[^ref-28]: [MobyGames Credits](https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/credits/) – Windows credits (1998): 81 people, 93 credits
 [^ref-29]: [Computer Gaming World no. 171 (October 1998), p. 270](https://archive.org/details/Computer_Gaming_World_Issue_171/page/n273) – Tim Carter, "Split Personality: Cyberstorm 2 Isn't Fulfilling, Whether Real-time or Turn-Based"; two of five stars
 [^ref-30]: [CombatSim Review](http://www.combatsim.com/review.php?id=58) – Maurice Fitzgerald, July 15, 1998; Overall Rating 63
 [^ref-31]: [MobyGames Specs](https://www.mobygames.com/game/2648/cyberstorm-2-corporate-wars/specs/) – Tech specs, attributes and age ratings
