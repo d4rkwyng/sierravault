@@ -10,19 +10,19 @@ series: NASCAR Racing
 engine: Papy3D (enhanced NASCAR Racing 4 engine)
 protagonist: NASCAR Driver (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: NASCAR Racing 2002 Season is a stock-car racing simulation developed by Papyrus Design Group and published by Sierra Entertainment for Windows in February 2002, with a Mac OS X port by Westlake Interactive and Aspyr following in January 2003.
 tags: [2000s, nascar-racing, racing, sierra]
 ---
 # NASCAR Racing 2002 Season
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
 NASCAR Racing 2002 Season is a realistic NASCAR racing simulation developed by Papyrus Design Group and published by Sierra Entertainment in 2002[^ref-1]. It was released for Windows in February 2002, with sources splitting between February 13 (IGN, Wikipedia) and February 14 (GameSpot, PCGamingWiki) for North America, and reached Europe on March 15, 2002 (Wikipedia)[^ref-2][^ref-10][^ref-14][^ref-9]; a Mac OS X version, ported by Westlake Interactive and published by Aspyr Media, followed in January 2003[^ref-1]. Building on the critically acclaimed 3D physics engine from NASCAR Racing 4, the game features enhanced photo-realistic graphics and a new sound system[^ref-2]. The game's retail product description pitched it as "no forgiving Sunday drive for arcade-style play", aiming instead at "a believable simulation of real-life NASCAR racing for true fans of the sport", although the game also includes an Arcade Mode for beginners[^ref-3][^ref-1].
 
-The game features the official 2002 NASCAR Winston Cup Series season with authentic cars, teams, and drivers including Jeff Gordon, Bobby Labonte, Dale Earnhardt Jr., and Tony Stewart[^ref-15][^ref-14]. It offers 24 tracks, three more than NASCAR Racing 4's 21: the new real-life Winston Cup venues Chicagoland Speedway and Kansas Speedway, plus the fictional Coca-Cola Superspeedway[^ref-14]. Reviewers singled out its new driving aids and tutorials as making the famously demanding series more approachable for newcomers without diluting the simulation[^ref-14][^ref-6].
+The game features the official 2002 NASCAR Winston Cup Series season with authentic cars, teams, and drivers including Jeff Gordon, Bobby Labonte, Dale Earnhardt Jr., and Tony Stewart[^ref-14][^ref-15]. It offers 24 tracks, three more than NASCAR Racing 4's 21: the new real-life Winston Cup venues Chicagoland Speedway and Kansas Speedway, plus the fictional Coca-Cola Superspeedway[^ref-14]. Reviewers singled out its new driving aids and tutorials as making the famously demanding series more approachable for newcomers without diluting the simulation[^ref-14][^ref-6].
 
 > [!info]- Game Info
 > **Developer:** [[Papyrus Design Group]][^ref-1]
@@ -46,7 +46,7 @@ The simulation offers both Simulation Mode for driving experts and Arcade Mode f
 
 ### Structure and Progression
 
-The game recreates the 2002 NASCAR Winston Cup Series season: its 24 tracks are the 23 real venues on the 2002 schedule plus the fictional Coca-Cola Superspeedway, a symmetrical oval with two 36-degree banked corners where GameSpot found 240 mph-plus speeds "not uncommon"[^ref-14]. Players can run testing sessions, single races (with practice, qualifying, warm-up and race), or a full points-based championship season[^ref-13]. The garage offers detailed setup options covering fuel load, aerodynamics, weight bias and suspension, and the game models physics down to each tire's temperature after a race[^ref-13].
+The game recreates the 2002 NASCAR Winston Cup Series season: its 24 tracks include the fictional Coca-Cola Superspeedway, a symmetrical oval with two 36-degree banked corners where GameSpot found 240 mph-plus speeds "not uncommon"[^ref-14]. Players can run testing sessions, single races (with practice, qualifying, warm-up and race), or a full points-based championship season[^ref-13]. The garage offers detailed setup options covering fuel load, aerodynamics, weight bias and suspension, and the game models physics down to each tire's temperature after a race[^ref-13].
 
 According to GameSpot, NASCAR Racing 2002 Season was "the very first NASCAR sim to offer complete tours of each and every facility", narrated by stock-car legend Darrell Waltrip[^ref-14]. Separately, voiceover Driving Lessons covering car control, strategy and tactics were created by Papyrus co-founder Dave Kaemmer[^ref-8]. Sources disagree on the number of lessons: GameSpot describes a 10-lesson tutorial and IGN "ten tutorials", while PC Gamer counted "six extensive training videos"[^ref-14][^ref-17][^ref-6]. Reviewers noted that neither the lessons nor the tours are interactive[^ref-14][^ref-17].
 
@@ -83,7 +83,7 @@ Retrospective user ratings are mixed: MyAbandonware users rate it 4.9/5 from 18 
 
 ### Origins
 
-Sierra announced the game on December 27, 2001, as scheduled for release in February 2002. Producer Tom Faiano, described as a "six-year veteran of Papyrus", said: "Our vision was to create a driving experience that combined realism with accessibility", adding that "The driving lessons and the new driving aids will help new players get acclimated to actually driving the car"[^ref-34]. Sierra Entertainment president Mike Ryder called the NASCAR Racing series "one of our strongest franchises"[^ref-34]. The announcement promised every track in the 2002 NASCAR Winston Cup Series with that season's teams, drivers and sponsors, new driving lessons, a replay editor for building highlight reels, and track tours narrated by three-time NASCAR Winston Cup Series champion Darrell Waltrip[^ref-34].
+Sierra's announcement, posted by WorthPlaying on December 27, 2001, gave a February 2002 release. Producer Tom Faiano, described as a "six-year veteran of Papyrus", said: "Our vision was to create a driving experience that combined realism with accessibility", adding that "The driving lessons and the new driving aids will help new players get acclimated to actually driving the car"[^ref-34]. Sierra Entertainment president Mike Ryder called the NASCAR Racing series "one of our strongest franchises"[^ref-34]. The announcement promised every track in the 2002 NASCAR Winston Cup Series with that season's teams, drivers and sponsors, new driving lessons, a replay editor for building highlight reels, and track tours narrated by three-time NASCAR Winston Cup Series champion Darrell Waltrip[^ref-34].
 
 NASCAR Racing 2002 Season was developed by Papyrus Design Group, building directly on the momentum from NASCAR Racing 4's success[^ref-22]. The game was designed as both a successor to NASCAR Racing 4 and an official licensed racing game for the 2002 NASCAR season[^ref-1].
 
@@ -91,7 +91,7 @@ Accessibility was the main change reviewers noticed. GameSpot wrote that new dri
 
 ### Production
 
-MobyGames credits 159 people on the Windows version (74 developers and 85 thanks)[^ref-1]. Richard Yasi was Senior Designer and David Kaemmer was Technical Director and a Senior Engineer[^ref-1]. The Mac OS X version was ported by Westlake Interactive and published by Aspyr Media[^ref-1][^ref-2]; Macworld noted the conversion was streamlined for symmetrical multiprocessing[^ref-15].
+MobyGames credits 155 people on the Windows version (70 professional roles and 85 thanks)[^ref-1]. Richard Yasi was Senior Designer and David Kaemmer was Technical Director and a Senior Engineer[^ref-1]. The Mac OS X version was ported by Westlake Interactive and published by Aspyr Media[^ref-1][^ref-2]; Macworld noted the conversion was streamlined for symmetrical multiprocessing[^ref-15].
 
 ### Voice Cast
 
@@ -144,7 +144,7 @@ According to Wikipedia, citing Edge, the game sold at least 100,000 copies in th
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not available on Steam or GOG (checked 2026-11-12)
+- Not available on Steam or GOG
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/nascar-racing-2002-season-2002) - Community Dreamlist
 
 **Download / Preservation**
@@ -165,7 +165,7 @@ According to Wikipedia, citing Edge, the game sold at least 100,000 copies in th
 
 ## References
 
-[^ref-1]: [MobyGames - NASCAR Racing 2002 Season](https://www.mobygames.com/game/41672/nascar-racing-2002-season/) – Developer, credits (159 people), Westlake port, Aspyr publisher, modes, release dates, per-platform input devices
+[^ref-1]: [MobyGames - NASCAR Racing 2002 Season](https://www.mobygames.com/game/41672/nascar-racing-2002-season/) – Developer, credits (155 people), Westlake port, Aspyr publisher, modes, release dates, per-platform input devices
 [^ref-2]: [IGN - NASCAR Racing 2002 Season](https://www.ign.com/games/nascar-racing-2002-season/reviews) – Game summary, engine, Westlake/Aspyr listing
 [^ref-3]: [eBay Product Description](https://www.ebay.com/itm/126139280216) – Publisher product description (design philosophy)
 [^ref-5]: [Daily Downforce](https://dailydownforce.com/2002-nascar-racing-2002-season/) – Retrospective assessment
