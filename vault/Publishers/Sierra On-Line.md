@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-11-13'
+last_updated: '2026-12-07'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -171,7 +171,7 @@ This section lists games published by Sierra On-Line and its subsidiaries.[^ref-
 - **1989** — [[1989 - The Colonel's Bequest|The Colonel's Bequest]] — Notes: Laura Bow series
 - **1989** — [[1989 - Manhunter - San Francisco|Manhunter 2]] — Notes: Manhunter series
 - **1990** — [[1990 - Codename - Iceman|Codename: ICEMAN]] — Notes: Jim Walls
-- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] — Notes: First King's Quest with 256-colour VGA; first SCI1 adventure
+- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] — Notes: First King's Quest with 256-colour VGA; first SCI1 adventure[^ref-13]
 - **1990** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II]] — Notes: QFG series
 - **1990** — [[1990 - Conquests of Camelot - The Search for the Grail|Conquests of Camelot]] — Notes: Christy Marx
 - **1990** — [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose SCI remake (SCI0, EGA)]] — Notes: Remake
