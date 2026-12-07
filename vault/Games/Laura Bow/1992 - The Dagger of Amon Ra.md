@@ -68,18 +68,18 @@ Players interact with the environment using standard Sierra icons including Walk
 
 The game is divided into six distinct acts, with time passing automatically during exploration as suspects move on individual schedules[^ref-17]:
 
-- **Act I: A Nose for News** - Laura explores 1926 New York City, visiting locations including the newspaper office, police station, Lo Fat's Chinese Laundry, and the Harlem Swinger Speakeasy[^ref-18]
+- **Act I: A Nose for News** - Laura explores 1926 New York City, visiting locations including the offices of the New York Daily Register News Tribune[^ref-40], the police station, Lo Fat's Chinese Laundry, and the Harlem Swinger Speakeasy[^ref-18]
 - **Act II: Suspects on Parade** - The gala party at the Leyendecker Museum where Laura meets all the major characters; the act ends with the first murder[^ref-18][^ref-4]
 - **Act III: On the Cutting Edge** - Locked in the museum, Laura begins her investigation in earnest[^ref-18][^ref-1]
-- **Act IV: Museum of the Dead** - More bodies appear as Laura explores the museum's secret passages and hidden rooms[^ref-18]
-- **Act V: Rex Takes a Bite Out of Crime** - The investigation reaches its climax with dangerous encounters in the dinosaur exhibit[^ref-18]
+- **Act IV: Museum of the Dead** - More bodies appear and Steve disappears[^ref-37]; one of the museum's secret passages opens from the Mammalogy Lab[^ref-11][^ref-18]
+- **Act V: Rex Takes a Bite Out of Crime** - A hooded figure chases Laura through the museum; she finds a sect of Ra worshippers beneath it, rescues Steve and traps the murderer between the jaws of the talking T-Rex at the dinosaur exhibit[^ref-37][^ref-18]
 - **Act VI: The Coroner's Inquest** - A courtroom-style finale where Laura must identify the killers and motives; notably, players cannot save during this act[^ref-19]
 
 ### Puzzles and Mechanics
 
 The gameplay focuses primarily on exploration and clue-gathering rather than traditional puzzle-solving, though there are more instances of inventory item collection and usage compared to the first game[^ref-8].
 
-The game includes potentially frustrating "dead man walking" scenarios where essential items must be collected before leaving certain areas. If players miss cheese or snake-oil in early acts, they cannot complete the game[^ref-12]. The floppy version has an additional issue where failing to find Steve's boot in the medieval exhibit locks players out of completion[^ref-12].
+The game includes potentially frustrating "dead man walking" scenarios where essential items must be collected before leaving certain areas[^ref-12]. Computer Gaming World warned that if the player fails to collect the boot found in the medieval armor display during Act 4, it will be gone once Act 5 begins, and that the cheese from the security office and the snake oil from the mammalogy lab also need to be procured before Act 5[^ref-5]. TV Tropes adds that missing the wire cutters, cheese, snake oil, smelling salts or (floppy version only) Steve's boot before Act 5 means the game cannot be completed, while missing Watney's police file, Yvette's shoe, the bifocals and the red hair still allows the player to finish but without sufficient evidence for the best ending[^ref-27]. The CD version places the boot next to Steve in Act V if it was not collected earlier[^ref-27].
 
 The original floppy version features copy protection requiring players to answer trivia questions about Egyptian gods and goddesses, with answers found in the game manual[^ref-17]. This protection appears at the beginnings of Acts 1, 3, and 5[^ref-27]. The CD-ROM version removed this requirement entirely[^ref-21].
 
@@ -130,7 +130,7 @@ The elaborate death scenes, in which each victim meets a gruesome end tied to a 
 - **Writer:** [[Josh Mandel]]
 - **Additional Written Material:** [[Lorelei Shannon]][^ref-29]
 - **Composer:** [[Chris Braymen|Christopher G. Braymen]]
-- **Lyrics, "The Archaeologist Song":** Bruce J. Balfour[^ref-29]
+- **Lyrics, "The Archaeologist Song":** Bruce J. Balfour; vocals by Susan Kehler[^ref-29]
 - **Music Director:** [[Mark Seibert]], who also played guitar on "The Archaeologist Song"[^ref-29]
 - **Executive Producer:** [[Ken Williams]][^ref-29]
 - **Creative Director:** [[Bill Davis]][^ref-1]
@@ -140,6 +140,37 @@ The elaborate death scenes, in which each victim meets a gruesome end tied to a 
 - **Art Director:** Cheryl Sweeney[^ref-29]
 - **Cover Illustration:** John Gamache[^ref-29]
 - **CD Producer:** Daniel Carver[^ref-29]
+
+### Voice Cast
+
+The cast below is from the 1993 CD-ROM version, which added voice acting; the original 1992 floppy release has no speech[^ref-1][^ref-8].
+
+| Actor | Characters |
+|-------|------------|
+| [[Leslie Balfour\|Leslie Wilson]] (later Leslie Balfour)[^ref-29][^ref-17] | Laura Bow, Yvette Delacroix, Narrator |
+| Bruce J. Balfour[^ref-29] | Dr. Pippin Carter, Wolf Heimlich, Lawrence "Ziggy" Ziegfeld |
+| Josh Mandel[^ref-29] | Steve Dorian, Crodfoller T. Rhubarb, Henri Le Mort, Rex the Talking Dinosaur, Rocco the Taxi Driver |
+| John Smoot[^ref-29] | Detective Ryan O'Riley |
+| Kelli Spurgeon[^ref-29] | Dr. Olympia Myklos |
+| Richard Aronson[^ref-29] | Rameses Najeer |
+| Cynthia L. Swafford[^ref-29] | Countess Lavinia Waldorf-Carlton |
+| Dennis Lewis[^ref-29] | Ernie Leech |
+| Michael Eppley[^ref-29] | Dr. Ptahsheptut "Tut" Smith |
+| Neal Grandstaff[^ref-29] | Sam Augustini |
+| Robert W. Lindsley[^ref-29] | Lo Fat |
+| Brian K. Hughes[^ref-29] | Bartender/Bouncer |
+| Barry T. Smith[^ref-29] | Biff/Desk Sergeant |
+| Daniel Carver[^ref-29] | Bob the Taxi Driver |
+| [[Stuart Moulder]][^ref-29] | Blue Person |
+| J. Mark Hood[^ref-29] | Drunk |
+| [[Jane Jensen]][^ref-29] | Flapper |
+| James O'Keefe[^ref-29] | Luigi |
+| Robert Holmes[^ref-29] | Writing Man |
+| [[Lorelei Shannon]][^ref-29] | Stinky |
+| [[Scott Murphy]][^ref-29] | Miscellaneous People |
+| Pat Murphy[^ref-29] | Screams and Moans |
+
+Most of the voices were Sierra staff members, among them Jane Jensen as the flapper[^ref-8][^ref-38][^ref-35]. The lead, Leslie Wilson, who voiced Laura, Yvette and the narrator, was not Sierra staff: she auditioned for Bruce Balfour and was cast as Yvette; when no Laura or narrator could be found locally, she was asked to voice those too[^ref-17]. Josh Mandel's voice for Steve Dorian was electronically lowered[^ref-17]. One GOG.com user review called the voice acting "attrotious [sic] but in an endearing way"[^ref-6].
 
 ### Technical Achievements
 
@@ -159,18 +190,15 @@ Lisa Crabtree, Sierra's receptionist, posed as Laura Bow for the box cover[^ref-
 
 **CD-ROM Version:**[^ref-30]
 - **Resolution:** 320x200, 256 colors (VGA)
-- **Media:** 1 CD-ROM
+- **Media:** 1 CD-ROM[^ref-3]
 - **Audio:** All major sound cards including Roland MT-32, General MIDI, Roland Sound Canvas[^ref-18]
 - **Size:** 271 MB (GOG version)[^ref-6]
 - **Additional:** Full voice acting, including narration
 
-**System Requirements:**[^ref-30]
-- **OS:** MS-DOS 5.0 or Windows 3.0 or greater
-- **Processor:** 286 or better[^ref-5]
-- **RAM:** 640 KB RAM
-- **CD-ROM:** 2x CD-ROM (for CD version)
-- **Hard Drive:** 3 MB minimum, 15 MB recommended
-- **Input:** Mouse required
+**System Requirements:**
+- **Floppy version:** IBM and compatibles, 286 or better[^ref-5]
+- **CD-ROM version:** CD-ROM, 2 MB RAM, DOS 5.0, 386SX or better, VGA, mouse; Windows 3.0 MME or 3.1 for the Windows version[^ref-3]
+- **Original requirements (Sierra Help):** MS-DOS 5.0 or Windows 3.0 or greater; 286 or better; 2x CD-ROM; 640 KB RAM; 3 MB hard drive space minimum, 15 MB recommended; mouse[^ref-30]
 
 ### Cut Content
 
@@ -212,10 +240,10 @@ The game contains numerous Sierra in-jokes and cultural references:
 - **King's Quest References:** A unicorn in storage vats bears a note reading "Possibly left over from a King's Quest game"; King Edward of Daventry appears preserved in alcohol in the preservation lab[^ref-8]
 - **EcoQuest Reference:** The star "Deneb Kaitos Ecoquestus" references Sierra's ecological adventure series[^ref-8]
 - **Anonymous Bosch Painting:** Shows skeletons torturing "a dead king named Graham"[^ref-8]
-- **Buy Sierra Products:** Hieroglyphics in a passage translate to "buy Sierra products"[^ref-9]
+- **Buy Sierra Products:** Hieroglyphics in a passage translate to "buy Sierra products"[^ref-40]
 - **The Prisoner Reference:** When inspecting an NPC at the speakeasy, Laura's observation quotes "Questions are a burden to others; answers are a burden to oneself," paraphrasing the 1967-68 TV series[^ref-34]
 - **Ronald Reagan Joke:** One player recalled on the AGD Interactive forums that the 3.5" floppy version described a building behind the newspaper office as "The Ronald Reagan Home For the Mentally Bewildered," and that it seemed to be gone from later versions "as far as I can tell"; no other source confirms it[^ref-28]
-- **Oakhurst Reference:** Using the magnifying glass on the glass reveals a reference to Sierra's hometown of Oakhurst, California[^ref-9]
+- **Oakhurst Reference:** Using the magnifying glass on the glass reveals a reference to Sierra's hometown of Oakhurst, California[^ref-40]
 - **Clara Bow Tribute:** Laura Bow's name is a pun on silent film star Clara Bow[^ref-1]
 
 Clicking on the empty pyramid case where the dagger should be displays: "Congratulations! You've cracked the case of the Dagger of Amon Ra"[^ref-17].
@@ -229,37 +257,6 @@ The ending depends on two things:
 - The answers given to the questions at the Coroner's Inquest[^ref-1]
 
 The manual adds that asking as many questions as possible yields more notebook entries, and with them more information and a better chance at a successful conclusion[^ref-14].
-
-### Voice Cast
-
-The cast below is from the 1993 CD-ROM version, which added voice acting; the original 1992 floppy release has no speech[^ref-1][^ref-8].
-
-| Actor | Characters |
-|-------|------------|
-| [[Leslie Balfour\|Leslie Wilson]] (later Leslie Balfour)[^ref-29][^ref-17] | Laura Bow, Yvette Delacroix, Narrator |
-| Bruce J. Balfour[^ref-29] | Dr. Pippin Carter, Wolf Heimlich, Lawrence "Ziggy" Ziegfeld |
-| Josh Mandel[^ref-29] | Steve Dorian, Crodfoller T. Rhubarb, Henri Le Mort, Rex the Talking Dinosaur, Rocco the Taxi Driver |
-| John Smoot[^ref-29] | Detective Ryan O'Riley |
-| Kelli Spurgeon[^ref-29] | Dr. Olympia Myklos |
-| Richard Aronson[^ref-29] | Rameses Najeer |
-| Cynthia L. Swafford[^ref-29] | Countess Lavinia Waldorf-Carlton |
-| Dennis Lewis[^ref-29] | Ernie Leech |
-| Michael Eppley[^ref-29] | Dr. Ptahsheptut "Tut" Smith |
-| Neal Grandstaff[^ref-29] | Sam Augustini |
-| Robert W. Lindsley[^ref-29] | Lo Fat |
-| Brian K. Hughes[^ref-29] | Bartender/Bouncer |
-| Barry T. Smith[^ref-29] | Biff/Desk Sergeant |
-| Daniel Carver[^ref-29] | Bob the Taxi Driver |
-| [[Stuart Moulder]][^ref-29] | Blue Person |
-| J. Mark Hood[^ref-29] | Drunk |
-| [[Jane Jensen]][^ref-29] | Flapper |
-| James O'Keefe[^ref-29] | Luigi |
-| Robert Holmes[^ref-29] | Writing Man |
-| [[Lorelei Shannon]][^ref-29] | Stinky |
-| [[Scott Murphy]][^ref-29] | Miscellaneous People |
-| Pat Murphy[^ref-29] | Screams and Moans |
-
-Most of the voices were Sierra staff members, among them Jane Jensen as the flapper[^ref-8][^ref-38][^ref-35]. The lead, Leslie Wilson, who voiced Laura, Yvette and the narrator, was not Sierra staff: she auditioned for Bruce Balfour and was cast as Yvette; when no Laura or narrator could be found locally, she was asked to voice those too[^ref-17]. Josh Mandel's voice for Steve Dorian was electronically lowered[^ref-17]. One GOG.com user review called the voice acting "attrotious [sic] but in an endearing way"[^ref-6].
 
 ## Legacy
 
@@ -301,8 +298,6 @@ Josh Mandel later said he thought the game "got too hard at the end" and that it
 
 **Purchase / Digital Stores**
 - [GOG.com](https://www.gog.com/en/game/the_dagger_of_amon_ra) - ScummVM-based version
-
-**Download / Preservation**
 
 **Manuals & Extras**
 - [Game Manual (Archive.org)](https://archive.org/stream/Laura_Bow_Dagger_Of_Amon_Ra_Manual/Laura_Bow_Dagger_Of_Amon_Ra_Manual_djvu.txt)
@@ -349,3 +344,4 @@ Josh Mandel later said he thought the game "got too hard at the end" and that it
 [^ref-37]: [The Adventurers' Guild – Won!](https://advgamer.blogspot.com/2017/10/the-dagger-of-amon-ra-won.html) – endgame playthrough, O'Riley as the killer, DOSBox "out of handles" error
 [^ref-38]: [Sierra Chest – Laura Bow 2](https://www.sierrachest.com/index.php?a=games&id=34&title=laura-bow-2) – "also included in the 1997 King's Quest Collection, as well as in the Roberta Williams Anthology"; CD-ROM voices by Leslie Balfour and other Sierra employees
 [^ref-39]: [MobyGames – Stuart Moulder credits](https://www.mobygames.com/person/6024/stuart-moulder/credits/) – "Special Thanks" for The Dagger of Amon Ra (1992, DOS)
+[^ref-40]: [Sierra Chest – Laura Bow 2 Walkthrough (Act I, Oakhurst and "buy Sierra products")](https://www.sierrachest.com/index.php?a=games&id=34&title=laura-bow-2&fld=walkthrough&pid=100) – Daily Register News Tribune as Act I opening, Oakhurst glass reference, hieroglyphics "buy Sierra products"
