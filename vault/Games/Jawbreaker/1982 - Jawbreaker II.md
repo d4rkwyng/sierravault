@@ -10,7 +10,7 @@ series: Jawbreaker
 engine: Machine Language
 protagonist: The Jawbreaker (a set of teeth)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Jawbreaker II is a 1982 Sierra On-Line arcade game programmed by Chuck
   Bueche ("Chuckles"), a set of teeth eating candies across five horizontal levels,
   based on the Atari 2600 version of Jawbreaker rather than the Pac-Man-style original.
@@ -18,7 +18,7 @@ tags: [1980s, jawbreaker, sierra]
 ---
 # Jawbreaker II
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -86,7 +86,7 @@ Ratings on modern databases are modest:
 | MobyGames | 40% | Critic average from a single rating[^ref-1] |
 | Atarimania | 5.6/10 | Atari 8-bit version, 16 user votes[^ref-3] |
 | Lemon64 | 6/10 | C64 version, review by Sebatianos[^ref-2] |
-| MyAbandonware | 4.67/5 | 6 user votes[^ref-10] |
+| MyAbandonware | 4.7/5 | 6 user votes[^ref-10] |
 
 User comments are mixed. One Lemon64 commenter called the C64 version "Well executed but terribly tedious"[^ref-2]. A MyAbandonware commenter found it "Good for the occasional, casual play. A variation on the Pacman style of play"[^ref-10].
 
@@ -120,6 +120,8 @@ Video Games reported that the VIC-20 version plays two tunes, "The French Can-Ca
 ## Legacy
 
 In 2014, Maggoo and Makinavaja released an MSX adaptation of the TI-99/4A version. It was the second entry in the MSXdev'14 competition[^ref-17].
+
+In 2016 CollectorVision released a Jawbreaker II cartridge for ColecoVision-compatible systems, programmed by Maggoo. The company describes it as a pre-release, because it shipped without sound, and says a version with sound was published in 2019 as *Jawbreaker 1&2*[^ref-42].
 
 ### Collections
 
@@ -179,3 +181,4 @@ In October 2026 the ColecoVision & ADAM Museum announced a Coleco ADAM "Best of 
 [^ref-40]: [Electronic Games Hotline, Vol. 2 No. 9 (4 December 1983)](https://archive.org/details/hotline-reese-v02-n09-1983-12-04) - "TI went to Sierra On-Line for 'Jawbreaker II'"
 [^ref-39]: [Joystik, Vol. 2 No. 3 (December 1983)](https://archive.org/details/joystik_magazine-1983-12) - VIC-20 review signed MB: "without a challenge this cart has no appeal for any age level"
 [^ref-41]: [ColecoVision & ADAM Museum – Best of Sierra On-Line V1 - V4 (10/26/2026)](https://www.colecovisionadam.com/Coleco/adam/NEWS_Updates_2026.php) - Coleco ADAM collection announcement; Volume 1: Troll's Tale & Jawbreaker II; no release date given
+[^ref-42]: [CollectorVision – Jawbreaker II](https://collectorvision.com/games/jawbreaker2.php) - ColecoVision-compatible cartridge, programmer Maggoo, release date 2016; trivia: "pre-release as it came without sound", 2019 *Jawbreaker 1&2* with sound
