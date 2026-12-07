@@ -7,12 +7,12 @@ first_release: 1980
 last_release: 1984
 total_games: 12
 genre: "Adventure (pre-AGI)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-07"
 ---
 
 # Hi-Res Adventures Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -48,10 +48,10 @@ Hi-Res Cribbage's release date is disputed: a 1986 *Computist* softkey article s
 
 ## Mystery House (1980) — the founding entry
 
-[[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] is the most historically significant entry in the series. Roberta Williams had played *Adventure* on a remote terminal Ken had at the house for one of his jobs.[^ref-3] The couple then implemented Mystery House in a single month. With 100 blank disks, Ziploc bags for packaging and a couple of magazine advertisements, On-Line Systems "was born in earnest in May of 1980".[^ref-3] The [[Ken Williams]] and [[Roberta Williams]] pages date the founding of On-Line Systems to 1979; Maher's May 1980 date refers to the launch of the business with its first products.
+[[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] is the most historically significant entry in the series. Roberta Williams had played *Adventure* on a remote terminal Ken had at the house for one of his jobs.[^ref-3] The couple then implemented Mystery House in a single month. With 100 blank disks, Ziploc bags for packaging and a couple of magazine advertisements, On-Line Systems "was born in earnest in May of 1980".[^ref-3] The [[Ken Williams]] page dates the founding of On-Line Systems to 1979, and the [[Roberta Williams]] page gives 1979–80; Maher's May 1980 date refers to the launch of the business with its first products.
 
 **Key features:**
-- **Graphics with text**: line-art pictures of each location accompanied the text parser.[^ref-2]
+- **Graphics with text**: pictures accompanied the text parser, the first home computer game to combine graphics with text.[^ref-2]
 - **Mystery genre**: the story was inspired by Agatha Christie's *And Then There Were None*; the player meets seven people in an abandoned Victorian house.[^ref-2]
 - **Sales**: accounts differ. Jimmy Maher gives 10,000 copies.[^ref-7] The often-quoted figures of about 15,000 copies and $167,000 in revenue come from Wikipedia's Sierra article, whose cited sources do not contain them, so they are unconfirmed (see [[Roberta Williams]]).
 
@@ -95,11 +95,11 @@ Ken and Roberta Williams jointly received the inaugural Industry Icon Award at T
 
 ## Playing Today
 
-The original Hi-Res Adventures were Apple II programs on 5¼-inch disks. Checks of the Steam and GOG catalogs on 2026-11-11 found no store listing for any of the numbered Hi-Res Adventures. The Internet Archive's Software Library offers *Mystery House* as an Apple II disk image that runs in the browser through its emulator, with the 1980 On-Line Systems release listed as the source.[^ref-33]
+The original Hi-Res Adventures were Apple II programs on 5¼-inch disks. Neither Steam nor GOG lists any of the numbered Hi-Res Adventures. The Internet Archive's Software Library offers *Mystery House* as an Apple II disk image that runs in the browser through its emulator, with the 1980 On-Line Systems release listed as the source.[^ref-33]
 
 ### Mystery House (2027) on Steam
 
-A new 3D game based on Roberta Williams's original is listed on Steam as *Mystery House*, from developer Guillotine Games and publisher MMMera, Inc. As of 2026-11-11 the page shows "Coming Q2 2027", lists Windows as the only platform, and has a separate demo entry. Its short description calls it "a first and third-person horror revival of Roberta Williams' Mystery House", in which "a game night in an abandoned Victorian House turns deadly". The store text describes "a full 3D revival" with "a deeper modern narrative, voice acting, and cinematic staging" and multiple endings; it is a new interpretation of the premise rather than the 1980 game itself.[^ref-32]
+A new 3D game based on Roberta Williams's original is listed on Steam as *Mystery House*, from developer Guillotine Games and publisher MMMera, Inc. The store page gives a planned release date of 2027, lists Windows as the only platform, and has a separate demo entry. Its short description calls it "a first and third-person horror revival of Roberta Williams' Mystery House", in which "a game night in an abandoned Victorian House turns deadly". The store text describes "a full 3D revival" with "a deeper modern narrative, voice acting, and cinematic staging" and multiple endings; it is a new interpretation of the premise rather than the 1980 game itself.[^ref-32]
 
 ## See Also
 
@@ -144,7 +144,7 @@ A new 3D game based on Roberta Williams's original is listed on Steam as *Myster
 [^ref-29]: [Softalk, February 1981 (Vol. 1 No. 6), Internet Archive](https://archive.org/details/softalkv1n06feb1981) — "Cribbage by Warren Schwader and Superscript by David Kidwell represent the first attempt by On-Line Systems to publish programs totally generated by outside authors"
 [^ref-30]: [Hardcore Computist #35 — Softkey for Hi-Res Cribbage (Internet Archive)](https://archive.org/details/computist-scan-35) — William Hinger: "This game was released in 1980"
 [^ref-31]: [Retro365 — Hi-Res Cribbage, Warren Schwader, one of the first-hired programmers](https://retro365.blog/2021/02/19/bits-from-my-personal-collection-hi-res-cribbage-by-warren-schwader-on-line-systems-first-hire/) — Ernst Krogtoft: "re-released on floppy under the name Hi-Res Cribbage in early 1981"
-[^ref-32]: [Steam — Mystery House (Guillotine Games)](https://store.steampowered.com/app/3108560/Mystery_House/) — Checked 2026-11-11: developer Guillotine Games, publisher MMMera, Inc; "Coming Q2 2027"; "A first and third-person horror revival of Roberta Williams' Mystery House"
+[^ref-32]: [Steam — Mystery House (Guillotine Games)](https://store.steampowered.com/app/3108560/Mystery_House/) — developer Guillotine Games, publisher MMMera, Inc; planned release date 2027; "A first and third-person horror revival of Roberta Williams' Mystery House"
 [^ref-33]: [Internet Archive — Hi-Res Adventure #1: Mystery House (On-Line Systems) (1980)](https://archive.org/details/Hi-Res_Adventure_1_Mystery_House_1980_On-Line_Systems) — Software Library item, Apple II (emulator apple2e), browser-playable
 [^ref-34]: [Softalk, December 1981 (Vol. 2 No. 4), Internet Archive](https://archive.org/details/softalkv2n04dec1981) — "Hi-Res Adventure #4: Ulysses and the Golden Fleece. By Bob Davis and Ken Williams"; On-Line ad: "ULYSSES is a HI-RES Adventure epic set in ancient Greece"
 [^ref-35]: [HistoryLink — Williams, Roberta Lynn (b. 1953)](https://www.historylink.org/File/20912) — "Mystery House was the first game in what would become a series of six adventures called Hi-Res Adventures published between 1980 and 1983."
