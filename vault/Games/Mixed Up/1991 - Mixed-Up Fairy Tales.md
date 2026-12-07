@@ -10,7 +10,7 @@ series: Mixed-Up
 engine: SCI1
 protagonist: Player-selected child character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Mixed-Up Fairy Tales is an educational adventure game released in 1991
   by Sierra On-Line for MS-DOS. Players help the dragon Bookwyrm restore five classic
   fairy tales that the mischievous Bookend has mixed up.
@@ -18,7 +18,7 @@ tags: [1990s, educational, mixed-up, sci, sierra]
 ---
 # Mixed-Up Fairy Tales
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -98,9 +98,11 @@ User reviews on MobyGames present a mixed picture. One reviewer noted that the g
 
 The Adventure Gamer blog's retrospective analysis characterized the game as "very much a First Steps to Adventure-styled title, not something that really offers much for an older audience"[^ref-7]. The reviewer suggested that, when playing alongside a young child, having no voice acting may have actually helped[^ref-7].
 
+In a 2016 PCWorld round-up of point-and-click adventures for children, Benj Edwards found the graphics and audio "slightly inferior to its precursor" and the interface "a little frustrating at times", and thought the subject matter "geared toward a slightly older audience than Mixed Up Mother Goose", while calling it "still a solid title if you're hungry for kid-friendly retro adventure fare".[^ref-35]
+
 **Aggregate Scores:**
-- **MobyGames:** 83% (critic average, based on a single critic rating)[^ref-4]; players' average 3.9 out of 5 (10 ratings, 2 reviews)[^ref-26]; Moby Score 7.5 (as of November 2026)[^ref-4]
-- **MyAbandonware:** 4.22/5 (user rating, as of October 2026)[^ref-3]
+- **MobyGames:** 83% (critic average, based on a single critic rating)[^ref-4]; players' average 3.9 out of 5 (10 ratings, 2 reviews)[^ref-26]; Moby Score 7.5[^ref-4]
+- **MyAbandonware:** 4.2/5 (27 votes)[^ref-3]
 
 ## Development
 
@@ -189,7 +191,7 @@ Mixed-Up Fairy Tales was part of Sierra's Discovery Series of educational titles
 
 ### Collections
 
-The game has not been officially re-released on modern digital platforms. It remains unavailable on GOG.com despite user requests[^ref-17], no Steam release exists[^ref-20], and the ScummVM wiki lists it as not available for purchase[^ref-32]. ScummVM has supported the game since version 1.2.0[^ref-32].
+The game has not been officially re-released on modern digital platforms. It remains unavailable on GOG.com despite user requests[^ref-17], no Steam release exists[^ref-20][^ref-35], and the ScummVM wiki lists it as not available for purchase[^ref-32]. ScummVM has supported the game since version 1.2.0[^ref-32].
 
 ### Fan Projects
 
@@ -241,7 +243,7 @@ Players who grew up with it have asked for a re-release, with one GOG user writi
 [^ref-16]: [Sierra Gamers – Ken Williams](https://www.sierragamers.com/ken-williams/) – "club" philosophy quote
 [^ref-17]: [GOG.com Dreamlist – Mixed-Up Fairy Tales](https://www.gog.com/wishlist/games/mixedup_fairy_tales) – user requests for release, soundtrack request, nostalgia comments
 [^ref-18]: [Sierra Help Pages – Sound Drivers](https://sierrahelp.com/Patches-Updates/Patches-Updates-Misc/UpdatedSoundCardDrivers.html) – after-market General MIDI driver and TALEGM.PAT patch, installation instructions
-[^ref-20]: Steam Store – No Steam listing found (search checked October 29, 2026) – game not available on Steam
+[^ref-20]: Steam Store – No Steam listing found – game not available on Steam
 [^ref-21]: [Speedrun.com – Mixed-Up Fairy Tales Guide](https://www.speedrun.com/mixed_up/guides/k9g12) – speedrun strategies, donkey rescue routing
 [^ref-22]: [Internet Archive – Mixed-Up Fairy Tales](https://archive.org/details/mixedupfairytalespc) – Kryoflux preservation, 3.5" floppy disk format
 [^ref-23]: [A Games Room – Mixed-Up Fairy Tales](https://www.agamesroom.com/game/muft) – file size, random object placement, reading/logic/problem-solving skills
@@ -256,3 +258,4 @@ Players who grew up with it have asked for a re-release, with one GOG user writi
 [^ref-32]: [ScummVM Wiki – Mixed-Up Fairy Tales](https://wiki.scummvm.org/index.php?title=Mixed-Up_Fairy_Tales) – not available for purchase, supported since ScummVM 1.2.0
 [^ref-33]: [PC Games, August/September 1992, pp. 77–78 – Cynthia E. Field, "Mixed Up Fairy Tales"](https://archive.org/details/pc-games-1992-08) – period scan, checked against page images; Bookend's stolen pieces (Jack's beans, Cinderella's pumpkin), Snow White's dwarves' house, icon interface, Fairy Tales menu, ages 7 and up, lapware, 20 save slots, verdict quote
 [^ref-34]: [PC Zone Issue 3 (June 1993), pp. 80–82 – Phil South, "That's Edutainment!"](https://archive.org/details/pczone-magazine-complete-collection) – period scan (file PC_Zone_Issue_3__June_1993), checked against page images; 8/10, age range 7–adult, sub-scores, £34.99 price, June 1993 cover date
+[^ref-35]: [PCWorld – Benj Edwards, "Retro Tech: Classic point-and-click adventure games for kids" (April 8, 2016)](https://www.pcworld.com/article/420391/retro-tech-classic-point-and-click-adventure-games-for-kids.html) – Mixed Up Fairy Tales entry: graphics and audio "slightly inferior to its precursor"; "not for sale on Steam or GOG"
