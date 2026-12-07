@@ -10,7 +10,7 @@ series: A-10 Tank Killer
 engine: Dynamix' Terrain and 3DSpace technologies
 protagonist: A-10 Warthog Pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: '**Silent Thunder: A-10 Tank Killer II** is a flight simulation video
   game developed by Dynamix and published by Sierra On-Line in 1996 for Windows
   95 and Windows 3.1, the sequel to 1989''s A-10 Tank Killer.'
@@ -18,11 +18,11 @@ tags: [1990s, a-10-tank-killer, sierra, simulation]
 ---
 # Silent Thunder: A-10 Tank Killer II
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
-**Silent Thunder: A-10 Tank Killer II** is a flight simulation video game developed by Dynamix and published by Sierra On-Line in 1996[^ref-1][^ref-2]. The Dynamix wiki and Wikidata give a release date of February 29, 1996, while Wikipedia says March 1996[^ref-1][^ref-34][^ref-14], as does GameSpot's 1997 data panel ("03/96")[^ref-13]. The game serves as the sequel to A-10 Tank Killer, which was released six years earlier[^ref-3]. Players take the role of an American A-10 Thunderbolt II aircraft pilot who fights in various campaigns across the world in order to keep peace[^ref-4].
+**Silent Thunder: A-10 Tank Killer II** is a flight simulation video game developed by Dynamix and published by Sierra On-Line in 1996[^ref-1][^ref-2]. The Dynamix wiki and Wikidata give a release date of February 29, 1996, while Wikipedia says March 1996[^ref-1][^ref-34][^ref-14], as does GameSpot's 1997 data panel ("03/96")[^ref-13]. The game serves as the sequel to A-10 Tank Killer[^ref-3]. Players take the role of an American A-10 Thunderbolt II aircraft pilot who fights in various campaigns across the world in order to keep peace[^ref-4].
 
 The game simulates the Fairchild-Republic A-10A Thunderbolt II, a very powerful anti-tank aircraft developed for the US Air Force in the 1970s[^ref-2]. Designed to give the beginning gamer an introduction to flight simulation, Silent Thunder delivers intense gameplay and serious details while remaining accessible to newcomers[^ref-16].
 
@@ -130,7 +130,7 @@ Silent Thunder was developed as a sequel to the original A-10 Tank Killer[^ref-3
 
 ### Production Team
 
-MobyGames credits 56 people[^ref-25]. Key roles:
+MobyGames credits 55 people[^ref-25]. Key roles:
 
 | Name | Role |
 |------|------|
@@ -142,7 +142,7 @@ MobyGames credits 56 people[^ref-25]. Key roles:
 | Loudmouth | Original Music |
 | Jay Balakrishnan | Executive Producer |
 
-MobyGames notes that 21 people credited here were also credited on Dynamix's *Aces of the Deep*[^ref-2].
+MobyGames notes that 21 people credited here were also credited on Dynamix's *Aces of the Deep*[^ref-25].
 
 ### Music and Audio
 
@@ -187,7 +187,7 @@ GameSpot's review said Silent Thunder "has one of the shortest, meanest cinemati
 
 ### A-10 Simulation Genre
 
-Silent Thunder followed Dynamix's *A-10 Tank Killer* (1989) as the second game in the series[^ref-3]. Its working title was *Silent Thunder: A-10 Revenge*[^ref-25]. Combined sales of A-10 Tank Killer and its sequel surpassed 250,000 units by the end of March 1996[^ref-35].
+Silent Thunder followed Dynamix's *A-10 Tank Killer* (1989) as the second game in the series[^ref-3]. MobyGames also lists it as *Silent Thunder: A-10 Revenge*[^ref-2]. Sierra's annual report for the fiscal year ended March 31, 1996 said its two-title A-10 Tank Killer series had sold more than 250,000 copies[^ref-35].
 
 ## Technical Specifications
 
@@ -250,7 +250,7 @@ Silent Thunder followed Dynamix's *A-10 Tank Killer* (1989) as the second game i
 [^ref-22]: [Reddit Discussion](https://www.reddit.com/r/gamemusic/comments/1nrvlf/does_anyone_remember_this_amazing_original/) – Specific track appreciation
 [^ref-23]: [Sierra Gamers Forum](https://www.sierragamers.com/forums/topic/silent-thunder-a-10-tank-killer-ii-where-to-get-the-sheet-music/) – Fan interest in soundtrack
 [^ref-24]: [MobyGames Action Pack](https://www.mobygames.com/game/41881/action-pack-earthsiege-2-silent-thunder/) – Compilation release details
-[^ref-25]: [MobyGames Credits (Windows)](https://www.mobygames.com/game/632/silent-thunder-a-10-tank-killer-ii/credits/windows/) – Full 56-person credits list; working title
+[^ref-25]: [MobyGames Credits (Windows)](https://www.mobygames.com/game/632/silent-thunder-a-10-tank-killer-ii/credits/windows/) – Full 55-person credits list; credit overlap with Aces of the Deep (21 people)
 [^ref-26]: [Computer Gaming World #143 (June 1996)](https://archive.org/details/Computer_Gaming_World_Issue_143) – Scott A. May's review text; Chips & Bits mail-order ad ("sequel to the highly successful A-10 Tank Killer")
 [^ref-27]: [Computer Game Review, May 1996](https://archive.org/details/computer-game-review-may-1996) – Frank Snyder's review (CGR Rating 87; 14 weapons; arcade-style play; Map Screen and map-boundary gripes)
 [^ref-28]: [PC Games, June 1996](https://archive.org/details/pc-games-vol.-3-no.-06-june-1996) – Anthony Lukban's review, "Serious PC pilots need not apply"
