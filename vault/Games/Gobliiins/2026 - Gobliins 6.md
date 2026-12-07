@@ -11,7 +11,7 @@ series: Gobliiins
 engine: Adventure Game Studio
 protagonist: Fingus, Winkle
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: '*Gobliins 6: The Madmen of the Year 1000* is a 2026 2D point-and-click puzzle adventure and a direct
   sequel to *Gobliins 2: The Prince Buffoon*, reuniting the goblin duo Fingus and Winkle.'
 tags: [adventure, gobliiins, puzzle, sierra]
@@ -19,7 +19,7 @@ composer: [Butterfly Tea Music]
 ---
 # Gobliins 6: The Madmen of the Year 1000
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -75,13 +75,13 @@ The Kickstarter campaign lists these improvements over *Gobliiins 5*:[^ref-1][^r
 
 ### Contemporary Reviews
 
-As of November 2026 (checked November 11), searches turned up no professional critic reviews of *Gobliins 6*, and it has no aggregate critic score. It also has no GOG listing (checked November 11, 2026). Press coverage so far has been news rather than reviews: Adventure Gamers and Multiplayer.it reported the crowdfunding launch in October 2024, and Indie Retro News covered the itch.io launch on February 10, 2026, reporting that players could "download and play" it from that day.[^ref-2][^ref-15][^ref-26]
+As of December 2026, *Gobliins 6* has no aggregate critic score and no GOG listing. Press coverage so far has been news rather than reviews: Adventure Gamers and Multiplayer.it reported the crowdfunding launch in October 2024, and Indie Retro News covered the itch.io launch on February 10, 2026, reporting that players could "download and play" it from that day.[^ref-2][^ref-15][^ref-26]
 
 ### Modern Assessment
 
 Reception so far comes from player ratings.
 
-**Aggregate Scores** (as of November 2026): Steam 87% positive of 24 user reviews ("Positive")[^ref-14]; itch.io 5.0 out of 5 from 17 ratings.[^ref-20]
+**Aggregate Scores** (as of December 2026): Steam 88% positive of 25 user reviews ("Positive")[^ref-14]; itch.io 5.0 out of 5 from 17 ratings.[^ref-20]
 
 One itch.io player called it "definitely the second best game in the series, next to Goblins3," praising the "humor, graphics, and animation" and adding that "the music is much better compared to Gobliiins5."[^ref-23]
 
@@ -210,7 +210,7 @@ Gilhodes created the visual look of the series and its characters at Coktel Visi
 
 ## References
 
-[^ref-1]: [Kickstarter – Gobliins 6 by Pierre Gilhodes](https://www.kickstarter.com/projects/pierregilhodes/gobliins6) – Campaign story, improvements over Gobliiins 5, funding use, Oct 10–Nov 9 2024 funding period, €4,000 goal, current €11,448 / 470 backers (checked 2026-11-12)
+[^ref-1]: [Kickstarter – Gobliins 6 by Pierre Gilhodes](https://www.kickstarter.com/projects/pierregilhodes/gobliins6) – Campaign story, improvements over Gobliiins 5, funding use, Oct 10–Nov 9 2024 funding period, €4,000 goal, €11,448 / 470 backers
 [^ref-2]: [Adventure Gamers – Gobliins 6: A Quirky Comeback Adventure](https://web.archive.org/web/20241023012845/https://adventuregamers.com/news/view/gobliins6-a-quirky-comeback-adventure) – Game announcement and story details
 [^ref-4]: [Wikipedia – Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) – Series history, naming convention, Gobliins 2 characters, Gobliiins 4, GOBLiiNS6 section
 [^ref-5]: [itch.io – Pierre Gilhodes](https://pierre-gilhodes.itch.io/) – Developer page
@@ -218,11 +218,11 @@ Gilhodes created the visual look of the series and its characters at Coktel Visi
 [^ref-7]: [GOG Forums – Gobliins 6 Kickstarter discussion](https://www.gog.com/forum/general/gobliins_6_gobliins_2_sequel_to_kickstart) – Forum thread linking to the Kickstarter
 [^ref-8]: [Steam Gifts – Gobliins 6 discussion](https://www.steamgifts.com/discussion/fyhDo/kickstarter-for-gobliins-6-a-quirky-comeback-adventure-sequel-to-gobliins-2) – Thread reprinting the Adventure Gamers announcement, retitled for the Feb 13 release
 [^ref-9]: [RPG Codex – Gobliins 6 discussion](https://rpgcodex.net/forums/threads/gobliins6-by-pierre-gilhodes.151592/) – Ulule launch link (Oct 10, 2024), reposted KS updates: "388 backers pledged €9,524" (Nov 9, 2024), 75% progress (Apr 6, 2025)
-[^ref-10]: [Adventure-Treff – Gobliins 6](https://www.adventure-treff.de/forum/topic/26046) – German forum post of the Ulule campaign launch (Oct 9, 2024)
+[^ref-10]: [Adventure-Treff – Gobliins 6](https://forum.adventure-treff.de/viewtopic.php?t=26046) – German forum post of the Ulule campaign launch (Oct 9, 2024)
 [^ref-13]: [Kickstarter – Gobliins 6 Update #8: Imminent game release](https://www.kickstarter.com/projects/pierregilhodes/gobliins6/posts/4600616) – February 2, 2026 release announcement
 [^ref-14]: [Steam – GOBLiiNS6](https://store.steampowered.com/app/4293620/GOBLiiNS6/) – store page, publisher Schnibble Productions, user reviews, release date, Windows-only system requirements
 [^ref-15]: [Indie Retro News – GOBLiiNS6](https://www.indieretronews.com/2026/02/gobliins6-retro-classic-gobliiins-are.html) – February 10, 2026 release coverage
-[^ref-16]: [IGDB – GOBLiiNS6](https://www.igdb.com/games/gobliins6) — Internet Games Database entry, PC (Windows) release 2026-02-13
+[^ref-16]: [IGDB – GOBLiiNS6](https://www.igdb.com/games/gobliins6) — Internet Games Database entry, PC (Windows) full release (shown as 2/12/2026 in its date display)
 [^ref-18]: [LaunchBox Games Database – GOBLiiNS 6: The Madmen of the Year 1000](https://gamesdb.launchbox-app.com/games/details/435587) — release date February 13, 2026, Windows, max players 1, sequel to GOBLiiNS2
 [^ref-19]: [Adventure Game Studio (engine) – Wikipedia](https://en.wikipedia.org/wiki/Adventure_Game_Studio) — open-source engine for graphic adventure games
 [^ref-20]: [itch.io – GOBLiiNS6](https://pierre-gilhodes.itch.io/gobliins6) — itch.io listing: made with AGS, English/French, 16 levels, $10, rating 5.0 (17 ratings)
@@ -236,7 +236,7 @@ Gilhodes created the visual look of the series and its characters at Coktel Visi
 [^ref-28]: [Kickstarter – Gobliins 6 Update #4: GOBLiiNS6 Progress](https://www.kickstarter.com/projects/pierregilhodes/gobliins6/posts/4355384) – April 6, 2025: "75% of the game is almost finished"; levels 13–15; English translation by Carole
 [^ref-29]: [Kickstarter – Gobliins 6 Update #1: Info Gobliins6](https://www.kickstarter.com/projects/pierregilhodes/gobliins6/posts/4237007) – October 29, 2024: "Due to the funding difficulties on both platforms…"
 [^ref-30]: [MobyGames – Gobliiins 4 credits (Wayback Machine, July 7, 2016)](http://web.archive.org/web/20160707233658/http://www.mobygames.com:80/game/windows/gobliiins-4/credits) – "Designed by Pierre Gilhodes, Société Pollene"; "Thank you to Muriel Tramis (co-author of the scenarios for the first three Goblins and the ergonomics system used in Gobliiins 4.)"
-[^ref-31]: [Gematsu – Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) – release May 27, 2026 on PS5, Xbox Series, Switch (Switch 2 August 17, 2026); lists five games, Gobliiins (1991) to Gobliiins 5 (2023); Gobliins 6 not mentioned (checked 2026-11-11)
+[^ref-31]: [Gematsu – Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) – release May 27, 2026 on PS5, Xbox Series, Switch (Switch 2 August 17, 2026); lists five games, Gobliiins (1991) to Gobliiins 5 (2023); Gobliins 6 not mentioned
 [^ref-32]: [Movies, Games and Tech – Review: Gobliiins Collection](https://moviesgamesandtech.com/2026/11/10/review-gobliiins-collection/) – November 10, 2026: published by Red Art Games; "The Gobliiins Collection does not feature the sixth installment due to its recency."
-[^ref-33]: [Kickstarter – Gobliins 6 Update: GOBLiiNS6 Progress](https://www.kickstarter.com/projects/pierregilhodes/gobliins6/posts/4456688) – "Last time, I was at 75%, now I would say 80%"; "Muriel Tramis helped me with the screenwriting of the 2nd and 12th, the psychedelic level, which is very heavy." (post undated in the render; read 2026-11-11)
+[^ref-33]: [Kickstarter – Gobliins 6 Update: GOBLiiNS6 Progress](https://www.kickstarter.com/projects/pierregilhodes/gobliins6/posts/4456688) – "Last time, I was at 75%, now I would say 80%"; "Muriel Tramis helped me with the screenwriting of the 2nd and 12th, the psychedelic level, which is very heavy."
 [^ref-34]: [Planète Aventure forum – Gobliins 6 thread](https://www.planete-aventure.net/forums/viewtopic.php?p=260050) – post of October 4, 2025 refers to Gilhodes's August Kickstarter update saying Muriel Tramis helped write the scenario of levels 2 and 12
