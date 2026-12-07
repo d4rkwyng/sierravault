@@ -10,7 +10,7 @@ series: Red Baron
 engine: 3-Space 2.0
 protagonist: WWI Fighter Pilot (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Red Baron 3D is a World War I combat flight simulation developed by Dynamix
   and published by Sierra On-Line in 1998, essentially a heavily patched version of
   Red Baron II.
@@ -18,7 +18,7 @@ tags: [1990s, red-baron, sierra, simulation]
 ---
 # Red Baron 3D
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ Red Baron 3D places players in the role of World War I fighter pilots, flying fo
 
 ### Interface and Controls
 
-Red Baron 3D was designed to accommodate players of varying skill levels, with the manual stating "No matter how much experience you have playing combat flight simulations, Red Baron 3-D is designed to be fun and challenging"[^ref-10]. GameRevolution's 1997 review of the original Red Baron II warned, "You absolutely have to use a joystick to play this game or you will get nowhere"[^ref-11]. The game offers three flight models of increasing difficulty and realism[^ref-10]; GameSpot noted that Red Baron 3D kept the simplified model for beginners and added new intermediate and authentic settings[^ref-16].
+Red Baron 3D was designed to accommodate players of varying skill levels, with the manual stating "No matter how much experience you have playing combat flight simulations, Red Baron 3-D is designed to be fun and challenging"[^ref-10]. GameRevolution's review of the original Red Baron II warned, "You absolutely have to use a joystick to play this game or you will get nowhere"[^ref-11]. The game offers three flight models of increasing difficulty and realism[^ref-10]; GameSpot noted that Red Baron 3D kept the simplified model for beginners and added new intermediate and authentic settings[^ref-16].
 
 ### Structure and Progression
 
@@ -75,7 +75,7 @@ Red Baron 3D received more favorable reviews than Red Baron II[^ref-5].
 
 ### Modern Assessment
 
-GOG's store page for the Red Baron Pack, which bundles Red Baron 3D with the 1990 Red Baron and the Mission Builder, bills it as "One of the best WWI plane simulators ever created"[^ref-29]. The fan site Swordfish's Red Baron 3D page goes further, saying the game "is still considered to be the best WW1 flight sim ever made"[^ref-3].
+GOG's store page for the Red Baron Pack, which bundles Red Baron 3D with the 1990 Red Baron and the Mission Builder, bills the pack as "One of the best WWI plane simulators ever created"[^ref-29]. The fan site Swordfish's Red Baron 3D page goes further, saying the game "is still considered to be the best WW1 flight sim ever made"[^ref-3].
 
 ## Development
 
@@ -107,7 +107,7 @@ The patch added trees and shrubs, layered cloud effects, smoke, fog and other vi
 
 ## Legacy
 
-Red Baron 3D continued a series that began with the 1990 Red Baron, which Computer Gaming World named its 1991 Simulation of the Year[^ref-38], inducted into its Hall of Fame in 1993[^ref-39] and ranked #4 on its 1996 list of the best games of all time[^ref-37]; the same honours are summarised on Wikipedia and TV Tropes[^ref-32][^ref-24]. Red Baron 3D was nominated for "Simulation of the Year" at GameSpot's Best & Worst of 1998 Awards[^ref-36][^ref-5][^ref-1]; European Air War won the award[^ref-5][^ref-1]. Red Baron 3D and the 1990 original are still sold together as the Red Baron Pack on Steam and GOG[^ref-28][^ref-29]. Steam lists Mad Otter Games as the pack's developer and publisher, GOG lists its company as "Dynamix / Mad Otter Games", and GOG's notice states that Red Baron, Red Baron II and Red Baron 3D are registered trademarks of Mad Otter Games, Inc.[^ref-28][^ref-29]
+Red Baron 3D continued a series that began with the 1990 Red Baron, which Computer Gaming World named its 1991 Simulation of the Year[^ref-38], inducted into its Hall of Fame in 1993[^ref-39] and ranked #4 on its 1996 list of the best games of all time[^ref-37]; Wikipedia summarises the same honours[^ref-32], and TV Tropes notes the 1991 award and its place among the best games of all time[^ref-24]. Red Baron 3D was nominated for "Simulation of the Year" at GameSpot's Best & Worst of 1998 Awards[^ref-36][^ref-5][^ref-1]; European Air War won the award[^ref-5][^ref-1]. Red Baron 3D and the 1990 original are still sold together as the Red Baron Pack on Steam and GOG[^ref-28][^ref-29]. Steam lists Mad Otter Games as the pack's developer and publisher, GOG lists its company as "Dynamix / Mad Otter Games", and GOG's notice states that Red Baron, Red Baron II and Red Baron 3D are registered trademarks of Mad Otter Games, Inc.[^ref-28][^ref-29]
 
 ### Community and Modding
 
@@ -148,7 +148,7 @@ The game's manual pairs gameplay instructions with a historical section[^ref-28]
 [^ref-6]: [Gaming Stack Exchange](https://gaming.stackexchange.com/questions/395983/who-composed-the-music-for-red-baron-ii-red-baron-3d-what-are-the-names-of-th) – Music credit research; quotes the GameSpot review
 [^ref-7]: [Amazon Product Page](https://www.amazon.com/Red-Baron-3-D-PC/dp/B00001LCDF) – Reprints GameSpot review quotes
 [^ref-10]: [Archive.org Manual](https://archive.org/stream/Red_Baron_3D_-_Manual/Red_Baron_3D_-_Manual_djvu.txt) – Red Baron 3-D manual: tutorials, flight models, graphics settings
-[^ref-11]: [GameRevolution - Red Baron II Review](https://www.gamerevolution.com/review/32974-red-baron-ii-review) – Review of the original Red Baron II (1997), not Red Baron 3D
+[^ref-11]: [GameRevolution - Red Baron II Review](https://www.gamerevolution.com/review/32974-red-baron-ii-review) – Review of the original Red Baron II, not Red Baron 3D
 [^ref-12]: [Never Die Media](https://www.neverdiemedia.com/products/red-baron-3-d) – Box description: "up to 64 players"
 [^ref-14]: [Wings of Honour](https://www.wingsofhonour.com/redbaron3d/html_woh_redbaron3d_about.en.html) – Red Baron II/3D facts: engine, game description
 [^ref-15]: [jeuxvideo.com](https://www.jeuxvideo.com/articles/0000/00000257_test.htm) – French review (March 2, 1999), 15/20
