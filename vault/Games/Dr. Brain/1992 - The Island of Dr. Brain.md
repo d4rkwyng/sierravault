@@ -10,7 +10,7 @@ series: Dr. Brain
 engine: SCI1.1
 protagonist: Unnamed Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Rob Atesalp]
 description: The Island of Dr. Brain is an educational puzzle game released
   in 1992 by Sierra On-Line as part of the Sierra Discovery Series. As the second
@@ -19,11 +19,11 @@ tags: [1990s, dr-brain, educational, sci, sierra]
 ---
 # The Island of Dr. Brain
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
-The Island of Dr. Brain is an educational puzzle game released in 1992 by Sierra On-Line as part of the Sierra Discovery Series.[^ref-1] As the second entry in the Dr. Brain franchise, it follows the success of Castle of Dr. Brain (1991) and continues the series' formula of educational puzzles on Sierra's point-and-click interface.[^ref-2][^ref-38] Computer Gaming World was blunt about the genre: "this is not an adventure game."[^ref-38] The game was designed by Patrick Bridgemon, who took over the series from original creator [[Corey Cole]], with production and direction by Brett Miller.[^ref-3]
+The Island of Dr. Brain is an educational puzzle game released in 1992 by Sierra On-Line as part of the Sierra Discovery Series.[^ref-1][^ref-19] As the second entry in the Dr. Brain franchise, it follows the success of Castle of Dr. Brain (1991) and continues the series' formula of educational puzzles on Sierra's point-and-click interface.[^ref-2][^ref-38] Computer Gaming World was blunt about the genre: "this is not an adventure game."[^ref-38] The game was designed by Patrick Bridgemon, who took over the series from original creator [[Corey Cole]], with production and direction by Brett Miller.[^ref-3]
 
 The game's premise involves assisting the eccentric scientist Dr. Thaddeus Egghead Brain[^ref-8][^ref-19] in retrieving a battery for one of his experiments after the plans were stolen by his archrival scientist.[^ref-4] This mission takes players to Dr. Brain's whimsical private island, described as being "filled with visual puns and a gauntlet of peculiar puzzles."[^ref-5] The game tests problem-solving skills across numerous academic subjects including math, language, chemistry, art history, physics, logic, mechanics, music, genetics, literature, and navigation.[^ref-7]
 
@@ -109,7 +109,7 @@ For The Island of Dr. Brain, Corey Cole was not involved with the project.[^ref-
 
 ### Production
 
-Development took place at Sierra's Oakhurst, California offices, the company's primary development hub during the early 1990s.[^ref-25] The team expanded the scope beyond the original game's castle setting to create the diverse island environment with multiple themed areas. Producer and director Brett Miller oversaw the project, with Todd Powers serving as lead programmer.[^ref-3]
+Development took place at Sierra's Oakhurst, California offices.[^ref-25] The team expanded the scope beyond the original game's castle setting to create the diverse island environment with multiple themed areas. Producer and director Brett Miller oversaw the project, with Todd Powers serving as lead programmer.[^ref-3]
 
 Corey Cole later reflected on the challenges of puzzle design, recalling that when researching the first game: "The puzzle books were useless. A book advertising 'over 60 puzzles and brainteasers' typically had four formats, and 15 puzzles in each format."[^ref-19] The team for Island of Dr. Brain faced similar challenges in creating varied and educationally valuable content across numerous academic disciplines.
 
@@ -156,7 +156,7 @@ The soundtrack release by Xeen Music revealed that some musical content exists i
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | 1992 | MS-DOS | Initial release[^ref-1] |
-| 1.1 | 1993 | MS-DOS | 3.5" disk release[^ref-16] |
+| 1.1 | 1993 | MS-DOS | 3.5" disk release[^ref-40] |
 | Sierra Originals | 1995 | MS-DOS | Floppy version on CD, copy protection in manual[^ref-3][^ref-6] |
 | Patch | 1992 | MS-DOS | Bug fix patch released (162.9 KB)[^ref-29]; Computer Gaming World's April 1993 update list gives its date as 12/23/92 and says it "Fixes 'Ooops 10' error, music room puzzle, and several other problems"[^ref-38] |
 
@@ -210,7 +210,7 @@ The Island of Dr. Brain occupies an interesting position in Sierra's catalog and
 
 Opinions on how it compares with the original are divided. Ardai found its puzzles "more contrived and less fun,"[^ref-38] while Maher wrote: "I don't think that The Island of Dr. Brain fares badly at all in comparison to its predecessor."[^ref-19] One home educator noted: "Had my kids play this as part of our homeschool curriculum. They found some of it tedious but they learned so much!"[^ref-22]
 
-Later, CUC International, which already owned Sierra, announced in November 1996 that it would buy [[Knowledge Adventure]] and completed the purchase on January 31, 1997, making Knowledge Adventure a sister company to Sierra within the CUC Software division.[^ref-37][^ref-36] Knowledge Adventure then took over the series,[^ref-8] and its games recast Dr. Brain as a "twenty-something genius instead of a mad scientist in his sixties."[^ref-20]
+Later, CUC International, which already owned Sierra, announced in November 1996 that it would buy [[Knowledge Adventure]] and announced on February 3, 1997 that it had completed the purchase, valued at $86.1 million at CUC's January 31 closing share price, making Knowledge Adventure a sister company to Sierra within the CUC Software division.[^ref-37][^ref-36] Knowledge Adventure then took over the series,[^ref-8] and its games recast Dr. Brain as a "twenty-something genius instead of a mad scientist in his sixties."[^ref-20]
 
 ## Downloads
 
@@ -233,6 +233,7 @@ Later, CUC International, which already owned Sierra, announced in November 1996
 
 - [[1991 - Castle of Dr. Brain|← Previous: Castle of Dr. Brain]]
 - [[1995 - The Lost Mind of Dr. Brain|→ Next: The Lost Mind of Dr. Brain]]
+- [[Dr. Brain Series]]
 
 - [[1996 - The Time Warp of Dr. Brain]]
 - [[1998 - Dr. Brain Thinking Games - IQ Adventure]]
@@ -269,7 +270,8 @@ Later, CUC International, which already owned Sierra, announced in November 1996
 [^ref-30]: [VOGONS Forum – DOSBox Discussion](http://www.vogons.org/viewtopic.php?t=24340) – compatibility issues, user troubleshooting
 [^ref-31]: [Manuall – PC Manual](https://manuall.co.uk/pc-the-island-of-dr-brain/) – manual specifications
 [^ref-35]: [MobyGames – The Island of Dr. Brain DOS credits](https://www.mobygames.com/game/1524/the-island-of-dr-brain/credits/dos/) – art design, senior artist, art and animation credits
-[^ref-36]: [CUC International – "CUC International Completes Acquisition of Knowledge Adventure" (1997, Wayback)](https://web.archive.org/web/19970714182108/http://www.cucsoftware.com/press/kaacq.html) – closing price "on January 31, 1997"; KA "is part of the CUC Software division, which includes Davidson, Blizzard Entertainment, and Sierra On-Line"
+[^ref-36]: [CUC International – "CUC International Completes Acquisition of Knowledge Adventure" (1997, Wayback)](https://web.archive.org/web/19970714182108/http://www.cucsoftware.com/press/kaacq.html) – completion announced "Feb. 3, 1997"; valued at "$86.1 million" at the closing price "on January 31, 1997"; KA "is part of the CUC Software division, which includes Davidson, Blizzard Entertainment, and Sierra On-Line"
 [^ref-37]: [Los Angeles Times – "CUC Will Buy Knowledge Adventure" (November 6, 1996)](https://www.latimes.com/archives/la-xpm-1996-11-06-fi-61744-story.html) – CUC International "plans to buy the privately held firm by year-end"
 [^ref-38]: [Computer Gaming World, issue 105 (April 1993) – Charles Ardai, "More 'Edu,' Less 'Tainment'," pp. 54-55; software update list](https://archive.org/details/Computer_Gaming_World_Issue_105) – "this is not an adventure game"; linear puzzle sequence; hint watch; $49.95 data box; "Island of Dr. Brain Update" dated 12/23/92
 [^ref-39]: [MobyGames – Stuart Moulder credits](https://www.mobygames.com/person/6024/stuart-moulder/credits/) – "Special Thanks" for The Island of Dr. Brain (1992, DOS)
+[^ref-40]: [MobyGames – The Island of Dr. Brain releases](https://www.mobygames.com/game/1524/the-island-of-dr-brain/releases/) – 1993 Release, 3.5-inch disk, comment "Disk release Ver#1.1"
