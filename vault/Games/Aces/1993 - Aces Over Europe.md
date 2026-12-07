@@ -10,7 +10,7 @@ series: Aces
 engine: 3Space
 protagonist: WWII European Theater Pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Aces Over Europe is a 1993 World War II combat flight simulator from
   Dynamix, the follow-up to Aces of the Pacific, set in the European Theater with
   USAAF, RAF and Luftwaffe aircraft.
@@ -18,13 +18,13 @@ tags: [1990s, aces, sierra, simulation]
 ---
 # Aces Over Europe
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
 Aces Over Europe is a World War II combat flight simulator developed by Dynamix and released in 1993 as the follow-up to Aces of the Pacific[^ref-1]. Its promotional copy billed it as Damon Slye's "most accurate and detailed simulation yet"[^ref-2], and the game transported players to the European Theater of WWII, spanning from the beaches of Normandy to the war-torn ruins of Berlin[^ref-2]. The simulation allowed pilots to fly for the U.S. Army Air Force, R.A.F., and German Luftwaffe[^ref-2], featuring over 20 meticulously modeled aircraft including the Messerschmitt 262, Supermarine Spitfire IX, Arado-234B, DeHaviland Mosquito VI, and P-47D Thunderbolt[^ref-3].
 
-The game was praised by a retrospective GameSpot user as "A solid flight simulator. Very good considering the year it was released. Decent physics model, and just plain fun!"[^ref-4] MobyGames lists an aggregate critic score of 84% based on 18 ratings (as of 2026-11-12)[^ref-5]. Despite being released in an era before modern graphics standards, the same reviewer noted it "was the best flight sim available 'til Microsoft Combat Flight Simulator came in 1999"[^ref-4].
+The game was praised by a retrospective GameSpot user as "A solid flight simulator. Very good considering the year it was released. Decent physics model, and just plain fun!"[^ref-4] MobyGames lists an aggregate critic score of 84% based on 18 ratings[^ref-5]. Despite being released in an era before modern graphics standards, the same reviewer noted it "was the best flight sim available 'til Microsoft Combat Flight Simulator came in 1999"[^ref-4].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-7]
@@ -39,7 +39,7 @@ The game was praised by a retrospective GameSpot user as "A solid flight simulat
 
 ## Story Summary
 
-Aces Over Europe placed players in the cockpit during some of the most dramatic dogfighting of World War II, inviting them to "take to the skies" alongside the pilots remembered as the Aces over Europe[^ref-3]. The game promised "all-new aerial battle over land and sea as you strap into the aircraft that made history"[^ref-2] with pilots able to choose their allegiance among the major powers of the European theater. Players could patrol front lines, target supply depots, and face moving ground targets and fortified artillery bunkers[^ref-3] in scenarios set between April 1, 1944 and May 7, 1945, all after the D-Day invasion of Normandy[^ref-16][^ref-32].
+Aces Over Europe placed players in the cockpit during some of the most dramatic dogfighting of World War II, inviting them to "take to the skies" alongside the pilots remembered as the Aces over Europe[^ref-3]. The game promised "all-new aerial battle over land and sea as you strap into the aircraft that made history"[^ref-2] with pilots able to choose their allegiance among the major powers of the European theater. Players could patrol front lines, target supply depots, and face moving ground targets and fortified artillery bunkers[^ref-3] in scenarios set between April 1, 1944 and May 7, 1945[^ref-16][^ref-32].
 
 Players fly fighters and fighter-bombers for England, Germany, or the United States, escorting heavy bombers, striking ground troops, or simply seizing control of Europe's skies[^ref-29]. Playable aircraft include the P-38 Lightning, P-47 Thunderbolt and P-51 Mustang for the Americans, the Spitfire, Tempest and Typhoon for the British, and the Bf 109, Fw 190 and Me 262 for the Germans[^ref-39].
 
@@ -55,7 +55,7 @@ Aces Over Europe offered a wide range of mission types including ground attack, 
 
 ### Mechanics
 
-One of the game's most memorable features was its realistic navigation system, which allowed players to fly to recognizable landmarks. As one GOG community member recalled of approaching Paris, "When I finally saw that polygonal Eiffel Tower it simply blew my mind"[^ref-30]. The game's record-and-playback feature was praised by another community member as "the absolute best record/playback mission deck and video edit interface"[^ref-30].
+One GOG community member recalled navigating to Paris: "When I finally saw that polygonal Eiffel Tower it simply blew my mind"[^ref-30]. The game's record-and-playback feature was praised by another community member as "the absolute best record/playback mission deck and video edit interface"[^ref-30].
 
 ## Reception
 
@@ -72,8 +72,8 @@ Computer Gaming World's February 1994 review (issue 115), by Tom Basham, called 
 
 | Source | Score | Notes |
 |-------------|-------|-------|
-| MobyGames Critics | 84% | Aggregate based on 18 ratings, as of 2026-11-12; ranked #149 of 1,843 DOS games[^ref-5] |
-| MobyGames Players | 3.8 / 5 | Aggregate based on 26 player ratings, as of 2026-11-12[^ref-5] |
+| MobyGames Critics | 84% | Aggregate based on 18 ratings; ranked #149 among DOS games[^ref-5] |
+| MobyGames Players | 3.8 / 5 | Aggregate based on 26 player ratings[^ref-5] |
 | GameSpot User | 7.8 / 10 | dbjunior92 retrospective review (2005)[^ref-4] |
 
 ### Modern Assessment
@@ -114,7 +114,7 @@ In a March 1994 interview with the Polish magazine Secret Service, Damon Slye sa
 
 In Sierra's fifteenth-anniversary advertising section in Computer Gaming World (November 1996), the company's own promotional text said that Aces of the Pacific, Aces Over Europe and Aces of the Deep "were all extensions of the lessons learned and technologies developed for Red Baron"[^ref-36]. Sierra's 1996 annual report listed the Aces series (Red Baron, Aces of the Pacific, Aces Over Europe and Aces of the Deep, plus an anthology) as having "sold more than 1 million copies"[^ref-37].
 
-The game has been preserved in multiple formats including original floppy disk images[^ref-22] and three of the game's own VCR flight-recorder replay files (DANGLORY, KICKBUT and MIKE)[^ref-21], with media databases documenting its release[^ref-23]. The title has retained a dedicated fanbase, evidenced by more than 1,500 votes on its GOG.com Dreamlist page as of October 2026[^ref-2]. Game media including cover art[^ref-24] and promotional materials[^ref-25] have been preserved, alongside the official strategy guide documentation[^ref-26].
+The game has been preserved in multiple formats including original floppy disk images[^ref-22] and three of the game's own VCR flight-recorder replay files (DANGLORY, KICKBUT and MIKE)[^ref-21], with media databases documenting its release[^ref-23]. The title has retained a dedicated fanbase, evidenced by more than 1,500 votes on its GOG.com Dreamlist page[^ref-2]. Game media including cover art[^ref-24] and promotional materials[^ref-25] have been preserved, alongside the official strategy guide documentation[^ref-26].
 
 Aces Over Europe also appeared on the German-market "Best Of Sierra No.06" compilation in 1998[^ref-18]. Older community files for the game, compiled largely from flightsim.com, have been preserved on the Internet Archive[^ref-19]. The game is catalogued in the Dynamix studio fan-wiki as part of the Aces series[^ref-29].
 
@@ -122,7 +122,7 @@ Aces Over Europe also appeared on the German-market "Best Of Sierra No.06" compi
 
 **Purchase / Digital Stores**
 
-Aces Over Europe is not currently sold digitally (no GOG or Steam listing as of 2026-11-11); it is listed on GOG's Dreamlist, where users vote for games they want added[^ref-2].
+Aces Over Europe is not sold digitally on GOG or Steam; it is listed on GOG's Dreamlist, where users vote for games they want added[^ref-2].
 
 **Download / Preservation**
 
@@ -159,7 +159,7 @@ Aces Over Europe is not currently sold digitally (no GOG or Steam listing as of 
 [^ref-21]: [Internet Archive - AOE Tapes](https://archive.org/details/AOETAPES) – Three in-game VCR replay files (DANGLORY.VCR, KICKBUT.VCR, MIKE.VCR)
 [^ref-22]: [Internet Archive - Aces Over Europe 002778](https://archive.org/details/002778-AcesOverEurope) – Floppy disk image preservation
 [^ref-23]: [IMDb - Aces Over Europe](https://www.imdb.com/title/tt6100830/) – Basic game metadata and release information
-[^ref-24]: [MobyGames - Aces Over Europe Cover Art](https://www.mobygames.com/game/dos/aces-over-europe/cover-art/gameCoverId,7580) – Cover art and pricing information
+[^ref-24]: [MobyGames - Aces Over Europe Cover Art](https://www.mobygames.com/game/dos/aces-over-europe/cover-art/gameCoverId,7580) – Cover art
 [^ref-25]: [MobyGames - Aces Over Europe Promo](https://www.mobygames.com/game/519/aces-over-europe/promo/group-111011/image-863022/) – Promotional materials and catalog information
 [^ref-26]: [The Video Game Library - Strategy Guide](https://www.thevideogamelibrary.org/book/aces-over-europe-official-strategy-guide) – Official strategy guide information
 [^ref-27]: [Sierra Help - Patches Updates](https://sierrahelp.com/Patches-Updates/NewSierraInstallers.html) – Modern system compatibility information (DOSBox installer)
@@ -168,7 +168,7 @@ Aces Over Europe is not currently sold digitally (no GOG or Steam listing as of 
 [^ref-30]: [GOG.com Wishlist - Aces Over Europe](https://www.gog.com/wishlist/games/aces_over_europe) – Community comments containing fan recollections including the record/playback, Eiffel Tower, and "fun x complexity" quotes
 [^ref-31]: [GOG.com Wishlist - Aces of the Pacific](https://www.gog.com/wishlist/games/aces_of_the_pacific) – Community comments including the "AoP and AoE" immersion quote
 [^ref-32]: [Computer Gaming World Issue 115 (February 1994)](https://archive.org/details/Computer_Gaming_World_Issue_115) – Tom Basham review, pp. 24–26: April 1944–May 1945 setting, same engine as Aces of the Pacific, Tall Res 320x400, box requirements, "must-have" verdict
-[^ref-33]: [Aktueller Software Markt 2/1994](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1994.02) – German review, p. 54: requirements, verdict, Urteil 10 of 12 (checked against the page image)
+[^ref-33]: [Aktueller Software Markt 2/1994](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1994.02) – German review, p. 54: requirements, verdict, Urteil 10 of 12
 [^ref-34]: [Secret Service 3/1994](https://archive.org/details/secretservicemagazine-1994-03) – Polish interview with Damon Slye, p. 37: announced Russian Forces upgrade disk
 [^ref-35]: [MobyGames - Aces Over Europe DOS credits (Wayback, September 2023)](https://web.archive.org/web/20230920042211/https://www.mobygames.com/game/519/aces-over-europe/credits/dos/) – Director and designer, design/assistant director, lead programming, art director, music
 [^ref-36]: [Computer Gaming World Issue 148 (November 1996)](https://archive.org/details/Computer_Gaming_World_Issue_148) – Sierra 15th Anniversary advertising section: Red Baron and the Aces games as extensions of its lessons and technology
