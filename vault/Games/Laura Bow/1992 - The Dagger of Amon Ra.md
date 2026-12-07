@@ -10,7 +10,7 @@ series: Laura Bow
 engine: SCI 1.1
 protagonist: Laura Bow
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Christopher G. Braymen]
 description: '*The Dagger of Amon Ra* is a murder mystery adventure game developed
   and published by Sierra On-Line in 1992, serving as the second and final installment
@@ -19,11 +19,11 @@ tags: [1990s, adventure, laura-bow, roberta-williams, sci, sierra]
 ---
 # The Dagger of Amon Ra
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
-*The Dagger of Amon Ra* is a murder mystery adventure game developed and published by [[Sierra On-Line]] in 1992, serving as the second and final installment in the Laura Bow Mysteries series[^ref-1]. Set in 1926 New York City during the height of the Egyptology craze following the discovery of King Tutankhamun's tomb, the game follows cub reporter Laura Bow as she investigates a series of murders at the prestigious Leyendecker Museum[^ref-8]. The game is often regarded by Sierra fans as "among the last decent adventure titles produced by the company before its eventual demise as a developer of adventure games"[^ref-3].
+*The Dagger of Amon Ra* is a murder mystery adventure game developed and published by [[Sierra On-Line]] in 1992, serving as the second and final installment in the Laura Bow Mysteries series[^ref-1][^ref-4]. Set in 1926 New York City during the height of the Egyptology craze following the discovery of King Tutankhamun's tomb, the game follows cub reporter Laura Bow as she investigates a series of murders at the prestigious Leyendecker Museum[^ref-8]. The game is often regarded by Sierra fans as "among the last decent adventure titles produced by the company before its eventual demise as a developer of adventure games"[^ref-3].
 
 Unlike its predecessor *The Colonel's Bequest*, this sequel was not written or designed by [[Roberta Williams]], though she served as creative consultant to ensure consistency between the two games[^ref-1]. Designer [[Bruce Balfour]] took the lead on writing and puzzle design, bringing his experience from working on *Neuromancer* and *Wasteland* to the project[^ref-4]. Adventure Classic Gaming counts among the game's breakthroughs "the portrayal of a strong female lead in a computer game... a female character who is both charming and intelligent"[^ref-3].
 
@@ -52,7 +52,7 @@ After interviews around the city, Laura attends the museum's fundraising gala th
 The cast of characters includes Dr. Pippin Carter, an archaeologist who compares himself to his cousin (implied to be Howard Carter, discoverer of Tutankhamun's tomb)[^ref-1]; Detective Ryan O'Riley, assigned to investigate the theft[^ref-1]; and numerous other suspects with their own secrets and motives.
 
 > [!warning]- Character Spoiler
-> Detective O'Riley is the murderer[^ref-37][^ref-30]. Laura's romantic interest Steve Dorian, an art student who works as a part-time dockworker (his name is a pun on "stevedore")[^ref-1], becomes increasingly important as the plot unfolds—a reference in *Gabriel Knight: Sins of the Fathers* suggests that Laura eventually marries him and becomes Laura Dorian[^ref-4].
+> Detective O'Riley is the murderer[^ref-37]. Laura's romantic interest Steve Dorian, an art student who works as a part-time dockworker (his name is a pun on "stevedore")[^ref-1], becomes increasingly important as the plot unfolds—a reference in *Gabriel Knight: Sins of the Fathers* suggests that Laura eventually marries him and becomes Laura Dorian[^ref-4].
 
 The game features four distinct endings depending on whether Laura gathers enough evidence to expose both the murderer and the thief[^ref-1]. Only through meticulous detective work—examining every clue and questioning every character repeatedly—can players achieve the best possible ending[^ref-14].
 
@@ -102,7 +102,7 @@ Modern reviewers have offered mixed perspectives on the game. Adventure Classic 
 Hardcore Gaming 101 noted that "despite Roberta Williams' name on the box, she had little to do with *The Dagger of Amon Ra* beyond providing the concept and lending her character to star in a new game"[^ref-4]. The site also observed that "it's practically impossible to get the good ending the first time through"[^ref-4].
 
 **Aggregate Scores:**
-- **GOG.com:** 4.4/5 (as checked November 11, 2026)[^ref-6]
+- **GOG.com:** 4.4/5 (40 reviews)[^ref-6]
 - **MobyGames Critics:** 75%[^ref-8]
 
 ## Development
@@ -195,7 +195,7 @@ The CD-ROM version made several modifications beyond adding voice acting: taxi r
 The game has numerous documented bugs and compatibility issues:
 
 - **Endless Driving Bug:** Taxi drives endlessly without reaching destination[^ref-30]
-- **Moving Painting Bug:** Painting in Carrington's office can only be opened once[^ref-30]
+- **Moving Painting Bug:** The painting that hides a safe can only be opened once[^ref-30]
 - **Error 5:** Occurs in Act 5 when Laura opens transom and goes into mummy room—"You did something that we weren't expecting. You don't need to do it to finish the game"[^ref-30]
 - **Audio Initialization Failure:** "Unable to initialize your audio hardware" error requires updated AUDBLAST.DRV driver[^ref-31]
 - **Sound Loop Bug:** With updated drivers, digital sound may loop indefinitely[^ref-31]
@@ -259,7 +259,7 @@ The cast below is from the 1993 CD-ROM version, which added voice acting; the or
 | [[Scott Murphy]][^ref-29] | Miscellaneous People |
 | Pat Murphy[^ref-29] | Screams and Moans |
 
-Most of the voices were Sierra staff members, including some not involved in the game's production, such as Jane Jensen as the flapper[^ref-8][^ref-38][^ref-35]. The lead, Leslie Wilson, who voiced Laura, Yvette and the narrator, was not Sierra staff: she auditioned for Bruce Balfour and was cast as Yvette; when no Laura or narrator could be found locally, she was asked to voice those too[^ref-17]. Josh Mandel's voice for Steve Dorian was electronically lowered[^ref-17]. One GOG.com user review called the voice acting "attrotious [sic] but in an endearing way"[^ref-6].
+Most of the voices were Sierra staff members, among them Jane Jensen as the flapper[^ref-8][^ref-38][^ref-35]. The lead, Leslie Wilson, who voiced Laura, Yvette and the narrator, was not Sierra staff: she auditioned for Bruce Balfour and was cast as Yvette; when no Laura or narrator could be found locally, she was asked to voice those too[^ref-17]. Josh Mandel's voice for Steve Dorian was electronically lowered[^ref-17]. One GOG.com user review called the voice acting "attrotious [sic] but in an endearing way"[^ref-6].
 
 ## Legacy
 
@@ -275,7 +275,7 @@ The game appeared in several Sierra compilations:
 - **Best of Sierra Nr. 8** (1998)[^ref-8]
 - **CD-ROM 2 Pak: Crime City / The Dagger of Amon Ra** (1993)[^ref-8]
 
-A later Laura Bow release, [[1992 - Crazy Nick's Software Picks - Parlor Games with Laura Bow|*Crazy Nick's Software Picks: Parlor Games with Laura Bow*]] (1992), is listed as the next entry in the series[^ref-8].
+A 1992 spin-off, [[1992 - Crazy Nick's Software Picks - Parlor Games with Laura Bow|*Crazy Nick's Software Picks: Parlor Games with Laura Bow*]] (1992), is listed as the next entry in the series[^ref-8].
 
 ### Fan Projects
 
@@ -293,9 +293,9 @@ A fan sequel titled *Manhattan Murders* was planned but ultimately abandoned[^re
 
 Computer Gaming World singled out its hand-painted, Art Deco-style backgrounds and orchestrated 1920s soundtrack[^ref-5].
 
-The contrast between Laura Bow and later heroines like Lara Croft is notable. As Adventure Classic Gaming observed, "Perhaps Laura does not have breasts hanging out like Tomb Raider's Lara Croft; then again, Laura is not meant to be a sex object like Lara"[^ref-3]. This design philosophy reflected Sierra's approach to female protagonists—intelligent, capable characters defined by their wit rather than their appearance.
+The contrast between Laura Bow and later heroines like Lara Croft is notable. As Adventure Classic Gaming observed, "Perhaps Laura does not have breasts hanging out like Tomb Raider's Lara Croft; then again, Laura is not meant to be a sex object like Lara"[^ref-3].
 
-The game's challenging difficulty and possibility of unwinnable states reflect adventure gaming conventions of the era that modern players often find frustrating. The Adventurers' Guild reviewer argued that "the main purpose of a mystery story is to be logical"[^ref-37] and complained that "the plot has more holes than a minefield"[^ref-12].
+Josh Mandel later said he thought the game "got too hard at the end" and that it was "a mistake to expect that players were going to be taking notes throughout the game"[^ref-17]. The Adventurers' Guild reviewer argued that "the main purpose of a mystery story is to be logical"[^ref-37] and complained that "the plot has more holes than a minefield"[^ref-12].
 
 ## Downloads
 
@@ -311,7 +311,7 @@ The game's challenging difficulty and possibility of unwinnable states reflect a
 
 - **Series:** [[Laura Bow Series]]
 - **Previous:** [[1989 - The Colonel's Bequest|← The Colonel's Bequest]] (1989)
-- **Related Games:** [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] (Roberta's first mystery game), [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|Gabriel Knight]] (contemporary detective adventure)
+- **Related Games:** [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] (Roberta's first mystery game), [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight]] (contemporary detective adventure)
 - **Creator:** [[Roberta Williams]] (creative consultant), [[Bruce Balfour]] (producer, director and designer)
 - **Technology:** [[Sierra On-Line]], [[Sierra Creative Interpreter]]
 - **Announced Sequel:** Laura Bow and the Mechanical Codex (NineZyme, announced 2019; unreleased)
@@ -328,7 +328,7 @@ The game's challenging difficulty and possibility of unwinnable states reflect a
 [^ref-10]: [Cheatbook Walkthrough](https://www.cheatbook.de/wfiles/laurabowdaggerofamonra.htm) – D. Griffiths walkthrough, 1926 setting
 [^ref-11]: [The Walkthrough King](https://www.walkthroughking.com/text/daggerofamonra.aspx) – game description, time mechanics
 [^ref-12]: [The Adventurers' Guild – Final Rating](https://advgamer.blogspot.com/2017/10/the-dagger-of-amon-ra-final-rating.html) – detailed scoring, bugs documentation, dead man walking scenarios
-[^ref-14]: [Archive.org – Apple Manual](https://archive.org/stream/Laura_Bow_Dagger_Of_Amon_Ra_Manual/Laura_Bow_Dagger_Of_Amon_Ra_Manual_djvu.txt) – gameplay instructions, Ask icon, notebook system
+[^ref-14]: [Game manual (Archive.org)](https://archive.org/stream/Laura_Bow_Dagger_Of_Amon_Ra_Manual/Laura_Bow_Dagger_Of_Amon_Ra_Manual_djvu.txt) – gameplay instructions, Ask icon, notebook system
 [^ref-15]: Play Classic Games *(download link removed: the game is sold commercially)* – interface description
 [^ref-9]: [Sierra Chest – Walkthrough](https://www.sierrachest.com/index.php?a=games&id=34&fld=walkthrough) – interface mechanics
 [^ref-17]: [Campo Santo Quarterly Review](https://quarterly.camposanto.com/selected-stories-from-the-days-of-laura-bow-5302099438a7) – developer recollections; Leslie Balfour (née Wilson), lead voice actress
