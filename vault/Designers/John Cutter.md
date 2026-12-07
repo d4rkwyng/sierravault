@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Defender of the Crown", "Betrayal at Krondor", "Rocket Ranger", "Wings", "The Three Stooges", "Fairway Solitaire"]
 companies: ["Gamestar", "Cinemaware", "New World Computing", "Dynamix", "Cavedog Entertainment", "Gas Powered Games", "Big Fish Games", "Wooga"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-07"
 ---
 # John Cutter
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -17,13 +17,13 @@ John Cutter is an American video game designer whose career stretches from the m
 
 According to MobyGames, Cutter attended Pepperdine University from 1980 to 1983. He told the Academy of Interactive Arts & Sciences that he studied Radio & Television broadcasting there, with a minor in advertising.[^ref-1][^ref-4] He has said that most of his career was spent on core PC and console titles, and that his first ten years in the industry were "a bit like the Wild West".[^ref-4] In 2006 he moved to casual games at Big Fish Games, where his best-known title is Fairway Solitaire.[^ref-4][^ref-1] His LinkedIn profile opens: "I have worn many hats in my 40 years as a game developer".[^ref-6]
 
-His own bio says five of his games appear in Computer Gaming World's list of the 150 best games of all time, naming Betrayal at Krondor, Defender of the Crown, Rocket Ranger, TV Sports: Football and The Three Stooges.[^ref-34] The list itself, in CGW's November 1996 issue, includes five games he worked on: Betrayal at Krondor (#43), Rocket Ranger (#45), Wings (#65), Defender of the Crown (#92) and TV Sports: Football (#112). The Three Stooges does not appear on it.[^ref-35] His LinkedIn lists Fairway Solitaire's honors as including an IGN award for Best Mobile Board Game (2012) and the IMGA Excellence in Gameplay Award (2013).[^ref-6] LinkedIn lists Wooga as his employer.[^ref-6]
+His own bio says five of his games appear in Computer Gaming World's list of the 150 best games of all time, naming Betrayal at Krondor, Defender of the Crown, Rocket Ranger, TV Sports: Football and The Three Stooges.[^ref-34] The list itself, in CGW's November 1996 issue, includes five games he worked on: Betrayal at Krondor (#43), Rocket Ranger (#45), Wings (#65), Defender of the Crown (#92) and TV Sports: Football (#112). The Three Stooges does not appear on it.[^ref-35] His LinkedIn lists Fairway Solitaire's honors as including an IGN award for Best Mobile Board Game (2012) and the IMGA Excellence in Gameplay Award (2013).[^ref-6] LinkedIn lists him as head of game design at Wooga from September 2017 to April 2022.[^ref-6]
 
 ## Career
 
 ### Early Career and Gamestar (1984–1986)
 
-Cutter grew up making games: he reinvented Dungeons & Dragons with his own rules, then taught himself BASIC on his first computer. After buying a Commodore 64 he learned machine language, which led to his first industry job as a junior coder.[^ref-4][^ref-34] He worked as a designer and programmer for Gamestar from 1984 to 1986, mainly on sports games.[^ref-1] His credits there include directing Star Rank Boxing (1985), creating On-Track: Computer Model Car Racing (1985), game design and graphics for GBA Championship Basketball: Two-on-Two (1986).[^ref-9]
+Cutter grew up making games: he reinvented Dungeons & Dragons with his own rules, then taught himself BASIC on his first computer. After buying a Commodore 64 he learned machine language, which led to his first industry job as a junior coder.[^ref-4][^ref-34] He worked as a designer and programmer for Gamestar from 1984 to 1986, mainly on sports games.[^ref-1] His credits there include directing Star Rank Boxing (1985), creating On-Track: Computer Model Car Racing (1985), and game design and graphics for GBA Championship Basketball: Two-on-Two (1986).[^ref-9]
 
 Separately, MobyGames credits him with animation on Howard the Duck (1986, Commodore 64) and lists him under "Created by" on its 1987 MSX and Amstrad CPC versions.[^ref-9] His own games page lists his role on Howard the Duck as "Animator".[^ref-39]
 
@@ -31,7 +31,7 @@ Watching his boss struggle to learn assembly on the Macintosh, he realized that 
 
 ### Cinemaware Years (1986–1991)
 
-In 1986, Cutter joined Cinemaware, where he became employee #1.[^ref-1][^ref-10] The Legendary Games podcast introduced its 2022 interview with him with his line: "After we released 'Defender of the Crown', we at Cinemaware were the rock stars of the industry for a while." It added that, as creative director, he managed almost all of the company's 15 published games, and that the company grew to more than 60 permanent employees.[^ref-5] Legendary Games also wrote that he regards his Cinemaware work as among the most fulfilling of his career.[^ref-5]
+In 1986, Cutter joined Cinemaware, where he became employee #1.[^ref-1][^ref-10] The Legendary Games podcast introduced its 2022 interview with him with his line: "After we released 'Defender of the Crown', we at Cinemaware were the rock stars of the industry for a while." It added that the company published 15 games and grew to more than 60 permanent employees.[^ref-5] Legendary Games also wrote that he regards his Cinemaware work as among the most fulfilling of his career.[^ref-5]
 
 His first Cinemaware project was Defender of the Crown (1986), on which he is credited as associate producer and artist on the Amiga version.[^ref-9][^ref-12] He was associate producer, associate director and manual writer on The King of Chicago (1987).[^ref-13][^ref-9] On S.D.I. (1987) he was associate producer of the Amiga original and producer of the DOS version, and he was associate producer on Sinbad and the Throne of the Falcon (1987).[^ref-14][^ref-9] On The Three Stooges (1987) he is credited as producer, director, and concept and game designer.[^ref-15][^ref-9] His own games page describes his Defender of the Crown and Rocket Ranger roles as "Producer (w/ design contributions)", which differs from MobyGames' associate producer and artist credit on Defender and its producer, director and original design credits on Rocket Ranger.[^ref-39][^ref-9]
 
@@ -43,7 +43,7 @@ His final Cinemaware design credits were Wings (1990), on which he was game desi
 
 After Cinemaware, Cutter had a short stay at New World Computing, and he joined Dynamix the same year.[^ref-1] He has listed Might and Magic IV among his core PC titles.[^ref-4] At Dynamix he was designer and director of [[1993 - Betrayal at Krondor|Betrayal at Krondor]], a role-playing game set in Raymond E. Feist's Riftwar universe.[^ref-3][^ref-9] MobyGames lists him for Design and Director; his own games page lists his roles as "Designer, Producer", and says Hallford did most of the writing and low-level design while he focused on the combat system, the Wordlock chests and other puzzles.[^ref-9][^ref-39]
 
-Cutter and writer Neal Hallford created the game's plot, text and new characters. Feist later credited both as co-authors of the original story for his novelization *Krondor: The Betrayal*, and dedicated the book to them.[^ref-3] The game was designed to resemble a book, with chapters and third-person narration.[^ref-3]
+Cutter and writer [[Neal Hallford]] created the game's plot, text and new characters. Feist later credited both as co-authors of the original story for his novelization *Krondor: The Betrayal*, and dedicated the book to them.[^ref-3] The game was designed to resemble a book, with chapters and third-person narration.[^ref-3]
 
 Cutter pitched a sequel and its budget to Dynamix CEO Tony Reyneke, who, Cutter said, "didn't like how much the sequel was going to cost, and he fired me."[^ref-10] Computer Gaming World reported in April 1994 that "Dynamix elected to terminate both the project and the project's guiding force on the computer side, John Cutter. Cutter and his game design talents are currently looking for home."[^ref-36][^ref-21] Sierra later released Return to Krondor (1998), which credits him under "Special Thanks for their vision in creating Betrayal at Krondor".[^ref-22]
 
@@ -67,7 +67,7 @@ Fairway Solitaire was a finalist for both Casual Game of the Year and Mobile Gam
 
 ### Later Work (2014–Present)
 
-MobyGames credits Cutter with game design on Wings!: Remastered Edition (2014), a re-release of his Cinemaware game, and on the 2015 Macintosh release of Wings and the 2023 mobile game Ghost Detective.[^ref-1][^ref-9] He later joined Wooga.[^ref-6]
+MobyGames credits Cutter with game design on Wings!: Remastered Edition (2014), a re-release of his Cinemaware game, and on the 2015 Macintosh release of Wings and the 2023 mobile game Ghost Detective.[^ref-1][^ref-9] He was head of game design at Wooga from September 2017 to April 2022, and has since done contract design work.[^ref-6]
 
 ## Notable Works
 
@@ -173,9 +173,9 @@ Howard the Duck: Animation on the 1986 Commodore 64 version and "Created by" on 
 [^ref-1]: [MobyGames - John Cutter Profile](https://www.mobygames.com/person/64/john-cutter/) — Biography: Pepperdine 1980–1983; Gamestar 1984–1986; Cinemaware employee #1 (1986–1991); New World Computing, Dynamix, Cavedog, Amaze, Gas Powered Games; Big Fish 2006
 [^ref-2]: [Reddit - Interview with John Cutter, Employee #1 of Cinemaware](https://www.reddit.com/r/TheMakingOfGames/comments/zlj236/interview_with_john_cutter_employee_1_of/) — First employee status
 [^ref-3]: [Wikipedia - Betrayal at Krondor](https://en.wikipedia.org/wiki/Betrayal_at_Krondor) — Director/designer; story by Hallford and Cutter; book-like structure; awards; CGW 150 Best #43
-[^ref-4]: [Academy of Interactive Arts & Sciences - John Cutter Interview](https://www.interactive.org/about/ams_john_cutter.asp) — Career interview: Pepperdine, BASIC/C64, junior coder, Big Fish hiring, Fairway Solitaire "sardines in peanut butter" quote, inspirations, advice
+[^ref-4]: [Academy of Interactive Arts & Sciences - John Cutter Interview](https://www.interactive.org/about/ams_john_cutter.asp) ([archived](https://web.archive.org/web/2024/https://www.interactive.org/about/ams_john_cutter.asp)) — Career interview: Pepperdine, BASIC/C64, junior coder, Big Fish hiring, Fairway Solitaire "sardines in peanut butter" quote, inspirations, advice
 [^ref-5]: [Legendary Games Interview (YouTube)](https://www.youtube.com/watch?v=0fBWh71rP9E) — March 2022 video; the English description quotes the "rock stars" line and summarizes his Cinemaware role
-[^ref-6]: [LinkedIn - John Cutter](https://www.linkedin.com/in/johnmcutter/) — Profile: "40 years as a game developer"; Honors & Awards list; current employer Wooga
+[^ref-6]: [LinkedIn - John Cutter](https://www.linkedin.com/in/johnmcutter/) — Profile: "40 years as a game developer"; Honors & Awards list; Wooga head of game design 2017-09 to 2022-04, then contract design work
 [^ref-9]: [MobyGames - John Cutter Credits](https://www.mobygames.com/person/64/john-cutter/credits/) — Game credits listing (106 credits on 36 games)
 [^ref-10]: [Matt Chat Interviews John Cutter with Transcript](https://web.archive.org/web/20250220061636/https://mattbarton.net/?p=997) — Matt Barton, June 18, 2015: Employee #1 at Cinemaware; fired by Tony Reyneke over the sequel budget; Cavedog and Elysian; Dungeon Siege 2
 [^ref-12]: [GameFAQs - John Cutter Credits](https://gamefaqs.gamespot.com/games/credit/32044-john-cutter) — Defender of the Crown role credits
