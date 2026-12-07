@@ -1,11 +1,11 @@
 ---
 title: "Protagonist Guide"
 type: guide
-last_updated: "2026-11-12"
+last_updated: "2026-12-07"
 ---
 # Protagonist Guide
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 Sierra's adventure games are defined by their memorable protagonists. This guide covers the heroes and player roles of Sierra's series, including adventure, simulation and strategy games, later sequels by other studios and Sierra alumni, and fan games. Protagonist details are sourced on each linked game page; the footnotes below cover the points this guide states directly.
 
@@ -345,7 +345,7 @@ Sierra's city-building games and the Lords of the Realm strategy series feature 
 [^ref-20]: [Wikipedia – Starsiege](https://en.wikipedia.org/wiki/Starsiege) – "two story campaigns ... The Human campaign puts the player in control of a Martian rebel"; the Cybrid campaign follows the Cybrid invasion
 [^ref-21]: [Gold Rush! 2 official FAQ (Sunlight Games, Wayback 2016-08-21)](https://web.archive.org/web/20160821225728/http://goldrush-game.com/en/ver2/faq/) – "Jerrod, the protagonist and his brother Jake found a big gold vain in California"
 [^ref-22]: [SCI Wiki – King's Quest I SCI remake](https://sciwiki.sierrahelp.com/index.php/King%27s_Quest_I:_Quest_for_the_Crown_%28SCI_remake%29) – "it is the only one of the remakes to be made in SCI01's EGA graphics with parser interface"
-[^ref-23]: [Computer Gaming World #148, November 1996 (archive.org OCR text)](https://archive.org/download/Computer_Gaming_World_Issue_148/Computer_Gaming_World_Issue_148_djvu.txt) – p. 124, "The 15 Most Memorable Game Heroes" (checked against the page image): "2. Gabriel Knight"; "5. Roger Wilco ... a schlemiel who accidentally accomplished heroic ends"; "13. Laura Bow ... Roberta Williams's journalism-student, cub-reporter protagonist"
+[^ref-23]: [Computer Gaming World #148, November 1996 (archive.org OCR text)](https://archive.org/download/Computer_Gaming_World_Issue_148/Computer_Gaming_World_Issue_148_djvu.txt) – p. 124, "The 15 Most Memorable Game Heroes": "2. Gabriel Knight"; "5. Roger Wilco ... a schlemiel who accidentally accomplished heroic ends"; "13. Laura Bow ... Roberta Williams's journalism-student, cub-reporter protagonist"
 [^ref-24]: [MobyGames – The Time Warp of Dr. Brain](https://www.mobygames.com/game/6885/the-time-warp-of-dr-brain/) – Description: "Dr. Brain is trapped in the 'space time discontinuum' and you have to save him"
 [^ref-25]: [MobyGames – Leisure Suit Larry's Casino](https://www.mobygames.com/game/1707/leisure-suit-larrys-casino/) – Description: "Larry Laffer, the protagonist of the Leisure Suit Larry adventure series, is running a casino"
 [^ref-26]: [MobyGames – King's Quest: Mask of Eternity](https://www.mobygames.com/game/136/kings-quest-mask-of-eternity/) – Description: "a simple peasant and fighter named Connor"; "He must now search for the other pieces of the Mask, repair it, and face Lucreto"
