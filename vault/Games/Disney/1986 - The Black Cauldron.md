@@ -10,7 +10,7 @@ series: Disney
 engine: AGI
 protagonist: Taran
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: The Black Cauldron is a 1986 Sierra On-Line adventure game based on
   Disney's 1985 animated film, designed by Al Lowe and Roberta Williams and controlled
   with function keys instead of a text parser.
@@ -18,7 +18,7 @@ tags: [1980s, adventure, agi, al-lowe, disney, roberta-williams, sierra]
 ---
 # The Black Cauldron
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -39,7 +39,7 @@ Al Lowe describes the film as "the last of the pre-Michael Eisner Disney animate
 
 ## Story Summary
 
-Players take control of Taran, the assistant pig-keeper at Caer Dallben, who must prevent the evil Horned King from obtaining the magical Black Cauldron[^ref-6]. The Black Cauldron has the power to "change skeletons into deathless, man-like, emotionless warriors" which would give the Horned King "a huge army to take over Prydain"[^ref-6]. When Taran's oracular pig Hen Wen is captured by the Horned King's forces, "Taran must now embark on a mission to rescue Hen Wen and defeat the Evil Horned King before he can discover the Cauldron's location"[^ref-5].
+Players take control of Taran, the assistant pig-keeper at Caer Dallben, who must prevent the evil Horned King from obtaining the magical Black Cauldron[^ref-6]. The Black Cauldron has the power to "change skeletons into deathless, man-like, emotionless warriors" which would give the Horned King "a huge army to take over Prydain"[^ref-6]. The Horned King wants Taran's oracular pig, Hen Wen, so that he can locate the Cauldron, and "Taran must now embark on a mission to rescue Hen Wen and defeat the Evil Horned King before he can discover the Cauldron's location"[^ref-5]. Whether Hen Wen is actually captured depends on the player: the game allows either possibility[^ref-3].
 
 The game follows the basic plot structure of the Disney film but allows for significant player choice in how events unfold. As Al Lowe explained, "The story echoes the movie, but anywhere you could do something different from the action in the movie, you received more points for doing so. There are at least six different variations of the ending, based on decisions made throughout game play"[^ref-7].
 
@@ -53,7 +53,7 @@ Not every player was won over by the simplified controls. A 2017 HonestGamers co
 
 ### Structure and Progression
 
-The game featured "seventy three-dimensional screens more detailed than any seen before, in up to 16 colors" with characters that could "pass in front of trees, behind rocks, and around other characters"[^ref-10]. It was built on Sierra's [[Adventure Game Interpreter|AGI (Adventure Game Interpreter)]] engine, which, like Sierra's earlier Hi-Res Adventures, drew its scenes with vector graphics: polygons drawn on screen and then colored[^ref-28].
+Sierra's box copy promised "seventy three-dimensional screens more detailed than any seen before, in up to 16 colors" with characters that could "pass in front of trees, behind rocks, and around other characters"[^ref-10], although Adventure Classic Gaming notes that despite the box's claims, "The Black Cauldron is a classic 2-D game"[^ref-18]. It was built on Sierra's [[Adventure Game Interpreter|AGI (Adventure Game Interpreter)]] engine, which, like Sierra's earlier Hi-Res Adventures, drew its scenes with vector graphics: polygons drawn on screen and then colored[^ref-28].
 
 Players could explore the world of Prydain, collecting items, solving puzzles, and interacting with characters from the Disney film. The game included survival elements, with messages like "Your throat is dry" appearing to remind players to find food and water[^ref-9]. The scoring system encouraged creative problem-solving and deviation from the film's plot, with "multiple solutions and variable scoring" allowing players to "follow the movie's storyline, or use your imagination to maximize your score"[^ref-10].
 
@@ -117,7 +117,7 @@ MobyGames trivia notes that The Black Cauldron was the only Sierra game develope
 
 The original game is no longer sold, and Al Lowe "generously released this game as freeware"[^ref-7]. On his website he writes that "these games are no longer of any interest to my friends at Disney or Sierra, so feel free to copy them and share them with your friends"[^ref-4].
 
-In 2004 the fan developer DreamMaster released Black Cauldron Remake, a freeware remake made with Adventure Game Studio. The AGS Panel rated it 3 cups in 2015: "Some annoying bugs aside, this is a solid translation of the original Black Cauldron pc game to AGS"[^ref-29]. Hardcore Gaming 101 suggests the original may "actually best the King's Quest games" in approachability, "even though it's not quite as groundbreaking"[^ref-13].
+In 2004 the fan developer DreamMaster released Black Cauldron Remake, a freeware remake made with Adventure Game Studio. The AGS Panel rated it 3 cups in 2015: "Some annoying bugs aside, this is a solid translation of the original Black Cauldron pc game to AGS"[^ref-29]. On October 4, 2010, Shane Cloud released *Sierra's Black Cauldron: Point and Click*, described on its SCIprogramming.com listing as "a point and click SCI remake"[^ref-40]. Hardcore Gaming 101 suggests the original may "actually best the King's Quest games" in approachability, "even though it's not quite as groundbreaking"[^ref-13].
 
 ### Animated Adventure Aesthetics
 
@@ -180,3 +180,4 @@ Disney's original backgrounds and animation cells were used to model the game's 
 [^ref-37]: [The Black Cauldron Manual (Internet Archive)](https://archive.org/details/The_Black_Cauldron_Manual) – Scan of "How to Play The Black Cauldron" Player's Manual, credited to Annette Childs, with Sierra On-Line and Walt Disney Productions copyright lines
 [^ref-38]: [ScummVM Wiki - Sierra Game Versions (Wayback copy)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – AGI versions for The Black Cauldron: AGI1 game versions 1.1J/1.1K/1.1M, interpreter 1.12 for 1.1K/1.1M (Apple II interpreter 1.20), AGI2 2.439 (1987-06-14), AGI3 3.002.098 (1988-11-10)
 [^ref-39]: [MobyGames - The Black Cauldron: Trivia](https://www.mobygames.com/game/194/the-black-cauldron/trivia/) – Engine trivia: "the only Sierra game to be developed in three generations of Sierra's game system, As AGI v1 (a booter disk), AGI v2 and AGI v3"
+[^ref-40]: [SCIprogramming.com – Sierra's Black Cauldron: Point and Click by Shane Cloud](https://sciprogramming.com/fangames.php?action=review&id=26) – SCI fan remake, October 4, 2010
