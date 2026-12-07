@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Gobliiins", "The Bizarre Adventures of Woodruff and the Schnibble", "Gobliiins 5: The Morgloton Invasion", "Gobliins 6"]
 companies: ["Coktel Vision", "Sierra", "Wizarbox", "Société Pollene", "Schnibble Productions"]
-last_updated: '2026-11-18'
+last_updated: '2026-12-07'
 ---
 # Pierre Gilhodes
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -67,7 +67,7 @@ MobyGames' biography calls [[1995 - The Bizarre Adventures of Woodruff and the S
 
 ### Gobliiins 5: The Morgloton Invasion (2023)
 
-MobyGames credits Gilhodes with Gobliiins 5's scenario, programming, graphics and animations.[^ref-21] The game was released on itch.io on 2 May 2023 and on Steam on 20 July 2023.[^ref-41][^ref-40] When a player suggested switching the game's scaling method to linear interpolation for a smoother picture, he replied on itch.io: "It's true, it's smoother like that, but less pixel art".[^ref-16]
+MobyGames credits Gilhodes with Gobliiins 5's scenario, programming, graphics and animations.[^ref-21] The game was released on itch.io on 2 May 2023 and on Steam on 20 July 2023.[^ref-41][^ref-40] When a player suggested switching the game's scaling method to linear interpolation for a smoother picture, he replied on itch.io: "It's true, it's smoother like that, but less pixel art".[^ref-44]
 
 ## Design Philosophy
 
@@ -118,13 +118,13 @@ Credits per MobyGames unless noted.[^ref-21][^ref-28]
 
 [^ref-2]: [Jeuxvideo.com Woodruff Retrospective](https://www.jeuxvideo.com/videos/chroniques/701013/retro-decouverte-woodruff-et-le-schnibble-d-azimuth.htm) — Retro Découverte (2017): Woodruff "considéré comme un ovni"; interview with Gilhodes, "créateur du jeu"
 [^ref-3]: [Obligement Interview](http://obligement.free.fr/articles/itwgilhodes.php) — Reprint of Jacques Harbonn's interview, Tilt, October 1993: origins of Gobliiins, Goblins 3, Dracula, Tetris
-[^ref-4]: [Pierre Gilhodes itch.io Profile](https://itch.io/profile/pierre-gilhodes) — His itch.io comments (copy of 2026-01-14): "cannot completely parameterize", Woodruff sequel, Gobliins6, consoles
+[^ref-4]: [Pierre Gilhodes itch.io Profile](https://itch.io/profile/pierre-gilhodes) — His itch.io comments: "cannot completely parameterize", Woodruff sequel, Gobliins6, consoles
 [^ref-6]: [MobyGames Pierre Gilhodes Profile](https://www.mobygames.com/person/10718/pierre-gilhodes/) — Biography: DTP and drawing, Coktel 1989, Woodruff his last Coktel game, Société Pollene
 [^ref-7]: [Advgamer Blog Inca Introduction](https://advgamer.blogspot.com/2019/07/game-110-inca-1992-introduction.html) — Inca "created by Pierre Gilhodes, the designer of Gobliiins", managed by Muriel Tramis
 [^ref-8]: [IMDb Filmography](https://www.imdb.com/name/nm1976367/) — Gobliins 2 and Goblins 3 credits
 [^ref-13]: [New Game Old Flame – 66. Interview: Pierre Gilhodes](https://www.newgameoldflame.com/episodes/2025/66-interview-pierre-gilhodes/) — Podcast interview, 10 May 2025
 [^ref-16]: [Pierre Gilhodes Gobliiins5 itch.io](https://pierre-gilhodes.itch.io/gobliiins5) — Gobliiins 5 page and comments
-[^ref-21]: [MobyGames Pierre Gilhodes Credits](https://www.mobygames.com/person/10718/pierre-gilhodes/credits/) — 53 credits on 23 games, incl. Asterix "Pierre", Wizarbox period, Gobliiins 5
+[^ref-21]: [MobyGames Pierre Gilhodes Credits](https://www.mobygames.com/person/10718/pierre-gilhodes/credits/) — 66 credits on 26 games, incl. Asterix "Pierre", Wizarbox period, Gobliiins 5
 [^ref-22]: [MobyGames Gray Matter](https://www.mobygames.com/game/49129/gray-matter/) — Gray Matter credits (Additional Artists)
 [^ref-23]: [MobyGames So Blonde: Back to the Island](https://www.mobygames.com/game/49247/so-blonde-back-to-the-island/) — So Blonde: Back to the Island credits (credited as Pierre Ghilodes)
 [^ref-24]: [MobyGames Captain Morgane and the Golden Turtle](https://www.mobygames.com/game/55875/captain-morgane-and-the-golden-turtle/) — Captain Morgane credits (3D Artists)
@@ -147,3 +147,4 @@ Credits per MobyGames unless noted.[^ref-21][^ref-28]
 [^ref-41]: [MobyGames – Gobliiins 5](https://www.mobygames.com/game/202606/gobliiins-5/) — Release dates, including itch.io 2 May 2023
 [^ref-42]: [Kickstarter – BOUZOUK MegaDreamPark the Comic with 3 Other Schnibble Books](https://www.kickstarter.com/projects/pierregilhodes/bouzouk-megadreampark-the-comic-with-3-other-schnibble-books) — Campaign by Pierre Gilhodes: the four books, their formats, print-only edition, delivery expected January 2027
 [^ref-43]: [Kicktraq – BOUZOUK MegaDreamPark](http://www.kicktraq.com/projects/pierregilhodes/bouzouk-megadreampark-the-comic-with-3-other-schnibble-books/) — Dates Nov 17 – Dec 17 (30 days); €3,089 of €3,000 from 26 backers as of November 18, 2026
+[^ref-44]: [Pierre Gilhodes Gobliiins5 itch.io – comments](https://pierre-gilhodes.itch.io/gobliiins5/comments?before=20) — linear-interpolation suggestion and reply: "It's true, it's smoother like that, but less pixel art"
