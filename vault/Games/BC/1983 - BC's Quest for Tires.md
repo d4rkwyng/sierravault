@@ -10,7 +10,7 @@ series: B.C.
 engine: Custom
 protagonist: Thor
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: B.C.'s Quest for Tires is a 1983 side-scrolling action game based on
   Johnny Hart's newspaper comic strip *B.C.*, published by Sierra On-Line and developed
   by Sydney Development Corp.
@@ -18,7 +18,7 @@ tags: [1980s, b-c, sierra]
 ---
 # B.C.'s Quest for Tires
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -65,7 +65,7 @@ The obstacles Thor encounters include:[^ref-7][^ref-2][^ref-34]
 - **Rocky Terrain:** Rocks and boulders that must be jumped over
 - **Trees and Forests:** Low-hanging branches requiring ducking
 - **Rivers:** Water hazards requiring precise jumping
-- **Lava Pits:** Pits that Thor crosses at one point carried by a Dooky Bird
+- **Lava Pits:** Pits that Thor crosses at one point carried by a Dooky Bird[^ref-32]
 - **Cliffs:** Edges Thor can fall from
 - **Fat Broad:** A character from the strip who taunts Thor with "Jump, sucker!"[^ref-12]
 
@@ -91,7 +91,7 @@ The game received mixed to positive reviews upon release, with particular praise
 
 *Computer Gaming World* reviewer David Stone observed: "QFT requires far more timing than strategy and, rather than levels of play, it offers new obstacles to overcome on the way to the rescue. Still, it is fun to play."[^ref-3]
 
-The German *Rombachs C64-Spieleführer* rated the game 8 out of 10 in September 1984.[^ref-11]
+The German *Rombachs C64-Spieleführer* scored the game 8 in September 1984.[^ref-11]
 
 ### Awards
 
@@ -114,12 +114,12 @@ The *C64-Wiki* community notes: "Spartan comical graphics with a bumpy scrolling
 
 **Aggregate Scores:**
 - **MobyGames:** 7.3 Moby Score, 73% critics average (12 reviews), 3.6/5 players (67 ratings, October 2026)[^ref-1]
-- **Atarimania:** 8.4/10 (197 votes, checked 2026-11-12)[^ref-16]
+- **Atarimania:** 8.4/10 (197 votes)[^ref-16]
 - **Lemon64:** 7.35/10 (72 votes, February 2007, as recorded by C64-Wiki)[^ref-11]
 - **C64-Wiki:** 7.57/10 (51 votes)[^ref-11]
 - **World of Spectrum:** 7.56/10 (27 votes, November 2014, as recorded by FRGCB)[^ref-12]
-- **IMDB:** 5.5/10 (19 ratings, checked 2026-11-12)[^ref-20]
-- **MyAbandonware:** 4.4/5 (20 votes, checked 2026-11-12)[^ref-19]
+- **IMDB:** 5.5/10 (20 ratings)[^ref-20]
+- **MyAbandonware:** 4.4/5 (20 votes)[^ref-19]
 
 ## Development
 
@@ -210,7 +210,7 @@ No specific cut content has been documented in available sources.
 | Original | 1984 | IBM PC | CGA graphics version[^ref-1] |
 | Original | 1984 | Apple II | Home computer release (MobyGames: March 1984; FRGCB lists 1983)[^ref-1][^ref-12] |
 | Original | 1985 | ZX Spectrum | UK release by Software Projects (MobyGames lists 1984)[^ref-22][^ref-1] |
-| Original | 1985 | MSX | Japanese release by Toshiba-EMI[^ref-23] |
+| Original | 1985 | MSX | Released through Toshiba-EMI[^ref-23][^ref-12] |
 | Homebrew | 2015 | Intellivision | CollectorVision modern port[^ref-24] |
 
 **Alternate Releases:**
@@ -246,7 +246,7 @@ CollectorVision Games developed a modern Intellivision port of B.C.'s Quest for 
 
 ### Speedrunning
 
-The game maintains a small speedrunning community on the Commodore 64. As of October 2026, player "ivanpaduano" holds the records in the any% PAL (2:24.97) and any% NTSC (2:14.39) categories, and the leaderboard lists 11 verified runs by 5 players.[^ref-26]
+The game maintains a small speedrunning community on the Commodore 64. Player "ivanpaduano" holds the records in the any% PAL (2:24.97) and any% NTSC (2:14.39) categories, and the leaderboard lists 11 verified runs by 5 players.[^ref-26]
 
 ### Related Publications
 
@@ -264,7 +264,7 @@ The game also exemplifies the rapid multi-platform development practices of the 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on major digital storefronts; the original game is not sold on GOG or Steam (store searches checked 2026-11-12)
+- Not currently available on major digital storefronts; the original game is not sold on GOG or Steam
 
 **Download / Preservation**
 - [Internet Archive – ColecoVision Version](https://archive.org/details/BCs_Quest_for_Tires_1983_Sierra_On_Line)[^ref-2]
@@ -304,7 +304,7 @@ The game also exemplifies the rapid multi-platform development practices of the 
 [^ref-23]: [Games Database – MSX Version](https://www.gamesdatabase.org/game/msx/bcs-quest-for-tires) – MSX release date, Toshiba-EMI publisher
 [^ref-24]: [CollectorVision Games – B.C.'s Quest for Tires](https://www.collectorvision.com/games/bcquest.php) – Intellivision homebrew release (2015), anonymous programmer, original designers ("first designed by Rick Banks and Michael Bate")
 [^ref-25]: [RarityGuide – B.C.'s Quest for Tires Review](http://www.rarityguide.com/articles/articles/49/1/JUMP-SUCKER-A-review-of-B-Cs-Quest-for-Tires-for-the-Commodore-64/Page1.html) – awards list
-[^ref-26]: [Speedrun.com – B.C.'s Quest for Tires](https://www.speedrun.com/bcs_quest_for_tires) – speedrun records and run counts (checked October 2026)
+[^ref-26]: [Speedrun.com – B.C.'s Quest for Tires](https://www.speedrun.com/bcs_quest_for_tires) – speedrun records and run counts
 [^ref-27]: [Internet Archive – Coleco ColecoVision Manual: BC's Quest for Tires II – Grog's Revenge (1984)](https://archive.org/details/BCs_Quest_for_Tires_II_Grogs_Revenge_1984_Coleco) – manual for the 1984 sequel, not this game; confirms the sequel's existence
 [^ref-28]: [Internet Archive – Compute! Issue 47 (April 1984)](https://archive.org/details/1984-04-compute-magazine) – James V. Trunzo review, pp. 99–100
 [^ref-29]: [Georgia Straight – Video game family tree](https://www.straight.com/article-198534/video-game-family-tree) – Sydney Development formed 1978 by Tarrnie Williams; publisher of Evolution
