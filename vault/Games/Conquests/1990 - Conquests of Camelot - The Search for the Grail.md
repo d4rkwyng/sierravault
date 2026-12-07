@@ -10,7 +10,7 @@ series: Conquests
 engine: SCI0
 protagonist: King Arthur
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Mark Seibert]
 description: '*Conquests of Camelot: The Search for the Grail* is an adventure game
   released in 1990 by Sierra On-Line that places players in control of King Arthur
@@ -19,7 +19,7 @@ tags: [1990s, adventure, conquests, sci, sierra]
 ---
 # Conquests of Camelot: The Search for the Grail
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -103,12 +103,10 @@ The Home of the Underdogs review was more critical of certain aspects, noting "t
 Steve Wilkins of Lemon Amiga gave the game 9/10 overall in a December 2019 retrospective, declaring "in my opinion it's not only one of the best games in Sierra On-Line's portfolio; it's one of the best adventures overall!"[^ref-16]
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 75%[^ref-11]
-- **IMDB:** 8.0/10 (33 ratings)[^ref-20]
-- **GOG.com:** 4/5 (23 user reviews, checked 2026-11-11)[^ref-5]
-- **My Abandonware:** 4.47/5 (55 votes)[^ref-19]
-- **Lemon Amiga:** 8.09/10[^ref-21]
-- **OldGames.sk:** 78%[^ref-22]
+- **MobyGames Critics:** 76% (16 ratings)[^ref-11]
+- **IMDB:** 7.9/10 (34 ratings)[^ref-20]
+- **GOG.com:** 4/5 (23 user reviews)[^ref-5]
+- **Lemon Amiga:** 7.88/10[^ref-21]
 
 ## Development
 
@@ -156,8 +154,8 @@ The music by Mark Seibert drew on his background in early music studies. As he n
 ### Technical Specifications
 
 **DOS Version:**[^ref-6]
-- **Minimum Requirements:** MS-DOS 2.0, Intel 8088, 512 KB RAM
-- **Recommended:** MS-DOS 6.22, Intel 8086, 640 KB RAM
+- **Minimum Requirements:** MS-DOS 2.0, Intel 8088 or 8086, 512 KB RAM
+- **Recommended:** MS-DOS 6.22, 640 KB RAM
 - **Video:** Hercules, CGA, MCGA, EGA, Tandy/PCjr, VGA supported
 - **Audio:** Roland MT-32, AdLib, Game Blaster (CMS), IBM Music Feature Card, Tandy/PCjr, PC speaker[^ref-11]
 - **Media:** 3.5" Floppy Disk, 5.25" Floppy Disk[^ref-11]
@@ -184,7 +182,7 @@ The development process resulted in various graphical elements being redrawn bet
 |---------|------|----------|-------|
 | 1.0 | 1990 (sources differ: March per Wikipedia, January per Choicest Games; see note below) | MS-DOS | Initial release; Amiga and Atari ST versions also released[^ref-1][^ref-30] |
 | 1.001 | 1990 | MS-DOS | Updated version[^ref-4] |
-| ScummVM Release | May 4, 2017 | Windows | Modern compatibility through Activision/GOG[^ref-6]; sold on GOG.com, published there by Activision (checked 2026-11-11)[^ref-5]. MobyGames lists Windows, 2017-05-04, as a separate release of the 1990 game[^ref-11] |
+| ScummVM Release | May 4, 2017 | Windows | Modern compatibility through Activision/GOG[^ref-6]; sold on GOG.com, published there by Activision[^ref-5]. MobyGames lists Windows, 2017-05-04, as a separate release of the 1990 game[^ref-11] |
 
 **Release date sources:** Wikipedia's infobox gives March 1990 and cites the "Product Shipping Schedule" in *Sierra News Magazine* (Spring 1990),[^ref-1][^ref-35] whose own note reads: "The projected ship dates above are provided for general information only, and should not be depended on."[^ref-35] Choicest Games gives January 1990,[^ref-30] and MobyGames gives 1990 for the DOS, Amiga and Atari ST versions.[^ref-32] The page therefore gives the year only.
 
@@ -222,7 +220,7 @@ The player needs to score in all three categories (Skill, Wisdom, and Soul) to o
 
 ### Sales and Commercial Impact
 
-Specific sales figures are not documented in available sources. The game was eventually republished by Activision through digital distribution platforms and has been sold on GOG.com since May 4, 2017 (ScummVM-based Windows release; listed at 4/5 from 23 user reviews on 2026-11-11).[^ref-5][^ref-6]
+Specific sales figures are not documented in available sources. The game was eventually republished by Activision through digital distribution platforms and has been sold on GOG.com since May 4, 2017 (ScummVM-based Windows release; listed at 4/5 from 23 user reviews).[^ref-5][^ref-6]
 
 ### Collections
 
@@ -288,7 +286,6 @@ The game occupies an interesting position in Sierra's history as a well-regarded
 [^ref-19]: My Abandonware *(download link removed: the game is sold commercially)* – HOTUD review quotes, user ratings
 [^ref-20]: [IMDB – Conquests of Camelot](https://www.imdb.com/title/tt0455402/) – user rating, Latin graffiti trivia
 [^ref-21]: [Lemon Amiga – Game Page](https://www.lemonamiga.com/games/docs.php?id=367) – aggregate user rating
-[^ref-22]: OldGames.sk *(download link removed: the game is sold commercially)* – user rating
 [^ref-23]: [Conquests Fandom – Development](https://conquests.fandom.com/wiki/Conquests_of_Camelot_development) – title changes, cut content, version differences
 [^ref-24]: [Sierra Help – Soundtrack Collection](https://sierrahelp.com/Music/SierraSoundtrackCollection.html) – Mark Seibert composer notes
 [^ref-8]: [Sierra Chest – Easter Eggs](https://www.sierrachest.com/index.php?a=games&id=140&fld=eggs) – Monty Python references, designer references
