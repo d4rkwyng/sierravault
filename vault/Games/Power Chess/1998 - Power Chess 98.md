@@ -10,7 +10,7 @@ series: Power Chess
 engine: WChess
 protagonist: Player
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Guy Whitmore]
 description: Power Chess 98 is an updated version of the original Power Chess, released
   by Sierra On-Line in November 1997 for Windows 95 and Windows 98, with a humanlike adaptive King and a commentating Queen.
@@ -18,7 +18,7 @@ tags: [1990s, power-chess, sierra]
 ---
 # Power Chess 98
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -99,7 +99,7 @@ Power Chess 98 holds a 3.7 out of 5 star rating on Amazon from five customer rat
 A French retrospective of the original Power Chess from Abandonware France declared that "Sierra a pris le parti d'humaniser le jeu d'échecs sur ordinateur, et c'est un pari réussi !" ("Sierra took the approach of humanizing computer chess, and it's a successful bet!")[^ref-7].
 
 **Aggregate Scores:**
-- **MobyGames:** 74% (Power Chess 98)[^ref-1], 78% (Power Chess)[^ref-14]
+- **MobyGames:** 79% from 3 critic ratings (Power Chess 98)[^ref-1], 78% (Power Chess)[^ref-14]
 - **Amazon:** 3.7/5 stars[^ref-4]
 - **GameSpot:** 7.6/10[^ref-11]
 - **GameFAQs:** "Great" rating (5 user ratings)[^ref-16]
@@ -223,7 +223,7 @@ Power Chess 98 tried to address a long-standing problem with computer chess: opp
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on GOG (as of November 2026)[^ref-30]
+- Not currently available on GOG[^ref-30]
 - Not currently available on Steam[^ref-21]
 
 **Download / Preservation**
@@ -260,7 +260,7 @@ Power Chess 98 tried to address a long-standing problem with computer chess: opp
 [^ref-18]: [Sierra Help – Power Chess Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/PowerChessUpdates.html) – patch versions, file sizes
 [^ref-19]: [SourceForge – DXWnd Power Chess Discussion](https://sourceforge.net/p/dxwnd/discussion/general/thread/98dd46dfc6/) – technical architecture, compatibility issues
 [^ref-20]: [TalkChess Forum – Power Chess Compatibility](https://talkchess.com/viewtopic.php?t=80784) – official and unofficial patch route for Power Chess 98; PCem emulation report for the original 1996 Power Chess
-[^ref-21]: No Steam listing found (Steam store search, checked October 29, 2026) – game not available on platform
+[^ref-21]: No Steam listing found – game not available on platform
 [^ref-22]: [Sierra Chest – Power Chess 98](https://sierrachest.com/index.php?a=games&id=411&title=power-chess-98&fld=general) – release date confirmation
 [^ref-23]: [IMDB – Power Chess 98](https://www.imdb.com/title/tt0292197/) – lists a November 30, 1998 release date
 [^ref-24]: [Metacritic – Power Chess 98](https://www.metacritic.com/game/power-chess-98/) – lists a November 30, 1998 release date
@@ -269,4 +269,4 @@ Power Chess 98 tried to address a long-standing problem with computer chess: opp
 [^ref-27]: [Danny Kopec – The Fifth Harvard Cup Human Versus Computer Intel Chess Challenge (1994 report, Wayback copy)](https://web.archive.org/web/20240712170637/http://spider.sci.brooklyn.cuny.edu/~kopec/Publications/Publications/O_6_C.pdf) – WChess's "undefeated 5-1 score (four wins, two draws)", Boston, October 1-2, 1994
 [^ref-28]: [PC PowerPlay – Sierra's Complete Chess (Issue 33, February 1999, p. 113; Internet Archive)](https://archive.org/details/PCPowerplay-033-1999-02) – Power Chess described as the intermediate level of Complete Chess
 [^ref-29]: [InterAction Magazine – Holiday 1998 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Holiday_1998_1998_Sierra_On-Line_US) – p. 18: Complete Chess bundles Maurice Ashley Teaches Chess, Power Chess and Extreme Chess for novice, intermediate and advanced players
-[^ref-30]: No GOG listing found (GOG catalog search for "chess" and "power chess", checked November 2026) – game not available on platform
+[^ref-30]: No GOG listing found – game not available on platform
