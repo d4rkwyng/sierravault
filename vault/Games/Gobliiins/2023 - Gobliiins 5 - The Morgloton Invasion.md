@@ -10,7 +10,7 @@ series: Gobliiins
 engine: Adventure Game Studio
 protagonist: Oups, Asgard, and Ignatius
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-05'
+last_updated: '2026-12-07'
 description: 'Gobliiins 5: The Morgloton Invasion (titled GOBLiiiNS5 on Steam) is a 2D
   point-and-click adventure game by Pierre Gilhodes, released in 2023 as the first
   new Gobliiins game since 2009.'
@@ -18,13 +18,13 @@ tags: [2020s, adventure, coktel, gobliiins, puzzle, sierra]
 ---
 # Gobliiins 5: The Morgloton Invasion
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
 Gobliiins 5: The Morgloton Invasion (stylized as GOBLiiiNS5) is a 2D point-and-click adventure game released in 2023, the first new entry in the Gobliiins series since the 3D Gobliiins 4 of 2009[^ref-1][^ref-25]. It was made independently by [[Pierre Gilhodes]], the artist and co-creator behind the original Coktel Vision games, and self-published under his Schnibble Productions label[^ref-20]; Coktel Vision itself had long since closed[^ref-11]. Development was crowdfunded through campaigns on Ulule and Kickstarter in 2022[^ref-2][^ref-26]. The game brings back the three goblins of the 1991 original—Oups, Asgard, and Ignatius—on a mission to find the source of a magic ray that turns people into anthropomorphic potatoes[^ref-1].
 
-Following the series' naming convention, the three 'i's in the title match the number of goblins the player controls[^ref-3]. The player directs one goblin at a time and switches between them, with each goblin bringing different abilities to the puzzles[^ref-1][^ref-5]. The game was first released on itch.io on May 2, 2023 (MobyGames gives May 3)[^ref-34][^ref-8] and on Steam on July 20, 2023[^ref-1][^ref-15][^ref-20]. Unlike the poorly received 3D Gobliiins 4, it returns to the series' 2D look, with hand-drawn art at 640×480[^ref-2][^ref-5].
+Following the series' naming convention, the three 'i's in the title match the number of goblins the player controls[^ref-3]. The player directs one goblin at a time and switches between them, with each goblin bringing different abilities to the puzzles[^ref-1][^ref-5]. The game was first released on itch.io on May 2, 2023[^ref-34][^ref-8] and on Steam on July 20, 2023[^ref-1][^ref-15][^ref-20]. Unlike the poorly received 3D Gobliiins 4, it returns to the series' 2D look, with hand-drawn art at 640×480[^ref-2][^ref-5].
 
 The game was largely a solo effort, with Gilhodes handling the scenario, graphics, animation and programming in the Adventure Game Studio engine[^ref-8]. Fans on forums noted that he was not a programmer by trade[^ref-6]. As one itch.io commenter put it, "I honestly can't believe I got to play a new Gobliiins game after 30 years - very very happy!"[^ref-7]
 
