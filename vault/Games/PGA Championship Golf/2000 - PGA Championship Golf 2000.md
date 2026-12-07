@@ -12,7 +12,7 @@ series: PGA Championship Golf
 engine: Unknown
 protagonist: Golfer (player-created)
 sierra_lineage: Core Sierra
-last_updated: "2026-12-01"
+last_updated: "2026-12-07"
 description: >-
   PGA Championship Golf 2000 is a golf simulation developed by Headgate Studios
   for Sierra Sports, featuring the TrueSwing 3 mouse-based swing system and
@@ -26,7 +26,7 @@ tags:
 ---
 # PGA Championship Golf 2000
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -95,7 +95,7 @@ MobyGames lists a MobyScore of 8.0 for the game[^ref-7]. A GOG community user re
 
 ### Origins
 
-PGA Championship Golf 2000 was developed by Headgate Studios and published by Sierra Sports, continuing a golf franchise that had evolved from Sierra's Front Page Sports line[^ref-1]. MobyGames credits Vance Cook as director and Mike Jacob as senior producer[^ref-26]. Brian Silvernail, one of the credited Course Architect design consultants, designed the Canaveral Dunes course[^ref-26][^ref-3]. The Gallery Models credits include [[Rabih AbouJaoudé]], who also worked on Sierra's Hoyle games[^ref-26]. Development focused on refining the TrueSwing interface introduced in the 1999 edition, with improved physics[^ref-8]. The game carried a $29.99 price at launch[^ref-4].
+PGA Championship Golf 2000 was developed by Headgate Studios and published by Sierra Sports, continuing a golf franchise that had evolved from Sierra's Front Page Sports line[^ref-1]. MobyGames credits Vance Cook as director and Mike Jacob as senior producer[^ref-26]. Brian Silvernail, one of the credited Course Architect design consultants, designed the Canaveral Dunes course[^ref-26][^ref-3]. The Gallery Models credits include [[Rabih AbouJaoudé]], who also worked on Sierra's Hoyle games[^ref-39]. Development focused on refining the TrueSwing interface introduced in the 1999 edition, with improved physics[^ref-8]. The game carried a $29.99 price at launch[^ref-4].
 
 In a June 28, 2000 SportPlanet interview, Sierra's senior producer Mike Jacob described his role as moving the project "from the (in this case) deal phase (contract with Headgate) to market smoothly," and said he assisted Headgate with interface flow and functionality as needed. He added that production delays on the 1999 edition had hurt its marketing[^ref-34].
 
@@ -130,7 +130,7 @@ IGN's game page lists May 19, 2000 as the initial release; CDMag reported the No
 
 Sierra released patches after launch. CD Magazine reported that "the new patch goes a long way in both stomping bugs and improving the overall mechanics of the game"[^ref-19]. An upgraded version, [[2000 - PGA Championship Golf 2000 - Titanium Edition|PGA Championship Golf 2000 Titanium Edition]], followed in December 2000[^ref-3]. A Collector's Edition was announced in June 2001, adding 12 new 18-hole courses for a total of 32[^ref-18][^ref-24]. The game was rated E for Everyone by the ESRB[^ref-23].
 
-PGA Championship Golf 2000 is not sold on modern digital platforms such as Steam or GOG[^ref-20][^ref-16], so it is mainly available through preservation sites and abandonware collections[^ref-9][^ref-21].
+PGA Championship Golf 2000 is not sold on modern digital platforms such as Steam or GOG[^ref-20][^ref-16], and only a playable demo is hosted on preservation sites[^ref-9][^ref-21][^ref-22].
 
 ## Downloads
 
@@ -138,7 +138,7 @@ PGA Championship Golf 2000 is not sold on modern digital platforms such as Steam
 PGA Championship Golf 2000 is not currently available on modern digital storefronts.
 
 **Download / Preservation**
-- [MyAbandonware – PGA Championship Golf 2000](https://www.myabandonware.com/game/pga-championship-golf-2000-a5h) – Preservation download[^ref-9]
+- [MyAbandonware – PGA Championship Golf 2000](https://www.myabandonware.com/game/pga-championship-golf-2000-a5h) – Playable demo[^ref-9]
 - [Internet Archive – PGA Championship Golf 2000 Demo](https://archive.org/details/PGA2000D) – Archived demo[^ref-22]
 
 **Manuals & Extras**
@@ -162,13 +162,13 @@ PGA Championship Golf 2000 is not currently available on modern digital storefro
 [^ref-6]: [Eurogamer – PGA Championship Golf 2000 Review](https://www.eurogamer.net/pga2k) – 9/10, "best golfing simulation on the market"
 [^ref-7]: [MobyGames – PGA Championship Golf 2000](https://www.mobygames.com/game/2991/pga-championship-golf-2000/) – MobyScore 8.0, credits, platform data, game description
 [^ref-8]: [CNET Gamecenter – PGA Championship Golf 2000 Review](https://web.archive.org/web/20001029055452/http://gamecenter.com/Reviews/Item/0,6,0-4344,00.html) – 8/10 by Jason Ocampo, 13 courses (8 old, 5 new), multiplayer modes, system requirements
-[^ref-9]: [MyAbandonware – PGA Championship Golf 2000](https://www.myabandonware.com/game/pga-championship-golf-2000-a5h) – User reviews, preservation download; community rating 4.5/5 from 25 votes as of November 11, 2026
+[^ref-9]: [MyAbandonware – PGA Championship Golf 2000](https://www.myabandonware.com/game/pga-championship-golf-2000-a5h) – User reviews, playable demo download; community rating 4.5/5 from 25 votes
 [^ref-10]: [CD Magazine – Sierra Sports Announces PGA Championship Golf 2000](https://web.archive.org/web/20030530112900/http://www.cdmag.com/articles/027/040/sierra_golf.html) – March 31, 2000 announcement; first golf sim with Season and Career modes
 [^ref-12]: [Sierra Help – PGA Championship Golf Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/PGAChampionshipGolfUpdates.html) – Patch versions 3.2.7.1 and 3.3.4.5, minimum system requirements
 [^ref-16]: [GOG Community – PGA Championship Golf 2000](https://www.gog.com/dreamlist/game/pga-championship-golf-2000-2000) – User memories and feedback
 [^ref-18]: [GameSpot – Sierra announces PGA Golf Collector's Edition](https://www.gamespot.com/articles/sierra-announces-pga-golf-collectors-edition/1100-2775868/) – 12 new 18-hole courses, total 32 courses
 [^ref-19]: [CD Magazine – PGA Championship Golf 2000 Patch](https://web.archive.org/web/20030525180922/http://www.cdmag.com/articles/029/066/pga2000.html) – Patch coverage and mechanics improvements
-[^ref-20]: No Steam listing found (as of October 2026) – Not available on Steam
+[^ref-20]: No Steam listing found – Not available on Steam
 [^ref-21]: [SierraChest – PGA Championship Golf 2000](https://sierrachest.com/index.php?a=games&id=584&title=golf-2000&fld=demos) – Box art, demos, game catalog entry
 [^ref-22]: [Internet Archive – PGA Championship Golf 2000 Demo](https://archive.org/details/PGA2000D) – Archived demo with technical specifications
 [^ref-23]: [ESRB – PGA Championship Golf 2000](https://www.esrb.org/ratings/5226/pga-championship-golf-2000/) – Rated E for Everyone
@@ -186,3 +186,4 @@ PGA Championship Golf 2000 is not currently available on modern digital storefro
 [^ref-36]: [CDMag – PGA Championship Golf 2000 Ships (Wayback, 2003)](https://web.archive.org/web/20030709140515/http://www.cdmag.com/articles/028/071/pgacg2k.html) – James Fudge, posted June 6, 2000; "Sierra Sports today released PGA Championship Golf 2000 for the PC to North American retail outlets"
 [^ref-37]: [CDMag – PGA Championship Golf 2000 Goes Gold (Wayback, 2003)](https://web.archive.org/web/20030525162403/http://www.cdmag.com/articles/027/154/pga_gold.html) – James Fudge, posted May 9, 2000; game has gone gold, scheduled to hit retail by the end of May
 [^ref-38]: [CDMag – Sierra releases PGA Championship Golf Titanium Edition (Wayback, 2003)](https://web.archive.org/web/20030530105943/http://www.cdmag.com/articles/031/044/pga2000.html) – Posted December 16, 2000; Sierra Sports "yesterday released" the Titanium Edition
+[^ref-39]: [MobyGames – Rabih AbouJaoudé Credits](https://www.mobygames.com/person/109293/rabih-aboujaoude/credits/) – Credits include Hoyle Classic Games, Hoyle Bridge and PGA Championship Golf 2000
