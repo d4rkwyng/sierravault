@@ -10,7 +10,7 @@ series: Lost in... (spiritual)
 engine: Gob
 protagonist: Max Gardner
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Urban Runner is an interactive movie adventure game developed by Coktel
   Vision and published by Sierra On-Line in 1996. Spanning four CD-ROMs, it casts the
   player as Max Gardner, an American journalist framed for murder in Paris.
@@ -18,7 +18,7 @@ tags: [1990s, adventure, coktel, lost-in-spiritual, sierra]
 ---
 # Urban Runner
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -94,7 +94,7 @@ Alex Bevilacqua's 2023 retrospective criticized the acting, writing of FMV games
 **Aggregate Scores:**
 - **MobyGames:** 58% (Critics)[^ref-1]
 - **OldGames.sk:** 56%[^ref-14]
-- **MyAbandonware:** 4.09/5[^ref-8]
+- **MyAbandonware:** 4.1/5 (11 votes)[^ref-8]
 
 The Cutting Room Floor attributes the game's poor sales to "its heavy (for the time) hardware requirements."[^ref-7]
 
@@ -179,7 +179,7 @@ Modern players can run Urban Runner through ScummVM. In 2025, The Collection Cha
 
 ### Easter Eggs and Trivia
 
-- **Cuddly Toy Weapon:** When a thug ambushes Max in his apartment, one option is to throw a cuddly toy at him. The plan does not work.[^ref-18] A GOG Dreamlist user singled this out: "If that doesn't sell you on the game, then I don't know what will."[^ref-23]
+- **Cuddly Toy Weapon:** When a thug ambushes Max in his apartment, Max's options include kicking a ball at his face or throwing a cuddly toy at him.[^ref-18] A GOG Dreamlist user singled this out: "If that doesn't sell you on the game, then I don't know what will."[^ref-23]
 - **B-Movie Aesthetic:** TV Tropes says that "the game invokes a deliberate B-movie feel, and the story gradually becomes sillier as it goes on."[^ref-18]
 - **Character Introduction:** Max's opening narration includes the line "Daylight at last. I took a deep breath of fresh air already imagining myself sprawled out on my comfy sofa with a glass of my best whiskey in my hand."[^ref-9]
 - **Setting Location:** MobyGames' trivia says the game is set in Clichy, France.[^ref-1]
@@ -218,7 +218,7 @@ Urban Runner arrived, in Adventure Gamers' words, "at the apogee of the short-li
 - [MyAbandonware](https://www.myabandonware.com/game/urban-runner-f09) – Windows 3.x version[^ref-8]
 
 **Purchase / Digital Stores**
-- No GOG or Steam listing (checked 2026-11-12)
+- No GOG or Steam listing
 
 **Manuals & Extras**
 - [Internet Archive – Urban Runner manual (PC)](https://archive.org/details/urban-runner-manual-pc) – original manual scan[^ref-31]
