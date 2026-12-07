@@ -10,7 +10,7 @@ series: The Incredible Machine
 engine: Physics simulation engine
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Christopher Stevens]
 description: The Even More Incredible Machine is a 1993 puzzle game that repackaged
   the original Incredible Machine's 87 puzzles with 73 new ones, plus new parts and
@@ -19,7 +19,7 @@ tags: [1990s, dynamix, puzzle, sierra, the-incredible-machine]
 ---
 # The Even More Incredible Machine
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -97,7 +97,7 @@ Writing in Computer Gaming World in February 1994, in his review of Sid & Al's I
 ### Modern Assessment
 
 **Aggregate Scores:**
-- **MobyGames:** 84% (Critics)[^ref-1]
+- **MobyGames:** 85% (Critics, 8 ratings)[^ref-1]
 - **MyAbandonware:** 4.31/5[^ref-8]
 - **PlayMiniGames:** 4.33/5[^ref-11]
 - **GameFAQs:** "Great" rating (20 user ratings)[^ref-4]
@@ -114,7 +114,7 @@ The Incredible Machine was Jeff Tunnell's idea. According to The Digital Antiqua
 
 ### Production
 
-According to Wikipedia, Kevin Ryan programmed the original Incredible Machine in nine months on a $36,000 budget[^ref-27]; Jeff Tunnell himself, in a 2002 interview, put the original's development cost at $35,000 and said it went on to sell over 800,000 units[^ref-28]. The Macintosh and Windows versions were developed by Presage Software, whose own product page says so[^ref-29]. Jeff Tunnell Productions, which Tunnell started after leaving Dynamix, made its games for Sierra On-Line[^ref-13].
+According to Wikipedia, Kevin Ryan programmed the original Incredible Machine in nine months on a $36,000 budget[^ref-27]; Jeff Tunnell himself, in an interview archived as early as August 2000, put the original's development cost at $35,000 and said it went on to sell over 800,000 units[^ref-28]. The Macintosh and Windows versions were developed by Presage Software, whose own product page says so[^ref-29]. Jeff Tunnell Productions, which Tunnell started after leaving Dynamix, made its games for Sierra On-Line[^ref-13].
 
 Once the core engine existed, "all that remained for Tunnell and company was to churn out more puzzles"; The Digital Antiquarian describes The Even More Incredible Machine as "a re-packaging of the original game with an additional 73 puzzles"[^ref-10]. It sold for $49.95, and registered owners of the original could upgrade for $19.95[^ref-21].
 
@@ -124,7 +124,7 @@ Once the core engine existed, "all that remained for Tunnell and company was to 
 - **Programmer:** Kevin Ryan
 - **Art Director:** Brian Hahn
 - **Artist:** Dennis Clevenger
-- **Puzzlomaniacs:** [[Richard Tunnell]], Matt Uhre
+- **Puzzlomaniacs:** [[Kevin Ryan]], [[Richard Tunnell]], Matt Uhre
 - **Music and Sound Effects:** Christopher Stevens
 
 ### Technical Achievements
