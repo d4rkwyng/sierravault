@@ -1,13 +1,13 @@
 ---
 title: "Voice Acting in Sierra Games"
 type: guide
-last_updated: "2026-11-12"
+last_updated: "2026-12-07"
 ---
 # Voice Acting in Sierra Games
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
-Sierra On-Line pioneered voice acting in adventure games, transitioning from silent text-based adventures to fully voiced "talkie" experiences. This guide chronicles the history of speech in Sierra games, from early experiments to Hollywood talent.
+Sierra On-Line was an early adopter of voice acting in adventure games, shipping voiced CD-ROM "talkie" versions from 1991[^ref-10][^ref-22] and moving from silent text-based adventures to fully voiced games. This guide chronicles the history of speech in Sierra games, from early experiments to Hollywood talent.
 
 ---
 
@@ -59,6 +59,8 @@ From 1993 Sierra invested heavily in professional voice talent. Games featured H
 | Narrator | **Virginia Capers** | Raisin (Tony Award winner)[^ref-16] |
 
 Computer Gaming World made Capers the inaugural recipient of its Premier Award for Best Voice-over Acting (Female) in a Multimedia Game, writing that "her performance alone makes it worthwhile to purchase the CD version".[^ref-1][^ref-32]
+
+Tim Curry, who voiced Gabriel Knight, died on August 25, 2026, at the age of 80.[^ref-35]
 
 ### King's Quest VI: Heir Today, Gone Tomorrow (1992; CD-ROM 1993)
 
@@ -297,5 +299,6 @@ Ken Williams himself coined the term "talkies" for these CD re-releases, a refer
 [^ref-30]: [Computer Gaming World #103 (February 1993), p. 154, "Platinum Plateau" letter](https://archive.org/details/Computer_Gaming_World_Issue_103/page/n153/) — SPA Platinum "indicates that 250,000 units have been sold. King's Quest III, King's Quest V and Battle Chess were the most recent certifications"
 [^ref-31]: [GameSpot — 15 Most Influential Games of All Time: King's Quest (Wayback, April 2001)](https://web.archive.org/web/20010416233929/http://gamespot.com:80/gamespot/features/pc/most_influential/p13.html) — "From the fourth game, the series would go on to sell in the US between 300,000 and 400,000 copies per game in the US, according to PC Data"
 [^ref-32]: [Computer Gaming World #119 (June 1994), Premier Awards (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_119/page/n24/mode/1up) — "Her performance alone makes it worthwhile to purchase the CD version of Gabriel Knight: Sins of the Fathers, so she is the inaugural recipient of the PREMIER Award for Best Voice-over Acting (Female) in a Multimedia Game"
-[^ref-33]: [MobyGames – Mixed-Up Mother Goose (1991, Moby ID 1085)](https://www.mobygames.com/game/1085/) — DOS 1991, FM Towns February 1991, Windows 1992; "complete digitized speech"
+[^ref-33]: [MobyGames – Mixed-Up Mother Goose (1991, Moby ID 1085)](https://www.mobygames.com/game/1085/) — DOS 1991, FM Towns 1991, Windows 1992; "complete digitized speech"
 [^ref-34]: [MobyGames – The Beast Within: A Gabriel Knight Mystery credits (DOS), Wayback February 2025](https://web.archive.org/web/20250214133442/https://www.mobygames.com/game/118/the-beast-within-a-gabriel-knight-mystery/credits/dos/) — "Main Themes Composed by Robert Holmes"; "Additional Orchestration and Arrangement by Jay D. Usher"
+[^ref-35]: [The Hollywood Reporter – Tim Curry, Outlandish Star of 'The Rocky Horror Picture Show,' Dies at 80](https://www.hollywoodreporter.com/movies/movie-news/tim-curry-dead-rocky-horror-picture-show-1236682015/) — Lisa de los Reyes, August 26, 2026; died on August 25, aged 80
