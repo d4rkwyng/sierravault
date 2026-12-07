@@ -6,11 +6,11 @@ defunct: null
 headquarters: "San Jose, California, USA"
 notable_games: ["The Silver Lining", "Cognition: An Erica Reed Thriller", "Moebius: Empire Rising", "Gabriel Knight: Sins of the Fathers 20th Anniversary Edition"]
 parent_company: null
-last_updated: "2026-11-12"
+last_updated: "2026-12-07"
 ---
 # Phoenix Online Studios
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -42,7 +42,7 @@ On 20 February 2014, Phoenix announced a new indie publishing label, [[Phoenix O
 
 MobyGames says Phoenix Online Studios, LLC was formed after Cognition's 2013 release to handle the publishing business, and that at an unknown later point the studio was merged into Phoenix Online Publishing, with the Phoenix Online Studios name used as a label for internally developed games.[^ref-3] Its later label releases include Cornerstone: The Song of Tyrim (26 April 2016).[^ref-38] The newest post on the company's news blog, dated 3 September 2020, announces the PC release of Bleeding Moons, the debut game from IAN Games.[^ref-33][^ref-34]
 
-**Status (checked 11 November 2026):** the newest blog post is dated 3 September 2020. No announcement of a closure was found, and this page does not know whether the studio still operates.[^ref-33]
+**Status (December 2026):** the newest blog post is dated 3 September 2020. No announcement of a closure was found, and this page does not know whether the studio still operates.[^ref-33]
 
 ## Notable Games
 
@@ -97,18 +97,18 @@ The Sierra Classic Gaming developer profile for Phoenix lists the last two title
 [^ref-18]: [Wikipedia – Moebius: Empire Rising](https://en.wikipedia.org/wiki/Moebius:_Empire_Rising) — developed by Pinkerton Road Studio and Phoenix Online Studios, published by Phoenix Online Publishing; "programmed by Phoenix Online Studios"
 [^ref-19]: [Wikipedia – Gabriel Knight: Sins of the Fathers](https://en.wikipedia.org/wiki/Gabriel_Knight:_Sins_of_the_Fathers) — 20th Anniversary Edition release date 15 October 2014; mobile 23 July 2015 (used for dates only; Steam is cited for developer and publisher)
 [^ref-20]: [Engadget – Moebius: Empire Rising out April 15 from Phoenix Online Publishing](https://www.engadget.com/2014-02-25-moebius-empire-rising-out-april-15-from-phoenix-online-publishi.html) — 25 February 2014; press release: Phoenix "developed the game under her supervision"; first label lineup
-[^ref-21]: [Gaming Nexus – Phoenix Online Publishing announces 2014 lineup](https://www.gamingnexus.com/News/32228/Phoenix-Online-Publishing-announces-2014-lineup2c-includes-spiritual-sequel-to-Gabriel-Knight) — 21 February 2014; San Jose press release of 20 February 2014 announcing the publishing label and lineup
+[^ref-21]: [Gaming Nexus – Phoenix Online Publishing announces 2014 lineup](https://www.gamingnexus.com/News/32228/Phoenix-Online-Publishing-announces-2014-lineup2c-includes-spiritual-sequel-to-Gabriel-Knight) ([Wayback copy](http://web.archive.org/web/20260316120056/https://www.gamingnexus.com/News/32228/Phoenix-Online-Publishing-announces-2014-lineup2c-includes-spiritual-sequel-to-Gabriel-Knight/)) — 21 February 2014; San Jose press release of 20 February 2014 announcing the publishing label and lineup
 [^ref-22]: [Shacknews – Jane Jensen's Moebius launching in April](https://www.shacknews.com/article/83194/jane-jensens-moebius-launching-in-april) — Alice O'Connor, 20 February 2014; 15 April PC/Mac launch; first game from Pinkerton Road
 [^ref-23]: [MacTech – Moebius: Empire Rising coming to the Mac April 15](https://www.mactech.com/2014/02/20/moebius-empire-rising-coming-to-the-mac-april-15/) — 20 February 2014; Jensen's agreement with Phoenix Online Publishing, "the new independent publishing division of Phoenix Online Studios"
 [^ref-24]: [Engadget – Jane Jensen and Silver Lining devs reveal new adventure game, Cognition](https://www.engadget.com/2011-11-01-jane-jensen-and-silver-lining-devs-reveal-new-adventure-game-co.html) — 1 November 2011; press release datelined San Jose, Calif.; Phoenix and Khaeon Gamestudio; $25,000 Kickstarter goal; "Phoenix's new game won't use any IP that Activision owns"
 [^ref-26]: [Shacknews – Cognition announced by King's Quest fan sequel dev](https://shacknews.com/article/70866/cognition-announced-by-kings-quest-fan-sequel-dev) — Alice O'Connor, 31 October 2011; Jensen as story consultant; concept from Romano Molenaar of Khaeon
-[^ref-27]: [DSOGaming – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition is now available](https://www.dsogaming.com/news/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-is-now-available/) — launch on Steam, GOG.com and the Phoenix Online Store for $19.99
+[^ref-27]: [DSOGaming – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition is now available](https://www.dsogaming.com/news/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-is-now-available/) ([Wayback copy](http://web.archive.org/web/20260315140649/https://www.dsogaming.com/news/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-is-now-available/)) — launch on Steam, GOG.com and the Phoenix Online Store for $19.99
 [^ref-28]: [Game Informer – The Game Awards Offers First Look At Sierra's King's Quest](https://gameinformer.com/b/news/archive/2014/12/05/the-game-awards-offers-first-look-at-sierra%E2%80%99s-king-s-quest) — Mike Futter, 5 December 2014; "This year at Gamescom, Activision reintroduced the Sierra label"; King's Quest under development by The Odd Gentlemen
 [^ref-29]: [Kotaku – The Silver Lining: Episode 1 Micro-Review (Wayback, 14 Jul 2010)](https://web.archive.org/web/20100714152101/http://kotaku.com/5584586/the-silver-lining-episode-1-micro+review-absence-makes-the-heart-grow-colder?skyline=true&s=i) — "was released on July 10 for the PC, and was developed by Phoenix Online Studios"
 [^ref-30]: [MobyGames – Cognition: An Erica Reed Thriller - Episode 1: The Hangman](https://www.mobygames.com/game/59439/cognition-an-erica-reed-thriller-episode-1-the-hangman/) — Windows and Macintosh 2012-10-30; published by Reverb Publishing, developed by Phoenix Online Studios, LLC
 [^ref-31]: [Game Developer (Gamasutra) – Activision To Allow King's Quest Fan Sequel](https://gamedeveloper.com/game-platforms/activision-to-allow-i-king-s-quest-i-fan-sequel) — Leigh Alexander, 28 June 2010; Activision "has at last given the go-ahead" to release The Silver Lining for free
 [^ref-32]: [Steam – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://store.steampowered.com/app/262000/) — store data: developers Phoenix Online Studios and Pinkerton Road Studio; publisher Pinkerton Road Studio; release 15 Oct 2014
-[^ref-33]: [Phoenix Online Studios – News blog](https://www.postudios.com/blog/) — newest listed post "Bleeding Moons is available now!", checked 11 November 2026
+[^ref-33]: [Phoenix Online Studios – News blog](https://www.postudios.com/blog/) — newest listed post "Bleeding Moons is available now!", dated 3 September 2020
 [^ref-34]: [Phoenix Online Studios blog – Bleeding Moons is available now! (Katie Hallahan, 3 September 2020)](https://www.postudios.com/blog/bleeding-moons-is-available-now/) — "the interactive adventure novel and debut game from IAN Games, releases today"
 [^ref-35]: [Phoenix Online Studios blog – The Silver Lining: Haunted Castle Experience Available Now! And Episode 5 Coming in 2017! (Katie Hallahan, 10 November 2016)](https://www.postudios.com/blog/the-silver-lining-haunted-castle-experience-available-now-and-episode-5-coming-in-2017/) — final episode "will be releasing in 2017"
 [^ref-36]: [Phoenix Online Studios blog – The Silver Lining Progress Report (Katie Hallahan, 31 January 2019)](https://www.postudios.com/blog/the-silver-lining-updates/) — "No, this isn't a release date announcement. It's a progress report!"
