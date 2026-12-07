@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: SCI2
 protagonist: The Hero
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Aubrey Hodges]
 description: 'Quest for Glory: Shadows of Darkness is a 1993 adventure/role-playing
   hybrid by Lori Ann Cole and Corey Cole, the fourth Quest for Glory game, set in the
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coles, quest-for-glory, rpg, sci, sierra]
 ---
 # Quest for Glory: Shadows of Darkness
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 Quest for Glory: Shadows of Darkness is a 1993 adventure game/role-playing video game hybrid, the fourth installment in the Quest for Glory series by [[Sierra On-Line]][^ref-1].
@@ -38,7 +38,8 @@ The floppy disc version was released with inadequate testing and is considered "
 > **Developer:** [[Sierra On-Line]][^ref-1]
 > **Designer:** [[Lori Ann Cole]], [[Corey Cole]][^ref-1]
 > **Publisher:** [[Sierra On-Line]][^ref-1]
-> **Producer:** Oliver Brelsford[^ref-1]
+> **Producer:** J. Mark Hood, James W. Thomas[^ref-43]
+> **Project Manager:** Oliver Brelsford[^ref-43]
 > **Programmer:** Henry Yu[^ref-1]
 > **Artist:** Marc Hudgins[^ref-1]
 > **Composer:** Aubrey Hodges[^ref-1]
@@ -90,7 +91,7 @@ James V. Trunzo reviewed the game in White Wolf #43 (May 1994), giving it a "Ver
 ### Modern Assessment
 Rowan Kaiser of Engadget and, according to Wikipedia, Ryan Stevens of GameTrailers consider it the best entry of the entire series; Kaiser called it "the clear best of the bunch"[^ref-1][^ref-7]. Not every critic takes its horror seriously: The Digital Antiquarian calls it "strictly B-movie horror — or, perhaps better said, a parody of B-movie horror"[^ref-27]. Michael Baker for RPGamer considers it "worth the money even twenty years on," scoring it 4 out of 5 stars[^ref-1][^ref-8]. Adam Rosenberg of G4TV wrote that Shadows of Darkness "was probably the most elaborate and well-designed" entry in the series, though Trial by Fire remained his own favourite[^ref-39]. PC Gamer's Richard Cobbett considers the game "absolutely wonderful"[^ref-1][^ref-9].
 
-In 2011, Adventure Gamers named Shadows of Darkness the 23rd-best adventure game ever released, calling it "arguably the best chapter in the Quest for Glory series"[^ref-1][^ref-38]. IMDb users rate it 8.6/10 (233 votes, as of October 2026)[^ref-4]. MobyGames critics average 76% (16 reviews)[^ref-19]. The CRPG Addict gave it a final rating of 47, ranking it in the top 8% of the games he had rated at the time[^ref-20]. HowLongToBeat reports the main story takes approximately 13½ hours to complete, with completionist runs taking about 22½ hours (as of October 2026)[^ref-10]. On Speedrun.com the fastest run in the standard Any% category is about 15 minutes, and Any% No Major Skips about 22 minutes[^ref-21].
+In 2011, Adventure Gamers named Shadows of Darkness the 23rd-best adventure game ever released, calling it "arguably the best chapter in the Quest for Glory series"[^ref-1][^ref-38]. IMDb users rate it 8.6/10 (233 votes)[^ref-4]. MobyGames critics average 76% (16 reviews)[^ref-19]. The CRPG Addict gave it a final rating of 47, ranking it in the top 8% of the games he had rated at the time[^ref-20]. HowLongToBeat reports the main story takes approximately 13½ hours to complete, with completionist runs taking about 22½ hours[^ref-10]. On Speedrun.com the fastest run in the standard Any% category is about 15 minutes, and Any% No Major Skips about 22 minutes[^ref-21].
 
 - **Adventure Gamers:** #23 best adventure game of all time[^ref-1][^ref-38]
 - **White Wolf Magazine:** "Very Good" (May 1994)[^ref-1]
@@ -100,7 +101,7 @@ In 2011, Adventure Gamers named Shadows of Darkness the 23rd-best adventure game
 - **MobyGames:** 76% Critics (16 reviews)[^ref-19]
 - **CRPG Addict:** 47[^ref-20]
 - **GOG:** 4.9/5 (Quest for Glory 1-5 collection)[^ref-11]
-- **Steam:** Very Positive (95% of 400 Steam-purchaser reviews, collection; as of Oct 2026)[^ref-12]
+- **Steam:** Very Positive (95% of 400 Steam-purchaser reviews, collection)[^ref-12]
 - **HowLongToBeat:** 13½ hours main story, 22½ hours completionist[^ref-10]
 
 ## Development
@@ -256,7 +257,7 @@ This game has been included in the following collections:
 
 [^ref-1]: [Wikipedia – Quest for Glory: Shadows of Darkness](https://en.wikipedia.org/wiki/Quest_for_Glory%3A_Shadows_of_Darkness) – history, plot, gameplay, development, reception
 [^ref-3]: [Sierra Fandom Wiki – Quest for Glory IV](https://sierra.fandom.com/wiki/Quest_for_Glory%3A_Shadows_of_Darkness) – detailed game information
-[^ref-4]: [IMDb – Quest for Glory IV: Shadows of Darkness](https://www.imdb.com/title/tt0210246/) – voice cast credits, user rating (8.6/10 from 233 votes, October 2026)
+[^ref-4]: [IMDb – Quest for Glory IV: Shadows of Darkness](https://www.imdb.com/title/tt0210246/) – voice cast credits, user rating (8.6/10 from 233 votes)
 [^ref-5]: [PCGamingWiki – Quest for Glory: Shadows of Darkness](https://www.pcgamingwiki.com/wiki/Quest_for_Glory%3A_Shadows_of_Darkness) – technical specs
 [^ref-6]: [Wikipedia – Quest for Glory (Compilations)](https://en.wikipedia.org/wiki/Quest_for_Glory) – "Quest for Glory Anthology (1996) … Quest for Glory Collection Series (1997), a re-release of Anthology"
 [^ref-7]: [Engadget – The glory of Quest For Glory](https://www.engadget.com/2012/05/17/the-glory-of-quest-for-glory/) – retrospective review, Rowan Kaiser
@@ -267,7 +268,7 @@ This game has been included in the following collections:
 [^ref-12]: [Steam – Quest for Glory 1-5](https://store.steampowered.com/app/502750) – purchase, user reviews
 [^ref-19]: [MobyGames – Quest for Glory: Shadows of Darkness](https://www.mobygames.com/game/119/quest-for-glory-shadows-of-darkness/) – critic reviews, credits, ESRB rating
 [^ref-20]: [CRPG Addict – Quest for Glory: Shadows of Darkness](http://crpgaddict.blogspot.com/2021/09/quest-for-glory-shadows-of-darkness.html) – final rating 47, ranking 407/444
-[^ref-21]: [Speedrun.com – Quest for Glory: Shadows of Darkness](https://www.speedrun.com/qfg4) – speedrun leaderboards (checked October 2026)
+[^ref-21]: [Speedrun.com – Quest for Glory: Shadows of Darkness](https://www.speedrun.com/qfg4) – speedrun leaderboards
 [^ref-23]: [TV Tropes – Quest for Glory IV](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/QuestForGloryIV) – setting "inspired by Eastern European / Russian folk myths and Gothic imagery"; Lovecraft influences
 [^ref-27]: [Digital Antiquarian – Quest for Glory III and IV](https://www.filfre.net/2018/10/quest-for-glory-iii-and-iv/) – the dropped Roman numeral
 [^ref-28]: [Gamia Archive – Quest for Glory: Shadows of Darkness](https://gamia-archive.fandom.com/wiki/Quest_for_Glory:_Shadows_of_Darkness) – voice cast list
@@ -285,3 +286,4 @@ This game has been included in the following collections:
 [^ref-40]: [Adventure Gamers – Corey Cole: Recruiting for Hero-U: Rogue to Redemption (interview by Ingmar Böke, November 9, 2012; archived 2015)](https://web.archive.org/web/20150421221306/http://www.adventuregamers.com/articles/view/23214/page3) – Corey Cole on QfG3 setting and the development of Shadows of Darkness
 [^ref-41]: [Game Bytes Magazine – Quest for Glory: Shadows of Darkness review by Steven D. Leung (Copyright 1994)](http://www.ibiblio.org/GameBytes/issue18/greviews/quest/quest.html) – period review of version 1.1
 [^ref-42]: [Destructoid – Quest for Glory again courtesy of GOG.com (Fraser Brown, May 11, 2012; archived 2015)](https://web.archive.org/web/20150924015035/http://www.destructoid.com/quest-for-glory-again-courtesy-of-gog-com-227255.phtml) – Quest for Glory 1-5 collection available from GOG.com, $9.99
+[^ref-43]: [MobyGames – Quest for Glory: Shadows of Darkness credits](https://www.mobygames.com/game/119/quest-for-glory-shadows-of-darkness/credits/) – "Production: J. Mark Hood, James W. Thomas"; "Project Manager: Oliver Brelsford"
