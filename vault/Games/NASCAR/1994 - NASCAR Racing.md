@@ -10,7 +10,7 @@ series: NASCAR Racing
 engine: Papy3D
 protagonist: Player-controlled NASCAR driver
 sierra_lineage: Sierra Label (Papyrus)
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [George Alistair Sanger (The Fat Man)]
 description: NASCAR Racing is Papyrus Design Group's 1994 stock car racing simulation,
   described as the first true simulation-style 3D NASCAR video game, which sold over
@@ -19,7 +19,7 @@ tags: [1990s, nascar-racing, papyrus, racing, sierra]
 ---
 # NASCAR Racing
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -101,7 +101,7 @@ Retrospective analysis from outlets like Top Gear confirms the game's lasting si
 
 **Aggregate Scores:**
 - **MobyGames:** 86% critics average[^ref-3]
-- **IMDB:** 7.0/10 (25 ratings, October 2026)[^ref-14]
+- **IMDB:** 6.8/10 (26 ratings)[^ref-14]
 
 ## Development
 
@@ -119,9 +119,8 @@ NASCAR drivers Dave Marcis and Joe Nemechek gave advice in the game's manual abo
 - **Designer:** David Kaemmer
 - **Producer:** Adam Levesque
 - **Programmer:** John Wheeler
-- **Artist:** Sandro Carella
-- **Audio Engine:** Sound Operating System
-- **Composer:** George Alistair Sanger (The Fat Man)
+- **Art Director:** Sandro Carella
+- **"The Fastest Sport" (CD audio track):** George Alistair Sanger (The Fat Man)
 - **Music:** Rachel Bolan and Dave "Snake" Sabo of Skid Row ("Race Riff")[^ref-10]
 
 ### Technical Achievements
@@ -197,9 +196,9 @@ A multiplayer exploit was discovered where players achieved faster lap times by 
 
 | Character | Voice Actor |
 |-----------|-------------|
-| Narrator/Host | Ned Jarrett[^ref-4] |
+| Title sequence voice | Ned Jarrett[^ref-4] |
 
-Ned Jarrett, two-time NASCAR Grand National champion, provided voice work for the game's title sequence, stating "I'm Ned Jarrett. From Papyrus, this is NASCAR Racing."[^ref-4]
+Ned Jarrett, a two-time NASCAR Grand National champion,[^ref-38] provided voice work for the game's title sequence, stating "I'm Ned Jarrett. From Papyrus, this is NASCAR Racing."[^ref-4] Jarrett died on June 4, 2026.[^ref-38]
 
 ## Legacy
 
@@ -218,7 +217,7 @@ NASCAR Racing appeared in several compilation packages:
 
 ### Fan Projects
 
-The NASCAR Racing series developed a vibrant modding community, particularly around NASCAR Racing 2003 Season. PCGamingWiki notes NASCAR Racing 2003 Season's extensive modding community.[^ref-23] The r/NR2003 subreddit remains active with moderators stating: "We're dedicated to keeping this nearly 21-year-old sim alive and well, and our community is our best way to do this."[^ref-24]
+The NASCAR Racing series developed a vibrant modding community, particularly around NASCAR Racing 2003 Season. The r/NR2003 subreddit remains active with moderators stating: "We're dedicated to keeping this nearly 21-year-old sim alive and well, and our community is our best way to do this."[^ref-24]
 
 Online leagues grew up around Papyrus's later NASCAR titles. American Sim Racing's hall of fame, for example, lists event winners from 1998 onward in N2, NR1999, N3, NR2003 and later iRacing.[^ref-25]
 
@@ -237,7 +236,7 @@ That lineage resurfaced with NASCAR 25 in 2025, produced by iRacing, "known in a
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold digitally; no NASCAR Racing (1994) listing on GOG or Steam as of 2026-11-12.
+- Not currently sold digitally; no NASCAR Racing (1994) listing on GOG or Steam.
 
 **Download / Preservation**
 - [Internet Archive – NASCAR Racing](https://archive.org/details/msdos_NASCAR_Racing_1994)
@@ -283,7 +282,7 @@ That lineage resurfaced with NASCAR 25 in 2025, produced by iRacing, "known in a
 [^ref-20]: [MobyGames – Papyrus Design Group Company Profile](https://www.mobygames.com/company/6/papyrus-design-group-inc/) – sales figures
 [^ref-21]: [BoardGameGeek – NASCAR Racing 2 Press Release](https://boardgamegeek.com/wiki/page/thing:110379) – sales rankings
 [^ref-22]: [Traxion.gg – The Papyrus Design Group Story](https://traxion.gg/how-iracing-came-to-be-the-papyrus-design-group-story/) – Sierra acquisition timeline, iRacing origins (September 2004, NR2003 code)
-[^ref-23]: [PCGamingWiki – NASCAR Racing 2003 Season](https://www.pcgamingwiki.com/wiki/NASCAR_Racing_2003_Season) – modding community, Papy3D engine
+[^ref-23]: [PCGamingWiki – NASCAR Racing 2003 Season](https://www.pcgamingwiki.com/wiki/NASCAR_Racing_2003_Season) – Papy3D engine
 [^ref-24]: [Reddit r/NR2003 – Getting Started Guide](https://www.reddit.com/r/Nr2003/comments/16y3ygr/read_this_first_the_rnr2003_getting_started_guide/) – community dedication
 [^ref-25]: [American Sim Racing – Hall of Fame](https://americansimracing.com/hall-of-fame/) – online league winners from 1998 (N2 onward)
 [^ref-26]: [Reddit r/NASCAR – Game Manual Discovery](https://www.reddit.com/r/NASCAR/comments/3uncve/they_dont_make_them_likes_this_anymore_1994/) – manual page count
@@ -297,3 +296,4 @@ That lineage resurfaced with NASCAR 25 in 2025, produced by iRacing, "known in a
 [^ref-35]: [Computer Gaming World, issue 130 (May 1995), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_130) – 1995 Premier Awards: "And the winners are: NASCAR Racing and Aces of the Deep"; "winners of the Premier Simulations of the Year"
 [^ref-36]: [Next Generation, issue 4 (April 1995), p. 92, Internet Archive](https://archive.org/details/nextgen-issue-004) – NASCAR Racing review: "Flying around tracks at 170 mph and up will make you respect those drivers who do this for a living."
 [^ref-37]: [Computer Gaming World, issue 127 (February 1995), p. 152, Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_127) – "The Editors Speak" box: NASCAR Racing, five-star rating
+[^ref-38]: [Wikipedia – Ned Jarrett](https://en.wikipedia.org/wiki/Ned_Jarrett) – two-time NASCAR Grand National Series champion; death date June 4, 2026
