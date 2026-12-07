@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: SCI1 (EGA)
 protagonist: The Hero
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Christopher Braymen, Mark Seibert]
 description: 'Quest for Glory II: Trial by Fire is a 1990 adventure/role-playing game
   developed and published by Sierra On-Line for MS-DOS and Amiga, designed by Lori
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coles, quest-for-glory, rpg, sci, sierra]
 ---
 # Quest for Glory II: Trial by Fire
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 Quest for Glory II: Trial by Fire is a 1990 adventure/role-playing game developed and published by [[Sierra On-Line]] for MS-DOS and Amiga[^ref-1][^ref-26].
@@ -87,7 +87,7 @@ The game follows the path of its predecessor, with distinctions in gameplay[^ref
 In 1991, Dragon gave the game 5 out of 5 stars[^ref-1]; its October 1991 review by Hartley, Patricia and Kirk Lesser called it "a highly playable and enjoyable fantasy role-playing game"[^ref-30]. In Computer Gaming World's October 1991 role-playing survey, Scorpia found it "more structured and linear than its predecessor" and "not as replayable", with each final battle differing by character class[^ref-31]. UK magazine ACE gave the Amiga version a score of only 600 out of 1000, praising its size but criticizing average graphics, grating music, slowness, and the large amount of disk swapping needed[^ref-1][^ref-18]. However, Amiga Action was more favorable, rating the Amiga version 88% in July 1991[^ref-18]. Other Amiga reviews ranged from Amiga Power's 23% and Amiga Format's 56% to CU Amiga's 86%; Amiga Joker gave 64%[^ref-18].
 
 ### Modern Assessment
-Both Michael Baker and Tyler Willis of RPGamer gave the game 4 out of 5 stars; Baker praised its "strong narrative, superb writing, and a graphical design that really works the EGA chip to the fullest"[^ref-8][^ref-32]. In 2011, Adventure Gamers named Quest for Glory II the 81st-best adventure game ever released[^ref-1][^ref-9]. IMDb users rate it 8.4/10[^ref-19]. HowLongToBeat reports the main story takes approximately 8½ hours to complete, with completionist runs taking about 17 hours (as of October 2026)[^ref-12]. On Speedrun.com, the fastest Any% run is 1m10s using glitches, and the fastest Any% No Major Skips run is about 12 minutes[^ref-20].
+Both Michael Baker and Tyler Willis of RPGamer gave the game 4 out of 5 stars; Baker praised its "strong narrative, superb writing, and a graphical design that really works the EGA chip to the fullest"[^ref-8][^ref-32]. In 2011, Adventure Gamers named Quest for Glory II the 81st-best adventure game ever released[^ref-1][^ref-9]. IMDb users rate it 8.4/10[^ref-19]. HowLongToBeat users report the main story takes approximately 8½ hours to complete[^ref-12]. On Speedrun.com, the fastest Any% run is 1m10s, and the fastest Any% No Major Skips run is about 12 minutes[^ref-20].
 
 The free VGA fan remake by AGD Interactive (released August 24, 2008) replaced the parser-only interface with a mouse-driven, icon-based one while keeping the option of typing conversation topics; MobyGames describes its graphics as 256-color VGA[^ref-29]. PC World called it "a hand-polished classic"[^ref-25].
 
@@ -98,8 +98,8 @@ The free VGA fan remake by AGD Interactive (released August 24, 2008) replaced t
 - **RPGamer:** 4/5 stars[^ref-8][^ref-32]
 - **IMDb:** 8.4/10[^ref-19]
 - **GOG:** 4.9/5 (Quest for Glory 1-5 collection)[^ref-10]
-- **Steam:** Very Positive (95% of 400 user reviews, collection; as of Oct 2026)[^ref-11]
-- **HowLongToBeat:** 8½ hours main story, 17 hours completionist[^ref-12]
+- **Steam:** Very Positive (95% of 400 user reviews, collection)[^ref-11]
+- **HowLongToBeat:** 8½ hours main story[^ref-12]
 - **GameFAQs:** "Great"[^ref-7]
 
 ## Development
@@ -195,12 +195,12 @@ This game has been included in the following collections:
 [^ref-12]: [HowLongToBeat – Quest for Glory II](https://howlongtobeat.com/game/7480) – completion times
 [^ref-13]: [PCGamingWiki – Quest for Glory II](https://www.pcgamingwiki.com/wiki/Quest_for_Glory_II%3A_Trial_by_Fire) – technical specs, release dates, Windows (DOSBox) release and digital publisher, GOG import patch
 [^ref-14]: [Quest for Glory Fandom Wiki](https://questforglory.fandom.com/wiki/Quest_for_Glory_II) – series information
-[^ref-15]: [Hardcore Gaming 101 – Quest for Glory II: Trial by Fire (Wayback, 2026-09-28)](http://web.archive.org/web/20260928182953/https://www.hardcoregaming101.net/quest-for-glory-ii/) – Kurt Kalata retrospective; live site under maintenance in October 2026
+[^ref-15]: [Hardcore Gaming 101 – Quest for Glory II: Trial by Fire (Wayback, 2026-09-28)](http://web.archive.org/web/20260928182953/https://www.hardcoregaming101.net/quest-for-glory-ii/) – Kurt Kalata retrospective
 [^ref-16]: [Digital Antiquarian – Quest for Glory III and IV](https://www.filfre.net/2018/10/quest-for-glory-iii-and-iv/) – historical analysis
 [^ref-17]: [StrategyWiki – Quest for Glory II](https://strategywiki.org/wiki/Quest_for_Glory_II) – walkthrough, game guide
 [^ref-18]: [Lemon Amiga – Quest for Glory II: Trial by Fire](https://www.lemonamiga.com/games/details.php?id=1463) – Amiga magazine reviews
 [^ref-19]: [IMDb – Quest for Glory II: Trial by Fire](https://www.imdb.com/title/tt0420849/) – user ratings
-[^ref-20]: [Speedrun.com – Quest for Glory II: Trial By Fire](https://www.speedrun.com/quest_for_glory_ii_trial_by_fire) – speedrun leaderboards (checked October 2026)
+[^ref-20]: [Speedrun.com – Quest for Glory II: Trial By Fire](https://www.speedrun.com/quest_for_glory_ii_trial_by_fire) – speedrun leaderboards
 [^ref-21]: [AGD Interactive – Quest for Glory II VGA](https://www.agdinteractive.com/games/qfg2/homepage/homepage.html) – remake details
 [^ref-22]: [TV Tropes – Quest for Glory II](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/QuestForGloryII) – trope analysis, easter eggs
 [^ref-24]: [The Cutting Room Floor – Quest for Glory II](https://tcrf.net/Quest_for_Glory_II%3A_Trial_by_Fire) – unused content
@@ -215,4 +215,4 @@ This game has been included in the following collections:
 [^ref-33]: [ScummVM Wiki – Sierra Game Versions (Wayback, 2024-05-18)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – Quest for Glory II interpreters 1.000.041, 1.000.072 and 1.000.087 listed under "SCI1 (ega)"
 [^ref-34]: [Adventure Gamers – Corey Cole: Recruiting for Hero-U: Rogue to Redemption, Ingmar Böke, November 9, 2012 (archived 2015)](https://web.archive.org/web/20150421221306/http://www.adventuregamers.com/articles/view/23214/page3) – "Sierra's last 16-color EGA game"; Raseir anagram; Ad Avis named after Bill Davis
 [^ref-35]: [Douglas Herring Official Resume](http://www.douglasherring.com/09_resumemst.html) – self-reported: "Quest for Glory II: Trial by Fire : Art design desert section - Combat System"
-[^ref-36]: [Adventure Game Fan Fair – Douglas Herring Bio](https://adventuregamefanfair.com/guests/douglas-herring/) – says he "designed the combat system and a few backgrounds for Quest for Glory II" (live site returned HTTP 500 on 2026-11-11; [Wayback copy](https://web.archive.org/web/2026/https://adventuregamefanfair.com/guests/douglas-herring/))
+[^ref-36]: [Adventure Game Fan Fair – Douglas Herring Bio](https://adventuregamefanfair.com/guests/douglas-herring/) – says he "designed the combat system and a few backgrounds for Quest for Glory II" ([Wayback copy](https://web.archive.org/web/2026/https://adventuregamefanfair.com/guests/douglas-herring/))
