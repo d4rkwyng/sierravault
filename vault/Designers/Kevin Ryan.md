@@ -4,11 +4,11 @@ type: designer
 death_year: null
 notable_games: ["The Incredible Machine", "Arcticfox", "Contraption Maker"]
 companies: ["Dynamix", "Jeff Tunnell Productions", "Sierra", "Top Meadow"]
-last_updated: '2026-12-06'
+last_updated: '2026-12-07'
 ---
 # Kevin Ryan
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -76,7 +76,7 @@ Ryan is best known for The Incredible Machine, and he has said he is surprised w
 
 | Year | Title | Role |
 |------|-------|------|
-| 1990 | [[1990 - Rise of the Dragon\|Rise of the Dragon]] | Game Development System (MobyGames credit)[^ref-24] |
+| 1990 | [[1990 - Rise of the Dragon\|Rise of the Dragon]] | Game Development System; Programmers (MobyGames credits)[^ref-24][^ref-35] |
 | 1991 | [[1991 - Heart of China\|Heart of China]] | DGDS System; cast as the Airfield Immigration Official[^ref-24][^ref-23] |
 | 1991 | [[1991 - The Adventures of Willy Beamish\|The Adventures of Willy Beamish]] | S.D.E. Programming[^ref-24] |
 
@@ -143,3 +143,4 @@ Ryan is best known for The Incredible Machine, and he has said he is surprised w
 [^ref-32]: [MobyGames: 3-D Ultra MiniGolf Deluxe](https://www.mobygames.com/game/38197/3-d-ultra-minigolf-deluxe/) – Windows 1998 release: developed by Dynamix, Inc., published by Sierra On-Line, Inc.
 [^ref-33]: [MobyGames: Return of the Incredible Machine: Contraptions](https://www.mobygames.com/game/5142/return-of-the-incredible-machine-contraptions/) – Windows 2000 release: developed by Dynamix, Inc., published by Sierra On-Line, Inc.
 [^ref-34]: [MobyGames: The Incredible Machine: Even More Contraptions](https://www.mobygames.com/game/5256/the-incredible-machine-even-more-contraptions/) – Windows 2001 release: developed by Dynamix, Inc., published by Sierra On-Line, Inc.
+[^ref-35]: [MobyGames: Rise of the Dragon credits](https://www.mobygames.com/game/98/rise-of-the-dragon/credits/) — DOS credits list Ryan under Game Development System and Programmers

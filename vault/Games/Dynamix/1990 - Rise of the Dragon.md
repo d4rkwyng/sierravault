@@ -10,7 +10,7 @@ series: Dynamix Adventures
 engine: Dynamix Game Development System (DGDS)
 protagonist: William 'Blade' Hunter
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Rise of the Dragon is a cyberpunk graphic adventure game developed by
   Dynamix and published by Sierra On-Line in 1990. Set in a dystopian Los Angeles
   in 2053, it follows former police detective William 'Blade' Hunter as he investigates
@@ -19,7 +19,7 @@ tags: [1990s, adventure, dgds, dynamix, dynamix-adventures, sierra]
 ---
 # Rise of the Dragon
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -119,16 +119,18 @@ Tunnell and David Selle's concept was inspired by Ridley Scott's Blade Runner an
 
 Development required an estimated 11,000 man-hours to complete.[^ref-47] The production utilized photography, lighting facilities, color scanning, and image processing to create game assets.[^ref-3] Veteran comic-book illustrator Robert Caracol, who had joined Dynamix from Dark Horse Comics, drew most of the scenery with pen and ink for digitization.[^ref-16][^ref-47] Art direction was handled by Randy Dersham.[^ref-47]
 
-The game was coded in Turbo C++ and built using the Dynamix Game Development System (DGDS), which would later be used for Heart of China and The Adventures of Willy Beamish.[^ref-3] The Dynamix wiki says the company created DGDS for this game, building on the tools used for *David Wolf: Secret Agent*,[^ref-3] and ScummVM calls Rise of the Dragon the first of a small number of games built on the engine.[^ref-42] Sources disagree on the scene count. The Dynamix wiki says the game ended up with 105 scenes, 12,500 individual animations, and 26,000 pieces of text;[^ref-3] Retro365 gives the same animation and text figures but "over 80 scenes";[^ref-47] GOG's store page says "Over 85 scenes and location",[^ref-33] and Amiga Power counted "85 detail-packed locations".[^ref-48]
+The Dynamix wiki says the game appears to have been coded in Turbo C++; it was built using the Dynamix Game Development System (DGDS), which would later be used for Heart of China and The Adventures of Willy Beamish.[^ref-3] The Dynamix wiki says the company created DGDS for this game, building on the tools used for *David Wolf: Secret Agent*,[^ref-3] and ScummVM calls Rise of the Dragon the first of a small number of games built on the engine.[^ref-42] Sources disagree on the scene count. The Dynamix wiki says the game ended up with 105 scenes, 12,500 individual animations, and 26,000 pieces of text;[^ref-3] Retro365 gives the same animation and text figures but "over 80 scenes";[^ref-47] GOG's store page says "Over 85 scenes and location",[^ref-33] and Amiga Power counted "85 detail-packed locations".[^ref-48]
 
 **Development Credits:**[^ref-3]
 - **Designer and Director:** Jeff Tunnell
-- **Co-Director:** Alan McKean[^ref-2]
+- **Co-Director:** Alan McKean (per Wikipedia's infobox; MobyGames credits him as Audio Director)[^ref-2][^ref-54]
 - **Original Story:** David Selle, Jeff Tunnell
 - **Dialogue and Text:** Jerry Luttrell, David Selle
 - **Art Direction:** [[Randy Dersham]]
 - **Conceptual Art and Characters:** Robert Caracol
 - **Game Development System:** Richard Rayl, Dariusz Lukaszuk, [[Kevin Ryan]]
+- **Programmers:** Louie McCrady, Richard Rayl, [[Kevin Ryan]], Nels Bruckner, Dariusz Lukaszuk[^ref-54]
+- **Artists:** Brian Hahn, Mark Brenneman[^ref-54]
 - **Music:** Don Latarski (original score), Christopher Stevens (music), Noriyuki Iwadare (Sega CD)[^ref-2]
 
 ### Technical Achievements
@@ -180,7 +182,7 @@ The Sega CD version underwent content modifications due to its MA-17 rating from
 
 ### Technical Issues
 
-The game is notorious for its unforgiving design that can create unwinnable situations. Players can lock themselves out of their apartment by forgetting the card key, or permanently alienate Karyn through poor dialogue choices, making the game impossible to complete.[^ref-23] The arcade sequences have been criticized for "abysmal" stiff controls where enemy shots are "impossible to dodge."[^ref-23]
+The game is notorious for its unforgiving design that can create unwinnable situations. Players can lock themselves out of their apartment by leaving the card key in the computer; Hardcore Gaming 101 notes there is a way back in, "although it's a bit obscure".[^ref-23] Saying something stupid to Karyn, forgetting a date with her or picking up a prostitute can also land Blade "in the doghouse" with her.[^ref-23] The arcade sequences have been criticized for "abysmal" stiff controls where enemy shots are "impossible to dodge."[^ref-23]
 
 Leaving the apartment without getting dressed gets Blade arrested for indecent exposure, ending the game.[^ref-13][^ref-51] As one GOG user review advises: "Save often, my friends!"[^ref-33]
 
@@ -199,7 +201,7 @@ Rise of the Dragon offers different paths leading to multiple possible endings.[
 
 ## Voice Cast
 
-The Sega CD version added voice acting,[^ref-2] though Sierra Chest notes that many gamers prefer the original VGA release because of the Sega CD's more limited color range.[^ref-45]
+The Sega CD version added voice acting; the Dynamix wiki lists the English cast as uncredited,[^ref-2][^ref-3] though Sierra Chest notes that many gamers prefer the original VGA release because of the Sega CD's more limited color range.[^ref-45]
 
 | Character | Voice Actor |
 |-----------|-------------|
@@ -210,6 +212,7 @@ The Sega CD version added voice acting,[^ref-2] though Sierra Chest notes that m
 | Deng Hwang | Jim Ward[^ref-3] |
 | The Snake | Jim Ward[^ref-3] |
 | Mayor Vincenzi | Jim Ward[^ref-3] |
+| Chen Lu, Bouncer, Eyepatch Goon | Peter Renaday[^ref-3] |
 | Additional Voices | David Platshon[^ref-9] |
 
 Cam Clarke, who voiced Blade, was known for his roles as Leonardo and Rocksteady in the 1987 Teenage Mutant Ninja Turtles animated series.[^ref-47] One GameFAQs walkthrough author wrote that "the voice actors do a really good job, and the addition of this element more than makes the Sega CD version my favorite version overall."[^ref-15]
@@ -257,7 +260,7 @@ Rise of the Dragon was highly ambitious for its time,[^ref-4] and in 1996 *Compu
 - [Internet Archive – Sega CD Manual (1993)](https://archive.org/details/Rise_of_the_Dragon_1993_Dynamix_US)
 - [The Sierra Help Pages – Rise of the Dragon Walkthrough](https://sierrahelp.com/Walkthroughs/RiseOfTheDragonWalkthrough.html)
 
-No Steam listing (checked 2026-11-12)
+No Steam listing
 
 ## See Also
 
@@ -292,7 +295,7 @@ No Steam listing (checked 2026-11-12)
 [^ref-30]: [Hall of Light – Rise of the Dragon (archived)](https://web.archive.org/web/20230529190649/https://hol.abime.net/1242) — Amiga database entry: first release 1991, 10 disks, Dynamix
 [^ref-31]: [Computer Games Strategy Plus – 10 Essential Graphic Adventures (January 29, 2000, archived)](https://web.archive.org/web/20050205051027/http://www.cdmag.com/articles/025/186/adventure_feature.html) — "Underrated classic" retrospective assessment
 [^ref-33]: [GOG.com – Rise of the Dragon](https://www.gog.com/en/game/rise_of_the_dragon) — Digital release, 3.9/5 user rating
-[^ref-34]: MyAbandonware – Rise of the Dragon *(download link removed: the game is sold commercially)* — Preservation page; game page (checked 2026-10-16) carries the "Review By HOTUD" text quoted for the death scenes
+[^ref-34]: MyAbandonware – Rise of the Dragon *(download link removed: the game is sold commercially)* — Preservation page; game page carries the "Review By HOTUD" text quoted for the death scenes
 [^ref-42]: [ScummVM – Rise of the Dragon public testing (October 30, 2024)](https://www.scummvm.org/news/20241030/) — Public testing announcement, first DGDS game
 [^ref-43]: [ScummVM 2.9.0 Release Notes (December 22, 2024)](https://www.scummvm.org/news/20241222/) — Rise of the Dragon listed among newly supported games
 [^ref-44]: [MobyGames – Rise of the Dragon](https://www.mobygames.com/game/98/rise-of-the-dragon/) — Description, critic/player ratings, user reviews, trivia, specs, compilation listing; releases: published by Sierra On-Line (DOS/Amiga/Mac); Sega CD ported by Game Arts, with a 1992-09-25 Japan release (Sega) and 1993 and 1994 US releases (Dynamix)
@@ -305,3 +308,4 @@ No Steam listing (checked 2026-11-12)
 [^ref-51]: [The Spoiler – Rise of the Dragon walkthrough by Asanthus (Just Adventure), variant 2](https://the-spoiler.com/ADVENTURE/Dynamix/rise.of.the.dragon.2.html) — "If you stand her up, the game is over"; "Karyn's help is crucial to completion of the game"; arrest for indecent exposure
 [^ref-52]: [Internet Archive – Rise of the Dragon (1993)(Dynamix)(US) Sega CD manual](https://archive.org/details/Rise_of_the_Dragon_1993_Dynamix_US) — "Licensed by Sega Enterprises, Ltd. for play on the Sega CD system"
 [^ref-53]: [The Sierra Help Pages – Rise of the Dragon Walkthrough](https://sierrahelp.com/Walkthroughs/RiseOfTheDragonWalkthrough.html) — Location chapters: Your Apartment, City Hall, The Warehouse, The Pleasure Dome, Chen Lu's Apartment, Johnny Qwong's Residence, The Reservoir, Deng Hwang Enterprises
+[^ref-54]: [MobyGames – Rise of the Dragon credits](https://www.mobygames.com/game/98/rise-of-the-dragon/credits/) — DOS credits: Programmers, Artists, Audio Director
