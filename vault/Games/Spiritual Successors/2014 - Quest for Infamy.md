@@ -12,7 +12,7 @@ engine: Adventure Game Studio
 protagonist: Mr. Roehm
 composer: [James Mulvale]
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Quest for Infamy is a hybrid point-and-click adventure game and RPG developed
   by Infamous Quests and published by Phoenix Online Publishing in 2014, inspired by
   Sierra's Quest for Glory series and played from the perspective of an anti-hero.
@@ -20,7 +20,7 @@ tags: [2010s, adventure, rpg, sierra]
 ---
 # Quest for Infamy
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -31,7 +31,7 @@ The game follows Mr. Roehm, a scoundrel on the run from his latest scrape who is
 > [!info]- Game Info
 > **Developer:** [[Infamous Quests]][^ref-2]
 > **Designer:** Steven Alexander, Shawn Mills[^ref-7]
-> **Publisher:** Phoenix Online Publishing (Steam, 2014)[^ref-18]; Infamous Quests (GOG, itch.io)[^ref-25]; Ratalaika Games (consoles, 2022)[^ref-25]
+> **Publisher:** [[Phoenix Online Publishing]] (Steam, 2014)[^ref-18]; Infamous Quests (GOG, itch.io)[^ref-25]; Ratalaika Games (consoles, 2022)[^ref-25]
 > **Engine:** Adventure Game Studio[^ref-2]
 > **Platforms:** PC, Mac, Linux, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S[^ref-25][^ref-8]
 > **Release Year:** 2014
@@ -81,15 +81,15 @@ Quest for Infamy combines traditional point-and-click adventure puzzles with RPG
 
 ### Aggregate Scores
 
-- **Metacritic (PC):** Metascore 63 based on 9 critic reviews ("Mixed or Average"); user score 7.6 based on 38 user ratings, as of November 11, 2026[^ref-27]
-- **OpenCritic:** Top Critic Average 65 from 14 critic reviews, with 23% of critics recommending the game, as of November 11, 2026[^ref-28]
+- **Metacritic (PC):** Metascore 63 based on 9 critic reviews ("Mixed or Average"); user score 7.6 based on 38 user ratings[^ref-27]
+- **OpenCritic:** Top Critic Average 65 from 14 critic reviews, with 23% of critics recommending the game[^ref-28]
 - **Steam:** lists a Metacritic score of 63[^ref-18]
 - **GOG.com:** 3.9/5 from 43 reviews[^ref-4]
-- **itch.io:** 4.8/5 from 13 ratings as of October 29, 2026[^ref-11]
+- **itch.io:** 4.8/5 from 13 ratings[^ref-11]
 
 ### Modern Assessment
 
-Quest for Infamy received a Metacritic score of 63 on PC[^ref-18], indicating mixed to average reviews; RPGFan's 80/100 was among the higher scores[^ref-12]. User reviews have been more positive, with GOG.com showing a 3.9/5 rating from 43 reviews[^ref-4] and itch.io a 4.8/5 rating from 13 ratings as of October 29, 2026[^ref-11]. The 2022 console ports drew mixed reviews, with TheXboxHub giving it 2.5/5 and criticizing the voice acting[^ref-20].
+Quest for Infamy received a Metacritic score of 63 on PC[^ref-18], indicating mixed to average reviews; RPGFan's 80/100 was among the higher scores[^ref-12]. User reviews have been more positive, with GOG.com showing a 3.9/5 rating from 43 reviews[^ref-4] and itch.io a 4.8/5 rating from 13 ratings[^ref-11]. The 2022 console ports drew mixed reviews, with TheXboxHub giving it 2.5/5 and criticizing the voice acting[^ref-20].
 
 ## Development
 
@@ -169,7 +169,7 @@ The game was included in Time's "20 Best New Video Games for Summer 2014" list, 
 
 Despite these accolades, Hardcore Gaming 101 reports that sales "didn't quite make up for the huge amount of work required to create the game", leaving a sequel's future uncertain[^ref-7]. Developer Shawn Mills expressed enthusiasm for returning to the series, stating "Quest for Infamy is one of the greatest things I've done in my life, so I'd love to go back to that well again!"[^ref-7]
 
-In March 2015 Infamous Quests announced a prequel, *Quest for Infamy: Roehm to Ruin*, alongside *Order of the Thorne: The King's Challenge*, and both were funded through a Kickstarter campaign that succeeded on May 3, 2015[^ref-2]. *Order of the Thorne: The King's Challenge*, a point-and-click adventure from Infamous Quests, was released in 2016: Wikipedia says early in 2016[^ref-2], and GOG.com gives a release date of January 26, 2016[^ref-30]. *Roehm to Ruin* is still in development as of November 2026; its itch.io page lists the status "In development"[^ref-31] (see [[TBD - Quest for Infamy - Roehm to Ruin]]). Hardcore Gaming 101 describes it as a short prequel telling of "Roehm's ill-fated affair with a baron's daughter that led him to the valley of Krasna"[^ref-7].
+In March 2015 Infamous Quests announced a prequel, *Quest for Infamy: Roehm to Ruin*, alongside *Order of the Thorne: The King's Challenge*, and both were funded through a Kickstarter campaign that succeeded on May 3, 2015[^ref-2]. *Order of the Thorne: The King's Challenge*, a point-and-click adventure from Infamous Quests, was released in 2016: Wikipedia says early in 2016[^ref-2], and GOG.com gives a release date of January 26, 2016[^ref-30]. *Roehm to Ruin* is still in development; its itch.io page lists the status "In development"[^ref-31] (see [[TBD - Quest for Infamy - Roehm to Ruin]]). Hardcore Gaming 101 describes it as a short prequel telling of "Roehm's ill-fated affair with a baron's daughter that led him to the valley of Krasna"[^ref-7].
 
 ### Console Ports
 
@@ -214,7 +214,7 @@ The game was ported to Nintendo Switch, PlayStation 4/5, Xbox One and Xbox Serie
 [^ref-6]: [Sierra Chest](https://sierrachest.com/index.php?a=news&pid=170) – June 21, 2012 news: $25,000 target exceeded, campaign running until July 6
 [^ref-7]: [Hardcore Gaming 101](https://www.hardcoregaming101.net/quest-for-infamy/) – developer interviews, design credits, two years of production, sales, Roehm to Ruin prequel ([Wayback copy, October 18, 2026](https://web.archive.org/web/20261018214647/https://www.hardcoregaming101.net/quest-for-infamy/))
 [^ref-8]: [Quest for Infamy Official Website](https://questforinfamy.com/) – console availability (Switch, Xbox, PS4/PS5)
-[^ref-11]: [itch.io – Quest for Infamy](https://infamousquests.itch.io/quest-for-infamy) – official feature list, inputs, user rating (4.8/5 from 13 ratings, checked October 29, 2026)
+[^ref-11]: [itch.io – Quest for Infamy](https://infamousquests.itch.io/quest-for-infamy) – official feature list, inputs, user rating (4.8/5 from 13 ratings)
 [^ref-12]: [RPGFan Review](https://www.rpgfan.com/review/quest-for-infamy/) – 80/100 review by Stephen Meyerink
 [^ref-13]: [Quest for Infamy – About](https://questforinfamy.com/about-qfi) – premise, classes, feature list (50 NPCs, 200 rooms)
 [^ref-15]: [OpenCritic – Reviews](https://opencritic.com/game/642/quest-for-infamy/reviews) – critic review excerpts and scores
@@ -227,11 +227,11 @@ The game was ported to Nintendo Switch, PlayStation 4/5, Xbox One and Xbox Serie
 [^ref-24]: [Kickstarter – Quest For Infamy](https://www.kickstarter.com/projects/infamousquests/quest-for-infamy-an-adventure-game-by-infamous-que) – $63,281 from 1,656 backers, $25,000 goal, Jun 6 – Jul 6, 2012
 [^ref-25]: [MobyGames – Quest for Infamy](https://www.mobygames.com/game/71208/quest-for-infamy/) – platforms, publishers by release (Phoenix Online Publishing for Steam; Infamous Quests for GOG and itch.io; Ratalaika Games for 2022 console releases)
 [^ref-26]: [TV Tropes – Quest for Infamy](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/QuestforInfamy) – story details: Markus's execution, Sheriff Rayford, Morroi cult
-[^ref-27]: [Metacritic – Quest for Infamy](https://www.metacritic.com/game/quest-for-infamy/) – Metascore 63 from 9 critic reviews, user score 7.6 from 38 ratings (read November 11, 2026)
-[^ref-28]: [OpenCritic – Quest for Infamy](https://opencritic.com/game/642/quest-for-infamy) – Top Critic Average 65, 23% critics recommend, 14 critic reviews (read November 11, 2026)
+[^ref-27]: [Metacritic – Quest for Infamy](https://www.metacritic.com/game/quest-for-infamy/) – Metascore 63 from 9 critic reviews, user score 7.6 from 38 ratings
+[^ref-28]: [OpenCritic – Quest for Infamy](https://opencritic.com/game/642/quest-for-infamy) – Top Critic Average 65, 23% critics recommend, 14 critic reviews
 [^ref-29]: [Quest for Glory Fandom – Quest for Infamy (Wayback copy, August 20, 2022)](https://web.archive.org/web/20220820013847/https://questforglory.fandom.com/wiki/Quest_for_Infamy) – development credits, voice cast, project history
-[^ref-30]: [GOG.com – Order of the Thorne: The King's Challenge](https://www.gog.com/en/game/order_of_the_thorne_the_kings_challenge) – release date January 26, 2016 (read November 11, 2026)
-[^ref-31]: [itch.io – Quest for Infamy: Roehm to Ruin](https://infamousquests.itch.io/qfi-rtr) – status "In development" (read November 11, 2026)
+[^ref-30]: [GOG.com – Order of the Thorne: The King's Challenge](https://www.gog.com/en/game/order_of_the_thorne_the_kings_challenge) – release date January 26, 2016
+[^ref-31]: [itch.io – Quest for Infamy: Roehm to Ruin](https://infamousquests.itch.io/qfi-rtr) – status "In development"
 [^ref-32]: [Adventure Gamers – Quest for Infamy review by Claudio Medina, August 18, 2014 (Wayback copy, December 4, 2020)](https://web.archive.org/web/20201204064633/https://adventuregamers.com/articles/view/26946) – "Decent" 3.0 stars; "an ambitious, often entertaining homage that has all the ingredients for success, but the overall experience is impaired by uneven humour and lacklustre combat"
 [^ref-33]: [Time – 20 Best New Video Games for Summer 2014, June 23, 2014 (Wayback copy, January 21, 2015)](https://web.archive.org/web/20150121051613/http://time.com/2904363/best-video-games-summer-2014/) – Quest for Infamy entry, "July 10 / PC, Mac"
 [^ref-34]: [PopMatters – Quest for Infamy, by Nick Dinicola, 11 July 2014](https://www.popmatters.com/183438-quest-for-infamy-2495642239.html) – "a purposefully poorly designed adventure game"
