@@ -11,7 +11,7 @@ series: IndyCar Racing
 engine: Racing simulation technology
 protagonist: Racing Driver (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-07'
 description: IndyCar Racing II is a racing simulation of the 1995 CART IndyCar season,
   developed by Papyrus Design Group and published by Sierra On-Line for DOS, Windows 95
   and Macintosh.
@@ -19,7 +19,7 @@ tags: [1990s, indycar-racing, racing, sierra]
 ---
 # IndyCar Racing II
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -71,7 +71,7 @@ The core challenge lies in mastering the realistic physics simulation that gover
 
 ### Modern Assessment
 
-MobyGames lists a critic average of 83%[^ref-22]. Its players give the DOS version 4.3 out of 5, and a 2006 player review there says "No game has come this close to the real thing", calling it "An aging game that still outclasses today's racing games!"[^ref-19]. On MyAbandonware, users gave it an average score of 4.65/5, and one commenter recalled it having some of the best graphics for a racing game of its time[^ref-20].
+MobyGames lists a critic average of 80%, based on 23 ratings[^ref-22]. Its players give the DOS version 4.3 out of 5, and a 2006 player review there says "No game has come this close to the real thing", calling it "An aging game that still outclasses today's racing games!"[^ref-19]. On MyAbandonware, users gave it an average score of 4.65/5, and one commenter recalled it having some of the best graphics for a racing game of its time[^ref-20].
 
 ## Development
 
