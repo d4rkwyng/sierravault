@@ -11,7 +11,7 @@ series: Disney
 engine: Pre-AGI
 protagonist: Player (unnamed child)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: '*Winnie the Pooh in the Hundred Acre Wood* is an educational adventure
   game developed by Sierra On-Line with the Walt Disney Personal Computer Software staff,
   released in 1984 for the Apple II and Commodore 64, in which players return lost
@@ -20,7 +20,7 @@ tags: [1980s, adventure, al-lowe, disney, sierra]
 ---
 # Winnie the Pooh in the Hundred Acre Wood
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -48,7 +48,7 @@ The story begins on a typical morning in the Hundred Acre Wood, when a powerful 
 
 The player takes on the role of a helpful visitor to the Hundred Acre Wood, tasked with exploring the forest, locating all the scattered objects, determining their rightful owners, and returning them before the wind returns again.[^ref-4] The setting draws directly from Disney's animated adaptations, particularly *Winnie the Pooh and the Blustery Day*, with locations that fans of the films would recognize—including Pooh's tree, where players can climb and see the limb where Pooh kept his honey pots safely out of reach of flood waters, a direct reference to Chapter 9 of the original Milne book.[^ref-9]
 
-According to Wikipedia, reuniting a character with their item results in a celebration screen.[^ref-9] The ultimate goal is to return all ten missing items to their proper owners, at which point a congratulatory party takes place to honor the helpful player as a hero of the Hundred Acre Wood.[^ref-9]
+According to Wikipedia, reuniting a character with their item results in a celebration screen.[^ref-9] The ultimate goal is to return all ten missing items to their proper owners, at which point a congratulatory party takes place to honor the helpful player as a hero of the Hundred Acre Wood.[^ref-9][^ref-30]
 
 ## Gameplay
 
@@ -56,7 +56,7 @@ According to Wikipedia, reuniting a character with their item results in a celeb
 
 The game's interface involves no typing.[^ref-5] On the Apple II, the space bar cycles through the available options and the Return (Enter) key selects the highlighted one.[^ref-6][^ref-3] The Atari ST version can also be played with the mouse: moving the arrow to a choice and pressing the button "is the same as if you typed it."[^ref-33]
 
-At each location, players are presented with a context-sensitive list of actions specific to that scene, allowing them to pick up and drop objects, examine surroundings, and navigate through the forest using cardinal directions (North, South, East, and West).[^ref-5] The Commodore 64 version supports joystick control through port 2, making navigation even more accessible for young players.[^ref-12] *Apple User* noted that pressing Esc returns the player to the play room from anywhere in the forest, which is also where the game is saved.[^ref-6]
+At each location, players are presented with a context-sensitive list of actions specific to that scene, allowing them to pick up and drop objects and navigate through the forest using cardinal directions (North, South, East, and West).[^ref-5][^ref-9] The Commodore 64 version supports joystick control through port 2, making navigation even more accessible for young players.[^ref-12] *Apple User* noted that pressing Esc returns the player to the play room from anywhere in the forest, which is also where the game is saved.[^ref-6]
 
 ### Structure and Progression
 
@@ -72,7 +72,7 @@ The core puzzle mechanic involves matching ten scattered objects to their correc
 
 Random events add challenge and variety to the gameplay. At unpredictable moments, Tigger may bounce into the player, causing them to drop whatever item they are carrying.[^ref-9] Additionally, the wind periodically returns and redistributes any objects that haven't yet been returned to their owners, mixing up the player's progress and requiring them to re-explore the forest.[^ref-9] A mysterious mist can also appear, adding atmosphere and mild difficulty to navigation: *Apple User* wrote that "a thick mist can descend, and although you can keep walking, you're never sure of where you'll be when you emerge."[^ref-6]
 
-The game is designed primarily as an exercise in mapmaking and provides children with practice in directional awareness, logical deduction, and reading comprehension.[^ref-13] Recommended for ages 7 and up, the game develops these skills while keeping players engaged with beloved characters.[^ref-10]
+The game is designed primarily as an exercise in mapmaking and provides children with practice in directional awareness, logical deduction, and reading comprehension.[^ref-13][^ref-10] Recommended for ages 7 and up, the game develops these skills while keeping players engaged with beloved characters.[^ref-10]
 
 ## Reception
 
@@ -98,7 +98,7 @@ A 2008 *Lemon Amiga* user comment, rating it 10/10, reads: "Great game for a chi
 - **MobyGames:** 63% (based on critic reviews)[^ref-1]
 - **Abandonware DOS:** 3.60/5.00[^ref-17]
 - **My Abandonware:** 3.42/5 (user rating, 12 votes)[^ref-2]
-- **IMDb:** 5.3/10 (24 ratings); IMDb lists a June 21, 1984 release date, while other sources give 1984[^ref-18][^ref-9]
+- **IMDb:** 5.3/10 (25 ratings); IMDb lists a June 21, 1984 release date, while other sources give 1984[^ref-18][^ref-9]
 - **Lemon Amiga:** 7.33/10 (9 votes)[^ref-16]
 
 ## Development
@@ -125,6 +125,7 @@ The graphics team played a crucial role in bringing the Hundred Acre Wood to lif
 - **Artists:** [[Mark Crowe]], Doug MacNeill, Jennifer Nelsen, Terry Pierce[^ref-9][^ref-1]
 - **Illustrator:** [[Mark Crowe]][^ref-1]
 - **Player's Guide:** Annette Childs[^ref-1]
+- **Utilities and Graphics Routines (Apple II):** [[Bob Heitman]] (credited as Robert Eric Heitman)[^ref-1]
 - **Sound and music:** Al Lowe[^ref-12][^ref-21]
 
 ### Technical Achievements
@@ -174,7 +175,7 @@ Due to the game's age, modern players will require an emulator such as DOSBox to
 
 - Players can "climb" Pooh's tree and see the limb where he keeps his honey pots safely out of reach of flood waters—a direct reference to a scene in *Winnie the Pooh and the Blustery Day* and Chapter 9 of the original A.A. Milne book.[^ref-9]
 - Mark Crowe went on to co-create the *Space Quest* series with Scott Murphy after his work on this game.[^ref-20]
-- Al Lowe would later become famous for creating the *Leisure Suit Larry* series, a decidedly more adult-oriented adventure game franchise.[^ref-2]
+- Al Lowe would later become famous for creating the *Leisure Suit Larry* series, a decidedly more adult-oriented adventure game franchise.[^ref-35]
 - The game was part of Sierra's "Playing for fun/learning for life" edutainment motto series.[^ref-6]
 - Each new playthrough generates a different set of 10 objects to find, providing replay value for children.[^ref-14]
 
@@ -188,7 +189,7 @@ The game generated enough community interest that years later, when GOG.com esta
 
 ### Collections
 
-The game was released as a standalone title. It shared the series motto "Playing for fun/learning for life" with *Mickey's Space Adventure*, and *Apple User* reviewed the two together.[^ref-6]
+The game shared the series motto "Playing for fun/learning for life" with *Mickey's Space Adventure*, and *Apple User* reviewed the two together.[^ref-6]
 
 ### Fan Projects
 
@@ -244,7 +245,7 @@ Like Lowe's earlier *Troll's Tale*, the game needs no typing: players choose fro
 [^ref-15]: [Lemon64 – User Review](https://www.lemon64.com/review/winnie-the-pooh/1106) – retrospective assessment, technical notes
 [^ref-16]: [Lemon Amiga – Game Details](https://www.lemonamiga.com/games/details.php?id=2595) – Amiga version details, user reviews
 [^ref-17]: [Abandonware DOS](https://www.abandonwaredos.com/abandonware-game.php?abandonware=Winnie+the+Pooh+in+the+Hundred+Acre+Wood&gid=2477) – ratings, emulation requirements
-[^ref-18]: [IMDb – Winnie the Pooh in the Hundred Acre Wood](https://www.imdb.com/title/tt3708144/) – user rating (5.3/10, 24 ratings), listed release date
+[^ref-18]: [IMDb – Winnie the Pooh in the Hundred Acre Wood](https://www.imdb.com/title/tt3708144/) – user rating (5.3/10, 25 ratings), listed release date
 [^ref-19]: [The Digital Antiquarian – Splendid Isolation: Sierra at Mid-Decade](https://www.filfre.net/2015/08/splendid-isolation-sierra-at-mid-decade/) – Disney license bought from Texas Instruments, John Williams quotes
 [^ref-20]: [Space Quest Fandom Wiki – Mark Crowe](https://spacequest.fandom.com/wiki/Mark_Crowe_(developer)) – artist credits, development history
 [^ref-21]: [VGMPF Wiki – Commodore 64 Version](https://vgmpf.com/Wiki/index.php?title=Winnie_the_Pooh_in_the_Hundred_Acre_Wood_(C64)) – sound driver details, composer credits
