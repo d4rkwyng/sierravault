@@ -10,7 +10,7 @@ series: Phantasmagoria
 engine: SCI2.1
 protagonist: Adrienne Delaney
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Phantasmagoria is a 1995 live-action horror adventure game designed by
   Roberta Williams and published by Sierra On-Line on seven CD-ROMs, a sharp departure
   from her family-friendly King's Quest series.
@@ -18,7 +18,7 @@ tags: [1990s, adventure, phantasmagoria, roberta-williams, sci, sierra]
 ---
 # Phantasmagoria
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -78,20 +78,20 @@ Phantasmagoria received mixed reviews, with praise for its graphics and suspense
 
 *PC Gamer US* awarded the game 88% and an Editor's Choice Award[^ref-1]. *Billboard* magazine proclaimed it "Hotly awaited and, well, just hot, Phantasmagoria lives up to the advance billing"[^ref-4]. The *Houston Chronicle*'s Dwight Silverman declared it the best game of the year, calling it a "masterwork" and "as close as it gets to a film you control," although he said not everyone would appreciate it because of its violent content[^ref-1]. It was one of three nominees for *PC/Computing*'s Game of the Year[^ref-1].
 
-However, *GameSpot*'s Jeff Sengstack gave the game a 6.0/10, calling it "generally unchallenging, the characters weak, the violence over-the-top, and the script just lame"[^ref-1]. The site's official review stated that "Sierra's first attempt at a full-blown, live-action, interactive video adventure, and their ambition far outweighs the results"[^ref-14]. *Power Play* magazine named it the "Biggest Disappointment in 1995"[^ref-9].
+However, *GameSpot*'s Jeff Sengstack gave the game a 6.0/10, calling it "generally unchallenging, the characters weak, the violence over-the-top, and the script just lame"[^ref-1]. The site's official review called it "Sierra's first attempt at a full-blown, live-action, interactive video adventure", adding that "their ambition far outweighs the results"[^ref-14]. *Power Play* magazine named it the "Biggest Disappointment in 1995"[^ref-9].
 
 ### Modern Assessment
 
 Modern retrospectives have been equally polarized. Some reviewers praise the game's atmospheric qualities, with one stating it remains "still the most atmospheric, best looking, and coolest setting I've ever seen in a game from the genre"[^ref-18]. Others have been less charitable, with one MobyGames reviewer declaring: "stripped of its shiny appearance, Phantasmagoria turns out to be an impoverished, rudimentary adventure game, weak and pitiful like a fasting vegetarian cat"[^ref-17].
 
-The game has achieved cult status among retro gaming enthusiasts, though original copies remain difficult to find[^ref-19]. Modern digital releases on Steam show "Very Positive" reviews, with 89% of 352 user reviews positive as of November 2026[^ref-20]. One GameSpot user review argues for the game's historical significance: "The historical value of this game is indisputable, since it opened the way for a lengthy succession of games that borrowed heavily from its style, its graphical presentation, its storytelling gimmicks and more"[^ref-6].
+The game has achieved cult status among retro gaming enthusiasts, though original copies remain difficult to find[^ref-19]. Modern digital releases on Steam show "Very Positive" reviews, with 89% of 353 user reviews positive[^ref-20]. One GameSpot user review argues for the game's historical significance: "The historical value of this game is indisputable, since it opened the way for a lengthy succession of games that borrowed heavily from its style, its graphical presentation, its storytelling gimmicks and more"[^ref-6].
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 66%[^ref-9]
-- **IMDB:** 8.2/10 (875 ratings, as of November 2026)[^ref-2]
-- **Steam:** 89% positive (352 reviews, as of November 2026)[^ref-20]
+- **MobyGames Critics:** 68% (36 ratings)[^ref-9]
+- **IMDB:** 8.2/10 (877 ratings)[^ref-2]
+- **Steam:** 89% positive (353 reviews)[^ref-20]
 - **GameSpot:** 6/10 (official), 7.7/10 (469 user ratings)[^ref-14]
-- **Metacritic User Score:** 7.4/10 (16 ratings, checked October 29, 2026)[^ref-21]
+- **Metacritic User Score:** 7.4/10 (16 ratings)[^ref-21]
 
 ## Development
 
@@ -233,7 +233,7 @@ The game's graphic content generated significant controversy that extended beyon
 - **CompUSA:** Refused to stock the game[^ref-1][^ref-5]
 - **Other retailers:** Several other retailers also declined to carry it[^ref-1]
 
-Parents' groups, religious organizations, community action committees and special interest groups called for a boycott and sent letters of objection to Sierra[^ref-1]. One fan FAQ recalls that censorship disputes arose over "whether this game should even be allowed to see the light of day"[^ref-27].
+Parents' groups, religious organizations, community action committees and special interest groups called for a boycott and sent letters of objection to Sierra[^ref-1]. One fan FAQ recalls that censorship disputes arose over whether the game "should even be allowed to see the light of day"[^ref-27].
 
 ### Awards
 
@@ -310,12 +310,12 @@ Other players remember it more fondly. A GameSpot user retrospective says the ga
 [^ref-26]: [MobyGames – Deluxe Limited Edition](https://www.mobygames.com/game/27838/roberta-williams-phantasmagoria-deluxe-limited-edition/) – special edition packaging details
 [^ref-27]: [GameFAQs FAQ – RedDemon/ParanoidXE](https://gamefaqs.gamespot.com/pc/198285-roberta-williams-phantasmagoria/faqs/2111) – easter eggs, technical requirements, censorship context
 [^ref-28]: [The Digital Antiquarian – The End of Sierra as We Knew It, Part 2: The Scandal](https://www.filfre.net/2025/04/the-end-of-sierra-as-we-knew-it-part-2-the-scandal/) – Jimmy Maher, 2025; adventure-genre health after Phantasmagoria
-[^ref-30]: [Internet Archive – Phantasmagoria Manual](https://archive.org/details/Phantasmagoria_-_Manual) – original game manual; "one of the most sophisticated software packages ever produced", password protection, system requirements; credits pp. 19–22 (scan pages checked): "Producers Mark Seibert, J.Mark Hood, Roberta Williams", "Kronos Producer - Stanley Liu", "Taylor Bernard as Marie"
+[^ref-30]: [Internet Archive – Phantasmagoria Manual](https://archive.org/details/Phantasmagoria_-_Manual) – original game manual; "one of the most sophisticated software packages ever produced", password protection, system requirements; credits pp. 19–22: "Producers Mark Seibert, J.Mark Hood, Roberta Williams", "Kronos Producer - Stanley Liu", "Taylor Bernard as Marie"
 [^ref-31]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR, Wayback copy)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – filed July 1, 1996; Item 1: "More than 600,000 copies of this product have been sold"
 [^ref-32]: [Adventure Classic Gaming – Interview with Roberta Williams (Philip Jong, July 16, 2006; Wayback)](https://web.archive.org/web/20130310053850/http://www.adventureclassicgaming.com/index.php/site/interviews/198/) – "It sold more than a million copies in less than a year, which, in those days, was phenomenal"
 [^ref-33]: [MobyGames – Roberta Williams' Phantasmagoria credits, DOS (Wayback, January 2023)](http://web.archive.org/web/20230128225755/https://www.mobygames.com/game/dos/roberta-williams-phantasmagoria/credits) – "Director Peter Maris"; "Game Directors J. Mark Hood, Andy Hoyos, Mark Seibert, Roberta Williams"; Maris also credited for video editing and casting
-[^ref-34]: [Internet Archive – *InterAction* Magazine, Vol. VII No. 1, Fall 1994](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_1_Fall_1994_1994_Sierra_On-Line_US) – Sierra On-Line; p. 81, "The Story of Tori's Jeans" (scan page checked): "She had worn them to the set every single day of the 15 weeks of filming"
-[^ref-35]: [Internet Archive – *InterAction* Magazine, Vol. VII No. 2, Holiday 1994](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_2_Holiday_1994_1994_Sierra_On-Line_US_partial) – Sierra On-Line; p. 26, "The Cast" (scan page checked): "Marie is played by film and TV star Traci Clauson"
+[^ref-34]: [Internet Archive – *InterAction* Magazine, Vol. VII No. 1, Fall 1994](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_1_Fall_1994_1994_Sierra_On-Line_US) – Sierra On-Line; p. 81, "The Story of Tori's Jeans": "She had worn them to the set every single day of the 15 weeks of filming"
+[^ref-35]: [Internet Archive – *InterAction* Magazine, Vol. VII No. 2, Holiday 1994](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_2_Holiday_1994_1994_Sierra_On-Line_US_partial) – Sierra On-Line; p. 26, "The Cast": "Marie is played by film and TV star Traci Clauson"
 [^ref-36]: [Entertainment Weekly – Phantasmagoria (Harold Goldberg, September 22, 1995; Wayback copy)](https://web.archive.org/web/20150405204214/http://www.ew.com/article/1995/09/22/phantasmagoria) – grade B+; "An ambitious seven-disc interactive movie that cost a reported $4 million to produce, the long-delayed Phantasmagoria is one of the surest signs yet of computer games approaching the quality level of the movies"
 [^ref-37]: [Retro Replay – Roberta Williams Interview: From Mystery House to a Life of Adventure (David Becker, October 26, 2026)](https://retro-replay.com/roberta-williams-interview/) – Williams on Phantasmagoria: "I was playing with it in my mind for about a year"; "I want to see if we can scare people with this computer"; house layout "very similar" to Mystery House
 [^ref-38]: [Mothership – The horror of Phantasmagoria was 30 years ahead of its time (Ashley Bardhan, November 2, 2026)](https://www.mothership.blog/the-horror-of-phantasmagoria-was-30-years-ahead-of-its-time/) – retrospective; visit to the Strong National Museum of Play; game "created, written, and designed by a woman"
