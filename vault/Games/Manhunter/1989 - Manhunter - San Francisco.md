@@ -10,7 +10,7 @@ series: Manhunter
 engine: Adventure Game Interpreter (AGI)
 protagonist: Unnamed Manhunter
 sierra_lineage: Sierra Published
-last_updated: '2026-12-03'
+last_updated: '2026-12-07'
 composer: [Barry Murry]
 description: 'Manhunter 2: San Francisco is a 1989 science fiction adventure game
   developed by Evryware and published by Sierra On-Line. Picking up immediately where
@@ -20,7 +20,7 @@ tags: [1980s, adventure, agi, manhunter, sierra]
 ---
 # Manhunter 2: San Francisco
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -86,15 +86,15 @@ PC Gamer's Richard Cobbett wrote that "these were not particularly good adventur
 The games are considered solid underdogs, but not for the faint of heart or anyone who is reflex-impaired due to the arcade sequences.[^ref-6] On GOG's old community wishlist page for the series, one player wrote in 2013 that the two Manhunter games were "great atmospheric games, with a superb story line and universe."[^ref-21]
 
 **Aggregate Scores:**
-- **MobyGames:** 60% (13 critic ratings)[^ref-2]
+- **MobyGames:** 61% (14 critic ratings); players 3.5/5 (47 ratings)[^ref-2]
 - **Abandonware DOS:** 4.00/5.00[^ref-5]
-- **MyAbandonware:** 3.94/5 (42 votes)[^ref-6]
+- **MyAbandonware:** 3.9/5 (42 votes)[^ref-6]
 
 ## Development
 
 ### Origins
 
-The Manhunter series was created by Evryware, a small development team consisting of siblings Dave Murry, Barry Murry, and Dee Dee Murry.[^ref-15] The Murrys had previously developed The Ancient Art of War before moving to adventure game development.[^ref-23] Sierra offered the brothers the use of its game system to make whatever kind of game they wanted, and according to the Murrys, Sierra "didn't even see the game until it was almost done."[^ref-30]
+The Manhunter series was created by Evryware, a small development team consisting of siblings Dave Murry, Barry Murry, and Dee Dee Murry.[^ref-15][^ref-3] The Murrys had previously developed The Ancient Art of War before moving to adventure game development.[^ref-23] Sierra offered the brothers the use of its game system to make whatever kind of game they wanted, and according to the Murrys, Sierra "didn't even see the game until it was almost done."[^ref-30]
 
 The Adventure Gamer blog describes Blade Runner as an obvious inspiration for Manhunter: New York.[^ref-12] The Murrys have said both Manhunter games sold "more than 100,000 of each".[^ref-30] Manhunter: New York was nominated for Computer Gaming World's Adventure Game of the Year, an award won by Interplay's Neuromancer.[^ref-29]
 
