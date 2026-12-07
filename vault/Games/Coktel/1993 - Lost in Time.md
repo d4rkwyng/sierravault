@@ -10,14 +10,14 @@ series: Standalone (Doralice duology)
 engine: Gob
 protagonist: Doralice Prunelier
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Charles Callet]
 description: "Lost in Time is a 1993 first-person point-and-click adventure game developed by French studio Coktel Vision and published in North America by Sierra On-Line."
 tags: [1990s, adventure, coktel, sierra, standalone-doralice-duology]
 ---
 # Lost in Time
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -89,9 +89,9 @@ Later assessments remain mixed. Home of the Underdogs described it as "arguably 
 Some players remember it fondly. One player on GOG's wishlist noted: "This is the first game I played on the PC many years ago. Very underrated. Or possibly just my nostalgia talking"[^ref-18]. Another fan wrote: "Honestly, Lost In Time is one of my favorite games... the storyline is gripping and the puzzles are tastefully challenging"[^ref-16], and noted that "even those that don't like the game love the storyline"[^ref-16].
 
 **Aggregate Scores:**
-- **MobyGames:** 74% critic average (25 ratings); player average 3.2/5 (32 ratings); Moby Score 7.0 (checked November 11, 2026)[^ref-1][^ref-17]
+- **MobyGames:** 74% critic average (25 ratings); player average 3.2/5 (32 ratings); Moby Score 7.0[^ref-1][^ref-17]
 - **Abandonware DOS:** 3.90/5.00 (72 votes)[^ref-19]
-- **MyAbandonware:** 4.36/5 (61 votes)[^ref-14]
+- **MyAbandonware:** 4.37/5 (62 votes)[^ref-14]
 - **Amazon:** 3.2/5 stars[^ref-20]
 
 ## Development
@@ -236,7 +236,7 @@ Lost in Time is supported by ScummVM since version 0.12.0, allowing the game to 
 
 ### Related Publications
 
-- **Game Manual:** Included with original release, contains character background and gameplay instructions[^ref-15]
+- **Game Manual:** Included with original release, contains character background and gameplay instructions[^ref-27]
 - **Walkthrough Guides:** Multiple fan-created walkthroughs exist, including comprehensive guides on GameFAQs, GameBoomers, and Just Adventure[^ref-16][^ref-12][^ref-25]
 
 ### Critical Perspective
