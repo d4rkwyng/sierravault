@@ -10,7 +10,7 @@ series: Standalone
 engine: SCI1.1
 protagonist: Pepper Pumpernickel
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Pepper's Adventures in Time is a 1993 educational adventure game from
   Sierra On-Line's Discovery Series, in which Pepper Pumpernickel and her dog Lockjaw
   travel back to 1764 Philadelphia to set Benjamin Franklin's history right.
@@ -18,7 +18,7 @@ tags: [1990s, educational, sci, sierra]
 ---
 # Pepper's Adventures in Time
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -85,7 +85,7 @@ Her main complaint was the humour: "the game is littered with Monty Python jokes
 |-------------|-------|-------|
 | Adventure Gamers | 4.5/5 | 2010 retrospective review by Andrea Morstabilini[^ref-18] |
 | Alex Bevilacqua | 44% | 2025 blog review[^ref-14] |
-| Abandonware DOS | 4.02/5 | User rating, 49 votes (archived August 2025)[^ref-15] |
+| Abandonware DOS | 4.02/5 | User rating, 49 votes[^ref-15] |
 | MyAbandonware | 4.46/5 | User rating, 37 votes[^ref-16] |
 | OldGames.sk | 67% | User rating, 24 votes[^ref-28] |
 | IMDb | 6.7/10 | User rating, 9 votes[^ref-17] |
@@ -119,6 +119,7 @@ Mark Seibert produced the game, his first as a producer[^ref-2]. MobyGames credi
 The music was composed by Neal Grandstaff and Mark Seibert[^ref-5][^ref-21]. Adventure Gamers noted the huge amount of historical research Shannon did to detail colonial American history and life[^ref-18].
 
 **Development Credits** (DOS version, per MobyGames):[^ref-5][^ref-21]
+- **Director:** Tribal Byte
 - **Original Concept:** [[Bill Davis]]
 - **Design:** [[Gano Haine]], [[Jane Jensen]], [[Josh Mandel]], [[Lorelei Shannon]]
 - **Text/Dialog:** [[Lorelei Shannon]]
@@ -166,7 +167,7 @@ Ken Williams recalled that "a sequel was planned, but then it bombed in the mark
 
 ## Legacy
 
-Pepper's Adventures in Time never received a sequel[^ref-4]. Evan of AdventureGamers called it "the greatest educational adventure ever created"[^ref-6], and MyAbandonware's description calls it "One of the most underrated Sierra games"[^ref-16].
+Pepper's Adventures in Time never received a sequel[^ref-19]. Evan of AdventureGamers called it "the greatest educational adventure ever created"[^ref-6], and MyAbandonware's description calls it "One of the most underrated Sierra games"[^ref-16].
 
 The game was part of the Discovery Series alongside EcoQuest and the Dr. Brain games[^ref-2]. Hardcore Gaming 101 wrote that it was "largely ignored for its association with these titles, but nonetheless one of Sierra's most creative games"[^ref-4].
 
@@ -208,7 +209,7 @@ Several sources compare it with LucasArts' *Day of the Tentacle*. MobyGames says
 
 [^ref-1]: [Wikipedia](https://en.wikipedia.org/wiki/Pepper's_Adventures_in_Time) – Release, plot, Discovery Series, Bill Davis concept, reception summaries (Metzomagic, Kotaku, *Science Fiction Video Games*, *Every Family's Guide to Computers*)
 [^ref-2]: [Adventure Blog](https://advgamer.blogspot.com/2024/05/game-136-peppers-adventures-in-time.html) – Seibert's first production, Bill Davis, manual, Uncle Fred's plan
-[^ref-4]: [Hardcore Gaming 101](http://www.hardcoregaming101.net/peppers-adventures-in-time-ibm-pc-1993/) – Intended franchise, "one of Sierra's most creative games", Truth icon, six chapters, "There was no CD release" ([archived 2025-01-26](https://web.archive.org/web/20250126141625/http://www.hardcoregaming101.net/peppers-adventures-in-time-ibm-pc-1993/), live site in maintenance 2026-10-26)
+[^ref-4]: [Hardcore Gaming 101](http://www.hardcoregaming101.net/peppers-adventures-in-time-ibm-pc-1993/) – Intended franchise, "one of Sierra's most creative games", Truth icon, six chapters, "There was no CD release" ([archived 2025-01-26](https://web.archive.org/web/20250126141625/http://www.hardcoregaming101.net/peppers-adventures-in-time-ibm-pc-1993/))
 [^ref-5]: [MobyGames](https://www.mobygames.com/game/6312/peppers-adventures-in-time/) – Developer and publisher Sierra On-Line, alternate title Twisty History, music credits, description
 [^ref-6]: [Sierra Gamers Forum](https://www.sierragamers.com/forums/topic/pepper-s-adventures-in-time/) – 2003 thread: Ken Williams' recollections, Evan of AdventureGamers, Josh Mandel quote
 [^ref-7]: [PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/Pepper's_Adventures_in_Time) – Developer, SCI1.1 engine, DOS and Windows 3.x releases
