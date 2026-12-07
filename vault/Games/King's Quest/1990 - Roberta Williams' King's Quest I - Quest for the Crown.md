@@ -10,7 +10,7 @@ series: King's Quest
 engine: SCI01
 protagonist: Sir Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: 'Released in 1990, **Roberta Williams'' King''s Quest I: Quest for
   the Crown** is Sierra On-Line''s official SCI engine remake of its landmark 1984
   adventure game.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, king-s-quest, roberta-williams, sci, sierra]
 ---
 # Roberta Williams' King's Quest I: Quest for the Crown
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -64,14 +64,14 @@ Other puzzle changes included alterations to point values and alternate solution
 
 ### Reviews
 
-MobyGames' critic list for the remake starts in 1993. The reviews below are budget re-release reviews and later retrospectives, not launch reviews.[^ref-23]
+The reviews in MobyGames' critic list for the remake are budget re-release reviews and later retrospectives, not launch reviews.[^ref-23]
 
 **DOS Reviews:**
 
 | Publication | Score | Reviewer |
 |-------------|-------|----------|
-| Joker Verlag präsentiert: Sonderheft (1993) | 55% | —[^ref-23] |
-| PC Soluces (1996) | 20% | —[^ref-23] |
+| Joker Verlag präsentiert: Sonderheft | 55% | —[^ref-23] |
+| PC Soluces | 20% | —[^ref-23] |
 | All Game Guide | 40% (2/5) | Chris Couper[^ref-23][^ref-26] |
 | Adventure Classic Gaming (1999; review of the 1984 original; discusses the remake) | 5/5 | Joppe Bos[^ref-9] |
 | Adventure Gamers (2005; review mainly of the 1984 original, with a section on the remake) | 60% (3 stars) | Emily Morganti[^ref-7] |
@@ -150,7 +150,7 @@ The SCI engine represented a significant advancement over AGI. While AGI support
 
 The game uses interpreter version S.old.010 with game version 1.000.051.[^ref-3] A demo using the same interpreter was also released.[^ref-3]
 
-A modern fan patch by NewRisingSun addresses "opening and closing credits sequence issues" present in the original release.[^ref-3][^ref-16]
+A modern fan patch by NewRisingSun addresses "opening and closing credits sequence issues" present in the original release.[^ref-3][^ref-35]
 
 ### Version History
 
@@ -187,7 +187,7 @@ Sierra's remake program continued: Space Quest I, Leisure Suit Larry I and Polic
 
 ### Canon Status
 
-The remake occupies an ambiguous position in King's Quest continuity. The King's Quest Omnipedia calls it "not necessarily part of the original canon, but it [is] more of a retelling, or reimagining, or alternate dimension."[^ref-4] It notes, however, that elements of this version were adapted into The Official Book of King's Quest VI and spinoff material such as the novel trilogy.[^ref-4]
+The remake occupies an ambiguous position in King's Quest continuity. The King's Quest Omnipedia calls it "not necessarily part of the original canon" and "more of a retelling, or reimagining, or alternate dimension."[^ref-4] It notes, however, that elements of this version were adapted into The Official Book of King's Quest VI and spinoff material such as the novel trilogy.[^ref-4]
 
 ### Fan Remakes
 
@@ -261,7 +261,7 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 [^ref-20]: [Wikipedia – Josh Mandel](https://en.wikipedia.org/wiki/Josh_Mandel_%28video_game_designer%29) – Career, voice acting; "the first person to play the voice of King Graham"; credits table lists King's Quest V (CD-ROM) and King's Quest VI (CD-ROM) as voice actor
 [^ref-21]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100/Kings_Quest_Collection/) – Price, seven-game collection
 [^ref-22]: [Amiga Magazine Rack – Kings Quest 1 (Amiga Computing 71)](https://amr.abime.net/review_8374) – Amiga Computing review (Mar 1994), Kixx XL re-release, 67%, £14.99, Tina Hackett
-[^ref-23]: [MobyGames – Roberta Williams' King's Quest I reviews](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/reviews/) – Critic review list: Joker 55% (1993), PC Soluces 20%, All Game Guide 2/5, GameZebo 3/5, Amiga re-release reviews
+[^ref-23]: [MobyGames – Roberta Williams' King's Quest I reviews](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/reviews/) – Critic review list: Joker Verlag präsentiert: Sonderheft 55%, PC Soluces 20%, All Game Guide 2/5, GameZebo 3/5, Amiga re-release reviews
 [^ref-24]: [MobyGames – Roberta Williams' King's Quest I specs](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/specs/) – DOS minimums: DOS 3.0 to 3.3, Intel 8088/8086, 512 KB; video and sound support
 [^ref-25]: [MobyGames – Roberta Williams' King's Quest I releases](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/releases/) – US 1990/1991 releases, 1993 Kixx XL re-releases by U.S. Gold Ltd.
 [^ref-26]: [AllGame – King's Quest I: Quest for the Crown (EGA) review (Wayback, Nov 2014)](https://web.archive.org/web/20141115124351/http://www.allgame.com/game.php?id=9407&tab=review) – Chris Couper's review of the remake
@@ -273,3 +273,4 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 [^ref-32]: [AGD Interactive forum – King's Quest I Remake v4.2 Release Candidate 1](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) – Announcement post by "Anonymous Game Creator 2", Sun Jul 21, 2024: Allegro to SDL2, Windows 10/11 support, widescreen compatibility, OpenGL driver, incompatible save-games
 [^ref-33]: [Xeen Music – King's Quest I: Quest for the Crown Soundtrack (1990, MT-32)](https://xeenmusic.bandcamp.com/album/kings-quest-i-quest-for-the-crown-soundtrack-1990-mt-32) – Released July 25, 2020; 75 tracks; music composed by Ken Allen; authentic Roland MT-32 recordings by Andrew Harrington
 [^ref-34]: [MobyGames – Roberta Williams' King's Quest I credits (DOS)](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/credits/) – Executive producer, designer, producer, art designer, lead programmer, composer and sound effects, animators, background artists, programmers, special thanks
+[^ref-35]: [Sierra Help – King's Quest Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/KingsQuestUpdates.html) – King's Quest I Patch (KQ1_NRS): "This non-Sierra update is one of NewRisingSun's script level timer bugs patches. Fixes Opening/Closing Credits sequence."
