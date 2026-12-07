@@ -11,7 +11,7 @@ series: King's Quest
 engine: AGI
 protagonist: Gwydion (Prince Alexander)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 composer: [Margaret Lowe]
 description: 'King''s Quest III: To Heir Is Human is the third installment in the
   landmark King''s Quest series of graphic adventure games, released for MS-DOS in
@@ -20,7 +20,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest III: To Heir Is Human
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -64,10 +64,10 @@ The parser system was described as "stubborn" by reviewers, requiring precise ph
 
 ### Structure and Progression
 
-The game is structured around a real-time clock mechanic that governs the wizard Manannan's schedule of departures and returns.[^ref-7] This creates distinct gameplay phases:
+The game is structured around a real-time clock mechanic that governs the wizard Manannan's schedule of departures and returns.[^ref-7] Gwydion has three real-time minutes to finish each chore Manannan sets: a first failure is punished and a second is fatal. Manannan periodically sleeps or leaves the house for 25 minutes, and after a few such absences he kills Gwydion.[^ref-1] This creates distinct gameplay phases:
 
 - **Manannan's Mountain:** The opening area where Gwydion must complete chores while secretly gathering spell ingredients during the wizard's absences.[^ref-32][^ref-7]
-- **Llewdor Wilderness:** An explorable overworld containing various locations needed for spell components, including a village and the three bears' cottage,[^ref-7] as well as a seashore.[^ref-1]
+- **Llewdor Wilderness:** An explorable overworld containing various locations needed for spell components, including a village and the three bears' cottage,[^ref-7] as well as a beach, where a pirate may have to be avoided.[^ref-27]
 - **The Sea Journey:** Passage on a pirate ship to Daventry.[^ref-1][^ref-35]
 - **Kingdom of Daventry:** The final act where Gwydion must reach and defeat the dragon to rescue Princess Rosella.[^ref-1]
 
@@ -216,7 +216,7 @@ The game contains several notable Easter eggs and hidden responses:[^ref-14]
 
 ### Sales and Commercial Impact
 
-King's Quest III achieved strong commercial performance, and was certified Platinum by the SPA (at least 250,000 audited units) by February 1993.[^ref-31] It had sold 100,000 copies by the end of 1988,[^ref-1] earning an SPA Gold Medal from the Software Publishers Association, which Sierra described as an audited award for titles selling 100,000 units.[^ref-30] Before the Apple II version shipped in Spring 1988, over 20,000 copies had already been placed on order.[^ref-22]
+King's Quest III achieved strong commercial performance, and was certified Platinum by the SPA (at least 250,000 audited units) by February 1993.[^ref-31] It had sold 100,000 copies by the end of 1988,[^ref-1] earning an SPA Gold Medal from the Software Publishers Association, which Sierra described as an audited award for titles selling 100,000 units.[^ref-30] By mid-1987 the first three King's Quest games had together sold more than 500,000 copies.[^ref-1] Before the Apple II version shipped in Spring 1988, over 20,000 copies had already been placed on order.[^ref-22]
 
 ### Collections
 
