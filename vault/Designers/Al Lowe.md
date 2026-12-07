@@ -5,11 +5,11 @@ birth_year: 1946
 death_year: null
 notable_games: ["Leisure Suit Larry in the Land of the Lounge Lizards", "Torin's Passage", "Freddy Pharkas: Frontier Pharmacist", "The Black Cauldron"]
 companies: ["Sierra On-Line"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-07"
 ---
 # Al Lowe
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -127,7 +127,7 @@ Lowe's own Disc-O-Graphy dates several titles one to two years differently from 
 | 2013 | [[2013 - Fester Mudd - Curse of the Gold\|Fester Mudd: Curse of the Gold]] | Prank Ltd. | Special Thanks[^ref-38] |
 | 2013 | [[2013 - Leisure Suit Larry - Reloaded\|Leisure Suit Larry: Reloaded]] | N-Fusion Interactive (published by Replay Games) | Designer/Writer/Voiceover Casting/Voiceover (as himself)/Alto Saxophone |
 | 2018 | [[2018 - Hero-U - Rogue to Redemption\|Hero-U: Rogue to Redemption]] | Transolar Games | Listed among "Gamers" (backer credits)[^ref-39] |
-| 2018 | [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry\|Leisure Suit Larry: Wet Dreams Don't Dry]] | CrazyBunch | Special Thanks |
+| 2018 | [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry\|Leisure Suit Larry: Wet Dreams Don't Dry]] | CrazyBunch | Special Thanks[^ref-41] |
 
 ## References
 
@@ -153,8 +153,8 @@ Lowe's own Disc-O-Graphy dates several titles one to two years differently from 
 [^ref-28]: [MOCAGH - Gelfling Adventure manual (PDF)](https://mocagh.org/sierra/gelfling-manual.pdf) — Manual credits: "Programmed by: Al Lowe"; "The entire game is controlled with the space bar and return key"
 [^ref-29]: [The Digital Antiquarian - Splendid Isolation: Sierra at Mid-Decade](https://www.filfre.net/2015/08/splendid-isolation-sierra-at-mid-decade/) — Jimmy Maher, 2015: Sierra bought the Disney licence from Texas Instruments; Black Cauldron "largely designed by Roberta and programmed, as usual, by Al Lowe"
 [^ref-30]: [Arcade Express, Vol. 1 No. 18, April 10, 1983 (PDF scan)](https://www.digitpress.com/library/newsletters/arcadeexpress/arcade_express_v1n18.pdf) — Page 3: "Sierra On-Line has acquired the product line originally developed by Sunnyside Soft" (Bop-A-Bet, Dragon's Keep, Troll's Tale)
-[^ref-31]: [Standard & Poor's Standard OTC Stock Report: Sierra On-Line (April 14, 1989), Wayback copy](http://web.archive.org/web/20260928224151/https://www.sierragamers.com/wp-content/uploads/2019/12/1989_xx_Sierra_On-Line_Standard_OTC_Stock_Report.pdf) - Product sales table with introduction dates: "The Black Cauldron (10/85)"; page image checked
-[^ref-32]: [Creative Computing Vol. 11 No. 12 (December 1985) - Sierra advertisement](https://archive.org/details/creativecomputing-1985-12/page/n12/mode/1up) - "NEW!" listing: "The Black Cauldron ... Developed with Walt Disney Personal Computer Software Staff. For IBM PC/PCjr, $39.95"; page image checked
+[^ref-31]: [Standard & Poor's Standard OTC Stock Report: Sierra On-Line (April 14, 1989), Wayback copy](http://web.archive.org/web/20260928224151/https://www.sierragamers.com/wp-content/uploads/2019/12/1989_xx_Sierra_On-Line_Standard_OTC_Stock_Report.pdf) - Product sales table with introduction dates: "The Black Cauldron (10/85)"
+[^ref-32]: [Creative Computing Vol. 11 No. 12 (December 1985) - Sierra advertisement](https://archive.org/details/creativecomputing-1985-12/page/n12/mode/1up) - "NEW!" listing: "The Black Cauldron ... Developed with Walt Disney Personal Computer Software Staff. For IBM PC/PCjr, $39.95"
 [^ref-33]: [Spillhistorie.no - Al Lowe on model trains, funny deaths and working with Disney](https://spillhistorie.no/2026/02/06/interview-with-sierra-veteran-al-lowe/) - Roar Granevang interview, February 6-7, 2026: contract status after the staff cut, Disney changes, Black Cauldron mouse/joystick, Activision cease-and-desist, big bands, N-scale trains
 [^ref-34]: [Spillhistorie.no - Chuck Benton and Softporn Adventure](https://spillhistorie.no/2025/12/05/chuck-benton-and-softporn-adventure/) - December 5, 2025 interview with Benton: Ken Williams offered a one percent royalty or a $5,000 check for the Larry licence and he took the $5,000
 [^ref-35]: [FiringSquad - More On Sam Suede's Shut Down (December 1, 2006), Wayback copy](https://web.archive.org/web/20061206182231/http://firingsquad.com/news/newsarticle.asp?searchid=13406) - John Callaham's phone interview with Lowe: part owner of iBase Games, last day September 11, about a year in deep production, doubts about re-entering the industry
@@ -163,3 +163,4 @@ Lowe's own Disc-O-Graphy dates several titles one to two years differently from 
 [^ref-38]: [MobyGames - Fester Mudd: Curse of the Gold - Episode 1 credits](https://www.mobygames.com/game/80490/fester-mudd-curse-of-the-gold-episode-1/credits) - "Special Thanks" list includes Al Lowe
 [^ref-39]: [MobyGames - Hero-U: Rogue to Redemption credits](https://www.mobygames.com/game/111162/hero-u-rogue-to-redemption/credits) - Al Lowe listed under "Gamers"
 [^ref-40]: [Sierra Gamers - Al Lowe](https://www.sierragamers.com/al-lowe/) - Educational background: University of Missouri-Columbia; BS and MS in Music Education
+[^ref-41]: [MobyGames - Leisure Suit Larry: Wet Dreams Don't Dry credits](https://www.mobygames.com/game/116522/leisure-suit-larry-wet-dreams-dont-dry/credits/windows/) - "Special Thanks" list includes Al Lowe
