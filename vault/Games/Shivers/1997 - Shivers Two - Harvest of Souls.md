@@ -10,7 +10,7 @@ series: Shivers
 engine: SCI resources / native DLL logic
 protagonist: Unnamed friend of the band Trip Cyclone
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: 'Shivers Two: Harvest of Souls is a horror adventure game developed and
   published by Sierra On-Line in 1997. Set in the desert town of Cyclone, Arizona, the
   player searches for missing friends of the band Trip Cyclone by collecting twelve
@@ -19,7 +19,7 @@ tags: [1990s, adventure, shivers, sierra]
 ---
 # Shivers Two: Harvest of Souls
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -79,12 +79,12 @@ Rock music videos serve as more than atmospheric elements—they contain actual 
 | Génération 4 | 3/6 | French gaming magazine, June 1997[^ref-43] |
 | PC Gamer (UK) | 55/100 | July 1997[^ref-43] |
 | PC Format (UK) | 62/100 | August 1997[^ref-43] |
-| Glitchwave | 3.00/5.0 | User aggregate rating, 3 ratings (as of November 2026)[^ref-44] |
-| IMDb | 8.3/10 | User rating, 52 votes (checked October 29, 2026)[^ref-45] |
+| Glitchwave | 3.00/5.0 | User aggregate rating, 3 ratings[^ref-44] |
+| IMDb | 8.3/10 | User rating, 52 votes[^ref-45] |
 
 Philip Jong of Adventure Classic Gaming awarded the game 3 out of 5 stars, praising it as "an interesting and immersing horror adventure, backed by rock music mixed with Native American history"[^ref-5]. However, Next Generation was less enthusiastic, arguing "It might be the best puzzle game of its type, but it's still just a puzzle game that involves lots of mouse-clicking and leaps of logic to uncover its ancient mystery"[^ref-73][^ref-18]. The same review described the 360-degree look-around as "similar to Zork Nemesis"[^ref-73].
 
-GameSpot's Kevin Hunsanger provided a more positive assessment with an 8.7/10 score, noting that "The plot in Shivers II is hauntingly intelligent"[^ref-19]. MobyGames lists a critic average of 72% based on 21 ratings[^ref-21].
+GameSpot's Kevin Hunsanger provided a more positive assessment with an 8.7/10 score, noting that "The plot in Shivers II is hauntingly intelligent"[^ref-19]. MobyGames lists a critic average of 71% based on 22 ratings[^ref-21].
 
 ### Modern Assessment
 
@@ -149,7 +149,7 @@ The game was re-released digitally on GOG.com on May 29, 2020[^ref-29]. Communit
 ## Downloads
 
 **Purchase / Digital Stores**
-- [GOG.com – Shivers II: Harvest of Souls](https://www.gog.com/en/game/shivers_ii_harvest_of_souls) (Windows; US$5.99 when checked October 2026)[^ref-29]
+- [GOG.com – Shivers II: Harvest of Souls](https://www.gog.com/en/game/shivers_ii_harvest_of_souls) (Windows)[^ref-29]
 
 **Download / Preservation**
 - [Internet Archive – Shivers Two demo](https://archive.org/details/s2demozp)[^ref-9]
@@ -185,8 +185,8 @@ The game was re-released digitally on GOG.com on May 29, 2020[^ref-29]. Communit
 [^ref-29]: [GOG.com – Shivers II: Harvest of Souls](https://www.gog.com/en/game/shivers_ii_harvest_of_souls) – Digital release (GOG release date 2020-05-29), US$5.99
 [^ref-35]: [SierraChest – Shivers 2: Harvest of Souls](https://www.sierrachest.com/index.php?a=games&id=187&fld=general) – Engine (SCI), developer, platform
 [^ref-43]: [UVList](https://www.uvlist.net/game-154424-Shivers+Two+Harvest+of+Souls) – Génération 4 (June 1997), PC Gamer UK (July 1997) and PC Format UK (August 1997) review scores
-[^ref-44]: [Glitchwave](https://glitchwave.com/game/shivers-two-harvest-of-souls/) – User aggregate rating (3.00/5.0 from 3 ratings, as of November 2026) and gameplay analysis
-[^ref-45]: [IMDb – Shivers II: Harvest of Souls](https://www.imdb.com/title/tt0286963/) – User rating 8.3/10 from 52 votes (checked October 29, 2026); release date given as April 30, 1997
+[^ref-44]: [Glitchwave](https://glitchwave.com/game/shivers-two-harvest-of-souls/) – User aggregate rating (3.00/5.0 from 3 ratings) and gameplay analysis
+[^ref-45]: [IMDb – Shivers II: Harvest of Souls](https://www.imdb.com/title/tt0286963/) – User rating 8.3/10 from 52 votes; release date given as April 30, 1997
 [^ref-50]: GamePressure – "Shivers Two: Harvest of Souls – Alternative Installer" mod page – Squirtthecat's community patch history
 [^ref-51]: [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Shivers_Two:_Harvest_of_Souls) – Technical compatibility issues documentation
 [^ref-57]: [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/ShiversTwoHarvestOfSouls) – Shivers sweater, Al Lowe photo, four endings, five songs, live-action cut-scenes
