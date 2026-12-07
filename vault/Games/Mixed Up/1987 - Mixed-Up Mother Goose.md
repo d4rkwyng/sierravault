@@ -10,7 +10,7 @@ series: Mixed-Up Mother Goose
 engine: AGI
 protagonist: Player-created child character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-07'
 description: Mixed-Up Mother Goose is Roberta Williams' 1987 educational adventure
   game for young children, in which the player returns lost items to 18 nursery-rhyme
   characters in Mother Goose Land.
@@ -18,7 +18,7 @@ tags: [1980s, agi, educational, mixed-up-mother-goose, roberta-williams, sierra]
 ---
 # Mixed-Up Mother Goose
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 7, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ Players take on the role of a child character chosen at the start of the game; C
 
 As players explore the various locations of Mother Goose Land—including houses, a school, a castle and other storybook settings—they encounter characters like Old King Cole, Little Miss Muffet, Jack and Jill, and many others.[^ref-3][^ref-8] Each character is missing something vital to their nursery rhyme, and the player must match the correct items with the correct characters. The game features 18 classic nursery rhymes to restore.[^ref-9][^ref-33]
 
-MobyGames' description of the SCI0 remake (entry 22295) says that when an item is returned to its rightful owner, "the complete nursery rhyme will play with the lyrics appearing on screen."[^ref-9] The game concludes when all 18 rhymes have been restored.[^ref-3][^ref-30]
+MobyGames' description of the SCI0 remake (entry 22295) says that when an item is returned to its rightful owner, "the complete nursery rhyme will play with the lyrics appearing on screen."[^ref-9]
 
 ## Gameplay
 
@@ -87,9 +87,9 @@ On MyAbandonware, the original 1987 version holds a user rating of 4.41/5,[^ref-
 GOG.com wishlist commenters describe it as "a true hidden gem, and a great game for kids," with users sharing memories of playing it on school library computers.[^ref-15] A user review of the indie game The Spirit and the Mouse said it "hearkened back to the simplicity of a 90s educational adventure game from my childhood 'Mixed Up Mother Goose' where you need to help each member of a storybook town."[^ref-16]
 
 **Aggregate Scores:**
-- **MobyGames (1987 original, Moby Score):** 7.1/10 (35 player ratings); player average 3.7/5[^ref-3]
+- **MobyGames (1987 original, Moby Score):** 7.1/10; player average 3.7/5 from 36 player ratings[^ref-3]
 - **MobyGames (1991 release, entry 22295, player average):** 4.2/5 (7 ratings)[^ref-9]
-- **MobyGames (1991 VGA/CD release, entry 1085):** Moby Score 7.5/10; player average 4.0/5 (10 ratings), as of November 2026[^ref-2]
+- **MobyGames (1991 VGA/CD release, entry 1085):** Moby Score 7.5/10; player average 4.0/5 (10 ratings)[^ref-2]
 - **MyAbandonware (1987):** 4.41/5[^ref-13]
 - **MyAbandonware (1991):** 4.94/5[^ref-11]
 - **MyAbandonware (Deluxe):** 4.29/5 (35 votes)[^ref-14]
@@ -115,7 +115,8 @@ Allen McPheeters joined Sierra as a junior programmer in summer 1987 and was ini
 - **Composer (Original):** Amenda Lombardo[^ref-3]
 - **Producers (1991 VGA Version):** [[Stuart Moulder]] (floppy disk), [[Josh Mandel]] (CD-ROM)[^ref-38]
 - **Composers (VGA Version):** [[Ken Allen]], [[Mark Seibert]], Amenda Lombardo[^ref-2]
-- **CD-ROM Voice Cast:** Daniel Aldante, Brittany Benov, Nancy Bickley, Darby Bree Cogburn, [[Bill Davis]], Paul De Pledge, Robert Fischbach, Chris Hoyt, Chris Iden[^ref-2]
+- **CD-ROM Character Voices:** Daniel Aldante, Brittany Benov, Nancy Bickley, Darby Bree Cogburn, [[Bill Davis]], Paul De Pledge, Robert Fischbach, Chris Hoyt, Chris Iden, Dave Long, [[Josh Mandel]], Michael Jarrett Mathews, Debbie Seibert, [[Roberta Williams]], Bianca Yparrea[^ref-38]
+- **Singers:** [[Ken Allen]], Brittany Benov, [[Bill Davis]], Dorothy Renzi, Debbie Seibert, [[Mark Seibert]], Russi Taylor[^ref-38]
 
 ### Technical Achievements
 
@@ -156,7 +157,7 @@ The 1991 VGA remake was, according to Wikipedia, the first multimedia PC game re
 | Apple IIgs | 1988 | Apple IIgs | Platform port[^ref-3] |
 | Apple II | 1990 | Apple II | MobyGames dates this Apple II release to 1990 under the original's entry, and lists an Apple II release of the SCI0 remake in 1991[^ref-3][^ref-9] |
 | Enhanced (SCI0) | 1990 (Wikipedia, TV Tropes, Sierra Fandom); 1991 (MobyGames) | DOS, Amiga, Apple II, Apple IIgs (MobyGames) | Remade using SCI0 system, improved graphics[^ref-1][^ref-9][^ref-10][^ref-30] |
-| VGA/CD-ROM | 1991 (Wikipedia; MobyGames DOS and FM Towns); 1992 (MobyGames Windows 16-bit; Sierra Fandom) | DOS, Windows, FM Towns | VGA graphics, voiced rhymes; first multimedia PC game on CD-ROM[^ref-1][^ref-2][^ref-30] |
+| VGA/CD-ROM | 1991 (Wikipedia; MobyGames DOS and FM Towns); 1992 (MobyGames Windows 16-bit; Sierra Fandom) | DOS, Windows, FM Towns | VGA graphics, voiced rhymes; called the first multimedia PC game on CD-ROM (Wikipedia) and Sierra's first CD-ROM title (MobyGames)[^ref-1][^ref-2][^ref-30] |
 | Deluxe | 1995 (Wikipedia); 1996 (TV Tropes) | Windows 3.x, Windows 95, Mac | SVGA graphics, bonus audio CD, new musical arrangements[^ref-1][^ref-10][^ref-14][^ref-39] |
 
 **Interpreter by Version:**
@@ -190,19 +191,7 @@ A "Classic's Reillustrated" (SCI EGA) version for the Atari ST was announced in 
 
 ## Voice Cast
 
-(VGA CD-ROM Version, 1992)[^ref-2]
-
-| Character | Voice Actor |
-|-----------|-------------|
-| Various Characters | Daniel Aldante |
-| Various Characters | Brittany Benov |
-| Various Characters | Nancy Bickley |
-| Various Characters | Darby Bree Cogburn |
-| Various Characters | Bill Davis |
-| Various Characters | Paul De Pledge |
-| Various Characters | Robert Fischbach |
-| Various Characters | Chris Hoyt |
-| Various Characters | Chris Iden |
+MobyGames credits 15 character voices on the VGA CD-ROM version, without naming their roles: Daniel Aldante, Brittany Benov, Nancy Bickley, Darby Bree Cogburn, [[Bill Davis]], Paul De Pledge, Robert Fischbach, Chris Hoyt, Chris Iden, Dave Long, [[Josh Mandel]], Michael Jarrett Mathews, Debbie Seibert, [[Roberta Williams]], Bianca Yparrea. The rhymes were sung by [[Ken Allen]], Brittany Benov, [[Bill Davis]], Dorothy Renzi, Debbie Seibert, [[Mark Seibert]] and Russi Taylor.[^ref-38]
 
 The CD-ROM version featured complete digitized speech, with each nursery rhyme sung.[^ref-1][^ref-2]
 
@@ -264,7 +253,7 @@ With three remakes, TV Tropes calls it "Probably the contender for 'Most Remade 
 
 [^ref-1]: [Wikipedia – Mixed-Up Mother Goose](https://en.wikipedia.org/wiki/Mixed-Up_Mother_Goose) – release date, platforms, story, gameplay, remakes, Atari ST upgrade offer, sales figures, first multimedia PC game on CD-ROM
 [^ref-2]: [MobyGames – Mixed-Up Mother Goose (VGA)](https://www.mobygames.com/game/1085/mixed-up-mother-goose/) – VGA/CD credits, voice cast, technical specifications, official description, box-art and first-CD-ROM trivia, Moby Score 7.5 and player average 4.0/5 from 10 ratings
-[^ref-3]: [MobyGames – Roberta Williams' Mixed-Up Mother Goose (1987)](https://www.mobygames.com/game/758/roberta-williams-mixed-up-mother-goose/) – platform releases, original credits (Atari ST version), Moby Score 7.1 and player average 3.7/5 from 35 player ratings, gameplay description, watering can placement
+[^ref-3]: [MobyGames – Roberta Williams' Mixed-Up Mother Goose (1987)](https://www.mobygames.com/game/758/roberta-williams-mixed-up-mother-goose/) – platform releases, original credits (Atari ST version), Moby Score 7.1 and player average 3.7/5 from 36 player ratings, gameplay description, watering can placement
 [^ref-4]: [GameFAQs – Mixed-Up Mother Goose Deluxe](https://gamefaqs.gamespot.com/pc/955308-mixed-up-mother-goose-deluxe) – Sierra product description, features incl. "free color map", user ratings
 [^ref-6]: [Play Classic Games – Mixed-Up Mother Goose](https://playclassic.games/games/adventure-dos-games-online/play-roberta-williams-mixed-mother-goose-online/) – gameplay mechanics, randomization
 [^ref-7]: [Sierra Gamers – Mixed-Up Mother Goose](https://www.sierragamers.com/mixed-up-mother-goose/) – game description, nursery rhyme premise
@@ -290,6 +279,6 @@ With three remakes, TV Tropes calls it "Probably the contender for 'Most Remade 
 [^ref-34]: [Computer Gaming World #83 – "Celebrating Software", June 1991](https://archive.org/details/Computer_Gaming_World_Issue_83) – SPA award for "the multimedia version of Mixed-Up Mother Goose"
 [^ref-36]: [Wikipedia – The Black Cauldron (video game)](https://en.wikipedia.org/wiki/The_Black_Cauldron_(video_game)) – AGI game for which "the text parser was removed in favor of the function keys"
 [^ref-37]: [SpaceQuest.net – SQ5 Spoofs and References](https://spacequest.net/sq5/spoofref/) – Goliath elevator-shaft death message "displays a reference to 'Mixed Up Mother Goose', a Sierra game"
-[^ref-38]: [MobyGames – Mixed-Up Mother Goose credits, DOS (entry 1085)](https://www.mobygames.com/game/1085/mixed-up-mother-goose/credits/dos/) – "Producer (Floppy Disk) Stuart Moulder"; "Producer (CD-ROM) Josh Mandel"
+[^ref-38]: [MobyGames – Mixed-Up Mother Goose credits, DOS (entry 1085)](https://www.mobygames.com/game/1085/mixed-up-mother-goose/credits/dos/) – "Producer (Floppy Disk) Stuart Moulder"; "Producer (CD-ROM) Josh Mandel"; Character Voices (CD-ROM) and Singers
 [^ref-39]: [PC Gamer US #19, December 1995 (archive.org scan)](https://archive.org/details/pc-gamer-usa-019-december-1995) – Sierra ad, p.62: Mixed-Up Mother Goose Deluxe "has introduced more than 500,000 little ones to the computer"
 [^ref-40]: [Sierra Newsletter, Vol. 1 No. 2 (1987)](https://archive.org/details/Sierra_Newsletter_The_Volume_1_Number_2_1987_Sierra_On-Line_US) – "In November, Sierra shipped its first-ever 3-D adventure game for young children"; box cover "accompanied by a couple of Sierra children and a temperamental goose"; "free full color map of Mother Goose Land"; leaves n7 and n11 also give the "first 3-D animated adventure game for young children" wording, no reading skills, projected ages 4 to 8, playtesting, 12 saved games and character choices
