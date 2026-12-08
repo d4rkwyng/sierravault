@@ -10,7 +10,7 @@ series: Space Quest
 engine: AGI
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'Space Quest: Chapter I – The Sarien Encounter is a graphic adventure
   game developed and published by Sierra On-Line, released in October 1986 for MS-DOS,
   in which janitor Roger Wilco must stop the Sariens from using the stolen Star Generator.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, agi, sierra, space-quest, two-guys]
 ---
 # Space Quest: The Sarien Encounter
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 Space Quest: Chapter I – The Sarien Encounter is a graphic adventure game developed and published by [[Sierra On-Line]], released in October 1986 for MS-DOS with subsequent ports to Apple II, Apple IIgs, Amiga, Atari ST, and Macintosh[^ref-5][^ref-14].
@@ -80,8 +80,8 @@ Computer Gaming World's Scorpia, whose March 1988 "Scorpion's Tale" column walke
 Adventure Gamers called the game "undeniably flawed, yet undeniably fun" and "perfect for classic adventure lovers and sci-fi fans," praising its humor, charm, and the way dying becomes part of the fun, while noting the game is very short with multiple dead-end opportunities (the review covers both versions but was played mainly on the VGA remake from the 2006 Space Quest Collection)[^ref-19]. Retro Freak Reviews recommended the remake over the original, citing improved humor, art, animation, and music[^ref-27]. Hardcore Gaming 101's retrospective praised the series' off-kilter sense of humor and sardonic death scenes, noting that "at least if you do something wrong, it tends to garner a chuckle"[^ref-6].
 
 - **Adventure Gamers:** 3.5/5 stars (Dante Kleinberg, 2008)[^ref-19]
-- **MobyGames:** 69% critics[^ref-14]
-- **GOG:** 4.3/5 (578 ratings, collection, as of Oct 2026)[^ref-8]
+- **MobyGames:** 69% critics; players 3.8/5 (147 ratings)[^ref-14]
+- **GOG:** 4.3/5 (578 ratings, collection)[^ref-8]
 - **Steam:** Very Positive (collection)[^ref-9]
 - **HowLongToBeat:** 3 hours main story (entry titled for the 1991 VGA remake, so times may not reflect this version)[^ref-10]
 
@@ -143,6 +143,7 @@ Data mining has revealed several cut elements from the game[^ref-18]:
 ### Easter Eggs and Trivia
 
 - The planet Kerona was named after the designers' favorite beer at the time—Corona[^ref-5][^ref-23]
+- The Apple IIgs version "replaced the purple sky of Kerona with a dull looking orange"[^ref-30]
 - Mark Crowe, the game's graphic artist, is credited with composing the original theme song[^ref-23][^ref-30]; the Sierra Fandom wiki's credits instead list Al Lowe for music[^ref-5]
 - One early box printing ("that second box," per Scott Murphy) had the film put in backwards, mirroring the Sierra half-dome in the background. Murphy: "There are only a few thousand of them out there. Collectors items, maybe?"[^ref-23][^ref-30]
 - Mark Crowe said the "Two Guys" name was borrowed from "Two Guys from Italy," which he called an east coast pizza chain (Murphy remembered it as a local Italian restaurant chain)[^ref-30][^ref-22]
@@ -201,7 +202,7 @@ The Two Guys from Andromeda later launched a Kickstarter in May 2012 for SpaceVe
 This game has been included in the following collections:
 - 3-D Animated Adventure Games Starter Pack (1987), with Leisure Suit Larry in the Land of the Lounge Lizards and Police Quest[^ref-36]
 - Triple Value Pack (1987), with King's Quest II and Mixed-Up Mother Goose[^ref-37]
-- Space Quest: Collector's Edition (a.k.a. Roger Wilco Unclogged)[^ref-2]
+- Space Quest: Collector's Edition (1994; a.k.a. Roger Wilco Unclogged)[^ref-2][^ref-42]
 - Space Quest: Collection Series (1997)[^ref-2][^ref-38] – contents disputed: Sierra Chest lists it on this game's page, while MobyGames says it holds the VGA version of Space Quest I
 - [Space Quest Collection](https://store.steampowered.com/app/10110) (Steam, 2006)[^ref-9][^ref-39] – PCGamingWiki says the Steam release includes both the EGA and VGA versions[^ref-15]
 - [Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3)[^ref-8]
@@ -221,7 +222,7 @@ This game has been included in the following collections:
 - [Sierra Chest – Space Quest I](https://www.sierrachest.com/index.php?a=games&id=9&title=space-quest-1&fld=general) – walkthrough, maps, easter eggs, memorabilia[^ref-2]
 - [MobyGames – Space Quest I](https://www.mobygames.com/game/114/space-quest-chapter-i-the-sarien-encounter/) – covers, screenshots, credits[^ref-14]
 - [Wikipedia – Space Quest I](https://en.wikipedia.org/wiki/Space_Quest_I) – encyclopedia article[^ref-1]
-- [PCGamingWiki – Space Quest: The Sarien Encounter](https://www.pcgamingwiki.com/wiki/Space_Quest%3A_The_Sarien_Encounter) – technical fixes[^ref-15]
+- [PCGamingWiki – Space Quest: Chapter I - The Sarien Encounter](https://www.pcgamingwiki.com/wiki/Space_Quest:_Chapter_I_-_The_Sarien_Encounter) – technical fixes[^ref-15]
 - [HowLongToBeat – Space Quest I](https://howlongtobeat.com/game/8863) – completion times (entry titled for the VGA remake)[^ref-10]
 - [Sierra Help – Space Quest 1 AGI](https://sierrahelp.com/Games/SpaceQuest/SQ1AGIHelp.html) – patches, technical help[^ref-16]
 - [ScummVM Wiki – Space Quest](https://wiki.scummvm.org/index.php?title=Space_Quest) – engine compatibility[^ref-17]
@@ -248,11 +249,11 @@ This game has been included in the following collections:
 [^ref-6]: [Hardcore Gaming 101 – Space Quest](https://www.hardcoregaming101.net/space-quest-i/) ([archived November 25, 2024](http://web.archive.org/web/20241125153450/http://www.hardcoregaming101.net/space-quest-i/)) – retrospective analysis
 [^ref-7]: [WiW – Space Quest Point List](https://wiw.org/~jess/sq1pts.html) – complete point list
 [^ref-8]: [GOG – Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – purchase, user reviews
-[^ref-9]: [Steam – Space Quest Collection](https://store.steampowered.com/app/10110) – purchase, user reviews; "Very Positive", 85% of 337 user reviews positive as of November 11, 2026
+[^ref-9]: [Steam – Space Quest Collection](https://store.steampowered.com/app/10110) – purchase, user reviews; "Very Positive", 85% of 336 user reviews positive
 [^ref-10]: [HowLongToBeat – Space Quest I](https://howlongtobeat.com/game/8863) – completion times (entry titled "Space Quest I: Roger Wilco in The Sarien Encounter", the VGA remake)
 [^ref-11]: [WiW – Two Guys from Andromeda Interview](https://wiw.org/~jess/2guysint.html) – development history, design philosophy
 [^ref-14]: [MobyGames – Space Quest I](https://www.mobygames.com/game/114/space-quest-chapter-i-the-sarien-encounter/) – Oct 1986; 69% critics; DOS Oct 1986, Amiga/Atari ST Dec 1986, Mac/Apple II/IIgs 1987; Sierra On-Line developer/publisher
-[^ref-15]: [PCGamingWiki – Space Quest: The Sarien Encounter](https://www.pcgamingwiki.com/wiki/Space_Quest%3A_The_Sarien_Encounter) – technical specs, fixes, copy protection (AGI uses CPC Copy Protection DRM, floppy disk check, manual lookup)
+[^ref-15]: [PCGamingWiki – Space Quest: Chapter I - The Sarien Encounter](https://www.pcgamingwiki.com/wiki/Space_Quest:_Chapter_I_-_The_Sarien_Encounter) – technical specs, fixes, copy protection (AGI uses CPC Copy Protection DRM, floppy disk check, manual lookup)
 [^ref-16]: [Sierra Help – Space Quest 1 AGI](https://sierrahelp.com/Games/SpaceQuest/SQ1AGIHelp.html) – patches, technical help
 [^ref-17]: [ScummVM Wiki – Space Quest (archived August 9, 2024)](https://web.archive.org/web/20240809115745/https://wiki.scummvm.org/index.php?title=Space_Quest) – platforms include MS-DOS, Tandy 1000, PCjr, Apple II, Apple IIgs, Amiga, Atari ST, Mac; AGI support since ScummVM 0.10.0; Amiga used extended palette
 [^ref-18]: [The Cutting Room Floor – Space Quest I (1986) (archived August 15, 2025)](https://web.archive.org/web/20250815115649/https://tcrf.net/Space_Quest:_Chapter_I_-_The_Sarien_Encounter_(1986)) – debug mode, unused graphics, cut items, version differences
@@ -276,3 +277,4 @@ This game has been included in the following collections:
 [^ref-39]: [MobyGames – Space Quest Collection](https://www.mobygames.com/game/25916/space-quest-collection/) – 2006 Windows compilation; lists "Space Quest: Chapter I - The Sarien Encounter (EGA version)"
 [^ref-40]: [Steam – SpaceVenture](https://store.steampowered.com/app/1374960/) – developer and publisher Guys from Andromeda; Early Access Release Date Apr 1, 2025; Release Date Dec 23, 2025
 [^ref-41]: [A2Central – Two Guys from Andromeda launch SpaceVenture (Ken Gagne, January 16, 2026, updated October 18, 2026)](https://a2central.com/2026/01/spaceventure/) – May 2012 Kickstarter raised US$539,767; Steam Early Access April 1, 2025; full version released December 23, 2025 on Steam and itch.io
+[^ref-42]: [MobyGames – Space Quest: Collector's Edition](https://www.mobygames.com/game/937/space-quest-collectors-edition/) – released 1994
