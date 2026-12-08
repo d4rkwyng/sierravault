@@ -10,7 +10,7 @@ series: Red Baron
 engine: 3-Space
 protagonist: Player-created WWI pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Cayanie Music]
 description: Red Baron is a World War I flight combat simulation developed by Dynamix
   and published by Sierra On-Line in 1990, in which players fly for the Royal Flying
@@ -20,7 +20,7 @@ tags: [1990s, dynamix, red-baron, sierra, simulation]
 ---
 # Red Baron
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -109,9 +109,9 @@ Modern retrospectives continue to recognize Red Baron's significance in gaming h
 The campaign system earned particular praise for its execution. As one MobyGames review quoted by MyAbandonware noted, "The campaign system is flawlessly executed and follows you through the war."[^ref-6] MobyGames user Rick Jones declared in a player review: "Red Baron is the best dogfighting game the PC has ever seen, bar none."[^ref-13]
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 74% (16 ratings, April 2026)[^ref-35]
-- **MyAbandonware:** 4.76/5[^ref-6]
-- **IMDB:** 7.5/10 (user rating, January 2026)[^ref-15]
+- **MobyGames Critics:** 74% (17 ratings)[^ref-13]
+- **MyAbandonware:** 4.7/5 (64 votes)[^ref-6]
+- **IMDB:** 7.5/10 (user rating)[^ref-15]
 - **Games Nostalgia:** 83/100[^ref-3]
 
 ## Development
@@ -218,7 +218,7 @@ Red Baron appeared in several compilation releases:
 
 - **Red Baron with Mission Builder** (1997) – Combined package with expansion[^ref-21]
 - **Aces Collection Series** – CD compilation[^ref-17]
-- **Red Baron Pack** (GOG, October 8, 2009;[^ref-43] Steam, January 7, 2016[^ref-10]) – Digital release including Red Baron, Mission Builder, and Red Baron 3D, published on Steam by Mad Otter Games[^ref-10][^ref-22]
+- **Red Baron Pack** (GOG, October 8, 2009;[^ref-43] also sold on Steam[^ref-10]) – Digital release including Red Baron, Mission Builder, and Red Baron 3D, published on Steam by Mad Otter Games[^ref-10][^ref-22]
 
 The Red Baron Pack was released on Steam and GOG, with Mad Otter Games stating: "Red Baron is a beloved game series, and we are pleased to bring the Red Baron and Red Baron 3D classics back through Steam and GOG."[^ref-23] The Steam version includes "re-scans of the original manuals, maps and reference cards – containing a vast amount of World War I history, flight tactics and much more."[^ref-23]
 
@@ -275,7 +275,7 @@ Sierra considered it the first in its Aces line of simulations; according to the
 [^ref-6]: MyAbandonware – Red Baron *(download link removed: the game is sold commercially)* – user ratings, description, quoted MobyGames review
 [^ref-7]: [GameSpot – Red Baron II Review](https://www.gamespot.com/reviews/red-baron-ii-review/1900-2532770/) – Denny Atkin's comments on the original Red Baron's longevity
 [^ref-8]: [Eurogamer – Retrospective: Red Baron](https://www.eurogamer.net/retrospective-red-baron-article) – gameplay details, career mode, sortie types, Captain rank
-[^ref-10]: [Steam Store – Red Baron Pack](https://store.steampowered.com/app/263940/Red_Baron_Pack/) – WWI pilot quote, ratings, Steam release date (Jan 7, 2016), publisher Mad Otter Games
+[^ref-10]: [Steam Store – Red Baron Pack](https://store.steampowered.com/app/263940/Red_Baron_Pack/) – WWI pilot quote, ratings, publisher Mad Otter Games
 [^ref-11]: [Sierra Help – Red Baron Help](https://sierrahelp.com/Games/RedBaron/RedBaronHelp.html) – original requirements, speed bug, DOSBox, sound support
 [^ref-13]: [MobyGames – Red Baron](https://www.mobygames.com/game/1766/red-baron/) – release date, aggregate scores, reviews, credits, specs, awards, 256-color upgrade
 [^ref-15]: [IMDB – Red Baron](https://m.imdb.com/title/tt0455187/) – user ratings
@@ -287,7 +287,7 @@ Sierra considered it the first in its Aces line of simulations; according to the
 [^ref-21]: [Sierra Fandom Wiki – Dynamix](https://sierra.fandom.com/wiki/Dynamix) – studio founding, Red Baron series list, Slye's 1994 agreement with CGW
 [^ref-22]: [MobyGames – Red Baron Pack](https://www.mobygames.com/game/42865/red-baron-pack/) – compilation contents, release date
 [^ref-23]: [Mad Otter Games](https://www.madottergames.com/games/) – Steam release details, manual scans
-[^ref-26]: [Kicktraq – Red Baron](https://www.kicktraq.com/projects/madottergames/red-baron/) – Kickstarter campaign details, Damon Slye quote
+[^ref-26]: [Kicktraq – Red Baron (Wayback, September 2014)](https://web.archive.org/web/20140910115046/http://www.kicktraq.com/projects/madottergames/red-baron/) – Kickstarter campaign details, Damon Slye quote
 [^ref-27]: [Game Developer – Mad Otter Acquires Red Baron](https://www.gamedeveloper.com/game-platforms/mad-otter-acquires-i-red-baron-i-franchise-calls-for-source-code) – source code bounty
 [^ref-29]: [Internet Archive – Red Baron Manual](https://archive.org/stream/Red_Baron_-_Manual/Red_Baron_-_Manual_djvu.txt) – services, ranks, mission types, flight models, realism settings
 [^ref-30]: [MobyGames – Red Baron Patches](https://www.mobygames.com/game/1766/red-baron/patches/) – VER 1.1B3 joystick driver patch, May 1992
