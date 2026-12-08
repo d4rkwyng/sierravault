@@ -10,7 +10,7 @@ series: Standalone
 engine: Gob
 protagonist: Ween
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Charles Callet]
 description: '*The Prophecy* (known as *Ween: The Prophecy* in Europe) is a first-person
   point-and-click adventure game developed by Coktel Vision, published in Europe by Coktel
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coktel, sierra, ween]
 ---
 # The Prophecy
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -44,7 +44,7 @@ It was one of few games of its day to offer branching paths: at two points the p
 
 The Kingdom of Blue Rocks faces impending doom as the Great Eclipse approaches in three days, heralding the prophesied return of the evil wizard Kraal who seeks to reign over the land once more.[^ref-7] The only hope lies with Ween, a young wizard who must fulfill an ancient prophecy to stop Kraal's return. To accomplish this seemingly impossible task, Ween must embark on three separate quests, each rewarding him with a single grain of sand that must be placed in a magical hourglass.[^ref-6]
 
-MobyGames user reviewers describe it as a sequel to *Legend of Djel* (1989), which Joseph Kluytmans also designed.[^ref-7][^ref-30] The gnome Petroy appears in both games,[^ref-11][^ref-31] and the final puzzle has the player spell out DJEL and AZEULISSE, names of characters from the earlier game.[^ref-21][^ref-30] Ween is aided in his quest by several colorful companions, including a bat sidekick and his grandfather's friend Petroy, both of whom can give progressively explicit hints.[^ref-11] The kingdom is populated with fascinating and often humorous creatures, including Urm the strawberry-eating bat and the gnomes Uki and Orbi, who tend to lose Ween's items.[^ref-7]
+MobyGames user reviewers describe it as a sequel to *Legend of Djel* (1989), which Joseph Kluytmans also designed.[^ref-7][^ref-30] A character named Petroy appears in both games,[^ref-11][^ref-31] and the final puzzle has the player spell out DJEL and AZEULISSE, names of characters from the earlier game.[^ref-21][^ref-30] Ween is aided in his quest by several colorful companions, including a bat sidekick and his grandfather's friend Petroy, both of whom can give progressively explicit hints.[^ref-11] The kingdom is populated with fascinating and often humorous creatures, including Urm the strawberry-eating bat and the gnomes Uki and Orbi, who tend to lose Ween's items.[^ref-7]
 
 As in Coktel's *Gobliiins* series, the player character cannot die, although it is possible to fail on the final screen and get a game over.[^ref-6] The climax sees Ween placing the three sacred grains of sand into the magical hourglass, which ultimately results in the destruction of the evil wizard Kraal and the salvation of the Kingdom of Blue Rocks.[^ref-6]
 
@@ -135,6 +135,7 @@ The backgrounds, which a MobyGames user reviewer describes as hand-painted,[^ref
 - **Programming:** E. Audren, E. Thommerot, M.D.O., Philippe Lamarque
 - **Composer:** Charles Callet
 - **Engine:** Gob
+- **Sierra On-Line team (US release):** Sabine Duvall (International Project Manager), Mike Weizer (Brand Manager), Gary Kamigawachi and Sean Mooney (Programming), Vince Geraci and Gordon B. Owens (Documentation), Gordon B. Owens and Roger Pyle (Quality Assurance), Nathan Gams (Documentation Design)[^ref-38]
 
 ### Graphics and Audio
 
@@ -183,7 +184,7 @@ According to Lemon Amiga commenters, the Amiga version lacks many of the DOS ver
 
 The game suffered from some technical issues common to adventure games of its era. Pixel hunting was identified as a problem, where important items could be difficult to locate on screen.[^ref-7] The puzzle logic was considered non-obvious by many players, with solutions that seemed irrational or impossible to deduce without trial and error.[^ref-14] The difficulty ramped up significantly near the ending, frustrating some players who had otherwise enjoyed the experience.[^ref-7]
 
-The Amiga version in particular suffered from color reduction and missing animations, making it an inferior experience compared to the DOS original.[^ref-14] On modern systems the game can be run through ScummVM,[^ref-20] and a January 2024 snapshot of the My Abandonware page lists it as "Fully supported on 0.73" in DOSBox.[^ref-33]
+The Amiga version in particular suffered from color reduction and missing animations, making it an inferior experience compared to the DOS original.[^ref-14] On modern systems the game can be run through ScummVM, whose compatibility chart rates it "Excellent",[^ref-20][^ref-39] and a January 2024 snapshot of the My Abandonware page lists it as "Fully supported on 0.73" in DOSBox.[^ref-33]
 
 ### Easter Eggs and Trivia
 
@@ -279,3 +280,5 @@ Community members on GOG.com have asked for an official re-release. One commente
 [^ref-35]: [Internet Archive – Joystick (France) no. 32 (Nov 1992), Ween review, pp. 192-193, score boxes p. 194](https://archive.org/details/joystick032) – verdict, platform comparison, logic remarks, 15 save slots, MDO card support, PC/Amiga/ST scores
 [^ref-36]: [Atari Legend – Ween: The Prophecy](https://www.atarilegend.com/games/ween-the-prophecy) – Atari ST Review 8 (Dec 1992), 83%; credits
 [^ref-37]: [Atarimania – Ween: The Prophecy (Atari ST)](https://www.atarimania.com/games/atari-st-games-ween-the-prophecy-10823) – ST Review, December 1992, 83%
+[^ref-38]: [MobyGames – The Prophecy credits](https://www.mobygames.com/game/6218/the-prophecy/credits/) – "The Sierra On-Line Team" credits, sourced to the game manual
+[^ref-39]: [ScummVM – Compatibility: Gob engine](https://www.scummvm.org/compatibility/DEV/gob/) – "Ween: The Prophecy gob:ween Excellent"
