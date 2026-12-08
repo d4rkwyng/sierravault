@@ -10,7 +10,7 @@ series: Standalone (Gobliiins spiritual successor)
 engine: Gob
 protagonist: Woodruff
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Charles Callet]
 description: '*The Bizarre Adventures of Woodruff and the Schnibble* (known in Europe
   as *Woodruff and the Schnibble of Azimuth*) is a point-and-click adventure game developed
@@ -20,7 +20,7 @@ tags: [1990s, adventure, coktel, sierra, standalone-gobliiins-spiritual-successo
 ---
 # The Bizarre Adventures of Woodruff and the Schnibble
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -77,7 +77,7 @@ The Syllables of the seven Wisemen are combined into Formulas, each giving Woodr
 
 A MobyGames player review calls most of the puzzles "insanely hard," warning that newcomers to adventure games will get completely stuck.[^ref-7] MyAbandonware's reviewer, HOTUD, writes that Woodruff "reinvents the concept of moon logic" and then "burns whatever rules it decided to follow a minute ago."[^ref-19] Adventure Classic Gaming, though, judged that none of the puzzles "can be considered truly unfair."[^ref-3]
 
-The inventory system allows players to collect numerous items, with some items containing sub-inventories of their own.[^ref-15] Players can collect objects such as nuts, boots, bottle-openers, and the essential Meteozon watch.[^ref-20] A notable mechanic involves Woodruff gaining plant-growing powers, which must be used at specific moments to solve environmental puzzles.[^ref-21]
+The inventory system allows players to collect numerous items, with some items containing sub-inventories of their own.[^ref-15] Players can collect objects such as nuts, boots, bottle-openers, and the essential Meteozon watch.[^ref-20] Woodruff gains the ability to grow plants on people, break down doors and float for a few seconds;[^ref-21] the walkthrough uses the growth formula to "grow plant to enter Bigwig's house".[^ref-35]
 
 Hardcore Gaming 101 notes the game's "curious tendency to use made-up words without ever explaining what they actually mean."[^ref-15] Separately from the Syllables, a Chinese-stereotype "guru" periodically grants Woodruff minor powers, such as controlling his hair growth; asked what use they are, he answers: "Individually, they are useless. But once you have mastered them all, you will gain the ability to levitate!" Levitation is needed to finish the game.[^ref-16]
 
@@ -89,7 +89,7 @@ Hardcore Gaming 101 notes the game's "curious tendency to use made-up words with
 
 In Germany, *PC Player* magazine gave the game a special award, naming it "Tongue Twister of the Year 1995."[^ref-22] Wikipedia describes Gamer's Zone as positive overall, though it complained about the often ludicrously hard puzzles;[^ref-5] MobyGames lists World Village (Gamer's Zone) at 60%.[^ref-44]
 
-MobyGames' critic list also includes French and German magazines. *PC Games* (Germany) gave 89% and *Joystick* (France) 88%, while *PC Player* (Germany) scored 73% and *Génération 4* (France) 61%.[^ref-44]
+*Joystick* (France) reviewed the French release, *Woodruff and the Schnibble of Azimuth*, in its January 1995 issue. It called the game "une belle réussite" (a real success) and summed it up as "un jeu drôle, simple d'emploi, intéressant, beau à entendre et à voir, et en français" (a funny game, easy to use, interesting, good to hear and to see, and in French); its list of drawbacks named the slow CD access ("la lenteur des accès CD").[^ref-46] MobyGames' critic list also includes French and German magazines. *PC Games* (Germany) gave 89% and *Joystick* (France) 88%, while *PC Player* (Germany) scored 73% and *Génération 4* (France) 61%.[^ref-44]
 
 Donald St. John's review in *Electronic Entertainment* (August 1995, No. 20) scored it 4/5 and summed it up as "worth the many hours you'll invest in it. Not for novices, though."[^ref-1][^ref-23] He praised its "Pythonesque humor and cutting satire" but found the art plain: "This offbeat strategy exercise isn't a place to look for pretty pictures. But if you like spending lots of hours in a weird little world, Woodruff and the Schnibble may just be for you."[^ref-23] Hardcore Gaming 101 later found the game "difficult to play, and even more difficult to comprehend."[^ref-15]
 
@@ -107,7 +107,7 @@ Modern retrospective reviews have been largely positive while acknowledging the 
 - **GameFAQs:** 9/10 (user review by Fragnarok)[^ref-21]
 - **MyAbandonware:** 4.25/5 (24 votes)[^ref-19]
 - **Glitchwave:** 3.19/5.0 (15 ratings)[^ref-26]
-- **MobyGames players:** 4.0/5 (48 ratings, as of 11 November 2026)[^ref-44]
+- **MobyGames players:** 4.0/5 (48 ratings)[^ref-44]
 
 ## Development
 
@@ -139,7 +139,7 @@ MobyGames credits M.D.O. among the programmers,[^ref-37] and PCGamingWiki identi
 
 The game was first released for Windows 3.1 in December 1994, running at 640x480 in 256 colors.[^ref-5][^ref-3] The MobyGames player review credits it as the first Coktel game with SVGA graphics, singles out some of its hand-painted backgrounds, and notes its use of hardware scaling when Woodruff steps up to face a character.[^ref-7]
 
-That review also observes that there is almost no background music, only ambient sound effects suited to each scene.[^ref-7] The game is a full CD "talkie" with real voices for its speech.[^ref-6] Gamer's Zone complained about the lack of original music and the repetitive background sound effects.[^ref-5]
+That review also observes that there is almost no background music, only ambient sound effects suited to each scene.[^ref-7] The French magazine *Joystick*, by contrast, called the music "superbe".[^ref-46] The game is a full CD "talkie" with real voices for its speech.[^ref-6] Gamer's Zone complained about the lack of original music and the repetitive background sound effects.[^ref-5]
 
 ### Technical Specifications
 
@@ -311,5 +311,6 @@ The game pairs absurdist comedy with a study of racism and cultural interaction,
 [^ref-41]: [GOG.com – Community Wishlist (old)](https://www.gog.com/wishlist/games/the_bizarre_adventures_of_woodruff_and_the_schnibble) – fan comments requesting a re-release
 [^ref-42]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR, Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "On October 29, 1993, the Company acquired Coktel Vision S.A."
 [^ref-43]: [Internet Archive – Woodruff and the Schnibble manual](https://archive.org/details/Woodruff_and_the_Schnibble_-_Manual) – original Sierra manual: about 40 rooms, non-linear progression, seven formulae, the Strul, credits
-[^ref-44]: [MobyGames – Reviews (critic and player scores checked 12 November 2026)](https://www.mobygames.com/game/2871/the-bizarre-adventures-of-woodruff-and-the-schnibble/reviews/) – critic average 79% from 21 ratings, Moby Score 7.9, individual magazine scores, player average 4.0 out of 5 from 48 ratings
-[^ref-45]: [ScummVM – Compatibility chart](https://www.scummvm.org/compatibility/) – gob:woodruff rated Excellent (checked 11 November 2026)
+[^ref-44]: [MobyGames – Reviews](https://www.mobygames.com/game/2871/the-bizarre-adventures-of-woodruff-and-the-schnibble/reviews/) – critic average 79% from 21 ratings, Moby Score 7.9, individual magazine scores, player average 4.0 out of 5 from 48 ratings
+[^ref-45]: [ScummVM – Compatibility chart](https://www.scummvm.org/compatibility/) – gob:woodruff rated Excellent
+[^ref-46]: [Internet Archive – Joystick no. 56 (January 1995)](https://archive.org/details/joystick056) – French review of *Woodruff and the Schnibble of Azimuth* (PC CD-ROM): "une belle réussite", music "superbe", drawback "la lenteur des accès CD"
