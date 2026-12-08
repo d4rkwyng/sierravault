@@ -10,7 +10,7 @@ series: "Hoyle's Official Book of Games"
 engine: "SCI2.1"
 protagonist: "Player"
 sierra_lineage: "Core Sierra"
-last_updated: "2026-11-12"
+last_updated: "2026-12-08"
 composer: ["Johnathan Cunningham"]
 description: "Hoyle Bridge (1996) is a Sierra On-Line contract bridge game for Windows 3.x and Windows 95 in which the player partners and plays against eleven comical animated or eleven business-world characters."
 tags: ["1990s", "hoyle-s-official-book-of-games", "sierra"]
@@ -18,7 +18,7 @@ tags: ["1990s", "hoyle-s-official-book-of-games", "sierra"]
 
 # Hoyle Bridge
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -77,7 +77,7 @@ Player ratings are few:
 
 **Aggregate Scores:**
 - **MobyGames:** 3.2/5, from 2 player ratings and no written reviews[^ref-1]
-- **MyAbandonware:** 4/5, from 6 votes[^ref-10]
+- **MyAbandonware:** 4.1/5, from 7 votes[^ref-10]
 - **Amazon (Sierra Originals listing):** 1.0/5, from a single rating[^ref-2]
 
 The only written user review found for this release is on eBay's product page for the Sierra Originals edition. That reviewer gave it one star and wrote: "This product will not work on my computer. Requires 64 bit."[^ref-12]
@@ -98,7 +98,7 @@ In the mid-1990s Sierra released two derived products alongside Hoyle Classic Ga
 
 Hoyle Bridge was developed in-house by Sierra On-Line[^ref-1]. MobyGames credits 29 people on the Windows 16-bit version[^ref-1].
 
-**Development Credits:**[^ref-1]
+**Development Credits:**[^ref-1][^ref-39]
 - **Executive Producer:** [[Ken Williams]]
 - **Producer:** Stephen H. Van Horn
 - **Creative Direction:** Julie Pogue Barnes
@@ -110,6 +110,8 @@ Hoyle Bridge was developed in-house by Sierra On-Line[^ref-1]. MobyGames credits
 - **Sound Design and Music Design:** Johnathan Cunningham
 - **Script:** Kaefan Shaw, Dennis Ham
 - **Sound & Lip Synching:** Beck Henderer, Dennis Ham, David Bishop, James Ackley
+- **Voice Talent:** Pat Cashman, Peggy Platt, Kaefan Shaw
+- **Quality Testing:** Kevin Kubalsky
 
 The game runs on Sierra's SCI2.1 engine[^ref-5]. Hoyle Classic Games, from which it was derived, ran at 640x480 with 256 colors[^ref-3]. ScummVM's detection entry for the Windows release (ID `hoyle5bridge`) lists the same `resource.aud` audio file, with an identical checksum and size, as Hoyle Children's Collection[^ref-37].
 
@@ -254,7 +256,7 @@ Hoyle Bridge was a budget-priced spinoff of Hoyle Classic Games[^ref-3][^ref-26]
 [^ref-6]: [Amazon – Encore Hoyle Bridge](https://www.amazon.com/Encore-9445-Hoyle-Bridge/dp/B000FOVSEI) – later Encore product ("Brand: Encore Electronics", date first available October 2, 2001): Explain Hand, tutorial, 3.5/5 from 51 ratings
 [^ref-7]: [Old-Games.com – Hoyle Bridge](https://www.old-games.com/download/10282/hoyle-bridge) – description: character options, rubber play, bidding conventions, save/load/replay
 [^ref-9]: [Amazon – Hoyle Bridge Club](https://www.amazon.com/Hoyle-Bridge-Club-pc/dp/B000HLP5WA) – later Encore product (Hoyle Bridge Club Premier): Rubber, Chicago and Duplicate, tutorials, package contents
-[^ref-10]: [MyAbandonware – Hoyle Bridge](https://www.myabandonware.com/game/hoyle-bridge-dk1) – archived file sizes (316 MB / 332 MB), user rating 4/5 from 6 votes
+[^ref-10]: [MyAbandonware – Hoyle Bridge](https://www.myabandonware.com/game/hoyle-bridge-dk1) – archived file sizes (316 MB / 332 MB), user rating 4.1/5 from 7 votes
 [^ref-11]: [GOG Dreamlist – Hoyle Classic Card Games](https://www.gog.com/dreamlist/game/sierra-hoyle-classic-card-games) – Dreamlist (wishlist) entry; not sold on GOG
 [^ref-12]: [eBay – Hoyle Bridge: Sierra Originals](https://www.ebay.com/p/128176800) – product page with a single 1-star user review (Nov 2021, 64-bit incompatibility)
 [^ref-13]: [Sierra Gamers Forum – Where Does Sierra End](https://www.sierragamers.com/forums/topic/where-does-quot-sierra-quot-end/) – February 2010 community discussion of which Hoyle titles count as "Sierra"
@@ -266,7 +268,7 @@ Hoyle Bridge was a budget-priced spinoff of Hoyle Classic Games[^ref-3][^ref-26]
 [^ref-20]: [GameSpot – Sierra Plans for the Future](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) – bylined April 28, 2000, but content is 1998 news ([Wayback](http://web.archive.org/web/20251211023638/https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/)): Sierra Attractions division, Hoyle license, McCleod quote
 [^ref-21]: [GameSpot – Sierra Reorganizes Its Operations](https://www.gamespot.com/articles/sierra-reorganizes-its-operations/1100-2804362/) – bylined May 17, 2006, but describes the Vivendi Universal Publishing-era restructuring and Dynamix closure ([Wayback](http://web.archive.org/web/20260522153005/https://www.gamespot.com/articles/sierra-reorganizes-its-operations/1100-2804362/)): Bellevue Studio, Hoyle franchise, Ryder quote
 [^ref-22]: [Computing History UK – Hoyle Bridge](https://www.computinghistory.org.uk/det/46588/Hoyle-Bridge/) – museum record: "Card game published in 2000"
-[^ref-23]: No Steam listing found (Steam store search, checked October 29, 2026) – no results for Hoyle Bridge
+[^ref-23]: No Steam store listing for Hoyle Bridge
 [^ref-24]: [LaunchBox Games Database – Hoyle Bridge](https://gamesdb.launchbox-app.com/games/details/105629-hoyle-bridge) – 1996 Windows 3.x entry, ESRB E, character details
 [^ref-26]: [eBay Listing – Sealed 1996](https://www.ebay.com/itm/184974204908) – sealed 1996 box with Sierra Originals branding
 [^ref-28]: [The Digital Antiquarian – The Sierra Network](https://www.filfre.net/2018/02/the-sierra-network/) – "On October 31, 1990, Sierra quietly announced that they had begun testing"; "On May 6, 1991, Sierra announced that The Sierra Network was officially a go"; Ken Williams's bridge-playing mother; Williams press-release quote
@@ -280,3 +282,4 @@ Hoyle Bridge was a budget-priced spinoff of Hoyle Classic Games[^ref-3][^ref-26]
 [^ref-36]: [InterAction Magazine, Spring 1998 (Internet Archive scan)](https://archive.org/details/InterAction_Magazine_Spring_1998_1998_Sierra_On-Line_US/page/n8/) – Sierra introduces Hoyle Bridge and Euchre (1998); "Bridge has four" variations
 [^ref-37]: [ScummVM – SCI detection tables](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) – "hoyle5bridge" Windows entry and its resource files (resource.aud shared with "hoyle5children")
 [^ref-38]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – lists "Hoyle Bridge (1997)" under other games in the series
+[^ref-39]: [MobyGames – Hoyle Bridge credits (Windows 16-bit)](https://www.mobygames.com/game/17466/hoyle-bridge/credits/win3x/) – full credits from in-game screens, including Voice Talent (Pat Cashman, Peggy Platt, Kaefan Shaw) and Quality Testing (Kevin Kubalsky); Hoyle name licensed from Brown & Bigelow
