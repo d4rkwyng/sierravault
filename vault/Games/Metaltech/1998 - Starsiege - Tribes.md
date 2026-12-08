@@ -10,7 +10,7 @@ series: Starsiege
 engine: Darkstar
 protagonist: Tribal Warrior (player-created)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'Starsiege: Tribes was a pioneering multiplayer-focused first-person
   shooter developed by Dynamix and published by Sierra On-Line in 1998, which GameSpot
   later called the first retail FPS designed specifically for multiplayer competition.'
@@ -18,7 +18,7 @@ tags: [1990s, shooter, sierra, starsiege]
 ---
 # Starsiege: Tribes
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -99,6 +99,7 @@ Ladder competition was fierce, and the community later developed individual play
 | Next Generation | 5/5 | "Tribes has the design and the technology to be the next standard in Internet action gaming"[^ref-5][^ref-41] |
 | IGN | 9.3/10 | Editors' Choice; review signed Trent C. Ward[^ref-32] |
 | PC Gamer US | 92% | "The new high-water mark" (April 1999)[^ref-36] |
+| Computer Gaming World | — | Jim Lynch, "Go Team! Dynamix Delivers the Multiplayer Goods" (issue 177); cons listed "No single-player practice mode; standard weapon mix"[^ref-42] |
 | GameZone | 9 | Overall 9; Game Play 10, Graphics 9, Sound 8; reviewer Kemuel[^ref-35] |
 | Loaded Inc | 93/100 | Professional review score[^ref-17] |
 | CNET Gamecenter | 8/10 | Reviewed by Paul Schuytema[^ref-18] |
@@ -107,13 +108,13 @@ Ladder competition was fierce, and the community later developed individual play
 
 ### Modern Assessment
 
-Modern retrospective reviews have maintained the game's reputation as a classic. Metacritic shows an 8.7/10 user score based on 28 user ratings[^ref-15], while MobyGames shows a Moby Score of 8.1 and a critic average of 85% from 23 reviews[^ref-4]. As of October 2026, ModDB's community rates it 9.2/10 from 29 votes[^ref-10]. Long-term players continue to praise the game, with one 2021 review calling it "Still the best online multiplayer game, 23 years later..."[^ref-9].
+User scores remain high: Metacritic shows an 8.7/10 user score based on 29 user ratings[^ref-15], while MobyGames shows a Moby Score of 8.1 and a critic average of 85% from 23 reviews[^ref-4]. ModDB's community rates it 9.2/10 from 29 votes[^ref-10]. Long-term players continue to praise the game, with one 2021 review calling it "Still the best online multiplayer game, 23 years later..."[^ref-9].
 
 ## Development
 
 ### Release Dates
 
-Sources give different release dates for the game. MobyGames lists December 23, 1998 for both the United States and Canada[^ref-4], and a GameSpot news item posted December 23, 1998 lists "Starsiege Tribes from Sierra" among that day's new releases[^ref-31]. GameSpot's game page and Metacritic both give November 30, 1998[^ref-40][^ref-15]. Sierra's press release dated January 4, 1999 says the game "began shipping to stores" that day[^ref-30], and IGN's page lists January 4, 1999 as the initial release[^ref-32]. That release describes the game as "developed and published by Dynamix, Inc."[^ref-30], while GameSpot and Metacritic list Sierra On-Line as publisher[^ref-40][^ref-15]. In the same release, Tunnell said "more than 100 Tribes have formed"[^ref-30]. It also expected the game "to sell-in more than 250,000 copies" at an estimated street price of $42[^ref-30].
+Sources give different release dates for the game. MobyGames lists December 23, 1998 for both the United States and Canada[^ref-4], and a GameSpot news item posted December 23, 1998 lists "Starsiege Tribes from Sierra" among that day's new releases[^ref-31]. GameSpot's game page and Metacritic both give November 30, 1998[^ref-40][^ref-15]. Sierra's press release dated January 4, 1999 says the game "began shipping to stores" that day[^ref-30], and IGN's page lists January 4, 1999 as the initial release[^ref-32]. That release describes the game as "developed and published by Dynamix, Inc."[^ref-30], while GameSpot and Metacritic list Sierra On-Line as publisher[^ref-40][^ref-15]. The same release stated that "more than 100 Tribes have formed"[^ref-30]. It also expected the game "to sell-in more than 250,000 copies" at an estimated street price of $42[^ref-30].
 
 ### Origins
 
@@ -125,7 +126,7 @@ The game was built on Dynamix's Darkstar engine[^ref-27]. Voice acting was provi
 
 ### Technical Achievements
 
-Dynamix's announcement promised terrain stretching for miles, seamless movement between building interiors and exteriors, motion-capture animation, weather systems with snow, rain and fog, a built-in 3D mission editor, and software rendering with support for OpenGL and 3Dfx accelerator cards[^ref-20]. At launch the game was "3Dfx Glide or software 3D only", with OpenGL support still planned[^ref-22]. As Frohnmayer and Gift later described, the network code "support[ed] low-end modem connections and [was] designed to deal with low bandwidth, high latency, and intermittent packet loss"[^ref-28]. The game supported TCP/IP, IPX, modem-to-modem, and direct serial connections[^ref-20].
+Dynamix's announcement promised terrain stretching for miles, seamless movement between building interiors and exteriors, motion-capture animation, weather systems with snow, rain and fog, a built-in 3D mission editor, and software rendering with support for OpenGL and 3Dfx accelerator cards[^ref-20]. At launch the game was "3Dfx Glide or software 3D only", with OpenGL support still planned[^ref-22]. Frohnmayer and Gift later described network code that handled low-end modem connections and was designed "to deal with low bandwidth, high latency, and intermittent packet loss"[^ref-28]. The game supported TCP/IP, IPX, modem-to-modem, and direct serial connections[^ref-20].
 
 ## Legacy
 
@@ -172,7 +173,7 @@ Tribes offered several team-based, non-deathmatch modes that, as The Ringer note
 [^ref-7]: [Tribes Fandom Wiki](https://tribes.fandom.com/wiki/Starsiege:_Tribes) – skiing as an exploitation of the physics engine
 [^ref-8]: [Strategy Wiki](https://strategywiki.org/wiki/Starsiege:_Tribes) – platform information (Windows)
 [^ref-9]: [eBay Product Description](https://www.ebay.com/p/6488472) – 2021 user review
-[^ref-10]: [ModDB](https://www.moddb.com/games/tribes) – community rating: average 9.2 from 29 votes (checked October 29, 2026)
+[^ref-10]: [ModDB](https://www.moddb.com/games/tribes) – community rating: average 9.2 from 29 votes
 [^ref-11]: [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Starsiege:_Tribes) – minimum system requirements
 [^ref-12]: [Archived Computer and Video Games Guide](https://web.archive.org/web/20070121083557/http://www.computerandvideogames.com/article.php?id=69365) – undated CVG "PC Cheats" player's guide (archived 2007): armor roles, generators and base tips
 [^ref-14]: [MyAbandonware](https://www.myabandonware.com/game/starsiege-tribes-bhx) – reprinted Games Domain review
@@ -201,3 +202,4 @@ Tribes offered several team-based, non-deathmatch modes that, as The Ringer note
 [^ref-39]: [PlayT1.com](https://playt1.com/) – community site: daily pickup games organized through its Discord; "Tribes is 100% free"
 [^ref-40]: [GameSpot Game Page](https://www.gamespot.com/games/starsiege-tribes/) – first released Nov 30, 1998; publisher listed as Sierra On-Line
 [^ref-41]: [Next Generation, issue 51 (March 1999), p. 87](https://archive.org/details/NEXT_Generation_51) – Starsiege: Tribes review, 5 stars; quote on the page scan
+[^ref-42]: [Computer Gaming World Issue 177 (April 1999) – Jim Lynch, "Go Team!"](https://archive.org/details/Computer_Gaming_World_Issue_177) – Starsiege: Tribes review; pros "Gorgeous graphics; great gameplay", cons "No single-player practice mode; standard weapon mix"
