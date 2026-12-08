@@ -10,7 +10,7 @@ series: King's Quest
 engine: SCI2.1
 protagonist: Princess Rosella, Queen Valanice
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'King''s Quest VII: The Princeless Bride is the seventh King''s Quest
   game, designed by Roberta Williams and Lorelei Shannon. Released in November 1994,
   it adopted Disney-inspired cel animation and introduced two playable heroines, Queen
@@ -19,11 +19,11 @@ tags: [1990s, adventure, king-s-quest, roberta-williams, sci, sierra]
 ---
 # King's Quest VII: The Princeless Bride
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
-King's Quest VII: The Princeless Bride represents a dramatic stylistic departure for Sierra's flagship adventure series. Released in November 1994 (Sierra's press release of November 22 announced that shipping was beginning), the game adopted Disney-inspired cel animation that divided longtime fans while attempting to capture a broader family audience.[^ref-33][^ref-2] The subtitle is a pun on the novel and film *The Princess Bride*; as Hardcore Gaming 101 puts it, a secondary goal is "to maybe find a groom for Rosella along the way, as the title implies."[^ref-3]
+King's Quest VII: The Princeless Bride represents a dramatic stylistic departure for Sierra's flagship adventure series. Released in November 1994 (Sierra's press release of November 22 announced that shipping was beginning), the game adopted Disney-inspired cel animation that divided longtime fans while attempting to capture a broader family audience.[^ref-33][^ref-2] The press release listed it at $79.95 for Windows and Macintosh CD and promised "over 150 engagingly beautiful melodies and songs."[^ref-33] The subtitle is a pun on the novel and film *The Princess Bride*; as Hardcore Gaming 101 puts it, a secondary goal is "to maybe find a groom for Rosella along the way, as the title implies."[^ref-3]
 
 Designed by [[Roberta Williams]] and [[Lorelei Shannon]], the game was developed simultaneously with Williams' horror project [[1995 - Phantasmagoria|Phantasmagoria]], making this her most intensive period at Sierra.[^ref-4] The Only Solitaire retrospective describes her earlier Sierra experience as having "mainly consisted of writing hintbooks for King's Quest," plus some writing for The Dagger of Amon Ra.[^ref-5] In her own account she joined Sierra as a writer for its in-house magazine *InterAction*, then moved to the design team, where she "started out just writing dialog for various games, including Police Quest and Dagger of Amon Ra," before design work on [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]].[^ref-6] On King's Quest VII she co-designed the game with Williams. The King's Quest Omnipedia fan wiki quotes her, from what it describes as a short Facebook interview: "Roberta and I sat at her kitchen table and created the game together. We created the characters and puzzles together. I wrote the dialog."[^ref-4] In a 2011 interview she described the split differently: "Roberta did more of the puzzles than I did. I wrote most of the dialog. We created the story together."[^ref-6] Sierra's copy for the 1996 enhanced re-release recalled a "stirring soundtrack featuring over 100 original compositions."[^ref-7]
 
@@ -48,7 +48,7 @@ Queen Valanice of Daventry presses her daughter Rosella to find a prince to marr
 
 The two become separated, with Rosella transformed into a troll and deposited in the Vulcanix Underground, while Valanice finds herself stranded in a desert. Each must navigate their separate challenges while searching for the other.[^ref-8]
 
-As the story unfolds, both protagonists discover that the evil enchantress Malicia—sister of Etheria's Queen Titania—has been banished from the fairy realm and now plots its destruction using a cataclysmic volcanic eruption.[^ref-8] The real troll king, Otar Fenris III, has been secreted away by Malicia and held prisoner in Ooga Booga Land, with an impostor ruling in his place underground; the impostor is Prince Edgar (from King's Quest IV), whom Malicia had kidnapped and brainwashed.[^ref-8][^ref-14][^ref-13] The mother and daughter must reunite, defeat Malicia, and save the magical realm from annihilation.[^ref-1][^ref-8]
+As the story unfolds, both protagonists discover that the evil enchantress Malicia—sister of Etheria's Queen Titania—was banished from Etheria years ago[^ref-4] and now plots the realm's destruction using a cataclysmic volcanic eruption.[^ref-8] The real troll king, Otar Fenris III, has been secreted away by Malicia and held prisoner in Ooga Booga Land, with an impostor ruling in his place underground; the impostor is Edgar (from King's Quest IV),[^ref-8][^ref-14] who Gaming After 40 presumes was kidnapped and forced into service by Malicia.[^ref-13] The mother and daughter must reunite, defeat Malicia, and save the magical realm from annihilation.[^ref-1][^ref-8]
 
 ## Gameplay
 
@@ -85,14 +85,13 @@ The game received generally positive reviews, with critics praising the animatio
 |-------------|-------|----------|------|
 | Coming Soon Magazine | 92% | — | Dec 1994 |
 | Génération 4 | 63% | Thierry Falcoz | Jan 1995 |
-| MikroBitti | 92% (per Wikipedia) | — | — |
 | Computer Gaming World | 4/5 | Charles Ardai | Feb 1995 |
 | PC Zone | 93 | Teresa Maughan | Mar 1995 |
 | Next Generation | 4/5 stars | — | Mar 1995 |
 | Adventure Gamers | 3.5/5 stars | Josh Roberts | Sept 5, 2003 |
 | Jeuxvideo.com | 80% (16/20) | Knuckles42 | 2010 |
 
-[^ref-9][^ref-8][^ref-10][^ref-17][^ref-18][^ref-34][^ref-35][^ref-36]
+[^ref-9][^ref-10][^ref-17][^ref-18][^ref-34][^ref-35][^ref-36]
 
 PC Zone's March 1995 review, which carried a "PC Zone Classic" badge and a score of 93, called it "possibly one of the most impressive adventures I've ever had the good fortune to play" and closed on "A multimedia masterpiece."[^ref-34] Next Generation gave it four stars, writing that "it may be one of the most impressive in look and feel."[^ref-35] Génération 4 headed its January 1995 review "Dessin animé interactif" and scored it 63%, with sub-scores of 18 for graphics, 18 for sound, 17 for animation and 16 for lifespan, praising the quality of the animations and listing slowness under Windows among its drawbacks.[^ref-36]
 
@@ -108,8 +107,8 @@ French gaming site Jeuxvideo.com rated it 16/20 in their retrospective review, p
 
 **Aggregate Scores:**
 - **MobyGames:** 7.3/10 (Moby Score), 78% (24 critic reviews); players 3.5/5 (101 ratings)[^ref-1]
-- **Glitchwave:** 3.23/5.0 from 45 ratings (#95 for 1994, November 2026)[^ref-19]
-- **GOG.com:** 3.9/5 (79 reviews, October 2026)[^ref-20]
+- **Glitchwave:** 3.23/5.0 from 45 ratings (#95 for 1994)[^ref-19]
+- **GOG.com:** 3.9/5 (79 reviews)[^ref-20]
 
 ## Development
 
@@ -137,11 +136,10 @@ Producer Mark Seibert recalled the coordination challenges: "I recall going to w
 **Development Credits:**[^ref-1][^ref-2][^ref-4]
 - **Designers:** Roberta Williams, Lorelei Shannon
 - **Producer:** [[Mark Seibert]]
-- **Directors:** [[Andy Hoyos]] (MobyGames credit)[^ref-37]
+- **Directors:** [[Andy Hoyos]], Roberta Williams, Lorelei Shannon[^ref-4][^ref-37][^ref-38]
 - **Art Director:** [[Andy Hoyos]]
-- **Director of Animation:** Marc Hudgins
-- **Lead Programmers:** Oliver Brelsford, Tom DeSalvo
-- **Programmer:** Henry Yu
+- **Director of Animation:** Marc Hudgins[^ref-4]
+- **Lead Programmers:** Oliver Brelsford, Henry Yu (version 1 credits)[^ref-4]; MobyGames lists Oliver Brelsford and Tom DeSalvo under lead programming and Henry Yu under programming[^ref-38]
 - **Composers:** Jay Usher, Neal Grandstaff, Dan Kehler, Mark Seibert[^ref-21]
 - **Voice Director:** Lorelei Shannon
 - **Quality Assurance Lead:** Danny A. Woolard
@@ -160,6 +158,8 @@ The Disney-inspired intro features characters with only three fingers and a thum
 - **Colors:** 256
 - **Audio:** Roland Sound Canvas (best suited), General MIDI[^ref-21]
 - **Media:** CD-ROM only[^ref-4]
+- **Price (1994):** $79.95[^ref-33][^ref-9]
+- **Copy protection:** None[^ref-9]
 - **ScummVM Support:** Since version 2.0.0[^ref-24]
 
 **Minimum Requirements (1994):**[^ref-10][^ref-26]
@@ -204,7 +204,7 @@ Sources disagree on the release date (Sierra's Business Wire release dated Novem
 
 ### Technical Issues
 
-The original release was notoriously buggy due to a rushed Christmas deadline:[^ref-1][^ref-12][^ref-27]
+The original release was notoriously buggy due to a rushed Christmas deadline:[^ref-1][^ref-12][^ref-27] Computer Gaming World's reviewer noted that the game has no save-game feature and only saves the player's position in the story when quitting, and that his copy crashed several times with an internal error.[^ref-9]
 
 **Known Bugs (fixed in patches):**
 - Lockup when Rosella walks through forest
@@ -249,11 +249,11 @@ Voice direction by Lorelei Shannon.[^ref-14] The game features 22 voice actors p
 
 ### Sales and Commercial Impact
 
-Deals with computer manufacturers such as Compaq shipped King's Quest VII with many new multimedia computers to show off CD-ROM drives and sound cards; much like Cyan's Myst, this put the game in front of people who would not otherwise have found it.[^ref-21] According to Sierra On-Line, combined sales of the King's Quest series passed 3.8 million units by the end of March 1996; separately, PC Data reported in November 2000 that King's Quest VII's US sales alone had reached 300,000–400,000 units.[^ref-8]
+Deals with computer manufacturers such as Compaq shipped King's Quest VII with many new multimedia computers to show off CD-ROM drives and sound cards; much like Cyan's Myst, this put the game in front of people who would not otherwise have found it.[^ref-21] According to Sierra On-Line, combined sales of the King's Quest series passed 3.8 million units by the end of March 1996;[^ref-8] separately, a GameSpot feature on influential games, citing PC Data, said that from King's Quest IV on the series sold between 300,000 and 400,000 copies per game in the US.[^ref-39]
 
 ### Speedrunning
 
-The game maintains an active speedrunning community. The current world record for "All Chapters" is 48 minutes 27 seconds, set by AdmiralJay on July 8, 2022.[^ref-31] As of October 2026, speedrun.com lists 71 verified runs by 16 players across all categories.[^ref-31]
+The game maintains an active speedrunning community. The current world record for "All Chapters" is 48 minutes 27 seconds, set by AdmiralJay on July 8, 2022.[^ref-31] Speedrun.com lists 71 verified runs by 16 players across all categories.[^ref-31]
 
 ### Collections
 
@@ -268,7 +268,7 @@ The game has appeared in numerous compilations:[^ref-1]
 - **MacPack Counter-Attack** (1997)
 - **Multi Action** (1997)
 - **Value Soft Collection 5** (2000)
-- **King's Quest Collection** (2006) – on Steam, whose store page shows a September 1, 2006 release date while its data API shows July 23, 2009[^ref-32]
+- **King's Quest Collection** (2006) – on Steam, whose store page shows a September 1, 2006 release date while Steam's listing data gives July 23, 2009[^ref-32]
 - **King's Quest 7+8** (2010) – GOG.com[^ref-20]
 
 ### Critical Perspective
@@ -318,9 +318,9 @@ Roberta Williams addressed the mixed reception in an interview: "I never take an
 [^ref-15]: [Sierra Chest – King's Quest VII General](https://www.sierrachest.com/index.php?a=games&id=7&fld=general) – 32-bit SCI-32 interpreter, 640×480 SVGA, "smart" pointer
 [^ref-16]: [All The Tropes – King's Quest VII](https://allthetropes.org/wiki/King%27s_Quest_VII) – impossible to lose, firecracker CPU bug, tropes analysis
 [^ref-17]: [Jeuxvideo.com – King's Quest VII Review](http://www.jeuxvideo.com/articles/0001/00012191-king-s-quest-vii-the-princeless-bride-test.htm) – French retrospective review 16/20, "interactive cartoon" assessment
-[^ref-18]: [Adventure Gamers – King's Quest VII review (Wayback Machine copy)](https://web.archive.org/web/20120630123628/http://www.adventuregamers.com/articles/view/17624) – Josh Roberts, September 5, 2003; the review's star graphic shows 3.5 stars (the site's legend: "3.5 and 4.0 stars: A game of very high quality"); Wikipedia's review box lists 3/5
-[^ref-19]: [Glitchwave – King's Quest VII](https://glitchwave.com/game/kings-quest-vii-the-princeless-bride/) – 3.23/5.0 from 45 ratings, #95 for 1994, release date 23 November 1994 (November 2026)
-[^ref-20]: [GOG.com – King's Quest 7+8](https://www.gog.com/en/game/kings_quest_7_8) – 3.9/5 rating (79 reviews, October 2026)
+[^ref-18]: [Adventure Gamers – King's Quest VII review (Wayback Machine copy)](https://web.archive.org/web/20120630123628/http://www.adventuregamers.com/articles/view/17624) – Josh Roberts, September 5, 2003; 3.5-star rating
+[^ref-19]: [Glitchwave – King's Quest VII](https://glitchwave.com/game/kings-quest-vii-the-princeless-bride/) – 3.23/5.0 from 45 ratings, #95 for 1994, release date 23 November 1994
+[^ref-20]: [GOG.com – King's Quest 7+8](https://www.gog.com/en/game/kings_quest_7_8) – 3.9/5 rating (79 reviews)
 [^ref-21]: [Geocities – King's Quest VII Development History](http://www.geocities.ws/petter_holmberg/kq7dev.html) – detailed development timeline, animation studios, traditional hand-drawn techniques, 3D inventory innovation
 [^ref-22]: [IMDb – King's Quest VII full credits](https://www.imdb.com/title/tt0110267/fullcredits) – Animation Department (129), full production credits
 [^ref-23]: [Film Stories – Epic History of King's Quest](https://filmstories.co.uk/features/once-upon-a-time-the-epic-history-of-kings-quest/) – Mark Seibert interviews on crunch time, coordination with animation studios
@@ -331,10 +331,12 @@ Roberta Williams addressed the mixed reception in an interview: "I never take an
 [^ref-28]: [Sierra Help – Easter Eggs](https://sierrahelp.com/Misc/EasterEggs/KQEasterEggs.html) – hidden references, secrets
 [^ref-29]: [King's Quest Omnipedia – Easter Eggs](https://kingsquest.fandom.com/wiki/Easter_egg) – Two Guys Glasses, Gregor Samsa, Moose, Silence of the Lambs, Monty Python
 [^ref-30]: [The Digital Antiquarian – The Mortgaging of Sierra Online](https://www.filfre.net/2019/07/the-mortgaging-of-sierra-online/) – Sierra's financial pressures during multimedia era, corporate changes
-[^ref-31]: [Speedrun.com – King's Quest VII](https://www.speedrun.com/kings_quest_vii_the_princeless_bride) – All Chapters world record 48m 27s by AdmiralJay (2022-07-08); 71 verified runs by 16 players (October 2026)
-[^ref-32]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100/Kings_Quest_Collection/) – King's Quest Collection; store page "Release Date: Sep 1, 2006", Steam data API "Jul 23, 2009"
+[^ref-31]: [Speedrun.com – King's Quest VII](https://www.speedrun.com/kings_quest_vii_the_princeless_bride) – All Chapters world record 48m 27s by AdmiralJay (2022-07-08); 71 verified runs by 16 players
+[^ref-32]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100/Kings_Quest_Collection/) – King's Quest Collection; store page "Release Date: Sep 1, 2006"; Steam's listing data gives "Jul 23, 2009"
 [^ref-33]: [Business Wire via The Free Library – Sierra releases King's Quest VII (Wayback Machine copy)](https://web.archive.org/web/20160305031753/http://www.thefreelibrary.com/Sierra+releases+King%27s+Quest+VII%3B+best+selling+adventure+series+could...-a015890256) – Sierra press release dated Nov. 22, 1994: "announced today that it is beginning shipment"
 [^ref-34]: [PC Zone issue 24, March 1995 (archive.org scan), pp. 74–77](https://archive.org/details/PC_Zone_Issue_024_1995-03_Dennis_Publishing_GB/page/n73/mode/2up) – Teresa Maughan's CD-ROM review, "PC Zone Classic" badge, score 93
 [^ref-35]: [Next Generation issue 3, March 1995 (archive.org scan), pp. 92–93](https://archive.org/details/nextgen-issue-003) – unsigned capsule review, four stars
 [^ref-36]: [Génération 4 no. 73, January 1995 (archive.org scan), pp. 90–94](https://archive.org/details/generation4-magazine-073) – Thierry Falcoz's test, 63%, sub-scores 18/18/17/16
 [^ref-37]: [MobyGames – Andy Hoyos credit sheet (Wayback, December 2022)](https://web.archive.org/web/20221202035600/https://www.mobygames.com/developer/sheet/view/developerId,3683/) – King's Quest VII: "Directors" and "Art Director"
+[^ref-38]: [MobyGames – King's Quest VII credits](https://www.mobygames.com/game/135/roberta-williams-kings-quest-vii-the-princeless-bride/credits/) – Director: Andy Hoyos, Lorelei Shannon, Roberta Williams; Lead Programming: Oliver Brelsford, Tom DeSalvo
+[^ref-39]: [GameSpot – 15 Most Influential Games of All Time, King's Quest (Wayback Machine copy)](https://web.archive.org/web/20050525124359/http://gamespot.com/gamespot/features/pc/most_influential/p13.html) – "the series would go on to sell in the US between 300,000 and 400,000 copies per game in the US, according to PC Data"
