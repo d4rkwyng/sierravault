@@ -7,12 +7,12 @@ first_release: 1992
 last_release: 1999
 total_games: 16
 genre: "Sports Simulation"
-last_updated: "2026-11-12"
+last_updated: "2026-12-08"
 ---
 
 # Front Page Sports Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -33,15 +33,15 @@ The football line ended when *NFL Football Pro '99*, released in December 1998, 
 | 1995 | [[1995 - Front Page Sports - Football Pro '96\|Football Pro '96]] | Football | DOS[^ref-20] |
 | 1996 | [[1996 - Front Page Sports - Baseball Pro '96\|Baseball Pro '96]] | Baseball | Released June 30, 1996[^ref-6] |
 | 1996 | [[1996 - Front Page Sports - Football Pro '97\|Football Pro '97]] | Football | First FPS Football for Windows 95[^ref-4] |
-| 1996 | [[1996 - Front Page Sports - Trophy Bass 2\|Trophy Bass 2]] | Bass fishing | Windows, September 30, 1996 (GameSpot; MobyGames gives October 1996)[^ref-28][^ref-19][^ref-26] |
+| 1996 | [[1996 - Front Page Sports - Trophy Bass 2\|Trophy Bass 2]] | Bass fishing | Windows 3.1 and Windows 95, September 30, 1996 (GameSpot; MobyGames gives October 1996)[^ref-28][^ref-19][^ref-26] |
 | 1997 | [[1997 - Front Page Sports - Baseball Pro '98\|Baseball Pro '98]] | Baseball | Released May 31, 1997; last Baseball Pro[^ref-6] |
-| 1997 | [[1997 - Front Page Sports - Football Pro '98\|Football Pro '98]] | Football | Developed by Synergistic Software; Windows; shipped November 3, 1997[^ref-41][^ref-42] |
-| 1997 | [[1997 - Front Page Sports - Golf\|Golf]] | Golf | Headgate Studios; "Sierra's answer to Links"[^ref-7][^ref-27] |
+| 1997 | [[1997 - Front Page Sports - Football Pro '98\|Football Pro '98]] | Football | Developed by Synergistic Software; Windows 95; shipped November 3, 1997[^ref-41][^ref-42] |
+| 1997 | [[1997 - Front Page Sports - Golf\|Golf]] | Golf | Headgate Studios[^ref-27]; "Sierra's answer to Links"[^ref-7] |
 | 1997 | [[1997 - Front Page Sports Golf - Tour Course Add-On\|Golf – Add-on Courses]] | Golf expansion | Three separate add-on course disks: Coeur d'Alene, Black Diamond Ranch and Pasatiempo[^ref-43][^ref-44][^ref-45] |
-| 1997 | [[1997 - Front Page Sports - Ski Racing\|Ski Racing]] | Skiing | Windows[^ref-25] |
+| 1997 | [[1997 - Front Page Sports - Ski Racing\|Ski Racing]] | Skiing | Windows 95[^ref-25] |
 | 1997 | [[1997 - Front Page Sports - Trophy Rivers\|Trophy Rivers]] | River fishing | Flies, lures or bait; Windows and Windows 3.x[^ref-31][^ref-9] |
 | 1998 | [[CXL - Front Page Sports - Football Pro '99\|NFL Football Pro '99]] | Football | Released December 22, 1998; recalled January 21, 1999[^ref-18][^ref-32][^ref-4] |
-| 1999 | [[1999 - Front Page Sports - Ski Racing 99\|Ski Racing 99]] | Skiing | German edition (*DSF Ski '99: Extreme Edition*) of [[1998 - Sierra Sports Skiing 1999 Edition\|Sierra Sports: Skiing 1999 Edition]][^ref-8] |
+| 1999 | [[1999 - Front Page Sports - Ski Racing 99\|Ski Racing 99]] | Skiing | 1999 German Windows release, *DSF Ski '99: Extreme Edition*[^ref-8]; the game is documented under [[1998 - Sierra Sports Skiing 1999 Edition\|Sierra Sports: Skiing 1999 Edition]] |
 
 *NFL Football Pro 2000* was planned and cancelled after the '99 recall.[^ref-4]
 
@@ -64,7 +64,7 @@ Three entries: *Baseball '94* (DOS), *Baseball Pro '96* (June 30, 1996) and *Bas
 
 ### Golf (1997)
 
-*Front Page Sports: Golf*, developed by Headgate Studios, was "Sierra's answer to Links".[^ref-7][^ref-27] Gamecenter's Gordon Goble rated its graphics slightly below *Jack Nicklaus 4* and the *Links LS* games.[^ref-27] Three add-on course disks followed: Coeur d'Alene, Black Diamond Ranch and Pasatiempo.[^ref-43][^ref-44][^ref-45]
+*Front Page Sports: Golf*, developed by Headgate Studios, was "Sierra's answer to Links".[^ref-7] Gamecenter's Gordon Goble rated its graphics slightly below *Jack Nicklaus 4* and the *Links LS* games.[^ref-27] Three add-on course disks followed: Coeur d'Alene, Black Diamond Ranch and Pasatiempo.[^ref-43][^ref-44][^ref-45]
 
 ### Skiing (1997–1999)
 
@@ -110,7 +110,7 @@ The football games set the template the later entries followed: a play editor, d
 
 ## Playing Today
 
-No GOG or Steam listing as of November 11, 2026 for the original Dynamix and Synergistic titles. The only series-branded title on sale is Cyanide's unrelated 2014 *Front Page Sports Football* on Steam.[^ref-29] The originals were DOS and early Windows games.
+The original Dynamix and Synergistic titles are not sold on GOG or Steam. The only series-branded title on sale is Cyanide's unrelated 2014 *Front Page Sports Football* on Steam.[^ref-29] The originals were DOS and early Windows games.
 
 ## See Also
 
