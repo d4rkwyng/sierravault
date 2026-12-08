@@ -1,14 +1,14 @@
 ---
 title: "Cancelled Game Index"
 type: reference
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: "Every game in the SierraVault Cancelled folder, with what the sources say about when and why it ended, who led it (where known), and what is known to survive."
 tags: [reference, cancelled, never-released]
 ---
 
 # Cancelled Game Index
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -121,7 +121,7 @@ These are NOT cancelled but unreleased. Listed for completeness; see each page f
 ### [[TBD - Quest for Infamy - Roehm to Ruin]]
 
 - **Lead developer:** Infamous Quests
-- **Status:** Announced in March 2015 as a prequel to [[2014 - Quest for Infamy]].[^ref-31] It has not been released as of November 2026; its itch.io page still reads "Coming in 2023" with the status "In development".[^ref-42]
+- **Status:** Announced in March 2015 as a prequel to [[2014 - Quest for Infamy]].[^ref-31] It has not been released; its itch.io page still reads "Coming in 2023" with the status "In development".[^ref-42]
 
 ---
 
