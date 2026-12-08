@@ -10,7 +10,7 @@ series: Al Emmo
 engine: Adventure Game Studio
 protagonist: Al Emmo
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: Al Emmo and the Lost Dutchman's Mine is a point-and-click adventure game
   developed and published by Himalaya Studios, released in September 2006 for
   Windows, with later Linux and iOS versions.
@@ -18,7 +18,7 @@ tags: [2000s, adventure, al-emmo, sierra]
 ---
 # Al Emmo and the Lost Dutchman's Mine
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -55,7 +55,7 @@ Hardcore Gamer singled out its "new-age pop-culture references"[^ref-15], and th
 
 Al Emmo and the Lost Dutchman's Mine employs a classic Sierra-style point-and-click interface familiar to fans of vintage adventure games[^ref-4]. Right-clicking cycles through available actions including walk, talk, look, use, and access inventory[^ref-4]. At launch, Britney Brimhall said the studio hoped gamers "will once again feel the immense nostalgic feeling of loading a classic for the first time"[^ref-2].
 
-The game features fully lip-synced dialogue portraits[^ref-1] for over 24 interactive characters[^ref-22], a voiced narrator, and complex character animations[^ref-1]. Players can exit the game at any time using Ctrl+Q[^ref-4]. Unlike some modern adventures, the game does not highlight hotspots, requiring players to engage in some degree of pixel hunting to discover interactive elements—a deliberate throwback to classic adventure game design that some reviewers found challenging[^ref-13].
+The game features fully lip-synced dialogue portraits[^ref-1] for over 24 interactive characters[^ref-22], a voiced narrator, and complex character animations[^ref-1]. Players can exit the game at any time using Ctrl+Q[^ref-4]. Unlike some modern adventures, the original 2006 release does not highlight hotspots, requiring players to engage in some degree of pixel hunting to discover interactive elements—a deliberate throwback to classic adventure game design that some reviewers found challenging[^ref-13]. The 2013 version 4.0 update added a tooltip showing mouse-over hotspot names[^ref-7], though Capsule Computers' review of that edition still noted "no highlights on objects or transition points"[^ref-10].
 
 ### Structure and Progression
 
@@ -101,8 +101,8 @@ MobyGames lists 23 critic scores for the game, ranging from 100% (Adventurespiel
 - **Metacritic:** 77/100 (7 critic reviews)[^ref-18]
 - **MobyGames Critics:** 71% (23 ratings)[^ref-8]
 - **MobyGames Players:** 3.2/5 (14 ratings)[^ref-13]
-- **IMDB:** 7.2/10 (14 votes, as archived February 2026)[^ref-21]
-- **Steam:** Mixed (65% of 40 user reviews positive, as of November 2026)[^ref-6]
+- **IMDB:** 7.2/10 (14 votes)[^ref-21]
+- **Steam:** Mixed (65% of 40 user reviews positive)[^ref-6]
 
 ## Development
 
@@ -178,7 +178,7 @@ The Enhanced Edition replaced the original 3D pre-rendered cutscenes with new 2D
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Demo | July 3, 2006 | Windows | Initial demo release[^ref-26] |
+| Demo | July 2006 | Windows | Initial demo release[^ref-26] |
 | 1.0 | September 5, 2006 | Windows | Initial commercial release; the launch press release announcing shipping is dated September 6, 2006[^ref-37][^ref-36][^ref-2] |
 | 3.0 | 2010 | Windows | New high resolution graphics[^ref-3] |
 | 4.0 | November 26, 2013 | Windows | Enhanced Edition with new voice actors, 2D cutscenes, achievements, scoring system[^ref-7] |
@@ -255,7 +255,7 @@ Original cast as listed in MobyGames' Windows credits[^ref-32].
 
 Al Emmo was Himalaya Studios' first original commercial release[^ref-1]. Adventure Gamers' preview called it "polished and focused, which is more than can be said for a lot of games with much bigger budgets"[^ref-5].
 
-Distribution expanded over time from direct sales through the Himalaya store and Desura[^ref-7] to Steam in 2014[^ref-1][^ref-39], and the game appeared in the Indie Royale bundle (November 2013) and the Retro Groupee 2 bundle (January 2014)[^ref-34]. As of October 2026, the AGS game database listed 21,391 all-time downloads[^ref-9].
+Distribution expanded over time from direct sales through the Himalaya store and Desura[^ref-7] to Steam in 2014[^ref-1][^ref-39], and the game appeared in the Indie Royale bundle (November 2013) and the Retro Groupee 2 bundle (January 2014)[^ref-34]. The AGS game database lists more than 21,000 all-time downloads[^ref-9].
 
 ### Awards and Nominations
 
@@ -267,7 +267,7 @@ The game received recognition in the AGS Awards 2006:
 ### Collections
 
 The game was released in multiple editions:
-- **Standard Edition:** Original 2006 CD-ROM release[^ref-11]
+- **Standard Edition:** Original 2006 CD-ROM release[^ref-3]
 - **Collector's Edition:** Listed by MobyGames as a separate Windows release[^ref-8]
 - **Enhanced Edition:** 2013 remaster with significant improvements[^ref-7]
 - **German Edition:** Released as "Al Emmo: Das Wild West Adventure - Gold, Girls & Ganoven" by rondomedia and United Independent Entertainment GmbH[^ref-8]
@@ -336,7 +336,6 @@ The Enhanced Edition's 2013 release demonstrated the studio's willingness to res
 [^ref-8]: [MobyGames – Al Emmo and the Lost Dutchman's Mine](https://www.mobygames.com/game/25432/al-emmo-and-the-lost-dutchmans-mine/) – platforms and release dates, releases and editions, critic ratings
 [^ref-9]: [Adventure Game Studio – Game Database Entry](https://www.adventuregamestudio.co.uk/site/games/game/786-al-emmo-and-the-lost-dutchman-s-mine/) – AGS Panel rating, award nominations, download statistics
 [^ref-10]: [Capsule Computers – Review](https://www.capsulecomputers.com.au/2013/12/al-emmo-and-the-lost-dutchmans-mine-review/) – Enhanced Edition review, story pacing criticism, technical issues
-[^ref-11]: [Amazon Product Page](https://www.amazon.com/Al-Emmo-Lost-Dutchmans-Mine-Pc/dp/B016HIPF1C) – ESRB rating, media format, genre description
 [^ref-13]: [MobyGames – User Reviews](https://www.mobygames.com/game/25432/al-emmo-and-the-lost-dutchmans-mine/reviews/) – player ratings, voice acting criticism, interface issues
 [^ref-14]: [Steam Community – Al Emmo and the Lost Dutchman's Mine Global Achievements](https://steamcommunity.com/stats/296850/achievements) – all 20 achievements and their unlock conditions
 [^ref-15]: [Hardcore Gamer – Review](https://hardcoregamer.com/reviews/review-al-emmo-and-the-lost-dutchmans-mine/65195/) – writing quality, Larry Laffer comparison, achievement system
