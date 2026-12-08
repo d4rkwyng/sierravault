@@ -10,7 +10,7 @@ series: Police Quest
 engine: SCI1
 protagonist: Sonny Bonds
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Jan Hammer, Mark Seibert, Robert Atesalp]
 description: 'Police Quest III: The Kindred is a 1991 police procedural adventure
   game developed and published by Sierra On-Line, the third Police Quest game and
@@ -20,7 +20,7 @@ tags: [1990s, adventure, jane-jensen, police-quest, sci, sierra]
 ---
 # Police Quest III: The Kindred
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -89,7 +89,7 @@ The game's ending depends on player choices throughout, including seemingly mino
 
 ### Contemporary Reviews
 
-Police Quest III received mixed to positive reviews upon release, with critical assessment varying significantly between publications. Computer Gaming World's J.D. Lambright called it "the best of the series to date," praising its replayability: "every time one tries to do something differently, something new will pop up that the player did not see during the first experience"[^ref-6]. Games-X magazine awarded a perfect 5/5 score in November 1991, reviewed by Brian Sharp[^ref-14].
+Police Quest III received generally positive reviews upon release, though scores varied widely between publications[^ref-1][^ref-14]. Computer Gaming World's J.D. Lambright called it "the best of the series to date," praising its replayability: "every time one tries to do something differently, something new will pop up that the player did not see during the first experience"[^ref-6]. Games-X magazine awarded a perfect 5/5 score in November 1991, reviewed by Brian Sharp[^ref-14].
 
 French magazine Génération 4 gave the PC version 93% in November 1991, with reviewer Didier Latil[^ref-14]. Joystick magazine similarly awarded 90%, reviewed by Dany Boolauck in the same month[^ref-14]. Swedish publication Datormagazin gave the Amiga version a remarkable 95% in May 1992, reviewed by Göran Fröjdh[^ref-14].
 
@@ -106,9 +106,9 @@ Adventure Gamers similarly awarded 2 stars, stating that "The Kindred is simply 
 However, fan reception has remained warmer. User reviews on MobyGames include praise such as "This is my favorite PQ game, it combines my favorite part of PQ1 (the regular mundane cop stuff) with all of PQ2's detective stuff, adds great graphics, a great soundtrack, and a great story, and makes a nearly perfect game"[^ref-8]. Another user noted "PQ3 remains my favorite of the series. It combines the elements of both of the previous games"[^ref-8].
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 74% (25 ratings; as of November 2026)[^ref-8]
-- **MobyGames Players:** 3.7/5 (64 ratings; as of November 2026)[^ref-8]
-- **IMDb:** 7.7/10 (84 votes; as of Oct 2026)[^ref-16]
+- **MobyGames Critics:** 74% (25 ratings)[^ref-8]
+- **MobyGames Players:** 3.7/5 (64 ratings)[^ref-8]
+- **IMDb:** 7.7/10 (84 votes)[^ref-16]
 
 ## Development
 
@@ -168,6 +168,7 @@ The game supported multiple sound cards including AdLib, Roland MT-32/LAPC-1/CM-
 | 1.0 | October 1991 | DOS | Initial release[^ref-8] |
 | - | 1992 | Amiga | Published by Sierra On-Line[^ref-8] |
 | - | 1994 | Amiga | Kixx XL budget re-release (France, Germany, Italy, UK), published by U.S. Gold[^ref-8][^ref-21] |
+| - | January 18, 2011 | Windows | Digital re-release pre-packaged with DOSBox[^ref-7] |
 | 1.00 | March 14, 2019 | Windows | GOG Galaxy build (GOG v1)[^ref-24] |
 | 1.00 GOG v2 | February 19, 2026 | Windows | GOG Galaxy build (GOG v2); GOG changelog dated 20 February 2026 (ScummVM, Cloud Saves, optional EGA version)[^ref-24][^ref-32] |
 
@@ -276,7 +277,7 @@ However, the troubled development left lasting scars. The departure of Jim Walls
 [^ref-13]: [Adventure Gamers – Review](http://web.archive.org/web/20211119232837/https://adventuregamers.com/articles/view/18524) – retrospective analysis, development troubles, interface critique
 [^ref-14]: [Amiga Magazine Rack Reviews](http://amr.abime.net/review_39769) – compilation of contemporary magazine scores across platforms
 [^ref-15]: [Adventure Game Hotspot – Space Quest Historian Retrospective](https://adventuregamehotspot.com/feature/3765/police-quest-3-the-kindred-a-fair-balanced-retrospective) – harsh modern critique, rushed development assessment
-[^ref-16]: [IMDb – Police Quest III: The Kindred](https://www.imdb.com/title/tt0289398/) – user rating (7.7/10, 84 votes as of 28 October 2026)
+[^ref-16]: [IMDb – Police Quest III: The Kindred](https://www.imdb.com/title/tt0289398/) – user rating (7.7/10, 84 votes)
 [^ref-18]: [Steam Community – Walkthrough Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=832973270) – Jim Walls background, Sonny Bonds final appearance
 [^ref-19]: [TV Tropes – Police Quest 3](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/PoliceQuest3TheKindred) – easter eggs, memorable quotes, bugs, trivia
 [^ref-21]: [VGMdb – Audio Credits](https://vgmdb.net/release/29272) – 1994 Amiga (U.S. Gold) release: composer and sound credits, fan arrangement album
