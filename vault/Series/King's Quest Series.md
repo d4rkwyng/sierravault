@@ -7,12 +7,12 @@ first_release: 1984
 last_release: 2016
 total_games: 10
 genre: "Adventure"
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 ---
 
 # King's Quest Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -97,7 +97,7 @@ The series is remembered less for any single review than for what it set in moti
 |------|-------------------|
 | KQ1 | Defined the graphic adventure genre; World Video Game Hall of Fame, 2020[^ref-7][^ref-10] |
 | KQ4 | First in the series, and among the first games, to feature a female protagonist[^ref-4][^ref-2] |
-| KQ5 | Certified Platinum by the SPA (250,000 audited units) by February 1993; 300,000–400,000 US sales by November 2000[^ref-20][^ref-5] |
+| KQ5 | Certified Platinum by the SPA (250,000 audited units) by February 1993[^ref-20]; GameSpot, citing PC Data, put US sales of each King's Quest from the fourth game on at 300,000–400,000 copies[^ref-27] |
 | KQ6 | "Generally considered the best title in the series"; about 400,000 copies in its first week[^ref-6] |
 | KQ7 | High-resolution art "reminiscent of Disney and Don Bluth animated films"[^ref-16] |
 | KQ8 | Action-oriented departure that "underperformed commercially and critically"[^ref-2] |
@@ -192,7 +192,6 @@ The series maintains an active fan community decades after the original games:
 [^ref-2]: [Wikipedia - King's Quest](https://en.wikipedia.org/wiki/King%27s_Quest) – Series overview; "primarily responsible for building the reputation of Sierra"; 2.5M (1994), 3.8M (1996), 7M (1997) sales; KQ4 firsts; Mask of Eternity reception; Companion and novels
 [^ref-3]: [The Digital Antiquarian - The Unmaking and Remaking of Sierra On-Line](https://www.filfre.net/2013/07/the-unmaking-and-remaking-of-sierra-on-line/) – Jimmy Maher: IBM PCjr commission, AGI, Graham walking behind and in front of scenery
 [^ref-4]: [MobyGames - King's Quest IV](https://www.mobygames.com/game/129/kings-quest-iv-the-perils-of-rosella/) – "the first game in the series to have a female protagonist"
-[^ref-5]: [Wikipedia - King's Quest V](https://en.wikipedia.org/wiki/King%27s_Quest_V) – SPA-certified as selling more than 250,000 copies (CGW, February 1993); PC Data: 300,000–400,000 US units by November 2000
 [^ref-6]: [Wikipedia - King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) – "generally considered the best title in the series"; about 400,000 copies in the first week (Ken Williams); CGW: "Sierra's finest adventure to date"
 [^ref-7]: [Ars Technica - History of Graphic Adventures](https://arstechnica.com/gaming/2011/01/history-of-graphic-adventures/) – IBM's $700,000 offer; "the game that defined the genre"; AGI superseded in 1988
 [^ref-8]: [AGD Interactive](https://www.agdinteractive.com/) – AGDI's King's Quest remakes, including King's Quest III Redux (2011)
@@ -206,10 +205,11 @@ The series maintains an active fan community decades after the original games:
 [^ref-17]: [ScummVM - Compatibility](https://www.scummvm.org/compatibility/) – Lists agi:kq1–kq4, sci:kq4sci, sci:kq1sci, sci:kq5, sci:kq6, sci:kq7
 [^ref-18]: [Adventure Game Studio - King's Quest IV: The Perils of Rosella Retold](https://www.adventuregamestudio.co.uk/site/games/game/2533-king-s-quest-iv-the-perils-of-rosella-retold/) – "Retold by DrSlash"
 [^ref-19]: [Giant Bomb - The Silver Lining (archived May 17, 2025)](https://web.archive.org/web/20250517230147/https://www.giantbomb.com/the-silver-lining/3030-22124/) – Activision non-commercial licence; must make clear "it's not an official sequel"; Episodes 1-4 released 2010-2011
-[^ref-20]: [Computer Gaming World #103 (February 1993), p. 154, "Letters from Paradise: Platinum Plateau"](https://archive.org/details/Computer_Gaming_World_Issue_103/page/n153/mode/1up) – SPA Platinum = audited 250,000 units; "King's Quest III, King's Quest V and Battle Chess were the most recent certifications" (checked against page scan)
+[^ref-20]: [Computer Gaming World #103 (February 1993), p. 154, "Letters from Paradise: Platinum Plateau"](https://archive.org/details/Computer_Gaming_World_Issue_103/page/n153/mode/1up) – SPA Platinum = audited 250,000 units; "King's Quest III, King's Quest V and Battle Chess were the most recent certifications"
 [^ref-21]: [MobyGames - Crazy Nick's Software Picks: King Graham's Board Game Challenge](https://www.mobygames.com/game/20400/crazy-nicks-software-picks-king-grahams-board-game-challenge/) – 1992; Checkers and Backgammon played against King Graham; game 20400 listed in King's Quest series group 3
 [^ref-22]: [UHS - King's Quest: Mask of Eternity hints](https://www.uhs-hints.com/uhsweb/kq8.php) – Seven areas: Kingdom of Daventry, Dimension of Death, Swamp, Underground Realm of the Gnomes, Barren Region, Frozen Reaches, Realm of the Sun
 [^ref-23]: [SCI Wiki - Sierra SCI Release List](https://sciwiki.sierrahelp.com/index.php/Sierra_SCI_Release_List) – lists the King's Quest I SCI remake (interpreter S.old.010, demo dated 1990/09/19) under "SCI0.1" (SCI01); ScummVM's own source (engines/sci/engine/features.cpp) also treats KQ1 as an SCI_VERSION_01 game
 [^ref-24]: [Phoenix Online Studios blog - The Silver Lining Haunted Castle Experience available now, and Episode 5 coming in 2017 (Katie Hallahan, November 10, 2016)](https://www.postudios.com/blog/the-silver-lining-haunted-castle-experience-available-now-and-episode-5-coming-in-2017/) – final episode "will be releasing in 2017"
 [^ref-25]: [Phoenix Online Studios blog - The Silver Lining updates (Katie Hallahan, January 31, 2019)](https://www.postudios.com/blog/the-silver-lining-updates/) – "No, this isn't a release date announcement. It's a progress report!"
 [^ref-26]: [Adventure Game Studio - King's Quest IV Retold VGA Talkie](https://www.adventuregamestudio.co.uk/play/game/2907-king-s-quest-iv-retold-vga-talkie-/) – released 29 November 2025; developer Magic Quest Entertainment
+[^ref-27]: [GameSpot – 15 Most Influential Games of All Time: King's Quest (Wayback)](https://web.archive.org/web/20050525124359/http://gamespot.com/gamespot/features/pc/most_influential/p13.html) – "From the fourth game, the series would go on to sell in the US between 300,000 and 400,000 copies per game in the US, according to PC Data."
