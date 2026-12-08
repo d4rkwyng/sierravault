@@ -6,11 +6,11 @@ defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 notable_games: ["King's Quest", "Space Quest", "Leisure Suit Larry"]
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-08"
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -36,7 +36,7 @@ Ken Williams asked Al Lowe to write a modern version of Chuck Benton's 1981 Soft
 
 ### Technological Innovation and Expansion
 
-In 1988 the Sierra Creative Interpreter (SCI) replaced AGI, starting with King's Quest IV. That game was released under both engines.[^ref-9] According to Gale, Sierra developed SCI "to allow artists and musicians to contribute without being mired in programming details."[^ref-7] Sierra went public in October 1988.[^ref-50] Wikipedia's Sierra Entertainment article calls King's Quest V (1990) Sierra's first game to sell more than 500,000 copies, but gives no source for the figure; the Software Publishers Association certified it at over 250,000 units by early 1993.[^ref-9]
+In 1988 the Sierra Creative Interpreter (SCI) replaced AGI, starting with King's Quest IV. That game was released under both engines.[^ref-9] According to Gale, Sierra developed SCI "to allow artists and musicians to contribute without being mired in programming details."[^ref-7] Sierra went public in October 1988, according to its own Sierra News Magazine;[^ref-50] Gale and Wikipedia date the IPO to 1989.[^ref-7][^ref-9] Wikipedia's Sierra Entertainment article calls King's Quest V (1990) Sierra's first game to sell more than 500,000 copies, but gives no source for the figure; the Software Publishers Association certified it at over 250,000 units by early 1993.[^ref-9]
 
 Sierra grew by acquisition. On March 27, 1990, Sierra announced its intent to acquire Dynamix of Eugene, Oregon,[^ref-50] a flight-simulation specialist founded in 1984 by Jeff Tunnell and Damon Slye.[^ref-7] On July 6, 1992, it acquired the educational developer Bright Star Technology for an initial $1,000,000 plus $87,000 in transaction costs.[^ref-7][^ref-62] In August 1993 Sierra began moving its corporate headquarters to Bellevue, near Seattle; the move ran into 1994, and game development stayed in the Oakhurst area.[^ref-58][^ref-59][^ref-60] Gale says Ken Williams found it hard to convince senior executives to move to rural Oakhurst. On October 29, 1993, Sierra bought the Paris-based Coktel Vision for an initial price of about $5,332,000.[^ref-7][^ref-61] In 1995 it bought Impressions Software, Papyrus Design Group and SubLogic, along with several home-productivity developers.[^ref-7] Sierra merged with Impressions' parent, Software Inspiration Ltd., on June 20, 1995, in exchange for 730,352 shares of Sierra stock, and with Papyrus on November 30, 1995, for 1,169,404 shares.[^ref-61]
 
@@ -56,7 +56,7 @@ Scott Murphy, a Space Quest designer, coined the name "Chainsaw Monday".[^ref-39
 
 ### Final Years
 
-Sierra kept publishing other studios' games, including Relic Entertainment's Homeworld in September 1999.[^ref-9] Havas became Vivendi Universal Publishing after the 2000 Vivendi–Seagram merger. Gale dates the rename to early 2001.[^ref-9][^ref-7] In August 2001 Sierra closed its Dynamix studio in Eugene, Oregon, with layoffs of 97 Dynamix employees.[^ref-64] Wikipedia separately reports layoffs of 148 employees at the company headquarters in Bellevue as part of the same August 2001 reorganization.[^ref-9] On February 19, 2002, Sierra On-Line announced its name change to Sierra Entertainment.[^ref-9] In May 2004 Vivendi shut Impressions and Papyrus.[^ref-67] By June 2004 it had closed the Bellevue office, and in August 2004 Sierra was formally disestablished as a company and re-formed as a division.[^ref-9]
+Sierra kept publishing other studios' games, including Relic Entertainment's Homeworld in September 1999.[^ref-9] Havas became Vivendi Universal Publishing after the 2000 Vivendi–Seagram merger. Gale dates the rename to early 2001.[^ref-9][^ref-7] In August 2001[^ref-9] Sierra closed its Dynamix studio in Eugene, Oregon, with layoffs of 97 Dynamix employees.[^ref-64] Wikipedia separately reports layoffs of 148 employees at the company headquarters in Bellevue as part of the same August 2001 reorganization.[^ref-9] On February 19, 2002, Sierra On-Line announced its name change to Sierra Entertainment.[^ref-9] In May 2004 Vivendi shut Impressions and Papyrus.[^ref-67] By June 2004 it had closed the Bellevue office, and in August 2004 Sierra was formally disestablished as a company and re-formed as a division.[^ref-9]
 
 Vivendi Games merged with Activision to form Activision Blizzard on July 9, 2008.[^ref-51] Sierra was shut down later that year.[^ref-9]
 
@@ -107,7 +107,7 @@ Mark Crowe and Scott Murphy created Space Quest, six comic science-fiction adven
 
 ### Phantasmagoria (1995)
 
-Roberta Williams' live-action horror adventure was "by far the largest project ever undertaken by Sierra."[^ref-9] Retailers declined to stock it, and religious organizations and politicians condemned it. Wikipedia credits it as Sierra's first game to sell more than a million copies,[^ref-42] a figure not borne out by Sierra's own 10-K (more than 600,000 by March 1996).
+Roberta Williams' live-action horror adventure was "by far the largest project ever undertaken by Sierra."[^ref-9] Retailers declined to stock it, and religious organizations and politicians condemned it. Wikipedia credits it as Sierra's first game to sell more than a million copies,[^ref-42] and Roberta Williams later recalled that it "sold more than a million copies in less than a year";[^ref-68] Sierra's own 10-K reported "more than 600,000 copies" sold by March 1996.[^ref-61]
 
 ### Leisure Suit Larry Series (1987-1996)
 
@@ -115,9 +115,9 @@ Al Lowe created Leisure Suit Larry, which draws on Chuck Benton's text adventure
 
 ## Key People
 
-Ken Williams was Sierra's chairman and CEO from 1979 until the July 1996 sale to CUC International, and stayed on to guide its strategic direction until November 1997.[^ref-54][^ref-55][^ref-43] He approached games as tool-building, including engines, and said: "I was an unusual CEO, in that I had the engineering skills to be able to hold the respect of the engineers who worked for Sierra".[^ref-1] Roberta Williams designed Mystery House, the King's Quest series and Phantasmagoria.[^ref-7][^ref-45][^ref-42] Michael Brochu, hired as chief financial officer in 1994, became president and chief operating officer in October 1995.[^ref-54]
+[[Ken Williams]] was Sierra's chairman and CEO from 1979 until the July 1996 sale to CUC International, and stayed on to guide its strategic direction until November 1997.[^ref-54][^ref-55][^ref-43] He approached games as tool-building, including engines, and said: "I was an unusual CEO, in that I had the engineering skills to be able to hold the respect of the engineers who worked for Sierra".[^ref-1] [[Roberta Williams]] designed Mystery House, the King's Quest series and Phantasmagoria.[^ref-7][^ref-45][^ref-42] Michael Brochu, hired as chief financial officer in 1994, became president and chief operating officer in October 1995.[^ref-54]
 
-Other key figures included Al Lowe, creator of Leisure Suit Larry;[^ref-47] Jim Walls, designer of the first three Police Quest games;[^ref-49] Corey and Lori Ann Cole, creators of Quest for Glory;[^ref-48] Jane Jensen, who worked with Roberta Williams on King's Quest VI's story and then created Gabriel Knight;[^ref-3] and Mark Crowe and Scott Murphy, the "Two Guys from Andromeda" behind Space Quest.[^ref-44]
+Other key figures included [[Al Lowe]], creator of Leisure Suit Larry;[^ref-47] [[Jim Walls]], designer of the first three Police Quest games;[^ref-49] [[Corey Cole|Corey]] and [[Lori Ann Cole]], creators of Quest for Glory;[^ref-48] [[Jane Jensen]], who worked with Roberta Williams on King's Quest VI's story and then created Gabriel Knight;[^ref-3] and [[Mark Crowe]] and [[Scott Murphy]], the "Two Guys from Andromeda" behind Space Quest.[^ref-44]
 
 ## Legacy
 
@@ -274,3 +274,4 @@ The Digital Antiquarian notes that after 1999, "surprisingly few of the prominen
 [^ref-65]: [Guinness World Records - Best-selling videogame sleeper hit](https://www.guinnessworldrecords.com/world-records/88873-best-selling-videogame-sleeper-hit) — "sold just 2,000 copies in the first month ... over the first year, went onto sell 250,000 copies"
 [^ref-66]: [Al Lowe - Biography](https://allowe.com/al/bio1.html) — Leisure Suit Larry "spawned a new computer gaming genre of 'adult' titles"
 [^ref-67]: [CNN/Money - Vivendi cuts 40 percent of U.S. gaming workforce (Wayback, June 21, 2004)](https://web.archive.org/web/20050306231307/http://money.cnn.com/2004/06/21/technology/vugames/index.htm) — "The job cuts follow the May shutdown of a pair of longtime development studios. Papyrus Studios ... and Impressions Games ... were closed last month"
+[^ref-68]: [Adventure Classic Gaming – Interview with Roberta Williams (July 2006, Wayback)](https://web.archive.org/web/20130310053850/http://www.adventureclassicgaming.com/index.php/site/interviews/198/) — Phantasmagoria "sold more than a million copies in less than a year"
