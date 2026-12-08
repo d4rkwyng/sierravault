@@ -97,9 +97,9 @@ The series is remembered less for any single review than for what it set in moti
 |------|-------------------|
 | KQ1 | Defined the graphic adventure genre; World Video Game Hall of Fame, 2020[^ref-7][^ref-10] |
 | KQ4 | First in the series, and among the first games, to feature a female protagonist[^ref-4][^ref-2] |
-| KQ5 | Certified Platinum by the SPA (250,000 audited units) by February 1993[^ref-20]; GameSpot, citing PC Data, put US sales of each King's Quest from the fourth game on at 300,000–400,000 copies[^ref-27] |
-| KQ6 | "Generally considered the best title in the series"; about 400,000 copies in its first week[^ref-6] |
-| KQ7 | High-resolution art "reminiscent of Disney and Don Bluth animated films"[^ref-16] |
+| KQ5 | Certified Platinum by the SPA (250,000 audited units) by February 1993[^ref-20]; GameSpot, citing PC Data, said the series sold 300,000–400,000 US copies per game from the fourth game on, while *Mask of Eternity* "sold only a fraction of this number"[^ref-27] |
+| KQ6 | "Usually regarded as the finest game in the series" (Barton and Loguidice, 2012); about 400,000 copies in its first week[^ref-6] |
+| KQ7 | Graphics and animation praised as "reminiscent of Disney films"; the art style drew on Walt Disney and Don Bluth animated films[^ref-16] |
 | KQ8 | Action-oriented departure that "underperformed commercially and critically"[^ref-2] |
 | KQ 2015 | Mostly positive chapter reviews (Chapter I: Metacritic 82/100 on PC), with Chapters II and IV mixed[^ref-13] |
 
@@ -192,7 +192,7 @@ The series maintains an active fan community decades after the original games:
 [^ref-2]: [Wikipedia - King's Quest](https://en.wikipedia.org/wiki/King%27s_Quest) – Series overview; "primarily responsible for building the reputation of Sierra"; 2.5M (1994), 3.8M (1996), 7M (1997) sales; KQ4 firsts; Mask of Eternity reception; Companion and novels
 [^ref-3]: [The Digital Antiquarian - The Unmaking and Remaking of Sierra On-Line](https://www.filfre.net/2013/07/the-unmaking-and-remaking-of-sierra-on-line/) – Jimmy Maher: IBM PCjr commission, AGI, Graham walking behind and in front of scenery
 [^ref-4]: [MobyGames - King's Quest IV](https://www.mobygames.com/game/129/kings-quest-iv-the-perils-of-rosella/) – "the first game in the series to have a female protagonist"
-[^ref-6]: [Wikipedia - King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) – "generally considered the best title in the series"; about 400,000 copies in the first week (Ken Williams); CGW: "Sierra's finest adventure to date"
+[^ref-6]: [Wikipedia - King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) – Barton and Loguidice (2012): "usually regarded as the finest game in the series"; about 400,000 copies in the first week (Ken Williams)
 [^ref-7]: [Ars Technica - History of Graphic Adventures](https://arstechnica.com/gaming/2011/01/history-of-graphic-adventures/) – IBM's $700,000 offer; "the game that defined the genre"; AGI superseded in 1988
 [^ref-8]: [AGD Interactive](https://www.agdinteractive.com/) – AGDI's King's Quest remakes, including King's Quest III Redux (2011)
 [^ref-9]: [Phoenix Online Studios - The Silver Lining](https://www.postudios.com/company/games/thesilverlining/) – "their King's Quest fangame"; first four episodes free
@@ -201,7 +201,7 @@ The series maintains an active fan community decades after the original games:
 [^ref-13]: [Wikipedia - King's Quest (2015 video game)](https://en.wikipedia.org/wiki/King%27s_Quest_(2015_video_game)) – Developer The Odd Gentlemen; engine Unreal Engine 3; per-chapter Metacritic scores
 [^ref-14]: [Wikipedia - King's Quest: Mask of Eternity](https://en.wikipedia.org/wiki/King%27s_Quest:_Mask_of_Eternity) – Windows-only; engine built "from an earlier version of 3Space"
 [^ref-15]: [Wikipedia - Sierra Creative Interpreter](https://en.wikipedia.org/wiki/Sierra_Creative_Interpreter) – SCI introduced 1988 with KQ4; SCI0 320×200 16-colour EGA; SCI1 (KQ5, 1990) 256-colour VGA and icon interface
-[^ref-16]: [Wikipedia - King's Quest VII](https://en.wikipedia.org/wiki/King%27s_Quest_VII) – High-resolution SVGA graphics "reminiscent of Disney and Don Bluth animated films"
+[^ref-16]: [Wikipedia - King's Quest VII](https://en.wikipedia.org/wiki/King%27s_Quest_VII) – critics praised the graphics and animation "as reminiscent of Disney films"; art style "inspired by animated films by Walt Disney Pictures and Don Bluth"
 [^ref-17]: [ScummVM - Compatibility](https://www.scummvm.org/compatibility/) – Lists agi:kq1–kq4, sci:kq4sci, sci:kq1sci, sci:kq5, sci:kq6, sci:kq7
 [^ref-18]: [Adventure Game Studio - King's Quest IV: The Perils of Rosella Retold](https://www.adventuregamestudio.co.uk/site/games/game/2533-king-s-quest-iv-the-perils-of-rosella-retold/) – "Retold by DrSlash"
 [^ref-19]: [Giant Bomb - The Silver Lining (archived May 17, 2025)](https://web.archive.org/web/20250517230147/https://www.giantbomb.com/the-silver-lining/3030-22124/) – Activision non-commercial licence; must make clear "it's not an official sequel"; Episodes 1-4 released 2010-2011
@@ -212,4 +212,4 @@ The series maintains an active fan community decades after the original games:
 [^ref-24]: [Phoenix Online Studios blog - The Silver Lining Haunted Castle Experience available now, and Episode 5 coming in 2017 (Katie Hallahan, November 10, 2016)](https://www.postudios.com/blog/the-silver-lining-haunted-castle-experience-available-now-and-episode-5-coming-in-2017/) – final episode "will be releasing in 2017"
 [^ref-25]: [Phoenix Online Studios blog - The Silver Lining updates (Katie Hallahan, January 31, 2019)](https://www.postudios.com/blog/the-silver-lining-updates/) – "No, this isn't a release date announcement. It's a progress report!"
 [^ref-26]: [Adventure Game Studio - King's Quest IV Retold VGA Talkie](https://www.adventuregamestudio.co.uk/play/game/2907-king-s-quest-iv-retold-vga-talkie-/) – released 29 November 2025; developer Magic Quest Entertainment
-[^ref-27]: [GameSpot – 15 Most Influential Games of All Time: King's Quest (Wayback)](https://web.archive.org/web/20050525124359/http://gamespot.com/gamespot/features/pc/most_influential/p13.html) – "From the fourth game, the series would go on to sell in the US between 300,000 and 400,000 copies per game in the US, according to PC Data."
+[^ref-27]: [GameSpot – 15 Most Influential Games of All Time: King's Quest (Wayback)](https://web.archive.org/web/20050525124359/http://gamespot.com/gamespot/features/pc/most_influential/p13.html) – "From the fourth game, the series would go on to sell in the US between 300,000 and 400,000 copies per game in the US, according to PC Data."; Mask of Eternity "sold only a fraction of this number"
