@@ -10,7 +10,7 @@ series: SWAT
 engine: OKRE
 protagonist: Mathias Kincaid
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Nick Arundel]
 description: 'SWAT: Global Strike Team is a tactical first-person shooter developed
   by Argonaut Games and published by Sierra Entertainment, released in October 2003
@@ -19,11 +19,11 @@ tags: [2000s, shooter, sierra, swat]
 ---
 # SWAT: Global Strike Team
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
-SWAT: Global Strike Team is a tactical first-person shooter developed by Argonaut Games and published by Sierra Entertainment, released in October 2003 for PlayStation 2 and Xbox.[^ref-1] Argonaut's Matt Godbolt described it as "the first console SWAT game" in Sierra's long-running franchise, which originated as an offshoot of the Police Quest adventure game series.[^ref-8] Combining tactical squad-based elements from SWAT 3 with the accessible arcade action of the Virtua Cop series, the game was designed to bring the franchise to a broader console audience.[^ref-3]
+SWAT: Global Strike Team is a tactical first-person shooter developed by Argonaut Games and published by Sierra Entertainment, released in October 2003 for PlayStation 2 and Xbox.[^ref-1] Argonaut's Matt Godbolt described it as "the first console SWAT game" in Sierra's long-running franchise, which originated as an offshoot of the Police Quest adventure game series.[^ref-8][^ref-1] Combining tactical squad-based elements from SWAT 3 with the accessible arcade action of the Virtua Cop series, the game was designed to bring the franchise to a broader console audience.[^ref-3]
 
 Set in the near-future year of 2008,[^ref-2][^ref-13] players assume the role of Mathias Kincaid, a former U.S. Army Delta Force member who leads an international peacekeeping police force tasked with combating global terrorism.[^ref-4] The game features 21 single-player missions and 10 multiplayer cooperative missions, offering players the ability to command a two-person squad through exotic locations while battling terrorists.[^ref-1] A notable feature was the integration of voice recognition technology: with a USB headset, players could bark commands at both teammates and enemies.[^ref-5] On Xbox, voice command was intended to take advantage of the Xbox Live Communicator microphone.[^ref-1]
 
@@ -71,7 +71,7 @@ Progression allows players to upgrade their weapons throughout the campaign, wit
 
 ### Puzzles and Mechanics
 
-The gameplay combines tactical elements with arcade shooter sensibilities. Unlike more simulation-focused tactical shooters, SWAT: Global Strike Team offers several accessibility features including infinite ammunition and a more forgiving approach to combat.[^ref-18] Edge Magazine noted "there are neat touches: you've got infinite ammo, brilliantly, and inhaling gas leaves you with a temporary cough that ruins your aim."[^ref-6]
+The gameplay combines tactical elements with arcade shooter sensibilities. Unlike more simulation-focused tactical shooters, SWAT: Global Strike Team offers several accessibility features including infinite ammunition and a more forgiving approach to combat.[^ref-18] Edge (issue 131, December 2003, 6/10) noted "there are neat touches: you've got infinite ammo, brilliantly, and inhaling gas leaves you with a temporary cough that ruins your aim".[^ref-45][^ref-1]
 
 Players must balance lethal and non-lethal approaches, as the game requires shouting for suspects to surrender before engaging them with lethal force.[^ref-19] GamePro's Air Hendrix observed that "you can't hose down a room without first shouting for the bad guys to surrender, and you actually have to capture and arrest some of them alive."[^ref-19] The game features a health system with five bars and no medipack system, though mid-level cut-scenes sometimes inexplicably restore full health.[^ref-18]
 
@@ -89,7 +89,7 @@ Other notable reviews included PSM Magazine at 80/100, praising the replayabilit
 
 ### Modern Assessment
 
-The game has maintained a modest reputation among tactical shooter fans, though it never achieved the lasting recognition of competitors like Rainbow Six or SOCOM. On IMDb, the game held a 7.3/10 user rating from 57 votes as of October 2026.[^ref-10] The game has developed a small cult following, with GOG.com users sharing nostalgic memories: "One of my all time favourite games. Also one of the absolute first games where I developed any interest in doing more than the bare minimum of playing the game on easy and calling it done."[^ref-3]
+The game has maintained a modest reputation among tactical shooter fans, though it never achieved the lasting recognition of competitors like Rainbow Six or SOCOM. On IMDb, the game has a 7.3/10 user rating from 57 votes.[^ref-10] The game has developed a small cult following, with GOG.com users sharing nostalgic memories: "One of my all time favourite games. Also one of the absolute first games where I developed any interest in doing more than the bare minimum of playing the game on easy and calling it done."[^ref-3]
 
 **Aggregate Scores:**
 - **Metacritic (PS2):** 69/100 (21 critics)[^ref-41]
@@ -98,7 +98,7 @@ The game has maintained a modest reputation among tactical shooter fans, though 
 - **IGN:** 6.6/10[^ref-43]
 - **Famitsu:** 28/40 (7/7/7/7)[^ref-24]
 - **MobyGames:** 71%[^ref-7]
-- **IMDb:** 7.3/10 (57 votes, October 2026)[^ref-10]
+- **IMDb:** 7.3/10 (57 votes)[^ref-10]
 - **GameFAQs User Rating (PS2):** "Great" (34 ratings)[^ref-4]
 - **GameFAQs User Rating (Xbox):** "Fair" (18 ratings)[^ref-25]
 
@@ -132,6 +132,9 @@ The project was developed exclusively for PlayStation 2 and Xbox, with TweakTown
 - **Artist:** Jean-François Vanelle[^ref-1]
 - **Composer:** Nick Arundel[^ref-37]
 - **Head of Music:** Justin Scharvona[^ref-37]
+- **Associate Producer:** Nathan Burlow; **Executive Producer:** Leon Walters[^ref-46]
+- **Sierra:** Jeff Buccellato (Senior Producer), Eric Hayashi (Executive Producer)[^ref-46]
+- **Audio:** Richard Griffiths (Audio Engineer), Chris Sweetman (Sound Design); casting, direction and voice-over by Audio Godz and Lani Minella[^ref-46]
 - **Kleaners co-originators:** Sefton Hill, Dave Taylor, Matt Godbolt[^ref-8]
 
 ### Technical Achievements
@@ -209,7 +212,7 @@ By November 2023, the Insignia project, an unofficial replacement service for th
 
 ### Fan Projects
 
-The game has a small but dedicated community of fans who have preserved its online functionality through the Insignia project. Pure Xbox expressed hope that "Microsoft finds a way to partner with the Insignia team to bring these games back online in an official capacity for original Xbox owners."[^ref-35] User-created FAQs and walkthroughs remain available on GameFAQs, with the most comprehensive guide authored by PSC_Patterson and last updated in January 2006.[^ref-36]
+The game has a small but dedicated community of fans who have preserved its online functionality through the Insignia project. Pure Xbox expressed hope that "Microsoft finds a way to partner with the Insignia team to bring these games back online in an official capacity for original Xbox owners."[^ref-35] User-created FAQs and walkthroughs remain available on GameFAQs, including a guide by PSC_Patterson last updated in January 2006.[^ref-36]
 
 ### Related Publications
 
@@ -251,7 +254,7 @@ The Armchair Empire review encapsulated the game's mixed legacy: "If you are a t
 [^ref-7]: [MobyGames – SWAT: Global Strike Team](https://www.mobygames.com/game/40822/swat-global-strike-team/) – designers, technical specs, trivia, ratings
 [^ref-8]: [Xania.org – Developing SWAT GST Introduction](https://xania.org/201002/developing-swat-gst-introduction) – development history, engine details, Matt Godbolt quotes
 [^ref-12]: [Police Quest Fandom Wiki](https://policequest.fandom.com/wiki/SWAT:_Global_Strike_Team) – story background, character descriptions
-[^ref-10]: [IMDb – SWAT: Global Strike Team](https://www.imdb.com/title/tt0391436/) – voice cast, storyline, user rating (7.3/10, 57 votes, checked October 2026)
+[^ref-10]: [IMDb – SWAT: Global Strike Team](https://www.imdb.com/title/tt0391436/) – voice cast, storyline, user rating (7.3/10, 57 votes)
 [^ref-11]: [GameFAQs Walkthrough](https://gamefaqs.gamespot.com/ps2/589697-swat-global-strike-team/faqs/32304) – story summary
 [^ref-13]: [GameSpy – SWAT: Global Strike Team Review](http://ps2.gamespy.com/playstation-2/swat-global-strike-team/497660p1.html) – plot details, voice recognition commentary
 [^ref-15]: [Game Informer Review (Archived)](https://web.archive.org/web/20080126110749/http://www.gameinformer.com/NR/exeres/A95A315A-148A-453F-96B1-82AC6A40C7BE.htm) – review score, critical commentary
@@ -279,3 +282,5 @@ The Armchair Empire review encapsulated the game's mixed legacy: "If you are a t
 [^ref-42]: [MobyGames – SWAT: Global Strike Team PS2 credits (Wayback, Jan 2024)](https://web.archive.org/web/20240112193547/https://www.mobygames.com/game/40822/swat-global-strike-team/credits/ps2/) – "Co-op / Multiplayer Design Lorne Campbell"; "Original Concept Sefton Hill Paul Crocker"
 [^ref-43]: [IGN – SWAT: Global Strike Team review](https://www.ign.com/articles/2003/10/28/swat-global-strike-team) – Aaron Boulding, 6.6/10; "a bit of a twist on the old squad-based tactical shooter genre"
 [^ref-44]: [Xania.org – SWAT: the last few bits](https://xania.org/201004/swat-final-part) – Matt Godbolt, 16 April 2010: voice recognition middleware (ScanSoft GSAPI on PS2, Fonix Speech on Xbox); closing remarks
+[^ref-45]: [Metacritic – SWAT: Global Strike Team (Xbox) critic reviews (Wayback, 2017)](http://web.archive.org/web/20170702213208/http://www.metacritic.com:80/game/xbox/swat-global-strike-team/critic-reviews) – Edge Magazine 60: "There are neat touches…"
+[^ref-46]: [MobyGames – SWAT: Global Strike Team credits (PS2)](https://www.mobygames.com/game/40822/swat-global-strike-team/credits/ps2/) – Associate/Executive Producers, Sierra producers, audio and voice credits
