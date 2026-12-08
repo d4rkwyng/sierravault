@@ -10,20 +10,20 @@ series: Space Quest
 engine: SCI1.1
 protagonist: Roger Wilco
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'Space Quest V: Roger Wilco – The Next Mutation is a graphic adventure
-  game developed by Dynamix and published by Sierra On-Line, released on February
-  5, 1993 for MS-DOS.'
+  game developed by Dynamix and published by Sierra On-Line, released in
+  1993 for MS-DOS.'
 tags: [1990s, adventure, dynamix, sci, sierra, space-quest, two-guys]
 ---
 # Space Quest V: The Next Mutation
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
-Space Quest V: Roger Wilco – The Next Mutation is a graphic adventure game developed by [[Dynamix]] and published by [[Sierra On-Line]], released on February 5, 1993 for MS-DOS[^ref-18].
+Space Quest V: Roger Wilco – The Next Mutation is a graphic adventure game developed by [[Dynamix]] and published by [[Sierra On-Line]], released in February 1993 for MS-DOS[^ref-18]. Fan sources give the day as February 5, while the infobox of the English Wikipedia article lists March 1, 1993[^ref-1].
 
-Designed by [[Mark Crowe]], this was the first Space Quest game to be developed outside of Sierra On-Line proper, and the first not designed by both "Two Guys from Andromeda" as only Crowe worked on the project[^ref-1][^ref-18].
+Designed by [[Mark Crowe]], this was the first Space Quest game to be developed outside of Sierra On-Line proper, and the first not designed by both "Two Guys from Andromeda" as only one of the Two Guys (Crowe) worked on the project; David Selle served as assistant director and wrote the game's text and dialogue[^ref-1][^ref-18][^ref-3].
 
 Set within a spoof of the Star Trek franchise, the story focuses on Roger Wilco finally achieving his dream of becoming a star captain, only to become involved in saving the galaxy from a deadly threat posed by a man-made virus[^ref-18].
 
@@ -57,13 +57,13 @@ Space Quest V was developed using Sierra Creative Interpreter 1.1 (SCI1.1), feat
 
 ### Interface and Controls
 - Uses a point-and-click icon interface like Space Quest IV's, with an added command version of the Talk icon for giving orders; CGW found the new black-and-white icons hard to see against some backgrounds[^ref-17]
-- The game features a command bridge where Roger can give orders to his crew[^ref-5]
+- Adventure Gamers describes an Order icon that is used "while sitting in the Command Chair of the Eureka, when you need to tell your crew what to do next"[^ref-31]; CGW adds "menus of dialogue choices that pop up now and then so that Roger can have conversations with members of his crew"[^ref-17]
 - The Smell and Taste icons of earlier games were dropped and an Order icon was added. It is used only while Roger sits in the Command Chair of the Eureka, with options such as Raise Shields, Hail Planet and Standard Orbit, and is separate from the Talk icon, which is used to ask questions. Adventure Gamers called this "the first Space Quest with something resembling a dialogue tree, though it never actually branches out into different options"[^ref-31]
 - From the captain's chair Roger can issue commands such as "Cloak ship," "Fire," and "Hail planet"[^ref-17]
 - No voice acting—the game was released on floppy disk only[^ref-1][^ref-18]
 
 ### Structure and Progression
-- Roger commands the SCS Eureka and manages a crew of officers throughout the game[^ref-2][^ref-5]
+- Roger commands the SCS Eureka and gives orders to his crew from the Command Chair[^ref-31][^ref-2]
 - The game takes place across multiple locations including Starcon Academy, various planets, the "space bar," and the genetics company facility[^ref-1]
 - Players collect garbage at various stops while uncovering the conspiracy[^ref-18]
 
@@ -72,26 +72,34 @@ Space Quest V was developed using Sierra Creative Interpreter 1.1 (SCI1.1), feat
 - The game features extensive parody of Star Trek, including crew dynamics and ship operations[^ref-2][^ref-18]
 - On garbage runs Roger picks up a facehugger creature and takes it on as a pet[^ref-1]
 - Features product placement for Sprint, appearing in communications transmissions, on a billboard in the Spacebar, and in the ending credits[^ref-1]
-- Instead of action-oriented minigames, the player is challenged to a game of Battle Cruiser, a clone of the board game Battleship with three boards operating at once, different shapes for the ships, and limited access to a probe that reveals a 5x5 area of the board. Losing it is safe: the rest of the game progresses the same way[^ref-31]
+- Adventure Gamers noted that, "Instead of action-oriented minigames," the player is challenged to a game of Battle Cruiser, a clone of the board game Battleship with three boards operating at once, different shapes for the ships, and limited access to a probe that reveals a 5x5 area of the board. Losing it is safe: the rest of the game progresses the same way[^ref-31]
 
 ## Reception
 
 ### Contemporary Reviews
 Charles Ardai in Computer Gaming World (June 1993) stated that the game was "not just funny" but also "exciting and suspenseful, due in large part to its movie-quality score, its atmosphere-enhancing sound effects, and its remarkable visuals"[^ref-17]. He praised "the high-adventure plot, and the first-rate graphics and sound" and described the dialogue and narration as "written with a dry wit and a sense of character that makes them a pleasure to read"[^ref-17]. Ardai concluded "I think even the most demanding Wilcophiles will be pleased"[^ref-17]. He also had criticisms: "Another innovation, unfortunately, is the game's unprecedented number of typos", and "trips from planet to planet start to seem interminable after a while"[^ref-17].
 
-The game was welcomed by critics as a fun addition to the series, although it did not feature a voice-cast version as with Space Quest IV[^ref-1].
+CGW also qualified its praise of the story: "there barely is any story, just the flimsiest pretext for a series of adventures", with the appeal lying instead in the dialogue and narration[^ref-17]. It further described "a trip into an asteroid field" that "leads to an exasperating real-time 'docking' game", adding that "Space Quest V even has the little games-within-a-game that fans of the series have come to know and dread"[^ref-17].
+
+In COMPUTE! (August 1993), David Sears wrote that "The graphics rank among the best standard 256-color VGA work done to date" and that the game "utilizes Sierra's impeccable interface", but noted "hours of dead-end maze-crawling" and called these "tedious arcade sequences"[^ref-43].
+
+PC Zone (May 1993) scored the game 72%, quoting "The quality of the plot is light years ahead of the quality of the control system… It's the humour that really makes it"[^ref-44].
+
+MobyGames lists a critic average of 82% across 19 ratings[^ref-5]. Unlike Space Quest IV, the game did not feature a voice-cast version[^ref-1].
 
 ### Modern Assessment
 In a September 2010 review, Adventure Gamers' Dante Kleinberg rated the game "Very good" (4 stars), calling it "an impressive attempt to move the series into the next generation" and listing "Best story and characters of the series so far" among its strengths[^ref-31]. The review praised the "Colorful and interesting locations" and "Variety of well-crafted puzzles," while listing the lack of voice acting, "One of the worst mazes ever" and "Not as funny as previous Space Quest titles" as negatives[^ref-31]. Kleinberg estimated that most players would need six to eight hours to finish, calling it "the lengthiest in the series so far"[^ref-31].
 
 Looking back in a December 2002 Adventure Gamers interview, Mark Crowe, asked which Space Quest game he considered the weakest, answered: "The weakest, I'm ashamed to say, would have to be SQ5 (the last one I was involved with). We were just out of original ideas and I relied too heavily on Star Trek:The Next Generation spoofs."[^ref-41]
 
-The game holds a MobyScore of 8.1 from 90 player ratings[^ref-5]. On GOG, the Space Quest 4+5+6 collection has a 4.6/5 rating (38 reviews)[^ref-6]. HowLongToBeat reports the main story takes approximately 6 hours to complete[^ref-8].
+MobyGames shows a MobyScore of 8.1; critics average 82% (19 ratings) and players 4.1 out of 5 (90 ratings)[^ref-5]. On GOG, the Space Quest 4+5+6 collection is rated 4.6/5 from 771 ratings (38 written reviews)[^ref-6]. Looking back in 2012, PC Gamer's Richard Cobbett wrote that "Space Quest 5 remains a guilty pleasure of cheap gags and wish fulfilment"[^ref-45]. HowLongToBeat reports the main story takes approximately 6 hours to complete[^ref-8].
 
 - **Adventure Gamers:** "Very good" – best story/characters, improved graphics, challenging maze[^ref-31]
-- **MobyGames:** 8.1 MobyScore (90 player ratings)[^ref-5]
-- **GOG:** 4.6/5 (38 reviews, collection)[^ref-6]
-- **Steam:** Very Positive, 85% of 337 reviews (collection)[^ref-9]
+- **MobyGames:** MobyScore 8.1; critics 82% (19 ratings); players 4.1/5 (90 ratings)[^ref-5]
+- **COMPUTE!:** reviewed August 1993 by David Sears, p. 100[^ref-43]
+- **PC Zone:** 72% (May 1993)[^ref-44]
+- **GOG:** 4.6/5 from 771 ratings, 38 written reviews (collection)[^ref-6]
+- **Steam:** Very Positive, 85% of 336 reviews (collection)[^ref-9]
 - **HowLongToBeat:** 6 hours main story[^ref-8]
 
 ## Development
@@ -135,8 +143,8 @@ Sierra Help lists the game's original requirements as[^ref-26]:
 - MS-DOS 5.0 or greater
 - 286 or better, 640 KB RAM
 - 8 MB of hard drive space minimum
-- VGA graphics and a mouse
-- Sound support for Ad-Lib, SoundBlaster, MT-32 or Sound Source
+- VGA graphics and a mouse (PC Zone's spec box lists EGA as the minimum graphics[^ref-44])
+- Sound support for Thunderboard, Pro Audio Spectrum, Ad-Lib, SoundBlaster, MT-32 or Sound Source
 
 ### Cut Content
 - **CD-ROM "talkie" version:** a CD-ROM version with voice acting was planned and announced in the official hint book, but it was cancelled[^ref-4][^ref-28]
@@ -149,15 +157,15 @@ Sierra Help lists the game's original requirements as[^ref-26]:
 - First Space Quest developed by Dynamix rather than Sierra On-Line proper[^ref-1][^ref-18]
 - First Space Quest with only one of the "Two Guys from Andromeda" (Mark Crowe)[^ref-1][^ref-18]
 - Featured product placement for Sprint telephone company[^ref-1][^ref-18]
-- Released February 5, 1993 for MS-DOS on floppy disk only[^ref-1][^ref-18]
-- Supports EGA or MCGA/VGA graphics[^ref-35], at 320x200 in 256 colours[^ref-21]; rated "Excellent" (no known issues) by ScummVM, first listed in the 1.2.0 compatibility chart[^ref-36][^ref-37]
+- Released in February 1993 for MS-DOS on floppy disk only[^ref-1][^ref-18]
+- Supports EGA or MCGA/VGA graphics[^ref-35] (VGA listed by Sierra Help[^ref-26]; PC Zone lists EGA as the minimum[^ref-44]), at 320x200 in 256 colours[^ref-21]; rated "Excellent" (no known issues) by ScummVM, first listed in the 1.2.0 compatibility chart[^ref-36][^ref-37]
 - **Floppy installation note:** SCI games have significant variation in resource file naming; for floppy versions with split files, RESOURCE.p0* files must be concatenated to RESOURCE.000 and RESOURCE.a0* to RESOURCE.AUD[^ref-21]
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.03; 1.04 (floppies: 1.01)[^ref-40] | February 5, 1993 | DOS | Original floppy release[^ref-1][^ref-18] |
+| 1.03; 1.04 (floppies: 1.01)[^ref-40] | February 1993 | DOS | Original floppy release[^ref-1][^ref-18] |
 | CD-ROM | Cancelled | — | Planned "talkie" version with voice acting never released[^ref-1][^ref-4][^ref-28] |
 | Steam | September 1, 2006 | Windows | Space Quest Collection[^ref-9] |
 | GOG | February 11, 2010 | Windows (ScummVM) | Space Quest 4+5+6[^ref-6][^ref-12] |
@@ -181,7 +189,7 @@ Sierra Help lists the game's original requirements as[^ref-26]:
 - **Star Wars cameo:** Wander around StarCon Academy halls and you'll see Darth Vader and Obi-Wan Kenobi dueling in a far-away corridor[^ref-22]
 - **Elvis sighting:** Walk to the far east side of the rotunda at StarCon to see Elvis walking through a security checkpoint—Roger can't follow as a lowly cadet[^ref-22]
 - **2001: A Space Odyssey homage:** When Roger retrieves Cliffy via EVA pod, the sequence homages Kubrick's film; additionally, *Thus Spoke Zarathustra* plays each time the Eureka collects space trash, with a sun rising behind a planet to reveal a garbage bag floating in space[^ref-22]
-- **Pac-Man cameo:** On Level 8 of the vents, Pac-Man chases Roger in a scene modeled after the Gemini Killer's attack in *The Exorcist III*[^ref-22]
+- **Pac-Man cameo:** On level 8 of the Goliath's duct maze, Pac-Man chases Roger[^ref-23] in a scene modeled after the Gemini Killer's attack in *The Exorcist III*[^ref-22]
 - **The Fly reference:** A transporter accident causes Roger to swap heads with a fly[^ref-22]
 - **Stealth pun:** The Eureka's self-destruct countdown mechanism is shaped like an egg—an "egg timer"[^ref-22]
 - **Self-deprecating humor:** The villainous biotech company Genetix has a logo similar to Dynamix, the game's developer; the manual shows the creative team reading the *Star Trek Compendium* and a *Star Wars* guide with an Alien facehugger model on their desk[^ref-22]
@@ -208,7 +216,7 @@ Sierra Help lists the game's original requirements as[^ref-26]:
 - **Hitchhiker's Guide:** Eroticon 6 reference[^ref-24]
 - **The Three Stooges:** Moons named Larry, Moe, and Curly[^ref-24]
 - **Beverly Hills 90210:** Planet coordinates reference[^ref-24]
-- **Nova 9 (Dynamix):** Gir Draxon, villain of *Nova 9*, is the byline of the Galactic Inquirer box-insert article "Gir Draxon's Predictions for 3010", which holds the Eureka's navigation codes[^ref-24]
+- **Nova 9 (Dynamix):** Gir Draxon, villain of *Nova 9*, is named in an article titled "Gir Draxon's Predictions for 3010" in the Galactic Inquirer tabloid box insert, which contains the Eureka's navigational codes[^ref-24]
 - **Mixed Up Mother Goose:** Sierra's game referenced in an elevator death message[^ref-24]
 - **Goliath ship:** Parodies the Super Star Destroyer Executor from Star Wars[^ref-24]
 
@@ -241,7 +249,7 @@ In one dialogue, a character denounces MCI's "Friends & Aliens" plan as "just no
 This game has been included in the following collections:
 - Space Quest: Collector's Edition (1994; also known as Roger Wilco Unclogged)[^ref-33]
 - Space Quest: Collection Series (1997)[^ref-34]
-- [Space Quest Collection (XP)](https://store.steampowered.com/app/10110) (2006)[^ref-9]
+- [Space Quest Collection](https://store.steampowered.com/app/10110) (2006)[^ref-9]
 - [Space Quest 4+5+6](https://www.gog.com/en/game/space_quest_4_5_6)[^ref-6]
 
 ## Downloads
@@ -322,3 +330,6 @@ This game has been included in the following collections:
 [^ref-40]: [ScummVM Wiki – Sierra Game Versions (archived May 2024)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – SCI1.1 interpreter 1.001.068: "Space Quest V 1.03" and "Space Quest V 1.04 (floppies: 1.01) 1993-01-05" (build date, not release date)
 [^ref-41]: [Adventure Gamers – Mark Crowe interview (Wayback Machine, June 2025 copy)](https://web.archive.org/web/20250610050515/https://adventuregamers.com/article/mark_crowe) – AG Staff, December 19, 2002; Crowe names SQ4 the strongest and SQ5 the weakest Space Quest
 [^ref-42]: [Guys From Andromeda – Screenshot Walkthroughs: Space Quest Games](http://guysfromandromeda.com/screenshot-walkthroughs-space-quest-games/) – lists "Space Quest 5 Screenshot Walkthrough (.zip file download)"
+[^ref-43]: [COMPUTE! – Space Quest V: The Next Mutation (August 1993, issue 155, p. 100)](https://atarimagazines.com/compute/issue155/100_Space_Quest_V_The_N.php) – David Sears review: "among the best standard 256-color VGA work done to date", "hours of dead-end maze-crawling"
+[^ref-44]: [PC Zone – Space Quest V review by Paul Presley (May 1993, scan on wiw.org)](https://wiw.org/~jess/publications/sq5review_pczone_may93.jpg) – 72%, £39.99; "The quality of the plot is light years ahead of the quality of the control system"; spec box: minimum graphics EGA, soundcards Thunderboard, Pro Audio Spectrum, Ad-Lib, Sound Blaster, Roland MT-32
+[^ref-45]: [PC Gamer – Reinstall: Space Quest 5 (Richard Cobbett, December 26, 2012)](https://www.pcgamer.com/reinstall-space-quest-v-the-next-mutation/) – "Space Quest 5 remains a guilty pleasure of cheap gags and wish fulfilment"
