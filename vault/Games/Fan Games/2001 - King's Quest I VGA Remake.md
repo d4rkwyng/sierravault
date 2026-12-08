@@ -10,7 +10,7 @@ series: King's Quest
 engine: Adventure Game Studio
 protagonist: Sir Graham
 sierra_lineage: Fan Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'King''s Quest I: Quest for the Crown VGA Remake is a free fan-made
   point-and-click remake of Roberta Williams'' 1984 adventure game, released on August
   7, 2001 by Tierra Entertainment (later AGD Interactive) and rebuilt as an Enhanced
@@ -19,7 +19,7 @@ tags: [2000s, adventure, king-s-quest, sierra]
 ---
 # King's Quest I: Quest for the Crown VGA Remake
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ King's Quest I: Quest for the Crown VGA Remake is a fan-made reimagining of [[Ro
 
 The remake upgrades the original game with VGA graphics, a point-and-click interface that mimics that of King's Quest V and VI, and full speech for all characters[^ref-44]; for version 2.0 Tom Lewandowski re-recorded the musical score digitally[^ref-46]. Erpy's official game guide on the AGDI site claims that "you'd be hard pressed to tell that it wasn't created by Sierra On-Line in their golden days"[^ref-4]. AGDI worked under a fan license from the rights holders of the time (Vivendi Universal), allowing the game to be distributed free of charge[^ref-44][^ref-35][^ref-5]. An Enhanced Edition (version 4.0) released on January 17, 2009 re-edited all backgrounds to remove collaged artwork, added narrator speech and lip-synced dialogue portraits, and introduced an optional "No Dead-Ends" gameplay mode[^ref-1][^ref-37].
 
-The remake directly addresses shortcomings of Sierra's own 1990 SCI remake, which featured only 16-color EGA graphics and retained the text parser interface—a version that was considered a "total market failure"[^ref-2]. AGD Interactive's goal was to create the VGA point-and-click version of King's Quest I that Sierra never made, bringing the classic game to the same quality standard as King's Quest V[^ref-2].
+The remake directly addresses shortcomings of Sierra's own 1990 SCI remake, which featured only 16-color EGA graphics and retained the text parser interface[^ref-4]—a version that was considered a "total market failure"[^ref-2]. AGD Interactive's goal was to create the VGA point-and-click version of King's Quest I that Sierra never made, bringing the classic game to the same quality standard as King's Quest V[^ref-2].
 
 > [!info]- Game Info
 > **Developer:** [[AGD Interactive]] (Tierra Entertainment)[^ref-1]
@@ -198,7 +198,7 @@ Several bugs were identified and addressed across versions:
 
 Version 4.2 RC1 was released in July 2024 specifically to address "compatibility issues on modern operating systems and hardware" that had accumulated over the decade since the last update[^ref-6].
 
-For players, AGDI's RC1 changelog lists added support for Windows 10 and Windows 11, an OpenGL graphics driver option, revised inventory item graphics (toggled with CTRL-Y), previously missing narrator lines, and "one new major Easter Egg"[^ref-6]. Save-games from earlier versions are not compatible with v4.2 RC1, and AGDI advised uninstalling previous versions first[^ref-6]. AGDI described RC1 as still in the beta phase and not yet on its main King's Quest I site, released for an open beta period before a final v4.2[^ref-6]. As of November 2026, AGDI's King's Quest I download page lists v4.1, last updated September 1, 2010[^ref-8].
+For players, AGDI's RC1 changelog lists added support for Windows 10 and Windows 11, an OpenGL graphics driver option, revised inventory item graphics (toggled with CTRL-Y), previously missing narrator lines, and "one new major Easter Egg"[^ref-6]. Save-games from earlier versions are not compatible with v4.2 RC1, and AGDI advised uninstalling previous versions first[^ref-6]. AGDI described RC1 as still in the beta phase and not yet on its main King's Quest I site, released for an open beta period before a final v4.2[^ref-6]. AGDI's King's Quest I download page lists v4.1, last updated September 1, 2010[^ref-8].
 
 ### Easter Eggs and Trivia
 
@@ -256,7 +256,7 @@ Just Adventure's October 2001 "State of Adventure Gaming" column noted that the 
 
 AGD Interactive followed this remake with increasingly ambitious projects:
 - **King's Quest II: Romancing the Stones** – A remake of King's Quest II that AGDI says follows the tradition of its King's Quest I remake with updated graphics, the familiar Sierra point-and-click interface, an added storyline, deeper plot and fleshed-out characters, and was first released in December 2002[^ref-48]
-- **King's Quest III Redux: To Heir Is Human** – Released February 2011, praised by Destructoid as potentially "the definitive version of this timeless adventure game"[^ref-33]
+- **King's Quest III Redux: To Heir Is Human** – Reviewed by Destructoid in February 2011, which praised it as potentially "the definitive version of this timeless adventure game"[^ref-33]
 - **Quest for Glory II: Trial by Fire** – VGA remake released August 24, 2008[^ref-7]
 
 AGDI's Newsletter #7 said the team's future direction would "focus on creating commercial adventure game titles under the Himalaya Studios banner"[^ref-42]. AGDI's home page later announced Mage's Initiation: Reign of the Elements on January 30, 2019, calling it "A lovingly-crafted Adventure/RPG that harkens back to King's Quest and Quest for Glory"[^ref-47].
@@ -266,12 +266,10 @@ However, after Activision acquired Vivendi and the Sierra intellectual property,
 ### Related Publications
 
 **Official AGDI Documentation:**[^ref-4]
-- **KQ1VGA Game Guide:** Written by Erpy, updated through version 3.0, available on AGDI website
-- **Built-in Help System:** Comprehensive in-game hints and controls documentation
+- **KQ1VGA Game Guide:** Written by Erpy; version 2.1 of the guide is on the AGDI website[^ref-4]
 
 **Original Sierra Publications:**
 - **King's Quest Companion:** Reference guide covering original game lore[^ref-50]
-- **Official Hint Books:** Various Sierra-published guides for original versions
 
 ### Critical Perspective
 
@@ -329,7 +327,7 @@ This VGA remake reimagines Roberta Williams' original [[1984 - King's Quest - Qu
 
 [^ref-1]: [AGD Interactive – Release History](https://www.agdinteractive.com/games/kq1/about/aboutrelease.html) – version dates, download statistics, technical specifications
 [^ref-2]: [AGD Interactive – About KQ1](https://www.agdinteractive.com/games/kq1/about/about.html) – development history, download statistics, Sierra remake failure
-[^ref-3]: Tom Hayes – King's Quest I: Quest for the Crown (VGA Version) FAQ/Walkthrough, v1.0 28 August 2004, v1.1 19 June 2008, hosted on Adventure Gamers *(text-only: the live Adventure Gamers site is now a casino affiliate and no pre-2025 Wayback copy of this walkthrough exists)* – introduction: interface change, graphics, recommendation, plot setup
+[^ref-3]: Tom Hayes – King's Quest I: Quest for the Crown (VGA Version) FAQ/Walkthrough, v1.0 28 August 2004, v1.1 19 June 2008, hosted on Adventure Gamers ([Wayback, May 2021](https://web.archive.org/web/20210512040000/https://adventuregamers.com/walkthrough/full/kings-quest-i-quest-for-the-crown-vga)) – introduction: interface change, graphics, recommendation, plot setup
 [^ref-4]: [AGD Interactive – Hints Guide](https://www.agdinteractive.com/games/kq1/hints/hints.html) – game guide, interface details, version information
 [^ref-5]: [Alchetron – KQ1 AGD Interactive](https://alchetron.com/King's-Quest-I:-Quest-for-the-Crown-(AGD-Interactive)) – mirror of the Wikipedia article (see ref-44): licensing
 [^ref-6]: [AGD Interactive Forum – v4.2 Announcement](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) – engine upgrade, compatibility fixes
