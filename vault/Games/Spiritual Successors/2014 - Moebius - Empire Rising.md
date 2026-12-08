@@ -10,14 +10,14 @@ series: Moebius
 engine: Unity
 protagonist: Malachi Rector
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'Moebius: Empire Rising is a 2014 point-and-click adventure designed by Jane Jensen, developed by Pinkerton Road and Phoenix Online Studios, and published by Phoenix Online Publishing.'
 tags: [2010s, adventure, jane-jensen, moebius, sierra]
 composer: [Robert Holmes]
 ---
 # Moebius: Empire Rising
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -81,7 +81,7 @@ The game's signature feature is its character analysis. GOG's store page introdu
 
 ### Modern Assessment
 
-The game received mixed reviews[^ref-2]. Several critics measured it against Jane Jensen's reputation. PCGamesN wrote, "Had I not known that this was the work of Jane Jensen, I honestly wouldn't have believed it"[^ref-19]. GameCritics concluded that "The lack of meaningful puzzles and memorable characters make it pale in comparison to her Sierra adventures"[^ref-6]. On Steam, 78% of the game's 164 user reviews are positive as of October 2026[^ref-4], and GOG users rate it 3.4/5 stars[^ref-15].
+The game received mixed reviews[^ref-2]. Several critics measured it against Jane Jensen's reputation. PCGamesN wrote, "Had I not known that this was the work of Jane Jensen, I honestly wouldn't have believed it"[^ref-19]. GameCritics concluded that "The lack of meaningful puzzles and memorable characters make it pale in comparison to her Sierra adventures"[^ref-6]. On Steam, 78% of the game's 164 user reviews are positive[^ref-4], and GOG users rate it 3.4/5 stars[^ref-15].
 
 ## Development
 
@@ -151,7 +151,7 @@ Jensen later gave her own account of the finances in an April 2023 interview wit
 
 ### Critical Perspective
 
-Eurogamer.de's reviewer was harsher still: "Moebius wirkt wie ein typisches Symptom des Kickstarter-Virus: Alte Helden, deren Stern längst untergegangen ist, dürfen sich noch ein letztes Mal im Glanze ihres Lichtes sonnen" (Moebius seems like a typical symptom of the Kickstarter virus: Old heroes whose star has long since set are allowed to bask in their glory one last time)[^ref-13].
+Eurogamer.de's reviewer put the game in its Kickstarter context: "Moebius wirkt wie ein typisches Symptom des Kickstarter-Virus: Alte Helden, deren Stern längst untergegangen ist, dürfen sich noch ein letztes Mal im Glanze ihres Lichtes sonnen" (Moebius seems like a typical symptom of the Kickstarter virus: Old heroes whose star has long since set are allowed to bask in their glory one last time)[^ref-13].
 
 Player ratings ran warmer than the critics. GameSpot, Polygon and PCGamesN each gave the game 4/10[^ref-18][^ref-2][^ref-19], while Steam users rate it Mostly Positive (78%)[^ref-4] and GOG users 3.4/5[^ref-15].
 
@@ -197,7 +197,7 @@ The game remains available on Steam and GOG[^ref-4][^ref-15]. GOG lists it as wo
 
 [^ref-1]: [IMDb – Moebius: Empire Rising](https://www.imdb.com/title/tt4054536/) – voice cast (Colin Benoit, Erik Braa)
 [^ref-2]: [Wikipedia – Moebius: Empire Rising](https://en.wikipedia.org/wiki/Moebius:_Empire_Rising) – developers, designer, character description, Kickstarter history, review scores, 2016 closure note
-[^ref-4]: [Steam – Moebius: Empire Rising](https://store.steampowered.com/app/264520/Moebius_Empire_Rising/) – store description, user review summary (Mostly Positive, 78% of 164, checked 2026-10-29), system requirements
+[^ref-4]: [Steam – Moebius: Empire Rising](https://store.steampowered.com/app/264520/Moebius_Empire_Rising/) – store description, user review summary (Mostly Positive, 78% of 164 user reviews), system requirements
 [^ref-5]: [MobyGames – Moebius: Empire Rising](https://www.mobygames.com/game/67586/moebius-empire-rising/) – gameplay description, perspective, publisher tagline
 [^ref-6]: [GameCritics – Moebius: Empire Rising Review](https://gamecritics.com/tayo-stalnaker/moebius-empire-rising-review/) – Tayo Stalnaker's review: genre description, Moebius Theory, historical-match puzzles
 [^ref-7]: [PCGamingWiki – Moebius: Empire Rising](https://www.pcgamingwiki.com/wiki/Moebius:_Empire_Rising) – developers, publisher, release date, platforms, engine, APIs, system requirements
