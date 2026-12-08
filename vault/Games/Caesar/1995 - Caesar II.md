@@ -144,7 +144,7 @@ Computer Gaming World's January 1996 review listed Caesar II at a price of $54.9
 | 1.0 | 1996 | Macintosh | Mac port[^ref-5] |
 | 1.01 | March 13, 1997 | Windows | Fixes crashes when zooming out[^ref-27] |
 | GOG Release | February 9, 2017 | Windows | Digital re-release[^ref-39] |
-| Retro Classics | May 21, 2025 | Xbox Game Pass (streamed DOS version) | Antstream/Xbox retro service[^ref-48] |
+| Retro Classics | May 21, 2025 | Xbox Game Pass (PC DOS version) | Antstream/Xbox retro service[^ref-48] |
 
 Sources disagree on the exact day of the original DOS/Windows release: Kotaku lists 3 September 1995[^ref-43], Wikipedia 4 September 1995[^ref-1], and PCGamingWiki 14 September 1995[^ref-44]; the caesar2.com FAQ also dates Version 1.0 to September 14, 1995.[^ref-15]
 
