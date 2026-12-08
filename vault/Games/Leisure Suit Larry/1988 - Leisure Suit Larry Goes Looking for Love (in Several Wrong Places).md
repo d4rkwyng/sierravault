@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: SCI0
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Al Lowe]
 description: '*Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)*
   is the second game in Al Lowe''s comedy adventure series, released by Sierra On-Line
@@ -21,7 +21,7 @@ tags: [1980s, adventure, al-lowe, leisure-suit-larry, sci, sierra]
 ---
 # Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -48,7 +48,7 @@ Adventure Classic Gaming judged it "at least 3 times longer than the original,"[
 
 The game opens with Larry Laffer discovering that his romantic triumph from the first game was nothing more than a fleeting encounter. "We find our hero, Larry Laffer, mowing Eve's lawn (not like that!) as Eve pulls up and screams at Larry to leave (and that, what he thought was true love, turns out to only be a one night stand – one, that Eve barely even remembers!)"[^ref-10] Cast out into the streets of Los Angeles, penniless and womanless, Larry's luck suddenly takes an unexpected turn.[^ref-1]
 
-After being dumped by Eve, Larry finds his fortune steadily improving as he wins the lottery, a blind date contest, and a vacation on a cruise ship.[^ref-20][^ref-6] However, Larry unwittingly becomes entangled in international intrigue when he accidentally comes into possession of a Peruvian "onklunk"—an instrument holding microfilm that the KGB and the villainous Dr. Nonookee both want.[^ref-15][^ref-6] The language barrier between Larry and the woman at the music store means he has no idea of the significance of what he's carrying or that he's being pursued by dangerous operatives.[^ref-1]
+After being dumped by Eve, Larry finds his fortune steadily improving as he wins the lottery, a blind date contest, and a vacation on a cruise ship.[^ref-20][^ref-6] However, Larry unwittingly becomes entangled in international intrigue when he accidentally comes into possession of a Peruvian "onklunk"—an instrument holding microfilm that the KGB and the villainous Dr. Nonookee both want.[^ref-15][^ref-6] Larry's attempts at chatting up the woman at the music store are misunderstood by her as secret passwords from an agent,[^ref-20] and one MobyGames player review notes that he has no idea of the significance of what he is carrying.[^ref-1]
 
 The adventure takes Larry from Los Angeles to a luxury cruise liner, through a tropical resort, and ultimately to the volcanic island lair of the villainous Dr. Nonookee—whose name is itself a pun on "no nookie," reflecting Larry's perpetual romantic misfortune.[^ref-40][^ref-6] Along the way, Larry encounters numerous femme fatales, all of whom are either undercover agents wanting his microfiche, secretly want him dead for wacky reasons, or will inevitably lead him to some sort of fatal hijinx.[^ref-7] Unlike the first game where the objective was straightforward—get Larry laid—here Larry never learns why the KGB is chasing him, and the plot simply unfolds around him.[^ref-1]
 
@@ -58,7 +58,7 @@ The story culminates with Larry infiltrating Dr. Nonookee's volcano to win the h
 
 ### Interface and Controls
 
-The game utilizes Sierra's newly developed SCI0 engine, representing a significant advancement over the AGI engine used in the original game.[^ref-2] "LSL2 is more advanced than the original, due to the use of Sierra's new SCI engine which boasts a higher resolution, fancier graphics, mouse support, and support for common sound cards of the time."[^ref-1] Players move Larry with the cursor keys, a mouse or a joystick, while a text parser is still used for all other actions.[^ref-6]
+The game utilizes Sierra's newly developed SCI0 engine, representing a significant advancement over the AGI engine used in the original game.[^ref-2] One MobyGames player review notes: "LSL2 is more advanced than the original, due to the use of Sierra's new SCI engine which boasts a higher resolution, fancier graphics, mouse support, and support for common sound cards of the time."[^ref-1] Players move Larry with the cursor keys, a mouse or a joystick, while a text parser is still used for all other actions.[^ref-6]
 
 The technical presentation runs at 320x200 resolution in 16-color EGA graphics, a notable improvement over the original's more limited visuals.[^ref-2] "Larry now consists of at least eight pixels," joked one reviewer about the graphical upgrade.[^ref-17] The DOS version supports the AdLib, Game Blaster, IBM Music Feature and Roland MT-32 sound devices,[^ref-41][^ref-42] and Al Lowe composed the soundtrack himself, scoring it for the MT-32.[^ref-18]
 
@@ -70,7 +70,7 @@ Unlike the original's more open-ended design, the sequel follows a linear story 
 - **Cruise Ship:** A luxury liner where Larry must navigate social situations and avoid deadly women
 - **Tropical Resort:** Features a vegetation maze containing a peacock from King's Quest IV's Genesta's island[^ref-15]
 - **Airport:** Where Princess Rosella from King's Quest IV appears as a barbershop attendant in a cross-promotional cameo[^ref-15]
-- **Airplane:** A fellow passenger recognises Larry from Lefty's Bar[^ref-20]; a chatterer barber parodies Sierra CEO Ken Williams[^ref-19]
+- **Airplane:** A fellow passenger recognises Larry from Lefty's Bar[^ref-20]; a chatterer barber parodies Sierra CEO Ken Williams[^ref-40]
 - **Nontoonyt Island:** Dr. Nonookee's base of operations, inside a volcano, and the game's climax[^ref-6][^ref-15]
 
 ### Puzzles and Mechanics
@@ -85,7 +85,7 @@ The text parser carries over the first game's tradition of humorous responses to
 
 ### Contemporary Reviews
 
-The game received strong reviews upon release, with critics praising its expanded scope and improved technology. Bob Guerra of *Compute!* called it a "terrific sequel to one of the best adventure games ever written" and found it "thoroughly entertaining from beginning to end. The story is as interesting as anything you're likely to find on network television, and less predictable to boot."[^ref-6][^ref-43]
+The game received strong reviews upon release, with critics praising its expanded scope and improved technology. Bob Guerra of *Compute!* called it a "terrific sequel to one of the best adventure games ever written" and found it "thoroughly entertaining from beginning to end. The story is as interesting as anything you're likely to find on network television, and less predictable to boot."[^ref-6][^ref-43] Guerra noted that a game setting lets players "minimize or maximize the adult aspects", and *Compute!* listed the IBM PC and Atari ST versions at $49.95.[^ref-43]
 
 *Commodore User* awarded the game 9 out of 10, describing it as "Not only an adventure, but a complete entertainment package."[^ref-24][^ref-6] *Computer and Video Games* gave it 90%, calling it "A superb piece of all-round entertainment, particularly, but not exclusively, suited to adventure players."[^ref-24][^ref-6] *PC Format* (October 1991) noted that "The three Larry games so far plumb new depths in computer entertainment — they're crude, suggestive, full of innuendo and double entendres and designed to appeal to the worst aspects of human nature — you'll love 'em."[^ref-6]
 
@@ -98,9 +98,10 @@ Modern critics have been more mixed in their assessment, particularly regarding 
 A 2023 retrospective awarded the game 64%, praising its technical improvements but criticizing its "frustratingly vague puzzles" and design requiring exact character positioning for interactions.[^ref-2] One MobyGames user review put it bluntly: "The biggest problem with this game is WHY is Larry doing any of the things he is doing? In the first game, the objective was simple: get Larry laid. All the actions & jokes stemmed from that. In this game, Larry has no idea what is happening."[^ref-1]
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 78% (25 reviews, as of November 2026)[^ref-1]
-- **IMDB:** 7.2/10 (151 ratings, June 2026)[^ref-19]
-- **Steam User Reviews:** Mixed, 63% of 133 (Oct 2026; no longer sold on Steam)[^ref-27]
+- **MobyGames Critics:** 78% (25 reviews)[^ref-1]
+- **MobyGames Players:** 3.7/5 (85 ratings)[^ref-1]
+- **IMDB:** 7.2/10 (151 ratings)[^ref-19]
+- **Steam User Reviews:** Mixed, 63% of 133 (no longer sold on Steam)[^ref-27]
 - **Power Play (1990):** #3 Best Adventure of 1989[^ref-1]
 
 ## Development
@@ -138,7 +139,7 @@ The game's 75 unique locations nearly doubled the content of its predecessor.[^r
 
 **MS-DOS Version:**[^ref-41]
 - **Resolution:** 320x200, 16 colors (EGA)
-- **Audio:** AdLib, Game Blaster, IBM Music Feature, Tandy, Roland MT-32[^ref-42]
+- **Audio:** AdLib, Game Blaster, IBM Music Feature, Tandy, Roland MT-32[^ref-42][^ref-41]
 - **Media:** Six 5.25" 360 KB or three 3.5" 720 KB disks (version 1.000.011 boxes included both)
 - **Video Modes Supported:** Hercules, Tandy/PCjr, CGA, EGA (MCGA/VGA in 16-color compatibility mode)[^ref-31]
 
@@ -165,7 +166,7 @@ The game's ending was originally planned to give players more control during the
 | Collection | 1997 | MS-DOS/Windows | Leisure Suit Larry Collection Series[^ref-34] |
 | ScummVM | January 17, 2013 | Windows/macOS | Re-release run through ScummVM; the GOG.com release is pre-packaged with ScummVM[^ref-31] |
 | ScummVM | December 17, 2015 | Linux | ScummVM re-release[^ref-31] |
-| Steam | December 18, 2017 | Windows | Digital re-release via Assemble Entertainment (delisting announced May 2025)[^ref-27][^ref-48] |
+| Steam | December 18, 2017 | Windows | Digital re-release via Assemble Entertainment (delisting reported May 2025)[^ref-27][^ref-48] |
 
 **Version Differences:** Version 1.000.011 shipped with SCI0 interpreter 0.000.343 and version 1.002.000 with 0.000.409.[^ref-41] Later copies (version 1.002.000, also in the Larry collections) accept Al Lowe's 0724 phone-number cheat; the original disk version 1.000.011 does not.[^ref-32]
 
@@ -187,7 +188,7 @@ The game is packed with references to other Sierra games and inside jokes:
 - **Police Quest Reference:** Looking through a fence hole at the Quikie Mart shows people playing Police Quest[^ref-15]
 - **Space Quest IV Reference:** One background is described as looking like it belongs in Space Quest IV[^ref-20]
 - **King's Quest IV Cameos:** Princess Rosella appears as a barbershop attendant at the airport; a peacock from Genesta's island appears in the resort maze[^ref-15]
-- **Ken Williams Parodies:** The chatterer barber on the airplane and Chief Keneewauwau of Nontoonyt Island are both parodies of Sierra's CEO[^ref-19]
+- **Ken Williams Parodies:** The chatterer barber on the airplane and Chief Keneewauwau of Nontoonyt Island are both parodies of Sierra's CEO[^ref-40]
 - **The Maid's Brother:** If Larry tries to have sex with the hotel maid, her overprotective brother walks in with a gun and kills him[^ref-44][^ref-45][^ref-40]
 - **"Hairy Reams" Salon:** A reference to adult film star Harry Reems[^ref-40]
 - **Recurring Barbershop:** The same barbershop appears in every area as a running gag[^ref-29]
@@ -199,7 +200,7 @@ The game is packed with references to other Sierra games and inside jokes:
 
 ### Sales and Commercial Impact
 
-Al Lowe has said the game sold over 250,000 copies.[^ref-6] The entire Larry series surpassed 1.4 million units by March 1996, and the first five Larry games exceeded 2 million copies by the launch of *Love for Sail!*[^ref-6]
+Al Lowe has said the game sold over 250,000 copies.[^ref-6] The entire Larry series surpassed 1.4 million units by March 1996,[^ref-49] and the first five Larry games exceeded 2 million copies by the launch of *Love for Sail!*[^ref-6]
 
 ### Collections
 
@@ -212,7 +213,7 @@ The game has been included in numerous compilation releases:
 - **Larry: Edycja Kolekcjonerska** (2001)[^ref-1]
 - **Leisure Suit Larry Collection** (2006): Windows compilation released by Sierra Entertainment[^ref-36]
 - **Leisure Suit Larry: Das komplette Vergnügen** (2018)[^ref-1]
-- **Steam Release** (December 2017): Digital distribution by Assemble Entertainment. Assemble Entertainment announced in May 2025 that its seven earlier Larry games would be retired from Steam[^ref-27][^ref-48]
+- **Steam Release** (December 2017): Digital distribution by Assemble Entertainment. In May 2025 it was reported that Assemble Entertainment's seven earlier Larry games would be retired from Steam[^ref-27][^ref-48]
 
 ### Speedrunning
 
@@ -273,7 +274,7 @@ Sierra deliberately toned down Larry's sexual escapades for the sequel in favour
 [^ref-15]: [IMDB – Movie Connections](https://www.imdb.com/title/tt0273733/movieconnections/) – Easter eggs, cameos, parody references
 [^ref-17]: [GameFAQs – Syrain Walkthrough](https://gamefaqs.gamespot.com/pc/565081-leisure-suit-larry-goes-looking-for-love-in-several-wrong/faqs/14025) – user review, cheat codes, graphics humor
 [^ref-18]: [Quest Studios – Soundtrack](https://www.midimusicadventures.com/queststudios/digital-soundtracks/lsl2/) – Roland MT-32 music details
-[^ref-19]: [IMDB – Trivia](https://www.imdb.com/title/tt0273733/) – Ken Williams parodies, character details
+[^ref-19]: [IMDB – Leisure Suit Larry Goes Looking for Love](https://www.imdb.com/title/tt0273733/) – user rating
 [^ref-20]: [SuperCheats – Walkthrough](https://www.supercheats.com/pc/walkthroughs/leisuresuitlarry2larrygoeslookingforlove-walkthrough01.txt) – control scheme, scoring system
 [^ref-22]: [GameFAQs – FastaKilla Walkthrough](https://gamefaqs.gamespot.com/pc/565081-leisure-suit-larry-goes-looking-for-love-in-several-wrong/faqs/8143) – Al Lowe save advice quote
 [^ref-23]: [MobyGames – Land of the Lounge Lizards](https://www.mobygames.com/game/379/leisure-suit-larry-in-the-land-of-the-lounge-lizards/) – first game sales, piracy, parser responses
@@ -298,3 +299,4 @@ Sierra deliberately toned down Larry's sexual escapades for the sequel in favour
 [^ref-46]: [Adventure Classic Gaming – Josh Mandel interview](http://www.adventureclassicgaming.com/index.php/site/interviews/196/) – posted by Philip Jong, 2006: "I'd met Guruka on the Gamers Forum on CompuServe… After testing for a couple of years, he offered me a job as his junior producer"
 [^ref-47]: [Adventure Gamers – Josh Mandel interview (Wayback copy)](https://web.archive.org/web/20241116062553/https://adventuregamers.com/articles/view/24002) – Ingmar Böke, March 2013: "I asked Guruka if I could try betatesting for Sierra… In early 1990, Guruka asked if I'd be interested in a full-time position"
 [^ref-48]: [OpenCritic – Classic Raunchy 90s Adventure Series is Getting Delisted From Steam (Screen Rant, May 2, 2025)](https://opencritic.com/news/15674/classic-raunchy-90s-adventure-series-is-getting-delisted-from-steam-so-time-is-running-out-to-get-these-7-games) – Assemble Entertainment announced seven classic Larry games would be retired from Steam; no specific date given
+[^ref-49]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR, Wayback copy)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – Leisure Suit Larry: "released five titles plus an anthology, and sold more than 1.4 million copies in this series"
