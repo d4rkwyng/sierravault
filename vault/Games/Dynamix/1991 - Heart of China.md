@@ -10,7 +10,7 @@ series: Dynamix Adventures
 engine: Dynamix Game Development System (DGDS)
 protagonist: Jake 'Lucky' Masters
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: Heart of China is a 1991 point-and-click adventure developed by Dynamix
  and published by Sierra On-Line, in which pilot Jake "Lucky" Masters sets out to rescue
  nurse Kate Lomax from a Chinese warlord, told with digitized actors over hand-painted backgrounds.
@@ -18,7 +18,7 @@ tags: [1990s, adventure, dgds, dynamix, dynamix-adventures, sierra]
 ---
 # Heart of China
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -92,7 +92,7 @@ Steve Wilkins of Lemon Amiga gave the Amiga version 5 out of 10, noting: "If I h
 
 **Aggregate Scores:**
 - **MobyGames:** 79% critic average (26 ratings); players 3.6/5 (53 ratings)[^ref-8]
-- **IMDb:** 7.4/10 (36 ratings)[^ref-22]
+- **IMDb:** 7.3/10 (37 ratings)[^ref-22]
 - **GOG User Rating:** 3.8/5 (66 ratings; 14 written reviews)[^ref-2]
 - **OldGames.sk:** 70%[^ref-23]
 - **Amiga magazine reviews (collected by Amiga Reviews):** Amiga Computing 93%, Amiga Format 90%, Zero 90%, Amiga Power 84%, CU Amiga 83%, Amiga Joker 70%[^ref-24]
@@ -111,15 +111,16 @@ The game used a cast of over eighty actors in period costume, recruited from Dyn
 
 The actors were filmed in front of white backdrops and their digitised images superimposed over the painted scenery[^ref-42][^ref-6][^ref-38]. The background pictures were drawn on paper first, then scanned and digitally enhanced[^ref-13]. One reviewer noted that "every one of them is beautifully hand-painted. I could happily hang any one of them in a gallery were it not for the pixelated resolutions of 1991"[^ref-4].
 
-**Development Credits:**[^ref-8] (director, programmer, artist and sound credits per the MobyGames DOS credits page, 2018 snapshot[^ref-36])
+**Development Credits:**[^ref-8][^ref-36]
 - **Designer / Director:** [[Jeff Tunnell]]
 - **Original Story:** David Atman, [[Jeff Tunnell]]
 - **Writers:** David Atman, Tom Brooke, [[David Selle]]
 - **Lead Programmer:** Louie McCrady
 - **Programmers:** John Leavens, Marlen Shepherd, Steve VanDevender
-- **Lead Production Artist:** D. Brent Burkett
+- **Lead Production Artist:** Mark Brenneman
+- **Background Paintings:** D. Brent Burkett
 - **Artists:** John Burton, Robert Caracol, Ron Clayborn, Ian Gilliland, Brian Hahn, Mike Jahnke, Jarrett Jester, Damon Mitchell, Mark Peasley
-- **DGDS System:** Dariusz Lukaszuk, [[Kevin Ryan]][^ref-37]
+- **DGDS System:** Dariusz Lukaszuk, [[Kevin Ryan]], Richard Rayl (credited as Rich Rayl)[^ref-36][^ref-37]
 - **Composers (Original Score):** Don Latarski, Christopher Stevens
 - **Audio Director:** Alan McKean
 - **Sound Designer:** Christopher Stevens
@@ -185,7 +186,7 @@ The Cutting Room Floor documents text for a debug menu that is present in the ga
 
 The Amiga version suffered from several technical limitations compared to the DOS original. The color palette was reduced from 256 colors to 32 colors, resulting in a less visually impressive presentation[^ref-13]. Players with only 1MB of memory reported poor audio quality, and the 9-disk configuration required frequent disk swapping during gameplay[^ref-13].
 
-The game's design includes potential dead-ends where players can become stuck if they forget to pick up essential items before leaving certain locations[^ref-4]. Additionally, incorrect dialogue choices can sometimes result in instant death, a design decision that frustrated some players[^ref-4].
+The game's design includes potential dead-ends where players can become stuck: an item dropped from the full-screen inventory stays where it was placed, and forgetting to pick it back up can leave the game unwinnable[^ref-4]. Additionally, incorrect dialogue choices can sometimes result in instant death, a design decision that frustrated some players[^ref-4].
 
 ### Easter Eggs and Trivia
 
@@ -252,7 +253,7 @@ Unlike Rise of the Dragon and Willy Beamish, it never received a CD-ROM release[
 
 ## References
 
-[^ref-2]: [GOG.com – Heart of China](https://www.gog.com/en/game/heart_of_china) – user reviews, version history, system requirements; user rating 3.8/5 from 66 ratings and 14 written reviews (checked November 11, 2026)
+[^ref-2]: [GOG.com – Heart of China](https://www.gog.com/en/game/heart_of_china) – user reviews, version history, system requirements; user rating 3.8/5 from 66 ratings and 14 written reviews
 [^ref-3]: [Wikipedia – Heart of China](https://en.wikipedia.org/wiki/Heart_of_China) – developer, publisher, release information, design credits
 [^ref-4]: Collection Chamber – Heart of China *(download link removed: the game is sold commercially)* – visual analysis, High Road to China comparison, gameplay critique
 [^ref-5]: [Adventure Classic Gaming – Heart of China Review](http://www.adventureclassicgaming.com/index.php/site/reviews/283/) – film inspirations, multiple solutions, graphics modes
@@ -269,7 +270,7 @@ Unlike Rise of the Dragon and Willy Beamish, it never received a CD-ROM release[
 [^ref-19]: [Hardcore Gaming 101 – Heart of China (Wayback, March 2026)](http://web.archive.org/web/20260316233508/http://www.hardcoregaming101.net/heart-of-china/) – Indiana Jones comparison, arcade sequences; the live hardcoregaming101.net page currently shows a server-move placeholder
 [^ref-20]: Abandonware DOS – Heart of China *(download link removed: the game is sold commercially)* – excerpt credited to PC Review issue 7 (1992); not checked against the magazine itself
 [^ref-21]: [Thimbleweed Park Forums – Heart of China GOG Release](https://forums.thimbleweedpark.com/t/heart-of-china-just-released-on-gog-how-frustrating-is-this-game/1992) – GOG release date, player opinions
-[^ref-22]: [IMDb – Heart of China (Video Game 1991)](https://www.imdb.com/title/tt0466821/) – IMDb user rating (7.4/10 from 36 ratings, October 2026)
+[^ref-22]: [IMDb – Heart of China (Video Game 1991)](https://www.imdb.com/title/tt0466821/) – IMDb user rating (7.3/10 from 37 ratings)
 [^ref-23]: OldGames.sk – Heart of China *(download link removed: the game is sold commercially)* – rating, DGDS engine confirmation
 [^ref-24]: [Amiga Reviews – Heart of China](https://www.amigareviews.leveluphost.com/heartofc.htm) – transcribed Amiga magazine reviews (Amiga Computing 93%, Amiga Format 90%, Amiga Power 84%, CU Amiga 83%, Zero 90%, Amiga Joker 70%); Amiga Format (#32) on hard-drive space
 [^ref-25]: Macintosh Repository – Heart of China *(download link removed: the game is sold commercially)* – Mac system requirements
@@ -282,10 +283,10 @@ Unlike Rise of the Dragon and Willy Beamish, it never received a CD-ROM release[
 [^ref-33]: [MobyGames – Heart of China Tech Specs](https://www.mobygames.com/game/164/heart-of-china/specs/) – DOS minimum CPU 8088/8086; 286 (12 MHz) for 256-color version; Amiga 1 MB
 [^ref-34]: [Just Adventure – Heart of China Walkthrough](https://www.justadventure.com/walkthrough/heart-of-china/) – playing as Lucky, Chi and Kate; marriage or ditch endings
 [^ref-35]: [MobyGames – Heart of China Releases](https://www.mobygames.com/game/164/heart-of-china/releases/) – per-platform publishers (Dynamix for DOS; Sierra On-Line for Amiga and Macintosh)
-[^ref-36]: [MobyGames – Heart of China credits (DOS), Wayback August 2018](https://web.archive.org/web/20180813045516/http://www.mobygames.com:80/game/dos/heart-of-china/credits) – "Original Story David Atman, Jeffrey Tunnell"; "Writers David Atman, Tom Brooke, David Selle"
+[^ref-36]: [MobyGames – Heart of China credits (DOS)](https://www.mobygames.com/game/164/heart-of-china/credits/dos/) – Original Story David Atman, Jeffrey Tunnell; Writers David Atman, Tom Brooke, David Selle; Lead Production Artist Mark Brenneman; Background Paintings D. Brent Burkett; DGDS System Dariusz Lukaszuk, Kevin Ryan, Richard Rayl (credited as Rich Rayl)
 [^ref-37]: [MobyGames – Kevin Ryan credit sheet (Wayback, September 2022)](https://web.archive.org/web/20220922013152/https://www.mobygames.com/developer/sheet/view/developerId,414/) – Heart of China (1991): "DGDS System"; Video/Cinematics: "Airfield"
 [^ref-38]: [Adventure Classic Gaming – "A short personal history of Dynamix's adventure games" by Kevin Ryan (2007)](https://www.adventureclassicgaming.com/index.php/site/features/268/) – Ryan on designing DGDS, being photographed as the Airfield Immigration Official, actors photographed against a solid-colour wall, and the 3space tank scene
 [^ref-39]: [The One #33 (June 1991), p. 29 – "Heart of China" (Internet Archive)](https://archive.org/details/theone-magazine-33) – period preview; Jeff Tunnell, "Dynamix' President", on eliminating "the frustration factor from adventure gaming"
-[^ref-40]: [Dragon #176 (December 1991) – Heart of China review (Internet Archive)](https://archive.org/details/dragon-magazine-176) – "nearly perfect software entertainment"; PC/MS-DOS version $59.95; $200,000 reward less $20,000 per day; plot-branch signposts; "definite 'keeper'"; star rating not legible in the scan's text layer
+[^ref-40]: [Dragon #176 (December 1991) – Heart of China review (Internet Archive)](https://archive.org/details/dragon-magazine-176) – "nearly perfect software entertainment"; PC/MS-DOS version $59.95; $200,000 reward less $20,000 per day; plot-branch signposts; "definite 'keeper'"
 [^ref-41]: [The Digital Antiquarian – "The Dynamic Interactive Narratives of Dynamix" by Jimmy Maher (May 25, 2018)](https://www.filfre.net/2018/05/the-dynamic-interactive-narratives-of-dynamix/) – 85 people photographed; production overlapping Rise of the Dragon from 1989; "plot branch" notices; scaled-back design; verdict on writing
 [^ref-42]: [CU Amiga Magazine Issue 023 (January 1992) – Heart of China review (Internet Archive)](https://archive.org/details/cuamiga-magazine-023) – over eighty actors in period costume, filmed in front of white backdrops, shooting "well over a year"; Amiga version 83%
