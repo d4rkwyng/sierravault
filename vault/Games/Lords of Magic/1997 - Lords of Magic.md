@@ -11,7 +11,7 @@ engine: Custom
 protagonist: Faith Lord (player-selected)
 composer: [Keith Zizza]
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: Lords of Magic is a 1997 fantasy strategy game by Impressions Games and
   Sierra On-Line that combines turn-based empire building in the land of Urak with real-time
   battles.
@@ -19,7 +19,7 @@ tags: [1990s, lords-of-magic, sierra, strategy]
 ---
 # Lords of Magic
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -29,7 +29,7 @@ Lords of Magic has eight faiths - Life, Death, Order, Chaos, Fire, Water, Earth,
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-7]
-> **Producer:** Glenn Oliver (per Wikipedia)[^ref-1]
+> **Producer:** Glenn Oliver[^ref-1][^ref-32]
 > **Designer:** Jeff Fiske, Steve Serafino, Gregor Koomey; Creative Director [[Chris Beatrice]][^ref-32]
 > **Publisher:** [[Sierra On-Line]][^ref-9]
 > **Composer:** Keith Zizza[^ref-13][^ref-32]
@@ -83,7 +83,7 @@ Artifacts grant faith- and class-specific bonuses such as extra attack, armor, o
 
 ### Modern Assessment
 
-As of November 2026, 92% of 537 Steam user reviews of the Special Edition are positive[^ref-10], GOG.com users rate it 4.2/5 from 120 reviews[^ref-29], and Metacritic users score the Special Edition 8.2/10 from 15 ratings[^ref-17] and the original 7.9/10 from 7 ratings[^ref-41]. GameRankings aggregated a 76.50% score for the original game[^ref-27], and MobyGames lists a 72% critic average from 28 ratings[^ref-7].
+92% of 544 Steam user reviews of the Special Edition are positive[^ref-10], GOG.com users rate it 4.2/5 from 120 reviews[^ref-29], and Metacritic users score the Special Edition 8.2/10 from 15 ratings[^ref-17] and the original 7.9/10 from 7 ratings[^ref-41]. GameRankings aggregated a 76.50% score for the original game[^ref-27], and MobyGames lists a 72% critic average from 30 ratings[^ref-7].
 
 One modern review noted that "Lords of Magic could have been bigger" and praised its combination of "simplified elements from many gaming genres"[^ref-28]. However, technical issues persist, with some users reporting that "GOG made a bit of a mistake with this one. They applied the 3.01 beta patch instead of the stable patch, which causes extremely powerful units to spawn like mad early in the game even on easy mode"[^ref-29].
 
@@ -111,7 +111,7 @@ The game's data files used the .mpq format and could be modified using tools lik
 |---------|------|----------|-------|
 | Original release | November 19 to December 2, 1997 (sources differ) | Windows | Published by Sierra On-Line; updates up to 2.0a followed[^ref-9][^ref-1][^ref-20] |
 | Special Edition | 1998 (sources differ: Sept 15, Sept 30, Nov 7; see [[1998 - Lords of Magic - Special Edition\|Special Edition page]]) | Windows | Bundles the Legends of Urak expansion; official support ended with update 3.01[^ref-26][^ref-1][^ref-20] |
-| Digital re-release | As of November 2026 | Windows | Sold as Lords of Magic: Special Edition on Steam and GOG.com[^ref-10][^ref-29] |
+| Digital re-release | — | Windows | Sold as Lords of Magic: Special Edition on Steam and GOG.com[^ref-10][^ref-29] |
 
 ## Legacy
 
@@ -140,17 +140,17 @@ The Special Edition, released in 1998, set out to fix the original's problems; G
 [^ref-2]: [ModDB](https://www.moddb.com/games/lords-of-magic-special-edition/downloads/lords-of-magic-ost) – Game backstory and setting description
 [^ref-3]: [Internet Archive](https://archive.org/details/LordsofMagic_1020) – Demo item description: "blends turn-based adventure and exploration with real-time fisticuffs"
 [^ref-4]: [Steam Community](https://steamcommunity.com/sharedfiles/filedetails/?id=573789702) – Faith system details
-[^ref-7]: [MobyGames](https://www.mobygames.com/game/2082/lords-of-magic/) – Developer; platform Windows; input device Mouse; genre 4X; "combines turn-based exploration and resource management with real-time combat"; multiplayer options (Internet, LAN, modem, null-modem); critic average 72% from 28 ratings (November 2026)
+[^ref-7]: [MobyGames](https://www.mobygames.com/game/2082/lords-of-magic/) – Developer; platform Windows; input device Mouse; genre 4X; "combines turn-based exploration and resource management with real-time combat"; multiplayer options (Internet, LAN, modem, null-modem); critic average 72% from 30 ratings
 [^ref-8]: [Internet Archive Manual](https://archive.org/stream/Lords_of_Magic_Special_Edition_Manual/Lords_of_Magic_Special_Edition_Manual_djvu.txt) – Credits, opening narrative, zoom levels, LAN "Up to 4 players", install sizes (135 MB Special, 390 MB Full)
 [^ref-9]: [GameFAQs](https://gamefaqs.gamespot.com/pc/46090-lords-of-magic/data) – Publisher: Sierra On-Line; US release date 11/30/97
-[^ref-10]: [Steam Store](https://store.steampowered.com/app/404040/Lords_of_Magic_Special_Edition/) – Store listing; "92% of the 537 user reviews for this game are positive" (November 2026); Publisher: Rebellion; Release Date: Nov 19, 1997
+[^ref-10]: [Steam Store](https://store.steampowered.com/app/404040/Lords_of_Magic_Special_Edition/) – Store listing; "92% of the 544 user reviews for this game are positive"; Publisher: Rebellion; Release Date: Nov 19, 1997
 [^ref-11]: [iTechPost](https://www.itechpost.com/articles/113591/20220905/revisiting-lords-magic-special-edition-worth-playing-2020s.htm) – Game objective description
 [^ref-12]: [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LordsOfMagic) – Easter egg and storyline information
 [^ref-13]: [VGMPF – Lords of Magic (W32)](https://vgmpf.com/Wiki/index.php/Lords_of_Magic_(W32)) – Soundtrack listing credited to Keith Zizza
 [^ref-14]: [Game Revolution](https://www.gamerevolution.com/review/33244-its-like-a-warcraft-and-ultima-fruit-roll-up-review) – Gameplay mechanics description
 [^ref-15]: [Reddit](https://www.reddit.com/r/gog/comments/1ipmeh0/lords_of_magic_gog_patch_302_reuploaded/) – 4X strategy classification
 [^ref-16]: [Sierra Help](https://sierrahelp.com/Documents/Misc/Lords_of_Magic_Artifact_List.html) – Artifact list with faith/class bonuses and once-per-day spells
-[^ref-17]: [Metacritic](https://www.metacritic.com/game/lords-of-magic-special-edition/) – Special Edition user score 8.2 from 15 ratings (November 2026)
+[^ref-17]: [Metacritic](https://www.metacritic.com/game/lords-of-magic-special-edition/) – Special Edition user score 8.2 from 15 ratings
 [^ref-18]: [GameFAQs](https://gamefaqs.gamespot.com/pc/70167-lords-of-magic-special-edition/faqs/22504) – Faith characteristics, character classes, lord level 12 / champion level 10, backup lords; "you must beat the game once before you can choose Death"
 [^ref-19]: [GameFAQs Community Guide](https://gamefaqs.gamespot.com/pc/70167-lords-of-magic-special-edition/faqs/30063) – Water faith economic analysis
 [^ref-20]: [Sierra Help](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/LordsOfTheRealmUpdates.html) – Lords of Magic section: Windows 95/98, 640x480 SVGA; patches up to Update 2.0a
@@ -162,7 +162,7 @@ The Special Edition, released in 1998, set out to fix the original's problems; G
 [^ref-26]: [Web Archive](https://web.archive.org/web/20190525174157/https://www.gamerankings.com/pc/70167-lords-of-magic-special-edition/index.html) – GameRankings: Special Edition "Release Date: September 30, 1998"
 [^ref-27]: [Web Archive](https://web.archive.org/web/20190609005743/https://www.gamerankings.com/pc/46090-lords-of-magic/index.html) – GameRankings 76.50%; PC Zone UK score; "Release Date: November 30, 1997"
 [^ref-28]: [Medium](https://medium.com/@billiondollarcompany1/lords-of-magic-the-heroes-of-might-magic-killer-647a6e24c6c7) – Modern retrospective review
-[^ref-29]: [GOG.com](https://www.gog.com/en/game/lords_of_magic_special_eddition) – GOG user rating 4.2/5 from 120 reviews (November 2026); "Company: Impressions Games / Rebellion"; user review on patch
+[^ref-29]: [GOG.com](https://www.gog.com/en/game/lords_of_magic_special_eddition) – GOG user rating 4.2/5 from 120 reviews; "Company: Impressions Games / Rebellion"; user review on patch
 [^ref-30]: [Wikipedia – Impressions Games](https://en.wikipedia.org/wiki/Impressions_Games) – "Impressions specialized in historical strategy games and is best known for its City Building Series"
 [^ref-31]: [GameSpot](https://www.gamespot.com/articles/lords-of-magic-special-edition-announced/1100-2464414/) – Special Edition announcement; quote from "Chris Beatrice, general manager of Impressions"
 [^ref-32]: [MobyGames](https://www.mobygames.com/game/2082/lords-of-magic/credits/windows/) – Credits: Creative Director, designers, music (Keith Zizza), sound and video (Edward Saltzman), German voice cast
@@ -173,6 +173,6 @@ The Special Edition, released in 1998, set out to fix the original's problems; G
 [^ref-38]: [ModDB – Lords of Magic: Special Edition](https://www.moddb.com/games/lords-of-magic-special-edition) – Engine: Custom
 [^ref-39]: [Steam Community – Guide to Simple Modding](https://steamcommunity.com/sharedfiles/filedetails/?id=2839540731) – Editing gs.mpq with Ladik's MPQ Editor
 [^ref-40]: [Web Archive – Computer Games Strategy Plus](https://web.archive.org/web/20030704201910/http://www.cdmag.com/articles/009/154/lords_magic_review.html) – Tim Royal review: "Multiplayer: 2-8 players, Internet, LAN, modem, serial"
-[^ref-41]: [Metacritic – Lords of Magic](https://www.metacritic.com/game/lords-of-magic/) – Original game user score 7.9 from 7 ratings (November 2026)
+[^ref-41]: [Metacritic – Lords of Magic](https://www.metacritic.com/game/lords-of-magic/) – Original game user score 7.9 from 7 ratings
 [^ref-42]: [Computer Gaming World, issue 165, April 1998 (Internet Archive)](https://archive.org/details/computer-gaming-world-issue-165-april-1998/page/n187) – Tim Carter, "Lords of Outpost", pp. 190-191; "the initial release of LORDS OF MAGIC is essentially a beta"; one-star rating on the page scan
 [^ref-43]: [PC PowerPlay, issue 23, April 1998 (Internet Archive)](https://archive.org/details/PCPowerplay-023-1998-04/page/n65) – David Wildgoose, pp. 66-68; 74% score box; "the third title in the loosely-collected 'Lords' series from Impressions"
