@@ -10,7 +10,7 @@ series: Police Quest/SWAT
 engine: null
 protagonist: Kurt Wolfe
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'SWAT: Target Liberty is a third-person tactical shooter developed by
   3G Studios and published by Vivendi Games under the Sierra Entertainment label exclusively
   for the PlayStation Portable in October 2007.'
@@ -18,11 +18,11 @@ tags: [2000s, police-quest-swat, shooter, sierra]
 ---
 # SWAT: Target Liberty
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
-SWAT: Target Liberty is a third-person tactical shooter developed by 3G Studios and published by Vivendi Games under the Sierra Entertainment label exclusively for the PlayStation Portable in October 2007.[^ref-1][^ref-38] The game represents a significant departure from the first-person perspective of its PC predecessors, adopting an overhead isometric view that GamesRadar likened to Killzone: Liberation,[^ref-2] a change Sierra producer Paul Pawlicki attributed to the PSP's single analog stick and the need to command two teammates.[^ref-4] Players take command of SWAT Element Leader Kurt Wolfe as he leads his team through a dozen missions across New York City, confronting gang violence and ultimately uncovering a terrorist plot that threatens nuclear devastation.[^ref-3]
+SWAT: Target Liberty is a third-person tactical shooter developed by 3G Studios and published by Vivendi Games under the Sierra Entertainment label exclusively for the PlayStation Portable in October 2007.[^ref-1][^ref-38] The game represents a significant departure from the first-person perspective of its PC predecessors, adopting an overhead isometric view that GamesRadar likened to Killzone: Liberation,[^ref-2] a change Sierra producer Paul Pawlicki attributed to the PSP's single analog stick and the need to command two teammates.[^ref-4] Players take command of SWAT leader Kurt Wolfe as he leads his team through a dozen missions across New York City,[^ref-37] confronting gang violence and ultimately uncovering a terrorist plot that threatens nuclear devastation.[^ref-3]
 
 As the first SWAT game on the PSP,[^ref-22][^ref-25] Target Liberty attempted to bring the franchise's trademark tactical gameplay to portable gaming while maintaining core series values like less-than-lethal weapons and suspect restraint.[^ref-4] The game was marketed as "the most authentic and realistic squad-based tactical combat shooter available for the PSP handheld system," featuring randomized AI placement, team development mechanics, and ad-hoc multiplayer functionality.[^ref-5] Development was overseen with consultation from Ken Thatcher, a 29-year Los Angeles SWAT veteran, to ensure tactical authenticity.[^ref-6]
 
@@ -56,7 +56,7 @@ The game includes a unique first-person sniper view that activates at certain po
 
 ### Structure and Progression
 
-Players take command of Officer Kurt Wolfe and can select two of four SWAT team members to accompany them on every mission.[^ref-4] The campaign comprises 12 missions set in New York City.[^ref-36][^ref-37] Before each operation, players choose their squadmates from a roster of officers with distinct nicknames including "Hollywood," "Python," "Subway," and "Gramps," each possessing unique qualities and stats.[^ref-17] These team members can be assigned to "Blue" and "Red" teams for tactical purposes during missions.[^ref-12]
+Players take command of Officer Kurt Wolfe and can select two of four SWAT team members to accompany them on every mission.[^ref-4] The campaign comprises 12 missions set in New York City.[^ref-36][^ref-37] Before each operation, players choose their squadmates from a roster of officers with distinct nicknames including "Hollywood," "Python," "Subway," and "Gramps," each possessing unique qualities and stats.[^ref-17] The player's team consists of one Blue-team and one Red-team member, chosen from this roster.[^ref-12]
 
 Each SWAT member is unique and has their own attributes and stats, which can be upgraded after every level.[^ref-9] The experience system rewards players for subduing enemies rather than killing them, encouraging tactical restraint over lethal force.[^ref-17] Completing missions by non-lethal means, without casualties or unnecessary kills, earns points that increase the team's stats and skills.[^ref-5]
 
@@ -90,8 +90,8 @@ Some PSP players have since defended the game, with one Reddit post calling it "
 - **Metacritic:** 50/100[^ref-1]
 - **MobyGames Critics:** 46%[^ref-9]
 - **GameFAQs:** "Good" (29 ratings)[^ref-8]
-- **Amazon:** 3.9/5 (15 global ratings)[^ref-5]
-- **IMDB:** 6.3/10[^ref-28]
+- **Amazon:** 3.9/5 (14 global ratings)[^ref-5]
+- **IMDB:** 6.9/10[^ref-28]
 - **GamePressure Users:** 6.4/10[^ref-3]
 
 ## Development
@@ -150,7 +150,7 @@ GamesRadar found a preview build "pretty easy to get into," and was told that by
 
 ### Technical Issues
 
-Reviewers disagreed about the squad AI. IGN and GamePro were critical of it, while GameSpot called teammate AI "pretty good." IGN's Sam Bishop colorfully described the issue: "Hey kids, here's a fun fact for you: did you know that the Special Weapons and Tactics division of our boys in blue is composed of cross-eyed, paint-huffing, speed-walking half-wits that refuse to take orders?"[^ref-17] GamePro found squadmates often got "stuck on obstacles, doorways, or furniture,"[^ref-23] and IGN described men who stood in place being gunned down or ignored repeated requests to subdue a suspect.[^ref-17] GameSpot's contrasting view is cited from its review.[^ref-7]
+Reviewers disagreed about the squad AI. IGN and GamePro were critical of it, while GameSpot called teammate AI "pretty good." IGN's Sam Bishop colorfully described the issue: "Hey kids, here's a fun fact for you: did you know that the Special Weapons and Tactics division of our boys in blue is composed of cross-eyed, paint-huffing, speed-walking half-wits that refuse to take orders?"[^ref-17] GamePro found squadmates often got "stuck on obstacles, doorways, or furniture,"[^ref-23] and IGN described men who stood in place being gunned down or ignored repeated requests to subdue a suspect.[^ref-17]
 
 GamePro criticized targeting, noting that "targeting an enemy yourself ultimately takes far too long,"[^ref-23] and GamesRadar found the overhead view's limited field of vision made transitions to the first-person sniper view disorienting.[^ref-2] The slow movement speed of characters was another common complaint, with critics noting that "the pace of this game is unbearably slow" for a handheld action title.[^ref-11]
 
@@ -175,7 +175,7 @@ GamePro criticized targeting, noting that "targeting an enemy yourself ultimatel
 | SWAT Officer Tony "Subway" Girard | Nolan North |
 | SWAT Officer Allen "Python" Jackson | Michael Ralph |
 
-Voice cast information compiled from IMDB.[^ref-28]
+Cast as listed on IMDb.[^ref-28]
 
 ## Legacy
 
@@ -187,11 +187,11 @@ The game was published during a transitional period for Sierra Entertainment, th
 
 ### Collections
 
-A digital PlayStation Store version was released in 2009 alongside the UMD release and has since been removed from sale.[^ref-40][^ref-41] VGChartz also lists a PlayStation Network version.[^ref-31]
+A digital PlayStation Store version followed on September 30, 2009, two years after the October 2007 UMD release, and has since been removed from sale.[^ref-40][^ref-41] VGChartz also lists a PlayStation Network version.[^ref-31]
 
 ### Fan Projects
 
-No significant fan remakes, modifications or homebrew projects for Target Liberty were found as of 2026-11-11.
+No fan remakes, modifications or homebrew projects for Target Liberty are known.
 
 ### Critical Perspective
 
@@ -252,7 +252,7 @@ The game's legacy is largely one of missed potential. Critics consistently ackno
 [^ref-25]: [VideoGamer – Review](https://www.videogamer.com/reviews/swat-target-liberty-review) – isometric perspective, first PSP SWAT game, Will Freeman review
 [^ref-26]: [GameSpy – Review (Archive)](http://psp.gamespy.com/playstation-portable/swat-target-liberty/831611p1.html) – Cameron Lewis review, "dungeon crawl" criticism
 [^ref-27]: [Reddit – PSP Community](https://www.reddit.com/r/PSP/comments/uhlii8/swat_target_liberty_is_a_hidden_gem_of_a_tactical/) – "hidden gem" user opinion
-[^ref-28]: [IMDB – SWAT: Target Liberty](https://www.imdb.com/title/tt2103242/) – voice cast, 6.3/10 rating, character names
+[^ref-28]: [IMDB – SWAT: Target Liberty](https://www.imdb.com/title/tt2103242/) – voice cast, 6.9/10 rating, character names
 [^ref-29]: [Game Companies Database](https://gamecompanies.com/games/swat-target-liberty) – 3G Studios developer info, Police Quest universe connection
 [^ref-31]: [VGChartz – Sales Data](https://www.vgchartz.com/game/12293/swat-target-liberty/cheats) – 0.03m NA, 0.04m total; PSN listed under Other Versions
 [^ref-32]: [GameFAQs – SWAT: Target Liberty Cheats](https://gamefaqs.gamespot.com/psp/939011-swat-target-liberty/cheats) – cheat entry (L + R + Triangle + Left), invincibility, infinite ammo, Remixed Credits, hard mode unlock
