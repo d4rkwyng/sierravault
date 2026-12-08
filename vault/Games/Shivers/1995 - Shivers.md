@@ -10,7 +10,7 @@ series: Shivers
 engine: SCI32
 protagonist: Unnamed teenager
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: Shivers is a first-person horror adventure game released by Sierra On-Line
   in 1995, a Myst-style puzzle adventure in which the player captures ten spirits called
   Ixupi inside a haunted museum.
@@ -18,7 +18,7 @@ tags: [1990s, adventure, sci, shivers, sierra]
 ---
 # Shivers
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -44,7 +44,7 @@ What distinguished Shivers from contemporaries like Myst and The 7th Guest was i
 
 The narrative begins with a group of teenagers daring the protagonist to spend the night inside Professor Windlenot's abandoned Museum of the Strange and Unusual, located in Mt. Pleasant, Ohio[^ref-7][^ref-3]. The museum was constructed by the eccentric archaeologist Professor Hubert Windlenot, who filled it with strange artifacts and elaborate puzzles before mysteriously dying before its planned 1980 opening[^ref-8]. "Was this place a failed dream or was it the waking nightmare of an eccentric old man?" asks the game's promotional material[^ref-9].
 
-Fifteen years prior to the game's events, two teenagers named Beth Ann Nelson and Merrick Campbell broke into the museum and accidentally released evil spirits called Ixupi from an exhibited set of ancient ceramic vessels[^ref-5][^ref-24][^ref-1]. These malevolent entities from South American legend—their culture based partially on Egyptian mythology—drain the life essence from humans, and they killed both teenagers and Professor Windlenot himself[^ref-3][^ref-1]. Thirteen Ixupi had originally been sealed in their own vessels[^ref-8]; three of the thirteen escaped into the world, leaving ten in the museum[^ref-1]. The ghosts of Beth and Merrick now wander the museum, warning visitors with desperate pleas: "Get out—get out—They are evil!"[^ref-2]
+Fifteen years prior to the game's events, two teenagers named Beth Ann Nelson and Merrick Campbell broke into the museum and accidentally released evil spirits called Ixupi from an exhibited set of ancient ceramic vessels[^ref-5][^ref-24][^ref-1]. These malevolent entities from South American legend—their culture based partially on Egyptian mythology—drain the life essence from humans, and they killed both teenagers and Professor Windlenot himself[^ref-3][^ref-1]. Thirteen Ixupi had originally been sealed in their own vessels[^ref-8]; according to Wikipedia, three of the thirteen escaped into the world, leaving ten in the museum[^ref-1]. The ghosts of Beth and Merrick now wander the museum, warning visitors with desperate pleas: "Get out—get out—They are evil!"[^ref-2]
 
 Once locked inside by their friends with the ominous warning "If you die in the museum tonight, I'll make sure she gives the eulogy at your funeral," the player discovers the horrifying truth about the museum's past[^ref-2]. The Ixupi roam freely throughout the various exhibits, each spirit tied to a specific element—ash, wood, metal, crystal, wax, tar, sand, cloth, water, and lightning[^ref-11]. Players must piece together the mystery by exploring the museum, reading Windlenot's journals, and understanding the ancient curse that binds these spirits to the mortal realm.
 
@@ -54,7 +54,7 @@ The only hope for survival lies in reassembling the ceremonial vessels and captu
 
 ### Interface and Controls
 
-Shivers employs a first-person slideshow-style presentation similar to Myst, where players navigate through pre-rendered still images by clicking on movement hotspots[^ref-2]. The interface uses node-based movement with forward, left, and right directional options controlled via mouse cursor positioning[^ref-5]. Unlike many contemporary Sierra adventures, "Shivers is a Myst-like game" that eschews the traditional parser or icon-based interfaces for a purely point-and-click exploration system[^ref-12].
+Shivers employs a first-person slideshow-style presentation similar to Myst, where players navigate through pre-rendered still images by clicking on movement hotspots[^ref-2]. The interface uses node-based movement with forward, left, and right directional options controlled via mouse cursor positioning[^ref-5]. MacUser called it "a Myst-like game"[^ref-12], and Adventure Gamers noted that "Movement in the game is done via the tried and true point-and-click formula"[^ref-2].
 
 Unusually for FMV games of the era, Shivers provides closed captions for its dialogue[^ref-1], a suggestion by Lead Game Developer Willie Eide[^ref-7]: "Having deaf individuals or hard-of-hearing individuals play our game is very important to me. So we really tried to make sure that the hard-of-hearing person, although he will miss the cool stereo ambient sounds that we have in each of the rooms, will at least be able to play the game and all the puzzles"[^ref-7]. The manual describes the Text On/Off option as "especially designed for people who are hearing-impaired or deaf"[^ref-43]. Wikipedia describes the captions as "somewhat of a deviation from other FMV-based games of the era"[^ref-1].
 
@@ -91,11 +91,11 @@ Unlike pure puzzle games, Shivers incorporates a life meter that depletes when I
 
 PC Gamer awarded Shivers 84%, with reviewer Steve Poole noting that "comparisons between it and earlier titles like Myst and The 7th Guest are inevitable. But fortunately for Sierra—and for puzzle fans—most of those comparisons will be quite favorable"[^ref-17]. However, he criticized the horror elements as ineffective: "it's just not scary. Sure, the museum is full creepy critters and horrifying devices, but any atmosphere of terror they create vanishes when you face the cartoon-like Ixupi—they're closer to Casper than to the essence of evil"[^ref-17].
 
-PC Games Magazine's Hermann Peterscheck similarly praised the atmosphere in a February 1996 review, calling Shivers a game that "will send chills down the spine of any mystery/adventure game lover" while featuring "some of the best sound effects ever in an adventure game"[^ref-18]. He compared the tone as "more Scooby-Doo than Psycho," noting it was less graphic than Sierra's Phantasmagoria[^ref-18].
+Hermann Peterscheck, writing for PC Games (pcgamesmag.com), similarly praised the atmosphere in a February 1996 review, calling Shivers a game that "will send chills down the spine of any mystery/adventure game lover" while featuring "some of the best sound effects ever in an adventure game"[^ref-18]. He compared the tone as "more Scooby-Doo than Psycho," noting it was less graphic than Sierra's Phantasmagoria[^ref-18].
 
 GameSpot gave the game 6.6/10, with Ron Dulin describing it as "a surprising change from the typical Sierra blueprint" and "more like Myst or The 7th Guest than Mystery House or King's Quest VII"[^ref-19]. However, he concluded it was "a game that has a look and feel guaranteed to get your attention, but may lack the depth of play to keep it for the long run"[^ref-19].
 
-Next Generation was more critical, awarding 3/5 stars and citing "the long load times, grating music, and overreaching puzzles keep it mediocre at best"[^ref-41][^ref-1]. MacUser's Roman Loyola gave a negative assessment: "With a name like Shivers, you'd think I'd get really scared while playing this game—or at least get really cold. Actually, I got really bored"[^ref-12].
+*Computer Gaming World* (February 1996) found that "adults will enjoy the truly creepy atmosphere" and, despite an "unfocused" story and "almost laughably cartoonish" Ixupi, concluded that "Shivers provides several hours of enjoyably chilling entertainment"[^ref-44]. Next Generation was more critical, awarding 3/5 stars and citing "the long load times, grating music, and overreaching puzzles keep it mediocre at best"[^ref-41][^ref-1]. MacUser's Roman Loyola gave a negative assessment: "With a name like Shivers, you'd think I'd get really scared while playing this game—or at least get really cold. Actually, I got really bored"[^ref-12].
 
 Quandary's Rosemary Young found that "Shivers was truly a very pleasant surprise," and her verdict opened: "Fun. Fun. Fun. I'm waiting for the next in the series."[^ref-21] Coming Soon Magazine (issue 12) gave an 89% rating, praising the graphics as "truly exceptional with a plethora of details that make the rooms stunningly realistic"[^ref-22].
 
@@ -106,9 +106,9 @@ Adventure Gamers awarded 3.5 out of 5 stars in a 2002 review by Tom Arbour, noti
 Just Adventure's Ray Ivey gave a mixed C grade, acknowledging "This game has a lot going for it. Nice atmosphere, smooth gameplay, and I experienced no technical glitches at all" but ultimately finding "By the time I finished Shivers, I was ready to let an evil spirit get me just to put me out of my misery"[^ref-23].
 
 **Aggregate Scores:**
-- **MobyGames:** 71% (24 critic ratings), as of November 2026[^ref-6]
+- **MobyGames:** 71% (24 critic ratings)[^ref-6]
 - **IMDB:** 8.4/10 (user ratings)[^ref-24]
-- **GOG.com:** 4.7/5 (113 user reviews), as of November 2026[^ref-25]
+- **GOG.com:** 4.7/5 (113 user reviews)[^ref-25]
 - **My Abandonware:** 4.43/5 (56 votes)[^ref-26]
 
 ## Development
@@ -177,7 +177,7 @@ Additionally, Just Adventure's review noted "several extremely interesting eleme
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | September 30, 1995 | Windows 3.x | Initial release (some sources give November 1995)[^ref-28][^ref-6][^ref-19][^ref-1] |
-| Mac | May 30, 1996 | Mac OS | Macintosh port[^ref-1][^ref-42] |
+| Mac | 1996 (reported May 30, 1996) | Mac OS | Macintosh port[^ref-1][^ref-42] |
 | GOG | June 21, 2018 | Windows | Digital re-release via ScummVM; GOG offline installer labelled version 1.02[^ref-30] |
 
 **SCI Interpreter Versions:**[^ref-28]
@@ -213,7 +213,7 @@ Cross-Sierra references include elevator music that later appeared in Phantasmag
 
 ## Voice Cast
 
-Cast per MobyGames' credits, which list these performers as "Actors" for the game's live-action video, shot on blue screen[^ref-27][^ref-3]:
+Cast per MobyGames' credits, which list these performers as "Actors" for the game's live-action video, shot on blue screen; full character names are from IMDb[^ref-27][^ref-3][^ref-24]:
 
 | Character | Actor |
 |-----------|-------------|
@@ -290,7 +290,7 @@ Players have remained fond of it—it holds an 8.4/10 user rating on IMDb and a 
 [^ref-2]: [Web Archive – Adventure Gamers: Shivers Review (Tom Arbour, 2002)](https://web.archive.org/web/20100715131847/http://www.adventuregamers.com/article/id,113/) – 3.5/5 score, gameplay description, game quotes, plot summary
 [^ref-3]: [Adventure Classic Gaming – Shivers Review](https://www.adventureclassicgaming.com/index.php/site/reviews/26/) – technical specifications, production details, development history, random play, 10 Ixupi, 27 puzzles
 [^ref-5]: [Balmoral Software – Shivers](http://www.balmoralsoftware.com/shivers/shivers.htm) – randomization system, gameplay mechanics
-[^ref-6]: [MobyGames – Shivers](https://www.mobygames.com/game/663/shivers/) – critic average 71% (24 ratings, as of November 2026; the separate Moby Score is 7.1), Windows 16-bit release date 1995-09-30, ESRB Teen rating, platform information
+[^ref-6]: [MobyGames – Shivers](https://www.mobygames.com/game/663/shivers/) – critic average 71% (24 ratings; the separate Moby Score is 7.1), Windows 16-bit release date 1995-09-30, ESRB Teen rating, platform information
 [^ref-7]: [Old School Gamer Magazine – Shivers](https://www.oldschoolgamermagazine.com/shivers-exploring-dr-windlenots-mysterious-museum/) – Willie Eide interview, accessibility features, development history
 [^ref-8]: [IGN – Shivers Walkthrough/FAQ](https://www.ign.com/articles/2002/11/22/shivers-walkthroughfaq-378428) – plot details, gameplay analysis
 [^ref-9]: [Amazon – Shivers](https://www.amazon.com/Sierra-Shivers/dp/0871771160) – product description, compatibility issues
@@ -304,11 +304,11 @@ Players have remained fond of it—it holds an 8.4/10 user rating on IMDb and a 
 [^ref-19]: [GameSpot – Shivers Review (archived 2003)](https://web.archive.org/web/20030626065940/http://www.gamespot.com/pc/adventure/shivers/review.html) – 6.6/10 score, Ron Dulin review, "Release Date: 09/30/1995"
 [^ref-20]: [Jeuxvideo.com – Shivers Test](http://www.jeuxvideo.com/articles/0001/00011964-shivers-test.htm) – 17/20 score, French review
 [^ref-21]: [Web Archive – Quandary Review](https://web.archive.org/web/20080611181726/http://www.quandaryland.com/jsp/dispArticle.jsp?index=127) – Rosemary Young review, system requirements
-[^ref-22]: [Web Archive – Coming Soon Magazine: Shivers Review](http://web.archive.org/web/20060228125834/http://www.csoon.com:80/issue12/shivers.htm) – 89% overall score, graphics praise (archived 2006; the live domain now serves a mismatched TLS certificate)
+[^ref-22]: [Web Archive – Coming Soon Magazine: Shivers Review](http://web.archive.org/web/20060228125834/http://www.csoon.com:80/issue12/shivers.htm) – 89% overall score, graphics praise
 [^ref-23]: [Web Archive – Just Adventure Review](https://web.archive.org/web/20111031132518/http://www.justadventure.com/reviews/Shivers/Shivers_Review2.shtm) – C grade, Ray Ivey review, cut content
 [^ref-24]: [IMDB – Shivers](https://www.imdb.com/title/tt0192604/) – 8.4/10 rating, cast information
 [^ref-25]: [GOG.com – Shivers User Reviews](https://www.gog.com/en/game/shivers) – gameplay mechanics, user testimonials
-[^ref-26]: My Abandonware – Shivers *(download link removed: the game is sold commercially)* – user rating, ScummVM compatibility
+[^ref-26]: My Abandonware – Shivers – user rating, ScummVM compatibility
 [^ref-27]: [MobyGames – Shivers Credits](https://www.mobygames.com/game/663/shivers/credits) – full development credits, voice cast
 [^ref-28]: [PCGamingWiki – Shivers](https://www.pcgamingwiki.com/wiki/Shivers) – engine version, technical specifications, compatibility
 [^ref-29]: [The Cutting Room Floor – Shivers](https://tcrf.net/Shivers) – cut content, unused assets, demo leftovers ("the game was released in September instead of November")
@@ -326,3 +326,4 @@ Players have remained fond of it—it holds an 8.4/10 user rating on IMDb and a 
 [^ref-41]: [Internet Archive – Next Generation #17 (May 1996), p. 101](https://archive.org/details/NEXT_Generation_17/page/n106/) – Shivers review scan: "the long load times, grating music, and overreaching puzzles keep it mediocre at best"; rated three stars
 [^ref-42]: [Web Archive – Online Gaming Review News, May 1996](https://web.archive.org/web/19970227065909/http://www.ogr.com/news/news0596.html) – May 30, 1996 entry: "Mac gamers should also note that Shivers was released as well"
 [^ref-43]: [Shivers – Manual (PC), credits page (PDF)](https://archive.org/download/SHIV102/Shivers_-_Manual_-_PC.pdf) – "Designer: Marcia Bales"; "Lead Game Developer: Willie Eide"; "Script Writers: Marcia Bales, Roberta Williams"; cast list with "Male #2" and "Female #2"
+[^ref-44]: [Internet Archive – Computer Gaming World #139 (February 1996)](https://archive.org/details/Computer_Gaming_World_Issue_139) – Shivers review blurb: "Shivers provides several hours of enjoyably chilling entertainment"
