@@ -10,7 +10,7 @@ series: Gobliiins
 engine: 3D
 protagonist: Tchoup, Stucco, Perluis
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Didier Sallustro]
 description: Gobliiins 4 is the fourth installment in the beloved puzzle-adventure
   series that began in 1991, marking the franchise's return after more than fifteen years...
@@ -18,7 +18,7 @@ tags: [2000s, gobliiins, puzzle, sierra]
 ---
 # Gobliiins 4
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -192,7 +192,7 @@ In May 2026 Gobliiins 4 returned in Red Art Games' Gobliiins Collection for Play
 
 ### Sequels
 
-Series creator Pierre Gilhodes developed Gobliiins 5 (titled "GOBLiiiNS5 - The Invasion of the Morglotons"), published by Schnibble Productions and released on Steam in July 2023[^ref-7]. The sequel received "Very Positive" user reviews on Steam (92% of 71 reviews)[^ref-7]. The game was also made available on itch.io for $11 USD[^ref-31]. Gilhodes followed it with Gobliins 6, released on itch.io in February 2026 and on Steam on 13 February 2026[^ref-46]; see [[2026 - Gobliins 6]].
+Series creator Pierre Gilhodes developed Gobliiins 5 (titled "GOBLiiiNS5 - The Invasion of the Morglotons"), published by Schnibble Productions and released on Steam in July 2023[^ref-7]. The sequel received "Very Positive" user reviews on Steam (92% of 71 reviews)[^ref-7]. The game was also made available on itch.io for $11 USD[^ref-31]. Gilhodes followed it with Gobliins 6, released on Steam on 13 February 2026[^ref-46]; see [[2026 - Gobliins 6]].
 
 ### Related Publications
 
@@ -207,9 +207,8 @@ Gilhodes went on to make Gobliiins 5, released in 2023 under the Schnibble Produ
 ## Downloads
 
 **Purchase / Digital Stores**
-- **Gobliiins Collection** (PS5 / Xbox Series / Switch) - Red Art Games digital compilation released May 27, 2026 — the game's first re-release since 2009 ([announcement](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available))
-- No GOG or Steam listing for Gobliiins 4 (checked 2026-11-11)
-- Retail copies occasionally available through secondary markets
+- **Gobliiins Collection** (PS5 / Xbox Series / Switch) - Red Art Games digital compilation released May 27, 2026 ([announcement](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available))
+- No GOG or Steam listing for Gobliiins 4
 
 **Patches & Updates**
 - [Sierra Help - Patches Page](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/GobliiinsSeriesUpdates.html)[^ref-29]
@@ -262,7 +261,7 @@ Gilhodes went on to make Gobliiins 5, released in 2023 under the Schnibble Produ
 [^ref-42]: [The Patches Scrolls – Gobliiins 4](https://www.patches-scrolls.com/gobliiins4.php) – Russian 1.01, Czech/Hungarian/Polish patches
 [^ref-43]: [GOG Wishlist – Gobliiins 4 (Wayback, 2018)](https://web.archive.org/web/20180716170227/https://www.gog.com/wishlist/games/gobliiins_4) – fan comments dated Aug. 22, 2014 and Jun. 25, 2015
 [^ref-44]: [Gematsu – Gobliiins Collection announced for PS5, Xbox Series, and Switch; now available](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available) – May 27, 2026 collection, "first 3D instalment"
-[^ref-45]: [MobyGames – Gobliiins 4](https://www.mobygames.com/game/40608/gobliiins-4/) – MobyScore 6.3 (14 votes), 11 March 2009 Russian release
+[^ref-45]: [MobyGames – Gobliiins 4](https://www.mobygames.com/game/40608/gobliiins-4/) – Moby Score 6.3; players 3.8/5 (14 ratings); 11 March 2009 Russian release
 [^ref-46]: [Steam – GOBLiiNS6](https://store.steampowered.com/app/4293620/GOBLiiNS6/) – Gobliins 6 release date 13 Feb 2026
 [^ref-47]: [GOG.com – Gobliiins pack](https://www.gog.com/en/game/gobliiins_pack) – Gobliiins, Gobliins 2 and Goblins Quest 3, $5.99
 [^ref-48]: [Netto's Game Room – Gobliiins Collection now available](https://www.nettosgameroom.com/2026/05/gobliiins-collection-now-available-on.html) – physical PS5 editions set for 24 September 2026
