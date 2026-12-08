@@ -10,20 +10,20 @@ series: The Incredible Machine
 engine: Physics simulation engine
 protagonist: Sid E. Mouse / Al E. Cat
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Christopher Stevens, Kenneth Rogers, Timothy Steven Clarke, Jan Paul Moorhead, Brian Hahn]
 description: "The Incredible Toon Machine is a 1994 Rube Goldberg-style puzzle game for Windows and Macintosh, published by Sierra On-Line and developed by Jeff Tunnell Productions and Presage Software as an update of Sid & Al's Incredible Toons."
 tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Toon Machine
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
 The Incredible Toon Machine is a puzzle game released in 1994 by [[Sierra On-Line]], developed by [[Jeff Tunnell Productions]] with development work also handled by Presage Software Development Company for both the Windows and Macintosh versions.[^ref-1][^ref-2] The game updates [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] (1993), the cartoon-themed spin-off of The Incredible Machine series, adding a range of in-puzzle animations to its puzzle-solving.[^ref-1]
 
-The game challenges players to complete a series of Rube Goldberg contraptions with crucial parts deliberately left out, using a selection of over 71 gadgets and cartoon-themed items.[^ref-5][^ref-6] While not considered an official part of The Incredible Machine series proper, it was created by designer Chris Cole as "essentially a cartoon version of the same concept."[^ref-7][^ref-36] MobyGames' description lists "130 new mind-crushing puzzles," a player versus player mode and a "Hometoons" facility to design your own levels;[^ref-1][^ref-8] Wikipedia counts 100 puzzles divided into four groups.[^ref-12]
+The game challenges players to complete a series of Rube Goldberg contraptions with crucial parts deliberately left out, using a selection of over 71 gadgets and cartoon-themed items.[^ref-5][^ref-8] While not considered an official part of The Incredible Machine series proper, it has been described as "essentially a cartoon version of the same concept",[^ref-7] and MobyGames credits Chris Cole among its original designers and programmers.[^ref-36] MobyGames' description lists "130 new mind-crushing puzzles," a player versus player mode and a "Hometoons" facility to design your own levels;[^ref-1][^ref-8] Wikipedia counts 100 puzzles divided into four groups.[^ref-12]
 
 What distinguished The Incredible Toon Machine from its more realistic counterparts was the emphasis on cartoon physics and humorous animations. *Computer Gaming World* noted that "the difference in the Toon version is that the result is always some wild animation where the cute, but not cuddly, creatures get anvils on the head and singed by dragon fire in order to get a chuckle out of you."[^ref-8] GamePressure describes the game as intended for younger audiences (from 6 years upwards) and mainly dedicated to kids, with its difficulty and puzzle subject matter adapted accordingly.[^ref-10]
 
@@ -90,7 +90,7 @@ The Home of the Underdogs review, reproduced on MyAbandonware, calls it "one puz
 
 **Aggregate Scores:**
 - **MobyGames:** 93% (from 1 critic rating)[^ref-1]
-- **MyAbandonware:** 4.56/5 (27 user votes, October 2026)[^ref-8]
+- **MyAbandonware:** 4.56/5 (27 user votes)[^ref-8]
 - **GamePressure:** 7.2 (User Rating)[^ref-10]
 
 ## Development
@@ -99,7 +99,7 @@ The Home of the Underdogs review, reproduced on MyAbandonware, calls it "one puz
 
 The Incredible Toon Machine emerged from [[Jeff Tunnell]]'s desire to continue innovating within the puzzle game genre he had helped establish. Tunnell left Dynamix in 1991 to start Jeff Tunnell Productions,[^ref-28] which he founded in early 1992 hoping to return to "the guerrilla model of game development" and make smaller, more innovative games.[^ref-11] The Incredible Machine concept behind it drew on Rube Goldberg's cartoons,[^ref-19] and, as *The Digital Antiquarian* traces it, on Electronic Arts' Pinball Construction Set and the Mouse Trap board game.[^ref-11]
 
-The original The Incredible Machine (1992) was conceived by Tunnell and Slye as early as 1983, but the technology and market weren't ready for such a title until the early 1990s.[^ref-11]
+The original The Incredible Machine (1992) was conceived by Tunnell and Slye as early as 1983, but they "never could sell the vaguely defined idea to a publisher" at the time.[^ref-11]
 
 ### Production
 
@@ -141,9 +141,9 @@ IMDb credits Rob Paulsen as the voice of Sid.[^ref-34] TV Tropes' page for Sid &
 
 ### Technical Achievements
 
-The game's physics simulator engine allowed for complex chain-reaction puzzles with multiple possible solutions.[^ref-11] The Windows CD version introduced animated cut scenes and CD music tracks.[^ref-13] The soundtrack rip's track titles include four classical pieces: "Tocatta en Fugue" (Bach), "Blue Danube" (Johann Strauss II), "The Can Can" (Offenbach) and "Barber of Seville" (Rossini).[^ref-29]
+The game's physics simulator engine allowed for complex chain-reaction puzzles with multiple possible solutions.[^ref-11] The Windows CD version introduced animated cut scenes and CD music tracks.[^ref-13] The soundtrack rip's track titles include four classical pieces: "Tocatta en Fugue", "Blue Danube", "The Can Can" and "Barber of Seville".[^ref-29]
 
-The game featured 21 distinct sound clips and music tracks, with the complete soundtrack totaling 45 minutes and 55 seconds of audio content.[^ref-29] The cartoon animations were noted for their entertainment value, with MobyGames observing that "the Toons adds a whole range of in-puzzle animations that increase the entertainment value of this release."[^ref-1]
+The KHInsider soundtrack rip lists 21 tracks totalling 45 minutes and 55 seconds.[^ref-29] The cartoon animations were noted for their entertainment value, with MobyGames observing that "the Toons adds a whole range of in-puzzle animations that increase the entertainment value of this release."[^ref-1]
 
 ### Version History
 
@@ -190,7 +190,7 @@ Some users reported an "MCI Error: the specified parameter is out of range for t
 
 ### Series Legacy
 
-The Incredible Machine series proved to be one of Sierra On-Line's most enduring franchises, spawning numerous sequels and spin-offs throughout the 1990s and early 2000s.[^ref-35] In October 2009 the series and its intellectual property were acquired by PushButton Labs, founded by Jeff Tunnell;[^ref-19][^ref-37] PushButton Labs was later acquired by Playdom, a division of Disney Interactive, so the rights passed to Disney.[^ref-37]
+The Incredible Machine series continued through further sequels and spin-offs in the 1990s and early 2000s.[^ref-37] In October 2009 the series and its intellectual property were acquired by PushButton Labs, founded by Jeff Tunnell;[^ref-19][^ref-37] PushButton Labs was later acquired by Playdom, a division of Disney Interactive, so the rights passed to Disney.[^ref-37]
 
 ### Collections
 
@@ -248,9 +248,8 @@ The original games remain available through abandonware preservation sites and g
 [^ref-3]: [Dynamix Fandom Wiki – Sid & Al's Incredible Toons](https://dynamix.fandom.com/wiki/Sid_%26_Al%27s_Incredible_Toons) – developer credits, composer credits, Electronic Entertainment review, CGW praise, trading cards
 [^ref-4]: [Wikipedia – Sid & Al's Incredible Toons](https://en.wikipedia.org/wiki/Sid_&_Al's_Incredible_Toons) – review scores, awards, platform information
 [^ref-5]: [Abandonware DOS – The Incredible Toon Machine](https://www.abandonwaredos.com/abandonware-game.php?abandonware=The+Incredible+Toon+Machine&gid=2124) – release date, technical specs, puzzle count
-[^ref-6]: [Sierra Gamers – The Incredible Toon Machine](https://www.sierragamers.com/ti-toon-machine/) – 71 gadgets; descriptive text reproduced from MobyGames
 [^ref-7]: [Alchetron – The Incredible Machine Series](https://alchetron.com/The-Incredible-Machine-(series)) – spin-off status, Chris Cole creation
-[^ref-8]: [MyAbandonware – The Incredible Toon Machine](https://www.myabandonware.com/game/the-incredible-toon-machine-3le) – release dates, description "130 new mind-crushing puzzles"; release listing United States (1994), United States (1995), 71 gadgets, CGW review quote, HOTUD review, user rating 4.56/5 from 27 votes (October 2026)
+[^ref-8]: [MyAbandonware – The Incredible Toon Machine](https://www.myabandonware.com/game/the-incredible-toon-machine-3le) – release dates, description "130 new mind-crushing puzzles"; release listing United States (1994), United States (1995), 71 gadgets, CGW review quote, HOTUD review, user rating 4.56/5 from 27 votes
 [^ref-10]: [GamePressure – The Incredible Toon Machine](https://www.gamepressure.com/games/the-incredible-toon-machine/z03bfe) – user rating, target audience, technical requirements
 [^ref-11]: [The Digital Antiquarian – The Incredible Machine](https://www.filfre.net/2018/06/the-incredible-machine/) – Jimmy Maher, June 2018: Jeff Tunnell Productions founded early 1992, "guerrilla model", physics simulation, multiple solutions, Pinball Construction Set and Mouse Trap influences
 [^ref-12]: [Wikipedia – The Incredible Toon Machine](https://en.wikipedia.org/wiki/The_Incredible_Toon_Machine) – "The game contains 100 puzzles divided into four groups"; Boston Globe 4/5 (June 5, 1995); Computer Player 8/10 (April 1995)
