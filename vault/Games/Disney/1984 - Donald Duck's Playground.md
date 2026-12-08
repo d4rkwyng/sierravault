@@ -10,7 +10,7 @@ series: Disney
 engine: AGI
 protagonist: Donald Duck
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Al Lowe]
 description: Donald Duck's Playground is a 1984 educational game designed by Al Lowe and
   published by Sierra On-Line under license from Walt Disney, in which Donald works
@@ -19,7 +19,7 @@ tags: [1980s, agi, al-lowe, disney, educational, sierra]
 ---
 # Donald Duck's Playground
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -83,9 +83,9 @@ Sierra Chest calls the McDuck Airlines job "by far the fastest money-maker of th
 
 *Family Computing* (August 1986) reviewed it on the 64K Apple, also for the C64/C128, for ages 7 to 11 at $30. T. A. Summers wrote: "I was impressed with how many learning activities can be packed into one program." She and a ten-year-old named Betsy finished the four jobs with a total of $1.19 to spend.[^ref-34]
 
-In *Computer Gaming World* (issue 28, May 1986), Roy Wagner's "The Commodore Key" column covered the C64 version for ages 5 to 10. He wrote that "the Disney characters are well portrayed" and that "the graphics are remarkable, both in appearance and in the fact that hi-res mode was not used," since all graphics were made by redefining most of the C64's 255 character graphics.[^ref-35]
+In *Computer Gaming World* (issue 28, May 1986), Roy Wagner's "The Commodore Key" column covered the C64 version for ages 5 to 10. He wrote that "the Disney characters are well portrayed" and that "the graphics are remarkable, both in appearance and in the fact that hi-res mode was not used," since all graphics were made by redefining most of the C64's 255 character graphics.[^ref-35] Introducing the three Walt Disney/Sierra titles together, Wagner wrote: "These are among the best educational games that I have seen."[^ref-35]
 
-*Page 6* reviewed the Atari ST version in its July/August 1987 issue (issue 28), listing it at £24.95. Les Ellingham called it "probably one of the few, and one of the finest, educational programs filling the gap that seems to exist for the over fives." He found the character control "unnecessarily difficult, especially with a mouse," and noted that each scene loads from disk, which makes the action "extremely slow."[^ref-36]
+*Page 6* reviewed the Atari ST version in its July/August 1987 issue (issue 28), listing it at £24.95. The unsigned review called it "probably one of the few, and one of the finest, educational programs filling the gap that seems to exist for the over fives." He found the character control "unnecessarily difficult, especially with a mouse," and noted that each scene loads from disk, which makes the action "extremely slow."[^ref-36]
 
 *Home Computing Weekly* gave the game 5/5 in its October 1985 issue.[^ref-14] *Your Commodore* gave it 7/10, in a review by Eric Doyle in the December 1985 issue.[^ref-14] *Your Computer* gave it 3/5 in November 1985.[^ref-14]
 
@@ -95,13 +95,14 @@ In *Computer Gaming World* (issue 28, May 1986), Roy Wagner's "The Commodore Key
 
 Modern retrospectives have been mixed. The *Data Driven Gamer* blog gave the C64 version a GAB rating of "Average, but only regarding edutainment value to small children," adding that "anyone older than the target demographic is certain to find this too easy, unsubstantial, and boring."[^ref-15] The same post notes that Sierra produced three licensed Disney computer games in 1984.[^ref-15]
 
-Lemon64 users rate the Commodore 64 version 7.77/10 from 155 votes (as of October 28, 2026).[^ref-14] One user comment there reads: "This kind of game just has no business being as good as it is."[^ref-10] Lemon64 reviewer Northlander scored it 8/10 overall, with 7/10 for graphics, 7/10 for sound and 8/10 for playability.[^ref-10]
+Lemon64 users rate the Commodore 64 version 7.77/10 from 155 votes.[^ref-14] One user comment there reads: "This kind of game just has no business being as good as it is."[^ref-10] Lemon64 reviewer Northlander scored it 8/10 overall, with 7/10 for graphics, 7/10 for sound and 8/10 for playability.[^ref-10]
 
 **Aggregate Scores:**
 - **MobyGames Critics:** 63% (4 ratings)[^ref-26]
-- **Lemon64 Users:** 7.77/10 (155 votes, as of October 28, 2026)[^ref-14]
-- **Lemon Amiga Users:** 6.57/10 (30 votes, as of October 28, 2026)[^ref-23]
-- **MyAbandonware Users:** 4.49/5 (35 votes, as of October 28, 2026)[^ref-16]
+- **Lemon64 Users:** 7.77/10 (155 votes)[^ref-14]
+- **Lemon Amiga Users:** 6.57/10 (30 votes)[^ref-23]
+- **MyAbandonware Users:** 4.49/5 (35 votes)[^ref-16]
+- **MobyGames Players:** 3.9/5 (62 ratings)[^ref-26]
 - **GameFAQs Users:** "Great" (17 ratings for C64; 15 ratings for PC)[^ref-8][^ref-17]
 - **Atarimania Users:** 6.0/10 (2 votes)[^ref-18]
 
@@ -234,7 +235,7 @@ Not every modern reviewer is as warm. *Data Driven Gamer* rated its edutainment 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on Steam, GOG, or other modern digital storefronts (checked 2026-11-11)
+- Not currently available on Steam, GOG, or other modern digital storefronts
 - [GOG Community Wishlist entry](https://www.gog.com/wishlist/games/donald_ducks_playground) — the game's own page on GOG's legacy wishlist (read-only; the wishlist has since moved to the GOG Dreamlist)[^ref-38]
 
 **Download / Preservation (Freeware)**
@@ -290,7 +291,7 @@ Not every modern reviewer is as warm. *Data Driven Gamer* rated its edutainment 
 [^ref-33]: [Compute!'s Gazette, November 1985 – Corrections](https://archive.org/details/computes.gazette/Compute_Gazette_Issue_29_1985_Nov) – "The price is $24.95" correction for the October review
 [^ref-34]: [Family Computing, August 1986 – T. A. Summers, "Donald Duck's Playground"](https://archive.org/details/FamilyComputingIssue041983Dec/Family_Computing_Issue_36_1986_Aug) – reviewed on 64K Apple, also C64/128, "Planned for IBM PC/PCjr", $30, ages 7-11
 [^ref-35]: [Computer Gaming World, issue 28 (May 1986) – Roy Wagner, "The Commodore Key"](https://archive.org/details/cgw_museum_pdfs/cgw_28) – C64 review, ages 5 to 10, character-graphics note, Becky's Toy Store
-[^ref-36]: [Page 6 Magazine, issue 28 (July/August 1987) – Les Ellingham, "Donald Duck's Playground"](https://archive.org/details/Page630Nov87/Page6/Page6-28-Jul87) – Atari ST review, £24.95, control and disk-loading criticisms
+[^ref-36]: [Page 6 Magazine, issue 28 (July/August 1987) – "Donald Duck's Playground"](https://archive.org/details/Page630Nov87/Page6/Page6-28-Jul87) – Atari ST review, £24.95, control and disk-loading criticisms
 [^ref-37]: [Internet Archive – Donald Duck's Playground (U.S. Gold) Instructions](https://archive.org/details/Donald_Ducks_Playground_198x_U.S._Gold_1240_Instructions) – C64 manual title page: "Designed by Al Lowe and the Walt Disney Personal Computer Software Staff", (c) Walt Disney Productions, 1984
 [^ref-38]: [GOG Community Wishlist – Donald Duck's Playground](https://www.gog.com/wishlist/games/donald_ducks_playground) – the game's wishlist entry, read-only with a note that the wishlist moved to the GOG Dreamlist
 [^ref-39]: [ScummVM Wiki – Sierra Game Versions (Wayback, May 18, 2024)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – lists Donald Duck's Playground interpreter 2.001 as 1986-06-08 and the PC release as a booter, version 1.0Q
