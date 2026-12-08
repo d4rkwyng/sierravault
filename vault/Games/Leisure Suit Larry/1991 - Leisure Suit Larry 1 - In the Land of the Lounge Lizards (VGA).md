@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: SCI1
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Christopher Braymen, Al Lowe]
 description: 'Leisure Suit Larry 1: In the Land of the Lounge Lizards VGA is a 1991
   remake of Sierra On-Line''s influential 1987 adult comedy adventure game, featuring
@@ -19,7 +19,7 @@ tags: [1990s, adventure, al-lowe, leisure-suit-larry, sci, sierra]
 ---
 # Leisure Suit Larry 1: In the Land of the Lounge Lizards (VGA)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -73,7 +73,7 @@ Keyboard shortcuts include F5 for Save, F7 for Load, and Ctrl-Q to quit.[^ref-12
 The game is set entirely within the city of Lost Wages over a single evening, with the player having eight real-time hours (seven in the 1987 original) to complete their objective.[^ref-5] The city consists of several distinct locations connected by taxi travel:
 
 - **Lefty's Bar** – The seedy starting location where Larry must acquire essential items and information
-- **Convenience Store (Quiki-Mart)** – Where Larry can purchase necessary supplies
+- **Convenience Store (Quiki-Mart)** – Where Larry can purchase necessary supplies[^ref-54]
 - **Casino** – Features gambling opportunities including blackjack and slot machines
 - **Disco** – Where Larry can attempt to romance Fawn
 - **Wedding Chapel (Quiki-Wed)** – For hasty matrimonial proceedings
@@ -100,7 +100,7 @@ The 1987 original's "Boss Key", which flashed up a fake business graph and then 
 
 According to No Dice No Glory, reviews of the original 1987 release "were mixed".[^ref-15] Computer Gaming World praised the game, stating it "is a lot of fun to play and is very humorous... with good graphics, good design, and good fun provided, who needs 'good taste'?"[^ref-5] The Games Machine awarded the original an 83% score.[^ref-5] *Macworld*, reviewing the 1987 Macintosh original, wrote: "At its best, Leisure Suit Larry surprises you with clever animations that make you laugh… at its worst, the game is offensive."[^ref-15][^ref-5]
 
-The VGA remake received mixed reception upon release. Amiga Action gave the 1991 VGA remake a strong 90% score.[^ref-5] However, Amiga Format was less enthusiastic, awarding only 53%.[^ref-5] Amiga Action's reviewer also warned that on the Amiga, "without a hard drive it is slow and almost a chore to play."[^ref-5] PC Action later gave the remake 4 out of 5 stars.[^ref-5]
+According to Wikipedia, the VGA remake "received mixed reviews from gaming publications".[^ref-5] In August 1991, *Computer Gaming World* reported that Sierra had upgraded the game "into a 256-color 'touch and grope' (no more typing!) version".[^ref-52] Amiga Action gave the 1991 VGA remake a strong 90% score.[^ref-5] However, Amiga Format was less enthusiastic, awarding only 53%.[^ref-5] Amiga Action's reviewer also warned that on the Amiga, "without a hard drive it is slow and almost a chore to play."[^ref-5] PC Action later gave the remake 4 out of 5 stars.[^ref-5]
 
 ### Modern Assessment
 
@@ -127,7 +127,7 @@ This offhand comment sparked the entire concept. Williams agreed, and Lowe set a
 
 ### Production (original 1987 release)
 
-The original 1987 game was written in about three months, followed by two months of beta testing and refinement; Lowe later said he feared he had "blown six months of my life."[^ref-22] Lowe worked primarily from his home for the project.[^ref-21] Artist Mark Crowe, who would later co-create the Space Quest series, created all the graphics in just four weeks while simultaneously working on Space Quest I, completing the art during weekends and evenings.[^ref-22]
+The original 1987 game was written in about three months, followed by two months of beta testing and refinement; Lowe later said he feared he had "blown six months of my life."[^ref-22] Lowe worked primarily from his home for the project.[^ref-21] Artist Mark Crowe, co-creator of the Space Quest series, created all the graphics in just four weeks while simultaneously working on Space Quest I, completing the art during weekends and evenings.[^ref-22]
 
 According to MobyGames' trivia for the 1987 original, Larry owes his first name to a friend of Lowe's "who believed himself to be a great lover", and his surname to economist Arthur Laffer.[^ref-40] According to Esquire, Lowe said in a Reddit AMA that the character was inspired by a Sierra software salesman who bragged about his conquests on sales trips.[^ref-20] In the original's small sprite, Larry's large nose was a technical limitation: "On the standard character, if you add a dot, he had a huge nose. If he had no dot, he had no nose," Lowe explained.[^ref-20]
 
@@ -141,7 +141,7 @@ For the original, Lowe persuaded Ken Williams to try "something new: beta-testin
 - **Art Designer:** Bil Skirvin (credited as William D. Skirvin)
 - **Lead Programmer:** Oliver Brelsford
 - **Witty Text and Documentation:** Josh Mandel
-- **Music:** Christopher G. Braymen (composer); Al Lowe (theme song composer); Mark Seibert (music director)[^ref-1][^ref-48][^ref-23]
+- **Music:** Christopher G. Braymen (composer); Al Lowe (theme song composer); Mark Seibert (music director)[^ref-1][^ref-48]
 
 The remake's credits do not list Chuck Benton;[^ref-48] it was the 1987 original whose end credits included him, as creator of *Softporn Adventure*.[^ref-5]
 
@@ -245,8 +245,8 @@ The game's success proved especially remarkable given the piracy it suffered. Si
 
 - **Software Publishers Association (1988):** Best Adventure, or Fantasy/Role-Playing Program of 1987 (1987 original)[^ref-5]
 - **ACE Magazine (February 1991, issue #41):** Greatest Games of All Time, Arcade Adventures section (1987 original)[^ref-40]
-- **Computer Gaming World (November 1996):** ranked the 69th best game of all time (1987 original)[^ref-5]
-- **Computer Gaming World (November 1996):** #5 Funniest Computer Game (1987 original)[^ref-5][^ref-40]
+- **Computer Gaming World (November 1996):** ranked the 69th best game of all time (listed as "Leisure Suit Larry, Sierra, 1988"; version not specified)[^ref-5][^ref-53]
+- **Computer Gaming World (November 1996):** #5 Funniest Computer Game (listed as "Leisure Suit Larry, Sierra, 1986"; version not specified)[^ref-5][^ref-40][^ref-53]
 - **TIME Magazine (2012):** Selected for All-TIME 100 Video Games list (1987 original)[^ref-33]
 
 ### Collections
@@ -347,7 +347,6 @@ Al Lowe himself perhaps best captured the series' enduring appeal: "We never tri
 
 [^ref-22]: [Al Lowe's Website – Softporn History](https://allowe.com/games/larry/inside-stories/softporn.html) – complete development history, production details
 
-[^ref-23]: [MIDI Music Adventures – LSL1 Soundtrack](https://www.midimusicadventures.com/queststudios/digital-soundtracks/lsl1/) – soundtrack details, audio specifications
 
 [^ref-25]: [Sierra Help Pages – LSL1 VGA Help](https://sierrahelp.com/Games/LeisureSuitLarry/LSL1VGAHelp.html) – system requirements, technical issues
 
@@ -361,7 +360,7 @@ Al Lowe himself perhaps best captured the series' enduring appeal: "We never tri
 
 [^ref-33]: [TIME – All-TIME 100 Video Games (Wayback, 16 Nov 2012)](https://web.archive.org/web/20121116214206/http://techland.time.com/2012/11/15/all-time-100-video-games/slide/all/) – award recognition
 
-[^ref-35]: [GOG Database](https://www.gogdb.org/product/1207662033) – digital distribution information
+[^ref-35]: [GOG Database](https://www.gogdb.org/product/1207659158) – digital distribution information
 
 [^ref-37]: [NY Post – Al Lowe Interview (Archived)](https://web.archive.org/web/20121108084927/http://www.nypost.com/p/blogs/gamereport/leisure_suit_larry_creator_making_Z6I5YvLcAW15aqgSFTSx9N) – remake development philosophy
 
@@ -390,3 +389,6 @@ Al Lowe himself perhaps best captured the series' enduring appeal: "We never tri
 [^ref-50]: [GOG API – Leisure Suit Larry (product 1207659158)](https://api.gog.com/v2/games/1207659158) – bundle record: gogReleaseDate 2013-01-17
 
 [^ref-51]: [Metro – Super sexist Leisure Suit Larry franchise is being delisted from Steam (1 May 2025)](https://metro.co.uk/2025/05/01/super-sexist-leisure-suit-larry-franchise-delisted-steam-23007502/) – Steam post: Leisure Suit Larry 1 through 7 "will 'soon' be leaving Steam"; owners can still play and redownload them
+[^ref-52]: [Computer Gaming World, issue 85 (August 1991) – Industry News](https://archive.org/details/Computer_Gaming_World_Issue_85) – "upgraded Leisure Suit Larry in the Land of the Lounge Lizards into a 256-color 'touch and grope' (no more typing!) version"
+[^ref-53]: [Computer Gaming World, issue 148 (November 1996)](https://archive.org/details/Computer_Gaming_World_Issue_148) – "69. Leisure Suit Larry Sierra, 1988"; Funniest list "5. Leisure Suit Larry Sierra 1986"
+[^ref-54]: [GameFAQs – Walkthrough by odino](https://gamefaqs.gamespot.com/pc/917513-leisure-suit-larry-1-in-the-land-of-the-lounge-lizards/faqs/36594/walkthrough) – walkthrough naming the Quiki-Mart
