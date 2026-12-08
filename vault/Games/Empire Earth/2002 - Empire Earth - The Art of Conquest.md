@@ -10,14 +10,14 @@ series: Empire Earth
 engine: Titan
 protagonist: N/A (Strategy Game)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'Empire Earth: The Art of Conquest is the official expansion pack for
   the real-time strategy game Empire Earth, developed by Mad Doc Software and published by Sierra Entertainment in 2002.'
 tags: [2000s, empire-earth, sierra, strategy]
 ---
 # Empire Earth: The Art of Conquest
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Empire Earth: The Art of Conquest is the official expansion pack for the real-ti
 
 The Art of Conquest introduced three new single-player campaigns set in ancient Rome, the Pacific Theater of World War II, and a futuristic Asian campaign involving the colonization of Mars.[^ref-1] Each of the 21 pre-designed civilizations gained unique powers, buildings, or units, adding new strategic depth to both single-player and multiplayer modes.[^ref-4] The expansion also added two new civilizations—Japan and Korea[^ref-5]—along with enhanced multiplayer functionality taking advantage of Sierra's redesigned online matchmaking service.[^ref-4]
 
-Development of the expansion was transferred from Stainless Steel Studios, creators of the original Empire Earth, to Mad Doc Software because the former studio was occupied developing Empires: Dawn of the Modern World.[^ref-1] Despite mixed critical reception, with reviewers noting it felt more like a mission pack than a full expansion, the game found an audience among dedicated Empire Earth fans who appreciated the new content and the ambitious Space Age additions.[^ref-6]
+Development of the expansion was transferred from Stainless Steel Studios, creators of the original Empire Earth, to Mad Doc Software because the former studio was occupied developing Empires: Dawn of the Modern World.[^ref-1] Critical reception was mixed, with reviewers noting it felt more like a mission pack than a full expansion.[^ref-6]
 
 > [!info]- Game Info
 > **Developer:** Mad Doc Software[^ref-1]
@@ -65,9 +65,9 @@ Variable difficulty was added to scenarios which had not received it in patches 
 
 ### Puzzles and Mechanics
 
-The expansion introduced civilization powers as a major new strategic element. Powers are special abilities available only in the expansion pack, costing civilization points to acquire during game setup.[^ref-14] These powers give players significant tactical advantages—for example, the Kingdom of Italy's Metallurgy power allows paying building costs with gold or iron interchangeably, while Great Britain's S.A.S. unit can plant demolitions and swim across water.[^ref-4]
+The expansion introduced civilization powers as a major new strategic element. Powers are special abilities available only in the expansion pack, costing civilization points to acquire during game setup.[^ref-14] These powers give players significant tactical advantages—for example, the Kingdom of Italy's Metallurgy power allows paying building costs with gold or iron interchangeably, while Great Britain's S.A.S. unit can plant demolitions and swim across water.[^ref-3]
 
-The Space Age introduced entirely new mechanics including the building of spaceports and spaceships,[^ref-1] orbital space stations as new wonders, and meteor storms as calamities.[^ref-8] Robots replace Citizens in the Nano Age and infantry in the Space Age, and Space Age farms no longer need citizens to manage them.[^ref-7] The expansion also added futuristic military technologies such as the anti-missile battery, which can destroy incoming missiles in one hit.[^ref-14]
+The Space Age introduced entirely new mechanics including the building of spaceports and spaceships,[^ref-1] orbital space stations as new wonders, and meteor storms as calamities.[^ref-9] Robots replace Citizens in the Nano Age and infantry in the Space Age, and Space Age farms no longer need citizens to manage them.[^ref-7] The expansion also added futuristic military technologies such as the anti-missile battery, which can destroy incoming missiles in one hit.[^ref-14]
 
 ## Reception
 
@@ -79,20 +79,20 @@ IGN's Steve Butts gave the expansion 7.8/10, with breakdown scores of 8.0 for pr
 
 GameSpot's Tom Chick was particularly harsh, awarding only 5.2/10 and calling it "this disappointing addition to Stainless Steel Studios' everything-and-the-kitchen-sink real-time strategy game doesn't do much to justify its steep $30 price tag."[^ref-17] He criticized the Space Age content specifically, noting "Compared with the other 14 epochs in Empire Earth, space in The Art of Conquest is almost as empty as the real thing" and describing spaceships as "essentially big, ugly boats."[^ref-17]
 
-PC Zone UK rated it 84/100, while PC Gamer gave it only 51/100,[^ref-18] stating "You're left with the feeling that someone decided that an add-on was a good way to get you to pay more for 'Empire Earth's bounteous content overflow."[^ref-16] ActionTrip scored it 51/100, noting "the AI still wasn't tweaked properly" and that "units still act aggressively; blindly rushing forth to battle and disregarding the orders they've been given."[^ref-16] All Game Guide scored it 80, Game Over Online 78, Gamers' Temple 74 and Armchair Empire 68.[^ref-16]
+PC Zone UK rated it 84/100, while PC Gamer gave it only 51/100,[^ref-18] stating "You're left with the feeling that someone decided that an add-on was a good way to get you to pay more for 'Empire Earth's bounteous content overflow."[^ref-16] ActionTrip scored it 51/100, noting "the AI still wasn't tweaked properly" and that "units still act aggressively; blindly rushing forth to battle and disregarding the orders they've been given."[^ref-16] All Game Guide scored it 80, Game Over Online 78, Gamers' Temple 74 and Armchair Empire 68.[^ref-16] At the other end, Computer Gaming World, Gamer's Pulse and G4 TV each scored it 40/100; Computer Gaming World called it "A huge letdown that only the most hardcore Empire Earth fan might enjoy."[^ref-16]
 
 ### Modern Assessment
 
-Over time, the expansion has developed a dedicated following among strategy game enthusiasts, with many appreciating its ambition despite its flaws. Community members have noted that "this program is over 10 years old, but still captivates your imagination."[^ref-10] The game maintains an active modding community and fan-maintained servers that keep multiplayer alive years after official server shutdown.
+One buyer review noted that "this program is over 10 years old, but still captivates your imagination."[^ref-10] Fan projects such as the NeoEE Lobby Client replace the official multiplayer servers.[^ref-21]
 
-On Steam, Empire Earth: Gold Edition includes The Art of Conquest expansion, with 3 further campaigns and 18 scenarios. The store page states that the official multiplayer servers have been taken offline and that playing over the Internet is no longer possible. It lists Windows 10 or Windows 11 as the required operating system, and its user reviews are rated Very Positive (91% of 271 positive).[^ref-38]
+On Steam, Empire Earth: Gold Edition includes The Art of Conquest expansion, with 3 further campaigns and 18 scenarios. The store page states that the official multiplayer servers have been taken offline and that playing over the Internet is no longer possible. It lists Windows 10 or Windows 11 as the required operating system, and its user reviews are rated Very Positive (92% of 340 positive).[^ref-38]
 
 **Aggregate Scores:**
 - **Metacritic:** 63/100 (Mixed or Average based on 13 critic reviews)[^ref-16]
 - **GameRankings:** 66.13%[^ref-18]
-- **IMDb:** 7.6/10 (15 ratings)[^ref-19]
+- **IMDb:** 7.5/10 (20 ratings)[^ref-19]
 
-**Rankings (as of archived data):**
+**Rankings (GameRankings, archived December 2012):**
 - Overall Rank: #8,140
 - PC Rank: #1,976
 - 2002 Games Rank: #582
@@ -139,7 +139,7 @@ The Art of Conquest built upon the Titan engine used in the original Empire Eart
 
 ### Cut Content
 
-One 2003 GameFAQs user review noted that "the English campaigns are gone" from the expansion's campaign line-up.[^ref-25] A Global Ranking System was originally planned and described on the box of the European release, but was never implemented.[^ref-26]
+One 2003 GameFAQs user review noted that "the English campaigns are gone" from the expansion's campaign line-up.[^ref-25]
 
 ### Version History
 
@@ -182,8 +182,7 @@ The game was designed for Windows 98 and relies on components not well-supported
 
 - Ed Lima composed the main theme of the original Empire Earth, which features Latin lyrics: "Terra imperium, Terra imperium, Armipotentis, Hostilis, Formidabilis, Sanguinis, Aedifico, Exploro, Imperator, Supera, Terra tua, Terra tua."[^ref-29]
 - Roman units speak Latin phrases, with centurions exclaiming "vini, vidi, vici" when selected.[^ref-6]
-- The game features "cyber ninjas" as a unique Space Age unit, which GameSpy highlighted in their review: "It's got three new campaigns, a new epoch and cyber ninjas. What more could Empire Earth want?"[^ref-3]
-- Robots replace Citizens in the Nano Age and infantry in the Space Age, with Nano Age farms run by robots and Space Age farms requiring no citizen management.[^ref-7]
+- Japan's Cyber Ninja power, available in Epoch XV, gives a cloaked unit that can set a "logic bomb" to disable a building temporarily.[^ref-9] GameSpy highlighted it in its review: "It's got three new campaigns, a new epoch and cyber ninjas. What more could Empire Earth want?"[^ref-3]
 - The official forums featured a Latin anti-cheating warning: "O cheaters, if you do not mend your ways, know that you will suffer a dreadful fate."[^ref-30]
 
 **Cheat Codes:**[^ref-11]
@@ -213,8 +212,8 @@ The original Empire Earth received significant recognition which helped promote 
 ### Collections
 
 - **Empire Earth Gold Edition** – 2003 (GameFAQs gives March 6; Steam and Wikipedia give May 6) - Included both the original Empire Earth and The Art of Conquest expansion[^ref-1][^ref-38][^ref-39]
-- **Empire Earth: Platinum Edition** (Europe) - Alternative regional naming[^ref-26]
-- **Empire Earth: Complete** (Japan) - Japanese market release[^ref-26]
+- **Empire Earth: Platinum Edition** (Europe) - Listed with a release date of March 21, 2003[^ref-39]
+- **Empire Earth: Complete** (Japan) - Listed with a release date of February 28, 2003[^ref-39]
 
 The game is currently available digitally through GOG.com as part of the Empire Earth Gold Edition package.[^ref-42]
 
@@ -227,10 +226,10 @@ Sierra announced that matchmaking services for Empire Earth and The Art of Conqu
 The community has maintained the game through various projects:
 
 - **NeoEE Lobby Client** - Replaces official multiplayer servers, adds new language support, fixes bugs, and adds new content[^ref-21]
-- **Empire Earth Community (empireearth.eu)** - Provides compatibility fixes and maintains multiplayer functionality with no alteration to original gameplay[^ref-31]
-- **EPO_EEMOD** - A major modification adding new technological trees, buildings, shadows, larger lots, spaceships, anti-missile defense, wall and tower models, special units, gates, and enhanced wall resistance[^ref-33]
+- **Empire Earth Community (empireearth.eu)** - Provides compatibility fixes and maintains multiplayer functionality[^ref-31]
+- **EPO_EEMOD** - A modification adding a new technological tree and new buildings[^ref-33]
 
-Empire Earth: Gold Edition, which includes The Art of Conquest, launched on Steam on May 26, 2026, published by Rebellion, which announced the series as "available on Steam for the first time ever".[^ref-41][^ref-38]
+Empire Earth: Gold Edition, which includes The Art of Conquest, launched on Steam on May 26, 2026, published by Rebellion, which announced the series as "available on Steam for the first time ever".[^ref-41] The Steam page lists Stainless Steel Studios, Mad Doc Software and Xtended Realities as developers.[^ref-38]
 
 ### Related Publications
 
@@ -245,14 +244,14 @@ Empire Earth: Gold Edition, which includes The Art of Conquest, launched on Stea
 
 Empire Earth: The Art of Conquest represents an ambitious but ultimately uneven attempt to expand one of the most comprehensive real-time strategy games of its era. While the original Empire Earth was praised for its unusual scope—spanning from prehistory to a speculative future—the expansion struggled to add meaningful depth beyond quantity. As IGN's Steve Butts observed: "While it's a solid game, there's just not enough here to compel me to reawaken the substantial addiction the first game generated."[^ref-6]
 
-The Space Age additions, while conceptually interesting, failed to live up to their potential. GameSpot's Tom Chick noted that "compared with the other 14 epochs in Empire Earth, space in The Art of Conquest is almost as empty as the real thing."[^ref-17] The expansion exemplified a common challenge in strategy game design: adding more content doesn't necessarily create a richer experience. Some community members were even harsher, with one fan stating: "To put it bluntly, it is terrible, even for an expansion pack" and "In my opinion, this should have been a patch, not an expansion!"[^ref-36]
+The Space Age additions, while conceptually interesting, failed to live up to their potential. GameSpot's Tom Chick noted that "compared with the other 14 epochs in Empire Earth, space in The Art of Conquest is almost as empty as the real thing."[^ref-17] The expansion exemplified a common challenge in strategy game design: adding more content doesn't necessarily create a richer experience. One forum reviewer, who said they had looked only at the demo version, was harsher: "To put it bluntly, it is terrible, even for an expansion pack" and "In my opinion, this should have been a patch, not an expansion!"[^ref-36]
 
-Despite these criticisms, The Art of Conquest has maintained a dedicated fanbase who appreciate its civilization powers system and the nostalgic appeal of its epic scope. The active modding community and fan-maintained servers demonstrate that for a subset of strategy enthusiasts, the game continues to offer compelling gameplay more than two decades after release. Its legacy lies not in revolutionizing the genre but in demonstrating both the possibilities and limitations of expansion pack design in the early 2000s RTS landscape.
+The Art of Conquest's legacy lies not in revolutionizing the genre but in demonstrating both the possibilities and limitations of expansion pack design in the early 2000s RTS landscape.
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- [GOG - Empire Earth Gold Edition](https://www.gog.com/game/empire_earth_gold_edition) - $5.99 (as of October 2026), includes base game and expansion
+- [GOG - Empire Earth Gold Edition](https://www.gog.com/game/empire_earth_gold_edition) - $5.99, includes base game and expansion
 - [Steam - Empire Earth Gold Edition](https://store.steampowered.com/app/254760/) - includes base game and expansion
 
 **Preservation**
@@ -291,19 +290,18 @@ Despite these criticisms, The Art of Conquest has maintained a dedicated fanbase
 [^ref-22]: [GameSpy (Wayback Machine)](https://web.archive.org/web/20070205214950/http://pc.gamespy.com/pc/empire-earth-the-art-of-conquest/) – multiplayer specifications
 [^ref-24]: [Empire Earth Community – Help](https://empireearth.eu/help/) – technical issues, networking ports, DirectX information
 [^ref-25]: [GameFAQs – Review](https://gamefaqs.gamespot.com/pc/561395-empire-earth-the-art-of-conquest/reviews/48407) – cut content, audio issues
-[^ref-26]: [GameFAQs – FAQs Page](https://gamefaqs.gamespot.com/pc/561395-empire-earth-the-art-of-conquest/faqs) – alternate titles, planned features
 [^ref-27]: [GPstore Australia (Wayback Machine)](https://web.archive.org/web/20030523232854/http://www.gpstore.com.au/product.x?1456542) – Australian release date, pricing
 [^ref-28]: [GameSpot – Version Information (Wayback Machine)](https://web.archive.org/web/20070929161557/http://www.gamespot.com/pc/strategy/empireearththeartofc/similar.html?mode=versions) – regional release dates, Capcom publishing
 [^ref-29]: [Reddit – Ed Lima Composer Thread](https://www.reddit.com/r/empireearth/comments/6ctzyx/ed_lima_the_composer_of_the_first_empire_earth/) – main theme lyrics
 [^ref-30]: [VU Games Forums (Wayback Machine)](https://web.archive.org/web/20070404214955/http://forums.vugames.com/category.jspa?categoryID=30) – anti-cheating warning, forum activity
 [^ref-31]: [Empire Earth Community](https://empireearth.eu/) – community project maintaining compatibility fixes and multiplayer
 [^ref-32]: [Shacknews – Server Shutdown (Wayback Machine)](https://web.archive.org/web/20090531141202/http://www.shacknews.com/onearticle.x/55173) – server shutdown details, date
-[^ref-33]: [ModDB – EPO Mod](https://www.moddb.com/mods/empire-earth-aoc-by-epomod) – mod features
+[^ref-33]: [ModDB – EPO Mod](https://www.moddb.com/mods/empire-earth-aoc-by-epomod) – mod description: "new technological tree and new buildings"
 [^ref-35]: [AbeBooks – Strategy Guide](https://www.abebooks.com/9780761539810/Empire-Earth-Art-Conquest-Primas-0761539816/plp) – guide details, ISBN, page count
 [^ref-36]: [Wildfire Games Forum – Review Discussion](https://wildfiregames.com/forum/topic/349-game-review-empire-earth-art-of-conquest/) – community reception, criticism
 [^ref-37]: [MobyGames – Empire Earth: The Art of Conquest credits](https://www.mobygames.com/game/8037/empire-earth-the-art-of-conquest/credits/) – Mad Doc Software credits: producer, lead designer, lead programmer, executive direction
 [^ref-38]: [Steam – Empire Earth: Gold Edition](https://store.steampowered.com/app/254760/) – Gold Edition includes The Art of Conquest; publisher Rebellion
-[^ref-39]: [GameFAQs – Empire Earth: The Art of Conquest Data](https://gamefaqs.gamespot.com/pc/561395-empire-earth-the-art-of-conquest/data) – release data: "Empire Earth: Gold Edition | US | Sierra Entertainment | … | 03/06/03"
+[^ref-39]: [GameFAQs – Empire Earth: The Art of Conquest Data](https://gamefaqs.gamespot.com/pc/561395-empire-earth-the-art-of-conquest/data) – release data: "Empire Earth: Gold Edition | US | Sierra Entertainment | … | 03/06/03"; Platinum Edition (EU) 03/21/03; Complete (JP) 02/28/03
 [^ref-40]: [MobyGames – Empire Earth: The Art of Conquest](https://www.mobygames.com/game/8037/empire-earth-the-art-of-conquest/) – Windows release dates: United States 2002-09-16
 [^ref-41]: [Rebellion – Empire Earth: Classic strategy series is now available on Steam](https://rebellion.com/empire-earth-classic-strategy-series-is-now-available-on-steam/) – 26th May 2026: "now available on Steam for the first time ever"; Gold Editions include The Art of Conquest
 [^ref-42]: [GOG – Empire Earth Gold Edition](https://www.gog.com/game/empire_earth_gold_edition) – GOG store listing for the Gold Edition; its update notes cover The Art of Conquest main menu
