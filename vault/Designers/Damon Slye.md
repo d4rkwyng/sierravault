@@ -5,11 +5,11 @@ birth_year: 1962
 death_year: null
 notable_games: ["Red Baron", "Stellar 7", "Arcticfox", "Aces of the Pacific"]
 companies: ["Dynamix", "Mad Otter Games"]
-last_updated: '2026-12-06'
+last_updated: '2026-12-08'
 ---
 # Damon Slye
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ The return came "just before 2007," when Tunnell crossed the street in front of 
 
 By 2010 his priorities had changed: "My goals are different now. They are, in this order: #1 Have a great place to work #2 Stay in business (otherwise #1 goes away) #3 Build great games #4 Make a lot of money in games."[^ref-12]
 
-In September 2009 Gamasutra reported that Mad Otter had acquired the rights to Red Baron, Red Baron II and Red Baron 3D, and was offering a $1,500 reward to the first person to deliver the complete original source code for any of the three.[^ref-28] At Mad Otter he led Ace of Aces (2008) and the free-to-play MMORPG Villagers and Heroes, released on October 27, 2011, which Wikipedia lists him as directing.[^ref-5][^ref-23] In late 2013 Mad Otter sought $250,000 on Kickstarter for a new Red Baron game. The campaign, which ran from October 22 to November 22, 2013, ended with $40,493 pledged by 1,118 backers, and Polygon reported in 2015 that "The campaign failed."[^ref-29][^ref-20][^ref-26]
+In September 2009 Gamasutra reported that Mad Otter had acquired the rights to Red Baron, Red Baron II and Red Baron 3D, and was offering a $1,500 reward to the first person to deliver the complete original source code for any of the three.[^ref-28] Mad Otter Games is now the listed developer and publisher of the Red Baron Pack on Steam.[^ref-41] At Mad Otter he led Ace of Aces (2008) and the free-to-play MMORPG Villagers and Heroes, released on October 27, 2011, which Wikipedia lists him as directing.[^ref-5][^ref-23] In late 2013 Mad Otter sought $250,000 on Kickstarter for a new Red Baron game. The campaign, which ran from October 22 to November 22, 2013, ended with $40,493 pledged by 1,118 backers, and Polygon reported in 2015 that "The campaign failed."[^ref-29][^ref-20][^ref-26]
 
 In July 2026 MassivelyOP reported that Mad Otter had posted a memo to Villagers and Heroes players disclosing that generative AI had been used for placeholder splash screens. It quoted Slye: "AI is a tool in our toolbox like any other." He also said that 99% of the art in the game is human-made and that the studio planned to replace the splash screens with an in-house or professionally painted version.[^ref-30]
 
@@ -81,7 +81,7 @@ Roles follow MobyGames' credit list for Slye[^ref-2] unless another source is gi
 
 | Year | Title | Role |
 |------|-------|------|
-| 1983 | Stellar 7 (Apple II; published by Software Entertainment Company, 1984 by Penguin Software) | Programmer (MobyGames); he wrote the 3Space engine and then the game[^ref-2][^ref-12] |
+| 1983 | Stellar 7 (Apple II; published by Software Entertainment Company, 1984 by Penguin Software[^ref-40]) | Programmer (MobyGames); he wrote the 3Space engine and then the game[^ref-2][^ref-12] |
 | 1985 | Sword of Kadash | Additional Designer (uncredited, per the Dynamix fan wiki)[^ref-7]; released 1985 for Apple II and Commodore 64[^ref-4][^ref-24] |
 | 1986 | Arcticfox | Programmer[^ref-2] |
 | 1987 | Skyfox II: The Cygnus Conflict | Creator[^ref-2] |
@@ -119,8 +119,8 @@ Roles follow MobyGames' credit list for Slye[^ref-2] unless another source is gi
 [^ref-4]: [Dynamix - Wikipedia](https://en.wikipedia.org/wiki/Dynamix) — Founded 1984 in Eugene by Tunnell and Slye; bought by Sierra in 1990 during Red Baron's development
 [^ref-5]: [Choicest Games - Where Are They Now: Damon Slye (September 2014)](https://www.choicestgames.com/2014/09/where-are-they-now-damon-slye.html) — left Dynamix 1994; Mad Otter co-founded 2007; Ace of Aces (2008), Villagers and Heroes (2011); 2013 Red Baron Kickstarter
 [^ref-6]: [IndieGameBusiness - Running a Successful Indie Studio with Damon Slye (January 2, 2024)](https://indiegamebusiness.com/running-a-successful-indie-studio-with-industry-veteran-and-dynamix-co-founder-damon-slye/) — writer's summary of his podcast advice on scope and features
-[^ref-7]: [Damon Slye - Dynamix Wiki](https://dynamix.fandom.com/wiki/Damon_Slye) — fan wiki; cited only for the uncredited Sword of Kadash room design
-[^ref-8]: [Damon Slye LinkedIn Profile](https://www.linkedin.com/in/damonslye/) — (login-walled; dossier copy 2026-01-14) recommendations by David McClurg and a LinkedIn user
+[^ref-7]: [Damon Slye - Dynamix Wiki](https://dynamix.fandom.com/wiki/Damon_Slye) — fan wiki; cited only for his uncredited role as an additional designer on Sword of Kadash
+[^ref-8]: [Damon Slye LinkedIn Profile](https://www.linkedin.com/in/damonslye/) — recommendations by David McClurg and a LinkedIn user
 [^ref-9]: [Damon Slye Chapter I - Talkin'Games (August 20, 2018)](https://web.archive.org/web/20220524162409/https://talkingames.com/damon-slye-chapter-i/) — met Tunnell at his store; EA/Sierra/Broderbund quote; Tunnell's failed partnership with "Software Entertainment Company", then "that's how we founded Dynamix"
 [^ref-10]: [Dynamix's Adventures - Retro365 Blog (August 23, 2024)](https://retro365.blog/2024/08/23/dynamixs-adventures/) — Dynamix founded 1984; Project Firestart designed by Tunnell and Slye, "considered the first survival horror game"
 [^ref-12]: [Gamasutra - Interview: Slye and the Dynamix of Game Development (Alexander Brandon, September 2, 2010)](https://www.gamedeveloper.com/game-platforms/interview-slye-and-the-dynamix-of-game-development) — 3Space; idealism and risk quotes; Great Warplanes letter; Ken Williams; burnout; Bunten; goals
@@ -148,3 +148,5 @@ Roles follow MobyGames' credit list for Slye[^ref-2] unless another source is gi
 [^ref-37]: [MobyGames - Stellar 7 (1990)](https://www.mobygames.com/game/938/stellar-7/) — DOS credits: Producer, Damon Slye; Designer, Damon Slye
 [^ref-38]: [MobyGames - David Wolf: Secret Agent (DOS) credits](https://www.mobygames.com/game/1610/david-wolf-secret-agent/credits/dos/) — Design: Kevin Ryan, Damon Slye; Producer: Damon Slye; Flight Model: Damon Slye
 [^ref-39]: [MobyGames - A-10 Tank Killer](https://www.mobygames.com/game/2467/a-10-tank-killer/) — DOS credits: Director, Damon Slye; Design, Jerry Luttrell and Damon Slye; Mission Design, David Selle and Damon Slye
+[^ref-40]: [MobyGames – Stellar 7 (1983)](https://www.mobygames.com/game/39286/stellar-7/) — publishers Software Entertainment Company and Penguin Software, Inc.
+[^ref-41]: [Steam – Red Baron Pack](https://store.steampowered.com/app/263940/Red_Baron_Pack/) — Developer: Mad Otter Games; Publisher: Mad Otter Games
