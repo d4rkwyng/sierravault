@@ -7,12 +7,12 @@ first_release: 1986
 last_release: 1995
 total_games: 7
 genre: "Adventure, Comedy"
-last_updated: '2026-11-30'
+last_updated: '2026-12-08'
 ---
 
 # Space Quest Series
 
-<small style="color: gray">Last updated: November 30, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -76,7 +76,7 @@ The games give Roger many ways to die. In *Space Quest II*, "there are many ways
 
 ## Critical Reception
 
-*Space Quest II* was well received and seen by critics as an improvement over the first game.[^ref-2] In November 1996 *Computer Gaming World* named *Space Quest IV* the funniest game of all time: "Roger Wilco and friends transformed every sci-fi time-travel cliche".[^ref-25] The two games made after the Two Guys split, *Space Quest V* and *Space Quest 6*, "were never as well-regarded as those the Two Guys From Andromeda developed together," according to Game Developer.[^ref-4] The series as a whole has been called a set of "beloved cult classics" and influential adventure games of their era.[^ref-2]
+Sierra's annual report for the year ended March 31, 1996 said the company had "released six titles plus an anthology, and sold more than 1.2 million copies in this series."[^ref-41] *Space Quest II* was well received and seen by critics as an improvement over the first game.[^ref-2] In November 1996 *Computer Gaming World* named *Space Quest IV* the funniest game of all time: "Roger Wilco and friends transformed every sci-fi time-travel cliche".[^ref-25] The two games made after the Two Guys split, *Space Quest V* and *Space Quest 6*, "were never as well-regarded as those the Two Guys From Andromeda developed together," according to Game Developer.[^ref-4] The series as a whole has been called a set of "beloved cult classics" and influential adventure games of their era.[^ref-2]
 
 ## Cancelled Projects
 
@@ -84,11 +84,11 @@ The games give Roger many ways to die. In *Space Quest II*, "there are many ways
 Sierra started a seventh Space Quest in early 1997, with Scott Murphy as director. An August 1997 collection carried a promo announcing a "late 1998" release, but development was paused before the end of the year in favour of other projects, and it formally ended with Sierra's 1999 layoffs.[^ref-2][^ref-6] When the project was shelved, the team's e-mail to fans said they would "move to other projects at Sierra On-Line": many to the *Babylon 5* space combat game, due in Holiday 1998, and others to the *Babylon 5* adventure game, due in 1999.[^ref-6] A separate 3D action-adventure reboot by Escape Factory, rumoured in 2002 and aimed at consoles, was also cancelled.[^ref-2][^ref-1] See [[CXL - Space Quest VII - Return to Roman Numerals|Space Quest VII]].
 
 ### SpaceVenture
-Mark Crowe and Scott Murphy reunited for a Kickstarter-funded spiritual successor, *SpaceVenture*. The campaign reached its goal in its final hours in June 2012,[^ref-7] but the game, promised for February 2013, spent about a decade in development.[^ref-19][^ref-20] It reached Kickstarter backers on September 16, 2022,[^ref-19] entered Steam Early Access on April 1, 2025,[^ref-20][^ref-21] and had its full release on December 23, 2025.[^ref-21]
+Mark Crowe and Scott Murphy reunited for a Kickstarter-funded spiritual successor, *SpaceVenture*. The campaign reached its goal in its final hours in June 2012,[^ref-7] but the game, promised for February 2013, spent about a decade in development.[^ref-19][^ref-20] It reached Kickstarter backers on September 16, 2022,[^ref-40] entered Steam Early Access on April 1, 2025,[^ref-20][^ref-21] and had its full release on December 23, 2025.[^ref-21]
 
 ## New Space Quest (Guillotine Games)
 
-On October 12, 2026, MMMera, Inc. announced a new, original *Space Quest*, developed by Guillotine Games for PC via Steam.[^ref-35][^ref-36] The first teaser had premiered the day before, October 11, at Portland Retro Gaming Expo, with voice work by [[Josh Mandel]].[^ref-35][^ref-37] The player character is a new hero, Mayday McCoy, not Roger Wilco.[^ref-38][^ref-39] Steam lists the release date as "Coming soon" as of November 30, 2026; Adventure Game Hotspot lists 2027.[^ref-38][^ref-39] Gamesfinity notes that the announcement does not name series creators [[Mark Crowe]] or [[Scott Murphy]].[^ref-35] The Steam page's AI disclosure says, "Some marketing and key art was created with AI assistance."[^ref-38]
+On October 12, 2026, MMMera, Inc. announced a new, original *Space Quest*, developed by Guillotine Games for PC via Steam.[^ref-35][^ref-36] The first teaser had premiered the day before, October 11, at Portland Retro Gaming Expo, with voice work by [[Josh Mandel]].[^ref-35][^ref-37] The player character is a new hero, Mayday McCoy, not Roger Wilco.[^ref-38][^ref-39] Steam lists the release date as "Coming soon"; Adventure Game Hotspot lists 2027.[^ref-38][^ref-39] Gamesfinity notes that the announcement does not name series creators [[Mark Crowe]] or [[Scott Murphy]].[^ref-35] The Steam page's AI disclosure says, "Some marketing and key art was created with AI assistance."[^ref-38]
 
 ## Legacy
 
@@ -128,7 +128,7 @@ On October 12, 2026, MMMera, Inc. announced a new, original *Space Quest*, devel
 - **2001** — [[2001 - Space Quest - The Lost Chapter|The Lost Chapter]] — Developer: Vonster D. Monster, Download: [SpaceQuest.net](https://spacequest.net/misc/fanfiction/fangames/). The finished game was announced on February 1, 2001, after a demo on November 29, 2000, which is the year (2000) SpaceQuest.net gives.[^ref-10][^ref-33][^ref-34]
 - **2003** — [[2003 - Space Quest 0 - Replicated|SQ0: Replicated]] — Developer: Jeff Stewart, Download: [SpaceQuest.net](https://spacequest.net/misc/fanfiction/fangames/)[^ref-10]
 - **2011** — [[2011 - Space Quest - Vohaul Strikes Back|Vohaul Strikes Back]] — Developer: Team VSB, Download: [Download](https://www.sqvsb.com/). Wikipedia dates the release to December 22, 2011; SpaceQuest.net lists 2012.[^ref-10][^ref-23][^ref-31]
-- **2012** — [[2012 - Space Quest - Incinerations|Incinerations]] — Developer: Chris Ushko / Box of Mystery, Download: [Download](https://boxofmystery.com/games/incinerations/). Both SpaceQuest.net and the game's own page place it in 2012.[^ref-9][^ref-10]
+- **2012** — [[2012 - Space Quest - Incinerations|Incinerations]] — Developer: Chris Ushko / Box of Mystery, Download: [Download](https://boxofmystery.com/games/incinerations/). SpaceQuest.net places it in 2012,[^ref-10] as does the game's vault page.
 
 ### Spiritual Successors
 
@@ -171,8 +171,8 @@ On October 12, 2026, MMMera, Inc. announced a new, original *Space Quest*, devel
 [^ref-9]: [Space Quest: Incinerations](https://boxofmystery.com/games/incinerations/) – Fan game project by Box of Mystery
 [^ref-10]: [SpaceQuest.net - Fan games](https://spacequest.net/misc/fanfiction/fangames/) – Makers of Lost Chapter (Vonster D Monster), Replicated (Jeff Stewart), VSB (Vohaul Strikes Back Team), Incinerations (Cris Ushko), SQ2 VGA (Infamous Adventures)
 [^ref-11]: [GOG - Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – Changelog (20 February 2026): "Space Quest 1: Added VGA version of the game"
-[^ref-12]: [GOG - Space Quest 4+5+6](https://www.gog.com/en/game/space_quest_4_5_6) – Store page, checked 2026-10-16
-[^ref-13]: [Steam - Space Quest Collection](https://store.steampowered.com/app/10110/Space_Quest_Collection/) – Sierra / Activision, released Jul 23, 2009; store page checked 2026-10-16
+[^ref-12]: [GOG - Space Quest 4+5+6](https://www.gog.com/en/game/space_quest_4_5_6) – Store page
+[^ref-13]: [Steam - Space Quest Collection](https://store.steampowered.com/app/10110/Space_Quest_Collection/) – Developer Sierra, publisher Activision; Steam lists the release date as Sep 1, 2006
 [^ref-14]: [MobyGames - Space Quest IV](https://www.mobygames.com/game/143/space-quest-iv-roger-wilco-and-the-time-rippers/) – "the dark future of Space Quest XII"; first in the series to abandon the text parser
 [^ref-15]: [MobyGames - Space Quest V](https://www.mobygames.com/game/144/space-quest-v-the-next-mutation/) – Starfleet Academy parody; "plenty of opportunities for the hero to die horribly"
 [^ref-16]: [MobyGames - Space Quest 6](https://www.mobygames.com/game/145/space-quest-6-roger-wilco-in-the-spinal-frontier/) – First CD-ROM-only entry; SVGA; immediate retry after death; sci-fi movie parody
@@ -198,5 +198,7 @@ On October 12, 2026, MMMera, Inc. announced a new, original *Space Quest*, devel
 [^ref-35]: [Games Finity - New Space Quest announced for PC, with Josh Mandel in the teaser](https://www.gamesfinity.com/news/space-quest-new-game-announced/) – Rex Cartridge, Oct 13, 2026: MMMera, Inc. "announced on October 12, 2026"; teaser "premiered on Sunday, October 11, at Portland Retro Gaming Expo"; "Josh Mandel ... does the voice work in it"; "The release does not name Crowe or Murphy"
 [^ref-36]: [Games Press - MMMera, Inc. Announces Federal SPACE QUEST Trademark Registration and First Teaser for Original New Game (Wayback, October 14, 2026)](https://web.archive.org/web/20261014072236/https://www.gamespress.com/MMMera-Inc-Announces-Federal-SPACE-QUEST-Trademark-Registration-and-Fi) – press release dated "Monday, October 12, 2026"; "New York, NY (October 12, 2026) - MMMera, Inc. announced"; "original new SPACE QUEST game under development at Guillotine Games"; teaser "premiered Sunday, October 11, at Portland Retro Gaming Expo"; "voice work by Josh Mandel"
 [^ref-37]: [Proven Gamer - Space Quest Is Back! Mayday McCoy in a Brand-New Adventure](https://provengamer.com/2026/10/13/space-quest-is-back-roger-wilco-returns-in-a-brand-new-adventure/) – Aurum, October 13, 2026: "The first teaser for the new game premiered on October 11 at the Portland Retro Gaming Expo"; "developed by Guillotine Games"; "voice work from Josh Mandel"
-[^ref-38]: [Steam - Space Quest](https://store.steampowered.com/app/5361810/Space_Quest/) – Developer Guillotine Games; Publisher MMMera, Inc; Release Date: "Coming soon" (store page as of 2026-11-30); "You play Mayday McCoy a reluctant hero"; AI disclosure: "Some marketing and key art was created with AI assistance."
+[^ref-38]: [Steam - Space Quest](https://store.steampowered.com/app/5361810/Space_Quest/) – Developer Guillotine Games; Publisher MMMera, Inc; Release Date: "Coming soon"; "You play Mayday McCoy a reluctant hero"; AI disclosure: "Some marketing and key art was created with AI assistance."
 [^ref-39]: [Adventure Game Hotspot - Space Quest brand to relaunch in 2027 with original installment](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) – Jack Allin, October 13, 2026: "Release date 2027"; "players won't be walking in the space boots of Roger Wilco this time. Instead it's pilot Mayday McCoy"
+[^ref-40]: [Time Extension – SpaceVenture releasing to backers next month after a decade in development (August 2022)](https://www.timeextension.com/news/2022/08/spaceventure-releasing-to-backers-next-month-after-a-decade-in-development) – "This will arrive next month on Friday 16th September via email"
+[^ref-41]: [Sierra On-Line, Form 10-K for fiscal year ended March 31, 1996 (SEC EDGAR, Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "SPACE QUEST … The Company has released six titles plus an anthology, and sold more than 1.2 million copies in this series"
