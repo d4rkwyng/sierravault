@@ -10,7 +10,7 @@ series: Lords Series
 engine: GameScript (PostScript-based)
 protagonist: Player-created Lord
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Keith Zizza]
 description: 'Lords of Magic: Special Edition is a 1998 fantasy strategy game from Impressions
   Games that combines turn-based exploration with real-time combat and resource management,
@@ -19,13 +19,13 @@ tags: [1990s, impressions, lords-series, sierra, strategy]
 ---
 # Lords of Magic: Special Edition
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
-Lords of Magic: Special Edition is a fantasy strategy game that combines turn-based exploration with real-time combat and resource management,[^ref-1] set in the world of Urak.[^ref-3] Released in 1998 as an enhanced version of the original Lords of Magic (December 1997), the Special Edition addresses numerous bugs and shortcomings while adding substantial new content including the Legends of Urak Quest Pack, a lord editor, 8 new buildings, 17 new monsters, and 5 new storylines based on legendary characters.[^ref-2] Computer Games Strategy Plus's July 1998 announcement also listed a map editor among its enhancements.[^ref-6] The exact release date is given differently by different sources: Sierra announced September 15, 1998, GameRankings lists September 30, and GOG and GOGDB list November 7, 1998 (see Version History).[^ref-6][^ref-23][^ref-3][^ref-29] The game is published today by Rebellion on GOG and Steam.[^ref-3][^ref-9] The game was developed by Impressions Games and published by Sierra On-Line, and GOG's store page describes it as "a fine mix of the best qualities from Heroes of Might and Magic and Lords of the Realm."[^ref-3]
+Lords of Magic: Special Edition is a fantasy strategy game that combines turn-based exploration with real-time combat and resource management,[^ref-1] set in the world of Urak.[^ref-3] Released in 1998 as an enhanced version of the original Lords of Magic (December 1997), the Special Edition addresses numerous bugs and shortcomings while adding substantial new content including the Legends of Urak Quest Pack, a lord editor, 8 new buildings, 17 new monsters, and 5 new storylines based on legendary characters.[^ref-2] Computer Games Strategy Plus's July 1998 announcement also listed a map editor among its enhancements.[^ref-6] The exact release date is given differently by different sources: Sierra announced September 15, 1998, GameRankings and GameSpot list September 30, and GOG and GOGDB list November 7, 1998 (see Version History).[^ref-6][^ref-23][^ref-13][^ref-3][^ref-29] The game is published today by Rebellion on GOG and Steam.[^ref-3][^ref-9] The game was developed by Impressions Games and published by Sierra On-Line, and GOG's store page describes it as "a fine mix of the best qualities from Heroes of Might and Magic and Lords of the Realm."[^ref-3]
 
-The game tasks players with defeating Balkoth, Lord of Death, who has unleashed a nightmare of war and terrorism across Urak after a thousand years of peace.[^ref-3] Players can choose from eight different faiths—Life, Death, Order, Chaos, Air, Earth, Fire, and Water—each with distinct strengths and weaknesses; Wikipedia counts over 160 different spells, which differ for each faction.[^ref-5] PC Gamer's review of the original counts "more than 160 different military units, each well designed for its specific faith."[^ref-18] Chris Beatrice, general manager of Impressions, declared that "Lords of Magic Special Edition is the game we always wanted to make. The game ties together all of the rich diverse elements that make up classic high fantasy and weaves from them a wonderful, different story every time you play."[^ref-6]
+The game tasks players with defeating Balkoth, Lord of Death, who has unleashed a nightmare of war and terrorism across Urak after a thousand years of peace.[^ref-3] The game has eight different faiths—Life, Death, Order, Chaos, Air, Earth, Fire, and Water—each with distinct strengths and weaknesses; Death, Balkoth's faith, becomes playable only after the game has been finished once.[^ref-5][^ref-7] Wikipedia counts over 160 different spells, which differ for each faction.[^ref-5] PC Gamer's review of the original counts "more than 160 different military units, each well designed for its specific faith."[^ref-18] Chris Beatrice, general manager of Impressions, declared that "Lords of Magic Special Edition is the game we always wanted to make. The game ties together all of the rich diverse elements that make up classic high fantasy and weaves from them a wonderful, different story every time you play."[^ref-6]
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-1]
@@ -54,11 +54,11 @@ After completing the game once by defeating Balkoth, players unlock a new campai
 
 Lords of Magic: Special Edition is described as a "hybrid RPG/Strategy game" that combines multiple gameplay systems.[^ref-10] The game operates on two distinct levels: a turn-based strategic map where players maneuver armies and manage resources, and real-time tactical combat when forces engage the enemy.[^ref-1] The interface requires significant learning investment—as one review noted, "Lords of Magic is complex, and attempting to play without reading the 100 pages of instructions will result in a big headache."[^ref-11]
 
-The game controls primarily via mouse and keyboard, with the strategic layer featuring a bird's-eye and isometric perspective.[^ref-12] Combat transitions to real-time battles where players can control individual units, though PC Gamer's review of the original called the combat system "awkward",[^ref-18] and GameSpot's Special Edition review found it still "extremely difficult to target the enemy units" at close quarters.[^ref-13] One notable technical limitation is that the game cannot run in any resolution other than 640x480, nor can it be windowed.[^ref-7]
+The game controls primarily via mouse and keyboard, with the strategic layer featuring a bird's-eye and isometric perspective.[^ref-12] Combat transitions to real-time battles where players can control individual units, though PC Gamer's review of the original called the combat system "awkward",[^ref-18] and GameSpot's Special Edition review found it still "extremely difficult to target the enemy units" at close quarters.[^ref-13] One notable technical limitation is that the game cannot run in any resolution other than 640x480, nor can it be windowed.[^ref-7][^ref-12]
 
 ### Structure and Progression
 
-Players begin by selecting one of eight faiths (Air, Earth, Fire, Water, Life, Death, Order, or Chaos) and choosing their Lord type from three classes: Warrior, Mage, or Thief.[^ref-14] Each faith has distinct characteristics, with unique military units, magical creatures, spells, and strategic advantages that fundamentally alter the gameplay experience.[^ref-5]
+Players begin by selecting a faith (Air, Earth, Fire, Water, Life, Order, or Chaos; the Death faith unlocks only after the game has been finished once)[^ref-5][^ref-7] and choosing their Lord type from three classes: Warrior, Mage, or Thief.[^ref-14] Each faith has distinct characteristics, with unique military units, magical creatures, spells, and strategic advantages that fundamentally alter the gameplay experience.[^ref-5]
 
 The game features extensive character progression with different maximum experience levels for different unit types:[^ref-10]
 - **Military Units:** Maximum level 5
@@ -95,27 +95,27 @@ Building management occurs across 8 distinct capitals that players vie to contro
 
 Lords of Magic and its Special Edition received mixed to positive reviews, with critics acknowledging the game's ambitious scope while noting persistent technical issues. Most surviving contemporary reviews cover the original 1997 release rather than the Special Edition. In its March 1998 review of the original, PC Gamer awarded 82%, with reviewer Keith Sullivan listing as highs "Great strategic depth; well-designed units; strong AI; epic scope" and as lows "Combat system is awkward; the interface has a few problems; initial release buggy."[^ref-18] Sullivan concluded that "Lords of Magic is a deep, fun game; it just needs some tweaking to be really great."[^ref-18]
 
-GameSpot gave the Special Edition 7/10, with Michael E. Ryan noting that "The Special Edition corrects a number of flaws and adds several new features but somehow ends up being only a tiny bit more appealing than its predecessor."[^ref-13] The original release had received a lower 6.3/10 from GameSpot, with the reviewer lamenting that "Lords of Magic seems like the perfect strategy game... Unfortunately, LOM falls far short of its potential."[^ref-19]
+GameSpot gave the Special Edition 7/10, with Michael E. Ryan noting that "The Special Edition corrects a number of flaws and adds several new features but somehow ends up being only a tiny bit more appealing than its predecessor."[^ref-13] The original release had received a lower 6.3/10 from GameSpot, with the reviewer lamenting that "On the surface, Lords of Magic seems like the perfect strategy game... Unfortunately, LOM falls far short of its potential."[^ref-19]
 
 Reviewing the original, PC Gamer UK was notably less impressed, awarding only 56% and declaring it "the most clumsy and out-dated game I've seen for years."[^ref-20] The reviewer criticized the design philosophy: "you do not make a good game by pulling a hundred half-baked ideas out of the unoriginality hat and then bouncing them all off some mad kind of wall."[^ref-20]
 
 GameCenter's February 1998 review of the original delivered a harsh 4/10, with Hugh Falk noting that "Lords of Magic is riddled with bugs, and the real tragedy is that my hypothetical box cover would have suited its contents more accurately."[^ref-21] Computer Games Strategy Plus's Tim Royal offered a more nuanced take on the original, describing the experience poetically: "Lords of Magic smells, acts, and cries like a muconium drenched infant, but its baby blue eyes put a tractor beam lock onto your soul, screaming 'Keep me!'"[^ref-22]
 
-For the Special Edition, Computer Games Strategy Plus's Jim Pedicord (December 1, 1998) wrote that "many of the frustrating bugs apparent in the original have been rectified," while noting that "the multiplayer aspects are still extremely slow" and listing multiplayer as "2-4 players, Internet, LAN, modem, serial."[^ref-39] The Electric Playground's John McLean-Foreman reviewed it on August 25, 1999, giving it 6.5/10 (reader score 4.5/10).[^ref-40] GameRankings additionally lists Computer Games Magazine at 4/5 and Games First! at 4/5.[^ref-23] Game Revolution's January 1998 review of the original assigned a B+ grade under the headline "It's like a Warcraft and Ultima fruit-roll-up!"[^ref-11][^ref-17]
+For the Special Edition, Computer Games Strategy Plus's Jim Pedicord (December 1, 1998) wrote that "many of the frustrating bugs apparent in the original have been rectified," while noting that "the multiplayer aspects are still extremely slow" and listing multiplayer as "2-4 players, Internet, LAN, modem, serial."[^ref-39] The Electric Playground's John McLean-Foreman reviewed it on August 25, 1999, giving it 6.5/10 (reader score 4.5/10).[^ref-40] GameRankings additionally lists Computer Games Magazine at 4/5 and Games First! at 4/5.[^ref-23] Computer Gaming World's February 1999 review by Tim Carter, headlined "It's a Better LORDS OF MAGIC, but So What?", judged that "LOM:SE is a much better product than the original. The bugs are gone and there's a smooth running and relatively fast game interface," but concluded the game "ends up a bit too slow and with too few units, spells, and other goodies to make it compelling."[^ref-42] Game Revolution's January 1998 review of the original assigned a B+ grade under the headline "It's like a Warcraft and Ultima fruit-roll-up!"[^ref-11][^ref-17]
 
 ### Modern Assessment
 
 The Home of the Underdogs write-up reproduced on My Abandonware calls it "one of the best strategy games ever made" and argues that it, "much more so than G.O.D.'s overhyped Age of Wonder, deserves to be considered the true spiritual sequel to SimTex's acclaimed Master of Magic."[^ref-24] The same write-up quotes Games Domain's review of the Special Edition, which praised its atmosphere: "LOM:SE is lush with atmosphere. The strategic component, where you will maneuver all your armies and characters in a turn-based environment, is beautiful." That review concluded the game was "the best computer implementation I've yet seen of pencil-and-paper fantasy campaigning for one, with all the trimmings."[^ref-24]
 
-Steam user reviews are "Very Positive" at 92% approval.[^ref-9] GOG.com users rate it 4.2/5 based on 120 reviews (as of November 2026).[^ref-3] However, some modern players find it dated—one Steam reviewer noted: "It might be a great game in 1997 but it is at best mediocre in 2025."[^ref-25] Another defended it: "OG Sierra development at it's finest. Just remember the game is almost 30 yrs old, so it's not a modern interface, and there is no hand-holding."[^ref-25]
+Steam user reviews are "Very Positive" at 92% approval.[^ref-9] GOG.com users rate it 4.2/5 from 892 ratings (120 written reviews).[^ref-3] However, some modern players find it dated—one Steam reviewer noted: "It might be a great game in 1997 but it is at best mediocre in 2025."[^ref-25] Another defended it: "OG Sierra development at it's finest. Just remember the game is almost 30 yrs old, so it's not a modern interface, and there is no hand-holding."[^ref-25]
 
 **Aggregate Scores:**
 - **GameRankings (Original):** 76.50% (4 reviews)[^ref-26]
 - **GameRankings (Special Edition):** 73.75% (4 reviews)[^ref-23]
 - **MobyGames:** 77% critics aggregate[^ref-27]
 - **Steam:** Very Positive (92%)[^ref-9]
-- **GOG.com:** 4.2/5 (120 reviews, as of November 2026)[^ref-3]
-- **My Abandonware:** 4.43/5 (7 votes)[^ref-24]
+- **GOG.com:** 4.2/5 (892 ratings, 120 reviews)[^ref-3]
+- **My Abandonware:** 4.5/5 (8 votes)[^ref-24]
 
 ## Development
 
@@ -129,7 +129,7 @@ Impressions Games, described as "a small part of the Sierra family," developed t
 
 The original Lords of Magic shipped in December 1997; the Home of the Underdogs write-up describes "a wonderful concept bogged down by a frustrating amount of bugs and unfulfilled promises."[^ref-24] Computer Games Strategy Plus's review noted the game "shows signs of being delivered into the cuddling arms of gamers well short of its due date," describing numerous technical issues including disappearing hired champions, crashes from the high-level zoom feature, and units getting caught in "endless decision loops."[^ref-22]
 
-Sierra responded with multiple patches, culminating in the Special Edition release in 1998 (Sierra announced September 15; GameRankings lists September 30; GOG and GOGDB list November 7) which incorporated all updates and patches along with substantial new content.[^ref-6][^ref-23][^ref-3][^ref-29] The Special Edition was announced with an estimated retail price of $39.95, with existing Lords of Magic owners eligible for a $20 rebate.[^ref-6] New features included the Legends of Urak Quest Pack, improved AI, custom maps, eight new magical creatures, 17 new wandering monsters, and new buildings, artifacts, and spells.[^ref-6] The announcement also listed a map editor, though Game Revolution's review of the original already praised "the nice map editor"[^ref-17] and eBay's Special Edition listing describes "The map editor, available in the original edition."[^ref-14] GameSpot's review of the Special Edition, by contrast, refers to "the new map editor."[^ref-13]
+Sierra responded with multiple patches, culminating in the Special Edition release in 1998 (Sierra announced September 15; GameRankings and GameSpot list September 30; GOG and GOGDB list November 7) which incorporated all updates and patches along with substantial new content.[^ref-6][^ref-23][^ref-3][^ref-29] The Special Edition was announced with an estimated retail price of $39.95, with existing Lords of Magic owners eligible for a $20 rebate.[^ref-6] New features included the Legends of Urak Quest Pack, improved AI, custom maps, eight new magical creatures, 17 new wandering monsters, and new buildings, artifacts, and spells.[^ref-6] The announcement also listed a map editor, though Game Revolution's review of the original already praised "the nice map editor"[^ref-17] and eBay's Special Edition listing describes "The map editor, available in the original edition."[^ref-14] GameSpot's review of the Special Edition, by contrast, refers to "the new map editor."[^ref-13]
 
 **Development Credits:**[^ref-27]
 - **Lead Design:** [[Chris Beatrice]]
@@ -178,17 +178,17 @@ The modding community discovered "there is enough customization out there to mak
 |---------|------|----------|-------|
 | 1.0 | December 2, 1997 | Windows | Original release (NA)[^ref-5] |
 | 1.02 | By December 30, 1997 | Windows | Patch mentioned in GameSpot's original review[^ref-19] |
-| 1.03 | Undated | Windows | Update (lomv103b)[^ref-28] |
+| Update 1 (lomv103b) | Undated | Windows | Patch listed by Sierra Help as "Update 1"[^ref-28] |
 | 2.0 | Undated | Windows | Patch with enhancements and bug fixes[^ref-28] |
 | 2.0a | Undated | Windows | Last official patch for the original release[^ref-12][^ref-28] |
-| Special Edition | 1998 (announced for Sept. 15 by CGSP; Sept. 30 per GameRankings and Wikipedia's text; Nov. 7 per GOG and GOGDB; CGSP's product line reads "11/98") | Windows | Retail release[^ref-5][^ref-6][^ref-23][^ref-3][^ref-29] |
+| Special Edition | 1998 (announced for Sept. 15 by CGSP; Sept. 30 per GameRankings, GameSpot and Wikipedia's text; Nov. 7 per GOG and GOGDB; the product lines of CGSP and CGW read "11/98") | Windows | Retail release[^ref-5][^ref-6][^ref-23][^ref-13][^ref-3][^ref-29][^ref-42] |
 | 3.01 | Undated | Windows | Special Edition update; last official patch[^ref-12][^ref-28] |
 | 3.02 | March 11, 2007 | Windows | Unofficial community patch by ascension64, first released[^ref-7] |
 | 3.02 Build 0014.3 | December 11, 2007 | Windows | Latest build of the unofficial patch[^ref-7] |
 
 **GOG/Steam Digital Versions:**[^ref-29]
 - **GOG Release:** July 23, 2009
-- **Steam Release:** December 3, 2015[^ref-34]
+- **Steam Listing:** Steam lists the release date as November 19, 1997, a date that predates the Special Edition[^ref-34]
 - **Current GOG Version:** v3.01, 552.6 MB (English), 537.9 MB (French)
 
 ### Technical Issues
@@ -225,7 +225,7 @@ Press Ctrl+C before entering codes:
 - Its `cheatbalkoth` command adds one to the count of Balkoth kills, allowing play as Death without killing Balkoth
 
 **Secret Character:**
-Select Legends of Urak from the starting screen and click the very center dot in the middle of the circle of life. IGN describes the result as a new playable character,[^ref-30] while the GameFAQs walkthrough calls it a secret quest, put in "to show thanks to the Germans who helped in the making of this game."[^ref-15]
+Select Legends of Urak from the starting screen and click the very center dot in the middle of the circle of life. IGN describes the result as a new playable character,[^ref-30] while the GameFAQs walkthrough calls it a secret quest, put in "to show thanks to the Germans who helped in the making of this game."[^ref-15] Wikipedia describes it as the second Order adventure, which "is only activated by clicking in the centre of the circle of life in the quests menu and has a unique lord named Sigfried who transforms as the game progresses."[^ref-5]
 
 **Development Trivia:**
 - According to patch author ascension64, the game uses Blizzard's DLLs and contains references to battle.net[^ref-7]
@@ -254,7 +254,7 @@ Discogs lists the release under the Electronic, Classical, and Stage & Screen ge
 
 ### Sales and Commercial Impact
 
-Specific sales figures are not available in the research data. The game was released at an estimated retail price of $39.95, with existing Lords of Magic owners eligible for a $20 rebate when purchasing the Special Edition.[^ref-6] The game has remained commercially available through digital distribution, first on GOG.com (July 23, 2009) and later on Steam (December 3, 2015), currently priced at €4.99.[^ref-34]
+Specific sales figures are not available in the research data. The game was released at an estimated retail price of $39.95, with existing Lords of Magic owners eligible for a $20 rebate when purchasing the Special Edition.[^ref-6] The game has remained commercially available through digital distribution, first on GOG.com (July 23, 2009) and later on Steam, which lists the release date as November 19, 1997 (a date that predates the Special Edition), currently priced at €4.99.[^ref-34]
 
 ### Collections
 
@@ -273,7 +273,7 @@ MobyGames lists the Special Edition as included in later compilations: Best of S
 
 The modding community has remained active despite the game's age. Notable fan projects include:[^ref-7]
 - **Unofficial 3.02 Patch** (Build 0014.3) by ascension64 – Comprehensive community patch fixing numerous bugs and adding features
-- **LoMSE Update Mod** by Meogron (2024) – "Fixes lot of errors with artifacts, spell sounds and makes some unit, artifact and minor spell balances"[^ref-36]
+- **LoMSE Update Mod** by Meogron (2024) – "fixes lot of errors with artifacts, spell sounds and makes some unit, artifact and minor spell balances"[^ref-36]
 
 A dedicated subreddit (r/LoMSE) maintains an active community with discussions of game mechanics, modding, and ongoing player engagement.[^ref-37]
 
@@ -345,7 +345,7 @@ The game remains on sale through modern digital platforms, and its modding commu
 [^ref-31]: [Discogs – Keith Zizza Lords of Magic Special Edition OST](https://www.discogs.com/release/5728094-Keith-Zizza-Lords-Of-Magic-Special-Edition) – track listing, audio specifications
 [^ref-32]: [Impressions Forums – Lords of Magic OST Thread](https://impz.proboards.com/thread/59/lords-magic-ost) – composer appreciation, audio format
 [^ref-33]: [Reddit r/LoMSE – Keith Zizza New Music](https://www.reddit.com/r/LoMSE/comments/1ge5c5p/keith_zizza_released_some_new_lords_of_magicesque/) – ongoing composer involvement
-[^ref-34]: [Lords of Magic: Special Edition on Steam](https://store.steampowered.com/app/404040/) – current pricing, Steam release date
+[^ref-34]: [Lords of Magic: Special Edition on Steam](https://store.steampowered.com/app/404040/) – current pricing, Steam's listed release date
 [^ref-35]: [Sierra Chest – Box Contents](https://sierrachest.com/index.php?a=games&id=170&title=lords-of-magic-special-edition&fld=box) – packaging info, included items
 [^ref-36]: [ModDB – LoMSE Update Mod](https://www.moddb.com/mods/lords-of-magic-special-edition-update-mod) – mod description, creator quote
 [^ref-37]: [Reddit r/LoMSE Subreddit](https://www.reddit.com/r/LoMSE/) – community activity, gameplay discussions
@@ -353,3 +353,4 @@ The game remains on sale through modern digital platforms, and its modding commu
 [^ref-39]: [Computer Games Strategy Plus – Lords of Magic: Special Edition Review (Wayback Machine)](https://web.archive.org/web/20030518205459/http://www.cdmag.com/articles/015/174/lordsm_se_review.html) – Jim Pedicord, posted 12/01/1998; bug fixes, multiplayer, product line "11/98"
 [^ref-40]: [The Electric Playground – Lords of Magic: Special Edition Review (Wayback Machine)](https://web.archive.org/web/20020906131444/http://www.elecplay.com/review.html?article=903&full=1) – John McLean-Foreman, review date 1999-08-25, 6.5/10
 [^ref-41]: [Wikipedia – Lords of Magic (revision of August 20, 2024)](https://en.wikipedia.org/w/index.php?title=Lords_of_Magic&oldid=1241353032) – spell and artifact counts
+[^ref-42]: [Computer Gaming World, issue 175 (February 1999) – Internet Archive](https://archive.org/details/computer-gaming-world-issue-175-february-1999) – Tim Carter's Lords of Magic: Special Edition review; release schedule listing "Lords of Magic SE 11/98 $39.99"
