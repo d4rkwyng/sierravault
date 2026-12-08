@@ -10,13 +10,13 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: Ulysses
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'Hi-Res Adventure #4: Ulysses and the Golden Fleece (1981) is a graphic adventure for the Apple II from On-Line Systems, in which Ulysses sets out to recover the Golden Fleece for his king.'
 tags: [1980s, adventure, hi-res-adventure, sierra]
 ---
 # Hi-Res Adventure #4: Ulysses and the Golden Fleece
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ ScummVM added support for the game in version 2.0.0, released on 17 December 201
 
 The game is set in ancient Greece, with the player as Ulysses[^ref-1]. The king assigns him the task of retrieving the Golden Fleece, a treasure protected by the gods[^ref-10]. Many adventurers have tried before him, and none has returned[^ref-1].
 
-Before he can sail, Ulysses must gain the king's favor, gather provisions and hire a crew[^ref-31]. The king supplies money and permission to leave. The voyage then takes him to the Island of Storms, where he gathers magical items, and on to Colossal Island, where the Fleece is guarded by fearsome beasts[^ref-37]. Along the way he meets figures from classical mythology, including Neptune, Pluto, the Sirens, the Cyclops and Pegasus[^ref-1][^ref-6]. The game also makes a reference to Hercules[^ref-6].
+Before he can sail, Ulysses must gain the king's favor, gather provisions and hire a crew[^ref-31]. The king supplies money and permission to leave[^ref-37]. The voyage then takes him to the Island of Storms, where he gathers magical items, and on to Colossal Island, where the Fleece is guarded by fearsome beasts[^ref-37]. Along the way he meets figures from classical mythology, including Neptune, Pluto, the Sirens, the Cyclops and Pegasus[^ref-1][^ref-6]. The game also makes a reference to Hercules[^ref-6].
 
 The myth itself is borrowed. In Greek legend it was Jason, not Ulysses, who sought the Fleece. Bob Davis said he "bastardized it" because Columbia Pictures had made a film of the Jason story and he wanted to avoid copyright problems[^ref-38][^ref-37].
 
@@ -63,7 +63,7 @@ The game is long. Davis said that a good adventurer playing around the clock wou
 
 ### Puzzles and Mechanics
 
-Many puzzles require an item found in one place to be used much later or somewhere far away[^ref-1]. Wrong actions can kill Ulysses or leave the quest impossible to complete[^ref-1]. Characters can be spoken to. Guards and sailors often hold passwords or useful objects, and some must be bribed rather than simply talked to[^ref-37][^ref-38]. Pictures sometimes contain clues that are not in the text[^ref-37].
+Many puzzles require an item found in one place to be used much later or somewhere far away[^ref-1]. Wrong actions can kill Ulysses or leave the quest impossible to complete[^ref-1]. Characters can be spoken to[^ref-44]. Guards and sailors often hold passwords or useful objects, and some must be bribed rather than simply talked to[^ref-37][^ref-38]. Pictures sometimes contain clues that are not in the text[^ref-37].
 
 Player None picked out examples of more logical puzzle design: sharpening a branch to put out the Cyclops' eye, and pouring wine on yourself to run through flames[^ref-5].
 
@@ -182,7 +182,7 @@ In period reviews, the game's selling point was its pictures. Softalk wrote that
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam as of November 2026
+- Not sold on GOG or Steam
 
 **Download / Preservation**
 - [Internet Archive – Sierra On-Line Hi-Res Adventures Catalog](https://archive.org/details/Sierra_On-Line_Hi-Res_Adventures_Catalog)
@@ -240,7 +240,7 @@ The game is also documented on Wikipedia[^ref-18], PixelatedArcade[^ref-21] and 
 [^ref-37]: [PC Magazine, 20 March 1984 (Internet Archive full text)](https://archive.org/download/PC-Mag-1984-03-20/PC-Mag-1984-03-20_djvu.txt) – Phil Wiswell, "PC Arcade": Jason/Columbia anecdote, Scroll-Lock, two-word commands, Fun 5.0 / Challenge 6.0 / Graphics 3.0, total 14.0
 [^ref-38]: [Videogaming Illustrated, December 1982 – Ulysses and the Golden Fleece (VideoGame Pavilion)](https://vgpavilion.com/mags/1982/12/vi/ulysses-and-the-golden-fleece) – feature and Bob Davis interview: "quite extensive" vocabulary, two-week estimate, Columbia Pictures copyright reason
 [^ref-39]: [ScummVM Wiki – ADL (Wayback, January 2025)](http://web.archive.org/web/20250101192233/https://wiki.scummvm.org/index.php?title=ADL) – "ADL stands for 'Adventure Development Language'. It was created by Ken Williams"; lists "Hi-Res Adventure #4" among the games using this engine
-[^ref-40]: [MobyGames – Jeff Stephenson credits (Wayback, November 2022)](https://web.archive.org/web/20221109082054/https://www.mobygames.com/developer/sheet/view/developerId,52/) – "Hi-Res Adventure #4: Ulysses and the Golden Fleece (1982) ( Implemented by )"
+[^ref-40]: [MobyGames – Hi-Res Adventure #4 credits (PC Booter)](https://www.mobygames.com/game/10343/hi-res-adventure-4-ulysses-and-the-golden-fleece/credits/pc-booter/) – "Implemented by Jeff Stephenson"; by Bob Davis and Ken Williams
 [^ref-41]: [Hi-Res Adventure #4: Game Instructions (Apple II), Bob Davis & Ken Williams, On-Line Systems (PDF, mocagh.org)](https://www.mocagh.org/sierra/ulysses.pdf) – "prompted for a letter from A to O under which to save the game"; "ADVENTURE SAVED GAME DISK"; four lines of text, Return shows last twenty-four lines
 [^ref-42]: [Atarimania – Hi-Res Adventure #4 (Atari 8-bit), incl. The Book of Atari Software, 1984, rated B](https://www.atarimania.com/games/atari-400-800-xl-xe-games-hi-res-adventure-4-ulysses-and-the-golden-fleece-2467/print?print=1) – "15 save-game capability on a scratch disk"; "almost 150 locations"; "fireproof wine"; coder Iden, Chris; developer Yosemite Software Products, 1982
 [^ref-43]: [Softalk, February 1982 (Internet Archive)](https://archive.org/details/softalkv2n06feb1982) – Adventure 5 list: No. 3 (No. 2 last month), behind Cranston Manor and The Wizard and the Princess
