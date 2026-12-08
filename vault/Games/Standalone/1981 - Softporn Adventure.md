@@ -10,7 +10,7 @@ series: Standalone
 engine: Applesoft BASIC
 protagonist: Unnamed male protagonist
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: Softporn Adventure is Chuck Benton's 1981 adult-oriented comedy text adventure,
   published by On-Line Systems as Sierra's only non-graphic game and later remade as Leisure
   Suit Larry in the Land of the Lounge Lizards.
@@ -18,7 +18,7 @@ tags: [1980s, adventure, sierra, standalone]
 ---
 # Softporn Adventure
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -71,7 +71,7 @@ Additional locations include a whorehouse, wedding chapel, and penthouse, each s
 
 The game's puzzle design follows Chuck Benton's philosophy of "100 simple puzzles better than 1 killer."[^ref-26] Players must locate and use items appropriately, including finding passwords hidden in bathroom graffiti (the password "BELLYBUTTON" appears on the wall)[^ref-27] and remembering phone numbers from radio commercials (555-0987 for wine delivery).[^ref-27]
 
-Unlike most adult interactive fiction of the era, "Softporn Adventure has actual puzzles and gameplay outside of simple seduction."[^ref-21] The game includes functional casino minigames where players can gamble their starting funds, and various inventory puzzles requiring items to be combined or used in specific locations. One reviewer noted it was "one of the few text adventures you can play without first downloading a tutorial."[^ref-23]
+Unlike most adult interactive fiction of the era, "Softporn Adventure has actual puzzles and gameplay outside of simple seduction."[^ref-21] The game includes functional casino minigames where players can gamble their starting funds, and various inventory puzzles requiring items to be combined or used in specific locations. The Games Nostalgia site calls it "one of the few text adventures you can play without first downloading a tutorial."[^ref-23]
 
 The death system is notably harsh and somewhat random. A dead player is sent to a purgatory with three doors: one returns the player to the game, one leaves them in purgatory to choose again, and one sends them to hell, and which door does what changes randomly after each guess.[^ref-48][^ref-25] Running out of money in the casino is one quick way to die.[^ref-48][^ref-25]
 
@@ -92,7 +92,7 @@ Modern retrospectives have been significantly harsher. PC Gamer's Richard Cobbet
 However, some modern critics have found merit in the game. The Digital Antiquarian's Jimmy Maher wrote "I found Softporn really, genuinely funny."[^ref-26] Academic researcher Laine Nooney of NYU offered a more nuanced perspective, arguing that "Softporn is a game that is least interesting as a game, and is most interesting as a piece of social theatre" and that "The dialogue around Softporn was perhaps the first time a cultural debate was happening in and around a computer gaming community itself."[^ref-29]
 
 **Aggregate Scores:**
-- **MobyGames:** 70% (Critics, 3 ratings), 3.2/5 (Players, 23 ratings), as of November 2026[^ref-2]
+- **MobyGames:** 70% (Critics, 3 ratings), 3.0/5 (Players, 23 ratings)[^ref-2]
 - **IMDB:** 6.7/10 (31 ratings)[^ref-30]
 - **GameFAQs:** 2/5 (13 users), ranked #1 lowest rated Atari 800 adventure game[^ref-31]
 - **IFDB:** 12 ratings, most of them 2 or 3 stars[^ref-21]
@@ -118,7 +118,7 @@ Upon acquisition by On-Line Systems, Benton rewrote portions of the game for pub
 
 ### Technical Achievements
 
-Written in Applesoft BASIC for the Apple II, Softporn Adventure required 48K of memory.[^ref-26][^ref-48] The game utilized disk-based text files for its narrative content[^ref-26][^ref-14] and employed a simple two-word parser system.[^ref-18] While technically modest compared to contemporaneous Infocom titles,[^ref-13][^ref-32] the game sold strongly: Get Lamp calls its sales "a true blockbuster for the time."[^ref-5] The Digital Antiquarian notes that Benton had 48K of memory to Scott Adams's 16K, plus a disk drive to fetch text from a file during play, which let him include far more text than Adams could.[^ref-26] Softline said the game resembled Scott Adams's work in visual design, with locations, objects and exits in the upper third of the screen and scrolling text below, regretted that the Atari version had no sound, and noted slot payouts of $300 for a pair and $1,500 for triples, with a $100 minimum blackjack bet.[^ref-48]
+Written in Applesoft BASIC for the Apple II,[^ref-14] Softporn Adventure required 48K of memory.[^ref-26][^ref-48] The game utilized disk-based text files for its narrative content[^ref-26][^ref-14] and employed a simple two-word parser system.[^ref-18] While technically modest compared to contemporaneous Infocom titles,[^ref-13][^ref-32] the game sold strongly: Get Lamp calls its sales "a true blockbuster for the time."[^ref-5] The Digital Antiquarian notes that Benton had 48K of memory to Scott Adams's 16K, plus a disk drive to fetch text from a file during play, which let him include far more text than Adams could.[^ref-26] Softline said the game resembled Scott Adams's work in visual design, with locations, objects and exits in the upper third of the screen and scrolling text below, regretted that the Atari version had no sound, and noted slot payouts of $300 for a pair and $1,500 for triples, with a $100 minimum blackjack bet.[^ref-48]
 
 The game's structure—featuring multiple locations, inventory management, casino minigames, and three seductions—carried straight into Leisure Suit Larry; Al Lowe wrote that "Softporn's puzzles, characters, and locations were all solid. I kept them all."[^ref-46]
 
@@ -227,7 +227,7 @@ As Al Lowe observed when approached to remake it: "that game is so out of date i
 ## References
 
 [^ref-1]: [Al Lowe's Official Website – Downloads](http://www.allowe.com/downloads/games.html) – confirmation as only non-graphic Sierra game, download availability
-[^ref-2]: [MobyGames – Softporn Adventure](https://www.mobygames.com/game/9303/softporn-adventure/) – developer, designer, publishers, 1981 Apple II and Atari 8-bit releases, critic (70%, 3) and player (3.2/5, 23 ratings) scores, player review
+[^ref-2]: [MobyGames – Softporn Adventure](https://www.mobygames.com/game/9303/softporn-adventure/) – developer, designer, publishers, 1981 Apple II and Atari 8-bit releases, critic (70%, 3) and player (3.0/5, 23 ratings) scores, player review
 [^ref-3]: [Sierra Chest – Softporn Adventure](https://sierrachest.com/index.php?a=games&id=206&title=softporn-adventure&fld=general) – game setting, year 2020 premise, narrative description
 [^ref-4]: [MobyGames – Softporn Adventure Trivia](https://www.mobygames.com/game/9303/softporn-adventure/trivia/) – Ken Williams sales claim, database-programming origin, cover-photo trivia
 [^ref-5]: [Get Lamp Interview – Chuck Benton](http://getlamp.com/cast/20060526benton/index.html) – development history, original title, autobiographical elements, sales figures
