@@ -10,7 +10,7 @@ series: City Building Series
 engine: 2D-sprite game engine
 protagonist: Player as Emperor/City Administrator
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Jeff van Dyck]
 description: 'Emperor: Rise of the Middle Kingdom is a city-building strategy game
   set in ancient China, developed by BreakAway Games in collaboration with Impressions
@@ -19,7 +19,7 @@ tags: [2000s, city-building-series, sierra, strategy]
 ---
 # Emperor: Rise of the Middle Kingdom
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -42,7 +42,7 @@ The game challenges players to construct and manage Chinese cities through seven
 
 Emperor: Rise of the Middle Kingdom does not follow a traditional narrative but instead guides players through the historical progression of Chinese civilization across seven dynastic campaigns[^ref-9]. Beginning with the semi-legendary Xia Dynasty (c. 2100 BCE)[^ref-17], players witness the dawn of Chinese urban development, learning the fundamental mechanics of city construction through tutorial missions set in this formative era[^ref-11].
 
-The campaigns progress chronologically through the Shang, Zhou, Qin, Han, Sui-Tang, and Song-Jin dynasties, each presenting unique economic, military, and diplomatic challenges reflective of their historical periods[^ref-1]. Players may tackle these dynasties in any order they choose, though the difficulty level increases parallel to the chronology[^ref-1]. Throughout these campaigns, players encounter historical figures, construct famous monuments including the Great Wall of China, Grand Canal, and Su Song's clock tower, and navigate the complex political landscape of ancient China[^ref-8].
+The campaigns progress chronologically through the Shang, Zhou, Qin, Han, Sui-Tang, and Song-Jin dynasties[^ref-9], each presenting unique economic, military, and diplomatic challenges reflective of their historical periods[^ref-1]. Players may tackle these dynasties in any order they choose, though the difficulty level increases parallel to the chronology[^ref-1]. Throughout these campaigns, players encounter historical figures, construct famous monuments including the Great Wall of China, Grand Canal, and Su Song's clock tower, and navigate the complex political landscape of ancient China[^ref-8].
 
 The manual's historical notes explain the "mandate of heaven": if an emperor failed in his duties, "the heavens would visit calamities upon the world", signalling that he was unfit to rule[^ref-17]. The campaigns echo this, with each new dynasty anxious to prove the former one was decadent and needed ousting[^ref-8]. In play, though, disasters come from the heroes and ancestors: offerings keep them from becoming angry and inflicting disasters on the city[^ref-1], and "fail to pay proper homage to the ancestors and disaster may visit you in the form of floods or earthquakes"[^ref-7]. In the final levels the player oversees construction of the Imperial capital Zhongdu and fortifies it against the invading Mongols and Genghis Khan[^ref-1]; as far as the game is concerned, "the Jin Dynasty thwarted the Mongol invasion and defeated Genghis Khan"[^ref-8].
 
@@ -94,13 +94,13 @@ The Electric Playground's Jules Grant gave 7.5/10, emphasizing the series' histo
 
 Emperor has experienced significant reappraisal in the years following its release, with many players and critics now considering it the finest entry in the City Building Series. Rock Paper Shotgun declared that "Emperor was by far the better game, and is arguably as good as historical city builders ever got"[^ref-23]. TheGamer's Meg Pelliccio, discovering the game 21 years after release, proclaimed: "Emperor is the best game in the entire series and I was a fool for not knowing about it sooner"[^ref-24].
 
-The game's re-release on GOG.com in February 2017 introduced it to new audiences, where it maintains an impressive 4.7/5 rating from 324 user reviews[^ref-4]. One GOG reviewer called it "an excellent city-builder and the pinnacle of the series", while another titled their review "Best game with the Caesar III engine!"[^ref-4]. The 20th anniversary in 2022 was celebrated by the active fan community at Emperor Heaven, demonstrating the game's enduring appeal[^ref-25].
+The game's re-release on GOG.com in February 2017 introduced it to new audiences, where it maintains an impressive 4.7/5 rating from 326 user reviews[^ref-4]. One GOG reviewer called it "an excellent city-builder and the pinnacle of the series", while another titled their review "Best game with the Caesar III engine!"[^ref-4]. The 20th anniversary in 2022 was celebrated by the active fan community at Emperor Heaven, demonstrating the game's enduring appeal[^ref-25].
 
 **Aggregate Scores:**
 - **Metacritic:** 77/100 (based on 15 critic reviews)[^ref-19]
-- **GOG.com:** 4.7/5 (324 user reviews)[^ref-4]
+- **GOG.com:** 4.7/5 (326 user reviews)[^ref-4]
 - **HowLongToBeat:** 79% recommendation[^ref-26]
-- **Metacritic users:** 7.8/10 (39 ratings)[^ref-19]
+- **Metacritic users:** 7.9/10 (40 ratings)[^ref-19]
 - **jeuxvideo.com:** 15/20 (Romendil, 16 December 2002)[^ref-42]
 - **IMDb:** 7.2/10 (21 ratings)[^ref-27]
 
@@ -110,7 +110,7 @@ The game's re-release on GOG.com in February 2017 introduced it to new audiences
 
 Emperor: Rise of the Middle Kingdom emerged from Sierra's successful City Building Series, which had previously explored ancient Rome (Caesar III), Egypt (Pharaoh), and Greece (Zeus: Master of Olympus)[^ref-14]. The decision to set the game in ancient China represented the first time the series ventured outside European and Northern African civilizations[^ref-2]. As the game manual noted, "China is the oldest continuous civilization in the world, with nearly 4,000 years of history" and "one in five people on earth live in China, and it has been this way for at least a thousand years"[^ref-17].
 
-BreakAway Games was contracted to develop Emperor after having previously worked on the Cleopatra: Queen of the Nile expansion for Pharaoh and the Paradise Island add-on for Tropico[^ref-1][^ref-18]. This represented a significant transition, as Impressions Games had been the core developer for the series since its inception[^ref-13]. The development team strived to "keep things according to true historical facts as much as possible"[^ref-15].
+BreakAway Games was contracted to develop Emperor after having previously worked on the Cleopatra: Queen of the Nile expansion for Pharaoh and the Paradise Island add-on for Tropico[^ref-1][^ref-18]. This represented a significant transition, as BreakAway took the reins from Impressions[^ref-13]. The development team strived to "keep things according to true historical facts as much as possible"[^ref-15].
 
 ### Production
 
@@ -144,7 +144,7 @@ The game's support for multiple food types and quality levels added complexity t
 - 1024x768
 - 4:3 aspect ratio only (widescreen requires community patches)[^ref-37]
 
-**Framerate:** 20 FPS cap[^ref-30]
+**Framerate:** the Yongle fan mod supports frame rates up to the monitor's refresh rate[^ref-30]
 
 ### Version History
 
@@ -211,6 +211,7 @@ Emperor: Rise of the Middle Kingdom was re-released through several channels:
 The game maintains an active fan community centered around Emperor Heaven (emperor.heavengames.com), which hosts custom campaigns, patches, and modding resources[^ref-25]. Notable community contributions include:
 
 - **Emperor Resolution Customiser:** Enables widescreen support and custom resolutions[^ref-31]
+- **Yongle:** Open-source mod adding borderless windowed mode and widescreen/ultra-widescreen support and restoring some original features; compatible with original saved games[^ref-30]
 - **EmperorLimitPatch:** Removes building limits, allowing construction of larger cities[^ref-35]
 - **Custom Campaigns:** Fan-designed missions including "Pirate Limahong" campaign by frut_mut[^ref-25]
 
@@ -283,7 +284,7 @@ The game also holds significance as the last entry in the series to use the 2D-s
 [^ref-24]: [TheGamer – Emperor Retrospective](https://www.thegamer.com/it-took-me-21-years-to-realise-emperor-rise-of-the-middle-kingdom-existed/) – modern reappraisal
 [^ref-25]: [Emperor Heaven](https://emperor.heavengames.com/) – 20th anniversary, patch hosting, custom campaigns
 [^ref-26]: [HowLongToBeat](https://howlongtobeat.com/game?id=17045) – completion times, user recommendation
-[^ref-27]: [IMDb – Emperor: Rise of the Middle Kingdom (Video Game 2002)](https://www.imdb.com/title/tt6167766/) – user rating 7.2/10 from 21 ratings (checked 2026-10-28)
+[^ref-27]: [IMDb – Emperor: Rise of the Middle Kingdom (Video Game 2002)](https://www.imdb.com/title/tt6167766/) – user rating 7.2/10 from 21 ratings
 [^ref-28]: [GameSpot Ships Announcement](https://www.gamespot.com/articles/emperor-rise-of-the-middle-kingdom-ships/1100-2879785/) – shipping date, multiplayer modes
 [^ref-29]: [Campaign Creator User's Guide](https://manualzz.com/doc/32693409/emperor-campaign-creator) – custom campaign creation documentation
 [^ref-30]: [PCGamingWiki – Emperor: Rise of the Middle Kingdom](https://www.pcgamingwiki.com/wiki/Emperor:_Rise_of_the_Middle_Kingdom) – system requirements, framerate, patches
