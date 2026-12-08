@@ -10,7 +10,7 @@ series: Caesar
 engine: Custom 2D isometric engine
 protagonist: Roman Governor (player-named)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: Caesar II is a 1995 city-building strategy game by Impressions Games,
   published by Sierra On-Line, in which the player governs Roman provinces and seeks
   to rise through the ranks to become Caesar.
@@ -18,7 +18,7 @@ tags: [1990s, caesar, impressions, sierra]
 ---
 # Caesar II
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -84,7 +84,7 @@ Caesar II received strong critical acclaim upon its 1995 release, with reviewers
 | Computer Gaming World | 4/5 stars | Arinn Dembo, January 1996 (issue 138)[^ref-1][^ref-41] |
 | MacUser | 4 mice | Roman Loyola, April 1997: "Among Caesar II's most outstanding features are its battle sequences"[^ref-46] |
 | Next Generation | 4/5 stars | "Innovative mix of SimCity-type building strategy and wargame campaign"[^ref-1] |
-| Average Critic Score | 82% | MobyGames critics average, 20 ratings[^ref-5] |
+| Average Critic Score | 82% | MobyGames critics average, 21 ratings[^ref-5] |
 
 In its Strategy Game of the Year awards (June 1996), Computer Gaming World's editors named Caesar II as one of four "other finalists" behind a tie between Command & Conquer and Heroes of Might and Magic, writing that "there were four other finalists that could have won had the competition not been so strong. Caesar II surpassed the original with SVGA graphics and an actual combat module"[^ref-42]. Dembo's January 1996 review was not all praise: its caption warned that "players may find battles too inflexible," and its pros-and-cons box called the combat system "ahistorical" and said it "can be tricky, unless you turn down the game speed"[^ref-41]. PC Games Magazine's Steve Klett called it "SimCity with Centurions, not to mention great graphics and excellent game play"[^ref-14] and concluded that "this entertaining and highly addictive game is a must-have for strategy and simulation fans"[^ref-14].
 
@@ -92,7 +92,7 @@ Computer Games Strategy Plus declared that "Caesar II is far and away the best t
 
 ### Modern Assessment
 
-Caesar II has maintained a positive reputation among retro gaming enthusiasts. On GOG.com, where the game is currently available, users have given it a 4.3/5 rating[^ref-20]. One user declared it "the best of the Caesar series for me!"[^ref-20], while MobyGames gives it a Moby Score of 7.5, with an 82% critic average from 20 reviews and 52 player ratings[^ref-5].
+Caesar II has maintained a positive reputation among retro gaming enthusiasts. On GOG.com, where the game is currently available, users have given it a 4.4/5 rating[^ref-20]. One user declared it "the best of the Caesar series for me!"[^ref-20], while MobyGames gives it a Moby Score of 7.5, with an 82% critic average from 21 ratings and 52 player ratings[^ref-5]. Since May 21, 2025 the DOS version has also been playable through Antstream's Retro Classics service on Xbox Game Pass.[^ref-48]
 
 In retrospective discussions, players have praised the game's unique three-map system. A Reddit user explained: "CII creates a much better immersive feel. Provinces look like provinces with borders, etc. Separate Empire, province, and city maps create a feeling of scale that is lost in later games"[^ref-11]. The same user acknowledged that "the primary problem with Caesar II is that it is a DOS game. The graphics are therefore on par with similar games of the era"[^ref-11]. In 1997, PC Gamer UK ranked Caesar and Caesar II together as the 96th best computer game ever[^ref-1].
 
@@ -144,8 +144,9 @@ Computer Gaming World's January 1996 review listed Caesar II at a price of $54.9
 | 1.0 | 1996 | Macintosh | Mac port[^ref-5] |
 | 1.01 | March 13, 1997 | Windows | Fixes crashes when zooming out[^ref-27] |
 | GOG Release | February 9, 2017 | Windows | Digital re-release[^ref-39] |
+| Retro Classics | May 21, 2025 | Xbox Game Pass (streamed DOS version) | Antstream/Xbox retro service[^ref-48] |
 
-Sources disagree on the exact day of the original DOS/Windows release: Kotaku lists 3 September 1995[^ref-43], Wikipedia 4 September 1995[^ref-1], and PCGamingWiki 14 September 1995[^ref-44].
+Sources disagree on the exact day of the original DOS/Windows release: Kotaku lists 3 September 1995[^ref-43], Wikipedia 4 September 1995[^ref-1], and PCGamingWiki 14 September 1995[^ref-44]; the caesar2.com FAQ also dates Version 1.0 to September 14, 1995.[^ref-15]
 
 ## Legacy
 
@@ -159,7 +160,7 @@ An active fan community has maintained interest in Caesar II through dedicated w
 
 ### Collections
 
-According to MobyGames, Caesar II was included in the compilations 2 Good 2 Be True: Volume 1 (1997), Caesar: Die Gold-Edition (1997), Le Meilleur de Sierra (1997), Megapak 7 (1997), Strategy: 3 Games Of Power And Glory (1998), Best of Sierra Nr. 15 (1999), Gold Games 4 (1999), Korn und Schwerter (1999) and GAME4U Pack 2: Caesar II / POD / Heroes III Complete (2001)[^ref-5].
+According to MobyGames, Caesar II was included in the compilations 2 Good 2 Be True: Volume 1 (1997), Caesar: Die Gold-Edition (1997), Le Meilleur de Sierra (1997), Megapak 7 (1997), Strategy: 3 Games Of Power And Glory (1998), Best of Sierra Nr. 15 (1999), Gold Games 4 (1999), Korn und Schwerter (1999), Editor's Choice Collection (1997), MacPak (1998), GamesLife x4: Volume Thirteen (2001) and GAME4U Pack 2: Caesar II / POD / Heroes III Complete (2001)[^ref-5].
 
 ## Downloads
 
@@ -190,7 +191,7 @@ According to MobyGames, Caesar II was included in the compilations 2 Good 2 Be T
 [^ref-2]: [Amazon - Caesar II PC](https://www.amazon.com/Caesar-II-PC/dp/B0006BKIZU) – Product description comparing it to SimCity and Civilization
 [^ref-3]: [Arcade Attack - Chris Beatrice Interview](https://web.archive.org/web/20191208072828/https://www.arcadeattack.co.uk/chris-beatrice-sierra/) – Developer insights on graphics and Age of Empires influence
 [^ref-4]: [Ars Technica - History of City Building Games](https://arstechnica.com/gaming/2015/10/from-simcity-to-well-simcity-the-history-of-city-building-games/) – Caesar II features and improvements over original
-[^ref-5]: [MobyGames - Caesar II](https://www.mobygames.com/game/1588/caesar-ii/) – Technical specifications, platforms, genres, Moby Score 7.5, critics average 82% (20 ratings), compilations list
+[^ref-5]: [MobyGames - Caesar II](https://www.mobygames.com/game/1588/caesar-ii/) – Technical specifications, platforms, genres, Moby Score 7.5, critics average 82% (21 ratings), compilations list
 [^ref-6]: [Flash of Steel - Caesar Series Analysis](https://web.archive.org/web/20210124003659/http://flashofsteel.com/index.php/2008/04/04/caesar-series-1993-2006/) – Simon Bradbury email interview on origins and development challenges
 [^ref-8]: [ATPM - Caesar II Review](http://www.atpm.com/3.02/page11.shtml) – February 1997 Macintosh review
 [^ref-11]: [Reddit - Caesar II Discussion](https://www.reddit.com/r/impressionsgames/comments/1bty0i7/i_feel_caesar_ii_is_the_best_of_the_caesar_series/) – Player perspective on three-map system
@@ -222,3 +223,4 @@ According to MobyGames, Caesar II was included in the compilations 2 Good 2 Be T
 [^ref-45]: [Internet Archive - Caesar II Instruction Manual](https://archive.org/details/caesariiinstructionmanual) – Scan of the Sierra manual (1996 edition, covers Windows 95, DOS and Macintosh)
 [^ref-46]: [MacUser - Game Room (April 1997, Web Archive)](https://web.archive.org/web/20000604124445/http://macuser.zdnet.com/mu_0497/personal/gameroom.html) – Roman Loyola's Caesar II review; Game Point listing, $45 estimated street
 [^ref-47]: [Computer Game Review - Caesar II (Web Archive)](https://web.archive.org/web/19961221183938/http://www.nuke.com/cgr/reviews/1295/caesar2/caesar2.htm) – Street price $44.99, requirements and feature summary
+[^ref-48]: [Video Games Chronicle – Xbox and Antstream Arcade have launched a new Retro Classics service on Game Pass (May 21, 2025)](https://www.videogameschronicle.com/news/xbox-and-antstream-arcade-have-launched-a-new-retro-classics-service-on-game-pass) – launch list includes "Caesar II (PC DOS)"
