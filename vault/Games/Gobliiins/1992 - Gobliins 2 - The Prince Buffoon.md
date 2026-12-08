@@ -10,7 +10,7 @@ series: Gobliiins
 engine: Gob
 protagonist: Fingus and Winkle
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Charles Callet]
 description: 'Gobliins 2: The Prince Buffoon is a puzzle-solving adventure game developed
   by French studio Coktel Vision, published by Coktel Vision in Europe in 1992 and by
@@ -20,7 +20,7 @@ tags: [1990s, gobliiins, puzzle, sierra]
 ---
 # Gobliins 2: The Prince Buffoon
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -87,7 +87,7 @@ A significant departure from the original Gobliiins is the removal of the health
 
 Gobliins 2 received generally good reviews, with most game magazines rating it between 70% and 90%.[^ref-4] Amiga Action awarded the game 88/100 in January 1993.[^ref-21] On the Amiga, Amiga Computing gave it 84%, Amiga Format 82%, Amiga Power 78% (calling it "a flawed diamond of a game"), Amiga Joker 72%, and CU Amiga just 40%.[^ref-5]
 
-Computer Gaming World praised the game for its "challenging puzzles, sharp-witted entertainment, and enhanced ease of use" in their August 1993 coverage.[^ref-4] In April 1994 the magazine's multimedia CD roundup said the sequel was "no less entertaining than the original" and that there was "much more sound and digitized voice acting than in the enhanced version of the first game."[^ref-48]
+Computer Gaming World praised the game for its "challenging puzzles, sharp-witted entertainment, and enhanced ease of use" in their August 1993 coverage.[^ref-52] The French magazine Tilt (November 1992, reviewer Laurent Defrance) called every screen "un véritable régal pour les yeux et les oreilles" (a real treat for the eyes and ears), praised the game's "originalité, bonne humeur et humour", and warned that "la difficulté est progressive mais elle est, dès le début, très élevée" (the difficulty is progressive but very high from the start).[^ref-51] In April 1994 the magazine's multimedia CD roundup said the sequel was "no less entertaining than the original" and that there was "much more sound and digitized voice acting than in the enhanced version of the first game."[^ref-48]
 
 Reviews consistently highlighted both the game's strengths and its demanding puzzle design. The Home of the Underdogs retrospective warned readers: "Don't let the game's cartoony style fool you, though: this is one difficult game—controlling one less goblin (hence the missing 'i' in the title) doesn't make it any easier."[^ref-23] They concluded by recommending the game "for puzzle experts or anyone with infinite patience only."[^ref-23]
 
@@ -96,7 +96,7 @@ Reviews consistently highlighted both the game's strengths and its demanding puz
 Modern retrospectives continue to view Gobliins 2 favorably, with appreciation for its unique charm and puzzle design. Adventure Classic Gaming awarded the game 4 out of 5 stars (Very Good) in a February 2010 review, concluding that "Gobliins 2: The Prince Buffoon is a worthy successor to Gobliiins. Despite giving you control of only 2 characters instead of 3, the game still offers plenty of challenging and occasionally frustrating puzzles."[^ref-2]
 
 **Aggregate Scores:**
-- **MobyGames:** 7.5/10 Moby Score; critics average 76% (29 reviews, as of January 2026)[^ref-46]
+- **MobyGames:** 7.5/10 Moby Score; critics average 76% (30 ratings); players average 3.7 out of 5 (61 ratings)[^ref-46]
 
 ## Development
 
@@ -110,7 +110,7 @@ The Gobliiins series was created by Coktel Vision, whose visual look came from F
 
 Coktel Vision, described as a studio that "already produced quality adventure data in the mid-1980s," brought their experience to bear on Gobliins 2.[^ref-16] The decision to reduce the character count from three to two was accompanied by the addition of new mechanics, including the ability to travel between rooms and give simultaneous orders.[^ref-4]
 
-Versions for MS-DOS, Amiga, Atari ST and Macintosh were all released in 1992.[^ref-3] M.D.O. is credited alongside Coktel Vision for development work on certain versions.[^ref-3] Copy protection used a graph of colours: as one MobyGames user review describes it, "the goblin master would tell you a certain reference code I.E. F-12 and you would look for F-12 and click on the corresponding colour".[^ref-3]
+Versions for MS-DOS, Amiga, Atari ST and Macintosh were all released in 1992.[^ref-3] M.D.O. is credited alongside Coktel Vision for development work on certain versions.[^ref-3] A MobyGames user review of the Amiga version describes the copy protection as a graph of colours: "the goblin master would tell you a certain reference code I.E. F-12 and you would look for F-12 and click on the corresponding colour".[^ref-3] Computer Gaming World's August 1993 data box for the Sierra US release lists "PROTECTION: None".[^ref-52]
 
 **Development Credits (DOS):**[^ref-44]
 - **Created by:** Pierre Gilhodes
@@ -119,6 +119,7 @@ Versions for MS-DOS, Amiga, Atari ST and Macintosh were all released in 1992.[^r
 - **Program Manager:** Roland Lacoste
 - **Programming:** M.D.O., Emmanuel Maguet
 - **Music & Sound Effects:** Charles Callet
+- **Sierra box design:** Terry Robinson
 
 ### Voice Cast
 
@@ -136,8 +137,9 @@ The CD-ROM version represented a significant technical enhancement, adding voice
 - **Resolution:** 320x200, 256 colors (VGA)
 - **Audio Devices (Music):** AdLib, Pro AudioSpectrum, Sound Blaster[^ref-31]
 - **Audio Devices (Sound):** AdLib, PC Speaker, Pro AudioSpectrum, Sound Blaster[^ref-31]
-- **Minimum RAM:** 2 MB[^ref-2]
-- **Minimum CPU:** 386/16 or better[^ref-2]
+- **Requirements (Sierra US release):** 286-10 MHz, VGA graphics, mouse[^ref-52]
+- **Requirements (French floppy release):** VGA, AdLib or SoundBlaster, mouse or keyboard; minimum RAM 640 KB; 5 MB of disk space[^ref-51]
+- **Requirements (CD-ROM release):** 386/16 or better, CD-ROM drive, MS-DOS 5.0 or higher with 2 MB of memory, mouse[^ref-2]; PCGamingWiki's DOS entry likewise lists an Intel 386 and 2 MB of RAM[^ref-7]
 - **Install Size:** 2.7 megs (11 files)[^ref-9]
 - **Media:** 2x 3.5" 1.44MB HD diskettes or 3x 5.25" 1.2MB HD floppy disks[^ref-9]
 
@@ -162,7 +164,7 @@ The CD-ROM version represented a significant technical enhancement, adding voice
 
 | Version | Date | Platform | Region | Notes |
 |---------|------|----------|--------|-------|
-| 1.0 | 1992 | DOS, Amiga, Atari ST | Europe | Initial release[^ref-3] |
+| 1.0 | 1992 | DOS, Amiga, Atari ST, Macintosh | Europe | Initial release; the Macintosh release was in France[^ref-3][^ref-45] |
 | CD-ROM | - | DOS | Multi-region | Added voice acting[^ref-2] |
 | Gobliiins 1 & 2 CD | October 20, 1995 | DOS | France | Sierra Originals reissue on 2 CDs[^ref-30] |
 | 1.03 | - | DOS | - | Reported to work in DOSBox[^ref-35] |
@@ -201,7 +203,7 @@ The game contains several hidden details and amusing touches that reward observa
 
 ### Sales and Commercial Impact
 
-No sales figures for Gobliins 2 have been found in available sources. The Sierra Originals budget line released a combined Gobliiins 1 & 2 package in October 1995.[^ref-30]
+No sales figures for Gobliins 2 have been found in available sources. The Sierra Originals label released a combined Gobliiins 1 & 2 package in October 1995.[^ref-30]
 
 ### Continuity and Sequels
 
@@ -211,12 +213,13 @@ In Goblins Quest 3, the player discovers that the main protagonist, Blount, was 
 
 The game has appeared in several compilation releases:
 
-- **Gobliiins 1 & 2 Sierra Originals** (October 20, 1995) – French budget release on 2 CDs; Gobliiins 1 is in five languages, while Gobliins 2 has English voices and French text[^ref-30]
+- **Gobliiins 1 & 2 Sierra Originals** (October 20, 1995) – French release on 2 CDs; Gobliiins 1 is in five languages, while Gobliins 2 has English voices and French text[^ref-30]
 - **Gobliiins pack** – GOG digital bundle of Gobliiins, Gobliins 2: Prince Buffoon, and Goblins Quest 3[^ref-47]
+- **Gobliiins Collection** (2026) – Red Art Games compilation that includes Gobliins 2 (1992); released May 27, 2026 for PS5, Xbox Series and Switch, and August 17, 2026 for Switch 2[^ref-53]
 
 ### Fan Projects
 
-The game is fully supported by ScummVM, the open-source adventure game interpreter, allowing it to run on modern systems without DOSBox.[^ref-16] Series creator Pierre Gilhodes returned to develop Gobliiins 4 (2009) and Gobliiins 5 (2023), the latter created using Adventure Game Studio and released independently through itch.io and Steam.[^ref-4][^ref-42]
+The game is fully supported by ScummVM, the open-source adventure game interpreter, allowing it to run on modern systems without DOSBox.[^ref-16] Pierre Gilhodes began making games with Coktel Vision in 1990 and, as co-scriptwriter and graphic artist with Muriel Tramis, created the first three Gobliiins chapters.[^ref-29] Gobliiins 4 (2009) was designed by Gilhodes and Tramis and developed by Société Pollene.[^ref-49] Gilhodes later made Gobliiins 5 (2023), created using Adventure Game Studio and released independently through itch.io and Steam.[^ref-49][^ref-42]
 
 ### Related Publications
 
@@ -231,7 +234,7 @@ The Gobliiins games revolve around figuring out correct sequences of actions.[^r
 
 **Purchase / Digital Stores**
 - [GOG – Gobliiins pack](https://www.gog.com/en/game/gobliiins_pack) – Gobliiins, Gobliins 2: Prince Buffoon, and Goblins Quest 3
-- **Gobliiins Collection** (PS5 / Xbox Series / Switch) - Red Art Games digital compilation of the first five games, released May 27, 2026; Wikipedia lists a Nintendo Switch 2 release on August 17, 2026[^ref-49] ([announcement](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available))
+- **Gobliiins Collection** (PS5 / Xbox Series / Switch) - Red Art Games digital compilation of the first five games, released May 27, 2026; Switch 2 release on August 17, 2026[^ref-53] ([announcement](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available))
 
 **Download / Preservation**
 - [Internet Archive – Demo Version](https://archive.org/details/Gobliins2ThePrinceBuffoonDemo)
@@ -282,10 +285,13 @@ The Gobliiins games revolve around figuring out correct sequences of actions.[^r
 [^ref-40]: [TV Tropes – Gobliiins](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/Gobliiins) – series overview, cover art discrepancy, CD voice acting replacing floppy "Goblinese"
 [^ref-41]: [Sierra Chest – Goblins 1 & 2](https://sierrachest.com/index.php?a=games&id=534&title=goblins-1-2&fld=box) – Inca trailer inclusion
 [^ref-42]: [Pierre Gilhodes itch.io – Gobliiins 5](https://pierre-gilhodes.itch.io/gobliiins5) – Gobliiins 5 information
-[^ref-44]: [MobyGames – Gobliins 2 DOS Credits](https://www.mobygames.com/game/2625/gobliins-2/credits/dos/) – created by Pierre Gilhodes, project manager Muriel Tramis, program manager Roland Lacoste, programming M.D.O. and Emmanuel Maguet, music Charles Callet
+[^ref-44]: [MobyGames – Gobliins 2 DOS Credits](https://www.mobygames.com/game/2625/gobliins-2/credits/dos/) – created by Pierre Gilhodes, project manager Muriel Tramis, program manager Roland Lacoste, programming M.D.O. and Emmanuel Maguet, music Charles Callet, Sierra box design by Terry Robinson
 [^ref-45]: [MobyGames – Gobliins 2 Releases](https://www.mobygames.com/game/2625/gobliins-2/releases/) – Coktel Vision published 1992 releases; Sierra On-Line published the US DOS release, Feb 10, 1993
-[^ref-46]: [MobyGames – Gobliins 2](https://www.mobygames.com/game/2625/gobliins-2/) – Moby Score 7.5, critics 76% (29), per a January 2026 capture
+[^ref-46]: [MobyGames – Gobliins 2](https://www.mobygames.com/game/2625/gobliins-2/) – Moby Score 7.5, critics 76% (30 ratings), players 3.7 out of 5 (61 ratings)
 [^ref-47]: [GOG – Gobliiins pack](https://www.gog.com/en/game/gobliiins_pack) – includes Gobliiins, Gobliins 2: Prince Buffoon, and Goblins Quest 3
 [^ref-48]: [Internet Archive – Computer Gaming World Issue 117 (April 1994)](https://archive.org/details/Computer_Gaming_World_Issue_117) – multimedia CD roundup entry on Gobliins II: "no less entertaining than the original", "much more sound and digitized voice acting than in the enhanced version of the first game"
 [^ref-49]: [Wikipedia – Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) – Blount in Goblins Quest 3 was the prince kidnapped in Gobliins 2; Gobliins 6 (2026) is the sequel to Gobliins 2
 [^ref-50]: [Steam – GOBLiiNS6](https://store.steampowered.com/app/4293620/) – released February 13, 2026; developer Pierre Gilhodes, publisher Schnibble Productions; described as a sequel to GOBLiiNS2 and the search for Prince Buffoon
+[^ref-51]: [Internet Archive – Tilt issue 108 (November 1992)](https://archive.org/details/Tilt108) – Laurent Defrance's Gobliins 2 review (pp. 55-56): credits, requirements, difficulty and joker notes
+[^ref-52]: [Internet Archive – Computer Gaming World Issue 109 (August 1993)](https://archive.org/details/Computer_Gaming_World_Issue_109) – Allen L. Greenberg's review (p. 92 data box): price, requirements, protection
+[^ref-53]: [Gematsu – Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) – Red Art Games compilation; release dates May 27, 2026 and Aug 17, 2026 (Switch 2); lists Gobliins 2 (1992)
