@@ -10,7 +10,7 @@ series: Team Fortress
 engine: GoldSrc
 protagonist: Various Classes
 sierra_lineage: Sierra Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-08'
 description: Team Fortress Classic is a class-based multiplayer first-person shooter
   developed by Valve and published by Sierra Studios in April 1999 as a free add-on
   for Half-Life, ported from the Quake Team Fortress mod by its original creators.
@@ -18,7 +18,7 @@ tags: [1990s, shooter, sierra, team-fortress]
 ---
 # Team Fortress Classic
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -297,7 +297,7 @@ Today, the Team Fortress Wiki notes, the game "is not very active": few servers 
 [^ref-31]: [MobyGames – Half-Life Platinum](https://www.mobygames.com/game/2727/half-life-platinum/) – compilation contents
 [^ref-32]: [MobyGames – Half-Life Platinum Collection](https://www.mobygames.com/game/6130/half-life-platinum-collection/) – expanded compilation
 [^ref-33]: [Steam Store – Fortress Forever](https://store.steampowered.com/app/253530/Fortress_Forever/) – Source mod details
-[^ref-34]: [Fortress Forever Official Website](http://www.fortress-forever.com/) – development statistics, community info
+[^ref-34]: [Fortress Forever Official Website](http://www.fortress-forever.com/) ([archived copy, January 14, 2026](https://web.archive.org/web/20260114114710/http://www.fortress-forever.com/)) – "10 Years of Fortress Forever" post: development started in 2004, version 1.0 released September 13, 2007; 88 volunteer developers, 3,948 code commits, 7,860 asset commits
 [^ref-35]: [PC Gamer – Team Fortress 2 Classic Open Beta (September 30, 2025)](https://www.pcgamer.com/games/fps/team-fortress-2-classic-the-throwback-version-of-valves-famed-team-based-shooter-is-having-an-open-beta-on-steam-in-october/) – modern community project
 [^ref-36]: [Speedrun.com – Team Fortress Classic](https://www.speedrun.com/tfc) – speedrunning categories and records
 [^ref-37]: [Planet Half-Life – 2Fort Strategy Guide (Archived)](https://web.archive.org/web/20130731000055/http://planethalflife.gamespy.com/View.php?view=tfcguides.detail&id=3&game=7) – tactical advice
