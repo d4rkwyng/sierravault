@@ -10,7 +10,7 @@ series: Police Quest
 engine: SCI1.1
 protagonist: Sonny Bonds
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: 'Police Quest: In Pursuit of the Death Angel VGA Remake is a 1992 enhanced
   remake of Sierra On-Line''s 1987 police procedural adventure game, rebuilt on the
   SCI 1.1 engine with 256-color VGA graphics and a point-and-click interface.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, police-quest, sci, sierra]
 ---
 # Police Quest: In Pursuit of the Death Angel (VGA Remake)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -102,9 +102,9 @@ MobyGames user reviewer Katakis called it "an excellent Sierra remake well worth
 Reviews of the 1987 AGI original are covered on [[1987 - Police Quest - In Pursuit of the Death Angel|its own page]]. In brief, *Computer Gaming World*'s Michael S. Chaut praised some of its graphics as "the most terrific this reviewer has ever seen", while *Macworld*'s Keith McCandless said it "plays like a long version of a routine cop TV show, and you can't lose if you just follow the manual."[^ref-22] *Antic*'s Rick Teverbaugh wrote that "there is a strong sense of actually becoming the cop on the beat."[^ref-23] Nostalgia Trigger, looking back at the 1987 version, called it "one of the toughest and frustrating games out there".[^ref-27]
 
 **Aggregate Scores (VGA remake):**
-- **MobyGames:** 72% critics average (11 ratings, as of October 2026)[^ref-7]
-- **MobyGames players:** 3.7/5 (40 ratings, as of November 2026)[^ref-7]
-- **IMDb:** 7.7/10 (48 ratings, as of October 2026)[^ref-2]
+- **MobyGames:** 72% critics average (11 ratings)[^ref-7]
+- **MobyGames players:** 3.7/5 (40 ratings)[^ref-7]
+- **IMDb:** 7.7/10 (48 ratings)[^ref-2]
 
 ## Development
 
@@ -133,7 +133,7 @@ Sierra's InterAction magazine introduced the new edition with "superb, full-colo
 - **Additional Written Material:** [[Scott Murphy]], [[Lorelei Shannon]]
 - **Graphic Designer:** Mark Empey
 - **Composer:** Robert Atesalp (Music Director: Mark Seibert)
-- **Very Special Thanks To:** [[Stuart Moulder]][^ref-52]
+- **Very Special Thanks To:** Hugh Diedrichs, Juan Carlos Escobar, Josh Mandel, [[Stuart Moulder]][^ref-47][^ref-52]
 
 **1987 original credits:**[^ref-22]
 - **Designer and Writer:** Jim Walls
@@ -210,7 +210,7 @@ The 1987 original was the first Sierra DOS release to ship without copy protecti
 
 ### Sales and Commercial Impact
 
-The Police Quest series achieved significant commercial success for Sierra. The first four Police Quest adventure games totaled 850,000 sales by late 1995.[^ref-22] Combined sales of the entire Police Quest series (including the SWAT spin-offs) surpassed 1.2 million units by the end of March 1996.[^ref-22]
+The Police Quest series achieved significant commercial success for Sierra. The first four Police Quest adventure games totaled 850,000 sales by late 1995.[^ref-22] Sierra's annual report for the year ended March 31, 1996 said it had released five Police Quest titles and sold more than 1.2 million copies in the series.[^ref-22][^ref-53]
 
 ### Police Training Applications
 
@@ -226,7 +226,7 @@ The VGA remake has been included in several compilations:
 
 - **Daryl F. Gates' Police Quest Collection: The 4 Most Wanted** (1995), with both versions of PQ1 (the original and the VGA remake) plus PQ2 to PQ4[^ref-1][^ref-29]
 - **SWAT Career Pack** (2000), which also carries both versions of PQ1, alongside PQ2 to PQ4 and the first two SWAT games[^ref-1][^ref-50]
-- **Police Quest Collection** (Vivendi, 2006), whose Windows menu lists it as "Police Quest 1 VGA"[^ref-29][^ref-43]. Sierra's wiki adds that owners of the AGI original can copy its files in and set it up with the collection through a later DOSBox update, which suggests the 2006 collection shipped only the remake.[^ref-43] MobyGames, by contrast, links this collection only to its entry for the 1987 original.[^ref-51]
+- **Police Quest Collection** (Vivendi, 2006), whose Windows menu lists it as "Police Quest 1 VGA"[^ref-43]. Sierra's wiki adds that owners of the AGI original can copy its files in and set it up with the collection through a later DOSBox update, which suggests the 2006 collection shipped only the remake.[^ref-43] MobyGames, by contrast, links this collection only to its entry for the 1987 original.[^ref-51]
 - **Police Quest Collection** on GOG.com and Steam, which includes both the original EGA release and the 1992 VGA remake[^ref-9]. The collection is sold on GOG.com[^ref-16]
 
 ### Preservation
@@ -266,11 +266,11 @@ Jim Walls had no involvement in the remake, but his story was carried over intac
 ## References
 
 [^ref-1]: [MobyGames – Police Quest: In Pursuit of the Death Angel (VGA)](https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/) – remake description (icons, auto-driving, optional poker, puzzle changes), publishers (Sierra, U.S. Gold), media, compilations, Gazette trivia
-[^ref-2]: [IMDB – Police Quest (1992)](https://www.imdb.com/title/tt0289400/) – rating 7.7/10 from 48 (October 2026), plot outline, SCI remake trivia, bartender replacement
-[^ref-4]: [Gamer Walkthroughs – Police Quest](https://gamerwalkthroughs.com/police-quest-pursuit-of-the-death-angel/) – plot summary, real-world procedures
+[^ref-2]: [IMDB – Police Quest (1992)](https://www.imdb.com/title/tt0289400/) – rating 7.7/10 from 48, plot outline, SCI remake trivia, bartender replacement
+[^ref-4]: [Gamer Walkthroughs – Police Quest](https://gamerwalkthroughs.com/police-quest-pursuit-of-the-death-angel/) – plot summary and real-world procedures, written for the 1987 original (the remake keeps its story)
 [^ref-5]: [Alex Bevilacqua Blog – Police Quest 1](https://alexbevi.com/blog/2022/03/15/police-quest-1/) – 2022 review of the SCI remake (played via ScummVM), 67%
 [^ref-6]: [Adventure Classic Gaming – Review](http://www.adventureclassicgaming.com/index.php/site/reviews/67/) – Betty Moffett, 1998, 4/5; Dargan quote, plot, AGI vs. SCI comparison, video-captured actors
-[^ref-7]: [MobyGames – Reviews (VGA remake)](https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/reviews/) – critics average 72% from 11 ratings (October 2026) and the critic list with MobyGames' excerpts (Pelit, PC Format, PC Games, Play Time, Secret Service, ACG, JGR, AllGame, etc.; excerpts checked in the [Wayback copy of 19 July 2026](https://web.archive.org/web/20260719223557/https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/)); Katakis user review (remake assessment, Gazette, copy protection, ending, non-canonical)
+[^ref-7]: [MobyGames – Reviews (VGA remake)](https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/reviews/) – critics average 72% from 11 ratings and the critic list with MobyGames' excerpts (Pelit, PC Format, PC Games, Play Time, Secret Service, ACG, JGR, AllGame, etc.; excerpts in the [Wayback copy of 19 July 2026](https://web.archive.org/web/20260719223557/https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/)); Katakis user review (remake assessment, Gazette, copy protection, ending, non-canonical)
 [^ref-9]: [PCGamingWiki – Police Quest](https://www.pcgamingwiki.com/wiki/Police_Quest:_In_Pursuit_of_the_Death_Angel) – engine info, system requirements, GOG release date
 [^ref-11]: [Police Quest Fandom Wiki – AGI DOS Version](https://policequest.fandom.com/wiki/Police_Quest:_In_Pursuit_of_the_Death_Angel_(AGI_DOS/Tandy)) – 1987 original: box text ("15 years on the police force"), Law and Order quote, "Crap", typing shortcuts
 [^ref-12]: [Walkthroughking – Police Quest](https://www.walkthroughking.com/text/policequest.aspx) – Death Angel "with ties to the underworld"
@@ -302,3 +302,4 @@ Jim Walls had no involvement in the remake, but his story was carried over intac
 [^ref-50]: [MobyGames – SWAT Career Pack](https://www.mobygames.com/game/31963/swat-career-pack/) – 2000 compilation "including the Police Quest 1 VGA remake"; lists both the 1987 entry and the VGA remake
 [^ref-51]: [MobyGames – Police Quest Collection (2006)](https://www.mobygames.com/game/27942/police-quest-collection/) – Windows XP compilation of the first four games; links only to the 1987 entry for PQ1
 [^ref-52]: [MobyGames – Stuart Moulder credits](https://www.mobygames.com/person/6024/stuart-moulder/credits/) – "Very Special Thanks To" for Police Quest: In Pursuit of the Death Angel (1992, DOS)
+[^ref-53]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR, Wayback copy)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – Police Quest: "The Company has released five titles and sold more than 1.2 million copies in this series."
