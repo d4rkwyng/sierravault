@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: Custom 3D
 protagonist: The Hero
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Chance Thomas]
 description: 'Quest for Glory V: Dragon Fire is the fifth and final game in the Quest
   for Glory series, developed by Yosemite Entertainment and published by Sierra FX
@@ -19,7 +19,7 @@ tags: [1990s, coles, quest-for-glory, rpg, sierra]
 ---
 # Quest for Glory V: Dragon Fire
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 Quest for Glory V: Dragon Fire is the fifth and final game in the Quest for Glory series, developed by Yosemite Entertainment and published by Sierra FX for Windows and Macintosh in December 1998[^ref-1][^ref-40][^ref-41]; GameRankings and Metacritic list November 30, 1998[^ref-21][^ref-24].
@@ -91,7 +91,7 @@ Other period reviews include Macintosh and PC-press coverage. In its May 1999 is
 ### Modern Assessment
 Writing for Engadget in 2012, Rowan Kaiser said the final game "stands apart from the rest, and not necessarily in a good way," describing its switch to three-dimensional polygonal graphics as "not one that I find successful," though he noted "it certainly has its fans"[^ref-35]. In PC Gamer, Richard Cobbett wrote that "the fifth stumbles with its 3D world and more arcade style action"[^ref-5].
 
-GameRankings averaged 72.57% from 21 reviews for the PC version and 62.50% for the Mac version; PC Gamer UK gave it 50/100[^ref-21]. Adventure Gamers rated it 3/5, concluding that it "has some questionable design issues, but it's still a decent title with enough entertaining elements to enjoy a Hero's final quest"[^ref-6][^ref-21]. Just Adventure gave it an A- grade[^ref-21], while Quandary rated it 3/5[^ref-21]. PC Zone UK gave it 68/100[^ref-21]. HowLongToBeat users report about 15½ hours for the main story and about 28½ hours with extras (small sample, as of October 2026)[^ref-7]. GameFAQs users rated it "Great" with 73 ratings (as of October 2026)[^ref-8]. On Speedrun.com the fastest Any% run is about 2 minutes (using a wrong warp); Any% without wrong warps is about 4½ minutes, and an All Rites run takes about 27 minutes[^ref-22].
+GameRankings averaged 72.57% from 21 reviews for the PC version and 62.50% for the Mac version; PC Gamer UK gave it 50/100[^ref-21]. Adventure Gamers rated it 3/5, concluding that it "has some questionable design issues, but it's still a decent title with enough entertaining elements to enjoy a Hero's final quest"[^ref-6][^ref-21]. Just Adventure gave it an A- grade[^ref-21], while Quandary rated it 3/5[^ref-21]. PC Zone UK gave it 68/100[^ref-21]. In *Computer Gaming World* (April 1999), Elliott Chin wrote that "The humor and style of the previous QUEST games comes through wholly intact in this final chapter," while listing "Pixel-hunting gameplay; sometimes awkward combat bugs; average graphics" among its cons[^ref-46]. HowLongToBeat users report about 15½ hours for the main story and about 28½ hours with extras, from a small sample[^ref-7]. GameFAQs users rated it "Great" with 73 ratings[^ref-8]. On Speedrun.com the fastest Any% run is about 2 minutes (using a wrong warp); Any% without wrong warps is about 4½ minutes, and an All Rites run takes about 27 minutes[^ref-22].
 
 - **GameSpot:** 7.4/10 (Good)[^ref-17]
 - **IGN:** 6.6/10[^ref-18]
@@ -103,14 +103,14 @@ GameRankings averaged 72.57% from 21 reviews for the PC version and 62.50% for t
 - **Strategy Plus (01/14/1999):** "an excellent, and most delectable game to play"[^ref-45]
 - **GameRankings:** 72.57% (PC, 21 reviews); 62.50% (Mac)[^ref-21]
 - **Just Adventure:** A-[^ref-21]
-- **MobyGames:** Moby Score 7.6; critics 77% (37 ratings, as of November 2026)[^ref-3]
+- **MobyGames:** Moby Score 7.6; critics 77% (38 ratings)[^ref-3]
 - **Adventure Gamers:** 3/5[^ref-21]
-- **IMDb:** 8.5/10 (97 votes, as of October 2026)[^ref-23]
-- **Metacritic Users:** 8.5/10 (22 ratings, as of October 2026)[^ref-24]
+- **IMDb:** 8.5/10 (97 votes)[^ref-23]
+- **Metacritic Users:** 8.5/10 (22 ratings)[^ref-24]
 - **GOG:** 4.9/5 (Quest for Glory 1-5 collection)[^ref-9]
-- **Steam:** Very Positive (95% of 400 Steam-purchaser reviews, collection; as of Oct 2026)[^ref-10]
+- **Steam:** Very Positive (95% of 400 Steam-purchaser reviews, collection)[^ref-10]
 - **HowLongToBeat:** 15½ hours main story, 28½ hours with extras[^ref-7]
-- **GameFAQs:** "Great" (73 ratings, as of October 2026)[^ref-8]
+- **GameFAQs:** "Great" (73 ratings)[^ref-8]
 
 ## Development
 
@@ -149,13 +149,13 @@ Chance Thomas composed, orchestrated and produced the game's soundtrack[^ref-1][
 ### Technical Achievements
 - First and only Quest for Glory game with 3D polygonal characters[^ref-1]
 - Real-time combat in main game environment[^ref-1]
-- Soundtrack by Chance Thomas, recorded mostly with live musicians, many of them members of the Utah Symphony[^ref-1][^ref-27]
+- Soundtrack by Chance Thomas, recorded mostly with live musicians, many of them members of the Utah Symphony[^ref-27]
 - New graphics engine programmed by Eric Lengyel[^ref-1]
 
 ### Technical Specifications
 - **Windows:** Windows 95/98, 166 MHz Pentium or higher, 32 MB RAM, 8x CD-ROM[^ref-45]
 - **Macintosh:** Mac OS System 7.5 or higher, 120 MHz PowerPC or higher, 32 MB RAM, 6x CD-ROM[^ref-45]
-- **Disk space:** more than 300 MB of hard disk space to play well[^ref-44]
+- **Disk space:** Windows 500 MB[^ref-46]; Mac more than 300 MB to play well[^ref-44]
 
 ### Version History
 
@@ -190,9 +190,6 @@ This game has been included in the following collections:
 
 - [GOG – Quest for Glory 1-5](https://www.gog.com/en/game/quest_for_glory)[^ref-9]
 - [Steam – Quest for Glory 1-5](https://store.steampowered.com/app/502750)[^ref-10]
-
-**Download / Preservation**
-
 
 **Manuals & Extras**
 
@@ -237,8 +234,8 @@ This game has been included in the following collections:
 [^ref-19]: [RPGamer – Quest for Glory V Review (Archive)](https://web.archive.org/web/20030210132916/http://www.rpgamer.com/games/qfg/qfg5/reviews/qfg5strev1.html) – 9/10 review by Joshua Darien Maciel
 [^ref-20]: [Adventure Classic Gaming – Quest for Glory V: Dragon Fire](http://www.adventureclassicgaming.com/index.php/site/reviews/100/) – 4/5 review by Greg Wallace (28 March 1999)
 [^ref-21]: [GameRankings – Quest for Glory V: Dragon Fire (archived 2014)](https://web.archive.org/web/20141208010756/http://www.gamerankings.com/pc/43361-quest-for-glory-v-dragon-fire/index.html) – aggregated review scores, release date
-[^ref-22]: [Speedrun.com – Quest for Glory V: Dragon Fire](https://www.speedrun.com/quest_for_glory_v_dragon_fire) – speedrun leaderboards (checked October 2026)
-[^ref-23]: [IMDb – Quest for Glory V: Dragon Fire](https://www.imdb.com/title/tt0286908/) – voice cast credits, ratings (8.5/10 from 97 votes, October 2026)
+[^ref-22]: [Speedrun.com – Quest for Glory V: Dragon Fire](https://www.speedrun.com/quest_for_glory_v_dragon_fire) – speedrun leaderboards
+[^ref-23]: [IMDb – Quest for Glory V: Dragon Fire](https://www.imdb.com/title/tt0286908/) – voice cast credits, ratings (8.5/10 from 97 votes)
 [^ref-24]: [Metacritic – Quest for Glory V](https://www.metacritic.com/game/pc/quest-for-glory-v-dragon-fire) – user ratings
 [^ref-26]: [VGMdb – Quest For Glory V: Dragon Fire ~ Original Music Soundtrack](https://vgmdb.net/album/2267) – album credits: "Music composed, orchestrated, and produced by Chance Thomas"; vocalists
 [^ref-27]: [RPGFan – Quest for Glory V: Dragon Fire Original Music Soundtrack](https://www.rpgfan.com/music-review/quest-for-glory-v-dragon-fire-original-music-soundtrack/) – music review
@@ -257,3 +254,4 @@ This game has been included in the following collections:
 [^ref-43]: [MacAddict – Quest for Glory V: Dragon Fire review, May 1999 (Samuel Parker; archived 2001)](https://web.archive.org/web/20010717145645/http://www.macaddict.com/issues/9905/rev.q4gloryv.html) – "Freakin' Awesome" rating; "an awesome epic"
 [^ref-44]: [macHOME – Quest for Glory V: Dragon Fire review (archived 2003)](https://web.archive.org/web/20031105035107/http://www.machome.com/reviews/MacReviewZone.lasso?grr8=33813) – "one of the best adventure games in years"
 [^ref-45]: [Strategy Plus – Quest for Glory V: DragonFire review by Andy Backer, posted 01/14/1999 (cdmag.com; archived 2003)](https://web.archive.org/web/20030523202845/http://www.cdmag.com/articles/016/155/quest_glory5_review.html) – "an excellent, and most delectable game to play"
+[^ref-46]: [Computer Gaming World, issue 177 (April 1999), p. 196 – "Glory Be?" by Elliott Chin](https://archive.org/details/Computer_Gaming_World_Issue_177) – review; requirements "Pentium 166, Windows 95/98, 32MB RAM, 500MB hard-drive space, 6x CD-ROM drive"; Price $49.95, Sierra FX
