@@ -10,15 +10,15 @@ series: Ground Control
 engine: Asura / MassTech
 protagonist: Captain Jacob Angelus
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Ola Strandh]
 description: 'Ground Control II: Operation Exodus is a real-time tactics video game
-  developed by Massive Entertainment and published by Vivendi Universal Games in 2004....'
+  developed by Massive Entertainment and published by Vivendi Universal Games under the Sierra Entertainment brand in 2004.'
 tags: [2000s, ground-control, sierra]
 ---
 # Ground Control II: Operation Exodus
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ Ground Control II: Operation Exodus is a real-time tactics video game developed 
 
 The sequel revitalized the Ground Control franchise with a beautiful new engine, an engaging narrative, and fast-paced gameplay that earned it generally favorable reviews from critics, achieving a Metacritic score of 80/100[^ref-4]. IGN declared it "revives the series with just as much style and polish, a beautiful new engine, a good story, and a lot of frantic fun"[^ref-5]. GameSpot praised it as "clearly one of the best real-time strategy games so far this year," highlighting its stunning presentation, solid gameplay, and lengthy campaign[^ref-6].
 
-Ground Control II was notable for its innovative approach to the RTS genre, throwing out what many considered the tedious aspects of base-building games to deliver "just the prime cuts" of tactical combat[^ref-7]. The Times Online went so far as to declare that "this game will become the benchmark by which all such titles will be measured"[^ref-8]. The game features two playable factions—the human NSA and the alien Virons—with 33 total units across both armies, offering deep strategic options and cooperative campaign play (GameSpot says up to three players, while MobyGames' description lists four-player co-operative play)[^ref-6][^ref-9].
+Ground Control II was notable for its innovative approach to the RTS genre, throwing out what many considered the tedious aspects of base-building games to deliver "just the prime cuts" of tactical combat[^ref-7]. The Times Online went so far as to declare that "this game will become the benchmark by which all such titles will be measured"[^ref-8]. The game features two playable factions—the human NSA and the alien Virons—with 33 units across the two sides,[^ref-1] and a campaign that can be played cooperatively (GameSpot says up to three players, while MobyGames' description lists four-player co-operative play)[^ref-6][^ref-9].
 
 > [!info]- Game Info
 > **Developer:** [[Massive Entertainment]][^ref-1]
@@ -55,11 +55,11 @@ The story unfolds across 24 squad-based missions, split evenly between the NSA a
 
 Ground Control II features a fully 3D graphics engine with a rotational camera system that allows players to view the battlefield from any angle[^ref-1]. The interface prioritizes tactical control over resource management, with all commands focused on directing units in combat rather than constructing buildings or gathering materials[^ref-1]. Players control their forces from an overhead perspective, with the ability to zoom in close enough to see individual soldier details or pull back for a strategic overview[^ref-18].
 
-The game utilizes a line-of-sight system where players can only see enemies when their units are close enough to detect them, adding an element of fog-of-war that makes reconnaissance and positioning crucial[^ref-19]. GameSpot wrote that the free-form camera "will take some getting used to" and that "novice RTS gamers may find it entirely unwieldy"[^ref-6]. Units can be grouped and assigned formations[^ref-26], with contextual commands available based on the situation.
+The game utilizes a line-of-sight system where players can only see enemies when their units are close enough to detect them, adding an element of fog-of-war that makes reconnaissance and positioning crucial[^ref-19]. GameSpot wrote that the free-form camera "will take some getting used to" and that "novice RTS gamers may find it entirely unwieldy"[^ref-6]. Units can be grouped and assigned formations[^ref-26].
 
 ### Structure and Progression
 
-The single-player campaign consists of 24 missions divided into two campaigns: 12 missions for the NSA and 12 missions for the Virons[^ref-17]. The game supports cooperative campaign play: GameSpot says the single-player missions can be played in cooperative mode with up to three players[^ref-6], while MobyGames' description lists 4-player co-operative and 8-player competitive multiplayer modes[^ref-9]. Progression is linear[^ref-6], with players unlocking new missions as they complete objectives. The campaign features varied mission types, including direct combat engagements and stealth-style operations[^ref-20].
+The single-player campaign consists of 24 missions divided into two campaigns: 12 missions for the NSA and 12 missions for the Virons[^ref-17]. The game supports cooperative campaign play: GameSpot says the single-player missions can be played in cooperative mode with up to three players[^ref-6], while MobyGames' description lists 4-player co-operative and 8-player competitive multiplayer modes[^ref-9]. Progression is linear[^ref-6]. The campaign features varied mission types, including direct combat engagements and stealth-style operations[^ref-20].
 
 - **NSA Campaign (12 missions):** Players command Captain Jacob Angelus and human forces defending against the Terran Empire invasion
 - **Viron Campaign (12 missions):** Players experience the conflict from the alien perspective, utilizing unique melding technology[^ref-17]
@@ -101,7 +101,7 @@ The Metacritic breakdown shows 39 positive reviews (83%), 7 mixed reviews (15%),
 
 ### Origins
 
-Ground Control II was officially announced on February 25, 2003, by "Massive Entertainment and NDA Productions, a Vivendi Universal studio"[^ref-2]; the game was originally going to be published through Vivendi Universal's NDA Productions division[^ref-1]. Massive had become a Vivendi studio on 3 October 2002, when Vivendi Universal Games announced its acquisition by NDA Productions[^ref-43]. The game was conceived as a direct sequel to the original Ground Control, which had helped usher in "the new age of fully 3D real-time strategy games" with "quality and style"[^ref-5].
+Ground Control II was officially announced on February 25, 2003, by "Massive Entertainment and NDA Productions, a Vivendi Universal studio"[^ref-2]; the game was originally going to be published through Vivendi Universal's NDA Productions division[^ref-1]. Massive had become a Vivendi studio on 3 October 2002, when Vivendi Universal Games announced its acquisition by NDA Productions[^ref-43]. The game was conceived as a direct sequel to the original Ground Control, which had helped usher in "the new age of fully 3D real-time strategy games" with "quality and style"[^ref-5]. Massive's Martin Walfisz later recalled that publishers saw a sequel as "something of a borderline project" because "The first game hadn't sold enough", until "in 2002 we were acquired by Vivendi games, who via Sierra, had published the first one." He added: "We're very proud of Ground Control 2, but I still feel that Ground Control 1 was the better of the two games."[^ref-44]
 
 The sequel is set some 300 years after the original game[^ref-2]. Sources differ on the time gap: the Ground Control fan wiki and Wikipedia say the story starts 320 years after the original game[^ref-11][^ref-1], while GameSpot's announcement and MobyGames put 2741 roughly 300 years later[^ref-2][^ref-9]. The original factions—Crayven Corporation and the Order of the New Dawn—no longer exist in the sequel's timeline, replaced by the Northern Star Alliance and the Terran Empire[^ref-5]. The NSA deliberately bases its technology on "anything proven and dependable, using standard projectile weapons instead of the more complicated beam weapons, just like Crayven Corporation did a long time ago"[^ref-12].
 
@@ -123,7 +123,7 @@ The game was originally slated for release "later this year" when announced in e
 - **Composer:** Ola Strandh (credited as Music And Sound)[^ref-42]
 - **Voice Director:** Eric Weiss[^ref-15]
 
-The development involved approximately 270 credited personnel across all departments[^ref-9]. The game featured extensive voice work recorded under the direction of Eric Weiss, with a cast of professional voice actors bringing the characters to life[^ref-15].
+MobyGames credits 270 people on the game[^ref-9]. The game featured extensive voice work recorded under the direction of Eric Weiss, with a cast of professional voice actors bringing the characters to life[^ref-15].
 
 ### Voice Cast
 
@@ -186,7 +186,7 @@ The game employed Bink Video for cutscenes, Miles Sound System for audio, and Ga
 |---------|------|----------|-------|
 | 1.0.0.6 | README dated May 7, 2004 | Windows | Initial release version, with retail sales from June 2004[^ref-31][^ref-40] |
 | 1.0.0.7 | June 16-23, 2004 | Windows | Added automatic content download, record & replay, GameSpy Arcade support, new GUI options[^ref-31][^ref-14] |
-| 1.0.0.8 | October 4, 2004 | Windows | Added space key for last event, dedicated server auto-kick, various bug fixes and balance changes[^ref-31] |
+| 1.0.0.8 | README dated October 4, 2004 | Windows | Added space key for last event, dedicated server auto-kick, various bug fixes and balance changes[^ref-31] |
 | Special Edition | June 18, 2004 | Windows | Includes making-of DVD with developer interviews, artwork, and trailers[^ref-32] |
 | macOS Release | April 23, 2013 | macOS | First Mac version[^ref-10] |
 
@@ -215,7 +215,7 @@ The macOS version does not function on macOS Catalina (10.15) or later due to th
 ### Easter Eggs and Trivia
 
 The game includes several cheat codes:[^ref-35]
-- **GODMASSIVE:** Enables god mode, making units invincible
+- **GODMASSIVE:** Enables god mode
 - **GOMASSIVE:** Unlocks all missions
 - **FPS:** Shows the frame rate
 
@@ -265,7 +265,7 @@ IGN wrote that "RTS fans haven't had anything to really be happy about in a long
 
 Warcry's review captured the appeal of its approach: "It leaves out what I, and many others, find annoying about the RTS genre - the base building. It lets you focus simply on the fighting and taking control of strategic points of the map...The best strategy game I've played in the past few years"[^ref-8].
 
-Massive Entertainment went on to develop World in Conflict (2007); Ubisoft bought Massive and the World in Conflict rights in November 2008, and the studio later made Tom Clancy's The Division[^ref-27][^ref-41].
+Massive Entertainment went on to develop World in Conflict (2007);[^ref-45] Ubisoft bought Massive and the World in Conflict rights in November 2008,[^ref-41] and the studio later made Tom Clancy's The Division[^ref-27].
 
 ## Downloads
 
@@ -323,3 +323,5 @@ Massive Entertainment went on to develop World in Conflict (2007); Ubisoft bough
 [^ref-41]: [GamesIndustry.biz – Ubisoft acquires Massive Entertainment (James Lee, 11 Nov 2008)](https://www.gamesindustry.biz/ubisoft-acquires-massive-entertainment) – "Publisher picks up personnel and rights to World in Conflict franchise from Activision-Blizzard"
 [^ref-42]: [MobyGames – Ground Control II: Operation Exodus Credits](https://www.mobygames.com/game/14351/ground-control-ii-operation-exodus/credits/) – Massive Entertainment credits: producers, lead artists, lead software engineers
 [^ref-43]: [SPOnG – Vivendi Universal Publishing announces the acquisition of a Sweden based development studio: Massive Entertainment (3 Oct 2002, Wayback)](https://web.archive.org/web/20241202102130/https://spong.com/press_release/4636/Vivendi-Universal-Publishing-announces-the-acquisition-of-a-Sweden-based-development-studio-Massive-Entertainment) – acquisition of Massive by NDA Productions
+[^ref-44]: [Rock Paper Shotgun – Massive on Ground Control and World in Conflict (8 April 2008)](https://www.rockpapershotgun.com/2008/04/08/massive-on-ground-control-and-world-in-conflict) – Martin Walfisz interview: "borderline project", Vivendi acquisition, GC1 "the better of the two games"
+[^ref-45]: [Wikipedia – World in Conflict](https://en.wikipedia.org/wiki/World_in_Conflict) – released September 18, 2007 (North America)
