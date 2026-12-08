@@ -10,7 +10,7 @@ series: Disney
 engine: Pre-AGI
 protagonist: Mickey Mouse
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Al Lowe]
 description: Mickey's Space Adventure is a graphic adventure computer game developed
   by Sierra On-Line with the Walt Disney Personal Computer Software staff, released
@@ -20,7 +20,7 @@ tags: [1980s, al-lowe, disney, educational, roberta-williams,
 ---
 # Mickey's Space Adventure
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -50,7 +50,7 @@ While out walking Pluto one day, Mickey Mouse stumbles upon a strange spaceship.
 
 Mickey accepts the quest, and using the alien spacecraft, travels from Earth to the eight other planets in the solar system, landing on a moon in the case of the gas giants.[^ref-14][^ref-2] On each celestial body, Mickey must explore the environment, manage his inventory, and solve simple puzzles to locate a piece of the crystal.[^ref-20] The order in which Mickey visits the planets is randomized in each playthrough, except that Uranus (its moon Oberon) is always the last stop.[^ref-16][^ref-2] Successfully recovering all nine crystal fragments will restore the powerful artifact and return the history of the Oronian people to them.[^ref-14]
 
-The game also features an optional subplot involving Minnie Mouse, where players can choose to write a letter to her during their adventure, which leads to an alternate ending with Minnie appearing to celebrate Mickey's successful return.[^ref-11]
+The game also features an optional subplot involving Minnie Mouse, where players can choose to write a letter to her during their adventure, which changes the ending screen: with the letter, Minnie appears to celebrate Mickey's return; without it, the ending screen has no Minnie.[^ref-11][^ref-16]
 
 ## Gameplay
 
@@ -88,6 +88,8 @@ An educational element involves Mickey's weight: on Earth he weighs 100 lb, and 
 
 ### Contemporary Reviews
 
+Computer Gaming World's Commodore Key column (issue 28, 1986), by Roy Wagner, reviewed it as one of "three very popular games for kids from Walt Disney/Sierra On-Line". It called the game "a bigger step to text-graphic adventuring" that is "well suited for those 8 years and older", said its two-word sentences and compass movement "provide an excellent introduction to the fine art of adventure gaming", and noted that "The game will take several hours to complete".[^ref-40]
+
 Apple User (Volume 5 Number 8, August 1985) reviewed the Apple II version alongside Winnie the Pooh in the Hundred Acre Wood and scored Mickey's Space Adventure 83%. Reviewers Denise McKnight and Cliff McKnight praised its graphics and information content and said it "could easily form part of a school's software library."[^ref-7] They wrote that "there is a tendency for software houses to create a game around a famous character in the hope that the character sells the game. In the case of these games, they deserve to succeed on merit alone."[^ref-7]
 
 A MobyGames user review called it "the Disney-licensed game that teaches children about space."[^ref-12] The game was considered "probably fun for kids who love Disney and who have parents willing to sit with them to help them play," according to DOSGames.com's retrospective assessment.[^ref-6]
@@ -100,7 +102,6 @@ Another Grouvee user review judged it "a more complex adventure" than Sierra's t
 
 **Aggregate Scores:**
 - **MobyGames:** 7.5/10[^ref-9]
-- **Grouvee:** 3.14/5 (7 ratings)[^ref-20]
 - **GameFAQs:** "Great" rating (21 ratings for PC version, 19 ratings for C64)[^ref-5][^ref-22]
 - **Glitchwave:** 1.54/5.0 (3 ratings)[^ref-23]
 - **My Abandonware:** 4.31/5 (26 votes)[^ref-3]
@@ -278,3 +279,4 @@ Apple User's reviewers reported that their seven-year-old "has enjoyed learning 
 [^ref-37]: [Internet Archive – Billboard, December 15, 1984](https://archive.org/details/bub_gb_nSQEAAAAMBAJ/page/n25/mode/2up) – "Walt Disney Productions teams with Sierra On-Line on five programs"; about $40, initial orders about 40,000, ages seven and up; "Roberta Williams authored 'Mickey's Space Adventure'"
 [^ref-38]: [Jimmy Maher – The Digital Antiquarian, "Splendid Isolation: Sierra at Mid-Decade" (7 August 2015)](https://www.filfre.net/2015/08/splendid-isolation-sierra-at-mid-decade/) – Texas Instruments license purchase, exorbitant royalties, Disney educational-films oversight, Radio Shack distribution
 [^ref-39]: [Internet Archive – Mickey's Space Adventure manual (Apple II / Commodore 64 instructions)](https://archive.org/details/vgmuseum_sierra_mickey-alt-manual) – control keys: space bar or arrow keys to move through word options, Return to select, Esc/F1 to cancel
+[^ref-40]: [Computer Gaming World #28 (1986) – The Commodore Key, Roy Wagner (archive.org text)](https://archive.org/download/cgw_museum_pdfs/cgw_28_hocr_searchtext.txt.gz) – C64 review of the Disney trio: "a bigger step to text-graphic adventuring", "8 years and older"
