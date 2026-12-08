@@ -12,7 +12,7 @@ series: Frogger
 engine: Galaxian-derived arcade hardware
 protagonist: Frogger (the frog)
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 description: Frogger is Konami's 1981 arcade game, distributed by Sega/Gremlin, for
   which Sierra On-Line held the home-computer disk and tape rights and published ports
   for the Atari 8-bit, Apple II, Commodore 64, IBM PC, VIC-20 and Macintosh.
@@ -20,7 +20,7 @@ tags: [1980s, frogger, sierra]
 ---
 # Frogger
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -47,7 +47,7 @@ Frogger contains no traditional narrative. The player controls a frog with one s
 
 The often-repeated story that a Konami employee named Akira Hashimoto thought of the game while watching a frog at a traffic light is unsupported. See Development[^ref-8].
 
-Despite the lack of story, Frogger achieved something remarkable: it gave players an emotional connection to a simple amphibian sprite. The tension of watching your frog nearly crushed by a speeding truck, or desperately leaping between sinking turtles as the timer ticks down, creates an arcade experience that needs no narrative justification[^ref-12].
+Despite the lack of story, the game builds its tension from its mechanics: the hazards move in repeating patterns, but, as one design analysis puts it, "the player cannot just sit around forever memorizing the patterns, because the timer will expire and the frog will die!"[^ref-12]
 
 ## Gameplay
 
@@ -69,10 +69,10 @@ As levels progress, the game increases in difficulty with faster traffic and riv
 
 ### Puzzles and Mechanics
 
-Frogger's gameplay revolves around pattern recognition, timing, and risk assessment rather than traditional puzzles[^ref-12]. The game features several scoring mechanics and bonus opportunities:
+Frogger's gameplay revolves around learning the hazards' repeating patterns against a timer[^ref-12]. The game features several scoring mechanics and bonus opportunities:
 
 - **Fly Bonus:** A fly occasionally appears in one of the home slots, worth 200 bonus points when collected[^ref-1]
-- **Lady Frog:** Starting from certain levels, a brightly colored female frog appears on logs; escorting her home awards bonus points[^ref-1]
+- **Lady Frog:** A brightly colored female frog is sometimes on a log and may be carried for bonus points[^ref-1]
 - **Time Bonus:** Faster completion of each frog's journey yields higher time bonus points[^ref-10]
 
 The game is notorious for offering nine different ways to die; Digital Spy says it holds "the dubious distinction of offering more ways to kick the bucket than any other game from the same period"[^ref-5]. These include being hit by vehicles, drowning in the river, being eaten by alligators or snakes, riding a log or turtle off-screen, jumping into an occupied home slot, jumping into an alligator's open mouth disguised as a home slot, being caught by an otter, and running out of time[^ref-1].
@@ -97,7 +97,7 @@ Modern critics continue to hold Frogger in high regard as a foundational arcade 
 
 **Aggregate Scores:**
 - **MobyGames:** 7.5/10 Moby Score, 75% Critics Average (39 critic reviews, 273 player ratings)[^ref-9]
-- **IMDB:** 7.2/10 (1,027 ratings) for original 1981 game (checked October 29, 2026)[^ref-18]
+- **IMDB:** 7.2/10 for original 1981 game[^ref-18]
 - **KLOV/IAM:** 3.84/5 (26 votes)[^ref-10]
 - **C64-Wiki:** 7.79/10 (24 votes) for Sierra C64 version[^ref-14]
 
@@ -254,7 +254,7 @@ The game's popularity has spawned countless clones and tributes:
 
 ### Critical Perspective
 
-Frogger is considered one of the greatest video games ever made, and it was followed by numerous clones[^ref-1]. Unlike many of its contemporaries that relied on science fiction themes or space combat, Frogger's relatable premise—helping a vulnerable creature cross dangerous terrain—created an emotional connection that transcended typical arcade experiences.
+Frogger is considered one of the greatest video games ever made, and it was followed by numerous clones[^ref-1].
 
 Game Developer's analysis traces its appeal to learnable obstacle patterns played against a timer[^ref-12]. Later games such as Crossy Road reuse its road-and-river structure, and Digital Spy says Crossy Road "owes a massive debt" to it[^ref-5][^ref-1].
 
@@ -302,7 +302,7 @@ The 1997 3D remake published by Hasbro Interactive and developed by Sony Compute
 [^ref-15]: [PrimeTime Amusements – Getting Good at Frogger](https://primetimeamusements.com/getting-good-frogger/) – gameplay mechanics, hazards
 [^ref-16]: [Atari Magazines – VG Update](http://www.atarimagazines.com/cva/v1n1/vgupdate.php) – Parker Brothers review, wraparound feature
 [^ref-17]: [Nintendo – Arcade Archives Frogger](https://www.nintendo.com/us/store/products/arcade-archives-frogger-switch/) – Switch release details
-[^ref-18]: [IMDB – Frogger (1981 Video Game)](https://www.imdb.com/title/tt0294586/) – Konami's original 1981 arcade game; 7.2/10 from 1,027 ratings (checked October 29, 2026)
+[^ref-18]: [IMDB – Frogger (1981 Video Game)](https://www.imdb.com/title/tt0294586/) – Konami's original 1981 arcade game; 7.2/10
 [^ref-19]: [Lemon64 – Frogger](https://www.lemon64.com/game/frogger) – Sierra C64 disk version, 1983, creator Charles Benton
 [^ref-21]: [Medium – Frogger History](https://lbhuston.medium.com/frogger-the-funky-funny-history-of-an-arcade-classic-d3c88dfdfee0) – executive rejection, Elizabeth Falconer
 [^ref-22]: [Computer Archeology – Frogger Sound](https://computerarcheology.com/Arcade/Frogger/) – music analysis, hidden content, bugs
@@ -319,7 +319,7 @@ The 1997 3D remake published by Hasbro Interactive and developed by Sony Compute
 [^ref-37]: [The Digital Antiquarian – The Unmaking and Remaking of Sierra On-Line](https://www.filfre.net/2013/07/the-unmaking-and-remaking-of-sierra-on-line/) – Jimmy Maher on John Harris's Frogger port as Sierra's hit
 [^ref-38]: [Wikipedia – Electronic Games (Arcade Awards)](https://en.wikipedia.org/wiki/Electronic_Games) – 1983 and 1984 Arcade Awards winners lists
 [^ref-39]: [Gameranx – TIME Reveals Its List of All-TIME Top 100 Video Games](https://gameranx.com/updates/id/10804/article/time-reveals-its-list-of-all-time-top-100-video-games/) – Frogger in the 1980s section
-[^ref-40]: [KATV – World Video Game Hall of Fame announces 2020 finalists (19 March 2020, Wayback Machine)](https://web.archive.org/web/20230703002434/https://katv.com/news/entertainment/world-video-game-hall-of-fame-announces-2020-finalists) – Frogger among the 2020 finalists
+[^ref-40]: [KATV – World Video Game Hall of Fame announces 2020 finalists (19 March 2020)](https://katv.com/news/entertainment/world-video-game-hall-of-fame-announces-2020-finalists) – Frogger among the 2020 finalists
 [^ref-41]: [The Strong – World Video Game Hall of Fame Reveals 12 Finalists for 2026 Induction](https://www.museumofplay.org/press-release/world-video-game-hall-of-fame-reveals-12-finalists-for-2026-induction/) – "Can Frogger navigate its way to glory?"; 2026 finalist
 [^ref-42]: [The Strong – 2026 World Video Game Hall of Fame Inductees Revealed (7 May 2026)](https://www.museumofplay.org/press-release/2026-world-video-game-hall-of-fame-inductees-revealed/) – Angry Birds, Dragon Quest, EA Sports FIFA International Soccer and Silent Hill inducted; Frogger listed among the other finalists
 [^ref-43]: [Softalk, December 1982 (Internet Archive)](https://archive.org/details/softalkv3n04dec1982) – new-product listing and review of Frogger by Olaf Lubeck (Apple II), p. 226
