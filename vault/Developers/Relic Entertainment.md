@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Vancouver, British Columbia, Canada"
 notable_games: ["Homeworld", "Company of Heroes", "Warhammer 40,000: Dawn of War"]
 parent_company: "Independent (2024-present; formerly SEGA 2013-2024)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-08"
 ---
 # Relic Entertainment
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -49,7 +49,7 @@ In March 2024, SEGA divested Relic to private investment via Emona Capital, retu
 
 In October 2025 Relic released *Earth vs Mars*, a turn-based strategy game published under its Relic Labs label.[^ref-42][^ref-44]
 
-In February 2025 Relic said it would "actively pursue the development and publishing of smaller-scope, in-house games" and re-imagine some older titles through remasters and remakes; CEO Justin Dowdeswell said the plans would not lead to more job cuts.[^ref-34] At Summer Game Fest in June 2026 Relic revealed *Company of Heroes: Definitive Edition*, a 64-bit remake of the 2006 game that includes the Opposing Fronts and Tales of Valor expansions, for release in 2027.[^ref-35][^ref-43] On July 29, 2026, Relic released *Company of Heroes 3: Final Stand*, a standalone wave-defence spin-off for PC via Steam, timed to the series' 20th anniversary.[^ref-36]
+In February 2025 Relic said it would "actively pursue the development and publishing of smaller-scope, in-house games" and re-imagine some older titles through remasters and remakes; CEO Justin Dowdeswell said the plans would not lead to more job cuts.[^ref-34] At Summer Game Fest in June 2026 Relic revealed *Company of Heroes: Definitive Edition*, a 64-bit remake of the 2006 game that includes the Opposing Fronts and Tales of Valor expansions; first slated for fall 2026,[^ref-35] it is now due in 2027.[^ref-43] On July 29, 2026, Relic released *Company of Heroes 3: Final Stand*, a standalone roguelite wave-defence game for PC via Steam.[^ref-44] On November 25, 2026, it followed with *Company of Heroes 3: Operation Torch*, a 15-mission North Africa DLC for Company of Heroes 3.[^ref-45]
 
 ## Sierra-Era Games in This Archive
 
@@ -80,7 +80,8 @@ In February 2025 Relic said it would "actively pursue the development and publis
 - **2025** — Warhammer 40,000: Space Marine — Master Crafted Edition (Sega and SneakyBox; June 10)[^ref-42]
 - **2025** — Warhammer 40,000: Dawn of War — Definitive Edition (Independent; August 13)[^ref-42][^ref-22]
 - **2025** — Earth vs Mars (Relic Labs; October 29)[^ref-42][^ref-44]
-- **2026** — Company of Heroes 3: Final Stand (Relic)[^ref-36]
+- **2026** — Company of Heroes 3: Final Stand (Relic)[^ref-44]
+- **2026** — Company of Heroes 3: Operation Torch (DLC; Relic)[^ref-45]
 - **2027 (announced)** — Company of Heroes: Definitive Edition (Relic, developed in partnership with BBI)[^ref-35][^ref-43]
 
 ## Key People
@@ -89,7 +90,7 @@ In February 2025 Relic said it would "actively pursue the development and publis
 - **Erin Daly** — Co-founder; designer of *Homeworld*.[^ref-28][^ref-3]
 - **Rob Cunningham** — Co-founder; later set up [[Blackbird Interactive]].[^ref-28][^ref-33]
 - **Luke Moloney, Aaron Kambeitz, Gary Shaw, Shane Alfreds** — Co-founders.[^ref-28]
-- **Justin Dowdeswell** — CEO as of 2025 and 2026.[^ref-34][^ref-35]
+- **Justin Dowdeswell** — CEO.[^ref-34][^ref-35]
 
 ## Legacy
 
@@ -133,7 +134,6 @@ Later critics kept praising *Homeworld*. Maximum PC wrote in 2003 that it "did w
 [^ref-33]: [Unity Made With — Blackbird's epic road trip (Yossarian King; Wayback, February 2016)](https://web.archive.org/web/20160207030650/http://madewith.unity.com/stories/blackbirds-epic-road-trip) — "In 2007, Rob founded Blackbird Interactive"; "five of us set up shop in Rob's garage in October 2010"
 [^ref-34]: [Hitmarker — Company of Heroes studio Relic outlines future plans following split from Sega](https://hitmarker.net/news/company-of-heroes-studio-relic-outlines-future-plans-following-split-from-sega-1275152) — February 11, 2025: Relic will "actively pursue the development and publishing of smaller-scope, in-house games"; remasters and remakes of older titles; no more job cuts
 [^ref-35]: [GamingOnLinux — Company of Heroes: Definitive Edition revealed to release Fall 2026](https://www.gamingonlinux.com/2026/06/company-of-heroes-definitive-edition-revealed-to-release-fall-2026/) — June 9, 2026: revealed at Summer Game Fest; includes Opposing Fronts and Tales of Valor; 64-bit upgrade; developer Relic; CEO Justin Dowdeswell quoted
-[^ref-36]: [Game Developer — Relic Entertainment announces a new standalone experience, Company of Heroes 3: Final Stand, launching July 29](https://www.gamedeveloper.com/press-release/relic-entertainment-announces-a-new-standalone-experience-company-of-heroes-3-final-stand-launching-july-29) — Press release of July 2, 2026: standalone wave-defence spin-off, PC via Steam, July 29 launch, arrives "during the 20th anniversary of Company of Heroes"
 [^ref-37]: [Wikipedia — Impossible Creatures](https://en.wikipedia.org/wiki/Impossible_Creatures) — Developed by Relic, published by Microsoft Game Studios; North American release January 7, 2003; THQ Nordic Steam Edition November 2015
 [^ref-38]: [Wikipedia — The Outfit (video game)](https://en.wikipedia.org/wiki/The_Outfit_(video_game)) — Relic/THQ, Xbox 360 only; North America March 13, 2006; World War II third-person shooter
 [^ref-39]: [Wikipedia — Warhammer 40,000: Space Marine](https://en.wikipedia.org/wiki/Warhammer_40,000:_Space_Marine) — Developed by Relic, published by THQ; North America September 6, 2011
@@ -142,3 +142,5 @@ Later critics kept praising *Homeworld*. Maximum PC wrote in 2003 that it "did w
 [^ref-42]: [Wikipedia — List of Relic Entertainment games](https://en.wikipedia.org/wiki/List_of_Relic_Entertainment_games) — Earth vs Mars: Windows, October 29, 2025, self-published under the Relic Labs label, turn-based strategy; Space Marine Master Crafted Edition June 10, 2025 (Sega and SneakyBox); Dawn of War Definitive Edition published by Relic August 13, 2025
 [^ref-43]: [Gamers' Temple — Company of Heroes Definitive Edition coming next year](https://www.gamerstemple.com/news/2026/09/11/company-of-heroes-definitive-edition-coming-next-year) — September 11, 2026: Relic "will launch Company of Heroes - Definitive Edition in 2027"; PC via Steam; "Developed in partnership with BBI"
 [^ref-44]: [GamingOnLinux — Inspired by Advance Wars, the new Earth vs Mars from Relic Entertainment is out now](https://www.gamingonlinux.com/2025/10/inspired-by-advance-wars-the-new-earth-vs-mars-from-relic-entertainment-is-out-now/) — October 2025: released under the Relic Labs umbrella; described as a "love letter to the turn-based strategy genre"
+[^ref-44]: [Steam — Company of Heroes 3: Final Stand](https://store.steampowered.com/app/4836540/) — Release date Jul 29, 2026; developer Relic Entertainment; "a standalone roguelite wave-defense experience for solo and cooperative play"
+[^ref-45]: [Steam — Company of Heroes 3: Operation Torch](https://store.steampowered.com/app/5210790/) — Release date Nov 25, 2026; Relic Entertainment; DLC requiring Company of Heroes 3; "North Africa, 1942… 15 epic missions"
