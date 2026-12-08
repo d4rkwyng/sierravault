@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: SCI0 (EGA), SCI1.1 (VGA)
 protagonist: The Hero
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-08'
 composer: [Mark Seibert]
 description: 'Quest for Glory: So You Want to Be a Hero (originally released as Hero''s
   Quest: So You Want to Be a Hero) is a 1989 adventure game/role-playing game hybrid designed by Lori Ann Cole and Corey Cole and published by Sierra On-Line.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, coles, quest-for-glory, rpg, sci, sierra]
 ---
 # Quest for Glory: So You Want to Be a Hero
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 Quest for Glory: So You Want to Be a Hero (originally released as Hero's Quest: So You Want to Be a Hero) is a 1989 adventure game/role-playing game hybrid designed by [[Lori Ann Cole]] and [[Corey Cole]], and published by [[Sierra On-Line]] for MS-DOS[^ref-1][^ref-2].
@@ -85,7 +85,7 @@ The 1992 VGA remake, the only version released on the Macintosh[^ref-6], won Mac
 ### Modern Assessment
 The game sold over 130,000 copies in its first year of release[^ref-1][^ref-36][^ref-16]. In 1996, Computer Gaming World named Quest for Glory the 73rd best game ever and 15th on the magazine's list of the most innovative computer games[^ref-1][^ref-35]. Adventure Gamers' Martijn van Es rated the game 3.5 out of 5 stars in 2006, stating: "While actual puzzles are meagre and interspersed with RPG elements, So You Want To Be A Hero offers a fun and unique experience and never ceases to be an adventure game at its core"[^ref-8].
 
-Adventure Classic Gaming's Don Rayner gave the 1992 VGA remake 4/5 (Very Good), calling it a remake that "retains all the elements that make the original a great game"[^ref-19]. RPGamer's Michael Baker rated the original EGA version 3.5/5[^ref-31], while Tyler Willis gave the VGA remake 4/5[^ref-20]. Richard Cobbett wrote in PC Gamer: "There's a ton I could say about Quest for Glory 1, almost all of it positive, especially in its VGA remake," calling it "a great adventure in a spectacularly rich world"[^ref-42]. The Questbusters reviewer, as quoted by the Digital Antiquarian, pronounced it "honestly the most fun I've had with any game in years"[^ref-16]. On Speedrun.com, the EGA version's top Any% No Major Skips run is 3m25s, and glitched Any% is under a minute[^ref-22].
+Adventure Classic Gaming's Don Rayner gave the 1992 VGA remake 4/5 (Very Good), calling it a remake that "retains all the elements that make the original a great game"[^ref-19]. RPGamer's Michael Baker rated the original EGA version 3.5/5[^ref-31], while Tyler Willis gave the VGA remake 4/5[^ref-20]. Richard Cobbett wrote in PC Gamer: "There's a ton I could say about Quest for Glory 1, almost all of it positive, especially in its VGA remake," calling it "a great adventure in a spectacularly rich world"[^ref-42]. *QuestBusters* (December 1989), which named it its "Best Quest of the Month", called it "honestly the most fun I've had with any game in years"[^ref-43][^ref-16]. On Speedrun.com, the EGA version's top Any% No Major Skips run is 3m25s, and the plain Any% record is under a minute[^ref-22].
 
 - **Computer Gaming World:** Adventure Game of the Year 1990[^ref-1][^ref-7]
 - **Amiga Joker:** #2 Best Role-Playing Game of 1990 (issue 01/1991)[^ref-12]
@@ -96,7 +96,7 @@ Adventure Classic Gaming's Don Rayner gave the 1992 VGA remake 4/5 (Very Good), 
 - **Adventure Gamers:** 3.5/5 stars (2006)[^ref-8]
 - **Abandonware DOS:** 3.98/5 (50 votes)[^ref-23]
 - **GOG:** 4.9/5 (Quest for Glory 1-5 collection)[^ref-9]
-- **Steam:** Very Positive (95% of 400 Steam-purchaser reviews, collection; as of Oct 2026)[^ref-10]
+- **Steam:** Very Positive (95% of 400 Steam-purchaser reviews, collection)[^ref-10]
 
 ## Development
 
@@ -264,11 +264,11 @@ This game has been included in the following collections:
 [^ref-14]: [Quest for Glory Fandom Wiki – Quest for Glory I (MS-DOS)](https://questforglory.fandom.com/wiki/Quest_for_Glory_I%3A_So_You_Want_to_Be_a_Hero_%28MS-DOS%29) – EGA original's page on the series wiki
 [^ref-15]: [Hardcore Gaming 101 – Quest for Glory (Wayback Machine, December 2023)](https://web.archive.org/web/20231201055200/http://www.hardcoregaming101.net/quest-for-glory/) – series retrospective; [original URL](http://www.hardcoregaming101.net/quest-for-glory/)
 [^ref-16]: [Digital Antiquarian – So You Want to Be a Hero?](https://www.filfre.net/2016/09/so-you-want-to-be-a-hero/) – historical analysis: Lori Ann Cole's four-game plan, 100,000-copy pre-order projection, kobold cave rewrite, no outside beta-testing, sales (130,000 in first year; about 200,000 original plus 100,000 remake), Questbusters quote
-[^ref-17]: [StrategyWiki – Quest for Glory I: So You Want to Be a Hero](https://strategywiki.org/wiki/Quest_for_Glory_I:_So_You_Want_to_Be_a_Hero) – walkthrough, game guide
-[^ref-19]: [Adventure Classic Gaming – Quest for Glory I: So You Want To Be A Hero](https://adventureclassicgaming.com/index.php/site/reviews/24/) – 4/5 review of the VGA remake by Don Rayner; original-version box specs
+[^ref-17]: [StrategyWiki – Quest for Glory I: So You Want to Be a Hero](https://strategywiki.org/wiki/Quest_for_Glory_I:_So_You_Want_to_Be_a_Hero) – game guide
+[^ref-19]: [Adventure Classic Gaming – Quest for Glory I: So You Want To Be A Hero](https://adventureclassicgaming.com/index.php/site/reviews/24/) – 4/5 review of the VGA remake by Don Rayner; spec box (a 1992 listing)
 [^ref-20]: [RPGamer – Quest for Glory I Staff Review (archived)](https://web.archive.org/web/20160304211159/http://www.rpgamer.com/games/qfg/qfg1/reviews/qfg1strev1.html) – Tyler Willis, overall 4/5; reviews the 1992 VGA remake
-[^ref-22]: [Speedrun.com – Quest for Glory: So You Want To Be A Hero (EGA)](https://www.speedrun.com/quest_for_glory_so_you_want_to_be_a_hero_ega) – speedrun leaderboards (checked October 2026)
-[^ref-23]: Abandonware DOS – Quest for Glory 1: So You Want to Be a Hero – user rating 3.98/5 from 50 votes (checked October 2026)
+[^ref-22]: [Speedrun.com – Quest for Glory: So You Want To Be A Hero (EGA)](https://www.speedrun.com/quest_for_glory_so_you_want_to_be_a_hero_ega) – speedrun leaderboards
+[^ref-23]: Abandonware DOS – Quest for Glory 1: So You Want to Be a Hero – user rating 3.98/5 from 50 votes
 [^ref-25]: [TV Tropes – Quest for Glory I](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/QuestForGloryI) – trope analysis, design details
 [^ref-27]: [ScummVM Wiki – Quest for Glory](https://wiki.scummvm.org/index.php?title=Quest_for_Glory) – infobox: "Resolution 320x200, 256 and 16 colors", "Support Since ScummVM 1.2.0"
 [^ref-29]: [Quest for Glory Fandom Wiki – QFG1EGA development](https://questforglory.fandom.com/wiki/QFG1EGA_development) – original proposal (August 1988), working title; Lori Cole on the planned Elf, Gnome, Centaur and Human characters; Corey Cole on the cut "Goblin Maze"; the optional female hero weighed and rejected
@@ -285,3 +285,4 @@ This game has been included in the following collections:
 [^ref-40]: [MobyGames – Hero's Quest: So You Want to Be a Hero (1989) DOS credits (Wayback, November 24, 2017)](https://web.archive.org/web/20171124213651/http://www.mobygames.com:80/game/dos/heros-quest-so-you-want-to-be-a-hero/credits) – "Producer Guruka Singh-Khalsa"
 [^ref-41]: [Computer Gaming World #67 (January 1990) – Scorpion's Tale: Hero's Quest I, Scorpia](https://archive.org/details/Computer_Gaming_World_Issue_67) – "Hero's Quest I is a definite winner"; puzzles "a tad over the introductory level" but fun; the Hero's Quest advertisement in the same issue: "THREE GAMES IN ONE! ... Will you become the Fighter? The Magic User? The Wily Thief?"
 [^ref-42]: [PC Gamer – Crapshoot: The Quest for Glory fan-game so controversial it's banned from forums, Richard Cobbett (republished April 3, 2021)](https://www.pcgamer.com/saturday-crapshoot-quest-for-glory-4-12/) – "There's a ton I could say about Quest for Glory 1, almost all of it positive, especially in its VGA remake"; "a great adventure in a spectacularly rich world"
+[^ref-43]: [QuestBusters Vol. VI, No. 12 (December 1989) – Hero's Quest review](https://archive.org/details/vgmuseum_questbusters_qbustersVI12) – "Best Quest of the Month"; "this is honestly the most fun I've had with any game in years"; Price $59.95
