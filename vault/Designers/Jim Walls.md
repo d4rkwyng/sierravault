@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Police Quest: In Pursuit of the Death Angel", "Police Quest II: The Vengeance", "Codename: Iceman", "Police Quest III: The Kindred", "Blue Force", "Blade Runner"]
 companies: ["Sierra On-Line", "Tsunami Media", "Westwood Studios"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-08"
 ---
 # Jim Walls
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 8, 2026</small>
 
 ## Overview
 
@@ -55,7 +55,7 @@ After Blue Force, Walls contracted with two other companies—Tachyon Studios an
 
 In 1996, Louis Castle contracted Walls to work at Las Vegas-based Westwood Studios with lead designer David Leary on Blade Runner (1997).[^ref-30] Choicest Games reports that Walls was brought in "to make the police segments as authentic as possible".[^ref-4] The manual credits "Designers: David Leary and Jim Walls".[^ref-18][^ref-17]
 
-Blade Runner was a point-and-click adventure game based on the 1982 film, which runs in nonlinear real time and follows a rookie blade runner named Ray McCoy investigating a case of replicant activity in 2019 Los Angeles.[^ref-28] Walls is credited as a designer and among the additional voices.[^ref-18][^ref-9]
+Blade Runner was a point-and-click adventure game based on the 1982 film, which runs in nonlinear real time and follows a rookie blade runner named Ray McCoy investigating a case of replicant activity in 2019 Los Angeles.[^ref-28] Walls is credited as a designer, as one of the script programmers, and among the additional voices.[^ref-18][^ref-9]
 
 Once Blade Runner was out, Walls was offered a full-time design position at Westwood, which lasted until 2003.[^ref-30] He is credited on two 2002 releases: Pirates: The Legend of Black Kat (game design) and the science fiction MMORPG Earth & Beyond (content design).[^ref-30][^ref-9][^ref-1]
 
@@ -63,7 +63,7 @@ Electronic Arts had bought Westwood, along with Virgin Interactive's North Ameri
 
 ### Precinct and Later Activities
 
-For about a decade after leaving Westwood, Walls was in retirement.[^ref-4] In early 2013, in a podcast conversation with Chris Pope, Walls said: "I think I'm going to get back into it. So maybe do a Kickstarter … a new Police Quest-type game, although it has to be completely different". Kotaku Australia reported this on 3 February 2013, and Choicest Games dates the podcast to 2 February.[^ref-19][^ref-4]
+Choicest Games wrote that for about a decade Walls was "most likely" enjoying retirement, and confirmed with him in August 2014 that he was.[^ref-4] In early 2013, in a podcast conversation with Chris Pope, Walls said: "I think I'm going to get back into it. So maybe do a Kickstarter … a new Police Quest-type game, although it has to be completely different". Kotaku Australia reported this on 3 February 2013, and Choicest Games dates the podcast to 2 February.[^ref-19][^ref-4]
 
 On July 16, 2013, the project was revealed as [[CXL - Precinct (2013)|Precinct]], a 3D adventure game following police officer Maxwell Jones in the fictional city of Fraser Canyon, California.[^ref-20][^ref-34][^ref-1] The game was to be developed by Jim Walls Reloaded, led by Walls and fellow Sierra developer Robert Lindsley. Explaining the new setting to Rock Paper Shotgun, Walls said: "Lytton was a small city, and this is a large one." He described two street gangs taking over the central precinct area, and said "Police officers today have way more danger that they face than they did then."[^ref-41] The Kickstarter campaign aimed to raise $500,000; in its final week the team wrote that the project was "just over 15% funded and it's clear that we're not going to hit our goal".[^ref-43]
 
@@ -105,11 +105,11 @@ Walls found his "ultimate reward" in fan mail. "Some of the mail was from active
 
 ## Legacy
 
-Retro365 writes that Police Quest's success "would mark the inception of the 4th major adventure game franchise" at Sierra.[^ref-6] PC Gamer's Richard Cobbett notes that the game was reportedly used as a training tool by real police.[^ref-26] Some fans credit his games with shaping their lives. One commenter in his 2013 Reddit AMA wrote: "I first played police quest 2 back when I was eight and I have to say the games ended up having a major influence in my life, to the point where I ended up studying criminology in university and now work as a lawyer in the justice system in Alberta."[^ref-3]
+Retro365 writes that Police Quest's success "would mark the inception of the 4th major adventure game franchise" at Sierra.[^ref-6] PC Gamer's Richard Cobbett notes that the game was reportedly used as a training tool by real police.[^ref-26] Some fans credit his games with shaping their lives. One commenter in his 2013 Reddit AMA wrote: "I first played police quest 2 back when I was eight and I have to say the games ended up having a major influence in my life, to the point where I ended up studying criminology in university…"[^ref-3]
 
 The social impact of his games extended to family relationships and shared experiences, with another fan noting, "Just wanted to say that some of the best times I've had with my dad were playing through the Police quest games in the late 80s, early 90s."[^ref-3]
 
-Combined sales of the Police Quest series—including the SWAT spinoffs developed after Walls' departure—surpassed 1.2 million units by the end of March 1996.[^ref-12]
+In its annual report for the fiscal year ended March 31, 1996, Sierra said it had released five Police Quest titles and sold more than 1.2 million copies in the series.[^ref-46]
 
 ## Games
 
@@ -124,7 +124,7 @@ Combined sales of the Police Quest series—including the SWAT spinoffs develope
 ### Post-Sierra (1993–2002)
 
 - **1993** — [[1993 - Blue Force|Blue Force]] — Company: Tsunami Media, Role: Designer
-- 1997 — Blade Runner — Westwood Studios — Designer, Additional Voices
+- 1997 — Blade Runner — Westwood Studios — Designer, Script Programmer, Additional Voices
 - 2002 — Pirates: The Legend of Black Kat — Westwood Studios / EA — Designer
 - 2002 — Earth & Beyond — Westwood Studios / EA — Content Designer
 
@@ -145,7 +145,7 @@ Combined sales of the Police Quest series—including the SWAT spinoffs develope
 [^ref-12]: [Wikipedia - Police Quest III](https://en.wikipedia.org/wiki/Police_Quest_III:_The_Kindred) — 1991 release; series sales
 [^ref-13]: [Wikipedia - Blue Force](https://en.wikipedia.org/wiki/Blue_Force) — TsAGE engine; reception "mixed to negative"
 [^ref-14]: [Adventure Classic Gaming - Blue Force Review](http://www.adventureclassicgaming.com/index.php/site/reviews/346/) — Blue Force plot
-[^ref-15]: [Computer Gaming World - Blue Force Review (November 1993)](http://www.cgwmuseum.org/galleries/index.php?year=1993&pub=2&id=112) — Charles Ardai review; Jake's parents murdered
+[^ref-15]: [Computer Gaming World - Blue Force Review (November 1993)](http://www.cgwmuseum.org/galleries/index.php?year=1993&pub=2&id=112) ([full text](https://archive.org/download/Computer_Gaming_World_Issue_112/Computer_Gaming_World_Issue_112_djvu.txt)) — Charles Ardai review; Jake's parents murdered
 [^ref-16]: [The Fresno Bee (October 18, 1993)](https://www.newspapers.com/article/the-fresno-bee/163960315/) — 20,000 units first month
 [^ref-17]: [Uppercut - Westwood's Blade Runner](https://uppercutcrit.com/3313-2/) — David Leary and Jim Walls as lead designers
 [^ref-18]: [Internet Archive - Blade Runner Credits](https://archive.org/stream/blaserunnerwindows951997westwoodstudiosjewelcaseart/Blade_Runner_Windows95_1997_Westwood_Studios_Behind_the_Scenes_djvu.txt) — "Designers: David Leary and Jim Walls"; Additional Voices list
@@ -172,3 +172,4 @@ Combined sales of the Police Quest series—including the SWAT spinoffs develope
 [^ref-43]: [Kickstarter – Precinct, Update #7 (Wayback, 18 Dec 2013)](https://web.archive.org/web/20131218074625/http://www.kickstarter.com/projects/precinctgame/precinct/posts) — Update #7, 6 Aug 2013, "Precinct and staged funding": "our project is just over 15% funded and it's clear that we're not going to hit our goal"
 [^ref-44]: [Polygon - Precinct Kickstarter canceled, 'staged funding campaign' begins](https://www.polygon.com/2013/8/6/4595264/precinct-kickstarter-canceled-staged-funding-campaign-begins/) — Dave Tach, August 6, 2013: Kickstarter cancelled, staged funding campaign begins
 [^ref-45]: [PC Gamer - Precinct's crowdfunding campaign cancelled again, backers' cash is safe](https://www.pcgamer.com/precincts-crowdfunding-campaign-cancelled-again-backers-cash-is-safe/) — Tom Sykes, August 26, 2013: staged scheme cancelled "after raising around $12,000 of the $400,000 goal"
+[^ref-46]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — Police Quest: "released five titles and sold more than 1.2 million copies in this series"
