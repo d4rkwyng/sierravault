@@ -10,7 +10,7 @@ series: EcoQuest
 engine: SCI1.1
 protagonist: Adam Greene
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Dan Kehler]
 description: '*EcoQuest 2: Lost Secret of the Rainforest* is an educational adventure
   game developed and published by Sierra On-Line in 1993 as the sequel to *EcoQuest:
@@ -19,7 +19,7 @@ tags: [1990s, ecoquest, educational, sci, sierra]
 ---
 # EcoQuest 2: Lost Secret of the Rainforest
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -88,7 +88,7 @@ Lisa Young's review in *Compute!* (November 1993) was positive overall. She wrot
 
 According to *Pelit* magazine, the game is somewhat harder than its predecessor and places more emphasis on the dangers of selfishness and greed, as opposed to the blight of man.[^ref-1]
 
-European magazines reviewed the English-language release in 1993, and several marked it down for being untranslated. France's *Tilt* (hors-série no. 120, 1993) scored it 78%, praising the graphics and the soundtrack while faulting the game's short length and its English-only text.[^ref-37] Germany's *Power Play* (5/93) gave it 74% and called it one of the cutest games its reviewer had seen, but judged it aimed at younger players and families, with puzzle density suffering under the weight of information.[^ref-38] *PC Joker* (4/93) gave 60%: it thought the ecological message came across sensibly, but that the puzzles and the many hints were designed for young adventurers who would need good English, or who should wait for the announced German version.[^ref-39] MobyGames' critic list also records *PC Games* (Germany) at 73, *PC Player* (Germany) at 65 and *Play Time* at 83,[^ref-36] and *ASM* (4/93) gave it 10 out of 12.[^ref-42] In Britain, the teletext service *Digitiser* (27 March 1993) liked the Sierra trademarks of "top sound and graphics" and "superb control" but found the "obsessively eco-friendly story-line" too much, closing its three-and-a-half-block rating with "Pass the sick bag...".[^ref-40]
+European magazines reviewed the English-language release in 1993, and several marked it down for being untranslated. France's *Tilt* (hors-série no. 120, 1993) scored it 78%, praising the graphics and the soundtrack while faulting the game's short length and its English-only text.[^ref-37] Germany's *Power Play* (5/93) gave it 74% and called it one of the cutest games its reviewer had seen, but judged it aimed at younger players and families, with puzzle density suffering under the weight of information.[^ref-38] *PC Joker* (4/93) gave 60%: it thought the ecological message came across sensibly, but that the puzzles and the many hints were designed for young adventurers who would need good English, or who should wait for the announced German version.[^ref-39] According to MobyGames, the German version was only published on the 1999 *Search&Play Plus* CD-ROM from the German Federal Agency for Civic Education (Bundeszentrale für politische Bildung).[^ref-45] MobyGames' critic list also records *PC Games* (Germany) at 73, *PC Player* (Germany) at 65 and *Play Time* at 83,[^ref-36] and *ASM* (4/93) gave it 10 out of 12.[^ref-42] In Britain, the teletext service *Digitiser* (27 March 1993) liked the Sierra trademarks of "top sound and graphics" and "superb control" but found the "obsessively eco-friendly story-line" too much, closing its three-and-a-half-block rating with "Pass the sick bag...".[^ref-40]
 
 ### Modern Assessment
 
@@ -102,7 +102,7 @@ MobyGames user reviews are generally positive, with one calling it "a truly magn
 - **MobyGames:** Moby Score 7.7; players 4.0/5 (33 ratings)[^ref-6]
 - **MobyGames critics:** 75% average from 11 ratings[^ref-36]
 - **Abandonware DOS:** 3.95/5.00 (43 votes)[^ref-4]
-- **MyAbandonware:** 4.37/5 (64 votes)[^ref-20]
+- **MyAbandonware:** 4.38/5 (66 votes)[^ref-20]
 - **GameFAQs User Average:** "Good" (19 ratings)[^ref-3]
 
 ## Development
@@ -182,11 +182,11 @@ The Windows 3.x release does not function on 64-bit versions of Windows.[^ref-5]
 
 ### Collections
 
-The game has an entry on GOG.com's Dreamlist, where users vote for titles they want released on the store.[^ref-24] As of November 2026 it is not sold on GOG or Steam.
+The game has an entry on GOG.com's Dreamlist, where users vote for titles they want released on the store.[^ref-24] It is not sold on GOG or Steam.
 
 ### Fan Projects
 
-Multiple fan-created walkthroughs and guides have been produced over the years, including comprehensive FAQ/Walkthroughs hosted on GameFAQs by authors Tom Hayes and odino.[^ref-9][^ref-25] The Let's Play Archive features a complete playthrough with commentary.[^ref-16] The game is supported by ScummVM, which enables cloud save functionality on third-party storage services.[^ref-5]
+Multiple fan-created walkthroughs and guides have been produced over the years, including comprehensive FAQ/Walkthroughs hosted on GameFAQs by authors Tom Hayes and odino.[^ref-9][^ref-25] The Let's Play Archive features a complete playthrough with commentary.[^ref-16] The game is supported by ScummVM, whose compatibility list rates it "Excellent",[^ref-44] and which enables cloud save functionality on third-party storage services.[^ref-5]
 
 ### Related Publications
 
@@ -244,7 +244,7 @@ It was the last *EcoQuest* game. Sierra acquired Bright Star Technology on July 
 [^ref-21]: [The Digital Antiquarian – Chief Gates Comes to Oakhurst: A Cop Drama](https://www.filfre.net/2019/07/chief-gates-comes-to-oakhurst-a-cop-drama/) – Gano Haine designing the game at Sierra's Oakhurst HQ, late 1992; Daryl Gates visit
 [^ref-22]: [TV Tropes – Dan Kehler](https://tvtropes.org/pmwiki/pmwiki.php/Music/DanKehler) – composer credits
 [^ref-23]: [Sierra Wiki – EcoQuest 2 Technical](http://wiki.sierrahelp.com/index.php/EcoQuest_2:_Lost_Secret_of_the_Rainforest_Technical) – system requirements, audio hardware
-[^ref-24]: [GOG.com – EcoQuest II Dreamlist](https://www.gog.com/dreamlist/game/ecoquest-ii-lost-secret-of-the-rainforest-1993) – Dreamlist votes (420 as of 2026-11-11)
+[^ref-24]: [GOG.com – EcoQuest II Dreamlist](https://www.gog.com/dreamlist/game/ecoquest-ii-lost-secret-of-the-rainforest-1993) – Dreamlist entry
 [^ref-25]: [GameFAQs – Guide and Walkthrough by odino](https://gamefaqs.gamespot.com/pc/564688-lost-secret-of-the-rainforest/faqs/64006) – walkthrough data
 [^ref-26]: [Internet Archive – MS-DOS Version](https://archive.org/details/msdos_EcoQuest_2_-_Lost_Secret_of_the_Rainforest_1993) – game preservation
 [^ref-27]: [Internet Archive – Alternative Upload](https://archive.org/details/ecoquest-2) – game preservation
@@ -255,7 +255,7 @@ It was the last *EcoQuest* game. Sierra acquired Bright Star Technology on July 
 [^ref-33]: [The Digital Antiquarian – The Mortgaging of Sierra Online](https://www.filfre.net/2019/07/the-mortgaging-of-sierra-online/) – for King's Quest VI, Sierra "brought over Jane Jensen, who was fresh off the task of co-designing" EcoQuest: The Search for Cetus with Gano Haine
 [^ref-34]: [The Digital Antiquarian – The Sierra Discovery Adventures](https://www.filfre.net/2018/10/the-sierra-discovery-adventures/) – Discovery Series line, Cetus "did well enough", sequel released early 1993, end of the Discovery Series and of EcoQuest; also dates Cetus to early 1992
 [^ref-35]: [MobyGames – Lost Secret of the Rainforest: Tech Specs](https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/specs/) – DOS minimum RAM 2 MB, Intel 80286, EGA/MCGA/VGA
-[^ref-36]: [MobyGames – Lost Secret of the Rainforest: Critic Reviews](https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/reviews/) – critic average 75% from 11 ratings; PC Games, PC Player, Play Time, ASM and Digitiser entries (checked 2026-11-11)
+[^ref-36]: [MobyGames – Lost Secret of the Rainforest: Critic Reviews](https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/reviews/) – critic average 75% from 11 ratings; PC Games, PC Player, Play Time, ASM and Digitiser entries
 [^ref-37]: [Internet Archive – Tilt hors-série no. 120 (1993), p. 87](https://archive.org/details/Tilt120) – Lost Secret of the Rain Forest review, "Oui, mais..." verdict, overall 78%, durée de vie 50%; configuration: PC 286, EGA/VGA, 640 KB RAM, 7.5 MB hard disk
 [^ref-38]: [Kultboy – Power Play 5/93 review scan, EcoQuest 2](https://www.kultboy.com/index.php?site=t&id=3654) – p. 38: MS-DOS 74%, Grafik 78%, Sound 67%; "Minimal: 286er mit 12 MHz, 640 KByte, VGA"
 [^ref-39]: [Kultboy – PC Joker 4/93 review scan, Eco Quest II](https://www.kultboy.com/index.php?site=t&id=1939) – p. 30: overall 60%; Grafik 83%, Sound 69%, Atmosphäre 64%, Motivation 56%; "unter Windows braucht man einen 386SX mit 2 MB RAM und DOS 5.0"
@@ -263,3 +263,5 @@ It was the last *EcoQuest* game. Sierra acquired Bright Star Technology on July 
 [^ref-41]: [Sierra On-Line Form 10-Q, quarter ended June 30, 1995, filed 1995-08-14 (SEC accession 0000891020-95-000357; Wayback)](https://web.archive.org/web/2020/https://www.sec.gov/Archives/edgar/data/724991/0000891020-95-000357.txt) – "On July 6, 1992, the Company acquired Bright Star, a developer and publisher of educational computer software"
 [^ref-42]: [Kultboy – Eco Quest 2: Lost Secret of the Rainforest, review overview](https://www.kultboy.com/testbericht-uebersicht/1732/) – ASM 4/93 (Antje Hink): Grafik 10/12, Sound 10/12, Wertung 10/12
 [^ref-43]: [Internet Archive – InterAction Magazine, Vol. V No. 4 (Winter 1992)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US) – "A six-page feature on the upcoming EcoQuest: Lost Secret of the Rainforest will run in the December issue of National Geographic World"; five days shooting pictures at Sierra's Oakhurst headquarters
+[^ref-44]: [ScummVM – Compatibility](https://www.scummvm.org/compatibility/) – "EcoQuest II: Lost Secret of the Rainforest sci:ecoquest2 Excellent"
+[^ref-45]: [MobyGames – Lost Secret of the Rainforest: Trivia](https://www.mobygames.com/game/619/lost-secret-of-the-rainforest/trivia/) – German localization: published only through the 1999 "Search&Play Plus" CD-ROM from the Bundeszentrale für politische Bildung
