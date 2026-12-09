@@ -10,7 +10,7 @@ series: Dr. Brain
 engine: SCI1
 protagonist: Unnamed Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: Castle of Dr. Brain is a 1991 educational puzzle game designed by Corey
   Cole and published by Sierra On-Line, the first Dr. Brain game and the best-selling
   title of Sierra's Discovery Series.
@@ -18,7 +18,7 @@ tags: [1990s, coles, dr-brain, educational, sci, sierra]
 ---
 # Castle of Dr. Brain
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -106,10 +106,10 @@ MobyGames user Tiamat praised it as "An exploration of a surreal castle, where e
 The Adventurers' Guild blog gave the game a 46/100 in their systematic playthrough, noting the game's strengths while acknowledging its limited appeal to traditional adventure game fans: "The graphics are colorful and wacky, but rather low-res. The castle is often beautiful in a rough way, with quirky details on nearly every screen."[^ref-13]
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 70%[^ref-1]
+- **MobyGames Critics:** 71% (16 ratings)[^ref-1]
 - **Moby Score:** 7.7/10 (51 votes)[^ref-1]
-- **IMDB:** 6.6/10 (12 ratings)[^ref-19]
-- **MyAbandonware:** 4.52/5 (44 votes)[^ref-16]
+- **IMDB:** 6.7/10 (13 ratings)[^ref-19]
+- **MyAbandonware:** 4.53/5 (45 votes)[^ref-16]
 - **Lemon Amiga:** 7.18/10[^ref-20]
 
 ## Development
@@ -186,10 +186,11 @@ The soundtrack release reveals several unused music tracks that were composed bu
 | Release | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Floppy | Fall 1991 (Sierra Chest gives 12 November 1991) | IBM PC | Initial DOS release; Computer Gaming World's November 1991 release chart lists it as already released, and Sierra's Fall 1991 InterAction describes it as "now available for MS/DOS personal computers"[^ref-24][^ref-49][^ref-50] |
+| Floppy | January 16, 1992 | IBM PC | Sierra Discovery Series VGA 3.5" disk release[^ref-37] |
 | Floppy | 1992 | Amiga | Published by Sierra On-Line (US)[^ref-37] |
 | Floppy | 1992 | Macintosh | Published by Sierra On-Line (US)[^ref-37] |
 | Floppy | October 9, 1992 | PC-98 | Japanese release by Sierra On-Line Japan[^ref-37] |
-| CD-ROM | 1996 (per Internet Archive listing) | DOS | CD-ROM edition[^ref-25][^ref-30] |
+| CD-ROM | Undated | DOS | CD-ROM edition; the Internet Archive item is titled with 1996, but its date field reads 1991[^ref-25][^ref-30] |
 
 The game runs on Sierra's SCI1 engine.[^ref-22]
 
@@ -231,7 +232,7 @@ The game was marketed in Sierra catalogs as featuring an "outrageous gauntlet of
 
 ### Collections
 
-A CD-ROM edition was also issued; the Internet Archive catalogues it as a 1996 Sierra release, and the Sierra Help Pages list its 2x CD-ROM requirements.[^ref-25][^ref-30]
+A CD-ROM edition was also issued; the Internet Archive item is titled as a 1996 Sierra release (no period source confirms the year), and the Sierra Help Pages list its 2x CD-ROM requirements.[^ref-25][^ref-30]
 
 ### Preservation and Soundtracks
 
@@ -318,7 +319,7 @@ Cole has said that Dr. Cranium, the mad scientist of Quest for Glory IV: Shadows
 [^ref-34]: [MobyGames – Castle of Dr. Brain DOS credits](https://www.mobygames.com/game/1523/castle-of-dr-brain/credits/dos/) – full DOS credit list
 [^ref-35]: [MobyGames – Castle of Dr. Brain Amiga credits](https://www.mobygames.com/game/1523/castle-of-dr-brain/credits/amiga/) – Amiga credit list (Douglas Herring, Art Designer)
 [^ref-36]: [MobyGames – Castle of Dr. Brain Macintosh credits](https://www.mobygames.com/game/1523/castle-of-dr-brain/credits/macintosh/) – Mac port programmers
-[^ref-37]: [MobyGames – Castle of Dr. Brain releases](https://www.mobygames.com/game/1523/castle-of-dr-brain/releases/) – Amiga, Mac and PC-98 release details
+[^ref-37]: [MobyGames – Castle of Dr. Brain releases](https://www.mobygames.com/game/1523/castle-of-dr-brain/releases/) – DOS Discovery Series 3.5" (January 16, 1992), Amiga, Mac and PC-98 release details
 [^ref-38]: [StrategyWiki – The Castle of Dr. Brain/Outside](https://strategywiki.org/wiki/The_Castle_of_Dr._Brain/Outside) – doorbell memory game
 [^ref-39]: [StrategyWiki – The Castle of Dr. Brain/Clock room](https://strategywiki.org/wiki/The_Castle_of_Dr._Brain/Clock_room) – noise panel, hourglass and time clock puzzles
 [^ref-40]: [StrategyWiki – The Castle of Dr. Brain/First maze](https://strategywiki.org/wiki/The_Castle_of_Dr._Brain/First_maze) – elevator maze, map by difficulty
