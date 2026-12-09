@@ -11,21 +11,21 @@ series: King's Quest
 engine: SCI1
 protagonist: King Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
-description: 'King''s Quest V: Absence Makes the Heart Go Yonder! (1990) was Sierra''s
-  first icon-based, point-and-click adventure and the first King''s Quest in 256-color
+last_updated: '2026-12-09'
+description: 'King''s Quest V: Absence Makes the Heart Go Yonder! (1990) was the
+  first King''s Quest with an icon-based, point-and-click interface and the first King''s Quest in 256-color
   VGA, later reissued as a fully voiced CD-ROM "talkie."'
 tags: [1990s, adventure, king-s-quest, roberta-williams, sci, sierra]
 ---
 # King's Quest V: Absence Makes the Heart Go Yonder!
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
-King's Quest V: Absence Makes the Heart Go Yonder! was, in Adventure Classic Gaming's words, "a pivotal turning point in Sierra On-Line's gaming philosophy."[^ref-1] Released in November 1990, it was Sierra's first icon-based, point-and-click adventure game, abandoning the text parser that had defined the series since its inception.[^ref-1][^ref-17] It was also the first King's Quest with 256-color VGA graphics,[^ref-10][^ref-32] and Adventure Classic Gaming calls it the first adventure game on Sierra's SCI1 interpreter,[^ref-1] though Quest for Glory II ran on an earlier, EGA-only SCI1 build (interpreter 1.000.041, against King's Quest V's 1.000.058).[^ref-61] A fully voiced CD-ROM edition followed in August 1991, the first of Sierra's full-fledged adventure games to ship on CD;[^ref-15] Adventure Classic Gaming goes further and calls it the first adventure game released on CD-ROM in Multimedia PC format.[^ref-1]
+King's Quest V: Absence Makes the Heart Go Yonder! was, in Adventure Classic Gaming's words, "a pivotal turning point in Sierra On-Line's gaming philosophy."[^ref-1] Released in November 1990, it was, in Adventure Classic Gaming's account, Sierra's first icon-based, point-and-click adventure game, abandoning the text parser that had defined the series since its inception.[^ref-1][^ref-17] It was also the first King's Quest with 256-color VGA graphics,[^ref-10][^ref-32] and Adventure Classic Gaming calls it the first adventure game on Sierra's SCI1 interpreter,[^ref-1] though Quest for Glory II ran on an earlier, EGA-only SCI1 build (interpreter 1.000.041, against King's Quest V's 1.000.058).[^ref-61] A fully voiced CD-ROM edition followed in August 1991, the first of Sierra's full-fledged adventure games to ship on CD;[^ref-15] Adventure Classic Gaming goes further and calls it the first adventure game released on CD-ROM in Multimedia PC format.[^ref-1]
 
-The Digital Antiquarian calls it "the most dramatic single visual leap forward" in Sierra's history.[^ref-15] It was made on a budget of more than one million dollars,[^ref-6] and Adventure Classic Gaming describes it as the first title to cost over $1 million to produce.[^ref-1] Its backgrounds were painted by hand on paper and then digitized,[^ref-15] and Computer Gaming World's Scorpia called the game "a graphic tour-de-force."[^ref-5] Computer Gaming World's 1996 list of the 150 best games of all time put it this way: "With King's Quest V, Roberta Williams horrified Sierra traditionalists by getting the parser out of the way of some of the most beautiful graphics ever."[^ref-64]
+The Digital Antiquarian calls it "the most dramatic single visual leap forward" in Sierra's history.[^ref-15] It was made on a budget of more than one million dollars,[^ref-6] and Sierra's 1994 *King's Quest Collection* booklet called it "Sierra's first million-dollar-plus development effort".[^ref-72] Its backgrounds were painted by hand on paper and then digitized,[^ref-15] and Computer Gaming World's Scorpia called the game "a graphic tour-de-force."[^ref-5] Computer Gaming World's 1996 list of the 150 best games of all time put it this way: "With King's Quest V, Roberta Williams horrified Sierra traditionalists by getting the parser out of the way of some of the most beautiful graphics ever."[^ref-64]
 
 King's Quest V became a commercial phenomenon, certified Platinum (at least 250,000 audited units) by the Software Publishers Association by February 1993;[^ref-58] Sierra claimed it became "the fastest-selling single computer game in the history of the industry."[^ref-15] The game won the Software Publishers Association's Excellence in Software Award for Best Fantasy Role-Playing/Adventure Program in 1991,[^ref-57][^ref-6] along with Computer Gaming World's Adventure Game of the Year award.[^ref-6] Despite its commercial success and technical achievements, modern retrospectives have been more critical, with reviewers noting that while revolutionary for its era, certain design decisions have aged poorly.[^ref-8]
 
@@ -52,7 +52,7 @@ A fortune teller's vision explains the motive. Mordack is the brother of Mananna
 
 ### Interface and Controls
 
-King's Quest V introduced a completely new icon-driven interface that requires no typing on the keyboard, representing Sierra's first icon-based adventure game.[^ref-1] A toolbar at the top of the screen offers four actions (walk, look, action and talk) along with the inventory and game options.[^ref-1] This marked a dramatic departure from the text parser interface used in all previous King's Quest games and fundamentally changed how players experienced Sierra adventures.[^ref-1]
+King's Quest V introduced a completely new icon-driven interface that requires no typing on the keyboard, which Adventure Classic Gaming calls Sierra's first icon-based adventure game.[^ref-1] A toolbar at the top of the screen offers four actions (walk, look, action and talk) along with the inventory and game options.[^ref-1] This marked a dramatic departure from the text parser interface used in all previous King's Quest games and fundamentally changed how players experienced Sierra adventures.[^ref-1]
 
 The interface was designed to be more accessible to a broader audience, fitting Sierra's marketing push to "bring the family" into the world of King's Quest.[^ref-15] Players interact with the environment by selecting appropriate icons and clicking on objects, characters, or locations within the scenes. An inventory holds the items Graham collects, which are central to solving the game's puzzles.[^ref-1]
 
@@ -77,7 +77,7 @@ Players must frequently perform good deeds that are rewarded later in the game, 
 
 ### Contemporary Reviews
 
-Critics widely praised King's Quest V's graphics and new interface on release, though opinions on its gameplay were mixed.[^ref-6] Scorpia of Computer Gaming World praised the game's "graphic tour-de-force" visuals, while the magazine's editors named it the 1991 Adventure Game of the Year.[^ref-5][^ref-6] Dragon magazine awarded the game 4 out of 5 stars in 1991.[^ref-6] It won the Software Publishers Association's 1991 Excellence in Software Award for Best Fantasy Role-Playing/Adventure Program, beating nominees including The Secret of Monkey Island and Ultima VI: The False Prophet.[^ref-57]
+Critics widely praised King's Quest V's graphics and new interface on release, though opinions on its gameplay were mixed.[^ref-6] Scorpia of Computer Gaming World praised the game's "graphic tour-de-force" visuals, while the magazine's editors named it the 1991 Adventure Game of the Year.[^ref-5][^ref-6] Dragon magazine awarded the game 4 out of 5 stars in 1991,[^ref-6] calling it "a great release, definitely a must-have adventure" and praising its "Superbly hand-painted backgrounds, crisp and smooth animation, and a brilliant soundtrack".[^ref-73] It won the Software Publishers Association's 1991 Excellence in Software Award for Best Fantasy Role-Playing/Adventure Program, beating nominees including The Secret of Monkey Island and Ultima VI: The False Prophet.[^ref-57]
 
 Critics praised the game's VGA graphics, audio and user interface.[^ref-17] However, the CD-ROM version's voice acting received more mixed reactions, with Charles Ardai of Computer Gaming World, reviewing the Space Quest IV CD-ROM in April 1993, recalling "the somewhat wooden line readings for which Sierra has become known as a result of the CD-ROM edition King's Quest V."[^ref-60] The desert navigation section was singled out for criticism by multiple reviewers.[^ref-17] According to Sierra's own InterAction magazine, readers of MPC World voted it "Best Multimedia Fantasy/Adventure Game" in 1992.[^ref-65]
 
@@ -88,7 +88,7 @@ Modern retrospectives have been more critical of the game's design choices. Adve
 Hardcore Gaming 101 noted that "despite its popularity at the time, [the game] has aged quite poorly."[^ref-8] GameCola's Nathaniel Hoover gave it a 5 (Average) rating, criticizing that "the gameplay ruins the game, but it's not even that the puzzles themselves are bad—it's the misleading or altogether absent communication about what is actually a puzzle."[^ref-23] The Adventurers' Guild blog rated the game 56/100 in their retrospective playthrough.[^ref-24]
 
 **Aggregate Scores:**
-- **IMDB:** 7.9/10 (190 ratings, October 2026)[^ref-55]
+- **IMDB:** 7.9/10 (192 ratings)[^ref-55]
 - **Adventure Gamers:** 3/5 stars[^ref-22]
 - **Choicest Games:** 7/10[^ref-17]
 - **Adventure Classic Gaming:** 4/5 (Very Good)[^ref-1]
@@ -186,7 +186,7 @@ Common compatibility issues include:
 - **Sled/Cape Easter Egg:** In the floppy disk version, after Graham crashes the sled in the snowy mountains, using the cape on the broken sled pile causes a sea creature to mysteriously appear—this was removed from the CD-ROM version.[^ref-39][^ref-32]
 - **Contest Winners:** Sierra ran a contest where winners became characters in the game. Amanda Logue and Austin Hartman appear as in-game characters.[^ref-25]
 - **Real-World Architecture:** The desert temple exterior is based on "Al Khazneh" in Petra, Jordan.[^ref-25]
-- **Sierra Logo Mountain:** A mountain in the game is designed to resemble the Sierra On-Line logo.[^ref-25]
+- **Sierra Logo Mountain:** A mountain in the game resembles the Sierra On-Line logo.[^ref-25]
 - **Cedric References:** The owl Cedric became so notorious that he appeared as the brunt of jokes in later Sierra games including Freddy Pharkas: Frontier Pharmacist, Quest for Glory: Shadows of Darkness, and Space Quest VI.[^ref-26]
 - **Unused Dialogue:** Files contain one unused line where King Graham says "I'll take care of you, Cedric."[^ref-32]
 
@@ -229,7 +229,7 @@ Many of the voices were provided by Sierra staff, including the game's own devel
 
 ### Sales and Commercial Impact
 
-According to Jimmy Maher of The Digital Antiquarian, King's Quest V sold 160,000 copies in its first three months and more than 300,000 copies within fifteen months of release.[^ref-15] By February 1993 it had been certified Platinum by the Software Publishers Association, a designation requiring audited sales of at least 250,000 units.[^ref-58] By November 2000, US sales alone were estimated at 300,000-400,000 units.[^ref-6]
+According to Jimmy Maher of The Digital Antiquarian, King's Quest V sold 160,000 copies in its first three months and more than 300,000 copies within fifteen months of release.[^ref-15] By February 1993 it had been certified Platinum by the Software Publishers Association, a designation requiring audited sales of at least 250,000 units.[^ref-58] GameSpot's "15 Most Influential Games of All Time" feature reported, citing PC Data, that from the fourth game on the series sold between 300,000 and 400,000 copies per game in the US.[^ref-71]
 
 Sierra claimed it was the fastest-selling single computer game in the industry's history.[^ref-15] According to Wikipedia, citing the Software Publishers Association, it was the best-selling computer game of January and February 1991 and remained in the top ten through the end of the year.[^ref-70]
 
@@ -314,8 +314,8 @@ On the other hand, the game also exemplifies design philosophies that would even
 [^ref-43]: [GOG – King's Quest 4+5+6](https://www.gog.com/en/game/kings_quest_4_5_6) – digital release, user reviews
 [^ref-45]: [AGD Interactive Forums – King's Quest V AGI](http://www.agdinteractive.com/forum/viewtopic.php?t=11943) – MusicallyInspired, 10 March 2008: "Just made it for fun. I'm not going to actually make it a game"
 [^ref-50]: [King's Quest Omnipedia – Nintendo Power Review](https://kingsquest.fandom.com/wiki/King's_Quest_V_Nintendo_Power_Review) – strategy guide publication
-[^ref-54]: IndieRetroNews – "King's Quest V - A great adventure game by Sierra gets an Amiga OCS remaster" (4 January 2026) *(link removed: the post links to a download of a modified copy of a commercially sold game)* – SCP remaster announcement (kikems / AmigaWave and Darasco / SCP group), palette reconstruction, MT-32 MIDI
-[^ref-55]: [IMDb – King's Quest V](https://www.imdb.com/title/tt0212279/) – user rating (7.9/10, 190 ratings, as of October 2026)
+[^ref-54]: IndieRetroNews – "King's Quest V - A great adventure game by Sierra gets an Amiga OCS remaster" (4 January 2026) – SCP remaster announcement (kikems / AmigaWave and Darasco / SCP group), palette reconstruction, MT-32 MIDI
+[^ref-55]: [IMDb – King's Quest V](https://www.imdb.com/title/tt0212279/) – user rating (7.9/10, 192 ratings)
 [^ref-56]: [MobyGames – King's Quest V](https://www.mobygames.com/game/130/kings-quest-v-absence-makes-the-heart-go-yonder/) – platform release dates
 [^ref-57]: [Computer Gaming World #83 (June 1991) – "Celebrating Software"](https://archive.org/details/Computer_Gaming_World_Issue_83) – SPA Excellence in Software Award, Best Fantasy Role-Playing/Adventure Program, and the other nominees
 [^ref-58]: [Computer Gaming World #103 (February 1993) – Letters](https://archive.org/details/Computer_Gaming_World_Issue_103) – SPA Platinum certification (250,000 audited units) for King's Quest V
@@ -331,3 +331,6 @@ On the other hand, the game also exemplifies design philosophies that would even
 [^ref-68]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100/Kings_Quest_Collection/) – store page for the seven-game collection; description includes "Absence Makes the Heart Go Yonder"
 [^ref-69]: [The Sierra Help Pages – King's Quest 5 Point List](https://sierrahelp.com/Misc/PointLists/KQ5Points.html) – point list totalling 260 of 260
 [^ref-70]: [Wikipedia – King's Quest V](https://en.wikipedia.org/wiki/King%27s_Quest_V) – SPA best-selling computer game of January and February 1991, top ten for the year; localized Japanese, French and German CD releases
+[^ref-71]: [GameSpot – The 15 Most Influential Games of All Time: King's Quest (Wayback)](https://web.archive.org/web/20050525124359/http://gamespot.com/gamespot/features/pc/most_influential/p13.html) – "From the fourth game, the series would go on to sell in the US between 300,000 and 400,000 copies per game in the US, according to PC Data."
+[^ref-72]: [King's Quest Collection booklet (1994), John Williams (MOCAGH)](https://mocagh.org/sierra/kqcollectors-note.pdf) – November 1990 entry: "It was Sierra's first million-dollar-plus development effort."
+[^ref-73]: [Dragon #170, June 1991 (Internet Archive)](https://archive.org/details/DragonMagazine260_201801/DragonMagazine170/page/54/mode/2up) – King's Quest V review: "a great release, definitely a must-have adventure"; "packaged on ten (yes, 10) 1.2 MB disks"; "Superbly hand-painted backgrounds, crisp and smooth animation, and a brilliant soundtrack"
