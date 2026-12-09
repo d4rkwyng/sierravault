@@ -1,7 +1,7 @@
 ---
 title: "Cancelled Games"
 type: guide
-last_updated: '2026-12-03'
+last_updated: '2026-12-09'
 description: "Sierra's most significant cancelled projects, from Space Quest VII and King's Quest IX to the 2013 Kickstarters, with what the sources say about why each one ended and what survives."
 tags: [guide, cancelled, never-released]
 ---
@@ -11,7 +11,7 @@ Sierra Entertainment built long-running series such as King's Quest, Space Quest
 
 ## Overview
 
-Sierra's cancelled games represent a fascinating cross-section of gaming history. These weren't just abandoned prototypes; many were substantial projects with famous designers, completed voice recordings, and playable builds. Their cancellations reveal the corporate dysfunction, industry shifts, and creative conflicts that marked Sierra's decline in the late 1990s and early 2000s.[^ref-1]
+Sierra's cancelled games represent a fascinating cross-section of gaming history. Several were substantial projects led by well-known designers. Their cancellations reveal the corporate dysfunction, industry shifts, and creative conflicts that marked Sierra's decline in the late 1990s and early 2000s.[^ref-1]
 
 The pattern is striking: multiple beloved franchises—King's Quest, Space Quest, Leisure Suit Larry—all had planned sequels cancelled during the tumultuous period between 1997 and 2013. The corporate upheaval following CUC International's acquisition of Sierra, culminating in "Chainsaw Monday" (February 22, 1999), decimated Sierra's development teams.[^ref-2][^ref-1]
 
@@ -69,7 +69,7 @@ The series eventually continued with [[2015 - King's Quest|The Odd Gentlemen's 2
 
 Al Lowe's planned sequel would have taken Larry Laffer into space as the series' first fully 3D entry.[^ref-8]
 
-**What Happened:** Development began in 1998 under series creator [[Al Lowe]], who had designed every mainline Larry game. Lowe says that "at the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production."[^ref-29][^ref-8]
+**What Happened:** Work began in 1998 under series creator [[Al Lowe]], who had designed every mainline Larry game. Lowe says that "at the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production."[^ref-29][^ref-8]
 
 **Why It Was Cancelled:** Corporate turmoil following Sierra's acquisition by CUC International. Lowe described the situation: "Sierra management was in turmoil after Ken and Roberta got bought out by CUC. The new management tried to get me to design my next game without a contract, saying 'we'll work it out later.'"[^ref-9]
 
@@ -101,7 +101,7 @@ A space combat game that was **65% complete** when it was cancelled, with live-a
 
 In 2013, [[Jim Walls]]—creator of the Police Quest series—attempted to revive police procedural adventures with Precinct, a spiritual successor to his beloved franchise.[^ref-14]
 
-**What Happened:** The Kickstarter campaign launched July 16, 2013, seeking $500,000 to develop a first-person police adventure set in the fictional corrupt town of Fraser Canyon, California. With $85,756 pledged (17% of goal), it was cancelled by its creators on August 6, 2013.[^ref-14][^ref-34]
+**What Happened:** The Kickstarter campaign launched July 16, 2013, seeking $500,000 to develop a first-person police adventure set in the fictional corrupt town of Fraser Canyon, California. With $85,756 pledged (17% of goal), it was cancelled by its creators on August 6, 2013.[^ref-48][^ref-14][^ref-34]
 
 **Why It Was Cancelled:** Robert Lindsley, president of Jim Walls Reloaded, said the campaign was cancelled so the team could build a playable pilot version, letting potential backers "experience" the vision rather than judge it from a tech demo video.[^ref-48]
 
@@ -128,7 +128,7 @@ Sierra's Middle-earth Online was an early attempt to bring Tolkien's world into 
 **Distinctive Design Ideas:**
 - **Permanent Character Death:** The team wanted characters to die permanently in certain situations[^ref-18]
 - **Few Elves:** Higher-ups pushed for "loads more Elves" and more magic, which the team resisted[^ref-18]
-- **Restricted Magic:** One fan reviewer at TheOneRing.net noted that even Gandalf "didn't show a full array of fire balls and lightning bolts"[^ref-19]
+- **Restricted Magic:** One fan reviewer at TheOneRing.net noted that even Gandalf "didn't show a full array of fire balls and lightening [sic] bolts"[^ref-19]
 
 **What Happened:** Development began at Sierra in 1998, targeting a 2000 release, but faced layoffs and a 1999 move from California to Washington amid what Engadget calls "some serious lack of management." Vivendi Universal took over the license in 2001, and it later passed to Turbine, "which took the IP and did its own thing" with The Lord of the Rings Online.[^ref-18] Senior designer Janus Anderson said he "began to think the license was cursed like the one ring, and that the game would never ship."[^ref-18]
 
@@ -260,7 +260,7 @@ Sierra's cancelled games offer cautionary tales about:
 [^ref-11]: [Abandonware France – Babylon 5: Into the Fire](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=2287) – 65% complete, development history
 [^ref-12]: [IGN – Babylon 5: Into the Fire Preview](https://www.ign.com/articles/1999/05/15/babylon-5-into-the-fire) – technical achievements, flight mechanics praise
 [^ref-13]: [Frontier Forums – Babylon 5: Into the Fire Discussion (Wayback, Aug 2025)](http://web.archive.org/web/20250817100927/https://forums.frontier.co.uk/threads/babylon-5-into-the-fire-abandoned-1999-space-game.61329/) – 2014 fan post relaying cast claims second-hand (unverified)
-[^ref-14]: [Kicktraq – Precinct Campaign](https://www.kicktraq.com/projects/precinctgame/precinct/) – "Funded: $85,756 of $500,000"; launched Jul 16, 2013, cancelled by its creators Aug 6 (scheduled to run to Aug 16); Lindsley on the playable pilot
+[^ref-14]: [Kicktraq – Precinct Campaign](https://www.kicktraq.com/projects/precinctgame/precinct/) – "Funded: $85,756 of $500,000"; launched Jul 16, 2013, cancelled by its creators (scheduled to run to Aug 16)
 [^ref-15]: [Polygon – The Red Baron is Ready to Fly Again](https://www.polygon.com/2015/9/22/9354153/the-red-baron-is-ready-to-fly-again/) – Damon Slye interview on Kickstarter failures
 [^ref-16]: [Police Quest Omnipedia – SWAT: Urban Justice](https://policequest.fandom.com/wiki/SWAT:_Urban_Justice) – cancellation details, SWAT 4 easter egg
 [^ref-17]: [UOL Start – SWAT: Urban Justice Preview](https://www.uol.com.br/start/previas/2002/02/22/swat-urban-justice.htm) – Takedown 3D engine specifications
