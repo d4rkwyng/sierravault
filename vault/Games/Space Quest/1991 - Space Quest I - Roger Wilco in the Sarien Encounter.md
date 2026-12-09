@@ -10,7 +10,7 @@ series: Space Quest
 engine: SCI1
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Space Quest I: Roger Wilco in the Sarien Encounter is a 1991 VGA remake
   of the original 1986 Space Quest: The Sarien Encounter, developed and published
   by Sierra On-Line for MS-DOS, Amiga, and Macintosh.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, sci, sierra, space-quest, two-guys]
 ---
 # Space Quest I: Roger Wilco in the Sarien Encounter
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 Space Quest I: Roger Wilco in the Sarien Encounter is a 1991 VGA remake of the original 1986 Space Quest: The Sarien Encounter, developed and published by [[Sierra On-Line]] for MS-DOS, Amiga, and Macintosh[^ref-4].
@@ -27,7 +27,7 @@ Credited to [[Mark Crowe]] and [[Scott Murphy]] as game designers[^ref-31], the 
 
 The VGA graphics were deliberately drawn in a 1950s B-movie style[^ref-1][^ref-5].
 
-Wikipedia, Sierra Fandom and the SCI Wiki date the release to August 20, 1991[^ref-1][^ref-5][^ref-12]; other databases differ, with MobyGames listing August 27, 1991[^ref-41] and Sierra Chest August 1, 1991[^ref-24]. Some puzzles were changed or replaced with new solutions to accommodate the new interface, and it became possible to skip the arcade sequences[^ref-4][^ref-5].
+Wikipedia, Sierra Fandom and the SCI Wiki date the release to August 20, 1991[^ref-1][^ref-5][^ref-12]; other databases differ, with MobyGames listing August 27, 1991 for the 5.25" disk release (its 3.5" release carries only the year)[^ref-41] and Sierra Chest August 1, 1991[^ref-24]. Some puzzles were changed or replaced with new solutions to accommodate the new interface, and it became possible to skip the arcade sequences[^ref-4][^ref-5].
 
 According to the fan site SpaceQuest.net, the remake was "marketed very aggressively", but like Sierra's other VGA remakes of the period it "flopped with a bang"[^ref-37].
 
@@ -153,10 +153,10 @@ The Cutting Room Floor documents several leftovers in the remake[^ref-50]:
 
 ### Easter Eggs and Trivia
 - **King Graham cameo:** In the VGA ending sequence, King Graham from King's Quest appears to award Roger the Golden Mop—a crossover between Sierra's flagship franchises[^ref-17]
-- **ZZ Top legal issue:** The game originally featured a band resembling ZZ Top in the Rocket Bar. The Cutting Room Floor says ZZ Top's management issued Sierra a cease-and-desist, after which the band was replaced in later versions; it describes Dusty and Billy shrunk to a microscopic size, Frank given pink hair and a long elephant nose, and the ZZ Top logo on his drum replaced by the Sierra logo, while Sierra Help describes the patched animation as showing two small figures and an alien drummer. Both say the original sprites remain and can be restored (removing all `*.v56` files, or deleting the replacement views for views 433 and 533)[^ref-17][^ref-20][^ref-50]
+- **ZZ Top legal issue:** The game originally featured a band resembling ZZ Top in the Rocket Bar. The Cutting Room Floor says ZZ Top's management threatened a lawsuit against Sierra, after which the band was replaced in later versions; it describes Dusty and Billy shrunk to a microscopic size, Frank given pink hair and a long elephant nose, and the ZZ Top logo on his drum replaced by the Sierra logo, while Sierra Help describes the patched animation as showing two small figures and an alien drummer. Both say the original sprites remain and can be restored (removing all `*.v56` files, or deleting the replacement views for views 433 and 533)[^ref-17][^ref-20][^ref-50]
 - **Latex Babe easter egg:** Using the TONGUE icon on the purple spiral above the doorway after obtaining the Sarien uniform triggers a glitchy Latex Babe animation[^ref-22]
 - **"DON'T TOUCH" button:** Pressing "DON'T TOUCH" in the escape pod cockpit transports Roger to Nottingham Castle from Conquests of the Longbow (Hardcore Gaming 101 calls the button "Do Not Press"). In the 1986 original the same button dropped him at Daventry from King's Quest I, complete with moat alligators and Ken and Roberta Williams overheard inside; the remake changed the button's destination[^ref-17][^ref-30]
-- **Instant replay death:** One VGA death scene features the Two Guys from Andromeda popping up to announce an instant replay of Roger's particularly stupid moment[^ref-30]
+- **Instant replay death:** Two VGA death scenes feature the Two Guys from Andromeda popping up to announce an instant replay of Roger's particularly stupid moment[^ref-30][^ref-53]
 - **Sci-fi references:** New to the remake, the music in Kerona's hologram area opens like the theme from 2001: A Space Odyssey[^ref-38]
 - **Cameos:** Robbie the Robot from "Forbidden Planet" works as the store droid; a Star Trek Warbird appears when selecting wrong coordinates; the time pod from Space Quest IV appears when leaving Ulence Flats; Blues Brothers and Madonna appear in the bar[^ref-17]
 - **Hitchhiker's Guide references:** The triple-breasted hooker from Eroticon VI sits at the Ulence Flats bar; the arms dealer on the Sarien ship sounds like Marvin the Paranoid Android[^ref-29][^ref-30]
@@ -196,7 +196,7 @@ This game has been included in the following collections:
 - The Space Quest Saga[^ref-24]
 - Space Quest: Collector's Edition (1994), re-released in 1995 as Roger Wilco Unclogged with a Space Quest 6 demo added[^ref-24][^ref-51][^ref-52]
 - Space Quest: Collection Series (1997)[^ref-24][^ref-44] – contents disputed: MobyGames says it holds the VGA version but links the 1986 entry, while Sierra Chest lists the compilation under both versions[^ref-47]
-- [Space Quest Collection (XP)](https://store.steampowered.com/app/10110) (Steam; the store page gives September 1, 2006, while Steam's store API gives July 23, 2009)[^ref-9][^ref-24] – PCGamingWiki says the Steam release includes both the EGA and VGA versions[^ref-11]; MobyGames lists only the EGA version[^ref-45]
+- [Space Quest Collection (XP)](https://store.steampowered.com/app/10110) (Steam; the store page gives September 1, 2006)[^ref-9][^ref-24] – PCGamingWiki says the Steam release includes both the EGA and VGA versions[^ref-11]; MobyGames lists only the EGA version[^ref-45]
 - [Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) (GOG; VGA version added February 2026)[^ref-7]
 
 ## Downloads
@@ -260,7 +260,7 @@ This game has been included in the following collections:
 [^ref-6]: [WiW – Space Quest 1 VGA Point List](https://wiw.org/~jess/sq1vgapts.html) – complete point list for the VGA version
 [^ref-7]: [GOG – Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – purchase, user reviews; changelog (20 February 2026): "Space Quest 1: Added VGA version of the game"
 [^ref-8]: [HowLongToBeat – Space Quest I](https://howlongtobeat.com/game/8863) – completion times
-[^ref-9]: [Steam – Space Quest Collection](https://store.steampowered.com/app/10110) – purchase, user reviews; store page release date Sep 1, 2006 (Steam's store API, https://store.steampowered.com/api/appdetails?appids=10110&cc=us, returns Jul 23, 2009)
+[^ref-9]: [Steam – Space Quest Collection](https://store.steampowered.com/app/10110) – purchase, user reviews; store page release date Sep 1, 2006
 [^ref-11]: [PCGamingWiki – Space Quest I VGA](https://www.pcgamingwiki.com/wiki/Space_Quest_I%3A_Roger_Wilco_in_The_Sarien_Encounter) – technical specs, fixes; Steam Space Quest Collection and GOG Space Quest 1+2+3 both listed with "EGA and VGA versions"
 [^ref-12]: [SCI Wiki – Space Quest I SCI](https://sciwiki.sierrahelp.com/index.php/Space_Quest_I:_The_Sarien_Encounter_SCI) – release date Aug. 20, 1991; SCI1 version table (incl. Sp./Eng. release); official patches
 [^ref-14]: [Dynamix Fandom Wiki – Mark Crowe](https://dynamix.fandom.com/wiki/Mark_Crowe) – designer biography
@@ -298,6 +298,7 @@ This game has been included in the following collections:
 [^ref-47]: [Sierra Chest – Space Quest I (1986 original)](https://www.sierrachest.com/index.php?a=games&id=9&title=space-quest-1&fld=general) ([archived December 5, 2024](http://web.archive.org/web/20241205160041/https://www.sierrachest.com/index.php?a=games&id=9&title=space-quest-1&fld=general)) – collections list for the AGI original, including Space Quest: Collection Series
 [^ref-48]: [Adventure Classic Gaming – Space Quest: The Sarien Encounter review (Mervyn Graham, posted 2 October 2009, updated 1 November 2011)](https://www.adventureclassicgaming.com/index.php/site/reviews/369/) – 4 of 5 overall for the 1986 and 1991 versions; prefers the remake; scanned paintings, motion capture, 320 x 200 in 256 colors
 [^ref-49]: [ScummVM – Compatibility: Space Quest I: Roger Wilco in the Sarien Encounter (sci:sq1sci)](https://www.scummvm.org/compatibility/DEV/sci:sq1sci/) – "Excellent" support level; supported platforms Amiga, DOS, Macintosh; notes on Macintosh/Amiga music and hi-res fonts
-[^ref-50]: [The Cutting Room Floor – Space Quest: Chapter I - The Sarien Encounter (1991)](https://tcrf.net/Space_Quest:_Chapter_I_-_The_Sarien_Encounter_(1991)) – unused death graphic, Keronian Ale, automatic nav droid, ZZ Top revision differences (page last edited 3 March 2026)
+[^ref-50]: [The Cutting Room Floor – Space Quest: Chapter I - The Sarien Encounter (1991)](https://tcrf.net/Space_Quest:_Chapter_I_-_The_Sarien_Encounter_(1991)) – unused death graphic, Keronian Ale, automatic nav droid, ZZ Top revision differences
 [^ref-51]: [MobyGames – Space Quest: Collector's Edition](https://www.mobygames.com/game/937/space-quest-collectors-edition/) – 1994 DOS and Windows release; alternate title "Roger Wilco Unclogged" (1995 re-release title); includes Space Quest I EGA and VGA versions
 [^ref-52]: [Sierra Classic Gaming – Sierra Versions](http://web.archive.org/web/20191022122735/https://wiki.sierraclassicgaming.com/sierra:versions) – separate listings for Space Quest 15th Anniversary Collector's Edition (1994) and Roger Wilco Unclogged (1995); the latter includes the Space Quest 6 demo
+[^ref-53]: [MobyGames – Space Quest I (1991) Trivia](https://www.mobygames.com/game/187/space-quest-i-roger-wilco-in-the-sarien-encounter/trivia/) – "two of the funnier deaths in the game feature a replay with commentary from the Two Guys"; King's Quest dialogue references removed
