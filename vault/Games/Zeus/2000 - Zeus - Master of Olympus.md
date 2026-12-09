@@ -10,14 +10,14 @@ series: City Building Series
 engine: Caesar III/Pharaoh engine
 protagonist: Player as Greek city governor
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Zeus: Master of Olympus is a city-building simulation game set in the
   mythological world of ancient Greece, released by Sierra Studios in October 2000.'
 tags: [2000s, city-building-series, sierra]
 ---
 # Zeus: Master of Olympus
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -104,9 +104,9 @@ User reviews remain largely positive decades after release. Metacritic users rat
 
 **Aggregate Scores:**
 - **Metacritic:** 87/100 (23 critic reviews)[^ref-6]
-- **Metacritic User Score:** 8.6/10 (106 ratings, as of October 2026)[^ref-6]
+- **Metacritic User Score:** 8.6/10 (107 ratings)[^ref-6]
 - **MobyGames:** 83%[^ref-9]
-- **GOG.com user rating:** 4.7/5 (322 reviews)[^ref-26]
+- **GOG.com user rating:** 4.7/5 (326 reviews)[^ref-26]
 - **IMDB:** 8.3/10 (132 ratings, as of October 2026)[^ref-25]
 
 ## Development
@@ -311,7 +311,7 @@ Among modern retrospectives, Rock Paper Shotgun ranks Zeus in its list of the be
 [^ref-7]: [Rock Paper Shotgun – Have You Played Zeus](https://www.rockpapershotgun.com/have-you-played-zeus-master-of-olympus) – retrospective, Acropolis bundle, hero requirements
 [^ref-8]: [IGN – Poseidon Expansion Review](https://www.ign.com/articles/2001/07/03/zeus-official-expansion-poseidon) – expansion release date, campaign depth
 [^ref-9]: [MobyGames – Zeus: Master of Olympus](https://www.mobygames.com/game/2640/zeus-master-of-olympus/) – designer credits, walker name easter eggs, difficulty preview
-[^ref-10]: [Speedrun.com – Zeus: Master Of Olympus](https://www.speedrun.com/Zeus_Master_Of_Olympus_) – level list naming the game's adventures (verified via speedrun.com API, 2026-10-09)
+[^ref-10]: [Speedrun.com – Zeus: Master Of Olympus](https://www.speedrun.com/Zeus_Master_Of_Olympus_) – level list naming the game's adventures
 [^ref-11]: [Computer Games Magazine (cdmag.com) Review (archived)](https://web.archive.org/web/20030525183115/http://www.cdmag.com/articles/030/146/zues_review.html) – Heroic Age setting, reviewer quotes, historical accuracy commentary
 [^ref-12]: [Nerd Bacon – Zeus Review](https://nerdbacon.com/zeus-master-olympus-pc/) – mythology integration, campaign objectives, military system
 [^ref-13]: [GamePro Review (archived)](https://web.archive.org/web/20051220020954/http://gamepro.com/computer/pc/games/reviews/7184.shtml) – accessibility, review score, newcomer suitability
@@ -332,7 +332,7 @@ Among modern retrospectives, Rock Paper Shotgun ranks Zeus in its list of the be
 [^ref-29]: [IMDB Credits Page](https://m.imdb.com/title/tt0414704/fullcredits/composer?ref_=m_ttfc_4) – full development credits, voice cast
 [^ref-30]: [PCGamingWiki – Zeus](https://www.pcgamingwiki.com/wiki/Zeus:_Master_of_Olympus) – system requirements, publishers
 [^ref-31]: [Nexus Mods – Resolution Customizer](https://www.nexusmods.com/zeusmasterofolympus/mods/1) – default resolutions, technical limitations, known issues
-[^ref-32]: [Steam – Zeus + Poseidon](https://store.steampowered.com/app/566050/Zeus__Poseidon/) – Steam release date Dec 15, 2016, publisher Activision
+[^ref-32]: [Steam – Zeus + Poseidon](https://store.steampowered.com/app/566050/Zeus__Poseidon/) – Steam release date Dec 15, 2016, publisher Activision ([Wayback, December 18, 2016](https://web.archive.org/web/20161218012541/http://store.steampowered.com:80/app/566050/))
 [^ref-33]: [Sierra Help – Zeus Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/ZeusUpdates.html) – patch notes, bug fixes
 [^ref-34]: [Neoseeker Forums](https://www.neoseeker.com/forums/483/t634197-zeus-master-of-olympus-enhancement-patch-problem/) – regional patch compatibility issues
 [^ref-35]: [EEggs.com – Hidden Music](https://eeggs.com/items/19737.html) – Ekplixi.mp3 easter egg, Greek translation
