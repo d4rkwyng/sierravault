@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity
 protagonist: Shawn O'Conner
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-13'
+last_updated: '2026-12-09'
 composer: [Ryan Grogan]
 description: 'Hero-U: Rogue to Redemption is an epic fantasy adventure and role-playing
   game created by Lori Ann Cole and Corey Cole, the designers behind Sierra On-Line''s
@@ -19,7 +19,7 @@ tags: [2010s, adventure, coles, hero-u, rpg, sierra]
 ---
 # Hero-U: Rogue to Redemption
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -200,13 +200,13 @@ Hero-U has no voice acting; all dialogue is presented as text[^ref-17][^ref-14].
 
 ### Sales and Commercial Impact
 
-Hero-U's commercial performance was modest. According to Cidney Hamilton's postmortem, reaching $100,000 in first-month sales was critical for premium placement during Steam promotions, and at the initial $35 price "We did not come close to hitting that level"; the price was cut to $20 in early 2019, and sales since then "have been modest, but are a steady trickle"[^ref-7]. SteamSpy estimates the Steam version at 50,000 to 100,000 owners (checked October 29, 2026; SteamSpy's figures are estimates, not sales data)[^ref-44].
+Hero-U's commercial performance was modest. According to Cidney Hamilton's postmortem, reaching $100,000 in first-month sales was critical for premium placement during Steam promotions, and at the initial $35 price "We did not come close to hitting that level"; the price was cut to $20 in early 2019, and sales since then "have been modest, but are a steady trickle"[^ref-7]. SteamSpy estimates the Steam version at 50,000 to 100,000 owners; SteamSpy's figures are estimates, not sales data[^ref-44].
 
 The game earned award nominations including "Best Writing - Comedy" and "Best Non-Traditional Adventure"[^ref-37].
 
 ### Collections
 
-Hero-U: Rogue to Redemption has remained available as a standalone title across multiple digital storefronts including Steam, GOG, Humble Bundle, the Mac App Store, itch.io, and Fireflower Games[^ref-35]. It has not been included in any major compilation releases as of 2026. A Nintendo Switch port published by Silesia Games followed on February 9, 2021[^ref-38], and Transolar's official site lists a PlayStation version as "Coming soon" as of November 2026; no PlayStation release date has been announced there[^ref-46].
+Hero-U: Rogue to Redemption has remained available as a standalone title across multiple digital storefronts including Steam, GOG, Humble Bundle, the Mac App Store, itch.io, and Fireflower Games[^ref-35]. It has not been included in any major compilation releases as of 2026. A Nintendo Switch port published by Silesia Games followed on February 9, 2021[^ref-38], and a PlayStation 4 version, also published by Silesia Games and playable on PS5, was released on April 24, 2025[^ref-53].
 
 ### Fan Projects
 
@@ -297,7 +297,7 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 [^ref-41]: [Transolar Games itch.io Devlog](https://transolar-games.itch.io/hero-u-rogue-to-redemption/devlog/164920/hero-u-22-patch-available) – version 2.2 patch notes
 [^ref-42]: [GOGDB](https://www.gogdb.org/product/1677919510) – latest version number
 [^ref-43]: [Siderite Blog Review](https://siderite.dev/blog/hero-u-rogue-to-redemption.html) – puns and humor
-[^ref-44]: [SteamSpy – Hero-U: Rogue to Redemption](https://steamspy.com/app/375440) – base-game owner estimate "50,000 .. 100,000" (checked October 29, 2026)
+[^ref-44]: [SteamSpy – Hero-U: Rogue to Redemption](https://steamspy.com/app/375440) – base-game owner estimate "50,000 .. 100,000"
 [^ref-45]: [Steam Community Forum – "Student hanbook with map"](https://steamcommunity.com/app/375440/discussions/0/3160848559774044051/) – July 2018 thread: the handbook "is labelled 'Quick Reference' on the store page"; a reply notes the backer-reward copy "has been sent in a separate e-mail"
 [^ref-46]: [Hero-U Official Website](http://www.hero-u.com/) – story premise (wannabe thief caught in first burglary, sent to Hero University), PlayStation "Coming soon" note
 [^ref-47]: [Kickstarter – Hero-U: Rogue to Redemption](https://www.kickstarter.com/projects/transolargames/hero-u-rogue-to-redemption) – funding period Oct 19, 2012 – Nov 20, 2012; $409,150 pledged of $400,000 goal, 6,093 backers
@@ -306,3 +306,4 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 [^ref-50]: [Strange Horizons – Games to Life: An Interview with Lori, Corey, and Michael Cole of Transolar Games (Joseph Howse, 26 May 2008)](http://strangehorizons.com/non-fiction/articles/games-to-life-an-interview-with-lori-corey-and-michael-cole-of-transolar-games/) – "We are now creating the School for Heroes game"
 [^ref-51]: [Summer Daze at Hero-U – BackerKit project updates](https://summerdaze.backerkit.com/hosted_preorders/project_updates) – "Tilly's Tale launch on Nintendo Switch" (Jun 17, 2023: "Thanks to our partner in Poland, Silesia Games, you can now play Summer Daze: Tilly's Tale on the Nintendo Switch"); Corey Cole, Sep 16, 2026: "released Summer Daze: Tilly's Tale in time for the Summer of 2023"; "Expect Ifeyo's Adventure in late Spring or early Summer 2027"
 [^ref-52]: [Kickstarter – Hero-U Fantasy Adventure Role-Playing Game](https://www.kickstarter.com/projects/transolargames/hero-u-adventure-role-playing-game) – funding period May 12, 2015 – Jun 16, 2015 (35 days); $116,888 pledged of $100,000 goal; 1,869 backers
+[^ref-53]: [PlayStation Store — Hero-U: Rogue to Redemption](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048) — "Platform: PS4 Release: 4/24/2025"; publisher Silesia Games Sp. z o.o.; playable on PS5

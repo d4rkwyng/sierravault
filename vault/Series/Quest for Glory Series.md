@@ -98,7 +98,7 @@ The Coles continued their work after Sierra:
 - **AGD Interactive** - Released a VGA fan remake of QFG2 using the Adventure Game Studio engine on August 24, 2008[^ref-1][^ref-8]
 
 ### Books
-- ***[[Questing for Glory (Book)|Questing for Glory: The Definitive History of the Quest for Glory Series]]*** - A 536-page hardcover history by tabletop RPG writer Jason Mical, announced by Bitmap Books in December 2026 and scheduled for February 1, 2027. It draws on more than two years of weekly interviews with Lori and Corey Cole and interviews with more than 35 other developers and community members, including Ken Williams.[^ref-35]
+- ***[[Questing for Glory (Book)|Questing for Glory: The Definitive History of the Quest for Glory Series]]*** - A 536-page hardcover history by tabletop RPG writer Jason Mical, announced by Bitmap Books in December 2026 and scheduled for February 1, 2027. It draws on more than two years of weekly interviews with Lori and Corey Cole and interviews with more than 35 other developers and community members, including Ken William[^ref-36][^ref-35]
 
 ## Playing Today
 
@@ -173,3 +173,4 @@ The Coles continued their work after Sierra:
 [^ref-33]: [Wikipedia – Hero-U: Rogue to Redemption](https://en.wikipedia.org/wiki/Hero-U:_Rogue_to_Redemption) – Released July 10, 2018; "a second successful Kickstarter campaign"
 [^ref-34]: [Steam – Quest for Infamy](https://store.steampowered.com/app/264560/Quest_for_Infamy/) – Developer Infamous Quests; released Jul 10, 2014
 [^ref-35]: [The Otaku Authority — Quest for Glory Is Getting a 536-Page History Book From Bitmap Books (December 8, 2026)](https://theotakuauthority.com/quest-for-glory-getting-a-536-page-history-book-from-bitmap-books/) — Bitmap Books announcement; author Jason Mical; 536 pages; scheduled for February 1, 2027; interviews with Lori and Corey Cole, Ken Williams and more than 35 others
+[^ref-36]: [Bitmap Books — Questing for Glory: The Definitive History of the Quest for Glory Series](https://www.bitmapbooks.com/products/questing-for-glory-the-definitive-history-of-the-quest-for-glory-series) — publisher's product page: Jason Mical, 536 pages, hardback, interviews with the Coles and more than 35 others
