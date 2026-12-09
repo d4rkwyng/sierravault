@@ -7,12 +7,12 @@ first_release: 1987
 last_release: 2026
 total_games: 35
 genre: "Adventure, Edutainment, Simulation"
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 ---
 
 # Coktel Adventures Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -88,7 +88,7 @@ In 2009, [[Pierre Gilhodes]] returned to the series with [[2009 - Gobliiins 4|Go
 
 On 27 May 2026 Red Art Games and Red Art Studios released the *Gobliiins Collection*, five point-and-click adventure games, for PlayStation 5, Xbox Series and Switch; a Switch 2 version followed on 17 August 2026.[^ref-47][^ref-49]
 
-[[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5: The Morgloton Invasion]] (2023) and [[2026 - Gobliins 6|Gobliins 6: The Madmen of the Year 1000]] (2026) were developed by Gilhodes and self-published under his Schnibble Productions label; Steam lists them as released on July 20, 2023 and February 13, 2026 (*Gobliins 6* appeared on itch.io on February 10).[^ref-7][^ref-8] *GOBLiiNS6*, a sequel to *Gobliins 2*, has two "i"s in its title.[^ref-3]
+[[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5: The Morgloton Invasion]] (2023) and [[2026 - Gobliins 6|Gobliins 6: The Madmen of the Year 1000]] (2026) were developed by Gilhodes and self-published under his Schnibble Productions label; Steam lists them as released on July 20, 2023 and February 13, 2026 (*Gobliins 6* appeared on itch.io on February 10).[^ref-7][^ref-8][^ref-50] *GOBLiiNS6*, a sequel to *Gobliins 2*, has two "i"s in its title.[^ref-3]
 
 ## Designer Profiles
 
@@ -146,7 +146,7 @@ Coktel's productions were mostly European. MobyGames' Tomahawk page says none of
 [^ref-39]: [Tilt n°116 (July 1993)](https://archive.org/details/Tilt116) — *King's Quest VI*: "Editeur : Sierra On Line. Distributeur : Ubi Soft."
 [^ref-40]: [Tilt n°120 (November 1993)](https://archive.org/details/Tilt120) — *King's Quest VI*: "Editeur: Sierra / Distributeur: Ubi Soft"
 [^ref-41]: [MobyGames — E.S.S Mega release info (Wayback, July 2020)](https://web.archive.org/web/20200727115730/https://www.mobygames.com/game/ess-mega/release-info) — DOS: "Published by Tomahawk … Country United States Release Date 1991"
-[^ref-42]: [MobyGames — Pierre Gilhodes credits](https://www.mobygames.com/person/10718/pierre-gilhodes/credits/) — Playtoons 4: The Mandarine Prince (1995) Graphics; Playtoons № 5: La Pierre de Wakan (1995) Graphics (checked 2026-10-26)
+[^ref-42]: [MobyGames — Pierre Gilhodes credits](https://www.mobygames.com/person/10718/pierre-gilhodes/credits/) — Playtoons 4: The Mandarine Prince (1995) Graphics; Playtoons № 5: La Pierre de Wakan (1995) Graphics
 [^ref-43]: [Wikipedia — Coktel Vision, list of games](https://en.wikipedia.org/wiki/Coktel_Vision) — 1987: Asterix and the Magic Carpet, Dakar Moto, Méwilo, Robinson Crusoe; 1988: 20,000 Leagues Under the Sea, Freedom: Rebels in the Darkness, The Jungle Book; 1990: No Exit, Geisha, Galactic Empire
 [^ref-44]: [MobyGames — Fascination (Wayback, August 2026)](https://web.archive.org/web/20260828114127/https://www.mobygames.com/game/9399/fascination/) — DOS credits: "Conception: Muriel Tramis"; "Programming M.D.O. manager: Philippe Lamarque"
 [^ref-45]: [MobyGames — Gobliins 2 (Wayback, April 2026)](https://web.archive.org/web/20260419170559/https://www.mobygames.com/game/2625/gobliins-2/) — DOS credits: "Created by: Pierre Gilhodes"; "Project Manager: Muriel Tramis"
@@ -154,3 +154,4 @@ Coktel's productions were mostly European. MobyGames' Tomahawk page says none of
 [^ref-47]: [Gematsu — Gobliiins Collection announced for PS5, Xbox Series, and Switch; now available (May 27, 2026)](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available) — Red Art Games and Red Art Studios: "a collection of five point-and-click adventure games"
 [^ref-48]: [Coming Soon Magazine — Adiboo: I can read, I can count! (Wayback, 16 May 2019)](http://web.archive.org/web/20190516154903/http://www.csoon.com/issue21/adiboo.htm) — "Since its introduction in 1990, over 1.5 million copies of the ADI series were sold throughout the world"
 [^ref-49]: [Gematsu — Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) — release list: "(Switch 2) Worldwide Aug 17 2026"; five games: Gobliiins, Gobliins 2, Goblins 3, Gobliiins 4, Gobliiins 5
+[^ref-50]: [itch.io – GOBLiiNS6 (Wayback Machine, February 10, 2026)](https://web.archive.org/web/20260210173355/https://pierre-gilhodes.itch.io/gobliins6) – Store page captured February 10, 2026, with "Buy Now" and status Released
