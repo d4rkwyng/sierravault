@@ -10,7 +10,7 @@ series: Standalone
 engine: Gob
 protagonist: Doralice
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Frédéric Motte, Alain Sery]
 description: '*Fascination* is an erotic thriller graphic adventure game developed
  by Coktel Vision and published under its Tomahawk label in 1991 for the Amiga, Atari
@@ -20,7 +20,7 @@ tags: [1990s, adventure, sierra, standalone]
 ---
 # Fascination
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ tags: [1990s, adventure, sierra, standalone]
 
 The game was designed by [[Muriel Tramis]], a designer from Martinique whose Coktel Vision games frequently featured female protagonists and mildly erotic scenes.[^ref-4][^ref-38] Despite its adult themes, *Fascination* was noted by *The Adventurers' Guild* for having "sensible problems with sensible solutions, not based on minigames or external sources of information, but on the logical use of items you'll find."[^ref-5] The protagonist Doralice would later return in Coktel Vision's *Lost in Time* (1993), establishing a loose continuity between the games.[^ref-6] *The Adventurers' Guild* names the flight captain "Doralice May,"[^ref-11] while PC Gamer jokes that in *Lost in Time* she pretends to be "a different Doralice."[^ref-29]
 
-Contemporary reception was mixed, with French publications rating the PC version highly (90-91%) while Amiga reviews ranged more widely from 47% to 80%.[^ref-7] The *I Heart Old Games* blog described it as "a less grotesque version of Leisure Suit Larry but with a more pronounced sensuality,"[^ref-8] while a Lemon Amiga user comment praised its "clever mix between eroticism and thriller."[^ref-9]
+Contemporary reception was mixed, with French publications rating the PC version highly (90-91%), other PC reviews lower (44% to 75%), and Amiga reviews ranging more widely from 47% to 80%.[^ref-45][^ref-46][^ref-47][^ref-7] The *I Heart Old Games* blog described it as "a less grotesque version of Leisure Suit Larry but with a more pronounced sensuality,"[^ref-8] while a Lemon Amiga user comment praised its "clever mix between eroticism and thriller."[^ref-9]
 
 > [!info]- Game Info
 > **Developer:** [[Coktel Vision]], MDO (programming)[^ref-24][^ref-28]
@@ -83,11 +83,11 @@ One notable puzzle involves an aquarium containing piranhas—players who attemp
 
 ### Contemporary Reviews
 
-French gaming publications gave *Fascination* high marks upon its initial release on PC. *Génération 4* (Issue 38) awarded the game 91%, with reviewer Christian Roux praising the title in November 1991.[^ref-7] Similarly, *Joystick* (Issue 21) gave the PC version 90%, reviewed by Moulinex in the same month.[^ref-7] *Tilt* (No. 96, December 1991) reviewed the PC version, with Jean-Loup Jovanovic giving it an interest rating of 15 out of 20 (six stars for graphics, four for sound via the MDO interface). He wrote that the scenario "mêle humour, espionnage et érotisme (très soft)" and ended the review with "Un bon jeu d'aventure, en français de surcroît."[^ref-41]
+French gaming publications gave *Fascination* high marks upon its initial release on PC. *Génération 4* (Issue 38, pp. 130–131) awarded the game an overall 91% (graphics 91%, sound 72%, playability 88%), with reviewer Christian Roux writing that "le contexte graphique est somptueux" (the graphic setting is sumptuous) in November 1991.[^ref-45] Similarly, *Joystick* (Issue 21, pp. 202–203) gave the PC version 90%, reviewed by Moulinex in the same month, with 16 for VGA graphics, sound and animation; the standfirst says Tomahawk "se propulse au rang des plus grands" (rockets to the rank of the greats), and the review calls the digitised-film intro "juste génial" (simply brilliant).[^ref-46] *Tilt* (No. 96, December 1991) reviewed the PC version, with Jean-Loup Jovanovic giving it an interest rating of 15 out of 20 (six stars for graphics, four for sound via the MDO interface). He wrote that the scenario "mêle humour, espionnage et érotisme (très soft)" and ended the review with "Un bon jeu d'aventure, en français de surcroît."[^ref-41] The other PC reviews MobyGames lists were lower: *PC Format* (UK) 75%, *ASM* 67%, *Play Time* 66%, *PC Joker* 48% and *Power Play* 44%.[^ref-47]
 
 The Amiga version received more varied scores across European publications. *CU Amiga* gave the game 80%, with reviewer Tony Dillon noting its strengths in September 1992.[^ref-7] *Amiga Games* awarded 79% from Lutz Mahle in December 1992, while *Amiga Mania* gave 78% from Jeff Davy in November 1992.[^ref-7] Lower scores came from *Amiga Power* at 67% (Jonathan Davies, September 1992), *Amiga Format* at 65% (James Leach, October 1992), and *The One Amiga* at 62% (Khalid Howlader, September 1992).[^ref-7] *Tilt* (No. 102, May 1992) reviewed a French-language Amiga edition, listing Tomahawk as publisher, with Jacques Harbonn rating graphics 14 and sound 8; he found the port had lost "les graphismes hauts en couleur et la superbe séquence de présentation vidéo digitalisée" of the PC version.[^ref-42]
 
-The most critical Amiga reviews came from *Amiga Action* (51%, Peter Lee), *Amiga Joker* (48%, Oskar Dzierzynski), and *Amiga Computing* (47%, Ben Styles).[^ref-7] Ben Styles of *Amiga Computing* wrote that "The French just aren't funny any more."[^ref-21]
+The most critical Amiga reviews came from *Amiga Action* (51%, Peter Lee), *Amiga Joker* (48%, Oskar Dzierzynski, March 1992), and *Amiga Computing* (47%, Ben Styles).[^ref-7] Ben Styles of *Amiga Computing* wrote that "The French just aren't funny any more."[^ref-21]
 
 On the Atari ST, *ST Format* (Issue 39, October 1992) gave the game 78% in Andy Lowe's review, listing the software house as Coktel Vision/Digital Integration, and *Atari ST Review* (Issue 6, October 1992) gave it 80%, listing Digital Integration as the company.[^ref-39][^ref-40][^ref-22]
 
@@ -99,7 +99,7 @@ The *Atari Legend* retrospective was more nostalgic, with the reviewer stating "
 
 **Aggregate Scores:**
 - **MobyGames:** 65% (17 critic ratings)[^ref-24]
-- **Abandonware DOS:** 3.88/5.00 (120 votes)[^ref-25]
+- **Abandonware DOS:** 3.89/5.00 (121 votes)[^ref-25]
 - **MyAbandonware:** 4.4/5 (86 votes)[^ref-18]
 - **Lemon Amiga Average:** 64%[^ref-9]
 
@@ -162,6 +162,8 @@ The CD-ROM version released in 1992 added multiple languages and speech, but cen
 | Floppy | 1991 | DOS, Amiga, Atari ST | Initial floppy release[^ref-1] |
 | CD-ROM | 1992 | DOS | Voice acting added, some content censored[^ref-10][^ref-35] |
 
+*Tilt* (No. 103, June 1992) reviewed the CD-ROM edition in its CD-ROM column and judged that "cette nouvelle version apporte un plus réel" (this new version brings a real improvement): the presentation mixes classic graphics with animated monochrome digitisations, and the digitised dialogue is "en anglais, malheureusement" (in English, unfortunately). It added that it was a pity Tomahawk had not used the change of medium to lengthen a scenario "qui ne vous résistera pas plus de quelques heures" (that will not hold out for more than a few hours).[^ref-43]
+
 **Regional Variants:**[^ref-18]
 - **Hebrew Version:** Titled "רצח במיאמי" (Retzah Be'Miami / Murder In Miami)
 - **German Version:** Credited to Coktel Vision/Bomico in *Amiga Joker*'s review[^ref-21]
@@ -209,7 +211,7 @@ Note: Doralice's voice actress in *Lost in Time* (1993) was Dominique Laurencine
 
 ### Sales and Commercial Impact
 
-While specific sales figures are not available, *Fascination* represented the conclusion of Coktel Vision's mature-themed adventure game line.[^ref-18] The game was released across multiple European markets including France, Germany, Italy, Spain, and the United Kingdom, with a United States release following in 1992.[^ref-18] Digital Integration distributed the 1992 US release, which carried the Coktel Vision name,[^ref-33] and was named as the Amiga publisher in the *Amiga Action*, *The One* and *Amiga Computing* reviews.[^ref-7] After Sierra acquired Coktel Vision, Sierra's UK office listed the DOS CD-ROM version of *Fascination* among the "CD ROM Classics" in its 1994 CD-ROM catalogue, which describes the game as "a Coktel Vision production" and carries the Sierra logo and the company's Theale, Reading address on its back cover.[^ref-36]
+While specific sales figures are not available, *Fascination* represented the conclusion of Coktel Vision's mature-themed adventure game line.[^ref-18] The game was released across multiple European markets including France, Germany, Italy, Spain, and the United Kingdom, with a United States release following in 1992.[^ref-18] The Spanish DOS release on 5.25" disks was distributed by System 4 de España.[^ref-33] Digital Integration distributed the 1992 US release, which carried the Coktel Vision name,[^ref-33] and was named as the Amiga publisher in the *Amiga Action*, *The One* and *Amiga Computing* reviews.[^ref-7] After Sierra acquired Coktel Vision, Sierra's UK office listed the DOS CD-ROM version of *Fascination* among the "CD ROM Classics" in its 1994 CD-ROM catalogue, which describes the game as "a Coktel Vision production" and carries the Sierra logo and the company's Theale, Reading address on its back cover.[^ref-36]
 
 ### Collections
 
@@ -217,7 +219,7 @@ The protagonist Doralice returned in *Lost in Time* (1993), creating an informal
 
 ### Fan Projects
 
-The game has been supported by ScummVM, the open-source adventure game engine, since version 1.2.0, allowing it to be played on modern systems without requiring DOSBox.[^ref-10] Various abandonware sites have preserved both the floppy and CD-ROM versions for historical purposes.[^ref-18]
+The game has been supported by ScummVM, the open-source adventure game engine, since version 1.2.0, allowing it to be played on modern systems without requiring DOSBox.[^ref-10] The ScummVM compatibility list rates it "Excellent" ("Game has no known issues").[^ref-48] Various abandonware sites have preserved both the floppy and CD-ROM versions for historical purposes.[^ref-18]
 
 ### Related Publications
 
@@ -258,13 +260,13 @@ The game was released shortly before Coktel Vision was acquired by Sierra On-Lin
 ## References
 
 [^ref-1]: [Wikipedia – Fascination (video game)](https://en.wikipedia.org/wiki/Fascination_(video_game)) – development history, plot, critical analysis, ending comparison to The Game
-[^ref-2]: Hardcore Gaming 101 – Fascination (link removed: page shows an uncensored nude screenshot) – gameplay description, critical assessment, version differences
+[^ref-2]: Hardcore Gaming 101 – Fascination – gameplay description, critical assessment, version differences
 [^ref-3]: [Abandonware France – Fascination](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=83) – release date, technical specifications, save system
 [^ref-4]: [MobyGames – Muriel Tramis Biography](https://www.mobygames.com/person/10719/muriel-tramis/) – designer biography, design philosophy
 [^ref-5]: [The Adventurers' Guild – Fascination Final Rating](https://advgamer.blogspot.com/2017/06/fascination-final-rating.html) – review score, puzzle design analysis, Leisure Suit Larry comparison
 [^ref-6]: [French Wikipedia – Fascination (jeu vidéo)](https://fr.wikipedia.org/wiki/Fascination_(jeu_vid%C3%A9o)) – plot details, Miami locations, Lost in Time connection, visual presentation
 [^ref-7]: [Amiga Magazine Rack – Fascination Reviews](http://amr.abime.net/amr_search.php?search=Fascination) – comprehensive magazine review scores across platforms
-[^ref-8]: I Heart Old Games – [Forbidden Games] Fascination (benez256, 4 January 2018; link removed: page screenshots not checked for nudity) – Leisure Suit Larry comparison, critical assessment, Dutch Flyer compilation, no modern re-release
+[^ref-8]: I Heart Old Games – [Forbidden Games] Fascination (benez256, 4 January 2018) – Leisure Suit Larry comparison, critical assessment, Dutch Flyer compilation, no modern re-release
 [^ref-9]: [Lemon Amiga – Fascination](https://www.lemonamiga.com/games/details.php?id=1398) – development credits, user reviews, technical specs
 [^ref-10]: [ScummVM Wiki – Fascination](https://wiki.scummvm.org/index.php?title=Fascination) – engine information, CD version details, file locations
 [^ref-11]: [The Adventurers' Guild – Fascination Introduction](https://advgamer.blogspot.com/2017/05/game-84-fascination-introduction.html) – plot synopsis, Miller's research
@@ -276,10 +278,10 @@ The game was released shortly before Coktel Vision was acquired by Sierra On-Lin
 [^ref-19]: [GameFAQs – Fascination Walkthrough](https://gamefaqs.gamespot.com/pc/961783-fascination/faqs/64512) – random codes, walkthrough version info
 [^ref-20]: [Sierra Chest – Fascination Walkthrough](https://sierrachest.com/index.php?a=games&id=384&fld=walkthrough) – easter eggs, puzzle solutions, death traps
 [^ref-21]: [Amiga Reviews – Fascination](https://www.amigareviews.leveluphost.com/fascinat.htm) – review quotes, German publisher
-[^ref-22]: Atari Legend – Fascination Game Page (link removed: its screenshot gallery includes the nude shower-scene shot) – credits (Moby, music), ST Format and Atari ST Review scores
-[^ref-23]: Atari Legend – Fascination Review (link removed: page shows a nude shower-scene screenshot) – detailed scores, composer information, graphics analysis
+[^ref-22]: Atari Legend – Fascination Game Page – credits (Moby, music), ST Format and Atari ST Review scores
+[^ref-23]: Atari Legend – Fascination Review – detailed scores, composer information, graphics analysis
 [^ref-24]: [MobyGames – Fascination](https://www.mobygames.com/game/9399/fascination/) – credits, technical notes, voice cast, reviewer quotes
-[^ref-25]: Abandonware DOS – Fascination (link removed: page shows unblurred adult screenshots) – user rating, platform information
+[^ref-25]: Abandonware DOS – Fascination – user rating, platform information
 [^ref-27]: [Elmobo Bandcamp – Early Years: Coktel Vision](https://elmobo.bandcamp.com/album/early-years-coktel-vision) – composer retrospective
 [^ref-28]: [PCGamingWiki – Fascination](https://www.pcgamingwiki.com/wiki/Fascination) – technical specifications, system requirements
 [^ref-29]: [PC Gamer – Saturday Crapshoot: Fascination](https://www.pcgamer.com/saturday-crapshoot-fascination/) – version differences, CD censorship
@@ -289,12 +291,16 @@ The game was released shortly before Coktel Vision was acquired by Sierra On-Lin
 [^ref-33]: [MobyGames – Fascination Releases](https://www.mobygames.com/game/9399/fascination/releases/) – release dates, countries, publisher/developer credits, Digital Integration US distribution
 [^ref-34]: [MobyGames – Fascination Tech Specs](https://www.mobygames.com/game/9399/fascination/specs/) – DOS minimum CPU/OS/RAM, media, video modes, sound devices
 [^ref-35]: [MobyGames – Fascination Trivia](https://www.mobygames.com/game/9399/fascination/trivia/) – CD-ROM censorship details, Intersound MDO support, Motte on sampled .MOD music
-[^ref-36]: [The Sierra Chest – The CD ROM Catalogue 1994](https://sierrachest.com/index.php?a=publications&id=5) – Sierra UK catalogue; page 15 ("E.S.S. Mega - Fascination") is headed "CD ROM Classics", and the back cover lists Fascination among Sierra's CD-ROM titles
+[^ref-36]: [The Sierra Chest – The CD ROM Catalogue 1994](https://sierrachest.com/index.php?a=publications&id=5) – Sierra UK catalogue; page 15 ("E.S.S. Mega - Fascination") is headed "CD ROM Classics" and ends "FASCINATION is a Coktel Vision production"; the back cover lists Fascination under "CD ROM Classics" with the Sierra logo and the address "4 Brewery Court • Theale, Reading • Berks RG7 5AJ • UK"
 [^ref-37]: [ScummVM Wiki – Category: Gob Games (Wayback, 15 August 2025)](http://web.archive.org/web/20250815053807/https://wiki.scummvm.org/index.php?title=Category%3AGob_Games) – Gob engine games include Fascination, Gobliiins, Gobliins 2 and Goblins 3
 [^ref-38]: [The Obscuritory – Muriel Tramis speaks about her career and the memory of Martinique](https://obscuritory.com/essay/muriel-tramis-interview/) – Phil Salvador, 5 March 2018; "She grew up in Martinique but left for France at age 16"
 [^ref-39]: [ST Format Issue 39, October 1992 (Internet Archive)](https://archive.org/details/stformathi05) – Fascination review by Andy Lowe, scan pages 114–115 (stf39jpg.zip); software house Coktel Vision/Digital Integration, ST Format Rating 78%
 [^ref-40]: [Atari ST Review Issue 6, October 1992 (Internet Archive)](https://archive.org/details/atari-st-review-006) – Fascination review, p. 96; company Digital Integration, overall 80%
 [^ref-41]: [Tilt No. 96, December 1991 (Internet Archive)](https://archive.org/details/Tilt096) – Fascination PC review by Jean-Loup Jovanovic, interest 15, graphics 6 stars, sound 4 stars (MDO interface), editor Tomahawk
 [^ref-42]: [Tilt No. 102, May 1992 (Internet Archive)](https://archive.org/details/Tilt102) – Fascination Amiga review by Jacques Harbonn, editor Tomahawk, graphics 14, sound 8, game in French
-[^ref-43]: [Tilt No. 103, June 1992 (Internet Archive)](https://archive.org/details/Tilt103) – Guillemot advertisement: CD-ROM drive at 2,790 F with the Fascination CD-ROM free, offer valid to 31 August 1992
+[^ref-43]: [Tilt No. 103, June 1992 (Internet Archive)](https://archive.org/details/Tilt103) – Guillemot advertisement: CD-ROM drive at 2,790 F with the Fascination CD-ROM free, offer valid to 31 August 1992; the issue's CD-ROM column also reviews the CD-ROM edition
 [^ref-44]: [The Adventure Gamer – Interview with Muriel Tramis](https://advgamer.blogspot.com/2018/03/interview-with-muriel-tramis.html) – 19 March 2018; Tomahawk as a Coktel brand, her heroines, first female heroine, Leisure Suit Larry
+[^ref-45]: [Génération 4 No. 38 (Internet Archive)](https://archive.org/details/generation4-magazine-038) – Fascination test by Christian Roux, pp. 130–131; overall 91%, graphics 91%, sound 72%, playability 88%; published by Tomahawk
+[^ref-46]: [Joystick No. 21, November 1991 (Internet Archive)](https://archive.org/details/joystick021) – Fascination test pp. 202–203, PC version by Moulinex, 90%; graphics VGA 16, sound MDO 16, animation 16, difficulty 15
+[^ref-47]: [MobyGames – Fascination Critic Reviews](https://www.mobygames.com/game/9399/fascination/reviews/) – critic scores by platform (PC Format UK 75%, ASM 67%, Play Time 66%, PC Joker 48%, Power Play 44%)
+[^ref-48]: [ScummVM – Compatibility list](https://www.scummvm.org/compatibility/) – gob:fascination rated Excellent
