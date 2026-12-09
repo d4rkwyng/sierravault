@@ -10,7 +10,7 @@ series: Laura Bow
 engine: SCI0
 protagonist: Laura Bow
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'The Colonel''s Bequest: A Laura Bow Mystery is a 1989 murder-mystery
   adventure game from Sierra On-Line, written by Roberta Williams and set on an isolated
   Louisiana bayou island in 1925.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, laura-bow, roberta-williams, sci, sierra]
 ---
 # The Colonel's Bequest
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -45,13 +45,13 @@ The game opens on "a dark and stormy night"[^ref-9] in 1925 as young Laura Bow, 
 
 Laura finds herself playing detective, and at the end of the night her notebook of everything she witnessed and found is reviewed[^ref-58]. The mansion's inhabitants include a colorful cast of potential victims and suspects: Lillian Prune, the Colonel's flapper niece; her alcoholic mother Ethel; Gertrude "Gertie" Dijon, widow of the Colonel's brother, and her children Gloria and Rudy; the Colonel's physician Dr. Wilbur C. Feels; his lawyer Clarence Sparrow; and the butler Jeeves[^ref-2][^ref-12]. As the night progresses, Laura must carefully observe the interactions between characters, overhear conversations, and piece together clues to understand the complex web of motives driving the killings[^ref-16].
 
-The story unfolds across eight acts, one for each hour of the night; the clock advances when Laura witnesses certain events or reaches certain places, rather than with each death[^ref-17][^ref-4]. Players can discover multiple possible endings depending on how much of the mystery they uncover and whether they successfully identify the true culprit behind the murders[^ref-18].
+The story unfolds across eight acts, one for each hour of the night; the clock advances when Laura witnesses certain events or reaches certain places, rather than with each death[^ref-17][^ref-4]. The ending depends on Laura's final actions[^ref-2]; Gaming After 40 describes two possible story endings, "determined primarily by the player's actions in Act VIII", alongside a detailed rating of how much of the mystery the player uncovered[^ref-22][^ref-18].
 
 ## Gameplay
 
 ### Interface and Controls
 
-The Colonel's Bequest utilizes Sierra's SCI (Sierra Creative Interpreter) engine with a text parser interface where players type verb-object command combinations such as "Look Lillian" or "Look cigar"[^ref-19]. This represented an evolution from Sierra's earlier AGI engine while maintaining the company's traditional text-based interaction model, with a parser that Gaming After 40 found "very solid compared to ... the Sierra AGI generation"[^ref-22]. The game supports various audio options, with MT-32 sound providing the most atmospheric experience, though early MT-32 modules contain bugs that cause incorrect sound effects on later devices[^ref-21].
+The Colonel's Bequest utilizes Sierra's SCI (Sierra Creative Interpreter) engine with a text parser interface where players type verb-object command combinations such as "Look Lillian" or "Look cigar"[^ref-19]. This represented an evolution from Sierra's earlier AGI engine while maintaining the company's traditional text-based interaction model, with a parser that Gaming After 40 found "very solid compared to ... the Sierra AGI generation"[^ref-22]. The game supports various audio options, and DOS Days recommends the MT-32 option because "it adds more immersion to your gameplay"[^ref-20], though early MT-32 modules contain bugs that cause incorrect sound effects on later devices[^ref-21].
 
 The visual presentation uses 16-color EGA graphics at double the resolution of Sierra's earlier AGI engine[^ref-22]. DOS Days calls the background artwork by [[Douglas Herring]] and [[Jerry Moore]] "top notch" despite the 16-color limit[^ref-20]. The SCI0 engine did not yet handle sampled audio[^ref-22].
 
@@ -106,7 +106,7 @@ The manual credits the game as "Written by Roberta Williams", with "Creative Des
 
 ### Production
 
-The game ran on Sierra's SCI0 interpreter and was one of Sierra's last EGA SCI0 games before the VGA-capable SCI1 interpreter arrived with King's Quest V[^ref-20]. The manual credits "Backgrounds by Douglas Herring, Jerry Moore", with Herring also doing the animation[^ref-60]. Ken Allen composed the original music, including the memorable title theme that has since been covered by independent musicians[^ref-39].
+The game ran on Sierra's SCI0 interpreter and was one of Sierra's last EGA SCI0 games before the VGA-capable SCI1 interpreter arrived with King's Quest V[^ref-20]. The manual credits "Backgrounds by Douglas Herring, Jerry Moore", with Herring also doing the animation[^ref-60]. Ken Allen composed the original music, including the memorable title theme that has since been covered by an independent musician[^ref-39].
 
 The box included a red-lined fold-out of fingerprints for the game's characters, read through a red lens "magnifying glass", which served as the game's copy protection[^ref-20]. DOS Days lists the original media as ten 5.25" and four 3.5" floppy disks, with a stated requirement of 512 KB RAM (640 KB on Tandy/PCjr)[^ref-20]. Sierra's promotional video catalogs of the late 1980s featured The Colonel's Bequest among their adventure game lineup[^ref-41].
 
@@ -124,7 +124,7 @@ The game supports a variety of sound cards and MIDI modules[^ref-22]; its soundt
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original (1.000.046) | October 1989 (build dated December 1989) | DOS | Initial release, SCI0 engine[^ref-2][^ref-24] |
+| Original (1.000.046) | October 1989 (MobyGames lists November 1989; build dated December 1989)[^ref-1] | DOS | Initial release, SCI0 engine[^ref-2][^ref-24] |
 | Ports (1.000.059, 1.000.062) | 1990 (June and September builds) | Amiga, Atari ST | Computer ports[^ref-2][^ref-24] |
 | GOG release | February 16, 2017 | Windows | Emulated version sold on GOG.com[^ref-2][^ref-36] |
 
@@ -199,4 +199,4 @@ Speedrunning communities maintain leaderboards for the game[^ref-53]. In 2025 Ar
 [^ref-59]: [Wikipedia - Mystery House](https://en.wikipedia.org/wiki/Mystery_House) – "Mystery House is the first graphical adventure game"
 [^ref-60]: [Archive.org - The Colonel's Bequest Manual (second scan, full text)](https://archive.org/stream/Colonels_Bequest_-_Manual/Colonels_Bequest_-_Manual_djvu.txt) – Credits: "Written by Roberta Williams / Creative Designer Jacqueline Austin / Directed by Roberta Williams, Chris Iden"; "Backgrounds by Douglas Herring, Jerry Moore"
 [^ref-61]: [Sierra InterAction Issue 6 (Fall 1989) - The Colonel's Bequest](http://sierrainteraction.wikidot.com/the-colonel-s-bequest-issue-6) – Pre-release preview: "Designer: Roberta Williams"; "not quite as 'puzzle-oriented'"
-[^ref-62]: [Computer Gaming World #68, February 1990 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_68) – Johnny L. Wilson's review; info box "DESIGNER: Robert[a] Williams"; Roberta: "bridge the gap"
+[^ref-62]: [Computer Gaming World #68, February 1990 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_68) – Johnny L. Wilson's review; info box credits the designer as "Robert Williams" (sic); Roberta: "bridge the gap"
