@@ -10,7 +10,7 @@ series: Red Baron
 engine: 3-Space
 protagonist: Player-created WWI pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Charles (Chuck) Barth]
 description: Red Baron II is a World War I combat flight simulation developed by Dynamix
   and published by Sierra On-Line in December 1997, later patched into Red Baron 3D.
@@ -18,7 +18,7 @@ tags: [1990s, red-baron, sierra, simulation]
 ---
 # Red Baron II
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -79,7 +79,7 @@ Red Baron II received mixed reviews upon release, with critics acknowledging its
 
 GameCenter awarded 7/10, with Hugh Falk summarizing the situation as "The Baron is back...but buggy" while acknowledging that "visually, RBII is a huge improvement on the original; as would be expected after seven years"[^ref-16]. PC Zone UK was less impressed, giving only 60/100[^ref-17]. Computer Games Strategy Plus, whose CD Mag site carried Tom Chick's review[^ref-28], gave a harsh 2/5[^ref-17]. Computer Gaming World's Robin G. Kim gave 3 out of 5 stars, calling the game "a diamond in the rough" that could follow the original "as a true giant among flight sims, but only if Dynamix comes through with its promised flight model, multiplayer, and 3D-accelerated graphics patches"[^ref-40].
 
-In stark contrast, GameRevolution gave an enthusiastic A− rating[^ref-48], declaring "Red Baron II is the most immersive flight simulator I have ever laid my hands on" and suggesting it "just may be the crossover title to introduce the casual gamer to the wonderful world of simulations"[^ref-11]. PC Gamer UK was highly critical, scoring it only 53% with Dean Evans stating that "Red Baron 2 hasn't lived up to the exciting idea that Sierra have been spinning us" and noting that "in a straight fight with the superb Flying Corps, the Rowan game rattles holes in Sierra's unstable fuselage"[^ref-19]. Australia's PC PowerPlay was far warmer, awarding 92% and its Gold badge; George Argy concluded that "Red Baron II hits the mark"[^ref-41]. Next Generation rated it four stars out of five[^ref-39]. The Adrenaline Vault's Emil Pagliarulo and Pete Hines (January 23, 1998) gave it 2.5 stars; their verdict was that "Red Baron II is nowhere near the cutting-edge quality of those older titles, and really is quite a disappointment"[^ref-49].
+In stark contrast, GameRevolution gave an enthusiastic A− rating[^ref-48], declaring "Red Baron II is the most immersive flight simulator I have ever laid my hands on" and suggesting it "just may be the crossover title to introduce the casual gamer to the wonderful world of simulations"[^ref-11]. PC Gamer UK was highly critical, scoring it only 53% with Dean Evans stating that "Red Baron 2 hasn't lived up to the exciting idea that Sierra have been spinning us" and noting that "in a straight fight with the superb Flying Corps, the Rowan game rattles holes in Sierra's unstable fuselage"[^ref-19]. Australia's PC PowerPlay was far warmer, awarding 92% and its Gold badge; George Argy concluded that "Red Baron II hits the mark"[^ref-41]. Next Generation rated it four stars out of five[^ref-39]. The Adrenaline Vault's Emil Pagliarulo and Pete Hines (January 23, 1998) gave it 2.5 stars[^ref-46]; their verdict was that "Red Baron II is nowhere near the cutting-edge quality of those older titles, and really is quite a disappointment"[^ref-49].
 
 ### Modern Assessment
 
@@ -206,7 +206,7 @@ While specific sales figures are not available, Red Baron II's retail price at l
 
 ### Collections
 
-Red Baron II is not sold on its own in the current digital storefronts. The **Red Baron Pack**, available on GOG.com and Steam, contains Red Baron 1, Red Baron: Mission Builder and Red Baron 3D[^ref-12][^ref-36]. Red Baron 3D is the patched successor of Red Baron II (see Version History)[^ref-29][^ref-8]. Steam lists the pack's release date as January 7, 2016, with Mad Otter Games as developer and publisher[^ref-36].
+Red Baron II is not sold on its own in the current digital storefronts. The **Red Baron Pack**, available on GOG.com and Steam, contains Red Baron 1, Red Baron: Mission Builder and Red Baron 3D[^ref-12][^ref-36]. MobyGames also lists Red Baron II in three compilations: *On-Line Games Collection Series* (1997), *X:Treme Flight Pack* (1998) and *Legendäre Asse* (2000)[^ref-21]. Red Baron 3D is the patched successor of Red Baron II (see Version History)[^ref-29][^ref-8]. Steam lists the pack's release date as January 7, 2016, with Mad Otter Games as developer and publisher[^ref-36].
 
 ### Current Rights
 
@@ -273,7 +273,7 @@ Even at launch, the game's appeal was clear to some critics. Next Generation cal
 [^ref-17]: [GameRankings (Archive.org)](https://web.archive.org/web/20190603195412/https://www.gamerankings.com/pc/12228-red-baron-ii/index.html) – aggregate scores, multiple review sources
 [^ref-18]: [jeuxvideo.com – Test: Red Baron 3D](https://www.jeuxvideo.com/articles/0000/00000257_test.htm) – French review of Red Baron 3D by lightman, March 2, 1999; 15/20
 [^ref-19]: [PC Gamer UK Review (Archive.org)](https://web.archive.org/web/20001027231003/http://www.pcgamer.co.uk/games/gamefile_review_page.asp?item_id=964) – UK review, game world size
-[^ref-21]: [MobyGames – Red Baron II](https://www.mobygames.com/game/1022/red-baron-ii/) – credits, international releases, Moby Score 7.6
+[^ref-21]: [MobyGames – Red Baron II](https://www.mobygames.com/game/1022/red-baron-ii/) – credits, international releases, Moby Score 7.6, "Included in" compilations
 [^ref-22]: [IMDB – Red Baron II](https://www.imdb.com/title/tt2691988/) – user rating
 [^ref-23]: [Sierra Fandom – Dynamix](https://sierra.fandom.com/wiki/Dynamix) – company history, series context
 [^ref-24]: [MobyGames – Red Baron: Mission Builder](https://www.mobygames.com/game/2722/red-baron-mission-builder/) – expansion details
@@ -286,7 +286,7 @@ Even at launch, the game's appeal was clear to some critics. Next Generation cal
 [^ref-32]: [Amazon – Red Baron Game Manual](https://www.amazon.com/Baron-great-planes-Game-Manual/dp/B004LD7EME) – manual specifications
 [^ref-33]: [VOGONS – Red Baron Technical Discussion](https://www.vogons.org/viewtopic.php?t=75255) – XBaron patch, fan support
 [^ref-34]: [Amazon – Official Strategy Guide](https://www.amazon.com/Red-Baron-II-Official-Strategy/dp/0761509488) – strategy guide details
-[^ref-36]: [Steam – Red Baron Pack](https://store.steampowered.com/app/263940/) – digital collection with Red Baron, Red Baron 3D, and Mission Builder; release date Jan 7, 2016; Mad Otter Games as developer and publisher; trademark notice
+[^ref-36]: [Steam – Red Baron Pack](https://store.steampowered.com/app/263940/) – digital collection with Red Baron, Red Baron 3D, and Mission Builder; Mad Otter Games as developer and publisher; trademark notice
 [^ref-37]: [Amazon – Red Baron 3-D](https://www.amazon.com/Red-Baron-3-D-PC/dp/B00001LCDF) – customer rating 3.3/5
 [^ref-38]: [Sierra Help – Red Baron II Manual (PDF)](http://sierrahelp.com/Documents/Manuals/Red_Baron_2_-_Manual.pdf) – contents (pp. i–vi), campaign enlistment (p. 163), Manual Credits (p. 223)
 [^ref-39]: [Next Generation #40, April 1998 (Archive.org)](https://archive.org/details/NEXT_Generation_40/page/n109/mode/2up) – Red Baron II review, p. 108; rated four stars
