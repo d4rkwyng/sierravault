@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Dungeon Campaign", "Wilderness Campaign", "Odyssey: The Compleat Apventure", "Spirit of Excalibur", "Birthright: The Gorgon's Alliance", "Diablo: Hellfire"]
 companies: ["Synergistic Software", "Boeing", "Sierra On-Line"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-09"
 ---
 # Robert Clardy
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -83,7 +83,7 @@ The game left so many unfinished ideas that Clardy wrote Apventure to Atlantis a
 
 ### Spirit of Excalibur (1990)
 
-Spirit of Excalibur, which Clardy directed, is an Arthurian game set in post-Arthur Britain, published by Virgin Games in the US and Virgin Mastertronic in the UK;[^ref-41] the CRPG Addict notes that its interface evolved from War in Middle Earth (1988) and that it sits "somewhere between an RPG, an adventure game, and a strategy game."[^ref-7][^ref-9] It was followed by Vengeance of Excalibur (1991), and Wikipedia groups it with Conan: The Cimmerian (1991) and Warriors of Legend (1993) as games on the same engine.[^ref-5]
+Spirit of Excalibur, which Clardy directed, is an Arthurian game set in post-Arthur Britain, published by Virgin Games in the US and Virgin Mastertronic in the UK;[^ref-41] the CRPG Addict notes that its interface evolved from War in Middle Earth (1988) and that it sits "somewhere between an RPG, an adventure game, and a strategy game."[^ref-7] It was followed by Vengeance of Excalibur (1991), and Wikipedia groups it with Conan: The Cimmerian (1991) and Warriors of Legend (1993) as games on the same engine.[^ref-5]
 
 ### Birthright: The Gorgon's Alliance (1997)
 
@@ -107,7 +107,7 @@ Clardy also understood the business realities of running a small development stu
 
 Black Gate describes Clardy's work as "a big part of the foundation for almost all adventure computer role-playing games today."[^ref-1] Along with Don Worth's Beneath Apple Manor, Dungeon Campaign is widely regarded as one of the very first personal computer role-playing games, predating Ultima and Wizardry.[^ref-1] However, despite their pioneering status, Clardy's early Synergistic titles remain largely unknown today, even among fans of the genre.[^ref-1]
 
-Several factors contributed to the relative obscurity of these groundbreaking games.[^ref-1] The early Synergistic titles were only released on the Apple II platform, which, while successful, was heavily outnumbered by the TRS-80 in the early years.[^ref-1] Being among the first in this small market meant limited exposure and sales.[^ref-1] By the time the personal computer market exploded and games were being enjoyed by tens or hundreds of thousands of people, later titles like Dunjonquest, Ultima, and Wizardry achieved much more fame and success.[^ref-1]
+Several factors contributed to the relative obscurity of these groundbreaking games.[^ref-1] The early Synergistic titles were released first on the Apple II platform, which, while successful, was heavily outnumbered by the TRS-80 in the early years.[^ref-1] Being among the first in this small market meant limited exposure and sales.[^ref-1] By the time the personal computer market exploded and games were being enjoyed by tens or hundreds of thousands of people, later titles like Dunjonquest, Ultima, and Wizardry achieved much more fame and success.[^ref-1]
 
 In 2017, Clardy published his autobiography, "Cyber Jack: The Adventures of Robert Clardy and Synergistic Software," documenting his extensive career in computer game development.[^ref-13] A companion volume, "Synergistic Software: The Early Games," also published by A.P.P.L.E., provides detailed documentation of the company's early Apple II titles.[^ref-2] A.P.P.L.E. announced new color second editions of both books on July 20, 2025; the revised "Early Games" includes 20 enhanced manuals.[^ref-13][^ref-2] The Cyber Jack announcement says that over 37 years of programming and publishing, Clardy "either wrote, designed, or directed the development of over 400 published programs." That is a third figure beside the "more than 160 titles" A.P.P.L.E. credits to the company and the "over 150 products" of his own biography, and the sources do not say how each is counted.[^ref-13][^ref-2][^ref-9]
 
@@ -176,7 +176,7 @@ These are games and ports credited to Synergistic Software as a company, after W
 - 1987 — Rockford: The Arcade Game — First Star Software (US), Virgin Mastertronic (UK) — DOS port; Arcadia Systems developed the original[^ref-51]
 - 1988 — SideWinder — Arcadia Systems — Developer (MobyGames: original game concept by Clardy)[^ref-19][^ref-52]
 - 1988 — [[1988 - Silpheed|Silpheed]] — Sierra On-Line — TRS-80 Color Computer port[^ref-17]
-- 1996 — [[1996 - Front Page Sports - Football Pro '97|Front Page Sports: Football Pro '97]] — Sierra On-Line — developed by Dynamix; MobyGames also credits Synergistic
+- 1996 — [[1996 - Front Page Sports - Football Pro '97|Front Page Sports: Football Pro '97]] — Sierra On-Line — developed by Dynamix; MobyGames also credits Synergistic[^ref-54]
 - 1996 — Triple Play 97 — Electronic Arts (EA Sports) — DOS and Windows port; developed by Electronic Arts Canada[^ref-53]
 
 ## References
@@ -192,8 +192,8 @@ These are games and ports credited to Synergistic Software as a company, after W
 [^ref-11]: [The CRPG Book](https://archive.org/details/crpg_book_2.0/page/n39/mode/2up) — Dungeon Campaign entry (Bitmap Books, 2019): Synergistic "founded in 1978 by Robert Clardy and Ann Dickens Clardy"
 [^ref-12]: [Video Game Music Preservation Foundation](https://www.vgmpf.com/Wiki/index.php?title=Robert_Clardy) — Credits list: Dungeon Campaign (Atari 8-bit) "With Ron Aldrich"
 [^ref-13]: [Call-A.P.P.L.E. – Cyber Jack](https://www.callapple.org/documentation/books/robert-clardys-cyber-jack-released-by-a-p-p-l-e/) — Autobiography first published June 19, 2017: "In 1979, Robert quit his stable and secure-career job with Boeing Aerospace, founded Synergistic Software"
-[^ref-16]: [MobyGames – Thexder](https://www.mobygames.com/game/49/thexder/) — Game ID 49 (API-verified); Apple II, Apple IIgs and TRS-80 CoCo releases "Ported by Synergistic Software"
-[^ref-17]: [MobyGames – Silpheed](https://www.mobygames.com/game/167/silpheed/) — Game ID 167 (API-verified); TRS-80 CoCo release "Ported by Synergistic Software" (DOS and Apple IIgs releases list no Synergistic credit)
+[^ref-16]: [MobyGames – Thexder](https://www.mobygames.com/game/49/thexder/) — Game ID 49; Apple II, Apple IIgs and TRS-80 CoCo releases "Ported by Synergistic Software"
+[^ref-17]: [MobyGames – Silpheed](https://www.mobygames.com/game/167/silpheed/) — Game ID 167; TRS-80 CoCo release "Ported by Synergistic Software" (DOS and Apple IIgs releases list no Synergistic credit)
 [^ref-18]: [Wikipedia – Dark Tower (game)](https://en.wikipedia.org/wiki/Dark_Tower_(game)) — Vince Erato "credited with designing the game, inspired by the computer game Wilderness Campaign (1979)"; the later lawsuit was brought by inventors Burten and Coleman against Milton Bradley
 [^ref-19]: [MobyGames: Robert C. Clardy credits (Wayback, May 2024)](https://web.archive.org/web/20240522123831/https://www.mobygames.com/person/15401/robert-c-clardy/credits/) — Full credits by role (78 credits on 35 games at the time)
 [^ref-20]: [InterAction, Holiday 1996 (Vol. 9 No. 4), archive.org](https://archive.org/details/029_interaction_volume_9_number_4_holiday_1996) – Sierra's magazine: "Bob Clardy, president of Synergistic Software, the newest member of the Sierra family"; Clardy as Birthright designer
@@ -230,3 +230,4 @@ These are games and ports credited to Synergistic Software as a company, after W
 [^ref-51]: [MobyGames – Rockford: The Arcade Game](https://www.mobygames.com/game/4019/rockford-the-arcade-game/) – DOS, December 1987, published by First Star Software (US) and Virgin Mastertronic (UK), developed by Arcadia Systems, ported by Synergistic Software
 [^ref-52]: [MobyGames – SideWinder](https://www.mobygames.com/game/15406/sidewinder/) – 1988 (PC Booter, Arcade), published by Arcadia Systems, developed by Synergistic Software
 [^ref-53]: [MobyGames – Triple Play 97](https://www.mobygames.com/game/10409/triple-play-97/) – DOS and Windows, September 1996, published by Electronic Arts (EA Sports label), developed by Electronic Arts Canada, ported by Synergistic Software
+[^ref-54]: [MobyGames – Front Page Sports: Football Pro '97](https://www.mobygames.com/game/145353/front-page-sports-football-pro-97/) — Publisher Sierra On-Line; developers include Synergistic Software
