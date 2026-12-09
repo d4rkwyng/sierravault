@@ -10,7 +10,7 @@ series: Homeworld
 engine: Custom 3D Engine
 protagonist: Karan S'jet
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Paul Ruskay]
 description: Homeworld 2 is a 2003 three-dimensional real-time strategy game from
   Relic Entertainment and Sierra that continues the Hiigaran saga about a century after
@@ -19,7 +19,7 @@ tags: [2000s, homeworld, sierra, strategy]
 ---
 # Homeworld 2
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -45,9 +45,9 @@ Despite receiving critical acclaim for its lavish graphics and atmospheric prese
 
 The story of Homeworld 2 begins in the year 9625 GSY (115 AHL), approximately one hundred years after the Kushan—now known as Hiigarans—reclaimed their ancestral homeworld at the conclusion of the original Homeworld[^ref-2]. The Hiigarans have rebuilt their civilization, but dark clouds are gathering over Hiigara as a new threat emerges from the galactic fringes[^ref-2]. Karan S'jet, who became the living core of the Mothership in the original game, returns as Fleet Command aboard a new Mothership, the *Pride of Hiigara*[^ref-1].
 
-The central conflict revolves around three ancient artifacts known as the Hyperspace Cores—relics of the mysterious Progenitor race that once dominated the galaxy[^ref-1]. The Hiigarans possess the second Core, while the Vaygr warlord Makaan has obtained the third and launched a campaign of conquest[^ref-1]. Religious beings throughout the galaxy consider the discovery of the Third Core to announce the End Times, during which Sajuuk—thought to be an immensely powerful being—will return[^ref-1]. The quest for the First Core and the awakening of Sajuuk drives the narrative forward across fifteen missions[^ref-48].
+The central conflict revolves around three ancient artifacts known as the Hyperspace Cores—relics of the mysterious Progenitor race that once dominated the galaxy[^ref-1]. The Hiigarans possess the second Core, while the Vaygr warlord Makaan has obtained the third and launched a campaign of conquest[^ref-1]. Religious beings throughout the galaxy consider the discovery of the Third Core to announce the End Times, during which Sajuuk—thought to be an immensely powerful being—will return[^ref-1]. The campaign runs across fifteen missions[^ref-48] and ends with the Hiigarans, holding all three Cores, reactivating Sajuuk[^ref-1]. The First Core was possessed by the Bentusi[^ref-1].
 
-Homeworld 2 chronicles the valiant journey of the Mothership and its crew into the oldest regions of the galaxy to confront their new foe and discover the truth behind their exile[^ref-6]. The story takes players through encounters with ancient Progenitor ruins, including the wreckage of a massive Progenitor ship that broke into the Karos Graveyard ten thousand years ago[^ref-2]. Along the way, the Hiigarans must unravel the mysteries surrounding Sajuuk and the true purpose of the Hyperspace Cores while fending off Makaan's relentless Vaygr armada.
+Homeworld 2 chronicles the valiant journey of the Mothership and its crew into the oldest regions of the galaxy to confront their new foe and discover the truth behind their exile[^ref-6]. The story takes players through encounters with ancient Progenitor ruins, including the wreckage of a massive Progenitor ship that broke into the Karos Graveyard ten thousand years ago[^ref-2]. Along the way, the Hiigarans and the Vaygr discover that Sajuuk is a Mothership-sized Progenitor starship with sockets for the three Hyperspace Cores, while Makaan's fleet lays siege to Hiigara[^ref-1].
 
 The narrative received mixed reactions from fans and critics, with some praising its epic scope while others criticized its shift toward a more mystical, MacGuffin-driven storyline compared to the emotionally resonant journey of the original game[^ref-2]. One Glitchwave reviewer called the story "vapid and nebulous", lacking the emotional weight that made players feel like their fleet represented the last survivors of their people rather than simply a collection of military assets[^ref-13].
 
@@ -55,9 +55,9 @@ The narrative received mixed reactions from fans and critics, with some praising
 
 ### Interface and Controls
 
-Homeworld 2 presents players with a fully three-dimensional space environment that can be navigated using a control scheme refined from the original game, which IGN said Relic made "bigger, prettier, and easier to control"[^ref-14]. The interface allows commanders to manipulate fleets across all three axes, with 360-degree camera rotation enabling tactical assessment from any angle[^ref-6]. Players issue commands through an innovative point-and-click system that uses a "sensors manager" to provide tactical overlays and situational awareness across vast battlefields[^ref-17].
+Homeworld 2 presents players with a fully three-dimensional space environment that can be navigated using a control scheme refined from the original game, which IGN said Relic made "bigger, prettier, and easier to control"[^ref-14]. The interface allows commanders to manipulate fleets across all three axes, with 360-degree camera rotation enabling tactical assessment from any angle[^ref-6]. Units can be given the same commands from the "sensors manager" view as from the normal camera view, as in Homeworld: Cataclysm[^ref-17].
 
-The control scheme emphasizes accessibility while maintaining strategic depth, with interface improvements that made commanding large fleets easier than in the predecessor[^ref-14]. The game features extensive keyboard shortcuts and the ability to pause at any time—a critical feature given the complexity of managing simultaneous engagements across three-dimensional space[^ref-16]. As one strategy guide author emphasized: "USE THE PAUSE BUTTON. I cannot emphasize this enough"[^ref-16].
+The control scheme emphasizes accessibility while maintaining strategic depth, with interface improvements that made commanding large fleets easier than in the predecessor[^ref-14]. The game lets players pause at any time—a critical feature given the complexity of managing simultaneous engagements across three-dimensional space[^ref-16]. As one strategy guide author emphasized: "USE THE PAUSE BUTTON. I cannot emphasize this enough"[^ref-16].
 
 ### Structure and Progression
 
@@ -69,9 +69,9 @@ The game employs a controversial dynamic difficulty system that adjusts enemy fl
 
 Resource management forms the economic backbone of Homeworld 2, with "Resource Units" (RUs) collected by harvester craft paying for both ship construction and technology research[^ref-1]. There is no base building in the traditional sense; instead, the Mothership and a select few other craft can be upgraded with additional subsystems[^ref-5].
 
-Ship capture mechanics, a beloved feature of previous Homeworld games, were significantly curtailed in the sequel[^ref-16]. Marine Frigates can still attempt to capture enemy vessels, but the system was made considerably more difficult and less rewarding than in Homeworld and Homeworld: Cataclysm. Captured ships count against unit caps, captured vessels can continue firing during the capture process, and marine frigates become immediate targets for enemy fire[^ref-16].
+Ship capture mechanics, a beloved feature of previous Homeworld games, were significantly curtailed in the sequel[^ref-16]. Marine Frigates can still attempt to capture enemy vessels, but the author of one GameFAQs guide complained that, compared with Homeworld and Homeworld: Cataclysm, the game made capturing "near impossible, and useless"[^ref-16]. In that author's account, captured ships count against unit caps, the target ship can still fire on the frigates during the capture attempt, and marine frigates are immediately targeted by the enemy[^ref-16].
 
-Combat revolves around fleet composition and tactical positioning, with different ship classes serving specific roles in a rock-paper-scissors style counter system[^ref-16]. Strike craft provide screening and interception, frigates deliver sustained firepower, and capital ships anchor battle lines with devastating main weapons. The game supports up to six players in multiplayer via LAN or internet connections[^ref-6].
+Combat revolves around fleet composition and tactical positioning, with different ship classes serving specific roles in a rock-paper-scissors style counter system[^ref-16]. Ships range from fighters and corvettes through frigates to capital ships; the larger ships are more powerful and durable but much slower and less maneuverable[^ref-1]. The game supports up to six players in multiplayer via LAN or internet connections[^ref-6].
 
 ## Reception
 
@@ -85,7 +85,7 @@ GameZone scored it 94/100, declaring that "everything that made the first one me
 
 PC Gameworld gave 92/100, stating "simply an amazing game. I can't say it any clearer than that. Nearly every aspect of the game is perfect, polished, and most importantly, fun"[^ref-21]. Gamers' Temple also scored 92/100 while noting "Homeworld 2 has established itself as the benchmark game in real-time strategy space combat. Its intense difficulty will be a turn off to many casual gamers, though"[^ref-21].
 
-PC Format declared it "this year's best RTS" with a 91/100 score[^ref-21]. IGN's Dan Adams scored it 9 out of 10 with an Editors' Choice badge, observing that Relic "didn't really outdo it, they just made it bigger, prettier, and easier to control"[^ref-14]. Impulse Gamer awarded 9.0/10, describing it as "a combination of RTS meets the space battles of Return of the Jedi"[^ref-22].
+PC Format declared it "this year's best RTS" with a 91/100 score[^ref-21]. IGN's Dan Adams scored it 9 out of 10 with an Editors' Choice badge, observing that Relic "didn't really outdo it, they just made it bigger, prettier, and easier to control"[^ref-14]. Impulse Gamer awarded 9.0/10, describing it as "a combination of RTS meets the space battles of Return of the Jedi"[^ref-22]. GameSpot named it the best computer game of September 2003[^ref-1].
 
 ### Modern Assessment
 
@@ -98,11 +98,12 @@ However, some retrospective analysis has been more critical. One reviewer noted:
 **Aggregate Scores:**
 - **Metacritic (Original):** 83/100 (31 reviews)[^ref-21]
 - **Metacritic (Remastered Collection):** 86/100[^ref-23]
-- **MobyGames:** 81% (critic), 3.8/5 (player)[^ref-9]
+- **MobyGames:** 82% (critics, 45 reviews), 3.8/5 (players, 37 ratings)[^ref-9]
 - **IMDB:** 8.2/10[^ref-27]
 - **GameRankings:** 84.99% (46 reviews)[^ref-56]
 - **IGN:** 9/10, Editors' Choice[^ref-14]
-- **GOG User Score:** Generally positive with noted issues[^ref-24]
+- **Steam (Remastered Collection):** Very Positive, 87% of 7,847 user reviews positive[^ref-54]
+- **GOG (Remastered Collection):** 4.3/5 (269 reviews)[^ref-55]
 
 ## Development
 
@@ -116,7 +117,7 @@ However, Homeworld 2's path to release was far from smooth. After the original g
 
 Development was complicated by disagreements between Relic Entertainment and Sierra[^ref-2], which one fan history called "the mysterious Sierra vs. Relic catfight"[^ref-29]. The game was announced in 2001 with an expected 2002 release, but Relic chose not to show it publicly at E3 2002[^ref-29]. Alex Garden explained: "E3 2002 is really about 2002 titles and Homeworld2 is a 2003 title. If there is anything that you guys have taught us it is that we should focus on the game and not on the PR. We want to stay focused until we're really ready to blow you all away"[^ref-29].
 
-Genevieve Ostergard of Sierra addressed the delays, stating: "As for why it's taken so long to get new information out there, we re-worked the design and this resulted in a longer schedule, but ultimately a better game. We're very happy with it, and we are really enjoying working with Relic on such a hot franchise"[^ref-29]. The game finally went gold on August 25, 2003, with Executive Producer Dan Irish announcing: "Homeworld 2 takes our commitment to quality to the next level, by including a number of visual improvements, as well as refinements to the gameplay and user-interface"[^ref-19].
+Genevieve Ostergard of Sierra addressed the delays, stating: "As for why it's taken so long to get new information out there, we re-worked the design and this resulted in a longer schedule, but ultimately a better game. We're very happy with it, and we are really enjoying working with Relic on such a hot franchise"[^ref-29]. The game was announced as gold on August 25, 2003, with Executive Producer Dan Irish saying: "Homeworld 2 takes our commitment to quality to the next level, by including a number of visual improvements, as well as refinements to the gameplay and user-interface"[^ref-19].
 
 **Development Credits:**[^ref-9]
 - **Lead Game Designer:** Joshua Mosqueira
@@ -140,7 +141,7 @@ Genevieve Ostergard of Sierra addressed the delays, stating: "As for why it's ta
 
 Original cast per the game's credits[^ref-49]; the Remastered column lists only the documented recasts[^ref-1].
 
-Voice recording for the original game was produced at Studio X Labs, with Campbell Lane's recording being the very first voice recording session ever conducted at that facility[^ref-37].
+Voice recording for the original Homeworld (not Homeworld 2) was done at Studio X Labs in Vancouver, where Campbell Lane's Narrator and Bentusi sessions were the very first voice recording done at that facility[^ref-37].
 
 ### Technical Achievements
 
@@ -174,10 +175,6 @@ The audio design continued the series' tradition of atmospheric excellence, with
 - **Optical Drive:** 8x CD-ROM
 
 **Multiplayer:** Up to 6 players via LAN or Internet[^ref-6]
-
-### Cut Content
-
-One Glitchwave user reviewer speculated that the skyboxes' giant derelicts might be "a remnant of when the game was to feature massive space structures that impacted gameplay"[^ref-13]. The dynamic difficulty system was controversial from the start, with critics noting the absence of traditional difficulty settings led to frustrating gameplay spikes[^ref-2].
 
 ### Version History
 
@@ -225,11 +222,11 @@ The Remastered version introduced additional issues, particularly affecting Home
 
 ### Ownership After Release
 
-The franchise changed hands multiple times following release. THQ acquired the Homeworld IP from Sierra/Vivendi in 2007 but subsequently ignored it for years[^ref-39]. After THQ filed for Chapter 11 bankruptcy in December 2012[^ref-51], the rights were auctioned off. Gearbox Software's Chief Creative Officer Brian Martel, described as having "great love and respect for Relic's brilliant, fun and innovative game," personally spearheaded the acquisition, which Gearbox won at auction for $1.35 million[^ref-39][^ref-12].
+The franchise changed hands multiple times following release. THQ acquired the Homeworld IP from Sierra/Vivendi in 2007 but subsequently ignored it for years[^ref-39]. After THQ filed for Chapter 11 bankruptcy in December 2012[^ref-51], the rights were auctioned off. [[Gearbox Software]]'s Chief Creative Officer Brian Martel, described as having "great love and respect for Relic's brilliant, fun and innovative game," personally spearheaded the acquisition, which Gearbox won at auction for $1.35 million[^ref-39][^ref-12].
 
 ### Collections
 
-The Homeworld Remastered Collection, released on February 25, 2015, is the version of Homeworld 2 sold on Steam and GOG. It contains Homeworld Remastered and Homeworld 2 Remastered, and as a free bonus the original, non-remastered Homeworld Classic and Homeworld 2 Classic, which both store pages describe as preserving the originals with compatibility for modern operating systems (store pages checked 2026-11-11)[^ref-54][^ref-55].
+The Homeworld Remastered Collection, released on February 25, 2015, is the version of Homeworld 2 sold on Steam and GOG. It contains Homeworld Remastered and Homeworld 2 Remastered, and as a free bonus the original, non-remastered Homeworld Classic and Homeworld 2 Classic, which both store pages describe as preserving the originals with compatibility for modern operating systems (per the Steam and GOG store pages)[^ref-54][^ref-55]. Steam lists [[Gearbox Publishing]], Aspyr (Mac) and 2K as publishers[^ref-54].
 
 ### Homeworld: Vast Reaches
 
@@ -268,7 +265,7 @@ FarBridge's virtual-reality entry in the series, *Homeworld: Vast Reaches*, is s
 [^ref-9]: [MobyGames – Homeworld 2](https://www.mobygames.com/game/10403/homeworld-2/) – credits, critic and player score aggregates
 [^ref-32]: [Macworld – Homeworld 2](https://www.macworld.com/article/170895/homeworld2.html) – Mac port news (April 2004): Beenox, preliminary Mac system requirements
 [^ref-12]: [Polygon – Gearbox releasing remakes of Homeworld and Homeworld 2](https://www.polygon.com/2013/7/20/4540132/gearbox-releasing-remakes-of-homeworld-and-homeworld-2-for-windows-pc/) – "bought the Homeworld IP for $1.35 million in April"; Brian Martel statement
-[^ref-13]: [Glitchwave – Homeworld 2](https://glitchwave.com/game/homeworld-2/) – user review (story, fleet, art direction, skybox speculation), ratings
+[^ref-13]: [Glitchwave – Homeworld 2](https://glitchwave.com/game/homeworld-2/) – user review (story, fleet, art direction), ratings
 [^ref-14]: [IGN – Homeworld 2 Review](https://www.ign.com/articles/2003/09/17/homeworld2-review) – Dan Adams review (2003): score 9, Editors' Choice
 [^ref-16]: [GameFAQs – Homeworld 2 FAQ by Marc Novakouski](https://gamefaqs.gamespot.com/pc/533091-homeworld-2/faqs/26295) – gameplay tips, capture mechanics, dynamic difficulty
 [^ref-17]: [GameFAQs – Homeworld 2 Guide by Orgulo](https://gamefaqs.gamespot.com/pc/533091-homeworld-2/faqs/43499) – campaign structure, Mothership comparison
@@ -297,7 +294,7 @@ FarBridge's virtual-reality entry in the series, *Homeworld: Vast Reaches*, is s
 [^ref-51]: [Wikipedia – THQ](https://en.wikipedia.org/wiki/THQ) – "filed for Chapter 11 bankruptcy in December 2012"
 [^ref-52]: [Homeworld Wiki – Relic Entertainment](https://homeworld.fandom.com/wiki/Relic_Entertainment) – "the game was radically redesigned several times"
 [^ref-53]: [Shacknews – Homeworld 2 v1.1 Patch](https://www.shacknews.com/article/29830/homeworld-2-v11-patch) – Steve Gibson, December 23, 2003: v1.1 patch made available
-[^ref-54]: [Steam – Homeworld Remastered Collection](https://store.steampowered.com/app/244160/Homeworld_Remastered_Collection/) – release date Feb 25, 2015; bonus "Homeworld Classic" and "Homeworld 2 Classic" (checked 2026-11-11)
-[^ref-55]: [GOG – Homeworld Remastered Collection](https://www.gog.com/en/game/homeworld_remastered_collection) – same contents and bonus Classic versions (checked 2026-11-11)
+[^ref-54]: [Steam – Homeworld Remastered Collection](https://store.steampowered.com/app/244160/Homeworld_Remastered_Collection/) – release date Feb 25, 2015; bonus "Homeworld Classic" and "Homeworld 2 Classic"
+[^ref-55]: [GOG – Homeworld Remastered Collection](https://www.gog.com/en/game/homeworld_remastered_collection) – same contents and bonus Classic versions
 [^ref-56]: [GameRankings – Homeworld 2 (Wayback, 2019-12-09)](https://web.archive.org/web/20191209011304/https://www.gamerankings.com/pc/533091-homeworld-2/index.html) – 84.99% based on 46 reviews
 [^ref-57]: [FarBridge – Homeworld: Vast Reaches SteamVR announcement](https://farbridge.com/news/blog/homeworld-vast-reaches-brings-classic-real-time-strategy-gameplay-new-vr-interface-and-epic-space-battles-to-steamvr-on-october-23-with-upgraded-visuals-and-expanded-content) – set between Homeworld 1 and 2; SteamVR release November 7, 2025 after Meta Quest launch
