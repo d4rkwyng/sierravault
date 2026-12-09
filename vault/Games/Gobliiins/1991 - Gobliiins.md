@@ -10,7 +10,7 @@ series: Gobliiins
 engine: Gob
 protagonist: Asgard, Ignatius, and Oups (BoBo, Hooter, and Dwayne in US)
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: Gobliiins is a quirky point-and-click adventure/puzzle game developed
   by French studio Coktel Vision and released in 1991. Created by Pierre Gilhodes
   and Muriel Tramis, it began the Gobliiins series.
@@ -18,22 +18,22 @@ tags: [1990s, coktel, gobliiins, puzzle, sierra]
 ---
 # Gobliiins
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
 Gobliiins is a quirky point-and-click adventure/puzzle game developed by French studio [[Coktel Vision]] and released in 1991.[^ref-1] Created by [[Pierre Gilhodes]] and co-designed by [[Muriel Tramis]], this whimsical title became the beginning of Coktel Vision's most beloved franchise.[^ref-2] The game represents "a strange blend of genres that includes point and click adventure with more traditional puzzle-style gameplay," with the player directing a team of three goblins, each with its own special ability, through a run of comic puzzles.[^ref-3][^ref-4] In Europe it was published in 1991 by [[Tomahawk]], a label Coktel Vision used for some of its own releases; [[Sierra On-Line]] published the US DOS release on September 11, 1992.[^ref-28][^ref-1][^ref-47]
 
-The game's distinctive naming convention—with three "i"s in the title—indicates the number of playable characters, a tradition that would continue throughout the series.[^ref-5] The linear game consists of 22 levels, each occupying a single screen, where players must coordinate the three goblins' distinct abilities to progress.[^ref-5][^ref-6]
+The game's distinctive naming convention—with three "i"s in the title—indicates the number of playable characters, a tradition that would continue throughout the series.[^ref-5] The linear game consists of 22 levels, each occupying a single screen, where players must coordinate the three goblins' distinct abilities to progress.[^ref-5]
 
 The game combines challenging environmental puzzles with slapstick humor. GOG's store description bills the series as "Mind-boggling puzzles in a crazy, surreal world full of even crazier characters."[^ref-8] Amiga Action's Alan Bunker scored the Amiga version 81% in August 1992.[^ref-7]
 
 > [!info]- Game Info
 > **Developer:** [[Coktel Vision]][^ref-1]
 > **Designer:** [[Pierre Gilhodes]], [[Muriel Tramis]][^ref-1]
-> **Publisher:** [[Tomahawk]] (Coktel Vision's label; Europe, 1991), Coktel Vision (later European releases), [[Sierra On-Line]] (US, 1992)[^ref-1][^ref-28][^ref-47]
+> **Publisher:** [[Tomahawk]] (Coktel Vision's label; Europe, 1991), Coktel Vision (DOS in Germany and Macintosh in France, 1991; Amiga and Atari ST, 1992), [[Sierra On-Line]] (US, 1992)[^ref-1][^ref-28][^ref-47][^ref-52]
 > **Engine:** Gob[^ref-9]
-> **Platforms:** MS-DOS, Amiga, Atari ST, Macintosh, iOS, Windows (via ScummVM)[^ref-1]
+> **Platforms:** MS-DOS, Amiga, Atari ST, Macintosh, iOS, Windows (via ScummVM)[^ref-9]
 > **Release Year:** 1991
 > **Series:** Gobliiins
 > **Protagonist:** Three Goblins (Asgard/Ignatius/Oups or Hooter/Dwayne/BoBo)
@@ -45,7 +45,7 @@ The kingdom of King Angoulafre has fallen into chaos as the beloved monarch has 
 
 The story follows three goblins—Asgard the warrior, Ignatius the magician, and Oups the technician (known as BoBo, Hooter, and Dwayne respectively in the US release)—as they attempt to aid their afflicted king.[^ref-12] These "rather goofy elves from the Kingdom of King Angoulafre" must seek out the wizard Niak,[^ref-13] who says he can cure the king's madness if they bring him three items.[^ref-5] (MobyGames' description instead has the goblins collecting four magic components.[^ref-1]) The goblins embark on their perilous quest, using their unique abilities to overcome the bizarre obstacles that stand in their way.
 
-However, upon obtaining the required items, the goblins discover a terrible truth: Niak himself is revealed to be the villain behind the king's insanity, having manipulated the goblins into performing his bidding all along.[^ref-6] The three heroes must now escape from Niak's lair and find a way to save their king. In the climactic finale, the goblins manage to destroy the voodoo doll used to drive King Angoulafre insane and defeat Niak while he is creating deadly potions, restoring peace to the kingdom.[^ref-6]
+However, upon obtaining the required items, the goblins discover a terrible truth: Niak himself is revealed to be the villain behind the king's insanity, having manipulated the goblins into performing his bidding all along.[^ref-5] The three heroes must now escape from Niak's lair and find a way to save their king. In the climactic finale, the goblins manage to destroy the voodoo doll used to drive King Angoulafre insane and defeat Niak while he is creating deadly potions, restoring peace to the kingdom.[^ref-5]
 
 The narrative unfolds largely without traditional dialogue, as characters speak in "goblinish"—a gibberish of sounds—forcing the game to convey its story through visual humor and physical comedy. The CD-ROM releases replaced this "goblinish" talk with voices.[^ref-5]
 
@@ -59,13 +59,13 @@ The goblins themselves feature charming visual personalities—"The goblins them
 
 ### Structure and Progression
 
-The game is linear and consists of 22 levels, with each level occupying a single screen.[^ref-6] Players must solve all puzzles on the current screen before progressing to the next one.[^ref-7] Progress is saved through a password system rather than traditional save files—the game provides save codes when moving to the next screen.[^ref-11]
+The game is linear and consists of 22 levels, with each level occupying a single screen.[^ref-5] Players must solve all puzzles on the current screen before progressing to the next one.[^ref-7] Progress is saved through a password system rather than traditional save files—the game provides save codes when moving to the next screen.[^ref-11]
 
 The GameFAQs walkthrough covers all 22 levels in sequence.[^ref-17]
 
 ### Puzzles and Mechanics
 
-Each goblin possesses unique abilities that must be combined strategically to solve environmental puzzles.[^ref-1] In the original European version, Asgard is the warrior who can punch and climb, Ignatius is the wizard who casts unpredictable spells, and Oups is the technician who can pick up and use items.[^ref-13] Only the technician character can hold objects, and he can only carry one item at a time.[^ref-11]
+Each goblin possesses unique abilities that must be combined strategically to solve environmental puzzles.[^ref-1] In the original European version, Asgard is the warrior who can punch and climb, Ignatius is the wizard who casts unpredictable spells, and Oups is the technician who can pick up and use items.[^ref-51][^ref-5] Only the technician character can hold objects, and he can only carry one item at a time.[^ref-11]
 
 A distinctive feature is the shared health bar system. The three goblins share a collective life bar that decreases whenever they make mistakes or trigger traps.[^ref-5] A Lemon Amiga user comment by Kodoichi notes that "everytime you do something wrong, you lose energy,"[^ref-7] and a 2010 GOG user review by Cardian says the goblins "complain to you about sending them into these traps. It's hilarious."[^ref-8] Some actions can kill goblins instantly, requiring careful planning.[^ref-11]
 
@@ -75,9 +75,9 @@ Puzzles often demand very specific sequences of actions. One blogger's example i
 
 ### Contemporary Reviews
 
-Power Play magazine gave the Atari ST version 69/100 in March 1992.[^ref-21] Wikipedia reports Powerplay's ratings as 70% for the PC version and 69% for the Amiga and Atari ST versions.[^ref-5] Amiga Action awarded the game 81% (Alan Bunker, issue 35, August 1992), Amiga Format also gave 81% (Andy Nuttall, issue 38, September 1992), Amiga Mania 83% (July 1992) and Amiga Joker 62% (February 1992).[^ref-7] Dragon magazine gave the game a perfect 5/5 score in 1993.[^ref-5]
+Power Play magazine gave the Atari ST version 69/100 in March 1992.[^ref-21] Wikipedia reports Powerplay's ratings as 70% for the PC version and 69% for the Amiga and Atari ST versions.[^ref-5] Amiga Action awarded the game 81% (Alan Bunker, issue 35, August 1992), Amiga Format also gave 81% (Andy Nuttall, issue 38, September 1992), Amiga Mania 83% (July 1992) and Amiga Joker 62% (February 1992).[^ref-7] Dragon magazine gave the game a perfect 5/5 score in 1993.[^ref-5] MobyGames lists a critics' average of 73% from 36 ratings, with scores such as ASM (Aktueller Software Markt) 92% on Amiga and Atari ST, ST Format 87% on Atari ST, and Family Friendly Gaming 76% on iPhone.[^ref-54]
 
-Tilt (France, issue 98, January 1992) covered the game in its "Hits" section under the headline "Les Gobliiins de Tomahawk"; one reviewer called it "Original, simple, plein de charme" and another wrote that "les gobliiins sont tellement drôles qu'on leur pardonne."[^ref-51]
+Tilt (France, issue 98, January 1992) listed "Les Gobliiins de Tomahawk" in its contents page under "Hits" and reviewed the game under the heading "Gobliiins." Its score box gave a Note of 13 (MobyGames records Tilt's score as 65%[^ref-54]), with Graphismes rated five stars, Animation six stars and Bande son four stars. One reviewer called it "Original, simple, plein de charme" and another wrote that "les gobliiins sont tellement drôles qu'on leur pardonne."[^ref-51]
 
 Computer Gaming World noted that "the game will entertain a variety of light-hearted gamers," acknowledging both its appeal and niche audience.[^ref-5] ST Format ranked Gobliiins #33 in their "50 finest Atari ST games of all time" list in January 1993.[^ref-1]
 
@@ -113,6 +113,8 @@ Development took place at Coktel Vision's French studios, with the team designin
 - **Music:** Charles Callet, M.D.O.
 - **Sound Effects:** Frédéric Motte, Charles Callet, M.D.O.
 - **Development Tools:** C Code
+- **Special Thanks To:** Thierry Perreau[^ref-53]
+- **Sierra On-Line Team:** Sabine Duvall (International Project Manager), Michael Weizer (Product Manager), Kurt Busch (Documentation), Gordon B. Owens and Roger Pyle (Quality Assurance), Terry Robinson (Cover Art), Mark Empey (Documentation Design)[^ref-53]
 
 ### Technical Achievements
 
@@ -198,7 +200,8 @@ While specific sales figures are not publicly available, Gobliiins was successfu
 
 Gobliiins has appeared in numerous compilation releases:
 
-- **Gobliiins 1 & Gobliins 2** – Sierra Originals dual-pack (October 20, 1995)[^ref-29]
+- **Gobliiins** – Sierra Originals release (United States, 1995)[^ref-52]
+- **Gobliiins 1 & Gobliins 2 soundtrack** – Charles Callet 2xCD, French Sierra Originals release (October 20, 1995)[^ref-29]
 - **Gobliiins Pack** – GOG.com digital bundle including first three games[^ref-8]
 - **Gobliiins Collection** – Red Art Games compilation of five games (May 27, 2026 for Switch, PS5 and Xbox Series; August 17, 2026 for Switch 2)[^ref-49][^ref-50]
 - **Gobliiins Gold** – CD-ROM version with voice acting in multiple languages[^ref-11]
@@ -234,7 +237,7 @@ The Gobliiins series spans six games released between 1991 and 2026, each with a
 
 **Gobliins 2: The Prince Buffoon (1992)** reduced the playable cast to two characters with "different attitudes, one being straight man, the other a trickster."[^ref-45] The Adventurers' Guild's final verdict found that "Many of the puzzles seem like Rube Goldberg machines with an Escherian twist."[^ref-18] The prince has been kidnapped by a demon called Amoniak, and players control Fingus (polite and intelligent) and Winkle (mischievous and athletic) to rescue him.[^ref-22][^ref-39]
 
-**Goblins Quest 3 (1993)** featured a single protagonist, goblin journalist Blount, though he gains companion characters throughout his adventure involving two competing kingdoms and a mysterious labyrinth.[^ref-35] One MobyGames user review calls it "the best game in the series, mainly because it introduces secondary characters you can control to get things done in the game."[^ref-14]
+**Goblins Quest 3 (1993)** featured a single protagonist, goblin journalist Blount, though he gains companion characters throughout his adventure involving two competing kingdoms and a mysterious labyrinth.[^ref-35][^ref-14] One MobyGames user review calls it "the best game in the series, mainly because it introduces secondary characters you can control to get things done in the game."[^ref-14]
 
 **Gobliiins 4 (2009)** arrived more than 16 years after Goblins Quest 3, developed by Société Pollene with 3D graphics.[^ref-40] Reception was mixed, averaging 56.5% on GameRankings; IT Reviews found that "the puzzle solutions can be annoyingly strait-jacketed at times," while Adventure Gamers called it "one of the most likeable titles this year."[^ref-19]
 
@@ -263,7 +266,6 @@ The Gobliiins series spans six games released between 1991 and 2026, each with a
 [^ref-3]: [Neoseeker – Gobliiins Walkthrough](https://www.neoseeker.com/gobliiins/faqs/85009-a.html) – gameplay mechanics, genre description
 [^ref-4]: DOS.Zone – Gobliiins – game description
 [^ref-5]: [Wikipedia – Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) – release dates, ratings, awards, series information
-[^ref-6]: [Reddit r/Sierra – Gobliiins Discussion](https://www.reddit.com/r/Sierra/comments/1nv3ob0/gobliiins_1991_full_game/) – plot summary, level structure
 [^ref-7]: [Lemon Amiga – Gobliiins](https://www.lemonamiga.com/games/details.php?id=458) – review scores, credits, engine information
 [^ref-8]: [GOG.com – Gobliiins Pack](https://www.gog.com/en/game/gobliiins_pack) – user reviews, technical requirements, game description
 [^ref-9]: [PCGamingWiki – Gobliiins](https://www.pcgamingwiki.com/wiki/Gobliiins) – engine, technical specifications, compatibility
@@ -306,3 +308,6 @@ The Gobliiins series spans six games released between 1991 and 2026, each with a
 [^ref-49]: [Gematsu – Gobliiins Collection announced for PS5, Xbox Series, and Switch; now available](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available) – May 27, 2026; publisher Red Art Games, developer Red Art Studios; five point-and-click adventure games
 [^ref-50]: [Gematsu – Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) – release dates: PS5, Xbox Series, Switch May 27, 2026; Switch 2 August 17, 2026; publisher Red Art Games
 [^ref-51]: [Internet Archive – Tilt n°98 (January 1992)](https://archive.org/details/Tilt098) – "Hits" review of Gobliiins and its credit line
+[^ref-52]: [MobyGames – Gobliiins: Releases](https://www.mobygames.com/game/1154/gobliiins/releases/) – release list by platform: Coktel Vision publisher entries (DOS Germany 1991, Macintosh France 1991, Amiga and Atari ST 1992), Sierra On-Line US 1992, Sierra Originals 1995
+[^ref-53]: [MobyGames – Gobliiins: Credits](https://www.mobygames.com/game/1154/gobliiins/credits/) – DOS credits: Sierra On-Line Team and Special Thanks To
+[^ref-54]: [MobyGames – Gobliiins: Reviews](https://www.mobygames.com/game/1154/gobliiins/reviews/) – critic average 73% from 36 ratings; per-magazine scores including Tilt 65%
