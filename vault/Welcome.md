@@ -77,6 +77,7 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 > [!success] Recent Releases & Updates
 > | Date | Project | Team | Status |
 > |------|---------|------|--------|
+> | Dec 2026 | [[Questing for Glory (Book)\|Questing for Glory]] (book) | Jason Mical / Bitmap Books | Announced — 536-page history of the Quest for Glory series, out February 1, 2027 |
 > | Nov 2026 | [[Sierra Documentary - Legends of Adventure\|Legends of Adventure]] | Documentary team | Update: animated AGI-style vignettes, CNN archive footage licensed, picture lock targeted by year-end |
 > | Oct 2026 | Sierra Quest | Point and Click Studios (Craig Harman) | Released Oct 31 — free, unofficial fan-made crossover adventure |
 > | Oct 2026 | [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry\|Wet Dreams Don't Dry]] & [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice\|Wet Dreams Dry Twice]] | Assemble Entertainment | Delisted from Steam and GOG (Oct 23) |

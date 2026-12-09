@@ -1,11 +1,11 @@
 ---
 title: "News & Updates"
 type: guide
-last_updated: "2026-12-01"
+last_updated: "2026-12-09"
 ---
 # 📰 News & Updates
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 Latest releases, updates, and announcements for Sierra games and fan projects.
 

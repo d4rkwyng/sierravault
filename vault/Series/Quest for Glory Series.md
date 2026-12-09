@@ -98,7 +98,7 @@ The Coles continued their work after Sierra:
 - **AGD Interactive** - Released a VGA fan remake of QFG2 using the Adventure Game Studio engine on August 24, 2008[^ref-1][^ref-8]
 
 ### Books
-- ***Questing for Glory: The Definitive History of the Quest for Glory Series*** - A 536-page hardcover history by tabletop RPG writer Jason Mical, announced by Bitmap Books in December 2026 and scheduled for February 1, 2027. It draws on more than two years of weekly interviews with Lori and Corey Cole and interviews with more than 35 other developers and community members, including Ken Williams.[^ref-35]
+- ***[[Questing for Glory (Book)|Questing for Glory: The Definitive History of the Quest for Glory Series]]*** - A 536-page hardcover history by tabletop RPG writer Jason Mical, announced by Bitmap Books in December 2026 and scheduled for February 1, 2027. It draws on more than two years of weekly interviews with Lori and Corey Cole and interviews with more than 35 other developers and community members, including Ken Williams.[^ref-35]
 
 ## Playing Today
 
