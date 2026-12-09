@@ -11,7 +11,7 @@ engine: AGI
 protagonist: Roger Wilco
 composer: [Al Lowe]
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Space Quest II: Chapter II – Vohaul''s Revenge is a graphic adventure
   game developed and published by Sierra On-Line, released on November 14, 1987 for
   MS-DOS, with later ports to Apple II, Apple IIgs, Amiga, Atari ST and Macintosh.'
@@ -19,7 +19,7 @@ tags: [1980s, adventure, agi, sierra, space-quest, two-guys]
 ---
 # Space Quest II: Vohaul's Revenge
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 Space Quest II: Chapter II – Vohaul's Revenge is a graphic adventure game developed and published by [[Sierra On-Line]], released on November 14, 1987 for MS-DOS with subsequent ports to Apple II, Apple IIgs, Amiga, Atari ST, and Macintosh[^ref-3][^ref-6].
@@ -84,11 +84,11 @@ Computer Gaming World stated: "Though the game is similar to the original Space 
 In fall 1988 Space Quest II was listed number four in Sierra's Top 5 Bestsellers. SpaceQuest.net's fun-facts page assumes from this ranking that it sold over 100,000 copies and so earned the Software Publishers Association (SPA) Gold Medal, an inference that Wikipedia repeats[^ref-47][^ref-1].
 
 ### Modern Assessment
-Adventure Gamers noted that while the text parser may frustrate modern gamers, "it can also yield very rewarding puzzles" and praised the game's humor, including a memorable multi-species public restroom "designed to accommodate all possibilities"[^ref-19]. The game holds a MobyScore of 7.2 from 113 player ratings, with a 72% average across 17 critic reviews[^ref-6]. On GOG, the Space Quest 1+2+3 collection has a 4.3/5 rating from 578 users[^ref-7]. HowLongToBeat lists the main story at about 3 hours (average 3h 55m, median 3h 6m; 26 players polled)[^ref-8].
+Adventure Gamers noted that while the text parser may frustrate modern gamers, "it can also yield very rewarding puzzles" and praised the game's humor, including a memorable multi-species public restroom "designed to accommodate all possibilities"[^ref-19]. The game holds a MobyScore of 7.2; critics average 72% across 17 reviews, and players 3.6 out of 5 from 113 ratings[^ref-6]. On GOG, the Space Quest 1+2+3 collection has a 4.3/5 rating from 578 users[^ref-7]. HowLongToBeat lists the main story at about 3 hours (average 3h 55m, median 3h 6m; 26 players polled)[^ref-8].
 
-- **MobyGames:** 7.2 MobyScore; critics average 72% (17)[^ref-6]
+- **MobyGames:** 7.2 MobyScore; critics average 72% (17); players 3.6/5 (113)[^ref-6]
 - **GOG:** 4.3/5 (578 ratings, collection)[^ref-7]
-- **Steam:** Very Positive, 85% of 337 reviews (collection)[^ref-9]
+- **Steam:** Very Positive, 85% of 336 reviews (collection)[^ref-9]
 - **GameFAQs:** rated "Good" (77 ratings), difficulty "Tough"[^ref-22]
 - **HowLongToBeat:** about 3 hours main story (average 3h 55m, median 3h 6m; 26 polled)[^ref-8]
 
@@ -216,8 +216,8 @@ This game has been included in the following collections:
 [^ref-4]: [Space Quest Fandom Wiki – Space Quest II](https://spacequest.fandom.com/wiki/Space_Quest_II%3A_Vohaul%27s_Revenge_%28MS-DOS_PC%29) – engine transition, series details
 [^ref-5]: [SpaceQuest.net – Space Quest 2 Game Information](https://spacequest.net/sq2/gameinfo.php) – release details, original packaging
 [^ref-6]: [MobyGames – Space Quest II](https://www.mobygames.com/game/128/space-quest-ii-chapter-ii-vohauls-revenge/) – developer, publisher, platforms, credits, ratings, 1994 U.S. Gold/Kixx XL European releases
-[^ref-7]: [GOG – Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – purchase, user reviews; 4.3/5 from 578 ratings (GOG reviews data read November 11, 2026)
-[^ref-8]: [HowLongToBeat – Space Quest II](https://howlongtobeat.com/game/8864) – completion times: main story about 3 hours, average 3h 55m, median 3h 6m (26 polled); read November 12, 2026
+[^ref-7]: [GOG – Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – purchase, user reviews; 4.3/5 from 578 ratings
+[^ref-8]: [HowLongToBeat – Space Quest II](https://howlongtobeat.com/game/8864) – completion times: main story about 3 hours, average 3h 55m, median 3h 6m (26 polled)
 [^ref-9]: [Steam – Space Quest Collection](https://store.steampowered.com/app/10110) – purchase, user reviews
 [^ref-11]: [PCGamingWiki – Space Quest II](https://www.pcgamingwiki.com/wiki/Space_Quest_II%3A_Chapter_II_-_Vohaul%27s_Revenge) – technical specs, fixes
 [^ref-12]: [StrategyWiki – Space Quest II](https://strategywiki.org/wiki/Space_Quest_II) – game guide
@@ -241,7 +241,7 @@ This game has been included in the following collections:
 [^ref-32]: [SEC Filing – Sierra On-Line 10-K (March 1996)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "Space Quest... sold more than 1.2 million copies in this series"
 [^ref-33]: [Lance Ewing – "Do you own this Space Quest 2 disk?" (May 22, 2024)](https://lanceewing.github.io/blog/sierra/agi/sq2/2024/05/22/do-you-own-this-space-quest-2-disk.html) – AGI source code in the unused space of SQ2 2.0D/2.0F disk 1
 [^ref-34]: [GitHub – lanceewing/agi](https://github.com/lanceewing/agi) – recovered AGI interpreter source; extra files from King's Quest III v2.14 disk 1; first discovered October 2016
-[^ref-35]: Internet Archive – Space Quest II (woz-a-day collection) (download link removed: game still sold) – Apple II version 2.0A, interpreter 0.089
+[^ref-35]: Internet Archive – Space Quest II (woz-a-day collection) – Apple II version 2.0A, interpreter 0.089
 [^ref-36]: [Hardcore Gaming 101 – Space Quest I](https://www.hardcoregaming101.net/space-quest-i/) ([Wayback Machine copy, January 3, 2024](http://web.archive.org/web/20240103223201/http://www.hardcoregaming101.net/space-quest-i/)) – series overview: Sludge Vohaul as "Roger's accidental arch-nemesis"
 [^ref-37]: [MobyGames – Space Quest II user reviews](https://www.mobygames.com/game/128/space-quest-ii-chapter-ii-vohauls-revenge/reviews/) – player review quoting the "look at trap" response
 [^ref-38]: [MobyGames – Space Quest: Collector's Edition](https://www.mobygames.com/game/937/space-quest-collectors-edition/) – contents include Space Quest II; 1994 DOS and Windows release, alternate title "Roger Wilco Unclogged" (1995 re-release title)
