@@ -10,14 +10,14 @@ series: Gobliiins
 engine: Gob
 protagonist: Blount
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Charles Callet]
 description: "Goblins Quest 3 is the third installment in Coktel Vision's Gobliiins puzzle-adventure series, released in 1993 for MS-DOS, Amiga and Macintosh and published in the United States by Sierra On-Line in 1994."
 tags: [1990s, coktel, gobliiins, puzzle, sierra]
 ---
 # Goblins Quest 3
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -58,7 +58,7 @@ Goblins Quest 3 employs a point-and-click interface typical of early 1990s adven
 
 ### Structure and Progression
 
-The game consists of 18 different levels, with some levels being interconnected[^ref-11]. Most levels occupy more than one screen, allowing for limited navigation within confined puzzle areas[^ref-7]. Like its predecessors, the emphasis is on solving complex tasks within smaller areas rather than expansive exploration[^ref-7]. The game includes a joker system—five jokers are available that provide extra clues when players become stuck[^ref-33].
+The game consists of 18 different levels, with some levels being interconnected[^ref-11]. Most levels occupy more than one screen, allowing for limited navigation within confined puzzle areas[^ref-7]. Like its predecessors, the emphasis is on solving complex tasks within smaller areas rather than expansive exploration[^ref-7]. The game includes a joker system—five jokers are available that provide extra clues when players become stuck[^ref-33]. Joystick's review of the French release instead says "il existe quatre jokers" (there are four jokers)[^ref-46], so the count differs between the manual text and that review.
 
 **Areas** (as grouped in the GameFAQs hints file):
 - **The Vessel:** Opening sequence aboard Blount's flying ship[^ref-14]
@@ -76,9 +76,11 @@ A unique mechanic involves Blount's werewolf transformation. When exposed to moo
 
 ### Contemporary Reviews
 
-Goblins Quest 3 received generally positive reviews upon release, though opinions varied somewhat between publications. Computer Gaming World awarded the game 3.5 out of 5 stars in their July 1994 review, praising its "charming characters and goofy plot elements"; the magazine's June 1994 preview had already promised that "puzzle lovers are guaranteed an enjoyably bizarre experience"[^ref-1]. Amiga User International gave the game an 85 out of 100 in April 1994, while Amiga Format scored it 80 out of 100 in February 1994[^ref-5]. Amiga Power awarded 77 out of 100 in February 1994, and Amiga Joker gave 74 out of 100 in January 1994[^ref-5].
+Goblins Quest 3 received generally positive reviews upon release, though opinions varied somewhat between publications. Computer Gaming World awarded the game 3.5 out of 5 stars in their July 1994 review, praising its "charming characters and goofy plot elements"; the magazine's June 1994 preview had already promised that "puzzle lovers are guaranteed an enjoyably bizarre experience"[^ref-1]. Amiga User International gave the game an 85 out of 100 in March 1994[^ref-44], while Amiga Format scored it 80 out of 100 in February 1994[^ref-5]. Amiga Power awarded 77 out of 100 in February 1994, and Amiga Joker gave 74 out of 100 in January 1994[^ref-5].
 
 The game received more mixed coverage from CU Amiga, which awarded only 53% in their February 1994 review by Tony Dillon[^ref-1]. PC Gamer US ranked it the 42nd best computer game ever in August 1994, and the following year gave it the magazine's 1994 Best Puzzle Game award, writing that its puzzles would challenge and delight even the most experienced gamers[^ref-1].
+
+The French press, the game's original home market, was warm. In Tilt (November 1993) Noëlle Béronie called it "sans aucun doute le jeu le plus abouti de la série" (without any doubt the most accomplished game in the series) and gave it 88%, though she marked the music down to 65, writing that it "n'est pas du tout à la hauteur du reste" (is not at all up to the standard of the rest)[^ref-45]. Joystick (November 1993) headed its review "Le clou de la trilogie des Goblins" (the highlight of the Goblins trilogy) and scored it 87%[^ref-46]. Génération 4 (November 1993) gave it 89% and closed its review by calling it "presque un dessin animé interactif" (almost an interactive cartoon), while the reviewer's sidebar called it "un excellent remède contre les crises de morosité" (an excellent remedy for bouts of gloom)[^ref-47].
 
 ### Modern Assessment
 
@@ -159,7 +161,6 @@ The game has experienced various compatibility issues on modern systems. A VOGON
 - The Amiga version was deprived of some between-levels screens present in other versions[^ref-5]
 - Characters speak in "goblinish"—gibberish sounds rendered in voices appropriate to each character—in the floppy disk version[^ref-5]
 - The music in the floppy disk version is composed of entirely different tunes than the CD-ROM version[^ref-3]
-- In Gobliins 2, Fingus will whistle a different tune in each room if left idle—a charming detail carried through the series' attention to character personality[^ref-19]
 
 ## Legacy
 
@@ -251,3 +252,7 @@ Retrospective reviews have been warm. Adventure Classic Gaming called it "a grea
 [^ref-41]: [MobyGames – Pierre Gilhodes (Wayback, 2025-03-24)](https://web.archive.org/web/20250324223942/https://www.mobygames.com/person/10718/pierre-gilhodes/) – biography: studied desktop publishing and drawing, presented his works to Coktel Vision in 1989
 [^ref-42]: [MobyGames – Goblins Quest 3 user reviews](https://www.mobygames.com/game/2870/goblins-quest-3/reviews/) – player review describing the grid-based copy protection: "you are asked to refer to the grid, naming the color that corresponds with the grid reference"
 [^ref-43]: [GOG Database – Gobliiins pack](https://www.gogdb.org/product/1207658846) – package listing: "GOG release date 2010-03-23"; publisher DotEmu
+[^ref-44]: [Amiga Magazine Rack – Goblins 3 review, Amiga User International Vol 8 No 3 (Mar 1994)](http://amr.abime.net/review_7654) – issue date March 1994, rating 85%
+[^ref-45]: [Tilt no. 119 (Nov 1993), pp. 88-90 – "Goblins 3", tested by Noëlle Béronie (Internet Archive scan)](https://archive.org/details/Tilt119) – verdict box, per-category scores (music 65) and 88% overall on p. 90
+[^ref-46]: [Joystick no. 43 (Nov 1993), pp. 160-161 – "Le clou de la trilogie des Goblins" (Internet Archive scan)](https://archive.org/details/joystick043) – 87% global score (p. 160); "quatre jokers" (p. 161)
+[^ref-47]: [Génération 4 no. 60 (Nov 1993), p. 104 – Goblins 3 test (Internet Archive scan)](https://archive.org/details/generation4-magazine-060) – 89% interest score; "presque un dessin animé interactif"; reviewer's verdict "un excellent remède contre les crises de morosité"
