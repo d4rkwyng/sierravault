@@ -7,10 +7,10 @@ publisher: Sierra Studios
 genre: Real-Time Tactics
 platforms: [Windows]
 series: Ground Control
-engine: Direct3D 7
+engine: Custom (Direct3D 7)
 protagonist: Major Sarah Parker / Deacon Jarrod Stone
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Ola Strandh]
 description: Ground Control is a real-time tactics game developed by Swedish studio
   Massive Entertainment and published by Sierra Studios in 2000, set on the planet
@@ -19,7 +19,7 @@ tags: [2000s, ground-control, sierra]
 ---
 # Ground Control
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -34,7 +34,7 @@ The game received widespread critical acclaim upon release, earning a Metacritic
 > **Designer:** Henrik Sebring, Martin Walfisz[^ref-1]
 > **Composer:** Ola Strandh[^ref-1]
 > **Publisher:** Sierra Studios[^ref-1]
-> **Engine:** Direct3D 7[^ref-9]
+> **Engine:** Custom (Direct3D 7)[^ref-9][^ref-46]
 > **Platforms:** Windows[^ref-1]
 > **Release Year:** 2000
 > **Series:** Ground Control
@@ -70,17 +70,17 @@ Each squad is drawn from one of four unit categories (vehicles, support, aircraf
 
 ### Puzzles and Mechanics
 
-Ground Control emphasizes tactical combat over strategic resource management. The core gameplay loop involves positioning units to take advantage of terrain, coordinating combined arms attacks, and preserving limited forces across missions.[^ref-16] The 3D terrain plays a crucial role, with hills and obstacles affecting line of sight, weapon effectiveness, and unit movement.[^ref-19]
+Ground Control emphasizes tactical combat over strategic resource management. The core gameplay loop involves positioning units to take advantage of terrain, coordinating combined arms attacks, and preserving limited forces across missions.[^ref-16] The 3D terrain plays a crucial role, with hills, trees and other features that can hide units or block fire.[^ref-19]
 
 The game features a friendly fire mechanic, requiring careful attention to unit positioning during firefights.[^ref-17] Units have a view range,[^ref-20] and because there is no fog of war, GameSpot found it difficult to tell when units are close enough to detect their enemies.[^ref-3] Special weapons, repair modules, and tactical abilities add layers of depth to combat encounters.[^ref-20]
 
-One of the most controversial design decisions was the lack of mid-mission save capability.[^ref-7] As one reviewer noted, "There is no mid-mission save ability. That really sucks."[^ref-21] CNN/IDG's reviewer, however, noted that "most missions shouldn't take more than two or three tries to complete."[^ref-7]
+Reviewers criticised the lack of mid-mission saves. CNN/IDG wrote that "Some gamers may be put off by the lack of an in-game save feature, though most missions shouldn't take more than two or three tries to complete."[^ref-7] IGN's reviewer put it more bluntly: "There is no mid-mission save ability. That really sucks."[^ref-21]
 
 ## Reception
 
 ### Contemporary Reviews
 
-Ground Control received overwhelmingly positive reviews upon release. GameSpot awarded the game 8.5/10, with Greg Kasavin praising it as "not only one of the best-looking tactical combat games to date, but also one that's suitably challenging and rewarding."[^ref-3] IGN gave the game 8.6/10 and awarded it an Editors' Choice designation, noting that it was "so pretty you'll bonk your head on the screen trying to get a closer look."[^ref-21]
+Ground Control received overwhelmingly positive reviews upon release. GameSpot awarded the game 8.5/10, with Greg Kasavin praising it as "not only one of the best-looking games to date but also one that's suitably challenging and rewarding."[^ref-3] IGN gave the game 8.6/10 and awarded it an Editors' Choice designation, noting that it was "so pretty you'll bonk your head on the screen trying to get a closer look."[^ref-21]
 
 Eurogamer awarded an impressive 9/10, declaring the game "a marvellous game" that "sparkles with polish, detail and originality."[^ref-22] GameSpy gave 90/100 and stated: "If you are a fan of action, strategy, RTS, or just like to see beautiful battles rendered in 3D, this one's for you."[^ref-23] PC Gameworld awarded 93/100 with the memorable proclamation that it was "the best thing to come out of Sweden since meatballs and tall, big busted, long legged blondes wearing high heels."[^ref-23]
 
@@ -92,10 +92,10 @@ The game was nominated for Computer Games Magazine's 2000 "Real-time Strategy Ga
 
 **Aggregate Scores:**
 - **Metacritic:** 86/100 (26 reviews)[^ref-24]
-- **MobyGames:** 85% (Critics)[^ref-27]
-- **IMDB:** 6.9/10 (38 votes, checked October 29, 2026)[^ref-28]
+- **MobyGames:** 85% (Critics, 42 ratings)[^ref-27]
+- **IMDB:** 6.9/10 (38 votes)[^ref-28]
 - **GOG.com:** 4.4/5[^ref-29]
-- **Steam:** 85% Positive (195 reviews, October 26, 2026)[^ref-10]
+- **Steam:** Very Positive, 84% of 198 user reviews[^ref-10]
 
 ## Development
 
@@ -186,6 +186,7 @@ Modern compatibility issues include startup crashes on Windows 10, which can be 
 
 - The character "Major Tom" is likely a reference to David Bowie's song "Space Oddity"[^ref-27]
 - MobyGames describes Ground Control as the first real-time tactics game with "drop-in" multiplayer, letting players join a game already in progress[^ref-27]
+- Multiplayer supports 2-8 players online over Internet, LAN and modem; MobyGames notes the game does not ship with "skirmish" support and does not support cooperative play of the single-player campaign[^ref-27]
 - The game ships with an unsupported map editor, GenEd, which Massive used to build the game's single and multiplayer missions[^ref-27]
 - The base game was released as a free download in June 2004 to promote the release of Ground Control II[^ref-27]
 
@@ -199,7 +200,7 @@ Ground Control was made available as a free download in June 2004 by Vivendi Uni
 
 ### Releases and Availability
 
-GOG.com re-released the game as Ground Control Anthology in 2009, and Rebellion re-released it on Steam in 2015.[^ref-1] As of November 11, 2026, Steam lists Rebellion as the publisher at $4.99,[^ref-10] and GOG sells the DRM-free Windows version at $5.99.[^ref-29]
+GOG.com re-released the game as Ground Control Anthology in 2009, and Rebellion re-released it on Steam in 2015.[^ref-1] Steam lists Rebellion as the publisher and sells the Anthology at $4.99,[^ref-10] and GOG sells the DRM-free Windows version at $5.99.[^ref-29]
 
 ### Collections
 
@@ -210,9 +211,9 @@ The game was released in several compilation formats:
 
 ### Expansion and Sequel
 
-**Ground Control: Dark Conspiracy (December 2000)**[^ref-41]
+**Ground Control: Dark Conspiracy (December 2000)**[^ref-42]
 
-Sierra's announcement, as reported by GameSpot, named the developers as High Voltage Software and Massive Entertainment;[^ref-53] GameFAQs lists High Voltage Software alone,[^ref-41] and the expansion runs on Massive's engine.[^ref-35] This expansion pack continued the story of Major Sarah Parker.[^ref-42] After defeating both the Crayven Corporation and Order of the New Dawn forces on Krig-7B, Parker must enlist a group of mercenaries—the Phoenix Mercenaries—to help her escape the deserted planet.[^ref-42] The expansion included 15 new missions across 3 planets[^ref-41] and introduced the third playable faction.[^ref-42]
+Sierra's announcement, as reported by GameSpot, named the developers as High Voltage Software and Massive Entertainment;[^ref-53] the expansion runs on Massive's engine.[^ref-35] This expansion pack continued the story of Major Sarah Parker.[^ref-42] After defeating both the Crayven Corporation and Order of the New Dawn forces on Krig-7B, Parker must enlist a group of mercenaries—the Phoenix Mercenaries—to help her escape the deserted planet.[^ref-42] The expansion included 15 new missions across 3 planets[^ref-41] and introduced the third playable faction.[^ref-42]
 
 The expansion was released at an unusually low price point, with Sierra offering it to owners of the original for about five dollars; GameZone wrote that "Sierra is basically giving it away free."[^ref-43] IGN noted: "If you own the original Ground Control, and you don't send the five bucks in to get this game, you're seriously in danger of your children falling backwards on the evolutionary ladder."[^ref-43]
 
@@ -224,10 +225,9 @@ The sequel, also developed by Massive Entertainment, takes place 320 years after
 
 The modding community has created several notable projects for Ground Control:[^ref-46]
 
-- **Ground Control: The Aftermath** – An 18-mission campaign that continues from where Dark Conspiracy left off, depicting events leading up to the theft of the CSS Astrid.[^ref-47] A re-release in November 2025 added AI voicing and moved the first six original missions to the custom campaign section.[^ref-47]
+- **Ground Control: The Aftermath** – An 18-mission campaign that continues from where Dark Conspiracy left off, depicting events leading up to the theft of the CSS Astrid.[^ref-47] The current ModDB download, dated October 16, 2026 (version 1.0.1.2), is described as "vanilla, the same as retail version 1.0.1.1."[^ref-47]
 - **Ground Control Rebellion Mod** – A sequel to the "Sigma Incident" mod set years after the original story[^ref-46]
 - **Ground Control Windows 10 Crash Fix** – Community patch enabling compatibility with modern operating systems[^ref-37]
-- **Ground Control Remaster Fan Edition** – An in-development project updating the game to Full HD with English and Russian language support[^ref-46]
 
 ### Related Publications
 
@@ -240,7 +240,7 @@ By stripping away the resource and economic management found in real-time strate
 
 Massive Entertainment went on to create World in Conflict, joined Ubisoft in 2008, and later took the lead on Tom Clancy's The Division.[^ref-49] As Walfisz reflected: "We were, in that sense at least, ahead of our time. We focused more on action, and less on strategic, long-term aspects of RTS games."[^ref-16]
 
-In 2009, Rebellion acquired the Ground Control intellectual property from Vivendi following the Activision merger.[^ref-50] CEO Jason Kingsley stated: "We have complete ownership of the IP from the past and going forwards, so yes we're putting our plans together for new titles in each series."[^ref-50] However, no new Ground Control titles have been announced as of this writing.
+In 2009, Rebellion acquired the Ground Control intellectual property from Vivendi following the Activision merger.[^ref-50] CEO Jason Kingsley stated: "We have complete ownership of the IP from the past and going forwards, so yes we're putting our plans together for new titles in each series."[^ref-50] No new Ground Control titles have been announced.
 
 ## Downloads
 
@@ -266,13 +266,13 @@ In 2009, Rebellion acquired the Ground Control intellectual property from Vivend
 [^ref-6]: [Massive Entertainment – 20 Years of Ground Control](https://www.massive.se/blog/games-technology/20-years-of-ground-control/) – development history, Walfisz and Strandh quotes ("It was one of the first games, if not the first…" says Ola Strandh), innovation context
 [^ref-7]: [CNN/IDG Review](https://www.cnn.com/2000/TECH/computing/06/21/ground.control.idg/index.html) – Brian Wright review quotes, interface praise, graphics assessment
 [^ref-8]: [Ground Control Wiki](https://groundcontrol.fandom.com/wiki/Ground_Control_Wiki) – series overview, game versions
-[^ref-9]: [PCGamingWiki – Ground Control](https://www.pcgamingwiki.com/wiki/Ground_Control) – technical specifications, engine, system requirements, storage, SecuROM (retail), default resolutions, LAN play and the community NuWON master server
+[^ref-9]: [PCGamingWiki – Ground Control](https://www.pcgamingwiki.com/wiki/Ground_Control) – technical specifications, Direct3D 7 API, system requirements, storage, SecuROM (retail), default resolutions, LAN play and the community NuWON master server
 [^ref-10]: [Steam – Ground Control Anthology](https://store.steampowered.com/app/254820/Ground_Control_Anthology/) – user reviews, game description, technical requirements
 [^ref-11]: [Amazon – Ground Control](https://www.amazon.com/Ground-Control-pc/dp/B00004KD64) – product description, story elements, platform info
 [^ref-12]: [Behind The Voice Actors](https://www.behindthevoiceactors.com/video-games/Ground-Control/) – release date, character/actor information, voice director
 [^ref-13]: [IMDB – Ground Control Full Credits](https://www.imdb.com/title/tt0416787/fullcredits/) – voice cast, production credits
 [^ref-14]: [Wikipedia – Ground Control (Gameplay)](https://en.wikipedia.org/wiki/Ground_Control_(video_game)#Gameplay) – full camera control from any angle; high ground as tactical vantage point
-[^ref-15]: [CNET Download](https://download.cnet.com/ground-control-1-0-0-7-to-1-0-0-8-patch/3000-2121_4-10236478.html) – patch notes, version information
+[^ref-15]: [CNET Download – Ground Control 1.0.0.7 to 1.0.0.8 patch (Wayback, 2024)](https://web.archive.org/web/20241103080350/https://download.cnet.com/ground-control-1-0-0-7-to-1-0-0-8-patch/3000-2121_4-10236478.html) – patch description: "mostly minor fixes, such as configuration issues, map description changes, improved joystick support, and more"
 [^ref-16]: [Rock Paper Shotgun – Massive Interview](https://www.rockpapershotgun.com/massive-on-ground-control-and-world-in-conflict) – Walfisz interview, development insights, commercial performance
 [^ref-17]: [Bjoreman Review](https://www.bjoreman.com/old/games/gc.htm) – dropship mechanics, squad system, gameplay details
 [^ref-19]: [GameFAQs Walkthrough](https://gamefaqs.gamespot.com/pc/914166-ground-control/faqs/16750) – gameplay mechanics, terrain importance
@@ -283,20 +283,20 @@ In 2009, Rebellion acquired the Ground Control intellectual property from Vivend
 [^ref-24]: [Metacritic – Ground Control](https://www.metacritic.com/game/ground-control/) – aggregate score, Computer Games Magazine quote
 [^ref-25]: [BAFTA Awards](https://www.bafta.org/awards/interactive/games-pc/) – BAFTA nomination
 [^ref-27]: [MobyGames – Ground Control](https://www.mobygames.com/game/1714/ground-control/) – ratings, trivia, publishers, free release info
-[^ref-28]: [IMDB – Ground Control (2000 Video Game)](https://www.imdb.com/title/tt0416787/) – 6.9/10 from 38 votes (checked October 29, 2026)
+[^ref-28]: [IMDB – Ground Control (2000 Video Game)](https://www.imdb.com/title/tt0416787/) – 6.9/10 from 38 votes
 [^ref-29]: [GOG – Ground Control Anthology](https://www.gog.com/en/game/ground_control_expansion) – user rating, game description
 [^ref-31]: [Massive Entertainment – Project Page](https://www.massive.se/project/ground-control/) – studio culture quote
 [^ref-35]: [GameSpot – Dark Conspiracy Q&A](https://www.gamespot.com/articles/ground-control-dark-conspiracy-qanda/1100-2628134/) – expansion development, Tom Smith interview
 [^ref-36]: [GOG Database](https://www.gogdb.org/product/1207658776) – GOG version info, pricing
 [^ref-37]: [ModDB – Windows 10 Crash Fix](https://www.moddb.com/mods/ground-control-windows-10-crash-fix/downloads/patch25) – compatibility patch
 [^ref-40]: [MobyGames – Anthology](https://www.mobygames.com/game/13395/ground-control-anthology/) – bundle contents
-[^ref-41]: [GameFAQs – Dark Conspiracy](https://gamefaqs.gamespot.com/pc/371478-ground-control-dark-conspiracy) – release date, developer
-[^ref-42]: [MobyGames – Dark Conspiracy](https://www.mobygames.com/game/11173/ground-control-dark-conspiracy/) – expansion description, Phoenix Mercenaries
+[^ref-41]: [GameFAQs – Dark Conspiracy](https://gamefaqs.gamespot.com/pc/371478-ground-control-dark-conspiracy) – 15 new missions across 3 planets
+[^ref-42]: [MobyGames – Dark Conspiracy](https://www.mobygames.com/game/11173/ground-control-dark-conspiracy/) – release date (December 2000), expansion description, Phoenix Mercenaries
 [^ref-43]: [Metacritic – Dark Conspiracy](https://www.metacritic.com/game/ground-control-dark-conspiracy/) – review quotes, pricing
 [^ref-44]: [IGN – Ground Control II Review](https://www.ign.com/articles/2004/06/16/ground-control-ii-operation-exodus-review) – sequel details, timeline
 [^ref-45]: [Wikipedia – Ground Control II](https://en.wikipedia.org/wiki/Ground_Control_II:_Operation_Exodus) – Metacritic score, release dates
-[^ref-46]: [ModDB – Ground Control Mods](https://www.moddb.com/games/ground-control/mods) – mod listings, community projects
-[^ref-47]: [ModDB – The Aftermath](https://www.moddb.com/mods/ground-control-the-aftermath) – mod description, 18-mission campaign, November 2025 re-release
+[^ref-46]: [ModDB – Ground Control Mods](https://www.moddb.com/games/ground-control/mods) – mod listings, community projects, engine listed as Custom
+[^ref-47]: [ModDB – The Aftermath](https://www.moddb.com/mods/ground-control-the-aftermath) – mod description, 18-mission campaign, 1.0.1.2 file of October 16, 2026
 [^ref-48]: [Sierra Chest – Dark Conspiracy Manual](https://sierrachest.com/gfx/games/GC_DC/box/DarkConspiracyManual.pdf) – expansion documentation
 [^ref-49]: [Ubisoft News](https://news.ubisoft.com/en-us/article/4jSe6ey6u1ebgY94kVk7Az/the-division-massive-turns-20-the-permanent-quest-for-new-heights) – Massive founded 1997, joined Ubisoft 2008, later led The Division
 [^ref-50]: [Game Developer – Rebellion Acquires Vivendi Licenses](https://www.gamedeveloper.com/game-platforms/rebellion-acquires-vivendi-licenses-considers-new-franchise-titles) – IP acquisition, Kingsley quote
