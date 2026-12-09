@@ -5,11 +5,11 @@ birth_year: 1953
 death_year: null
 notable_games: ["Mystery House", "King's Quest", "Phantasmagoria"]
 companies: ["On-Line Systems", "Sierra On-Line", "Cygnus Entertainment"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-09"
 ---
 # Roberta Williams
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -50,7 +50,7 @@ In 1993 the Williamses moved Sierra's headquarters from Oakhurst to Bellevue, Wa
 
 Ars Technica reported in 2006 that she "in 1999 left Sierra On-Line to pursue some real-life adventures in travel."[^ref-22] During the COVID-19 pandemic she wrote a historical novel set in mid-1800s Ireland, *Farewell to Tara*, which she self-published in 2021.[^ref-27][^ref-25][^ref-26]
 
-She dates the idea for a new game to January or February 2021, when Ken "needed a new project" after finishing his book.[^ref-7] On June 1, 2021, a press release on the game's website announced that Ken and Roberta Williams would release a new, "Sierra flavored" game, "preliminarily titled The Secret".[^ref-20] In March 2022 the project, "previously referred to as The Secret," was revealed as a 3D remake of Colossal Cave Adventure.[^ref-37] Cygnus Entertainment released it as *Colossal Cave*, its first title, on January 19, 2023, with Roberta credited as creative director; Ars Technica called it their "first video game in 25 years."[^ref-38][^ref-15][^ref-27] It reached Xbox One and Series X|S on August 1, 2023, and Android on June 7, 2024.[^ref-49][^ref-50]
+She dates the idea for a new game to January or February 2021, when Ken "needed a new project" after finishing his book.[^ref-7] On June 1, 2021, a press release on the game's website announced that Ken and Roberta Williams would release a new, "Sierra flavored" game, "preliminarily titled The Secret".[^ref-20] In March 2022 the project, "previously referred to as The Secret," was revealed as a 3D remake of Colossal Cave Adventure.[^ref-37] Cygnus Entertainment released it as *Colossal Cave*, its first title, on January 19, 2023, with Roberta credited as creative director; Ars Technica called it their "first video game in 25 years."[^ref-38][^ref-53][^ref-15][^ref-27] It reached Xbox One and Series X|S on August 1, 2023, and Android on June 7, 2024.[^ref-49][^ref-50]
 
 Williams was careful to clarify her role: "I'm not the designer, and this is not an original game. I call myself the transmuter. I am taking an old historical adventure game, arguably the first adventure computer game in existence, and bringing it into the modern era."[^ref-7] Of the renewed attention, she said: "I have been appreciative, humbled, honored, and kind of sorry that I haven't been as responsive for too long."[^ref-7]
 
@@ -78,9 +78,9 @@ Ken Williams, in a January 2021 Wired interview, described her as "a perfectioni
 
 Roberta Williams is credited with pioneering the graphic adventure genre; HistoryLink calls Mystery House "the first graphic adventure game ever created."[^ref-4] Ars Technica described her in 2006 as "one of the more iconic figures in adventure gaming."[^ref-22] According to AIGA Eye on Design, the King's Quest series had sold 7 million copies by 1997;[^ref-13] Andy Bellatti's 1997 interview introduction likewise says it "has sold over 7 million copies worldwide."[^ref-6]
 
-In 2014 she and Ken received the inaugural Industry Icon Award at The Game Awards, held in Las Vegas on December 5, 2014.[^ref-1][^ref-24] In 2020 the organizers of the 20th Game Developers Choice Awards chose her for the Pioneer Award, "which recognizes breakthrough tech and game design milestones."[^ref-23]
+In 2014 she and Ken received an Industry Icon Award at the first Game Awards ceremony, held in Las Vegas on December 5, 2014.[^ref-1][^ref-24] In 2020 the organizers of the 20th Game Developers Choice Awards chose her for the Pioneer Award, "which recognizes breakthrough tech and game design milestones."[^ref-23]
 
-A feature documentary, *Legends of Adventure: The Story of Sierra On-Line*, centres on Ken and Roberta Williams; its July 2024 crowdfunding press release lists her among those telling the story, and its executive producer said in July 2026 that a nearly completed two-hour cut was in hand. See [[Sierra Documentary - Legends of Adventure]].[^ref-46][^ref-47]
+A feature documentary, *Legends of Adventure: The Story of Sierra On-Line*, centres on Ken and Roberta Williams; its July 2024 crowdfunding press release describes it as told by "the people who created iconic adventure games like King's Quest and Phantasmagoria", and its executive producer said in July 2026 that a nearly completed two-hour cut was in hand. See [[Sierra Documentary - Legends of Adventure]].[^ref-46][^ref-47]
 
 In a January 2026 Game Informer feature by Mike Drucker, she is quoted on her aims for King's Quest ("I wanted to be entertaining. I wanted to sell well.") and on legacy ("I want to keep people playing our games, even if they're old."). The article states that, with Sierra sold and repackaged over the years, she and Ken lost the rights to games such as King's Quest and Mystery House. She told Drucker that she and Ken had been "talking about maybe redoing Mixed-Up Mother Goose," and the article describes them as considering bringing it back, or a spiritual successor, for a new generation.[^ref-48]
 
@@ -159,10 +159,11 @@ Roles follow her MobyGames credits.[^ref-15]
 [^ref-43]: [The Digital Antiquarian – The End of Sierra as We Knew It, Part 1: The Acquisition](https://www.filfre.net/2025/04/the-end-of-sierra-as-we-knew-it-part-1-the-acquisition/) — quotes the CUC announcement: "The transaction is valued at approximately $1.06 billion"
 [^ref-44]: [Creative Computing Vol. 11 No. 12, December 1985 (Internet Archive scan), Sierra advertisement](https://archive.org/details/creativecomputing-1985-12/page/n12/mode/1up) — "NEW! The Black Cauldron … Developed with Walt Disney Personal Computer Software Staff. For IBM PC/PCjr, $39.95"; page image checked
 [^ref-45]: [MobyGames – The Black Cauldron](https://www.mobygames.com/game/194/the-black-cauldron/) — DOS and PC booter first release 1986
-[^ref-46]: [Game Developer / Games Press – Legends of Adventure Now Live on BackerKit (July 9, 2024)](https://www.gamedeveloper.com/press-release/legends-of-adventure-now-live-on-backerkit) — "Sitting down to share their side of the story about Sierra On-Line include Roberta Williams"
+[^ref-46]: [Games Press – Legends of Adventure Now Live on BackerKit (July 9, 2024)](https://www.gamespress.com/Legends-of-Adventure-Now-Live-on-BackerKit) — Sierra On-Line documentary "as told by the people who created iconic adventure games like King's Quest and Phantasmagoria"
 [^ref-47]: [Will Perkins on Bluesky (July 9, 2026)](https://bsky.app/profile/williamhperkins.bsky.social/post/3mq7qauk6gs2i) — "now we have a nearly completed two hour cut of the documentary in hand"; profile: "EP @gamelegendsdoc"
 [^ref-48]: [Game Informer – Roberta Quest](https://gameinformer.com/feature/2026/01/01/roberta-quest) — Mike Drucker, January 1, 2026: "I wanted to be entertaining. I wanted to sell well."; "I want to keep people playing our games, even if they're old."; Drucker: "Roberta and Ken lost the rights to games like King's Quest or her original hit, Mystery House"; Williams: "Ken and I were talking about maybe redoing Mixed-Up Mother Goose."; Drucker: "They're considering bringing it back – or a spiritual successor – for a new generation."
 [^ref-49]: [PR Newswire – Journey Through the History of Gaming: The Legendary Colossal Cave Adventure Now Reborn on Xbox](https://prnewswire.com/news-releases/journey-through-the-history-of-gaming-the-legendary-colossal-cave-adventure-now-reborn-on-xbox-301889667.html) — Seattle, August 1, 2023: "the launch of the legendary Colossal Cave game on Xbox One and Series X|S"
 [^ref-50]: [PR Newswire – Legends Reborn: Roberta Williams Reimagines the First Adventure Game in Colossal Cave 3D. Out now for Android!](https://prnewswire.com/news-releases/legends-reborn-roberta-williams-reimagines-the-first-adventure-game-in-colossal-cave-3d-out-now-for-android-302167866.html) — Seattle, June 10, 2024: "Release date: June 7, 2024"
 [^ref-51]: [MobyGames – Hi-Res Adventure #0: Mission Asteroid credits, Apple II](https://www.mobygames.com/game/15282/hi-res-adventure-0-mission-asteroid/credits/apple2/) — "By Ken Williams, Roberta Williams"
 [^ref-52]: [MobyGames – King's Quest: Mask of Eternity credits, Windows](https://www.mobygames.com/game/136/kings-quest-mask-of-eternity/credits/windows/) — "Design Mark Seibert, Roberta Williams"; "Writing / Dialogue / Story Roberta Williams"; "Documentation Mark Seibert, Cheryl Sweeney, Roberta Williams"; Producer and Director: Mark Seibert
+[^ref-53]: [PlayStation.Blog – Q&A with Roberta & Ken Williams, developers of reimagined Colossal Cave, out now (January 19, 2023)](https://blog.playstation.com/2023/01/19/qa-with-roberta-ken-williams-developers-of-reimagined-colossal-cave-out-today/) — release-day interview
