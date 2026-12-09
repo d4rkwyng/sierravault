@@ -10,7 +10,7 @@ series: Space Quest
 engine: SCI0
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Space Quest III: The Pirates of Pestulon is a 1989 graphic adventure
   game developed and published by Sierra On-Line, the first Space Quest game built
   on the SCI engine.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, sci, sierra, space-quest, two-guys]
 ---
 # Space Quest III: The Pirates of Pestulon
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 Space Quest III: The Pirates of Pestulon is a graphic adventure game developed and published by [[Sierra On-Line]], released on March 24, 1989 for MS-DOS, with the Atari ST port coming out in April, the Amiga version in October, and the Macintosh version in 1991[^ref-2][^ref-5].
@@ -83,14 +83,14 @@ Space Quest III took first place in the Best Fantasy Role Playing/Adventure Prog
 
 Compute! praised the game's graphics and sound card audio, calling it "the best-looking game in the series" that "sounds as good as it looks, thanks to a 30-minute musical score"[^ref-32]. STart also praised the ST version's graphics and sound, while warning that Space Quest III was "essentially a text adventure" with syntax guessing and frequent saved game reloading, but described it as "playable and not-too-difficult" and suitable for those new to adventure games[^ref-33].
 
-Computer Gaming World's Chris Lombardi gave the game a positive review, noting the "marked improvement over its predecessors in most aspects" with "EGA graphics on the IBM are some of the best from Sierra to date"[^ref-30]. In 1989, CGW gave it a Special Award for Achievement in Sound—the first time the magazine gave an award specifically for sound in a computer game[^ref-31]. Game Player's PC Strategy Guide awarded Space Quest III their 1989 "Best PC Adventure Role-Playing Game" and "Best PC EGA Graphics" awards, with the latter presented to Mark Crowe[^ref-1].
+Computer Gaming World's Chris Lombardi gave the game a positive review, noting the "marked improvement over its predecessors in most aspects" with "EGA graphics on the IBM are some of the best from Sierra to date"[^ref-30]. Lombardi's one complaint was length: "the game time for this adventure seemed about half that of the others"[^ref-30]. Space Quest III was one of CGW's 1989 Adventure Game of the Year nominees[^ref-31], and the magazine gave it a Special Award for Achievement in Sound—the first time the magazine gave an award specifically for sound in a computer game[^ref-31]. Game Player's PC Strategy Guide awarded Space Quest III their 1989 "Best PC Adventure Role-Playing Game" and "Best PC EGA Graphics" awards, with the latter presented to Mark Crowe[^ref-1].
 
 Reviewing the Amiga version, John Scott of Games International called the program "BRILLIANT! The graphics are super" and thought the musical soundtrack was "the best I have yet encountered in any computer game"[^ref-37]. He noted the streak of humor running through the game, saying "Sometimes it's warped, sometimes it's cruel, but it's always funny," awarding it 9 for both Game Play and Graphics[^ref-37].
 
 ### Modern Assessment
 - **MobyGames:** 7.9 combined MobyScore; critics 81% (26), players 4.0/5 (133)[^ref-5]
 - **GOG:** 4.3/5 (collection)[^ref-6]
-- **Steam:** Very Positive, 85% of 337 reviews (collection)[^ref-9]
+- **Steam:** Very Positive, 85% of 336 reviews (collection)[^ref-9]
 - **GameFAQs:** rated "Great" (71 ratings)[^ref-27]
 - **HowLongToBeat:** about 3 hours main story[^ref-8]
 
@@ -233,7 +233,7 @@ This game has been included in the following collections:
 [^ref-3]: [Sierra Chest – Space Quest III](https://www.sierrachest.com/index.php?a=games&id=11&title=space-quest-3&fld=general) – Sierra history, collections, platforms
 [^ref-4]: [SpaceQuest.net – Space Quest 3 Game Information](https://spacequest.net/sq3/gameinfo.php) – release details, original packaging, awards
 [^ref-5]: [MobyGames – Space Quest III](https://www.mobygames.com/game/142/space-quest-iii-the-pirates-of-pestulon/) – developer, publisher, platforms, credits, ratings
-[^ref-6]: [GOG – Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – purchase, user reviews; 4.3 average from 578 ratings as of November 11, 2026
+[^ref-6]: [GOG – Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – purchase, user reviews; 4.3 average from 578 ratings
 [^ref-8]: [HowLongToBeat – Space Quest III](https://howlongtobeat.com/game/8865) – completion times
 [^ref-9]: [Steam – Space Quest Collection](https://store.steampowered.com/app/10110) – purchase, user reviews
 [^ref-11]: [PCGamingWiki – Space Quest III](https://www.pcgamingwiki.com/wiki/Space_Quest_III%3A_The_Pirates_of_Pestulon) – technical specs, fixes
@@ -257,7 +257,7 @@ This game has been included in the following collections:
 [^ref-34]: [Computer Gaming World – November 1996 (Issue 148)](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Best Ways To Die in A PC Game" list: #2 Space Quest III, "body parts moving down a conveyor belt to be sold at the local butcher shop"
 [^ref-35]: [SEC Filing – Sierra On-Line 10-K (March 1996)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "Space Quest... sold more than 1.2 million copies in this series"
 [^ref-36]: [Dragon Magazine – September 1989 (Issue 149)](https://archive.org/download/dragon-magazine/Dragon%20Magazine%20%23149%5Bocr%5D_djvu.txt) – Lesser family review, PC/MS-DOS version $59.95: "animation and graphics for this game are incredible", "This game is a lot of fun, and we recommend it to adventure game enthusiasts"
-[^ref-37]: [Games International #14 (April 1990)](https://archive.org/details/GamesInternational) – John Scott review of the Amiga version, p. 46 (issue dated April 1990, though the archive file is named GI_14_May_1990): "This program is BRILLIANT! The graphics are super", "musical soundtrack that is the best I have yet encountered in any computer game", "Sometimes it's warped, sometimes it's cruel, but it's always funny", GAME PLAY: 9, GRAPHICS: 9
+[^ref-37]: [Games International #14 (April 1990)](https://archive.org/details/GamesInternational) – John Scott review of the Amiga version, pp. 46-47 (issue dated April 1990, though the archive file is named GI_14_May_1990): "This program is BRILLIANT! The graphics are super", "musical soundtrack that is the best I have yet encountered in any computer game", "Sometimes it's warped, sometimes it's cruel, but it's always funny", GAME PLAY: 9, GRAPHICS: 9
 [^ref-38]: [SpaceQuest.net – SQ3 Planets](https://spacequest.net/sq3/planets/) – Ortega (volcanic), Pestulon as Ortega's small moon hidden by Ortega's force field generator
 [^ref-39]: [SpaceQuest.net – SQ3 Spoofs and References](https://spacequest.net/sq3/spoofref/) – "OU812" case number, World o' Wonders postcards
 [^ref-40]: [SpaceQuest.net – SQ3 Demo](https://spacequest.net/sq3/demo/) – Astro Chicken standalone demo (Sierra BBS), 1988 Sierra Video Catalog promo with the Two Guys
