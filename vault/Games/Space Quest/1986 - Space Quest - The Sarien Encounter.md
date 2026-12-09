@@ -10,7 +10,7 @@ series: Space Quest
 engine: AGI
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-12-08'
+last_updated: '2026-12-09'
 description: 'Space Quest: Chapter I – The Sarien Encounter is a graphic adventure
   game developed and published by Sierra On-Line, released in October 1986 for MS-DOS,
   in which janitor Roger Wilco must stop the Sariens from using the stolen Star Generator.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, agi, sierra, space-quest, two-guys]
 ---
 # Space Quest: The Sarien Encounter
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 Space Quest: Chapter I – The Sarien Encounter is a graphic adventure game developed and published by [[Sierra On-Line]], released in October 1986 for MS-DOS with subsequent ports to Apple II, Apple IIgs, Amiga, Atari ST, and Macintosh[^ref-5][^ref-14].
@@ -148,7 +148,7 @@ Data mining has revealed several cut elements from the game[^ref-18]:
 - One early box printing ("that second box," per Scott Murphy) had the film put in backwards, mirroring the Sierra half-dome in the background. Murphy: "There are only a few thousand of them out there. Collectors items, maybe?"[^ref-23][^ref-30]
 - Mark Crowe said the "Two Guys" name was borrowed from "Two Guys from Italy," which he called an east coast pizza chain (Murphy remembered it as a local Italian restaurant chain)[^ref-30][^ref-22]
 - The store where Roger buys a droid is called Droids B Us, a parody of Toys 'R' Us. In versions 1.0X and 1.1a it was called Droids R Us; The Cutting Room Floor says it was changed in version 2.2 "to avoid possible litigation from Toys "R" Us," while the Sierra Fandom wiki says Toys 'R' Us sued[^ref-5][^ref-18]
-- Pressing the "Don't touch" button in the escape pod puts Roger inside another Sierra adventure game, King's Quest; the game cannot be continued from there and must be restarted or restored[^ref-5]
+- Pressing the "Don't press" button in the escape pod puts Roger inside another Sierra adventure game, King's Quest; the game cannot be continued from there and must be restarted or restored[^ref-5][^ref-23]
 - In version 1.0x, typing "ken" on the Arcada made Ken Williams walk on screen and complain the game was behind schedule. It was removed from later versions[^ref-5][^ref-18][^ref-23]
 - Typing "scott" in version 2.2 displays a personal message from Scott Murphy asking players to drop him a line at Sierra. Earlier versions show "Don't snivel!" instead[^ref-5][^ref-18][^ref-23]
 - Behind Droids B Us in Ulence Flats, typing "take leak" gives one of three joke messages, and a few buckazoids are stashed there (5 per SpaceQuest.net, which says they are missing in version 1.0X; one per the Space Quest FAQ)[^ref-26][^ref-23]

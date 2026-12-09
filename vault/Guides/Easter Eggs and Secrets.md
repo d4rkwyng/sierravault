@@ -1,11 +1,11 @@
 ---
 title: "Easter Eggs and Secrets"
 type: guide
-last_updated: '2026-11-13'
+last_updated: '2026-12-09'
 ---
 # Easter Eggs and Secrets: Sierra's Hidden Treasures
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 > "If you guys don't mind paying lawyers' fees, you can put whatever you want in your game."
 > — [[Ken Williams]] to the Two Guys from Andromeda[^ref-1]
@@ -141,7 +141,7 @@ Sierra developers frequently inserted themselves and their colleagues into games
 - **Sheriff Photo** - The photograph of the corrupt sheriff in [[1997 - Shivers Two - Harvest of Souls|Shivers Two]] is actually Al Lowe, though he doesn't voice the character[^ref-34]
 
 ### The Two Guys from Andromeda
-- **Death Replay** - In Space Quest I VGA, one death scene features the Two Guys popping up to announce an instant replay of Roger's particularly stupid moment[^ref-9]
+- **Death Replay** - In Space Quest I VGA, two death scenes feature the Two Guys popping up to announce an instant replay of Roger's particularly stupid moment[^ref-9][^ref-60]
 - **Promotional Video** - The real Two Guys star in an SQ3 segment of Sierra's 1988 Video Catalog VHS tape, battling their way through Sierra's offices[^ref-50]
 
 ---
@@ -324,3 +324,4 @@ Some easter eggs only appear on return visits:
 [^ref-55]: [Wikipedia – Space Quest III](https://en.wikipedia.org/wiki/Space_Quest_III:_The_Pirates_of_Pestulon) – "parody versions of Sierra's president, Ken Williams, and director of operations, Rick Cavin"
 
 [^ref-56]: [Sierra Wiki – Quest for Glory III: Wages of War](https://sierra.fandom.com/wiki/Quest_for_Glory_III%3A_Wages_of_War) – Sanford and Son "as merchants (i.e. junk dealers) in the Tarna marketplace"; Laurel and Hardy "as French Foreign Legion soldiers"
+[^ref-60]: [MobyGames – Space Quest I (1991) Trivia](https://www.mobygames.com/game/187/space-quest-i-roger-wilco-in-the-sarien-encounter/trivia/) – "two of the funnier deaths in the game feature a replay with commentary from the Two Guys"
