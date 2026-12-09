@@ -172,8 +172,7 @@ MobyGames notes that a Card Flick game was added to the 28 solitaire games, the 
 
 **Macintosh Version:**
 - **Release:** 1997[^ref-1]
-- **Minimum requirements:** Motorola 68040 processor, 8 MB RAM, 2x CD-ROM drive[^ref-1]
-- **ESRB rating:** Kids to Adults[^ref-1]
+- **Minimum requirements:** Motorola 68040 processor, 8 MB RAM, 2x CD-ROM drive[^ref-33]
 - **Archived download size:** 114 MB[^ref-11]
 
 **System Requirements (Hoyle Solitaire & More, 2013):**[^ref-13]
@@ -189,7 +188,7 @@ MobyGames notes that a Card Flick game was added to the 28 solitaire games, the 
 | - | June 1996 | Windows 3.x | Windows 16-bit version[^ref-1] |
 | - | Summer 1996 | Windows 95 CD, Windows 3.1 CD | Listed as "Available Now" at $14.95 in Sierra's *InterAction*[^ref-23] |
 | - | 1997 | Macintosh | Mac release[^ref-1] |
-| - | January 1998 | Windows | Budget re-release as *Hoyle Classic Solitaire*[^ref-1]; Internet Archive disc image titled "Hoyle Solitaire (Sierra On-Line) (1998)"[^ref-32], whose item ID gives January 19, 1998[^ref-31] |
+| - | January 1998 | Windows | Budget re-release as *Hoyle Classic Solitaire*[^ref-1]; Internet Archive disc image titled "Hoyle Solitaire (Sierra On-Line) (1998)"[^ref-32] |
 
 **Related Hoyle Solitaire Releases:**
 
@@ -264,7 +263,7 @@ The Hoyle series ran from 1989's *Volume 1* through Encore's 2013 *Hoyle Solitai
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not available on Steam or GOG as of November 2026
+- Not available on Steam or GOG
 
 **Download / Preservation**
 - [MyAbandonware – Hoyle Solitaire](https://www.myabandonware.com/game/hoyle-solitaire-3l6) — abandonware preservation download
@@ -357,5 +356,5 @@ The Hoyle series ran from 1989's *Volume 1* through Encore's 2013 *Hoyle Solitai
 [^ref-28]: [InterAction Magazine, Spring 1998 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Spring_1998_1998_Sierra_On-Line_US) – Hoyle Solitaire among Sierra's "current value Hoyle titles"
 [^ref-29]: [ScummVM – Compatibility 2.6.0: Hoyle Solitaire](https://www.scummvm.org/compatibility/2.6.0/sci:hoyle5solitaire/) – ScummVM ID hoyle5solitaire, support level "Excellent" ("Game has no known issues"), Windows
 [^ref-30]: [ScummVM – Compatibility 2026.4.0: Hoyle Solitaire](https://www.scummvm.org/compatibility/2026.4.0/sci:hoyle5solitaire/) – support level "Excellent" ("Game has no known issues"), Windows
-[^ref-31]: [Internet Archive – Hoyle Solitaire USA Rerelease](https://archive.org/details/hoyle-solitaire-usa-rerelease-19980119) – 1998 rerelease date (from the item ID)
 [^ref-32]: [Internet Archive – Hoyle Solitaire Sierra On-Line 1998](https://archive.org/details/Hoyle_Solitaire_Sierra_On-Line_1998) – 1998 version details, file size
+[^ref-33]: [MobyGames – Hoyle Solitaire: Tech Specs](https://www.mobygames.com/game/1232/hoyle-solitaire/specs/) – Macintosh: Motorola 68040, 8 MB RAM, CD-ROM, 2X drive
