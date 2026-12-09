@@ -110,7 +110,7 @@ The game was developed and published by Encore Software [^ref-1][^ref-2][^ref-11
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Initial | November 15, 2006 | PC | Release by Encore Software; date per GameFAQs[^ref-1] (Gamezebo review dated November 17, 2006[^ref-5]) |
+| Initial | November 15, 2006 | PC | Release by Encore Software; GameFAQs lists it as an online release on this date[^ref-1] (Gamezebo review dated November 17, 2006[^ref-5]) |
 | Australia (PAL) | Undated | PC | Mindscape retail release as "HOYLE Miami Solitaire"[^ref-3] |
 | UK | 2007 | PC | Greenstreet Software release as "Hoyle South Beach Solitaire"[^ref-12][^ref-23] |
 
@@ -141,7 +141,7 @@ Hoyle Miami Solitaire comes from the later, Encore-published stretch of a series
 **Purchase / Digital Stores**
 - [GameFools – Hoyle Miami Solitaire](https://www.gamefools.com/onlinegames/free/hoylemiamisolitaire.html) – full PC version with 60-minute trial; free online version
 
-**Download / Preservation**
+**Databases**
 - [MobyGames – Hoyle South Beach Solitaire](https://www.mobygames.com/game/61052/hoyle-south-beach-solitaire/)
 
 ## See Also
@@ -200,7 +200,7 @@ Hoyle Miami Solitaire comes from the later, Encore-published stretch of a series
 
 ## References
 
-[^ref-1]: [GameFAQs – Hoyle Miami Solitaire](https://gamefaqs.gamespot.com/pc/961448-hoyle-miami-solitaire) – release date (November 15, 2006), developer/publisher, EU alternate title, platform, franchise
+[^ref-1]: [GameFAQs – Hoyle Miami Solitaire: release data](https://gamefaqs.gamespot.com/pc/961448-hoyle-miami-solitaire/data) – US release November 15, 2006 (Online), developer/publisher, EU alternate title, platform, franchise
 [^ref-2]: [GameFAQs – Hoyle Franchise Page](https://gamefaqs.gamespot.com/games/franchise/43-hoyle) – developer, publisher, release year
 [^ref-3]: [The Gamesmen – PC Hoyle Miami Solitaire](https://www.gamesmen.com.au/pc-hoyle-miami-solitaire) – system requirements, features, pricing, publisher (Mindscape, PAL), product description
 [^ref-5]: [Gamezebo – Hoyle Miami Solitaire Review](https://www.gamezebo.com/reviews/hoyle-miami-solitaire-review/) – Joel Brodie review, 70/100; setting, host, modes, mansion, bonus games
