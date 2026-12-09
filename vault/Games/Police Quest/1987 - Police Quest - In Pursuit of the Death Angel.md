@@ -10,18 +10,18 @@ series: Police Quest
 engine: AGI
 protagonist: Sonny Bonds
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Police Quest: In Pursuit of the Death Angel is a 1987 police procedural
   adventure game by Jim Walls and Sierra On-Line.'
 tags: [1980s, adventure, agi, police-quest, sierra]
 ---
 # Police Quest: In Pursuit of the Death Angel
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
-Police Quest: In Pursuit of the Death Angel is a 1987 police procedural adventure game by Jim Walls and Sierra On-Line[^ref-15]. It was designed by Jim Walls, a retired California Highway Patrol officer[^ref-42], and, according to Wikipedia, is the most realistic of the games Sierra developed in the late 1980s[^ref-15]. The game follows Sonny Bonds, a patrol officer for the Lytton Police Department, as he investigates drug-related crimes that ultimately lead to confronting the notorious Death Angel[^ref-21][^ref-66].
+Police Quest: In Pursuit of the Death Angel is a 1987 police procedural adventure game by [[Jim Walls]] and Sierra On-Line[^ref-15]. It was designed by Jim Walls, a retired California Highway Patrol officer[^ref-42], and, according to Wikipedia, is the most realistic of the games Sierra developed in the late 1980s[^ref-15]. The game follows Sonny Bonds, a patrol officer for the Lytton Police Department, as he investigates drug-related crimes that ultimately lead to confronting the notorious Death Angel[^ref-21][^ref-66].
 
 What distinguished Police Quest from other Sierra adventures was its meticulous attention to real police procedures and protocols[^ref-22]. Sierra Chest sets it apart from the company's fantasy and science-fiction adventures through its aim at authentic realism[^ref-22], and Police Quest's style of play depends mainly on strict adherence to standard police policy and procedure[^ref-15]. The game's authenticity was so convincing that it was reportedly used as a training tool by real police[^ref-22][^ref-70].
 
@@ -40,7 +40,7 @@ What distinguished Police Quest from other Sierra adventures was its meticulous 
 
 The game places players in the role of Sonny Bonds, a patrol officer working the streets of fictional Lytton, California[^ref-27][^ref-42]. The narrative unfolds through realistic police scenarios, beginning with routine patrol duties including traffic stops, drunk driver arrests, and responding to various calls[^ref-15]. As Sonny progresses through his career, he becomes involved in investigating a drug trafficking operation that threatens the community.
 
-The central antagonist is Jessie Bains, a drug lord nicknamed "The Death Angel"[^ref-15][^ref-78], whose criminal network Sonny must dismantle through proper investigative procedures[^ref-21]. The story draws heavily from Jim Walls' real-world police experience, with many incidents based on actual situations he encountered during his time with the California Highway Patrol[^ref-42]. This authentic foundation gives the narrative a grounded realism rarely seen in adventure games of the era.
+The central antagonist is Jessie Bains, a drug lord nicknamed "The Death Angel"[^ref-15][^ref-78], whose criminal network Sonny must dismantle through proper investigative procedures[^ref-21]. The story draws heavily from Jim Walls' real-world police experience, with many incidents based on actual situations he encountered during his time with the California Highway Patrol[^ref-42].
 
 ## Gameplay
 
@@ -66,7 +66,7 @@ The game's difficulty stems from its strict adherence to real-world police proto
 
 ### Contemporary Reviews
 
-Police Quest received mixed but generally positive reviews from gaming publications, with critics praising its graphics while noting the unusual gameplay approach[^ref-1][^ref-68][^ref-69][^ref-9]. In Computer Gaming World (April 1988), Michael S. Chaut's review "Dusting the Death Angel" called some of the graphic sequences "the most terrific this reviewer has ever seen" and concluded that the game "comes highly recommended"[^ref-68]. The Games Machine (UK, March 1988) scored it 92% overall, writing that "Police Quest is a large adventure with more than one solution and should keep even hardened text-only-adventure-players amused and involved for quite some time"[^ref-1]. For the Atari ST version, ST Action (issue 4, August 1988) described the game as "meant to be a factual account of many true happenings" and found "the game's car-driving sequence is rather tricky to control but my advice is to persevere, it's worth it!"[^ref-78]
+Period reviews ranged from enthusiastic to lukewarm: Computer Gaming World recommended the game, The Games Machine scored it 92%, Macworld compared the Macintosh version to a routine TV cop show, and Antic found the manual of regulations that players must virtually memorize frustrating for new gamers[^ref-1][^ref-68][^ref-69][^ref-9]. In Computer Gaming World (April 1988), Michael S. Chaut's review "Dusting the Death Angel" called some of the graphic sequences "the most terrific this reviewer has ever seen" and concluded that the game "comes highly recommended"[^ref-68]. The Games Machine (UK, March 1988) scored it 92% overall, writing that "Police Quest is a large adventure with more than one solution and should keep even hardened text-only-adventure-players amused and involved for quite some time"[^ref-1]. For the Atari ST version, ST Action (issue 4, August 1988) described the game as "meant to be a factual account of many true happenings" and found "the game's car-driving sequence is rather tricky to control but my advice is to persevere, it's worth it!"[^ref-78]
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
@@ -75,15 +75,23 @@ Police Quest received mixed but generally positive reviews from gaming publicati
 | Macworld | Mixed | "Plays like a long version of a routine TV cop show" (Macintosh version 1.50)[^ref-69] |
 | ANTIC Magazine | Positive | Atari ST version; "a strong sense of actually becoming the cop on the beat"[^ref-9] |
 | ST Action (issue 4, August 1988) | No score | Atari ST version; "meant to be a factual account of many true happenings"[^ref-78] |
+| Lemon Amiga | 90% | Amiga version, per MobyGames[^ref-81] |
+| Génération 4 | 89% | Atari ST version, per MobyGames[^ref-81] |
+| CU Amiga | 88% | Amiga version, per MobyGames[^ref-81] |
+| Tilt | 75% | Atari ST version, per MobyGames[^ref-81] |
+| Computer and Video Games (CVG) | 70% | Atari ST version, per MobyGames[^ref-81] |
+| Commodore User | 69% | Amiga version, per MobyGames[^ref-81] |
+| Power Play | 60% | Atari ST version, per MobyGames[^ref-81] |
+| Amiga Format | 50% | Amiga version, per MobyGames[^ref-81] |
 
 ### Modern Assessment
 
-Modern retrospective reviews have been more critical of the game's rigid structure while acknowledging its historical significance. Alex Bevilacqua gave the 1992 remake 67% in 2022, noting that "Police Quest 1 was reported to have been used as a training tool for police officers, which can explain a lot of the rigidity. Unfortunately this hurts the overall play experience"[^ref-7]. Mark Goninon's 2019 review awarded 6/10, observing that "Contemporary reviews were positive about the game's graphics but were critical of the easy puzzles which revolved around following the police procedures manual"[^ref-10].
+Retrospective reviews are mixed. Mark Goninon's 2019 review at Choicest Games awarded the AGI original 6/10 but called it "one of the better Sierra AGI adventures to play if you've never played one before"[^ref-10]. Alex Bevilacqua gave the 1992 remake 67% in 2022, noting that "Police Quest 1 was reported to have been used as a training tool for police officers, which can explain a lot of the rigidity. Unfortunately this hurts the overall play experience"[^ref-7]. Goninon also wrote that "contemporary reviews were positive about the game's graphics but were critical of the easy puzzles which revolved around following the police procedures manual"[^ref-10].
 
 The game maintains strong user ratings on various platforms, with IMDb users rating the 1987 version 8.2/10 and the 1992 remake 7.7/10[^ref-26][^ref-28]. MobyGames lists an average critics score of 74%[^ref-21]. Betty Moffett's Adventure Classic Gaming review, first posted on 15 May 1998, rates the game 4 of 5 (Very Good)[^ref-20].
 
 **Aggregate Scores:**
-- **MobyGames:** Critics 74% (25 ratings); Players 3.7/5 (111 ratings); Moby Score 7.4[^ref-21]
+- **MobyGames:** Critics 74% (26 ratings); Players 3.7/5 (111 ratings); Moby Score 7.4[^ref-21]
 - **IMDb:** 8.2/10 user rating for the 1987 version[^ref-26]
 - **Adventure Classic Gaming:** 4 of 5 (Very Good), review by Betty Moffett, 1998[^ref-20]
 
@@ -103,11 +111,13 @@ The 1992 remake was produced after Jim Walls left Sierra, with Tammy Dargan and 
 
 ### Technical Achievements
 
-According to DOS Days, Police Quest was the first game Sierra released on the DOS platform without copy protection; the site quotes unnamed insiders at the time saying that "it would serve as a test for future Sierra releases"[^ref-12]. The game utilized Sierra's Adventure Game Interpreter (AGI) engine, which supported Tandy/PCjr, Hercules, CGA and EGA graphics, with audio for the PC speaker and Tandy/PCjr only[^ref-12], and included hidden easter eggs and secrets discovered by dedicated players[^ref-13][^ref-14]. The original version required minimal system resources, with support for 16-color EGA graphics and PC Speaker audio[^ref-12]. The original AGI release shipped on three 5.25" 360 KB and two 3.5" 720 KB floppy disks, with copies on both formats for convenience[^ref-12].
+According to DOS Days, Police Quest was the first game Sierra released on the DOS platform without copy protection; the site quotes unnamed insiders at the time saying that "it would serve as a test for future Sierra releases"[^ref-12]. The game utilized Sierra's Adventure Game Interpreter (AGI) engine, which supported Tandy/PCjr, Hercules, CGA and EGA graphics, with audio for the PC speaker and Tandy/PCjr only[^ref-12]. The original version required minimal system resources, with support for 16-color EGA graphics and PC Speaker audio[^ref-12]. The original AGI release shipped on three 5.25" 360 KB and two 3.5" 720 KB floppy disks, with copies on both formats for convenience[^ref-12].
 
-The 1992 remake showcased significant technical improvements, featuring 256-color VGA graphics and a point-and-click interface[^ref-56], built on the SCI1.1 engine[^ref-43]. This version demonstrated Sierra's evolution in adventure game technology while maintaining the core gameplay that made the original distinctive.
+The 1992 remake showcased significant technical improvements, featuring 256-color VGA graphics and a point-and-click interface[^ref-56], built on the SCI1.1 engine[^ref-43].
 
 ### Version History
+
+Sources disagree on the release month. Wikipedia gives November 1987[^ref-15], while MobyGames lists a December 1987 release[^ref-80] and GameFAQs gives "December 1987"[^ref-66].
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
@@ -123,22 +133,20 @@ The 1992 remake showcased significant technical improvements, featuring 256-colo
 
 ### Easter Eggs and Trivia
 
-- Designer [[Jim Walls]] was a retired California Highway Patrol officer who joined Sierra after a traumatic shooting incident forced him onto administrative leave[^ref-15]
-- The game was apparently used as a training tool by officers at the Allegan City Police Department in Michigan[^ref-10]
-- According to DOS Days, Police Quest was the first game Sierra released on the DOS platform without copy protection; insiders quoted by the site said at the time that "it would serve as a test for future Sierra releases"[^ref-12]
 - Many incidents in the game are based on real situations Jim Walls encountered during his 15-year law enforcement career[^ref-42]
 - In [[1988 - Police Quest II - The Vengeance|Police Quest II]], Larry Laffer from [[Leisure Suit Larry Series|Leisure Suit Larry]] makes a cameo appearance at the airport, just past the metal detector[^ref-67]
 - In the [[1992 - Police Quest - In Pursuit of the Death Angel VGA|VGA remake]], Sonny's undercover "pimp suit" was renamed a "leisure suit", a nod to Sierra's Leisure Suit Larry[^ref-29]
 - In [[1988 - Police Quest II - The Vengeance|Police Quest II]], Jim Walls appears in the opening as a man wanted "for excessive verbosity", and at the firing range he shouts "FORGIVE ME FOR SHOUTING-" if you shoot without ear protection[^ref-67]
-- Ken Williams met Jim Walls in 1985; after Walls retired from the CHP, Williams asked him to "write a short story" about his experiences, which became Police Quest's plot[^ref-15]
 - The game's strict procedural requirements were so authentic that failing to follow proper protocol (like securing your weapon before entering the jail) could result in immediate death when prisoners attempt to disarm you[^ref-15]
-- The driving sequences use an overhead map view and are notoriously difficult—"a crash is an instant Game Over"[^ref-3]
+- In the AGI version, when the feathers of the chicken on the desk fall to the floor and the player types "pick up feather", the reply is "Do that in King's Quest III"; the Astro Chicken tune from Space Quest III, 4 and 5 plays when the chicken is in Dooley's office[^ref-21]
+- Typing certain words into the crime computer gives amusing results; MobyGames lists the programmers' names Al Lowe, Ken Williams and Jim Walls as entries that work[^ref-21]
+- A newspaper in the briefing room carries an article about the town of Daventry under siege by a three-headed dragon, a reference to King's Quest III[^ref-21]
+- The Easter Egg Archive says that typing "Get Naked" while in the police uniform works only in the old 16-color AGI version of Police Quest I[^ref-13][^ref-14]
 - Sierra's own InterAction magazine, promoting the 1992 VGA re-release, said the game "safely demonstrates to rookies the consequences of failing to observe proper procedures"[^ref-70]
-- The game manual, titled the "Lytton Police Department Policeman's Indoctrination Guide"[^ref-12], must be "virtually memorized" to progress[^ref-9]
 
 ## Legacy
 
-Police Quest's impact extends far beyond entertainment, with the game reportedly being used as an actual police training tool[^ref-22][^ref-70]. Sierra's house magazine InterAction, in a Winter 1992 article promoting the VGA re-release (credited by Wikipedia to Rich DeBaun[^ref-15]), wrote that the game "has proven to be a practical, effective training tool officers enjoy using. It safely demonstrates to rookies the consequences of failing to observe proper procedures"[^ref-70]. Choicest Games reports that it was apparently used by officers at the Allegan City Police Department in Michigan[^ref-10]. Jimmy Maher of The Digital Antiquarian wrote that Walls "devised the most pedantic adventure game of all time, one which played like an interactive adaptation of a police-academy procedure manual — so much so, in fact, that a number of police academies around the country would soon claim to be employing it as a training tool"[^ref-6]. In October 2022, digital archivist Jason Scott uploaded the game's source code to GitHub as a preservation effort[^ref-15].
+Police Quest's impact extends far beyond entertainment, with the game reportedly being used as an actual police training tool[^ref-22][^ref-70]. PC Gamer's Richard Cobbett likewise describes it as "supposedly used by others as a training tool"[^ref-82]. Sierra's house magazine InterAction, in a Winter 1992 article promoting the VGA re-release (credited by Wikipedia to Rich DeBaun[^ref-15]), wrote that the game "has proven to be a practical, effective training tool officers enjoy using. It safely demonstrates to rookies the consequences of failing to observe proper procedures"[^ref-70]. Choicest Games reports that it was apparently used by officers at the Allegan City Police Department in Michigan[^ref-10]. Jimmy Maher of The Digital Antiquarian wrote that Walls "devised the most pedantic adventure game of all time, one which played like an interactive adaptation of a police-academy procedure manual — so much so, in fact, that a number of police academies around the country would soon claim to be employing it as a training tool"[^ref-6]. In October 2022, digital archivist Jason Scott uploaded the game's source code to GitHub as a preservation effort[^ref-15].
 
 As one modern reviewer observed, "Police Quest represents an interesting experiment in changing what adventure games were all about"[^ref-52]. The first four Police Quest games totaled 850,000 sales by late 1995, and according to Sierra, combined sales of the entire Police Quest series (including SWAT) surpassed 1.2 million units by the end of March 1996[^ref-15]. The success led to multiple sequels and established a franchise that would continue throughout the 1990s, though later entries moved away from Walls' authentic approach when he left Sierra after Police Quest III[^ref-6][^ref-17].
 
@@ -166,6 +174,7 @@ The game has been included in several compilations, some of which also carry the
 
 ## See Also
 
+- Next: [[1988 - Police Quest II - The Vengeance|Police Quest II: The Vengeance]]
 - [[1988 - Police Quest II - The Vengeance]]
 - [[1991 - Police Quest III - The Kindred]]
 - [[1992 - Police Quest - In Pursuit of the Death Angel VGA]]
@@ -188,13 +197,13 @@ The game has been included in several compilations, some of which also carry the
 [^ref-17]: [Adventure Gamer Blog – Police Quest Open Season](https://advgamer.blogspot.com/2024/10/game-149-police-quest-open-season.html) — Series direction after Walls
 [^ref-18]: [GameFAQs – Police Quest Walkthrough by _BDaly_](https://gamefaqs.gamespot.com/pc/564585-police-quest-in-pursuit-of-the-death-angel/faqs/19345) — Walkthrough covering both the original typed-command game and the 1992 VGA remake
 [^ref-20]: [Adventure Classic Gaming – Police Quest](http://www.adventureclassicgaming.com/index.php/site/reviews/67/) — Review of the original and the VGA remake (Betty Moffett, first posted 15 May 1998): Overall 4 of 5 (Very Good); calls Jessie Bains "The Angel of Death"; Tammy Dargan "real life simulation" quote (source reads "out intention", sic)
-[^ref-21]: [MobyGames – Police Quest 1987](https://www.mobygames.com/game/146/police-quest-in-pursuit-of-the-death-angel/) — Death Angel antagonist, "rising tide of drugs" core plot; credits list Al Lowe under Programming; Critics 74% (25 ratings); Players 3.7/5 (111 ratings); Moby Score 7.4
+[^ref-21]: [MobyGames – Police Quest 1987](https://www.mobygames.com/game/146/police-quest-in-pursuit-of-the-death-angel/) — Death Angel antagonist, "rising tide of drugs" core plot; credits list Al Lowe under Programming; Critics 74% (26 ratings); Players 3.7/5 (111 ratings); Moby Score 7.4
 [^ref-22]: [Sierra Chest – Police Quest I: In Pursuit of the Death Angel](https://www.sierrachest.com/index.php?a=games&id=20&fld=general) — Authentic realism, used as a police training tool, indoctrination guide with police codes and procedures
 [^ref-24]: [GOG – Police Quest Collection](https://www.gog.com/en/game/police_quest_collection) — Digital collection availability; changelog (20 February 2026): "Switched emulation from DOSBox to ScummVM. Added Cloud Saves support."
 [^ref-25]: [Internet Archive – Police Quest Hint Book](https://archive.org/details/Police_Quest_1_Hint_Book) — 1992 VGA remake hint book ("© 1992 … Welcome to the new version")
-[^ref-26]: [IMDb – Police Quest: In Pursuit of the Death Angel (1987)](https://www.imdb.com/title/tt0289399/) — 8.2/10 user rating (123 votes, checked 2026-10-12)
+[^ref-26]: [IMDb – Police Quest: In Pursuit of the Death Angel (1987)](https://www.imdb.com/title/tt0289399/) — 8.2/10 user rating (126 votes)
 [^ref-27]: [Police Quest Fandom Wiki](https://policequest.fandom.com/wiki/Sonny_Bonds) — Sonny Bonds character, Lytton Police Department
-[^ref-28]: [IMDb – Police Quest: In Pursuit of the Death Angel (1992)](https://www.imdb.com/title/tt0289400/) — 7.7/10 user rating (48 votes, checked 2026-10-12)
+[^ref-28]: [IMDb – Police Quest: In Pursuit of the Death Angel (1992)](https://www.imdb.com/title/tt0289400/) — 7.7/10 user rating (48 votes)
 [^ref-29]: [Sierra Fandom Wiki – Police Quest VGA (SCI)](https://sierra.fandom.com/wiki/Police_Quest:_In_Pursuit_of_the_Death_Angel_(SCI)) — "Pimp suit" renamed "leisure suit" in VGA remake referencing Leisure Suit Larry; listed as "Police Quest 1 VGA" in the 2006 collection's Windows menu; 2006 DOSBox update lets owners of the AGI original add it
 [^ref-41]: [MobyGames – Police Quest VGA Reviews](https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/reviews/) — Tammy Dargan led VGA remake after Walls left Sierra; player reviews of the 1992 remake
 [^ref-42]: [Wikipedia – Jim Walls](https://en.wikipedia.org/wiki/Jim_Walls) — 15-year CHP career, real incident basis, "the fictional city of Lytton, California"
@@ -203,7 +212,7 @@ The game has been included in several compilations, some of which also carry the
 [^ref-56]: [MobyGames – Police Quest VGA Remake (1992)](https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/) — VGA graphics, point-and-click interface
 [^ref-62]: [Steam – Police Quest™ Collection](https://store.steampowered.com/app/494740/) — Digital availability (store page lists release date Sep 7, 1987)
 
-[^ref-66]: [GameFAQs – Police Quest Plot](https://gamefaqs.gamespot.com/pc/564585-police-quest-in-pursuit-of-the-death-angel) — Undercover infiltration of the "Death Angel" gang
+[^ref-66]: [GameFAQs – Police Quest Plot](https://gamefaqs.gamespot.com/pc/564585-police-quest-in-pursuit-of-the-death-angel) — Undercover infiltration of the "Death Angel" gang; "Release: December 1987"
 [^ref-67]: [TV Tropes – Police Quest II: The Vengeance](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/PoliceQuest2TheVengeance) — Larry Laffer airport cameo; Jim Walls wanted "for excessive verbosity"; "FORGIVE ME FOR SHOUTING-" firing-range gag 
 [^ref-68]: [Computer Gaming World #46 (April 1988) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_46) — p. 22, "Dusting the Death Angel" by Michael S. Chaut: graphics "the most terrific"; "comes highly recommended"
 [^ref-69]: [Macworld, March 1989 – Internet Archive](https://archive.org/details/MacWorld_8903_March_1989) — p. 183, Keith McCandless, "Animated Adventure Games": "plays like a long version of a routine TV cop show"
@@ -217,3 +226,6 @@ The game has been included in several compilations, some of which also carry the
 [^ref-77]: [Wikipedia – Retro Classics](https://en.wikipedia.org/wiki/Retro_Classics) — games table lists Police Quest: In Pursuit of the Death Angel as the Amiga version, added May 21, 2025
 [^ref-78]: [ST Action #4 (August 1988) – Internet Archive](https://archive.org/details/st-action-4-1988-08) — Atari ST review of Police Quest: "The local press have dubbed the mastermind behind this wave of crime as 'The Death Angel'"; "meant to be a factual account of many true happenings"; car-driving sequence "rather tricky to control"; no score given
 [^ref-79]: [GOG Database – Police Quest release notes](https://www.gogdb.org/product/1207661263/releasenotes) — Changelog (20 February 2026): "Switched emulation from DOSBox to ScummVM. Added Cloud Saves support."
+[^ref-80]: [MobyGames – Police Quest: In Pursuit of the Death Angel, Releases](https://www.mobygames.com/game/146/police-quest-in-pursuit-of-the-death-angel/releases/) — Lists a "Dec 1987 Release" published and developed by Sierra On-Line
+[^ref-81]: [MobyGames – Police Quest: In Pursuit of the Death Angel, Reviews](https://www.mobygames.com/game/146/police-quest-in-pursuit-of-the-death-angel/reviews/) — Critic list with platforms: Lemon Amiga (Amiga) 90%, Génération 4 (Atari ST) 89%, CU Amiga (Amiga) 88%, Tilt (Atari ST) 75%, CVG (Atari ST) 70%, Commodore User (Amiga) 69%, Power Play (Atari ST) 60%, Amiga Format (Amiga) 50%
+[^ref-82]: [PC Gamer – Crapshoot: Police Quest, which was horrifyingly used as a training tool by real cops](https://www.pcgamer.com/saturday-crapshoot-police-quest/) — Richard Cobbett, 28 March 2020: "supposedly used by others as a training tool"
