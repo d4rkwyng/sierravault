@@ -10,13 +10,14 @@ series: Hoyle
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-04'
+last_updated: '2026-12-09'
+aliases: ["1998 - Hoyle Classic Board Games"]
 description: Hoyle Classic Board Games is a 1997 Windows collection of ten traditional board games, plus two bonus card games, developed and published by Sierra On-Line under its Hoyle brand.
 tags: [1990s, hoyle, sierra, board-games]
 ---
 # Hoyle Classic Board Games
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -105,6 +106,7 @@ TechnoFILE's Jim Bray wrote that "They've actually done a pretty neat job with t
 |--------|-------|-------|
 | MyAbandonware | 4.4/5 | 19 votes[^ref-17] |
 | Amazon Customer Reviews | 2.8/5 | 2 ratings[^ref-11] |
+| Goodreads | 5.00/5 | 1 rating[^ref-37] |
 | RAWG | "Exceptional" | Based on 2 ratings; RAWG shows "Not rated yet" for an overall score[^ref-16] |
 
 Compatibility drives most modern comments. One Amazon reviewer wrote: "Unfortunately my computer won't run the cd, it's a 32bit and my computer is 64bit and they are not compatible"[^ref-11].
@@ -168,16 +170,12 @@ The game is not sold digitally. GOG lists it only on its Dreamlist[^ref-20]. MyA
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
 - [[1991 - Hoyle Official Book of Games - Volume 3]]
 - [[1991 - Hoyle Official Book of Games - Volume 4]] - the same game as [[1993 - Hoyle Classic Card Games]] (Hoyle 4, 1993). There was no separate 1991 Volume 4.
-- [[1992 - Hoyle Bridge]] - the same game as [[1996 - Hoyle Bridge]]; MobyGames lists Hoyle Bridge in 1996 only.
 - [[1993 - Hoyle Classic Card Games]]
-- [[1993 - Hoyle Official Book of Games - Volume 5]] - describes *Hoyle Solitaire* (1996), the same game as [[1996 - Hoyle Solitaire]]. The real Hoyle 5 is *Hoyle Classic Games* (1995).
 - [[1996 - Hoyle Blackjack]]
 - [[1996 - Hoyle Bridge]]
-- [[1996 - Hoyle Official Book of Games - Volume 5]] - describes *Hoyle Solitaire* (1996), the same game as [[1996 - Hoyle Solitaire]]. The real Hoyle 5 is *Hoyle Classic Games* (1995).
 - [[1996 - Hoyle Solitaire]]
 - [[1997 - Hoyle Classic Card Games]]
 - [[1997 - Hoyle Poker]]
-- [[1998 - Hoyle Classic Board Games]] (duplicate page for this same game)
 - [[1998 - Hoyle Battling Ships and War]]
 - [[1999 - Hoyle Backgammon and Cribbage]]
 - [[1999 - Hoyle Casino]]
@@ -246,3 +244,4 @@ The game is not sold digitally. GOG lists it only on its Dreamlist[^ref-20]. MyA
 [^ref-34]: [Internet Archive - Hoyle Classic Board Games (Sierra Originals)](https://archive.org/details/Hoyle_Classic_Board_Games_Sierra_Originals_1996) - Item title only; shows a Sierra Originals edition exists (the item's own "1996" label conflicts with 1997 elsewhere and is not used)
 [^ref-35]: [MobyGames - Hoyle Board Games releases](https://www.mobygames.com/game/977/hoyle-board-games/releases/) - Hoyle Board Games (1998): Windows 1998, Macintosh 1999-06
 [^ref-36]: [InterAction Magazine, Holiday 1998 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Holiday_1998_1998_Sierra_On-Line_US) - Hoyle Board Games "completely revamped, adding four new games to the ten existing classics"; Sierra Attractions "all-new versions of these game collections"
+[^ref-37]: [Goodreads](https://www.goodreads.com/book/show/22711256-hoyle-classic-board-games) - Listing "Hoyle Classic Board Games (PC / Windows) by Sierra"; 5.00 from 1 rating
