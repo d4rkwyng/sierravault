@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: SCI1.1
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Leisure Suit Larry 6: Shape Up or Slip Out! is the fifth game in Al Lowe''s
   comedic adult adventure series, despite its number. Released by Sierra On-Line in 1993,
   it sends Larry Laffer to the La Costa Lotta health spa; a 1994 CD-ROM edition added
@@ -19,7 +19,7 @@ tags: [1990s, adventure, al-lowe, leisure-suit-larry, sci, sierra]
 ---
 # Leisure Suit Larry 6: Shape Up or Slip Out!
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -86,7 +86,7 @@ The more negative reviews focused on the series' perceived stagnation. David Wil
 
 ### Aggregate Scores
 
-MobyGames lists a Moby Score of 7.7 from 108 votes[^ref-2].
+MobyGames lists a Moby Score of 7.7, with critics averaging 76% from 25 ratings and players 3.9 out of 5 from 108 ratings[^ref-2].
 
 ### Modern Assessment
 
@@ -162,7 +162,7 @@ Adventure Classic Gaming lists minimum requirements of MS-DOS 5.0 or Windows 3.1
 | Macintosh | January 1994 | Mac OS | Mac port[^ref-2] |
 | Windows (GOG, ScummVM) | January 17, 2013 | Windows | ScummVM-based release[^ref-11] |
 | macOS and Linux (ScummVM) | December 17, 2015 | macOS, Linux | ScummVM-based releases[^ref-11] |
-| Windows (Steam) | December 18, 2017 | Windows | Assemble Entertainment release including the VGA version, selectable through the Steam betas tab; delisted from the Steam store as of November 2026[^ref-89][^ref-11] |
+| Windows (Steam) | December 18, 2017 | Windows | Assemble Entertainment release including the VGA version, selectable through the Steam betas tab; since delisted from the Steam store[^ref-89][^ref-11] |
 
 **SCI Interpreter Versions:**[^ref-11]
 
@@ -171,7 +171,7 @@ Adventure Classic Gaming lists minimum requirements of MS-DOS 5.0 or Windows 3.1
 | VGA (floppy) | SCI1.1 | Original floppy release; fonts and menus like the older SCI0 games[^ref-8] |
 | SVGA CD | SCI2.1 | Enhanced CD-ROM with voice acting |
 
-**Cancelled Versions:** A design-document art plan, quoted by a reader in the comments on the Adventure Gamer blog, called for assets to be converted for 3DO as well as DOS/Windows/CD-ROM, but no 3DO version was released.[^ref-14]
+**Cancelled Versions:** A design-document art plan, quoted by a reader in the comments on the Adventure Gamer blog, called for assets to be converted for 3DO as well as DOS/Windows/CD-ROM, but MobyGames lists releases only for DOS, Windows and Macintosh.[^ref-14][^ref-90]
 
 ### Cut Content
 
@@ -202,7 +202,7 @@ The Sierra Chest lists Larry 6 in these compilations: Al Lowe's Abenteuerliche A
 
 **Purchase / Digital Stores**
 - [GOG – Leisure Suit Larry (Greatest Hits and Misses)](https://www.gog.com/en/game/leisure_suit_larry) – Includes both the VGA and SVGA versions of Larry 6[^ref-74][^ref-11]
-- [Steam – Leisure Suit Larry 6 - Shape Up Or Slip Out](https://store.steampowered.com/app/765910/) – Assemble Entertainment, released December 18, 2017; delisted from the Steam store as of November 2026[^ref-89]
+- [Steam – Leisure Suit Larry 6 - Shape Up Or Slip Out](https://store.steampowered.com/app/765910/) – Assemble Entertainment, released December 18, 2017; since delisted from the Steam store[^ref-89]
 
 **Download / Preservation**
 - [Archive.org](https://archive.org/details/Leisure_Suit_Larry_6_-_Manual) - Game manual and documentation[^ref-76]
@@ -235,14 +235,14 @@ The Sierra Chest lists Larry 6 in these compilations: Al Lowe's Abenteuerliche A
 [^ref-3]: https://advgamer.blogspot.com/2023/08/leisure-suit-larry-6-shape-up-or-slip.html - Quotes Al Lowe's game manual: design intentions ("a return to the original", "more babes") and his design philosophy of a roamable area with enough depth to challenge most players
 [^ref-5]: https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LeisureSuitLarry6ShapeUpOrSlipOut - Narrator opening quote; fifth installment (no Larry 4); Art the tram driver
 [^ref-6]: [Adventure Gamers – Walkthrough by Tom Hayes](https://web.archive.org/web/20250516053646/https://adventuregamers.com/walkthrough/full/leisure-suit-larry-6-shape-up-or-slip-out) - Walkthrough author assessment calling it "one of the very best Larry games"; introduction comparing the structure with the previous Larry game
-[^ref-7]: [Hardcore Gaming 101 – Leisure Suit Larry 6 (Wayback copy, 2025-01-15)](https://web.archive.org/web/20250115122656/http://www.hardcoregaming101.net/leisure-suit-larry-6-shape-up-or-slip-out/) - Retrospective review: eight women plus Shamara; Use/Pick Up split; SVGA version only on the CD release; first installment with voice acting, "most of which is quite excellent"; "definitely one of the better games in the series" (live page shows a maintenance notice)
+[^ref-7]: [Hardcore Gaming 101 – Leisure Suit Larry 6 (Wayback copy, 2025-01-15)](https://web.archive.org/web/20250115122656/http://www.hardcoregaming101.net/leisure-suit-larry-6-shape-up-or-slip-out/) - Retrospective review: eight women plus Shamara; Use/Pick Up split; SVGA version only on the CD release; first installment with voice acting, "most of which is quite excellent"; "definitely one of the better games in the series"
 [^ref-8]: https://en.wikipedia.org/wiki/Leisure_Suit_Larry_6:_Shape_Up_or_Slip_Out! - Wikipedia article: developer, gameplay, plot, CD version, reception (PC Gamer UK and White Wolf scores)
 [^ref-9]: https://allowe.com/games/larry/tips-manuals/larry-manuals.html - Al Lowe's official site: manuals page, on creating "The Girls of Larry 6" calendar after seeing Bil Skirvin's artwork
 [^ref-10]: https://www.sierrachest.com/index.php?a=games&id=28&fld=general - Sierra Chest: publisher; "fifth (yes, fifth, not sixth) installment"; no connection to Larry 5; original VGA floppy release date
 [^ref-11]: [PCGamingWiki – Leisure Suit Larry 6: Shape Up or Slip Out!](https://www.pcgamingwiki.com/wiki/Leisure_Suit_Larry_6:_Shape_Up_or_Slip_Out!) - Platforms and releases (incl. Windows 3.x); engines (VGA SCI1.1, SVGA SCI21); GOG package uses ScummVM for VGA and DOSBox for SVGA
 [^ref-14]: https://advgamer.blogspot.com/2023/12/leisure-suit-larry-6-shape-up-or-slip.html - Wine-name analysis (Cavaricchi Vuarnet as the sunglasses exception); reader comment quoting the design document's 3DO art plan
 [^ref-17]: https://mobygames.com/game/407/leisure-suit-larry-6-shape-up-or-slip-out/trivia/ - MobyGames trivia section detailing wine-based character names (lists "Cav" Vuarnet as Cabernet)
-[^ref-18]: https://advgamer.blogspot.com/2024/01/leisure-suit-larry-6-shape-up-or-slip.html - The Adventure Gamer: quotes "The Look" section of Al Lowe's design document; summarises contemporary reviews (Electronic Games 92% by Sara Slaymaker, Hyper 50% by David Wildgoose, PC Format 45% by Richard Longhurst, CGW by Allen Greenberg) and notes reviewers "either dug [the] game or couldn't stand it"
+[^ref-18]: https://advgamer.blogspot.com/2024/01/leisure-suit-larry-6-shape-up-or-slip.html - The Adventure Gamer: quotes "The Look" section of Al Lowe's design document; summarises contemporary reviews (Electronic Games 92% by Sara Slaymaker, Hyper 50% by David Wildgoose, PC Format 45% by Richard Longhurst, CGW by Allen Greenberg) and notes that reviewers either loved the game or couldn't stand it
 [^ref-20]: https://ign.com/articles/2003/05/28/leisure-suit-larry-6-shape-up-or-slip-out-walkthroughfaq-410268 - IGN FAQ explaining point-and-click mechanics
 [^ref-24]: https://gamerwalkthroughs.com/leisure-suit-larry-6/ - Four-day structure description
 [^ref-27]: https://adventureclassicgaming.com/index.php/site/reviews/153/ - Adventure Classic Gaming review: "cannot die" remark, hand-drawn backgrounds vs cartoonish characters, minimum system requirements
@@ -265,10 +265,11 @@ The Sierra Chest lists Larry 6 in these compilations: Al Lowe's Abenteuerliche A
 [^ref-76]: https://archive.org/details/Leisure_Suit_Larry_6_-_Manual - Internet Archive manual preservation
 [^ref-81]: [MobyGames – Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work](https://www.mobygames.com/game/408/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-w/) - description: "it is impossible to 'die' in Larry 5"
 [^ref-82]: [Hyper #3 (February 1994), p. 57 – "Leisure Suit Larry VI" by David Wildgoose](https://archive.org/details/hyper-003/page/56/mode/2up) - Internet Archive scan of the original review: "This is really desperate stuff"; overall 50%, "Larry was funny when he had some novelty value. Now he's just a sad old sexist pervert."
-[^ref-83]: [Computer Gaming World #116 (March 1994), p. 184 – "PC Research Hits List of Top-Selling Software", November 1993](https://archive.org/details/Computer_Gaming_World_Issue_116/page/n183/mode/2up) - Internet Archive scan, page image checked: PC Games (MS-DOS/Windows) rank 6, Leisure Suit Larry VI (Sierra On-Line, Inc.)
-[^ref-84]: [Computer Gaming World #117 (April 1994), p. 184 – "PC Research Hits List of Top-Selling Software", December 1993](https://archive.org/details/Computer_Gaming_World_Issue_117/page/n183/mode/2up) - Internet Archive scan, page image checked: rank 7, Leisure Suit Larry VI
-[^ref-85]: [Computer Gaming World #118 (May 1994), p. 184 – "PC Research Hits List of Top-Selling Software", January 1994](https://archive.org/details/Computer_Gaming_World_Issue_118/page/n183/mode/2up) - Internet Archive scan, page image checked: rank 6, Leisure Suit Larry VI
-[^ref-86]: [Computer Gaming World #119 (June 1994), p. 176 – "PC Research Hits List of Top-Selling Software", February 1994](https://archive.org/details/Computer_Gaming_World_Issue_119/page/n175/mode/2up) - Internet Archive scan, page image checked: rank 7, Leisure Suit Larry VI
-[^ref-87]: [Joystick #52 (September 1994), p. 109 – "Simple, mais tellement beau"](https://archive.org/details/joystick_052/page/n108/mode/2up) - Internet Archive scan of the original French review of the PC CD-ROM (SVGA) version; page image checked: score boxes TECHNIQUE 65 and INTERET 80
+[^ref-83]: [Computer Gaming World #116 (March 1994), p. 184 – "PC Research Hits List of Top-Selling Software", November 1993](https://archive.org/details/Computer_Gaming_World_Issue_116/page/n183/mode/2up) - Internet Archive scan: PC Games (MS-DOS/Windows) rank 6, Leisure Suit Larry VI (Sierra On-Line, Inc.)
+[^ref-84]: [Computer Gaming World #117 (April 1994), p. 184 – "PC Research Hits List of Top-Selling Software", December 1993](https://archive.org/details/Computer_Gaming_World_Issue_117/page/n183/mode/2up) - Internet Archive scan: rank 7, Leisure Suit Larry VI
+[^ref-85]: [Computer Gaming World #118 (May 1994), p. 184 – "PC Research Hits List of Top-Selling Software", January 1994](https://archive.org/details/Computer_Gaming_World_Issue_118/page/n183/mode/2up) - Internet Archive scan: rank 6, Leisure Suit Larry VI
+[^ref-86]: [Computer Gaming World #119 (June 1994), p. 176 – "PC Research Hits List of Top-Selling Software", February 1994](https://archive.org/details/Computer_Gaming_World_Issue_119/page/n175/mode/2up) - Internet Archive scan: rank 7, Leisure Suit Larry VI
+[^ref-87]: [Joystick #52 (September 1994), p. 109 – "Simple, mais tellement beau"](https://archive.org/details/joystick_052/page/n108/mode/2up) - Internet Archive scan of the original French review of the PC CD-ROM (SVGA) version; score boxes TECHNIQUE 65 and INTERET 80
 [^ref-88]: [Next Generation #9 (September 1995), pp. 99-100 – Macintosh ratings](https://archive.org/details/nextgen-issue-009/page/n100/mode/2up) - Internet Archive scan; page images checked: Leisure Suit Larry 6 rated three stars, "filled like a straining brassiere with dozens of the most ghastly come-ons"
 [^ref-89]: [Steam – Leisure Suit Larry 6 - Shape Up Or Slip Out (app 765910)](https://store.steampowered.com/app/765910/) - Store page: publisher Assemble Entertainment, released 18 Dec 2017; includes the VGA version via the betas tab; notice that the game is no longer available on the Steam store
+[^ref-90]: [MobyGames – Leisure Suit Larry 6: Releases](https://www.mobygames.com/game/407/leisure-suit-larry-6-shape-up-or-slip-out/releases/) – release listings for DOS, Windows and Macintosh
