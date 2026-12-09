@@ -10,7 +10,7 @@ series: King's Quest
 engine: AGI
 protagonist: King Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Al Lowe]
 description: 'King''s Quest II: Romancing the Throne is the second installment in
   the King''s Quest series, released by Sierra On-Line in 1985 for IBM PC and PCjr.
@@ -20,7 +20,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest II: Romancing the Throne
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -62,6 +62,7 @@ The game features goal-sensitive events where the world changes as the story pro
 - Complex solutions earn more points than brute force approaches[^ref-1]
 - **Maximum score: 185 points**[^ref-21]
 - Some points are mutually exclusive—putting the bridle on the snake earns 5 points and talking to the freed horse 2 more (plus a sugar cube worth 1 point when eaten), while simply killing the snake earns fewer points[^ref-21][^ref-38]
+- In a CompuServe designers' conference on August 24, 1990, Roberta Williams named this puzzle as one she had misjudged: "in King's Quest II I thought the bridle-and-snake puzzle was fairly straightforward, but no, it wasn't."[^ref-53]
 
 ### The Bridge Trap
 
@@ -87,7 +88,7 @@ Modern retrospectives acknowledge the game's historical importance while noting 
 **Modern Scores:**
 - **MobyGames:** 7.1/10 MobyScore, 78% critics (14 ratings), 3.5/5 players (109 ratings), as of 2026[^ref-1]
 - **GOG:** 4.1/5 (42 reviews, KQ 1+2+3 bundle)[^ref-26]
-- **Steam:** 87% Very Positive (333 reviews as of November 11, 2026, KQ Collection)[^ref-27]
+- **Steam:** 87% Very Positive (333 reviews, KQ Collection)[^ref-27]
 - **IMDB:** 7.2/10 (140+ votes)[^ref-15]
 - **Adventure Gamers:** 3/5[^ref-10]
 - **Techtite (Apple II, 2000):** 5/5[^ref-39]
@@ -199,7 +200,7 @@ In February 1987, Computer Entertainer reported that the first two King's Quest 
 - An alternate, larger genie graphic—the final game uses a smaller genie attached to Graham's sprite
 - Three different gold key designs, suggesting each door may have originally required a distinct key
 - A "Dead Fish" item (Object ID 84) with the description: "The lovely fish is dead. The golden scales are already dulling"
-- Unused text including a rejected risqué description of Valanice
+- Unused text including a risqué joke description of Valanice
 - Debug commands activated by pressing ALT+D or typing "FAST TALK"
 - Unused sounds: happy melody, digging, tide/waves, striking effects, and an early slower Batman theme
 
@@ -263,7 +264,7 @@ This game has been included in[^ref-1]:
 [^ref-23]: [AGD Interactive – King's Quest II: About](https://www.agdinteractive.com/games/kq2/about/about.html) — Free VGA remake; AGDI-reported 451,400+ downloads; "no plans were ever made to upgrade King's Quest II"
 [^ref-25]: [CGM – King's Quest Chapter 3 Releases April 26](https://www.cgmagonline.com/news/kings-quest-chapter-3-releases-april-26) — "Once Upon a Climb" release date
 [^ref-26]: [GOG – King's Quest 1+2+3](https://www.gog.com/en/game/kings_quest_1_2_3) — Digital release with 4.1/5 rating (42 reviews)
-[^ref-27]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100) — Digital collection with 87% Very Positive rating (333 reviews, checked November 11, 2026)
+[^ref-27]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100) — Digital collection with 87% Very Positive rating (333 reviews)
 [^ref-30]: [Sierra Help Pages – King's Quest II](https://sierrahelp.com/Games/KingsQuest/KQ2Help.html) — Technical support and patch information
 [^ref-31]: [PCGamingWiki – King's Quest II](https://www.pcgamingwiki.com/wiki/King%27s_Quest_II:_Romancing_the_Throne) — Modern compatibility fixes and technical information
 
@@ -285,3 +286,4 @@ This game has been included in[^ref-1]:
 [^ref-50]: [Wikipedia – King's Quest II: Romancing the Stones](https://en.wikipedia.org/wiki/King%27s_Quest_II:_Romancing_the_Stones) — AGDI remake; engine: Adventure Game Studio
 [^ref-51]: [Eli's Software Encyclopedia – King's Quest III (Tandy Color Computer, 1987 USA/Canada release)](https://elisoftware.org/wiki/King%27s_Quest_III_To_Heir_Is_Human_%28Tandy_Color_Computer,_5_1/4%22_Disk%29_Sierra_-_1987_USA,_Canada_Release) — Box text transcription: "The best-selling 3-D animated adventure series. By Roberta Williams. Over 500,000 sold."
 [^ref-52]: [AGD Interactive – King's Quest II: Release Information](https://www.agdinteractive.com/games/kq2/about/aboutrelease.html) – "As of September 2010… downloaded over 510,400 times"; the About page's earlier count is 451,400 (undated)
+[^ref-53]: [The Digital Antiquarian – Adventure-Game Rock Stars Live in Conference](https://www.filfre.net/2018/02/adventure-game-rock-stars-live-in-conference/) — transcript of the CompuServe adventure-design conference of August 24, 1990; Roberta Williams on the bridle-and-snake puzzle
