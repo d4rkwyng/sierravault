@@ -10,7 +10,7 @@ series: Standalone
 engine: GoldSrc
 protagonist: Major Archer
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: Gunman Chronicles is a first-person shooter released in November 2000
   by Rewolf Software, a team of modders whose Half-Life total conversion Sierra Studios
   published as a standalone retail game.
@@ -18,13 +18,13 @@ tags: [2000s, shooter, sierra, standalone]
 ---
 # Gunman Chronicles
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
 Gunman Chronicles is a first-person shooter released in November 2000 that began life as a fan mod.[^ref-1] The project started as a Doom II mod, became a Quake deathmatch mod called "Gunmanship 101," and moved through several engines before Sierra Studios published it as a standalone commercial product using Valve's GoldSrc engine.[^ref-44][^ref-36][^ref-1] The game blends science fiction with Wild West aesthetics, setting its action in "this sleepy western spiral of the galaxy"[^ref-7] where space soldiers dressed like 19th-century U.S. cavalrymen battle alien threats.[^ref-11]
 
-Developed by a globally distributed team of teenage modders who coordinated design through ICQ,[^ref-36] Gunman Chronicles is described by MyAbandonware as "the first independent non-Half Life game to incorporate this engine."[^ref-18] Its showing at the Half-Life Mod Expo in 1999 attracted Sierra's attention,[^ref-1][^ref-19] and Valve later gave the team office space at its Seattle headquarters and $20,000 in funding to finish the game.[^ref-37] Critics faulted its derivative relationship to Half-Life while praising its configurable weapons,[^ref-31][^ref-30] and it retains fans, some of whom lament that it has never come to Steam.[^ref-20][^ref-29]
+Developed by a globally distributed team of teenage modders who coordinated design through ICQ,[^ref-36] Gunman Chronicles is described by MyAbandonware as "the first independent non-Half Life game to incorporate this engine,"[^ref-18] although GameSpot notes it was not the first stand-alone Half-Life mod Sierra formally released, since Counter-Strike was also published.[^ref-22] Its showing at the Half-Life Mod Expo in 1999 attracted Sierra's attention,[^ref-1][^ref-19] and the team worked from office space at Valve's Seattle headquarters, and an injection of $20,000 helped the project along.[^ref-37] Critics faulted its derivative relationship to Half-Life while praising its configurable weapons,[^ref-31][^ref-30] and it retains fans, some of whom lament that it has never come to Steam.[^ref-20][^ref-29]
 
 The game's tagline reads "It's High Noon In Deep Space."[^ref-13] Reviewers and wikis describe a genre blend that set Starship Troopers-style military science fiction[^ref-26][^ref-12] alongside steampunk and American Civil War styling.[^ref-11][^ref-25] Players assume the role of Major Archer, leader of the Gunmen, "the only law in this area of the galaxy,"[^ref-7] as he hunts the source of a renewed Xenome outbreak. The official site describes the Xenomes as an alien infestation whose DNA a "mysterious presence" has tinkered with, "making them bigger and stronger than before,"[^ref-52] and the trail leads to the General, the commanding officer Archer's unit left behind believing him dead.[^ref-11]
 
@@ -100,8 +100,13 @@ Gunman Chronicles received a mixed critical response, with reviewers consistentl
 - **PC Gamer (US, February 2001):** 52% ("Merely Okay") – Jim Preston wrote that "Gunman Chronicles lacks the polish and professionalism that we've come to expect from full-priced games," praising the weapon "modify" system and the tanks, but calling the game "simply a competent total conversion that doesn't deserve to be packaged as its own game" and giving as its bottom line that "Better Half-Life fixes can be downloaded for free."[^ref-53]
 - **GameRevolution:** C[^ref-1] – Wrote that Gunman Chronicles "looks a lot like Half-Life" but "lacks the personality and creativity that made Half-Life such an epic game."[^ref-32]
 - **All Game Guide:** 40/100 – "The game is so predictable that you'll find yourself becoming agitated as you play"[^ref-33]
-- **NextGen:** "A respectable mod that's still no better than some of the free stuff out there"[^ref-1]
+- **NextGen:** 2/5 – "A respectable mod that's still no better than some of the free stuff out there"[^ref-1]
 - **GamePro:** "It's like day old meatloaf: still delicious, but still meatloaf"[^ref-1]
+- **GameSpy:** 80%[^ref-1]
+- **GameZone:** 7/10[^ref-1]
+- **Game Informer:** 8.25/10[^ref-1]
+- **Computer Gaming World:** 3.5/5[^ref-1]
+- **Computer Games Strategy Plus:** 2/5[^ref-1]
 
 ### Modern Assessment
 
@@ -109,11 +114,11 @@ Later retrospectives remember the game with affection, though rarely without qua
 
 **Aggregate Scores:**
 - **Metacritic:** 65/100 (critic), 6.8/10 (user)[^ref-29]
-- **MobyGames:** 72% (critic), 6.9/10 (40 user votes)[^ref-2]
+- **MobyGames:** Moby Score 6.9; critics 69% (45 ratings); players 3.4/5 (40 ratings)[^ref-2]
 - **IMDB:** 7.2/10[^ref-10]
-- **ModDB:** 9.1/10[^ref-11]
-- **MyAbandonware:** 4.5/5 (151 ratings, checked November 11, 2026)[^ref-18]
-- **Amazon US:** 3.7/5 (31 ratings)[^ref-5]
+- **ModDB:** 9/10 (105 votes)[^ref-11]
+- **MyAbandonware:** 4.5/5 (153 ratings)[^ref-18]
+- **Amazon US:** 3.6/5 (22 ratings)[^ref-5]
 - **Amazon UK:** 4.1/5[^ref-34]
 
 One Metacritic user review laments the game's unavailability: "Perfect game. I wonder why Steam doesn't include this game. The game which really made us live its world,go to other planets.,fight with giant creatures,and etc. It has a decent Sci-Fi storyline. This game is one of the most underrated FPS games of all times."[^ref-29]
@@ -150,7 +155,7 @@ Flower felt the financial arrangement fell short. He said the team had wanted to
 
 ### Technical Achievements
 
-MyAbandonware describes Gunman Chronicles as "the first independent non-Half Life game to incorporate this engine."[^ref-18] The game featured the same special effects and dynamic AI found in Half-Life while adding its own innovations, particularly the sophisticated weapon customization system, with the Chemical Gun alone offering up to 625 possible settings.[^ref-13]
+MyAbandonware describes Gunman Chronicles as "the first independent non-Half Life game to incorporate this engine,"[^ref-18] although GameSpot notes that Counter-Strike was also published by Sierra as a stand-alone Half-Life mod.[^ref-22] The game featured the same special effects and dynamic AI found in Half-Life while adding its own innovations, particularly the sophisticated weapon customization system, with the Chemical Gun alone offering up to 625 possible settings.[^ref-13]
 
 The game supported 3D positional surround sound[^ref-26] and could render graphics using either Direct3D or OpenGL APIs.[^ref-2] The visual design deliberately mixed anachronistic elements, with the Gunmen wearing "nineteenth century cavalry-style uniforms" while some bandits sported "a sort of WWII flying ace get-up" despite the futuristic setting.[^ref-18]
 
@@ -268,7 +273,7 @@ Gunman Chronicles is one of the mods of its era that made the jump to a retail r
 
 The game's mixed reception reflects an inherent tension in evaluating mod-derived commercial products. IGN's review put it bluntly, saying the game proves that "fantastic total conversions make mediocre retail products."[^ref-26] Herbert Flower himself expressed frustration with this criticism: "When you see reviews and they're like, 'Oh, this game is too much like Half-Life!' And you're like, 'What, the best game that you ever rated? Too much like that, huh?'"[^ref-36]
 
-The dissolution of Rewolf Software shortly after release—with team members "dropping people off at the airport, good friends I might keep in touch with, but never see in person again"[^ref-37]—meant the game received no post-release support. Flower said that realising how small Rewolf's cut would be "threw water on the flame of my soul at that point," particularly when he had to break the news to the team;[^ref-36] PCGamesN's summary of the interview ties the remark to the thin returns together with the team's exhaustion.[^ref-37]
+The dissolution of Rewolf Software shortly after release, with team members "dropping people off at the airport, good friends I might keep in touch with, but never see in person again,"[^ref-37] marked the end of the team. ModDB states that Sierra and Valve gave Gunman Chronicles little attention or support.[^ref-11] Flower said that realising how small Rewolf's cut would be "threw water on the flame of my soul at that point," particularly when he had to break the news to the team;[^ref-36] PCGamesN's summary of the interview ties the remark to the thin returns together with the team's exhaustion.[^ref-37]
 
 One retrospective set the game against Halo, which arrived a year later with "enormous landscapes and free-form combat sandbox": "You can see seeds of those ideas in the escalating scale of Gunman," as when the player drives a tank across a desert or evades a drone ship.[^ref-51]
 
@@ -307,17 +312,17 @@ One retrospective set the game against Halo, which arrived a year later with "en
 [^ref-7]: [Gunman Chronicles Official Website](https://www.gunmanchronicles.com/) – game description, Xenome backstory
 [^ref-8]: [Internet Archive – Game Manual](https://archive.org/stream/Gunman_Chronicles_Manual/Gunman_Chronicles_Manual_djvu.txt) – backstory, system requirements
 [^ref-10]: [IMDB – Gunman Chronicles](https://www.imdb.com/title/tt0280718/) – voice cast, plot summary, user reviews
-[^ref-11]: [ModDB – Gunman Chronicles](https://www.moddb.com/games/gunman-chronicles) – Banzure Prime backstory, the General left behind and believed dead
+[^ref-11]: [ModDB – Gunman Chronicles](https://www.moddb.com/games/gunman-chronicles) – Banzure Prime backstory, the General left behind and believed dead, community rating, little attention or support from Sierra and Valve
 [^ref-12]: [Half-Life Fandom Wiki](https://half-life.fandom.com/wiki/Gunman_Chronicles) – Starship Troopers comparison, opening scene
 [^ref-13]: [TV Tropes – Gunman Chronicles](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/GunmanChronicles) – weapon configurations, game tagline
 [^ref-14]: [Sierra Chest – Walkthrough](https://sierrachest.com/index.php?a=games&id=126&title=gunman-chronicles&fld=walkthrough&pid=113) – Mainframe AI quote
 [^ref-15]: [Eurogamer Review](https://www.eurogamer.net/r-gunchron) – review score, storyline praise
 [^ref-16]: [Just Games Retro](https://www.justgamesretro.com/win/gunman-chronicles) – "B action movie" assessment
-[^ref-18]: [MyAbandonware – Gunman Chronicles](https://www.myabandonware.com/game/gunman-chronicles-bgo) – level count, first independent non-Half-Life GoldSrc game, uniform description
+[^ref-18]: [MyAbandonware – Gunman Chronicles](https://www.myabandonware.com/game/gunman-chronicles-bgo) – level count, "first independent non-Half Life game" description, uniform description
 [^ref-19]: [Collection Chamber](https://collectionchamber.blogspot.com/p/gunman-chronicles.html) – Mod Expo presentation, four worlds
 [^ref-20]: [Rock Paper Shotgun – Have You Played](https://www.rockpapershotgun.com/have-you-played-gunman-chronicles) – dinosaur memory, nostalgia quote, rights uncertainty
 [^ref-21]: [Web Archive – CD Mag Review](https://web.archive.org/web/20030704120239/http://www.cdmag.com/articles/031/062/gunmanchro-r.html) – 8 hour completion time
-[^ref-22]: [GameSpot Review](https://www.gamespot.com/reviews/gunman-chronicles-review/1900-2660189/) – 15 hour estimate, grassroots encouragement quote, remote development
+[^ref-22]: [GameSpot Review](https://www.gamespot.com/reviews/gunman-chronicles-review/1900-2660189/) – 15 hour estimate, grassroots encouragement quote, remote development, Counter-Strike as an earlier Sierra stand-alone mod
 [^ref-25]: [Web Archive – Electric Playground](https://web.archive.org/web/20030516190817/http://www.elecplay.com/review.html?article=5070&full=1) – weapon system quote, Civil War aesthetic
 [^ref-26]: [IGN Review](https://www.ign.com/articles/2000/12/05/gunman-chronicles) – 32 weapon variations
 [^ref-27]: [GameFAQs – Walkthrough](https://gamefaqs.gamespot.com/pc/370639-gunman-chronicles/faqs/46230) – engine description, gameplay notes
