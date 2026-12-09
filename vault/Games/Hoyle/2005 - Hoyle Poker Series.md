@@ -22,9 +22,9 @@ tags: [2000s, hoyle, sierra]
 
 ## Overview
 
-Hoyle Poker Series is a poker simulation video game released in 2005 for Windows, developed by Sierra Entertainment and published by Encore Software[^ref-1]. The game is part of Sierra's long-running Hoyle brand of card and casino games, which began in 1989 with Hoyle's Official Book of Games: Volume 1[^ref-2]. Its box copy billed it as "The #1 Card Game Brought to You by the #1 Name in Cards!" and invited players to "play the most popular poker game sweeping the nation!"[^ref-3]
+Hoyle Poker Series is a poker simulation video game released in 2005 for Windows, developed by Sierra Entertainment and published by Encore Software[^ref-1]. The game is part of Sierra's long-running Hoyle brand of card and casino games, which began in 1989 with Hoyle's Official Book of Games: Volume 1[^ref-2]. Its retail product description billed it as "The #1 Card Game Brought to You by the #1 Name in Cards!" and invited players to "play the most popular poker game sweeping the nation!"[^ref-3]
 
-IGN's catalogue summary describes it as "an engaging and highly addictive computer game offering many different playable versions of poker"[^ref-4]. The game offers 13 poker variants plus a "Dealer's Choice" option, among them Texas Hold'em, Omaha, Cincinnati, Baseball, 5 Card Draw and 7 Card Stud[^ref-1][^ref-3]; the packaging advertised "over 14" poker games[^ref-6]. It installs as two separate programs: Hoyle Friday Night Poker for single-player play against the computer, and Hoyle On-Line Poker for play against other people over the internet[^ref-1].
+IGN's catalogue summary describes it as "an engaging and highly addictive computer game offering many different playable versions of poker"[^ref-4]. The game offers 13 poker variants plus a "Dealer's Choice" option, among them Texas Hold'em, Omaha, Cincinnati, Baseball, 5 Card Draw and 7 Card Stud[^ref-1][^ref-3]; the retail listing advertised "over 14" poker games[^ref-6]. It installs as two separate programs: Hoyle Friday Night Poker for single-player play against the computer, and Hoyle On-Line Poker for play against other people over the internet[^ref-1].
 
 The series is named after the 18th-century playing-card expert Edmond Hoyle, and some titles in the series also used trademarks and designs from the Hoyle brand of playing cards under license from Brown & Bigelow[^ref-2]. The phrase "according to Hoyle" has long meant "by the book"[^ref-9].
 
@@ -41,7 +41,7 @@ The series is named after the 18th-century playing-card expert Edmond Hoyle, and
 
 ## Story Summary
 
-As a poker simulation, Hoyle Poker Series has no narrative storyline. In Hoyle Friday Night Poker the player creates an identity and plays against seven of the ten possible computer opponents; Hoyle On-Line Poker connects to game servers to play against other players worldwide[^ref-1]. The packaging also promoted "Hoyle's exclusive online tournaments"[^ref-6].
+As a poker simulation, Hoyle Poker Series has no narrative storyline. In Hoyle Friday Night Poker the player creates an identity and plays against seven of the ten possible computer opponents; Hoyle On-Line Poker connects to game servers to play against other players worldwide[^ref-1]. The retail listing also promoted "Hoyle's exclusive online tournaments"[^ref-6].
 
 Each player name carries a running bank balance, which the game saves automatically along with the last selected game and settings[^ref-3]. The computer opponents each have different playing styles, such as tight or loose play, and they talk at the table; character speech can be switched off[^ref-3]. The table setting can be changed from the traditional green card table to red felt, a kitchen table or a warehouse[^ref-26].
 
@@ -107,7 +107,7 @@ MobyGames credits Sierra Entertainment as the game's developer and Encore Softwa
 
 ### Production
 
-MobyGames credits 68 people on the Windows release, including an Encore Software team, Sierra's in-game development team, and a WON.NET team for the online component. All voices were recorded at Clatter and Din Studios in Seattle[^ref-24].
+MobyGames credits 67 people on the Windows release, including an Encore Software team, Sierra's in-game development team, and a WON.NET team for the online component. All voices were recorded at Clatter and Din Studios in Seattle[^ref-24].
 
 **Development Credits:**[^ref-24]
 
@@ -177,7 +177,7 @@ Jeff Hoyt, Allan Batchelder, Rodney Sherwood and Robert L. Jerauld are also cred
 
 No sales figures for Hoyle Poker Series have been found. The wider Hoyle franchise sold well: Hoyle Casino 2000 sold 230,365 units and earned $6.15 million in North America from January through October 2000, according to PC Data[^ref-22]. The original Hoyle's Official Book of Games sold over 250,000 copies by 1990[^ref-2].
 
-Encore, Inc. continued the Hoyle line from 2005 to 2016[^ref-22]. This game also appeared under other labels, including Greenstreet Software in the UK[^ref-3] and Selectsoft Publishing[^ref-23].
+Encore, Inc. continued the Hoyle line from 2005 to 2016[^ref-22]. This game also appeared under other labels, including Greenstreet Software in the UK[^ref-3] and Amazon Singapore lists a Selectsoft Publishing product titled "Hoyle Poker Series Games Volume Card Casino"[^ref-23].
 
 ### Collections
 
@@ -201,7 +201,7 @@ The early Hoyle volumes used Sierra adventure game characters as opponents; Comp
 ## Downloads
 
 **Purchase / Digital Stores**
-- No GOG or Steam listing for this title (checked 2026-11-11)
+- No GOG or Steam listing for this title
 
 **Product Listings (Historical)**
 - [Amazon UK – Hoyle Poker Series](https://www.amazon.co.uk/Hoyle-Poker-Series-PC-CD/dp/B000FSDZTA)[^ref-3]
@@ -284,7 +284,7 @@ The early Hoyle volumes used Sierra adventure game characters as opponents; Comp
 [^ref-21]: [eBay Canada – Hoyle Poker Series Bundle](https://www.ebay.ca/itm/155299243567) – publisher, platform, ESRB rating, compatibility warnings
 [^ref-22]: [Wikipedia – Hoyle Casino](https://en.wikipedia.org/wiki/Hoyle_Casino) – developer/publisher history, sales data, version history, bugs
 [^ref-23]: [Amazon Singapore – Hoyle Products](https://www.amazon.sg/Video-Games-Hoyle/s?rh=n%3A6315182051%2Cp_4%3AHoyle) – publisher information, platform compatibility
-[^ref-24]: [MobyGames – Hoyle Poker Series credits (Windows)](https://www.mobygames.com/game/56707/hoyle-poker-series/credits/windows/) – full credits: 68 people, designers, engineers, voice cast, Clatter and Din, WON.NET team ([archived copy, July 2015](https://web.archive.org/web/20150711174751/http://www.mobygames.com:80/game/windows/hoyle-poker-series/credits))
+[^ref-24]: [MobyGames – Hoyle Poker Series credits (Windows)](https://www.mobygames.com/game/56707/hoyle-poker-series/credits/windows/) – full credits: 67 people, designers, engineers, voice cast, Clatter and Din, WON.NET team ([archived copy, July 2015](https://web.archive.org/web/20150711174751/http://www.mobygames.com:80/game/windows/hoyle-poker-series/credits))
 [^ref-25]: [MobyGames – Hoyle Poker Series MobyRank (archived July 2015)](https://web.archive.org/web/20150711173605/http://www.mobygames.com:80/game/windows/hoyle-poker-series/mobyrank) – critic reviews: GameArena 60; one critic review listed
 [^ref-26]: [GameArena – Hoyle Poker Series review (archived October 2009)](https://web.archive.org/web/20091025011319/http://www.gamearena.com.au/pc/games/title/hoyle-poker-series/reviews.php) – review by Dan, 17/12/07, score 6; 14 variations, $10,000 bankroll, table settings, G8+, Australian release 11 May 2005
 [^ref-27]: [Worthplaying – Vivendi Passes On 'Hoyle' Brand to Encore (December 21, 2004)](https://www.worthplaying.com/article/2004/12/21/news/21356-vivendi-passes-on-hoyle-brand-to-encore/) – "assignment of the Hoyle games license"; "Effective December 23, 2004, Encore will be responsible for sales, distribution and marketing activities for the Hoyle family of products"
