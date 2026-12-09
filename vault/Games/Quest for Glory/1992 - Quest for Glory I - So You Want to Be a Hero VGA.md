@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: SCI 1.1
 protagonist: The Hero (player-created)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Mark Seibert]
 description: 'Quest for Glory I: So You Want to Be a Hero (VGA Remake) is a 1992 enhanced
   version of Sierra On-Line''s 1989 adventure/RPG hybrid, with redrawn 256-color VGA
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coles, quest-for-glory, rpg, sci, sierra]
 ---
 # Quest for Glory I: So You Want to Be a Hero (VGA Remake)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -112,19 +112,19 @@ Modern retrospectives continue to regard Quest for Glory I highly. *RPGamer* awa
 In a 2020 retrospective, Indie Retro News wrote that "Quest For Glory I's (and consequently, the rest of the series') influence was extremely important and it's still observed nowadays because not only it popularised the mix of genres in future video games, but it also encouraged the use of RPG elements in other genres and the use of action-adventure elements in RPGs"[^ref-26].
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 79% (10 ratings, checked November 12, 2026)[^ref-2]
+- **MobyGames Critics:** 79% (10 ratings)[^ref-2]
 - **MobyGames Users:** 4.1/5 (52 ratings)[^ref-2]
 - **IMDb:** 8.6/10 (VGA remake, 110 votes)[^ref-9]
-- **IMDb:** 8.8/10 (1989 original entry, 143 votes, checked November 11, 2026)[^ref-8]
-- **MyAbandonware:** 4.59/5 (101 votes)[^ref-20]
+- **IMDb:** 8.8/10 (1989 original entry)[^ref-8]
+- **MyAbandonware:** 4.58/5 (102 votes)[^ref-20]
 - **Abandonware DOS:** 3.98/5.00 (1989 original entry, 50 votes)[^ref-31]
-- **GamesNostalgia:** 80/100 (6 editorial reviews)[^ref-32]
+- **GamesNostalgia:** 80/100[^ref-32]
 
 ## Development
 
 ### Origins
 
-The Quest for Glory series began with designers [[Lori Ann Cole]] and [[Corey Cole]], who met over a Dungeons & Dragons game at a science fiction convention[^ref-33]. Both were avid tabletop RPG enthusiasts—Corey had published "The Tower of Indomitable Circumstance" campaign book and served as Dungeon Master, while Lori was a writer, artist, and animator[^ref-34]. Corey Cole has said the first games were based on "our paper RPG experience (including our custom skill-based RPG system)"[^ref-35].
+The Quest for Glory series began with designers [[Lori Ann Cole]] and [[Corey Cole]], who met over a Dungeons & Dragons game at a science fiction convention[^ref-34]. Both were avid tabletop RPG enthusiasts—Corey had published "The Tower of Indomitable Circumstance" campaign book and served as Dungeon Master, while Lori was a writer, artist, and animator[^ref-34]. Corey Cole has said the first games were based on "our paper RPG experience (including our custom skill-based RPG system)"[^ref-35].
 
 Lori Cole proposed *Hero's Quest* to Sierra and worked in-house at the company[^ref-36]. The original concept was far more ambitious than what eventually shipped: "I originally conceived of Quest for Glory as a fairly serious Role-playing Game with Adventure Game aspects," Lori explained[^ref-33]. However, the available art resources and engine limitations pushed the game toward a more adventure-focused, humorous approach[^ref-33].
 
@@ -285,7 +285,7 @@ Quest for Glory I has been included in several compilation releases:
 
 - **Quest for Glory Anthology (1996)** – Contains both EGA and VGA versions along with sequels[^ref-1][^ref-55]
 - **Quest for Glory Collection Series (1997)** – Includes Hero's Quest, Quest for Glory I VGA, II, III, and Shadows of Darkness, plus Quest for Glory V demo and soundtrack CD[^ref-54]
-- **Quest for Glory 1-5 (GOG/Steam)** – Modern digital distribution compilation; released on Steam on August 29, 2016[^ref-27][^ref-59]
+- **Quest for Glory 1-5 (GOG/Steam)** – Modern digital distribution compilation; MobyGames lists its GOG release on May 10, 2012 and its Steam release on August 29, 2016[^ref-27][^ref-60][^ref-59]
 
 ### Fan Projects
 
@@ -336,7 +336,7 @@ RPG Codex's interviewer put it: "Quest for Glory uniquely succeeded in striking 
 ## References
 
 [^ref-1]: [Wikipedia – Quest for Glory: So You Want to Be a Hero](https://en.wikipedia.org/wiki/Quest_for_Glory:_So_You_Want_to_Be_a_Hero) – release dates, awards, sales data, development history, technical details
-[^ref-2]: [MobyGames – Quest for Glory I VGA](https://www.mobygames.com/game/16075/quest-for-glory-i-so-you-want-to-be-a-hero/) – credits, ratings (critic score of 79% from 10 ratings, checked November 12, 2026), trivia, easter eggs, technical specifications
+[^ref-2]: [MobyGames – Quest for Glory I VGA](https://www.mobygames.com/game/16075/quest-for-glory-i-so-you-want-to-be-a-hero/) – credits, critic and player ratings, trivia, easter eggs, technical specifications
 [^ref-34]: [IGN – Revisiting Quest for Glory I & II](http://www.ign.com/articles/2014/11/03/revisiting-quest-for-glory-i-ii) – development history, genre analysis
 [^ref-4]: [Destructoid – Quest for Glory Developers Interview](http://www.destructoid.com/quest-for-glory-developers-only-approached-once-for-a-remake-135372.phtml) – VGA remake costs and sales, Corey Cole quotes
 [^ref-6]: [Engadget – The Glory of Quest for Glory](https://www.engadget.com/2012/05/17/the-glory-of-quest-for-glory/) – retrospective analysis, series overview, Rowan Kaiser quotes
@@ -379,4 +379,5 @@ RPG Codex's interviewer put it: "Quest for Glory uniquely succeeded in striking 
 [^ref-56]: [Live chat with Lori and Corey Cole, \#Hero6, March 31, 2001](https://web.archive.org/web/20091027132212/http://geocities.com/TimesSquare/Arcade/7435/Goodies/ColesChatTranscript.txt) (unedited transcript, Wayback Machine copy of October 27, 2009) – Lori Cole on the cut familiar
 [^ref-57]: [The Digital Antiquarian – So You Want to Be a Hero?](https://www.filfre.net/2016/09/so-you-want-to-be-a-hero/) – sales: over 130,000 copies in the first year, about 200,000 in all in the original version, another 100,000 for the 1992 remake
 [^ref-58]: [ScummVM – Game Compatibility](https://www.scummvm.org/compatibility/) – lists Quest for Glory I: So You Want To Be A Hero (sci:qfg1vga) as Excellent
-[^ref-59]: [Steam – Quest for Glory 1-5](https://store.steampowered.com/app/502750/) – store page; release date Aug 29, 2016
+[^ref-59]: [Steam – Quest for Glory 1-5](https://store.steampowered.com/app/502750/) – store page for the compilation
+[^ref-60]: [MobyGames – Quest for Glory 1-5 releases](https://www.mobygames.com/game/55944/quest-for-glory-1-5/releases/) – GOG.com release May 10, 2012; Steam re-release Aug 29, 2016 (Activision)
