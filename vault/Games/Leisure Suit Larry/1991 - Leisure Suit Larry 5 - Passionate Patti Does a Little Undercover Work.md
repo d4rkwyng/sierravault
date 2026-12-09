@@ -11,7 +11,7 @@ series: Leisure Suit Larry
 engine: SCI1
 protagonist: Larry Laffer / Passionate Patti
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work
   (1991) is the fourth game in Al Lowe''s Leisure Suit Larry series, alternating
   between Larry Laffer and Passionate Patti and skipping a Larry 4 that was never made.'
@@ -19,7 +19,7 @@ tags: [1990s, adventure, al-lowe, leisure-suit-larry, sci, sierra]
 ---
 # Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -87,6 +87,12 @@ Contemporary scores averaged in the mid-70s, with Amiga magazine scores ranging 
 
 Computer Gaming World's J.D. Lambright called it "a thoroughly enjoyable game" in November 1991[^ref-46][^ref-4]. Some players criticised the Amiga conversion; one LemonAmiga user wrote, "It's hard to believe Larry 5 is genuinely funny and silly and thus enjoyable adventure if you look at the sheer ugliness of Amiga conversion"[^ref-27].
 
+### Awards
+
+- Enchanted Realms, January 1992 (issue 9): Distinctive Adventure Award[^ref-55]
+- Amiga Joker, issue 02/1993: #2 Best Adventure Game of 1992 (readers' vote)[^ref-55]
+- GameStar (Germany), issue 12/1999: #69 in its "100 Most Important PC Games of the Nineties"[^ref-55]
+
 ### Modern Assessment
 
 Later retrospective reviews have been mixed. Adventure Classic Gaming's 1999 review rated it 4/5, with the reviewer writing, "Among all the titles in the Leisure Suit Larry series, my favorite is Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work"[^ref-7]. Alex Bevilacqua's blog review gave it 55%, noting that "playing this game sort of felt like I was 'going through the motions'. There wasn't much challenge, the game world felt very small and there wasn't much to explore"[^ref-8].
@@ -124,9 +130,9 @@ Adventure Classic Gaming describes the game's original score as the work of "Emm
 
 According to Adventure Classic Gaming, all of the game's graphics were hand-painted and then digitized[^ref-7]. The move to Sierra's icon-based interface had unexpected consequences for gameplay difficulty[^ref-3].
 
-The game included copy protection through its airline booking system, requiring players to look up AeroDork Airline ticket codes in the game's documentation[^ref-32].
+The game included copy protection through its airline booking system, requiring players to look up Aerodork Airline ticket codes in the game's documentation[^ref-32].
 
-US telephone company Sprint paid to be featured in the game: whenever Larry or Patti make a phone call, it goes through Sprint, and MobyGames suggests Sierra may have been the first company to place an advertisement in a computer game[^ref-9].
+US telephone company Sprint paid to be featured in the game: phone calls in the game end with the line "Thank you for using U.S. Sprint!", and MobyGames suggests Sierra may have been the first company to place an advertisement in a computer game[^ref-9][^ref-55].
 
 ### Technical Specifications
 
@@ -198,7 +204,7 @@ The Sierra Chest lists the game as included in Leisure Suit Larry's Greatest Hit
 [^ref-6]: [IMDb Trivia Page](https://m.imdb.com/title/tt0273735/trivia/) – Trivia: Lowe intended the game as an "interactive cartoon"
 [^ref-7]: [Adventure Classic Gaming Review](https://www.adventureclassicgaming.com/index.php/site/reviews/123/) – Review: grope-and-click, Bodily Function Keys, Craig Safan, hand-painted graphics, 4/5 score, 1/5 difficulty
 [^ref-8]: [Alex Bevilacqua – Leisure Suit Larry 5 (Nov 28, 2025)](https://alexbevi.com/blog/2025/11/28/leisure-suit-larry-5/) – Retrospective review, 55% score
-[^ref-9]: [MobyGames Database](https://www.mobygames.com/game/408/) – Critic average 76% from 25 ratings (as of November 2026); release list (DOS and Macintosh 1991, Amiga 1992, Windows 2017-12-20); media types; Sprint product placement; Ken Williams' "game that everyone can finish" (trivia)
+[^ref-9]: [MobyGames Database](https://www.mobygames.com/game/408/) – Critic average 76% from 25 ratings; release list (DOS and Macintosh 1991, Amiga 1992, Windows 2017-12-20); media types; Sprint product placement; Ken Williams' "game that everyone can finish" (trivia)
 [^ref-10]: [LemonAmiga Database](https://www.lemonamiga.com/games/details.php?id=1425) – Ten Amiga magazine review scores and 73% average; Amiga version
 [^ref-12]: [TV Tropes Page](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LeisureSuitLarry5PassionatePattiDoesALittleUndercoverWork) – SCI1 engine information
 [^ref-14]: [Archived Hardcore Gaming 101](https://web.archive.org/web/20140613063251/http://www.hardcoregaming101.net/lsl/lsl3.htm) – Premise, any-order scenarios, storylines "finally converge right at the end"
@@ -212,7 +218,7 @@ The Sierra Chest lists the game as included in Leisure Suit Larry's Greatest Hit
 [^ref-26]: [MobyGames User Reviews](https://www.mobygames.com/game/408/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-w/reviews/) – Gameplay criticism quote
 [^ref-27]: [LemonAmiga User Comments](https://www.lemonamiga.com/game/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-work) – User criticism of Amiga version
 [^ref-28]: [Just Games Retro Review](https://www.justgamesretro.com/dos/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-work) – "Don't make Larry 4. Skip to Larry 5."; "insultingly simplistic"
-[^ref-29]: [Metacritic User Score](https://www.metacritic.com/game/leisure-suit-larry-5-passionate-patti-does-a-litt/) – Perspective switches when characters board airplanes
+[^ref-29]: [Metacritic – game summary](https://www.metacritic.com/game/leisure-suit-larry-5-passionate-patti-does-a-litt/) – Perspective switches when characters board airplanes
 [^ref-30]: [MobyGames DOS Reviews](https://www.mobygames.com/game/408/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-w/reviews/dos/) – User review criticism
 [^ref-31]: [MIDI Music Adventures](https://www.midimusicadventures.com/queststudios/digital-soundtracks/lsl5/) – Craig Safan composer information
 [^ref-32]: [Al Lowe's Clues and Cheats](https://allowe.com/games/larry/tips-manuals/clues-cheats.html) – Copy protection information
@@ -233,4 +239,4 @@ The Sierra Chest lists the game as included in Leisure Suit Larry's Greatest Hit
 [^ref-52]: [VGMrips – Leisure Suit Larry 5 (IBM PC/AT) pack](https://vgmrips.net/packs/pack/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-work-ibm-pc-at) – Composers: Al Lowe, Chris Braymen, Craig Safan
 [^ref-53]: [Sierra Help – Leisure Suit Larry 5 Help](https://sierrahelp.com/Games/LeisureSuitLarry/LSL5Help.html) – Installer system-test crash, hidden setup window on Windows XP
 [^ref-54]: [Sierra Help – Leisure Suit Larry Easter Eggs](https://sierrahelp.com/Misc/EasterEggs/LSLEasterEggs.html) – Leisure Suit Larry 5 entries
-[^ref-55]: [MobyGames – Leisure Suit Larry 5 trivia](https://www.mobygames.com/game/408/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-w/trivia/) – Four packages: 16-colour (EGA, MCGA, VGA, Tandy/PCjr) and 256-colour (MCGA, VGA)
+[^ref-55]: [MobyGames – Leisure Suit Larry 5 trivia](https://www.mobygames.com/game/408/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-w/trivia/) – Four packages: 16-colour (EGA, MCGA, VGA, Tandy/PCjr) and 256-colour (MCGA, VGA); awards (Enchanted Realms, Amiga Joker, GameStar); U.S. Sprint line
