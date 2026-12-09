@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: Proprietary
 protagonist: Larry Lovage
 sierra_lineage: Late Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Leisure Suit Larry: Magna Cum Laude (2004) is the seventh main Leisure
   Suit Larry game, a minigame-driven 3D comedy by High Voltage Software starring Larry
   Laffer''s nephew Larry Lovage, made without series creator Al Lowe.'
@@ -18,7 +18,7 @@ tags: [2000s, adventure, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry: Magna Cum Laude
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -121,10 +121,10 @@ Modern retrospectives have generally been unkind to Magna Cum Laude, viewing it 
 - **MobyGames:** 60% critic average (42 ratings, as archived May 2026)[^ref-3]
 - **IMDB:** 5.9/10[^ref-30]
 - **GOG User Reviews:** 2.6/5 (113 reviews, October 2026)[^ref-9]
-- **Steam User Reviews:** "Mostly Positive", 78% of 769 reviews positive (November 2026)[^ref-53]
+- **Steam User Reviews:** "Mostly Positive", 78% of 771 reviews positive[^ref-53]
 - **HowLongToBeat:** 61% user rating[^ref-32]
 
-**Awards and Dubious Honors:**[^ref-2]
+**Awards and Dubious Honors:**[^ref-39]
 - Computer Gaming World March 2005 – Biggest Letdown of the Year
 - GameSpy 2004 – Biggest Disappointment of the Year (PC)
 - GameSpy 2004 – Biggest Abuse of a Classic License (Xbox)
@@ -260,8 +260,8 @@ The game contains numerous references to both the original Leisure Suit Larry se
 - **Where's Dildo? Tokens:** Secret collectible tokens throughout the game feature the "Where's Dildo?" character from Leisure Suit Larry 7: Love for Sail[^ref-1]
 - **The Facts of Life:** Sorority house bedrooms feature names of all the girls from the classic TV sitcom[^ref-7]
 - **Road House Reference:** A talking arcade machine in the game references the Patrick Swayze film[^ref-7]
-- **Interocitor Machine:** In Napoleon's room in the library, there's a machine called an Interocitor taken from the film "This Island Earth," a reference beloved by MST3K fans[^ref-38]
-- **Black Sabbath References:** The Delta Iota Omicron fraternity members have nicknames (Supernaut, Sweet Leaf, War Pigs) referencing Black Sabbath songs, with the fraternity name itself referencing Ronnie James Dio[^ref-2]
+- **Interocitor Machine:** In Napoleon's room in the lab below the library, there's a machine called an Interocitor taken from the film "This Island Earth," a reference beloved by MST3K fans[^ref-38]
+- **Black Sabbath References:** The Delta Iota Omicron fraternity members have nicknames (Supernaut, Sweet Leaf, War Pigs) referencing Black Sabbath songs, with the fraternity name itself referencing Ronnie James Dio[^ref-39]
 - **Goldfinger Parody:** The character Tilly says "No, Mister Lovage, I expect you to die," parodying the famous James Bond villain line[^ref-15]
 - **Lefty's Too:** The bar in the game is a duplicate of Lefty's Bar from the first Leisure Suit Larry remake[^ref-47]
 - **Alumni Pictures:** The sorority house features EGA-style portraits of women from earlier games in the series[^ref-47][^ref-20]
@@ -368,7 +368,7 @@ The series continued with Leisure Suit Larry: Box Office Bust in 2009.[^ref-15] 
 [^ref-22]: [GameSpy Guide](http://pc.gamespy.com/pc/leisure-suit-larry-magna-cum-laude/guide/page_2.html) – mini-game descriptions, difficulty system, "Larry's confidence meter", Secret Tokens
 [^ref-23]: [GameCritics Review](http://web.archive.org/web/20190920094357/https://gamecritics.com/brad-gallaway/1622/) – Brad Gallaway review, 3.5/10
 [^ref-24]: [Metacritic – Xbox Reviews](https://www.metacritic.com/game/leisure-suit-larry-magna-cum-laude/critic-reviews/?platform=xbox) – Game Chronicles score; Metascore 62, 49 critic reviews
-[^ref-25]: [MobyGames – Leisure Suit Larry: Magna Cum Laude (Uncut and Uncensored!)](https://www.mobygames.com/game/16003/) – Windows releases (read via the MobyGames API): Germany October 22, 2004, UK/France/Spain October 29, 2004, United States November 2004; "In Europe and on digital stores, this was the default version"
+[^ref-25]: [MobyGames – Leisure Suit Larry: Magna Cum Laude (Uncut and Uncensored!)](https://www.mobygames.com/game/16003/) – Windows releases: Germany October 22, 2004, UK/France/Spain October 29, 2004, United States November 2004; "In Europe and on digital stores, this was the default version"
 [^ref-26]: [Eurogamer Review](https://www.eurogamer.net/articles/r_leisuresuitlarry_ps2) – Kristan Reed review, 7/10, technical issues
 [^ref-27]: [IGN Review](https://www.ign.com/articles/2004/10/04/leisure-suit-larry-magna-cum-laude-3) – Steve Butts review, 7.2/10, easter eggs
 [^ref-29]: [GameSpy Review (PC)](http://pc.gamespy.com/pc/leisure-suit-larry-magna-cum-laude/554735p1.html) – Sal Accardo review; "7th year junior at Walnut Log Community College"; loading screen complaints
@@ -384,14 +384,14 @@ The series continued with Leisure Suit Larry: Box Office Bust in 2009.[^ref-15] 
 [^ref-40]: [CheatCC Guide (Wayback Machine, June 2010)](https://web.archive.org/web/20100606061437/http://www.cheatcc.com/pc/lslmcl.html) – second-floor sorority door names grouped by TV casts
 [^ref-41]: [Ringostrack Soundtrack Database](https://ringostrack.com/movie/leisure-suit-larry-magna-cum-laude/58071) – complete soundtrack listing
 [^ref-42]: [Reddit – Steam Delisting](https://www.reddit.com/r/pcgaming/comments/1kbs8sa/a_number_of_leisure_suit_larry_games_will_be/) – Steam availability
-[^ref-43]: GamePressure – Nude Patch (link removed: adult-patch download page) – patch information, download statistics
+[^ref-43]: GamePressure – Nude Patch – patch information, download statistics
 [^ref-44]: [Scribd – Prima Guide](https://www.scribd.com/document/392902090/Leisure-Suit-Larry-Magna-Cum-Laude-Prima-Official-EGuide) – official strategy guide
 [^ref-45]: [MobyGames – Specs](https://www.mobygames.com/game/15118/leisure-suit-larry-magna-cum-laude/specs/) – Windows media CD-ROM; keyboard and mouse supported
 [^ref-46]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791) – announcement that Magna Cum Laude Uncut and Uncensored and LSL 1, 2, 3, 5, 6, 7 leave the Steam store; owners keep them
 [^ref-47]: [TV Tropes – Leisure Suit Larry: Magna Cum Laude](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LeisureSuitLarryMagnaCumLaude) – Lefty's Too bar, EGA portraits in the sorority house
 [^ref-48]: [Metacritic – PS2 Reviews](https://www.metacritic.com/game/leisure-suit-larry-magna-cum-laude/critic-reviews/?platform=playstation-2) – Warcry score; Metascore 60, 44 critic reviews
 [^ref-49]: [Metacritic – PC Reviews](https://www.metacritic.com/game/leisure-suit-larry-magna-cum-laude/critic-reviews/?platform=pc) – Metascore 59, 37 critic reviews
-[^ref-50]: [IGN – "Leisure Suit Larry Is Gold" (David Adams, September 16, 2004 per the URL and Wikipedia's citation)](https://www.ign.com/articles/2004/09/16/leisure-suit-larry-is-gold) – Vivendi Universal Games announced the game "has officially gone gold"; October 5 release for PC, PlayStation 2 and Xbox
+[^ref-50]: [IGN – "Leisure Suit Larry Is Gold" (David Adams, September 16, 2004; archived copy)](https://web.archive.org/web/20250222041509/https://www.ign.com/articles/2004/09/16/leisure-suit-larry-is-gold) – Vivendi Universal Games announced the game "has officially gone gold"; October 5 release for PC, PlayStation 2 and Xbox
 [^ref-51]: [Electronic Gaming Monthly #185, December 2004 (Internet Archive)](https://archive.org/details/electronicgamingmonthlyissue185december2004600dpi) – Magna Cum Laude review by Demian, Crispin and Jon D.; "Bad: Playing Quarters for the 100th time"
-[^ref-52]: [Neoseeker – Leisure Suit Larry: Magna Cum Laude cheats (PC)](https://www.neoseeker.com/leisuresuitlarry-magna/cheats/pc/) – Porn Fairy locations list, including the Power Station V.I.P. Lounge
-[^ref-53]: [Steam – Leisure Suit Larry - Magna Cum Laude Uncut and Uncensored](https://store.steampowered.com/app/765900/) – release date Dec 18, 2017; user reviews "Mostly Positive", 78% of 769
+[^ref-52]: [Neoseeker – Leisure Suit Larry: Magna Cum Laude cheats (PC)](https://www.neoseeker.com/leisuresuitlarry-magna/cheats/pc/) – bonus media fairy locations list, including the Power Station V.I.P. Lounge
+[^ref-53]: [Steam – Leisure Suit Larry - Magna Cum Laude Uncut and Uncensored](https://store.steampowered.com/app/765900/) – release date Dec 18, 2017; user reviews "Mostly Positive", 78% of 771
