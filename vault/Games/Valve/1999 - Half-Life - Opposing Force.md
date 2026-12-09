@@ -10,7 +10,7 @@ series: Half-Life
 engine: GoldSrc
 protagonist: Corporal Adrian Shephard
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Chris Jensen]
 description: 'Half-Life: Opposing Force is the first official expansion pack for Valve''s
   acclaimed 1998 first-person shooter Half-Life, developed by Gearbox Software and
@@ -19,7 +19,7 @@ tags: [1990s, half-life, shooter, sierra]
 ---
 # Half-Life: Opposing Force
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -127,8 +127,8 @@ User reviews on **IMDB** average **8.1/10**[^ref-9], with one IMDb user review s
 
 **Aggregate Scores:**
 - **GameRankings:** 85.45%[^ref-1]
-- **MobyGames:** 85% (Critics)[^ref-12]
-- **Steam User Reviews:** 95% positive (13,656 English-language reviews, as of November 12, 2026)[^ref-22]
+- **MobyGames:** 86% (Critics, 49 ratings)[^ref-12]
+- **Steam User Reviews:** 95% positive (13,754 English-language reviews)[^ref-22]
 - **Metacritic User Score:** 8.5/10[^ref-23]
 - **ModDB Community Rating:** 9.5/10 (278 votes, as of October 2026)[^ref-24]
 - **IMDB:** 8.1/10[^ref-9]
@@ -147,7 +147,7 @@ Gearbox Software was founded in February 1999 by five developers formerly of the
 
 Development took approximately eight months with a core team of nine developers and more than 15 total contributors[^ref-2][^ref-10]. Randy Pitchford described the scope: "OpFor is such a large and complete new title that it wouldn't surprise me if it's priced like a sequel"[^ref-10].
 
-Gearbox brought in talent from across the video games industry to bolster the development team. In September 1999, designers from Daikatana, Quake II, Doom, and Shadow Warrior joined the project[^ref-2]. For multiplayer content, a team of "all-stars" was assembled including Tom "Paradox" Mustaine and Richard Gray (known as the Levelord), who had previously worked on Duke Nukem 3D, SiN, and Quake: Scourge of Armagon[^ref-4][^ref-26].
+Gearbox brought in talent from across the video games industry to bolster the development team. In September 1999, designers from Daikatana, Quake II, Doom, and Shadow Warrior joined the project[^ref-2]. For multiplayer content, a team of "all-stars" was assembled including Tom "Paradox" Mustaine and Richard Gray (known as the Levelord)[^ref-4]. Gray's work had appeared in SiN, Duke Nukem 3D and Quake: Scourge of Armagon[^ref-26].
 
 "The most difficult thing we've had to deal with is copy protection and other lame things relating to installing the game and stuff," Pitchford admitted during development[^ref-10].
 
@@ -158,6 +158,7 @@ Gearbox brought in talent from across the video games industry to bolster the de
 - **Lead Level Design:** Rob Heironimus[^ref-27][^ref-46]
 - **Level Design:** Rob Heironimus, David Mertz, Randy Pitchford, Mike Wardwell[^ref-46]
 - **Models and Animation:** Stephen Bahl, Brian Martel, Landon Montgomery[^ref-46]
+- **Textures, Skins and Art:** Stephen Bahl, Brian Martel, Landon Montgomery[^ref-46]
 - **Programming:** Patrick Deupree, John Faulkenbury, Steve Jones, Sean Reardon[^ref-46]
 - **Writing:** Stephen Bahl, Rob Heironimus, Kristy Junio, Randy Pitchford[^ref-46]
 - **For Sierra Studios:** J. Mark Hood (Senior Vice President, Core Games), Jeff Pobst (Producer, External Development), Doug Lombardi (Marketing Product Manager)[^ref-46][^ref-12]
@@ -202,7 +203,7 @@ The game introduced more than 20 new characters and monsters[^ref-25], including
 
 **Technical Features:**[^ref-30]
 - **Resolution:** Assets designed for 640x480
-- **API Support:** Direct3D 6/9, DirectDraw 6, OpenGL 2.1
+- **API Support:** Direct3D 6/9, DirectDraw 6, OpenGL 2.1; Direct3D 6 support was removed in the January 30, 2013 update, and Direct3D 9 is only used to render startup videos when the software renderer is used
 - **Multiplayer:** Up to 32 players (LAN/Online)
 - **FPS Cap:** 72 FPS default, 100 FPS limit with fps_override command
 - **DRM:** SafeDisc (retail), Steamworks API (Steam)
@@ -218,12 +219,12 @@ Additionally, several music tracks composed by Chris Jensen were cut from the fi
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | November 19, 1999 | Windows | Initial North American release[^ref-2] |
-| 1.0 | December 3, 1999 | Windows | European release[^ref-2][^ref-47] |
+| 1.0 | December 3, 1999 | Windows | UK and Ireland release[^ref-47]; continental Europe (Spain, Germany, France, Italy) November 29, 1999[^ref-7][^ref-49] |
 | Demo | March 4, 2000 | Windows | Features portions of Welcome to Black Mesa, Friendly Fire, and Foxtrot Uniform with minor changes[^ref-1] |
 | CTF Update | May 2000 | Windows | Added capture the flag multiplayer mode; announced May 4, 2000[^ref-2][^ref-48] |
-| Steam Release | 2005 | Windows | Digital distribution via Steam[^ref-30] |
-| Mac/Linux | July 31, 2013 | macOS, Linux | Cross-platform release[^ref-2] |
-| 25th Anniversary | November 17, 2023 | All | Fixed FOV, added widescreen support[^ref-13], overbright lighting fixes[^ref-30] |
+| Steam Release | MobyGames lists September 12, 2003 | Windows | Digital distribution via Steam[^ref-49] |
+| Mac/Linux | July 31, 2013 | macOS, Linux | Cross-platform release[^ref-2]; MobyGames lists August 1, 2013[^ref-49] |
+| 25th Anniversary | November 2023[^ref-51] | All | Fixed FOV, added widescreen support[^ref-13], overbright lighting fixes[^ref-30] |
 
 **Engine Versions:**
 | Game Version | Notes |
@@ -231,6 +232,8 @@ Additionally, several music tracks composed by Chris Jensen were cut from the fi
 | 1.1.0.4 | WON version with uncapped bunny hop and solid tripmines[^ref-31] |
 | 1.1.0.7 | WON version; the latest that still has uncapped bunnyhop speed[^ref-31] |
 | Steam | Revised main menu (CTF flag artwork replaces the lambda logo) and the console moved to its own window[^ref-33] |
+
+Installing Opposing Force automatically patches Half-Life to version 1.0.1.5, which also adds the multiplayer mod Team Fortress Classic[^ref-50]. In the German version, blood and gore effects were removed, and a killed human non-enemy sits on the floor and shakes his head instead of dying[^ref-50].
 
 ### Technical Issues
 
@@ -262,16 +265,17 @@ Opposing Force contains numerous hidden secrets and developer jokes discovered b
 
 ### Sales and Commercial Impact
 
-Half-Life: Opposing Force achieved significant commercial success. The game sold 108,008 copies in the United States by the end of 1999, eventually reaching over 1.1 million copies sold at retail worldwide[^ref-1][^ref-2]. This performance was remarkable for an expansion pack, demonstrating the strength of the Half-Life brand.
+Half-Life: Opposing Force achieved significant commercial success. The game sold 108,008 copies in the United States by the end of 1999, eventually reaching over 1.1 million copies sold at retail[^ref-1][^ref-2]. This performance was remarkable for an expansion pack, demonstrating the strength of the Half-Life brand.
 
-The game won the PC Action Game award from the Academy of Interactive Arts & Sciences at the Interactive Achievement Awards of 2000[^ref-45]; Wikipedia lists the category as Computer Action Game of the Year[^ref-2]. PC Gamer US named it Best Expansion Pack of 1999[^ref-2].
+The game won the PC Action Game award from the Academy of Interactive Arts & Sciences at the Interactive Achievement Awards of 2000[^ref-45]; Wikipedia lists the category as Computer Action Game of the Year[^ref-2]. PC Gamer US named it Best Expansion Pack of 1999[^ref-2]. The German magazine GameStar gave it Best Add-on in 1999 (issue 03/2000)[^ref-50].
 
 ### Collections
 
 Opposing Force has been included in several Half-Life compilations:
 
 - **Half-Life: Platinum** (2000), also released as Half-Life: Generation 2 – Included Half-Life: Game of the Year Edition, Opposing Force, Counter-Strike, and Team Fortress Classic[^ref-37]
-- **Half-Life 1 Anthology** (September 26, 2005) – Sierra compilation containing the main game and expansion packs[^ref-38]
+- **Half-Life 1: Anthology** (September 26, 2005) – Valve and Electronic Arts compilation containing the main game and expansion packs[^ref-2][^ref-38]
+- **Half-Life: Adrenaline Pack** (1999), **Half-Life: Platinum Collection** (2002), **Half-Life 2** Gold and Silver Editions (2004), **Half-Life: Complete** (2008) and **Valve Complete Pack** (2008) are also listed as including Opposing Force[^ref-12]
 
 ### Fan Projects
 
@@ -365,3 +369,6 @@ For Gearbox Software, Opposing Force was the start of a long run of work with Va
 [^ref-46]: [Internet Archive – Half-Life: Opposing Force (1999) User Manual](https://archive.org/details/halflifeopposingforceusermanual) – credits page: Gearbox team (production/direction, art direction, programming, level design, writing) and Sierra Studios staff
 [^ref-47]: [GoneGold – EuroGold 1999 release list (Archive.org)](https://web.archive.org/web/20010210220535/http://www.gonegold.com/golden/eurogold99.shtml) – lists Half-Life: Opposing Force (Sierra) as on shelves 03/12/99 in Ireland/UK
 [^ref-48]: [IGN – OpFor CTF Announced (Archive.org)](https://web.archive.org/web/20081229203503/http://uk.pc.ign.com/articles/078/078919p1.html) – May 4, 2000 news item: Valve and Gearbox announce a capture the flag multiplayer MOD for Opposing Force
+[^ref-49]: [MobyGames – Half-Life: Opposing Force releases](https://www.mobygames.com/game/1157/half-life-opposing-force/releases/) – release dates by platform and country, including the Steam releases
+[^ref-50]: [MobyGames – Half-Life: Opposing Force trivia](https://www.mobygames.com/game/1157/half-life-opposing-force/trivia/) – installer patch, German version changes, GameStar award
+[^ref-51]: [Wikipedia – Half-Life (video game)](https://en.wikipedia.org/wiki/Half-Life_(video_game)) – 25th anniversary update to the Steam version, November 2023
