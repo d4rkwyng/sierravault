@@ -4,11 +4,11 @@ type: publisher
 founded: 2016
 headquarters: "Wiesbaden, Germany"
 parent_company: null
-last_updated: "2026-11-12"
+last_updated: "2026-12-09"
 ---
 # Assemble Entertainment
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ On October 8, 2026, Assemble announced on Steam that both games "will only be av
 [^ref-15]: [Cubed3 - Leisure Suit Larry: Wet Dreams Don't Dry Review (PC)](https://www.cubed3.com/games/reviews/pc/leisure-suit-larry-wet-dreams-dont-dry) - Return to 2D point-and-click "done things properly"; humour "not as funny as it could ... be"
 [^ref-16]: [Newsslash - Assemble Entertainment: Marcinek gründet neuen Publisher (Viktor Pulz, October 11, 2016)](https://www.newsslash.com/n/8400-assemble-entertainment-marcinek-gruendet-neuen-publisher) - Company founded by Kalypso Media Group co-founder Stefan Marcinek, starting in Wiesbaden
 [^ref-17]: [GamesWirtschaft - Gentlymad Studios schließt (September 12, 2025)](https://www.gameswirtschaft.de/wirtschaft/gentlymad-studios-schliesst-endzone-2-assemble-entertainment-120925/) - "Assemble Entertainment gibt es seit 2016"; Gentlymad closes end of September 2025; nine remaining staff incl. Marcinek and Gubala
-[^ref-18]: [Steam News: "Larry Is Retiring Soon" (Assemble Entertainment, October 8, 2026)](https://store.steampowered.com/news/app/765870/view/1846018067930701) - Both Wet Dreams games "will only be available on Steam until October 23"
+[^ref-18]: [Steam News: "Larry Is Retiring Soon" (Assemble Entertainment, October 8, 2026)](https://store.steampowered.com/news/app/765870/view/707785259656152016) - Both Wet Dreams games "will only be available on Steam until October 23"
 [^ref-19]: [Delisted Games - The last two Leisure Suit Larry games are being delisted on October 23rd](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) - Update of October 23, 2026: "GOG has confirmed that the games will be leaving their storefront today as well at 5pm EST"
 [^ref-20]: [Steam - Wet Dreams Don't Dry (app 765870)](https://store.steampowered.com/app/765870/) and [Wet Dreams Dry Twice (app 1373430)](https://store.steampowered.com/app/1373430/) - Checked October 26, 2026: "no longer available on the Steam store"
 [^ref-21]: [Apple iTunes lookup – App Store ID 1534751079 (Wet Dreams Dry Twice)](https://itunes.apple.com/lookup?id=1534751079&country=us) and [ID 1456383070 (Wet Dreams Don't Dry)](https://itunes.apple.com/lookup?id=1456383070&country=us) - Checked October 26, 2026: "resultCount":0 (no listing); ID 1441311278 likewise returns none

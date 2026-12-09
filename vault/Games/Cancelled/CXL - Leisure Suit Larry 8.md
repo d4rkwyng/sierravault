@@ -10,13 +10,13 @@ series: Leisure Suit Larry
 engine: Unknown (planned 3D)
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-09'
 description: '**Leisure Suit Larry 8: Lust in Space**, also known as **Leisure Suit Larry Explores Uranus**, was Al Lowe''s planned 3D sequel to Love for Sail!, cancelled by Sierra at the end of 1998 during contract negotiations.'
 tags: [adventure, al-lowe, leisure-suit-larry, sierra, cancelled]
 ---
 # Leisure Suit Larry 8: Lust in Space
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -224,7 +224,7 @@ Fan discussion has sometimes confused *Magna Cum Laude* with "Larry 8". In a 200
 
 [^ref-22]: [Game Developer – Playing Catch Up: Al Lowe](https://www.gamedeveloper.com/game-platforms/playing-catch-up-al-lowe) – Lowe, Scott Murphy and Mark Crowe "terminated during a massive layoff in February, 1999"
 
-[^ref-23]: [Steam – Larry Is Retiring Soon (Assemble Entertainment announcement, October 8, 2026)](https://store.steampowered.com/news/app/765870/view/1846018067930701) – Wet Dreams Don't Dry and Wet Dreams Dry Twice "will only be available on Steam until October 23", then removed from the store
+[^ref-23]: [Steam – Larry Is Retiring Soon (Assemble Entertainment announcement, October 8, 2026)](https://store.steampowered.com/news/app/765870/view/707785259656152016) – Wet Dreams Don't Dry and Wet Dreams Dry Twice "will only be available on Steam until October 23", then removed from the store
 
 [^ref-24]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"; asked to clean out his office
 

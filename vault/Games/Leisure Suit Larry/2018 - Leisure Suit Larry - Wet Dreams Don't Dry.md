@@ -11,7 +11,7 @@ engine: Unity
 composer: [Johannes Semm, Kai Rosenkranz]
 protagonist: Larry Laffer
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: 'Leisure Suit Larry: Wet Dreams Don''t Dry is the ninth installment in
   the Leisure Suit Larry series, a 2018 point-and-click adventure by CrazyBunch that
   sends Larry Laffer from the late 1980s into the age of smartphones and dating apps.'
@@ -19,7 +19,7 @@ tags: [2010s, adventure, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry: Wet Dreams Don't Dry
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -148,7 +148,7 @@ Hardcore Gamer greeted the release as Larry's return to point-and-click adventur
 
 Reviewers framed the game around whether Larry could still work for modern audiences: God is a Geek concluded that it "manages to avoid being completely out of touch and irrelevant to modern audiences"[^ref-4], and Destructoid called it "Solid and definitely has an audience"[^ref-6].
 
-In October 2026, Assemble announced that both Wet Dreams games would leave the Steam store after October 23, 2026, saying only that Larry was "getting ready to hang up his leisure suit"[^ref-49].
+In October 2026, Assemble announced that both Wet Dreams games would leave the Steam store after October 23, 2026, saying only that Larry was "getting ready to hang up his leisure suit"[^ref-49]. Both games were removed from Steam and GOG on October 23[^ref-49][^ref-57].
 
 ## Downloads
 
@@ -156,7 +156,7 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 - Formerly sold on GOG.com for PC and Mac, until it was removed in October 2026[^ref-36][^ref-54]
 - Formerly sold on [Steam](https://store.steampowered.com/app/765870/) for PC, until October 23, 2026[^ref-37]
 - Formerly sold on the Mac App Store, whose listing PCGamingWiki now marks as unavailable[^ref-26][^ref-57]
-- Formerly sold on the Xbox Store for Xbox One (from September 15, 2020)[^ref-38]; Delisted Games marked the Xbox Store listing as delisted on October 23, 2026[^ref-57], and on October 28, 2026 the Xbox Store page offered no purchase option[^ref-60]
+- Formerly sold on the Xbox Store for Xbox One (from September 15, 2020)[^ref-38]; Delisted Games marked the Xbox Store listing as delisted on October 23, 2026[^ref-57]
 - iOS version (August 7, 2019)[^ref-50]; no longer on the App Store (see note below)[^ref-56]
 
 **Other Platforms**
@@ -169,7 +169,7 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 >
 > The removal went ahead as announced. The Steam store pages for both games now state that they are "no longer available on the Steam store",[^ref-37] and Time Extension reported that both were also being withdrawn from GOG.[^ref-54] On October 23, Delisted Games reported that GOG had confirmed the games would leave its storefront "today as well at 5pm EST",[^ref-57] and PCGamingWiki lists the GOG release as "Delisted on October 23, 2026".[^ref-26] GOG's store pages for the two games now redirect to its general catalogue.
 >
-> The iOS version is no longer sold either: on October 26 and again on October 28, 2026, Apple's iTunes lookup returned no result for the iOS App Store ID that 2019 coverage of the iOS release linked to,[^ref-59][^ref-56] nor for the Mac App Store listing.[^ref-56]
+> The iOS version is no longer sold either: Apple's iTunes lookup returns no result for the iOS App Store ID that 2019 coverage of the iOS release linked to,[^ref-59][^ref-56] nor for the Mac App Store listing.[^ref-56]
 
 **Preservation**
 - Technical documentation available at [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Leisure_Suit_Larry:_Wet_Dreams_Don%27t_Dry)[^ref-26]
@@ -219,21 +219,20 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 [^ref-34]: [PC Gamer Sequel News](https://www.pcgamer.com/leisure-suit-larry-wet-dreams-dry-twice-delayed-to-october-23/) – Sequel development
 [^ref-35]: [TV Tropes YMMV Page](https://tvtropes.org/pmwiki/pmwiki.php/YMMV/LeisureSuitLarryWetDreamsDontDry) – Fan and critical consensus
 [^ref-36]: [GOG Store Page (Wayback, 2026-09-23)](http://web.archive.org/web/20260923164442/https://www.gog.com/en/game/leisure_suit_larry_wet_dreams_dont_dry) – Digital distribution availability (store page removed October 2026; the URL now redirects to GOG's catalogue)
-[^ref-37]: [Steam Store Page (app 765870)](https://store.steampowered.com/app/765870/) – Steam availability; checked October 24, 2026: "no longer available on the Steam store"
+[^ref-37]: [Steam Store Page (app 765870)](https://store.steampowered.com/app/765870/) – Steam availability; the store page reads "no longer available on the Steam store"
 [^ref-38]: [TheXboxHub Console News (Wayback copy, March 27, 2023)](https://web.archive.org/web/20230327074725/https://www.thexboxhub.com/wet-dreams-dont-dry-as-leisure-suit-larry-comes-to-xbox-one/) – Console platform availability
 [^ref-47]: [Indie Game Reviewer](https://indiegamereviewer.com/leisure-suit-larry-wet-dreams-dont-dry-review/) – Independent review perspective
 [^ref-48]: [Metacritic Main Page](https://www.metacritic.com/game/leisure-suit-larry-wet-dreams-dont-dry/) – Aggregate review data
-[^ref-49]: [Steam News: "Larry Is Retiring Soon" (Assemble Entertainment, October 8, 2026)](https://store.steampowered.com/news/app/765870/view/1846018067930701) – Announcement that both Wet Dreams games leave Steam after October 23, 2026
+[^ref-49]: [Steam News: "Larry Is Retiring Soon" (Assemble Entertainment, October 8, 2026)](https://store.steampowered.com/news/app/765870/view/707785259656152016) – Announcement that both Wet Dreams games leave Steam after October 23, 2026
 [^ref-50]: [Shacknews: "Leisure Suit Larry: Wet Dreams Don't Dry out on iOS now" (Brittany Vincent, August 7, 2019)](https://www.shacknews.com/article/113284/leisure-suit-larry-wet-dreams-dont-dry-out-on-ios-now) – iOS release
 [^ref-51]: [PC Gamer: "Leisure Suit Larry is about to take his final bow" (Andy Chalk, October 9, 2026)](https://www.pcgamer.com/games/adventure/leisure-suit-larry-is-about-to-take-his-final-bow/) – Retrospective assessment of the game
 [^ref-52]: [Metacritic PS4 Critic Reviews](https://www.metacritic.com/game/leisure-suit-larry-wet-dreams-dont-dry/critic-reviews/?platform=playstation-4) – PS4 Metascore 71
 [^ref-53]: [Metacritic Xbox One Critic Reviews](https://www.metacritic.com/game/leisure-suit-larry-wet-dreams-dont-dry/critic-reviews/?platform=xbox-one) – Xbox One Metascore 72
 [^ref-54]: [Time Extension – 'Get Them Now or Never' - Leisure Suit Larry's Last Releases To Be Delisted From Steam And GoG This Month](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) – Kris Moyse, October 9, 2026; Assemble Entertainment removing both Wet Dreams games from Steam and GOG on October 23
-[^ref-56]: [Apple iTunes lookup – App Store ID 1456383070](https://itunes.apple.com/lookup?id=1456383070&country=us) – iOS listing; checked October 26 and October 28, 2026: "resultCount":0 (no listing). The Mac App Store listing, ID 1441311278 (per PCGamingWiki), likewise returned no results on both dates
+[^ref-56]: [Apple iTunes lookup – App Store ID 1456383070](https://itunes.apple.com/lookup?id=1456383070&country=us) – iOS listing; the lookup returns "resultCount":0 (no listing). The Mac App Store listing, ID 1441311278 (per PCGamingWiki), likewise returns no result
 [^ref-57]: [Delisted Games – "The last two Leisure Suit Larry games are being delisted on October 23rd"](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) – October 8, 2026, updated October 23, 2026: GOG removal at 5pm EST; Xbox Store link struck through as delisted; Mac link to App Store ID 1441311278
-[^ref-58]: [Steam Store Page – Leisure Suit Larry - Wet Dreams Don't Dry Soundtrack (app 975530)](https://store.steampowered.com/app/975530/) – checked October 28, 2026: "no longer available on the Steam store"
+[^ref-58]: [Steam Store Page – Leisure Suit Larry - Wet Dreams Don't Dry Soundtrack (app 975530)](https://store.steampowered.com/app/975530/) – "no longer available on the Steam store"
 [^ref-59]: [iphone-ticker.de – "Wet Dreams Don't Dry: Leisure Suit Larry springt aufs iPhone" (August 8, 2019)](https://www.iphone-ticker.de/wet-dreams-dont-dry-leisure-suit-larry-springt-aufs-iphone-144983/) – iOS release coverage linking App Store ID 1456383070
-[^ref-60]: [Xbox Store – Leisure Suit Larry - Wet Dreams Don't Dry](https://www.xbox.com/en-US/games/store/leisure-suit-larry-wet-dreams-dont-dry/9P270NDWMQ2H) – checked October 28, 2026: no purchasable offer listed for the product
 [^ref-61]: [Video Games Chronicle: "After the first seven Leisure Suit Larry games were delisted last year, the last two are joining them" (Chris Scullion, October 9, 2026)](https://www.videogameschronicle.com/news/after-the-first-seven-leisure-suit-larry-games-were-delisted-last-year-the-last-two-are-joining-them/) – Codemasters licence to Assemble for exclusive online distribution rights (2018 Steam message); Phil Salvador's suggestion on Bluesky
 [^ref-62]: [Game*Spark: Leisure Suit Larry series Steam versions to be delisted (May 1, 2025)](https://www.gamespark.jp/article/2025/05/01/152148.html) – Japanese-language report of the 2025 delisting of seven earlier Larry games; Codemasters licence and Phil Salvador's suggestion
 [^ref-63]: [Wikipedia - Jan Rabson](https://en.wikipedia.org/wiki/Jan_Rabson) – Video games table lists Rabson as Larry Laffer from Leisure Suit Larry 6 (1993) through Wet Dreams Don't Dry (2018)
