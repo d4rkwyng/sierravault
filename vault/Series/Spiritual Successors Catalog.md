@@ -4,15 +4,15 @@ type: series_overview
 created_by: "Various Sierra alumni and adventure-game indie developers"
 developer: "Multiple — Pinkerton Road, Guys From Andromeda, Phoenix Online, Infamous Quests, etc."
 first_release: 1993
-last_release: 2023
+last_release: 2025
 total_games: 19
 genre: "Adventure (Sierra-tradition)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-09"
 ---
 
 # Spiritual Successors Catalog
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ Formed in 2004 as Phoenix Freeware Online to make the fan King's Quest sequel *T
 
 ### Infamous Quests
 
-Founded in 2012 by Steven Alexander and Shawn Mills, ex-members of [[Infamous Adventures]] (the group behind the [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III Remake]] and [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]]).[^ref-8] Their original games are [[2014 - Quest for Infamy|Quest for Infamy]] (2014) and [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] (released January 26, 2016).[^ref-8][^ref-16] In an October 15, 2025 Infamous Quests Patreon post, Steven Alexander wrote that the studio "couldn't go on as a full-time game development company" after *Order of the Thorne*; the *Quest for Infamy* prequel *Roehm to Ruin* "has been completed for a while, except for some voice acting," while *Fortress of Fire* is "in a real state of limbo."[^ref-19]
+Founded in 2012 by Steven Alexander and Shawn Mills, ex-members of [[Infamous Adventures]] (the group behind the [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III Remake]] and [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]]).[^ref-8] Their original games are [[2014 - Quest for Infamy|Quest for Infamy]] (2014) and [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] (released January 26, 2016).[^ref-8][^ref-16] In an October 15, 2025 Infamous Quests Patreon post, the studio wrote that it "couldn't go on as a full-time game development company" after *Order of the Thorne*; the *Quest for Infamy* prequel *Roehm to Ruin* "has been completed for a while, except for some voice acting," while *Fortress of Fire* is "in a real state of limbo."[^ref-19]
 
 ### Ken & Roberta Williams (Cygnus Entertainment)
 
@@ -86,7 +86,7 @@ Ken and Roberta Williams returned to game development at Cygnus Entertainment, w
 
 ### Damon Slye (Mad Otter Games)
 
-[[Damon Slye]], who founded Dynamix with Jeff Tunnell in 1984, founded Mad Otter Games in 2007; its *Ace of Aces* (2008), a World War I dogfighting game, ran on the InstantAction browser-game network.[^ref-1][^ref-22] It is a flight game rather than an adventure, included here for its Dynamix lineage. In 2013 Slye tried to raise $250,000 on Kickstarter for a new Red Baron game; the campaign failed and the game was never released — see [[CXL - Red Baron (2013 Remake)|the Cancelled Game Index entry]].[^ref-25]
+[[Damon Slye]], who founded Dynamix with Jeff Tunnell in 1984, founded Mad Otter Games in 2007; its *Ace of Aces* (2008), a World War I dogfighting game, ran on the InstantAction browser-game network.[^ref-1][^ref-22][^ref-47] It is a flight game rather than an adventure, included here for its Dynamix lineage. In 2013 Slye tried to raise $250,000 on Kickstarter for a new Red Baron game; the campaign failed and the game was never released — see [[CXL - Red Baron (2013 Remake)|the Cancelled Game Index entry]].[^ref-25]
 
 ### Jim Walls (Precinct — cancelled)
 
@@ -113,7 +113,7 @@ Crowdfunding has been central: *Hero-U* used two Kickstarter campaigns,[^ref-12]
 
 ## Playing Today
 
-Store listings checked on November 11, 2026 (Steam prices as shown that day, US dollars). A dash in the GOG column means no listing was found at the checked store address.
+Steam prices are list prices in US dollars. A dash in the GOG column means no GOG store listing was found.
 
 | Game | Steam | GOG |
 |------|-------|-----|
@@ -132,7 +132,7 @@ Store listings checked on November 11, 2026 (Steam prices as shown that day, US 
 | [[2023 - Colossal Cave 3D Adventure\|Colossal Cave 3D Adventure]] | $24.99; Windows, Mac, Linux[^ref-38] | Yes[^ref-41] |
 | [[2023 - Summer Daze - Tilly's Tale\|Summer Daze: Tilly's Tale]] | $19.99; Windows, Mac, Linux[^ref-37] | — |
 
-A Steam store search on the same date found no listing for Blue Force, Shannara or Ace of Aces. *Order of the Thorne: Fortress of Fire* and *Quest for Infamy: Roehm to Ruin* are unreleased.
+A Steam store search finds no listing for Blue Force, Shannara or Ace of Aces. *Order of the Thorne: Fortress of Fire* and *Quest for Infamy: Roehm to Ruin* are unreleased.
 
 ## See Also
 
@@ -164,10 +164,10 @@ A Steam store search on the same date found no listing for Blue Force, Shannara 
 [^ref-16]: [Steam — The Order of the Thorne: The King's Challenge](https://store.steampowered.com/app/425600/) — Infamous Quests; released January 26, 2016
 [^ref-17]: [Steam — Cluck Yegger in Escape From The Planet of The Poultroid](https://store.steampowered.com/app/416800/Cluck_Yegger_in_Escape_From_The_Planet_of_The_Poultroid/) — Guys From Andromeda LLC; released November 9, 2015
 [^ref-18]: [Steam — SpaceVenture](https://store.steampowered.com/app/1374960/SpaceVenture/) — Guys from Andromeda; Early Access April 1, 2025; full release December 23, 2025
-[^ref-19]: [Patreon — Infamous Quests, "Updates on RtR and Fortress of Fire" (October 15, 2025)](https://www.patreon.com/posts/141274312) — Posted on the studio's account and written by Steven Alexander ("Between Shawn, James (Broomie) & I"); status of Roehm to Ruin and Fortress of Fire
+[^ref-19]: [Patreon — Infamous Quests, "Updates on RtR and Fortress of Fire" (October 15, 2025)](https://www.patreon.com/posts/141274312) — Posted on the studio's account (unsigned; "Between Shawn, James (Broomie) & I"); status of Roehm to Ruin and Fortress of Fire
 [^ref-20]: [Kotaku — 12 Years Late, This Kickstarter-Funded Tribute To A Legendary Adventure Game Series Is A Complete Disaster](https://kotaku.com/spaceventure-space-quest-kickstarter-steam-disaster-1851774747) — John Walker, April 4, 2025
 [^ref-21]: [MobyGames — Blue Force](https://www.mobygames.com/game/1478/blue-force/) — Developed and published by Tsunami Media, Inc. (1993)
-[^ref-22]: [Wikipedia — InstantAction](https://en.wikipedia.org/wiki/InstantAction) — Browser-based game network; Ace of Aces "a World War I dog-fighting game" by Mad Otter Games
+[^ref-22]: [Wikipedia — InstantAction](https://en.wikipedia.org/wiki/InstantAction) — Browser-based game network; Ace of Aces "a World War I dog-fighting game"
 [^ref-23]: [The Digital Antiquarian — Shannara (or, Bookware Mark 2)](https://www.filfre.net/2021/09/shannara-or-bookware-mark-2/) — Jimmy Maher, September 17, 2021: "Corey and Lori Ann Cole, the game's out-of-house design team"; original story between the first and second Shannara books
 [^ref-24]: [Legend Entertainment — Company Information (Wayback, January 1997)](https://web.archive.org/web/19970110031944/http://www.legendent.com/compinfo/compinfo.html) — "In the fall of 1995, Legend published both Shannara… and Mission Critical"; "Shannara (December 1995)"
 [^ref-25]: [Polygon — The Red Baron prepares to fly again](https://www.polygon.com/2015/9/22/9354153/the-red-baron-is-ready-to-fly-again/) — September 22, 2015: "In 2013, Slye attempted to raise $250,000 on Kickstarter to fund a remake… The campaign failed."
@@ -175,20 +175,21 @@ A Steam store search on the same date found no listing for Blue Force, Shannara 
 [^ref-27]: [Kickstarter — Precinct (Wayback, August 15, 2013)](http://web.archive.org/web/20130815171335/http://www.kickstarter.com/projects/precinctgame/precinct) — "$85,756 pledged of $500,000 goal"; "Funding for this project was canceled by the project creator on August 6."
 [^ref-28]: [Wikipedia — Al Emmo and the Lost Dutchman's Mine](https://en.wikipedia.org/wiki/Al_Emmo_and_the_Lost_Dutchman%27s_Mine) — "pays homage to the classic point-and-click adventure games popularized by Sierra and LucasArts during the 1980s and 1990s"
 [^ref-29]: [Wikipedia — Infamous Quests](https://en.wikipedia.org/wiki/Infamous_Quests) — Founded in 2012 by Steven Alexander and Shawn Mills, who previously founded Infamous Adventures; Quest for Infamy "inspired by Sierra's Quest for Glory series"
-[^ref-30]: [Steam — Al Emmo and the Lost Dutchman's Mine](https://store.steampowered.com/app/296850/Al_Emmo_and_the_Lost_Dutchmans_Mine/) — Developer and publisher Himalaya Studios; $9.99, Windows and Linux (checked November 11, 2026)
-[^ref-31]: [Steam — Gray Matter](https://store.steampowered.com/app/260570/Gray_Matter/) — $9.99, Windows (checked November 11, 2026)
-[^ref-32]: [Steam — Cognition: An Erica Reed Thriller](https://store.steampowered.com/app/242780/Cognition_An_Erica_Reed_Thriller/) — Developer Phoenix Online Studios; $14.99, Windows and Mac (checked November 11, 2026)
-[^ref-33]: [Steam — Moebius: Empire Rising](https://store.steampowered.com/app/264520/Moebius_Empire_Rising/) — $14.99, Windows, Mac and Linux (checked November 11, 2026)
-[^ref-34]: [Steam — Quest for Infamy](https://store.steampowered.com/app/264560/Quest_for_Infamy/) — Developer Infamous Quests; $9.99, Windows and Linux (checked November 11, 2026)
-[^ref-35]: [Steam — Fester Mudd: Curse of the Gold - Episode 1](https://store.steampowered.com/app/253310/) — $9.99, Windows, Mac and Linux; "Copyright 2013 Prank Ltd. Published by Replay Games" (checked November 11, 2026)
-[^ref-36]: [Steam — Hero-U: Rogue to Redemption](https://store.steampowered.com/app/375440/HeroU_Rogue_to_Redemption/) — Developer and publisher Transolar Games; "by Lori and Corey Cole, creators of the acclaimed Quest for Glory series"; $29.99, Windows, Mac and Linux (checked November 11, 2026)
-[^ref-37]: [Steam — Summer Daze: Tilly's Tale](https://store.steampowered.com/app/1139490/Summer_Daze_Tillys_Tale/) — $19.99, Windows, Mac and Linux (checked November 11, 2026)
-[^ref-38]: [Steam — Colossal Cave](https://store.steampowered.com/app/2215540/Colossal_Cave/) — Developer and publisher Cygnus Entertainment; $24.99, Windows, Mac and Linux (checked November 11, 2026)
-[^ref-39]: [GOG — Quest for Infamy](https://www.gog.com/en/game/quest_for_infamy) — Store page in stock (checked November 11, 2026)
-[^ref-40]: [GOG — Hero-U: Rogue to Redemption](https://www.gog.com/en/game/herou_rogue_to_redemption) — Store page in stock (checked November 11, 2026)
-[^ref-41]: [GOG — Colossal Cave](https://www.gog.com/en/game/colossal_cave) — Store page in stock (checked November 11, 2026)
-[^ref-42]: [GOG — Moebius: Empire Rising](https://www.gog.com/en/game/moebius) — Store page in stock (checked November 11, 2026)
-[^ref-43]: [GOG — Cognition: Game of the Year Edition](https://www.gog.com/en/game/cognition_an_erica_reed_thriller) — Store page in stock (checked November 11, 2026)
-[^ref-44]: [GOG — Mage's Initiation: Reign of the Elements](https://www.gog.com/en/game/mages_initiation_reign_of_the_elements) — Store page in stock (checked November 11, 2026)
+[^ref-30]: [Steam — Al Emmo and the Lost Dutchman's Mine](https://store.steampowered.com/app/296850/Al_Emmo_and_the_Lost_Dutchmans_Mine/) — Developer and publisher Himalaya Studios; $9.99, Windows and Linux
+[^ref-31]: [Steam — Gray Matter](https://store.steampowered.com/app/260570/Gray_Matter/) — $9.99, Windows
+[^ref-32]: [Steam — Cognition: An Erica Reed Thriller](https://store.steampowered.com/app/242780/Cognition_An_Erica_Reed_Thriller/) — Developer Phoenix Online Studios; $14.99, Windows and Mac
+[^ref-33]: [Steam — Moebius: Empire Rising](https://store.steampowered.com/app/264520/Moebius_Empire_Rising/) — $14.99, Windows, Mac and Linux
+[^ref-34]: [Steam — Quest for Infamy](https://store.steampowered.com/app/264560/Quest_for_Infamy/) — Developer Infamous Quests; $9.99, Windows and Linux
+[^ref-35]: [Steam — Fester Mudd: Curse of the Gold - Episode 1](https://store.steampowered.com/app/253310/) — $9.99, Windows, Mac and Linux; "Copyright 2013 Prank Ltd. Published by Replay Games"
+[^ref-36]: [Steam — Hero-U: Rogue to Redemption](https://store.steampowered.com/app/375440/HeroU_Rogue_to_Redemption/) — Developer and publisher Transolar Games; "by Lori and Corey Cole, creators of the acclaimed Quest for Glory series"; $29.99, Windows, Mac and Linux
+[^ref-37]: [Steam — Summer Daze: Tilly's Tale](https://store.steampowered.com/app/1139490/Summer_Daze_Tillys_Tale/) — $19.99, Windows, Mac and Linux
+[^ref-38]: [Steam — Colossal Cave](https://store.steampowered.com/app/2215540/Colossal_Cave/) — Developer and publisher Cygnus Entertainment; $24.99, Windows, Mac and Linux
+[^ref-39]: [GOG — Quest for Infamy](https://www.gog.com/en/game/quest_for_infamy) — Store page in stock
+[^ref-40]: [GOG — Hero-U: Rogue to Redemption](https://www.gog.com/en/game/herou_rogue_to_redemption) — Store page in stock
+[^ref-41]: [GOG — Colossal Cave](https://www.gog.com/en/game/colossal_cave) — Store page in stock
+[^ref-42]: [GOG — Moebius: Empire Rising](https://www.gog.com/en/game/moebius) — Store page in stock
+[^ref-43]: [GOG — Cognition: Game of the Year Edition](https://www.gog.com/en/game/cognition_an_erica_reed_thriller) — Store page in stock
+[^ref-44]: [GOG — Mage's Initiation: Reign of the Elements](https://www.gog.com/en/game/mages_initiation_reign_of_the_elements) — Store page in stock
 [^ref-45]: [Steam — Gold Rush! 2](https://store.steampowered.com/app/609100/Gold_Rush_2/) — Developer and publisher Sunlight Games; "The story of the sequel came from the pen of the developers of the original game"
-[^ref-46]: [GOG — Order of the Thorne: The King's Challenge](https://www.gog.com/en/game/order_of_the_thorne_the_kings_challenge) — Store page in stock (checked November 12, 2026)
+[^ref-46]: [GOG — Order of the Thorne: The King's Challenge](https://www.gog.com/en/game/order_of_the_thorne_the_kings_challenge) — Store page in stock
+[^ref-47]: [Giant Bomb — Mad Otter Games](https://giantbomb.com/wiki/Companies/Mad_Otter_Games) — company page listing Ace of Aces (2008), "a multiplayer flight combat simulator, built on Garage Game's 'Torque' engine and previously available on their InstantAction web gaming service"
