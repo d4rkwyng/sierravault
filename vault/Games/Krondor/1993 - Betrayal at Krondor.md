@@ -10,7 +10,7 @@ series: Krondor
 engine: 3Space
 protagonist: Gorath, Locklear, Owyn, James, Patrus, Pug
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Jan Paul Moorhead]
 description: 'Betrayal at Krondor is a role-playing game developed by Dynamix and
   published by Sierra On-Line, released on June 22, 1993 for MS-DOS. Set in Raymond
@@ -20,7 +20,7 @@ tags: [1990s, dynamix, krondor, rpg, sierra]
 ---
 # Betrayal at Krondor
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -99,7 +99,7 @@ Betrayal at Krondor received widespread critical acclaim upon release, with revi
 
 **Dragon magazine \#199** offered a more measured assessment, with Sandy Petersen giving 2 out of 5 stars while acknowledging the "well-rendered" visuals and "rather entertaining plot," though criticizing "dull maintenance activities."[^ref-1][^ref-3]
 
-**Quandary** (1996) awarded 4.5 out of 5, calling it "no ordinary role-playing game."[^ref-1]
+**Quandary** rated it 90%.[^ref-24]
 
 ### Modern Assessment
 
@@ -188,14 +188,14 @@ Jeff Tunnell originally wanted to adapt Feist's 1985 novel Silverthorn, but Cutt
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | June 22, 1993 | DOS (Floppy) | Initial release on seven 3½" disks[^ref-1] |
-| 1.01 | 1993 | DOS | Bug fix patch[^ref-15] |
+| 1.01 | — | DOS | Bug fix patch[^ref-15] |
 | 1.02 | 1993 | DOS | Final patch release[^ref-15] |
 | CD-ROM | 1994 | DOS/Windows | CD-audio soundtrack, Feist interview, hint program[^ref-1] |
 | SierraOriginals | 1996 | DOS | Budget line re-release[^ref-1] |
 | Free Download | 1997 | DOS | Promotional release for Betrayal in Antara (no longer available)[^ref-1] |
 | Hardcover Bundle | 1998 | DOS | Bundled with Krondor: The Betrayal book, PDF manual[^ref-1] |
 | GOG.com | March 30, 2010 | Windows (DOSBox) | Digital re-release with DOSBox emulation[^ref-35] |
-| Steam | December 15, 2016 | Windows (DOSBox) | Part of Betrayal Collection[^ref-27] |
+| Steam | — | Windows (DOSBox) | Part of Betrayal Collection[^ref-27] |
 
 ### Technical Issues
 
@@ -262,7 +262,7 @@ The game accumulated numerous accolades:
 ### Collections
 
 The game has appeared in several compilations:
-- **Betrayal Collection** (Steam, December 15, 2016) – Bundled with Betrayal in Antara[^ref-27]
+- **Betrayal Collection** (Steam) – Bundled with Betrayal in Antara[^ref-27]
 - **GOG.com bundle** – Packaged with Betrayal in Antara[^ref-26]
 
 ### Fan Projects
@@ -334,10 +334,10 @@ Betrayal at Krondor spawned both official and unofficial successors:
 [^ref-21]: [MobyGames – Unicorn Lynx Review](https://www.mobygames.com/game/285/betrayal-at-krondor/user-review/2460737/) – BioWare influence, critical analysis
 [^ref-22]: [IGN – Top 100 RPGs (archived)](https://web.archive.org/web/20260116000133/https://www.ign.com/lists/top-100-rpgs/92) – Chris Reed quotes, ranking
 [^ref-23]: [MobyGames Reviews Page](https://www.mobygames.com/game/285/betrayal-at-krondor/reviews/) – community reviews, bug reports
-[^ref-24]: [MobyGames – Betrayal at Krondor](https://www.mobygames.com/game/285/betrayal-at-krondor/) – credits, ratings, awards, technical specs; as of November 11, 2026: critics 85% (18 reviews), Moby Score 7.9, players 106 ratings
-[^ref-25]: [IMDB – Betrayal at Krondor](https://www.imdb.com/title/tt0375599/) – user ratings and reviews; 8.5/10 from 88 ratings as of November 11, 2026
-[^ref-26]: [GOG.com Store Page](https://www.gog.com/en/game/betrayal_at_krondor) – user reviews, system requirements; 4.6/5 average from 91 reviews (1,280 ratings) as of November 11, 2026
-[^ref-27]: [Steam Store – Betrayal Collection](https://store.steampowered.com/app/559640/Betrayal_Collection/) – user reviews, awards, system requirements; Very Positive, 90% of 132 user reviews positive as of November 11, 2026
+[^ref-24]: [MobyGames – Betrayal at Krondor](https://www.mobygames.com/game/285/betrayal-at-krondor/) – credits, ratings, awards, technical specs; critics 85% (18 reviews), Moby Score 7.9, players 106 ratings; Quandary 90%
+[^ref-25]: [IMDB – Betrayal at Krondor](https://www.imdb.com/title/tt0375599/) – user ratings and reviews; 8.5/10 from 88 ratings
+[^ref-26]: [GOG.com Store Page](https://www.gog.com/en/game/betrayal_at_krondor) – user reviews, system requirements; 4.6/5 average from 91 reviews (1,280 ratings)
+[^ref-27]: [Steam Store – Betrayal Collection](https://store.steampowered.com/app/559640/Betrayal_Collection/) – user reviews, awards, system requirements; Very Positive, 90% of 136 user reviews positive
 [^ref-28]: [Neal Hallford – Krondor Confidential Part I](https://www.nealhallford.com/p/krondor-confidential-part-i) – development origins, team formation
 [^ref-29]: [Neal Hallford Tumblr – Remaster FAQ](https://nealiios.tumblr.com/post/141194355948/betrayal-at-krondor-remastered-faq/amp) – team size, development time
 [^ref-30]: [Retro365 – 30th Anniversary](https://retro365.blog/2023/05/18/betrayal-at-krondor-celebrating-30-years/) – development history, office locations
