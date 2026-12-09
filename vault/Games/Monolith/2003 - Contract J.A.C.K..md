@@ -10,7 +10,7 @@ series: No One Lives Forever
 engine: LithTech Jupiter
 protagonist: John Jack
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: Contract J.A.C.K. (where J.A.C.K. stands for "Just Another Contract Killer")
   is a 2003 first-person shooter developed by Monolith Productions and published by
   Sierra Entertainment, a prequel to No One Lives Forever 2.
@@ -18,7 +18,7 @@ tags: [2000s, no-one-lives-forever, shooter, sierra]
 ---
 # Contract J.A.C.K.
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -59,7 +59,7 @@ Unlike its predecessors, the game completely removes the ability to search bodie
 
 ### Structure and Progression
 
-The game consists of 15 missions spread across 7 chapters,[^ref-22] although its product description advertised "ten new single-player levels."[^ref-29] GameSpot finished the campaign in about four hours and PC Gamer in "just over five hours," making it significantly shorter than previous entries in the series.[^ref-4][^ref-13] Unlike *NOLF* and *NOLF 2*, which featured skill progression systems allowing Cate Archer to upgrade her abilities, Jack has no upgrade paths available—he cannot increase his health or armor values.[^ref-17]
+The game consists of 15 missions spread across 7 chapters,[^ref-22] although the official description on MobyGames advertised "over 10 singleplayer levels."[^ref-18] GameSpot finished the campaign in about four hours and PC Gamer in "just over five hours," making it significantly shorter than previous entries in the series.[^ref-4][^ref-13] Unlike *NOLF* and *NOLF 2*, which featured skill progression systems allowing Cate Archer to upgrade her abilities, Jack has no upgrade paths available—he cannot increase his health or armor values.[^ref-17]
 
 The chapters take Jack through varied environments:[^ref-48]
 
@@ -83,7 +83,7 @@ The game includes multiplayer for 2-16 players via Internet or LAN connection,[^
 
 ### Contemporary Reviews
 
-Contract J.A.C.K. received predominantly negative to mixed reviews upon release, with critics universally lamenting the removal of elements that made the *No One Lives Forever* series distinctive.
+Contract J.A.C.K. received predominantly negative to mixed reviews upon release, with many critics lamenting the removal of elements that made the *No One Lives Forever* series distinctive.
 
 GameSpot awarded the game 5.9 out of 10, with reviewer Brett Todd calling it "merely a mediocre shoot-'em-up that can be finished in four hours."[^ref-4] Todd noted that "the sense of humor, varied mission design, nifty Bond-inspired thingamajigs, and even the groovy 1960s threads have been swapped for a straight focus on action that strips the franchise of its identity and charm."[^ref-4]
 
@@ -123,11 +123,11 @@ Gaming Pastime's retrospective noted that "Contract J.A.C.K. tells the weakest a
 
 **Aggregate Scores:**
 - **Metacritic:** 56/100 (20 critic reviews: 10% positive, 60% mixed, 30% negative)[^ref-24]
-- **Metacritic User Score:** 5.8/10 (24 ratings)[^ref-24]
+- **Metacritic User Score:** 5.8/10 (28 ratings)[^ref-24]
 - **MobyGames Critics Average:** 60%[^ref-18]
-- **MobyGames:** 6.3/10 (33 player ratings, as of October 2026)[^ref-18]
-- **IMDB:** 5.7/10 (94 ratings)[^ref-12]
-- **Amazon Customer Reviews:** 2.6/5 stars (45 reviews)[^ref-29]
+- **MobyGames:** Moby Score 6.3; critics 62% (31 ratings); players 3.1/5 (33 ratings)[^ref-18]
+- **IMDB:** 5.9/10 (102 ratings)[^ref-12]
+- **Amazon Customer Reviews:** 3.4/5 stars (45 ratings)[^ref-29]
 - **MyAbandonware User Rating:** 4.47/5[^ref-30]
 
 ## Development
@@ -232,7 +232,7 @@ The game contains numerous references to the broader *No One Lives Forever* seri
 - **The Drunken Scotsman:** Jack's flat is located above this bar, which contains various advertisement graphics from *NOLF 1* and *NOLF 2*.[^ref-17]
 
 **Trivia:**
-- The product description advertised "ten new single-player levels," while GameSpy counted 15 missions over seven chapters.[^ref-29][^ref-22]
+- The product description advertised "over 10 singleplayer levels," while GameSpy counted 15 missions over seven chapters.[^ref-18][^ref-22]
 - Jack has only two lines of dialogue throughout the entire game.[^ref-12]
 - The German package included a full version of *NOLF 2*.[^ref-32]
 - The Bacalov Corrector hand cannons prominently featured on the box are only available near the end of the game.[^ref-8]
@@ -254,7 +254,7 @@ The game contains numerous references to the broader *No One Lives Forever* seri
 
 4Players noted that although both earlier *NOLF* games had been praised by critics, neither had achieved commercial success, and suggested this prompted Monolith's change of approach.[^ref-32] The game sold at a "budget-skewed $30 price."[^ref-13] Soon after release, IGN's reviewer pointed out that *NOLF* and *NOLF 2* could be picked up in the bargain bin for less, combined, than Contract J.A.C.K. itself.[^ref-3]
 
-Contract J.A.C.K. turned out to be the last entry in the *No One Lives Forever* series so far.[^ref-27] Monolith, absorbed into Warner Bros. Interactive, went on to release *F.E.A.R.* and *Condemned: Criminal Origins* in 2005—two "mega-hits," as TheGamer put it.[^ref-39]
+Contract J.A.C.K. turned out to be the last entry in the *No One Lives Forever* series so far.[^ref-54] Monolith, absorbed into Warner Bros. Interactive, went on to release *F.E.A.R.* and *Condemned: Criminal Origins* in 2005—two "mega-hits," as TheGamer put it.[^ref-39]
 
 ### Collections
 
@@ -294,7 +294,7 @@ The game is currently unavailable through legitimate digital storefronts due to 
 - [MyAbandonware](https://www.myabandonware.com/game/contract-j-a-c-k-dvt)[^ref-30]
 
 **Patches & Fixes:**
-- [PCGamingWiki Community – official v1.1 patch mirror](https://community.pcgamingwiki.com/files/file/315-contract-jack-patch/) – 1,440 downloads (as of November 2026)[^ref-46]
+- [PCGamingWiki Community – official v1.1 patch mirror](https://community.pcgamingwiki.com/files/file/315-contract-jack-patch/)[^ref-46]
 - [ModDB – Patch v1.1 US English](https://www.moddb.com/games/contract-jack/downloads/contract-jack-v11-us-english-patch)[^ref-40]
 
 ## See Also
@@ -320,7 +320,7 @@ The game is currently unavailable through legitimate digital storefronts due to 
 [^ref-15]: [Sierra Chest – Contract J.A.C.K. Easter Eggs](https://sierrachest.com/index.php?a=games&id=124&title=contract-jack&fld=eggs) – easter eggs and references
 [^ref-16]: [Neoseeker – Contract J.A.C.K. Cheats](https://www.neoseeker.com/nolf-contractjack/cheats/pc/) – cheat codes and activation method
 [^ref-17]: [NOLF Wiki – Contract J.A.C.K.](https://nolf.fandom.com/wiki/Contract_J.A.C.K.) – gameplay differences, location details, Man-Handler weapon
-[^ref-18]: [MobyGames – Contract J.A.C.K.](https://www.mobygames.com/game/11245/contract-jack/) – official description, Moby score (6.3 from 33 player ratings), censorship, trivia, awards, Special Edition
+[^ref-18]: [MobyGames – Contract J.A.C.K.](https://www.mobygames.com/game/11245/contract-jack/) – official description, Moby Score 6.3, critics 62% (31 ratings), players 3.1/5 (33 ratings), censorship, trivia, awards, Special Edition
 [^ref-19]: [Cheatbook – Contract J.A.C.K. Walkthrough](https://www.cheatbook.de/wfiles/contractjack.htm) – gameplay description
 [^ref-21]: [IMFDB – Contract J.A.C.K.](https://www.imfdb.org/wiki/Contract_J.A.C.K.) – weapon identifications (Desert Eagle Mark XIX, Contender as "Bakalov Corrector"), anachronism notes
 [^ref-22]: [GameSpy – Contract J.A.C.K. Review](http://pc.gamespy.com/pc/contract-jack/6344p1.html) – "Average" rating, 15 missions over 7 chapters, asset recycling
@@ -328,8 +328,8 @@ The game is currently unavailable through legitimate digital storefronts due to 
 [^ref-24]: [Metacritic – Contract J.A.C.K. Critic Reviews](https://www.metacritic.com/game/contract-j-a-c-k/critic-reviews/) – aggregate scores, individual publication reviews
 [^ref-25]: [Jeuxvideo.com – Contract J.A.C.K. Test](https://www.jeuxvideo.com/articles/0000/00003703_test.htm) – French review score 13/20
 [^ref-26]: [Gaming Pastime – Contract Jack Review](https://gamingpastime.com/contract-jack-review/) – retrospective analysis, story criticism
-[^ref-27]: [Sierra Chest – Contract J.A.C.K. Overview](https://www.sierrachest.com/index.php?a=games&id=124&title=contract-jack&fld=general) – story setup (Malta test, Il Pazzo), seven chapters, critical assessment, last entry in the series
-[^ref-29]: [Amazon.com – Contract J.A.C.K.](https://www.amazon.com/Contract-J-C-K-PC/dp/B0000A4F0R) – customer reviews, product features ("ten new single-player levels", level-building tools)
+[^ref-27]: [Sierra Chest – Contract J.A.C.K. Overview](https://www.sierrachest.com/index.php?a=games&id=124&title=contract-jack&fld=general) – story setup (Malta test, Il Pazzo), seven chapters and critical assessment
+[^ref-29]: [Amazon.com – Contract J.A.C.K.](https://www.amazon.com/Contract-J-C-K-PC/dp/B0000A4F0R) – customer reviews, product features (level-building tools)
 [^ref-30]: [MyAbandonware – Contract J.A.C.K.](https://www.myabandonware.com/game/contract-j-a-c-k-dvt) – user rating, compatibility issues
 [^ref-32]: [Wayback Machine – 4Players.de Review](https://web.archive.org/web/20210711230151/https://www.4players.de/4players.php/dispbericht/PC-CDROM/Test/3681/2472/0/Contract_JACK.html) – German review by Paul Kautz (21.12.2003): 68/100 rating, German bundle, commercial failure context, no upgrade system, Serious Sam-level enemy numbers
 [^ref-33]: [GameSpy – Contract J.A.C.K. Review Page 2](http://pc.gamespy.com/pc/contract-jack/6344p2.html) – cut content, original narrative concept, vehicle criticism
@@ -350,3 +350,4 @@ The game is currently unavailable through legitimate digital storefronts due to 
 [^ref-51]: [MobyGames – Contract J.A.C.K. Patches](https://www.mobygames.com/game/11245/contract-jack/patches/) – v1.1 patch date
 [^ref-52]: [Joystick (France) issue 154, December 2003 – Internet Archive](https://archive.org/details/joystick154) – review by Bishop, pp. 124–25: score boxes read Technique 6, Artistique 7, Intérêt 6; verdict quoted
 [^ref-53]: [Computer Gaming World issue 235, February 2004 – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_235) – review by Robert Coffey, p. 79: two-of-five-star verdict and quoted verdict line
+[^ref-54]: [Time Extension – The Making Of The Operative: No One Lives Forever](https://www.timeextension.com/features/the-making-of-the-operative-no-one-lives-forever-monoliths-classic-spy-themed-fps-trapped-in-licensing-hell) – "one final game in the series was released, a prequel called Contract J.A.C.K."
