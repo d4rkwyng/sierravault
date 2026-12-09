@@ -10,7 +10,7 @@ series: Gray Matter
 engine: null
 protagonist: Samantha Everett
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: Gray Matter is a supernatural point-and-click adventure game created
   by designer Jane Jensen, her first adventure game in over a decade after Gabriel
   Knight 3.
@@ -18,13 +18,13 @@ tags: [2010s, adventure, jane-jensen, sierra]
 ---
 # Gray Matter
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
 Gray Matter is a supernatural point-and-click adventure game created by designer Jane Jensen, her first adventure game in over a decade after Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (1999)[^ref-1]. The game follows American street magician Samantha Everett, who takes refuge at the English manor of neurobiologist Dr. David Styles after her motorbike breaks down in a storm[^ref-2]. Gray Matter "tackles questions concerning the nature of reality and the power of the human mind in constructing the world we take for granted"[^ref-3].
 
-The game's road to release was long. Adventure Gamers described Jensen's effort to get it made as "an odyssey that has taken seven years, two major publishers, two different developers, and numerous release delays"[^ref-1]. First announced at E3 2003 as "Project Jane-J" through The Adventure Company, it was officially "put on hold" in May 2004, revived by dtp entertainment's ANACONDA label in 2006, with Jensen slated to unveil it at the Games Convention in Leipzig that August, and moved from Hungarian developer Tonuzaba to French studio Wizarbox in 2008[^ref-21][^ref-47][^ref-4][^ref-36]. Release was staggered by country: Germany, Austria and Switzerland on 12 November 2010, France on 2 December 2010, Italy on 27 January 2011, the United States on 22 February 2011 and the United Kingdom on 25 February 2011[^ref-49][^ref-50][^ref-6]. (Gamersyde's October 2010 announcement had also named Italy for 2 December, while MobyGames lists 27 January 2011 for the Italian release.) Adventure Gamers praised Jensen's trademark storytelling but said that "an overall lack of polish keeps it from meeting the massive expectations of an instant classic"[^ref-1].
+The game's road to release was long. Adventure Gamers described Jensen's effort to get it made as "an odyssey that has taken seven years, two major publishers, two different developers, and numerous release delays"[^ref-1]. First announced at E3 2003 as "Project Jane-J" through The Adventure Company, it was officially "put on hold" in May 2004, revived by dtp entertainment's ANACONDA label in 2006, with Jensen slated to unveil it at the Games Convention in Leipzig that August, and moved from Hungarian developer Tonuzaba to French studio Wizarbox in 2008[^ref-21][^ref-47][^ref-4][^ref-36]. Release was staggered by country: Germany, Austria and Switzerland on 12 November 2010, France on 2 December 2010, Italy on 27 January 2011, the United States on 22 February 2011 and the United Kingdom on 25 February 2011[^ref-49][^ref-41][^ref-6]. (Gamersyde's October 2010 announcement had also named Italy for 2 December, while MobyGames lists 27 January 2011 for the Italian release.) Adventure Gamers praised Jensen's trademark storytelling but said that "an overall lack of polish keeps it from meeting the massive expectations of an instant classic"[^ref-1].
 
 Adventure Classic Gaming called it "a game that can easily measure up against the best of what the genre can offer"[^ref-44], while The A.V. Club praised it as "the best traditional adventure game in a decade"[^ref-6][^ref-48]. Metacritic aggregated the PC version to a score of 72/100 based on 27 critic reviews[^ref-7].
 
@@ -34,7 +34,7 @@ Adventure Classic Gaming called it "a game that can easily measure up against th
 > **Publisher:** dtp entertainment; Viva Media (North America)[^ref-3]
 > **Engine:** Not documented (Direct3D 9 renderer)[^ref-8]
 > **Platforms:** Microsoft Windows, Xbox 360[^ref-6]
-> **Release Year:** 2010 (Germany, Austria, Switzerland, France); 2011 (Italy, United States, United Kingdom)[^ref-49][^ref-50]
+> **Release Year:** 2010 (Germany, Austria, Switzerland, France); 2011 (Italy, United States, United Kingdom)[^ref-49][^ref-41]
 > **Series:** Gray Matter
 > **Protagonist:** Samantha Everett
 > **Sierra Lineage:** Spiritual Successor
@@ -87,7 +87,7 @@ The game carries a PEGI 12 rating in Europe on both Windows and Xbox 360[^ref-30
 
 ### Critical Consensus
 
-Metacritic aggregated the PC version to a score of 72/100 based on 27 critic reviews, which it classifies as "mixed or average"[^ref-7], while MobyGames shows a critics score of 78%[^ref-30]. Criticism centred on the cutscenes. Choicest Games thought they seemed "drawn by amateurs"[^ref-2], Adventure Gamers said they "often miss their mark"[^ref-1], and Dread Central wrote that they "unfold through unanimated hand-drawings that cheapen an otherwise great game"[^ref-25]. Wikipedia likewise summarizes most criticism as directed at the cutscenes, which were considered out of keeping with the quality of the rendered graphics[^ref-6].
+Metacritic aggregated the PC version to a score of 72/100 based on 27 critic reviews, which it classifies as "mixed or average"[^ref-7], while MobyGames gives a critics average of 77% from 80 ratings[^ref-30]. Criticism centred on the cutscenes. Choicest Games thought they seemed "drawn by amateurs"[^ref-2], Adventure Gamers said they "often miss their mark"[^ref-1], and Dread Central wrote that they "unfold through unanimated hand-drawings that cheapen an otherwise great game"[^ref-25]. Wikipedia likewise summarizes most criticism as directed at the cutscenes, which were considered out of keeping with the quality of the rendered graphics[^ref-6].
 
 IGN's Nathan Meunier scored it 7.5/10. His verdict praised its "excellent visual flair, interesting characters, and creative storytelling," but said that the fact its puzzles "are one of its less impressive aspects is a major disappointment"[^ref-23].
 
@@ -131,7 +131,7 @@ Gray Matter combines static, prerendered Oxford environments with 3D character m
 
 ### Platform Availability
 
-Gray Matter was released for Windows and Xbox 360[^ref-6]. Viva Media handled North American distribution[^ref-3], and Noviy Disk is also listed as a publisher[^ref-41]. A Steam release followed on April 1, 2014, and the game was still on sale there at $9.99 USD when checked on November 11, 2026[^ref-10]. It was also sold on GOG.com; as of the same check, the GOG store address for the game redirects to the general catalogue, and the game is no longer listed[^ref-42][^ref-52].
+Gray Matter was released for Windows and Xbox 360[^ref-6]. Viva Media handled North American distribution[^ref-3], and Noviy Disk is also listed as a publisher[^ref-41]. A Steam release followed on April 1, 2014, and it is still sold there at $9.99 USD[^ref-10]. It was also sold on GOG.com, but the GOG store address for the game redirects to the general catalogue, and the game is no longer listed[^ref-42][^ref-52].
 
 ### Sequel
 
@@ -146,7 +146,7 @@ On April 5, 2012, Jensen and [[Robert Holmes]] announced Pinkerton Road Studio a
 - In her introduction in the game manual, Jensen recommends three works for exploring the game's subject matter: Oliver Sacks's *The Man Who Mistook His Wife for a Hat*, V.S. Ramachandran and Sandra Blakeslee's *Phantoms in the Brain*, and Dean Radin's *The Conscious Universe*[^ref-4].
 - The game was originally planned for release in 2004 by The Adventure Company, to be developed by Jane Jensen's cofounded company Odyssey Digital Entertainment[^ref-4].
 - *Gray Matter 2* was one of three options offered to backers of Jensen's Pinkerton Road Kickstarter. According to MobyGames, its plot would have had David Styles and Samantha investigating the death of a young student with magical abilities[^ref-4].
-- In a February 2009 interview with Edge, Jensen said: "There are plans for a Wii port of Gray Matter, and I hope it happens."[^ref-53] The game was released only for Windows and Xbox 360[^ref-6].
+- In a retrospective Gabriel Knight interview with Edge, reported by Engadget on February 2, 2009, Jensen said: "There are plans for a Wii port of Gray Matter, and I hope it happens."[^ref-53] The game was released only for Windows and Xbox 360[^ref-6].
 
 ## Technical Specifications
 
@@ -163,8 +163,8 @@ On April 5, 2012, Jensen and [[Robert Holmes]] announced Pinkerton Road Studio a
 ## Downloads
 
 **Purchase / Digital Stores**
-- [Steam](https://store.steampowered.com/app/260570/Gray_Matter/) (available; $9.99 USD, checked November 11, 2026)[^ref-10]
-- GOG.com (delisted; checked November 11, 2026)[^ref-42][^ref-52]
+- [Steam](https://store.steampowered.com/app/260570/Gray_Matter/) (available; $9.99 USD)[^ref-10]
+- GOG.com (delisted)[^ref-42][^ref-52]
 
 ## See Also
 
@@ -211,7 +211,7 @@ On April 5, 2012, Jensen and [[Robert Holmes]] announced Pinkerton Road Studio a
 [^ref-23]: [IGN](https://www.ign.com/articles/2011/04/27/gray-matter-review) – Review score
 [^ref-24]: [PC Gamer](https://www.pcgamer.com/gray-matter-review/) – Review score
 [^ref-25]: [Dread Central](https://www.dreadcentral.com/reviews/24115/gray-matter-video-game/) – Review score and quote
-[^ref-30]: [MobyGames](https://www.mobygames.com/game/49129/gray-matter/) – Critics score aggregate, PEGI 12 rating, perspective
+[^ref-30]: [MobyGames](https://www.mobygames.com/game/49129/gray-matter/) – Critics average 77% (80 ratings), PEGI 12 rating, perspective
 [^ref-31]: [Eurogamer](https://www.eurogamer.net/gray-matter-review) – Xbox 360 review by Christian Donlan
 [^ref-32]: [PopMatters](https://web.archive.org/web/20201112002830/https://www.popmatters.com/138364-gray-matter-just-another-19th-century-video-game-2496065194.html) – Negative review
 [^ref-33]: [VGChartz](https://www.vgchartz.com/game/38506/gray-matter/) – Community rating (PC)
@@ -219,7 +219,7 @@ On April 5, 2012, Jensen and [[Robert Holmes]] announced Pinkerton Road Studio a
 [^ref-36]: [IGN](https://www.ign.com/articles/2008/04/02/gray-matter-development-taken-over-by-wizarbox-for-release-in-2009) – Developer change information
 [^ref-37]: [GamesIndustry.biz](https://www.gamesindustry.biz/gray-matter-english-voice-recordings-complete-march-2010-release-now-envisaged) – Voice recording completion and cast information
 [^ref-38]: [VGMdb – Gray Matter Original Soundtrack](https://vgmdb.net/album/21120) – "Composer Robert Holmes Performer The Scarlet Furies Lyricist Raleigh Holmes"; "The Scarlet Furies are Raleigh Holmes, Buck Wilcox, Robert Holmes…"
-[^ref-41]: [MobyGames – Releases](https://www.mobygames.com/game/49129/gray-matter/releases/) – International releases, Noviy Disk
+[^ref-41]: [MobyGames – Releases](https://www.mobygames.com/game/49129/gray-matter/releases/) – International releases (Windows: Germany/Austria/Switzerland 2010-11-12, Italy 2011-01-27, United States 2011-02-22, United Kingdom 2011-02-25), Noviy Disk
 [^ref-42]: [Web Archive](https://web.archive.org/web/20180603122043/https:/www.gog.com/game/gray_matter) – GOG.com archived listing
 [^ref-44]: [Adventure Classic Gaming – Gray Matter review](https://www.adventureclassicgaming.com/index.php/site/reviews/620/) – Philip Jong, 2010 review
 [^ref-45]: [Rock Paper Shotgun – Interview: Jane Jensen's Pinkerton Road Adventure](https://www.rockpapershotgun.com/interview-jane-jensens-pinkerton-road-adventure) – Richard Cobbett, April 23, 2012; Kickstarter vote, Moebius, Gray Matter 2
@@ -227,7 +227,7 @@ On April 5, 2012, Jensen and [[Robert Holmes]] announced Pinkerton Road Studio a
 [^ref-47]: [Adventure Gamers – Jane Jensen's Gray Matter revived (Archived June 2025)](https://web.archive.org/web/20250604223513/https://adventuregamers.com/news/view/20105) – Jack Allin, August 16, 2006: "Project Jane-J" "put on hold" in May 2004; ANACONDA to publish; unveiling at the Games Convention in Leipzig
 [^ref-48]: [The A.V. Club – Gray Matter review (Archived October 2012)](https://web.archive.org/web/20121011021221/http://www.avclub.com/articles/gray-matter,53074/) – Rowan Kaiser: "it's the best traditional adventure game in a decade"
 [^ref-49]: [Gamersyde – Gray Matter on time for Christmas](https://www.gamersyde.com/news_gray_matter_on_time_for_christmas-10098_en.html) – Driftwood, October 19, 2010: France, Spain and Italy on December 2, Germany, Switzerland and Austria on November 12, UK in February 2011
-[^ref-50]: [MobyGames – Credits](https://www.mobygames.com/game/49129/gray-matter/credits/) – Per-country release dates (Germany/Austria/Switzerland 2010-11-12, Italy 2011-01-27, United States 2011-02-22, United Kingdom 2011-02-25); development credits including Spiders SARL (Xbox 360 port) and Periscope Studio (sound)
+[^ref-50]: [MobyGames – Credits](https://www.mobygames.com/game/49129/gray-matter/credits/) – Development credits including Spiders SARL (Xbox 360 port) and Periscope Studio (sound)
 [^ref-51]: [AFJV – Unique soundtrack for Jane Jensen adventure game Gray Matter](https://jeuvideo.afjv.com/news/801_gray_matter.htm) – dtp entertainment press release (March 2010) on Periscope Studio's arrangements, sound effects and 17 music tracks
-[^ref-52]: [GOG.com – Gray Matter store address](https://www.gog.com/en/game/gray_matter) – Checked 2026-11-11: redirects to the general GOG games catalogue (no product page)
+[^ref-52]: [GOG.com – Gray Matter store address](https://www.gog.com/en/game/gray_matter) – Redirects to the general GOG games catalogue (no product page)
 [^ref-53]: [Engadget – Jane Jensen's Gray Matter may puzzle Wii owners](https://www.engadget.com/2009-02-02-jane-jensens-gray-matter-may-puzzle-wii-owners.html) – JC Fletcher, February 2, 2009; Jensen quoted from an Edge interview on a planned Wii port
