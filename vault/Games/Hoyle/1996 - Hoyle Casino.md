@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: null
 protagonist: null
 sierra_lineage: Core Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-09'
 description: Hoyle Casino (1996) is the first game in Sierra On-Line's Hoyle Casino
   series, a spin-off of its Hoyle card-game series offering poker, blackjack, craps,
   roulette and slot machines, released on December 9, 1996.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle-s-official-book-of-games, sierra]
 ---
 # Hoyle Casino
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -145,7 +145,7 @@ By April 1997 Sierra named Hoyle Casino among the members of its "best-selling H
 ## See Also
 
 - [[1996 - Hoyle Blackjack|← Previous: Hoyle Blackjack]]
-- [[1996 - Hoyle Official Book of Games - Volume 5|→ Next: Hoyle Official Book of Games - Volume 5]]
+- [[1996 - Hoyle Solitaire|→ Next: Hoyle Solitaire]]
 
 **Later Hoyle Casino editions**
 - [[1999 - Hoyle Casino]]
@@ -164,16 +164,13 @@ By April 1997 Sierra named Hoyle Casino among the members of its "best-selling H
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
 - [[1991 - Hoyle Official Book of Games - Volume 3]]
 - [[1991 - Hoyle Official Book of Games - Volume 4]]
-- [[1992 - Hoyle Bridge]]
 - [[1993 - Hoyle Classic Card Games]]
-- [[1993 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Bridge]]
 - [[1996 - Hoyle Solitaire]]
 - [[1997 - Hoyle Classic Board Games]]
 - [[1997 - Hoyle Classic Card Games]]
 - [[1997 - Hoyle Poker]]
 - [[1998 - Hoyle Battling Ships and War]]
-- [[1998 - Hoyle Classic Board Games]]
 - [[1999 - Hoyle Backgammon and Cribbage]]
 - [[1999 - Hoyle Slots and Video Poker]]
 - [[1999 - Hoyle Word Games]]

@@ -6,11 +6,11 @@ defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 notable_games: ["King's Quest", "Space Quest", "Leisure Suit Larry"]
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: "2026-12-08"
+last_updated: "2026-12-09"
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -211,7 +211,6 @@ The Digital Antiquarian notes that after 1999, "surprisingly few of the prominen
 - **1995** — [[1995 - The Beast Within - A Gabriel Knight Mystery|The Beast Within: A Gabriel Knight Mystery]] — Genre: Adventure
 - **1995** — [[1995 - Torin's Passage|Torin's Passage]] — Genre: Adventure
 - **1996** — [[1996 - Hoyle Bridge|Hoyle Bridge]] — Genre: Card/Board Games
-- **1996** — [[1996 - Hoyle Official Book of Games - Volume 5|Hoyle Official Book of Games: Volume 5]] — Genre: Card/Board Games
 - **1996** — [[1996 - Hoyle Casino|Hoyle Casino]] — Genre: Card/Board Games
 - **1996** — [[1996 - Leisure Suit Larry 7 - Love for Sail|Leisure Suit Larry 7: Love for Sail]] — Genre: Adventure
 - **1996** — [[1996 - Lighthouse - The Dark Being|Lighthouse: The Dark Being]] — Genre: Adventure

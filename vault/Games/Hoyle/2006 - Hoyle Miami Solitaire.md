@@ -10,7 +10,7 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: ''
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: Hoyle Miami Solitaire is a 2006 Windows solitaire compilation developed
   and published by Encore Software under the Hoyle brand, offering 55 solitaire games
   in a 1920s Art Deco Miami setting.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Miami Solitaire
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -151,19 +151,15 @@ Hoyle Miami Solitaire comes from the later, Encore-published stretch of a series
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
 - [[1991 - Hoyle Official Book of Games - Volume 3]]
 - [[1991 - Hoyle Official Book of Games - Volume 4]]
-- [[1992 - Hoyle Bridge]]
 - [[1993 - Hoyle Classic Card Games]]
-- [[1993 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Blackjack]]
 - [[1996 - Hoyle Bridge]]
 - [[1996 - Hoyle Casino]]
-- [[1996 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Solitaire]]
 - [[1997 - Hoyle Classic Board Games]]
 - [[1997 - Hoyle Classic Card Games]]
 - [[1997 - Hoyle Poker]]
 - [[1998 - Hoyle Battling Ships and War]]
-- [[1998 - Hoyle Classic Board Games]]
 - [[1999 - Hoyle Backgammon and Cribbage]]
 - [[1999 - Hoyle Casino]]
 - [[1999 - Hoyle Slots and Video Poker]]

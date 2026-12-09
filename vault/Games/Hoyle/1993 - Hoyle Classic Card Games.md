@@ -10,7 +10,7 @@ series: Hoyle
 engine: SCI1.1
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: Hoyle Classic Card Games (Hoyle 4) is Sierra On-Line's 1993 VGA remake
   of Hoyle's Official Book of Games Volume 1, with eight card games, speech and Sierra
   characters as opponents.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle, sci, sierra]
 ---
 # Hoyle Classic Card Games
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -171,18 +171,14 @@ The game is not sold on GOG. It appears there only as a Dreamlist entry, where u
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
 - [[1991 - Hoyle Official Book of Games - Volume 3]]
 - [[1991 - Hoyle Official Book of Games - Volume 4]] - the same game as this page (Hoyle 4, 1993); there was no separate 1991 Volume 4
-- [[1992 - Hoyle Bridge]] - the same game as [[1996 - Hoyle Bridge]]
-- [[1993 - Hoyle Official Book of Games - Volume 5]] - describes Hoyle Solitaire (1996), the same game as [[1996 - Hoyle Solitaire]]
 - [[1996 - Hoyle Blackjack]]
 - [[1996 - Hoyle Bridge]]
 - [[1996 - Hoyle Casino]]
-- [[1996 - Hoyle Official Book of Games - Volume 5]] - describes Hoyle Solitaire (1996), the same game as [[1996 - Hoyle Solitaire]]
 - [[1996 - Hoyle Solitaire]]
 - [[1997 - Hoyle Classic Board Games]]
 - [[1997 - Hoyle Classic Card Games]]
 - [[1997 - Hoyle Poker]]
 - [[1998 - Hoyle Battling Ships and War]]
-- [[1998 - Hoyle Classic Board Games]] - the same game as [[1997 - Hoyle Classic Board Games]]
 - [[1999 - Hoyle Backgammon and Cribbage]]
 - [[1999 - Hoyle Casino]]
 - [[1999 - Hoyle Slots and Video Poker]]

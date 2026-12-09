@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-07'
+last_updated: '2026-12-09'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -332,7 +332,6 @@ Sierra bought Impressions in 1995.[^ref-16] Earlier Impressions games were publi
 - **1990** — [[1990 - Hoyle Official Book of Games - Volume 2|Hoyle Volume 2]] — Notes: Solitaire
 - **1991** — [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Volume 3]] — Notes: Great Board Games
 - **1993** — [[1993 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Notes: Hoyle Volume 4 (see [[1991 - Hoyle Official Book of Games - Volume 4|Volume 4]]); VGA remake of Volume 1
-- **1996** — [[1996 - Hoyle Official Book of Games - Volume 5|Hoyle Volume 5]] — Notes: Solitaire collection; same game as [[1996 - Hoyle Solitaire|Hoyle Solitaire]]
 - **1996** — [[1996 - Hoyle Bridge|Hoyle Bridge]] — Notes: Bridge
 - **1996** — [[1996 - Hoyle Casino|Hoyle Casino (1996)]] — Notes: Casino games
 - **1996** — [[1996 - Hoyle Blackjack|Hoyle Blackjack]] — Notes: Blackjack

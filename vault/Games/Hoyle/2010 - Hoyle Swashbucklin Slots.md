@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: Hoyle Swashbucklin' Slots is a pirate-themed slot machine game published
   by Encore Software in 2010 for Windows PC and Macintosh, with iOS versions following
   in 2011, under the Hoyle brand.
@@ -18,7 +18,7 @@ tags: [2010s, hoyle, sierra]
 ---
 # Hoyle Swashbucklin' Slots
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -176,18 +176,14 @@ With no critic reviews on record[^ref-5] and only a handful of GameFAQs user rat
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
 - [[1991 - Hoyle Official Book of Games - Volume 3]]
 - [[1991 - Hoyle Official Book of Games - Volume 4]]
-- [[1992 - Hoyle Bridge]]
 - [[1993 - Hoyle Classic Card Games]]
-- [[1993 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Blackjack]]
 - [[1996 - Hoyle Bridge]]
-- [[1996 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Solitaire]]
 - [[1997 - Hoyle Classic Board Games]]
 - [[1997 - Hoyle Classic Card Games]]
 - [[1997 - Hoyle Poker]]
 - [[1998 - Hoyle Battling Ships and War]]
-- [[1998 - Hoyle Classic Board Games]]
 - [[1999 - Hoyle Backgammon and Cribbage]]
 - [[1999 - Hoyle Casino]]
 - [[1999 - Hoyle Slots and Video Poker]]

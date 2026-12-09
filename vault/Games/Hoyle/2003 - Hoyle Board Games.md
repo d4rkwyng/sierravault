@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-14'
+last_updated: '2026-12-09'
 description: Hoyle Board Games 2003 is Sierra Entertainment's 18-game Hoyle board
   game collection for Windows and Macintosh, released in autumn 2002 with bonus
   Palm OS and Windows CE handheld games.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Board Games 2003
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -205,7 +205,6 @@ Hoyle Board Games 2003 is a snapshot of casual computer gaming in the early 2000
 
 - [[Hoyle Series]]
 - [[1997 - Hoyle Classic Board Games]]
-- [[1998 - Hoyle Classic Board Games]]
 - [[2001 - Hoyle Board Games]]
 - [[2003 - Hoyle Casino]]
 - [[2004 - Hoyle Table Games]]

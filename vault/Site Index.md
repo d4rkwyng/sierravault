@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: "2026-12-02"
+last_updated: "2026-12-09"
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Vault Navigation
 
@@ -43,7 +43,7 @@ Engine documentation, audio history, preservation tools.
 Tier-1 flagship series plus umbrella overviews for major non-flagship lines.
 
 - [[King's Quest Series]], [[Space Quest Series]], [[Quest for Glory Series]], [[Police Quest Series]], [[Leisure Suit Larry Series]], [[Gabriel Knight Series]], [[Laura Bow Series]]
-- [[Hoyle Series]] — Casual-gaming franchise (55 vault pages, several flagged as duplicates)
+- [[Hoyle Series]] — Casual-gaming franchise (51 vault pages, one flagged as a duplicate)
 - [[3D Ultra Series]] — 17-entry casual line (1995–2010)
 - [[City Builders Series]] — Caesar / Pharaoh / Zeus / Emperor (Impressions)
 - [[Coktel Adventures Series]] — French studio umbrella (Gobliiins, Inca, Lost in Time, etc.)
@@ -67,7 +67,7 @@ Tier-1 flagship series plus umbrella overviews for major non-flagship lines.
 
 ## Overview
 
-This archive contains **492 game pages** in 75 folders, listed below in 76 sections. A few pages are cross-listed in a second section (for example Gobbler, SWAT: Urban Justice, and WizMath/WizType under Wizard of Id), so the section counts add up to 496.
+This archive contains **488 game pages** in 75 folders, listed below in 76 sections. A few pages are cross-listed in a second section (for example Gobbler, SWAT: Urban Justice, and WizMath/WizType under Wizard of Id), so the section counts add up to 492.
 
 - [[#3D Ultra|3D Ultra]] — Pages: 17
 - [[#A-10 Tank Killer|A-10 Tank Killer]] — Pages: 3
@@ -97,7 +97,7 @@ This archive contains **492 game pages** in 75 folders, listed below in 76 secti
 - [[#Ground Control|Ground Control]] — Pages: 3
 - [[#Hi-Res|Hi-Res]] — Pages: 12
 - [[#Homeworld|Homeworld]] — Pages: 6
-- [[#Hoyle|Hoyle]] — Pages: 55
+- [[#Hoyle|Hoyle]] — Pages: 51
 - [[#Impressions|Impressions]] — Pages: 12
 - [[#Inca|Inca]] — Pages: 2
 - [[#Incredible Machine|Incredible Machine]] — Pages: 10
@@ -425,21 +425,17 @@ This archive contains **492 game pages** in 75 folders, listed below in 76 secti
 - **1989** — [[1989 - Hoyle Official Book of Games - Volume 1|Hoyle Official Book of Games: Volume 1]] — Last Updated: 2026-11-12
 - **1990** — [[1990 - Hoyle Official Book of Games - Volume 2|Hoyle Official Book of Games Volume 2: Solitaire]] — Last Updated: 2026-11-15
 - **1991** — [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Official Book of Games Volume 3]] — Last Updated: 2026-11-20
-- **1992** — [[1992 - Hoyle Bridge|Hoyle Bridge]] — Last Updated: 2026-11-12
 - **1993** — [[1993 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Last Updated: 2026-11-12
 - **1993** — [[1991 - Hoyle Official Book of Games - Volume 4|Hoyle Official Book of Games Volume 4]] — Last Updated: 2026-11-16
-- **1993** — [[1993 - Hoyle Official Book of Games - Volume 5|Hoyle Official Book of Games Volume 5 (Hoyle Solitaire)]] — Last Updated: 2026-11-12
 - **1996** — [[1996 - Hoyle Blackjack|Hoyle Blackjack]] — Last Updated: 2026-11-19
 - **1996** — [[1996 - Hoyle Bridge|Hoyle Bridge]] — Last Updated: 2026-11-12
 - **1996** — [[1996 - Hoyle Casino|Hoyle Casino]] — Last Updated: 2026-11-19
-- **1996** — [[1996 - Hoyle Official Book of Games - Volume 5|Hoyle Official Book of Games Volume 5 (Hoyle Solitaire)]] — Last Updated: 2026-11-12
 - **1996** — [[1996 - Hoyle Solitaire|Hoyle Solitaire]] — Last Updated: 2026-11-20
 - **1997** — [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]] — Last Updated: 2026-11-12
 - **1997** — [[1997 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Last Updated: 2026-11-16
 - **1997** — [[1997 - Hoyle Poker|Hoyle Poker]] — Last Updated: 2026-11-18
 - **1998** — [[1998 - Hoyle Battling Ships and War|Hoyle Battling Ships And War]] — Last Updated: 2026-11-12
 - **1998** — [[1999 - Hoyle Casino|Hoyle Casino 1999]] — Last Updated: 2026-11-12
-- **1998** — [[1998 - Hoyle Classic Board Games|Hoyle Classic Board Games]] — Last Updated: 2026-10-28
 - **1999** — [[1999 - Hoyle Backgammon and Cribbage|Hoyle Backgammon & Cribbage]] — Last Updated: 2026-11-12
 - **1999** — [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]] — Last Updated: 2026-11-12
 - **1999** — [[1999 - Hoyle Word Games|Hoyle Word Games]] — Last Updated: 2026-11-12

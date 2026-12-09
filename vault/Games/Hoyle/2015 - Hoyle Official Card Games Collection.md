@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: Unknown
 protagonist: Player (customizable via Face Creator)
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-09'
 description: A 2015 Hoyle card game collection for Windows and macOS, developed by
   Webfoot Technologies and published by Viva Media on Steam and by Encore at retail, with
   23 card games and 50 solitaire games.
@@ -18,7 +18,7 @@ tags: [2010s, hoyle-s-official-book-of-games, sierra, simulation]
 ---
 # Hoyle Official Card Games Collection 2015
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -230,19 +230,15 @@ Its marketing promised "a new look, better AI and new opponents"[^ref-3]. At lea
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
 - [[1991 - Hoyle Official Book of Games - Volume 3]]
 - [[1991 - Hoyle Official Book of Games - Volume 4]]
-- [[1992 - Hoyle Bridge]]
 - [[1993 - Hoyle Classic Card Games]]
-- [[1993 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Blackjack]]
 - [[1996 - Hoyle Bridge]]
 - [[1996 - Hoyle Casino]]
-- [[1996 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Solitaire]]
 - [[1997 - Hoyle Classic Board Games]]
 - [[1997 - Hoyle Classic Card Games]]
 - [[1997 - Hoyle Poker]]
 - [[1998 - Hoyle Battling Ships and War]]
-- [[1998 - Hoyle Classic Board Games]]
 - [[1999 - Hoyle Backgammon and Cribbage]]
 - [[1999 - Hoyle Casino]]
 - [[1999 - Hoyle Slots and Video Poker]]

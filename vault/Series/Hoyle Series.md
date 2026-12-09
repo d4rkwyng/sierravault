@@ -7,12 +7,12 @@ first_release: 1989
 last_release: 2016
 total_games: 50
 genre: "Card Games, Casino, Board Games, Puzzle"
-last_updated: "2026-12-06"
+last_updated: "2026-12-09"
 ---
 
 # Hoyle Series
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -24,7 +24,7 @@ By the mid-1990s new versions were published yearly, with some variants for part
 
 ## Series Timeline
 
-Years follow the vault's game pages. The vault holds 55 Hoyle pages, but several are duplicates of one product (see [Duplicate and uncertain pages](#duplicate-and-uncertain-pages)).
+Years follow the vault's game pages. The vault holds 51 Hoyle pages, but one is a duplicate of another product page (see [Duplicate and uncertain pages](#duplicate-and-uncertain-pages)).
 
 | Year | Title | Notes |
 |------|-------|-------|
@@ -80,16 +80,13 @@ Years follow the vault's game pages. The vault holds 55 Hoyle pages, but several
 | 2015 | [[2015 - Hoyle Official Card Games Collection\|Hoyle Official Card Games Collection 2015]] | Webfoot/Viva Media; Steam release November 18, 2015; unlisted on the Steam store at the publisher's request ([store page](https://store.steampowered.com/app/397420/)) |
 | 2016 | [[2016 - Hoyle Casino Games Collection\|Hoyle Official Casino Games Collection]] | Latest release; Encore, September 2016 (Steam: October 14, 2016)[^ref-26][^ref-13][^ref-1] |
 
-The vault does not yet have a page for every Hoyle edition: Sierra Chest and Wikipedia list editions not covered here, such as *Hoyle Hearts & Spades*. The timeline above has 50 entries covering the vault's 55 Hoyle pages, with duplicate pages for one product grouped in a single entry.[^ref-4][^ref-1]
+The vault does not yet have a page for every Hoyle edition: Sierra Chest and Wikipedia list editions not covered here, such as *Hoyle Hearts & Spades*. The timeline above has 50 entries covering the vault's 51 Hoyle pages, with duplicate pages for one product grouped in a single entry.[^ref-4][^ref-1]
 
 ### Duplicate and uncertain pages
 
 These vault pages describe the same product as another page, or a product that sources do not show existing. They are listed here so every page stays reachable while the duplicates are reviewed:
 
 - [[1991 - Hoyle Official Book of Games - Volume 4]] - the same game as [[1993 - Hoyle Classic Card Games]] (Hoyle 4, 1993). There was no separate 1991 Volume 4.[^ref-1][^ref-19]
-- [[1993 - Hoyle Official Book of Games - Volume 5]] and [[1996 - Hoyle Official Book of Games - Volume 5]] - both describe *Hoyle Solitaire* (1996), the same game as [[1996 - Hoyle Solitaire]]. The real Hoyle 5 is *Hoyle Classic Games* (1995).[^ref-22][^ref-20][^ref-4]
-- [[1992 - Hoyle Bridge]] - the same game as [[1996 - Hoyle Bridge]]; MobyGames lists Hoyle Bridge in 1996 only, and Sierra Chest has no 1992 Bridge.[^ref-21][^ref-4]
-- [[1998 - Hoyle Classic Board Games]] - the same game as [[1997 - Hoyle Classic Board Games]] (MobyGames: Windows, 1997).[^ref-23]
 
 ## Founding Innovations (1989–1993)
 

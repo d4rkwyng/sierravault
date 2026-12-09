@@ -1,11 +1,11 @@
 ---
 title: "Engine Index"
 type: index
-last_updated: "2026-12-06"
+last_updated: "2026-12-09"
 ---
 # Engine Index
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 A listing of Sierra games organized by engine, with technical specifications and compatibility information. It is not exhaustive: some vault games are not listed yet, and games whose engine no source documents are grouped at the end. Use ScummVM for most adventure games, DOSBox for simulations and sports titles.
 
@@ -205,10 +205,7 @@ SCI2, SCI2.1 and SCI3 are together called SCI32 because the original interpreter
 - **1995** — [[1995 - The Beast Within - A Gabriel Knight Mystery|Gabriel Knight 2]]
 - **1995** — [[1995 - Torin's Passage|Torin's Passage]]
 - **1996** — [[1996 - Hoyle Bridge|Hoyle Bridge]] (SCI2.1)[^ref-27]
-- **1996** — [[1996 - Hoyle Official Book of Games - Volume 5|Hoyle Volume 5]] (SCI2.1) — note: the linked page currently describes Hoyle Solitaire; ScummVM lists Hoyle Classic Games (hoyle5) and Hoyle Solitaire (hoyle5solitaire) as separate games[^ref-27]
 - **1996** — [[1996 - Hoyle Solitaire|Hoyle Solitaire]] (SCI2.1)
-- **1996** — [[1992 - Hoyle Bridge|Hoyle Bridge]] (SCI2.1; a second vault page for Hoyle Bridge, filed under 1992 with release_year 1996)[^ref-27]
-- **1996** — [[1993 - Hoyle Official Book of Games - Volume 5|Hoyle Volume 5 (Hoyle Solitaire)]] (SCI2.1; a second vault page, filed under 1993)[^ref-27]
 - **1996** — [[1996 - Leisure Suit Larry 7 - Love for Sail|Leisure Suit Larry 7]]
 - **1996** — [[1996 - Lighthouse - The Dark Being|Lighthouse]] (SCI3)
 - **1996** — [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria 2]]

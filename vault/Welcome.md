@@ -1,6 +1,6 @@
 ---
 title: "Welcome to Sierra Vault"
-last_updated: "2026-12-02"
+last_updated: "2026-12-09"
 ---
 # Welcome, Fellow Adventure Seeker
 <img src="sg-logo-roger-graham-400x400.webp" alt="Sierra Vault" width="200" style="float: right; margin: 0 0 10px 10px;">
@@ -8,12 +8,12 @@ Pull up a pixelated barstool and mind the slime on the floor—this vault is the
 
 From the parser-driven adventures of the 1980s through the multimedia extravaganzas of the 1990s, this archive documents Sierra's complete legacy—flagship series, hidden gems, acquired studios like Dynamix and Impressions, fan remakes, and spiritual successors from Sierra alumni still making games today.
 
-> **492 games** · **57 designers** · **46 years of history (1980–2026)** · **24,000+ research sources** · **median 26 citations per game page**
+> **488 games** · **57 designers** · **46 years of history (1980–2026)** · **24,000+ research sources** · **median 26 citations per game page**
 
 ## Quick Links
 
 > [!tip] Jump Right In
-> - **[[Site Index]]** — Browse all 492 games by series, studio, and category
+> - **[[Site Index]]** — Browse all 488 games by series, studio, and category
 > - **[[Designer Index]]** — Roberta Williams, Al Lowe, Jane Jensen, the Coles & 52 more
 > - **[[Projects in Progress]]** — Active fan and alumni projects
 > - **[[News & Updates]]** — Latest releases, ScummVM updates, fan project news

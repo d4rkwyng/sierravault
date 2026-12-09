@@ -10,7 +10,8 @@ series: Hoyle
 engine: SCI2.1
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-20'
+last_updated: '2026-12-09'
+aliases: ["Hoyle Official Book of Games Volume 5", "Hoyle Official Book of Games Volume 5 (Hoyle Solitaire)", "Hoyle Volume 5"]
 composer: [Johnathan Cunningham]
 description: Hoyle Solitaire is a 1996 Sierra On-Line card game collection, the Windows
   version of Hoyle Official Book of Games Volume 2 with its 28 solitaire games.
@@ -18,7 +19,7 @@ tags: [1990s, hoyle, sci, sierra]
 ---
 # Hoyle Solitaire
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -53,7 +54,7 @@ GameSpot's reviewer closed by urging readers to "Take a break from the shoot-em-
 
 Hoyle Solitaire is played with the mouse.[^ref-1] According to MobyGames, most gameplay is drag and drop, while in some of the games a right click sends a card to the correct spot.[^ref-1]
 
-The game menu system provides access to all 28 solitaire variants, along with options for customizing the visual and audio presentation.[^ref-9] Players can select different card back designs, change the wallpaper behind the playing field, and adjust music settings to their preference.[^ref-5] The interface also includes access to tutorials and a glossary of solitaire terms, helping newcomers learn unfamiliar game variants.[^ref-9]
+The game menu system provides access to all 28 solitaire variants, along with options for customizing the visual and audio presentation.[^ref-9] Players can select different card back designs, change the wallpaper behind the playing field, and adjust music settings to their preference.[^ref-5] The interface also includes access to tutorials and a glossary of solitaire terms, helping newcomers learn unfamiliar game variants.[^ref-9] The main menu offers "PLAY GAME", "GAME CREDITS", "ABOUT HOYLE", "TUTORIAL", "GLOSSARY" and "QUIT".[^ref-9] Options allow replaying the current game from the beginning and choosing backgrounds, music and card decks.[^ref-1]
 
 ### Structure and Progression
 
@@ -94,7 +95,7 @@ Each solitaire variant presents its own strategic puzzle. The game keeps score s
 
 The Card Flick mini-game provides an arcade-style reward after winning solitaire games, offering a change of pace from the strategic card play.[^ref-5][^ref-9] GameSpot's reviewer said it "does offer hours and hours of gameplay".[^ref-5]
 
-Each game has its own Rules, and the Main Menu offers a Tutorial and a Glossary that defines standard solitaire terms such as the Tableau, Stock pile and Foundations.[^ref-9]
+Each game has its own Rules, and the Main Menu offers a Tutorial and a Glossary that defines standard solitaire terms such as the Tableau, Stock pile and Foundations.[^ref-9] Sierra's catalogue said "the on-line tutorial makes learning each game a snap";[^ref-23] a Tutorial button toggles messages when the player tries an invalid move.[^ref-9]
 
 ## Reception
 
@@ -169,6 +170,12 @@ MobyGames notes that a Card Flick game was added to the 28 solitaire games, the 
 - **RAM:** 8 MB
 - **Drive:** CD-ROM, 2X (300 KB/s)
 
+**Macintosh Version:**
+- **Release:** 1997[^ref-1]
+- **Minimum requirements:** Motorola 68040 processor, 8 MB RAM, 2x CD-ROM drive[^ref-1]
+- **ESRB rating:** Kids to Adults[^ref-1]
+- **Archived download size:** 114 MB[^ref-11]
+
 **System Requirements (Hoyle Solitaire & More, 2013):**[^ref-13]
 - **Processor:** Pentium 4 2.4GHz or Athlon XP 2400+
 - **RAM:** 512MB (Windows XP), 1GB (Windows Vista)
@@ -182,7 +189,7 @@ MobyGames notes that a Card Flick game was added to the 28 solitaire games, the 
 | - | June 1996 | Windows 3.x | Windows 16-bit version[^ref-1] |
 | - | Summer 1996 | Windows 95 CD, Windows 3.1 CD | Listed as "Available Now" at $14.95 in Sierra's *InterAction*[^ref-23] |
 | - | 1997 | Macintosh | Mac release[^ref-1] |
-| - | January 1998 | Windows | Budget re-release as *Hoyle Classic Solitaire*[^ref-1] |
+| - | January 1998 | Windows | Budget re-release as *Hoyle Classic Solitaire*[^ref-1]; Internet Archive disc image titled "Hoyle Solitaire (Sierra On-Line) (1998)"[^ref-32], whose item ID gives January 19, 1998[^ref-31] |
 
 **Related Hoyle Solitaire Releases:**
 
@@ -217,7 +224,7 @@ Hoyle Solitaire (1996) does not feature voice acting. MobyGames' description men
 
 ### Sales and Commercial Impact
 
-The original *Volume 1* sold over 250,000 copies by 1990.[^ref-3] Sierra's Holiday 1996 *InterAction* described Hoyle Solitaire and Hoyle Blackjack, which followed *Hoyle Classic Games*, as "both hits with critics as well as gamers"; this is Sierra's own description of its products.[^ref-24]
+The original *Volume 1* sold over 250,000 copies by 1990.[^ref-3] Sierra's Holiday 1996 *InterAction* said that Hoyle Solitaire and Hoyle Blackjack "were released last Summer" and, following *Hoyle Classic Games*, were "both hits with critics as well as gamers"; this is Sierra's own description of its products.[^ref-24]
 
 Sierra's magazine kept the game in view for the next two years. Its Summer 1997 order list includes "Hoyle Solitaire (Win/Mac)",[^ref-25] its Holiday 1997 Family 3-Pack bundled "Hoyle Solitaire with 28 addictive games" with *You Don't Know Jack* and *Mangia* on a Win/Mac CD,[^ref-26] and its Spring 1998 issue named Hoyle Solitaire among its "current value Hoyle titles".[^ref-28]
 
@@ -262,18 +269,19 @@ The Hoyle series ran from 1989's *Volume 1* through Encore's 2013 *Hoyle Solitai
 **Download / Preservation**
 - [MyAbandonware – Hoyle Solitaire](https://www.myabandonware.com/game/hoyle-solitaire-3l6) — abandonware preservation download
 - [Internet Archive – Hoyle Solitaire (1996)](https://archive.org/details/win3_HoyleSol) — disk-image preservation
+- [Internet Archive – Hoyle Solitaire 1998](https://archive.org/details/Hoyle_Solitaire_Sierra_On-Line_1998) — disk-image preservation
 
 ## See Also
 
 - [[Hoyle Series]]
+- [[1996 - Hoyle Casino|← Previous: Hoyle Casino]]
+- [[1997 - Hoyle Classic Board Games|→ Next: Hoyle Classic Board Games]]
+
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
 - [[1991 - Hoyle Official Book of Games - Volume 3]]
 - [[1991 - Hoyle Official Book of Games - Volume 4]]
-- [[1992 - Hoyle Bridge]]
-- [[1993 - Hoyle Official Book of Games - Volume 5]]
 - [[1993 - Hoyle Classic Card Games]]
-- [[1996 - Hoyle Official Book of Games - Volume 5]] (a separate vault page for this same 1996 release)
 - [[1996 - Hoyle Blackjack]]
 - [[1996 - Hoyle Bridge]]
 - [[1996 - Hoyle Casino]]
@@ -281,7 +289,6 @@ The Hoyle series ran from 1989's *Volume 1* through Encore's 2013 *Hoyle Solitai
 - [[1997 - Hoyle Classic Card Games]]
 - [[1997 - Hoyle Poker]]
 - [[1998 - Hoyle Battling Ships and War]]
-- [[1998 - Hoyle Classic Board Games]]
 - [[1999 - Hoyle Backgammon and Cribbage]]
 - [[1999 - Hoyle Casino]]
 - [[1999 - Hoyle Slots and Video Poker]]
@@ -350,3 +357,5 @@ The Hoyle series ran from 1989's *Volume 1* through Encore's 2013 *Hoyle Solitai
 [^ref-28]: [InterAction Magazine, Spring 1998 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Spring_1998_1998_Sierra_On-Line_US) – Hoyle Solitaire among Sierra's "current value Hoyle titles"
 [^ref-29]: [ScummVM – Compatibility 2.6.0: Hoyle Solitaire](https://www.scummvm.org/compatibility/2.6.0/sci:hoyle5solitaire/) – ScummVM ID hoyle5solitaire, support level "Excellent" ("Game has no known issues"), Windows
 [^ref-30]: [ScummVM – Compatibility 2026.4.0: Hoyle Solitaire](https://www.scummvm.org/compatibility/2026.4.0/sci:hoyle5solitaire/) – support level "Excellent" ("Game has no known issues"), Windows
+[^ref-31]: [Internet Archive – Hoyle Solitaire USA Rerelease](https://archive.org/details/hoyle-solitaire-usa-rerelease-19980119) – 1998 rerelease date (from the item ID)
+[^ref-32]: [Internet Archive – Hoyle Solitaire Sierra On-Line 1998](https://archive.org/details/Hoyle_Solitaire_Sierra_On-Line_1998) – 1998 version details, file size

@@ -12,14 +12,14 @@ engine: null
 protagonist: "N/A"
 sierra_lineage: "Core Sierra"
 composer: ["Evan Schiller"]
-last_updated: '2026-11-16'
+last_updated: '2026-12-09'
 tags: [1990s, hoyle, sierra, card-games]
 description: "Hoyle Classic Card Games is a 1997 Windows CD-ROM collection of twelve card games, developed and published by Sierra On-Line; it is a separate game from the 1993 SCI title of the same name."
 ---
 
 # Hoyle Classic Card Games
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -146,18 +146,14 @@ The game is not sold digitally. An Amazon listing titled Hoyle Classic Card Game
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
 - [[1991 - Hoyle Official Book of Games - Volume 3]]
 - [[1991 - Hoyle Official Book of Games - Volume 4]]
-- [[1992 - Hoyle Bridge]]
 - [[1993 - Hoyle Classic Card Games]]
-- [[1993 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Blackjack]]
 - [[1996 - Hoyle Bridge]]
 - [[1996 - Hoyle Casino]]
-- [[1996 - Hoyle Official Book of Games - Volume 5]]
 - [[1996 - Hoyle Solitaire]]
 - [[1997 - Hoyle Classic Board Games]]
 - [[1997 - Hoyle Poker]]
 - [[1998 - Hoyle Battling Ships and War]]
-- [[1998 - Hoyle Classic Board Games]]
 - [[1999 - Hoyle Backgammon and Cribbage]]
 - [[1999 - Hoyle Casino]]
 - [[1999 - Hoyle Slots and Video Poker]]
