@@ -13,6 +13,11 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 
 ## 🔥 Q4 2026 (Oct– )
 
+> [!tip] Questing for Glory — Quest for Glory History Book from Bitmap Books
+> **December 8, 2026** — Bitmap Books announced [[Questing for Glory (Book)|Questing for Glory: The Definitive History of the Quest for Glory Series]] by Jason Mical. It is a 536-page hardback built largely on more than two years of weekly interviews with Lori and Corey Cole, plus interviews with more than 35 others, including Ken Williams. It is scheduled for February 1, 2027, with a Collector's Edition limited to 1,000 copies.
+>
+> [Bitmap Books](https://www.bitmapbooks.com/products/questing-for-glory-the-definitive-history-of-the-quest-for-glory-series) · [The Otaku Authority (Dec 8)](https://theotakuauthority.com/quest-for-glory-getting-a-536-page-history-book-from-bitmap-books/)
+
 > [!tip] Legends of Adventure — Animated AGI Vignettes, CNN Archive, Picture Lock by Year-End
 > **November 9, 2026** — The [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] team's BackerKit update announced that Ernst Krogtoft (Retro365, owner of Copenhagen's Moose Studio) is producing a series of animated vignettes in the style of Sierra's AGI games, for moments with no surviving photos or video. The film has also licensed footage from CNN's archives, including footage of Ken Williams from the early 1980s and coverage of CUC International's acquisition of Sierra in the mid-1990s. The team's goal is to complete **picture lock by the end of this year**; backer surveys and details of the first screening are to follow.
 >
