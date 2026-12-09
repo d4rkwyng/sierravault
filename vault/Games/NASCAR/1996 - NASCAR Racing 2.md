@@ -10,14 +10,14 @@ series: NASCAR Racing
 engine: Papyrus Racing Engine (New)
 protagonist: Player-created driver
 sierra_lineage: Sierra Label (Papyrus)
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 description: NASCAR Racing 2 is a racing simulation developed by Papyrus Design Group
   and published by Sierra On-Line, released on December 9, 1996 for MS-DOS and Windows.
 tags: [1990s, nascar-racing, papyrus, racing, sierra]
 ---
 # NASCAR Racing 2
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -84,15 +84,15 @@ The game won the "Racing Simulation" category at the Computer Games Strategy Plu
 
 ### Modern Assessment
 
-Modern retrospectives continue to regard NASCAR Racing 2 as a landmark title in racing simulation history. As of October 2026 it holds a Moby Score of 7.8 on MobyGames[^ref-1]. MyAbandonware users rate it 4.58 out of 5 from 81 votes[^ref-9]. GamesNostalgia assigns an editorial score of 86/100, noting that "NASCAR Racing 2 created incredibly realistic experiences"[^ref-13].
+Modern retrospectives continue to regard NASCAR Racing 2 as a landmark title in racing simulation history. It holds a Moby Score of 7.8 on MobyGames, with a critic average of 81% from 19 ratings[^ref-1]. MyAbandonware users rate it 4.59 out of 5 from 82 votes[^ref-9]. GamesNostalgia assigns an editorial score of 86/100, noting that "NASCAR Racing 2 created incredibly realistic experiences"[^ref-13].
 
 The only player review on MobyGames, posted in 2000, called it "A very good game which handled multiplayer races excellently!" and "An excellent racing sim. Papyrus was well ahead of the others when it developed this simulation engine"[^ref-14]. Dale Earnhardt Jr. himself praised the Papyrus NASCAR series, saying "It was ahead of its time, just so ahead of its time"[^ref-15].
 
 **Aggregate Scores:**
 - **MobyGames:** Moby Score 7.8[^ref-1]
-- **MyAbandonware:** 4.58/5 (81 votes)[^ref-9]
+- **MyAbandonware:** 4.59/5 (82 votes)[^ref-9]
 - **GamesNostalgia:** 86/100[^ref-13]
-- **IMDB:** 5.8/10[^ref-11]
+- **IMDB:** 5.6/10 (17 ratings)[^ref-11]
 - **Amazon:** 2.6/5 (customer reviews)[^ref-4]
 
 ## Development
@@ -168,7 +168,7 @@ PC Zone's review said the fantasy tracks mentioned in its preview were not finis
 | 1.01 | 1997 | DOS/Windows | Later retail pressing (CD version 3.2.2.1)[^ref-23] |
 | 1.02 | 1997 | DOS/Windows | Patch for 1.00 and 1.01[^ref-23] |
 | 1.03 | 1997 | DOS/Windows | Patch for 1.00, 1.01 or 1.02[^ref-22] |
-| 3Dfx Beta | c. 1998 | DOS | Beta graphics update (date from archive.org item metadata)[^ref-24] |
+| 3Dfx Beta | c. 1998 | DOS | Beta graphics update[^ref-24] |
 | TEN 1.3 | Nov 1997 | Windows | TEN client release that launched NROS[^ref-25] |
 
 The 1.03 patches addressed AI, multiplayer and joystick issues, and the 1.02-to-1.03 patch also fixed Charlotte night racing, date format and standings problems[^ref-22].
@@ -234,7 +234,7 @@ NASCAR Racing 2 was included in several compilation releases:
 - **Le Meilleur de Sierra** (1997)[^ref-1]
 - **USA Racing Power** (1997)[^ref-1]
 - **NASCAR Racing 2 + Track Pack** (1998, Europe)[^ref-30]
-- **NASCAR Racing 2 50th Anniversary Special Edition** (announced in spring 1998, ahead of that year's E3, for a July release)[^ref-31]
+- **NASCAR Racing 2 50th Anniversary Special Edition** (announced by Sierra for a July release, in a GameSpot report that also listed Half-Life for summer and NASCAR Racing 3 for November)[^ref-31]
 
 ### Related Publications
 
