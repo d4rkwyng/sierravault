@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: G-Engine
 protagonist: Gabriel Knight
 sierra_lineage: Core Sierra
-last_updated: "2026-12-01"
+last_updated: "2026-12-09"
 description: 'Gabriel Knight 3: Blood of the Sacred, Blood of the Damned is the third
   and final installment in Jane Jensen''s Gabriel Knight adventure series, a 1999 3D
   adventure set in Rennes-le-Château.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, gabriel-knight, jane-jensen, sierra]
 ---
 # Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
@@ -71,7 +71,7 @@ However, the game is also infamous for the "cat hair mustache" puzzle, where pla
 
 ### Contemporary Reviews
 
-Gabriel Knight 3 received generally positive reviews from critics, though opinions were mixed regarding certain technical and design aspects. The game achieved strong scores from several major publications:
+Gabriel Knight 3 received generally positive reviews from critics, though opinions were mixed regarding certain technical and design aspects. Scores ranged from GameSpot's 6.7 to Game Over's 92%:
 
 | Publication | Score | Reviewer | Notes |
 |-------------|-------|----------|-------|
@@ -85,7 +85,7 @@ Gabriel Knight 3 received generally positive reviews from critics, though opinio
 
 Contemporary critics praised Jane Jensen's storytelling abilities, with IGN's Uros Jojic noting that "her stories are absolutely the most thought over and well researched concepts that can be found in the world of PC gaming today"[^ref-42]. GameRevolution's reviewer declared it "one of the best adventure games yet" and praised how "Jane always combines real places and events with fantasy in such a way that you sometimes can't tell the difference"[^ref-27].
 
-However, criticism focused heavily on Tim Curry's voice acting performance as Gabriel Knight, with multiple reviewers describing it as "a cold and over exaggerated interpretation of the southern accent"[^ref-42] and "fake accent and overly dramatic delivery [...] almost unbearable"[^ref-15][^ref-28]. The transition to 3D graphics also received mixed reactions: Metzomagic's reviewer found the 3D graphics "a double-edged sword", with excellent interiors but "iffy" outdoor scenes[^ref-50].
+However, criticism focused heavily on Tim Curry's voice acting performance as Gabriel Knight, with IGN's reviewer describing it as "a cold and over exaggerated interpretation of the southern accent"[^ref-42] and GameSpot's as "fake accent and overly dramatic delivery [...] almost unbearable"[^ref-15][^ref-28]. The transition to 3D graphics also received mixed reactions: Metzomagic's reviewer found the 3D graphics "a double-edged sword", with excellent interiors but "iffy" outdoor scenes[^ref-50].
 
 ### Aggregate Scores
 
@@ -159,8 +159,8 @@ The game shipped on three CD-ROMs and contains more than 800 MB of compressed no
 |---------|------|----------|-------|
 | Original retail release | November 1999 | Windows | Sierra Studios; the exact day is given as November 18 or 19 depending on source (see Game Info)[^ref-15][^ref-61][^ref-75] |
 | Best Seller Series | 2001 | Windows | Re-release in Sierra's Best Seller Series[^ref-15] |
-| GOG.com | March 11, 2010 | Windows | Digital release; the GOG edition includes a 38-page manual, an HD wallpaper and an avatar set[^ref-39] |
-| Steam | 2016 | Windows | Digital release, published by Activision[^ref-15][^ref-75] |
+| GOG.com | March 11, 2010 | Windows | Digital release; the GOG edition includes a 38-page manual, an HD wallpaper and an avatar set[^ref-38][^ref-39] |
+| Steam | 2016 | Windows | Digital release, published by Activision; Steam user reviews date from August 2016, though the store page lists the original November 18, 1999 date[^ref-15][^ref-72][^ref-75] |
 
 ### Technical Issues
 
@@ -198,7 +198,7 @@ The game was re-released as part of Sierra's Best Seller Series in 2001[^ref-15]
 - [Official demo (Internet Archive)](https://archive.org/details/GabrielKnight3BloodOfTheSacredBloodOfTheDamnedDemo) - Sierra's official 1999 demo[^ref-97]
 
 **Manuals & Extras**
-- The GOG edition includes a 38-page manual, an HD wallpaper and an avatar set[^ref-39]
+- The GOG edition includes a 38-page manual, an HD wallpaper and an avatar set[^ref-38]
 
 ## See Also
 
