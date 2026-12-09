@@ -10,7 +10,7 @@ series: Lords of the Realm
 engine: DOS4GW
 protagonist: Player-controlled Lord
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-09'
 composer: [Keith Zizza]
 description: Lords of the Realm II is a 1996 medieval strategy game from Impressions
   Games and Sierra On-Line that pairs turn-based county management with real-time battles
@@ -19,11 +19,11 @@ tags: [1990s, impressions, lords-of-the-realm, sierra, strategy]
 ---
 # Lords of the Realm II
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 9, 2026</small>
 
 ## Overview
 
-Lords of the Realm II is a medieval strategy game that pairs turn-based resource management with real-time battles and sieges, set in 1268 under an alternate history in which a king dies without an heir.[^ref-6] Released in North America on November 20, 1996 according to Wikipedia, which takes the date from a contemporary news roundup (Online Gaming Review reported the game "now available" on November 21),[^ref-6][^ref-55] the game was developed by [[Impressions Games]] and published by [[Sierra On-Line]], which had bought Impressions in 1995.[^ref-54] The game places players in the role of a feudal lord competing against four other nobles for the vacant English throne following the death of the king in 1268 A.D.[^ref-1][^ref-10] Steam's store page and Metacritic list the release as October 31, 1996, Steam's own data gives December 3, 2015 (the date of its Steam listing), and Wikipedia gives December 13, 1996 for Europe.[^ref-5][^ref-19][^ref-6]
+Lords of the Realm II is a medieval strategy game that pairs turn-based resource management with real-time battles and sieges, set in 1268 under an alternate history in which a king dies without an heir.[^ref-6] Released in North America on November 20, 1996 according to Wikipedia, which takes the date from a contemporary news roundup (Online Gaming Review reported the game "now available" on November 21),[^ref-6][^ref-55] the game was developed by [[Impressions Games]] and published by [[Sierra On-Line]], which had bought Impressions in 1995.[^ref-54] The game places players in the role of a feudal lord competing against four other nobles for the vacant English throne following the death of the king in 1268 A.D.[^ref-1][^ref-10] Steam's store page and Metacritic list the release as October 31, 1996, and Wikipedia gives December 13, 1996 for Europe.[^ref-5][^ref-19][^ref-6]
 
 Gamicus describes Lords of the Realm II as very different from many medieval strategy games: it has a strong medieval feel and is historically based, with no magic and no technology tree.[^ref-4] Critics were less convinced by the history; *Computer Gaming World* appreciated the setting but found its representation "half hearted".[^ref-6] Instead of spells or tech, Gamicus singles out the need to keep food, population and happiness in balance so that a county can grow without suffering a Malthusian collapse.[^ref-4] PC Gamer praised the game as offering "the best of two worlds, adding the real time combat model of a WarCraft II to the turn-based strategic elements of a Civilization."[^ref-5]
 
@@ -86,14 +86,14 @@ The Adrenaline Vault gave a score of 70%, noting that "The AI in this game faile
 
 ### Modern Assessment
 
-One 2012 Metacritic user review called it "Simply way ahead of its time, a defining piece of the Grand Strategy Genre, feature more polished and complex gameplay than titles from the Total War series offer 15 years later."[^ref-19] Steam's store page shows 96% of about 1,650 user reviews as positive.[^ref-5]
+One 2012 Metacritic user review called it "Simply way ahead of its time, a defining piece of the Grand Strategy Genre, feature more polished and complex gameplay than titles from the Total War series offer 15 years later."[^ref-19] Steam's store page shows 96% of about 1,660 user reviews as positive.[^ref-5]
 
 Home of the Underdogs called it "one of the most underrated strategy games of all time" and "the best game designed by David Lester, prolific designer and founder of Impressions."[^ref-51] Modern players appreciate that despite dated mechanics, they remain "rock solid, and the art style is timeless."[^ref-27]
 
 **Aggregate Scores:**
 - **Metacritic:** 77/100 (6 critic reviews)[^ref-19]
-- **MobyGames:** 79% (22 critic reviews)[^ref-1]
-- **Steam:** 96% positive (1,649 reviews, November 2026)[^ref-5]
+- **MobyGames:** 78% (24 critic reviews)[^ref-1]
+- **Steam:** 96% positive (1,659 reviews)[^ref-5]
 - **GOG:** 4.5/5 from 1,375 ratings (96 written reviews), as of November 2026[^ref-15]
 
 ## Development
@@ -122,7 +122,7 @@ Composer Keith Zizza worked on the game's soundtrack during the spring and summe
 
 ### Technical Achievements
 
-The game utilized the DOS4GW extender to overcome conventional memory limitations on DOS systems.[^ref-9] It combined a turn-based strategic layer with real-time tactical battles.[^ref-6]
+The DOS version uses the DOS4GW extender.[^ref-9] It combined a turn-based strategic layer with real-time tactical battles.[^ref-6]
 
 The visual presentation featured 256-color square-pixel SVGA graphics at 640x480 resolution.[^ref-50] The turn-based map is drawn in an isometric perspective, while real-time battles use a top-down perspective.[^ref-6]
 
@@ -182,7 +182,7 @@ Controlling units when attacking castles has been criticized as "nothing short o
 - The game features distinctive voice acting with iconic lines including "Slaughter THESE villagers m'lord?"—a memorable quote that players recall fondly decades later.[^ref-35]
 - Advanced farming mode is always better than default farming, contrary to what the interface might suggest.[^ref-18]
 - The maximum population in a county appears to be capped at 2000 people.[^ref-18]
-- Neutral counties can rebel on their own, and forum players report that rival nobles' counties can be pushed into rebellion by pillaging their food supply, though the Bishop's resist it.[^ref-23]
+- Neutral counties can rebel on their own, and forum players report that rival nobles' counties can be pushed into rebellion by pillaging their food supply, though the Bishop's counties are a special case.[^ref-23]
 - The AI tends to "turtle" in a corner of the map during battles unless they significantly outnumber the player.[^ref-23]
 
 ## AI Opponents
@@ -236,7 +236,7 @@ The game has been released in several compilation formats:[^ref-44]
 
 ### Fan Projects
 
-A speedrunning community has formed around the game, with 33 total runs recorded by 4 unique players.[^ref-45] Notable speedrun records include:
+A small speedrunning community keeps records for the game on Speedrun.com.[^ref-45] Notable speedrun records include:
 - Original Campaign: 54m 38s by TheObserver429
 - The New Campaign: 45m 47s by TheObserver429
 - Quaintville Any% (Siege Pack): 34.767s by Admiral_Iddy[^ref-45]
@@ -252,7 +252,7 @@ The game inspired long-running community engagement, with detailed strategy guid
 
 The game was followed by Lords of the Realm III in 2004, which received mixed reviews (Metacritic 65 from 11 critics). GameSpot gave Lords III 84%, while PC Gamer scored it only 66%, noting "Given the series' heritage and the long buildup to this entry, it's hard not to feel let down."[^ref-47] Computer and Video Games was harshest, giving it 19%: "God knows what happened to LOTR3, but the usually dependable Impressions Games has lost the plot on this one."[^ref-47]
 
-Lords III shifted to a primarily real-time format with a full 3D engine, abandoning much of what made Lords II beloved.[^ref-48] A netjak review (62) found the gameplay "horrendously simple".[^ref-47]
+Lords III shifted to a primarily real-time format with a full 3D engine.[^ref-48] A netjak review (62) found the gameplay "horrendously simple".[^ref-47]
 
 ### Critical Perspective
 
@@ -291,7 +291,7 @@ Modern players often compare it to the Total War series: one retrospective says 
 [^ref-12]: [AllGame Archive Review](https://web.archive.org/web/20141116100835/https://www.allgame.com/game.php?id=15121&tab=review) – AI opponents, maps, voice acting
 [^ref-14]: [OpenLotR2 Documentation – Part 5](https://openlotr2.readthedocs.io/en/latest/game/Part-5.html) – battle mechanics, happiness revolt threshold
 [^ref-15]: [GOG Store – Lords of the Realm: Royal Edition](https://www.gog.com/en/game/lords_of_the_realm_royal_edition) – game description, user reviews, campaign settings
-[^ref-16]: Games Nostalgia – Lords of the Realm II *(download link removed: the game is sold commercially)* – interface simplicity, remake assessment, version info
+[^ref-16]: Games Nostalgia – Lords of the Realm II – interface simplicity, remake assessment, version info
 [^ref-17]: [Wikipedia – Lords of the Realm (1994)](https://en.wikipedia.org/wiki/Lords_of_the_Realm) – first game's PC Gamer US 1994 award and CGW nomination
 [^ref-18]: [Steam Community guide "Lordy Lordy, The Complete Strategy Guide" by Flicewatter](https://steamcommunity.com/sharedfiles/filedetails/?id=1128722561) – micromanagement advice, multiplayer limitations, maximum population
 [^ref-19]: [Metacritic – Lords of the Realm II](https://www.metacritic.com/game/lords-of-the-realm-ii/) – PC Gamer score, TotalGames score, GameSpot score, Adrenaline Vault quote, user reviews
