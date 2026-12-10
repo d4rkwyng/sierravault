@@ -1,11 +1,11 @@
 ---
 title: "Patch & Compatibility Guide"
 type: guide
-last_updated: "2026-11-12"
+last_updated: "2026-12-10"
 ---
 # Patch & Compatibility Guide
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 This guide highlights essential fixes, installers, and configuration tips for running Sierra-era games on modern systems. Combine these with the [[Platform Guide]] and [[Buying Guide]] for best results.
 
@@ -53,7 +53,7 @@ For Windows 95/98 Sierra titles:
 
 ## ScummVM Version & Engine Support
 
-**Current stable version:** 2026.4.0, per the [downloads page](https://www.scummvm.org/downloads/) as of 2026-11-11[^ref-7]
+**Current stable version:** 2026.4.0, released October 2026, per the [downloads page](https://www.scummvm.org/downloads/)[^ref-7]
 - [Compatibility list](https://www.scummvm.org/compatibility/)
 
 ### Sierra-Specific Engines
@@ -126,9 +126,9 @@ These titles do not appear on ScummVM's compatibility list:[^ref-1]
 
 ## DOSBox Staging
 
-**Current version:** DOSBox Staging 0.83.0 (Aug 27, 2026)[^ref-50]; check [dosbox-staging.org](https://www.dosbox-staging.org/) for the latest release[^ref-11]
+**Current version:** DOSBox Staging 0.83.1 (Nov 14, 2026)[^ref-50]; check [dosbox-staging.org](https://www.dosbox-staging.org/) for the latest release[^ref-11]
 - [Download page](https://www.dosbox-staging.org/download/)
-- Modern fork with improved accuracy, custom shader support, and built-in MIDI support[^ref-11]
+- Modern fork with built-in MIDI support[^ref-11]
 
 ### Key Features for Sierra Games
 - **MT-32 emulation** – Integrated Roland MT-32 emulation, no hardware needed[^ref-11]
@@ -166,7 +166,7 @@ Apple Silicon Macs require specific approaches:
 
 **CrossOver** (v26.3.0, July 2026) – For Windows Sierra games
 - CrossOver 26 is based on Wine 11.0 and added UI updates for macOS Tahoe[^ref-26]
-- Based on Wine; good for Windows 95/98 Sierra titles
+- Based on Wine; runs Windows programs on macOS
 - [CrossOver compatibility database](https://www.codeweavers.com/compatibility)
 
 **Boxer** – macOS-native DOSBox wrapper
@@ -210,13 +210,13 @@ For original Macintosh Sierra games:
 
 ## References
 
-[^ref-1]: [ScummVM – Compatibility list](https://www.scummvm.org/compatibility/) – per-game ratings checked 2026-11-12: AGI titles (including The Black Cauldron and Donald Duck's Playground) "Good" except KQ2 "Excellent"; GK2, Phantasmagoria 2 "Excellent"; PQ: SWAT, PQ4, SQ6, KQ7, Phantasmagoria, Lighthouse, DGDS games "Good"; QFG5, GK3, KQ8, SWAT 2/3, Shivers Two absent
+[^ref-1]: [ScummVM – Compatibility list, 2026.4.0](https://www.scummvm.org/compatibility/2026.4.0/) – per-game ratings: AGI titles (including The Black Cauldron and Donald Duck's Playground) "Good" except KQ2 "Excellent"; GK2, Phantasmagoria 2 "Excellent"; PQ: SWAT, PQ4, SQ6, KQ7, Phantasmagoria, Lighthouse, DGDS games "Good"; QFG5, GK3, KQ8, SWAT 2/3, Shivers Two absent
 [^ref-2]: [ScummVM – 2026.1.0 "Like a Version" is finally released (Jan 31, 2026)](https://www.scummvm.org/news/20260131/) – new version numbering, "more frequent releases", 12 new engines, "at least 194 titles", optional SDL3, Android/iOS upgrades
 [^ref-3]: [ScummVM – 2.9.0 release news (Dec 22, 2024)](https://www.scummvm.org/news/20241222/) – Rise of the Dragon newly supported
 [^ref-4]: [ScummVM – NEWS.md](https://github.com/scummvm/scummvm/blob/master/NEWS.md) – release dates for 2.9.0, 2.9.1, 2026.1.0–2026.4.0; 2026.1.0 "Added support for The Adventures of Willy Beamish… Heart of China"; 2026.1.0 SCI fixes ("Fixed PHANT1 losing save files", "Fixed PQ2 phone when dialing wrong numbers", "Fixed script bugs in ECO1, LSL6, PEPPER") and AGI/ADL "Added Text-to-Speech support"; 2.9.1 SCI fixes
 [^ref-5]: [ScummVM – 2026.2.0 "Railmonicon" (Mar 28, 2026)](https://www.scummvm.org/news/20260328/) – "Three months have passed since the last release… with our new release approach"
 [^ref-6]: [ScummVM – 2026.4.0 "Never-slop" (Oct 2026)](https://www.scummvm.org/news/20261011/) – latest release at time of writing; "we continue to follow our new release cadence"
-[^ref-7]: [ScummVM – Downloads](https://www.scummvm.org/downloads/) – "The latest STABLE release of ScummVM is 2026.4.0" (checked 2026-11-11); "macOS 10.13+ for Intel and Apple Silicon"; Flatpak package on flathub.org; daily builds
+[^ref-7]: [ScummVM – Downloads](https://www.scummvm.org/downloads/) – "The latest STABLE release of ScummVM is 2026.4.0"; "macOS 10.13+ for Intel and Apple Silicon"; Flatpak package on flathub.org; daily builds
 [^ref-8]: [ScummVM source – engines/sci/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) – "Shivers 2 doesn't contain SCI scripts… classifies Shivers 2 as 'not SCI'"; marked GAME_NOT_IMPLEMENTED
 [^ref-9]: [Wikipedia – Adventure Game Interpreter](https://en.wikipedia.org/wiki/Adventure_Game_Interpreter) – used "in 14 of their games between 1984 and 1989"
 [^ref-10]: [Wikipedia – Sierra Creative Interpreter](https://en.wikipedia.org/wiki/Sierra_Creative_Interpreter) – introduced 1988 (King's Quest IV); latest release 1996 (SCI3)
@@ -259,7 +259,7 @@ For original Macintosh Sierra games:
 [^ref-47]: [GOG.com – Gabriel Knight: Sins of the Fathers](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers) – v2 changelog (29 October 2026): "Added the Windows version running on ScummVM with its own tuned configuration, booting in SVGA mode"; DOS version stays on DOSBox
 [^ref-48]: [SpaceQuest.Net](https://spacequest.net/) – "tribute to Space Quest"; sections for news, message board and links to other fansites
 [^ref-49]: [9to5Mac – Apple confirms macOS 27 Golden Gate launch date: September 14 (Sep 9, 2026)](https://9to5mac.com/2026/09/09/apple-confirms-macos-27-golden-gate-launch-date-september-14/) – macOS 27 Golden Gate "will launch on September 14"
-[^ref-50]: [DOSBox Staging – GitHub releases](https://github.com/dosbox-staging/dosbox-staging/releases) – v0.83.0 marked "Latest", published 2026-08-27
+[^ref-50]: [DOSBox Staging – GitHub releases](https://github.com/dosbox-staging/dosbox-staging/releases) – v0.83.1 marked "Latest", published 2026-11-14 (v0.83.0 was 2026-08-27)
 [^ref-51]: [Microsoft Learn – 64-bit versions of Windows don't support 16-bit components, 16-bit processes, or 16-bit applications](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/x64-windows-not-support-16-bit-programs) – "The x64-based versions of Windows don't support 16-bit programs, 16-bit processes, or 16-bit components."
 
 ## See Also
