@@ -11,7 +11,7 @@ series: Caesar
 engine: Titan 2.0
 protagonist: Roman Provincial Governor (player)
 sierra_lineage: Sierra Published
-last_updated: '2026-11-13'
+last_updated: '2026-12-10'
 description: Caesar IV is a city-building simulation game developed by Tilted Mill
   Entertainment and published by Sierra Entertainment, released in September 2006
   after an eight-year gap since Caesar III.
@@ -19,7 +19,7 @@ tags: [2000s, caesar, sierra]
 ---
 # Caesar IV
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -98,19 +98,18 @@ bit-tech.net praised it as "far better than its competitors, producing an enjoya
 
 ### Modern Assessment
 
-Caesar IV has maintained a dedicated following in the years since release, with modern players on digital platforms generally viewing it favorably. On Steam, the game holds a 71% positive rating from 823 user reviews (checked November 11, 2026)[^ref-28]. GOG.com user reviews describe it as having "aged exceptionally well" and "the best of it's genre that I've played," with one reviewer noting "Caesar IV solves the main problem of Caesar III (stupid walker mechanics) and lets you be much more creative"[^ref-29].
+Caesar IV has maintained a dedicated following in the years since release, with modern players on digital platforms generally viewing it favorably. On Steam, the game holds a 71% positive rating from 828 user reviews[^ref-28]. GOG.com user reviews describe it as having "aged exceptionally well" and "the best of it's genre that I've played," with one reviewer noting "Caesar IV solves the main problem of Caesar III (stupid walker mechanics) and lets you be much more creative"[^ref-29].
 
 However, some retrospective criticism has been more severe. One MobyGames reviewer lamented "Why did they have to kill off this wonderful series, by Jupiter?" calling it "a superficial illusion of a city-building game" that "looks more like a clone of Caesar III than a sequel"[^ref-4].
 
 **Aggregate Scores:**
 - **Metacritic:** 74/100 (32 critic reviews, 56% positive, 44% mixed, 0% negative)[^ref-9]
-- **MobyGames:** 78% (52 critic ratings, checked November 13, 2026)[^ref-4]
-- **Steam User Reviews:** 71% positive (823 reviews, checked November 11, 2026)[^ref-28]
-- **GOG.com User Rating:** 4/5 (213 ratings, checked November 11, 2026)[^ref-29]
+- **MobyGames:** 78% (52 critic ratings)[^ref-4]
+- **Steam User Reviews:** 71% positive (828 reviews)[^ref-28]
+- **GOG.com User Rating:** 4/5 (214 ratings)[^ref-29]
 - **IMDB:** 6.8/10 (67 ratings)[^ref-30]
 - **VGChartz Community:** 7.2/10[^ref-31]
-- **Glitchwave:** 2.93/5 (12 reviews)[^ref-32]
-- **Neoseeker User Score:** 76/100 (based on 1 user review, checked November 11, 2026)[^ref-22]
+- **Glitchwave:** 2.95/5 (13 ratings)[^ref-32]
 
 ## Development
 
@@ -182,7 +181,7 @@ The game's audio system utilized industry-standard middleware including Bink Vid
 | 1.1 | September 2006 | Windows | US version only; fixes an issue with the Caesar IV Online feature[^ref-53][^ref-43] |
 | 1.2 | January 2007 | Windows | Bug fixes, multiplayer improvements, editor fixes[^ref-53][^ref-20] |
 | GOG Release | May 27, 2016 | Windows | Version 1.2, DRM-free[^ref-44][^ref-18] |
-| Steam Release | August 29, 2016 | Windows | Version 1.2[^ref-18]; release date per SteamDB[^ref-55]; among the first Sierra classics released on Steam[^ref-38] |
+| Steam Release | August 29, 2016 | Windows | Version 1.2[^ref-18]; release date per MobyGames[^ref-62]; among the first Sierra classics released on Steam[^ref-38] |
 
 ### Technical Issues
 
@@ -240,7 +239,7 @@ According to Beatrice, the games' core audience was men in their late 30s and ea
 
 ### Collections
 
-Caesar IV was re-released on major digital platforms a decade after its original launch. GOG.com began selling a DRM-free version on May 27, 2016, priced at $9.99 with regular sales discounting it to $5.99[^ref-44]. Steam added the game on August 29, 2016[^ref-55], among the first batch of Sierra classics released there[^ref-38], where it holds 71% positive reviews from 823 users (checked November 11, 2026)[^ref-28].
+Caesar IV was re-released on major digital platforms a decade after its original launch. GOG.com began selling a DRM-free version on May 27, 2016, priced at $9.99 with regular sales discounting it to $5.99[^ref-44]. Steam added the game on August 29, 2016[^ref-62], among the first batch of Sierra classics released there[^ref-38], where it holds 71% positive reviews from 828 users[^ref-28].
 
 ### Fan Projects
 
@@ -297,7 +296,6 @@ For players seeking Roman city-building experiences, Caesar IV remains relevant 
 [^ref-19]: [WorthPlaying – Caesar IV Review](https://worthplaying.com/article/2006/12/11/reviews/38350-pc-review-caesar-iv/) – interface bugs, building placement issues
 [^ref-20]: [Caesar IV Heaven – Patch 1.2 Notes](https://caesar4.heavengames.com/downloads/showfile.php?fileid=233) – comprehensive bug fixes, cut content
 [^ref-21]: [ABC Good Game – Caesar IV Review](http://www.abc.net.au/tv/goodgame/stories/s1757298.htm) – complexity comparison, reviewer quotes and scores
-[^ref-22]: [Neoseeker – Caesar IV](https://www.neoseeker.com/caesar-iv/) – game description, trade mechanics
 [^ref-23]: [GameSpot – Caesar IV Review](https://www.gamespot.com/reviews/caesar-iv-review/1900-6159378/) – review score, Jason Ocampo quotes
 [^ref-24]: [Computer Games Magazine #193](https://web.archive.org/web/20111129081824/http://www.cgonline.com/computer-games-magazine/article/rome_if_you_want_to_again/) – 4-star review, walker elimination, housing changes
 [^ref-25]: [ComputerAndVideoGames.com Review](https://web.archive.org/web/20061125075736/http://www.computerandvideogames.com/article.php?id=149406&skip=yes) – 7.3 score, development team history
@@ -307,7 +305,7 @@ For players seeking Roman city-building experiences, Caesar IV remains relevant 
 [^ref-29]: [GOG.com – Caesar IV](https://www.gog.com/en/game/caesar_iv) – graphics features, technical specifications, ESRB rating
 [^ref-30]: [IMDB – Caesar IV](https://www.imdb.com/title/tt1010383/) – user rating
 [^ref-31]: [VGChartz – Caesar IV](https://www.vgchartz.com/game/19902/caesar-iv/) – sales data, community rating
-[^ref-32]: [Glitchwave – Tilted Mill Entertainment](https://glitchwave.com/game-company/tilted-mill-entertainment/) – user score, genre classification
+[^ref-32]: [Glitchwave – Caesar IV](https://glitchwave.com/game/caesar-iv/) – user rating 2.95/5 from 13 ratings
 [^ref-35]: [GameSpot – Caesar IV Hands-On](https://www.gamespot.com/articles/caesar-iv-updated-hands-on-city-building-in-the-ancient-world/1100-6157155/) – developer background, engine details
 [^ref-37]: [Arcade Attack – Chris Beatrice Interview (archived January 2021)](https://web.archive.org/web/20210125155647/https://www.arcadeattack.co.uk/chris-beatrice-sierra/) – SimCity opportunity, 2D graphics preference
 [^ref-38]: [Sierra Chest – IGN Review](https://sierrachest.com/index.php?a=games&id=92&title=caesar-4&fld=news&pid=342) – Dan Adams review, performance issues, worker mechanics
@@ -326,10 +324,10 @@ For players seeking Roman city-building experiences, Caesar IV remains relevant 
 [^ref-52]: [GameFAQs – Caesar IV Guide and Walkthrough by warfreak](https://gamefaqs.gamespot.com/pc/929476-caesar-iv/faqs/49292) – immigration
 [^ref-53]: [MobyGames – Caesar IV Patches](https://www.mobygames.com/game/24324/caesar-iv/patches/) – patch 1.1 (2006-09-26) and 1.2 (2007-01-18)
 [^ref-54]: [GameFAQs – Caesar IV Cheats](https://gamefaqs.gamespot.com/pc/929476-caesar-iv/cheats) – console cheat codes
-[^ref-55]: [SteamDB – Caesar IV (app 517810) Info](https://steamdb.info/app/517810/info/) – Steam release date 29 August 2016
 [^ref-56]: [Kotaku – Activision Blizzard Merger Finalized (archived 2018)](https://web.archive.org/web/20180720195139/https://kotaku.com/5023808/activision-blizzard-merger-finalized) – merger with "Sierra parent Vivendi" official, July 10, 2008
 [^ref-57]: [Tilted Mill Entertainment – About (Wayback snapshot, October 2005)](http://web.archive.org/web/20051028114651/http://www.tiltedmill.com:80/about/) – "Tilted Mill was established in 2002 by veteran game developers"
 [^ref-58]: [CNN/Money – "Vivendi cuts 40 percent of U.S. gaming workforce" (June 21, 2004; Wayback snapshot December 2004)](https://web.archive.org/web/20041204223605/http://money.cnn.com/2004/06/21/technology/vugames/index.htm) – Papyrus and Impressions Games "were closed last month"; "the May shutdown"
-[^ref-59]: [MobyGames – Caesar IV Credits](https://www.mobygames.com/game/24324/caesar-iv/credits/) – Tilted Mill credits: producer, programmers, artists, designers, audio (checked November 11, 2026)
-[^ref-60]: [Reddit r/TiltedMill – "We're back..." by u/ChrisBeatrice](https://www.reddit.com/r/TiltedMill/comments/1kr8u6x/were_back/) – Tilted Mill concept phase; Caesar rights (checked November 13, 2026)
+[^ref-59]: [MobyGames – Caesar IV Credits](https://www.mobygames.com/game/24324/caesar-iv/credits/) – Tilted Mill credits: producer, programmers, artists, designers, audio
+[^ref-60]: [Reddit r/TiltedMill – "We're back..." by u/ChrisBeatrice](https://www.reddit.com/r/TiltedMill/comments/1kr8u6x/were_back/) – Tilted Mill concept phase; Caesar rights
 [^ref-61]: [Sierra Chest – Engine: Titan](https://sierrachest.com/index.php?a=engines&id=10) – lists Caesar IV under Titan 2.0
+[^ref-62]: [MobyGames – Caesar IV releases](https://www.mobygames.com/game/24324/caesar-iv/releases/) – "Aug 29, 2016 Release", Activision / Valve, "Steam release"
