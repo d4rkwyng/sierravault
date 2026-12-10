@@ -10,7 +10,7 @@ series: Hoyle Casino
 engine: Proprietary
 protagonist: ''
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Official Casino Games Collection is a 2016 Encore compilation of
   over 20 casino games for Windows and macOS, the last Hoyle-branded edition in
   the Hoyle Casino series that Sierra began in 1996; it was re-released in December
@@ -19,7 +19,7 @@ tags: [2010s, hoyle-casino, sierra]
 ---
 # Hoyle Official Casino Games Collection
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ Hoyle Official Casino Games Collection, first released in September 2016, is the
 
 The game is a virtual casino simulation in which players create profiles and are given virtual money to gamble with, the core mechanic of the Hoyle Casino series[^ref-1]. Available games include Blackjack, Craps, Baccarat, Roulette, and eleven popular variations of Poker[^ref-3]. The collection also features a Face Creator tool allowing players to customize their in-game avatars[^ref-2].
 
-IGN gives its initial release as September 19, 2016[^ref-3], and Encore's own Hoyle store sold it as a Windows download, a Mac download and a Mac/Windows CD at $19.99 each[^ref-24]. The game reached Steam on October 14, 2016[^ref-19][^ref-5], but the buy button was hidden at first; Encore announced on October 17 that it had been fixed[^ref-26]. User reception on Steam was negative: the store page shows an overall rating of "Negative" (16% of 18 reviews)[^ref-19]. The original Steam listing is now unlisted "at the request of the publisher"[^ref-19]. The game has not left sale, however. It was re-released in December 2019 as *Encore Casino Games Collection*[^ref-1], which is still sold on Steam for $19.99 as of November 2026 (publisher Encore Software LLC, developer listed as Webfoot) with the same game list, including Video Keno[^ref-23]. The Mac version also remains on sale at MacGameStore[^ref-2].
+IGN gives its initial release as September 19, 2016[^ref-3], and Encore's own Hoyle store sold it as a Windows download, a Mac download and a Mac/Windows CD at $19.99 each[^ref-24]. The game reached Steam on October 14, 2016[^ref-19][^ref-5], but the buy button was hidden at first; Encore announced on October 17 that it had been fixed[^ref-26]. User reception on Steam was negative: the store page shows an overall rating of "Negative" (16% of 18 reviews)[^ref-19]. The original Steam listing is now unlisted "at the request of the publisher"[^ref-19]. The game has not left sale, however. It was re-released in December 2019 as *Encore Casino Games Collection*[^ref-1], which is still sold on Steam for $19.99 (publisher Encore Software LLC, developer listed as Webfoot) with the same game list, including Video Keno[^ref-23]. The Mac version also remains on sale at MacGameStore[^ref-2].
 
 > [!info]- Game Info
 > **Developer:** [[Encore Software]][^ref-6]
@@ -160,10 +160,10 @@ Keno itself was not cut: Video Keno is in the 2016 game list[^ref-1][^ref-23].
 | Release | October 11, 2016 | macOS | MacGameStore release date[^ref-2] |
 | Release | October 14, 2016 | Windows/Steam | Steam release[^ref-19] |
 | Fix | October 17, 2016 | Steam | Encore announces the hidden buy button has been fixed[^ref-26] |
-| Retail | December 8, 2016 | PC | Australian retail release (GameFAQs)[^ref-6] |
+| Retail | December 8, 2016 | PC | Australian retail release (GameFAQs); Metacritic gives the same date[^ref-6][^ref-11] |
 | Support | March 20, 2017 | Windows | Encore acknowledges a recent update may have made the game malfunction on Windows 10 and posts troubleshooting steps[^ref-27] |
 | Update | June 2017 | Windows | Windows 10 Creators Update launch fix (Encore, June 23)[^ref-28]; widescreen display working afterwards, per a Steam reviewer[^ref-7] |
-| Re-release | December 2019 | Windows/Mac (Steam) | Re-released as *Encore Casino Games Collection*, publisher Encore Software LLC, developer listed as Webfoot, $19.99 as of November 2026[^ref-1][^ref-23] |
+| Re-release | December 2019 | Windows/Mac (Steam) | Re-released as *Encore Casino Games Collection*, publisher Encore Software LLC, developer listed as Webfoot, $19.99[^ref-1][^ref-23] |
 
 **Series Version History (selected):**[^ref-1]
 
@@ -210,7 +210,7 @@ Steam reviewers reported a number of problems:
 
 ### Sales and Commercial Impact
 
-No sales figures for the 2016 release have been published. As of November 2026, Raijin.gg estimated about 410 owners of the original Steam version[^ref-4]. For comparison, *Hoyle Casino 2000* sold 230,365 units in North America from January through October 2000[^ref-1].
+No sales figures for the 2016 release have been published. Raijin.gg estimates about 410 owners of the original Steam version[^ref-4]. For comparison, *Hoyle Casino 2000* sold 230,365 units in North America from January through October 2000[^ref-1].
 
 The original Steam listing is unlisted at the publisher's request[^ref-19], but the game has stayed on sale: the Mac version through MacGameStore[^ref-2], and the Windows/Mac game as *Encore Casino Games Collection* on Steam since 2019[^ref-1][^ref-23].
 
@@ -229,8 +229,8 @@ No fan projects, remakes, or modifications have been documented for Hoyle Offici
 
 The Hoyle name carries historical weight beyond video games:
 
-- **Edmond Hoyle's Original Works:** The Hoyle brand derives from 18th-century author Edmond Hoyle, whose writings on card game rules became standard references
-- **Hoyle's Rules of Games:** Various printed rulebooks carry the Hoyle name
+- **Edmond Hoyle's Original Works:** The Hoyle brand derives from 18th-century author Edmond Hoyle, whose writings on card game rules became standard references[^ref-32]
+- **Hoyle's Rules of Games:** Many modern books of collected rules for card games carry the name "Hoyle" in their titles without deriving directly from Edmond Hoyle's works[^ref-32]
 
 No strategy guide or companion book for the 2016 release has been identified.
 
@@ -241,7 +241,7 @@ Hoyle Official Casino Games Collection is the latest game in a series that began
 ## Downloads
 
 **Purchase / Digital Stores**
-- [Steam – Encore Casino Games Collection](https://store.steampowered.com/app/906250/) – 2019 re-release, $19.99 as of November 2026, on sale[^ref-23]
+- [Steam – Encore Casino Games Collection](https://store.steampowered.com/app/906250/) – 2019 re-release, $19.99, on sale[^ref-23]
 - [MacGameStore](https://www.macgamestore.com/product/6226/Hoyle-Official-Casino-Games-Collection/) – Mac version, on sale (demo available)[^ref-2]
 - Steam (original app 532950) – unlisted at the publisher's request[^ref-19]
 - Mac App Store – unavailable[^ref-5]
@@ -307,17 +307,17 @@ Hoyle Official Casino Games Collection is the latest game in a series that began
 [^ref-1]: [Wikipedia – Hoyle Casino](https://en.wikipedia.org/wiki/Hoyle_Casino) – series history, editions list, 2016 game list (incl. Video Keno), 2019 re-release as Encore Casino Games Collection, Hoyle Casino 2000 sales
 [^ref-2]: [MacGameStore – Hoyle Official Casino Games Collection](https://www.macgamestore.com/product/6226/Hoyle-Official-Casino-Games-Collection/) – Mac release date (10/11/2016), publisher Viva Media, requirements, Catalina incompatibility, languages, user rating, still on sale
 [^ref-3]: [IGN – Hoyle Official Casino Games Collection 2016](https://www.ign.com/games/hoyle-official-casino-games-collection-2016) – publisher, game description, NR rating, "Initial Release: Sep 19, 2016"
-[^ref-4]: [Raijin.gg – Hoyle Official Casino Games Reviews](https://raijin.gg/app/532950/Hoyle_Official_Casino_Games/reviews) – body text shows a 27% Steam review score ("Mostly negative", 22 reviews) while the page header shows 28%; estimated owners 411 (about 410); page states data as of November 12, 2026
+[^ref-4]: [Raijin.gg – Hoyle Official Casino Games Reviews](https://raijin.gg/app/532950/Hoyle_Official_Casino_Games/reviews) – body text shows a 27% Steam review score ("Mostly negative", 22 reviews) while the page header shows 28%; estimated owners 411 (about 410)
 [^ref-5]: [PCGamingWiki – Hoyle Official Casino Games](https://www.pcgamingwiki.com/wiki/Hoyle_Official_Casino_Games) – system requirements, Steam App ID, Steam/Mac App Store availability, languages
 [^ref-6]: [GameFAQs – Hoyle Casino Games Collection](https://gamefaqs.gamespot.com/pc/201510-hoyle-casino-games-collection) – developer, Australian release date (December 8, 2016), user ratings
 [^ref-7]: [Steam Community Reviews – Hoyle Official Casino Games](https://steamcommunity.com/app/532950/reviews/?browsefilter=toprated) – user reviews (quoted as written, 2016–2026); [most-recent filter](https://steamcommunity.com/app/532950/reviews/?browsefilter=mostrecent&filterLanguage=all) for later reviews, incl. the 2024 quote
 [^ref-8]: [Steam Community – Hoyle Official Casino Games General Discussions](https://steamcommunity.com/app/532950/discussions/) – discussion topics including "Wil be there some slots?" (October 16, 2016) and "no MP?" (October 15, 2016)
-[^ref-11]: [Metacritic – Hoyle Casino Games Collection](https://www.metacritic.com/game/hoyle-casino-games-collection/) – release date, review status
+[^ref-11]: [Metacritic – Hoyle Casino Games Collection](https://www.metacritic.com/game/hoyle-casino-games-collection/) – release date Dec 8, 2016, developer Encore Software, review status
 
 
 [^ref-19]: [Steam Store – Hoyle Official Casino Games (unlisted)](https://store.steampowered.com/app/532950/Hoyle_Official_Casino_Games/) – App ID 532950, release date October 14, 2016, Encore as developer/publisher, system requirements, review summary, notice that it is unlisted at the publisher's request
 [^ref-20]: [IGDB – Hoyle Official Casino Games Collection](https://www.igdb.com/games/hoyle-official-casino-games-collection) – release year, platform list, developer/publisher attribution
-[^ref-23]: [Steam Store – Encore Casino Games Collection](https://store.steampowered.com/app/906250/) – 2019 re-release (store page release date Dec 24, 2019; Steam appdetails API gives Dec 29, 2019), publisher Encore Software LLC, developer Webfoot, $19.99, full game list incl. Video Keno, system requirements, still on sale
+[^ref-23]: [Steam Store – Encore Casino Games Collection](https://store.steampowered.com/app/906250/) – 2019 re-release (store page release date Dec 24, 2019), publisher Encore Software LLC, developer Webfoot, $19.99, full game list incl. Video Keno, system requirements, still on sale
 [^ref-24]: [Hoyle Gaming (Encore) – Hoyle Official Casino Games Collection product page (Wayback Machine, July 6, 2017)](https://web.archive.org/web/20170706024035/http://www.hoylegaming.com/p-153-hoyle-official-casino-games-collection.aspx?utm_source=Home-Page&utm_medium=Banner&utm_campaign=Casino%20Games&utm_nooverride=1) – Windows/Mac downloads and CD at $19.99, full game list, widescreen support, Face Creator, minimum requirements, "Published by WD Encore Software LLC"
 [^ref-25]: [ESRB – Hoyle Official Casino Games Collection](https://www.esrb.org/ratings/34593/hoyle-official-casino-games-collection/) – rated T for Teen, Simulated Gambling, Encore Software, Macintosh and Windows PC, "collection of twenty-two casino-based gambling games"
 [^ref-26]: [Steam – "Hoyle Official Casino Games is now live!" (Encore announcement, October 17, 2016)](https://steamcommunity.com/games/532950/announcements/detail/805408658845513609) – hidden buy button fixed; "an all-new cast of fully voiced characters, new graphics"
@@ -326,3 +326,4 @@ Hoyle Official Casino Games Collection is the latest game in a series that began
 [^ref-29]: [Steam Community Reviews – Hoyle Official Casino Games (Wayback Machine, April 18, 2019)](https://web.archive.org/web/20190418023050/https://steamcommunity.com/app/532950/reviews/?browsefilter=toprated) – archived reviews since removed from the live page, incl. "(it's crazy repetive)" (July 24, 2017) and "Missing viral elements like the CASINO rooms" (July 5, 2017)
 [^ref-30]: [Steam Community – "Wil be there some slots?" (Hoyle Official Casino Games General Discussions, October 16, 2016)](https://steamcommunity.com/app/532950/discussions/0/341537671987494746/) – player asks about slots; reply by sailorbear510: "we do have some new Casino games that were never part of a previous Hoyle game"
 [^ref-31]: [Steam Community – "Can I turn off the other players?" (Hoyle Official Casino Games General Discussions, January 1, 2018)](https://steamcommunity.com/app/532950/discussions/0/1620599015911637667/) – reply by HanSoloEater (February 1, 2018): "There is a speech frequency option that will get them to stop talking if you slide it down"
+[^ref-32]: [Wikipedia – Edmond Hoyle](https://en.wikipedia.org/wiki/Edmond_Hoyle) – "English writer best known for his works on the rules and play of card games"; modern rule books carrying the "Hoyle" name

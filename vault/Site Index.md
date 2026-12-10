@@ -472,7 +472,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2010** — [[2010 - Hoyle Puzzle and Board Games 2011|Hoyle Puzzle and Board Games 2011]] — Last Updated: 2026-11-14
 - **2010** — [[2010 - Hoyle Swashbucklin Slots|Hoyle Swashbucklin' Slots]] — Last Updated: 2026-11-12
 - **2015** — [[2015 - Hoyle Official Card Games Collection|Hoyle Official Card Games Collection 2015]] — Last Updated: 2026-11-13
-- **2016** — [[2016 - Hoyle Casino Games Collection|Hoyle Official Casino Games Collection]] — Last Updated: 2026-11-15
+- **2016** — [[2016 - Hoyle Casino Games Collection|Hoyle Official Casino Games Collection]] — Last Updated: 2026-12-10
 
 ## Impressions
 
