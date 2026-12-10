@@ -7,12 +7,12 @@ first_release: 1987
 last_release: 2020
 total_games: 14
 genre: "Adventure, Comedy"
-last_updated: "2026-12-09"
+last_updated: "2026-12-10"
 ---
 
 # Leisure Suit Larry Series
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -141,6 +141,7 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 ## Cancelled Projects
 
 - **Leisure Suit Larry 8: Lust in Space.** Lowe says that "at the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production."[^ref-42] See [[CXL - Leisure Suit Larry 8]].
+- **Leisure Suit Larry: Island Tale.** High Voltage Software's sequel to Magna Cum Laude, for PlayStation 2, Xbox and PC, was "cancelled at about 70% complete," according to its user interface lead.[^ref-46] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs followed the cancellation of this sequel and of a PSP spin-off.[^ref-45] See [[CXL - Leisure Suit Larry - Island Tale]].
 
 ## See Also
 
@@ -149,6 +150,7 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 - [[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino]] — 1992 budget casino spin-off
 - [[1998 - Leisure Suit Larry's Casino]] — Hoyle-based spin-off
 - [[CXL - Leisure Suit Larry 8]] — Lowe's cancelled sequel to Love for Sail!
+- [[CXL - Leisure Suit Larry - Island Tale]] — High Voltage's cancelled sequel to Magna Cum Laude
 - [[2004 - Leisure Suit Larry - Magna Cum Laude]] — Post-Lowe entry
 - [[2009 - Leisure Suit Larry - Box Office Bust]] — Post-Lowe entry
 - [[2013 - Leisure Suit Larry - Reloaded]] — HD remake of LSL1
@@ -203,3 +205,5 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 [^ref-42]: [Al Lowe – Is MCL Larry 8?](https://allowe.com/games/larry/history-of-larry/is-mcl-larry-8.html) – Cancelled "at the end of 1998" during contract negotiations for Lust in Space
 [^ref-43]: [Internet Archive – Design Document: Leisure Suit Larry's Casino (Al Lowe, 1997)](https://archive.org/details/LarrysCasinoDesign) – Creator listed as Al Lowe; mirrored from allowe.com; "Using the existing Hoyle's Casino code base as a starting point"
 [^ref-44]: [Steam News – Time for Larry to Retire (Just a Little Bit) (April 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791) – Seven classic titles "will soon be leaving the Steam store and will no longer be available for purchase"; owners keep them in their libraries
+[^ref-45]: [GameSpot – "Leisure Suit Larry dumped by Vivendi?" (Brendan Sinclair, January 25, 2006)](https://www.gamespot.com/articles/leisure-suit-larry-dumped-by-vivendi/1100-6236568/) – untitled console sequel and PSP spin-off cancelled; High Voltage layoffs
+[^ref-46]: [Chad Mirshak – Leisure Suit Larry: Island Tale (portfolio, Wayback, October 26, 2020)](https://web.archive.org/web/20201026060544/https://superpixelsprite.com/islandtale) – cancelled at about 70% complete

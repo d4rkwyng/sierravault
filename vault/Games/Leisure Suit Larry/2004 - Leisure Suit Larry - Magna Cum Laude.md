@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: Proprietary
 protagonist: Larry Lovage
 sierra_lineage: Late Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: 'Leisure Suit Larry: Magna Cum Laude (2004) is the seventh main Leisure
   Suit Larry game, a minigame-driven 3D comedy by High Voltage Software starring Larry
   Laffer''s nephew Larry Lovage, made without series creator Al Lowe.'
@@ -18,7 +18,7 @@ tags: [2000s, adventure, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry: Magna Cum Laude
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -301,7 +301,7 @@ The game has been available through digital distribution:
 
 ### Cancelled Sequel
 
-A sequel titled "Leisure Suit Larry 2: Island Tale" (working title: "Leisure Suit Larry: Cocoa Butter") was in development by High Voltage Software for the PC, PlayStation, Xbox, and PlayStation Portable systems.[^ref-30] The game would have featured Larry Lovage shipwrecked on the San Areolas Islands. Voice actors Tim Dadabo and Melanie Harrison had recorded voice-overs before the project was cancelled.[^ref-30]
+High Voltage Software began a sequel for PlayStation 2, Xbox and PC, which its user interface lead's portfolio calls *Leisure Suit Larry: Island Tale*; it was "cancelled at about 70% complete."[^ref-55] In January 2006 a former High Voltage staffer told GameSpot that the studio's layoffs were tied to the cancellation of an untitled console sequel, which was to follow Larry Lovage "as he went on spring break", and of a PSP spin-off.[^ref-54] See [[CXL - Leisure Suit Larry - Island Tale]].
 
 ### Fan Projects
 
@@ -395,3 +395,5 @@ The series continued with Leisure Suit Larry: Box Office Bust in 2009.[^ref-15] 
 [^ref-51]: [Electronic Gaming Monthly #185, December 2004 (Internet Archive)](https://archive.org/details/electronicgamingmonthlyissue185december2004600dpi) – Magna Cum Laude review by Demian, Crispin and Jon D.; "Bad: Playing Quarters for the 100th time"
 [^ref-52]: [Neoseeker – Leisure Suit Larry: Magna Cum Laude cheats (PC)](https://www.neoseeker.com/leisuresuitlarry-magna/cheats/pc/) – bonus media fairy locations list, including the Power Station V.I.P. Lounge
 [^ref-53]: [Steam – Leisure Suit Larry - Magna Cum Laude Uncut and Uncensored](https://store.steampowered.com/app/765900/) – release date Dec 18, 2017; user reviews "Mostly Positive", 78% of 771
+[^ref-54]: [GameSpot – "Leisure Suit Larry dumped by Vivendi?" (Brendan Sinclair, January 25, 2006)](https://www.gamespot.com/articles/leisure-suit-larry-dumped-by-vivendi/1100-6236568/) – former High Voltage staffer: untitled console sequel (Larry Lovage on spring break) and a PSP spin-off cancelled
+[^ref-55]: [Chad Mirshak – Leisure Suit Larry: Island Tale (portfolio, Wayback, October 26, 2020)](https://web.archive.org/web/20201026060544/https://superpixelsprite.com/islandtale) – PS2 / Xbox / PC, High Voltage Software, cancelled at about 70% complete
