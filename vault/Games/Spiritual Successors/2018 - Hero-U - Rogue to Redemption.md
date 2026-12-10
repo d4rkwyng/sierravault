@@ -5,12 +5,12 @@ developer: Transolar Games
 designer: [Lori Ann Cole, Corey Cole]
 publisher: [Transolar Games, Silesia Games]
 genre: Adventure RPG
-platforms: [Windows, macOS, Linux, Nintendo Switch]
+platforms: [Windows, macOS, Linux, Nintendo Switch, PlayStation 4, PlayStation 5]
 series: Hero-U
 engine: Unity
 protagonist: Shawn O'Conner
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 composer: [Ryan Grogan]
 description: 'Hero-U: Rogue to Redemption is an epic fantasy adventure and role-playing
   game created by Lori Ann Cole and Corey Cole, the designers behind Sierra On-Line''s
@@ -19,7 +19,7 @@ tags: [2010s, adventure, coles, hero-u, rpg, sierra]
 ---
 # Hero-U: Rogue to Redemption
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -32,10 +32,10 @@ The game places players in the role of Shawn O'Conner, a young wannabe thief who
 > [!info]- Game Info
 > **Developer:** [[Transolar Games]][^ref-1]
 > **Designer:** [[Lori Ann Cole]], [[Corey Cole]][^ref-1]
-> **Publisher:** Transolar Games (PC)[^ref-1]; Silesia Games (Nintendo Switch)[^ref-38]
+> **Publisher:** Transolar Games (PC)[^ref-1]; Silesia Games (Nintendo Switch[^ref-38], PlayStation 4 and PlayStation 5[^ref-53][^ref-54])
 > **Composer:** Ryan Grogan[^ref-1]
 > **Engine:** Unity[^ref-1]
-> **Platforms:** Windows, macOS, Linux, Nintendo Switch[^ref-1]
+> **Platforms:** Windows, macOS, Linux, Nintendo Switch, PlayStation 4, PlayStation 5[^ref-1][^ref-53][^ref-54]
 > **Release Year:** 2018
 > **Series:** Hero-U
 > **Protagonist:** Shawn O'Conner
@@ -63,14 +63,14 @@ The game unfolds over a strict 50-day calendar, with time functioning as "the un
 
 - **Daytime Activities:** Attending classes at Hero University, interacting with fellow students in common areas, participating in meals and scheduled events[^ref-5]
 - **Evening Exploration:** Venturing into dangerous areas including the wine cellars, sea caves, catacombs, and deeper dungeons[^ref-5]
-- **Social Development:** Building relationships with classmates that can lead to friendship, rivalry, or romance with characters including Katie, Esme, Thomas, and Kyro[^ref-20]
+- **Social Development:** Building relationships with classmates that can lead to friendship, rivalry, or romance with characters including Katie, Esme, Thomas, and Joel Kyro[^ref-21]
 - **Skill Training:** Developing combat abilities, stealth skills, and other attributes through practice and use[^ref-19]
 
 The guide principle "DOING is better than TRAINING" reflects the game's skill system, which rewards players more for practical application of abilities than for dedicated practice sessions[^ref-19]. Skills including Combat, Defense, Throwing, Luck, Moxie, and Fitness all improve through use, following a non-standard progression system distinct from traditional experience-level advancement[^ref-11][^ref-21].
 
 ### Puzzles and Mechanics
 
-Hero-U features adventure game puzzles integrated with its RPG systems, including floor puzzles, shield relief challenges, and environmental exploration requiring careful observation[^ref-10]. The puzzle design emphasizes multiple solutions based on character build and player approach—"Figuring out puzzles, exploring the consequences of dialogue options, and playing according to your own path are the elements that make this game fun"[^ref-21].
+Hero-U features adventure game puzzles integrated with its RPG systems, including the game's motto puzzle[^ref-10] and a secret passage behind the shield relief in the Hall of Heroes[^ref-21]. The puzzle design emphasizes multiple solutions based on character build and player approach—"Figuring out puzzles, exploring the consequences of dialogue options, and playing according to your own path are the elements that make this game fun"[^ref-21].
 
 Combat, while present, is entirely optional for players who prefer a pure adventure experience[^ref-22]. As a Rogue, Shawn can sneak around many combat situations, and the game even includes an achievement for completing it without ever getting into a fight[^ref-23]. For those who choose to engage enemies, the turn-based system allows for tactical positioning and sneak attacks; as one fan guide puts it, "If you do manage to sneak up on an enemy unnoticed, your attack damage will dramatically increase"[^ref-21]. The same guide names the Serpent's Tooth as the game's strongest weapon: its "Base damage is higher than any other weapon, even at maximum stats"[^ref-21].
 
@@ -96,7 +96,7 @@ The latest major review came from RPGFan in September 2022, when Hilary Andreff 
 - **Metacritic (PC):** 80/100 (4 critic reviews)[^ref-29]
 - **Metacritic (Switch):** 76/100 (14 critic reviews)[^ref-30]
 - **OpenCritic:** 76 average, 53% critics recommend[^ref-31]
-- **MobyGames:** 7.3/10, from a single user vote[^ref-15]
+- **MobyGames:** Moby Score 7.3; Critics 74% (16 reviews); Players (1 rating)[^ref-15]
 - **GOG User Reviews:** 4.4/5[^ref-3]
 
 ## Development
@@ -159,11 +159,13 @@ The extended development period and budget constraints inevitably resulted in so
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | July 10, 2018 | PC/Mac/Linux | Initial release on Steam and GOG[^ref-18] |
+| 1.0 | July 10, 2018 | PC/Mac/Linux | Initial release on Steam[^ref-18][^ref-37]; GOG page lists July 9, 2018[^ref-3] |
+| Mac App Store | December 20, 2018 | macOS | Initial Mac App Store release, published by MacPlay Digital, LLC[^ref-15] |
 | 1.5 | February 25, 2019 | All | Quality of life improvements, pacifist route fixes, UI improvements[^ref-39] |
 | 2.2 | July 25, 2020 | All | Multiple bug fixes[^ref-41] |
-| 20210817 | August 17, 2021 | All | Latest major version[^ref-42] |
 | Switch | February 9, 2021 | Nintendo Switch | Console port release[^ref-38] |
+| 20210817 | August 17, 2021 | All | Latest major version[^ref-42] |
+| PS4/PS5 | April 24, 2025 | PlayStation 4, PlayStation 5 | Console release published by Silesia Games[^ref-53][^ref-54] |
 
 ### Technical Issues
 
@@ -206,7 +208,7 @@ The game earned award nominations including "Best Writing - Comedy" and "Best No
 
 ### Collections
 
-Hero-U: Rogue to Redemption has remained available as a standalone title across multiple digital storefronts including Steam, GOG, Humble Bundle, the Mac App Store, itch.io, and Fireflower Games[^ref-35]. It has not been included in any major compilation releases as of 2026. A Nintendo Switch port published by Silesia Games followed on February 9, 2021[^ref-38], and a PlayStation 4 version, also published by Silesia Games and playable on PS5, was released on April 24, 2025[^ref-53].
+Hero-U: Rogue to Redemption has remained available as a standalone title across multiple digital storefronts including Steam, GOG, Humble Bundle, the Mac App Store, itch.io, and Fireflower Games[^ref-35]. It has not been included in any major compilation releases as of 2026. A Nintendo Switch port published by Silesia Games followed on February 9, 2021[^ref-38], and PlayStation 4 and PlayStation 5 editions, also published by Silesia Games, were released on April 24, 2025[^ref-53][^ref-54].
 
 ### Fan Projects
 
@@ -222,7 +224,7 @@ The dedicated fan community has produced extensive documentation including detai
 
 Hero-U was crowdfunded by the designers of Quest for Glory[^ref-1][^ref-47], and Jimmy Maher has called it "Quest for Glory VI in all but name"[^ref-2]. Its development ran "over five years" by Corey Cole's count, for what was planned as a 1-2 year project[^ref-33], and its first-month sales fell well short of the level the team had considered critical[^ref-7]. As RPGFan noted, "Like the original series, Hero-U is a valiant effort to merge the good qualities of graphic adventure games, RPGs, and storytelling"[^ref-28].
 
-Hero-U was planned as the beginning of a series, with the Coles planning additional games featuring different character classes at the university. Summer Daze at Hero-U, a visual novel spinoff, was announced as a follow-up, with the Coles drawing inspiration from games like Dream Daddy and Magical Diary[^ref-33]. *[[2023 - Summer Daze - Tilly's Tale|Summer Daze: Tilly's Tale]]* was released in 2023, and a Nintendo Switch version from Silesia Games launched in June 2023[^ref-51]. According to Corey Cole's BackerKit update of September 16, 2026, the second game, *Ifeyo's Adventure*, is expected in "late Spring or early Summer 2027"[^ref-51].
+Hero-U was planned as the beginning of a series, with the Coles planning additional games featuring different character classes at the university. Summer Daze at Hero-U is a visual novel spinoff; the Coles drew inspiration from games like Dream Daddy and Magical Diary[^ref-33]. *[[2023 - Summer Daze - Tilly's Tale|Summer Daze: Tilly's Tale]]* was released in 2023, and a Nintendo Switch version from Silesia Games launched in June 2023[^ref-51]. According to Corey Cole's BackerKit update of September 16, 2026, the second game, *Ifeyo's Adventure*, is expected in "late Spring or early Summer 2027"[^ref-51].
 
 ## Downloads
 
@@ -231,6 +233,8 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 - [Steam](https://store.steampowered.com/app/375440/HeroU_Rogue_to_Redemption/)
 - [itch.io](https://transolar-games.itch.io/hero-u-rogue-to-redemption)
 - [Nintendo eShop](https://www.nintendo.com/us/store/products/hero-u-rogue-to-redemption-switch/)
+- [PlayStation Store (PS4)](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048)
+- [PlayStation Store (PS5)](https://store.playstation.com/en-us/product/UP6989-PPSA16009_00-0513494356829247)
 
 **Manuals & Extras**
 - [Official Hint Guide (itch.io)](https://transolar-games.itch.io/hero-u-rogue-to-redemption-hint-guide)
@@ -268,7 +272,7 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 [^ref-12]: ChapterCheats – "Hero-U: Rogue to Redemption" hint page (cited as text only; the site's sidebar promotes adult games) – ghost communication mechanics
 [^ref-13]: [Forbes Kickstarter Coverage](https://www.forbes.com/sites/erikkain/2012/11/19/hero-u-rogue-to-redemption-approaches-the-kickstarter-finish-line/) – Kickstarter page quote on commercial challenges; goal met with four hours left
 [^ref-14]: [Steam Community Discussion](https://steamcommunity.com/app/375440/discussions/0/1743355067136229554/?ctp=2) – Corey Cole on the abandoned Action Point combat design; player notes on story events and lack of voice acting
-[^ref-15]: [MobyGames – Hero-U: Rogue to Redemption](https://www.mobygames.com/game/111162/hero-u-rogue-to-redemption/) – credits, platforms, ratings, technical details
+[^ref-15]: [MobyGames – Hero-U: Rogue to Redemption](https://www.mobygames.com/game/111162/hero-u-rogue-to-redemption/) – credits, platforms, ratings (Moby Score 7.3, Critics 74% from 16 reviews), releases (Mac App Store, Dec 20, 2018, MacPlay Digital, LLC), technical details
 [^ref-16]: [TechRaptor Switch Review](https://techraptor.net/gaming/reviews/hero-u-rogue-to-redemption-nintendo-switch-review) – review score, touchscreen praise, easter eggs, technical issues
 [^ref-17]: [Choicest Games Review](https://www.choicestgames.com/2018/10/hero-u-rogue-to-redemption-review.html) – both Kickstarter campaigns ($409,150 / $116,888), visual novel comparison, no voice acting
 [^ref-18]: [Rock Paper Shotgun Release Coverage](https://www.rockpapershotgun.com/2018/07/10/hero-u-rogue-to-redemption-sneaks-into-stores-today/) – release date, concept changes, combat system changes
@@ -299,11 +303,12 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 [^ref-43]: [Siderite Blog Review](https://siderite.dev/blog/hero-u-rogue-to-redemption.html) – puns and humor
 [^ref-44]: [SteamSpy – Hero-U: Rogue to Redemption](https://steamspy.com/app/375440) – base-game owner estimate "50,000 .. 100,000"
 [^ref-45]: [Steam Community Forum – "Student hanbook with map"](https://steamcommunity.com/app/375440/discussions/0/3160848559774044051/) – July 2018 thread: the handbook "is labelled 'Quick Reference' on the store page"; a reply notes the backer-reward copy "has been sent in a separate e-mail"
-[^ref-46]: [Hero-U Official Website](http://www.hero-u.com/) – story premise (wannabe thief caught in first burglary, sent to Hero University), PlayStation "Coming soon" note
+[^ref-46]: [Hero-U Official Website](http://www.hero-u.com/) – story premise (wannabe thief caught in first burglary, sent to Hero University)
 [^ref-47]: [Kickstarter – Hero-U: Rogue to Redemption](https://www.kickstarter.com/projects/transolargames/hero-u-rogue-to-redemption) – funding period Oct 19, 2012 – Nov 20, 2012; $409,150 pledged of $400,000 goal, 6,093 backers
 [^ref-48]: [MobyGames – Corey Cole profile](https://www.mobygames.com/person/3682/corey-cole/) – biography: after Sierra closed Yosemite Entertainment in 1999, online games "Explorati (2001), and JetSetPoker.com (2003)"; worked with Lori on TheSchoolForHeroes.com (dossier copy, January 2026)
 [^ref-49]: [Adventure Gamers – Corey Cole interview (Evan Dickens, May 20, 2002; Wayback 2022)](https://web.archive.org/web/20220407063816/https://adventuregamers.com/articles/view/17520) – "Lori and I are currently working with a company named 'Explorati, Inc.'"
 [^ref-50]: [Strange Horizons – Games to Life: An Interview with Lori, Corey, and Michael Cole of Transolar Games (Joseph Howse, 26 May 2008)](http://strangehorizons.com/non-fiction/articles/games-to-life-an-interview-with-lori-corey-and-michael-cole-of-transolar-games/) – "We are now creating the School for Heroes game"
-[^ref-51]: [Summer Daze at Hero-U – BackerKit project updates](https://summerdaze.backerkit.com/hosted_preorders/project_updates) – "Tilly's Tale launch on Nintendo Switch" (Jun 17, 2023: "Thanks to our partner in Poland, Silesia Games, you can now play Summer Daze: Tilly's Tale on the Nintendo Switch"); Corey Cole, Sep 16, 2026: "released Summer Daze: Tilly's Tale in time for the Summer of 2023"; "Expect Ifeyo's Adventure in late Spring or early Summer 2027"
+[^ref-51]: [Summer Daze at Hero-U – BackerKit project updates](https://summerdaze.backerkit.com/hosted_preorders/project_updates) – "Tilly's Tale launch on Nintendo Switch" (Jun 17, 2023: "Thanks to our partner in Poland, Silesia Games, you can now play Summer Daze: Tilly's Tale on the Nintendo Switch"); Corey Cole, Sep 16, 2026: "released Summer Daze: Tilly's Tale in time for the Summer of 2023. In 2024, Silesia Games converted Summer Daze to run on the Nintendo Switch" (differs from the Jun 17, 2023 post; the page uses 2023); "Expect Ifeyo's Adventure in late Spring or early Summer 2027"
 [^ref-52]: [Kickstarter – Hero-U Fantasy Adventure Role-Playing Game](https://www.kickstarter.com/projects/transolargames/hero-u-adventure-role-playing-game) – funding period May 12, 2015 – Jun 16, 2015 (35 days); $116,888 pledged of $100,000 goal; 1,869 backers
-[^ref-53]: [PlayStation Store — Hero-U: Rogue to Redemption](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048) — "Platform: PS4 Release: 4/24/2025"; publisher Silesia Games Sp. z o.o.; playable on PS5
+[^ref-53]: [PlayStation Store — Hero-U: Rogue to Redemption](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048) — "Platform: PS4 Release: 4/24/2025"; publisher Silesia Games Sp. z o.o. (PS4 edition)
+[^ref-54]: [PlayStation Store — Hero-U: Rogue to Redemption (PS5)](https://store.playstation.com/en-us/product/UP6989-PPSA16009_00-0513494356829247) — "Platform: PS5 Release: 4/24/2025"; publisher Silesia Games Sp. z o.o.
