@@ -10,7 +10,7 @@ series: Hoyle Series
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Solitaire And Mahjong Tiles 2000 is a Hoyle-branded solitaire and
   mahjong tile game from Sierra for Windows and Macintosh under the Sierra Attractions
   label; databases date this edition to April 2000, and Sierra was already selling a
@@ -19,7 +19,7 @@ tags: [2000s, hoyle-series, sierra]
 ---
 # Hoyle Solitaire And Mahjong Tiles 2000
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -52,7 +52,7 @@ The game could be installed to the hard drive and run without the CD, but in tha
 
 ### Mahjong Tiles
 
-MobyGames has no entry for this bundle. It does catalogue a standalone Sierra product, Hoyle Mahjong Tiles (2000, Windows and Macintosh), whose official description says it "includes the traditional rules plus also Memory Tiles and Gravity Tiles", with two tile styles and 60 board configurations in the classic rules mode[^ref-3]. The Argentine magazine Xtreme PC reviewed that standalone Hoyle MahJong Tiles in September 2000, giving it a 63% average in the magazine's scorebox and describing the same three modes (classic MahJong Tiles with the option to create your own levels, Memory Tiles and Gravity Tiles) and support for several player profiles with their own statistics[^ref-30]. The magazine places the review in its 60-69% "Bueno" band[^ref-30]. Whether the bundle's mahjong component is identical to that standalone release is not confirmed by any source found.
+MobyGames has no entry for this bundle. It does catalogue a standalone Sierra product, Hoyle Mahjong Tiles (2000, Windows and Macintosh), whose official description says it "includes the traditional rules plus also Memory Tiles and Gravity Tiles", with two tile styles and 60 board configurations in the classic rules mode[^ref-3]. The Argentine magazine Xtreme PC reviewed that standalone Hoyle MahJong Tiles in September 2000, giving it a 63% average in the magazine's scorebox and describing the same three modes (classic MahJong Tiles with the option to create your own levels, Memory Tiles and Gravity Tiles) and support for several player profiles with their own statistics[^ref-30]. The magazine places the review in its 60-69% "Bueno" band[^ref-30]. MobyGames lists one critic score for the standalone product, All Game Guide's 60% for the Windows version[^ref-32]. Whether the bundle's mahjong component is identical to that standalone release is not confirmed by any source found.
 
 ## Reception
 
@@ -113,7 +113,7 @@ No hint books or strategy guides for this title were found.
 ## Downloads
 
 **Purchase / Digital Stores**
-- As of November 7, 2026, not sold on GOG or Steam.
+- Not currently sold on GOG or Steam.
 
 **Box scans**
 - [Sierra Chest – Box Art Gallery](https://sierrachest.com/index.php?a=games&id=794&title=hoyle-solitaire-mahjong-tiles-2&fld=box)[^ref-5]
@@ -199,3 +199,4 @@ No hint books or strategy guides for this title were found.
 [^ref-29]: [GameFAQs – Hoyle Solitaire and Mahjong Tiles release data](https://gamefaqs.gamespot.com/pc/681888-hoyle-solitaire-and-mahjong-tiles/data) – US release 04/22/00, Sierra Entertainment, barcode 020626707596, rated E
 [^ref-30]: [Xtreme PC No. 35, September 2000, p. 54 (Internet Archive)](https://archive.org/details/xtreme-pc-35-septiembre-2000) – Erica Núñez Boess's review of the standalone Hoyle MahJong Tiles (not this bundle): three modes, level creator, player profiles; 63% average, 60-69% "Bueno" band
 [^ref-31]: [Sierra.com – Hoyle Solitaire and Mahjong standard product page (Wayback, 2001-01-10)](https://web.archive.org/web/20010110223500/http://www.sierra.com:80/attractions/hoyle/product/standard/0,3217,soltiles,00.html) – listing still live in January 2001; $19.95 "available now"; "Authentic Hoyle rules" tagline; 30 solitaire variations
+[^ref-32]: [MobyGames – Hoyle Mahjong Tiles reviews](https://www.mobygames.com/game/49372/hoyle-mahjong-tiles/reviews/) – standalone product (not this bundle): All Game Guide, Windows, 60%
