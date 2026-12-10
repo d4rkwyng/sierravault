@@ -10,7 +10,7 @@ series: Hoyle Games
 engine: Unknown
 protagonist: Player-created avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: The 2001 edition of Hoyle Kids Games, sold as Hoyle Kids Games 2002,
   is a fifteen-game children's compilation from Sierra On-Line that added the new
   bumper-car game Bump 'Em.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle-games, puzzle, sierra]
 ---
 # Hoyle Kids Games 2001
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -29,8 +29,8 @@ The package collects fifteen games for players aged five and up.[^ref-2][^ref-26
 Children can play against friends and family on one computer or against Hoyle's animated characters, create their own character with the Facemaker tool, and call on the Hoyle Genie for rules and hints.[^ref-2][^ref-23]
 
 > [!info]- Game Info
-> **Developer:** [[Sierra On-Line]], Inc. (no developer credit found for this edition; Sierra's product page carries a © 2001 Sierra On-Line, Inc. notice)[^ref-23]
-> **Designer:** No individual designer credit found
+> **Developer:** [[Sierra On-Line]], Inc. (Sierra's product page carries a © 2001 Sierra On-Line, Inc. notice)[^ref-23]
+> **Designer:** Not credited
 > **Publisher:** Sierra On-Line, Inc.[^ref-2][^ref-23][^ref-26]
 > **Engine:** Unknown
 > **Platforms:** Windows, Macintosh[^ref-9][^ref-25][^ref-26]
