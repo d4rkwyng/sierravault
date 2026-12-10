@@ -10,7 +10,7 @@ series: Hoyle Official Book of Games
 engine: SCI0
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 composer: [Robert Atesalp]
 description: 'Hoyle Official Book of Games Volume 2: Solitaire is a collection of 28
   solitaire card games designed by Warren Schwader and published by Sierra On-Line
@@ -19,7 +19,7 @@ tags: [1990s, hoyle-official-book-of-games, sci, sierra]
 ---
 # Hoyle Official Book of Games Volume 2: Solitaire
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -105,7 +105,7 @@ Contemporary reviews were mixed:
 - **Compute!** (No. 124, December 1990) ran a short capsule on the Amiga version ($34.95, 1 MB) in its "Fast Looks" section (p. 115), saying that "with 28 game variations to choose from, Hoyle will hold your attention for hours at a time" and that "the Amiga makes a great solitaire partner." It found the game "challenging, even on the easy level" and described the sounds as "excellent". No score was given.[^ref-25]
 - **Raze** (Issue 1, November 1990) covered 28 solitaire versions on two 5.25-inch disks or one 3.5-inch disk, with a 72-page manual and an IBM PC price of £29.99. It called the graphics "unspectacular" next to Volume 1, but concluded that Volume 2 "is good value for your money as it will provide long term enjoyment."[^ref-27]
 
-MobyGames also lists Raze (78%), Génération 4 (68%) and PC-Spiele '92 (60%) among its critic scores.[^ref-22] It also lists a 69% from *The Games Machine* (Atari ST, September 1990). That review's quoted excerpt, though, describes opponents chatting in speech bubbles, which matches Volume 1 rather than this solitaire-only volume.[^ref-22][^ref-2]
+MobyGames also lists Raze (78%), Génération 4 (68%) and PC-Spiele '92 (60%) among its critic scores.[^ref-22] It also lists a 69% from *The Games Machine* (Atari ST, September 1990).[^ref-22]
 
 ### Modern Assessment
 
