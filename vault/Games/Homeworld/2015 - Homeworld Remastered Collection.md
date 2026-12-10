@@ -10,20 +10,20 @@ series: Homeworld
 engine: Homeworld 2 Engine
 protagonist: Karan S'jet / Fleet Command
 sierra_lineage: Sierra Published
-last_updated: "2026-12-01"
+last_updated: "2026-12-10"
 composer: [Paul Ruskay]
 description: "Homeworld Remastered Collection is Gearbox Software's 2015 restoration of Relic Entertainment's space real-time strategy games Homeworld and Homeworld 2, released on February 25, 2015 alongside the original Classic versions."
 tags: [2010s, homeworld, sierra, strategy]
 ---
 # Homeworld Remastered Collection
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
 Homeworld Remastered Collection is a comprehensive restoration of [[Relic Entertainment]]'s groundbreaking space real-time strategy games, released on February 25, 2015 by [[Gearbox Software]][^ref-25]. The collection includes fully remastered versions of Homeworld (1999) and Homeworld 2 (2003), alongside the original "Classic" versions of both games, preserving one of the most influential RTS franchises in gaming history[^ref-2]. 2K's current product page describes it as "THE LEGENDARY RTS—REBORN," a project "crafted with the assistance and guidance of the original creators as well as the help of a passionate fan community"[^ref-3].
 
-The original Homeworld, released September 28, 1999[^ref-10][^ref-13], revolutionized the real-time strategy genre by introducing fully three-dimensional space combat, allowing players to command fleets that could move in all directions—up, down, backward, forward, and to either side—rather than being confined to a traditional two-dimensional plane[^ref-10][^ref-19]. As IGN declared at its original release, "Relic not only tackled space, but may have just changed strategy games forever"[^ref-5]. The game received universal acclaim, achieving a Metacritic score of 93 and earning numerous Game of the Year awards in 1999[^ref-6].
+The original Homeworld, released September 28, 1999[^ref-10][^ref-13], revolutionized the real-time strategy genre by introducing fully three-dimensional space combat, allowing players to command fleets that could move in all directions—up, down, backward, forward, and to either side—rather than being confined to a traditional two-dimensional plane[^ref-10][^ref-19]. As IGN declared at its original release, "Relic not only tackled space, but may have just changed strategy games forever"[^ref-5]. The game received universal acclaim, achieving a Metacritic score of 93 and earning numerous Game of the Year awards in 1999[^ref-6][^ref-33][^ref-67].
 
 Gearbox Software acquired the Homeworld intellectual property for $1.35 million at THQ's bankruptcy auction in April 2013, rescuing a franchise that had effectively disappeared from shelves after THQ bought Relic in 2004[^ref-8][^ref-7]. The remastering process took approximately two years, during which the development team worked with original artists and key members of the original development team to rebuild both games using the Homeworld 2 engine, adding support for HD, UHD, and 4K resolutions while maintaining the essence of the originals[^ref-7][^ref-3]. Brian Martel, Gearbox's Chief Creative Officer, emphasized that the studio had "great love and respect for Relic's brilliant, fun and innovative game"[^ref-9].
 
@@ -102,21 +102,25 @@ Eurogamer scored the original 9/10, describing it as "a refreshing new take on t
 - **Metacritic (Remastered):** 86 Metascore[^ref-29]
 - **Metacritic (Original):** 93 Metascore[^ref-6]
 - **GOG User Rating:** 4.3/5[^ref-25]
-- **Steam User Rating:** 8.8/10[^ref-31]
+- **Steam User Rating:** Very Positive, 87% of 7,848 English-language reviews[^ref-68]
 - **MobyGames (Original):** 8.4/10[^ref-13]
-- **MobyGames (GOTY Edition):** 7.6/10 (22 votes, as of October 26, 2026)[^ref-32]
-- **IMDB (Original):** 8.6/10[^ref-16]
+- **MobyGames (GOTY Edition):** 7.6/10 (22 players)[^ref-32]
+- **IMDB (Original):** 8.7/10[^ref-16]
+
+### Modern Assessment
+
+Players continue to rate the collection highly: Steam displays "Very Positive" with 87% of 7,848 English-language reviews positive[^ref-68], and GOG users rate it 4.3/5 across 269 reviews[^ref-25]. PC Gamer's 2021 retrospective on the original game said "Even the narrative design is noteworthy"[^ref-59].
 
 ### Awards
 
 The original Homeworld won over 50 awards including multiple Game of the Year accolades[^ref-33]. Notable awards include:
-- **IGN Game of the Year 1999**[^ref-14][^ref-67]
+- **IGN Game of the Year 1999**[^ref-67]
 - **PC Gamer Game of the Year 1999**[^ref-67]
 - **1999 Game Critics Awards Best Strategy** (beating Black & White)[^ref-35]
 - **Best Original Score** – Gaming Globes 2000[^ref-36]
 - **Best Original Storyline** – Gaming Globes 2000[^ref-36]
-- **Most Promising New Game** – Game Critics Awards E3 1998[^ref-73][^ref-37]
-- **Best Real-Time Strategy Game** – Game Critics Awards E3 1998[^ref-73][^ref-37]
+- **Most Promising New Game** – Game Critics Awards E3 1998[^ref-73]
+- **Best Real-Time Strategy Game** – Game Critics Awards E3 1998[^ref-73]
 - **Computer Game of the Year** – D.I.C.E. Awards (nominated)[^ref-19]
 - **Computer Strategy Game of the Year** – D.I.C.E. Awards (nominated)[^ref-19]
 
@@ -134,7 +138,7 @@ Development of the original Homeworld took over two years, approximately 28 mont
 
 The game was originally planned to feature non-linear campaign progression with star system navigation, but this was changed to a fixed ladder of scenarios during development[^ref-17]. Other cut features included ship customization, convoy routes, and different unit types between the Kushan and Taiidan fleets[^ref-10]. Garden told GameSpot France that Sierra did not pressure the team during the extended development, instead telling them "Prenez le temps nécessaire. Vous y êtes presque, ça serait dommage de tout abandonner si près du but" (Take the time you need. You're almost there, it would be a shame to give up so close to the goal)[^ref-40].
 
-The remastering process by Gearbox took approximately two years[^ref-7], beginning after their April 2013 acquisition[^ref-39]. The team faced significant technical challenges, as the original games were built on entirely different engines. Gearbox programmer noted, "I was a bit surprised when, earlier this year, I was told by a manager at Gearbox we were looking at bidding on the Homeworld franchise"[^ref-41]. The original source code drop from the IP purchase totaled 16.8 gigs, with an additional 39 gigs of missing source recovered from former developers[^ref-42]. Brian Burleson, the remaster's producer, stated "The spirit of the team working on this at Gearbox is very focused on not re-inventing Homeworld"[^ref-42].
+The remastering process by Gearbox took approximately two years[^ref-7], beginning after their April 2013 acquisition[^ref-8]. The team faced significant technical challenges, as the original games were built on entirely different engines. Gearbox programmer noted, "I was a bit surprised when, earlier this year, I was told by a manager at Gearbox we were looking at bidding on the Homeworld franchise"[^ref-41]. The original source code drop from the IP purchase totaled 16.8 gigs, with an additional 39 gigs of missing source recovered from former developers[^ref-42]. Brian Burleson, the remaster's producer, stated "The spirit of the team working on this at Gearbox is very focused on not re-inventing Homeworld"[^ref-42].
 
 **Development Credits (Original Homeworld):**[^ref-32]
 - **Director:** Alex Garden
@@ -157,7 +161,7 @@ The remastering process by Gearbox took approximately two years[^ref-7], beginni
 
 Homeworld represented a quantum leap in RTS technology. It was the first major fully 3D RTS game, requiring revolutionary innovations in camera control, pathfinding, and user interface design[^ref-17]. The game originally shipped on a single CD with a footprint of around 650 MB[^ref-7]; the Remastered Collection expanded to close to 20GB[^ref-7], reflecting the massive increase in texture resolution and audio quality.
 
-The original game provided a Direct3D wrapper alongside its OpenGL renderer and appears to have been compiled with Microsoft Visual Studio 97, according to a Gearbox programmer's review of the source; the Homeworld 2 source, by contrast, used straight OpenGL with DirectSound audio[^ref-41]. The remaster added support for HD, UHD, and 4K resolutions[^ref-3], with the engine rebuilt to use OpenGL 3.3[^ref-25].
+The original game provided a Direct3D wrapper alongside its OpenGL renderer and appears to have been compiled with Microsoft Visual Studio 97, according to a Gearbox programmer's review of the source; the Homeworld 2 source, by contrast, used straight OpenGL with DirectSound audio[^ref-41]. The remaster added support for HD, UHD, and 4K resolutions[^ref-3][^ref-31], with the engine rebuilt to use OpenGL 3.3[^ref-25].
 
 Brian Martel of Gearbox said the studio reassured the original developers "that we weren't doing a George Lucas on them, we weren't making them overly shiny or plastic or whatever the case may be for the Special Edition versions of Star Wars. We were actually realising their vision as intended"[^ref-43].
 
@@ -177,7 +181,7 @@ Brian Martel of Gearbox said the studio reassured the original developers "that 
 - **Media:** CD-ROM (4x minimum)
 - **Multiplayer:** Up to 8 players via Internet (WON.net), or LAN (IPX and IP)[^ref-20]
 
-**Homeworld Remastered Collection (2015):**[^ref-3]
+**Homeworld Remastered Collection (2015), 2K's listed requirements:**[^ref-1]
 - **Minimum OS:** Windows Vista
 - **Minimum CPU:** 2.2GHz Dual Core Processor
 - **Minimum RAM:** 1 GB
@@ -250,12 +254,12 @@ The Remastered Collection notably excluded **Homeworld: Cataclysm** (2000), deve
 - **Blade Runner Reference:** Autosave names reference Blade Runner's "Tenhauser Gate"[^ref-13]
 - **"Adagio for Strings":** The famous music in Mission 3: Return to Kharak is Samuel Barber's "Adagio for Strings," available in both string and choral versions[^ref-22]
 - **Yes Connection:** Rock band Yes created the song "Homeworld / The Ladder" specifically for the game[^ref-13]
-- **175 People:** The final game credits list 175 people who worked on the project[^ref-13]
+- **Credits:** MobyGames lists 172 credited people for the original game[^ref-13]
 - **Company Name Origin:** Relic Entertainment's name was chosen because "it was easy to pronounce"[^ref-39]
 - **DOK Badge:** Added in updates as a reference to Homeworld: Deserts of Kharak[^ref-26]
 - **Battlestar Galactica Influence:** Garden was a big fan of the 1978 *Battlestar Galactica* series[^ref-17], and Eurogamer's review called the game "Battlestar Galactica : The Game" in all but name[^ref-30]. The Eurogamer Gaming Globes piece noted the plot "bore more than a passing resemblance to cult 80s TV series Battlestar Galactica"[^ref-36]
 - **Development Location:** Relic was founded above a nightclub in Vancouver[^ref-17]
-- **Alex Garden's Age:** Garden was only 21 years old when he conceived Homeworld in spring 1997, founding the company at age 22[^ref-10]
+- **Alex Garden's Age:** Garden was only 21 years old when he conceived Homeworld in spring 1997[^ref-17], and 22 when he founded the company[^ref-10]
 - **Peter Molyneux Consultation:** Alex Garden consulted with legendary designer Peter Molyneux about game design[^ref-5]
 
 ## Voice Cast
@@ -264,7 +268,7 @@ The Remastered Collection notably excluded **Homeworld: Cataclysm** (2000), deve
 |-----------|-------------|
 | Karan S'jet / Fleet Command | Heidi Ernest[^ref-16] |
 | Fleet Intelligence | Michael Sunczyk[^ref-16] |
-| Bentusi Traders / Narrator | Campbell Lane[^ref-16] |
+| Bentusi Traders | Campbell Lane[^ref-16] |
 | Pilot #1 | David Sobolov[^ref-16] |
 | Pilot #2 | Ian James Corlett[^ref-16] |
 | Pilot #3 | Jason Wingham[^ref-16] |
@@ -350,7 +354,7 @@ The Remastered Collection demonstrated how to properly preserve gaming history. 
 
 [^ref-1]: [2K Games – Homeworld Remastered Collection](http://web.archive.org/web/20260504045441/https://2k.com/games/homeworld/homeworld-remastered-collection/) – release date, platforms, developers, ESRB rating, technical specs
 [^ref-2]: [IGN – Homeworld Remastered Collection Review](https://archive.today/20150225000233/http://www.ign.com/articles/2015/02/24/homeworld-remastered-collection-review) – 9.0/10 score, Dan Stapleton review, Cataclysm exclusion, technical issues
-[^ref-3]: [2K Games – Homeworld Official Site](http://web.archive.org/web/20260504045441/https://2k.com/games/homeworld/) – resolution support, marketing quotes (current 2K product page; names no publisher)
+[^ref-3]: [2K Games – Homeworld Official Site](http://web.archive.org/web/20260504045441/https://2k.com/games/homeworld/) – resolution support, marketing quotes
 [^ref-5]: [IGN – Original Homeworld Review (1999)](http://www.ign.com/articles/1999/10/01/homeworld) – Game of the Year status, Alex Garden quotes, difficulty assessment
 [^ref-6]: [Metacritic – Homeworld Critic Reviews](https://www.metacritic.com/game/homeworld/critic-reviews/?platform=pc) – 93 Metascore, individual publication scores, review excerpts
 [^ref-7]: [Engadget – Gearbox Homeworld Remastered Interview](https://www.engadget.com/2015-02-04-gearbox-homeworld-remastered-interview.html) – acquisition details, file size comparison, development timeline
@@ -374,13 +378,12 @@ The Remastered Collection demonstrated how to properly preserve gaming history. 
 [^ref-28]: [GameSpot – Homeworld Remastered Collection Review](https://archive.today/20170306173625/http://www.gamespot.com/reviews/homeworld-remastered-collection-review/1900-6416056/) – 8/10 score, Kevin VanOrd review, gameplay changes
 [^ref-29]: [Metacritic – Homeworld Remastered Collection](https://www.metacritic.com/game/homeworld-remastered-collection/critic-reviews/?platform=pc) – 86 Metascore, individual scores
 [^ref-30]: [Eurogamer – Homeworld Review](http://www.eurogamer.net/articles/homeworld) – 9/10 score, AI issues, Battlestar comparison
-[^ref-31]: [GamePressure – Homeworld Series](https://www.gamepressure.com/games/homeworld-series/zd49) – Steam rating, remaster features
+[^ref-31]: [GamePressure – Homeworld Series](https://www.gamepressure.com/games/homeworld-series/zd49) – Homeworld 2 engine base, higher-resolution support
 [^ref-32]: [MobyGames – Homeworld GOTY Edition](https://www.mobygames.com/game/2579/homeworld-game-of-the-year-edition/) – development credits, included content
 [^ref-33]: [Gearbox Publishing – Homeworld 3 Story Trailer](https://web.archive.org/web/20240221054955/https://www.gearboxpublishing.com/press_release/homeworld-3-reveals-the-next-chapter-in-the-award-winning-homeworld-franchise-with-new-story-trailer/) – Rob Cunningham quote, award count, release info
 [^ref-34]: [Screen Rant – Metacritic Games Scoring 90+ That Were Forgotten](https://screenrant.com/metacritic-games-score-90-forgotten/) – highest-rated game of 1999, genre influence
 [^ref-35]: [Game Critics Awards 1999](http://www.gamecriticsawards.com/1999winners.html) – Best Strategy award
 [^ref-36]: [Eurogamer – Gaming Globes 2000](http://www.eurogamer.net/articles/gg2000_2) – Best Original Score, Best Original Storyline awards
-[^ref-37]: [Giant Bomb – E3 1998](https://www.giantbomb.com/e3-1998/3015-3420/) – E3 awards
 [^ref-39]: [Wikipedia – Relic Entertainment](https://en.wikipedia.org/wiki/Relic_Entertainment) – company founding, founders list
 [^ref-40]: [GameSpot France – Homeworld (archived)](https://web.archive.org/web/20011201180335/http://www.gamespot.fr/stories/news/0,1610,2007290,00.html) – Sierra support quote
 [^ref-41]: [Gearbox Software Blog – Homeworld Code History](https://web.archive.org/web/20160511024546/http://www.gearboxsoftware.com/2013/11/inside-the-box-homeworld-a-brief-history-of-code/) – source code details, compiler info (archived)
@@ -405,7 +408,7 @@ The Remastered Collection demonstrated how to properly preserve gaming history. 
 [^ref-65]: [Steam Community Guide – Homeworld Remastered Walkthrough](https://steamcommunity.com/sharedfiles/filedetails/?id=402082412) – mission-by-mission strategy notes including Diamond Shoals difficulty assessment; user comment on adaptive-difficulty crash
 [^ref-66]: [Homeworld Universe – Homeworld Remastered Collection Is Coming to Epic Games Store](https://www.homeworlduniverse.com/homeworld-remastered-collection-is-coming-to-epic-games-store-egs/) – Epic Games Store release July 27, 2023
 [^ref-67]: [TechSpot – Homeworld Remastered Benchmarked (archived)](https://web.archive.org/web/20150309224831/http://www.techspot.com/review/970-homeworld-remastered-benchmarks/) – "winning both IGN and PC Gamer's game of the year award in 1999"
-[^ref-68]: [Steam – Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) – Steam store listing; publishers currently listed as "Gearbox Publishing, Aspyr (Mac), 2K" (as of November 2026)
+[^ref-68]: [Steam – Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) – Steam store listing; publishers listed as "Gearbox Publishing, Aspyr (Mac), 2K"; user review summary
 [^ref-69]: [GameSpy – Developer Origins: Relic (Wayback, June 2007)](https://web.archive.org/web/20070609133126/http://www.gamespy.com/articles/697/697083p6.html) – Alex Garden: "Relic was founded in May of 1997 by Alex Garden, Luke Moloney, Erin Daly, Aaron Kambeitz, Rob Cunningham, Gary Shaw, and Shane Alfreds"
 [^ref-70]: [MobyGames – Relic Entertainment Inc (Wayback, April 2023)](https://web.archive.org/web/20230424154622/https://www.mobygames.com/company/278/relic-entertainment-inc/) – company 278: "founded in May of 1997" with all seven founders named
 [^ref-71]: [Wikipedia – Homeworld 2](https://en.wikipedia.org/wiki/Homeworld_2) – Vaygr and Makaan story premise, Vaygr/Hiigaran ship differences, September 16, 2003 North American release
