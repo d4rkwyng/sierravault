@@ -1,14 +1,14 @@
 ---
 title: "Audio and Music Technology"
 type: technology
-last_updated: '2026-11-13'
+last_updated: '2026-12-10'
 description: "Sierra's audio and music technology evolution: PC speaker → Tandy → AdLib → Roland MT-32 → General MIDI → CD audio → recorded scores. The technical and creative arc behind Sierra's music program."
 tags: [technology, audio, music, midi, mt-32, adlib, cd-audio]
 ---
 
 # Audio and Music Technology
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ The AdLib card (released 1987) was the first add-on sound card for IBM compatibl
 
 Sierra struck deals with both Roland and AdLib; Eric Wing's history of PC game MIDI says it adopted both devices and composed music for them "starting with King's Quest 4."[^ref-47] [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]]'s full score was scored on the MT-32 (see below),[^ref-9] and the Digital Antiquarian adds that Sierra "duly added Ad Lib support to King's Quest IV and all the other SCI games before they shipped."[^ref-27] From then on, SCI releases routinely listed AdLib among their supported devices.[^ref-10][^ref-34][^ref-12]
 
-Creative's Sound Blaster, released in 1989, used the same YM3812 chip and "provided compatibility with the market leader AdLib sound card"; *Compute!* called the opening music of [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]] on the card "extraordinary".[^ref-49]
+Creative's Sound Blaster, released in 1989, used the same YM3812 chip and "provided compatibility with the market leader AdLib sound card"; *Compute!* called the opening music of [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]] on the card "extraordinary".[^ref-49] For that game Sierra enlisted Supertramp drummer Bob Siebenberg as composer.[^ref-27]
 
 ## Generation 4: Roland MT-32 (1988–1993)
 
@@ -78,8 +78,6 @@ The CD-ROM era unlocked two transformative capabilities:
 Voice acting became a significant production task. In 1992 Sierra's InterAction magazine described Mark Seibert as "Music Director and head of Sierra's professional in-house recording studio," in charge of "recruiting and recording all the vocal talent, in cooperation with the director of the specific game."[^ref-15] Professional actors followed: Robby Benson voiced Prince Alexander in King's Quest VI;[^ref-40] Tim Curry and Mark Hamill were in the CD-ROM cast of Gabriel Knight;[^ref-14] and Christopher Lloyd voiced King Graham in the 2015 reboot.[^ref-39]
 
 ## Generation 7: Recorded scores (1995–1998)
-
-**Hardware:** Recorded music on CD.
 
 For some of its highest-profile CD-ROM titles, Sierra moved from computer-generated music toward recorded scores:
 
@@ -163,7 +161,7 @@ The recommended setup for music-purist players: ScummVM's built-in MT-32 emulati
 [^ref-24]: [ScummVM Documentation — Understanding the audio settings](https://docs.scummvm.org/en/latest/advanced_topics/understand_audio.html) — MT-32 emulation needs original ROMs; MAME, DOSBox and Nuked AdLib emulators
 [^ref-25]: [The Digital Antiquarian — Sierra at the Cusp of the Multimedia Age](https://www.filfre.net/2018/01/sierra-at-the-cusp-of-the-multimedia-age/) — KQ4 "heralded ... full orchestral soundtracks for those with the hardware to hear them"
 [^ref-26]: [Sierra Newsletter, Winter 1988 (mocagh)](https://www.mocagh.org/sierra/sierranews-winter88.pdf) — Period source: PC buzzer "one note at a time"; "The Tandy 1000 is slightly better with three simultaneous notes"; Goldstein "known for his previous work on the TV series Fame, the Touchstone Pictures film Hello Again"; "Forty minutes of original music"
-[^ref-27]: [The Digital Antiquarian — Sierra Gets Creative](https://www.filfre.net/2016/08/sierra-gets-creative/) — KQ4 score "arguably the first such"; Ad Lib at $245; "added Ad Lib support to King's Quest IV and all the other SCI games"
+[^ref-27]: [The Digital Antiquarian — Sierra Gets Creative](https://www.filfre.net/2016/08/sierra-gets-creative/) — KQ4 score "arguably the first such"; Ad Lib at $245; "added Ad Lib support to King's Quest IV and all the other SCI games"; Bob Siebenberg of Supertramp for Space Quest III
 [^ref-29]: [Wikipedia — The Beast Within: A Gabriel Knight Mystery](https://en.wikipedia.org/wiki/The_Beast_Within:_A_Gabriel_Knight_Mystery) — Soundtrack by Holmes "alongside Jay Usher"; music for the fictional opera
 [^ref-30]: [Wikipedia — Gabriel Knight 3](https://en.wikipedia.org/wiki/Gabriel_Knight_3:_Blood_of_the_Sacred,_Blood_of_the_Damned) — "score was composed by David Henry, based on themes created by ... Robert Holmes"
 [^ref-31]: [Wikipedia — Chance Thomas](https://en.wikipedia.org/wiki/Chance_Thomas) — Joined Sierra as full-time composer in 1996; Quest for Glory V; later The Lord of the Rings Online
