@@ -10,18 +10,18 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Card Games 2003 is a comprehensive digital card game collection
   developed and published by Sierra Entertainment as part of the long-running Hoyle franchise.
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Card Games 2003
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
-Hoyle Card Games 2003 is a comprehensive digital card game collection developed and published by [[Sierra On-Line|Sierra Entertainment]] as part of the long-running Hoyle franchise[^ref-1][^ref-25]. Released in September 2002 on a hybrid Windows/Macintosh CD-ROM, the game offered players 18 classic card games[^ref-2][^ref-24]. Although it was sold from September 2002, it carries a 2003 date in its title and in IMDb, Open Library, Macintosh Repository and NeverDieMedia[^ref-6][^ref-5][^ref-14][^ref-17]. Sierra's launch announcement credited its "lively, interactive play and crisp, colorful graphics" with making Hoyle Card Games "the number one selling card game available"[^ref-4]. The collection was distributed under the Vivendi Universal banner during Sierra's tenure as part of that corporate family[^ref-24].
+Hoyle Card Games 2003 is a comprehensive digital card game collection developed and published by [[Sierra On-Line|Sierra Entertainment]] as part of the long-running Hoyle franchise[^ref-1][^ref-25]. Released in September 2002 for PC and Mac[^ref-24][^ref-31], the game offered players 18 classic card games[^ref-2][^ref-24]. Although it was sold from September 2002, it carries a 2003 date in its title and in IMDb, Open Library, Macintosh Repository and NeverDieMedia[^ref-6][^ref-5][^ref-14][^ref-17]. Sierra's launch announcement credited its "lively, interactive play and crisp, colorful graphics" with making Hoyle Card Games "the number one selling card game available"[^ref-4]. The collection was distributed under the Vivendi Universal banner during Sierra's tenure as part of that corporate family[^ref-24].
 
 The game distinguished itself through its Facemaker feature, which allowed players to create customized avatars with hundreds of options for personalization, enabling unique representations at the virtual card table[^ref-2][^ref-6]. Players could compete against 12 computer-controlled characters[^ref-2][^ref-17].
 
@@ -34,7 +34,7 @@ Sierra followed it with Hoyle Card Games 2004, released in September 2003[^ref-2
 > **Executive Producer:** Stephen Van Horn[^ref-6][^ref-26]
 > **Publisher:** Sierra Entertainment[^ref-1][^ref-25]
 > **Platforms:** Windows, Macintosh, Palm OS, Pocket PC[^ref-8]
-> **Release Year:** 2002 (US, September)[^ref-24]; 2003 in database listings[^ref-10][^ref-6][^ref-5][^ref-14][^ref-17]
+> **Release Year:** 2002 (US, September)[^ref-24][^ref-31]; 2003 in database listings[^ref-10][^ref-6][^ref-5][^ref-14][^ref-17]
 > **Series:** Hoyle
 > **ESRB Rating:** E for Everyone (Comic Mischief, Gambling)[^ref-8]
 > **Sierra Lineage:** Core Sierra
@@ -123,12 +123,12 @@ The game was developed and published by Sierra Entertainment, with Amazon.com na
 ### Technical Specifications
 
 **PC Version:**
-- **Media:** CD-ROM (hybrid PC/Mac disc)[^ref-24]
+- **Media:** CD-ROM (PC/Mac release)[^ref-24]
 - **Platform:** Windows[^ref-8][^ref-10]
 - No system requirements have been verified for this edition; the catalogue record that gives them cannot be tied to the 2002 release rather than the 2004 disc.
 
 **Macintosh Version:**
-- **Media:** hybrid PC/Mac CD-ROM[^ref-24]
+- **Media:** CD-ROM (PC/Mac release)[^ref-24]
 - **Compatibility:** Macintosh Repository lists a preserved disc image with a "System 7.0 - 7.6 - Mac OS 9" label; the site may apply that label generically, so the actual minimum system is unverified[^ref-14]
 - **Online play:** Internet play was not available for Macintosh[^ref-23]
 
@@ -268,3 +268,4 @@ GameSpot's verdict framed the edition as a competent but incremental annual upda
 [^ref-28]: [Sierra – Hoyle Card Games (official page, Wayback Machine, October 9, 2003)](https://web.archive.org/web/20031009071257/http://hoyle.sierra.com:80/cardgames.jsp) – page for Hoyle Card Games 2004 (© 2003): "NEW!" markers on Hoyle Bucks, In-Game Tutorials and BackTalk
 [^ref-29]: [LaunchBox Games Database – Hoyle Card Games 2004](https://gamesdb.launchbox-app.com/games/details/122501-hoyle-card-games-2004) – Hoyle Card Games 2004 release date September 02, 2003
 [^ref-30]: [GameFAQs – Hoyle Card Games 2004 Release Information (PC)](https://gamefaqs.gamespot.com/pc/918450-hoyle-card-games-2004/data) – Hoyle Card Games 2004, developer/publisher Sierra Entertainment, release September 2, 2003 (box barcode 020626720113, 09/02/03)
+[^ref-31]: [Sierra Chest – Hoyle Card Games 6 (2002)](https://sierrachest.com/index.php?a=games&id=806&title=hoyle-card-games-6&fld=general) – first release 2002-09-07; developer Sierra On-Line; publisher Vivendi Universal Games; IBM PC and Macintosh
