@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Board Games 2003 is Sierra Entertainment's 18-game Hoyle board
   game collection for Windows and Macintosh, released in autumn 2002 with bonus
   Palm OS and Windows CE handheld games.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Board Games 2003
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -103,7 +103,7 @@ Modern coverage of Hoyle Board Games 2003 is limited, with several major gaming 
 - **GameFAQs:** "Good" rating (4 user ratings)[^ref-6]
 - **IGN:** NR (Not Rated)[^ref-1]
 - **Metacritic:** No critic or user reviews available[^ref-9]
-- **LaunchBox Games Database:** No community rating shown on the game page (as of November 5, 2026)[^ref-7]
+- **LaunchBox Games Database:** No community rating shown on the game page[^ref-7]
 
 ## Development
 
@@ -111,7 +111,7 @@ Modern coverage of Hoyle Board Games 2003 is limited, with several major gaming 
 
 Hoyle Board Games 2003 continued Sierra's annual Hoyle board game line; GameSpot describes it as closely following Hoyle Board Games 2002 and 2001, with "four new games, an equal number of new AI characters, and two PDA games" added.[^ref-19] Sierra published it alongside Hoyle Casino 2003, Hoyle Card Games 2003 and Hoyle Puzzle Games 2003, launching an official website for the line in September 2002; its announcement listed "the brand new additions of Bump 'em, Double Cross, Word Ox, and Word Yacht" and new PDA content for Palm OS and Windows CE.[^ref-19][^ref-22]
 
-The previous year's edition, as described by Macworld in September 2001, had 16 games, among them Line 'em Up, Placer Racer and Snakes & Ladders, which do not appear in the 2003 list, plus a Palm version of Backgammon. Macworld also noted that the 2002 Hoyle titles shipped "as hybrid PC/Mac games on one CD-ROM."[^ref-25]
+The previous year's edition, as described by Macworld in September 2001, had 16 games, among them Line 'em Up, Placer Racer and Snakes & Ladders, which do not appear in the 2003 list, plus a Palm version of Backgammon. Macworld also noted that the 2002 Hoyle titles shipped "as hybrid PC/Mac games on one CD-ROM."[^ref-25] Sierra's April 2002 announcement gave the same 16-game list for the previous edition, with a May 31, 2002 PC/Mac availability date.[^ref-28]
 
 Individual designers and writers for this edition are not documented in the sources consulted.
 
@@ -147,7 +147,7 @@ The hybrid Mac/PC disc format allowed a single retail package to serve both majo
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Initial Release | September 7, 2002 | PC | GameSpot "First Released" date[^ref-19] |
+| Initial Release | September 7, 2002 | PC | GameSpot "First Released" date[^ref-19][^ref-29] |
 | US retail | September 9, 2002 | PC/Mac | Amazon.com listing (brand Vivendi Universal)[^ref-26] |
 | Database listing | January 1, 2003 | — | IGN initial release date[^ref-1] |
 | Database listing | January 17, 2003 | Windows | LaunchBox documented date[^ref-7] |
@@ -229,3 +229,5 @@ Hoyle Board Games 2003 is a snapshot of casual computer gaming in the early 2000
 [^ref-25]: [Macworld – Sierra releases new Hoyle games for 2002](https://www.macworld.com/article/163096/hoyle.html) – September 30, 2001; contents of Hoyle Board Games 2002, Word Games 2002 and Kids' Games 2002
 [^ref-26]: [Amazon.com – Hoyle Board Games 2003 – PC/Mac](https://www.amazon.com/dp/B00005V9WO) – US listing: release date September 9, 2002; brand Vivendi Universal; Mac and Windows 95 through XP; rated Everyone
 [^ref-27]: [Sierra – Hoyle Catalog (Wayback Machine, 22 Feb 2003)](https://web.archive.org/web/20030222094028/http://www.sierra.com:80/games/hoyle/hoylecatalog.html) – catalog entry for Hoyle Board Games alongside Casino, Card Games, Puzzle Games
+[^ref-28]: [WorthPlaying – Sierra Goes 'Hoyle' Crazy (April 15, 2002)](https://worthplaying.com/article/2002/4/15/news/3235-sierra-goes-hoyle-crazy) – Hoyle Board Games (previous edition): "Platform: PC/Mac Available: May 31st 2002"; 16 games including Line 'em Up, Placer Racer and Snakes & Ladders
+[^ref-29]: [GameSpot – Hoyle Board Games](https://www.gamespot.com/games/hoyle-board-games/) – game hub: first released September 7, 2002, PC
