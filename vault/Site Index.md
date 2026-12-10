@@ -165,7 +165,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2000** — [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] — Last Updated: 2026-11-16
 - **2000** — [[2000 - Maximum Pool|Maximum Pool]] — Last Updated: 2026-11-12
 - **2006** — [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra Minigolf Adventures]] — Last Updated: 2026-11-12
-- **2009** — [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Last Updated: 2026-11-12
+- **2009** — [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Last Updated: 2026-12-10
 - **2010** — [[2010 - 3-D Ultra MiniGolf Adventures 2|3-D Ultra MiniGolf Adventures 2]] — Last Updated: 2026-11-12
 
 ## A-10 Tank Killer

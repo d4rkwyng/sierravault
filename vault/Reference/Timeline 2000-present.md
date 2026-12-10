@@ -1,20 +1,20 @@
 ---
 title: "Timeline 2000–present"
 type: reference
-last_updated: "2026-12-05"
+last_updated: "2026-12-10"
 description: "Post-acquisition Sierra catalog timeline — Vivendi era through Activision Blizzard mothballing, alumni studios continuing the lineage, and Microsoft Gaming acquisition. Year by year through 2026."
 tags: [reference, timeline, post-sierra-history]
 ---
 
 # Timeline 2000–present
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
 This is the year-by-year chronology of Sierra's post-acquisition era — from the Havas Interactive years and the 2001 renaming to Vivendi Universal Games through the brand's mothballing, periodic revivals, and absorption into Microsoft Gaming in 2023. Where the 1980s-1990s era is dominated by Sierra-direct releases under stable ownership, this timeline charts a more fragmented landscape: a few large Sierra-published titles in the early 2000s, then a long dormant period punctuated by alumni-led projects and occasional licensed revivals.
 
-For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]]; for ownership context, see [[Corporate Lineage|Corporate Lineage]].
+For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership context, see [[Corporate Lineage]].
 
 ---
 
@@ -41,7 +41,7 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 - [[2001 - Arcanum|Arcanum: Of Steamworks & Magick Obscura]] (Troika Games / Sierra; August 21, 2001)[^ref-53]
 - [[2001 - Empire Earth|Empire Earth]] (Stainless Steel Studios / Sierra; November 13, 2001 in the US)[^ref-52]
 
-**Corporate:** On May 16, 2001, Havas Interactive was renamed Vivendi Universal Interactive Publishing, and on November 13, 2001 its parts were brought together as **Vivendi Universal Games** (VUG); Sierra became one of its labels.[^ref-1] [[Dynamix|Dynamix]] was closed by Sierra on August 14, 2001, as part of that restructuring; several veterans stayed in Eugene, Oregon and founded a new studio.[^ref-2]
+**Corporate:** On May 16, 2001, Havas Interactive was renamed Vivendi Universal Interactive Publishing, and on November 13, 2001 its parts were brought together as **Vivendi Universal Games** (VUG); Sierra became one of its labels.[^ref-1] [[Dynamix]] was closed by Sierra on August 14, 2001, as part of that restructuring; several veterans stayed in Eugene, Oregon and founded a new studio.[^ref-2]
 
 ## 2002
 
@@ -57,7 +57,7 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 **Major releases:**
 - [[2003 - Homeworld 2|Homeworld 2]] (Relic / Sierra) — Last Sierra-published Relic title before THQ bought the studio[^ref-87]
 - [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] (Papyrus / Sierra) — Final entry in the series[^ref-88]
-- [[2004 - Hoyle Casino|Hoyle Casino]] (Sierra; released September 2, 2003)[^ref-89]
+- [[2004 - Hoyle Casino|Hoyle Casino 2004]] (Sierra; released September 2, 2003)[^ref-89]
 - [[2004 - Hoyle Puzzle Games|Hoyle Puzzle Games]] (Sierra; released September 2, 2003)[^ref-90]
 - [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]] (Argonaut Games / Sierra; PlayStation 2 and Xbox, October 28, 2003)[^ref-56]
 
@@ -86,7 +86,7 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 **Major releases:**
 - [[2006 - Caesar IV|Caesar IV]] (Tilted Mill / Sierra)[^ref-93]
 - [[2006 - SWAT 4 - The Stetchkov Syndicate|SWAT 4: The Stetchkov Syndicate]] (Irrational Games / Sierra; expansion pack, February 28, 2006)[^ref-60]
-- [[2007 - Hoyle Casino|Hoyle Casino]] (Encore; released August 8 or September 11, 2006, as sources differ)[^ref-94][^ref-119]
+- [[2007 - Hoyle Casino|Hoyle Casino 2007]] (Encore; released August 8 or September 11, 2006, as sources differ)[^ref-94][^ref-119]
 - [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]] (Encore; released November 15, 2006)[^ref-95]
 - [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra MiniGolf Adventures]] (Wanako Games; Windows December 20, 2006, Xbox Live Arcade April 18, 2007)[^ref-96]
 
@@ -105,7 +105,7 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 - [[2008 - Lost Cities|Lost Cities]] (XBLA / Sierra Online)[^ref-100]
 - [[2006 - Gin Rummy|Gin Rummy]] (XBLA / Sierra Online; released September 3, 2008)[^ref-101]
 - [[2008 - Red Baron Arcade|Red Baron Arcade]] (Stainless Games / Sierra; Windows and PlayStation 3)[^ref-102]
-- [[2008 - Ace of Aces|Ace of Aces]] (browser game by Mad Otter Games, designed by Dynamix co-founder Damon Slye; published by InstantAction)[^ref-103]
+- [[2008 - Ace of Aces|Ace of Aces]] (browser game by Mad Otter Games, designed by Dynamix co-founder Damon Slye; published by InstantAction)[^ref-103][^ref-123]
 
 **Corporate:** **July 9, 2008** — Activision and Vivendi Games complete their merger to form **Activision Blizzard**, valued at about USD 18.9 billion. Blizzard kept its autonomy, while other Vivendi Games divisions such as Sierra ceased operation.[^ref-7]
 
@@ -113,7 +113,7 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 
 **Major releases:**
 - [[2009 - Gobliiins 4|Gobliiins 4]] (Société Pollene / Pierre Gilhodes — independent, not Activision-published; released March 11, 2009)[^ref-18]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra MiniGolf Adventures Deluxe]] (Wanako Games / Activision; Steam, July 23, 2009)[^ref-104]
+- [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra MiniGolf Adventures Deluxe]] (Wanako Games / Activision; Steam, July 23, 2009)[^ref-104][^ref-120]
 - [[2009 - Leisure Suit Larry - Box Office Bust|Leisure Suit Larry: Box Office Bust]] (Team17 / Codemasters; Europe March 27, 2009, North America March 31, 2009)[^ref-62]
 - [[2009 - Thexder Neo|Thexder Neo]] (Zereo / Square Enix; PlayStation Portable, October 1, 2009)[^ref-63]
 
@@ -130,7 +130,7 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 ## 2011
 
 **Major releases:**
-- [[2011 - JumpStart Advanced 3rd-5th Grade - Adventures of Dr. Brain|Adventures of Dr. Brain]] (JumpStart / Knowledge Adventure)[^ref-106]
+- [[2011 - JumpStart Advanced 3rd-5th Grade - Adventures of Dr. Brain|Adventures of Dr. Brain]] (JumpStart / Knowledge Adventure)[^ref-106][^ref-122]
 - [[2011 - The Incredible Machine (2011)|The Incredible Machine (2011 mobile)]] (Playdom / Disney Mobile, with Jeff Tunnell involved)[^ref-107]
 
 ## 2012
@@ -165,7 +165,7 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 
 **Major releases:**
 - [[2015 - King's Quest|King's Quest (2015)]] (The Odd Gentlemen / Activision under the Sierra brand) — Episodic franchise reboot; first chapter July 28, 2015[^ref-33]
-- [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] (Gearbox)[^ref-112]
+- [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] (Gearbox)[^ref-112][^ref-126]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape From The Planet of The Poultroid]] (Guys From Andromeda)[^ref-113]
 
 ## 2016
@@ -232,14 +232,15 @@ For the independent-era chronology, see [[Timeline 1980-1999|Timeline 1980-1999]
 ## 2025
 
 **Major releases:**
+- [[2021 - King's Quest IV Retold|King's Quest IV Retold VGA Talkie]] (enhanced version of the freeware fan remake; November 29, 2025)[^ref-125]
 - *Warhammer 40,000: Dawn of War — Definitive Edition* (Relic Entertainment; August 14, 2025)[^ref-26]
 
 ## 2026
 
 **Major releases:**
 - [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] (Amiga conversions; first release January 3, 2026)
-- [[2026 - Gobliins 6|GOBLiiNS6]] (Pierre Gilhodes; itch.io February 10, 2026; Steam February 13, 2026)[^ref-49][^ref-27]
-- *Gobliiins Collection* (Red Art Games; [[1991 - Gobliiins|Gobliiins]], [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]], [[1993 - Goblins Quest 3|Goblins 3]], [[2009 - Gobliiins 4|Gobliiins 4]] and [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] for PlayStation 5, Xbox Series and Switch; May 27, 2026)[^ref-72]
+- [[2026 - Gobliins 6|GOBLiiNS6]] (Pierre Gilhodes; itch.io February 10, 2026; Steam February 13, 2026)[^ref-49][^ref-121][^ref-27]
+- *Gobliiins Collection* (Red Art Games; [[1991 - Gobliiins|Gobliiins]], [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]], [[1993 - Goblins Quest 3|Goblins 3]], [[2009 - Gobliiins 4|Gobliiins 4]] and [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] for PlayStation 5, Xbox Series and Switch; May 27, 2026; Switch 2, August 17, 2026)[^ref-72][^ref-124]
 
 **Delistings:** Assemble Entertainment's [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Leisure Suit Larry: Wet Dreams Don't Dry]] and [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] were removed from Steam and GOG on October 23, 2026.[^ref-70][^ref-21]
 
@@ -260,10 +261,10 @@ Three patterns characterize this period:
 
 ## See Also
 
-- [[Timeline 1980-1999|Timeline 1980-1999]] — Independent-era chronology
-- [[Corporate Lineage|Corporate Lineage]] — Ownership transitions
-- [[Cancelled Game Index|Cancelled Game Index]] — Cancelled projects from this era (Middle-earth Online, SWAT: Urban Justice, Red Baron 2013, Precinct and others)
-- [[Studio Map|Studio Map]] — Every studio's founding/closure context
+- [[Timeline 1980-1999]] — Independent-era chronology
+- [[Corporate Lineage]] — Ownership transitions
+- [[Cancelled Game Index]] — Cancelled projects from this era (Middle-earth Online, SWAT: Urban Justice, Red Baron 2013, Precinct and others)
+- [[Studio Map]] — Every studio's founding/closure context
 
 ## References
 
@@ -285,7 +286,7 @@ Three patterns characterize this period:
 [^ref-20]: [Wikipedia — Leisure Suit Larry](https://en.wikipedia.org/wiki/Leisure_Suit_Larry) — Magna Cum Laude introduced Larry Lovage; Assemble Entertainment released Wet Dreams Don't Dry (2018) and Wet Dreams Dry Twice (2020)
 [^ref-21]: [Steam — Leisure Suit Larry: Wet Dreams Dry Twice (Wayback, October 9, 2026)](http://web.archive.org/web/20261009060112/https://store.steampowered.com/app/1373430/Leisure_Suit_Larry__Wet_Dreams_Dry_Twice/) — developer CrazyBunch, publisher Assemble Entertainment, released "Oct 23, 2020"; store page delisted October 23, 2026
 [^ref-22]: [Steam — Mage's Initiation: Reign of the Elements](https://store.steampowered.com/app/270610/) — developer and publisher Himalaya Studios; "Jan 30, 2019"
-[^ref-23]: [Steam — TRIBES 3: Rivals](https://store.steampowered.com/app/2687970/) — developer and publisher Prophecy Games; "Mar 12, 2024"; still listed as an Early Access game (as of October 26, 2026)
+[^ref-23]: [Steam — TRIBES 3: Rivals](https://store.steampowered.com/app/2687970/) — developer and publisher Prophecy Games; "Mar 12, 2024"; still listed as an Early Access game
 [^ref-24]: [Wikipedia — Tribes (video game series)](https://en.wikipedia.org/wiki/Tribes_(video_game_series)) — "InstantAction sold the Tribes IP to Hi-Rez Studios in October 2010"; Hi-Rez spun off Prophecy Games by early 2020
 [^ref-25]: [Steam — SpaceVenture](https://store.steampowered.com/app/1374960/) — developer Guys from Andromeda; "Early Access Release Date: Apr 1, 2025"; "Release Date: Dec 23, 2025"
 [^ref-26]: [Steam — Warhammer 40,000: Dawn of War - Definitive Edition](https://store.steampowered.com/app/3556750/) — developer Relic Entertainment; "Aug 14, 2025"
@@ -348,7 +349,7 @@ Three patterns characterize this period:
 [^ref-83]: [Wikipedia — Emperor: Rise of the Middle Kingdom](https://en.wikipedia.org/wiki/Emperor:_Rise_of_the_Middle_Kingdom) — release dates, developers
 [^ref-84]: [MobyGames — NASCAR Racing 2002 Season](https://www.mobygames.com/game/41672/nascar-racing-2002-season/) — developer, credits, release dates
 [^ref-85]: [Wikipedia — Hoyle Casino Empire](https://en.wikipedia.org/wiki/Hoyle_Casino_Empire) — in-house Sierra development, release dates
-[^ref-86]: [GameFAQs — Hoyle Card Games](https://gamefaqs.gamespot.com/pc/562385-hoyle-card-games) — developer, release date
+[^ref-86]: [GameFAQs — Hoyle Card Games, release data](https://gamefaqs.gamespot.com/pc/562385-hoyle-card-games/data) — US release 09/07/02, Sierra Entertainment
 [^ref-87]: [Wikipedia — Homeworld 2](https://en.wikipedia.org/wiki/Homeworld_2) — release dates
 [^ref-88]: [Wikipedia — NASCAR Racing 2003 Season](https://en.wikipedia.org/wiki/NASCAR_Racing_2003_Season) — release dates, development history
 [^ref-89]: [Metacritic — Hoyle Casino 2004](https://www.metacritic.com/game/hoyle-casino-2004/) — release date, developer, publisher, platform
@@ -357,7 +358,7 @@ Three patterns characterize this period:
 [^ref-92]: [GameFAQs — Hoyle Texas Hold 'Em](https://gamefaqs.gamespot.com/pc/927495-hoyle-texas-hold-em) — developer and publisher Encore Software, February 2005
 [^ref-93]: [Wikipedia — Caesar IV](https://en.wikipedia.org/wiki/Caesar_IV) — release dates, developer, publisher
 [^ref-94]: [Metacritic — Hoyle Casino 2007](https://www.metacritic.com/game/hoyle-casino-2007/) — release date, developer, publisher
-[^ref-95]: [GameFAQs — Hoyle Miami Solitaire](https://gamefaqs.gamespot.com/pc/961448-hoyle-miami-solitaire) — release date (November 15, 2006), developer/publisher
+[^ref-95]: [GameFAQs — Hoyle Miami Solitaire, release data](https://gamefaqs.gamespot.com/pc/961448-hoyle-miami-solitaire/data) — US release 11/15/06, Encore Software
 [^ref-96]: [Wikipedia — 3D Ultra Minigolf Adventures](https://en.wikipedia.org/wiki/3D_Ultra_Minigolf_Adventures) — release dates, developer, publisher
 [^ref-97]: [Wikipedia — Carcassonne (video game)](https://en.wikipedia.org/wiki/Carcassonne_(video_game)) — primary game information
 [^ref-98]: [Metacritic — Hoyle Casino 2008](https://www.metacritic.com/game/hoyle-casino-2008/) — October 1, 2007 release date, Encore
@@ -366,7 +367,7 @@ Three patterns characterize this period:
 [^ref-101]: [Wikipedia — Gin Rummy (video game)](https://en.wikipedia.org/wiki/Gin_Rummy_(video_game)) — developer Sierra Online Shanghai, Sierra Online label of Vivendi Games, released September 3, 2008
 [^ref-102]: [MobyGames — Red Baron: Arcade](https://www.mobygames.com/game/106856/red-baron-arcade/) — developer, publisher, platforms, release dates
 [^ref-103]: [Wikipedia — Damon Slye](https://en.wikipedia.org/wiki/Damon_Slye) — Dynamix co-founder; founded Mad Otter Games in 2007; Ace of Aces (2008)
-[^ref-104]: [Steam — 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/3D_Ultra_Minigolf_Adventures/) — developer Wanako Games, publisher Activision; "Jul 23, 2009"
+[^ref-104]: [Steam — 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/3D_Ultra_Minigolf_Adventures/) — developer Wanako Games, publisher Activision; "Released Dec 20, 2006"
 [^ref-105]: [Wikipedia — Gray Matter (video game)](https://en.wikipedia.org/wiki/Gray_Matter_(video_game)) — release dates, development timeline
 [^ref-106]: [Wikipedia — Dr. Brain](https://en.wikipedia.org/wiki/Dr._Brain) — series history, Knowledge Adventure continuation
 [^ref-107]: [MobyGames — The Incredible Machine (2011)](https://www.mobygames.com/game/54831/the-incredible-machine/) — developer Playdom, publisher Disney Mobile
@@ -382,3 +383,10 @@ Three patterns characterize this period:
 [^ref-117]: [Wikipedia — Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) — series history, Gobliiins 5
 [^ref-118]: [CNN/Money — VU Games job cuts, June 21, 2004 (Wayback Machine)](https://web.archive.org/web/20041204223605/http://money.cnn.com/2004/06/21/technology/vugames/index.htm) — Papyrus and Impressions "closed last month"
 [^ref-119]: [IGN — Hoyle Casino [2007]](https://www.ign.com/games/hoyle-casino-2007) — initial release August 8, 2006
+[^ref-120]: [MobyGames — 3D Ultra Mini Golf Adventures, releases](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/releases/) — Windows release "Jul 23, 2009"; "Steam release"; published by Activision, distributed by Valve
+[^ref-121]: [Indie Retro News — GOBLiiNS6](https://www.indieretronews.com/2026/02/gobliins6-retro-classic-gobliiins-are.html) — dated Tuesday, February 10, 2026; "you can download and play the latest release of GOBLiiNS6"
+[^ref-122]: [JumpStart.com — Adventures of Dr. Brain Game Manual (Wayback Machine, 2011-09-25)](http://web.archive.org/web/20110925185204/http://www.jumpstart.com:80/CustomerCare/GameManual/DrBrain.aspx) — "© 2011 Knowledge Adventure, Inc. and its licensors"
+[^ref-123]: [GamesIndustry.biz — Neonga signs cross-platform MMOG from Mad Otter Games](https://www.gamesindustry.biz/neonga-launch-new-publisher-founded-by-ex-frogster-and-gamigo-execs-signs-cross-platform-mmog-from-mad-otter-games) — Mad Otter boilerplate: "our browser-based flight simulation Ace of Aces"
+[^ref-124]: [Gematsu — Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) — Switch 2 release Aug 17 2026; "Gobliiins Collection now available for Switch 2"
+[^ref-125]: [Adventure Game Studio — King's Quest IV Retold VGA Talkie](https://www.adventuregamestudio.co.uk/play/game/2907-king-s-quest-iv-retold-vga-talkie-/) — "Release Date 29 November 2025"; "Release Type Freeware"
+[^ref-126]: [Steam — Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) — "Feb 25, 2015"
