@@ -1,14 +1,14 @@
 ---
 title: "GOG and Steam Re-Releases"
 type: technology
-last_updated: "2026-12-09"
+last_updated: "2026-12-10"
 description: "Where to legally buy Sierra games today — the current GOG.com and Steam catalogues by series, with ScummVM/DOSBox packaging notes."
 tags: [technology, gog, steam, re-releases, preservation, commerce]
 ---
 
 # GOG and Steam Re-Releases
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -24,7 +24,7 @@ This page describes legal availability in the US GOG and Steam stores as of Dece
 
 GOG's catalogue lists 28 products under its "Sierra" developer filter, plus 6 Dynamix and 8 Impressions Games products.[^ref-1][^ref-16][^ref-17] Most classic adventure series are sold as multi-game packs; many other titles are sold individually.
 
-GOG has been moving its Sierra packages to ScummVM. The King's Quest 1+2+3 and Space Quest 1+2+3 pages say "This game is powered by ScummVM"; Space Quest 1+2+3 replaced DOSBox with ScummVM 2.0 in April 2018 and updated ScummVM to 2026.1.0 on February 20, 2026, the same day the Police Quest Collection "Switched emulation from DOSBox to ScummVM".[^ref-18][^ref-19][^ref-20] Gabriel Knight: Sins of the Fathers also "replaced DOSBox with ScummVM 2.0" in an April 23, 2018 update.[^ref-21] On October 29, 2026 it received a GOG v2 update that added a DOS version running on DOSBox and a Windows version running on ScummVM, with a launcher, the GOG Game Configurator and cloud saves in both.[^ref-54]
+GOG has been moving its Sierra packages to ScummVM. The King's Quest 1+2+3 and Space Quest 1+2+3 pages say "This game is powered by ScummVM"; Space Quest 1+2+3 replaced DOSBox with ScummVM 2.0 in April 2018 and updated ScummVM to 2026.1.0 on February 20, 2026, the same day the Police Quest Collection "Switched emulation from DOSBox to ScummVM".[^ref-18][^ref-19][^ref-20] The Gabriel Knight: Sins of the Fathers page says "This game is powered by DOSBox, ScummVM".[^ref-21] On October 29, 2026 it received a GOG v2 update that added a DOS version running on DOSBox and a Windows version running on ScummVM, with a launcher, the GOG Game Configurator and cloud saves in both.[^ref-54]
 
 ### Adventure flagship series on GOG
 
@@ -173,7 +173,7 @@ When adding a GOG or Steam URL to a vault page's References section, follow thes
 [^ref-18]: [GOG.com — King's Quest 1+2+3](https://www.gog.com/en/game/kings_quest_1_2_3) — "This game is powered by ScummVM"
 [^ref-19]: [GOG.com — Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) — Changelog: "Replaced DOSBox with ScummVM 2.0" (April 23, 2018); "Updated ScummVM to version 2026.1.0" (February 20, 2026)
 [^ref-20]: [GOG.com — Police Quest Collection](https://www.gog.com/en/game/police_quest_collection) — Changelog (February 20, 2026): "Switched emulation from DOSBox to ScummVM"
-[^ref-21]: [GOG.com — Gabriel Knight: Sins of the Fathers](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers) — Internal Update (23 April 2018): "replaced DOSBox with ScummVM 2.0"
+[^ref-21]: [GOG.com — Gabriel Knight: Sins of the Fathers](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers) — "This game is powered by DOSBox, ScummVM"
 [^ref-22]: [GOG.com — The Colonel's Bequest](https://www.gog.com/en/game/the_colonels_bequest) — Sold individually; Activision as publisher
 [^ref-23]: [Steam — Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) — Gearbox Software / Gearbox Publishing; also on GOG (developer and publisher Gearbox Software)
 [^ref-24]: [GOG.com — Moebius: Empire Rising](https://www.gog.com/en/game/moebius) — Pinkerton Road (2014)
