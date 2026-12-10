@@ -10,7 +10,7 @@ series: Hoyle Card Games
 engine: null
 protagonist: Player-created avatar
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 composer: [Mike Caviezel]
 description: Hoyle Card Games 2005 is a Windows card game collection from Sierra Entertainment,
   published in the US by VU Games on September 14, 2004.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle-card-games, sierra]
 ---
 # Hoyle Card Games 2005
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ A May 2024 Backloggd user review called it "handily the best of their card game 
 
 **Ratings:**
 - **Amazon:** 3.3/5 (53 ratings, as of October 2026)[^ref-6]
-- **My Abandonware:** 3.38/5 (21 votes)[^ref-11]
+- **My Abandonware:** 3.4/5 (21 votes)[^ref-11]
 - **GameSpot user:** 8.8 (one review)[^ref-8]
 - **Metacritic:** No critic or user scores[^ref-4]
 - **IGN:** Not rated[^ref-2]
@@ -94,7 +94,7 @@ MobyGames credits 61 people on the Windows version, including designer and docum
 
 The game was released during Vivendi's 2004 cutbacks at Sierra; Wikipedia notes that in that process some assets, "like the *Hoyle* franchise", were sold to other publishers or developers[^ref-17].
 
-Three months after the game's September 2004 release, VU Games announced an agreement with Encore that included the assignment of the Hoyle games license, with Encore taking over sales, distribution and marketing effective December 23, 2004[^ref-25]. The announcement names Hoyle Card Games as part of the Hoyle franchise[^ref-25], and a December 23, 2004 report says Vivendi Universal Games divested its Hoyle-branded software products to Navarre Corp's Encore subsidiary, with terms not disclosed[^ref-26].
+Three months after the game's September 2004 release, VU Games announced an agreement with Encore that included the assignment of the Hoyle games license, with Encore taking over sales, distribution and marketing effective December 23, 2004[^ref-25]. The announcement names Hoyle Card Games as part of the Hoyle franchise[^ref-25], and a December 23, 2004 report says Vivendi Universal Games divested its Hoyle-branded software products to Navarre Corp's Encore subsidiary, with terms not disclosed[^ref-26]. Encore went on to publish the Hoyle series from 2005 to 2016[^ref-30].
 
 ### Technical Specifications
 
@@ -115,7 +115,7 @@ Three months after the game's September 2004 release, VU Games announced an agre
 
 ### Trivia
 
-- The ESRB content descriptors are "Comic Mischief" and "Simulated Gambling"[^ref-19][^ref-22].
+- The ESRB content descriptors are "Comic Mischief" and "Simulated Gambling"[^ref-19][^ref-22]. The ESRB holds two records for the title, one under Vivendi Games and one under Encore Software, each covering Windows PC, Pocket PC and Palm Pilot[^ref-19][^ref-31].
 - A 2014 Amazon review complains of ordering the 2005 edition and receiving a later version instead[^ref-6].
 - In a June 2007 thread on Encore's support forum, a customer reported that his copy of Hoyle Card Games 2007 showed "Hoyle Card Games 2005" in the in-game About box; an Encore staff member replied "The manual template indeed was from 2005" and "You indeed have 2007"[^ref-28].
 - A commenter on My Abandonware reported in 2025 that "the setup wizard is not found in the file"[^ref-11].
@@ -197,7 +197,7 @@ No sales figures for Hoyle Card Games 2005 have been published. As of November 2
 [^ref-4]: [Metacritic – Hoyle Card Games 2005](https://www.metacritic.com/game/hoyle-card-games-2005/) – Sep 14, 2004 release, VU Games, no reviews
 [^ref-6]: [Amazon Singapore – Hoyle Card Games 2005](https://www.amazon.sg/Hoyle-Card-Games-2005-PC/dp/B0001BR9Q6) – product listing, customer reviews and ratings
 [^ref-7]: [MobyGames – Hoyle Card Games 2005](https://www.mobygames.com/game/178234/hoyle-card-games-2005/) – credits, games list, description
-[^ref-8]: [GameSpot User Review – cykosis27 (archived January 2012 user-review list)](https://web.archive.org/web/20120114161200/http://www.gamespot.com/hoyle-card-games-2005/user-reviews/platform/pc/) – user score 8.8 and Feb 27, 2006 date; the [live review page](https://www.gamespot.com/hoyle-card-games-2005/user-reviews/2200-232693/) no longer shows the review text
+[^ref-8]: [GameSpot User Review – cykosis27 (archived January 2012 user-review list)](https://web.archive.org/web/20120114161200/http://www.gamespot.com/hoyle-card-games-2005/user-reviews/platform/pc/) – user score 8.8 and Feb 27, 2006 (GMT) date; the [live review page](https://www.gamespot.com/hoyle-card-games-2005/user-reviews/2200-232693/) no longer shows the review text
 [^ref-9]: [GameSpot – Hoyle Card Games 2005](https://www.gamespot.com/hoyle-card-games-2005/) – first released Sep 14, 2004
 [^ref-11]: [My Abandonware – Hoyle Card Games 2005](https://www.myabandonware.com/game/hoyle-card-games-2005-hzi) – user rating, file size, comments
 [^ref-15]: [GameFAQs – Hoyle Card Games 2005](https://gamefaqs.gamespot.com/pc/924221-hoyle-card-games-2005) – database entry, release date, developer/publisher
@@ -211,3 +211,5 @@ No sales figures for Hoyle Card Games 2005 have been published. As of November 2
 [^ref-26]: [SoCalTech – Vivendi Sells Hoyle Brand](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – Dec 23, 2004; Hoyle products divested to Navarre's Encore subsidiary, terms undisclosed
 [^ref-28]: [Encore Forums – Is Hoyle Card Games 2007 really Hoyle Card Games 2005?](http://forums.encoreusa.com/tm.asp?m=24039) – 6/1/2007 reply by Encore staff member (JasonC): "The manual template indeed was from 2005."
 [^ref-29]: [GOG Dreamlist – Hoyle Card Games 2005](https://www.gog.com/dreamlist/game/hoyle-card-games-2005-2004) – Dreamlist entry for the game
+[^ref-30]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – "Encore Software took over publishing the series from 2005 to 2016"; Hoyle Card Games editions list
+[^ref-31]: [ESRB – Hoyle Card Games 2005 (Encore Software record)](https://www.esrb.org/ratings/10997/hoyle-card-games-2005/) – Encore Software; Palm Pilot, Windows PC, Pocket PC; E, Comic Mischief and Simulated Gambling
