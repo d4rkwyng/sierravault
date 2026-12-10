@@ -10,18 +10,18 @@ series: Hoyle
 engine: null
 protagonist: Player Avatar
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Puzzle and Board Games 2011 is a compilation of 30 board, card,
  word and puzzle games released by Encore Software for Windows and Mac in August 2010.
 tags: [2010s, hoyle, sierra]
 ---
 # Hoyle Puzzle and Board Games 2011
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
-Hoyle Puzzle and Board Games 2011 is a compilation of classic board, card, word and puzzle games released by Encore Software for Windows and Macintosh.[^ref-2][^ref-3][^ref-23] Despite its "2011" branding, it was released in August 2010 in North America and November 2010 in Australia.[^ref-3][^ref-4] The collection features 30 varieties of games along with a bonus match-3 game called Boonka with over 60 levels; the box copy promised "more games than ever!"[^ref-4][^ref-24]
+Hoyle Puzzle and Board Games 2011 is a compilation of classic board, card, word and puzzle games released by Encore Software for Windows and Macintosh.[^ref-2][^ref-3][^ref-23] Despite its "2011" branding, it was released in August 2010 in North America and November 2010 in Australia.[^ref-3][^ref-4] Encore's own store listed it at $19.99, on sale for $17.99, in its "Hoyle Games 2011" range in July 2010.[^ref-28] The collection features 30 varieties of games along with a bonus match-3 game called Boonka with over 60 levels;[^ref-5] retail listing copy promised "more games than ever!"[^ref-4][^ref-24]
 
 The Hoyle series traces its roots back to Sierra On-Line's 1989 release of Hoyle's Official Book of Games, which was named after the 18th century playing card expert Edmond Hoyle.[^ref-7] Some titles in the series used trademarks and designs from the Hoyle brand of playing cards under license from Brown & Bigelow.[^ref-7] Encore Software took over publishing the series from 2005 to 2016, during a period of yearly releases.[^ref-7] The 2011 edition advertises that all games are "designed with rules according to HOYLE, the Official Name in Gaming."[^ref-4][^ref-6]
 
@@ -50,7 +50,7 @@ The full game list also includes Battling Ships, Bump 'em, Crazy Contraptions, a
 The Solitaire Arcade covers 3 Towers, Best 21, Fast 21, Pick 2 and Sum 11.[^ref-9] Metacritic's summary also advertises "the all new Heartwild Solitaire from Sandlot Games."[^ref-3] The series' card-game history dates back to the original 1989 volume, which had sold over 250,000 copies by 1990.[^ref-7]
 
 ### Bonus Content
-Boonka is a match-3 bonus game with "over 60 fast-paced levels, 15 powerful, level-changing power-ups and bonuses, 3 unique game modes."[^ref-4][^ref-24] According to a retailer listing, it launches separately through its own "Play Boonka" shortcut.[^ref-9]
+Boonka is a match-3 bonus game[^ref-5] with "over 60 fast-paced levels, 15 powerful, level-changing power-ups and bonuses, 3 unique game modes."[^ref-4][^ref-24] According to a retailer listing, it launches separately through its own "Play Boonka" shortcut.[^ref-9]
 
 ## Gameplay
 
@@ -133,7 +133,7 @@ One buyer found four catalog pages of blank entries offered with "Buy Now" for z
 No sales figures for the 2011 edition have been found. The original 1989 Sierra release had sold over 250,000 copies by 1990.[^ref-7]
 
 ### Collections and Re-releases
-Wikipedia lists the next edition, Hoyle Puzzle & Board Games [2012] (released 2011), as re-released in 2020 as Encore Classic Puzzle & Board Games.[^ref-7] That product is on Steam, whose store page gives a release date of January 30, 2020 and whose data feed gives September 15, 2020, published by Encore Software and developed by webfoot.[^ref-25] No source ties the re-release to this 2011-branded edition. At retail, this edition was sold through outlets including Office Depot (as a download) and the Australian retailer Gamesmen.[^ref-4][^ref-6]
+Wikipedia lists the next edition, Hoyle Puzzle & Board Games [2012] (released 2011), as re-released in 2020 as Encore Classic Puzzle & Board Games.[^ref-7] That product is on Steam, whose store page gives a release date of January 30, 2020, published by Encore Software and developed by webfoot.[^ref-25] No source ties the re-release to this 2011-branded edition. At retail, this edition was sold through outlets including Office Depot (as a download) and the Australian retailer Gamesmen.[^ref-4][^ref-6]
 
 ### Preservation Status
 The Gamesmen listing now shows the product as "No Longer Available."[^ref-4]
@@ -219,6 +219,7 @@ The game is also listed in IGDB.[^ref-14]
 [^ref-14]: [IGDB – Hoyle Puzzle & Board Games 2011 (2010)](https://www.igdb.com/games/hoyle-puzzle-and-board-games-2011) – database entry
 [^ref-23]: [ESRB – Hoyle Puzzle and Board 2011](https://www.esrb.org/ratings/29338/hoyle-puzzle-and-board-2011/) – E rating, Comic Mischief and Tobacco Reference descriptors, Encore Software, Mac/Windows, Hoyle Bucks items
 [^ref-24]: [Newegg – Hoyle Puzzle & Board Games 2011](https://www.newegg.com/encore-software-hoyle-puzzle-board-games-2011/p/N82E16832196553) – US retail system requirements, Boonka, product description, first listed August 18, 2010
-[^ref-25]: [Steam – Encore Classic Puzzle & Board Games](https://store.steampowered.com/app/1217380/) – release date January 30, 2020 on the store page, September 15, 2020 in Steam's data feed (as of November 2026); Encore Software LLC publisher, webfoot developer
+[^ref-25]: [Steam – Encore Classic Puzzle & Board Games](https://store.steampowered.com/app/1217380/) – release date January 30, 2020 on the store page; Encore Software LLC publisher, webfoot developer
 [^ref-26]: [MobyGames – Hoyle Puzzle & Board Games (2009)](https://www.mobygames.com/game/236680/hoyle-puzzle-board-games/) – the preceding "2010" edition: Encore/Freeverse developer credit and game list
 [^ref-27]: [Encore Software – Hoyle Puzzle & Board Games 2011 product page (Wayback Machine, November 2012)](http://web.archive.org/web/20121113191025/http://www.encore.com/p-66-hoyle-puzzle-board-games-2011.aspx) – publisher product page; legal notice with copyright, licence and component credits
+[^ref-28]: [Encore – Hoyle Games 2011 (Wayback Machine, July 31, 2010)](http://web.archive.org/web/20100731123909/http://www.encore.com:80/c-48-hoyle-games-2011.aspx) – "Hoyle Puzzle & Board Games 2011 $19.99 On Sale For $17.99"; "features a gigantic array of favorites for all ages"
