@@ -10,7 +10,7 @@ series: Krondor
 engine: True3D
 protagonist: Squire James
 sierra_lineage: Core Sierra
-last_updated: "2026-12-01"
+last_updated: "2026-12-10"
 composer: [Chuck Mitchell]
 description: Return to Krondor is a 1998 fantasy role-playing game by PyroTechnix and
   7th Level, published by Sierra Studios as the sequel to Betrayal at Krondor.
@@ -18,7 +18,7 @@ tags: [1990s, krondor, rpg, sierra]
 ---
 # Return to Krondor
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -97,10 +97,10 @@ Some retrospective voices are more enthusiastic. One MobyGames user declared tha
 
 **Aggregate Scores:**
 - **GameRankings:** 71.67% (21 reviews)[^ref-25]
-- **MobyGames:** 75% (critics average, 31 ratings; as of November 11, 2026)[^ref-5]
-- **IMDB:** 7.2/10 (36 ratings)[^ref-27]
+- **MobyGames:** 75% (critics average, 31 ratings)[^ref-5]
+- **IMDB:** 7.2/10 (38 ratings)[^ref-27]
 - **GOG.com:** 3.9/5[^ref-2]
-- **Steam:** 65% positive (104 reviews; as of November 11, 2026)[^ref-7]
+- **Steam:** 65% positive (104 reviews)[^ref-7]
 
 ## Development
 
@@ -177,7 +177,7 @@ A PlayStation port was discussed but never materialized. When asked about the po
 | 1.0 | November 30, 1998 | Windows | Initial release; date as given by MobyGames, GOG.com, Steam, GameFAQs and Sierra Chest[^ref-5][^ref-2][^ref-7][^ref-45][^ref-44] |
 | 1.0.0.6 | 1998 | Windows | Patch fixing save problems, DirectSound workarounds, crash fixes[^ref-38] |
 | GOG.com | March 4, 2010 | Windows | Updated for modern Windows compatibility[^ref-1][^ref-4] |
-| Steam | December 15, 2016 | Windows | Digital distribution release[^ref-39] |
+| Steam | December 16, 2016 | Windows | Steam release, published by Activision and distributed by Valve[^ref-57] |
 
 Other release dates appear in print and online. GameSpot's "New Releases" list for November 24, 1998 includes the game, and Wikipedia gives that as the North American date[^ref-52][^ref-1]; IGN's review page shows an initial release of November 8, 1998[^ref-20]. Both GOG.com and Steam currently name Activision as the publisher, and Steam's page carries a "© 1998 Activision Publishing, Inc." notice[^ref-2][^ref-7].
 
@@ -233,7 +233,7 @@ The game was released in several packaged editions:
 - PC CD-ROM in large flip-top box with flap (EU German, titled "Raymond E. Feist's Rückkehr nach Krondor")[^ref-44][^ref-45]
 - Sierra Originals budget release (EU English)[^ref-44]
 - Digital download via GOG.com (2010)[^ref-44]
-- Digital download via Steam (2016)[^ref-39]
+- Digital download via Steam (2016)[^ref-57][^ref-39]
 
 The original CD release included demos for Caesar III, Hoyle Board Games 2, and Lords of Magic Special Edition[^ref-44].
 
@@ -243,7 +243,7 @@ MobyGames lists the game as included in the compilations *10 Spiele-Hits Vol. 3*
 
 The game has maintained a devoted following with fan-created resources:
 - Multiple detailed walkthroughs on GameFAQs[^ref-45]
-- A small speedrun.com leaderboard: as of November 11, 2026, one Any% category with 13 runs by 2 players, plus a single routing guide[^ref-46]
+- A small speedrun.com leaderboard: one Any% category with 13 runs by 2 players, plus a single routing guide[^ref-46]
 - Fan websites dedicated to documenting "all possible quests, plots, twists, and neat little quirks"[^ref-47]
 
 One devoted fan reported playing their "favourite cRPG 'Return to Krondor' for fifth or sixth time," remaining "still enthralled with its story and music"[^ref-48]. Raymond Feist himself passed along that composer Chuck Mitchell "still has copies of the sound track and was glad to hear people still like them"[^ref-48].
@@ -320,7 +320,7 @@ No download is listed: the game is sold on GOG.com and Steam.
 [^ref-36]: [7th Level press release – 7th Level in Pact To Sell PyroTechnix to Sierra On-Line (Archived)](https://web.archive.org/web/19980129181814/http://www.7thlevel.com/newpages/press/1997/19971208.html) – December 8, 1997; Scott Lynch quotes
 [^ref-37]: [WSGF Forum](https://www.wsgf.org/phpBB3/viewtopic.php?t=16772) – resolution limitations
 [^ref-38]: [Internet Archive – Patch 1.0.0.6](https://archive.org/details/RTK106) – patch notes
-[^ref-39]: [Return to Krondor on Steam](https://store.steampowered.com/app/564960/) – Steam release date
+[^ref-39]: [Return to Krondor on Steam](https://store.steampowered.com/app/564960/) – store page (displays the original "Release Date: Nov 30, 1998"); publisher Activision
 [^ref-40]: [Steam Community Discussions](https://steamcommunity.com/app/564960/discussions/0/7607215340153461349/) – compatibility issues
 [^ref-41]: [IGN Cheats](https://www.ign.com/wikis/pc-cheats/Return_to_Krondor_Cheats) – cheat codes
 [^ref-42]: [Crydee.com – Origins of Midkemia](https://www.crydee.com/raymond-feist/origins-of-midkemia) – world creation trivia
@@ -337,3 +337,4 @@ No download is listed: the game is sold on GOG.com and Steam.
 [^ref-54]: [Return to Krondor Interview – Vault Network, Sinjin Bain (Archived December 5, 1998)](https://web.archive.org/web/19981205092134/https://www.vaultnetwork.com/features/interviews/returntokrondor.shtml) – PyroTechnix history, True3D licensing, 7th Level handover, 150 re-textured characters; page marked ©1998 The Vault Network
 [^ref-55]: [GameRevolution – "Stop that Bad Man…Kill him! Kill him dead!" Review (GR Staff, January 1, 1999)](https://www.gamerevolution.com/review/33070-return-to-krondor-review) – score 8, pros/cons list, closing verdict
 [^ref-56]: [VGMdb – The Original Soundtrack from Return To Krondor](https://vgmdb.net/album/2263) – composer Chuck Mitchell, 14 tracks, 34:45, Voice Of The Arts
+[^ref-57]: [MobyGames – Return to Krondor releases](https://www.mobygames.com/game/458/return-to-krondor/releases/) – "Dec 16, 2016 Release"; published by Activision Publishing, Inc.; distributed by Valve Corporation
