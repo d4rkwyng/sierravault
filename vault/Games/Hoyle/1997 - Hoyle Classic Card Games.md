@@ -12,14 +12,14 @@ engine: null
 protagonist: "N/A"
 sierra_lineage: "Core Sierra"
 composer: ["Evan Schiller"]
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 tags: [1990s, hoyle, sierra, card-games]
 description: "Hoyle Classic Card Games is a 1997 Windows CD-ROM collection of twelve card games, developed and published by Sierra On-Line; it is a separate game from the 1993 SCI title of the same name."
 ---
 
 # Hoyle Classic Card Games
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -51,7 +51,7 @@ The game opens with "the choice between playing in a cozy cabin or on an interst
 
 ### Structure and Progression
 
-The twelve games are independent of each other[^ref-5]. GameSpot's review describes "eleven different card games," while MobyGames lists twelve[^ref-11][^ref-5].
+GameSpot's review describes "eleven different card games," while MobyGames lists twelve[^ref-11][^ref-5].
 
 The CD also carried the [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]] demo, with rules descriptions for all its games and playable Checkers and Zen Bones[^ref-27]. A second Internet Archive disc item describes its contents as including "chinese tiles and checkers" alongside the card games, as an uploader's description[^ref-30]. The US large flip-top box edition also carried a Collier's Encyclopedia 1998 trailer, a Hoyle 5: Classic Games trailer, and playable demos of Acrophobia, Hoyle Classic Board Games (1997), Indy Car Racing 2 and The Lost Mind of Dr. Brain[^ref-28].
 
@@ -65,11 +65,14 @@ Network play covers Hearts, Spades, Gin Rummy and Poker, for 2–8 online player
 
 GameSpot's Kevin Hunsanger gave the game a 7 ("Good"). The review was published February 4, 1998 (last modified May 1, 2000). He wrote that "Sierra does a nice job of bringing classic card games to the PC with Hoyle Classic; the graphics are simple and attractive, and gameplay is quite often challenging," and called the collection "a safe bet"[^ref-11].
 
+Computer Gaming World was far harsher. In "Pick a Card" (March 1998), Barry Brenesal wrote that "Gone are the computer-driven opponents drawn from Sierra's past graphics adventures," replaced by new figures "from a lawyer named Langley to an anthropomorphized robot named Primus." He found that "computer versions of Bridge and Poker have been done far better elsewhere," and called the game a "half-baked fruitcake." The review listed the price as $29.95 and the online play as "through Sierra Internet Service (2-4 players)"[^ref-33].
+
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | GameSpot | 7/10 | "Sierra does a nice job of bringing classic card games to the PC"[^ref-11] |
+| Computer Gaming World | — | "There are much better computer card games for the price"[^ref-33] |
 
-MobyGames has no aggregate score for this edition[^ref-5].
+MobyGames lists one critic score for this edition, All Game Guide at 60%[^ref-34].
 
 ### Modern Assessment
 
@@ -83,7 +86,7 @@ Some titles in Sierra's Hoyle series used the Hoyle brand of playing cards under
 
 ### Production
 
-MobyGames credits 70 people[^ref-5]. Key credits[^ref-5]:
+MobyGames credits 67 people[^ref-5]. Key credits[^ref-5]:
 
 | Role | Name |
 |------|------|
@@ -197,7 +200,7 @@ The game is not sold digitally. An Amazon listing titled Hoyle Classic Card Game
 
 [^ref-2]: [MobyGames – Hoyle Classic Card Games (1993)](https://www.mobygames.com/game/30264/hoyle-classic-card-games/) – the separate 1993 SCI game and its designer, Warren Schwader
 [^ref-3]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – Brown & Bigelow license, "Later titles saw yearly releases", Hoyle Card Games editions, Encore era
-[^ref-5]: [MobyGames – Hoyle Classic Card Games (1997)](https://www.mobygames.com/game/203390/hoyle-classic-card-games/) – twelve-game list, network multiplayer, platforms, credits (Jim Love, Earl Malmrose, Evan Schiller, voice actors), no Moby score
+[^ref-5]: [MobyGames – Hoyle Classic Card Games (1997)](https://www.mobygames.com/game/203390/hoyle-classic-card-games/) – twelve-game list, network multiplayer, platforms, credits (Jim Love, Earl Malmrose, Evan Schiller, voice actors)
 [^ref-11]: [GameSpot – Hoyle Classic Card Games Review (Kevin Hunsanger)](https://www.gamespot.com/reviews/hoyle-classic-card-games-review/1900-2537742/) – score 7, published 1998-02-04 (modified 2000-05-01), eleven games, 12 characters, cabin/space settings, network play, quotes
 [^ref-13]: [Amazon – Hoyle Classic Card Games](https://www.amazon.com/Hoyle-Classic-Card-Games-Pc/dp/B000DZLXR6) – listing "Currently unavailable"; customer review on compatibility
 [^ref-15]: [Brain Baking – A Tribute to Hoyle's Official Book of Games](https://brainbaking.com/post/2025/09/a-tribute-to-hoyles-official-book-of-games/) – "culled" quote on Sierra characters dropped after the 1993 game
@@ -217,3 +220,5 @@ The game is not sold digitally. An Amazon listing titled Hoyle Classic Card Game
 [^ref-30]: [Internet Archive – Hoyle Classic Card Games (1997)](https://archive.org/details/hoyle-classic-card-games-1997) – second disc-image item (uploader description: "chinese tiles and checkers")
 [^ref-31]: [TechnoFILE – "Going to Hoyle in a Handcart" (Jim Bray)](https://www.technofile.com/articles/classicgames.html) – review of Hoyle Classic Board Games; mentions the bonus card-game pack with playable Hearts or Pyramid demos
 [^ref-32]: [The Sierra Chest – Hoyle 4: Classic Card Games, General (Wayback, August 15, 2024)](https://web.archive.org/web/20240815083342/https://sierrachest.com/index.php?a=games&id=378&title=hoyle-4&fld=general) – titled "Hoyle 4: Classic Card Games"; first release 1993-01-01
+[^ref-33]: [Computer Gaming World Issue 164 (March 1998) – "Pick a Card" by Barry Brenesal](https://archive.org/details/Computer_Gaming_World_Issue_164) – review of Hoyle Classic Card Games: new opponents Langley and Primus, 12 games, "half-baked fruitcake", $29.95, Sierra Internet Service 2-4 players
+[^ref-34]: [MobyGames – Hoyle Classic Card Games (1997) reviews](https://www.mobygames.com/game/203390/hoyle-classic-card-games/reviews/) – critic average 60% from one rating (All Game Guide)
