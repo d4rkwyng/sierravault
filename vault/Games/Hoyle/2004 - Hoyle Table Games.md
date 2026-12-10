@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: Player-created avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Table Games 2004 is an 18-game collection of classic table games
   in Sierra's Hoyle series, developed by Buzz Monkey Software and released for Windows
   on September 2, 2003.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Table Games 2004
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -29,7 +29,7 @@ The collection contains 18 table games[^ref-3][^ref-6][^ref-25][^ref-27]. MyGame
 The game is rated E for Everyone by the ESRB[^ref-5][^ref-9], and Metacritic and Amazon.com also list it as Rated E for Everyone[^ref-25][^ref-26]. MobyGames lists a PEGI rating of 3 and an Australian Classification Board (ACB) rating of G[^ref-11].
 
 > [!info]- Game Info
-> **Developer:** Buzz Monkey Software, LLC[^ref-11]
+> **Developer:** Buzz Monkey Software, LLC[^ref-11][^ref-20]; GameSpot, GameFAQs and Metacritic list Sierra Entertainment[^ref-10][^ref-18][^ref-25]
 > **Designer:** Ryan Spain, [[Rabih AbouJaoudé]], Eric Fleming, Michael Katz, Cara Ely[^ref-23]
 > **Publisher:** Sierra Entertainment[^ref-5]
 > **Engine:** Unknown
@@ -86,7 +86,7 @@ One Amazon customer titled a one-star review "They don't even know the rules of 
 
 ### Contemporary Reviews
 
-No full critic review of the game has been located. MobyGames records a critic average of 82% from two ratings, with no review text attached[^ref-13]. Metacritic shows no critic reviews for the game[^ref-25].
+No full critic review of the game has been located. MobyGames records a critic average of 82% from two ratings: GameZone (85%) and 7Wolf Magazine (78%)[^ref-13]. Metacritic shows no critic reviews for the game[^ref-25].
 
 Amazon.ca customer reviews were mixed. One customer called the set "addictive, especially if you are competitive and you enjoy playing pool"[^ref-3], while another, rating it two stars, objected to the copy protection and AI[^ref-3].
 
@@ -100,9 +100,9 @@ An eBay reviewer in 2017 rated the game 5/5 under the heading "Challenging at al
 - **MobyGames (Critics):** 82% (2 ratings)[^ref-13]
 - **MobyGames (Players):** 3.1/5 (2 ratings)[^ref-13]
 - **GameSpot (Users, archived 2019):** 8 average (26 ratings)[^ref-10]
-- **My Abandonware:** 4.5/5 (25 votes)[^ref-4]
-- **Amazon.ca:** 3.5/5 (10 ratings, October 2026)[^ref-3]
-- **Amazon.com:** 3.6/5 (14 ratings, November 2026)[^ref-26]
+- **My Abandonware:** 4.5/5 (26 votes)[^ref-4]
+- **Amazon.ca:** 3.5/5 (10 ratings)[^ref-3]
+- **Amazon.com:** 3.6/5 (14 ratings)[^ref-26]
 - **GamePressure (Users):** 3.4[^ref-27]
 - **PEGI Rating:** 3[^ref-11]
 - **ACB Rating (Australia):** G[^ref-11]
@@ -115,7 +115,7 @@ The Hoyle video game series dates back to 1989, when Warren Schwader submitted t
 
 ### Production
 
-Hoyle Table Games 2004 was developed by Buzz Monkey Software, LLC and published by Sierra Entertainment[^ref-11][^ref-20]. MobyGames credits 79 people[^ref-23].
+Hoyle Table Games 2004 was developed by Buzz Monkey Software, LLC and published by Sierra Entertainment[^ref-11][^ref-20]. MobyGames credits 78 people[^ref-23].
 
 **Development Credits:**[^ref-23]
 - **Executive Producer:** Stephen H. Van Horn
@@ -164,13 +164,13 @@ Wikipedia's list of Hoyle titles includes Hoyle Table Games (2003)[^ref-1], and 
 
 ### Modern Availability
 
-MyAbandonware hosts a 601 MB ISO of the game[^ref-4]. As of October 2026, Amazon.ca showed only an import offer for the product[^ref-3].
+MyAbandonware hosts a 601 MB ISO of the game[^ref-4]. Amazon.ca has shown only an import offer for the product[^ref-3].
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- GOG: No GOG listing as of November 2026
-- Steam: No Steam listing as of November 2026
+- GOG: No GOG listing
+- Steam: No Steam listing
 
 **Download / Preservation**
 - [MobyGames](https://www.mobygames.com/game/13166/hoyle-table-games-2004/)
@@ -248,7 +248,7 @@ MyAbandonware hosts a 601 MB ISO of the game[^ref-4]. As of October 2026, Amazon
 [^ref-17]: [IGDB – Hoyle Table Games 2004](https://www.igdb.com/games/hoyle-table-games-2004) — Game database entry; Hoyle series
 [^ref-18]: [GameFAQs – Hoyle Table Games release data](https://gamefaqs.gamespot.com/pc/918453-hoyle-table-games/data) — US release 09/02/03, Sierra Entertainment, rated E
 [^ref-20]: [MobyGames – Hoyle Table Games 2004 release page](https://www.mobygames.com/game/13166/hoyle-table-games-2004/releases/) — US release Sep 2, 2003; UK release 2004 licensed by The United States Playing Card Company
-[^ref-23]: [MobyGames – Hoyle Table Games 2004 credits](https://www.mobygames.com/game/13166/hoyle-table-games-2004/credits/) — Full credits, 79 people
+[^ref-23]: [MobyGames – Hoyle Table Games 2004 credits](https://www.mobygames.com/game/13166/hoyle-table-games-2004/credits/) — Full credits, 78 people
 [^ref-24]: [Wikipedia – List of Vivendi Games titles](https://en.wikipedia.org/wiki/List_of_Vivendi_Games_titles) – Hoyle Table Games 2004, Microsoft Windows, September 2, 2003, Buzz Monkey Software, Sierra
 [^ref-25]: [Metacritic – Hoyle Table Games](https://www.metacritic.com/game/hoyle-table-games/) – Released Sep 2, 2003; Rated E for Everyone; 18-game list; critic reviews not available
 [^ref-26]: [Amazon.com – Hoyle Table Games 2004](https://www.amazon.com/dp/B00008OE47) – Release date September 2, 2003; Windows 98/95/Me; Rated Everyone; 3.6 out of 5 (14 ratings)
