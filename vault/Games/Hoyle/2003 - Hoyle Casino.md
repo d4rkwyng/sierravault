@@ -10,7 +10,7 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Casino 2003 is a casino simulation released under the Sierra Entertainment
   label in September 2002 for Windows and Macintosh, with Blackjack and Video Poker for
   Palm OS and Windows CE handhelds.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Casino 2003
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -64,7 +64,7 @@ There is no fixed progression: players move freely between the casino's games, a
 **Available Games:**
 - **Table Games:** Blackjack, Baccarat, Craps, Roulette, Poker[^ref-5]
 - **Card Games:** Caribbean Stud Poker, Three Card Poker, Let It Ride, Pai Gow Poker[^ref-5]
-- **Machine Games:** Slots, Video Slots, Video Blackjack, Video Poker[^ref-5]
+- **Machine Games:** Slots and Video Slots, Video Blackjack, Video Poker[^ref-5]
 - **Specialty Games:** Horse Racing, Keno[^ref-5]
 
 ### Puzzles and Mechanics
@@ -98,7 +98,7 @@ On Amazon.com the US PC/Mac edition holds a more middling 3.0/5 from 27 ratings[
 
 ### Origins
 
-Hoyle Casino 2003 belongs to Sierra's Hoyle Casino series, which began in 1996 as a spin-off of Hoyle's Official Book of Games[^ref-3]. It was the annual successor to Hoyle Casino 2002, released in 2001[^ref-3]. According to GameSpot, of the three sequels in Sierra's 2003 roster of four Hoyle-based games, Hoyle Casino featured the fewest upgrades on its predecessor[^ref-9]. Sierra's own announcement of the line named the updated Hoyle Casino 2003, Hoyle Card Games 2003 and Hoyle Board Games 2003, plus the brand-new Hoyle Puzzle Games 2003[^ref-23].
+Hoyle Casino 2003 belongs to Sierra's Hoyle Casino series, which began in 1996 as a spin-off of Hoyle's Official Book of Games[^ref-3]. It was the annual successor to Hoyle Casino 2002, released in 2001[^ref-3][^ref-31]. According to GameSpot, of the three sequels in Sierra's 2003 roster of four Hoyle-based games, Hoyle Casino featured the fewest upgrades on its predecessor[^ref-9]. Sierra's own announcement of the line named the updated Hoyle Casino 2003, Hoyle Card Games 2003 and Hoyle Board Games 2003, plus the brand-new Hoyle Puzzle Games 2003[^ref-23].
 
 Sources differ on the credits: MobyGames and the ESRB list Sierra Entertainment[^ref-1][^ref-8], GameFAQs and Metacritic list VU Games as developer with Sierra Entertainment as publisher[^ref-2][^ref-13], and the Sierra Chest lists Vivendi Universal Games as publisher[^ref-22]. Amazon.com names the manufacturer as Vivendi Universal[^ref-24], and MobyGames credits The United States Playing Card Company as licensor[^ref-26].
 
@@ -155,7 +155,7 @@ GameSpot noted that the game cannot perform a full installation, with some anima
 
 - The game was marketed with ten animated 3D characters, five of which were brand new for the 2003 edition[^ref-4][^ref-5]
 - Players can obtain a $5,000 loan if they lose their initial $5,000 bankroll[^ref-6]
-- Blackjack and Video Poker could be played on Palm OS and Windows CE handhelds[^ref-4][^ref-8]
+- Blackjack and Video Poker could be played on Palm OS and Windows CE handhelds[^ref-4][^ref-23]
 - Two UK Amazon customers wrote of buying replacement discs, one after wearing out the original[^ref-4]
 
 ## Voice Cast
@@ -172,7 +172,7 @@ The game's own marketing called the Hoyle line "the best-selling casino games co
 
 ### Collections
 
-Hoyle Casino 2003 was available as a standalone product on CD-ROM[^ref-1][^ref-4]. The game was sold through retailers including Best Buy[^ref-7] and Amazon[^ref-4], and used copies were still offered through Amazon UK and Amazon.com sellers as of November 2026[^ref-4][^ref-24].
+Hoyle Casino 2003 was available as a standalone product on CD-ROM[^ref-1][^ref-4]. The game was sold through retailers including Best Buy[^ref-7] and Amazon[^ref-4], and used copies have been offered through Amazon UK and Amazon.com sellers[^ref-4][^ref-24].
 
 ### Fan Projects
 
@@ -262,7 +262,7 @@ Customer reviews written more than a decade after release show players still usi
 [^ref-6]: [Kickstart News – Hoyle Casino 2003 Review](https://web.archive.org/web/20250428192559/http://www.kickstartnews.com/reviews/games/hoyle_casino2003.html) – system requirements, MSRP, starting money, games list, educational features
 [^ref-7]: [Best Buy – Hoyle Casino 2003](https://www.bestbuy.com/site/hoyle-casino-2003-mac-windows-handheld/4752583.p?skuId=4752583) – platform availability including handheld
 [^ref-8]: [ESRB – Hoyle Casino Games 2003](https://www.esrb.org/ratings/7947/hoyle-casino-games-2003/) – rating, content descriptors, platform list
-[^ref-9]: [GameSpot – Hoyle Casino Review](https://www.gamespot.com/reviews/hoyle-casino-review/1900-2895821/) – critical review (published October 2002, per the page metadata), technical limitations, resolution, online features
+[^ref-9]: [GameSpot – Hoyle Casino Review](https://www.gamespot.com/reviews/hoyle-casino-review/1900-2895821/) – critical review, technical limitations, resolution, online features
 [^ref-13]: [Metacritic – Hoyle Casino 2003](https://www.metacritic.com/game/hoyle-casino-2003/) – release date, developer, publisher
 [^ref-15]: [Macintosh Repository – Hoyle Casino 2003](https://www.macintoshrepository.org/19794-hoyle-casino-2003) – Mac release year, file specifications, archive data
 [^ref-18]: [MobyGames – Hoyle Casino Reviews](https://www.mobygames.com/game/245729/hoyle-casino/reviews/) – platform confirmation
@@ -275,3 +275,4 @@ Customer reviews written more than a decade after release show players still usi
 [^ref-28]: [Sierra Entertainment – Hoyle Characters (Wayback 2003-02-16)](https://web.archive.org/web/20030216213610/http://www.hoylegames.com/characters.html) – ten 3-D animated casino opponents, 8,500 phrases
 [^ref-29]: [Sierra Entertainment – Hoyle Facemaker (Wayback 2003-02-16)](https://web.archive.org/web/20030216213610/http://www.hoylegames.com/facemaker.html) – character customisation feature
 [^ref-30]: [Sierra Entertainment – Hoyle Catalog (Wayback 2003-02-16)](https://web.archive.org/web/20030216213610/http://www.hoylegames.com/hoylecatalog.html) – 14 Vegas-style games with hundreds of variations
+[^ref-31]: [Sierra Chest – Hoyle Casino 6 (2001)](https://www.sierrachest.com/index.php?a=games&id=810) – the preceding edition; first release 2001-09-25, IBM PC and Macintosh
