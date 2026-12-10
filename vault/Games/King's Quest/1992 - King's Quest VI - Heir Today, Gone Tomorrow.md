@@ -10,7 +10,7 @@ series: King's Quest
 engine: SCI1.1
 protagonist: Prince Alexander
 sierra_lineage: Core Sierra
-last_updated: '2026-11-13'
+last_updated: '2026-12-10'
 composer: [Christopher G. Braymen]
 description: 'King''s Quest VI: Heir Today, Gone Tomorrow is widely regarded as the
   finest entry in Sierra''s flagship adventure series, representing a remarkable leap
@@ -19,13 +19,13 @@ tags: [1990s, adventure, jane-jensen, king-s-quest, roberta-williams, sci, sierr
 ---
 # King's Quest VI: Heir Today, Gone Tomorrow
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
 King's Quest VI: Heir Today, Gone Tomorrow is widely regarded as the finest entry in Sierra's flagship adventure series, representing a remarkable leap forward in storytelling, puzzle design, and production values[^ref-1][^ref-2].
 
-Released on October 13, 1992,[^ref-42] the game marked a pivotal collaboration between series creator Roberta Williams and newcomer Jane Jensen, whose partnership would reshape Sierra's approach to adventure game design[^ref-3].
+Released on October 13, 1992,[^ref-42] the game marked a pivotal collaboration between series creator Roberta Williams and newcomer Jane Jensen, a collaboration in which Williams said she "wanted to train Jane" as a designer[^ref-7].
 
 Prince Alexander journeys to the Land of the Green Isles to rescue Princess Cassima from the schemes of the sinister Vizier Abdul Alhazred, exploring five distinct islands drawn from fairy tale and mythological traditions[^ref-4].
 
@@ -101,8 +101,9 @@ Hardcore Gaming 101 called it "a remarkable improvement in almost every possible
 George Starostin's 2021 retrospective described it as "one of the best designed digital fairy tales ever told—probably the very best one in the family-friendly category" that achieved "a level of depth and complexity that put it at least on the Princess Bride level of entertainment"[^ref-12]. He particularly praised the Land of the Dead sequence as "the single most emotionally heavy moment in King's Quest history—perhaps the only time in its history when the game taking itself seriously managed to have me impressed rather than amused"[^ref-12].
 
 **Aggregate Scores:**
-- GameRankings: 88.75% (4 reviews)[^ref-4][^ref-59]
-- MobyGames: 8.1 MobyScore, 83% critics (30 ratings)[^ref-20]
+- GameRankings: 88.75% (4 reviews)[^ref-59]
+- MobyGames: 83% critics (31 reviews); 8.1 MobyScore (170 players)[^ref-20]
+- Power Play (Issue 02/1993): #2 Best Presentation in 1992[^ref-20]
 
 **Other Ratings:**
 - Adventure Gamers: 4.5/5 (Excellent)[^ref-1]
@@ -127,7 +128,7 @@ The design process began at Williams' home. Jensen recalled: "We sat down at her
 
 The collaboration proved challenging but formative. Jensen reflected: "It wasn't always easy at the time. She knew exactly what she wanted and I needed to bow to her sensibility of what King's Quest was and wasn't. She really understood her audience. My natural inclinations were to go a bit edgier and more adult, but she kept me in line. I learned a tremendous amount from her. It was one of the most important and beneficial training grounds I ever could have had and I respect her enormously"[^ref-17].
 
-Jensen wrote over 6,000 messages for the game—reportedly four times the script size of King's Quest V[^ref-4][^ref-9][^ref-41]. She also authored the Guidebook to the Land of the Green Isles, the game's copy protection manual written in-universe as the travel journal of explorer Derek Karlavaegen[^ref-13]. The character name was suggested by Peter Spear, author of The King's Quest Companion, to cement connections with his book series; Jensen's original character was named "John the Wanderer"[^ref-13].
+Jensen wrote over 6,000 messages for the game—reportedly four times the script size of King's Quest V[^ref-9][^ref-41]. She also authored the Guidebook to the Land of the Green Isles, the game's copy protection manual written in-universe as the travel journal of explorer Derek Karlavaegen[^ref-13]. The character name was suggested by Peter Spear, author of The King's Quest Companion, to cement connections with his book series; Jensen's original character was named "John the Wanderer"[^ref-13].
 
 **Development Credits:**[^ref-3][^ref-20][^ref-41]
 - **Executive Designer:** Roberta Williams
@@ -140,8 +141,10 @@ Jensen wrote over 6,000 messages for the game—reportedly four times the script
 - **Senior Artists:** Michael Hutchison, John Shroades
 - **Artists:** Russell Truelove, Deanna Yhalkee, Darlou Gams, Tim Loucks, Rick Morgan, Jennifer Shontz, Cindy Walker, Karin A. Young
 - **Composer:** [[Chris Braymen|Christopher G. Braymen]]
+- **Cinematography:** Rod Fung, Robert Ballew[^ref-20]
+- **Animators:** Albert Co, Stanley Liu[^ref-20]
 - **Additional Music:** Dan Kehler, [[Mark Seibert]], Richard Spurgeon
-- **Quality Assurance Lead:** Robin Bradley
+- **Quality Assurance:** Robin Bradley
 - **Additional QA:** Mike Brosius, John Ratcliffe
 - **Technical Support:** Rob Koeppel
 
@@ -149,7 +152,7 @@ The opening movie was created by Kronos Digital Entertainment, led by Stanley Li
 
 ### Technical Achievements
 
-King's Quest VI was Sierra's first adventure game to feature lip-syncing technology[^ref-62], acquired through Sierra's July 1992 purchase of [[Bright Star Technology]] for $1 million[^ref-7]. The technology came from Bright Star founder Elon Gasper, whom [[Ken Williams]] described as "a genius ex-college professor specializing in linguistics"[^ref-46]. This enabled character portraits to synchronize with voice acting, though only the CD-ROM version featured full voice acting throughout.
+King's Quest VI was Sierra's first adventure game to feature lip-syncing technology (per MobyGames)[^ref-62], acquired through Sierra's July 1992 purchase of [[Bright Star Technology]] for $1 million[^ref-7]. The technology came from Bright Star founder Elon Gasper, whom [[Ken Williams]] described as "a genius ex-college professor specializing in linguistics"[^ref-46]. This enabled character portraits to synchronize with voice acting, though only the CD-ROM version featured full voice acting throughout.
 
 The game employed video-captured actors for realistic character animation, with over 2,000 character actions recorded via motion capture[^ref-3][^ref-4]. Technical advances included "scaling" technology allowing characters to change size based on screen position for correct perspective, and "pather" technology enabling intelligent obstacle avoidance[^ref-3].
 
@@ -185,7 +188,7 @@ George Starostin noted the significance of the cast: "The first ever appearance 
 
 The love theme "Girl in the Tower" became an unusual case study in video game marketing. Composed by Mark Seibert with lyrics by Jane Jensen[^ref-29] and performed by Bob Bergthold and Debbie Seibert, the ballad elaborates on Seibert's "Princess Cassima's Theme" from King's Quest V[^ref-48].
 
-[[Ken Williams]] envisioned the song becoming a radio hit comparable to popular movie tie-in ballads of the era[^ref-7]. Sierra sent promotional CD singles to radio stations nationwide and included an 8-page pamphlet in every game box with phone numbers for major radio stations, urging customers to call and request the song[^ref-7].
+[[Ken Williams]] envisioned the song becoming a radio hit comparable to popular movie tie-in ballads of the era[^ref-7]. Sierra sent promotional CD singles to radio stations nationwide and included an 8-page pamphlet in every game box with phone numbers for major radio stations, urging customers to call and request the song[^ref-7]. Per the launch press release, each of 1,000 listed radio stations received a copy, making it "the first computer-game song to be played on the radio"[^ref-42]; a limited-edition lithograph run of 450 was to be autographed by Williams[^ref-42].
 
 The campaign backfired spectacularly. Jimmy Maher recounts that many program directors called Ken to complain and "sometimes issued vague legal threats regarding obscure Federal Communications Commission laws"; Ken finally "agreed to pull the pamphlet from future King's Quest VI boxes"[^ref-7]. Ken Williams later defended the effort: "In my opinion, the radio stations were the criminals for ignoring their customers, something I believe no business should ever do. Oh, well... the song was great"[^ref-7].
 
@@ -216,7 +219,9 @@ George Starostin was less charitable, calling it a "horrendous power ballad"[^re
 | CD-ROM | 1993 | DOS/Windows | Full voice acting, extended intro[^ref-4][^ref-40] |
 | 1.034 (Windows CD) | September 11, 1994 | Windows 3.x | Windows CD version[^ref-8] |
 | Amiga | 1994 | Amiga | Revolution Software port using Virtual Theatre engine[^ref-15][^ref-32][^ref-47] |
-| Macintosh | 1993 | Mac | Mac port; engine attribution varies between sources[^ref-20] |
+| Macintosh | April 1993 | Mac | Mac port (MobyGames)[^ref-20] |
+
+**Release dates:** Sources disagree. SCI Wiki gives September 27, 1992 for the first DOS floppy version[^ref-8], Behind the Voice Actors lists a North American release of September 30, 1992[^ref-27], and Wikipedia gives October 13, 1992 for MS-DOS and Macintosh[^ref-4]. MobyGames dates the US Macintosh release to April 1993[^ref-20]. For the Amiga, Wikipedia gives December 1993[^ref-4] while MobyGames gives 1994[^ref-20]. Amiga Computing, Amiga Joker and Amiga Power describe ten disks, while CU Amiga's data panel lists eight[^ref-15].
 
 **SCI Interpreter Versions:**[^ref-8]
 
@@ -244,7 +249,7 @@ Critics attribute much of the game's quality to Jensen's involvement. TV Tropes 
 
 ### Commercial Performance
 
-King's Quest VI became Sierra's biggest success of 1992. According to [[Ken Williams]], it sold around 400,000 copies in its first week[^ref-4][^ref-44], and it topped sales charts for DOS games upon release, still holding the number one position in December 1992[^ref-4]. Jimmy Maher calls it "by far the hottest game in the industry that Christmas"[^ref-7]. It was the first computer game certified gold (100,000 units) by the Software Publishers Association before shipping, based on pre-orders alone[^ref-7]. Estimates of its total sales vary widely, but Maher judges it "seems likely that it sold 300,000 copies in all at a minimum, and quite possibly as many as 500,000 copies"[^ref-7].
+King's Quest VI was the best-selling computer game from October 1992 through February 1993, according to PC Research[^ref-4]. According to [[Ken Williams]], it sold around 400,000 copies in its first week[^ref-4][^ref-44], and it topped sales charts for DOS games upon release, still holding the number one position in December 1992[^ref-4]. Jimmy Maher calls it "by far the hottest game in the industry that Christmas"[^ref-7]. It was the first computer game certified gold (100,000 units) by the Software Publishers Association before shipping, based on pre-orders alone[^ref-7]. Estimates of its total sales vary widely, but Maher judges it "seems likely that it sold 300,000 copies in all at a minimum, and quite possibly as many as 500,000 copies"[^ref-7].
 
 Sierra duplicated a million and a half disks in the two weeks before the October 13, 1992 launch, which came with an unprecedented number of pre-orders[^ref-42]. The CD-ROM version was in the top ten best-selling CD-ROM games from September 1993 through February 1994 and the third-highest of all of 1993[^ref-4]. In 2000 GameSpot, citing PC Data, said the series averaged 300,000–400,000 US copies per game from King's Quest IV onward[^ref-61].
 
@@ -278,7 +283,7 @@ The "best" ending requires sending the ring via Sing-Sing the nightingale, befri
 - Cheese hook (King's Quest V)
 - A grave-digging shovel (King's Quest IV)
 - Bridge repair kit (King's Quest II)
-- Stair traction pads (various AGI-era games)
+- Stair traction pads (multiple previous King's Quest games)
 - Owl Courage Potion, a nod to Cedric the owl in King's Quest V
 - Gnome-be-gone (King's Quest I)
 - Miniature carpet cleaner for castles in a bottle (King's Quest V)
@@ -363,7 +368,7 @@ This game has been included in[^ref-20][^ref-21]:
 [^ref-1]: [Adventure Gamers – King's Quest VI Review (Emily Morganti, 2008)](https://web.archive.org/web/20130901003811/http://www.adventuregamers.com/articles/view/18166/page2) – 4.5/5 rating, "one of the best games Sierra gave us" verdict
 [^ref-2]: [TV Tropes – King's Quest VI](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/KingsQuestVIHeirTodayGoneTomorrow) – Jane Jensen credit for quality, darker tone, character name origins, pawn shop items incl. "owl courage potion", Whole-Costume Reference (Kevin Costner's Robin Hood: Prince of Thieves wardrobe)
 [^ref-3]: [InterAction Magazine Fall 1992 – The Quest for King's Quest VI](https://mocagh.org/sierra/interaction-fall92.pdf) – 14 months development, video-captured actors, Jane Jensen first adventure was KQ4, Lindsley "100% medal" quote
-[^ref-4]: [Wikipedia – King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) – 400K first-week sales, DOS chart position, GameRankings 88.75%, 6,000 messages
+[^ref-4]: [Wikipedia – King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) – 400K first-week sales, DOS chart position, best-selling computer game Oct 1992 to Feb 1993, release dates
 [^ref-5]: [Dragon Magazine #192 (April 1993), pp. 57–58 – King's Quest VI Review](https://web.archive.org/web/20150319223820/http://annarchive.com/files/Drmg192.pdf) – "Best KQ game yet," 15MB hard drive, "astounding" intro, Monkey Island comparisons
 [^ref-7]: [The Digital Antiquarian – The Mortgaging of Sierra On-Line](https://www.filfre.net/2019/07/the-mortgaging-of-sierra-online/) – Jimmy Maher article: $1M+ budget, Girl in the Tower radio fiasco, Bright Star acquisition, opening movie specs, Ken Williams quotes
 [^ref-8]: [SCI Wiki – King's Quest VI](https://sciwiki.sierrahelp.com/index.php/King%27s_Quest_VI:_Heir_Today,_Gone_Tomorrow) – SCI1.1 engine, version numbers, interpreter details
@@ -377,10 +382,10 @@ This game has been included in[^ref-20][^ref-21]:
 [^ref-17]: [The Inventory – Jane Jensen Interview 2003](https://gkpages.altervista.org/Interviews/JJ_2003_TheInventory_2.html) – Cliffs of Logic credit, "huge pad of paper" design method, collaboration dynamics, Roberta as mentor, career impact
 [^ref-18]: [Adventure Classic Gaming – King's Quest VI Walkthrough](https://www.adventureclassicgaming.com/index.php/site/cheats/592/) – Three spells: Make Rain, Charming a Creature of the Night, Magic Paint
 [^ref-19]: [PC Gamer – Every Sierra Graphical Adventure Game, Ranked (Alexis Ong, 2020)](https://www.pcgamer.com/best-sierra-adventure-games/2/) – KQ6 ranked #3 of 63 Sierra adventures, highest KQ game
-[^ref-20]: [MobyGames – King's Quest VI](https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/) – 8.1 MobyScore, 83% critics (30 ratings), credits, platforms, release dates
+[^ref-20]: [MobyGames – King's Quest VI](https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/) – 8.1 MobyScore (170 players), 83% critics (31 reviews), credits, platforms, release dates
 [^ref-21]: [GOG.com – King's Quest 4+5+6](https://www.gog.com/en/game/kings_quest_4_5_6) – 4.6/5 rating, ScummVM-powered, user reviews
 [^ref-23]: [My Abandonware – King's Quest VI](https://www.myabandonware.com/game/king-s-quest-vi-heir-today-gone-tomorrow-220) – 4.5/5 (140 votes)
-[^ref-27]: [Behind the Voice Actors – King's Quest VI](https://www.behindthevoiceactors.com/video-games/Kings-Quest-6/) – Stuart Rosen voice director, cast list (does not list the narrator, Bill Ratner; checked 2026-10-16)
+[^ref-27]: [Behind the Voice Actors – King's Quest VI](https://www.behindthevoiceactors.com/video-games/Kings-Quest-6/) – Stuart Rosen voice director, cast list (does not list the narrator, Bill Ratner)
 [^ref-29]: [Discogs – Girl in the Tower Promo CD](https://www.discogs.com/release/14528268) – Jane Jensen lyrics, Mark Seibert composer, Jeff Hill co-producer
 [^ref-30]: [Discogs – An Ode to the Isles Vinyl](https://www.discogs.com/release/31112489) – 2024 Two Guys Records release, Troels Pleimert drums, Error 47 cover, promo CD market values
 [^ref-31]: [Space Quest Historian – KQ6 EP](https://spacequesthistorian.bandcamp.com/album/kings-quest-vi-a-fair-and-balanced-ep) – Chris Braymen verified composer credits, Mark Seibert "Alex Pining" theme
