@@ -10,7 +10,7 @@ series: Hoyle Board Games
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Board Games 2001 is a sixteen-game
   board game compilation for Windows and Macintosh, developed and published by Sierra
   On-Line and released in 2000.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle-board-games, sierra]
 ---
 # Hoyle Board Games 2001
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -55,7 +55,7 @@ The game features Sierra's patented "facemaker" character creation system, which
 
 #### Included Games
 
-Hoyle Board Games 2001 contains 16 games, as counted by IGN, MobyGames, Macworld and GameSpot[^ref-6][^ref-1][^ref-3][^ref-5]. MobyGames lists them as follows, with its notes on the real-world games they resemble[^ref-1]:
+Hoyle Board Games 2001 contains 16 games, as counted by IGN, Macworld and GameSpot[^ref-6][^ref-3][^ref-5]. MobyGames lists them as follows, adding two Mahjong sub-games that no period source for this edition names (Sierra's own pages first name Gravity Tiles for the 2003 edition[^ref-23]), with its notes on the real-world games they resemble[^ref-1]:
 
 - **Backgammon**
 - **Battling Ships**
@@ -97,7 +97,7 @@ Macworld pointed players to the manual for the rules: "Don't know the rules to R
 
 ### Contemporary Reviews
 
-MobyGames lists an 85% critic average from two reviews[^ref-1]. GameSpot's Tim Soete gave the game a score of 7 out of 10 (Good) in his December 14, 2000 review, praising the collection while noting its limited appeal to existing Hoyle fans[^ref-5]. Soete wrote that "the games have the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5].
+MobyGames lists an 83% critic average from three reviews: Tech with Kids 100%, GamePen 80% and GameSpot 70%[^ref-1][^ref-11]. GameSpot's Tim Soete gave the game a score of 7 out of 10 (Good) in his December 14, 2000 review, praising the collection while noting its limited appeal to existing Hoyle fans[^ref-5]. Soete wrote that "the games have the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5].
 
 The review noted that "board game fans will appreciate the graphics and easy interface found in Hoyle Board Games, though some of the opponents' chatter may be a bit off-putting"[^ref-5]. However, Soete concluded that "the only real drawback is that if you're not new to the Hoyle Board Game series, you may not find much reason to upgrade to this version"[^ref-5].
 
@@ -110,9 +110,9 @@ GameSpot's Gord Goble reviewed a later edition (the one following Hoyle Board Ga
 ### Modern Assessment
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 85% (2 reviews)[^ref-1]
+- **MobyGames Critics:** 83% (3 reviews)[^ref-1][^ref-11]
 - **MobyGames Players:** 4.2 out of 5 (1 rating)[^ref-11]
-- **My Abandonware Users:** about 4.3 out of 5 (130 votes)[^ref-12]
+- **My Abandonware Users:** about 4.3 out of 5[^ref-12]
 - **GameFAQs Users:** Good (6 ratings)[^ref-13]
 
 ## Development
@@ -167,6 +167,7 @@ However, some users have reported that the game runs well on Windows 10[^ref-12]
 |------|----------|-------|
 | August 25, 2000 | Windows | Initial release date listed by IGN[^ref-6] |
 | 2000 | Macintosh | Mac release[^ref-1] |
+| November 3, 2000 | Windows | European release date listed by GameFAQs[^ref-13] |
 | November 14, 2000 | Windows | Release date listed by GameFAQs and Metacritic[^ref-13][^ref-17] |
 
 No source we could verify gives a version number for any release.
@@ -274,7 +275,7 @@ Reviewing a later edition in 2002, GameSpot's Gord Goble observed that Hoyle Boa
 [^ref-9]: [MobyGames – Hoyle Card Games](https://www.mobygames.com/game/72768/hoyle-card-games/) – cross-product avatar compatibility
 [^ref-10]: [GameSpot Review by Gord Goble (October 2002)](https://www.gamespot.com/reviews/hoyle-board-games-review/1900-2895435/) – review of the later (2003) edition; score 7.5/10, comparison with 2001/2002 editions, PDA versions
 [^ref-11]: [MobyGames – Reviews](https://www.mobygames.com/game/31043/hoyle-board-games-2001/reviews/) – aggregate ratings
-[^ref-12]: [My Abandonware – Hoyle Board Games 2001](https://www.myabandonware.com/game/hoyle-board-games-2001-dk0) – user ratings (4.31/5 from 130 votes as of October 28, 2026), technical issues, compatibility notes
+[^ref-12]: [My Abandonware – Hoyle Board Games 2001](https://www.myabandonware.com/game/hoyle-board-games-2001-dk0) – user ratings (about 4.3/5), technical issues, compatibility notes
 [^ref-13]: [GameFAQs – Hoyle Board Games 2001](https://gamefaqs.gamespot.com/pc/451212-hoyle-board-games-2001) – release date, user ratings, game list
 [^ref-14]: [MobyGames – Hoyle Board Games 1998](https://www.mobygames.com/game/977/hoyle-board-games/) – previous edition; design credits
 [^ref-16]: [GameFAQs – Hoyle Board Games 2005](https://gamefaqs.gamespot.com/pc/929441-hoyle-board-games-2005) – later edition publisher info
