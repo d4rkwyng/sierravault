@@ -10,14 +10,14 @@ series: Hoyle
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Crosswords is a 2000 Windows/Macintosh crossword puzzle game from Sierra
   On-Line's Hoyle line, offering 500 puzzles across five skill levels.
 tags: [2000s, hoyle, puzzle, sierra]
 ---
 # Hoyle Crosswords
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -46,7 +46,7 @@ The Hoyle series takes its name from Edmond Hoyle, the 18th-century playing card
 
 ### Interface and Controls
 
-The play screen shows the board alongside a scrollable list of Across and Down clues; players can type a single letter or a whole word, and erase entries on the board[^ref-1]. If stumped, the game offers hints, single letters, or even the whole word, and can reveal the entire puzzle[^ref-3][^ref-20]. Buttons at the bottom of the screen check entries and call up these hints[^ref-20][^ref-21]. The onscreen Webster's New World College Dictionary is available for help with definitions[^ref-1][^ref-3].
+The play screen shows the board alongside a scrollable list of Across and Down clues; players can type a single letter or a whole word, and erase entries on the board[^ref-1]. If stumped, the game offers hints, single letters, or even the whole word[^ref-3][^ref-20], and can reveal the entire puzzle[^ref-21]. Buttons at the bottom of the screen check entries and call up these hints[^ref-20][^ref-21]. The onscreen Webster's New World College Dictionary is available for help with definitions[^ref-1][^ref-3].
 
 ### Structure and Progression
 
@@ -60,11 +60,11 @@ Besides solo play, Hoyle Crosswords supports a head-to-head contest against a fr
 
 ### Contemporary Reviews
 
-MobyGames records two critic scores for the Windows version: 70% from All Game Guide and 65% from Game Over Online[^ref-19]. AllGame's Lisa Karen Savignano rated it "Very Good" and concluded: "If you enjoy crossword puzzles, only enjoy them occasionally or simply want to test your knowledge against other crossword players, Hoyle Crosswords is worth a look"[^ref-21]. Game Over Online's Elliott Blitzer gave it 65% in April 2000, finding the presentation "rather bland" and concluding: "Bottom line, it's a crossword puzzle, nothing more, nothing less"[^ref-20]. In Poland, Secret Service magazine (issue 80, 2000) gave it 5/10, praising the face generator and dictionary but warning that fluent English was required[^ref-23]. As of early 2026, Amazon's product page reproduced a review from Children's Software Revue that noted that the program "is easy to install and use and even runs without the CD," listed it as teaching reading and vocabulary for ages 9 and up, and concluded: "This would make a great gift for any crossword puzzle enthusiast"[^ref-3].
+MobyGames records two critic scores for the Windows version: 70% from All Game Guide and 65% from Game Over Online[^ref-19]. AllGame's Lisa Karen Savignano concluded: "If you enjoy crossword puzzles, only enjoy them occasionally or simply want to test your knowledge against other crossword players, Hoyle Crosswords is worth a look"[^ref-21]. Game Over Online's Elliott Blitzer gave it 65% in April 2000, finding the presentation "rather bland" and concluding: "Bottom line, it's a crossword puzzle, nothing more, nothing less"[^ref-20]. In Poland, Secret Service magazine (issue 80, 2000) gave it 5/10, praising the face generator and dictionary but warning that fluent English was required[^ref-23]. Amazon's product page has reproduced a review from Children's Software Revue that noted that the program "is easy to install and use and even runs without the CD," listed it as teaching reading and vocabulary for ages 9 and up, and concluded: "This would make a great gift for any crossword puzzle enthusiast"[^ref-3].
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| All Game Guide | 70% | "Very Good"; Windows version[^ref-19][^ref-21] |
+| All Game Guide | 70% | Windows version[^ref-19][^ref-21] |
 | Game Over Online | 65% | Reviewed April 4, 2000[^ref-19][^ref-20] |
 | Secret Service (Poland) | 5/10 | Issue 80, 2000[^ref-23] |
 | Children's Software Revue | n/a | Recommended as a gift for crossword enthusiasts; ages 9+[^ref-3] |
@@ -72,7 +72,7 @@ MobyGames records two critic scores for the Windows version: 70% from All Game G
 
 ### User Reception
 
-Amazon customer ratings average 3.3 out of 5 from seven ratings[^ref-3]. As of early 2026, the page carried an August 2000 customer review by Wendy Hansen that called it "Fun For Young And Old," adding: "It helps excercise [sic] the thinking processes, it's educational and, above all, it's fun"[^ref-3]. Later reviews from 2017 and 2020 on that page reported that the game would not run on Windows 7 or Windows 10 machines, while one reviewer said it had worked under Windows XP[^ref-3].
+Amazon customer ratings average 3.3 out of 5 from seven ratings[^ref-3]. The page has carried an August 2000 customer review by Wendy Hansen that called it "Fun For Young And Old," adding: "It helps excercise [sic] the thinking processes, it's educational and, above all, it's fun"[^ref-3]. Later reviews from 2017 and 2020 on that page reported that the game would not run on Windows 7 or Windows 10 machines, while one reviewer said it had worked under Windows XP[^ref-3].
 
 ### Modern Assessment
 
@@ -88,7 +88,7 @@ The crossword title sat alongside Sierra's other Hoyle word products; GameFAQs l
 
 ### Production
 
-MobyGames credits Sierra On-Line, Inc. as both developer and publisher of the Windows and Macintosh releases, but records no individual credits for the game[^ref-1]. AllGame lists the publisher label as Sierra Attractions and the package contents as an 8-page installation manual and a registration card[^ref-22]. AllGame's overview carries one credit, "Extra Credits by Michael L. House," and states that the crossword puzzles used in the game are copyrighted by Penny Press, Inc.[^ref-22] The disc also included five demos of other Sierra games and a trial copy of AT&T's WorldNet service[^ref-22].
+MobyGames credits Sierra On-Line, Inc. as both developer and publisher of the Windows and Macintosh releases, but records no individual credits for the game[^ref-1]. AllGame lists the publisher label as Sierra Attractions and the package contents as an 8-page installation manual and a registration card[^ref-22]. An "Extra Credits" note on AllGame's overview states that the crossword puzzles used in the game are copyrighted by Penny Press, Inc.[^ref-22] The disc also included five demos of other Sierra games and a trial copy of AT&T's WorldNet service[^ref-22].
 
 In August 2001, the year after the game's release, Sierra, by then a subsidiary of Vivendi Universal Publishing, announced a reorganization under which its Bellevue studio would handle the Tribes, SWAT and Hoyle franchises[^ref-8]. Sierra president Michael Ryder said at the time: "This reorganization creates a more efficient operating model"[^ref-8].
 
@@ -109,7 +109,7 @@ In August 2001, the year after the game's release, Sierra, by then a subsidiary 
 
 ### Commercial Impact
 
-No sales figures for Hoyle Crosswords have been found. In mid-2001 Gateway's PC catalog offered it as one of six titles in a "Hoyle Games" software bundle priced at $99, describing it as "Challenges for both the beginner and intermediate puzzler"[^ref-24]. As of early 2026, Amazon's listing marked the product as discontinued by the manufacturer[^ref-3]; the listing now offers used copies, rated "Everyone" with Vivendi Universal as manufacturer[^ref-3].
+No sales figures for Hoyle Crosswords have been found. In mid-2001 Gateway's PC catalog offered it as one of six titles in a "Hoyle Games" software bundle priced at $99 with a system purchase, describing it as "Challenges for both the beginner and intermediate puzzler"[^ref-24]. Amazon's listing has marked the product as discontinued by the manufacturer[^ref-3]; the listing now offers used copies, rated "Everyone" with Vivendi Universal as manufacturer[^ref-3].
 
 ### Series Context
 
@@ -118,8 +118,8 @@ Sierra published the Hoyle series through 2003, after which Encore took over pub
 ## Downloads
 
 **Purchase / Digital Stores**
-- No digital re-release identified; the retail CD-ROM was listed as discontinued by the manufacturer as of early 2026[^ref-3]
-- Physical copies available through secondary markets; Amazon listed a used disc-only copy in November 2026[^ref-3]
+- No digital re-release identified; Amazon lists the retail CD-ROM as discontinued by the manufacturer[^ref-3]
+- Physical copies available through secondary markets; Amazon lists a used disc-only copy[^ref-3]
 
 ## See Also
 
@@ -181,9 +181,9 @@ Sierra published the Hoyle series through 2003, after which Encore took over pub
 
 [^ref-2]: [Academic Kids – Sierra Entertainment](https://academickids.com/encyclopedia/index.php/Sierra_Entertainment) – 1998 reorganization; Sierra Attractions to develop series such as Hoyle
 
-[^ref-3]: [Amazon – Hoyle Crosswords PC/Mac](https://www.amazon.com/Hoyle-Crosswords-PC-Mac/dp/B00004RJXL) – Product description, Children's Software Revue review and customer reviews (as of early 2026), model 71016, first available March 24, 2000, rated Everyone, manufacturer Vivendi Universal, used copy listed November 2026
+[^ref-3]: [Amazon – Hoyle Crosswords PC/Mac](https://www.amazon.com/Hoyle-Crosswords-PC-Mac/dp/B00004RJXL) – Product description, Children's Software Revue review and customer reviews, model 71016, first available March 24, 2000, rated Everyone, manufacturer Vivendi Universal, used disc-only copy
 
-[^ref-4]: [GameSpot – Sierra Plans for the Future](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) – Sierra Attractions brand for family and board-style games, Hoyle license
+[^ref-4]: [GameSpot – Sierra Plans for the Future](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) – Sierra Attractions brand for family and board-style games, Hoyle license; GameSpot's page is dated April 28, 2000, but the article describes Sierra's 1998 plans
 
 [^ref-6]: [MobyGames – Hoyle Official Book of Games: Volume 1](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/) – First Hoyle title, 1989
 
@@ -207,13 +207,13 @@ Sierra published the Hoyle series through 2003, after which Encore took over pub
 
 [^ref-20]: [Game Over Online – Hoyle Crosswords review](http://web.archive.org/web/20111123002452/http://www.game-over.com/reviews/pc/Hoyle_Crosswords.html) – Elliott Blitzer, April 4, 2000; 65%; 500 puzzles in calendar format, hints, five levels, two-player modes, Face Maker, Pentium 133 / 32 MB / 4x CD-ROM requirements
 
-[^ref-21]: [AllGame – Hoyle Crosswords review](http://web.archive.org/web/20141115200852/http://www.allgame.com/game.php?id=24729&tab=review) – Lisa Karen Savignano review, "Very Good" rating, interface and hint buttons
+[^ref-21]: [AllGame – Hoyle Crosswords review](http://web.archive.org/web/20141115200852/http://www.allgame.com/game.php?id=24729&tab=review) – Lisa Karen Savignano review, interface and hint buttons (solve a letter, a word or the entire puzzle)
 
-[^ref-22]: [AllGame – Hoyle Crosswords overview](http://web.archive.org/web/20141114192606/http://www.allgame.com/game.php?id=24729) – Synopsis: over 500 puzzles, three difficulty categories, WON.net play, Facemaker; publisher Sierra Attractions; package contents; Extra Credits by Michael L. House; puzzles copyrighted by Penny Press, Inc.; five demos and AT&T WorldNet trial
+[^ref-22]: [AllGame – Hoyle Crosswords overview](http://web.archive.org/web/20141114192606/http://www.allgame.com/game.php?id=24729) – Synopsis: over 500 puzzles, three difficulty categories, WON.net play, Facemaker; publisher Sierra Attractions; package contents; "Extra Credits" note: puzzles copyrighted by Penny Press, Inc.; five demos and AT&T WorldNet trial
 
-[^ref-23]: [Secret Service no. 80 (2000), Hoyle Crosswords review](https://archive.org/details/secretservice85200012/Secret%20Service%20-%2080%20%5B2000%5D%20%2806%29/page/n83/mode/1up) – Polish magazine scan (scan leaf 84); face editor, music choice, dictionary, hints; 5/10
+[^ref-23]: [Secret Service no. 80 (2000), Hoyle Crosswords review](https://archive.org/details/secretservice85200012/Secret%20Service%20-%2080%20%5B2000%5D%20%2806%29/page/n83/mode/1up) – Polish magazine scan; face editor, music choice, dictionary, hints; 5/10
 
-[^ref-24]: [Gateway Guide, July 2001](https://archive.org/details/gateway-guide-2001-07) – Gateway PC catalog; "Hoyle Games" bundle including Hoyle Crosswords, all for $99
+[^ref-24]: [Gateway Guide, July 2001](https://archive.org/details/gateway-guide-2001-07) – Gateway PC catalog; "Hoyle Games" bundle including Hoyle Crosswords, all for $99, offered at time of system purchase only
 
 [^ref-25]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – 1998 split into five sub-brands; Sierra Attractions "for casual games such as poker", composed of Berkeley Systems; label 1998–2001
 
