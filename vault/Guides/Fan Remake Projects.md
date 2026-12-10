@@ -1,11 +1,11 @@
 ---
 title: "Fan Remake Projects"
 type: guide
-last_updated: '2026-11-13'
+last_updated: '2026-12-10'
 ---
 # Fan Remake Projects
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 When Sierra Entertainment stopped making classic adventure games, the fan community stepped in. These dedicated groups have spent decades creating faithful VGA remakes, enhanced editions, and spiritual successors to Sierra's beloved franchises; the fan remakes themselves are free downloads.
 
@@ -15,7 +15,7 @@ When Sierra Entertainment stopped making classic adventure games, the fan commun
 
 The Sierra fan remake community emerged in the early 2000s, when AGD Interactive (founded 2001) began releasing VGA remakes of Sierra's early games.[^ref-2] Infamous Adventures' King's Quest III remake (2006) followed the same model, with a point-and-click interface and updated VGA graphics, and later received a voice pack.[^ref-17]
 
-Several of the best-known remakes were built with **Adventure Game Studio (AGS)**, including AGDI's King's Quest II and the games of Infamous Adventures, an engine used by teams working in the classic Sierra and LucasArts adventure style.[^ref-3][^ref-17]
+Several of the best-known remakes were built with **Adventure Game Studio (AGS)**, an engine used by teams working in the classic Sierra and LucasArts adventure style, including AGDI's King's Quest II and the games of Infamous Adventures.[^ref-3][^ref-17]
 
 ---
 
@@ -25,7 +25,7 @@ Several of the best-known remakes were built with **Adventure Game Studio (AGS)*
 
 **Founded:** 2001 (originally as Tierra Entertainment)
 **Website:** [agdinteractive.com](https://www.agdinteractive.com/)
-**Status:** The newest news item on the AGDI site, as read on November 11, 2026, is dated January 30, 2019, announcing the release of Mage's Initiation: Reign of the Elements[^ref-1]
+**Status:** The newest news item on the AGDI site is dated January 30, 2019, announcing the release of Mage's Initiation: Reign of the Elements[^ref-1]
 
 [[AGD Interactive|AGD Interactive]] is known for its King's Quest and Quest for Glory remakes. The company was founded by Britney K. Brimhall and Christopher T. Warren.[^ref-2][^ref-13]
 
@@ -108,7 +108,7 @@ Originally created "King's Quest IX: Every Cloak Has a Silver Lining" as an unof
 - Granted a fan license on November 29, 2005, on condition that "King's Quest" be removed from the title[^ref-16]
 - Episode 1 released July 10, 2010; Episode 4 on November 6, 2011[^ref-16]
 - Episodes 1–4 are free; Phoenix's store lists the combined four-episode installer at $0.00[^ref-49]
-- Episode 5 was announced for 2017 but never released[^ref-16]
+- Episode 5 was announced for 2017; no release has followed, and Wikipedia describes it as possibly abandoned[^ref-16]
 - The last progress report on Phoenix's site is dated January 31, 2019 (by Katie Hallahan: "No, this isn't a release date announcement. It's a progress report!")[^ref-48]
 
 ---
@@ -196,7 +196,7 @@ Many original Sierra designers have created spiritual successors, many through c
 
 [[Al Lowe]], creator of Leisure Suit Larry:
 
-- [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry - Reloaded]] — Status: Released June 27, 2013,[^ref-46] Platform: GOG,[^ref-47] Android and iOS[^ref-46] (not currently sold on Steam: no Steam listing found on November 11, 2026)
+- [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry - Reloaded]] — Status: Released June 27, 2013,[^ref-46] Platform: GOG,[^ref-47] Android and iOS[^ref-46] (no Steam listing)
 
 ---
 
@@ -275,7 +275,7 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 
 ## References
 
-[^ref-1]: [AGD Interactive – Home](https://www.agdinteractive.com/) — "January 20th, 2011 UPDATE Quest for Glory II v2.0 released on PC and Mac"; newest news item as read November 11, 2026: "January 30th, 2019 UPDATE Mage's Initiation Released… an Adventure/RPG that harkens back to King's Quest and Quest for Glory"
+[^ref-1]: [AGD Interactive – Home](https://www.agdinteractive.com/) — "January 20th, 2011 UPDATE Quest for Glory II v2.0 released on PC and Mac"; newest news item: "January 30th, 2019 UPDATE Mage's Initiation Released… an Adventure/RPG that harkens back to King's Quest and Quest for Glory"
 [^ref-2]: [Wikipedia – AGD Interactive](https://en.wikipedia.org/wiki/AGD_Interactive) — "founded in 2001 by Britney K. Brimhall and Christopher T. Warren as Tierra Entertainment"; December 10, 2003 rename; KQ1 v4.0 (Jan 17, 2009) and KQ2 v3.0 (Mar 14, 2009); SQ2 remake "put on indefinite hold"; "formed a commercial company, Himalaya Studios"
 [^ref-3]: [Adventure Game Studio – King's Quest II: Romancing the Stones game page (archived Sep 2011)](https://web.archive.org/web/20110928101136/http://www.adventuregamestudio.co.uk/games.php?action=detail&id=144) — "Awards won: Best Game Created with AGS 2002, Best Story 2002, Best Animation 2002, Best Scripting 2002, Best Music 2002, Best Documentation 2002"
 [^ref-4]: [PC World/TechHive – Jim Norris, "Step into Newfound Adventure with Quest for Glory II: Trial by Fire" (July 20, 2012; archived)](https://web.archive.org/web/20150924121212/http://www.techhive.com/article/259400/step_into_newfound_adventure_with_quest_for_glory_ii_trial_by_fire.html) — "a hand-polished classic you should be embarrassed to download for free"; 4/5
@@ -285,8 +285,8 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-8]: [Infamous Quests Patreon — "Small Development Update" (Jan 11, 2026)](https://www.patreon.com/posts/small-update-147963671) — patron-only post; the only source for recent KQ4 remake activity
 [^ref-9]: [Summer Daze at Hero-U — BackerKit project updates ("What We Did Last Summer… and What We're Doing for Next Summer", Sep 16, 2026)](https://summerdaze.backerkit.com/hosted_preorders/project_updates) — Coles lacked resources for the planned Hero-U sequels and changed course to Summer Daze; Ifeyo's Adventure expected late spring or early summer 2027
 [^ref-10]: [Matt Chat 565 — Jane Jensen, creator of Gabriel Knight (YouTube, Dec 2025)](https://www.youtube.com/watch?v=UKI8t6KgAHc) — video description: "Jane shares details about an unreleased GK pitch set in Salzburg"
-[^ref-11]: IndieRetroNews — "Police Quest III - Another Amiga Adventure game by Sierra gets an enhancement by SCP" (Jan 5, 2026) *(link removed: the post links to a download of a modified copy of a commercially sold game)* — PQ3 enhancement; SCP "preserving Amiga games in Spanish for years"; kikems' tools remark; Conquests of the Longbow (90%) under development
-[^ref-12]: English Amiga Board — "Space Quest IV enhanced by SCP", post #62 by Darasco (Feb 17, 2026) *(link removed: this is the SCP release thread, which points readers to the full build)* — "soon when we release Conquest of Longbow, we will also release the graphics injection tool"
+[^ref-11]: IndieRetroNews — "Police Quest III - Another Amiga Adventure game by Sierra gets an enhancement by SCP" (Jan 5, 2026) (text-only citation) — PQ3 enhancement; SCP "preserving Amiga games in Spanish for years"; kikems' tools remark; Conquests of the Longbow (90%) under development
+[^ref-12]: English Amiga Board — "Space Quest IV enhanced by SCP", post #62 by Darasco (Feb 17, 2026) (text-only citation) — "soon when we release Conquest of Longbow, we will also release the graphics injection tool"
 [^ref-13]: [Adventure Classic Gaming — Britney Brimhall interview (May 26, 2006)](http://www.adventureclassicgaming.com/index.php/site/interviews/210/) — "we were contacted … by … Vivendi Universal (VU) themselves … we now have permission to create these games"
 [^ref-14]: [SpaceQuest.net – Fan Games](https://spacequest.net/misc/fanfiction/fangames/) — "Made by: Vonster D Monster" (The Lost Chapter), "Made by: Jeff Stewart" (SQ0: Replicated), "Made by: Cris Ushko" (Incinerations, boxofmystery.com)
 [^ref-15]: [Space Quest: Vohaul Strikes Back – FAQ (archived Jan 2012)](https://web.archive.org/web/20120125100055/http://www.sqvsb.com/faq) — "60-70 unique ways for Roger Wilco to die"
@@ -298,8 +298,8 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-21]: [Steam – GOBLiiNS6](https://store.steampowered.com/app/4293620/) — developer Pierre Gilhodes; released Feb 13, 2026
 [^ref-22]: [Himalaya Studios Forum – "Al Emmo Enhanced Out Now!" (Nov 26, 2013)](http://www.himalayastudios.com/forum/index.php?topic=1002.0) — "Al Emmo and the Lost Dutchman's Mine version 4.0 has been released!"
 [^ref-23]: [Steam – Cluck Yegger in Escape From The Planet of The Poultroid](https://store.steampowered.com/app/416800/) — Guys From Andromeda LLC; released Nov 9, 2015; $2.99
-[^ref-24]: IndieRetroNews – "King's Quest V - A great adventure game by Sierra gets an Amiga OCS remaster" (Jan 4, 2026) *(link removed: the post links to a download of a modified copy of a commercially sold game)* — "a new version of Kings Quest V remastered by kikems / amigawave and Darasco / SCP group"
-[^ref-25]: IndieRetroNews – "Space Quest IV gets an Amiga OCS Enhanced version via DaRaSCo / SCP" (updated Jan 15, 2026) *(link removed: the post links to a download of a modified copy of a commercially sold game)* — "Darasco has finally released an enhanced version for the Amiga OCS"; "RELEASED!!" (Jan 15, 2026)
+[^ref-24]: IndieRetroNews – "King's Quest V - A great adventure game by Sierra gets an Amiga OCS remaster" (Jan 4, 2026) (text-only citation) — "a new version of Kings Quest V remastered by kikems / amigawave and Darasco / SCP group"
+[^ref-25]: IndieRetroNews – "Space Quest IV gets an Amiga OCS Enhanced version via DaRaSCo / SCP" (updated Jan 15, 2026) (text-only citation) — "Darasco has finally released an enhanced version for the Amiga OCS"; "RELEASED!!" (Jan 15, 2026)
 [^ref-26]: [ScummVM – 2.5.0 release news (Oct 9, 2021)](https://www.scummvm.org/news/20211009/) — new engines include "AGS Games versions 2.5+"
 [^ref-27]: [Steam – SpaceVenture](https://store.steampowered.com/app/1374960/) — Guys from Andromeda; released Dec 23, 2025
 [^ref-28]: [Adventure Game Studio – King's Quest IV: The Perils of Rosella Retold game page](https://www.adventuregamestudio.co.uk/site/games/game/2533-king-s-quest-iv-the-perils-of-rosella-retold/) — "by DrSlash"; "Release Date 5 May 2021"; "Release Type Freeware"
@@ -314,13 +314,13 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-37]: [Steam – Summer Daze: Tilly's Tale](https://store.steampowered.com/app/1139490/) — Transolar Games; released Mar 28, 2023
 [^ref-38]: [Steam – GOBLiiiNS5](https://store.steampowered.com/app/2475980/) — developer Pierre Gilhodes, publisher Schnibble Productions; released Jul 20, 2023
 [^ref-39]: [Steam – Moebius: Empire Rising](https://store.steampowered.com/app/264520/) — Phoenix Online Studios; released Apr 15, 2014
-[^ref-40]: [GOG – Moebius: Empire Rising](https://www.gog.com/en/game/moebius) — store page, offered for sale (read November 11, 2026)
+[^ref-40]: [GOG – Moebius: Empire Rising](https://www.gog.com/en/game/moebius) — store page, offered for sale
 [^ref-41]: [Steam – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://store.steampowered.com/app/262000/) — released Oct 15, 2014
-[^ref-42]: [GOG – Gabriel Knight: Sins of the Fathers – 20th Anniversary Edition](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers_20th_anniversary_edition) — store page, offered for sale (read November 11, 2026)
+[^ref-42]: [GOG – Gabriel Knight: Sins of the Fathers – 20th Anniversary Edition](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers_20th_anniversary_edition) — store page, offered for sale
 [^ref-43]: [Steam – Gray Matter](https://store.steampowered.com/app/260570/) — WizarBox Production; Steam release Apr 1, 2014
 [^ref-44]: [Wikipedia – Gray Matter (video game)](https://en.wikipedia.org/wiki/Gray_Matter_(video_game)) — "released in November 2010 in Continental Europe and in English-speaking territories in 2011"
 [^ref-45]: [Steam – Colossal Cave](https://store.steampowered.com/app/2215540/) — Cygnus Entertainment; released Jan 19, 2023
 [^ref-46]: [Wikipedia – Leisure Suit Larry: Reloaded](https://en.wikipedia.org/wiki/Leisure_Suit_Larry:_Reloaded) — "released on June 27, 2013"; "Microsoft Windows via Steam and GOG, macOS, Linux, Android and iOS"
-[^ref-47]: [GOG – Leisure Suit Larry: Reloaded](https://www.gog.com/en/game/leisure_suit_larry_reloaded) — store page, offered for sale (read November 11, 2026)
+[^ref-47]: [GOG – Leisure Suit Larry: Reloaded](https://www.gog.com/en/game/leisure_suit_larry_reloaded) — store page, offered for sale
 [^ref-48]: [Phoenix Online Studios blog – The Silver Lining Progress Report (Katie Hallahan, January 31, 2019)](https://www.postudios.com/blog/the-silver-lining-updates/) — "No, this isn't a release date announcement. It's a progress report!"
 [^ref-49]: [Phoenix Online Store – The Silver Lining - Episodes 1-4](https://store.postudios.com/products/the-silver-lining) — "PC - $0.00", "FREE"; "The Silver Lining - Episodes 1-4"
