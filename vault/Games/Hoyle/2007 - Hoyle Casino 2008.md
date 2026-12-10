@@ -10,14 +10,14 @@ series: Hoyle Casino
 engine: null
 protagonist: Player-created character
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Casino 2008 is Encore Software's fall 2007 edition of the Hoyle
  casino series, a combined Windows/Mac DVD marketed as "the best-selling casino game of all time."
 tags: [2000s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 2008
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -130,8 +130,8 @@ According to Wikipedia's uncited statement, the 30-second freeze after bets in t
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 2008 | September 11, 2007 | Windows, Mac | Initial release date per IGN[^ref-9] |
-| 2008 | October 1, 2007 | Windows, Mac | US release (Encore Software), ESRB T[^ref-7][^ref-20][^ref-22] |
-| 2008 | April 7, 2008 | Windows, Mac | EU release (Greenstreet Games, per GameFAQs); IGN lists the same date for PC and Mac[^ref-20][^ref-9] |
+| 2008 | October 1, 2007 | Windows, Mac | US release (Encore Software), ESRB T[^ref-7][^ref-20] |
+| 2008 | April 7, 2008 | Windows, Mac | EU release (Greenstreet Games, per GameFAQs)[^ref-20] |
 | Digital | April 2008 | Mac | First digital download of the Mac version, via Macgamestore.com, $19.95[^ref-8]; Newegg separately notes that its download version "is only available for Windows"[^ref-2] |
 
 ## Legacy
@@ -239,7 +239,7 @@ The game is also listed in IGDB and GameFAQs.[^ref-13][^ref-20][^ref-22]
 [^ref-11]: [PCGamingWiki – Hoyle Official Casino Games](https://www.pcgamingwiki.com/wiki/Hoyle_Official_Casino_Games) – 2016 release date, Steam App ID, later version system requirements
 [^ref-13]: [IGDB – Hoyle Casino 2008](https://www.igdb.com/games/hoyle-casino-2008) – entry exists, ESRB T
 [^ref-20]: [GameFAQs – Hoyle Casino 2008 (PC)](https://gamefaqs.gamespot.com/pc/943485-hoyle-casino-2008/data) – US release 10/01/07 (Encore Software, T), EU release 04/07/08 (Greenstreet Games), ESRB descriptors
-[^ref-22]: [GameFAQs – Hoyle Casino 2008 (Macintosh)](https://gamefaqs.gamespot.com/mac/609396-hoyle-casino-2008) – Mac version, Encore Software, October 1, 2007, product description
+[^ref-22]: [GameFAQs – Hoyle Casino 2008 (Macintosh)](https://gamefaqs.gamespot.com/mac/609396-hoyle-casino-2008) – Mac version page, product description
 [^ref-23]: [Impulse Gamer – Hoyle Casino Games 2008 PC Review](https://impulsegamer.com/pchoylecasinogames2008.html) – James Wright, February 2008, 7.2 score and sub-scores, "Developer: Mindscape" header, feature list (face creator, PC/Mac DVD, "Over 500 classic games", bonus slots and video poker)
 [^ref-24]: [Steam – Hoyle Official Casino Games](https://store.steampowered.com/app/532950/) – 2016 release, system requirements, unlisted at the publisher's request
 [^ref-25]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – parent series from 1989, Hoyle Casino spin-off in 1996, Encore publishing 2005–2016
