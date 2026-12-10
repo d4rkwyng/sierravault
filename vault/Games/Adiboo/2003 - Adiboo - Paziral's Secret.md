@@ -10,7 +10,7 @@ series: Adibou
 engine: RenderWare (Windows)
 protagonist: Adiboo
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-16'
+last_updated: '2026-12-10'
 description: Adiboo & Paziral's Secret is a 3D action-adventure platform game released
   in 2003 for PlayStation and 2004 for Windows PC, developed by Coktel Vision and Neko
   Entertainment.
@@ -18,7 +18,7 @@ tags: [2000s, adibou, coktel, racing, sierra]
 ---
 # Adiboo & Paziral's Secret
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -87,7 +87,7 @@ Jeuxvideo.com's 2013 retrospective test of the PlayStation version scored it 13/
 **Aggregate Scores:**
 - **MobyGames Critics:** 49% (2 reviews)[^ref-9]
 - **MobyGames Players:** 2.4/5 (4 ratings)[^ref-9]
-- **Backloggd:** 2.6/5 (as of October 2026)[^ref-1]
+- **Backloggd:** 2.7/5[^ref-1]
 
 The game carries a PEGI 3 rating[^ref-3].
 
@@ -101,7 +101,7 @@ PSX Data Center states that the game "is also known as Adiboo and the Energy thi
 
 ### Production
 
-Development was handled collaboratively by Coktel Vision (also referred to as Coktel Studio in credits) and Neko Entertainment SARL[^ref-2][^ref-7]. The production involved an extensive team, with 119 people credited including 118 developers and one special thanks acknowledgment[^ref-3]. The credits note: "Many thanks to all our testers who worked so hard throughout the production process"[^ref-7].
+Development was handled collaboratively by Coktel Vision (also referred to as Coktel Studio in credits) and Neko Entertainment SARL[^ref-2][^ref-7]. The production involved an extensive team, with 117 people credited on MobyGames, 116 in professional roles and one in a thanks credit[^ref-7]. The credits note: "Many thanks to all our testers who worked so hard throughout the production process"[^ref-7].
 
 **Development Credits:**[^ref-3][^ref-7]
 - **Producer:** Tonie Djelloul-Germonville
@@ -207,7 +207,7 @@ Jeuxvideo.com framed the game as an unexpected turn for Coktel Vision's edutainm
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold digitally. [GOG Dreamlist entry](https://www.gog.com/dreamlist/game/adiboo-paziral-s-secret-2003) – vote page only; GOG does not sell the game
+- Not currently sold digitally. [GOG Dreamlist entry](https://www.gog.com/dreamlist/game/adiboo-paziral-s-secret-2003) (wishlist vote page)
 - Secondary market: [GEX.co.uk](https://gex.co.uk/sell-ps1-games-for-cash/14740-11014-adiboo-paziral-s-secret.html) trade-in listing for the PlayStation version[^ref-13]
 
 **Download / Preservation**
