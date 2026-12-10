@@ -10,14 +10,14 @@ series: Homeworld
 engine: Custom 3D engine (audio mixed with Relic Audio Tool)
 protagonist: Karan S'jet / The Kushan Fleet
 sierra_lineage: Sierra Published
-last_updated: "2026-12-01"
+last_updated: "2026-12-10"
 description: Homeworld is a groundbreaking real-time strategy game released on September
   28, 1999, that revolutionized the RTS genre by introducing fully three-dimensional space combat.
 tags: [1990s, homeworld, sierra, strategy]
 ---
 # Homeworld
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -95,9 +95,9 @@ GameSpot's Kevin VanOrd gave the remaster 8/10, praising how it "beautifully cap
 - **Metacritic (Original):** 93/100[^ref-20]
 - **Metacritic (Remastered):** 86/100[^ref-25]
 - **MobyGames:** 8.4/10[^ref-10]
-- **IMDB:** 8.7/10 (352 ratings, as of November 11, 2026)[^ref-12]
+- **IMDB:** 8.7/10 (352 ratings)[^ref-12]
 - **GOG Users (Remastered Collection):** 4.3/5[^ref-21]
-- **Steam (Remastered Collection):** 87% positive of 7,833 English-language user reviews ("Very Positive", as of November 11, 2026)[^ref-49]
+- **Steam (Remastered Collection):** 87% positive of 7,848 English-language user reviews ("Very Positive")[^ref-49]
 
 ## Development
 
@@ -318,7 +318,7 @@ Series composer Paul Ruskay created the atmospheric score with minimal resources
 [^ref-9]: [Homeworld Fandom Wiki – Homeworld](https://homeworld.fandom.com/wiki/Homeworld) – voice cast, plot details, awards, trivia, patch history
 [^ref-10]: [MobyGames – Homeworld](https://www.mobygames.com/game/296/homeworld/) – publishers, ratings, awards, trivia, source code release
 [^ref-11]: [GameFAQs – Homeworld Walkthrough](https://gamefaqs.gamespot.com/pc/141615-homeworld/faqs/45211) – Adagio for Strings, Gardens of Kadesh bug
-[^ref-12]: [IMDB – Homeworld](https://www.imdb.com/title/tt0475297/) – voice cast, character quotes; user rating 8.7/10 from 352 ratings as checked November 11, 2026
+[^ref-12]: [IMDB – Homeworld](https://www.imdb.com/title/tt0475297/) – voice cast, character quotes; user rating 8.7/10 from 352 ratings
 [^ref-13]: [PC Gamer – Homeworld Retrospective](https://www.pcgamer.com/homeworld-is-still-my-dream-rts/) – fleet mechanics, 3D gameplay, emotional impact
 [^ref-14]: [Eurogamer – Homeworld Review](http://www.eurogamer.net/articles/homeworld) – score, Battlestar Galactica comparison, AI issues
 [^ref-15]: [GameSpot – Homeworld Review](http://www.gamespot.com/reviews/homeworld-review/1900-2537718/) – review by Michael E., October 7, 1999; score, mission count, multiplayer, ship detail and graphics quotes
@@ -352,7 +352,7 @@ Series composer Paul Ruskay created the atmospheric score with minimal resources
 [^ref-46]: [MobyGames – Relic Entertainment](https://www.mobygames.com/company/278/) – nightclub office, April 1998 move to Yaletown
 [^ref-47]: [Engadget – THQ Auction Results](https://www.engadget.com/2013/04/22/thq-auction-darksiders-red-faction-homeworld/) – Gearbox's $1.35M winning bid for Homeworld
 [^ref-48]: [GamingBolt – Homeworld Remastered Collection to Include Original Games](https://gamingbolt.com/homeworld-remastered-collection-to-include-original-games-supports-4k-resolutions) – Gearbox blog quote on fans, mod makers and series veterans
-[^ref-49]: [Steam – Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) – user review summary (87% of 7,833 English reviews as of November 2026), Steam Workshop feature
+[^ref-49]: [Steam – Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) – user review summary (87% of 7,848 English reviews), Steam Workshop feature
 [^ref-50]: [MobyGames – Homeworld Credits (Windows)](https://www.mobygames.com/game/296/homeworld/credits/windows/) – full development credits
 [^ref-51]: [GameSpy – Developer Origins: Relic (Wayback, June 2007)](https://web.archive.org/web/20070609133126/http://www.gamespy.com/articles/697/697083p6.html) – Alex Garden: "Relic was founded in May of 1997 by Alex Garden, Luke Moloney, Erin Daly, Aaron Kambeitz, Rob Cunningham, Gary Shaw, and Shane Alfreds"
 [^ref-52]: [Gamasutra – Relic Entertainment Celebrates 15th Anniversary (archived)](https://web.archive.org/web/20161010173251/http://www.gamasutra.com/view/pressreleases/171655/RELIC_ENTERTAINMENTreg_CELEBRATES_15TH_ANNIVERSARY.php) – THQ press release dated June 1, 2012: "Founded in 1997 on a personal credit card and based out of a 1,600 sq. ft. office above a night club"
