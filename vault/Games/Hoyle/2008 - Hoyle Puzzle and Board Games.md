@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Puzzle and Board Games 2008 is a compilation of classic
  puzzle and board games released by Encore Software for Windows and Macintosh
  in October 2007.
@@ -18,11 +18,11 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Puzzle and Board Games 2008
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
-Hoyle Puzzle and Board Games 2008 is a compilation of classic puzzle, word and board games released by [[Encore Software]] for Windows and Macintosh in October 2007; GameSpot's weekly release list, compiled from retailer information, listed "Hoyle Puzzle and Board 2008 (PC)" under October 1, 2007, alongside Hoyle Casino 2008 and Hoyle Card Games 2008[^ref-1][^ref-2][^ref-22][^ref-27]. The "2008" in the title is the edition name, not the release year. Encore's own product page called it "21 classic and new challenging favorites", including Hangman, Mahjongg, Anagrams, Sudoku and "over 1200 different Crosswords"[^ref-22][^ref-29]. A box description now shown on GameFAQs advertises "60+ classic games! Bonus 105 puzzle adventures"[^ref-2]; that does not match Encore's count of 21, and the GameFAQs page does not say which package it describes. The same feature list ("Over 60 classic games including all the favourites!" and "BONUS 105 puzzle adventures!") appears in Impulse Gamer's review of the Australian, Mindscape-distributed release, so the GameFAQs text may describe a different SKU from the 21-game box sold in the United States[^ref-33]. The tagline was "HOYLE – The Official Name in Gaming"[^ref-2][^ref-22]. Retail listings also vary the title: Encore's October 2007 product page describes the collection as "HOYLE® Puzzle Games 2008", and Newegg's description says "HOYLE Puzzle Games 2008", while the page headings use "Puzzle & Board Games (2008)"[^ref-22][^ref-29].
+Hoyle Puzzle and Board Games 2008 is a compilation of classic puzzle, word and board games released by [[Encore Software]] for Windows and Macintosh in October 2007; GameSpot's weekly release list, compiled from retailer information, listed "Hoyle Puzzle and Board 2008 (PC)" under October 1, 2007, alongside Hoyle Casino 2008 and Hoyle Card Games 2008[^ref-1][^ref-2][^ref-22][^ref-27]. The "2008" in the title is the edition name, not the release year. Encore's own product page called it "21 classic and new challenging favorites", including Hangman, Mahjongg, Anagrams, Sudoku and "over 1200 different Crosswords"[^ref-22][^ref-29]. A box description on GameFAQs advertises "60+ classic games! Bonus 105 puzzle adventures"[^ref-2]; that does not match Encore's count of 21, and the GameFAQs page does not say which package it describes. The same feature list ("Over 60 classic games including all the favourites!" and "BONUS 105 puzzle adventures!") appears in Impulse Gamer's review of the Australian, Mindscape-distributed release, so the GameFAQs text may describe a different SKU from the 21-game box sold in the United States[^ref-33]. The tagline was "HOYLE – The Official Name in Gaming"[^ref-2][^ref-22]. Retail listings also vary the title: Encore's October 2007 product page describes the collection as "HOYLE® Puzzle Games 2008", and Newegg's description says "HOYLE Puzzle Games 2008", while the page headings use "Puzzle & Board Games (2008)"[^ref-22][^ref-29].
 
 The collection uses the Hoyle Bucks reward system: players automatically earn Hoyle Bucks as they play ("the more you play the more you earn") and spend them on new backgrounds and music tracks[^ref-6][^ref-22]. It also includes a Face Creator for building a player character and interactive computer opponents with multiple skill levels[^ref-6][^ref-22]. The Windows and Mac versions shipped together on a combined PC/Mac DVD retailing for $19.99; a contemporary Inside Mac Games forum post greeted it as the first time Hoyle games had been released with Mac OS X compatibility[^ref-22][^ref-24].
 
@@ -185,7 +185,7 @@ The 2008 edition was used as the active control condition in a randomized contro
 [^ref-23]: [PLoS ONE – Charvet et al. (2017), Cognitive function in multiple sclerosis improves with telerehabilitation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0177177) – Hoyle Puzzle and Board Games (2008 version) as active placebo control
 [^ref-24]: [Inside Mac Games Forum – Hoyle Games on Mac are Back!](https://www.insidemacgames.com/forum/thread-16374.html) – October 10, 2007 retail sighting, combined PC/Mac DVD, $19.99 retail, manual and Mac key
 [^ref-25]: [MacTech – Macgamestore releases Hoyle Puzzle & Board Games (Wayback)](http://web.archive.org/web/20191121064248/https://www.mactech.com/2008/04/07/macgamestore-releases-hoyle-puzzle-board-games/) – April 7, 2008 Mac digital release, price, requirements
-[^ref-26]: [Steam – Encore Classic Puzzle & Board Games](https://store.steampowered.com/app/1217380/) – successor collection currently on sale, published by Encore Software LLC
+[^ref-26]: [Steam – Encore Classic Puzzle & Board Games](https://store.steampowered.com/app/1217380/) – successor collection sold on Steam, published by Encore Software LLC
 [^ref-27]: [GameSpot – Shippin' Out October 1-5: Phantom Hourglass, PGR4, NBA, Quake Wars](https://www.gamespot.com/articles/shippin-out-october-1-5-phantom-hourglass-pgr4-nba-quake-wars/1100-6180139/) – GameSpot Staff, October 1, 2007; "Hoyle Puzzle and Board 2008 (PC)" listed under October 1, 2007
 [^ref-28]: [ESRB – Hoyle Puzzle & Board Games 2008](https://www.esrb.org/ratings/23477/hoyle-puzzle-board-games-2008/) – rated E for Everyone with Mild Language; Encore Software; Macintosh, Windows PC
 [^ref-29]: [Newegg – HOYLE Puzzle & Board Games (2008) PC Game](https://www.newegg.com/encore-software-hoyle-puzzle-board-games/p/N82E16832196241) – Encore model 14310, 21-game description, requirements, first listed October 12, 2007

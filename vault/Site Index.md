@@ -468,7 +468,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2006** — [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]] — Last Updated: 2026-11-12
 - **2007** — [[2007 - Hoyle Card Games 2008|Hoyle Card Games 2008]] — Last Updated: 2026-11-16
 - **2007** — [[2007 - Hoyle Casino 2008|Hoyle Casino 2008]] — Last Updated: 2026-11-16
-- **2007** — [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games 2008]] — Last Updated: 2026-11-12
+- **2007** — [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games 2008]] — Last Updated: 2026-12-10
 - **2010** — [[2010 - Hoyle Puzzle and Board Games 2011|Hoyle Puzzle and Board Games 2011]] — Last Updated: 2026-11-14
 - **2010** — [[2010 - Hoyle Swashbucklin Slots|Hoyle Swashbucklin' Slots]] — Last Updated: 2026-11-12
 - **2015** — [[2015 - Hoyle Official Card Games Collection|Hoyle Official Card Games Collection 2015]] — Last Updated: 2026-11-13
