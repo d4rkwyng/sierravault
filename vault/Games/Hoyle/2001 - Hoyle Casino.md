@@ -10,13 +10,13 @@ series: Hoyle Casino
 engine: null
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Casino 2002 (Hoyle Casino 6), the sixth Hoyle Casino edition, released by Sierra in 2001 as a hybrid PC/Mac CD-ROM with fourteen casino games, new Baccarat and Video Blackjack, and Palm video poker.
 tags: [2000s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 2002
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -29,7 +29,7 @@ The game offers fourteen casino games with "over four hundred combinations", a t
 > **Designer:** Jason Willig, Ryan Spain, Jonathan Watts, Will Barker[^ref-1]
 > **Producer:** Jason Willig[^ref-1]
 > **Art Director:** [[Rabih AbouJaoudé]][^ref-1]
-> **Publisher:** Sierra Entertainment[^ref-17]
+> **Publisher:** Sierra Entertainment[^ref-31]
 > **Engine:** Unknown
 > **Platforms:** Windows, Mac OS[^ref-7][^ref-18]
 > **Release Year:** 2001[^ref-1][^ref-7]
@@ -45,7 +45,7 @@ Hoyle Casino 2002 has no narrative. As in the rest of the series, players create
 
 ### Interface and Controls
 
-Up to four people can play on the same computer[^ref-5][^ref-20][^ref-29], and online multiplayer is also supported[^ref-5][^ref-20], though Sierra's own product page states that "Internet play is not available for Macintosh"[^ref-29]. Players customize their appearance with the bundled Facemaker utility[^ref-7][^ref-20]. The manual explains the basics and strategy of each game, including a chart of every blackjack hand and the recommended play[^ref-20].
+Up to four people can play on the same computer[^ref-5][^ref-29], and online multiplayer is also supported[^ref-5][^ref-20], though Sierra's own product page states that "Internet play is not available for Macintosh"[^ref-29]. Players customize their appearance with the bundled Facemaker utility[^ref-7][^ref-20]. The manual explains the basics and strategy of each game, including a chart of every blackjack hand and the recommended play[^ref-20].
 
 ### Structure and Progression
 
@@ -187,7 +187,6 @@ No fan projects have been documented for this edition.
 
 **Purchase / Digital Stores**
 - Not currently available on digital storefronts
-- As of November 2026, not sold on GOG or Steam
 
 **Download / Preservation**
 - [Sierra Chest](https://sierrachest.com/index.php?a=games&id=810&title=hoyle-casino-6)
@@ -206,7 +205,6 @@ No fan projects have been documented for this edition.
 - [[2000 - Hoyle Casino|← Previous: Hoyle Casino 2001]]
 - [[2003 - Hoyle Casino|→ Next: Hoyle Casino 2003]]
 
-- [[2000 - Hoyle Casino]]
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
@@ -218,7 +216,6 @@ No fan projects have been documented for this edition.
 - [[2002 - Hoyle Puzzle Games]]
 - [[2003 - Hoyle Board Games]]
 - [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
 - [[2003 - Hoyle Majestic Chess]]
 - [[2004 - Hoyle Casino]]
 - [[2004 - Hoyle Puzzle Games]]
@@ -276,6 +273,6 @@ No fan projects have been documented for this edition.
 [^ref-27]: [Sierra Chest – Hoyle Casino 6: Music](https://sierrachest.com/index.php?a=games&id=810&title=hoyle-casino-6&fld=music) – intro from Hoyle Casino 5; Video Slots songs from Hoyle Casino 4
 [^ref-28]: [MobyGames – Hoyle Casino (2001) Windows credits](https://www.mobygames.com/game/72735/hoyle-casino/credits/windows/) – composers, sound engineer, voice synchronisation (LIPSinc), ten voice actors
 [^ref-29]: [Sierra – Hoyle Casino product page (Wayback, Dec 13, 2001)](https://web.archive.org/web/20011213234503/http://www.hoylegames.com/hoylecasino_casino.html) – 14 casino games, new Baccarat and Video Blackjack, up to four people on one computer, "Internet play is not available for Macintosh", 100MB hard disk space (PC and Mac)
-[^ref-30]: [Amazon.com – Hoyle Casino 2002 - PC/Mac](https://www.amazon.com/dp/B00005MJ9H) – release date September 25, 2001, date first available June 26, 2001, 2.5/5 from 22 ratings (as of November 6, 2026)
+[^ref-30]: [Amazon.com – Hoyle Casino 2002 - PC/Mac](https://www.amazon.com/dp/B00005MJ9H) – release date September 25, 2001, date first available June 26, 2001, 2.5/5 from 22 ratings
 [^ref-31]: [Sierra – Hoyle home page (Wayback, Mar 30, 2002)](https://web.archive.org/web/20020330042406/http://hoyle.sierra.com/) – Hoyle Casino listing of 14 games including Baccarat and Video Blackjack; © 2002 Sierra Entertainment, Inc.
 [^ref-32]: [WorthPlaying – Sierra Goes 'Hoyle' Crazy](https://worthplaying.com/article/2002/4/15/news/3235-sierra-goes-hoyle-crazy/) – April 15, 2002 announcement; Palm video poker variations (Crawdad, Jack's Back, Wild Thing, Wild Party), Baccarat and Video Blackjack marked NEW, new Poker Tournaments; its "Available: May 31st 2002" is the announced date for this wave and is not used as the release date
