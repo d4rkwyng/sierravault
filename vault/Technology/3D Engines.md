@@ -1,20 +1,20 @@
 ---
 title: "3D Engines"
 type: technology
-last_updated: "2026-11-12"
+last_updated: "2026-12-10"
 description: "The 3D engines used by Sierra-published games — Dynamix's 3Space, Darkstar and Torque, Papyrus's in-house racing engines, Relic's Homeworld engines, Valve's GoldSrc, Monolith's LithTech, and Unreal Engine 3 for the 2015 King's Quest."
 tags: [technology, 3d-engines, dynamix, papyrus, relic, valve, unreal]
 ---
 
 # 3D Engines
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
 Alongside its in-house 2D adventure engines (AGI, and SCI, whose last version shipped in 1996[^ref-15]), Sierra's catalog ran on a diverse stable of 3D engines, most developed by acquired or partner studios rather than by Sierra itself. This page traces the major 3D engines used in the Sierra-extended catalog and the games each powered. For SCI-engine technical detail, see [[Engine History]] and [[Sierra Creative Interpreter]].
 
-Unlike the SCI generations, which Sierra developed in-house and shipped across most of its adventure catalog, these 3D engines were mostly one- or two-franchise specialists (the exception being the G-Engine Sierra built in-house for *Gabriel Knight 3*, described below): Dynamix's 3Space and its successors served flight, mech and shooter games; Papyrus's engines served racing simulation; Relic's served *Homeworld*; Valve's GoldSrc served *Half-Life* and its spin-offs.
+Unlike the SCI generations, which Sierra developed in-house and shipped across most of its adventure catalog, these 3D engines were mostly one- or two-franchise specialists (the exception being the G-Engine Sierra built in-house for *Gabriel Knight 3*, described below): Dynamix's 3Space served flight and mech games, and its later Darkstar and Torque engines served shooters; Papyrus's engines served racing simulation; Relic's served *Homeworld*; Valve's GoldSrc served *Half-Life* and its spin-offs.
 
 ---
 
@@ -59,7 +59,7 @@ Sierra Chest also files [[1993 - Betrayal at Krondor|Betrayal at Krondor]] in it
 
 ## Dynamix Darkstar and Torque (1998–2001)
 
-Dynamix's later shooters did not use 3Space. PCGamingWiki lists [[1998 - Starsiege - Tribes|Starsiege: Tribes]] (first release December 23, 1998) and [[1999 - Starsiege|Starsiege]] (March 24, 1999) as games on Dynamix's **Darkstar** engine (a name that appears in PCGamingWiki's engine listing).[^ref-19] *Tribes* gave players a jetpack that "allows them to accelerate into the air until the armor's energy is used up".[^ref-4]
+Dynamix's later shooters did not use 3Space. PCGamingWiki lists [[1998 - Starsiege - Tribes|Starsiege: Tribes]] (December 1998) and [[1999 - Starsiege|Starsiege]] (March 1999) as games on Dynamix's **Darkstar** engine (a name that appears in PCGamingWiki's engine listing).[^ref-19] *Tribes* gave players a jetpack that "allows them to accelerate into the air until the armor's energy is used up".[^ref-4]
 
 [[2001 - Tribes 2|Tribes 2]] (2001) ran on the **Torque** engine, which was "originally developed by Dynamix for the 2001 first-person shooter Tribes 2" and later maintained by GarageGames.[^ref-20] The name "Torque" belongs to GarageGames' later product; Wikipedia describes the *Tribes 2* engine as "an early version of the Torque Game Engine".[^ref-52]
 
@@ -97,7 +97,7 @@ Papyrus built its own simulation engines for its *IndyCar Racing*, *NASCAR Racin
 
 **Developer:** [[Relic Entertainment]] (Vancouver, BC).
 
-Relic built its own 3D engine for *Homeworld* (1999), its first game, in which the player's fleet "can travel in a fully three-dimensional space within each level rather than being limited to a two-dimensional plane".[^ref-7] *Homeworld: Cataclysm* (2000), developed by Barking Dog Studios, "uses essentially the same game engine as Homeworld".[^ref-23] *Homeworld 2* (2003) ran on a new engine, which the fan site Well of Souls calls "rewritten from the ground up",[^ref-51] and Wikipedia later names "the Homeworld 2 engine".[^ref-24]
+Relic built its own 3D engine for *Homeworld* (1999), its first game, which set out to implement the real-time strategy genre "in a fully 3D space".[^ref-7] *Homeworld: Cataclysm* (2000), developed by Barking Dog Studios, "uses essentially the same game engine as Homeworld".[^ref-23] *Homeworld 2* (2003) ran on a new engine, which the fan site Well of Souls calls "rewritten from the ground up",[^ref-51] and Wikipedia later names "the Homeworld 2 engine".[^ref-24]
 
 ### Homeworld engine games
 
@@ -198,7 +198,7 @@ ScummVM supports a few 3D adventure engines (for example *Grim Fandango* and *My
 [^ref-4]: [Wikipedia — Starsiege: Tribes](https://en.wikipedia.org/wiki/Starsiege:_Tribes) — players "are equipped with a jetpack which allows them to accelerate into the air until the armor's energy is used up"
 [^ref-5]: [Wikipedia — Papyrus Design Group](https://en.wikipedia.org/wiki/Papyrus_Design_Group) — Watertown, Massachusetts; "realistic sim racing games based on the NASCAR and IndyCar leagues, as well as the unique Grand Prix Legends"
 [^ref-6]: [Wikipedia — iRacing](https://en.wikipedia.org/wiki/IRacing) — "iRacing began to be developed in 2004… FIRST.net LLC, which then acquired the code to NASCAR Racing 2003 Season"; released 2008
-[^ref-7]: [Wikipedia — Homeworld](https://en.wikipedia.org/wiki/Homeworld) — fleet travels "in a fully three-dimensional space"; first game developed by Relic; "A release of the source code in 2003 sparked unofficial ports"
+[^ref-7]: [Wikipedia — Homeworld](https://en.wikipedia.org/wiki/Homeworld) — genre implemented "in a fully 3D space"; first game developed by Relic; "A release of the source code in 2003 sparked unofficial ports"
 [^ref-8]: [Wikipedia — Homeworld 3](https://en.wikipedia.org/wiki/Homeworld_3) — Unreal Engine 4
 [^ref-9]: [Wikipedia — GoldSrc](https://en.wikipedia.org/wiki/GoldSrc) — "a heavily modified version of id Software's Quake engine"; debut 1998 with Half-Life; "supports skeletal animation"
 [^ref-10]: [Wikipedia — LithTech](https://en.wikipedia.org/wiki/LithTech) — "a discontinued game engine developed by Monolith Productions and comparable with the Quake and Unreal engines"; NOLF shipped on LithTech 2.0 and "received an upgrade to LithTech 2.2 in a patch release"; cited reviews call NOLF's engine "LithTech 2.5"; version 1.0: Shogo and Blood II (1998)
