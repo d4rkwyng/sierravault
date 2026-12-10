@@ -10,13 +10,13 @@ series: Hoyle Series
 engine: Unknown
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Puzzle Games is a collection of 15 puzzle and arcade-style games, including The Incredible Machine - Even More Contraptions, released by Sierra on September 7, 2002, for Windows and Macintosh.
 tags: [2000s, hoyle-series, puzzle, sierra]
 ---
 # Hoyle Puzzle Games 2002
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -98,7 +98,7 @@ Metacritic lists no critic reviews and no user score for the game[^ref-1].
 
 ### Origins
 
-Hoyle Puzzle Games came out of Sierra's Hoyle series, which began in 1989 with Hoyle's Official Book of Games[^ref-5]. GameSpot noted that it was released alongside three other new Hoyle titles. It differed from them in its focus on solo play, its "heftier system requirements" and its leaning toward "virtual pastimes rather than adaptations of the classic card and tabletop games"[^ref-20]. Sierra's own support page bears out the point about system requirements: Puzzle Games asked for 32 MB of RAM, an 800 x 600 display and 330 MB of hard disk space on Windows, against 16 MB, 640 x 480 and 80 MB for Hoyle Card Games and 136 MB for Hoyle Board Games[^ref-32].
+Hoyle Puzzle Games came out of Sierra's Hoyle series, which began in 1989 with Hoyle's Official Book of Games[^ref-5]. GameSpot compared it with "Sierra's three other recently released Hoyle titles". It differed from them in its focus on solo play, its "heftier system requirements" and its leaning toward "virtual pastimes rather than adaptations of the classic card and tabletop games"[^ref-20]. Sierra's own support page bears out the point about system requirements: Puzzle Games asked for 32 MB of RAM, an 800 x 600 display and 330 MB of hard disk space on Windows, against 16 MB, 640 x 480 and 80 MB for Hoyle Card Games and 136 MB for Hoyle Board Games[^ref-32].
 
 ### Production
 
