@@ -10,14 +10,14 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: Player-created avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Puzzle & Board Games 2005 is a Sierra compilation, released in
   September 2004, that bundled Hoyle Puzzle Games and Hoyle Board Games in one package.
 tags: [2000s, hoyle, puzzle, sierra]
 ---
 # Hoyle Puzzle & Board Games 2005
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ Metacritic and GameFAQs credit Sierra Entertainment as developer and VU Games as
 
 ### Puzzle Games
 
-Best Buy's listing says players can "Try to complete 18 different puzzle games, including crosswords and word searches"[^ref-12]. Metacritic describes the puzzle half as 18 puzzle games ranging "from Mahjong Titles to Word Searches"[^ref-3]; Sierra's own product page says "from crosswords to word searches"[^ref-15]. In March 2005 the official Hoyle site described the then-current Hoyle Puzzle Games as adding "two new puzzle games—Rays and Word Searches," along with 1,000 crossword puzzles[^ref-18]; that page carries a 2003 Sierra Entertainment copyright, so it may describe an earlier edition rather than this compilation's puzzle disc[^ref-18]. eBay's catalog entry for the bundle (same UPC) names Anagrams, Crosswords, Gravity Tiles, Hangman, The Incredible Machine, MahJonng Tiles, Slide Tiles, Edge Tiles, Maze Racer, Maze Raider, Memory Tiles, Placer Racer, Solitaire Arcade, Star Collector and Time Breaker among the puzzle games[^ref-19], though that catalog text also contains evident errors (it repeats Gravity Tiles and MahJonng Tiles in the board-game list).
+Best Buy's listing says players can "Try to complete 18 different puzzle games, including crosswords and word searches"[^ref-12]. Metacritic describes the puzzle half as 18 puzzle games ranging "from Mahjong Titles to Word Searches"[^ref-3]; Sierra's own product page says "from crosswords to word searches"[^ref-15]. In March 2005 the official Hoyle site described the then-current Hoyle Puzzle Games as adding "two new puzzle games—Rays and Word Searches," along with 1,000 crossword puzzles[^ref-18]; that page carries a 2003 Sierra Entertainment copyright, so it may describe an earlier edition (see [[2004 - Hoyle Puzzle Games]]) rather than this compilation's puzzle disc[^ref-18]. eBay's catalog entry for the bundle (same UPC) names Anagrams, Crosswords, Gravity Tiles, Hangman, The Incredible Machine, MahJonng Tiles, Slide Tiles, Edge Tiles, Maze Racer, Maze Raider, Memory Tiles, Placer Racer, Solitaire Arcade, Star Collector and Time Breaker among the puzzle games[^ref-19], though that catalog text also contains evident errors (it repeats Gravity Tiles and MahJonng Tiles in the board-game list).
 
 MobyGames documents a separate, standalone Hoyle Puzzle Games 2005 with a 21-game list (including Edge Tiles, Slide Tiles and The Incredible Machine: Even More Contraptions), but that list has no word-search game and does not match the 18-game count, so it cannot be confirmed as this compilation's puzzle disc[^ref-5].
 
@@ -93,7 +93,7 @@ Hoyle Puzzle & Board Games 2005 received little coverage from gaming publication
 
 ### Production
 
-Metacritic credits development to Sierra Entertainment[^ref-3]. Sierra sold it under its own label: the October 2004 alphabetical catalog on sierra.com lists "Hoyle Puzzle & Board 2005" under Family Games, beside Hoyle Card Games 2005 and Hoyle Casino 3D[^ref-16]. In December 2004, shortly after the game's release, Vivendi Universal Games assigned the Hoyle games license to Encore, which, effective December 23, 2004, became responsible for sales, distribution and marketing of the Hoyle family of products, a franchise-level transfer that WorthPlaying's report lists as including Hoyle Puzzle and Board Games[^ref-20][^ref-21]. Wikipedia's series entry likewise gives Encore as the series' publisher from 2005 to 2016[^ref-22]. No development credits for the compilation itself were found in the sources consulted. MobyGames' credits for the standalone Hoyle Puzzle Games 2005 (44 people, with Ryan Spain as designer and Stephen H. Van Horn as executive producer) belong to that separate release; whether the same team produced the puzzle disc bundled here is unconfirmed[^ref-5].
+Metacritic credits development to Sierra Entertainment[^ref-3]. Sierra sold it under its own label: the October 2004 alphabetical catalog on sierra.com lists "Hoyle Puzzle & Board 2005" under Family Games, beside Hoyle Card Games 2005 and Hoyle Casino 3D[^ref-16]. In December 2004, shortly after the game's release, Vivendi Universal Games assigned the Hoyle games license to Encore, which, effective December 23, 2004, became responsible for sales, distribution and marketing of the Hoyle family of products, a franchise-level transfer that WorthPlaying's report lists as including Hoyle Puzzle and Board Games[^ref-20][^ref-21]. Wikipedia's series entry likewise gives Encore as the series' publisher from 2005 to 2016[^ref-22]. No development credits for the compilation itself were found in the sources consulted. MobyGames' credits for the standalone Hoyle Puzzle Games 2005 (32 people, with Ryan Spain as designer and Stephen H. Van Horn as executive producer) belong to that separate release; whether the same team produced the puzzle disc bundled here is unconfirmed[^ref-5].
 
 ### Technical Specifications
 
@@ -136,7 +136,7 @@ The vault covers two later editions: [[2008 - Hoyle Puzzle and Board Games]] and
 ## Purchase
 
 **Purchase / Digital Stores**
-- Not available on GOG or Steam as of November 2026
+- Not available on GOG or Steam
 
 ## Downloads
 
@@ -210,7 +210,7 @@ The game is also listed on RAWG and IGDB.[^ref-11][^ref-14]
 [^ref-6]: [Steam Community – Shisensho Solitaire Discussion](https://steamcommunity.com/app/1161360/discussions/0/1642052612840828266/) – Edge Tiles/Shisensho connection, developer reply
 [^ref-7]: [Metacritic – Hoyle Puzzle & Board Games 2005 Critic Reviews](https://www.metacritic.com/game/hoyle-puzzle-board-games-2005/critic-reviews/?platform=pc) – lack of critic reviews
 [^ref-8]: [Giant Bomb – Hoyle Puzzle & Board Games 2005](https://www.giantbomb.com/wiki/Games/Hoyle_Puzzle_And_Board_Games_2005) – release date September 4, 2004, developer Sierra
-[^ref-9]: [IGN – Hoyle Puzzle Board Games 2005 User Reviews](https://www.ign.com/games/hoyle-puzzle-board-games-2005/user-reviews) – publisher, release date, rating status
+[^ref-9]: [IGN – Hoyle Puzzle Board Games 2005](https://www.ign.com/games/hoyle-puzzle-board-games-2005) – publisher, release date, rating status
 [^ref-11]: [RAWG – Hoyle Puzzle Board Games 2005](https://rawg.io/games/hoyle-puzzle-board-games-2005) – release date variant
 [^ref-12]: [Best Buy – Hoyle Puzzle Board Games 2005](https://www.bestbuy.com/site/hoyle-puzzle-board-games-2005-windows/6813601.p?skuId=6813601) – platform, model number 72201, listing status; synopsis "combines Hoyle Puzzle Games and Hoyle Board Games", 18 puzzle games, more than 12 board games; [Wayback copy, Jan 22 2025](https://web.archive.org/web/20250122015242/https://www.bestbuy.com/site/hoyle-puzzle-board-games-2005-windows/6813601.p?skuId=6813601)
 [^ref-13]: [RAWG – Hoyle Puzzle Board Games 2005 Suggestions](https://rawg.io/games/hoyle-puzzle-board-games-2005/suggestions) – later Hoyle Puzzle & Board Games editions and dates
