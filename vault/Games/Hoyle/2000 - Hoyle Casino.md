@@ -10,7 +10,7 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 composer: [Evan Schiller]
 description: The October 2000 edition of Sierra's Hoyle Casino, sold at retail as
   Hoyle Casino 2001 for Windows and Macintosh, with Dreamcast and Game Boy Color versions
@@ -19,7 +19,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Casino 2001
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -78,7 +78,7 @@ IGN's Craig Harris scored the Game Boy Color version 7, concluding that "As casi
 
 **Aggregate Scores:**
 - **GameSpot (PC):** 7.2/10[^ref-25]
-- **MobyGames (Windows/Dreamcast/Mac):** 74% (based on 8 ratings)[^ref-3]
+- **MobyGames (Windows/Dreamcast/Mac):** 75% (based on 9 ratings)[^ref-3]
 - **MobyGames (Game Boy Color):** 62% (based on 3 ratings)[^ref-6]
 - **IGN (Dreamcast):** 8.8/10[^ref-7]
 - **IGN (Game Boy Color):** 7/10[^ref-21]
@@ -180,7 +180,7 @@ Sierra released further yearly editions of Hoyle Casino, beginning with [[2001 -
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on digital storefronts (no GOG or Steam listing found, checked 2026-11-05)
+- Not currently available on digital storefronts (no GOG or Steam listing found)
 
 **Manuals & Extras**
 - [Internet Archive – Hoyle Casino Dreamcast manual](https://archive.org/details/Hoyle_Casino_2000_U)[^ref-1]
@@ -246,7 +246,7 @@ Sierra released further yearly editions of Hoyle Casino, beginning with [[2001 -
 ## References
 
 [^ref-1]: [Internet Archive – Hoyle Casino (2000)(U)](https://archive.org/details/Hoyle_Casino_2000_U) – scan of the Sega Dreamcast instruction manual: game list, 1–4 players, Jump Pack and memory card use
-[^ref-3]: [MobyGames – Hoyle Casino](https://www.mobygames.com/game/2686/hoyle-casino/) – development credits, technical specifications, voice cast, ratings, Dreamcast product codes, critic average 74% (8 ratings); caveat: the Windows/Mac release record lists ASIN B00001KRTG and UPC 020626707572, the earlier 70757 product, so the entry may merge Hoyle Casino 4 (1999) with this edition
+[^ref-3]: [MobyGames – Hoyle Casino](https://www.mobygames.com/game/2686/hoyle-casino/) – development credits, technical specifications, voice cast, ratings, Dreamcast product codes, critic average 75% (9 ratings); caveat: the Windows/Mac release record lists ASIN B00001KRTG and UPC 020626707572, the earlier 70757 product, so the entry may merge Hoyle Casino 4 (1999) with this edition
 [^ref-4]: [Wikipedia – Hoyle Casino](https://en.wikipedia.org/wiki/Hoyle_Casino) – series overview, list of editions, 2000 edition platforms, Encore after 2005
 [^ref-6]: [MobyGames – Hoyle Casino (Game Boy Color)](https://www.mobygames.com/game/43644/hoyle-casino/) – GBC version details, developer, ratings
 [^ref-7]: [IGN – Hoyle Casino Dreamcast Review](https://www.ign.com/articles/2000/10/10/hoyle-casino-3) – detailed review, score, gameplay critique
