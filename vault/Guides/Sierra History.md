@@ -1,13 +1,13 @@
 ---
 title: "Sierra On-Line History"
 type: guide
-last_updated: "2026-11-12"
+last_updated: "2026-12-10"
 ---
 # Sierra On-Line: The Complete History
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
-Sierra Entertainment, Inc. (formerly On-Line Systems and Sierra On-Line, Inc.) was an American video game developer and publisher that pioneered the graphic adventure game genre. Founded in 1979 by husband-and-wife team [[Ken Williams]] and [[Roberta Williams]], Sierra became synonymous with interactive storytelling before the brand was shut down in 2008. As of March 31, 1996, shortly before its sale to CUC International, Sierra and its subsidiaries employed approximately 888 people[^ref-24], and it published some of the most influential games in computer entertainment history.
+Sierra Entertainment, Inc. (formerly On-Line Systems and Sierra On-Line, Inc.) was an American video game developer and publisher that pioneered the graphic adventure game genre. Founded in 1979 by husband-and-wife team [[Ken Williams]] and [[Roberta Williams]] (Sierra's own 1990 magazine history dates the launch to "early 1980"),[^ref-5][^ref-23] Sierra became synonymous with interactive storytelling before the brand was shut down in 2008. As of March 31, 1996, shortly before its sale to CUC International, Sierra and its subsidiaries employed approximately 888 people[^ref-24], and it published some of the most influential games in computer entertainment history.
 
 ---
 
@@ -72,7 +72,7 @@ For this ambitious project, Sierra developed the **Adventure Game Interpreter (A
 
 While finishing [[1986 - The Black Cauldron|The Black Cauldron]], art director [[Mark Crowe]] and programmer [[Scott Murphy]] began planning their own adventure game[^ref-34]. After a simple demonstration to Ken Williams, he allowed them to develop what became [[1986 - Space Quest - The Sarien Encounter|Space Quest: The Sarien Encounter]]. Released October 1986, it was an instant success, spawning one of Sierra's most beloved series[^ref-5].
 
-[[Al Lowe]], who had worked at Sierra for several years, was asked by Ken to create a modern version of Chuck Benton's *Softporn Adventure* from 1981—the only pure text adventure Sierra had released. [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry in the Land of the Lounge Lizards]] won the Software Publishers Association's Best Adventure Game award of 1987. Notably, Sierra sold many more hintbooks than actual copies—a sign the game first became famous through piracy[^ref-5].
+[[Al Lowe]], who had worked at Sierra for several years, was asked by Ken to create a modern version of Chuck Benton's *Softporn Adventure* from 1981—the only pure text adventure Sierra had released. [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry in the Land of the Lounge Lizards]] won the Software Publishers Association's Best Adventure Game award of 1987. Sierra sold many more hintbooks than copies of the game, from which Wikipedia infers that it first became famous through piracy[^ref-5].
 
 Ken Williams met California Highway Patrol officer [[Jim Walls]] in 1985 and recruited him to design [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest: In Pursuit of the Death Angel]], released in 1987[^ref-60]. The series became known for its strict adherence to authentic police procedure.
 
@@ -122,7 +122,7 @@ The service provided a "land-based" precursor to MMORPGs and internet chat rooms
 
 ### Technical Evolution
 
-SCI32's first interpreter shipped with [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] in November 1993, and the last dated SCI32 build in ScummVM's version list is from May 1997.[^ref-43] Sierra used it for SVGA titles such as [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII]] and [[1995 - The Beast Within - A Gabriel Knight Mystery|Gabriel Knight 2]], delivering higher-fidelity visuals and full-motion video support.
+SCI32's first interpreter, used for [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]], is dated November 1993 in ScummVM's version list, and the last dated SCI32 build in ScummVM's version list is from May 1997.[^ref-43] Sierra used it for SVGA titles such as [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII]] and [[1995 - The Beast Within - A Gabriel Knight Mystery|Gabriel Knight 2]], delivering higher-fidelity visuals and full-motion video support.
 
 ### Ambitious Productions
 
@@ -168,7 +168,7 @@ Ken Williams later reflected on Half-Life: "By the time I decided we wanted into
 
 ### The End
 
-In August 2001 Sierra announced a reorganization that closed Dynamix, on August 14, 2001[^ref-58], with 97 Dynamix employees laid off[^ref-57]; Wikipedia separately reports layoffs of 148 employees at the Bellevue headquarters as part of the same reorganization[^ref-5]. In spring 2004 (April–May; sources differ) Vivendi Universal Games shut down Impressions Games and Papyrus Design Group[^ref-61], which Wikipedia calls Sierra's last owned studios[^ref-5].
+In August 2001 Sierra announced a reorganization that closed Dynamix, on August 14, 2001[^ref-58], with 97 Dynamix employees laid off[^ref-57]; Wikipedia separately reports layoffs of 148 employees at the Bellevue headquarters as part of the same reorganization[^ref-5]. In spring 2004 (April–May; sources differ) Vivendi Universal Games shut down Impressions Games and Papyrus Design Group[^ref-61], which Wikipedia calls Sierra's last owned studios[^ref-5]. By June 2004 Vivendi had shut down Sierra's Bellevue location as well, moving what remained to its Fresno headquarters; Wikipedia puts the total 2004 layoffs at 350.[^ref-5]
 
 Sierra was formally disestablished as a company in August 2004 and reformed as a division of the former CUC Software group, which Vivendi branded as Vivendi Games in 2006[^ref-5]. The Sierra division continued operating through Vivendi Games's merger with Activision to form Activision Blizzard, which closed on July 9, 2008[^ref-26], but was shut down later that year[^ref-5].
 
