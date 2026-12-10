@@ -10,7 +10,7 @@ series: 3-D Ultra
 engine: Unknown/unnamed
 protagonist: N/A (Player-controlled RC cars)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-16'
+last_updated: '2026-12-10'
 description: '3-D Ultra Radio Control Racers Deluxe: Traxxas Edition is an arcade-style
   RC racing game developed by Dynamix and published by Sierra On-Line in 2000, an expanded
   update of the 1999 original with sixteen tracks and new Soccer and Battle Ball modes.'
@@ -19,7 +19,7 @@ last_modified: 2026-11-12T12:00:00-07:00
 ---
 # 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ last_modified: 2026-11-12T12:00:00-07:00
 
 The game promised "little cars, huge fun," inviting players to select from four car models and paint them as they liked, then compete across fourteen racing tracks (the eight classic tracks of the original plus six new ones); the remaining two tracks are arenas for the RC Soccer and Battle Ball modes.[^ref-9] True to the 3-D Ultra series' signature style, the game featured whimsical hazards including "mad chickens, sea monsters, anarchist lawn gnomes" that players had to navigate during fast and furious racing.[^ref-1] The Traxxas name appears in the game itself: the box promised three indoor tracks "including the Traxxas Raceway with real Traxxas intensity."[^ref-1]
 
-The game was rated "E for Everyone" by the ESRB with no content descriptors, making it suitable for all ages.[^ref-7] A 2017 Steam forum post, made in the 3D Ultra Minigolf Adventures Deluxe forum and not naming a specific edition, calls "3D Ultra RC Racers" "the innovator of car·soccer (like Rocket League)."[^ref-8]
+The ESRB rated the game "E for Everyone".[^ref-1][^ref-7] A 2017 Steam forum post, made in the 3D Ultra Minigolf Adventures Deluxe forum and not naming a specific edition, calls "3D Ultra RC Racers" "the innovator of car·soccer (like Rocket League)."[^ref-8]
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-1]
@@ -116,7 +116,7 @@ Players race against three other opponents at all times during standard races.[^
 
 ### Contemporary Reviews
 
-Neoseeker's Adam Byrant reviewed the game on November 23, 2000, awarding it a score of 78%.[^ref-2] MobyGames lists an average critic score of 55% based on 2 ratings, from All Game Guide (60%) and Gamekult (50%), as of November 2026.[^ref-22] The review acknowledged the game's nostalgic appeal, noting that "the ultimate Christmas present for any young child out there would have to be a radio controlled racecar" and praising the game for eliminating the "disappointing hourly charge-ups" of real RC cars.[^ref-2] However, Byrant identified significant issues with the audio design, stating "the biggest problem I had with this game was the sound. The music, announcer dialogue, and above all sound effects of the cars and powerups were the biggest turn-offs."[^ref-2] The review concluded that "RCR just doesn't come through in the lasting fun department, save for maybe the littler ones."[^ref-2]
+Neoseeker's Adam Byrant reviewed the game on November 23, 2000, awarding it a score of 78%.[^ref-2] MobyGames lists an average critic score of 55% based on 2 ratings, from All Game Guide (60%) and Gamekult (50%).[^ref-22] The review acknowledged the game's nostalgic appeal, noting that "the ultimate Christmas present for any young child out there would have to be a radio controlled racecar" and praising the game for eliminating the "disappointing hourly charge-ups" of real RC cars.[^ref-2] However, Byrant identified significant issues with the audio design, stating "the biggest problem I had with this game was the sound. The music, announcer dialogue, and above all sound effects of the cars and powerups were the biggest turn-offs."[^ref-2] The review judged that "the weak points tend to outweigh the strong ones, therefore making this game better left on the shelves of the local game retailer rather than your home shelves," and concluded that "RCR just doesn't come through in the lasting fun department, save for maybe the littler ones."[^ref-2]
 
 Collection Chamber's retrospective covers the 1999 original (with its eight tracks), not this edition. It found that "3D Ultra has always valued entertainment value over depth of gameplay, and the lack of variety really shows here," while conceding "What is there is a lot of fun. I just wish there was more of it."[^ref-6]
 
@@ -210,6 +210,8 @@ The game appeared in compilation releases:
 
 Collection Chamber offers a DOSBox-configured installer for the 1999 original, not this edition.[^ref-6] Old-Games.ru hosts the original disc image and documentation for preservation purposes.[^ref-11] A GOG.com Dreamlist entry and a 2017 Steam forum post ask for a digital re-release; the Steam poster asked who now holds the rights.[^ref-3][^ref-8]
 
+RC Racers LAN Mod, an unofficial fan mod released in November 2026, adds local-network multiplayer for up to four players to the Deluxe edition, with computer players filling empty slots, plus a borderless window and full-screen races. It supports the English Traxxas Edition and the German Graupner Edition, both version 2.0, and its author says it has only been tested on Linux with Wine/Proton.[^ref-23]
+
 ### Related Publications
 
 - **User Manual:** PDF format, 3.02 MB, hosted by Old-Games.ru (taken from Sierra Chest)[^ref-11]
@@ -300,3 +302,4 @@ Collection Chamber, reviewing the 1999 original, observed that "3D Ultra has alw
 [^ref-21]: [Sierra Entertainment – 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition (Wayback, 2003)](https://web.archive.org/web/20031003001620/http://www.sierra.com/product.do?gamePlatformId=292) – Sierra's product page: "hot-selling" original, eight new tracks, Windows 95/98/2000, Pentium 90 MHz, 32 MB RAM, 4X CD-ROM, 90 MB hard drive space
 
 [^ref-22]: [MobyGames – 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition reviews](https://www.mobygames.com/game/192321/3-d-ultra-radio-control-racers-deluxe-traxxas-edition/reviews/) – critic average 55% based on 2 ratings (All Game Guide 60%, Gamekult 50%)
+[^ref-23]: [GitHub – Berny23/rcracers-lan](https://github.com/Berny23/rcracers-lan) – unofficial LAN multiplayer mod for the Deluxe edition: up to 4 players, Traxxas (English, built June 6, 2000) and Graupner (German, built July 28, 2000) editions, version 2.0; v1.0.0 released November 4, 2026

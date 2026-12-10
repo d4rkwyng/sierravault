@@ -162,7 +162,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - 3-D Ultra Lionel TrainTown|3D Ultra Lionel Traintown]] — Last Updated: 2026-11-12
 - **2000** — [[2000 - 3-D Ultra Lionel TrainTown Deluxe|3-D Ultra Lionel TrainTown Deluxe]] — Last Updated: 2026-11-15
 - **2000** — [[2000 - 3-D Ultra Pinball - Thrill Ride|3-D Ultra Pinball: Thrillride]] — Last Updated: 2026-12-01
-- **2000** — [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] — Last Updated: 2026-11-16
+- **2000** — [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] — Last Updated: 2026-12-10
 - **2000** — [[2000 - Maximum Pool|Maximum Pool]] — Last Updated: 2026-11-12
 - **2006** — [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra Minigolf Adventures]] — Last Updated: 2026-11-12
 - **2009** — [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Last Updated: 2026-12-10
