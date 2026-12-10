@@ -11,13 +11,13 @@ series: King's Quest
 engine: 3Space (modified)
 protagonist: Connor
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-10'
 description: 'King''s Quest: Mask of Eternity (1998) is a 3D action-adventure from Sierra Studios in which Connor, a tanner from Daventry, travels through seven worlds to recover the pieces of a shattered mask, the first King''s Quest not to star a member of the royal family.'
 tags: [1990s, adventure, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest: Mask of Eternity
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -99,7 +99,7 @@ King's Quest: Mask of Eternity received polarized reviews upon release, with sco
 - **GameSpot:** 7.6/10 from Vince Broady (December 29, 1998),[^ref-26] who called it "a vast, sprawling experiment that, while falling short of its goal, is enjoyable and noteworthy nonetheless"[^ref-27]
 - **IGN:** 7.8/10 from Tal Blevins (January 9, 1999), stating that "more traditional fans of the genre will probably scoff at this one because of its combat system... but they're only going to miss a chance to play an entertaining game"[^ref-20]
 - **Electric Playground:** 7/10[^ref-26]
-- **GameRevolution:** 7/10, declaring it "good effort, Roberta, but it seems your best days are behind you"[^ref-22]
+- **GameRevolution:** B[^ref-1], declaring it "good effort, Roberta, but it seems your best days are behind you"[^ref-22]
 - **PC Gamer US:** 66%[^ref-1]
 - **Adventure Gamer:** 3.5/5 from Darris Hupp, calling it "a must-have for King's Quest fanatics" but "not a real adventure game, even though it carries the King's Quest title"[^ref-28]
 
@@ -118,9 +118,9 @@ Modern players on GOG.com have noted: "You just mustn't expect a King's Quest ga
 
 **Aggregate Scores:**
 - **GameRankings:** 71.42%[^ref-26]
-- **MobyGames Critics:** 78%[^ref-29]
+- **MobyGames Critics:** 77% (39 reviews)[^ref-29]
 - **MobyGames Players:** 3.3/5 stars[^ref-30]
-- **MyAbandonware:** 4.16/5 (71 votes, as of October 2026)[^ref-33]
+- **MyAbandonware:** 4.2/5 (71 votes)[^ref-33]
 - **IMDb:** 6.7/10 (125 votes, as of October 2026)[^ref-34]
 - **GOG.com Users:** 3.9/5 (523 ratings, 79 reviews, for the King's Quest 7+8 bundle, as of October 2026)[^ref-31]
 
@@ -177,7 +177,7 @@ In Daventry, the Wizard (Neil Ross) calls Connor over with "Come closer lad."[^r
 
 ### Technical Achievements
 
-Despite its troubled development, Mask of Eternity earned recognition for its technical accomplishments. RPG Vault gave it its "Outstanding Technical Achievement" award in its inaugural Best of 1998 awards, praising: "The environments are so detailed and expansive that it truly deserves the frequently-used word of immersion. With lips that move to synchronized voices, freely rotating camera, realistic body gestures, and believable physics, this is one engine that can bring worlds to life."[^ref-36]
+Despite its troubled development, Mask of Eternity earned recognition for its technical accomplishments. RPG Vault gave it its "Outstanding Technical Achievement" award in its inaugural Best of 1998 awards,[^ref-1] praising: "The environments are so detailed and expansive that it truly deserves the frequently-used word of immersion. With lips that move to synchronized voices, freely rotating camera, realistic body gestures, and believable physics, this is one engine that can bring worlds to life."[^ref-36]
 
 The game was Sierra's first 3D King's Quest title, representing a complete departure from the 2D cartoon and pixel art styles of earlier entries.[^ref-8] The engine supported both third-person and first-person viewpoints, 3D accelerator cards (with 3Dfx Glide support), and software rendering for systems without dedicated graphics hardware.[^ref-10]
 
@@ -270,7 +270,7 @@ Mask of Eternity's sales are disputed. Roberta Williams claimed in 1999 that it 
 
 **Awards and Nominations:**[^ref-1][^ref-24][^ref-36]
 - **Won:** Adventure Game of the Year – Digital Entertainment On-line
-- **Won:** Outstanding Technical Achievement – RPG Vault
+- **Won:** Outstanding Technical Achievement – RPG Vault[^ref-1][^ref-36]
 - **Won:** Best Adventure-RPG in 1998 – Power Play Magazine (Issue 02/1999)[^ref-29]
 - **Finalist:** Computer Gaming World's 1998 "Best Adventure" prize, which went to Grim Fandango and Sanitarium (tie)[^ref-1]
 - **Nominated:** PC Adventure Game of the Year – CNET Gamecenter, GameSpot, Computer Games Strategy Plus
@@ -364,7 +364,7 @@ Despite its flaws, some players discovered genuine enjoyment in the game's hybri
 [^ref-30]: [MobyGames – Windows Reviews](https://www.mobygames.com/game/136/kings-quest-mask-of-eternity/reviews/windows/) – user reviews, bug reports
 [^ref-31]: [GOG.com – King's Quest 7+8](https://www.gog.com/en/game/kings_quest_7_8) – user reviews, system requirements
 [^ref-32]: [Reddit – r/Sierra Discussion](https://www.reddit.com/r/Sierra/comments/1exg0zy/what_do_you_think_of_kings_quest_8_mask_of/) – fan opinions
-[^ref-33]: MyAbandonware – KQ8 Entry *(download link removed: the game is sold commercially)* – user reviews, compatibility notes; 4.16/5 from 71 votes as of October 2026
+[^ref-33]: MyAbandonware – KQ8 Entry (text-only citation) – user reviews, compatibility notes; 4.2/5 from 71 votes
 [^ref-34]: [IMDb – King's Quest VIII: Mask of Eternity](https://www.imdb.com/title/tt0192205/) – user rating (6.7/10 from 125 ratings, October 2026)
 [^ref-35]: [MobyGames – King's Quest: Mask of Eternity Credits (Windows)](https://www.mobygames.com/game/136/kings-quest-mask-of-eternity/credits/windows/) – voice cast and voice recording credits; Marc Vulcano listed under Graphics / 3D Programming
 [^ref-36]: [Internet Archive – RPG Vault 1998 Awards](https://web.archive.org/web/20030323165206/http://rpgvaultarchive.ign.com/features/specials/awards98.shtml) – Outstanding Technical Achievement award
@@ -376,7 +376,7 @@ Despite its flaws, some players discovered genuine enjoyment in the game's hybri
 [^ref-42]: [GameFAQs – Walkthrough](https://gamefaqs.gamespot.com/pc/88800-kings-quest-mask-of-eternity/faqs/2426) – in-game dialogue quotes
 [^ref-43]: [Game Studies – Louis Castle Interview](https://www.gamestudies.org/0202/pearce/) – sales figures comparison
 [^ref-44]: [Sierra Help – KQ Collection Patch](https://sierrahelp.com/Misc/KQCPatch.html) – "If you own the original AGI version of King's Quest: Quest for the Crown or King's Quest: Mask of Eternity, the patcher can add it to the collection"
-[^ref-45]: [Speedrun.com – Leaderboards](https://www.speedrun.com/kings_quest_mask_of_eternity) – Any% leaderboard (Major Glitches): Single-Segment record 33:46 by Shawluck (2023-01-26); Multi-Segment 29:54 by bulbipop (2017-01-11), checked October 2026
+[^ref-45]: [Speedrun.com – Leaderboards](https://www.speedrun.com/kings_quest_mask_of_eternity) – Any% leaderboard (Major Glitches): Single-Segment record 33:46 by Shawluck (2023-01-26); Multi-Segment 29:54 by bulbipop (2017-01-11)
 [^ref-46]: [Game Informer – New King's Quest Feature](https://www.gameinformer.com/b/features/archive/2015/07/28/passing-the-hat-an-in-depth-look-at-the-new-kings-quest.aspx) – Matt Korba quote on Connor
 [^ref-47]: [GameFAQs – Forum Discussion](https://gamefaqs.gamespot.com/boards/88800-kings-quest-mask-of-eternity/79133073) – music appreciation
 [^ref-48]: [Sierra Studios – "The Woman Behind the Mask: A Q&A with pioneer game designer Roberta Williams" (conducted by Eric Twelker), Internet Archive](https://web.archive.org/web/20010923101431/http://www.sierrastudios.com/games/mask/interview.html) – Williams on the game's spirituality theme and what the mask represents; the page notes an edited version ran in the Summer 1998 issue of Interaction Magazine
