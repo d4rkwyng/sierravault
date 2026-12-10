@@ -416,7 +416,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - Homeworld|Homeworld]] — Last Updated: 2026-12-01
 - **2000** — [[2000 - Homeworld - Cataclysm|Homeworld: Cataclysm]] — Last Updated: 2026-12-01
 - **2003** — [[2003 - Homeworld 2|Homeworld 2]] — Last Updated: 2026-11-12
-- **2015** — [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] — Last Updated: 2026-12-01
+- **2015** — [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] — Last Updated: 2026-12-10
 - **2016** — [[2016 - Homeworld - Deserts of Kharak|Homeworld: Deserts of Kharak]] — Last Updated: 2026-11-11
 - **2024** — [[2024 - Homeworld 3|Homeworld 3]] — Last Updated: 2026-11-11
 
@@ -841,7 +841,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 ## Valve
 
-- **1998** — [[1998 - Half-Life|Half-Life]] — Last Updated: 2026-12-01
+- **1998** — [[1998 - Half-Life|Half-Life]] — Last Updated: 2026-12-10
 - **1999** — [[1999 - Half-Life - Opposing Force|Half-Life: Opposing Force]] — Last Updated: 2026-11-12
 - **1999** — [[1999 - Team Fortress Classic|Team Fortress Classic]] — Last Updated: 2026-12-01
 - **2000** — [[2000 - Gunman Chronicles|Gunman Chronicles]] — Last Updated: 2026-11-12

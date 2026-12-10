@@ -10,14 +10,14 @@ series: Half-Life
 engine: GoldSrc
 protagonist: Gordon Freeman
 sierra_lineage: Sierra Published
-last_updated: "2026-12-01"
+last_updated: "2026-12-10"
 composer: [Kelly Bailey]
 description: "Half-Life is a science fiction first-person shooter developed by Valve Corporation and published by Sierra Studios, released on November 19, 1998 for Microsoft Windows."
 tags: [1990s, half-life, shooter, sierra]
 ---
 # Half-Life
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -34,7 +34,7 @@ Half-Life sold more than nine million copies by 2008[^ref-1], earning recognitio
 > **Engine:** GoldSrc[^ref-1]
 > **Composer:** Kelly Bailey[^ref-70]
 > **Platforms:** Windows, PlayStation 2, macOS, Linux[^ref-1]
-> **Release Year:** 1998
+> **Release Year:** 1998[^ref-1]
 > **Series:** Half-Life
 > **Protagonist:** Gordon Freeman
 > **Sierra Lineage:** Sierra Published
@@ -172,7 +172,7 @@ Extensive content was removed during development. Designer Ted Backman — recru
 - **The Kingpin:** Pale squishy creature with psionic attacks
 - **Mr. Friendly:** Controversial sexually suggestive creature designed by Ted Backman, dropped last minute despite being fully modeled and coded[^ref-10]
 
-The Houndeye and Bullsquid enemies were planned to return in Half-Life 2 with detailed new models but were ultimately dropped from that sequel as well[^ref-10].
+The Houndeye was set to return in Half-Life 2 with a new, more detailed model but was dropped during development, and the Bullsquid almost reappeared with a redesign but was left out of the sequel[^ref-10].
 
 A Sega Dreamcast port was developed to near-completion before Sierra cancelled it in June 2001, citing "changing market conditions"[^ref-38]. The preview version "aside from a few bugs here and there, would've been the final version of the game"[^ref-38]. This version was to include an exclusive side mission called Blue Shift, which was subsequently released for PC[^ref-39].
 
@@ -189,7 +189,7 @@ A Sega Dreamcast port was developed to near-completion before Sierra cancelled i
 | Sierra Best Sellers | November 2, 2001 | Windows | Budget re-release, DVD packaging[^ref-22][^ref-72] |
 | Decay | 2001 | PlayStation 2 | Cooperative multiplayer expansion exclusive to the PS2 port[^ref-1] |
 | Half-Life: Source | 2004 | Windows | Port of Half-Life to the Source engine[^ref-1] |
-| macOS/Linux | February 14, 2013 | macOS, Linux | Platform ports[^ref-1] |
+| macOS/Linux | February 14, 2013 | macOS, Linux | Platform ports; MobyGames instead lists macOS on January 25, 2013 and Linux on February 6, 2013[^ref-1][^ref-81] |
 | 25th Anniversary Update | November 17, 2023 | Windows | Major update with new multiplayer maps and more[^ref-45] |
 | October 2024 Update | October 12, 2024 | Windows | Security fixes, mod compatibility[^ref-46] |
 
@@ -204,7 +204,7 @@ The engine also inherited bunny hopping, a movement exploit that Deus in Machina
 
 The macOS release is a 32-bit build and needs a fix to work on macOS Catalina (10.15) or later[^ref-47].
 
-For the German market, Valve created a censored version replacing human soldiers with robots, blood with oil, and having NPCs sit down with disappointed expressions instead of dying when shot. As Newell explained, "For the version of Half-Life to be released in Germany, we have hard-coded the language setting to be German, which means that all of the humans in the game are replaced with robots, that blood is replaced with oil, that body parts are replaced with mechanical components like springs and cogs, and so on. This design was done in conjunction with the Sierra product group responsible for the German market in order to comply with Germany's laws concerning violence"[^ref-48]. This censorship was lifted in 2017 after 19 years[^ref-49].
+For the German market, a censored version replaced human enemies with robot soldiers, and friendly NPCs sat down with a disappointed look when shot rather than dying[^ref-49]. As Newell explained, "For the version of Half-Life to be released in Germany, we have hard-coded the language setting to be German, which means that all of the humans in the game are replaced with robots, that blood is replaced with oil, that body parts are replaced with mechanical components like springs and cogs, and so on. This design was done in conjunction with the Sierra product group responsible for the German market in order to comply with Germany's laws concerning violence"[^ref-48]. This censorship was lifted in 2017 after 19 years[^ref-49].
 
 ### Easter Eggs and Trivia
 
@@ -215,7 +215,7 @@ Half-Life contains numerous hidden references and secrets:
 - **Hidden Valve Logos:** The Valve logo can be seen on the HEV suit in third-person view, and in an air duct in the *Uplink* demo[^ref-29][^ref-37]
 - **Gabe Newell Room:** A secret room filled with images of Valve co-founder Gabe Newell[^ref-29]
 - **Akira References:** Level designer Brett Johnson confirmed that elevator designs were directly copied from the *Akira* manga, with texture files named "akira_elev." As Johnson stated, "Es absolutamente de Akira. Yo lo construí" ("It's absolutely from Akira. I built it")[^ref-50]
-- **Opposing Force Secret:** A reversed sound file in the expansion contains the message "To win the game you must kill me, Randall Pitchford" — referencing the Gearbox president[^ref-37]
+- **Opposing Force Secret:** A reversed sound file in the expansion contains the message "To win the game you must kill me, Randall Pitchford" — referencing Gearbox's Randy Pitchford, a lead developer of Opposing Force[^ref-37]
 
 The game was originally planned as what Monica Harrington called "the B title"—"just kind of a mediocre game" meant to build out the team before creating something more ambitious. Harrington convinced leadership that "if you do that, the company will fail" — leading to the full commitment to quality[^ref-53].
 
@@ -227,11 +227,11 @@ The game was originally planned as what Monica Harrington called "the B title"�
 | Black Mesa Security Guards (Barney) | Mike Shapiro[^ref-16] |
 | Nihilanth | Mike Shapiro[^ref-16] |
 | HEV Suit / Black Mesa Transit System Announcer / Gina Cross | Kathy Levin[^ref-16] |
-| Black Mesa Scientists | Harry S. Robins[^ref-16] |
-| HECU Soldiers | Harry S. Robins[^ref-16] |
+| Black Mesa Scientists | Harry S. Robins (and one other actor)[^ref-16] |
+| HECU Soldiers | Harry S. Robins (and one other actor)[^ref-16] |
 | HECU Commander | Harry S. Robins[^ref-16] |
 
-Additional voice work included Jon St. John as drill instructors and grunt dialogues, with Kelly Bailey providing original combat radio chatter[^ref-11]. Notably, protagonist Gordon Freeman is entirely silent throughout the game—a deliberate design choice that writer Marc Laidlaw explained: "Players create their own Gordon Freeman—a character they can identify with completely. There is nothing to jar you out of Gordon, once you're in the game. He never says anything stupid that you would never say in a million years"[^ref-54].
+Kelly Bailey voiced the original HECU combat radio chatter, which the game assembles from individual recorded words[^ref-79]. Notably, protagonist Gordon Freeman is entirely silent throughout the game—a deliberate design choice that writer Marc Laidlaw explained: "Players create their own Gordon Freeman—a character they can identify with completely. There is nothing to jar you out of Gordon, once you're in the game. He never says anything stupid that you would never say in a million years"[^ref-54].
 
 ### Soundtrack
 
@@ -241,7 +241,7 @@ The Half-Life soundtrack was composed by Kelly Bailey, who went on to score Half
 - **Tracks:** 27
 - **Total Duration:** 36:24
 - **Genre:** Ambient, industrial, rock
-- **Availability:** Free DLC for Half-Life owners on Steam (added September 24, 2014)
+- **Availability:** Free DLC for Half-Life owners on Steam (added September 24, 2014)[^ref-64]
 
 Notable tracks include Nuclear Mission Jam, Hard Technology Rock, Diabolical Adrenaline Guitar and Nepal Monastery. Kelly Bailey used Sony's Methods of Mayhem Industrial Toolkit sample pack for most of the soundtrack[^ref-65], which also draws heavily on sample libraries from Zero-G and EastWest[^ref-64]. Interestingly, the same drumbeat sample from "Hard Technology Rock" appears in the Command & Conquer: Red Alert soundtrack track "Crush"[^ref-65].
 
@@ -253,7 +253,7 @@ Some tracks in the game files are named "Prospero" — referencing Valve's cance
 
 Half-Life achieved remarkable commercial success, selling 2.5 million copies within twelve months of release[^ref-31]. By 2008 it had sold more than nine million copies[^ref-1]. The Guinness Book of World Records recognized it as the "Best-Selling First-Person Shooter of All Time" on PC in 2008[^ref-5]. The original Half-Life alone moved nearly ten million copies in retail sales, with Valve remaining tight-lipped about additional digital sales through Steam[^ref-68].
 
-The game's commercial and critical success enabled Valve to build Steam, which launched in 2003 and has since become the dominant PC gaming digital distribution platform. As Forbes reported, Gabe Newell turned Half-Life into "a nearly $10 billion fortune"[^ref-31]. The 25th anniversary was celebrated in November 2023 with a major update[^ref-45] that Valve declared "the definitive version" of the game[^ref-56].
+The game's commercial and critical success enabled Valve to build Steam, which left beta on September 12, 2003[^ref-80] and has since become the dominant PC gaming digital distribution platform. As Forbes reported, Gabe Newell turned Half-Life into "a nearly $10 billion fortune"[^ref-31]. The 25th anniversary was celebrated in November 2023 with a major update[^ref-45] that Valve declared "the definitive version" of the game[^ref-56].
 
 ### Awards
 
@@ -274,11 +274,11 @@ Sierra Entertainment presented Valve with a golden crowbar award inscribed "Cong
 
 Half-Life appeared in numerous compilations:
 - **Half-Life: Game of the Year Edition** (1999) – Includes Team Fortress Classic[^ref-72][^ref-73]
-- **Half-Life: Platinum Collection** (2002) – Bundles the Game of the Year Edition with Opposing Force, Counter-Strike and Blue Shift; also contains Uplink (not advertised in some versions) and Team Fortress Classic, and was sold as Half-Life: Generation in the UK and Brazil[^ref-74]
+- **Half-Life: Platinum Collection** (2002) – Bundles the Game of the Year Edition with Opposing Force, Counter-Strike and Blue Shift; also contains Uplink (not advertised in some versions) and Team Fortress Classic, and was also issued as Half-Life: Generation[^ref-74]
 
 ### Fan Projects
 
-Half-Life spawned an extraordinarily active modding community, facilitated by Valve's decision to make modding tools easily accessible[^ref-19]. The most significant mod, Counter-Strike, began as a free modification created by Minh "Gooseman" Le before Valve acquired it for retail release in 2000[^ref-58]. Counter-Strike became one of the most popular multiplayer games in history, with 3,000-8,000 servers running worldwide and approximately 23-25,000 players online simultaneously at its peak[^ref-58].
+Half-Life spawned an extraordinarily active modding community, facilitated by Valve's decision to make modding tools easily accessible[^ref-19]. The most significant mod, Counter-Strike, began as a free modification created by Minh "Gooseman" Le; Sierra Studios and Valve released a retail version in 2000[^ref-58]. Counter-Strike became one of the most popular multiplayer games in history, with 3,000-8,000 servers running worldwide and approximately 23-25,000 players online at the same time[^ref-58].
 
 **Black Mesa** represents the most ambitious fan project—a complete ground-up remake using the Source engine that took over fourteen years to complete. As project lead Adam Engels reflected, "If…in 2006 someone said to me 'This will be difficult. You will consider quitting multiple times, and it is going to take you at least 14 years to complete,' I am not sure I would have signed up for that"[^ref-55]. WIRED called it "the most compelling game in Half-Life's mold to come out in years"[^ref-55].
 
@@ -296,7 +296,7 @@ The community has also produced comedic content including "Freeman's Mind" and "
 
 Half-Life's historical significance lies in demonstrating that first-person shooters could deliver sophisticated narratives without sacrificing action gameplay. Where contemporaries like Quake emphasized pure combat — id Software's John Carmack having famously dismissed narrative as "a story in a porn movie" that is expected to be there but not important[^ref-34] — Valve proved that building worlds and characters would be more compelling than building shooting galleries[^ref-1].
 
-The game's design philosophy—what Marc Laidlaw described as "the narrative had to be baked into the corridors"—influenced virtually every story-driven shooter that followed[^ref-1]. Its approach to environmental storytelling, AI behavior, and seamless world design can be traced through subsequent titles from BioShock to Metro to modern Call of Duty campaigns. As one retrospective noted, Half-Life "changed people's perceptions of what a first-person shooter game could be"[^ref-63].
+The game's design philosophy—what Marc Laidlaw described as "the narrative had to be baked into the corridors"—influenced virtually every story-driven shooter that followed[^ref-1]. As one retrospective noted, Half-Life "changed people's perceptions of what a first-person shooter game could be"[^ref-63].
 
 Yet Half-Life's legacy extends beyond design influence to its role in establishing gaming's modern infrastructure. The success enabled Valve to create Steam, which revolutionized game distribution, and to develop the Source engine that powered not only Half-Life 2 but Counter-Strike: Global Offensive and countless mods. GoldSrc itself "is still regarded as one of the easiest engines for new developers to work with"[^ref-69], ensuring Half-Life's technical legacy continues through ongoing community creations.
 
@@ -379,8 +379,8 @@ Yet Half-Life's legacy extends beyond design influence to its role in establishi
 [^ref-60]: [Ars Technica – Half-Life Community Theater](https://arstechnica.com/gaming/2020/04/from-fps-to-improv-stage-half-life-as-the-new-community-theater/) – community content
 [^ref-61]: [GameFAQs – Half-Life FAQs](https://gamefaqs.gamespot.com/pc/43362-half-life/faqs) – guide listings
 [^ref-63]: [Scent of a Gamer – Half-Life retrospective](https://scentofagamer.wordpress.com/2023/11/24/half-life-retrospective/) – retrospective analysis
-[^ref-64]: [Combine Overwiki – Half-Life Soundtrack](https://combineoverwiki.net/wiki/Half-Life_soundtrack) – composer credits, technical details
-[^ref-65]: [Half-Life Fandom Wiki – Half-Life Soundtrack](https://half-life.fandom.com/wiki/Half-Life_soundtrack) – track information (27 tracks, 36:24, free Steam DLC from September 24, 2014), Methods of Mayhem sample pack, trivia
+[^ref-64]: [Combine Overwiki – Half-Life Soundtrack](https://combineoverwiki.net/wiki/Half-Life_soundtrack) – composer credits, technical details, free Steam DLC from September 24, 2014
+[^ref-65]: [Half-Life Fandom Wiki – Half-Life Soundtrack](https://half-life.fandom.com/wiki/Half-Life_soundtrack) – track information (27 tracks, 36:24), Methods of Mayhem sample pack, trivia
 [^ref-67]: [GameSpot UK – Half-Life: Interview With Gabe Newell (Wayback, 2001)](https://web.archive.org/web/20010723160349/http://extra.gamespot.co.uk/pc.gamespot/features/halflife_uk/02.html) – "about 75 per cent of the engine is our own code"
 [^ref-68]: [WIRED – Valve unveils Half-Life sales figures (2008)](https://www.wired.com/2008/12/valve-unveils-h/) – nearly 10 million retail copies of the original Half-Life
 [^ref-69]: [TheGamer – Half-Life mod Underworld: Bloodline history](https://www.thegamer.com/half-life-mod-underworld-bloodline-history-vampire-the-masquerade-bloodhunt/) – GoldSrc "one of the easiest engines for new developers"
@@ -388,8 +388,11 @@ Yet Half-Life's legacy extends beyond design influence to its role in establishi
 [^ref-71]: [Metacritic – Half-Life](https://www.metacritic.com/game/half-life/) – Metascore 96 (PC, 24 critic reviews), 87 (PS2)
 [^ref-72]: [GameFAQs – Half-Life Release Information for PC](https://gamefaqs.gamespot.com/pc/43362-half-life/data) – Game of the Year Edition US 06/28/99; Best Seller Series EU 11/02/01
 [^ref-73]: [MobyGames – Half-Life: Game of the Year Edition](https://www.mobygames.com/game/2728/half-life-game-of-the-year-edition/) – contents include Team Fortress Classic
-[^ref-74]: [MobyGames – Half-Life: Platinum Collection](https://www.mobygames.com/game/6130/half-life-platinum-collection/) – 2002, contents list, UK/Brazilian title Half-Life: Generation
+[^ref-74]: [MobyGames – Half-Life: Platinum Collection](https://www.mobygames.com/game/6130/half-life-platinum-collection/) – 2002, contents list, alternate title Half-Life: Generation
 [^ref-75]: Jeff Green. [Computer Gaming World – Half-Life review (via GameSpot, Wayback)](https://web.archive.org/web/20020209221334/http://www.gamespot.com/action/halflif/review_cgw.html) – "one of the best games of any year, an instant classic"
 [^ref-76]: [Academy of Interactive Arts & Sciences – Interactive Achievement Awards winners (Wayback, 1999)](https://web.archive.org/web/19990909080737/http://www.interactive.org:80/iaa/99winners.html) – personal computer category: Action Game of the Year and Computer Game of the Year, Half-Life, Sierra Studios/Valve
 [^ref-77]: [Academy of Interactive Arts & Sciences – Half-Life award page (Wayback, 2000)](https://web.archive.org/web/20000306035858/http://www.interactive.org:80/iaa/halflife.html) – Action Game, Half-Life, Sierra Studios/Valve; accepted on behalf of Sierra Studios by Dave Grenewetzki
 [^ref-78]: [Computer Gaming World #177 (April 1999) – Premier Awards, "Game of the Year"](https://archive.org/details/Computer_Gaming_World_Issue_177) – Half-Life named Game of the Year; "Rarely has a game been more deserving of being named Game of the Year"
+[^ref-79]: [Combine OverWiki – Hazardous Environment Combat Unit](https://combineoverwiki.net/wiki/Hazardous_Environment_Combat_Unit) – HECU voice actors, Kelly Bailey radio chatter
+[^ref-80]: [Wikipedia – Steam (service)](https://en.wikipedia.org/wiki/Steam_(service)) – Steam released out of beta September 12, 2003
+[^ref-81]: [MobyGames – Half-Life: releases](https://www.mobygames.com/game/155/half-life/releases/) – Macintosh Jan 25, 2013; Linux Feb 6, 2013; Windows Nov 19, 1998 (US, Canada)
