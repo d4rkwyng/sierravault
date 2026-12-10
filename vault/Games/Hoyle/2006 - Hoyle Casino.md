@@ -10,7 +10,7 @@ series: Hoyle Casino
 engine: Unknown
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 description: Hoyle Casino 2006 is a casino simulation for Windows PC, released in
   the US on September 27, 2005 by Encore Software, with more than 500 variants of
   16 casino games.
@@ -18,13 +18,13 @@ tags: [2000s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 2006
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
 Hoyle Casino 2006 is a casino simulation game for Windows PC, released in the United States on September 27, 2005[^ref-1][^ref-2][^ref-3]. It was published by [[Encore Software]][^ref-1][^ref-6]; GameFAQs and Metacritic credit Sierra Entertainment as developer[^ref-1][^ref-3], while Wikipedia's series overview lists Encore as the series' developer and publisher from 2005 to 2016[^ref-4]. Giant Bomb and GameSpot likewise list Encore Software as publisher and Sierra as developer[^ref-21][^ref-24]. It belongs to the Hoyle Casino series, which began in 1996 as a spin-off of the Hoyle's Official Book of Games series[^ref-4]. GameFAQs' product description carries the Hoyle tagline "The official name in gaming"[^ref-16].
 
-The game offers more than 500 variants of 16 popular casino games[^ref-5][^ref-18]. GameFAQs' product description highlights Texas Hold'em, slots and video poker, and table games, plus an official rulebook, and bills the package as "New for 2006"[^ref-16]. Encore's product page describes it as "set in a realistic Vegas environment"[^ref-18], and in October 2005 it was the featured product on Encore's homepage[^ref-19]. The ESRB rated it E for Everyone, with content descriptors for Mild Language and Simulated Gambling[^ref-6][^ref-16].
+The game offers more than 500 variants of 16 popular casino games[^ref-5][^ref-18]. GameFAQs' product description highlights Texas Hold'em, slots and video poker, and table games, plus an official rulebook, and bills the package as "New for 2006"[^ref-16]. Encore's product page describes it as "set in a realistic Vegas environment"[^ref-18], and in October 2005 it was a featured product on Encore's homepage[^ref-19]. The ESRB rated it E for Everyone, with content descriptors for Mild Language and Simulated Gambling[^ref-6][^ref-16].
 
 > [!info]- Game Info
 > **Developer:** Sierra Entertainment[^ref-1][^ref-3]
@@ -132,10 +132,9 @@ No information regarding cut content or removed features is available in researc
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Initial Release | September 27, 2005 | Windows PC | US retail release, Encore Software[^ref-1][^ref-16] |
-| Review | August 22, 2005 | Windows PC | Date of GameZone's review of the game[^ref-28] |
 | Alternate Date | August 10, 2005 | Windows PC | Initial release date listed by IGN[^ref-8] |
 | Amazon listing | August 1, 2005 | Windows PC | Amazon.com "Date First Available" (a catalog date, not necessarily a release date); manufacturer Encore Software, item model number 20586[^ref-27] |
-| Trial | By December 2006 (archived) | Windows PC | Encore's Hoyle site offered a 60-minute full-featured trial (412 MB download), with the full version at $19.99[^ref-20] |
+| Trial | December 2006 | Windows PC | Encore's Hoyle site offered a 60-minute full-featured trial (412 MB download), with the full version at $19.99[^ref-20] |
 
 Wikipedia lists the following Hoyle Casino editions; its list does not include Hoyle Casino 2006 itself[^ref-4]:
 
@@ -194,7 +193,7 @@ Hoyle Casino 2006 is one of the Hoyle titles released under Encore Software afte
 ## Downloads
 
 **Purchase / Digital Stores**
-- No Steam or GOG listing as of November 2026
+- No Steam or GOG listing
 - GOG Dreamlist: [Hoyle Casino 2006 on the GOG Dreamlist](https://www.gog.com/dreamlist/game/hoyle-casino-2006)[^ref-29]
 - Physical copies may be found through retro retailers
 
