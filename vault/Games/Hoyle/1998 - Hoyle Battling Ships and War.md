@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 composer: [Evan Schiller]
 description: Hoyle Battling Ships And War is a 1998 Sierra On-Line compilation for Windows
   pairing Battling Ships, a Battleship variant, with the card game War.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle-s-official-book-of-games, sierra]
 ---
 # Hoyle Battling Ships And War
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -81,7 +81,7 @@ No contemporary reviews from gaming publications have been documented for Hoyle 
 **Aggregate Scores:**
 - **Metacritic:** tbd (0 critic reviews)[^ref-22]
 - **MobyGames:** no rating (no votes)[^ref-1]
-- **MyAbandonware (Users):** 5/5 from 2 votes (community rating, October 2026)[^ref-17]
+- **MyAbandonware (Users):** 5/5 from 2 votes (community rating)[^ref-17]
 
 Running the game today takes legacy Windows or emulation. In DOSBox Staging's tracker, the Windows 3.1 executable is listed among Windows 3.1 titles that use PE32-type executables and need a specific CPU setting to avoid crashing[^ref-6].
 
@@ -293,7 +293,7 @@ Hoyle Battling Ships And War is a minor entry in Sierra's Hoyle line: a small pa
 [^ref-11]: [MobyGames – Eric Tangborn](https://www.mobygames.com/person/27396/eric-tangborn/) – QA analyst credit
 [^ref-12]: [MobyGames – Torsten Reinl](https://www.mobygames.com/person/23208/torsten-reinl/) – QA analyst credit
 [^ref-13]: [NeverDieMedia – Hoyle Battling Ships and War](https://www.neverdiemedia.com/products/hoyle-battling-ships-and-war) – used retail listing (Windows, Sierra, 1998, CD)
-[^ref-17]: [MyAbandonware – Hoyle Battling Ships and War](https://www.myabandonware.com/game/hoyle-battling-ships-and-war-djz) – user rating (5/5, 2 votes as of 2026-10-09), download metadata
+[^ref-17]: [MyAbandonware – Hoyle Battling Ships and War](https://www.myabandonware.com/game/hoyle-battling-ships-and-war-djz) – user rating (5/5, 2 votes), download metadata
 [^ref-18]: [Hoyle's Official Book of Games (Wikipedia)](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – series history (1989–2016, initially Sierra On-Line); lists Hoyle Battling Ships & War (1998)
 [^ref-21]: [MobyGames – Hoyle Battling Ships and War credits](https://www.mobygames.com/game/78846/hoyle-battling-ships-and-war/credits/) – full credits: designer, executive producer, lead engineer, composer, ten voice actors, script writers, Clatter and Din Studios
 [^ref-22]: [Metacritic – Hoyle Battling Ships and Wars](https://www.metacritic.com/game/hoyle-battling-ships-and-wars/) – Metascore tbd, no critic or user reviews
