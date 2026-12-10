@@ -10,7 +10,7 @@ series: Earthsiege / Metaltech
 engine: Darkstar
 protagonist: Harabec Weathers (Human Campaign) / Prometheus (Cybrid Campaign)
 sierra_lineage: Core Sierra
-last_updated: "2026-12-01"
+last_updated: "2026-12-10"
 composer: [Timothy Steven Clarke (Loudmouth Studios)]
 description: Starsiege is a mecha-style vehicle simulation game developed by Dynamix
   and published by Sierra On-Line, released in March 1999 for Microsoft Windows.
@@ -18,11 +18,11 @@ tags: [1990s, earthsiege-metaltech, sierra, simulation]
 ---
 # Starsiege
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
-Starsiege is a mecha-style vehicle simulation game developed by [[Dynamix]] and published by [[Sierra On-Line]], released in March 1999 for Microsoft Windows; GameSpot's preview and Wikipedia give March 19, while PCGamingWiki lists March 24.[^ref-1][^ref-35][^ref-40] It was the last game in the Earthsiege series,[^ref-33] which GameRevolution said "for a long time has been seen as the only real competition to the vaunted Mechwarrior games."[^ref-20] Set in the year 2829, Starsiege depicts the conflict between humanity and the artificially intelligent Cybrid war machines across the solar system, with separate campaigns letting players fight the war from both the human and the Cybrid side.[^ref-3]
+Starsiege is a mecha-style vehicle simulation game developed by [[Dynamix]] and published by [[Sierra On-Line]], released in March 1999 for Microsoft Windows. MobyGames and PCGamingWiki list March 24, 1999; GameSpot's preview of the gold build gave a planned date of March 19, and Dynamix's February 24 announcement had targeted March 15.[^ref-56][^ref-40][^ref-35][^ref-54] It was the last game in the Earthsiege series,[^ref-33] which GameRevolution said "for a long time has been seen as the only real competition to the vaunted Mechwarrior games."[^ref-20] Set in the year 2829, Starsiege depicts the conflict between humanity and the artificially intelligent Cybrid war machines across the solar system, with separate campaigns letting players fight the war from both the human and the Cybrid side.[^ref-3]
 
 The game arrived at a pivotal moment for the mech simulation genre, beating competitors MechWarrior 3, Heavy Gear II, and Slave Zero to market.[^ref-4] Starsiege's 3D graphics ran on the Darkstar engine[^ref-40]—the same engine behind the Starsiege: Tribes multiplayer shooter, released in late 1998.[^ref-5] The game shipped with a printed 184-page manual and a 152-page full-color Compendium of the Starsiege universe's backstory.[^ref-6] Mark Hamill voiced the rebel leader Harabec Weathers.[^ref-7]
 
@@ -81,7 +81,7 @@ Starsiege received mixed to positive reviews upon release, with critics praising
 
 CNET Gamecenter's Paul Schuytema offered the most enthusiastic assessment at 9/10,[^ref-1] declaring "This game is easily the best of the lot, across the whole board. It's beautiful, engrossing, exciting, full of rich story in a sweeping universe, and most important, it's a blast to play."[^ref-8] IGN's Tal Blevins gave a 7.7/10, praising the intuitive controls and graphics while positioning it as an indicator of "what the next gen mech sims are capable of."[^ref-18]
 
-PC Gamer US awarded 80% in their June 1999 issue, advising readers to "Learn the controls, and you'll get your money's worth out of this one."[^ref-28] PC Zone UK was more generous with 88/100.[^ref-29] GameRevolution gave a B+ (approximately 8/10), calling it "a commendable effort rife with addictive action, stellar graphics, and unforgettable atmosphere."[^ref-20] GameOver provided 82%, though their reviewer was highly critical of the OpenGL performance issues.[^ref-19]
+PC Gamer US awarded 80% in their June 1999 issue, advising readers to "Learn the controls, and you'll get your money's worth out of this one."[^ref-28] PC Zone UK was more generous with 88/100, in a review GameRankings dates to August 2001.[^ref-29] GameRevolution gave a B+ (approximately 8/10), calling it "a commendable effort rife with addictive action, stellar graphics, and unforgettable atmosphere."[^ref-20] GameOver provided 82%, though their reviewer was highly critical of the OpenGL performance issues.[^ref-19]
 
 Next Generation praised the game as "a worthy successor to the Earthsiege series [that] should be just as attractive to fans of Heavy Gear or Mechwarrior II."[^ref-1] However, Tom Chick at Strategy Plus offered a more negative assessment, writing that "Starsiege may have beat Mechwarrior 3, Heavy Gear II, and Slave Zero to the shelves, but otherwise it doesn't contribute much to the genre."[^ref-4]
 
@@ -161,9 +161,9 @@ The Direct3D driver was put on indefinite hold after Dynamix could not work arou
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0.0.0 | March 1999 | Windows | Initial release[^ref-38] |
-| 1.0.0.2 | 1999 | Windows | First patch[^ref-38] |
-| 1.0.0.3 | 1999 | Windows | Additional fixes[^ref-38] |
-| 1.004 | 1999 | Windows | Final official patch, adds Mission Editor[^ref-30] |
+| 1.0.0.2 | Undated | Windows | First patch[^ref-38] |
+| 1.0.0.3 | Undated | Windows | Additional fixes[^ref-38] |
+| 1.004 | Undated | Windows | Final official patch, adds Mission Editor[^ref-30] |
 | Freeware | 2015 | Windows | Hi-Rez Studios free release (live by July, publicized October)[^ref-50] |
 
 ### Technical Issues
@@ -311,8 +311,9 @@ The game's legacy is complicated by its commercial failure, which CNET Gamecente
 [^ref-48]: [Epic Games Store – Starsiege: Deadzone (Archived July 2025)](https://web.archive.org/web/20250709192150/https://store.epicgames.com/en-US/p/starsiege-deadzone) – description, 07/18/23 release date, "Unavailable" status; live listing now removed
 [^ref-49]: [Internet Archive – Starsiege Patches](https://archive.org/details/StarsiegePatches) – patch preservation
 [^ref-50]: [Polygon – Download all the Tribes and Starsiege games for free right now](https://www.polygon.com/2015/10/30/9646074/tribes-free-downloads-pc-ps2) – Oct 30, 2015; Hi-Rez site live since July, Tribes IP held since 2010
-[^ref-51]: [Steam News API – Starsiege: Deadzone – "Starsiege: Deadzone - Store Page Update" (gid 5750603429273922411)](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2170420&count=100) – Prophecy Games, February 14, 2024: "temporarily retiring the store page"
-[^ref-52]: [Steam News API – Starsiege: Deadzone – "Server Discontinuance" (gid 5762994032391614645)](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2170420&count=100) – Prophecy Games, April 18, 2024: "discontinue servers for Starsiege: Deadzone"
+[^ref-51]: [Steam News API – Starsiege: Deadzone – "Starsiege: Deadzone - Store Page Update" (gid 5750603429273922411)](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2170420&count=100) – Prophecy Games, February 2024: "temporarily retiring the store page"
+[^ref-52]: [Steam News API – Starsiege: Deadzone – "Server Discontinuance" (gid 5762994032391614645)](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2170420&count=100) – Prophecy Games, April 2024: "discontinue servers for Starsiege: Deadzone"
 [^ref-53]: [MobyGames – Starsiege (Archived December 2025)](https://web.archive.org/web/20251213235730/https://www.mobygames.com/game/364/starsiege/) – Wayback snapshot, 13 Dec 2025: "Critics 79% (25)"
 [^ref-54]: [GameDaily – Dynamix Finishes Starsiege (Archived May 2001)](https://web.archive.org/web/20010520134922/http://www.gamedaily.com/news/february_99/2_24/index.shtml) – February 24, 1999: "The company initially plans to ship 250,000 units of the sci-fi game"
 [^ref-55]: [CNET Gamecenter – Game Spin by Mark Asher (Archived June 2000)](https://web.archive.org/web/20000614023813/http://gamecenter.com/News/Item/Textonly/0,78,0-3226,00.html) – PC Data sales through end of July 1999: Starsiege "sold a pitiful 36,000 copies"
+[^ref-56]: [MobyGames – Starsiege releases](https://www.mobygames.com/game/364/starsiege/releases/) – "Mar 24, 1999 Release" (US, Sierra On-Line); June 1999 release; Aug 2015 freeware release
