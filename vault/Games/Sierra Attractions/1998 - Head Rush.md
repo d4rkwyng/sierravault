@@ -10,7 +10,7 @@ series: You Don't Know Jack
 engine: null
 protagonist: N/A
 sierra_lineage: Sierra Published
-last_updated: '2026-12-05'
+last_updated: '2026-12-10'
 description: Head Rush, also known as You Don't Know Jack HeadRush, is a 1998 teen-oriented
   trivia spin-off of the You Don't Know Jack series, developed by Berkeley Systems and
   Jellyvision and published by Sierra On-Line under its Sierra Attractions label.
@@ -18,7 +18,7 @@ tags: [1990s, sierra, you-don-t-know-jack]
 ---
 # Head Rush
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 10, 2026</small>
 
 ## Overview
 
@@ -44,7 +44,7 @@ Head Rush does not have a traditional story, as it is structured as a trivia gam
 
 The game's personality comes through its presentation rather than a plot. The WAP Journal's reviewer described the pace as "frantic enough" with "enough stupid jokes and wisecracking that it is entertaining"[^ref-7].
 
-The box copy made clear that the content was aimed at teens and was not meant for older players[^ref-7]. The WAP Journal's reviewer found the questions fairly simple except those on 1990s TV and movie culture[^ref-7], and the 2013 Steam release describes its content as "trivia about the teen-y topics of the day"[^ref-10].
+The box copy made clear that the content was aimed at teens and was not meant for older players[^ref-7]. The WAP Journal's reviewer found the questions fairly simple except those on 1990s TV and movie culture[^ref-7], and the Steam store page describes its content as "trivia about the teen-y topics of the day"[^ref-10].
 
 ## Gameplay
 
@@ -79,6 +79,8 @@ Once each round, a player who is stuck on a question can force an opponent to an
 ### Contemporary Reviews
 
 MobyGames records a critic average of 78% from nine critic ratings[^ref-5]. In the January/February 2001 issue of the Washington Apple Pi Journal, reviewer Brian Mason gave the game six slices out of a pie of eight. He found the questions fairly simple apart from those on 1990s TV and movie culture, and said the game was entertaining[^ref-7].
+
+Macworld's January 1999 games roundup gave the Mac version four mice out of five. It called HeadRush "the latest mind-bender from the maker of You Don't Know Jack", aimed "at a younger crowd", and listed it at $29.95[^ref-28].
 
 In a 2001 player review on MobyGames, Adam Baratz was more critical: "Head Rush on the other hand assumes that teenagers have the maturity and intelligence of someone in Kindergarten. The humor takes a big shift towards the low-brow toilet end of the humor spectrum, assuming that teens think that gross-out humor is the name of the game"[^ref-5].
 
@@ -144,7 +146,7 @@ Compared to the main *You Don't Know Jack* games, Head Rush changed its art styl
 **Media Format:**
 - **Original Release:** CD-ROM[^ref-4]
 - **Content Rating:** ESRB Teen (Windows and Macintosh)[^ref-4]
-- **Digital Release:** Download (Steam, 2013)[^ref-10]
+- **Digital Release:** Download (Steam)[^ref-10]
 
 ### Version History
 
@@ -152,11 +154,11 @@ Compared to the main *You Don't Know Jack* games, Head Rush changed its art styl
 |---------|------|----------|-------|
 | Original | August 31, 1998 | Windows | Release date per Wikipedia and Metacritic[^ref-14][^ref-3]; Sierra's May 1998 lineup listed it for August[^ref-23]; PCGamingWiki lists April 20, 1998[^ref-11] |
 | Original | 1998 | Macintosh | Mac release[^ref-4] |
-| Steam | Undated | Windows | Digital re-release by Jackbox Games[^ref-10] |
+| Steam | Undated | Windows | Digital re-release by Jackbox Games; the store page displays the original release date, Apr 20, 1998[^ref-10] |
 
 ### Technical Issues
 
-One retailer lists the original release as for 32-bit Windows systems and Mac OS 9 or below[^ref-6]. The 2013 Steam release supports Windows XP through Windows 8 and runs at a maximum resolution of 640x480. It is Windows-only[^ref-10].
+One retailer lists the original release as for 32-bit Windows systems and Mac OS 9 or below[^ref-6]. The Steam version supports Windows XP through Windows 8 and runs at a maximum resolution of 640x480. It is Windows-only[^ref-10].
 
 Steam also sells the game in the YOU DON'T KNOW JACK Classic Pack, a package of nine *You Don't Know Jack* games that includes Head Rush[^ref-27]. PCGamingWiki lists the developer's website shop as selling it in a bundle with eight other *You Don't Know Jack* games, available only in the United States, Canada, the United Kingdom, the European Union, and Brazil[^ref-11].
 
@@ -179,7 +181,7 @@ A Head Rush demo with a short set of sample questions was included on several ot
 - Hoyle Word Games (1999)
 - You Don't Know Jack: Volume 4: The Ride
 
-The game is sold on its own on Steam, for $2.99 as of November 2026[^ref-10]. It is also available in the YOU DON'T KNOW JACK Classic Pack, a bundle with eight other *You Don't Know Jack* games[^ref-27].
+The game is sold on its own on Steam, for $2.99[^ref-10]. It is also available in the YOU DON'T KNOW JACK Classic Pack, a bundle with eight other *You Don't Know Jack* games[^ref-27].
 
 ### Collections
 
@@ -231,3 +233,4 @@ The Steam store pitches the game to players who were teens in the late 1990s, as
 [^ref-25]: [Wayback Machine – Sierra Attractions: Trivia, Oct 1999](https://web.archive.org/web/19991021211638/http://sierra.com/attractions/trivia/) – trivia lineup lists YDKJ volumes, Austin Powers Operation: Trivia and HeadRush
 [^ref-26]: [Wired – Berkeley Systems Acquired by CUC (Apr 1997)](https://web.archive.org/web/20191121034022/https://www.wired.com/1997/04/berkeley-systems-acquired-by-cuc/) – maker of YDKJ and After Dark acquired by CUC International; financial details not announced
 [^ref-27]: [Steam – YOU DON'T KNOW JACK Classic Pack](https://store.steampowered.com/sub/33692/) – package of nine YDKJ games including HEADRUSH
+[^ref-28]: [Macworld – Name Your Game, by Michael Gowan (Jan 31, 1999)](https://www.macworld.com/article/1014791/gamesgames.html) – games roundup: HeadRush rated 4.0 mice, "aims at a younger crowd", Berkeley Systems, $29.95
