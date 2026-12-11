@@ -103,7 +103,7 @@ Giant Bomb's wiki notes that "the game was overall better received than Police Q
 
 **Aggregate Scores:**
 - **GameRankings:** 70%[^ref-1]
-- **MobyGames:** 69% (27 critic ratings, as of November 2026)[^ref-9]
+- **MobyGames:** 69% (28 critic ratings)[^ref-9]
 - **IMDb:** 6.7/10 (38 ratings, November 2025 snapshot)[^ref-7]
 - **Metacritic:** 6.8/10 user score (6 ratings)[^ref-16]
 - **Steam:** 78% positive (113 reviews)[^ref-5]
@@ -327,7 +327,7 @@ The game's transition from the Police Quest adventure format to real-time tactic
 [^ref-6]: [Internet Archive – AllGame Review](https://web.archive.org/web/20141116181925/http://www.allgame.com/game.php?id=13475&tab=review) – Peter Suciu review, Gates involvement, realism claims, mission settings
 [^ref-7]: [IMDb – Police Quest: SWAT 2 (Wayback snapshot, November 1, 2025)](https://web.archive.org/web/20251101104156/https://www.imdb.com/title/tt1855309/) – voice cast, plot summary, user rating
 [^ref-8]: [CheatCC – Strategy Guide (Wayback Machine, April 2008)](https://web.archive.org/web/20080423091554/http://www.cheatcc.com/pc/sg/police_quest_swat_2.html) – AI description, mission structure, evidence and final briefing
-[^ref-9]: [MobyGames – Police Quest: SWAT 2](https://www.mobygames.com/game/153/police-quest-swat-2/) – critic average (69%, 27 ratings, November 2026), "Included in" compilation list, technical specs, player reviews, trivia
+[^ref-9]: [MobyGames – Police Quest: SWAT 2](https://www.mobygames.com/game/153/police-quest-swat-2/) – critic average (69%, 28 ratings), "Included in" compilation list, technical specs, player reviews, trivia
 [^ref-10]: [IGN – SWAT 2 Review](https://www.ign.com/articles/1998/08/12/swat-2) – Jason Bates review, score, gameplay critique
 [^ref-11]: [GameSpot – Police Quest: SWAT 2 Review](https://www.gamespot.com/reviews/police-quest-swat-2-review/1900-2533216/) – Scott Krol review, score, gameplay criticism
 [^ref-12]: [Internet Archive – PC Gamer Review](https://web.archive.org/web/20000311204758/http://www.pcgamer.com/reviews/64.html) – Stephen Poole review (November 1998), 52%, system requirements, multiplayer specs, $50,000 budget exploit
@@ -343,7 +343,7 @@ The game's transition from the Police Quest adventure format to real-time tactic
 [^ref-22]: [PCGamingWiki – Police Quest: SWAT 2](https://www.pcgamingwiki.com/wiki/Police_Quest:_SWAT_2) – low FPS, high-resolution stability, serial-modem LAN, release date
 [^ref-23]: [Amazon – Police Quest SWAT 2 XP](https://www.amazon.com/Police-Quest-Swat-2-XP-pc/dp/B000NM1176) – XP compatible version info
 [^ref-24]: [Steam – Police Quest: SWAT 2 (App 607120)](https://store.steampowered.com/app/607120/) – store page release date Jun 30, 1998; developer Yosemite Entertainment, publisher Sierra, Activision
-[^ref-25]: [GameFAQs – Police Quest: SWAT Generation](https://gamefaqs.gamespot.com/pc/958951-police-quest-swat-generation/faqs) – compilation release info
+[^ref-25]: [GameFAQs – Police Quest: SWAT Generation, release data](https://gamefaqs.gamespot.com/pc/958951-police-quest-swat-generation/data) – EU release 04/02/04, Sierra Entertainment
 [^ref-26]: [Steam Workshop – SWAT 2 Music Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2819088076) – fan project, user comments
 [^ref-27]: [Neoseeker – SWAT 2 FAQs](https://www.neoseeker.com/swat2/faqs/) – walkthrough info, series listing
 [^ref-28]: [GameSpot – Sierra Plans for the Future](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) – Sierra FX brand, Cendant Software, brand restructuring
