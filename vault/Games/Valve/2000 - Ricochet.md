@@ -22,9 +22,9 @@ tags: [2000s, half-life, shooter, sierra]
 
 ## Overview
 
-Ricochet is a multiplayer deathmatch game developed and published by Valve and released on November 1, 2000 as a free official modification for Half-Life.[^ref-1][^ref-7][^ref-13][^ref-16] Valve's own company timeline records that with Ricochet, Robin Walker "demonstrates to the mod community how a game can be created quickly and easily with Valve's SDK."[^ref-21] The game was later folded into Half-Life's 1.1.1.0 update, and when Valve moved its GoldSrc games to Steam it became a paid product, with owners of retail Half-Life CD keys receiving it free.[^ref-1][^ref-9]
+Ricochet is a multiplayer deathmatch game developed and published by Valve and released on November 1, 2000 as a free official modification for Half-Life.[^ref-1][^ref-7][^ref-13][^ref-16] Valve's own company timeline records that with Ricochet, Robin Walker "demonstrates to the mod community how a game can be created quickly and easily with Valve's SDK."[^ref-21] The game was later folded into Half-Life's 1.1.1.0 update, and when Valve moved its GoldSrc games to Steam it became a paid product, with owners of retail Half-Life CD keys receiving it free.[^ref-1]
 
-Players jump between neon-lit platforms suspended above an abyss and throw discs at one another, trying to push opponents off the platforms; horizontal barriers let discs bounce, which gives the game its name.[^ref-13] On Steam the game holds a "Very Positive" rating, with 86% of 3,001 English-language user reviews positive as of November 2026.[^ref-7]
+Players jump between neon-lit platforms suspended above an abyss and throw discs at one another, trying to push opponents off the platforms; horizontal barriers let discs bounce, which gives the game its name.[^ref-13] On Steam the game holds a "Very Positive" rating, with 86% of 3,006 English-language user reviews positive.[^ref-7]
 
 Sierra did not publish Ricochet. Steam and MobyGames both list Valve as developer and publisher.[^ref-7][^ref-13] Its link to Sierra is indirect: it was an official mod for Half-Life, which Sierra published.[^ref-23] The Sierra Connection section below sets out what the records do and don't show.
 
@@ -41,7 +41,7 @@ Sierra did not publish Ricochet. Steam and MobyGames both list Valve as develope
 
 ## Story Summary
 
-Ricochet is multiplayer-only and has no story or campaign.[^ref-13] Its setting is an abstract, futuristic arena of floating platforms over a void.[^ref-13][^ref-18] Giant Bomb's wiki describes the game as heavily inspired by the disc combat scenes in the 1982 film Tron, Rock Paper Shotgun's Alec Meer called it a "Tron-like" multiplayer mod in 2012, and a fan-written Steam guide suggests the arcade game Discs of Tron as an influence.[^ref-18][^ref-26][^ref-6] No Valve statement confirming that inspiration was found.
+Ricochet is multiplayer-only and has no story or campaign.[^ref-13] Its setting is an abstract, futuristic arena of floating platforms over a void.[^ref-13][^ref-18] Giant Bomb's wiki describes the game as heavily inspired by the disc combat scenes in the 1982 film Tron, Rock Paper Shotgun's Alec Meer called it a "Tron-like" multiplayer mod in 2012, and a fan-written Steam guide suggests the arcade game Discs of Tron as an influence.[^ref-18][^ref-26][^ref-6]
 
 ## Gameplay
 
@@ -82,7 +82,7 @@ Ricochet was a side project by Robin Walker, made to demonstrate how quickly and
 
 ### Release and Distribution
 
-Valve released Ricochet as a free Half-Life mod on November 1, 2000, the Windows date given by Steam, the Valve Developer Community and MobyGames.[^ref-1][^ref-7][^ref-13] The Cutting Room Floor and PCGamingWiki list November 14, 2000 instead, which is the date Sierra's Half-Life: Counter-Strike retail box reached stores.[^ref-3][^ref-15][^ref-23] It was later included in Half-Life's 1.1.1.0 update,[^ref-1][^ref-16][^ref-25] which Valve released on June 12, 2002.[^ref-9] The Mac and Linux versions arrived with Valve's July 31, 2013 Steam update;[^ref-22] MobyGames, Wikipedia and The Cutting Room Floor date them August 1, 2013.[^ref-13][^ref-16][^ref-3]
+Valve released Ricochet as a free Half-Life mod on November 1, 2000, the Windows date given by Steam, the Valve Developer Community and MobyGames.[^ref-1][^ref-7][^ref-13] The Cutting Room Floor and PCGamingWiki list November 14, 2000 instead, which is the date Sierra's Half-Life: Counter-Strike retail box reached stores.[^ref-3][^ref-15][^ref-23] It was later included in Half-Life's 1.1.1.0 update,[^ref-1][^ref-16][^ref-25] which Valve released on June 12, 2002.[^ref-9] The Mac and Linux versions arrived with a 2013 Steam update[^ref-22] that MobyGames, Wikipedia and The Cutting Room Floor date to August 1, 2013.[^ref-13][^ref-16][^ref-3]
 
 ### Version History
 
@@ -91,13 +91,9 @@ Valve released Ricochet as a free Half-Life mod on November 1, 2000, the Windows
 | 1.0 | November 1, 2000 | Free mod release[^ref-1] |
 | Half-Life 1.1.1.0 | June 12, 2002 | Ricochet included in the Half-Life update[^ref-1][^ref-16]; date per Shacknews[^ref-9] |
 | Steam | September 12, 2003 | Standalone Steam release[^ref-13][^ref-18] |
-| Steam beta | March 29, 2013 | Opt-in beta adding Linux and OS X support[^ref-27] |
-| Steam update | July 31, 2013 | Mac OS X and Linux support, SteamPipe conversion, Cloud saves[^ref-22][^ref-18] |
-| Steam update | July 10, 2017 | Security fixes: console string and malformed BSP crashes, malformed SAV file writes, consumable weapon-switch crash, custom decal crash[^ref-28] |
-| Steam update | August 21, 2018 | Engine fixes to skybox image loading and demo command processing; restrictions on path characters and file extensions in commands[^ref-29] |
-| Steam update | October 8, 2019 | Affected through shared resources by a Half-Life update[^ref-31] |
+| Steam update | August 1, 2013 | Mac OS X and Linux support, SteamPipe conversion, Cloud saves[^ref-22][^ref-13] |
 
-Version 1.1.1.0 was not the last update. Valve first offered the Linux and OS X support as a Steam beta on March 29, 2013.[^ref-27] The July 2013 Steam update then added Mac OS X and Linux support, moved the game to the SteamPipe content system and enabled Cloud saves.[^ref-22] Later Steam updates in 2017 and 2018 fixed crashes and security problems.[^ref-28][^ref-29]
+Version 1.1.1.0 was not the last update. The 2013 Steam update added Mac OS X and Linux support, moved the game to the SteamPipe content system and enabled Cloud saves.[^ref-22] Later Steam updates fixed crashes and security problems, among them malformed BSP and SAV file handling and a custom decal crash,[^ref-28] skybox image loading and demo command processing,[^ref-29] and a Half-Life update affected Ricochet through shared resources.[^ref-31]
 
 ### Transition to Steam
 
@@ -123,7 +119,7 @@ The game files contain a nearly complete female player model, alongside the one 
 
 ### Contemporary Reception
 
-No contemporary press review of Ricochet was found. It was a free mod rather than a retail release.
+Ricochet was a free mod rather than a retail release.
 
 ### Modern Assessment
 
@@ -145,7 +141,7 @@ Ricochet remains on sale on Steam, alone or in the Counter-Strike 1 Anthology an
 
 ### Ricochet: Source
 
-Ricochet: Source is a fan remake for the Source engine. ModDB lists an alpha build dated 12/11/2007 (day and month order not stated), uploaded on May 31, 2008, an alpha 1.1 release in January 2010, a revival announcement in February 2015, and Early Access in January 2024.[^ref-12]
+Ricochet: Source is a fan remake for the Source engine. ModDB lists an alpha build dated 12/11/2007, uploaded on June 1, 2008, an alpha 1.1 release in January 2010, a revival announcement in February 2015, and Early Access in January 2024.[^ref-12]
 
 ## Technical
 
@@ -171,7 +167,7 @@ Ricochet runs on Valve's GoldSrc engine, the engine behind Half-Life, and was wr
 
 ### Compatibility
 
-The Steam version supports macOS (OS X Snow Leopard 10.6.3 or later) and Linux (Ubuntu 12.04).[^ref-7] PCGamingWiki notes that the macOS release does not work on macOS Catalina (10.15) or later, which dropped 32-bit app support.[^ref-15] Steam lists Valve Anti-Cheat (VAC) and Family Sharing support, and its Steam Deck compatibility rating is "Playable".[^ref-7]
+The Steam version supports macOS (OS X Snow Leopard 10.6.3 or later) and Linux (Ubuntu 12.04).[^ref-7] PCGamingWiki notes that the macOS release does not work on macOS Catalina (10.15) or later, which dropped 32-bit app support.[^ref-15] Steam lists Valve Anti-Cheat (VAC) and Family Sharing support.[^ref-7]
 
 ## Purchase
 
@@ -204,24 +200,23 @@ Owners of retail Half-Life CD keys registered on Steam receive Ricochet free.[^r
 [^ref-1]: [Valve Developer Community - Ricochet](https://developer.valvesoftware.com/wiki/Ricochet) - Developer/publisher Valve, release date, Robin Walker side project, 1.1.1.0 inclusion, grandfathering of retail Half-Life owners, maps
 [^ref-2]: [ModDB - Ricochet](https://www.moddb.com/games/ricochet) - Mod database entry and community projects
 [^ref-3]: [The Cutting Room Floor - Ricochet](https://tcrf.net/Ricochet) - "Black sheep" quote, unused powerups and content; lists Sierra Studios as publisher, citing a Sierra news item that doesn't name Ricochet
-[^ref-6]: [Steam Community Guide - Ricochet Master's Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=137883201) - Fan guide (2013, updated 2023): scoring, HUD, Discs of Tron suggestion; the page now shows a community-moderation removal notice
-[^ref-7]: [Steam - Ricochet](https://store.steampowered.com/app/60/Ricochet/) - Developer and publisher Valve, release date, user reviews, minimum and recommended system requirements, languages, Steam Deck "Playable" rating, bundles, VAC, Family Sharing
+[^ref-6]: [Steam Community Guide - Ricochet Master's Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=137883201) - Fan guide (2013, updated 2023): scoring, HUD, Discs of Tron suggestion
+[^ref-7]: [Steam - Ricochet](https://store.steampowered.com/app/60/Ricochet/) - Developer and publisher Valve, release date, user reviews, minimum and recommended system requirements, languages, bundles, VAC, Family Sharing
 [^ref-8]: [Ricochet Wiki - Powerups](https://ricochet.fandom.com/wiki/Powerups) - Fast, Freeze, Power and Triple Shot effects
 [^ref-9]: [Shacknews - Half-Life/Counter-Strike Updates](https://www.shacknews.com/article/20930/half-lifecounter-strike-updates) - Dated June 12, 2002 report of Valve's Half-Life 1.1.1.0 update
 [^ref-11]: [Kotaku - Gabe Newell Updates Interviewer On The Status of (Wink, Wink) 'Ricochet 2'](https://kotaku.com/gabe-newell-updates-interviewer-on-the-status-of-wink-5903627) - April 20, 2012; Newell's "Ricochet 2" answer and Luke Plunkett's comment
-[^ref-12]: [ModDB - Ricochet: Source](https://www.moddb.com/mods/ricochet-source) - Fan remake: alpha build dated 12/11/2007 (day/month order not stated; file uploaded May 31, 2008), alpha 1.1 in January 2010, 2015 revival, Early Access January 2024
+[^ref-12]: [ModDB - Ricochet: Source](https://www.moddb.com/mods/ricochet-source) - Fan remake: alpha build dated 12/11/2007 (file uploaded June 1, 2008), alpha 1.1 in January 2010, 2015 revival, Early Access January 2024
 [^ref-13]: [MobyGames - Ricochet](https://www.mobygames.com/game/37983/ricochet/) - Publisher and developer Valve, release dates (Windows 2000, Steam 2003, Mac/Linux 2013), description
 [^ref-15]: [PCGamingWiki - Ricochet](https://www.pcgamingwiki.com/wiki/Ricochet) - Technical information, macOS Catalina incompatibility, note on Half-Life: Counter-Strike retail inclusion
 [^ref-16]: [Wikipedia - List of GoldSrc mods](https://en.wikipedia.org/wiki/List_of_GoldSrc_mods#Ricochet) - Official Valve mod, November 1, 2000 release, 1.1.1.0 inclusion, 2013 OS X/Linux ports
 [^ref-18]: [Giant Bomb - Ricochet (Wayback, June 2022)](https://web.archive.org/web/20220614062239/https://www.giantbomb.com/ricochet/3030-8093/) - Gameplay, jump pads, three regenerating discs, decapitator throw, powerups, Tron comparison
 [^ref-21]: [Valve - Handbook for New Employees (2012)](https://cdn.cloudflare.steamstatic.com/apps/valve/Valve_NewEmployeeHandbook.pdf) - Timeline entry for 2000: "Ricochet is released. Robin Walker demonstrates to the mod community how a game can be created quickly and easily with Valve's SDK"; "Empty Shelf" joke
-[^ref-22]: [Steam - Ricochet update released (July 31, 2013)](https://steamcommunity.com/games/60/announcements/detail/1622705517872370082) - Valve announcement: SteamPipe conversion, Mac OS X and Linux support, Cloud saves for save games
+[^ref-22]: [Steam - Ricochet update released](https://steamcommunity.com/games/60/announcements/detail/1622705517872370082) - Valve announcement: SteamPipe conversion, Mac OS X and Linux support, Cloud saves for save games
 [^ref-23]: [Sierra Studios - Half-Life News (Wayback, November 21, 2000)](https://web.archive.org/web/20001121072600/http://www.sierrastudios.com:80/games/half-life/news.html) - Sierra's announcements of Half-Life: Counter-Strike and Platinum Edition (November 14, 2000); no mention of Ricochet
 [^ref-24]: [MobyGames - Half-Life: Counter-Strike](https://www.mobygames.com/game/2726/half-life-counter-strike/) - Sierra On-Line retail compilation; lists Ricochet among its contents
 [^ref-25]: [Wikipedia - Ricochet (2000 video game), revision of December 30, 2016](https://en.wikipedia.org/w/index.php?title=Ricochet_(2000_video_game)&oldid=757488032) - Developed and published by Valve; scoring, decapitation attack, scoreboard, three maps
 [^ref-26]: [Rock Paper Shotgun - Gabe On 'Ricochet 2' Delay. He Doesn't Mean Ricochet. (Alec Meer, April 23, 2012)](https://www.rockpapershotgun.com/gabe-on-ricochet-2-delay-but-he-doesnt-mean-ricochet) - Calls Ricochet a "weirdo Tron-like jumpy multiplayer mod"; quotes Newell: everyone working on Ricochet 2 continues to work on it
-[^ref-27]: [Steam News API - Ricochet Beta released (March 29, 2013)](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=60&count=50) - API record of Valve's news item (gid 1478591738299315749, appid 60): beta adds Linux and OS X support. The item has no Steam Community announcement page
-[^ref-28]: [Steam - Ricochet update released (July 10, 2017)](https://steamcommunity.com/games/60/announcements/detail/1438188152920712326) - Valve announcement: crash and file-write security fixes
-[^ref-29]: [Steam - Ricochet update released (August 21, 2018)](https://steamcommunity.com/games/60/announcements/detail/1712944354372498719) - Valve announcement: skybox loading and demo command fixes, path and extension restrictions
+[^ref-28]: [Steam - Ricochet update released](https://steamcommunity.com/games/60/announcements/detail/1438188152920712326) - Valve announcement: crash and file-write security fixes
+[^ref-29]: [Steam - Ricochet update released](https://steamcommunity.com/games/60/announcements/detail/1712944354372498719) - Valve announcement: skybox loading and demo command fixes, path and extension restrictions
 [^ref-30]: [GitHub - ValveSoftware/halflife, ricochet folder](https://github.com/ValveSoftware/halflife/tree/master/ricochet) - Ricochet source folder (cl_dll, dlls, pm_shared) in Valve's Half-Life SDK repository
-[^ref-31]: [Steam - Ricochet update released (October 8, 2019)](https://steamcommunity.com/games/60/announcements/detail/1608273623060798801) - Valve announcement: a Half-Life update affects Ricochet through shared resources
+[^ref-31]: [Steam - Ricochet update released](https://steamcommunity.com/games/60/announcements/detail/1608273623060798801) - Valve announcement: a Half-Life update affects Ricochet through shared resources
