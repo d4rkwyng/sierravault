@@ -10,7 +10,7 @@ series: Half-Life
 engine: GoldSrc
 protagonist: Barney Calhoun
 sierra_lineage: Sierra Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: 'Half-Life: Blue Shift is the second expansion pack to Valve''s acclaimed
   1998 first-person shooter Half-Life, developed by Gearbox Software and published by
   Sierra Entertainment in 2001.'
@@ -18,7 +18,7 @@ tags: [2000s, half-life, shooter, sierra]
 ---
 # Half-Life: Blue Shift
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -41,9 +41,9 @@ Released on June 12, 2001 in North America, Blue Shift offered a notably shorter
 
 The game follows Barney Calhoun, a security guard employed at the Black Mesa Research Facility in New Mexico[^ref-9]. Unlike Gordon Freeman's scientific work, Barney's job is decidedly mundane. IGN's in-character promotional diary for its "Half-Life Week" (May 8, 2001) opens in his voice: "I took up this job for two reasons: it was easy and the pay is decent"[^ref-10]. The story begins on the same fateful morning as the original Half-Life, with Barney riding the facility's transit system to his shift while Gordon Freeman passes by on a parallel tram car, creating the first of many interconnected moments between the two narratives[^ref-11].
 
-When the resonance cascade occurs in the Anomalous Materials Laboratory, Barney is trapped in an elevator and must fight his way through the alien-infested facility[^ref-12]. Unlike Gordon, who was thrust into increasingly dangerous experiments and military cover-ups, Barney's primary objective throughout the game is simply to escape Black Mesa alive[^ref-21]. The same IGN diary has him put it this way: "I don't know exactly what happened, but with all the secret research that goes on here, this place was bound to go X-Files"[^ref-10].
+When the resonance cascade occurs, the elevator Barney is sent to fix plummets down its shaft, and he must fight his way through the alien-infested facility[^ref-54]. Unlike Gordon, who was thrust into increasingly dangerous experiments and military cover-ups, Barney's primary objective throughout the game is simply to escape Black Mesa alive[^ref-21]. The same IGN diary has him put it this way: "I don't know exactly what happened, but with all the secret research that goes on here, this place was bound to go X-Files"[^ref-10].
 
-On the surface, Barney finds a mortally wounded scientist, Harold, who tells him of an escape plan and urges him to find Dr. Rosenberg before dying of his wounds[^ref-55]. Barney frees Rosenberg from the Marines, and Rosenberg plans to use a prototype teleportation system in an abandoned sector of the facility to get himself, Barney, and his colleagues Walter Bennet and Simmons to safety[^ref-54]. The game's climax has Barney travelling to Xen to activate a focusing device, fetching a fresh power cell for the teleporter, and covering the survivors as they evacuate; Barney goes through last and, after a teleporter malfunction, rejoins Rosenberg outside Black Mesa, where they escape in a company SUV[^ref-1]. Metrocop noted that the game "ends on a much more hopeful note than the remainder of the series"[^ref-5].
+On the surface, Barney finds Harold, a scientist shot by Marines who is too wounded to help him; Harold reveals Rosenberg's escape plan to Barney and then dies[^ref-55]. Barney frees Rosenberg from the Marines, and Rosenberg plans to use a prototype teleportation system in an abandoned sector of the facility to get himself, Barney, and his colleagues Walter Bennet and Simmons to safety[^ref-54]. The game's climax has Barney travelling to Xen to activate a focusing device, fetching a fresh power cell for the teleporter, and covering the survivors as they evacuate; Barney goes through last and, after a teleporter malfunction, rejoins Rosenberg outside Black Mesa, where they escape in a company SUV[^ref-1]. Metrocop noted that the game "ends on a much more hopeful note than the remainder of the series"[^ref-5].
 
 ## Gameplay
 
@@ -67,7 +67,7 @@ Blue Shift features a linear progression through seven chapters, each representi
 
 ### Puzzles and Mechanics
 
-Metrocop describes the expansion as leaner than Opposing Force[^ref-5]. Platforming is lighter than in the original: one MobyGames player review cheered "Only one jumping puzzle! Thank God Almighty!"[^ref-56], while GameSpot's Greg Kasavin described "several jumping puzzles that manage to be just clever enough instead of annoying"[^ref-27].
+Metrocop describes the expansion as leaner than Opposing Force[^ref-5]. Platforming is lighter than in the original: one MobyGames player review cheered "there is only ONE jumping puzzle. Thank God Almighty!"[^ref-56], while GameSpot's Greg Kasavin described "several jumping puzzles that manage to be just clever enough instead of annoying"[^ref-27].
 
 Blue Shift features no new weapons or enemies compared to the original Half-Life, unlike Opposing Force which introduced numerous additions[^ref-21][^ref-57]. Players use the standard Half-Life arsenal including the crowbar, pistol, shotgun, submachine gun, and various grenades. Several weapons from the original game—including the Gluon Gun, Tau Cannon, Crossbow, and Laser Trip Mine—were cut from Blue Shift entirely[^ref-23].
 
@@ -141,7 +141,7 @@ The game ran on the GoldSrc engine with OpenGL (2.1 today, originally 1.x), a so
 - **Sound:** Windows-compatible sound card
 - **Network:** 32-bit Internet service provider with 28.8+ modem or LAN (for multiplayer modes)
 
-**Recommended Requirements:**[^ref-42]
+**Recommended Requirements (for the Half-Life HD Pack):**[^ref-42]
 - **Processor:** Intel Pentium III or AMD Athlon
 - **Memory:** 64 MB RAM
 - **Graphics:** nVidia TNT 2, GeForce, 3dfx Voodoo 3 or better (OpenGL or Direct 3D)
@@ -175,7 +175,7 @@ Animation sets for a dead security guard, HEV-suited Gordon Freeman, and a scien
 
 The Steam version of Blue Shift initially shipped with an incorrectly colored HUD, which wasn't corrected until a Steam beta update issued on April 4, 2013[^ref-23]. The game's soundtrack situation was also problematic: the original PC retail version used the Opposing Force soundtrack by Chris Jensen, while the Dreamcast version was intended to use the original Half-Life soundtrack by Kelly Bailey[^ref-44]. Steam releases initially used the Half-Life music, though this was later adjusted when the game was converted to the SteamPipe distribution system[^ref-44].
 
-One MobyGames reviewer complained that the Half-Life engine "seems unable (or unwilling) to support resolutions above 1280x960"[^ref-56]; PCGamingWiki adds that the retail and early Steam versions use Vert- widescreen scaling, which the 25th Anniversary Update changed to Hor+[^ref-41]. Some players reported issues with Barney's inability to grab ladders during jumps, a minor bug that could cause frustration in certain platforming sections[^ref-30]. The 32-bit executable has compatibility considerations on modern systems[^ref-41].
+One MobyGames reviewer complained that the Half-Life engine "seems unable (or unwilling) to support resolutions above 1280x960"[^ref-56]; PCGamingWiki adds that the retail and early Steam versions use Vert- widescreen scaling, which the 25th Anniversary Update changed to Hor+[^ref-41]. Some players reported issues with Barney's inability to grab ladders during jumps, a minor bug that could cause frustration in certain platforming sections[^ref-30]. The 32-bit executable has compatibility considerations on modern systems; the macOS release does not work on macOS Catalina (10.15) or later because that version dropped support for 32-bit-only apps[^ref-41].
 
 ### Easter Eggs and Trivia
 
@@ -191,7 +191,7 @@ Blue Shift contains numerous easter eggs that reward observant players and creat
 
 - **Egg Man Photo:** A bizarre picture of a man with eggs for eyes appears in a locked toilet stall and later near the old prototype lab[^ref-11].
 
-- **TESTIFY Graphic:** Level designer Rob Heironimus's photo appears hidden in the BARNEY.WAD texture file[^ref-23].
+- **TESTIFY Graphic:** A graphic of level designer Rob Heironimus, with "TESTIFY" underneath him in the source art, appears in the chapters Insecurity and Captive Freight; the "TESTIFY" text cannot be seen in-game[^ref-23].
 
 - **Chumtoad Easter Egg:** In one of the game's most obscure secrets, shooting a cardboard box in Barney's locker 68 times causes a Chumtoad to appear; the Chumtoad was an enemy originally cut from Half-Life[^ref-46]. According to the Sierra Chest, it was intended to be thrown as a way of distracting other Xen creatures, and three more Chumtoads sit in a hidden underwater "Chumtoad's Lair" on Xen[^ref-11].
 
@@ -240,9 +240,9 @@ The modding community has produced various modifications for Blue Shift, includi
 - **Dreamcast Soundtrack Mod:** Restores the original Half-Life soundtrack by Kelly Bailey that was intended for the Dreamcast version[^ref-33]
 - **Half-Life: Blue Shift HL1 OST Mod:** Provides options for both the original Dreamcast soundtrack and revised track placements[^ref-48]
 - **The Infinite Shift:** A fan-made continuation that picks up where Blue Shift ended, with Barney being teleported to the alien dimension due to a computer error[^ref-49]
-- **Black Mesa: Blue Shift:** A remake of the expansion by the HECU Collective, built with Black Mesa's resources and released chapter by chapter; PC Gamer reported the fourth chapter, Captive Freight, in December 2022, with four chapters still to come[^ref-62]
+- **Black Mesa: Blue Shift:** A remake of the expansion by the HECU Collective, built with Black Mesa's resources and released chapter by chapter; PC Gamer reported the fourth chapter, Captive Freight, in December 2022[^ref-62], and the project's ModDB page lists Chapter 6: Power Struggle in May 2025 and an update to Chapters 1-5 on November 16, 2026[^ref-63]
 
-The speedrunning community has embraced Blue Shift, with dedicated leaderboards tracking completion times[^ref-50]. The current world record for Any% on Easy difficulty stands at 24 minutes 21 seconds[^ref-50]. As of December 2026, the game has 432 followers on Speedrun.com, with 303 runs from 83 players[^ref-50].
+The speedrunning community has embraced Blue Shift, with dedicated leaderboards tracking completion times[^ref-50]. The current world record for Any% stands at 24 minutes 21 seconds[^ref-50].
 
 ### Related Publications
 
@@ -310,12 +310,12 @@ According to the Half-Life Wiki, it is the only game in the original Half-Life s
 [^ref-28]: [GameSpy – Blue Shift Review (Archive)](https://web.archive.org/web/20020418221457/http://www.gamespy.com/reviews/June01/blueshift/index.shtm) – detailed review
 [^ref-29]: [PC Zone review by Mark Hill, republished on Computer and Video Games (Archive)](https://web.archive.org/web/20090315015941/http://www.computerandvideogames.com/article.php?id=3790) – review score, analysis
 [^ref-30]: [Neoseeker – Blue Shift Review](https://www.neoseeker.com/Articles/Games/Reviews/halflifeblueshift/) – critical review
-[^ref-32]: My Abandonware – Blue Shift *(download link removed: the game is sold commercially)* – availability status, ratings
+[^ref-32]: My Abandonware – Blue Shift – availability status, ratings
 [^ref-33]: [ModDB – Blue Shift Dreamcast Soundtrack](https://www.moddb.com/games/half-life-blue-shift/addons/dreamcast-soundtrack) – soundtrack mod information
 [^ref-35]: [IGN – ECTS 2000 Hands-On (Archive)](https://web.archive.org/web/20221029231631/https://www.ign.com/articles/2000/09/02/ects-2000-hands-on-with-half-life) – Marc Laidlaw involvement, development details
 [^ref-36]: [GameSpot – DC Half-Life News (Archive)](https://web.archive.org/web/20041215033127/http://www.gamespot.com/dreamcast/action/halflife/news_2621501.html) – Sierra promotional quotes
 [^ref-37]: [Eurogamer – Half-Life DC Preview](https://www.eurogamer.net/p-halflife-dc) – development status, brighter textures
-[^ref-38]: [GameSpot – ECTS Half-Life Hands-On](https://www.gamespot.com/articles/ectshalf-life-dreamcast-hands-on/1100-2624258/) – graphics comparison
+[^ref-38]: [GameSpot – ECTS Half-Life Hands-On](https://web.archive.org/web/20210126091932/https://www.gamespot.com/articles/ectshalf-life-dreamcast-hands-on/1100-2624258/) – graphics comparison
 [^ref-39]: [Next Dimension – Beta Half-Life DC](http://www.nextdimension.org/betahalflife/dc.htm) – cancellation details, leaked build
 [^ref-41]: [PCGamingWiki – Blue Shift](https://www.pcgamingwiki.com/wiki/Half-Life:_Blue_Shift) – technical specifications, renderer support
 [^ref-42]: [Manual Machine – Blue Shift Manual](https://manualmachine.com/gamespc/halflifeblueshift/1118396-user-manual/) – system requirements, credits
@@ -330,10 +330,11 @@ According to the Half-Life Wiki, it is the only game in the original Half-Life s
 [^ref-53]: [The Cutting Room Floor – Proto:Half-Life: Blue Shift (PC)](https://tcrf.net/Proto:Half-Life:_Blue_Shift_(PC)) – Dreamcast-era prototype builds, September 10, 2000 and April 20, 2001
 [^ref-54]: [Combine OverWiki – Half-Life: Blue Shift storyline](https://combineoverwiki.net/wiki/Half-Life:_Blue_Shift_storyline) – chapter-by-chapter plot, survivors Rosenberg, Walter Bennet and Simmons
 [^ref-55]: [Combine OverWiki – Harold](https://combineoverwiki.net/wiki/Harold) – Harold's death in Blue Shift
-[^ref-56]: [MobyGames – Blue Shift user review by Trixter](https://www.mobygames.com/game/144822/half-life-blue-shift/reviews/) – a single player review on the separate compilation record (ID 144822), cited only for the reviewer's own opinions
+[^ref-56]: [MobyGames – Blue Shift user review by Trixter](https://www.mobygames.com/game/144822/half-life-blue-shift/reviews/) – a single player review on the separate compilation record (ID 144822)
 [^ref-57]: [GameSpy – Blue Shift Review, page 2 (Archive)](https://web.archive.org/web/20020418221457/http://www.gamespy.com/reviews/June01/blueshift/index2.shtm) – "more of the same" factor, no new weapons or enemies
 [^ref-58]: [Eurogamer – Free Half-Life 1 expansion (news, August 25, 2005)](https://www.eurogamer.net/news250805blueshift) – Blue Shift now available on Steam
 [^ref-59]: [Combine OverWiki – Barney Calhoun](https://combineoverwiki.net/wiki/Barney_Calhoun) – voice actor, speaking-role note
 [^ref-60]: [PC Zone #105 (August 2001), Dennis Publishing – Internet Archive scan](https://archive.org/details/PC_Zone_Issue_105_2001-08_Dennis_Publishing_GB) – Blue Shift review, p. 72: "doesn't even have an end of game boss"
 [^ref-61]: [Metacritic – Half-Life](https://www.metacritic.com/game/half-life/) – Metascore 96 from 24 critic reviews
 [^ref-62]: [PC Gamer – Black Mesa: Blue Shift releases its fourth chapter (Jody Macgregor, December 12, 2022)](https://www.pcgamer.com/black-mesa-blue-shift-releases-its-fourth-chapter) – HECU Collective remake, chapter 4: Captive Freight
+[^ref-63]: [ModDB – Black Mesa: Blue Shift](https://www.moddb.com/mods/black-mesa-blue-shift-remake) – HECU Collective remake, chapter and update news

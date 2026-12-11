@@ -849,7 +849,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2000** — [[2000 - Counter-Strike|Half-Life: Counter-Strike]] — Last Updated: 2026-12-11
 - **2000** — [[2000 - Ricochet|Ricochet]] — Last Updated: 2026-12-11
 - **2001** — [[2001 - Deathmatch Classic|Deathmatch Classic]] — Last Updated: 2026-11-19
-- **2001** — [[2001 - Half-Life - Blue Shift|Half-Life: Blue Shift]] — Last Updated: 2026-12-01
+- **2001** — [[2001 - Half-Life - Blue Shift|Half-Life: Blue Shift]] — Last Updated: 2026-12-11
 - **2004** — [[2004 - Counter-Strike - Condition Zero|Counter-Strike: Condition Zero]] — Last Updated: 2026-12-11
 - **2004** — [[2004 - Half-Life 2|Half-Life 2]] — Last Updated: 2026-11-13
 
