@@ -10,7 +10,7 @@ series: Standalone
 engine: SCI2.1
 protagonist: Torin
 sierra_lineage: Core Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: '**Torin''s Passage** is a family-oriented fantasy adventure game designed
   by Al Lowe and released by Sierra On-Line in 1995, in which young Torin and his
   shape-shifting pet Boogle search the nested worlds of Strata for his kidnapped parents.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, al-lowe, sci, sierra]
 ---
 # Torin's Passage
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -78,14 +78,14 @@ Computer Gaming World's review ran under the headline "Kings Quest VIII?". Ardai
 
 ### Sales
 
-In a 1999 interview Lowe said that "even Torin's Passage sold over 200,000 copies"[^ref-42]. In another interview the same year he said that Torin's Passage and Freddy Pharkas "had a reputation as failures at Sierra, in spite of the fact that each sold well over 200,000 copies"[^ref-41]. Historian Jimmy Maher calls the game "another mediocre performer" for Sierra in that period[^ref-43].
+Quoted in a March 1999 CNET Gamecenter column, Lowe said that "even Torin's Passage sold over 200,000 copies"[^ref-42]. In an interview later that year he said that Torin's Passage and Freddy Pharkas "had a reputation as failures at Sierra, in spite of the fact that each sold well over 200,000 copies"[^ref-41]. Historian Jimmy Maher calls the game "another mediocre performer" for Sierra in that period[^ref-43].
 
 ### Aggregate Scores
 
 | Source | Score | Basis |
 |--------|-------|-------|
-| MobyGames | 7.7 | 73 votes (as of November 2026)[^ref-1] |
-| GOG.com users | 4.4/5 | 311 ratings (as of December 2026)[^ref-26] |
+| MobyGames | 7.7 | 73 votes[^ref-1] |
+| GOG.com users | 4.4/5 | 311 ratings[^ref-26] |
 
 ### Modern Assessment
 
@@ -169,10 +169,10 @@ None listed (sold on GOG).
 
 ## References
 
-[^ref-1]: [MobyGames - Torin's Passage](https://www.mobygames.com/game/1228/torins-passage/) – Release year and developer information; game description (parents imprisoned by a spell cast by Lycentia); Moby Score 7.7 from 73 votes (November 2026); platforms DOS, Windows, Windows 16-bit and Macintosh, all 1995
+[^ref-1]: [MobyGames - Torin's Passage](https://www.mobygames.com/game/1228/torins-passage/) – Release year and developer information; game description (parents imprisoned by a spell cast by Lycentia); Moby Score 7.7 from 73 votes; platforms DOS, Windows, Windows 16-bit and Macintosh, all 1995
 [^ref-2]: [Wikipedia - Torin's Passage](https://en.wikipedia.org/wiki/Torin%27s_Passage) – Family-friendly design philosophy; Torin as "the son of a farming family"
 [^ref-3]: [Al Lowe's Website - About Torin](https://allowe.com/games/torin/about-torin.html) – Mrs. Doubtfire inspiration quote; Jim Murphy left Sierra for Pixar
-[^ref-4]: GamesNostalgia - Torin's Passage *(download link removed: the game is sold commercially)* – Plot summary with Lycentia and Boogle
+[^ref-4]: GamesNostalgia - Torin's Passage – Plot summary with Lycentia and Boogle
 [^ref-5]: [Al Lowe's Website - Music Downloads](https://allowe.com/games/torin/music-downloads.html) – Legrand recorded demo songs in his studio for Lowe's feedback
 [^ref-7]: [ScummVM Wiki – Sierra Game Versions](https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – Interpreter versions: Torin's Passage on SCI21 2.100.002, Leisure Suit Larry 7 on SCI3
 [^ref-8]: [MobyGames - Credits](https://www.mobygames.com/game/1228/torins-passage/credits/dos/) – Designer/writer, producer, art, animation, voice and recording-studio credits
@@ -181,13 +181,13 @@ None listed (sold on GOG).
 [^ref-12]: [Behind The Voice Actors](https://www.behindthevoiceactors.com/video-games/Torins-Passage/) – Release date Oct 31, 1995; voice cast (16 voice actors, official credits); Mike Shapiro voices Torin and Boogle
 [^ref-13]: [Al Lowe's Website - Worlds of Strata](https://allowe.com/games/torin/the-worlds-of-strata.html) – Phenocryst and world structure
 [^ref-14]: [UHS Hints](https://www.uhs-hints.com/uhsweb/torin.php) – List of game worlds
-[^ref-15]: [Hardcore Gaming 101 (Wayback copy, January 2026; live site was under maintenance on 2026-11-01)](https://web.archive.org/web/20260101135619/http://www.hardcoregaming101.net/torins-passage/) – Lycentia character analysis; Boogle shapeshifting; "quite an excellent game"
+[^ref-15]: [Hardcore Gaming 101 – Torin's Passage (Wayback copy)](https://web.archive.org/web/20260101135619/http://www.hardcoregaming101.net/torins-passage/) – Lycentia character analysis; Boogle shapeshifting; "quite an excellent game"
 [^ref-21]: [GameSpot Review – Jeffrey Adam](https://www.gamespot.com/reviews/torins-passage-review/1900-2559962/) – Animation and background techniques, "harmonious", difficulty quote; "First Released Oct 31, 1995", platforms MAC, PC
 [^ref-22]: [PC Gamer Archive – Michael Wolf, April 1996](https://web.archive.org/web/20000308113833/http://www.pcgamer.com/reviews/1081.html) – 79% score, hint-button time limit, chapter structure, required specs
 [^ref-23]: [PC Magazine Archive](https://web.archive.org/web/20001215045100/http://www.zdnet.com/pcmag/issues/1505/pcm00091.htm) – Four-star rating, "marvelous, light-hearted game", hint scoring
 [^ref-24]: [Adventure Gamers Archive](https://web.archive.org/web/20041015004331/http://www.adventuregamers.com/article/id,221) – 2.5/5 score and quote; KQ7-style smart pointer, two inventories, phenocrysts, puzzle types
 [^ref-25]: [Alex Bevilacqua Blog](https://alexbevi.com/blog/2023/06/07/torins-passage/) – 2023 review score and quote
-[^ref-26]: [GOG.com Product Page](https://www.gog.com/en/game/torins_passage) – User rating 4.4/5 from 311 ratings, 74 written reviews (December 2026)
+[^ref-26]: [GOG.com Product Page](https://www.gog.com/en/game/torins_passage) – User rating 4.4/5 from 311 ratings, 74 written reviews
 [^ref-27]: [Adventure Classic Gaming Interview](http://www.adventureclassicgaming.com/index.php/site/interviews/199/) – Seibert "produced Torin's and Larry 7 with me"; Ken Williams' King's Quest-style brief
 [^ref-28]: [Al Lowe's Website - Torin Graphics](https://allowe.com/games/torin/graphics.html) – Bruce Sharp praise, "most meaningful" quote, five-game plan and cancellation
 [^ref-29]: [Sierra Help](https://sierrahelp.com/Games/TorinsPassageHelp.html) – System requirements
@@ -196,7 +196,7 @@ None listed (sold on GOG).
 [^ref-33]: [VICE - Inside Story Sierra On-Line](https://www.vice.com/en/article/inside-story-sierra-online-death-cuc-cendant-fraud/) – Sale of Sierra to CUC closed in 1996; "By the end of 1996, it was clear to Williams that he'd lost control of the company he founded"
 [^ref-34]: [Computer Gaming World #139 (February 1996), pp. 130–131 – Charles Ardai, "Kings Quest VIII?"](https://archive.org/details/Computer_Gaming_World_Issue_139/page/n133/mode/1up) – 3/5 rating, "slick, professionally produced exercise of little consequence", generic soundtrack
 [^ref-35]: [Next Generation #15 (March 1996) – Torin's Passage review](https://archive.org/details/nextgen-issue-015/page/n98/mode/1up) – Four-star rating and "entertaining family-oriented adventure" quote
-[^ref-36]: [PC PowerPlay #1 (May 1996), p. 64 – David Wildgoose review](https://archive.org/details/PCPowerplay-001-1996-05/page/n63/mode/1up) – 5/10 overall, "bog-standard Sierra adventure", required specs
+[^ref-36]: [PC PowerPlay #1 (May 1996), p. 64 – review signed "D.W."](https://archive.org/details/PCPowerplay-001-1996-05/page/n63/mode/1up) – 5/10 overall, "bog-standard Sierra adventure", required specs
 [^ref-37]: [PC Games – Barry Brenesal, April 1996 (Wayback, 1996)](https://web.archive.org/web/19961018112128/http://www.pcgamesmag.com/games/Apr96/torin496.html) – Star ratings (value 4.5), "Disneyesque animation style", "boring musical score"
 [^ref-38]: [InterAction Magazine, Fall 1995, p. 12 – "Three-Time Academy Award Winning Composer to Do Torin's Passage Soundtrack"](https://archive.org/details/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US/page/n16/mode/1up) – Legrand's three Oscars; Lowe's "real digitized music" quote
 [^ref-39]: [InterAction Magazine, Fall 1995, p. 55 – Torin's Passage preview](https://archive.org/details/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US/page/n61/mode/1up) – All-ages design, Boogle, "simplified interface" quote, TelePrompTer, auto-save on quit
