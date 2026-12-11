@@ -10,7 +10,7 @@ series: Hoyle Casino
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 description: Hoyle Casino 99 (catalogued by Sierra Chest as Hoyle Casino 3) is Sierra
   Attractions' 1998 virtual casino for Windows and Macintosh, with eight games of
   chance and a Practice Mode that flags bad bets.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 1999
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -66,7 +66,7 @@ According to Sierra, the game "supports 'hot-seat' games, with up to four player
 
 ### Contemporary Reviews
 
-GameOver's reviewer Prolix gave Hoyle Casino 99 80% on October 20, 1998. The category scores were Graphics 18/20, Sound 8/15, Gameplay 28/30, Fun Factor 18/20, Multiplayer Play 0/5 and Overall Impression 8/10[^ref-4]. Prolix wrote that "Anyone who knows anything about computer casino games will tell you Hoyle ranks at the top," called the graphics "completely average for a game of this caliber," and concluded that "All of the games are very professionally done and the Hoyle name lives up to its standards"[^ref-4]. He also voiced a general suspicion of the genre: "One thing I really don't like about computer casino games is the 'cheat factor'. Personally I believe the computer decides if you win or not, and its not based on luck or skill"[^ref-4].
+GameOver's reviewer Prolix gave Hoyle Casino 99 80% on October 20, 1998. The category scores were Graphics 18/20, Sound 8/15, Gameplay 28/30, Fun Factor 18/20, Multiplayer Play 0/5 and Overall Impression 8/10[^ref-4]. Prolix wrote that "Anyone who knows anything about computer casino games will tell you Hoyle ranks at the top," called the graphics "completely average for a game of this caliber," and concluded that "All of the games are very professionally done and the Hoyle name lives up to its standards"[^ref-4]. The review also voiced a general suspicion of the genre: "One thing I really don't like about computer casino games is the 'cheat factor'. Personally I believe the computer decides if you win or not, and its not based on luck or skill"[^ref-4].
 
 Owen W. Linzmayer reviewed the Macintosh version in MacAddict's June 1999 issue (#34, listed on page 63 in the contents)[^ref-5]. He wrote that "What makes Hoyle Casino better than other parlor game programs is its Practice Mode" and that "Recreational players will not only enjoy Hoyle Casino, they may even improve their game"[^ref-5]. On the other hand, "Hard-core betters... will find gameplay ... too slow even if they turn off the optional (and annoying) character animations and commentary"[^ref-5]. The review's "Good News" was "Good variety of games. Inexpensive. Practice mode and tutorial help teach basics"; its "Bad News" was "Slow gameplay. Character animations and table chatter annoying"[^ref-5].
 
@@ -90,7 +90,7 @@ Sierra's *InterAction* magazine named Steve Van Horn as "executive producer of t
 
 ### Production
 
-Hidden Palace catalogues a prototype disc it names *Hoyle Casino '99* (build name 990518_2137, build date July 30, 1999), dumped by lemurboy12 from a CD-ROM found at a thrift store and released on January 18, 2020. It lists the final US build as August 25, 1999[^ref-21]. The Internet Archive upload of the same build is titled "Hoyle Casino '99 (November 10th, 1999 Build)"[^ref-11]. Hidden Palace describes the build as predating "the final release by about a month" and gives its release date as "US 1999"[^ref-21]. Both builds date from mid-to-late 1999, well after this edition's October 1, 1998 release[^ref-22]; a July build about a month before an August 25, 1999 final build fits the next edition, first released September 20, 1999[^ref-23], rather than this one, so the prototype probably belongs to the later game despite its name.
+Hidden Palace catalogues a prototype disc it names *Hoyle Casino '99* (build name 990518_2137, build date July 30, 1999), dumped by lemurboy12 from a CD-ROM found at a thrift store and released on January 18, 2020. It lists the final US build as August 25, 1999[^ref-21]. The Internet Archive upload of the same build is titled "Hoyle Casino '99 (November 10th, 1999 Build)"[^ref-11]. Hidden Palace describes the build as predating "the final release by about a month" and gives its release date as "US 1999"[^ref-21]. The two catalogues give different dates for the disc (July 30 and November 10, 1999), but both fall well after this edition's October 1, 1998 release[^ref-22]. Hidden Palace's July date, about a month before an August 25, 1999 final build, fits the next edition, first released September 20, 1999[^ref-23], so the prototype probably belongs to the later game despite its name.
 
 ### Technical Specifications
 
@@ -118,7 +118,7 @@ The Sierra Chest lists a 31.2 MB PC demo in which only Slots and Blackjack can b
 |---------|------|----------|-------|
 | First release | October 1, 1998 | IBM PC, Macintosh | Sierra Chest first-release date[^ref-22] |
 | Macintosh review | June 1999 | Macintosh | Reviewed in MacAddict #34; $29.95 SRP[^ref-5] |
-| Prototype (attribution uncertain) | July 30, 1999 | PC | Build 990518_2137, catalogued as *Hoyle Casino '99*; see Production[^ref-21] |
+| Prototype (attribution uncertain) | July 30, 1999 | PC | Build 990518_2137, catalogued as *Hoyle Casino '99*; date per Hidden Palace (the Internet Archive copy says November 10, 1999); see Production[^ref-21][^ref-11] |
 
 ## Legacy
 
