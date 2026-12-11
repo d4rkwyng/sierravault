@@ -11,7 +11,7 @@ series: Thexder
 engine: null
 protagonist: Thexder (transforming robot)
 sierra_lineage: Sierra Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: Thexder is a transforming robot action game developed by Game Arts for
   the NEC PC-8801 in 1985 and published in North America by Sierra On-Line, which
   imported it from Japan and ported it to several computers.
@@ -19,7 +19,7 @@ tags: [1980s, sierra, thexder]
 ---
 # Thexder
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ In its Spring 1988 newsletter, Sierra reported that Thexder had "already sold mo
 
 ### Modern Assessment
 
-As of February 2026, MobyGames listed a critics' average of 59% from 14 reviews and a player average of 3.7 out of 5 from 73 ratings, and the site shows a Moby Score of 6.9 from 76 votes[^ref-1]. A GameFAQs user review of the Apple IIgs version gave it 4/10, saying "Nonsensical controls ruin what could have been a decent Transformers rip-off"[^ref-23].
+MobyGames lists a critics' average of 59% from 14 reviews, a player average of 3.7 out of 5 from 76 ratings, and a Moby Score of 6.9[^ref-1]. A GameFAQs user review of the Apple IIgs version gave it 4/10, saying "Nonsensical controls ruin what could have been a decent Transformers rip-off"[^ref-23].
 
 ## Development
 
