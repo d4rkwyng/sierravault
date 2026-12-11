@@ -10,7 +10,7 @@ series: Standalone
 engine: Sierra Creative Interpreter (SCI)
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 composer: [Chance Thomas]
 description: 'The Realm Online is one of the earliest graphical MMORPGs, launched by
   Sierra On-Line in December 1996 and still online today under Digital Alchemy.'
@@ -18,7 +18,7 @@ tags: [1990s, rpg, sierra, standalone]
 ---
 # The Realm Online
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ Character creation is notably unforgiving—players who make non-optimal choices
 
 ### Contemporary Reviews
 
-Contemporary coverage was thin. Computer Gaming World's August 1996 preview called it "Sierra's multiplayer role-playing game on the Internet" and "a slicker version of the standard Sierra graphic adventure" that was "significantly more open-ended than that."[^ref-20] PC Gamer's June 1998 cover-disc entry offered a free 30-day trial and noted "as many as 2,500 people online at any one time."[^ref-21] In its September 2001 issue PC Zone's Chris Anderson reviewed it as "EverQuest's least dangerous rival," calling the graphics "at best rudimentary and at worst laughable" and the combat system "truly awful," and gave it one star out of five with the verdict "It's not very good."[^ref-19] MobyGames lists a single critic score of 40% (its public page does not name the outlet), with players averaging 3.1 out of 5 across four ratings.[^ref-4] The game launched during a transitional period for online gaming, when the infrastructure and design conventions for MMORPGs were still being established. Its 2D graphics were later compared unfavorably with 3D games such as EverQuest.[^ref-1]
+Contemporary coverage was thin. Computer Gaming World's August 1996 preview called it "Sierra's multiplayer role-playing game on the Internet" and "a slicker version of the standard Sierra graphic adventure" that was "significantly more open-ended than that."[^ref-20] PC Gamer's June 1998 cover-disc entry offered a free 30-day trial and noted "as many as 2,500 people online at any one time."[^ref-21] In its September 2001 issue PC Zone's Chris Anderson reviewed it as "EverQuest's least dangerous rival," calling the graphics "at best rudimentary and at worst laughable" and the combat system "truly awful," and gave it one star out of five with the verdict "It's not very good."[^ref-19] MobyGames lists a single critic score, 40% from *PC Player* (Germany), with players averaging 3.1 out of 5 across four ratings.[^ref-4] The game launched during a transitional period for online gaming, when the infrastructure and design conventions for MMORPGs were still being established. Its 2D graphics were later compared unfavorably with 3D games such as EverQuest.[^ref-1]
 
 Whatever its critical standing, the game built a sizeable subscriber base in its early years. Sierra's InterAction reported in summer 1998 "more than 15,000 permanent residents" with "forty new immigrants" arriving daily,[^ref-23] and a May 1998 [[Yosemite Entertainment]] release described The Realm as having "over 15,000 subscribers, hosting as many as 3,000 players simultaneously."[^ref-25] A 2008 blog post says accounts fell "from about 25,000 at its peak to about 3,000."[^ref-28]
 
@@ -85,7 +85,7 @@ Modern perspectives on The Realm Online tend to view it through a historical len
 The game has maintained a dedicated player base despite declining numbers over the years. Wikipedia, citing Electronic Gaming Business (August 25, 2004), says subscriptions dropped to 6,000 accounts by 2004,[^ref-1] and by 2008 the game typically saw 100-200 players during peak hours.[^ref-28] In June 2018, after the relaunch, one forum poster reported "a stead[y] flow" of about 200 players daily.[^ref-11]
 
 **Aggregate Scores:**
-- **MobyGames:** 40% critic score (1 review); players 3.1/5 (4 ratings)[^ref-4]
+- **MobyGames:** 40% critic score (1 review, *PC Player*); players 3.1/5 (4 ratings)[^ref-4]
 
 ## Development
 
@@ -137,14 +137,14 @@ A key technical consideration was accommodating the limitations of mid-1990s int
 - **Graphics:** 2D cel-animation style, side view[^ref-4][^ref-17]
 - **Combat:** Turn-based
 - **Media:** Retail CD; demo CD with a free 30-day trial[^ref-21]
-- **Subscription:** Launched on an annual fee of about $49.95;[^ref-26] about $4.95-4.99/month from about 1999-2001;[^ref-19][^ref-3] $6.99/month under Norseman (2006);[^ref-3] as of November 2026 the official FAQ lists $4.49 per month, $12.74 per 3 months, $23.99 per 6 months and $44.99 per year[^ref-18]
+- **Subscription:** Launched on an annual fee of about $49.95;[^ref-26] about $4.95-4.99/month from about 1999-2001;[^ref-19][^ref-3] $6.99/month under Norseman (2006);[^ref-3] the official FAQ lists $4.49 per month, $12.74 per 3 months, $23.99 per 6 months and $44.99 per year[^ref-18]
 
 **Server Infrastructure:**[^ref-9]
 - **Current Servers:** Despothes Grove (legacy, free to play), Mabon's Gamble (active development, subscription), Enids Haven (a "Fresh Start" server with Despothes Grove rules, available to Mabon's Gamble subscribers)[^ref-18]
 - **Maximum Level:** 1000 (Despothes Grove); 300 (Mabon's Gamble, after Whispers in the Woods)
 - **Launcher:** Digital Alchemy Launcher (current)
 - **Client:** the rebuilt client released 30 March 2026 lifts the old 16-bit limit of 65,535 objects to over one million[^ref-32]
-- **Client consolidation:** as of 12 November 2026 both Mabon's Gamble and Despothes' Grove are moving to the new cross-platform client, with a Despothes' Grove release-candidate build in the RC tab; the two clients share most of their codebase[^ref-38]
+- **Client consolidation:** a 12 November 2026 post said both Mabon's Gamble and Despothes' Grove are moving to the new cross-platform client, with a Despothes' Grove release-candidate build in the RC tab; the two clients share most of their codebase[^ref-38]
 
 ### Cut Content
 
@@ -215,7 +215,7 @@ The Realm Online has passed through numerous corporate hands, reflecting the tur
 2. **World Opponent Network:** Sierra's online gaming division, listed by Wikipedia as publisher 1998-1999[^ref-1]
 3. **Codemasters (1999-2003):** British games publisher; its December 1999 release says the transition from Sierra happened "this fall"[^ref-27]
 4. **Norseman Games (2003-2018 developer; publisher until 2023):** Family-owned company led by a former player[^ref-1][^ref-29]; a forum poster in 2003 described the buyers as "a group of loyal fans"[^ref-12]
-5. **Rat Labs / Realm Worlds (2018-2023):** Community operators
+5. **Rat Labs / Realm Worlds (2018-2023):** Community operators; Realm Worlds shut down its version in mid-2023 for financial reasons, and Norseman then sold the franchise to Virtual World Holdings LLC[^ref-39]
 6. **Digital Alchemy / Virtual World Holdings (2023-present):** Current operators[^ref-1][^ref-9]
 
 ### Fan Projects
@@ -301,7 +301,7 @@ Ken Williams later said the game "needed an engineer to lead it more than a crea
 [^ref-28]: [Geeks Are Sexy – RPG Nostalgia: The Realm (2008)](http://www.geeksaresexy.net/2008/11/17/rpg-nostalgia-the-realm/) – Accounts down "from about 25,000 at its peak to about 3,000"; 100-200 players at peak hours; $6.99 a month
 [^ref-29]: [Atlas Obscura – It's a Mystery Who's Running One of the Oldest Multi-Player Online Fantasy Games (2016)](https://www.atlasobscura.com/articles/its-a-mystery-whos-running-one-of-the-oldest-multiplayer-online-fantasy-games) – Norseman Games' 2003 purchase, family trust funding, ~200 players versus a ~3,000 heyday, $7.99 a month
 [^ref-30]: [Massively OP – The Game Archaeologist: The rebirth of The Realm Online (2018)](https://massivelyop.com/2018/06/02/the-game-archaeologist-the-rebirth-of-the-realm-online/) – "overlay graphics on top of its MUD core"; Jordan Neville of Rat Labs LLC, which acquired the rights
-[^ref-31]: [The Realm Server – What's New (page 8)](https://www.realmserver.com/whats-new/page/8) – "Mabons Gamble: Whispers in the woods", posted Mar 6; "Expansion Patch Notes - 3-6-2026": Zenders Woods, Devon Forest, town of Wen, 4 new dungeons, "Level cap increased to 300"
+[^ref-31]: [The Realm Server – Mabon's Gamble: Whispers in the Woods](https://www.realmserver.com/post/mabons-gamble-whispers-in-the-woods) – "Mabons Gamble: Whispers in the woods", posted Mar 6; "Expansion Patch Notes - 3-6-2026": Zenders Woods, Devon Forest, town of Wen, 4 new dungeons, "Level cap increased to 300"
 [^ref-32]: [The Realm Server – A Royal Decree from the Arcanum of Digital Alchemy (30 Mar 2026)](https://www.realmserver.com/post/a-royal-decree-from-the-arcanum-of-digital-alchemy) – new client released officially; object limit "65,535 objects" raised to "over one million"
 [^ref-33]: [The Realm Server – Cross-Platform Client & Launcher – Beta Release! (10 Nov 2026)](https://www.realmserver.com/post/cross-platform-client-launcher-beta-release) – "cross-platform launcher and client are now available in BETA for macOS and Linux"
 [^ref-34]: [Engadget – The Game Archaeologist: Steve Nichols' The Realm Online debriefing, part 2 (2012)](https://www.engadget.com/2012-12-01-the-game-archaeologist-steve-nichols-the-realm-online-debriefi.html) – Nichols on the version 2.x to 3.x upgrade and "a limited character wipe"
@@ -309,3 +309,4 @@ Ken Williams later said the game "needed an engineer to lead it more than a crea
 [^ref-36]: [Campo Santo Quarterly – Selected stories from the days of Laura Bow (Wayback copy, Mar 30, 2020)](https://web.archive.org/web/20200330012511/https://quarterly.camposanto.com/selected-stories-from-the-days-of-laura-bow-5302099438a7) – Leslie Balfour: "David Slayback hired me as a writer for The Realm"
 [^ref-37]: [Game Developer – Interview with Chance Thomas, game composer](https://www.gamedeveloper.com/audio/interview-with-chance-thomas-game-composer) – Credits list "The Realm Online (music composition)"; "I worked on The Realm, Quest for Glory V: Dragon Fire, SWAT 2"
 [^ref-38]: [The Realm Server – Client & Server Updates – Another Big Step Forward! (12 Nov 2026)](https://www.realmserver.com/post/client-server-updates-another-big-step-forward) – "transitioning both Mabon's Gamble (MG) and Despothes' Grove (DG) to the new cross-platform client"; "share most of their codebase"
+[^ref-39]: [MMOs.com – The Realm Online acquired by Virtual World Holdings](https://mmos.com/news/the-realm-online-acquired-by-virtual-world-holdings) – Marc Marasigan, 4 July 2023: Realm Worlds shutdown, Norseman sale to Virtual World Holdings LLC
