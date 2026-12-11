@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: null
 protagonist: null
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 description: Hoyle Casino (1996) is the first game in Sierra On-Line's Hoyle Casino
   series, a spin-off of its Hoyle card-game series offering poker, blackjack, craps,
   roulette and slot machines, released on December 9, 1996.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle-s-official-book-of-games, sierra]
 ---
 # Hoyle Casino
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ Players could also go online through Sierra's web site to play Poker or Blackjac
 Tim Soete reviewed the game for GameSpot, which listed the review as posted on 12/10/96, and gave it 8.2 out of 10[^ref-53][^ref-63][^ref-66]. GameSpot's own summary read: "Any fan of gambling games who appreciates subtle details will enjoy Hoyle Casino"[^ref-63]. He praised its presentation: "Following in the tradition of the Sierra Hoyle series, everything from the roulette wheel to the craps dice has been rendered with the most tactile detail." He also liked the cast of gamblers, noting that "the gambling patrons and pit bosses you're often sharing a table with really add to the casino atmosphere." His one complaint was that "the title's only fault lies in the fact that it's just another casino game"[^ref-53].
 
 **Aggregate Scores:**
-- **MobyGames:** 78% critic average, based on two ratings, as of November 2026[^ref-10]
+- **MobyGames:** 78% critic average, based on two ratings (GameSpot 82%, GamePower 75%)[^ref-10]
 
 ### Modern Assessment
 
@@ -111,7 +111,7 @@ In summer 1996, Sierra ran a "Design a Hoyle Casino Game Character" contest in I
 
 ### Cut Content
 
-Sierra's Summer 1996 preview listed Baccarat among the games and promised "six gaming categories with 24 unique games"[^ref-58]. Sierra's Spring 1996 InterAction had first announced "a suite of Hoyle Casino Games which will include craps, roulette, one-armed bandits, baccarat, poker, and blackjack" for that fall[^ref-69]. Neither Sierra's Fall 1996 feature nor GameSpot's review mentions Baccarat[^ref-57][^ref-53].
+Sierra's Summer 1996 preview listed Baccarat among the games and promised "six gaming categories with 24 unique games"[^ref-58]. Sierra's Spring 1996 InterAction had first announced "a suite of Hoyle Casino Games which will include craps, roulette, one-armed bandits, baccarat, poker, and blackjack" for that fall[^ref-69]. Baccarat does not appear in Sierra's Fall 1996 feature or in GameSpot's review[^ref-57][^ref-53].
 
 ### Version History
 
@@ -122,7 +122,7 @@ Sierra's Summer 1996 preview listed Baccarat among the games and promised "six g
 
 Sierra's Spring 1997 InterAction, published before that re-release, already advertised Hoyle Casino with "over 50 different game variations featuring Poker, Craps, Roulette, Blackjack and slots"[^ref-64].
 
-GameFAQs also lists a Macintosh release dated 12/09/96[^ref-54]. Sierra's 1996 advertising lists only Windows CD-ROM versions[^ref-58].
+GameFAQs also lists a Macintosh release dated 12/09/96[^ref-73]. Sierra's 1996 advertising lists only Windows CD-ROM versions[^ref-58].
 
 ### Easter Eggs and Trivia
 
@@ -221,10 +221,11 @@ By April 1997 Sierra named Hoyle Casino among the members of its "best-selling H
 [^ref-63]: [GameSpot – Hoyle Casino game page (Wayback, 2003)](https://web.archive.org/web/20030412073559/http://www.gamespot.com:80/pc/puzzle/hoylecasino/review.html) – "Release Date: 12/09/1996"; GameSpot Score 8.2
 [^ref-64]: [InterAction Magazine, Spring 1997 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1997_1997_Sierra_On-Line_US) – ad: "over 50 different game variations"; "Hoyle Casino (Win CD #83743)" in a top-selling-games bonus offer
 [^ref-65]: [Sierra On-Line press release – "Sierra Announces Release of Hoyle: Poker" (Wayback, 1998)](https://web.archive.org/web/19980214051118/http://sierra.com:80/info/press/0055.html) – April 1997: Hoyle Casino listed as a member of "the best-selling Hoyle series"
-[^ref-66]: [GameSpot – Hoyle Casino all updates (Wayback, 2003)](https://web.archive.org/web/20030412102709/http://www.gamespot.com:80/pc/puzzle/hoylecasino/all_updates.html) – lists "Hoyle Casino Review ... [REVIEW - POSTED: 12/10/96]" (a separate 2002 review is also listed)
+[^ref-66]: [GameSpot – Hoyle Casino all updates (Wayback, 2003)](https://web.archive.org/web/20030412102709/http://www.gamespot.com:80/pc/puzzle/hoylecasino/all_updates.html) – lists "Hoyle Casino Review ... [REVIEW - POSTED: 12/10/96]"
 [^ref-67]: [Computer Gaming World #149 (December 1996), Sierra advertisement (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_149) – Sierra advertisement, not editorial: names The Riverboat Gambler, The Slick-Talking Dude and The Incredible Cheapskate; on-line play; "Thankfully, no actual money changes hands"
 [^ref-68]: [Computer Gaming World #148 (November 1996), Sierra advertisement (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_148) – Sierra advertisement, not editorial: "Seven animated opponents keep the games lively. Slot machines, video poker and seven more casino favorites keep the thrilling action going"
-[^ref-69]: [InterAction Magazine, Spring 1996 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1996_1996_Sierra_On-Line_US) – Sierra's own magazine; earliest announcement found: fall suite of Hoyle Casino Games including baccarat
+[^ref-69]: [InterAction Magazine, Spring 1996 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1996_1996_Sierra_On-Line_US) – Sierra's own magazine; announcement of the fall suite of Hoyle Casino Games including baccarat
 [^ref-70]: [InterAction Magazine, Holiday 1997 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Holiday_1997_1997_Sierra_On-Line_US) – Sierra's own magazine; catalog entry: $29.95 Win CD, seven interactive opponents, more than 50 game variations, on-line Blackjack and Poker
 [^ref-71]: [Computer Gaming World #160 (November 1997) (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_160) – online-gaming services list: Sierra Internet Gaming System (SIGS) games include Hoyle Casino
 [^ref-72]: [InterAction Magazine, Spring 1998 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1998_1998_Sierra_On-Line_US) – Sierra's own magazine; "Hoyle Casino '98" among WON-supported titles; Hoyle Games Bundle $69.95
+[^ref-73]: [GameFAQs – Hoyle Casino (Mac) release data](https://gamefaqs.gamespot.com/mac/996784-hoyle-casino/data) – US, Sierra On-Line, 12/09/96, K-A
