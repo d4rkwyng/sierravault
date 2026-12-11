@@ -10,7 +10,7 @@ series: Counter-Strike
 engine: GoldSrc
 protagonist: Counter-Terrorist Operative
 sierra_lineage: Sierra Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: 'Counter-Strike: Condition Zero is a tactical first-person shooter released
   in March 2004, representing the only game in the Counter-Strike franchise to feature a
   dedicated single-player campaign.'
@@ -18,7 +18,7 @@ tags: [2000s, counter-strike, shooter, sierra]
 ---
 # Counter-Strike: Condition Zero
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -57,11 +57,11 @@ The terrorist factions profiled in Prima's official guide include the "Aun Shinr
 
 Counter-Strike: Condition Zero utilizes the familiar first-person shooter control scheme established by its predecessor, with WASD movement, mouse aiming, and a comprehensive buy menu system for acquiring weapons and equipment at the start of each round.[^ref-11]
 
-The interface includes voice command options accessible through the Z, X, and C keys, allowing players to issue tactical communications to teammates.[^ref-11] A microphone key (K) enables voice chat during multiplayer sessions, while quick weapon switching (Q) provides rapid access to previously selected weapons during combat.
+The interface includes voice command options accessible through the Z, X, and C keys, allowing players to issue tactical communications to teammates.[^ref-11] A microphone key (K) enables voice chat during multiplayer sessions, while quick weapon switching (Q) provides rapid access to previously selected weapons during combat.[^ref-11]
 
 ### Structure and Progression
 
-The Tour of Duty campaign challenges players to compete against increasingly sophisticated AI opponents across 18 maps.[^ref-27] Progression requires completing specific objectives during matches, such as achieving a certain number of kills with specific weapons or winning rounds within time limits.
+The Tour of Duty campaign challenges players to compete against increasingly sophisticated AI opponents across 18 maps.[^ref-27] Progression requires completing specific objectives during matches, such as achieving a certain number of kills with specific weapons or winning rounds within time limits.[^ref-1]
 
 **Tour of Duty Structure:**
 Tour of Duty offers four difficulty levels, and the objectives to complete on each map differ by difficulty.[^ref-27] One HowLongToBeat user remarked that on the highest setting "the AI is a laser beam."[^ref-45]
@@ -84,7 +84,7 @@ The retail Deleted Scenes campaign comprises 12 linear missions that were origin
 
 The core gameplay revolves around Counter-Strike's established economic system, where players earn money for kills and objective completions to purchase weapons and equipment.[^ref-1] Each elimination rewards $300, while completing bomb objectives yields $2,750 and rescuing hostages provides $2,000 per player.[^ref-50]
 
-"The most effective way for beginners to shoot is to use bursting, that is, firing for 3-5 shots then releasing to control recoil," according to gameplay guides.[^ref-11] Advanced techniques include click-click-click rapid firing for precise recoil control and spray-and-pray tactics effective at close range.
+"The most effective way for beginners to shoot is to use bursting, that is, firing for 3-5 shots then releasing to control recoil," according to gameplay guides.[^ref-11] Advanced techniques include click-click-click rapid firing for precise recoil control and spray-and-pray tactics effective at close range.[^ref-11]
 
 The game features three primary map types:
 - **de_ maps (Bomb Defusal):** Terrorists must plant and detonate bombs at designated sites while Counter-Terrorists defend[^ref-14]
@@ -111,16 +111,16 @@ In Japan, where Capcom released the game on March 25, 2004, Game Watch's reviewe
 
 ### Modern Assessment
 
-A 2020 retrospective on Reddit's r/patientgamers argued that Counter-Strike: Source's release later in 2004 "all but buried" Condition Zero, though it found the Deleted Scenes campaign "halfway decent."[^ref-20] As of November 2026, Steam shows 91% positive from 7,634 English-language user reviews.[^ref-21]
+A 2020 retrospective on Reddit's r/patientgamers argued that Counter-Strike: Source's release later in 2004 "all but buried" Condition Zero, though it found the Deleted Scenes campaign "halfway decent."[^ref-20] Steam shows 91% positive from 7,687 English-language user reviews.[^ref-21]
 
 "Counter-Strike: Condition Zero isn't really worth playing for its multiplayer content due to other games in the Counter-Strike series offering much the same experience but with a more active userbase," noted one HowLongToBeat user review.[^ref-45]
 
 **Aggregate Scores:**
 - **Metacritic:** 65/100 (33 critics)[^ref-50]
 - **GameRankings:** 67%[^ref-50]
-- **IMDB:** 7.1/10 (about 1.2K ratings)[^ref-23]
-- **Metacritic User Score:** 7.4/10 (358 ratings, November 2026)[^ref-24]
-- **Steam Reviews:** 91% positive (7,634 English reviews, November 2026)[^ref-21]
+- **IMDB:** 7.1/10 (about 1.3K ratings)[^ref-23]
+- **Metacritic User Score:** 7.4/10 (363 ratings)[^ref-24]
+- **Steam Reviews:** 91% positive (7,687 English reviews)[^ref-21]
 
 ## Development
 
@@ -218,7 +218,7 @@ Significant content was cut or altered throughout the development cycle:
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | March 23, 2004 (Wikipedia); March 21, 2004 for the US (MobyGames) | Windows | Initial retail release[^ref-50][^ref-52] |
-| 1.1 | April 28, 2004 | Windows | Added custom campaign support, enhanced player models, buy packages[^ref-32] |
+| 1.1 | April 28, 2004 | Windows | Added custom campaign support, enhanced player models, buy packages[^ref-32][^ref-1] |
 | 1.2 | June 2, 2004 | Windows | Updated hostage AI, new factions (Midwest Militia, Spetsnaz), location system[^ref-1] |
 | Mac/Linux beta | February 21, 2013 | Mac OS X, Linux | Beta made available; Steam announcement: "This beta adds Linux and OS X support"[^ref-51] |
 | Linux | March 6, 2013 | Linux | Full Linux release, fifth Valve title for Linux[^ref-33] |
