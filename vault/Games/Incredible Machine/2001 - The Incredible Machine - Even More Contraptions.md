@@ -60,7 +60,7 @@ The game contains 250 puzzles in total, the first 50 of them tutorial puzzles ca
 
 GameSpot noted that the game "includes hints for all but the most difficult puzzles", along with a complete tutorial, "more than 60 head-to-head puzzles" and a puzzle construction set.[^ref-7] Lord_Seth's GameFAQs guide calls the game "quite a bit HARDER than The Return of the Incredible Machine: Contraptions."[^ref-13]
 
-Earning the title of Doctor of Contrapology, which requires solving every contraption, is a speedrun.com category; its record as of October 2026 is 2 hours, 54 minutes and 39 seconds, set by thebagler5 on May 28, 2026.[^ref-14]
+"Doctor of Contrapology" is a speedrun.com category; its record is 2 hours, 54 minutes and 39 seconds, set by thebagler5 on May 28, 2026.[^ref-14]
 
 ### Puzzles and Mechanics
 
@@ -94,14 +94,14 @@ Players have left nostalgic comments on MyAbandonware, including "This game was 
 - **MobyGames:** 7.9/10[^ref-1]
 - **GameSpot:** 7.6/10[^ref-7]
 - **GameRankings:** 76.00%[^ref-3]
-- **Glitchwave:** 3.50/5.0 (18 ratings, as of October 2026)[^ref-23]
-- **MyAbandonware:** 4.6/5 (62 votes, as of October 2026)[^ref-22]
+- **Glitchwave:** 3.50/5.0 (18 ratings)[^ref-23]
+- **MyAbandonware:** 4.6/5 (63 votes)[^ref-22]
 
 ## Development
 
 ### Origins
 
-The Incredible Machine series began in 1992 at Jeff Tunnell Productions, the smaller studio [[Jeff Tunnell]] founded that year after stepping down as head of Dynamix. He recruited longtime Dynamix programmer [[Kevin Ryan]], who built the first game's physics engine at the new studio, drawing on his years of writing vehicle simulators.[^ref-40] According to Wikipedia, citing Tunnell's Matt Chat interview, Ryan programmed the first game in nine months on a budget of about $36,000.[^ref-3] Inspired by Rube Goldberg's cartoons of absurdly complicated machines, the series went on to release seven more titles over nine years.[^ref-9]
+The Incredible Machine series began in 1992 at Jeff Tunnell Productions, the smaller studio [[Jeff Tunnell]] founded that year after stepping down as head of Dynamix. He recruited longtime Dynamix programmer [[Kevin Ryan]], who built the first game's physics engine at the new studio, drawing on his years of writing vehicle simulators.[^ref-40] According to Wikipedia, citing Tunnell's Matt Chat interview, Ryan programmed the first game in nine months on a budget of about $36,000.[^ref-3] Built around Rube Goldberg-style devices, the series went on to release seven more titles over nine years.[^ref-9]
 
 Even More Contraptions was a direct continuation of Return of the Incredible Machine: Contraptions, released a year earlier in 2000.[^ref-4] Kevin Ryan and Jeffrey Tunnell are both credited with additional design on Even More Contraptions.[^ref-1]
 
@@ -140,7 +140,6 @@ The game introduced the WonSwap service, allowing players to share homemade puzz
 - **Processor:** Intel Pentium 90 MHz minimum, Pentium 166 MHz recommended
 - **RAM:** 32 MB minimum, 64 MB recommended
 - **Storage:** 40 MB minimum, 300 MB recommended
-- **CD-ROM:** 4X speed[^ref-1]
 
 **Macintosh Version:**[^ref-29]
 - **Resolution:** 800x600, 16-bit color
@@ -243,7 +242,7 @@ Even More Contraptions was named 2001 Puzzle Game of the Year in a Game Industry
 
 [^ref-9]: [TV Tropes – The Incredible Machine](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheIncredibleMachine) – series overview, Doctorate of Contrapology, mouse-and-alligator puzzle, physics oddities
 
-[^ref-11]: [Hardcore Gaming 101 – The Incredible Machine](http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm) ([Wayback copy](https://web.archive.org/web/20260217060706/http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm)) – retrospective review, 3D-rendered parts, expansion pack details
+[^ref-11]: [Hardcore Gaming 101 – The Incredible Machine (Wayback copy)](https://web.archive.org/web/20260217060706/http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm) – retrospective review, 3D-rendered parts, expansion pack details
 
 [^ref-13]: [GameFAQs – Even More Contraptions FAQ](https://gamefaqs.gamespot.com/pc/536228-the-incredible-machine-even-more-contraptions/faqs/36199) – Lord_Seth walkthrough, difficulty comparison
 
