@@ -10,7 +10,7 @@ series: Police Quest / SWAT
 engine: SCI 2.1
 protagonist: Unnamed SWAT Recruit ('SWAT-Pup')
 sierra_lineage: Core Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 composer: [Dan Kehler]
 description: 'Police Quest: SWAT (Daryl F. Gates'' Police Quest: SWAT) is the fifth
   Police Quest game and the first of the SWAT series: a 1995 full-motion-video tactical
@@ -19,7 +19,7 @@ tags: [1990s, police-quest-swat, sci, sierra, simulation]
 ---
 # Police Quest: SWAT
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -97,9 +97,9 @@ On IMDb, reviewer euroasiangenetic wrote that "this is a swat simulation not act
 - **Next Generation (1996):** 2/5[^ref-38]
 - **GameSpot (1996):** 3.7/10[^ref-12][^ref-44]
 - **MobyGames:** 61% (Critics Average, 19 ratings); Players 3.4/5 (45 ratings)[^ref-2]
-- **IMDb:** 6.9/10 (26 ratings, as of December 2026)[^ref-17]
+- **IMDb:** 6.9/10 (26 ratings)[^ref-17]
 - **Metacritic User Score:** 6.2/10 (5 ratings)[^ref-21]
-- **Steam:** Mixed (54% of 64 reviews, as of December 2026)[^ref-22]
+- **Steam:** Mixed (54% of 64 reviews)[^ref-22]
 - **GOG.com (SWAT 1+2 bundle):** 3.6/5 (43 reviews)[^ref-3]
 
 ## Development
@@ -114,7 +114,7 @@ Sierra's marketing called Gates "a game designer for Sierra" on SWAT, but the ga
 
 The game was designed, directed, and written by Tammy Dargan, a former producer of *America's Most Wanted*, who co-produced it with Phy Williams.[^ref-45][^ref-40] Gates praised her research: "The fact that Tammy read LAPD's SWAT manual from cover to cover, and knows it better than I do, added a lot."[^ref-40] Dargan explained that the team chose video over animation because "when you video-capture actual SWAT officers, you are interacting with real SWAT guys."[^ref-40] Computer Game Review likewise reported that the game "contains multiple video clips that were filmed on location using actual members of the L.A.P.D. SWAT team."[^ref-7]
 
-Sierra's Holiday 1995 InterAction said the game was "Filmed on location in actual training facilities and on city streets all over Los Angeles County with the full assistance of the LAPD and real SWAT members."[^ref-41] Studio work was done in Oakhurst: a GOG user posting as ScottyWixel, who says he played Officer Wixell, wrote in a 2022 review that "It was filmed at a production studio located in Oakhurst CA (just outside of Yosemite National Park)," that "We spent several days training with actual SWAT members from the LA Police Dept," and that "it was a blast working on this video game as an actor!!!"[^ref-3] These are one user's unverified recollections; the manual's credits list the Officer Scotty "Mad Dog" Wixell role under "Micheal Reed."[^ref-8]
+Sierra's Holiday 1995 InterAction said the game was "Filmed on location in actual training facilities and on city streets all over Los Angeles County with the full assistance of the LAPD and real SWAT members."[^ref-41] Studio work was done in Oakhurst: a GOG user posting as ScottyWixel, who says he played Officer Wixell ("Scotty Wixel was my character name"), wrote in a 2022 review that "It was filmed at a production studio located in Oakhurst CA (just outside of Yosemite National Park)," that "We spent several days training with actual SWAT members from the LA Police Dept," and that "it was a blast working on this video game as an actor!!!"[^ref-3] These are one user's unverified recollections; the manual's credits list the Officer Scotty "Mad Dog" Wixell role under "Micheal Reed."[^ref-8]
 
 According to the SWAT 3 postmortem, Rod Fung and Tammy Dargan both worked on the original SWAT, and that while working on the SWAT and Police Quest series they "developed several contacts within the LAPD SWAT community, including Police Chief Daryl Gates and a SWAT element leader named Ken, our primary consultant."[^ref-5]
 
@@ -156,9 +156,9 @@ Police Quest: SWAT was built on the SCI 2.1 engine (Sierra Creative Interpreter)
 | Macintosh | December 1995 | Mac OS | Mac release[^ref-6] |
 | 1.0c | April 3, 1997 | DOS, Windows | Updated version[^ref-25] |
 | GOG Release | February 10, 2011 | Windows (DOSBox) | Digital re-release; PCGamingWiki notes GOG bundles it with Police Quest: SWAT 2[^ref-6] |
-| Steam Release | December 15, 2016 | Windows | Digital re-release; release date per Steam's store data[^ref-49][^ref-1] |
+| Steam Release | 2016 | Windows | Digital re-release[^ref-1] |
 
-The game is sold digitally in two forms. GOG's current listing is *Police Quest: SWAT 1+2*, a pack that includes this game and Police Quest: SWAT 2, and it names Yosemite Entertainment and Activision as the company.[^ref-3] Steam sells the game on its own and lists Yosemite Entertainment as developer and Activision as publisher; PCGamingWiki likewise lists Yosemite Entertainment as developer, with Sierra On-Line as the retail publisher and Activision as the digital publisher.[^ref-49][^ref-6] Steam's store page displays September 30, 1995 as the release date, while the store data gives December 15, 2016 for the Steam release.[^ref-22][^ref-49]
+The game is sold digitally in two forms. GOG's current listing is *Police Quest: SWAT 1+2*, a pack that includes this game and Police Quest: SWAT 2, and it names Yosemite Entertainment and Activision as the company.[^ref-3] Steam sells the game on its own and lists Yosemite Entertainment as developer and Activision as publisher; PCGamingWiki likewise lists Yosemite Entertainment as developer, with Sierra On-Line as the retail publisher and Activision as the digital publisher.[^ref-22][^ref-6] Steam's store page gives the original September 30, 1995 release date.[^ref-22]
 
 The sources date the late-1995 and 1997 builds differently. The Sierra Classic Gaming wiki's "Sierra Game Versions" page (2019 Wayback copy) lists Police Quest SWAT version 1.0c as 11/21/95.[^ref-50] The SCI Wiki dates 1.000 to 1995/11/23 and 1.0c to 1997/04/03, and the ScummVM wiki's Sierra Game Versions list gives 1.000 as 1995-11-23.[^ref-25][^ref-51]
 
@@ -182,8 +182,8 @@ Players of the GOG.com release have reported further issues:[^ref-26][^ref-27]
 ### Easter Eggs and Trivia
 
 - If players attempt to skip the opening briefing, the sergeant berates the player character for disrespectful and insubordinate behavior[^ref-10][^ref-42]
-- Intentionally killing anyone results in first-degree murder charges from the Lieutenant (IMDb user-contributed trivia; no second source found)[^ref-17]
-- Due to a timing quirk, players can shoot a surrendering elderly female suspect, win the mission, and still receive a commendation (IMDb user-contributed goof; no second source found)[^ref-17]
+- Intentionally killing anyone results in first-degree murder charges from the Lieutenant (IMDb user trivia)[^ref-17]
+- Due to a timing quirk, players can shoot a surrendering elderly female suspect, win the mission, and still receive a commendation (IMDb user-submitted goof)[^ref-17]
 - The game is listed as "Police Quest 5" (PQ5) in file names and credits, though this numbering doesn't appear in the game itself[^ref-1]; Sierra's 1996 10-K and a 1998 PC Data sales chart both list it as "Police Quest V"[^ref-30][^ref-39]
 - Sierra advertising claimed that "some of the country's major police departments" used Police Quest CDs "to train their officers"[^ref-43][^ref-41]
 
@@ -245,7 +245,7 @@ It was not part of the 1995 *Daryl F. Gates' Police Quest Collection: The 4 Most
 
 ### Fan Projects
 
-According to GOG.com forum discussions, "back in the 2000s, there were a couple of attempts at remaking Police Quest II, none ever reached completion."[^ref-31] No fan remakes of Police Quest: SWAT itself are documented in the sources consulted.
+According to GOG.com forum discussions, "back in the 2000s, there were a couple of attempts at remaking Police Quest II, none ever reached completion."[^ref-31]
 
 ### Related Publications
 
@@ -292,7 +292,7 @@ The title "truly did signal the end of the franchise" in terms of adventure gami
 [^ref-6]: [PCGamingWiki – Police Quest: SWAT](https://www.pcgamingwiki.com/wiki/Police_Quest:_SWAT) – Mac release December 1995, GOG release date, 8MB RAM, resolution
 [^ref-7]: [Computer Game Review (March 1996) – "Licensed to Kill", Wayback Machine](https://web.archive.org/web/19961019081500/http://www.nuke.com/cgr/reviews/9603/swat/swat.htm) – editor scores 62/61/80, SWAT-Pup, filmed with actual LAPD SWAT members, 8MB RAM
 [^ref-8]: [Police Quest: SWAT Manual (Archive.org)](https://archive.org/stream/Police_Quest_SWAT_-_Manual/Police_Quest_SWAT_-_Manual_djvu.txt) – "newest member", team concept, ranges, Data Book, sniper qualification
-[^ref-9]: Nerds That Geek – Police Quest: SWAT Review *(link removed: the site now carries gambling spam)* – story criticism, franchise assessment
+[^ref-9]: Nerds That Geek – Police Quest: SWAT Review – story criticism, franchise assessment
 [^ref-10]: [Police Quest Omnipedia – Police Quest: SWAT](https://policequest.fandom.com/wiki/Police_Quest:_SWAT) – training emphasis, three missions, randomization, sergeant's reaction to skipping the briefing
 [^ref-11]: [GOG.com Forum – Does Police Quest SWAT 1 Ever End?](https://www.gog.com/forum/police_quest_series/does_police_quest_swat_1_ever_end_might_contain_spoilers) – game structure, randomization, career paths
 [^ref-12]: [GameSpot – Police Quest: SWAT Review](https://www.gamespot.com/reviews/police-quest-swat-review/1900-2545886/) – Ron Dulin review, interface criticism, 3.7/10 score
@@ -323,12 +323,11 @@ The title "truly did signal the end of the franchise" in terms of adventure gami
 [^ref-41]: [InterAction Magazine, Holiday 1995 (Sierra On-Line), pp. 55 and 65 (Internet Archive scan)](https://archive.org/details/InterAction_Magazine_Holiday_1995_1995_Sierra_On-Line_US/page/n73/mode/2up) – three scenarios, "Filmed on location… all over Los Angeles County", advertisement copy on founder claim and police training use
 [^ref-42]: [Hyper #29 (March 1996), pp. 64–65, review by Julian Schoffel (Internet Archive scan)](https://archive.org/details/hyper-029/page/n63/mode/2up) – overall 80, "Slickly presented, entertaining and highly informative", "right scolding" for skipping a speech; header "Min Requirements: 486/DX33; 8MB RAM" (p.64)
 [^ref-43]: [Computer Gaming World #138 (January 1996), Sierra advertisement, p. 73 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_138/page/n76/mode/2up) – "major police departments… now use Police Quest CDs to train their officers" (marketing claim)
-[^ref-44]: [GameSpot – Police Quest: Swat Review (December 2003 capture, Wayback Machine)](https://web.archive.org/web/20031208091334/http://www.gamespot.com/pc/strategy/policequestswat/review.html) – release date 09/30/1995, "POSTED: 05/01/96", score 3.7, 8 MB RAM / 15 MB disk requirements
-[^ref-45]: [MobyGames – Daryl F. Gates' Police Quest: SWAT DOS credits](https://www.mobygames.com/game/150/daryl-f-gates-police-quest-swat/credits/dos/) – designer/director/writer Tammy Dargan, assistant designer Susan Frischer, LAPD SWAT advisors; "Special Thanks: Daryl F. Gates (Chief / Ret. LAPD)" ([archived May 2026](http://web.archive.org/web/20260516224857/https://www.mobygames.com/game/150/daryl-f-gates-police-quest-swat/credits/dos/))
+[^ref-44]: [GameSpot – Police Quest: Swat Review (Wayback copy)](https://web.archive.org/web/20031208091334/http://www.gamespot.com/pc/strategy/policequestswat/review.html) – release date 09/30/1995, "POSTED: 05/01/96", score 3.7, 8 MB RAM / 15 MB disk requirements
+[^ref-45]: [MobyGames – Daryl F. Gates' Police Quest: SWAT DOS credits](https://www.mobygames.com/game/150/daryl-f-gates-police-quest-swat/credits/dos/) – designer/director/writer Tammy Dargan, assistant designer Susan Frischer, LAPD SWAT advisors; "Special Thanks: Daryl F. Gates (Chief / Ret. LAPD)" ([Wayback copy](http://web.archive.org/web/20260516224857/https://www.mobygames.com/game/150/daryl-f-gates-police-quest-swat/credits/dos/))
 [^ref-46]: [Wikipedia – Daryl Gates](https://en.wikipedia.org/wiki/Daryl_Gates) – John Nelson's 1965 idea approved by Gates; Gates "a principal consultant for Sierra's SWAT series"
 [^ref-47]: [IMDb – Police Quest: SWAT full credits (Wayback Machine, September 2025)](https://web.archive.org/web/20250903085317/https://www.imdb.com/title/tt5463140/fullcredits/) – full cast list (29 entries) including "as" credit variants; "Officer Scotty Wixell (as Michael Reed)", filed under Michael James Reed
 [^ref-48]: [SCI Wiki – Police Quest: SWAT Demo](http://sciwiki.sierrahelp.com/index.php?title=Police_Quest:_SWAT_Demo) – demo versions 0.001.200 (Windows only) and 0.001.300, interpreter 2.100.002; platforms MS-DOS, Windows 3x, Macintosh
-[^ref-49]: [Steam Store data – Police Quest: SWAT (app 560350)](https://store.steampowered.com/api/appdetails?appids=560350&cc=us) – "release_date": "Dec 15, 2016"; developers "Yosemite Entertainment"; publishers "Activision" (store page https://store.steampowered.com/app/560350/Police_Quest_SWAT/ displays "Release Date: Sep 30, 1995")
 [^ref-50]: [SCG Wiki – Sierra Game Versions (Wayback Machine, October 22, 2019)](http://web.archive.org/web/20191022122735/https://wiki.sierraclassicgaming.com/sierra:versions) – "Police Quest SWAT | 1.0c | SCI 2.100.002 | 11/21/95" in the Police Quest SWAT 1+2 table
 [^ref-51]: [ScummVM Wiki – Sierra Game Versions (Wayback Machine, May 18, 2024)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – "Police Quest: SWAT 1.000 1995-11-23 2.100.002"
-[^ref-52]: [IGN PC – SWAT 3: Close Quarters Battle Interview 2 (Wayback Machine, 2002 capture)](https://web.archive.org/web/20020602003754/http://pc.ign.com/articles/071/071768p1.html) – Rod Fung, November 02, 1999: "SWAT 1 sold close to 1 million units, and SWAT 2 has sold over 400,000 units"
+[^ref-52]: [IGN PC – SWAT 3: Close Quarters Battle Interview 2 (Wayback copy)](https://web.archive.org/web/20020602003754/http://pc.ign.com/articles/071/071768p1.html) – Rod Fung, November 02, 1999: "SWAT 1 sold close to 1 million units, and SWAT 2 has sold over 400,000 units"
