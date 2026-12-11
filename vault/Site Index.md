@@ -768,7 +768,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1990** — [[1990 - Codename - Iceman|Codename: ICEMAN]] — Last Updated: 2026-11-20
 - **1990** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] — Last Updated: 2026-11-20
 - **1990** — [[1990 - Zeliard|Zeliard]] — Last Updated: 2026-12-01
-- **1993** — [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas: Frontier Pharmacist]] — Last Updated: 2026-12-01
+- **1993** — [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas: Frontier Pharmacist]] — Last Updated: 2026-12-11
 - **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Last Updated: 2026-11-12
 - **1993** — [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping: A Talking Book I Can Read]] — Last Updated: 2026-11-18
 - **1994** — [[1994 - Battle Bugs|Battle Bugs]] — Last Updated: 2026-11-18

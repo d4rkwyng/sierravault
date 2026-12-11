@@ -10,7 +10,7 @@ series: Freddy Pharkas
 engine: SCI1.1
 protagonist: Freddy Pharkas
 sierra_lineage: Core Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: '**Freddy Pharkas: Frontier Pharmacist** is a comic Old West adventure
   game created by Al Lowe and Josh Mandel at Sierra On-Line, released in 1993 for
   DOS, Windows and Macintosh.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, al-lowe, freddy-pharkas, sci, sierra]
 ---
 # Freddy Pharkas: Frontier Pharmacist
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -77,14 +77,14 @@ Players have noted that the game can be quite challenging, with one MobyGames pl
 | Computer Gaming World | No score | Charles Ardai review, August 1993[^ref-35] |
 | Computer Game Review | 86% | Reviewed by Alex, Rick and Steve, July 1993, pp. 24-25[^ref-44] |
 | Compute! | No score | Paul C. Schuytema review, November 1993[^ref-37] |
-| Critics average (MobyGames) | 79% | Aggregate of 16 critic ratings (October 2026)[^ref-6] |
+| Critics average (MobyGames) | 79% | Aggregate of 16 critic ratings[^ref-6] |
 | DOSGames.com | 4/5 | Site rating[^ref-31] |
 
 Sierra's own preview had pitched it a year earlier as "Imagine Blazing Saddles meets Sierra"[^ref-38]. Contemporary reviews celebrated the game's humor and setting. Charles Ardai's Computer Gaming World review made the "'Blazing Saddles' of computer games" comparison, which later appeared on the box cover[^ref-35][^ref-25], and wrote that it "contains more concentrated hilarity than any of the Leisure Suit Larry games, plus better puzzles"[^ref-35]. Compute!'s Paul C. Schuytema called it "the first truly fresh idea for an adventure game that I've seen for quite some time"[^ref-37]. Sierra's Holiday 1993 InterAction listed among its critical honors "Best State-of-the-Art Adventure" from *Electronic Games* (printed "Electronics Games")[^ref-39]. Computer Game Review's July 1993 issue gave it an overall 86%, and one of its three reviewers wrote: "From a humorous standpoint, Freddy Pharkas is one of the most entertaining games I have ever seen"; another called it "a funny game, not as much in what you do and the puzzles you solve, but in the asides and items you can look at and manipulate"[^ref-44]. All three also noted bugs: one found a missing message and some trouble with the sound and was told a patch disk was being prepared, and another reported that a missing message early in the second act "comes to a quick halt" without it, calling the game "a touch buggy"[^ref-44]. A later MobyGames player review agreed that "The game is better than the LSL series when it comes to humor"[^ref-30].
 
 ### Modern Assessment
 
-Modern retrospective reviews have been generally positive, with the game holding a 4.3/5 average from GOG user ratings[^ref-18]. GameFAQs reviewer MTLH awarded the game 9/10, noting "Who knew being a pharmacist could be this much fun?"[^ref-9]. Adventure Gamers ranked it #78 in its "Top 100 All-Time Adventure Games" in 2011[^ref-41], and Computer Gaming World's November 1996 fifteenth-anniversary issue placed it #13 in "The 15 Funniest Computer Games," saying "Al Lowe showed his brand of humor could tame the wild west"[^ref-36].
+Modern retrospective reviews have been generally positive, with the game holding a 4.3/5 average from GOG user ratings[^ref-18]. GameFAQs reviewer MTLH awarded the game 9/10, noting "Who knew being a pharmacist could be this much fun?"[^ref-9]. Adventure Gamers ranked it #78 in its "Top 100 All-Time Adventure Games" in 2011[^ref-41], and Computer Gaming World's November 1996 fifteenth-anniversary issue placed it #13 in "The Funniest Games Of All Time," saying "Al Lowe showed his brand of humor could tame the wild west"[^ref-36].
 
 GOG user reviews have been particularly enthusiastic, with one noting: "Sierra pumped out so many great games in the 90s that many people were overwhelmed. Due to the sheer number of great titles they put out the focus tended to stay on their larger series and some of the smaller one-off titles did not get the attention they deserved"[^ref-18]. Another compared the Lowe-Mandel collaboration to "what Gaiman and Pratchett did in 'Good Omens', but in a game"[^ref-18].
 
@@ -135,7 +135,7 @@ Foreign language versions contain intact debug modes that were removed from Engl
 
 Despite positive reviews, the game's sales pattern was unusual. Al Lowe noted: "Freddy was a funny game; it was perceived as being not too successful, and yet it ended up selling over 500,000 copies"[^ref-33]. Lowe said that "about a year--maybe more--after it was released, its sales were over 150,000," prompting the CD version, which "sold well for two years"[^ref-33]. Lowe explained: "Part of it was that it took it a long time to catch on. Word of mouth spread"[^ref-33].
 
-Al Lowe confirmed that "there will be no sequel to Freddy Pharkas"[^ref-24], elaborating: "it turned out to be quite a successful game and probably should've had a sequel, but because it took three years to get those big numbers, Josh had moved on by then and other things had happened, so it fell through the cracks"[^ref-33]. The game is sold on GOG, where it runs in DOSBox[^ref-18]; PCGamingWiki notes the Windows 3.x version might be playable on 64-bit systems through ScummVM[^ref-5].
+Al Lowe said he was sure "there will be no sequel to Freddy Pharkas"[^ref-24], elaborating: "it turned out to be quite a successful game and probably should've had a sequel, but because it took three years to get those big numbers, Josh had moved on by then and other things had happened, so it fell through the cracks"[^ref-33]. The game is sold on GOG, where it runs in DOSBox[^ref-18]; PCGamingWiki notes the Windows 3.x version might be playable on 64-bit systems through ScummVM[^ref-5].
 
 Lowe described the potential: "Freddy would be so easy to sequelize. But we never planned a sequel for Freddy because it was part of a great idea that was never taken to fruition"[^ref-32]. Hardcore Gaming 101 summed up its tone: "it's much more Blazing Saddles than The Magnificent Seven"[^ref-26]. In August 2025 the medical-history podcast *Sawbones* devoted an episode to the game, discussing the real and fake medicine Freddy dispensed on the frontier[^ref-43].
 
@@ -182,7 +182,7 @@ By using the Keypad keys with activated NumLock, players can play goofy noises f
 [^ref-13]: [Sierra Music Central – Freddy Pharkas soundtrack CD](http://www.sierramusiccentral.com/fpfpcd.html) – 2008 fan CD of the SC-55 General MIDI score; "remastered by Aubrey Hodges in his EA studio"
 [^ref-14]: [Freddy Pharkas Website](https://www.freddypharkas.com/walkthrough.html) – Point system information
 [^ref-15]: [UHS Hints](https://www.uhs-hints.com/uhsweb/fpfp.php) – Game structure
-[^ref-18]: [GOG](https://www.gog.com/en/game/freddy_pharkas_frontier_pharmacist) – User rating average (4.3 over 128 ratings); price; DOSBox
+[^ref-18]: [GOG](https://www.gog.com/en/game/freddy_pharkas_frontier_pharmacist) – User rating average (4.3 over 128 ratings); DOSBox
 [^ref-19]: [Larry Laffer Net](http://larrylaffer.net/non-lsl-games/al-lowe-games/freddy-pharkas) – Al Lowe quote about game concept origin
 [^ref-21]: [Al Lowe Website – Music from Freddy Pharkas](https://allowe.com/games/fpfp/music-freddy.html) – Lowe wrote the Ballad music; "All the rest of the rather extensive musical score was written by Aubrey Hodges"
 [^ref-22]: [Behind the Voice Actors](https://www.behindthevoiceactors.com/video-games/freddy-pharkas-frontier-pharmacist/) – Voice cast information
@@ -199,7 +199,7 @@ By using the Keypad keys with activated NumLock, players can play goofy noises f
 [^ref-33]: [Applelinks Moofie Awards interview with Al Lowe (Wayback)](https://web.archive.org/web/20170709064112/http://allowe.com/images/moofie/Interview6.htm) – written so voices could be added later; 150,000 then 500,000+ sales; word of mouth
 [^ref-34]: [The Cutting Room Floor – Freddy Pharkas (Wayback, 2025)](https://web.archive.org/web/20250520131353/https://tcrf.net/Freddy_Pharkas:_Frontier_Pharmacist) – debug script intact in foreign releases; unused Dagger of Amon Ra ending sprites
 [^ref-35]: [Computer Gaming World #109 (August 1993), pp. 50–52](https://archive.org/details/Computer_Gaming_World_Issue_109) – Charles Ardai, "Prescription for Laughter: Al Lowe's Freddie Pharkas: Frontier Pharmacist"; "Blazing Saddles" of computer games; "more concentrated hilarity"
-[^ref-36]: [Computer Gaming World #148 (November 1996), p. 113](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The 15 Funniest Computer Games": #13 Freddy Pharkas, Frontier Pharmacist
+[^ref-36]: [Computer Gaming World #148 (November 1996), p. 113](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Funniest Games Of All Time" (contents p. 113): #13 Freddy Pharkas, Frontier Pharmacist
 [^ref-37]: [Compute! #158 (November 1993), p. 116](https://archive.org/details/1993-11-compute-magazine) – Paul C. Schuytema, "Romp on the Wild Side"; 1888 setting; "hitherto untapped niche"; Mandel wrote gags and dialogue
 [^ref-38]: [InterAction Vol. V No. 3 (Fall 1992), p. 19](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) – Sierra preview: "Imagine Blazing Saddles meets Sierra"; "up and running programming-wise"
 [^ref-39]: [InterAction Vol. VI No. 3 (Holiday 1993), p. 12](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_3_Holiday_1993_1993_Sierra_On-Line_US) – Sierra's own list of awards: "Best State-of-the-Art Adventure, Electronics Games"
