@@ -749,7 +749,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2019** — [[2019 - Mage's Initiation - Reign of the Elements|Mage's Initiation: Reign of the Elements]] — Last Updated: 2026-11-12
 - **2022** — [[2022 - SpaceVenture|SpaceVenture]] — Last Updated: 2026-11-12
 - **2023** — [[2023 - Colossal Cave 3D Adventure|Colossal Cave 3D Adventure]] — Last Updated: 2026-11-12
-- **2023** — [[2023 - Summer Daze - Tilly's Tale|Summer Daze: Tilly's Tale]] — Last Updated: 2026-11-17
+- **2023** — [[2023 - Summer Daze - Tilly's Tale|Summer Daze: Tilly's Tale]] — Last Updated: 2026-12-11
 - **TBA** — [[TBD - Order of the Thorne - Fortress of Fire|Order of the Thorne: Fortress of Fire]] — Last Updated: 2026-11-12
 - **TBA** — [[TBD - Quest for Infamy - Roehm to Ruin|Quest for Infamy: Roehm to Ruin]] — Last Updated: 2026-11-12
 

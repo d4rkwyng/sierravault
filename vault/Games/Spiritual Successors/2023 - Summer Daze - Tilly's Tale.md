@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity and Ink
 protagonist: Tilly Appleberry
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-03'
+last_updated: '2026-12-11'
 composer: [Brandon Blume, Paul Korman, Ryan Grogan]
 description: '*Summer Daze: Tilly''s Tale* is a visual novel set at Hero University,
   designed by Lori Ann Cole and Corey Cole and released by Transolar Games on March
@@ -19,7 +19,7 @@ tags: [2020s, coles, hero-u, sierra]
 ---
 # Summer Daze: Tilly's Tale
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 
 ## Overview
@@ -93,7 +93,7 @@ Steam user reviews show a "Mixed" rating, with 69% of 13 reviews being positive[
 **Aggregate Scores:**
 - **MobyGames:** 67% (based on 3 ratings)[^ref-5]
 - **Steam:** 69% positive (13 reviews)[^ref-1]
-- **Steambase:** 62/100 (21 reviews, as of October 2026)[^ref-16]
+- **Steambase:** 62/100 (21 reviews)[^ref-16]
 
 ## Development
 
@@ -156,7 +156,7 @@ The most significant cut content involved the splitting of the original project.
 | 1.0 | March 28, 2023 | Windows, macOS, Linux | Initial Steam release[^ref-1] |
 | 1.0 | June 15, 2023 | Nintendo Switch | Console release via Silesia Games[^ref-2] |
 | 20260602 | June 2026 | Windows, macOS, Linux (itch.io) | Current itch.io builds; devlog "Tilly's Tale endgame improvements and fixes" posted June 5, 2026[^ref-10] |
-| Update | June 3, 2026 | Steam | Most recent Steam public-branch update recorded by IsThereAnyDeal (as of October 2026)[^ref-19] |
+| Update | June 3, 2026 | Steam | Most recent Steam public-branch update recorded by IsThereAnyDeal[^ref-19] |
 
 ### Technical Issues
 
@@ -212,7 +212,7 @@ With two critic reviews listed on Metacritic[^ref-15] and 13 Steam user reviews[
 
 ### Collections
 
-*Summer Daze: Tilly's Tale* has not been included in any compilation packages as of the time of this writing. The game remains available as a standalone purchase on digital storefronts.
+*Summer Daze: Tilly's Tale* has not been included in any compilation packages. The game remains available as a standalone purchase on digital storefronts.
 
 ### Planned Sequels
 
@@ -263,14 +263,14 @@ Jimmy Maher of The Digital Antiquarian, writing about the Coles' return to game-
 [^ref-10]: [itch.io – Tilly's Tale](https://transolar-games.itch.io/tillys-tale) – file sizes and build version 20260602, $20 price, devlog, Linux bug report thread
 [^ref-11]: [Silesia Games – Summer Daze: Tilly's Tale](https://silesiagames.com/gry/summer-daze-tillys-tale/) – character descriptions, publisher information
 [^ref-12]: [Roundtable Co-op – Launch Announcement](https://roundtablecoop.com/news/summer-daze-tillys-tale-set-for-launch/) – Corey Cole quote comparing to Sierra games, Kickstarter history
-[^ref-13]: [Steam Community – "Game crashes constantly"](https://steamcommunity.com/app/1139490/discussions/0/3803901366003291982/) – user bug reports, crash issues; opening post June 26, 2023, replies through March 22, 2024, as of October 29, 2026
+[^ref-13]: [Steam Community – "Game crashes constantly"](https://steamcommunity.com/app/1139490/discussions/0/3803901366003291982/) – user bug reports, crash issues; opening post June 26, 2023, replies through March 22, 2024
 [^ref-15]: [Metacritic – Critic Reviews](https://www.metacritic.com/game/summer-daze-tillys-tale/critic-reviews/) – Adventure Gamers review quote, Adventure Game Hotspot score
-[^ref-16]: [Steambase – Summer Daze: Tilly's Tale](https://steambase.io/games/summer-daze-tillys-tale/reviews) – Player Score 62/100 from 21 reviews as of October 14, 2026
+[^ref-16]: [Steambase – Summer Daze: Tilly's Tale](https://steambase.io/games/summer-daze-tillys-tale/reviews) – Player Score 62/100 from 21 reviews
 [^ref-17]: [RPGFan – Cole Interview](https://www.rpgfan.com/feature/lori-and-corey-cole-interview-on-hero-u-and-summer-daze-part-1/) – five-game Hero-U series plan, development approach quote
-[^ref-19]: [IsThereAnyDeal – Summer Daze: Tilly's Tale](https://isthereanydeal.com/game/summer-daze-tillys-tale/info/) – last Steam update 03 Jun 2026 (public branch) as of October 14, 2026
+[^ref-19]: [IsThereAnyDeal – Summer Daze: Tilly's Tale](https://isthereanydeal.com/game/summer-daze-tillys-tale/info/) – last Steam update 03 Jun 2026 (public branch)
 [^ref-20]: [RPGFan – Cole Interview, Part 2](https://www.rpgfan.com/feature/lori-and-corey-cole-interview-on-hero-u-and-summer-daze-part-2/) – "strip out many of the more costly and time-consuming parts", Lori wrote the game "in under a year", prank on the Headmaster and harvest festival as punishment, Ifeyo's Adventure and Sami's Story planned
 [^ref-21]: [Hero-U – Official site](https://www.hero-u.com) – Summer Daze description, Ifeyo and Sami character blurbs
 [^ref-22]: [Wikipedia – Hero-U: Rogue to Redemption](https://en.wikipedia.org/wiki/Hero-U:_Rogue_to_Redemption) – commercial release July 10, 2018; total budget exceeded $1 million as of April 2018
-[^ref-23]: [Steam Community – Summer Daze: Tilly's Tale user reviews](https://steamcommunity.com/app/1139490/reviews/) – one reviewer completed the game in roughly 2 hours, as of November 6, 2026
+[^ref-23]: [Steam Community – Summer Daze: Tilly's Tale user reviews](https://steamcommunity.com/app/1139490/reviews/) – one reviewer completed the game in roughly 2 hours
 [^ref-24]: [BackerKit – Summer Daze at Hero-U project updates](https://summerdaze.backerkit.com/hosted_preorders/project_updates) – Corey Cole, "What We Did Last Summer... and What We're Doing for Next Summer", September 16, 2026; Ifeyo's Adventure timing, three games, Sami as a Corgi, development time, team size, endgame update, voiceovers
 [^ref-25]: [Kickstarter – Summer Daze at Hero-U (Wayback Machine, December 2019)](https://web.archive.org/web/20191216093500/https://www.kickstarter.com/projects/transolargames/summer-daze-at-hero-u/) – funding period Oct 1 – Nov 5, 2019; 1,639 backers
