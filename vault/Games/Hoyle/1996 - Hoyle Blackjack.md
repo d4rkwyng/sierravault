@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 description: Hoyle Blackjack was a 1996 Windows CD-ROM blackjack simulation developed
   and published by Sierra On-Line, with talking computer opponents, Tutorial, Tournament
   and Casino modes, and Internet play via the Sierra Internet Gaming System.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle, sierra, simulation]
 ---
 # Hoyle Blackjack
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -66,7 +66,7 @@ GameSpot also mentions a tutorial and hint mode for beginners[^ref-4]. World Vil
 
 ### Rules and Options
 
-The game offered a choice of casino play styles and a style customizer[^ref-4]. Options include:
+The game offered a choice of casino play styles and a style customizer[^ref-4]. *PC Games* listed the preset rule sets as Vegas Strip, Downtown Vegas, Atlantic City and Reno, alongside a custom rule set (number of decks, insurance and so on), player statistics and betting limits[^ref-38]. Options include:
 
 - **Decks:** the number of decks at the table[^ref-4][^ref-6]
 - **Splits:** the number of splits allowed[^ref-4][^ref-6]
