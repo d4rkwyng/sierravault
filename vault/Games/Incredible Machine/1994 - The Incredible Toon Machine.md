@@ -10,14 +10,14 @@ series: The Incredible Machine
 engine: Physics simulation engine
 protagonist: Sid E. Mouse / Al E. Cat
 sierra_lineage: Core Sierra
-last_updated: '2026-12-08'
+last_updated: '2026-12-11'
 composer: [Christopher Stevens, Kenneth Rogers, Timothy Steven Clarke, Jan Paul Moorhead, Brian Hahn]
 description: "The Incredible Toon Machine is a 1994 Rube Goldberg-style puzzle game for Windows and Macintosh, published by Sierra On-Line and developed by Jeff Tunnell Productions and Presage Software as an update of Sid & Al's Incredible Toons."
 tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Toon Machine
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -259,7 +259,7 @@ The original games remain available through abandonware preservation sites and g
 [^ref-16]: [Neoseeker Forums – Lost Manual](https://www.neoseeker.com/forums/4273/t888172-lost-manual-incredible-toon-machine/) – character names, puzzle mechanics
 [^ref-17]: [MobyGames – Sid & Al's Incredible Toons](https://www.mobygames.com/game/3116/sid-als-incredible-toons/) – critic score, awards, trading cards, composer credits
 [^ref-18]: [Metacritic – The Incredible Toon Machine](https://www.metacritic.com/game/the-incredible-toon-machine/) – marketing tagline
-[^ref-19]: [Hardcore Gaming 101 – The Incredible Machine Series](http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm) – Rube Goldberg origins, PushButton Labs rights; Windows version a year after the DOS game, 50-puzzle head-to-head mode, cancelled Sega CD port
+[^ref-19]: [Hardcore Gaming 101 – The Incredible Machine Series](http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm) ([Wayback copy](https://web.archive.org/web/20260217060706/http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm)) – Rube Goldberg origins, PushButton Labs rights; Windows version a year after the DOS game, 50-puzzle head-to-head mode, cancelled Sega CD port
 [^ref-20]: [VOGONS Forum (Wayback, 2024-06-03)](http://web.archive.org/web/20240603011754/http://www.vogons.org/viewtopic.php?t=20874) – Windows platform confirmation; "This program must be run under Microsoft Windows."
 [^ref-21]: [GameFAQs – The Incredible Toon Machine FAQ](https://gamefaqs.gamespot.com/pc/564729-the-incredible-toon-machine/faqs/33007) – difficulty levels, copy protection, tutorial, mystery message
 [^ref-23]: [MobyGames – The Incredible Machine](https://www.mobygames.com/game/2473/the-incredible-machine/) – series objective: Rube Goldberg-type contraptions built from a provided set of parts

@@ -10,7 +10,7 @@ series: The Incredible Machine
 engine: Custom physics engine
 protagonist: None (player-driven)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-11'
+last_updated: '2026-12-11'
 description: 'The Incredible Machine: Even More Contraptions is a 2001 Dynamix puzzle
   game for Windows, Mac and Palm OS with 250 puzzles, 200 of them new, built on the engine
   of Return of the Incredible Machine: Contraptions.'
@@ -18,7 +18,7 @@ tags: [2000s, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Machine: Even More Contraptions
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -243,7 +243,7 @@ Even More Contraptions was named 2001 Puzzle Game of the Year in a Game Industry
 
 [^ref-9]: [TV Tropes – The Incredible Machine](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheIncredibleMachine) – series overview, Doctorate of Contrapology, mouse-and-alligator puzzle, physics oddities
 
-[^ref-11]: [Hardcore Gaming 101 – The Incredible Machine](http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm) – retrospective review, 3D-rendered parts, expansion pack details
+[^ref-11]: [Hardcore Gaming 101 – The Incredible Machine](http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm) ([Wayback copy](https://web.archive.org/web/20260217060706/http://www.hardcoregaming101.net/incrediblemachine/incrediblemachine.htm)) – retrospective review, 3D-rendered parts, expansion pack details
 
 [^ref-13]: [GameFAQs – Even More Contraptions FAQ](https://gamefaqs.gamespot.com/pc/536228-the-incredible-machine-even-more-contraptions/faqs/36199) – Lord_Seth walkthrough, difficulty comparison
 
