@@ -10,13 +10,13 @@ series: Standalone
 engine: Unknown
 protagonist: SA-08 Silpheed pilot
 sierra_lineage: Third-Party Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: Silpheed is a polygon-based vertical scrolling shooter by Game Arts that debuted on the Japanese NEC PC-8801 in 1986 and was published in North America by Sierra On-Line in 1988-1989.
 tags: [1980s, shooter, sierra, standalone]
 ---
 # Silpheed
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -24,7 +24,7 @@ Silpheed is a vertical scrolling shooter that debuted on the Japanese NEC PC-880
 
 In Silpheed, the player pilots a spaceship through twenty levels in a pseudo-3D vertically scrolling field, shooting enemies while collecting power-ups and earning new weapons.[^ref-7][^ref-54] Instead of dying from a single hit, the player's ship has a shield; once it is gone, further hits damage individual parts of the ship, a mechanic AllGame described as "the novel concept of sectional damage to shooters."[^ref-8][^ref-16] COMPUTE! called it "classic arcade fun with a little more depth than you find in many action-oriented games."[^ref-10]
 
-Sierra published Silpheed in the United States after Ken Williams and his staff travelled to Tokyo in February 1988 to sign [[Game Arts]], the developer of [[1985 - Thexder|Thexder]], which Sierra had already published.[^ref-11][^ref-57][^ref-59] The game was later bundled with Creative Labs' Game Blaster sound card.[^ref-56][^ref-60]
+Sierra published Silpheed in the United States after Ken Williams and his staff travelled to Tokyo in February 1988 to meet with [[Game Arts]], the developer of [[1985 - Thexder|Thexder]], which Sierra had already published.[^ref-11][^ref-57][^ref-59] The game was later bundled with Creative Labs' Game Blaster sound card.[^ref-56][^ref-60]
 
 > [!info]- Game Info
 > **Developer:** Game Arts[^ref-1]
@@ -97,7 +97,7 @@ AllGame reviewer Kyle Knight called the DOS version "a decent enough PC shooter"
 **Aggregate Scores:**
 - **MobyGames:** 7.7/10[^ref-14]
 - **GameFAQs:** 8/10 (single user review)[^ref-21]
-- **IMDB:** 7.2/10 (14 votes, per a February 23, 2025 Wayback capture; IMDb's live figure may have drifted)[^ref-31]
+- **IMDB:** 7.2/10 (14 votes)[^ref-31]
 
 ## Development
 
@@ -137,6 +137,8 @@ The TRS-80 CoCo port presented particular challenges. Programmer Robert Lindsley
 - **Apple IIGS Programming:** John Rettig[^ref-57]
 - **US Music Development System:** Stuart Goldstein
 - **US Music Editing:** Mark Seibert
+- **US Executive Producer:** Ken Williams[^ref-62]
+- **US Documentation:** translated from the Japanese by Mickie Lee; additional documentation by Bridget McKenna[^ref-62]
 
 The designer credit above follows Wikipedia and MobyGames' PC-88 credits. Computer Gaming World's August 1989 review of the IBM version instead lists the designers as "S. Uesaka and H. Godai."[^ref-1][^ref-25][^ref-54]
 
@@ -237,7 +239,7 @@ Silpheed has been preserved and re-released through various channels:
 - **Sega Genesis Mini 2:** The Sega CD version was included on this retro compilation console in 2022, ported by M2[^ref-20]
 - **SILPHEED: PC Sound of Game Arts:** A 2006 soundtrack compilation with music from Thexder, Silpheed, Tactical Gladiator Veigues and Fire Hawk[^ref-6][^ref-16]
 
-Sierra's DOS and Apple IIgs versions have not been re-released; TV Tropes notes that they are "only available as Abandonware, likely due to rights issues."[^ref-44] A GOG wishlist request for the IBM version notes that the game works in DOSBox.[^ref-46]
+TV Tropes notes that the Sierra versions are "only available as Abandonware, likely due to rights issues."[^ref-44] A GOG wishlist request for the IBM version notes that the game works in DOSBox.[^ref-46]
 
 ### Related Publications
 
@@ -292,7 +294,7 @@ Hardcore Gaming 101 notes that Nintendo's Star Fox "has some rather uncanny simi
 [^ref-27]: [The Spoiler – Silpheed FAQ](https://web.archive.org/web/20190912035220/http://www.the-spoiler.com/ACTION/Sierra/silpheed.1.html) – Easter Egg power-up description
 [^ref-29]: [Amiga Magazine Rack – ACE Review](https://amr.abime.net/review_6922) – ACE issue 24 (September 1989) score 905
 [^ref-30]: [IGN – Silpheed Review (2008)](https://www.ign.com/articles/2008/07/24/silpheed-review) – Travis Fahs's review of the 1993 Sega CD version; comments on the 1986 original
-[^ref-31]: [IMDB – Silpheed (1986 Video Game)](https://www.imdb.com/title/tt0400824/) – Game Arts' original, IMDb's only entry under this title; 7.2/10 from 14 votes (Wayback capture of February 23, 2025, via [web.archive.org](https://web.archive.org/web/20250223132858/https://www.imdb.com/title/tt0400824/))
+[^ref-31]: [IMDB – Silpheed (1986 Video Game)](https://www.imdb.com/title/tt0400824/) – Game Arts' original, IMDb's only entry under this title; 7.2/10 from 14 votes ([Wayback copy](https://web.archive.org/web/20250223132858/https://www.imdb.com/title/tt0400824/))
 [^ref-32]: [Game Developer – History of Japanese Computer Games](https://www.gamedeveloper.com/business/history-of-japanese-computer-games) – John Szczepaniak; Game Arts origins, Hiromi Ohba pen name, Major Havoc influence
 [^ref-33]: [PC Gamer – Game Preservation Society Interview](https://www.pcgamer.com/game-preservation-society-japanese-pc-games-square-enix-game-arts/) – Joseph Redon quotes, era context
 [^ref-35]: [Sierra Chest – Silpheed](https://www.sierrachest.com/index.php?a=games&id=45&title=silpheed&fld=box&pid=4) – versions 1.0, 2.3 and 2.4, media formats
@@ -314,4 +316,4 @@ Hardcore Gaming 101 notes that Nintendo's Star Fox "has some rather uncanny simi
 [^ref-61]: [MobyGames – Silpheed DOS Specs](https://www.mobygames.com/game/167/silpheed/specs/dos/) – video modes, sound devices, joystick, media, minimum requirements
 [^ref-62]: [MobyGames – Silpheed DOS Credits](https://www.mobygames.com/game/167/silpheed/credits/dos/) – US programming, music development and editing credits
 [^ref-63]: [MobyGames – Silpheed Releases](https://www.mobygames.com/game/167/silpheed/releases/) – release dates by platform, DOS versions 1.0/2.3/2.4, Switch release dates
-[^ref-64]: [MobyGames – Silpheed PC-88 Credits (Wayback, December 2023)](https://web.archive.org/web/20231205005818/https://www.mobygames.com/game/167/silpheed/credits/pc88/) – "Sub programer (Music and opening) Hibiki Godai"
+[^ref-64]: [MobyGames – Silpheed PC-88 Credits (Wayback copy)](https://web.archive.org/web/20231205005818/https://www.mobygames.com/game/167/silpheed/credits/pc88/) – "Sub programer (Music and opening) Hibiki Godai"
