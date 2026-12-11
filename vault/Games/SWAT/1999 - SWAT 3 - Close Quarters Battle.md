@@ -10,7 +10,7 @@ series: Police Quest / SWAT
 engine: Custom engine with cell and portal technologies
 protagonist: LAPD SWAT Element Leader
 sierra_lineage: Core Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 composer: [Gary Spinrad]
 description: 'SWAT 3: Close Quarters Battle is a 1999 tactical squad-based first-person
   shooter that moved the Police Quest / SWAT series from adventure games and isometric
@@ -19,7 +19,7 @@ tags: [1990s, police-quest-swat, shooter, sierra]
 ---
 # SWAT 3: Close Quarters Battle
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ The ballistics system earned particular praise, with IGN declaring: "From now on
 
 ### Contemporary Reviews
 
-SWAT 3 received widespread critical acclaim upon release. GameSpot awarded the game 8.3/10, praising its innovative approach: "Proving that there's room for innovation even in a crowded genre, SWAT 3: Close Quarters Battle enters the squad-level combat arena armed to the teeth with unique features and killer gameplay."[^ref-5] IGN gave the game 8.6/10, particularly lauding the realistic ballistics system.[^ref-20] In *Computer Gaming World*'s March 2000 issue, Ken Brown gave it four stars in a review titled "COPS 3.0", calling it "the most convincing first-person simulation of close-quarters battle since RAINBOW SIX: ROGUE SPEAR, and in many respects is more realistic and demanding."[^ref-8]
+SWAT 3 received widespread critical acclaim upon release. GameSpot awarded the game 8.3/10, praising its innovative approach: "Proving that there's room for innovation even in a crowded genre, SWAT 3: Close Quarters Battle enters the squad-level combat arena armed to the teeth with unique features and killer gameplay."[^ref-5] IGN gave the game 8.6/10, particularly lauding the realistic ballistics system.[^ref-20] In *Computer Gaming World*'s March 2000 issue, Ken Brown reviewed it (MobyGames lists the score as 80%[^ref-18]) under the title "COPS 3.0", calling it "the most convincing first-person simulation of close-quarters battle since RAINBOW SIX: ROGUE SPEAR, and in many respects is more realistic and demanding."[^ref-8]
 
 PC Gamer UK was especially enthusiastic, awarding 91/100 and declaring the game captured "All the best ideas from other squad based games, shoehorned into a police setting, perfectly."[^ref-1][^ref-22] PC Zone UK gave 89/100, while Electric Playground awarded 9/10;[^ref-22] the same GameRankings listing records GameZone at 8.5/10, PC Gameworld at 88/100 and Game Raiders at 93/100.[^ref-22] GameRevolution scored it 8, calling it "the best thing anyone has made in the genre since Rainbow Six: Rogue Spear" and lamenting its lack of multiplayer.[^ref-16] Eurogamer's Elite Edition review noted that "SWAT3 was a first person shooter, and proved to be a surprise hit."[^ref-23]
 
@@ -99,7 +99,7 @@ The game remains available today through GOG as the Tactical Game of the Year Ed
 **Aggregate Scores:**
 - **GameRankings:** 84% (83.76% from 23 reviews, archived 2019)[^ref-22]
 - **Metacritic (Elite Edition):** 81[^ref-26]
-- **MobyGames:** 81% (critics average, 34 ratings)[^ref-18]
+- **MobyGames:** 81% (critics average)[^ref-18]
 - **MobyGames Moby Score:** 7.7[^ref-18]
 - **IMDb:** 7.7/10 (user rating)[^ref-11]
 - **ModDB Community:** 8.5/10[^ref-7]
@@ -145,7 +145,7 @@ The ballistics system represented a significant technical achievement. IGN decla
 - **Recommended Processor:** Pentium 266 MHz or better
 - **Minimum RAM:** 32 MB
 - **Recommended RAM:** 64 MB
-- **Video Card:** 4 MB video card minimum; Direct3D-compatible 3D accelerator recommended
+- **Video Card:** Direct3D-compatible 3D accelerator recommended
 - **Hard Drive:** 400 MB
 - **CD-ROM:** 4X or better
 - **Operating Systems:** Windows 95, 98, 2000
@@ -162,7 +162,7 @@ The ballistics system represented a significant technical achievement. IGN decla
 
 The most significant cut feature was multiplayer support, which was originally planned but postponed to focus on delivering a polished single-player experience for the Christmas 1999 release window.[^ref-3] As IGN reported, the game "was welcomed with plenty of praise from the press with one minor exception—no multiplayer capability."[^ref-31] When the schedule proved too ambitious, the team sorted features into required, optional and later-version categories, but Napier writes that "in the end we implemented most of the optional ones."[^ref-3]
 
-A Dreamcast version was planned but never released; *Electronic Gaming Monthly*'s December 2000 release schedule still listed a Sierra Dreamcast title as "SWAT 3D".[^ref-49][^ref-1]
+A Dreamcast version was planned but never released; *Electronic Gaming Monthly*'s December 2000 release schedule still listed "SWAT 3D" from Sierra as coming soon.[^ref-49][^ref-1]
 
 ### Version History
 
@@ -206,7 +206,7 @@ Known gameplay bugs include:[^ref-25][^ref-32]
 - Memory usage issues across operating systems
 - AI problems with door penetrations and flashbang usage
 
-Community-developed fixes like "Last Resort" help resolve crashes, visual glitches, and enable 1080p resolution support on modern systems.[^ref-36]
+Community-developed fixes like "Last Resort" help resolve crashes, visual glitches, and enable 1080p resolution support on modern systems.[^ref-29] Speedrun.com's rules allow Last Resort for runs.[^ref-36]
 
 ### Easter Eggs and Trivia
 
@@ -310,7 +310,7 @@ The game's insistence that players be "cops, not soldiers" set it apart from the
 [^ref-15]: [IGN – Holiday Buying Guide 1999](https://www.ign.com/articles/1999/11/15/ignpcs-1999-holiday-buying-guide-action-games) – game description, genre shift from previous titles
 [^ref-16]: [GameRevolution Review](https://www.gamerevolution.com/review/32839-swat-3-close-quarters-battle-review) – review (score 8), "best thing anyone has made in the genre since Rainbow Six: Rogue Spear", wall-penetrating ballistics, gameplay mechanics, randomization system
 [^ref-17]: [CheatCodes.com](https://web.archive.org/web/20221205185558/http://www.cheatcodes.com/swat-3-close-quarters-battle-pc/) – easter eggs, Matrix reference, hidden hotel door, hidden content
-[^ref-18]: [MobyGames – SWAT 3: Close Quarters Battle](https://www.mobygames.com/game/845/swat-3-close-quarters-battle/) – official description (five-man team, two-man teams, 16 missions: dangerous arrests, hostage rescue, VIP escort, bomb disarming), critics average 81% (34 ratings), user review by Mosaic Rhino (spray-firing), German version changes, Police Quest reference, SWAT 4 pre-sell CD
+[^ref-18]: [MobyGames – SWAT 3: Close Quarters Battle](https://www.mobygames.com/game/845/swat-3-close-quarters-battle/) – official description (five-man team, two-man teams, 16 missions: dangerous arrests, hostage rescue, VIP escort, bomb disarming), critics average 81%, user review by Mosaic Rhino (spray-firing), German version changes, Police Quest reference, SWAT 4 pre-sell CD
 [^ref-19]: [MobyGames – Tactical GOTY Edition](https://www.mobygames.com/game/8998/swat-3-tactical-game-of-the-year-edition/) – user reviews, Advanced Tactics CD shot at Blackwater Training Center
 [^ref-20]: [IGN Review (Archived)](https://web.archive.org/web/20230405102917/https://www.ign.com/articles/1999/12/01/swat-3-close-quarters-battle) – review score, ballistics and bullet penetration praise, Mission and Career mode menu, weapons list
 [^ref-21]: [IMFDB – SWAT 3](https://www.imfdb.org/wiki/SWAT_3:_Close_Quarters_Battle) – weapons details, less-than-lethal rounds
@@ -338,7 +338,7 @@ The game's insistence that players be "cops, not soldiers" set it apart from the
 [^ref-46]: [NBC Los Angeles – From the Archives: The 1997 North Hollywood Shootout](https://www.nbclosangeles.com/news/local/archives-1997-north-hollywood-bank-robbery-shootout-lapd/2537757) – Jonathan Lloyd, 2021: shootout on Feb. 28, 1997
 [^ref-47]: [ELSPA Sales Awards: Silver (Archived)](https://web.archive.org/web/20090221154943/http://www.elspa.com/?i=3942) – lists SWAT 3: Elite Edition (PC, Vivendi) among Silver award titles
 [^ref-48]: [Gamasutra – ELSPA: Wii Fit, Mario Kart Reach Diamond Status In UK (Archived)](https://web.archive.org/web/20170918063107/https://www.gamasutra.com/view/news/112220/ELSPA_Wii_Fit_Mario_Kart_Reach_Diamond_Status_In_UK.php) – "Silver Status (100,000 sold)"
-[^ref-49]: [Electronic Gaming Monthly #137 (December 2000), Internet Archive](https://archive.org/details/electronic-gaming-monthly-issue-137-december-2000) – "Coming Soon – December 2000" (p.68), Dreamcast list: "SWAT 3D – Sierra"
+[^ref-49]: [Electronic Gaming Monthly #137 (December 2000), Internet Archive](https://archive.org/details/electronic-gaming-monthly-issue-137-december-2000) – "Coming Soon – December 2000" (p.68): "SWAT 3D – Sierra"
 [^ref-50]: [MobyGames – SWAT 3: Close Quarters Battle Credits (Archived September 2005)](http://web.archive.org/web/20050912074406/http://www.mobygames.com:80/game/swat-3-close-quarters-battle/credits) – "Consultant: Daryl F. Gates (LAPD Ret.)"; "LAPD SWAT Advisor: Kenneth A. Thatcher (LAPD)"
 [^ref-51]: [MobyGames – SWAT 3: Close Quarters Battle, Windows credits (Wayback, December 22, 2023)](https://web.archive.org/web/20231222062439/https://www.mobygames.com/game/845/swat-3-close-quarters-battle/credits/windows/) – "Producer Rod Fung; Game Designer Tammy Dargan; Writer Tammy Dargan; Director Tammy Dargan"
 [^ref-52]: [GameSpot – SWAT 3: Close Quarters Battle (game page)](https://www.gamespot.com/games/swat-3-close-quarters-battle/) – "First released: Nov 30, 1999", PC
