@@ -779,7 +779,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1996** — [[1996 - Lighthouse - The Dark Being|Lighthouse: The Dark Being]] — Last Updated: 2026-11-18
 - **1996** — [[1996 - Stay Tooned!|Stay Tooned!]] — Last Updated: 2026-11-19
 - **1997** — [[1997 - Diablo - Hellfire|Diablo: Hellfire]] — Last Updated: 2026-11-19
-- **2001** — [[2001 - Arcanum|Arcanum: Of Steamworks & Magick Obscura]] — Last Updated: 2026-12-01
+- **2001** — [[2001 - Arcanum|Arcanum: Of Steamworks & Magick Obscura]] — Last Updated: 2026-12-11
 - **2007** — [[2007 - World in Conflict|World in Conflict]] — Last Updated: 2026-11-11
 
 ## Stellar 7

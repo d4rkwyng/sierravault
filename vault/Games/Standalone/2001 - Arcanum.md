@@ -10,7 +10,7 @@ series: Arcanum
 engine: Custom in-house engine
 protagonist: The Living One
 sierra_lineage: Sierra Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 composer: [Ben Houge]
 description: 'Arcanum: Of Steamworks & Magick Obscura is a notable role-playing
   game that merges Tolkienian high fantasy with Victorian-era steampunk, creating
@@ -19,13 +19,13 @@ tags: [2000s, arcanum, rpg, sierra]
 ---
 # Arcanum: Of Steamworks & Magick Obscura
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
 Arcanum: Of Steamworks & Magick Obscura is a notable role-playing game that merges Tolkienian high fantasy with Victorian-era steampunk, creating a unique world where "magic and technology hold equal sway, and an adventurer might just as easily wield a flintlock pistol as a flaming sword."[^ref-1] Released in August 2001, it was the debut title from Troika Games, a studio founded by former Interplay Entertainment developers Tim Cain, Leonard Boyarsky, and Jason D. Anderson—the core creative team behind the original Fallout games.[^ref-2] MobyGames user reviewer Unicorn Lynx wrote that the game "directly continues the role-playing tradition of Fallout games, creating a similar RPG experience in its own original world."[^ref-3]
 
-The game is set in a fantasy realm that has undergone an industrial revolution, pitting "technological devices such as steam engines and pistols against the ancient ways of magic."[^ref-4] This magic/technology dichotomy forms the central mechanical and thematic tension of the game, as "technology and magic do not mix in our game because they are polar opposites with respect to natural physical law."[^ref-5] Players can create characters ranging from "Half-Orc Air Elementalists to Human Pirates and Dwarven Shotgun-wielding Necromancers,"[^ref-1] with freedom that is unusual for a role-playing game, allowing them to kill any NPC—including major quest characters—and still complete the game.[^ref-7][^ref-2]
+The game is set in a fantasy realm that has undergone an industrial revolution, pitting "technological devices such as steam engines and pistols against the ancient ways of magic."[^ref-4] This magic/technology dichotomy forms the central mechanical and thematic tension of the game, as "technology and magic do not mix in our game because they are polar opposites with respect to natural physical law."[^ref-5] Players can combine races, backgrounds, magic and technology,[^ref-9] with freedom that is unusual for a role-playing game, allowing them to kill any NPC—including major quest characters—and still complete the game.[^ref-7][^ref-2]
 
 Despite launching with numerous technical issues—a hallmark of Troika's ambitious projects—Arcanum earned critical acclaim and multiple awards, including PC Gamer's Role-Playing Game of the Year.[^ref-2] TV Tropes' overview of the game says it "retains a cult following similar to its cousin Fallout 1, and is additionally often very favorably compared to Baldur's Gate II and Planescape: Torment."[^ref-45] The game remains beloved by RPG enthusiasts: Computer Games Magazine called it "phenomenally well-written,"[^ref-2] and RPGreats praises the way the experience differs with the character you begin with, even if "its comparatively mediocre level design, poor balance, myriad bugs and clunky combat severely hamper its enjoyability."[^ref-9]
 
@@ -103,7 +103,7 @@ A 2024 Grindingcast retrospective by Manoel Nogueira, written in Portuguese, rat
 - **GameRankings:** 78%[^ref-2]
 - **MobyGames Critics Average:** 79%[^ref-17]
 - **Discogs (Soundtrack):** 4.57/5[^ref-24]
-- **Amazon Customer Reviews:** 3.8/5 stars (134 ratings, as of December 2026)[^ref-1]
+- **Amazon Customer Reviews:** 3.8/5 stars (134 ratings)[^ref-1]
 
 ## Development
 
@@ -168,8 +168,8 @@ Troika Games filed for dissolution on September 30, 2005, ending any possibility
 | 1.0 | August 24, 2001 | Windows | European release[^ref-2] |
 | 1.0.7.4 | September 28, 2001 | Windows | Final official patch[^ref-52] (Wikipedia gives October 2001[^ref-2]) |
 | Collector's Edition | October 1, 2001 | Windows | Poland-exclusive edition published by Play-It[^ref-53] |
-| GOG.com | Unknown | Windows | Digital re-release |
-| Steam | August 29, 2016 | Windows | Digital re-release[^ref-32] |
+| GOG.com | January 28, 2010 | Windows | Digital re-release (Activision Publishing)[^ref-32] |
+| Steam | August 26, 2016 | Windows | Digital re-release (Activision Publishing)[^ref-32] |
 
 **Unofficial Patches:**[^ref-33]
 
@@ -290,7 +290,7 @@ The official online multiplayer servers were shut down on November 1, 2008.[^ref
 
 ### Related Publications
 
-- **Official Strategy Guide:** Prima Games, 240 pages, rated 4.9/5 stars (19 ratings, as of December 2026). A customer review calls it a "Great breakdown of the character builds and how to proceed on each quest."[^ref-43]
+- **Official Strategy Guide:** Prima Games, 240 pages, rated 4.9/5 stars (19 ratings).[^ref-43]
 - **Manual:** Includes gameplay instructions, lore, and "Grandma Cookhill's Three Bowl Bread recipe"[^ref-17]
 - **Quick Reference Card:** Available as PDF[^ref-30]
 - **World Map:** MobyGames lists a world map as physical bonus content[^ref-17]; a Map PDF is also available on Sierra Help[^ref-30]
@@ -354,7 +354,7 @@ As MobyGames user reviewer MasterMegid summarized: "At the end of the day Arcanu
 [^ref-29]: [GameSpot – Arcanum: Of Steamworks and Magick Obscura Preview (Sam Parker, May 18, 2000)](https://www.gamespot.com/articles/arcanum-of-steamworks-and-magick-obscura/1100-2571550/) – streetlights with hit points, windows as exits, 16-bit dynamic lighting, day/night cycle
 [^ref-30]: [Sierra Help – Arcanum Help](https://sierrahelp.com/Games/ArcanumHelp.html) – system requirements, downloadable resources
 [^ref-31]: [Steam Community – Arcanum Soundtrack Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2726041484) – community soundtrack praise
-[^ref-32]: [SteamDB – Arcanum: Of Steamworks and Magick Obscura (App 500810)](https://steamdb.info/app/500810/) – Steam release date 29 August 2016
+[^ref-32]: [MobyGames – Arcanum releases](https://www.mobygames.com/game/4498/arcanum-of-steamworks-magick-obscura/releases/) – GOG.com release Jan 28, 2010 and Steam release Aug 26, 2016, both published by Activision Publishing
 [^ref-33]: [ModDB – Unofficial Arcanum Patch](https://www.moddb.com/downloads/unofficial-arcanum-patch-v091225) – patch details, community quotes
 [^ref-34]: [PCGamingWiki – Arcanum](https://www.pcgamingwiki.com/wiki/Arcanum:_Of_Steamworks_&_Magick_Obscura) – technical issues, system requirements
 [^ref-35]: [GameBanshee – UAP Release News](http://www.gamebanshee.com/news/96250-unofficial-arcanum-patch-v091225-released.html) – Virgil bug, patch creator notes
