@@ -445,7 +445,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2000** — [[2000 - Hoyle Crosswords|Hoyle Crosswords]] — Last Updated: 2026-12-10
 - **2000** — [[2000 - Hoyle Kids Games|Hoyle Kids Games 2000]] — Last Updated: 2026-11-12
 - **2000** — [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire And Mahjong Tiles 2000]] — Last Updated: 2026-11-14
-- **2000** — [[2001 - Hoyle Word Games|Hoyle Word Games 2001]] — Last Updated: 2026-11-12
+- **2000** — [[2001 - Hoyle Word Games|Hoyle Word Games 2001]] — Last Updated: 2026-12-11
 - **2001** — [[2002 - Hoyle Card Games|Hoyle Card Games 2002]] — Last Updated: 2026-11-12
 - **2001** — [[2001 - Hoyle Casino|Hoyle Casino 2002]] — Last Updated: 2026-12-10
 - **2001** — [[2001 - Hoyle Kids Games|Hoyle Kids Games 2001]] — Last Updated: 2026-12-10

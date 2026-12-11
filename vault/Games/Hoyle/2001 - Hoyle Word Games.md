@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 description: Hoyle Word Games 2001 is a nine-game word puzzle compilation developed
   and published by Sierra Entertainment, released for PC on November 14, 2000, with
   Windows and Mac OS requirements listed by Sierra.
@@ -18,11 +18,11 @@ tags: [2000s, hoyle, puzzle, sierra]
 ---
 # Hoyle Word Games 2001
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
-Hoyle Word Games 2001 is a word puzzle compilation developed and published by [[Sierra On-Line|Sierra Entertainment]], released on November 14, 2000 for PC[^ref-1][^ref-23]; Sierra's product page gave system requirements for both Windows and Mac OS[^ref-2][^ref-22]. Despite its title, the game came out in 2000: "2001" is the edition name, and GameSpot listed "Hoyle Word Games 2001" with a release date of 11/14/2000[^ref-23]. The game continues Sierra's long-running Hoyle series of classic game compilations, this time focusing specifically on word-based puzzles and games. Marketed with the tagline "HOYLE Spells Out Fun!", the compilation brings together nine ingenious word games with hundreds of variations, offering both single-player challenges against animated computer opponents and multiplayer options for up to four players on the same computer[^ref-3].
+Hoyle Word Games 2001 is a word puzzle compilation developed and published by [[Sierra On-Line|Sierra Entertainment]], released on November 14, 2000 for PC[^ref-1][^ref-23]; Sierra's product page gave system requirements for both Windows and Mac OS[^ref-2][^ref-22]. Despite its title, the game came out in 2000: "2001" is the edition name, and GameSpot listed "Hoyle Word Games 2001" with a release date of 11/14/2000[^ref-23]. It is a new edition of Sierra's Hoyle Word Games with nine word games, which GameSpot found "not much different from the previous installment".[^ref-28] Marketed with the tagline "HOYLE Spells Out Fun!", the compilation brings together nine ingenious word games with hundreds of variations, offering both single-player challenges against animated computer opponents and multiplayer options for up to four players on the same computer[^ref-3].
 
 The 2001 edition bundled the core games with bonus content, including Webster's New World College Dictionary definitions on the CD and Dell Magazines crossword puzzles[^ref-3]; GameSpot's Tim Soete counted "some 500 Dell crossword puzzles"[^ref-21]. With a suggested retail price of $29.99, reviewers noted that players were "really getting a lot of content for the money"[^ref-2]. The game received an ESRB rating of Everyone (E), making it appropriate for all ages[^ref-3] (the ESRB's own database lists a "Hoyle Word Games" record rated E for Macintosh and Windows PC, without saying which edition it covers[^ref-32]), and focused on educational aspects including reading, spelling, and logic skills[^ref-2].
 
@@ -256,7 +256,7 @@ The game is documented in gaming databases.[^ref-12][^ref-23] GameSpot's archive
 ## References
 
 [^ref-1]: [GameFAQs – Hoyle Word Games 2001 Reviews](https://gamefaqs.gamespot.com/pc/450752-hoyle-word-games-2001/reviews) – release date, developer, publisher, GameSpot score
-[^ref-2]: Children's Technology Review – Hoyle Word Games 2001 review, CTR database entry #5613 *(the online CTR review database at matthewjdimatteo.com/ctr went offline in 2026; no archived copy of this entry found)* – educational review, price, games included, Wordox addition, platform info
+[^ref-2]: Children's Technology Review – Hoyle Word Games 2001 review, CTR database entry #5613 – educational review, price, games included, Wordox addition, platform info
 [^ref-3]: [GameFAQs – Hoyle Word Games 2001 Data](https://gamefaqs.gamespot.com/pc/450752-hoyle-word-games-2001/data) – release date, features list, game description, bonus content, ESRB rating
 [^ref-4]: [AllVideoClassicGames – Hoyle Word Games 2001 Edition listing](https://www.allvideoclassicgames.com/products/hoyle-word-games-2001-edition-1clk-windows-10-8-7-vista-xp-install) – reseller listing; compatibility CD and "Interplay no longer functions" note only (the review text on this page is GameSpot's review of the 1999 edition)
 [^ref-5]: [Michigan State University Library](https://lib.msu.edu/rovi_game/8378) – catalog record: hybrid PC/Mac, ESRB rating, publisher
