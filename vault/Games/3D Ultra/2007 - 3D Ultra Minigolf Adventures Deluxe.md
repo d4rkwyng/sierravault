@@ -10,7 +10,7 @@ series: 3-D Ultra Minigolf
 engine: null
 protagonist: Hector, Rosie, Joe, or Kate (player-selected)
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-11'
 description: '*3D Ultra Minigolf Adventures Deluxe* is an arcade-style miniature golf
   game developed by Wanako Games and published by Activision, released on July 23,
   2009 for Windows PC via Steam, combining the 2006 game with its Lost Island expansion.'
@@ -19,7 +19,7 @@ last_modified: 2026-03-15T15:49:44-07:00
 ---
 # 3D Ultra Minigolf Adventures Deluxe
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -218,7 +218,7 @@ The game has a listing on GOG's Dreamlist from users hoping to see the title add
 
 ## References
 
-[^ref-1]: [SteamDB – 3D Ultra Minigolf Adventures Deluxe](https://steamdb.info/app/10140/) – release date, developer, publisher, app details
+[^ref-1]: [Steam – 3D Ultra Minigolf Adventures Deluxe](https://store.steampowered.com/app/10140/) – developer Wanako Games, publisher Activision, store release date Dec 20, 2006, app details
 [^ref-2]: [Raijin.gg – 3D Ultra Minigolf Adventures Reviews](https://raijin.gg/app/10140/3D_Ultra_Minigolf_Adventures_Deluxe/reviews) – estimated units sold and wishlists (third-party estimates, as of November 11, 2026), Steam release date
 [^ref-3]: [Wikipedia – 3D Ultra Minigolf (game series)](https://en.wikipedia.org/wiki/3D_Ultra_Minigolf_(game_series)) – series history, development, releases, GameSpot review
 [^ref-4]: [Dynamix Fandom Wiki – 3-D Ultra (series)](https://dynamix.fandom.com/wiki/3-D_Ultra_(series)) – series games list, compilations, release dates

@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: SCI2.1
 protagonist: Gabriel Knight
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-11'
 description: 'The Beast Within: A Gabriel Knight Mystery is a 1995 full-motion video
  adventure game by Sierra On-Line. Jimmy Maher wrote that "at its best and judged in
  the context of its time, it was one of the most impressive interactive narratives
@@ -19,7 +19,7 @@ tags: [1990s, adventure, gabriel-knight, jane-jensen, sci, sierra]
 ---
 # The Beast Within: A Gabriel Knight Mystery
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -174,7 +174,7 @@ Because the actors were chroma-keyed over the backgrounds, costumer Marcelle Gra
 | Retail | December 1995 | DOS/Windows | Initial US release, six CDs[^ref-15][^ref-10] |
 | Retail | July 9, 1996 | Mac OS | Macintosh release[^ref-12][^ref-57] |
 | Digital | February 23, 2010 | Windows | GOG.com release[^ref-67][^ref-41] |
-| Digital | August 29, 2016 | Windows | Steam release[^ref-68]; store lists Activision as publisher[^ref-66][^ref-68] |
+| Digital (Steam) | June 30, 1995 | Windows | Date shown on the Steam store page, which is the original release date; store lists Activision as publisher[^ref-66] |
 | Digital | April 23, 2018 | Windows | GOG internal update: DOSBox replaced with ScummVM 2.0, cloud saves enabled; existing saves incompatible[^ref-73] |
 
 ### Patches and Technical Issues
@@ -241,7 +241,6 @@ The game reached fourth place among US computer-game sales in January 1996[^ref-
 [^ref-61]: [Wayback Machine CGR Review](https://web.archive.org/web/19961221185026/http://www.nuke.com/cgr/reviews/9603/beast/beast.htm) – 1996 contemporary review
 [^ref-66]: [Steam – The Beast Within: A Gabriel Knight Mystery](https://store.steampowered.com/app/496760/) – Steam store page (publisher Activision)
 [^ref-67]: [GOG – Gabriel Knight 2: The Beast Within](https://www.gog.com/en/game/gabriel_knight_2_the_beast_within) – GOG release date February 23, 2010 (gogReleaseDate)
-[^ref-68]: [SteamDB – The Beast Within: A Gabriel Knight Mystery](https://steamdb.info/app/496760/) – Steam release date 29 August 2016
 [^ref-69]: [PC Games – Gabriel Knight 2: FMV, Schauspiel & deutsche Fassung](https://www.pcgames.de/Gabriel-Knight-2-The-Beast-Within-Spiel-2918/Specials/Retro-Adventure-Legende-1483735/4/) – German retro feature on the localization: main characters in standard German, locals in Bavarian dialect
 [^ref-70]: [MobyGames – The Beast Within credits (DOS), Wayback February 2025](https://web.archive.org/web/20250214133442/https://www.mobygames.com/game/118/the-beast-within-a-gabriel-knight-mystery/credits/dos/) – "Main Themes Composed by Robert Holmes"; "Additional Orchestration and Arrangement by Jay D. Usher"
 [^ref-71]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Top 150 Games Of All Time", p. 65: "17. Gabriel Knight 2 … A haunting tale from Jane Jensen, the interactive Ann Rice"

@@ -10,14 +10,14 @@ series: 3D Ultra
 engine: Unknown
 protagonist: Customizable Golfer
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-11'
 description: "3-D Ultra MiniGolf Adventures 2 is a sports game developed by Wanako Games and published by Konami Digital Entertainment, released on October 27, 2010 for Xbox Live Arcade and on November 16, 2010 for PlayStation Network."
 tags: [2010s, 3d-ultra, sierra]
 last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3-D Ultra MiniGolf Adventures 2
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -201,5 +201,5 @@ Adventures 2 is documented across multiple gaming databases including MobyGames[
 [^ref-22]: [Wikipedia – Behaviour Santiago](https://en.wikipedia.org/wiki/Behaviour_Santiago) – Wanako Games' history: acquired by Artificial Mind and Movement in December 2008, renamed Behaviour Santiago on 8 November 2010, shut down on 20 November 2017
 [^ref-23]: [Delisted Games – 3D Ultra Minigolf Adventures 2](https://delistedgames.com/3d-ultra-minigolf-adventures-2/) – Community delisting tracker: last confirmed available on Xbox 360 on 5 September 2012; PS3 version likely delisted around the same time
 [^ref-24]: [TrueAchievements – 3D Ultra Minigolf Adventures 2](https://www.trueachievements.com/game/3D-Ultra-Minigolf-Adventures-2) – Community tracker: game page lists it as removed from the Microsoft Store and not backward compatible; news item reports it delisted from the Xbox LIVE Marketplace
-[^ref-25]: [SteamDB – 3D Ultra Minigolf Adventures Deluxe (app 10140)](https://steamdb.info/app/10140/info/) – Steam release date 23 July 2009; original release date 20 December 2006
+[^ref-25]: [MobyGames – 3D Ultra Mini Golf Adventures, releases](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/releases/) – Windows release "Jul 23, 2009", "Steam release", published by Activision; earlier release "Dec 20, 2006"
 [^ref-26]: [Wikipedia – Dynamix](https://en.wikipedia.org/wiki/Dynamix) – Dynamix history: studio closed by Sierra On-Line on August 14, 2001

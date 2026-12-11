@@ -10,7 +10,7 @@ series: Half-Life
 engine: GoldSrc
 protagonist: N/A
 sierra_lineage: Spinoff
-last_updated: '2026-11-19'
+last_updated: '2026-12-11'
 description: Ricochet is a multiplayer disc-throwing arena game developed and published
   by Valve, released on November 1, 2000 as a free official mod for the Sierra-published
   Half-Life and sold on Steam since 2003.
@@ -18,7 +18,7 @@ tags: [2000s, half-life, shooter, sierra]
 ---
 # Ricochet
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ Ricochet is a multiplayer deathmatch game developed and published by Valve and r
 
 Players jump between neon-lit platforms suspended above an abyss and throw discs at one another, trying to push opponents off the platforms; horizontal barriers let discs bounce, which gives the game its name.[^ref-13] On Steam the game holds a "Very Positive" rating, with 86% of 3,001 English-language user reviews positive as of November 2026.[^ref-7]
 
-Sierra did not publish Ricochet. Steam, SteamDB and MobyGames all list Valve as both developer and publisher.[^ref-7][^ref-19][^ref-13] Its link to Sierra is indirect: it was an official mod for Half-Life, which Sierra published.[^ref-23] The Sierra Connection section below sets out what the records do and don't show.
+Sierra did not publish Ricochet. Steam and MobyGames both list Valve as developer and publisher.[^ref-7][^ref-13] Its link to Sierra is indirect: it was an official mod for Half-Life, which Sierra published.[^ref-23] The Sierra Connection section below sets out what the records do and don't show.
 
 > [!info]- Game Info
 > **Developer:** [[Valve Corporation|Valve]][^ref-1][^ref-7]
@@ -107,7 +107,7 @@ When Valve ported its GoldSrc games to Steam, Ricochet became a paid product wit
 
 Sierra's connection to Ricochet was indirect. Sierra published Half-Life, and Ricochet ran on Half-Life as an official multiplayer mod in the same period.[^ref-1][^ref-23] What the records do not show:
 
-- **Sierra did not publish it.** Steam, SteamDB and MobyGames all list Valve as publisher. MobyGames' 2000 Windows release names Valve L.L.C. as both publisher and developer.[^ref-7][^ref-19][^ref-13]
+- **Sierra did not publish it.** Steam and MobyGames both list Valve as publisher. MobyGames' 2000 Windows release names Valve L.L.C. as both publisher and developer.[^ref-7][^ref-13]
 - **Sierra did not sell it on its own.** It was a free mod, and later a Valve product on Steam.[^ref-1][^ref-7]
 - **Sierra's own materials don't mention it.** Sierra's Half-Life news page from November 2000 announced the Half-Life: Counter-Strike retail box and the Half-Life: Platinum Edition. It listed their contents without naming Ricochet.[^ref-23]
 
@@ -127,7 +127,7 @@ No contemporary press review of Ricochet was found. It was a free mod rather tha
 
 ### Modern Assessment
 
-On Steam, the game holds a "Very Positive" rating, with 86% of 3,001 English-language user reviews positive as of November 2026.[^ref-7] SteamDB counts about 6,000 reviews across all languages.[^ref-19]
+On Steam, the game holds a "Very Positive" rating, with 86% of 3,006 English-language user reviews positive.[^ref-7]
 
 The Cutting Room Floor calls it "the undeserved black sheep of Valve's games and their first foray into quirky FPS games, which eventually led to Portal and Portal 2."[^ref-3] Kotaku's Luke Plunkett was blunter in 2012, telling a colleague, "it was shit. So shit, in fact, that on Valve's site the company likes to pretend it never existed."[^ref-11]
 
@@ -178,7 +178,7 @@ The Steam version supports macOS (OS X Snow Leopard 10.6.3 or later) and Linux (
 **Purchase / Digital Stores**
 - [Steam](https://store.steampowered.com/app/60/Ricochet/) - $4.99 standalone, also in the Counter-Strike 1 Anthology and Valve Complete Pack bundles[^ref-7]
 
-SteamDB records a lowest-ever discount of 90% off.[^ref-19] Owners of retail Half-Life CD keys registered on Steam receive Ricochet free.[^ref-1]
+Owners of retail Half-Life CD keys registered on Steam receive Ricochet free.[^ref-1]
 
 ## Downloads
 
@@ -214,7 +214,6 @@ SteamDB records a lowest-ever discount of 90% off.[^ref-19] Owners of retail Hal
 [^ref-15]: [PCGamingWiki - Ricochet](https://www.pcgamingwiki.com/wiki/Ricochet) - Technical information, macOS Catalina incompatibility, note on Half-Life: Counter-Strike retail inclusion
 [^ref-16]: [Wikipedia - List of GoldSrc mods](https://en.wikipedia.org/wiki/List_of_GoldSrc_mods#Ricochet) - Official Valve mod, November 1, 2000 release, 1.1.1.0 inclusion, 2013 OS X/Linux ports
 [^ref-18]: [Giant Bomb - Ricochet (Wayback, June 2022)](https://web.archive.org/web/20220614062239/https://www.giantbomb.com/ricochet/3030-8093/) - Gameplay, jump pads, three regenerating discs, decapitator throw, powerups, Tron comparison
-[^ref-19]: [SteamDB - Ricochet](https://steamdb.info/app/60/) - Developer/publisher Valve, review count, lowest recorded price (-90%)
 [^ref-21]: [Valve - Handbook for New Employees (2012)](https://cdn.cloudflare.steamstatic.com/apps/valve/Valve_NewEmployeeHandbook.pdf) - Timeline entry for 2000: "Ricochet is released. Robin Walker demonstrates to the mod community how a game can be created quickly and easily with Valve's SDK"; "Empty Shelf" joke
 [^ref-22]: [Steam - Ricochet update released (July 31, 2013)](https://steamcommunity.com/games/60/announcements/detail/1622705517872370082) - Valve announcement: SteamPipe conversion, Mac OS X and Linux support, Cloud saves for save games
 [^ref-23]: [Sierra Studios - Half-Life News (Wayback, November 21, 2000)](https://web.archive.org/web/20001121072600/http://www.sierrastudios.com:80/games/half-life/news.html) - Sierra's announcements of Half-Life: Counter-Strike and Platinum Edition (November 14, 2000); no mention of Ricochet

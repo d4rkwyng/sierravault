@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: Unknown
 protagonist: Player (customizable via Face Creator)
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 description: A 2015 Hoyle card game collection for Windows and macOS, developed by
   Webfoot Technologies and published by Viva Media on Steam and by Encore at retail, with
   23 card games and 50 solitaire games.
@@ -18,11 +18,11 @@ tags: [2010s, hoyle-s-official-book-of-games, sierra, simulation]
 ---
 # Hoyle Official Card Games Collection 2015
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
-Hoyle Official Card Games Collection 2015 represents a modern continuation of the venerable Hoyle gaming franchise (see [[Hoyle Series]]), which traces its roots back to Sierra On-Line's original card game simulators of the late 1980s[^ref-1]. Developed by Webfoot Technologies, Inc. and published by Viva Media, LLC, this collection was released on Steam on November 18, 2015 for both Windows and macOS platforms[^ref-2][^ref-19]. Steam's own store page names it "Hoyle Official Card Games", while SteamDB lists it as "Hoyle Official Card Games Collection"[^ref-22][^ref-7]. It is single-player only, with no online multiplayer[^ref-19]. The retail edition is rated E and the Steam release T, with the content descriptor Simulated Gambling[^ref-18][^ref-19]. The Mac edition was also sold by MacGameStore at $19.99 as a 32-bit game that "will not run on Macs with macOS 10.15 or newer"[^ref-24]. A boxed US retail edition from [[Encore Software]] is dated November 6, 2015[^ref-18]. Marketing itself as "The #1 card game collection," the game promised an updated experience with a new visual design, improved artificial intelligence, and new computer opponents to challenge players[^ref-3].
+Hoyle Official Card Games Collection 2015 represents a modern continuation of the venerable Hoyle gaming franchise (see [[Hoyle Series]]), which traces its roots back to Sierra On-Line's original card game simulators of the late 1980s[^ref-1]. Developed by Webfoot Technologies, Inc. and published by Viva Media, LLC, this collection was released on Steam on November 18, 2015 for both Windows and macOS platforms[^ref-2][^ref-19]. Steam's own store page names it "Hoyle Official Card Games"[^ref-22]. It is single-player only, with no online multiplayer[^ref-19]. The retail edition is rated E and the Steam release T, with the content descriptor Simulated Gambling[^ref-18][^ref-19]. The Mac edition was also sold by MacGameStore at $19.99 as a 32-bit game that "will not run on Macs with macOS 10.15 or newer"[^ref-24]. A boxed US retail edition from [[Encore Software]] is dated November 6, 2015[^ref-18]. Marketing itself as "The #1 card game collection," the game promised an updated experience with a new visual design, improved artificial intelligence, and new computer opponents to challenge players[^ref-3].
 
 The 2015 edition was advertised with "over 70 new and classic card games," including titles never before seen in the Hoyle series such as Fan Tan, Oh Hell, and Whist[^ref-4]. The publisher's own list on the Steam forum names 23 card games and 50 solitaire games[^ref-15]. The collection includes a Face Creator feature allowing players to customize their in-game avatar, along with dozens of backgrounds and card deck designs to personalize the playing experience[^ref-2]. The game supports widescreen monitors natively and offers large, easy-to-read cards designed for accessibility[^ref-5].
 
@@ -72,7 +72,7 @@ The Face Creator feature allows players to design custom avatars, providing a pe
 
 ### Contemporary Reviews
 
-No professional reviews of the 2015 collection have been found; the available reception is from players. On Steam, SteamDB counts 36 of 68 user reviews as positive (52.9%) and gives it a SteamDB rating of 52.12%[^ref-7]. The Amazon UK listing shows 4.0 out of 5 stars from 704 global ratings (October 2026)[^ref-4].
+No professional reviews of the 2015 collection have been found; the available reception is from players. On Steam, 50% of 61 user reviews are positive[^ref-7]. The Amazon UK listing shows 4.0 out of 5 stars from 704 global ratings (October 2026)[^ref-4].
 
 On the day of release, a Steam forum poster opened a thread titled "It's refreshing..." with: "to see that your graphics and interface haven't changed a bit from Hoyle Card Games 2002/2003 and you have the face to peddle this on Steam for 20 Euro!"[^ref-17]
 
@@ -83,7 +83,7 @@ Amazon customers raised similar concerns about visual quality, with one noting: 
 Steam user reviews for the game are split roughly evenly between positive and negative[^ref-7]. MobyGames shows no Moby Score for it ("n/a")[^ref-2].
 
 **Aggregate Scores:**
-- **Steam User Reviews:** 36 of 68 positive (52.9%); SteamDB rating 52.12%[^ref-7]
+- **Steam User Reviews:** 50% of 61 positive[^ref-7]
 - **Amazon UK Customer Reviews:** 4.0/5 stars (704 global ratings, October 2026)[^ref-4]
 
 ## Development
@@ -120,8 +120,6 @@ The same post noted that "Hoyle Bucks are no longer part of the game," and calle
 - **RAM:** 1 GB
 - **Storage:** 1 GB
 - **GPU:** 512 MB VRAM, DirectX 9.0c compatible
-- **Download Size (Steam):** 346.27 MiB[^ref-10]
-- **Installed Size (Steam):** 354.84 MiB[^ref-10]
 
 **macOS Version:**[^ref-5]
 - **OS:** 10.7.2 – 10.11
@@ -129,8 +127,6 @@ The same post noted that "Hoyle Bucks are no longer part of the game," and calle
 - **RAM:** 1 GB
 - **Storage:** 1 GB
 - **GPU:** 256 MB VRAM
-- **Download Size (Steam):** 370.59 MiB[^ref-10]
-- **Installed Size (Steam):** 383.18 MiB[^ref-10]
 
 **Display Options:**
 - Wide Window (16:9)[^ref-5]
@@ -152,7 +148,6 @@ No cut content has been documented for the 2015 release. Encore's community mode
 | US retail | November 6, 2015 | PC | Encore Software, UPC 705381412502[^ref-18] |
 | Steam launch | November 18, 2015 | Windows/macOS (Steam) | Steam digital release[^ref-3] |
 | Patch 1.07 | December 9, 2015 | Steam | French/German localization, solitaire options, bug fixes[^ref-20] |
-| Last Steam build | June 23, 2017 | Windows/macOS | Last public build update[^ref-7] |
 | Re-release | December 19, 2019 | Windows/macOS (Steam) | Re-released as "Encore Card Games Collection"[^ref-1]; Steam lists Webfoot as developer and Encore Software as publisher[^ref-21] |
 
 ### Technical Issues
@@ -161,23 +156,23 @@ Players have reported compatibility problems with newer versions of Windows. One
 
 Windows 10 users have also encountered problems following system updates. In March 2017 a Steam forum poster reported: "Since the recent update to Windows 10, when I get to the settings page none of the buttons work anymore. I cannot play the game anymore."[^ref-16]
 
-Installation difficulties and graphics quality were also raised in Amazon reviews[^ref-4]. The last public Steam build is dated June 23, 2017[^ref-7].
+Installation difficulties and graphics quality were also raised in Amazon reviews[^ref-4].
 
-PCGamingWiki lists the Steam version as unavailable[^ref-5], the Steam store page says the game is unlisted at the publisher's request and offers no purchase option[^ref-22], and SteamDB records the app as restricted in Germany[^ref-10].
+PCGamingWiki lists the Steam version as unavailable[^ref-5], the Steam store page says the game is unlisted at the publisher's request and offers no purchase option[^ref-22].
 
 ### Easter Eggs and Trivia
 
 - The Hoyle brand name derives from 18th century playing card expert Edmond Hoyle, whose name became synonymous with authoritative game rules[^ref-1]
 - The original Sierra versions used licensed trademarks and designs from the Hoyle brand of playing cards under agreement with Brown & Bigelow[^ref-1]
 - The first Hoyle game from Sierra was considered a spiritual sequel to Sierra's Hi-Res Cribbage from 1981[^ref-1]
-- SteamDB records an all-time peak of 35 concurrent players on Steam[^ref-10]
+- SteamCharts records an all-time peak of 35 concurrent players on Steam[^ref-10]
 - The 2015 release dropped the "Hoyle Bucks" feature of earlier editions[^ref-8]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-No official sales figures have been published. For the Steam version, SteamDB shows owner estimates of about 3,200 (VG Insights) and about 16,700 (PlayTracker)[^ref-10], while SteamSpy gives a range of 20,000 to 50,000 owners[^ref-12]. All are third-party estimates.
+No official sales figures have been published. For the Steam version, SteamSpy gives a range of 20,000 to 50,000 owners[^ref-12]. This is a third-party estimate.
 
 For comparison, Sierra's Volume 1 sold over 250,000 copies by 1990[^ref-1].
 
@@ -203,7 +198,7 @@ No standalone hint books, strategy guides, or companion publications were identi
 
 The 2015 collection continues a series that began at Sierra, but Sierra had no part in making it. Encore said licensing kept it from using the older games' characters and the Sierra-owned voices and likenesses[^ref-23][^ref-14], so the game keeps the Hoyle name without the older games' characters[^ref-23].
 
-Its marketing promised "a new look, better AI and new opponents"[^ref-3]. At least one Steam forum poster saw little change from the 2002/2003 Hoyle card games[^ref-17], and Steam user reviews are split roughly evenly[^ref-7]. The last public Steam build dates from June 2017[^ref-7], and PCGamingWiki now lists the Steam version as unavailable[^ref-5].
+Its marketing promised "a new look, better AI and new opponents"[^ref-3]. At least one Steam forum poster saw little change from the 2002/2003 Hoyle card games[^ref-17], and Steam user reviews are split roughly evenly[^ref-7]. PCGamingWiki now lists the Steam version as unavailable[^ref-5].
 
 ## Downloads
 
@@ -287,7 +282,7 @@ Its marketing promised "a new look, better AI and new opponents"[^ref-3]. At lea
 
 [^ref-2]: [MobyGames – Hoyle Official Card Games Collection](https://www.mobygames.com/game/102088/hoyle-official-card-games-collection/) – developer (Webfoot Technologies), publisher (Viva Media), platforms, release date, official Steam description and feature list, perspective, Moby Score n/a
 
-[^ref-3]: [SteamDB – Hoyle Official Card Games (App 397420)](https://steamdb.info/app/397420/) – Steam release date, marketing description ("The #1 card game collection"), user review percentage
+[^ref-3]: [Steam – Hoyle Official Card Games (App 397420)](https://store.steampowered.com/app/397420/) – About text ("The #1 card game collection is back and better than ever- now updated with a new look, better AI and new opponents to play against!"); store release date Nov 18, 2015
 
 [^ref-4]: [Amazon UK – Hoyle Official Card Games](https://www.amazon.co.uk/Encore-Hoyle-Official-Card-Games/dp/B015UA1SLE) – UK release date, publisher (Encore), platforms (Windows 7/8/10, Mac OS X), customer reviews and 4.0/5 rating (704 global ratings in October 2026; 708 in January 2026), one February 2024 review titled "not for windows 11", technical issues, new games (Fan Tan, Oh Hell, Whist), Face Creator feature
 
@@ -295,13 +290,13 @@ Its marketing promised "a new look, better AI and new opponents"[^ref-3]. At lea
 
 [^ref-6]: [MobyGames – Webfoot Technologies Company Profile](https://www.mobygames.com/company/189/webfoot-technologies-inc/) – developer confirmation, platforms, release year
 
-[^ref-7]: [SteamDB – Hoyle Official Card Games Charts](https://steamdb.info/app/397420/charts/) – Steam release date, SteamDB rating (52.12%), review split (36 positive, 32 negative of 68), file sizes, last build update date (June 23, 2017)
+[^ref-7]: [Steam – Hoyle Official Card Games (App 397420)](https://store.steampowered.com/app/397420/) – "50% of the 61 user reviews for this game are positive."; developer Webfoot Games, publisher Viva Media
 
 [^ref-8]: [Steam Community – Hoyle Official Card Games Feedback and Bug Thread](https://steamcommunity.com/app/397420/discussions/0/496881136928671062/) – launch post by Encore's community moderator, Nov 18, 2015: "our very first release in the Hoyle Series on Steam", "native wide screen support", "Hoyle Bucks are no longer part of the game"
 
 [^ref-9]: [MobyGames – Viva Media Company Profile](https://www.mobygames.com/company/3867/viva-media-llc/) – publisher information, company description, purchase by WD Encore Software
 
-[^ref-10]: [SteamDB – Hoyle Official Card Games Subscriptions](https://steamdb.info/app/397420/subs/) – estimated owners (3.2k VG Insights, 16.7k PlayTracker), file sizes (Windows/macOS), peak concurrent players (35), Germany restriction, download/disk sizes
+[^ref-10]: [SteamCharts – Hoyle Official Card Games Collection](https://steamcharts.com/app/397420) – all-time peak 35 players
 
 [^ref-11]: [Webfoot Games – game data for Hoyle Card Games](http://www.webfootgames.com/js/games-data.js) – data file behind Webfoot's own game page (gameID "HoyleCardsGames"): Fan Tan, Oh Hell and Whist, Face Creator, "most trusted name in gaming for over 200 years"
 

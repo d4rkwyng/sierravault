@@ -10,7 +10,7 @@ series: Krondor Series
 engine: Updated version of Betrayal at Krondor engine
 protagonist: William Escobar, Aren Cordelaine, Kaelyn Usher
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2026-12-11'
 description: Betrayal in Antara is a 1997 role-playing game developed and published
   by Sierra On-Line as a follow-up to the acclaimed 1993 title Betrayal at
   Krondor.
@@ -18,7 +18,7 @@ tags: [1990s, krondor-series, rpg, sierra]
 ---
 # Betrayal in Antara
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -144,7 +144,7 @@ Despite mixed reception, the game provided "over 100 hours of entertaining story
 ### Collections
 
 - **GOG.com:** the "Betrayal at Krondor Pack" includes Betrayal at Krondor and Betrayal in Antara; the store page lists a release date of March 30, 2010[^ref-33].
-- **Steam:** "Betrayal Collection" (app 559640) was released on December 15, 2016[^ref-34][^ref-38].
+- **Steam:** "Betrayal Collection" (app 559640) is sold on Steam; its store page shows July 31, 1997[^ref-34].
 - **Fantasy Pack (Sierra, 1998):** a compilation of Rama, Birthright: The Gorgon's Alliance, Betrayal in Antara and Outpost 2: Divided Destiny, released for DOS and Windows[^ref-37].
 
 ## Downloads
@@ -199,4 +199,3 @@ Despite mixed reception, the game provided "over 100 hours of entertaining story
 [^ref-35]: [Computer Gaming World, issue #160, November 1997 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_160) – Petra Schlunk's review, "Not Feisty: Betrayal in Antara Tells a Good, Strong Tale, But It's Not Quite Krondor"
 [^ref-36]: [Computer Gaming World, issue #172 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_172) – PC Data top 12 best-selling adventure games for 1998, as of July; "Betrayal at Antara", 52,309 copies, $674,058
 [^ref-37]: [MobyGames - Fantasy Pack](https://www.mobygames.com/game/2908/fantasy-pack/) – Sierra compilation (1998, DOS/Windows) listing Betrayal in Antara
-[^ref-38]: [SteamDB – Betrayal Collection (app 559640)](https://steamdb.info/app/559640/info/) – "Steam Release Date 15 December 2016"; store release date 31 July 1997

@@ -10,7 +10,7 @@ series: Police Quest / SWAT
 engine: null
 protagonist: SWAT Commander / Dante (Terrorist Campaign)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-11'
 description: 'Police Quest: SWAT 2 is a real-time tactics game from 1998, developed
   by Yosemite Entertainment and published by Sierra FX. Where its predecessor was
   an interactive movie, it puts players in command of an LAPD SWAT team or a domestic
@@ -19,7 +19,7 @@ tags: [1990s, police-quest-swat, sierra]
 ---
 # Police Quest: SWAT 2
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -214,7 +214,7 @@ TV Tropes notes that some unused voice lines of the chief giving a debriefing co
 | PAL | 1998 | Windows | European release[^ref-1] |
 | Japan | March 26, 1999 | Windows | CyberFront release[^ref-17] |
 | XP Compatible | 2004 | Windows | Updated for Windows XP[^ref-23] |
-| Steam | April 18, 2017 | Windows | Digital re-release[^ref-24] |
+| Steam | — | Windows | Digital re-release; the store page shows June 30, 1998[^ref-24] |
 | GOG | By February 2011 | Windows | Digital re-release bundled with SWAT 1[^ref-4] |
 
 Sources disagree on the original release date. Sierra's own news page said the gold master left Oakhurst on July 4, 1998 and the game would be available nationwide in the US on July 11,[^ref-19] while Steam lists June 30, 1998[^ref-24] and PCGamingWiki July 25, 1998.[^ref-22] The GOG date reflects the earliest user reviews of the bundle, posted in February 2011.[^ref-4]
@@ -342,7 +342,7 @@ The game's transition from the Police Quest adventure format to real-time tactic
 [^ref-21]: [MobyGames – Police Quest: SWAT 2 Credits](https://www.mobygames.com/game/153/police-quest-swat-2/credits/windows/) – full development credits, voice cast, voice direction, police thanks
 [^ref-22]: [PCGamingWiki – Police Quest: SWAT 2](https://www.pcgamingwiki.com/wiki/Police_Quest:_SWAT_2) – low FPS, high-resolution stability, serial-modem LAN, release date
 [^ref-23]: [Amazon – Police Quest SWAT 2 XP](https://www.amazon.com/Police-Quest-Swat-2-XP-pc/dp/B000NM1176) – XP compatible version info
-[^ref-24]: [SteamDB – Police Quest: SWAT 2 (App 607120)](https://steamdb.info/app/607120/info/) – Steam release date (April 18, 2017) and store-listed original release date (June 30, 1998)
+[^ref-24]: [Steam – Police Quest: SWAT 2 (App 607120)](https://store.steampowered.com/app/607120/) – store page release date Jun 30, 1998; developer Yosemite Entertainment, publisher Sierra, Activision
 [^ref-25]: [GameFAQs – Police Quest: SWAT Generation](https://gamefaqs.gamespot.com/pc/958951-police-quest-swat-generation/faqs) – compilation release info
 [^ref-26]: [Steam Workshop – SWAT 2 Music Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2819088076) – fan project, user comments
 [^ref-27]: [Neoseeker – SWAT 2 FAQs](https://www.neoseeker.com/swat2/faqs/) – walkthrough info, series listing

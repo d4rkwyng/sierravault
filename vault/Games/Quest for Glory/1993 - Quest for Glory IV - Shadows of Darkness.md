@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: SCI2
 protagonist: The Hero
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2026-12-11'
 composer: [Aubrey Hodges]
 description: 'Quest for Glory: Shadows of Darkness is a 1993 adventure/role-playing
   hybrid by Lori Ann Cole and Corey Cole, the fourth Quest for Glory game, set in the
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coles, quest-for-glory, rpg, sci, sierra]
 ---
 # Quest for Glory: Shadows of Darkness
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 Quest for Glory: Shadows of Darkness is a 1993 adventure game/role-playing video game hybrid, the fourth installment in the Quest for Glory series by [[Sierra On-Line]][^ref-1].
@@ -184,7 +184,7 @@ The game draws heavily from Eastern European mythology and cosmic horror[^ref-23
 | 1.1a | January 1994 | DOS | Free patch, completed January 10, 1994, sent to customers who requested it[^ref-1] |
 | CD-ROM | September 1994 | DOS, Windows 3.x | Full voice acting, many bug fixes[^ref-1] |
 | GOG | May 2012 | Windows (DOSBox) | Digital re-release with NewRisingSun patches[^ref-42][^ref-5] |
-| Steam | August 29, 2016 | Windows (DOSBox) | Quest for Glory 1-5 collection[^ref-12][^ref-31] |
+| Steam | — | Windows (DOSBox) | Sold as part of the Quest for Glory 1-5 collection[^ref-12] |
 
 **Known Issues (Original Release):**[^ref-1]
 - Floppy version described as perhaps "the sloppiest product ever released by Sierra" (Scorpia, CGW)
@@ -274,7 +274,6 @@ This game has been included in the following collections:
 [^ref-28]: [Gamia Archive – Quest for Glory: Shadows of Darkness](https://gamia-archive.fandom.com/wiki/Quest_for_Glory:_Shadows_of_Darkness) – voice cast list
 [^ref-29]: [RPG Codex – Corey Cole interview](http://www.rpgcodex.net/article.php?id=8549) – series budgets ("$750K for games 3 and 4"; QfG4 excluded "about $2 million spent on developing Sierra's SCI engine")
 [^ref-30]: [Quest for Glory Fandom Wiki – QFG4 Technical Manual](https://questforglory.fandom.com/wiki/QFG4_Technical_Manual) – Paladin as a bonus character type
-[^ref-31]: [SteamDB – Quest for Glory Collection (app 502750)](https://steamdb.info/app/502750/info/) – Steam release date 29 August 2016
 [^ref-32]: [Computer Gaming World #116 (March 1994), full text](https://archive.org/download/Computer_Gaming_World_Issue_116/Computer_Gaming_World_Issue_116_djvu.txt) – "Taking A Peek" product blurb
 [^ref-33]: [Computer Gaming World #117 (April 1994), full text](https://archive.org/download/Computer_Gaming_World_Issue_117/Computer_Gaming_World_Issue_117_djvu.txt) – Scorpia's review
 [^ref-34]: [Wikipedia – John Rhys-Davies](https://en.wikipedia.org/wiki/John_Rhys-Davies) – Gimli in The Lord of the Rings, Sallah in Indiana Jones

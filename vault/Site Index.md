@@ -165,8 +165,8 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2000** — [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] — Last Updated: 2026-12-10
 - **2000** — [[2000 - Maximum Pool|Maximum Pool]] — Last Updated: 2026-11-12
 - **2006** — [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra Minigolf Adventures]] — Last Updated: 2026-11-12
-- **2009** — [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Last Updated: 2026-12-10
-- **2010** — [[2010 - 3-D Ultra MiniGolf Adventures 2|3-D Ultra MiniGolf Adventures 2]] — Last Updated: 2026-11-12
+- **2009** — [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Last Updated: 2026-12-11
+- **2010** — [[2010 - 3-D Ultra MiniGolf Adventures 2|3-D Ultra MiniGolf Adventures 2]] — Last Updated: 2026-12-11
 
 ## A-10 Tank Killer
 
@@ -370,7 +370,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 ## Gabriel Knight
 
 - **1993** — [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] — Last Updated: 2026-11-12
-- **1995** — [[1995 - The Beast Within - A Gabriel Knight Mystery|The Beast Within: A Gabriel Knight Mystery]] — Last Updated: 2026-11-12
+- **1995** — [[1995 - The Beast Within - A Gabriel Knight Mystery|The Beast Within: A Gabriel Knight Mystery]] — Last Updated: 2026-12-11
 - **1999** — [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] — Last Updated: 2026-12-01
 - **2014** — [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|Gabriel Knight: Sins of the Fathers – 20th Anniversary Edition]] — Last Updated: 2026-11-12
 - **TBA** — [[TBD - Gabriel Knight 4 - Five Hearts|Gabriel Knight 4: Five Hearts]] — Last Updated: 2026-11-15
@@ -472,7 +472,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2007** — [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games 2008]] — Last Updated: 2026-12-10
 - **2010** — [[2010 - Hoyle Puzzle and Board Games 2011|Hoyle Puzzle and Board Games 2011]] — Last Updated: 2026-11-14
 - **2010** — [[2010 - Hoyle Swashbucklin Slots|Hoyle Swashbucklin' Slots]] — Last Updated: 2026-11-12
-- **2015** — [[2015 - Hoyle Official Card Games Collection|Hoyle Official Card Games Collection 2015]] — Last Updated: 2026-11-13
+- **2015** — [[2015 - Hoyle Official Card Games Collection|Hoyle Official Card Games Collection 2015]] — Last Updated: 2026-12-11
 - **2016** — [[2016 - Hoyle Casino Games Collection|Hoyle Official Casino Games Collection]] — Last Updated: 2026-12-10
 
 ## Impressions
@@ -542,7 +542,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 ## Krondor
 
 - **1993** — [[1993 - Betrayal at Krondor|Betrayal at Krondor]] — Last Updated: 2026-11-12
-- **1997** — [[1997 - Betrayal in Antara|Betrayal in Antara]] — Last Updated: 2026-11-12
+- **1997** — [[1997 - Betrayal in Antara|Betrayal in Antara]] — Last Updated: 2026-12-11
 - **1998** — [[1998 - Return to Krondor|Return to Krondor]] — Last Updated: 2026-12-01
 
 ## Laura Bow
@@ -602,7 +602,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2001** — [[2001 - Tribes 2|Tribes 2]] — Last Updated: 2026-11-12
 - **2002** — [[2002 - Tribes - Aerial Assault|Tribes: Aerial Assault]] — Last Updated: 2026-12-11
 - **2004** — [[2004 - Tribes - Vengeance|Tribes: Vengeance]] — Last Updated: 2026-11-18
-- **2024** — [[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]] — Last Updated: 2026-11-12
+- **2024** — [[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]] — Last Updated: 2026-12-11
 
 ## Mixed Up
 
@@ -686,7 +686,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1990** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II: Trial by Fire]] — Last Updated: 2026-11-12
 - **1992** — [[1992 - Quest for Glory I - So You Want to Be a Hero VGA|Quest for Glory I: So You Want to Be a Hero (VGA Remake)]] — Last Updated: 2026-11-12
 - **1992** — [[1992 - Quest for Glory III - Wages of War|Quest for Glory III: Wages of War]] — Last Updated: 2026-11-12
-- **1993** — [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory: Shadows of Darkness]] — Last Updated: 2026-11-12
+- **1993** — [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory: Shadows of Darkness]] — Last Updated: 2026-12-11
 - **1998** — [[1998 - Quest for Glory V - Dragon Fire|Quest for Glory V: Dragon Fire]] — Last Updated: 2026-11-12
 
 ## Red Baron
@@ -800,7 +800,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 ## SWAT
 
 - **1995** — [[1995 - Police Quest - SWAT|Police Quest: SWAT]] — Last Updated: 2026-12-11
-- **1998** — [[1998 - Police Quest - SWAT 2|Police Quest: SWAT 2]] — Last Updated: 2026-11-12
+- **1998** — [[1998 - Police Quest - SWAT 2|Police Quest: SWAT 2]] — Last Updated: 2026-12-11
 - **1999** — [[1999 - SWAT 3 - Close Quarters Battle|SWAT 3: Close Quarters Battle]] — Last Updated: 2026-12-11
 - **2003** — [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]] — Last Updated: 2026-11-12
 - **2005** — [[2005 - SWAT 4|SWAT 4]] — Last Updated: 2026-11-13
@@ -847,7 +847,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - Team Fortress Classic|Team Fortress Classic]] — Last Updated: 2026-12-11
 - **2000** — [[2000 - Gunman Chronicles|Gunman Chronicles]] — Last Updated: 2026-11-12
 - **2000** — [[2000 - Counter-Strike|Half-Life: Counter-Strike]] — Last Updated: 2026-12-11
-- **2000** — [[2000 - Ricochet|Ricochet]] — Last Updated: 2026-11-19
+- **2000** — [[2000 - Ricochet|Ricochet]] — Last Updated: 2026-12-11
 - **2001** — [[2001 - Deathmatch Classic|Deathmatch Classic]] — Last Updated: 2026-11-19
 - **2001** — [[2001 - Half-Life - Blue Shift|Half-Life: Blue Shift]] — Last Updated: 2026-12-01
 - **2004** — [[2004 - Counter-Strike - Condition Zero|Counter-Strike: Condition Zero]] — Last Updated: 2026-12-11
