@@ -773,7 +773,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1993** — [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping: A Talking Book I Can Read]] — Last Updated: 2026-11-18
 - **1994** — [[1994 - Battle Bugs|Battle Bugs]] — Last Updated: 2026-11-18
 - **1995** — [[1995 - Fast Attack - High Tech Submarine Warfare|Fast Attack: High Tech Submarine Warfare]] — Last Updated: 2026-11-12
-- **1995** — [[1995 - Shannara|Shannara]] — Last Updated: 2026-12-01
+- **1995** — [[1995 - Shannara|Shannara]] — Last Updated: 2026-12-11
 - **1995** — [[1995 - The Ruins of Cawdor|The Ruins of Cawdor]] — Last Updated: 2026-11-18
 - **1995** — [[1995 - Torin's Passage|Torin's Passage]] — Last Updated: 2026-12-01
 - **1996** — [[1996 - Lighthouse - The Dark Being|Lighthouse: The Dark Being]] — Last Updated: 2026-11-18

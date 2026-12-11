@@ -10,7 +10,7 @@ series: Shannara (standalone)
 engine: Legend Entertainment's graphic adventure system
 protagonist: Jak Ohmsford
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 composer: [George Alistair Sanger]
 description: Shannara is a first-person point-and-click adventure game released by
   Legend Entertainment in late 1995, designed by Corey and Lori Ann Cole as an original
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coles, shannara-standalone, sierra]
 ---
 # Shannara
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -84,7 +84,7 @@ Combat is turn-based and, notably, the game manual explicitly advises that "figh
 
 Reviews were mixed. *The Digital Antiquarian* sums them up as tending "to be unkind," with hardcore gamers unimpressed by the game's simple storybook approach [^ref-3], although several critics praised its graphics and story and recommended it to newcomers [^ref-22][^ref-36].
 
-*PC Gamer US* gave the game a score of 72% in their April 1996 issue; its highs were "Sharp, hi-res graphics; a few challenging puzzles; solid interface and inventory system," its lows "Frustrating combat interface, far too many easy puzzles," and its bottom line: "Fans of the books won't like the simplified story, and gamers will find it too easy" [^ref-43]. *Computer Game Review* was more enthusiastic, awarding scores of 89/90/88 in their February 1996 review, with the archived page showing individual score badges from reviewers Frank Snyder (89), Ted Chapman (90) and Scott Gehrs (88) [^ref-1][^ref-44]; the review text calls it "A solid story from fantasymeister Brooks" and "An adventure game that will appeal to everyone's tastes and pocketbooks" [^ref-44]. GameSpot rated the game 7 out of 10 (Good), with their staff reviewer noting that "Shannara is an excellent pick for novice users or fans of Mr. Brooks, but experienced players should probably keep looking" [^ref-22]. They praised the presentation: "Combining crisp, realistic graphics and a sparse but powerful soundtrack, Legend has created an atmosphere-filled adventure that is surprisingly evocative considering its medium" [^ref-22].
+*PC Gamer US* gave the game a score of 72% in their April 1996 issue; its highs were "Sharp, hi-res graphics; a few challenging puzzles; solid interface and inventory system," its lows "Frustrating combat interface, far too many easy puzzles," and its bottom line: "Fans of the books won't like the simplified story, and gamers will find it too easy" [^ref-43]. *Computer Game Review* was more enthusiastic, awarding scores of 89/90/88 in their February 1996 review; the archived page shows the three score badges, and Wikipedia credits the review to Frank Snyder, Ted Chapman and Scott Gehrs [^ref-1][^ref-44]; the review text calls it "A solid story from fantasymeister Brooks" and "An adventure game that will appeal to everyone's tastes and pocketbooks" [^ref-44]. GameSpot rated the game 7 out of 10 (Good), with their staff reviewer noting that "Shannara is an excellent pick for novice users or fans of Mr. Brooks, but experienced players should probably keep looking" [^ref-22]. They praised the presentation: "Combining crisp, realistic graphics and a sparse but powerful soundtrack, Legend has created an atmosphere-filled adventure that is surprisingly evocative considering its medium" [^ref-22].
 
 *Computer Gaming World*'s adventure columnist Scorpia (March 1996) found the puzzles mostly easy, the graphics "good although not spectacular" and the voice acting "adequate," disliked the combat, and objected strongly to the fate of Shella, the game's only woman. She concluded that Shannara "overall is an average adventure game, suitable more to the casual or novice gamer, and Shannara fans" [^ref-36]. The Australian magazine *Hyper* (March 1996) was harsher, scoring it 65 overall: reviewer Julian Schoffel called the plot "terribly cliched" and the in-game art "very average" next to "an absolutely magnificent rendered intro," and concluded, "after Mission Critical, I expected more from Legend" [^ref-38].
 
@@ -99,9 +99,9 @@ Modern retrospectives have generally positioned Shannara as a competent but unre
 Multiple sources describe the game as particularly suitable for adventure game beginners. Claire White's MobyGames review stated: "It's easier and more accessible than many adventure games, and a good introduction to the genre" [^ref-19]. *Just Adventure*'s Michal Necasek (May 2002) gave it a final grade of A, writing "The game story I found to be excellent" [^ref-45]. A GameFAQs reviewer echoed this: "If you're an experienced adventure gamer, Shannara will give you a pleasant, low-challenge experience with a surprisingly strong story" [^ref-18].
 
 **Ratings and Scores:**
-- **MobyGames (critic average):** 72% (17 ratings) [^ref-7]
+- **MobyGames (critic average):** 72% [^ref-7]
 - **Abandonware DOS:** 3.97/5.00 [^ref-16]
-- **MyAbandonware:** 4.1/5 (26 votes, as of November 2026) [^ref-27]
+- **MyAbandonware:** 4.1/5 (26 votes) [^ref-27]
 - **GameFAQs (one user's review):** 9/10 [^ref-18]
 - **GameSpot (staff review):** 7/10, "Good" [^ref-22][^ref-17]
 
@@ -210,7 +210,7 @@ Players cannot save or restore during combat: Gordon Aplin notes that "you can't
 | Troll Cook | Earl Boen |
 | Kili | Earl Boen |
 
-Voice direction by Lori Ann Cole [^ref-13]. This table lists 32 roles from Behind The Voice Actors, while the manual's credits list 31 voiced roles [^ref-8]; the Allanon row (Tom Kane) is not in the manual's list and rests on Behind The Voice Actors alone [^ref-13].
+Voice direction by Lori Ann Cole [^ref-13]. This table lists 32 roles from Behind The Voice Actors, while the manual's credits list 31 voiced roles [^ref-8]; the Allanon row (Tom Kane) is not in the manual's list, but MobyGames also credits Tom Kane as Allanon [^ref-13][^ref-7].
 
 ## Legacy
 
@@ -247,7 +247,7 @@ MobyGames lists Shannara as included in two compilations: *The Trophy Case II* (
 [^ref-2]: [Hardcore Gaming 101 – Shannara](http://www.hardcoregaming101.net/shannara/) – development context, graphics assessment, story placement, critical analysis
 [^ref-3]: [The Digital Antiquarian – Shannara (or, Bookware Mark 2)](https://www.filfre.net/2021/09/shannara-or-bookware-mark-2/) – Jimmy Maher, Sept. 2021; based on interviews with Bob Bates and Corey Cole and Legend documents: Random House deal, budget, Brooks' approval, release timing, ~100,000 sales, the Coles' Quest for Glory series for Sierra, and Sierra's cancellation of Quest for Glory V
 [^ref-6]: [Lightspeed Magazine – Interview: Terry Brooks](https://www.lightspeedmagazine.com/nonfiction/interview-terry-brooks/) – Nov. 2012 (Issue 30); Brooks says he does not remember the game
-[^ref-7]: [MobyGames – Shannara](https://www.mobygames.com/game/3208/shannara/) – developers (Triton Interactive, FAR Productions), credits (Producer Bob Bates, Additional Writing Josh Mandel, system programming), compilations, 72% critic average from 17 ratings
+[^ref-7]: [MobyGames – Shannara](https://www.mobygames.com/game/3208/shannara/) – developers (Triton Interactive, FAR Productions), credits (Producer Bob Bates, Additional Writing Josh Mandel, system programming), compilations, 72% critic average, voice cast
 [^ref-8]: [Free Game Empire – Shannara Manual](https://www.freegameempire.com/games/Shannara/manual) – system requirements, combat advice, technical specs
 [^ref-10]: [PlayClassic Games – Shannara](https://playclassic.games/games/point-n-click-adventure-dos-games-online/shannara/) – gameplay mechanics, story overview
 [^ref-13]: [Behind The Voice Actors – Shannara](https://www.behindthevoiceactors.com/video-games/shannara/) – complete voice cast, voice director
