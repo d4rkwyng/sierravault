@@ -10,14 +10,14 @@ series: Hoyle
 engine: Unknown
 protagonist: Player-created character
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 description: Encore Software's 2007 Hoyle collection of 150+ card and solitaire games,
   released on a combined Windows/Mac OS X DVD.
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Card Games 2008
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -76,13 +76,13 @@ IGN has no review of the game and lists it as "NR"[^ref-15]. Metacritic shows no
 
 ### Modern Assessment
 
-User reviews are mixed. The Amazon UK listing shows 3.7 out of 5 stars from 359 global ratings (as captured January 2026)[^ref-6]. One reviewer there, writing on 18 July 2016, wrote that it "does work with Win10, although there is an odd left click right click system one must understand," and added that "the graphics are 20 years old," while still calling it "absolutely worth the price"[^ref-6].
+User reviews are mixed. The Amazon UK listing shows 3.7 out of 5 stars from 359 global ratings[^ref-6]. One reviewer there, writing on 18 July 2016, wrote that it "does work with Win10, although there is an odd left click right click system one must understand," and added that "the graphics are 20 years old," while still calling it "absolutely worth the price"[^ref-6].
 
-WildTangent users rate the game 3.6 out of 5 from 146 ratings (as of October 2026)[^ref-14].
+WildTangent users rate the game 3.6 out of 5 from 147 ratings[^ref-14].
 
 **Aggregate Scores:**
 - **Amazon UK:** 3.7/5 (359 ratings)[^ref-6]
-- **WildTangent:** 3.6/5 (146 ratings)[^ref-14]
+- **WildTangent:** 3.6/5 (147 ratings)[^ref-14]
 - **Impulse Gamer:** 8.8/10[^ref-9]
 
 ## Development
@@ -154,7 +154,7 @@ Users have reported a few technical issues:
 
 - **Left-click/right-click confusion:** One reviewer found that "sometimes a left click is required to move a card, sometimes only a right click will work"[^ref-6]
 - **Fixed window sizes:** The game cannot scale to higher resolutions; only full-screen and fixed-size window modes are available[^ref-1]
-- **Windows compatibility (mixed reports):** Amazon UK reviewers disagree. One wrote that it "does work with Win10"[^ref-6]; another wrote "It will not properly play on Windows 10. Specifically it plays on the reduced size but if you alt+enter to go full screen it loses all audio"[^ref-6]; a third wrote "I cannot get this to work with Windows 7"[^ref-6]
+- **Windows compatibility (mixed reports):** Amazon UK reviewers disagree. One wrote that it "does work with Win10"[^ref-6]; another wrote "It will not properly play on Windows 10. Specifically it plays on the reduced size but if you alt+enter to go full screen it loses all audio"[^ref-6]; a third, running "Win7 pro 64 bit", wrote "I love this 2008 version"[^ref-6]
 
 ### Easter Eggs and Trivia
 
@@ -196,8 +196,8 @@ The collection bundles official rules, tips and strategies with its games[^ref-1
 ## Purchase
 
 **Purchase / Digital Stores**
-- [WildTangent](https://www.wildtangent.com/p/cards/hoyle-card-games/) - Windows version, listed as of November 2026[^ref-14]
-- Not available on GOG or Steam as of November 2026
+- [WildTangent](https://www.wildtangent.com/p/cards/hoyle-card-games/) - Windows version[^ref-14]
+- Not available on GOG or Steam
 - The boxed retail edition is listed as discontinued; physical copies may be available from resellers[^ref-3]
 
 ## Downloads
@@ -273,7 +273,7 @@ The collection bundles official rules, tips and strategies with its games[^ref-1
 [^ref-9]: [Impulse Gamer – Hoyle Card Games 2008 Review](https://www.impulsegamer.com/pchoylecardgames2008.html) – Contemporary review, scores, DVD format details
 [^ref-10]: [ESRB – Hoyle Card Games 2008 Rating](https://www.esrb.org/ratings/23475/hoyle-card-games-2008/) – Official ESRB rating, platform confirmation
 [^ref-11]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – Franchise history, original developers, designer credits
-[^ref-14]: [WildTangent – Hoyle Card Games](https://www.wildtangent.com/p/cards/hoyle-card-games/) – Digital release date (listed as 5/7/2008), user ratings, system requirements; still listed November 2026
+[^ref-14]: [WildTangent – Hoyle Card Games](https://www.wildtangent.com/p/cards/hoyle-card-games/) – Digital release date (listed as 5/7/2008), user ratings, system requirements
 [^ref-15]: [IGN – Hoyle Card Games 2008](https://www.ign.com/games/hoyle-card-games-2008) – Release date, no review available
 [^ref-21]: [Giant Bomb – Hoyle Card Games 2008](https://www.giantbomb.com/hoyle-card-games-2008/3030-22573/) – Release date (October 1, 2007), developer/publisher Encore Software
 [^ref-22]: [Hoyle Gaming (Encore) – HOYLE Card Games (2008) product page, Wayback 13 Oct 2007](https://web.archive.org/web/20071013231510/http://www.hoylegaming.com:80/product.asp?id=1429) – Official features list, Windows/Mac requirements, 60-minute trial, $19.99 price
