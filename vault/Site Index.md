@@ -427,7 +427,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1990** — [[1990 - Hoyle Official Book of Games - Volume 2|Hoyle Official Book of Games Volume 2: Solitaire]] — Last Updated: 2026-12-10
 - **1991** — [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Official Book of Games Volume 3]] — Last Updated: 2026-11-20
 - **1993** — [[1993 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Last Updated: 2026-11-12
-- **1993** — [[1991 - Hoyle Official Book of Games - Volume 4|Hoyle Official Book of Games Volume 4]] — Last Updated: 2026-11-16
+- **1993** — [[1991 - Hoyle Official Book of Games - Volume 4|Hoyle Official Book of Games Volume 4]] — Last Updated: 2026-12-11
 - **1996** — [[1996 - Hoyle Blackjack|Hoyle Blackjack]] — Last Updated: 2026-11-19
 - **1996** — [[1996 - Hoyle Bridge|Hoyle Bridge]] — Last Updated: 2026-11-12
 - **1996** — [[1996 - Hoyle Casino|Hoyle Casino]] — Last Updated: 2026-11-19
