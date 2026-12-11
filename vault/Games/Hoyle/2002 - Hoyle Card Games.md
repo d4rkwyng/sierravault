@@ -10,14 +10,14 @@ series: Hoyle Card Games
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 description: Fifth release of Sierra's Hoyle Card Games, shipped autumn 2001 as a hybrid
   PC/Mac CD that added Skat and Tarot and bundled Palm OS solitaire.
 tags: [2000s, hoyle-card-games, sierra]
 ---
 # Hoyle Card Games 2002
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -161,7 +161,7 @@ Note: Contemporary sources place the release in autumn 2001; "2002" is part of t
 Sierra Entertainment published the Hoyle series from 1996 through 2003. Encore took over publishing from 2005 to 2016.[^ref-13] Encore Software developed Hoyle Card Games 2005 (published by VU Games), and Freeverse developed Hoyle Card Games 2009 for publisher Encore.[^ref-11][^ref-15]
 
 ### Digital Distribution
-A later, different product, *Hoyle Official Card Games Collection*, came to Steam. Its developers called it "our very first release in the Hoyle Series on Steam" and noted that "Hoyle Bucks are no longer part of the game."[^ref-8] One Steam user wrote that its "graphics and interface haven't changed a bit from Hoyle Card Games 2002/2003."[^ref-8]
+A later, different product, *Hoyle Official Card Games*, came to Steam on November 18, 2015; the store page is now unlisted at the publisher's request[^ref-33]. Its developers called it "our very first release in the Hoyle Series on Steam" and noted that "Hoyle Bucks are no longer part of the game."[^ref-8] One Steam user wrote that its "graphics and interface haven't changed a bit from Hoyle Card Games 2002/2003."[^ref-8]
 
 ### Platform Legacy
 The wider Hoyle series also reached the Dreamcast.[^ref-13] A separate Game Boy Color *Hoyle Card Games* (2000) was developed by Sandbox Studios and published under Sierra's Sierra Attractions label. In that version, each player picks an avatar, such as a crocodile or a teddy bear.[^ref-12]
@@ -169,7 +169,7 @@ The wider Hoyle series also reached the Dreamcast.[^ref-13] A separate Game Boy 
 ## Downloads
 
 **Purchase / Digital Stores**
-- No current digital release of this edition is known (checked November 2026; the Steam Hoyle collection is a different product)
+- No current digital release of this edition is known; the Steam Hoyle title is a different product
 
 **Download / Preservation**
 - [Internet Archive](https://archive.org/details/hoyle-card-games-2002)
@@ -239,7 +239,7 @@ The wider Hoyle series also reached the Dreamcast.[^ref-13] A separate Game Boy 
 
 [^ref-1]: [MobyGames – Hoyle Card Games](https://www.mobygames.com/game/72768/hoyle-card-games/) – aka Hoyle Card Games 5, fifth release, sixteen games, 43 solitaire varieties, Skat/Tarot, ten AI opponents, Facemaker, specs, user rating
 [^ref-3]: [Macworld – Hoyle 2002 Overview](https://www.macworld.com/article/163096/hoyle.html) – hybrid PC/Mac release, Palm OS support, CD-ROM format
-[^ref-4]: [Amazon India – Hoyle Card Games 2002](https://www.amazon.in/Hoyle-Card-Games-2002-Mac/dp/B00005MJ9G) – release date 25 September 2001, user ratings, 2017 user compatibility review (its product description is the later 2003 edition's box copy and is not used here)
+[^ref-4]: [Amazon India – Hoyle Card Games 2002](https://www.amazon.in/Hoyle-Card-Games-2002-Mac/dp/B00005MJ9G) – release date 25 September 2001, user ratings, 2017 user compatibility review
 [^ref-5]: [GameGenie.com – Hoyle Card Games (2002) Review](https://gamegenie.com/reviews/pc/hoylecard.html) – James Allen review, system requirements, eighteen games, fifty solitaire, Palm OS feature
 [^ref-6]: [ESRB – Hoyle Card Games 2002](https://www.esrb.org/ratings/6797/hoyle-card-games-2002/) – rating information, publisher, platform confirmation
 [^ref-7]: [GameFAQs – Hoyle Card Games 2002](https://gamefaqs.gamespot.com/pc/565475-hoyle-card-games-2002) – listed release date Sept 7, 2002, publisher, user ratings
@@ -262,3 +262,4 @@ The wider Hoyle series also reached the Dreamcast.[^ref-13] A separate Game Boy 
 [^ref-30]: [WorthPlaying – Sierra Goes 'Hoyle' Crazy (15 Apr 2002)](https://worthplaying.com/article/2002/4/15/news/3235-sierra-goes-hoyle-crazy) – Sierra Hoyle announcement; Hoyle Card Games entry (16 games, "New for 2002" International Game Section) listed as "Available: May 31st 2002" for PC/Mac
 [^ref-31]: [Jefklak's Codex – Hoyle Card Games (2002 Edition) (22 Aug 2025)](https://jefklakscodex.com/games/pc/hoyle-card-games-2002/) – personal-blog retrospective (opinion only): nothing special, music, Internet play no longer works
 [^ref-32]: [The Sierra Chest – Hoyle Card Games 5 (2001) (Wayback, 30 Apr 2023)](https://web.archive.org/web/20230430175923/http://sierrachest.com/index.php?a=games&id=807&title=hoyle-card-games-5&fld=general) – database record: first release 2001-09-25, developer Sierra On-Line, platforms IBM PC and Macintosh
+[^ref-33]: [Steam – Hoyle Official Card Games](https://store.steampowered.com/app/397420/) – release date Nov 18, 2015; unlisted on the Steam store at the publisher's request
