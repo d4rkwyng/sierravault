@@ -10,7 +10,7 @@ series: No One Lives Forever
 engine: LithTech
 protagonist: Cate Archer
 sierra_lineage: Sierra Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: 'The Operative: No One Lives Forever is a story-driven 1960s spy first-person
   shooter developed by Monolith Productions and published by Fox Interactive in November
   2000, starring UNITY agent Cate Archer.'
@@ -18,7 +18,7 @@ tags: [2000s, no-one-lives-forever, shooter, sierra]
 ---
 # The Operative: No One Lives Forever
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -114,13 +114,13 @@ A Eurogamer retrospective offered a bittersweet assessment: "You simply couldn't
 **Aggregate Scores:**
 - **Metacritic (PC):** 91/100 (32 critics)[^ref-52]
 - **Metacritic (PS2):** 67/100 (23 critics)[^ref-26]
-- **MobyGames (PC):** 8.4/10 (154 votes, as of December 2026)[^ref-56]
-- **MobyGames (Game of the Year Edition):** 8.1/10 (as of October 2026)[^ref-8]
-- **MobyGames (PS2):** 6.5/10 (as of October 2026)[^ref-22]
-- **IMDB:** 8.7/10 (740 ratings, as of January 2026)[^ref-15]
-- **MyAbandonware:** 4.6/5 (244 votes, as of December 2026)[^ref-14]
+- **MobyGames (PC):** 8.4/10 (154 votes)[^ref-56]
+- **MobyGames (Game of the Year Edition):** 8.1/10[^ref-8]
+- **MobyGames (PS2):** 6.5/10[^ref-22]
+- **IMDB:** 8.7/10[^ref-15]
+- **MyAbandonware:** 4.6/5[^ref-14]
 - **OldGames.sk:** 85%[^ref-9]
-- **Glitchwave:** 3.63/5 (217 ratings, as of December 2026)[^ref-25]
+- **Glitchwave:** 3.63/5 (217 ratings)[^ref-25]
 
 ## Development
 
@@ -203,7 +203,7 @@ The original male protagonist Adam Church was cut during pre-production when the
 
 ### Technical Issues
 
-Known bugs and compatibility issues include:[^ref-14][^ref-24]
+Known bugs and compatibility issues include:[^ref-24]
 
 - Memory fragmentation causing crashes after long play sessions
 - Player inventory not saving correctly after being knocked out
@@ -213,8 +213,8 @@ Known bugs and compatibility issues include:[^ref-14][^ref-24]
 - Players teleporting through terrain when crouching
 - Vehicle flying bug with zipcord
 - Diamond MX300 audio chipset freezing issues
-- Windows 2000 DirectInput mouse/keyboard repeat issue
-- Windows 2000 Stick Key feature activation
+- Windows 2000 DirectInput mouse/keyboard repeat issue[^ref-20]
+- Windows 2000 Stick Key feature activation[^ref-20]
 - Black screen underwater on Intel Graphics
 - Mouse control issues at higher resolutions
 - Game crashes when Capslock is pressed[^ref-42]
@@ -311,7 +311,7 @@ No One Lives Forever occupies a unique position in gaming history as both a crit
 
 The game's feminist perspective was ahead of its time, presenting a female protagonist who was "every bit as wry, cunning and capable as a male hero" while also addressing the systemic barriers women faced in male-dominated professions.[^ref-32] This wasn't mere window dressing—the gender dynamics were integrated into the narrative, with Cate constantly proving herself against skeptical colleagues. The weapons disguised as feminine accessories served both practical and thematic purposes, turning "the objects of sexual desire back on the men they titillate."[^ref-25]
 
-However, the game's legacy has been complicated by its commercial unavailability. The unclear ownership that has prevented any official re-release represents one of gaming's most frustrating preservation failures. As of 2026, the game remains in legal limbo, with no digital storefronts offering it and no clear path to resolution.[^ref-7] This situation has made No One Lives Forever both a beloved classic and a symbol of the industry's inadequate approach to preserving its history. For many players, acquiring the game requires either finding increasingly rare physical copies or venturing into legally gray abandonware territory—a sad fate for a title that Eurogamer once called "one of the best single player first person shooters since Half-Life."[^ref-6]
+However, the game's legacy has been complicated by its commercial unavailability. The unclear ownership that has prevented any official re-release represents one of gaming's most frustrating preservation failures. The game remains in legal limbo, with no digital storefronts offering it and no clear path to resolution.[^ref-7] This situation has made No One Lives Forever both a beloved classic and a symbol of the industry's inadequate approach to preserving its history. For many players, acquiring the game requires either finding increasingly rare physical copies or venturing into legally gray abandonware territory—a sad fate for a title that Eurogamer once called "one of the best single player first person shooters since Half-Life."[^ref-6]
 
 ## Downloads
 
@@ -320,7 +320,7 @@ However, the game's legacy has been complicated by its commercial unavailability
 
 **Download / Preservation**
 - [Internet Archive – Nordic Manuals Disc](https://archive.org/details/NOLFNordicDocs)
-- [MyAbandonware](https://www.myabandonware.com/game/the-operative-no-one-lives-forever-7q4) – Version 1.004 and 1.006
+- [MyAbandonware](https://www.myabandonware.com/game/the-operative-no-one-lives-forever-7q4)
 - [Unity HQ Community Forums](https://nolfgirl.net/Unityhq/forums/files/category/13-mods/) – Mods and patches
 
 **Manuals & Extras**
@@ -367,7 +367,7 @@ However, the game's legacy has been complicated by its commercial unavailability
 [^ref-34]: [Gamasutra Postmortem (Archived)](https://web.archive.org/web/20100509144400/http://www.gamasutra.com/view/feature/3069/postmortem_monoliths_no_one_.php) – development philosophy
 [^ref-35]: [Flickr – David Longo Comment](https://www.flickr.com/photos/greyisthecolor/1927166789/) – character design origins
 [^ref-36]: [MobyGames – Windows Credits](https://www.mobygames.com/game/2617/the-operative-no-one-lives-forever/credits/windows/) – full development credits
-[^ref-37]: [VGMdb – Soundtrack Album](https://vgmdb.net/album/2291) – music credits, recording details
+[^ref-37]: [VGMdb – Remixes From In The Lounge - The Music From The Operative: No One Lives Forever (2001)](https://vgmdb.net/album/2291) – music credits, recording details
 [^ref-38]: [Klardendum Retrospective](https://klardendum.com/review/o-tempora-no-one-lives-forever-1-and-2/) – engine history
 [^ref-39]: [TCRF – The Operative: No One Lives Forever](https://tcrf.net/The_Operative:_No_One_Lives_Forever) – version history, release dates
 [^ref-40]: [3D Action Planet Interview (Archived)](https://web.archive.org/web/20000831053552/http://www.3dactionplanet.com/features/interviews/hubbard/) – Craig Hubbard on Cate Archer's backstory and multiplayer, June 2000
@@ -376,7 +376,7 @@ However, the game's legacy has been complicated by its commercial unavailability
 [^ref-43]: [Easter Egg Database](https://eeggs.com/items/19762.html) – submarine "5675 - 309" easter egg; submitter's comment: "You're right 867 5309 was Jenny's number… That "5" is my typo error"
 [^ref-44]: [Interactive Achievement Awards 2001](http://www.interactive.org/awards/2001_4th_awards.asp) – award nominations
 [^ref-45]: [Unity HQ Forums](https://nolfgirl.net/Unityhq/forums/files/category/13-mods/) – modding community
-[^ref-46]: GamePressure – "The Operative: No One Lives Forever – Widescreen Patch v2.0" mod page (cited as text only; the page's sidebar promotes adult mods) – mod information
+[^ref-46]: GamePressure – "The Operative: No One Lives Forever – Widescreen Patch v2.0" mod page – mod information
 [^ref-47]: [Kotaku – Rights Investigation](https://kotaku.com/the-sad-story-behind-a-dead-pc-game-that-cant-come-back-1688358811) – Night Dive attempts, ownership issues
 [^ref-48]: [Video Games Chronicle – Nightdive Optimism](https://www.videogameschronicle.com/news/nightdive-ceo-shares-optimism-for-no-one-lives-forever-remaster-despite-studio-closure/) – Chris Scullion, March 26, 2025; Kick and Kuperman quotes
 [^ref-49]: [NOLF Fandom Wiki – Strategy Guide](https://nolf.fandom.com/wiki/No_One_Lives_Forever_Prima's_Official_Strategy_Guide) – guide details
