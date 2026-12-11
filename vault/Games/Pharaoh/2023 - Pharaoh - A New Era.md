@@ -11,7 +11,7 @@ series: Pharaoh
 engine: Unity
 protagonist: null
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: "Pharaoh: A New Era is a 2023 remake of the classic 1999 city-building game Pharaoh, developed by Triskell Interactive and published by Dotemu under license from Activision."
 tags:
   - 2020s
@@ -22,7 +22,7 @@ tags:
 ---
 # Pharaoh: A New Era
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ Rock Paper Shotgun called it "the definitive version of a stone-cold classic"[^r
 > [!info]- Game Info
 > **Developer:** Triskell Interactive[^ref-1]
 > **Publisher:** Dotemu[^ref-1]
-> **Engine:** Unity
+> **Engine:** Unity[^ref-2][^ref-23]
 > **Platforms:** Windows[^ref-1]
 > **Release Year:** 2023[^ref-2]
 > **Series:** Pharaoh / City Building (Impressions)
@@ -84,7 +84,7 @@ Pharaoh: A New Era received "generally favorable" reviews according to Metacriti
 | Third Coast Review | No score | Campaign includes Cleopatra expansion missions, plus a sandbox mode[^ref-29] |
 | NPR | No score | "Still a rewarding city-builder" despite bugs and mobile-game-like graphics[^ref-8] |
 
-Rock Paper Shotgun called the optional global worker pool the most significant change, and praised the redrawn art and the recreated soundtrack. It added that the game lacks the complexity of modern city builders[^ref-3]. Shacknews praised the "gorgeous revamp of visuals" and the "neat tweaks and updates to mechanics", but said some archaic elements can make things difficult[^ref-4]. Gamepressure welcomed the option to disable recruiters and noted that the game explains its rules to newcomers more visually. It criticised parts of the interface and the slow camera[^ref-7].
+Rock Paper Shotgun called the optional global worker pool the most significant change, and praised the redrawn art and the recreated soundtrack. It added that the game "doesn't have the complex AI interactions of storybuilders like RimWorld"[^ref-3]. Shacknews praised the "gorgeous revamp of visuals" and the "neat tweaks and updates to mechanics", but said some archaic elements can make things difficult[^ref-4]. Gamepressure welcomed the option to disable recruiters and noted that the game explains its rules to newcomers more visually. It criticised parts of the interface and the slow camera[^ref-7].
 
 TheGamer's Meg Pelliccio scored it 4/5, EIP Gaming gave it 8.0 and MP1st 8/10, while WayTooManyGames was cooler at 7.0[^ref-25][^ref-26][^ref-27][^ref-28]. Gamepressure's launch-week roundup lists the early scores from EIP Gaming, GameGrin, Gaming Nexus, TheGamer, Shacknews, The Games Machine and Gameblog, ranging from 7.8/10 to 9/10[^ref-30].
 
@@ -92,7 +92,7 @@ NPR's review was more critical. It reported bugs, including invading armies that
 
 ### Modern Assessment
 
-The game is sold DRM-free on GOG.com[^ref-9] and on Steam[^ref-5]. MobyGames lists credits for 145 people[^ref-23]. HowLongToBeat data shown on GOG puts the main story at about 85.5 hours, and main story plus side content at about 96 hours[^ref-9]. PCGamingWiki documents technical specifications and fixes[^ref-12].
+The game is sold DRM-free on GOG.com[^ref-9] and on Steam[^ref-5]. HowLongToBeat data shown on GOG puts the main story at about 85.5 hours, and main story plus side content at about 96 hours[^ref-9]. PCGamingWiki documents technical specifications and fixes[^ref-12].
 
 **Aggregate Scores:**
 - **Metacritic:** 76/100, "Generally Favorable"[^ref-6]
@@ -104,7 +104,7 @@ The game is sold DRM-free on GOG.com[^ref-9] and on Steam[^ref-5]. MobyGames lis
 - **EIP Gaming:** 8.0/10[^ref-26]
 - **MP1st:** 8/10[^ref-27]
 - **WayTooManyGames:** 7.0/10[^ref-28]
-- **Steam (user reviews):** "Mostly Positive", 75% of about 2,500 English-language reviews as of November 2026[^ref-5]
+- **Steam (user reviews):** "Mostly Positive", 75% of about 2,500 English-language reviews[^ref-5]
 
 ## Development
 

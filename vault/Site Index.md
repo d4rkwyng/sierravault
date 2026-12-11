@@ -656,7 +656,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 - **1999** — [[1999 - Pharaoh|Pharaoh]] — Last Updated: 2026-12-01
 - **2000** — [[2000 - Cleopatra - Queen of the Nile|Cleopatra: Queen of the Nile]] — Last Updated: 2026-11-19
-- **2023** — [[2023 - Pharaoh - A New Era|Pharaoh: A New Era]] — Last Updated: 2026-12-01
+- **2023** — [[2023 - Pharaoh - A New Era|Pharaoh: A New Era]] — Last Updated: 2026-12-11
 
 ## Playtoons
 
