@@ -804,7 +804,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - SWAT 3 - Close Quarters Battle|SWAT 3: Close Quarters Battle]] — Last Updated: 2026-12-01
 - **2003** — [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]] — Last Updated: 2026-11-12
 - **2005** — [[2005 - SWAT 4|SWAT 4]] — Last Updated: 2026-11-13
-- **2006** — [[2006 - SWAT 4 - The Stetchkov Syndicate|SWAT 4: The Stetchkov Syndicate]] — Last Updated: 2026-12-01
+- **2006** — [[2006 - SWAT 4 - The Stetchkov Syndicate|SWAT 4: The Stetchkov Syndicate]] — Last Updated: 2026-12-11
 - **2006** — [[2006 - SWAT Force|SWAT Force]] — Last Updated: 2026-11-16
 - **2007** — [[2007 - SWAT - Target Liberty|SWAT: Target Liberty]] — Last Updated: 2026-11-12
 - **Cancelled** — [[CXL - SWAT - Urban Justice|SWAT: Urban Justice]] — Last Updated: 2026-12-11

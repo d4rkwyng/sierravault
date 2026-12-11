@@ -10,7 +10,7 @@ series: SWAT
 engine: Vengeance Engine (Unreal Engine 2)
 protagonist: SWAT Team Leader
 sierra_lineage: Core Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 composer: [Antonio Gambale]
 description: 'SWAT 4: The Stetchkov Syndicate is the 2006 expansion pack for the tactical
   first-person shooter SWAT 4, developed by Irrational Games and published by Sierra
@@ -19,7 +19,7 @@ tags: [2000s, shooter, sierra, swat]
 ---
 # SWAT 4: The Stetchkov Syndicate
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -89,7 +89,7 @@ Computer Gaming World's Raphael Liberatore gave the expansion an Editors' Choice
 
 Eurogamer's Jim Rossignol gave the expansion 8/10,[^ref-1] calling it "the most atmospheric and believable squad-tactics game to date" and favorably comparing it to competitors: "Compare the detailed and kinetic experience of The Stetchkov Syndicate to the recent cadaverous efforts of Rainbow Six: Lockdown and you begin to see that this is one of the finest PC games we have."[^ref-4] Worth Playing described it as "one of the most solid expansions I have ever played."[^ref-3]
 
-GameSpot praised the expansion's additions, noting that "The Stetchkov Syndicate's additional weapons, aggressive suspects, and new multiplayer mode breathe new life into an already great tactical shooter."[^ref-3] GamesRadar+'s review page summed it up in its summary line: "Meatier story, more creative, twisted-up areas and less bugs; this extension of SWAT 4's police-shooting action has us handcuffed."[^ref-45]
+GameSpot praised the expansion's additions, noting that "The Stetchkov Syndicate's additional weapons, aggressive suspects, and new multiplayer mode breathe new life into an already great tactical shooter."[^ref-3] GamesRadar+ summed it up: "Meatier story, more creative, twisted-up areas and less bugs; this extension of SWAT 4's police-shooting action has us handcuffed."[^ref-45]
 
 Later assessments were more measured. Cult Classic Corner's 2019 review concluded: "If you liked SWAT, then Stetchkov Syndicate is definitely for you. But if the engagingly inconsistent AI of literally everyone makes you want to hit a hole into your monitor like the first game did, maybe give this a skip."[^ref-12]
 
@@ -100,10 +100,10 @@ The expansion has maintained its positive reputation over the years, with the co
 The ModDB community has rated the expansion 9.2/10 based on 47 votes, reflecting strong ongoing appreciation from the tactical shooter community.[^ref-25] Community member Argeomer wrote in 2018: "For it's time it's a perfect game! The gameplay, the missions, the mission creator, all the multiplayer fun, coop or pvp."[^ref-25]
 
 **Aggregate Scores:**
-- **Metacritic:** 80/100 (19 critic reviews), 8.5 user score (74 ratings, as of December 2026)[^ref-26]
+- **Metacritic:** 80/100 (19 critic reviews), 8.5 user score (74 ratings)[^ref-26]
 - **MobyGames:** 7.8/10[^ref-21]
-- **IMDb:** 7.6/10 (142 ratings, as of October 2026)[^ref-27]
-- **Glitchwave:** about 4.0/5 (4.02 from 28 ratings as of October 2026; the weighted average shifts as ratings are added)[^ref-28]
+- **IMDb:** 7.6/10 (142 ratings)[^ref-27]
+- **Glitchwave:** 4.00/5 (29 ratings)[^ref-28]
 
 ## Development
 
@@ -151,7 +151,7 @@ A new CO-OP Quick Mission Maker lobby, a multiplayer variant of SWAT 4's Quick M
 - **RAM:** 256 MB
 - **Graphics:** NVIDIA GeForce 2 w/ 32 MB (MX 200/400 Not Supported), ATI Radeon 8500 w/64 MB
 - **DirectX:** 9.0c
-- **Storage:** 1 GB free (additional to base game)
+- **Storage:** 1 GB free[^ref-6]
 
 *Recommended:*
 - **Processor:** Intel Pentium 4 2.4 GHz / AMD Athlon XP 2500+
@@ -247,7 +247,7 @@ The SWAT 4: Gold Edition compilation bundled the original game with The Stetchko
 The SWAT 4 community has remained active with numerous modifications:
 
 - **SAS Mod v1.1:** Overhauls the game based on the 22nd SAS Regiment, adding revised AI, new weapons and equipment, factory weapon names and textures, realistic HUD without magazine/bullet counts, and a revised scoring system without penalties for killing non-complying suspects[^ref-36]
-- **SWAT: Elite Force Community Mod v7.10.1:** A complete overhaul restoring cut content and fixing bugs from the original game[^ref-32]
+- **SWAT: Elite Force Community Mod:** A complete overhaul restoring cut content and fixing bugs from the original game[^ref-32]
 - **SSF Realism Mod v3.2:** Adds realism-focused modifications totaling 196.24 MB[^ref-2]
 - **This is the Police OST Mod:** Replaces the original soundtrack with music from the This is the Police game series[^ref-37]
 
@@ -299,7 +299,7 @@ The expansion was not the last SWAT game: SWAT: Target Liberty, a tactical shoot
 [^ref-4]: [Eurogamer – SWAT 4: The Stetchkov Syndicate Review](https://www.eurogamer.net/r-swat4stetchkov-pc) – 8/10 score, punching mechanic, mission details
 [^ref-5]: [GameSpy – SWAT 4 Review (base game, Archived)](https://web.archive.org/web/20120125231757/http://pc.gamespy.com/pc/swat-4/599416p1.html) – "shooter that rewards you for not shooting" quote
 [^ref-6]: [Internet Archive – Game Manual](https://archive.org/stream/SWAT_4_-_The_Stetchkov_Syndicate_-_Manual/SWAT_4_-_The_Stetchkov_Syndicate_-_Manual_djvu.txt) – patch 1.1 requirement, technical specifications, new weapons, multiplayer features, credits and voice cast
-[^ref-7]: [GOG.com – SWAT 4: Gold Edition](https://www.gog.com/en/game/swat_4_gold_edition) – user reviews, digital availability, server shutdown notice, GOG release date (24 January 2017, from the page's structured data)
+[^ref-7]: [GOG.com – SWAT 4: Gold Edition](https://www.gog.com/en/game/swat_4_gold_edition) – user reviews, digital availability, server shutdown notice, GOG release date (24 January 2017)
 [^ref-8]: [IMDb – SWAT 4: The Stetchkov Syndicate Full Credits](https://m.imdb.com/title/tt0808452/fullcredits/composer) – voice cast, composer Antonio Gambale, talent coordinator Andrea Toyias
 [^ref-12]: [Cult Classic Corner – Game Review](https://cultclassiccornervideogames.wordpress.com/2019/04/29/swat-4-the-stetchkov-syndicate-2006-game-review/) – AI issues, bugs, environmental details
 [^ref-13]: [Sierra Chest – Music](https://sierrachest.com/index.php?a=games&id=75&title=swat-4-stetchkov-syndicate&fld=music) – mission location names from soundtrack
@@ -316,12 +316,12 @@ The expansion was not the last SWAT game: SWAT: Target Liberty, a tactical shoot
 [^ref-25]: [ModDB – SWAT 4: The Stetchkov Syndicate](https://www.moddb.com/games/swat-4-the-stetchkov-syndicate) – 9.2/10 community rating, user comments
 [^ref-26]: [Metacritic – SWAT 4: The Stetchkov Syndicate](https://www.metacritic.com/game/swat-4-the-stetchkov-syndicate/) – 80 Metascore (19 critics), 8.5 user score (74 ratings)
 [^ref-27]: [IMDb – SWAT 4: The Stetchkov Syndicate (2006)](https://www.imdb.com/title/tt0808452/) – 7.6/10 from 142 ratings
-[^ref-28]: [Glitchwave – Game Page](https://glitchwave.com/game/swat-4-the-stetchkov-syndicate/) – weighted rating 4.02/5 from 28 ratings
+[^ref-28]: [Glitchwave – Game Page](https://glitchwave.com/game/swat-4-the-stetchkov-syndicate/) – weighted rating 4.00/5 from 29 ratings
 [^ref-30]: [MobyGames – Technical Specs](https://www.mobygames.com/game/21450/swat-4-the-stetchkov-syndicate/specs/) – system requirements, supported resolutions
-[^ref-32]: GamePressure – SEF Community Mod, gamepressure.com (link removed: the page's patch sidebar promotes 18+ uncensor patches) – mod description, bug mentions, cut content restoration
+[^ref-32]: GamePressure – SEF Community Mod, gamepressure.com – mod description, bug mentions, cut content restoration
 [^ref-34]: [IGN – SWAT 4 Review](https://www.ign.com/articles/2005/03/31/swat-4) – AI inconsistency quote, sound glitch, 9/10 score
 [^ref-35]: [MobyGames – SWAT 4: Gold Edition](https://www.mobygames.com/game/25772/swat-4-gold-edition/) – media types, compilation info
-[^ref-36]: GamePressure – "SWAT 4: The Stetchkov Syndicate – SAS Mod v1.1" mod page (cited as text only; the page's sidebar promotes adult mods) – mod features and description
+[^ref-36]: GamePressure – "SWAT 4: The Stetchkov Syndicate – SAS Mod v1.1" mod page – mod features and description
 [^ref-37]: [ModDB – This is the Police OST Mod](https://www.moddb.com/mods/this-is-the-police-franchise-music/downloads/swat-4-with-this-is-the-police-franchises-ost) – soundtrack replacement mod
 [^ref-38]: [Neoseeker – FAQs](https://www.neoseeker.com/swat-4-the-stetchkov-syndicate/faqs/) – strategy guide information
 [^ref-39]: [Sydney Morning Herald – SWAT 4 Review (base game, Archived)](https://web.archive.org/web/20230405054848/https://www.smh.com.au/lifestyle/swat-the-rot-20050507-gdl9sr.html) – "brain over brawn" quote, 3.5/5 score
@@ -330,4 +330,4 @@ The expansion was not the last SWAT game: SWAT: Target Liberty, a tactical shoot
 [^ref-42]: [PC Gamer – SWAT 4 holds up as a smart tactical shooter with great storytelling](https://www.pcgamer.com/swat-4-holds-up-as-a-smart-tactical-shooter-with-great-storytelling/) – Andy Kelly, 2017 retrospective: Fairview as fictional East Coast city, expansion assessment
 [^ref-43]: [Wikipedia – Irrational Games](https://en.wikipedia.org/wiki/Irrational_Games) – Take-Two acquisition in 2006, known as 2K Boston 2007–2009, BioShock series
 [^ref-44]: [Wikipedia – SWAT: Target Liberty](https://en.wikipedia.org/wiki/SWAT:_Target_Liberty) – 2007 PSP tactical shooter by 3G Studios, NA release October 16, 2007
-[^ref-45]: [GamesRadar+ – SWAT 4: The Stetchkov Syndicate review (Wayback Machine, July 2024)](https://web.archive.org/web/20240722110455/https://www.gamesradar.com/swat-4-the-stetchkov-syndicate-review/) – page summary line ("Description" field), not the review body
+[^ref-45]: [GamesRadar+ – SWAT 4: The Stetchkov Syndicate review (Wayback Machine, July 2024)](https://web.archive.org/web/20240722110455/https://www.gamesradar.com/swat-4-the-stetchkov-syndicate-review/) – review summary
