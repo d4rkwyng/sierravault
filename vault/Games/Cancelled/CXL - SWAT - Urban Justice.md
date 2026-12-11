@@ -10,7 +10,7 @@ series: SWAT
 engine: Takedown 3D
 protagonist: SWAT Officer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-11'
 description: 'SWAT: Urban Justice was a tactical shooter developed by Sierra Entertainment
   as the fourth installment in the SWAT franchise; work on it was discontinued in
   April 2004 in favor of SWAT 4.'
@@ -18,15 +18,15 @@ tags: [shooter, sierra, swat]
 ---
 # SWAT: Urban Justice
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
 SWAT: Urban Justice was an ambitious tactical shooter developed by Sierra Entertainment, intended as the fourth installment in the SWAT franchise and the direct sequel to SWAT 3: Close Quarters Battle.[^ref-1] The game was set in Los Angeles in the year 2006, coinciding with the city's 225th anniversary celebration, during which escalating gang warfare threatened to engulf the streets.[^ref-2][^ref-21] Players would take on the role of an elite SWAT officer tasked with restoring order and protecting civilians from three rival gangs vying for dominance.[^ref-2][^ref-3]
 
-Despite extensive pre-release promotion and detailed developer diaries published throughout 2002, SWAT: Urban Justice slipped out of 2002 and then out of 2003, and in April 2004 Vivendi Universal Games announced that work on it had been "discontinued".[^ref-4][^ref-6][^ref-17][^ref-16] French site Gamekult described it, in a September 2002 item, as "l'épisode le plus décalé de la série des S.W.A.T"; "décalé" usually means "offbeat", but can also mean "postponed", so the intended sense is uncertain.[^ref-4] GameSpot's game page billed the title as featuring "more weapons, more combat gear, more bad guys, and a quicker pacing than ever before."[^ref-18]
+Despite extensive pre-release promotion and detailed developer diaries published on IGN from May to September 2002, SWAT: Urban Justice slipped out of 2002 and then out of 2003, and in April 2004 Vivendi Universal Games announced that work on it had been "discontinued".[^ref-4][^ref-6][^ref-17][^ref-16] French site Gamekult described it, in a September 2002 item, as "l'épisode le plus décalé de la série des S.W.A.T"; "décalé" usually means "offbeat", but can also mean "postponed", so the intended sense is uncertain.[^ref-4] GameSpot's game page billed the title as featuring "more weapons, more combat gear, more bad guys, and a quicker pacing than ever before."[^ref-18]
 
-Urban Justice was discontinued in favor of SWAT 4, developed by Irrational Games, as GameSpot reported on 28 April 2004: "According to a carefully parsed statement from a VU spokesperson, work on Urban Justice has been 'discontinued' in favor of SWAT 4's development."[^ref-16][^ref-6] Despite never being released, Urban Justice survives as an easter egg in SWAT 4, where an arcade cabinet named "SWAT: Urban Justice" sits in the waiting room of the Victory Imports Auto Center mission.[^ref-1][^ref-19][^ref-6][^ref-13]
+Urban Justice was discontinued in favor of SWAT 4, developed by Irrational Games, as GameSpot reported on 28 April 2004: "According to a carefully parsed statement from a VU spokesperson, work on Urban Justice has been 'discontinued' in favor of SWAT 4's development."[^ref-16][^ref-6] Despite never being released, Urban Justice survives as an easter egg in SWAT 4, where an arcade game named "SWAT: Urban Justice" sits in the waiting room of the Victory Imports Auto Center mission.[^ref-1][^ref-19][^ref-6][^ref-13]
 
 The game was announced on 19–20 February 2002 (IGN's announcement is dated 19 February, WorthPlaying's 20 February) as the fourth SWAT title, for release "this September" on PC,[^ref-29][^ref-20] and showed it at E3 2002 under the same September target.[^ref-22] By 3 October 2002 Sierra had confirmed the date as "somewhere in 2003", according to Polish site GRYOnline.[^ref-26]
 
@@ -47,7 +47,7 @@ SWAT: Urban Justice was set in a near-future Los Angeles of 2006, after "years o
 
 Three rival gangs—the Loco Riders, Krazy Boyz, and Compton 187—were engaged in open warfare for control of Los Angeles' streets.[^ref-7] It fell to the player's LA SWAT team to "restore order and protect the city streets",[^ref-2] taking "back the streets of Los Angeles" across 16 planned missions.[^ref-3]
 
-In a notable creative decision, the development team chose to feature a fictional SWAT team rather than the actual LA SWAT, granting themselves what they termed "liberdade poética" (poetic license) to explore scenarios and tactics without the constraints of strict realism.[^ref-7] UOL stressed that the differences were "discretas" (subtle) and did not undo the game's realism; as examples, the team could use shields and some of its members were women.[^ref-7] IGN's coverage likewise described the unit as "the highly trained men and women of the elite Special Weapons and Tactics unit."[^ref-9][^ref-21]
+In a notable creative decision, the development team chose to feature a fictional SWAT team rather than the actual LA SWAT, which UOL described as allowing "um certo grau de 'liberdade poética'" (a certain degree of poetic license).[^ref-7] UOL stressed that the differences were "discretas" (subtle) and did not undo the game's realism; as examples, the team could use shields and some of its members were women.[^ref-7] IGN's coverage likewise described the unit as "the highly trained men and women of the elite Special Weapons and Tactics unit."[^ref-9][^ref-21]
 
 ## Gameplay
 
@@ -57,15 +57,13 @@ SWAT: Urban Justice was designed as a first-person tactical shooter (Gamekult fi
 
 ### Structure and Progression
 
-The game offered multiple gameplay modes to accommodate different playstyles:
-
 GameSpy's description says players could "choose from either mission, career or multiplayer modes".[^ref-3] Sierra's September 2002 fact sheet adds that multiplayer would support up to 24 players over LAN or the Internet, with game types including Team Co-Op, Versus Co-Op, Deathmatch, Trophy, Hunted, Team Deathmatch and airsoft modes.[^ref-21]
 
 The full campaign would have comprised 16 missions.[^ref-3][^ref-21]
 
 ### Puzzles and Mechanics
 
-Urban Justice promised significant advances in tactical gameplay mechanics. Character models featured 5,000 polygons each with 29 differentiated impact points, allowing for precise hit detection and realistic damage modeling.[^ref-7] The team could use shields, weapons could be customized with accessories such as laser sights and suppressors, and players could even strike opponents with their rifle butts ("coronhadas") and steal their equipment.[^ref-7]
+Urban Justice promised significant advances in tactical gameplay mechanics. Character models were to have 5,000 polygons each, with 29 differentiated impact points that UOL said would allow "imobilização com o uso de armas" (immobilization through the use of weapons).[^ref-7] In a GameSpot Q&A, project lead Rod Fung listed "30 different hit zones" among the game's ambitious goals and said everything was still on track.[^ref-31] The team was to use shields, weapons could be customized with accessories such as laser sights and suppressors, and players could even strike opponents with their rifle butts ("coronhadas") and steal their equipment.[^ref-7]
 
 The equipment system was extensive, including radios for team communication, infrared visors for low-light operations, gas masks for chemical environments, camouflage and disguises for covert approaches, various armor types, differentiated restraints for suspects, laser sights, and suppressors.[^ref-7] This arsenal was described as "arma suficiente para deixar até o Rambo contente" (enough weaponry to satisfy even Rambo).[^ref-7]
 
@@ -73,7 +71,7 @@ The equipment system was extensive, including radios for team communication, inf
 
 ### Contemporary Reviews
 
-As a cancelled title, SWAT: Urban Justice never received formal reviews from gaming publications. However, preview coverage was generally positive and anticipated. GameSpot's pre-release coverage highlighted that "Sierra's popular SWAT franchise is back with more weapons, more combat gear, more bad guys, and a quicker pacing than ever before," while its preview declared "SWAT is back, and it's badder than ever."[^ref-18]
+As a cancelled title, SWAT: Urban Justice never received formal reviews from gaming publications. GameSpot's pre-release coverage highlighted that "Sierra's popular SWAT franchise is back with more weapons, more combat gear, more bad guys, and a quicker pacing than ever before," while its preview declared "SWAT is back, and it's badder than ever."[^ref-18]
 
 Brazilian gaming publication UOL Start expressed optimism in their February 2002 preview, stating "Se o mesmo cuidado que foi investido em SWAT 3 se repetir, Urban Justice será um sério concorrente para as elaboradas tramas de Tom Clancy" (If the same care invested in SWAT 3 is repeated, Urban Justice will be a serious competitor for Tom Clancy's elaborate plots).[^ref-7]
 
@@ -111,7 +109,7 @@ The development team demonstrated exceptional attention to audio authenticity. S
 
 ### Technical Achievements
 
-The game utilized the Takedown 3D engine, which supported detailed character models with 5,000 polygons each.[^ref-7] ("Takedown 3D" is UOL's wording; IGN's announcement and Sierra's own texts call it the "Takedown engine".)[^ref-29][^ref-21] A sophisticated damage system featured 29 differentiated impact points on character models, allowing for realistic wound simulation and tactical implications for shot placement.[^ref-7]
+The game was to use the Takedown 3D engine, which was to support character models with 5,000 polygons each.[^ref-7] ("Takedown 3D" is UOL's wording; IGN's announcement and Sierra's own texts call it the "Takedown engine".)[^ref-29][^ref-21] UOL reported that each character would have 29 differentiated impact points, allowing for "imobilização com o uso de armas".[^ref-7]
 
 Evan Buehler's sound design philosophy emphasized authenticity above all else. "Visual and aural realism is the hallmark of the SWAT series and is integral to my sound design for Urban Justice as well," he stated in a developer diary.[^ref-9] The team's dedication to realistic audio extended to suppressed weapons: "The sounds you hear in the movies when someone fires a suppressor are quite inaccurate. A suppressed sound is very unique and consists mostly of the sound of the gun mechanics. It's more of a clicking sound as opposed to the airy sound you often hear."[^ref-9]
 
@@ -125,7 +123,7 @@ Evan Buehler's sound design philosophy emphasized authenticity above all else. "
 
 ### Weapons Arsenal
 
-The game featured an extensive arsenal of authentic firearms:[^ref-7]
+The planned arsenal included these firearms:[^ref-7]
 
 **Submachine Guns:** MP5, MP5SD, MP5K, MP5 PDW, UMP45, P90
 
@@ -145,19 +143,20 @@ The entirety of SWAT: Urban Justice represents cut content, as the game was canc
 |---------|------|----------|-------|
 | N/A | 2001-2002 | PC | Development period[^ref-6] |
 | Announced | February 2002 | PC | Announced for release "this September"[^ref-29][^ref-20] |
-| Slipped | October 2002 | PC | Release date now "somewhere in 2003" per GRYOnline[^ref-26] |
+| Slipped | October 2002 | PC | Release date now "somewhere in 2003" per GRYOnline[^ref-26]; GameSpot reported both this game and Malice, "previously slated for the end of this year", were now scheduled for 2003 (2 October 2002)[^ref-32] |
+| Announced (Germany) | August-September 2002 | PC | German release date of 31 October 2002 confirmed by publisher Vivendi, per Gameswelt[^ref-27] |
 | Delayed | March 2003 | PC | Sierra confirms it will not ship in 2003, but "has not been canceled"[^ref-17] |
 | Discontinued | April 2004 | PC | VU announces work "discontinued" in favor of SWAT 4[^ref-16] |
 
 ### Technical Issues
 
-In March 2003 Sierra confirmed the game would not ship that year, while stressing it had not been cancelled.[^ref-17] On 10 March 2004 French gaming site Gamekult reported that the game, "Déjà repoussé à maintes reprises" (already pushed back numerous times), had its development "gelé pour quelques temps" (frozen for some time).[^ref-4] Wikipedia states that the project was "already suffering from internal delays" when the poor reception of SWAT: Global Strike Team reduced confidence in it.[^ref-10] German site Gameswelt reported the same day that Sierra had apparently dropped the project and removed it from its product catalog, though no official statement existed yet.[^ref-27] Gamekult's earlier headlines had run "Sierra retarde Urban Justice avec Malice" (3 October 2002) and "SWAT Urban Justice : pas avant 2004" (5 March 2003).[^ref-4] On 26 March 2004 IGN's "Missing in Action: The Lost Games of the PC" reported, after checking with Mike Larson at Vivendi Universal Games, that there was "still no solid date for Urban Justice", that a Summer 2005 rumor was "not true", and that "an entirely new SWAT title, separate from Urban Justice, is in development for the PC".[^ref-28] The next day Shacknews, citing that IGN feature, read it as saying the game was cancelled and that Vivendi was about to announce a new SWAT game.[^ref-24] Seven weeks after the Gamekult report, on 28 April 2004, VU announced that work had been discontinued.[^ref-16] Blue's News covered the SWAT 4 announcement that day as the one "hinted at when rumors that SWAT: Urban Justice had been cancelled surfaced".[^ref-25]
+In March 2003 Sierra confirmed the game would not ship that year, while stressing it had not been cancelled.[^ref-17] On 10 March 2004 French gaming site Gamekult reported that the game, "Déjà repoussé à maintes reprises" (already pushed back numerous times), had its development "gelé pour quelques temps" (frozen for some time).[^ref-4] Wikipedia states that the project was "already suffering from internal delays" when the poor reception of SWAT: Global Strike Team reduced confidence in it.[^ref-10] German site Gameswelt reported the same day that Sierra had apparently dropped the project and removed it from its product catalog, though no official statement existed yet.[^ref-27] Gamekult's earlier headlines had run "Sierra retarde Urban Justice avec Malice" (3 October 2002) and "SWAT Urban Justice : pas avant 2004" (5 March 2003).[^ref-4] On 26 March 2004 IGN's "Missing in Action: The Lost Games of the PC" reported, after checking with Mike Larson at Vivendi Universal Games, that there was "still no solid date for Urban Justice", that a Summer 2005 rumor was "not true", and that "an entirely new SWAT title, separate from Urban Justice, is in development for the PC".[^ref-28] The next day Shacknews, citing that IGN feature, read it as saying the game was cancelled and that Vivendi was about to announce a new SWAT game.[^ref-24] On 10 March 2004 Blue's News relayed a 3D Gamers report that Vivendi said there was no chance the game would be released, with Vivendi stating: "We'll have news regarding the SWAT franchise this summer".[^ref-33] Seven weeks after the Gamekult report, on 28 April 2004, VU announced that work had been discontinued.[^ref-16] Blue's News covered the SWAT 4 announcement that day as the one "hinted at when rumors that SWAT: Urban Justice had been cancelled surfaced".[^ref-25]
 
 ### Easter Eggs and Trivia
 
 Despite never being released, SWAT: Urban Justice lives on through an in-game reference:
 
-- **SWAT 4 Arcade Cabinet:** In SWAT 4's Victory Imports Auto Center mission (IMDb trivia, as quoted by Unseen64, calls it "Victory Imports Auto Garage"), an arcade game called "SWAT: Urban Justice" appears in the waiting room.[^ref-1][^ref-19][^ref-13] Unseen64, quoting IMDb trivia, notes: "This is a company in-joke; Urban Justice was supposed to be Sierra/Vivendi's follow up to SWAT 3: Close Quarter Battle (1999)."[^ref-6]
+- **SWAT 4 Arcade Game:** In SWAT 4's Victory Imports Auto Center mission (IMDb trivia, as quoted by Unseen64, calls it "Victory Imports Auto Garage"), an arcade game called "SWAT: Urban Justice" appears in the waiting room.[^ref-1][^ref-19][^ref-13] Unseen64, quoting IMDb trivia, notes: "This is a company in-joke; Urban Justice was supposed to be Sierra/Vivendi's follow up to SWAT 3: Close Quarter Battle (1999)."[^ref-6]
 
 - **NOLF2 Trailer:** The Police Quest Omnipedia reports a 2002 promotional trailer for Urban Justice on Disc 2 of No One Lives Forever 2.[^ref-1]
 
@@ -175,7 +174,7 @@ The game was never released and therefore did not appear in any compilation pack
 
 ### Related Publications
 
-- **Developer Diary Series:** Multiple developer diaries were published on IGN in 2002, including detailed coverage of sound design by Evan Buehler[^ref-9]
+- **Developer Diary Series:** Developer diaries ran on IGN from May to September 2002, including detailed coverage of sound design by Evan Buehler[^ref-9]
 - **UOL Start Preview:** Portuguese-language preview from February 22, 2002[^ref-7]
 
 ### Critical Perspective
@@ -220,3 +219,6 @@ GameSpot's report was that work on Urban Justice was discontinued in favor of SW
 [^ref-28]: [IGN – Missing in Action: The Lost Games of the PC, Part 1](https://www.ign.com/articles/2004/03/26/missing-in-action-the-lost-games-of-the-pc-part-1) – 26 Mar 2004: after checking with Mike Larson at VU Games, "still no solid date for Urban Justice", Summer 2005 rumor "not true", "an entirely new SWAT title, separate from Urban Justice, is in development"
 [^ref-29]: [IGN – SWAT: Urban Justice Announced](https://www.ign.com/articles/2002/02/19/swat-urban-justice-announced) – 19 Feb 2002: "Look for the final version to hit stores sometime in September"; "the new Takedown engine"
 [^ref-30]: [MobyGames – SWAT: Urban Justice](https://www.mobygames.com/game/258482/swat-urban-justice/) – Windows platform record, undated
+[^ref-31]: [GameSpot – SWAT: Urban Justice Q&A with Rod Fung (Wayback, 2003)](https://web.archive.org/web/20031206223744/http://www.gamespot.com/pc/action/swaturbanjustice/preview_2872140.html) – 26 Jun 2002: "5,000-polygon characters, 30 different hit zones"; "everything is still on track"
+[^ref-32]: [GameSpot – Sierra moves SWAT and Malice to 2003 (Wayback, 2003)](https://web.archive.org/web/2003/http://www.gamespot.com/pc/action/swaturbanjustice/news_2882292.html) – Sam Parker, 2 Oct 2002: "Both games were previously slated for the end of this year"
+[^ref-33]: [Blue's News – SWAT: Urban Justice Cancelled?](https://www.bluesnews.com/s/47610/swat-urban-justice-cancelled) – 10 Mar 2004: 3D Gamers reports Vivendi says no chance of release; "We'll have news regarding the SWAT franchise this summer"

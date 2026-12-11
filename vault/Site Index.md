@@ -242,7 +242,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **Cancelled** — [[CXL - Manhunter 3|Manhunter 3: London]] — Last Updated: 2026-11-17
 - **Cancelled** — [[CXL - Middle-earth Online|Middle-earth Online]] — Last Updated: 2026-11-17
 - **Cancelled** — [[CXL - Space Quest VII - Return to Roman Numerals|Space Quest VII]] — Last Updated: 2026-11-17
-- **Cancelled** — [[CXL - SWAT - Urban Justice|SWAT: Urban Justice]] — Last Updated: 2026-11-20
+- **Cancelled** — [[CXL - SWAT - Urban Justice|SWAT: Urban Justice]] — Last Updated: 2026-12-11
 
 ## Civil War Generals
 
@@ -807,7 +807,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2006** — [[2006 - SWAT 4 - The Stetchkov Syndicate|SWAT 4: The Stetchkov Syndicate]] — Last Updated: 2026-12-01
 - **2006** — [[2006 - SWAT Force|SWAT Force]] — Last Updated: 2026-11-16
 - **2007** — [[2007 - SWAT - Target Liberty|SWAT: Target Liberty]] — Last Updated: 2026-11-12
-- **Cancelled** — [[CXL - SWAT - Urban Justice|SWAT: Urban Justice]] — Last Updated: 2026-11-20
+- **Cancelled** — [[CXL - SWAT - Urban Justice|SWAT: Urban Justice]] — Last Updated: 2026-12-11
 
 ## Take a Break!
 
