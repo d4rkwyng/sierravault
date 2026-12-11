@@ -431,7 +431,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1996** — [[1996 - Hoyle Blackjack|Hoyle Blackjack]] — Last Updated: 2026-12-11
 - **1996** — [[1996 - Hoyle Bridge|Hoyle Bridge]] — Last Updated: 2026-11-12
 - **1996** — [[1996 - Hoyle Casino|Hoyle Casino]] — Last Updated: 2026-11-19
-- **1996** — [[1996 - Hoyle Solitaire|Hoyle Solitaire]] — Last Updated: 2026-11-20
+- **1996** — [[1996 - Hoyle Solitaire|Hoyle Solitaire]] — Last Updated: 2026-12-11
 - **1997** — [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]] — Last Updated: 2026-11-12
 - **1997** — [[1997 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Last Updated: 2026-12-10
 - **1997** — [[1997 - Hoyle Poker|Hoyle Poker]] — Last Updated: 2026-12-11
