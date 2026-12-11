@@ -11,7 +11,7 @@ series: Standalone
 engine: null
 protagonist: Duke Garland
 sierra_lineage: Third-Party Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: Zeliard is a side-scrolling action role-playing game developed by Game
   Arts for the NEC PC-8801 in 1987 and published for MS-DOS in North America and
   Europe by Sierra On-Line in 1990.
@@ -20,7 +20,7 @@ composer: [Fumihito Kasatani, Nobuyuki Aoshima]
 ---
 # Zeliard
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -70,14 +70,14 @@ The game has eight worlds[^ref-24][^ref-3], each linking towns to caverns. Level
 5. **Tumba Town** – Corroer and Cementar (boss: Vista)
 6. **Dorado Town** – Caverns of Tesoro and Plata (boss: Tarso)
 7. **Llama Town** – Caverns of Caliente, Reaccion and Correr (boss: Dragon)
-8. **Pureza Town** (the walkthrough itself calls this town "Peruga"; "Pureza" is the name in TCRF's exchange-rate table[^ref-7]) – Caverns of Absor, Milagro, Desleal and Faltar, leading to the final cavern
+8. **Pureza Town** (the walkthrough itself calls this town "Peruga"; "Pureza" is the name in TCRF's exchange-rate table[^ref-7]) – Caverns of Absor, Milagro, Desleal and Faltar, leading to the final cavern (bosses: Alguien, then Jashiin[^ref-12])
 - **Esco Village** – a secret, hidden village[^ref-35]
 
 ### Puzzles and Mechanics
 
 The RPG elements include character leveling, with Duke Garland gaining levels as he progresses[^ref-6]. Currency is obtained by exchanging enemy spirits called "almas" at town banks, and the exchange ratio differs from town to town[^ref-35][^ref-7]. Visiting each town's Sage (after Muralla Town) rewards players with a new spell[^ref-19].
 
-Players can buy better swords, shields and magic potions as they progress[^ref-3], and shields can break from overuse[^ref-4]. Special items such as the Hero's Crest, Ruzeria Shoes, Pirika Shoes, Slikarn Shoes, Asbestos Cape, Elf Crest and Fairy Enchantment Sword are needed to progress[^ref-12]. The DOS version added health regeneration by standing still, a feature absent from the Japanese originals[^ref-3].
+Players can buy better swords, shields and magic potions as they progress[^ref-3], and shields can break from overuse[^ref-4]. Special items such as the Hero's Crest, Ruzeria Shoes, Pirika Shoes, Slikarn Shoes, Asbestos Cape, Elf Crest and Fairy Enchantment Sword are needed to progress[^ref-12][^ref-35]. The DOS version added health regeneration by standing still, a feature absent from the Japanese originals[^ref-3].
 
 Boss fights require specific strategies. One boss guide notes that Vista "is an interesting boss, in the sense that only the Knight's Sword can harm him," and calls the Dragon "probably the hardest boss fight in the game"[^ref-20]. The game employs a grid-based screen redrawing technique that enables smooth scrolling even on slower computers[^ref-17].
 
@@ -99,7 +99,7 @@ MobyGames user reviews call it "an impressive action adventure game from the mak
 
 **Aggregate Scores:**
 - **MobyGames:** 7.1 (Moby Score), 51% (Critics, 3 ratings), 3.7/5 (Players, 35 ratings)[^ref-2]
-- **MyAbandonware:** 4.69/5 (92 votes, as of December 2026)[^ref-6]
+- **MyAbandonware:** 4.69/5 (92 votes)[^ref-6]
 - **Comma Eight Comma One:** 7/10[^ref-4]
 - **PixelatedArcade:** A[^ref-23]
 
