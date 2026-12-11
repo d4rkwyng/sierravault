@@ -600,7 +600,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1998** — [[1998 - Starsiege - Tribes|Starsiege: Tribes]] — Last Updated: 2026-11-12
 - **1999** — [[1999 - Starsiege|Starsiege]] — Last Updated: 2026-12-01
 - **2001** — [[2001 - Tribes 2|Tribes 2]] — Last Updated: 2026-11-12
-- **2002** — [[2002 - Tribes - Aerial Assault|Tribes: Aerial Assault]] — Last Updated: 2026-12-01
+- **2002** — [[2002 - Tribes - Aerial Assault|Tribes: Aerial Assault]] — Last Updated: 2026-12-11
 - **2004** — [[2004 - Tribes - Vengeance|Tribes: Vengeance]] — Last Updated: 2026-11-18
 - **2024** — [[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]] — Last Updated: 2026-11-12
 

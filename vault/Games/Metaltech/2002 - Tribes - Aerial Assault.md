@@ -10,7 +10,7 @@ series: Tribes
 engine: null
 protagonist: J. Ransom
 sierra_lineage: Sierra Published
-last_updated: '2026-12-02'
+last_updated: '2026-12-11'
 composer: [Timothy Steven Clark]
 description: 'Tribes: Aerial Assault is a 2002 online first-person shooter for the PlayStation
   2, developed by Inevitable Entertainment and published by Sierra Entertainment as
@@ -19,7 +19,7 @@ tags: [2000s, shooter, sierra, tribes]
 ---
 # Tribes: Aerial Assault
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ Tribes: Aerial Assault is an online first-person shooter developed by Inevitable
 
 It was one of the first PlayStation 2 titles designed almost exclusively for online play, and, GameSpot reported, the first online PlayStation 2 shooter to support both modem and broadband connections.[^ref-17] IGN called it "the first game sold for PlayStation 2 that is almost entirely meant to be played online".[^ref-10] It was announced in tandem with Sony's online strategy for the PlayStation 2 at E3 2001.[^ref-1] Online games supported up to 16 players, hosted on dedicated or integrated PlayStation 2 servers.[^ref-5][^ref-16] GamePro's October 2002 preview described it as Sierra's first PS2 online game and said up to 16 players could play at once.[^ref-28]
 
-In October 2015, Hi-Rez Studios released the game as freeware alongside the other Tribes games.[^ref-4][^ref-19] PC Gamer suggested it "might be the first PS2 game released as freeware by its developer", and MobyGames describes it as the first and so far only commercially released PlayStation 2 game to become freeware.[^ref-19][^ref-4] A fan community now runs private servers (using the Aerial Assault Dedicated Server, AADS) on cloud-based AWS hosting, and says it has expanded them from 16 to 32 players.[^ref-6]
+In October 2015, Hi-Rez Studios released the game as freeware alongside the other Tribes games.[^ref-4][^ref-19] PC Gamer suggested it "might be the first PS2 game released as freeware by its developer", and MobyGames describes it as the first and so far only commercially released PlayStation 2 game to become freeware.[^ref-19][^ref-4] A fan community ran private servers (using the Aerial Assault Dedicated Server, AADS) on cloud-based AWS hosting, and said it had expanded them from 16 to 32 players.[^ref-6]
 
 > [!info]- Game Info
 > **Developer:** Inevitable Entertainment[^ref-1]
@@ -84,9 +84,9 @@ GameZone's Louis Bedigian scored it 8.5 out of 10.[^ref-22] PSM's Stephen Frost 
 - **Metacritic:** 73/100 (23 critics)[^ref-11]
 - **MobyGames:** 76% (critics, 10 ratings)[^ref-4]
 - **Neoseeker:** 76 (Meta score)[^ref-5]
-- **GameFAQs:** Good (48 user ratings)[^ref-2]
+- **GameFAQs:** Good (47 user ratings)[^ref-2]
 
-User reviews on Neoseeker are enthusiastic, with titles including "The best game ever!!!!!!!" and "Holy crap! This game is sweet!". One user called it "PS2 Halo with jetpacks".[^ref-5]
+A Neoseeker user comment called it "PS2 Halo with jetpacks".[^ref-5]
 
 ## Development
 
@@ -104,7 +104,7 @@ The Tribes series article describes the result as simplified but significantly s
 - **Designer:** Bey "Hasselhoff" Bickerton
 - **Designer:** Jim "ATXjimATX" Richardson
 - **Designer:** Eric "Rated z" Lanz
-- **Designer:** Dave "Diamondback" Meddish
+- **Designer:** Dave "Daimondback" Meddish
 - **Composer:** Timothy Steven Clark[^ref-6]
 
 ### Technical Achievements
@@ -143,7 +143,7 @@ Sierra's November 1, 2008 shutdown of online servers for 21 older games covered 
 - MobyGames calls it the first and so far only commercially released PS2 game to become freeware[^ref-4]
 - Set in the same universe as the Earthsiege/Starsiege franchise[^ref-2]
 - Inevitable's 2003 PC server software raised the player cap from 16 to 32[^ref-18]
-- The fan community said (as of 2026) that it ran the game on PC, Xbox and Steam Deck as well as PS2[^ref-6]
+- The fan community's site said it ran the game on PC, Xbox and Steam Deck as well as PS2[^ref-6]
 
 ## Legacy
 
@@ -157,7 +157,7 @@ Hi-Rez Studios, the current Tribes rights owner, released Tribes: Aerial Assault
 
 ### Fan Projects
 
-AADS was officially released to the public on May 12, 2004, and version 0.4.1 followed on May 13.[^ref-30] As of April 2026, a fan site, tribesaerialassault.com, maintained online play through AADS servers on cloud-based AWS hosting. It reported almost 100% uptime and said it had expanded the servers from 16 to 32 players.[^ref-6] The community also said it had made the game playable on PC, Xbox and Steam Deck. In the site's own words, "Community interaction is what made Tribes: Aerial Assault special. The game itself is a wonderful platform but the people made it special."[^ref-6]
+AADS was officially released to the public on May 12, 2004, and version 0.4.1 followed on May 13.[^ref-30] A fan site, tribesaerialassault.com, maintained online play through AADS servers on cloud-based AWS hosting. It reported almost 100% uptime and said it had expanded the servers from 16 to 32 players.[^ref-6] The community also said it had made the game playable on PC, Xbox and Steam Deck. In the site's own words, "Community interaction is what made Tribes: Aerial Assault special. The game itself is a wonderful platform but the people made it special."[^ref-6]
 
 ### Critical Perspective
 
@@ -189,12 +189,12 @@ Critics generally saw Aerial Assault as a capable but compromised translation of
 
 ## References
 
-[^ref-1]: [Wikipedia – Tribes: Aerial Assault](https://en.wikipedia.org/wiki/Tribes:_Aerial_Assault) – release dates, developer, publisher, review scores, story, game modes, development history, server shutdown, freeware status
+[^ref-1]: [Wikipedia – Tribes: Aerial Assault](https://en.wikipedia.org/wiki/Tribes:_Aerial_Assault) – release dates, developer, publisher, review scores, story, game modes, development history, freeware status
 [^ref-2]: [GameFAQs – Tribes: Aerial Assault](https://gamefaqs.gamespot.com/ps2/516242-tribes-aerial-assault) – game description, 11-mission campaign, setting details, franchise information, user ratings
 [^ref-3]: [GameSpot – Tribes: Aerial Assault](https://www.gamespot.com/games/tribes-aerial-assault/) – release date, review score summary, news index
 [^ref-4]: [MobyGames – Tribes: Aerial Assault](https://www.mobygames.com/game/13459/tribes-aerial-assault/) – release date, publishers, designers, technical specifications, freeware trivia, critics aggregate score
 [^ref-5]: [Neoseeker – Tribes: Aerial Assault](https://www.neoseeker.com/tribes-aerial/) – release date, 11-mission campaign, user reviews, server options, network adapter information
-[^ref-6]: [Tribes Aerial Assault Community Website](https://tribesaerialassault.com/) ([archived](https://web.archive.org/web/20251010033823/https://tribesaerialassault.com/?blogcategory=%28DIK%29); [home page archived April 2026](https://web.archive.org/web/20260418011555/https://tribesaerialassault.com/)) – designer nicknames, composer credit, tribe lore, community servers, expanded platform support
+[^ref-6]: [Tribes Aerial Assault Community Website](https://tribesaerialassault.com/) ([archived](https://web.archive.org/web/20251010033823/https://tribesaerialassault.com/?blogcategory=%28DIK%29); [archived home page](https://web.archive.org/web/20260418011555/https://tribesaerialassault.com/)) – designer nicknames, composer credit, tribe lore, community servers, expanded platform support
 [^ref-7]: [Internet Archive – Tribes: Aerial Assault](https://archive.org/details/tribes-aerial-assault) – disc preservation, original media
 [^ref-9]: [Wikipedia – Tribes (video game series)](https://en.wikipedia.org/wiki/Tribes_(video_game_series)) – series plot role, Inevitable Entertainment port summary
 [^ref-10]: [IGN – Tribes: Aerial Assault review](https://www.ign.com/articles/2002/09/26/tribes-aerial-assault) – David Smith, 7.2/10, online-focused design, single-player assessment
