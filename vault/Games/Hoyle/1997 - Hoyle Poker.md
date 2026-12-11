@@ -10,7 +10,7 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 description: '**Hoyle Poker**, released in 1997, was a stand-alone Sierra poker game
   that followed 1996''s Hoyle Casino: a Friday-night home game against animated,
   wisecracking opponents...'
@@ -18,7 +18,7 @@ tags: [1990s, hoyle, sierra]
 ---
 # Hoyle Poker
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -118,7 +118,7 @@ MobyGames credits 39 people.[^ref-1] Jim Love designed the game, and Stephen H. 
 
 ### Package and Requirements
 
-The box included Stewart Wolpin's 358-page book *The Rules of Neighborhood Poker According to Hoyle*, which covers all of the game's variants plus others not in the game.[^ref-4][^ref-23] The game runs on Windows 95 or Windows 3.1 with very low requirements: a 486 with 4 MB of RAM, a 2× CD-ROM drive, and 640×480 graphics.[^ref-1][^ref-5] *PC Gamer* gave the requirement as a 486/33 and recommended a Pentium 90 with 8 MB of RAM.[^ref-23] Sierra's spring 1997 InterAction feature listed it as "Available in March".[^ref-24] The Sierra Chest records a first release date of 1 March 1997, while MobyGames lists Windows and Windows 16-bit releases in the United States and Canada on 30 April 1997.[^ref-21][^ref-31] The Sierra Chest also lists a 1998 re-release and a 1999 *Classic Poker* re-release (UPC 0-20626-83741-5).[^ref-21] MobyGames instead describes *Hoyle Classic Poker* as a "1998 repackaging"; the sources do not settle which year the Classic edition first appeared.[^ref-1] Sierra's press release announcing the game, which its press index lists under 14 April 1997, described it as "currently available" for $24.95 on CD-ROM for Windows 3.1 and Windows 95; as an announcement, its date is not a confirmed ship date.[^ref-32] Sierra's February 1998 product page still listed it as "available now" at $24.95, with minimum requirements of a 486/33 and 4 MB of RAM and SVGA at 640x480 with 256 colors.[^ref-33] InterAction's Spring 1998 issue named Hoyle Poker among Sierra's "current value Hoyle titles",[^ref-36] and its Summer 1998 issue listed Hoyle Poker among the games with recent downloadable patches.[^ref-37] MobyGames also lists it as part of the 1997 *On-Line Games Collection Series*.[^ref-1]
+The box included Stewart Wolpin's 358-page book *The Rules of Neighborhood Poker According to Hoyle*, which covers all of the game's variants plus others not in the game.[^ref-4][^ref-23] The game runs on Windows 95 or Windows 3.1 with very low requirements: a 486 with 4 MB of RAM, a 2× CD-ROM drive, and 640×480 graphics.[^ref-1][^ref-5][^ref-23][^ref-33] *PC Gamer* gave the requirement as a 486/33 and recommended a Pentium 90 with 8 MB of RAM.[^ref-23] Sierra's spring 1997 InterAction feature listed it as "Available in March".[^ref-24] The Sierra Chest records a first release date of 1 March 1997, while MobyGames lists Windows and Windows 16-bit releases in the United States and Canada on 30 April 1997.[^ref-21][^ref-31] The Sierra Chest also lists a 1998 re-release and a 1999 *Classic Poker* re-release (UPC 0-20626-83741-5).[^ref-21] MobyGames instead describes *Hoyle Classic Poker* as a "1998 repackaging"; the sources do not settle which year the Classic edition first appeared.[^ref-1] Sierra's press release announcing the game, which its press index lists under 14 April 1997, described it as "currently available" for $24.95 on CD-ROM for Windows 3.1 and Windows 95; as an announcement, its date is not a confirmed ship date.[^ref-32] Sierra's February 1998 product page still listed it as "available now" at $24.95, with minimum requirements of a 486/33 and 4 MB of RAM and SVGA at 640x480 with 256 colors.[^ref-33] InterAction's Spring 1998 issue named Hoyle Poker among Sierra's "current value Hoyle titles",[^ref-36] and its Summer 1998 issue listed Hoyle Poker among the games with recent downloadable patches.[^ref-37] MobyGames also lists it as part of the 1997 *On-Line Games Collection Series*.[^ref-1]
 
 ## Legacy
 
@@ -197,7 +197,7 @@ MobyGames notes that elements of the gameplay of the 2005 *[[2005 - Hoyle Poker 
 [^ref-3]: [Company Histories - Sierra On-Line](https://www.company-histories.com/Sierra-OnLine-Inc-Company-History.html) – Hoyle listed among Sierra's popular software titles
 [^ref-4]: [GameSpot - Hoyle Poker Review](https://www.gamespot.com/reviews/hoyle-poker-review/1900-2537745/) – Walter Morbeck, 8/10; characters, variants, bankroll, Wolpin rulebook. Original posting (06/04/97, all subscores 8) in a [2003 Wayback capture](https://web.archive.org/web/20031207020148/http://www.gamespot.com:80/pc/puzzle/hoylepoker/review.html)
 [^ref-5]: [MyAbandonware - Hoyle Poker](https://www.myabandonware.com/game/hoyle-poker-dk4) – GamesDomain review (reproduced), requirements, download sizes, user comments
-[^ref-15]: [GameSpot - Sierra Plans for the Future](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) – Sierra Attractions brand built around the Hoyle license (content describes the 1998 lineup; dated 2000 on import)
+[^ref-15]: [GameSpot - Sierra Plans for the Future](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) – Sierra Attractions brand built around the Hoyle license; Sierra Studios slate of Half-Life (summer), Mask of Eternity (fall) and Babylon 5 Space Combat (early 1999)
 [^ref-20]: [MobyGames - Hoyle Poker Series (2005)](https://www.mobygames.com/game/56707/hoyle-poker-series/) – "elements of the gameplay can be traced back to Sierra's 'Hoyle Poker' (1997)"
 [^ref-21]: [The Sierra Chest - Hoyle Poker: Packaging & content](https://sierrachest.com/index.php?a=games&id=523&title=hoyle-poker-1997&fld=box&pid=2) – First release 1997-03-01; 1998 and 1999 Classic Poker re-releases
 [^ref-22]: [Computer Gaming World #158 (September 1997)](https://archive.org/details/Computer_Gaming_World_Issue_158) – Charles Ardai, "Ante Matter" review ($24.95, Internet 1–7 players, two dozen variants, APPEAL/PROS/CONS) and Hoyle Poker tips (opponent roster and tells)
