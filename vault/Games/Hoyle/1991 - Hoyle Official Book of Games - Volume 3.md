@@ -10,7 +10,7 @@ series: Hoyle Official Book of Games
 engine: SCI1
 protagonist: Player-selected avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-11'
 composer: [Robert Atesalp]
 description: Hoyle Official Book of Games Volume 3, subtitled "Great Board Games,"
   is Sierra On-Line's 1991 collection of six board and dice games (Checkers, Backgammon,
@@ -19,7 +19,7 @@ tags: [1990s, hoyle-official-book-of-games, sci, sierra]
 ---
 # Hoyle Official Book of Games Volume 3
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -81,7 +81,7 @@ Alfred C. Giovetti reviewed the game for *Compute!* in August 1992 and was large
 
 The Amiga port was reviewed in *Amazing Computing* (September 1992) by Jeff James, who liked the animated-frog Checkers but found that "in the area of graphics, Hoyle3 is a little disappointing": "Converted from the 256-color MS-DOS version, Hoyle3 suffers somewhat from grainy game screens and a muddy color palette." He reported that the game needs 1MB of RAM and Kickstart 1.2 or later, ships on two unprotected disks, and ran at "slow and slower" speeds even on an A3000; a Sierra spokesman told him a patch disk fixes most of the speed problems[^ref-47]. *Computer Gaming World* #96 (July 1992) listed the Amiga version among its "Conversions Received"[^ref-50].
 
-The German magazine *PC Joker* (February 1992) scored the DOS version 55%. It praised the graphics and the animated opponent portraits but found the computer's playing strength "leider nicht weltbewegend" ("unfortunately not earth-shattering")[^ref-34]. *Alle PC Spiele* (1993) similarly summed up the games as having good graphics but weak playing strength[^ref-34].
+The German magazine *PC Joker* (February 1992) scored the DOS version 55%. It praised the graphics and the animated opponent portraits but found the computer's playing strength "leider nicht weltbewegend" ("unfortunately not earth-shattering")[^ref-34]. MobyGames also lists an unscored *Alle PC Spiele* (1993) review[^ref-34].
 
 Sierra's own InterAction magazine (Summer 1992) reported that Sierra "wound up with five nominations" at the Software Publishers Association awards for several titles, including *The Official Hoyle Book of Games Vol. 3*. The magazine does not say which category, so this is a nomination only[^ref-44].
 
@@ -91,7 +91,7 @@ Home of the Underdogs called the collection "a mixed bag." It judged that Snakes
 
 **Aggregate Scores:**
 - **MobyGames (critics):** 55% (1 rating)[^ref-34]
-- **MobyGames (players):** 4.0/5 (11 ratings)[^ref-34]
+- **MobyGames (players):** 3.7/5 (12 ratings)[^ref-34]
 
 ## Development
 
@@ -258,7 +258,7 @@ Volume 3 has had little critical attention, but contemporary and later reviewers
 [^ref-31]: [MobyGames – Hoyle: Official Book of Games - Volume 3](https://www.mobygames.com/game/2124/hoyle-official-book-of-games-volume-3/) – overview, platforms, specs (media, input, minimum CPU), DOS patch listing
 [^ref-32]: [MobyGames – Hoyle 3 DOS credits](https://www.mobygames.com/game/2124/hoyle-official-book-of-games-volume-3/credits/dos/) – game designers, lead programmer, composer, producer
 [^ref-33]: [MobyGames – Hoyle 3 releases](https://www.mobygames.com/game/2124/hoyle-official-book-of-games-volume-3/releases/) – DOS 1991, Amiga 1992, 1995 value-priced release
-[^ref-34]: [MobyGames – Hoyle 3 reviews](https://www.mobygames.com/game/2124/hoyle-official-book-of-games-volume-3/reviews/) – PC Joker (Feb 1992) 55%, Alle PC Spiele (1993) citation, player rating 4.0/5
+[^ref-34]: [MobyGames – Hoyle 3 reviews](https://www.mobygames.com/game/2124/hoyle-official-book-of-games-volume-3/reviews/) – PC Joker (Feb 1992) 55%, Alle PC Spiele (1993, unscored), player rating 3.7/5
 [^ref-35]: [ScummVM – SCI detection_tables.h](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/detection_tables.h) – hoyle3 entries: floppy label "1.0, 11.2.91", interpreter 1.000.510, Hoyle Classic Board Games note
 [^ref-36]: [ScummVM – Compatibility list](https://www.scummvm.org/compatibility/) – sci:hoyle3 rated "Excellent"
 [^ref-37]: [Internet Archive – Hoyle Official Book of Games: Volume 3 Demo](https://archive.org/details/HoyleOfficialBookofGamesVolume3_1020) – demo of the six board games
