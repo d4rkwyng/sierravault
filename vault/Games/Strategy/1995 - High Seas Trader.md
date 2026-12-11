@@ -10,27 +10,27 @@ series: Standalone
 engine: null
 protagonist: Ship Captain (player-named)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: High Seas Trader is a naval strategy and trading simulation game that
   puts players in the role of a young impoverished nobleman who must take to the high seas to regain fame and fortune.
 tags: [1990s, sierra, standalone, strategy]
 ---
 # High Seas Trader
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
 High Seas Trader is a naval strategy and trading simulation game that puts players in the role of a young impoverished nobleman who must take to the high seas in order to regain fame and fortune[^ref-1]. Set in the age of merchant sail, it asks players to rise through the ranks of the merchants' guild by increasing their rating in four categories: daring, honor, loyalty, and nobility[^ref-39]. Players begin as a Peddler and advance through Journeyman, Tradesman, Merchant and Master Merchant to Viscount[^ref-39][^ref-29].
 
-The summary text on Metacritic describes a "unique first-person, you are there 3-D perspective" that puts the player at the helm, with "no more little ships on flat maps"[^ref-4]. Its wording suggests publisher blurb, but the page does not say who wrote it. *Computer Gaming World* previewed it as "Impressions Software's first foray into first-person perspective games"[^ref-30]. The game was developed and published by Impressions in 1995 for DOS and Amiga[^ref-8], as a follow-up to the company's earlier Merchant Colony[^ref-8]. Sierra On-Line acquired Impressions later in 1995 and then sold the game through its own catalog[^ref-34][^ref-35].
+The summary text on Metacritic describes a "unique first-person, you are there 3-D perspective" that puts the player at the helm, with "no more little ships on flat maps"[^ref-4]. *Computer Gaming World* previewed it as "Impressions Software's first foray into first-person perspective games"[^ref-30]. The game was developed and published by Impressions in 1995 for DOS and Amiga[^ref-8], as a follow-up to the company's earlier Merchant Colony[^ref-8]. Sierra On-Line acquired Impressions later in 1995 and then sold the game through its own catalog[^ref-34][^ref-35].
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-6]
 > **Designer:** [[David Lester]], Chris Foster[^ref-7][^ref-29]
 > **Publisher:** Impressions Software (later distributed by Sierra On-Line)[^ref-29][^ref-33][^ref-35]
 > **Platforms:** DOS, Amiga[^ref-8][^ref-6]
-> **Release Year:** 1995
+> **Release Year:** 1995[^ref-8]
 > **Series:** Standalone
 > **Protagonist:** Ship Captain (player-named)
 > **Sierra Lineage:** Sierra Label (Impressions)
@@ -82,7 +82,7 @@ Johnny L. Wilson of *Computer Gaming World* wrote that he "wanted to like this g
 
 ### Modern Assessment
 
-Modern opinions are mixed. MyAbandonware users rate the game 4.48/5 (46 votes, as of December 2026), and its reviewer HOTUD praised the "reasonable economic model" but felt the game "tacked on fancy graphics and a first person perspective sailing segment, to a big spreadsheet program"[^ref-3]. OldGames.sk lists a 70% "OldGames score"[^ref-13], and MobyGames lists a critic average of 63% from 18 ratings (as of a February 2026 snapshot)[^ref-8]. Squakenet called the trading "extremely well implemented" but found "combat and sailing are awkward and dull"[^ref-18].
+Modern opinions are mixed. MyAbandonware users rate the game 4.48/5 (46 votes), and its reviewer HOTUD praised the "reasonable economic model" but felt the game "tacked on fancy graphics and a first person perspective sailing segment, to a big spreadsheet program"[^ref-3]. OldGames.sk lists a 70% "OldGames score"[^ref-13], and MobyGames lists a critic average of 64% from 20 ratings[^ref-8]. Squakenet called the trading "extremely well implemented" but found "combat and sailing are awkward and dull"[^ref-18].
 
 One GOG wishlist commenter wrote: "I learned so much about the spice trades, world geography, geopolitics, and just general life for people on the high seas"[^ref-5]. Another wrote: "A true classic that has aged better on nostalgia than in playability"[^ref-5]. A Lemon Amiga commenter (fyl2049, 2025) wrote that it was "clearly inspired by the classic Pirates game" but rated it 3/10[^ref-20].
 
@@ -154,7 +154,7 @@ After the acquisition, Sierra sold the CD-ROM version for $24.95 in its Holiday 
 [^ref-5]: [GOG Wishlist – High Seas Trader](https://www.gog.com/wishlist/games/high_seas_trader) – User comments
 [^ref-6]: [Wikipedia](https://en.wikipedia.org/wiki/High_Seas_Trader) – Developer, platforms, gameplay summary; Dragon "2 out of 5" scale as reported there
 [^ref-7]: [Abandonware DOS](https://www.abandonwaredos.com/abandonware-game.php?abandonware=High+Seas+Trader&gid=2184) – Designer credits
-[^ref-8]: [MobyGames](https://www.mobygames.com/game/4256/high-seas-trader/) – Publisher, platforms, credits, critic average (63% from 18 ratings; [Wayback snapshot, February 2026](https://web.archive.org/web/20260203134751/https://www.mobygames.com/game/4256/high-seas-trader/)), sound engine
+[^ref-8]: [MobyGames](https://www.mobygames.com/game/4256/high-seas-trader/) – Publisher, platforms, credits, critic average (64% from 20 ratings; [reviews page](https://www.mobygames.com/game/4256/high-seas-trader/reviews/)), sound engine
 [^ref-9]: [PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/High_Seas_Trader) – Resolution, minimum requirements, sound workaround
 [^ref-10]: [Abby Mullen](https://abbymullen.org/high-seas-trader-games-and-maritime-history/) – Nationality options, starting year, what the game teaches
 [^ref-11]: [Cheatbook](https://www.cheatbook.de/wfiles/highseastrader.htm) – Primary game objective
@@ -182,7 +182,7 @@ After the acquisition, Sierra sold the CD-ROM version for $24.95 in its Holiday 
 [^ref-38]: [Dragon #221 (September 1995), pp. 115–118](https://archive.org/details/dragon-magazine/Dragon%20Magazine%20%23221%5Bocr%5D/page/n116) – "Eye of the Monitor" (Jay & Dee); review by John Brunkhart, Overall Rating shows two stars on p. 118 and the "Ratings at a glance" table on p. 115 shows 2; the scan does not print the scale maximum (Wikipedia gives it as out of 5)
 [^ref-39]: [High Seas Trader Game Manual (Impressions, 1995)](https://archive.org/details/high-seas-trader-manual) – pp. 6, 9, 12, 15, 22: setting, ranks, nationality, crew, rations
 [^ref-40]: [High Seas Trader Technical Supplement and Tutorial (Impressions, 1995), p. 5](https://archive.org/details/extras_msdos_High_Seas_Trader_1995) – Installation sizes (p. 5); keyboard commands
-[^ref-41]: [MobyGames - Impressions Games (company 102), Wayback snapshot October 2026](https://web.archive.org/web/20261004061547/https://www.mobygames.com/company/102/impressions-games/) – "founded in 1989 by David Lester"; "With a stable of partners and freelancers, including Edward Grabowski and Simon Bradbury"
+[^ref-41]: [MobyGames - Impressions Games (company 102), Wayback copy](https://web.archive.org/web/20261004061547/https://www.mobygames.com/company/102/impressions-games/) – "founded in 1989 by David Lester"; "With a stable of partners and freelancers, including Edward Grabowski and Simon Bradbury"
 [^ref-42]: [Computer Gaming World #130 (May 1995), p. 156](https://archive.org/details/Computer_Gaming_World_Issue_130/page/n157) – "The Editors Speak" box for High Seas Trader: two full stars, one half star, two empty (2½ of 5)
 [^ref-43]: [Lemon Amiga – High Seas Trader](https://www.lemonamiga.com/games/details.php?id=1573) – Amiga credits (conversion, manager, coder, graphics, musicians, documentation); hardware AGA, 4 disks
 [^ref-44]: [High Seas Trader 1.02 (CD-version) Patch (Internet Archive)](https://archive.org/details/HSTCD102_ZIP) – item title and date 1995; archive contains HST.EXE only
