@@ -10,7 +10,7 @@ series: Counter-Strike
 engine: GoldSrc
 protagonist: Player-controlled Terrorist or Counter-Terrorist operatives
 sierra_lineage: Sierra Published
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: 'Half-Life: Counter-Strike is a 2000 tactical first-person shooter developed
   by Valve Corporation and published by Sierra Studios, which began life as a free
   Half-Life modification created by Minh Le and Jess Cliffe.'
@@ -18,7 +18,7 @@ tags: [2000s, counter-strike, shooter, sierra]
 ---
 # Half-Life: Counter-Strike
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -93,12 +93,12 @@ Counter-Strike's legacy has only grown over time, and Computer Gaming World indu
 **Aggregate Scores:**
 - **Metacritic (PC):** 88/100 (11 reviews)[^ref-60]
 - **Metacritic (Xbox):** 74/100[^ref-21]
-- **MobyGames Critics:** 89%[^ref-2]
+- **MobyGames Critics:** 88%[^ref-25]
 - **MobyGames Player Average:** 3.4/5[^ref-25]
 - **IMDb:** 8.5/10 (4,100+ ratings)[^ref-26]
 - **GameSpot:** 8.4/10[^ref-60]
 - **IGN:** 8.9/10[^ref-20]
-- **My Abandonware:** 4.25/5 (67 votes, as of December 2026)[^ref-27]
+- **My Abandonware:** 4.3/5 (67 votes)[^ref-27]
 
 ## Development
 
@@ -178,7 +178,7 @@ The Escape scenario mode, which appeared in early beta versions, was eventually 
 | 1.5 | June 12, 2002 | PC | Last update before the move to Steam[^ref-1] |
 | 1.6 | September 12, 2003 | PC | Released via Steam, VGUI2 interface[^ref-1] |
 | Xbox | November 18, 2003 | Xbox | Console port by Ritual Entertainment and Turtle Rock Studios[^ref-36][^ref-1] |
-| Mac/Linux | January 25, 2013 (PCGamingWiki); February 14, 2013 (Steam update) | Mac/Linux | Native ports via Steam; sources disagree on the date[^ref-7][^ref-68] |
+| Mac/Linux | January 25, 2013 (PCGamingWiki); February 14, 2013 (Wikipedia) | Mac/Linux | Native ports via Steam; sources disagree on the date[^ref-7][^ref-1][^ref-68] |
 | 25th Anniversary update | November 22, 2023 | PC (Steam) | Counter-Strike updated to support many of the features from the Half-Life 25th Anniversary update[^ref-70] |
 
 **Retail Patch Dates:**[^ref-37]
@@ -209,7 +209,7 @@ German magazine GameStar reported that between 100,000 and 200,000 people were p
 
 ### Sales and Commercial Impact
 
-Wikipedia, citing a 2005 University of Tampere study of modding, describes Counter-Strike as the first fan-made video game to be released commercially.[^ref-1] Computer Gaming World's July 2001 issue reported 250,000 retail copies sold since the November 2000 release.[^ref-65] Wikipedia gives global retail sales of 1.3 million by October 2002, reaching 1.5 million units and $40 million in revenue by February 2003.[^ref-1] Computer Gaming World's December 2003 issue reported that the game had "sold more than 1.5 million copies in boxed form, even though you can download the same thing for free."[^ref-61] Valve's own lifetime retail estimates, reported by Gamasutra in December 2008, put Counter-Strike at 4.2 million units, with Condition Zero at 2.9 million and Counter-Strike: Source at 2.1 million.[^ref-66] GameStar reported that Counter-Strike and Counter-Strike: Source together had sold around 9 million copies at retail by the end of 2008;[^ref-11] that figure matches Valve's numbers only if Condition Zero is included (4.2 + 2.9 + 2.1 = 9.2 million), which is our inference, not GameStar's statement.[^ref-66] Gearbox Software's page for the game describes it as "the number one played online action game built as an add-on for Half-Life."[^ref-42]
+Wikipedia, citing a 2005 University of Tampere study of modding, describes Counter-Strike as the first fan-made video game to be released commercially.[^ref-1] Computer Gaming World's July 2001 issue reported 250,000 retail copies sold since the November 2000 release.[^ref-65] Wikipedia gives global retail sales of 1.3 million by October 2002, reaching 1.5 million units and $40 million in revenue by February 2003.[^ref-1] Computer Gaming World's December 2003 issue reported that the game had "sold more than 1.5 million copies in boxed form, even though you can download the same thing for free."[^ref-61] Valve's own lifetime retail estimates, reported by Gamasutra in December 2008, put Counter-Strike at 4.2 million units, with Condition Zero at 2.9 million and Counter-Strike: Source at 2.1 million.[^ref-66] GameStar reported that Counter-Strike and Counter-Strike: Source together had sold around 9 million copies at retail by the end of 2008;[^ref-11] Valve's own late-2008 figures were 4.2 million for Counter-Strike, 2.9 million for Condition Zero and 2.1 million for Counter-Strike: Source.[^ref-66] Gearbox Software's page for the game describes it as "the number one played online action game built as an add-on for Half-Life."[^ref-42]
 
 Counter-Strike also became a cornerstone of early e-sports. GameStar reported that the best Counter-Strike team at the World Cyber Games in Cologne received $50,000.[^ref-11] A 2006 New York Times Magazine piece noted the emergence of "fantasy" leagues, like those attached to baseball or football, "built around computer-game competitions," with Counter-Strike as its example of a game with a sport-like contest.[^ref-9]
 
@@ -298,7 +298,7 @@ Community efforts have preserved online play functionality. The Insignia project
 [^ref-24]: [Rambusch, Jakobsson & Pargman – "Exploring E-sports: A Case Study of Gameplay in Counter-strike," DiGRA 2007](https://dl.digra.org/index.php/dl/article/download/293/293) – Situated Play, Proceedings of DiGRA 2007; 280,000 simultaneous players, e-sport study
 [^ref-25]: [MobyGames – User Reviews](https://www.mobygames.com/game/2726/half-life-counter-strike/reviews/) – player perspectives, ratings
 [^ref-26]: [IMDb – Half-Life: Counter-Strike](https://www.imdb.com/title/tt0275393/) – voice cast, user ratings
-[^ref-27]: My Abandonware – Half-Life: Counter-Strike *(download link removed: the game is sold commercially)* – user ratings, preservation status
+[^ref-27]: My Abandonware – Half-Life: Counter-Strike – user ratings, preservation status
 [^ref-28]: [Gamasutra – Interview with Minh Le (Archived)](https://web.archive.org/web/20190423220435/https://www.gamasutra.com/view/feature/131481/interview_with_minh_le.php) – development timeline, creator quotes
 [^ref-29]: [CS Nation Year One (Archived)](https://web.archive.org/web/20000815235300/http://csnation.counter-strike.net/features/csy1/) – Beta 1 details, early development
 [^ref-30]: [Counter-Strike.net Retrospective (Archived)](https://web.archive.org/web/20010603073148/http://www.counter-strike.net/retro.html) – naming process, early beta history, Yogurt Cannon and human-shield rumours
@@ -326,6 +326,6 @@ Community efforts have preserved online play functionality. The Insignia project
 [^ref-65]: [Computer Gaming World #204 (July 2001), "Army of One"](https://archive.org/details/Computer_Gaming_World_Issue_204) – "250,000 Number of retail versions of Counter-Strike sold since it was released in November 2000"
 [^ref-66]: [Gamasutra – Analysis: Valve's Lifetime Retail Sales For Half-Life, Counter-Strike Franchises (Archived)](https://web.archive.org/web/2010/http://www.gamasutra.com/php-bin/news_index.php?story=21319) – December 3, 2008; Valve's retail estimates: Counter-Strike 4.2 million, Condition Zero 2.9 million, Source 2.1 million
 [^ref-67]: [CS-Nation – Steam Update, February 26, 2002 (Archived)](https://web.archive.org/web/20020605065615/http://csnation.counter-strike.net/comments.php?id=4065) – "The first phase of Anti-Cheating is now implemented and integrated into CS 1.4" (beta-tester email from Valve)
-[^ref-68]: [Steam News – Counter-Strike 1.6 update released, February 14, 2013](https://store.steampowered.com/news/app/10/view/2904214312357638787) – Valve: "Converted Counter-Strike 1.6 to the new SteamPipe content system" and "Added support for Mac OS X and Linux operating systems"
+[^ref-68]: [Steam News – Counter-Strike 1.6 update (SteamPipe, Mac and Linux)](https://store.steampowered.com/news/app/10/view/2904214312357638787) – Valve: "Converted Counter-Strike 1.6 to the new SteamPipe content system" and "Added support for Mac OS X and Linux operating systems"
 [^ref-69]: [Steam Store – Counter-Strike](https://store.steampowered.com/app/10/) – current store listing: developer and publisher Valve, release date Nov 1, 2000
 [^ref-70]: [Steam News – November 22, 2023 Update](https://store.steampowered.com/news/app/10/view/3889483182499845804) – Valve: "Counter-Strike has been updated to support many of the features from the Half-Life 25th Anniversary update."

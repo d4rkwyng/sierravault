@@ -846,7 +846,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - Half-Life - Opposing Force|Half-Life: Opposing Force]] — Last Updated: 2026-11-12
 - **1999** — [[1999 - Team Fortress Classic|Team Fortress Classic]] — Last Updated: 2026-12-11
 - **2000** — [[2000 - Gunman Chronicles|Gunman Chronicles]] — Last Updated: 2026-11-12
-- **2000** — [[2000 - Counter-Strike|Half-Life: Counter-Strike]] — Last Updated: 2026-12-01
+- **2000** — [[2000 - Counter-Strike|Half-Life: Counter-Strike]] — Last Updated: 2026-12-11
 - **2000** — [[2000 - Ricochet|Ricochet]] — Last Updated: 2026-11-19
 - **2001** — [[2001 - Deathmatch Classic|Deathmatch Classic]] — Last Updated: 2026-11-19
 - **2001** — [[2001 - Half-Life - Blue Shift|Half-Life: Blue Shift]] — Last Updated: 2026-12-01
