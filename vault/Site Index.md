@@ -717,7 +717,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 ## Sierra Sports
 
 - **1998** — [[1997 - Driver's Education '98|Driver's Education '98]] — Last Updated: 2026-11-12
-- **1998** — [[1998 - Grand Prix Legends|Grand Prix Legends]] — Last Updated: 2026-12-01
+- **1998** — [[1998 - Grand Prix Legends|Grand Prix Legends]] — Last Updated: 2026-12-11
 - **1998** — [[1998 - Sierra Sports - Bass Fishing|Sierra Sports Bass Fishing]] — Last Updated: 2026-11-01
 - **1998** — [[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports Skiing 1999 Edition]] — Last Updated: 2026-11-12
 - **1999** — [[1999 - Professional Bull Rider|Professional Bull Rider]] — Last Updated: 2026-11-12
