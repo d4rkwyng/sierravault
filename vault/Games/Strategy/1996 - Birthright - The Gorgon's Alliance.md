@@ -10,14 +10,14 @@ series: Birthright
 engine: Nova engine
 protagonist: Regent of Anuire (choice of 34 regents)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-11'
 description: 'Birthright: The Gorgon''s Alliance is a 1997 Sierra strategy game based on TSR''s
   Birthright setting, combining turn-based realm management, real-time battles and first-person adventures.'
 tags: [1990s, birthright, rpg, sierra, strategy]
 ---
 # Birthright: The Gorgon's Alliance
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 11, 2026</small>
 
 ## Overview
 
@@ -40,7 +40,7 @@ Computer Games Strategy Plus described the game as "effectively three products i
 
 The game's synopsis, as reproduced by Collection Chamber, opens: "The morning sun rose like flames of a funeral pyre, but its light brought no warmth to the ashen faces and icy spirits of Anuire's battle-weary army"[^ref-1]. The empire of Anuire has fractured into competing kingdoms, and the Gorgon builds his power through bloodtheft, killing the kings of Anuire and consuming their divinely granted bloodlines[^ref-1][^ref-24].
 
-In the Birthright setting, the gods have died and passed their powers to their descendants through their bloodlines[^ref-20]. The tabletop setting won the Origins Award for Best Roleplaying Supplement of 1995, presented in 1996[^ref-83]; PC Gamer's review says the game "won the 1996 Origins award for best fantasy game"[^ref-33], and the box copy advertises it as a winner of the 1996 Origins Award[^ref-1]. The Academy of Adventure Gaming Arts and Design's winners lists name other computer games in those years, among them MechWarrior II (presented at Origins 1996)[^ref-89], Master of Orion II (Best Fantasy or Science Fiction Computer Game of 1996)[^ref-90] and Final Fantasy VII (Best Roleplaying Computer Game of 1997)[^ref-91]. Sierra's promotional copy put the player in the role of a king "descended from the bloodlines of heroes and gods," whose blood may grant "significant powers or magical abilities" that develop with experience[^ref-77].
+In the Birthright setting, the gods have died and passed their powers to their descendants through their bloodlines[^ref-20]. The tabletop setting won the Origins Award for Best Roleplaying Supplement of 1995, presented in 1996[^ref-83][^ref-89]; PC Gamer's review noted that "the original paper and pencil game won the 1996 Origins award for best fantasy game"[^ref-33], and the box copy calls the computer game "Based on TSR's BIRTHRIGHT game, Winner of the 1996 Origins Award"[^ref-1]. The Academy of Adventure Gaming Arts and Design's winners lists for 1996 and 1997 give the computer-game awards to other titles[^ref-90][^ref-91]. Sierra's promotional copy put the player in the role of a king "descended from the bloodlines of heroes and gods," whose blood may grant "significant powers or magical abilities" that develop with experience[^ref-77].
 
 ## Gameplay
 
@@ -79,12 +79,12 @@ GameSpot's review said that "at times, Birthright looks like Cacadius Maximus du
 
 ### Modern Assessment
 
-Some later players have been kinder. A 2023 post on Reddit's r/patientgamers suggested readers "imagine Pathfinder: Kingmaker releasing in 1997"[^ref-40], and Collection Chamber called it "essentially three games in one"[^ref-1]. MyAbandonware shows a 4.49/5 rating from 44 votes as of November 2026[^ref-41].
+Some later players have been kinder. A 2023 post on Reddit's r/patientgamers suggested readers "imagine Pathfinder: Kingmaker releasing in 1997"[^ref-40], and Collection Chamber called it "essentially three games in one"[^ref-1]. MyAbandonware shows a 4.5/5 rating from 45 votes[^ref-41].
 
 **Aggregate Scores:**
-- MobyGames critics' average: 66% (25 ratings), as of November 2026[^ref-87]
-- MobyGames players' average: 3.4 out of 5 (19 ratings), as of November 2026[^ref-87]
-- MyAbandonware players' average: 4.49/5 (44 votes), as of November 2026[^ref-41]
+- MobyGames critics' average: 67% (26 ratings)[^ref-87]
+- MobyGames players' average: 3.4 out of 5 (19 ratings)[^ref-87]
+- MyAbandonware players' average: 4.5/5 (45 votes)[^ref-41]
 
 Technical issues persist on modern systems. A 2018 user report said "the game will randomly crash with a 'the memory could not be read from' error during adventures," and because the game cannot be saved during adventures, a crash can cost a lot of progress[^ref-42]. GameSpy's 2004 retrospective was harsh, calling the game "utterly without merit" and saying "players justifiably ignored Birthright: Gorgon's Alliance, which eventually sunk into well-deserved obscurity"[^ref-20].
 
@@ -135,7 +135,7 @@ The Sierra Help Pages say the game was designed for DirectX 2.0 and does not wor
 
 Despite its mixed reception, Birthright: The Gorgon's Alliance has kept a following among retrogamers[^ref-82]. In spring 1998 Sierra offered it as one of "three complete downloadable games" at www.sierra.com/free, alongside Red Baron and Betrayal at Krondor[^ref-81]. According to Kiran Welle, the game's source code was among the Sierra backup disks Al Lowe sold in 2018, and it appeared on the Internet Archive a year later[^ref-65]. Community projects such as the Birthright Preservation Patch work to fix bugs and improve the Windows version[^ref-66].
 
-The game's GOG wishlist entry had 2,102 votes and 278 comments as of November 2026[^ref-86], and one 2023 comment reads "No game scratches this itch, would love to get it on GoG"[^ref-86][^ref-64]. Modern guides cover running the game on Windows 10 and 11, including multiplayer over a LAN[^ref-65].
+The game's GOG wishlist entry had 2,102 votes and 278 comments[^ref-86], and one 2023 comment reads "No game scratches this itch, would love to get it on GoG"[^ref-86][^ref-64]. Modern guides cover running the game on Windows 10 and 11, including multiplayer over a LAN[^ref-65].
 
 ### Collections
 
@@ -144,7 +144,7 @@ MobyGames lists the game as included in three compilations: Dragon Stories (2000
 ## Downloads
 
 **Purchase / Digital Stores**
-- Currently not sold on any digital storefront as of December 2026[^ref-65]
+- Not sold on any digital storefront[^ref-65]
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/birthright-the-gorgon-s-alliance) - Community Dreamlist[^ref-64]
 
 **Download / Preservation**
