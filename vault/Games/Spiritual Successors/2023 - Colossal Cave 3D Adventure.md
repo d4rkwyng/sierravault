@@ -28,7 +28,7 @@ tags: [2020s, adventure, roberta-williams, sierra, standalone]
 
 Colossal Cave 3D Adventure (sold as *Colossal Cave*) is a 3D and VR reimagining of the seminal text adventure created by Will Crowther in 1976 and expanded by Don Woods in 1977[^ref-6]. Developed by Cygnus Entertainment, the company founded by Sierra On-Line founders [[Ken Williams]] and [[Roberta Williams]], with Roberta as creative director[^ref-15] and Ken as lead engineer (MobyGames credits him under "Lead Engineers")[^ref-23], the game marked their first new game in some 25 years[^ref-2][^ref-19]. The project transforms the original text-based cave exploration experience into a first-person point-and-click adventure that Ken Williams described as "intended for the whole family"[^ref-3].
 
-The game challenges players to explore a vast underground cave, collecting treasures while solving puzzles and avoiding hazards including hostile dwarves and a wandering pirate[^ref-5][^ref-9]. Don Woods's 1977 version of the original, on which the remake is based, had fifteen treasures and 140 map locations[^ref-4]. As in the original, players aim for a perfect score of 350 points[^ref-2][^ref-9]. The original's famous codewords "Xyzzy" and "Plugh" are part of the game[^ref-5]; in the text original, "Xyzzy" teleports the player between the building and the Debris Room[^ref-4].
+The game challenges players to explore a vast underground cave, collecting treasures while solving puzzles and avoiding hazards including hostile dwarves and a wandering pirate[^ref-5][^ref-9]. Don Woods's 1977 version of the original, on which the remake is based, had fifteen treasures[^ref-2] and 140 map locations[^ref-4]. As in the original, players aim for a perfect score of 350 points[^ref-2][^ref-9]. The original's famous codewords "Xyzzy" and "Plugh" are part of the game[^ref-5]; in the text original, "Xyzzy" teleports the player between the building and the Debris Room[^ref-4].
 
 Colossal Cave was released on January 19, 2023 for PC, Mac, Linux, Steam Deck, PlayStation 5, Nintendo Switch and Meta Quest 2, with further console and VR versions following later in 2023[^ref-6]. The original Colossal Cave Adventure established conventions that became standard in the adventure game genre and inspired Roberta Williams to create Mystery House in 1980, the game that launched Sierra On-Line[^ref-7][^ref-15].
 
@@ -96,7 +96,7 @@ More critical assessments came from Metro GameCentral (40/100), calling it "a mi
 
 ### Modern Assessment
 
-User reception has been considerably more positive than critical reviews. Steam rates the game "Very Positive", with 90% of 87 user reviews positive as of October 2026[^ref-13]. The Meta Quest store shows a user rating of 3.8/5 from 86 ratings[^ref-14]. Game industry figures have expressed enthusiasm, with George Broussard, co-creator of Duke Nukem, stating "Exploring Colossal Cave in first person was fun! It's fast, immersive, and just a joy to explore"[^ref-5].
+User reception has been considerably more positive than critical reviews. Steam rates the game "Very Positive", with 90% of 87 user reviews positive[^ref-13]. The Meta Quest store shows a user rating of 3.8/5 from 86 ratings[^ref-14]. Game industry figures have expressed enthusiasm, with George Broussard, co-creator of Duke Nukem, stating "Exploring Colossal Cave in first person was fun! It's fast, immersive, and just a joy to explore"[^ref-5].
 
 Mega Visions summarized the divide in a review rating the game as "GOOD," explaining: "Essentially, your enjoyment of Colossal Cave completely depends on your connection to the original 1976 text adventure. For fans of the original game, Roberta Williams' redesign will feel like a welcome update that provides visuals without tampering with core gameplay functions"[^ref-9]. Eurogamer's Robert Purchese offered a thoughtful perspective on launch day: "I also find it fascinating, because which other game today will trap you in a maze and offer no explanation of what you have to do to get out? ... once you settle into that rhythm, there is a nostalgic pleasure in it"[^ref-11].
 
@@ -168,7 +168,7 @@ No cut content has been documented. Ken Williams wrote that the team released th
 | SteamVR | June 20, 2023 | PC VR | SteamVR release[^ref-6]; MobyGames dates the separate Colossal Cave VR edition June 21, 2023[^ref-21] |
 | Xbox | July 25, 2023 | Xbox One, Xbox Series X/S | Xbox platform release[^ref-6] |
 | September 2023 wave | September 20, 2023 | PS4, PlayStation VR2, Pico VR, iOS, SideQuest VR | Released alongside the Boxed Collector's Edition[^ref-6] |
-| Meta Quest 3, 3S, Pro | Listed as of November 11, 2026 | Meta Quest | The Meta Quest store lists Quest 3, Quest 3S, Quest 2 and Quest Pro as supported devices[^ref-14] |
+| Meta Quest 3 | July 8, 2024 | Meta Quest | Version reimagined for Meta Quest 3 by Roberta Williams, $12.99[^ref-29]; the Meta Quest store lists Quest 3, Quest 3S, Quest 2 and Quest Pro as supported devices[^ref-14] |
 | iOS App Store | September 19, 2023 (first build) | iPhone, iPad | Free download with an in-app "Full Version" purchase of $9.99; version history lists build 1.2.23004 on 09/19/2023, and "Casual Mode, enhanced graphics, bug fixes, additional animations" added in builds dated September 2024[^ref-25] |
 | Android | June 7, 2024 | Android | Cygnus Entertainment press release of June 10, 2024: release date June 7, 2024, launch price $4.99, Android 13 or newer, redesign for Android by Roberta Williams[^ref-27] |
 | Colossal Cave 3D Remastered | October 4, 2024 | macOS (Mac App Store) | Separate Mac App Store listing from Cygnus Entertainment; version history lists 2.0.7 on 10/04/2024 and 2.0.12 as the current version (March 27, 2026)[^ref-26] |
@@ -249,7 +249,7 @@ This fidelity to the source material was intentional. In 2022, Ars Technica repo
 - [Official Website](https://www.colossalcave3d.com/)
 
 **Manuals & Extras**
-- [Official Press Kit (archived December 2024)](https://web.archive.org/web/20241218130847/https://colossalcave3d.com/press/)
+- [Official Press Kit (archived)](https://web.archive.org/web/20241218130847/https://colossalcave3d.com/press/)
 
 ## See Also
 
@@ -272,12 +272,12 @@ This fidelity to the source material was intentional. In 2022, Ars Technica repo
 
 ## References
 
-[^ref-1]: [Colossal Cave 3D – Official News Archive (Wayback Machine, January 2024)](https://web.archive.org/web/20240109064404/https://www.colossalcave3d.com/news/) – index of reposted press coverage, including the Marcus Mera interview excerpt (its "January 30, 2023" entry is a repost date, not a Quest 2 release date)
-[^ref-2]: [Adventure Gamers – Colossal Cave review (Wayback Machine, February 2023)](https://web.archive.org/web/20230204054849/https://adventuregamers.com/articles/view/colossal-cave) – Sarah Kipling, January 24, 2023; pre-sale archived copy (the live site was sold in 2025 and is now a casino affiliate); review score, gameplay analysis, scoring
+[^ref-1]: [Colossal Cave 3D – Official News Archive (Wayback Machine)](https://web.archive.org/web/20240109064404/https://www.colossalcave3d.com/news/) – index of reposted press coverage, including the Marcus Mera interview excerpt (its "January 30, 2023" entry is a repost date, not a Quest 2 release date)
+[^ref-2]: [Adventure Gamers – Colossal Cave review (Wayback Machine)](https://web.archive.org/web/20230204054849/https://adventuregamers.com/articles/view/colossal-cave) – Sarah Kipling, January 24, 2023; archived copy; review score, gameplay analysis, scoring
 [^ref-3]: [80 Level – Sierra Founders Remaking Colossal Cave](https://80.lv/articles/sierra-founders-are-remaking-colossal-cave-adventure-for-pc-and-vr) – development origins, Unity engine, Ken Williams quotes
 [^ref-4]: [Wikipedia – Colossal Cave Adventure](https://en.wikipedia.org/wiki/Colossal_Cave_Adventure) – original game history, technical specifications, cultural impact
-[^ref-5]: [Colossal Cave 3D – Official Website (Wayback Machine, March 2024)](https://web.archive.org/web/20240302070502/https://colossalcave3d.com/) – user testimonials, characters, language support
-[^ref-6]: [Colossal Cave 3D – Official Press Fact Sheet (Wayback Machine, December 2024)](https://web.archive.org/web/20241218130847/https://colossalcave3d.com/press/) – release dates, platform list, ratings, credits, voice cast
+[^ref-5]: [Colossal Cave 3D – Official Website (Wayback Machine)](https://web.archive.org/web/20240302070502/https://colossalcave3d.com/) – user testimonials, characters, language support
+[^ref-6]: [Colossal Cave 3D – Official Press Fact Sheet (Wayback Machine)](https://web.archive.org/web/20241218130847/https://colossalcave3d.com/press/) – release dates, platform list, ratings, credits, voice cast
 [^ref-7]: [Epic Games Store – Colossal Cave](https://store.epicgames.com/en-US/p/colossal-cave-6f902f) – system requirements, historical background
 [^ref-9]: [Mega Visions – Colossal Cave Review](https://www.megavisions.net/review-colossal-cave-pc-meta-quest-2/) – gameplay analysis, VR issues, review score
 [^ref-10]: [Interactive Fiction Forum – Remake Announcement](https://intfiction.org/t/ken-and-roberta-williams-are-remaking-colossal-cave-adventure/55097) – Ken Williams' announcement statement
@@ -292,10 +292,11 @@ This fidelity to the source material was intentional. In 2022, Ars Technica repo
 [^ref-19]: [Ars Technica – Roberta and Ken Williams open up about their first video game in 25 years](https://arstechnica.com/gaming/2022/04/roberta-and-ken-williams-open-up-about-their-first-video-game-in-25-years/) – Sam Machkovech, April 8, 2022; Williams quotes, team, Marcus Mera
 [^ref-20]: [MobyGames – Colossal Cave (2023)](https://www.mobygames.com/game/198083/) – developer/publisher, release
 [^ref-21]: [MobyGames – Colossal Cave VR (2023)](https://www.mobygames.com/game/214139/) – separate PC VR edition
-[^ref-22]: [Colossal Cave 3D blog – Showtime! (Wayback, June 2022)](https://web.archive.org/web/20220629103356/https://www.colossalcave3d.com/2022/03/06/showtime/) – Ken Williams, March 6, 2022: "We now have 15 people working on the game!"
-[^ref-23]: [MobyGames – Ken Williams credits (Wayback, May 2024)](https://web.archive.org/web/20240505105836/https://www.mobygames.com/person/59/ken-williams/credits/) – Colossal Cave (2023, Windows): "Lead Engineers" and "Executive Producer"
-[^ref-24]: [MobyGames – Roberta Williams credits (Wayback, June 2023)](https://web.archive.org/web/20230618023150/https://www.mobygames.com/person/60/roberta-williams/credits/) – Colossal Cave (Windows, 2023): "Creative Director", "Produced by", "Voice Actor: Greeter Elfs"
+[^ref-22]: [Colossal Cave 3D blog – Showtime! (Wayback)](https://web.archive.org/web/20220629103356/https://www.colossalcave3d.com/2022/03/06/showtime/) – Ken Williams, March 6, 2022: "We now have 15 people working on the game!"
+[^ref-23]: [MobyGames – Ken Williams credits (Wayback)](https://web.archive.org/web/20240505105836/https://www.mobygames.com/person/59/ken-williams/credits/) – Colossal Cave (2023, Windows): "Lead Engineers" and "Executive Producer"
+[^ref-24]: [MobyGames – Roberta Williams credits (Wayback)](https://web.archive.org/web/20230618023150/https://www.mobygames.com/person/60/roberta-williams/credits/) – Colossal Cave (Windows, 2023): "Creative Director", "Produced by", "Voice Actor: Greeter Elfs"
 [^ref-25]: [App Store – Colossal Cave 3D (iPhone/iPad)](https://apps.apple.com/us/app/colossal-cave-3d/id6443992938) – Cygnus Entertainment, LLC; in-app purchase, version history (first build 09/19/2023; Casual Mode, September 2024)
 [^ref-26]: [Mac App Store – Colossal Cave 3D Remastered](https://apps.apple.com/us/app/colossal-cave-3d-remastered/id6651817868?mt=12) – Cygnus Entertainment, LLC; version history (2.0.7 on 10/04/2024; 2.0.12 on March 27)
 [^ref-27]: [PR Newswire – Legends Reborn: Roberta Williams Reimagines the First Adventure Game in Colossal Cave 3D, Out Now for Android](https://prnewswire.com/news-releases/legends-reborn-roberta-williams-reimagines-the-first-adventure-game-in-colossal-cave-3d-out-now-for-android-302167866.html) – Cygnus Entertainment press release, Seattle, June 10, 2024; release date June 7, 2024, launch price $4.99
 [^ref-28]: [App Store – Colossal Cave Retro (Apple Vision Pro)](https://apps.apple.com/us/app/colossal-cave-retro/id6741536628) – Cygnus Entertainment, LLC; version history (1.0 on 02/28/2025)
+[^ref-29]: [PR Newswire – "Game Changer! Designing Legend Roberta Williams Reimagines the First Adventure, Colossal Cave, for Meta Quest 3" (July 8, 2024)](https://www.prnewswire.com/news-releases/game-changer-designing-legend-roberta-williams-reimagines-the-first-adventure-colossal-cave-for-meta-quest-3-302190153.html) – Quest 3 release date and $12.99 price
