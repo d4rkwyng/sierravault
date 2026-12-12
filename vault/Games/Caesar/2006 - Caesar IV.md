@@ -11,7 +11,7 @@ series: Caesar
 engine: Titan 2.0
 protagonist: Roman Provincial Governor (player)
 sierra_lineage: Sierra Published
-last_updated: '2026-12-10'
+last_updated: '2026-12-12'
 description: Caesar IV is a city-building simulation game developed by Tilted Mill
   Entertainment and published by Sierra Entertainment, released in September 2006
   after an eight-year gap since Caesar III.
@@ -19,7 +19,7 @@ tags: [2000s, caesar, sierra]
 ---
 # Caesar IV
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -181,7 +181,7 @@ The game's audio system utilized industry-standard middleware including Bink Vid
 | 1.1 | September 2006 | Windows | US version only; fixes an issue with the Caesar IV Online feature[^ref-53][^ref-43] |
 | 1.2 | January 2007 | Windows | Bug fixes, multiplayer improvements, editor fixes[^ref-53][^ref-20] |
 | GOG Release | May 27, 2016 | Windows | Version 1.2, DRM-free[^ref-44][^ref-18] |
-| Steam Release | August 29, 2016 | Windows | Version 1.2[^ref-18]; release date per MobyGames[^ref-62]; among the first Sierra classics released on Steam[^ref-38] |
+| Steam Release | August 29, 2016 | Windows | Version 1.2[^ref-18]; release date per MobyGames[^ref-62] and SteamDB[^ref-63]; among the first Sierra classics released on Steam[^ref-38] |
 
 ### Technical Issues
 
@@ -239,7 +239,7 @@ According to Beatrice, the games' core audience was men in their late 30s and ea
 
 ### Collections
 
-Caesar IV was re-released on major digital platforms a decade after its original launch. GOG.com began selling a DRM-free version on May 27, 2016, priced at $9.99 with regular sales discounting it to $5.99[^ref-44]. Steam added the game on August 29, 2016[^ref-62], among the first batch of Sierra classics released there[^ref-38], where it holds 71% positive reviews from 828 users[^ref-28].
+Caesar IV was re-released on major digital platforms a decade after its original launch. GOG.com began selling a DRM-free version on May 27, 2016, priced at $9.99 with regular sales discounting it to $5.99[^ref-44]. Steam added the game on August 29, 2016[^ref-62][^ref-63], among the first batch of Sierra classics released there[^ref-38], where it holds 71% positive reviews from 828 users[^ref-28].
 
 ### Fan Projects
 
@@ -331,3 +331,4 @@ For players seeking Roman city-building experiences, Caesar IV remains relevant 
 [^ref-60]: [Reddit r/TiltedMill – "We're back..." by u/ChrisBeatrice](https://www.reddit.com/r/TiltedMill/comments/1kr8u6x/were_back/) – Tilted Mill concept phase; Caesar rights
 [^ref-61]: [Sierra Chest – Engine: Titan](https://sierrachest.com/index.php?a=engines&id=10) – lists Caesar IV under Titan 2.0
 [^ref-62]: [MobyGames – Caesar IV releases](https://www.mobygames.com/game/24324/caesar-iv/releases/) – "Aug 29, 2016 Release", Activision / Valve, "Steam release"
+[^ref-63]: [SteamDB – Caesar IV (app 517810) Info](https://steamdb.info/app/517810/info/) – Steam release date 29 August 2016

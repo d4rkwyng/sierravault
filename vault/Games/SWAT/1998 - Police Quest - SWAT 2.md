@@ -10,7 +10,7 @@ series: Police Quest / SWAT
 engine: null
 protagonist: SWAT Commander / Dante (Terrorist Campaign)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-12'
 description: 'Police Quest: SWAT 2 is a real-time tactics game from 1998, developed
   by Yosemite Entertainment and published by Sierra FX. Where its predecessor was
   an interactive movie, it puts players in command of an LAPD SWAT team or a domestic
@@ -19,7 +19,7 @@ tags: [1990s, police-quest-swat, sierra]
 ---
 # Police Quest: SWAT 2
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -214,7 +214,7 @@ TV Tropes notes that some unused voice lines of the chief giving a debriefing co
 | PAL | 1998 | Windows | European release[^ref-1] |
 | Japan | March 26, 1999 | Windows | CyberFront release[^ref-17] |
 | XP Compatible | 2004 | Windows | Updated for Windows XP[^ref-23] |
-| Steam | — | Windows | Digital re-release; the store page shows June 30, 1998[^ref-24] |
+| Steam | April 18, 2017 | Windows | Digital re-release; SteamDB lists the Steam release as April 18, 2017[^ref-38]; the store page shows June 30, 1998[^ref-24] |
 | GOG | By February 2011 | Windows | Digital re-release bundled with SWAT 1[^ref-4] |
 
 Sources disagree on the original release date. Sierra's own news page said the gold master left Oakhurst on July 4, 1998 and the game would be available nationwide in the US on July 11,[^ref-19] while Steam lists June 30, 1998[^ref-24] and PCGamingWiki July 25, 1998.[^ref-22] The GOG date reflects the earliest user reviews of the bundle, posted in February 2011.[^ref-4]
@@ -356,3 +356,4 @@ The game's transition from the Police Quest adventure format to real-time tactic
 [^ref-35]: [MobyGames – Police Quest: SWAT 2 Trivia](https://www.mobygames.com/game/153/police-quest-swat-2/trivia/) – Gates in-game hints, Sonny Bonds cameo, Mayor Preston/Tom Bradley speculation
 [^ref-36]: [MobyGames – Police Quest: SWAT 2 Reviews](https://www.mobygames.com/game/153/police-quest-swat-2/reviews/) – player reviews on door handling, officers under fire, missions ending before evidence collection
 [^ref-37]: [TV Tropes – Police Quest SWAT 2 (YMMV)](https://tvtropes.org/pmwiki/pmwiki.php/YMMV/PoliceQuestSWAT2) – college-classroom recruiting mission, invisible exit in final SWAT mission
+[^ref-38]: [SteamDB – Police Quest: SWAT 2 (App 607120)](https://steamdb.info/app/607120/info/) – Steam release date (April 18, 2017) and store-listed original release date (June 30, 1998)

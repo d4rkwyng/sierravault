@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: SCI2.1
 protagonist: Gabriel Knight
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-12'
 description: 'The Beast Within: A Gabriel Knight Mystery is a 1995 full-motion video
  adventure game by Sierra On-Line. Jimmy Maher wrote that "at its best and judged in
  the context of its time, it was one of the most impressive interactive narratives
@@ -19,7 +19,7 @@ tags: [1990s, adventure, gabriel-knight, jane-jensen, sci, sierra]
 ---
 # The Beast Within: A Gabriel Knight Mystery
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -174,6 +174,7 @@ Because the actors were chroma-keyed over the backgrounds, costumer Marcelle Gra
 | Retail | December 1995 | DOS/Windows | Initial US release, six CDs[^ref-15][^ref-10] |
 | Retail | July 9, 1996 | Mac OS | Macintosh release[^ref-12][^ref-57] |
 | Digital | February 23, 2010 | Windows | GOG.com release[^ref-67][^ref-41] |
+| Digital (Steam) | August 29, 2016 | Windows | SteamDB lists the Steam release as August 29, 2016[^ref-74]; store lists Activision as publisher[^ref-66][^ref-74] |
 | Digital (Steam) | June 30, 1995 | Windows | Date shown on the Steam store page, which is the original release date; store lists Activision as publisher[^ref-66] |
 | Digital | April 23, 2018 | Windows | GOG internal update: DOSBox replaced with ScummVM 2.0, cloud saves enabled; existing saves incompatible[^ref-73] |
 
@@ -246,3 +247,4 @@ The game reached fourth place among US computer-game sales in January 1996[^ref-
 [^ref-71]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Top 150 Games Of All Time", p. 65: "17. Gabriel Knight 2 … A haunting tale from Jane Jensen, the interactive Ann Rice"
 [^ref-72]: [Computer Gaming World #143 (June 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_143) – Premier Awards: "GAME OF THE YEAR Gabriel Knight 2: The Beast Within"; "This year's winner was a clear-cut choice"; "Gabriel Knight II is the continuation of a brilliant tradition— the graphic adventure as art"
 [^ref-73]: [GOG – Gabriel Knight 2: The Beast Within changelog](https://api.gog.com/products/1207658837?expand=changelog) – "[WIN] Internal Update (23 April 2018): replaced DOSBox with ScummVM 2.0; enabled Cloud Saves support"
+[^ref-74]: [SteamDB – The Beast Within: A Gabriel Knight Mystery (app 496760)](https://steamdb.info/app/496760/info/) – Steam release date 29 August 2016; store release date 30 June 1995

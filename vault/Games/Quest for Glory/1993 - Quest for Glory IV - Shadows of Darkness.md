@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: SCI2
 protagonist: The Hero
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-12'
 composer: [Aubrey Hodges]
 description: 'Quest for Glory: Shadows of Darkness is a 1993 adventure/role-playing
   hybrid by Lori Ann Cole and Corey Cole, the fourth Quest for Glory game, set in the
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coles, quest-for-glory, rpg, sci, sierra]
 ---
 # Quest for Glory: Shadows of Darkness
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 Quest for Glory: Shadows of Darkness is a 1993 adventure game/role-playing video game hybrid, the fourth installment in the Quest for Glory series by [[Sierra On-Line]][^ref-1].
@@ -184,7 +184,7 @@ The game draws heavily from Eastern European mythology and cosmic horror[^ref-23
 | 1.1a | January 1994 | DOS | Free patch, completed January 10, 1994, sent to customers who requested it[^ref-1] |
 | CD-ROM | September 1994 | DOS, Windows 3.x | Full voice acting, many bug fixes[^ref-1] |
 | GOG | May 2012 | Windows (DOSBox) | Digital re-release with NewRisingSun patches[^ref-42][^ref-5] |
-| Steam | — | Windows (DOSBox) | Sold as part of the Quest for Glory 1-5 collection[^ref-12] |
+| Steam | August 29, 2016 | Windows (DOSBox) | Quest for Glory 1-5 collection; SteamDB lists the Steam release as August 29, 2016[^ref-12][^ref-44] |
 
 **Known Issues (Original Release):**[^ref-1]
 - Floppy version described as perhaps "the sloppiest product ever released by Sierra" (Scorpia, CGW)
@@ -286,3 +286,4 @@ This game has been included in the following collections:
 [^ref-41]: [Game Bytes Magazine – Quest for Glory: Shadows of Darkness review by Steven D. Leung (Copyright 1994)](http://www.ibiblio.org/GameBytes/issue18/greviews/quest/quest.html) – period review of version 1.1
 [^ref-42]: [Destructoid – Quest for Glory again courtesy of GOG.com (Fraser Brown, May 11, 2012; archived 2015)](https://web.archive.org/web/20150924015035/http://www.destructoid.com/quest-for-glory-again-courtesy-of-gog-com-227255.phtml) – Quest for Glory 1-5 collection available from GOG.com, $9.99
 [^ref-43]: [MobyGames – Quest for Glory: Shadows of Darkness credits](https://www.mobygames.com/game/119/quest-for-glory-shadows-of-darkness/credits/) – "Production: J. Mark Hood, James W. Thomas"; "Project Manager: Oliver Brelsford"
+[^ref-44]: [SteamDB – Quest for Glory Collection (app 502750)](https://steamdb.info/app/502750/info/) – Steam release date 29 August 2016

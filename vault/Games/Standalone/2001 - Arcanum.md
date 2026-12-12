@@ -10,7 +10,7 @@ series: Arcanum
 engine: Custom in-house engine
 protagonist: The Living One
 sierra_lineage: Sierra Published
-last_updated: '2026-12-11'
+last_updated: '2026-12-12'
 composer: [Ben Houge]
 description: 'Arcanum: Of Steamworks & Magick Obscura is a notable role-playing
   game that merges Tolkienian high fantasy with Victorian-era steampunk, creating
@@ -19,7 +19,7 @@ tags: [2000s, arcanum, rpg, sierra]
 ---
 # Arcanum: Of Steamworks & Magick Obscura
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -169,7 +169,7 @@ Troika Games filed for dissolution on September 30, 2005, ending any possibility
 | 1.0.7.4 | September 28, 2001 | Windows | Final official patch[^ref-52] (Wikipedia gives October 2001[^ref-2]) |
 | Collector's Edition | October 1, 2001 | Windows | Poland-exclusive edition published by Play-It[^ref-53] |
 | GOG.com | January 28, 2010 | Windows | Digital re-release (Activision Publishing)[^ref-32] |
-| Steam | August 26, 2016 | Windows | Digital re-release (Activision Publishing)[^ref-32] |
+| Steam | August 29, 2016 (SteamDB); August 26, 2016 (MobyGames) | Windows | Digital re-release (Activision Publishing)[^ref-60][^ref-32] |
 
 **Unofficial Patches:**[^ref-33]
 
@@ -381,3 +381,4 @@ As MobyGames user reviewer MasterMegid summarized: "At the end of the day Arcanu
 [^ref-57]: [CBR – Arcanum: Of Steamworks and Magick Obscura Deserves Another Look (Lukasz Furmaniak, May 5, 2021)](https://www.cbr.com/arcanum-steamworks-magick-obscura-rpg/) – retrospective: "no other game has really done what Arcanum did"
 [^ref-58]: [Wikipedia – Troika Games](https://en.wikipedia.org/wiki/Troika_Games) – Temple of Elemental Evil mixed reviews citing gameplay bugs; Bloodlines critics warned of bugs
 [^ref-59]: [Arcanum Fandom Wiki – Endings](https://arcanum.fandom.com/wiki/Endings) – 36 ending slides, each with its own trigger conditions (fan-maintained)
+[^ref-60]: [SteamDB – Arcanum: Of Steamworks and Magick Obscura (App 500810)](https://steamdb.info/app/500810/info/) – Steam release date 29 August 2016

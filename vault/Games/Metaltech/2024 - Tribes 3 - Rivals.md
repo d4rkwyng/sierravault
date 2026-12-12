@@ -9,13 +9,13 @@ series: Tribes
 engine: Unreal Engine 5
 protagonist: null
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-12'
 description: "Tribes 3: Rivals is a 2024 first-person shooter continuing the Tribes series, developed by Prophecy Games using Unreal Engine 5."
 tags: [2020s, fps, multiplayer, tribes, dynamix]
 ---
 # Tribes 3: Rivals
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -84,7 +84,7 @@ Vehicles were not included during Early Access.[^ref-26]
 
 Rock Paper Shotgun covered the Early Access launch as "another shot at making Tribes popular".[^ref-2] IGN reviewed the Early Access release on March 15, 2024, giving it a 7 out of 10. Reviewer Travis Northup called it "a rocket-powered sequel that packs some serious horsepower, but its current Early Access options run out of fuel quite quickly."[^ref-28]
 
-PC Gamer reported that the game's greatest number of simultaneous players was 890 at launch, and that by late June 2024 there were 27 players in the game.[^ref-4] SteamCharts lists an all-time peak of 536 players.[^ref-3]
+PC Gamer reported that the game's greatest number of simultaneous players was 890 at launch, and that by late June 2024 there were 27 players in the game.[^ref-4] SteamDB lists an all-time peak of 890 concurrent players, on March 12, 2024,[^ref-43] while SteamCharts lists an all-time peak of 536 players.[^ref-3]
 
 ### Modern Assessment
 
@@ -92,7 +92,7 @@ On June 26, 2024, Prophecy Games posted an announcement on Steam. It said that n
 
 | Metric | Status |
 |--------|--------|
-| Peak Players | 890 at launch (PC Gamer)[^ref-4]; 536 all-time peak (SteamCharts)[^ref-3] |
+| Peak Players | 890 at launch (PC Gamer)[^ref-4]; 890 all-time peak, March 12, 2024 (SteamDB)[^ref-43]; 536 all-time peak (SteamCharts)[^ref-3] |
 | Current Status | Early Access; no updates posted since June 2024[^ref-35] |
 | Steam Reviews | Mixed[^ref-5] |
 
@@ -148,6 +148,7 @@ The game is still sold in Early Access on Steam.[^ref-5] The official website st
 **Official Links**
 - [Official Website](https://www.tribes3rivals.com/)
 - [SteamCharts](https://steamcharts.com/app/2687970)
+- [SteamDB Charts](https://steamdb.info/app/2687970/charts/)
 
 ## See Also
 
@@ -192,3 +193,4 @@ The game is still sold in Early Access on Steam.[^ref-5] The official website st
 [^ref-40]: [Steam – Plasma Gun/Honor Ball Update](https://store.steampowered.com/news/app/2687970/view/5756237364309827548) – Prophecy Games, April 5, 2024; Plasma Gun and HonorBall game mode released
 [^ref-41]: [Steam – 4/5 Emergency Patch](https://store.steampowered.com/news/app/2687970/view/5756237364312960788) – Prophecy Games, April 5, 2024; 12v12 CTF server crash fix, Plasma Gun on Heavy loadouts
 [^ref-42]: [Steam – April Patch Update](https://store.steampowered.com/news/app/2687970/view/5759616966683054465) – Prophecy Games, April 30, 2024; developer notice that the upcoming patch was pushed back
+[^ref-43]: [SteamDB – Tribes 3: Rivals Charts](https://steamdb.info/app/2687970/charts/) – player counts; all-time peak 890 on 12 March 2024
