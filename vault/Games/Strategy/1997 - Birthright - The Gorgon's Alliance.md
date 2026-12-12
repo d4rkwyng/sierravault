@@ -10,14 +10,15 @@ series: Birthright
 engine: Nova engine
 protagonist: Regent of Anuire (choice of 34 regents)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-12'
 description: 'Birthright: The Gorgon''s Alliance is a 1997 Sierra strategy game based on TSR''s
   Birthright setting, combining turn-based realm management, real-time battles and first-person adventures.'
 tags: [1990s, birthright, rpg, sierra, strategy]
+aliases: ["games/strategy/1996-birthright-the-gorgon's-alliance"]
 ---
 # Birthright: The Gorgon's Alliance
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 

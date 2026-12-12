@@ -10,7 +10,7 @@ series: Fester Mudd
 engine: Unity
 protagonist: Fester Mudd
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-06'
+last_updated: '2026-12-12'
 description: 'Fester Mudd: Curse of the Gold is a 2013 point-and-click adventure game
   developed by Finnish indie studio Prank Ltd. and published by Replay Games, the only
   released episode of a planned Wild West trilogy.'
@@ -18,7 +18,7 @@ tags: [2010s, adventure, fester-mudd, sierra]
 ---
 # Fester Mudd: Curse of the Gold
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -234,7 +234,7 @@ Riot Pixels was more reserved: "Yep, we've already seen everything Fester Mudd h
 - [[2014 - Moebius - Empire Rising]]
 - [[2014 - Quest for Infamy]]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid]]
-- [[2015 - Order of the Thorne - The King's Challenge]]
+- [[2016 - Order of the Thorne - The King's Challenge]]
 - [[2018 - Bolt Riley - A Reggae Adventure]]
 - [[2018 - Hero-U - Rogue to Redemption]]
 - [[2019 - Mage's Initiation - Reign of the Elements]]

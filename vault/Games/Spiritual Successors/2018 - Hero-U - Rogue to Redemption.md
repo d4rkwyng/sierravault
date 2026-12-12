@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity
 protagonist: Shawn O'Conner
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-12'
 composer: [Ryan Grogan]
 description: 'Hero-U: Rogue to Redemption is an epic fantasy adventure and role-playing
   game created by Lori Ann Cole and Corey Cole, the designers behind Sierra On-Line''s
@@ -19,7 +19,7 @@ tags: [2010s, adventure, coles, hero-u, rpg, sierra]
 ---
 # Hero-U: Rogue to Redemption
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -251,7 +251,7 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 - [[2014 - Moebius - Empire Rising]]
 - [[2014 - Quest for Infamy]]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid]]
-- [[2015 - Order of the Thorne - The King's Challenge]]
+- [[2016 - Order of the Thorne - The King's Challenge]]
 - [[2018 - Bolt Riley - A Reggae Adventure]]
 - [[2019 - Mage's Initiation - Reign of the Elements]]
 - [[2022 - SpaceVenture]]

@@ -11,7 +11,7 @@ series: Standalone
 engine: null
 protagonist: Space Entrepreneur
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-01'
+last_updated: '2026-12-12'
 description: Space Bucks is a 1996 space trading and business simulation by Impressions
   Games, published by Sierra On-Line, in which players build an interstellar transport
   empire before the year 2500.
@@ -20,7 +20,7 @@ composer: [Jay Rinaldi, Jeremy Bell, Keith Zizza]
 ---
 # Space Bucks
 
-<small style="color: gray">Last updated: November 1, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -165,7 +165,7 @@ Impressions was already the maker of the Caesar series when Space Bucks shipped.
 
 - [[1994 - Alien Legacy]]
 - [[1995 - High Seas Trader]]
-- [[1996 - Birthright - The Gorgon's Alliance]]
+- [[1997 - Birthright - The Gorgon's Alliance]]
 - [[1996 - The Rise & Rule of Ancient Empires]]
 
 ## References

@@ -1,11 +1,11 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: "2026-11-12"
+last_updated: '2026-12-12'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—473 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
@@ -318,7 +318,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1997 - 3-D Ultra MiniGolf|3-D Ultra MiniGolf]] — Series: 3D Ultra, Type: Sports
 - [[1997 - 3-D Ultra Pinball - The Lost Continent|3-D Ultra Pinball - The Lost Continent]] — Series: 3-D Ultra Pinball, Type: Pinball
 - [[1997 - Betrayal in Antara|Betrayal in Antara]] — Series: Krondor Series, Type: Role-Playing Game
-- [[1996 - Birthright - The Gorgon's Alliance|Birthright - The Gorgon's Alliance]] — Series: Birthright, Type: Strategy/RPG[^ref-11]
+- [[1997 - Birthright - The Gorgon's Alliance|Birthright - The Gorgon's Alliance]] — Series: Birthright, Type: Strategy/RPG[^ref-11]
 - [[1997 - CART Racing|CART Racing]] — Series: IndyCar Racing, Type: Racing Simulation
 - [[1997 - Civil War Generals 2 - Grant–Lee–Sherman|Civil War Generals 2 - Grant–Lee–Sherman]] — Series: Civil War Generals, Type: Strategy
 - [[1997 - Diablo - Hellfire|Diablo - Hellfire]] — Series: Diablo, Type: Action RPG / Hack & Slash
@@ -349,7 +349,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1998 - Cyberstorm 2 - Corporate Wars|Cyberstorm 2 - Corporate Wars]] — Series: Cyberstorm, Type: Strategy
 - [[1998 - Dr. Brain Thinking Games - IQ Adventure|Dr. Brain Thinking Games - IQ Adventure]] — Series: Dr. Brain, Type: Educational
 - [[1998 - Dr. Brain Thinking Games - Puzzle Madness|Dr. Brain Thinking Games - Puzzle Madness]] — Series: Dr. Brain, Type: Educational Puzzle
-- [[1997 - Driver's Education '98|Driver's Education '98]] — Type: Educational / Driving Simulation[^ref-12]
+- [[1998 - Driver's Education '98|Driver's Education '98]] — Type: Educational / Driving Simulation[^ref-12]
 - [[1998 - Grand Prix Legends|Grand Prix Legends]] — Series: Papyrus Racing Simulations, Type: Racing Simulation
 - [[1998 - Half-Life|Half-Life]] — Series: Half-Life, Type: First-Person Shooter
 - [[1998 - Head Rush|Head Rush]] — Type: Trivia / Quiz
@@ -562,7 +562,7 @@ Sierra as a development entity was gone, but fans kept classics alive with remak
 ### 2016
 - [[2016 - Homeworld - Deserts of Kharak|Homeworld - Deserts of Kharak]] — Series: Homeworld, Type: Real-time strategy
 - [[2016 - Hoyle Casino Games Collection|Hoyle Official Casino Games Collection]] — Series: Hoyle Casino, Type: Gambling/Casino
-- [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne - The King's Challenge]] — Series: Order of the Thorne, Type: Adventure
+- [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne - The King's Challenge]] — Series: Order of the Thorne, Type: Adventure
 
 ### 2017
 - [[2017 - Gold Rush 2|Gold Rush 2]] — Series: Gold Rush!, Type: Adventure

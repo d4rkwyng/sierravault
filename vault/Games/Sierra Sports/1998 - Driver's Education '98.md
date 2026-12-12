@@ -10,15 +10,16 @@ series: Sierra's Driver's Education
 engine: null
 protagonist: Student Driver
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-05'
+last_updated: '2026-12-12'
 description: Driver's Education '98 is an educational driving simulator developed
   by Dynamix and published by Sierra On-Line in 1998, pairing a test-prep Driving
   Academy with a 3D Virtual City and a virtual driving instructor.
 tags: [1990s, educational, sierra, sierra-s-driver-s-education, simulation]
+aliases: ["games/sierra-sports/1997-driver's-education-'98"]
 ---
 # Driver's Education '98
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 

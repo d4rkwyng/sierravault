@@ -6,11 +6,11 @@ defunct: 1999
 headquarters: "Seattle area (Renton from 1982)"
 notable_games: ["Spirit of Excalibur", "Thexder 95", "Birthright: The Gorgon's Alliance", "Conan: The Cimmerian", "Diablo: Hellfire"]
 parent_company: "Sierra On-Line"
-last_updated: '2026-11-12'
+last_updated: '2026-12-12'
 ---
 # Synergistic Software
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -81,7 +81,7 @@ Synergistic's *Wilderness Campaign* is credited with inspiring the gameplay of t
 | Year | Game | Genre |
 |------|------|-------|
 | 1995 | [[1995 - Thexder 95\|Thexder 95]] | Action |
-| 1997 | [[1996 - Birthright - The Gorgon's Alliance\|Birthright: The Gorgon's Alliance]] | Strategy/RPG |
+| 1997 | [[1997 - Birthright - The Gorgon's Alliance\|Birthright: The Gorgon's Alliance]] | Strategy/RPG |
 | 1997 | [[1997 - Diablo - Hellfire\|Diablo: Hellfire]] | Action RPG |
 | 1997 | [[1997 - Front Page Sports - Football Pro '98\|Front Page Sports: Football Pro '98]] | Sports[^ref-11] |
 | 1998 | [[CXL - Front Page Sports - Football Pro '99\|NFL Football Pro '99]] | Sports (recalled January 1999)[^ref-11][^ref-38] |

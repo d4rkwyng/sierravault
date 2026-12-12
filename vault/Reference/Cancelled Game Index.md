@@ -1,14 +1,14 @@
 ---
 title: "Cancelled Game Index"
 type: reference
-last_updated: '2026-12-10'
+last_updated: '2026-12-12'
 description: "Every game in the SierraVault Cancelled folder, with what the sources say about when and why it ended, who led it (where known), and what is known to survive."
 tags: [reference, cancelled, never-released]
 ---
 
 # Cancelled Game Index
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -123,7 +123,7 @@ These are NOT cancelled but unreleased. Listed for completeness; see each page f
 ### [[TBD - Order of the Thorne - Fortress of Fire]]
 
 - **Lead developer:** Infamous Quests
-- **Status:** In development for years without a release date (the developer said in October 2025 the game was "in a real state of limbo" and "I don't know when or if we will finish that game");[^ref-44] planned follow-up to [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]], which was released on January 26, 2016.[^ref-32]
+- **Status:** In development for years without a release date (the developer said in October 2025 the game was "in a real state of limbo" and "I don't know when or if we will finish that game");[^ref-44] planned follow-up to [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]], which was released on January 26, 2016.[^ref-32]
 
 ### [[TBD - Quest for Infamy - Roehm to Ruin]]
 

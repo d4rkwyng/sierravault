@@ -1,6 +1,6 @@
 ---
 title: "Welcome to Sierra Vault"
-last_updated: "2026-12-09"
+last_updated: '2026-12-12'
 ---
 # Welcome, Fellow Adventure Seeker
 <img src="sg-logo-roger-graham-400x400.webp" alt="Sierra Vault" width="200" style="float: right; margin: 0 0 10px 10px;">
@@ -58,7 +58,7 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 > - **VGA Remakes:** [[2001 - King's Quest I VGA Remake|KQ1 VGA]] · [[2002 - King's Quest II+ - Romancing the Stones|KQ2+]] · [[2008 - Quest for Glory II VGA Remake|QFG2 VGA]] · [[2011 - Space Quest II VGA Remake|SQ2 VGA]] · [[2006 - King's Quest III Remake (Infamous Adventures)|KQ3 IA]]
 > - **Fan Sequels:** [[2010 - The Silver Lining|The Silver Lining]] · [[2011 - Space Quest - Vohaul Strikes Back|Vohaul Strikes Back]] · [[2012 - Space Quest - Incinerations|Incinerations]]
 > - **Amiga Enhancements:** [[2025 - SCP Sierra Conversion Project|SCP]] (KQ5, PQ3, SQ4, Conquests)
-> - **Original Adventures:** [[2014 - Quest for Infamy|Quest for Infamy]] · [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne]] · [[2006 - Al Emmo and the Lost Dutchman's Mine|Al Emmo]]
+> - **Original Adventures:** [[2014 - Quest for Infamy|Quest for Infamy]] · [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne]] · [[2006 - Al Emmo and the Lost Dutchman's Mine|Al Emmo]]
 
 > [!example] Alumni & Spiritual Successors
 > Original games from Sierra veterans:

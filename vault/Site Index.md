@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: "2026-12-10"
+last_updated: '2026-12-12'
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Vault Navigation
 
@@ -716,7 +716,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 ## Sierra Sports
 
-- **1998** — [[1997 - Driver's Education '98|Driver's Education '98]] — Last Updated: 2026-11-12
+- **1998** — [[1998 - Driver's Education '98|Driver's Education '98]] — Last Updated: 2026-12-12
 - **1998** — [[1998 - Grand Prix Legends|Grand Prix Legends]] — Last Updated: 2026-12-11
 - **1998** — [[1998 - Sierra Sports - Bass Fishing|Sierra Sports Bass Fishing]] — Last Updated: 2026-11-01
 - **1998** — [[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports Skiing 1999 Edition]] — Last Updated: 2026-11-12
@@ -743,7 +743,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **2014** — [[2014 - Moebius - Empire Rising|Moebius: Empire Rising]] — Last Updated: 2026-11-12
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]] — Last Updated: 2026-11-12
 - **2015** — [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape from the Planet of the Poultroid]] — Last Updated: 2026-11-12
-- **2016** — [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] — Last Updated: 2026-11-12
+- **2016** — [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] — Last Updated: 2026-12-12
 - **2018** — [[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]] — Last Updated: 2026-11-12
 - **2018** — [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] — Last Updated: 2026-11-13
 - **2019** — [[2019 - Mage's Initiation - Reign of the Elements|Mage's Initiation: Reign of the Elements]] — Last Updated: 2026-11-12
@@ -795,7 +795,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1995** — [[1995 - High Seas Trader|High Seas Trader]] — Last Updated: 2026-12-11
 - **1996** — [[1996 - Space Bucks|Space Bucks]] — Last Updated: 2026-11-01
 - **1996** — [[1996 - The Rise & Rule of Ancient Empires|The Rise & Rule of Ancient Empires]] — Last Updated: 2026-11-19
-- **1997** — [[1996 - Birthright - The Gorgon's Alliance|Birthright: The Gorgon's Alliance]] — Last Updated: 2026-12-11
+- **1997** — [[1997 - Birthright - The Gorgon's Alliance|Birthright: The Gorgon's Alliance]] — Last Updated: 2026-12-12
 
 ## SWAT
 

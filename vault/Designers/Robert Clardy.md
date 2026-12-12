@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Dungeon Campaign", "Wilderness Campaign", "Odyssey: The Compleat Apventure", "Spirit of Excalibur", "Birthright: The Gorgon's Alliance", "Diablo: Hellfire"]
 companies: ["Synergistic Software", "Boeing", "Sierra On-Line"]
-last_updated: "2026-12-09"
+last_updated: '2026-12-12'
 ---
 # Robert Clardy
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -157,7 +157,7 @@ Roles follow MobyGames.[^ref-9][^ref-19]
 | 1995 | *Air Cavalry* | Cybersoft | Director[^ref-38] |
 | 1995 | [[1995 - Thexder 95\|Thexder 95]] | Sierra On-Line | Designer, Director, Level Design[^ref-47] |
 | 1996 | Total Meltdown | Sierra On-Line | Direction[^ref-25] |
-| 1997 | [[1996 - Birthright - The Gorgon's Alliance\|Birthright: The Gorgon's Alliance]] | Sierra On-Line | Computer Game Designer, Voices[^ref-45] |
+| 1997 | [[1997 - Birthright - The Gorgon's Alliance\|Birthright: The Gorgon's Alliance]] | Sierra On-Line | Computer Game Designer, Voices[^ref-45] |
 | 1997 | [[1997 - Diablo - Hellfire\|Diablo: Hellfire]] | Sierra On-Line | General Manager[^ref-46] |
 | 1997 | [[1997 - Front Page Sports - Football Pro '98\|Front Page Sports: Football Pro '98]] | Sierra On-Line | Special Thanks[^ref-27] |
 | 1997 | [[1997 - Betrayal in Antara\|Betrayal in Antara]] | Sierra On-Line | Special Thanks[^ref-39] |

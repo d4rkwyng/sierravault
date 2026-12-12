@@ -10,14 +10,14 @@ series: Standalone
 engine: null
 protagonist: Ship Captain (player-named)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-11'
+last_updated: '2026-12-12'
 description: High Seas Trader is a naval strategy and trading simulation game that
   puts players in the role of a young impoverished nobleman who must take to the high seas to regain fame and fortune.
 tags: [1990s, sierra, standalone, strategy]
 ---
 # High Seas Trader
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -141,7 +141,7 @@ After the acquisition, Sierra sold the CD-ROM version for $24.95 in its Holiday 
 ## See Also
 
 - [[1994 - Alien Legacy]]
-- [[1996 - Birthright - The Gorgon's Alliance]]
+- [[1997 - Birthright - The Gorgon's Alliance]]
 - [[1996 - Space Bucks]]
 - [[1996 - The Rise & Rule of Ancient Empires]]
 

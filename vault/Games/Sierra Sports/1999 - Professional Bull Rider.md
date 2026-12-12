@@ -10,7 +10,7 @@ series: Professional Bull Rider
 engine: Proprietary (Windows)
 protagonist: Player-created bull rider
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-12'
 composer: [Craig Utterback]
 description: Professional Bull Rider is a 1999 bull-riding sports simulation for Windows
   published by Sierra On-Line under its Sierra Sports label, letting players ride as
@@ -19,7 +19,7 @@ tags: [1990s, professional-bull-rider, sierra]
 ---
 # Professional Bull Rider
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -200,7 +200,7 @@ Professional Bull Rider was not the first bull-riding game: IGN's review noted t
 
 ## See Also
 
-- [[1997 - Driver's Education '98]]
+- [[1998 - Driver's Education '98]]
 - [[1998 - Grand Prix Legends]]
 - [[1998 - Sierra Sports - Bass Fishing]]
 - [[1998 - Sierra Sports Skiing 1999 Edition]]

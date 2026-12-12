@@ -10,16 +10,17 @@ series: Order of the Thorne
 engine: Adventure Game Studio
 protagonist: Finn the Bard
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-04'
+last_updated: '2026-12-12'
 description: '**Order of the Thorne: The King''s Challenge** is a point-and-click
   adventure game developed by Infamous Quests and released on January 26, 2016, for
   Windows, Mac and Linux. Inspired by King''s Quest, it follows Finn the Bard through
   the Faerie King''s once-a-decade challenge and opens a planned anthology series.'
 tags: [2010s, adventure, order-of-the-thorne, sierra]
+aliases: ["games/spiritual-successors/2015-order-of-the-thorne-the-king's-challenge"]
 ---
 # Order of the Thorne: The King's Challenge
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 

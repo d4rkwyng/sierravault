@@ -10,7 +10,7 @@ series: Order of the Thorne
 engine: Adventure Game Studio
 protagonist: Patrick (Addy)
 sierra_lineage: Fan Project
-last_updated: '2026-12-02'
+last_updated: '2026-12-12'
 description: 'Order of the Thorne: Fortress of Fire is an unreleased point-and-click
   adventure game by Infamous Quests, intended as the second and likely final installment
   in the Order of the Thorne anthology series.'
@@ -18,7 +18,7 @@ tags: [adventure, order-of-the-thorne, sierra]
 ---
 # Order of the Thorne: Fortress of Fire
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -176,7 +176,7 @@ Interest in the game has outlasted its development. Fans were already discussing
 
 ## See Also
 
-- [[2015 - Order of the Thorne - The King's Challenge|← Previous in series: The King's Challenge]]
+- [[2016 - Order of the Thorne - The King's Challenge|← Previous in series: The King's Challenge]]
 - [[2014 - Quest for Infamy]] — Infamous Quests' first commercial release
 - [[TBD - Quest for Infamy - Roehm to Ruin]] — Infamous Quests' other in-development title
 - [[Infamous Quests]] — developer

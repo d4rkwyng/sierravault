@@ -10,14 +10,14 @@ series: Diablo
 engine: Diablo engine
 protagonist: The Hero (Warrior, Rogue, Sorcerer, or Monk)
 sierra_lineage: Sierra Label (Synergistic)
-last_updated: '2026-11-19'
+last_updated: '2026-12-12'
 description: 'Diablo: Hellfire is the only expansion pack released for Blizzard
   Entertainment''s 1996 action RPG Diablo, developed by Synergistic Software and published by Sierra On-Line in North America on November 24 or 25, 1997 (sources differ).'
 tags: [1990s, diablo, rpg, sierra]
 ---
 # Diablo: Hellfire
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -249,7 +249,7 @@ From a historical perspective, Hellfire is a case study in the relationship betw
 - [[Synergistic Software]]
 - [[Robert Clardy]]
 - [[1995 - Thexder 95]]
-- [[1996 - Birthright - The Gorgon's Alliance]]
+- [[1997 - Birthright - The Gorgon's Alliance]]
 - [[CXL - Front Page Sports - Football Pro '99]]
 
 ## References

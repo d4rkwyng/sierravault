@@ -1,11 +1,11 @@
 ---
 title: "Projects in Progress"
 type: guide
-last_updated: "2026-12-01"
+last_updated: '2026-12-12'
 ---
 # Projects in Progress
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 Sierra-affiliated games currently in development or recently updated. Statuses checked December 1, 2026.
 
@@ -94,7 +94,7 @@ Sierra-affiliated games currently in development or recently updated. Statuses c
 
 ### Order of the Thorne Fortress of Fire
 - **Page:** [[TBD - Order of the Thorne - Fortress of Fire]]
-- **Series:** [[2015 - Order of the Thorne - The King's Challenge|The King's Challenge]] → Fortress of Fire
+- **Series:** [[2016 - Order of the Thorne - The King's Challenge|The King's Challenge]] → Fortress of Fire
 - **Team:** [[Infamous Quests]]
 - **Status:** Planned conclusion of the Order of the Thorne story ([itch.io](https://infamousquests.itch.io/ootf-fortress-of-fire): "The conclusion to the Order of the Thorne story!"). In limbo — no team or budget to finish; no public update since Oct 15, 2025.
 - **Latest:** (Oct 2025) [Patreon (public post)](https://www.patreon.com/posts/updates-on-rtr-141274312): "I don't know when or if we will finish that game. There is a lot that has been done on it, but we just don't have the team or the budget to really complete it." Remaining work is "mostly animations."

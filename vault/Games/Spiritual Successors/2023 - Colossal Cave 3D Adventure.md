@@ -12,7 +12,7 @@ series: Standalone
 engine: Unity
 protagonist: Unnamed Adventurer
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-12'
 description: Colossal Cave 3D Adventure is a 3D and VR reimagining of the seminal
   1976 text adventure game created by William Crowther and Don Woods, developed by
   Cygnus Entertainment, the studio of Sierra founders Ken and Roberta Williams, with
@@ -21,7 +21,7 @@ tags: [2020s, adventure, roberta-williams, sierra, standalone]
 ---
 # Colossal Cave 3D Adventure
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 
 ## Overview
@@ -262,7 +262,7 @@ This fidelity to the source material was intentional. In 2022, Ars Technica repo
 - [[2014 - Moebius - Empire Rising]]
 - [[2014 - Quest for Infamy]]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid]]
-- [[2015 - Order of the Thorne - The King's Challenge]]
+- [[2016 - Order of the Thorne - The King's Challenge]]
 - [[2018 - Bolt Riley - A Reggae Adventure]]
 - [[2018 - Hero-U - Rogue to Redemption]]
 - [[2019 - Mage's Initiation - Reign of the Elements]]
@@ -295,7 +295,7 @@ This fidelity to the source material was intentional. In 2022, Ars Technica repo
 [^ref-22]: [Colossal Cave 3D blog – Showtime! (Wayback, June 2022)](https://web.archive.org/web/20220629103356/https://www.colossalcave3d.com/2022/03/06/showtime/) – Ken Williams, March 6, 2022: "We now have 15 people working on the game!"
 [^ref-23]: [MobyGames – Ken Williams credits (Wayback, May 2024)](https://web.archive.org/web/20240505105836/https://www.mobygames.com/person/59/ken-williams/credits/) – Colossal Cave (2023, Windows): "Lead Engineers" and "Executive Producer"
 [^ref-24]: [MobyGames – Roberta Williams credits (Wayback, June 2023)](https://web.archive.org/web/20230618023150/https://www.mobygames.com/person/60/roberta-williams/credits/) – Colossal Cave (Windows, 2023): "Creative Director", "Produced by", "Voice Actor: Greeter Elfs"
-[^ref-25]: [App Store – Colossal Cave 3D (iPhone/iPad)](https://apps.apple.com/us/app/colossal-cave-3d/id6443992938) – Cygnus Entertainment, LLC; in-app purchase, version history (first build 09/19/2023; Casual Mode, September 2024); checked November 11, 2026
-[^ref-26]: [Mac App Store – Colossal Cave 3D Remastered](https://apps.apple.com/us/app/colossal-cave-3d-remastered/id6651817868?mt=12) – Cygnus Entertainment, LLC; version history (2.0.7 on 10/04/2024; 2.0.12 on March 27); checked November 11, 2026
+[^ref-25]: [App Store – Colossal Cave 3D (iPhone/iPad)](https://apps.apple.com/us/app/colossal-cave-3d/id6443992938) – Cygnus Entertainment, LLC; in-app purchase, version history (first build 09/19/2023; Casual Mode, September 2024)
+[^ref-26]: [Mac App Store – Colossal Cave 3D Remastered](https://apps.apple.com/us/app/colossal-cave-3d-remastered/id6651817868?mt=12) – Cygnus Entertainment, LLC; version history (2.0.7 on 10/04/2024; 2.0.12 on March 27)
 [^ref-27]: [PR Newswire – Legends Reborn: Roberta Williams Reimagines the First Adventure Game in Colossal Cave 3D, Out Now for Android](https://prnewswire.com/news-releases/legends-reborn-roberta-williams-reimagines-the-first-adventure-game-in-colossal-cave-3d-out-now-for-android-302167866.html) – Cygnus Entertainment press release, Seattle, June 10, 2024; release date June 7, 2024, launch price $4.99
-[^ref-28]: [App Store – Colossal Cave Retro (Apple Vision Pro)](https://apps.apple.com/us/app/colossal-cave-retro/id6741536628) – Cygnus Entertainment, LLC; version history (1.0 on 02/28/2025); checked November 11, 2026
+[^ref-28]: [App Store – Colossal Cave Retro (Apple Vision Pro)](https://apps.apple.com/us/app/colossal-cave-retro/id6741536628) – Cygnus Entertainment, LLC; version history (1.0 on 02/28/2025)

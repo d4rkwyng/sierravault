@@ -10,7 +10,7 @@ series: Sierra Sports
 engine: Unknown
 protagonist: Player-controlled skier
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-12'
 description: 'Sierra Sports Skiing 1999 Edition is a 1998 alpine skiing simulation
   for Windows, developed by Dynamix as a lightly updated follow-up to Front Page Sports:
   Ski Racing.'
@@ -18,7 +18,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Sierra Sports Skiing 1999 Edition
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -202,7 +202,7 @@ Sierra closed Dynamix in August 2001, as part of restructuring under Vivendi Uni
 
 - [[1997 - Front Page Sports - Ski Racing]]
 - [[1999 - Front Page Sports - Ski Racing 99]]
-- [[1997 - Driver's Education '98]]
+- [[1998 - Driver's Education '98]]
 - [[1998 - Grand Prix Legends]]
 
 ## References

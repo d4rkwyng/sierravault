@@ -1,11 +1,11 @@
 ---
 title: "Fan Remake Projects"
 type: guide
-last_updated: '2026-12-10'
+last_updated: '2026-12-12'
 ---
 # Fan Remake Projects
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 When Sierra Entertainment stopped making classic adventure games, the fan community stepped in. These dedicated groups have spent decades creating faithful VGA remakes, enhanced editions, and spiritual successors to Sierra's beloved franchises; the fan remakes themselves are free downloads.
 
@@ -74,7 +74,7 @@ AGDI also formed **Himalaya Studios**, a commercial company focused on original 
 **Original Games:**
 
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]] — Status: Released, Download: [Steam](https://store.steampowered.com/app/264560/Quest_for_Infamy/)
-- **2016** — [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne - The King's Challenge]] — Status: Released January 26, 2016,[^ref-19] Download: [Steam](https://store.steampowered.com/app/425600/)
+- **2016** — [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne - The King's Challenge]] — Status: Released January 26, 2016,[^ref-19] Download: [Steam](https://store.steampowered.com/app/425600/)
 - TBD — [[TBD - Quest for Infamy - Roehm to Ruin|Quest for Infamy: Roehm to Ruin]] — A prequel to Quest for Infamy;[^ref-32] voice recording still unfinished as of April 2026, and the developer reported waning momentum in July 2026[^ref-6]
 - TBD — [[TBD - Order of the Thorne - Fortress of Fire|Order of the Thorne: Fortress of Fire]] — In limbo — no team or budget to finish (Oct 2025)[^ref-7]
 

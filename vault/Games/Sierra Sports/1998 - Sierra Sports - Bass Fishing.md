@@ -10,7 +10,7 @@ series: Trophy Bass
 engine: null
 protagonist: Angler (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-01'
+last_updated: '2026-12-12'
 description: 'No 1998 product titled Sierra Sports Bass Fishing has been found; this page
   largely describes Field & Stream: Trophy Bass 4 (2000), a Dynamix bass fishing simulation
   for Windows published by Sierra.'
@@ -18,7 +18,7 @@ tags: [1990s, sierra, trophy-bass]
 ---
 # Sierra Sports Bass Fishing
 
-<small style="color: gray">Last updated: November 1, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -137,7 +137,7 @@ The series influenced other fishing simulations and demonstrated that niche spor
 
 ## See Also
 
-- [[1997 - Driver's Education '98]]
+- [[1998 - Driver's Education '98]]
 - [[1998 - Grand Prix Legends]]
 - [[1998 - Sierra Sports Skiing 1999 Edition]]
 - [[1999 - Professional Bull Rider]]
@@ -165,4 +165,4 @@ The series influenced other fishing simulations and demonstrated that niche spor
 [^ref-22]: [RAWG.io](https://rawg.io/games/field-stream-trophy-bass-4) – User compatibility notes
 [^ref-23]: [Wikidata - Field & Stream: Trophy Bass 4](https://www.wikidata.org/wiki/Q105975048) – Platform (Microsoft Windows) and release date
 [^ref-24]: [Web Archive - GameZone Review](https://web.archive.org/web/20050216130239/http://pc.gamezone.com/gzreviews/r14108.htm) – Installation options, software and 3dfx modes
-[^ref-25]: [MobyGames - Front Page Sports: Trophy Bass 2](https://www.mobygames.com/game/20265/front-page-sports-trophy-bass-2/) – Release date: October 1996 (read via the MobyGames API)
+[^ref-25]: [MobyGames - Front Page Sports: Trophy Bass 2](https://www.mobygames.com/game/20265/front-page-sports-trophy-bass-2/) – Release date: October 1996

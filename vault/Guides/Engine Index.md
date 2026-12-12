@@ -1,11 +1,11 @@
 ---
 title: "Engine Index"
 type: index
-last_updated: "2026-12-09"
+last_updated: '2026-12-12'
 ---
 # Engine Index
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 A listing of Sierra games organized by engine, with technical specifications and compatibility information. It is not exhaustive: some vault games are not listed yet, and games whose engine no source documents are grouped at the end. Use ScummVM for most adventure games, DOSBox for simulations and sports titles.
 
@@ -447,7 +447,7 @@ No source names a shared engine; Sierra Chest lists these under "Unknown/unnamed
 - **2011** — [[2011 - Space Quest II VGA Remake|Space Quest II VGA (Infamous)]]
 - **2012** — [[2012 - Space Quest - Incinerations|Space Quest: Incinerations]]
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]]
-- **2016** — [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne]]
+- **2016** — [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne]]
 - **2019** — [[2019 - Mage's Initiation - Reign of the Elements|Mage's Initiation]]
 - **2021** — [[2021 - King's Quest IV Retold|King's Quest IV Retold]]
 - **2023** — [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]]

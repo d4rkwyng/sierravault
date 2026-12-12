@@ -7,11 +7,11 @@ headquarters: "Syracuse, New York, United States"
 notable_games: ["Quest for Infamy", "Order of the Thorne: The King's Challenge"]
 parent_company: null
 predecessor_company: "Infamous Adventures"
-last_updated: "2026-12-05"
+last_updated: '2026-12-12'
 ---
 # Infamous Quests
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -60,7 +60,7 @@ Hardcore Gaming 101 reports that *Quest for Infamy* "was honored with four Adven
 | Year | Game | Genre |
 |------|------|-------|
 | 2014 | [[2014 - Quest for Infamy\|Quest for Infamy]] | Adventure/RPG |
-| 2016 | [[2015 - Order of the Thorne - The King's Challenge\|Order of the Thorne: The King's Challenge]] | Adventure |
+| 2016 | [[2016 - Order of the Thorne - The King's Challenge\|Order of the Thorne: The King's Challenge]] | Adventure |
 | TBA | [[TBD - Quest for Infamy - Roehm to Ruin\|Quest for Infamy: Roehm to Ruin]] (unreleased)[^ref-21] | Adventure/RPG |
 | TBA | [[TBD - Order of the Thorne - Fortress of Fire\|Order of the Thorne: Fortress of Fire]] (unreleased; "in a real state of limbo", Oct 2025)[^ref-21] | Adventure |
 

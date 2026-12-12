@@ -1,14 +1,14 @@
 ---
 title: "Timeline 2000–present"
 type: reference
-last_updated: "2026-12-10"
+last_updated: '2026-12-12'
 description: "Post-acquisition Sierra catalog timeline — Vivendi era through Activision Blizzard mothballing, alumni studios continuing the lineage, and Microsoft Gaming acquisition. Year by year through 2026."
 tags: [reference, timeline, post-sierra-history]
 ---
 
 # Timeline 2000–present
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -172,7 +172,7 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 
 **Major releases:**
 - [[2016 - Homeworld - Deserts of Kharak|Homeworld: Deserts of Kharak]] (Blackbird Interactive / Gearbox)[^ref-114]
-- [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] (Infamous Quests; January 26, 2016)[^ref-32]
+- [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] (Infamous Quests; January 26, 2016)[^ref-32]
 - [[2016 - Hoyle Casino Games Collection|Hoyle Casino Games Collection]] (Encore)[^ref-115]
 - *King's Quest* (2015) Chapter V released October 25, 2016, followed by an epilogue on December 20, 2016[^ref-33]
 

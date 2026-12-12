@@ -10,14 +10,14 @@ series: Bolt Riley
 engine: Unity
 protagonist: Bolt Riley
 sierra_lineage: Alumni Project
-last_updated: '2026-12-03'
+last_updated: '2026-12-12'
 composer: [Omri Lahav]
 description: 'Bolt Riley: A Reggae Adventure is a classic 2D point-and-click adventure game co-designed by Quest for Glory creators Corey and Lori Cole, following a poor Jamaican boy on his pathway to reggae stardom.'
 tags: [2010s, adventure, coles, alumni, kickstarter, reggae]
 ---
 # Bolt Riley: A Reggae Adventure
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -177,7 +177,7 @@ Bolt Riley: A Reggae Adventure - Chapter 1 is available for purchase on:
 - [[2014 - Moebius - Empire Rising]]
 - [[2014 - Quest for Infamy]]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid]]
-- [[2015 - Order of the Thorne - The King's Challenge]]
+- [[2016 - Order of the Thorne - The King's Challenge]]
 - [[2019 - Mage's Initiation - Reign of the Elements]]
 - [[2022 - SpaceVenture]]
 - [[2023 - Colossal Cave 3D Adventure]]

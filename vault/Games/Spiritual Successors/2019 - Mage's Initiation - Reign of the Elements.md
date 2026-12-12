@@ -10,7 +10,7 @@ series: Mage's Initiation
 engine: Adventure Game Studio
 protagonist: D'arc
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-12'
 composer: [Brandon Blume]
 description: 'Mage''s Initiation: Reign of the Elements is an adventure/RPG hybrid
   developed and published by Himalaya Studios, released on January 30, 2019 for Windows, macOS and Linux.'
@@ -18,7 +18,7 @@ tags: [2010s, adventure, mages-initiation, rpg, sierra]
 ---
 # Mage's Initiation: Reign of the Elements
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -278,7 +278,7 @@ The game has a small but dedicated speedrunning community. The current Any% worl
 - [[2014 - Moebius - Empire Rising]]
 - [[2014 - Quest for Infamy]]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid]]
-- [[2015 - Order of the Thorne - The King's Challenge]]
+- [[2016 - Order of the Thorne - The King's Challenge]]
 - [[2018 - Bolt Riley - A Reggae Adventure]]
 - [[2018 - Hero-U - Rogue to Redemption]]
 - [[2022 - SpaceVenture]]

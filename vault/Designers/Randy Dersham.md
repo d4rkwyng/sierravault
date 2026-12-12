@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Rise of the Dragon", "Trophy Bass", "Front Page Sports: Trophy Rivers", "Social City"]
 companies: ["Dynamix", "Jeff Tunnell Productions", "Sierra On-Line", "Electronic Arts", "Acclaim", "Playdom", "Disney Interactive", "Zynga"]
-last_updated: "2026-12-03"
+last_updated: '2026-12-12'
 ---
 # Randy Dersham
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -95,7 +95,7 @@ Roles follow MobyGames.[^ref-21] A blank company cell means the source used here
 | 1997 | [[1997 - Sierra Pro Pilot 98\|Sierra Pro Pilot 98]] | "Thanks for welcoming subLOGIC staff to Dynamix" |
 | 1997 | [[1997 - Front Page Sports - Trophy Rivers\|Front Page Sports: Trophy Rivers]] | Executive Producer, Designer |
 | 1997 | Red Baron with Mission Builder | Director of Image Production |
-| 1998 | [[1997 - Driver's Education '98\|Driver's Education '98]] | Special Thanks |
+| 1998 | [[1998 - Driver's Education '98\|Driver's Education '98]] | Special Thanks |
 | 1998 | [[1998 - Police Quest - SWAT 2\|Police Quest: SWAT 2]] | Business Unit Manager |
 
 ### Other Credits (1999–2011)

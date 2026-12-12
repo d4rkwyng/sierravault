@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Front Page Sports: Baseball '94", "Front Page Sports: Football", "Outpost 2: Divided Destiny", "Microsoft Baseball 2001"]
 companies: ["Sierra On-Line", "Cinemaware", "Dynamix", "Viacom New Media", "Synergistic Software", "Microsoft", "Exile Interactive"]
-last_updated: "2026-12-02"
+last_updated: '2026-12-12'
 ---
 # Allen McPheeters
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -102,7 +102,7 @@ McPheeters is best remembered for his work on the Front Page Sports series with 
 | 1997 | [[1997 - Outpost 2 - Divided Destiny\|Outpost 2: Divided Destiny]] | Designer/Documentation |
 | 1997 | [[1997 - Front Page Sports - Football Pro '98\|Front Page Sports: Football Pro '98]] | Previous Additional Work |
 | 1997 | [[1997 - Front Page Sports - Baseball Pro '98\|Front Page Sports: Baseball Pro '98]] | Previous Work Credit |
-| 1998 | [[1997 - Driver's Education '98\|Driver's Education '98]] | Special Thanks |
+| 1998 | [[1998 - Driver's Education '98\|Driver's Education '98]] | Special Thanks |
 | cancelled | Sierra Sports: Baseball PRO 2000 | Producer[^ref-7] |
 
 ### Post-Sierra (1999–2005)[^ref-6]

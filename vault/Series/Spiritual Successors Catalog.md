@@ -7,12 +7,12 @@ first_release: 1993
 last_release: 2025
 total_games: 19
 genre: "Adventure (Sierra-tradition)"
-last_updated: "2026-12-09"
+last_updated: '2026-12-12'
 ---
 
 # Spiritual Successors Catalog
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -42,7 +42,7 @@ Direct sequels to Sierra-published games are not spiritual successors and are no
 | 2014 | [[2014 - Moebius - Empire Rising\|Moebius: Empire Rising]] | Pinkerton Road / Phoenix Online[^ref-11] | Jane Jensen | Mystery-conspiracy | Alumni |
 | 2014 | [[2014 - Quest for Infamy\|Quest for Infamy]] | Infamous Quests[^ref-34] | Infamous Adventures alumni[^ref-29] | Inspired by Sierra's Quest for Glory series[^ref-29] | Fan-developer |
 | 2015 | [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid\|Cluck Yegger]] | Guys From Andromeda LLC[^ref-17] | Mark Crowe (with GFA co-founder Chris Pope)[^ref-5] | Survival game from the SpaceVenture studio | Alumni |
-| 2016 | [[2015 - Order of the Thorne - The King's Challenge\|Order of the Thorne: The King's Challenge]] | Infamous Quests[^ref-16] | Infamous Adventures alumni[^ref-29] | King's Quest spiritual successor (Kickstarted 2015, released January 26, 2016) | Fan-developer |
+| 2016 | [[2016 - Order of the Thorne - The King's Challenge\|Order of the Thorne: The King's Challenge]] | Infamous Quests[^ref-16] | Infamous Adventures alumni[^ref-29] | King's Quest spiritual successor (Kickstarted 2015, released January 26, 2016) | Fan-developer |
 | 2018 | [[2018 - Bolt Riley - A Reggae Adventure\|Bolt Riley: A Reggae Adventure]] | Adventure Mob / Corbomite Games[^ref-14] | Co-designed by Corey & Lori Cole[^ref-14] | Music-themed adventure | Alumni |
 | 2018 | [[2018 - Hero-U - Rogue to Redemption\|Hero-U: Rogue to Redemption]] | Transolar Games[^ref-36] | Lori & Corey Cole[^ref-36] | Quest for Glory spiritual successor[^ref-12] | Alumni |
 | 2019 | [[2019 - Mage's Initiation - Reign of the Elements\|Mage's Initiation: Reign of the Elements]] | Himalaya Studios[^ref-15] | — | QFG-style RPG-adventure hybrid | Fan-developer |
@@ -74,7 +74,7 @@ Formed in 2004 as Phoenix Freeware Online to make the fan King's Quest sequel *T
 
 ### Infamous Quests
 
-Founded in 2012 by Steven Alexander and Shawn Mills, ex-members of [[Infamous Adventures]] (the group behind the [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III Remake]] and [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]]).[^ref-8] Their original games are [[2014 - Quest for Infamy|Quest for Infamy]] (2014) and [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] (released January 26, 2016).[^ref-8][^ref-16] In an October 15, 2025 Infamous Quests Patreon post, the studio wrote that it "couldn't go on as a full-time game development company" after *Order of the Thorne*; the *Quest for Infamy* prequel *Roehm to Ruin* "has been completed for a while, except for some voice acting," while *Fortress of Fire* is "in a real state of limbo."[^ref-19]
+Founded in 2012 by Steven Alexander and Shawn Mills, ex-members of [[Infamous Adventures]] (the group behind the [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III Remake]] and [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]]).[^ref-8] Their original games are [[2014 - Quest for Infamy|Quest for Infamy]] (2014) and [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] (released January 26, 2016).[^ref-8][^ref-16] In an October 15, 2025 Infamous Quests Patreon post, the studio wrote that it "couldn't go on as a full-time game development company" after *Order of the Thorne*; the *Quest for Infamy* prequel *Roehm to Ruin* "has been completed for a while, except for some voice acting," while *Fortress of Fire* is "in a real state of limbo."[^ref-19]
 
 ### Ken & Roberta Williams (Cygnus Entertainment)
 
@@ -124,7 +124,7 @@ Steam prices are list prices in US dollars. A dash in the GOG column means no GO
 | [[2014 - Moebius - Empire Rising\|Moebius: Empire Rising]] | $14.99; Windows, Mac, Linux[^ref-33] | Yes[^ref-42] |
 | [[2014 - Quest for Infamy\|Quest for Infamy]] | $9.99; Windows, Linux[^ref-34] | Yes[^ref-39] |
 | [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid\|Cluck Yegger]] | $2.99; Windows, Mac, Linux[^ref-17] | — |
-| [[2015 - Order of the Thorne - The King's Challenge\|Order of the Thorne: The King's Challenge]] | $9.99; Windows, Linux[^ref-16] | Yes[^ref-46] |
+| [[2016 - Order of the Thorne - The King's Challenge\|Order of the Thorne: The King's Challenge]] | $9.99; Windows, Linux[^ref-16] | Yes[^ref-46] |
 | [[2018 - Bolt Riley - A Reggae Adventure\|Bolt Riley: A Reggae Adventure]] | $4.99; Windows, Mac, Linux[^ref-14] | — |
 | [[2018 - Hero-U - Rogue to Redemption\|Hero-U: Rogue to Redemption]] | $29.99; Windows, Mac, Linux[^ref-36] | Yes[^ref-40] |
 | [[2019 - Mage's Initiation - Reign of the Elements\|Mage's Initiation: Reign of the Elements]] | $14.99; Windows, Mac, Linux[^ref-15] | Yes[^ref-44] |

@@ -5,11 +5,11 @@ founded: 2012
 headquarters: "Syracuse, New York, United States"
 parent_company: null
 predecessor_company: "Infamous Adventures"
-last_updated: '2026-11-12'
+last_updated: '2026-12-12'
 ---
 # Infamous Quests
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -24,7 +24,7 @@ The studio funded its debut game, *Quest for Infamy*, on Kickstarter in 2012, ra
 ## Games Published
 
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]] — Notes: Kickstarter-funded debut; Steam release published by [[Phoenix Online Publishing]], GOG/itch.io releases self-published[^ref-4][^ref-17]
-- **2016** — [[2015 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] — Notes: Self-published[^ref-7][^ref-8]
+- **2016** — [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] — Notes: Self-published[^ref-7][^ref-8]
 - **TBA** — [[TBD - Quest for Infamy - Roehm to Ruin|Quest for Infamy: Roehm to Ruin]] — Notes: Unreleased prequel to *Quest for Infamy*;[^ref-19] "completed for a while, except for some voice acting" (Oct 2025).[^ref-16] An April 2026 post on the studio's Patreon said studio time was booked for May to finish recording Mr. Roehm's lines;[^ref-20] itch.io still listed the game as "In development" in October 2026.[^ref-24]
 - **TBA** — [[TBD - Order of the Thorne - Fortress of Fire|Order of the Thorne: Fortress of Fire]] — Notes: Unreleased; billed as "The conclusion to the Order of the Thorne story!";[^ref-19] "in a real state of limbo" (Oct 2025)[^ref-16]
 

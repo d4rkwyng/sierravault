@@ -12,7 +12,7 @@ engine: Adventure Game Studio
 protagonist: Mr. Roehm
 composer: [James Mulvale]
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-07'
+last_updated: '2026-12-12'
 description: Quest for Infamy is a hybrid point-and-click adventure game and RPG developed
   by Infamous Quests and published by Phoenix Online Publishing in 2014, inspired by
   Sierra's Quest for Glory series and played from the perspective of an anti-hero.
@@ -20,7 +20,7 @@ tags: [2010s, adventure, rpg, sierra]
 ---
 # Quest for Infamy
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -195,7 +195,7 @@ The game was ported to Nintendo Switch, PlayStation 4/5, Xbox One and Xbox Serie
 - [[2013 - Fester Mudd - Curse of the Gold]]
 - [[2014 - Moebius - Empire Rising]]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid]]
-- [[2015 - Order of the Thorne - The King's Challenge]]
+- [[2016 - Order of the Thorne - The King's Challenge]]
 - [[2018 - Bolt Riley - A Reggae Adventure]]
 - [[2018 - Hero-U - Rogue to Redemption]]
 - [[TBD - Quest for Infamy - Roehm to Ruin]]

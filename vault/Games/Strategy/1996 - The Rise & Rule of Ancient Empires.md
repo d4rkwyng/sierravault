@@ -10,7 +10,7 @@ series: Standalone
 engine: null
 protagonist: Leader of one of six ancient cultures
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-19'
+last_updated: '2026-12-12'
 composer: [Keith Zizza]
 description: The Rise & Rule of Ancient Empires is a 1996 turn-based empire-building
   strategy game developed by Impressions Games and published by Sierra On-Line, in
@@ -19,7 +19,7 @@ tags: [1990s, sierra, standalone, strategy]
 ---
 # The Rise & Rule of Ancient Empires
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -176,7 +176,7 @@ The Rise & Rule of Ancient Empires was released at almost the same time as Civil
 
 - [[1994 - Alien Legacy]]
 - [[1995 - High Seas Trader]]
-- [[1996 - Birthright - The Gorgon's Alliance]]
+- [[1997 - Birthright - The Gorgon's Alliance]]
 - [[1996 - Space Bucks]]
 
 ## References

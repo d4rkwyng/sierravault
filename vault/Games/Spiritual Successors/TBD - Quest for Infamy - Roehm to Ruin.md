@@ -10,14 +10,14 @@ series: Quest for Infamy
 engine: Adventure Game Studio
 protagonist: Mr. Roehm
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-12'
 description: '*Quest for Infamy: Roehm to Ruin* is an unreleased point-and-click adventure
   RPG developed by Infamous Quests as a prequel to their 2014 title *Quest for Infamy*.'
 tags: [2020s, adventure, quest-for-infamy, rpg, sierra]
 ---
 # Quest for Infamy: Roehm to Ruin
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -183,7 +183,7 @@ The King's Quest Omnipedia lists the series among its "King's Quest Style Games"
 ## See Also
 
 - [[2014 - Quest for Infamy|← Original: Quest for Infamy (2014)]] — original Infamous Quests release that this prequel feeds into
-- [[2015 - Order of the Thorne - The King's Challenge]] — Infamous Quests sister-series release
+- [[2016 - Order of the Thorne - The King's Challenge]] — Infamous Quests sister-series release
 - [[TBD - Order of the Thorne - Fortress of Fire]] — Infamous Quests' other in-development title
 - [[Infamous Quests]] — developer
 - [[1993 - Blue Force]]

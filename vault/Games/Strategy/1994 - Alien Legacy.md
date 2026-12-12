@@ -11,7 +11,7 @@ series: Standalone
 engine: null
 protagonist: Captain of UNS Calypso
 sierra_lineage: Sierra Published
-last_updated: '2026-11-20'
+last_updated: '2026-12-12'
 description: Alien Legacy is a 1994 science fiction real-time strategy game for DOS, developed
   by Ybarra Productions under producer Joe Ybarra and published by Sierra On-Line, in which the
   captain of the seedship UNS Calypso colonizes the Beta Caeli system.
@@ -19,7 +19,7 @@ tags: [1990s, sierra, standalone, strategy]
 ---
 # Alien Legacy
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -274,7 +274,7 @@ Alien Legacy is remembered as an ambitious hybrid of colony management, planetar
 ## See Also
 
 - [[1995 - High Seas Trader]]
-- [[1996 - Birthright - The Gorgon's Alliance]]
+- [[1997 - Birthright - The Gorgon's Alliance]]
 - [[1996 - Space Bucks]]
 - [[1996 - The Rise & Rule of Ancient Empires]]
 

@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-09'
+last_updated: '2026-12-12'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -379,7 +379,7 @@ Sierra bought Impressions in 1995.[^ref-16] Earlier Impressions games were publi
 - **1994** — [[1994 - Alien Legacy|Alien Legacy]] — Notes: Space colony sim
 - **1996** — [[1996 - The Rise & Rule of Ancient Empires|Rise & Rule of Ancient Empires]] — Notes: Strategy
 - **1996** — [[1996 - Robert E. Lee - Civil War General|Civil War General]] — Notes: Wargame
-- **1997** — [[1996 - Birthright - The Gorgon's Alliance|Birthright]] — Notes: D&D strategy
+- **1997** — [[1997 - Birthright - The Gorgon's Alliance|Birthright]] — Notes: D&D strategy
 - **1997** — [[1997 - Civil War Generals 2 - Grant–Lee–Sherman|Civil War Generals 2]] — Notes: Wargame
 - **1997** — [[1997 - Lords of Magic|Lords of Magic]] — Notes: Fantasy strategy
 - **1997** — [[1997 - Outpost 2 - Divided Destiny|Outpost 2]] — Notes: Colony sim sequel

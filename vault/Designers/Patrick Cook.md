@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Front Page Sports: Football Pro", "Outpost 2: Divided Destiny", "Microsoft Flight Simulator X"]
 companies: ["Cinemaware", "Dynamix", "Sierra On-Line", "Microsoft Game Studios"]
-last_updated: "2026-12-02"
+last_updated: '2026-12-12'
 ---
 # Patrick Cook
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 12, 2026</small>
 
 ## Overview
 
@@ -106,7 +106,7 @@ Credits follow MobyGames.[^ref-2]
 - **1997** — [[1997 - Front Page Sports - Football Pro '98|Front Page Sports: Football Pro '98]] — Role: Original Concept
 - **1997** — [[1997 - Front Page Sports - Baseball Pro '98|Front Page Sports: Baseball Pro '98]] — Role: Previous Work
 - **1997** — [[1997 - Outpost 2 - Divided Destiny|Outpost 2: Divided Destiny]] — Role: Director, Designer
-- **1998** — [[1997 - Driver's Education '98|Driver's Education '98]] — Role: Special Thanks
+- **1998** — [[1998 - Driver's Education '98|Driver's Education '98]] — Role: Special Thanks
 - **2000** — [[2000 - 3-D Ultra Lionel TrainTown Deluxe|3-D Ultra Lionel TrainTown Deluxe]] — Role: Contributor (Original TrainTown)
 
 ### Microsoft Game Studios and later (2000–2013)
