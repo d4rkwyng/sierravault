@@ -96,12 +96,12 @@ The Gaming Outsider awarded 8.0/10 after 22 hours of play, declaring "Himalaya S
 
 ### Modern Assessment
 
-The game has maintained a modest but dedicated following among fans of classic adventure games. User reviews on Steam show 89% positive ratings from 110 reviews (as of October 2026)[^ref-8], while GOG.com users have praised its "Quest-like charm" despite acknowledging combat issues[^ref-24].
+The game has maintained a modest but dedicated following among fans of classic adventure games. User reviews on Steam show 89% positive ratings from 110 reviews[^ref-8], while GOG.com users have praised its "Quest-like charm" despite acknowledging combat issues[^ref-24].
 
 **Aggregate Scores:**
 - **Metacritic:** 70/100 (based on 8 critic reviews)[^ref-6]
 - **OpenCritic:** 62/100[^ref-24]
-- **Steam User Reviews:** 89% positive (110 reviews, October 2026)[^ref-8]
+- **Steam User Reviews:** 89% positive (110 reviews)[^ref-8]
 - **Metacritic User Score:** 7.8/10 (14 ratings)[^ref-6]
 - **MobyGames Critics Average:** 72%[^ref-1]
 
@@ -147,7 +147,7 @@ The soundtrack, composed entirely by Brandon Blume, spans over 2 hours and 20 mi
 
 **System Requirements (Steam store listing):**[^ref-8]
 - **Windows:** Windows XP or higher; Pentium or higher; 64 MB RAM (128 MB recommended); graphics 640×400, 32-bit color, 700 MHz (1280×800, 1200 MHz recommended); DirectX 8.0; DirectX-compatible sound card
-- **macOS:** OS X 10.11; 2 GHz CPU; 2 GB RAM; video card with 256 MB RAM; digital sound card
+- **macOS:** OS X 10.11; 2 GHz CPU; 2 GB RAM; video card with 256 MB RAM; digital sound card; the Steam store notes the game is not compatible with macOS 10.15 Catalina or above[^ref-8]
 - **Linux:** Debian 9 / Ubuntu 16 / SteamOS; Pentium or higher; 64 MB RAM (128 MB recommended); OpenGL 2.x compliant 3D card
 - **Storage:** 2 GB available space (all platforms)
 - GOG's Windows listing gives DirectX 6.0 instead[^ref-24]
@@ -290,7 +290,7 @@ The game has a small but dedicated speedrunning community. The current Any% worl
 [^ref-1]: [MobyGames – Mage's Initiation: Reign of the Elements](https://www.mobygames.com/game/121392/mages-initiation-reign-of-the-elements/) – release dates, developer/publisher credits, engine, platforms, critics average
 [^ref-2]: [Adventure Gamers – Hands-on Preview](https://web.archive.org/web/20220510074415/https://adventuregamers.com/articles/view/36793) – release date, development timeline, combat system, violence optional feature
 [^ref-3]: [Adventure Gamers – Review (Archived)](https://web.archive.org/web/20190603085211/https://adventuregamers.com/articles/view/37028) – rated "Very good", 4.0 stars out of 5 (page rating data), development length comparison, "2019's first great delight", running animation criticism, combat and setting details
-[^ref-4]: [Kicktraq – Campaign Data](http://www.kicktraq.com/projects/2112639455/mages-initiation-a-classic-sierra-style-adventure/) – funding amount, backer count, campaign dates
+[^ref-4]: [Kicktraq – Campaign Data (Wayback)](https://web.archive.org/web/20200927194329/http://www.kicktraq.com/projects/2112639455/mages-initiation-a-classic-sierra-style-adventure/) – funding amount, backer count, campaign dates
 [^ref-5]: [Arcade Attack – Developer Interview](https://web.archive.org/web/20191208081831/https://www.arcadeattack.co.uk/mages-initiation/) – development timeline, Harry Potter inspiration, fan poll, developer quotes, legal history
 [^ref-6]: [Metacritic – Mage's Initiation](https://www.metacritic.com/game/mages-initiation-reign-of-the-elements/) – aggregate scores, individual review scores, user score
 [^ref-7]: [Himalaya Studios Official Website](http://www.himalayastudios.com/games/mages/) – story details, quest items, collector's edition contents
@@ -318,10 +318,10 @@ The game has a small but dedicated speedrunning community. The current Any% worl
 [^ref-30]: [Bandcamp – Composer Bio](https://brandonblume.bandcamp.com/track/fire-mage-sidequest-untethered-spirit) – composer location (Manitoba), home studio
 [^ref-31]: [RPG Codex Forum – Page 11](https://rpgcodex.net/forums/threads/mages-initiation-a-classic-sierra-style-adventure-rpg.80697/page-11) – v1.1 patch notes, forum comments on player counts and the development cycle
 [^ref-32]: [VOGONS Forum](https://www.vogons.org/viewtopic.php?t=65041) – launch platforms, development time, composer identity
-[^ref-33]: [Speedrun.com – Water Any% run](https://www.speedrun.com/mages_initiation_reign_of_the_elements/run/z05ow5om) – 41:17 Water record by davidtki, runner quote; [Earth Any% run](https://www.speedrun.com/mages_initiation_reign_of_the_elements/runs/yon7q75z) – 54:49 by legostevey (2023-06-11)
+[^ref-33]: [Speedrun.com – Water Any% run](https://www.speedrun.com/mages_initiation_reign_of_the_elements/run/z05ow5om) – 41:17 Water record by davidtki, runner quote; [Earth Any% run](https://www.speedrun.com/mages_initiation_reign_of_the_elements/runs/yon7q75z) – 54:49 by legostevey
 [^ref-34]: [MobyGames – Credits (Windows)](https://www.mobygames.com/game/121392/mages-initiation-reign-of-the-elements/credits/windows/) – writer, game design, producers, lead artist, cutscene and soundtrack credits, voice cast
 [^ref-35]: [PC Invasion – Mage's Initiation: Reign Of The Elements Review – A Sparkle Of Magic (now hosted at Prima Games)](https://primagames.com/featured/mages-initiation-reign-elements-review) – Tim McDonald review, byline dated Jan 30, 2019 (Metacritic lists it as Jan 31); "lost Sierra title" and "uninteresting slog" quotes
 [^ref-36]: [PC Gamer – Mage's Initiation is an adventure-RPG inspired by Quest for Glory](https://www.pcgamer.com/mages-initiation-is-an-adventure-rpg-inspired-by-quest-for-glory/) – Fraser Brown, Nov 30, 2018; three switchable interfaces, no parser
 [^ref-37]: [Adventure Gamers – The Silver Aggies (Archived)](https://web.archive.org/web/20211117161135/https://adventuregamers.com/aggie-awards/view/the-silver-aggies) – 2019 Best Retro-Styled Adventures tied winner with Feria d'Arles; "Himalaya Studios' second commercial endeavour"; no Readers' Choice award
-[^ref-38]: [Steam News – Patch v1.0b Now Available on "beta" branch (Windows Only)](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2461683368403653990) – v1.0b announcement; dated 2019-02-12 in Steam's news feed (appid 270610); "no combat" mode, Windows-only beta branch
-[^ref-39]: [Steam News – Mage's Initiation v.1.1 Update Released](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2480825216188831976) – v1.1 announcement; dated 2019-02-21 in Steam's news feed (appid 270610); available on Windows, Linux and Mac
+[^ref-38]: [Steam News – Patch v1.0b Now Available on "beta" branch (Windows Only)](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2461683368403653990) – v1.0b announcement, posted February 12, 2019; "no combat" mode, Windows-only beta branch
+[^ref-39]: [Steam News – Mage's Initiation v.1.1 Update Released](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2480825216188831976) – v1.1 announcement, posted February 21, 2019; available on Windows, Linux and Mac
