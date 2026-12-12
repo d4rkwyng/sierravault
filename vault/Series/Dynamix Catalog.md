@@ -186,7 +186,7 @@ Sources for the table: Wikipedia's list of Dynamix games[^ref-1] and MobyGames.[
 
 ## Playing Today
 
-As of November 11, 2026, GOG sells these catalog games:
+GOG sells these catalog games:
 
 - [[1990 - Rise of the Dragon]] ([GOG](https://www.gog.com/en/game/rise_of_the_dragon))[^ref-38]
 - [[1991 - The Adventures of Willy Beamish]] ([GOG](https://www.gog.com/en/game/the_adventures_of_willy_beamish))[^ref-39]
@@ -196,7 +196,7 @@ As of November 11, 2026, GOG sells these catalog games:
 - [[1996 - MissionForce - Cyberstorm]] ([GOG](https://www.gog.com/en/game/missionforce_cyberstorm))[^ref-43]
 - [[1997 - Outpost 2 - Divided Destiny]] ([GOG](https://www.gog.com/en/game/outpost_2_divided_destiny))[^ref-44]
 
-On Steam, the *Red Baron Pack* by Mad Otter Games is listed ([store page](https://store.steampowered.com/app/263940/)), as is the later, non-Dynamix [[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]] ([store page](https://store.steampowered.com/app/2687970/)).[^ref-45][^ref-46] A search of GOG's catalog on the same date found no listing for the Tribes, Starsiege, Aces, Incredible Machine or Rama games, and a Steam store search found no listing for the other Dynamix titles above.
+On Steam, the *Red Baron Pack* by Mad Otter Games is listed ([store page](https://store.steampowered.com/app/263940/)), as is the later, non-Dynamix [[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]] ([store page](https://store.steampowered.com/app/2687970/)).[^ref-45][^ref-46]
 
 ## Studio History
 
@@ -257,9 +257,9 @@ Several Dynamix veterans, Tunnell among them, stayed in Eugene and founded Garag
 [^ref-32]: [MobyGames — The Incredible Machine](https://www.mobygames.com/game/2473/) — DOS 1992; "Developed by Dynamix, Inc.", published by Sierra On-Line
 [^ref-33]: [MobyGames — Pete Rose Pennant Fever](https://www.mobygames.com/game/4375/) — DOS 1988-10; developed by Dynamix, published by Gamestar
 [^ref-34]: [MobyGames — Motocross](https://www.mobygames.com/game/1915/) — DOS 1989-06; developed by Dynamix, published by Gamestar
-[^ref-35]: [MobyGames — Championship Baseball](https://www.mobygames.com/game/1901/) — Atari ST 1987, Amiga 1988; developed by Gamestar, ported by Dynamix, published by Activision
-[^ref-36]: [MobyGames — GBA Championship Basketball: Two-on-Two](https://www.mobygames.com/game/9031/) — Amiga and Atari ST 1986-10; developed by Gamestar, ported by Dynamix, published by Activision
-[^ref-37]: [MobyGames — The Train: Escape to Normandy](https://www.mobygames.com/game/2276/) — DOS 1988; developed by Artech, ported by Dynamix, published by Accolade
+[^ref-35]: [MobyGames — Championship Baseball](https://www.mobygames.com/game/1901/) — Atari ST 1987, Amiga 1988; developed by Gamestar, published by Activision; Wikipedia's Dynamix games list credits the Dynamix version
+[^ref-36]: [MobyGames — GBA Championship Basketball: Two-on-Two](https://www.mobygames.com/game/9031/) — Amiga and Atari ST 1986-10; developed by Gamestar, published by Activision; Wikipedia's Dynamix games list credits the Dynamix version
+[^ref-37]: [MobyGames — The Train: Escape to Normandy](https://www.mobygames.com/game/2276/) — DOS 1988; developed by Artech, published by Accolade; Wikipedia's Dynamix games list credits the Dynamix version
 [^ref-38]: [GOG — Rise of the Dragon](https://www.gog.com/en/game/rise_of_the_dragon) — store page; developer listed as Dynamix
 [^ref-39]: [GOG — The Adventures of Willy Beamish](https://www.gog.com/en/game/the_adventures_of_willy_beamish) — store page; developer listed as Dynamix
 [^ref-40]: [GOG — Heart of China](https://www.gog.com/en/game/heart_of_china) — store page; developer listed as Dynamix
@@ -267,5 +267,5 @@ Several Dynamix veterans, Tunnell among them, stayed in Eugene and founded Garag
 [^ref-42]: [GOG — Red Baron Pack](https://www.gog.com/en/game/red_baron_pack) — store page; "pack includes Red Baron 1, Red Baron: Mission Builder and Red Baron 3D"
 [^ref-43]: [GOG — MissionForce: CyberStorm](https://www.gog.com/en/game/missionforce_cyberstorm) — store page; developer listed as Dynamix
 [^ref-44]: [GOG — Outpost 2: Divided Destiny](https://www.gog.com/en/game/outpost_2_divided_destiny) — store page
-[^ref-45]: [Steam — Red Baron Pack](https://store.steampowered.com/app/263940/) — Mad Otter Games, released January 7, 2016; original Red Baron, Red Baron 3D and Mission Builder
+[^ref-45]: [Steam — Red Baron Pack](https://store.steampowered.com/app/263940/) — Mad Otter Games; the store page shows the original December 19, 1990 date, and [SteamDB](https://steamdb.info/app/263940/info/) lists the Steam release as January 7, 2016; original Red Baron, Red Baron 3D and Mission Builder
 [^ref-46]: [Steam — TRIBES 3: Rivals](https://store.steampowered.com/app/2687970/) — Prophecy Games, released March 12, 2024
