@@ -11,7 +11,7 @@ engine: SCI2.1
 protagonist: Player
 sierra_lineage: Core Sierra
 last_updated: '2026-12-09'
-aliases: ["1992 - Hoyle Bridge"]
+aliases: ["1992 - Hoyle Bridge", "games/hoyle/1992-hoyle-bridge"]
 composer: [Johnathan Cunningham]
 description: Hoyle Bridge is a 1996 contract bridge game for Windows 3.x and Windows
   95 from Sierra On-Line, a Sierra Originals release derived from Hoyle Classic Games

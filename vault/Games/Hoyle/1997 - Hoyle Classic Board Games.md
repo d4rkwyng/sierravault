@@ -11,7 +11,7 @@ engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
 last_updated: '2026-12-09'
-aliases: ["1998 - Hoyle Classic Board Games"]
+aliases: ["1998 - Hoyle Classic Board Games", "games/hoyle/1998-hoyle-classic-board-games"]
 description: Hoyle Classic Board Games is a 1997 Windows collection of ten traditional board games, plus two bonus card games, developed and published by Sierra On-Line under its Hoyle brand.
 tags: [1990s, hoyle, sierra, board-games]
 ---

@@ -11,7 +11,7 @@ engine: SCI2.1
 protagonist: N/A
 sierra_lineage: Core Sierra
 last_updated: '2026-12-11'
-aliases: ["Hoyle Official Book of Games Volume 5", "Hoyle Official Book of Games Volume 5 (Hoyle Solitaire)", "Hoyle Volume 5"]
+aliases: ["Hoyle Official Book of Games Volume 5", "Hoyle Official Book of Games Volume 5 (Hoyle Solitaire)", "Hoyle Volume 5", "games/hoyle/1993-hoyle-official-book-of-games-volume-5", "games/hoyle/1996-hoyle-official-book-of-games-volume-5"]
 composer: [Johnathan Cunningham]
 description: Hoyle Solitaire is a 1996 Sierra On-Line card game collection, the Windows
   version of Hoyle Official Book of Games Volume 2 with its 28 solitaire games.
