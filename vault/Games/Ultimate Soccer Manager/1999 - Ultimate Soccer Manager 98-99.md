@@ -10,7 +10,7 @@ series: Ultimate Soccer Manager
 engine: USM98 engine (unchanged)
 protagonist: Player-created Manager
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-01'
+last_updated: '2026-12-13'
 description: Ultimate Soccer Manager 98-99 (version 2.00) is a season update to Ultimate
   Soccer Manager 98 by Impressions Games, adding 1998-99 data and the Dutch league;
   it was sold both as a full game and as an add-on that installs over USM98.
@@ -18,7 +18,7 @@ tags: [1990s, sierra, ultimate-soccer-manager]
 ---
 # Ultimate Soccer Manager 98-99
 
-<small style="color: gray">Last updated: November 1, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ Home of the Underdogs, whose review appears on several download sites, calls the
 **Aggregate Scores:**
 - **MobyGames:** Moby Score 6.8; critics 65% (5 ratings); players 3.6/5 (3 ratings)[^ref-4][^ref-29]
 - **Home of the Underdogs:** 9.08 (1,324 user votes)[^ref-31]
-- **MyAbandonware:** 4.47/5 (user rating)[^ref-5]
+- **MyAbandonware:** 4.5/5 (100 votes)[^ref-5]
 
 ## Development
 
@@ -139,7 +139,7 @@ A successor, USM 2000, was in development but was cancelled. A former developer 
 
 ### Sales and Commercial Impact
 
-No sales figures are published. CVG's UK PC CD-ROM chart in March 1999 shows "Ultimate Soccer: Add On" (Cendant) as a new entry at number 2.[^ref-24]
+CVG's UK PC CD-ROM chart in March 1999 shows "Ultimate Soccer: Add On" (Cendant) as a new entry at number 2.[^ref-24]
 
 ### Fan Projects
 
@@ -185,9 +185,9 @@ No sales figures are published. CVG's UK PC CD-ROM chart in March 1999 shows "Ul
 [^ref-23]: [Computer and Video Games #208, March 1999, p.57 – "Ultimate Soccer Manager '99 Season Edition" (Internet Archive)](https://archive.org/details/Computer_and_Video_Games_Issue_208_1999-03_EMAP_Images_GB/page/n56/mode/1up) – review by Alex Huhtala; 3/5; £29.99 (£14.99 add-on edition); published by Sierra
 [^ref-24]: [Computer and Video Games #208, March 1999, p.16 – UK PC CD-ROM Top Ten (Internet Archive)](https://archive.org/details/Computer_and_Video_Games_Issue_208_1999-03_EMAP_Images_GB/page/n83/mode/1up) – "Ultimate Soccer: Add On" (Cendant), new entry at no. 2
 [^ref-25]: [Computer and Video Games #204, November 1998, p.40 – Checkpoint release schedule (Internet Archive)](https://archive.org/details/Computer_and_Video_Games_Issue_204_1998-11_EMAP_Images_GB/page/n39/mode/1up) – "USM 98/99 Add On (Cendant)", 23 October 1998
-[^ref-26]: [Official Ultimate Soccer Manager '98 site – "What's New for '98" (Wayback, 6 Dec 1998)](https://web.archive.org/web/19981206022418/http://www.ultimatesoccer.com:80/new'98.htm) – USM98's six leagues incl. Spain; coach mode
-[^ref-27]: [USM Online – Future USM (Wayback, 8 Apr 2001)](https://web.archive.org/web/20010408162535/http://usm.footymanager.net/future.html) – USM 2000 cancellation account; planned 3D match engine
-[^ref-28]: [USM Online – Home (Wayback, 9 Apr 2001)](https://web.archive.org/web/20010409041120/http://usm.footymanager.net/index.html) – Mega Update; series removed from Sierra/Havas sales plans
+[^ref-26]: [Official Ultimate Soccer Manager '98 site – "What's New for '98"](https://web.archive.org/web/19981206022418/http://www.ultimatesoccer.com:80/new'98.htm) – USM98's six leagues incl. Spain; coach mode
+[^ref-27]: [USM Online – Future USM](https://web.archive.org/web/20010408162535/http://usm.footymanager.net/future.html) – USM 2000 cancellation account; planned 3D match engine
+[^ref-28]: [USM Online – Home](https://web.archive.org/web/20010409041120/http://usm.footymanager.net/index.html) – Mega Update; series removed from Sierra/Havas sales plans
 [^ref-29]: [MobyGames – Ultimate Soccer Manager 98-99 Reviews](https://www.mobygames.com/game/20806/ultimate-soccer-manager-98-99/reviews/) – five critic scores, 65% average
 [^ref-30]: [MobyGames – Ultimate Soccer Manager 98-99 Credits](https://www.mobygames.com/game/20806/ultimate-soccer-manager-98-99/credits/windows/) – "We don't have any credits for this game yet"
 [^ref-31]: [Home of the Underdogs – Ultimate Soccer Manager 98-99](https://www.homeoftheunderdogs.net/game.php?id=2698) – review, designer names, user rating
@@ -195,4 +195,4 @@ No sales figures are published. CVG's UK PC CD-ROM chart in March 1999 shows "Ul
 [^ref-33]: [Computer and Video Games #204, November 1998, Freeplay p.4 – Tips: "Ultimate Soccer Manager 98" (Internet Archive)](https://archive.org/details/Computer_and_Video_Games_Issue_204_1998-11_EMAP_Images_GB/page/n87/mode/1up) – reader tip: coach pay rise to £999,999,999 per week, "around £20 million" paid in weekly
 [^ref-34]: [PC Zone #60 (February 1998), "First Encounter" preview, p. 38 (Internet Archive)](https://archive.org/details/PC_Zone_60_February_1998/page/n39/mode/2up) – USM98 preview: "leagues from England, Scotland, Italy, France, Spain and Germany"
 [^ref-35]: [PC Review #83 (July 1998), review, p. 47 (Internet Archive)](https://archive.org/details/pc-review-83/page/n46/mode/2up) – USM98 review: "half a dozen different countries (England, Scotland, Italy, France, Spain and Germany)"
-[^ref-36]: [Ultimate PC #9 (May 1998), review, pp. 84–86 (Internet Archive)](https://archive.org/details/ultimate-pc-09/page/n83/mode/2up) – USM98 review: "six national leagues all running concurrently"
+[^ref-36]: [Ultimate PC #9 (May 1998), review, pp. 84–86 (Internet Archive)](https://archive.org/details/ultimate-pc-09/page/n83/mode/2up) – USM98 review: players can pick "any team from the English, Scottish, Spanish, German, French and Italian leagues"; "six leagues running concurrently"
