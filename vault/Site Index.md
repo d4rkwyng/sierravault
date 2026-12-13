@@ -299,7 +299,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 - **1989** — [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]] — Last Updated: 2026-11-12
 - **1989** — [[1989 - Die Hard|Die Hard]] — Last Updated: 2026-11-12
-- **1989** — [[1989 - MechWarrior|MechWarrior]] — Last Updated: 2026-11-01
+- **1989** — [[1989 - MechWarrior|MechWarrior]] — Last Updated: 2026-12-13
 - **1990** — [[1990 - Rise of the Dragon|Rise of the Dragon]] — Last Updated: 2026-11-12
 - **1991** — [[1991 - Heart of China|Heart of China]] — Last Updated: 2026-11-12
 - **1991** — [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Last Updated: 2026-11-13
