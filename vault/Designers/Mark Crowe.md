@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Space Quest series", "Police Quest III: The Kindred", "Earthsiege series", "Godzilla: Destroy All Monsters Melee", "Rampage: Total Destruction"]
 companies: ["Sierra On-Line", "Dynamix", "Pipeworks Software", "Guys From Andromeda"]
-last_updated: '2026-11-11'
+last_updated: '2026-12-13'
 ---
 # Mark Crowe
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -155,25 +155,25 @@ Credits follow MobyGames unless noted.[^ref-16]
 
 [^ref-1]: [Wikipedia - Mark Crowe](https://en.wikipedia.org/wiki/Mark_Crowe) — Art Director on The Black Cauldron, 1999 layoffs, former Dynamix co-workers at Pipeworks, Guys From Andromeda (2012) with Chris Pope, Cluck Yegger (2015)
 [^ref-2]: [Sierra Gamers - Mark Crowe](https://www.sierragamers.com/mark-crowe/) — Sierra credits by role, copied from MobyGames (Jones in the Fast Lane video and CD-ROM audio credits, Police Quest II)
-[^ref-5]: [MobyGames - Mark Crowe (Wayback, November 2025)](https://web.archive.org/web/20251104220326/https://www.mobygames.com/person/2192/mark-crowe/) — Biography: began as an illustrator in Sierra's marketing department; "Crowe doing artwork, Murphy programming, both designing"; designed SQ5 at Dynamix
-[^ref-6]: [Adventure Gamers - Mark Crowe Interview](https://web.archive.org/web/20250610050515/https://adventuregamers.com/article/mark_crowe) — Evan Dickens, December 2002: SoftPorn, marketing department, "space farce", LSL1 sight gags, SQ4 "masterpiece", Gary Owens, "perfectionist", SQ5 weakest
+[^ref-5]: [MobyGames - Mark Crowe](https://web.archive.org/web/20251104220326/https://www.mobygames.com/person/2192/mark-crowe/) — Biography: began as an illustrator in Sierra's marketing department; "Crowe doing artwork, Murphy programming, both designing"; designed SQ5 at Dynamix
+[^ref-6]: [Adventure Gamers - Mark Crowe Interview](https://web.archive.org/web/20250610050515/https://adventuregamers.com/article/mark_crowe) — Adventure Gamers staff, December 19, 2002: SoftPorn, marketing department, "space farce", LSL1 sight gags, SQ4 "masterpiece", Gary Owens, "perfectionist", SQ5 weakest
 [^ref-7]: [Game Developer - How Space Quest's Creative Duo Buried the Hatchet](https://www.gamedeveloper.com/business/how-em-space-quest-em-s-creative-duo-buried-the-hatchet-after-20-years-apart) — June 2012: reunion quotes ("our partnership that made these games great", "full circle")
 [^ref-8]: [Choicest Games - Where Are They Now: Mark Crowe](https://www.choicestgames.com/2014/08/where-are-they-now-mark-crowe.html) — "started working for Sierra's marketing department as an illustrator back in 1983"
 [^ref-9]: [Adventure Classic Gaming - Mark Crowe & Scott Murphy Interview](https://www.adventureclassicgaming.com/index.php/site/interviews/729/) — 2012: move to Oregon and Dynamix, EarthSiege, 1999 layoff, Pipeworks (2000), Godzilla, Rampage
 [^ref-11]: [The Virtual Broomcloset - Mark Crowe interview (2000)](https://www.wiw.org/~jess/markcrowe.html) — Fan-site interview by Jess: hired 1982, "never even seen a computer", Black Cauldron art director, influences, SQ4 "most difficult birth", Gary Owens
-[^ref-16]: [MobyGames Credits](https://www.mobygames.com/person/2192/mark-crowe/credits/) — Credits by role, 146 credits on 47 games (dossier copy; programming credit on SQ3 only)
+[^ref-16]: [MobyGames Credits](https://www.mobygames.com/person/2192/mark-crowe/credits/) — Credits by role; programming credit on SQ3 only
 [^ref-17]: [Pipeworks - Making of the Godzilla Trilogy](https://www.pipeworks.com/making-the-godzilla-trilogy/) — Simon Strange: "Mark Crowe decided on game locations"
-[^ref-18]: [Eugene Register-Guard (Wayback)](http://web.archive.org/web/20210719123412/http://projects.registerguard.com/csp/cms/sites/web/business/13169467-41/story.csp) — "Pipeworks' studio design director Mark Crowe and local writer Blake Hutchins wrote the script"
+[^ref-18]: [Eugene Register-Guard](http://web.archive.org/web/20210719123412/http://projects.registerguard.com/csp/cms/sites/web/business/13169467-41/story.csp) — "Pipeworks' studio design director Mark Crowe and local writer Blake Hutchins wrote the script"
 [^ref-19]: [Kickstarter - SpaceVenture](https://www.kickstarter.com/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que) — Successful 2012 funding campaign
 [^ref-22]: [IGN Interview - Pipeworks Makes Monsters](https://www.ign.com/articles/2002/10/03/interview-pipeworks-makes-monsters) — October 3, 2002: "Mark Crowe, lead designer" on Godzilla
 [^ref-23]: [The Sierra Newsletter, Vol. 2 No. 1, Spring 1989 – "The Men Who Designed Space Quest 3"](https://archive.org/details/Sierra_Newsletter_The_Volume_2_Number_1_Spring_1989_1989_Sierra_On-Line_US) — Crowe: "I started with Sierra six years ago working for the Art Department"; Winnie the Pooh, KQ II, Black Cauldron
 [^ref-24]: [Time Extension - SpaceVenture Releasing To Backers Next Month](https://www.timeextension.com/news/2022/08/spaceventure-releasing-to-backers-next-month-after-a-decade-in-development) — August 24, 2022: Windows version to backers on September 16, 2022
 [^ref-25]: [Kotaku - 12 Years Late, This Kickstarter-Funded Tribute…](https://kotaku.com/spaceventure-space-quest-kickstarter-steam-disaster-1851774747) — John Walker, April 4, 2025: Steam Early Access release on April 1, 2025
 [^ref-26]: [Steam - SpaceVenture](https://store.steampowered.com/app/1374960/SpaceVenture/) — Release date December 23, 2025 (full release)
-[^ref-27]: [MobyGames - Mixed-Up Mother Goose (VGA/CD-ROM, #1085)](https://www.mobygames.com/game/1085/mixed-up-mother-goose/) — VGA rewrite "featuring... complete digitized speech" (DOS 1991, Windows 3.x 1992); credits Crowe as Art Designer, Animator and Background Artist (read via the MobyGames API and a page copy)
-[^ref-28]: [Kickstarter - SpaceVenture (Wayback, June 16, 2012)](http://web.archive.org/web/20120616070424/http://www.kickstarter.com:80/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que) — "10,809 Backers $539,767 pledged of $500,000 goal... Funding Successful"
+[^ref-27]: [MobyGames - Mixed-Up Mother Goose (VGA/CD-ROM, #1085)](https://www.mobygames.com/game/1085/mixed-up-mother-goose/credits/) — "a totally rewritten version of the original Mixed Up Mother Goose, featuring enhanced MIDI soundtrack, VGA graphics, complete digitized speech"; DOS 1991, Windows 16-bit 1992; DOS credits (1991) list Crowe as Art Designer, Animator and Background Artist
+[^ref-28]: [Kickstarter - SpaceVenture](http://web.archive.org/web/20120616070424/http://www.kickstarter.com:80/projects/spaceventure/two-guys-spaceventure-by-the-creators-of-space-que) — "10,809 Backers $539,767 pledged of $500,000 goal... Funding Successful"
 [^ref-29]: [Guys From Andromeda - official site](http://guysfromandromeda.com/) — "Guys From Andromeda LLC co-founder Chris Pope"
 [^ref-30]: [Steam - Cluck Yegger in Escape From The Planet of The Poultroid](https://store.steampowered.com/app/416800/) — Developer and publisher: Guys From Andromeda LLC; released Nov 9, 2015
 [^ref-31]: [Retro365 - Police Quest: police officer turned game designer](https://retro365.blog/2021/09/06/bits-from-my-personal-collection-police-quest-police-officer-turned-game-designer/) — Ernst Krogtoft, September 6, 2021: Crowe advised Walls on PQ1 design; Crowe and Jane Jensen "stepped in" to finish PQ3
-[^ref-32]: [The Retro Hour - "I'd Never Even Seen a Computer Until I Worked at Sierra!" - Mark Crowe on Space Quest (YouTube)](https://www.youtube.com/watch?v=SgnDsrUes1k) — Podcast episode published November 3, 2025; episode description: Roberta Williams, Disney work, and the reunion that brought SpaceVenture to life (description only; episode not transcribed)
-[^ref-33]: [Dev Game Club - Ep 110: Interview with Mark Crowe](https://www.devgameclub.com/blog/2018/4/25/dgc-ep-110-interview-with-mark-crowe) — April 25, 2018 show notes: topics include first exposure to computers, meeting Scott, prototyping, origin of Roger Wilco, layoffs and the "cart debacle," SpaceVenture development (show notes only; audio not transcribed)
+[^ref-32]: [The Retro Hour - "I'd Never Even Seen a Computer Until I Worked at Sierra!" - Mark Crowe on Space Quest (YouTube)](https://www.youtube.com/watch?v=SgnDsrUes1k) — Podcast episode published November 3, 2025; episode description: Roberta Williams, Disney work, and the reunion that brought SpaceVenture to life
+[^ref-33]: [Dev Game Club - Ep 110: Interview with Mark Crowe](https://www.devgameclub.com/blog/2018/4/25/dgc-ep-110-interview-with-mark-crowe) — April 25, 2018 show notes: topics include first exposure to computers, meeting Scott, prototyping, origin of Roger Wilco, layoffs and the "cart debacle," SpaceVenture development
