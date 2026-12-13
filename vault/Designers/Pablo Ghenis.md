@@ -5,15 +5,15 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest V", "Quest for Glory II", "Space Quest IV", "Codename: ICEMAN"]
 companies: ["Sierra On-Line"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 ---
 # Pablo Ghenis
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
-Pablo Ghenis is a programmer who worked on the development system for Sierra On-Line's [[Sierra Creative Interpreter|SCI]] (Sierra Creative Interpreter) in the engine's early years.[^ref-1][^ref-27] MobyGames credits him on 22 games, nearly all for interpreter or development-system work, plus programming credits on Codename: ICEMAN and Conquests of the Longbow.[^ref-16][^ref-21]
+Pablo Ghenis is a programmer who worked on the development system for Sierra On-Line's [[Sierra Creative Interpreter|SCI]] (Sierra Creative Interpreter) in the engine's early years.[^ref-1][^ref-27] MobyGames credits him on 24 games, nearly all for interpreter or development-system work, plus programming credits on Codename: ICEMAN and Conquests of the Longbow.[^ref-1][^ref-21]
 
 His credits run from 1988 to 1991, from King's Quest IV and Leisure Suit Larry 2 through the VGA releases of King's Quest V and Space Quest IV.[^ref-15][^ref-16]
 
@@ -21,13 +21,13 @@ His credits run from 1988 to 1991, from King's Quest IV and Leisure Suit Larry 2
 
 ### Sierra On-Line (credits 1988–1991)
 
-At Sierra, Ghenis worked on the interpreter and development system that Sierra's designers and programmers used to build [[Sierra Creative Interpreter|SCI]] games.[^ref-1] His most frequent collaborators were fellow system programmers [[Jeff Stephenson]] and [[Bob Heitman|Robert Eric Heitman]] (22 games each), [[Ken Williams]] (20) and [[Corey Cole]] (17).[^ref-16]
+At Sierra, Ghenis worked on the interpreter and development system that Sierra's designers and programmers used to build [[Sierra Creative Interpreter|SCI]] games.[^ref-1] His most frequent collaborators were fellow system programmers [[Jeff Stephenson]] and [[Bob Heitman|Robert Eric Heitman]] (24 games each), [[Ken Williams]] (22), John Rettig (20) and [[Corey Cole]] (19).[^ref-30]
 
 His development-system credits cover titles in the King's Quest, Space Quest, Police Quest, Leisure Suit Larry and Quest for Glory series.[^ref-16] On Leisure Suit Larry Goes Looking for Love (1988), the manual lists him under "Game Development System" with Jeff Stephenson, Robert Heitman and Stuart Goldstein.[^ref-14][^ref-6] He also has a PC-9801 conversion credit on Police Quest 2.[^ref-15] The printed manuals for Leisure Suit Larry 3, Police Quest 2 and Conquests of Camelot also list him among the development-system credits.[^ref-27][^ref-29][^ref-28]
 
 Beyond systems work, Ghenis was one of three programmers on [[1990 - Codename - Iceman|Codename: ICEMAN]], with J. Mark Hood and [[Doug Oldfield]], on [[Jim Walls]]'s game; Sierra News Magazine's Autumn 1989 issue and the game's manual both list Ghenis, Mark Hood and Doug Oldfield as the game's programmers.[^ref-5][^ref-13][^ref-17] He is also credited with programming on Conquests of the Longbow (1991).[^ref-16][^ref-21]
 
-In an interview in the same Autumn 1989 issue, Sierra programmer Stuart Goldstein said: "Pablo Ghenis, another Sierra programmer, and I are writing a sequencer program for Sierra to market."[^ref-24] Whether that sequencer program ever shipped is unverified; no source found records its release.
+In an interview in the same Autumn 1989 issue, Sierra programmer Stuart Goldstein said: "Pablo Ghenis, another Sierra programmer, and I are writing a sequencer program for Sierra to market."[^ref-24]
 
 ## Notable Works
 
@@ -53,7 +53,7 @@ On the Hoyle card game series, Ghenis worked on development systems. On Volume 1
 
 ## Legacy
 
-Ghenis shares the credits of all 22 of his games with fellow system programmers Jeff Stephenson and Robert Eric Heitman, a record of the small team behind the interpreter and tools of Sierra's early SCI releases.[^ref-16]
+Ghenis shares the credits of all 24 of his games with fellow system programmers Jeff Stephenson and Robert Eric Heitman, a record of the small team behind the interpreter and tools of Sierra's early SCI releases.[^ref-30]
 
 ## Games
 
@@ -63,7 +63,7 @@ Roles as credited on MobyGames.[^ref-15][^ref-16] Years follow the vault's game 
 
 | Year | Title | Role |
 |------|-------|------|
-| 1988 | [[1988 - King's Quest IV - The Perils of Rosella\|King's Quest IV: The Perils of Rosella]] | Game Development System (2017 sheet); Interpreter / Development System (game credits page)[^ref-15][^ref-23] |
+| 1988 | [[1988 - King's Quest IV - The Perils of Rosella\|King's Quest IV: The Perils of Rosella]] | Game Development System (his MobyGames credits); Interpreter / Development System (game credits page)[^ref-15][^ref-23] |
 | 1988 | [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)\|Leisure Suit Larry 2]] | Game Development System[^ref-14] |
 | 1988 | [[1988 - Police Quest II - The Vengeance\|Police Quest 2: The Vengeance]] | Game Development System; PC-9801 Conversion[^ref-29] |
 | 1989 | [[1989 - The Colonel's Bequest\|The Colonel's Bequest]] | Interpreter / Development System[^ref-22] |
@@ -88,27 +88,28 @@ Roles as credited on MobyGames.[^ref-15][^ref-16] Years follow the vault's game 
 
 ## References
 
-[^ref-1]: [MobyGames - Pablo Ghenis](https://www.mobygames.com/person/2786/pablo-ghenis/) — Credits listing (22 games)
+[^ref-1]: [MobyGames - Pablo Ghenis](https://www.mobygames.com/person/2786/pablo-ghenis/) — Credits listing: "73 credits on 24 games"
 [^ref-5]: [MobyGames - Codename: Iceman Credits](https://www.mobygames.com/game/436/code-name-iceman/) — "Programming: J. Mark Hood, Pablo Ghenis, Doug Oldfield"; Development System
 [^ref-6]: [MobyGames - LSL2 Credits](https://www.mobygames.com/game/409/leisure-suit-larry-goes-looking-for-love-in-several-wrong-places/) — LSL2 Game Development System credit
 [^ref-7]: [MobyGames - King's Quest V Credits](https://www.mobygames.com/game/130/kings-quest-v-absence-makes-the-heart-go-yonder/) — KQ5 development system credits (ten names)
 [^ref-8]: [MobyGames - Quest for Glory II Credits](https://www.mobygames.com/game/169/quest-for-glory-ii-trial-by-fire/) — QFG2 Interpreter / Development System credits
 [^ref-9]: [MobyGames - Space Quest IV Credits](https://www.mobygames.com/game/143/space-quest-iv-roger-wilco-and-the-time-rippers/) — SQIV Development Team credits
-[^ref-10]: [MobyGames - Hoyle 2 Credits](https://www.mobygames.com/game/760/hoyle-official-book-of-games-volume-2-solitaire/) — Hoyle development system credits
+[^ref-10]: [MobyGames - Hoyle 2 Credits](https://www.mobygames.com/game/760/hoyle-official-book-of-games-volume-2-solitaire/credits/dos/) — DOS credits: "Development System | Jeff Stephenson, Robert Eric Heitman, Pablo Ghenis, John Hartin, Dan Foy, John Rettig, Corinna Abdul, Corey Cole"
 [^ref-13]: [Sierra News Magazine, Volume 2 Number 2 (Autumn 1989)](https://archive.org/details/Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989/page/n6/mode/2up) — p. 7, Codename: ICEMAN feature listing designer Jim Walls and programmers Pablo Ghenis, Mark Hood and Doug Oldfield
 [^ref-14]: [Leisure Suit Larry 2 manual (archive.org)](https://archive.org/details/Leisure_Suit_Larry_2_-_Manual) — "Game Development System: Jeff Stephenson, Robert Heitman, Pablo Ghenis, Stuart Goldstein"
-[^ref-15]: [MobyGames - Pablo Ghenis developer sheet (Wayback, 2017-04-21)](https://web.archive.org/web/20170421073350/http://www.mobygames.com:80/developer/sheet/view/developerId,2786/) — Per-game roles incl. KQ4 and LSL2 Game Development System, PQ2 PC-9801 Conversion
-[^ref-16]: [MobyGames - Pablo Ghenis (Wayback, 2026-05-16)](https://web.archive.org/web/20260516114825/https://www.mobygames.com/person/2786/pablo-ghenis/) — "Credited on 22 games"; roles; frequent collaborators
+[^ref-15]: [MobyGames - Pablo Ghenis developer sheet](https://web.archive.org/web/20170421073350/http://www.mobygames.com:80/developer/sheet/view/developerId,2786/) — Per-game roles incl. KQ4 and LSL2 Game Development System, PQ2 PC-9801 Conversion
+[^ref-16]: [MobyGames - Pablo Ghenis](https://web.archive.org/web/20260516114825/https://www.mobygames.com/person/2786/pablo-ghenis/) — "Credited on 22 games"; roles; frequent collaborators
 [^ref-17]: [Codename: Iceman manual (Internet Archive)](https://archive.org/details/Codename_Iceman_Manual) — credits: "PROGRAMMING Mark Hood, Pablo Ghenis, Doug Oldfield"; "DEVELOPMENT SYSTEM Jeff Stephenson, Bob Heitman, Pablo Ghenis, Stuart Goldstein"
 [^ref-18]: [King's Quest V manual (Internet Archive)](https://archive.org/details/Kings_Quest_5_-_Manual) — "DEVELOPMENT SYSTEM": Jeff Stephenson, Robert E. Heitman, Pablo Ghenis, Corey Cole, Dan Foy, John Rettig, John Hartin, Larry Scott, Eric Hart, J. Mark Hood
 [^ref-19]: [Jones in the Fast Lane manual (Internet Archive)](https://archive.org/details/Jones_in_the_Fast_Lane_-_Manual) — "Development System" list, name printed as "Paolo Ghenis"
-[^ref-20]: [MobyGames - Hoyle Official Book of Games: Volume 1 Credits](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/) — "Development System: Pablo Ghenis, Stuart Goldstein, Robert Eric Heitman, Jeff Stephenson" (ID checked via the MobyGames API)
-[^ref-21]: [MobyGames - Conquests of the Longbow Credits](https://www.mobygames.com/game/1967/conquests-of-the-longbow-the-legend-of-robin-hood/) — Pablo Ghenis listed under "Programming" (ID checked via the MobyGames API)
-[^ref-22]: [MobyGames - The Colonel's Bequest Credits](https://www.mobygames.com/game/461/the-colonels-bequest/) — "Interpreter / Development System: Corinna Abdul, Pablo Ghenis, Stuart Goldstein, Robert Eric Heitman, Jeff Stephenson" (ID checked via the MobyGames API)
-[^ref-23]: [MobyGames - King's Quest IV Credits](https://www.mobygames.com/game/129/kings-quest-iv-the-perils-of-rosella/) — "Interpreter / Development System: Pablo Ghenis, Stuart Goldstein, Robert Eric Heitman, Jeff Stephenson…" (ID checked via the MobyGames API)
+[^ref-20]: [MobyGames - Hoyle Official Book of Games: Volume 1 Credits](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/credits/) — "Development System: Pablo Ghenis, Stuart Goldstein, Robert Eric Heitman, Jeff Stephenson"
+[^ref-21]: [MobyGames - Conquests of the Longbow Credits](https://www.mobygames.com/game/1967/conquests-of-the-longbow-the-legend-of-robin-hood/credits/) — Pablo Ghenis listed under "Programming"
+[^ref-22]: [MobyGames - The Colonel's Bequest Credits](https://www.mobygames.com/game/461/the-colonels-bequest/credits/) — "Interpreter / Development System: Corinna Abdul, Pablo Ghenis, Stuart Goldstein, Robert Eric Heitman, Jeff Stephenson"
+[^ref-23]: [MobyGames - King's Quest IV Credits](https://www.mobygames.com/game/129/kings-quest-iv-the-perils-of-rosella/credits/) — "Interpreter / Development System: Pablo Ghenis, Stuart Goldstein, Robert Eric Heitman, Jeff Stephenson…"
 [^ref-24]: [Sierra News Magazine, Volume 2 Number 2 (Autumn 1989), Stuart Goldstein interview](https://archive.org/details/Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989/page/n46/mode/2up) — scan leaf n46: "Pablo Ghenis, another Sierra programmer, and I are writing a sequencer program for Sierra to market."
-[^ref-25]: [MobyGames - Mixed-Up Mother Goose (SCI remake, #22295)](https://www.mobygames.com/game/22295/mixed-up-mother-goose/) — DOS release dated 1991 (read via the MobyGames API)
-[^ref-26]: [MobyGames - Jones in the Fast Lane](https://www.mobygames.com/game/370/jones-in-the-fast-lane/) — DOS release dated 1991 (read via the MobyGames API)
+[^ref-25]: [MobyGames - Mixed-Up Mother Goose (SCI remake, #22295)](https://www.mobygames.com/game/22295/mixed-up-mother-goose/releases/) — DOS, Amiga, Apple II and Apple IIgs releases each listed as "1991 Release"
+[^ref-26]: [MobyGames - Jones in the Fast Lane](https://www.mobygames.com/game/370/jones-in-the-fast-lane/releases/) — DOS "1991 Release", published by Sierra On-Line
 [^ref-27]: [Leisure Suit Larry 3 manual (Internet Archive)](https://archive.org/details/Leisure_Suit_Larry_3_-_Manual) — credits: "Sierra's Creative Interpreter Jeff Stephenson Bob Heitman Pablo Ghenis Stuart Goldstein"
 [^ref-28]: [Conquests of Camelot manual (Internet Archive)](https://archive.org/details/Conquests_of_Camelot_-_The_Search_for_the_Grail_-_Manual) — "DEVELOPMENT SYSTEM BY Jeff Stephenson Bob Heitman Pablo Ghenis Corey Cole John Hartin Dan Foy John Rettig Corinna Abdul"
 [^ref-29]: [Police Quest 2 manual (Internet Archive)](https://archive.org/details/Police_Quest_2_Manual) — "Game Development System Jeff Stephenson Robert Heitman Pablo Ghenis Stuart Goldstein"
+[^ref-30]: [MobyGames - Pablo Ghenis, related people](https://www.mobygames.com/person/2786/pablo-ghenis/people/) — "credited on 24 games"; collaborations: Jeff Stephenson and Robert Eric Heitman 24 games, Ken Williams 22, John Rettig 20, Corey Cole 19
