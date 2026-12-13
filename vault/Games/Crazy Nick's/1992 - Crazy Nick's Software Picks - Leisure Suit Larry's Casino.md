@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: SCI1.1
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-11'
+last_updated: '2026-12-13'
 description: 'Crazy Nick''s Software Picks: Leisure Suit Larry''s Casino is a budget
   gambling title released by Sierra On-Line on June 5, 1992 for MS-DOS, one of five
   Crazy Nick''s Software Picks packs.'
@@ -18,7 +18,7 @@ tags: [1990s, leisure-suit-larry, sci, sierra]
 ---
 # Crazy Nick's Software Picks: Leisure Suit Larry's Casino
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 *Not to be confused with [[1998 - Leisure Suit Larry's Casino]], Sierra's separate 1998 Windows casino game.*[^ref-16][^ref-5]
 
@@ -47,7 +47,7 @@ The pack has no story. It is a set of three casino games (Slot Machine, Blackjac
 
 ### Interface and Controls
 
-MobyGames classifies the interface as point and select. The player operates the games' buttons with Larry's hand, and a text window gives information about the bets and odds during each game.[^ref-1] No source documents the pack's keyboard controls.
+MobyGames classifies the interface as point and select. The player operates the games' buttons with Larry's hand, and a text window gives information about the bets and odds during each game.[^ref-1]
 
 ### Structure and Progression
 
@@ -67,7 +67,7 @@ There are no puzzles. Each game is a straightforward casino game, played against
 
 ### Contemporary Reviews
 
-The pack got one short signed review and several notices in the 1992 press. No scored review has been found.
+The pack got one short signed review and several notices in the 1992 press, none of them scored.
 
 | Source | Date | Type | Notes |
 |--------|------|------|-------|
@@ -75,6 +75,7 @@ The pack got one short signed review and several notices in the 1992 press. No s
 | *Computer Gaming World* #98, "Gaming Lite" survey | September 1992 | Survey of budget software | Advised gamblers to "stay clear"[^ref-27] |
 | *Computer Gaming World* #99, "Taking A Peek" | October 1992 | Capsule preview | Describes the three games[^ref-28] |
 | *PC Games* #17, "Software for $9.95" | October 1992 | News item | Lists all five packs[^ref-29] |
+| *PC Games* #19, holiday gift guide | December 1992 | Gift-guide blurb | "Straightforward and not very flashy"[^ref-31] |
 
 Stephen Poole's review in *Game Players PC Entertainment* gave the price as $9.95 and noted that the player enters the casino "alone — there is no two-player option" with $100. He found that "Rules for each game aren't included", which mattered most for blackjack, that "There are only four game screens in Larry's Casino", and that "the redraw time on a 386SX is just a bit slow". He called it "the debut in the series" of Nick's Picks, and noted that a short primer on blackjack's "finer points" such as splitting, doubling down and buying insurance would help novices; he added that the program "will make use of any extended memory to speed things up". He concluded: "You won't learn anything about these three games by picking up Larry's Casino, but they do offer a quick dose of gambling action that's easy to play and fun to look at."[^ref-26] MobyGames' screenshot set for the pack includes a "Rules description" screen, which sits oddly beside Game Players' remark that the rules are not included.[^ref-1]
 
@@ -82,11 +83,13 @@ Stephen Poole's review in *Game Players PC Entertainment* gave the price as $9.9
 
 The magazine's October 1992 "Taking A Peek" column was lighter: "It seems as if Larry Laffer has purchased the Tramp Casino in Atlantic City at a foreclosure sale." It listed "a slot machine, a Black Jack table and a video poker machine" and added, "Surprisingly (and thankfully), the package does not include a lounge act."[^ref-28] *PC Games* summed the pack up in an October 1992 news item: "Take a break from the typical Larry pastime of chasing babes, and try your hand at poker, blackjack, or slots."[^ref-29]
 
-Neither the Sierra Chest ("No reviews yet") nor MobyGames lists a review, and the only 1992 publication the Sierra Chest indexes for the pack is InterAction's own announcement.[^ref-23][^ref-22][^ref-25][^ref-19]
+*PC Games*' December 1992 gift guide called the three games "Straightforward and not very flashy", noting that "all three send sound effects from the PC speaker and work well with the mouse" and that a player can take a "loan" to keep playing.[^ref-31]
+
+The Sierra Chest ("No reviews yet") and MobyGames carry no critic reviews, and the only 1992 publication the Sierra Chest indexes for the pack is InterAction's own announcement.[^ref-23][^ref-22][^ref-25][^ref-19]
 
 ### Modern Assessment
 
-The only user review found is a 2012 comment by "paperbrain" on MyAbandonware: "Just as it's name suggests, this is a collection of all the video poker and slots games from Larry 1 and 5. Recommended if you are a fan of both Leisure Suit Larry and video gambling. However, If you were bored with the gambling sequences in the Larry games, don't bother."[^ref-3]
+The only user review on record is a 2012 comment by "paperbrain" on MyAbandonware: "Just as it's name suggests, this is a collection of all the video poker and slots games from Larry 1 and 5. Recommended if you are a fan of both Leisure Suit Larry and video gambling. However, If you were bored with the gambling sequences in the Larry games, don't bother."[^ref-3]
 
 A 2012 editor note on the Universal Videogame List says the pack "was also included in the Leisure Suit Larry Collectors Edition CD-ROM compilation" and that its three casino games "are not really 'new' games however. They appeared in the Leisure Suit Larry 1 remake as well."[^ref-4]
 
@@ -100,7 +103,7 @@ A 2012 editor note on the Universal Videogame List says the pack "was also inclu
 
 InterAction introduced Crazy Nick as "the hack 'n' slash hero of discount software buyers everywhere" and Nick's Picks as "a line of low-priced (but high-quality) VGA games" due in software stores in May or June 1992. The magazine said all five packs were "contained on a single disk for quick bursts of computer entertainment" and featured "VGA graphics and major sound card support."[^ref-19] *Game Players PC Entertainment* Vol. 5 No. 4 later reported in its news pages that "a new line of $9.95 titles called Nick's Picks" was "on shelves now", naming this pack among the five.[^ref-30]
 
-The sources disagree on where the art came from. The Sierra Chest says the slot machine and blackjack come from the LSL1 VGA remake and the poker game from Leisure Suit Larry 5.[^ref-2] *Game Players PC Entertainment*'s review said instead that "The interface and cartoonish graphics for each game are lifted straight from the VGA versions of Space Quest I and Leisure Suit Larry I, as well as Leisure Suit Larry V."[^ref-26] No other source found names Space Quest I.
+The sources disagree on where the art came from. The Sierra Chest says the slot machine and blackjack come from the LSL1 VGA remake and the poker game from Leisure Suit Larry 5.[^ref-2] *Game Players PC Entertainment*'s review said instead that "The interface and cartoonish graphics for each game are lifted straight from the VGA versions of Space Quest I and Leisure Suit Larry I, as well as Leisure Suit Larry V."[^ref-26] It is the only source to name Space Quest I.
 
 ### Production
 
@@ -132,7 +135,7 @@ The music also comes from the LSL1 VGA remake: the Sierra Chest says "the songs 
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Unknown | June 5, 1992 | MS-DOS | Original blister-card release; no source gives its version number[^ref-1][^ref-21] |
+| Unknown | June 5, 1992 | MS-DOS | Original blister-card release[^ref-1][^ref-21] |
 | Collection | 1997 | — | Included in Leisure Suit Larry: Collection Series[^ref-1] |
 | Collection | 1999 | — | Included in Leisure Suit Larry: Ultimate Pleasure Pack[^ref-1] |
 
@@ -167,7 +170,7 @@ The Larry Theme heard in the pack was first written for the 1987 original Leisur
 
 **Download / Preservation**
 - [MobyGames entry](https://www.mobygames.com/game/92556/crazy-nicks-software-picks-leisure-suit-larrys-casino/)
-- [MyAbandonware listing](https://www.myabandonware.com/game/crazy-nick-s-software-picks-leisure-suit-larry-s-casino-bo0). A June 2026 comment there reports that the file actually contains Roger Wilco's Spaced Out Game Pack.
+- [MyAbandonware listing](https://www.myabandonware.com/game/crazy-nick-s-software-picks-leisure-suit-larry-s-casino-bo0). A user comment there reports that the file actually contains Roger Wilco's Spaced Out Game Pack.
 
 ## Series Continuity
 
@@ -189,13 +192,13 @@ MobyGames places the pack in the Leisure Suit Larry series between [[1991 - Leis
 
 [^ref-2]: [Sierra Chest – Crazy Nick's Software Picks: Leisure Suit Larry's Casino](https://www.sierrachest.com/index.php?a=games&id=718&title=crazy-nick-larry&fld=general) – series context, origins of the three games, rules, blister card and floppy media
 
-[^ref-3]: MyAbandonware – Crazy Nick's Software Picks: Leisure Suit Larry Casino (duplicate listing "36x", year given as 1993) – paperbrain user comment of 2012-08-01, 4.33/5 from 12 votes. *Not linked: the listing's comments also carry online-casino promotion.*
+[^ref-3]: MyAbandonware – Crazy Nick's Software Picks: Leisure Suit Larry Casino (duplicate listing "36x", year given as 1993) – paperbrain user comment of 2012-08-01, 4.33/5 from 12 votes.
 
 [^ref-4]: [Universal Videogame List – Crazy Nick's Software Picks: Leisure Suit Larry's Casino](https://www.uvlist.net/game-188149-Crazy+Nicks+Software+Picks+Leisure+Suit+Larrys+Casino) – teran01 editor note (2012-06-14), Collectors Edition inclusion, 1993 date
 
 [^ref-5]: [PCGamingWiki – Leisure Suit Larry's Casino](https://www.pcgamingwiki.com/wiki/Leisure_Suit_Larry%27s_Casino) – SCI1.1, EGA/VGA, no savegame feature, ScummVM support, retail-only availability, disambiguation from the 1998 game
 
-[^ref-6]: [MyAbandonware – Crazy Nick's Software Picks: Leisure Suit Larry's Casino](https://www.myabandonware.com/game/crazy-nick-s-software-picks-leisure-suit-larry-s-casino-bo0) – 1992 listing, 3/5 from 4 votes; a 2026-06-10 comment there reports that the download is actually Roger Wilco's Spaced Out Game Pack
+[^ref-6]: [MyAbandonware – Crazy Nick's Software Picks: Leisure Suit Larry's Casino](https://www.myabandonware.com/game/crazy-nick-s-software-picks-leisure-suit-larry-s-casino-bo0) – 1992 listing, 3/5 from 4 votes; a user comment there reports that the download is actually Roger Wilco's Spaced Out Game Pack
 
 [^ref-11]: [Larry Laffer.net – Larry's Casino 1998](http://larrylaffer.net/exxxtras/larry-game-materials/larrys-casino-1998) – mostly about the 1998 game; one paragraph on this "offline" version: three games, money carries over between them
 
@@ -230,3 +233,4 @@ MobyGames places the pack in the Leisure Suit Larry series between [[1991 - Leis
 [^ref-29]: [PC Games #17, October 1992 (Internet Archive)](https://archive.org/details/pcgames-issue-17-october-1992) – news item "Software for $9.95" (signed D.M.), p. 14: lineup, one 3.5" low-density disk, EGA/VGA, 286 and 640K minimum
 
 [^ref-30]: [Game Players PC Entertainment Vol. 5 No. 4, 1992 (Internet Archive)](https://archive.org/details/GPPCEVol5No4) – news column on Sierra: "Also on shelves now is a new line of $9.95 titles called Nick's Picks", listing the five packs including Leisure Suit Larry's Casino
+[^ref-31]: [PC Games #19, December 1992 (Internet Archive)](https://archive.org/details/pcgames-issue-19-december-1992) – holiday gift guide: "Leisure Suit Larry's Casino bundles three Vegas games — blackjack, slots, and video poker — on one disk. Straightforward and not very flashy, all three send sound effects from the PC speaker and work well with the mouse"
