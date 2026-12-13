@@ -7,18 +7,18 @@ first_release: 1991
 last_release: 2011
 total_games: 8
 genre: "Educational, Puzzle"
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 ---
 
 # Dr. Brain Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
 The Dr. Brain series is an educational-puzzle franchise of 8 titles released between 1991 and 2011, built around a series of puzzles the player solves to aid characters named Dr. Brain, who changed from title to title (the first two Sierra games star the elderly absent-minded professor Dr. Thaddeus Egghead Brain).[^ref-1] The series was founded by **[[Corey Cole]]** (one half of the husband-wife team behind [[Quest for Glory Series|Quest for Glory]]) in 1991 with [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]].[^ref-17][^ref-11] Sierra's 1996 annual report said the series "has been among the most successful of its kind at presenting children with pure problem-solving skills" and that the company had "sold more than 350,000 copies in this series".[^ref-18]
 
-CUC International completed its purchase of Sierra in July 1996.[^ref-19] It announced a deal to buy [[Knowledge Adventure]] in November 1996 and completed it on January 31, 1997; Knowledge Adventure became part of the CUC Software division alongside Davidson, Blizzard Entertainment and Sierra On-Line, a sister company to Sierra rather than part of it.[^ref-20][^ref-21] Knowledge Adventure went on to make the later Dr. Brain games, and [[2011 - JumpStart Advanced 3rd-5th Grade - Adventures of Dr. Brain|2011's JumpStart Advanced]] entry is the most recent franchise appearance.[^ref-10]
+CUC International completed its purchase of Sierra in July 1996.[^ref-19] It announced a deal to buy [[Knowledge Adventure]] in November 1996 and completed it on January 31, 1997;[^ref-35] Knowledge Adventure became part of the CUC Software division alongside Davidson, Blizzard Entertainment and Sierra On-Line, a sister company to Sierra rather than part of it.[^ref-20][^ref-21] Knowledge Adventure went on to make the later Dr. Brain games, and [[2011 - JumpStart Advanced 3rd-5th Grade - Adventures of Dr. Brain|2011's JumpStart Advanced]] entry is the most recent franchise appearance.[^ref-10]
 
 ## Series Timeline
 
@@ -53,7 +53,7 @@ Dr. Brain is trapped in the "space time discontinuum", and the player saves him 
 
 ## Knowledge Adventure-era entries (1998-2011)
 
-CUC bought Sierra in July 1996, and its purchase of Knowledge Adventure, announced in November 1996, was completed on January 31, 1997.[^ref-19][^ref-21][^ref-20] With both companies inside CUC Software, the Dr. Brain franchise passed from Sierra to Knowledge Adventure. Its first two games, *Puzzle Madness* (October 1998) and *IQ Adventure* (1998), carried the "Dr. Brain Thinking Games" title.[^ref-22][^ref-9]
+CUC bought Sierra in July 1996, and its purchase of Knowledge Adventure, announced in November 1996, was completed on January 31, 1997.[^ref-19][^ref-21][^ref-20][^ref-35] With both companies inside CUC Software, the Dr. Brain franchise passed from Sierra to Knowledge Adventure. Its first two games, *Puzzle Madness* (October 1998) and *IQ Adventure* (1998), carried the "Dr. Brain Thinking Games" title.[^ref-22][^ref-9]
 
 *Action Reaction* (1999) was the final dedicated-franchise entry. Dr. Brain was later carried under Knowledge Adventure's *JumpStart* brand, which hosted the *Adventures of Dr. Brain* game manual on its site.[^ref-10]
 
@@ -78,23 +78,24 @@ No new Dr. Brain game has been released since the 2011 JumpStart entry. Two olde
 [^ref-7]: [Wikipedia — The Lost Mind of Dr. Brain](https://en.wikipedia.org/wiki/The_Lost_Mind_of_Dr._Brain) — "An experiment mixed up the minds of Dr. Brain and his lab rat Rathbone"
 [^ref-8]: [MobyGames — The Time Warp of Dr. Brain](https://www.mobygames.com/game/6885/the-time-warp-of-dr-brain/) — Windows/Mac 1996; "Dr. Brain is trapped in the 'space time discontinuum' and you have to save him"
 [^ref-9]: [MobyGames — Dr. Brain Thinking Games: IQ Adventure](https://www.mobygames.com/game/38942/dr-brain-thinking-games-iq-adventure/) — Windows 1998
-[^ref-10]: [JumpStart — Adventures of Dr. Brain game manual](https://web.archive.org/web/20211021083859/https://www.jumpstart.com/customercare/game-manual/adventures-of-dr-brain) (archived; jumpstart.com no longer resolves) — Dr. Brain under the JumpStart brand
+[^ref-10]: [JumpStart — Adventures of Dr. Brain game manual](https://web.archive.org/web/20211021083859/https://www.jumpstart.com/customercare/game-manual/adventures-of-dr-brain) — Dr. Brain under the JumpStart brand
 [^ref-11]: [The Digital Antiquarian — Dr. Brain](https://www.filfre.net/2018/02/dr-brain/) — Jimmy Maher: Castle's rooms and "24 multifarious puzzles"; three difficulty levels; sales estimates; Island by Patrick Bridgemon, battery plot, humanities puzzles, Tower of Hanoi; "Later entries were given to Bright Star Technology"
 [^ref-17]: [Computer Gaming World #94 (May 1992), "A Visit to the Mind-Bender", p. 20](https://archive.org/details/Computer_Gaming_World_Issue_94) — review box: "DESIGNER: Corey Cole"
-[^ref-18]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR, Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — "This series has been among the most successful of its kind at presenting children with pure problem-solving skills … The Company has sold more than 350,000 copies in this series."
+[^ref-18]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — "This series has been among the most successful of its kind at presenting children with pure problem-solving skills … The Company has sold more than 350,000 copies in this series."
 [^ref-19]: [Wikipedia — Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) — "Sierra's acquisition closed on July 24, 1996."
 [^ref-20]: [Los Angeles Times — "CUC Will Buy Knowledge Adventure" (Karen Kaplan, November 6, 1996)](https://www.latimes.com/archives/la-xpm-1996-11-06-fi-61744-story.html) — disclosure that CUC "plans to buy the privately held firm by year-end"
-[^ref-21]: [CUC International — "CUC International Completes Acquisition of Knowledge Adventure" (February 3, 1997, Wayback)](https://web.archive.org/web/19970714182108/http://www.cucsoftware.com/press/kaacq.html) — valued on "CUC's closing stock price of $24 7/8 on January 31, 1997"; KA "is part of the CUC Software division, which includes Davidson, Blizzard Entertainment, and Sierra On-Line"
+[^ref-21]: [CUC International — "CUC International Completes Acquisition of Knowledge Adventure" (February 3, 1997)](https://web.archive.org/web/19970714182108/http://www.cucsoftware.com/press/kaacq.html) — valued on "CUC's closing stock price of $24 7/8 on January 31, 1997"; KA "is part of the CUC Software division, which includes Davidson, Blizzard Entertainment, and Sierra On-Line"
 [^ref-22]: [MobyGames — Dr. Brain Thinking Games: Puzzle Madness](https://www.mobygames.com/game/10428/dr-brain-thinking-games-puzzle-madness/) — Windows/Macintosh, October 1998
-[^ref-23]: [Sierra — The Lost Mind of Dr. Brain achievements page (crick.com, Wayback)](http://web.archive.org/web/20260215071130/http://crick.com/drbrain.html) — "The Lost Mind of Dr. Brain won the SPA (Software Publishers Association) award for 'The Best Home Learning Game for Adolescents'"
+[^ref-23]: [Michael Crick — Dr. Brain fan page (crick.com)](http://web.archive.org/web/19980207132939/http://crick.com:80/drbrain.html) — "The Lost Mind of Dr. Brain won the SPA (Software Publishers Association) award for 'The Best Home Learning Game for Adolescents'"
 [^ref-24]: [MobyGames — Castle of Dr. Brain](https://www.mobygames.com/game/1523/castle-of-dr-brain/) — DOS 1991
 [^ref-25]: [MobyGames — The Island of Dr. Brain](https://www.mobygames.com/game/1524/the-island-of-dr-brain/) — DOS 1992
 [^ref-26]: [MobyGames — The Lost Mind of Dr. Brain](https://www.mobygames.com/game/2605/the-lost-mind-of-dr-brain/) — Windows 3.x/Macintosh 1995
 [^ref-27]: [MobyGames — Dr. Brain: Action Reaction](https://www.mobygames.com/game/38944/dr-brain-action-reaction/) — Windows 1999
 [^ref-28]: [Wikipedia — The Time Warp of Dr. Brain](https://en.wikipedia.org/wiki/The_Time_Warp_of_Dr._Brain) — infobox: developer Sierra On-Line, publisher Sierra On-Line
 [^ref-29]: [Giant Bomb — The Time Warp of Dr. Brain](https://www.giantbomb.com/the-time-warp-of-dr-brain/3030-7329/) — puzzle list: "Primordial Soup - 990,000,000 BC" through "Brain Waves - 100,000 AD"
-[^ref-30]: [Electric Playground — The Time Warp of Dr. Brain (Bonnie James, January 20, 1997, Wayback)](https://web.archive.org/web/19970804202249/http://www.elecplay.com/pc/drbrain.html) — "directing cell division in the 'Primordial Soup' to solving logic puzzles in the future with 'Brainwaves'"
+[^ref-30]: [Electric Playground — The Time Warp of Dr. Brain (Bonnie James, January 20, 1997)](https://web.archive.org/web/19970804202249/http://www.elecplay.com/pc/drbrain.html) — "directing cell division in the 'Primordial Soup' to solving logic puzzles in the future with 'Brainwaves'"
 [^ref-31]: [MobyGames — Dr. Brain Thinking Games: IQ Adventure, Releases](https://www.mobygames.com/game/38942/dr-brain-thinking-games-iq-adventure/releases/) — "Oct 7, 2023 Release … Published by: Jordan Freeman Group, LLC, Jumpstart Games, Inc. … Comments: Zoom Platform release"; also lists the title as "Dr. Brain: Mind Venture"
 [^ref-32]: [MobyGames — Dr. Brain: Action Reaction, Releases](https://www.mobygames.com/game/38944/dr-brain-action-reaction/releases/) — "Oct 7, 2023 Release … Published by: Jordan Freeman Group, LLC, Jumpstart Games, Inc. … Comments: Zoom Platform release"
 [^ref-33]: [PCGamingWiki — Dr. Brain: Action Reaction](https://www.pcgamingwiki.com/wiki/Dr._Brain:_Action_Reaction) — availability lists ZOOM Platform; digital publisher Jordan Freeman Group
-[^ref-34]: [MobyGames — Bright Star Technology, Inc. (Wayback, December 2024)](https://web.archive.org/web/20241207093539/https://www.mobygames.com/company/809/bright-star-technology-inc/) — "Credited on 7 Games from 1992 to 1994"
+[^ref-34]: [MobyGames — Bright Star Technology, Inc.](https://www.mobygames.com/company/809/bright-star-technology-inc/) — "Credited on 7 Games from 1992 to 1994"
+[^ref-35]: [Wikipedia — JumpStart Games](https://en.wikipedia.org/wiki/JumpStart_Games) — "the acquisition was completed on January 31, 1997 with a press release on February 3, 1997"
