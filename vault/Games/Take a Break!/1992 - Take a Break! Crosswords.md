@@ -9,8 +9,8 @@ platforms: [Windows 3.x, Mac]
 series: Take a Break!
 engine: Proprietary (Windows 3.x)
 protagonist: ''
-sierra_lineage: Core Sierra
-last_updated: '2026-11-07'
+sierra_lineage: Sierra Label (Dynamix)
+last_updated: '2026-12-13'
 composer: [Tom McMail]
 description: Take a Break! Crosswords is a 1992 Windows 3.x crossword game developed
   by Dynamix and N8 Productions and published by Sierra On-Line, with 375 puzzles
@@ -19,7 +19,7 @@ tags: [1990s, puzzle, sierra, take-a-break]
 ---
 # Take a Break! Crosswords
 
-<small style="color: gray">Last updated: November 7, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -38,7 +38,7 @@ A later 750-puzzle edition was reviewed as *Take a Break! Crosswords, Volumes 1 
 > **Release Year:** 1992 (Windows), 1993 (Macintosh)[^ref-1][^ref-17][^ref-14]
 > **Series:** Take a Break!
 > **Protagonist:** N/A
-> **Sierra Lineage:** Core Sierra
+> **Sierra Lineage:** Sierra Label (Dynamix)
 
 ## Story Summary
 
@@ -85,7 +85,7 @@ The game's features include:
 
 Computer Gaming World's February 1994 issue included an unsigned short write-up of Volumes I & II. It described "over 750 puzzles" and called the game "essentially, a digitized version of a crossword puzzle book". It also wrote that the auto-check and on-line hints "will help serve the crossword-impaired among us"[^ref-28].
 
-*Electronic Games* (March 1994) covered it in a puzzle-game round-up and wrote that it "features 750 large puzzles, about the equivalent of 15 years worth of The New York Times Sunday Editions"[^ref-32]. The review is treated here as unsigned.
+*Electronic Games* (March 1994) covered it in a puzzle-game round-up and wrote that it "features 750 large puzzles, about the equivalent of 15 years worth of The New York Times Sunday Editions"[^ref-32].
 
 Eric Berlin was the harshest critic. In a crossword round-up in *PC Magazine* (8 February 1994), he reviewed the Windows edition at $49.95 and wrote that, "Though this crossword program comes with a whopping 373 puzzles from Dell magazine, it's still easy to tell that Dynamix, a subsidiary of Sierra On-Line, did not think out its entry thoroughly enough." He added that "perhaps more attention was paid to Wanda, the animated sprite inhabiting the game, than to more important features like grid placement", and that "There is no on-line help", with hints "allowed only on the easiest of three levels of play (Apprentice, Puzzler, and Fanatic)"[^ref-30].
 
@@ -171,13 +171,13 @@ The Take a Break! line continued with **Take a Break! Pinball** (1993). It is a 
 
 ### Preservation Status
 
-The game is not sold on any modern digital storefront. No GOG or Steam release was found when the stores were checked in October 2026. The Windows version is available from abandonware archives, and a CD-ROM image is held at the Internet Archive[^ref-8][^ref-10].
+The game is not sold on GOG or Steam. The Windows version is available from abandonware archives, and a CD-ROM image is held at the Internet Archive[^ref-8][^ref-10].
 
 ## References
 
 [^ref-1]: [MobyGames – Take a Break! Crosswords](https://www.mobygames.com/game/25412/take-a-break-crosswords/) – Dynamix and N8 Productions as developers, Sierra as publisher, Presage Mac port (1993), "Volume I represents the 375 crossword puzzles", sizes, difficulty and skill levels, scoring, the elf host Wanda, credits, Moby Score n/a, critic average 72% (1)
 [^ref-2]: [Dynamix Fandom Wiki – Take a Break! Crosswords](https://dynamix.fandom.com/wiki/Take_a_Break!_Crosswords) – fan wiki; restates MobyGames' description and credits (375 puzzles, Wanda, Scott Blum)
-[^ref-4]: [Presage Software – Take a Break Crosswords (Wayback, June 14, 1997)](https://web.archive.org/web/19970614015203/http://www.presage.com/pTABXWords.html) – "Presage developed the Macintosh version of Take a Break Crosswords… the publisher is Dynamix (Sierra)"
+[^ref-4]: [Presage Software – Take a Break Crosswords](https://web.archive.org/web/19970614015203/http://www.presage.com/pTABXWords.html) – "Presage developed the Macintosh version of Take a Break Crosswords… the publisher is Dynamix (Sierra)"
 [^ref-5]: [Wikipedia – Take a Break! Crosswords](https://en.wikipedia.org/wiki/Take_a_Break%21_Crosswords) – overview; points to the CGR, Compute!, Génération 4 and Oregonian sources cited directly here
 [^ref-8]: [MyAbandonware – Take a Break! Crosswords](https://www.myabandonware.com/game/take-a-break-crosswords-1iz) – Windows 3.x, 1992, Dynamix / N8 Productions, user rating 4/5 (3 votes), download availability
 [^ref-9]: [GameFAQs – Take a Break! Crosswords](https://gamefaqs.gamespot.com/pc/348963-take-a-break-crosswords) – PC and Macintosh listing; puzzle game by Dynamix, published by Sierra On-Line, 1992
@@ -189,14 +189,14 @@ The game is not sold on any modern digital storefront. No GOG or Steam release w
 [^ref-22]: [Kurt Busch, "A Nine-Letter Word for Fun with Windows…", *InterAction* Vol. V No. 2 (Summer 1992), p. 55](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US/page/n54/mode/2up) – "hundreds of crossword puzzles licensed from Dell Publishing"; hint "lowers your final score"; "available for IBMs and compatibles running with Windows 3.0 or 3.1. Suggested retail is $49.95"
 [^ref-23]: ["Coming up from Sierra and Dynamix", *InterAction* Vol. V No. 3 (Fall 1992), p. 18](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US/page/n17/mode/2up) – "Everything has been done except final beta-testing… packed with 375 puzzles, licensed from Dell Magazines. Planned release is September."
 [^ref-24]: ["Top Ten Games: 10. Take-A-Break! Crosswords", *InterAction* Vol. V No. 4 (Winter 1992), p. 82](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US/page/n82/mode/2up) – "Crosswords features 375 puzzles created by the crossword authority, Dell Magazine… 65-page Crossword dictionary included"
-[^ref-25]: [Randy Chase, "Software Review: Take a Break Crosswords", *The Oregonian*, November 18, 1992, p. 28 (Newspapers.com clipping, Wayback)](https://web.archive.org/web/20250506055719/https://www.newspapers.com/article/the-oregonian/163561823/) – Rating: Good; $49.95; "features 375 puzzles created by Dell Magazines"; holiday-gift quote
-[^ref-26]: ["Crosswords", *Génération 4* (archive.org item "Issue 051", on sale late December 1992; Wikipedia dates it January 1993), p. 115](https://archive.org/details/generation4-magazine-051/page/n83/mode/2up) – Sierra On-Line, PC; "Un jeu fort sympathique mais en anglais"; Intérêt: 72% (read from the page image; not in the OCR text)
+[^ref-25]: [Randy Chase, "Software Review: Take a Break Crosswords", *The Oregonian*, November 18, 1992, p. 28](https://web.archive.org/web/20250506055719/https://www.newspapers.com/article/the-oregonian/163561823/) – Rating: Good; $49.95; "features 375 puzzles created by Dell Magazines"; holiday-gift quote
+[^ref-26]: ["Crosswords", *Génération 4* (archive.org item "Issue 051", on sale late December 1992; Wikipedia dates it January 1993), p. 115](https://archive.org/details/generation4-magazine-051/page/n83/mode/2up) – Sierra On-Line, PC; "Un jeu fort sympathique mais en anglais"; Intérêt: 72%
 [^ref-27]: ["Word Puzzles That Interlink (Nine Letters)", *Computer Game Review*, February 1994, p. 34](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-february-1994/page/34/mode/2up) – Volumes 1 & 2: "750 puzzles", "over twenty specialty puzzles", 65-page dictionary; overall rating 79%; mini-reviews by Kevin, Ted and Steve; retail $34.95
 [^ref-28]: ["Take A Break! Crosswords, Volumes I & II", *Computer Gaming World* #115, February 1994, p. 220](https://archive.org/details/Computer_Gaming_World_Issue_115/page/n219/mode/2up) – unsigned blurb: "over 750 puzzles", "an animated faery for a host", "IBM with Windows ($49.95)"
 [^ref-29]: [Scott A. May, "Take a Break! Crosswords Deluxe", *Compute!* #167, August 1994, pp. 105–106](https://archive.org/details/1994-08-compute-magazine/page/105/mode/2up) – "a total of 750 Dell magazine puzzles"; "Get Back to Work! Crosswords"; "resource hog"; $29.95
 [^ref-30]: [Eric Berlin, "A Ten-Letter Word For Fun: Crosswords", *PC Magazine*, 8 February 1994, p. 422](https://archive.org/details/PC-Mag-1994-02-08/page/n437/mode/2up) – "a whopping 373 puzzles from Dell magazine"; "did not think out its entry thoroughly enough"; "Wanda, the animated sprite"; three play levels Apprentice, Puzzler, Fanatic; Windows, $49.95
 [^ref-31]: [*Take a Break Crosswords, Volumes 1 & 2*, new-products listing, *Macworld*, March 1994, p. 46](https://archive.org/details/MacWorld_9403_March_1994/page/n49/mode/2up) – "Three difficulty levels and over 750 puzzles"; "Your Macintosh will automatically keep score"; "$49.95 each volume. Dynamix"
-[^ref-32]: [Puzzle-game round-up, *Electronic Games*, March 1994](https://archive.org/details/Electronic-Games-1994-03/page/n59/mode/2up) – "features 750 large puzzles, about the equivalent of 15 years worth of The New York Times Sunday Editions"; "developed in conjunction with the experts at Dell Puzzles"; unsigned in this reading
+[^ref-32]: [Puzzle-game round-up, *Electronic Games*, March 1994](https://archive.org/details/Electronic-Games-1994-03/page/n59/mode/2up) – "features 750 large puzzles, about the equivalent of 15 years worth of The New York Times Sunday Editions"; "developed in conjunction with the experts at Dell Puzzles"; unsigned
 [^ref-33]: ["Best of the Rest", *Computer Game Review* #16, November 1992](https://archive.org/details/computer-game-review-issue-16-november-1992/page/n52/mode/2up) – "Take A Break Crosswords by Dynamix… Distributed by: Sierra, Retail Price: $49.95"; "Three difficulty levels and four sizes allow for hundreds of different puzzles"
 [^ref-34]: [News item on Sierra's Take a Break series, *Computer Gaming World* #98, September 1992, p. 78](https://archive.org/details/Computer_Gaming_World_Issue_98/page/n77/mode/2up) – "The first is entitled Take a Break Pinball"; "The second, Take a Break Crosswords, features over 350 different puzzles"; both "slated for release in August"
 [^ref-35]: [Sierra and Dynamix news item, *InterAction* Vol. V No. 2 (Summer 1992), p. 38](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US/page/n37/mode/2up) – "The first game in the series is Take-A-Break Pinball!, coming in April."
@@ -205,7 +205,7 @@ The game is not sold on any modern digital storefront. No GOG or Steam release w
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold on GOG or Steam (checked October 2026).
+- Not sold on GOG or Steam.
 
 **Download / Preservation**
 - [MobyGames](https://www.mobygames.com/game/25412/take-a-break-crosswords/)

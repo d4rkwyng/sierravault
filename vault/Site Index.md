@@ -811,7 +811,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 ## Take a Break!
 
-- **1992** — [[1992 - Take a Break! Crosswords|Take a Break! Crosswords]] — Last Updated: 2026-11-07
+- **1992** — [[1992 - Take a Break! Crosswords|Take a Break! Crosswords]] — Last Updated: 2026-12-13
 - **1993** — [[1993 - Take a Break! Pinball|Take a Break! Pinball]] — Last Updated: 2026-11-19
 
 ## Thexder
