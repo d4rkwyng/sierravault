@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity
 protagonist: Shawn O'Conner
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-13'
 composer: [Ryan Grogan]
 description: 'Hero-U: Rogue to Redemption is an epic fantasy adventure and role-playing
   game created by Lori Ann Cole and Corey Cole, the designers behind Sierra On-Line''s
@@ -19,7 +19,7 @@ tags: [2010s, adventure, coles, hero-u, rpg, sierra]
 ---
 # Hero-U: Rogue to Redemption
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -121,7 +121,7 @@ Cidney Hamilton, the game's programmer, provided detailed insight into the produ
 - **Lead Designers:** Lori Ann Cole, Corey Cole
 - **Composer:** Ryan Grogan
 - **Studio:** Transolar Games, the Coles' own studio (their earlier FAR Studio was by then used for art and web development)[^ref-34]
-- **Additional Writer:** Josh Mandel[^ref-7]
+- **Writer:** Josh Mandel, hired to help with the writing backlog[^ref-7]
 - **Authorized Guide Author:** Meghann O'Neill[^ref-35]
 
 The 2012 Kickstarter coverage also named the Australian studio Brawsome (MacGuffin's Curse, Jolly Rover) as co-developer at that stage[^ref-32][^ref-34]; Brawsome is not listed in the shipped game's MobyGames credits[^ref-15].
