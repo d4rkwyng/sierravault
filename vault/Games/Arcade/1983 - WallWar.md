@@ -10,14 +10,14 @@ series: Standalone
 engine: Machine Language
 protagonist: Player-controlled Microbot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 description: WallWar is an action game designed by Peter Oliphant and published by
   Sierra On-Line under its SierraVision label for the Atari 8-bit computers in 1983. It was originally titled "Force Fields" during development.
 tags: [1980s, sierra, standalone]
 ---
 # WallWar
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -136,7 +136,7 @@ No information about cut content has been documented in available sources.
 |---------|------|----------|-------|
 | Original release | Early 1983 (on sale by March 1983) | Atari 8-bit | Released under the SierraVision label[^ref-3][^ref-9][^ref-29][^ref-30] |
 
-Note: The Internet Archive and Atarimania date the game to 1982[^ref-4][^ref-5]. MobyGames and Retro365 give 1983[^ref-1][^ref-3]. The earliest dated period evidence is Sierra's advertisement in the March 1983 *Creative Computing* and the Twin City Atari Interest Group's March 1983 report that Sierra "has released" it[^ref-29][^ref-30]. ACE reviewed it in its April 1983 newsletter[^ref-24]. A 2016 snapshot of The Sierra Chest lists no release date for it[^ref-9].
+Note: The Internet Archive and Atarimania date the game to 1982[^ref-4][^ref-5]. MobyGames and Retro365 give 1983[^ref-1][^ref-3]. The earliest dated period evidence is Sierra's advertisement in the March 1983 *Creative Computing* and the Twin City Atari Interest Group's March 1983 report that Sierra "has released" it[^ref-29][^ref-30]. ACE reviewed it in its April 1983 newsletter[^ref-24]. The Sierra Chest lists no release date for it[^ref-9].
 
 ### Technical Issues
 
@@ -198,7 +198,8 @@ Not currently sold on GOG or Steam.
 - Not currently available on GOG or Steam
 
 **Download / Preservation**
-- [Internet Archive – Wallwar (1982)](https://archive.org/details/a8b_WallWar_1982_Sierra_On_Line_US_k_file) – Atari 8-bit preservation[^ref-4]
+- [Internet Archive – WallWar (SierraVision) Atari 8-bit](https://archive.org/details/cssa8d_WallWar_1982_SierraVision_US) – Atari 8-bit disk image with documentation text[^ref-22]
+- [Internet Archive – Wallwar (1982)](https://archive.org/details/a8b_WallWar_1982_Sierra_On_Line_US_k_file) – alternate ATRUtil k-file disk image[^ref-4]
 
 **Manuals & Extras**
 - [Atarimania – WallWar](https://www.atarimania.com/game-atari-400-800-xl-xe-wallwar_5700.html) – hosts scans of the instructions (3 pages)[^ref-5]
@@ -232,7 +233,7 @@ Not currently sold on GOG or Steam.
 [^ref-3]: [Retro365 – Bits from my Personal Collection: WallWar, Mr. Cool – Peter Oliphant, from Handhelds to the Personal Computer](https://retro365.blog/2021/11/10/bits-from-my-personal-collection-wallwar-mr-cool-peter-oliphant-from-handhelds-to-the-personal-computer/) – development history, original title, SierraVision label, Ken Williams offer, Mattel subpoena, commercial performance, sources
 [^ref-4]: [Internet Archive – Wallwar (1982)](https://archive.org/details/a8b_WallWar_1982_Sierra_On_Line_US_k_file) – preservation entry, Atari platform, 1982 date reference, ATRUtil k-file disk format, US region
 [^ref-5]: [Atarimania – WallWar](https://www.atarimania.com/game-atari-400-800-xl-xe-wallwar_5700.html) – programmer Peter Oliphant, 1982, Machine Language, rarity 8, rating 5.5/10 (14 votes), instruction scans
-[^ref-9]: [The Sierra Chest – WallWar (Wayback Machine snapshot, 29 August 2016)](https://web.archive.org/web/20160829151633/http://sierrachest.com/index.php?a=g&id=271&fld=s) – SierraVision group, Atari 400/800, Machine Language; the snapshot gives no release date ("0000-00-00")
+[^ref-9]: [The Sierra Chest – WallWar](https://web.archive.org/web/20160829151633/http://sierrachest.com/index.php?a=g&id=271&fld=s) – SierraVision group, Atari 400/800, Machine Language; no release date given
 [^ref-22]: [Internet Archive – WallWar (SierraVision) Atari 8-bit](https://archive.org/details/cssa8d_WallWar_1982_SierraVision_US) — Atari 8-bit disk image preservation copy (item dated 1982)
 [^ref-24]: [Atari Computer Enthusiasts (ACE) newsletter, April 1983 – "Wallwar" review by Jim Bumpas](https://archive.org/details/ACE_1983_04) – contemporary review: 40K, joysticks, demo mode, Microbots, plasma field, five-layer light barrier
 [^ref-25]: [The Book of Atari Software 1984 (p. 118) – "Wallwar"](https://archive.org/details/the-book-of-atari-software-1984) – contemporary review: overall rating D, graphics B+, $29.95, 48K, disk
