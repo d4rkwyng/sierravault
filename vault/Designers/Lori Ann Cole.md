@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Quest for Glory I: So You Want to Be a Hero", "Quest for Glory II: Trial by Fire", "Quest for Glory III: Wages of War", "Quest for Glory: Shadows of Darkness", "Quest for Glory V: Dragon Fire"]
 companies: ["Sierra On-Line", "FAR Productions", "Transolar Games"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 ---
 # Lori Ann Cole
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -92,7 +92,7 @@ Computer Gaming World's 1990 award recognised the adventure and role-playing mix
 | 1989 | [[1989 - Quest for Glory I - So You Want to Be a Hero\|Quest for Glory I: So You Want to Be a Hero]] | Director, Writer; named co-designer by Computer Gaming World[^ref-9][^ref-28] |
 | 1990 | [[1990 - Quest for Glory II - Trial by Fire\|Quest for Glory II: Trial by Fire]] | Co-Designer, FACS Manual Writer[^ref-9] |
 | 1991 | [[1991 - Mixed-Up Fairy Tales\|Mixed-Up Fairy Tales]] | Designer, Director[^ref-9] |
-| 1991 (CD-ROM) | [[1990 - King's Quest V - Absence Makes the Heart Go Yonder\|King's Quest V: Absence Makes the Heart Go Yonder!]] | Voice Actor, Queen Icebella (CD-ROM version, shipped August 1991; MobyGames credits the role as "Queen Isabella")[^ref-29][^ref-9][^ref-38] |
+| 1991 (CD-ROM) | [[1990 - King's Quest V - Absence Makes the Heart Go Yonder\|King's Quest V: Absence Makes the Heart Go Yonder!]] | Voice Actor, Queen Icebella (CD-ROM version, shipped August 1991; MobyGames credits the role as "Queen Isabella" on the 1990 DOS entry and "Icebella" on the 1992 Windows entry)[^ref-29][^ref-9][^ref-38] |
 | 1991 | [[1991 - Castle of Dr. Brain\|Castle of Dr. Brain]] | Additional Material[^ref-9] |
 | 1992 | [[1992 - Quest for Glory I - So You Want to Be a Hero VGA\|Quest for Glory I: So You Want to Be a Hero (VGA)]] | Director, Co-Designer[^ref-9] |
 | 1992 | [[1992 - Quest for Glory III - Wages of War\|Quest for Glory III: Wages of War]] | Director, Designer, Writer, Voice Actor[^ref-9] |
@@ -131,7 +131,7 @@ Credits follow MobyGames unless noted.[^ref-9]
 [^ref-2]: [Quest for Glory Wiki – Interview with Lori Ann Cole and Mishell Baker (Inventory 9, October 2003)](https://questforglory.fandom.com/wiki/Interview_with_Lori_Ann_Cole_and_Mishell_Baker) — Lori's own words: "lover of fantasy", "always wanted to be a teacher… Indian Reservation", "I really enjoyed RPG games", Paladin, "Not in the least", "We'd love to acquire the rights"
 [^ref-3]: [Choicest Games – Where Are They Now: Lori Ann Cole (2014)](https://www.choicestgames.com/2014/10/where-are-they-now-lori-ann-cole.html) — Hero's Quest renamed because the name sounded like the HeroQuest board game
 [^ref-8]: [Adventure Classic Gaming – Interview with Lori Ann Cole (Jonathan Yalon; posted 9 March 2008, courtesy of HebrewQuest)](http://www.adventureclassicgaming.com/index.php/site/interviews/323/) — "I am a teacher by profession and inclination"; "Corey and I do not have the rights to QFG"
-[^ref-9]: [MobyGames – Lori Ann Cole credits](https://www.mobygames.com/person/3681/lori-ann-cole/credits/) — 48 credits on 19 games – includes Space Quest: Collector's Edition "Video", Quest for Infamy "Thanks", Heroine's Quest "Inspired by": QFG roles, QFG II VGA Remake, SWAT 2 photo model, Shannara, Bolt Riley game design
+[^ref-9]: [MobyGames – Lori Ann Cole credits](https://www.mobygames.com/person/3681/lori-ann-cole/credits/) — 58 credits on 19 games – includes Space Quest: Collector's Edition "Video", Quest for Infamy "Thanks", Heroine's Quest "Inspired by": QFG roles, QFG II VGA Remake, SWAT 2 photo model, Shannara, Bolt Riley game design
 [^ref-11]: [IMDb – Lori Ann Cole](https://www.imdb.com/name/nm0998771/) — Writer credits incl. Bolt Riley (co-writer); Smaude voice
 [^ref-12]: [The Digital Antiquarian – So You Want to Be a Hero? (Jimmy Maher, 2016)](https://www.filfre.net/2016/09/so-you-want-to-be-a-hero/) — Westercon 1979, Arizona, The Spellbook, Maher's quote of her aims, "the worst of both worlds"
 [^ref-13]: [Adventure Classic Gaming – Interview with Lori Ann Cole (September 2003)](http://www.adventureclassicgaming.com/index.php/site/interviews/208/) — "among the earliest hybrid role-playing/adventure game series"; hired first as a freelance contractor; FAR Productions developed Shannara
@@ -142,14 +142,14 @@ Credits follow MobyGames unless noted.[^ref-9]
 [^ref-26]: [Wikipedia – Hero-U: Rogue to Redemption](https://en.wikipedia.org/wiki/Hero-U:_Rogue_to_Redemption) — 2018 release; "released for Windows, Mac, and Linux on July 10, 2018"
 [^ref-28]: [Computer Gaming World #74 (September 1990), "Game of the Year Awards"](https://archive.org/details/Computer_Gaming_World_Issue_74) — period scan: "Sierra for Hero's Quest— Lori Ann and Corey Cole (designers)"; "the WINNER of CGW's Adventure Game of the Year is; Sierra for Hero's Quest"
 [^ref-29]: [King's Quest Omnipedia – Queen Icebella](https://kingsquest.fandom.com/wiki/Queen_Icebella) — "In KQV CD-ROM, she was voiced by Lori Ann Cole"
-[^ref-30]: [How to Be a Hero website (Wayback, August 2003)](https://web.archive.org/web/20030801000000/http://www.howtobeahero.com/) — Placeholder page ("How to Be a Hero - dot com! Find your inner hero."); shows the site existed in 2003, names no owners
-[^ref-31]: [Transolar Games – Hero's Quest development story (Wayback, June 2019)](https://web.archive.org/web/20190624073155/http://www.transolar.com/TSHerosquestnew.html) — Lori's own account: Corey "originally hired by Sierra as a programmer, not as a designer"; "I proposed 'Hero's Quest' to Sierra"; "worked in house at Sierra"; "fairly serious Role-playing Game"
+[^ref-30]: [How to Be a Hero website](https://web.archive.org/web/20030801000000/http://www.howtobeahero.com/) — Placeholder page ("How to Be a Hero - dot com! Find your inner hero."); shows the site existed in 2003, names no owners
+[^ref-31]: [Transolar Games – Hero's Quest development story](https://web.archive.org/web/20190624073155/http://www.transolar.com/TSHerosquestnew.html) — Lori's own account: Corey "originally hired by Sierra as a programmer, not as a designer"; "I proposed 'Hero's Quest' to Sierra"; "worked in house at Sierra"; "fairly serious Role-playing Game"
 [^ref-32]: [PC Gamer – From floppy disks to the crowdfunding revolution, adventure RPG pioneers Lori and Corey Cole have seen it all (Jody Macgregor, 22 March 2023)](https://www.pcgamer.com/from-floppy-disks-to-the-crowdfunding-revolution-adventure-rpg-pioneers-lori-and-corey-cole-have-seen-it-all/) — "I had to rewrite the entire game…"; HeroQuest "necessitated a renaming"; laid off in the mid-90s; "fans staging a mail-in campaign"
 [^ref-33]: [Hardcore Gaming 101 – Corey Cole (Interview) (Kurt Kalata, posted July 31, 2017)](http://www.hardcoregaming101.net/interview-with-corey-cole/) — "Sierra broke our contract after QfG4 shipped"; Bob Bates and Legend; "QfG5 took almost 4 years to develop"; "Lori came up with most of the characters"
 [^ref-34]: [Strange Horizons – Games to Life: An Interview with Lori, Corey, and Michael Cole of Transolar Games (Joseph Howse, 26 May 2008)](http://strangehorizons.com/non-fiction/articles/games-to-life-an-interview-with-lori-corey-and-michael-cole-of-transolar-games/) — "twenty years' experience in the design, direction, and scriptwriting of computer games"; "Arizona D&D" variant
 [^ref-35]: [Corey and Lori Cole on Patreon – Our first years at Sierra: making Hero's Quest (27 January 2024)](https://www.patreon.com/posts/our-first-years-97270318) — "Ken invited Lori to propose a role-playing game"; interest in "Lori's background as a teacher"; "Lori was about to start directing a game project"
 [^ref-36]: [MobyGames – Corey Cole profile](https://www.mobygames.com/person/3682/corey-cole/) — Biography: "introduced the Coles to Ken Williams in 1988"; renamed "Due to trademark issues"; Sierra "closed its Yosemite Entertainment office in 1999"; "Lori and Corey run Transolar Games"
-[^ref-37]: [MobyGames – Quest for Glory V: Dragon Fire credits, Windows (Wayback, September 2025)](https://web.archive.org/web/20250914124746/https://www.mobygames.com/game/174/quest-for-glory-v-dragon-fire/credits/windows/) — "Designer Lori Ann Cole"; thanks "the Yosemite Entertainment development site"
+[^ref-37]: [MobyGames – Quest for Glory V: Dragon Fire credits, Windows](https://web.archive.org/web/20250914124746/https://www.mobygames.com/game/174/quest-for-glory-v-dragon-fire/credits/windows/) — "Designer Lori Ann Cole"; thanks "the Yosemite Entertainment development site"
 [^ref-38]: [The Digital Antiquarian – Sierra at the Cusp of the Multimedia Age (Jimmy Maher, 2018)](https://www.filfre.net/2018/01/sierra-at-the-cusp-of-the-multimedia-age/) — "King's Quest V instead shipped on CD in August of 1991"
 [^ref-39]: [Summer Daze at Hero-U on BackerKit – Project Updates, "What We Did Last Summer... and What We're Doing for Next Summer" (16 September 2026)](https://summerdaze.backerkit.com/hosted_preorders/project_updates) — Ifeyo's Adventure: "Expect Ifeyo's Adventure in late Spring or early Summer 2027"; "Lori plans to complete the scripting in the next few months"; Sami's Story third concept; "over five years" / "another three years"
 [^ref-40]: [Hero-U: Rogue to Redemption – Fast Facts (Transolar Games, hero-u.com)](https://www.hero-u.com/RtR) — "Release Date July 9, 2018"
