@@ -10,7 +10,7 @@ series: Space Quest (Fan Game)
 engine: Adventure Game Interpreter (AGI)
 protagonist: Roger Wilco
 sierra_lineage: Fan Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 description: 'Space Quest 0: Replicated is a free AGI fan-made prequel to Sierra On-Line''s
   Space Quest series, created single-handedly by Jeff Stewart and released for Windows
   on June 25, 2003.'
@@ -18,11 +18,11 @@ tags: [2000s, adventure, agi, sierra, space-quest-fan-game]
 ---
 # Space Quest 0: Replicated
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
-Space Quest 0: Replicated is a fan-made prequel to Sierra On-Line's beloved Space Quest series, created by Jeff Stewart and released in 2003.[^ref-1] The game places series protagonist Roger Wilco aboard Labion Orbital Station 10, a Class 3 Cloning Facility, where he awakens from a nap in a supply closet to discover all his fellow crew members have been murdered.[^ref-2] Built in Sierra's Adventure Game Interpreter (AGI) format—"the same technology as SQ1 and SQ2"—the game features an old-fashioned text parser and 16-color graphics, and it runs on modern Windows through the fan-made NAGI interpreter bundled with it.[^ref-3][^ref-16]
+Space Quest 0: Replicated is a fan-made prequel to Sierra On-Line's beloved Space Quest series, created by Jeff Stewart and released in 2003; MobyGames also lists it as Space Quest Chapter 0: Replicated.[^ref-1] The game places series protagonist Roger Wilco aboard Labion Orbital Station 10, a Class 3 Cloning Facility, where he awakens from a nap in a supply closet to discover all his fellow crew members have been murdered.[^ref-2] Built in Sierra's Adventure Game Interpreter (AGI) format—"the same technology as SQ1 and SQ2"—the game features an old-fashioned text parser and 16-color graphics, and it runs on modern Windows through the fan-made NAGI interpreter bundled with it.[^ref-3][^ref-16]
 
 Its host fan site, Roger Wilco's Virtual Broomcloset, promoted it as "the all-new fan-game sensation that's been sweeping the Wilco World Wide Web," with "gorgeous 16-color graphics--some of the best that I've ever seen, in fact!"[^ref-15] As a prequel, the story takes place before the events of Space Quest: The Sarien Encounter, establishing Roger Wilco's adventures in what the fan community has placed at roughly "year 0" in the series timeline—long before the official games.[^ref-4] It was the second full-length Space Quest fan game to be released, after The Lost Chapter (2001), and the Space Quest Omnipedia counts it as "one of two fully realized Space Quest Fan Games."[^ref-25][^ref-4][^ref-13]
 
@@ -93,7 +93,7 @@ In a 2012 Just Adventure retrospective on four freeware Space Quest fan sequels,
 - **MobyGames:** 84% critics average (4 reviews), 3.8/5 players (2 votes)[^ref-1]
 - **Home of the Underdogs:** 8.97/10 (37 votes)[^ref-6]
 - **Netjak:** 7.5/10[^ref-22]
-- **OldGames.sk:** 58% (users: 64%, 20 votes, as of October 2026)[^ref-16]
+- **OldGames.sk:** 58% (users: 64%, 20 votes)[^ref-16]
 - **Space Quest Omnipedia:** 80%[^ref-13]
 - **IFDB:** 1 rating (no numerical score displayed)[^ref-17]
 
@@ -138,7 +138,7 @@ One documented gameplay issue involves purchasing ale at a certain location—so
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Initial release | June 25, 2003 | Windows | Full game release[^ref-24] |
-| 1.04 | By June 27, 2003 | Windows | Latest available download version; the hosted v1.04 ZIP's server file date is June 27, 2003[^ref-15] |
+| 1.04 | By June 27, 2003 | Windows | Latest available download version[^ref-15] |
 
 **AGI Interpreter:**[^ref-1]
 The game uses Sierra's Adventure Game Interpreter (AGI), the same engine that powered Space Quest 1 and 2. AGI was developed in 1984 for King's Quest; Sierra retired it in 1989 after Manhunter: San Francisco, replacing it with SCI.[^ref-8][^ref-22]
@@ -151,7 +151,7 @@ The game incorporates numerous references to science fiction franchises and othe
 - **Lightsaber Duel:** One sequence features a lightsaber duel, directly referencing Star Wars[^ref-9]
 - **King's Quest References:** The game includes nods to King's Quest gameplay style[^ref-9]
 - **Leisure Suit Larry 2 Reference:** A Molotov cocktail sequence references Leisure Suit Larry 2[^ref-9]
-- **Ring Throwing Sequence:** A section appears to reference The Lord of the Rings[^ref-9]
+- **Ring Throwing Sequence:** Roger wears a ring from a Monolith Burger meal, then throws it off a cliff on Ortega, destroying "one of the most powerful forces of evil in the known galaxy"[^ref-9]
 - **Cave Bees:** Referenced in video playthroughs of the game[^ref-12]
 - **Roger's Hair Color:** The game depicts Roger Wilco with blonde hair rather than the brown hair shown in some official games, an interpretive choice by its developer[^ref-4]
 
@@ -159,7 +159,7 @@ The game incorporates numerous references to science fiction franchises and othe
 
 ### Sales and Commercial Impact
 
-As a freeware fan game, Space Quest 0: Replicated was distributed without charge, generating no direct revenue but contributing significantly to the Space Quest community's activity during a period when no official games were in production.[^ref-6] Its biggest single surge came after Slashdot's June 29, 2003 post, with over 12,000 downloads in one day.[^ref-24] As of November 11, 2026, the SCI Programming fan game database showed 1,579 total downloads,[^ref-20] and the OldGames.sk page had 18,293 visits since it was added on October 5, 2008.[^ref-16]
+As a freeware fan game, Space Quest 0: Replicated was distributed without charge, generating no direct revenue but contributing significantly to the Space Quest community's activity during a period when no official games were in production.[^ref-6] Its biggest single surge came after Slashdot's June 29, 2003 post, with over 12,000 downloads in one day.[^ref-24] The SCI Programming fan game database shows 1,627 total downloads,[^ref-20] and the OldGames.sk page has had 18,469 visits since it was added on October 5, 2008.[^ref-16]
 
 ### Collections
 
@@ -214,7 +214,7 @@ The game also represents an important artifact of early 2000s fan game developme
 [^ref-2]: [Internet Archive – AGI Space Quest Zero Replicated](https://archive.org/details/agi_space-quest-zero-replicated) – release year, developer, plot summary, technical status
 [^ref-3]: [Internet Archive – Space Quest 0 Replicated](https://archive.org/details/SpaceQuest0Replicated) – developer, graphics description, setting details, contemporary praise
 [^ref-4]: [Space Quest Omnipedia – Fan Timeline](https://spacequest.fandom.com/wiki/Fan_timeline) – release dates, timeline placement, series references, Roger's hair color
-[^ref-5]: [Hardcore Gaming 101 – Space Quest VI (Wayback, 2022 capture)](https://web.archive.org/web/20221201201249/http://www.hardcoregaming101.net/space-quest-vi/) – fan game section: SQ0 "shows quite a bit more professionalism" than The Lost Chapter
+[^ref-5]: [Hardcore Gaming 101 – Space Quest VI](https://web.archive.org/web/20221201201249/http://www.hardcoregaming101.net/space-quest-vi/) – fan game section: SQ0 "shows quite a bit more professionalism" than The Lost Chapter
 [^ref-6]: [Home of the Underdogs](https://homeoftheunderdogs.net/game.php?id=4484) – community rating, reviewer quotes, freeware status
 [^ref-8]: [Jeffry Houser – Space Quest 0 Review](https://www.jeffryhouser.com/index.cfm/2005/10/17/Space-Quest-0-Replicated) – AGI engine details, visual assessment, humor critique, Labion setting
 [^ref-9]: [Jess Morrissette – SQ0 Walkthrough](https://wiw.org/~jess/sq0walk.html) – location list, Easter eggs, gameplay bug workaround
@@ -227,9 +227,9 @@ The game also represents an important artifact of early 2000s fan game developme
 [^ref-17]: [IFDB – Space Quest 0](https://ifdb.org/viewgame?id=uw8ihwv01ipv9sxn) – developer name variant, rating count, release year variant
 [^ref-18]: [Citizendium – Space Quest](https://citizendium.org/wiki/Space_Quest) – fan game context, AGI engine confirmation
 [^ref-19]: [Sierra Classic Gaming – Version History](https://web.archive.org/web/20221207103616/https://sierraclassicgaming.com/launcher/version-history/) – Space Quest Launcher change log: shortcut added (1.0.0.6), entry renamed (1.0.0.8)
-[^ref-20]: [SCI Programming – Fan Games Database](https://sciprogramming.com/fangames.php?action=review&id=50) – release date, download count
+[^ref-20]: [SCI Programming – Fan Games Database](https://sciprogramming.com/fangames.php?action=review&id=50) – listing date, download count
 [^ref-21]: [Walkthrough King – Space Quest 0](https://www.walkthroughking.com/text/spacequest0.aspx) – prequel status, plot summary
-[^ref-22]: [Netjak – Space Quest 0: Replicated review (Wayback, 2004 capture)](http://web.archive.org/web/20041207051404/http://www.netjak.com:80/Reviews/windows/space.htm) – Jozef Purdes, July 9, 2003; 7.5/10; parser, no mouse support, item combining, AGI history
+[^ref-22]: [Netjak – Space Quest 0: Replicated review](http://web.archive.org/web/20041207051404/http://www.netjak.com:80/Reviews/windows/space.htm) – Jozef Purdes, July 9, 2003; 7.5/10; parser, no mouse support, item combining, AGI history
 [^ref-23]: [Jerz's Literacy Weblog – Space Quest 0: Replicated](https://jerz.setonhill.edu/blog/2003/06/30/1403/amp/) – June 30, 2003 post quoting the Virtual Broomcloset release announcement
 [^ref-24]: [The Virtual Broomcloset – The Broomcloset Interviews Jeff Stewart](https://www.wiw.org/~jess/jeffstewart.html) – June 25, 2003 release, one-man team, ~3 months development, Slashdot downloads, Nick Sonneveld playtesting
 [^ref-25]: [Space Quest Omnipedia – Space Quest 0: Replicated](https://spacequest.fandom.com/wiki/Space_Quest_0:_Replicated) – "the second full length Space Quest fan game to be released"; June 25, 2003
