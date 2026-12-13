@@ -5,11 +5,11 @@ birth_year: 1958
 death_year: null
 notable_games: ["King's Quest V: Absence Makes the Heart Go Yonder! (CD-ROM, voice of King Graham)", "Space Quest 6: Roger Wilco in the Spinal Frontier", "Freddy Pharkas: Frontier Pharmacist", "Callahan's Crosstime Saloon"]
 companies: ["Sierra On-Line", "Legend Entertainment", "Sir-Tech", "Sega", "Vicarious Visions", "Replay Games"]
-last_updated: '2026-11-11'
+last_updated: '2026-12-13'
 ---
 # Josh Mandel
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -17,7 +17,7 @@ Josh Mandel (born 1958) is an American video game designer, writer, producer and
 
 His first Sierra project was producing the 1990 SCI remake of [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|King's Quest I: Quest for the Crown]], for which he rewrote most of the text and dialogue and changed a couple of puzzles.[^ref-7][^ref-4] He was the first actor to voice King Graham, in the CD-ROM release of [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]], and he reprised the role in [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]].[^ref-7][^ref-56][^ref-23] He co-designed [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas: Frontier Pharmacist]] with [[Al Lowe]] and led the design of [[1995 - Space Quest 6 - Roger Wilco in the Spinal Frontier|Space Quest 6: Roger Wilco in the Spinal Frontier]], which he left before it was finished.[^ref-19][^ref-7][^ref-13] He describes his aim as a designer as being to "reward exploration".[^ref-16] Adventure Gamers called him "one of the most underrated designers in genre history."[^ref-7]
 
-MobyGames lists 112 credits for him on 60 games, spanning more than three decades.[^ref-5] Beyond Sierra, his career has included designing Callahan's Crosstime Saloon (1997) at Legend Entertainment, writing for Jagged Alliance 2 at Sir-Tech, a year as Director of Game Design at Sega for the Dreamcast launch, and writing and voice work for indie and fan-made adventure games.[^ref-5][^ref-9]
+MobyGames lists 141 credits for him on 62 games, spanning more than three decades.[^ref-5] Beyond Sierra, his career has included designing Callahan's Crosstime Saloon (1997) at Legend Entertainment, writing for Jagged Alliance 2 at Sir-Tech, a year as Director of Game Design at Sega for the Dreamcast launch, and writing and voice work for indie and fan-made adventure games.[^ref-5][^ref-9]
 
 ## Career
 
@@ -63,7 +63,7 @@ In the 2010s Mandel returned to adventure games through indie projects and remak
 
 Mandel contributed writing and lore to Ember (2016), an RPG developed by N-Fusion Interactive, and additional writing to The St Christopher's School Lockdown (2017).[^ref-5] On [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]], developed by his former Sierra colleagues Corey and Lori Cole, he "wrote all the messages for interacting with the items in the environments".[^ref-65] The game's writer credit for him reads "which scarcely begins to express his contributions".[^ref-5] For [[2022 - SpaceVenture|SpaceVenture]] he wrote "the Holotube shows, commercials, song, etc".[^ref-65][^ref-5]
 
-Around 2011, Agustín Cordes asked Mandel for a cameo voice in Asylum, then cast him as the voice of its lead after hearing his samples.[^ref-7] Asylum was released on PC in 2025 and, from publisher SOEDESCO, on PlayStation 5, PlayStation 4, Xbox Series and Nintendo Switch on 30 October 2026.[^ref-72] Adventure Game Hotspot's review notes that the game changed its main character's voice "a mere week before launch".[^ref-66] We have found no source confirming whether Mandel's performance is in the released game.
+Around 2011, Agustín Cordes asked Mandel for a cameo voice in Asylum, then cast him as the voice of its lead after hearing his samples.[^ref-7] Asylum was released on PC in 2025 and, from publisher SOEDESCO, on PlayStation 5, PlayStation 4, Xbox Series and Nintendo Switch on 30 October 2026.[^ref-72] Adventure Game Hotspot's review notes that the game changed its main character's voice "a mere week before launch".[^ref-66]
 
 Mandel has reprised King Graham in fan remakes, including AGD Interactive's King's Quest I VGA (2001), King's Quest II: Romancing the Stones (2002), the Infamous Adventures King's Quest III Remake (2006), and King's Quest III Redux: To Heir is Human (2011).[^ref-5] The AGD team, he said, "wanted it just like the Graham in KQ5".[^ref-4]
 
@@ -101,13 +101,15 @@ Asked how to break into the industry, he advised: "do not be afraid to take a mu
 
 ## Legacy
 
-Adventure Gamers' 2013 interview called Mandel "one of the most underrated designers in genre history."[^ref-7] As the first voice of King Graham, he has been cast in the role again and again by fan remakes.[^ref-5][^ref-4] Many fans felt he was not fairly credited for Space Quest 6, and Scott Murphy later apologized publicly for the "solo job" billing.[^ref-4][^ref-6]
+Adventure Gamers' 2013 interview called Mandel "one of the most underrated designers in genre history."[^ref-7] As the first voice of King Graham, he has been cast in the role again and again by fan remakes.[^ref-5][^ref-4] Scott Murphy later apologized publicly for the "solo job" billing of Space Quest 6.[^ref-4][^ref-6]
 
 Mandel remained keen to work with his former Sierra colleagues: "Absolutely! I'd jump at a chance to work with the Sierra people again. ... To me, these people are not only great designers, but they were groundbreakers as well. The computer game field was still very young in those days, and much of what's done today owes a debt of gratitude to these pioneers. I was proud to work with them."[^ref-9]
 
 ### Recent Community Engagement (2025–2026)
 
 Mandel appeared in the *Happy Hotspot Holidays 2025* developer's season greetings video produced by Adventure Game Hotspot, alongside other adventure-game veterans.[^ref-64]
+
+On 12 October 2026 MMMera, Inc. announced a new, original *Space Quest* from Guillotine Games for PC. Mandel provides the voice work in its first teaser, which premiered on 11 October at Portland Retro Gaming Expo.[^ref-73][^ref-74]
 
 On 27 September 2025, Mandel opened an **"AMA About Sierra!"** thread on the Adventure Game Hotspot community forum. He kept answering questions there into 2026, with his own posts dated as late as 24 October 2026.[^ref-65] Notable disclosures from the thread included:
 
@@ -121,7 +123,7 @@ On 27 September 2025, Mandel opened an **"AMA About Sierra!"** thread on the Adv
 
 ### Sierra On-Line (1990–1995)
 
-Years follow the edition he is credited on (MobyGames dating), so a few differ from the year of the linked page: Fire Hawk, Mixed-Up Mother Goose, Jones in the Fast Lane, and the CD-ROM King's Quest V.[^ref-5][^ref-70]
+Years follow the edition he is credited on, so a few differ from the year of the linked page: Fire Hawk, Mixed-Up Mother Goose and Jones in the Fast Lane follow MobyGames' dating, and the CD-ROM King's Quest V follows its August 1991 CD release.[^ref-5][^ref-70]
 
 | Year | Title | Role |
 |------|-------|------|
@@ -143,7 +145,7 @@ Years follow the edition he is credited on (MobyGames dating), so a few differ f
 | 1993 | [[1993 - Hoyle Classic Card Games\|Hoyle Classic Card Games]] | Voice Talent[^ref-5] |
 | 1993 | [[1993 - Freddy Pharkas - Frontier Pharmacist\|Freddy Pharkas: Frontier Pharmacist]] | Co-Designer, Director, Producer, Writer[^ref-5][^ref-19] |
 | 1993 | [[1993 - Pepper's Adventures in Time\|Pepper's Adventures in Time]] | Co-designer credit (Mandel credits [[Lorelei Shannon]])[^ref-5][^ref-68] |
-| 1993 | [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!\|Leisure Suit Larry 6: Shape Up or Slip Out!]] | Co-wrote the song "Cell Block Love" with [[Al Lowe]][^ref-69] |
+| 1993 | [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!\|Leisure Suit Larry 6: Shape Up or Slip Out!]] | Wrote words and music with [[Al Lowe]] for the country singer Char Donay, including the concept for "Cell Block Love"[^ref-69] |
 | 1993 | [[1993 - Space Quest V - The Next Mutation\|Space Quest V: The Next Mutation]] | Contributing Writer[^ref-5] |
 | 1994 | Space Quest: Collector's Edition | Video[^ref-5] |
 | 1995 | Mission Critical | Additional Testing[^ref-5] |
@@ -181,17 +183,18 @@ Years follow the edition he is credited on (MobyGames dating), so a few differ f
 | 2017 | The St Christopher's School Lockdown | Kindled Games | Additional Writing[^ref-5] |
 | 2018 | [[2018 - Hero-U - Rogue to Redemption\|Hero-U: Rogue to Redemption]] | Transolar Games | Writer[^ref-5] |
 | 2022 | [[2022 - SpaceVenture\|SpaceVenture]] | Guys From Andromeda | Writer[^ref-5] |
-| 2025 | Asylum (PC 2025; PS5, PS4, Xbox Series and Switch 30 October 2026) | Senscape | Cast as the lead's voice (by 2013); his presence in the released game is unconfirmed[^ref-7][^ref-72] |
+| 2025 | Asylum (PC 2025; PS5, PS4, Xbox Series and Switch 30 October 2026) | Senscape | Cast as the lead's voice (by 2013)[^ref-7][^ref-72] |
+| 2025 | Foolish Mortals | Inklingwood Studios | Additional Dialogue[^ref-5] |
 
 ## References
 
 [^ref-4]: [Adventure Classic Gaming Interview](http://www.adventureclassicgaming.com/index.php/site/interviews/196/) — Philip Jong, 2006: born 1958; beta-testing; junior producer under Guruka; Christmas-party design offer; KQ1 SCI text rewrite; SQ6 departure; feedback philosophy; Take Two
-[^ref-5]: [MobyGames Credits](https://www.mobygames.com/person/260/josh-mandel/credits/) — 112 credits on 60 games; game credits and roles
+[^ref-5]: [MobyGames Credits](https://www.mobygames.com/person/260/josh-mandel/credits/) — 141 credits on 62 games; game credits and roles
 [^ref-6]: [Space Quest Fandom](https://spacequest.fandom.com/wiki/Josh_Mandel) — Space Quest 6 "solo job" marketing and Scott Murphy's apology
-[^ref-7]: [Adventure Gamers Interview](https://web.archive.org/web/20241116062553/https://adventuregamers.com/articles/view/24002) — Ingmar Böke, March 2013 (Wayback copy): early life, comedy career, Sierra hiring, KQ1 remake, Graham in KQ5 and KQ6, Freddy Pharkas, SQ6, Legend, Crash of the Titans, Asylum casting
+[^ref-7]: [Adventure Gamers Interview](https://web.archive.org/web/20241116062553/https://adventuregamers.com/articles/view/24002) — Ingmar Böke, March 2013: early life, comedy career, Sierra hiring, KQ1 remake, Graham in KQ5 and KQ6, Freddy Pharkas, SQ6, Legend, Crash of the Titans, Asylum casting
 [^ref-9]: [Aventura y CÍA Interview](https://www.aventuraycia.com/entrevistas/en/josh-mandel/) — Paco García, February 2002: post-Sierra career at Legend, Sir-Tech, Sega, and Vicarious Visions; "adventure game" and "Sierra people" quotes
 [^ref-13]: [The Virtual Broomcloset Interview](https://www.wiw.org/~jess/josho.html) — September 2000: comedy partner Karen McVeigh, beta-testing and journalism, SQ4 writing, SQ6 status when he left, Callahan's as favorite
-[^ref-16]: [Tales From The Collection - Josh Mandel (now hosted at thefandom.site)](https://thefandom.site/interviews/josh-mandel.php) — Q&A text of the Tales From The Collection interview; the site now runs under the thefandom.site domain with the same "Tales From The Collection" branding; the old talesfromthecollection.com URL returns 404 and has no Wayback snapshot. Colossal Cave Adventure; "reward exploration"; point-and-click after KQ1; career advice
+[^ref-16]: [Tales From The Collection - Josh Mandel (now hosted at thefandom.site)](https://thefandom.site/interviews/josh-mandel.php) — Q&A text of the Tales From The Collection interview; the site now runs under the thefandom.site domain with the same "Tales From The Collection" branding. Colossal Cave Adventure; "reward exploration"; point-and-click after KQ1; career advice
 [^ref-19]: [Wikipedia - Freddy Pharkas: Frontier Pharmacist](https://en.wikipedia.org/wiki/Freddy_Pharkas:_Frontier_Pharmacist) — Co-designed with Al Lowe
 [^ref-23]: [Wikipedia - Josh Mandel](https://en.wikipedia.org/wiki/Josh_Mandel_(video_game_designer)) — Joined Sierra 1990; first person to voice King Graham; Replay Games 2012–2013
 [^ref-35]: [Wikipedia - Callahan's Crosstime Saloon (video game)](https://en.wikipedia.org/wiki/Callahan%27s_Crosstime_Saloon_(video_game)) — Game development details and Spider Robinson adaptation; Mandel had considered adapting the books since the 1980s
@@ -208,3 +211,5 @@ Years follow the edition he is credited on (MobyGames dating), so a few differ f
 [^ref-70]: [The Digital Antiquarian – Sierra at the Cusp of the Multimedia Age](https://www.filfre.net/2018/01/sierra-at-the-cusp-of-the-multimedia-age/) — Jimmy Maher, January 2018: "King's Quest V instead shipped on CD in August of 1991"
 [^ref-71]: [Wikipedia - Serena (video game)](https://en.wikipedia.org/wiki/Serena_(video_game)) — 2014 freeware horror adventure; "a man (voiced by Josh Mandel)" waiting in a cabin for his wife
 [^ref-72]: [ASYLUM Is Out Now on Consoles](https://www.gamespress.com/en-US/ASYLUM-Is-Out-Now-on-Consoles) — SOEDESCO press release, 30 October 2026: developer Senscape; PlayStation 5, PlayStation 4, Xbox Series X|S and Nintendo Switch; names no cast
+[^ref-73]: [Games Press - MMMera, Inc. Announces Federal SPACE QUEST Trademark Registration and First Teaser for Original New Game](https://web.archive.org/web/20261014072236/https://www.gamespress.com/MMMera-Inc-Announces-Federal-SPACE-QUEST-Trademark-Registration-and-Fi) — press release, 12 October 2026: "The first public teaser premiered Sunday, October 11, at Portland Retro Gaming Expo"; "The teaser features voice work by Josh Mandel"
+[^ref-74]: [Proven Gamer - Space Quest Is Back! Mayday McCoy in a Brand-New Adventure](https://provengamer.com/2026/10/13/space-quest-is-back-roger-wilco-returns-in-a-brand-new-adventure/) — 13 October 2026: "The first teaser for the new game premiered on October 11 at the Portland Retro Gaming Expo"; "developed by Guillotine Games"; "voice work from Josh Mandel"
