@@ -4,20 +4,20 @@ type: technology
 developer: "Sierra On-Line"
 years_active: "1984-1989"
 total_games: 14
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 description: "Sierra On-Line's first animated adventure engine (1984-1989): the 160×200, 16-colour text-parser interpreter behind 14 Sierra games including King's Quest and Space Quest, its versions, and how to play it today."
 tags: [technology, agi, sierra, adventure-engine, text-parser, preservation]
 ---
 
 # Adventure Game Interpreter (AGI)
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
 The Adventure Game Interpreter (AGI) was the engine Sierra On-Line built for *King's Quest* (1984), with Ken Williams and Jeff Stephenson as its authors;[^ref-1] with Ken running the company, the heavy lifting of turning the proposal into a game engine "largely fell to Jeff Stephenson".[^ref-23] A year before the PCjr was announced, IBM asked Sierra "to create a game that would show off the new computer's color graphics capabilities"; eighteen months later Roberta Williams and a team of six programmers and artists had finished *King's Quest*.[^ref-2] AGI was not Sierra's first engine — the Hi-Res Adventures, beginning with *Mystery House* (1980), the first graphical adventure game, ran on Ken Williams' Adventure Development Language (ADL)[^ref-3][^ref-4] — but Sierra and IBM agreed that *King's Quest* should be animated, "a first for Sierra".[^ref-1] *Electronic Games* called *King's Quest* "a major breakthrough in action-adventure games", praising its "combination of keyboard-input and joystick-operated on-screen character movement".[^ref-5] Sierra used AGI for 14 games between 1984 and 1989 before replacing it with the [[Sierra Creative Interpreter]] (SCI).[^ref-1]
 
-Most AGI games combine a 160×200 logical resolution and 16 colours,[^ref-11] a typed text parser[^ref-13] and a pseudo-3D perspective that lets characters walk in front of and behind background objects.[^ref-11] AGI games with no parser at all include [[1986 - The Black Cauldron|The Black Cauldron]], [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]], [[1988 - Manhunter - New York|Manhunter: New York]] and the AGI version of [[1984 - Donald Duck's Playground|Donald Duck's Playground]], which is played with the arrow keys and an action button (see their pages).
+Most AGI games combine a 160×200 logical resolution and 16 colours,[^ref-11] a typed text parser[^ref-13] and a pseudo-3D perspective that lets characters walk in front of and behind background objects.[^ref-11] AGI games with no parser at all include [[1986 - The Black Cauldron|The Black Cauldron]],[^ref-26] [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]],[^ref-27] [[1988 - Manhunter - New York|Manhunter: New York]][^ref-28] and the AGI version of [[1984 - Donald Duck's Playground|Donald Duck's Playground]], which is played with the arrow keys and an action button.[^ref-29]
 
 ## Technical Specifications
 
@@ -25,7 +25,7 @@ Most AGI games combine a 160×200 logical resolution and 16 colours,[^ref-11] a 
 |---------------|---------|
 | Logical resolution | 160×200; each AGI pixel is two EGA pixels wide[^ref-6] |
 | Colour depth | 16 colours[^ref-11] |
-| Graphics modes | CGA, Hercules and EGA in the interpreter's monitor-type variable;[^ref-7] PCjr/Tandy versions;[^ref-8] DOS Days adds MCGA and, in later AGI2 versions, VGA (unconfirmed elsewhere)[^ref-9] |
+| Graphics modes | CGA, Hercules and EGA in the interpreter's monitor-type variable;[^ref-7] PCjr/Tandy versions;[^ref-8] DOS Days adds MCGA and, in later AGI2 versions, VGA[^ref-9] |
 | Interface | Text parser (typed commands) in most games[^ref-13] |
 | Audio | PC speaker (melody only), Tandy/PCjr three voices plus noise, Apple IIgs wavetable music and sampled effects[^ref-10] |
 | Memory required | *King's Quest*: 128K;[^ref-5] AGI "had also been designed to run in 128 K of memory"[^ref-23] |
@@ -96,7 +96,7 @@ The 14 Sierra AGI games, per the ScummVM wiki:[^ref-14][^ref-1]
 - [[1989 - Manhunter - San Francisco]] - Sierra's final AGI title[^ref-1]
 
 ### Pre-AGI games
-Several earlier games "used some parts of this engine, before it was mature enough": [[1982 - Dragon's Keep|Dragon's Keep]] (1982), [[1984 - Gelfling Adventure|The Gelfling Adventure]] (1983), [[1983 - Troll's Tale|Troll's Tale]] (1983), [[1984 - Mickey's Space Adventure|Mickey's Space Adventure]] (1984) and [[1984 - Winnie the Pooh in the Hundred Acre Wood|Winnie the Pooh in the Hundred Acre Wood]] (1984).[^ref-14] ScummVM's detection tables also label *Mickey's Space Adventure* a "Preagi game".[^ref-15] The vault's own pages for several of these games describe Al Lowe's own engine rather than an early form of AGI: Lowe called *Winnie the Pooh* "another game using my 'Troll's Tale' engine",[^ref-25] and the *Gelfling Adventure* page gives its engine as Al Lowe's interpreter. The ScummVM wiki dates *The Gelfling Adventure* 1983, while its vault page dates it 1984.
+Several earlier games "used some parts of this engine, before it was mature enough": [[1982 - Dragon's Keep|Dragon's Keep]] (1982), [[1984 - Gelfling Adventure|The Gelfling Adventure]] (1983), [[1983 - Troll's Tale|Troll's Tale]] (1983), [[1984 - Mickey's Space Adventure|Mickey's Space Adventure]] (1984) and [[1984 - Winnie the Pooh in the Hundred Acre Wood|Winnie the Pooh in the Hundred Acre Wood]] (1984).[^ref-14] ScummVM's detection tables also label *Mickey's Space Adventure* a "Preagi game".[^ref-15] Al Lowe, though, called *Winnie the Pooh* "another game using my 'Troll's Tale' engine".[^ref-25]
 
 ## Technical Notes
 
@@ -143,7 +143,7 @@ Sierra replaced AGI with SCI, whose first game was *King's Quest IV* (1988).[^re
 ### Fan Development
 The AGI engine has been thoroughly documented by fans:
 - **AGI Specifications** — fan-written documentation of AGI's resource and sound formats (the sound chapter by Lance Ewing, with additions by Claudio Matsuoka, Paul Lunga and Ian Schmidt, 1999)[^ref-10]
-- **AGI Studio** — Peter Kelly's 1997 tool for viewing, editing and creating AGI games[^ref-9]
+- **AGI Studio** — a tool Peter Kelly began in September 1997 for viewing, editing and creating AGI games[^ref-9]
 - **NAGI** — Nick Sonneveld's New Adventure Game Interpreter[^ref-9]
 - **ScummVM** — AGI support added to ScummVM in May 2006 and first released in version 0.10.0 (June 20, 2007)[^ref-14][^ref-24]. ScummVM's AGI engine "is based on the code of the Sarien project, used with permission", and the Pre-AGI games are handled by its TrollVM code[^ref-14]
 
@@ -171,17 +171,17 @@ ScummVM supports all the Sierra AGI games.[^ref-20]
 [^ref-1]: [Wikipedia — Adventure Game Interpreter](https://en.wikipedia.org/wiki/Adventure_Game_Interpreter) — authors Ken Williams and Jeff Stephenson; released May 1984; "employed it in 14 of their games between 1984 and 1989"; "its final AGI-based title, Manhunter 2: San Francisco"
 [^ref-2]: [COMPUTE! #57 (February 1985) — "Inside King's Quest", Internet Archive](https://archive.org/stream/1985-02-compute-magazine/Compute_Issue_057_1985_Feb_djvu.txt) — IBM asked Sierra "to create a game that would show off the new computer's color graphics capabilities"; "Eighteen months later"; 80 scenes traced on a Calcomp tablet; "Game Adaptation Language"; "a larger vocabulary"
 [^ref-3]: [Wikipedia — Mystery House](https://en.wikipedia.org/wiki/Mystery_House) — "Mystery House is the first graphical adventure game"
-[^ref-4]: [ScummVM Wiki — ADL (Wayback, April 9, 2024)](http://web.archive.org/web/20240409061739/https://wiki.scummvm.org/index.php?title=ADL) — "ADL stands for "Adventure Development Language". It was created by Ken Williams"; the Hi-Res Adventure series
+[^ref-4]: [ScummVM Wiki — ADL](http://web.archive.org/web/20240409061739/https://wiki.scummvm.org/index.php?title=ADL) — "ADL stands for "Adventure Development Language". It was created by Ken Williams"; the Hi-Res Adventure series
 [^ref-5]: [Electronic Games, December 1984 — King's Quest review, Internet Archive](https://archive.org/stream/Electronic_Games_Volume_02_Number_17_1984-12_Reese_Communications_US/Electronic_Games_Volume_02_Number_17_1984-12_Reese_Communications_US_djvu.txt) — header "Sierra/IBM/128K Disk"; "a major breakthrough in action-adventure games"
 [^ref-6]: [AGI Specifications, ch. 8 — VIEW resources](https://www.agidev.com/articles/agispec/agispecs-8.html) — "AGI pixels are 2 normal EGA pixels wide"; "maximum number of loops… is 255… and the maximum number of cels in each is 255"
 [^ref-7]: [AGI Specifications, ch. 3 — variables](https://www.agidev.com/articles/agispec/agispecs-3.html) — "26 - monitor type 0 - CGA; 2 - Hercules; 3 - EGA"
-[^ref-8]: [ScummVM Wiki — Sierra Game Versions (Wayback, May 18, 2024)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) — AGI interpreter versions and dates: Donald Duck's Playground 2.001 1986-06-08; King's Quest III 2.272 1986-11-08; King's Quest IV 3.002.086 1988-07-27; Manhunter: New York 1988-08-31; Gold Rush! 1988-12-22; Manhunter 2 1989-08-17
-[^ref-9]: [DOS Days — Sierra's AGI](https://dosdays.co.uk/topics/sierra_agi.php) — AGI1 "no dropdown menus… you could only save a game to a blank floppy disk"; AGI2 "around 1986… a dropdown menu bar"; Hercules and MCGA from 2.4xx; "Later versions of AGI2 would also add support for VGA"; AGI Studio; NAGI (undated, unsigned page; used only where noted)
+[^ref-8]: [ScummVM Wiki — Sierra Game Versions](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) — AGI interpreter versions and dates: Donald Duck's Playground 2.001 1986-06-08; King's Quest III 2.272 1986-11-08; King's Quest IV 3.002.086 1988-07-27; Manhunter: New York 1988-08-31; Gold Rush! 1988-12-22; Manhunter 2 1989-08-17
+[^ref-9]: [DOS Days — Sierra's AGI](https://dosdays.co.uk/topics/sierra_agi.php) — AGI1 "no dropdown menus… you could only save a game to a blank floppy disk"; AGI2 "around 1986… a dropdown menu bar"; Hercules and MCGA from 2.4xx; "Later versions of AGI2 would also add support for VGA"; AGI Studio; NAGI
 [^ref-10]: [AGI Specifications, ch. 9 — sound](https://www.agidev.com/articles/agispec/agispecs-9.html) — "Written by Lance Ewing, with additions/modifications by Claudio Matsuoka, Paul Lunga and Ian Schmidt (Last updated: 22 May 1999)"; four parts, "one which is the melody, two which are accompaniment, and the final one being noise"; "The IBM PC can only play one note at a time"; Apple IIgs "16 channel wavetable based MIDI songs… and digitally sampled PCM sound effects"
 [^ref-11]: [AGI Specifications, ch. 7 — PICTURE resources](https://www.agidev.com/articles/agispec/agispecs-7.html) — priority screen "held in memory and contains control information invisible to the player"; "both screens are updated"
 [^ref-12]: [Wikipedia — Space Quest: The Sarien Encounter](https://en.wikipedia.org/wiki/Space_Quest:_The_Sarien_Encounter) — "Tandy 1000, PCjr, and Amiga computers would hear a three-voice soundtrack, while Apple IIGS owners were treated to a fifteen-voice soundtrack"
 [^ref-13]: [AGI Specifications, ch. 10 — words.tok](https://www.agidev.com/articles/agispec/agispecs-10.html) — "the dictionary of words that the interpreter understands"; "Many words can have the same word number"
-[^ref-14]: [ScummVM Wiki — AGI (Wayback, January 1, 2025)](https://web.archive.org/web/20250101192119/https://wiki.scummvm.org/index.php?title=AGI) — list of 14 Sierra AGI games; PreAGI: Dragon's Keep, The Gelfling Adventure (1983), Troll's Tale, Mickey's Space Adventure, Winnie the Pooh; "Date added to ScummVM 2006-05-23"; "First release containing it 0.10.0"
+[^ref-14]: [ScummVM Wiki — AGI](https://web.archive.org/web/20250101192119/https://wiki.scummvm.org/index.php?title=AGI) — list of 14 Sierra AGI games; PreAGI: Dragon's Keep, The Gelfling Adventure (1983), Troll's Tale, Mickey's Space Adventure, Winnie the Pooh; "Date added to ScummVM 2006-05-23"; "First release containing it 0.10.0"
 [^ref-15]: [ScummVM — engines/agi/detection_tables.h](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/agi/detection_tables.h) — "Mickey's Space Adventure // Preagi game"
 [^ref-16]: [The Strong — King's Quest, World Video Game Hall of Fame](https://www.museumofplay.org/games/kings-quest/) — AGI "a scripting engine that made it easier to port previous software to different platforms"
 [^ref-17]: [Wikipedia — Mark Crowe](https://en.wikipedia.org/wiki/Mark_Crowe) — worked on "King's Quest II, before collaborating with Scott Murphy on The Black Cauldron. Crowe was the Art Director for the game"
@@ -193,3 +193,7 @@ ScummVM supports all the Sierra AGI games.[^ref-20]
 [^ref-23]: [The Digital Antiquarian — The Unmaking and Remaking of Sierra On-Line (July 2013)](https://www.filfre.net/2013/07/the-unmaking-and-remaking-of-sierra-on-line/) — "the heavy lifting of turning the proposal into a game engine largely fell to Jeff Stephenson"; "initially known as the Game Adaptation Language, or GAL… renamed to the Adventure Game Interpreter, or AGI"; "designed to run in 128 K of memory"
 [^ref-24]: [ScummVM — NEWS.md](https://github.com/scummvm/scummvm/blob/master/NEWS.md) — release 0.10.0, headed 0.X.0 "Tic-tac-toe edition" (2007-06-20) between 0.9.1 and 0.11.0: "Added Sierra AGI engine"
 [^ref-25]: [Al Lowe — Games](http://allowe.com/downloads/games.html) — "Winnie the Pooh in the Hundred Acre Wood" was "another game using my 'Troll's Tale' engine"
+[^ref-26]: [Wikipedia – The Black Cauldron (video game)](https://en.wikipedia.org/wiki/The_Black_Cauldron_(video_game)) – "the text parser was removed in favor of the function keys"
+[^ref-27]: [TV Tropes – Mixed-Up Mother Goose](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/MixedUpMotherGoose) – "The original AGI version lacked the Text Parser used in other Sierra games"
+[^ref-28]: [Wikipedia – Manhunter: New York](https://en.wikipedia.org/wiki/Manhunter:_New_York) – "did not use a text parser"; rudimentary point-and-click interface
+[^ref-29]: [GameFAQs – Donald Duck's Playground PC FAQ by Forteblast](https://gamefaqs.gamespot.com/pc/582556-donald-ducks-playground/faqs/70976) – AGI version controls: arrow keys, "X or F10: Referred to in-game as 'the button'"
