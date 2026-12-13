@@ -1,15 +1,15 @@
 ---
 title: "Carlos Escobar"
 type: designer
-birth_year: null
+birth_year: 1962
 death_year: 2011
 notable_games: ["King's Quest V", "King's Quest VI", "Leisure Suit Larry 2", "Leisure Suit Larry 5", "Phantasmagoria"]
 companies: ["Sierra On-Line"]
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 ---
 # Carlos Escobar
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -17,7 +17,7 @@ Juan Carlos Escobar, credited as Juan Carlos Escobar in MobyGames' game credits 
 
 Colleagues remembered him for his dry wit. Fellow programmer Robert Lindsley made a batch file that displayed a random "Carlos says" quote when a computer restarted, and Doug Oldfield later turned it into a program that "floated around the company for years".[^ref-3]
 
-According to MobyGames, Escobar died on July 4, 2011;[^ref-1] the description of a Facebook memorial group repeats the date.[^ref-5] No obituary or other independent record of the date has been located.
+According to MobyGames, Escobar died on July 4, 2011;[^ref-1] the description of a Facebook memorial group repeats the date.[^ref-5] His obituary in the Hanford Sentinel, published July 9, 2011, gives the same date and his birth year as 1962; it does not mention Sierra.[^ref-26]
 
 ## Career
 
@@ -29,7 +29,7 @@ Escobar also did Apple ports. The Apple IIGS version of [[1984 - King's Quest - 
 
 On the Leisure Suit Larry series he is credited with programming on [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals|LSL3]] and [[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|LSL5]], and with lead programming on [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!|LSL6]].[^ref-11] The LSL3 manual lists "Programmers: Al Lowe, Carlos Escobar".[^ref-21] Mark Hood recalled that "Carlos also memorialized me forever in LSL3 as 'Mark the plumber'", placing the grossest sound effects Al would allow every time that character bent over.[^ref-13]
 
-He was among the programmers of [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] (1990), and the game's manual lists him under PROGRAMMERS.[^ref-9][^ref-11][^ref-20] On [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]] (1992), whose lead programmer was Robert Lindsley,[^ref-8] Escobar is credited with additional programming.[^ref-10][^ref-16]
+He was among the programmers of [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] (1990), and the game's manual lists him under PROGRAMMERS.[^ref-9][^ref-11][^ref-20] On [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]] (1992), whose lead programmer was Robert Lindsley,[^ref-16] Escobar is credited with additional programming.[^ref-10][^ref-16]
 
 His other credits run from Code-Name: Iceman (additional programming on the Amiga version) and Conquests of the Longbow (additional programming) to Space Quest IV, the VGA remakes of Police Quest and Quest for Glory I, Freddy Pharkas (special quest programming), the CD version of Police Quest: Open Season, Slater & Charlie Go Camping, King's Quest VII and Phantasmagoria.[^ref-11][^ref-12] Sierra's printed manuals also credit "Carlos Escobar" under "Additional Programming" for Code-Name: Iceman,[^ref-24] under "Programming" for Slater & Charlie Go Camping[^ref-22] and among the programmers of Phantasmagoria.[^ref-23]
 
@@ -61,7 +61,7 @@ MobyGames credits Escobar as lead programmer on the SCI [[1990 - Mixed-Up Mother
 
 ### King's Quest VI: Heir Today, Gone Tomorrow (1992)
 
-Escobar is credited with additional programming on [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]], alongside Doug Oldfield, under lead programmer Robert Lindsley.[^ref-8][^ref-16]
+Escobar is credited with additional programming on [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]], alongside Doug Oldfield, under lead programmer Robert Lindsley.[^ref-16]
 
 ### Phantasmagoria (1995)
 
@@ -105,17 +105,16 @@ Roles follow MobyGames' credit wording unless another source is cited.[^ref-11]
 
 ## References
 
-[^ref-1]: [MobyGames - Juan Carlos Escobar](https://www.mobygames.com/person/2792/juan-carlos-escobar/) ([Wayback, March 2025](https://web.archive.org/web/20250317172507/https://www.mobygames.com/person/2792/juan-carlos-escobar/)) — "a programmer at Sierra Online in the late 80s and early 90s. He passed away on 4th July 2011"
+[^ref-1]: [MobyGames - Juan Carlos Escobar](https://www.mobygames.com/person/2792/juan-carlos-escobar/) ([Wayback copy](https://web.archive.org/web/20250317172507/https://www.mobygames.com/person/2792/juan-carlos-escobar/)) — "a programmer at Sierra Online in the late 80s and early 90s. He passed away on 4th July 2011"
 [^ref-3]: [Al Lowe's Website - Carlos Says](http://allowe.com/laughs/book/Carlos%20Says.htm) — Al Lowe's tribute, Lindsley batch file, Oldfield program, "Carlos Says" quotes
 [^ref-5]: [Carlos Escobar Memorial Facebook Group](https://www.facebook.com/groups/158786124205430/) — Group description: "Carlos passed away on July 4, 2011"
 [^ref-6]: [King's Quest Omnipedia - King's Quest: Quest for the Crown (Apple IIGS)](https://kingsquest.fandom.com/wiki/King%27s_Quest:_Quest_for_the_Crown_%28Apple_IIGS%29) — Release April 1988; "Apple IIgs Version: Juan Carlos Escobar", "Apple IIgs Version: Al Lowe"
-[^ref-8]: [Wikipedia - King's Quest VI](https://en.wikipedia.org/wiki/King%27s_Quest_VI) — "Robert Lindsley served as the game's lead programmer"
-[^ref-9]: [MobyGames - King's Quest V Credits](https://www.mobygames.com/game/130/kings-quest-v-absence-makes-the-heart-go-yonder/credits/) ([Wayback, October 2022](https://web.archive.org/web/20221031223710/https://www.mobygames.com/game/dos/kings-quest-v-absence-makes-the-heart-go-yonder/credits)) — KQ5 "Programmers" list includes Juan Carlos Escobar
-[^ref-10]: [MobyGames - King's Quest VI Credits](https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/credits/) ([Wayback, March 2025](https://web.archive.org/web/20250316043158/https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/credits/dos/)) — KQ6 credits: "Additional Programming: Juan Carlos Escobar, Doug Oldfield"
-[^ref-11]: [MobyGames - Juan Carlos Escobar credit sheet (Wayback, January 2023)](https://web.archive.org/web/20230130173023/https://www.mobygames.com/developer/sheet/view/developerId,2792/) — Full credits with role wording
-[^ref-12]: [MobyGames - Juan Carlos Escobar (Wayback, March 2025)](https://web.archive.org/web/20250317172507/https://www.mobygames.com/person/2792/juan-carlos-escobar/) — "Credited on 19 games", platforms per credit
-[^ref-13]: [LarryLaffer.net - RIP: Carlos Escobar (of Sierra fame) (Wayback, November 2011)](https://web.archive.org/web/20111117133925/http://larrylaffer.net/archives/501) — Al Lowe: "Carlos started at Sierra by working with me on LSL2"; Conrad, Hood, Mandel, McKenna tributes
-[^ref-14]: [Sierra Gamers - RIP: Carlos Escobar (Wayback, June 2024)](https://web.archive.org/web/20240613145748/https://www.sierragamers.com/forums/topic/rip-carlos-escobar-of-sierra-fame/) — Steve Conrad: "Carlos was Al Lowe's right hand man"
+[^ref-9]: [MobyGames - King's Quest V Credits](https://www.mobygames.com/game/130/kings-quest-v-absence-makes-the-heart-go-yonder/credits/) ([Wayback copy](https://web.archive.org/web/20221031223710/https://www.mobygames.com/game/dos/kings-quest-v-absence-makes-the-heart-go-yonder/credits)) — KQ5 "Programmers" list includes Juan Carlos Escobar
+[^ref-10]: [MobyGames - King's Quest VI Credits](https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/credits/) ([Wayback copy](https://web.archive.org/web/20250316043158/https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/credits/dos/)) — KQ6 credits: "Additional Programming: Juan Carlos Escobar, Doug Oldfield"
+[^ref-11]: [MobyGames - Juan Carlos Escobar credit sheet](https://web.archive.org/web/20230130173023/https://www.mobygames.com/developer/sheet/view/developerId,2792/) — Full credits with role wording
+[^ref-12]: [MobyGames - Juan Carlos Escobar](https://web.archive.org/web/20250317172507/https://www.mobygames.com/person/2792/juan-carlos-escobar/) — "Credited on 19 games", platforms per credit
+[^ref-13]: [LarryLaffer.net - RIP: Carlos Escobar (of Sierra fame)](https://web.archive.org/web/20111117133925/http://larrylaffer.net/archives/501) — Al Lowe: "Carlos started at Sierra by working with me on LSL2"; Conrad, Hood, Mandel, McKenna tributes
+[^ref-14]: [Sierra Gamers - RIP: Carlos Escobar](https://web.archive.org/web/20240613145748/https://www.sierragamers.com/forums/topic/rip-carlos-escobar-of-sierra-fame/) — Steve Conrad: "Carlos was Al Lowe's right hand man"
 [^ref-15]: [Sierra Wiki - Space Quest II: Vohaul's Revenge](https://sierra.fandom.com/wiki/Space_Quest_II:_Vohaul%27s_Revenge) — "Apple II Version: Juan Carlos Escobar / Apple IIgs Version: Juan Carlos Escobar"
 [^ref-16]: [Sierra Wiki - King's Quest VI: Heir Today, Gone Tomorrow](https://sierra.fandom.com/wiki/King%27s_Quest_VI:_Heir_Today,_Gone_Tomorrow) — "Additional Programming: Doug Oldfield, Juan Carlos Escobar"
 [^ref-18]: [Sierra Wiki - Leisure Suit Larry in the Land of the Lounge Lizards (AGI)](https://sierra.fandom.com/wiki/Leisure_Suit_Larry_in_the_Land_of_the_Lounge_Lizards_%28AGI%29) — "Apple Version: Juan Carlos Escobar"
@@ -126,3 +125,4 @@ Roles follow MobyGames' credit wording unless another source is cited.[^ref-11]
 [^ref-23]: [Phantasmagoria manual, Sierra On-Line (Internet Archive scan)](https://archive.org/details/Phantasmagoria_-_Manual) — Credits, Programmers: "Doug Oldfield, Dave Artis, Vana Baker, Adam Bentley, Chris Carr, Carlos Escobar, Bryan Waters"
 [^ref-24]: [Code-Name: Iceman manual, Sierra On-Line (Internet Archive scan)](https://archive.org/details/Codename_Iceman_Manual) — Credits, ADDITIONAL PROGRAMMING: "Larry Scott / Carlos Escobar / Robert Lindsley / Dave Skinner"
 [^ref-25]: [Freddy Pharkas: Frontier Pharmacist manual (Internet Archive)](https://archive.org/details/Freddy_Pharkas_Frontier_Pharmacist_-_Manual) – credits: "ADDITIONAL PROGRAMMING: Carlos Escobar, Doug Oldfield"
+[^ref-26]: [The Hanford Sentinel - Juan Carlos Escobar obituary (Legacy.com)](https://www.legacy.com/obituaries/hanfordsentinel/obituary.aspx?n=juan-carlos-escobar&pid=152502067) — Published July 9, 2011: "passed away unexpectedly on July 4, 2011"; "born on September 7, 1962"
