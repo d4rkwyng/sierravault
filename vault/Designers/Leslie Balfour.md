@@ -6,11 +6,11 @@ death_year: null
 notable_games: ["The Dagger of Amon Ra", "Space Quest 6: Roger Wilco in the Spinal Frontier", "Space Quest VII: Return to Roman Numerals"]
 companies: ["Sierra On-Line"]
 mobygames_id: 42242
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 ---
 # Leslie Balfour
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -37,7 +37,7 @@ After the voice work she tried to get into Sierra through Bruce's friends: "I go
 Her credits from this period include:
 
 - **Hoyle Classic Card Games (1993)** — Voice talent, credited as Leslie Wilson.[^ref-17]
-- **Outpost (1994)** — Guidebook writer (listed only by Sierra Chest; no MobyGames match found).[^ref-7]
+- **Outpost (1994)** — Guidebook writer (Sierra Chest only).[^ref-7]
 - **King's Quest Collection (1994)** — Writer and documentation, as Leslie Sayes Wilson. The King's Quest Omnipedia suggests that she or Susan Frischer, the collection's other credited writer, wrote its bonus help file *The Royal Scribe*.[^ref-4][^ref-7]
 - **Space Quest: Collector's Edition (1994)** — Writer and documentation, and in the video credits.[^ref-11] MobyGames lists the video credit on this edition.[^ref-11] In 1997 she said Scott Murphy asked her to help on "a tchatchka for the Space Quest Collection," that she wrote and directed the "Making of Space Quest" video, and that she appears in it as the lawyer; the interview does not name the edition.[^ref-3]
 - **Space Quest 6 (1995)** — Documentation, and editor of the "Popular Janitronics" magazine, which Josh Mandel asked her to do.[^ref-13][^ref-3] Sierra Chest alone also lists her as text editor and for additional text.[^ref-7]
@@ -59,7 +59,7 @@ In December 1997 Sierra put the game "on hold indefinitely." Murphy and Balfour 
 
 ### Post-Sierra Career
 
-A LinkedIn recommendation describes her as a project manager; the page is login-gated and no dated employment details are available, so this is unverified.[^ref-6]
+A LinkedIn recommendation describes her as a project manager.[^ref-6]
 
 ## Notable Works
 
@@ -77,7 +77,7 @@ Balfour was co-designer with Scott Murphy on [[CXL - Space Quest VII - Return to
 
 ## Design Philosophy
 
-No interview about her design approach beyond Space Quest VII has been found, so this section is limited to her own 1997 statements on that game. She said the team was aiming at science-fiction targets including the X-Files ("I am a major X-Phile, and so are most of the other team members"), Men in Black and Independence Day, and that "we'll also be satirizing prior satiric Space Quests." Of the fans she said: "We know what we owe the die-hard fans: your support means that we can do another installment." She promised that Space Quest VII "will have all the Scott Murphy[tm] humor... the puzzles... the glamour... and the Festrous snotballs you've enjoyed through the years."[^ref-3]
+Her recorded statements on design come from 1997 and concern Space Quest VII. She said the team was aiming at science-fiction targets including the X-Files ("I am a major X-Phile, and so are most of the other team members"), Men in Black and Independence Day, and that "we'll also be satirizing prior satiric Space Quests." Of the fans she said: "We know what we owe the die-hard fans: your support means that we can do another installment." She promised that Space Quest VII "will have all the Scott Murphy[tm] humor... the puzzles... the glamour... and the Festrous snotballs you've enjoyed through the years."[^ref-3]
 
 ## Legacy
 
@@ -110,18 +110,18 @@ Josh Mandel credited her with coining "In Space, Nobody Can Hear You Clean," whi
 [^ref-3]: [The Virtual Broomcloset - Leslie Balfour Interview (1997)](https://wiw.org/~jess/leslie.html) — "Since joining the company in 1993"; carney joke; Popular Janitronics; wrote and directed the Making of Space Quest video; only proofread the new Collection's documentation; X-Files
 [^ref-4]: [King's Quest Omnipedia - The Royal Scribe](https://kingsquest.fandom.com/wiki/The_Royal_Scribe) — Fan wiki: 1994 collection credits "Susan Frischer and Leslie Sayes Wilson (Leslie Balfour) as writers"; Royal Scribe writer "likely" one of them
 [^ref-5]: [SpaceQuest.Net - Space Quest 7](https://spacequest.net/sq7/) — SQ7 team list and working titles
-[^ref-6]: [LinkedIn - Leslie Balfour](https://www.linkedin.com/in/lesliebee) — Recommendation text calls her "a project manager extraordinaire" (dossier copy; live page blocked; third-party recommendation, unverified)
-[^ref-7]: [Sierra Chest - Leslie Sayes Wilson Balfour (Wayback, September 2022)](https://web.archive.org/web/20220911085613/https://sierrachest.com/index.php?a=p&id=300) — Credits: King's Quest Collector's Edition (1994) writer/documentation, GK2 documentation and audio coordinator, SQ6 text editor/additional text, Outpost guidebook writer, QfG Anthology producer, SWAT 2 manual proofreader
+[^ref-6]: [LinkedIn - Leslie Balfour](https://www.linkedin.com/in/lesliebee) — Recommendation text calls her "a project manager extraordinaire" (a third-party recommendation)
+[^ref-7]: [Sierra Chest - Leslie Sayes Wilson Balfour](https://web.archive.org/web/20220911085613/https://sierrachest.com/index.php?a=p&id=300) — Credits: King's Quest Collector's Edition (1994) writer/documentation, GK2 documentation and audio coordinator, SQ6 text editor/additional text, Outpost guidebook writer, QfG Anthology producer, SWAT 2 manual proofreader
 [^ref-8]: [The Virtual Broomcloset - Josh Mandel Interview](https://wiw.org/~jess/josho.html) — "In Space, Nobody Can Hear You Clean"; "an active comedy writer"; HAMLET ON WRY
 [^ref-9]: [The Virtual Broomcloset - The True Story Behind Space Quest 7](https://wiw.org/~jess/sq7.html) — Early 1997 team, December 1997 hold and email, February 1998 Murphy layoff, August 1998 contract end, February 22, 1999
-[^ref-10]: [MobyGames - Leslie Balfour (Wayback, December 2023)](https://web.archive.org/web/20231227165842/https://www.mobygames.com/person/42242/leslie-balfour/) — Moby ID 42242, aka Leslie Sayes Balfour; credited on 9 games incl. SQ CE, SQ6, GK2, QfG Anthology, Roberta Williams Anthology (thanks), The Realm (thanks, dated 1997), SWAT 2, KQ Collection Series (1997) and KQ Collection (2006) writers
-[^ref-11]: [MobyGames - Space Quest (Collector's Edition) credits (Wayback, 2007)](https://web.archive.org/web/20071028163926/http://www.mobygames.com:80/game/dos/space-quest-collectors-edition/credits) — Released 1994; Writer Leslie Balfour; Documentation; Video
-[^ref-12]: [MobyGames - The Dagger of Amon Ra credits (Wayback, 2010)](https://web.archive.org/web/20100310114838/http://www.mobygames.com/game/dos/dagger-of-amon-ra/credits) — Vocal Talent: Narrator, Laura Bow and Yvette Delacroix, Leslie Wilson
-[^ref-13]: [MobyGames - Space Quest 6 credits (Wayback, 2015)](https://web.archive.org/web/20151208004947/http://www.mobygames.com/game/dos/space-quest-6-roger-wilco-in-the-spinal-frontier/credits) — Documentation; "Popular Janitronics Magazine – Magazine Editor Leslie Balfour"
-[^ref-14]: [MobyGames - Quest for Glory: Anthology credits (Wayback, 2015)](https://web.archive.org/web/20151208093453/http://www.mobygames.com/game/dos/quest-for-glory-anthology/credits) — Producer Leslie Balfour
+[^ref-10]: [MobyGames - Leslie Balfour](https://web.archive.org/web/20231227165842/https://www.mobygames.com/person/42242/leslie-balfour/) — Moby ID 42242, aka Leslie Sayes Balfour; credited on 9 games incl. SQ CE, SQ6, GK2, QfG Anthology, Roberta Williams Anthology (thanks), The Realm (thanks, dated 1997), SWAT 2, KQ Collection Series (1997) and KQ Collection (2006) writers
+[^ref-11]: [MobyGames - Space Quest (Collector's Edition) credits](https://web.archive.org/web/20071028163926/http://www.mobygames.com:80/game/dos/space-quest-collectors-edition/credits) — Released 1994; Writer Leslie Balfour; Documentation; Video
+[^ref-12]: [MobyGames - The Dagger of Amon Ra credits](https://web.archive.org/web/20100310114838/http://www.mobygames.com/game/dos/dagger-of-amon-ra/credits) — Vocal Talent: Narrator, Laura Bow and Yvette Delacroix, Leslie Wilson
+[^ref-13]: [MobyGames - Space Quest 6 credits](https://web.archive.org/web/20151208004947/http://www.mobygames.com/game/dos/space-quest-6-roger-wilco-in-the-spinal-frontier/credits) — Documentation; "Popular Janitronics Magazine – Magazine Editor Leslie Balfour"
+[^ref-14]: [MobyGames - Quest for Glory: Anthology credits](https://web.archive.org/web/20151208093453/http://www.mobygames.com/game/dos/quest-for-glory-anthology/credits) — Producer Leslie Balfour
 [^ref-15]: [InterAction Magazine, Vol. VI No. 2, Summer 1993](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) — Period scan: article "By Leslie Sayes Wilson"
 [^ref-16]: [InterAction Magazine, Vol. VI No. 4, Spring 1994](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_4_Spring_1994_1994_Sierra_On-Line_US) — Period scan: articles "By Leslie Sayes Wilson"
-[^ref-17]: [MobyGames - Hoyle Classic Card Games credits (Wayback, 2013)](https://web.archive.org/web/20130626032838/http://www.mobygames.com/game/dos/hoyle-classic-card-games/credits) — Voice Talent includes Leslie Wilson, Josh Mandel and Scott Murphy
+[^ref-17]: [MobyGames - Hoyle Classic Card Games credits](https://web.archive.org/web/20130626032838/http://www.mobygames.com/game/dos/hoyle-classic-card-games/credits) — Voice Talent includes Leslie Wilson, Josh Mandel and Scott Murphy
 [^ref-18]: [InterAction Magazine, Vol. VI No. 3, Holiday 1993](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_3_Holiday_1993_1993_Sierra_On-Line_US) — Period scan: two articles "By Leslie Sayes Wilson"
 [^ref-19]: [Adventure Classic Gaming – Interview with Scott Murphy (2006)](http://www.adventureclassicgaming.com/index.php/site/interviews/234/) — "I didn't actually lose my job on Chainsaw Monday. I was dumped a month and a half previous to that."
 [^ref-20]: [Amazon - Outpost: The Official Strategy Guide](https://www.amazon.com/Outpost-Official-Strategy-Guide-Secrets/dp/1559585080) — "by Bruce Balfour (Author)"; Prima Games, May 9, 1994
