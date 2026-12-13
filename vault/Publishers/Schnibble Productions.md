@@ -4,11 +4,11 @@ type: publisher
 founded: null
 headquarters: null
 parent_company: null
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 ---
 # Schnibble Productions
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ Schnibble Productions is not the publisher of the console *Gobliiins Collection*
 [^ref-2]: [MobyGames - Gobliiins 5](https://www.mobygames.com/game/202606/gobliiins-5/) - Release data: Schnibble Productions, Windows, 2023
 [^ref-3]: [Wikipedia - Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) - Series history; Gobliiins 4 (2009) by Société Pollene; GOBLiiNS6 released February 2026
 [^ref-6]: [MobyGames - Woodruff and the Schnibble of Azimuth](https://www.mobygames.com/game/2871/the-bizarre-adventures-of-woodruff-and-the-schnibble/) - Game entry
-[^ref-8]: [MobyGames - Pierre Gilhodes](https://www.mobygames.com/person/10718/pierre-gilhodes/) - Biography: Woodruff his last Coktel game; assembled Société Pollene for Gobliiins 4 ([archived 2023](https://web.archive.org/web/20230424075049/https://www.mobygames.com/person/10718/pierre-gilhodes/))
+[^ref-8]: [MobyGames - Pierre Gilhodes](https://web.archive.org/web/20230424075049/https://www.mobygames.com/person/10718/pierre-gilhodes/) - Biography: Woodruff his last Coktel game; assembled Société Pollene for Gobliiins 4
 [^ref-10]: [Metacritic - Gobliiins 5](https://www.metacritic.com/game/gobliiins5/) - Lists Schnibble Productions as publisher
 [^ref-12]: [Wikipedia - Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) - Sierra deal finalised 29 October 1993
 [^ref-16]: [Steam - GOBLiiNS6](https://store.steampowered.com/app/4293620/GOBLiiNS6/) - Developer Pierre Gilhodes, publisher Schnibble Productions; released Feb 13, 2026
@@ -49,7 +49,7 @@ Schnibble Productions is not the publisher of the console *Gobliiins Collection*
 [^ref-18]: [MobyGames - Gobliins 2](https://www.mobygames.com/game/2625/gobliins-2/) - Release data: Sierra On-Line, US, 1993-02-10
 [^ref-19]: [MobyGames - Goblins Quest 3](https://www.mobygames.com/game/2870/goblins-quest-3/) - Release data: Sierra On-Line, US, 1994-03-18
 [^ref-20]: [Adventure Game Hotspot - Schnibble Productions](https://adventuregamehotspot.com/company/1702/schnibble-productions) - "the publishing arm of French developer Pierre Gilhodes, co-creator of the Gobliiins series at Coktel Vision"
-[^ref-21]: [MobyGames - Gobliins 6](https://www.mobygames.com/game/255126/gobliins-6/) - Release data (read via the MobyGames API): Windows, 2026-02-13, published by Schnibble Productions
+[^ref-21]: [MobyGames - Gobliins 6 releases](https://www.mobygames.com/game/255126/gobliins-6/releases/) - Windows, Feb 13, 2026 release, published by Schnibble Productions
 [^ref-22]: [itch.io - GOBLiiiNS5](https://pierre-gilhodes.itch.io/gobliiins5) - Author: Pierre Gilhodes
 [^ref-23]: [itch.io - GOBLiiNS6](https://pierre-gilhodes.itch.io/gobliins6) - Author: Pierre Gilhodes; made with Adventure Game Studio
 [^ref-24]: [Indie Retro News - Gobliins 6](https://www.indieretronews.com/2026/02/gobliins6-retro-classic-gobliiins-are.html) - Article dated February 10, 2026; says the game can be downloaded and played from the developer's itch.io page
