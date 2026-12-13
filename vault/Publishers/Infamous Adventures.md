@@ -5,16 +5,16 @@ founded: 2004
 defunct: 2012
 headquarters: "International (online team)"
 successor_company: "Infamous Quests"
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 parent_company: null
 ---
 # Infamous Adventures
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
-Infamous Adventures was an amateur studio, founded in 2004[^ref-14] by Shawn Mills and Steven Alexander[^ref-3], that made and gave away free VGA remakes of classic Sierra On-Line adventure games. Gamezebo described it as a studio inspired by the work of Roberta Williams' King's Quest series.[^ref-26] Its project teams came "from around the globe".[^ref-3] It released two remakes: *King's Quest III* in 2006 and *Space Quest II* in 2011.[^ref-2][^ref-7][^ref-6] In a site post dated 27 July 2012 the founders announced that the studio had stopped making games and that they had started a new company, [[Publishers/Infamous Quests|Infamous Quests]], to make original commercial adventure games.[^ref-3][^ref-14] The Infamous Adventures name stayed in use after that: it released version 2.0 of its Space Quest II remake on 1 January 2020,[^ref-17][^ref-23] and a Mac Universal Binary of the Space Quest II remake followed on 10 September 2024.[^ref-25] A King's Quest IV remake attributed to it has been reported in development, but the only recent mention is a patron-only post on the Patreon of Infamous Quests, the founders' separate commercial studio, whose contents are not public.[^ref-18]
+Infamous Adventures was an amateur studio, founded in 2004[^ref-14] by Shawn Mills and Steven Alexander[^ref-3], that made and gave away free VGA remakes of classic Sierra On-Line adventure games. Gamezebo described it as a studio inspired by the work of Roberta Williams' King's Quest series.[^ref-26] Its games were built in Chris Jones' Adventure Game Studio (AGS) engine, and its project teams came "from around the globe".[^ref-3] It released two remakes: *King's Quest III* in 2006 and *Space Quest II* in 2011.[^ref-2][^ref-7][^ref-6] In a site post dated 27 July 2012 the founders announced that the studio had stopped making games and that they had started a new company, [[Publishers/Infamous Quests|Infamous Quests]], to make original commercial adventure games.[^ref-3][^ref-14] The Infamous Adventures name stayed in use after that: it released version 2.0 of its Space Quest II remake on 1 January 2020,[^ref-17][^ref-23] and a Mac Universal Binary of the Space Quest II remake followed on 10 September 2024.[^ref-25] A King's Quest IV remake attributed to it has been reported in development, but the only recent mention is a patron-only post on the Patreon of Infamous Quests, the founders' separate commercial studio, whose contents are not public.[^ref-18]
 
 In November 2006 the studio posted a trailer for a secret project called "Project X".[^ref-22][^ref-3] On 18 June 2010 it revealed the game as *King's Quest: Kingdom of Sorrow*, based on the King's Quest novel of the same name; it was cancelled on 27 July 2012.[^ref-3]
 
@@ -28,7 +28,7 @@ Unlike AGD Interactive's remakes, Infamous Adventures' are not described as offi
 
 ## Games Published
 
-- **2006** — [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III Remake]] — Notes: Debut release (19 June 2006)[^ref-7][^ref-5][^ref-1]
+- **2006** — [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III Remake]] — Notes: Debut release (19 June 2006)[^ref-7][^ref-5][^ref-1]; Wikipedia reports more than 180,000 downloads by October 2008[^ref-3]
 - **2011** — [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]] — Notes: Announced 1 April 2007; released 30 December 2011, the studio's final release before Infamous Quests[^ref-4][^ref-6][^ref-14]; free, with a voice pack of 4,000 recorded lines[^ref-21]; version 2.0 released 1 January 2020[^ref-17][^ref-23]; Mac Universal Binary released 10 September 2024[^ref-25]
 - **2011** — *Space Quest for Glory* — Notes: Short spin-off released 15 April 2011; itch.io lists it as a Windows fighting game[^ref-19][^ref-20]
 - **TBA** — [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake]] — Notes: Reported in development; the only recent source is a patron-only "Small Development Update" (11 Jan 2026) on the Infamous Quests Patreon, so details can't be checked publicly[^ref-18]
@@ -40,7 +40,7 @@ Unlike AGD Interactive's remakes, Infamous Adventures' are not described as offi
 
 ## References
 
-[^ref-1]: [Infamous Adventures - Official Site (Wayback, May 2008)](https://web.archive.org/web/20080509145127/http://www.infamous-adventures.com/) - Studio news page: King's Quest III called "our very first project", passed 100,000 downloads (Dec 2007); Space Quest II in progress (the live domain now redirects to infamousadventures.itch.io)
+[^ref-1]: [Infamous Adventures - Official Site](https://web.archive.org/web/20080509145127/http://www.infamous-adventures.com/) - Studio news page: King's Quest III called "our very first project", passed 100,000 downloads (Dec 2007); Space Quest II in progress
 [^ref-2]: [MobyGames - Infamous Adventures](https://www.mobygames.com/company/8321/infamous-adventures/) - Moby ID 8321; credited on King's Quest III (2006) and Space Quest II (2011)
 [^ref-3]: [Wikipedia - Infamous Adventures](https://en.wikipedia.org/wiki/Infamous_Adventures) - Founded 2004 by Mills and Alexander; teams "from around the globe"; free downloads; 27 July 2012 closure post
 [^ref-4]: [Adventure Gamers - "Infamous Adventures giving Wilco a facelift" (Luke Jensen, 1 Apr 2007, Wayback 2011)](https://web.archive.org/web/20110707090039/http://www.adventuregamers.com/newsitem.php?id=1424) - Space Quest II VGA remake announced
@@ -51,7 +51,7 @@ Unlike AGD Interactive's remakes, Infamous Adventures' are not described as offi
 [^ref-16]: [Infamous Adventures on itch.io](https://infamousadventures.itch.io/) - "Makers of Sierra Remakes including King's Quest III and Space Quest II"; lists both remakes
 [^ref-17]: [Space Quest II VGA Remake V2.0 - itch.io devlog](https://infamousadventures.itch.io/space-quest-ii-vga-remake/devlog/117383/space-quest-ii-v20) - Posted by Infamous Adventures: "We've uploaded V 2.0 of our Space Quest II remake!"; files dated Jan 01, 2020
 [^ref-18]: [Small Development Update - Infamous Quests on Patreon](https://www.patreon.com/posts/small-update-147963671) - Post dated 11 January 2026, locked to patrons; contents cannot be publicly verified
-[^ref-19]: [Infamous Adventures - "Space Quest For Glory is Released!" (Wayback, July 2011)](https://web.archive.org/web/20110719185713/http://www.infamous-adventures.com/home/index.php?page=view&topic=4342) - Site news post by Blackthorne, 15 April 2011
+[^ref-19]: [Infamous Adventures - "Space Quest For Glory is Released!"](https://web.archive.org/web/20110719185713/http://www.infamous-adventures.com/home/index.php?page=view&topic=4342) - Site news post by Blackthorne, 15 April 2011
 [^ref-20]: [Space Quest for Glory by Infamous Adventures - itch.io](https://infamousadventures.itch.io/space-quest-for-glory) - Released; Windows; genre Fighting; author Infamous Adventures
 [^ref-21]: [GameWatcher - "Space Quest II Remake Released for Free" (Jonah A. Falcon, 1 Jan 2012)](https://www.gamewatcher.com/2012-01-01-space-quest-ii-remake-released-for-free) - Hand-drawn graphics emulating VGA, voice pack of 4000 recorded lines, completely free
 [^ref-22]: [Adventure Gamers - "Project X trailer quietly released" (Luke Jensen, 16 Nov 2006, Wayback 2012)](https://web.archive.org/web/20120212230637/http://www.adventuregamers.com/newsitem.php?id=1323) - Infamous Adventures posted a trailer for a new game known for now as Project X
