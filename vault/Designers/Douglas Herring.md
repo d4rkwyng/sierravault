@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["The Colonel's Bequest", "King's Quest V", "Space Quest I", "Conquests of Camelot"]
 companies: ["Sierra On-Line", "Microsoft Game Studios", "Legend Entertainment", "Tsunami Media"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-13"
 ---
 # Douglas Herring
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ He has also been a working illustrator since high school, in mediums from waterc
 
 ### Sierra Years (1988–1991)
 
-Herring joined Sierra On-Line in June 1988.[^ref-2] "Sierra had just moved its offices into the big new metal building that brought all aspects of what they did into one place," he recalled. "Sierra was growing, as was the computer game market in general, and there was a lot of pressure to remain number one."[^ref-1] He had worked on about 15% of the pictures and animation of [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry II]] before being given the art of a murder mystery designed by Roberta Williams, which became [[1989 - The Colonel's Bequest|The Colonel's Bequest]].[^ref-2][^ref-3]
+Herring joined Sierra On-Line in June 1988.[^ref-2] "Sierra had just moved its offices into the big new metal building that brought all aspects of what they did into one place," he recalled. "Sierra was growing, as was the computer game market in general, and there was a lot of pressure to remain number one."[^ref-1] He worked on about 15% of the pictures and animation of [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry II]], and was given the art of a murder mystery designed by Roberta Williams, which became [[1989 - The Colonel's Bequest|The Colonel's Bequest]].[^ref-2][^ref-3]
 
 The Colonel's Bequest credits him for "Animation" and, with Gerald Moore, for "Graphics / Artwork"; his résumé describes the role as "Art Designer - lead artist and sole animator."[^ref-11][^ref-2] Sierra's own InterAction magazine listed "Graphics: Douglas Herring, Jerry Moore" in its Fall 1989 issue.[^ref-5][^ref-4]
 
@@ -104,6 +104,7 @@ Roles are as listed on the Notable Works and career sections above (résumé, Mo
 | 1990 | [[1990 - Conquests of Camelot - The Search for the Grail\|Conquests of Camelot: The Search for the Grail]] | Animator, Background Artist, Camelot Combat System (résumé: In-house Art Designer, Lead Animator, Endgame Combat System) |
 | 1990 | [[1990 - Quest for Glory II - Trial by Fire\|Quest for Glory II: Trial by Fire]] | Art Design (Desert Section), Combat System (per résumé) |
 | 1990 | [[1990 - King's Quest V - Absence Makes the Heart Go Yonder\|King's Quest V: Absence Makes the Heart Go Yonder!]] | Artist (résumé: Team Leader, final Art Director) |
+| 1991 | [[1991 - Conquests of the Longbow - The Legend of Robin Hood\|Conquests of the Longbow]] | Combat System[^ref-6] |
 | 1991 | [[1991 - Mixed-Up Fairy Tales\|Mixed-Up Fairy Tales]] | Art Designer, Animator (per résumé) |
 | 1991 | [[1991 - Castle of Dr. Brain\|The Castle of Dr. Brain]] | Art Designer, Lead Animator (per résumé) |
 | 1991 | [[1991 - EcoQuest - The Search for Cetus\|EcoQuest: The Search for Cetus]] | Preliminary Storyboards (per résumé) |
@@ -142,7 +143,7 @@ Company and role details are from his résumé unless marked MobyGames; items th
 
 [^ref-1]: [Adventure Classic Gaming - Douglas Herring Interview](http://www.adventureclassicgaming.com/index.php/site/interviews/599/) — Chris Warren and Philip Jong, November 23, 2010; Sierra, Legend and Microsoft recollections and quotes
 [^ref-2]: [Douglas Herring Official Resume](http://www.douglasherring.com/09_resumemst.html) — His own career record and role descriptions (self-reported)
-[^ref-3]: [Adventure Game Fan Fair - Douglas Herring Bio](https://adventuregamefanfair.com/guests/douglas-herring/) (live site returned HTTP 500 on 2026-11-11; [Wayback copy](https://web.archive.org/web/2026/https://adventuregamefanfair.com/guests/douglas-herring/)) — Short biography: animation lead on Camelot, QFG2 combat system, KQ5 animation team; says "the next eight years" at Microsoft, where his résumé gives November 1995 to October 2004
+[^ref-3]: [Adventure Game Fan Fair - Douglas Herring Bio](https://adventuregamefanfair.com/guests/douglas-herring/) ([Wayback copy](https://web.archive.org/web/2026/https://adventuregamefanfair.com/guests/douglas-herring/)) — Short biography: animation lead on Camelot, QFG2 combat system, KQ5 animation team; says "the next eight years" at Microsoft, where his résumé gives November 1995 to October 2004
 [^ref-4]: [Wikipedia - The Colonel's Bequest](https://en.wikipedia.org/wiki/The_Colonel%27s_Bequest) — Lists Douglas Herring as one of the game's artists alongside Gerald Moore
 [^ref-5]: [InterAction Magazine Issue 6 - The Colonel's Bequest](http://sierrainteraction.wikidot.com/the-colonel-s-bequest-issue-6) — Transcription of Sierra's Fall 1989 magazine: "Graphics: Douglas Herring, Jerry Moore"
 [^ref-6]: [MobyGames - Douglas Herring Credits](https://www.mobygames.com/person/3318/douglas-herring/credits/) — Complete game credits listing (Hero-U listed under "Backers")
@@ -154,5 +155,5 @@ Company and role details are from his résumé unless marked MobyGames; items th
 [^ref-13]: [MobyGames - Space Quest I VGA Credits](https://www.mobygames.com/game/187/space-quest-i-roger-wilco-in-the-sarien-encounter/credits/dos/) — Directors: Douglas Herring, Scott Murphy; Art Designer; Animators
 [^ref-14]: [MobyGames - Hero-U: Rogue to Redemption Credits](https://www.mobygames.com/game/111162/hero-u-rogue-to-redemption/credits/) — Backer credit
 [^ref-15]: [MobyGames - Conquests of Camelot Credits](https://www.mobygames.com/game/1408/conquests-of-camelot-the-search-for-the-grail/credits/dos/) — Animators and Background Artists include Douglas Herring; "Camelot Combat System: Douglas Herring" (also in the [Wayback copy of April 2011](https://web.archive.org/web/20110426105333/http://www.mobygames.com:80/game/dos/conquests-of-camelot-the-search-for-the-grail/credits))
-[^ref-16]: [MobyGames - Douglas Herring (Wayback, September 2026)](https://web.archive.org/web/20260919170155/https://www.mobygames.com/person/3318/douglas-herring/) — Person page: Hero-U: Rogue to Redemption (2018) credited under "Backers"; also Allegiance (Lead Artist), Close Combat III (Creative Director (Microsoft)), Voodoo Vince and later re-release credits
+[^ref-16]: [MobyGames - Douglas Herring (Wayback)](https://web.archive.org/web/20260919170155/https://www.mobygames.com/person/3318/douglas-herring/) — Person page: Hero-U: Rogue to Redemption (2018) credited under "Backers"; also Allegiance (Lead Artist), Close Combat III (Creative Director (Microsoft)), Voodoo Vince and later re-release credits
 [^ref-17]: [SpaceQuest.net - Space Quest I (VGA) Credits](https://spacequest.net/sq1/credits.php) — Fan-site transcription of the credits: "Directors: Scott Murphy and Douglas Herring"; "Art Designer: Douglas Herring"; Douglas Herring also listed under Animators and Background Artists

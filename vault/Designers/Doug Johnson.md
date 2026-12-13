@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Front Page Sports: Baseball Pro '96 Season", "Front Page Sports: Baseball Pro '98", "Curse You! Red Baron"]
 companies: ["Dynamix"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-13"
 ---
 # Doug Johnson
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -47,17 +47,17 @@ On [[1998 - Red Baron 3D|Red Baron 3-D]] (1998) he shares the multiplayer design
 
 ## References
 
-[^ref-1]: [MobyGames – Doug Johnson Credits](https://www.mobygames.com/person/13612/doug-johnson/credits/) — "17 credits on 8 games", grouped by role: Design, Quality Assurance, Creative Services, Thanks (read via the research-dossier copy of 2026-01-14; the live site blocks automated access). That count predates *Curse You! Red Baron* (ref-29) and leaves out the two acknowledgement credits on Baseball Pro '96 and '98, so this page lists 9 games
-[^ref-2]: [MobyGames – Doug Johnson (Wayback, 2024-09-11)](https://web.archive.org/web/20240911170255/https://www.mobygames.com/person/13612/doug-johnson/) — "Credited on 8 games", 1993–1998, all with Dynamix and Sierra; headline roles per game; "We need a MobyGames approved biography"
-[^ref-21]: [MobyGames – Doug Johnson developer sheet (Wayback, 2009-04-02)](https://web.archive.org/web/20090402075954/http://www.mobygames.com:80/developer/sheet/view/developerId,13612/) — "There is no biography on file for this developer"; lists Red Baron 3-D, Baseball Pro '98, Baseball '94 and Aces Over Europe
-[^ref-22]: [MobyGames – Front Page Sports: Baseball '94 credits (Wayback, 2024-12-23)](https://web.archive.org/web/20241223134718/https://www.mobygames.com/game/4437/front-page-sports-baseball-94/credits/dos/) — "Additional Design: Scott Youngblood, Doug Johnson"; "Quality Assurance Engineer: Doug Johnson"
-[^ref-23]: [MobyGames – Front Page Sports: Football Pro '95 credits (Wayback, 2024-09-11)](https://web.archive.org/web/20240911180950/https://www.mobygames.com/game/116779/front-page-sports-football-pro-95/credits/dos/) — Doug Johnson listed under Additional Design and Testing
-[^ref-24]: [MobyGames – Front Page Sports: Football Pro '96 Season credits (Wayback, 2022-04-29)](https://web.archive.org/web/20220429065258/https://www.mobygames.com/game/dos/front-page-sports-football-pro-96-season/credits) — "Original Design: Patrick Cook"; "Additional Design: Scott Youngblood, Doug Johnson"; "Testing: Doug Johnson"
-[^ref-25]: [MobyGames – Front Page Sports: Baseball Pro '96 Season credits (Wayback, 2021-06-22)](https://web.archive.org/web/20210622190914/https://www.mobygames.com/game/win3x/front-page-sports-baseball-pro-96-season/credits) — "Director: Bill Money"; "Lead Designer: Doug Johnson"
-[^ref-26]: [MobyGames – Front Page Sports: Football Pro '97 credits (Wayback, 2024-06-25)](https://web.archive.org/web/20240625091314/https://www.mobygames.com/game/145353/front-page-sports-football-pro-97/credits/windows/?autoplatform=true) — "Additional Design: Doug Johnson, Scott Gilbert"
-[^ref-27]: [MobyGames – Front Page Sports: Baseball Pro '98 credits (Wayback, 2025-04-18)](https://web.archive.org/web/20250418134626/https://www.mobygames.com/game/8275/front-page-sports-baseball-pro-98/credits/windows/) — "Director: Glen Wolfram"; "Lead Design: Doug Johnson"; "Online Manual" and "Printed Manual": Michael Stearns, Doug Johnson
-[^ref-28]: [MobyGames – Red Baron 3-D credits (Wayback, 2022-03-08)](https://web.archive.org/web/20220308233045/https://www.mobygames.com/game/windows/red-baron-3-d/credits) — "Multiplayer Design: Doug Johnson, Brian Apgar, Eric Lanz"; also listed under Manual and Historical Manual Editing
-[^ref-29]: [MobyGames – Curse You! Red Baron credits (Wayback, 2026-04-06)](https://web.archive.org/web/20260406124838/https://www.mobygames.com/game/9020/curse-you-red-baron/credits/windows/) — "Design: Doug Johnson"; "Online Manual Text: Dennis A. Kilgore, Doug Johnson"; "Online Manual Layout: Doug Johnson"
-[^ref-30]: [MobyGames – Aces Over Europe credits (Wayback, 2023-09-20)](https://web.archive.org/web/20230920042211/https://www.mobygames.com/game/519/aces-over-europe/credits/dos/) — Doug Johnson listed under "Special Thanks To"
+[^ref-1]: [MobyGames – Doug Johnson Credits](https://www.mobygames.com/person/13612/doug-johnson/credits/) — "21 credits on 9 games", grouped by role: Design, Quality Assurance, Creative Services, Thanks
+[^ref-2]: [MobyGames – Doug Johnson (Wayback)](https://web.archive.org/web/20240911170255/https://www.mobygames.com/person/13612/doug-johnson/) — games with Dynamix and Sierra, headline roles per game; "We need a MobyGames approved biography"
+[^ref-21]: [MobyGames – Doug Johnson developer sheet (Wayback)](https://web.archive.org/web/20090402075954/http://www.mobygames.com:80/developer/sheet/view/developerId,13612/) — "There is no biography on file for this developer"; lists Red Baron 3-D, Baseball Pro '98, Baseball '94 and Aces Over Europe
+[^ref-22]: [MobyGames – Front Page Sports: Baseball '94 credits (Wayback)](https://web.archive.org/web/20241223134718/https://www.mobygames.com/game/4437/front-page-sports-baseball-94/credits/dos/) — "Additional Design: Scott Youngblood, Doug Johnson"; "Quality Assurance Engineer: Doug Johnson"
+[^ref-23]: [MobyGames – Front Page Sports: Football Pro '95 credits (Wayback)](https://web.archive.org/web/20240911180950/https://www.mobygames.com/game/116779/front-page-sports-football-pro-95/credits/dos/) — Doug Johnson listed under Additional Design and Testing
+[^ref-24]: [MobyGames – Front Page Sports: Football Pro '96 Season credits (Wayback)](https://web.archive.org/web/20220429065258/https://www.mobygames.com/game/dos/front-page-sports-football-pro-96-season/credits) — "Original Design: Patrick Cook"; "Additional Design: Scott Youngblood, Doug Johnson"; "Testing: Doug Johnson"
+[^ref-25]: [MobyGames – Front Page Sports: Baseball Pro '96 Season credits (Wayback)](https://web.archive.org/web/20210622190914/https://www.mobygames.com/game/win3x/front-page-sports-baseball-pro-96-season/credits) — "Director: Bill Money"; "Lead Designer: Doug Johnson"
+[^ref-26]: [MobyGames – Front Page Sports: Football Pro '97 credits (Wayback)](https://web.archive.org/web/20240625091314/https://www.mobygames.com/game/145353/front-page-sports-football-pro-97/credits/windows/?autoplatform=true) — "Additional Design: Doug Johnson, Scott Gilbert"
+[^ref-27]: [MobyGames – Front Page Sports: Baseball Pro '98 credits (Wayback)](https://web.archive.org/web/20250418134626/https://www.mobygames.com/game/8275/front-page-sports-baseball-pro-98/credits/windows/) — "Director: Glen Wolfram"; "Lead Design: Doug Johnson"; "Online Manual" and "Printed Manual": Michael Stearns, Doug Johnson
+[^ref-28]: [MobyGames – Red Baron 3-D credits (Wayback)](https://web.archive.org/web/20220308233045/https://www.mobygames.com/game/windows/red-baron-3-d/credits) — "Multiplayer Design: Doug Johnson, Brian Apgar, Eric Lanz"; also listed under Manual and Historical Manual Editing
+[^ref-29]: [MobyGames – Curse You! Red Baron credits (Wayback)](https://web.archive.org/web/20260406124838/https://www.mobygames.com/game/9020/curse-you-red-baron/credits/windows/) — "Design: Doug Johnson"; "Online Manual Text: Dennis A. Kilgore, Doug Johnson"; "Online Manual Layout: Doug Johnson"
+[^ref-30]: [MobyGames – Aces Over Europe credits (Wayback)](https://web.archive.org/web/20230920042211/https://www.mobygames.com/game/519/aces-over-europe/credits/dos/) — Doug Johnson listed under "Special Thanks To"
 [^ref-31]: [Wikipedia – Red Baron II](https://en.wikipedia.org/wiki/Red_Baron_II) — infobox "designer = Doug Johnson, Brian Apgar, Eric Lanz" (Wikipedia only; no primary source found)
-[^ref-32]: [MobyGames – Red Baron II credits (Wayback, 2024-03-08)](https://web.archive.org/web/20240308140516/https://www.mobygames.com/game/1022/red-baron-ii/credits/windows/) — Windows credits, 20 people: manual credits and German localisation only; no design credits and no Doug Johnson
+[^ref-32]: [MobyGames – Red Baron II credits (Wayback)](https://web.archive.org/web/20240308140516/https://www.mobygames.com/game/1022/red-baron-ii/credits/windows/) — Windows credits, 20 people: manual credits and German localisation only; no design credits and no Doug Johnson
