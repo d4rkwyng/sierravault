@@ -4,12 +4,12 @@ type: guide
 topic: "Text Parser Interface"
 engines: ["AGI", "SCI0", "SCI1"]
 years_covered: "1984-1991"
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 ---
 
 # Sierra Parser Commands Guide
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -190,7 +190,7 @@ Some later games offered both options:
 ### AGI Era (Text Parser Required)
 
 - **1984** — [[1984 - King's Quest - Quest for the Crown|King's Quest I]] — Notable Parser Feature: Typed commands plus an animated, on-screen hero (IEEE Spectrum calls it "the first animated 3D adventure game"; the first graphical adventure was On-Line Systems' 1980 *Mystery House*)[^ext-ieee-kq1][^ext-wikipedia-mh]
-- **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II]] — Notable Parser Feature: Pull-down menus added (1987 re-release)[^ext-sierra-fandom-kq2]
+- **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II]] — Notable Parser Feature: Interface change only: pull-down menus added in the 1987 re-release[^ext-sierra-fandom-kq2]
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III]] — Notable Parser Feature: Complex spell-casting system[^ext-wikipedia-kq3]
 - **1986** — [[1986 - Space Quest - The Sarien Encounter|Space Quest I]] — Notable Parser Feature: Sci-fi vocabulary, hidden parser easter eggs[^ext-mobygames-sq1][^ext-sierrahelp-sqeggs]
 - **1987** — [[1987 - Space Quest II - Vohaul's Revenge|Space Quest II]] — Notable Parser Feature: Sci-fi sequel on the same AGI parser[^ext-scummvm-agilist]
@@ -262,7 +262,7 @@ ScummVM supports Sierra's AGI games; its wiki lists Space Quest as supported in 
 
 ## External References
 
-[^ext-sierra-fandom-sq1]: [Sierra Fandom Wiki – Space Quest I](https://sierra.fandom.com/wiki/Space_Quest%3A_The_Sarien_Encounter_%28AGI%29) – Parser commands, pseudo-3D environment
+[^ext-sierra-fandom-sq1]: [Sierra Fandom Wiki – Space Quest I](https://sierra.fandom.com/wiki/Space_Quest%3A_The_Sarien_Encounter_%28AGI%29) – Operated by a text parser; pseudo-3D environment
 [^ext-mobygames-sq1]: [MobyGames – Space Quest I](https://www.mobygames.com/game/114/space-quest-chapter-i-the-sarien-encounter/) – Technical specifications, credits
 [^ext-mobygames-pq1]: [MobyGames – Police Quest I](https://www.mobygames.com/game/146/police-quest-in-pursuit-of-the-death-angel/) – Parser-based police adventure
 [^ext-mobygames-lsl1]: [MobyGames – Leisure Suit Larry I](https://www.mobygames.com/game/379/leisure-suit-larry-in-the-land-of-the-lounge-lizards/) – Parser-driven adult comedy adventure
@@ -272,28 +272,28 @@ ScummVM supports Sierra's AGI games; its wiki lists Space Quest as supported in 
 [^ext-diary-kq3]: [Diary of a Part Time Writer – King's Quest III](https://diaryofapartimewriter.wordpress.com/tag/kings-quest-iii-to-heir-is-human/) – Spell attempt counts, magic map mechanic
 [^ext-kq-omnipedia]: [King's Quest Omnipedia – King's Quest III](https://kingsquest.fandom.com/wiki/King%27s_Quest_III:_To_Heir_is_Human_(1987)) – Easter eggs, copy protection, manual requirements
 [^ext-allowe-bug]: [Al Lowe Official Site – Clues and Cheats](https://allowe.com/games/larry/tips-manuals/clues-cheats.html) – LSL2 parser bug explanation, development anecdote
-[^ext-ign-lsl2]: [IGN – Revisiting Leisure Suit Larry](https://www.ign.com/articles/2014/11/28/revisiting-leisure-suit-larry) – Parser responses "aged gracefully" (said in the LSL1 section, referring to the first and second games)
+[^ext-ign-lsl2]: [IGN – Revisiting Leisure Suit Larry](https://www.ign.com/articles/2014/11/28/revisiting-leisure-suit-larry) – Parser responses "aged gracefully" (LSL1 section, on the first and second games)
 [^ext-acg-lsl3]: [Adventure Classic Gaming – LSL3 Review](https://www.adventureclassicgaming.com/index.php/site/reviews/355/) – Inventory use "depends entirely on typing in the correct commands into the text parser"
 [^ext-ign-allowe]: [IGN – Talking Leisure Suit Larry with Al Lowe](https://www.ign.com/articles/talking-leisure-suit-larry-with-al-lowe) – Al Lowe on parser vs point-and-click accessibility
 [^ext-steam-grann]: [Steam – Gold Rush! Anniversary](https://store.steampowered.com/app/319230/Gold_Rush_Anniversary/) – Dual interface system description
 [^ext-mobygames-lsl7]: [MobyGames – Leisure Suit Larry 7](https://www.mobygames.com/game/381/leisure-suit-larry-love-for-sail/) – Hybrid point-and-click and typed-command interface
-[^ext-sq-historian]: [Space Quest Historian – 11 Things You Probably Didn't Know About Space Quest](https://www.youtube.com/watch?v=Hvux-A0oGiM) – Chapter "The Sarien King's Quest fan (SQ1)" at 11:20, per the video's chapter list
-[^ext-scummvm-agi]: [ScummVM Wiki – Space Quest (Wayback, 2024-08-09)](https://web.archive.org/web/20240809115745/https://wiki.scummvm.org/index.php?title=Space_Quest) – AGI support since 0.10.0, SCI since 1.2.0; Predictive Input Dialog
+[^ext-sq-historian]: [Space Quest Historian – 11 Things You Probably Didn't Know About Space Quest](https://www.youtube.com/watch?v=Hvux-A0oGiM) – Chapter "The Sarien King's Quest fan (SQ1)" at 11:20
+[^ext-scummvm-agi]: [ScummVM Wiki – Space Quest (Wayback)](https://web.archive.org/web/20240809115745/https://wiki.scummvm.org/index.php?title=Space_Quest) – AGI support since 0.10.0, SCI since 1.2.0; Predictive Input Dialog
 [^ext-sierra-fandom-kq2]: [Sierra Fandom Wiki – King's Quest II](https://sierra.fandom.com/wiki/King%27s_Quest_II:_Romancing_the_Throne) – 1987 re-release with pull-down menus
 [^ext-agispec]: [AGI Specifications, ch. 10 – Other game data (Lance Ewing)](https://www.agidev.com/articles/agispec/agispecs-10.html) – WORDS.TOK is "the dictionary of words that the interpreter understands"; word number 0 = "Words are ignored (e.g. the, at)"
-[^ext-eg-1984]: [Electronic Games, December 1984 (archive.org scan, OCR text)](https://archive.org/stream/Electronic_Games_Volume_02_Number_17_1984-12_Reese_Communications_US/Electronic_Games_Volume_02_Number_17_1984-12_Reese_Communications_US_djvu.txt) – "Passport to Adventure": "King's Quest is a major breakthrough in action-adventure games"
+[^ext-eg-1984]: [Electronic Games, December 1984 (archive.org scan)](https://archive.org/stream/Electronic_Games_Volume_02_Number_17_1984-12_Reese_Communications_US/Electronic_Games_Volume_02_Number_17_1984-12_Reese_Communications_US_djvu.txt) – "Passport to Adventure": "King's Quest is a major breakthrough in action-adventure games"
 [^ext-sierrahelp-pq1]: [Sierra Help – Police Quest AGI Walkthrough](https://sierrahelp.com/Walkthroughs/PQ1AGIWalkthrough.html) – WRITE TICKET, HANDCUFF SUSPECT, CUFF SUSPECT, SEARCH PRISONER, READ RIGHTS, booking at the jail
 [^ext-sq1-points]: [The Broomcloset – Space Quest 1 Complete Point List](https://wiw.org/~jess/sq1pts.html) – "Talk to Sarien Guard 1", "Say 'Yes' Regarding King's Quest II 5", "Press Launch Button 3"
-[^ext-hg101-sq3]: [Hardcore Gaming 101 – Space Quest III (Wayback, 2024-11-10)](https://web.archive.org/web/20241110105256/http://www.hardcoregaming101.net/space-quest-iii/) – "the parser is extremely fussy with your positioning"
+[^ext-hg101-sq3]: [Hardcore Gaming 101 – Space Quest III (Wayback)](https://web.archive.org/web/20241110105256/http://www.hardcoregaming101.net/space-quest-iii/) – "the parser is extremely fussy with your positioning"
 [^ext-starostin-gr]: [George Starostin – Review: Gold Rush! (1988)](https://onlysolitaire.substack.com/p/review-gold-rush-1988) – "the game does not pause while you are typing in commands"
-[^ext-hg101-lsl1]: [Hardcore Gaming 101 – Leisure Suit Larry in the Land of the Lounge Lizards (Wayback, 2024-12-14)](https://web.archive.org/web/20241214013955/http://www.hardcoregaming101.net/leisure-suit-larry-in-the-land-of-the-lounge-lizards/) – Both quoted parser responses verbatim
+[^ext-hg101-lsl1]: [Hardcore Gaming 101 – Leisure Suit Larry in the Land of the Lounge Lizards (Wayback)](https://web.archive.org/web/20241214013955/http://www.hardcoregaming101.net/leisure-suit-larry-in-the-land-of-the-lounge-lizards/) – Both quoted parser responses verbatim
 [^ext-sierrahelp-sqeggs]: [Sierra Help – Space Quest Easter Eggs](https://sierrahelp.com/Misc/EasterEggs/SQEasterEggs.html) – "In early versions of the game, type 'ken' on the first screen"; eliminated in later versions
 [^ext-wikipedia-sci]: [Wikipedia – Sierra Creative Interpreter](https://en.wikipedia.org/wiki/Sierra%27s_Creative_Interpreter) – SCI0 debut with King's Quest IV; SCI1 with King's Quest V (1990), "icon-driven interface"
 [^ext-forceforgood-lsl7]: [A Force For Good – Leisure Suit Larry: Love for Sail!](https://forceforgood.co.uk/adventure/leisure-suit-larry-love-for-sail/) – "I like the way it remembers the ones you've used before"
 [^ext-ieee-kq1]: [IEEE Spectrum – Meet Roberta Williams](https://spectrum.ieee.org/meet-roberta-williams-the-queen-of-graphic-adventure-video-games) – King's Quest, "the first animated 3D adventure game"
 [^ext-wikipedia-mh]: [Wikipedia – Mystery House](https://en.wikipedia.org/wiki/Mystery_House) – "Mystery House is the first graphical adventure game"
-[^ext-scummvm-agilist]: [ScummVM Wiki – AGI (Wayback, 2025-01-01)](https://web.archive.org/web/20250101192119/https://wiki.scummvm.org/index.php?title=AGI) – Sierra AGI game list incl. Gold Rush (1988), King's Quest IV (1988), Manhunter (1988), Manhunter 2 (1989)
-[^ext-scummvm-sgv]: [ScummVM Wiki – Sierra Game Versions (Wayback, May 2024)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – Quest for Glory II listed in the "SCI1 (ega)" table
+[^ext-scummvm-agilist]: [ScummVM Wiki – AGI (Wayback)](https://web.archive.org/web/20250101192119/https://wiki.scummvm.org/index.php?title=AGI) – Sierra AGI game list incl. Gold Rush (1988), King's Quest IV (1988), Manhunter (1988), Manhunter 2 (1989)
+[^ext-scummvm-sgv]: [ScummVM Wiki – Sierra Game Versions (Wayback)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – Quest for Glory II listed in the "SCI1 (ega)" table
 [^ext-kq-refcard]: [Sierra 3-D Animated Adventure Game Reference Card for MS-DOS, 1987 (archive.org scan, "king's quest - ref card")](https://archive.org/details/kings_quest_-_ref_card) – "Talk to your computer in commands of one or two words, or even simple sentences"; TALK TO THE GNOME, GET THE KEY, LOOK AT THE SHIP, GIVE THE BASKET TO THE GIRL
 [^ext-sierrahelp-sq1]: [Sierra Help – Space Quest 1 AGI Walkthrough](https://sierrahelp.com/Walkthroughs/SQ1AGIWalkthrough.html) – "Press button on control panel marked open bay door", "Press autonav button"
 [^ext-wikipedia-mhny]: [Wikipedia – Manhunter: New York](https://en.wikipedia.org/wiki/Manhunter:_New_York) – "did not use a text parser… featured a rudimentary point-and-click interface"
