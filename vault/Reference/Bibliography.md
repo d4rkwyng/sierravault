@@ -1,14 +1,14 @@
 ---
 title: "Bibliography"
 type: reference
-last_updated: '2026-11-12'
+last_updated: '2026-12-13'
 description: "Canonical research sources for Sierra On-Line history — books, long-form journalism, fan-maintained databases, oral-history archives, and the curated source hierarchy used throughout this vault."
 tags: [reference, bibliography, sources, citations]
 ---
 
 # Bibliography
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ Ken Williams's memoir is a primary source; Kent, Levy, Donovan and Mills are sec
 ### Contemporary press archives
 
 - **[Computer Gaming World Museum](https://www.cgwmuseum.org)** — Scanned issues of CGW from 1981–2006; the single best contemporary review source for 1980s–1990s Sierra titles.[^ref-cgwmuseum]
-- **[Sierra Newsletter / InterAction Magazine PDFs at MoCagh.org](http://www.mocagh.org/sierra/)** — Scanned Sierra in-house newsletters, a partial run (about a dozen issues of Sierra News and InterAction); primary source for first-party announcements 1988–1996. The live site may refuse automated requests; a [Wayback copy](http://web.archive.org/web/20231111110630/https://www.mocagh.org/sierra/) lists the files.[^ref-mocagh]
+- **[Sierra Newsletter / InterAction Magazine PDFs at MoCagh.org](http://www.mocagh.org/sierra/)** — Scanned Sierra in-house newsletters, a partial run (about a dozen issues of Sierra News and InterAction); primary source for first-party announcements 1988–1996. A [Wayback copy](http://web.archive.org/web/20231111110630/https://www.mocagh.org/sierra/) lists the files.[^ref-mocagh]
 - **[Archive.org Computer & Video Games magazine collection](https://archive.org/details/cvg-magazine)** — Scanned UK CVG, issues 1–126 (November 1981 – May 1992) plus yearbooks; covers PAL releases and EU reception.[^ref-cvgarchive]
 
 ### Press releases and corporate filings
@@ -59,7 +59,7 @@ Ken Williams's memoir is a primary source; Kent, Levy, Donovan and Mills are sec
 
 These are systematic, well-maintained third-party catalogs of game metadata.
 
-- **[MobyGames](https://www.mobygames.com)** — Most comprehensive game-credits database. Sierra's company page (`/company/17/sierra-entertainment-inc/`) was credited on 634 games from 1980 to 2017 as of a June 16, 2026 Wayback snapshot. The website now walls automated fetches, so SierraVault reads MobyGames data through the MobyGames API. Cite for: credits, platforms, release dates, screenshots, contemporary box-art.[^ref-mobygames]
+- **[MobyGames](https://www.mobygames.com)** — Most comprehensive game-credits database. Sierra's company page (`/company/17/sierra-entertainment-inc/`) is credited on 634 games from 1980 to 2017. Cite for: credits, platforms, release dates, screenshots, contemporary box-art.[^ref-mobygames]
 - **[The Sierra Chest (sierrachest.com)](https://www.sierrachest.com)** — Fan-maintained Sierra-specific catalog with deeper coverage than MobyGames on box art, music, demos, manuals, version history. Cite for: collector edition contents, box art, asset preservation.[^ref-sierrachest]
 - **[PCGamingWiki](https://www.pcgamingwiki.com)** — Compatibility, fixes, technical specifications, modern-system installation guides. Cite for: technical specifications, modern-system compatibility issues.[^ref-pcgw]
 - **[IGDB](https://www.igdb.com)** — Game metadata, ratings, release history. Less authoritative than MobyGames for credits but useful for cross-reference.[^ref-igdb]
@@ -74,7 +74,7 @@ These are systematic, well-maintained third-party catalogs of game metadata.
 The most important secondary sources — extended retrospectives, oral histories, and academic-grade analyses.
 
 - **[The Digital Antiquarian (filfre.net)](https://www.filfre.net)** — Jimmy Maher's gold-standard long-form history of the adventure-game era. Multi-part Sierra coverage including the Williams' founding, AGI development, every flagship series. Cite for: business history, design context, era atmosphere.[^ref-filfre]
-- **[Hardcore Gaming 101](http://www.hardcoregaming101.net)** — Encyclopedic series articles on Sierra franchises (King's Quest, Space Quest, Quest for Glory, etc.). Cite for: gameplay analysis, version comparison, modern reception. (Site in maintenance as of October 2026; use [Wayback copies](http://web.archive.org/web/20240102000204/http://www.hardcoregaming101.net/).)[^ref-hg101]
+- **[Hardcore Gaming 101](http://www.hardcoregaming101.net)** — Encyclopedic series articles on Sierra franchises (King's Quest, Space Quest, Quest for Glory, etc.). Cite for: gameplay analysis, version comparison, modern reception. (Use [Wayback copies](http://web.archive.org/web/20240102000204/http://www.hardcoregaming101.net/).)[^ref-hg101]
 - **Adventure Gamers** — Genre-specialist review site with a large archive of Sierra adventure reviews. (Note: the site was sold in 2025 and its content wiped; cite only Wayback snapshots dated on or before June 10, 2025.)[^ref-advgamers]
 - **[Adventure Game Hotspot](https://adventuregamehotspot.com)** — Founded in 2022 by former Adventure Gamers editor Jack Allin. Hosts new reviews, interviews, retrospectives.[^ref-aghotspot]
 - **[Sierra Gamers (sierragamers.com)](https://www.sierragamers.com)** — Site maintained by Ken Williams, with designer profiles, game pages, photos and an InterAction magazine archive.[^ref-sierragamers]
@@ -178,11 +178,11 @@ Before adding a citation to a vault page:
 [^ref-agdi]: [AGD Interactive](https://www.agdinteractive.com) — Fan-remake hub
 [^ref-herou]: [Hero-U](https://www.hero-u.com) — Coles studio site
 [^ref-cgwmuseum]: [Computer Gaming World Museum](https://www.cgwmuseum.org) — Scanned CGW archive
-[^ref-mocagh]: [MoCagh.org Sierra Newsletters](http://www.mocagh.org/sierra/) — Sierra in-house publications, partial run ([Wayback copy, November 11, 2023](http://web.archive.org/web/20231111110630/https://www.mocagh.org/sierra/))
+[^ref-mocagh]: [MoCagh.org Sierra Newsletters](http://www.mocagh.org/sierra/) — Sierra in-house publications, partial run ([Wayback copy](http://web.archive.org/web/20231111110630/https://www.mocagh.org/sierra/))
 [^ref-cvgarchive]: [Archive.org CVG collection](https://archive.org/details/cvg-magazine) — UK CVG scans, issues 1–126 (November 1981 – May 1992)
 [^ref-sec]: [SEC EDGAR — Sierra On Line Inc, CIK 0000724991](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000724991) — Corporate filings 1994–1997
 [^ref-parentsec]: [SEC EDGAR Activision Blizzard](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000718877) — Post-acquisition filings; Vivendi (CIK 0001127055) filed annual reports on Form 20-F, 2001–2006
-[^ref-mobygames]: [MobyGames Sierra Entertainment](https://www.mobygames.com/company/17/sierra-entertainment-inc/) — Game-credits database; "Credited on 634 Games from 1980 to 2017" ([Wayback snapshot, June 16, 2026](http://web.archive.org/web/20260616165357/https://www.mobygames.com/company/17/sierra-entertainment-inc/)); read via the MobyGames API
+[^ref-mobygames]: [MobyGames Sierra Entertainment](https://www.mobygames.com/company/17/sierra-entertainment-inc/) — Game-credits database; "Credited on 634 Games from 1980 to 2017" ([Wayback copy](http://web.archive.org/web/20260616165357/https://www.mobygames.com/company/17/sierra-entertainment-inc/))
 [^ref-sierrachest]: [The Sierra Chest](https://www.sierrachest.com) — Sierra-specific catalog
 [^ref-pcgw]: [PCGamingWiki](https://www.pcgamingwiki.com) — Technical specs and fixes
 [^ref-igdb]: [IGDB](https://www.igdb.com) — Game metadata
@@ -190,14 +190,14 @@ Before adding a citation to a vault page:
 [^ref-strategywiki]: [StrategyWiki](https://strategywiki.org) — Walkthroughs
 [^ref-iadosgames]: [Internet Archive DOS games](https://archive.org/details/softwarelibrary_msdos_games) — Browser preservation
 [^ref-filfre]: [The Digital Antiquarian](https://www.filfre.net) — Jimmy Maher's history
-[^ref-hg101]: [Hardcore Gaming 101](http://www.hardcoregaming101.net) — Series retrospectives; in maintenance as of October 2026 ([Wayback copy, January 2, 2024](http://web.archive.org/web/20240102000204/http://www.hardcoregaming101.net/))
-[^ref-advgamers]: Adventure Gamers *(site sold in 2025 and now a casino affiliate; not linked)* — Adventure-game review site
+[^ref-hg101]: [Hardcore Gaming 101](http://www.hardcoregaming101.net) — Series retrospectives ([Wayback copy](http://web.archive.org/web/20240102000204/http://www.hardcoregaming101.net/))
+[^ref-advgamers]: Adventure Gamers — Adventure-game review site; cite pre-2025 Wayback copies only, as the domain was sold in 2025
 [^ref-aghotspot]: [Adventure Game Hotspot — About](https://adventuregamehotspot.com/about) — "Founded in 2022"; Jack Allin, co-founder and editor-in-chief. See also [Wikipedia — Adventure Gamers](https://en.wikipedia.org/wiki/Adventure_Gamers) (Allin left as Adventure Gamers chief editor to found the site in 2022)
 [^ref-sierragamers]: [Sierra Gamers](https://www.sierragamers.com) — site maintained by Ken Williams (welcome letter, July 1, 2013)
 [^ref-spacequestnet]: [Space Quest.net](https://spacequest.net) — Space Quest fan site; per-game subpages such as [SQ1 easter eggs](https://spacequest.net/sq1/eastereggs/)
 [^ref-halcyon]: [Halcyon Days](https://dadgum.com/halcyon/) — Hague's programmer interviews, released March 1997
 [^ref-strong]: [Wikipedia — World Video Game Hall of Fame](https://en.wikipedia.org/wiki/World_Video_Game_Hall_of_Fame) — inductee and finalist lists (King's Quest 2020)
-[^ref-gdc]: [GDC Vault — Beneath the Flesh of Walls](https://gdcvault.com/play/1024910/Beneath-the-Flesh-of-Walls) — Laine Nooney, GDC 2018 ([Wayback copy, January 12, 2024](http://web.archive.org/web/20240112152808/https://gdcvault.com/play/1024910/Beneath-the-Flesh-of-Walls))
+[^ref-gdc]: [GDC Vault — Beneath the Flesh of Walls](https://gdcvault.com/play/1024910/Beneath-the-Flesh-of-Walls) — Laine Nooney, GDC 2018 ([Wayback copy](http://web.archive.org/web/20240112152808/https://gdcvault.com/play/1024910/Beneath-the-Flesh-of-Walls))
 [^ref-strong-kw]: [The Strong — Finding Aid to Ken and Roberta Williams' Sierra On-Line Collection, 1979–1999](https://www.museumofplay.org/finding-aid-to-ken-and-roberta-williams-sierra-on-line-collection_062119/) — 3 linear feet of corporate records and publicity (PDF)
 [^ref-strong-nooney]: [The Strong — Finding Aid to the Laine Nooney Sierra On-Line Collection, 1983–1993, 2015](https://www.museumofplay.org/finding-aid-to-the-laine-nooney-sierra-on-line-collection_restrictions-added_052316/) — company documents, game maps, pitches, art (PDF)
 [^ref-mitlemelson]: [MIT Lemelson](https://lemelson.mit.edu/resources/roberta-williams) — Inventor profile
