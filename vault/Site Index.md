@@ -641,7 +641,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 ## PGA Championship Golf
 
-- **1998** — [[1998 - PGA Championship Golf|PGA Championship Golf]] — Last Updated: 2026-10-13
+- **1998** — [[1998 - PGA Championship Golf|PGA Championship Golf]] — Last Updated: 2026-12-13
 - **1999** — [[1999 - PGA Championship Golf 1999 Edition|PGA Championship Golf 1999 Edition]] — Last Updated: 2026-11-12
 - **2000** — [[2000 - PGA Championship Golf 2000|PGA Championship Golf 2000]] — Last Updated: 2026-12-01
 - **2000** — [[2000 - PGA Championship Golf 2000 - Titanium Edition|PGA Championship Golf 2000 Titanium Edition]] — Last Updated: 2026-11-17
