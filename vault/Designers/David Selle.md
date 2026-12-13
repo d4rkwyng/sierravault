@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Metaltech: EarthSiege", "EarthSiege 2", "Starsiege"]
 companies: ["Dynamix", "Sierra On-Line", "Vivendi-Universal", "WildTangent"]
-last_updated: '2026-11-11'
+last_updated: '2026-12-13'
 ---
 # David Selle
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -107,7 +107,7 @@ The only source describing his influence is the Dynamix fan wiki, which calls hi
 [^ref-50]: [MobyGames – EarthSiege 2 credits (Wayback, 2025-11-04)](https://web.archive.org/web/20251104164016/https://www.mobygames.com/game/327/earthsiege-2/credits/windows/) — "Director: Mark Crowe"; "Designer: David Selle"
 [^ref-51]: [MobyGames – Starsiege credits (Wayback, 2009-03-13)](https://web.archive.org/web/20090313073606/http://www.mobygames.com:80/game/windows/starsiege/credits) — "Designer: David Selle"; "Mission Design: Rick Overman, David Selle, Graeme Bayless"; manual "Consultant: Graeme Bayless, David Selle, Blake Hutchins"
 [^ref-52]: [Wikipedia – Metaltech: Earthsiege](https://en.wikipedia.org/wiki/Metaltech:_Earthsiege) — infobox: "designer = Mark Crowe, David Selle"
-[^ref-53]: [MobyGames – Motocross (1989)](https://www.mobygames.com/game/1915/motocross/) — read via the MobyGames API: DOS, first released 1989-06
-[^ref-54]: [MobyGames – F-14 Tomcat (Commodore 64, 1989)](https://www.mobygames.com/game/59771/f-14-tomcat/) — read via the MobyGames API: Commodore 64, first released 1989-02; developed by Dynamix, published by Activision
+[^ref-53]: [MobyGames – Motocross (1989) releases](https://www.mobygames.com/game/1915/motocross/releases/) — DOS, Jun 1989 release; published by Gamestar, developed by Dynamix
+[^ref-54]: [MobyGames – F-14 Tomcat (Commodore 64, 1989) releases](https://www.mobygames.com/game/59771/f-14-tomcat/releases/) — Commodore 64, Feb 1989 release; published by Activision, developed by Dynamix
 [^ref-55]: [Retro365 – Dynamix's adventures (2024)](https://retro365.blog/2024/08/23/dynamixs-adventures/) — "In the late summer of 1988, Tunnell, along with Dave Selle, began crafting the story and initial design for… Rise of the Dragon" (modern blog)
 [^ref-56]: [MobyGames – David Selle credits and biography (Wayback, 2022-09-21)](https://web.archive.org/web/20220921200717/https://www.mobygames.com/developer/sheet/view/developerId,10264/) — Creative Services: "Motocross (1989) Documentation", "Space Quest V (1993) Contributing Writers", "Willy Beamish (1991) Manual Writing", "Heart of China (1991) Writing"; biography names Dynamix, Sierra On-Line, Vivendi-Universal and WildTangent (bio last updated Apr 26, 2006)
