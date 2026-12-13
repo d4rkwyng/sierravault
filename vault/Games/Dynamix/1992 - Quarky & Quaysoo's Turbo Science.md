@@ -2,15 +2,15 @@
 title: Quarky & Quaysoo's Turbo Science
 release_year: 1992
 developer: Jeff Tunnell Productions
-designer: [Jeffrey Tunnell]
+designer: [Jeff Tunnell]
 publisher: Sierra On-Line
 genre: Educational
 platforms: [DOS]
 series: Sierra Discovery Series
 engine: Dynamix Game Development System (DGDS)
 protagonist: Quarky O'Ghandi / Quaysoo O'Ghandi
-sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+sierra_lineage: Sierra Label (Discovery)
+last_updated: '2026-12-13'
 description: Quarky & Quaysoo's Turbo Science is an educational science quiz-race game
   developed by Jeff Tunnell Productions and published by Sierra On-Line for DOS in 1992
   as part of the Sierra Discovery Series.
@@ -18,7 +18,7 @@ tags: [1990s, dgds, educational, sierra, sierra-discovery-series]
 ---
 # Quarky & Quaysoo's Turbo Science
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -103,7 +103,7 @@ Modern retrospectives are generally positive. The Collection Chamber called the 
 
 **Aggregate Scores:**
 - **Abandonware DOS:** 4.00/5.00 (11 votes)[^ref-1]
-- **MobyGames:** 76% critics average (2 ratings)[^ref-6]
+- **MobyGames:** 76% critics average (2 ratings: Génération 4 77%, ASM 75%)[^ref-6]
 - **MyAbandonware:** 5/5 (16 votes)[^ref-13]
 - **Old-Games.com:** 4/5[^ref-7]
 - **GamePressure User Rating:** 5.5/10[^ref-8]
