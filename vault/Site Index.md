@@ -761,7 +761,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1983** — [[1983 - Troll's Tale|Troll's Tale]] — Last Updated: 2026-11-11
 - **1985** — [[1985 - Stunt Flyer|Stunt Flyer]] — Last Updated: 2026-11-15
 - **1985** — [[1985 - The Crimson Crown|The Crimson Crown]] — Last Updated: 2026-11-18
-- **1986** — [[1986 - Kempelen|Kempelen]] — Last Updated: 2026-11-11
+- **1986** — [[1986 - Kempelen|Kempelen]] — Last Updated: 2026-12-13
 - **1986** — [[1986 - Wrath of Denethenor|Wrath of Denethenor]] — Last Updated: 2026-11-12
 - **1987** — [[1987 - 3-D Helicopter Simulator|3-D Helicopter Simulator]] — Last Updated: 2026-11-18
 - **1988** — [[1988 - Silpheed|Silpheed]] — Last Updated: 2026-12-11

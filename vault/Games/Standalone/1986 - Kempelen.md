@@ -10,13 +10,13 @@ series: Standalone
 engine: null
 protagonist: N/A
 sierra_lineage: Sierra Published
-last_updated: '2026-11-11'
+last_updated: '2026-12-13'
 description: Kempelen (marketed as Kempelen Chess) is a Hungarian-made chess program from Andromeda Software, published by Sierra On-Line for the Commodore 64 in 1986 and also sold by Sierra for the Atari ST, with a 1988 MSX2 version from Pony Canyon in Japan.
 tags: [1980s, sierra, standalone, strategy]
 ---
 # Kempelen
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 13, 2026</small>
 
 ## Overview
 
@@ -79,12 +79,10 @@ The MSX2 version animates the pieces as they move and offers several board desig
 
 Sierra's first announcement was confident. In January 1986, *Computer Entertainer* reported that Kempelen Chess "has been battling it out with Hayden's SARGON III in Europe for several months, with the Sierra game the apparent victor". Sierra had therefore decided to release it in the U.S. for the C64/128 and Atari ST[^ref-21]. ST-Log's report from the 1986 Consumer Electronics Show repeated the claim that it was "said to be one of the most powerful chess games on any microcomputer"[^ref-23].
 
-The reviews of the Atari ST version that have been located were negative:
+Two French reviews of the Atari ST version were negative:
 
 - **Atari 1ST Magazine** (France, February 1989, issue 17) matched four ST chess programs against each other. Kempelen came last with 0 points, behind Psion Chess, Sargon 3 and Chessmaster[^ref-27]. The reviewer dismissed its configurable 3-D board as mere gadgets. He also said it made crude errors and that its move-entry system was "assez lamentable" ("rather pitiful"). He concluded that he could find no positive point that would lead him to recommend it[^ref-27].
 - **Micro News** (France, September 1989, issue 24; reviewer "J.-Y. T.") praised the 3-D board as "un modèle du genre". However, it found the opening library thin and called the endgame play "une véritable catastrophe". It said that, next to Sargon 3 or Psion Chess, Kempelen Chess looked like a bad joke. The review closed: "Un soft formellement déconseillé tant que le nain ne sera pas fourni avec !" ("Firmly not recommended until the dwarf comes with it!"), which refers to the Turk's hidden operator[^ref-26].
-
-No contemporary review of the Commodore 64 version has been located.
 
 ### Tournament Results
 
@@ -109,9 +107,9 @@ The Chess Programming Wiki describes Kempelen as "a chess program written by Att
 
 ### Production
 
-**Commodore 64.** The C64 title screen credits Attila Kovács, István Bilek and Tamás Révbíró, under Andromeda Software and Sierra branding with a 1986 copyright[^ref-17]. MobyGames credits the same three people[^ref-16]. Lemon64 lists all three as coders[^ref-2]. No source located gives Bilek a separate role, such as chess consultant.
+**Commodore 64.** The C64 title screen credits Attila Kovács, István Bilek and Tamás Révbíró, under Andromeda Software and Sierra branding with a 1986 copyright[^ref-17]. MobyGames credits the same three people[^ref-16]. Lemon64 lists all three as coders[^ref-2].
 
-**Spelling conflict.** The third name is spelled differently across sources. MobyGames credits "Tamás Révbíró"[^ref-16]. On the title screen, viewed at the pixel level, the letter after "Rév" is a tall solid glyph unlike the "k" in "Bilek" on the same screen, so it reads as "b", and the name ends in an accented "-ró". The mark over the "i" is too small to tell an acute accent from a plain dot[^ref-17]. Lemon64 and the Chess Programming Wiki give "Tamás Révkirá"[^ref-2][^ref-1]. This page follows the in-game title screen and MobyGames.
+**Spelling conflict.** The third name is spelled differently across sources. MobyGames credits "Tamás Révbíró"[^ref-16]. On the title screen, the letter after "Rév" is a tall solid glyph unlike the "k" in "Bilek" on the same screen, so it reads as "b", and the name ends in an accented "-ró". The mark over the "i" is too small to tell an acute accent from a plain dot[^ref-17]. Lemon64 and the Chess Programming Wiki give "Tamás Révkirá"[^ref-2][^ref-1]. This page follows the in-game title screen and MobyGames.
 
 **Atari ST.** A first-hand account complicates the Kovács-only credit for the 68000 version. In *Mikroszámítógép Magazin* (July 1987), Gyula Horváth wrote about the 1986 Dallas championship and called the Atari Kempelen "my program". The magazine's game score likewise credits "Atari Kempelen (Készítette: Horváth Gyula)", meaning "made by Gyula Horváth"[^ref-25].
 
@@ -175,7 +173,7 @@ Kempelen has no voice acting.
 
 ### Sales and Commercial Impact
 
-No sales figures for Kempelen have been located. Atari 1ST Magazine remarked in 1989 that the program was little known in France and had never had significant commercial success there[^ref-27].
+Atari 1ST Magazine remarked in 1989 that the program was little known in France and had never had significant commercial success there[^ref-27].
 
 ### Collections
 
@@ -183,11 +181,7 @@ No compilation releases of Kempelen have been documented.
 
 ### Fan Projects
 
-No fan remakes or modifications have been documented. The Commodore 64 version is preserved as abandonware[^ref-3].
-
-### Related Publications
-
-No hint books or strategy guides have been located, and no manual scan has been located either.
+The Commodore 64 version is preserved as abandonware[^ref-3].
 
 ### Critical Perspective
 
@@ -235,19 +229,19 @@ Sierra's own price list advertised Kempelen Chess as "State-of-the-art in chess 
 [^ref-11]: [Wikipedia – Mechanical Turk](https://en.wikipedia.org/wiki/Mechanical_Turk) – First displayed 1770; hidden chess master; games against Napoleon and Franklin; exhibited 84 years; destroyed by fire 1854
 [^ref-12]: [Chess Programming Wiki – WMCCC 1985](https://www.chessprogramming.org/WMCCC_1985) – Amateurs standings: Kempelen (HU, Commodore 128) 4th of 5 with 1½/7
 [^ref-14]: [Chesstroid – Commodore 64 Revisited](https://chesstroid.blogspot.com/2014/05/commodore-64-revisited-retro-chess.html) – Kempelen 16th of 22 C64 programs at 1156; ratings "collected on internet"
-[^ref-15]: [Lemon64 Forum – What's the best chess game on the C64](https://www.lemon64.com/forum/viewtopic.php?t=5559) – Forum member recommends Kempelen, "made by fellow hungarian guys"; [Wayback copy (2023-04-29)](http://web.archive.org/web/20230429171616/https://www.lemon64.com/forum/viewtopic.php?t=5559)
+[^ref-15]: [Lemon64 Forum – What's the best chess game on the C64](https://www.lemon64.com/forum/viewtopic.php?t=5559) – Forum member recommends Kempelen, "made by fellow hungarian guys"; [Wayback copy](http://web.archive.org/web/20230429171616/https://www.lemon64.com/forum/viewtopic.php?t=5559)
 [^ref-16]: [MobyGames – Kempelen (C64)](https://www.mobygames.com/game/122952/kempelen/) – 1986 Commodore 64; Sierra On-Line publisher, Andromeda Software developer; 1-player vs computer; 10 levels; text-prompt moves; credits Kovács, Bilek, Révbíró
-[^ref-17]: [MobyGames – Kempelen C64 title screen](https://www.mobygames.com/game/122952/kempelen/screenshots/c64/963425/) – In-game title screen: Sierra logo, © 1986, credits Attila Kovács, István Bilek, Tamás Révbíró (the "b" and final "ó" are legible; the "i" accent is not), Andromeda Software logo; [Wayback copy of the image](http://web.archive.org/web/20230531141413im_/https://cdn.mobygames.com/screenshots/7951016-kempelen-commodore-64-title-screen.png) (viewed 2026-10-29)
+[^ref-17]: [MobyGames – Kempelen C64 title screen](https://www.mobygames.com/game/122952/kempelen/screenshots/c64/963425/) – In-game title screen: Sierra logo, © 1986, credits Attila Kovács, István Bilek, Tamás Révbíró, Andromeda Software logo; [Wayback copy of the image](http://web.archive.org/web/20230531141413im_/https://cdn.mobygames.com/screenshots/7951016-kempelen-commodore-64-title-screen.png)
 [^ref-18]: [Chess Programming Wiki – WMCCC 1986](https://www.chessprogramming.org/WMCCC_1986) – Kempelen (HU, 68000) 14th of 14 with 0/7; programmer listed as Attila Kovács
 [^ref-19]: [Chess Programming Wiki – WMCCC 1988](https://www.chessprogramming.org/WMCCC_1988) – Standings do not include Kempelen; Hungarian entry Pandix (Gyula Horváth, Zsuzsa Horváth)
 [^ref-20]: [Chess Programming Wiki – WMCCC 1989](https://www.chessprogramming.org/WMCCC_1989) – Software Group: "Kempelen Atari" (HU, 68000) 7th of 9 with 1 point
-[^ref-21]: [Computer Entertainer, Vol. 4 No. 10 (January 1986), "Boxing and Chess"](https://archive.org/details/computer-entertainer-4-10/page/n7/mode/1up) – Kempelen Chess "battling it out with Hayden's SARGON III in Europe"; U.S. release planned for C64/128 and Atari ST (checked against page scan)
+[^ref-21]: [Computer Entertainer, Vol. 4 No. 10 (January 1986), "Boxing and Chess"](https://archive.org/details/computer-entertainer-4-10/page/n7/mode/1up) – Kempelen Chess "battling it out with Hayden's SARGON III in Europe"; U.S. release planned for C64/128 and Atari ST
 [^ref-22]: [Computer Entertainer, Vol. 5 No. 1 (April 1986)](https://archive.org/details/computer-entertainer-5-1) – Release schedule lists Kempelen Chess (Sierra) for March under both Atari ST and Commodore 64/128
-[^ref-23]: [ST-Log, Issue 6 (September 1986), "CES Scene"](https://archive.org/details/st-log-magazine-issue-06/page/n30/mode/1up) – Sierra's "new ST chess game, Kemplin Chess"; "soon-to-be-released, $34.95"; board rotated or tilted, including 3-D (checked against page scan)
-[^ref-24]: [Sierra On-Line registration card and price list (MOCAGH scan)](https://archive.org/details/vgmuseum_sierra_sierra-pricelist/page/n1/mode/1up) – "KEMPELEN CHESS – State-of-the-art in chess simulation", priced $39.95 in the Atari ST column only (checked against page scan)
-[^ref-25]: [Horváth Gyula, "A mikroszámítógépek 6. világbajnoksága", Mikroszámítógép Magazin, July 1987, pp. 43–44](https://archive.org/details/mikroszamitogep-1987-07/page/n44/mode/1up) – Hungarian first-hand account of the WMCCC 1986 Atari ST entry: "az én programommal, az Atari Kempelennel"; Andromeda's 1985 commission to Novotrade; credited "Készítette: Horváth Gyula" (checked against page scan)
-[^ref-26]: [Micro News, No. 24 (September 1989), p. 50, "Kempelen Chess – L'échec te mate !"](https://archive.org/details/micro-news-24/page/n49/mode/1up) – French review of the Atari ST version ("Disquette Sierra on Line pour ST"), by J.-Y. T.; negative (checked against page scan)
-[^ref-27]: [Atari 1ST Magazine, No. 17 (February 1989), chess dossier, "Kempelen Chess – Un essai raté", pp. 48–49](https://archive.org/details/atart1st-magazine-17/page/n24/mode/1up) – Four-way ST chess comparison; Kempelen last with 0 points; reviewer criticises play and move entry (checked against page scan)
+[^ref-23]: [ST-Log, Issue 6 (September 1986), "CES Scene"](https://archive.org/details/st-log-magazine-issue-06/page/n30/mode/1up) – Sierra's "new ST chess game, Kemplin Chess"; "soon-to-be-released, $34.95"; board rotated or tilted, including 3-D
+[^ref-24]: [Sierra On-Line registration card and price list (MOCAGH scan)](https://archive.org/details/vgmuseum_sierra_sierra-pricelist/page/n1/mode/1up) – "KEMPELEN CHESS – State-of-the-art in chess simulation", priced $39.95 in the Atari ST column only
+[^ref-25]: [Horváth Gyula, "A mikroszámítógépek 6. világbajnoksága", Mikroszámítógép Magazin, July 1987, pp. 43–44](https://archive.org/details/mikroszamitogep-1987-07/page/n44/mode/1up) – Hungarian first-hand account of the WMCCC 1986 Atari ST entry: "az én programommal, az Atari Kempelennel"; Andromeda's 1985 commission to Novotrade; credited "Készítette: Horváth Gyula"
+[^ref-26]: [Micro News, No. 24 (September 1989), p. 50, "Kempelen Chess – L'échec te mate !"](https://archive.org/details/micro-news-24/page/n49/mode/1up) – French review of the Atari ST version ("Disquette Sierra on Line pour ST"), by J.-Y. T.; negative
+[^ref-27]: [Atari 1ST Magazine, No. 17 (February 1989), chess dossier, "Kempelen Chess – Un essai raté", pp. 48–49](https://archive.org/details/atart1st-magazine-17/page/n24/mode/1up) – Four-way ST chess comparison; Kempelen last with 0 points; reviewer criticises play and move entry
 [^ref-28]: [C64-Wiki – Andromeda Software](https://www.c64-wiki.com/wiki/Andromeda_Software) – British distributor brokering Eastern Bloc (mainly Hungarian) programmers to Western publishers; founded 1982 by Robert Stein; backed by Novotrade; lists Kempelen
 [^ref-29]: [MobyGames – Kempelen Chess MSX credits](https://www.mobygames.com/game/20119/kempelen-chess/credits/msx/) – Logic by Attila Kovács; Made by SCH, Kadocsa Tassonyi (Kadocsa)
 [^ref-30]: [VICE Manual – 3. System files (keymap files)](https://vice-emu.sourceforge.io/vice_3.html) – "a typical GTK C64 symbolic mapping" includes "Tab … /* TAB -> CBM (can be combined with SHIFT) */"
