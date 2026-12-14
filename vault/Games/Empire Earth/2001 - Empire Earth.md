@@ -10,7 +10,7 @@ series: Empire Earth
 engine: Titan
 protagonist: Player-controlled Civilization
 sierra_lineage: Sierra Published
-last_updated: '2026-11-13'
+last_updated: '2026-12-14'
 description: Empire Earth is a 2001 real-time strategy game by Stainless Steel Studios that
   spans 500,000 years of human history across fourteen epochs, from the Prehistoric
   Age to a speculative Nano Age.
@@ -18,7 +18,7 @@ tags: [2000s, empire-earth, sierra, strategy]
 ---
 # Empire Earth
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -105,16 +105,16 @@ Empire Earth received generally positive reviews upon release, with critics prai
 
 ### Modern Assessment
 
-The game holds a **Metacritic score of 81/100** based on 23 critic reviews, with a user score of **8.3/10** from 216 ratings (as of November 2026)[^ref-20].
+The game holds a **Metacritic score of 81/100** based on 23 critic reviews, with a user score of **8.3/10** from 219 ratings[^ref-20].
 
 **Aggregate Scores:**
 - **Metacritic:** 81/100 (23 reviews)[^ref-20]
 - **GameRankings:** 82%[^ref-2]
 - **MobyGames Critics:** 83%[^ref-1]
-- **IMDb:** 7.9/10 (390 ratings, as of November 2026)[^ref-23]
-- **GOG.com Users:** 4.4/5 (1,451 reviews, as of November 2026)[^ref-24]
+- **IMDb:** 8.0/10 (392 ratings)[^ref-23]
+- **GOG.com Users:** 4.4/5 (1,469 reviews)[^ref-24]
 
-Hardcore Gaming 101's retrospective, drawing on IGN's December 2000 interview with Goodman and Stefan Arnold[^ref-53] (which it misdates to 2010), says "the goal from the start was to combine the best of RTS gameplay (...) with that of empire-building", though it finds the visuals "have not aged well at all"[^ref-9]. One GOG.com user review states "I swear this thing has me more addicted than WoW"[^ref-24].
+Hardcore Gaming 101's retrospective, drawing on IGN's December 2000 interview with Goodman and Stefan Arnold[^ref-53], says "the goal from the start was to combine the best of RTS gameplay (...) with that of empire-building", though it finds the visuals "have not aged well at all"[^ref-9]. One GOG.com user review states "I swear this thing has me more addicted than WoW"[^ref-24].
 
 ## Development
 
@@ -137,14 +137,19 @@ The game appeared at E3 2000 and E3 2001, and a beta test was released in early 
 One of Goodman's most ambitious features was "interactive unpredictability," which he described as including "earthquakes, plagues, tax revolts, religious persecution, famine, pollution, civil war, global warming and nuclear disasters, among other natural and manmade events" that would "impact a player's empire both directly and indirectly"[^ref-5].
 
 **Development Credits:**[^ref-27]
-- **President/Lead Designer:** Rick Goodman
-- **Game Designers:** Jon Alenson, Christopher Theriault, Jason Dillman, Gordon Farrell, GJ Snyder III, Tim Mitchell, Stephen Ryan, Benjamin Schneider, Richard Bishop
+- **Game Design:** Jon Alenson, Rick Goodman
+- **Lead Single Player Game Design:** Christopher Theriault
+- **Single Player Game Design:** Jason Dillman, Gordon Farrell, GJ Snyder III, Tim Mitchell, Stephen Ryan, Benjamin Schneider
+- **Lead Multiplayer Game Designer:** Richard Bishop
+- **Multiplayer Game Designers:** Mike Echino, Damon Gauthier, Ryan Geiler, Nate Jacques, Sunny Sihota, Ben Wilson
 - **Composers:** Ed Lima, Steve Maitland
 - **Voice Actors:** Nikolle Doolan, Jeremy Gottlieb, David J. Fielding, Ken Letendre, Frank Mitchell, Doug Weeks
 - **Video Production:** Blur Studios
 - **Archive Materials:** The War Times Journal
 - **Photos:** Archive Photos (New York, NY)
 - **Box Illustration:** Mark Churms
+
+Press material of May 1998 describes Rick Goodman as "the president of Stainless Steel Studios"[^ref-5].
 
 ### Technical Achievements
 
@@ -184,15 +189,17 @@ A **Global Ranking System** was originally planned and even described on the box
 | 1.0 | April 12, 2002 | Windows | Japan release[^ref-29] |
 | 2.0 | December 2002 | Windows | Update from v1.0.4.0; brings difficulty options in line with The Art of Conquest[^ref-46] |
 | Gold Edition | 2003 (GameFAQs gives March 6; Steam and Wikipedia give May 6) | Windows | Includes Art of Conquest[^ref-29][^ref-48][^ref-54] |
+| 1.0 | 2003 | Windows | German release published by Novitas Publishing GmbH[^ref-59] |
+| 1.0 | January 13, 2006 | Windows | UK release published by Mastertronic Games Ltd.[^ref-59] |
 | GOG Release | July 16, 2009 | Windows | Digital distribution[^ref-30] |
 | GOG v1 (game v2.0.0) | November 29, 2018 | Windows | GOG internal update: improved compatibility with newer systems[^ref-30][^ref-31] |
-| GOG v2 | November 27, 2024 (release notes dated November 28) | Windows | Updated GOG DirectX wrapper, fixed launch crashes, verified Windows 10 and 11 compatibility[^ref-30][^ref-31] |
+| GOG v2 | November 28, 2024 | Windows | Updated GOG DirectX wrapper, fixed launch crashes, verified Windows 10 and 11 compatibility[^ref-30][^ref-31] |
 | GOG v3 | December 11, 2024 | Windows | Fixed multiplayer lobby[^ref-30][^ref-31] |
-| Steam Release | May 26, 2026 | Windows | Gold Edition, published by Rebellion; includes The Art of Conquest[^ref-29][^ref-48][^ref-55] |
+| Steam Release | May 26, 2026 | Windows | SteamDB lists a Steam release date of 26 May 2026[^ref-58]; Gold Edition, published by Rebellion; includes The Art of Conquest[^ref-48][^ref-55] |
 
 ### Technical Issues
 
-The game has experienced various compatibility issues with modern operating systems. GameSpot noted that pathfinding "isn't quite perfect", with units sometimes "taking detours from point A to point B"[^ref-4]. A single MobyGames user review further complains of an AI that cheats with free resources, screen jumping when alt-selecting teams, aircraft flying in circles, and AA guns that are ineffective against atomic bombers[^ref-1].
+The game has experienced various compatibility issues with modern operating systems. GameSpot noted that pathfinding "isn't quite perfect", with units sometimes "taking detours from point A to point B"[^ref-4]. MobyGames user reviews complain that "this AI cheats so much" with free resource deliveries, that the screen jumps back when alt-selecting a team, that planes "fly around in circles", and that AA guns proved ineffective against an atomic bomber[^ref-1].
 
 The GOG.com release has addressed many compatibility issues through DirectX wrapper updates and stability validation for Windows 10 and 11[^ref-31]. Users may experience black blocks in The Art of Conquest main menu, which can be resolved by switching to Direct3D Hardware TnL renderer in video options[^ref-31].
 
@@ -237,7 +244,7 @@ The game earned a Silver award from ELSPA for sales exceeding 100,000 copies in 
 Empire Earth was released in several compilation editions:
 - **Gold Edition** – 2003 (GameFAQs gives March 6; Steam and Wikipedia give May 6) – Original game plus The Art of Conquest expansion[^ref-29][^ref-48][^ref-54]
 - **Platinum Edition** (March 2003) – European equivalent of Gold Edition[^ref-29]
-- **Ultimate Edition** (December 2009) – Complete collection[^ref-34]
+- **Ultimate Edition** (2009) – Complete collection[^ref-34]
 
 ### Expansion and Sequels
 
@@ -249,7 +256,7 @@ Empire Earth was released in several compilation editions:
 
 ### Steam Relaunch (2026)
 
-Empire Earth Gold Edition returned to sale on Steam in late May 2026. PC Games Hardware reported on May 27, 2026 that the Gold Edition, which includes The Art of Conquest, was available on Steam from that day for 6 euros[^ref-55]. GamingOnLinux, also on May 27, 2026, noted that none of the Steam releases appeared to have been updated, that official online support had ended, and that community patches (empireearth.eu for the first game) could restore online play; it listed Empire Earth as "Playable" on Steam Deck[^ref-56].
+Empire Earth Gold Edition returned to sale on Steam in late May 2026. SteamDB lists a Steam release date of 26 May 2026[^ref-58]. PC Games Hardware reported on May 27, 2026 that the Gold Edition, which includes The Art of Conquest, was available on Steam "ab sofort" (from now on) for 6 euros[^ref-55]. GamingOnLinux, also on May 27, 2026, noted that none of the Steam releases appeared to have been updated, that official online support had ended, and that community patches (empireearth.eu for the first game) could restore online play; it listed Empire Earth as "Playable" on Steam Deck[^ref-56].
 
 ### Mobile Version
 
@@ -261,7 +268,7 @@ Following the shutdown of official multiplayer servers on November 3, 2008[^ref-
 
 Community modders have created the "Refinement Patch" which combines multiple popular mods into a single package[^ref-42].
 
-For the sequel, an **Unofficial Patch** for Empire Earth II (version 1.6) adds support for all screen resolutions including 4K, compatibility fixes, and even Tobii Eye Tracker device support[^ref-43]. Its changelog warns that "the first changes were written by a 14-year-old non-native English speaker"[^ref-43].
+For the sequel, an **Unofficial Patch** for Empire Earth II (version 1.7) adds support for all screen resolutions including 4K, compatibility fixes, and even Tobii Eye Tracker device support[^ref-43]. Its changelog warns that "the first changes were written by a 14-year-old non-native English speaker"[^ref-43].
 
 ### Related Publications
 
@@ -299,9 +306,9 @@ Critics split on whether the game's scale was a strength. GameSpot warned that "
 [^ref-4]: [GameSpot – Empire Earth Review](https://www.gamespot.com/reviews/empire-earth-review/1900-2824314/) – Greg Kasavin review, gameplay analysis, score
 [^ref-5]: [Artho.com – Rick Goodman Press Release](http://artho.com/age/rick2.html) – May 1998 announcement, developer quotes, early design concepts
 [^ref-6]: [IGN – Empire Earth Review](https://www.ign.com/articles/2001/11/30/empire-earth) – Steve Butts review, score, interface analysis
-[^ref-7]: [Sierra Entertainment press release (Wayback Machine) – Sierra Announces Development of Empire Earth: The Art of Conquest](https://web.archive.org/web/20030212171606/http://www.sierra.com/pr/display_pr.php?prid=741) – May 16, 2002; "over one million copies sold", GameSpy.com PC Game of the Year, expansion campaigns
-[^ref-8]: [Sierra Entertainment press release (Wayback Machine) – Empire Earth Ships to Retail Stores](https://web.archive.org/web/20011201222743/http://www.sierra.com/pr/display_pr.php?prid=582) – November 13, 2001 US shipping, worldwide shipments from November 16
-[^ref-9]: [Hardcore Gaming 101 – Empire Earth](http://www.hardcoregaming101.net/empire-earth/) ([Wayback Machine copy, December 2024](http://web.archive.org/web/20241213234958/http://www.hardcoregaming101.net/empire-earth/)) – engine details, developer history, technical analysis
+[^ref-7]: [Sierra Entertainment press release – Sierra Announces Development of Empire Earth: The Art of Conquest](https://web.archive.org/web/20030212171606/http://www.sierra.com/pr/display_pr.php?prid=741) – May 16, 2002; "over one million copies sold", GameSpy.com PC Game of the Year, expansion campaigns
+[^ref-8]: [Sierra Entertainment press release – Empire Earth Ships to Retail Stores](https://web.archive.org/web/20011201222743/http://www.sierra.com/pr/display_pr.php?prid=582) – November 13, 2001 US shipping, worldwide shipments from November 16
+[^ref-9]: [Hardcore Gaming 101 – Empire Earth](http://www.hardcoregaming101.net/empire-earth/) ([archived copy](http://web.archive.org/web/20241213234958/http://www.hardcoregaming101.net/empire-earth/)) – engine details, developer history, technical analysis
 [^ref-10]: [Empire Earth Fandom Wiki – Empire Earth](https://empireearth.fandom.com/wiki/Empire_Earth) – campaigns, release dates, gameplay features
 [^ref-11]: [Neoseeker – Empire Earth FAQ/Walkthrough v3.1](https://www.neoseeker.com/empireearth/faqs/207537-empire-earth-b.html) – Greek campaign: Argos, Trojan War, Athens, Alexander the Great
 [^ref-12]: [Speed Demos Archive – Empire Earth](https://speeddemosarchive.com/EmpireEarth.html) – Russian campaign description
@@ -310,11 +317,11 @@ Critics split on whether the game's scale was a strength. GameSpot warned that "
 [^ref-15]: [Empire Earth Fandom Wiki – Civilization](https://empireearth.fandom.com/wiki/Civilization) – civilization mechanics, bonuses
 [^ref-17]: [GameFAQs – Empire Earth Unit Guide](https://gamefaqs.gamespot.com/pc/376328-empire-earth/faqs/20608) – combat system, unit relationships
 [^ref-19]: [Empire Earth Fandom Wiki – Prophet](https://empireearth.fandom.com/wiki/Prophet_(Empire_Earth)) – Prophet unit, calamity abilities, trivia
-[^ref-20]: [Metacritic – Empire Earth](https://www.metacritic.com/game/empire-earth/) – aggregate scores, critic reviews (81 from 23 critic reviews; user score 8.3 from 216 ratings, checked November 2026)
+[^ref-20]: [Metacritic – Empire Earth](https://www.metacritic.com/game/empire-earth/) – aggregate scores, critic reviews (81 from 23 critic reviews; user score 8.3 from 219 ratings)
 [^ref-22]: [Game Informer #105 (January 2002), p. 95 – Internet Archive scan](https://archive.org/details/game-informer-issue-105-january-2002/page/n96/mode/1up) – Kristian review 6.25, Kato second opinion 7
-[^ref-23]: [IMDb – Empire Earth (Video Game 2001)](https://www.imdb.com/title/tt0275324/) – user rating 7.9 from 390 ratings (checked November 2026)
-[^ref-24]: [GOG.com – Empire Earth Gold Edition](https://www.gog.com/en/game/empire_earth_gold_edition) – user reviews (4.4/5 from 1,451 reviews, checked November 2026), modern system requirements
-[^ref-25]: Empire Earth Community – Overview (empireearth.eu/overview/) – archived 1998 Goodman interview: studio founding, "strike team" (link removed: offers full-game download of a still-sold game)
+[^ref-23]: [IMDb – Empire Earth (Video Game 2001)](https://www.imdb.com/title/tt0275324/) – user rating 8.0 from 392 ratings
+[^ref-24]: [GOG.com – Empire Earth Gold Edition](https://www.gog.com/en/game/empire_earth_gold_edition) – user reviews (4.4/5 from 1,469 reviews), modern system requirements
+[^ref-25]: Empire Earth Community – Overview (empireearth.eu/overview/) – 1998 Goodman interview: studio founding, "strike team"
 [^ref-26]: [IGN – Empire Earth Preview](https://www.ign.com/articles/2001/08/23/empire-earth-3) – Jon Alenson quotes, beta information
 [^ref-27]: [MobyGames – Empire Earth Credits](https://www.mobygames.com/game/5374/empire-earth/credits/windows/) – full development credits
 [^ref-28]: [Internet Archive – Empire Earth](https://archive.org/details/empireearth00sier) – original system requirements
@@ -325,25 +332,27 @@ Critics split on whether the game's scale was a strength. GameSpot warned that "
 [^ref-33]: [The Cutting Room Floor – Empire Earth](https://tcrf.net/Empire_Earth) – unused content references
 [^ref-34]: [MobyGames – Empire Earth series](https://www.mobygames.com/group/1035/empire-earth-series/) – series chronology, Rebellion acquisition
 [^ref-35]: [GameSpot – Empire Earth Updated Preview](https://www.gamespot.com/articles/empire-earth-updated-preview/1100-2809466/) – Goodman's goal to "become the industry's premier developer in real-time strategy games"
-[^ref-36]: [GameSpot – Empire Earth: The Art of Conquest Review (Wayback Machine)](https://web.archive.org/web/20070930065525/http://www.gamespot.com/pc/strategy/empireearththeartofc/review.html?sid=2881249) – Tom Chick review, 5.2 score
+[^ref-36]: [GameSpot – Empire Earth: The Art of Conquest Review](https://web.archive.org/web/20070930065525/http://www.gamespot.com/pc/strategy/empireearththeartofc/review.html?sid=2881249) – Tom Chick review, 5.2 score
 [^ref-37]: [Empire Earth Fandom Wiki – Series](https://empireearth.fandom.com/wiki/Empire_Earth_(Series)) – sequel development, studio history
-[^ref-38]: [Hardcore Gaming 101 – Empire Earth II](http://www.hardcoregaming101.net/empire-earth-2/) ([Wayback Machine copy, January 2025](http://web.archive.org/web/20250115025533/http://www.hardcoregaming101.net/empire-earth-2/)) – EE2 details, Metacritic score
+[^ref-38]: [Hardcore Gaming 101 – Empire Earth II](http://www.hardcoregaming101.net/empire-earth-2/) ([archived copy](http://web.archive.org/web/20250115025533/http://www.hardcoregaming101.net/empire-earth-2/)) – EE2 details, Metacritic score
 [^ref-39]: [Metacritic – Empire Earth III Reviews](https://www.metacritic.com/game/empire-earth-iii/critic-reviews/?platform=pc) – critic scores, review quotes
-[^ref-40]: [Hardcore Gaming 101 – Empire Earth III](http://www.hardcoregaming101.net/empire-earth-3/) ([Wayback Machine copy, January 2025](http://web.archive.org/web/20250121041842/http://www.hardcoregaming101.net/empire-earth-3/)) – EE3 criticism, lead designer quote
+[^ref-40]: [Hardcore Gaming 101 – Empire Earth III](http://www.hardcoregaming101.net/empire-earth-3/) ([archived copy](http://web.archive.org/web/20250121041842/http://www.hardcoregaming101.net/empire-earth-3/)) – EE3 criticism, lead designer quote
 [^ref-41]: [NeoEE.net](https://neoee.net/) – multiplayer revival project
 [^ref-42]: [ModDB – Empire Earth Refinement Patch](https://www.moddb.com/games/empire-earth/downloads/empire-earth-refinement-patch) – community mod details
 [^ref-43]: [EE2.eu – Unofficial Patch](https://ee2.eu/patch/) – patch documentation, features
 [^ref-44]: [Internet Archive – Empire Earth Manual Metadata](https://archive.org/details/Empire_Earth_-_Manual_-_PC) – manual page count
 [^ref-45]: [Amazon – Empire Earth Gold](https://www.amazon.com/Empire-Earth-Gold-PC/dp/B000083JX6) – Gold Edition contents
-[^ref-46]: Gamepressure – Empire Earth Game Update v.1.0.4.0 - v.2.0 (gamepressure.com) – v2.0 patch/add-on, December 20, 2002 (link removed: the site's sidebar carries adult-game links)
-[^ref-47]: [GameSpy – 2001 PC Game of the Year (Wayback Machine)](https://web.archive.org/web/20040906032533/http://archive.gamespy.com/goty2001/pc/pc_goty_overall.shtml) – "Empire Earth, GameSpy's choice for PC Game of the Year"
+[^ref-46]: Gamepressure – Empire Earth Game Update v.1.0.4.0 - v.2.0 (gamepressure.com) – v2.0 patch/add-on, December 20, 2002
+[^ref-47]: [GameSpy – 2001 PC Game of the Year](https://web.archive.org/web/20040906032533/http://archive.gamespy.com/goty2001/pc/pc_goty_overall.shtml) – "Empire Earth, GameSpy's choice for PC Game of the Year"
 [^ref-48]: [Steam – Empire Earth: Gold Edition](https://store.steampowered.com/app/254760/) – Steam store page, publisher Rebellion
 [^ref-49]: [Metacritic – Empire Earth: The Art of Conquest](https://www.metacritic.com/game/empire-earth-the-art-of-conquest/) – Metascore 63 based on 13 critic reviews
 [^ref-50]: [Retro XP – Retro spotlight: Empire Earth](https://retroxp.substack.com/p/retro-spotlight-empire-earth) – Marc Normandin retrospective, custom civs and "the 100 points"
 [^ref-51]: [PCGamingWiki – Empire Earth](https://www.pcgamingwiki.com/wiki/Empire_Earth) – Direct3D 7 API, Miles Sound System, Bink Video, system requirements
 [^ref-52]: [MobyGames – Empire Earth II](https://www.mobygames.com/game/19035/empire-earth-ii/) – Game 19035: developed by Mad Doc Software, published by Sierra Entertainment, US release April 26, 2005
-[^ref-53]: [IGN – Empire Earth Interview (Wayback Machine)](https://web.archive.org/web/20020413212423/http://pc.ign.com/articles/088/088931p1.html) – Rick Goodman and Stefan Arnold interview, dated December 12, 2000
+[^ref-53]: [IGN – Empire Earth Interview](https://web.archive.org/web/20020413212423/http://pc.ign.com/articles/088/088931p1.html) – Rick Goodman and Stefan Arnold interview, dated December 12, 2000
 [^ref-54]: [Wikipedia – Empire Earth: The Art of Conquest](https://en.wikipedia.org/wiki/Empire_Earth:_The_Art_of_Conquest) – "Gold Edition… was released on May 6, 2003"
 [^ref-55]: [PC Games Hardware – Empire Earth Steam release](https://www.pcgameshardware.de/Empire-Earth-Spiel-22588/News/Steam-Release-1536537/) – May 27, 2026; Gold Editions with expansions on Steam, first game 6 euros
 [^ref-56]: [GamingOnLinux – Empire Earth 1, 2 and 3 arrive on Steam](https://www.gamingonlinux.com/2026/05/classic-strategy-games-empire-earth-1-2-3-arrive-on-steam/page=1/) – May 27, 2026; no apparent updates, official online support ended, community patches, Steam Deck "Playable"
 [^ref-57]: [GamesIndustry.biz – WonderPhone announces Empire Earth](https://www.gamesindustry.biz/wonderphone-announces-empire-earth-a-made-for-mobile-version-of-the-best-selling-pc-strategy-game-from-vivendi-universal-games) – October 14, 2005 announcement of the Java mobile version
+[^ref-58]: [SteamDB – Empire Earth Gold Edition](https://steamdb.info/app/254760/info/) – Steam release date 26 May 2026
+[^ref-59]: [MobyGames – Empire Earth releases](https://www.mobygames.com/game/5374/empire-earth/releases/) – regional releases: Novitas Publishing GmbH (Germany, 2003), Mastertronic Games Ltd. (UK, January 13, 2006)

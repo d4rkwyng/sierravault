@@ -329,7 +329,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Empire Earth
 
-- **2001** — [[2001 - Empire Earth|Empire Earth]] — Last Updated: 2026-11-13
+- **2001** — [[2001 - Empire Earth|Empire Earth]] — Last Updated: 2026-12-14
 - **2002** — [[2002 - Empire Earth - The Art of Conquest|Empire Earth: The Art of Conquest]] — Last Updated: 2026-11-12
 
 ## Fan Games
