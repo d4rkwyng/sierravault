@@ -53,7 +53,7 @@ Built-in multimedia pro tips give pointers on where to find bass and how to make
 
 ### Structure and Progression
 
-The 25 lakes are the 22 from Trophy Bass 3D and its Lake Expansion Pack plus three new ones in the South and Southeast: Kentucky Lake (with Lake Barkley), Lake Marion in South Carolina and Toledo Bend in Louisiana[^ref-8]. Single fishing trips let players set temperature, rain, water conditions and wind[^ref-8]. Five difficulty levels range from instant strikes to a demanding search for fish[^ref-8][^ref-26]. Tournaments come in standard, elimination, "holes" and team-play formats, and can be fished in Eastern, Western or Central divisions; Career mode strings tournaments together and tracks cumulative earnings[^ref-8][^ref-24]. Up to 10 custom tackle setups can be saved for instant access[^ref-23][^ref-26].
+The 25 lakes are the 22 from Trophy Bass 3D and its Lake Expansion Pack plus three new ones in the South and Southeast: Kentucky Lake (with Lake Barkley), Lake Marion in South Carolina and Toledo Bend in Louisiana[^ref-8]. Single fishing trips let players set temperature, rain, water conditions and wind[^ref-8]. Computer-controlled anglers also fish the lakes alongside the player[^ref-8], and a Hall of Fame and Trophy Album record the best scores and keep snapshots of record fish[^ref-23]. Five difficulty levels range from instant strikes to a demanding search for fish[^ref-8][^ref-26]. Tournaments come in standard, elimination, "holes" and team-play formats, and can be fished in Eastern, Western or Central divisions; Career mode strings tournaments together and tracks cumulative earnings[^ref-8][^ref-24]. Up to 10 custom tackle setups can be saved for instant access[^ref-23][^ref-26].
 
 Multiplayer runs over the Internet (through WON.net), modem and LAN[^ref-24][^ref-8][^ref-28]. Sources disagree on the player count: Computer Games Strategy Plus lists 1–8 players[^ref-24], while Eurogamer says up to six[^ref-28].
 
@@ -90,7 +90,7 @@ On Amazon the game averages 3.8 out of 5 stars from customer ratings[^ref-3]. My
 
 ### Origins and Team
 
-Field & Stream: Trophy Bass 4 was developed by Dynamix and published by Sierra[^ref-2][^ref-24]. Sources name the publisher differently: Sierra Chest and the Strategy Plus ship news say Sierra Sports[^ref-15][^ref-23], while CNET Gamecenter's Facts box and MobyGames say Sierra On-Line[^ref-25][^ref-2]. MobyGames' credits list Susan Folden as executive producer, Steven D. Letsom as director, Richard Rayl as technical director, Kurt Weber as designer and Damon Mitchell as art director. Randy Dersham and Michael Waite are credited with the original concept[^ref-22]. Four bass fishing pros appear in the credits: Denny Brauer, Larry Nixon, Kevin VanDam and Penny Berryman[^ref-22].
+Field & Stream: Trophy Bass 4 was developed by Dynamix and published by Sierra[^ref-2][^ref-24]. Sources name the publisher differently: Sierra Chest and the Strategy Plus ship news say Sierra Sports[^ref-15][^ref-23], while CNET Gamecenter's Facts box and MobyGames say Sierra On-Line[^ref-25][^ref-2]. MobyGames' credits list Susan Folden as executive producer, Daryl L. Nichols Jr. as producer, Steven D. Letsom as director, Richard Rayl as technical director, Kurt Weber as designer and Damon Mitchell as art director. Randy Dersham and Michael Waite are credited with the original concept[^ref-22]. Four bass fishing pros appear in the credits: Denny Brauer, Larry Nixon, Kevin VanDam and Penny Berryman[^ref-22].
 
 ### Technical Specifications
 
@@ -121,8 +121,8 @@ The music is credited to Christopher Stevens (www.fabmusic.com), and the sound e
 |---------|------|----------|-------|
 | 1.0 | May 2000 | Windows | Original release[^ref-23] |
 | 1.0 (EU) | 2000 | Windows | English/German edition in a flip-top box[^ref-32]; MobyGames lists a German release distributed by HAVAS Interactive Deutschland GmbH[^ref-2] |
-| 1.0.0.2 | August 2000 | Windows | Patch carried on the PC Zone issue 92 cover disc[^ref-27] |
-| 1.0.0.4 | — | Windows | Later update patch, described as the last patch by a VOGONS poster[^ref-33] |
+| 1.0.0.2 | August 2000 | Windows | Patch carried on the PC Zone issue 92 cover disc[^ref-27]; Sierra Help says it "fixes various Multiplayer issues, including some team play elimination tournament problems"[^ref-34] |
+| 1.0.0.4 | — | Windows | Later update that "will update all versions of Trophy Bass 4 to 1.0.0.4"[^ref-34]; described as the last patch by a VOGONS poster[^ref-33] |
 
 ## Legacy
 
@@ -176,3 +176,4 @@ Field & Stream: Trophy Bass 4 is not currently available on modern digital store
 [^ref-31]: [Internet Archive – Field & Stream: Trophy Bass 4 Demo](https://archive.org/details/FieldStreamTrophyBass4) – Sierra On-Line demo; "fish a limited area of Lake Marion, South Carolina"
 [^ref-32]: [SierraChest – Field & Stream: Trophy Bass 4, Packaging & content](https://sierrachest.com/index.php?a=games&id=408&fld=box) – "PC CD-ROM, US, flip-top box with flap"; "PC CD-ROM, EU (English/German), flip-top box"
 [^ref-33]: [VOGONS – Trophy Bass 4 - Field & Stream Trophy Bass. No Work on Windows 10](https://www.vogons.org/viewtopic.php?t=50808) – 2016 user report; "The last patch is 1.0.0.4"; "You need at least 50MB of Free disk Space"; v1.0.0.2 reported working (2019 post)
+[^ref-34]: [Sierra Help – Trophy Bass Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/TrophyBassUpdates.html) – Trophy Bass 4 Update (tb41002): "fixes various Multiplayer issues, including some team play elimination tournament problems"; 1.0.0.4 Update: "will update all versions of Trophy Bass 4 to 1.0.0.4"
