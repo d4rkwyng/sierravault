@@ -10,7 +10,7 @@ series: Standalone
 engine: null
 protagonist: Leader of one of six ancient cultures
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-12'
+last_updated: '2026-12-14'
 composer: [Keith Zizza]
 description: The Rise & Rule of Ancient Empires is a 1996 turn-based empire-building
   strategy game developed by Impressions Games and published by Sierra On-Line, in
@@ -19,7 +19,7 @@ tags: [1990s, sierra, standalone, strategy]
 ---
 # The Rise & Rule of Ancient Empires
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -86,7 +86,7 @@ Other contemporary scores included PC Gameplay (Benelux) at 70%, PC Games (Germa
 
 ### Modern Assessment
 
-MobyGames has a single player review (2023), titled "Great for the Time," whose bottom line is "Worth beating at least once." As of November 2026, players there rate it 6.0 out of 10 from 12 votes.[^ref-16] MyAbandonware users rate it 4.83/5 from 12 votes.[^ref-17] Metacritic shows a user score of 6.0 from 4 ratings.[^ref-18]
+MobyGames has a single player review (2023), titled "Great for the Time," whose bottom line is "Worth beating at least once." Players there rate it 6.0 out of 10 from 12 votes.[^ref-16] MyAbandonware users rate it 4.83/5 from 12 votes.[^ref-17] Metacritic shows a user score of 6.0 from 4 ratings.[^ref-18]
 
 **Aggregate Scores:**
 - **MobyGames:** 55% (critics, 13 ratings)[^ref-6]
@@ -146,7 +146,7 @@ On modern systems, PCGamingWiki says the game "cannot run on Windows XP or later
 ### Easter Eggs and Trivia
 
 - According to the v1.01 patch notes, each computer-controlled culture has its own character. The Persians and Celts are the most aggressive, and the Egyptians and Chinese focus on infrastructure.[^ref-9]
-- GameSpot counted the limited time span among the game's weaknesses. Games end by AD 500, far short of Civilization II's span.[^ref-14][^ref-8]
+- GameSpot counted the game's "limited time span (the object is to win by A.D. 500)" among its weaknesses.[^ref-14]
 
 ## Legacy
 
@@ -193,7 +193,7 @@ The Rise & Rule of Ancient Empires was released at almost the same time as Civil
 [^ref-12]: [CGR Reviews via Wayback Machine](https://web.archive.org/web/19961221190424/http://www.nuke.com/cgr/reviews/9607/riseru/riseru.htm) – Scott Gehrs review (score 87), July 1996
 [^ref-14]: [GameSpot Review](https://www.gamespot.com/reviews/the-rise-and-rule-of-ancient-empires-review/1900-2532812/) – Trent Ward review (6.2; published May 8, 1996): ~12 unit types, five areas of study, win by AD 500; "First Released Feb 29, 1996"
 [^ref-15]: [UV List](https://www.uvlist.net/game-220074-The+Rise+Rule+of+Ancient+Empires) – external review scores (Génération 4, PC Review, PC Format)
-[^ref-16]: [MobyGames – Reviews](https://www.mobygames.com/game/1936/the-rise-rule-of-ancient-empires/reviews/) – single player review ("Great for the Time", 2023) and player score (6.0/10 from 12 votes as of November 2026)
+[^ref-16]: [MobyGames – Reviews](https://www.mobygames.com/game/1936/the-rise-rule-of-ancient-empires/reviews/) – single player review ("Great for the Time", 2023) and player score (6.0/10 from 12 votes)
 [^ref-17]: [MyAbandonware](https://www.myabandonware.com/game/the-rise-rule-of-ancient-empires-dei) – user rating, release regions (France 2000)
 [^ref-18]: [Metacritic](https://www.metacritic.com/game/the-rise-and-rule-of-ancient-empires/) – user score, initial release date Feb 29, 1996
 [^ref-19]: [GameFAQs](https://gamefaqs.gamespot.com/pc/198983-the-rise-and-rule-of-ancient-empires) – box copy (six cultures, "leader of one of six ancient cultures", feature list, "one sitting"), user ratings, release date Feb 29, 1996

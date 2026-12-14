@@ -791,7 +791,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1994** — [[1994 - Alien Legacy|Alien Legacy]] — Last Updated: 2026-11-20
 - **1995** — [[1995 - High Seas Trader|High Seas Trader]] — Last Updated: 2026-12-11
 - **1996** — [[1996 - Space Bucks|Space Bucks]] — Last Updated: 2026-11-01
-- **1996** — [[1996 - The Rise & Rule of Ancient Empires|The Rise & Rule of Ancient Empires]] — Last Updated: 2026-11-19
+- **1996** — [[1996 - The Rise & Rule of Ancient Empires|The Rise & Rule of Ancient Empires]] — Last Updated: 2026-12-14
 - **1997** — [[1997 - Birthright - The Gorgon's Alliance|Birthright: The Gorgon's Alliance]] — Last Updated: 2026-12-12
 
 ## SWAT
