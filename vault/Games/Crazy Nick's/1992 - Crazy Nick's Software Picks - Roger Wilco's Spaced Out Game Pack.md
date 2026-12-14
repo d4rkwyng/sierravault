@@ -10,7 +10,7 @@ series: Crazy Nick's Software Picks, Space Quest
 engine: SCI1.1
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-14'
 description: 'Crazy Nick''s Software Picks: Roger Wilco''s Spaced Out Game Pack is
   a budget-priced mini-game compilation released by Sierra On-Line in 1992 as part
   of the Crazy Nick''s Software Picks series, collecting three arcade mini-games from
@@ -19,7 +19,7 @@ tags: [1990s, crazy-nick-s-software-picks-space-quest, sci, sierra]
 ---
 # Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -66,7 +66,7 @@ The compilation offers three standalone mini-games without interconnected progre
 
 In Ms. Astro Chicken, the player has to manage a limited egg supply and refill it with corn while using the eggs against ground enemies[^ref-21]. Super Adventures in Gaming's guest reviewer found the chicken extremely slow: "I played this for ten minutes; that is how slow she moves"[^ref-8].
 
-In Monolith Burger, the same reviewer noted the condiment sequence is shown once and "you don't get told it again in game." He found it "isn't particularly difficult to make a burger" and that "it doesn't seem like the belt gets any faster when you make them"[^ref-8].
+In Monolith Burger, the same reviewer noted the condiment sequence is shown once and "you don't get told it again in game." The reviewer found it "isn't particularly difficult to make a burger" and that "it doesn't seem like the belt gets any faster when you make them"[^ref-8].
 
 In Sand Skimmer, the player positions the skimmer by mouse or with the left and right arrow keys, and pressing the same key again stops the drift[^ref-21].
 
@@ -74,7 +74,7 @@ In Sand Skimmer, the player positions the skimmer by mouse or with the left and 
 
 ### Contemporary Reviews
 
-No full or scored review of this pack from 1992 has been found, but the press did cover it in short notices, one of which passed a one-line verdict.
+Contemporary press coverage of the pack came in short notices, one of which passed a one-line verdict.
 
 | Source | Date | Type | Notes |
 |--------|------|------|-------|
@@ -93,7 +93,7 @@ Sierra had announced the line in InterAction, Summer 1992 (News Notes, pages 14â
 
 ### Modern Assessment
 
-The only full review found is a 2011 retrospective, a guest post by mecha-neko on the Super Adventures in Gaming blog, and it was strongly negative[^ref-8]. It concluded: "If the games responded to your controls in a timely manner, they might have been entertaining for a minute or two. As they stand, they're a horrible, horrible mess and a complete waste of time"[^ref-8].
+A 2011 retrospective, a guest post by mecha-neko on the Super Adventures in Gaming blog, was strongly negative[^ref-8]. It concluded: "If the games responded to your controls in a timely manner, they might have been entertaining for a minute or two. As they stand, they're a horrible, horrible mess and a complete waste of time"[^ref-8].
 
 User comments on MyAbandonware are more fond. One commenter called it "An absolute must have for Space Quest fans," and another remembered playing it at a parent's office[^ref-4]. The page shows a 5/5 rating from 4 votes[^ref-4].
 
@@ -125,7 +125,7 @@ The pack was developed by Sierra On-Line and directed by Bill Davis[^ref-2][^ref
 
 The pack runs on Sierra's SCI1.1 interpreter[^ref-6]. InterAction said all five Crazy Nick's collections "feature VGA graphics and major sound card support"[^ref-18].
 
-ScummVM's SCI engine has a detection entry for the pack (game ID `cnick-sq`)[^ref-17]. MyAbandonware lists the game as supported in DOSBox 0.58[^ref-4].
+ScummVM's SCI engine has a detection entry for the pack (game ID `cnick-sq`)[^ref-17].
 
 ### Technical Specifications
 
@@ -161,7 +161,7 @@ No version number has been documented. MyAbandonware lists the year as 1993[^ref
 
 ### Technical Issues
 
-The 2011 Super Adventures in Gaming reviewer complained about very slow character movement and poor response to controls. He wrote that the main difficulty in Monolith Burger was "trying to get a shitty old serial ball mouse to do what you tell it to"[^ref-8].
+The 2011 Super Adventures in Gaming reviewer complained about very slow character movement and poor response to controls. The reviewer wrote that the main difficulty in Monolith Burger was "trying to get a shitty old serial ball mouse to do what you tell it to"[^ref-8].
 
 ### Easter Eggs and Trivia
 

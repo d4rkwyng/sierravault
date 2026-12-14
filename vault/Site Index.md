@@ -269,7 +269,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino|Crazy Nick's Software Picks: Leisure Suit Larry's Casino]] — Last Updated: 2026-12-13
 - **1992** — [[1992 - Crazy Nick's Software Picks - Parlor Games with Laura Bow|Crazy Nick's Software Picks: Parlor Games with Laura Bow]] — Last Updated: 2026-12-13
 - **1992** — [[1992 - Crazy Nick's Software Picks - Robin Hood's Games of Skill and Chance|Crazy Nick's Software Picks: Robin Hood's Games of Skill and Chance]] — Last Updated: 2026-11-15
-- **1992** — [[1992 - Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack|Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack]] — Last Updated: 2026-11-12
+- **1992** — [[1992 - Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack|Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack]] — Last Updated: 2026-12-14
 
 ## Discovery
 
