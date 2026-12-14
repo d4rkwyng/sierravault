@@ -10,14 +10,14 @@ series: Half-Life
 engine: Source
 protagonist: Gordon Freeman
 sierra_lineage: Sierra Published
-last_updated: '2026-11-13'
+last_updated: '2026-12-14'
 composer: [Kelly Bailey]
 description: "Half-Life 2 is a first-person shooter developed and published by Valve Corporation, released on November 16, 2004 for Windows PC, in which physicist Gordon Freeman fights the Combine occupation of Earth."
 tags: [2000s, half-life, shooter, sierra]
 ---
 # Half-Life 2
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -25,12 +25,13 @@ Half-Life 2 is a first-person shooter developed and published by Valve Corporati
 
 Development of Half-Life 2 took five years and cost an estimated $40 million[^ref-3]. The project faced numerous challenges including a devastating source code leak in October 2003, legal battles with publisher Vivendi Universal Games, and a missed release date that caused significant embarrassment for Valve[^ref-3]. Despite these setbacks, the game launched to universal critical acclaim and commercial success, selling 12 million copies by 2011[^ref-3].
 
-Half-Life 2's release marked a pivotal moment in PC gaming history as it was the first major title to require Valve's Steam digital distribution platform, fundamentally transforming how games would be sold and delivered in the years to come[^ref-6]. At retail, the PC version was distributed by Vivendi Universal Games through its Sierra Entertainment subsidiary[^ref-3]—GameSpot described Sierra at launch as "the Vivendi Universal subsidiary that is publishing the Half-Life 2 game"[^ref-29]—until a 2005 settlement under which Vivendi stopped distributing retail packaged Valve games by August 31, 2005[^ref-3]. The game's innovative approach to physics-based gameplay, environmental storytelling, and facial animation technology set new standards for the first-person shooter genre and influenced countless games that followed[^ref-7].
+Half-Life 2's release marked a pivotal moment in PC gaming history as it was the first major title to require Valve's Steam digital distribution platform, fundamentally transforming how games would be sold and delivered in the years to come[^ref-6]. At retail, the PC version was distributed by Vivendi Universal Games through its Sierra Entertainment subsidiary[^ref-3][^ref-58]—GameSpot described Sierra at launch as "the Vivendi Universal subsidiary that is publishing the Half-Life 2 game"[^ref-29]—until a 2005 settlement under which Vivendi stopped distributing retail packaged Valve games by August 31, 2005[^ref-3]. The game's innovative approach to physics-based gameplay, environmental storytelling, and facial animation technology set new standards for the first-person shooter genre and influenced countless games that followed[^ref-7].
 
 > [!info]- Game Info
 > **Developer:** Valve Corporation[^ref-1]
 > **Designer:** David Speyrer (director), Marc Laidlaw (writer)[^ref-8]
-> **Publisher:** Valve Corporation (Steam)[^ref-1]; Sierra Entertainment / Vivendi Universal Games (PC retail, 2004–2005)[^ref-3][^ref-29]; Electronic Arts (Xbox)[^ref-30]
+> **Publisher:** Valve Corporation (Steam)[^ref-1]; Sierra Entertainment / Vivendi Universal Games (PC retail, 2004–2005)[^ref-3][^ref-29][^ref-58]; Electronic Arts (Xbox)[^ref-30]
+> **Composer:** Kelly Bailey[^ref-3]
 > **Engine:** Source (with Havok physics)[^ref-3]
 > **Platforms:** Windows, Xbox, Xbox 360, PlayStation 3, Mac OS X, Linux, Nvidia Shield[^ref-3]
 > **Release Year:** 2004
@@ -58,7 +59,7 @@ The controls utilize standard first-person shooter conventions with movement, ju
 
 ### Structure and Progression
 
-Half-Life 2's campaign spans approximately 12-20 hours depending on playstyle[^ref-12][^ref-14] and features distinct chapters that vary dramatically in setting and gameplay focus[^ref-11]:
+Half-Life 2's campaign spans roughly 12 hours[^ref-12] and features distinct chapters that vary dramatically in setting and gameplay focus[^ref-11]:
 
 - **Point Insertion:** Gordon's arrival in City 17 and initial escape from Combine forces
 - **A Red Letter Day:** Reunion with allies at Kleiner's Lab and teleportation accident
@@ -79,7 +80,7 @@ Half-Life 2's campaign spans approximately 12-20 hours depending on playstyle[^r
 
 The physics engine serves as the foundation for Half-Life 2's puzzle design, with players manipulating objects to create bridges, counterweights, and barriers[^ref-15]. The Gravity Gun—described by Eurogamer as "the greatest weapon or tool in any FPS ever"—allows players to pick up and launch objects, turning environmental debris into both puzzle solutions and deadly projectiles[^ref-7].
 
-Ars Technica's reviewer summed up Valve's approach as "Show, don't tell": players learn what they need by seeing and hearing the world around them[^ref-5]. The game features varied gameplay types integrated seamlessly including first-person shooting, tactical combat, survival horror in Ravenholm, vehicle sections with the airboat and scout car, and platform-style environmental navigation[^ref-16]. Pheropods (bugbait), introduced at the end of the Sandtraps chapter, let players summon Antlions and direct them to attack targets such as Combine soldiers[^ref-53].
+Ars Technica's reviewer summed up Valve's approach as "Show, don't tell": players learn what they need by seeing and hearing the world around them[^ref-5]. GamesRadar's review stressed the game's varied gameplay for a first-person shooter[^ref-16]. Beyond shooting and physics-based puzzles[^ref-3], the campaign passes through the zombie-infested town of Ravenholm and adds sections in which the player controls an airboat and a dune buggy[^ref-3]. Pheropods (bugbait), introduced at the end of the Sandtraps chapter, let players summon Antlions and direct them to attack targets such as Combine soldiers[^ref-53].
 
 ## Reception
 
@@ -101,7 +102,7 @@ Half-Life 2's reputation has only grown over the two decades since its release. 
 - **Metacritic:** 96/100 (based on 81 reviews)[^ref-17]
 - **IMDb:** 9.4/10[^ref-8]
 
-The game won over 39 Game of the Year awards from various publications[^ref-3] and continues to be cited as one of the most influential first-person shooters ever created. Modern retrospectives acknowledge both its achievements and its age, with Eurogamer noting "the 'classic' moniker almost instantly embalms them, gradually fossilising to a few forever-parroted talking points while the living entity is obscured."[^ref-7]
+The game won 39 Game of the Year awards[^ref-3] and continues to be cited as one of the most influential first-person shooters ever created. Modern retrospectives acknowledge both its achievements and its age, with Eurogamer noting "the 'classic' moniker almost instantly embalms them, gradually fossilising to a few forever-parroted talking points while the living entity is obscured."[^ref-7]
 
 ## Development
 
@@ -127,8 +128,8 @@ Valve had already lived by Newell's maxim from the original Half-Life's own dela
 - **Level Designers (one cabal):** John Guthrie, Steve Bond, Dario Casali, Tom Leonard[^ref-4]
 - **Senior Software Engineer:** Jay Stelly[^ref-15]
 - **Art Director:** Viktor Antonov[^ref-4]
-- **Composer:** Kelly Bailey
-- **Voice Production:** Pure Audio
+- **Composer:** Kelly Bailey[^ref-3][^ref-50]
+- **Voice Production:** Pure Audio[^ref-36]
 
 ### Technical Achievements
 
@@ -152,7 +153,7 @@ Writer Marc Laidlaw and the narrative team pioneered environmental storytelling 
 - **RAM:** 512 MB
 - **Graphics:** DirectX 9 compatible
 
-**Current Steam listing (November 11, 2026):** Windows and Linux, $9.99 USD. Minimum requirements: Windows 7, Vista or XP; 1.7 GHz processor; 512 MB RAM; DirectX 8.1-level graphics card with SSE support; 6,500 MB disk space[^ref-57]
+**Steam listing:** Windows and Linux, $9.99 USD. Minimum requirements: Windows 7, Vista or XP; 1.7 GHz processor; 512 MB RAM; DirectX 8.1-level graphics card with SSE support; 6,500 MB disk space[^ref-57]
 
 **CD-ROM Version:**[^ref-24]
 - **Media:** 6 CDs
@@ -166,9 +167,9 @@ Writer Marc Laidlaw and the narrative team pioneered environmental storytelling 
 
 The most devastating setback occurred on October 2, 2003, when German hacker Axel Gembe successfully infiltrated Valve's network and downloaded the game's source code[^ref-25]. The leak was publicly confirmed when Gabe Newell acknowledged: "Yes, the source code that has been posted is the HL-2 source code."[^ref-25]
 
-The leaked code reportedly represented "about a third of the total game" and included anti-piracy and network security systems[^ref-26]. When Gembe was arrested, he was told he was charged with causing "damages in excess of $250 million"[^ref-25]. Gembe later wrote to Newell: "I am so very sorry for what I did to you. You are my favourite developer, and I will always buy your games."[^ref-25]
+The leaked code reportedly represented "about a third of the total game" and included anti-piracy and network security systems[^ref-26]. When Gembe was arrested, he was told he was charged with causing "damages in excess of $250 million"[^ref-25]. In an interview, Gembe said that if he had the chance to speak to Newell he would say: "I am so very sorry for what I did to you. You are my favourite developer, and I will always buy your games."[^ref-25]
 
-Newell described the aftermath: "We were paralyzed. We knew we weren't going to make the date we promised, and that was going to be a huge fiasco and really embarrassing. But we didn't have a new date to give people either."[^ref-3] Valve worked with the FBI to set up a sting operation; Gembe was eventually convicted in Germany and sentenced to two years probation[^ref-27][^ref-43].
+Newell described the aftermath: "We were paralyzed. We knew we weren't going to make the date we promised, and that was going to be a huge fiasco and really embarrassing. But we didn't have a new date to give people either."[^ref-3] Valve worked with the FBI to set up a sting operation; Gembe was eventually convicted in Germany and sentenced to two years probation[^ref-3][^ref-43].
 
 ### Legal Battles
 
@@ -184,8 +185,8 @@ Half-Life 2 underwent substantial revision during its long development, with ent
 
 - **The Borealis:** In an early concept, players would start by boarding the Borealis, an icebreaker bound for the city; it was cut during development[^ref-3]
 - **Jet Ski:** Originally planned vehicle replaced with the airboat[^ref-3]
-- **Darker Tone:** The game was "originally intended to be far darker with grittier artwork"
-- **Additional City 17 Levels:** Several urban chapters were cut
+- **Darker Tone:** The game was originally intended to be "a far darker game with far grittier artwork"[^ref-10]
+- **Additional City 17 Levels:** Several City 17 levels at the start of the game and complete chapters from the second half of the game were removed, and some were later re-introduced in the episodes[^ref-10]
 - **Cremator Enemy:** A cut enemy whose helmet appears as an easter egg in Eli's Lab[^ref-31]
 - **Voice Recognition Gameplay:** An experimental feature that was abandoned[^ref-4]
 - **30-Minute Alyx E3 Demo:** An ambitious demonstration concept that was cut[^ref-4]
@@ -198,8 +199,11 @@ Marc Laidlaw's experimental surreal visual concepts were also abandoned, with La
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | November 16, 2004 | Windows | Initial release[^ref-1] |
-| Xbox | November 15, 2005 | Xbox | Console port[^ref-10] |
+| Half-Life 2: Deathmatch | 2004 | Windows | Standalone multiplayer deathmatch mode[^ref-3] |
+| Xbox (North America) | November 15, 2005 | Xbox | Console port[^ref-10] |
+| Xbox (Europe) | November 18, 2005 | Xbox | Console port[^ref-3] |
 | 64-bit | December 22, 2005 | Windows | AMD64 processor support[^ref-10] |
+| Lost Coast | 2005 | Windows | Free extra level for owners of the game, showcasing high-dynamic-range rendering[^ref-3] |
 | The Orange Box | October 10, 2007 | Windows, Xbox 360 | Compilation release[^ref-34] |
 | PS3 | December 11, 2007 | PlayStation 3 | Console port via The Orange Box[^ref-34] |
 | Mac OS X | May 26, 2010 | Mac | Steam release[^ref-3] |
@@ -214,7 +218,7 @@ The 64-bit version released in December 2005 caused problems for some users, inc
 
 Early Steam authentication requirements frustrated many players at launch, with Chris Deeming, lead editor of fan site HalfLife2.net, noting: "There are still a lot of people who are 'anti-Steam,' but now it is completely mandatory to play all of Valve's back catalog." He added, "People have learned to live with it, and most actually quite like it now."[^ref-29]
 
-Physics objects exhibit a tendency to "do crazy vibrating dance when carried too close to things"[^ref-7]. The 20th Anniversary Update addressed numerous longstanding issues including "pops, holes in the world, fading-out and disappearing objects, missing grass sprites and blacked-out models"[^ref-32].
+Eurogamer's retrospective faulted the Havok physics implementation for "the crazy vibrating dance any object does as you carry it too close to things"[^ref-7]. The 20th Anniversary Update addressed numerous longstanding issues including "pops, holes in the world, fading-out and disappearing objects, missing grass sprites and blacked-out models"[^ref-32].
 
 ### Easter Eggs and Trivia
 
@@ -297,10 +301,10 @@ Half-Life 2 earned 39 Game of the Year awards[^ref-3]; IMDb's awards listing rec
 - Best Game of the Decade (2012)
 
 **Other Recognition:**
-- Game of the Year – IGN
-- Best Shooter – GameSpot
-- Game of the Decade – IGN
-- Readers' Game of the Decade – The Guardian
+- Game of the Year – IGN[^ref-1]
+- Best Shooter – GameSpot[^ref-1]
+- Game of the Decade – IGN[^ref-1]
+- Readers' Game of the Decade – The Guardian[^ref-1]
 - VES Award for Outstanding Visuals in a Video Game (2005)[^ref-54]
 
 ### The Orange Box
@@ -321,7 +325,7 @@ The anniversary celebration drove the game to a record 64,085 concurrent players
 
 The Source engine's modding tools spawned an extensive community of fan creations:
 
-- **Garry's Mod:** A physics sandbox that became commercially successful
+- **Garry's Mod:** A sandbox mode that lets players experiment with the game's physics system[^ref-3]
 - **Black Mesa:** A complete fan remake of the original Half-Life in the Source engine, described as "what we had all hoped Half-Life: Source would have been"[^ref-45]
 - **Minerva: Metastasis:** Called "the best Half-Life game Valve never made" by Polygon, this mod by Adam Foster told an original story in the Half-Life 2 universe[^ref-46]. Foster was later hired by Valve.
 - **Missing Information:** A mod recreating cut content from the leaked beta, with the team noting it was created "for our own admiration and interest in the old content"[^ref-51]
@@ -329,13 +333,13 @@ The Source engine's modding tools spawned an extensive community of fan creation
 
 ### Related Publications
 
-- **Half-Life 2: Prima Official Game Guide:** Written by David Hodgson, 320 pages, covering Half-Life 2 and Counter-Strike: Source[^ref-19]
+- **Half-Life 2: Prima Official Game Guide:** Written by David Hodgson, 320 pages[^ref-19]
 - **Half-Life 2: Raising the Bar:** A comprehensive art book and development retrospective, described as "long-out-of-print account of the game's making"[^ref-7]
 - **Source SDK Game Development Essentials:** Technical guide for mod creation using Half-Life 2's tools[^ref-48]
 
 ### Soundtrack
 
-The score was composed by Kelly Bailey and features 43 tracks[^ref-49], mixing atmospheric synthesizer pieces with energetic techno for battle sequences[^ref-50]. Track titles often reference scientific concepts like "CP Violation," "Brane Scan," and "Calabi-Yau Model"[^ref-49]. The soundtrack was included with the limited-edition "Gold" package and later released as free DLC for the Steam Music Player on September 24, 2014[^ref-50].
+The score was composed by Kelly Bailey and features 43 tracks[^ref-49], mixing atmospheric synthesizer pieces with energetic techno for battle sequences[^ref-50]. Track titles often reference scientific concepts like "CP Violation," "Brane Scan," and "Calabi-Yau Model"[^ref-49]. The soundtrack was included with the limited-edition "Gold" package and later re-released as free DLC for owners of the game in September 2014, to celebrate the release of Steam's Music Player[^ref-50].
 
 The Half-Life Wiki describes how the music is tied to gameplay: "In-game, energetic techno tracks tend to back significant battles, atmospheric synthesizer pieces enhance key plot and exploration moments"[^ref-50]. Some tracks are remixes or renamed versions from the original Half-Life soundtrack[^ref-50].
 
@@ -347,12 +351,12 @@ The game's physics implementation proved equally influential. Stelly's GDC talk 
 
 Perhaps most significantly, Half-Life 2's role in launching Steam fundamentally changed game distribution. What began as a controversial authentication requirement became the dominant platform for PC gaming. While the legal battles with Vivendi were still under way, Game Developer wrote that the dispute "is likely to have profound implications on future developer/publisher relations throughout the industry."[^ref-28]
 
-The game's unresolved narrative has become part of gaming culture. Half-Life 3 remains one of the most requested sequels in history. Yet Half-Life 2's achievements stand complete: a technical marvel, a storytelling breakthrough, and a business model revolution that shaped the modern gaming landscape.
+The game's unresolved narrative has become part of gaming culture. After canceling Episode Three and several further Half-Life projects, Valve released the prequel Half-Life: Alyx in 2020[^ref-3]. Yet Half-Life 2's achievements stand complete: a technical marvel, a storytelling breakthrough, and a business model revolution that shaped the modern gaming landscape.
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- [Steam](https://store.steampowered.com/app/220/HalfLife_2/) - Official digital distribution; $9.99 USD, Windows and Linux (as of November 11, 2026)[^ref-57]
+- [Steam](https://store.steampowered.com/app/220/HalfLife_2/) - Official digital distribution; $9.99 USD, Windows and Linux[^ref-57]
 
 **Community Resources**
 - [Combine OverWiki](https://combineoverwiki.net/) - Comprehensive fan wiki
@@ -389,7 +393,7 @@ The game's unresolved narrative has become part of gaming culture. Half-Life 3 r
 [^ref-15]: [Game Developer – Physical Gameplay in Half-Life 2](https://www.gamedeveloper.com/design/post-gdc-physical-gameplay-in-i-half-life-2-i-) – physics design, GDC presentation, Jay Stelly quotes
 [^ref-16]: [GamesRadar – Half-Life 2 Review](http://www.gamesradar.com/half-life-2-review/) – varied gameplay types
 [^ref-17]: [Metacritic – Half-Life 2 (PC)](https://www.metacritic.com/game/half-life-2/) – Metascore 96 based on 81 critic reviews; netjak "Daikatana" teammate-AI quote
-[^ref-19]: [Amazon – Half-Life 2 Prima Official Game Guide](https://www.amazon.com/Half-Life-Prima-Official-Game-Guide/dp/0761543627) – guide details (author, page count, coverage)
+[^ref-19]: [Amazon – Half-Life 2 Prima Official Game Guide](https://www.amazon.com/Half-Life-Prima-Official-Game-Guide/dp/0761543627) – guide details (author, page count)
 [^ref-20]: [The Digital Antiquarian – Half-Life](https://www.filfre.net/2024/12/half-life/) – Valve founding, early hiring, "Late is just for a little while", Steve Theodore epigraph
 [^ref-21]: [GamesRadar – Making of Half-Life 2](https://www.gamesradar.com/making-of-half-life-2/) – cabal design process
 [^ref-22]: [Advances in Real-Time Rendering – Source Engine](https://advances.realtimerendering.com/s2006/Mitchell-ShadingInValvesSourceEngine.pdf) – technical shading presentation
@@ -397,7 +401,6 @@ The game's unresolved narrative has become part of gaming culture. Half-Life 3 r
 [^ref-24]: [IGN – Half-Life 2 Packages Revealed](https://www.ign.com/articles/2004/09/29/half-life-2-packages-revealed) – retail editions, media formats
 [^ref-25]: [Ars Technica – The Boy Who Stole Half-Life 2](https://arstechnica.com/gaming/2016/06/what-drove-one-half-life-2-super-fan-to-hack-into-valves-servers/) – Gembe interview, leak details
 [^ref-26]: [GamesIndustry.biz – Half-Life 2 Delayed](https://www.gamesindustry.biz/half-life-2-delayed-to-2004-following-valve-leak) – leak scope, delay announcement
-[^ref-27]: [GameFAQs – Half-Life 2 Background](https://gamefaqs.gamespot.com/pc/914642-half-life-2/faqs) – Gembe conviction details
 [^ref-28]: [Game Developer – Valve Vivendi Legal Dispute](https://www.gamedeveloper.com/game-platforms/valve-vivendi-legal-dispute-revealed) – legal claims, contract disputes
 [^ref-29]: [GameSpot – Game Industry's Steam-Powered War](https://www.gamespot.com/articles/game-industrys-steam-powered-war/1100-6112757/) – Steam launch controversy, Sierra lawsuit
 [^ref-30]: [GamesIndustry.biz – EA to Publish Half-Life 2](https://www.gamesindustry.biz/articles/ea-to-publish-half-life-2-xbox-distribute-valve-pc-titles) – settlement announcement
@@ -426,4 +429,5 @@ The game's unresolved narrative has become part of gaming culture. Half-Life 3 r
 [^ref-54]: [Wikipedia – 3rd Visual Effects Society Awards](https://en.wikipedia.org/wiki/3rd_Visual_Effects_Society_Awards) – Outstanding Visuals in a Video Game: Half-Life 2 (winner)
 [^ref-55]: [CourtListener – Valve Corp. v. Sierra Entertainment, 431 F. Supp. 2d 1091 (W.D. Wash. Dec. 14, 2004)](https://www.courtlistener.com/opinion/2335905/valve-corp-v-sierra-entertainment-inc/) – cyber-café rights; "Retail Packaged Product" in the "Retail Channel"; reasons for the November 22, 2004 order
 [^ref-56]: [CourtListener – Valve Corporation v. Sierra Entertainment, 2:02-cv-01683 docket](https://www.courtlistener.com/docket/4409951/valve-corporation-v-sierra-entertainment/?page=3) – entry 226, November 22, 2004 order; entry 258, April 12, 2005 dismissal with prejudice
-[^ref-57]: [Steam Store API – Half-Life 2 (app 220)](https://store.steampowered.com/api/appdetails?appids=220&cc=us) – platforms (Windows, Linux), $9.99 USD price, current minimum requirements; read November 11, 2026
+[^ref-57]: [Steam – Half-Life 2 (app 220)](https://store.steampowered.com/app/220/HalfLife_2/) – release date, developer and publisher, platforms (Windows, Linux), $9.99 USD price, minimum system requirements
+[^ref-58]: [MobyGames – Half-Life 2 releases](https://www.mobygames.com/game/15564/half-life-2/releases/) – Windows release of November 16, 2004, published by Sierra Entertainment, Inc.
