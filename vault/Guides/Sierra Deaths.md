@@ -1,7 +1,7 @@
 ---
 title: "Sierra Deaths"
 type: guide
-last_updated: "2026-11-11"
+last_updated: "2026-12-14"
 ---
 # The Art of Dying: A Celebration of Sierra's Creative Deaths
 
@@ -28,7 +28,7 @@ The Space Quest series perfected the art of the humorous death, with Roger Wilco
 - [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]] was ranked **#2** on Computer Gaming World's 1996 list "The Best Ways To Die in A PC Game": "After your death, you see your various body parts moving down a conveyor belt to be sold at the local butcher shop."[^ref-7]
 - [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I VGA]] introduced an "instant replay death" scene where the Two Guys from Andromeda pop up to replay Roger's particularly stupid moment[^ref-6]
 - [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV]] included a death that parodies the "This is your brain on drugs" PSA when Roger visits the surface of Ortega[^ref-8]
-- [[1993 - Space Quest V - The Next Mutation|Space Quest V]] featured a hidden "death message viewer" accessible via an invisible button below "Space" on the death screen title bar—a feature of version 0.028 only, reputed to crash the game often[^ref-9]
+- [[1993 - Space Quest V - The Next Mutation|Space Quest V]] featured a hidden "death message viewer" accessible via an invisible button below "Space" on the death screen title bar—a feature of version 0.028, reputed to crash the game often[^ref-9]
 - [[2011 - Space Quest - Vohaul Strikes Back|Vohaul Strikes Back]] (fan game) contained 60-70 unique ways for Roger to die[^ref-46]
 
 **Cross-Game References:**
@@ -149,8 +149,8 @@ In an age of infinite retries and gentle tutorials, there's something to be said
 
 [^ref-1]: [Virtual Broomcloset – Two Guys from Andromeda Interview](https://wiw.org/~jess/2guysint.html) – Scott Murphy: "What if this guy was just your average Joe"
 [^ref-5]: [Guys from Andromeda – Space Quest IV](http://guysfromandromeda.com/space-quest-iv-roger-wilco-time-rippers/) – Gary Owens biography: 30,000+ voice jobs, Roger Ramjet, Space Ghost
-[^ref-6]: [Hardcore Gaming 101 – Space Quest (Wayback, July 2026)](https://web.archive.org/web/20260702000638/https://www.hardcoregaming101.net/space-quest-i/) – Analysis of humorous death design philosophy
-[^ref-7]: [Computer Gaming World – November 1996 (Issue 148)](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Best Ways To Die in A PC Game" (p. 107: SQ3 #2, Gabriel Knight #7, Mission Force: Cyberstorm #12) and "The Funniest Games Of All Time" (p. 113: SQ4 #1), titles as printed on the issue's contents page
+[^ref-6]: [Hardcore Gaming 101 – Space Quest](https://web.archive.org/web/20260702000638/https://www.hardcoregaming101.net/space-quest-i/) – Analysis of humorous death design philosophy
+[^ref-7]: [Computer Gaming World – November 1996 (Issue 148)](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Best Ways To Die in A PC Game" (p. 107: SQ3 #2, Gabriel Knight #7, Mission Force: Cyberstorm #12) and "The Funniest Games Of All Time" (p. 113: SQ4 #1)
 [^ref-8]: [SpaceQuest.net – SQ4 Spoofs and References](https://spacequest.net/sq4/spoofref/) – Ortega death scene parodies "This is your brain on drugs" PSA
 [^ref-9]: [SpaceQuest.net – SQ5 Cheats & Debug](https://spacequest.net/sq5/cheatdebug/) – Hidden death message viewer in version 0.028, reputed to crash often
 [^ref-10]: [SpaceQuest.net – SQ5 Spoofs and References](https://spacequest.net/sq5/spoofref/) – Goliath elevator-shaft death message refers to Mixed Up Mother Goose
@@ -158,23 +158,23 @@ In an age of infinite retries and gentle tutorials, there's something to be said
 [^ref-12]: [PC Gamer – Great moments in PC gaming: Dying in Sierra adventure games (Richard Cobbett, 2019)](https://www.pcgamer.com/au/great-moments-in-pc-gaming-dying-in-sierra-adventure-games) – Larry taken to "the Sierra factory, where heroes are made"
 [^ref-13]: [Wikipedia – Quest for Glory: Shadows of Darkness](https://en.wikipedia.org/wiki/Quest_for_Glory%3A_Shadows_of_Darkness) – Boris Karloff and Peter Lorre parodies; Rhys-Davies' part took more than three weeks to record (per InterAction)
 [^ref-14]: [Choicest Games – The Colonel's Bequest Review (2020)](https://www.choicestgames.com/2020/06/the-colonels-bequest-review.html) – "there aren't actually many ways you can die"; Psycho shower tribute; bannister fall
-[^ref-17]: [NeoGAF – Gary Owens Obituary Thread (Wayback, 17 Feb 2015)](https://web.archive.org/web/20150217013051/http://www.neogaf.com:80/forum/showthread.php?t=991874) – memorial tribute to Gary Owens, posted for the Two Guys and signed "-Mark" ("Scott and I are both very saddened...")
+[^ref-17]: [NeoGAF – Gary Owens Obituary Thread](https://web.archive.org/web/20150217013051/http://www.neogaf.com:80/forum/showthread.php?t=991874) – memorial tribute to Gary Owens, posted for the Two Guys and signed "-Mark" ("Scott and I are both very saddened...")
 [^ref-20]: [Eurogamer – Retrospective: Space Quest IV, page 2 (John Walker)](https://www.eurogamer.net/retrospective-space-quest-iv?page=2) – "LucasArts used to take a dig at Sierra in every one of its game manuals"
-[^ref-21]: [GameCenter – Game Spin: R.I.P. Leisure Suit Larry (Mark Asher, March 10, 1999; Wayback)](https://web.archive.org/web/20000817175057/http://www.gamecenter.com/News/Item/0,3,0-2559,00.html) – Lowe: "The adventure game business has died."
+[^ref-21]: [GameCenter – Game Spin: R.I.P. Leisure Suit Larry (Mark Asher, March 10, 1999)](https://web.archive.org/web/20000817175057/http://www.gamecenter.com/News/Item/0,3,0-2559,00.html) – Lowe: "The adventure game business has died."
 [^ref-22]: [Wikipedia – Space Quest](https://en.wikipedia.org/wiki/Space_Quest) – quotes Scott Murphy from Sierra's *The History of Space Quest* (1997): "everything was medieval"; "fun death"
 [^ref-23]: [GameFAQs – Leisure Suit Larry 2 Walkthrough by FastaKilla](https://gamefaqs.gamespot.com/pc/565081-leisure-suit-larry-goes-looking-for-love-in-several-wrong/faqs/8143) – "Like Al Lowe says in The Official Book of Leisure Suit Larry, 'Save early and often!'"
 [^ref-24]: [King's Quest Omnipedia – King's Quest IV](https://kingsquest.fandom.com/wiki/King%27s_Quest_IV:_The_Perils_of_Rosella) – "one of the first computer adventure games with a female protagonist"; Williams: "Having the women die bothered me more than I expected"
-[^ref-25]: [Hardcore Gaming 101 – King's Quest V (Wayback, February 2026)](https://web.archive.org/web/20260212093447/http://www.hardcoregaming101.net/kings-quest-v-absence-makes-the-heart-go-yonder/) – "filled to the brim with impossibly frustrating dead ends"
+[^ref-25]: [Hardcore Gaming 101 – King's Quest V](https://web.archive.org/web/20260212093447/http://www.hardcoregaming101.net/kings-quest-v-absence-makes-the-heart-go-yonder/) – "filled to the brim with impossibly frustrating dead ends"
 [^ref-26]: [Wikipedia – Quest for Glory](https://en.wikipedia.org/wiki/Quest_for_Glory) – lockpick nose joke in the first game and its VGA remake: "Success! You now have an open nose"; low skill kills the hero
-[^ref-27]: [The Cutting Room Floor – Space Quest II (Wayback, May 2024)](https://web.archive.org/web/20240523201206/https://tcrf.net/Space_Quest_II:_Vohaul%27s_Revenge) – unused Logic 100 death message
+[^ref-27]: [The Cutting Room Floor – Space Quest II](https://web.archive.org/web/20240523201206/https://tcrf.net/Space_Quest_II:_Vohaul%27s_Revenge) – unused Logic 100 death message
 [^ref-28]: [TV Tropes – Space Quest II](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SpaceQuestIIVohaulsRevenge) – floor waxer "pancake" death; restroom lighter explosion
 [^ref-30]: [Rock Paper Shotgun – Have You Played King's Quest III](https://www.rockpapershotgun.com/have-you-played-kings-quest-iii-to-heir-is-human) – Manannan's cat "purposefully tries to trip you up"
 [^ref-31]: [Just Games Retro – King's Quest III](https://www.justgamesretro.com/dos/kings-quest-iii-to-heir-is-human) – "disastrous results in store for anyone who mistypes a single step"
-[^ref-32]: [Adventure Gamers – King's Quest II review by Emily Morganti (Wayback, April 2024)](https://web.archive.org/web/20240424193214/https://adventuregamers.com/articles/view/17892) – "a personal message from Roberta and Ken ... that displays if you die"
+[^ref-32]: [Adventure Gamers – King's Quest II review by Emily Morganti](https://web.archive.org/web/20240424193214/https://adventuregamers.com/articles/view/17892) – "a personal message from Roberta and Ken ... that displays if you die"
 [^ref-33]: [King's Quest Omnipedia – KQ1SCI development](https://kingsquest.fandom.com/wiki/KQ1SCI_development) – Josh Mandel on the cut "Magic Mirror" line
 [^ref-34]: [PC Gamer – 30 years later, Sierra's Laura Bow mysteries are still a treasure](https://www.pcgamer.com/30-years-later-sierras-laura-bow-mysteries-are-still-a-treasure/) – Mandel: "The death scenes were Bruce's (slightly perverse) imagination at work"; Dermestid beetles
 [^ref-35]: [Wikipedia – Leisure Suit Larry Goes Looking for Love](https://en.wikipedia.org/wiki/Leisure_Suit_Larry_Goes_Looking_for_Love_(in_Several_Wrong_Places)) – game "actively punishes Larry for flirting with any woman he meets"
-[^ref-36]: [Last Day Deaf – Leisure Suit Larry 2 (Wayback, February 2025)](https://web.archive.org/web/20250217043849/https://lastdaydeaf.com/leisure-suit-larry-goes-looking-for-love-in-several-wrong-placesdev-sierra-on-line-ms-dos-1988/) – death compilation "roughly 40 minutes long"
+[^ref-36]: [Last Day Deaf – Leisure Suit Larry 2](https://web.archive.org/web/20250217043849/https://lastdaydeaf.com/leisure-suit-larry-goes-looking-for-love-in-several-wrong-placesdev-sierra-on-line-ms-dos-1988/) – death compilation "roughly 40 minutes long"
 [^ref-37]: [MobyGames – Leisure Suit Larry 5](https://www.mobygames.com/game/408/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-w/) – "it is impossible to 'die' in Larry 5"
 [^ref-38]: [MobyGames – Leisure Suit Larry 6](https://www.mobygames.com/game/407/leisure-suit-larry-6-shape-up-or-slip-out/) – "Larry can die, but the player is allowed to try again every time"
 [^ref-39]: [PC Gamer – Leisure Suit Larry: Love For Sail gave the classic version of Larry a decent send-off](https://www.pcgamer.com/reinstall-leisure-suit-larry-love-for-sail/) – "Larry can't die in this game"
@@ -182,11 +182,11 @@ In an age of infinite retries and gentle tutorials, there's something to be said
 [^ref-41]: [Balmoral Software – Rama review (10 November 1996)](http://www.balmoralsoftware.com/rama/rama.htm) – "an apology and warning from Clarke in a live-action video"
 [^ref-42]: [Giant Bomb – King's Quest (2015)](https://www.giantbomb.com/games/3030-47353/) – "The 'deaths' are always alluded to never have actually taken place by Graham's narration"
 [^ref-43]: [George Starostin – King's Quest VI review](https://onlysolitaire.substack.com/p/game-review-kings-quest-vi-heir-today) – Labyrinth "the mother of all dead ends in the game"
-[^ref-44]: [Hardcore Gaming 101 – King's Quest VII (Wayback, January 2026)](https://web.archive.org/web/20260121230032/http://www.hardcoregaming101.net/kings-quest-vii-the-princeless-bride/) – "entirely impossible to make the game unwinnable"
+[^ref-44]: [Hardcore Gaming 101 – King's Quest VII](https://web.archive.org/web/20260121230032/http://www.hardcoregaming101.net/kings-quest-vii-the-princeless-bride/) – "entirely impossible to make the game unwinnable"
 [^ref-45]: [Wikipedia – Mixed-Up Fairy Tales](https://en.wikipedia.org/wiki/Mixed-Up_Fairy_Tales) – player cannot "die" or reach a point where onward play is impossible
-[^ref-46]: [Space Quest: Vohaul Strikes Back – official FAQ (Wayback, January 2012)](https://web.archive.org/web/20120125100055/http://www.sqvsb.com/faq) – the team's own FAQ: "60-70 unique ways for Roger Wilco to die"
+[^ref-46]: [Space Quest: Vohaul Strikes Back – official FAQ](https://web.archive.org/web/20120125100055/http://www.sqvsb.com/faq) – the team's own FAQ: "60-70 unique ways for Roger Wilco to die"
 [^ref-47]: [Wikipedia – Gary Owens](https://en.wikipedia.org/wiki/Gary_Owens) – narrator of Space Quest IV CD-ROM and Space Quest 6; died February 12, 2015, aged 80
 [^ref-48]: [Wikipedia – Bill Ratner](https://en.wikipedia.org/wiki/Bill_Ratner) – video game credits: 1992 King's Quest VI, Narrator
 [^ref-49]: [TV Tropes – King's Quest I](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/KingsQuestIQuestForTheCrown) – random encounters: ogre, wolf, sorcerer, witch; the dwarf steals an item
-[^ref-50]: Home of the Underdogs review of Rise of the Dragon, reproduced on the MyAbandonware game page *(no link: the site offers a download and the game is sold commercially)* – "Even the death scenes are so well done that I remember trying different ways to die just to see them all … Review By HOTUD" (checked 2026-10-16)
+[^ref-50]: Home of the Underdogs review of Rise of the Dragon, reproduced on the MyAbandonware game page – "Even the death scenes are so well done that I remember trying different ways to die just to see them all … Review By HOTUD"
 [^ref-51]: [Wikipedia – Police Quest: In Pursuit of the Death Angel](https://en.wikipedia.org/wiki/Police_Quest:_In_Pursuit_of_the_Death_Angel) – "the most realistic of those developed by Sierra in the late 1980s"; gun-locker failure leads to Sonny being shot, "resulting in a game over"
