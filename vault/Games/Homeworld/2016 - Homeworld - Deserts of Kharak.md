@@ -10,7 +10,7 @@ series: Homeworld
 engine: Unity 5
 protagonist: Rachel S'jet
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-11'
+last_updated: '2026-12-14'
 description: 'Homeworld: Deserts of Kharak is a 2016 real-time strategy prequel to
   the classic Homeworld series, set on the desert planet Kharak over a century before
   the original game.'
@@ -18,7 +18,7 @@ tags: [2010s, homeworld, sierra, strategy]
 ---
 # Homeworld: Deserts of Kharak
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -56,7 +56,7 @@ Rachel S'jet is the ancestor of Karan S'jet of the original Homeworld[^ref-28].
 ## Gameplay
 
 ### Interface and Controls
-Players view the battlefield from high in the sky, commanding groups of ground units and aircraft in real-time strategic combat[^ref-15]. The game utilizes a traditional RTS interface where players order units to attack enemies with guns, lasers, and missiles[^ref-15]. A significant addition in patch 1.3.0 was the implementation of Tactical Pause, allowing players to pause the action during campaign and skirmish modes to issue orders—a feature that had become "quite polarizing in the world of RTS games"[^ref-16].
+Players view the battlefield from high in the sky, commanding groups of ground units and ships in real-time strategic combat[^ref-15]. The game utilizes a traditional RTS interface where players order units to attack enemies with guns, lasers, and missiles[^ref-15]. A significant addition in patch 1.3.0 was the implementation of Tactical Pause, allowing players to pause the action during campaign and skirmish modes to issue orders—a feature that had become "quite polarizing in the world of RTS games"[^ref-16].
 
 Unit selection and tactical commands follow established RTS conventions, with players able to group units and issue complex movement and attack orders across the desert terrain[^ref-17]. Players control fleets ranging from light attack vehicles to heavyweight cruisers[^ref-8]. The game manages to feel authentically Homeworld: "It moves like Homeworld, it sounds like Homeworld, and—even when you swap stars for sand—it looks like Homeworld"[^ref-26].
 
@@ -68,7 +68,7 @@ The base game features two factions, the Coalition of the Northern Kiithid and K
 ### Puzzles and Mechanics
 Resource management forms the core of the strategic experience, with players needing to carefully balance unit production, research, and tactical positioning[^ref-19]. The desert environment introduces unique tactical considerations, with terrain factored into combat: "Taking the high ground bolsters your sight lines and allows you to do more damage"[^ref-26]. GameSpot wrote that "Kharak chisels the genre down to its bare essentials and iterates upon them with tenacious precision"[^ref-5].
 
-Combat mixes ground units and aircraft[^ref-15]; patch 1.3.0 changed AI air sorties so that they "no longer prioritize targeting Salvagers, Carriers and Support units over combat units"[^ref-16]. The faction designs showcase an "industrial punk aesthetic at its best," with each side offering distinct tactical advantages and unit compositions[^ref-20].
+Combat mixes ground units and ships[^ref-15]; patch 1.3.0 changed AI air sorties so that they "no longer prioritize targeting Salvagers, Carriers and Support units over combat units"[^ref-16]. The faction designs showcase an "industrial punk aesthetic at its best," with each side offering distinct tactical advantages and unit compositions[^ref-20].
 
 ## Reception
 
@@ -118,7 +118,7 @@ Pre-ordering the game on Steam came with a free copy of Homeworld Remastered Col
 ### Technical Achievements
 Homeworld: Deserts of Kharak was built using the Unity 5 engine[^ref-9][^ref-52], representing a modern technical foundation for the classic gameplay mechanics. As Yossarian King of Blackbird Interactive noted, "We're happy to be Made With Unity"[^ref-52]. The game requires a minimum of 3 GB RAM and 8 GB storage space, with recommended specifications including 8 GB RAM and 12 GB storage[^ref-9]. The technical implementation supports both 32-bit and 64-bit Windows executables and uses Direct3D 9.0c and Direct3D 11[^ref-9]. The game supports seven languages including English, German, Spanish, French, Italian, Polish, and Russian[^ref-57].
 
-The audio design features Paul Ruskay's musical composition, maintaining the series' signature atmospheric soundtrack[^ref-31]. The credits list string recording by the Prague Radio Orchestra at Smecky Studio Prague, and Indian musicians on instruments such as sarod, sitar and tabla recorded at Village Studios in Delhi, India[^ref-63]. The complete soundtrack, released on Apple Music on August 23, 2023, spans 3 hours and 8 minutes across 117 tracks[^ref-32], including 15 bonus tracks; Bandcamp sells it as MP3 or FLAC downloads at 16-bit/44.1kHz[^ref-31]. Rachel S'jet herself delivers the campaign's opening narration[^ref-36]. Speedrun.com lists 10 runs of the game as of October 2026[^ref-59].
+The audio design features Paul Ruskay's musical composition, maintaining the series' signature atmospheric soundtrack[^ref-31]. The credits list string recording by the Prague Radio Orchestra at Smecky Studio Prague, and Indian musicians on instruments such as sarod, sitar and tabla recorded at Village Studios in Delhi, India[^ref-63]. The complete soundtrack, released on Apple Music on August 23, 2023, spans 3 hours and 8 minutes across 117 tracks[^ref-32], including 15 bonus tracks; Bandcamp sells it as MP3 or FLAC downloads at 16-bit/44.1kHz[^ref-31]. Rachel S'jet herself delivers the campaign's opening narration[^ref-36]. Speedrun.com lists 10 runs of the game[^ref-59].
 
 ### Version History
 
@@ -130,6 +130,7 @@ The audio design features Paul Ruskay's musical composition, maintaining the ser
 | April 26, 2016 | Steam | Khaaneph Fleet Pack | Adds the Khaaneph faction[^ref-64] |
 | June 21, 2016 | macOS | Mac release | Listed as the macOS (OS X) release date[^ref-9][^ref-2] |
 | November 21, 2017 | PC | Patch 1.3.0 | Tactical Pause, Hard AI resource-harvesting changes, AI air sortie change, DLC softlock fix[^ref-66] |
+| August 29 – October 4, 2023 | PC | Patches 1.4.1–1.4.4 | Multiplayer fixes after the 1.4 update; the game now uses Epic Online Services, with crossplay between Steam and the Epic Games Store[^ref-68] |
 | August 23, 2023 | Digital audio | Original soundtrack album | Paul Ruskay; 117 songs, 3 hours 8 minutes; Laced Records[^ref-32] |
 | April 2026 | PC | 2K Tactics and Tycoons Humble Bundle | Included in the bundle, available until April 24; also 90% off on Steam at the time[^ref-67] |
 
@@ -166,7 +167,7 @@ The guide features eleven sections covering different story aspects with develop
 
 [^ref-1]: [Homeworld Fandom Wiki](https://homeworld.fandom.com/wiki/Homeworld:_Deserts_of_Kharak) – Game timeline and setting information
 [^ref-2]: [Hey Poor Player](https://www.heypoorplayer.com/2016/06/21/homeworld-deserts-of-kharak-now-available-on-mac/) – Developer background and Mac release announcement
-[^ref-3]: [God is a Geek (archived)](https://web.archive.org/web/20160212024249/http://www.godisageek.com/reviews/homeworld-deserts-of-kharak-review/) – Game setting departure from space-based gameplay
+[^ref-3]: [God is a Geek](https://web.archive.org/web/20160212024249/http://www.godisageek.com/reviews/homeworld-deserts-of-kharak-review/) – Game setting departure from space-based gameplay
 [^ref-4]: [Games Industry](http://www.gamesindustry.biz/articles/2013-09-02-gearbox-had-no-clear-path-for-homeworld-ip-invests-in-blackbirds-shipbreakers) – THQ bankruptcy auction and IP acquisition details
 [^ref-5]: [GameSpot Review](https://www.gamespot.com/reviews/homeworld-deserts-of-kharak-review/1900-6416335/) – Core gameplay translation analysis
 [^ref-6]: [Steam Store Page](http://store.steampowered.com/app/281610/) – Release date and basic game information
@@ -195,23 +196,24 @@ The guide features eleven sections covering different story aspects with develop
 [^ref-31]: [Laced Records Bandcamp](https://lacedrecords.bandcamp.com/album/homeworld-deserts-of-kharak-original-soundtrack-1) – Composer credit and audio design
 [^ref-32]: [Apple Music](https://music.apple.com/us/album/homeworld-deserts-of-kharak-original-soundtrack/1745313171) – Soundtrack length and track count
 [^ref-33]: [Rock Paper Shotgun](https://www.rockpapershotgun.com/homeworld-deserts-of-kharak-review) – Franchise revitalization impact
-[^ref-34]: [Strategy Front Gaming (archived)](https://web.archive.org/web/20250817124859/https://strategyfrontgaming.com/homeworld-deserts-of-kharak/) – "a worthy successor to the franchise"
+[^ref-34]: [Strategy Front Gaming](https://web.archive.org/web/20250817124859/https://strategyfrontgaming.com/homeworld-deserts-of-kharak/) – "a worthy successor to the franchise"
 [^ref-35]: [The Wert Zone](https://thewertzone.blogspot.com/2024/05/franchise-familiariser-homeworld.html) – Universe lore foundation establishment
 [^ref-36]: [Polygon Review](https://www.polygon.com/2016/2/3/10906294/homeworld-deserts-of-kharak-review-pc-gearbox-blackbird/) – 13 missions, opening narration and survival motive
 [^ref-43]: [Soban Fleet Pack on Steam](https://store.steampowered.com/app/433241/) – Soban faction DLC, released Mar 22, 2016, still on sale
-[^ref-45]: [Metacritic - All Reviews](https://www.metacritic.com/game/homeworld-deserts-of-kharak/critic-reviews/) – GamingTrend 95 (Jan 19, 2016) and Ragequit.gr 85 (Apr 6, 2016) scores, as listed on Metacritic's critic-reviews page (Ragequit.gr entry from a January 2026 capture)
-[^ref-46]: [MobyGames](https://www.mobygames.com/game/76585/homeworld-deserts-of-kharak/) – Critics 82% (8 ratings), as shown on the game page on November 11, 2026
+[^ref-45]: [Metacritic - All Reviews](https://www.metacritic.com/game/homeworld-deserts-of-kharak/critic-reviews/) – GamingTrend 95 (Jan 19, 2016) and Ragequit.gr 85 (Apr 6, 2016) scores, as listed on Metacritic's critic-reviews page
+[^ref-46]: [MobyGames](https://www.mobygames.com/game/76585/homeworld-deserts-of-kharak/) – Critics 82% (8 ratings)
 [^ref-47]: [IMDb - Homeworld: Deserts of Kharak (Video Game 2016)](https://www.imdb.com/title/tt5397422/) – User rating
 [^ref-48]: [Hey Poor Player Review](https://www.heypoorplayer.com/2016/01/22/homeworld-deserts-of-kharak-review/) – "Far greater than spiritual successor"
 [^ref-52]: [Unity Made With](https://web.archive.org/web/20160207030650/http://madewith.unity.com/stories/blackbirds-epic-road-trip) – Development history and challenges
-[^ref-54]: [Gearbox Software - Homeworld Acquisition and Plans (archived)](https://web.archive.org/web/20151115181527/http://www.gearboxsoftware.com/community/articles/1029/homeworld-acquisition-and-plans) – Brian Martel preservation priority
+[^ref-54]: [Gearbox Software - Homeworld Acquisition and Plans](https://web.archive.org/web/20151115181527/http://www.gearboxsoftware.com/community/articles/1029/homeworld-acquisition-and-plans) – Brian Martel preservation priority
 [^ref-56]: [GameSpot - Homeworld Gets a New Ground-Based RTS Prequel](https://www.gamespot.com/articles/homeworld-gets-a-new-ground-based-rts-prequel/1100-6433258/) – Pre-order bonus
 [^ref-57]: [GOGDB - Languages](https://www.gogdb.org/product/2115713947) – Supported language list
 [^ref-59]: [Speedrun.com](https://www.speedrun.com/hwdok) – Speedrun statistics
-[^ref-61]: Steam user review of the Deserts of Kharak Expedition Guide, posted Jan 21, 2016 (individual's review; link omitted for privacy) – Manual comparison praise
-[^ref-62]: [Fists of Heaven - Expedition Guide Review (archived)](https://web.archive.org/web/20260613033407/https://www.fistsofheaven.com/deserts-kharak-expedition-guide/) – Guide content overview
+[^ref-61]: Steam user review of the Deserts of Kharak Expedition Guide, posted Jan 21, 2016 – Manual comparison praise
+[^ref-62]: [Fists of Heaven - Expedition Guide Review](https://web.archive.org/web/20260613033407/https://www.fistsofheaven.com/deserts-kharak-expedition-guide/) – Guide content overview
 [^ref-63]: [MobyGames - Credits (Windows)](https://www.mobygames.com/game/76585/homeworld-deserts-of-kharak/credits/windows/) – Prague Radio Orchestra and Village Studios recording credits
 [^ref-64]: [Khaaneph Fleet Pack on Steam](https://store.steampowered.com/app/433242/) – Khaaneph faction DLC, released Apr 26, 2016, still on sale
 [^ref-65]: [Deserts of Kharak Expedition Guide on Steam](https://store.steampowered.com/app/433240/) – Released Jan 20, 2016; $5.99 normal price
 [^ref-66]: [Homeworld: Deserts of Kharak Update Information (2K Support)](https://support.gearboxsoftware.com/hc/en-us/articles/207562616-Homeworld-Deserts-of-Kharak-Update-Information) – Patch 1.3.0 release notes, dated November 21, 2017
 [^ref-67]: [PC Gamer - Get the Homeworld Remastered Collection, Deserts of Kharak, and 8 more RTS games for just $8](https://www.pcgamer.com/games/rts/get-the-homeworld-remastered-collection-deserts-of-kharak-and-8-more-rts-games-for-just-usd8/) – Andy Chalk, April 3, 2026; Humble Bundle available until April 24
+[^ref-68]: [Steam – Homeworld: Deserts of Kharak news](https://steamcommunity.com/app/281610/allnews/?l=english) – 1.4.1 (Aug 29, 2023), 1.4.2 (Sep 14), 1.4.3 (Sep 27) and 1.4.4 (Oct 4, 2023) update notes; Epic Online Services and Steam/EGS crossplay
