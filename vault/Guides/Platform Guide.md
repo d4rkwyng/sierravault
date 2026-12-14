@@ -1,11 +1,11 @@
 ---
 title: "Platform Guide"
 type: guide
-last_updated: "2026-11-13"
+last_updated: "2026-12-14"
 ---
 # Platform Guide
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 Sierra games were released across dozens of platforms from 1980 to the present. This guide organizes releases by platform type, with example titles for each. Release platforms and dates below come from each game's MobyGames entry unless another source is cited.
 
@@ -72,8 +72,8 @@ The primary platforms for Sierra's catalog.
 - [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] (1996)[^ref-27], [[1994 - Battle Bugs|Battle Bugs]] (1997)[^ref-30], [[1996 - Rama|Rama]] (1998)[^ref-16] — Platform: **PlayStation**
 - [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]][^ref-31], [[2004 - Leisure Suit Larry - Magna Cum Laude|LSL: Magna Cum Laude]][^ref-17] — Platform: **PlayStation 2**
 - [[2009 - Leisure Suit Larry - Box Office Bust|LSL: Box Office Bust]][^ref-18], [[2015 - King's Quest|King's Quest (2015)]][^ref-32], [[2009 - Thexder Neo|Thexder Neo]] (2010)[^ref-33] — Platform: **PlayStation 3**
-- [[2015 - King's Quest|King's Quest (2015)]][^ref-32], [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|LSL: Wet Dreams Don't Dry]][^ref-21], [[2014 - Quest for Infamy|Quest for Infamy]] (2022)[^ref-34], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]] (2023)[^ref-35] — Platform: **PlayStation 4**
-- [[2023 - Colossal Cave 3D Adventure|Colossal Cave]][^ref-35][^ref-36], [[2014 - Quest for Infamy|Quest for Infamy]][^ref-34] — Platform: **PlayStation 5**
+- [[2015 - King's Quest|King's Quest (2015)]][^ref-32], [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|LSL: Wet Dreams Don't Dry]][^ref-21], [[2014 - Quest for Infamy|Quest for Infamy]] (2022)[^ref-34], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]] (2023)[^ref-35], [[2018 - Hero-U - Rogue to Redemption|Hero-U]] (2025)[^ref-62] — Platform: **PlayStation 4**
+- [[2023 - Colossal Cave 3D Adventure|Colossal Cave]][^ref-35][^ref-36], [[2014 - Quest for Infamy|Quest for Infamy]][^ref-34], [[2018 - Hero-U - Rogue to Redemption|Hero-U]] (2025)[^ref-63] — Platform: **PlayStation 5**
 - [[2007 - SWAT - Target Liberty|SWAT: Target Liberty]] (2007)[^ref-37], [[2009 - Thexder Neo|Thexder Neo]] (2009)[^ref-33] — Platform: **PSP**
 
 ### Xbox
@@ -105,9 +105,9 @@ The primary platforms for Sierra's catalog.
 
 ## Online Services
 
-- [[1991 - The Shadow of Yserbius|Shadow of Yserbius]] (1992)[^ref-40][^ref-48], [[1993 - Fates of Twinion|Fates of Twinion]] (1993)[^ref-41] — Platform: **The Sierra Network / ImagiNation Network**. Both were later sold as standalone DOS releases in 1993.[^ref-42][^ref-43]
+- [[1991 - The Shadow of Yserbius|Shadow of Yserbius]] (1991 or 1992; sources differ)[^ref-40][^ref-41][^ref-48], [[1993 - Fates of Twinion|Fates of Twinion]] (1993)[^ref-41] — Platform: **The Sierra Network / ImagiNation Network**. Both were later sold as standalone DOS releases in 1993.[^ref-42][^ref-43]
 
-[[1996 - The Realm Online|The Realm Online]] was a separate Windows online game, not part of TSN/INN (MobyGames lists a Windows release in May 1997).[^ref-44]
+[[1996 - The Realm Online|The Realm Online]] was a separate Windows online game, not part of TSN/INN (MobyGames lists a Windows release in May 1997).[^ref-44] Its current operator released native macOS and Linux clients in beta in November 2026.[^ref-64]
 
 ---
 
@@ -214,3 +214,6 @@ The Linux releases above are listed on their MobyGames entries[^ref-19][^ref-20]
 [^ref-59]: [Wikipedia – Basilisk II](https://en.wikipedia.org/wiki/Basilisk_II) – "an emulator that emulates Apple Macintosh computers based on the Motorola 68000 series"
 [^ref-60]: [Wikipedia – SheepShaver](https://en.wikipedia.org/wiki/SheepShaver) – "an open-source PowerPC Apple Macintosh emulator"
 [^ref-61]: [GitHub – Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) – "100% compatibility with Genesis / Mega Drive, Sega/Mega CD, Master System, Game Gear & SG-1000 released software"
+[^ref-62]: [PlayStation Store – Hero-U: Rogue to Redemption (PS4)](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048) – "Platform: PS4", "Release: 4/24/2025"
+[^ref-63]: [PlayStation Store – Hero-U: Rogue to Redemption (PS5)](https://store.playstation.com/en-us/product/UP6989-PPSA16009_00-0513494356829247) – "Platform: PS5", "Release: 4/24/2025"
+[^ref-64]: [The Realm Server – Cross-Platform Client & Launcher – Beta Release!](https://www.realmserver.com/post/cross-platform-client-launcher-beta-release) – November 10, 2026: "cross-platform launcher and client are now available in BETA for macOS and Linux"
