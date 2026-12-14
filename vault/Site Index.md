@@ -725,7 +725,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1987** — [[1987 - Space Quest II - Vohaul's Revenge|Space Quest II: Vohaul's Revenge]] — Last Updated: 2026-11-12
 - **1989** — [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III: The Pirates of Pestulon]] — Last Updated: 2026-11-12
 - **1991** — [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I: Roger Wilco in the Sarien Encounter]] — Last Updated: 2026-11-12
-- **1991** — [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV: Roger Wilco and the Time Rippers]] — Last Updated: 2026-11-13
+- **1991** — [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV: Roger Wilco and the Time Rippers]] — Last Updated: 2026-12-14
 - **1993** — [[1993 - Space Quest V - The Next Mutation|Space Quest V: The Next Mutation]] — Last Updated: 2026-11-12
 - **1995** — [[1995 - Space Quest 6 - Roger Wilco in the Spinal Frontier|Space Quest 6: Roger Wilco in the Spinal Frontier]] — Last Updated: 2026-11-12
 
