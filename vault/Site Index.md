@@ -273,6 +273,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 ## Discovery
 
+- **1992** — [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]] — Last Updated: 2026-12-14
 - **1993** — [[1993 - Spelling Jungle|Spelling Jungle]] — Last Updated: 2026-11-12
 - **1993** — [[1993 - Turbo Learning - Mega Math|Turbo Learning: Mega Math]] — Last Updated: 2026-11-12
 - **1994** — [[1994 - Spelling Blizzard|Spelling Blizzard]] — Last Updated: 2026-11-12
@@ -304,7 +305,6 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1991** — [[1991 - Heart of China|Heart of China]] — Last Updated: 2026-11-12
 - **1991** — [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Last Updated: 2026-11-13
 - **1992** — [[1992 - Johnny Castaway|Johnny Castaway]] — Last Updated: 2026-11-12
-- **1992** — [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]] — Last Updated: 2026-12-13
 - **1994** — [[1994 - Bouncers|Bouncers]] — Last Updated: 2026-11-12
 - **1994** — [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer: World Challenge Edition]] — Last Updated: 2026-11-20
 - **1996** — [[1996 - CyberGladiators|CyberGladiators]] — Last Updated: 2026-12-01
