@@ -625,7 +625,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - NASCAR Craftsman Truck Series Racing|NASCAR Craftsman Truck Series Racing]] — Last Updated: 2026-11-18
 - **1999** — [[1999 - NASCAR Legends|NASCAR Legends]] — Last Updated: 2026-11-18
 - **1999** — [[1999 - NASCAR Racing 3|NASCAR Racing 3]] — Last Updated: 2026-11-12
-- **2001** — [[2001 - NASCAR Racing 4|NASCAR Racing 4]] — Last Updated: 2026-11-12
+- **2001** — [[2001 - NASCAR Racing 4|NASCAR Racing 4]] — Last Updated: 2026-12-14
 - **2002** — [[2002 - NASCAR Racing 2002 Season|NASCAR Racing 2002 Season]] — Last Updated: 2026-11-12
 - **2003** — [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] — Last Updated: 2026-11-13
 

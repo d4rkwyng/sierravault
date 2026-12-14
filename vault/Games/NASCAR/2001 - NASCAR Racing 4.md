@@ -10,7 +10,7 @@ series: NASCAR Racing
 engine: GPL physics engine (derived)
 protagonist: NASCAR Driver (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-14'
 description: NASCAR Racing 4 is a 2001 stock car racing simulation for Windows, developed
   by Papyrus Design Group and published by Sierra, covering all 21 tracks of the 2000
   NASCAR Winston Cup season.
@@ -18,7 +18,7 @@ tags: [2000s, nascar-racing, racing, sierra]
 ---
 # NASCAR Racing 4
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -147,7 +147,7 @@ GameRant wrote that the game "signified that the Papyrus series of games would b
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not available on modern digital platforms as of November 2026
+- Not sold on Steam or GOG
 
 **Download / Preservation**
 - [Internet Archive - Demo Version](https://archive.org/details/n4demo)[^ref-1]
@@ -187,16 +187,16 @@ GameRant wrote that the game "signified that the Papyrus series of games would b
 [^ref-18]: [Amazon](https://www.amazon.com/Nascar-Racing-4-PC/dp/B000056OYN) – Amazon.com review by T. Byrl Baker
 [^ref-20]: [MyAbandonware](https://www.myabandonware.com/game/nascar-racing-4-cos) – Game preservation site
 [^ref-21]: [MobyGames Credits](https://www.mobygames.com/game/3378/nascar-racing-4/credits/windows/) – Full credits (135 people)
-[^ref-22]: [Computer Games Strategy Plus (archived)](https://web.archive.org/web/20030627053539/http://www.cdmag.com/articles/032/007/nascar-04.html) – David J. Long review, March 5, 2001; requirements, multiplayer
-[^ref-23]: [Metacritic (archived 2022)](https://web.archive.org/web/20220219232911/https://www.metacritic.com/game/pc/nascar-racing-4) – "#6 Best PC Game of 2001" ranking
-[^ref-24]: Gamepressure, gamepressure.com (link removed: the page's patch sidebar promotes 18+ uncensor patches) – Patch v1.1.1.0, April 27, 2001
+[^ref-22]: [Computer Games Strategy Plus](https://web.archive.org/web/20030627053539/http://www.cdmag.com/articles/032/007/nascar-04.html) – David J. Long review, March 5, 2001; requirements, multiplayer
+[^ref-23]: [Metacritic](https://web.archive.org/web/20220219232911/https://www.metacritic.com/game/pc/nascar-racing-4) – "#6 Best PC Game of 2001" ranking
+[^ref-24]: Gamepressure, patch page – Patch v1.1.1.0, April 27, 2001
 [^ref-25]: [PC Games](https://www.pcgames.de/Nascar-Racing-4-Spiel-24469/Downloads/Nascar-Racing-4-Patch-v1316-13062/) – Patch v1.3.1.6 contents
 [^ref-26]: [Wikipedia: Papyrus Design Group](https://en.wikipedia.org/wiki/Papyrus_Design_Group) – 2004 copyright sale to FIRST.net, iRacing
 [^ref-27]: [MobyGames Specs](https://www.mobygames.com/game/3378/nascar-racing-4/specs/) – Minimum OS, CPU, RAM, video memory
 [^ref-28]: [Wikipedia: Death of Dale Earnhardt](https://en.wikipedia.org/wiki/Death_of_Dale_Earnhardt) – Date and venue of the crash
 [^ref-29]: [IGN News Briefs](https://www.ign.com/articles/2001/02/08/news-briefs-190) – Retail release announcement, up to 43 online players
-[^ref-30]: [Edge Online (archived 2012)](https://web.archive.org/web/20121019052748/http://www.edge-online.com/features/top-100-pc-games-21st-century/3/) – The Top 100 PC Games of the 21st Century, page 3 (Edge Staff, August 25, 2006): #76, estimated sales 260,000, revenues $10.4 million
-[^ref-31]: [GameSpot Best and Worst of 2001 (archived 2002)](https://web.archive.org/web/20020206073549/http://gamespot.com/gamespot/features/pc/bestof_2001/p3_08.html) – Best Driving Game award page
-[^ref-32]: [Edge Online (archived 2012)](https://web.archive.org/web/20121122093237/http://www.edge-online.com/features/top-100-pc-games-21st-century/) – Top 100 PC Games of the 21st Century index: list based on units sold; feature copyright Next Generation
+[^ref-30]: [Edge Online](https://web.archive.org/web/20121019052748/http://www.edge-online.com/features/top-100-pc-games-21st-century/3/) – The Top 100 PC Games of the 21st Century, page 3 (Edge Staff, August 25, 2006): #76, estimated sales 260,000, revenues $10.4 million
+[^ref-31]: [GameSpot Best and Worst of 2001](https://web.archive.org/web/20020206073549/http://gamespot.com/gamespot/features/pc/bestof_2001/p3_08.html) – Best Driving Game award page
+[^ref-32]: [Edge Online](https://web.archive.org/web/20121122093237/http://www.edge-online.com/features/top-100-pc-games-21st-century/) – Top 100 PC Games of the 21st Century index: list based on units sold; feature copyright Next Generation
 [^ref-33]: [GameSpot: History of Papyrus Racing Games](https://www.gamespot.com/articles/history-of-papyrus-racing-games/1100-6103365/) – Gord Goble, June 8, 2005; Kaemmer on the GPL engine and beta testing by Kevin Harvick and Dale Earnhardt Jr.
 [^ref-34]: [GameSpot: NASCAR Racing 4 upgrade released](https://www.gamespot.com/articles/nascar-racing-4-upgrade-released/1100-2818296/) – Trey Walker, October 17, 2001; game page lists first release Feb 6, 2001
