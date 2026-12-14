@@ -7,12 +7,12 @@ first_release: 1985
 last_release: 2001
 total_games: 112
 genre: "Multiple (flight sim, mech, adventure, puzzle, sports, action)"
-last_updated: '2026-12-12'
+last_updated: '2026-12-14'
 ---
 
 # Dynamix Catalog
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -110,7 +110,7 @@ The Front Page Sports line began with *Front Page Sports Football* in 1992.[^ref
 ### Trophy Bass and outdoor sports (1995–2000)
 
 - [[1995 - Trophy Bass]], [[1996 - Front Page Sports - Trophy Bass 2]], [[1999 - Field & Stream - Trophy Bass 3D]], [[2000 - Field & Stream - Trophy Bass 4]][^ref-1]
-- [[1998 - Sierra Sports - Bass Fishing]], [[1998 - Sierra Sports Skiing 1999 Edition]], and, also from 1998, [[1998 - Driver's Education '98|Driver's Education '98]] (an educational driving simulator; its page carries the 1998 release year)
+- [[1998 - Sierra Sports Skiing 1999 Edition]] and, also from 1998, [[1998 - Driver's Education '98|Driver's Education '98]] (an educational driving simulator; its page carries the 1998 release year)
 
 ### 3-D Ultra (1995–2000)
 

@@ -716,11 +716,10 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 ## Sierra Sports
 
-- **1998** — [[1998 - Driver's Education '98|Driver's Education '98]] — Last Updated: 2026-12-12
-- **1998** — [[1998 - Grand Prix Legends|Grand Prix Legends]] — Last Updated: 2026-12-11
-- **1998** — [[1998 - Sierra Sports - Bass Fishing|Sierra Sports Bass Fishing]] — Last Updated: 2026-11-01
+- **1998** — [[1998 - Driver's Education '98|Driver's Education '98]] — Last Updated: 2026-12-14
+- **1998** — [[1998 - Grand Prix Legends|Grand Prix Legends]] — Last Updated: 2026-12-14
 - **1998** — [[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports Skiing 1999 Edition]] — Last Updated: 2026-11-12
-- **1999** — [[1999 - Professional Bull Rider|Professional Bull Rider]] — Last Updated: 2026-11-12
+- **1999** — [[1999 - Professional Bull Rider|Professional Bull Rider]] — Last Updated: 2026-12-14
 
 ## Space Quest
 
@@ -826,7 +825,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1995** — [[1995 - Trophy Bass|Trophy Bass]] — Last Updated: 2026-11-20
 - **1996** — [[1996 - Front Page Sports - Trophy Bass 2|Front Page Sports Trophy Bass 2]] — Last Updated: 2026-11-20
 - **1999** — [[1999 - Field & Stream - Trophy Bass 3D|Field & Stream Trophy Bass 3D]] — Last Updated: 2026-11-17
-- **2000** — [[2000 - Field & Stream - Trophy Bass 4|Field & Stream: Trophy Bass 4]] — Last Updated: 2026-11-19
+- **2000** — [[2000 - Field & Stream - Trophy Bass 4|Field & Stream: Trophy Bass 4]] — Last Updated: 2026-12-14
 
 ## Ultima
 

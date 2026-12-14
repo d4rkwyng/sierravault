@@ -1,11 +1,11 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: '2026-12-12'
+last_updated: '2026-12-14'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—473 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
@@ -365,7 +365,6 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1998 - Return to Krondor|Return to Krondor]] — Series: Krondor, Type: Role-Playing Game
 - [[1998 - Sierra Pro Pilot '99|Sierra Pro Pilot '99]] — Series: Pro Pilot, Type: Flight Simulation
 - [[1998 - Sierra Pro Pilot USA|Sierra Pro Pilot USA]] — Series: Pro Pilot, Type: Flight Simulator
-- [[1998 - Sierra Sports - Bass Fishing|Sierra Sports - Bass Fishing]] — Series: Trophy Bass, Type: Sports
 - [[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports Skiing 1999 Edition]] — Series: Front Page Sports, Type: Sports Simulation
 - [[1998 - Starsiege - Tribes|Starsiege - Tribes]] — Series: Starsiege, Type: First-Person Shooter
 - [[1998 - Ultimate Soccer Manager 98|Ultimate Soccer Manager 98]] — Series: Ultimate Soccer Manager, Type: Sports Management Simulation

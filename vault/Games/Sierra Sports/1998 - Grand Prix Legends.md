@@ -10,13 +10,13 @@ series: Papyrus Racing Simulations
 engine: Papy3D
 protagonist: Player-controlled 1967 F1 driver
 sierra_lineage: Sierra Label (Papyrus)
-last_updated: '2026-12-12'
+last_updated: '2026-12-14'
 description: Grand Prix Legends is a computer racing simulator developed by Papyrus Design Group and published by Sierra Sports on October 5, 1998. The game recreates the 1967 Formula One World Championship season.
 tags: [1990s, papyrus-racing-simulations, racing, sierra]
 ---
 # Grand Prix Legends
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -302,7 +302,7 @@ VROC (Virtual Racers' Online Connection) served as the focus of a thriving inter
 ## See Also
 
 - [[1998 - Driver's Education '98]]
-- [[1998 - Sierra Sports - Bass Fishing]]
+- [[2000 - Field & Stream - Trophy Bass 4]]
 - [[1998 - Sierra Sports Skiing 1999 Edition]]
 - [[1999 - Professional Bull Rider]]
 
