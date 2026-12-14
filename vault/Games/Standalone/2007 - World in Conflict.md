@@ -10,7 +10,7 @@ series: World in Conflict
 engine: MassTech
 protagonist: Lieutenant Parker
 sierra_lineage: Sierra Published
-last_updated: '2026-11-11'
+last_updated: '2026-12-14'
 description: 'World in Conflict is a real-time tactics video game developed by Swedish
   studio Massive Entertainment and published by Sierra Entertainment under Vivendi
   Games in 2007 for Windows, set in an alternate 1989 in which the Cold War turns hot.'
@@ -18,7 +18,7 @@ tags: [2000s, sierra, world-in-conflict]
 ---
 # World in Conflict
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -47,7 +47,7 @@ Players assume the role of Lieutenant Parker, a company commander in the United 
 
 The campaign of 14 missions[^ref-63] is divided into three distinct parts: the first focuses on the fighting retreat from Seattle toward Fort Teller in the Cascade Mountains; the second is a flashback to recent combat in Europe, culminating in a Soviet attack on Manhattan; and the third chronicles the desperate effort to retake Seattle before a Chinese fleet arrives, which could force the President to authorize nuclear strikes against the invaders.[^ref-9]
 
-The expansion pack, Soviet Assault, adds six new missions in which players command Soviet forces, telling the story from the Soviet perspective.[^ref-1][^ref-36] The game concludes with a statement that Parker may be called upon to fight later on, as fighting continues in Europe and elsewhere.[^ref-15]
+The expansion pack, Soviet Assault, adds six new single-player missions in which players command Soviet forces, telling the story from the Soviet perspective.[^ref-1][^ref-69] The game concludes with a statement that Parker may be called upon to fight later on, as fighting continues in Europe and elsewhere.[^ref-15]
 
 ## Gameplay
 
@@ -59,7 +59,7 @@ The MassTech engine provides a full 360-degree range of camera control, allowing
 
 ### Structure and Progression
 
-The single-player campaign spans 14 missions[^ref-63], and the Soviet Assault expansion adds six more;[^ref-36] Massive's own site describes a solo campaign of 20 missions.[^ref-19] Each mission places the player in command of a company-sized element while AI allies handle the broader battle, creating what Eurogamer described as "the illusion of being part of a larger, ongoing battle" that is "terrifyingly real."[^ref-5]
+The single-player campaign spans 14 missions[^ref-63], and the Soviet Assault expansion adds six more;[^ref-69] Massive's own site describes a solo campaign of 20 missions.[^ref-19] Each mission places the player in command of a company-sized element while AI allies handle the broader battle, creating what Eurogamer described as "the illusion of being part of a larger, ongoing battle" that is "terrifyingly real."[^ref-5]
 
 - **Part One - American Defense:** Fighting retreat from Seattle through the Cascade Mountains
 - **Part Two - European Flashback:** NATO operations culminating in the Soviet attack on Manhattan
@@ -105,7 +105,7 @@ The development team drew inspiration from the 1984 film *Red Dawn*, the Call of
 
 ### Production
 
-Massive Entertainment is based in Malmö, Sweden,[^ref-59] and the team built upon its proprietary MassTech engine first developed for Ground Control.[^ref-35] Best-selling military thriller author Larry Bond was brought on to craft the single-player story, lending authenticity to the Cold War scenario.[^ref-6] The game had gone gold by August 10, 2007, the date of Sierra's press release announcing two retail editions: a Standard Edition at $49.99 and a Collector's Edition at $59.99.[^ref-7]
+Massive Entertainment is based in Malmö, Sweden,[^ref-59] and the team built upon its proprietary MassTech engine, whose previous version had been used in Ground Control II.[^ref-35][^ref-70] Best-selling military thriller author Larry Bond was brought on to craft the single-player story, lending authenticity to the Cold War scenario.[^ref-6] The game had gone gold by August 10, 2007, the date of Sierra's press release announcing two retail editions: a Standard Edition at $49.99 and a Collector's Edition at $59.99.[^ref-7]
 
 The Collector's Edition included unique bonuses: an actual piece of the Berlin Wall, a History Channel bonus DVD exploring Cold War history, and behind-the-scenes development videos.[^ref-7] Marketing positioned the game as "the next-generation of strategy titles, pitting Cold War-era superpowers against one another."[^ref-7] Cindy Cook of Vivendi Games described it as marking "a great step forward for the strategy genre, effectively blurring the lines between strategy, action and first-person-shooter."[^ref-33]
 
@@ -164,7 +164,7 @@ Alec Baldwin narrates the events of the campaign before each mission.[^ref-1][^r
 
 The MassTech engine represented a significant technical achievement, optimized specifically for displaying large numbers of units with spectacular visual effects. As one Massive representative explained, "MassTech is basically what makes our games look amazing and run very fast... You cannot get this kind of performance when you use an off-the-shelf engine."[^ref-35]
 
-The engine featured exceptional scalability: "WIC scales back much better than most other strategy games released in the last year. You can even play it on a 2 GHz P4 with 512MB RAM and a GF4 Ti 128MB."[^ref-35] Shaders were described as "10x longer compared to Ground Control II engine version," enabling the detailed destruction effects that became the game's visual signature.[^ref-35] The Havok physics integration allowed for realistic debris, vehicle destruction, and environmental damage.[^ref-1]
+The engine featured exceptional scalability: "WIC scales back much better than most other strategy games released in the last year. You can even play it on a 2 GHz P4 with 512MB RAM and a GF4 Ti 128MB."[^ref-35] Massive said that "the average length of our shaders is around 10x longer compared to the last version of the engine (used in Ground Control II)," enabling the detailed destruction effects that became the game's visual signature.[^ref-35] The Havok physics integration allowed for realistic debris, vehicle destruction, and environmental damage.[^ref-1]
 
 ### Technical Specifications
 
@@ -204,7 +204,7 @@ Console versions for Xbox 360 and PlayStation 3 were planned and announced but u
 | 1.011 | Jun 2009 | Windows | Four new multiplayer maps[^ref-41] |
 
 **DRM Removal (Patch 1.010):**[^ref-40]
-Released on March 10, 2009, the tenth patch removed SecuROM copy protection, so the DVD was no longer required in the drive for single-player play. It also made the original release multiplayer-compatible with the World in Conflict Complete Edition and the stand-alone Soviet Assault expansion, both released that week. The patch added a launcher showing Massgate news, a new difficulty level for bots, high-resolution Line of Sight rendering, and chat to both teams for admin spectators.[^ref-40]
+Released on March 10, 2009, the tenth patch removed SecuROM copy protection, so the DVD was no longer required in the drive for single-player play. It also made the original release multiplayer-compatible with the World in Conflict Complete Edition and the stand-alone Soviet Assault expansion, both released that week in the United States. The patch added a launcher showing Massgate news, a new difficulty level for bots, high-resolution Line of Sight rendering, and chat to both teams for admin spectators.[^ref-69][^ref-40]
 
 ### Technical Issues
 
@@ -227,9 +227,9 @@ The German version required modifications for USK rating compliance: the atomic 
 
 ### Sales and Commercial Impact
 
-World in Conflict topped weekly sales charts in North America, Germany, and Australia during its debut week, demonstrating strong initial commercial performance.[^ref-47] GameStop's Bob McKenzie noted "World in Conflict is one of the hottest-selling PC games today as it appeals to fans of many genres, from first-person-shooter to RPG to sim."[^ref-47]
+World in Conflict topped the PC sales charts in North America, Germany, and Australia during its first week at retail, and was among the top three sellers on PC in most other territories, according to a Sierra press release of October 11, 2007.[^ref-47] GameStop's Bob McKenzie noted "World in Conflict is one of the hottest-selling PC games today as it appeals to fans of many genres, from first-person-shooter to RPG to sim."[^ref-47]
 
-Despite critical acclaim, Martin Walfisz reflected that "World In Conflict is the most played RTS aside from the ones we really have no stats for, namely the Blizzard games."[^ref-30] Following the Activision-Vivendi merger, Massive Entertainment was let go, and Ubisoft acquired the studio along with the World in Conflict intellectual property on November 10, 2008.[^ref-49]
+Despite critical acclaim, Martin Walfisz reflected that "World In Conflict is the most played RTS aside from the ones we really have no stats for, namely the Blizzard games."[^ref-30] Following the Activision-Vivendi merger, Massive Entertainment was let go, and Ubisoft acquired the studio along with the World in Conflict intellectual property on November 10, 2008.[^ref-49] Ubisoft then published the game's later releases: its Steam release of December 4, 2008, the Soviet Assault expansion and the Complete Edition.[^ref-66][^ref-67][^ref-68]
 
 ### Awards
 
@@ -252,12 +252,12 @@ Despite critical acclaim, Martin Walfisz reflected that "World In Conflict is th
 - BAFTA Games Award: Best Strategy and Simulation Game (Nominee)
 - BAFTA Games Award: Best Multiplayer (Nominee)
 - Satellite Award: Outstanding Puzzle/Strategy Game (Nominee)
-- 11th Annual Interactive Achievement Awards: Strategy/Simulation Game of the Year (Nominee)
-- 11th Annual Interactive Achievement Awards: Outstanding Achievement in Online Gameplay (Nominee)
+- 11th Annual Interactive Achievement Awards: Strategy/Simulation Game of the Year (Nominee)[^ref-6]
+- 11th Annual Interactive Achievement Awards: Outstanding Achievement in Online Gameplay (Nominee)[^ref-6]
 
 ### Multiplayer Service History
 
-The original Massgate multiplayer servers were shut down by Ubisoft on December 15, 2015.[^ref-50] As Massive announced in a post on the game's forums, "It was a very difficult decision to make but for several reasons it is not possible to keep the servers online anymore."[^ref-58] However, "a small group of players decided to keep the game alive by programming a new multiplayer service," launching community-run servers in June 2016.[^ref-50]
+The original Massgate multiplayer servers were shut down by Ubisoft on December 15, 2015.[^ref-50] Ubisoft had first set the shutdown for October 6, 2015, then postponed that date while it weighed other options.[^ref-58] As Massive announced in a post on the game's forums, "It was a very difficult decision to make but for several reasons it is not possible to keep the servers online anymore."[^ref-58] However, "a small group of players decided to keep the game alive by programming a new multiplayer service," launching community-run servers in June 2016.[^ref-50]
 
 In a remarkable gesture, Ubisoft released the Massgate server source code on GitHub in December 2017, allowing the community to host their own servers indefinitely.[^ref-51] The GitHub repository notes: "The original game was released in 2007, and the official Massgate server was shutdown in 2016... As a piece of game development history, and for anyone interested in how online servers were written at the time, it can definitely be a point of interest."[^ref-51] One Reddit commenter called it a "wonderful Christmas present."[^ref-52]
 
@@ -265,8 +265,8 @@ On March 11, 2024, Massgate.org released a Multiplayer Fix package for Windows V
 
 ### Collections
 
-- **World in Conflict: Complete Edition** (March 13, 2009) - Collection containing the original game and Soviet Assault expansion, sold at retail and by Steam and Direct2Drive download[^ref-1][^ref-40]
-- **World in Conflict: Soviet Assault** (March 13, 2009) - Released separately as a download for owners of the original game and in a retail version[^ref-1]
+- **World in Conflict: Complete Edition** (March 10–13, 2009, depending on region and store) - Collection containing the original game and Soviet Assault expansion, sold at retail and by Steam and Direct2Drive download[^ref-1][^ref-40][^ref-67]
+- **World in Conflict: Soviet Assault** (March 10–13, 2009, depending on region and store) - Released separately as a download for owners of the original game and in a retail version, published by Ubisoft[^ref-1][^ref-66][^ref-68]
 - **GOG.com Release** (September 1, 2015) - DRM-free digital edition[^ref-53]
 - **Steam Release** (December 4, 2008) - Digital distribution, later delisted May 18, 2016[^ref-53]
 
@@ -328,23 +328,23 @@ As one retrospective observed, World in Conflict "purposely removes resource gat
 [^ref-16]: [Eurogamer – World in Conflict Preview](https://www.eurogamer.net/news050406worldinconflict) – Magnus Jansén quotes on design philosophy
 [^ref-18]: [MobyGames – World in Conflict](https://www.mobygames.com/game/30129/world-in-conflict/) – awards, credits, 90% rating, technical specs
 [^ref-19]: [Massive Entertainment Official](https://www.massive.se/project/world-in-conflict/) – 20 campaign missions total
-[^ref-20]: Nerds That Geek Retrospective *(link removed: the site now carries gambling spam)* – combined arms gameplay
+[^ref-20]: Nerds That Geek Retrospective – combined arms gameplay
 [^ref-36]: [Giant Bomb – World in Conflict Soviet Assault](https://www.giantbomb.com/world-in-conflict-soviet-assault/3030-20952/) – unit classes, game modes
 [^ref-22]: [IGN – World in Conflict Review](https://www.ign.com/articles/2007/09/08/world-in-conflict-review) – 9.3/10 score, Dan Adams quotes
-[^ref-23]: [PC Zone – World in Conflict Review (Wayback Machine)](https://web.archive.org/web/20071009031200/http://www.computerandvideogames.com/article.php?id=172003&site=pcz) – Suzy Wallace review
+[^ref-23]: [PC Zone – World in Conflict Review](https://web.archive.org/web/20071009031200/http://www.computerandvideogames.com/article.php?id=172003&site=pcz) – Suzy Wallace review
 [^ref-24]: [Kikizo – World in Conflict Review](https://games.kikizo.com/reviews/pc/worldinconflict.asp) – 9/10 score, Ian Dransfield quotes
 [^ref-25]: [The Guardian – World in Conflict](https://www.theguardian.com/technology/2007/sep/27/guardianweeklytechnologysection.games) – Greg Howson review quote
 [^ref-27]: [Metacritic – World in Conflict](https://www.metacritic.com/game/world-in-conflict/) – Metascore 89 from 44 critic reviews, GameSpy quote
 [^ref-29]: [Eurogamer – Complete Edition Review](https://www.eurogamer.net/world-in-conflict-complete-edition-review) – Ground Control lineage
 [^ref-30]: [Rock Paper Shotgun – Massive on Ground Control and World in Conflict](https://www.rockpapershotgun.com/massive-on-ground-control-and-world-in-conflict) – Martin Walfisz on Ground Control sales, WiC player statistics
-[^ref-31]: [GameSpot AU – World in Conflict Q&A (Wayback Machine)](https://web.archive.org/web/20090210015949/http://www.gamespot.com/pc/strategy/worldinconflict/news.html?sid=6168562) – Nicklas Cederström: "Counter-Strike of RTS", "RTT"
+[^ref-31]: [GameSpot AU – World in Conflict Q&A](https://web.archive.org/web/20090210015949/http://www.gamespot.com/pc/strategy/worldinconflict/news.html?sid=6168562) – Nicklas Cederström: "Counter-Strike of RTS", "RTT"
 [^ref-35]: [HEXUS – MassTech Engine Q&A](https://hexus.net/gaming/features/industry/9221-world-in-conflict-q-a/) – engine development, scalability
 [^ref-33]: [GamesIndustry.biz – Pre-Order Announcement](https://www.gamesindustry.biz/sierra-entertainment-unveils-special-pre-order-bonus-program-for-world-in-conflict) – Cindy Cook quote
 [^ref-34]: [MobyGames – World in Conflict Credits](https://www.mobygames.com/game/30129/world-in-conflict/credits/windows/) – full development team, motion capture studios
 [^ref-37]: [Shacknews – World in Conflict Console Port Canned](https://www.shacknews.com/article/57494/world-in-conflict-console-port) – Ubisoft statement to IGN, March 2009
 [^ref-38]: [Patches-Scrolls – World in Conflict](https://www.patches-scrolls.com/world_in_conflict.php) – list of patch versions (no dates)
 [^ref-40]: [Shacknews – World in Conflict Patch 10 Arrives, Removes DRM](https://www.shacknews.com/article/57584/world-in-conflict-patch-10) – Chris Faylor, March 10, 2009; patch notes: SecuROM removed, disc no longer required, launcher, bot difficulty; Complete Edition and Soviet Assault "hit this week"
-[^ref-41]: GamePressure – Patch 1.011, gamepressure.com (link removed: the page's patch sidebar promotes 18+ uncensor patches) – new maps, balance changes
+[^ref-41]: GamePressure – Patch 1.011, gamepressure.com – new maps, balance changes
 [^ref-42]: [ModDB – WIC Modern Warfare Mod](https://www.moddb.com/mods/wicmw) – framerate requirements, mod details
 [^ref-43]: [Steam Community – World in Conflict Reviews](https://steamcommunity.com/app/21760/reviews/?p=1&browsefilter=toprated) – Windows 10 compatibility issues (review by Qinshi)
 [^ref-44]: [PCGamingWiki Community – Custom Patch](https://community.pcgamingwiki.com/files/file/2997-world-in-conflict-custom-patch/) – LAA flag, startup fixes
@@ -352,7 +352,7 @@ As one retrospective observed, World in Conflict "purposely removes resource gat
 [^ref-46]: [Easter Eggs – Massive T-Shirt](https://eeggs.com/items/53330.html) – cutscene easter egg
 [^ref-47]: [GamesIndustry.biz – Sales Charts](https://www.gamesindustry.biz/sierra-entertainments-world-in-conflicttm-conquers-worldwide-pc-sales-charts-in-debut-week) – debut week performance
 [^ref-48]: [Wired – Ubisoft Cancels World in Conflict Console Ports](https://www.wired.com/2009/03/ubisoft-cancels/) – critical assessment
-[^ref-49]: [MobyGames – Massive Entertainment](https://www.mobygames.com/company/1340/ubisoft-entertainment-sweden-ab-massive-entertainment/) ([Wayback Machine copy](https://web.archive.org/web/20260611084659/https://www.mobygames.com/company/1340/ubisoft-entertainment-sweden-ab-massive-entertainment/)) – Ubisoft acquisition on 10 November 2008, following Vivendi's merger into Activision Blizzard
+[^ref-49]: [MobyGames – Massive Entertainment](https://www.mobygames.com/company/1340/ubisoft-entertainment-sweden-ab-massive-entertainment/) ([archived copy](https://web.archive.org/web/20260611084659/https://www.mobygames.com/company/1340/ubisoft-entertainment-sweden-ab-massive-entertainment/)) – Ubisoft acquisition on 10 November 2008, following Vivendi's merger into Activision Blizzard
 [^ref-50]: [Massgate.org](https://www.massgate.org/) – community server history, multiplayer restoration
 [^ref-51]: [GitHub – Ubisoft Massgate](https://github.com/ubisoft/massgate) – source code release, development history quote
 [^ref-52]: [PC Gamer – Ubisoft makes the World in Conflict multiplayer backend open source](https://www.pcgamer.com/ubisoft-makes-the-world-in-conflict-multiplayer-backend-open-source/) – December 2017 release, community reaction
@@ -363,9 +363,14 @@ As one retrospective observed, World in Conflict "purposely removes resource gat
 [^ref-57]: [Wayward Strategy – Time as a Resource Part 3: World in Conflict](https://waywardstrategy.com/2015/07/20/time-as-a-resource-part-3-world-in-conflict/) – resource removal design philosophy
 [^ref-58]: [PC Gamer – Ubisoft postpones World in Conflict server shutdown after outcry](https://www.pcgamer.com/ubisoft-postpones-world-in-conflict-server-shutdown-after-outcry/) – Massive forum post on server shutdown
 [^ref-59]: [Wikipedia – Massive Entertainment](https://en.wikipedia.org/wiki/Massive_Entertainment) – headquarters in Malmö, Sweden
-[^ref-60]: [Steambase – World in Conflict Reviews](https://steambase.io/games/world-in-conflict-ad/reviews) ([Wayback Machine copy](https://web.archive.org/web/20260410143426/https://steambase.io/games/world-in-conflict-ad/reviews)) – player score 77/100 (Steam app 21760)
+[^ref-60]: [Steambase – World in Conflict Reviews](https://steambase.io/games/world-in-conflict-ad/reviews) ([archived copy](https://web.archive.org/web/20260410143426/https://steambase.io/games/world-in-conflict-ad/reviews)) – player score 77/100 (Steam app 21760)
 [^ref-61]: [Steambase – World in Conflict: Soviet Assault Reviews](https://steambase.io/games/world-in-conflict-soviet-assault/reviews) – player score 89/100 (Steam app 21910)
 [^ref-62]: [WorthPlaying – 'World in Conflict' - v1.005 Patches Available NOW](https://worthplaying.com/article/2007/12/17/news/47488-world-in-conflict-v1005-patches-available-now/) – v1.005 patch, December 17, 2007
 [^ref-63]: [CNET – World in Conflict review](https://www.cnet.com/reviews/world-in-conflict-review/) – David Power, October 3, 2007; "Each of the 14 missions throughout the campaign..."
 [^ref-64]: [Metacritic – World in Conflict details and credits](https://www.metacritic.com/game/world-in-conflict/details/) – cast list: "Alec Baldwin Cast: Narrator", "Philippe Bergeron Cast: Sabatier", "Brian Bloom Cast: Drill Commander", "Erik Bolin Cast: Parker - Gamer"
-[^ref-65]: Massgate.org – Multiplayer Fix downloads page, massgate.org/downloads.php (link omitted: the page offers game downloads) – "Release Date: 2024-03-11"; requires World in Conflict version 1.011; Windows Vista, 7, 8, 10, 11
+[^ref-65]: Massgate.org – Multiplayer Fix downloads page, massgate.org/downloads.php – "Release Date: 2024-03-11"; requires World in Conflict version 1.011; Windows Vista, 7, 8, 10, 11
+[^ref-66]: [MobyGames – World in Conflict: Soviet Assault, releases](https://www.mobygames.com/game/39724/world-in-conflict-soviet-assault/releases/) – "Mar 12, 2009 Release" (France, Germany), "Mar 13, 2009 Release" (Steam, Spain, Italy, UK), all published by Ubisoft Entertainment SA
+[^ref-67]: [MobyGames – World in Conflict: Complete Edition, releases](https://www.mobygames.com/game/39735/world-in-conflict-soviet-assault/releases/) – "Mar 2009 Release" (US, Canada), "Mar 12, 2009 Release", "Mar 13, 2009 Release" (UK); Ubisoft Entertainment SA, publisher
+[^ref-68]: [MobyGames – World in Conflict, releases](https://www.mobygames.com/game/30129/world-in-conflict/releases/) – "Dec 4, 2008 Release": published by Ubisoft Entertainment SA, distributed by Valve Corporation, "Steam release"
+[^ref-69]: [Wikipedia – World in Conflict: Soviet Assault](https://en.wikipedia.org/wiki/World_in_Conflict:_Soviet_Assault) – six new single-player missions; US release March 10, 2009, Europe and Australia March 12, 2009
+[^ref-70]: [MobyGames – 3D Engine: MassTech](https://www.mobygames.com/group/8019/3d-engine-masstech/) – "Games using a version of the MassTech engine (original or modified) by Massive Entertainment"; lists Ground Control II: Operation Exodus and World in Conflict
