@@ -23,7 +23,7 @@ tags: [1990s, dynamix, sierra, standalone]
 
 ## Overview
 
-*Sierra Soccer: World Challenge Edition* is an arcade-style soccer game published by [[Sierra On-Line]] in 1994 for the Amiga, released in the European market.[^ref-2][^ref-3][^ref-6] It was designed and programmed by Steven A. Dunn, who is also credited with art design; [[Dynamix]] is credited with additional development (the intro and winning animation), and [[Coktel Vision]] supplied European production and the music by Charles Callet.[^ref-21] Dunn's own CV says he designed and programmed the game to his own specification and did all of the coding, including the FMV, while music and some graphics were provided by Dynamix.[^ref-24] Databases such as Lemon Amiga, OpenRetro, Giant Bomb, Hall of Light and GameFAQs list Dynamix as the developer.[^ref-5][^ref-6][^ref-13][^ref-25][^ref-36]
+*Sierra Soccer: World Challenge Edition* is an arcade-style soccer game published by [[Sierra On-Line]] in 1994 for the Amiga, released in the European market.[^ref-2][^ref-3][^ref-6] It was designed and programmed by Steven A. Dunn, who is also credited with art design; [[Dynamix]] is credited with additional development (the intro and winning animation), and [[Coktel Vision]] supplied European production and the music by Charles Callet.[^ref-21] Dunn's own CV says he designed and programmed the game to his own specification and did all of the coding, including the FMV, while music and some graphics were provided by Dynamix.[^ref-24] Databases such as Lemon Amiga, OpenRetro, Hall of Light and GameFAQs list Dynamix as the developer.[^ref-5][^ref-6][^ref-25][^ref-36]
 
 Released for the 1994 World Cup season, the game lets players take a team through an unlicensed World Cup '94, using either the official group draw or random groups.[^ref-2][^ref-20] CU Amiga found it "far easier than the Kick Offs and Sensible Soccers of this world" to play.[^ref-20]
 
@@ -101,28 +101,35 @@ The game runs on both the A500 and the A1200, and "A1200 owners get the benefit 
 
 ### Contemporary Reviews
 
-*Sierra Soccer: World Challenge Edition* received generally positive reviews from Amiga magazines, with scores ranging from 62% to 92%:[^ref-6][^ref-8]
+*Sierra Soccer: World Challenge Edition* received generally positive reviews from Amiga magazines, with listed scores ranging from 50% to 93%:[^ref-6][^ref-8][^ref-38][^ref-39]
 
 | Publication | Score | Reviewer | Notes |
 |-------------|-------|----------|-------|
-| Amiga Concept | 92% | Laurent Picart | Highest rating[^ref-8][^ref-31] |
-| Amiga Action | 89% | Paul McNally, Paul Roundell | [^ref-8][^ref-30] |
+| The Games Machine (Italy) | 93% | Mirko "TMB" Marangoni | Italian review: "è la migliore simulazione del genere uscita quest'anno" ("the best simulation of its kind to come out this year")[^ref-38][^ref-24] |
+| Amiga Concept | 92% | Laurent Picart | [^ref-8][^ref-31] |
+| Amiga Action | 89% | Paul McNally, Paul Roundell | "Full marks for a fine playable effort"[^ref-8][^ref-30][^ref-24] |
 | CU Amiga | 87% | Tony Dillon | "A cracking good soccer game!"[^ref-20] |
 | Amiga Dream | 84% | Grégory Halliday | [^ref-8][^ref-32] |
 | The One Amiga | 83% | Simon Byron | [^ref-9] |
+| Play Time | 81% | | Listed by MobyGames[^ref-39] |
 | Amiga Computing | 80% (Gold Award) | Jonathan Maddock | [^ref-8][^ref-23][^ref-26][^ref-34] |
+| ASM (Aktueller Software Markt) | 75% | | Listed by MobyGames[^ref-39] |
+| Power Play | 74% | | Listed by MobyGames[^ref-39] |
 | Amiga Joker | 70% | Steffen Schamberger | German review[^ref-8][^ref-29] |
 | Amiga Format | 68% | Stephen Bradley | [^ref-8][^ref-27] |
-| Amiga Power | 62% | Steve McGill, Stuart Campbell | Lowest score[^ref-8][^ref-28] |
+| Amiga Power | 62% | Steve McGill, Stuart Campbell | [^ref-8][^ref-28] |
+| Computer and Video Games (CVG) | 58% | | Listed by MobyGames[^ref-39] |
+| Independent Zin | 55% | | Listed by MobyGames[^ref-39] |
+| Amiga Games | 50% | | Listed by MobyGames[^ref-39] |
 | Datormagazin | 4/5 | Ove Kaufeldt | Swedish review[^ref-6][^ref-33] |
 
-**Average Magazine Rating:** 80% (based on 10 reviews)[^ref-6]
+**Average Magazine Rating:** Lemon Amiga lists an average of 80% (based on 10 reviews);[^ref-6] MobyGames lists an average of 70% (based on 12 critic ratings).[^ref-39]
 
 CU Amiga's June 1994 issue added a third coverdisk carrying "a full, playable match" between England and the Republic of Ireland for one or two players, one minute each way, with extra time and then penalties if the match ended level; the magazine called Sierra Soccer "the game so good you'll wonder why they ever spent so much time on adventures".[^ref-20] Its review listing gave the release date as May, on two disks, for up to eight players.[^ref-20]
 
 ### Critical Analysis
 
-**CU Amiga** gave the game 87%. Tony Dillon called it "a very competent and extremely playable arcade soccer game" and "one of the most instantly playable arcade football engines yet seen". He placed it somewhere between *Striker* and *Sensible Soccer*.[^ref-20]
+**CU Amiga** gave the game 87%. Tony Dillon called it "a very competent and extremely playable arcade soccer game" and "one of the most instantly playable arcade football engines yet seen". He placed it somewhere between *Striker* and *Sensible Soccer*.[^ref-20][^ref-13]
 
 **Amiga Computing** gave 80%. Jonathan Maddock gave it a Gold Award, writing that it was "not the ultimate football purchase" but "on the whole, a damn fine game", and recommended it to anyone with a friend to play against regularly.[^ref-23]
 
@@ -130,30 +137,32 @@ CU Amiga's June 1994 issue added a third coverdisk carrying "a full, playable ma
 
 **Amiga Format**'s Stephen Bradley gave 68%. His verdict reads: "A couple of fatal flaws in the programming detract from an otherwise fast and playable football sim. Sierra Soccer doesn't break boundaries but in one-player mode it's a decent enough platformer." The word "platformer" is the magazine's own.[^ref-26][^ref-27]
 
-**Amiga Power** gave the lowest score, 62%.[^ref-8][^ref-28]
+**Amiga Power** gave 62%.[^ref-8][^ref-28]
+
+**The Games Machine** (Italy, issue 65, June 1994) gave 93%. Mirko "TMB" Marangoni wrote that it was "la migliore simulazione del genere uscita quest'anno", the best simulation of its kind to come out that year.[^ref-38][^ref-24]
 
 **Amiga Joker** (70%) was a German-language review; its spec box lists the game as fully German, with on-screen text and manual in German.[^ref-26][^ref-29]
 
 ### Market Context
 
-*Sierra Soccer* entered a crowded Amiga football market. Amiga Computing opened its review with "The first World Cup football game out of the starting blocks is Sierra Soccer", and named *Sensible Soccer* and *Goal!* as the benchmarks every new football game would be compared against.[^ref-23] CU Amiga argued that the steep learning curves of *Sensible Soccer* and *Kick Off* were what gave those games their staying power, and that *Sierra Soccer* traded that for instant playability.[^ref-20]
+*Sierra Soccer* entered a crowded Amiga football market. Amiga Computing opened its review with "The first World Cup football game out of the starting blocks is Sierra Soccer", and said of *Sensible Soccer* and *Goal!* that they "must remain firmly in your games collection until you die".[^ref-23] CU Amiga argued that the steep learning curves of *Sensible Soccer* and *Kick Off* were what gave those games their staying power, and that *Sierra Soccer* traded that for instant playability.[^ref-20]
 
-Lemon Amiga records an average magazine rating of 80% from 10 reviews, ranging from 62% (Amiga Power) to 92% (Amiga Concept).[^ref-6]
+Lemon Amiga records an average magazine rating of 80% from 10 reviews, while MobyGames lists 12 critic ratings averaging 70%, from 50% (Amiga Games) to 87% (CU Amiga).[^ref-6][^ref-39]
 
 ### Modern Assessment
 
 **Aggregate Scores:**
-- **MyAbandonware:** 3.8/5 (4 votes) as of November 2026[^ref-1]
-- **Lemon Amiga:** 7.45/10 user rating (38 votes)[^ref-6]
+- **MyAbandonware:** 3.8/5 (4 votes)[^ref-1]
+- **Lemon Amiga:** 7.44/10 user rating (39 votes)[^ref-6]
 - **OpenRetro:** 7.9/10[^ref-5]
 
 ## Development
 
 ### Development Team
 
-Dunn's CV dates the project to 1993-1994 and describes the game as an original 3D overhead arcade football simulation based on the 1994 World Cup.[^ref-24] Amiga Power ran an in-depth preview in issue 36 (April 1994).[^ref-35]
+Dunn's CV dates the project to 1993-1994 and describes the game as an original 3D overhead arcade football simulation based on the 1994 World Cup.[^ref-24] Amiga Power ran an in-depth preview in issue 36 (April 1994), previewing the game as Sierra World Cup Soccer 94.[^ref-35]
 
-The credits list contributors from Dynamix, Coktel Vision and Sierra On-Line UK, but the core of the game was the work of one person, Steven A. Dunn.[^ref-21][^ref-24] Hall of Light's 2008 entry likewise lists Steven Dunn under coder, graphician and misc artist, with Mark Dunn as a further coder.[^ref-25]
+The credits list contributors from Dynamix, Coktel Vision and Sierra On-Line UK, but the core of the game was the work of one person, Steven A. Dunn.[^ref-21][^ref-24] Hall of Light likewise lists Steven Dunn under coder, graphician and misc artist, with Mark Dunn as a further coder.[^ref-25]
 
 **Steven A. Dunn:**
 - Design
@@ -253,7 +262,7 @@ The Dynamix fan wiki describes *Sierra Soccer: World Challenge Edition* as the l
 
 ### Critical Perspective
 
-Although it was marketed under the Sierra and Dynamix names, the game was mostly one designer's work. Steven A. Dunn is credited with design, programming, art design and sound effects, while Dynamix and Coktel Vision supplied animation, music and production support.[^ref-21] Dunn's own CV says music and some graphics were provided by Dynamix.[^ref-24] Its reviews ranged from 62% to 92%, averaging 80%.[^ref-6]
+Although it was marketed under the Sierra and Dynamix names, the game was mostly one designer's work. Steven A. Dunn is credited with design, programming, art design and sound effects, while Dynamix and Coktel Vision supplied animation, music and production support.[^ref-21] Dunn's own CV says music and some graphics were provided by Dynamix.[^ref-24] Its reviews ranged from 50% to 93%.[^ref-6][^ref-38][^ref-39]
 
 ### Preservation Status
 
@@ -292,7 +301,7 @@ The game is preserved through various Amiga preservation efforts:[^ref-1][^ref-6
 
 ## References
 
-[^ref-1]: [MyAbandonware – Sierra Soccer: World Challenge Edition](https://www.myabandonware.com/game/sierra-soccer-world-challenge-edition-7ix) – Publisher Sierra On-Line, 1994 release, Amiga platform, user rating 3.75/5 (4 votes)
+[^ref-1]: [MyAbandonware – Sierra Soccer: World Challenge Edition](https://www.myabandonware.com/game/sierra-soccer-world-challenge-edition-7ix) – Publisher Sierra On-Line, 1994 release, Amiga platform, user rating 3.8/5 (4 votes)
 [^ref-2]: [MobyGames – Sierra Soccer: World Challenge Edition](https://www.mobygames.com/game/55121/sierra-soccer-world-challenge-edition/) – Description (unlicensed World Cup '94, six attributes, angled top-down view, friendly/training modes, changed names), specs (1 MB, 1-8 players, hot seat), UK release
 [^ref-3]: [Dynamix Wiki – Sierra Soccer: World Challenge Edition](https://dynamix.fandom.com/wiki/Sierra_Soccer:_World_Challenge_Edition) – Fan wiki: European-market Amiga release, "the last title Sierra published for the platform"
 [^ref-4]: [LaunchBox Games Database – Sierra Soccer](https://gamesdb.launchbox-app.com/games/details/73025-sierra-soccer-world-challenge-edition) – 4000+ animation frames, up to eight players in tournament, A1200 3D crowd
@@ -301,14 +310,14 @@ The game is preserved through various Amiga preservation efforts:[^ref-1][^ref-6
 [^ref-7]: [GamesVoyager (GamesNostalgia) – Sierra Soccer](https://gamesvoyager.com/files/sierra-soccer-world-challenge-edition) – Download preservation
 [^ref-8]: [Amiga Magazine Rack – CU Amiga review entry (Jun 1994)](https://amr.abime.net/review_10090) – CU Amiga 87%, cost £25.99; lists all other magazine scores and reviewers
 [^ref-9]: [Amiga Magazine Rack – The One Amiga review (June 1994)](https://amr.abime.net/review_9395) – Simon Byron reviewer, 83% score, cost £24.99
-[^ref-13]: [Giant Bomb – Sierra Soccer](https://giantbomb.com/wiki/Games/Sierra_Soccer) – Amiga, 1994, developer Dynamix, publisher Sierra
+[^ref-13]: [Giant Bomb – Sierra Soccer](https://giantbomb.com/wiki/Games/Sierra_Soccer) – Amiga, 1994, "released in 1994 by sierra"; places the game between Striker and Sensible Soccer
 [^ref-14]: [ExoticA – Sierra Soccer Music](https://www.exotica.org.uk/wiki/Sierra%20Soccer%20-%20World%20Challenge%20Edition) – Music preservation, composer Charles Callet
 [^ref-20]: [CU Amiga issue 52 (June 1994), Sierra Soccer review by Tony Dillon – Internet Archive](https://archive.org/details/cuamiga-magazine-052) – 87%; quotes on playability, controls, animation, set pieces, A1200 crowd
 [^ref-21]: [MobyGames – Sierra Soccer: World Challenge Edition Amiga credits](https://www.mobygames.com/game/55121/sierra-soccer-world-challenge-edition/credits/amiga/) – Full credits: Steven A. Dunn, Dynamix intro/animation, Coktel production/music, translators
 [^ref-22]: [Lemon Amiga – Sierra Soccer cheats](https://www.lemonamiga.com/cheat/sierra-soccer-world-challenge-edition/2761) – Penalty-stopping wall and bouncy blue field cheats
-[^ref-23]: [Amiga Computing issue 75 (July 1994), Sierra Soccer review – Internet Archive](https://archive.org/details/amiga-computing-magazine-075) – 24 teams, referee cards/physio, "damn fine game", two-player mode praise
+[^ref-23]: [Amiga Computing issue 75 (July 1994), Sierra Soccer review – Internet Archive](https://archive.org/details/amiga-computing-magazine-075) – 24 teams, referee cards/physio, "damn fine game", two-player mode praise; Sensible Soccer and Goal "must remain firmly in your games collection until you die"
 [^ref-24]: [Steven Dunn – personal CV](http://www.stevendunn.com/) – 1993-1994 Sierra Soccer entry: designed and programmed to his own spec, all coding including FMV, music and some graphics provided by Dynamix
-[^ref-25]: [Hall of Light – Sierra Soccer: World Challenge Edition (Wayback, April 2008)](https://web.archive.org/web/20080416222149/http://hol.abime.net/1922) – Developer Dynamix, publisher Sierra, 2 disks, 8 players (2 simultaneous), English/French/German, ECS/OCS, coders Mark and Steven Dunn, artists Steven Dunn and Thomas Van Velkinburgh, music Charles Callet
+[^ref-25]: [Hall of Light – Sierra Soccer: World Challenge Edition](https://web.archive.org/web/20080416222149/http://hol.abime.net/1922) – Developer Dynamix, publisher Sierra, 2 disks, 8 players (2 simultaneous), English/French/German, ECS/OCS, coders Mark and Steven Dunn, artists Steven Dunn and Thomas Van Velkinburgh, music Charles Callet
 [^ref-26]: [Amiga Reviews – Sierra Soccer](https://amigareviews.leveluphost.com/sierraso.htm) – Transcribed reviews: Amiga Format 68% (Bradley, "decent enough platformer", £24.99), Amiga Joker (German text and manual), Amiga Computing (Maddock, Gold Award image)
 [^ref-27]: [Amiga Magazine Rack – Amiga Format 60 review](https://amr.abime.net/review_3066) – 68%, Stephen Bradley, p.80, £24.99, programmer Steven Dunn
 [^ref-28]: [Amiga Magazine Rack – Amiga Power 38 review](https://amr.abime.net/review_1567) – 62%, Steve McGill and Stuart Campbell, pp.38-39, £24.99
@@ -321,3 +330,5 @@ The game is preserved through various Amiga preservation efforts:[^ref-1][^ref-6
 [^ref-35]: [Amiga Magazine Rack – Amiga Power 36 preview](https://amr.abime.net/review_19824) – In-depth preview, April 1994, Steve McGill, p.18
 [^ref-36]: [GameFAQs – Sierra Soccer: World Challenge Edition release data](https://gamefaqs.gamespot.com/amiga/997978-sierra-soccer-world-challenge-edition/data) – Developer Dynamix, publisher Sierra On-Line, Europe, 1994, Sports > Team > Soccer > Sim
 [^ref-37]: [WHDLoad – Sierra Soccer (Dynamix) install](https://www.whdload.de/games/SierraSoccer.html) – Install package created 2012-01-20, authors JOTD & StingRay; applies to Sierra Soccer: World Challenge Edition (c) 1994 Dynamix; full load from HD, protection removed
+[^ref-38]: [The Games Machine (Italy) issue 65, June 1994, Sierra Soccer review by Mirko "TMB" Marangoni – Internet Archive](https://archive.org/details/the-games-machine-italia-65/page/n102) – Review score 93 (Globale); "è la migliore simulazione del genere uscita quest'anno"
+[^ref-39]: [MobyGames – Sierra Soccer: World Challenge Edition critic reviews](https://www.mobygames.com/game/55121/sierra-soccer-world-challenge-edition/reviews/) – Critic list, average 70% from 12 ratings: CU Amiga 87, The One Amiga 83, Play Time 81, Amiga Computing 80, ASM 75, Power Play 74, Amiga Joker 70, Amiga Format 68, Amiga Power 62, CVG 58, Independent Zin 55, Amiga Games 50
