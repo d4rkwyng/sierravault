@@ -10,14 +10,14 @@ series: NASCAR Racing
 engine: Papy3D
 protagonist: Player-created driver
 sierra_lineage: Core Sierra
-last_updated: '2026-11-13'
+last_updated: '2026-12-14'
 description: NASCAR Racing 2003 Season (commonly abbreviated as NR2003) is a stock
   car racing simulator developed by Papyrus Design Group and published by Sierra.
 tags: [2000s, nascar-racing, racing, sierra]
 ---
 # NASCAR Racing 2003 Season
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -107,12 +107,12 @@ Two decades after release, NASCAR Racing 2003 Season continues to be regarded as
 
 Community sentiment remains overwhelmingly positive. "22 years and this title still holds up remarkably well. Nothing released since has measured up to the quality of this game," commented one GOG wishlist user.[^ref-7] "The greatest representation of NASCAR in gaming history. Infinitely moddable, infinitely customizable," praised another.[^ref-7]
 
-The game maintains an active speedrunning community with 284 total runs submitted by 47 players across 35 different track categories (as of November 2026).[^ref-21]
+The game maintains an active speedrunning community with 284 total runs submitted by 47 players across 35 different track categories.[^ref-21]
 
 **Aggregate Scores:**
 - **Metacritic:** 89/100 (18 critic reviews)[^ref-1][^ref-17]
-- **MobyGames:** 8.0 Moby Score, 84% critics average (15 ratings), 3.9/5 players (20 ratings)[^ref-2]
-- **MyAbandonware:** 4.52/5[^ref-22]
+- **MobyGames:** 8.0 Moby Score, 84% critics average (16 ratings), 3.9/5 players (20 ratings)[^ref-2]
+- **MyAbandonware:** 4.5/5 (633 votes)[^ref-22]
 
 ## Development
 
@@ -203,7 +203,7 @@ The game has several known compatibility issues:
 - The OpenGL renderer is unsupported and may not work on all cards and system configurations[^ref-31]
 - Some Kenwood CD drives fail to start the game (the drive spins and stops); Kenwood issued firmware updates for this[^ref-13]
 
-The Mac OS X version does not work on macOS Catalina (10.15) or later due to removal of 32-bit application support.[^ref-9] Additionally, as of 2020, the Mac version cannot run on emulators due to heavy reliance on OpenGL for 3D graphics.[^ref-32]
+The Mac OS X version does not work on macOS Catalina (10.15) or later due to removal of 32-bit application support.[^ref-9] The Macintosh Repository notes that the Mac version cannot run on emulators due to heavy reliance on OpenGL for 3D graphics.[^ref-32]
 
 Modern installations require several patches and workarounds, including a no-CD patch, 4GB virtual memory patch to expand the original 2GB limit, and DirectX 8 to DirectX 9 updates.[^ref-36]
 
@@ -263,7 +263,7 @@ In May 2003, Sierra released a free downloadable track pack containing three fic
 
 ### Collections
 
-Original physical copies remain collectible, with complete copies commanding prices around $45 and new copies around $83 (as of November 2026).[^ref-43]
+Original physical copies remain collectible, with complete copies commanding prices around $43 and new copies around $86.[^ref-43]
 
 ### Related Publications
 
@@ -342,7 +342,7 @@ Its net code and replay system were among the strengths iRacing built on when it
 [^ref-32]: [Macintosh Repository](https://www.macintoshrepository.org/19651-nascar-racing-2003-season) – Mac specifications, version info, compatibility
 [^ref-33]: [The Cutting Room Floor – NR2003](https://tcrf.net/NASCAR_Racing_2003_Season) – cut content, unused audio, easter eggs
 [^ref-34]: [Wayback Machine – GameSpot Archive](https://web.archive.org/web/20041213035309/http://www.gamespot.com/pc/driving/nascarracing2003season/review.html) – cut features, review details
-[^ref-35]: GamePressure – Patch Download, gamepressure.com (link removed: the page's patch sidebar promotes 18+ uncensor patches) – patch version, improvements
+[^ref-35]: GamePressure – Patch Download, gamepressure.com – patch version, improvements
 [^ref-36]: [Dr. Noise Paints – Installation Guide](https://drnoisepaints.com/index.php/how-tos/installing-nr2003-in-2022/) – modern installation, patches needed
 [^ref-38]: [GameSpot – History of Papyrus](https://www.gamespot.com/articles/history-of-papyrus-racing-games/1100-6103365/) – company history, closure
 [^ref-39]: [Wayback Machine – MobyGames Papyrus](https://web.archive.org/web/20230531012142/https://www.mobygames.com/company/6/papyrus-design-group-inc/) – company closure context
