@@ -53,7 +53,7 @@ Although the game carries the PGA name, and MobyGames groups it with "PGA licens
 
 ### Contemporary Reviews
 
-The Titanium Edition got little separate coverage. MobyGames lists 77% from 3 ratings; individual reviews are not itemised[^ref-19]. No Titanium Edition review from GameSpot was found. The GameSpot score sometimes attached to this title belongs to the original PGA Championship Golf 2000.
+The Titanium Edition got little separate coverage. MobyGames lists a 77% critic average from three German magazines: GameStar (79%), PC Games (78%) and PC Action (74%)[^ref-19]. The GameSpot score sometimes attached to this title belongs to the original PGA Championship Golf 2000.
 
 Gameswelt's Tobias Straßer reviewed the German-titled release "PGA Championship Golf 2001" on January 24, 2002. He called it "für sein Genre ein wirklich sehr gutes Spiel" (a really very good game for its genre) and described the graphics as low-level, with the game running in a window, a static environment and trees that cannot be seen through. He also covered the TrueSwing and three-click swing options, the multiplayer modes and the course editor[^ref-43]. The review does not say which edition's content it covers.
 
@@ -61,7 +61,10 @@ The new courses themselves were well received by players. Reviewing the later Co
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| MobyGames (critic average) | 77% | Listed from 3 ratings; individual reviews not itemised[^ref-19] |
+| MobyGames (critic average) | 77% | From 3 ratings[^ref-19] |
+| GameStar (Germany) | 79% | Via MobyGames[^ref-19] |
+| PC Games (Germany) | 78% | Via MobyGames[^ref-19] |
+| PC Action (Germany) | 74% | Via MobyGames[^ref-19] |
 
 The game is rated "Everyone" by the ESRB and "0" by the USK[^ref-33].
 
@@ -104,25 +107,25 @@ The minimum requirements are Windows 95, an Intel Pentium, 32 MB of RAM and a 4X
 
 ## References
 
-[^ref-11]: [GameSpot – In Stores: PGA Championship Golf 2000 Titanium](https://www.gamespot.com/articles/in-stores-pga-championship-golf-2000-titanium/1100-2663592/) – Trey Walker, December 11, 2000; developer Headgate Studios, seven new courses, free upgrade, US$29.99 ([archived copy of original URL](https://web.archive.org/web/20050318084944/http://www.gamespot.com/pc/sports/pgachampionshipgolf2000/news_2663592.html))
+[^ref-11]: [GameSpot – In Stores: PGA Championship Golf 2000 Titanium](https://www.gamespot.com/articles/in-stores-pga-championship-golf-2000-titanium/1100-2663592/) – Trey Walker, December 11, 2000; developer Headgate Studios, seven new courses, free upgrade, US$29.99 ([earlier copy](https://web.archive.org/web/20050318084944/http://www.gamespot.com/pc/sports/pgachampionshipgolf2000/news_2663592.html))
 [^ref-12]: [Giant Bomb – PGA Championship Golf 2000: Titanium Edition](https://www.giantbomb.com/pga-championship-golf-2000-titanium-edition/3030-1325/) – Developer Headgate Studios Inc., publisher Sierra, release 2000
-[^ref-19]: [MobyGames – Reviews](https://www.mobygames.com/game/3068/pga-championship-golf-2000-titanium-edition/reviews/) – Critic average 77% based on 3 ratings
+[^ref-19]: [MobyGames – Reviews](https://www.mobygames.com/game/3068/pga-championship-golf-2000-titanium-edition/reviews/) – Critic average 77% based on 3 ratings: GameStar (Germany) 79%, PC Games (Germany) 78%, PC Action (Germany) 74%
 [^ref-21]: [MobyGames – Releases](https://www.mobygames.com/game/3068/pga-championship-golf-2000-titanium-edition/releases/) – 2000 US release and 2001 German release; Headgate Studios Inc. / Sierra On-Line, Inc.
 [^ref-23]: [The Sierra Chest – General](https://sierrachest.com/index.php?a=games&id=585&title=golf-2000-titanium&fld=general) – Developer Headgate Studios, publisher Sierra Sports, first release listed as 2001-01-01
 [^ref-27]: [Wikipedia – PGA Championship Golf 2000](https://en.wikipedia.org/wiki/PGA_Championship_Golf_2000) – Base game; no professional PGA golfers included
-[^ref-28]: [Computer Games Strategy Plus – Sierra releases PGA Championship Golf Titanium Edition (archived)](https://web.archive.org/web/20030530105943/http://www.cdmag.com/articles/031/044/pga2000.html) – December 16, 2000; course list, daily course releases, Justin Kubiak quote
+[^ref-28]: [Computer Games Strategy Plus – Sierra releases PGA Championship Golf Titanium Edition](https://web.archive.org/web/20030530105943/http://www.cdmag.com/articles/031/044/pga2000.html) – December 16, 2000; course list, daily course releases, Justin Kubiak quote
 [^ref-29]: [MobyGames – PGA Championship Golf 2000: Titanium Edition](https://www.mobygames.com/game/3068/pga-championship-golf-2000-titanium-edition/) – Description (7 courses, 20 in German release, Course Architect art library, multiplayer); "PGA licensees" group
 [^ref-30]: [The Sierra Chest – Packaging & content](https://sierrachest.com/index.php?a=games&id=585&title=golf-2000-titanium&fld=box) – US box, UPC-A 0-20626-71191-3; manual, QRC and errata scans
 [^ref-31]: [Wikipedia – EA Salt Lake](https://en.wikipedia.org/wiki/EA_Salt_Lake) – Headgate Studios acquired by EA December 1, 2006 and renamed EA Salt Lake
 [^ref-32]: [Eurogamer – PGA Championship Golf 2000 review](https://www.eurogamer.net/pga2k) – Base-game review; TrueSwing 3 mouse swing
 [^ref-33]: [MobyGames – Specs](https://www.mobygames.com/game/3068/pga-championship-golf-2000-titanium-edition/specs/) – Windows 95, Pentium, 32 MB, 4X CD-ROM, 640×480, 3D accelerator, Internet/LAN/modem, ESRB Everyone, USK 0
-[^ref-34]: [Sierra Sports – PGA Championship Golf 2000 / Titanium Edition (archived February 10, 2001)](https://web.archive.org/web/20010210004305/http://www.sierrasports.com/golf2000/index.html) – "an additional 7 courses for a total 20 courses"; patch updating the original PGA Golf 2000 to version 3.2.7.1
-[^ref-35]: [Sierra Sports – PGA Championship Golf Titanium Edition courses (archived December 10, 2000)](https://web.archive.org/web/20001210073600/http://www.sierrasports.com/golf2000/courses.html) – The seven new courses and their designers; PGA 2000 courses and Sierra Sports originals included
-[^ref-36]: [Sierra Sports – Home page (archived June 9, 2001)](https://web.archive.org/web/20010609085928/http://www.sierrasports.com/) – "an additional 7 courses for a total 20 courses"; Titanium courses with designer credits
+[^ref-34]: [Sierra Sports – PGA Championship Golf 2000 / Titanium Edition](https://web.archive.org/web/20010210004305/http://www.sierrasports.com/golf2000/index.html) – "an additional 7 courses for a total 20 courses"; patch updating the original PGA Golf 2000 to version 3.2.7.1
+[^ref-35]: [Sierra Sports – PGA Championship Golf Titanium Edition courses](https://web.archive.org/web/20001210073600/http://www.sierrasports.com/golf2000/courses.html) – The seven new courses and their designers; PGA 2000 courses and Sierra Sports originals included
+[^ref-36]: [Sierra Sports – Home page](https://web.archive.org/web/20010609085928/http://www.sierrasports.com/) – "an additional 7 courses for a total 20 courses"; Titanium courses with designer credits
 [^ref-37]: [The Sierra Help Pages – PGA Championship Golf Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/PGAChampionshipGolfUpdates.html) – Patch archive; 3.2.7.1 "includes seven new courses"; 3.3.4.5 covers PGA 2000 and Titanium Edition; German patch
-[^ref-38]: [SportPlanet – Planet CyberGolf: PGA 2000 Collectors Edition (archived)](https://web.archive.org/web/20011201135531/http://www.sportplanet.com/features/articles/cybergolf/113001/) – John Cauthen, November 30, 2001; quote is on [page 2 (GameSpy archive mirror)](https://gamespy-archives.quaddicted.com/sites/www.sportplanet.com/features/articles/cybergolf/113001/index2.shtml.html)
+[^ref-38]: [SportPlanet – Planet CyberGolf: PGA 2000 Collectors Edition](https://web.archive.org/web/20011201135531/http://www.sportplanet.com/features/articles/cybergolf/113001/) – John Cauthen, November 30, 2001; quote is on [page 2 (GameSpy archive mirror)](https://gamespy-archives.quaddicted.com/sites/www.sportplanet.com/features/articles/cybergolf/113001/index2.shtml.html)
 [^ref-39]: [Gameswelt – PGA Championship Golf Titanium Edition angekündigt](https://www.gameswelt.de/pga-championship-golf-2000/news/pga-championship-golf-titanium-edition-angekuendigt-60522) – Andreas Philipp, 11.12.2000; "eine kräftige Erweiterung"; owners can download one course per day from December 11
 [^ref-40]: [Electronic Arts - Headgate Studios Team Joins EA (Business Wire, November 30, 2006; PDF)](https://s204.q4cdn.com/701424631/files/doc_news/2006/11/1/313912.pdf) – EA announced on November 30, 2006 that the Headgate Studios development team had joined EA; team remains in Bountiful, Utah
-[^ref-41]: [CNET Gamecenter – PGA Championship Golf 2000 review (archived)](https://web.archive.org/web/20001029055452/http://gamecenter.com/Reviews/Item/0,6,0-4344,00.html) – Jason Ocampo, June 20, 2000; "There are 13 courses in the game"
+[^ref-41]: [CNET Gamecenter – PGA Championship Golf 2000 review](https://web.archive.org/web/20001029055452/http://gamecenter.com/Reviews/Item/0,6,0-4344,00.html) – Jason Ocampo, June 20, 2000; "There are 13 courses in the game"
 [^ref-42]: [Gameswelt – PGA Championship Golf 2001 (feature list, page 1)](https://www.gameswelt.de/pga-championship-golf-2001/test/pga-championship-golf-2001-3386) – German-titled release; "20 komplett neue Kurse (insgesamt nun 33 Kurse)"
 [^ref-43]: [Gameswelt – PGA Championship Golf 2001 review (pages 1–2)](https://www.gameswelt.de/pga-championship-golf-2001/test/pga-championship-golf-2001-3386/2) – Tobias Straßer, 24.01.2002; review of the German-titled release; "für sein Genre ein wirklich sehr gutes Spiel"
