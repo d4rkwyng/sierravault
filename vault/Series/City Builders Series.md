@@ -7,12 +7,12 @@ first_release: 1992
 last_release: 2023
 total_games: 12
 genre: "City-Building Strategy"
-last_updated: '2026-11-12'
+last_updated: '2026-12-14'
 ---
 
 # City Builders Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -70,7 +70,7 @@ Triskell Interactive pitched a city-building game to Dotemu, which asked whether
 
 ## Playing Today
 
-Checked against the GOG catalog and the Steam store API on November 11, 2026. A New Era is a 2023 remake of *Pharaoh* and its *Cleopatra* expansion (see above); the others are the original releases, sold on one or both stores.
+A New Era is a 2023 remake of *Pharaoh* and its *Cleopatra* expansion (see above); the others are the original releases, sold on one or both stores.
 
 | Game | GOG | Steam |
 |------|-----|-------|
@@ -129,8 +129,8 @@ Checked against the GOG catalog and the Steam store API on November 11, 2026. A 
 [^ref-37]: [Steam — Caesar IV](https://store.steampowered.com/app/517810/) — store page; Tilted Mill Entertainment / Activision
 [^ref-38]: [Steam — Pharaoh + Cleopatra](https://store.steampowered.com/app/564530/) — store page; Impressions Games / Activision
 [^ref-39]: [Steam — Zeus + Poseidon](https://store.steampowered.com/app/566050/) — store page; Impressions Games / Activision
-[^ref-40]: [Steam — Children of the Nile: Enhanced Edition](https://store.steampowered.com/app/17100/) — store page; Tilted Mill Entertainment; Steam release date July 8, 2008
-[^ref-41]: [Steam — Children of the Nile: Alexandria](https://store.steampowered.com/app/17120/) — store page; Tilted Mill Entertainment; Steam release date September 22, 2008
+[^ref-40]: [Steam — Children of the Nile: Enhanced Edition](https://store.steampowered.com/app/17100/) — store page; Tilted Mill Entertainment; release date Jul 2, 2008
+[^ref-41]: [Steam — Children of the Nile: Alexandria](https://store.steampowered.com/app/17120/) — store page; Tilted Mill Entertainment; release date Aug 28, 2008
 [^ref-42]: [Steam — Pharaoh: A New Era](https://store.steampowered.com/app/1351080/) — store page; Triskell Interactive / Dotemu; February 15, 2023
 [^ref-43]: [Cosmocover — Dotemu Announces Greek Pantheon-Themed Strategic City Builder Theos: Cities of Myth, Launching on PC in 2026](https://www.cosmocover.com/newsroom/dotemu-announces-greek-pantheon-themed-strategic-city-builder-theos-cities-of-myth-launching-on-pc-in-2026/) — press release, June 1, 2026: "Pharaoh: A New Era developer Triskell Interactive"; "A New Era's acclaimed suite of building tools also returns"
 [^ref-44]: [Steam — Theos: Cities Of Myth](https://store.steampowered.com/app/3002130/Theos_Cities_Of_Myth/) — release date Nov 4, 2026; developer Triskell Interactive; publisher Dotemu
