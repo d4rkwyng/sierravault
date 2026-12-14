@@ -10,14 +10,14 @@ series: Diablo
 engine: Diablo engine
 protagonist: The Hero (Warrior, Rogue, Sorcerer, or Monk)
 sierra_lineage: Sierra Label (Synergistic)
-last_updated: '2026-12-12'
+last_updated: '2026-12-14'
 description: 'Diablo: Hellfire is the only expansion pack released for Blizzard
   Entertainment''s 1996 action RPG Diablo, developed by Synergistic Software and published by Sierra On-Line in North America on November 24 or 25, 1997 (sources differ).'
 tags: [1990s, diablo, rpg, sierra]
 ---
 # Diablo: Hellfire
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ New item types significantly expand the equipment options available to players. 
 
 ### Contemporary Reviews
 
-Diablo: Hellfire generally received favorable reviews from the game magazines at the time, though critics noted significant shortcomings.[^ref-3] GameSpot awarded the expansion a 7.5 out of 10, with reviewer Desslock noting that "Hellfire fails to provide as compelling an experience as Diablo, but does provides a good quantity of new monsters, items, spells, and settings."[^ref-4] He particularly criticized the lack of multiplayer support as "an especially surprising omission considering that Diablo is one of the most popular multiplayer games of all time."[^ref-4]
+Diablo: Hellfire generally received favorable reviews from the game magazines at the time, though critics noted significant shortcomings.[^ref-3] MobyGames lists a critic average of 75% from 23 ratings.[^ref-15] GameSpot awarded the expansion a 7.5 out of 10, with reviewer Desslock noting that "Hellfire fails to provide as compelling an experience as Diablo, but does provides a good quantity of new monsters, items, spells, and settings."[^ref-4] He particularly criticized the lack of multiplayer support as "an especially surprising omission considering that Diablo is one of the most popular multiplayer games of all time."[^ref-4]
 
 Computer Gaming World's Scorpia gave Hellfire four stars out of five in the April 1998 issue. She listed "No multiplayer mode whatsoever" and an end boss who "is a big disappointment" among its cons, but concluded that "Hellfire is still a first-class job."[^ref-21] PC Games gave Hellfire an A- rating in Barry Brenesal's review, posted February 9, 1998.[^ref-24] Computer Games Strategy Plus also covered the expansion, with Cindy Yans reviewing it on January 16, 1998; she warned that "No multiplayer is implemented."[^ref-25] In its 1999 Premier Awards (April 1999), Computer Gaming World named Hellfire one of the "Other Add-On Finalists" for Best Add-on, an award won by StarCraft: Brood War.[^ref-22]
 
@@ -122,7 +122,7 @@ The internal conflict resulted in what Wikipedia describes as "a lot of frustrat
 
 Despite the challenging development circumstances, Hellfire introduced several improvements to the Diablo experience. Among the newer convenience features was a jog toggle in the options menu for moving more quickly around town.[^ref-6][^ref-4] New spells added further conveniences, including the Search spell, which highlights loot on the floor, and a spell that teleports the player to the nearest staircase.[^ref-6][^ref-8]
 
-Most of the new monsters use original artwork rather than recolored Diablo monsters. GameSpot judged the Demon Crypt tileset "as detailed as any of the four tilesets in Diablo," but found the Festering Nest tileset "a bit too disorienting and cluttered."[^ref-4] The new levels also came with their own music; CGW found the new graphics and music "on a par with Diablo," while GameSpot thought the mostly ambient scores did not measure up to the original's.[^ref-21][^ref-4]
+GameSpot noted that most new monsters use original artwork rather than recolored versions of Diablo's monsters.[^ref-4] It judged the Demon Crypt tileset "as detailed as any of the four tilesets in Diablo," but found the Festering Nest tileset "a bit too disorienting and cluttered."[^ref-4] The new levels also came with their own music; CGW found the new graphics and music "on a par with Diablo," while GameSpot thought the mostly ambient scores did not measure up to the original's.[^ref-21][^ref-4]
 
 ### Technical Specifications
 
@@ -208,7 +208,7 @@ Hellfire keeps the original game's town characters and their recorded lines; one
 
 ### Sales and Commercial Impact
 
-Despite the contentious development process and without Blizzard's endorsement or label, Hellfire was far and away Synergistic's most financially successful project, according to Bob Clardy as paraphrased by Polygon's David L. Craddock.[^ref-20] The expansion capitalized on Diablo's enormous popularity, providing additional content for a player base hungry for more dungeon-crawling action. However, Hellfire was not included in the Diablo Battle Chest compilation; instead, it received its own separate Diablo/Hellfire bundle release in 1998.[^ref-3][^ref-19]
+Despite the contentious development process and without Blizzard's endorsement or label, Hellfire was far and away Synergistic's most financially successful project, according to Bob Clardy as paraphrased by Polygon's David L. Craddock.[^ref-20] Polygon wrote that "the cachet of the Diablo name, coupled with the smart changes Synergistic made to the core Diablo experience, carried it to a fair critical reception."[^ref-20] However, Hellfire was not included in the Diablo Battle Chest compilation; instead, it received its own separate Diablo/Hellfire bundle release in 1998.[^ref-3][^ref-19]
 
 ### Collections
 

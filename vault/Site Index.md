@@ -775,7 +775,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1995** — [[1995 - Torin's Passage|Torin's Passage]] — Last Updated: 2026-12-11
 - **1996** — [[1996 - Lighthouse - The Dark Being|Lighthouse: The Dark Being]] — Last Updated: 2026-11-18
 - **1996** — [[1996 - Stay Tooned!|Stay Tooned!]] — Last Updated: 2026-11-19
-- **1997** — [[1997 - Diablo - Hellfire|Diablo: Hellfire]] — Last Updated: 2026-11-19
+- **1997** — [[1997 - Diablo - Hellfire|Diablo: Hellfire]] — Last Updated: 2026-12-14
 - **2001** — [[2001 - Arcanum|Arcanum: Of Steamworks & Magick Obscura]] — Last Updated: 2026-12-12
 - **2007** — [[2007 - World in Conflict|World in Conflict]] — Last Updated: 2026-12-14
 
