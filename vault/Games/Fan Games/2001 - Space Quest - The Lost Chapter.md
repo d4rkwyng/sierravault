@@ -1,7 +1,7 @@
 ---
 title: 'Space Quest: The Lost Chapter'
 release_year: 2001
-developer: Vonster Vision
+developer: Vonster D. Monster
 designer: [Vonster D. Monster (Vaughn Gosine)]
 publisher: Freeware
 genre: Adventure
@@ -10,14 +10,14 @@ series: Space Quest (Fan Game)
 engine: AGI
 protagonist: Roger Wilco
 sierra_lineage: Fan Project
-last_updated: '2026-11-11'
+last_updated: '2026-12-14'
 description: 'Space Quest: The Lost Chapter is an unofficial fan-made adventure game
   that takes place in the Space Quest universe originally created by Sierra On-Line....'
 tags: [2000s, adventure, agi, sierra, space-quest-fan-game]
 ---
 # Space Quest: The Lost Chapter
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ The game faithfully recreates the look and feel of Sierra's classic AGI-era adve
 Despite being an amateur production, The Lost Chapter drew a mixed reception: some fans and reviewers appreciated its faithful recreation of the Space Quest experience, while others found it frustrating. The game provides completely original art, story, and puzzles while paying homage to the source material[^ref-5]. Home of the Underdogs' review noted: "Amateur sequels to professional games are rarely of the same quality, and an amateur addition to the legendary Space Quest series would have a lot to live up to in the way of fan's expectations. It's actually rather good"[^ref-30].
 
 > [!info]- Game Info
-> **Developer:** Vonster Vision[^ref-5]
+> **Developer:** Vonster D. Monster (Vaughn Gosine)[^ref-2][^ref-7]
 > **Designer:** Vonster D. Monster (Vaughn Gosine)[^ref-2]
 > **Publisher:** Freeware[^ref-7]
 > **Engine:** AGI (Adventure Game Interpreter)[^ref-1]
@@ -111,7 +111,7 @@ The AGI engine presented technical limitations: Gosine noted that "AGI allows on
 
 **Development Credits:**
 - **Creator/Designer:** Vaughn Gosine (Vonster D. Monster)[^ref-2]
-- **Developer label:** Vonster Vision[^ref-5]
+- **Developer label:** Vonster D. Monster[^ref-2]; DOS Games Archive lists "Vonster Vision"[^ref-5]
 - **Engine:** Sierra AGI[^ref-2]
 
 ### Technical Achievements
@@ -178,7 +178,7 @@ Additional trivia:
 
 ### Sales and Commercial Impact
 
-As a freeware fan game, Space Quest: The Lost Chapter was never sold commercially[^ref-7]. It was released as a free download from its official website[^ref-31], and abandonware and retrogaming websites continue to host it.
+As a freeware fan game, Space Quest: The Lost Chapter was never sold commercially[^ref-7]. It was released as a free download from its official website[^ref-31], and abandonware and retrogaming websites continue to host it[^ref-5][^ref-6].
 
 ### Playing Today
 
@@ -215,22 +215,20 @@ Critics who looked at the game's faithfulness to Sierra's AGI-era design were di
 
 While opinions on its quality remain divided, it is remembered as a hit in the Space Quest fan community that helped spawn later fan games[^ref-3].
 
-## Purchase
+## Downloads
 
 **Purchase / Digital Stores**
 - Freeware fan game[^ref-7]; never sold commercially
 
-## Downloads
-
 **Download / Preservation**
-- [Official website (Wayback Machine)](https://web.archive.org/web/20190414031023/http://www.frostbytei.com/space/index.html)
+- [Official website (archived)](https://web.archive.org/web/20190414031023/http://www.frostbytei.com/space/index.html)
 - [Internet Archive (AGI Version)](https://archive.org/details/agi_space-quest-x-the-lost-chapter)
 - [MyAbandonware](https://www.myabandonware.com/game/space-quest-the-lost-chapter-c96)
 - [DOS Games Archive](https://www.dosgamesarchive.com/download/space-quest-the-lost-chapter)
 - [OldGames.sk](https://www.oldgames.sk/en/game/space-quest-the-lost-chapter/downloads)
 
 **Patches**
-- [Stack Blown Patch (official site, via Wayback Machine)](https://web.archive.org/web/20051028070140/http://www.frostbytei.com:80/space/modified_sierra_agi_2.936.zip) – Replacement AGI interpreter for stack errors on Windows 2000/ME[^ref-21]
+- [Stack Blown Patch (official site)](https://web.archive.org/web/20051028070140/http://www.frostbytei.com:80/space/modified_sierra_agi_2.936.zip) – Replacement AGI interpreter for stack errors on Windows 2000/ME[^ref-21]
 
 **Walkthroughs**
 - [GameFAQs Walkthrough](https://gamefaqs.gamespot.com/pc/917556-space-quest-the-lost-chapter/faqs/23519)
@@ -254,7 +252,7 @@ While opinions on its quality remain divided, it is remembered as a hit in the S
 
 ## References
 
-[^ref-1]: [Internet Archive – Space Quest: The Lost Chapter (AGI)](https://archive.org/details/agi_space-quest-x-the-lost-chapter) – engine, graphics style, death system, game description (from MobyGames)
+[^ref-1]: [Internet Archive – Space Quest: The Lost Chapter (AGI)](https://archive.org/details/agi_space-quest-x-the-lost-chapter) – engine, graphics style, death system, game description
 [^ref-2]: [MobyGames – Space Quest: The Lost Chapter](https://www.mobygames.com/game/54958/space-quest-the-lost-chapter/) – designer credit, release date, ratings, story setting
 [^ref-3]: [Space Quest Omnipedia – Space Quest: The Lost Chapter](https://spacequest.fandom.com/wiki/Space_Quest:_The_Lost_Chapter) – release date, developer, engine, system requirements, synopsis, fan community impact, mind-wipe explanation
 [^ref-4]: [Wikipedia – Space Quest](https://en.wikipedia.org/wiki/Space_Quest) – Space Quest 7 development and cancellation
@@ -271,19 +269,19 @@ While opinions on its quality remain divided, it is remembered as a hit in the S
 [^ref-18]: [GameFAQs – Space Quest: The Lost Chapter](https://gamefaqs.gamespot.com/pc/917556-space-quest-the-lost-chapter) – user ratings
 [^ref-19]: [Citizendium – Space Quest](https://citizendium.org/wiki/Space_Quest) – fan game creation after SQ7 cancellation, engine info
 [^ref-20]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – 1999 reorganization; Al Lowe and Scott Murphy laid off
-[^ref-21]: [Space Quest: The Lost Chapter official site – news (Wayback Machine, 2019 capture)](https://web.archive.org/web/20190414031023/http://www.frostbytei.com/space/index.html) – Vonster's posts: Feb 8 2001 update, Mar 6 2001 mouse version, Jul 18 2001 Stack Blown patch
+[^ref-21]: [Space Quest: The Lost Chapter official site – news](https://web.archive.org/web/20190414031023/http://www.frostbytei.com/space/index.html) – Vonster's posts: Feb 8 2001 update, Mar 6 2001 mouse version, Jul 18 2001 Stack Blown patch
 [^ref-22]: [Space Quest Omnipedia – Fan Timeline](https://spacequest.fandom.com/wiki/Fan_timeline) – fan timeline documentation, hair color explanation, future timeline
 [^ref-23]: [UHS Hints – Space Quest: The Lost Chapter](https://www.uhs-hints.com/uhsweb/sqtlc.php) – hint system availability
 [^ref-26]: [Space Quest Omnipedia – History](https://spacequest.fandom.com/wiki/The_Space_Quest_History) – Scott Murphy "fun death" quote, series design philosophy
 [^ref-30]: [Home of the Underdogs – Space Quest: The Lost Chapter](https://www.homeoftheunderdogs.net/game.php?id=2308) – review by Rhubarb Celestial, user rating 8.47 (90 votes), AGI Studio, inventory carried over from SQ2
-[^ref-31]: [Space Quest: The Lost Chapter official site – news archive, January 28–February 3, 2001 (Wayback Machine)](https://web.archive.org/web/20010309100622/http://frostbytei.com:80/space/2001_01_28_archive.html) – February 1, 2001 full release announcement
-[^ref-32]: [Space Quest: The Lost Chapter official site – news archive, November 26–December 2, 2000 (Wayback Machine)](https://web.archive.org/web/20010210034105/http://frostbytei.com:80/space/2000_11_26_archive.html) – November 29, 2000 demo release, December 1 update
+[^ref-31]: [Space Quest: The Lost Chapter official site – news archive, January 28–February 3, 2001](https://web.archive.org/web/20010309100622/http://frostbytei.com:80/space/2001_01_28_archive.html) – February 1, 2001 full release announcement
+[^ref-32]: [Space Quest: The Lost Chapter official site – news archive, November 26–December 2, 2000](https://web.archive.org/web/20010210034105/http://frostbytei.com:80/space/2000_11_26_archive.html) – November 29, 2000 demo release, December 1 update
 [^ref-33]: [Virtual Broomcloset – Interview with Vonster D. Monster](https://wiw.org/~jess/gosine.html) – Adventure Gamers interview by Josh Roberts: 1998 start, AGI Studio, one-man project, 255-screen limit
 [^ref-34]: [SCI Programming – Space Quest X: The Lost Chapter](http://sciprogramming.com/fangames.php?action=review&id=51) – Cloudee1's review; listed March 12, 2001
 [^ref-35]: [ScummVM – engines/agi/detection_tables.h](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/agi/detection_tables.h) – "sqx" fan-made entries: v10.0 Feb 05, v10.0 Jul 18, v1.0 March 12, 2001 (AGI mouse)
 [^ref-36]: [ScummVM – engines/agi/detection.cpp](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/agi/detection.cpp) – game ID "sqx" mapped to the title "Space Quest: The Lost Chapter"
 [^ref-37]: [Virtual Broomcloset – Space Quest fan games](https://wiw.org/~jess/fangames.html) – "the fan game that started it all"; recommends ScummVM
 [^ref-38]: [JustAdventure – Roger That! Space Quest lives in four fab freeware fan-made sequels (Greg Collins, March 15, 2012)](https://www.justadventure.com/2012/03/15/roger-that-space-quest-lives-in-four-fab-freeware-fan-made-sequels2) – review of The Lost Chapter: deaths, difficulty, 255-point score reset, borrowed sprites, three and a half Golden Mops
-[^ref-39]: [Hardcore Gaming 101 – Space Quest VI, fan games section (Wayback Machine, December 1, 2022 capture)](https://web.archive.org/web/20221201201249/http://www.hardcoregaming101.net/space-quest-vi/) – "absolutely infuriating" puzzles, "an amateur effort"
+[^ref-39]: [Hardcore Gaming 101 – Space Quest VI, fan games section](https://web.archive.org/web/20221201201249/http://www.hardcoregaming101.net/space-quest-vi/) – "absolutely infuriating" puzzles, "an amateur effort"
 [^ref-40]: [Home of the Underdogs – Space Quest 0: Replicated](https://www.homeoftheunderdogs.net/game.php?id=4484) – compares Space Quest 0 with The Lost Chapter
 [^ref-41]: [Space Quest Omnipedia – Space Quest 0 Review](https://spacequest.fandom.com/wiki/Space_Quest_0_Review) – "Space Quest 2.5: the Lost Chapter"; AGI fan games

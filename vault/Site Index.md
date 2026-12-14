@@ -336,7 +336,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 ## Fan Games
 
 - **2001** — [[2001 - King's Quest I VGA Remake|King's Quest I: Quest for the Crown VGA Remake]] — Last Updated: 2026-11-12
-- **2001** — [[2001 - Space Quest - The Lost Chapter|Space Quest: The Lost Chapter]] — Last Updated: 2026-11-11
+- **2001** — [[2001 - Space Quest - The Lost Chapter|Space Quest: The Lost Chapter]] — Last Updated: 2026-12-14
 - **2002** — [[2002 - King's Quest II+ - Romancing the Stones|King's Quest II: Romancing the Stones]] — Last Updated: 2026-11-12
 - **2003** — [[2003 - Space Quest 0 - Replicated|Space Quest 0: Replicated]] — Last Updated: 2026-12-13
 - **2006** — [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III: To Heir Is Human (Infamous Adventures Remake)]] — Last Updated: 2026-11-15
