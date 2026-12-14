@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: SCI2
 protagonist: Gabriel Knight
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-14'
 composer: [Robert Holmes]
 description: 'Gabriel Knight: Sins of the Fathers is a point-and-click adventure game
   developed and published by Sierra On-Line, released on December 17, 1993. Designed
@@ -19,7 +19,7 @@ tags: [1990s, adventure, gabriel-knight, jane-jensen, sci, sierra]
 ---
 # Gabriel Knight: Sins of the Fathers
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -108,7 +108,7 @@ MobyGames player reviewers hold the game in similar regard. Ray Soderlund writes
 
 **Aggregate Scores:**
 - **MobyGames:** 87% critics average (39 ratings)[^ref-35]
-- **IMDB:** 8.9 / 10 (827 user ratings, as of September 2026)[^ref-66]
+- **IMDB:** 8.9 / 10 (827 user ratings)[^ref-66]
 - **GameRankings:** 93% (based on 5 media outlets)[^ref-67][^ref-2]
 - **Adventure Gamers:** 5/5[^ref-46]
 - **Adventure Classic Gaming:** 5/5[^ref-3]
@@ -353,7 +353,7 @@ Tim Curry, who voiced Gabriel Knight, died on August 25, 2026, at the age of 80.
 **Download / Preservation**
 
 **Manuals & Extras**
-- Manual PDF (36 pages) included with GOG release[^ref-20]
+- Manual PDF included with GOG release[^ref-20]
 - Since October 2026, GOG's goodies also include the Gabriel Knight: Sins of the Fathers graphic novel, the making-of documentary and the original trailer[^ref-68]
 
 ## See Also
@@ -386,35 +386,35 @@ Tim Curry, who voiced Gabriel Knight, died on August 25, 2026, at the age of 80.
 [^ref-26]: [GameFAQs – Gabriel Knight: Sins of the Fathers FAQ/Walkthrough](https://gamefaqs.gamespot.com/pc/562666-gabriel-knight-sins-of-the-fathers/faqs/1857) — Walkthrough of the original release: Days 1–10, New Orleans/Germany/Africa locations, save-or-betray Malia ending choice, 342-point maximum
 [^ref-27]: [Sierra Help – Gabriel Knight: Sins of the Fathers Help](https://sierrahelp.com/Games/GabrielKnight/GK1Help.html) — Timer-related problems and the recommended NewRisingSun patch
 [^ref-35]: [MobyGames – Gabriel Knight: Sins of the Fathers Reviews](https://www.mobygames.com/game/116/gabriel-knight-sins-of-the-fathers/reviews/) — Critic average 87% (39 ratings); player reviews by Ray Soderlund (2000: "proof that computer games can be an artform," original release "could not be completed"), Unicorn Lynx (2011: "hand-painted graphic style"), Zovni (2004: "finest Sierra adventure ever made")
-[^ref-37]: [Just Adventure – Gabriel Knight Review (Katie Scarlett, archived)](https://web.archive.org/web/20080511224951/http://justadventure.com/reviews/GK1/GK1_Review.shtm) — "Myst push-the-button, flip-the-switch" passage, grade-A review, comic prologue set in 1693 following Gunter Ritter
-[^ref-39]: [Quandary – Gabriel Knight Review by Rosemary Young (archived)](https://web.archive.org/web/20080623200454/http://www.quandaryland.com/jsp/dispArticle.jsp?index=180) — "All time favourites" and "Dumb cursor... but very satisfying" passages
-[^ref-40]: [Reddit – Jane Jensen IAmA (archived)](https://web.archive.org/web/20140121092619/http://www.reddit.com/r/IAmA/comments/tla3z/i_am_jane_jensen_creator_of_gabriel_knight_gray/c4nl8ew) — Jensen citing Angel Heart as GK1 inspiration and Downtown (Abbey) as Anglophile Adventure inspiration
+[^ref-37]: [Just Adventure – Gabriel Knight Review (Katie Scarlett)](https://web.archive.org/web/20080511224951/http://justadventure.com/reviews/GK1/GK1_Review.shtm) — "Myst push-the-button, flip-the-switch" passage, grade-A review, comic prologue set in 1693 following Gunter Ritter
+[^ref-39]: [Quandary – Gabriel Knight Review by Rosemary Young](https://web.archive.org/web/20080623200454/http://www.quandaryland.com/jsp/dispArticle.jsp?index=180) — "All time favourites" and "Dumb cursor... but very satisfying" passages
+[^ref-40]: [Reddit – Jane Jensen IAmA](https://web.archive.org/web/20140121092619/http://www.reddit.com/r/IAmA/comments/tla3z/i_am_jane_jensen_creator_of_gabriel_knight_gray/c4nl8ew) — Jensen citing Angel Heart as GK1 inspiration and Downtown (Abbey) as Anglophile Adventure inspiration
 [^ref-41]: [GameFAQs – Gabriel Knight 20th Anniversary Edition FAQ](https://gamefaqs.gamespot.com/pc/734694-gabriel-knight-sins-of-the-fathers-20th-anniversary-edition/faqs/73980) — Detailed walkthrough confirming 362-point Master Schattenjager total
 [^ref-43]: [Sierra Chest – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition (Easter Eggs)](https://sierrachest.com/index.php?a=games&id=532&title=gabriel-knight-1-remake&fld=eggs) — Remake's Easter-egg list; notes the Anderson, Indiana and "Landshark" eggs "also appeared in the original Gabriel Knight 1"
 [^ref-44]: [Only Solitaire – "Gabriel Knight: Sins of the Fathers" retrospective review](https://onlysolitaire.substack.com/p/game-review-gabriel-knight-sins-of) — 2021 retrospective calling it "the best adventure game ever made by Sierra On-Line"
 [^ref-45]: [MobyGames – Gabriel Knight: Sins of the Fathers Releases](https://www.mobygames.com/game/gabriel-knight-sins-of-the-fathers/release-info) — Dec 17, 1993 US releases (incl. CD-ROM), 1994 France and Macintosh, 1996 SierraOriginals, July 1997 Brazil releases
-[^ref-46]: [Adventure Gamers – Gabriel Knight: Sins of the Fathers (archived 2012)](https://web.archive.org/web/20121202190654/http://www.adventuregamers.com/games/view/15492) — 5.0-star review score; system requirements (MS-DOS 5.0 or Windows 3.1, 386, 4 MB RAM, SVGA 640x480 256 color, Sound Blaster and compatibles)
+[^ref-46]: [Adventure Gamers – Gabriel Knight: Sins of the Fathers](https://web.archive.org/web/20121202190654/http://www.adventuregamers.com/games/view/15492) — 5.0-star review score; system requirements (MS-DOS 5.0 or Windows 3.1, 386, 4 MB RAM, SVGA 640x480 256 color, Sound Blaster and compatibles)
 [^ref-47]: [Sierra Help Wiki – Gabriel Knight: Sins of the Fathers Technical](https://wiki.sierrahelp.com/index.php/Gabriel_Knight:_Sins_of_the_Fathers_Technical) — NewRisingSun patch notes (Day 6 sergeant timer, African snake mound mummies)
 [^ref-48]: [Rock Paper Shotgun – Have You Played… Gabriel Knight: Sins of the Fathers?](https://www.rockpapershotgun.com/have-you-played-gabriel-knight-sins-of-fathers) — Snake-scale soft-lock; Grace Nakimura "acerbic, loyal, modest" passage
 [^ref-49]: [GK Pages – Gabriel Knight 1 Gameplay Secrets](https://gkpages.altervista.org/Gameplay/GK1_08.html) — Schloss Ritter car-accident Easter egg
 [^ref-50]: [IMDb – Gabriel Knight: Sins of the Fathers (1993)](https://www.imdb.com/title/tt0109865/) — User-submitted Goofs entry on the tape-recorder logic error
-[^ref-51]: OldGames.sk – Gabriel Knight: Sins of the Fathers (link removed: site offers in-browser play of the still-sold game) — Site rating 95%
+[^ref-51]: OldGames.sk – Gabriel Knight: Sins of the Fathers — Site rating 95%
 [^ref-52]: [GOG Database – Gabriel Knight: Sins of the Fathers](https://www.gogdb.org/product/1207658828) — GOG release date 2010-01-28; build history (version 1.1, 2018-04-23)
 [^ref-53]: [PCGamingWiki – Gabriel Knight: Sins of the Fathers - 20th Anniversary Edition](https://www.pcgamingwiki.com/wiki/Gabriel_Knight:_Sins_of_the_Fathers_-_20th_Anniversary_Edition) — Developers, publisher, Unity 5 engine
 [^ref-54]: [GameCritics – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition Review (Nick Kummert)](https://gamecritics.com/nick-kummert/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-review/) — 2015 review of the remake (7/10); calls the original "the pinnacle of Sierra's golden age"; 3D models on 2D hand-drawn backdrops; "executed unevenly," "Janky animations" passages
 [^ref-55]: [Metacritic – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://www.metacritic.com/game/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition/) — Metascore 74, "Mixed or Average" (38 critic reviews); user score 8.1 (107 ratings)
 [^ref-56]: [Phoenix Online Studios Blog](http://www.postudios.com/blog/?p=3397) — "Gabriel Knight gained a cult following, and even today we see YouTube videos of people visiting the locations of the game"
-[^ref-57]: [MobyGames – Gabriel Knight: Sins of the Fathers credits (archived 2008)](https://web.archive.org/web/20080503041749/http://www.mobygames.com/game/gabriel-knight-sins-of-the-fathers/release-info) — "Music / Sound Programming" credit list
-[^ref-58]: [Sierra Studios – The Gabriel Knight Mysteries: Overview (archived 2001)](https://web.archive.org/web/20010626195137/http://www.sierrastudios.com/games/gk1/cindex2.html) — Sierra's own award list (Computer Game Review 1994 Adventure Game of the Year; CES 1993 Best of Show); "Tormented by terrifying nightmares"
+[^ref-57]: [MobyGames – Gabriel Knight: Sins of the Fathers credits](https://web.archive.org/web/20080503041749/http://www.mobygames.com/game/gabriel-knight-sins-of-the-fathers/release-info) — "Music / Sound Programming" credit list
+[^ref-58]: [Sierra Studios – The Gabriel Knight Mysteries: Overview](https://web.archive.org/web/20010626195137/http://www.sierrastudios.com/games/gk1/cindex2.html) — Sierra's own award list (Computer Game Review 1994 Adventure Game of the Year; CES 1993 Best of Show); "Tormented by terrifying nightmares"
 [^ref-59]: [Computer Gaming World #112 (November 1993), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_112) — Johnny L. Wilson: "first time I've actually experienced fear"; "It is for mature audiences for all the right reasons"
 [^ref-60]: [Computer Gaming World #116 (March 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_116) — Charles Ardai, "A Knight in Shining Horror": "outshines any cartoon on television"
 [^ref-61]: [Computer Gaming World #119 (June 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_119) — 1994 Premier Awards: Adventure Game of the Year shared with Day of the Tentacle; Virginia Capers, Best Voice-over Acting (Female)
-[^ref-62]: [Power Unlimited Game Database (archived 2003)](https://web.archive.org/web/20030926034952/http://www.powerweb.nl/database/index.php?&query%5border%5d=datum&ending=DESC&query%5bstart%5d=460) — Entry dated 1994-04-01: Gabriel Knight, PC, 79 (Dutch)
+[^ref-62]: [Power Unlimited Game Database](https://web.archive.org/web/20030926034952/http://www.powerweb.nl/database/index.php?&query%5border%5d=datum&ending=DESC&query%5bstart%5d=460) — Entry dated 1994-04-01: Gabriel Knight, PC, 79 (Dutch)
 [^ref-63]: [MobyGames – Gabriel Knight: Sins of the Fathers credits (DOS)](https://www.mobygames.com/game/116/gabriel-knight-sins-of-the-fathers/credits/dos/) — Voice cast and roles; voice director Stuart M. Rosen; Audio Engineers (Richard and Kelli Spurgeon), Sound Effects (Braymen, Holmes, Hanley, R. Spurgeon, Seibert), Music Conversions (Grandstaff, Usher, Braymen)
 [^ref-64]: [Adventure Classic Gaming – Jane Jensen Interview (Sierra News One, 1998)](http://www.adventureclassicgaming.com/index.php/site/interviews/128/) — Posted 1 November 1999, "courtesy of Sierra News One © 1998": "I joined them in Feb. of '91."
 [^ref-65]: [Steam – Gabriel Knight: Sins of the Fathers](https://store.steampowered.com/app/495700/) — Original game's store listing: developer Sierra On-Line, publisher Activision, release date Dec 17, 1993
-[^ref-66]: [IMDb – Gabriel Knight: Sins of the Fathers (archived September 2026)](https://web.archive.org/web/20260925014345/https://www.imdb.com/title/tt0109865/) — IMDb rating 8.9/10 from 827 ratings
-[^ref-67]: [GameRankings – Gabriel Knight: Sins of the Fathers (archived 2009)](https://web.archive.org/web/20090207143808/http://www.gamerankings.com/htmlpages2/562666.asp?q=gabriel%20knight) — "Avg Ratio: 93% Based On 5 Media Outlets"
+[^ref-66]: [IMDb – Gabriel Knight: Sins of the Fathers](https://web.archive.org/web/20260925014345/https://www.imdb.com/title/tt0109865/) — IMDb rating 8.9/10 from 827 ratings
+[^ref-67]: [GameRankings – Gabriel Knight: Sins of the Fathers](https://web.archive.org/web/20090207143808/http://www.gamerankings.com/htmlpages2/562666.asp?q=gabriel%20knight) — "Avg Ratio: 93% Based On 5 Media Outlets"
 [^ref-68]: [GamingOnLinux – Five more classics join the GOG Preservation Program](https://www.gamingonlinux.com/2026/10/five-more-classics-join-the-gog-preservation-program/) — Liam Squires-Hand, October 30, 2026; GOG v2 changelog for Gabriel Knight: Sins of the Fathers 1.1 (October 29, 2026): DOS version on DOSBox, Windows version on ScummVM, launcher, cloud saves, subtitles on by default, graphic novel, making-of documentary and trailer as goodies
 [^ref-69]: [Tim Curry, Outlandish Star of 'The Rocky Horror Picture Show,' Dies at 80 (The Hollywood Reporter)](https://www.hollywoodreporter.com/movies/movie-news/tim-curry-dead-rocky-horror-picture-show-1236682015/) — Lisa de los Reyes, August 26, 2026; Tim Curry died on August 25, 2026, aged 80
 [^ref-70]: [MobyGames – Stuart Moulder credits](https://www.mobygames.com/person/6024/stuart-moulder/credits/) – "Special Thanks" for Gabriel Knight: Sins of the Fathers (1993, DOS)
