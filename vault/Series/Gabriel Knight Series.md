@@ -8,12 +8,12 @@ last_release: 2014
 total_games: 4
 unreleased_games: 1
 genre: "Adventure, Horror"
-last_updated: '2026-11-12'
+last_updated: '2026-12-14'
 ---
 
 # Gabriel Knight Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -139,7 +139,7 @@ In July 2024 Jensen said she had written "basically like the first chapter of a 
 | GK 20th Anniversary | [GOG](https://www.gog.com/game/gabriel_knight_sins_of_the_fathers_20th_anniversary_edition) / [Steam](https://store.steampowered.com/app/262000/) |
 
 ### Compatibility
-- **[ScummVM](https://www.scummvm.org/)** - Supports Sins of the Fathers and The Beast Within (GK1 and GK2). GK3 is not supported.[^ref-9]
+- **[ScummVM](https://www.scummvm.org/)** - Supports Sins of the Fathers and The Beast Within (GK1 and GK2).[^ref-9]
 - **GOG** - The GOG version of Sins of the Fathers (v2 changelog, 29 October 2026) adds the Windows version running on ScummVM with its own tuned configuration, booting in SVGA mode, alongside the DOS version running on DOSBox in VGA mode, with a launcher to pick between them. The update also added Cloud Saves to both versions, turned subtitles on by default, and added the graphic novel and a making-of documentary as downloadable extras.[^ref-31]
 
 ### Remakes & Upcoming
@@ -168,7 +168,7 @@ In July 2024 Jensen said she had written "basically like the first chapter of a 
 
 [^ref-1]: [MobyGames - Gabriel Knight series](https://www.mobygames.com/group/53/gabriel-knight-series/) – Series group 53: "based on real studies of the occult"; three graphical styles (2D, FMV, real-time 3D)
 [^ref-2]: [Wikipedia - Gabriel Knight: Sins of the Fathers](https://en.wikipedia.org/wiki/Gabriel_Knight%3A_Sins_of_the_Fathers) – Engine SCI2; "Schattenjägers" = "Shadow Hunters"; plot inspired by *Angel Heart*
-[^ref-3]: [Adventure Gamers - Gabriel Knight: Sins of the Fathers (Wayback, May 27, 2024)](https://web.archive.org/web/20240527150445/https://adventuregamers.com/games/view/15492) – 5.0 stars: "An instant, hall of fame classic"
+[^ref-3]: [Adventure Gamers - Gabriel Knight: Sins of the Fathers](https://web.archive.org/web/20240527150445/https://adventuregamers.com/games/view/15492) – 5.0 stars: "An instant, hall of fame classic"
 [^ref-4]: [Only Solitaire - Gabriel Knight Review](https://onlysolitaire.substack.com/p/game-review-gabriel-knight-sins-of) – George Starostin: CGW award "possibly the single greatest double billing in gaming history"
 [^ref-5]: [Wikipedia - Gabriel Knight: Sins of the Fathers](https://en.wikipedia.org/wiki/Gabriel_Knight%3A_Sins_of_the_Fathers) – Jane Jensen on Ken Williams and "the artistic vision"
 [^ref-6]: [The Digital Antiquarian - Gabriel Knight: Sins of the Fathers](https://www.filfre.net/2019/08/gabriel-knight-sins-of-the-fathers/) – Jimmy Maher: Ken Williams "something happier!" quote, with the caveat "even if Jensen's recollections are correct"
@@ -178,8 +178,8 @@ In July 2024 Jensen said she had written "basically like the first chapter of a 
 [^ref-10]: [Wikipedia - Gabriel Knight (series)](https://en.wikipedia.org/wiki/Gabriel_Knight) – Dean Erickson and Joanne Takahashi (GK2); Charity James (GK3); Jason Victor and Cissy Jones (2014); GK3 the final Sierra game
 [^ref-11]: [Computer Gaming World #119 (June 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_119) – Premier Awards: "the co-winners of the PREMIER Adventure Game of the Year award are Gabriel Knight: Sins of the Fathers and Day of the Tentacle"
 [^ref-12]: [Computer Gaming World #143 (June 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_143) – Premier Awards: "GAME OF THE YEAR Gabriel Knight 2: The Beast Within"; "a clear-cut choice"
-[^ref-13]: [GameRankings - Gabriel Knight: Sins of the Fathers (Wayback, February 2009)](https://web.archive.org/web/20090207143808/http://www.gamerankings.com/htmlpages2/562666.asp?q=gabriel%20knight) – "Avg Ratio: 93% Based On 5 Media Outlets"
-[^ref-14]: [GameRankings - The Beast Within (Wayback, March 2016)](https://web.archive.org/web/20160304033812/http://www.gamerankings.com/pc/198951-the-beast-within-a-gabriel-knight-mystery/) – 90.50%, based on 6 reviews
+[^ref-13]: [GameRankings - Gabriel Knight: Sins of the Fathers](https://web.archive.org/web/20090207143808/http://www.gamerankings.com/htmlpages2/562666.asp?q=gabriel%20knight) – "Avg Ratio: 93% Based On 5 Media Outlets"
+[^ref-14]: [GameRankings - The Beast Within](https://web.archive.org/web/20160304033812/http://www.gamerankings.com/pc/198951-the-beast-within-a-gabriel-knight-mystery/) – 90.50%, based on 6 reviews
 [^ref-15]: [Wikipedia - The Beast Within: A Gabriel Knight Mystery](https://en.wikipedia.org/wiki/The_Beast_Within:_A_Gabriel_Knight_Mystery) – Ludwig II and Wagner, 1870–1886; Munich; Erickson and Takahashi
 [^ref-16]: [Wikipedia - Gabriel Knight 3: Blood of the Sacred, Blood of the Damned](https://en.wikipedia.org/wiki/Gabriel_Knight_3:_Blood_of_the_Sacred,_Blood_of_the_Damned) – Metacritic 80, "favorable reviews"; CGSP and CNET adventure awards; CGW 2/5; Languedoc, Templars, Grail; Château de Blanchefort
 [^ref-17]: [Adventure Classic Gaming - Gabriel Knight: Sins of the Fathers review](http://www.adventureclassicgaming.com/index.php/site/reviews/16/) – "animations of some characters in the game are done by rotoscoping of video captured actors"
@@ -194,7 +194,7 @@ In July 2024 Jensen said she had written "basically like the first chapter of a 
 [^ref-26]: [Multiplayer.it - Gabriel Knight 4 è un progetto già avviato dall'autrice Jane Jensen](https://multiplayer.it/notizie/gabriel-knight-4-e-un-progetto-gia-avviato-dallautrice-jane-jensen-che-spera-di-poterlo-concludere.html) – Giorgio Melani, December 2025: Matt Chat interview; pitch set in Salzburg; Microsoft has shown no interest so far
 [^ref-27]: [The Digital Antiquarian - The Beast Within: A Gabriel Knight Mystery](https://www.filfre.net/2021/08/the-beast-within-a-gabriel-knight-mystery/) – Jimmy Maher: the team photographed "Munich's city center, the Wagner Museum in Bayreuth, and Neuschwanstein"; "Much of Grace's time is spent touring Neuschwanstein Castle"
 [^ref-28]: [Wikipedia - Moebius: Empire Rising](https://en.wikipedia.org/wiki/Moebius:_Empire_Rising) – "developed by Pinkerton Road Studio and Phoenix Online Studios, and published by Phoenix Online Publishing"
-[^ref-29]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Top 150 Games Of All Time", p. 65: "17. Gabriel Knight 2 … A haunting tale from Jane Jensen, the interactive Ann Rice" (spelling checked on the page image)
+[^ref-29]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Top 150 Games Of All Time", p. 65: "17. Gabriel Knight 2 … A haunting tale from Jane Jensen, the interactive Ann Rice"
 [^ref-30]: [Steam – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://store.steampowered.com/app/262000/) – Developers: Phoenix Online Studios, Pinkerton Road Studio; Publisher: Pinkerton Road Studio
 [^ref-31]: [GOG.com — Gabriel Knight: Sins of the Fathers](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers) – GOG v2 changelog (29 October 2026): "Added the Windows version running on ScummVM with its own tuned configuration, booting in SVGA mode."
-[^ref-32]: [Wikipedia - Tim Curry](https://en.wikipedia.org/wiki/Tim_Curry) – "Timothy James Curry (19 April 1946 – 25 August 2026)"; Time Extension (August 26, 2026) also reports his death at age 80 and his Gabriel Knight role
+[^ref-32]: [Wikipedia - Tim Curry](https://en.wikipedia.org/wiki/Tim_Curry) – "Timothy James Curry (19 April 1946 – 25 August 2026)"
