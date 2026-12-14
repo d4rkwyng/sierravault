@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Frisco, Texas, USA"
 notable_games: ["Borderlands", "Half-Life: Opposing Force", "Brothers in Arms"]
 parent_company: "Take-Two Interactive"
-last_updated: "2026-11-11"
+last_updated: '2026-12-14'
 ---
 # Gearbox Software
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -91,7 +91,7 @@ Gearbox's early releases were Sierra-published Half-Life expansions: Opposing Fo
 
 ## References
 
-[^ref-1]: [Gearbox Software Official About Page (Archived 2022)](https://web.archive.org/web/20220719231111/https://www.gearboxsoftware.com/about/) — "Founded in February 1999"
+[^ref-1]: [Gearbox Software Official About Page](https://web.archive.org/web/20220719231111/https://www.gearboxsoftware.com/about/) — "Founded in February 1999"
 [^ref-3]: [Wikipedia Gearbox Software](https://en.wikipedia.org/wiki/Gearbox_Software) — founders ex-Rebel Boat Rocker, February 16, 1999; Half-Life work; Brothers in Arms and Borderlands; Embracer 2021; Take-Two closing June 12, 2024; Montgomery; Steve Jones
 [^ref-7]: [MobyGames Gearbox Software](https://www.mobygames.com/company/2049/gearbox-software-llc/) — founded January 1999; Rebel Boat Rocker, 3D Realms and Bethesda backgrounds; Opposing Force, Blue Shift, Decay and the PS2 port
 [^ref-8]: [Counter-Strike Fandom Gearbox Software](https://counterstrike.fandom.com/wiki/Gearbox_Software) — founded February 16, 1999 by former Rebel Boat Rocker staff; took on Condition Zero in late May 2001; ceased development July 2002
@@ -104,12 +104,12 @@ Gearbox's early releases were Sierra-published Half-Life expansions: Opposing Fo
 [^ref-51]: [Wikipedia - Half-Life: Opposing Force](https://en.wikipedia.org/wiki/Half-Life:_Opposing_Force) — developed by Gearbox, published by Sierra On-Line, November 19, 1999
 [^ref-52]: [Wikipedia - Half-Life: Blue Shift](https://en.wikipedia.org/wiki/Half-Life:_Blue_Shift) — developed by Gearbox, published by Sierra On-Line, June 12, 2001; cancelled Dreamcast port
 [^ref-53]: [Game Developer - Gearbox is officially out from under Embracer Group (June 12, 2024)](https://www.gamedeveloper.com/business/gearbox-is-officially-out-from-under-embracer-group) — Embracer "has confirmed its deal to sell the bulk of Gearbox to Take-Two Interactive has been completed"; $460 million
-[^ref-54]: [Gearbox Software - About (Wayback, October 22, 1999)](https://web.archive.org/web/19991022223149/http://www.gearboxsoftware.com:80/about.html) — Opposing Force "created with publisher Sierra Studios in association with Valve Software"
-[^ref-55]: [Voodoo Extreme - Randy Pitchford interview (Wayback, January 2000)](https://web.archive.org/web/20000125072349/http://www.voodooextreme.com:80/games/interviews/randyp.html) — Pitchford: "Prax War is owned by EA"
+[^ref-54]: [Gearbox Software - About](https://web.archive.org/web/19991022223149/http://www.gearboxsoftware.com:80/about.html) — Opposing Force "created with publisher Sierra Studios in association with Valve Software"
+[^ref-55]: [Voodoo Extreme - Randy Pitchford interview](https://web.archive.org/web/20000125072349/http://www.voodooextreme.com:80/games/interviews/randyp.html) — Pitchford: "Prax War is owned by EA"
 [^ref-56]: [Game Informer - THQ Auction Results: Nordic Games Publishing Purchases Most, Homeworld to Gearbox (April 22, 2013)](https://gameinformer.com/b/news/archive/2013/04/22/thq-final-asset-auction-darksiders-red-faction-homeworld) — "Gearbox, as we reported earlier, has won Homeworld. They have paid $1.35 million for it."
-[^ref-57]: [Gearbox Software - Homeworld Acquisition and Plans (April 22, 2013; Wayback 2016)](https://web.archive.org/web/20160831174042/http://www.gearboxsoftware.com/2013/04/homeworld-acquisition-and-plans/) — "Gearbox Software has prevailed as the highest bidder in the acquisition of the Homeworld franchise from THQ"
-[^ref-58]: [Gearbox Software - Projects (Wayback, December 14, 2001)](https://web.archive.org/web/20011214024146/http://www.gearboxsoftware.com/projects.html) — project list includes "Half-Life: Counterstrike" alongside Opposing Force, Blue Shift and the PS2 port
-[^ref-59]: [Gearbox Software - Half-Life: Counter-Strike (Wayback, June 30, 2017)](https://web.archive.org/web/20170630013307/http://www.gearboxsoftware.com/game/half-life-counter-strike/) — "Release Date: November 08, 2000 Developer: Gearbox Software"; the page lists Valve Software as publisher, although Sierra published the retail release
+[^ref-57]: [Gearbox Software - Homeworld Acquisition and Plans (April 22, 2013)](https://web.archive.org/web/20160831174042/http://www.gearboxsoftware.com/2013/04/homeworld-acquisition-and-plans/) — "Gearbox Software has prevailed as the highest bidder in the acquisition of the Homeworld franchise from THQ"
+[^ref-58]: [Gearbox Software - Projects](https://web.archive.org/web/20011214024146/http://www.gearboxsoftware.com/projects.html) — project list includes "Half-Life: Counterstrike" alongside Opposing Force, Blue Shift and the PS2 port
+[^ref-59]: [Gearbox Software - Half-Life: Counter-Strike](https://web.archive.org/web/20170630013307/http://www.gearboxsoftware.com/game/half-life-counter-strike/) — "Release Date: November 08, 2000 Developer: Gearbox Software"; the page lists Valve Software as publisher, although Sierra published the retail release
 [^ref-60]: [KitGuru - Borderlands franchise surpasses 100M copies sold as Gearbox teases future plans](https://www.kitguru.net/gaming/matthew-wilson/borderlands-franchise-surpasses-100m-copies-sold-as-gearbox-teases-future-plans/) — "The Borderlands franchise has officially surpassed 100 million copies sold"
 [^ref-61]: [Insider Gaming - Borderlands passes 100 million sales (November 2, 2026)](https://insider-gaming.com/borderlands-100-million-sales-randy-pitchford-promise/) — "Borderlands has passed 100 million lifetime sales"
 [^ref-62]: [Wikipedia - Brothers in Arms: Road to Hill 30](https://en.wikipedia.org/wiki/Brothers_in_Arms:_Road_to_Hill_30) — infobox: published by Ubisoft, first-person shooter, 2005
