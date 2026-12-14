@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: Unity
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-14'
 description: 'Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded is a
   2013 HD remake of Al Lowe''s 1987 Sierra adventure game, crowdfunded on Kickstarter,
   developed by N-Fusion Interactive and published by Replay Games.'
@@ -18,7 +18,7 @@ tags: [2010s, adventure, al-lowe, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -141,7 +141,7 @@ The game was rebuilt and animated from scratch[^ref-24]. Game Informer's Jeff Co
 | 1.0 | June 27, 2013 | Windows, macOS, Linux | Original release[^ref-57][^ref-18] |
 | Mobile | July 17, 2013 | iOS, Android | Mobile release[^ref-18]; MobyGames also lists iPhone and iPad on this date[^ref-85] |
 | Android | August 13, 2013 | Android | Android version pulled from Google Play the day after launch[^ref-60]; MobyGames lists this release date[^ref-85] |
-| Boxed retail | October 29, 2013 | PC (North America) | Boxed edition announced by Replay Games[^ref-88] |
+| Boxed retail | October 29, 2013 | North America | Boxed edition announced by Replay Games[^ref-88] |
 | Windows Phone | January 20, 2015 | Windows Phone | Release listed by MobyGames[^ref-85] |
 | Steam delisting | November 24, 2017 | Windows | Removed from the Steam store[^ref-15] |
 
@@ -153,7 +153,7 @@ Some backers were delighted with the result[^ref-22], while GamesRadar concluded
 
 A boxed version of Reloaded reached North American retail on October 29, 2013, Replay Games announced[^ref-88]. In December 2013 GameSpot reported that Al Lowe had left Replay Games, citing in part the arrest of Replay president Paul Trowe; Lowe said, "There were many reasons for my departure, including that [2012] incident," and added that, to his knowledge, Replay retained the rights to publish more Leisure Suit Larry games[^ref-89].
 
-The game was delisted from Steam on November 24, 2017[^ref-15], and the Steam store page now states that it is no longer available there as of November 11, 2026[^ref-87]. It remains available on GOG for Windows[^ref-37]. Delisted Games attributes the removal most likely to an expired license from Codemasters, rather than to the 2013 controversy around Replay's president[^ref-15].
+The game was delisted from Steam on November 24, 2017[^ref-15], and the Steam store page notes that it is no longer available there[^ref-87]. It remains available on GOG for Windows[^ref-37]. Delisted Games attributes the removal most likely to an expired license from Codemasters, rather than to the 2013 controversy around Replay's president[^ref-15].
 
 ## Downloads
 
@@ -193,12 +193,12 @@ The game was delisted from Steam on November 24, 2017[^ref-15], and the Steam st
 [^ref-22]: [GameFAQs Fan Discussion](https://gamefaqs.gamespot.com/boards/714533-leisure-suit-larry-reloaded/66627715) – Kickstarter backer perspectives
 [^ref-23]: [GameFAQs Walkthrough Discussion](https://gamefaqs.gamespot.com/boards/714533-leisure-suit-larry-reloaded/66610363) – Gameplay optimization tips
 [^ref-24]: [Game Informer Review](https://gameinformer.com/games/leisure_suit_larry_reloaded/b/pc/archive/2013/06/27/larry-laffer-rides-again.aspx) – Professional critical assessment
-[^ref-31]: [GameSpot Review (archived 2013)](https://web.archive.org/web/20130702065034/http://www.gamespot.com/leisure-suit-larry-reloaded/reviews/leisure-suit-larry-reloaded-review-6410868/) – Jason Venter review, 4.0/10
+[^ref-31]: [GameSpot Review](https://web.archive.org/web/20130702065034/http://www.gamespot.com/leisure-suit-larry-reloaded/reviews/leisure-suit-larry-reloaded-review-6410868/) – Jason Venter review, 4.0/10
 [^ref-33]: [GamesRadar Review](http://www.gamesradar.com/leisure-suit-larry-reloaded-review/) – Modern era gameplay assessment
 [^ref-34]: [GamingBolt Interview](http://gamingbolt.com/leisure-suit-larry-reloaded-interview-nsa-interference-unprintable-thoughts-kickstarter-benefits-and-more) – Al Lowe development insights
 [^ref-35]: [Gaming Nexus Review](https://www.gamingnexus.com/Article/Leisure-Suit-Larry-Reloaded/Item4070.aspx) – Critical assessment with harsh scoring
 [^ref-36]: [God is a Geek Review](https://web.archive.org/web/20130825085613/http://www.godisageek.com/2013/08/leisure-suit-larry-reloaded-review/) – Dated humor criticism
-[^ref-37]: [GOG Store Page](https://www.gog.com/en/game/leisure_suit_larry_reloaded) – Availability and user reviews; store page on November 11, 2026: 69 reviews averaging 4/5, Windows
+[^ref-37]: [GOG Store Page](https://www.gog.com/en/game/leisure_suit_larry_reloaded) – Availability and user reviews; 69 reviews averaging 4/5, Windows
 [^ref-40]: [IMDb Database Entry](https://www.imdb.com/title/tt2446570/) – Cast information and plot description
 [^ref-41]: [JayIsGames Review](https://web.archive.org/web/20150316123439/http://jayisgames.com/review/leisure-suit-larry-reloaded.php) – Character understanding praise
 [^ref-42]: [Kickstarter Campaign](http://www.kickstarter.com/projects/leisuresuitlarry/make-leisure-suit-larry-come-again) – Crowdfunding success details
@@ -210,12 +210,12 @@ The game was delisted from Steam on November 24, 2017[^ref-15], and the Steam st
 [^ref-59]: [Polygon Soundtrack Interview](http://www.polygon.com/2013/6/5/4399684/austin-wintorys-leisure-suit-larry-reloaded-soundtrack-released) – Composer interview about soundtrack
 [^ref-60]: [Polygon Android Issue Report](https://www.polygon.com/2013/7/19/4538278/leisure-suit-larry-reloaded-android-version-pulled-to-fix-error) – Technical problems with mobile version
 [^ref-74]: [Walkthrough King Reloaded Guide](https://www.walkthroughking.com/text/leisuresuitlarryreloaded.aspx) – Achievement requirements and Sierra easter eggs
-[^ref-76]: [Archived NY Post Interview](https://web.archive.org/web/20121108084927/http://www.nypost.com/p/blogs/gamereport/leisure_suit_larry_creator_making_Z6I5YvLcAW15aqgSFTSx9N) – Al Lowe and Paul Trowe interview about Kickstarter
-[^ref-79]: [Archived Replay Games Product Page](https://web.archive.org/web/20140724142903/https://www.replaygamesinc.com/store/index/products/item/leisure-suit-larry-reloaded) – Official product details
+[^ref-76]: [NY Post Interview](https://web.archive.org/web/20121108084927/http://www.nypost.com/p/blogs/gamereport/leisure_suit_larry_creator_making_Z6I5YvLcAW15aqgSFTSx9N) – Al Lowe and Paul Trowe interview about Kickstarter
+[^ref-79]: [Replay Games Product Page](https://web.archive.org/web/20140724142903/https://www.replaygamesinc.com/store/index/products/item/leisure-suit-larry-reloaded) – Official product details
 [^ref-83]: [GameSpot – Leisure Suit Larry Reloaded out June 27](https://www.gamespot.com/articles/leisure-suit-larry-reloaded-out-june-27/1100-6410796/) – Remake headed by Al Lowe with co-designer Josh Mandel; PC and Mac release on June 27, 2013 and $19.99 price
 [^ref-84]: [Steam Community – 100% walkthrough (maximum points, all achievements)](https://steamcommunity.com/sharedfiles/filedetails/?id=233576790) – Age-check quiz questions and answers, including Y2K
 [^ref-85]: [MobyGames – Leisure Suit Larry: Reloaded](https://www.mobygames.com/game/61088/leisure-suit-larry-reloaded/) – Android first released 2013-08-13; Windows Phone first released 2015-01-20
 [^ref-86]: [VentureBeat – Leisure Suit Larry Publisher Trades Up to a New Developer (Exclusive) (Dean Takahashi, July 15, 2012)](https://web.archive.org/web/20210518232952/https://venturebeat.com/2012/07/15/leisure-suit-larry-publisher-trades-up-to-a-new-developer-exclusive/) – Adventure Mob (Tel Aviv) replaced by N-Fusion Interactive (Manalapan, N.J.)
-[^ref-87]: [Steam – Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded](https://store.steampowered.com/app/231910/) – Store page on November 11, 2026: notice that the game is no longer available on the Steam store; release date Jun 27, 2013; "Very Positive" user reviews (82% of 506 positive)
+[^ref-87]: [Steam – Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded](https://store.steampowered.com/app/231910/) – Store page: notice that the game is no longer available on the Steam store; release date Jun 27, 2013; "Very Positive" user reviews (82% of 506 positive)
 [^ref-88]: [GameSpot – Leisure Suit Larry Reloaded coming to retail (Eddie Makuch, October 9, 2013)](https://www.gamespot.com/articles/leisure-suit-larry-reloaded-coming-to-retail/1100-6415487/) – Boxed version at North American retail from October 29, 2013
 [^ref-89]: [GameSpot – Leisure Suit Larry creator quits following sex scandal at publisher (Eddie Makuch, December 13, 2013)](https://www.gamespot.com/articles/leisure-suit-larry-creator-quits-following-sex-scandal-at-publisher/1100-6416713/) – Al Lowe's departure from Replay Games and his quoted statement
