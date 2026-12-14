@@ -10,7 +10,7 @@ series: No One Lives Forever
 engine: LithTech Jupiter
 protagonist: Cate Archer
 sierra_lineage: Sierra Published
-last_updated: '2026-11-11'
+last_updated: '2026-12-14'
 composer: [Nathan Grigg]
 description: 'No One Lives Forever 2: A Spy in H.A.R.M.''s Way (NOLF 2) is a 2002
   first-person shooter developed by Monolith Productions and published under the Sierra
@@ -19,7 +19,7 @@ tags: [2000s, no-one-lives-forever, shooter, sierra]
 ---
 # No One Lives Forever 2: A Spy in H.A.R.M.'s Way
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -315,7 +315,7 @@ The game remains infamously unavailable for legal purchase due to complex owners
 
 Night Dive Studios, known for resurrecting classic games, attempted to secure rights but was unsuccessful. As reported by Kotaku in 2015, "They come back with a response that said they're not looking to either publish the game themselves at this time, or to partner with us"[^ref-43]. Activision community manager Dan Amrich stated the company "does not believe that we currently have the rights"[^ref-41]. GOG representative Trevor Longino admitted they "looked into it, but it's not an easy thing to do"[^ref-41]. Night Dive CEO Stephen Kick remains determined: "I'm never going to stop. It'll happen one way or another"[^ref-41].
 
-In March 2025, after Warner Bros. Games closed Monolith, Nightdive studio head Stephen Kick and director of business development Larry Kuperman told VGC that they remained hopeful of one day remastering the series' first game, The Operative: No One Lives Forever[^ref-52]. Kuperman said, "I'm still optimistic on that" and "I don't think we really know how that's going to shake out"; Kick said, "Never give up. We don't give up."[^ref-52] PCGamesN, reporting the interview, wrote that "the legal situation is still unclear", noting that Fox Interactive was bought by Vivendi in 2003, Vivendi later merged with Activision, and Activision is now owned by Microsoft[^ref-53]. As of November 2026, no re-release has been announced.
+In March 2025, after Warner Bros. Games closed Monolith, Nightdive studio head Stephen Kick and director of business development Larry Kuperman told VGC that they remained hopeful of one day remastering the series' first game, The Operative: No One Lives Forever[^ref-52]. Kuperman said, "I'm still optimistic on that" and "I don't think we really know how that's going to shake out"; Kick said, "Never give up. We don't give up."[^ref-52] PCGamesN, reporting the interview, wrote that "the legal situation is still unclear", noting that Fox Interactive was bought by Vivendi in 2003, Vivendi later merged with Activision, and Activision is now owned by Microsoft[^ref-53].
 
 ### Critical Perspective
 
@@ -330,7 +330,7 @@ The game's legal limbo also makes it a case study in game preservation: with no 
 - Not available for legal purchase on any digital storefront
 
 **Download / Preservation**
-- [NOLF Revival Project](https://web.archive.org/web/20160612044541/http://nolfrevival.tk/) (archived; original domain gone) - Community-maintained patched version
+- [NOLF Revival Project](https://web.archive.org/web/20160612044541/http://nolfrevival.tk/) - Community-maintained patched version
 - [MyAbandonware](https://www.myabandonware.com/game/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way-3nv) - Abandonware download[^ref-31]
 - [Internet Archive](https://archive.org/details/no-one-lives-forever-2-a-spy-in-h.a.r.m.s-way) - Archived disc images and manual[^ref-47]
 - [ModDB](https://www.moddb.com/games/no-one-lives-forever-2-a-spy-in-harm) - Patches and toolkit downloads[^ref-45]
@@ -369,21 +369,21 @@ The game's legal limbo also makes it a case study in game preservation: with no 
 [^ref-17]: [NOLF Fandom Wiki – A Spy in H.A.R.M.'s Way Mission](https://nolf.fandom.com/wiki/A_Spy_in_H.A.R.M.'s_Way) – snow footprint tracking, secret codes
 [^ref-18]: [Super Adventures in Gaming Blog](http://superadventuresingaming.blogspot.com/2013/02/no-one-lives-forever-2-spy-in-harms-way.html) – Deus Ex comparisons, skill system, new features
 [^ref-19]: [GameRevolution Review](https://www.gamerevolution.com/review/32775-nolf-2-review) – AI praise, chapter count, skill system
-[^ref-20]: [Entertainment Weekly Review (archived Metacritic)](https://web.archive.org/web/20111129115233/http://www.metacritic.com/game/pc/no-one-lives-forever-2-a-spy-in-harms-way) – stealth overhaul quote
+[^ref-20]: [Entertainment Weekly Review via Metacritic](https://web.archive.org/web/20111129115233/http://www.metacritic.com/game/pc/no-one-lives-forever-2-a-spy-in-harms-way) – stealth overhaul quote
 [^ref-21]: [GameFAQs FAQ/Walkthrough by Halon50](https://gamefaqs.gamespot.com/pc/532478-no-one-lives-forever-2-a-spy-in-harms-way/faqs/19767) – historical context, gadgets, spy genre influences
 [^ref-23]: [IGN Review](https://www.ign.com/articles/2002/10/02/no-one-lives-forever-2-a-spy-in-harms-way) – 9/10 score, Steve Butts quotes
 [^ref-24]: [Entertainment Weekly Review](https://ew.com/article/2002/10/11/no-one-lives-forever-2/) – A grade, Erik Wolpaw quotes, easter egg
-[^ref-26]: [AllGame Review (archived)](https://web.archive.org/web/20141116013035/http://www.allgame.com/game.php?id=37728&tab=review) – Mark Hoogland review, snowmobile criticism
+[^ref-26]: [AllGame Review](https://web.archive.org/web/20141116013035/http://www.allgame.com/game.php?id=37728&tab=review) – Mark Hoogland review, snowmobile criticism
 [^ref-27]: [GameFAQs User Review by MTLH](https://gamefaqs.gamespot.com/pc/532478-no-one-lives-forever-2-a-spy-in-harms-way/reviews/172968) – 9.6/10 retrospective, sales note
 [^ref-28]: [Reddit r/gaming Discussion](https://www.reddit.com/r/gaming/comments/1i46ifg/revising_the_forgotten_masterpiece_no_one_lives/) – modern appreciation, graphics praise
 [^ref-29]: [Gaming Pastime Review](https://gamingpastime.com/no-one-lives-forever-2-review/) – modern review, free download note
 [^ref-30]: [PCGamingWiki – No One Lives Forever 2](https://www.pcgamingwiki.com/wiki/No_One_Lives_Forever_2:_A_Spy_in_H.A.R.M.'s_Way) – technical issues, modernizer, availability, rights holders
 [^ref-31]: [MyAbandonware – No One Lives Forever 2](https://www.myabandonware.com/game/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way-3nv) – user rating, download info, user quotes
-[^ref-32]: [Game Developer Classic Postmortem (archived)](https://web.archive.org/web/20211230110220/https://www.gamedeveloper.com/design/classic-postmortem-i-no-one-lives-forever-2-a-spy-in-harm-s-way-i-) – Craig Hubbard postmortem, development details
+[^ref-32]: [Game Developer Classic Postmortem](https://web.archive.org/web/20211230110220/https://www.gamedeveloper.com/design/classic-postmortem-i-no-one-lives-forever-2-a-spy-in-harm-s-way-i-) – Craig Hubbard postmortem, development details
 [^ref-33]: [VGMdb – No One Lives Forever 2](https://vgmdb.net/product/21094) – audio credits, composer, musicians
 [^ref-34]: [MobyGames Technical Specs](https://www.mobygames.com/game/7391/no-one-lives-forever-2-a-spy-in-harms-way/specs/) – system requirements, ratings
 [^ref-35]: [NOLF Fandom Wiki – Game Page](https://nolf.fandom.com/wiki/No_One_Lives_Forever_2:_A_Spy_in_H.A.R.M.'s_Way) – patch dates and versions
-[^ref-36]: [MacPlay Press Release (archived)](https://web.archive.org/web/20050410124514/http://www.macplay.com/press/pr-nolf2release.php) – Mac release, Henry Price quote
+[^ref-36]: [MacPlay Press Release](https://web.archive.org/web/20050410124514/http://www.macplay.com/press/pr-nolf2release.php) – Mac release, Henry Price quote
 [^ref-37]: [PCGamingWiki Community Patch Page](https://community.pcgamingwiki.com/files/file/303-no-one-lives-forever-2-a-spy-in-harms-way-patch/) – v1.3 changelog, bug fixes
 [^ref-38]: [Speedrun.com NOLF2 Guides](https://www.speedrun.com/nolf2/guides/86h0b) – framerate issues, softlock bug
 [^ref-39]: [IMDB Movie Connections](https://m.imdb.com/title/tt0339452/movieconnections/?ref_=tt_trv_cnn) – movie references, Forensic Files
