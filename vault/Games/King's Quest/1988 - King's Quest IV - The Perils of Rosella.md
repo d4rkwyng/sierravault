@@ -10,7 +10,7 @@ series: King's Quest
 engine: AGI/SCI0
 protagonist: Princess Rosella
 sierra_lineage: Core Sierra
-last_updated: '2026-11-13'
+last_updated: '2026-12-14'
 composer: [William Goldstein]
 description: 'King''s Quest IV: The Perils of Rosella (1988) is Roberta Williams''s
   fourth King''s Quest adventure, starring Princess Rosella. It introduced Sierra''s
@@ -19,7 +19,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest IV: The Perils of Rosella
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ The story begins directly where King's Quest III concluded, with King Graham's t
 
 The good fairy Genesta appears through Daventry's magic mirror, revealing that a magical fruit tree in the distant land of Tamir bears fruit once every hundred years that can cure any ailment. Genesta offers to transport Rosella to Tamir, but reveals her own crisis: the evil fairy Lolotte has stolen Genesta's life-giving talisman, and without it, her powers are fading.[^ref-7][^ref-8]
 
-Rosella accepts both quests. Disguised as a peasant girl, she must navigate the land of Tamir, complete three impossible tasks for Lolotte to gain access to the magical fruit, recover Genesta's talisman, and return home before her father dies, all within a single day.[^ref-8][^ref-9] The game's 35 characters draw on fairy tale and myth: the seven dwarfs, the ogre from Jack and the Beanstalk, a unicorn, Pan, Cupid, and three one-eyed witches modeled on the Graeae of Greek mythology.[^ref-11][^ref-18][^ref-48]
+Rosella accepts both quests. Disguised as a peasant girl, she must navigate the land of Tamir, complete three impossible tasks for Lolotte to gain access to the magical fruit, recover Genesta's talisman, and return home before her father dies, all within a single day.[^ref-8][^ref-9] The game's 35 characters draw on fairy tale and myth: the seven dwarfs, the ogre from Jack and the Beanstalk, a unicorn, Pan, Cupid, and three one-eyed witches modeled on the Graeae of Greek mythology.[^ref-11][^ref-18][^ref-48] The subtitle is inspired by the classic serial The Perils of Pauline, and Lolotte is modeled on the Wicked Witch of the West from The Wizard of Oz, complete with green skin and flying monkey bodyguards.[^ref-11]
 
 ## Gameplay
 
@@ -88,13 +88,13 @@ Computer Gaming World's Scorpia was far cooler. Her review was full of adjective
 
 Modern retrospectives recognize King's Quest IV's historical significance while acknowledging its design flaws. IGN's 2014 retrospective says it "stands the test of time despite its shortcomings," crediting it as one of the first games with both a female protagonist and sound card support.[^ref-12]
 
-MobyGames lists a Moby Score of 7.8 from 95 player votes and a 77% critic average from 25 reviews, with one MobyGames user review calling it "an instant classic."[^ref-4] Only Solitaire's 2021 retrospective calls it "almost impossible to imagine a better adventure game... to have been produced in 1988," representing "Roberta Williams at the height of her powers" alongside The Colonel's Bequest.[^ref-17]
+MobyGames lists a Moby Score of 7.8 from 95 player votes and an 80% critic average from 26 reviews, with one MobyGames user review calling it "an instant classic."[^ref-4] Only Solitaire's 2021 retrospective calls it "almost impossible to imagine a better adventure game... to have been produced in 1988," representing "Roberta Williams at the height of her powers" alongside The Colonel's Bequest.[^ref-17]
 
 HowLongToBeat data from 32 players puts the average completion time at about four hours.[^ref-21] Choicest Games' 2019 review gave it 5/10, objecting to puzzles that depend on objects with no hint of their existence and to real-time waits.[^ref-19]
 
 **Aggregate Scores:**
 - **MobyGames (players):** 7.8/10 from 95 votes[^ref-4]
-- **MobyGames (critics):** 77% from 25 reviews[^ref-4]
+- **MobyGames (critics):** 80% from 26 reviews[^ref-4]
 - **Lemon Amiga (Amiga magazine reviews):** 82% average from 7 reviews[^ref-24]
 
 ## Development
@@ -169,10 +169,12 @@ King's Quest IV was uniquely released in both AGI and SCI versions simultaneousl
 
 | Version | Date | Interpreter | Notes |
 |---------|------|-------------|-------|
-| 2.0 | July 27, 1988 | 3.002.086 | Easter egg edition: "beam me," "rap kq," "pirate"[^ref-14][^ref-27] |
+| 2.0 | July 27, 1988* | 3.002.086 | Easter egg edition: "beam me," "rap kq," "pirate"[^ref-14][^ref-27] |
 | 2.2 | September 27, 1988 | 3.002.086 | Easter eggs removed[^ref-27] |
 | 2.3 | September 27, 1988 | 3.002.086 | Easter eggs removed[^ref-27] |
 | 1.0K | November 22, 1988 | 3.002.086 | Apple IIGS, no easter eggs, improved sound[^ref-27] |
+
+*The AGI Wiki gives July 27, 1988 as the date of interpreter version 2.0 and September 1988 as the release date of the AGI version.[^ref-27]
 
 **Copy Protection:** Manual-based word lookup required at startup. The Cutting Room Floor reports that the original release accepted "BOBALU" as a backdoor past the copy protection, and that later revisions removed it.[^ref-43] DOS Days, by contrast, says the SCI version has no built-in bypass.[^ref-20]
 
@@ -206,7 +208,7 @@ Roberta Williams later reflected: "Of all the King's Quests, I think that one is
 
 ### Remakes
 
-**No Official Remake:** Sierra never produced an official remake of King's Quest IV. A separate fan-made VGA remake was in the works for years but released only demo footage.[^ref-11] For the unreleased remake attributed to Infamous Adventures, see [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake (Infamous Adventures)]].
+**No Official Remake:** Sierra never produced an official remake of King's Quest IV. Unofficial fan remakes were released in 2021 and 2025 (below).[^ref-57] For the unreleased remake attributed to Infamous Adventures, see [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake (Infamous Adventures)]].
 
 **[[2021 - King's Quest IV Retold|King's Quest IV Retold]]** by DrSlash, released May 5, 2021, is a point-and-click fan remake. It keeps the original 320x200 EGA graphics, a deliberate choice to avoid the "blurry" results of many earlier EGA-to-VGA conversions[^ref-42]. The remake combines Roland MT-32 music, Apple IIGS sound effects, and Amiga environmental sounds, while optionally removing dead ends and the game's time limit (which the King's Quest Omnipedia calls "the 4 hours time limit")[^ref-42]. The frustrating troll caves received new backgrounds replacing the original pitch-black screens[^ref-42]. On 29 November 2025, Magic Quest Entertainment released *King's Quest IV Retold VGA + Talkie*, a standalone version made with DrSlash's blessing that swaps in 256-colour graphics and adds voices. Its authors acknowledge "the controversies that surrounded this experiment by its earlier release"[^ref-30].
 
@@ -220,12 +222,12 @@ The book became an important part of King's Quest canon—facts from the Compani
 
 ### Easter Eggs and Unused Content
 
-**Easter Eggs:**[^ref-8][^ref-14]
+**Easter Eggs:**[^ref-10][^ref-14]
 - **"beam me"** (AGI only, removed v2.2+) - After defeating Lolotte, typing this in the corridor outside the prison cell teleports Rosella to a Star Trek-inspired spaceship where members of the development team appear, including Vu Nguyen, Chris Hoyt, John Hamilton, Teresa Baker, and Ken Koch[^ref-8][^ref-14]
 - **"rap kq"** (AGI only) - After defeating Lolotte, typing this back in the prison cell makes Rosella dance while a rap about the game's development appears, referring to Roberta Williams as "the Bert"[^ref-8][^ref-14]
 - **"pirate"** (AGI only) - At copy protection, debug mode (Alt+D) + "pirate" displays a jolly pirate picture while "Drunken Sailor" plays[^ref-8]
-- **Whale Bottle Messages** - Reading the bottle note multiple times in the whale's mouth reveals references to ten Sierra games: Leisure Suit Larry, Leisure Suit Larry II, King's Quest I-III, Space Quest I-II, Police Quest, The Black Cauldron, and Mixed-Up Mother Goose[^ref-8]
-- **Profanity Response** - Swear words yield different responses: SCI suggests buying Leisure Suit Larry; AGI responds "You were raised better than that!"[^ref-8][^ref-37]
+- **Whale Bottle Note** - Inside the whale there is a bottle holding a note on which "many questions of troubled adventurers are written"[^ref-10]
+- **Profanity Response** - Swear words yield different responses: SCI suggests buying Leisure Suit Larry; AGI responds "You were raised better than that!"[^ref-10][^ref-37]
 - **Dennis Jonathan** - The parser accepts "dennis" as a synonym for "wear" and "jonathan" for "crown", so "dennis jonathan" puts on the crown. A Dennis Jonathan worked in Sierra's customer service team at the time but is not in the game's credits[^ref-43]
 
 **Trivia:**
@@ -241,12 +243,12 @@ The book became an important part of King's Quest canon—facts from the Compani
 - **Genesta Island Night:** Nighttime backgrounds exist for Genesta's island but can't be seen without debug tools. The island can only be safely reached by day, and night never falls while Rosella is there
 - **Unseen Mummy Death:** If a player somehow enters the mummy tomb without the scarab (impossible in normal gameplay), unique death text appears: "How did you get here without the scarab? You will be the next victim of the mummy!!"
 
-**KQ4 References in Other Sierra Games:**[^ref-8]
-- **King's Quest VI** - Pawnshop items include "golden bridle finder," "tongue climbing gear," "uvula tickler," and "shovel for 100+ grave diggings"
-- **Quest for Glory I** - Erasmus's hall contains a sarcophagus with Rosella depicted as a hieroglyph and a peacock from Genesta's island
-- **Laura Bow 2** - The preservation lab's Vat 10 contains the KQ4 unicorn
-- **Leisure Suit Larry II** - Rosella appears as a hairdresser at the airport barber shop[^ref-10]
-- **Leisure Suit Larry III** - A Sierra studio scene shows Roberta Williams filming the whale tongue sequence; typing "tickle finial" triggers "You've been playing King's Quest IV too long!"
+**KQ4 References in Other Sierra Games:**[^ref-10]
+- **King's Quest VI** - The shelves in the pawn shop hold items from the previous King's Quest games[^ref-10]
+- **Quest for Glory I** - One scene in Erasmus's place shows an engraving on a coffin, a fragment of the "Rosella Stone", and the peacock from Genesta's island appears in the same scene[^ref-10]
+- **Laura Bow 2** - In the front and center vat, using the eye on it makes Laura remark that the unicorn is left over from KQ4[^ref-10]
+- **Leisure Suit Larry II** - In the barber shop, Rosella makes an appearance as a hairdresser[^ref-10]
+- **Leisure Suit Larry III** - At the end of the game, Rosella can be seen on a set climbing on the whale's tongue[^ref-56]
 
 ### Collections
 
@@ -292,14 +294,14 @@ Rosella returned in King's Quest VII: The Princeless Bride. Edgar appears in tha
 
 [^ref-2]: [Strong Museum of Play - The Perils of Rosella and the Genius of Roberta](https://www.museumofplay.org/blog/the-perils-of-rosella-and-the-genius-of-roberta/) – First female protagonist claim, Williams collection donation
 [^ref-3]: [SCI Wiki - King's Quest IV](https://sciwiki.sierrahelp.com/index.php/King's_Quest_IV:_The_Perils_of_Rosella) – Version history, interpreter numbers, graphics differences between releases
-[^ref-4]: [MobyGames - King's Quest IV](https://www.mobygames.com/game/129/kings-quest-iv-the-perils-of-rosella/) – Moby Score 7.8 from 95 player votes; 77% critic average from 25 reviews; credits, composer, platform releases including the 1994 U.S. Gold / Kixx XL releases, trivia
+[^ref-4]: [MobyGames - King's Quest IV](https://www.mobygames.com/game/129/kings-quest-iv-the-perils-of-rosella/) – Moby Score 7.8 from 95 player votes; 80% critic average from 26 reviews; credits, composer, platform releases including the 1994 U.S. Gold / Kixx XL releases, trivia
 [^ref-5]: [Sierra Newsletter Winter 1988](https://www.mocagh.org/sierra/sierranews-winter88.pdf) – IPO details, 5.5MB size, 11 man-years development, music details, female protagonist design
 [^ref-6]: [Digital Antiquarian - Sierra Gets Creative](https://www.filfre.net/2016/08/sierra-gets-creative/) – Al Lowe crisis quote, CES preview, 100K sales, IPO, sound card history
 [^ref-7]: [Sierra Fandom - KQ4 SCI](https://sierra.fandom.com/wiki/King%27s_Quest_IV:_The_Perils_of_Rosella_%28SCI%29) – Story details, credits, continuity notes
 [^ref-8]: [Sierra Chest - King's Quest IV](https://www.sierrachest.com/index.php?a=g&id=4&fld=s&gconf=1) – Story summary, technical significance, collections list
 [^ref-9]: [Computer & Video Games #91](https://www.everygamegoing.com/larticle/Kings-Quest-IV-000/43679/) – Keith Campbell review, gameplay descriptions, animation examples
-[^ref-10]: [Sierra Help - Easter Eggs](https://sierrahelp.com/Misc/EasterEggs/KQEasterEggs.html) – KQ4 references in other Sierra games (Rosella as a Leisure Suit Larry 2 hairdresser)
-[^ref-11]: [Hardcore Gaming 101 - King's Quest IV (Wayback Machine, 21 January 2025)](https://web.archive.org/web/20250121020619/http://www.hardcoregaming101.net/kings-quest-iv-the-perils-of-rosella/) – Story elements, marketing quotes, infamous puzzles
+[^ref-10]: [Sierra Help - Easter Eggs](https://sierrahelp.com/Misc/EasterEggs/KQEasterEggs.html) – KQ4 easter eggs and references in other Sierra games (whale bottle, Frankie of Avalon, Astro Chicken music, Rosella in Leisure Suit Larry 2, Quest for Glory 1 and Laura Bow 2 cross-references)
+[^ref-11]: [Hardcore Gaming 101 - King's Quest IV](https://web.archive.org/web/20250121020619/http://www.hardcoregaming101.net/kings-quest-iv-the-perils-of-rosella/) – Story elements, marketing quotes, infamous puzzles
 [^ref-12]: [IGN - Revisiting King's Quest IV](https://www.ign.com/articles/2014/05/26/revisiting-kings-quest-iv-the-perils-of-rosella-) – 2014 IGN retrospective: sound card support, last text-parser KQ, corporate concern about female protagonist, fan letters about Graham's death
 [^ref-13]: [Internet Archive - King's Quest IV Manual](https://archive.org/details/Kings_Quest_4_-_Manual) – Full credits, supported verbs, gameplay instructions
 [^ref-14]: [King's Quest Omnipedia - KQ4 AGI DOS](https://kingsquest.fandom.com/wiki/King%27s_Quest_IV:_The_Perils_of_Rosella_%28AGI_DOS%29) – AGI version differences, easter eggs, developer room credits
@@ -310,9 +312,9 @@ Rosella returned in King's Quest VII: The Princeless Bride. Edgar appears in tha
 [^ref-19]: [Choicest Games - King's Quest IV Review](https://www.choicestgames.com/2019/06/kings-quest-iv-review.html) – Modern retrospective (5/10), specific puzzle frustrations
 [^ref-20]: [DOS Days - King's Quest IV SCI](https://www.dosdays.co.uk/topics/Games/game_kq4_sci.php) – Technical reference, version differences, disk exchange program
 [^ref-21]: [HowLongToBeat - King's Quest IV](https://howlongtobeat.com/game/5031) – Completion times, release date (Aug 16, 1988), user stats
-[^ref-22]: [VGU - A History of King's Quest (Wayback Machine, 14 April 2026)](https://web.archive.org/web/20260414190701/https://videogamesuncovered.com/features/a-history-of-kings-quest/) – First bad ending in series, sound card innovation
+[^ref-22]: [VGU - A History of King's Quest](https://web.archive.org/web/20260414190701/https://videogamesuncovered.com/features/a-history-of-kings-quest/) – First bad ending in series, sound card innovation
 [^ref-23]: [QuestBusters Vol. VI #4](https://mocagh.org/questbusters/qbustersVI4.pdf) – Gold status (100,000 copies) in first two weeks
-[^ref-24]: [Lemon Amiga - King's Quest IV](https://www.lemonamiga.com/game/kings-quest-4-the-perils-of-rosella) – Amiga reviews averaging 82% across 7 magazine reviews (read in the [Wayback Machine copy of 25 November 2025](https://web.archive.org/web/20251125030742/https://www.lemonamiga.com/game/kings-quest-4-the-perils-of-rosella)), WHDLoad info
+[^ref-24]: [Lemon Amiga - King's Quest IV](https://www.lemonamiga.com/game/kings-quest-4-the-perils-of-rosella) – Amiga reviews averaging 82% across 7 magazine reviews, WHDLoad info
 [^ref-25]: [Sierra Gamers - King's Quest 4](https://www.sierragamers.com/kings-quest-4/) – Roberta Williams Anthology quotes, SPA award, release date (09-23-1988); also lists scans of the Computer Gaming World December 1988 review, the Computer Game Strategy magazine feature (1989, two parts) and the PC Games magazine December 1989 customer-support question list (p. 92)
 [^ref-26]: [CGW December 1988 Interview](https://archive.org/details/Computer_Gaming_World_Issue_54/page/n19/mode/2up) – Roberta Williams on female protagonist strategy, Rosella characterization
 [^ref-27]: [AGI Wiki - King's Quest IV AGI](https://agiwiki.sierrahelp.com/index.php/King%27s_Quest_IV:_The_Perils_of_Rosella_%28AGI%29) – Version dates, disk exchange program
@@ -330,15 +332,17 @@ Rosella returned in King's Quest VII: The Princeless Bride. Edgar appears in tha
 [^ref-40]: [King's Quest Omnipedia - The King's Quest Companion](https://kingsquest.fandom.com/wiki/The_King%27s_Quest_Companion) – Official novelization, Chapter 8 KQ4 from Valanice perspective, Roberta Williams endorsement
 [^ref-42]: [King's Quest Omnipedia - King's Quest IV Retold EGA](https://kingsquest.fandom.com/wiki/King%27s_Quest_IV_Retold_EGA) – DrSlash release May 5 2021, EGA preservation, combined audio sources, troll caves improvements, optional dead-end removal
 [^ref-43]: [The Cutting Room Floor - King's Quest IV](https://tcrf.net/King%27s_Quest_IV:_The_Perils_of_Rosella) – Unused beetle sprite, test animations, Genesta night screens, unseen mummy death, BOBALU backdoor, Dennis Jonathan synonym
-[^ref-44]: [Sierra Planet - King's Quest 4 Curiosities (Wayback Machine, 18 May 2026)](https://web.archive.org/web/20260518122636/http://www.sierraplanet.net/kqgames/kings-quest-iv/kq4-game-goodies/kq4-curiosities/) – Box art discrepancy, zombie count, Edgar transformation ambiguity, time limit bug
+[^ref-44]: [Sierra Planet - King's Quest 4 Curiosities](https://web.archive.org/web/20260518122636/http://www.sierraplanet.net/kqgames/kings-quest-iv/kq4-game-goodies/kq4-curiosities/) – Box art discrepancy, zombie count, Edgar transformation ambiguity, time limit bug
 [^ref-45]: [Sierra Help Pages - King's Quest IV Point List](https://sierrahelp.com/Misc/PointLists/KQ4Points.html) – Complete point list, 230 of 230
 [^ref-46]: [King's Quest Omnipedia - King's Quest IV](https://kingsquest.fandom.com/wiki/King%27s_Quest_IV:_The_Perils_of_Rosella) – Roberta Williams quote from the King's Quest Collection Series manual (1997, p. 25), 1989 SPA award
 [^ref-47]: [Wikipedia - King's Quest IV](https://en.wikipedia.org/wiki/King%27s_Quest_IV) – 1989 Software Publishers Association award
 [^ref-48]: [King's Quest Omnipedia - Three sisters](https://kingsquest.fandom.com/wiki/Three_sisters) – Three one-eyed witches based on the Graeae
 [^ref-49]: [King's Quest Omnipedia - Edgar](https://kingsquest.fandom.com/wiki/Edgar) – Edgar's role in KQ7: Malicia changes his form to look like the Troll King
-[^ref-50]: [MobyGames - Robert Eric Heitman credit sheet (Wayback, January 2023)](https://web.archive.org/web/20230121165831/http://www.mobygames.com/developer/sheet/view/developerId,2200/) – King's Quest IV: The Perils of Rosella (1988): "Game Development System"
+[^ref-50]: [MobyGames - Robert Eric Heitman credit sheet](https://web.archive.org/web/20230121165831/http://www.mobygames.com/developer/sheet/view/developerId,2200/) – King's Quest IV: The Perils of Rosella (1988): "Game Development System"
 [^ref-51]: [Sierra Chest - King's Quest IV Walkthrough](https://www.sierrachest.com/index.php?a=games&id=4&title=kings-quest-4&fld=walkthrough&pid=100) – Haunted house entered by day for the Shakespeare book; ghost sequence starts after "NIGHT FALLS"
 [^ref-52]: [King's Quest Omnipedia - Zombie](https://kingsquest.fandom.com/wiki/Zombie) – Zombies plague the graveyards around Whateley Manor at night; repelled by the Obsidian Scarab
 [^ref-53]: [King's Quest Omnipedia - Whateley Manor](https://kingsquest.fandom.com/wiki/Whateley_Manor) – The haunted mansion in Tamir, flanked by twin graveyards; five ghosts Rosella must pacify
 [^ref-54]: [Internet Archive - King's Quest Collection Series Manual (1997)](https://archive.org/details/Kings_Quest_-_Collection_Series_-_Manual) – Roberta Williams on KQ4 (p. 25): "Having the woman die bothered me more than I expected"
 [^ref-55]: [Computer Gaming World, December 1988 (issue 54)](https://archive.org/details/Computer_Gaming_World_Issue_54) – Scorpia, "King's Quest IV: Hints and Harangues for 'Rosella'", pp. 19-20: install size and "Bottom line" verdict
+[^ref-56]: [MobyGames - Leisure Suit Larry III trivia](https://www.mobygames.com/game/412/leisure-suit-larry-iii-passionate-patti-in-pursuit-of-the-pulsat/trivia/) – Rosella on a set at the end of the game, climbing on the whale's tongue
+[^ref-57]: [Wikipedia - King's Quest IV](https://en.wikipedia.org/wiki/King%27s_Quest_IV) – Unofficial remakes released in 2021 and 2025
