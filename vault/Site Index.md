@@ -408,7 +408,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1981** — [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece|Hi-Res Adventure #4: Ulysses and the Golden Fleece]] — Last Updated: 2026-11-12
 - **1981** — [[1981 - Hi-Res Soccer|Hi-Res Soccer]] — Last Updated: 2026-11-16
 - **1982** — [[1982 - Adventure in Serenia|Adventure in Serenia]] — Last Updated: 2026-11-12
-- **1982** — [[1982 - Hi-Res Adventure 5 - Time Zone|Time Zone]] — Last Updated: 2026-11-11
+- **1982** — [[1982 - Hi-Res Adventure 5 - Time Zone|Time Zone]] — Last Updated: 2026-12-14
 - **1983** — [[1983 - Hi-Res Adventure 6 - The Dark Crystal|Hi-Res Adventure #6: The Dark Crystal]] — Last Updated: 2026-11-12
 - **1984** — [[1984 - Gelfling Adventure|Gelfling Adventure]] — Last Updated: 2026-11-12
 

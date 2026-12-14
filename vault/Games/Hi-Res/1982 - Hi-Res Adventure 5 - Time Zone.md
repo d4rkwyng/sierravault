@@ -10,13 +10,13 @@ series: Hi-Res Adventures
 engine: ADL (Adventure Development Language)
 protagonist: Unnamed Time Traveler
 sierra_lineage: Core Sierra
-last_updated: '2026-11-11'
+last_updated: '2026-12-14'
 description: "Time Zone (1982), Hi-Res Adventure #5, is Roberta Williams's time-travel epic for the Apple II, with about 1,300 rooms on both sides of six disks, sold by On-Line Systems for $99.95."
 tags: [1980s, adventure, hi-res-adventures, roberta-williams, sierra]
 ---
 # Time Zone
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -82,7 +82,7 @@ Electronic Games gave its 1983 Arcade Award (the "Arkie") for Best Computer Adve
 
 ### Sales Charts and Polls
 
-No unit sales figure has been found. Softalk's monthly Adventure charts track the game through 1982:
+Softalk's monthly Adventure charts track the game through 1982:
 
 | Softalk issue | Adventure chart position |
 |---------------|--------------------------|
@@ -171,7 +171,7 @@ The game needs a specially initialized save disk,[^ref-14] and one player runnin
 
 ### Sales and Commercial Impact
 
-Time Zone's commercial record is disputed. Contemporary charts show it selling strongly among adventure games in 1982: Softalk ranked it first for March sales and still second for May, and Softalk's 1982 poll placed it 20th among all programs of the year.[^ref-19][^ref-21][^ref-23] Retrospective accounts call it a failure. Maher calls it a "flop,"[^ref-5] and one walkthrough author writes that it "did not sell well when it was first released due to a very high retail price of $99," and that it had lost much of its popularity by the time the price came down.[^ref-9] No sales figures have been published to settle the question.
+Time Zone's commercial record is disputed. Contemporary charts show it selling strongly among adventure games in 1982: Softalk ranked it first for March sales and still second for May, and Softalk's 1982 poll placed it 20th among all programs of the year.[^ref-19][^ref-21][^ref-23] Retrospective accounts call it a failure. Maher calls it a "flop,"[^ref-5] and one walkthrough author writes that it "did not sell well when it was first released due to a very high retail price of $99," and that it had lost much of its popularity by the time the price came down.[^ref-9]
 
 ### Collections
 
@@ -196,7 +196,7 @@ Modern writers are more divided. Maher sees its team-based production as a step 
 ## Downloads
 
 **Purchase / Digital Stores**
-- No current digital store listing found.
+- Not sold on any current digital store.
 
 **Download / Preservation**
 - [Internet Archive – Time Zone v1.1](https://archive.org/details/wozaday_Time_Zone_v11)[^ref-11]
@@ -223,15 +223,15 @@ Modern writers are more divided. Maher sees its team-based production as a step 
 
 ## References
 
-[^ref-1]: [Wikipedia – Time Zone (video game)](https://en.wikipedia.org/wiki/Time_Zone_(video_game)) – Infobox gives a February 1982 release (citing Levy's *Hackers*), but the body says the game did not ship "until March 1982" (checked 2026-10-26); two-word parser, ADL engine, Arkie Certificate of Merit, "sold poorly"
+[^ref-1]: [Wikipedia – Time Zone (video game)](https://en.wikipedia.org/wiki/Time_Zone_(video_game)) – Infobox gives a February 1982 release (citing Levy's *Hackers*), but the body says the game did not ship "until March 1982"; two-word parser, ADL engine, Arkie Certificate of Merit, "sold poorly"
 [^ref-2]: [MobyGames – Time Zone](https://www.mobygames.com/game/15283/time-zone/) – platforms, ~1,300 rooms and 1,400+ illustrations, historical figures, 1985 StarCraft ports, rhea trivia, player review (swear-word exit), critic average 46% from 2 ratings, Roberta Williams Anthology inclusion
 [^ref-3]: [Sierra Fandom Wiki – Time Zone](https://sierra.fandom.com/wiki/Time_Zone) – split graphics/text screen, two-word commands, games rarely exceeding one floppy side
-[^ref-4]: [IF-Legends – Sierra On-Line, Inc. (Wayback Machine, 2008)](http://web.archive.org/web/20080708193351/http://www.if-legends.org/~adventure/Sierra_On-Line,_Inc.html) – game's opening lines (terrestrial guardian), time periods list, "probably rereleased by SierraVenture in 1982", Roberta Williams Anthology contents
+[^ref-4]: [IF-Legends – Sierra On-Line, Inc.](http://web.archive.org/web/20080708193351/http://www.if-legends.org/~adventure/Sierra_On-Line,_Inc.html) – game's opening lines (terrestrial guardian), time periods list, "probably rereleased by SierraVenture in 1982", Roberta Williams Anthology contents
 [^ref-5]: [The Digital Antiquarian – Time Zone](https://www.filfre.net/2012/06/time-zone/) – Jimmy Maher, 2012: development history, team, Terry Pierce, Jeff Stephenson, shipping date, $99.95 price, "flop", John Williams quote
 [^ref-6]: [Renga in Blue – Time Zone: An Ultimate Adventurer](https://bluerenga.blog/2022/02/27/time-zone-ultimate/) – Jason Dyer's playthrough: scavenger-hunt structure, swimming Easter egg, Franklin's print shop, Roberta Williams quote from DeMaria's *High Score!*
 [^ref-7]: [Sierra Help – Time Zone Walkthrough](https://sierrahelp.com/Walkthroughs/TimeZoneWalkthrough.html) – time machine controls, eras and locations visited
 [^ref-8]: [Sierra Gamers – Time Zone](https://www.sierragamers.com/time-zone/) – historical figures, graphic/text mode switch, save disk
-[^ref-9]: [Adventure Gamers – Time Zone Walkthrough by Tom Hayes (Wayback Machine, 2020)](https://web.archive.org/web/20201129113237/https://adventuregamers.com/walkthrough/full/time-zone) – terrestrial guardian premise, "well over 1,000 different locations spread over 39 time zones", strict order, locations of historical figures, sales comment
+[^ref-9]: [Adventure Gamers – Time Zone Walkthrough by Tom Hayes](https://web.archive.org/web/20201129113237/https://adventuregamers.com/walkthrough/full/time-zone) – terrestrial guardian premise, "well over 1,000 different locations spread over 39 time zones", strict order, locations of historical figures, sales comment
 [^ref-10]: [MyAbandonware – Time Zone](https://www.myabandonware.com/game/time-zone-7mv) – user comments on emulator play
 [^ref-11]: [Internet Archive – Time Zone v1.1 (WOZ-a-Day)](https://archive.org/details/wozaday_Time_Zone_v11) – version 1.1, 48K Apple II requirement
 [^ref-12]: [Internet Archive – Time Zone Complete Package](https://archive.org/details/on-line-time-zone-a2-1.1-ph) – v1.1 copy, 12 disk sides, volume numbers, .dsk/.woz notes, 1981/1982 dates, Softalk poster
@@ -250,6 +250,6 @@ Modern writers are more divided. Maher sees its team-based production as a step 
 [^ref-25]: [Softline, May 1982](https://archive.org/details/Softline_1982_05) – forty scenarios, more than fourteen months, Vault of Ages mapping project on The Source
 [^ref-26]: [BYTE, December 1982](https://archive.org/details/byte-magazine-1982-12) – "Without a doubt, it is the longest adventure to date with more than 1400 color graphic pictures"
 [^ref-27]: [Electronic Games, January 1983 – 1983 Arcade Awards](https://archive.org/details/Electronic_Games_Volume_01_Number_11_1983-01_Reese_Communications_US) – Deadline Best Computer Adventure; Time Zone Certificate of Merit
-[^ref-28]: [ScummVM Wiki – ADL (Wayback Machine, 2025)](https://web.archive.org/web/20250101192233/https://wiki.scummvm.org/index.php?title=ADL) – "ADL stands for 'Adventure Development Language'", created by Ken Williams; lists Time Zone among the games using the engine
+[^ref-28]: [ScummVM Wiki – ADL](https://web.archive.org/web/20250101192233/https://wiki.scummvm.org/index.php?title=ADL) – "ADL stands for 'Adventure Development Language'", created by Ken Williams; lists Time Zone among the games using the engine
 [^ref-29]: [Enter, November 1983 (vol. 1 no. 2)](https://archive.org/details/enter-v1n2-1983-11) – feature on Time Zone and the Vault of Ages: more than 1800 members, Roe Adams III as founder and curator, first solver seven days after release
 [^ref-30]: [The Digital Antiquarian – Time Zone: Aftermath](https://www.filfre.net/2012/06/time-zone-aftermath/) – Jimmy Maher, 2012: "fairly cool reception," "wasn't panned in the magazines," sales "very disappointing," Atari 400/800 ports shelved
