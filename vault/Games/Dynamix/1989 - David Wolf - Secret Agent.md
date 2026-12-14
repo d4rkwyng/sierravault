@@ -10,13 +10,13 @@ series: David Wolf
 engine: 3Space
 protagonist: David Wolf
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-14'
 description: 'David Wolf: Secret Agent is a 1989 DOS spy action game from Dynamix, billed as an "interactive movie": a James Bond-style story told in digitized still photographs of real actors, broken up by six polygon-graphics action sequences.'
 tags: [1980s, david-wolf, sierra]
 ---
 # David Wolf: Secret Agent
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -194,7 +194,6 @@ The program disks came sealed in a manila envelope. It carried the Peregrine log
 - [[1990 - Rise of the Dragon]] - Dynamix adventure built on David Wolf's technical groundwork
 - [[1989 - Die Hard]] - Dynamix's other digitized-image game of 1989, published by Activision
 - [[1991 - Heart of China]] - Dynamix adventure that returned to photographed actors
-- [[1989 - MechWarrior]]
 - [[1991 - The Adventures of Willy Beamish]]
 - [[1992 - Johnny Castaway]]
 - [[1992 - Quarky & Quaysoo's Turbo Science]]

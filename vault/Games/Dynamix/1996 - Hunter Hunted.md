@@ -10,14 +10,14 @@ series: k.a.a.
 engine: Proprietary
 protagonist: Jake / Garathe Den
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-04'
+last_updated: '2026-12-14'
 description: Hunter Hunted is a side-scrolling action computer game developed by Dynamix
   under its k.a.a. label and published by Sierra On-Line in November 1996.
 tags: [1990s, dynamix, k.a.a., sierra]
 ---
 # Hunter Hunted
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -225,7 +225,6 @@ Critics gave the game moderately positive reviews[^ref-1]; MobyGames contributor
 ## See Also
 
 - [[1989 - David Wolf - Secret Agent]]
-- [[1989 - MechWarrior]]
 - [[1990 - Rise of the Dragon]]
 - [[1991 - Heart of China]]
 - [[1991 - The Adventures of Willy Beamish]]

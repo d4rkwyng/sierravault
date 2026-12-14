@@ -1,11 +1,11 @@
 ---
 title: "Engine Index"
 type: index
-last_updated: '2026-12-12'
+last_updated: '2026-12-14'
 ---
 # Engine Index
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 A listing of Sierra games organized by engine, with technical specifications and compatibility information. It is not exhaustive: some vault games are not listed yet, and games whose engine no source documents are grouped at the end. Use ScummVM for most adventure games, DOSBox for simulations and sports titles.
 
@@ -250,7 +250,6 @@ Designed by Damon Slye with David McClurg; Slye lists Stellar 7, Arcticfox, Abra
 
 - **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]]
 - **1989** — [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]]
-- **1989** — [[1989 - MechWarrior|MechWarrior]]
 - **1990** — [[1990 - Red Baron|Red Baron]]
 - **1990** — [[1990 - Stellar 7|Stellar 7]]
 - **1991** — [[1991 - A-10 Tank Killer v1.5|A-10 Tank Killer v1.5]][^ref-10]

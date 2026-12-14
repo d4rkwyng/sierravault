@@ -10,13 +10,13 @@ series: Standalone
 engine: null
 protagonist: Basketball Characters
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-03'
+last_updated: '2026-12-14'
 description: 'Bouncers is an unconventional arcade basketball game developed by Dynamix and published by Sega of America exclusively for the Sega CD in December 1994, in which players control the ball itself.'
 tags: [1990s, dynamix, sierra, standalone]
 ---
 # Bouncers
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -234,7 +234,6 @@ Bouncers is a footnote in Sierra/Dynamix history and the Sega CD library. Review
 ## See Also
 
 - [[1989 - David Wolf - Secret Agent]]
-- [[1989 - MechWarrior]]
 - [[1990 - Rise of the Dragon]]
 - [[1991 - Heart of China]]
 - [[1991 - The Adventures of Willy Beamish]]

@@ -10,13 +10,13 @@ series: PGA Championship Golf
 engine: TrueSwing 3
 protagonist: Golfer (player-created)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-14'
 description: An enhanced December 2000 re-release of PGA Championship Golf 2000 by Headgate Studios and Sierra Sports, adding seven new 18-hole courses and improved multiplayer.
 tags: [2000s, pga-championship-golf, sierra]
 ---
 # PGA Championship Golf 2000 Titanium Edition
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -100,7 +100,6 @@ The minimum requirements are Windows 95, an Intel Pentium, 32 MB of RAM and a 4X
 
 - [[2000 - PGA Championship Golf 2000|← Previous: PGA Championship Golf 2000]]
 - [[2001 - PGA Championship Golf - Collector's Edition|→ Next: PGA Championship Golf - Collector's Edition]]
-- [[1998 - PGA Championship Golf]]
 - [[1999 - PGA Championship Golf 1999 Edition]]
 
 ## References

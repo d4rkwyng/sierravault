@@ -6,11 +6,11 @@ defunct: 2017
 headquarters: "Bountiful, Utah, United States (Salt Lake City from 2010)"
 notable_games: ["Front Page Sports: Golf", "PGA Championship Golf series", "Tiger Woods PGA Tour (Windows versions)"]
 parent_company: "Sierra On-Line (1996-1999); Electronic Arts (2006-2017)"
-last_updated: "2026-12-02"
+last_updated: '2026-12-14'
 ---
 # Headgate Studios
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -75,7 +75,6 @@ Sierra-published games in this archive:
 |------|------|-------|
 | 1997 | [[1997 - Front Page Sports - Golf\|Front Page Sports: Golf]] | Sports Simulation |
 | 1997 | [[1997 - Front Page Sports Golf - Tour Course Add-On\|Front Page Sports: Golf – Add-on Courses]] | Sports Simulation |
-| 1998 | [[1998 - PGA Championship Golf\|PGA Championship Golf]] | Sports Simulation (UK release; appears to be the same product as the 1999 Edition) |
 | 1999 | [[1999 - PGA Championship Golf 1999 Edition\|PGA Championship Golf 1999 Edition]] | Sports Simulation |
 | 2000 | [[2000 - PGA Championship Golf 2000\|PGA Championship Golf 2000]] | Sports Simulation |
 | 2000 | [[2000 - PGA Championship Golf 2000 - Titanium Edition\|PGA Championship Golf 2000: Titanium Edition]] | Sports Simulation |

@@ -11,13 +11,13 @@ engine: Dynamix Game Development System (DGDS)
 composer: [Christopher Stevens, Jan Paul Moorhead, Don Latarski]
 protagonist: Willy Beamish
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-13'
+last_updated: '2026-12-14'
 description: 'The Adventures of Willy Beamish is a graphic adventure game developed by Dynamix and released in 1991 under the Dynamix label, then part of Sierra On-Line. The game puts players in control of nine-year-old Willy Beamish, a mischievous kid navigating the last day of school before summer vacation and the chaotic days that follow.'
 tags: [1990s, adventure, dgds, dynamix, sierra, standalone]
 ---
 # The Adventures of Willy Beamish
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -292,7 +292,6 @@ The game's real-time elements and possibility of unwinnable states reflect early
 ## See Also
 
 - [[1989 - David Wolf - Secret Agent]]
-- [[1989 - MechWarrior]]
 - [[1990 - Rise of the Dragon]]
 - [[1991 - Heart of China]]
 - [[1992 - Johnny Castaway]]

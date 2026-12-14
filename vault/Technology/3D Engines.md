@@ -1,14 +1,14 @@
 ---
 title: "3D Engines"
 type: technology
-last_updated: "2026-12-10"
+last_updated: '2026-12-14'
 description: "The 3D engines used by Sierra-published games — Dynamix's 3Space, Darkstar and Torque, Papyrus's in-house racing engines, Relic's Homeworld engines, Valve's GoldSrc, Monolith's LithTech, and Unreal Engine 3 for the 2015 King's Quest."
 tags: [technology, 3d-engines, dynamix, papyrus, relic, valve, unreal]
 ---
 
 # 3D Engines
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ Unlike the SCI generations, which Sierra developed in-house and shipped across m
 | 1989 | *Abrams Battle Tank* | Named by Slye;[^ref-16] MobyGames dates the DOS release to April 1989,[^ref-37] Wikipedia to 1988[^ref-38] |
 | 1989 | [[1989 - A-10 Tank Killer\|A-10 Tank Killer]] | Flight combat |
 | 1989 | [[1989 - David Wolf - Secret Agent\|David Wolf: Secret Agent]] | Named by Slye[^ref-16] |
-| 1989 | [[1989 - MechWarrior\|MechWarrior]] | BattleTech mech combat (Activision-published) |
+| 1989 | MechWarrior | BattleTech mech combat (Activision-published) |
 | 1990 | [[1990 - Red Baron\|Red Baron]] | WWI flight sim; DOS release December 1990[^ref-17] |
 | 1990 | [[1990 - Stellar 7\|Stellar 7]] | Tank-combat remake; 3-Space 1.0 game[^ref-16] |
 | 1991 | [[1991 - A-10 Tank Killer v1.5\|A-10 Tank Killer v1.5]] | In Sierra Chest's 3-Space group[^ref-16] |

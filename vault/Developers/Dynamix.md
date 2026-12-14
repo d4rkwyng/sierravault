@@ -6,11 +6,12 @@ defunct: 2001
 headquarters: "Eugene, Oregon, USA"
 notable_games: ["Red Baron", "The Incredible Machine", "Tribes"]
 parent_company: "Sierra On-Line"
-last_updated: "2026-12-03"
+last_updated: '2026-12-14'
+aliases: ["games/dynamix/1989-mechwarrior"]
 ---
 # Dynamix
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -73,7 +74,7 @@ A selection of notable Dynamix-developed titles that have SierraVault pages, not
 - **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]] (updated as [[1991 - A-10 Tank Killer v1.5]]) — Genre: Flight Simulation
 - **1989** — [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]] — Genre: Action/Adventure
 - **1989** — [[1989 - Die Hard|Die Hard]] (published by Activision) — Genre: Action[^ref-32]
-- **1989** — [[1989 - MechWarrior|MechWarrior]] — Genre: Vehicle Simulation/Role-Playing
+- **1989** — MechWarrior — Genre: Vehicle Simulation/Role-Playing
 - **1990** — [[1990 - Red Baron|Red Baron]] — Genre: Flight Simulation
 - **1990** — [[1990 - Rise of the Dragon|Rise of the Dragon]] — Genre: Adventure
 - **1990** — [[1990 - Stellar 7|Stellar 7]] (DOS remake of the 1983 Apple II game) — Genre: Tank Combat

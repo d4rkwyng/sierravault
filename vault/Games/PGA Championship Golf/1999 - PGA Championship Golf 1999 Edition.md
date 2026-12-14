@@ -10,17 +10,18 @@ series: PGA Championship Golf
 engine: Custom (TrueSwing and TriClick swing models)
 protagonist: Custom Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-04'
+last_updated: '2026-12-14'
 description: PGA Championship Golf 1999 Edition is a 1999 Windows golf simulation
   developed by Headgate Studios and published by Sierra Sports, the sequel to Front
   Page Sports Golf, with eight courses, the TrueSwing mouse swing, ReadyPlay and a
   Course Architect.
+aliases: ["games/pga-championship-golf/1998-pga-championship-golf"]
 tags: [1990s, sports, golf, pga-championship-golf, headgate-studios, sierra-sports, vance-cook]
 composer: [Chuck Barth]
 ---
 # PGA Championship Golf 1999 Edition
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -175,9 +176,8 @@ The game was followed in 2000 by [[2000 - PGA Championship Golf 2000|PGA Champio
 
 ## See Also
 
-- [[1998 - PGA Championship Golf|← Previous: PGA Championship Golf (1998)]]
 - [[2000 - PGA Championship Golf 2000|→ Next: PGA Championship Golf 2000]]
-- [[1997 - Front Page Sports - Golf]]
+- [[1997 - Front Page Sports - Golf|← Previous: Front Page Sports: Golf]]
 - [[Headgate Studios]]
 
 ## References

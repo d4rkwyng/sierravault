@@ -174,7 +174,7 @@ Before 1989 Dynamix's games were published by other companies, among them Pengui
 | 1988 (Wikipedia) / February 1989 (MobyGames) | *F-14 Tomcat* (C64)[^ref-1][^ref-30] | Activision |
 | 1989 | *Motocross*[^ref-34] | Gamestar |
 | 1989 | *Abrams Battle Tank* | Electronic Arts |
-| 1989 | [[1989 - MechWarrior\|MechWarrior]] | Activision |
+| 1989 | MechWarrior | Activision |
 | 1989 | *Deathtrack* | Activision |
 | 1989 | [[1989 - Die Hard\|Die Hard]] | Activision |
 | 1989 | *Ghostbusters II* | Activision |

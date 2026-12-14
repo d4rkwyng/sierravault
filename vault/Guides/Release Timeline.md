@@ -114,7 +114,6 @@ Sierra (On-Line Systems until 1982)[^ref-37] pioneered the graphic adventure wit
 - [[1989 - Indianapolis 500 - The Simulation|Indianapolis 500 - The Simulation]] — Developer: Papyrus, Type: Racing Simulation
 - **[[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals|Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals]]** — Series: Leisure Suit Larry, Type: Adventure
 - [[1989 - Manhunter - San Francisco|Manhunter 2: San Francisco]] — Series: Manhunter, Type: Adventure
-- [[1989 - MechWarrior|MechWarrior]] — Developer: Dynamix, Type: Vehicle Simulation
 - **[[1989 - Quest for Glory I - So You Want to Be a Hero|Quest for Glory I - So You Want to Be a Hero]]** — Series: Quest for Glory, Type: Adventure
 - **[[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III - The Pirates of Pestulon]]** — Series: Space Quest, Type: Adventure
 - **[[1989 - The Colonel's Bequest|The Colonel's Bequest]]** — Series: Laura Bow, Type: Adventure
@@ -358,7 +357,6 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - **[[1998 - King's Quest - Mask of Eternity|King's Quest - Mask of Eternity]]** — Series: King's Quest, Type: Action-Adventure
 - **[[1998 - Leisure Suit Larry's Casino|Leisure Suit Larry's Casino]]** — Series: Leisure Suit Larry, Type: Casino[^ref-31]
 - [[1998 - Lords of Magic - Special Edition|Lords of Magic - Special Edition]] — Series: Lords Series, Type: Strategy
-- [[1998 - PGA Championship Golf|PGA Championship Golf]] — Series: PGA Championship Golf, Type: Sports Simulation
 - **[[1998 - Police Quest - SWAT 2|Police Quest - SWAT 2]]** — Series: Police Quest / SWAT, Type: Real-Time Tactics
 - **[[1998 - Quest for Glory V - Dragon Fire|Quest for Glory V - Dragon Fire]]** — Series: Quest for Glory, Type: Action role-playing
 - [[1998 - Red Baron 3D|Red Baron 3D]] — Series: Red Baron, Type: Flight Simulation

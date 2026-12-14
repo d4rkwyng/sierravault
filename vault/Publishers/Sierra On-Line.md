@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-12'
+last_updated: '2026-12-14'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -414,7 +414,6 @@ Sierra bought Impressions in 1995.[^ref-16] Earlier Impressions games were publi
 #### Other Sierra Sports Titles
 - **1994** — [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer]] — Notes: Amiga exclusive
 - **1997** — [[1997 - CART Racing|CART Racing]] — Notes: IndyCar-style
-- **1998** — [[1998 - PGA Championship Golf|PGA Championship Golf]] — Notes: Licensed golf
 - **1999** — [[1999 - Professional Bull Rider|Professional Bull Rider]] — Notes: Rodeo
 
 #### 3-D Ultra Series

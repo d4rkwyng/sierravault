@@ -5,11 +5,11 @@ birth_year: 1962
 death_year: null
 notable_games: ["Red Baron", "Stellar 7", "Arcticfox", "Aces of the Pacific"]
 companies: ["Dynamix", "Mad Otter Games"]
-last_updated: '2026-12-08'
+last_updated: '2026-12-14'
 ---
 # Damon Slye
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -87,7 +87,7 @@ Roles follow MobyGames' credit list for Slye[^ref-2] unless another source is gi
 | 1987 | Skyfox II: The Cygnus Conflict | Creator[^ref-2] |
 | 1989 | Project Firestart | Design[^ref-2] |
 | 1989 | Abrams Battle Tank | Director[^ref-2] |
-| 1989 | [[1989 - MechWarrior\|MechWarrior]] | Design[^ref-2] |
+| 1989 | MechWarrior | Design[^ref-2] |
 | 1989 | Deathtrack | Actor ("Starring")[^ref-2] |
 | 1989 | [[1989 - David Wolf - Secret Agent\|David Wolf: Secret Agent]] | Design (with Kevin Ryan); Producer; Flight Model[^ref-2][^ref-38] |
 | 1989 | [[1989 - A-10 Tank Killer\|A-10 Tank Killer]] | Director; Designer (with Jerry Luttrell); Mission Design (with David Selle)[^ref-2][^ref-39] |

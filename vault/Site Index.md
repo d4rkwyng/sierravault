@@ -67,7 +67,7 @@ Tier-1 flagship series plus umbrella overviews for major non-flagship lines.
 
 ## Overview
 
-This archive contains **488 game pages** in 75 folders, listed below in 76 sections. A few pages are cross-listed in a second section (for example Gobbler, SWAT: Urban Justice, and WizMath/WizType under Wizard of Id), so the section counts add up to 492.
+This archive contains **486 game pages** in 75 folders, listed below in 76 sections. A few pages are cross-listed in a second section (for example Gobbler, SWAT: Urban Justice, and WizMath/WizType under Wizard of Id), so the section counts add up to 492.
 
 - [[#3D Ultra|3D Ultra]] — Pages: 17
 - [[#A-10 Tank Killer|A-10 Tank Killer]] — Pages: 3
@@ -298,18 +298,17 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 ## Dynamix
 
-- **1989** — [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]] — Last Updated: 2026-11-12
-- **1989** — [[1989 - Die Hard|Die Hard]] — Last Updated: 2026-11-12
-- **1989** — [[1989 - MechWarrior|MechWarrior]] — Last Updated: 2026-12-13
-- **1990** — [[1990 - Rise of the Dragon|Rise of the Dragon]] — Last Updated: 2026-11-12
-- **1991** — [[1991 - Heart of China|Heart of China]] — Last Updated: 2026-11-12
-- **1991** — [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Last Updated: 2026-11-13
+- **1989** — [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]] — Last Updated: 2026-12-14
+- **1989** — [[1989 - Die Hard|Die Hard]] — Last Updated: 2026-12-14
+- **1990** — [[1990 - Rise of the Dragon|Rise of the Dragon]] — Last Updated: 2026-12-14
+- **1991** — [[1991 - Heart of China|Heart of China]] — Last Updated: 2026-12-14
+- **1991** — [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Last Updated: 2026-12-14
 - **1992** — [[1992 - Johnny Castaway|Johnny Castaway]] — Last Updated: 2026-11-12
-- **1994** — [[1994 - Bouncers|Bouncers]] — Last Updated: 2026-11-12
-- **1994** — [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer: World Challenge Edition]] — Last Updated: 2026-11-20
-- **1996** — [[1996 - CyberGladiators|CyberGladiators]] — Last Updated: 2026-12-01
-- **1996** — [[1996 - Hunter Hunted|Hunter Hunted]] — Last Updated: 2026-11-12
-- **1996** — [[1996 - Rama|Rama]] — Last Updated: 2026-11-12
+- **1994** — [[1994 - Bouncers|Bouncers]] — Last Updated: 2026-12-14
+- **1994** — [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer: World Challenge Edition]] — Last Updated: 2026-12-14
+- **1996** — [[1996 - CyberGladiators|CyberGladiators]] — Last Updated: 2026-12-14
+- **1996** — [[1996 - Hunter Hunted|Hunter Hunted]] — Last Updated: 2026-12-14
+- **1996** — [[1996 - Rama|Rama]] — Last Updated: 2026-12-14
 
 ## EcoQuest
 
@@ -641,11 +640,10 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 
 ## PGA Championship Golf
 
-- **1998** — [[1998 - PGA Championship Golf|PGA Championship Golf]] — Last Updated: 2026-12-13
-- **1999** — [[1999 - PGA Championship Golf 1999 Edition|PGA Championship Golf 1999 Edition]] — Last Updated: 2026-11-12
-- **2000** — [[2000 - PGA Championship Golf 2000|PGA Championship Golf 2000]] — Last Updated: 2026-12-01
-- **2000** — [[2000 - PGA Championship Golf 2000 - Titanium Edition|PGA Championship Golf 2000 Titanium Edition]] — Last Updated: 2026-11-17
-- **2001** — [[2001 - PGA Championship Golf - Collector's Edition|PGA Championship Golf Collector's Edition]] — Last Updated: 2026-11-16
+- **1999** — [[1999 - PGA Championship Golf 1999 Edition|PGA Championship Golf 1999 Edition]] — Last Updated: 2026-12-14
+- **2000** — [[2000 - PGA Championship Golf 2000|PGA Championship Golf 2000]] — Last Updated: 2026-12-14
+- **2000** — [[2000 - PGA Championship Golf 2000 - Titanium Edition|PGA Championship Golf 2000 Titanium Edition]] — Last Updated: 2026-12-14
+- **2001** — [[2001 - PGA Championship Golf - Collector's Edition|PGA Championship Golf Collector's Edition]] — Last Updated: 2026-12-14
 
 ## Phantasmagoria
 
@@ -759,7 +757,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1983** — [[1985 - Sierra Championship Boxing|Sierra Championship Boxing]] — Last Updated: 2026-11-12
 - **1983** — [[1983 - Troll's Tale|Troll's Tale]] — Last Updated: 2026-12-14
 - **1985** — [[1985 - Stunt Flyer|Stunt Flyer]] — Last Updated: 2026-11-15
-- **1985** — [[1985 - The Crimson Crown|The Crimson Crown]] — Last Updated: 2026-11-18
+- **1985** — [[1985 - The Crimson Crown|The Crimson Crown]] — Last Updated: 2026-12-14
 - **1986** — [[1986 - Kempelen|Kempelen]] — Last Updated: 2026-12-13
 - **1986** — [[1986 - Wrath of Denethenor|Wrath of Denethenor]] — Last Updated: 2026-11-12
 - **1987** — [[1987 - 3-D Helicopter Simulator|3-D Helicopter Simulator]] — Last Updated: 2026-11-18

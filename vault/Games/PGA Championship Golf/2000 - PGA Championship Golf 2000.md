@@ -12,7 +12,7 @@ series: PGA Championship Golf
 engine: Unknown
 protagonist: Golfer (player-created)
 sierra_lineage: Core Sierra
-last_updated: "2026-12-07"
+last_updated: '2026-12-14'
 description: >-
   PGA Championship Golf 2000 is a golf simulation developed by Headgate Studios
   for Sierra Sports, featuring the TrueSwing 3 mouse-based swing system and
@@ -26,7 +26,7 @@ tags:
 ---
 # PGA Championship Golf 2000
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -147,7 +147,6 @@ PGA Championship Golf 2000 is not currently available on modern digital storefro
 
 ## See Also
 
-- [[1998 - PGA Championship Golf]]
 - [[1999 - PGA Championship Golf 1999 Edition]]
 - [[2000 - PGA Championship Golf 2000 - Titanium Edition]]
 - [[2001 - PGA Championship Golf - Collector's Edition]]

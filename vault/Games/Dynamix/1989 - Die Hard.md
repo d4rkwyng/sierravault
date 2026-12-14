@@ -11,7 +11,7 @@ series: null
 engine: null
 protagonist: "John McClane"
 sierra_lineage: "Sierra Label (Dynamix)"
-last_updated: '2026-12-03'
+last_updated: '2026-12-14'
 description: "Die Hard is a 1989 MS-DOS action game based on the 1988 film, developed by Dynamix and published by Activision before Sierra acquired Dynamix. The Commodore 64, NES and PC Engine Die Hard games are different products by other developers."
 tags: [1980s, action, licensed, die-hard, ms-dos, dynamix, activision, jerry-luttrell]
 composer: ["Bryce Morcello"]
@@ -19,7 +19,7 @@ composer: ["Bryce Morcello"]
 
 # Die Hard
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -149,7 +149,7 @@ Die Hard was the first game based on the *Die Hard* films.[^ref-12] Later *Die H
 
 Die Hard comes from Dynamix's year of work for Activision, between its Electronic Arts titles and the 1990 Sierra acquisition.[^ref-19][^ref-20]
 
-- **Previous:** [[1989 - MechWarrior|MechWarrior]] (December 1989, Activision)
+- **Previous:** MechWarrior (December 1989, Activision)
 - **Next:** [[1990 - Rise of the Dragon|Rise of the Dragon]] (1990, Sierra On-Line)
 - [[1989 - David Wolf - Secret Agent]], Dynamix's own 1989 game with digitized imagery
 - [[Dynamix Catalog]]
