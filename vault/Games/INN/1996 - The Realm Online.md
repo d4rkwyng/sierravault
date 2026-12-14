@@ -10,7 +10,7 @@ series: Standalone
 engine: Sierra Creative Interpreter (SCI)
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-14'
 composer: [Chance Thomas]
 description: 'The Realm Online is one of the earliest graphical MMORPGs, launched by
   Sierra On-Line in December 1996 and still online today under Digital Alchemy.'
@@ -18,7 +18,7 @@ tags: [1990s, rpg, sierra, standalone]
 ---
 # The Realm Online
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -256,7 +256,6 @@ Ken Williams later said the game "needed an engineer to lead it more than a crea
 - [The Realm Online Official Site](https://www.realmserver.com/) - Current operator Digital Alchemy[^ref-9]
 
 **Preservation**
-- [Internet Archive – Sierra The Realm v3.0](https://archive.org/details/realm3) - Historical download[^ref-14]
 - [Internet Archive – The Realm Advertising Flyer](https://archive.org/details/realm-flyer) - Original marketing materials[^ref-16]
 
 **Community Resources**
