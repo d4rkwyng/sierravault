@@ -6,11 +6,11 @@ defunct: 2011
 headquarters: "Paris, France"
 notable_games: ["Gobliiins", "Lost in Time", "The Bizarre Adventures of Woodruff and the Schnibble"]
 parent_company: "Sierra On-Line (1993-1996); CUC Software, Havas and Vivendi Universal (1996-2005); Mindscape (2005-2011)"
-last_updated: '2026-11-12'
+last_updated: '2026-12-14'
 ---
 # Coktel Vision
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -108,16 +108,16 @@ Coktel titles with SierraVault pages are listed below; Adventure Gamers keeps a 
 [^ref-28]: [Adibou - Wikipedia](https://en.wikipedia.org/wiki/Adibou) — "the children of Adibou creator Roland Oskian"
 [^ref-29]: [La Croix – Muriel Tramis, créatrice d'Adibou, va recevoir la Légion d'honneur, 19 July 2018 (Wayback)](https://web.archive.org/web/20190903145828/https://actualite-jeu-video.blogs.la-croix.com/muriel-tramis-creatrice-dadibou-va-recevoir-la-legion-dhonneur/2018/07/19/) — on Adibou: "Sa créatrice, Muriel Tramis"
 [^ref-30]: [CUC International Form 8-K, event of 24 July 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/723612/0000909518-96-000251.txt) — "The Sierra Merger: On July 24, 1996 ... the Registrant consummated a merger"
-[^ref-31]: [Pierre Gilhodes – MobyGames (Wayback, April 2023)](https://web.archive.org/web/20230424075049/https://www.mobygames.com/person/10718/pierre-gilhodes/) — Gobliiins' visual style "was carried over to Woodruff and the Schnibble of Azimuth (1995), the last game he worked on for that company"
+[^ref-31]: [Pierre Gilhodes – MobyGames](https://web.archive.org/web/20230424075049/https://www.mobygames.com/person/10718/pierre-gilhodes/) — Gobliiins' visual style "was carried over to Woodruff and the Schnibble of Azimuth (1995), the last game he worked on for that company"
 [^ref-32]: [20,000 Leagues Under the Sea – MobyGames (Wayback)](https://web.archive.org/web/20251005102059/https://www.mobygames.com/game/6396/20000-leagues-under-the-sea/) — released 1988; developer and publisher Coktel Vision
 [^ref-33]: [African Raiders-01 – MobyGames (Wayback)](https://web.archive.org/web/20260224143045/https://www.mobygames.com/game/31969/african-raiders-01/) — released 1988 on Atari ST; developers Coktel Vision and Inférence; publisher Tomahawk
 [^ref-34]: [Emmanuelle – MobyGames (Wayback)](https://web.archive.org/web/20260117055819/https://www.mobygames.com/game/3838/emmanuelle-a-game-of-eroticism/) — released 1989; publishers Tomahawk and Coktel Vision
 [^ref-35]: [Geisha – MobyGames (Wayback)](https://web.archive.org/web/20260114125142/https://www.mobygames.com/game/3844/geisha/) — released 1990; publishers Tomahawk and Coktel Vision
-[^ref-36]: [Goblins Quest 3 – MobyGames](https://www.mobygames.com/game/2870/goblins-quest-3/) — DOS release in the United States on 18 March 1994, published by Sierra On-Line, developed by Coktel Vision
+[^ref-36]: [Goblins Quest 3 – MobyGames releases](https://www.mobygames.com/game/2870/goblins-quest-3/releases/) — Mar 18, 1994 release, "Enhanced CD-ROM Version", published by Sierra On-Line
 [^ref-37]: [Tilt no. 111, February 1993 (Internet Archive)](https://archive.org/details/Tilt111) — The Incredible Machine review: "Editeur : Sierra; Distributeur : Ubi Soft"
 [^ref-38]: [Tilt no. 120, November 1993 (Internet Archive)](https://archive.org/details/Tilt120) — King's Quest VI listing: "Editeur: Sierra / Distributeur: Ubi Soft"
 [^ref-39]: [Tilt no. 121, December 1993 (Internet Archive)](https://archive.org/details/Tilt121) — news item "Coktel et Sierra s'associent !": the group, "dirigé par Roland Oskian", "distribuera également en Europe les produits Coktel, Sierra, Dynamix et Bright Star Technology"
-[^ref-40]: [Coming Soon Magazine - Adiboo: I can read, I can count! (Wayback, 16 May 2019)](http://web.archive.org/web/20190516154903/http://www.csoon.com/issue21/adiboo.htm) - "Since its introduction in 1990, over 1.5 million copies of the ADI series were sold throughout the world"
+[^ref-40]: [Coming Soon Magazine - Adiboo: I can read, I can count!](http://web.archive.org/web/20190516154903/http://www.csoon.com/issue21/adiboo.htm) - "Since its introduction in 1990, over 1.5 million copies of the ADI series were sold throughout the world"
 [^ref-41]: [Gematsu – Gobliiins Collection announced for PS5, Xbox Series, and Switch; now available, 27 May 2026](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available) — Red Art Games and Red Art Studios: a collection of five point-and-click adventure games, available now; a PS5 physical edition to follow in September
 [^ref-42]: [Steam – GOBLiiiNS5](https://store.steampowered.com/app/2475980/GOBLiiiNS5/) — released Jul 20, 2023; developer Pierre Gilhodes, publisher Schnibble Productions
 [^ref-43]: [Steam – GOBLiiNS6](https://store.steampowered.com/app/4293620/GOBLiiNS6/) — released Feb 13, 2026; developer Pierre Gilhodes, publisher Schnibble Productions
