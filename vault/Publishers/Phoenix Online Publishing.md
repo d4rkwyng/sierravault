@@ -4,17 +4,17 @@ type: publisher
 founded: 2014
 headquarters: "San Jose, California, USA"
 parent_company: "Phoenix Online Studios"
-last_updated: "2026-11-12"
+last_updated: '2026-12-14'
 ---
 # Phoenix Online Publishing
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
 Phoenix Online Publishing is the publishing label of Phoenix Online, the independent studio that grew out of the King's Quest fan game *The Silver Lining*.[^ref-1] Phoenix announced the label on 20 February 2014 in a press release datelined San Jose, California; MacTech described it as "the new independent publishing division of Phoenix Online Studios".[^ref-4][^ref-18][^ref-17] The company's own site says the publisher "operates in parallel with Phoenix Online Studios".[^ref-3] It publishes story-driven adventure games for PC, Mac and mobile, and MobyGames credits it on 14 games from 2013 to 2025.[^ref-4][^ref-2]
 
-**Status (checked 11 November 2026):** the newest post on postudios.com's news blog is dated 3 September 2020 (the launch of *Bleeding Moons*), and the site's homepage was last modified on 21 March 2023 according to its HTTP header.[^ref-28] The label's Steam publisher page lists *Bleeding Moons* (3 September 2020) as its newest release there.[^ref-26][^ref-40] MobyGames credits the label with a 2025 title, *A Rite from the Stars: Remaster Edition*, but Steam lists that game's publisher as Artax Games.[^ref-30][^ref-31] This page does not know whether the label is still operating.
+**Status:** the newest post on postudios.com's news blog is dated 3 September 2020 (the launch of *Bleeding Moons*), and the site's homepage was last modified on 21 March 2023 according to its HTTP header.[^ref-28] The label's Steam publisher page lists *Bleeding Moons* (3 September 2020) as its newest release there.[^ref-26][^ref-40] MobyGames credits the label with a 2025 title, *A Rite from the Stars: Remaster Edition*, but Steam lists that game's publisher as Artax Games.[^ref-30][^ref-31]
 
 For the studio's full history, see [[Phoenix Online Studios|Phoenix Online Studios (Developer)]].
 
@@ -69,8 +69,8 @@ The company's About page lists:[^ref-3]
 
 ## References
 
-[^ref-1]: [MobyGames - Phoenix Online Studios, LLC (Wayback, Feb 2026)](https://web.archive.org/web/20260223075204/https://www.mobygames.com/company/15713/phoenix-online-studios-llc/) - "originally called Phoenix Freeware Online, was formed in 2004 in order to work on the King's Quest fangame The Silver Lining"
-[^ref-2]: [MobyGames - Phoenix Online Publishing, LLC (Wayback, Feb 2026)](https://web.archive.org/web/20260222175117/https://www.mobygames.com/company/22910/phoenix-online-publishing-llc/) - Moby ID 22910; credited on 14 games, 2013-2025 (Cognition GOTY, Moebius, Quest for Infamy among them; not the Gabriel Knight remake)
+[^ref-1]: [MobyGames - Phoenix Online Studios, LLC](https://www.mobygames.com/company/15713/phoenix-online-studios-llc/) - "originally called Phoenix Freeware Online, was formed in 2004 in order to work on the King's Quest fangame The Silver Lining"
+[^ref-2]: [MobyGames - Phoenix Online Publishing, LLC](https://web.archive.org/web/20260222175117/https://www.mobygames.com/company/22910/phoenix-online-publishing-llc/) - Moby ID 22910; credited on 14 games, 2013-2025 (Cognition GOTY, Moebius, Quest for Infamy among them; not the Gabriel Knight remake)
 [^ref-3]: [Phoenix Online Studios - About](https://www.postudios.com/company/about.php) - Publisher "operates in parallel with Phoenix Online Studios"; Bittar, Flores, Steinberg and Hallahan
 [^ref-4]: [Phoenix Online Studios - "Announcing Phoenix Online Publishing: Every Game Has a Story!" (Katie Hallahan, 20 Feb 2014)](https://www.postudios.com/blog/announcing-phoenix-online-publishing-every-game-has-a-story/) - Label launch; lineup (Moebius, Quest for Infamy, The Last Door: CE, Lost Civilization); PC, Mac, iOS and Android
 [^ref-8]: [Phoenix Online Studios - Quest for Infamy](http://www.postudios.com/company/games/questforinfamy/index.php) - Release Date: July 10th, 2014, PC/Mac/Linux
@@ -78,17 +78,17 @@ The company's About page lists:[^ref-3]
 [^ref-15]: [Phoenix Online Studios - Projects](http://www.postudios.com/company/projects.php) - Lists Moebius, Quest for Infamy, The Last Door: Collector's Edition, Lost Civilization
 [^ref-16]: [Wikipedia - The Silver Lining (video game)](https://en.wikipedia.org/wiki/The_Silver_Lining_(video_game)) - Episode 1 released July 10, 2010
 [^ref-17]: [MacTech - Moebius: Empire Rising coming to the Mac April 15 (20 Feb 2014)](https://www.mactech.com/2014/02/20/moebius-empire-rising-coming-to-the-mac-april-15/) - Jensen's agreement with Phoenix Online Publishing, "the new independent publishing division of Phoenix Online Studios"
-[^ref-18]: [Gaming Nexus - Phoenix Online Publishing announces 2014 lineup (21 Feb 2014)](https://www.gamingnexus.com/News/32228/Phoenix-Online-Publishing-announces-2014-lineup2c-includes-spiritual-sequel-to-Gabriel-Knight) - Press release "SAN JOSE, California (February 20, 2014)" announcing the label
+[^ref-18]: [Gaming Nexus - Phoenix Online Publishing announces 2014 lineup (21 Feb 2014)](http://web.archive.org/web/20260316120056/https://www.gamingnexus.com/News/32228/Phoenix-Online-Publishing-announces-2014-lineup2c-includes-spiritual-sequel-to-Gabriel-Knight/) - Press release "SAN JOSE, California (February 20, 2014)" announcing the label
 [^ref-19]: [MobyGames - Cognition: An Erica Reed Thriller - Episode 1: The Hangman](https://www.mobygames.com/game/59439/cognition-an-erica-reed-thriller-episode-1-the-hangman/) - Windows/Mac 2012-10-30; published by Reverb Publishing, developed by Phoenix Online Studios
 [^ref-20]: [MobyGames - Cognition: Game of the Year Edition](https://www.mobygames.com/game/68533/cognition-game-of-the-year-edition/) - Steam release 2013-09-19 published by Phoenix Online Publishing, LLC (GOG release by Phoenix Online Studios, LLC)
 [^ref-21]: [MobyGames - Gabriel Knight: Sins of the Fathers - 20th Anniversary Edition](https://www.mobygames.com/game/68982/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition/) - 2014-10-15; published by Phoenix Online Studios, LLC (GOG/retail) and Pinkerton Road Studio (Steam)
 [^ref-22]: [MobyGames - Moebius: Empire Rising](https://www.mobygames.com/game/67586/moebius-empire-rising/) - 2014-04-15; developed by Phoenix Online Studios and Pinkerton Road; Steam release published by Phoenix Online Publishing, LLC
 [^ref-23]: [MobyGames - Quest for Infamy](https://www.mobygames.com/game/71208/quest-for-infamy/) - Steam release 2014-07-10 published by Phoenix Online Publishing, LLC; developed by Infamous Quests
-[^ref-24]: [Kotaku - The Silver Lining Episode 1 Micro-Review (Wayback, 14 Jul 2010)](https://web.archive.org/web/20100714152101/http://kotaku.com/5584586/the-silver-lining-episode-1-micro+review-absence-makes-the-heart-grow-colder?skyline=true&s=i) - "was released on July 10 for the PC, and was developed by Phoenix Online Studios"
+[^ref-24]: [Kotaku - The Silver Lining Episode 1 Micro-Review](https://web.archive.org/web/20100714152101/http://kotaku.com/5584586/the-silver-lining-episode-1-micro+review-absence-makes-the-heart-grow-colder?skyline=true&s=i) - "was released on July 10 for the PC, and was developed by Phoenix Online Studios"
 [^ref-25]: [Gamasutra - Interview: Phoenix Online Studios Talks King's Quest Sequel, What's Next (Leigh Alexander, 9 Jul 2010)](https://www.gamedeveloper.com/game-platforms/interview-phoenix-online-studios-talks-i-king-s-quest-i-sequel-what-s-next) - Activision "has at last given Phoenix Online Studios the official go-ahead to release King's Quest: The Silver Lining for free"
-[^ref-26]: [Steam - Phoenix Online Publishing (publisher page)](https://store.steampowered.com/publisher/PhoenixOnline) - Lists the label's Steam titles, Cognition to Bleeding Moons (checked 2026-11-11)
-[^ref-27]: [App Store - Cognition Episode 1](https://apps.apple.com/us/app/cognition-episode-1/id598738593) - Seller "Phoenix Online Publishing LLC"; version 4.0 (02/08/2018) adds "Game of the Year Edition" content (checked 2026-11-11)
-[^ref-28]: [Phoenix Online Studios - News blog](https://www.postudios.com/blog/) - Newest post "Bleeding Moons is available now!" dated Sep.03, 2020; homepage HTTP Last-Modified 21 Mar 2023 (checked 2026-11-11)
+[^ref-26]: [Steam - Phoenix Online Publishing (publisher page)](https://store.steampowered.com/publisher/PhoenixOnline) - Lists the label's Steam titles, Face Noir to Bleeding Moons
+[^ref-27]: [App Store - Cognition Episode 1](https://apps.apple.com/us/app/cognition-episode-1/id598738593) - Seller "Phoenix Online Publishing LLC"; version 4.0 (02/08/2018) adds "Game of the Year Edition" content
+[^ref-28]: [Phoenix Online Studios - News blog](https://www.postudios.com/blog/) - Newest post "Bleeding Moons is available now!" dated Sep.03, 2020; homepage HTTP Last-Modified 21 Mar 2023
 [^ref-29]: [MobyGames - Lost Civilization](https://www.mobygames.com/game/111624/lost-civilization/) - Windows 2014-03-18
 [^ref-30]: [MobyGames - A Rite from the Stars: Remaster Edition](https://www.mobygames.com/game/240423/a-rite-from-the-stars-remaster-edition/) - Windows 2025-02-02; consoles 2025-01-30; credited to the label on the company page
 [^ref-31]: [Steam - A Rite from the Stars: Remaster Edition](https://store.steampowered.com/app/2832470/) - Developer Flying Beast Labs; publisher Artax Games; 2 Feb 2025
