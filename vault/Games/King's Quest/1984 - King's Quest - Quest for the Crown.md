@@ -11,7 +11,7 @@ series: King's Quest
 engine: AGI
 protagonist: Sir Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-11-13'
+last_updated: '2026-12-14'
 description: 'King''s Quest: Quest for the Crown is a landmark adventure game, credited
   with saving Sierra On-Line from the effects of the 1983 video game crash and considered
   the start of the graphic adventure genre.'
@@ -19,7 +19,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest: Quest for the Crown
 
-<small style="color: gray">Last updated: November 13, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ Contemporary reviews were generally positive[^ref-2]. Electronic Games magazine'
 
 Family Computing (January 1985) praised the innovation: "Roberta Williams is to be applauded for making such a giant leap forward while still retaining the charming, challenging techniques that characterize her other adventures"[^ref-17]. COMPUTE! (October 1984) quoted Williams saying "There's nothing like it. It's innovative"[^ref-18].
 
-Adventure Classic Gaming awarded a perfect 5/5, calling it "one of the best adventure games ever created" that "heralds the next golden age of adventure gaming"[^ref-10]. Electronic Gaming Monthly's four reviewers scored the Sega Master System port 4, 7, 6 and 7 out of 10 (an average of 6)[^ref-19].
+Adventure Classic Gaming's combined review of the original and its 1990 remake awarded a perfect 5/5, calling the game "one of the best adventure games ever created" that "heralds the next golden age of adventure gaming"[^ref-10]. Electronic Gaming Monthly's four reviewers scored the Sega Master System port 4, 7, 6 and 7 out of 10 (an average of 6)[^ref-19].
 
 ### Modern Assessment
 
@@ -90,10 +90,10 @@ TIME magazine included King's Quest in their All-TIME 100 Video Games list, noti
 
 Modern retrospectives acknowledge the game's historical importance while noting its difficulty. Common criticisms include the notoriously obscure gnome puzzle, random deaths from wandering enemies, and potential for unwinnable states if critical items are lost or stolen[^ref-22].
 
-**Ratings (as of 2026):**
+**Ratings:**
 - MobyGames: 6.9 MobyScore, 69% critics (20 ratings), 3.5/5 players (196 ratings)[^ref-8]
 - GOG: 4.1/5 (42 reviews)[^ref-23]
-- Steam: Very Positive (87%, 333 reviews)[^ref-24]
+- Steam: Very Positive (87%, 334 reviews)[^ref-24]
 - Adventure Gamers: 3/5 stars[^ref-21]
 - HowLongToBeat: 60% user rating, 2½ hours main story[^ref-25]
 
@@ -105,15 +105,15 @@ In late 1982, about a year before the PCjr was announced in November 1983, IBM a
 
 Sierra co-founder Ken Williams and programmer [[Jeff Stephenson]] pitched the concept during meetings at IBM's Boca Raton offices in Florida. According to historian Jimmy Maher, "the most important proposal, the biggest in the history of Sierra On-Line and one which would change adventure gaming forever, was made up on the fly, drawn up on the back of a napkin during a pause in the proceedings"[^ref-3].
 
-IBM demanded secrecy about the project; Sierra referred to it as "BFC" in documents and never saw a PCjr before launch, instead using modified IBM PCs[^ref-2]. King's Quest was first shown to the public at the Winter Consumer Electronics Show in January 1984[^ref-2]. Creative Computing's report on the games at that show, published in May 1984, said of Sierra: "Their co-founder, Roberta Williams, has come up with yet another adventure game (she's done five). This one's called King's Quest, which has animation, enhanced graphics and sound, and simulated 3-D screens. The program accepts entire sentences, and the game is replayable since there are two ways to solve each challenge"[^ref-59].
+IBM demanded secrecy about the project; Sierra referred to it as "BFC" in documents and never saw a PCjr before launch, instead using modified IBM PCs, according to Wikipedia[^ref-2]; the Official Book of King's Quest instead says "IBM supplied the company with a prototype Junior"[^ref-26]. King's Quest was first shown to the public at the Winter Consumer Electronics Show in January 1984[^ref-2]. Creative Computing's report on the games at that show, published in May 1984, said of Sierra: "Their co-founder, Roberta Williams, has come up with yet another adventure game (she's done five). This one's called King's Quest, which has animation, enhanced graphics and sound, and simulated 3-D screens. The program accepts entire sentences, and the game is replayable since there are two ways to solve each challenge"[^ref-59].
 
 ### Production
 
-COMPUTE! and the Official Book both date IBM's request to "a year before the PCjr was announced"[^ref-51][^ref-26]; the PCjr projects as a whole were given the code-name "Project Siesta"[^ref-3]. COMPUTE! magazine reported the game cost over $700,000 and required 18 months of development with "six programmers and artists" working alongside designer Roberta Williams[^ref-14]. The Digital Antiquarian puts the cost at $850,000, noting that "much of the game's $850,000 development cost had been funded by IBM"[^ref-3]. According to the King's Quest Omnipedia, a 27-page design document attributed to the original game in the Strong Museum's listings turned out, when people looked into it, to be King's Quest VIII material[^ref-18].
+COMPUTE! and the Official Book both date IBM's request to "a year before the PCjr was announced"[^ref-51][^ref-26]; the PCjr projects as a whole were given the code-name "Project Siesta"[^ref-3]. COMPUTE! magazine reported the game cost over $700,000 and required 18 months of development with "six programmers and artists" working alongside designer Roberta Williams[^ref-14]. According to Wikipedia, King's Quest was the first Sierra game to feature a third-person character as the protagonist[^ref-2]. The Digital Antiquarian puts the cost at $850,000, noting that "much of the game's $850,000 development cost had been funded by IBM"[^ref-3]. According to the King's Quest Omnipedia, a 27-page design document attributed to the original game in the Strong Museum's listings turned out, when people looked into it, to be King's Quest VIII material[^ref-18].
 
 **Development Credits:**[^ref-8][^ref-29]
 - **Design:** [[Roberta Williams]]
-- **Original Programming:** Arthur Abraham (PCjr version)
+- **Original Version:** Arthur Abraham
 - **Programming:** Sol Ackerman, Chris Iden, Ken MacNeill, [[Jeff Stephenson]], Charles Tingley
 - **Graphics/Artwork:** Greg Rowland, Doug MacNeill
 - **Special Thanks:** Linda Ackerman, [[Mark Crowe]], Robert Eric Heitman, [[Scott Murphy]]
@@ -142,7 +142,7 @@ The Video Game Sales Wiki, which converts Billboard chart rankings into points, 
 
 - **RAM:** 128KB (booter versions); 256KB (DOS versions from 1986+)[^ref-39]
 - **Graphics:** CGA Composite, CGA RGB, EGA, Hercules, MCGA, Tandy 16-color[^ref-39]
-- **Resolution:** 160×200, 16 colors[^ref-10]
+- **Resolution:** 160×200[^ref-10]; 16 colors[^ref-18]
 - **Audio:** PC speaker or PCjr/Tandy 3-voice sound[^ref-39]
 - **Input:** Keyboard, joystick optional[^ref-8]
 
@@ -157,7 +157,7 @@ Nerdly Pleasures counts "no less than eight distinct versions" of the AGI game b
 | — | Aug 16, 1984 | IBM PC | — | CGA RGB support added, Chris Iden first credited[^ref-39] |
 | — | May 24, 1985 | Tandy 1000 | — | Sierra On-Line Protection #2[^ref-39] |
 | Tandy/PCjr | Sep 4, 1985 | Tandy 1000, IBM PCjr | — | Identical to the May 1985 Tandy release, but copyright strings no longer reference Tandy or Radio Shack[^ref-39] |
-| 1.0U | Nov 1986 | DOS | 2.272 | Subtitle "Quest for the Crown" added, EGA support, 256KB, hard disk install[^ref-39] |
+| 1.0U | Nov 1986 | DOS | 2.272 | Listed as "King's Quest : Quest for the Crown" by Nerdly Pleasures[^ref-39] (Adventure Gamers says the subtitle was added in 1987[^ref-21]); EGA support, 256KB, hard disk install[^ref-39] |
 | 2.0F | May 5, 1987 | DOS | 2.245 | Hercules support, drop-down menus, 3.5" disk support[^ref-39] |
 | 2.0F | Dec 1, 1987 | DOS | 2.917 | MCGA support, EGA speed fix for 386 systems[^ref-39] |
 
@@ -188,13 +188,13 @@ Nerdly Pleasures counts "no less than eight distinct versions" of the AGI game b
 
 ## Legacy
 
-King's Quest's success, and the reuse of its AGI engine, led to Sierra's success in the following years[^ref-2]. Its AGI engine was reused for the early Space Quest, Leisure Suit Larry and Police Quest games[^ref-45], and the Strong Museum credits King's Quest with paving the way for those series[^ref-1]. Sierra reported that the game had sold over 100,000 copies by 1986[^ref-2]. By late 1988, the King's Quest series had sold over 800,000 copies[^ref-15]. The original game spawned seven direct sequels through 1998, and later Sierra packaging (the King's Quest Collection Series box and a King's Quest VIII box sticker) claimed over 7 million copies sold across the series, a figure that appears to include sales of the collections[^ref-32].
+King's Quest's success, and the reuse of its AGI engine, led to Sierra's success in the following years[^ref-2]. Its AGI engine was reused for the early Space Quest, Leisure Suit Larry and Police Quest games[^ref-45], and the Strong Museum credits King's Quest with paving the way for those series[^ref-1]. Sierra reported that the game had sold over 100,000 copies by 1986, and by mid-1987 the combined sales of the game and its first two sequels surpassed 500,000, according to Wikipedia[^ref-2]. By late 1988, the King's Quest series had sold over 800,000 copies[^ref-15]. The original game spawned seven direct sequels through 1998, and later Sierra packaging (the King's Quest Collection Series box and a King's Quest VIII box sticker) claimed over 7 million copies sold across the series, a figure that appears to include sales of the collections[^ref-32].
 
 ### Remakes
 
 **Sierra's 1990 SCI Remake:** Produced and written by [[Josh Mandel]] with music by [[Ken Allen]], the official remake updated the game with 16-color 320x200 EGA graphics[^ref-10] and kept a text parser, the only one of Sierra's remakes built with SCI's EGA graphics and parser interface[^ref-33]. It added a heavily expanded introduction and conclusion, an expanded soundtrack with sound card support, and mouse-driven pull-down menus[^ref-44]; the Roland MT-32 is among its supported sound devices[^ref-57]. The remake simplified the gnome puzzle to accept "Nikstlitselpmur" (Rumplestiltskin spelled backwards)[^ref-11] and relocated the hard-to-find pebbles to a more visible lakeside location[^ref-44].
 
-Reception was controversial—"many reviewers and gamers took offense at what they perceived as an attempt to 'destroy the classics'"[^ref-44]. The project was compared to colorizing classic black-and-white movies[^ref-22][^ref-44]. These reactions "essentially stopped work on future attempts to modernize later King's Quest installments"[^ref-44], though Sierra did go on to remake other AGI games in SCI: Space Quest (1991), Leisure Suit Larry (1991) and Police Quest (1992)[^ref-45].
+Reception was controversial—"many reviewers and gamers took offense at what they perceived as an attempt to 'destroy the classics'"[^ref-44]. The project was compared to colorizing classic black-and-white movies[^ref-10][^ref-44]. These reactions "essentially stopped work on future attempts to modernize later King's Quest installments"[^ref-44], though Sierra did go on to remake other AGI games in SCI: Space Quest (1991), Leisure Suit Larry (1991) and Police Quest (1992)[^ref-45].
 
 **AGD Interactive VGA Remake (2001):** Fan developers at AGD Interactive (formerly Tierra Entertainment) created a free VGA remake (2001) with a point-and-click interface and voice acting[^ref-2]; see [[2001 - King's Quest I VGA Remake]]. The King's Quest Omnipedia dates Tierra's version 1.0 to August 7, 2001 and the voice-pack edition to September 1, 2001[^ref-60]. AGDI reported over 5,000 downloads in the first month and nearly half a million in the first year[^ref-34]. The game was later completely remade as King's Quest I: Quest for the Crown Enhanced Edition (version 4.0), published under the AGDI name and dated January 17, 2009[^ref-60].
 
@@ -282,7 +282,7 @@ The 2006 King's Quest Collection, sold on Steam, contains the 1990 SCI remake ra
 [^ref-6]: [IEEE Spectrum – Meet Roberta Williams](https://spectrum.ieee.org/meet-roberta-williams-the-queen-of-graphic-adventure-video-games) – Joanna Goodrich, 2020: "the first animated 3D adventure game"
 [^ref-8]: [MobyGames – King's Quest](https://www.mobygames.com/game/122/kings-quest/) – Credits, platforms, trivia, graham crackers naming, Avis Durgan encryption, Sierra Leone flag
 [^ref-9]: [Sierra Chest – King's Quest I](https://www.sierrachest.com/index.php?a=games&id=1) – Plot (theft of the three treasures), collections
-[^ref-10]: [Adventure Classic Gaming – King's Quest](https://www.adventureclassicgaming.com/index.php/site/reviews/120/) – 5/5 review, Roberta Williams quotes on design, gnome puzzle acknowledgment, 160x200 AGI / 320x200 SCI resolution, platform-independent scripts
+[^ref-10]: [Adventure Classic Gaming – King's Quest](https://www.adventureclassicgaming.com/index.php/site/reviews/120/) – 5/5 combined review of the 1984 original and the 1990 remake, Roberta Williams quotes on design, gnome puzzle acknowledgment, 160x200 AGI / 320x200 SCI resolution, platform-independent scripts
 [^ref-11]: [TV Tropes – King's Quest I](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/KingsQuestIQuestForTheCrown) – Fairy tales, gnome cipher ("Ifnkovhgroghprm"; "Nikstlitselpmur" in the SCI version), pacifist solutions to a few problems yield more points, random encounters
 [^ref-12]: [TechnologyUK – King's Quest](https://www.technologyuk.net/computing/computer-gaming/gaming-landmarks-1960-1985/kings-quest.shtml) – Gnome puzzle hint "Sometimes it is wise to think backwards"
 [^ref-14]: [COMPUTE! Feb 1985 / KQ Omnipedia](https://kingsquest.fandom.com/wiki/Inside_King%27s_Quest) – 80 scenes (48+32), vector graphics, room data sizes, collision detection
@@ -291,11 +291,11 @@ The 2006 King's Quest Collection, sold on Steam, contains the 1990 SCI remake ra
 [^ref-17]: [Family Computing – January 1985](https://archive.org/details/family-computing-17) – "Giant leap forward" review quote
 [^ref-18]: [KQ Omnipedia – KQ1AGI Development](https://kingsquest.fandom.com/wiki/KQ1AGI_development) – COMPUTE! Oct 1984 Williams quote, 16-color palette and three-channel sound, Tandy 1000, chiclet keyboard, design document
 [^ref-19]: [Electronic Gaming Monthly – Issue 3, 1989, p. 13 (Review Crew)](https://archive.org/details/Electronic_Gaming_Monthly_03/page/n12) – Sega Master System review scores 4/7/6/7, "76 different screens"
-[^ref-20]: [TIME – All-TIME 100 Video Games (Wayback, Nov 2012)](http://web.archive.org/web/20121118213110/http://techland.time.com/2012/11/15/all-time-100-video-games/slide/kings-quest-1984/) – "incredibly detailed (by 1983 standards)" graphics praise
-[^ref-21]: [Adventure Gamers – King's Quest I: Quest for the Crown (Wayback, June 2025)](https://web.archive.org/web/20250610182127/https://adventuregamers.com/games/kings-quest-quest-for-the-crown) – 3-star "Decent" review score; #10 in Top 20 Adventure Games of All-Time
-[^ref-22]: [RetroFreak Reviews – King's Quest I](https://retrofreakreviews.com/2017/02/01/kings-quest-i-review/) – Modern criticism, colorization comparison
+[^ref-20]: [TIME – All-TIME 100 Video Games](http://web.archive.org/web/20121118213110/http://techland.time.com/2012/11/15/all-time-100-video-games/slide/kings-quest-1984/) – "incredibly detailed (by 1983 standards)" graphics praise
+[^ref-21]: [Adventure Gamers – King's Quest I: Quest for the Crown](https://web.archive.org/web/20250610182127/https://adventuregamers.com/games/kings-quest-quest-for-the-crown) – 3-star "Decent" review score; #10 in Top 20 Adventure Games of All-Time
+[^ref-22]: [RetroFreak Reviews – King's Quest I](https://retrofreakreviews.com/2017/02/01/kings-quest-i-review/) – Modern criticism: gnome puzzle, dead ends, random encounters
 [^ref-23]: [GOG – King's Quest 1+2+3](https://www.gog.com/en/game/kings_quest_1_2_3) – Purchase, 4.1/5 user rating
-[^ref-24]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100) – Purchase; "87% of the 333 user reviews for this game are positive" (Very Positive), November 2026
+[^ref-24]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100) – Purchase; "87% of the 334 user reviews for this game are positive" (Very Positive)
 [^ref-25]: [HowLongToBeat – King's Quest](https://howlongtobeat.com/game/5036) – 2½ hours average completion
 [^ref-26]: [The Official Book of King's Quest (1988)](https://archive.org/details/the-official-book-of-kings-quest) – IBM commission "a year before the IBM PCjr was announced", "Peanut"
 [^ref-28]: [VGSales Wiki – 1984](https://vgsales.fandom.com/wiki/1984) – Estimates: rank #50, 13,000 units, $400,000 revenue (points from Billboard chart rankings)
@@ -315,7 +315,7 @@ The 2006 King's Quest Collection, sold on Steam, contains the 1990 SCI remake ra
 [^ref-44]: [King's Quest Omnipedia – SCI Remake](https://kingsquest.fandom.com/wiki/King%27s_Quest_I:_Quest_for_the_Crown_%28MS-DOS%29) – Josh Mandel producer/writer, Ken Allen composer, expanded intro/conclusion, expanded soundtrack and sound card support, pull-down menus, pebbles moved, colorization controversy
 [^ref-45]: [Wikipedia – Adventure Game Interpreter](https://en.wikipedia.org/wiki/Adventure_Game_Interpreter) – AGI game list; SCI remakes of Space Quest (1991), Leisure Suit Larry (1991), Police Quest (1992)
 [^ref-46]: [King's Quest Omnipedia – Dragon of Daventry](https://kingsquest.fandom.com/wiki/Dragon_of_Daventry) – "said to about 12-feet long", "always shown or described to be green"
-[^ref-47]: [Adventure Gamers – Top 20 Adventure Games of All-Time (Wayback, June 2024)](https://web.archive.org/web/20240625144354/https://adventuregamers.com/articles/view/17572) – Evan Dickens list dating to 2001; KQ1 at #10
+[^ref-47]: [Adventure Gamers – Top 20 Adventure Games of All-Time](https://web.archive.org/web/20240625144354/https://adventuregamers.com/articles/view/17572) – Evan Dickens list dating to 2001; KQ1 at #10
 [^ref-48]: [Sega Retro – King's Quest: Quest for the Crown](https://segaretro.org/King%27s_Quest:_Quest_for_the_Crown) – "released exclusively in the United States in July 1989"
 [^ref-49]: [King's Quest Omnipedia – Dahlia](https://kingsquest.fandom.com/wiki/Dahlia) – King's Quest Companion account of the chest theft on the night before the wedding
 [^ref-50]: [Electronic Games – December 1984 (vol. 2 no. 17), "Passport to Adventure", p. 44](https://archive.org/details/Electronic_Games_Volume_02_Number_17_1984-12_Reese_Communications_US) – Original King's Quest review scan
