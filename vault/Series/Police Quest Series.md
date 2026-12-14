@@ -7,12 +7,12 @@ first_release: 1987
 last_release: 1993
 total_games: 5
 genre: "Adventure, Simulation"
-last_updated: '2026-11-12'
+last_updated: '2026-12-14'
 ---
 
 # Police Quest Series
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Overview
 
@@ -144,13 +144,13 @@ The series' best-known legacy is its reported use in law enforcement training.[^
 
 ## References
 
-[^ref-1]: [MobyGames - Police Quest series (Wayback, 2025-02-15)](https://web.archive.org/web/20250215222222/https://www.mobygames.com/group/8/police-quest-series/) – Sonny Bonds, Lytton, Walls supervised first three; adventures discontinued after fourth; SWAT "police simulators"
+[^ref-1]: [MobyGames - Police Quest series](https://web.archive.org/web/20250215222222/https://www.mobygames.com/group/8/police-quest-series/) – Sonny Bonds, Lytton, Walls supervised first three; adventures discontinued after fourth; SWAT "police simulators"
 [^ref-2]: [Wikipedia - Police Quest](https://en.wikipedia.org/wiki/Police_Quest:_In_Pursuit_of_the_Death_Angel) – "reported to have been used as a training tool for police officers"; InterAction article credited to Rich DeBaun
 [^ref-5]: [Wikipedia - Jim Walls](https://en.wikipedia.org/wiki/Jim_Walls) – CHP 1971–1986 "after 15 years of service", January 1984 shootout, 1985 leave, introduction to Ken Williams, short story origin
 [^ref-6]: [InterAction, Vol. V No. 4, Winter 1992 – Internet Archive](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US) – PQ1 VGA feature: training-tool quote, procedures covered, Penal/Vehicle Code numbers
-[^ref-7]: [MobyGames - SWAT series (Wayback, 2024-12-08)](https://web.archive.org/web/20241208105928/https://www.mobygames.com/group/136/swat-series/) – SWAT as "more a brand name than a series"; titles, years and platforms
-[^ref-8]: [MobyGames - Police Quest (1992, DOS) credits (Wayback)](https://web.archive.org/web/20240908162613/https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/credits/dos/?autoplatform=true) – "Producer Tammy Dargan"
-[^ref-9]: [MobyGames - Daryl F. Gates Police Quest: Open Season credits (Wayback)](https://web.archive.org/web/20250228145756/https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/credits/dos/) – "Designer \ Writer Tammy Dargan … Author Daryl F. Gates"
+[^ref-7]: [MobyGames - SWAT series](https://web.archive.org/web/20241208105928/https://www.mobygames.com/group/136/swat-series/) – SWAT as "more a brand name than a series"; titles, years and platforms
+[^ref-8]: [MobyGames - Police Quest (1992, DOS) credits](https://web.archive.org/web/20240908162613/https://www.mobygames.com/game/2031/police-quest-in-pursuit-of-the-death-angel/credits/dos/?autoplatform=true) – "Producer Tammy Dargan"
+[^ref-9]: [MobyGames - Daryl F. Gates Police Quest: Open Season credits](https://web.archive.org/web/20250228145756/https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/credits/dos/) – "Designer \ Writer Tammy Dargan … Author Daryl F. Gates"
 [^ref-10]: [VICE – How Sierra and a Disgraced Cop Made the Most Reactionary Game of the 90s (2018)](https://www.vice.com/en/article/how-sierra-and-a-disgraced-cop-made-the-most-reactionary-game-of-the-90s/) – Walls left after PQ3; Open Season "chiefly written and designed by Tammy Dargan"; Urban League criticism; "Rodney King's Quest"
 [^ref-11]: [Computer Gaming World #46 (April 1988) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_46) – p. 22, "Dusting the Death Angel" by Michael S. Chaut
 [^ref-12]: [ANTIC Vol. 7 No. 3 – ST Games Gallery](https://www.atarimagazines.com/v7n3/stgamesgallery.html) – Police Quest review: morning briefing, "virtually memorize" the regulations
@@ -167,14 +167,14 @@ The series' best-known legacy is its reported use in law enforcement training.[^
 [^ref-23]: [COMPUTE! #106 (March 1989), p. 6 – "News and Notes: Is It Live or Is It Memorex?"](https://www.atarimagazines.com/compute/issue106/news_notes_memorex.php) – Heidi E. H. Aycock; Walls "a 15-year veteran of the California Highway Patrol"; police agencies "inquired about using the series to train police officers"
 [^ref-24]: [Wikipedia – SWAT 4](https://en.wikipedia.org/wiki/SWAT_4) – Developed by Irrational Games; The Stetchkov Syndicate released February 28, 2006 (NA) and March 10, 2006 (EU)
 [^ref-25]: [Wikipedia – Blue Force](https://en.wikipedia.org/wiki/Blue_Force) – 1993 MS-DOS adventure developed and published by "Tsunami Games" (Tsunami Media, Inc.), designed by Jim Walls
-[^ref-26]: [Kickstarter – Precinct (Wayback, 2013-08-15)](http://web.archive.org/web/20130815171335/http://www.kickstarter.com/projects/precinctgame/precinct) – "Precinct - from the creators of 'Police Quest' (Canceled) by Jim Walls"; canceled August 6; $85,756 of $500,000
+[^ref-26]: [Kickstarter – Precinct](http://web.archive.org/web/20130815171335/http://www.kickstarter.com/projects/precinctgame/precinct) – "Precinct - from the creators of 'Police Quest' (Canceled) by Jim Walls"; canceled August 6; $85,756 of $500,000
 [^ref-27]: [MobyGames – Daryl F. Gates' Police Quest Collection: The 4 Most Wanted](https://www.mobygames.com/game/40486/daryl-f-gates-police-quest-collection-the-4-most-wanted/) – 1995, DOS and Windows 3.x
 [^ref-28]: [MobyGames – Police Quest: Collection Series](https://www.mobygames.com/game/1869/police-quest-collection-series/) – 1997, DOS and Windows
 [^ref-29]: [MobyGames – Police Quest Collection (2006)](https://www.mobygames.com/game/27942/police-quest-collection/) – Windows, September 15, 2006
-[^ref-30]: [Steam – Police Quest™ Collection](https://store.steampowered.com/app/494740/) – Store page live 2026-10-26
+[^ref-30]: [Steam – Police Quest™ Collection](https://store.steampowered.com/app/494740/) – Steam store page for the collection
 [^ref-31]: [MobyGames – Blue Force (1993)](https://www.mobygames.com/game/1478/blue-force/) – DOS, 1993; developed and published by Tsunami Media, Inc.
 [^ref-32]: [PCGamingWiki – Police Quest: In Pursuit of the Death Angel](https://www.pcgamingwiki.com/wiki/Police_Quest:_In_Pursuit_of_the_Death_Angel) – Engines: Original AGI; VGA Remake SCI1.1
 [^ref-33]: [PCGamingWiki – Police Quest II: The Vengeance](https://www.pcgamingwiki.com/wiki/Police_Quest_II:_The_Vengeance) – Engines: SCI0
 [^ref-34]: [PCGamingWiki – Police Quest III: The Kindred](https://www.pcgamingwiki.com/wiki/Police_Quest_III:_The_Kindred) – Engines: SCI1
 [^ref-35]: [PCGamingWiki – Police Quest: Open Season](https://www.pcgamingwiki.com/wiki/Police_Quest:_Open_Season) – Engines: SCI2
-[^ref-36]: [Adventure Gamers – Police Quest 2: The Vengeance (Wayback, 2025-06-09)](https://web.archive.org/web/20250609145841/https://adventuregamers.com/article/police_quest_2_the_vengeance) – "The shift to the SCI0 interface was a time of overhaul for Sierra"
+[^ref-36]: [Adventure Gamers – Police Quest 2: The Vengeance](https://web.archive.org/web/20250609145841/https://adventuregamers.com/article/police_quest_2_the_vengeance) – "The shift to the SCI0 interface was a time of overhaul for Sierra"
