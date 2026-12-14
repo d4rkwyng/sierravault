@@ -23,7 +23,7 @@ tags: [1990s, adventure, dgds, dynamix, sierra, standalone]
 
 The Adventures of Willy Beamish is a graphic adventure game developed by Dynamix and released in 1991.[^ref-1][^ref-54] MobyGames lists Dynamix, Inc. as publisher of the first US release (September 25, 1991), with Sierra On-Line credited on another US release; Dynamix was by then owned by Sierra On-Line, which had acquired it on March 27, 1990.[^ref-1][^ref-18] The 1993 Sega CD version was published by Sega of America and ported by Infinite Laser Dog.[^ref-1][^ref-31] The game puts players in control of nine-year-old Willy Beamish, a mischievous kid navigating the last day of school before summer vacation and the chaotic days that follow.[^ref-2] Designer [[Jeff Tunnell]] conceived the project with the ambitious goal of transforming the personal computer into a platform for an interactive Saturday morning cartoon, complete with hand-drawn animation and colorful characters.[^ref-3]
 
-The game pioneered the use of in-game graphics drawn to resemble classic hand-drawn cartoon animation, setting it apart from other adventure games of the era.[^ref-4] Despite featuring a young boy as the protagonist, much of the game's humor is distinctly adult-oriented, creating an unusual tonal blend that contributed to its cult status.[^ref-5] The development team included veteran artists, most notably Rene Garcia, who had previously worked on Disney's The Little Mermaid as well as the original Scooby-Doo and The Flintstones cartoon series in the 1960s.[^ref-6]
+The game pioneered the use of in-game graphics drawn to resemble classic hand-drawn cartoon animation, setting it apart from other adventure games of the era.[^ref-4] Despite featuring a young boy as the protagonist, much of the game's humor is distinctly adult-oriented, creating an unusual tonal blend.[^ref-32][^ref-7] The development team included veteran artists, most notably Rene Garcia, who had previously worked on Disney's The Little Mermaid as well as the original Scooby-Doo and The Flintstones cartoon series in the 1960s.[^ref-6]
 
 The Adventures of Willy Beamish was the last adventure game created by Dynamix, before the team was drafted to develop Space Quest V.[^ref-6][^ref-32] The game received a CD-ROM re-release in 1992 featuring full voice acting, animated character portraits, and an extended introduction, and was later ported to Sega CD in 1993.[^ref-1] In 2017, the game was re-released digitally on GOG.com, introducing it to a new generation of players.[^ref-7]
 
@@ -32,7 +32,7 @@ The Adventures of Willy Beamish was the last adventure game created by Dynamix, 
 > **Designer:** [[Jeff Tunnell]] (director)[^ref-58]
 > **Writers:** Meryl Perutz, Tony Perutz (screenplay); [[David Selle]], Tom Brooke (writers)[^ref-58]
 > **Publisher:** [[Dynamix]] (Sierra On-Line subsidiary); Sierra On-Line on some US releases; Sega of America (Sega CD)[^ref-1]
-> **Engine:** Dynamix Game Development System (DGDS)[^ref-9]
+> **Engine:** Dynamix Game Development System (DGDS)[^ref-1][^ref-54]
 > **Composer:** Christopher Stevens, Jan Paul Moorhead, Don Latarski[^ref-58]
 > **Platforms:** MS-DOS, Amiga, Macintosh, Sega CD, Windows[^ref-1]
 > **Release Year:** 1991
@@ -44,7 +44,7 @@ The Adventures of Willy Beamish was the last adventure game created by Dynamix, 
 
 The game begins at Carbuncle Elementary School on the last day of the school year, where Willy Beamish finds himself in detention.[^ref-10] Willy is a typical nine-year-old who likes to goof off and have fun, but naturally all the grown-ups get in the way by making him go to school and making him clean his room.[^ref-2] His dreams center on winning the Nintari Championship—a fictional gaming competition named after a portmanteau of Nintendo and Atari—with his gaming skills.[^ref-11]
 
-Willy lives with his neurotic yuppie parents, Gordon and Sheila Beamish, and his two sisters in the city of Frumpton.[^ref-12] He contends with his annoying parents, his tag-along sister Brianna, meddling teachers, and a babysitter from hell named Dana.[^ref-13] There's also his grandfather's ghost who claims to be Willy's "best friend" and won't stop haunting him, offering supernatural guidance throughout his adventures.[^ref-14] Willy's most prized possession is his pet jumping frog named Horny, whom he hopes to enter in the local frog-jumping contest.[^ref-20]
+Willy lives with his neurotic yuppie parents, Gordon and Sheila Beamish, and his two sisters in the city of Frumpton.[^ref-12] He contends with his annoying parents, his tag-along sister Brianna, meddling teachers, and a babysitter from hell named Alicia.[^ref-16][^ref-4] There's also his grandfather's ghost who claims to be Willy's "best friend" and won't stop haunting him, offering supernatural guidance throughout his adventures.[^ref-14] Willy's most prized possession is his pet jumping frog named Horny, whom he hopes to enter in the local frog-jumping contest.[^ref-20]
 
 When Willy's father Gordon is hired as the new PR manager for Tootsweet, the local producer of artificial sweetener, the summer holiday takes an unexpected turn.[^ref-16][^ref-4] Willy uncovers a sinister plot involving the villainous Leona Humpford—a character parodying real estate magnate Leona Helmsley—and union leader Louis Stoole, who scheme to keep the town's plumbers on strike and bring on a sewer crisis.[^ref-27][^ref-4] The summer becomes a race against time as Willy must save Horny, rescue his father, and prevent the entire city from facing a "foul-smelling catastrophe."[^ref-55]
 
@@ -54,7 +54,7 @@ Throughout the game, Willy must navigate through approximately fifty locations, 
 
 ### Interface and Controls
 
-The Adventures of Willy Beamish uses a mouse-based point-and-click interface typical of early 1990s adventure games.[^ref-19] Players interact with the game world by clicking on objects and characters, selecting from verb commands to perform actions like examining, picking up, or using items. The Sega CD version adapted this control scheme to use the Genesis controller, with the A button for cycling through hotspots and conversation choices, the B button for selecting items and speeding up scenes, and the C button for switching to a magnifying glass mode for examining objects.[^ref-20]
+The Adventures of Willy Beamish uses a mouse-based point-and-click interface typical of early 1990s adventure games.[^ref-1][^ref-54] Players interact with the game world by clicking on objects and characters, selecting from verb commands to perform actions like examining, picking up, or using items. The Sega CD version adapted this control scheme to use the Genesis controller, with the A button for cycling through hotspots and conversation choices, the B button for selecting items and speeding up scenes, and the C button for switching to a magnifying glass mode for examining objects.[^ref-20]
 
 The game features extensive dialogue trees, as much of the gameplay revolves around communication between characters.[^ref-21] During conversations, players must choose how Willy responds to various situations, with choices affecting both immediate outcomes and the overall parent relationship meter. The cartoony style really draws players into the game world and gives the characters some emotional depth during conversations.[^ref-22]
 
@@ -85,9 +85,9 @@ The Adventures of Willy Beamish received mixed to positive reviews upon release,
 
 Amiga Action (reviewer Alan Bunker) scored the game 91%.[^ref-28] Génération 4 gave it 90% in November 1991, followed by 84% in their February 1992 issue.[^ref-28] Joystick magazine awarded 89% in December 1991.[^ref-28] The One for Amiga Games rated it 84%.[^ref-28]
 
-However, not all reviews were positive. CU Amiga (reviewer Steve Merrett) gave a lower score of 48%.[^ref-28] Amiga Joker scored it 42%, the lowest major publication review.[^ref-28] Amiga Format gave 44%, while Amiga Power awarded a middling 69%.[^ref-28] Amiga Computing settled at 78%.[^ref-28]
+However, not all reviews were positive. CU Amiga (reviewer Steve Merrett) gave a lower score of 48%.[^ref-28] Amiga Joker scored it 42%, the lowest of the Amiga-version scores.[^ref-28] Amiga Format gave 44%, while Amiga Power awarded a middling 69%.[^ref-28] Amiga Computing settled at 78%.[^ref-28]
 
-Reviewing the CD-ROM version in Computer Gaming World in 1993, Charles Ardai criticized the voice acting and concluded, "This is a game best played with the voices turned off."[^ref-29] In 1994 the magazine added that "the acting adds little to the game, and it is fair to say that some of the voices are miscast."[^ref-29] Advanced Computer Entertainment gave 795/1000, concluding that "as an adventure in itself, its long term appeal is in question."[^ref-29]
+Reviewing the CD-ROM version in Computer Gaming World in 1993, Charles Ardai criticized the voice acting and concluded, "This is a game best played with the voices turned off."[^ref-60] In 1994 the magazine added that "the acting adds little to the game, and it is fair to say that some of the voices are miscast."[^ref-61] Advanced Computer Entertainment gave 795/1000, concluding that "as an adventure in itself, its long term appeal is in question."[^ref-29]
 
 Mean Machines Sega reviewed the Sega CD version and awarded 68%, stating it was "a welcome concept in console games" but "let down by being far too slow (due to disc access) and sluggish to control."[^ref-30] GameFan Magazine gave the Sega CD version 85% in April 1993, praising the crisp graphics, voice acting, and animation while noting it was "long, but at the same time limited."[^ref-31]
 
@@ -102,9 +102,7 @@ Hardcore Gaming 101's retrospective praised the visual presentation: "Its bright
 **Aggregate Scores:**
 - **MobyGames:** 7.2/10 (29 critic reviews, 3.7/5 from 81 players)[^ref-1]
 - **IMDb:** 7.8/10[^ref-21]
-- **GOG User Reviews:** 4.2/5 from 122 ratings (as of November 2026)[^ref-59]
-- **MyAbandonware:** 4.45/5[^ref-34]
-- **Abandonware DOS:** 4.03/5 (136 votes)[^ref-8]
+- **GOG User Reviews:** 4.2/5 from 122 ratings[^ref-59]
 
 ## Development
 
@@ -147,7 +145,7 @@ The dialogue, puzzles, and character backgrounds were enhanced by bringing in te
 | Tiffany | Roxy Ragozzino[^ref-46] |
 | Brianna | Roxy Ragozzino[^ref-46] |
 | Leona Humpford | Sher Alltucker[^ref-46] |
-| Dana (Babysitter) | Sher Alltucker[^ref-46] |
+| Dana (Willy's friend) | Sher Alltucker[^ref-46] |
 | Perry | Greg Black[^ref-46] |
 | Spider | Dan Bruno[^ref-46] |
 | Mr. Frick | Ben Taitel[^ref-46] |
@@ -162,24 +160,23 @@ For the CD port, according to Sega-16's development history, "each of the forty-
 
 ### Technical Achievements
 
-The Adventures of Willy Beamish was built using the Dynamix Game Development System (DGDS), a proprietary engine that Dynamix had developed for their adventure games.[^ref-9] According to Kevin Ryan, the DGDS "allowed non-programmers to set triggers, create conversation trees, set up animations, and control story branches," enabling the development process to be "very iterative and organic."[^ref-6]
+The Adventures of Willy Beamish was built using the Dynamix Game Development System (DGDS), a proprietary engine that Dynamix had developed for their adventure games.[^ref-54] According to Kevin Ryan, the DGDS "allowed non-programmers to set triggers, create conversation trees, set up animations, and control story branches," enabling the development process to be "very iterative and organic."[^ref-6]
 
 The game's visual presentation was groundbreaking for its time, featuring hand-painted backgrounds and character animation that closely resembled traditional cartoon production.[^ref-32] Hand-painted scenes were scanned and colored digitally, combining traditional artistry with emerging computer graphics technology.[^ref-36]
 
-The original floppy disk version offered MT-32 sound and music support alongside Soundblaster and Pro Audio Spectrum compatibility.[^ref-8] The CD-ROM version released in 1992 added full voice acting with animated lip-sync, though it paradoxically eliminated the MT-32 option that many enthusiasts considered superior.[^ref-38] The CD version also featured animated character portraits replacing the static images of the floppy release.[^ref-8]
+The original floppy disk version offered MT-32 sound and music support alongside Soundblaster and Pro Audio Spectrum compatibility.[^ref-39] The CD-ROM version released in 1992 added full voice acting with animated lip-sync, though it paradoxically eliminated the MT-32 option that many enthusiasts considered superior.[^ref-38] The CD version also featured animated character portraits replacing the static images of the floppy release.[^ref-32]
 
 ### Technical Specifications
 
 **CD-ROM Version (1992):**[^ref-1]
 - **Resolution:** VGA (256 colors)
 - **Audio:** Sound Blaster, General MIDI
-- **Storage:** 346.4 MB[^ref-5]
 - **RAM:** 1 MB minimum
 
 **Floppy Version (1991):**[^ref-39]
 - **Media:** 3.5" and 5.25" floppy disks (12 disks for Amiga)[^ref-40]
 - **Graphics:** EGA (16 colors) or VGA (256 colors)
-- **Audio:** MT-32, Sound Blaster, AdLib, Pro Audio Spectrum[^ref-8]
+- **Audio:** MT-32, Sound Blaster, AdLib, Pro Audio Spectrum[^ref-39]
 - **RAM:** 640 KB minimum
 - **Storage:** 8.5 MB hard drive space[^ref-12]
 - **Processor:** 80286 or better[^ref-12]
@@ -198,12 +195,12 @@ A sequel was planned but ultimately canceled. The proposed follow-up would have 
 |---------|------|----------|-------|
 | 1.0 | 1991 | MS-DOS (Floppy) | Initial release with MT-32 support; MobyGames dates the first DOS release to September 25, 1991 (Sierra Chest lists March 10, 1991)[^ref-1][^ref-54] |
 | 1.0 | 1992 | Amiga | Port with reduced color palette[^ref-1] |
-| CD-ROM | 1992 | MS-DOS | Added voice acting, animated portraits, extended intro[^ref-8] |
+| CD-ROM | 1992 | MS-DOS | Added voice acting, animated portraits, new opening sequence[^ref-32] |
 | 1.0 | 1992 | Macintosh | Mac port[^ref-1] |
-| 1.0 | March 25, 1993 | Sega CD | Console port by Infinite Laser Dog[^ref-31] |
+| 1.0 | 1993 | Sega CD | Console port by Infinite Laser Dog, published by Sega of America[^ref-1] |
 | GOG | March 2, 2017 | Windows (DOSBox) | GOG.com release (build 1.00 CS followed on March 14, 2019)[^ref-43] |
 
-**DGDS Engine Versions:**[^ref-9]
+**DGDS Engine Versions:**
 
 The game used the Dynamix Game Development System (DGDS), which was also employed in Rise of the Dragon and Heart of China. Willy Beamish was the third game built on DGDS, following Rise of the Dragon and Heart of China,[^ref-54] and the last adventure game Dynamix developed before the team was moved onto Space Quest V.[^ref-32]
 
@@ -228,32 +225,25 @@ On modern systems, timed sequences such as the babysitter chase, escaping the Cr
 
 ### Multiple Endings
 
-The game features multiple endings based on player choices throughout the adventure.[^ref-31] Key variables affecting the outcome include:
-
-- **Trouble-O-meter Status:** The parent relationship bar that tracks Willy's behavior
-- **Horny's Care:** Whether the player remembered to feed and care for the pet frog
-- **Puzzle Completion:** Whether certain optional objectives were achieved
-- **Timing:** Being in the right place at specific moments
-
-The "best" ending requires maintaining good standing with parents while successfully uncovering the Tootsweet conspiracy and saving the city.[^ref-16]
+The game has multiple endings; one reviewer wrote that with practice "you'll see all the different endings."[^ref-31] Hardcore Gaming 101 notes "more than a few alternate paths, depending on the actions you've taken earlier on."[^ref-32]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-The Adventures of Willy Beamish sold 80,000 copies in the United States by early 1992.[^ref-4] According to The Digital Antiquarian, it was "a solid hit that racked up numbers in the ballpark of one of Sierra's more popular numbered adventure series."[^ref-18] The game was successful enough to warrant a CD-ROM talkie re-release (1992 per MobyGames;[^ref-1] The Digital Antiquarian dates it to 1993[^ref-18]) and a Sega CD port, expanding its reach to console audiences.
+The Adventures of Willy Beamish sold 80,000 copies in the United States by early 1992.[^ref-4][^ref-40] According to The Digital Antiquarian, it was "a solid hit that racked up numbers in the ballpark of one of Sierra's more popular numbered adventure series."[^ref-18] The game was successful enough to warrant a CD-ROM talkie re-release (1992 per MobyGames;[^ref-1] The Digital Antiquarian dates it to 1993[^ref-18]) and a Sega CD port, expanding its reach to console audiences.
 
 The Sega CD version retailed for $59.95 upon release.[^ref-48] As of 2012, secondary market prices for the Sega CD version ranged from $6-10 for used copies to $88 for new sealed copies.[^ref-49]
 
 ### Awards
 
 The game received recognition from publications of the era:
-- **Computer Gaming World** – #10 Most Innovative Computer Game (November 1996, 15th anniversary issue)[^ref-44]
+- **Computer Gaming World** – #10 Most Innovative Computer Game (November 1996, 15th anniversary issue), described as the "first adventure game to use traditional cel-based animation throughout the game"[^ref-44][^ref-62]
 - **Enchanted Realms** – Distinctive Adventure Award (January 1992, Issue #9)[^ref-44]
 
 ### Collections
 
-The game appeared in various Sierra compilation releases before its 2017 digital re-release. The GOG.com edition includes both the floppy and CD versions of the game, packaged together.[^ref-5] The Sierra Classics catalog, eventually acquired by Activision, has made the game available to modern audiences.[^ref-50]
+The game appeared in various Sierra compilation releases before its 2017 digital re-release. The GOG.com edition also ships the original manual and hint book as bonus content.[^ref-43] The Sierra Classics catalog, eventually acquired by Activision, has made the game available to modern audiences.[^ref-50]
 
 In August 2025, the Sega CD version became the first Sega CD title added to the Xbox Game Pass Retro Classics app.[^ref-51]
 
@@ -308,11 +298,8 @@ The game's real-time elements and possibility of unwinnable states reflect early
 [^ref-2]: [Adventure Game Database – Willy Beamish](https://adventuregamedb.com/g/the_adventures_of_willy_beamish) – game description, time mechanics
 [^ref-3]: [Amiga Wiki – The Adventures of Willy Beamish](https://amiga.fandom.com/wiki/The_Adventures_of_Willy_Beamish) – development history, review scores, Tunnell quote
 [^ref-4]: [Wikipedia – The Adventures of Willy Beamish](https://en.wikipedia.org/wiki/The_Adventures_of_Willy_Beamish) – sales data, cancelled sequel, technical innovations
-[^ref-5]: Internet Archive – DOS CD Version *(download link removed: the game is sold commercially)* – file size, version information
 [^ref-6]: [Adventure Classic Gaming – Kevin Ryan Interview](https://www.adventureclassicgaming.com/index.php/site/features/268/) – Rene Garcia credits, DGDS description, last Dynamix adventure
 [^ref-7]: [GOG.com – The Adventures of Willy Beamish](https://www.gog.com/en/game/the_adventures_of_willy_beamish) – user reviews, system requirements
-[^ref-8]: Abandonware DOS – Willy Beamish – designers, audio options, CD version changes, wristwatch trivia
-[^ref-9]: ClassicReload – Willy Beamish *(download link removed: the game is sold commercially)* – DGDS engine, cartoon animation pioneer
 [^ref-10]: [Lemon Amiga – Walkthrough](https://www.lemonamiga.com/games/docs.php?id=37) – opening scene, target audience description
 [^ref-11]: [Pixelated Arcade – Willy Beamish](https://pixelatedarcade.com/games/the-adventures-of-willy-beamish) – Nintari Championship plot
 [^ref-12]: [Sierra Chest – Technical](https://www.sierrachest.com/index.php?a=games&id=337&title=willy-beamish&fld=tech) – system requirements, timed sequence bugs
@@ -320,28 +307,26 @@ The game's real-time elements and possibility of unwinnable states reflect early
 [^ref-14]: [Adventure Gamer Blog – Willy Beamish Introduction](https://advgamer.blogspot.com/2015/10/game-60-adventures-of-willy-beamish.html) – grandfather ghost, Sierra acquisition
 [^ref-16]: [Sierra Chest – Walkthrough](https://sierrachest.com/index.php?a=games&id=337&title=willy-beamish&fld=walkthrough&pid=120) – Tootsweet plot, Gordon's PR manager job
 [^ref-18]: [The Digital Antiquarian](https://www.filfre.net/2018/05/the-dynamic-interactive-narratives-of-dynamix/) – Trouble-O-meter, design criticism, commercial success
-[^ref-19]: Best DOS Games – Willy Beamish *(download link removed: the game is sold commercially)* – point-and-click interface
 [^ref-20]: [GameFAQs – Sega CD Walkthrough](https://gamefaqs.gamespot.com/segacd/587919-the-adventures-of-willy-beamish/faqs/28803) – Horny character, game controls
 [^ref-21]: [IMDb – The Adventures of Willy Beamish](https://www.imdb.com/title/tt0292893/) – user rating, designers, communication gameplay
 [^ref-22]: [Alex Bevilacqua – Game Review](https://www.alexbevi.com/blog/2024/02/12/the-adventures-of-willy-beamish/) – cartoony style, emotional depth
 [^ref-24]: [Fake Geek Boy Blog](https://fakegeekboy.wordpress.com/2020/08/20/gogathon-the-early-adventures-of-dynamix/) – unwinnable states criticism
 [^ref-25]: [Walkthrough King – Willy Beamish](https://www.walkthroughking.com/text/adventuresofwillybeamish.aspx) – timer mechanics, puzzle structure
-[^ref-26]: [Adventure Gamers – Review (Wayback Machine, January 2013)](https://web.archive.org/web/20130118102913/http://www.adventuregamers.com/games/view/16436) – 3.5 stars, verdict quotes (pre-2025-sale archived copy)
+[^ref-26]: [Adventure Gamers – Review](https://web.archive.org/web/20130118102913/http://www.adventuregamers.com/games/view/16436) – 3.5 stars, verdict quotes
 [^ref-27]: [IMDb – Trivia](https://m.imdb.com/title/tt0292893/trivia/) – Leona Helmsley parody, Nintari, Dyna-Mix, Darbie, Lush Limberger
 [^ref-28]: [Amiga Magazine Reviews Archive](https://amr.abime.net/review_3973) – review scores, issues and reviewers across publications
-[^ref-29]: [Dynamix Wiki – Willy Beamish](https://dynamix.fandom.com/wiki/The_Adventures_of_Willy_Beamish) – CGW quotes (Ardai 1993; magazine 1994), ACE score
+[^ref-29]: [Dynamix Wiki – Willy Beamish](https://dynamix.fandom.com/wiki/The_Adventures_of_Willy_Beamish) – ACE score
 [^ref-30]: [Every Game Going – Mean Machines Sega Review](https://www.everygamegoing.com/larticle/The-Adventures-Of-Willy-Beamish-000/31691) – 68% score, loading time criticism
 [^ref-31]: [Sega Wiki – Willy Beamish](https://sega.fandom.com/wiki/The_Adventures_of_Willy_Beamish) – GameFan score, development process, Infinite Laser Dog
 [^ref-32]: [Hardcore Gaming 101](http://www.hardcoregaming101.net/the-adventures-of-willy-beamish/) – visual praise, four-day structure, real-life parodies, loading times, Sega CD changes
 [^ref-33]: [Sega-16 – Review](https://www.sega-16.com/2005/10/adventures-of-willy-beamish/) – 8/10 score, "too short" criticism
-[^ref-34]: MyAbandonware – Willy Beamish *(download link removed: the game is sold commercially)* – user rating
 [^ref-35]: [Neoseeker – Walkthrough](https://www.neoseeker.com/the-adventures-of-willy-beamish/faqs/125982-adventures-willy-beamish-b.html) – Tunnell's Incredible Machine connection
 [^ref-36]: [Sega-16 – Behind the Design](https://www.sega-16.com/2007/03/behind-the-design-adventures-of-willy-beamish/) – original team (seven animators, forty members, one year), Sega CD port team (fifty-plus), Ernest Adams quote, Tunnell regret, forty-two characters voiced by professional actors for the CD port
-[^ref-37]: [Retro365 – Dynamix's Adventures](https://retro365.blog/2024/08/23/dynamixs-adventures/) – seven full-time animators (its man-hour/scene/animation figures are for Rise of the Dragon, not this game)
+[^ref-37]: [Retro365 – Dynamix's Adventures](https://retro365.blog/2024/08/23/dynamixs-adventures/) – seven full-time animators
 [^ref-38]: [VOGONS – MT-32 Discussion](https://www.vogons.org/viewtopic.php?t=44389) – CD version audio limitations
 [^ref-39]: [Pixelated Arcade – Tech Specs](https://www.pixelatedarcade.com/games/the-adventures-of-willy-beamish/techspecs) – floppy version requirements
 [^ref-40]: [Amiga Reviews](https://www.amigareviews.leveluphost.com/willybea.htm) – 12 disk count, price
-[^ref-42]: [Sierra Wiki – Dynamix](https://sierra.fandom.com/wiki/Dynamix) – Tunnell departure (dates it to 1991; Filfre ref-57 gives early 1992)
+[^ref-42]: [Sierra Wiki – Dynamix](https://sierra.fandom.com/wiki/Dynamix) – Tunnell departure
 [^ref-43]: [GOGDB – Willy Beamish](https://www.gogdb.org/product/1405562076) – GOG release date (2017-03-02), build history
 [^ref-44]: [MobyGames – Trivia](https://www.mobygames.com/game/1916/the-adventures-of-willy-beamish/trivia) – awards, packaging, DOS vs. Sega CD palette differences
 [^ref-45]: [TV Tropes – Willy Beamish](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheAdventuresOfWillyBeamish) – easter eggs, speed bugs, cult status
@@ -353,8 +338,11 @@ The game's real-time elements and possibility of unwinnable states reflect early
 [^ref-52]: [Reddit – Nostalgia](https://www.reddit.com/r/nostalgia/comments/1c0s0aq/one_of_my_favorite_computer_games_the_adventures/) – fan memories
 [^ref-53]: [Internet Archive – Hint Book](https://archive.org/stream/extras_msdos_Adventures_of_Willy_Beamish_The_1991) – hint book existence
 [^ref-54]: [Sierra Chest – Willy Beamish](https://www.sierrachest.com/index.php?a=games&id=337) – release date, Frumpton setting, mature themes, third DGDS game
-[^ref-55]: [GOG.com News – Release: The Adventures of Willy Beamish (Wayback Machine, March 2017)](https://web.archive.org/web/20170327151907/https://www.gog.com/news/release_the_adventures_of_willy_beamish) – "foul-smelling catastrophe" plot summary
+[^ref-55]: [GOG.com News – Release: The Adventures of Willy Beamish](https://web.archive.org/web/20170327151907/https://www.gog.com/news/release_the_adventures_of_willy_beamish) – "foul-smelling catastrophe" plot summary
 [^ref-56]: [ScummVM News – v2026.1.0 "Like a Version"](https://www.scummvm.org/news/20260131/) – Willy Beamish listed under Newly Supported Games
 [^ref-57]: [The Digital Antiquarian – The Incredible Machine](https://www.filfre.net/2018/06/the-incredible-machine/) – Tunnell founded Jeff Tunnell Productions in early 1992
-[^ref-58]: [MobyGames – The Adventures of Willy Beamish DOS credits (Wayback, 2024-11-22)](https://web.archive.org/web/20241122210641/https://www.mobygames.com/game/1916/the-adventures-of-willy-beamish/credits/dos/) – Original Version Game Team: "Screenplay: Meryl Perutz, Tony Perutz"; "Writers: David Selle, Tom Brooke"; "Original Score: Christopher Stevens, Jan Paul Moorhead, Don Latarski"; "Audio Director: Alan McKean"; "Animation Director: Pat Clark"
-[^ref-59]: [GOG reviews – The Adventures of Willy Beamish average rating](https://reviews.gog.com/v1/products/1405562076/averageRating) – 4.2 from 122 ratings, November 2026
+[^ref-58]: [MobyGames – The Adventures of Willy Beamish DOS credits](https://web.archive.org/web/20241122210641/https://www.mobygames.com/game/1916/the-adventures-of-willy-beamish/credits/dos/) – Original Version Game Team: "Screenplay: Meryl Perutz, Tony Perutz"; "Writers: David Selle, Tom Brooke"; "Original Score: Christopher Stevens, Jan Paul Moorhead, Don Latarski"; "Audio Director: Alan McKean"; "Animation Director: Pat Clark"
+[^ref-59]: [GOG reviews – The Adventures of Willy Beamish average rating](https://reviews.gog.com/v1/products/1405562076/averageRating) – 4.2 from 122 ratings
+[^ref-60]: [Computer Gaming World Issue 106 (May 1993)](https://archive.org/details/Computer_Gaming_World_Issue_106) – Charles Ardai, "Willy B. (CD) Good": review of the CD-ROM version
+[^ref-61]: [Computer Gaming World Issue 117 (April 1994)](https://archive.org/details/Computer_Gaming_World_Issue_117) – capsule on the CD version's voice acting
+[^ref-62]: [Computer Gaming World Issue 148 (November 1996)](https://archive.org/details/Computer_Gaming_World_Issue_148) – Most Innovative Games of All Time, #10
