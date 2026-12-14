@@ -1,8 +1,8 @@
 ---
 title: Troll's Tale
 release_year: 1983
-developer: Al Lowe (Sunnyside Soft)
-designer: [Al Lowe, Michael MacChesney]
+developer: Sunnyside Soft
+designer: [Al Lowe]
 publisher: Sierra
 genre: Adventure
 platforms: [Apple II, Atari 8-bit, C64, IBM PC, PCjr]
@@ -10,7 +10,7 @@ series: Standalone
 engine: Pre-AGI
 protagonist: Young child adventurer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-11'
+last_updated: '2026-12-14'
 description: Troll's Tale is a 1983 children's adventure game programmed by Al Lowe
   and published by Sierra On-Line, in which young players recover sixteen treasures
   stolen from the Dwarf King using only the spacebar and RETURN key.
@@ -18,7 +18,7 @@ tags: [1980s, adventure, al-lowe, sierra, standalone]
 ---
 # Troll's Tale
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 
 ## Overview
@@ -30,8 +30,8 @@ Computer Gaming World's June 1984 review recommended it for ages 7 and up, descr
 Lowe says Troll's Tale "was the inspiration for 'The Black Cauldron' game": Disney had seen it and asked him to make a movie spinoff using its simplified spacebar-and-Enter interface[^ref-3]. Lowe now offers the game as a free download from his website[^ref-3], and it is listed as freeware on PCGamingWiki[^ref-12].
 
 > [!info]- Game Info
-> **Developer:** Al Lowe (Sunnyside Soft)[^ref-25][^ref-7]
-> **Designer:** [[Al Lowe]]; text and graphics by Michael MacChesney with Al Lowe, Margaret Lowe and Rae Lynn MacChesney[^ref-7]
+> **Developer:** Sunnyside Soft[^ref-25][^ref-2]; MobyGames credits Sierra On-Line[^ref-7]
+> **Designer:** [[Al Lowe]][^ref-1][^ref-2]; text and graphics by Michael MacChesney with Al Lowe, Margaret Lowe and Rae Lynn MacChesney[^ref-7]
 > **Publisher:** [[Sierra On-Line]][^ref-7]
 > **Engine:** Pre-AGI[^ref-12]
 > **Platforms:** Apple II (1983); Atari 8-bit, Commodore 64, IBM PC/PCjr booter (1984)[^ref-7]
@@ -81,7 +81,7 @@ These are later site ratings, most of them small user samples, and are not perio
 | MobyGames | 67% critics / 3.3 of 5 players | Critic figure from 1 rating; players from 19 ratings[^ref-7] |
 | DOSGames.com | 2.5/5 | Site staff review[^ref-9] |
 | MyAbandonware | 4.33/5 | User score, 12 votes[^ref-16] |
-| OldGames.sk | 40% listed; 50% user average | The game page shows "40%" beside the release year and a separate user-rating block reading "AVERAGE: 50%" from 20 votes (page read November 11, 2026)[^ref-8] |
+| OldGames.sk | 40% listed; 50% user average | The game page shows "40%" beside the release year and a separate user-rating block reading "AVERAGE: 50%" from 20 votes[^ref-8] |
 
 ### Modern Assessment
 
@@ -144,7 +144,7 @@ In 2023 Tyler Wright ("Outgrabe") released Troll's Tale 2023, a fan remake/demak
 - Not sold digitally. Al Lowe offers the game as a free download from his official website[^ref-3]
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam as of November 2026
+- Not sold on GOG or Steam
 
 **Download / Preservation**
 - [Internet Archive](https://archive.org/details/msdos_Trolls_Tale_1984) - PC version, stream only
@@ -176,7 +176,7 @@ In 2023 Tyler Wright ("Outgrabe") released Troll's Tale 2023, a fan remake/demak
 [^ref-5]: [Game Pressure](https://www.gamepressure.com/games/trolls-tale/zf2526) – Description of the PC version's CGA graphics and PC speaker sound
 [^ref-6]: [Play DOS Games](https://www.playdosgames.com/online/trolls-tale/) – Freeware listing; controls (Space changes option, Enter confirms)
 [^ref-7]: [MobyGames](https://www.mobygames.com/game/7271/trolls-tale/) – Release dates by platform, Apple II credits, Graphics Magician, scores
-[^ref-8]: [Old Games SK](https://www.oldgames.sk/en/game/trolls-tale/) – Site rating (40% listed; user average 50% from 20 votes, read 2026-11-11)
+[^ref-8]: [Old Games SK](https://www.oldgames.sk/en/game/trolls-tale/) – Site rating (40% listed; user average 50% from 20 votes)
 [^ref-9]: [DOS Games](https://dosgames.com/game/trolls-tale/) – Staff review (2.5), 320×200 resolution
 [^ref-10]: [DOS Games Archive](https://www.dosgamesarchive.com/download/trolls-tale) – Full-version MS-DOS download, 82 kB
 [^ref-12]: [PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/Troll's_Tale) – Pre-AGI engine, freeware, supported PC video modes

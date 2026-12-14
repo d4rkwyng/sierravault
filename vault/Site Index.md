@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: '2026-12-13'
+last_updated: '2026-12-14'
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 13, 2026</small>
+<small style="color: gray">Last updated: December 14, 2026</small>
 
 ## Vault Navigation
 
@@ -758,7 +758,7 @@ This archive contains **488 game pages** in 75 folders, listed below in 76 secti
 - **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-11-14
 - **1981** — [[1981 - Softporn Adventure|Softporn Adventure]] — Last Updated: 2026-11-12
 - **1983** — [[1985 - Sierra Championship Boxing|Sierra Championship Boxing]] — Last Updated: 2026-11-12
-- **1983** — [[1983 - Troll's Tale|Troll's Tale]] — Last Updated: 2026-11-11
+- **1983** — [[1983 - Troll's Tale|Troll's Tale]] — Last Updated: 2026-12-14
 - **1985** — [[1985 - Stunt Flyer|Stunt Flyer]] — Last Updated: 2026-11-15
 - **1985** — [[1985 - The Crimson Crown|The Crimson Crown]] — Last Updated: 2026-11-18
 - **1986** — [[1986 - Kempelen|Kempelen]] — Last Updated: 2026-12-13
