@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: '2026-12-14'
+last_updated: '2026-12-15'
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 ## Vault Navigation
 
