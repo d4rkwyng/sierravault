@@ -1,11 +1,11 @@
 ---
 title: "Sierra Music and Composers"
 type: guide
-last_updated: "2026-11-14"
+last_updated: "2026-12-15"
 ---
 # Sierra Music and Composers
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 Sierra On-Line's music followed the hardware of its day, from the single-voice PC speaker through MIDI sound cards to live studio recordings.
 
@@ -13,7 +13,7 @@ Sierra On-Line's music followed the hardware of its day, from the single-voice P
 
 Sierra's music department was led by [[Mark Seibert]], who rose from musician to music director.[^ref-8] The company invested in sound-hardware partnerships, most notably with Roland, and hired composers from outside the games industry.[^ref-2][^ref-3]
 
-[[Ken Allen]] became a musician at age 10, learning the French horn because his school was out of trumpets.[^ref-1] By his own account he went to college to become a music teacher, and took film-scoring classes at UCLA only after leaving Sierra.[^ref-5] His entry into the industry came through a classified ad in the Fresno Bee seeking musicians and composers for adventure games; the Adventure Game Fan Fair biography says his music appears in about 30 games,[^ref-1] while Allen himself said in 2012 that his MobyGames profile listed about 50, with about 10 more uncredited.[^ref-5]
+[[Ken Allen]] became a musician at age 10, learning the French horn because his school was out of trumpets.[^ref-1] By his own account he went to college to become a music teacher, and took film-scoring classes at UCLA after leaving Sierra;[^ref-5] the Adventure Game Fan Fair biography says he pursued a college education in film composition while attending UCLA.[^ref-1] His entry into the industry came through a classified ad in the Fresno Bee seeking musicians and composers for adventure games; the Adventure Game Fan Fair biography says his music appears in about 30 games,[^ref-1] while Allen himself said in 2012 that his MobyGames profile listed about 50, with about 10 more uncredited.[^ref-5]
 
 ## Technology Progression
 
@@ -33,7 +33,7 @@ The AdLib Music Synthesizer Card ($245) brought FM synthesis to PC gaming in 198
 
 The partnership between Sierra and Roland transformed PC game audio. According to Ken Williams, it began with composer William Goldstein, who did beta-testing work for Roland and suggested Roland might make a card for the PC; Ken then phoned Tom Beckmen, president of Roland's US division (spelled "Beckman" in Ken's newsletter account).[^ref-3][^ref-2] Sierra supported the MT-32, which "allowed up to 32 notes to be played simultaneously."[^ref-3]
 
-[[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]] (1988) became the landmark title for this technology. Emmy-nominated composer William Goldstein created over 75 pieces of original music totaling forty minutes, with each of the 35 characters receiving their own theme.[^ref-3][^ref-4] Sierra's marketing asked: "Can a Computer Game Make a Person Cry?"[^ref-28]
+[[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]] (1988) became the landmark title for this technology. Emmy-nominated composer William Goldstein created over 75 pieces of original music, with each of the 35 characters receiving their own theme,[^ref-4] for forty minutes of score.[^ref-3] Sierra's marketing asked: "Can a Computer Game Make a Person Cry?"[^ref-28]
 
 Ken Allen explained the technical challenges: "There were really only two types of sound cards when I started at Sierra, those that used FM synthesis (the kind used in the Yamaha DX7) and those that used Additive synthesis from Roland," requiring composers to "adapt each song to play on each of the 5 different playback devices."[^ref-5]
 
@@ -42,7 +42,7 @@ Ken Allen explained the technical challenges: "There were really only two types 
 - [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry II]] – [[Al Lowe]]
 - [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] – [[Mark Seibert]], [[Ken Allen]]
 - [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I VGA]] – [[Ken Allen]]
-- [[1988 - Silpheed|Silpheed]] – A contemporary review found that "With the Roland, the soundtrack -- nine rock-'n'-roll music themes -- is spectacular."[^ref-29]
+- [[1988 - Silpheed|Silpheed]] – A contemporary review found that "With the Roland, the soundtrack -- nine rock-'n'-roll music themes -- is spectacular."[^ref-29] Computer Gaming World credited the expertise of Bob Siebenberg of Supertramp for the accompanying score.[^ref-69]
 
 ### General MIDI and Sound Canvas (1992–1996)
 
@@ -68,7 +68,7 @@ For [[1995 - Phantasmagoria|Phantasmagoria]], Mark Seibert and Jay Usher created
 
 **Select credits:**
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]] — Role: Musician/Editor[^ref-8]
-- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] — Role: Composer[^ref-11]
+- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] — Role: Composer[^ref-56]
 - **1992** — [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]] — Role: Additional Music; wrote "Girl in the Tower"[^ref-11][^ref-12]
 - **1993** — [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight]] — Role: Sound[^ref-11]
 - **1995** — [[1995 - Phantasmagoria|Phantasmagoria]] — Role: Producer, Music[^ref-11]
@@ -110,9 +110,9 @@ According to the Sierra fan wiki and Wikipedia, the gospel hymn "When the Saints
 
 Emmy-nominated composer William Goldstein, known for the Fame television series, created the score for [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]].[^ref-2][^ref-3] The Digital Antiquarian calls it "a full-fledged musical score, arguably the first such ever to be written for a computer game":[^ref-2]
 
-- Over 75 pieces of original music
-- 40 minutes of total score
-- Individual themes for each of 35 characters[^ref-3][^ref-4]
+- Over 75 pieces of original music[^ref-4]
+- 40 minutes of total score[^ref-3]
+- Individual themes for each of 35 characters[^ref-4]
 
 ### [[Chris Braymen|Christopher Braymen]]
 
@@ -134,6 +134,7 @@ In 2024, Two Guys Records released "King's Quest VI - An Ode to the Isles," a tw
 - **Aubrey Hodges** – composer of [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory IV: Shadows of Darkness]], whose soundtrack Wikipedia calls "largely original";[^ref-62] Al Lowe's page on the music of [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas]] says that, apart from the game's ballads, "the rather extensive musical score was written by Aubrey Hodges."[^ref-63]
 - **Chance Thomas** – hired as a full-time composer by Sierra in 1996, he wrote the music for [[1998 - Quest for Glory V - Dragon Fire|Quest for Glory V: Dragon Fire]].[^ref-64]
 - **Ben Houge and Kevin Manthei** – with Mark Seibert, composed the soundtrack of [[1998 - King's Quest - Mask of Eternity|King's Quest: Mask of Eternity]], which inspired Donald M. Wilson's *Daventry Suite* for wind ensemble.[^ref-65]
+- **Michel Legrand** – listed with Al Lowe and Mark Seibert as a composer of [[1995 - Torin's Passage|Torin's Passage]].[^ref-70]
 - **Chris Braymen** – also credited as a composer on [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]] (1992), alongside Mark Seibert.[^ref-66]
 
 ## Signature Themes and Memorable Pieces
@@ -170,6 +171,7 @@ Robert Holmes's score for [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel 
 - **Xeen Music** – Licensed archival recordings using authentic Roland MT-32/SC-55 equipment[^ref-25]
   - [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]] MT-32 Archival Edition
   - [[1994 - Outpost|Outpost]] soundtrack[^ref-36]
+  - [[1991 - EcoQuest - The Search for Cetus|EcoQuest: The Search for Cetus]] soundtrack (SC-55), composed by Chris Braymen and Mark Seibert, released November 30, 2026[^ref-68]
   - [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV]] soundtrack (SC-55), credited to Ken Allen, Rob Atesalp, Mark Seibert and Bob Siebenberg, released October 22, 2025[^ref-60]
   
 - **Two Guys Records** – [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]] "An Ode to the Isles" (2024, vinyl reorchestration)[^ref-21]
@@ -184,18 +186,19 @@ In 2013 Allen launched a Kickstarter project titled "Under the Half Dome"; 575 b
 
 ## See Also
 
-- [[Mark Seibert|Mark Seibert]]
-- [[Ken Allen|Ken Allen]]
-- [[Al Lowe|Al Lowe]]
-- [[Robert Holmes|Robert Holmes]]
-- [[Chris Braymen|Chris Braymen]]
-- [[Jane Jensen|Jane Jensen]]
-- [[Sierra History|Sierra History]]
-- [[Engine Index|Engine Index]]
+- [[Mark Seibert]]
+- [[Ken Allen]]
+- [[Al Lowe]]
+- [[Robert Holmes]]
+- [[Chris Braymen]]
+- [[Jane Jensen]]
+- [[Sierra History]]
+- [[Engine Index]]
+- [[Audio and Music Tech]]
 
 ## References
 
-[^ref-1]: [Adventure Game Fan Fair – Ken Allen](https://adventuregamefanfair.com/guests/ken-allen-2/) ([Wayback copy, May 28, 2025](https://web.archive.org/web/20250528074740/https://adventuregamefanfair.com/guests/ken-allen-2/)) — French horn at age 10; Fresno Bee ad; "Ken's music appears in about 30 games"
+[^ref-1]: [Adventure Game Fan Fair – Ken Allen](https://adventuregamefanfair.com/guests/ken-allen-2/) ([Wayback](https://web.archive.org/web/20250528074740/https://adventuregamefanfair.com/guests/ken-allen-2/)) — French horn at age 10; Fresno Bee ad; "Ken's music appears in about 30 games"
 [^ref-2]: [The Digital Antiquarian – Sierra Gets Creative](https://www.filfre.net/2016/08/sierra-gets-creative/) — AdLib sound card history, sound card revolution timeline
 [^ref-3]: [Sierra Newsletter Winter 1988](https://www.mocagh.org/sierra/sierranews-winter88.pdf) — William Goldstein 75+ pieces, 40 minutes, Roland MT-32 partnership, marketing claims
 [^ref-4]: [The Official Book of King's Quest – Making of KQ4](https://kingsquest.fandom.com/wiki/The_Making_of_King%27s_Quest_IV) — 75+ music pieces, 35 character themes, SCI engine details
@@ -203,7 +206,7 @@ In 2013 Allen launched a Kickstarter project titled "Under the Half Dome"; 575 b
 [^ref-7]: [Wikipedia – Phantasmagoria](https://en.wikipedia.org/wiki/Phantasmagoria_(video_game)) — Music production details, live instruments
 [^ref-8]: [Wikipedia – Mark Seibert](https://en.wikipedia.org/wiki/Mark_Seibert) — hired as musician/music editor for KQ IV; music director "after only a few years"; producer 1992; left 2001
 [^ref-10]: [Choicest Games – Where Are They Now: Mark Seibert](https://www.choicestgames.com/2015/04/where-are-they-now-mark-seibert.html) — Omega Sunrise "During the late 70s and early 80s"
-[^ref-11]: [MobyGames – Mark Seibert credits (Wayback, September 28, 2022)](https://web.archive.org/web/20220928213135/https://www.mobygames.com/developer/sheet/view/developerId,4548/) — KQ V "Composers"; KQ VI "Additional Music"; Gabriel Knight "Sound"; Phantasmagoria "Music"
+[^ref-11]: [MobyGames – Mark Seibert credits](https://web.archive.org/web/20220928213135/https://www.mobygames.com/developer/sheet/view/developerId,4548/) — KQ VI "Additional Music"; Gabriel Knight "Sound"; Phantasmagoria "Music"
 [^ref-12]: [Mark Seibert Personal Website](http://www.markseibert.com/Sierra.htm) — "Girl in the Tower" composition, personal reflections
 [^ref-13]: [Choicest Games – Ken Allen Kickstarter](https://www.choicestgames.com/2013/01/ex-sierra-composer-ken-allen-commences.html) — "high-definition remake ... 1989 - 1996"; "golden age of adventure gaming"; the author's own track wishlist
 [^ref-15]: [Wikipedia – Al Lowe](https://en.wikipedia.org/wiki/Al_Lowe) — born 1946; "grew up in Chesterfield, Missouri"; saxophone in university bands
@@ -218,7 +221,7 @@ In 2013 Allen launched a Kickstarter project titled "Under the Half Dome"; 575 b
 [^ref-25]: [Xeen Music – KQ4 Soundtrack](https://xeenmusic.bandcamp.com/album/kings-quest-iv-the-perils-of-rosella-soundtrack-mt-32-archival-edition) — Official licensed MT-32 recording
 [^ref-26]: [Kickstarter – Under the Half Dome](https://www.kickstarter.com/projects/mrkenallen/under-the-half-dome-an-album-by-sierra-composer-ke) — 575 backers pledged $21,090 of a $10,000 goal (Jan–Feb 2013)
 [^ref-27]: [The Sierra Help Pages – Space Quest 0: Replicated Help](https://sierrahelp.com/Games/SpaceQuest/SQ0Help.html) — PC-speaker music "is not a bug, this is the way the games were made"; Tandy 3-voice option
-[^ref-28]: [Hardcore Gaming 101 – King's Quest IV (Wayback, December 26, 2021)](https://web.archive.org/web/20211226222440/http://www.hardcoregaming101.net/kings-quest-iv-the-perils-of-rosella/) — ad: "Can a Computer Game Make a Person Cry?"
+[^ref-28]: [Hardcore Gaming 101 – King's Quest IV](https://web.archive.org/web/20211226222440/http://www.hardcoregaming101.net/kings-quest-iv-the-perils-of-rosella/) — ad: "Can a Computer Game Make a Person Cry?"
 [^ref-29]: [Silpheed review (BBS text file), textfiles.com](http://textfiles.com/games/REVIEWS/silpheed.rev) — "With the Roland, the soundtrack -- nine rock-'n'-roll music themes -- is spectacular"
 [^ref-30]: [Sierra Music Central – Freddy Pharkas soundtrack CD](http://www.sierramusiccentral.com/fpfpcd.html) — "the original 'Freddy Pharkas: Frontier Pharmacist' Roland SC-55 General MIDI soundtrack"
 [^ref-31]: [Sierra re-release insert (Freddy Pharkas alt. manual, mocagh.org)](https://www.mocagh.org/sierra/pharkas-alt-manual.pdf) — "many of these products were released before ... the AWE 32 ... your best bet is to select the AD-LIB option"
@@ -249,7 +252,7 @@ In 2013 Allen launched a Kickstarter project titled "Under the Half Dome"; 575 b
 [^ref-56]: [MobyGames – King's Quest V (credits)](https://www.mobygames.com/game/130/kings-quest-v-absence-makes-the-heart-go-yonder/credits) — "Composers Ken Allen, Mark Seibert"
 [^ref-57]: [MobyGames – Space Quest V: The Next Mutation (specs)](https://www.mobygames.com/game/144/space-quest-v-the-next-mutation/specs/) — DOS (1993) sound: AdLib, General MIDI, MT-32, Tandy / PCjr and others
 [^ref-58]: [MobyGames – King's Quest VI: Heir Today, Gone Tomorrow (specs)](https://www.mobygames.com/game/131/kings-quest-vi-heir-today-gone-tomorrow/specs/) — DOS (1992) sound: AdLib, General MIDI, MT-32 and others
-[^ref-59]: [MobyGames – The Beast Within: A Gabriel Knight Mystery credits (DOS), Wayback February 2025](https://web.archive.org/web/20250214133442/https://www.mobygames.com/game/118/the-beast-within-a-gabriel-knight-mystery/credits/dos/) — "Main Themes Composed by Robert Holmes"; "Additional Orchestration and Arrangement by Jay D. Usher"
+[^ref-59]: [MobyGames – The Beast Within: A Gabriel Knight Mystery credits (DOS)](https://web.archive.org/web/20250214133442/https://www.mobygames.com/game/118/the-beast-within-a-gabriel-knight-mystery/credits/dos/) — "Main Themes Composed by Robert Holmes"; "Additional Orchestration and Arrangement by Jay D. Usher"
 [^ref-60]: [Xeen Music – Space Quest IV: Roger Wilco and the Time Rippers Soundtrack (SC-55)](https://xeenmusic.bandcamp.com/album/space-quest-iv-roger-wilco-and-the-time-rippers-soundtrack-sc-55) — "by Ken Allen, Rob Atesalp, Mark Seibert, Bob Siebenberg, released 22 October 2025"
 [^ref-62]: [Wikipedia – Quest for Glory IV: Shadows of Darkness](https://en.wikipedia.org/wiki/Quest_for_Glory_IV:_Shadows_of_Darkness) — composer Aubrey Hodges; "a largely original sound track by Aubrey Hodges"
 [^ref-63]: [Al Lowe – Music from Freddy Pharkas](https://allowe.com/games/fpfp/music-freddy.html) — "All the rest of the rather extensive musical score was written by Aubrey Hodges"
@@ -257,3 +260,6 @@ In 2013 Allen launched a Kickstarter project titled "Under the Half Dome"; 575 b
 [^ref-65]: [GameSpot – King's Quest Inspires Tune](https://www.gamespot.com/articles/kings-quest-inspires-tune/1100-2446807/) — Daventry Suite "a musical tribute to composers Kevin Manthei, Ben Houge, and Mark Seibert for their excellent soundtrack"
 [^ref-66]: [Wikipedia – The Dagger of Amon Ra](https://en.wikipedia.org/wiki/The_Dagger_of_Amon_Ra) — composers listed: Chris Braymen, Mark Seibert
 [^ref-67]: [VGMrips – Leisure Suit Larry 5 (IBM PC/AT, YM3812)](https://vgmrips.net/packs/pack/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-work-ibm-pc-at) — composers listed: Al Lowe, Chris Braymen, Craig Safan
+[^ref-68]: [Xeen Music – EcoQuest 1: The Search for Cetus Soundtrack (SC-55)](https://xeenmusic.bandcamp.com/album/ecoquest-1-the-search-for-cetus-soundtrack-sc-55) — "Music composed by Chris Braymen and Mark Seibert"; released November 30, 2026
+[^ref-69]: [Computer Gaming World #62 (August 1989), p. 22 – "Samurai Space Pilot"](https://archive.org/details/Computer_Gaming_World_Issue_62) — "With the expertise of Bob Siebenberg of Supertramp, the accompanying score is better than the music one usually hears on arcade machines"
+[^ref-70]: [Wikipedia – Torin's Passage](https://en.wikipedia.org/wiki/Torin%27s_Passage) — composers listed: Michel Legrand, Al Lowe, Mark Seibert
