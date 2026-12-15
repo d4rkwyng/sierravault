@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: Adventure Game Studio
 protagonist: The Hero
 sierra_lineage: Fan Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-15'
 description: 'Quest for Glory II VGA Remake is AGD Interactive''s free 2008 fan remake
   of Sierra On-Line''s 1990 adventure-RPG *Quest for Glory II: Trial by Fire*, rebuilt
   in Adventure Game Studio with VGA-style art and a point-and-click interface.'
@@ -18,7 +18,7 @@ tags: [2000s, adventure, quest-for-glory, rpg, sierra]
 ---
 # Quest for Glory II VGA Remake
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 ## Overview
 
@@ -204,12 +204,12 @@ This remake reimagines the original [[1990 - Quest for Glory II - Trial by Fire]
 [^ref-4]: [Engadget – Quest for Glory II VGA remake released](https://www.engadget.com/2008-08-25-quest-for-glory-ii-vga-remake-released.html) – Justin McElroy, August 25, 2008; "off and on for nearly seven years", "256-color glory"
 [^ref-5]: [Adventure Game Studio – Quest for Glory II VGA: Trial By Fire](https://www.adventuregamestudio.co.uk/play/game/1072/) – engine, 320x200 32-bit colour, freeware, project lead Erpy, AGS Awards 2008 (Best Animation winner, Best Music nominee), Pick of the Month March 2009, panel rating, user reviews
 [^ref-6]: [AGD Interactive – Quest for Glory II FAQ](https://www.agdinteractive.com/games/qfg2/about/faq/about_faq.html) – release date, interface details, alleyway options, combat system, character import/export
-[^ref-7]: [NeoGAF – Official Quest for Glory II (Free VGA Remake) thread](https://web.archive.org/web/20230604203609/https://www.neogaf.com/threads/official-quest-for-glory-ii-free-vga-remake.332591/) – Wayback Machine copy (June 4, 2023); thread started August 24, 2008; "originally released Nov, 1990"; community anticipation
+[^ref-7]: [NeoGAF – Official Quest for Glory II (Free VGA Remake) thread](https://web.archive.org/web/20230604203609/https://www.neogaf.com/threads/official-quest-for-glory-ii-free-vga-remake.332591/) – thread started August 24, 2008; "originally released Nov, 1990"; community anticipation
 [^ref-8]: [Cheap Ass Gamer Forum](https://www.cheapassgamer.com/threads/quest-for-glory-ii-vga-remake-now-available-free.164944/) – free availability, community discussion
 [^ref-9]: [AGD Interactive – King's Quest II Page](https://www.agdinteractive.com/games/kq2/about/about.html) – download statistics, development background, team history
 [^ref-11]: [Wikipedia – Quest for Glory II: Trial by Fire](https://en.wikipedia.org/wiki/Quest_for_Glory_II:_Trial_by_Fire#Legacy) – Legacy section: only series entry Sierra never took beyond EGA; AGDI's AGS remake released August 24, 2008
 [^ref-17]: [PopMatters – Quest for Glory II: Trial By Fire](https://popmatters.com/quest-for-glory-ii-trial-by-fire-2496117749.html) – L.B. Jeffries, September 21, 2008; review rated 9/10
-[^ref-18]: [PC World – Step Into Newfound Adventure With Quest for Glory II: Trial by Fire](https://web.archive.org/web/20150924121212/http://www.techhive.com/article/259400/step_into_newfound_adventure_with_quest_for_glory_ii_trial_by_fire.html) – Jim Norris, July 20, 2012 (Wayback copy of TechHive mirror); rated 4/5
+[^ref-18]: [PC World – Step Into Newfound Adventure With Quest for Glory II: Trial by Fire](https://web.archive.org/web/20150924121212/http://www.techhive.com/article/259400/step_into_newfound_adventure_with_quest_for_glory_ii_trial_by_fire.html) – Jim Norris, July 20, 2012 (TechHive); rated 4/5
 [^ref-19]: [PCGamingWiki – Quest for Glory II: Trial by Fire](https://www.pcgamingwiki.com/wiki/Quest_for_Glory_II:_Trial_by_Fire) – "Unofficial Remake" listed under essential improvements; import/export present in original and fan remake; GOG.com version
 [^ref-20]: [AGD Interactive – Quest for Glory II Development Team](https://www.agdinteractive.com/games/qfg2/about/team/about_team.html) – "Written & Designed By Lori Ann Cole, Corey Cole, AGD Interactive Team"; full credits
 [^ref-21]: [AGD Interactive – "Trial by Fire" History and Stats](https://www.agdinteractive.com/games/qfg2/about/history/about_history.html) – original November 1990 release, 16-color EGA, project started 2001, resumed 2003, playable start-to-finish around 2004/2005

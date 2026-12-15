@@ -339,7 +339,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2002** — [[2002 - King's Quest II+ - Romancing the Stones|King's Quest II: Romancing the Stones]] — Last Updated: 2026-11-12
 - **2003** — [[2003 - Space Quest 0 - Replicated|Space Quest 0: Replicated]] — Last Updated: 2026-12-13
 - **2006** — [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III: To Heir Is Human (Infamous Adventures Remake)]] — Last Updated: 2026-11-15
-- **2008** — [[2008 - Quest for Glory II VGA Remake|Quest for Glory II VGA Remake]] — Last Updated: 2026-11-12
+- **2008** — [[2008 - Quest for Glory II VGA Remake|Quest for Glory II VGA Remake]] — Last Updated: 2026-12-15
 - **2010** — [[2010 - The Silver Lining|The Silver Lining]] — Last Updated: 2026-11-12
 - **2011** — [[2011 - King's Quest III Redux - To Heir is Human|King's Quest III Redux: To Heir is Human]] — Last Updated: 2026-11-12
 - **2011** — [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]] — Last Updated: 2026-11-18
