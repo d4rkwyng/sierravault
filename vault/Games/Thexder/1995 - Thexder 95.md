@@ -10,16 +10,16 @@ series: Thexder
 engine: Microsoft Game SDK
 protagonist: Thexder (transforming robot)
 sierra_lineage: Sierra Published
-last_updated: '2026-11-14'
+last_updated: '2026-12-15'
 composer: [Christopher Barker, Craig Utterback]
 description: Thexder 95, also known as Thexder for Windows 95, is a 1995 Windows 95
   action platformer developed by Synergistic Software and published by Sierra On-Line,
-  in which a transforming robot hunts the rogue security AI Primus Tech across 50 levels.
+  in which a transforming robot hunts the rogue security fighter Primus Tech across 50 levels.
 tags: [1990s, sierra, thexder]
 ---
 # Thexder 95
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 ## Overview
 
@@ -137,7 +137,7 @@ The next entry in the series, Thexder Neo, was developed by Zereo and published 
 
 ## Downloads
 
-As of November 2026, Thexder 95 is not sold on GOG or Steam; the Sierra Help wiki also lists it as not available on GOG[^ref-26].
+Thexder 95 is not sold on GOG or Steam; the Sierra Help wiki also lists it as not available on GOG[^ref-26].
 
 **Demo**
 - [The Sierra Chest – Thexder for Windows 95 demo](https://www.sierrachest.com/index.php?a=games&id=44&title=thexder-95&fld=demos)[^ref-51]

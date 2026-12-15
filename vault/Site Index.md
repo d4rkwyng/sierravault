@@ -815,7 +815,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1985** — [[1985 - Thexder|Thexder]] — Last Updated: 2026-12-11
 - **1989** — [[1989 - Fire Hawk - Thexder - The Second Contact|Fire Hawk: Thexder - The Second Contact]] — Last Updated: 2026-11-20
-- **1995** — [[1995 - Thexder 95|Thexder 95]] — Last Updated: 2026-11-14
+- **1995** — [[1995 - Thexder 95|Thexder 95]] — Last Updated: 2026-12-15
 - **2009** — [[2009 - Thexder Neo|Thexder Neo]] — Last Updated: 2026-11-19
 
 ## Trophy Bass
