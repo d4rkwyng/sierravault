@@ -10,23 +10,22 @@ series: Metaltech
 engine: null
 protagonist: HERC Pilot (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-15'
 description: 'The Metaltech Earthsiege Speech Pack was a 1994 floppy-disk add-on from Dynamix and Sierra On-Line that added digitized speech to the floppy version of Metaltech: Earthsiege; the CD-ROM version already included it.'
 tags: [1990s, metaltech, sierra, simulation, add-on]
 ---
 # Metaltech Earthsiege Speech Pack
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 ## Overview
 
 The **Metaltech Earthsiege Speech Pack** is an add-on for [[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]], developed by Dynamix and published by Sierra On-Line for DOS in 1994.[^ref-1] It shipped on 3.5" floppy disks and adds digitized speech, "like the voices of your commander or your fellow pilots," to the game.[^ref-1]
 
-The pack exists because of how Earthsiege itself was sold. It "works only with the 3.5 floppy version of the game"; the CD version of Earthsiege already has this feature.[^ref-1] Sierra sold the pack separately, and it was included in later CD releases.[^ref-10] The Earthsiege manual describes it as an optional pack that "adds digitized voices to game messages and dialog," which DOS users "can purchase... separately from Sierra or at their software dealer," and notes that "the CD version contains the complete Speech Pack supplement."[^ref-44] Wikipedia gives the same account: a speech pack was released in 1994, "it adds digitized speech for some characters," and "the CD-ROM version was released with this feature."[^ref-9]
+The pack exists because of how Earthsiege itself was sold. It "works only with the 3.5 floppy version of the game"; the CD version of Earthsiege already has this feature.[^ref-1] Sierra sold the pack separately,[^ref-10] and the manual states that "the CD version contains the complete Speech Pack supplement."[^ref-44] The Earthsiege manual describes it as an optional pack that "adds digitized voices to game messages and dialog," which DOS users "can purchase... separately from Sierra or at their software dealer," and notes that "the CD version contains the complete Speech Pack supplement."[^ref-44] Wikipedia gives the same account: a speech pack was released in 1994, "it adds digitized speech for some characters," and "the CD-ROM version was released with this feature."[^ref-9]
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-1]
-> **Designer:** Not separately credited (base game designed by [[Mark Crowe]] and [[David Selle]])[^ref-5]
 > **Publisher:** [[Sierra On-Line]][^ref-1]
 > **Platforms:** DOS (3.5" floppy disk)[^ref-1]
 > **Release Year:** 1994[^ref-1][^ref-45]
@@ -54,7 +53,7 @@ No contemporary review of the Speech Pack on its own has been found. MobyGames h
 
 ### Origins
 
-Little is documented about how the pack was made. MobyGames lists no credits for it.[^ref-1] For the CD-ROM base game, which already had speech, MobyGames credits Jan Paul Moorhead as audio director and Ken Rogers for "Sound FX and Digitized Speech."[^ref-5] The Earthsiege manual gives Rogers the same credit.[^ref-44]
+Little is documented about how the pack was made. MobyGames lists no credits for it.[^ref-1] The base game was designed by [[Mark Crowe]] and [[David Selle]].[^ref-5] For the CD-ROM base game, which already had speech, MobyGames credits Jan Paul Moorhead as audio director and Ken Rogers for "Sound FX and Digitized Speech."[^ref-5] The Earthsiege manual gives Rogers the same credit.[^ref-44]
 
 ### Version History
 
@@ -107,7 +106,7 @@ Hi-Rez Studios re-released Earthsiege for free in 2015. PCGamingWiki notes that 
 [^ref-4]: [Remember PC DOS Games - Metaltech: Earthsiege (1994)](http://rememberpcdosgames.blogspot.com/2018/03/metaltech-earthsiege-1994.html) - Says the expansion pack and speech pack were released in 1995
 [^ref-5]: [MobyGames - Metaltech: EarthSiege](https://www.mobygames.com/game/1402/metaltech-earthsiege/) - Base-game description and credits: game design by Crowe and Selle; Ken Rogers for "Sound FX and Digitized Speech"
 [^ref-9]: [Wikipedia - Metaltech: Earthsiege](https://en.wikipedia.org/wiki/Metaltech:_Earthsiege) - 1994 speech pack included on the CD-ROM version; 2015 freeware release; CGW and Next Generation reviews
-[^ref-10]: [Tribes Depot Wiki - Metaltech: Earthsiege](https://wiki.tribesdepot.com/wiki/Metaltech:_Earthsiege) - Speech Pack sold separately by Sierra and included in later CD releases
+[^ref-10]: [Tribes Depot Wiki - Metaltech: Earthsiege](https://wiki.tribesdepot.com/wiki/Metaltech:_Earthsiege) - Speech Pack sold separately by Sierra
 [^ref-17]: [PCGamingWiki - Metaltech: Earthsiege](https://www.pcgamingwiki.com/wiki/Metaltech:_Earthsiege) - CD version includes the Speech Pack; extra 8 MB needed; included in the free version
 [^ref-18]: [Internet Archive - Metaltech Earthsiege - Complete](https://archive.org/details/metaltech-earthsiege-complete-mr-abandonware) - Installer package for the game with the Speech and Add-on packs
 [^ref-43]: [GOG Dreamlist - Metaltech: Earthsiege Speech Pack](https://www.gog.com/dreamlist/game/metaltech-earthsiege-speech-pack) - Community request page
@@ -116,6 +115,6 @@ Hi-Rez Studios re-released Earthsiege for free in 2015. PCGamingWiki notes that 
 [^ref-46]: Ken Williams, *Not All Fairy Tales Have Happy Endings: The Rise and Fall of Sierra On-Line* (2020) - Sierra's 1994 release list: "MetalTech - EarthSiege: Speech Pack (Nov)"
 [^ref-47]: [Internet Archive - Computer Gaming World #126 (January 1995)](https://archive.org/details/Computer_Gaming_World_Issue_126) - Jeff James, "Rock 'Em, Sock 'Em, Robots": "the best attempt yet at creating a futuristic simulation of giant armored combat"
 [^ref-48]: [Internet Archive - Next Generation #2 (February 1995)](https://archive.org/details/nextgen-issue-002) - Metaltech: Earthsiege review: "Without a doubt, the finest mech simulator available." Rated four stars
-[^ref-49]: [Internet Archive - Sierra On-Line UK Support Correspondence & Order Form](https://archive.org/details/sierra-on-line-uk-support-correspondence-order-form) - Mail order catalogue list (11/08/95), file kq34b: "EARTHSIEGE SPEECH PACK (for disk", FE/FF/FG, add-on, PC 3.5 £9.99 (page 1 of the kq34b scan; the price is in the "PC 3.5" column, read from the page image because the OCR text drops it; the same sheet states all prices are in UK pounds sterling)
+[^ref-49]: [Internet Archive - Sierra On-Line UK Support Correspondence & Order Form](https://archive.org/details/sierra-on-line-uk-support-correspondence-order-form) - Mail order catalogue list (11/08/95), file kq34b: "EARTHSIEGE SPEECH PACK (for disk", FE/FF/FG, add-on, PC 3.5 £9.99 (page 1 of the kq34b scan; the price is in the "PC 3.5" column; the same sheet states all prices are in UK pounds sterling)
 [^ref-50]: [Dynamix Wiki - Metaltech: Earthsiege](https://dynamix.fandom.com/wiki/Metaltech:_Earthsiege) - "Another disk version was later released within that same year that included a speech pack."
 [^ref-51]: [MyAbandonware - Metaltech: EarthSiege - Speech Pack](https://www.myabandonware.com/game/metaltech-earthsiege-speech-pack-2wc) - Database entry: DOS, 1994, Sierra On-Line, Dynamix; addon requiring the original game (metadata only)
