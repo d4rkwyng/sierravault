@@ -10,7 +10,7 @@ series: 3D Ultra
 engine: null
 protagonist: Player-controlled golfer
 sierra_lineage: Core Sierra
-last_updated: '2026-11-14'
+last_updated: '2026-12-15'
 description: 3-D Ultra MiniGolf Deluxe (1998) is Dynamix's expanded edition of the 1997
   3-D Ultra MiniGolf, adding nine new holes for 27 in total plus online play.
 tags: [1990s, 3d-ultra, sierra]
@@ -18,13 +18,13 @@ last_modified: 2026-11-12T12:00:00-07:00
 ---
 # 3-D Ultra MiniGolf Deluxe
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 ## Overview
 
 3-D Ultra MiniGolf Deluxe is "a minigolf game for the Windows PC, designed by Dynamix and published by Sierra. It was released in 1998 as a sequel to the 1997 game 3-D Ultra Minigolf, and it features 9 brand-new holes."[^ref-2] It is an expanded edition of [[1997 - 3-D Ultra MiniGolf|3-D Ultra MiniGolf]] rather than a new design: "9 new holes are added, overall 27 holes playable. No changes to gameplay were made."[^ref-7] Unlike the original, Deluxe shipped with online play built in[^ref-6].
 
-Sierra's summary pitched it this way: "Minigolf was never like this. 3-D Ultra Minigolf Deluxe takes the classic game you love to whole new level of fun! Your favorite holes are here, plus some very unique new holes that have been created with adventure in mind."[^ref-13] Vivendi Universal Games' description on its CNET download listing called it "a strange hybrid of golf, pool, and pinball"[^ref-4], and it came from the same studio as "the critically-acclaimed Tribes series and the widely-known puzzle game The Incredible Machine"[^ref-12]. It was later re-released in Germany as *MaxiMiniGolf* and in France as *MiniGolf Fantasy*[^ref-10].
+Sierra's summary pitched it this way: "Minigolf was never like this. 3-D Ultra Minigolf Deluxe takes the classic game you love to whole new level of fun! Your favorite holes are here, plus some very unique new holes that have been created with adventure in mind."[^ref-13] Vivendi Universal Games' description on its CNET download listing called it "a strange hybrid of golf, pool, and pinball"[^ref-4], and it came from the same studio as "the critically-acclaimed Tribes series and the widely-known puzzle game The Incredible Machine"[^ref-12]. It is also known by the alternate titles *MaxiMiniGolf* and *MiniGolf Fantasy*[^ref-10].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-2]
@@ -88,7 +88,7 @@ Dynamix began a further sequel. According to Sierra Chest, "3D Ultra Minigolf Ad
 
 Sierra Chest's entry for the original 3-D Ultra Minigolf lists this Deluxe edition among the releases that include it, alongside "3-D Ultra Pack: Fun & Tilt", the German "Best of Sierra Nr.11" release and the On-Line Games Collection[^ref-31].
 
-Deluxe itself is no longer sold. It survives through preservation sites such as MyAbandonware[^ref-19] and the Internet Archive[^ref-2]. Max Laumeister's tribute page later recommended a modernized Windows port from Zomb's Lair as the way to play it on current systems[^ref-12].
+Deluxe itself is no longer sold. It survives through preservation sites such as MyAbandonware[^ref-19] and the Internet Archive[^ref-2]. A fan tribute page later recommended a modernized Windows port from Zomb's Lair as the way to play it on current systems[^ref-12].
 
 ## Purchase
 
@@ -126,14 +126,14 @@ Not currently sold digitally. GOG lists it only as a Dreamlist (wishlist) entry:
 
 [^ref-2]: [Internet Archive - 3D Ultra Minigolf Deluxe](https://archive.org/details/3DUltraMinigolfDeluxe_201809) - Game description, player count and modes
 [^ref-3]: [Collection Chamber Blog - 3D Ultra Mini Golf & Deluxe](https://collectionchamber.blogspot.com/p/3d-ultra-mini-golf.html) - Retrospective review; Deluxe covered in its "UPDATE" section
-[^ref-4]: [CNET Download - 3D Ultra Mini Golf Deluxe](https://download.cnet.com/3d-ultra-mini-golf-deluxe/3000-2117_4-10019371.html) - Trial-version listing with user rating; quoted "Developer's Description By Vivendi Universal Games" from the [2022-12-10 Wayback snapshot](https://web.archive.org/web/20221210193314/https://download.cnet.com/3D-Ultra-Mini-Golf-Deluxe/3000-2117_4-10019371.html)
+[^ref-4]: [CNET Download - 3D Ultra Mini Golf Deluxe](https://download.cnet.com/3d-ultra-mini-golf-deluxe/3000-2117_4-10019371.html) - Trial-version listing with user rating; ["Developer's Description By Vivendi Universal Games"](https://web.archive.org/web/20221210193314/https://download.cnet.com/3D-Ultra-Mini-Golf-Deluxe/3000-2117_4-10019371.html)
 [^ref-6]: [Wikipedia - 3D Ultra Minigolf (game series)](https://en.wikipedia.org/wiki/3D_Ultra_Minigolf_(game_series)) - Series overview; Deluxe release and online play
 [^ref-7]: [LaunchBox Games Database - 3-D Ultra Minigolf Deluxe](https://gamesdb.launchbox-app.com/games/details/424355-3-d-ultra-minigolf-deluxe) - Release date (July 01, 1998) and overview
 [^ref-8]: [LaunchBox Games Database - 3D Ultra Minigolf Deluxe](https://gamesdb.launchbox-app.com/games/details/76259-3d-ultra-minigolf-deluxe) - Entry whose overview covers Minigolf Maniacs / Adventures history
 [^ref-9]: [Gamicus Wiki - 3D Ultra Minigolf Adventures](https://gamicus.fandom.com/wiki/3D_Ultra_Minigolf_Adventures) - 2001 Dynamix closure
 [^ref-10]: [MobyGames – 3-D Ultra MiniGolf Deluxe](https://www.mobygames.com/game/38197/3-d-ultra-minigolf-deluxe/) - Platform, new hole list and alternate titles
 [^ref-11]: [MobyGames – 3-D Ultra MiniGolf Deluxe Reviews](https://www.mobygames.com/game/38197/3-d-ultra-minigolf-deluxe/reviews/) - Critic average 65% (8 ratings)
-[^ref-12]: [Max Laumeister - 3D Ultra Minigolf Deluxe](https://lupine.dev/3d-ultra-minigolf-deluxe/) - Personal tribute page with setup recommendations
+[^ref-12]: [lupine.dev - 3D Ultra Minigolf Deluxe](https://lupine.dev/3d-ultra-minigolf-deluxe/) - Personal tribute page with setup recommendations
 [^ref-13]: [Metacritic - 3D Ultra Mini Golf Deluxe](https://www.metacritic.com/game/3d-ultra-mini-golf-deluxe/) - Official game summary
 [^ref-16]: [MMO Central Forums - User Review](https://www.mmocentralforums.com/forums/showthread.php?t=245391&page=3) - User review (sb1254) with scoring breakdown
 [^ref-18]: [MobyGames - 3-D Ultra Minigolf Deluxe credits](https://www.mobygames.com/game/38197/3-d-ultra-minigolf-deluxe/credits/) - Windows credits (1998)
@@ -143,4 +143,4 @@ Not currently sold digitally. GOG lists it only as a Dreamlist (wishlist) entry:
 [^ref-28]: [Dynamix Press Release - 3D Ultra Mini Golf Deluxe: Twenty-Seven Holes of Wild Fun! (May 15, 1998)](https://web.archive.org/web/19980627112440/http://www.dynamix.com/pr/minigolf-pr.html) - Period announcement: July 1998 Windows 95 release, $29.95, multiplayer, Road Repair contest, Sierra Attractions brand
 [^ref-29]: [ESRB - 3-D Ultra MiniGolf Deluxe](https://www.esrb.org/ratings/6284/3-d-ultra-minigolf-deluxe/) - Rating E for Everyone; publisher listed as Dynamix, Inc.
 [^ref-30]: [Computing History - 3D Minigolf Deluxe](https://www.computinghistory.org.uk/det/71835/3D%20Minigolf%20Deluxe/) - Museum record: PC Windows CD-ROM, Sierra On-Line / Dynamix, July 1998
-[^ref-31]: [Sierra Chest - 3-D Ultra Minigolf (Wayback, 2024-12-10)](https://web.archive.org/web/20241210162841/https://sierrachest.com/index.php?a=games&id=108) - Collections and compilations list
+[^ref-31]: [Sierra Chest - 3-D Ultra Minigolf](https://web.archive.org/web/20241210162841/https://sierrachest.com/index.php?a=games&id=108) - Collections and compilations list
