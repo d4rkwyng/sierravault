@@ -11,14 +11,14 @@ engine: Unreal Engine 4
 composer: Paul Ruskay
 protagonist: Imogen S'Jet
 sierra_lineage: Sierra Published
-last_updated: '2026-11-11'
+last_updated: '2026-12-15'
 description: Homeworld 3 is a real-time strategy game developed by Blackbird Interactive
   and published by Gearbox Publishing, released on May 13, 2024 for Windows PC.
 tags: [2020s, homeworld, sierra, strategy]
 ---
 # Homeworld 3
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 ## Overview
 
@@ -82,7 +82,7 @@ Beyond the campaign, the game offers several additional modes. War Games is a ro
 
 ### Puzzles and Mechanics
 
-The most significant gameplay innovation in Homeworld 3 is the introduction of terrain-based combat through massive megalithic structures scattered throughout the game's environments.[^ref-25] Rory McGuire, then Blackbird's Chief Creative Officer, described the change as moving space combat from "playing in a pool where you could go up and down and go side to side, but there was nothing in the pool" to something "more like a coral reef."[^ref-18]
+The most significant gameplay innovation in Homeworld 3 is the introduction of terrain-based combat, with features such as asteroid fields and derelict ships becoming part of the battlefield rather than the backdrop.[^ref-25] Rory McGuire, then Blackbird's Chief Creative Officer, described the change as moving space combat from "playing in a pool where you could go up and down and go side to side, but there was nothing in the pool" to something "more like a coral reef."[^ref-18]
 
 The terrain system introduces cover-based tactics, with players using megaliths, asteroid fields and derelict wreckage as cover or to hide their movements from enemies.[^ref-26] "Fully simulated ballistics make line of sight and cover critical strategic considerations,"[^ref-3] and McGuire noted that a tracking missile will hit the cover if a ship ducks behind it.[^ref-18]
 
@@ -142,7 +142,7 @@ The game underwent multiple delays from its original Q4 2022 target.[^ref-3] In 
 
 ### Studio and Publisher Changes
 
-The final stretch of development coincided with upheaval at both companies. In August 2023 Blackbird confirmed it had laid off 41 employees after several unannounced projects were cancelled.[^ref-73] A second round of layoffs followed on February 14, 2024, a week after the final delay.[^ref-74] On March 27, 2024, Take-Two Interactive announced a definitive agreement to acquire Gearbox from Embracer Group in a deal valued at $460 million, with Homeworld among the intellectual property included.[^ref-75] Game Developer reported on June 12, 2024 that Embracer had confirmed the sale to Take-Two was completed, with Homeworld among the franchises that moved with Gearbox.[^ref-86] Steam now lists Gearbox Publishing and 2K as publishers of Homeworld 3,[^ref-71] and the Epic Games Store lists 2K Games, Inc.[^ref-87]
+The final stretch of development coincided with upheaval at both companies. In August 2023 Blackbird confirmed it had laid off 41 employees after several unannounced projects were cancelled.[^ref-73] A second round of layoffs followed on February 14, 2024, a week after the final delay.[^ref-74] On March 27, 2024, Take-Two Interactive announced a definitive agreement to acquire Gearbox from Embracer Group in a deal valued at $460 million, with Homeworld among the intellectual property included.[^ref-75] Game Developer reported on June 12, 2024 that Embracer had confirmed the sale to Take-Two was completed, with Homeworld among the franchises that moved with Gearbox.[^ref-86] Steam now lists Gearbox Publishing and 2K as publishers of Homeworld 3,[^ref-71] and the Epic Games Store lists 2K Games, Inc.[^ref-87] On March 13, 2025, Blackbird announced a minority investment and strategic partnership with London-based investment firm Emona Capital, together with changes to the studio's leadership team.[^ref-89]
 
 **Development Credits:**[^ref-8]
 
@@ -254,7 +254,7 @@ The game supports modding through mod.io, with a custom in-game browser for down
 
 Homeworld 3 arrived 21 years after Homeworld 2.[^ref-34] Reviewers singled out its looks, with Geek Sleep Rinse Repeat calling it "one of the best-looking games I've played this year, no doubt about it."[^ref-63] Player reception was harsher, centring on the story and on mechanics that felt "overly streamlined" next to earlier entries.[^ref-16]
 
-Update 1.3, about six months after launch, was the game's last major content update;[^ref-38] a small Update 1.31 followed on December 18, 2024 to fix crashes on Intel Arc GPUs.[^ref-85] It is the last patch listed in the game's Steam news feed, which has carried only sale announcements since (checked November 2026).[^ref-88] At launch, lead producer Iain Myers-Smith had said: "We're on the cusp of a potential RTS Renaissance."[^ref-54] Back in 2022, Rory McGuire had described making the sequel as "a bit of a dream. Not quite a dream come true, but a dream brought to life."[^ref-68]
+Update 1.3, about six months after launch, was the game's last major content update;[^ref-38] a small Update 1.31 followed on December 18, 2024 to fix crashes on Intel Arc GPUs.[^ref-85] It is the last patch listed in the game's Steam news feed, which has carried only sale announcements since.[^ref-88] At launch, lead producer Iain Myers-Smith had said: "We're on the cusp of a potential RTS Renaissance."[^ref-54] Back in 2022, Rory McGuire had described making the sequel as "a bit of a dream. Not quite a dream come true, but a dream brought to life."[^ref-68]
 
 ## Downloads
 
@@ -279,16 +279,16 @@ Update 1.3, about six months after launch, was the game's last major content upd
 
 [^ref-1]: [Wikipedia – Homeworld 3](https://en.wikipedia.org/wiki/Homeworld_3) – release dates, platforms, ratings, development history, crowdfunding details
 [^ref-17]: [GamesRadar+ – Homeworld 3 director says he's been waiting 20 years to make his "dream" strategy game](https://www.gamesradar.com/homeworld-3-director-says-hes-been-waiting-20-years-to-make-his-dream-strategy-game/) – Jan 15, 2024; Cunningham interview originally given to PC Gamer; development timeline, original vision
-[^ref-3]: [Gearbox Publishing – Fleet Command Online Press Release](https://web.archive.org/web/20220627153729/https://www.gearboxpublishing.com/press_release/fleet-command-online-homeworld-3-to-launch-worldwide-in-q4-2022/) (archived; original gearboxpublishing.com URL now redirects to 2k.com) – gameplay features, development philosophy
+[^ref-3]: [Gearbox Publishing – Fleet Command Online Press Release](https://web.archive.org/web/20220627153729/https://www.gearboxpublishing.com/press_release/fleet-command-online-homeworld-3-to-launch-worldwide-in-q4-2022/) (original gearboxpublishing.com URL now redirects to 2k.com) – gameplay features, development philosophy
 [^ref-4]: [Gaming Bolt – Homeworld 3 Interview](https://gamingbolt.com/homeworld-3-interview-megaliths-story-war-games-and-more) – story premise, design philosophy
-[^ref-5]: [GameSpot – Units and Ships Guide](https://www.gamespot.com/gallery/homeworld-3-units-ships-campaign-guide/2900-5370/) ([archived Nov 2024](https://web.archive.org/web/20241117161940/https://www.gamespot.com/gallery/homeworld-3-units-ships-campaign-guide/2900-5370/)) – "Imogen S'jet, the navigator of the Hiigaran Khar-Kushan Mothership"; story context, gameplay mechanics
+[^ref-5]: [GameSpot – Units and Ships Guide](https://www.gamespot.com/gallery/homeworld-3-units-ships-campaign-guide/2900-5370/) ([alternate copy](https://web.archive.org/web/20241117161940/https://www.gamespot.com/gallery/homeworld-3-units-ships-campaign-guide/2900-5370/)) – "Imogen S'jet, the navigator of the Hiigaran Khar-Kushan Mothership"; story context, gameplay mechanics
 [^ref-6]: [Blackbird Interactive – Homeworld 3](https://www.blackbirdinteractive.com/homeworld3) – official game description
 [^ref-7]: [CGMagazine – Homeworld 3 Review](https://www.cgmagonline.com/review/game/homeworld-3-pc-review/) – gameplay assessment, story summary
-[^ref-8]: [MobyGames – Homeworld 3 Credits](https://www.mobygames.com/game/223801/homeworld-3/credits/windows/) ([archived Jul 27, 2024](https://web.archive.org/web/20240727175645/https://www.mobygames.com/game/223801/homeworld-3/credits/windows/)) – "849 people (822 professional roles, 27 thanks)" in the archived copy; full credits, voice cast, "In memory of Alex Gomersall (1981-2022)"
+[^ref-8]: [MobyGames – Homeworld 3 Credits](https://www.mobygames.com/game/223801/homeworld-3/credits/windows/) ([alternate copy](https://web.archive.org/web/20240727175645/https://www.mobygames.com/game/223801/homeworld-3/credits/windows/)) – "849 people (822 professional roles, 27 thanks)"; full credits, voice cast, "In memory of Alex Gomersall (1981-2022)"
 [^ref-9]: [PCGamingWiki – Homeworld 3 (engine note)](https://www.pcgamingwiki.com/wiki/Homeworld_3) – "Unreal Engine 4 engine build: 4.27.2"
 [^ref-10]: [Hardcore Gamer – Homeworld 3 Preview](https://hardcoregamer.com/blackbird-interactive-looks-to-revive-a-strategy-classic-with-homeworld-3/) – franchise history, setting
 [^ref-11]: [Gamers Heroes – Launch Announcement](https://www.gamersheroes.com/gaming-news/sci-fi-epic-homeworld-3-now-available/) – story details, features
-[^ref-12]: [Gearbox Publishing – Story Trailer Press Release](https://web.archive.org/web/20240221054955/https://www.gearboxpublishing.com/press_release/homeworld-3-reveals-the-next-chapter-in-the-award-winning-homeworld-franchise-with-new-story-trailer/) (archived) – character details, enemy faction
+[^ref-12]: [Gearbox Publishing – Story Trailer Press Release](https://web.archive.org/web/20240221054955/https://www.gearboxpublishing.com/press_release/homeworld-3-reveals-the-next-chapter-in-the-award-winning-homeworld-franchise-with-new-story-trailer/) – character details, enemy faction
 [^ref-13]: [Charlie INTEL – Campaign Length](https://www.charlieintel.com/games/how-long-to-beat-homeworld-3-full-mission-list-324226/) – 13 missions in order, 6-8 hour completion time
 [^ref-16]: [PCGamesN – Big Update](https://www.pcgamesn.com/homeworld-3/big-update) – reception, patch notes, story criticism
 [^ref-18]: [Game Rant – Homeworld 3's Cover System is Not Just for Show](https://gamerant.com/homeworld-3-difficulty-changes-cover-system-good/) – Aug 26, 2022; Rory McGuire's "coral reef" quote; WASD camera
@@ -299,15 +299,15 @@ Update 1.3, about six months after launch, was the game's last major content upd
 [^ref-25]: [PC Gamer – Space Terrain Preview](https://www.pcgamer.com/homeworld-3-is-a-space-rts-about-the-terrain-of-space/) – terrain system
 [^ref-26]: [Gaming Cypher – Gamescom Coverage](https://gamingcypher.com/homeworld-3-brings-iconic-sci-fi-storytelling-and-3d-strategic-experience-to-the-modern-era/) – cover mechanics
 [^ref-27]: [Game Rant – Fleet Comparison Guide](https://gamerant.com/homeworld-3-hiigaran-fleet-or-incarnate-fleet/) – faction details
-[^ref-29]: [OpenCritic – Homeworld 3](https://opencritic.com/game/16052/homeworld-3) – "77 Top Critic Average", "70% Critics Recommend", 33 critic reviews; review excerpts (checked Oct 2026)
+[^ref-29]: [OpenCritic – Homeworld 3](https://opencritic.com/game/16052/homeworld-3) – "77 Top Critic Average", "70% Critics Recommend", 33 critic reviews; review excerpts
 [^ref-31]: [PC Gamer – DLC Update](https://www.pcgamer.com/games/strategy/homeworld-3-will-get-two-of-its-dlc-packs-this-november-rather-than-in-2025/) – Steam ratings, PC Gamer score
 [^ref-32]: [GamesRadar – Homeworld 3 Review](https://www.gamesradar.com/games/real-time-strategy/homeworld-3-review/) – review score and quotes
 [^ref-33]: [Digital Trends – Review](https://www.digitaltrends.com/gaming/homeworld-3-review-pc/) – critical assessment
 [^ref-34]: [Inverse – Homeworld 3 Review](https://www.inverse.com/gaming/homeworld-3-review) – positive review
-[^ref-36]: [Metacritic – Homeworld 3](https://www.metacritic.com/game/homeworld-3/) – Metascore 75 "Generally Favorable" (41 critic reviews); user score 3.1 from 86 ratings (checked Oct 2026)
+[^ref-36]: [Metacritic – Homeworld 3](https://www.metacritic.com/game/homeworld-3/) – Metascore 75 "Generally Favorable" (41 critic reviews); user score 3.1 from 86 ratings
 [^ref-38]: [PCGamesN – The next Homeworld 3 update will be the last](https://www.pcgamesn.com/homeworld-3/final-update/) – Nov 19, 2024; "average concurrent player base of less than 50"; 38% of 4,500+ Steam reviews positive
 [^ref-39]: [Homeworld Fandom – Blackbird Interactive](https://homeworld.fandom.com/wiki/Blackbird_Interactive) – fan wiki; gives 2007 founding and THQ background
-[^ref-40]: [Gearbox Software – Acquisition Announcement](https://web.archive.org/web/20160831174042/http://www.gearboxsoftware.com/2013/04/homeworld-acquisition-and-plans/) – franchise acquisition, April 22, 2013 (archived)
+[^ref-40]: [Gearbox Software – Acquisition Announcement](https://web.archive.org/web/20160831174042/http://www.gearboxsoftware.com/2013/04/homeworld-acquisition-and-plans/) – franchise acquisition, April 22, 2013
 [^ref-41]: [MobyGames – Blackbird Interactive](https://www.mobygames.com/company/24674/blackbird-interactive-inc/) – "The company was founded in 2010"; Hardware to Homeworld transition, deal signed at PAX
 [^ref-42]: [Eurogamer – Preview Interview](https://www.eurogamer.net/the-scale-in-homeworld-3-is-tremendous-its-a-space-rts-for-the-james-webb-era) – development timeline, team size
 [^ref-43]: [Jeuxvideo.com – Announcement](http://www.jeuxvideo.com/news/1100408/homeworld-3-officiellement-annonce-par-gearbox.htm) – initial announcement
@@ -319,23 +319,23 @@ Update 1.3, about six months after launch, was the game's last major content upd
 [^ref-49]: [GamesBeat – After 20 years, get ready for Homeworld 3's massive sci-fi fleet battles](https://gamesbeat.com/after-20-years-get-ready-for-homeworld-3s-massive-sci-fi-fleet-battles/) – Lance Mueller interview, terrain mechanics
 [^ref-50]: [Aftermath – Concept Art Interview](https://aftermath.site/homeworld-3-concept-art-making-of) – art direction quotes
 [^ref-51]: [PCGamingWiki – Homeworld 3](https://www.pcgamingwiki.com/wiki/Homeworld_3) – system requirements
-[^ref-52]: [New Game Network – Homeworld 3 Review](https://web.archive.org/web/20240625014851/https://www.newgamenetwork.com/article/2778/homeworld-3-review/) (archived June 2024; the live domain now serves casino pages) – "War Games mode feels unfinished though—a good idea lacking the depth and variety"
+[^ref-52]: [New Game Network – Homeworld 3 Review](https://web.archive.org/web/20240625014851/https://www.newgamenetwork.com/article/2778/homeworld-3-review/) (the live domain now serves casino pages) – "War Games mode feels unfinished though—a good idea lacking the depth and variety"
 [^ref-53]: [Gaming Bolt – Final Update](https://gamingbolt.com/homeworld-3s-final-update-and-dlc-are-now-available) – Update 1.3 details
 [^ref-56]: [IMPRESS Games – Revenue Calculator](https://impress.games/steam-revenue-calculator/2689700/homeworld-3---year-one-pass) – DLC sales estimates
 [^ref-57]: [Escapist Magazine – Pre-order Editions](https://www.escapistmagazine.com/all-pre-order-bonuses-and-editions-for-homeworld-3/) – edition details and pricing
-[^ref-58]: [Games Press – Behind the Scenes](https://www.gamespress.com/Go-Behind-The-Scenes-of-Homeworld-3-with-Blackbird-Interactive) – PC Gaming Show ranking
+[^ref-58]: [PC Gamer – Homeworld 3 is Blackbird's ambitious vision for a cinematic sci-fi RTS](https://www.pcgamer.com/homeworld-3-is-blackbirds-ambitious-vision-for-a-cinematic-sci-fi-rts-that-was-utterly-impossible-to-make-20-years-ago) – Wes Fenlon, Nov 30, 2023; "landed the new RTS at #8 in the PC Gaming Show: Most Wanted"
 [^ref-59]: [Deku Deals – Historical Manual](https://www.dekudeals.com/items/homeworld-3-historical-and-technical-manual) – DLC description
 [^ref-60]: [MobyGames – Kalan Raiders Pack](https://www.mobygames.com/game/229172/homeworld-3-kalan-raiders-fleet-pack/) – DLC release date
 [^ref-61]: [Homeworld Universe – Update 1.3](https://www.homeworlduniverse.com/update-1-3-available-now-somtaaw-and-taiidan-faction-dlcs-available-now/) – faction DLC
 [^ref-63]: [Geek Sleep Rinse Repeat – Review](https://geeksleeprinserepeat.com/2024/05/31/homeworld-3-review/) – visual assessment
 [^ref-64]: [TechRadar – Homeworld 3 Review](https://www.techradar.com/gaming/homeworld-3-review/) – "I watch as my pilots ignore my granular orders and fly straight into the turrets' line of fire"
 [^ref-65]: [Screen Rant – The Canadian Game Awards 2025: All Winners & Nominees](https://screenrant.com/canadian-game-awards-all-winners/) – Best Technology/Innovation: "WINNER: Homeworld 3 (Blackbird Interactive)"
-[^ref-66]: [Game Developer – TIGA Games Industry Awards 2024 finalists](https://www.gamedeveloper.com/press-release/tiga-games-industry-awards-2024-finalists-shortlist-revealed-) – Strategy: "Blackbird Interactive/Gearbox Publishing: Homeworld 3"
+[^ref-66]: [TIGA – Games Industry Awards 2024 shortlist](https://tiga.org/awards/2024-shortlist) and [Game Developer – TIGA Games Industry Awards 2024 finalists](https://www.gamedeveloper.com/press-release/tiga-games-industry-awards-2024-finalists-shortlist-revealed-) – Strategy: "Blackbird Interactive/Gearbox Publishing: Homeworld 3"
 [^ref-67]: [CGMagazine – Homeworld 3 Collector's Edition Available for Pre-Order Now](https://www.cgmagonline.com/newswire/homeworld-3-collectors-edition-available-for-pre-order-now) – Mothership rotation: "vertical (banana) and horizontal (croissant) orientation"
 [^ref-68]: [Game Rant – Interview: Homeworld 3 Developers Discuss Gameplay, Inspiration, and the Community](https://gamerant.com/homeworld-3-gameplay-interview/) – Aug 28, 2022; McGuire: "Not quite a dream come true, but a dream brought to life"; four-day week
 [^ref-69]: [Windows Central – Homeworld 3 narrative team talks characters, story, spoilers, and crafting the journey](https://www.windowscentral.com/gaming/pc-gaming/homeworld-3-narrative-team-interview-crafting-the-journey) – May 21, 2024; "Martin Cirulis, lead writer on Homeworld 3"; "We didn't want to front-load it"
 [^ref-70]: [Shacknews – Homeworld 3's War Games DLCs add new strategies to the roguelike mode](https://www.shacknews.com/article/142303) – TJ Denzer, Nov 21, 2024; "Strike craft spend more time fighting and less time buzzing around uselessly"
-[^ref-71]: [Steam – Homeworld 3](https://store.steampowered.com/app/1840080/Homeworld_3/) – system requirements, 13 supported languages; "Mixed (41% of 3,175)" English reviews (checked Oct 12, 2026)
+[^ref-71]: [Steam – Homeworld 3](https://store.steampowered.com/app/1840080/Homeworld_3/) – system requirements, 13 supported languages; "Mixed (41% of 3,175)" English reviews
 [^ref-72]: [Homeworld Fandom – Homeworld 3](https://homeworld.fandom.com/wiki/Homeworld_3) – "9745 GSY/235 AHL" (citing the Historical and Technical Manual); "Set 100 years following the events of Homeworld 2"
 [^ref-73]: [IGN – Homeworld 3 Developer Blackbird Interactive Confirms Layoffs After 'Several' Projects Canceled](https://www.ign.com/articles/homeworld-3-developer-blackbird-interactive-layoffs-confirmed) – Aug 30, 2023; "41 employees were impacted"
 [^ref-74]: [GamesIndustry.biz – Blackbird Interactive cuts staff again](https://www.gamesindustry.biz/blackbird-interactive-cuts-staff-again) – Feb 14, 2024; "laid off staff for the second time in six months"
@@ -345,11 +345,12 @@ Update 1.3, about six months after launch, was the game's last major content upd
 [^ref-78]: [IGN – Homeworld 3 Has Been Delayed to 2024](https://www.ign.com/articles/homeworld-3-has-been-delayed-to-2024) – May 25, 2023; "delayed to February 2024"
 [^ref-79]: [Homeworld Universe – Kalan Raiders join War Games on August 15!](https://www.homeworlduniverse.com/kalan-raiders-join-war-games-on-august-15/) – Aug 13, 2024; "Update 1.2 ... will arrive on August 15"
 [^ref-80]: [Wikipedia – Blackbird Interactive](https://en.wikipedia.org/wiki/Blackbird_Interactive) – "From September to December 2021, Blackbird trialed the four-day work week with two of its teams"; all teams "beginning in April 2022"
-[^ref-81]: [SteamCharts – Homeworld 3](https://steamcharts.com/app/1840080) – "Last 30 Days 26.83" average players, peak 62 (checked Oct 28, 2026)
+[^ref-81]: [SteamCharts – Homeworld 3](https://steamcharts.com/app/1840080) – "Last 30 Days 26.83" average players, peak 62
 [^ref-82]: [Techcouver – Blackbird Interactive To Implement Four-day Work Week](https://techcouver.com/2022/02/10/blackbird-interactive-to-implement-four-day-work-week/) – Feb 10, 2022; "implementing a studio-wide four-day work week beginning in April of 2022"
-[^ref-83]: [Steam News – Homeworld 3 Mod Tools & Editor is Now Available for Modders!](https://store.steampowered.com/news/app/1840080/view/6890025005349358153) – Jun 13, 2024; "download the Homeworld 3 Mod Tools & Editor for free on the Epic Game Store"; maps published via mod.io
-[^ref-84]: [Steam News – Homeworld 3 Update 1.1](https://store.steampowered.com/news/app/1840080/view/5746109972563963777) – Jun 10, 2024; "over 100 bug fixes and gameplay improvements"
-[^ref-85]: [Steam News – Homeworld 3 Update 1.31 Notes](https://store.steampowered.com/news/app/1840080/view/1786409468849895) – Dec 18, 2024; "Addresses an issue causing players equipped with Intel Arc GPUs to crash on boot"
+[^ref-83]: [Steam News – Homeworld 3 Mod Tools & Editor is Now Available for Modders!](https://store.steampowered.com/news/app/1840080/view/4149584538798546297) – Jun 13, 2024; "download the Homeworld 3 Mod Tools & Editor for free on the Epic Game Store"; maps published via mod.io
+[^ref-84]: [Steam News – Homeworld 3 Update 1.1](https://store.steampowered.com/news/app/1840080/view/4172101902792400725) – Jun 10, 2024; "over 100 bug fixes and gameplay improvements"
+[^ref-85]: [Steam News – Homeworld 3 Update 1.31 Notes](https://store.steampowered.com/news/app/1840080/view/527581130405185278) – Dec 18, 2024; "Addresses an issue causing players equipped with Intel Arc GPUs to crash on boot"
 [^ref-86]: [Game Developer – Gearbox is officially out from under Embracer Group](https://gamedeveloper.com/business/gearbox-is-officially-out-from-under-embracer-group) – Chris Kerr, Jun 12, 2024; "the transaction has been closed today"; franchises include Homeworld
-[^ref-87]: [Epic Games Store – Homeworld 3](https://store.epicgames.com/en-US/p/homeworld-3) – lists "Publisher 2K Games, Inc." (checked Nov 2026)
-[^ref-88]: [Steam News – Homeworld 3](https://store.steampowered.com/news/app/1840080) – items after "Homeworld 3 Update 1.31 Notes" (Dec 18, 2024) are 2K/Gearbox sale posts only (checked Nov 2026)
+[^ref-87]: [Epic Games Store – Homeworld 3](https://store.epicgames.com/en-US/p/homeworld-3) – lists "Publisher 2K Games, Inc."
+[^ref-88]: [Steam News – Homeworld 3](https://store.steampowered.com/news/app/1840080) – items after "Homeworld 3 Update 1.31 Notes" (Dec 18, 2024) are 2K/Gearbox sale posts only
+[^ref-89]: [Games Press – Blackbird Interactive Launches Exciting Next Chapter With New Investor](https://www.gamespress.com/Blackbird-Interactive-Launches-Exciting-Next-Chapter-With-New-Investor) – Mar 13, 2025; minority investment and strategic partnership with Emona Capital; "several key changes to Blackbird Interactive's leadership team"

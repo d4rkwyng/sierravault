@@ -418,7 +418,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2003** — [[2003 - Homeworld 2|Homeworld 2]] — Last Updated: 2026-11-12
 - **2015** — [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] — Last Updated: 2026-12-10
 - **2016** — [[2016 - Homeworld - Deserts of Kharak|Homeworld: Deserts of Kharak]] — Last Updated: 2026-12-14
-- **2024** — [[2024 - Homeworld 3|Homeworld 3]] — Last Updated: 2026-11-11
+- **2024** — [[2024 - Homeworld 3|Homeworld 3]] — Last Updated: 2026-12-15
 
 ## Hoyle
 
