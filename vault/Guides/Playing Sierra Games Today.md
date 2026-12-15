@@ -1,13 +1,13 @@
 ---
 title: "Playing Sierra Games Today"
 type: guide
-last_updated: "2026-11-11"
+last_updated: "2026-12-15"
 ---
 # Playing Sierra Games Today
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
-A guide to running Sierra's classic games on modern computers and handhelds. Whether you're revisiting childhood favorites or discovering these adventures for the first time, this guide will get you playing. Store contents, prices and ScummVM support levels below were checked on October 16, 2026 (GOG single titles on October 26 and November 11, 2026), and can change.
+A guide to running Sierra's classic games on modern computers and handhelds. Whether you're revisiting childhood favorites or discovering these adventures for the first time, this guide will get you playing. Store contents, prices and ScummVM support levels can change.
 
 ---
 
@@ -201,7 +201,7 @@ GOG.com sells Sierra classics DRM-free with emulators pre-configured; its Space 
 
 ### Available Sierra Collections on GOG
 
-Prices are US list prices as of October 16, 2026; the single titles from The Colonel's Bequest down were checked on October 26, 2026, and the five Dynamix and Sierra singles after Torin's Passage on November 11, 2026.
+Prices are US list prices.
 
 | Collection | Games Included | Price |
 |------------|----------------|-------|
@@ -249,7 +249,7 @@ According to a 2013 review, the King's Quest I in Steam's King's Quest Collectio
 
 ### Available on Steam
 
-US prices as of October 16, 2026:[^ref-28]
+US prices:[^ref-28]
 - [King's Quest Collection](https://store.steampowered.com/app/10100/) — "Seven classic games in one collection" (KQ1–7; PCGamingWiki: all King's Quest games "excluding King's Quest 8")[^ref-30], $19.99
 - [Space Quest Collection](https://store.steampowered.com/app/10110/) — SQ1–6, $19.99
 - [Quest for Glory 1-5](https://store.steampowered.com/app/502750/) — $9.99
@@ -290,7 +290,7 @@ Windows games from 1995–2000 often need special handling. (Gabriel Knight 2 an
 
 **Option 1: dgVoodoo2 (for 3D games)**
 [dgVoodoo2](http://dege.freeweb.hu/dgVoodoo2/) implements Glide 2.11–3.1 and DirectX 1–7 (plus Direct3D 8.1/9) on modern Direct3D:[^ref-6]
-1. Download dgVoodoo2 (latest release as of October 2026: v2.87.6, released October 25)[^ref-46]
+1. Download dgVoodoo2 (v2.87.6, released October 25, 2026)[^ref-46]
 2. Copy the 32-bit DLLs from the `MS\x86` folder (D3D8, D3D9, D3DImm, DDraw), or from `3Dfx\x86` for Glide games, into the game folder; the DirectX DLLs only work as a local installation in the game's folder, never in a system folder[^ref-46][^ref-45][^ref-44]
 3. Run dgVoodooCpl.exe (the dgVoodoo Control Panel) to configure[^ref-44]
 
@@ -351,7 +351,7 @@ Many Sierra games use copy protection requiring the physical manual.
 **Solutions:**
 - GOG versions include PDF manuals
 - [ReplacementDocs](https://www.replacementdocs.com/) archives game manuals[^ref-37]
-- [The Sierra Chest](https://web.archive.org/web/20250809090332/https://sierrachest.com/) has a "Manuals & inserts" section (live site currently blocks automated access; Wayback link)[^ref-36]
+- [The Sierra Chest](https://web.archive.org/web/20250809090332/https://sierrachest.com/) has a "Manuals & inserts" section[^ref-36]
 - In-game "look up word" protection can often be bypassed with online searches
 
 ### Sound Issues
@@ -487,18 +487,18 @@ If you want enhanced versions of classic games:
 [^ref-46]: [dgVoodoo2 – Release 2.87.6 (GitHub)](https://github.com/dege-diosg/dgVoodoo2/releases/tag/2.87.6) — released 25 Oct 2026; the dgVoodoo2_87_6.zip archive holds dgVoodooCpl.exe, MS/x86 (D3D8.dll, D3D9.dll, D3DImm.dll, DDraw.dll) and 3Dfx/x86 (Glide DLLs)
 [^ref-47]: [DOSBox Staging – 0.82.0 release notes](https://www.dosbox-staging.org/download/release-notes/0.82.0/) — "cpu_cycles — Global or real mode only cycles setting"; "The legacy cycles setting is still available for backward compatibility with existing configs"
 [^ref-48]: [Apple Support – Safely open apps on your Mac](https://support.apple.com/en-us/102445) — "Open System Settings. Click Privacy & Security, scroll down, and click the Open Anyway button"
-[^ref-49]: [GOG – The Colonel's Bequest](https://www.gog.com/en/game/the_colonels_bequest) — live store page; US price $5.99; Windows (GOG product and price API, checked 2026-10-26)
-[^ref-50]: [GOG – The Dagger of Amon Ra](https://www.gog.com/en/game/the_dagger_of_amon_ra) — live store page; US price $5.99; Windows (GOG product and price API, checked 2026-10-26)
-[^ref-51]: [GOG – Conquests of Camelot: The Search for the Grail](https://www.gog.com/en/game/conquests_of_camelot) — live store page; US price $5.99; Windows (GOG product and price API, checked 2026-10-26)
-[^ref-52]: [GOG – Conquests of the Longbow: The Legend of Robin Hood](https://www.gog.com/en/game/conquests_of_the_longbow) — live store page; US price $5.99; Windows (GOG product and price API, checked 2026-10-26)
-[^ref-53]: [GOG – Shivers](https://www.gog.com/en/game/shivers) — live store page; US price $5.99; Windows (GOG product and price API, checked 2026-10-26)
-[^ref-54]: [GOG – Shivers II: Harvest of Souls](https://www.gog.com/en/game/shivers_ii_harvest_of_souls) — live store page; US price $5.99; Windows (GOG product and price API, checked 2026-10-26)
-[^ref-55]: [GOG – Torin's Passage](https://www.gog.com/en/game/torins_passage) — live store page; US price $5.99; Windows (GOG product and price API, checked 2026-10-26)
-[^ref-56]: [GOG – Rise of the Dragon](https://www.gog.com/en/game/rise_of_the_dragon) — live store page; US price $5.99; Windows (GOG store page, checked 2026-11-11)
-[^ref-57]: [GOG – Heart of China](https://www.gog.com/en/game/heart_of_china) — live store page; US price $5.99; Windows (GOG store page, checked 2026-11-11)
-[^ref-58]: [GOG – The Adventures of Willy Beamish](https://www.gog.com/en/game/the_adventures_of_willy_beamish) — live store page; US price $5.99; Windows (GOG store page, checked 2026-11-11)
-[^ref-59]: [GOG – Freddy Pharkas: Frontier Pharmacist](https://www.gog.com/en/game/freddy_pharkas_frontier_pharmacist) — live store page; US price $5.99; Windows (GOG store page, checked 2026-11-11)
-[^ref-60]: [GOG – Codename: ICEMAN](https://www.gog.com/en/game/codename_iceman) — live store page; US price $5.99; Windows (GOG store page, checked 2026-11-11)
+[^ref-49]: [GOG – The Colonel's Bequest](https://www.gog.com/en/game/the_colonels_bequest) — US price $5.99; Windows
+[^ref-50]: [GOG – The Dagger of Amon Ra](https://www.gog.com/en/game/the_dagger_of_amon_ra) — US price $5.99; Windows
+[^ref-51]: [GOG – Conquests of Camelot: The Search for the Grail](https://www.gog.com/en/game/conquests_of_camelot) — US price $5.99; Windows
+[^ref-52]: [GOG – Conquests of the Longbow: The Legend of Robin Hood](https://www.gog.com/en/game/conquests_of_the_longbow) — US price $5.99; Windows
+[^ref-53]: [GOG – Shivers](https://www.gog.com/en/game/shivers) — US price $5.99; Windows
+[^ref-54]: [GOG – Shivers II: Harvest of Souls](https://www.gog.com/en/game/shivers_ii_harvest_of_souls) — US price $5.99; Windows
+[^ref-55]: [GOG – Torin's Passage](https://www.gog.com/en/game/torins_passage) — US price $5.99; Windows
+[^ref-56]: [GOG – Rise of the Dragon](https://www.gog.com/en/game/rise_of_the_dragon) — US price $5.99; Windows
+[^ref-57]: [GOG – Heart of China](https://www.gog.com/en/game/heart_of_china) — US price $5.99; Windows
+[^ref-58]: [GOG – The Adventures of Willy Beamish](https://www.gog.com/en/game/the_adventures_of_willy_beamish) — US price $5.99; Windows
+[^ref-59]: [GOG – Freddy Pharkas: Frontier Pharmacist](https://www.gog.com/en/game/freddy_pharkas_frontier_pharmacist) — US price $5.99; Windows
+[^ref-60]: [GOG – Codename: ICEMAN](https://www.gog.com/en/game/codename_iceman) — US price $5.99; Windows
 [^ref-61]: [TrueAchievements – Retro Classics December 2025](https://www.trueachievements.com/news/xbox-game-pass-retro-classics-december-2025) — "Codename: Iceman — Amiga (1990)"; "Police Quest II: The Vengeance — Amiga"
 [^ref-62]: [TrueAchievements – Retro Classics January 2026](https://www.trueachievements.com/news/xbox-game-pass-retro-classics-january-2026) — "Rise of the Dragon — Amiga (1990)"; Dynamix's "The Adventures of Willy Beamish and Heart of China" named as other Retro Classics; the September 2025 article (ref-33) lists Space Quest: The Sarien Encounter and Space Quest III and notes Space Quest II was already available
 [^ref-63]: [Multiplayer.it – Retro Classics adds 7 games](https://multiplayer.it/notizie/la-libreria-di-retro-classics-per-game-pass-si-arricchisce-di-7-giochi.html) — lists "Caesar (1992) - Amiga", "Conquests of Camelot: The Search for the Grail (1990) - Amiga" and "Gabriel Knight: Sins of the Fathers (1993) - MS DOS"
