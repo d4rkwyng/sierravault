@@ -291,7 +291,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1992 - The Island of Dr. Brain|The Island of Dr. Brain]] — Last Updated: 2026-11-12
 - **1995** — [[1995 - The Lost Mind of Dr. Brain|The Lost Mind of Dr. Brain]] — Last Updated: 2026-11-12
 - **1996** — [[1996 - The Time Warp of Dr. Brain|The Time Warp of Dr. Brain]] — Last Updated: 2026-11-12
-- **1998** — [[1998 - Dr. Brain Thinking Games - IQ Adventure|Dr. Brain Thinking Games: IQ Adventure]] — Last Updated: 2026-11-14
+- **1998** — [[1998 - Dr. Brain Thinking Games - IQ Adventure|Dr. Brain Thinking Games: IQ Adventure]] — Last Updated: 2026-12-15
 - **1998** — [[1998 - Dr. Brain Thinking Games - Puzzle Madness|Dr. Brain Thinking Games: Puzzle Madness]] — Last Updated: 2026-11-12
 - **1999** — [[1999 - Dr. Brain - Action Reaction|Dr. Brain Action Reaction]] — Last Updated: 2026-11-19
 - **2011** — [[2011 - JumpStart Advanced 3rd-5th Grade - Adventures of Dr. Brain|JumpStart Advanced 3rd-5th Grade: Adventures of Dr. Brain]] — Last Updated: 2026-11-15
