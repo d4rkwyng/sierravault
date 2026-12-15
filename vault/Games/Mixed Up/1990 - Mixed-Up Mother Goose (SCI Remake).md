@@ -10,13 +10,13 @@ series: Mixed-Up
 engine: SCI0
 protagonist: Player-chosen child character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-14'
+last_updated: '2026-12-15'
 description: Mixed-Up Mother Goose (SCI Remake) is Sierra On-Line's SCI0 EGA floppy remake of Roberta Williams' 1987 AGI children's adventure, with improved graphics and sound card support but the same gameplay.
 tags: [1990s, adventure, educational, mixed-up, roberta-williams, sci, sierra]
 ---
 # Mixed-Up Mother Goose
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 ## Overview
 
@@ -83,7 +83,7 @@ The manual's own credits use the short forms Jerry Moore and Carlos Escobar, lis
 
 ### Atari ST upgrade
 
-*Sierra News Magazine* (Spring 1991) announced two titles from the "Classic's Reillustrated" collection for the Atari ST: King's Quest I and Mixed-Up Mother Goose. ST owners could upgrade by sending "$15 for Mixed-Up Mother Goose" with disk #1 or the front cover of the documentation[^ref-22]. The SCI manual includes Atari ST and Macintosh install steps as well as MS-DOS and Amiga[^ref-26], and the *Compute!* June 1991 spec box lists Amiga, Atari ST and Macintosh versions at $29.95 against $39.95 for DOS[^ref-25]. Those ST and Macintosh listings may be earlier versions rather than this SCI remake, since the DOS SCI release was the $39.95 one, so an ST or Macintosh release of this version is unconfirmed here. Wikipedia adds that "a retail boxed version was not sold in stores"[^ref-7]; no period source confirms that.
+*Sierra News Magazine* (Spring 1991) announced two titles from the "Classic's Reillustrated" collection for the Atari ST: King's Quest I and Mixed-Up Mother Goose. ST owners could upgrade by sending "$15 for Mixed-Up Mother Goose" with disk #1 or the front cover of the documentation[^ref-22]. The SCI manual includes Atari ST and Macintosh install steps as well as MS-DOS and Amiga[^ref-26], and the *Compute!* June 1991 spec box lists Amiga, Atari ST and Macintosh versions at $29.95 against $39.95 for DOS[^ref-25]. Those ST and Macintosh listings may be earlier versions rather than this SCI remake, since the DOS SCI release was the $39.95 one, so they may not reflect an ST or Macintosh release of this version. Wikipedia adds that "a retail boxed version was not sold in stores"[^ref-7].
 
 ### Platforms
 
@@ -101,7 +101,7 @@ This version was followed by the 1991 VGA/CD remake and by *Mixed-Up Mother Goos
 
 **Purchase / Digital Stores**
 
-Mixed-Up Mother Goose is not currently sold on GOG or Steam. GOG's old community wishlist entry for the game is still online. One comment reads "A true hidden gem, and a great game for kids!"[^ref-9]
+Mixed-Up Mother Goose is not currently sold on GOG or Steam. GOG has a community wishlist entry for the game; one comment reads "A true hidden gem, and a great game for kids!"[^ref-9]
 
 **Manuals & Extras**
 
@@ -116,9 +116,9 @@ Mixed-Up Mother Goose is not currently sold on GOG or Steam. GOG's old community
 
 ## References
 
-[^ref-3]: [Adventure Gamers - Roberta Williams' Mixed-Up Mother Goose (SCI remake)](https://web.archive.org/web/20211201155930/https://adventuregamers.com/games/view/36614) - Wayback Machine copy (2021-12-01) of the database entry for the SCI remake
+[^ref-3]: [Adventure Gamers - Roberta Williams' Mixed-Up Mother Goose (SCI remake)](https://web.archive.org/web/20211201155930/https://adventuregamers.com/games/view/36614) - Database entry for the SCI remake
 [^ref-7]: [Wikipedia - Mixed-Up Mother Goose](https://en.wikipedia.org/wiki/Mixed-Up_Mother_Goose) - Gameplay, the three remakes (SCI0 "Enhanced" 1990, VGA/CD 1991, Deluxe 1995), and the Atari ST upgrade
-[^ref-9]: [GOG Community Wishlist - Mixed-Up Mother Goose](https://www.gog.com/wishlist/games/mixedup_mother_goose) - Archived community wishlist entry with user comments
+[^ref-9]: [GOG Community Wishlist - Mixed-Up Mother Goose](https://www.gog.com/wishlist/games/mixedup_mother_goose) - Community wishlist entry with user comments
 [^ref-17]: [MobyGames - Mixed-Up Mother Goose (1991 VGA remake, #1085)](https://www.mobygames.com/game/1085/mixed-up-mother-goose/) - The separate VGA version: "VGA graphics, complete digitized speech"
 [^ref-19]: [MobyGames - Mixed-Up Mother Goose (SCI remake, #22295)](https://www.mobygames.com/game/22295/mixed-up-mother-goose/) - Description, platforms, DOS credits, and player ratings for this version
 [^ref-20]: [Sierra News Magazine, Summer 1990 (Vol. 3 No. 2) - "New Versions of Sierra Classics"](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990) - p.51: "rewritten for SCI", sound cards, 512K, CGA in black and white, $39.95, $15 upgrade
@@ -133,5 +133,5 @@ Mixed-Up Mother Goose is not currently sold on GOG or Steam. GOG's old community
 [^ref-29]: [ScummVM - engines/sci/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) - SCI0 "mothergoose" entries for English Amiga and DOS Floppy EGA; VGA version listed separately as "mothergoose256"
 [^ref-30]: [Mixed-Up Mother Goose (CD) manual, MOCAGH scan](https://archive.org/details/vgmuseum_sierra_mothergoose-alt-manual) - CD version: "18 missing characters and objects"
 [^ref-31]: [Computer Gaming World #73 (July 1990) - show report](https://archive.org/details/Computer_Gaming_World_Issue_73) - Mixed-Up Mother Goose CD-ROM with painted backgrounds and English and Japanese voicetracks
-[^ref-32]: [QuestBusters v7n09 (September 1990)](https://archive.org/details/questbusters-v7n09) - Sierra preview report: SCI conversion of Mixed-up Mother Goose for MS-DOS and Amiga; "Mixed-up Mother Goose (SCI)" projected "between October and Christmas" (projection, not a release record)
-[^ref-33]: [MegaZone Magazine Issue 08 (Australia, 1990)](https://archive.org/details/megazoneau08) - Sierra feature announcing the SCI and VGA versions of Mixed-Up Mother Goose; an announcement, not a release record; the issue date comes from archive.org metadata only
+[^ref-32]: [QuestBusters v7n09 (September 1990)](https://archive.org/details/questbusters-v7n09) - Sierra preview report: SCI conversion of Mixed-up Mother Goose for MS-DOS and Amiga; "Mixed-up Mother Goose (SCI)" projected "between October and Christmas"
+[^ref-33]: [MegaZone Magazine Issue 08 (Australia, 1990)](https://archive.org/details/megazoneau08) - Sierra feature announcing the SCI and VGA versions of Mixed-Up Mother Goose
