@@ -199,7 +199,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1981** — [[1981 - Crossfire|Crossfire]] — Last Updated: 2026-11-12
 - **1981** — [[1981 - Frogger|Frogger]] — Last Updated: 2026-11-12
-- **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-11-14
+- **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-15
 - **1981** — [[1981 - Pegasus II|Pegasus II]] — Last Updated: 2026-11-20
 - **1981** — [[1981 - Sabotage|Sabotage]] — Last Updated: 2026-11-12
 - **1981** — [[1981 - Threshold|Threshold]] — Last Updated: 2026-11-12

@@ -10,7 +10,7 @@ series: Standalone
 engine: Custom
 protagonist: Gobbler (Pac-Man-like character)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-14'
+last_updated: '2026-12-15'
 description: Gobbler is a Pac-Man clone programmed by Olaf Lubeck and published by
   On-Line Systems for the Apple II in 1981, reportedly withdrawn after five months amid Atari's
   copyright fight with the company.
@@ -18,7 +18,7 @@ tags: [1980s, sierra, standalone]
 ---
 # Gobbler
 
-<small style="color: gray">Last updated: November 14, 2026</small>
+<small style="color: gray">Last updated: December 15, 2026</small>
 
 ## Overview
 
@@ -71,7 +71,7 @@ The power pellet mechanic lets players briefly reverse the predator-prey dynamic
 
 ### Contemporary Reviews
 
-Gobbler was on sale for only five months before Ken Williams withdrew it during the dispute with Atari.[^ref-3] No contemporary magazine reviews have been located. The game clearly found an audience, as shown by its reported sales of around 800 copies a month.[^ref-3] *Softline*'s January 1982 high-score table lists Gobbler (On-Line Systems) among the Apple games readers were posting scores for, with a top listed score of 182,203.[^ref-20]
+Gobbler was on sale for only five months before Ken Williams withdrew it during the dispute with Atari.[^ref-3] *Softalk* reviewed it in August 1981, noting that Lubecke (as the magazine spelled his name) had "changed the maze and the movements of the puck and the ghosts to take maximum advantage of the Apple's characteristics," giving "a faster moving game where the puck is more responsive to the keyboard commands." The reviewer found the ghosts "almost benignly neglectful" next to Pac-Man's, but called Gobbler "a thoroughly enjoyable game" and listed it at $24.95 for a 48K Apple on disk.[^ref-26] The game clearly found an audience, as shown by its reported sales of around 800 copies a month.[^ref-3] *Softline*'s January 1982 high-score table lists Gobbler (On-Line Systems) among the Apple games readers were posting scores for, with a top listed score of 182,203.[^ref-20]
 
 According to Retro365, Gobbler's success, and its being "superior to most other Pac-Man clones at the time," is what drew Atari's attention.[^ref-3]
 
@@ -135,7 +135,7 @@ No specific technical bugs or compatibility issues have been documented for Gobb
 
 ### Sales and Commercial Impact
 
-During its five months on sale, Gobbler sold around 800 copies a month, according to Retro365;[^ref-3] another Retro365 post gives "just shy of a thousand copies a month."[^ref-4] No older source for either figure has been located. That success, Retro365 argues, is what drew Atari's attention.[^ref-3]
+During its five months on sale, Gobbler sold around 800 copies a month, according to Retro365;[^ref-3] another Retro365 post gives "just shy of a thousand copies a month."[^ref-4] *Softalk*'s August 1981 bestseller column named Gobbler among the new programs in its Top Thirty.[^ref-26] That success, Retro365 argues, is what drew Atari's attention.[^ref-3]
 
 The legal fight around the game is better remembered than the game itself. Atari, which had paid for the home rights to Pac-Man, sent cautionary letters to publishers including On-Line Systems, then, per Retro365, obtained a temporary restraining order covering both Gobbler and *Jawbreaker*.[^ref-3][^ref-25] On-Line Systems filed an antitrust suit, and Atari countersued, with Midway joining in.[^ref-3] According to Retro365, the Atari and Midway infringement claims "were tossed out of court, appealed, and then dismissed again," and the parties settled out of court. The protection that resulted covered "the Pac-Man name and its characters but not its gameplay and mechanics."[^ref-3] Filfre's account centres the courtroom fight on *Jawbreaker*: the judge applied the "ten-foot rule" and refused Atari's motion for a preliminary injunction against it.[^ref-16] *Computer Gaming World* reported in early 1982 (issue 2.1), citing On-Line Systems, that "Atari has lost a preliminary injunction against the distribution of JAWBREAKER."[^ref-19] *Softline* (January 1982) says the Fresno issues were Gobbler and Jawbreaker, and that, as in a separate Chicago case over Magnavox's K.C. Munchkin, the federal judge found no reason to grant Atari's request for an injunction; the refusal it describes is for the sale of Jawbreaker, and it does not mention a restraining order, which rests on Retro365 alone.[^ref-20] Warped Factor words it more broadly, saying Atari "unsuccessfully sought an injunction against the sale of Jawbreaker and Gobbler," and Wikipedia's Jawbreaker article makes a similar claim.[^ref-11][^ref-23]
 
@@ -217,3 +217,4 @@ Ken Williams himself was ambivalent. After the judge refused Atari's injunction 
 [^ref-23]: [Wikipedia – Jawbreaker (video game)](https://en.wikipedia.org/wiki/Jawbreaker_(video_game)) – Apple II port by Olaf Lubeck; Atari unsuccessfully sought an injunction against Jawbreaker and Gobbler
 [^ref-24]: [Wikipedia – Cannonball Blitz](https://en.wikipedia.org/wiki/Cannonball_Blitz) – programmed by Olaf Lubeck for the Apple II, published by On-Line Systems in 1982, a Donkey Kong spin
 [^ref-25]: [Retro365 Blog – Jawbreaker, John Harris, welcome to On-Line Systems](https://retro365.blog/2021/06/17/bits-from-my-personal-collection-jawbreaker-john-harris-welcome-to-on-line-systems/) – Lubeck ported Jawbreaker to the Apple II "just months" after writing Gobbler, which "soon would be pulled from the market"; fall 1981 Fresno TRO covering Gobbler and Jawbreaker (same author as refs 3 and 4)
+[^ref-26]: [Softalk, August 1981 (Internet Archive)](https://archive.org/details/softalkv1n12aug1981) – review of Gobbler by Olaf Lubecke [sic], On-Line Systems, 48K, disk, $24.95; Bestsellers column lists Gobbler among new programs in the Top Thirty
