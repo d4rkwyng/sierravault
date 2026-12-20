@@ -9,7 +9,7 @@ platforms: [Windows]
 series: 3-D Ultra
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-15'
+last_updated: '2026-12-20'
 description: 3-D Ultra Radio Control Racers is a 1999 top-down radio-controlled car
   racing game in Sierra's 3-D Ultra series, developed by Dynamix, Inc. and published
   by Sierra On-Line for Windows.
@@ -18,7 +18,7 @@ last_modified: 2026-11-12T12:00:00-06:00
 ---
 # 3-D Ultra Radio Control Racers
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -69,9 +69,10 @@ The R/C Battle mode, with its R/C Soccer and Battle Ball minigames, is not part 
 |-------------|-------|-------|
 | IGN | 6.2/10 | "Standard budget fare"[^ref-4] |
 | GameSpot | 7.1/10 | "Good" - Deluxe Traxxas Edition[^ref-8] |
-| Critics Aggregate | 61% | MobyGames aggregate score[^ref-1] |
+| GameOver | 68% | Reviewed by "jube"[^ref-26] |
+| Critics Aggregate | 61% | MobyGames aggregate of 10 ratings, from 25% (PC Gamer) to 86% (Gamezilla)[^ref-27] |
 
-IGN's review was particularly critical, noting "The game reeks of simplicity, which is a shame, because with some added depth this could have been a plug-and-play game for all types of gamers"[^ref-4]. However, GameSpot's later review of the Deluxe Traxxas Edition was more positive, stating "While the graphics and sound could have been better, the fast-paced gameplay and circuit options make the game interesting and enjoyable"[^ref-8].
+IGN's review was particularly critical, noting "The game reeks of simplicity, which is a shame, because with some added depth this could have been a plug-and-play game for all types of gamers"[^ref-4]. GameOver's reviewer gave it 68%, finding that "in regards to creative track design and car model customization, RC Racers does well", but that "there is little reason to spend any more than a couple of hours with this game", with only "two extremely similar difficulty settings"[^ref-26]. GameSpot's later review of the Deluxe Traxxas Edition was more positive, stating "While the graphics and sound could have been better, the fast-paced gameplay and circuit options make the game interesting and enjoyable"[^ref-8].
 
 ### Modern Assessment
 
@@ -167,3 +168,5 @@ The game retains fans. One MyAbandonware user credited the game as "the reason w
 [^ref-22]: [Metacritic – 3D Ultra RC Racers Details](https://www.metacritic.com/game/3d-ultra-rc-racers/details/) – Official description: tagline, six paint and decal schemes per car, eight tracks, Quick Race and Circuit Racing; publisher Sierra On-Line, PC
 [^ref-23]: [Sierra Help Wiki – 3-D Ultra Radio Control Racers](https://wiki.sierrahelp.com/index.php/3-D_Ultra_Radio_Control_Racers) – Developer Dynamix, publisher Sierra, designer Richard Tunnell (its 1999-07-21 release date conflicts with other sources and is not used)
 [^ref-24]: [Black Falcon Games – Game Opinion Summaries: PC Racing Games](https://blackfalcongames.net/?p=59) – Modern blog opinion on the original game
+[^ref-26]: [GameOver – 3D Ultra RC Racers review (Wayback, August 2018)](https://web.archive.org/web/20180826024953/http://www.game-over.net/review/sept99/3dracers/) – Review by "jube", 68%: track design, car customization, eight tracks open from the start, two difficulty settings
+[^ref-27]: [MobyGames – 3-D Ultra Radio Control Racers reviews](https://www.mobygames.com/game/3044/3-d-ultra-radio-control-racers/reviews/) – 61% critic average from 10 ratings; individual scores
