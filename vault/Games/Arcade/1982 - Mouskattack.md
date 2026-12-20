@@ -10,7 +10,7 @@ series: Standalone
 engine: Machine Language
 protagonist: Larry Bain
 sierra_lineage: Core Sierra
-last_updated: '2026-11-15'
+last_updated: '2026-12-20'
 description: Mouskattack is an action arcade game developed and published by On-Line
   Systems (later Sierra On-Line) in 1982. The game is a Pac-Man variant that casts
   players as Larry Bain, a plumber laying pipe through the rat-infested tunnels of
@@ -19,7 +19,7 @@ tags: [1980s, sierra, standalone]
 ---
 # Mouskattack
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -79,7 +79,7 @@ Mouskattack drew several contemporary reviews:
 Modern gaming databases carry a handful of user ratings for Mouskattack.[^ref-1][^ref-2][^ref-4]
 
 **Aggregate Scores:**
-- **MobyGames:** 7 ratings recorded; no average score could be confirmed[^ref-2]
+- **MobyGames:** 3.3 out of 5 from 7 player ratings[^ref-2]
 - **MyAbandonware:** 4.67 out of 5 (3 votes)[^ref-4]
 - **LaunchBox Games Database:** 3.50/5 (Apple II, 2 votes), 3.17/5 (Atari 800, 3 votes)[^ref-1]
 
@@ -209,7 +209,7 @@ Today the game is best understood as a Pac-Man variant with some twists of its o
 ## References
 
 [^ref-1]: [LaunchBox Games Database – On-Line Systems Publishers](https://gamesdb.launchbox-app.com/publishers/games/1735-on-line-systems) – Apple II and Atari 800 database entries, community ratings (3.50 Apple II, 3.17 Atari 800)
-[^ref-2]: [MobyGames – Mouskattack](https://www.mobygames.com/game/45477/mouskattack/) – MobyGames ID 45477; Atari 8-bit release 1982-01, Apple II 1982-06; developer/publisher info, platforms, technical specs, 7 user votes (no average score confirmed), Dick Taylor IBM credit
+[^ref-2]: [MobyGames – Mouskattack](https://www.mobygames.com/game/45477/mouskattack/) – MobyGames ID 45477; Atari 8-bit release 1982-01, Apple II 1982-06; developer/publisher info, platforms, technical specs, 3.3/5 from 7 player ratings, Dick Taylor IBM credit
 [^ref-3]: [GameSpot – Mouskattack](https://www.gamespot.com/games/mouskattack/) – game database entry; "First released: Jan 31, 1982"; Apple II, Atari 800, PC
 [^ref-4]: [MyAbandonware – Mouskattack](https://www.myabandonware.com/game/mouskattack-7mk) – file sizes, user ratings (4.67/5, 3 votes), platform information, top-down perspective
 [^ref-5]: [Sierra Chest – Mouskattack](https://sierrachest.com/index.php?a=games&id=453&fld=general) – ad text, John Harris/Ken Williams/Al Nystrom credits, Larry Bain and roommate trivia from John Williams, Jawbreaker/Gobbler code heritage claim, commercial performance
