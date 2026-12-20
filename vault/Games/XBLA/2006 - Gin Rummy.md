@@ -2,7 +2,7 @@
 title: "Gin Rummy"
 release_year: 2008
 developer: "Sierra Online Shanghai"
-designer: null
+designer: "Lu Renji"
 publisher: "Sierra Online"
 genre: "Card Game"
 platforms: ["Xbox 360"]
@@ -10,14 +10,14 @@ series: "Standalone"
 engine: "Unknown"
 protagonist: null
 sierra_lineage: Sierra Published
-last_updated: '2026-11-15'
+last_updated: '2026-12-20'
 description: "Gin Rummy is a 2008 Xbox Live Arcade card game developed by Sierra Online Shanghai and published by Sierra Online, with six rule variants and four-player online matches."
 tags: [2000s, card-game, xbla, xbox-360, sierra-online]
 ---
 
 # Gin Rummy
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ The game packs six rule variants (Classic, Speed, Oklahoma, Hollywood and Three-
 > [!info]- Game Info
 > **Developer:** Sierra Online Shanghai[^ref-1]
 > **Publisher:** Sierra Online (Vivendi Games)[^ref-21][^ref-1]
-> **Designer:** N/A
+> **Designer:** Lu Renji (lead designer)[^ref-27]
 > **Engine:** Unknown
 > **Platforms:** Xbox 360 (XBLA); backward compatible on Xbox One[^ref-1][^ref-23]
 > **Release Year:** 2008 (September 3)[^ref-21][^ref-11]
@@ -81,15 +81,16 @@ A paid Theme Deck add-on was released in 2008. VG-Reloaded reported that new dec
 ### Contemporary Reviews
 
 - **Eurogamer** (Dan Whitehead, 7/10) called it "a solid adaptation of a fun card game" and wrote that "at 400 Microsoft Points it's priced just right". He found the presentation drab and the solo play "rather repetitive", and said the rules were not particularly well explained for newcomers, but concluded it was "a more than adequate timewaster".[^ref-22]
-- **IGN** (Hilary Goldstein, 6.3/10) praised the four extra variants and stable online play, but wanted career objectives and unlockables: "Still, Gin Rummy can get addictive. There's just not a whole heck of a lot here."[^ref-8]
+- **IGN** (Hilary Goldstein, 6.3/10) wrote that the four extra modes "don't radically change the game (it's still gin), but add some variety" and that online play worked fine, but wanted career objectives and unlockables: "Still, Gin Rummy can get addictive. There's just not a whole heck of a lot here."[^ref-8]
 - **VG-Reloaded** (Adam W, September 24, 2008) called it "nothing more than an arcade version of the classic card game, which isn't a bad thing for 400 Microsoft Points," but said its presentation and overall design held it back.[^ref-3]
 - **WorthPlaying** (Glenn Juskiewicz, 6/10, October 3, 2008) wrote that "for those of us out there who still love our board, card and puzzle games, Gin Rummy is actually one of the better offerings."[^ref-26]
+- **Official Xbox Magazine** (60/100, September 2008) called it "a relaxing experience, and worth chilling out to", as quoted by Metacritic.[^ref-9]
+- **X-ONE Magazine UK** (30/100, issue 34) dismissed it as "another low-grade offering", as quoted by Metacritic.[^ref-9]
 
 ### Aggregate Scores
 
 - **Metacritic:** 63/100, "Mixed or Average", based on 10 critic reviews[^ref-9]
-- **MobyGames:** Critics score 63% (8 reviews)[^ref-23]
-- **Eurogamer and IGN:** 7/10 and 6.3/10, an average of about 6.7[^ref-22][^ref-8]
+- **MobyGames:** Critics score 63% (8 reviews), ranging from 72% (TeamXbox) to 43% (GamePro)[^ref-28]
 
 ## Development
 
@@ -107,11 +108,15 @@ Shacknews reported on March 21, 2008 that an Xbox Live Arcade version of Gin Rum
 
 ### Credits
 
-MobyGames credits the Xbox 360 release as follows:[^ref-23]
+MobyGames credits the Xbox 360 release as follows:[^ref-23][^ref-27]
 - **Developer:** Sierra Online - Shanghai
 - **Publisher:** Sierra Online
-- **Localization:** SDI Media Group, Inc.
-- **Music and sound:** Aim Sound Studio
+- **Producer and lead designer:** Lu Renji
+- **Lead engineer:** Chen Fangxing
+- **Lead artist:** Wang Qi
+- **Senior producer (Sierra Online):** Charles Cuevas
+- **Localization:** SDI Media Group
+- **Music and sound:** Shanghai AimSound Studio
 
 ### Technical Specifications
 
@@ -178,7 +183,9 @@ Sierra Online published Gin Rummy during its Xbox Live Arcade run under Vivendi 
 [^ref-20]: [Sierra Entertainment - Wikipedia](https://en.wikipedia.org/wiki/Sierra_Entertainment) - Corporate history: Sierra Online founded late 2005, Secret Lair Studios / Studio Ch'in (Seattle and Shanghai) integrated into Sierra
 [^ref-21]: [Xbox LIVE Arcade Continues to Bring the Heat with New Titles Launching this Week - Gamerscore Blog (Wayback, September 5, 2008)](https://web.archive.org/web/20080905085730/http://gamerscoreblog.com/press/archive/2008/09/02/rmynjaprtdgercd.aspx) - Microsoft press post, September 2, 2008: six modes, 4-player matches, Live Vision, "Developed and published by Sierra Online", 400 points, rated E
 [^ref-22]: [Xbox Live Arcade Roundup (page 2) - Eurogamer](https://www.eurogamer.net/xbox-live-arcade-roundup-2?page=2) - Review by Dan Whitehead, September 2008, 7/10: rules, tutorial, custom rule sets, camera support
-[^ref-23]: [Gin Rummy (2008) - MobyGames](https://www.mobygames.com/game/47669/gin-rummy/) - Released September 3, 2008; publishers Sierra Online and Activision; 2017 Xbox One release; 1 offline and 4 online players; critics 63%; Theme Deck add-on; Xbox 360 credits (localization SDI Media Group, Inc.; music and sound Aim Sound Studio) and Xbox One release April 20, 2017 (Activision Publishing, Inc.)
+[^ref-23]: [Gin Rummy (2008) - MobyGames](https://www.mobygames.com/game/47669/gin-rummy/) - Released September 3, 2008; publishers Sierra Online and Activision; 2017 Xbox One release; 1 offline and 4 online players; critics 63%; Theme Deck add-on; Xbox One release April 20, 2017 (Activision Publishing, Inc.)
 [^ref-24]: [Gin Rummy Announced - Screens - WorthPlaying](https://worthplaying.com/article/2008/4/29/news/50859-gin-rummy-announced-screens/) - April 29, 2008 announcement with feature list: six modes, auto-scoring, themes, multiplayer, Live Vision
 [^ref-25]: [Report: Ticket to Ride, Gin Rummy Coming to XBLA - Shacknews](https://www.shacknews.com/article/51882/report-ticket-to-ride-gin) - Aaron Linde, March 21, 2008: Gin Rummy found in ratings-board listings
 [^ref-26]: [Xbox Live Arcade Review - 'Gin Rummy' - WorthPlaying](https://worthplaying.com/article/2008/10/3/reviews/55417-xbox-live-arcade-review-gin-rummy/) - October 3, 2008 review; source of the quote
+[^ref-27]: [Gin Rummy credits (Xbox 360) - MobyGames](https://www.mobygames.com/game/47669/gin-rummy/credits/xbox360/) - In-game credits: Sierra Online Shanghai Studio team, Sierra Online production, localization, music and sound
+[^ref-28]: [Gin Rummy reviews - MobyGames](https://www.mobygames.com/game/47669/gin-rummy/reviews/) - 63% critic average from 8 ratings; individual scores
