@@ -11,7 +11,7 @@ series: "Aces"
 engine: "3-Space"
 protagonist: "Player-created pilot"
 sierra_lineage: "Sierra Label (Dynamix)"
-last_updated: '2026-11-15'
+last_updated: '2026-12-20'
 description: "WWII: 1946 is Dynamix's 1992 alternate-history expansion disk for Aces of the Pacific, adding seven prototype and early-jet aircraft and a campaign over a hypothetical 1945–46 invasion of Japan."
 tags: [1990s, simulation, flight-simulation, aces, dynamix, sierra, expansion, damon-slye]
 composer: null
@@ -19,7 +19,7 @@ composer: null
 
 # Aces of the Pacific: WWII: 1946
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -96,7 +96,7 @@ Fick found that the jets changed the style of combat. With top speeds nearly 100
 |-------------|------|---------|
 | *Computer Gaming World* #104 (Doug Fick) | March 1993 | Positive, but "not essential"[^ref-5][^ref-8] |
 | *Game Players PC Entertainment* (news and patch column) | May/June 1993 | Positive: "the first (and possibly only) expansion disk for this terrific game, and it adds a great deal to the original"[^ref-18] |
-| *PC Zone* #4 ("MB") | July 1993 | Positive: "If you enjoyed Aces, you'll enjoy this. Some of the aircraft are a real joy to fly." No score was legible in the scan.[^ref-19] |
+| *PC Zone* #4 ("MB") | July 1993 | Positive: "If you enjoyed Aces, you'll enjoy this. Some of the aircraft are a real joy to fly." A short entry in the magazine's "Data disks" feature (p. 77), with no score.[^ref-19] |
 
 *Game Players PC Entertainment* named the P-80, the Kikka, the "crazy Shinden (with a rear-mounted propeller)" and the Bearcat, and said the campaigns "revolve around the plans for Operations Olympic and Cornet [sic], including some hairy beach fighting and kamikaze escort missions".[^ref-18] *PC Zone*'s reviewer, signing as MB, said the disk "gives seven new planes for you to fly and a number of missions based on their capabilities and the alternative reality of the disk". He described the Bearcat as "probably the fastest piston-engined aircraft ever made", said the missions assume scientists refused to cooperate on the atomic bomb so that Truman had to implement a land invasion of Japan, and was unimpressed by the manual's tone, calling it "the usual insensitive parochialism of American software".[^ref-19]
 
@@ -159,7 +159,7 @@ The Dynamix team itself was proud of the alternate history. Lindstrom concluded 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available. As of November 2026 neither Aces of the Pacific nor this expansion is sold on GOG or Steam.
+- Not currently available. As of December 2026 neither Aces of the Pacific nor this expansion is sold on GOG or Steam.
 
 **Download / Preservation**
 - [Internet Archive – Aces of the Pacific: WWII: 1946 (IBM PC floppy image)](https://archive.org/details/001054-AcesOfThePacificWwii1946). Requires Aces of the Pacific.[^ref-13]
