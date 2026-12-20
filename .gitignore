@@ -30,9 +30,6 @@ __pycache__/
 !vault/Images/**/*.ico
 !vault/Images/*.webp
 
-# Claude Code local settings
-.claude/settings.local.json
-
 # IDE
 .idea/
 .vscode/
@@ -43,8 +40,6 @@ __pycache__/
 *.tmp
 *.temp
 *.log
-
-# Claude task outputs
 /tmp/
 
 .git-backup/

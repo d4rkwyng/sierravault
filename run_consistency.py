@@ -8,8 +8,8 @@ import sys
 import os
 from pathlib import Path
 
-# Set up the path. SIERRAVAULT_INTERNAL (see .claude/README.md) takes
-# priority; the default matches the internal tree's scripts/sv_paths.py.
+# Set up the path. SIERRAVAULT_INTERNAL takes priority; the default
+# matches the internal tree's scripts/sv_paths.py.
 REPO_ROOT = Path(__file__).resolve().parent
 vault_games = REPO_ROOT / "vault/Games"
 _internal_root = os.environ.get("SIERRAVAULT_INTERNAL")
@@ -54,5 +54,5 @@ if script_source.exists():
 
 else:
     print(f"ERROR: Script not found at {script_source}")
-    print("Set SIERRAVAULT_INTERNAL to the private repo's location (see .claude/README.md).")
+    print("Set SIERRAVAULT_INTERNAL to the private repo's location.")
     sys.exit(1)
