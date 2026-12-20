@@ -10,7 +10,7 @@ series: Dr. Brain / JumpStart
 engine: Unknown
 protagonist: Player (Secret Society member)
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-15'
+last_updated: '2026-12-20'
 description: '*JumpStart Advanced 3rd-5th Grade: Adventures of Dr. Brain* is an educational
   adventure game for grades 3-5 from Knowledge Adventure, sold on disc for the Mac
   in 2010 and carrying a 2011 copyright on its manual.'
@@ -18,7 +18,7 @@ tags: [2010s, dr-brain-jumpstart, educational, sierra]
 ---
 # JumpStart Advanced 3rd-5th Grade: Adventures of Dr. Brain
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -84,14 +84,14 @@ No contemporary critical reviews of *JumpStart Advanced 3rd-5th Grade: Adventure
 
 ### Modern Assessment
 
-Softonic's listing shows a rating of 4.6, apparently from a single vote, and its undated, unsigned review says the game's graphics and storyline captivate young minds, "fostering a love for learning through adventure"[^ref-1].
+Softonic's listing shows a rating of 4.6, apparently from a single vote, and its review, credited to the Softonic Editorial Team and dated 20 November 2025, says the game's graphics and storyline captivate young minds, "fostering a love for learning through adventure"[^ref-1].
 
 The broader Dr. Brain series, of which this game is part, has been cited as "one of the few examples of Edutainment Games which are actually good games in their own right"[^ref-7]. TV Tropes makes that assessment of the series as a whole, not of this title specifically.
 
 **Aggregate Scores:**
 - **Amazon India:** 5/5 (one customer rating)[^ref-5]
 - **Softonic:** 4.6[^ref-1]
-- **GOG Dreamlist:** 119 votes requesting the game's release (as of 6 November 2026)[^ref-3]
+- **GOG Dreamlist:** 121 votes requesting the game's release (as of 20 December 2026)[^ref-3]
 
 ## Development
 
@@ -109,7 +109,7 @@ Knowledge Adventure released four games based on the original series[^ref-2]: Dr
 
 ### Technical Achievements
 
-The official game manual lists Mac OS X 10.6 or higher and installation from the Mac App Store[^ref-19]; Softonic's listing gives macOS 10.15[^ref-1], which the manual does not support. The manual's legal notices include "Unity is a trademark of Unity Technologies"[^ref-19]. The game includes more than 140 games, missions, and adventures[^ref-5].
+The official game manual lists Mac OS X 10.6 or higher and installation from the Mac App Store[^ref-19]; Softonic's listing gives macOS 10.15[^ref-1], which the manual does not support. The manual's legal notices include "Unity is a trademark of Unity Technologies"[^ref-19]. The game includes more than 140 games, missions, and adventures[^ref-5][^ref-24].
 
 ### Technical Specifications
 
@@ -133,7 +133,7 @@ The official game manual lists Mac OS X 10.6 or higher and installation from the
 
 ### Technical Issues
 
-The Windows installer uploaded to the Internet Archive notes that "in order to play, you may need to run the game as administrator"[^ref-15]. The GOG.com community has expressed interest in having the game made available through their platform[^ref-3]. The game is currently listed as unavailable on Amazon India[^ref-5], and Softonic notes its download is no longer available[^ref-1].
+The Windows installer uploaded to the Internet Archive notes that "in order to play, you may need to run the game as administrator"[^ref-15]. The GOG.com community has expressed interest in having the game made available through their platform[^ref-3]. The game is currently listed as unavailable on Amazon India and Amazon.com[^ref-5][^ref-24], and Softonic notes its download is no longer available[^ref-1].
 
 ### Easter Eggs and Trivia
 
@@ -173,7 +173,7 @@ In October 2023 JumpStart Games and the Jordan Freeman Group re-released the ser
 ### Fan Projects
 
 The game maintains a presence in the GOG.com community dreamlist, where users have requested its availability on the digital distribution platform[^ref-3].
-- The game had 119 votes on the GOG Dreamlist as of 6 November 2026[^ref-3].
+- The game had 121 votes on the GOG Dreamlist as of 20 December 2026[^ref-3].
 - Softonic notes the download is "no longer available," possibly due to "the program being discontinued"[^ref-1].
 
 ### Related Publications
