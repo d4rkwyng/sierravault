@@ -10,14 +10,14 @@ series: "Standalone"
 engine: null
 protagonist: null
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-20'
 description: "Lost Cities is a 2008 Xbox Live Arcade adaptation of Reiner Knizia's card game, developed by Sierra Online Shanghai and published by Sierra Online. It was removed from the service in early 2009."
 tags: [2000s, card-game, xbla, sierra-online]
 ---
 
 # Lost Cities
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -78,7 +78,7 @@ Reviews were mixed. Metacritic's 2009 listing gives a Metascore of 66, based on 
 
 TeamXbox scored it 85. Its review said "Simple gameplay, great presentation and a finely tuned balance of luck and skill are the elements that made Lost Cities a hit with card- and board-game fans, and this version just makes all of that even better."[^ref-23][^ref-8] Official Xbox Magazine also gave it 85 and called it "Live Arcade's latest gem". GameSpot gave it 80, writing "Card games don't get any more addictive than Lost Cities."[^ref-8]
 
-Other critics were cooler. IGN's Ryan Geddes scored it 55 and concluded that it "makes for a pretty thin Xbox Live experience".[^ref-25][^ref-8] Eurogamer gave it 60, writing that the port "does little to justify the leap from deck to joypad".[^ref-8]
+Other critics were cooler. IGN's Ryan Geddes scored it 55 and concluded that it "makes for a pretty thin Xbox Live experience".[^ref-25][^ref-8] Eurogamer gave it 60. It called Lost Cities "a well-designed card game with more depth than most" but said this version "does little to justify the leap from deck to joypad".[^ref-8] The lowest scores came from Gamer.nl (50) and X360 Magazine UK (40), which wrote that "there are deeper tactical outings, more sociable games of skill, and many Live Arcade titles more enjoyable than this".[^ref-8]
 
 Lost Cities was nominated for Best Family Game in the official Xbox Live Arcade Community Awards for 2008.[^ref-27]
 
