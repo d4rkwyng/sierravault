@@ -10,7 +10,7 @@ series: 3D Ultra
 engine: 3D Ultra Engine
 protagonist: ''
 sierra_lineage: Core Sierra
-last_updated: '2026-11-15'
+last_updated: '2026-12-20'
 composer: [Christopher Stevens]
 description: 3-D Ultra Lionel TrainTown Deluxe is a stand-alone 2000 reissue of the 1999
   railroading puzzle game 3-D Ultra Lionel TrainTown, developed by Dynamix and published
@@ -20,7 +20,7 @@ last_modified: 2026-11-12T12:00:00-06:00
 ---
 # 3-D Ultra Lionel TrainTown Deluxe
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -66,7 +66,7 @@ Deluxe is divided into six job rosters[^ref-2]. Review Corner reports that "each
 
 ### Worlds
 
-The box describes "Ten wildly warped and wonderful worlds including the Big City and the Moon"[^ref-25]. Review Corner names three new ones (making ten)[^ref-27]. IGN's guide marks Kitchen, Basement and Big City as new in Deluxe, and notes that the original's Planet X becomes "Purple Moon in Deluxe"[^ref-11]. sb1254 lists the same Deluxe worlds: Big City, Purple Moon, Kitchen and Basement[^ref-14]. Returning settings include Oak Valley, Cactus Valley, the Backyard, North Pole and Living Room[^ref-11].
+The box describes "Ten wildly warped and wonderful worlds including the Big City and the Moon"[^ref-25]. Review Corner counts three new worlds, for ten in total[^ref-27]. IGN's guide marks Kitchen, Basement and Big City as new in Deluxe, and notes that the original's Planet X becomes "Purple Moon in Deluxe"[^ref-11]. sb1254 lists the same Deluxe worlds: Big City, Purple Moon, Kitchen and Basement[^ref-14]. Returning settings include Oak Valley, Cactus Valley, the Backyard, North Pole and Living Room[^ref-11].
 
 ### Layout Tinkerer
 
@@ -107,7 +107,8 @@ GameFAQs reviewer spiceworm (2024) gave it 6/10, writing "The easy controls and 
 Mex's Articles and Reviews (2025) scored it 7.5 out of 10 and praised the game's variety and voice acting. The reviewer disliked the mix of realistic towns with toy-train settings, saying "This mix breaks the immersion"[^ref-2].
 
 **User Ratings:**
-- **MyAbandonware:** 4.43/5 (47 votes, as of November 2026)[^ref-13]
+- **MobyGames:** Moby Score 7.1; critics average 80% from 5 ratings[^ref-28]
+- **MyAbandonware:** 4.4/5 (48 votes, as of December 2026)[^ref-13]
 
 ## Development
 
@@ -129,7 +130,7 @@ Much of the game's material comes from the 1999 original:
 ### Technical Specifications
 
 **System requirements (box):**[^ref-25]
-- Windows 95 or 98, Pentium 120, 32 MB RAM (64 MB recommended)
+- Windows 95 or 98 (Pentium 120) or Windows 2000 (Pentium 90), 32 MB RAM (64 MB recommended)
 - 70 MB free hard disk space, 4X CD-ROM, SVGA 256 colors
 
 MobyGames lists a minimum of Windows 95, Pentium, 32 MB RAM and DirectX 7.0[^ref-28]. Review Corner also lists Windows 95/98/2000 and DirectX 7.0, and gives a retail price of $29.95 US[^ref-27]. The box product ID is 20626-70999[^ref-25].
@@ -158,7 +159,7 @@ MyAbandonware's notes for running Deluxe on modern systems[^ref-13]:
 - If it still fails, close TrainDlx.exe in Task Manager but leave rundll32.exe running
 - Tested on Windows 7 64-bit and Windows 10; the display must support 800x600
 
-CrossOver rates the game "Runs Great" on macOS (version 24.0.3) and Linux (version 25.1.0)[^ref-16].
+CrossOver rates the game "Runs Great" on Linux (last tested with CrossOver 25.1.0); its rating breakdown also lists a macOS test with version 24.0.3[^ref-16].
 
 ### Easter Eggs and Trivia
 
@@ -225,7 +226,7 @@ The game is not sold on major digital stores. GOG's Dreamlist entry for the orig
 [^ref-19]: [TM Books and Video Fandom Wiki](https://tm-books-and-video.fandom.com/wiki/3D_Ultra_Lionel_Traintown) – the original game; Lionel video clips
 [^ref-20]: [Sound Effects Wiki](https://soundeffects.fandom.com/wiki/3D_Ultra_Lionel_TrainTown) – the original game; sound libraries, European title
 [^ref-21]: [O Gauge Forum](https://o-gaugeforum.com/thread/3523/years-ultra-lionel-traintown-deluxe) – Best Buy availability of Deluxe, 2000
-[^ref-23]: [IGDB – 3D Ultra Lionel Traintown Deluxe](https://www.igdb.com/games/3d-ultra-lionel-traintown-deluxe) – release date 9/30/2000, Dynamix, Windows, expanded game of the original
+[^ref-23]: [IGDB – 3D Ultra Lionel Traintown Deluxe](https://www.igdb.com/games/3d-ultra-lionel-traintown-deluxe) – release date shown as 9/29/2000 (timeline entry 2000-09-30), Dynamix, Windows, expanded game of the original
 [^ref-25]: [Eli's Software Encyclopedia – 3-D Ultra Lionel TrainTown Deluxe (PC, CD-ROM) Sierra 2000](https://elisoftware.org/wiki/3-D_Ultra_Lionel_TrainTown_Deluxe_(PC,_CD-ROM)_Sierra_-_2000_USA,_Canada_Release) – box text: 80+ jobs, 10 worlds, Phantom locomotive, Layout Tinkerer, 45+ locomotives and cars, system requirements, product ID
 [^ref-26]: [Wikipedia – 3rd Annual Interactive Achievement Awards](https://en.wikipedia.org/wiki/3rd_Annual_Interactive_Achievement_Awards) – ceremony May 11, 2000 in Los Angeles during E3 2000; original game won PC Family Entertainment Title of the Year
 [^ref-27]: [Review Corner – 3D Ultra Lionel Train Town Deluxe (archived)](https://web.archive.org/web/20060219081156/http://reviewcorner.com/software/3dultralioneldlx.html) – November 2000 review, 9.6/10; 80+ puzzles, 10 worlds, 14-job rosters, Layout Tinkerer, requirements, price
