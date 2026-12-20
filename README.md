@@ -47,7 +47,6 @@ SierraVault is a comprehensive Obsidian-based wiki documenting Sierra On-Line's 
 
 ```
 sierravault/
-├── .claude/                  # AI assistant task instructions
 ├── .github/                  # GitHub templates (issues, PRs)
 ├── templates/                # Page templates
 ├── vault/                    # Markdown source (published content)
@@ -88,7 +87,6 @@ sierravault/
 ├── sanitize-frontmatter.mjs  # Dedupe/quarantine bad YAML before build
 ├── wrangler.jsonc            # Cloudflare Workers config
 ├── package.json              # Quartz dependencies
-├── CLAUDE.md                 # AI assistant instructions
 ├── CONTRIBUTING.md           # Contribution guidelines
 ├── LICENSE                   # CC BY-NC license
 └── README.md                 # This file
