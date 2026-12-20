@@ -10,7 +10,7 @@ series: Crazy Nick's Software Picks
 engine: SCI1.1
 protagonist: Robin Hood
 sierra_lineage: Core Sierra
-last_updated: '2026-11-15'
+last_updated: '2026-12-20'
 description: 'Crazy Nick''s Software Picks: Robin Hood''s Games of Skill and Chance
   is a 1992 Sierra On-Line budget compilation for DOS that repackages three mini-games
   from Conquests of the Longbow: Archery, Nine Men''s Morris and Sticks.'
@@ -18,7 +18,7 @@ tags: [1990s, crazy-nick-s-software-picks, sci, sierra, strategy]
 ---
 # Crazy Nick's Software Picks: Robin Hood's Games of Skill and Chance
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -94,7 +94,7 @@ Later coverage is thin. In the 2011 Super Adventures in Gaming guest post, mecha
 
 **User ratings:**
 - **MyAbandonware:** 3.67/5 (3 votes)[^ref-4]
-- **MobyGames:** no Moby Score; collected by 5 players[^ref-1]
+- **MobyGames:** no Moby Score; collected by 6 players as of December 2026[^ref-1]
 
 ## Development
 
