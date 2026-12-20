@@ -10,7 +10,7 @@ series: The Incredible Machine
 engine: Custom 2D physics simulation engine
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-15'
+last_updated: '2026-12-20'
 description: The Incredible Machine 2 (1994) is a Rube Goldberg-style physics puzzle
   game from Jeff Tunnell Productions and Sierra On-Line, with 150-plus puzzles, player
   profiles, a puzzle-building workshop and head-to-head play.
@@ -18,7 +18,7 @@ tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Machine 2
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
@@ -57,7 +57,7 @@ Head-to-Head lets players "hold puzzle-solving contests with a pal"[^ref-11]. Un
 
 ### Puzzles and Mechanics
 
-PC Gamer summarised the basic premise: "Fans blow air, for example, while balloons float, balls bounce (most of the time), and conveyor belts, well, they convey"[^ref-19]. MobyGames' description lists parts "including cats, super balls, lava lamps, flashlights, can openers, monkeys on treadmills"[^ref-34]. Computer Gaming World counted "over a hundred pieces", among them lasers and phasers, balloons and blimps, nitroglycerine, remote-control bombs and antigrav pads[^ref-46]. According to the manual, "There are twelve programmable parts in the game", and a computer-icon handle lets the player "set the quantity, appearance, behavior, or state of the selected part"[^ref-11]. Sierra's Holiday 1994 InterAction gave the same count: "A dozen of the new parts are programmable"[^ref-50]. A separate Parts Bin is "devoted entirely to background goodies", scenery such as mountains, the sun, clouds and trees[^ref-50][^ref-49].
+PC Gamer summarised the basic premise: "Fans blow air, for example, while balloons float, balls bounce (most of the time), and conveyor belts, well, they convey"[^ref-19]. MobyGames' description lists parts "including cats, super balls, lava lamps, flashlights, can openers, monkeys on treadmills"[^ref-34]. Computer Gaming World counted "over a hundred pieces", among them lasers and phasers, balloons and blimps, nitroglycerine, remote-control bombs and antigrav pads[^ref-46]. Germany's Power Play pointed out that colours now matter too: a blue laser only works the switch on a blue socket[^ref-59]. According to the manual, "There are twelve programmable parts in the game", and a computer-icon handle lets the player "set the quantity, appearance, behavior, or state of the selected part"[^ref-11]. Sierra's Holiday 1994 InterAction gave the same count: "A dozen of the new parts are programmable"[^ref-50]. A separate Parts Bin is "devoted entirely to background goodies", scenery such as mountains, the sun, clouds and trees[^ref-50][^ref-49].
 
 Puzzles carry their own gravity and atmospheric pressure settings. In the manual's words, "The greater the gravity, the faster most things will fall. The greater the pressure, the slower most things will move through the atmosphere"[^ref-11]. These settings can only be adjusted in Professor Tim's Workshop[^ref-11]. The Workshop also improved the series' freeform mode: players can build fully playable puzzles by setting both the parts and the conditions under which the puzzle counts as "solved"[^ref-44]. They can also lock parts in place and add hints[^ref-11][^ref-9]. Computer Gaming World noted that the editor now lets the designer define when a puzzle counts as "solved", with "no more 'honor system'"[^ref-46]. Wikipedia calls this version "the biggest addition to the series" in gameplay terms[^ref-44].
 
@@ -69,7 +69,7 @@ Puzzles carry their own gravity and atmospheric pressure settings. In the manual
 |-------------|-------|-------|
 | PC Gamer US (January 1995) | 90% | Gary Meredith: "a game that's as rewarding as it is challenging"[^ref-19] |
 | PC Player (Germany, 1/95) | 82% | Michael Kim[^ref-55] |
-| Power Play (Germany, 2/95) | 85% | Peter Schwindt[^ref-55] |
+| Power Play (Germany, 2/95) | 85% | Peter Schwindt[^ref-59] |
 | Computer Game Review (February 1995) | Puzzle Game of the Year | Best of 1994, ahead of Oxyd magnum! and JigSoft[^ref-53] |
 | PC Joker (Germany, 3/95) | 73% | Manfred Duy[^ref-55] |
 | Computer Gaming World #129 (April 1995) | 4.5/5 | Jason Kapalka[^ref-46] |
@@ -79,7 +79,7 @@ In PC Gamer, Gary Meredith listed the game's highs as "Dozens of clever puzzles;
 
 In Computer Gaming World, Jason Kapalka called the changes "more evolutionary than revolutionary" and said "the single biggest change is in the graphics and animation"[^ref-46]. The magazine's verdict box listed the pros as "Great graphics, more parts, more puzzles, a better editor, clever and absorbing gameplay"; among the cons, "None, really, though it might not be to some folks' taste. The two player competitive mode could have been better. And where the heck are Sid and Al?"[^ref-46]. The magazine's March 1995 Read.Me column, in a short blurb headed "The Incredible Machine 2" (page 24, third column), praised its "outstanding soundtrack", and one editor suggested it be renamed "The Incredible Time Sucking Machine"[^ref-47].
 
-Computer Game Review's Puzzle Game of the Year write-up noted that this was "the third year in a row that a game from the Incredible Machine series has taken the top spot", and praised the fact that "the puzzle solutions were not unique"[^ref-53]. In Germany, PC Player gave it 82%, Power Play 85% and PC Joker 73%; Power Play and PC Joker both rated its graphics lower than its sound (40% and 52%)[^ref-55].
+Computer Game Review's Puzzle Game of the Year write-up noted that this was "the third year in a row that a game from the Incredible Machine series has taken the top spot", and praised the fact that "the puzzle solutions were not unique"[^ref-53]. In Germany, PC Player gave it 82%, Power Play 85% and PC Joker 73%; Power Play and PC Joker both rated its graphics lower than its sound (40% and 52%)[^ref-55][^ref-59].
 
 ### Modern Assessment
 
@@ -116,9 +116,9 @@ MobyGames treats The Incredible Machine Version 3.0 as the Windows/Mac hybrid ve
 
 ## Legacy
 
-**Series background.** The Incredible Machine 2 follows [[1992 - The Incredible Machine]] and its follow-up, The Even More Incredible Machine. PC Gamer's review said the original "brought budding Rube Goldbergs out of the woodwork in droves"[^ref-19]. When PushButton Labs acquired the series rights in 2009, Jeff Tunnell said, "TIM was a genre defining franchise"[^ref-32].
+**Series background.** The Incredible Machine 2 follows [[1992 - The Incredible Machine]] and its follow-up, [[1993 - The Even More Incredible Machine]][^ref-59]. PC Gamer's review said the original "brought budding Rube Goldbergs out of the woodwork in droves"[^ref-19]. When PushButton Labs acquired the series rights in 2009, Jeff Tunnell said, "TIM was a genre defining franchise"[^ref-32].
 
-Wikipedia notes that later re-releases of the series, including the 2009 compilation The Incredible Machine Mega Pack, used Version 3.0[^ref-44]. The Incredible Machine Mega Pack, which GOG sold from 2009[^ref-32], is no longer listed on GOG, and as of November 2026 the game has no Steam listing.
+Wikipedia notes that later re-releases of the series, including the 2009 compilation The Incredible Machine Mega Pack, used Version 3.0[^ref-44]. The Incredible Machine Mega Pack, which GOG sold from 2009[^ref-32], is no longer listed on GOG, and as of December 2026 the game has no Steam listing.
 
 ## Downloads
 
@@ -155,7 +155,8 @@ Wikipedia notes that later re-releases of the series, including the 2009 compila
 [^ref-52]: [InterAction Magazine, Fall 1995 (Sierra On-Line, Internet Archive)](https://archive.org/details/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US) – Catalogue entry: "over 100 custom parts", DOS disk and DOS/Win/Mac CD
 [^ref-53]: [Computer Game Review, February 1995 (Internet Archive)](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-february-1995) – Best of 1994: Puzzle Game of the Year, The Incredible Machine 2 by Dynamix
 [^ref-54]: [Computer Game Review, December 1994 (Internet Archive)](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-december-1994) – "The Incredible Machine 2 is due for release in the very near future"
-[^ref-55]: [Kultboy.com – The Incredible Machine 2 test reports](https://www.kultboy.com/testbericht-uebersicht/6183/) – Scans of PC Player 1/95 (82%), Power Play 2/95 (85%) and PC Joker 3/95 (73%)
+[^ref-55]: [Kultboy.com – The Incredible Machine 2 test reports](https://www.kultboy.com/testbericht-uebersicht/6183/) – Test listings for PC Player 1/95 (82%) and PC Joker 3/95 (73%; graphics 52%, sound 71%)
 [^ref-56]: [The Digital Antiquarian – The Incredible Machine](https://www.filfre.net/2018/06/the-incredible-machine/) – Jimmy Maher, 2018: TIM2 and Toon Machine as "more of the same"
 [^ref-57]: [Computer Gaming World #123, October 1994 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_123) – "Estimated release dates based on the latest information from game developers" table: "Incredible Machine 2 Dynamix 10/94"
 [^ref-58]: [InterAction Magazine, Holiday 1995 (Sierra On-Line, Internet Archive)](https://archive.org/details/InterAction_Magazine_Holiday_1995_1995_Sierra_On-Line_US) – Catalogue entry for The Incredible Machine 3.0: same puzzles as TIM 2, TIM 2 owners' rebate, "Also new, Mac version!"
+[^ref-59]: [Power Play, February 1995 (Internet Archive)](https://archive.org/details/powerplaymagazine-1995-02) – "Incredible Machine 2" test, p. 37: 85%, graphics 40%, sound 84%; colour matching, earlier games in the series
