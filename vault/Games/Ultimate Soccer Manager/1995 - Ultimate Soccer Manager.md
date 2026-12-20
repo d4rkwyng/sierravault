@@ -10,7 +10,7 @@ series: Ultimate Soccer Manager
 engine: null
 protagonist: Football Club Manager
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-12'
+last_updated: '2026-12-20'
 description: Ultimate Soccer Manager is a 1995 English football management game for
   DOS and Amiga, developed and published by Impressions, notable for its office-based
   interface and optional bribes, bungs and match rigging.
@@ -18,13 +18,13 @@ tags: [1990s, impressions, ultimate-soccer-manager, sports-management]
 ---
 # Ultimate Soccer Manager
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 20, 2026</small>
 
 ## Overview
 
 Ultimate Soccer Manager (USM) is a football management game developed and published by Impressions and released in 1995 for DOS and the Amiga[^ref-6][^ref-51]. It covers the English leagues from the Premiership down to the Conference, and presents each part of the club as a room or building: the manager's office, the chairman's office, the bank, the training ground and the stadium itself[^ref-6][^ref-16]. It was Impressions' first football management game. Amiga Action noted that the strategy house had "never really dipped into the football management arena" until then[^ref-49][^ref-50].
 
-The game drew most attention for its optional "darker side". With the rigging option turned on, the player can bribe opponents to throw a match, bet on their own team and offer a "bung" to ease a transfer[^ref-49][^ref-16][^ref-51]. Amiga Action's preview captioned it "Bungs, bribes and match rigging" and said USM offered "new features that have never been seen before"[^ref-49]. UK magazines mostly rated it highly, from 81% in CU Amiga to 92% in Amiga Action and 94% in Games Master, but German magazines and the French magazine Génération 4 scored it much lower. MobyGames' critic average is 69% from 16 reviews[^ref-50][^ref-57].
+The game drew most attention for its optional "darker side". With the rigging option turned on, the player can bribe opponents to throw a match, bet on their own team and offer a "bung" to ease a transfer[^ref-49][^ref-16][^ref-51]. Amiga Action's preview captioned it "Bungs, bribes and match rigging" and said USM offered "new features that have never been seen before"[^ref-49]. UK magazines mostly rated it highly, from 81% in CU Amiga to 92% in Amiga Action and 94% in Games Master, but German magazines scored it much lower. French reviews were split, with 79% from Joystick and 29% from Génération 4. MobyGames' critic average is 69% from 16 reviews[^ref-50][^ref-57].
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-6]
@@ -81,7 +81,9 @@ The manual warns that most people in the league are honest. A manager who goes t
 | Amiga Computing | Amiga | 83% | Via MobyGames and Lemon Amiga[^ref-57][^ref-24] |
 | CU Amiga (June 1995) | Amiga | 81% | Reviewed by Alan Dykes[^ref-57][^ref-24] |
 | Amiga Magazyn (September 1995) | Amiga | 80% | Reviewed by Roman Sadowski, p. 54; via Lemon Amiga[^ref-24] |
+| Joystick (France) | DOS | 79% | Via MobyGames[^ref-57] |
 | PC Player (Germany) | DOS | 69% | Via MobyGames[^ref-57] |
+| Amiga Games | Amiga | 65% | Via MobyGames[^ref-57] |
 | PC Joker | DOS | 48% | Via MobyGames[^ref-57] |
 | Génération 4 | DOS | 29% | Via MobyGames[^ref-57] |
 
@@ -110,6 +112,7 @@ MobyGames' DOS credits list the following team[^ref-54]:
 - **Graphics:** Andrea Muzeroll, Julie Airoldi, Chin-Mei Yu and Heidi Mann
 - **Sound:** Jason P. Rinaldi and Jeremy A. Bell
 - **Documentation:** James Hunter
+- **Play testing:** Ian Sumsion, Jonathan Adams and Marcus Yaxley
 
 The Amiga credits add Christopher J. Denman under sound, and Lemon Amiga lists him as the Amiga version's musician[^ref-55][^ref-24].
 
@@ -126,9 +129,9 @@ PC Games' review box lists a minimum specification of a 25MHz 386, VGA, 4Mb RAM,
 | Ultimate Soccer Manager | 1995 | DOS | UK release by Impressions; VGA, mouse[^ref-6][^ref-56] |
 | Ultimate Soccer Manager | 1995 | Amiga | A500 and A1200 versions; marketed by Daze Marketing[^ref-50][^ref-49] |
 | Der Meister | 1995 | DOS | German version built around the German leagues[^ref-6][^ref-21] |
-| Polish release | 1995 | DOS | Distributed in Poland by MarkSoft[^ref-6] |
+| Polish release | 1995 | DOS | Distributed in Poland by MarkSoft[^ref-60] |
 | Data disk (Italian teams) | — | — | MobyGames records a data disk with Italian teams (undated)[^ref-6] |
-| Add On | by April 1996 | — | An "Ultimate Soccer Manager Add On" was advertised at £8.99 in April 1996; the sources do not say whether this is the same product as the Italian data disk[^ref-52] |
+| Add On | by April 1996 | — | An "Ultimate Soccer Manager Add On" was advertised at £8.99 in April 1996; it may or may not be the same product as the Italian data disk[^ref-52] |
 
 A two-disk playable demo for the A1200, playable only as Brighton, was given away on the cover disk of Amiga Action #72 (July 1995)[^ref-59].
 
@@ -155,7 +158,7 @@ Series: USM was followed by [[1996 - Ultimate Soccer Manager 2]], [[1998 - Ultim
 
 [^ref-3]: [MobyGames – Ultimate Soccer Manager series](https://www.mobygames.com/group/4584/ultimate-soccer-manager-series/) – series membership and order
 [^ref-4]: [Wikipedia – Ultimate Soccer Manager](https://en.wikipedia.org/wiki/Ultimate_Soccer_Manager) – summary of the PC Format (85%, silver award) and Amiga Computing reviews
-[^ref-6]: [MobyGames – Ultimate Soccer Manager (1995)](https://www.mobygames.com/game/20697/ultimate-soccer-manager/) – platforms, 1995 releases, Impressions as developer/publisher, description, Der Meister, Italian data disk, AIL/Miles, MarkSoft (Poland), player rating
+[^ref-6]: [MobyGames – Ultimate Soccer Manager (1995)](https://www.mobygames.com/game/20697/ultimate-soccer-manager/) – platforms, 1995 releases, Impressions as developer/publisher, description, Der Meister, Italian data disk, AIL/Miles, player rating
 [^ref-16]: [Lemon Amiga – Ultimate Soccer Manager manual](https://www.lemonamiga.com/games/docs.php?id=1719) – game options, screens, rigging/bung/betting, teletext, commercial game
 [^ref-21]: [GameFAQs – Ultimate Soccer Manager (PC)](https://gamefaqs.gamespot.com/pc/574656-ultimate-soccer-manager) – box description, user rating "Good" (3 ratings)
 [^ref-22]: [GameFAQs – Ultimate Soccer Manager guide by Chris_Pol (2020)](https://gamefaqs.gamespot.com/pc/574656-ultimate-soccer-manager/faqs/78426) – DOSBox advice, save system
@@ -165,11 +168,12 @@ Series: USM was followed by [[1996 - Ultimate Soccer Manager 2]], [[1998 - Ultim
 [^ref-49]: [Amiga Action #70 (May 1995), preview, p. 58](https://archive.org/details/amigaaction70/page/n57/mode/2up) – Publisher Daze Marketing, team Impressions, release "April '95"; bungs, bribes and match rigging; overhead match view
 [^ref-50]: [Amiga Action #71 (June 1995), review, pp. 22–23](https://archive.org/details/Amiga_Action_Issue_71_1995-06_IDG_Media_GB/page/n21/mode/2up) – Neil Jackson review, 92% overall; publisher Impressions, £29.99; A500/A1200 differences
 [^ref-51]: [PC Games (UK) #11 (June 1995), review, p. 58](https://archive.org/details/pc-games-issue-11-june-1995/page/n57/mode/2up) – Alex Simmons review, 89% overall; "Impressions/In-House", £34.99; starting cash, rigging option
-[^ref-52]: [PC Zone #37 (April 1996), Premier Mail Order advertisement](https://archive.org/details/PC_Zone_37_April_1996/page/n87/mode/2up) – "Ultimate Soccer Manager Add On 8.99"
+[^ref-52]: [PC Zone #37 (April 1996), Premier Mail Order advertisement](https://archive.org/details/PC_Zone_37_April_1996) – "Ultimate Soccer Manager Add On 8.99"
 [^ref-53]: [CU Amiga #65 (July 1995), "Ultimate Soccer Manager tips", p. 58](https://archive.org/details/cuamiga-magazine-065/page/n57/mode/2up) – tips feature; "realistic business engine"
-[^ref-54]: [MobyGames – Ultimate Soccer Manager credits (DOS)](https://www.mobygames.com/game/20697/ultimate-soccer-manager/credits/dos/) – design, programming, art, graphics, sound, documentation credits
+[^ref-54]: [MobyGames – Ultimate Soccer Manager credits (DOS)](https://www.mobygames.com/game/20697/ultimate-soccer-manager/credits/dos/) – design, programming, art, graphics, sound, documentation, play testing credits
 [^ref-55]: [MobyGames – Ultimate Soccer Manager credits (Amiga)](https://www.mobygames.com/game/20697/ultimate-soccer-manager/credits/amiga/) – Christopher J. Denman added under sound
 [^ref-56]: [MobyGames – Ultimate Soccer Manager specs](https://www.mobygames.com/game/20697/ultimate-soccer-manager/specs/) – DOS: VGA, mouse; Amiga: 3.5" floppy
 [^ref-57]: [MobyGames – Ultimate Soccer Manager reviews](https://www.mobygames.com/game/20697/ultimate-soccer-manager/reviews/) – 69% critic average from 16 ratings; individual magazine scores
 [^ref-58]: [PC Gamer (US) #16 (September 1995), "Sierra acquires Impressions Software", p. 40](https://archive.org/details/pc-gamer-issue-16-september-1995/page/n41/mode/2up) – Sierra's acquisition of Impressions
 [^ref-59]: [Internet Archive – Amiga Action #72 (July 1995) cover disks](https://archive.org/details/aa-72) – two-disk demo of Ultimate Soccer Manager on the cover disk
+[^ref-60]: [MobyGames – Ultimate Soccer Manager releases](https://www.mobygames.com/game/20697/ultimate-soccer-manager/releases/) – 1995 DOS release in Poland, distributed by MarkSoft
