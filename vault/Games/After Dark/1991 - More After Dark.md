@@ -10,7 +10,7 @@ series: After Dark
 engine: After Dark (add-on modules)
 protagonist: Spacecraft pilot
 sierra_lineage: Sierra Published
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: 'More After Dark, released in 1991, was an expansion package for Berkeley
   Systems'' After Dark screensaver software, "the software that kicked off the screensaver
   craze of the 1990s."'
@@ -18,7 +18,7 @@ tags: [1990s, after-dark, shooter, sierra]
 ---
 # More After Dark
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -111,7 +111,7 @@ Beard named the modules as After Dark's defining feature: "Clearly the modules m
 - **Download size (MyAbandonware):** 600 KB, the size of the preserved archive, not a 1991 specification[^ref-7]
 - **Perspective:** Top-down[^ref-5]
 - **Screen behavior:** MobyGames tags Lunatic Fringe "Fixed / flip-screen,"[^ref-5] while the Macintosh Repository's description says the module scrolls rather than wraps.[^ref-3]
-- **Later edition:** The Macintosh Repository's entry for More After Dark is dated 1996. It lists the package as "26 AD modules for After Dark 3.0 or 4.0" with a 68K + PPC (FAT) architecture, so these specs describe that later edition, not the 1991 release.[^ref-3]
+- **Later edition:** The Macintosh Repository's entry for More After Dark is dated 1996. It lists the package as "26 AD modules for After Dark 3.0 or 4.0" with a 68K + PPC (FAT) architecture, so these specs describe that later edition, not the 1991 release.[^ref-3] The same entry then gives a "listing of all 25 modules": Boris, Confetti Factory, Dominoes, GeoBounce, Globe, GraphStat, Gravity, Life II, Lunatic Fringe, Tunnel, Terraform, String Art, Stained Glass, Spiral Gyra, Snake, Say What?, Ripple Rain, Punchout, Nocturnes, Mowin' Man, Mountains, Modern Art, Meadow, Mandelbrot and MAD Fish!.[^ref-3]
 
 **Windows 3.x Version:**
 - **Download size (MyAbandonware):** 1 MB, the size of the preserved archive[^ref-7]
