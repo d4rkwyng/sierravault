@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: Unknown
 protagonist: Player-created skier
 sierra_lineage: Core Sierra
-last_updated: '2026-11-15'
+last_updated: '2026-12-21'
 description: 'Front Page Sports: Ski Racing ''99 is the MobyGames listing for DSF
   Ski ''99: Extreme Edition, the 1999 German Windows release of Sierra Sports: Skiing
   1999 Edition, a Dynamix skiing game published by Sierra On-Line.'
@@ -18,7 +18,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports: Ski Racing '99
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 > [!note] German-edition stub
 > This page covers the German release, **DSF Ski '99: Extreme Edition**. The game itself is documented in full at **[[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports: Skiing 1999 Edition]]**. Facts on this page are limited to what sources say about this edition and its parent game.
@@ -85,7 +85,7 @@ The English-language reviews of the parent game were mostly negative, and most r
 
 ## Purchase
 
-- As of November 12, 2026, not sold on Steam; GOG: no listing.[^ref-12]
+- As of December 21, 2026, not sold on Steam; GOG: no listing.[^ref-12]
 
 ## Patches
 
@@ -116,7 +116,7 @@ The English-language reviews of the parent game were mostly negative, and most r
 
 [^ref-11]: [Sierra Help – FPS Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/FPSSeriesUpdates.html) – "FPS: Ski Racing 1999 – Ski Racing 1999 (skiup) (ZIP file) [1.9 MB]"
 
-[^ref-12]: No Steam listing as of November 12, 2026 – game not available on Steam platform
+[^ref-12]: No Steam listing as of December 21, 2026 – game not available on Steam platform
 
 [^ref-18]: [PC Joker 2/99 (archive.org full text)](https://archive.org/details/PCJoker0299) – p. 105 review "DSF Ski '99 Extreme Edition (Sierra)": Picabo Street, 5 races, up to 8 players in turn, graphics, controls, score 60%, USK, price, system requirements
 
