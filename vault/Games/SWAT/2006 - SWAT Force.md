@@ -10,7 +10,7 @@ series: Police Quest / SWAT
 engine: Java
 protagonist: SWAT Team (Artilleryman and Expert)
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-16'
+last_updated: '2026-12-21'
 description: SWAT Force is a 2D side-scrolling tactical action game for Java mobile
   phones, developed by Kaolink and published by Vivendi Universal Games; it was announced
   for European release from July 2005 and released in the United States on February 28, 2006.
@@ -18,7 +18,7 @@ tags: [2000s, police-quest-swat, sierra]
 ---
 # SWAT Force
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -147,7 +147,7 @@ Pocket Gamer also found that forcing enemies to surrender with the artilleryman 
 - SWAT Force was the first game in the Police Quest/SWAT series to be released for mobile devices[^ref-1][^ref-2]
 - The in-game text states that the LAPD SWAT sign is used with authorization[^ref-4]
 - Despite the Police Quest connection[^ref-11][^ref-12], the game is a tactical action title, not an adventure game[^ref-1][^ref-6]
-- It is not the same product as *Police Quest: SWAT Force*, a 1999 PC collection that bundled Police Quest: SWAT and SWAT 2[^ref-11]
+- It is not the same product as *Police Quest: SWAT Force*, a 1999 SWAT collection[^ref-12]
 - The SWAT series grew out of the Police Quest franchise[^ref-11][^ref-12], beginning with Police Quest: SWAT in 1995[^ref-8][^ref-11]
 
 ## Legacy
@@ -158,7 +158,7 @@ No sales figures for SWAT Force were found during research. VU Games' July 2005 
 
 ### Collections
 
-SWAT Force was released as a standalone mobile title[^ref-1][^ref-17]. It should not be confused with *Police Quest: SWAT Force*, a 1999 PC compilation of the first two Police Quest: SWAT games[^ref-11].
+SWAT Force was released as a standalone mobile title[^ref-1][^ref-17]. It should not be confused with *Police Quest: SWAT Force*, which the Police Quest Fandom wiki lists among the SWAT collections under 1999[^ref-12].
 
 ### Related Games
 
@@ -205,12 +205,12 @@ SWAT Force tried to bring the tactical design of the PC SWAT games to phone hard
 [^ref-2]: [Sierra Chest – SWAT Force (Mobile)](https://sierrachest.com/index.php?a=games&id=840&title=swat-force-mobile&fld=general) – release date, developer, French studio origin
 [^ref-3]: [GameSpot – SWAT Force Review](https://www.gamespot.com/reviews/swat-force-review/1900-6146233/) – Bob Colayco, March 20, 2006; 7.9 score, 2D side-scroller, character roles, seven missions, about an hour, Nokia 6620 audio
 [^ref-4]: [Police Quest Fandom – SWAT Force Transcript](https://policequest.fandom.com/wiki/SWAT_Force_transcript) – controls, LAPD SWAT sign authorization, copyright dates, ending text
-[^ref-5]: [Pocket Gamer – SWAT Force Review](https://www.pocketgamer.com/swat-force/review/) – Fraser MacInnes, Jul 1, 2005; technical issues, character switching criticism, tazer/alert level, "Avoid" verdict
+[^ref-5]: [Pocket Gamer – SWAT Force Review](https://www.pocketgamer.com/swat-force/review/) – Fraser MacInnes; the site dates it Jul 1, 2005, though its own preview of Jul 25, 2005 still expected the game "from this August"; technical issues, character switching criticism, tazer/alert level, "Avoid" verdict
 [^ref-6]: [IGN – SWAT Force Review](https://www.ign.com/articles/2006/04/01/swat-force) – Levi Buchanan; PC-to-mobile adaptation, criminal-awareness meter, both officers must survive, length criticism
 [^ref-7]: [IGN – SWAT Force Game Page](https://www.ign.com/games/swat-force/reviews) – developer spelling (KAOLink), publisher, release date, review score
 [^ref-8]: [Wikipedia – Police Quest: SWAT](https://en.wikipedia.org/wiki/Police_Quest:_SWAT) – sales data, review scores, development details for PC predecessor
 [^ref-9]: [GOG.com – SWAT 4 Gold Edition](https://www.gog.com/en/game/swat_4_gold_edition) – SWAT 4 developer, release date
-[^ref-11]: [Wikipedia – Police Quest](https://en.wikipedia.org/wiki/Police_Quest) – Police Quest/SWAT series history, SWAT Force (Mobile) 2006, 1999 *Police Quest: SWAT Force* PC compilation
+[^ref-11]: [Wikipedia – Police Quest](https://en.wikipedia.org/wiki/Police_Quest) – Police Quest/SWAT series history, SWAT Force (Mobile) 2006
 [^ref-12]: [Police Quest Fandom – SWAT (series)](https://policequest.fandom.com/wiki/SWAT_(series)) – SWAT series chronology, mobile games list
 [^ref-13]: [Police Quest Fandom – SWAT Force](https://policequest.fandom.com/wiki/SWAT_Force) – "first Java-game", mission table, series context
 [^ref-14]: [GameRankings – SWAT Force (archived 2019)](https://web.archive.org/web/20191209012524/https://www.gamerankings.com/mobile/932157-swat-force/index.html) – 65.67% from 3 reviews; Modojo 2/5, IGN 7.8, GameSpot 7.9
