@@ -10,7 +10,7 @@ series: Crazy Nick's Software Picks
 engine: SCI1.1
 protagonist: King Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: '**Crazy Nick''s Software Picks: King Graham''s Board Game Challenge**
   is a 1992 Sierra On-Line budget release that pairs Checkers and Backgammon, taken
   from Hoyle 3, with King Graham as the opponent.'
@@ -18,7 +18,7 @@ tags: [1990s, crazy-nick-s-software-picks, sci, sierra]
 ---
 # Crazy Nick's Software Picks: King Graham's Board Game Challenge
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -190,7 +190,7 @@ The game is also catalogued by IGDB,[^ref-16] LaunchBox (as *King Graham's Board
 [^ref-18]: [Internet Archive](https://archive.org/details/msdos_Crazy_Nicks_Software_Picks_1993) – Playable preservation copy
 [^ref-21]: [MobyGames Credits](https://www.mobygames.com/game/20400/crazy-nicks-software-picks-king-grahams-board-game-challenge/credits/) – Pack team and original Board Game Challenge (Hoyle 3) team
 [^ref-22]: [ScummVM SCI detection table](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/detection_tables.h) – Entry "cnick-kq": Crazy Nick's Software Picks: King Graham's Board Game Challenge
-[^ref-23]: [Computer Gaming World #98, September 1992 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_98) – "Plays Great, Less Filling: Welcome To Gaming Lite" budget-software survey (pp. 74–78); Crazy Nick's text falls between the pp. 76 and 78 footers
+[^ref-23]: [Computer Gaming World #98, September 1992 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_98) – "Plays Great, Less Filling: Welcome To Gaming Lite" budget-software survey (pp. 74–78)
 [^ref-24]: [Computer Gaming World #99, October 1992 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_99) – "Taking A Peek", p. 12: King Graham's Board Game Challenge entry
 [^ref-25]: [PC Games #17, October 1992 (Internet Archive)](https://archive.org/details/pcgames-issue-17-october-1992) – news item "Software for $9.95" (signed D.M.), p. 14: lineup, one 3.5" low-density disk, EGA/VGA, 286 and 640K minimum
 [^ref-26]: [InterAction Magazine Vol. V No. 2, Summer 1992 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) – News Notes, "Crazy Nick Launches Budget Software Line"
