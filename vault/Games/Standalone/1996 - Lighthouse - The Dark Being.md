@@ -10,14 +10,14 @@ series: Lighthouse
 engine: SCI3
 protagonist: null
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: 'Lighthouse: The Dark Being is a first-person adventure game developed
   and published by Sierra On-Line in 1996. The game was conceived when Sierra''s Ken Williams challenged designer Jon Bock to create a Myst-style game.'
 tags: [1990s, adventure, lighthouse, sci, sierra]
 ---
 # Lighthouse: The Dark Being
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -77,16 +77,19 @@ The version 2.0 patch modified some of the more difficult puzzles and added indi
 |-------------|-------|-------|
 | PC Gamer (US) | 82% | Called it "a fantasy-horror adventure that's a cut above most post-Myst games"[^ref-17] |
 | GameSpot | 6.4/10 | Reviewed by Rebecca Anderson, noted graphics as "moving picture book"[^ref-18] |
+| Next Generation | 2/5 | January 1997; "you might want to take a pass on this one"[^ref-32] |
 | Entertainment Weekly | C- | Bob Strauss called it "a near washout" and gave it a C-[^ref-30] |
 | Quandary | 4/5 | Positive review from November 1996[^ref-19] |
 | Computer Games Magazine | 3/5 | Review from January 1999[^ref-19] |
 | Game Revolution | C- | Review from October 1996[^ref-19] |
 
-Contemporary reception was mixed. Rebecca Anderson's GameSpot review noted that "graphically, Lighthouse is, at its heart, a moving picture book," praising its visual presentation while warning "novices and wanna-be adventurers, beware" about its difficulty.[^ref-27]
+Contemporary reception was mixed. Rebecca Anderson's GameSpot review noted that "graphically, Lighthouse is, at its heart, a moving picture book," praising its visual presentation while warning "novices and wanna-be adventurers, beware" about its difficulty.[^ref-27] PC Gamer's bottom line was "a somewhat flawed but overall entertaining trip through a parallel world"; it listed "some frustrating puzzles, pixel hunting, occasionally awkward interface" among the lows.[^ref-17]
+
+Next Generation was harsher, opening its review with "The invasion of *Myst*-clones continues". It found the graphics "beautiful" and the story "rather intriguing", but said that anything positive "gets stripped away when lever, tile, and object-manipulation puzzles rear their ugly head".[^ref-32]
 
 ### Modern Assessment
 
-Modern retrospective reviews have been more appreciative of the game's ambitious design. Adventure Classic Gaming awarded it 4/5 stars in 2009, while Just Adventure gave it a B+ rating in 2003[^ref-19]. Adventure Gamers rated it 3.5/5 stars ("A solid adventure that is generally enjoyable, though it lacks enough polish or ambition to recommend without caution")[^ref-16], with its review's verdict reading "Entertaining and beguiling game, however, if you hate mazes steer clear"[^ref-29]. GOG.com users have rated it 4.1/5 based on 42 reviews (as of November 2026)[^ref-20]. MobyGames lists a critic average of 69% based on 30 ratings (as of November 2026)[^ref-1].
+Modern retrospective reviews have been more appreciative of the game's ambitious design. Adventure Classic Gaming awarded it 4/5 stars in 2009, while Just Adventure gave it a B+ rating in 2003[^ref-19]. Adventure Gamers rated it 3.5/5 stars ("A solid adventure that is generally enjoyable, though it lacks enough polish or ambition to recommend without caution")[^ref-16], with its review's verdict reading "Entertaining and beguiling game, however, if you hate mazes steer clear"[^ref-29]. GOG.com users have rated it 4.1/5 based on 43 reviews (as of December 2026)[^ref-20]. MobyGames lists a critic average of 70% based on 31 ratings (as of December 2026)[^ref-1].
 
 ## Development
 
@@ -170,5 +173,6 @@ Sierra's version 2.0 patch (listed by MobyGames as v2.0a, May 1997) added a hint
 [^ref-31]: [MobyGames – Lighthouse: The Dark Being credits (DOS, 1996)](https://www.mobygames.com/game/266/lighthouse-the-dark-being/credits/) – Producer, executive producer, programmers, art director, writers, music and cast credits
 [^ref-collection]: [The Collection Chamber – Lighthouse: The Dark Being (November 22, 2015)](https://collectionchamber.blogspot.com/2015/11/lighthouse-the-dark-being.html) – Retrospective: interface, difficulty, hint-system patch
 [^ref-28]: [InterAction Magazine, Summer 1996 (Sierra On-Line), "Lighthouse: The New Pinnacle of Interactive Design"](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US) – "Lighthouse is Bock's first feature title"; "the first Sierra title to have fully 3-D rendered character animation"; the Roost based on Bock's FRP module; endings "from total success to total failure"
-[^ref-29]: Adventure Gamers, review of *Lighthouse: The Dark Being* (text citation; the live site is not linked, and no casino-free archived copy of the review text was found) – "dismissed by many as a myst-clone"; maze "takes up almost a quarter of game play"; verdict "Entertaining and beguiling game, however, if you hate mazes steer clear"
+[^ref-29]: Adventure Gamers, review of *Lighthouse: The Dark Being* (text citation) – "dismissed by many as a myst-clone"; maze "takes up almost a quarter of game play"; verdict "Entertaining and beguiling game, however, if you hate mazes steer clear"
 [^ref-30]: [Entertainment Weekly – "Lighthouse: The Dark Beginning" by Bob Strauss, November 1, 1996 (Wayback, 2021)](https://web.archive.org/web/20211130004436/https://ew.com/article/1996/11/01/lighthouse-dark-beginning/) – "a near washout"; grade C- (the review's "talentless rip-off of a Stephen King novel" line is conditional: "Move the whole thing to Maine, and you've got…")
+[^ref-32]: [Next Generation #25, January 1997, p. 184 – Internet Archive](https://archive.org/details/NextGeneration25Jan1997) – "Lighthouse" review, two stars
