@@ -3,14 +3,14 @@ title: NASCAR Craftsman Truck Series Racing
 release_year: 1999
 developer: Papyrus Design Group
 designer: [David Matson, David D. Flamburis, Charlie Heath]
-publisher: Sierra Sports
+publisher: Sierra On-Line
 genre: Racing
 platforms: [Windows]
 series: NASCAR Racing
 engine: NASCAR Racing 1999 Edition engine
 protagonist: N/A (racing simulation)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: NASCAR Craftsman Truck Series Racing is a 1999 Windows racing simulation
   by Papyrus Design Group, published by Sierra, that sold the truck-racing portion of
   NASCAR Racing 1999 Edition as a standalone game.
@@ -18,7 +18,7 @@ tags: [1990s, nascar-racing, racing, sierra]
 ---
 # NASCAR Craftsman Truck Series Racing
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -29,7 +29,7 @@ The parent game, NASCAR Racing 1999 Edition, combined the Winston Cup, Busch Gra
 > [!info]- Game Info
 > **Developer:** [[Papyrus Design Group]][^ref-1]
 > **Designer:** David Matson, David D. Flamburis, Charlie Heath[^ref-23]
-> **Publisher:** Sierra Sports[^ref-2]
+> **Publisher:** [[Sierra On-Line]] (Sierra Sports)[^ref-25][^ref-2]
 > **Engine:** NASCAR Racing 1999 Edition engine[^ref-3]
 > **Platforms:** Windows[^ref-1]
 > **Release Year:** 1999[^ref-11]
@@ -75,23 +75,25 @@ The MobyGames player review notes that owners of NASCAR Racing 2 with the Grand 
 
 ### Contemporary Reviews
 
-MobyGames records a critic average of 85% from three ratings and a player average of 4.6 out of 5 from two ratings.[^ref-3] Reviewing the parent game, NASCAR Racing 1999 Edition, in Gamecenter (January 14, 1999), Gordon Goble called it "essentially a reworked NASCAR 2" and "a stopgap", while listing "most realistic stock-car racing available" among its strengths.[^ref-30]
+MobyGames records a critic average of 78% from five ratings as of December 2026: *FamilyPC* (89%), *Gaming Entertainment Monthly* (85%), Electric Games (80%), GamePower (75%) and *Game World Navigator* (60%). It gives a player average of 4.6 out of 5 from two ratings.[^ref-3] Reviewing the parent game, NASCAR Racing 1999 Edition, in Gamecenter (January 14, 1999), Gordon Goble called it "essentially a reworked NASCAR 2" and "a stopgap", while listing "most realistic stock-car racing available" among its strengths.[^ref-30]
 
 The Daily Downforce writes that the parent game, NASCAR Racing 1999 Edition, "was not as well received by critics as its predecessors".[^ref-10]
 
 ### Modern Assessment
 
 **Aggregate Scores:**
-- **MobyGames:** 85% critics (3 ratings); players 4.6/5 (2 ratings)[^ref-3]
+- **MobyGames:** 78% critics (5 ratings); players 4.6/5 (2 ratings)[^ref-3]
 - **MyAbandonware:** 5/5 (8 votes)[^ref-1]
 
 In a modern retrospective, Squakenet says "this game is kind of a cheat", because it is one part of NASCAR Racing 1999 Edition "stripped out and given a release of its own". It still found that the game "does make for an entertaining time".[^ref-7] The reviewer praised "some impressive detail levels" and physics that are "well implemented". In its words, "The trucks handle realistically and although the usual sense of speed found in racers like Daytona isn't there, there's still a real thrill to take control of these monsters." The review calls the options "quite varied" and says the tracks "should keep even veterans challenged for some time". Its advice: "If you have got the original collection, then don't even think about this."[^ref-7]
+
+Race Sim Central's database entry notes that "only eight tracks were included" and says the game "was not well received due to poor timing of the NASCAR Racing 3 and N3 Truck Add-on releases."[^ref-32]
 
 ## Development
 
 ### Origins
 
-The game is the truck-racing portion of NASCAR Racing 1999 Edition, released on its own.[^ref-3][^ref-7] Sierra's April 1999 release called it "the first stand alone truck title available to consumers", sold on CD-ROM for Windows 95 at a suggested $19.99.[^ref-25] Sierra's InterAction magazine (Holiday 1998) called the truck game "the first racing game to feature all the high-speed, door-to-door truck racing excitement of the 1998 NASCAR Craftsman Truck Series", and described it as "an integral part of NASCAR Racing - 1999 Edition" that was "also available as a standalone title"; this is Sierra's own claim.[^ref-26] Papyrus's product page likewise calls it "a standalone game based on the NASCAR Racing 1999 Edition".[^ref-27] The Daily Downforce calls it "the first and thus far only NASCAR game to be centered around only a lower tier touring series."[^ref-10]
+The game is the truck-racing portion of NASCAR Racing 1999 Edition, released on its own.[^ref-3][^ref-7] Sierra's April 1999 release called it "the first stand alone truck title available to consumers", sold on CD-ROM for Windows 95 at a suggested $19.99.[^ref-25] Sierra's InterAction magazine (Holiday 1998) called the truck game "the first racing game to feature all the high-speed, door-to-door truck racing excitement of the 1998 NASCAR Craftsman Truck Series", and described it as "an integral part of NASCAR Racing - 1999 Edition" that was "also available as a standalone title"; this is Sierra's own claim.[^ref-26] Papyrus's product page likewise calls it "a standalone game based on the NASCAR Racing 1999 Edition".[^ref-27]
 
 ### Production
 
@@ -149,16 +151,15 @@ Sears held the naming rights from 1995 through 2008. Camping World and Gander sp
 
 ### Preservation
 
-As of November 2026, the game is not sold on GOG or Steam. It is preserved on the Internet Archive and MyAbandonware.[^ref-1][^ref-2]
+As of December 2026, the game is not sold on GOG or Steam. It is preserved on the Internet Archive and MyAbandonware.[^ref-1][^ref-2]
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam (as of November 2026)
+- Not sold on GOG or Steam (as of December 2026)
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/nascar-craftsman-truck-series-racing)
 
 **Download / Preservation**
-- [MobyGames entry](https://www.mobygames.com/game/3225/nascar-craftsman-truck-series-racing/)
 - [Internet Archive](https://archive.org/details/NascarCraftsmanTruckSeriesRacing)
 - [MyAbandonware](https://www.myabandonware.com/game/nascar-craftsman-truck-series-racing-e0a)
 
@@ -179,16 +180,16 @@ As of November 2026, the game is not sold on GOG or Steam. It is preserved on th
 
 [^ref-1]: [MyAbandonware - NASCAR Craftsman Truck Series Racing](https://www.myabandonware.com/game/nascar-craftsman-truck-series-racing-e0a) - developer Papyrus, publisher Sierra On-Line, 1999 US release, user rating 5/5 (8 votes), 93 MB ISO
 [^ref-2]: [Internet Archive - NASCAR Craftsman Truck Series Racing](https://archive.org/details/NascarCraftsmanTruckSeriesRacing) - preservation copy; creator Sierra Sports, 1999, "for Windows 95"
-[^ref-3]: [MobyGames - NASCAR Craftsman Truck Series Racing](https://www.mobygames.com/game/3225/nascar-craftsman-truck-series-racing/) - description (standalone piece of NR1999 Edition, 700 hp trucks, 3Dfx, paint kit), perspectives, critic average 85% (3), player review
+[^ref-3]: [MobyGames - NASCAR Craftsman Truck Series Racing](https://www.mobygames.com/game/3225/nascar-craftsman-truck-series-racing/) - description (standalone piece of NR1999 Edition, 700 hp trucks, 3Dfx, paint kit), perspectives, critic average 78% (5), player review
 [^ref-4]: [Race Sim Central - Sierra Announce NASCAR Racing 1999 Edition](https://racesimcentral.net/sierra-announce-nascar-racing-1999-edition/) - September 24, 1998 Sierra Sports press release: truck dynamics, set-up mode, truck track list
 [^ref-5]: [Wikipedia - Papyrus Design Group](https://en.wikipedia.org/wiki/Papyrus_Design_Group) - founded 1987 by David Kaemmer and Omar Khudari; acquired by Sierra late 1995; May 28, 2004 sale of NR2003 copyrights to FIRST.net, later iRacing
 [^ref-6]: [MobyGames - NASCAR Racing 3: Craftsman Truck Series Expansion Pack](https://www.mobygames.com/game/3221/nascar-racing-3-craftsman-truck-series-expansion-pack/) - released 2000 on Windows
 [^ref-7]: [Squakenet - NASCAR Craftsman Truck Series Racing](https://www.squakenet.com/game/nascar-craftsman-truck-series-racing/) - modern retrospective review: NASCAR 1998 season theme, truck handling, physics, visuals
 [^ref-9]: [Wikipedia - NASCAR Racing 3](https://en.wikipedia.org/wiki/NASCAR_Racing_3) - won GameSpot's 1999 "Driving Game of the Year" award
-[^ref-10]: [The Daily Downforce - A Complete History of NASCAR Gaming](https://dailydownforce.com/a-complete-history-of-nascar-gaming/) - NR1999 Edition "not as well received by critics as its predecessors"; truck game "only NASCAR game to be centered around only a lower tier touring series"
+[^ref-10]: [The Daily Downforce - A Complete History of NASCAR Gaming](https://dailydownforce.com/a-complete-history-of-nascar-gaming/) - NR1999 Edition "not as well received by critics as its predecessors"
 [^ref-11]: [GameFAQs - NASCAR Craftsman Truck Racing release data](https://gamefaqs.gamespot.com/pc/915191-nascar-craftsman-truck-racing/data) - US release 04/01/99, Sierra, ESRB E
 [^ref-12]: [Giant Bomb - NASCAR Craftsman Truck Series Racing (Wayback, May 2025)](https://web.archive.org/web/20250524002222/https://www.giantbomb.com/nascar-craftsman-truck-series-racing/3030-8932/) - released Apr 01, 1999, PC; developer Papyrus Design Group
-[^ref-17]: [NASCAR Craftsman Truck Series (Wikipedia)](https://en.wikipedia.org/wiki/NASCAR_Craftsman_Truck_Series) - series founded 1995 as SuperTruck Series, renamed Craftsman 1996, sponsorship history, FedEx Freight Truck Series from 2027
+[^ref-17]: [NASCAR Craftsman Truck Series (Wikipedia)](https://en.wikipedia.org/wiki/NASCAR_Truck_Series) - series founded 1995 as SuperTruck Series, renamed Craftsman 1996, sponsorship history, FedEx Freight Truck Series from 2027
 [^ref-20]: [PCGamingWiki – NASCAR Craftsman Truck Series Racing](https://www.pcgamingwiki.com/wiki/NASCAR_Craftsman_Truck_Series_Racing) - stub page: Windows release date April 1, 1999; developer Papyrus, publisher Sierra On-Line
 [^ref-21]: [MobyGames - NASCAR Craftsman Truck Series Racing screenshots](https://www.mobygames.com/game/3225/nascar-craftsman-truck-series-racing/screenshots/) - cockpit view, instant replay screen, championship, quick race and qualifying screens
 [^ref-22]: [GameSpot - History of Papyrus Racing Games, by Gord Goble (Wayback, Aug 2004)](https://web.archive.org/web/20040803113834/http://www.gamespot.com/features/6103365/) - Papyrus "officially shut down by publisher Vivendi Universal in May of this year"
@@ -201,3 +202,4 @@ As of November 2026, the game is not sold on GOG or Steam. It is preserved on th
 [^ref-29]: [Race Sim Central - NASCAR 3 Truck Series Expansion Pack Available](https://racesimcentral.net/nascar-3-truck-series-expansion-pack-available/) - repost of the May 8, 2000 Sierra Studios/Papyrus press release: $19.95; 1999 truck season; six new tracks plus night Las Vegas and Texas
 [^ref-30]: [Gamecenter (CNET) - NASCAR Racing 1999 Edition review by Gordon Goble (Wayback, Aug 2000)](https://web.archive.org/web/20000816100312/http://www.gamecenter.com/Reviews/Item/0,6,0-2409,00.html) - 1/14/1999 review of the parent game: "essentially a reworked NASCAR 2"; "A stopgap, if you will"; Ups: "Most realistic stock-car racing available"
 [^ref-31]: [MobyGames - NASCAR Racing: 1999 Edition](https://www.mobygames.com/game/3223/nascar-racing-1999-edition/) - Windows, 1999
+[^ref-32]: [Race Sim Central - NASCAR Craftsman Truck Racing](https://racesimcentral.net/nascar-craftsman-truck-racing/) - unsigned, undated database entry: eight tracks, poor timing of release
