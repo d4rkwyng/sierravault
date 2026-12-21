@@ -11,7 +11,7 @@ series: "Starsiege"
 engine: "Unreal Engine 2 (modified; Vengeance engine)"
 protagonist: "Julia, Victoria and other playable characters"
 sierra_lineage: "Sierra Published"
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: "Tribes: Vengeance is the 2004 Tribes game developed by Irrational Games and published by Vivendi Universal Games under the Sierra brand, the first in the series with a full single-player campaign."
 tags: [2000s, shooter, tribes, starsiege, sierra, irrational-games, ken-levine]
 composer: ["Eric Brosius"]
@@ -19,7 +19,7 @@ composer: ["Eric Brosius"]
 
 # Tribes: Vengeance
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -110,7 +110,7 @@ At the 2004 Australian Game Developers Awards, Irrational Games won Best PC Game
 
 ### Modern Assessment
 
-Metacritic's archived page shows a Metascore of 83, "Generally favorable reviews", based on 44 critic reviews.[^ref-15] Its Moby Score on MobyGames is 7.9 out of 10.[^ref-2]
+Metacritic's archived page shows a Metascore of 83, "Generally favorable reviews", based on 44 critic reviews.[^ref-15] Its Moby Score on MobyGames is 7.9 out of 10.[^ref-2] MobyGames also lists 30 critic scores averaging 84%. They range from 100% (*UOL Jogos*) and 97% (*Game Chronicles*) down to 70% from *Computer Gaming World*, *videogamer.com* and *Games TM* (as of December 2026).[^ref-26]
 
 ## Development
 
@@ -131,6 +131,8 @@ In an interview in *Edge*'s Australian edition (issue 2, November 2004), Johnsto
 ### Release and Support
 
 Eurogamer reported on October 5, 2004 that the official 483 MB multiplayer demo had been released, with four maps and all of the full game's weapons, armor, vehicles and game types. A single-player demo was on Sierra's site. The full game was then expected in Europe on October 22.[^ref-11] MobyGames lists the US release on October 5, 2004 and releases in France, Germany and Italy on October 22, 2004.[^ref-2]
+
+At launch, *Edge* reported that Irrational was "promising extensive mod support, to the extent that commercially sanctioned mod projects already exist." One of them, *Starsiege: 2945*, aimed to add the Hercs ("massive mechanical walkers") of earlier games in the series.[^ref-22]
 
 Support ended early, in March 2005. On March 24, 2005 Neowin reported a post on the VU Games community forums saying that the 1.1 patch had been cancelled, along with apparently all future updates. Slashdot carried the news the next day under the headline "Tribes Franchise Quietly Strangled".[^ref-17][^ref-18] Wikipedia dates the announcement to March 23, 2005.[^ref-1] When GameSpot asked Ken Levine in January 2006 about a supposed "falling out" with VU Games over the game, he answered: "With Tribes, we did a patch, and for whatever reason they decided not to release it."[^ref-10]
 
@@ -205,7 +207,8 @@ Tribes: Vengeance continues the Tribes line that Dynamix began with Starsiege: T
 [^ref-19]: [Computer Gaming World – Tribes: Vengeance review (Tom Chick), issue 246, from p. 80 – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_246) – verdict "Practice and frustration followed by depth and variety.", no bot support or skirmish mode, single-player "brief and clunky", art design praised; issue month per Internet Archive metadata (2004-12)
 [^ref-20]: [PC PowerPlay – Tribes: Vengeance review (Ed Dawson), issue 106, pp. 76–77 – Internet Archive](https://archive.org/details/PCPowerplay-106-2004-12) – "the most feature-laden version of Tribes ever", Fuel mode, "Recommended"
 [^ref-21]: [PC PowerPlay – Tribes: Vengeance designer diary #1 (Ed Orman) and preview, issue 104 (October 2004) – Internet Archive](https://archive.org/details/PCPowerplay-104-2004-10) – real single-player campaign, Sierra's brief, list of 18 missions (not final), four vehicles (Ben Lee), Vivendi approval of design decisions (Tony Oakden)
-[^ref-22]: [Edge (Australian edition) – Tribes: Vengeance review, issue 3 (December 2004), pp. 81–83 – Internet Archive](https://archive.org/details/Edge-AUS-03-2004-XMAS) – score box "[7]" (the same issue scores Half-Life 2 "[10]"), excellent online multiplayer, uneven single-player, indoor missions "a letdown", Fuel and Ball modes
+[^ref-22]: [Edge (Australian edition) – Tribes: Vengeance review, issue 3 (December 2004), pp. 82–83 – Internet Archive](https://archive.org/details/Edge-AUS-03-2004-XMAS) – score box "[7]" (the same issue scores Half-Life 2 "[10]"), excellent online multiplayer, uneven single-player, indoor missions "a letdown", Fuel and Ball modes
 [^ref-23]: [Edge (Australian edition) – AGDC Annual Industry Awards winners, issue 4 (January 2005) – Internet Archive](https://archive.org/details/Edge-AUS-04-2005-01) – Best Game, Best PC Game, Best Game Design and Best Level Design all listed for Tribes Vengeance (Irrational)
-[^ref-24]: [Edge (Australian edition) – "Local Call" interview with Michael Johnstone, issue 2 (November 2004) – Internet Archive](https://archive.org/details/Edge-AUS-02-2004-11) – "freedom of movement", the grappler "completely new", Unreal engine does not support tiling terrains, game recently gone gold
+[^ref-24]: [Edge (Australian edition) – "Local Call" interview with Michael Johnstone, issue 2 (November 2004) – Internet Archive](https://archive.org/details/Edge-AUS-02-2004-11) – "freedom of movement", the grappler "completely new", Unreal engine does not support tiling terrains
 [^ref-25]: [PCGamesN – "Hi-Rez make every Tribes game up to Ascend free to download (including Irrational's)" (Jeremy Peel, updated March 21, 2016)](https://www.pcgamesn.com/tribes-ascend/hi-rez-have-made-every-tribes-game-up-to-ascend-free-to-download-including-the-irrational-one) – Hi-Rez made every Tribes game up to Ascend free, including Vengeance, "so difficult to get hold of" until then
+[^ref-26]: [MobyGames – Tribes: Vengeance critic reviews](https://www.mobygames.com/game/15568/tribes-vengeance/reviews/) – 30 critic scores, 84% average
