@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: Unknown/unnamed
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: 3-D Ultra Pinball Power! is a 1999 Sierra compilation of Dynamix's 3-D
   Ultra Pinball games, released in two editions with different contents in North America
   and Europe.
@@ -19,11 +19,11 @@ last_modified: 2026-11-06T22:33:17-07:00
 ---
 # 3-D Ultra Pinball Power!
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
-3-D Ultra Pinball Power! is a 1999 compilation of [[Dynamix|Dynamix, Inc.]]'s 3-D Ultra Pinball games, published by [[Sierra On-Line]] in North America and by Dynamix in the United Kingdom and France[^ref-1][^ref-14][^ref-17]. Despite sharing one title, the North American and European releases had different contents[^ref-16]. The US edition contained 3-D Ultra Pinball 1 through 3 plus The Incredible Machine 3.0 and a demo of 3-D Ultra Minigolf, while the European edition, released later, contained 3-D Ultra Pinball 1 through 4, with NASCAR Pinball included under the name "Turbo Racing"[^ref-16][^ref-5]. The compilation gathered a series that had sold more than half a million copies by 1998[^ref-2][^ref-9]. IGN describes it as a four-CD set[^ref-3]. Sierra's own UK catalogue for 2000/2001 sold it as "Pinball Power - 4 classic pinball products in one great pack, totalling 36 Tables!", listing Fastest Pinball in Space, Creep Night, The Lost Continent and Turbo Racing[^ref-24]. IGN's per-game table counts (5, 4, 15 and 12) add up to the same 36[^ref-3].
+3-D Ultra Pinball Power! is a 1999 compilation of [[Dynamix|Dynamix, Inc.]]'s 3-D Ultra Pinball games[^ref-1][^ref-14]. MobyGames lists it as published by [[Sierra On-Line]] in the United States and by Dynamix in the United Kingdom and France[^ref-17], while the Sierra Chest credits Sierra Attractions[^ref-16]. Despite sharing one title, the North American and European releases had different contents[^ref-16]. The US edition contained 3-D Ultra Pinball 1 through 3 plus The Incredible Machine 3.0 and a demo of 3-D Ultra Minigolf, while the European edition, released later, contained 3-D Ultra Pinball 1 through 4, with NASCAR Pinball included under the name "Turbo Racing"[^ref-16][^ref-5]. The compilation gathered a series that had sold more than half a million copies by 1998[^ref-2][^ref-9]. IGN describes it as a four-CD set[^ref-3]. Sierra's own UK catalogue for 2000/2001 sold it as "Pinball Power - 4 classic pinball products in one great pack, totalling 36 Tables!", listing Fastest Pinball in Space, Creep Night, The Lost Continent and Turbo Racing[^ref-24]. IGN's per-game table counts (5, 4, 15 and 12) add up to the same 36[^ref-3].
 
 The 3-D Ultra Pinball series distinguished itself from traditional arcade pinball simulations by fully embracing the possibilities of digital gaming[^ref-2]. The retail description of the original game put it this way: "Some would call it Impossible Pinball. Not that it is difficult to play, rather that you could never build a pinball machine that could do the type of things that this game does"[^ref-4]. The games featured animation, multiple interconnected tables, and temporary targets such as spaceships, goblins, and dinosaurs appearing throughout gameplay, elements that would be physically impossible in real pinball machines[^ref-2].
 
@@ -208,7 +208,7 @@ The 3-D Ultra Pinball series continued after Power! with 3-D Ultra Pinball: Thri
 ## Downloads
 
 **Purchase / Digital Stores**
-- No Steam or GOG listing as of November 2026
+- No Steam or GOG listing as of December 2026
 - [GOG Dreamlist](https://gog.com/dreamlist/game/3-d-ultra-pinball-1995) (Dreamlist entry for the original 1995 game)
 
 ## See Also
@@ -243,7 +243,7 @@ The 3-D Ultra Pinball series continued after Power! with 3-D Ultra Pinball: Thri
 [^ref-10]: [Dynamix Fandom Wiki – 3-D Ultra Series](https://dynamix.fandom.com/wiki/3-D_Ultra_(series)) – complete series chronology, compilation list, cancelled NFL Pinball
 [^ref-13]: [Sierra Gamers – 3D Ultra](https://www.sierragamers.com/3d-ultra/) – series listing, dates "3D Ultra Pinball Power!" to 1998
 [^ref-14]: [Gamepressure – 3D Ultra Pinball Game Series](https://www.gamepressure.com/games/3d-ultra-pinball-series/z770) – series listing including 3D Ultra Pinball Power (June 30, 1999), Thrillride (October 1, 1999), Creep Night (September 23, 1996) and Lost Continent (May 31, 1997) release dates, Lost Continent 16 tables, Command Post table name, user scores as of October 27, 2026
-[^ref-16]: [Sierra Chest – 3-D Ultra Pinball Power](https://sierrachest.com/index.php?a=games&id=105&fld=general) – US vs EU edition contents, Jeff Tunnell Productions, Unknown/unnamed engine
+[^ref-16]: [Sierra Chest – 3-D Ultra Pinball Power](https://sierrachest.com/index.php?a=games&id=105&fld=general) – US vs EU edition contents, Jeff Tunnell Productions, publisher Sierra Attractions, Unknown/unnamed engine
 [^ref-17]: [MobyGames – 3-D Ultra Pinball: Power! Releases](https://www.mobygames.com/game/12606/3-d-ultra-pinball-power/releases/) – release dates, regions, platforms and publishers
 [^ref-18]: [MobyGames – 3-D Ultra Pinball: Power! Credits (Windows)](https://www.mobygames.com/game/12606/3-d-ultra-pinball-power/credits/windows/) – credits carried over from Creep Night and the original game, memorial dedication
 [^ref-19]: [Mac Game Gate – 3D Ultra Pinball: Creep Night review (Wayback, January 1999)](https://web.archive.org/web/19990127212621/http://www.macgate.torget.se/Games/reviews/Creepnight.html) – Robert Edvardsson's review of the Macintosh demo, "one of the finest pinball simulators" quote
