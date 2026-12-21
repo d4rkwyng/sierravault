@@ -10,7 +10,7 @@ series: Half-Life
 engine: GoldSrc
 protagonist: N/A
 sierra_lineage: Spinoff
-last_updated: '2026-11-19'
+last_updated: '2026-12-21'
 description: Deathmatch Classic (DMC) is a multiplayer first-person shooter that recreates
   Quake's deathmatch in the GoldSrc engine. Valve released it as a free download on
   June 7, 2001, as a mod for the Sierra-published Half-Life; Sierra's July 2001 patch
@@ -19,7 +19,7 @@ tags: [2000s, half-life, shooter, sierra]
 ---
 # Deathmatch Classic
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -292,7 +292,7 @@ Rock Paper Shotgun framed Deathmatch Classic as "a cover version of another deve
 [^ref-26]: [Steam Community – Deathmatch Classic Update released (July 31, 2013; Wayback)](https://web.archive.org/web/20160216043908/http://steamcommunity.com/games/40/announcements/detail/1603565219462494873) – SteamPipe conversion, "Added support for Mac OS X and Linux operating systems"
 [^ref-27]: [PC Zone #106 (September 2001) – Internet Archive](https://archive.org/details/PC_Zone_106_September_2001) – Modwatch: "HALF-LIFE DEATHMATCH CLASSIC (ON THE CD)"; "arrived too late to be reviewed in the Modwatch section"
 [^ref-28]: [Wikipedia – List of GoldSrc mods](https://en.wikipedia.org/wiki/List_of_GoldSrc_mods) – Deathmatch Classic: "released on June 7, 2001, and included in an update to Half-Life a month later. OS X and Linux ports ... through Steam in August 2013."
-[^ref-29]: [Steam News API – Deathmatch Classic (app 40)](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=40&count=50) – Steam Community announcements: gid 3819571008260757964 (March 29, 2013), "Deathmatch Classic is now available as a Beta. This beta adds Linux and OS X support."; gid 2078825132647752775 (July 10, 2017), "Fixed crash when entering certain malformed strings into the game console."; gid 2444779293780549691 (August 21, 2018), "Fixed bug in skybox image loading"; gid 2426802221737652647 (October 8, 2019), "A Half-Life update is now available that affects Deathmatch Classic through shared resources."
+[^ref-29]: [Steam news feed – Deathmatch Classic (app 40)](https://store.steampowered.com/feeds/news/app/40/) – Steam Community announcements: gid 3819571008260757964 (March 29, 2013), "Deathmatch Classic is now available as a Beta. This beta adds Linux and OS X support."; gid 2078825132647752775 (July 10, 2017), "Fixed crash when entering certain malformed strings into the game console."; gid 2444779293780549691 (August 21, 2018), "Fixed bug in skybox image loading"; gid 2426802221737652647 (October 8, 2019), "A Half-Life update is now available that affects Deathmatch Classic through shared resources."
 [^ref-30]: [Valve Developer Community – Deathmatch Classic](https://developer.valvesoftware.com/wiki/Deathmatch_Classic) – ThreeWave CTF and Source port planned but abandoned, source code in the Half-Life SDK `dmc` subdirectory, Steam conversion to a paid game with CD-key grandfathering
 [^ref-31]: [ValveSoftware/halflife – dmc directory (GitHub)](https://github.com/ValveSoftware/halflife/tree/master/dmc) – Half-Life SDK repository folder containing cl_dll, dlls and pm_shared for Deathmatch Classic
 [^ref-32]: [Steam Community Discussions – "I miss when people would play this game." (September 8, 2025)](https://steamcommunity.com/app/40/discussions/0/591781816976946491/) – "The bots are nice and all but I do really miss when people would ACTUALLY play this game and join up the servers."
