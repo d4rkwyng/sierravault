@@ -11,14 +11,14 @@ series: "IndyCar Racing"
 engine: null
 protagonist: null
 sierra_lineage: "Sierra Label (Papyrus)"
-last_updated: '2026-11-12'
+last_updated: '2026-12-21'
 description: "Indianapolis 500: The Simulation is Papyrus Design Group's first game, a 1989 Indy car racing simulation published by Electronic Arts for MS-DOS and later the Amiga."
 tags: [1980s, racing, simulation, papyrus, electronic-arts, indycar, david-kaemmer]
 composer: ["Rob Hubbard"]
 ---
 # Indianapolis 500: The Simulation
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -32,7 +32,7 @@ Reviewers in 1990 rated it highly. *Computer Gaming World* called it "a hyper-re
 > **Developer:** [[Papyrus Design Group]][^ref-1]
 > **Designer:** [[Dave Kaemmer|David Kaemmer]][^ref-2]
 > **Publisher:** [[Electronic Arts]] (Ocean / The Hit Squad budget re-release, UK, 1993)[^ref-3]
-> **Engine:** Proprietary 3D polygon engine (unnamed)[^ref-1][^ref-14]
+> **Engine:** 3D polygon graphics; no engine name documented[^ref-1][^ref-14]
 > **Platforms:** MS-DOS, Amiga[^ref-3]
 > **Release Year:** 1989 (MS-DOS); 1990 (Amiga)[^ref-3]
 > **Series:** IndyCar Racing (Papyrus)
@@ -90,7 +90,7 @@ Electronic Arts' 1990–91 catalogue quoted *Automobile Magazine*: "This might b
 
 ### Modern Assessment
 
-MobyGames lists a critic average of 84% from 22 reviews and a Moby Score of 7.6.[^ref-1] *Computer Gaming World* ranked the game 122nd in "The Top 150 Games Of All Time", a feature in its November 1996 issue.[^ref-8] GameSpot's 2004 history of Papyrus, by Gord Goble, said it is "generally and justifiably regarded as the PC's first true auto racing simulation". Goble also noted that Geoff Crammond's *Revs* (1986) had already offered a semi-realistic driving model on the Commodore 64.[^ref-9]
+As of December 2026, MobyGames lists a critic average of 85% from 23 reviews and a Moby Score of 7.7. Its highest DOS scores include 100% from *PC Leisure* and 96% from *Computer and Video Games*.[^ref-1] The Amiga budget re-release divided reviewers in January 1994: *Amiga Power* gave it 85%, *Amiga Force* 44%.[^ref-13] *Computer Gaming World* ranked the game 122nd in "The Top 150 Games Of All Time", a feature in its November 1996 issue, saying that "the nascent Papyrus redefined the racing sim on the PC and Amiga" with a game that let players "go backwards on the Indianapolis 'Brickyard' for the first time".[^ref-8] GameSpot's 2004 history of Papyrus, by Gord Goble, said it is "generally and justifiably regarded as the PC's first true auto racing simulation". Goble also noted that Geoff Crammond's *Revs* (1986) had already offered a semi-realistic driving model on the Commodore 64.[^ref-9]
 
 Later retrospectives agree. Top Gear's Mike Channell wrote in 2021 that the game "could make a reasonable claim to being the first proper PC sim", though he compared its crowds to "the world's most painful magic eye puzzle".[^ref-15] The Highway Forever blog wrote in 2016 that "like all the best simulators, Indianapolis 500 balances accessibility and realism very well". The same post called the DOS engine sound "a swarm of angry, metallic hornets" and found the computer drivers "a bit clumsy".[^ref-16]
 
@@ -173,7 +173,7 @@ Indianapolis 500: The Simulation was Papyrus Design Group's first game. Its phys
 
 ## References
 
-[^ref-1]: [MobyGames – Indianapolis 500: The Simulation](https://www.mobygames.com/game/5/indianapolis-500-the-simulation/) – December 1989 DOS release, Papyrus developer, EA/Ocean publishers, official description (33 cars, setup options, race lengths, qualifying), critic average 84% (22), Moby Score 7.6, compilations
+[^ref-1]: [MobyGames – Indianapolis 500: The Simulation](https://www.mobygames.com/game/5/indianapolis-500-the-simulation/) – December 1989 DOS release, Papyrus developer, EA/Ocean publishers, official description (33 cars, setup options, race lengths, qualifying), critic average 85% (23), Moby Score 7.7 (December 2026), compilations
 [^ref-2]: [MobyGames – Indianapolis 500: The Simulation, DOS credits](https://www.mobygames.com/game/5/indianapolis-500-the-simulation/credits/dos/) – Kaemmer (lead design, lead programming), Garcia, Aguilar, Fong, Hubbard, Hilleman, Cronce
 [^ref-3]: [MobyGames – Indianapolis 500: The Simulation, releases](https://www.mobygames.com/game/5/indianapolis-500-the-simulation/releases/) – DOS Dec 1989 (US), Amiga 1990 (US), Brazil Dec 1990 (Brasoft), UK 1993 budget re-release (Ocean / The Hit Squad)
 [^ref-4]: [Wikipedia – Indianapolis 500: The Simulation](https://en.wikipedia.org/wiki/Indianapolis_500:_The_Simulation) – first Papyrus game, player's car replacing Rich Vogler on the 1989 grid, Amiga version details (single disk, mouse control, 512 KB for replays)
