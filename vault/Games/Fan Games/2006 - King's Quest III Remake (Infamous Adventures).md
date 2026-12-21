@@ -10,13 +10,13 @@ series: King's Quest
 engine: Adventure Game Studio
 protagonist: Gwydion (Prince Alexander)
 sierra_lineage: Fan Project
-last_updated: '2026-11-15'
+last_updated: '2026-12-21'
 description: 'King''s Quest III: To Heir Is Human is a free 2006 fan remake of Sierra On-Line''s 1986 adventure, rebuilt by Infamous Adventures in Adventure Game Studio with redrawn graphics, a point-and-click interface, new music and a voice pack.'
 tags: [2000s, adventure, king-s-quest, sierra]
 ---
 # King's Quest III: To Heir Is Human (Infamous Adventures Remake)
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ The game follows Gwydion, a young man held as a slave by the cruel wizard Manann
 
 Players must help Gwydion discover the wizard's secret spells and use Manannan's own magic against him to break free[^ref-22]. In the original, one small typo while casting a spell could send Gwydion to his untimely demise[^ref-2]. The remake removes that hazard: spells are prepared and cast automatically once the player has gathered all the ingredients[^ref-21].
 
-Once Manannan is defeated, Gwydion leaves Llewdor by ship, escapes the pirates who crew it, and crosses into Daventry[^ref-22]. An oracle has told him that he is really Prince Alexander of Daventry, kidnapped as a child, and that his sister Rosella is about to be sacrificed to a three-headed dragon[^ref-22]. The remake follows the original plot closely, adding a new prologue that shows one interpretation of how Gwydion was kidnapped and a scene between Manannan and his brother Mordack[^ref-21][^ref-19]. It also adds a special ending for players who finish with full points[^ref-18].
+Once Manannan is defeated, Gwydion leaves Llewdor by ship, escapes the pirates who crew it, and crosses into Daventry[^ref-22]. An oracle has told him that he is really Prince Alexander of Daventry, kidnapped as a child, and that his sister Rosella is about to be sacrificed to a three-headed dragon[^ref-22]. The remake follows the original plot closely, adding a new prologue that shows one interpretation of how Gwydion was kidnapped and a scene between Manannan and his brother Mordack[^ref-21]. It also adds a special ending for players who finish with full points[^ref-18].
 
 ## Gameplay
 
