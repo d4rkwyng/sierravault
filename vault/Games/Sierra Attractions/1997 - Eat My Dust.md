@@ -10,7 +10,7 @@ series: Sierra Attractions
 engine: Catalina 3D
 protagonist: Player-selected driver
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: '**Eat My Dust** is a 3D racing game developed by Davidson &
   Associates, its Funnybone Interactive studio, and Van Duyne Engineering, and published
   by Sierra On-Line for Windows 95. It was aimed at players aged eight and up, and
@@ -19,7 +19,7 @@ tags: [1990s, racing, sierra, sierra-attractions]
 ---
 # Eat My Dust
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -57,7 +57,7 @@ Players choose one of four terrains and an easy, medium or hard track layout[^re
 An optional "Road Hog" character in a clownish car interferes with all racers[^ref-4][^ref-11]. Two players can race on one computer in split-screen mode[^ref-4][^ref-15]. Two-player races over the internet were also supported, free of charge apart from the player's own internet access fees, but that service is no longer active[^ref-4][^ref-13][^ref-26][^ref-28]. Custom tracks required the Kid's Track Editor, which was not on the game CD but was "available Jan. '97 on the Eat My Dust Web site", according to the manual[^ref-10][^ref-4][^ref-15]. Davidson's site in February 1997 offered the track editor as a download for owners of the game, and Sierra's Winter 1997 Buyer's Guide advertised the same download[^ref-26][^ref-27].
 
 ### Puzzles and Mechanics
-Each car carries unusual weapons that hinder opponents, and more ammunition can be picked up during a race[^ref-2][^ref-15]. Electric Playground listed rubber chickens, golf balls, slime balls and bees[^ref-13]. Gamer's Zone noted rubber chickens, beehives and golf bags lying on the road to be collected[^ref-11]. Drivers shout catchphrases during races, which can be switched off[^ref-15][^ref-4]. Players can also send "taunts" to internet opponents[^ref-11].
+Each car carries unusual weapons that hinder opponents, and more ammunition can be picked up during a race[^ref-2][^ref-15]. Electric Playground listed rubber chickens, golf balls, slime balls and bees[^ref-13]. Gamer's Zone noted rubber chickens, beehives and golf bags lying on the road to be collected[^ref-11]. Drivers shout catchphrases during races, which can be switched off[^ref-15][^ref-4]. Players can also send "taunts" to internet opponents[^ref-11]. The manual says that giant springs on some courses let a car "jump several car lengths ahead on the track", and that a Hall of Fame lists the ten best times for each track[^ref-10].
 
 ## Reception
 
@@ -68,6 +68,9 @@ Each car carries unusual weapons that hinder opponents, and more ammunition can 
 | Games Domain | — | No numeric score; "Seen it done better before"[^ref-15] |
 | Gamer's Zone | 3 globes | "A nice little offering"; overall score shown as three globe images, which Wikipedia gives as 3 out of 5[^ref-11][^ref-9] |
 | Electric Playground | 3/10 | "Just not very much fun"[^ref-13] |
+| Gamecenter | 70% | Score as listed by MobyGames[^ref-33] |
+| CNET | 60% | Score as listed by MobyGames[^ref-33] |
+| MobyGames critic average | 55% | 4 ratings, December 2026: the two above plus Gamer's Zone (60%) and Electric Playground (30%)[^ref-33] |
 | Home of the Underdogs | 6.71 | User rating (7 votes)[^ref-3] |
 | MyAbandonware | 4.45/5 | User rating (11 votes, as of October 29, 2026)[^ref-14] |
 
@@ -141,7 +144,7 @@ The game also circulated on magazine cover discs. The Brazilian *Revista do CD-R
 ## Downloads
 
 **Purchase / Digital Stores**
-- No current store listing on Steam or GOG (as of November 2026)
+- No current store listing on Steam or GOG (as of December 2026)
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/eat-my-dust-dl6)
@@ -180,3 +183,4 @@ The game also circulated on magazine cover discs. The Brazilian *Revista do CD-R
 [^ref-30]: [*Mundo do CD-ROM* no. 07, May 1997 (Internet Archive)](https://archive.org/details/MCDROM007) – cover-CD contents list: "Eat My Dust"
 [^ref-31]: [*Disney Adventures*, January 1997 (Internet Archive)](https://archive.org/details/disney-adventures-magazine-volume-07-number-03-january-1997) – Sierra advertisement: "FREE* head-to-head play via the Internet", www.eatmydust.com, "A CD-ROM GAME for Windows 95 Pentium 90", © 1996 Davidson & Associates
 [^ref-32]: [*Revista do CD-ROM* no. 21, April 1997, pp. 15–16 (Internet Archive)](https://archive.org/details/revista-do-cdrom-021) – feature on the cover-CD game: "selecione Single Player (a opção disponível nesta versão)"; Windows 95, Pentium 90, 8 MB, 256 colors
+[^ref-33]: [MobyGames - Eat My Dust critic reviews](https://www.mobygames.com/game/42140/eat-my-dust/reviews/) – Gamecenter 70%, World Village (Gamer's Zone) 60%, CNET 60%, Electric Playground 30%; average 55%
