@@ -10,7 +10,7 @@ series: Standalone
 engine: Proprietary (DOS)
 protagonist: Player-created company president
 sierra_lineage: Sierra Published
-last_updated: '2026-11-16'
+last_updated: '2026-12-21'
 composer: [Christopher J. Denman, Jason P. Rinaldi]
 description: Detroit is a turn-based business simulation game that places players
   in charge of a fledgling automobile company starting in 1908, the year the Ford
@@ -19,7 +19,7 @@ tags: [1990s, sierra, simulation, standalone]
 ---
 # Detroit
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -206,7 +206,7 @@ Home of the Underdogs gave the game "two thumbs up," describing it as emphasizin
 
 **Purchase / Digital Stores**
 - Not currently available for digital purchase
-- No GOG or Steam listing as of November 2026
+- No GOG or Steam listing as of December 2026
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/detroit-1ln)
