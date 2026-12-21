@@ -10,19 +10,19 @@ series: Leisure Suit Larry
 engine: "Custom (Hoyle-based)"
 protagonist: Larry Laffer
 sierra_lineage: Spinoff
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: "*Leisure Suit Larry's Casino* is a casino simulation spinoff released by Sierra On-Line in 1998, featuring Larry Laffer as the manager of his own gambling resort with both single-player and online multiplayer gameplay."
 tags: [1990s, casino, al-lowe, leisure-suit-larry, sierra, spinoff, multiplayer]
 ---
 # Leisure Suit Larry's Casino
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
 *Leisure Suit Larry's Casino* is a casino simulation game developed and published by Sierra On-Line, released on June 30, 1998 for Windows (MobyGames gives July 17, 1998 for the US release;[^ref-2] IGN's database gives June 15, 1998,[^ref-5] and Game Over Online's review is dated June 16, 1998[^ref-27]).[^ref-1] The game is a spinoff from the main Leisure Suit Larry adventure series: Sierra's promotional site announced that Larry Laffer "has been named manager of his very own Vegas-style gaming resort."[^ref-17] Series creator [[Al Lowe]] is credited as designer, writer and director,[^ref-2] and his 1997 design document describes the game as using "the existing Hoyle's Casino code base as a starting point for a totally new product."[^ref-18]
 
-The official description lists five casino games, three party games, a full gift shop, three restaurants, three bars, and "a few surprises."[^ref-2] Players picked a persona from characters of earlier Larry games and could play against computerized opponents drawn from those games, or against live opponents via WON, which Sierra's site called "Cendant's on-line gaming service."[^ref-17] Cendant was Sierra's parent company at the time,[^ref-19] and online play was free.[^ref-6][^ref-17]
+The official description lists five casino games, three party games, a full gift shop, three restaurants, three bars, and "a few surprises."[^ref-2] Players picked a persona from characters of earlier Larry games and could play against computerized opponents drawn from those games, or against live opponents via WON, which Sierra's site called "Cendant's on-line gaming service."[^ref-17] Cendant was Sierra's parent company at the time,[^ref-19] and online play was free.[^ref-6][^ref-17] Sierra advertised the package at $34.95.[^ref-17]
 
 The game's roots go back to "LarryLand," a Lowe concept that was eventually realized only in part on The Sierra Network (TSN), later known as ImagiNatioN (INN).[^ref-3][^ref-18] The game was included in *Leisure Suit Larry: The Ultimate Pleasure Pack* (1999), a four-CD compilation that added *Larry's Casino* and the full *Love for Sail!* to the contents of the earlier Larry collection.[^ref-7][^ref-16]
 
@@ -97,7 +97,9 @@ IGN's Chris Buckman scored the game 6.2/10 ("Okay") in a review whose URL is dat
 
 Metacritic has no Metascore for the game. Its summary blurb, reprinted from GameSpot's review by Tahsin Shamma, calls the pairing of the Larry franchise and a casino game "a match made in sleaze heaven."[^ref-8][^ref-26]
 
-GameSpot scored it 6.1 ("Fair"), calling it "more of a virtual casino simulation than a gambling game" and noting that the online party games "do offer some fun," with *Say What?!* the most entertaining.[^ref-26] Game Over Online's reviewer "Stikman" scored it 47% on June 16, 1998, saying it "just seems to be a pretty generic casino game"; he could not get online play to work ("the on-line option did nothing") and found the Wheel of Fortune table "under construction."[^ref-27]
+GameSpot scored it 6.1 ("Fair"), calling it "more of a virtual casino simulation than a gambling game" and noting that the online party games "do offer some fun," with *Say What?!* the most entertaining. Its bottom line was blunt: "If you're looking for a good casino game, this definitely isn't it."[^ref-26] Game Over Online's reviewer "Stikman" scored it 47% on June 16, 1998, saying it "just seems to be a pretty generic casino game"; he could not get online play to work ("the on-line option did nothing") and found the Wheel of Fortune table "under construction."[^ref-27]
+
+MobyGames' ten critic scores run from 100% (*PC Joker*) down to 55% (*Gaming Entertainment Monthly*). Between them are Gamezilla (81%), the German *PC Games* and *PC Action* (70% each), *Reset* (70%), the German *PC Player* (68%), IGN (62%), *Computer Gaming World* (60%) and *Power Play* (58%).[^ref-28]
 
 ### Modern Assessment
 
@@ -108,7 +110,8 @@ Hardcore Gaming 101 found that "other than the constantly-playing Larry theme so
 - **GameSpot:** 6.1 ("Fair")[^ref-26]
 - **Game Over Online:** 47%[^ref-27]
 - **IMDb:** about 6.4/10 (a few dozen ratings)[^ref-1]
-- **MobyGames:** critics 69% (10 ratings); players 3.4/5 (11 ratings)[^ref-2]
+- **Computer Gaming World:** 60% (as listed by MobyGames)[^ref-28]
+- **MobyGames:** critics 69% (10 ratings); players 3.4/5 (11 ratings), as of December 2026[^ref-28]
 
 ## Development
 
@@ -241,3 +244,4 @@ The game was originally released on CD-ROM for Windows and is occasionally avail
 [^ref-26]: [Leisure Suit Larry's Casino Review – GameSpot (Wayback, 2019)](https://web.archive.org/web/20191112114920/https://www.gamespot.com/reviews/leisure-suit-larrys-casino-review/1900-2535683/) – Tahsin Shamma's review (6.1 "Fair"): "match made in sleaze heaven" lede, five casino games, online party games
 [^ref-27]: [Leisure Suit Larry Casino – Game Over Online (Wayback, 2011)](https://web.archive.org/web/20111122071055/http://www.game-over.com/reviews/pc/Leisure_Suit_Larry_Casino.html) – "Stikman" review dated June 16, 1998 (47%): generic casino game, online option did nothing, Wheel of Fortune under construction
 [^ref-21]: [Is Larry Dead? – Al Lowe](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – Lowe: "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8"
+[^ref-28]: [Leisure Suit Larry's Casino – MobyGames critic reviews](https://www.mobygames.com/game/1707/leisure-suit-larrys-casino/reviews/) – ten critic scores, average 69%; player average 3.4/5
