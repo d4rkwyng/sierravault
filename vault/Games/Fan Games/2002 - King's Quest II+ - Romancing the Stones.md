@@ -10,7 +10,7 @@ series: King's Quest
 engine: Adventure Game Studio
 protagonist: King Graham
 sierra_lineage: Fan Project
-last_updated: '2026-11-12'
+last_updated: '2026-12-21'
 description: 'King''s Quest II: Romancing the Stones is a fan-made remake of Sierra''s
  1985 classic *King''s Quest II: Romancing the Throne*, developed and released free
  of charge by AGD Interactive in 2002.'
@@ -19,7 +19,7 @@ composer: [Tom Lewandowski, Dianne Lewandowski]
 ---
 # King's Quest II: Romancing the Stones
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -69,11 +69,17 @@ AGD Interactive's FAQ says players who know the original should not expect an ea
 
 ### Contemporary Reviews
 
-As a free fan project, Romancing the Stones received limited commercial review coverage. Within the Adventure Game Studio community, it won six categories at the 2002 AGS Awards: Best Game Created with AGS, Best Story, Best Animation, Best Music, Best Scripting and Best AGS Documentation[^ref-27]. It was also a nominee, without winning, in Best Dialogue Scripting, Best Supporting Character (for Hagatha and Caldaur), Best Gameplay, Best Puzzles, Best Room Art, Best Character Art and Best Sound Effects[^ref-27]. Wikipedia's article on AGD Interactive reports that Sierra fans greeted the KQ1 and KQ2 remakes with enthusiasm[^ref-1].
+Although it was a free fan project, Romancing the Stones was reviewed by several adventure game sites. Dimitris Manos, in a review first published in the December 2002 issue of *The Inventory* and reprinted by *Just Adventure*, gave it an A and called it "Definitely the best fan-made project made so far". He also noted that it had no voice pack at release and that the version he played had "a couple of bugs"[^ref-40]. MobyGames lists a critic average of 91% from seven ratings as of December 2026, ranging from 100% (*Just Adventure*, Abandonia Reloaded and GameHippo.com) to 80% (*Quandary* and Jeuxvideo.com)[^ref-43].
+
+Within the Adventure Game Studio community, it won six categories at the 2002 AGS Awards: Best Game Created with AGS, Best Story, Best Animation, Best Music, Best Scripting and Best AGS Documentation[^ref-27]. It was also a nominee, without winning, in Best Dialogue Scripting, Best Supporting Character (for Hagatha and Caldaur), Best Gameplay, Best Puzzles, Best Room Art, Best Character Art and Best Sound Effects[^ref-27]. Wikipedia's article on AGD Interactive reports that Sierra fans greeted the KQ1 and KQ2 remakes with enthusiasm[^ref-1].
 
 ### Modern Assessment
 
-In a 2010 unranked roundup of 30 commercial games released for free, *GamesRadar* (Tyler Nagata) included AGD Interactive's King's Quest and King's Quest II remakes in a single combined entry, headed "King's Quest II: Romancing the Throne"[^ref-35]. Hardcore Gaming 101 concluded that "there's no doubt that the remake is a more engrossing, and ultimately much more enjoyable product," while noting that "some fans have expressed annoyance with the way the writers played with the King's Quest canon"[^ref-11]. On March 3, 2011, the Waterloo-Cedar Falls *Courier* ran Alan Simmer's article "'King's Quest' fan games recall – and rewrite – the good old days"; the article body is behind a paywall and could not be checked for this page[^ref-28].
+In a 2010 unranked roundup of 30 commercial games released for free, *GamesRadar* (Tyler Nagata) included AGD Interactive's King's Quest and King's Quest II remakes in a single combined entry with its Quest for Glory II remake[^ref-35].
+
+Shuva Raha reviewed the game for *Adventure Gamers* on May 2, 2011, calling it "an inspired remake" but "not a perfect game, hobbled in places by vague gameplay, clunky navigation, far too much clueless walking around, and a reliance on sheer luck to trigger randomly-initiated events"[^ref-41]. For fans of classic adventures, Raha concluded, "the numerous moments of brilliance and nostalgia are sure to far outweigh the occasional stretches of frustration"[^ref-42]. The AGS website's panel wrote that Sierra's original "was rather lacking, but this remake brings it up to date"[^ref-29].
+
+Hardcore Gaming 101 concluded that "there's no doubt that the remake is a more engrossing, and ultimately much more enjoyable product," while noting that "some fans have expressed annoyance with the way the writers played with the King's Quest canon"[^ref-11]. On March 3, 2011, the Waterloo-Cedar Falls *Courier* ran Alan Simmer's article "'King's Quest' fan games recall – and rewrite – the good old days" (paywalled)[^ref-28].
 
 By September 2010, AGD Interactive reported the remake had been downloaded over 510,400 times[^ref-23]. MobyGames and LaunchBox both catalogue the game, with MobyGames listing Windows, Linux and Macintosh releases[^ref-6][^ref-20].
 
@@ -201,8 +207,12 @@ AGD Interactive's *King's Quest III Redux* (2011) continues the non-canon plot a
 [^ref-32]: [AGD Interactive – Designer Journals 2003](https://agdinteractive.com/development/2003_Journals.html) – December 10, 2003 rename to AGDI; first-year download statistics (December 3, 2003)
 [^ref-33]: [AGD Interactive – Behind the Scenes: Creating Kolyma in 3D](https://www.agdinteractive.com/games/kq2/extras/Kolyma3D.html) – Brandon Klassen (Relight) on the opening cutscene: 3D Studio Max 4, just over one minute, nearly a year
 [^ref-34]: [AGD Interactive – Newsletter #7](https://agdinteractive.com/development/newsletter7.html) – version 3.0 release: lip-sync for over 1000 spoken lines, narration by John Bell
-[^ref-35]: [GamesRadar – 30 commercial games released for FREE](https://web.archive.org/web/20101227061611/http://www.gamesradar.com/f/30-commercial-games-released-for-free/a-20100202122153157099/p-3) – Tyler Nagata, 2010 (Wayback copy, December 27, 2010); unranked list, AGDI remakes as one combined entry
+[^ref-35]: [GamesRadar – 30 commercial games released for FREE](https://web.archive.org/web/20101227061611/http://www.gamesradar.com/f/30-commercial-games-released-for-free/a-20100202122153157099/p-3) – Tyler Nagata, 2010 (Wayback copy, December 27, 2010); unranked list, AGDI's King's Quest, King's Quest II and Quest for Glory II remakes as one combined entry
 [^ref-36]: [AGD Interactive – King's Quest II Character List](https://www.agdinteractive.com/games/kq2/hints/characterlist.html) – Gervain as Prime Minister, The Father and the black cloak society
 [^ref-37]: [AGD Interactive – King's Quest II Odds & Eggs](https://www.agdinteractive.com/games/kq2/hints/oddseggs.html) – anagrams, Ludwig II, Possum Magic
 [^ref-38]: [AGD Interactive – King's Quest II Hints](https://www.agdinteractive.com/games/kq2/hints/hints.html) – hint document; "nearly 85% of the puzzles have been altered"
 [^ref-39]: [Adventure Classic Gaming – Britney Brimhall (Himalaya Studios) interview](http://web.archive.org/web/20241207072147/http://www.adventureclassicgaming.com/index.php/site/interviews/210/) – posted May 26, 2006 (Wayback copy, December 7, 2024); Vivendi Universal contact and permission to create the remakes
+[^ref-40]: [Just Adventure – King's Quest II VGA review, by Dimitris Manos](https://web.archive.org/web/20101206220813/http://justadventure.com/reviews/KQ2/KingsQuest2.shtm) – reprinted February 24, 2003, from the December 2002 issue of The Inventory; final grade A (Wayback copy, December 6, 2010)
+[^ref-41]: [Adventure Gamers – King's Quest II: Romancing the Stones review, by Shuva Raha, page 1](https://web.archive.org/web/20110505061224/http://www.adventuregamers.com/article/id,1300) – May 2, 2011 (Wayback copy, May 5, 2011)
+[^ref-42]: [Adventure Gamers – King's Quest II: Romancing the Stones review, by Shuva Raha, page 2](https://web.archive.org/web/20110505061224/http://www.adventuregamers.com/article/id,1300/p,2) – conclusion (Wayback copy, May 5, 2011)
+[^ref-43]: [MobyGames – King's Quest II: Romancing the Stones, critic reviews](https://www.mobygames.com/game/8028/kings-quest-ii-romancing-the-stones/reviews/) – seven critic ratings, average 91%
