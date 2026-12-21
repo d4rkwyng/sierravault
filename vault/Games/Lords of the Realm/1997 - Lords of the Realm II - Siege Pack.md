@@ -10,7 +10,7 @@ series: Lords of the Realm
 engine: Unknown
 protagonist: Medieval Lord (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: 'Lords of the Realm II: Siege Pack is the official expansion pack to
   Lords of the Realm II, developed by Impressions Games and released in June 1997
   by Sierra On-Line, adding a Skirmish mode, new castles and battle maps, Internet
@@ -19,7 +19,7 @@ tags: [1990s, lords-of-the-realm, sierra, strategy]
 ---
 # Lords of the Realm II: Siege Pack
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -87,6 +87,8 @@ Robert Mayer reviewed the pack for *Computer Game Entertainment* in October 1997
 
 *Ultimate PC* (issue 2, October 1997) listed the pack at £9.99 and rated its value for money ££[^ref-26]. It found the real-time battles "still dogged by a computer AI that displays complete incompetence," but said: "These new multi-player features on the Siege Pack give the game a whole new lease of life"[^ref-26]. Its advice to players without a modem who wanted a better single-player game was blunt: "forget it!"[^ref-26]
 
+*PC Games* named the Siege Pack runner-up to Ritual Entertainment's Quake mission pack *Scourge of Armagon* in the add-on category of its 1997 Editors' Choice Awards, published in February 1998[^ref-31].
+
 ### Modern Assessment
 
 Home of the Underdogs reviewed the pack favourably, calling it "An excellent expansion to one of the best medieval strategy games ever made" and concluding: "If only more expansion packs today gave as much bang for your buck. Two thumbs up, way up!"[^ref-13] Its user rating stands at 8.19 from 142 votes[^ref-13]. On Amazon, the product listing shows 4.0 out of 5 stars from 9 customer ratings[^ref-5].
@@ -145,3 +147,4 @@ The Siege Pack remains available today as part of digital re-releases: the Steam
 [^ref-28]: [Computer Gaming World, Issue 160, November 1997, p. 248 - online gaming services list (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_160/page/n251) – Sierra Internet Gaming System (SIGS) lists Lords of the Realm 2 Siege Pack among its games
 [^ref-29]: [Sierra On-Line - Impressions Announces: The Lords Royal Collection (Wayback Machine)](https://web.archive.org/web/19980214045908/http://sierra.com/info/press/0066.html) – 4 CD-ROM pack, $54.99, Macintosh version combining Lords of the Realm II and the Siege Pack; 350,000 units
 [^ref-30]: [Wikipedia – Lords of the Realm III](https://en.wikipedia.org/wiki/Lords_of_the_Realm_III) – infobox: publisher Sierra Entertainment
+[^ref-31]: [PC Games, February 1998 (Internet Archive)](https://archive.org/details/pc-games-february-1998) – Editors' Choice Awards: Scourge of Armagon entry followed by "Runner-up: Lords of the Realm II Siege Pack (Sierra On-Line)"
