@@ -11,14 +11,14 @@ series: "Playtoons"
 engine: "Gob"
 protagonist: "Blue Bear"
 sierra_lineage: "Sierra Label (Coktel)"
-last_updated: "2026-11-12"
+last_updated: "2026-12-21"
 description: "Playtoons 5: The Stone of Wakan (La Pierre de Wakan) is the fifth and last numbered Playtoons story from Coktel Vision: an interactive Wild West storybook about a young Native American named Blue Bear, plus the series' shared cartoon construction kit."
 tags: [1990s, adventure, edutainment, coktel, playtoons, sierra]
 composer: ["Studio Big Wheels"]
 ---
 # Playtoons 5: The Stone of Wakan
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -71,17 +71,17 @@ The kit is shared across the series. The manual explains that it combines the el
 
 The German magazine *PC Joker* reviewed *Der Stein von Wakan* in September 1996. It praised the easy controls and on-line help, and praised its "nahezu oscarverdächtigen Präsentation" ("almost Oscar-worthy presentation"). Its verdict was 81%, with 74% for presentation, 80% for handling, and 82% each for interaction and motivation; it rated the game for ages 4 to 10.[^ref-12]
 
-*PCMania* in Spain (issue 56, reviewed by Óscar Santos) praised the series' good graphics and smooth animation. It wrote that Coktel had not neglected "ni un solo detalle" ("a single detail"). It also singled out the way owning several titles builds up a large shared library of images and characters. The magazine's spec box rates the game 84 ("Valoración 84", category "Coktel Educativo").[^ref-13]
+*PCMania* in Spain (issue 56, June 1997, reviewed by Óscar Santos) praised the series' good graphics and smooth animation. It wrote that Coktel had not neglected "ni un solo detalle" ("a single detail"). It also singled out the way owning several titles builds up a large shared library of images and characters. The magazine's spec box rates the game 84 ("Valoración 84", category "Coktel Educativo").[^ref-13]
 
 | Publication | Date | Score | Notes |
 |-------------|------|-------|-------|
 | *MacFormat* (UK) | May 1996 | 88% | Joint rating shared with *Playtoons 4: The Mandarine Prince*[^ref-11] |
 | *PC Joker* (Germany) | September 1996 | 81% | Ages 4 to 10[^ref-12] |
-| *PCMania* (Spain) | issue 56 | 84 | "Valoración 84", Coktel Educativo[^ref-13] |
+| *PCMania* (Spain) | June 1997 (issue 56) | 84 | "Valoración 84", Coktel Educativo[^ref-13] |
 
 ### Modern Assessment
 
-The game has received little attention since. MobyGames lists no critic or player reviews.[^ref-4] ScummVM's wiki marks it unsupported, and its compatibility list does not include it, though the Gob engine source (`gob.h` and `tables_playtoons.h`) lists French and German Playtoons 5 entries.[^ref-9][^ref-18][^ref-22][^ref-17]
+The game has received little attention since. MobyGames lists one critic score, 70% from the French magazine *PC Fun* for the Windows version, and no player reviews.[^ref-4] ScummVM's wiki marks it unsupported, and its compatibility list does not include it, though the Gob engine source (`gob.h` and `tables_playtoons.h`) lists French and German Playtoons 5 entries.[^ref-9][^ref-18][^ref-22][^ref-17]
 
 ## Development
 
@@ -113,9 +113,9 @@ The cast differed by language. The French manual credits Pierre-Alain de Garrigu
 | French (*La Pierre de Wakan*) | December 1995 | Windows / Mac | Coktel Vision. Disc mastering code dated 12 December 1995[^ref-10][^ref-3] |
 | German (*Der Stein von Wakan*) | 1996 | Windows / Mac | Sierra On-Line, distributed by Sierra Coktel Deutschland[^ref-3]. An Internet Archive disc image of the German hybrid PC/Mac CD-ROM gives a mastering date of 26 February 1996[^ref-23]. *PC Spiel* (September 1996, p. 41) captioned it "Der Stein von Wakan ist das jüngste Programm aus der Playtoons-Serie und entführt in den Wilden Westen" ("The Stone of Wakan is the newest program in the Playtoons series and takes you to the Wild West")[^ref-20] |
 | English (*The Stone of Wakan*) | c. 1996 | PC / Mac | EU English slipcover box recorded by the Sierra Chest; listed by a UK retailer at £16.50 in May 1996. *MacFormat* (May 1996) also reviewed a UK Mac edition at £24.99, with Sierra as the UK contact; its December 1996 ratings table lists £28[^ref-6][^ref-15][^ref-11][^ref-21] |
-| Spanish (*La Piedra de Wakan*) | May 1996 | Windows | Distributed by Coktel Educative. *Super PC* no. 35 (May 1996) called it, with *Playtoons 4*, one of the "más recientes novedades" ("most recent new releases") for ages 4 to 10[^ref-19]. Reviewed by *PCMania*; English/Spanish text[^ref-13] |
+| Spanish (*La Piedra de Wakan*) | May 1996 | Windows | Distributed by Coktel Educative. *Super PC* no. 35 (May 1996) called it, with *Playtoons 4*, one of the "más recientes novedades" ("most recent new releases") for ages 4 to 10[^ref-19]. Reviewed by *PCMania* in June 1997; English/Spanish text[^ref-13] |
 
-*PC Novice* listed the game as already available in France in its January 1996 issue.[^ref-14] No North American release has been documented. MobyGames' release list covers only France and Germany.[^ref-3]
+In October 1995 the French magazine *SVM Multimédia* reported that Coktel planned to launch "le Prince Mandarine (avec Spirou) et la Pierre de Wakan" that autumn, along with the Macintosh release of its collection.[^ref-25] *PC Novice* listed the game as already available in France in its January 1996 issue.[^ref-14] No North American release has been documented. MobyGames' release list covers only France and Germany.[^ref-3]
 
 ## Legacy
 
@@ -128,7 +128,7 @@ No compilation release has been documented. The French disc and its full manual 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not available on any digital storefront (checked November 2026)
+- Not sold on GOG or Steam as of December 2026
 
 **Download / Preservation**
 - [Internet Archive – Playtoons n°5: La Pierre de Wakan (PC, France)](https://archive.org/details/playtoons-n5-la-pierre-de-wakan-pc-france) – disc image, cover scans and manual[^ref-10]
@@ -153,7 +153,7 @@ The Stone of Wakan is the fifth and last numbered Playtoons story. The series be
 [^ref-1]: [MobyGames – Playtoons № 5: La Pierre de Wakan](https://www.mobygames.com/game/185157/playtoons-no-5-la-pierre-de-wakan/) – series description, shared-asset editor, Blue Bear / Laughing Otter / Great Silver Bison synopsis, Windows 16-bit and Mac, CD-ROM, Western setting
 [^ref-2]: [MobyGames – Playtoons № 5: La Pierre de Wakan, credits](https://www.mobygames.com/game/185157/playtoons-no-5-la-pierre-de-wakan/credits/) – German-release credits: graphics, Studio Big Wheels, voices (Witkowska, Zemler), programming, scenario, production
 [^ref-3]: [MobyGames – Playtoons № 5: La Pierre de Wakan, releases](https://www.mobygames.com/game/185157/playtoons-no-5-la-pierre-de-wakan/releases/) – 1995 France (Coktel Vision) for Windows and Mac; 1996 Germany (Sierra On-Line, distributed by Sierra Coktel Deutschland); German title "Der Stein von Wakan"
-[^ref-4]: [MobyGames – Playtoons № 5: La Pierre de Wakan, reviews](https://www.mobygames.com/game/185157/playtoons-no-5-la-pierre-de-wakan/reviews/) – no critic reviews listed ("Be the first to add a critic review for this title!", Wayback 2026-02-08) and no player reviews
+[^ref-4]: [MobyGames – Playtoons № 5: La Pierre de Wakan, reviews](https://www.mobygames.com/game/185157/playtoons-no-5-la-pierre-de-wakan/reviews/) – one critic score: PC Fun (French), Windows 16-bit, 70%; no player reviews
 [^ref-5]: [The Sierra Chest – Playtoons 5: The Stone of Wakan](https://www.sierrachest.com/index.php?a=games&id=327&fld=general) – Coktel Vision developer, Sierra On-Line publisher, Playtoons series, Gob engine, 1995
 [^ref-6]: [The Sierra Chest – Playtoons 5: Packaging & content](https://www.sierrachest.com/index.php?a=games&id=327&fld=box) – PC/Mac CD-ROM slipcover boxes for EU English and EU French releases; manual and Playtoons trailer
 [^ref-7]: [Wikipedia – Playtoons](https://en.wikipedia.org/wiki/Playtoons) – series overview; Playtoons 5: The Stone of Wakan listed as the latest release (1995)
@@ -162,15 +162,16 @@ The Stone of Wakan is the fifth and last numbered Playtoons story. The series be
 [^ref-10]: [Internet Archive – Playtoons n°5: La Pierre de Wakan (PC, France)](https://archive.org/details/playtoons-n5-la-pierre-de-wakan-pc-france) – disc (mastering code "WAKANFR 12 DEC 95", no copy protection found) and French manual: full credits, Coktel letter, story and construction-kit instructions, PC/Mac installation
 [^ref-11]: [MacFormat #37 (May 1996) – Mike Goldsmith, "Playtoons: Spirou – The Mandarine Prince and The Stone of Wakan", pp. 104–105](https://archive.org/details/mac-format-037-may-1996) – review: Blue Bear's quest, Mountain That Smokes, Thunder Spirits, "more of the same", language and age range; p. 105 info box for both titles: £24.99 each, Mac requirements, Sierra as UK contact, joint MacFormat rating 88%
 [^ref-12]: [PC Joker, September 1996 – "Der Stein von Wakan", pp. 74–75](https://archive.org/details/pcjokerseptember1996images) – review: twelve-picture story, 20-picture construction kit, six characters, text or microphone speech, five music tracks, presentation; score table: Urteil 81% (Präsentation 74%, Handhabung 80%, Interaktion 82%, Motivation 82%), 4–10 Jahre, Sierra/Coktel
-[^ref-13]: [PCMania #56 – Óscar Santos, "La piedra de Wakan", pp. 248–249](https://archive.org/details/Pcmania56) – review: fifth and last in the collection, Oso-Azul and chief Viejo-Castor, Mountain That Smokes, Living Books comparison, English/Spanish text, printing and playback, bundled calculator, system requirements; p. 248 spec box beside the review headline: 486/100 (Pentium 100 rec.), 8 MB RAM (16 rec.), 10 MB disk, SVGA PCI, Sound Blaster, Windows 3.1+, "Valoración 84"
+[^ref-13]: [PCMania #56 (June 1997) – Óscar Santos, "La piedra de Wakan", pp. 248–249](https://archive.org/details/Pcmania56) – review: fifth and last in the collection, Oso-Azul and chief Viejo-Castor, Mountain That Smokes, Living Books comparison, English/Spanish text, printing and playback, bundled calculator, system requirements; p. 248 spec box beside the review headline: 486/100 (Pentium 100 rec.), 8 MB RAM (16 rec.), 10 MB disk, SVGA PCI, Sound Blaster, Windows 3.1+, "Valoración 84"
 [^ref-14]: [PC Novice (France) #32, January 1996](https://archive.org/details/pcnovice-magazine-32) – five Playtoons titles already available; La Pierre de Wakan "un conte fantastique au pays des Indiens Arapahos"
 [^ref-15]: [PC Zone #38 (May 1996)](https://archive.org/details/PC_Zone_38_May_1996) – UK mail-order listing: "Playtoons Stone of Wakan" at £16.50
 [^ref-16]: [UVList – Mac OS Classic games list](https://www.uvlist.net/platforms/games-list/48-Mac%20OS%20Classic/p) – Playtoons 5: The Stone of Wakan, Coktel Vision, 1995
 [^ref-17]: [ScummVM source – engines/gob/detection/tables_playtoons.h](https://github.com/scummvm/scummvm/blob/master/engines/gob/detection/tables_playtoons.h) – detection entries for "playtoons5" v1.002, French and German (Der Stein von Wakan) Windows releases, flagged kFeatures640x480
 [^ref-18]: [ScummVM – Compatibility](https://www.scummvm.org/compatibility/) – supported-games list; the only Playtoons entry is Playtoons Limited Edition – Bambou le sauveur de la jungle
 [^ref-19]: [Super PC #35 (May 1996, Spain)](https://archive.org/details/Super_PC_35) – Playtoons feature: "Las más recientes novedades son Espiru y el príncipe mandarín y La piedra de Wakan. Están diseñados para niños de edades comprendidas entre 4 y 10 años." ("The most recent new releases are Spirou and the Mandarin Prince and The Stone of Wakan. They are designed for children aged 4 to 10."); "Distribuidor: Coktel Educative"; issue masthead "MAYO 1996. Núm. 35"
-[^ref-20]: [PC Spiel, September 1996, p. 41](https://archive.org/details/pc-spiel-1996-09) – photo caption: "Der Stein von Wakan ist das jüngste Programm aus der Playtoons-Serie und entführt in den Wilden Westen" ("The Stone of Wakan is the newest program in the Playtoons series and takes you to the Wild West"); caption read on the page image, not in the OCR text
-[^ref-21]: [MacFormat #45 (Christmas 1996)](https://archive.org/details/mac-format-045-x-mas-1996) – ratings table row "The Stone of Wakan £28 88% MF37 Sierra"; read in the OCR text, consistent with the £28 given to the other Playtoons rows in the same table
+[^ref-20]: [PC Spiel, September 1996, p. 41](https://archive.org/details/pc-spiel-1996-09) – photo caption: "Der Stein von Wakan ist das jüngste Programm aus der Playtoons-Serie und entführt in den Wilden Westen" ("The Stone of Wakan is the newest program in the Playtoons series and takes you to the Wild West")
+[^ref-21]: [MacFormat #45 (Christmas 1996)](https://archive.org/details/mac-format-045-x-mas-1996) – ratings table row "The Stone of Wakan £28 88% MF37 Sierra"
 [^ref-22]: [ScummVM source – engines/gob/gob.h](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/gob/gob.h) – Gob engine header: "Status of this engine: Supported"; games list includes "Playtoons 5 The Stone of Wakan" and Playtoons Construction Kit 1 Monsters, 2 Knights, 3 The Far West
 [^ref-23]: [Internet Archive – Playtoons Nr. 5: Der Stein von Wakan (Coktel Vision / Sierra On-Line, 1996) [PC/Mac CD-ROM]](https://archive.org/details/playtoons-5-der-stein-von-wakan-1996-de) – German edition disc image; uploader's metadata: ISO 9660 / Apple HFS hybrid CD, mastering date 1996-02-26
 [^ref-24]: Internet Archive French Playtoons construction-kit discs, dated 1996: [Jeu de Construction 1 : Les Monstres](https://archive.org/details/playtoons-6), [2 : Les Chevaliers](https://archive.org/details/playtoons-7), [3 : Le Far West](https://archive.org/details/playtoons-8)
+[^ref-25]: [SVM Multimédia, issue 1 (October 1995)](https://archive.org/details/svm-multimedia-01) – Coktel's plans for the autumn: the Macintosh release of its collection, *Le Prince Mandarine* and *La Pierre de Wakan*
