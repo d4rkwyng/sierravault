@@ -10,7 +10,7 @@ series: Hi-Res Sports
 engine: Machine Language
 protagonist: Football Team (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-21'
 description: Hi-Res Football is a real-time American football game for the Apple II
   by Jay Sullivan and Ken Williams, released by On-Line Systems (later Sierra) in
   late 1980.
@@ -18,7 +18,7 @@ tags: [1980s, hi-res-sports, sierra]
 ---
 # Hi-Res Football
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -59,11 +59,13 @@ Each team has seven players, six of them computer-controlled, who follow the pat
 
 ### Contemporary Reception
 
-No contemporary magazine review of Hi-Res Football has been found. Its sales, however, are on record. Softalk's monthly Top Thirty bestseller list for Apple software included it in the January, February, March and April 1981 issues[^ref-18][^ref-19][^ref-20][^ref-21]. In the April 1981 issue, Softalk called Ken Williams "the hottest programmer extant, with four collaborations in the Top Thirty"[^ref-21].
+John Martellaro reviewed the game for *Peelings II* in its January–February 1981 issue and graded it B+[^ref-29]. He called it "an arcade type tactics game" and "the best animated 'little-men' football game brought to the attention of Peelings II". He judged its programming and graphics concepts "very sophisticated, perhaps the limit of the Apple II"[^ref-29]. He also listed problems: the paddle control was "extremely difficult and frustrating", the plays were few (11 offensive and 9 defensive), and the game had no kick-offs, time outs, penalties or fumbles. It suffered, he wrote, "a certain lack of realism because of the programming compromises"[^ref-29].
+
+Its sales are also on record. Softalk's monthly Top Thirty bestseller list for Apple software included it in the January, February, March and April 1981 issues[^ref-18][^ref-19][^ref-20][^ref-21]. In the April 1981 issue, Softalk called Ken Williams "the hottest programmer extant, with four collaborations in the Top Thirty"[^ref-21].
 
 ### Modern Assessment
 
-- **MobyGames:** 83% critic average, based on a single critic rating[^ref-6]
+- **MobyGames:** 83% critic average, based on a single critic rating, from *Peelings II*[^ref-6]
 - **Glitchwave:** 0.50, from a single user rating; the database classes it as "turn-based strategy", which conflicts with the manual's real-time description[^ref-10][^ref-2]
 
 A 2022 Retro365 retrospective called it "a simple real-time sports game" and wrote that "neither sports title achieved anywhere near the success of the company's adventure or arcade titles at the time"[^ref-3].
@@ -89,8 +91,8 @@ Its companion title, Soccer, had appeared by April 1981, when Softalk reported t
 ### Release
 
 - **September 1980:** On-Line Systems' ads in Softalk end with "Look for Hi-Res Football coming soon"[^ref-16]
-- **October 1980:** Softalk carries the same "Look for Hi-Res Football coming soon" line in On-Line Systems' Hi-Res Adventure #1 ad[^ref-23]
-- **November 1980:** The same "coming soon" line appears again in the November issue. A separate Hi-Res Football product ad in that issue reads both "At Your Dealer Now!" and "COMING SOON FROM ON-LINE SYSTEMS"[^ref-24]
+- **October 1980:** Softalk carries the same "Look for Hi-Res Football coming soon" line in On-Line Systems' Hi-Res Adventure #1 ad. A separate product ad in the same issue calls it "The ONLY real-time action football for the APPLE computer" and ends "COMING SOON FROM ON-LINE SYSTEMS"[^ref-23]
+- **November 1980:** The same "coming soon" line appears again in the November issue. The Hi-Res Football product ad in that issue reads both "At Your Dealer Now!" and "COMING SOON FROM ON-LINE SYSTEMS"[^ref-24]
 - **December 1980:** Softalk carries a full-page On-Line Systems ad for the game, "By Jay Sullivan and Ken Williams", that ends "Available now for $39.95 on disk from your local computer store or you may order directly from us"; the same issue's software listing gives "One or two players. 48K, disk. $39.95"[^ref-17]. The ad says the game "captures the strategy aspects of an actual football game" and tells readers not to "confuse it with football games of the arcade variety"[^ref-17]
 - **February 1981:** On-Line's ad reads "Hi-Res Football runs on any 48k Apple II or II Plus, DOS 3.2 or 3.3. Available now for $39.95"[^ref-19]
 - **May 1981:** Softalk carries another On-Line Systems ad, "By Jay Sullivan & Ken Williams", with the same wording: "Available now for $39.95 on disk from your local computer store or you may order directly from us"[^ref-25]
@@ -146,10 +148,10 @@ Hi-Res Football was one of On-Line Systems' first attempts to sell something oth
 [^ref-3]: [Retro365 Blog – Q-Bits: Hi-Res Football and Soccer](https://retro365.blog/2022/03/17/q-bits-from-my-personal-collection-hi-res-football-and-soccer-some-of-on-line-systems-earliest-titles/) – Sullivan hired 1980 for a compiler; Soccer the following year; 2022 assessment of commercial performance
 [^ref-4]: [Hacker News Discussion](https://news.ycombinator.com/item?id=9255133) – 2015 comment on a vintage Hi-Res Soccer/Football magazine ad
 [^ref-5]: [Retromags Gallery – Hi-Res Soccer/Football](https://www.retromags.com/gallery/image/21318-hi-res-soccer-hi-res-football/) – vintage magazine advertisement scan
-[^ref-6]: [MobyGames – Hi-Res Football](https://www.mobygames.com/game/76185/hi-res-football/) – credits ("By Jay Sullivan, Ken Williams"), AI team "Apple", top-down, 40 yards visible, floppy, paddles, 83% from 1 critic rating
+[^ref-6]: [MobyGames – Hi-Res Football](https://www.mobygames.com/game/76185/hi-res-football/) – credits ("By Jay Sullivan, Ken Williams"), AI team "Apple", top-down, 40 yards visible, floppy, paddles, 83% from 1 critic rating (Peelings II)
 [^ref-7]: [Sierra Chest – Hi-Res Football](https://sierrachest.com/index.php?a=games&id=436&title=hi-res-football&fld=general) – engine: Machine Language
 [^ref-9]: [VG Print Ads – Hi-Res Soccer/Football Advertisement](https://vgprintads.tumblr.com/post/175902936100/hi-res-soccer-hi-res-football-app2-dos/amp) – 1981 magazine advertisement for both Hi-Res sports games
-[^ref-10]: [Glitchwave – Sierra Entertainment Games](https://glitchwave.com/game-company/sierra-entertainment/) – Hi-Res Football (1980): 0.50 from 1 rating, listed as turn-based strategy
+[^ref-10]: [Glitchwave – Hi-Res Football](https://glitchwave.com/game/hi-res-football/) – 1980, On-Line Systems, Apple II: 0.50 from 1 rating, listed as turn-based strategy
 [^ref-11]: [Sierra Gamers – Hi-Res Football](https://www.sierragamers.com/hi-res-football/) – gives release date "xx-xx-1981"
 [^ref-14]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – founded 1979 as On-Line Systems in Simi Valley; Mystery House released May 1980
 [^ref-16]: [Softalk, September 1980 (Internet Archive text)](https://archive.org/download/softalkv1n01sep1980/softalkv1n01sep1980_djvu.txt) – On-Line Systems ads: "Look for Hi-Res Football coming soon"
@@ -159,9 +161,10 @@ Hi-Res Football was one of On-Line Systems' first attempts to sell something oth
 [^ref-20]: [Softalk, March 1981 (Internet Archive text)](https://archive.org/stream/softalkv1n07mar1981/softalkv1n07mar1981_djvu.txt) – Top Thirty list includes Hi-Res Football
 [^ref-21]: [Softalk, April 1981 (Internet Archive text)](https://archive.org/download/softalkv1n08apr1981/softalkv1n08apr1981_djvu.txt) – Top Thirty list includes Hi-Res Football; Ken Williams "four collaborations in the Top Thirty"
 [^ref-22]: [The Robservatory – The high cost of software in the 1980s](https://robservatory.com/the-high-cost-of-software-in-the-1980s/) – "How about some Hi-Res Football instead? It's also $39.95"
-[^ref-23]: [Softalk, October 1980 (Internet Archive)](https://archive.org/details/softalkv1n02oct1980) – On-Line Systems Hi-Res Adventure #1 ad ends "Look for Hi-Res Football coming soon"
+[^ref-23]: [Softalk, October 1980 (Internet Archive)](https://archive.org/details/softalkv1n02oct1980) – On-Line Systems Hi-Res Adventure #1 ad ends "Look for Hi-Res Football coming soon"; separate Hi-Res Football product ad
 [^ref-24]: [Softalk, November 1980 (Internet Archive)](https://archive.org/details/softalkv1n03nov1980) – On-Line Systems Hi-Res Adventure #1 ad again ends "Look for Hi-Res Football coming soon"; separate Hi-Res Football product ad reads "At Your Dealer Now!" and "COMING SOON FROM ON-LINE SYSTEMS"
 [^ref-25]: [Softalk, May 1981 (Internet Archive)](https://archive.org/details/softalkv1n09may1981) – On-Line Systems Hi-Res Football ad: "runs on any 48K Apple II or II Plus, DOS 3.2 or 3.3. Available now for $39.95"
 [^ref-26]: [Sierra Gamers – On-Line Catalog, 1981](https://www.sierragamers.com/on-line-catalog-1981/) – fan-site scan (no printed date; year from its title); Hi-Res Football entry, $39.95, 48K Apple II/II+, paddle controlled
 [^ref-27]: [BYTE, December 1981 (Internet Archive)](https://archive.org/details/byte-magazine-1981-12) – "Software Received" list: "Hi-Res Football, sports simulation for the Apple II. Floppy disk, $39.95. On-Line Systems"
 [^ref-28]: [Creative Computing, November 1981 (Internet Archive)](https://archive.org/details/creativecomputing-1981-11) – mail-order software dealer ad: "HI-RES FOOTBALL 39.95 SALE 32.50"
+[^ref-29]: [Peelings II, Vol. 2 No. 1 (January–February 1981), p. 28 (Internet Archive)](https://archive.org/details/Peelings_II_v2n1_ocr) – John Martellaro, "Hires Football" review, B+; $39.95 diskette, 48K, Disk II, machine language
