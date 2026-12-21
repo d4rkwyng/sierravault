@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: Unknown
 protagonist: Player-controlled team/manager
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: 'Front Page Sports: Baseball Pro ''96 Season is a simulation game developed
   by Dynamix, Inc. and published by Sierra On-Line, Inc. in 1996. It was the second Front Page Sports baseball title, following Baseball
   ''94, and its reviewers praised the management depth and physics but found its
@@ -19,7 +19,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports: Baseball Pro '96 Season
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -53,7 +53,7 @@ The game offered four distinct levels of control: Computer, Basic, Standard, and
 
 Wikipedia's series article lists single-player, multiplayer, and career modes for the Front Page Sports Baseball games[^ref-3], though Computer Game Review's specification box listed this edition as one player only[^ref-8]. Each team holds 50 players: 25 on the active roster, 15 in AAA, and 10 in the low minors[^ref-3]. A career league gives you "control of your team year after year," with spring-training development points, trading and drafting all having long-term effects[^ref-8]. CGW's preview added that teams could be imported from the '94 version and that the game "retains the career mode that has become a signature of the Front Page series"[^ref-23].
 
-- **Exhibition Mode:** Quick games for immediate play
+- **Arcade and Managerial play:** An arcade mode lets the player control the pitching, hitting and fielding, while a managerial mode "lets the computer handle the mechanics"[^ref-23]
 - **Single Season League:** Play through a season that ends after the championship series[^ref-8]
 - **Career League:** Multi-season franchise management with player development[^ref-8]
 
@@ -86,7 +86,7 @@ Hugo Foster of GameSpot noted in his October 1996 review that "Baseball manageme
 CGW's own readers were kinder at first: the magazine's November 1996 subscriber poll placed Baseball Pro '96 fifth among Top Sports Games with a score of 7.62[^ref-21]. By the December 1996 poll it had fallen to tenth among Top Sports Games with 6.97, and 82nd in the Top 100[^ref-25]. In the November issue, CGW ranked the series' Football Pro '95 the 11th best computer game of all time[^ref-22][^ref-2].
 
 **Aggregate Scores:**
-- **MobyGames:** 69% (aggregated)[^ref-1]
+- **MobyGames:** 68% (9 critic ratings)[^ref-1]
 - **MyAbandonware:** 4.6/5 (user ratings)[^ref-12]
 - **Metacritic:** 6.0 (user score)[^ref-13]
 - **GameSpot:** 7.5/10[^ref-6]
@@ -181,7 +181,7 @@ Computer Game Review warned that "You won't find a good arcade experience here"[
 
 ## Purchase
 
-Not currently sold on GOG or Steam as of October 2026.
+Not currently sold on GOG or Steam as of December 2026.
 
 ## Downloads
 
@@ -215,7 +215,7 @@ Not currently sold on GOG or Steam as of October 2026.
 [^ref-3]: [Wikipedia – Front Page Sports Baseball (series article)](https://en.wikipedia.org/wiki/Front_Page_Sports%3A_Baseball_Pro_%2796_Season) – release date (30 June 1996), graphics modes, roster size, modes, pb.ini, online leagues
 [^ref-5]: [Old-Games.com – Front Page Sports Baseball Pro](https://www.old-games.com/download/4645/front-page-sports-baseball-pro) – description of the 1994 edition (not '96)
 [^ref-6]: [GameSpot – Front Page Sports: Baseball Pro '96 Season](https://www.gamespot.com/front-page-sports-baseball-pro-96-season/) – release date, 7.5 score, review deck
-[^ref-8]: [Internet Archive – Computer Game Review (July 1996)](https://web.archive.org/web/19961221184939/http://www.nuke.com/cgr/reviews/9607/fpsbball/fpsbball.htm) – review score, system requirements, control levels, DOS support info
+[^ref-8]: [Internet Archive – Computer Game Review (undated page; Wayback capture 21 December 1996)](https://web.archive.org/web/19961221184939/http://www.nuke.com/cgr/reviews/9607/fpsbball/fpsbball.htm) – review score, system requirements, control levels, DOS support info
 [^ref-9]: [Internet Archive – Next Generation Issue #4 (April 1995)](https://archive.org/details/nextgen-issue-004) – review of Front Page Sports Baseball '94
 [^ref-10]: [Old-Games.com – Front Page Sports: Baseball Pro '98](https://www.old-games.com/download/6102/front-page-sports-baseball-pro) – Baseball Pro '98 description (altitude data listed as a '98 feature; Triple Play comparison)
 [^ref-11]: [GameSpot – Front Page Sports: Baseball Pro '96 Season Review](https://www.gamespot.com/reviews/front-page-sports-baseball-pro-96-season-review/1900-2536091/) – Hugo Foster review, published 3 October 1996
