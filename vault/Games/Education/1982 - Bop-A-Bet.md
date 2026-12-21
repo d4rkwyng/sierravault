@@ -10,7 +10,7 @@ series: Hi-Res Learning Series
 engine: Unknown
 protagonist: Boxing Glove (player-controlled)
 sierra_lineage: Sierra Published
-last_updated: '2026-11-12'
+last_updated: '2026-12-21'
 description: Bop-A-Bet is an Apple II alphabet game for young children, created in 1982 by Al and
   Margaret Lowe and Mike and Rae Lynn MacChesney as Sunnyside Soft and republished by Sierra
   On-Line in 1983 in its Hi-Res Learning series.
@@ -18,7 +18,7 @@ tags: [1980s, educational, hi-res-learning-series, sierra]
 ---
 # Bop-A-Bet
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -58,7 +58,7 @@ When the disk boots, a series of questions lets the player change the time limit
 
 ### Structure and Progression
 
-According to Computer Gaming World, "The object is to bop as many as you can within a time limit."[^ref-27] MobyGames records that the player earns 10 points for each correct letter and loses 5 points for a mistake. After reaching Z, the player enters a bonus mode in which punching bags can be bopped for 20 points each. The time limit per letter can be raised or lowered to change the difficulty.[^ref-8]
+According to Computer Gaming World, "The object is to bop as many as you can within a time limit."[^ref-27] MobyGames records that the player earns 10 points for each correct letter and loses 5 points for a mistake. After reaching Z, the player enters a bonus mode in which punching bags can be bopped for 20 points each.[^ref-8] MobyGames says the time limit per letter can be raised or lowered to change the difficulty,[^ref-8] while the manual describes the setting as "the length of time per game."[^ref-37] At the end of each round, the manual says, "you get a star by your score. The game then recycles at a slightly faster speed."[^ref-37]
 
 ### Puzzles and Mechanics
 
@@ -76,7 +76,7 @@ Softalk's February 1983 issue carried its own review of Bop-A-Bet. It called the
 
 ### Modern Assessment
 
-Modern coverage of Bop-A-Bet focuses on its place in Al Lowe's career rather than on its gameplay. Retro365 and Jason Dyer's *Renga in Blue* blog both treat it as one of Sunnyside Soft's first two titles, the games that brought Lowe to Sierra's attention.[^ref-3][^ref-29]
+Modern coverage of Bop-A-Bet focuses on its place in Al Lowe's career rather than on its gameplay. Retro365 and Jason Dyer's *Renga in Blue* blog both treat it as one of Sunnyside Soft's first two titles.[^ref-3][^ref-29]
 
 **Collector Market:**
 - **Original Sunnyside Soft copy #18:** Al Lowe's own copy, kept for 36 years, drew a winning bid of $10,200 on eBay in December 2018. Sierra Chest's coverage of the auction called it "a new record".[^ref-2]
