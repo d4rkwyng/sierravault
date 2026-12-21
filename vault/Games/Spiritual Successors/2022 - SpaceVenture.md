@@ -10,7 +10,7 @@ series: SpaceVenture
 engine: Unity
 protagonist: Ace Hardway
 sierra_lineage: Alumni Project
-last_updated: '2026-12-12'
+last_updated: '2026-12-21'
 description: SpaceVenture is a science fiction comedy adventure game developed by
   the Two Guys from Andromeda, the original creators of Sierra's classic Space Quest
   series, funded through Kickstarter in 2012 and released to backers in 2022.
@@ -18,7 +18,7 @@ tags: [2020s, adventure, sierra, spaceventure, two-guys]
 ---
 # SpaceVenture
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 
 ## Overview
@@ -68,7 +68,7 @@ SpaceVenture incorporates the quirky puzzles and offbeat humor that characterize
 
 ### Modern Assessment
 
-Wikipedia summarizes the game's reception as negative, with reviewers noting it still felt buggy and unfinished[^ref-5], though the published scores above run from 6/10 to 4/5[^ref-10][^ref-11], with many praising the nostalgic elements and humor while criticizing the technical execution. Adventure Game Hotspot's reviewer noted: "It's a shame that the lack of polish really lets it down in its current state, as at its core SpaceVenture is a funny, good-looking game with an interesting story that will surely be enough to satisfy Space Quest fans"[^ref-1]. John Walker of Kotaku, reviewing the April 2025 Early Access release, was harsher, calling it "a colossal disaster"[^ref-14]. Despite critical issues, Steam users rate the game "Very Positive", with 87% of 82 reviews positive (as of November 11, 2026)[^ref-3].
+Wikipedia summarizes the game's reception as negative, with reviewers noting it still felt buggy and unfinished[^ref-5], though the published scores above run from 6/10 to 4/5[^ref-10][^ref-11], with many praising the nostalgic elements and humor while criticizing the technical execution. Adventure Game Hotspot's reviewer noted: "It's a shame that the lack of polish really lets it down in its current state, as at its core SpaceVenture is a funny, good-looking game with an interesting story that will surely be enough to satisfy Space Quest fans"[^ref-1]. John Walker of Kotaku, reviewing the April 2025 Early Access release, was harsher, calling it "a colossal disaster"[^ref-14]. Despite critical issues, Steam users rate the game "Very Positive", with 86% of 84 reviews positive (as of December 21, 2026)[^ref-3].
 
 ## Development
 
