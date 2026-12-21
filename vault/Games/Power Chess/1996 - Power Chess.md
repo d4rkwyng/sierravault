@@ -10,7 +10,7 @@ series: Power Chess
 engine: WChess by David Kittinger
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 composer: [Guy Whitmore]
 description: Power Chess is a 1996 Windows 95 chess program from Sierra On-Line, built
   on David Kittinger's WChess engine, pairing an adaptive King opponent with a talking
@@ -19,7 +19,7 @@ tags: [1990s, power-chess, sierra]
 ---
 # Power Chess
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -48,13 +48,13 @@ Power Chess has no story as such. Its framing device is a royal couple: the Powe
 
 The game is mouse-driven[^ref-11]. PC Joker found the mouse controls trouble-free but wished for a printed manual, as the program structure was somewhat confusing even with online help[^ref-20]. The US box documents gameplay only in help files on the CD-ROM[^ref-6]. Boards can be shown at up to 1280×1024 in three sizes, with 13 boards and about a dozen rendered, animated piece sets to choose from, plus speech output[^ref-20].
 
-Alongside the King, PC Joker counted 25 opponents, each with an individual style such as reckless, defensive or sacrificial. Players can also build their own opponent with sliders for traits like opening preferences and endgame strength[^ref-20]. The program keeps track of the player's rating[^ref-1], and it supports play over the Internet[^ref-11][^ref-20]. Sierra ran its own Sierra Internet Gaming Service for Power Chess, reached by logging on at sierra.com, and Sierra Northwest general manager Scott Lynch said "for a game like Power Chess, online play can help it stand above other products of that type"[^ref-28][^ref-25].
+Alongside the King, PC Joker counted 25 opponents, each with an individual style such as reckless, defensive or sacrificial. Players can also build their own opponent with sliders for traits like opening preferences and endgame strength[^ref-20]. The program keeps track of the player's rating[^ref-1], and it supports play over the Internet[^ref-11][^ref-20]. Sierra ran its own Sierra Internet Gaming Service for Power Chess, reached by logging on at sierra.com, and Sierra Northwest general manager Scott Lynch said "for a game like Power Chess, online play can help it stand above other products of that type"[^ref-28].
 
 ### Structure and Progression
 
 According to GameSpot's Ron Dulin, the main focus is the King, "an opponent who learns from his mistakes and improves from game to game"[^ref-13]. PC Joker noted that the opponent can adapt to the human player's strength and will even make small mistakes, which it called a real novelty in the genre, while the learning program does not repeat its own errors[^ref-20].
 
-The Queen is the strongest player in the program[^ref-13]. Dulin found her coaching useful at first but thin beyond the opening: after his second game she "simply showed me what moves I should have made, with little or no explanation"[^ref-13].
+GameSpot called the Queen "the most able-minded player in the program"[^ref-13]. Dulin found her coaching useful at first but thin beyond the opening: after his second game she "simply showed me what moves I should have made, with little or no explanation"[^ref-13].
 
 ### Puzzles and Mechanics
 
@@ -73,11 +73,13 @@ One chess.com forum user, recalling the program in 2019, wrote: "Twin game engin
 | GameSpot | 6.8/10 | Ron Dulin, November 15, 1996[^ref-13] |
 | MobyGames Critics | 78% | Average of 11 critic ratings[^ref-11] |
 
+The 11 scores MobyGames lists run from 90% (*Online Gaming Review* and the German *PC Action*) down to 60% (Gamecenter). GameSpot's 68% and *Power Play*'s 69% are the next lowest (as of December 2026).[^ref-34]
+
 PC Joker's comparison scored Power Chess 78% for presentation, 72% for controls, 80% for options and 86% for playing strength, for an overall 80%. That put it ahead of Mephisto Genius 3.5 (78%), Chessmaster 5000 (76%) and Grandmaster Chess Ultra (69%)[^ref-20]. PC Joker listed the price as about 129 DM, against about 119 DM for Mephisto, about 99 DM for Chessmaster 5000 and about 19.80 DM for Grandmaster Chess Ultra[^ref-20]. The magazine also ran its own editorial tournament in which each program played two games against every other: "Power Chess und Mephisto belegten gemeinsam den ersten Platz, knapp gefolgt von Chess Master" (Power Chess and Mephisto shared first place, narrowly followed by Chess Master)[^ref-20]. The magazine noted that, unthrottled, the program had even drawn against Deep Blue[^ref-20].
 
 Sierra's own InterAction magazine later quoted Computer Games Strategy Plus as calling it "a fresh, addictive, and innovative way for the rest of us to improve our play"; the line comes from Chuck Klimushyn's 1996 review.[^ref-24] It also quoted *Wired*: "one of the best things to happen to on-screen chess since there was such a thing"[^ref-21].
 
-In its December 1996 "Also Making Their Move" roundup of new chess games, Computer Gaming World wrote that "the slickest castling move this season seems to be Power Chess from Sierra" and that its tutorials "are based on" some of the greatest games in chess history[^ref-26].
+In its December 1996 "Also Making Their Move" roundup of new chess games, Computer Gaming World wrote that "the slickest castling move this season seems to be Power Chess from Sierra" and that its tutorials "are based on" some of the greatest games in chess history. It noted that the opponent "uses neural networking and other methods to learn from your play", but added that "it remains to be seen if this lighter touch will win new chess converts."[^ref-26]
 
 Dulin was more reserved. He concluded that "Good chess players looking to become great will probably find Power Chess helpful," but that bad players looking to improve "probably won't find much help"[^ref-13].
 
@@ -105,7 +107,7 @@ One chess.com forum user speculated in 2019 that the series "was written very DE
 
 ## Legacy
 
-Power Chess won the Traditional category of Computer Games Strategy Plus's 1996 awards, beating The Muppet CD-ROM: Muppets Inside and Battleship[^ref-17]. Later revisions were released as Power Chess 98 and Power Chess 2.0[^ref-1][^ref-19]. Power Chess was also the "intermediate" program in the compilation *Sierra's Complete Chess*, alongside Maurice Ashley Teaches Chess and Extreme Chess[^ref-1][^ref-23].
+Power Chess won the Traditional category of Computer Games Strategy Plus's 1996 awards, beating The Muppet CD-ROM: Muppets Inside and Battleship[^ref-17]. Later revisions were released as Power Chess 98 and Power Chess 2.0[^ref-1][^ref-19]. Power Chess was also the "intermediate" program in the compilation *Sierra's Complete Chess*, alongside Maurice Ashley Teaches Chess and Extreme Chess[^ref-1][^ref-23]. MobyGames also lists it in the compilation *Le Meilleur de Sierra II* (1998).[^ref-11]
 
 Ken Williams counted it a success: "We launched the product, to critical aclaim [sic]... My recollection is that we exceeded my target market share of 5% by at least double." After Sierra was sold, he recalled, the new owners asked why they were spending "a million a year to build a chess product that is a distant #2 in the category" and "promptly axed the product"[^ref-16].
 
@@ -154,3 +156,4 @@ Ken Williams counted it a success: "We launched the product, to critical aclaim 
 [^ref-31]: [Wikipedia – Elon Gasper](https://en.wikipedia.org/wiki/Elon_Gasper) – co-founder of Bright Star Technology; after Sierra's 1992 acquisition, VP of Educational Games
 [^ref-32]: [Sierra Chest – Power Chess 98](https://sierrachest.com/index.php?a=games&id=411&title=power-chess-98&fld=general) – first release 1997-11-03
 [^ref-33]: [Sierra Chest – Power Chess 2.0](https://sierrachest.com/index.php?a=games&id=541&title=power-chess-2&fld=general) – first release 1999-01-01
+[^ref-34]: [MobyGames – Power Chess critic reviews](https://www.mobygames.com/game/1922/power-chess/reviews/) – 11 critic scores, 78% average
