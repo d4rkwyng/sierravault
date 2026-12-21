@@ -10,14 +10,14 @@ series: Gold Rush!
 engine: Unity
 protagonist: Jerrod Wilson
 sierra_lineage: Fan Project
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: Gold Rush! Anniversary is a 2014 remake of the 1988 Sierra On-Line
   adventure game Gold Rush!, developed and published by Sunlight Games.
 tags: [2010s, adventure, gold-rush, sierra]
 ---
 # Gold Rush! Anniversary
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -97,7 +97,7 @@ On Steam, 67% of 67 user reviews are positive, a "Mixed" rating (November 2026).
 The iOS App Store shows a 3.0 out of 5 rating from 12 ratings.[^ref-4] Users praised the game concept but criticized the touch controls. One reviewer wrote: "The controls are awful. I keep wishing I was just playing the original. This release just isn't fun to play."[^ref-4] Another called it a "Good game in need for more forgiving touch controls".[^ref-4]
 
 **Aggregate Scores:**
-- **Steam User Reviews:** 67% positive (67 reviews, November 2026)[^ref-2]
+- **Steam User Reviews:** 67% positive (67 reviews, December 2026)[^ref-2]
 - **Adventure Gamers:** 1.5/5 stars[^ref-5]
 - **3rd-strike.com:** 7.0/10[^ref-1]
 - **Just Adventure:** B-[^ref-7]
@@ -192,7 +192,7 @@ Adventure Corner's review noted that a German voice-over, repeatedly promised du
 | 1.1.3 | April 28, 2018 | iOS | iOS 11 support; smaller devices now supported[^ref-4] |
 | — | May 11, 2018 | Steam (Windows) | Steam Cloud support added[^ref-27] |
 | 1.15 | May 30, 2024 | Steam | First update in more than nine years; engine updated, saving rebuilt, mouse cursor kept in the game screen, parser and cursor fixes[^ref-3][^ref-27] |
-| — | August 19, 2024 | Steam | Steam Cloud saves re-enabled[^ref-27] |
+| — | August 19, 2024 | Steam | Sunlight Games announced that Steam Cloud saves had been re-enabled the week before[^ref-27] |
 | 1.15 (fix) | February 25, 2025 | Steam | Second patch of 1.15: missing water texture at the Brooklyn ship, a collision, voice problems, larger inventory and points numbers[^ref-27] |
 | 1.15 | September 4, 2025 | iOS | Engine updated, saving system rebuilt, artwork improvements[^ref-4] |
 
@@ -247,8 +247,8 @@ The game now sells for $4.99 on Steam and €3.99 on FireFlower Games.[^ref-2][^
 - **February 3, 2015:** Steam price cut to $19.99, and the Special Edition to $24.99.[^ref-27]
 - **May 5, 2015:** The PC box version was reduced to €19.99, and the Special Edition box to €29.99.[^ref-3]
 - **September 1, 2015:** Steam price cut again, to $12.99/€10.99/£9.99, with the Special Edition at $14.99/€12.99/£10.99.[^ref-27]
-- **November 2026:** Steam lists the game at $4.99, the Special Edition package at $5.99 and the Special Edition upgrade DLC at $1.99.[^ref-2] The iOS App Store lists it at $1.99.[^ref-4]
-- Gold Rush! Anniversary has no GOG listing as of November 2026.
+- **December 2026:** Steam's regular price is $4.99 for the game, with the Special Edition package at $5.99 and the Special Edition upgrade DLC at $1.99.[^ref-2] The iOS App Store lists it at $0.99.[^ref-4]
+- Gold Rush! Anniversary has no GOG listing as of December 2026.
 
 ### Collections
 
@@ -298,7 +298,7 @@ The original Gold Rush! held significant historical importance—Adventure Gamer
 [^ref-8]: [Wikipedia – Gold Rush!](https://en.wikipedia.org/wiki/Gold_Rush!) – original game history, rights, remake section, AGI engine information
 [^ref-10]: [Gold Rush! Wiki – Anniversary Reviews](https://gold-rush.fandom.com/wiki/Gold_Rush!_Anniversary_reviews) – collected review excerpts (Gameboomers, Adventure Corner, GameOver.gr, Hooked Gamers), resolution options
 [^ref-12]: [FireFlower Games – Gold Rush Anniversary](https://fireflowergames.com/products/gold-rush-anniversary) – product description, price, DRM-free listing
-[^ref-13]: [Metacritic – Gold Rush Anniversary](https://www.metacritic.com/game/gold-rush-anniversary/) – critic review excerpts (Hooked Gamers, GameOver.gr), user score and review
+[^ref-13]: [Metacritic – Gold Rush Anniversary](https://www.metacritic.com/game/gold-rush-anniversary/) – critic review excerpts (Hooked Gamers, November 12, 2014; GameOver.gr, January 22, 2015), user score and review
 [^ref-14]: [Steam Community – Gold Rush Anniversary](https://steamcommunity.com/app/319230) – community hub, discussions, current price
 [^ref-15]: [Poly.Play – Gold Rush! Special Edition (Amiga)](https://polyplay.xyz/Gold-Rush_1) – physical collector's edition contents (retail product page, not a download)
 [^ref-17]: [MobyGames – Gold Rush! Anniversary releases](https://www.mobygames.com/game/106598/gold-rush-anniversary/releases/) – publisher/developer Sunlight Games GmbH, Unity engine, Windows/Mac/Linux release dates
@@ -311,4 +311,4 @@ The original Gold Rush! held significant historical importance—Adventure Gamer
 [^ref-24]: [GamingOnLinux – Gold Rush! Anniversary Adventure Game Now Available On Linux](https://gamingonlinux.com/2014/11/gold-rush-anniversary-adventure-game-now-available-on-linux) – Liam Squires-Hand, 22 November 2014: Linux port available, "works almost perfectly"
 [^ref-25]: [Adventure Corner – Community-Interview mit Sunlight Games](https://www.adventurecorner.de/articles/8284/community-interview-mit-sunlight-games) – 8 July 2014 (German): Wintermute then Unity, Cologne studio, German voice casting, Sebastian Krauß listed as "Lead Designer"
 [^ref-26]: [Gameboomers – Gold Rush Anniversary Edition review](http://www.gameboomers.com/reviews/Gg/Gold%20RushAnniversaryEdition/Gold%20Rush%20Anniversary%20Edition.htm) – flotsam, February 2015: grade C, voice acting "passable at best"
-[^ref-27]: [Steam News API – Gold Rush! Anniversary announcements](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=319230&count=50) – developer posts: Steam Cloud (11 May 2018), version 1.15 changelog (30 May 2024), Steam Cloud re-enabled (19 Aug 2024), 1.15 fix (25 Feb 2025), price cuts (3 Feb and 1 Sep 2015)
+[^ref-27]: [Steam – Gold Rush! Anniversary news feed](https://store.steampowered.com/feeds/news/app/319230/) – developer posts: Steam Cloud (11 May 2018), version 1.15 changelog (30 May 2024), Steam Cloud re-enabled (19 Aug 2024), 1.15 fix (25 Feb 2025), price cuts (3 Feb and 1 Sep 2015)
