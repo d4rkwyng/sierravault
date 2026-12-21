@@ -10,14 +10,14 @@ series: Mixed-Up Mother Goose
 engine: SCI2.1
 protagonist: Child Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: Mixed-Up Mother Goose Deluxe is Sierra On-Line's 1995 Windows and Macintosh remake of Roberta Williams' nursery-rhyme adventure for pre-school children, with new graphics and a soundtrack that sets each rhyme in a different musical style.
 composer: [Guy Whitmore]
 tags: [1990s, educational, mixed-up-mother-goose, roberta-williams, sci, sierra]
 ---
 # Mixed-Up Mother Goose Deluxe
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -63,7 +63,7 @@ The items, and at least one of the nursery rhyme characters, are placed randomly
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | Metzomagic (Rosemary Young, Feb 1996) | 4 out of 5 stars | "This is the perfect title to buy as a starting out computer game"[^ref-11] |
-| MobyGames critic average | 80% | Based on 1 critic rating[^ref-1] |
+| Quandary (as listed by MobyGames) | 80% | MobyGames' only critic score for the game[^ref-1] |
 
 ### Modern Assessment
 
@@ -74,7 +74,7 @@ The items, and at least one of the nursery rhyme characters, are placed randomly
 | MyAbandonware users | 4.29 out of 5 (35 votes)[^ref-3] |
 | OldGames.sk | 75%; user average 82% (3 votes)[^ref-13] |
 
-MyAbandonware calls it "still a popular pre-school / toddler title amongst retrogamers"[^ref-3].
+In July 2026 MyAbandonware called it "still a popular pre-school / toddler title amongst retrogamers"[^ref-33].
 
 ## Development
 
@@ -88,7 +88,9 @@ MobyGames credits 37 people (32 professional roles and 5 thanks)[^ref-16]. Rober
 
 The bonus soundtrack CD, composed by Guy Whitmore, is catalogued on VGMdb with a release date of June 1, 1995, as a Sierra On-Line enclosure marked "Not for Sale (U.S.)" and "Comes with the game"[^ref-31]. The Sierra Help Pages describe it as the extra audio CD that came with the game, with music that can be played separately and instrumental versions that a child can sing along with (karaoke)[^ref-32]. Both sources list the 18 songs followed by an instrumental version of each[^ref-31][^ref-32].
 
-The nursery rhymes are set in many popular music styles, "from Reggae to Blues to Country and Western," according to Metzomagic[^ref-11]. Sierra's own advertisement told readers: "Imagine 'Little Jack Horner' done in reggae"[^ref-25].
+The nursery rhymes are set in many popular music styles, "from Reggae to Blues to Country and Western," according to Metzomagic[^ref-11]. Sierra's own advertisement told readers: "Imagine 'Little Jack Horner' done in reggae"[^ref-25]. *InterAction* also named zydeco, rap and bluegrass among the styles, said the Old Woman Who Lives in the Shoe sings her "Livin' In the Shoe Blues", and noted that Roberta Williams herself "makes an appearance as a digital sample in one of the songs"[^ref-27].
+
+According to *InterAction*, the backgrounds were first created as original paintings and then transferred to a digital format, after which five artists retouched them pixel by pixel[^ref-27].
 
 ### Voice Cast
 
@@ -117,7 +119,7 @@ Most of the game's resources stay on the CD. The Windows executable must be laun
 
 Sierra's own *InterAction* magazine (Spring 1995) said the original Mixed-Up Mother Goose had sold over 500,000 copies and "won numerous awards", naming the Software Publishers Association's Best Early Education Program and the "Parents' Choice Award: Best Classic Program"; these are Sierra's claims about the original game, not an independent record[^ref-27]. The Amazon product listing for Deluxe says it is the "Winner of the Parent's Choice Classic Software Award" and lists the "Children's Software Award for Preschoolers - Parenting Magazine"[^ref-19]. Sierra's December 1995 advertisement for Deluxe in *PC Gamer* did not name individual awards, saying only that the list of awards Mixed-Up Mother Goose had won "could fill up the rest of this page", and claimed the game had "introduced more than 500,000 little ones to the computer"[^ref-25].
 
-According to the archive.org uploader, Coktel Vision released the game in Europe with English, Latin American Spanish, French and German options[^ref-9]. The archive.org uploader's description says the French and German options are "fully dubbed, even the songs"[^ref-9], and the ISO's file list shows RESOURCE.AUD files in the disc root and in its French, German and Spanish folders[^ref-9]. The localized titles were *Ballades au pays de Mère l'Oie* (French), *Gänseliesel Musikalisches Suchspiel* (German) and *Baladas en el País de la Madre Ganso* (Spanish)[^ref-1]. The game was also included in *King's Quest: Collection Series* (1997)[^ref-1], which Sierra's Fall 1997 *InterAction* described as all seven King's Quest adventures plus three more Roberta Williams games, Deluxe among them (#73120, DOS/Win CD, $39.95)[^ref-28].
+According to the archive.org uploader, Coktel Vision released the game in Europe with English, Latin American Spanish, French and German options[^ref-9]. MobyGames lists Coktel Vision as distributor of the 1995 Windows releases in France, with Sierra On-Line as publisher[^ref-1]. The archive.org uploader's description says the French and German options are "fully dubbed, even the songs"[^ref-9], and the ISO's file list shows RESOURCE.AUD files in the disc root and in its French, German and Spanish folders[^ref-9]. The localized titles were *Ballades au pays de Mère l'Oie* (French), *Gänseliesel Musikalisches Suchspiel* (German) and *Baladas en el País de la Madre Ganso* (Spanish)[^ref-1]. The game was also included in *King's Quest: Collection Series* (1997)[^ref-1], which Sierra's Fall 1997 *InterAction* described as all seven King's Quest adventures plus three more Roberta Williams games, Deluxe among them (#73120, DOS/Win CD, $39.95)[^ref-28].
 
 ScummVM supports the Windows version (game ID `sci:mothergoosehires`) at "Excellent" level; the Macintosh version is listed as unsupported[^ref-22].
 
@@ -163,3 +165,4 @@ ScummVM supports the Windows version (game ID `sci:mothergoosehires`) at "Excell
 [^ref-30]: [MacAddict Issue 3 (November 1996) – Columbia House CD-ROM Direct order card](https://archive.org/details/MacAddict-003-199611) – Deluxe listed for Windows 3.1 or Macintosh, 8 MB, mouse, ages 3-6
 [^ref-31]: [VGMdb - Mixed-Up Mother Goose Deluxe Bonus Soundtrack CD](https://vgmdb.net/album/3246) – Release date Jun 01, 1995, "Not for Sale (U.S.)", composer Guy Whitmore, tracklist with instrumental versions
 [^ref-32]: [Sierra Help Pages - Mixed-Up Mother Goose Deluxe Soundtrack](https://sierrahelp.com/Music/Mixed-UpMotherGooseDeluxeSoundtrack.html) – Bonus audio CD by Guy Whitmore, karaoke versions, tracklist
+[^ref-33]: [MyAbandonware - Mixed-Up Mother Goose Deluxe (Wayback Machine, July 20, 2026)](https://web.archive.org/web/20260720033153/https://www.myabandonware.com/game/mixed-up-mother-goose-deluxe-3n7) – Description since removed from the live page
