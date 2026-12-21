@@ -10,14 +10,14 @@ series: Red Baron
 engine: Unknown
 protagonist: Player-created WWI pilot
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-12'
+last_updated: '2026-12-21'
 description: Red Baron was Mad Otter Games' unreleased WWI dogfighting game led by
   original Red Baron creator Damon Slye. Its 2013 Kickstarter failed, and no release followed.
 tags: [2010s, dynamix, red-baron, sierra, simulation]
 ---
 # Red Baron 2013 Remake
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -164,4 +164,4 @@ The Red Baron games that reached Steam in January 2016 were the old ones, not th
 [^ref-30]: [Kickstarter – Red Baron Update #3: Steam Greenlight and System Requirements](https://web.archive.org/web/20131202052431/http://www.kickstarter.com:80/projects/madottergames/red-baron/posts/638865) – Oct 23, 2013: "Red Baron goes live on Greenlight!"; approximate minimum and recommended system requirements (Wayback)
 [^ref-31]: Red Baron Game Official Site, Wayback snapshots of [Sep 13, 2017](https://web.archive.org/web/20170913233034/http://redbarongame.com/), [Jan 30, 2023](https://web.archive.org/web/20230130084616/http://redbarongame.com/) and [Jul 13, 2025](https://web.archive.org/web/20250713132652/http://redbarongame.com/) – all still show the 2013 pitch ("Red Baron is back!"); no cancellation notice on any
 [^ref-32]: [Polygon – Two decades after he vanished, Red Baron's creator is back](https://www.polygon.com/2013/10/25/5027564/two-decades-after-he-vanished-red-barons-creator-is-back) – Oct 25, 2013: Slye left the industry in 1994; Tunnell encounter; founded Mad Otter Games in 2007
-[^ref-33]: [GOG – Red Baron Pack](https://www.gog.com/en/game/red_baron_pack) – Store page for the pack (Red Baron, Mission Builder, Red Baron 3D); GOG catalog release date 2009-10-08, earliest user reviews dated Oct 8, 2009
+[^ref-33]: [GOG – Red Baron Pack](https://www.gog.com/en/game/red_baron_pack) – Store page for the pack (Red Baron, Mission Builder, Red Baron 3D); GOG's catalog gives a store release date of 2009-10-08 (the store page itself shows the games' original Oct 31, 1998 date); earliest user reviews dated Oct 8, 2009
