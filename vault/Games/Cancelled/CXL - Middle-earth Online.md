@@ -10,14 +10,14 @@ series: The Lord of the Rings
 engine: The Realm Online server code (planned)
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: Middle-earth Online (also known as MEO) was Sierra On-Line's cancelled massively multiplayer
   online role-playing game based on J.R.R. Tolkien's Middle-earth, begun in 1998 and never released.
 tags: [rpg, sierra, the-lord-of-the-rings]
 ---
 # Middle-earth Online
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -87,7 +87,7 @@ The project is primarily remembered as a fascinating "what if" in MMORPG history
 
 When The Lord of the Rings Online finally launched in 2007 under Turbine's development, Eurogamer gave it 9/10, saying it was "thrilled, delighted and in no small measure surprised" to be asking "How did it all go so right?"[^ref-11]
 
-**Aggregate Scores (for The Lord of the Rings Online, the game's successor, as of October 27, 2026):**
+**Aggregate Scores (for The Lord of the Rings Online, the game's successor, as of December 21, 2026):**
 - **Steam:** Very Positive - 81% of English-language user reviews positive[^ref-12]
 
 ## Development
@@ -224,7 +224,7 @@ Middle-earth Online was never released and is not available for purchase.
 
 [^ref-12]: [Steam – The Lord of the Rings Online](https://store.steampowered.com/app/212500/The_Lord_of_the_Rings_Online/) – free to play; user review summary
 
-[^ref-14]: [The Tolkien Forum – Middle Earth Online Thread](https://thetolkien.forum/threads/middle-earth-online.14921/) – February 2004 fan thread about Turbine's then-new version
+[^ref-14]: [The Tolkien Forum – Middle Earth Online Thread](https://thetolkien.forum/threads/middle-earth-online.14921/) – February 2004 fan thread about the then-new Middle-earth Online
 
 [^ref-15]: [The Lord of the Rings Online Official Site](https://www.lotro.com/) – current game status
 
