@@ -10,18 +10,18 @@ series: The Incredible Machine
 engine: null
 protagonist: None (Player as inventor)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-16'
+last_updated: '2026-12-21'
 composer: null
 description: The Incredible Machine (2011) is an iOS remake of the classic physics puzzle series, developed by Playdom and published by Disney Mobile for iPad and iPhone, with Jeff Tunnell involved.
 tags: [2010s, puzzle, ios, sierra, the-incredible-machine]
 ---
 # The Incredible Machine
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
-The Incredible Machine (2011) is a physics puzzle game for Apple's iOS devices, a new installment in the long-running series in which players complete Rube Goldberg-style contraptions to achieve simple goals[^ref-47]. It was developed by Playdom and published by Disney Mobile[^ref-47][^ref-48]; GamePro's E3 coverage and Metacritic credit Disney Interactive Studios as publisher[^ref-46][^ref-42]. The iPad version debuted on the App Store on June 8, 2011, during E3, priced at $2.99 (ifun.de listed it at 2,39 euros in Germany)[^ref-59], and an iPhone version followed on July 1, 2011[^ref-46][^ref-48].
+The Incredible Machine (2011) is a physics puzzle game for Apple's iOS devices, a new installment in the long-running series in which players complete Rube Goldberg-style contraptions to achieve simple goals[^ref-47]. It was developed by Playdom and published by Disney Mobile[^ref-47][^ref-48]; GamePro's E3 coverage and Metacritic credit Disney Interactive Studios as publisher[^ref-46][^ref-42]. The iPad version debuted on the App Store on June 8, 2011, during E3, priced at $2.99 (ifun.de listed it at 2,39 euros in Germany)[^ref-59], and an iPhone version followed on July 1, 2011[^ref-48].
 
 Series co-creator [[Jeff Tunnell]], who had joined Playdom in 2010, was involved in the project; TouchArcade described its puzzles as "designed, in part, by Jeff Tunnel"[^ref-49][^ref-50]. Critics received it as a solid but unremarkable return, frequently comparing it with Casey's Contraptions, which had reached iOS a month earlier[^ref-42][^ref-50]. The game was later removed from storefronts and has largely been forgotten[^ref-52].
 
