@@ -13,14 +13,14 @@ series: "Micro Miniatures"
 engine: null
 protagonist: null
 sierra_lineage: "Sierra Label (Impressions)"
-last_updated: '2026-11-12'
+last_updated: '2026-12-21'
 description: "D-Day: The Beginning of the End is a 1994 Impressions wargame of the Allied campaign in Western Europe from June 1944, designed by Edward Grabowski on an improved version of The Blue & The Gray's engine, for DOS and Amiga."
 tags: [1990s, impressions, strategy, wargame, world-war-ii, micro-miniatures, edward-grabowski]
 composer: ["Jason P. Rinaldi"]
 ---
 # D-Day: The Beginning of the End
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -99,13 +99,15 @@ Computer Gaming World's Jeff James called it "arguably the best Impressions micr
 
 Electronic Games' Joyce Worley called it "a magnificent simulation" and wrote that "Impressions did a good job of making this complex campaign manageable".[^ref-6] Amiga Joker described the game as "ein Schritt in die richtige Richtung" ("a step in the right direction"), saying the faults of its predecessors had been thoroughly removed.[^ref-7] CU Amiga's Matt Broughton concluded: "Not exactly Virtual Reality, but pretty good for strategy heads."[^ref-7][^ref-20]
 
-PC Zone's review of the DOS version was harsher still. It scored the game 40% and summed it up as "A sluggish, unrealistic and bug-ridden attempt at a war game without many redeeming features", concluding that "World War II was the wrong choice".[^ref-23]
+PC Zone's review of the DOS version was harsher still. It scored the game 40% and summed it up as "A sluggish, unrealistic and bug-ridden attempt at a war game without many redeeming features", concluding that "World War II was the wrong choice". It also reported "occasional garbled screen displays and the odd hang, particularly in the Battle of the Bulge scenario".[^ref-23]
+
+The One's Matt Broughton had a different "main moan": "if your army is bigger than your opponents, then you can pretty much guarantee that you'll win the battle". Since the Allies have the larger army, he argued, they are bound to win in the end.[^ref-21]
 
 The British Amiga monthlies Amiga Format and Amiga Power were far less positive. Amiga Format's Steve McGill wrote: "There's no doubt that D-Day was one of the most heroic struggles ever. Sadly, getting to grips with the game happens to be one of the most ignoble struggles ever."[^ref-7] Amiga Power's Jonathan Davies said the graphics were "the worst I've seen in any wargame - just minute squares with letters in", and his bottom line was "So boring you'll spend more time gazing at it while slowly shaking your head than actually playing it."[^ref-7]
 
 ### Modern Assessment
 
-AllGame's Michael L. House rated it 3.5 out of 5. He praised the documentation as "As complete and comprehensive as I've ever seen" but warned: "It wouldn't be unusual for games between humans to last a period of weeks."[^ref-1][^ref-17] Home of the Underdogs quotes a synopsis by M. Evan Brooks, which says the game was based on The Blue and The Gray engine "so much so that World War II formations can assume 'square'". Brooks concluded: "As a gaming experience, it ranked right up there with its history." Underdogs itself called it "a thoroughly failed attempt by Impressions to create a 'serious' wargame".[^ref-9] MobyGames lists a critic average of about 62–64% (62% from 16 ratings in a 2024 snapshot), and Lemon Amiga calculates an average of 68% across eight Amiga reviews.[^ref-1][^ref-8]
+AllGame's Michael L. House rated it 3.5 out of 5. He praised the documentation as "As complete and comprehensive as I've ever seen" but warned: "It wouldn't be unusual for games between humans to last a period of weeks."[^ref-1][^ref-17] Home of the Underdogs quotes a synopsis by M. Evan Brooks, which says the game was based on The Blue and The Gray engine "so much so that World War II formations can assume 'square'". Brooks concluded: "As a gaming experience, it ranked right up there with its history." Underdogs itself called it "a thoroughly failed attempt by Impressions to create a 'serious' wargame".[^ref-9] MobyGames lists a critic average of 64% from 18 ratings as of December 2026, and Lemon Amiga calculates an average of 68% across eight Amiga reviews.[^ref-1][^ref-8]
 
 ## Development
 
@@ -152,7 +154,7 @@ D-Day continued Impressions' Micro Miniatures line of wargames.[^ref-4] Amiga Jo
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available; no GOG listing was found when this page was written.
+- Not currently available; no Steam or GOG listing as of December 2026.
 
 **Download / Preservation**
 - [Internet Archive – D-Day: The Beginning of the End (DOS)](https://archive.org/details/msdos_D-Day_-_The_Beginning_of_the_End_1994)[^ref-16]
@@ -167,7 +169,7 @@ D-Day continued Impressions' Micro Miniatures line of wargames.[^ref-4] Amiga Jo
 
 ## References
 
-[^ref-1]: [MobyGames – D-Day: The Beginning of the End](https://www.mobygames.com/game/16484/d-day-the-beginning-of-the-end/) – 1994 DOS and Amiga, Impressions developer/publisher, description, DOS credits, specs (floppy, CD-ROM, modem, 1–2 players), critic list (Génération 4, PC Gamer, MikroBitti, CVG, CGW 3/5, Power Play, AllGame 3.5/5), 62–64% average, Twenty Wargame Classics
+[^ref-1]: [MobyGames – D-Day: The Beginning of the End](https://www.mobygames.com/game/16484/d-day-the-beginning-of-the-end/) – 1994 DOS and Amiga, Impressions developer/publisher, description, DOS credits, specs (floppy, CD-ROM, modem, 1–2 players), critic list (Génération 4, PC Gamer, MikroBitti, CVG, CGW 3/5, Power Play, AllGame 3.5/5), 64% average from 18 ratings (December 2026), Twenty Wargame Classics
 [^ref-2]: [Internet Archive – Computer Gaming World #116 (March 1994)](https://archive.org/details/Computer_Gaming_World_Issue_116) – Alan Emrich's CES wargame report on D-Day and the improved Blue & Gray engine
 [^ref-3]: [Internet Archive – Computer Gaming World #117 (April 1994)](https://archive.org/details/Computer_Gaming_World_Issue_117) – Impressions advertisement, "It's The Beginning of the End"
 [^ref-4]: [Internet Archive – Computer Gaming World #119 (June 1994)](https://archive.org/details/Computer_Gaming_World_Issue_119) – Impressions advertisement: Micro-Miniatures series, June 1944 to end of war, compared with The Blue & The Gray
@@ -187,7 +189,7 @@ D-Day continued Impressions' Micro Miniatures line of wargames.[^ref-4] Amiga Jo
 [^ref-18]: [Abandonware France – Génération 4 #68, page 133](https://download.abandonware.org/magazines/Generation%204/generation4_numero068/GEN4%20068%20-%20Page%20133%20%281994-07-08%29.jpg) – scan of the Génération 4 review page (issue dated juillet-août 1994): review by Laurent Guerder, 84%
 [^ref-19]: [Internet Archive – Electronic Games (January 1994)](https://archive.org/details/Electronic-Games-1994-01) – Edward Grabowski interview naming Rorke's Drift as the closest ancestor of the Blue & Gray system
 [^ref-20]: [Internet Archive – CU Amiga #55 (September 1994)](https://archive.org/details/cuamiga-magazine-055) – D-Day review by Matt Broughton: £29.99, two disks, 1 MB, hard-disk installable, four manuals, commander personalities, verdict and 74%
-[^ref-21]: [Internet Archive – The One Amiga (September 1994)](https://archive.org/details/the-one-amiga-september-1994-optimized) – D-Day review by Matt Broughton: 50th-anniversary tie-in, four manuals, same-engine remark, no AGA or CD32 version planned
+[^ref-21]: [Internet Archive – The One Amiga (September 1994)](https://archive.org/details/the-one-amiga-september-1994-optimized) – D-Day review by Matt Broughton: 50th-anniversary tie-in, four manuals, same-engine remark, larger-army criticism, no AGA or CD32 version planned
 [^ref-22]: [Internet Archive – Computer Gaming World #124 (November 1994)](https://archive.org/details/Computer_Gaming_World_Issue_124) – patch listing: "D-Day Patch: includes missing text from game manual. 7/8/94"
 [^ref-23]: [Internet Archive – PC Zone #18 (September 1994)](https://archive.org/details/PC_Zone_18_September_1994) – D-Day review, pp.68–71: 40% score box and verdict, ponderous interface and bugs, 640K / 286 / 4 MB hard disk / VGA / mouse, £39.99
 [^ref-24]: [Edward Grabowski – Games](http://www.edwardgrabowski.com/games.html) – designer's own games list: "D-Day The Beginning of the End May 1994, Impressions"
