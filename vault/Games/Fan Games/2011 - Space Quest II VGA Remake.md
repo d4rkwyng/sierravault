@@ -10,7 +10,7 @@ series: Space Quest
 engine: AGS (Adventure Game Studio)
 protagonist: Roger Wilco
 sierra_lineage: Fan Project
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: 'Space Quest II VGA Remake is a fan-made graphical remake of the classic
  1987 Sierra On-Line adventure game "Space Quest II: Vohaul''s Revenge", released free
  by Infamous Adventures in December 2011.'
@@ -18,7 +18,7 @@ tags: [2010s, adventure, sierra, space-quest, two-guys]
 ---
 # Space Quest II VGA Remake
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -68,6 +68,10 @@ Like the original Space Quest II, the remake features inventory-based puzzles ty
 
 ### Contemporary Reviews
 
+Engadget's Jordan Mallory reported the release on December 31, 2011, writing: "We don't know what's more touching, the fact that a small group of people completely rejiggered a classic out of love for the original, or that the fruits of their labor can be downloaded for free."[^ref-31]
+
+At the 2012 AGS Awards the remake was nominated in eight categories: Best Game Created with AGS, Best Dialogue Writing, Best Gameplay, Best Background Art, Best Character Art, Best Animation, Best Music and Best Voice Work. *Resonance* won all eight.[^ref-32]
+
 The remake was greeted warmly in the AGD Interactive forum's release thread. Forum member Anonymous Game Creator 2 congratulated the team, writing that "It takes a lot of damn hard work and dedication to see projects of this magnitude through to the end," and DrJones wrote that "This game is of the same substance dreams are made of," adding "Superb job!!"[^ref-2] DrJones also reported a run of crash bugs in the same thread, and replies in the thread said they would be fixed in the next update.[^ref-2]
 
 A 2019 retrospective on the Cola Powered Gamer blog described the fan remake as "clearly a labor of love, like any fan remake project."[^ref-22]
@@ -78,7 +82,9 @@ Reactions to the voice acting were mixed in a VOGONS thread about the release. O
 
 ### Modern Assessment
 
-On itch.io, the game holds an aggregate rating of 4.8 out of 5 stars based on 22 ratings (as of November 2026).[^ref-4]
+Hardcore Gaming 101 noted that, unlike many other Sierra remakes, this one does not clean up the original's archaic elements: "Pretty much every ridiculous death and dead end is preserved." It still considered Space Quest II the worst game in the series, but said the remake "succeeds in making it slightly less annoying, so mission accomplished on that."[^ref-33]
+
+On itch.io, the game holds an aggregate rating of 4.8 out of 5 stars based on 22 ratings (as of December 2026).[^ref-4]
 
 **Aggregate Scores:**
 - **itch.io:** 4.8/5 (22 ratings)[^ref-4]
@@ -143,8 +149,8 @@ Sources disagree on the original release date. December 30, 2011 comes from Infa
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | December 30, 2011 | Windows | Initial release[^ref-2][^ref-20] |
+| 1.1 | January 14, 2012 (per MobyGames) | Windows | Version 1.1 of the 2011 release; posted to itch.io on January 23, 2018[^ref-34][^ref-18][^ref-13] |
 | Mac | February 5, 2012 | macOS | First Mac release[^ref-9][^ref-20] |
-| 1.1 | Posted to itch.io January 23, 2018 | Windows | Version 1.1 of the 2011 release[^ref-18][^ref-13] |
 | 2.0 | January 1, 2020 | Windows, macOS, Linux | Bug fixes, proper Sierra fonts, new easter eggs; first Linux release[^ref-4][^ref-12][^ref-9] |
 | 2.0 Universal | September 10, 2024 | macOS | Universal Binary for Apple Silicon and Intel[^ref-4] |
 
@@ -192,7 +198,7 @@ The project has continued to be supported, with a Mac Universal Binary released 
 ## Purchase
 
 **Purchase / Digital Stores**
-- Not currently available on GOG or Steam (as of November 2026)
+- Not currently available on GOG or Steam (as of December 2026)
 
 ## Downloads
 
@@ -247,3 +253,7 @@ This fan remake reimagines Sierra's original [[1987 - Space Quest II - Vohaul's 
 [^ref-28]: [Wikipedia – Infamous Adventures](https://en.wikipedia.org/wiki/Infamous_Adventures) – Company founded 2004 by Shawn Mills and Steven Alexander; July 27, 2012 post that it was no longer producing games
 [^ref-29]: [Adventure Game Studio Wiki – AdventureX](https://www.adventuregamestudio.co.uk/wiki/AdventureX) – 2011 AdventureX lists Infamous Adventures (Space Quest 2 Remake) among featured game presentations
 [^ref-30]: [Adventure Game Studio – Space Quest II VGA](https://www.adventuregamestudio.co.uk/play/game/1518/) – Freeware, 320x200 16-bit colour (its listed release date is not used)
+[^ref-31]: [Engadget – Space Quest II remade, released for free, by Jordan Mallory](https://www.engadget.com/2011/12/31/space-quest-ii-remade-rereleased-for-free/) – December 31, 2011
+[^ref-32]: [AGS Wiki – AGS Awards 2012](https://www.adventuregamestudio.co.uk/wiki/AGS_Awards_2012) – nominees and winners
+[^ref-33]: [Hardcore Gaming 101 – Space Quest II](https://www.hardcoregaming101.net/space-quest-ii/) – section on the Infamous Adventures remake
+[^ref-34]: [MobyGames – Space Quest II VGA, releases](https://www.mobygames.com/game/60817/space-quest-ii-vga/releases/) – v1.0 December 30, 2011; v1.1 January 14, 2012; Macintosh February 5, 2012; Linux January 1, 2020
