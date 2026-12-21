@@ -92,7 +92,7 @@ GameOver.gr rated it 50/100. Metacritic's excerpt of the review calls it "An unr
 
 ### Modern Assessment
 
-On Steam, 67% of 67 user reviews are positive, a "Mixed" rating (November 2026).[^ref-2] On Metacritic, one user review calls the point-and-click interface "not intelligent" and the voice acting "atrocious".[^ref-13]
+On Steam, 67% of 67 user reviews are positive, a "Mixed" rating (December 2026).[^ref-2] On Metacritic, one user review calls the point-and-click interface "not intelligent" and the voice acting "atrocious".[^ref-13]
 
 The iOS App Store shows a 3.0 out of 5 rating from 12 ratings.[^ref-4] Users praised the game concept but criticized the touch controls. One reviewer wrote: "The controls are awful. I keep wishing I was just playing the original. This release just isn't fun to play."[^ref-4] Another called it a "Good game in need for more forgiving touch controls".[^ref-4]
 
