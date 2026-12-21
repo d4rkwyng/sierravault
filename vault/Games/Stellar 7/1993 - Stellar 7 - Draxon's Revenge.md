@@ -10,7 +10,7 @@ series: Stellar 7
 engine: Unknown/unnamed
 protagonist: Terran Commander (Raven Pilot)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-12'
+last_updated: '2026-12-21'
 description: 'Stellar 7: Draxon''s Revenge is a 1993 first-person sci-fi tank simulation
   game developed and published by Dynamix for the 3DO Interactive Multiplayer. Players
   command the Raven super-tank against Gir Draxon''s Arcturan armada across seven worlds.'
@@ -18,7 +18,7 @@ tags: [1990s, dynamix, sierra, simulation, stellar-7]
 ---
 # Stellar 7: Draxon's Revenge
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -104,8 +104,10 @@ The *Los Angeles Times* reviewed the $59.95 3DO disc in September 1994: "This is
 
 In 2007 The Video Game Critic gave the game a C+. He described it as "much like Battlezone (Atari 2600, 1983) updated for the 90's," with graphics that "are commendable, with clean visuals and an exceptionally smooth frame-rate." He joked that it was "saddled with a ridiculous name that makes people not want to play it!"[^ref-26] He found the special powers "disappointingly lame," adding that "even the 'super cannon' is only a marginal improvement over your default weapon." He concluded that it "could use some pizzazz, but it serves its purpose as a slick arcade shooter for the 3DO."[^ref-26]
 
+The French site Retro Archives gave the 3DO version 13/20. It called the game a "remake du remake" ("remake of the remake") poorly disguised as a sequel, a little prettier and more detailed than the version of three years earlier but with nothing new to offer, and concluded: "Amusant cinq minutes, mais pas beaucoup plus" ("Fun for five minutes, but not much more").[^ref-31] Hardcore Gaming 101 called it "an excellent rendition of Stellar 7" but "brutally difficult", because it has "no extra lives and no continues".[^ref-32]
+
 **Aggregate Scores:**
-- **MobyGames (as of October 14, 2026):** Moby Score 6.8, ranked #17,877 of 29.2K games; 68% critics average (7 ratings); 3.2/5 player average (2 ratings); #65 on 3DO by review ranking[^ref-5][^ref-10]
+- **MobyGames (as of December 21, 2026):** Moby Score 6.8, ranked #18,128 of 29.7K games; 68% critics average (7 ratings); 3.2/5 player average (2 ratings); #66 on 3DO by review ranking[^ref-5][^ref-10]
 - **VGChartz Community:** 7.8/10[^ref-11]
 - **GameFAQs User Rating:** "Great" (15 ratings), Difficulty: "Tough" (13 ratings), Length: "26 Hours" (9 estimates)[^ref-7]
 
@@ -165,7 +167,7 @@ The game was published in North America by Dynamix and in Japan by T&E Soft as "
 
 ### Collections
 
-Stellar 7: Draxon's Revenge has not been included in any known compilation release or digital storefront, and it remains a 3DO exclusive. Retro North Games listed a copy at $69.99 CAD (sold out when checked in 2026).[^ref-14] The game appears on the GOG Dreamlist with 99 votes for a re-release (as of November 2026).[^ref-15]
+Stellar 7: Draxon's Revenge has not been included in any known compilation release or digital storefront, and it remains a 3DO exclusive. Retro North Games listed a copy at $69.99 CAD (sold out when checked in 2026).[^ref-14] The game appears on the GOG Dreamlist with 104 votes for a re-release (as of December 2026).[^ref-15]
 
 ### Fan Projects
 
@@ -182,7 +184,7 @@ Draxon's Revenge arrived as one of the first 3DO games, when critics were still 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on major digital storefronts
+- Not sold on GOG or Steam as of December 2026[^ref-15]
 - Listed on [GOG Dreamlist](https://www.gog.com/dreamlist/game/stellar-7-draxon-s-revenge-1993) for potential future release[^ref-15]
 
 **Download / Preservation**
@@ -204,7 +206,7 @@ Draxon's Revenge arrived as one of the first 3DO games, when critics were still 
 [^ref-1]: [Wikipedia – Stellar 7: Draxon's Revenge](https://en.wikipedia.org/wiki/Stellar_7:_Draxon%27s_Revenge) – platform; Japanese date of March 20, 1994 (citing Famitsu)
 [^ref-3]: [Wikipedia – Stellar 7](https://en.wikipedia.org/wiki/Stellar_7) – series history, original game details, Battlezone inspiration, sequels list
 [^ref-4]: [Giant Bomb – Stellar 7: Draxon's Revenge](https://giantbomb.com/wiki/Games/Stellar_7_Draxons_Revenge) – release date of 20 March 1994
-[^ref-5]: [MobyGames – Stellar 7: Draxon's Revenge](https://www.mobygames.com/game/28465/stellar-7-draxons-revenge/) – description, Moby Score 6.8 (#17,877 of 29.2K), #65 on 3DO, publishers
+[^ref-5]: [MobyGames – Stellar 7: Draxon's Revenge](https://www.mobygames.com/game/28465/stellar-7-draxons-revenge/) – description, Moby Score 6.8 (#18,128 of 29.7K), #66 on 3DO, publishers
 [^ref-6]: [Sierra Chest – Stellar 7: Draxon's Revenge](https://sierrachest.com/index.php?a=games&id=557&title=stellar-7-draxons-revenge&fld=box) – packaging, platform information
 [^ref-7]: [GameFAQs – Stellar 7: Draxon's Revenge](https://gamefaqs.gamespot.com/3do/584506-stellar-7-draxons-revenge) – game description, user ratings, difficulty assessment, Japanese title
 [^ref-9]: [Entertainment Weekly – Stellar 7: Draxon's Revenge (January 14, 1994)](https://ew.com/article/1994/01/14/stellar-7-draxons-revenge/) – B- grade ("Stellar 7: B-"), 3DO launch roundup
@@ -212,7 +214,7 @@ Draxon's Revenge arrived as one of the first 3DO games, when critics were still 
 [^ref-11]: [VGChartz – Stellar 7: Draxon's Revenge](https://www.vgchartz.com/game/22773/stellar-7-draxons-revenge/) – community rating, release information
 [^ref-13]: [LaunchBox Games Database – Stellar 7: Draxon's Revenge](https://gamesdb.launchbox-app.com/games/images/4622-stellar-7-draxons-revenge) – box and screenshot images
 [^ref-14]: [Retro North Games – Stellar 7: Draxon's Revenge](https://retronorthgames.com/products/stellar-7-draxons-revenge) – retail pricing, availability
-[^ref-15]: [GOG Dreamlist – Stellar 7: Draxon's Revenge](https://www.gog.com/dreamlist/game/stellar-7-draxon-s-revenge-1993) – community votes (99, as of November 2026), genre classification
+[^ref-15]: [GOG Dreamlist – Stellar 7: Draxon's Revenge](https://www.gog.com/dreamlist/game/stellar-7-draxon-s-revenge-1993) – community votes (104, as of December 2026), genre classification
 [^ref-18]: [Play-Asia – Stellar 7: Draxon's Revenge](https://www.play-asia.com/stellar-7-draxons-revenge/13/702zwz) – T&E Soft publisher (Japan), game description
 [^ref-20]: [Stellar 7: Draxon's Revenge 3DO manual (Dynamix, 1993), Internet Archive scan](https://archive.org/details/Stellar_7_Draxons_Revenge_1993_Dynamix_US) – pp.4–5 controls and difficulty levels, pp.6–7 Raven and cockpit, pp.8–9 Power Modules, pp.10–13 strategies and enemy vehicles, pp.18–19 credits
 [^ref-21]: [Ken Embery, "Draxon's Revenge Brings the 3DO System Roaring to Life!", InterAction Magazine Vol. VI No. 3, Holiday 1993, p.51 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_3_Holiday_1993_1993_Sierra_On-Line_US) – Warplinks story, "three Megs of memory", "CD-quality techno-rock music"
@@ -223,5 +225,7 @@ Draxon's Revenge arrived as one of the first 3DO games, when critics were still 
 [^ref-26]: [The Video Game Critic – 3DO reviews (S), "Stellar 7: Draxon's Revenge", posted 2007-11-08](https://videogamecritic.com/3doss.htm) – grade C+
 [^ref-27]: [MobyGames – Stellar 7: Draxon's Revenge Releases](https://www.mobygames.com/game/28465/stellar-7-draxons-revenge/releases/) – US 1993 (Dynamix); Japan Mar 26, 1994 (T&E Soft, JPY 8,800)
 [^ref-28]: [MobyGames – Stellar 7: Draxon's Revenge 3DO Credits](https://www.mobygames.com/game/28465/stellar-7-draxons-revenge/credits/3do/) – full credits (44 people)
-[^ref-29]: [Electronic Gaming Monthly #54, January 1994, p.48, Review Crew (Internet Archive)](https://archive.org/details/electronic-gaming-monthly-issue-054-january-1994) – Stellar 7: Draxon's Revenge, Dynamix / 3DO; scores 8 8 7 6 7 (Ed, Dano, Al, Sushi, Mike), read from the page image
+[^ref-29]: [Electronic Gaming Monthly #54, January 1994, p.48, Review Crew (Internet Archive)](https://archive.org/details/electronic-gaming-monthly-issue-054-january-1994) – Stellar 7: Draxon's Revenge, Dynamix / 3DO; scores 8 8 7 6 7 (Ed, Dano, Al, Sushi, Mike)
 [^ref-30]: [GamesMaster (UK) issue 16, p.71, review by Les Ellis (scan)](https://retrocdn.net/images/b/b6/GamesMaster_UK_016.pdf#page=71) – "Stellar 7" for 3DO, Dynamix, import £40; Judgement 61; review date April 1994 per MobyGames
+[^ref-31]: [Retro Archives – Stellar 7](https://retroarchives.fr/stellar-7/) – French review of each version of the game; 3DO version 13/20
+[^ref-32]: [Hardcore Gaming 101 – Stellar 7: Draxon's Revenge](https://www.hardcoregaming101.net/stellar-7-draxons-revenge/) – gameplay, difficulty, cinemas and CD audio
