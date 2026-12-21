@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: Unreleased
 protagonist: Gabriel Knight
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-15'
+last_updated: '2026-12-21'
 description: 'Gabriel Knight 4: Five Hearts is an unreleased adventure game pitched
   by series creator Jane Jensen. It shares its name and Salzburg setting with the free
   short story she published in November 2024.'
@@ -18,7 +18,7 @@ tags: [adventure, gabriel-knight, jane-jensen, sierra]
 ---
 # Gabriel Knight 4: Five Hearts
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ The proposed game would continue the series' blend of supernatural horror and de
 > [!info]- Game Info
 > **Developer:** Unreleased (pitch by Jane Jensen)[^ref-4][^ref-20]
 > **Designer:** [[Jane Jensen]][^ref-20]
-> **Publisher:** Rights held by Microsoft via [[Activision]][^ref-20]
+> **Publisher:** Rights held by Microsoft via [[Activision]][^ref-20][^ref-30][^ref-31]
 > **Engine:** Unknown (Expected 2D)[^ref-4][^ref-20]
 > **Platforms:** TBD (expected 2D presentation)[^ref-4][^ref-20]
 > **Release Year:** Unreleased
@@ -93,7 +93,7 @@ In Gabriel Knight 3, players can search for "gk4" in the SIDNEY computer interfa
 
 The short story came first. In mid-2024 Jensen said she had dreamed "the complete plot for a new Gabriel Knight story" and wrote it down that morning as "basically like the first chapter of a new Gabriel Knight story".[^ref-18] It was announced in April 2023 as a Kickstarter reward for backers of Robert Holmes's "Son of Sequel" album.[^ref-26] Time Extension reported in July 2024 that the opening chapter would go to those backers first.[^ref-18] The public release as "Five Hearts" came on November 19, 2024.[^ref-2][^ref-13]
 
-The game pitch was revealed on Matt Chat in December 2025.[^ref-17] Jensen discussed the Salzburg setting, the heart-removal serial killings and the metaphorical side of the story.[^ref-4][^ref-17][^ref-20] According to ResetEra's summary, an indie team from Israel had approached Jensen and Holmes, and the pitch was made in cooperation with them.[^ref-4] Jensen would like to bring on a "younger designer" to help make the game.[^ref-4][^ref-20]
+The game pitch was revealed on Matt Chat in December 2025.[^ref-17] The video's description says the pitch is set in Salzburg;[^ref-17] according to ResetEra's and Multiplayer.it's accounts, Jensen also discussed the heart-removal serial killings and the metaphorical side of the story.[^ref-4][^ref-20] According to ResetEra's summary, an indie team from Israel had approached Jensen and Holmes, and the pitch was made in cooperation with them.[^ref-4] Jensen would like to bring on a "younger designer" to help make the game.[^ref-4][^ref-20]
 
 **Development Credits:**[^ref-4][^ref-20]
 - **Creator/Designer:** Jane Jensen
@@ -142,7 +142,7 @@ Two paths are planned, with Gabriel either ruthless or compassionate toward "the
 
 ### Sales and Commercial Impact
 
-Gabriel Knight 4 has no sales data as an unreleased project. The series' most recent release was the 20th Anniversary remake of the original game. It was developed by Pinkerton Road Studio and Phoenix Online Studios on a budget of $215,269.50 and released on October 15, 2014.[^ref-7]
+Gabriel Knight 4 has no sales data as an unreleased project. The 20th Anniversary remake of the original game was developed by Pinkerton Road Studio and Phoenix Online Studios on a budget of $215,269.50 and released on October 15, 2014.[^ref-7]
 
 ### Related Releases
 
@@ -171,7 +171,7 @@ In 2013, USgamer's Pete Davison wrote that "Grace Nakimura remains one of the be
 
 **Purchase / Digital Stores**
 - Not available: as of December 2025 (the latest report), the game was unreleased and not yet in development[^ref-4][^ref-20]
-- IP rights held by Microsoft via Activision Blizzard[^ref-20]
+- IP rights held by Microsoft via Activision Blizzard[^ref-20][^ref-30][^ref-31]
 
 **Short Story**
 - "Five Hearts" is available from Robert Holmes's website.[^ref-19]
@@ -210,3 +210,4 @@ In 2013, USgamer's Pete Davison wrote that "Grace Nakimura remains one of the be
 [^ref-28]: [PC Gamer – Stefanie Fogel, Gabriel Knight interview: Jane Jensen on the revival of her classic adventure game (September 2, 2014)](https://www.pcgamer.com/gabriel-knight-interview-jane-jensen-on-the-revival-of-her-classic-adventure-game/) – "I don't own the license, and I've gone in to pitch various GK ideas probably three different times over the last 20 years."
 [^ref-29]: [Adventure Game Hotspot – An interview with Jane Jensen, legendary designer of the Gabriel Knight trilogy… and beyond? (Jack Allin, April 14, 2023)](https://adventuregamehotspot.com/interview/381/an-interview-with-jane-jensen-legendary-designer-of-the-gabriel-knight-trilogy-a) – "I have a few different ideas for GK4 that are fleshed out somewhat, yes."; hopes for movement once Microsoft has the Sierra IPs
 [^ref-30]: [WIRED – Alexis Ong, "One of Gaming’s Greatest Writers Is Busy Crafting Romance Novels" (September 14, 2022)](https://www.wired.com/story/jane-jensen-eli-easton-interview/) – Interview with Jensen: "the rights are with Activision, and they just weren't interested in doing that"; "now it's with Microsoft, so it's hopefully a new ballgame"; Grace joining another schattenjäger group; witchcraft case, Scotland or Isle of Mull
+[^ref-31]: [Official Microsoft Blog – Phil Spencer, "Welcoming the legendary teams at Activision Blizzard King to Team Xbox" (October 13, 2023)](https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/) – "Today, Microsoft officially completed the acquisition of Activision Blizzard"
