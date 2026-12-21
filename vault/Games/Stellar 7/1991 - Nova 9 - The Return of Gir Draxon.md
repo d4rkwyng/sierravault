@@ -10,7 +10,7 @@ series: Stellar 7
 engine: 3Space
 protagonist: Captain John Alex
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: 'Nova 9: The Return of Gir Draxon is a first-person futuristic tank
   combat game designed by Paul Bowman, developed by Dynamix and published by Sierra
   On-Line for DOS in 1991 and the Amiga in 1992; it is the sequel to Stellar 7.'
@@ -18,7 +18,7 @@ tags: [1990s, sierra, stellar-7]
 ---
 # Nova 9: The Return of Gir Draxon
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -184,7 +184,7 @@ The name "Nova 9" predates this game. The preservation site Games That Weren't r
 
 ### Preservation and Accessibility
 
-No GOG or Steam listing was found as of 2026-11-01. The game remains available through abandonware preservation sites[^ref-14].
+No GOG or Steam listing was found as of 2026-12-21. The game remains available through abandonware preservation sites[^ref-14].
 
 ### Stellar 7 Series Context
 
@@ -198,7 +198,7 @@ Nova 9 sits within the Stellar 7 series:
 ## Downloads
 
 **Purchase / Digital Stores**
-- No GOG or Steam listing as of 2026-11-01
+- No GOG or Steam listing as of 2026-12-21
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/nova-9-the-return-of-gir-draxon-1xh)
