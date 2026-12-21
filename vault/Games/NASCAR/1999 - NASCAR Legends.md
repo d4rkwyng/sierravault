@@ -10,7 +10,7 @@ series: NASCAR Racing
 engine: NASCAR Racing 3 Engine
 protagonist: Player-created driver
 sierra_lineage: Sierra Label (Papyrus)
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: NASCAR Legends is a 1999 Windows racing simulation by Papyrus Design
   Group, published by Sierra Sports, that recreates the 1970 NASCAR Grand National
   season on the NASCAR Racing 3 engine.
@@ -18,7 +18,7 @@ tags: [1990s, nascar-racing, racing, sierra]
 ---
 # NASCAR Legends
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ NASCAR Legends was well reviewed on release. GameSpot gave it 9/10 and IGN 8.9/1
 
 NASCAR Legends has no narrative story mode. It is a historical simulation of the 1970 NASCAR Grand National Series season.[^ref-1][^ref-3] According to GameSpot, it includes online bios of the drivers and a detailed history of the 1970 season, with anecdotes and comments from some of the drivers.[^ref-3]
 
-The 1970 season featured the winged "aero" cars, the Plymouth Superbird and Dodge Daytona, with their protruding nose cones and high-mounted rear wings.[^ref-14] In the game they race alongside the Ford Torino and a Mercury Cyclone.[^ref-3][^ref-6][^ref-23] NASCAR banned all four winged "aero" cars (from Dodge, Ford, Mercury and Plymouth) by the end of 1970.[^ref-21] Players race as, or against, 42 drivers from that season, and IGN notes that any driver's name can be changed to the player's own.[^ref-3][^ref-4]
+The 1970 season featured the winged "aero" cars, the Plymouth Superbird and Dodge Daytona, with their protruding nose cones and high-mounted rear wings.[^ref-14] In the game they race alongside the Ford Torino and a Mercury Cyclone.[^ref-23][^ref-24][^ref-28] NASCAR banned all four winged "aero" cars (from Dodge, Ford, Mercury and Plymouth) by the end of 1970.[^ref-21] Players race as, or against, 42 drivers from that season, and IGN notes that any driver's name can be changed to the player's own.[^ref-3][^ref-4]
 
 GameGenie.com noted that the game follows the rules of 1970, so there is no pit road speed limit and no restrictor plates.[^ref-5]
 
@@ -102,10 +102,14 @@ NASCAR Legends was well reviewed on release. Some critics questioned whether it 
 
 **GameGenie.com** reviewer James Allen was more critical. He wrote that "this game should have been presented as an add-on to NASCAR 3, rather than a completely different game," and advised: "Unless you really, really want to race in the 70s, buy NASCAR Racing 3 and pretend the cars are old."[^ref-5] Allen did acknowledge Papyrus's standing: "Ever since the success of their racing games, Papyrus has been considered the authority of racing simulation."[^ref-5]
 
+**Computer Gaming World** (March 2000) gave it 3½ stars out of 5. Reviewer Brett Todd found it "closer to last year's GRAND PRIX LEGENDS than NASCAR RACING 3 in terms of feel," but reported a control setup that ignored his gamepad's D-pad and "a number of fatal crashes that booted me back to the desktop." His verdict: "My main reservation about NASCAR LEGENDS is that it's not really necessary. It seems more like a really good add-on to NASCAR RACING 3 than a stand-alone, full-priced product." He went on: "Judged wholly on its own merits, however, NASCAR LEGENDS is a game worthy of recommendation, even with the few bugs noted above."[^ref-28]
+
+MobyGames lists eight critic scores. They range from 90% (Electric Games and GameSpot) down to 50% (Absolute Games) and 25% (*Game World Navigator*).[^ref-29]
+
 ### Modern Assessment
 
 **Aggregate Scores:**
-- **MobyGames:** 76% critics' average (7 ratings)[^ref-6]
+- **MobyGames:** 69% critics' average (8 ratings); 2.0/5 players (1 rating), as of December 2026[^ref-29]
 - **My Abandonware:** 4.59/5 user rating (34 votes, as of October 2026)[^ref-8]
 - **Metacritic:** No Metascore ("tbd"); no critic or user reviews are listed[^ref-15]
 - **ESRB Rating:** Everyone[^ref-6][^ref-7]
@@ -169,7 +173,7 @@ Several tracks from the real 1970 NASCAR season are missing from the game. The m
 | 1.0.2.4 (per My Abandonware) | Unknown | Windows | Patch listed by My Abandonware[^ref-8] |
 | v1.2.0.4 (Race Sim Central listing title) | Unknown | Windows | Patch listed by Race Sim Central[^ref-27] |
 
-The two sites give different version numbers (1.0.2.4 and v1.2.0.4).
+Race Sim Central and the Sierra Help Pages both describe the patch as updating the game to version 1.2.0.4; My Abandonware labels its copy 1.0.2.4.[^ref-27][^ref-30][^ref-8]
 
 ### Technical Issues
 
@@ -238,7 +242,7 @@ Players on abandonware sites still post compatibility advice and rate the game h
 [^ref-3]: [GameSpot – NASCAR Legends Review](https://www.gamespot.com/reviews/nascar-legends-review/1900-2543745/) – 9/10 review by Stephen Poole; 42 drivers, 16 tracks, 49 events, tire wear, car list, missing tracks
 [^ref-4]: [IGN – NASCAR Legends](https://www.ign.com/articles/2000/01/19/nascar-legends) – 8.9 review by Marc Saltzman; game modes, multiplayer options, Daytona licensing; initial release Nov 20, 1999
 [^ref-5]: [GameGenie.com – NASCAR Legends Review](https://gamegenie.com/reviews/pc/nasleg.html) – retail price, system requirements, 16 tracks, rule differences, NASCAR Racing 3 engine, no career mode
-[^ref-6]: [MobyGames – NASCAR Legends](https://www.mobygames.com/game/1668/nascar-legends/) – critics' average, ESRB, description (NASCAR 2 engine claim), force feedback, track trivia, NASCAR Acceleration Pack
+[^ref-6]: [MobyGames – NASCAR Legends](https://www.mobygames.com/game/1668/nascar-legends/) – ESRB, description (NASCAR 2 engine claim), force feedback, track trivia, NASCAR Acceleration Pack
 [^ref-7]: [PriceCharting – NASCAR Legends](https://www.pricecharting.com/game/pc-games/nascar-legends) – release date (Nov 22, 1999), ESRB rating, UPC, collector-market prices
 [^ref-8]: [My Abandonware – NASCAR Legends](https://www.myabandonware.com/game/nascar-legends-dtr) – user ratings, patch 1.0.2.4, user-reported resolution, frame-rate cap and compatibility notes
 [^ref-11]: [Videojuegos Fandom – NASCAR Saga](https://videojuegos.fandom.com/es/wiki/NASCAR_(saga)) – lists NASCAR Legends (1999, PC) as a spin-off of the NASCAR saga ("Videojuegos secundarios")
@@ -258,3 +262,6 @@ Players on abandonware sites still post compatibility advice and rate the game h
 [^ref-25]: [Race Sim Central – NASCAR Legends](https://racesimcentral.net/game/nascar-legends/) – "a simulation of the 1970 NASCAR Grand National Series… a selection of period chassis and 16 period tracks"
 [^ref-26]: [Strategy Plus / Computer Games – NASCAR 3 Ships (Wayback)](https://web.archive.org/web/20030524191116/http://www.cdmag.com/articles/022/185/nascar3.html) – posted 09/16/1999: Sierra Sports and Papyrus "have shipped" NASCAR Racing 3 to North American retail
 [^ref-27]: [Race Sim Central – NASCAR Legends Patch v1.2.0.4 (1.46MB)](https://racesimcentral.net/nascar-legends-patch-v1-2-0-4-1-46mb/) – patch download page
+[^ref-28]: [Computer Gaming World, issue 188 (March 2000), p. 133 – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_188) – Brett Todd, "Doing the Time Warp, NASCAR-Style": 3½ stars, add-on verdict, control and crash problems, Mercury Cyclone caption
+[^ref-29]: [MobyGames – NASCAR Legends critic reviews](https://www.mobygames.com/game/1668/nascar-legends/reviews/) – eight critic scores, 69% average; player average 2.0/5 from 1 rating
+[^ref-30]: [Sierra Help Pages – NASCAR Racing updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/NASCARRacingUpdates.html) – NASCAR Legends patch nl_1204, "will update Nascar Legends to version 1.2.0.4"
