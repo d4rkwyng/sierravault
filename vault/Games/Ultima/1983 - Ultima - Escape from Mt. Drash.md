@@ -10,7 +10,7 @@ series: Ultima
 engine: Commodore BASIC with assembly language routines
 protagonist: Unnamed Prisoner
 sierra_lineage: Sierra Published
-last_updated: '2026-11-16'
+last_updated: '2026-12-21'
 description: 'Ultima: Escape from Mt. Drash is a rare 1983 VIC-20 maze game by Keith
   Zabalaoui, published by Sierra On-Line with Richard Garriott''s permission to use
   the Ultima name, and long the subject of a collectors'' legend that it was unauthorized.'
@@ -18,7 +18,7 @@ tags: [1980s, sierra, ultima]
 ---
 # Ultima: Escape from Mt. Drash
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -108,7 +108,7 @@ An early account of Zabalaoui's side comes from the Notable Ultima collectibles 
 
 ### The "Unauthorized Ultima" Legend
 
-Because the game was so obscure, a story grew up around it. In that story Sierra had used the Ultima name without Garriott's knowledge or consent and then buried the game, in some versions literally[^ref-6]. Maher traced the tale to Ultima collectors in the late 1990s, when no working copy was known. It was first told with qualifiers like "apparently", and over time those qualifiers dropped away and it "became accepted fan canon"[^ref-6]. Sierra's John Williams had occasionally tried to correct it in comments on blogs that repeated it[^ref-6].
+Because the game was so obscure, a story grew up around it. In that story Sierra had used the Ultima name without Garriott's knowledge or consent and then buried the game, in some versions literally[^ref-6]. In a reply to a reader comment on his article, Maher traced the tale to Ultima collectors in the late 1990s, when no working copy was known. It was first told with qualifiers like "apparently", and over time those qualifiers dropped away and it "became accepted fan canon"[^ref-6]. Sierra's John Williams had occasionally tried to correct it in comments on blogs that repeated it[^ref-6].
 
 The legend is false. Pix reported in 2012, after meeting Garriott in Austin, that Garriott "was well aware of Escape From Mt. Drash and agreed to the Ultima branding"[^ref-16]. Maher's 2013 article reported that Garriott had "known about the game and duly authorized its release"[^ref-6]. The Ultima Codex, Giant Bomb, Hardcore Gaming 101 and the CRPG Addict now all say Garriott consented[^ref-3][^ref-9][^ref-12][^ref-11]. Some sources still repeat the old story, including the Ultima Fandom wiki and the Computer Game Museum's display page[^ref-7][^ref-14]. Two of the consent sources are weak on this point: Hardcore Gaming 101 says Garriott consented in its opening paragraph but later says he "didn't know the game existed until some years after the fact", and Giant Bomb's summary says the game was made "without any input at all from the series creator" before stating that Garriott "was fully aware" and consented[^ref-12][^ref-9].
 
@@ -158,7 +158,7 @@ The first-person 3D view shows neither monsters nor gems, and the game gives no 
 - Mt. Drash shares its name with a dungeon in *Ultima I*; the CRPG Addict notes the Ultima dungeon is technically the "Mines of Mt. Drash"[^ref-2][^ref-11]
 - The name "garrintrots" is widely read as a play on Garriott's name[^ref-1][^ref-11]
 - One rumor claimed that Sierra buried its remaining stock at the foot of a mountain, echoing the Atari video game burial[^ref-1][^ref-6]
-- The Computer Game Museum's copy, which it calls the first "re-discovered" complete copy, was found at the bottom of a cliff in British Columbia, where unsold software had been dumped[^ref-14][^ref-1]
+- The Computer Game Museum's copy, which it calls the first "re-discovered" copy (and one of fewer than a dozen known complete copies), was found at the bottom of a cliff in British Columbia, where unsold software had been dumped[^ref-14][^ref-1]
 - Retellings commonly add that Sierra for years denied the game had ever existed, until Zabalaoui confirmed it had been finished and shipped[^ref-1][^ref-11]
 
 ## Legacy
@@ -167,7 +167,7 @@ The first-person 3D view shows neither monsters nor gems, and the game gives no 
 
 Sales were very poor[^ref-6]. Maher writes that most of the small production run was likely written off and thrown away, whether by Sierra or by its distributors[^ref-6].
 
-The first working copy surfaced online only in 2000. It came from an Indiana teenager whose parents had bought it at a garage sale several years earlier[^ref-6]. The first complete rediscovered copy sold on eBay in March 2004 for $3,605 to collector Peter Olafson. When Olafson resold it in 2014, it went for $3,050[^ref-19][^ref-1]. Counterfeit copies have also appeared on the market[^ref-1][^ref-3].
+The first working copy surfaced online only in 2000. It came from an Indiana teenager whose parents had bought it at a garage sale several years earlier[^ref-6]. Polygon says the first complete copy was reportedly bought on eBay for $3,605 by collector Peter Olafson in 2004; Wikipedia dates the sale to March 2004. When Olafson resold it in 2014, it went for $3,050[^ref-19][^ref-1]. Counterfeit copies have also appeared on the market[^ref-1][^ref-3].
 
 ### Collections
 
@@ -214,7 +214,7 @@ In Maher's view, the actual decision to attach the Ultima name to a slight VIC-2
 [^ref-1]: [Wikipedia – Ultima: Escape from Mt. Drash](https://en.wikipedia.org/wiki/Ultima:_Escape_from_Mt._Drash) – developer, publisher, BASIC/assembly, cassette and RAM expansion, ~3,000 units, Q1 1984 price list, burial rumor, Vancouver cliff, 2004 sale
 [^ref-2]: [MobyGames – Ultima: Escape from Mt. Drash](https://www.mobygames.com/game/15218/ultima-escape-from-mt-drash/) – platform, publisher, credits, specs, player rating (2.3/5, 8 ratings, Oct 2026), Pix's 2008 user review, Ultima I dungeon trivia
 [^ref-3]: [Ultima Codex Wiki – Ultima: Escape from Mt. Drash](https://wiki.ultimacodex.com/wiki/Ultima:_Escape_from_Mt._Drash) – "Despite contrary popular belief, Garriott was well aware of this release and consented"; RUN/STOP-RESTORE copy protection; Ultima II cover-art claim; Fauerby port
-[^ref-6]: [The Digital Antiquarian – The Legend of Escape from Mt. Drash](https://www.filfre.net/2013/05/the-legend-of-escape-from-mt-drash/) – Jimmy Maher, 16 May 2013; true history, Garriott's consent, the legend's origins, "Holy Grail" quote, 2000 rediscovery
+[^ref-6]: [The Digital Antiquarian – The Legend of Escape from Mt. Drash](https://www.filfre.net/2013/05/the-legend-of-escape-from-mt-drash/) – Jimmy Maher, 16 May 2013; true history, Garriott's consent, the legend's origins, "Holy Grail" quote, 2000 rediscovery; the late-1990s origin and "fan canon" lines are from Maher's reply of 17 May 2013 in the comments
 [^ref-7]: [Ultima Fandom Wiki – Ultima: Escape from Mt. Drash](https://ultima.fandom.com/wiki/Ultima:_Escape_from_Mt._Drash) – cited only as an example of a page still repeating the "without Garriott's permission" legend
 [^ref-8]: [CSDb – Ultima - Escape from Mt Drash by Aleksi Eeben (2025)](https://csdb.dk/release/?id=249443) – C64 port, released 25 January 2025, by Aleksi Eeben of CNCD
 [^ref-9]: [Giant Bomb – Ultima: Escape from Mt. Drash](https://www.giantbomb.com/ultima-escape-from-mt-drash/3030-5115/) – "Contrary to rumors, Garriott was fully aware of the game and consented to the use of the Ultima name"
