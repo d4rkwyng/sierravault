@@ -10,7 +10,7 @@ series: Manhunter
 engine: Unknown (never entered production)
 protagonist: The Manhunter
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: 'Manhunter 3: London is a cancelled post-apocalyptic adventure game, planned
   as the third installment in the Manhunter series. Teased in Manhunter 2: San Francisco,
   it never went beyond the concept stage after Evryware and Sierra parted ways in 1989.'
@@ -18,7 +18,7 @@ tags: [adventure, manhunter, sierra]
 ---
 # Manhunter 3: London
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -138,7 +138,7 @@ According to the Larry Laffer Dot Net shrine, Manhunter: New York was released i
 
 The question of why no third game appeared has been raised by fans in forums such as a 2003 Sierra Gamers thread asking "Why was there never a third game?"[^ref-4] The Manhunter series as a whole is remembered for its gritty, sometimes gory visuals, unique interface, and use of real-life locations that set it apart from Sierra's other, more family-oriented titles.[^ref-5][^ref-19]
 
-The shrine credits the series with bizarre camera angles, picture-in-a-picture views, long pans, extreme close-ups, overhead shots, and faux 3-D sequences.[^ref-2] Modern reviews are mixed: Just Games Retro's review of Manhunter 2 criticises its repetitive structure and still-painful arcade sequences.[^ref-6] Adventure Classic Gaming's review of Manhunter 2 rated it 3 out of 5 and said of the arcade sequences that they "have made a comeback and are worse than ever."[^ref-26]
+The shrine credits the series with bizarre camera angles, picture-in-a-picture views, long pans, extreme close-ups, overhead shots, and faux 3-D sequences.[^ref-2] Modern reviews are mixed: Just Games Retro's review of Manhunter 2 found the game "fundamentally the same with all the flaws from the first intact," though it called the new difficulty modes for the arcade challenges "a vast improvement over the original."[^ref-6] Adventure Classic Gaming's review of Manhunter 2 rated it 3 out of 5 and said of the arcade sequences that they "have made a comeback and are worse than ever."[^ref-26]
 
 ### Sales and Commercial Impact
 
@@ -157,7 +157,7 @@ The series was meant to be a trilogy with the third game set in London, but only
 ## Purchase
 
 **Purchase / Digital Stores**
-- No GOG or Steam listing for the Manhunter games as of November 12, 2026
+- No GOG or Steam listing for the Manhunter games as of December 21, 2026
 - [GOG Dreamlist](https://www.gog.com/dreamlist)
 
 ## Downloads
