@@ -10,7 +10,7 @@ series: Ultimate Soccer Manager
 engine: null
 protagonist: Football Club Manager
 sierra_lineage: Sierra Published
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: Ultimate Soccer Manager 98 is a 1998 football management game for Windows
   95, developed by Impressions and published by Sierra, covering six European national
   leagues in the 1997-98 season.
@@ -18,13 +18,13 @@ tags: [1990s, sierra, impressions, ultimate-soccer-manager, sports-management]
 ---
 # Ultimate Soccer Manager 98
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
 Ultimate Soccer Manager 98 (USM 98) is a football management game for Windows 95, developed by Impressions and published by Sierra in 1998[^ref-61][^ref-55]. It was the third game in the series, and the first in the series to run the national leagues of six countries in one executable: England, Scotland, Italy, Germany, France and Spain[^ref-61][^ref-56][^ref-59][^ref-50]. The player can take charge as a coach, who handles only the team, or as a manager, who also runs the club's finances and stadium[^ref-50][^ref-55]. The series' optional "darker side" remained, with betting on matches and "bungs"[^ref-51][^ref-55].
 
-UK reviews were split. Ultimate PC gave it 88 out of 100 and called it "level on points with Championship Manager 2", while PC Zone gave it 60% and concluded "CM2 good, other bad"[^ref-59][^ref-56]. Across 12 reviews, MobyGames' critic average is 70%[^ref-63]. PC Gamer's UK top 20 for August 1998 showed it at number nine, down from number one the month before[^ref-60].
+UK reviews were split. Ultimate PC gave it 88 out of 100 and called it "level on points with Championship Manager 2", while PC Zone gave it 60% and concluded "CM2 good, other bad"[^ref-59][^ref-56]. Across 13 reviews, MobyGames' critic average is 71%[^ref-63]. PC Gamer's UK top 20 for August 1998 showed it at number nine, down from number one the month before[^ref-60].
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]] (Impressions UK)[^ref-61][^ref-55][^ref-58]
@@ -74,17 +74,18 @@ The game's description on the official site admitted to "the darker side of foot
 |-------------|-------|-------|
 | Privat Computer PC (Denmark) | 90% | Via MobyGames[^ref-63] |
 | Ultimate PC #9 (May 1998) | 88/100 | "Hot Property" award[^ref-59] |
-| Games Master (June 1998) | 88% | Per MobyGames, not re-verified (site walled, November 2026)[^ref-63] |
+| Games Master (June 1998) | 88% | Via MobyGames[^ref-63] |
 | PC Jeux (July 1998) | 88% | As *Football Manager 98*; via MobyGames[^ref-63] |
-| Génération 4 #112 (July 1998) | 5/6 | As *Football Manager 98*; per MobyGames, not re-verified (site walled, November 2026)[^ref-63] |
+| Génération 4 #112 (July 1998) | 83% | As *Football Manager 98*; via MobyGames[^ref-63] |
 | PC Review #83 (July 1998) | 8/10 | Reviewed by Graham Southorn[^ref-58] |
 | Computer and Video Games #199 (June 1998) | 4/5 | Reviewed by Ed Lomas[^ref-55] |
 | PC Player (Denmark) | 8/10 | Via MobyGames[^ref-63] |
+| Game World Navigator | 75% | Via MobyGames[^ref-63] |
 | PC Action (Germany, July 1998) | 68% | Via MobyGames[^ref-63] |
 | PC Games (Germany, July 1998) | 64% | Via MobyGames[^ref-63] |
 | PC Joker (July 1998) | 63% | As *DSF Manager '98*; via MobyGames[^ref-63] |
 | PC Zone #64 (June 1998) | 60% | Reviewed by Patrick McCarthy[^ref-56] |
-| Game Express (Austria, June 1998) | 52% | Per MobyGames, not re-verified (site walled, November 2026)[^ref-63] |
+| Game Express (Austria, June 1998) | 52% | Via MobyGames[^ref-63] |
 | GameStar (Germany, July 1998) | 48% | Via MobyGames[^ref-63] |
 | PC Player (Germany, July 1998) | 40% | Via MobyGames[^ref-63] |
 
@@ -92,7 +93,7 @@ UK reviewers mostly measured the game against Eidos' Championship Manager 2. Ult
 
 PC Zone's Patrick McCarthy was much harsher. He listed faults such as wrong player names and slow substitutions, and wrote that the game had "probably taken a step backwards in real terms". His verdict: "I started off not minding it. Now I want to watch it die a horrible death."[^ref-56] In The Independent of 8 May 1998, David Gordon said the game lacked "addiction" and "falls just short of being a complete success"[^ref-45]. The official site quoted 9/10 from BBC's *Live and Kicking*, and The Daily Telegraph's "Connected" section saying the game "exudes quality"[^ref-54].
 
-German magazines scored it lower. PC Games and PC Player both complained that the German version used heavily altered club and player names. PC Games put this down to the lack of a licence[^ref-63]. MobyGames' critic average is 70% from 12 reviews[^ref-63].
+German magazines scored it lower. PC Games and PC Player both complained that the German version used heavily altered club and player names. PC Games put this down to the lack of a licence[^ref-63]. MobyGames' critic average is 71% from 13 reviews[^ref-63].
 
 ### Sales
 
@@ -147,7 +148,7 @@ Series: USM 98 followed [[1995 - Ultimate Soccer Manager]] and [[1996 - Ultimate
 
 ## Downloads
 
-The game is not sold on Steam or GOG as of November 1, 2026.
+The game is not sold on Steam or GOG as of December 21, 2026.
 
 **Download / Preservation**
 - [MyAbandonware – Ultimate Soccer Manager 98](https://www.myabandonware.com/game/ultimate-soccer-manager-98-yo0)[^ref-65]
@@ -182,6 +183,6 @@ The game is not sold on Steam or GOG as of November 1, 2026.
 [^ref-60]: [PC Gamer UK #58 (August 1998), "The Official PC Gamer Top 20", p. 54](https://archive.org/details/pc-gamer-uk-issue-58-august-1998/page/n56/mode/2up) – "9 (1) Ultimate Soccer Manager 98 – Sierra"
 [^ref-61]: [MobyGames – Ultimate Soccer Manager 98](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/) – Windows 1998; Sierra On-Line / Impressions Games; alternate titles; description (leagues, positions, personality trait, fax transfers, editor); series order
 [^ref-62]: [MobyGames – Ultimate Soccer Manager 98 credits (Windows)](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/credits/windows/) – design, programming, music, art director, producer credits
-[^ref-63]: [MobyGames – Ultimate Soccer Manager 98 reviews](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/reviews/) – 70% critic average from 12 ratings; individual magazine scores and excerpts
+[^ref-63]: [MobyGames – Ultimate Soccer Manager 98 reviews](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/reviews/) – 71% critic average from 13 ratings; individual magazine scores and excerpts
 [^ref-64]: [MobyGames – Ultimate Soccer Manager 98 specs](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/specs/) – Pentium, Windows 95, 16 MB, CD-ROM 2×, 640×480, 1–8 players, age ratings
 [^ref-65]: [MyAbandonware – Ultimate Soccer Manager 98](https://www.myabandonware.com/game/ultimate-soccer-manager-98-yo0) – preserved Windows release
