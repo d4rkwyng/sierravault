@@ -10,7 +10,7 @@ series: Space Quest
 engine: 3D Engine (planned)
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: Space Quest VII is the cancelled seventh Space Quest game, attempted at
   Sierra between 1997 and 1999 and again as an Escape Factory console reboot in 2002,
   with no version ever released.
@@ -18,11 +18,11 @@ tags: [adventure, sierra, space-quest, two-guys, cancelled]
 ---
 # Space Quest VII
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
-Space Quest VII is a cancelled sequel that went through multiple development iterations between 1997 and 2002 but was never released to the public[^ref-6]. The project cycled through several working titles including "This Time It's Personal," "Return to Roman Numerals," and "Show Me the Buckazoids" as various teams attempted to bring the beloved sci-fi comedy adventure series back to life[^ref-2][^ref-6][^ref-14]. Despite the involvement of series co-creator [[Scott Murphy]] and a "Save Space Quest 7" fan campaign, neither Sierra's own project nor the later Escape Factory reboot was finished; in April 2002 Sierra's Mike Ryder was quoted, in spacequest.net's translation of a German MCV article, as saying "The adventure genre which we knew back then may not be viable in this form"[^ref-18].
+Space Quest VII is a cancelled sequel that went through multiple development iterations between 1997 and 2002 but was never released to the public[^ref-6]. The project cycled through several working titles including "This Time It's Personal," "Return to Roman Numerals," and "Show Me the Buckazoids" as various teams attempted to bring the beloved sci-fi comedy adventure series back to life[^ref-2][^ref-6][^ref-14]. Despite the involvement of series co-creator [[Scott Murphy]] and a "Save Space Quest 7" fan campaign,[^ref-22] neither Sierra's own project nor the later Escape Factory reboot was finished; in April 2002 Sierra's Mike Ryder was quoted, in spacequest.net's translation of a German MCV article, as saying "The adventure genre which we knew back then may not be viable in this form"[^ref-18].
 
 The cancellation of Space Quest VII left Space Quest 6: Roger Wilco in the Spinal Frontier (1995) as the unintended finale to the franchise and the last official game released in the series[^ref-3][^ref-4][^ref-5]. The game had been announced for a late 1998 release date but development was paused indefinitely before the end of 1997 and formally ceased in 1999 following massive Sierra layoffs[^ref-4][^ref-15]. Multiple attempts to revive the project—including an Escape Factory reboot aimed at consoles—all met similar fates, leaving fans with nothing but concept art, developer interviews, and a promotional trailer[^ref-2].
 
@@ -31,7 +31,7 @@ The story of Space Quest VII's troubled development offers a window into the bro
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1][^ref-2]
 > **Designer:** [[Scott Murphy]], [[Leslie Balfour]][^ref-2]
-> **Publisher:** Sierra On-Line (project started by Sierra)[^ref-2]
+> **Publisher:** Sierra On-Line (series publisher; project started by Sierra)[^ref-4][^ref-2]
 > **Engine:** Planned 3D elements (no 3D accelerator required); Escape Factory version used Unreal Engine[^ref-6]
 > **Platforms:** PC (original); Xbox, PlayStation 2 (Escape Factory version)[^ref-6]
 > **Release Year:** Never released (cancelled 1999/2002)
@@ -190,7 +190,7 @@ Fan efforts to continue Roger Wilco's adventures include:
 
 **Unofficial Space Quest VII** (2001-2009) - An unofficial Space Quest VII developed by fans, which was reportedly "nearing completion" before being cancelled after intervention by the copyright holder, Vivendi[^ref-3][^ref-13]. This represented another blow to fans who had hoped to see Roger Wilco's story continue.
 
-**[[2022 - SpaceVenture|SpaceVenture]]** (2012–2025) - A spiritual successor created by [[Mark Crowe]] and [[Scott Murphy]] (the original "Two Guys from Andromeda") through Kickstarter, raising over $500,000 from nearly 11,000 backers[^ref-8]. The project suffered a troubled development before releasing on Steam Early Access on April 1, 2025, 13 years after the Kickstarter[^ref-8]. It exited Early Access with a full release on December 23, 2025, according to its Steam page, where its user reviews were rated "Very Positive" (87% of 82) as of November 2026[^ref-23]. Kotaku's review of the Early Access build was scathing, declaring "SpaceVenture is so very, very bad" and "This is a colossal disaster"[^ref-8].
+**[[2022 - SpaceVenture|SpaceVenture]]** (2012–2025) - A spiritual successor created by [[Mark Crowe]] and [[Scott Murphy]] (the original "Two Guys from Andromeda") through Kickstarter, raising over $500,000 from nearly 11,000 backers[^ref-8]. The project suffered a troubled development before releasing on Steam Early Access on April 1, 2025, 13 years after the Kickstarter[^ref-8]. It exited Early Access with a full release on December 23, 2025, according to its Steam page, where its user reviews were rated "Very Positive" (86% of 84) as of December 2026[^ref-23]. Kotaku's review of the Early Access build was scathing, declaring "SpaceVenture is so very, very bad" and "This is a colossal disaster"[^ref-8].
 
 ### Related Publications
 
@@ -231,7 +231,7 @@ GameCola's Nathaniel Hoover wrote that, with Space Quest VII cancelled, Space Qu
 [^ref-1]: [Sierra Chest – Space Quest 7](https://sierrachest.com/index.php?a=games&id=369&title=space-quest-7&fld=general) – developer, platform, unreleased status
 [^ref-2]: [SpaceQuest.net – SQ7 Documentation](https://spacequest.net/sq7/) – development timeline, working titles, team quotes, cancellation details, technical specifications
 [^ref-3]: [GameCola – The Ten Reasons: Space Quest Collection](https://gamecola.net/2011/02/the-ten-reasons-space-quest-collection/) – SQ6 as unintended finale, fan project cancellation, Gary Owens voice work
-[^ref-4]: [Wikipedia – Space Quest](https://en.wikipedia.org/wiki/Space_Quest) – 1997 development start, Scott Murphy as director, late 1998 announcement, formal 1999 cancellation, statement that Escape Factory canceled its game
+[^ref-4]: [Wikipedia – Space Quest](https://en.wikipedia.org/wiki/Space_Quest) – series publisher, 1997 development start, Scott Murphy as director, late 1998 announcement, formal 1999 cancellation, statement that Escape Factory canceled its game
 [^ref-5]: [Citizendium – Space Quest](https://en.citizendium.org/wiki/Space_Quest) – 1996 planning, trailer release, Vivendi acquisition impact, Escape Factory instruction not to play existing games
 [^ref-6]: [Wiw.org – Space Quest 7 Archive](https://wiw.org/~jess/sq7.html) – Sierra 1997 design (Vohaul twist, multiple Rogers concept, 2000 Murphy interview), early-1999 restart, Escape Factory version, Unreal Engine, console platforms, December 2002 cancellation
 [^ref-7]: [Wiw.org – Old SQ7 Archive](http://www.wiw.org/~jess/old_sq7.html) – Christmas Eve cancellation quote, multiplayer pressure, Feb 1998 layoff report, June 22, 1998 Craig Alexander email, InterAction quote, Balfour departure, 3D graphics plans
@@ -247,8 +247,8 @@ GameCola's Nathaniel Hoover wrote that, with Space Quest VII cancelled, Space Qu
 [^ref-17]: [Adventure Classic Gaming – Interview with Scott Murphy (2006)](http://www.adventureclassicgaming.com/index.php/site/interviews/234/) – "I didn't actually lose my job on Chainsaw Monday. I was dumped a month and a half previous to that."
 [^ref-18]: [SpaceQuest.net – Escape Factory](https://spacequest.net/sq7/escapefactory/index.php) – April 16, 2002 MCV translation (Ryder quote, console-title line), Josh Mandel's statement relayed on the site's 2003 news log, and the contrary "All the developers involved have played the previous Space Quest games" account
 [^ref-19]: [Escape Factory – News (Wayback, 2003-02-06)](https://web.archive.org/web/20030206085546/http://www.escapefactory.com/news.htm) – 01/27/2003 "Project Cancelled": unannounced project cancelled after just over a year of development (does not name Space Quest)
-[^ref-20]: [Adventure Gamers – News archive (Wayback, 2002-12-25)](https://web.archive.org/web/20021225063309/http://www.adventuregamers.com/newsarchives.php?start=26) – "Space Quest rumors continued", reported 14-11-2002: not a graphic adventure, most likely an action game, possibly at Escape Factory
+[^ref-20]: [Adventure Gamers – News archive (Wayback, 2002-12-25)](https://web.archive.org/web/20021225063309/http://www.adventuregamers.com:80/newsarchives.php?start=26) – "Space Quest rumors continued", reported 14-11-2002: not a graphic adventure, most likely an action game, possibly at Escape Factory
 [^ref-21]: [Game Developer – The 20-year estrangement of the Two Guys from Andromeda](https://www.gamedeveloper.com/business/the-20-year-estrangement-of-the-two-guys-from-andromeda) – Leigh Alexander, 2012: Two Guys reunite after years of estrangement; Chainsaw Monday "nearly 150 employees"
-[^ref-22]: [GameSpot – Space Quest fan fights Sierra (Wayback, 2021-12-13)](https://web.archive.org/web/20211213040409/https://www.gamespot.com/articles/space-quest-fan-fights-sierra/1100-2462412/) – "Members of the Space Quest 7 design team have been moved to other Sierra projects, most notably Babylon 5 space combat and adventure games"
-[^ref-23]: [Steam – SpaceVenture](https://store.steampowered.com/app/1374960/SpaceVenture/) – "Released Dec 23, 2025"; user reviews "Very Positive" (87% of 82) as of November 2026
+[^ref-22]: [GameSpot – Space Quest fan fights Sierra (Wayback, 2021-12-13)](https://web.archive.org/web/20211213040409/https://www.gamespot.com/articles/space-quest-fan-fights-sierra/1100-2462412/) – "Save Space Quest 7" letter and e-mail campaign; "Members of the Space Quest 7 design team have been moved to other Sierra projects, most notably Babylon 5 space combat and adventure games"
+[^ref-23]: [Steam – SpaceVenture](https://store.steampowered.com/app/1374960/SpaceVenture/) – "Released Dec 23, 2025"; user reviews "Very Positive" (86% of 84) as of December 2026
 [^ref-24]: [Unseen64 – Space Quest (Xbox, PS2 – Cancelled)](https://www.unseen64.net/2009/06/11/space-quest-xbox-ps2-cancelled/) – June 2009 page on the Escape Factory game; places development in 2003
