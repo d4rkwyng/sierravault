@@ -10,7 +10,7 @@ series: Inca
 engine: Gob
 protagonist: Atahualpa / El Dorado
 sierra_lineage: Sierra Published
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: 'Inca II: Nations of Immortality is the sequel to Inca, a surreal space
   combat/adventure game drawing on Incan mythology, developed by Coktel Vision and
   published by Sierra On-Line.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, inca, sierra]
 ---
 # Inca II: Nations of Immortality
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -73,9 +73,11 @@ Inca II drew mixed reviews; MobyGames aggregates a critic average of about 70%[^
 | Joystick #45 (Jan. 1994) | 82% | In the magazine's list of rated games; test text calls it "du tout bon"[^ref-32] |
 | PC Gamer US (July 1994) | 81% | "Inca II is ultimately a winner"[^ref-22] |
 | Power Play (Jan. 1994) | 76% | Via MobyGames critic list[^ref-31] |
+| PC Joker (Feb. 1994) | 75% | Via MobyGames critic list[^ref-31] |
+| PC Player (Germany) (Jan. 1994) | 56% | Via MobyGames critic list[^ref-31] |
 | Computer Gaming World #122 (Sept. 1994) | 2 stars | Review by Charles Ardai[^ref-25] |
 | White Wolf #49 (Nov. 1994) | 3/5 | Review by James V. Trunzo[^ref-17] |
-| MobyGames | about 70% | Critic average[^ref-12] |
+| MobyGames | about 70% | Critic average, as of December 2026[^ref-12] |
 
 PC Gamer praised the "great diversity of gameplay" and the $34.95 price, while noting that "the acting is pretty cheesy (not necessarily a bad thing!)"; its bottom line called it "a weird mix" that is "fun to play, easy on the wallet, and often stunning to look at"[^ref-22].
 
@@ -85,9 +87,13 @@ Computer Gaming World liked the game's graphics, action and music but criticized
 
 Its full review in the September 1994 issue, by Charles Ardai, said "Inca II contains some of the best animation ever seen in a computer game" but concluded that it "is fun to watch, but it isn't all that much fun to play"; Ardai applauded Sierra's decision to give the title "a shot at the U.S. market"[^ref-25].
 
-In White Wolf, James V. Trunzo wrote that "Inca II was designed in France; a European sense of humor certainly comes through. While this arcade adventure has several unique features and a few [really] enjoyable segments [...] much of the game may strike you as bizarre"[^ref-17].
+In White Wolf, James V. Trunzo wrote that "Inca II was designed in France; a European sense of humor certainly comes through. While this arcade adventure has several unique features and a few [really] enjoyable segments [...] much of the game may strike you as bizarre." He expected it might "garner a cult following", but "everyone else is going to wonder what the heck the game is about"[^ref-17].
+
+The German magazines were divided. Power Play saw an "interaktiver Film" (interactive film) with hugely impressive presentation that is over too quickly to count as a real game, yet still told CD-ROM fans to buy it: "es lohnt sich" (it's worth it)[^ref-31]. PC Player was unimpressed: "Von jedem etwas, aber nix richtig: Dieser 200-MByte-Eintopf liegt schwer im Magen" (a bit of everything, but nothing done properly: this 200-megabyte stew sits heavy in the stomach)[^ref-31].
 
 ### Modern Assessment
+
+Later reviews have been harsher. MobyGames lists a 30% from Random Access (August 29, 2013), which said the game "may try to be serious, but it falls flat on its face in this respect"[^ref-31], and scores of 53% and 50% from the French site Retro Archives[^ref-38].
 
 The game has a small nostalgic following among retro players. One player commented, "This was a masterpiece of my childhood"[^ref-5], and another recalled it as "the first CD ROM game I owned"[^ref-5].
 
@@ -152,6 +158,7 @@ Period sources give differing requirements. Computer Gaming World's spec box lis
 | CD-ROM | 1993 | DOS | German release distributed by Bomico[^ref-30]; Génération 4 marked the PC and CD-ROM release with a December 1993 contest[^ref-28] |
 | Série limitée | 1993 | DOS | France, Germany, Italy and the UK; 3.5" floppy version plus a soundtrack disc[^ref-7] |
 | Enhanced CD-ROM Version | March 22, 1994 | DOS | US release published by Sierra On-Line[^ref-30] |
+| CD-i version | Cancelled | CD-i | Planned but cancelled before release, according to Giant Bomb[^ref-18] |
 | Collector's Edition | 1995 | DOS | Compilation of Inca and Inca II with a soundtrack disc[^ref-8] |
 | Crucial Entertainment reissue | 2000 | DOS | UK release[^ref-30] |
 | GamesLife x4: Volume Thirteen | 2001 | n/a | Compilation that includes Inca II[^ref-12] |
@@ -207,3 +214,4 @@ Players have requested an official re-release on GOG's wishlist[^ref-5].
 [^ref-35]: [MobyGames - Inca](https://www.mobygames.com/game/4198/inca/) – Original game entry; DOS release 1992
 [^ref-36]: [ScummVM Wiki - Gob](https://wiki.scummvm.org/index.php?title=Gob) – Gob engine game list and status: Inca II "Completeable"; "Hard-coded space shooter not implemented"
 [^ref-37]: [Power Play #12/93 (December 1993), p. 18](https://archive.org/details/powerplaymagazine-1993-12) – German magazine preview "Inca 2: Wiracocha": expected 4th quarter 1993; cut-scenes made with 3D Studio and Vista Pro; characters filmed on video camera and converted to VGA; stripped-down floppy version planned
+[^ref-38]: [MobyGames – Inca II: Nations of Immortality, critic reviews](https://www.mobygames.com/game/4553/inca-ii-nations-of-immortality/reviews/) – current critic list, including Retro Archives (53% and 50%)
