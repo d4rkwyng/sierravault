@@ -8,10 +8,10 @@ publisher: Sierra On-Line
 genre: Vehicle Simulation
 platforms: [DOS]
 series: Metaltech
-engine: 3-Space
+engine: 3Space
 protagonist: HERC Pilot (player-named)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: 'The *Metaltech Earthsiege Expansion Pack* is a 1995 add-on for *Metaltech:
   Earthsiege*, developed by Dynamix and published by Sierra On-Line, adding three new
   campaigns, new landscapes, the Apocalypse HERC and new Cybrid weapons.'
@@ -19,7 +19,7 @@ tags: [1990s, metaltech, sierra, simulation]
 ---
 # Metaltech Earthsiege Expansion Pack
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ Dynamix created the Metaltech universe as its own setting after losing the Battl
 > **Developer:** [[Dynamix]][^ref-17]
 > **Designer:** [[David Selle]][^ref-17]
 > **Publisher:** [[Sierra On-Line]][^ref-1][^ref-17]
-> **Engine:** 3-Space[^ref-51]
+> **Engine:** 3Space (written "3-Space" by the Sierra Chest)[^ref-51]
 > **Platforms:** DOS[^ref-1]
 > **Release Year:** 1995[^ref-1]
 > **Series:** Metaltech
@@ -116,11 +116,12 @@ Enemy AI circles around to get into the best position or hides behind structures
 
 ### Contemporary Reviews
 
-MobyGames lists a 76% critic average for the expansion, based on three ratings.[^ref-1] Collection Chamber described the reviews of the original game as "somewhat mixed."[^ref-3]
+MobyGames lists a 76% critic average for the expansion, based on three ratings: *PC Games* (87%), *Score* (70%) and *Play Time* (70%).[^ref-1] Collection Chamber described the reviews of the original game as "somewhat mixed."[^ref-3]
 
 | Publication | Game reviewed | Score | Notes |
 |-------------|---------------|-------|-------|
 | PC Games (Germany), July 1995 | Expansion Pack | 87% | Praised the new content and its localization (per the Dynamix Wiki)[^ref-17] |
+| Play Time (Germany), August/September 1995 | Expansion Pack | Graphics 68%, Sound 65%, Fun 70% | Short review signed "lg", priced at about DM 110. It praised the "grafisch neu gestalteten Landschaften" (graphically redesigned landscapes) of the new campaigns, but found the disk only "einigermaßen" (somewhat) worth a look, and only for owners of the base game[^ref-63] |
 | Computer Gaming World, January 1995 | Base game (1994) | 2.5/5 | "The best attempt yet at creating a futuristic simulation of giant armored combat," but the game "has the potential to become a great game, a potential unfortunately thwarted by poor career-mode playability and a number of other problems"[^ref-56][^ref-7][^ref-27] |
 | Next Generation, February 1995 | Base game (1994) | 4/5 | "Without a doubt, the finest mech simulator available"[^ref-57][^ref-27] |
 | Electronic Entertainment, March 1995 | Base game (1994) | No overall score; star ratings: Game Play 4, Getting Started 1, Graphics 4, Sound Check 5, Value 3 | Reviewed by Vox Day. The review calls it "a good game that disappoints only because it contains the elements of a great game — but doesn't quite deliver on its promise"[^ref-60] |
@@ -138,7 +139,7 @@ MobyGames lists a 76% critic average for the expansion, based on three ratings.[
 | Source | Score |
 |--------|-------|
 | MobyGames (expansion) | 76% critic average, 3 ratings[^ref-1] |
-| MobyGames (base game) | 74% critic average, 13 ratings[^ref-6] |
+| MobyGames (base game) | 74% critic average, 14 ratings (December 2026)[^ref-6] |
 | MyAbandonware (expansion) | 4.56/5 from 18 votes[^ref-24] |
 
 Collection Chamber's retrospective of the base game declared that "EarthSiege is one of the most technically impressive games released in 1994 and is still very playable today."[^ref-3] Its chief complaint is the amount of walking: travelling to the next checkpoint "is a lesson in tedium."[^ref-3]
@@ -311,3 +312,4 @@ The Collection Chamber maintains a pre-configured DOSBox package that includes t
 [^ref-60]: [Electronic Entertainment, March 1995 – Internet Archive](https://archive.org/details/ElectronicEntertainment15Mar1995) – Base-game review of Metaltech: Earthsiege, p. 73 (page image checked): by Vox Day; star ratings Game Play 4, Getting Started 1, Graphics 4, Sound Check 5, Value 3; no overall score
 [^ref-61]: [Computer Player, April 1995 – Internet Archive](https://archive.org/details/computer-player-april-1995) – Base-game review of Metaltech: Earthsiege, pp. 64–65 (page images checked): by Bernard Dy; 8/10 overall with sub-scores and editors' ratings
 [^ref-62]: [PC Games (UK) issue 9 – Internet Archive](https://archive.org/details/pcgames-09_202012) – "EarthSiege CD" CD-ROM update review, p. 73, Overall 85% (page image checked); catalogued as April 1995; forecasts the expansion disk and EarthSiege 2
+[^ref-63]: [Play Time (Germany), August/September 1995, p. 38 – Internet Archive](https://archive.org/details/play-time-1995-08..09) – "Earth Siege Expansion Disk" review by "lg": Grafik 68%, Sound 65%, Fun 70% (page image checked)
