@@ -10,7 +10,7 @@ series: Hi-Res Sports
 engine: Machine Language
 protagonist: Soccer Team (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-16'
+last_updated: '2026-12-21'
 description: Hi-Res Soccer is a 1981 real-time soccer game for the Apple II by Jay
   Sullivan and Ken Williams, published by On-Line Systems, the company that became
   Sierra On-Line.
@@ -18,7 +18,7 @@ tags: [1980s, hi-res-sports, sierra]
 ---
 # Hi-Res Soccer
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
@@ -101,7 +101,7 @@ On-Line advertised the game in Softalk, Creative Computing, its own On-Line Lett
 
 ### Technical Achievements
 
-Creative Computing's software profile lists the game as written in machine language for a 48K Apple II Plus with one disk drive, running under DOS 3.2 or 3.3[^ref-22]. The game came on a 5.25" floppy disk[^ref-1].
+Creative Computing's software profile lists the game as written in machine language for a 48K Apple II or II Plus with one disk drive, running under DOS 3.2 or 3.3[^ref-22]. The game came on a 5.25" floppy disk[^ref-1].
 
 ### Version History
 
