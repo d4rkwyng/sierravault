@@ -10,7 +10,7 @@ series: Standalone
 engine: null
 protagonist: Helicopter pilot (player)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-21'
 description: Sierra's 3-D Helicopter Simulator is a 1987 DOS helicopter flight and
   combat simulator programmed by Joe Wofford, notable for head-to-head play by modem
   or null-modem cable.
@@ -18,7 +18,7 @@ tags: [1980s, sierra, simulation, standalone]
 ---
 # 3-D Helicopter Simulator
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 
 ## Overview
@@ -76,6 +76,8 @@ M. Evan Brooks covered the game in "Choppers!", Computer Gaming World's survey o
 
 Ervin Bobo reviewed it for COMPUTE! (issue 95, April 1988, p. 22) and made a similar split[^ref-27]. He compared the solid 3-D scenery with Microsoft's Flight Simulator, "perhaps even better in some instances". However, he found the combat routines "both slow (even at turbo speed) and noiseless" and the aircraft graphics "disappointing"[^ref-27]. In its March 1988 preview of the year's games, Computer Gaming World referred to Sierra's "popular 3-D Helicopter Simulator"[^ref-22].
 
+In Germany, Torsten Blum reviewed it as "Helicopter Simulator" for *ASM* (issue 1/88, January 1988, p. 61), priced at about 70 marks. He found the 3-D landscape "äußerst gut" (extremely good) apart from a jerky scrolling effect in tight turns, and noted that his helicopter refused to loop. He called the modem play one of the program's outstanding features. He thought its value as a game was debatable, since "man auch hier eigentlich auf Menschen schießt" (here too one is really shooting at people). His conclusion: "Wegen der vielen Features (Spiel zu zweit via Modem, Ruckelscro..) ist dieses Programm echt zu empfehlen" (because of its many features, two-player modem play and jerky scrolling included, this program is really worth recommending). He scored it 8 for graphics, handling and technique/strategy, 9 for game value and 7 for price/performance.[^ref-35]
+
 Video Games & Computer Entertainment covered it in a survey of flight simulators (issue 4, March/April 1989, p. 62). The magazine wrote that "Right up there with Gunship is Joe Wofford's 3-D Helicopter Simulator (Sierra), boasting gorgeous color graphics", and described scenery "animated with moving drawbridges and a rotating radar tower", plus external views from the tower and from an overhead satellite view. Its one complaint was speed: "The only major drawback is the slow speed at which the more complex scenes are animated." It also noted that some users "may be disconcerted by the bright color scheme employed for the scenery", since "Orange and blue buildings and bridges may seem a trifle unrealistic at first, but most users should find the overall effect quite pleasant"[^ref-32].
 
 ### Modern Assessment
@@ -85,7 +87,7 @@ The Let's Play Oldies! blog gave the game 6 out of 10 in 2009: "I'm actually rat
 Old-Games.RU's reviewer kreol wrote that "the game can only be called three-dimensional with great reservation" ("игру можно назвать трёхмерной с большой натяжкой"). He also called it, for its time, "in many ways innovative" ("для своего времени она была во многом инновационной")[^ref-9].
 
 **Aggregate Scores:**
-- **MobyGames:** critics 67% (one review); players 3.0 out of 5 (4 ratings)[^ref-1]
+- **MobyGames:** critics 67% (one review, *ASM*, whose printed category scores average 8 out of 10); players 3.0 out of 5 (4 ratings)[^ref-1][^ref-35]
 - **Old-Games.RU:** 5/10 (reviewer); 7.67/10 (users, 3 votes)[^ref-9]
 - **Let's Play Oldies!:** 6/10[^ref-7]
 
@@ -250,3 +252,4 @@ Reviews in 1988 agreed on the game's strengths and weaknesses. They praised the 
 [^ref-33]: [Computer Entertainer, vol. 6 no. 11 (February 1988)](https://archive.org/details/computer-entertainer-6-11) – period scan: "Mission Disk #1 being finished which will include three dangerous challenges"; planned 3-D Tank Simulator usable "in conjunction with 3-D Helicopter Simulator"
 
 [^ref-34]: [AC's Guide to the Amiga, Fall '89, p. 41 (PiM Publications)](https://archive.org/details/ACs_Guide_To_The_Commodore_Amiga_Fall_89_1989_PiM_Publications_US) – period scan: Amiga entertainment listing for "Sierra's 3-D Helicopter Simulator", $49.95, Sierra On-Line Inc.
+[^ref-35]: [ASM (Aktueller Software Markt) 1/88, January 1988, p. 61 – Internet Archive](https://archive.org/details/asm_magazine-1988-01) – Torsten Blum, "Hubschrabb auf IBM": review of Helicopter Simulator, ca. 70 marks, category scores 8/8/8/9/7
