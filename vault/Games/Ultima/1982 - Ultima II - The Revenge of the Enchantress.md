@@ -11,7 +11,7 @@ series: Ultima
 engine: Custom (Assembly Language)
 protagonist: The Stranger
 sierra_lineage: Sierra Published
-last_updated: '2026-11-17'
+last_updated: '2026-12-21'
 description: 'Ultima II: The Revenge of the Enchantress is a fantasy role-playing
   game created by Richard Garriott and released by Sierra On-Line for the Apple II
   in 1982. It is the only new main-series Ultima first published by Sierra.'
@@ -19,11 +19,11 @@ tags: [1980s, rpg, sierra, ultima]
 ---
 # Ultima II: The Revenge of the Enchantress
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 21, 2026</small>
 
 ## Overview
 
-Ultima II: The Revenge of the Enchantress is a fantasy role-playing game created by Richard Garriott, with programming credits in the manual also going to Kenneth Arnold and Keith Zabalaoui,[^ref-2][^ref-13] released for the Apple II in 1982.[^ref-1][^ref-10][^ref-23] The exact release date is uncertain: Wikipedia and IGDB give August 24, 1982, but Softline's May 1982 dealer price list already shows the game as "NEW," while Jimmy Maher places its debut at that December's AppleFest.[^ref-1][^ref-10][^ref-23][^ref-22] It is the only new numbered Ultima first published by Sierra On-Line, though Sierra also re-released the original Ultima and published the spin-off [[1983 - Ultima - Escape from Mt. Drash]].[^ref-12] Taking place across multiple time periods on Earth rather than the fantasy land of Sosaria from the first game, the game features an ambitious time-travel premise inspired by the 1981 Terry Gilliam film Time Bandits.[^ref-1][^ref-11]
+Ultima II: The Revenge of the Enchantress is a fantasy role-playing game created by Richard Garriott, with MobyGames also crediting Kenneth Arnold and Keith Zabalaoui for programming,[^ref-2] released for the Apple II in 1982.[^ref-1][^ref-10][^ref-23] The exact release date is uncertain: Wikipedia and IGDB give August 24, 1982, but Softline's May 1982 dealer price list already shows the game as "NEW," while Jimmy Maher places its debut at that December's AppleFest.[^ref-1][^ref-10][^ref-23][^ref-22] It is the only new numbered Ultima first published by Sierra On-Line, though Sierra also re-released the original Ultima and published the spin-off [[1983 - Ultima - Escape from Mt. Drash]].[^ref-12] Taking place across multiple time periods on Earth rather than the fantasy land of Sosaria from the first game, the game features an ambitious time-travel premise inspired by the 1981 Terry Gilliam film Time Bandits.[^ref-1][^ref-11]
 
 The game marked several significant firsts for the Ultima franchise: it was the first game in the series to include a cloth map as part of its packaging,[^ref-1][^ref-13] the first Ultima game Garriott wrote completely in assembly language,[^ref-1] and the first game in the series officially ported to platforms other than the Apple II.[^ref-1][^ref-3] Sources differ on how long development took: the manual's author's note says "more than fourteen months," Maher says "a full eighteen months," and the Official Book says almost two years, longer than it should have been because Garriott was attending the University of Texas.[^ref-13][^ref-22][^ref-11] Before starting it he learned assembly language in an intensive, roughly month-long "boot camp" with programmer Tom Luhrs.[^ref-22][^ref-24]
 
@@ -83,11 +83,11 @@ Troy Christensen of Different Worlds magazine (issue 41, 1986) proclaimed that "
 
 Modern retrospective reviews have been more mixed, with Ultima II widely considered the weakest entry in the series.[^ref-4][^ref-9] MobyGames user Salim Farhat titled his review "More like Time Bandit fanfiction than Ultima," writing that "the game wasn't so much Ultima as it was Time Bandits with a twist."[^ref-2] Daniel Saner wrote that "at most times, Ultima II more resembles work than play."[^ref-2]
 
-As of November 2026, GOG.com's listing for Ultima II shows a 3.1 out of 5 user rating based on 18 reviews.[^ref-25] The former Ultima 1+2+3 bundle listing, as archived on October 27, 2026, showed 4 out of 5 based on 55 reviews,[^ref-4] and several of its reviewers single out Ultima II as the collection's weak link. One reviewer wrote that "Ultima 2's 4-color cyan and magenta are particularly hard to look at compared to alternatives."[^ref-4]
+As of December 2026, GOG.com's listing for Ultima II shows a 3.0 out of 5 user rating based on 18 reviews.[^ref-25] The former Ultima 1+2+3 bundle listing, as archived on October 27, 2026, showed 4 out of 5 based on 55 reviews,[^ref-4] and several of its reviewers single out Ultima II as the collection's weak link. One reviewer wrote that "Ultima 2's 4-color cyan and magenta are particularly hard to look at compared to alternatives."[^ref-4]
 
 **Aggregate Scores:**
 - **MobyGames:** 7.5/10 Moby Score; critics 71% (6 ratings)[^ref-2]
-- **GOG.com:** 3.1/5 (18 reviews, Ultima II listing, as of November 2026)[^ref-25]; the former Ultima 1+2+3 bundle listing showed 4/5 (55 reviews) on October 27, 2026[^ref-4]
+- **GOG.com:** 3.0/5 (18 reviews, Ultima II listing, as of December 2026)[^ref-25]; the former Ultima 1+2+3 bundle listing showed 4/5 (55 reviews) on October 27, 2026[^ref-4]
 
 ## Development
 
@@ -163,8 +163,10 @@ While no specific cut content has been documented, the game as released containe
 | Update | 2018-07-19 | Windows/macOS | Updated internal installer structure, fixed Start Menu folder structure[^ref-4] |
 | Update | 2019-03-21 | Windows/macOS | Added Cloud Saves functionality[^ref-4] |
 | Update | 2025-03-20 | Windows/macOS | Added option to erase player data before starting the game, fixing blank disk error when creating new character[^ref-4] |
+| DOS version | November 5, 2026 | Windows/macOS | Individual GOG.com release[^ref-2] |
+| DOS version | November 5, 2026 | Windows | Steam release, published by Electronic Arts[^ref-2][^ref-29] |
 
-Release-date note: Wikipedia (which cites US Copyright Office number PA-317-502 beside the date) and IGDB give August 24, 1982, while MobyGames gives only "1982." Softline's May 1982 dealer price list under On-Line Systems already lists "Ultima II NEW 54 95," and Maher writes that the game appeared "just in time for Christmas," debuting at December's San Francisco AppleFest. This page does not settle the conflict.[^ref-1][^ref-10][^ref-2][^ref-23][^ref-22]
+Release-date note: Wikipedia (which cites US Copyright Office number PA-317-502 beside the date) and IGDB give August 24, 1982, while MobyGames gives only "1982." Softline's March 1982 preview said the game was "scheduled for April release,"[^ref-24] and its May 1982 dealer price list under On-Line Systems already lists "Ultima II NEW 54 95." Maher writes that the game appeared "just in time for Christmas," debuting at December's San Francisco AppleFest. This page does not settle the conflict.[^ref-1][^ref-10][^ref-2][^ref-23][^ref-22]
 
 The IBM PC version did not reach every IBM machine at once: in January 1984 Computer Entertainer still listed an IBM PCjr version of Ultima II among Sierra conversions "on the boards".[^ref-20]
 
@@ -210,6 +212,7 @@ Ultima II has been included in several compilation releases:
 - **Ultima Collection** (1998)[^ref-3][^ref-2]
 - **Ultima Complete** – Japan[^ref-3]
 - **Ultima 1+2+3** – GOG.com digital release (2011 onward, per PCGamingWiki);[^ref-5] the bundle's GOG page, archived October 27, 2026, is the former bundle listing,[^ref-4] and Ultima II now has its own GOG listing[^ref-25]
+- **Ultima bundle** – Steam, sold alongside the individual games;[^ref-29] eleven Ultima titles reached Steam on November 5, 2026,[^ref-30] the first time the series had been available there[^ref-31]
 
 The 1989 enhanced version for Apple II is extremely rare due to its exclusive anthology availability.[^ref-3]
 
@@ -233,6 +236,7 @@ The game's historical significance lies in several areas: Shay Addams's Official
 
 **Purchase / Digital Stores**
 - [GOG.com – Ultima II: The Revenge of the Enchantress](https://www.gog.com/en/game/ultima_2)
+- [Steam – Ultima II: The Revenge of the Enchantress](https://store.steampowered.com/app/3067490/)
 
 **Manuals & Extras**
 - [Ultima II manual (Atari 1982 big box) – Internet Archive](https://archive.org/details/UltimaIiRevengeOfTheEnchantressManualAtari1982BigBox)
@@ -268,6 +272,9 @@ The game's historical significance lies in several areas: Shay Addams's Official
 [^ref-22]: [Jimmy Maher, "The Wizardry and Ultima Sequels", The Digital Antiquarian (October 2012)](https://www.filfre.net/2012/10/the-wizardry-and-ultima-sequels/) – Tom Luhrs; assembly-language boot camp "that lasted about a month"; "a full eighteen months" of development; debut at December's AppleFest
 [^ref-23]: [Softline, May 1982 – dealer price list (Internet Archive)](https://archive.org/details/Softline_1982_05) – under ON-LINE SYSTEMS: "Ultima II NEW 54 95"
 [^ref-24]: [Softline, March 1982, p. 42 – "Ultima II" preview (Internet Archive)](https://archive.org/details/Softline_1982_03) – "Last summer, Lord British took a month off from lording to learn assembly language"
-[^ref-25]: [GOG.com – Ultima II: The Revenge of the Enchantress](https://www.gog.com/en/game/ultima_2) – store listing as of November 12, 2026: 3.1/5 (18 reviews); company Origin Systems / Electronic Arts; release date December 31, 1989
+[^ref-25]: [GOG.com – Ultima II: The Revenge of the Enchantress](https://www.gog.com/en/game/ultima_2) – store listing as of December 21, 2026: 3.0/5 (18 reviews); company Origin Systems / Electronic Arts; release date December 31, 1989
 [^ref-27]: [Operation Rainfall, "Dragon Con 2026 Panel Interview: Richard 'Lord British' Garriott Reminisces on 1980s-1990s Ultima Games, Seeing Earth from Space, and What's Next (Part Two)" (October 17, 2026)](https://operationrainfall.com/2026/10/17/dragon-con-2026-panel-interview-richard-lord-british-garriott-reminisces-on-1980s-1990s-ultima-games-seeing-earth-from-space-and-whats-next-part-two/) – Garriott on choosing Sierra for the cloth map and on Sierra no longer paying him
 [^ref-28]: [Matt Barton, "Book Extract: Dungeons and Desktops: The Silver Age," Game Developer](https://www.gamedeveloper.com/design/book-extract-dungeons-and-desktops-the-silver-age-) – quotes a 1986 Computer Gaming World interview ("did not seem very author friendly"); notes the IBM-royalty reading is Addams's
+[^ref-29]: [Steam – Ultima II: The Revenge of the Enchantress](https://store.steampowered.com/app/3067490/) – release date November 5, 2026; developer Origin Systems, publisher Electronic Arts; Ultima bundle of 11 items
+[^ref-30]: [RPGamer, "Ultima Titles Now Available on Steam" (November 5, 2026)](https://rpgamer.com/2026/11/ultima-titles-now-available-on-steam/) – eleven Ultima RPGs released on Steam by EA, Ultima II among them
+[^ref-31]: [Adam Vitale, "Eleven classic Ultima games are now available on Steam," RPG Site (November 5, 2026)](https://www.rpgsite.net/news/21672-eleven-classic-ultima-games-are-now-available-on-steam) – first time the series has been available on Steam
