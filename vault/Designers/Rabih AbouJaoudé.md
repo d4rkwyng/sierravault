@@ -4,24 +4,24 @@ type: designer
 birth_year: null
 death_year: null
 notable_games: ["Hoyle Puzzle & Board Games", "Hoyle Card Games", "Hoyle Poker Series", "Little Shop Series"]
-companies: ["Sierra Entertainment", "GameHouse"]
-last_updated: "2026-11-11"
+companies: ["Sierra Entertainment", "Big Top Games", "GameHouse"]
+last_updated: '2026-12-22'
 ---
 # Rabih AbouJaoudé
 
-<small style="color: gray">Last updated: November 11, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
 Rabih AbouJaoudé (also credited as Rabih Aboujaoude) is an artist and game designer whose credits run from Sierra's Hoyle casual-game line in the mid-1990s to RealNetworks' GameHouse Studios at the end of the 2000s.[^ref-1][^ref-15] As of October 26, 2026, MobyGames lists 66 credits on 34 games for him, from Hoyle Classic Games (1995) to The Dream Voyagers (2010), plus a 2011 "special thanks" credit on the Windows Phone version of Collapse!.[^ref-16] His roles include Designer, Art Director, Lead Artist and 3D Illustrator.[^ref-16]
 
-Almost all of his Sierra-era credits are on Hoyle games. MobyGames' Hoyle licensees group, which "includes both the 'old' Sierra and 'new' Sierra Hoyle games", lists 52 titles.[^ref-2] By mid-2008 he was credited on GameHouse titles, including entries in the Little Shop hidden-object series.[^ref-16][^ref-17]
+Almost all of his Sierra-era credits are on Hoyle games. MobyGames' Hoyle licensees group, which "includes both the 'old' Sierra and 'new' Sierra Hoyle games", lists the Sierra-era and later Hoyle titles.[^ref-2] By mid-2008 he was credited on GameHouse titles, including entries in the Little Shop hidden-object series.[^ref-16][^ref-17]
 
 ## Career
 
-### Sierra (1995–2005)
+### Sierra (1994–2004)
 
-Sierra On-Line's employee list at The Sierra Chest includes him ("Aboujaoude Rabih").[^ref-15] His earliest MobyGames credit is as Lead Artist on Hoyle Classic Games (1995).[^ref-5][^ref-16] In 1996 he was Lead Artist on Hoyle Bridge and Hoyle Children's Collection and one of the Character Animators on Hoyle Blackjack.[^ref-16] Sierra's Holiday 1996 InterAction profile of the Hoyle team calls him lead artist in its account of how the [[1996 - Hoyle Casino|Hoyle Casino]] characters were made. Producer Steve Van Horn said: "Rabih AbouJaoude, lead artist, and fellow artist Heather Ivy would draw renditions of what sort of characters should be found around the Blackjack and Poker tables."[^ref-18] MobyGames does not list a Hoyle Casino (1996) credit for him.[^ref-16]
+By his own account he joined Sierra On-Line as an artist in March 1994 and, from February 1999 to August 2004, was an art director and production artist at Sierra Entertainment; his MobyGames credits run to titles released in 2005.[^ref-4] Sierra On-Line's employee list at The Sierra Chest includes him ("Aboujaoude Rabih").[^ref-15] His earliest MobyGames credit is as Lead Artist on Hoyle Classic Games (1995).[^ref-5][^ref-16] In 1996 he was Lead Artist on Hoyle Bridge and Hoyle Children's Collection and one of the Character Animators on Hoyle Blackjack.[^ref-16] Sierra's Holiday 1996 InterAction profile of the Hoyle team calls him lead artist in its account of how the [[1996 - Hoyle Casino|Hoyle Casino]] characters were made. Producer Steve Van Horn said: "Rabih AbouJaoude, lead artist, and fellow artist Heather Ivy would draw renditions of what sort of characters should be found around the Blackjack and Poker tables."[^ref-18] MobyGames does not list a Hoyle Casino (1996) credit for him.[^ref-16]
 
 In the late 1990s his credits widened from art into design. He is credited under Design as well as Graphics/Artwork on Hoyle Board Games (1998) and Hoyle Card Games (1999), and among the Designers of Hoyle Backgammon & Cribbage (1999).[^ref-6][^ref-16]
 
@@ -31,15 +31,15 @@ In the 2000s he took on design and art direction roles. He was a Designer and Le
 
 His last Hoyle credit is on Hoyle Puzzle & Board Games (2009, Windows and Macintosh; also titled Hoyle Puzzle & Board Games 2010), where MobyGames lists him among the Designers and as Art Director.[^ref-9][^ref-16] This was not a Sierra release: MobyGames lists Encore Software, Inc. as publisher, and Encore Software, Inc. and Freeverse, Inc. as developers.[^ref-9]
 
-### GameHouse (2008–2010)
+### Big Top Games and GameHouse (2005–2010)
 
-His first GameHouse credits date from 2008. GameHouse Studios was "Real's Seattle-based" casual games studio, and Matt Turetzky, a vice president in Real's Games Division, called Little Shop "the top-selling franchise across our portals and distribution network".[^ref-3] The Little Shop games are hidden-object titles developed by GameHouse.[^ref-17]
+His LinkedIn lists Big Top Games (art director and production artist, April 2005 to April 2006) and then GameHouse, where he was an artist from April 2007 to August 2010.[^ref-4] His first GameHouse credits date from 2008. GameHouse Studios was "Real's Seattle-based" casual games studio, and Matt Turetzky, a vice president in Real's Games Division, called Little Shop "the top-selling franchise across our portals and distribution network".[^ref-3] The Little Shop games are hidden-object titles developed by GameHouse.[^ref-17]
 
 He is credited with Graphic Design on Ancient Secrets: Quest for the Golden Key (2008)[^ref-11], Little Shop: Road Trip (2008), Little Shop: Memories (2009), Little Shop: World Traveler (2009)[^ref-10] and Sunset Studio: Love on the High Seas (2009).[^ref-16] He is listed among the Artists on Collapse! (2009)[^ref-12] and Marooned (2009).[^ref-16] His last game credit is under Art on The Dream Voyagers (2010), as "Zee"; the game's credits give team members dream-themed nicknames, such as "Sandman" and "Morpheus".[^ref-13]
 
 ### Later
 
-His LinkedIn profile (as of October 2026) describes a "10+ year career in casual games", lists Seward Park Clay Studio, and gives his location as Seattle.[^ref-4]
+His LinkedIn profile (as of December 2026) describes a "10+ year career in casual games" and gives his location as Seattle. It lists him as a freelance artist since April 2011 and as a resident artist at Seward Park Clay Studio since September 2011.[^ref-4]
 
 ## Notable Works
 
@@ -123,11 +123,11 @@ Credits are from MobyGames unless marked otherwise.[^ref-16]
 [^ref-11]: [MobyGames - Ancient Secrets: Quest for the Golden Key Credits](https://www.mobygames.com/game/38980/ancient-secrets-quest-for-the-golden-key/) — Graphic Design credit
 [^ref-12]: [MobyGames - Collapse! Credits](https://www.mobygames.com/game/44869/collapse/) — Artist credit
 [^ref-13]: [MobyGames - The Dream Voyagers Credits](https://www.mobygames.com/game/46194/the-dream-voyagers/) — Art credit, under the team nickname "Zee"
-[^ref-14]: [MobyGames - Hoyle Poker Series Credits](https://www.mobygames.com/game/56707/hoyle-poker-series/) — Designer and Lead Artist credits; Windows 2005, developed by Sierra Entertainment, published by Encore Software (read via the MobyGames API)
+[^ref-14]: [MobyGames - Hoyle Poker Series Credits](https://www.mobygames.com/game/56707/hoyle-poker-series/) — Designer and Lead Artist credits; Windows 2005, developed by Sierra Entertainment, published by Encore Software
 [^ref-15]: [The Sierra Chest - Sierra On-Line: Employees](https://web.archive.org/web/20240909024538/https://sierrachest.com/index.php?a=devs&id=1&title=sierra-on-line&fld=employees) — Employee list includes "Aboujaoude Rabih" (Wayback, 2024-09-09)
 [^ref-16]: [MobyGames - Rabih AbouJaoudé Credits](https://www.mobygames.com/person/109293/rabih-aboujaoude/credits/) — Full credits by role ("66 credits on 34 games", re-fetched 2026-10-26)
 [^ref-17]: [MobyGames - Little Shop series](https://web.archive.org/web/20250906081306/https://www.mobygames.com/group/8899/little-shop-series/) — "The Little Shop games are hidden object titles developed by GameHouse" (Wayback, 2025-09-06)
 [^ref-18]: [InterAction Magazine, Holiday 1996 – "The Hoyle Series" (Internet Archive)](https://archive.org/details/029_interaction_volume_9_number_4_holiday_1996) — Nancy King profile of the Hoyle team, pp. 36–37: Steve Van Horn names "Rabih AbouJaoude, lead artist" and Heather Ivy as the Casino character artists
-[^ref-19]: [MobyGames - Hoyle Table Games 2004](https://www.mobygames.com/game/13166/hoyle-table-games-2004/) — Windows, 2003-09-02: developed by Buzz Monkey Software, LLC; published by Sierra Entertainment (read via the MobyGames API)
+[^ref-19]: [MobyGames - Hoyle Table Games 2004](https://www.mobygames.com/game/13166/hoyle-table-games-2004/) — Windows, 2003-09-02: developed by Buzz Monkey Software, LLC; published by Sierra Entertainment
 [^ref-20]: [MobyGames - Hoyle Casino (Macintosh, 2000) Credits](https://www.mobygames.com/game/2686/hoyle-casino/credits/macintosh/) — Designers and Lead Artists lists both include Rabih AbouJaoudé (fetched 2026-11-11)
 [^ref-21]: [MobyGames - Hoyle Casino (Dreamcast, 2000) Credits](https://www.mobygames.com/game/2686/hoyle-casino/credits/dreamcast/) — Lead Artists list includes Rabih AbouJaoudé (fetched 2026-11-11)
