@@ -10,7 +10,7 @@ series: Red Baron
 engine: Stainless™ Software Engine Technology
 protagonist: Unnamed WWI Pilot
 sierra_lineage: Sierra Published
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: Red Baron Arcade is an arcade-style World War I flight combat game developed
   by Stainless Games Ltd. and published by Sierra Entertainment, released for Windows in
   February 2008 and on the PlayStation Network in March 2009.
@@ -18,7 +18,7 @@ tags: [2000s, red-baron, sierra, simulation]
 ---
 # Red Baron Arcade
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -73,13 +73,13 @@ Mission variety includes aerial combat against enemy fighters, bombing runs agai
 
 ### Contemporary Reviews
 
-Critical reception of Red Baron Arcade was starkly divided between its PC and PlayStation 3 releases. The PC version received moderate scores, with IGN awarding it 5.8 out of 10 and noting that while the core gameplay could be enjoyable, fundamental design decisions undermined the experience[^ref-2]. Jimmy Thang of IGN wrote that "Red Baron Arcade is built on the die-until-you-get-lucky approach, which simply isn't good design," criticizing the cheap artificial intelligence, lack of checkpoints, dated graphics with poor anti-aliasing, and empty multiplayer servers[^ref-2].
+Critics were harsher on the PlayStation 3 release than on the PC version. IGN's PC review awarded it 5.8 out of 10 and noting that while the core gameplay could be enjoyable, fundamental design decisions undermined the experience[^ref-2]. Jimmy Thang of IGN wrote that "Red Baron Arcade is built on the die-until-you-get-lucky approach, which simply isn't good design," criticizing the cheap artificial intelligence, lack of checkpoints, dated graphics with poor anti-aliasing, and empty multiplayer servers[^ref-2].
 
 Independent reviewers offered more favorable assessments of the budget-priced PC release. Gas Bandit Gaming awarded the title a B+ grade, praising it as a surprisingly enjoyable budget game that offered "short, casual fun" for its $19.99 price point[^ref-3]. The reviewer emphasized the value proposition, noting that "sometimes the game market seems so choked with multi-year-in-development multimillion dollar budget ubergames that so often fall tragically short of expectations that it's often surprising when a budget title actually brings more fun to the table than many a "real" game"[^ref-3].
 
 The PlayStation 3 version received devastating criticism. IGN's Sam Bishop scored the PSN release 2 out of 10, calling it "a lifeless, joyless abomination of its namesake"[^ref-7]. Bishop's review condemned nearly every aspect of the port, from its "piss poor" graphics and water resembling "a flat sheet of cheaply bump-mapped stained glass" to its poor framerate despite low-quality visuals[^ref-7]. The review notably opened with the interpretation that the game's introduction—featuring a plane shooting holes through the Sierra logo—represented the message "F you, one of the greatest franchises in PC history, we're going to ruin all the good you did and wreck the nostalgia people still have for you in one fell swoop"[^ref-7].
 
-GamesRadar+ delivered similarly harsh criticism, describing Red Baron Arcade as "one of the most poorly presented PSN titles in recent memory" and offering "36 missions of face-melting monotony"[^ref-6]. The review advised readers that "If you need to know the quickest way to flush your money down the toilet, Red Baron Arcade is the answer"[^ref-6].
+GamesRadar+ scored the PlayStation 3 version 1.5 out of 5, describing Red Baron Arcade as "one of the most poorly presented PSN titles in recent memory" and offering "36 missions of face-melting monotony"[^ref-6]. The review advised readers that "If you need to know the quickest way to flush your money down the toilet, Red Baron Arcade is the answer"[^ref-6].
 
 User reviews presented a more varied picture. GameSpot user kzoneoo1 awarded the PC version 8 out of 10 in a December 2008 review titled "Simple Arcade, graphics a joy!"[^ref-10]. Amazon customer reviews averaged 3.8 out of 5 stars from four ratings, with individual opinions ranging from "good deal" to disappointment that "its not the old red baron"[^ref-9].
 
@@ -88,7 +88,7 @@ User reviews presented a more varied picture. GameSpot user kzoneoo1 awarded the
 MyAbandonware lists the game as abandonware and offers it as a free download[^ref-11]. The Internet Archive hosts a disc image download of the title[^ref-5].
 
 **Aggregate Scores:**
-- **MobyGames:** 60% (critic average, based on 1 rating)[^ref-1]
+- **MobyGames:** 60% (critic average, based on 1 rating); players 1.9 out of 5 (2 ratings)[^ref-1]
 - **IGN (PC):** 5.8/10[^ref-2]
 - **IGN (PS3):** 2/10[^ref-7]
 - **Amazon Customer Reviews:** 3.8/5 (4 ratings)[^ref-9]
@@ -156,7 +156,7 @@ Red Baron Arcade featured support for online multiplayer accommodating up to 8 s
 
 Red Baron Arcade suffered from numerous technical problems across both platforms. An Amazon customer reported that the game "hangs up frequently on Vista, Win XP and a Win 95 machines"[^ref-9]. The PlayStation 3 version exhibited more severe issues including choppy graphics despite modest visual fidelity, poor framerate during gameplay, and long loading times of "upwards of 20 or more seconds" for brief missions[^ref-7].
 
-IGN noted that "Some objects have ridiculous bounding boxes that will cause your plane to crash if you hit their invisible walls, leading to some cheap deaths"[^ref-7]; reviewers also cited problems with the camera during bombing runs and a turbo button described as "about as powerful as a fart in a hurricane"[^ref-6][^ref-7]. Online multiplayer suffered from persistent lag issues and frequent host disconnections that rendered the mode largely unplayable[^ref-6][^ref-7].
+IGN noted that "Some objects have ridiculous bounding boxes that will cause your plane to crash if you hit their invisible walls, leading to some cheap deaths"[^ref-7]; reviewers also cited problems with the camera during bombing runs and a turbo button described as "about as powerful as a fart in a hurricane"[^ref-6][^ref-7]. On PlayStation 3, IGN found that "Lag, host dropouts and a dearth of actual players mean the game is essentially dead on arrival"[^ref-7], and GamesRadar+ said "hardly anyone surfaced to play with"[^ref-6].
 
 ### Easter Eggs and Trivia
 
