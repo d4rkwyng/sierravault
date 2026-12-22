@@ -10,7 +10,7 @@ series: Talking Tutor
 engine: Unknown/unnamed
 protagonist: Loid (animated alien guide)
 sierra_lineage: Sierra Label (Bright Star)
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: Early Math is a 1993 educational game for children ages three to six,
   developed by Bright Star Technology and published by Sierra On-Line for Windows
   3.1 and Macintosh, in which an animated alien named Loid guides children through
@@ -19,7 +19,7 @@ tags: [1990s, educational, sierra, talking-tutor]
 ---
 # Early Math
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -84,9 +84,11 @@ Sierra's own description also lists number symbols, words for numbers, place val
 
 ### Contemporary Reviews
 
-*MacUser*'s December 1994 roundup of children's software listed Early Math at $49.95 for ages 3 to 7 and summed it up as a "friendly, articulate alien" that "helps children with basic math skills in four cleverly animated, albeit simplistic, game activities."[^ref-21] MobyGames records this review as 4 out of 5.[^ref-20] The game itself has six activities, as the documentation and the Sierra Chest screenshot gallery show, so the review's "four" undercounts them.[^ref-5][^ref-29]
+*MacUser*'s December 1994 roundup of children's software listed Early Math at $49.95 for ages 3 to 7 and summed it up as a "friendly, articulate alien" that "helps children with basic math skills in four cleverly animated, albeit simplistic, game activities."[^ref-21] MobyGames scores this review 80%.[^ref-20] The game itself has six activities, as the documentation and the Sierra Chest screenshot gallery show, so the review's "four" undercounts them.[^ref-5][^ref-29]
 
-The *Washington Post*'s December 1993 survey of educational software featured Early Math in its discussion of Bright Star Technology's talking-tutor approach.[^ref-23] Sierra's own Holiday 1994 *InterAction* magazine advertised Early Math as the "Winner of a Seal of Approval from The National Parenting Center, a Gold Medal from the National Parenting Publication Awards, and rated 'Five Stars' by the Children's Software Revue."[^ref-34] These are publisher-reported awards and ratings, not reviews, and the original award listings have not been located. No other contemporary reviews have been found.
+The *Washington Post*'s December 1993 survey of educational software featured Early Math in its discussion of Bright Star Technology's talking-tutor approach.[^ref-23] Sierra's own Holiday 1994 *InterAction* magazine advertised Early Math as the "Winner of a Seal of Approval from The National Parenting Center, a Gold Medal from the National Parenting Publication Awards, and rated 'Five Stars' by the Children's Software Revue."[^ref-34] These are publisher-reported awards and ratings, not reviews,.
+
+*ST Report* (No. 1014, April 1, 1994) ran a "Kids' Computing Corner" review by Frank Sereno. He called the animation and audio "top-rate" and the activities "well-designed," and concluded: "This program has high goals and it appears to reach them. I recommend this program highly. Its flaws are few and of a minor nature as long as adult supervision is provided." Among those flaws, he "would have liked for there to be more problems for the child to solve so it would have even more value for the price," and noted that under Windows the Alt-Tab method of switching programs does not work once Early Math has started.[^ref-37]
 
 ### Modern Assessment
 
@@ -221,7 +223,7 @@ Early Math is preserved on the Internet Archive as a CD-ROM ISO image of the Win
 [^ref-14]: [Company-Histories.com – Sierra On-Line Inc.](https://www.company-histories.com/Sierra-OnLine-Inc-Company-History.html) – Bright Star founded by Elon Gasper, acquired by Sierra in 1992
 [^ref-15]: [MobyGames – Early Math Releases](https://www.mobygames.com/game/129279/early-math/releases/) – 1993 United States releases for Macintosh and Windows 16-bit, published by Sierra On-Line, developed by Bright Star
 [^ref-19]: [MobyGames – Early Math Specs](https://www.mobygames.com/game/129279/early-math/specs/) – minimum system requirements for Macintosh and Windows 16-bit, CD-ROM media
-[^ref-20]: [MobyGames – Early Math Reviews](https://www.mobygames.com/game/129279/early-math/reviews/) – single critic score 80% (MacUser, December 1994, 4/5)
+[^ref-20]: [MobyGames – Early Math Reviews](https://www.mobygames.com/game/129279/early-math/reviews/) – single critic score 80% (MacUser, December 1994)
 [^ref-21]: [MacUser, December 1994 (Internet Archive full text)](https://archive.org/download/MacUser9412December1994/MacUser_9412_December_1994_djvu.txt) – children's software roundup entry for Early Math: price, ages, one-line verdict
 [^ref-22]: [Wikipedia – Bright Star Technology](https://en.wikipedia.org/wiki/Bright_Star_Technology) – founders Elon Gasper and Nedra Goedert, 1992 Sierra acquisition, Talking Tutors series, Early Math in list of games
 [^ref-23]: [The Washington Post – "Computers" (Don Oldenburg, December 12, 1993; Wayback copy)](http://web.archive.org/web/20250123075110/https://www.washingtonpost.com/archive/lifestyle/1993/12/13/computers/8771dcb5-068b-44e1-bb25-f2382731c62a/) – Early Math as recent release, Loid, Gasper's lip-sync inspiration and quote
@@ -238,3 +240,4 @@ Early Math is preserved on the Internet Archive as a CD-ROM ISO image of the Win
 [^ref-34]: [Sierra InterAction, Holiday 1994 (Vol. VII No. 2) – Internet Archive](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_2_Holiday_1994_1994_Sierra_On-Line_US_partial) – Early Math blurb (Seal of Approval, Gold Medal, "Five Stars"), WIN/MAC and WIN CD/MAC CD editions; publisher-reported
 [^ref-35]: [Sierra Winter Catalog 1994-95 – Internet Archive](https://archive.org/details/Sierra_Winter_Catalog_94-95_1994_Sierra-On_Line) – Early Math listing, Kid's CD Sampler with six Bright Star titles, five minutes of each
 [^ref-36]: [Sierra Chest – Early Math Tech Support (Wayback copy)](https://web.archive.org/web/20241112142249/https://sierrachest.com/index.php?a=games&id=562&title=early-math&fld=tech) – original system requirements: CPU, disk space, memory
+[^ref-37]: [ST Report No. 1014 (April 1, 1994) – Internet Archive](https://archive.org/details/st-report-1014) – "Early Math" review by Frank Sereno, Kids' Computing Corner: "I recommend this program highly"
