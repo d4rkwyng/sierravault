@@ -10,7 +10,7 @@ series: None
 engine: Unknown
 protagonist: None (player-controlled mine cart)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Mine Shaft is a maze action game developed by Sierra On-Line for IBM
   and released as one of the four launch cartridges for the IBM PCjr entry model.
   The player steers a mine cart collecting diamonds while shooting runaway mining robots.
@@ -18,7 +18,7 @@ tags: [1980s, sierra]
 ---
 # Mine Shaft
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -67,7 +67,7 @@ Don Kennedy reviewed IBM's four launch cartridges in "Junior Arcade" in the firs
 
 ### Modern Assessment
 
-MobyGames users give it an average of 2.8 out of 5 (13 ratings, 3 reviews)[^ref-1]. Trixter's review is titled "Unexciting gameplay and faulty contols [sic] make this one to avoid" and ends: "Use this game as a demonstration of how cartridge games work on the PCjr, but otherwise avoid it." Gravel Robin's 2002 review suggests: "If you like Pacman, you may want to try it... with a good joystick."[^ref-1]
+MobyGames users give it an average of 2.8 out of 5 (13 ratings, 3 reviews)[^ref-1]. Trixter's review is titled "Unexciting gameplay and faulty contols [sic] make this one to avoid" and ends: "Use this game as a demonstration of how cartridge games work on the PCjr, but otherwise avoid it." Gravel Robin's 2002 review suggests: "If you like Pacman, you may want to try it... with a good joystick."[^ref-1] Katakis's 2012 review saw "Sierra copying games of the time, therefore lacking any original concept," but judged: "This is a good game, although not quite as good as the previous arcade games the company has done."[^ref-1]
 
 **Aggregate Scores:**
 - **MobyGames:** 2.8/5 (13 ratings, 3 reviews)[^ref-1]
@@ -108,7 +108,7 @@ Nerdly Pleasures notes that Sierra's PCjr games "do not really support more than
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | *Creepy Corridors* (original) | 1982 | Apple II | Chuck Bueche's game, on the four-game *Laf Pak* disk, advertised as "available now" in *Softline*, May 1982[^ref-38][^ref-36][^ref-24] |
-| PCjr cartridge (announced) | November 1983 | IBM PCjr | Named among Sierra products "represented by finished products at the November PCjr announcement"[^ref-26] |
+| PCjr cartridge | Late 1983 | IBM PCjr | Named by *PC Magazine* as one of Sierra's two PCjr ROM cartridges, "both of which are available for other computers"; the magazine does not say it was on display at the November 1983 PCjr announcement[^ref-26] |
 | PCjr cartridge (shipping) | From January 1984 | IBM PCjr | IBM shipping the PCjr to dealers from 13 January; Mine Shaft among the four game cartridges released[^ref-30] |
 | Apple II | 1983 | Apple II | MobyGames lists a 1983 Apple II release published and developed by Sierra On-Line, Inc.[^ref-1][^ref-39] |
 | PC Booter | 1983 | PC Booter | MobyGames lists a 1983 PC Booter release published by IBM and developed by Sierra On-Line, Inc.[^ref-1][^ref-39] |
@@ -166,8 +166,8 @@ Critics at launch found the game competent but derivative. *PCjr Magazine* judge
 [^ref-1]: [MobyGames – Mine Shaft](https://www.mobygames.com/game/79/mine-shaft/) – developer, publishers (IBM, Sierra On-Line), description, programming credit, user ratings and reviews, trivia
 [^ref-3]: [Sierra Chest – Mine Shaft](https://www.sierrachest.com/index.php?a=games&id=635&fld=general) – first release 1984-01-01, IBM PC Jr., Arcade: Mono-screen
 [^ref-5]: [Internet Archive – Mine Shaft (MS-DOS)](https://archive.org/details/msdos_Mine_Shaft_1983) – playable version, game description (Sierra On-Line / IBM, 1983)
-[^ref-6]: Internet Archive item "Mine Shaft IBM PC Floppy Image" (000308-MineShaft) – cracked 160 KB booter image (TGOD); item notes: "Year: 1983", "1 x Booter (160kB)", "Status: Cracked"
-[^ref-8]: [UVList – Mine Shaft](https://www.uvlist.net/game-170916-Mine+Shaft) – "developed by Sierra On-Line and published by IBM in 1983"
+[^ref-6]: [Internet Archive item "Mine Shaft IBM PC Floppy Image" (000308-MineShaft)](https://archive.org/details/000308-MineShaft) – cracked 160 KB booter image (TGOD); item notes: "Year: 1983", "1 x Booter (160kB)", "Status: Cracked"
+[^ref-8]: [UVList – Mine Shaft](https://www.uvlist.net/game-170916-Mine+Shaft) – "published by IBM in 1983, developed by Sierra On-Line"
 [^ref-9]: [Giant Bomb – Mine Shaft](https://www.giantbomb.com/mine-shaft/3030-1311/) – game database entry
 [^ref-10]: [Sierra Gamers – Mine Shaft](https://www.sierragamers.com/mine-shaft/) – Sierra fan community game listing
 [^ref-15]: [Nerdly Pleasures – Early PC Game Miscellaneous Notability](https://nerdlypleasures.blogspot.com/2016/04/early-pc-game-miscellaneous-notablility.html) – Sierra's PCjr cartridges; 4-colour 320x200, PC speaker, colours not limited to CGA palettes
