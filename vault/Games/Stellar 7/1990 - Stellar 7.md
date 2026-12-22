@@ -10,14 +10,14 @@ series: Stellar 7
 engine: 3Space
 protagonist: Terran Commander (Raven Pilot)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: Stellar 7 is Dynamix's 1990 remake of Damon Slye's 1983 Battlezone-inspired
   tank game, rebuilt with 256-color graphics for DOS and later ported to the Amiga and Macintosh.
 tags: [1990s, dynamix, sierra, simulation, stellar-7]
 ---
 # Stellar 7
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -60,7 +60,7 @@ The game supports keyboard controls on most platforms, with the Commodore 64 ver
 
 The game is played across seven star systems. Destroying enough of a system's enemies brings a Guardian boss, and defeating the Guardian makes a warp link appear that carries the player to the next system.[^ref-32] The Lemon Amiga player's guide and the Dynamix Wiki name the systems as Sol, Antares, Rigel, Deneb, Sirius, Regulus and Arcturus; the guide calls Rigel the third system and Deneb the fourth, and Arcturus is the seventh and last, where Gir Draxon waits.[^ref-10][^ref-23] The guide also describes a hidden warp on Sol that leads straight to Deneb, so some systems can be skipped.[^ref-10]
 
-The preferences menu offers three difficulty modes: Easy (2 continues, 3 uses of each power module), Standard (1 continue, 1 use of each module, +50% points) and Hard (no continues, no module uses, +100% points; the point bonuses exclude Guardians).[^ref-32] User reviews frequently mention the memorable boss encounters, with one player recalling "freaking out at the giant robot boss at the end of level 1."[^ref-17]
+The preferences menu offers three difficulty modes: Easy (2 continues, 3 uses of each power module), Standard (1 continue, 1 use of each module, +50% points) and Hard (no continues, no module uses, +100% points; the point bonuses exclude Guardians); the Inviso Cloak starts with 3 uses in every mode.[^ref-32] User reviews frequently mention the memorable boss encounters, with one player recalling "freaking out at the giant robot boss at the end of level 1."[^ref-17]
 
 ### Puzzles and Mechanics
 
@@ -104,6 +104,7 @@ Stellar 7 received strong reviews upon its original release and mixed-to-positiv
   - **Games-X** (No. 3, May 1991): 4/5
   - **The One** (No. 33, June 1991; Paul Presley): 84%
   - **Zero** (No. 22, August 1991; Paul Lakin): 81%
+- **MobyGames' critic list** adds several scores, many of them lower: Raze (DOS, March 1991) 87%; PC-Spiele '92 (DOS) 70%; Play Time (Amiga, July 1991) 51%; Power Play (Amiga, July 1991) 40%, which called it "ein Langweiler" (a bore); and a second Amiga Power review (August 1991) at 33%: "Satisfyingly mindless - but that's both a strength and a weakness."[^ref-39]
 
 ### Modern Assessment
 
@@ -190,7 +191,7 @@ No significant cut content has been documented for Stellar 7. The 1990 remake wa
 
 The 1990 DOS remake suffers from speed issues on faster processors, with users reporting "Runs too fast on my pentium."[^ref-15]
 
-Two Lemon Amiga user comments (ratings of 6/10 and 4/10) fault the Amiga version as a conversion of the MS-DOS/VGA code with little optimization for the Amiga's 7 MHz Motorola CPU, and call it "intolerably slow"; Amiga Power noted that it "needs one meg."[^ref-18][^ref-19]
+Lemon Amiga user comments fault the Amiga version: one (6/10) says Dynamix culled it from the MS-DOS (VGA) version with "little to no improvement" to suit the Amiga's 7 MHz Motorola CPU, though it was "a fun blast on upgraded Amigas", and another (4/10) calls it "intolerably slow"; Amiga Power noted that it "needs one meg."[^ref-18][^ref-19]
 
 Audio recording preservation efforts have noted timing issues and incomplete recordings of the game's soundtrack.[^ref-25]
 
@@ -226,7 +227,7 @@ The original game included documentation and manuals providing backstory and gam
 
 ### Critical Perspective
 
-Stellar 7 began as Damon Slye's home-computer game inspired by Atari's Battlezone.[^ref-9] Zzap!64 called it "not a true copy" of the arcade classic but said it "takes the original game one step further."[^ref-37] Its 3Space engine was enhanced for the 1990 remake and later reused for Red Baron, the Aces series and Earthsiege, and the game was followed by two sequels, Arcticfox (1986) and Nova 9: The Return of Gir Draxon (1991).[^ref-11] One Lemon64 user comment went as far as calling it the "great great grand daddy of Doom."[^ref-13]
+Stellar 7 began as Damon Slye's home-computer game inspired by Atari's Battlezone.[^ref-9] Zzap!64 called it "not a true copy" of the arcade classic but said it "takes the original game one step further."[^ref-37] Its 3Space engine was enhanced for the 1990 remake and later reused for Red Baron, the Aces series and Earthsiege, and the game was followed by Arcticfox (1986) and Nova 9: The Return of Gir Draxon (1991),[^ref-11] and later by Stellar 7: Draxon's Revenge (1993).[^ref-1] One Lemon64 user comment went as far as calling it the "great great grand daddy of Doom."[^ref-13]
 
 Mark Ramshaw's 1991 Amiga Power review was warm despite its 67% score: "It may have caught me in a good mood, but there's something endearing about Stellar 7's singlemindedness."[^ref-19]
 
@@ -287,3 +288,4 @@ Mark Ramshaw's 1991 Amiga Power review was warm despite its 67% score: "It may h
 [^ref-36]: [Creative Computing, September 1984, pp. 102, 105](https://archive.org/details/creativecomputing-1984-09/page/n103/mode/2up) – Owen Linzmayer review: "excellent adaptation" of Battlezone; "Play it once, and you are forever addicted"
 [^ref-37]: [Zzap!64 #3, July 1985, p. 81](https://archive.org/details/zzap64-magazine-003/page/n80/mode/1up) – Julian Rignall's ratings for Stellar 7: Graphics 82%, Sound 31%, Arcade feel 84%, Accuracy 87%; "The graphics are superb"
 [^ref-38]: [Dragon Magazine #167, March 1991, pp. 51–52 (Internet Archive item; issue 167 file)](https://archive.org/details/DragonMagazine260_201801) – "The Role of Computers" column: Stellar 7 (Dynamix) PC/MS-DOS review, $34.95, power-module descriptions, "a must buy"
+[^ref-39]: [MobyGames – Stellar 7 MobyRank (archived May 2022)](https://web.archive.org/web/20220525151431/https://www.mobygames.com/game/stellar-7/mobyrank) – 15 critic scores with excerpts, including Raze 87, PC-Spiele '92 70, Play Time 51, Power Play 40, Amiga Power (Aug 1991) 33
