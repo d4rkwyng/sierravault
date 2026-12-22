@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: Unknown/unnamed
 protagonist: Angler (player-named)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: '*Front Page Sports: Trophy Bass 2* is a 1996 bass fishing simulation developed
   by Dynamix and published by Sierra On-Line, adding five new lakes and Internet, LAN and
   modem tournament play to the original Trophy Bass.'
@@ -18,7 +18,7 @@ tags: [1990s, front-page-sports, sierra, simulation]
 ---
 # Front Page Sports Trophy Bass 2
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ tags: [1990s, front-page-sports, sierra, simulation]
 
 The description on the Internet Archive's demo item (a 2014 upload, not a box scan) calls it "the most addictive fishing simulation ever."[^ref-3] The sequel brought the lake count to ten by adding five new tournament lakes, and its headline feature was head-to-head play by modem, LAN or the Internet, with Sierra promoting "on-line tournaments against as many as 100 anglers."[^ref-23][^ref-30] *Computer Gaming World* gave it four stars out of five and said it "further refines what's come to be the best fishing simulation available."[^ref-27]
 
-Offline the game is single-player. Sources disagree on online player counts: MobyGames lists 2–8 players,[^ref-12] while *InterAction* said "up to 100 players" over a LAN and "as many as 100 gamers over the Internet",[^ref-24] and CGW's sidebar gave "# of Players: 1-100".[^ref-27] Over 100 video tips from pro anglers Larry Nixon, Denny Brauer, Kevin VanDam and Penny Berryman were built in as a tutorial.[^ref-24][^ref-30]
+Offline the game is single-player. Sources disagree on online player counts: MobyGames lists 2–8 players,[^ref-12] while *InterAction* said "up to 100 players" over a LAN and "as many as 100 gamers over the Internet",[^ref-24] and CGW's sidebar gave "# of Players: 1-100".[^ref-27] *Computer Games Strategy Plus* reported in February 1997 that "At present, tournaments are limited to 15 competitors; Sierra says SIGS will eventually support 100 bass-boaters."[^ref-42] Over 100 video tips from pro anglers Larry Nixon, Denny Brauer, Kevin VanDam and Penny Berryman were built in as a tutorial.[^ref-24][^ref-30]
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-1]
@@ -111,14 +111,17 @@ The how-to section includes over 100 full-motion video tips from bass pros Larry
 | Adrenaline Vault (1997) | 3.5/5 | Reviewed with the Northern Lakes add-on; via MobyGames[^ref-15] |
 | Power Play (Feb 1997) | 49/100 | Via MobyGames[^ref-15] |
 | PC Games (Germany, Dec 1996) | 44/100 | Via MobyGames[^ref-15] |
-| MobyGames | about 70% | Critic average: 72% from 8 ratings on the Windows reviews tab, 70% from 7 on the game overview; the reviews list also includes a 1999 AllGame entry[^ref-15][^ref-12] |
+| *Computer Games Strategy Plus* (Feb 1997) | Not checked | John Nolan: "a winner if you're in the market for something a bit different"[^ref-42] |
+| MobyGames | 70% | Critic average from 7 ratings (December 2025); the list dates the AllGame entry 1998[^ref-12] |
 | MyAbandonware | 4.44/5 | User rating, 9 votes[^ref-4] |
 
 ### Critical Assessment
 
 American reviewers mostly liked the game. In *Computer Gaming World*, Scott May wrote that "If you liked the original, you are going to love what they have done here," and praised the 10 accurately rendered lakes, the improved fish AI and the online tournaments.[^ref-27] His main complaint was the fixed overhead view: the angler stays on screen even on a long cast, which "gives the impression of fishing in a barrel." He also doubted the AI changes, writing that "you'd have to be a bona fide fishhead to notice."[^ref-27]
 
-GameSpot's Tal Blevins found that "not much has changed in the sequel," apart from ten lakes instead of five and the new multiplayer. He still called it "by far the best bass fishing simulation on the market" for newcomers.[^ref-28] AllGame's Steve Honeywell, who admitted he had not been fishing since the mid-1970s, wrote that "this game is a blast to play" and singled out the tournaments and the pro videos.[^ref-9]
+In *Computer Games Strategy Plus*, John Nolan concluded: "Trophy Bass 2 is a winner if you're in the market for something a bit different from the usual shoot-em-up simulation."[^ref-42]
+
+GameSpot's Tal Blevins found that "not much has changed in the sequel," apart from ten lakes instead of five and the new multiplayer. He still called it "by far the best bass fishing simulation on the market" for newcomers.[^ref-28] AllGame's Steve Honeywell, who admitted to not having been fishing since the mid-1970s, wrote that "this game is a blast to play" and singled out the tournaments and the pro videos.[^ref-9]
 
 German magazines were harsher. *Power Play* (49%) wrote that the game offered far too few real innovations over the first game, and *PC Games* scored it 44%.[^ref-15]
 
@@ -147,7 +150,7 @@ It joined a line that included *[[1996 - Front Page Sports - Football Pro '97|Fr
 - **Bass Fishing Pros:** Larry Nixon, Denny Brauer, Kevin VanDam, Penny Berryman; Bass Pro Consultant Jeff Boyer
 - **Music:** Loudmouth Productions (Loudmouth, Inc. in MobyGames' release data)[^ref-38]
 - **Sound Effects:** Ken Rogers
-- **Voice Recording:** Full Moon Studio
+- **Voice Recording:** Full Moon Studios
 
 ### Technical Notes
 
@@ -161,7 +164,7 @@ Sierra ran a "Trophy Bass 2 Sweepstakes" whose grand prize was a three-day fishi
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Trophy Bass 2 | September 30, 1996 (Sierra Chest, GameSpot); MobyGames lists October 1996 | Windows 3.1, Windows 95 | Base game, CD-ROM[^ref-1][^ref-29][^ref-38] |
+| Trophy Bass 2 | September 30, 1996 (Sierra Chest, GameSpot, MobyGames releases page) | Windows 3.1, Windows 95 | Base game, CD-ROM[^ref-1][^ref-29][^ref-38] |
 | Trophy Bass 2: Northern Lakes | 1997 | Windows 3.1, Windows 95 | Expansion adding 5 lakes and 6 new species[^ref-35] |
 | v1.2.0.0 patch | February 3, 1998 | Windows 95 | Adds Microsoft Force Feedback support (Win95 version only, requires Northern Lakes)[^ref-37] |
 | Trophy Bass 2 Deluxe | 1998 | Windows 3.1, Windows 95 | Compilation of base game and expansion[^ref-1][^ref-36] |
@@ -259,7 +262,7 @@ The game is not sold on GOG or Steam. It has a GOG Dreamlist entry, and the Wind
 [^ref-11]: [IGN Cheats Guide](https://www.ign.com/wikis/pc-cheats/Front_Page_Sports:_Trophy_Bass_2:_Northern_Lakes_Cheats) – User-submitted gameplay tips
 [^ref-12]: [MobyGames](https://www.mobygames.com/game/20265/front-page-sports-trophy-bass-2/) – Description, player counts, series order, alternate title "Trophy Bass 2: AllAmerican Sports Series" (re-release title)
 [^ref-14]: [Kotaku](https://kotaku.com/games/front-page-sports-trophy-bass-2) – Game overview (IGDB-sourced summary)
-[^ref-15]: [MobyGames – Reviews](https://www.mobygames.com/game/20265/front-page-sports-trophy-bass-2/reviews/windows/) – Critic scores and excerpts (72%, 8 ratings on this tab; the game overview shows 70%, 7 ratings)
+[^ref-15]: [MobyGames – Reviews](https://www.mobygames.com/game/20265/front-page-sports-trophy-bass-2/reviews/windows/) – Critic scores and excerpts
 [^ref-21]: [Internet Archive – Demo](https://archive.org/details/tbass2) – Demo preservation
 [^ref-23]: [InterAction Magazine, Summer 1996, pp. 54–55 – "On-Line Tournament Bass Fishing", by Clint Boswell](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US/page/n53/mode/1up) – Five new lakes, online tournaments, second-generation fish AI, over 100 pro tips, $54.95
 [^ref-24]: [InterAction Magazine, Fall 1996, pp. 90–91 – "On-Line Play Adds a New Hook to Trophy Bass 2", by John Sauer](https://archive.org/details/InterAction_Magazine_Fall_1996_1996_Sierra_On-Line_US/page/n91/mode/1up) – Four pro anglers, 100+ video tips, 200 lures, sweepstakes, planned October 1996 virtual tournament
@@ -280,3 +283,4 @@ The game is not sold on GOG or Steam. It has a GOG Dreamlist entry, and the Wind
 [^ref-39]: [PC Gamer news, week of November 3, 1997 (Wayback Machine)](https://web.archive.org/web/19980218070422/http://www.pcgamer.com/news/news-1997-11-03.html) – "The original Trophy Bass and its sequel have sold over half a million units."
 [^ref-40]: [CNET Gamecenter – "Trophy Bass 3D Hits the Shelves", Bill McClendon, July 6, 1999 (Wayback Machine)](https://web.archive.org/web/20000817165812/http://www.gamecenter.com/News/Item/0,3,0-2946,00.html) – Field & Stream Trophy Bass and Trophy Bass 2 Deluxe "have sold more than 1.5 million copies to date"
 [^ref-41]: [SierraChest – Field & Stream: Ultimate Fishing Trip](https://sierrachest.com/index.php?a=games&id=722&fld=general) – Compilation contents: Trophy Bass 2, Northern Lakes, Trophy Rivers, Trophy Bass 2 Deluxe; developer Dynamix, publisher Sierra Sports
+[^ref-42]: [Computer Games Strategy Plus no. 75 (February 1997), "Sports Wire" – Internet Archive](https://archive.org/details/computer-games-strategy-plus-issue-75-february-1997) – John Nolan's Trophy Bass 2 review; "limited to 15 competitors"; verdict
