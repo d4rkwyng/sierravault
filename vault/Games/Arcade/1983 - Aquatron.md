@@ -10,7 +10,7 @@ series: None
 engine: Custom (Machine Language)
 protagonist: Unnamed pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Aquatron is a horizontally scrolling shooter developed by Justin Gray
   and published by Sierra On-Line in 1983 for Apple II and Atari 8-bit computers.
   Inspired by Defender, it lets the player fight both above and below the surface
@@ -19,7 +19,7 @@ tags: [1980s, shooter, sierra]
 ---
 # Aquatron
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -74,6 +74,8 @@ Where earlier games in the genre used a smart bomb to clear the screen, Aquatron
 
 Firing continues when the missile supply runs out because the blasters are unlimited: the manual says that when shield energy or missiles run low the player can reload at the base ship, and adds "(You will never run out of blasters.)"[^ref-25] An Atarimania commenter playing a cracked file asked whether a cheat had been added or the game was incomplete,[^ref-3] but the manual describes this as designed behavior.[^ref-25]
 
+Points are scored "by either capturing or destroying an enemy craft." Three enemy types can be captured by touching them with the fighter, and the manual notes that capturing scores "much higher" than destroying. It also warns "DO NOT HIT YOUR BASE!" When the fighter is destroyed, the base ship is traded for a new one. To engage hyperdrive, the player pushes the stick up and flies at full speed along the top of the screen, and a sector map at the bottom of the screen shows where the enemy is in relation to the fighter.[^ref-25]
+
 ## Reception
 
 ### Contemporary Reviews
@@ -82,7 +84,7 @@ Firing continues when the missile supply runs out because the blasters are unlim
 
 *Computer Games* graded it C in its July/August 1984 issue, calling it "Another pretty standard shoot-'em-up that kind of grows on you" and noting "you make a real splash when you dive into the water." The reviewer found the graphics "very simple" and the sound "average Apple," and judged the game "somewhat addicting, but it also can be monotonous."[^ref-27] *Computer Games* magazine's *1985 Software Buyer's Guide* (February 1985) reprinted the C grade along with a shortened version of the same review, describing it as "A horizontally scrolling Defender clone with a twist" with six enemies, "including Time Pilot-like parachutes that drop out of the sky and turn into missile-spewing subs," and noting that "Graphics and sound are very simple. There are a few nice touches and the game is slightly addicting, but it can easily become monotonous."[^ref-24]
 
-*Computer Entertainer* (April 1984) reviewed the Atari version (two and a half stars for each of its two ratings; "Solo Play; Pause; 32K Disk") and was unimpressed: "We couldn't get excited about Aquatron because it's just too similar to dozens of other games on the market." The newsletter called the game "very fast" but "not particularly challenging unless you're a real beginner at video games," and listed it as "Not recommended" at an MSR of $29.95.[^ref-30] Listings of the period were more neutral. *Computer Gaming World* (February 1984) described it as "A Defender style game that combines air and sea fighting,"[^ref-32] and *Electronic Games* (March 1985) said it "blends airborne and undersea combat" in a survey of Apple shoot-'em-ups.[^ref-31] *Computer & Video Games* (August 1985) listed it, with the note "A superb version of Defender," in a feature titled "Atari Software You May Never See."[^ref-33]
+*Computer Entertainer* (April 1984) reviewed the Atari version (two and a half stars for each of its two ratings; "Solo Play; Pause; 32K Disk") and was unimpressed: "We couldn't get excited about Aquatron because it's just too similar to dozens of other games on the market." The newsletter called the game "very fast" but "not particularly challenging unless you're a real beginner at video games," and listed it as "Not recommended" at an MSR of $29.95.[^ref-30] Listings of the period were more neutral. *Computer Gaming World* (February 1984) described it as "A Defender style game that combines air and sea fighting,"[^ref-32] and *Electronic Games* (March 1985) said it "blends airborne and undersea combat" in a survey of Apple shoot-'em-ups.[^ref-31] *Computer & Video Games* (August 1985) listed it, with the note "A superb version of Defender," under the list heading "Atari Software You May Never See."[^ref-33]
 
 ### Modern Assessment
 
@@ -141,7 +143,7 @@ An Atarimania commenter reports that the Atari version "was developed as a 16K c
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original release | 1983 | Atari 8-bit | Initial release on disk[^ref-5] |
+| Original release | 1983 | Atari 8-bit | Initial release on disk[^ref-3] |
 | Original release | 1983/1984 | Apple II | Release timing disputed between sources[^ref-5][^ref-14] |
 | Archive | 2014 | Atari 8-bit | Internet Archive preservation[^ref-9] |
 | Re-release | c. 1986 | Atari 8-bit | Main Street Publishing edition; the manual is dated 1986[^ref-25] |
