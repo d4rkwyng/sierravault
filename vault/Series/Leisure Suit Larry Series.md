@@ -7,12 +7,12 @@ first_release: 1987
 last_release: 2020
 total_games: 14
 genre: "Adventure, Comedy"
-last_updated: "2026-12-10"
+last_updated: '2026-12-22'
 ---
 
 # Leisure Suit Larry Series
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -141,7 +141,7 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 ## Cancelled Projects
 
 - **Leisure Suit Larry 8: Lust in Space.** Lowe says that "at the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production."[^ref-42] See [[CXL - Leisure Suit Larry 8]].
-- **Leisure Suit Larry: Island Tale.** High Voltage Software's sequel to Magna Cum Laude, for PlayStation 2, Xbox and PC, was "cancelled at about 70% complete," according to its user interface lead.[^ref-46] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs followed the cancellation of this sequel and of a PSP spin-off.[^ref-45] See [[CXL - Leisure Suit Larry - Island Tale]].
+- **Leisure Suit Larry: Island Tale.** High Voltage Software's sequel to Magna Cum Laude, for PlayStation 2, Xbox and PC, was "cancelled at about 70% complete," according to its user interface lead.[^ref-46] An earlier, 2016 version of the same portfolio page says about 90%.[^ref-47] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs followed the cancellation of this sequel and of a PSP spin-off.[^ref-45] See [[CXL - Leisure Suit Larry - Island Tale]].
 
 ## See Also
 
@@ -207,3 +207,4 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 [^ref-44]: [Steam News – Time for Larry to Retire (Just a Little Bit) (April 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791) – Seven classic titles "will soon be leaving the Steam store and will no longer be available for purchase"; owners keep them in their libraries
 [^ref-45]: [GameSpot – "Leisure Suit Larry dumped by Vivendi?" (Brendan Sinclair, January 25, 2006)](https://www.gamespot.com/articles/leisure-suit-larry-dumped-by-vivendi/1100-6236568/) – untitled console sequel and PSP spin-off cancelled; High Voltage layoffs
 [^ref-46]: [Chad Mirshak – Leisure Suit Larry: Island Tale (portfolio, Wayback, October 26, 2020)](https://web.archive.org/web/20201026060544/https://superpixelsprite.com/islandtale) – cancelled at about 70% complete
+[^ref-47]: [Chad Mirshak – Leisure Suit Larry 2: Island Tale (portfolio, Wayback, November 6, 2016)](https://web.archive.org/web/20161106091440/http://superpixelsprite.com/leisure-suit-larry-2-island-tale) – earlier version of the portfolio page: "Cancelled at about 90% complete"

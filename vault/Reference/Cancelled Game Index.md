@@ -1,14 +1,14 @@
 ---
 title: "Cancelled Game Index"
 type: reference
-last_updated: '2026-12-12'
+last_updated: '2026-12-22'
 description: "Every game in the SierraVault Cancelled folder, with what the sources say about when and why it ended, who led it (where known), and what is known to survive."
 tags: [reference, cancelled, never-released]
 ---
 
 # Cancelled Game Index
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -46,7 +46,7 @@ The vault uses the `CXL -` filename prefix for cancelled games and a lower citat
 
 - **Type:** Cancelled franchise sequel
 - **Developer:** High Voltage Software, for Sierra and VU Games; its user interface lead names the producer as Josh VanVeld.[^ref-47]
-- **Cancellation:** "Cancelled at about 70% complete," by its UI lead's account.[^ref-47] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs were tied to the cancellation of this untitled Magna Cum Laude sequel and of a PSP spin-off.[^ref-46]
+- **Cancellation:** "Cancelled at about 70% complete," by its UI lead's account; an earlier, 2016 version of his portfolio says about 90%.[^ref-47][^ref-48] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs were tied to the cancellation of this untitled Magna Cum Laude sequel and of a PSP spin-off.[^ref-46]
 - **Status today:** Only the UI lead's interface screenshots and a menu animation demo have been published.[^ref-47]
 
 ### [[CXL - Manhunter 3]]
@@ -189,3 +189,4 @@ Manhunter 3 fits none of these: no deal to make it was ever struck.[^ref-17]
 [^ref-45]: [King's Quest Omnipedia — King's Quest: Twins of Change](https://kingsquest.fandom.com/wiki/King%27s_Quest:_Twins_of_Change) — staff included Mark Seibert (Director) and Cindy Vanous (Writer)
 [^ref-46]: [GameSpot – "Leisure Suit Larry dumped by Vivendi?" (Brendan Sinclair, January 25, 2006)](https://www.gamespot.com/articles/leisure-suit-larry-dumped-by-vivendi/1100-6236568/) – untitled console Larry sequel and PSP spin-off cancelled; High Voltage layoffs
 [^ref-47]: [Chad Mirshak – Leisure Suit Larry: Island Tale (portfolio, Wayback, October 26, 2020)](https://web.archive.org/web/20201026060544/https://superpixelsprite.com/islandtale) – PS2 / Xbox / PC; cancelled at about 70% complete; key credits; UI screenshots and menu animation
+[^ref-48]: [Chad Mirshak – Leisure Suit Larry 2: Island Tale (portfolio, Wayback, November 6, 2016)](https://web.archive.org/web/20161106091440/http://superpixelsprite.com/leisure-suit-larry-2-island-tale) – earlier version of the portfolio page: "Cancelled at about 90% complete"
