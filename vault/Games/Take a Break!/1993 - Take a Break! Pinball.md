@@ -10,14 +10,14 @@ series: Take a Break!
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Take a Break! Pinball was a 1993 pinball computer game collection developed
   by Dynamix, Inc. and published by Sierra On-Line, Inc. It contains eight tables themed on Sierra and Dynamix adventure games and was the second released title in the Take a Break! series.
 tags: [1990s, dynamix, sierra, take-a-break]
 ---
 # Take a Break! Pinball
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -84,6 +84,8 @@ Boris Schneider of the German *PC Player* (September 1993) scored it 61, praisin
 T. Pajari of the Finnish *Com Club* (September 1993, p. 30) was harsher on speed. On his 8 MB 486 he found the game "epämiellyttävän hidas" (unpleasantly slow) with a ball that "nykii epätoivoisesti" (jerks desperately), though he thought the tables "todella hienoja" (really good) and the sound effects "erinomaisia" (excellent). He called it "aika heppoinen tekele" (a rather feeble effort) overall, but advised Pentium owners to get it, and noted that setting the display to 800x600 at 65 thousand colours made it fast enough to play. The review's rating box gives graphics 3+, sound 4-, playability 1+/3+ and appeal 2+[^ref-30].
 
 Home of the Underdogs later called it "Second and last in Sierra's underrated Take a Break! series" and "a good pinball game"[^ref-5].
+
+Other German magazines were split. *Power Play* (November 1993) gave it 44%, calling it a "piefige Flippersammlung" (stuffy pinball collection) whose "gerade mal zigarettenschachtelgroßen Spielfelder" (tables barely the size of a cigarette pack) were confusingly laid out. Its advice: "Windows-Anbeter sollten weiter Solitär spielen oder gleich einen ausgewachsenen DOS-Flipper der Konkurrenz laden" (Windows devotees should keep playing Solitaire or load a full-grown DOS pinball game from the competition)[^ref-31]. *PC Joker* (November 1993) liked the gags, such as the Yeti who can turn up and kidnap the ball, but complained of "das ruckelige, kaum berechenbare Verhalten der Kugel" (the jerky, barely predictable behaviour of the ball), which changing the game speed did not cure[^ref-32]. MobyGames lists their scores as 44% and 50%, and gives the German *PC Games* the highest score, 80%[^ref-33].
 
 ### Modern Assessment
 
@@ -247,3 +249,6 @@ Computer Gaming World's verdict captured both the ambition and the problem: "Whi
 [^ref-28]: [Computer Gaming World #113 (December 1993) – "Take A Break! Crosswords, Volumes I & II" listing, p. 62](https://archive.org/details/Computer_Gaming_World_Issue_113) – Crosswords Volumes I & II reviewed in the same issue as the Pinball review
 [^ref-29]: [InterAction Vol. VI No. 1 (Spring 1993) – "Coming up from Sierra Dynamix & Bright Star", p. 19](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) – working copy shown at the Consumer Electronics Show in Las Vegas; "scheduled to be released this spring"
 [^ref-30]: [Com Club (Finland) September 1993 – T. Pajari, "Take a Break Pinball", p. 30](https://archive.org/details/comclub199309) – Finnish review: slow on a 486, good tables and sound, "aika heppoinen tekele"
+[^ref-31]: [Power Play, November 1993 – "Pinball for Windows" review – Internet Archive](https://archive.org/details/powerplaymagazine-1993-11) – 44%, Grafik 62%, Sound 60%; tiny, confusing tables; "Windows-Anbeter sollten weiter Solitär spielen"
+[^ref-32]: [PC Joker, November 1993 – Internet Archive](https://archive.org/details/pc_joker_1993_11) – review: Yeti gag, "das ruckelige, kaum berechenbare Verhalten der Kugel"
+[^ref-33]: [MobyGames – Take a Break! Pinball critic reviews](https://www.mobygames.com/game/441/take-a-break-pinball/reviews/) – PC Games 80%, PC Player 61%, PC Joker 50%, Power Play 44%; average 59%
