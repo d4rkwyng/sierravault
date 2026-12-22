@@ -10,7 +10,7 @@ series: Cohort
 engine: Proprietary (Impressions)
 protagonist: Roman Legion Commander
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: 'Cohort: Fighting for Rome is a real-time tactical wargame of Roman
   battles developed by Impressions Games and released in 1991 for DOS, Amiga, and
   Atari ST; the US release was published by Merit Software as Fighting for Rome.'
@@ -18,7 +18,7 @@ tags: [1990s, cohort, impressions, sierra, strategy]
 ---
 # Cohort: Fighting for Rome
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -60,7 +60,7 @@ ACE described the game's options as follows:[^ref-16]
 - **Terrain:** Four terrains: open field, bridge, cliff, and hill
 - **Overview:** A display showing the whole landscape and the positions of all troops
 
-MobyGames' description, by contrast, says battles are fought "on one of three different terrain maps".[^ref-2] ACE's contemporary review lists four terrains by name,[^ref-16] and Zero named the same four battlefields: "Open Field, The Bridge, Cliff Defence and Hill Terrain."[^ref-23]
+MobyGames' description, by contrast, says battles are fought "on one of three different terrain maps".[^ref-2] Contemporary reviews named four battlefields,[^ref-16] which Zero listed as "Open Field, The Bridge, Cliff Defence and Hill Terrain."[^ref-23]
 
 ### Puzzles and Mechanics
 
@@ -197,13 +197,13 @@ Hall of Light catalogues three printed items for the Amiga release: a multilingu
 
 ## Purchase
 
-- Not available on GOG or Steam as of November 2026
+- Not available on GOG or Steam as of December 2026
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/cohort-fighting-for-rome-1991)
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam as of November 2026
+- Not sold on GOG or Steam as of December 2026
 
 **Download / Preservation**
 - [Internet Archive – MS-DOS Version](https://archive.org/details/msdos_Cohort_-_Fighting_for_Rome_1991) – Browser playable[^ref-1]
@@ -232,7 +232,7 @@ The game is also documented on IGDB.[^ref-8]
 
 [^ref-1]: [Internet Archive – Cohort: Fighting for Rome (MS-DOS)](https://archive.org/details/msdos_Cohort_-_Fighting_for_Rome_1991) – Release year, platforms, MobyGames-derived description (real-time, pause to give orders, generals rally troops), browser-playable copy
 [^ref-2]: [MobyGames – Fighting for Rome](https://www.mobygames.com/game/11756/fighting-for-rome/) – Developer, publishers (Merit Software, Impressions Games), platforms, alternate titles, Amiga credits (Edward Grabowski, Jeffrey von Brakenton, Christopher J. Denman), ratings, DOS specs, Strategy Masters (1992) compilation
-[^ref-3]: [MyAbandonware – Fighting for Rome](https://www.myabandonware.com/game/fighting-for-rome-147) – HOTUD review text (M. Evan Brooks quote, Micro Miniatures series, sharper graphics and AI), user rating (3.9/5 from 16 votes as of November 2026), download sizes
+[^ref-3]: [MyAbandonware – Fighting for Rome](https://www.myabandonware.com/game/fighting-for-rome-147) – HOTUD review text (M. Evan Brooks quote, Micro Miniatures series, sharper graphics and AI), user rating (3.9/5 from 16 votes as of November 2026)
 [^ref-4]: [Wikipedia – Impressions Games](https://en.wikipedia.org/wiki/Impressions_Games) – Article text: "a British video game developer founded by David Lester. He sold the company to Sierra On-Line in 1995"; games list including Cohort (1991) and Cohort II (1993)
 [^ref-5]: [Atari Legend – Cohort: Fighting for Rome](https://www.atarilegend.com/games/cohort-fighting-for-rome) – Atari ST credits: Edward Grabowski (programming), Jeffrey Von Brakenton (graphics), Christopher Denman (music)
 [^ref-6]: [Old-Games.com – Cohort (Fighting for Rome)](https://www.old-games.com/download/5153/cohort-a-k-a-fighting) – DOS download, game description, same M. Evan Brooks quote as HOTUD
