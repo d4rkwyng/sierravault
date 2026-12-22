@@ -10,7 +10,7 @@ series: Standalone
 engine: SCI1
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 composer: [Ken Allen]
 description: Jones in the Fast Lane is a computerized board game and life simulation
   published by Sierra On-Line in 1990, based on an outside design by the Whaley family and Kelly Walker.
@@ -18,7 +18,7 @@ tags: [1990s, sci, sierra, simulation, standalone]
 ---
 # Jones in the Fast Lane
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -81,14 +81,14 @@ The game's fast-food restaurant, Monolith Burger, is named after the restaurant 
 | Power Play (Feb 1991) | 54% | MS-DOS review, signed "al" (Anatol Locker, per AMR)[^ref-19][^ref-38] |
 | Aktueller Software Markt (Jan 1991) | 8/8/11/10/9 of 12 | Graphics/sound/structure/motivation/value; review by Dirk Fuchser[^ref-39] |
 | Los Angeles Times | 4/5 stars | Called it "a humorous romp through modern life"[^ref-20] |
-| Strategy Plus (1991) | No score | Brian Walker found it "fun, and easy to play" but overpriced[^ref-2] |
+| Strategy Plus (January 1991) | No score | Brian Walker found it "fun, and easy to play" but overpriced[^ref-46] |
 | Top Secret (Oct–Nov 1991, Poland) | No score | Mateusz Przasnyski judged it of very good quality overall[^ref-43] |
 
-*COMPUTE!* concluded: "While essentially a board game played on a computer, Jones is a compelling diversion enhanced by appealing graphics and clever asides."[^ref-collection] The *Los Angeles Times* noted that Sierra shipped the game without copy protection and at a lower price than usual[^ref-20]. The German *Power Play* found the jokes went stale with repeated play and the multiplayer turns slow[^ref-38]. In the United States, *Strategy Plus*'s Brian Walker wrote that "As in most Sierra games, the joy comes from the process of discovery." He called the game "fun, and easy to play", but thought it overpriced for its simplicity, summing it up as "one of life's less essential purchases"[^ref-2]. The Polish magazine *Top Secret* (issue 7, October–November 1991) ran a review by Mateusz Przasnyski, who said the game gives an impression of very good quality, although the first impression after loading is negative. He rated the graphics highly but complained that the PC speaker's sound often grated badly on the ears. He called the idea new and expected it to win the game many more fans[^ref-43].
+*COMPUTE!* concluded: "While essentially a board game played on a computer, Jones is a compelling diversion enhanced by appealing graphics and clever asides."[^ref-collection] The *Los Angeles Times* noted that Sierra shipped the game without copy protection and at a lower price than usual[^ref-20]. The German *Power Play* found the jokes went stale with repeated play and the multiplayer turns slow[^ref-38]. In the British magazine *Strategy Plus* (issue 4, January 1991), Brian Walker wrote that "As in most Sierra games, the joy comes from the process of discovery and Jones is no exception to this." He called the game "fun, and easy to play", but at £39.95 thought it "one of life's less essential purchases"[^ref-46]. The Polish magazine *Top Secret* (issue 7, October–November 1991) ran a review by Mateusz Przasnyski, who said the game gives an impression of very good quality, although the first impression after loading is negative. He rated the graphics highly but complained that the PC speaker's sound often grated badly on the ears. He called the idea new and expected it to win the game many more fans[^ref-43].
 
 ### Modern Assessment
 
-In 2018, Jimmy Maher called the game "Fun in short doses, but a little too shallow and random to be given the status of classic."[^ref-22] Players on MyAbandonware rate it 4.39/5 (153 votes)[^ref-23], and MobyGames gives it a 67% critic average from nine reviews[^ref-1].
+In 2018, Jimmy Maher called the game "Fun in short doses, but a little too shallow and random to be given the status of classic."[^ref-22] Players on MyAbandonware rate it 4.4/5 (155 votes, December 2026)[^ref-23], and MobyGames gives it a 67% critic average from nine reviews[^ref-1]. Besides those above, MobyGames lists *Raze* (April 1991) at 76% and two low German scores: *PC-Spiele '92* at 50% and *PC Games* at 35% for the CD-ROM version[^ref-47].
 
 ## Development
 
@@ -130,7 +130,7 @@ The game supports EGA, MCGA, VGA and Tandy/PCjr graphics. It needs 512 KB of RAM
 
 The game did not sell well. Maher writes that "it never sold all that well despite a big promotional push, and Sierra would never again make anything quite like it"[^ref-22]. Interviewing Schwader, *Retro Gamer* said it "sold relatively poorly" but has a cult following and several fan remakes[^ref-15]. Sierra never made a sequel, and no Amiga version was produced[^ref-15]. *Power Play*'s 1991 review listed an Amiga version of Jones as "nicht geplant" (not planned)[^ref-38]. Producer Guruka Singh Khalsa later described it as "a stat-driven life game – long before the incredible success of The Sims"[^ref-15].
 
-Both the floppy and CD-ROM versions run in DOSBox[^ref-33]. Icelandic studio Porcelain Fortress released *No Time to Relax* on Steam on August 21, 2019[^ref-45]. In a 2025 *Reykjavík Grapevine* article about that game, the studio's head, Diðrik Steinsson, said: "There was one game in particular — Jones in the Fast Lane by Sierra. We played it a lot, and we wanted to make a game that was like a spiritual successor to that, to bring it to people who didn't play it at the time."[^ref-44] A fan-made Flash remake appeared in 2007[^ref-34].
+Both the floppy and CD-ROM versions run in DOSBox[^ref-33]. Icelandic studio Porcelain Fortress released *No Time to Relax* on Steam on February 28, 2019 (Early Access)[^ref-45]. In a 2025 *Reykjavík Grapevine* article about that game, the studio's head, Diðrik Steinsson, said: "There was one game in particular — Jones in the Fast Lane by Sierra. We played it a lot, and we wanted to make a game that was like a spiritual successor to that, to bring it to people who didn't play it at the time."[^ref-44] A fan-made Flash remake appeared in 2007[^ref-34].
 
 ## Downloads
 
@@ -160,7 +160,7 @@ Both the floppy and CD-ROM versions run in DOSBox[^ref-33]. Icelandic studio Por
 ## References
 
 [^ref-1]: [MobyGames](https://www.mobygames.com/game/370/jones-in-the-fast-lane/) – Game description, aka "Keeping Up With Jones", 67% critic average (9 reviews)
-[^ref-2]: [Wikipedia](https://en.wikipedia.org/wiki/Jones_in_the_Fast_Lane) – "Keeping up with the Joneses" premise; Monolith Burger and The One's "good example" (citing The One #30); Strategy Plus quotes by Brian Walker (Wikipedia dates the issue October 1991, issue 4, p. 7)
+[^ref-2]: [Wikipedia](https://en.wikipedia.org/wiki/Jones_in_the_Fast_Lane) – "Keeping up with the Joneses" premise; Monolith Burger and The One's "good example" (citing The One #30); Strategy Plus quotes by Brian Walker
 [^ref-3]: [DOS Days](https://www.dosdays.co.uk/topics/Games/game_jones.php) – "Jones has no copy protection"; only one saved game at a time
 [^ref-5]: [Giant Bomb](https://www.giantbomb.com/jones-in-the-fast-lane/3030-12766/) – The four goal sliders: Wealth, Happiness, Education and Career
 [^ref-8]: [MobyGames – Warren Schwader](https://www.mobygames.com/person/9371/warren-schwader/) – Lead Programmer credit on the floppy and CD-ROM editions
@@ -172,7 +172,7 @@ Both the floppy and CD-ROM versions run in DOSBox[^ref-33]. Icelandic studio Por
 [^ref-19]: [Amiga Magazine Rack](https://amr.abime.net/review_38646) – The One #30 (88%, Paul Presley), Joystick #12 (80%, Duy Minh), Power Play Feb 1991 (54%, Anatol Locker)
 [^ref-20]: [Los Angeles Times](https://www.latimes.com/archives/la-xpm-1991-02-16-ca-813-story.html) – deCoster & Crook, 16 Feb 1991: "Rating: ****"; no copy protection; EGA (512K) or VGA/MCGA (640K)
 [^ref-22]: [The Digital Antiquarian – Sierra at the Cusp of the Multimedia Age](https://www.filfre.net/2018/01/sierra-at-the-cusp-of-the-multimedia-age/) – Jimmy Maher (2018): unsolicited submission, Davis's role, CD-ROM, sales
-[^ref-23]: [MyAbandonware](https://www.myabandonware.com/game/jones-in-the-fast-lane-1xb) – User rating 4.39/5 (153 votes)
+[^ref-23]: [MyAbandonware](https://www.myabandonware.com/game/jones-in-the-fast-lane-1xb) – User rating 4.4/5 (155 votes, December 2026)
 [^ref-28]: [MobyGames Credits](https://www.mobygames.com/game/1004/jones-in-the-fast-lane-cd-rom/credits/dos/) – CD-ROM credits and voice cast
 [^ref-30]: [MIDI Music Adventures](https://www.midimusicadventures.com/queststudios/digital-soundtracks/jones/) – Ken Allen's soundtrack recorded from the Roland MT-32
 [^ref-31]: [MobyGames Specs](https://www.mobygames.com/game/370/jones-in-the-fast-lane/specs/) – 512 KB RAM minimum, 640 KB for 256 colors; video modes and sound devices
@@ -189,4 +189,6 @@ Both the floppy and CD-ROM versions run in DOSBox[^ref-33]. Icelandic studio Por
 [^ref-collection]: [COMPUTE! Issue 130 (June 1991), p. 128 – Jones in the Fast Lane review by Eddie Huffman](https://www.atarimagazines.com/compute/issue130/128_Jones_in_the_Fast_La.php) – Contemporary review
 [^ref-43]: [Top Secret #7 (October–November 1991), p. 14 – "Jones in the Fast Lane" by Mateusz Przasnyski (Internet Archive)](https://archive.org/details/TopSecret07) – Polish review; no numeric score on the page; credits Sierra On-Line, "Rok produkcji: 1990"
 [^ref-44]: [The Reykjavík Grapevine – "No Time To Relax: Porcelain Fortress Simulates The Chaos Of Life" by John Rogers (13 June 2025)](https://grapevine.is/icelandic-culture/2025/06/13/porcelain-fortresss-no-time-to-relax-the-walk-of-life/) – Diðrik Steinsson quote naming Jones in the Fast Lane as the inspiration
-[^ref-45]: [Steam – No Time to Relax](https://store.steampowered.com/app/829660/No_Time_to_Relax/) – Developer and publisher Porcelain Fortress; release date Aug 21, 2019
+[^ref-45]: [Steam – No Time to Relax](https://store.steampowered.com/app/829660/No_Time_to_Relax/) – Developer and publisher Porcelain Fortress; release date Feb 28, 2019 (Early Access)
+[^ref-46]: [Strategy Plus no. 4 (January 1991) – Internet Archive](https://archive.org/details/StrategyPlus) – "Jones in the Fast Lane: Life Is A Game" by Brian Walker; published by Foxray Ltd (UK); £39.95
+[^ref-47]: [MobyGames – Jones in the Fast Lane (archived January 2025)](https://web.archive.org/web/20250121091757/https://www.mobygames.com/game/370/jones-in-the-fast-lane/) – critic list: The One 88, Play Time 80, Press Play On Tape 80, ASM 77, Raze 76, The Retro Spirit 67, Power Play 54, PC-Spiele '92 50, PC Games (Germany) 35 (CD-ROM version)
