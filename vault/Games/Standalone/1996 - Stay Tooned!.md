@@ -10,17 +10,17 @@ series: Standalone
 engine: Macromedia Director
 protagonist: The Player
 sierra_lineage: Sierra Published
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Stay Tooned! is a 1996 cartoon adventure developed by Funnybone Interactive and published by Sierra On-Line for Windows and Macintosh, in which escaped toons steal the player's TV remote and overrun an apartment building.
 tags: [1990s, adventure, sierra, standalone]
 ---
 # Stay Tooned!
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
-Stay Tooned! is a 1996 point-and-click cartoon adventure game developed by Funnybone Interactive and published by Sierra On-Line on a single CD-ROM for Windows 95, Windows 3.1 and Macintosh[^ref-16][^ref-21][^ref-3][^ref-12]. The box cover subtitles it "Unsweetened Multi-Game Experience!"[^ref-2][^ref-21][^ref-2]. Cartoon characters escape from the player's television, steal the remote control and turn the player's apartment building into a cartoon playground; the player must find the remote and zap the toons back into TV land[^ref-16][^ref-21].
+Stay Tooned! is a 1996 point-and-click cartoon adventure game developed by Funnybone Interactive and published by Sierra On-Line on a single CD-ROM for Windows 95, Windows 3.1 and Macintosh[^ref-16][^ref-21][^ref-3][^ref-12]. The game is subtitled "Unsweetened Multi-Game Experience!"[^ref-2][^ref-4]. Cartoon characters escape from the player's television, steal the remote control and turn the player's apartment building into a cartoon playground; the player must find the remote and zap the toons back into TV land[^ref-16][^ref-21].
 
 Sierra's launch press release promised "over 30 zany games" built into the adventure, and the building has 20 apartments plus a roof and a basement[^ref-16][^ref-13]. PC Magazine's December 17, 1996 holiday gift guide likewise described "over 30 games," five of them in 3-D, across "over 50 intriguing environments," for $40[^ref-27]. Rooms and games are shuffled between playthroughs, which reviewers in 1996 and later noted added to its replay value[^ref-16][^ref-17][^ref-13]. The box included clear-cellophane "ToonVision" 3-D glasses with ChromaDepth lenses for a handful of 3-D games[^ref-16][^ref-21].
 
@@ -41,9 +41,9 @@ Stay Tooned! was built with Macromedia Director[^ref-3][^ref-15]. Funnybone Inte
 
 The game opens in an ordinary apartment building. The player relaxes in an easy chair, remote in hand, and channel-surfs through cartoons, commercials and spoofs such as "Whinefeld", "Frauds" and "Schlepardy"[^ref-16]. Pressing a mysterious red button on the remote releases the toons from their Saturday-morning shows. They steal the remote and transform the building into a "loony playground"[^ref-16][^ref-2]. The manual describes "five wacky cartoon characters" who have run off and hidden the remote somewhere in the building[^ref-21].
 
-The five main toons are Fiddle, Schmooze, Scoops and the twins Pixel and Chisel[^ref-16][^ref-23]. Wikipedia's character list describes Pixel as the leader of the group and Chisel as her twin brother and second-in-command[^ref-2]. Other characters include the strongman Frank, the mad scientist Dr. Pickles and Al Extra Bucks, host of the "Schleopardy!" game show[^ref-26][^ref-16][^ref-19][^ref-2]. Early on, Frank warns the player: "Watch out, 'cause us toons are gonna make your life miserable!" (as transcribed on TV Tropes)[^ref-4]
+The five main toons are Fiddle, Schmooze, Scoops and the twins Pixel and Chisel[^ref-16][^ref-23]. Wikipedia's character list describes Pixel as the leader of the group and Chisel as her twin brother and second-in-command[^ref-2]. Other characters include the strongman Frank, the mad scientist Dr. Pickles and Al Extra Bucks, host of the "Schleopardy!" game show[^ref-26][^ref-16][^ref-19][^ref-2]. Early on, Frank warns the player: "Watch out, 'cause us toons are gonna make your life miserable!"[^ref-4]
 
-To restore order the player must find the missing remote and zap the toons back into TV land[^ref-16]. Along the way the toons try to hinder the player. As Creative Director Susan Decker put it in the press release, "the characters will steal your cursor, or throw a cream pie at the screen to get in your way"[^ref-16]. In the ending, as described on Wikipedia and TV Tropes, the toons take their revenge after being captured. Pixel says, "Chisel, we can't let them get away with this!" and Chisel answers, "That's right, buddy, you're coming with us," before pulling the player into TV land[^ref-4][^ref-2].
+To restore order the player must find the missing remote and zap the toons back into TV land[^ref-16]. Along the way the toons try to hinder the player. As Creative Director Susan Decker put it in the press release, "the characters will steal your cursor, or throw a cream pie at the screen to get in your way"[^ref-16]. In the ending, the toons take their revenge after being captured. Pixel says, "Chisel, we can't let them get away with this!" and Chisel answers, "That's right, buddy, you're coming with us," before pulling the player into TV land[^ref-4][^ref-2].
 
 ## Gameplay
 
@@ -237,7 +237,7 @@ Stay Tooned! arrived in 1996, the same year as Burst Studios' *Toonstruck*. Game
 [^ref-18]: [MobyGames – Funnybone Interactive (company)](https://www.mobygames.com/company/4940/funnybone-interactive/) – founded 1985 as The Cute Company (name used 1985–1995), Davidson division from February 1995, Canton CT, later Fisher-Price/JumpStart titles, closed 2003
 [^ref-19]: [MobyGames – Stay Tooned! credits (Windows)](https://www.mobygames.com/game/12362/stay-tooned/credits/windows/) – full credits including Design & Concept, Creative Director, Lead Programmer and character voices
 [^ref-20]: [MobyGames – Stay Tooned! reviews](https://www.mobygames.com/game/12362/stay-tooned/reviews/) – critic list: Gamezilla 83%, HonestGamers 80%, World Village 80%, Electric Playground 75%, Gamecenter 60%
-[^ref-21]: [Stay Tooned! User's Manual (Sierra On-Line / Davidson, 1996; scan archived from Sierra Chest)](https://web.archive.org/web/20220904050913/https://sierrachest.com/gfx/games/StayTooned/box/01_manual.pdf) – cover subtitle, story (p. 1), ToonVision 3D games (p. 14), hints (p. 15), credits (pp. 16–17)
+[^ref-21]: [Stay Tooned! User's Manual (Sierra On-Line / Davidson, 1996; scan archived from Sierra Chest)](https://web.archive.org/web/20220904050913/https://sierrachest.com/gfx/games/StayTooned/box/01_manual.pdf) – story (p. 1), ToonVision 3D games (pp. 13–14), hints (p. 15), credits (pp. 16–17)
 [^ref-22]: [Official Stay Tooned! website (stay-tooned.com, archived 30 December 1996)](https://web.archive.org/web/19961230232956/http://www.stay-tooned.com:80/) – official site, Shockwave interactive version, "FUNNYBONE Interactive: a Davidson Company"
 [^ref-23]: [Official Stay Tooned! website – Character Biographies (archived 2 March 1997)](https://web.archive.org/web/19970302001659/http://www.stay-tooned.com:80/BIOS.HTML) – five main characters: Schmooze, Scoops, Fiddle and the twins Chisel and Pixel
 [^ref-24]: [World Village Gamer's Zone – Stay Tooned! review by Rich Cunningham (1997, archived)](https://web.archive.org/web/19970709101550/http://www.worldvillage.com:80/wv/gamezone/html/reviews/tooned.htm) – review by Rich Cunningham: graphics, randomisation, Duncan the doughnut, ToonVision 3-D glasses assessment
