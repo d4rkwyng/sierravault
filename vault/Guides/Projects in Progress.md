@@ -1,13 +1,13 @@
 ---
 title: "Projects in Progress"
 type: guide
-last_updated: '2026-12-12'
+last_updated: '2026-12-22'
 ---
 # Projects in Progress
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
-Sierra-affiliated games currently in development or recently updated. Statuses checked December 1, 2026.
+Sierra-affiliated games currently in development or recently updated. Statuses checked December 22, 2026.
 
 ## At a Glance
 
@@ -19,7 +19,7 @@ Sierra-affiliated games currently in development or recently updated. Statuses c
 - [[#King's Quest IV Remake|KQ4 Remake (IA)]] — Team: Infamous Adventures (via the Infamous Quests Patreon), Status: Unverified — only source is a patron-only post; no public mention since, Updated: Jan 2026
 - [[#Quest for Infamy Roehm to Ruin|Roehm to Ruin]] — Team: Infamous Quests, Status: Voice recording booked for May 2026, no public confirmation since; developer reports waning momentum, Updated: Sep 2026
 - [[#Order of the Thorne Fortress of Fire|Fortress of Fire]] — Team: Infamous Quests, Status: In limbo — no team or budget to finish; no public update since, Updated: Oct 2025
-- [[#AGD Interactive Updates|KQ1 v4.2 RC1]] — Team: AGD Interactive, Status: KQ1 v4.2 still at Release Candidate 1; no new KQ2+ version, Updated: July 2024 (thread active Aug 2026)
+- [[#AGD Interactive Updates|KQ1 v4.2 RC1]] — Team: AGD Interactive, Status: KQ1 v4.2 still at Release Candidate 1; no new KQ2+ version, Updated: July 2024 (thread active Dec 2026)
 
 **Recently Released:** [[2026 - Gobliins 6|Gobliins 6]] (Feb 2026) · [[2022 - SpaceVenture|SpaceVenture]] (Dec 2025) · [[#King's Quest IV Retold (VGA + Talkie)|KQ4 Retold VGA + Talkie]] (Nov 2025) · [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] (2023)
 
@@ -105,7 +105,7 @@ Sierra-affiliated games currently in development or recently updated. Statuses c
 ### AGD Interactive Updates
 - **Pages:** [[2001 - King's Quest I VGA Remake|KQ1 VGA]] · [[2002 - King's Quest II+ - Romancing the Stones|KQ2+]]
 - **Team:** AGD Interactive
-- **Status:** KQ1 v4.2 is still at Release Candidate 1; the forum thread was last active in August 2026. KQ2+ has had no new version since v3.1/3.1b (2010–2011).
+- **Status:** KQ1 v4.2 is still at Release Candidate 1; the forum thread was last active on December 20, 2026, with a user's test report rather than a new AGDI release. KQ2+ has had no new version since v3.1/3.1b (2010–2011).
 - **Latest:** (Jul 21, 2024) [KQ1 v4.2 RC1 forum announcement](https://www.agdinteractive.com/forum/viewtopic.php?t=27004): AGDI decided "to update our remakes, starting with King's Quest I"; v4.2 RC1 "upgrades the game library from Allegro to SDL2, adds support for Windows 10 and 11, and significantly improves compatibility with widescreen monitors and modern video cards." ([KQ2 forum](https://www.agdinteractive.com/forum/viewforum.php?f=3): latest release threads are v3.1 and the v3.1b patch.)
 - **Follow:** [AGD Interactive](https://www.agdinteractive.com/)
 
@@ -134,7 +134,7 @@ Sierra-affiliated games currently in development or recently updated. Statuses c
 - **Page:** [[2021 - King's Quest IV Retold]]
 - **Series:** Remake of [[1988 - King's Quest IV - The Perils of Rosella|KQ4]]
 - **Team:** Jorge Pecador / Magic Quest Entertainment
-- **Released:** (Nov 29, 2025) [AGS Forums announcement](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/): "a new version of King's Quest IV Retold patched with 256 colored graphics and voices," made "by courtesy of Dr Slash, the author of King's Quest IV Retold". Standalone; separate from the Infamous Adventures project. Thread first post last edited Nov 21, 2026 (reason given: "Adding download links and additional content").
+- **Released:** (Nov 29, 2025) [AGS Forums announcement](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/): "a new version of King's Quest IV Retold patched with 256 colored graphics and voices," made "by courtesy of Dr Slash, the author of King's Quest IV Retold". Standalone; separate from the Infamous Adventures project. Thread first post last edited Dec 16, 2026 (reason given: "Adding download links and additional content").
 
 ---
 
