@@ -10,13 +10,13 @@ series: Pharaoh
 engine: Pharaoh Engine
 protagonist: None (player acts in the historical role set by each mission briefing)
 sierra_lineage: Sierra Published
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: 'Cleopatra: Queen of the Nile is the 2000 expansion pack for Pharaoh, developed by BreakAway Games with Impressions Games and published by Sierra, adding four campaigns of 15 missions set from 1490 BC to 35 BC.'
 tags: [2000s, pharaoh, sierra]
 ---
 # Cleopatra: Queen of the Nile
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -88,14 +88,14 @@ GameSpot also reported a bug in version 1.0. If burial goods were dispatched to 
 | Game Over Online | 81/100 | Faulted the unchanged random-walker service system[^ref-18] |
 | Computer Games Magazine | 4/5 | Dave Markell, posted October 23, 2000: "though it's a bit uneven, Cleopatra is a worthwhile add-on to a great game"[^ref-38] |
 | GamePro | 80/100 | "The gameplay gets a little repetitive"[^ref-18] |
-| Electric Playground | 80/100 (via Metacritic) | Score as listed on Metacritic's critic list[^ref-45] |
+| Electric Playground | 8/10 | Peter Suciu, July 24, 2000: enough "to make the would-be follower of Pharaoh yell, 'Holy Moses!'"[^ref-45] |
 | ActionTrip | 80/100 | "It's a beautiful game that attracts with its looks and dynamics rather than originality"[^ref-18]. Editor's rating line: "No originality and too few improved graphic touches"[^ref-41] |
 | GameSpot | 7.5/10 | Ron Dulin, updated August 1, 2000[^ref-31] |
 | CNET Gamecenter | 70/100 | Called it "a must-have for Pharaoh freaks"[^ref-18] |
 | Quandary | 60/100 | "it doesn't reach any great heights"[^ref-18] |
 | Computer Gaming World | 3/5 | Mark Brooks, November 2000: "with more polish it could've been an expansion pack for the ages"[^ref-39] |
-| GameSpy | 80/100 | Nate Timperley: "A great add-on for Pharaoh fans who want more of the same". The score is as listed by Metacritic[^ref-42][^ref-18] |
-| Adrenaline Vault | 70/100 | Dan Simpson, July 26, 2000. The score is as listed by Metacritic[^ref-43][^ref-18] |
+| GameSpy | 80/100 | Nate Timperley: "A great add-on for Pharaoh fans who want more of the same"[^ref-42][^ref-18] |
+| Adrenaline Vault | 70/100 | Dan Simpson, July 26, 2000[^ref-43][^ref-18] |
 | Metacritic | 77/100 | Aggregate of 13 critic reviews[^ref-18] |
 | MobyGames | 78% | Critic average from 22 ratings; players 3.8/5 from 17 ratings, as archived February 4, 2026[^ref-36] |
 
@@ -113,7 +113,7 @@ Metacritic's user score stands at 7.6 from 15 ratings[^ref-18]. The bundled Phar
 
 Computer Games Magazine's website (cdmag.com) reported on July 6, 2000, citing Impressions Games, that the expansion had gone gold and would reach retail around July 14. It noted that the pack was developed by BreakAway Games, the studio behind *Sid Meier's Antietam!*[^ref-32]. MobyGames dates the US release to July 12, 2000[^ref-1], while GameFAQs and Metacritic give July 11, 2000[^ref-5][^ref-18].
 
-The publisher is given differently by different sources. Period reviews read "Sierra Studios" (Computer Gaming World's issue 196 listing prints "Publisher: Sierra Studios Developer: Impressions Games")[^ref-39][^ref-41][^ref-42][^ref-43], while Metacritic's details page lists "Sierra Entertainment"[^ref-44].
+Period reviews print the publisher as "Sierra Studios" (Computer Gaming World's issue 196 listing prints "Publisher: Sierra Studios Developer: Impressions Games")[^ref-39][^ref-41][^ref-42][^ref-43], while Metacritic's details page lists "Sierra Entertainment"[^ref-44].
 
 ### Production Team
 
@@ -127,8 +127,6 @@ MobyGames credits 42 people. Key roles[^ref-28]:
 | Sound | Eric Heberling |
 | Art | Billy Ahlswede, Michelle DiPaula, Dwight Eppinger, Tim Kipp, Stephen Langmead, Bob Rickert |
 | Quality Assurance Lead | Melissa Sawicki |
-
-No composer is listed in MobyGames' credits for the expansion[^ref-28].
 
 ### Cut Content
 
@@ -215,7 +213,7 @@ The Impressions Games Wiki describes Cleopatra's carry-over of monuments and tro
 [^ref-39]: [Computer Gaming World, issue 196 (November 2000) – Cleopatra review by Mark Brooks, p. 168](https://archive.org/details/Computer_Gaming_World_Issue_196/page/n169) – three of five stars; 15 very hard missions in four campaigns; new curses; giant scorpions; Pharaoh bugs remain
 [^ref-40]: [Gamer's Pulse – Pharoah: Cleopatra Expansion review by Stephen Zillwood, October 6, 2000 (archived)](http://web.archive.org/web/20010217181901/http://www.gamerspulse.com:80/reviews_2000/cleopatra/cleopatra.shtml) – Overall 88; four scenarios, 15 missions; plagues; new industries; any mission playable from the start
 [^ref-41]: [ActionTrip – Cleopatra review by Branislav Babovic, September 5, 2000 (archived, page 1)](http://web.archive.org/web/20010329165811/http://www.actiontrip.com:80/reviews/cleopatra.phtml) and [page 2](http://web.archive.org/web/20010423105139/http://www.actiontrip.com:80/reviews/cleopatra_2.phtml) – Editor's rating 80%; "a few improvements over the Pharaoh engine"; difficulty, same graphics and sound, map editor, no manual
-[^ref-42]: [GameSpy – Cleopatra review by Nate Timperley (archived)](http://web.archive.org/web/20031206012518/http://www.gamespy.com/legacy/reviews/cleopatra_b.shtm) – Tomb robbers, plagues, lamp-delivery bug and workaround; the numeric score (80) comes from Metacritic
-[^ref-43]: [The Adrenaline Vault – Cleopatra review by Dan Simpson, July 26, 2000 (archived)](http://web.archive.org/web/20030228184304/http://www.avault.com/reviews/review_temp.asp?game=cleopat) – New goods, creatures and plagues; any-scenario play; page 1 of the review; the numeric score (70) comes from Metacritic
+[^ref-42]: [GameSpy – Cleopatra review by Nate Timperley (archived)](http://web.archive.org/web/20031206012518/http://www.gamespy.com/legacy/reviews/cleopatra_b.shtm) – Tomb robbers, plagues, lamp-delivery bug and workaround
+[^ref-43]: [The Adrenaline Vault – Cleopatra review by Dan Simpson, July 26, 2000 (archived)](http://web.archive.org/web/20030228184304/http://www.avault.com/reviews/review_temp.asp?game=cleopat) – New goods, creatures and plagues; any-scenario play; page 1 of the review
 [^ref-44]: [Metacritic – Cleopatra: Queen of the Nile details](https://www.metacritic.com/game/cleopatra-queen-of-the-nile/details/) – Publisher listed as Sierra Entertainment; initial release date Jul 11, 2000
-[^ref-45]: [Metacritic – Cleopatra: Queen of the Nile critic reviews](https://www.metacritic.com/game/cleopatra-queen-of-the-nile/critic-reviews/) – Electric Playground score 80, as listed by Metacritic
+[^ref-45]: [Electric Playground – Cleopatra review by Peter Suciu, July 24, 2000 (archived)](https://web.archive.org/web/20030304155455/http://www.elecplay.com/review.html?article=2766&full=1) – "Our Score 8/10"; publisher Sierra Studios
