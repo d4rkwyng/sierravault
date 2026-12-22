@@ -10,13 +10,13 @@ series: Sierra Discovery Series
 engine: SCI1.1
 protagonist: Slater the Petrosaur
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-22'
 description: Slater & Charlie Go Camping is a talking interactive storybook for children aged 3 to 8, written and directed by Bill Davis for Sierra On-Line's Red Dog Software label and released for DOS on May 19, 1993, with a Macintosh version in August 1993.
 tags: [1990s, educational, sierra-discovery-series, sci, sierra]
 ---
 # Slater & Charlie Go Camping: A Talking Book I Can Read "All By Myself."
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -61,22 +61,24 @@ The game has no puzzles. Once a page has played out, the "great big white hand t
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| Computer Gaming World (Dec 1993) | Positive | Virginia Soper: "a remarkably smooth blend of children's storybooks with Saturday morning cartoons"[^ref-22] |
-| PC Magazine (Dec 7, 1993) | Mixed | "Not quite as richly animated as the Living Books, the story still has lots of hot spots for younger children."[^ref-23] |
+| Computer Gaming World (Dec 1993) | Unscored (favourable) | Virginia Soper: "a remarkably smooth blend of children's storybooks with Saturday morning cartoons"[^ref-22] |
+| PC Magazine (Dec 7, 1993) | Unscored (gift-guide capsule) | "Not quite as richly animated as the Living Books, the story still has lots of hot spots for younger children."[^ref-23] |
 
 *Computer Gaming World*'s review appeared in its Kids & Computers section (issue 113, page 152). It praised the cartoon slapstick and noted that Sierra packed a working compass and a picture-book version of the story in the box, "for those times when they can't use the computer"[^ref-22]. *PC Magazine*'s holiday gift guide by Donald B. Trivette and Julie Cohen said Sierra "brings the electronic children's book concept to the hard disk"[^ref-23]. Both reviews are summarized on Wikipedia[^ref-1].
 
 ### Modern Assessment
 
-MobyGames records a critic average of 42% based on a single critic rating, and a player average of 3.7 out of 5 from six ratings[^ref-29]. Its one player review, written by Katakis in 2016, found the graphics "a bit dull" and page navigation tedious but praised the sound effects[^ref-29]. MyAbandonware users rate the game 4.67 out of 5 from nine votes, and the site's description calls it "a colorful and fun interactive storybook"[^ref-13]. ScummVM's compatibility list rates its support for the DOS and Macintosh versions as "Excellent"[^ref-30].
+MobyGames records a critic average of 42% based on a single critic rating, from the German magazine *ASM (Aktueller Software Markt)*, and a player average of 3.7 out of 5 from six ratings[^ref-29]. Its one player review, written by Katakis in 2016, found the graphics "a bit dull" and page navigation tedious but praised the sound effects. He concluded that it "is a good game with cartoonish graphics and great sound effects, and worth playing again, just in case you were missing some animations on a specific page the first time around."[^ref-29] MyAbandonware users rate the game 4.67 out of 5 from nine votes, and the site's description calls it "a colorful and fun interactive storybook"[^ref-13]. ScummVM's compatibility list rates its support for the DOS and Macintosh versions as "Excellent"[^ref-30].
 
 ## Development
 
 ### Origins
 
-Sierra's Fall 1992 *InterAction* magazine profiled the companies in its Sierra Discovery Series. In that issue, Red Dog Software listed Slater and Charlie Go Camping and *But I Can't Go to Bed Yet* as its upcoming products[^ref-24]. The Red Dog entry ran beside a photo of Bill Davis. It quoted the label's philosophy: "Are our products educational? Are books by Maurice Sendack and Dr. Suess educational? If they are educational, so are we. I've had a lifetime love affair with children's books and animation."[^ref-24] (The magazine's own spellings are kept.) The same issue's "Products on the market now" box lists *Castle of Dr. Brain*, *Mixed-Up Fairy Tales* and *EcoQuest: The Search for Cetus*[^ref-24].
+Sierra's Fall 1992 *InterAction* magazine profiled the companies in its Sierra Discovery Series. In that issue, Red Dog Software listed Slater and Charlie Go Camping and *But I Can't Go to Bed Yet* as its upcoming products[^ref-24]. The Red Dog entry ran beside a photo of Bill Davis. It quoted the label's philosophy: "Are our products educational? Are books by Maurice Sendack and Dr. Suess educational? If they are educational, so are we. I've had a lifetime love affair with children's books and animation."[^ref-24] (The magazine's own spellings are kept.) The same issue's "Products on the market now" box lists *Castle of Dr. Brain*, *Mixed-Up Mother Goose*, *Mixed-Up Fairy Tales* and *EcoQuest: The Search for Cetus*[^ref-24].
 
 The same issue's "Coming up from Sierra and Dynamix" preview called the game "a special project designed to introduce computers to kids from pre-school through third grade in a friendly way". It described the read-aloud story mode, a play mode full of "sight gags", and a feature that let kids "play with the text to make new sentences". It gave a target of late spring or early summer 1993[^ref-25]. By the Winter 1992 issue, layout was "about 85% complete". That issue also printed a rough, computer-drawn "pencil sketch" animation cel from the game[^ref-26].
+
+By Summer 1993 *InterAction*'s "New Games Update" listed the game as "Now Available", calling it "Sierra's entry into the Living Story Book category" and "a sure winner."[^ref-31]
 
 ### Production
 
@@ -156,3 +158,4 @@ The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry h
 [^ref-28]: [MobyGames - Slater & Charlie Go Camping releases](https://www.mobygames.com/game/22337/slater-charlie-go-camping/releases/) – DOS May 19, 1993; Macintosh Aug 1993
 [^ref-29]: [MobyGames - Slater & Charlie Go Camping reviews](https://www.mobygames.com/game/22337/slater-charlie-go-camping/reviews/) – Critic average 42% (1 rating); players 3.7/5 (6 ratings); Katakis player review (2016)
 [^ref-30]: [ScummVM - Compatibility: Slater & Charlie Go Camping](https://www.scummvm.org/compatibility/DEV/sci:slater/) – Support level "Excellent"; DOS and Macintosh
+[^ref-31]: [InterAction Magazine, Summer 1993, p.14 – "New Games Update"](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US/page/n13/) – Slater and Charlie Go Camping: Living Story Book category, "a sure winner", "Now Available"
