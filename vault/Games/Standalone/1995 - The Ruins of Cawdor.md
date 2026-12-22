@@ -10,13 +10,13 @@ series: The Sierra Network MUD Trilogy
 engine: Shadow of Yserbius Engine
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-22'
 description: The Ruins of Cawdor (1995) was the third and last graphical MUD from The Sierra Network / ImagiNation Network, a Macbeth-inspired dungeon game designed by Richard Aronson on the Shadow of Yserbius engine.
 tags: [1990s, rpg, sierra, the-sierra-network-mud-trilogy]
 ---
 # The Ruins of Cawdor
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ Combat was turn-based and party-based.[^ref-5][^ref-12] The forum notes describe
 
 ### Contemporary Reviews
 
-No contemporary review of The Ruins of Cawdor has been found. MobyGames lists no critic reviews.[^ref-3] The period *Computer Gaming World* coverage (issues 106, 115 and 119) is about its predecessors, which ran on the same engine, and does not mention Cawdor.[^ref-25][^ref-26][^ref-27]
+*Fusion* reviewed the game in its February 1996 roundup of online role-playing games and rated it A- (the same page gave *Kingdom of Drakkar* a C+). It wrote: "Surprisingly detailed for a graphical online adventure game, Cawdor allows users to fashion a character with D&D-like attributes (strength, dexterity, etc.) and choose from a variety of classes and races, including spellcasters and purely, beef-headed fighters." It also noted a "group battle" mode in which players compete against opposing guilds, and concluded: "Continuous chat capabilities are probably the most enjoyable part of Cawdor, as you can taunt opponents as you hack away their insides."[^ref-35] MobyGames lists no critic reviews.[^ref-3] The period *Computer Gaming World* coverage (issues 106, 115 and 119) is about its predecessors, which ran on the same engine, and does not mention Cawdor.[^ref-25][^ref-26][^ref-27]
 
 - **Shadow of Yserbius (May 1993):** Samuel Baker wrote a feature article on the online version of *Yserbius* in *Computer Gaming World*. He concluded that "those who possess the money would be well served to try out TSN and *Yserbius*."[^ref-26]
 - **The 1994 offline boxed sets (February 1994):** Bernie Yee reviewed the boxed versions of *Yserbius* and *Twinion* for *CGW*. He was much cooler about them: "Playing *Yserbius* without fellow on-line gamers is like being in an amusement park after hours, one in which the rides aren't all that fun to begin with."[^ref-27]
@@ -133,7 +133,7 @@ MobyGames lists the AIL / Miles Sound System as the game's sound engine.[^ref-3]
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Online release | 1995 | DOS | Released on The ImagiNation Network[^ref-2] |
+| Online release | Late 1995 | DOS | Released on The ImagiNation Network. INN's newsletter called it "soon-to-be released" in September 1995 and "now available" in its Winter 1995 issue[^ref-2][^ref-36][^ref-37] |
 | 1.1 | — | DOS | Version number of the preserved MS-DOS download at Games Nostalgia[^ref-19] |
 | Offline patch | 17 Nov 2006 | DOS | Patch that made the game playable offline and opened class-gated areas to any class[^ref-6][^ref-34] |
 
@@ -222,3 +222,6 @@ Cawdor was the last of the three graphical MUDs from Sierra's online network.[^r
 [^ref-32]: [Raph Koster – The Online World Timeline](https://www.raphkoster.com/games/the-online-world-timeline/) – entry for The Ruins of Cawdor quotes Aronson: two pathways per floor, Wyrd Sisters final boss, Lady Macbeth penultimate, "an absurdly cheap game, and definitely made money"; also the Twinion code-fix passage Massively OP links to
 [^ref-33]: [Richard Aronson, Gamasutra blog profile (Wayback, 8 Dec 2019)](https://web.archive.org/web/20191208010547/https://www.gamasutra.com/blogs/RichardAronson/3096/) – "King's Quest V, where I voiced Cedric the Owl"; "author of 'Eric and the Gazebo'"
 [^ref-34]: [Yserbius patch site – Ruins of Cawdor (Wayback, 26 Oct 2020)](https://web.archive.org/web/20201026230709/https://sites.google.com/site/yserbius/roc) – page listed as the game's official site by MobyGames; "Ruins of Cawdor has been patched for offline play. In addition, areas accessible only when you have a member of a certain class in party are now accessible to any class. Latest version of the patch is here (2006/11/17 1730)"
+[^ref-35]: [Fusion, February 1996, p. 28 ("The Net") – Internet Archive](https://archive.org/details/fusion-1996-02) – Ruins of Cawdor review, Rating: A-; character creation, Rampant Cat Tavern, group battle, chat
+[^ref-36]: [Imaginings, Vol. 3 Issue 7, September 1995 – Internet Archive](https://archive.org/details/Imaginings_Volume_3_Issue_07-September_1995) – INN newsletter: Aronson "game designer for the upcoming game The Ruins of Cawdor"; "soon-to-be released" at an August 10–13, 1995 game fair in Milwaukee
+[^ref-37]: [Imaginings, Vol. 3 Issue 8, Winter 1995 – Internet Archive](https://archive.org/details/Imaginings_Volume_3_Issue_08-Winter_1995) – INN newsletter: "The Ruins of Cawdor is now available"
