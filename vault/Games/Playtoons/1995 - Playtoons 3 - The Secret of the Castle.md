@@ -10,14 +10,14 @@ series: Playtoons
 engine: Gob Engine
 protagonist: Prince Arthur
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 composer: [Big Wheels, Charles Callet]
 description: 'Playtoons 3: Secret of the Castle is a 1995 Coktel Vision interactive storybook and animation construction kit for Windows and Mac, set in medieval Pendragon Castle and published by Sierra On-Line.'
 tags: [1990s, coktel, educational, playtoons, sierra]
 ---
 # Playtoons 3: Secret of the Castle
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -53,7 +53,7 @@ MobyGames summarizes the plot as a secret kept by the castle's knights which has
 
 Wikipedia classes the Playtoons series as point-and-click adventure and interactive storybook games.[^ref-5] Each story page starts with narrated text, and clicking items or people when the cursor changes starts an animation.[^ref-1] Abandonware France describes the story as built like a cartoon, with animated transition screens and still pictures whose animations appear when clicked; the text can be shown or hidden, and clicking a word has the narrator read it.[^ref-11] The packaging lists "a permanent voice aid to help younger users."[^ref-3]
 
-Language options varied by release. The North American packaging advertises an "introduction to Spanish with fun bilingual," while Abandonware France notes that in the French release clicking the flag switches the text and voice to English.[^ref-3][^ref-11] Fun Online's review of the German releases says each scene's text can be read "auf deutsch oder englisch" (in German or English).[^ref-26] Wikipedia notes that, in addition to playing the story straight through, players can jump to any page, with some pages leading to unlisted pages.[^ref-5]
+Language options varied by release. The North American packaging advertises an "introduction to Spanish with fun bilingual," while Abandonware France notes that in the French release clicking the flag switches the text and voice to English.[^ref-3][^ref-11] Fun Online's review of the German releases says each scene's text can be read "auf deutsch oder englisch" (in German or English).[^ref-26] MacFormat's review of the UK Playtoons discs said they were "fully Anglicised, with English spellings and narration," and that the stories were also recorded in French, so players could "swap between the languages at will." It added that the stories were complex enough that using this would require fluency in French.[^ref-31] Wikipedia notes that, in addition to playing the story straight through, players can jump to any page, with some pages leading to unlisted pages.[^ref-5]
 
 ### Structure and Progression
 
@@ -198,7 +198,7 @@ The Sierra Chest documents an EU (English) slipcover box release that comes with
 
 ### Fan Projects
 
-ScummVM's Gob engine includes detection entries for several Playtoons 3 releases.[^ref-25] However, the ScummVM wiki lists support as "No" and files the game under Unsupported Games; the Gob engine has detection entries for it.[^ref-4][^ref-25]
+ScummVM's Gob engine includes detection entries for several Playtoons 3 releases.[^ref-25] However, the ScummVM wiki lists support as "No" and files the game under Unsupported Games.[^ref-4]
 
 ### Related Publications
 
@@ -246,7 +246,7 @@ ScummVM's Gob engine includes detection entries for several Playtoons 3 releases
 [^ref-28]: [CD-ROM Today, issue 17 (UK), September 1995 (Internet Archive scan)](https://archive.org/details/cd-rom-today-issue-17-1995-09) – Garrick Webster's pre-release feature: Arthurian setting, ages 4–10, 12–15 screens, shared asset library, 15 titles planned
 [^ref-29]: [PC Review, issue 47, September 1995 (Internet Archive scan)](https://archive.org/details/pc-review-47) – launch line-up, "a medieval adventure", 15 titles planned, ages 4–10
 [^ref-30]: [InterAction Magazine, Fall 1995, Sierra On-Line (Internet Archive scan)](https://archive.org/details/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US) – Sierra's own magazine: Secret of the Castle announced for September (planned), Playtoons listed at ages 6–12
-[^ref-31]: [MacFormat, issue 35, March 1996, p. 97 (Internet Archive scan)](https://archive.org/details/mac-format-035-mar-1996) – Derek Smith's "Kids' Multimedia Review" of the Playtoons titles; medieval mystery, "tips the scales too far in the direction of entertainment", Playtoons box: £24.99, LC475 requirements, MacFormat rating 90%
+[^ref-31]: [MacFormat, issue 35, March 1996, p. 97 (Internet Archive scan)](https://archive.org/details/mac-format-035-mar-1996) – pp. 96–97, Derek Smith's "Kids' Multimedia Review" of the Playtoons titles; medieval mystery, "tips the scales too far in the direction of entertainment", Playtoons box: £24.99, LC475 requirements, MacFormat rating 90%
 [^ref-32]: [MacFormat, issue 48, March 1997, Buyer's Guide p. 140 (Internet Archive scan)](https://archive.org/details/mac-format-048-mar-1997) – "The Secret of the Castle" £28, 90%, reviewed MF35, Classic badge
 [^ref-33]: [SVM Multimédia, no. 1, October 1995, p. 70 (Internet Archive scan)](https://archive.org/details/svm-multimedia-01) – Martine Guenzet's review of *Le Secret du château*: "Note globale" 18, about 280 F TTC, bilingual, Mac version to come
 [^ref-34]: [ESRB – Playtoons: The Secret of the Castle](https://www.esrb.org/ratings/1592/playtoons-the-secret-of-the-castle/) – "rated E for Everyone by the ESRB"
