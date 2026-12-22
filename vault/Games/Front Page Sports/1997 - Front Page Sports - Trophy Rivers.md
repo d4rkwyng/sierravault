@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: null
 protagonist: Player-controlled angler
 sierra_lineage: Core Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: 'Front Page Sports: Trophy Rivers is a river fishing simulation developed
   by Dynamix, Inc. and published by Sierra On-Line, Inc. in 1997 for Windows 95 and
   Windows 3.1, covering salmon, trout and steelhead on five North American rivers.'
@@ -18,7 +18,7 @@ tags: [1990s, educational, front-page-sports, sierra, simulation]
 ---
 # Front Page Sports: Trophy Rivers
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -81,6 +81,8 @@ Recognized fishing experts give tips in full-motion video[^ref-21]. The credits 
 GameSpot's Hugo Foster scored Front Page Sports: Trophy Rivers 6.7 out of 10 ("Fair")[^ref-4], in a review posted January 26, 1998[^ref-33]. Foster said its "glaring shortcomings in gameplay and graphics" did not stop it being "unique and fun enough to entertain anyone who's ever sat in his office and wished he were on a stream." He criticized the lack of any penalty for breaking the line, which lets tournament players shed small fish to reach the big one. He also disliked that a hooked big fish "immediately swims directly off of the screen." He called the graphics "serviceable but patchy," but found the ambient sound "very atmospheric"[^ref-4]. He concluded that, "just like real fishing, when you're hooked into a good run of 30-inch rainbows, all the pains and hassles are forgotten"[^ref-4].
 
 Computer Gaming World's Robert Coffey reviewed the game in the June 1998 issue (#167), in a "Wild World of Sports" roundup of off-beat sports titles, and rated it four stars out of five. He wrote that it "ends up providing a great deal of fun" and that "the fish fight back a lot," adding that the mouse-driven interface "is easy to learn, yet doesn't shortchange challenge, with fly-casting becoming a delicate art at higher skill levels." The review's pros were "Plenty of challenge; great force-feedback support; lots of options," and its con was "Must download a patch to get force-feedback." It listed the price as $49.95[^ref-29].
+
+GamesFirst!'s Rick Fehrenbacher, whose review MobyGames scores 4 out of 5 (80%), wrote that the game "strikes exactly the right balance between realism and fun, and is just the thing for avid fishermen waiting out a dreary winter." His verdict: "Overall, then, Trophy Rivers is an excellent game. While realism buffs may be disappointed, those who are willing to sacrifice a bit of realism for fun should find hours of enjoyment in Trophy Rivers." He also fished online on Sierra's "new Internet WON network"[^ref-35][^ref-34].
 
 CNET's listing for the downloadable demo showed an average user rating of 2 out of 5 from four votes[^ref-5]. MyAbandonware users rate the full game 4.6 out of 5 from five votes[^ref-3].
 
@@ -185,7 +187,7 @@ Trophy Rivers was sold as part of Sierra's Front Page Sports line[^ref-1]. It wa
 
 ### Preservation
 
-As of November 2026, Trophy Rivers is not sold on GOG or Steam. Abandonware archives such as MyAbandonware[^ref-3] and Old-Games.com[^ref-13] host it, and Old-Games.com says its version "has been set up to work on modern Windows (11/10/8/7/Vista/XP 64/32-bit) computers"[^ref-13]. The Internet Archive preserves the original demo[^ref-9] and a scan of the manual[^ref-23].
+As of December 2026, Trophy Rivers is not sold on GOG or Steam. Abandonware archives such as MyAbandonware[^ref-3] and Old-Games.com[^ref-13] host it, and Old-Games.com says its version "has been set up to work on modern Windows (11/10/8/7/Vista/XP 64/32-bit) computers"[^ref-13]. The Internet Archive preserves the original demo[^ref-9] and a scan of the manual[^ref-23].
 
 Physical copies still turn up on eBay. One listing notes that "the manual is included"[^ref-16][^ref-17].
 
@@ -200,7 +202,7 @@ Trophy Rivers moved Dynamix's Trophy Bass formula from lakes to running water. D
 ## Downloads
 
 **Purchase / Digital Stores**
-- As of November 2026, Trophy Rivers is not sold on GOG or Steam.
+- As of December 2026, Trophy Rivers is not sold on GOG or Steam.
 
 **Download / Preservation**
 - [Internet Archive – Demo Version](https://archive.org/details/trdemo10_exe)
@@ -254,7 +256,7 @@ Trophy Rivers moved Dynamix's Trophy Bass formula from lakes to running water. D
 [^ref-24]: [InterAction Magazine, Vol. 11 No. 2 (Summer 1998) – Internet Archive](https://archive.org/details/035_interaction_volume_11_number_2_summer_1998) – Paul Quinn feature on the Trophy games ("half a million happy anglers at last count", Sierra's franchise-wide claim); catalog listing #70060 Win 95 CD $29.95; Trophy Fishing Bundle $44.95
 [^ref-25]: [InterAction Magazine, Vol. 11 No. 3 (Fall 1998) – Internet Archive](https://archive.org/details/036_interaction_volume_11_number_3_fall_1998) – reader letter and editor's reply correcting the Summer 1998 caption (the game has five rivers); catalog: Trophy Rivers Win 95 CD $29.95, Trophy Fishing Bundle $44.95
 [^ref-26]: [InterAction Magazine, Vol. 10 No. 3 (Fall 1997) – Internet Archive](https://archive.org/details/032_interaction_volume_10_number_3_fall_1997) – John Sauer feature (availability "Holiday", $49.95, order #70060); catalog listing $49.95
-[^ref-27]: [Computer Games Strategy Plus, September 1997 – Internet Archive](https://archive.org/details/computer-games-strategy-plus-september-1997) – Sierra listings: "Front Page Sports: Trophy Rivers. PC fly fishing. Fish any of five blue-ribbon streams in North America", Windows 95 (the Internet Archive item metadata dates the scan 1997-11)
+[^ref-27]: [Computer Games Strategy Plus, September 1997 – Internet Archive](https://archive.org/details/computer-games-strategy-plus-september-1997) – Sierra listings: "Front Page Sports: Trophy Rivers. PC fly fishing. Fish any of five blue-ribbon streams in North America", Windows 95
 [^ref-28]: [Computer Gaming World, Issue 160 (November 1997) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_160) – Sierra Internet Gaming System entry: "Upcoming Games" list includes Trophy Rivers
 [^ref-29]: [Computer Gaming World, Issue 167 (June 1998) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_167) – Robert Coffey, "Wild World of Sports" (p. S22): Trophy Rivers 4 of 5 stars, quoted text, pros and cons, force-feedback patch note, $49.95
 [^ref-30]: [PC Gamer news, week of 3 November 1997 (item dated 5 November 1997) – Wayback Machine](https://web.archive.org/web/19980218070422/http://www.pcgamer.com/news/news-1997-11-03.html) – "Betas of Sierra's Front Page Sports: Trophy Rivers are being sent to the gaming press for preview. The original Trophy Bass and its sequel have sold over half a million units."
@@ -262,3 +264,4 @@ Trophy Rivers moved Dynamix's Trophy Bass formula from lakes to running water. D
 [^ref-32]: [GameSpot – Front Page Sports: Trophy Rivers game page (Wayback Machine, 2010)](https://web.archive.org/web/20100511003626/http://www.gamespot.com:80/pc/sports/frontpagesportstrophyrivers/index.html) – "Review Front Page Sports: Trophy Rivers Review Jan 26, 1998"; release date Nov 30, 1997
 [^ref-33]: [GameSpot – Front Page Sports: Trophy Rivers Review (Wayback Machine, 2011)](https://web.archive.org/web/20110223061433/http://www.gamespot.com:80/pc/sports/frontpagesportstrophyrivers/review.html) – "By Hugo Foster, GameSpot Posted Jan 26, 1998 1:03 pm PT"
 [^ref-34]: [MobyGames – Front Page Sports: Trophy Rivers reviews](https://www.mobygames.com/game/19573/front-page-sports-trophy-rivers/reviews/) – critic scores: GamesFirst! 80%, Computer Gaming World 80%, GameSpot 67%; average 76% (3 ratings)
+[^ref-35]: [GamesFirst! – Trophy Rivers review by Rick Fehrenbacher (archived)](https://web.archive.org/web/20010114000700/http://www.gamesfirst.com/Reviews/rick/Trophy/Trophy.htm) – "Overall, then, Trophy Rivers is an excellent game"; Internet WON play
