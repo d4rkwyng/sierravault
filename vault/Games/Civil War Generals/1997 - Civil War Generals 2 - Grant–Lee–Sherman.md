@@ -10,20 +10,20 @@ series: Civil War Generals
 engine: null
 protagonist: Army Commander (Union or Confederate)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-22'
 description: 'Turn-based hex wargame from Impressions Games and Sierra On-Line (1997), the sequel to Robert E. Lee: Civil War General, letting players fight the American Civil War from either side in both theaters.'
 tags: [1990s, civil-war-generals, impressions-games, sierra, strategy, wargame]
 composer: [Keith Zizza]
 ---
 # Civil War Generals 2: Grant, Lee, Sherman
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
 Civil War Generals 2: Grant, Lee, Sherman is a turn-based wargame of the American Civil War, developed by Impressions Games and published by Sierra On-Line for Windows in October 1997[^ref-62]. It is the sequel to Robert E. Lee: Civil War General (1996)[^ref-62], and it was designed by Douglas Gonya and produced by Stephen Grammont, building on Jeffrey Fiske's design for the first game[^ref-63]. Where its predecessor covered only Lee's Confederate war in the East[^ref-40], the sequel lets the player take either side in the Eastern or Western theater[^ref-13].
 
-Battles are fought on a hex map[^ref-62]. The game offers single battles, mini-campaigns and the whole war, plus a terrain editor and Internet, modem and network play[^ref-62]. GameSpot counted 17 campaigns and over 200 predesigned scenarios[^ref-14]. Its producer later said it "wound up selling a lot. A lot more than they thought it would"[^ref-56]. Critics were split: PC Gamer gave it 86%[^ref-66], while Computer Gaming World called its combat system "completely broken"[^ref-67]. One fan's later verdict was that "Civil War Generals 2 has been the best Civil War game I could fine [sic] as most focus on WWII or other wars"[^ref-4].
+Battles are fought on a hex map[^ref-66]. The game offers single battles, mini-campaigns and the whole war, plus a terrain editor and Internet, modem and network play[^ref-62]. GameSpot counted 17 campaigns and over 200 predesigned scenarios[^ref-14]. Its producer later said it "wound up selling a lot. A lot more than they thought it would"[^ref-56]. Critics were split: PC Gamer gave it 86%[^ref-66], while Computer Gaming World called its combat system "completely broken"[^ref-67]. One fan's later verdict was that "Civil War Generals 2 has been the best Civil War game I could fine [sic] as most focus on WWII or other wars"[^ref-4].
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-62]
@@ -68,7 +68,7 @@ Computer Gaming World described each attack as a sequence: attacker fire, defend
 
 The AI "ranges from decent to devious and can be quite challenging on the hardest level," according to GameSpot[^ref-13]. PC Gamer disagreed: its reviewer "had no trouble leading the South to victory on the hardest difficulty level"[^ref-66].
 
-A scenario editor lets players change existing battles or build a battlefield from scratch, placing troops, terrain and resupply points[^ref-14]. Sierra said it was the same editor the designers had used to build every battle in the game[^ref-70]. The game also includes a multimedia history of the war[^ref-67].
+A scenario editor lets players change existing battles or build a battlefield from scratch, placing troops, terrain and resupply points[^ref-14]. Sierra said it was the same editor the designers had used to build every battle in the game[^ref-70]. The game also includes what *Computer Gaming World* called "a nice CD history of the war"[^ref-67].
 
 ## Reception
 
@@ -83,13 +83,13 @@ A scenario editor lets players change existing battles or build a battlefield fr
 | PC Zone (March 1998) | 63/100 | Andrew Wright, per Wikipedia[^ref-65] |
 | PC Magazine (March 24, 1998) | 4/5 | Bertrand C. Emmett, per Wikipedia[^ref-65] |
 
-Keith Sullivan of PC Gamer praised a "historical scope that is simply breathtaking", the morale system and the historical module. He found the graphics "merely adequate", the AI "barely adequate", and the music repetitive. He concluded the game was "not the be all and end all of Civil War games for the hard-core wargamer" but "a good, competent offering" for casual players[^ref-66]. GameSpot called it "a solid, enjoyable, and challenging turn-based wargame" without true innovations. Its reviewer noted that "the initial release of CWG2 was plagued by bugs and crashes" but that the 1.0.1 patch fixed them[^ref-13]. He concluded: "If you're a wargame or Civil War enthusiast looking for an extensive list of scenarios to keep you occupied for a while, this is definitely the game for you"[^ref-34].
+Keith Sullivan of PC Gamer praised a "historical scope that is simply breathtaking", the morale system and the historical module. Sullivan found the graphics "merely adequate", the AI "barely adequate", and the music repetitive. Sullivan concluded the game was "not the be all and end all of Civil War games for the hard-core wargamer" but "a good, competent offering" for casual players[^ref-66]. GameSpot called it "a solid, enjoyable, and challenging turn-based wargame" without true innovations. Its reviewer noted that "the initial release of CWG2 was plagued by bugs and crashes" but that the 1.0.1 patch fixed them[^ref-13]. The review concluded: "If you're a wargame or Civil War enthusiast looking for an extensive list of scenarios to keep you occupied for a while, this is definitely the game for you"[^ref-34].
 
-Jim Cobb reviewed the game for the February 1998 issue of Computer Gaming World under the headline "A Pale Shadow" and the subhead "Despite Grant and Sherman, This Battle Is Much Less Than Expected"[^ref-83]. The magazine's website had posted the review on December 19, 1997, and the 2/5 rating is taken from that online copy[^ref-67]. Cobb liked the branching campaigns and the scenario editor. But he wrote that the combat model "makes it impossible to win the game using historically authentic tactics". He found the elements "wasted on a completely broken combat system and a dated game engine"[^ref-67]. The print review also faulted the campaigns' historical detail. Some orders of battle were of questionable accuracy, such as the Iron Brigade being present at First Bull Run when, as Cobb noted, "the Iron Brigade, as such, didn't exist until 1862". A caption on the Shiloh scenario complained that it leaves out Forts Henry and Donelson[^ref-83]. Jim Pedicord of Computer Games Strategy Plus was warmer. He praised the new units, zones of control, victory locations and improved AI, and judged that "though still a little on the weak side for a master tactician," the game "should appeal to most wargamers"[^ref-68].
+Jim Cobb reviewed the game for the February 1998 issue of Computer Gaming World under the headline "A Pale Shadow" and the subhead "Despite Grant and Sherman, This Battle Is Much Less Than Expected"[^ref-83]. The magazine's website had posted the review on December 19, 1997, and the 2/5 rating is taken from that online copy[^ref-67]. Cobb liked the branching campaigns and the scenario editor. But Cobb wrote that the combat model "makes it impossible to win the game using historically authentic tactics". Cobb found the elements "wasted on a completely broken combat system and a dated game engine"[^ref-67]. The print review also faulted the campaigns' historical detail. Some orders of battle were of questionable accuracy, such as the Iron Brigade being present at First Bull Run when, as Cobb noted, "the Iron Brigade, as such, didn't exist until 1862". A caption on the Shiloh scenario complained that it leaves out Forts Henry and Donelson[^ref-83]. Jim Pedicord of Computer Games Strategy Plus was warmer. Pedicord praised the new units, zones of control, victory locations and improved AI, and judged that "though still a little on the weak side for a master tactician," the game "should appeal to most wargamers"[^ref-68].
 
 ### Modern Assessment
 
-As of October 2025, MobyGames listed a critic average of 68% from 13 ratings and a player average of 3.5 out of 5 from 12 ratings[^ref-81]. A MyAbandonware commenter recalled online play: "Was very good at it; … very seldom lost." He also wrote: "The AI was terrible. When I wasn't playing online I would play against myself," and remembered building fictional battles with the editor for "quite an online community"[^ref-36]. A fan guide on HubPages documents getting the game running on Windows XP and later. It notes that Sierra's original 1.04 patch was 16-bit, and that a repackaged version exists for 64-bit Windows 7 and 8[^ref-3].
+As of October 2025, MobyGames listed a critic average of 68% from 13 ratings and a player average of 3.5 out of 5 from 12 ratings[^ref-81]. A MyAbandonware commenter recalled online play: "Was very good at it; … very seldom lost." The commenter also wrote: "The AI was terrible. When I wasn't playing online I would play against myself," and remembered building fictional battles with the editor for "quite an online community"[^ref-36]. A fan guide on HubPages documents getting the game running on Windows XP and later. It notes that Sierra's original 1.04 patch was 16-bit, and that a repackaged version exists for 64-bit Windows 7 and 8[^ref-3].
 
 ## Development
 

@@ -247,7 +247,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Civil War Generals
 
 - **1996** — [[1996 - Robert E. Lee - Civil War General|Robert E. Lee: Civil War General]] — Last Updated: 2026-12-03
-- **1997** — [[1997 - Civil War Generals 2 - Grant–Lee–Sherman|Civil War Generals 2: Grant, Lee, Sherman]] — Last Updated: 2026-11-12
+- **1997** — [[1997 - Civil War Generals 2 - Grant–Lee–Sherman|Civil War Generals 2: Grant, Lee, Sherman]] — Last Updated: 2026-12-22
 
 ## Coktel
 
