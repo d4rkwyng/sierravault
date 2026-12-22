@@ -10,7 +10,7 @@ series: City Building Series
 engine: 'Zeus: Master of Olympus engine (requires base game)'
 protagonist: Player as ruler of Atlantis
 sierra_lineage: Sierra Published
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 composer: [Henry Beckett]
 description: 'Poseidon: Master of Atlantis is the official expansion pack for Zeus:
   Master of Olympus, developed by Impressions Games and published by Sierra. It adds the Atlantis civilization, with new gods, heroes and
@@ -19,7 +19,7 @@ tags: [2000s, city-building-series, sierra]
 ---
 # Poseidon: Master of Atlantis
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -92,11 +92,16 @@ The game also includes an Adventure Editor that lets players design their own my
 | Metacritic | 84/100[^ref-33] |
 | GameSpot | 8.5/10[^ref-24] |
 | IGN | 8.5/10[^ref-27] |
-| GameSpy | 85% (per Wikipedia)[^ref-9] |
+| Gamers' Temple | 88%[^ref-36] |
+| GameSpy | 85%[^ref-36] |
 | GameVortex | 85%[^ref-11] |
-| Game Informer | 8/10 (per Wikipedia)[^ref-9] |
-| 4Players | 80% (per Wikipedia)[^ref-9][^ref-35] |
-| Computer Games Magazine | 4/5[^ref-9] |
+| GameStar (Germany) | 84%[^ref-36] |
+| PC Games (Germany) | 81%[^ref-36] |
+| Game Informer | 8/10[^ref-37] |
+| 4Players | 80%[^ref-36][^ref-35] |
+| Gamezilla | 79%[^ref-36] |
+| PC Action (Germany) | 79%[^ref-36] |
+| Computer Games Magazine | 4/5[^ref-25] |
 | Computer Gaming World | 3/5[^ref-32] |
 
 GameSpot's Ron Dulin (July 3, 2001) found that the expansion "doesn't include many new features, but it does include some significant ones," adding that "the fantastical setting has allowed the designers to take more creative license with the mission design"[^ref-24]. He welcomed the near-removal of combat, which "helps alleviate the problem of Zeus' subpar combat interface," but found building the Hippodrome "a chore"[^ref-24].
@@ -105,11 +110,13 @@ IGN's Steve Butts (July 3, 2001) wrote that "with 45 missions spread out across 
 
 GameSpy's William Harms (July 2001) put Poseidon among expansions that "simply offer more of the same," saying it "offers the same great gameplay that Zeus provided"[^ref-26]. GameVortex's Phil Bordelon wrote that "Poseidon keeps up the solid gameplay of the original release of Zeus as well"[^ref-11]. Computer Gaming World's Tom Price (November 2001, p. 108) gave it three stars out of five; he thought the new goodies "seem like nothing more than a bunch of new icons that don't have any impact on the gameplay," and called the adventure editor "the one thing serious ZEUS fans will have to fall back on"[^ref-32].
 
+*Game Informer* (September 2001, p. 91) gave it 8, with a Second Opinion of 7. Kristian called it "basically the same thing" as Zeus but said "there's no denying this game is fun to play," and concluded: "Definitely get this game if you're done with Zeus and looking to expand on the knowledge you've garnered thus far." Jay's Second Opinion was cooler: "Considering that you can play a single episode for eight hours only to find out that you must start over, the fact that Poseidon doesn't truly add much to the Zeus formula seems more of a blessing than anything else"[^ref-37]. Gamezilla (79%) wrote that "Poseidon is much more about prettying the game up than it is about changing gameplay or adding new features," and the German *PC Action* (79%) complained: "Ärgerlich aber, dass Sierra satte 50 Märker verlangt und noch immer kein Mehrspielermodus vorhanden ist" (Annoyingly, Sierra asks a hefty 50 marks and there is still no multiplayer mode)[^ref-36].
+
 The base game had been reviewed separately; see [[2000 - Zeus - Master of Olympus]] for its reception.
 
 ### Modern Assessment
 
-The Zeus + Poseidon bundle holds a 4.7/5 user rating from 323 reviews on GOG.com[^ref-7] and an "Overwhelmingly Positive" rating (96% of 1,942 user reviews) on Steam[^ref-28], as of November 2026.
+The Zeus + Poseidon bundle holds a 4.7/5 user rating from 329 reviews on GOG.com[^ref-7] and an "Overwhelmingly Positive" rating (96% of 1,955 user reviews) on Steam[^ref-28], as of December 2026.
 
 **Aggregate Scores:**
 - **Metacritic:** 84/100[^ref-33]
@@ -203,7 +210,7 @@ Combat remained the weakest area. GameSpy observed that "combat has always been 
 ### Easter Eggs and Trivia
 
 - Although Zeus was translated and released in Sweden, the Poseidon expansion never received a Swedish release[^ref-31]
-- The game's orichalc resource takes its name from the metal in Plato's *Critias*, which describes orichalcum as "more precious in those days than anything except gold"[^ref-29]
+- The game's orichalc resource shares its name with the orichalcum of Plato's *Critias*, which describes orichalcum as "more precious in those days than anything except gold"[^ref-29]
 - The game explains the reduced role of the military through a decree of the gods that forbids the Atlanteans from waging war[^ref-26]
 - The new pyramids combine Egyptian, Mayan and Greek design elements[^ref-25]
 
@@ -254,7 +261,6 @@ Critics treated Poseidon as an evolutionary expansion rather than a reinvention.
 
 - [[2000 - Zeus - Master of Olympus|← Previous: Zeus - Master of Olympus]]
 - **Series:** [[City Builders Series]]
-
 - **Compilation:** Acropolis
 
 ## References
@@ -284,3 +290,5 @@ Critics treated Poseidon as an evolutionary expansion rather than a reinvention.
 [^ref-33]: [Metacritic – Poseidon (Wayback Machine, December 16, 2023)](https://web.archive.org/web/20231216235657/https://www.metacritic.com/game/poseidon/) – Metascore 84, Generally Favorable, 8 critic reviews
 [^ref-34]: [MobyGames – Credits](https://www.mobygames.com/game/4293/poseidon-zeus-official-expansion/credits/) – programming, technology, art director and lead artist credits
 [^ref-35]: [4Players – Poseidon review (David, October 4, 2001; Wayback Machine, February 17, 2008)](https://web.archive.org/web/20080217012206/http://www.4players.de/4players.php/dispbericht/PC-CDROM/Test/1401/731/2/Poseidon.html) – German review listing 45 new missions and a dated graphics engine
+[^ref-36]: [MobyGames – Poseidon critic reviews (Wayback Machine, July 20, 2023)](https://web.archive.org/web/20230720184124/https://www.mobygames.com/game/4293/poseidon-zeus-official-expansion/reviews/) – Gamers' Temple 88, GameSpy 85, GameStar 84, PC Games 81, 4Players 80, Gamezilla 79, PC Action 79, CGW 60%
+[^ref-37]: [Game Informer #101 (September 2001), "Poseidon: Medusa Is Ugly", p. 91 (Internet Archive)](https://archive.org/details/game-informer-issue-101-september-2001) – Kristian 8, Second Opinion (Jay) 7; publisher Sierra Studios, developer Impressions Games, release June 24
