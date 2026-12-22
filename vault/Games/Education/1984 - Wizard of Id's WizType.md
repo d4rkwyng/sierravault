@@ -10,7 +10,7 @@ series: Wizard of Id
 engine: Unknown
 protagonist: The Wizard
 sierra_lineage: Core Sierra
-last_updated: '2026-11-18'
+last_updated: '2026-12-22'
 description: Wizard of Id's WizType is an educational typing game released in 1984
  by Sierra On-Line, designed to give keyboard novices lessons on improving their
  typing accuracy and speed.
@@ -18,7 +18,7 @@ tags: [1980s, educational, sierra, wizard-of-id]
 ---
 # Wizard of Id's WizType
 
-<small style="color: gray">Last updated: November 18, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -86,10 +86,10 @@ Antic's December 1984 Atari buyers guide said that "More than typing practice, W
 
 ### Modern Assessment
 
-A 2017 retrospective on megalextoria said that "in 1984 The Wizard of Id's WizType by Sierra was one of the better such products out there," and singled out the Paragraphs feature as "what really gave WizType longevity."[^ref-5] In a 2011 MobyGames user review, Katakis wrote: "WizType is the perfect title for children to learn to type efficiently, and any person who enjoyed reading The Wizard of Id as a kid will definitely enjoy this one."[^ref-2]
+A 2017 retrospective on megalextoria said that "in 1984 The Wizard of Id's WizType by Sierra was one of the better such products out there," and singled out the Paragraphs feature as "what really gave WizType longevity."[^ref-5] In a 2011 MobyGames user review, Katakis wrote: "WizType is the perfect title for children to learn to type efficiently, and any person who enjoyed reading The Wizard of Id as a kid will definitely enjoy this one." He titled the review "Frustratingly good typing game" and also wrote: "In conclusion, this was frustrating but I like a bit of a challenge every now and then."[^ref-2]
 
 **Aggregate Scores:**
-- **MobyGames:** 3.5 out of 5 (user rating)[^ref-2]
+- **MobyGames:** 3.4 out of 5 (15 user ratings, as of December 2026)[^ref-2]
 - **MyAbandonware:** 3.67 out of 5 (3 votes)[^ref-4]
 - **Glitchwave:** 1.33 out of 5 (2 ratings)[^ref-16]
 
@@ -97,7 +97,7 @@ A 2017 retrospective on megalextoria said that "in 1984 The Wizard of Id's WizTy
 
 ### Origins
 
-In 1984, Sierra On-Line put out two games based on the Wizard of Id comic strip, WizType and WizMath.[^ref-6][^ref-19] The strip had been running since November 9, 1964.[^ref-19] In its February 1984 "Video Game Gazette," Computer Games reported an agreement between Sierra On-Line and Sydney Development Corp. to turn Johnny Hart's comic strips into computer games. The first batch of "an announced 80 (!) games" included Wiztype, and the educational titles were to be available for "all major home computers" and ColecoVision.[^ref-29] The same item said "Wiztype will be the first independent product for Coleco's Adam computer."[^ref-29] Apple II Bits ties the choice of format to the education market: "With the Apple II being popular in education, it made sense to shoehorn this license into a pair of edutainment titles."[^ref-6]
+In 1984, Sierra On-Line put out two games based on the Wizard of Id comic strip, WizType and WizMath.[^ref-6][^ref-19] The strip had been running since November 9, 1964.[^ref-19] In its February 1984 "Video Game Gazette," Computer Games reported an agreement between Sierra On-Line and Sydney Development Corp. to turn Johnny Hart's comic strips into computer games. The first batch of "an announced 80 (!) games" was Quest for Tires, Wiztype, Wizworld, Wizlab, Wizmath, Wizspell, Dot to Dot Zot and Bung Juggler, and the educational titles were to be available for "all major home computers" and ColecoVision.[^ref-29] The same item said "Wiztype will be the first independent product for Coleco's Adam computer."[^ref-29] Apple II Bits ties the choice of format to the education market: "With the Apple II being popular in education, it made sense to shoehorn this license into a pair of edutainment titles."[^ref-6]
 
 ### Production
 
@@ -150,7 +150,7 @@ WizType is one of Sierra's early edutainment titles, released in the same year a
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam (as of November 2026)
+- Not sold on GOG or Steam (as of December 2026)
 
 **Download / Preservation**
 - [Internet Archive – DOS Version](https://archive.org/details/msdos_Wizard_of_Ids_WizType_1984)[^ref-1]
