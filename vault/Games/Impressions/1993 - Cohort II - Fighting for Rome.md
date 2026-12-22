@@ -10,7 +10,7 @@ series: Cohort
 engine: Unknown
 protagonist: Roman/Barbarian Commander
 sierra_lineage: Sierra Published
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: 'Cohort II: Fighting for Rome is a 1993 real-time tactics game by Impressions
   Games for DOS, Amiga and Atari ST, a VGA upgrade of Cohort that can resolve the battles
   of Impressions'' Caesar.'
@@ -18,7 +18,7 @@ tags: [1990s, cohort, sierra, strategy]
 ---
 # Cohort II: Fighting for Rome
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -247,7 +247,7 @@ Cohort II was a modest sequel whose reception was largely negative. While the ga
 [^ref-27]: [Amiga Magazine Rack – Amiga Power #26 review](https://amr.abime.net/review_1291) – 52%, Mark Winstanley, June 1993, p. 67
 [^ref-28]: [Amiga Magazine Rack – Amiga Force #7 review](https://amr.abime.net/review_6378) – 39%, Ian Osborne, July 1993, p. 37
 [^ref-29]: [Amiga Magazine Rack – CU Amiga review](https://amr.abime.net/review_4084) – 35%, Mark Patterson, June 1993, p. 63
-[^ref-30]: [CU Amiga #40 (June 1993), full-text scan – Internet Archive](https://archive.org/details/cuamiga-magazine-040) – Cohort II review, p. 63 per AMR and Lemon Amiga (the issue's printed contents list 66): "There are 16 preset scenarios", "chucked together on a wet weekend", signed Mark Patterson
+[^ref-30]: [CU Amiga #40 (June 1993), full-text scan – Internet Archive](https://archive.org/details/cuamiga-magazine-040/page/n62/mode/1up) – Cohort II review, p. 63, 35%: "There are 16 preset scenarios", "chucked together on a wet weekend", signed Mark Patterson
 [^ref-31]: [Atarimania – Cohort II - Fighting for Rome (Atari ST)](https://www.atarimania.com/games/atari-st-games-cohort-ii-fighting-for-rome-8952) – Atari ST developer, coders, graphics, music, hardware, disks, languages; ST Format 68% and ST Action 75% (both June 1993)
 [^ref-32]: [Computer Gaming World #108 (July 1993) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_108) – p. 106: "Cohort 2 has just come out"
 [^ref-33]: [Computer Gaming World #109 (August 1993) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_109) – Caesar advertisement: "Cohort II will be available separately"
