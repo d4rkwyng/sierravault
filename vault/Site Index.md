@@ -235,7 +235,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1998** — [[CXL - Front Page Sports - Football Pro '99|Front Page Sports Football Pro 99]] — Last Updated: 2026-12-22
 - **1998** — [[CXL - King's Quest IX|King's Quest IX (Cancelled)]] — Last Updated: 2026-12-03
 - **1999** — [[CXL - Babylon 5 - Into the Fire|Babylon 5: Into the Fire]] — Last Updated: 2026-12-20
-- **2006** — [[CXL - Leisure Suit Larry - Island Tale|Leisure Suit Larry: Island Tale]] — Last Updated: 2026-12-10
+- **2006** — [[CXL - Leisure Suit Larry - Island Tale|Leisure Suit Larry: Island Tale]] — Last Updated: 2026-12-22
 - **2013** — [[CXL - Precinct (2013)|Precinct]] — Last Updated: 2026-12-22
 - **2013** — [[CXL - Red Baron (2013 Remake)|Red Baron 2013 Remake]] — Last Updated: 2026-12-21
 - **Cancelled** — [[CXL - Leisure Suit Larry 8|Leisure Suit Larry 8: Lust in Space]] — Last Updated: 2026-12-09

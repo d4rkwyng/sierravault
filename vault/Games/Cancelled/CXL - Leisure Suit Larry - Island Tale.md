@@ -10,19 +10,19 @@ series: Leisure Suit Larry
 engine: Unknown
 protagonist: Larry Lovage
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
-description: '**Leisure Suit Larry: Island Tale** was High Voltage Software''s sequel to Leisure Suit Larry: Magna Cum Laude for PlayStation 2, Xbox and PC, cancelled at about 70% complete around January 2006.'
+last_updated: '2026-12-22'
+description: '**Leisure Suit Larry: Island Tale** was High Voltage Software''s sequel to Leisure Suit Larry: Magna Cum Laude for PlayStation 2, Xbox and PC, cancelled late in development, probably around January 2006.'
 tags: [adventure, high-voltage-software, leisure-suit-larry, sierra, vivendi, cancelled]
 ---
 # Leisure Suit Larry: Island Tale
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
-**Leisure Suit Larry: Island Tale** was a sequel to [[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry: Magna Cum Laude]] that High Voltage Software was developing for Sierra and VU Games on PlayStation 2, Xbox and PC.[^ref-2] Its user interface lead, Chad Mirshak, writes that it was "cancelled at about 70% complete" and that "this adventure game (like its predecessor) would have certainly pushed the boundaries of both story, design and taste."[^ref-2]
+**Leisure Suit Larry: Island Tale** was a sequel to [[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry: Magna Cum Laude]] that High Voltage Software was developing for Sierra and VU Games on PlayStation 2, Xbox and PC.[^ref-2] Its user interface lead, Chad Mirshak, writes that it was "cancelled at about 70% complete" (an earlier, 2016 version of his portfolio says "about 90% complete")[^ref-3] and that "this adventure game (like its predecessor) would have certainly pushed the boundaries of both story, design and taste."[^ref-2]
 
-In January 2006 a former High Voltage staffer told GameSpot that the studio's layoffs "were tied to the cancellation of a Leisure Suit Larry sequel for consoles and a Larry spin-off for the PSP." The sequel "had no title at the time of its cancellation" and was to follow Magna Cum Laude's Larry Lovage "as he went on spring break"; it had been in development "for roughly a year and a half."[^ref-1] A High Voltage representative confirmed that two games had been cancelled and that both belonged to the same series; VU Games did not respond to GameSpot.[^ref-1]
+In January 2006 a former High Voltage staffer told GameSpot that the studio's layoffs "were tied to the cancellation of a Leisure Suit Larry sequel for consoles and a Larry spin-off for the PSP." The sequel "had no title at the time of its cancellation" and was to follow Magna Cum Laude's Larry Lovage "as he went on spring break"; it had been in development "for roughly a year and a half."[^ref-1] A High Voltage representative confirmed that two games had been cancelled and that both belonged to the same series; VU Games did not respond to GameSpot.[^ref-1] No source explicitly ties GameSpot's untitled sequel to Mirshak's *Island Tale*; the identification rests on the matching studio, platforms, publisher and timing.
 
 The title *Island Tale* comes from Mirshak's portfolio, which also lists the game's key credits.[^ref-2][^ref-3] Wikipedia and fan wikis give the name *Leisure Suit Larry: Cocoa Butter*, but without a source.[^ref-8][^ref-9]
 
@@ -97,7 +97,7 @@ GameSpot's source described a second cancelled game: "a Larry side story, a trys
 ### Technical Specifications
 
 - **Planned platforms:** PlayStation 2, Xbox, PC[^ref-2]
-- **Completion at cancellation:** about 70% (game), about 80% (user interface)[^ref-2]
+- **Completion at cancellation:** about 70% (game) and about 80% (user interface), per Mirshak's later portfolio;[^ref-2] his 2016 version says about 90%[^ref-3]
 - **Time in development:** about a year and a half, according to GameSpot's source[^ref-1]
 
 ### Version History
@@ -113,7 +113,7 @@ GameSpot's source described a second cancelled game: "a Larry side story, a trys
 
 ### Sales and Commercial Impact
 
-The game was never sold.[^ref-1] The January 2006 layoffs that GameSpot's source tied to the cancellation cost 36 jobs.[^ref-1][^ref-4]
+The game was never released. The January 2006 layoffs that GameSpot's source tied to the cancellation cost 36 jobs.[^ref-1][^ref-4]
 
 ### What Came Next
 
@@ -121,7 +121,7 @@ The next Larry game was *Leisure Suit Larry: Box Office Bust*. Sierra Entertainm
 
 ### Critical Perspective
 
-Island Tale was cancelled late in development: Mirshak describes a near-finished interface and a game about 70% complete.[^ref-2] Its name was not public at the time, and GameSpot's source said the sequel "had no title at the time of its cancellation."[^ref-1] Another Larry sequel, Al Lowe's [[CXL - Leisure Suit Larry 8|Leisure Suit Larry 8: Lust in Space]], had been cancelled by Sierra "at the end of 1998".[^ref-18]
+Island Tale was cancelled late in development: Mirshak describes a near-finished interface and a game about 70% complete (90% in his 2016 version).[^ref-2][^ref-3] Its name was not public at the time, and GameSpot's source said the sequel "had no title at the time of its cancellation."[^ref-1] Another Larry sequel, Al Lowe's [[CXL - Leisure Suit Larry 8|Leisure Suit Larry 8: Lust in Space]], had been cancelled by Sierra "at the end of 1998".[^ref-18]
 
 ## Downloads
 
@@ -148,7 +148,7 @@ Only Mirshak's interface screenshots and a menu animation demo have been publish
 [^ref-9]: [Wikipedia – Leisure Suit Larry](https://en.wikipedia.org/wiki/Leisure_Suit_Larry) – Larry Lovage as Larry's "college-aged nephew"; Magna Cum Laude the first in full 3D and on consoles; uncited "Cocoa Butter" paragraph (PC, PS2, Xbox, PSP)
 [^ref-10]: [MobyGames – Leisure Suit Larry: Magna Cum Laude credits](https://www.mobygames.com/game/15118/leisure-suit-larry-magna-cum-laude/credits/) – producer Joshua VanVeld, lead artist David Leung, Dave Perea (additional programming), Benjamin Savage (art); Chad Mirshak and Bob Rissetto in special thanks
 [^ref-11]: [GameSpot – "New Leisure Suit Larry plot laid out" (Tor Thorsen, October 28, 2003)](https://www.gamespot.com/articles/new-leisure-suit-larry-plot-laid-out/1100-6077464/) – VU Games to publish Magna Cum Laude, developed by High Voltage Software, starring nephew Larry Lovage; also on Xbox and PlayStation 2
-[^ref-12]: [GameSpot – "Leisure Suit Larry gropes gold"](https://www.gamespot.com/articles/leisure-suit-larry-gropes-gold/1100-6107671/) – Magna Cum Laude gone gold, "on track for its October 5 release"
+[^ref-12]: [GameSpot – "Leisure Suit Larry gropes gold" (Tim Surette, September 16, 2004)](https://www.gamespot.com/articles/leisure-suit-larry-gropes-gold/1100-6107671/) – Magna Cum Laude gone gold, "on track for its October 5 release"
 [^ref-13]: [Wikipedia – Leisure Suit Larry: Magna Cum Laude](https://en.wikipedia.org/wiki/Leisure_Suit_Larry:_Magna_Cum_Laude) – developed by High Voltage Software, published by Vivendi Universal Games and Sierra Entertainment; first game without Al Lowe; released October 5, 2004 in North America
 [^ref-14]: [Al Lowe – Magna Cum Laude (History of Larry)](http://allowe.com/games/larry/history-of-larry/magna-cum-laude.html) – "I had absolutely no part in the making of Magna Cum Laude."
 [^ref-15]: [Wikipedia – Leisure Suit Larry: Box Office Bust](https://en.wikipedia.org/wiki/Leisure_Suit_Larry:_Box_Office_Bust) – developed by Team17; announced January 17, 2008; left in limbo after the Vivendi–Activision merger; published by Codemasters (Funsta); released March 2009
