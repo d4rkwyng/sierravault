@@ -10,14 +10,14 @@ series: Homeworld
 engine: Modified Homeworld engine
 protagonist: Kiith Somtaaw Fleet Commander
 sierra_lineage: Core Sierra
-last_updated: "2026-12-08"
+last_updated: "2026-12-22"
 description: 'Homeworld: Cataclysm is a standalone real-time strategy sequel to the
   acclaimed Homeworld, developed by Barking Dog Studios and published by Sierra...'
 tags: [2000s, homeworld, sierra, strategy]
 ---
 # Homeworld: Cataclysm
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -168,7 +168,7 @@ The game's canonical status within the Homeworld universe remains ambiguous. Dan
 [^ref-9]: [GameFAQs Strategy Guide](https://gamefaqs.gamespot.com/pc/303756-homeworld-cataclysm/faqs/46638) – Kuun-Lan vessel description
 [^ref-10]: [Homeworld Fandom - Series Overview](https://homeworld.fandom.com/wiki/Homeworld_(series)) – Plot summary and Beast description
 [^ref-11]: [IGN Review](https://www.ign.com/articles/2000/09/13/homeworld-cataclysm) – Beast mechanics and gameplay description
-[^ref-12]: [Game Over Review](https://www.game-over.net/reviews/pc/Homeworld:_Cataclysm.html) ([archived](https://web.archive.org/web/20251107062703/https://www.game-over.net/reviews/pc/Homeworld:_Cataclysm.html)) – Story coherence and narrative assessment
+[^ref-12]: [Game Over Review (archived)](https://web.archive.org/web/20251107062703/https://www.game-over.net/reviews/pc/Homeworld:_Cataclysm.html) – Story coherence and narrative assessment
 [^ref-13]: [Game Industry Review](https://www.gameindustry.com/reviews/game-review/homeworld-cataclysm-is-a-stunning-sequel/) – Tutorial system description
 [^ref-15]: [GameFAQs Strategy Analysis](https://gamefaqs.gamespot.com/pc/303756-homeworld-cataclysm/faqs/75064) – Strategic options comparison
 [^ref-18]: [Metacritic Aggregation](https://www.metacritic.com/game/homeworld-cataclysm/) – Adrenaline Vault perfect score; summary: 18 ships, 25 technologies, 17 single-player missions

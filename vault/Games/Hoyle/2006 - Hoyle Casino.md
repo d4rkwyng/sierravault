@@ -10,7 +10,7 @@ series: Hoyle Casino
 engine: Unknown
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-22'
 description: Hoyle Casino 2006 is a casino simulation for Windows PC, released in
   the US on September 27, 2005 by Encore Software, with more than 500 variants of
   16 casino games.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 2006
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -278,7 +278,7 @@ Hoyle Casino 2006 is one of the Hoyle titles released under Encore Software afte
 [^ref-23]: [GameSpot – Hoyle Casino 2006 User Reviews (archived 2012-05-31)](https://web.archive.org/web/20120531001757/http://www.gamespot.com:80/hoyle-casino-2006/user-reviews/) – single player review by BAMFactor, Jul 16 2006, 9.0
 [^ref-24]: [Giant Bomb – Hoyle Casino 2006](https://www.giantbomb.com/wiki/Games/Hoyle_Casino_2006) – release September 27 2005, PC, developer Sierra, publisher Encore Software, Hoyle franchise
 [^ref-25]: [socaltech – Vivendi Sells Hoyle Brand (Dec 23 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – Vivendi Universal Games divested Hoyle products to Navarre's Encore subsidiary
-[^ref-26]: [Game Over Online – Hoyle Casino 2006 review](https://www.game-over.net/reviews/pc/Hoyle_Casino_2006.html) – Lawrence Wong, October 10, 2005, 65%; persona, tutorials, no online play, listed specs ([archived copy](http://web.archive.org/web/20251106234706/https://www.game-over.net/reviews/pc/Hoyle_Casino_2006.html))
+[^ref-26]: [Game Over Online – Hoyle Casino 2006 review (archived)](http://web.archive.org/web/20251106234706/https://www.game-over.net/reviews/pc/Hoyle_Casino_2006.html) – Lawrence Wong, October 10, 2005, 65%; persona, tutorials, no online play, listed specs
 [^ref-27]: [Amazon.com – Hoyle Casino (2006) PC](https://www.amazon.com/Hoyle-Casino-PC/dp/B000AA87E6) – Date First Available August 1, 2005; item model number 20586; manufacturer Encore Software
 [^ref-28]: [GameZone – Hoyle Casino 2006 – PC – Review (archived 2012-06-29)](http://web.archive.org/web/20120629120529/http://www.gamezone.com:80/reviews/hoyle_casino_2006_pc_review) – review dated August 22, 2005; 7.5 "Good" overall, sub-scores, "a total of 18, versus the 16 offered previously", Facemaker/chat-back features, $30 price
 [^ref-29]: [GOG Dreamlist – Hoyle Casino 2006](https://www.gog.com/dreamlist/game/hoyle-casino-2006) – Dreamlist entry for the game ("Want to see Hoyle Casino 2006 on GOG?")

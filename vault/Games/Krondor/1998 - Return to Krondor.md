@@ -10,7 +10,7 @@ series: Krondor
 engine: True3D
 protagonist: Squire James
 sierra_lineage: Core Sierra
-last_updated: "2026-12-10"
+last_updated: "2026-12-22"
 composer: [Chuck Mitchell]
 description: Return to Krondor is a 1998 fantasy role-playing game by PyroTechnix and
   7th Level, published by Sierra Studios as the sequel to Betrayal at Krondor.
@@ -18,7 +18,7 @@ tags: [1990s, krondor, rpg, sierra]
 ---
 # Return to Krondor
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -330,7 +330,7 @@ No download is listed: the game is sold on GOG.com and Steam.
 [^ref-46]: [Speedrun.com Guide](https://www.speedrun.com/return_to_krondor/guides/g6i9r) – speedrunning strategies; the game's speedrun.com page shows (as of November 2026) one Any% leaderboard, 13 runs, 2 players, 2 followers
 [^ref-47]: [Ataniel.org Fan Site](http://www.ataniel.org/rkrondor3.htm) – fan resources
 [^ref-48]: [Narkive Forum – Soundtrack Discussion](https://comp.sys.ibm.pc.games.rpg.narkive.com/jfRmTQ8C/crosspost-return-to-krondor-soundtrack) – fan testimonials, Raymond Feist response
-[^ref-50]: [Game-Over.net Review](https://www.game-over.net/review/december/rtk/) ([archived](https://web.archive.org/web/20031101083049/http://www.game-over.net/review/december/rtk/)) – series intentions
+[^ref-50]: [Game-Over.net Review (archived)](https://web.archive.org/web/20031101083049/http://www.game-over.net/review/december/rtk/) – series intentions
 [^ref-51]: [MobyGames – Return to Krondor Windows credits](https://www.mobygames.com/game/458/return-to-krondor/credits/windows/) – full credits with role labels, voice talent
 [^ref-52]: [GameSpot – New Releases, November 24, 1998 (Archived)](https://web.archive.org/web/20000606102406/http://headline.gamespot.com/news/98_11/24_pc_new/index.html) – North American release date
 [^ref-53]: [Computer Gaming World #117 (April 1994), letter "New Riftwar In Krondor?" (archive.org scan)](https://archive.org/details/Computer_Gaming_World_Issue_117) – p. 142: Dynamix "elected to terminate both the project and the project's guiding force on the computer side, John Cutter"

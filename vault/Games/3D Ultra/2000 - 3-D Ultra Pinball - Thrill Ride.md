@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: "2026-12-03"
+last_updated: "2026-12-22"
 description: '3-D Ultra Pinball: Thrillride is a Hersheypark-themed pinball game developed
   by Dynamix and published by Sierra On-Line in 2000 for Windows and Macintosh, with a Game Boy Color version by Left Field Productions.'
 tags: [2000s, 3-d-ultra-pinball, sierra]
@@ -18,7 +18,7 @@ last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3-D Ultra Pinball: Thrillride
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -281,7 +281,7 @@ The Game Boy Color port demonstrated the challenges of translating pinball physi
 [^ref-3]: [IGN – 3D Ultra Pinball: Thrill Ride (PC Review)](https://www.ign.com/articles/2000/09/02/3d-ultra-pinball-thrill-ride) – review score 7.9, gameplay analysis, simulation quality
 [^ref-4]: [Amazon UK – 3D Ultra Pinball Thrillride](https://www.amazon.co.uk/Empire-Xplosiv-Ultra-3D-Pinball/dp/B00008V5Q1) – UK release date, publisher, features, customer reviews
 [^ref-5]: [Software Informer – 3D Ultra Pinball Thrillride](https://3d-ultra-pinball-thrillride.software.informer.com/) – version history, file size, user ratings, gameplay features
-[^ref-6]: [Game Over Online – 3D Ultra Pinball: Thrill Ride](https://www.game-over.net/reviews/pc/3D_Ultra_Pinball:_Thrill_Ride.html) ([archived](https://web.archive.org/web/20251102085652/https://www.game-over.net/reviews/pc/3D_Ultra_Pinball:_Thrill_Ride.html)) – review score 68%, system requirements, difficulty criticism
+[^ref-6]: [Game Over Online – 3D Ultra Pinball: Thrill Ride (archived)](https://web.archive.org/web/20251102085652/https://www.game-over.net/reviews/pc/3D_Ultra_Pinball:_Thrill_Ride.html) – review score 68%, system requirements, difficulty criticism
 [^ref-7]: [IGN – 3D Ultra Pinball: Thrill Ride (GBC Review)](https://www.ign.com/articles/2001/02/03/3d-ultra-pinball-thrill-ride-2) – GBC review score 5/10, engine details, technical issues
 [^ref-8]: [Bunny Gamer – First Impressions](https://bunnygamer.com/3d-ultra-pinball-thrillride-game-first-impressions/) – gameplay mechanics, controls, modern compatibility
 [^ref-9]: [Retrospekt – Game Boy Color Version](https://retrospekt.com/products/3-d-ultra-pinball-thrillride-game-boy-color-game) – product specifications, table count, features

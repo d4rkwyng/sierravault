@@ -12,7 +12,7 @@ series: PGA Championship Golf
 engine: Unknown
 protagonist: Golfer (player-created)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-22'
 description: >-
   PGA Championship Golf 2000 is a golf simulation developed by Headgate Studios
   for Sierra Sports, featuring the TrueSwing 3 mouse-based swing system and
@@ -26,7 +26,7 @@ tags:
 ---
 # PGA Championship Golf 2000
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -154,7 +154,7 @@ PGA Championship Golf 2000 is not currently available on modern digital storefro
 ## References
 
 [^ref-1]: [Hartford Courant – Sierra's TrueSwing Right on Target](https://www.courant.com/news/connecticut/hc-xpm-2000-07-09-0007172268-story.html) – Comprehensive review covering gameplay modes, course variety, franchise evolution
-[^ref-2]: [Game Over – PGA Championship Golf 2000 Review](https://www.game-over.net/review/june2000/pga2000/) ([archived](https://web.archive.org/web/20031013074429/http://www.game-over.net/review/june2000/pga2000/)) – 88% score by Cody Nicholson, technical specs, bugs noted
+[^ref-2]: [Game Over – PGA Championship Golf 2000 Review (archived)](https://web.archive.org/web/20031013074429/http://www.game-over.net/review/june2000/pga2000/) – 88% score by Cody Nicholson, technical specs, bugs noted
 [^ref-3]: [Wikipedia – PGA Championship Golf 2000](https://en.wikipedia.org/wiki/PGA_Championship_Golf_2000) – Release dates (NA June 6, 2000; UK August 25, 2000), GameRankings 88%, Silvernail's Canaveral Dunes course, Titanium Edition December 2000
 [^ref-4]: [GameSpot – PGA Championship Golf 2000 Review](https://www.gamespot.com/reviews/pga-championship-golf-2000/1900-2583150/) – 8.9/10 by Stephen Poole, June 6, 2000; TrueSwing, season mode, commentary, $29.99 pricing
 [^ref-5]: [GameVortex – PGA Championship Golf 2000](https://www.gamevortex.com/gamevortex/soft_rev.php/1735) – 95%; three-click and TrueSwing 3 options, system requirements, no real PGA Tour players
