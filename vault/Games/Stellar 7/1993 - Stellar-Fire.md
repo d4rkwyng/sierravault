@@ -10,13 +10,13 @@ series: Stellar 7
 engine: Unknown/unnamed
 protagonist: Raven Pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Stellar-Fire is a first-person hovercraft combat game in the Stellar 7 series, released by Dynamix for the Sega CD in late 1993. MobyGames credits Infinite Laser Dog as developer.
 tags: [1990s, dynamix, sierra, simulation, stellar-7]
 ---
 # Stellar-Fire
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -85,6 +85,10 @@ The manual lists three difficulty levels: easy, normal, and difficult. On easy, 
 **Video Games** (Germany, January 1994) is listed by MobyGames with a MobyRank of 63%. Its excerpt called the game "flotte Minimalgrafik mit viel Action und bärenstarker Rockmusik" (brisk minimal graphics with plenty of action and powerful rock music) with enemies that demand tactics, and said the action holds its interest for a long time. It added that, as on the 3DO, the intro promises far more than the game's graphics deliver, and concluded that action fans would be satisfied[^ref-27].
 
 **Game Players** (#40, May 1994, p. 124, "Now Playing" capsule of its earlier review) gave it 82%, citing "lots of variety from planet to planet, a sneaky bunch of bosses and hot music." It added that "the game is hard and even the easy mode has enough enemies to keep you busy."[^ref-20]
+
+**VideoGames** (US, #62, March 1994, p. 66) gave it 9 of 10 ("Great"), with 8 for graphics, 9 for sound and music and 9 for playability. Zach Meston wrote that the polygon graphics "certainly won't blow you away" but that the intro is "even better than the intro for the 3DO game Stellar 7: Draxon's Revenge," and that the game "grows more complicated with each new level." The summary read: "After having your eyes grabbed by Stellar-Fire's intro sequence, you might be disappointed with the plain-Jane appearance of the actual game. Don't be. Just play for a few hours and you'll soon find yourself pathetically addicted. This is the cream of a bountiful Sega CD crop."[^ref-29]
+
+**Sega Pro** (UK, #29, March 1994) gave the Mega-CD release 19%. Mark "Raven" Hill wrote: "Never have I known such a lack of incentive to play a shoot-'em-up like this one." The score box credited the music ("The pumping music is not bad and does a little bit to lift the atmosphere") but concluded: "One of the poorest CD shoot-'em-ups ever to appear. The whole design of the game is weak, and playability is just appalling. Lucky to score 19%." One of the three panel reviewers, Simon, gave it 6/10 and thought 19% "a little harsh."[^ref-30]
 
 **GameFan** (Vol. 1 #12, November 1993, p. 61) reviewed it in a Sega CD column signed E. Storm, calling it "a unique shooter that although mild at first becomes increasingly addicting" and the music and introduction "phenom." The review describes collecting "a series of crystals before greeting the level guardian" and names "the moons background graphics always change but the mountains never get closer" as "the only real flaw." It also says that although "there is nothing ground breaking here," the game "offers some unique play mechanics."[^ref-22]
 
@@ -184,12 +188,12 @@ MobyGames lists only the original 1993 Sega CD release[^ref-2].
 
 ### Critical Perspective
 
-Reviewers of the day agreed on what Stellar-Fire did well, praising its sound and its opening cinematic, and on what it lacked: GamePro found "not enough action," and EGM said the cinemas "make the game a real letdown"[^ref-18][^ref-19]. Game Players was the most positive of the three, at 82%[^ref-20], and GameFan's E. Storm was also warm toward it[^ref-22]. Later reviews have been harsher, from Sega-16's 4/10 to The Video Game Critic's F, although some players still defend its polygon graphics and soundtrack[^ref-3][^ref-10][^ref-5].
+Reviewers of the day agreed on what Stellar-Fire did well, praising its sound and its opening cinematic, and on what it lacked: GamePro found "not enough action," and EGM said the cinemas "make the game a real letdown"[^ref-18][^ref-19]. Scores ranged from Sega Pro's 19% to VideoGames' 9 of 10, with EGM, GamePro and Game Players (82%) in between[^ref-30][^ref-29][^ref-19][^ref-18][^ref-20], and GameFan's E. Storm was also warm toward it[^ref-22]. Later reviews have been harsher, from Sega-16's 4/10 to The Video Game Critic's F, although some players still defend its polygon graphics and soundtrack[^ref-3][^ref-10][^ref-5].
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not available on digital platforms as of November 2026
+- Not sold on GOG or Steam
 - [Stellar-Fire on GOG Dreamlist](https://www.gog.com/dreamlist/game/stellar-fire-1993) (community wishlist entry, not a store listing)[^ref-28]
 
 **Manuals & Extras**
@@ -229,3 +233,5 @@ Reviewers of the day agreed on what Stellar-Fire did well, praising its sound an
 [^ref-26]: [Sega Visions, December/January 1994 (Issue 16), p. 59 – Stellar-Fire "Just Review It" preview](https://archive.org/details/Sega_Visions_Issue_16_December-January_1994/page/n60/mode/1up) – "NOT YET RATED"; "six moons and a planet"; five weapon types; Hot Hints
 [^ref-27]: [MobyGames – Stellar-Fire MobyRank, Wayback snapshot 2017-12-10](https://web.archive.org/web/20171210044256/http://www.mobygames.com/game/sega-cd/stellar-fire/mobyrank) – lists Video Games (Germany), Jan 1994, 63%, with a German-language excerpt
 [^ref-28]: [GOG Dreamlist – Stellar-Fire](https://www.gog.com/dreamlist/game/stellar-fire-1993) – community wishlist entry for the game
+[^ref-29]: [VideoGames: The Ultimate Gaming Magazine #62 (March 1994), p. 66 – Internet Archive](https://archive.org/details/Video_Games_The_Ultimate_Gaming_Magazine_Issue_62_March_1994/page/n63/mode/1up) – Zach Meston review: overall 9 ("Great"), Graphics 8, Sound/Music 9, Playability 9, Bang for the Buck 8; $59.95
+[^ref-30]: [Sega Pro #29 (March 1994) – Internet Archive](https://archive.org/details/sega-pro-29/page/n54/mode/1up) – Mark "Raven" Hill review: Proscore 19%; Graphics 59%, Sound 62%, Gameplay 17%, Challenge 13%; panel Pete 2/10, Colin 3/10, Simon 6/10; £49.99
