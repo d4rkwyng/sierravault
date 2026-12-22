@@ -10,13 +10,13 @@ series: Police Quest (Spiritual Successor)
 engine: Unity3D
 protagonist: Maxwell Jones
 sierra_lineage: Spiritual Successor
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Precinct was a crowdfunded police adventure game announced in 2013 by Jim Walls, the creator of Sierra On-Line's Police Quest, whose Kickstarter and follow-up campaign were both cancelled before the game was made.
 tags: [2010s, adventure, police-quest-spiritual-successor, sierra]
 ---
 # Precinct
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -105,7 +105,7 @@ Walls announced Precinct as a spiritual successor to Police Quest[^ref-28]. Wall
 
 Shacknews and GamesBeat gave the same $500,000 goal and a 2014 release for PC and Mac at launch; Shacknews added an $800,000 stretch goal for iOS, Android, Xbox 360 and PlayStation 3[^ref-27][^ref-28].
 
-Walls first announced plans for a Police Quest successor, funded through Kickstarter, on a podcast on February 2, 2013[^ref-15]. The project was developed under the banner of Jim Walls Reloaded, Inc. of Bass Lake, California, in partnership with development studio Tiny Castle Studios[^ref-4][^ref-16].
+Walls first announced plans for a Police Quest successor, funded through Kickstarter, on a podcast on February 2, 2013[^ref-15]. The project was developed under the banner of Jim Walls Reloaded, Inc. of Bass Lake, California[^ref-16], in partnership with development studio Tiny Castle Studios[^ref-4][^ref-16].
 
 Al Lowe, creator of Leisure Suit Larry and a programmer on the original Police Quest, endorsed the project, noting: "If you've played Police Quest, you know exactly what Jim Walls is like, because that game is Jim Walls"[^ref-4].
 
@@ -195,7 +195,7 @@ In May 2025, a separate (and unrelated) game titled **The Precinct** released fr
 
 [^ref-8]: [Kickstarter – Precinct (Archived Campaign, 15 Aug 2013)](http://web.archive.org/web/20130815171335/http://www.kickstarter.com/projects/precinctgame/precinct) – $85,756 pledged of $500,000 goal, 1,870 backers, cancelled Aug 6 2013, team details (Robert Lindsley, Scott Butler, Jason Crawford)
 
-[^ref-12]: [Sierra Wiki – Police Quest](https://sierra.fandom.com/wiki/Police_Quest) – Series documentation, game details, character information
+[^ref-12]: [Sierra Wiki – Police Quest](https://sierra.fandom.com/wiki/Police_Quest) – Police Quest franchise "currently owned by Activision"
 
 [^ref-13]: [Archive.org – Kickstarter Precinct Campaign](https://web.archive.org/web/20181021052918/https://www.kickstarter.com/projects/precinctgame/precinct) – Archived campaign pages and development updates
 
