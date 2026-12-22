@@ -10,14 +10,14 @@ series: Thexder
 engine: null
 protagonist: Thexder (Hyper Dual Armor)
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Thexder Neo is Zereo's 2009 remake of Game Arts' 1985 transforming-robot shooter Thexder, published by Square Enix as a PlayStation Network download for PSP (2009) and PS3 (2010). Sierra had no part in it.
 composer: [Kazumi Mitome]
 tags: [2000s, shooter, sierra, thexder]
 ---
 # Thexder Neo
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -90,6 +90,7 @@ Square Enix advertised "six-player online races"[^ref-30]. PlayStation UK's game
 | GamesRadar+ (PSP) | 50/100 | Nathan Meunier, 29 October 2009: "the repetitive gameplay and limited scope show this old mech could use a tad more oil"[^ref-36][^ref-17] |
 | Gaming Age (PSP) | 33/100 | Faulted the gameplay restrictions and swarming enemies, but noted that players "into 80s classics that are difficult for the sake of being difficult" might enjoy it, "and hey, it's only $10"[^ref-17] |
 | Altered Gamer (PS3) | 2/5 | Finn Orfano: "a hot mess of annoying controls and insufferable difficulty"[^ref-20] |
+| Mecha Damashii (PSP) | 8/10 | Cacophanus, 2009: "As a consequence, Thexder Neo is an utter joy to play"; the review credited Zereo with sticking to the original's design and noted the online versus mode[^ref-42] |
 
 Metacritic lists three critic reviews, all for the PSP version. That is too few for a Metascore[^ref-17]. GamesRadar+ listed giant robots, updated visuals and a lower difficulty option as positives, and repetitive play, lacklustre level design and thin content as negatives[^ref-36].
 
@@ -186,3 +187,4 @@ Destructoid judged it a faithful but unimproved revival, while GamesRadar+ credi
 [^ref-39]: [Gematsu – Square Enix Revivng Thexder for PS3, PSP](https://www.gematsu.com/2009/08/square-enix-revivng-thexder-for-ps3-psp) – Sal Romano, 23 Aug 2009; ESRB rating for PS3 and PSP
 [^ref-40]: [Engadget – Square reboot Thexder NEO revealed by ESRB listing](https://www.engadget.com/2009-08-24-square-reboot-thexder-neo-revealed-by-esrb-listing.html) – Griffin McElroy, 24 Aug 2009; ESRB listing for PS3 and PSP
 [^ref-41]: [IGN – Thexder NEO](https://www.ign.com/games/thexder-neo) – Developers listed as Gust and Zereo; publisher Square Enix; initial release Oct 1, 2009
+[^ref-42]: [Mecha Damashii – Reviews: Thexder Neo (8/10)](https://www.mechadamashii.com/reviews/reviews-thexder-neo-810/) – Cacophanus, PSP review; "Tamashii: 8/10"
