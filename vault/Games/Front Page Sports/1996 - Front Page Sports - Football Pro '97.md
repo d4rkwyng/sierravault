@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: Updated Red Baron game engine
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 composer: [Christopher Stevens, Timothy Steven Clarke]
 description: Front Page Sports Football Pro '97 is a professional American football
   simulation game developed by Dynamix and published by Sierra On-Line in 1996, the
@@ -19,7 +19,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports Football Pro '97
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -49,7 +49,7 @@ Sierra's marketing promised that "Every pass, every run, every bone-shattering t
 
 ### Interface and Controls
 
-Football Pro '97 was a native Windows 95 product, and Computer Gaming World found the transition "seamless".[^ref-23] The move brought a new 32-bit play editor using pull-down menus, a Quick Plan feature that generates game plans from the number of play types chosen, and player "sets" that substitute a whole group of players in one action.[^ref-23][^ref-14] A new Play Wizard walks coaches through formation, pre-snap logic, pass routes, holes and blocking assignments.[^ref-23]
+Football Pro '97 was a native Windows 95 product, and Computer Gaming World judged that "the transition was a smooth one".[^ref-23] The move brought a new 32-bit play editor using pull-down menus, a Quick Plan feature that generates game plans from the number of play types chosen, and player "sets" that substitute a whole group of players in one action.[^ref-23][^ref-14] A new Play Wizard walks coaches through formation, pre-snap logic, pass routes, holes and blocking assignments.[^ref-23]
 
 The game ran at 640x480, and each player's animation now used 16 angles of rotation rather than eight.[^ref-4] Computer Games Strategy Plus's October 1996 preview described it as "more of a Windows conversion than a complete rewrite," with jersey numbers and animation angles "up to 16 from eight" the most obvious improvements.[^ref-34] Sierra's FAQ called it "the first year we have had 16 angles", with an option to drop back to 8 angles and 11 kHz sound on slower machines.[^ref-27] Sierra also acknowledged that the joystick input routines had been rewritten for the Windows version and could feel different from '96.[^ref-27]
 
@@ -94,6 +94,7 @@ Modem, network and Internet play was the edition's headline addition, for one or
 | PC Games | B+ (letter grade; TheComputerShow lists 88%) | Christopher Tou | March 1997[^ref-32][^ref-14] |
 | Computer & Net Player | 80% | Tom Hurley | April 1997[^ref-14] |
 | PC Gamer | 65% | Jason Bates | April 1997[^ref-14] |
+| Online Gaming Review | 8/10 | Al Weston | February 11, 1997[^ref-41] |
 | Next Generation | ★★ (2/5) | Staff | May 1997[^ref-24] |
 
 Computer Gaming World's Dennis McCauley concluded, "it's still the best football sim on the market," while noting bugs in the initial version.[^ref-23] GameSpot's Mical summed it up as "good…though far from perfect."[^ref-4] TheComputerShow summarized PC Gamer's Jason Bates as finding that bugs, screen clutter, slow animation and multiplayer problems made it a downgrade from the DOS versions.[^ref-7][^ref-14] Next Generation was the harshest, calling it "three or four year old DOS code clumsily retrofitted into a Windows 95 product."[^ref-24]
@@ -102,7 +103,7 @@ Computer Gaming World's short review in its February 1997 issue judged it "far b
 
 ### Modern Assessment
 
-On MobyGames, the game holds a 79% critic average from five reviews.[^ref-1] Users on MyAbandonware rate it 3.5 out of 5 from two votes.[^ref-16] In Computer Gaming World's monthly poll of its subscribers, the game scored 8.25 in the April 1997 issue and 7.73 in the May 1997 issue.[^ref-36][^ref-37] A Hartford Courant chart of top-selling football games from January to October 1997 ranked Front Page Sports: Football '97 third, behind Madden NFL 97 and John Madden Limited Edition.[^ref-40]
+On MobyGames, the game holds a 79% critic average from five reviews: Computer Gaming World 90, the German PC Action 86 and PC Games 81, Online Gaming Review 80, and the German PC Player 60.[^ref-1][^ref-42] Online Gaming Review's Al Weston, who rated it 8/10, wrote: "Bugs or no bugs, FPSFB still stands out as the finest overall football simulation available for the PC, and this is reflected in the final rating I have assigned to this title." Weston added that as an upgrade to the 1996 edition, "it isn't necessarily outstanding, as the only really significant enhancement is the addition of multiplayer support."[^ref-41] Users on MyAbandonware rate it 3.5 out of 5 from two votes.[^ref-16] In Computer Gaming World's monthly poll of its subscribers, the game scored 8.25 in the April 1997 issue and 7.73 in the May 1997 issue.[^ref-36][^ref-37] A Hartford Courant chart of top-selling football games from January to October 1997 ranked Front Page Sports: Football '97 third, behind Madden NFL 97 and John Madden Limited Edition.[^ref-40]
 
 Sierra's own product page listed the series' Computer Gaming World Sports Game of the Year awards for 1993, 1994 and 1995.[^ref-26] Computer Gaming World's December 1996 preview likewise called it the latest version of the "three-peat CGW Sports Game of the Year award ('93-'95)."[^ref-30] Computer Gaming World's review said the previous year's edition "had little to commend it" over the 1995 winner apart from improved graphics.[^ref-23]
 
@@ -221,3 +222,5 @@ The game was included in *Front Page Sports: All Pro Collection - Collection Ser
 [^ref-38]: [CNNfn - "Sierra recalls popular game" (January 21, 1999; Wayback)](https://web.archive.org/web/20021023224738/http://money.cnn.com/1999/01/21/life/sierra/) - NFL Football Pro '99 recalled four weeks after shipping, with refunds; Football Pro 2000 then planned for August 1999
 [^ref-39]: [MobyGames - Front Page Sports: All Pro Collection - Collection Series](https://www.mobygames.com/game/247528/front-page-sports-all-pro-collection-collection-series/) - 1997 Windows collection contents
 [^ref-40]: [Hartford Courant - "Top-selling football games" (January 16, 1998, p. 161; Newspapers.com clipping, Wayback)](https://web.archive.org/web/20220731154056/https://www.newspapers.com/clip/106667165/hartford-courant/) - January to October 1997 chart; Front Page Sports: Football '97 ranked 3rd
+[^ref-41]: [Online Gaming Review – Front Page Sports Football Pro '97 review (archived)](https://web.archive.org/web/19980207215529/http://www.ogr.com/reviews/fpsfootball.shtml) – Al Weston, February 11, 1997, "Rating : 8/10"
+[^ref-42]: [MobyGames – Football Pro '97 MobyRank (archived January 2023)](https://web.archive.org/web/20230107102831/https://www.mobygames.com/game/windows/front-page-sports-football-pro-97/mobyrank) – critic list: CGW 90, PC Action (Germany) 86, PC Games (Germany) 81, OGR 80, PC Player (Germany) 60
