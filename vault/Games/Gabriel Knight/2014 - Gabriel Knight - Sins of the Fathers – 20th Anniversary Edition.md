@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: Unity
 protagonist: Gabriel Knight
 sierra_lineage: Post-Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-22'
 composer: [Robert Holmes]
 description: 'Gabriel Knight: Sins of the Fathers – 20th Anniversary Edition is a
  comprehensive remake of Jane Jensen''s acclaimed 1993 supernatural adventure game, released in 2014 for Windows and Mac OS X, with iOS and Android versions following in 2015.'
@@ -18,7 +18,7 @@ tags: [2010s, adventure, gabriel-knight, jane-jensen, sierra]
 ---
 # Gabriel Knight: Sins of the Fathers – 20th Anniversary Edition
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -82,9 +82,9 @@ Draco Torre felt the new puzzles came "at the cost of interrupting the story"[^r
 
 Upon release, the 20th Anniversary Edition received mixed-to-positive reviews from critics who praised its faithful adaptation while noting technical shortcomings and the challenges of updating a beloved classic. IGN's Chuck Osborn awarded the game 7/10, declaring that it "authentically pays homage to its classic predecessor" and calling the original his "favorite game of all time"[^ref-8]. Digital Spy's Mark Langshaw gave it 4/5 stars, calling it "a remake done right" whose care and attention "will delight existing fans - hopefully winning over some new ones, too"[^ref-2].
 
-Adventure Gamers awarded 4.5 stars, calling the remake "a provocative story experience whose aim is to challenge, enlighten, horrify and enthrall. And it succeeds, apart from a few questionable gameplay decisions and a lack of final polish."[^ref-9] God is a Geek's Robin Parker scored it 8/10, praising it as "a great way to bring a classic adventure game to a whole new audience" while noting that "the new backgrounds are somehow too colourful and lively—losing some of the grim tone that the original artwork had in spades"[^ref-15][^ref-31].
+Adventure Gamers awarded 4.5 stars, calling the remake "a provocative story experience whose aim is to challenge, enlighten, horrify and enthrall. And it succeeds, apart from a few questionable gameplay decisions and a lack of final polish."[^ref-9] God is a Geek's Robin Parker scored it 8/10, praising it as "a great way to bring a classic adventure game to a whole new audience" while noting that "the new backgrounds are somehow too colourful and lively—losing some of the grim tone that the original artwork had in spades"[^ref-15][^ref-31]. At the top end, Game Debate's Chris Barraclough gave 9.5/10: "We highly recommend Gabriel Knight: Sins of the Fathers 20th Anniversary Edition to anyone with the slightest interest in point n' click adventures."[^ref-31]
 
-More critical assessments came from Hardcore Gamer's Geoff Thew, who awarded only 3/5, stating that "Gabriel Knight: Sins of the Fathers is a good point and click adventure game, and its 20th Anniversary Edition is a very bad port. Technical issues abound, the high-definition graphics look far worse than their DOS forebears, and nearly every change that's been made is for the worse"[^ref-31]. GameSpot's Brandin Tyrrel gave 6/10, noting that "Gabriel Knight returns with a modern twist, bringing with him the good and the bad"[^ref-31].
+More critical assessments came from Hardcore Gamer's Geoff Thew, who awarded only 3/5, stating that "Gabriel Knight: Sins of the Fathers is a good point and click adventure game, and its 20th Anniversary Edition is a very bad port. Technical issues abound, the high-definition graphics look far worse than their DOS forebears, and nearly every change that's been made is for the worse"[^ref-31]. GameSpot's Brandin Tyrrel gave 6/10, noting that "Gabriel Knight returns with a modern twist, bringing with him the good and the bad"[^ref-31]. The harshest verdicts came from GameWatcher's Joe Donnelly, who scored it 4/10 ("Unfortunately for Gabriel Knight's 20th Anniversary Edition, the lead character himself - much like his dated wit - isn't sharp enough to carry this off"), and PCWorld's Hayden Dingman, who gave no score but concluded: "Unless you're allergic to pixel art or Tim Curry makes you violently ill, you're better off experiencing the original than this competent-but-sterile 20th anniversary remake."[^ref-31]
 
 ### Modern Assessment
 
@@ -96,8 +96,8 @@ Before release, Rock Paper Shotgun's Richard Cobbett published impressions of a 
 - **Metacritic:** 74/100[^ref-14]
 - **OpenCritic:** 72 (Top Critic Average), 39% Critics Recommend[^ref-31]
 - **MobyGames Critics:** 76%[^ref-3]
-- **GOG User Reviews:** 4.1/5 (137 reviews, as of October 2026)[^ref-2]
-- **Steam:** Very Positive (89% of 949 reviews)[^ref-42]
+- **GOG User Reviews:** 4.1/5 (139 reviews, December 2026)[^ref-2]
+- **Steam:** Very Positive (89% of 958 reviews, December 2026)[^ref-42]
 - **IMDB (Original 1993):** 8.9/10 (828 ratings, as of October 2026)[^ref-41]
 - **HowLongToBeat:** 74%[^ref-26]
 - **Gamepressure Users:** 5.2[^ref-33]
@@ -277,7 +277,7 @@ The remake's reception illustrates the challenges inherent in updating beloved c
 [^ref-15]: [God is a Geek – Gabriel Knight 20th Anniversary Review](https://web.archive.org/web/2016/https://www.godisageek.com/reviews/gabriel-knight-sins-fathers-20th-anniversary-edition-review/) – interface changes, setting description, critical analysis
 [^ref-24]: [The Digital Antiquarian – Gabriel Knight: Sins of the Fathers](https://www.filfre.net/2019/08/gabriel-knight-sins-of-the-fathers/) – Ken Williams "something happier" quote, name symbolism, development history
 [^ref-25]: [Draco Torre Review](https://www.dracotorre.com/blog/gk1-20-review/) – low-budget analysis, hint system, Schattenjäger Archives, completion time
-[^ref-26]: [HowLongToBeat – Gabriel Knight 20th Anniversary Edition](https://howlongtobeat.com/game/21859) – completion times, player statistics (Main Story 10h 34m from 34 polled; Completionist 15h 15m from 20 polled; as of November 11, 2026)
+[^ref-26]: [HowLongToBeat – Gabriel Knight 20th Anniversary Edition](https://howlongtobeat.com/game/21859) – completion times, player statistics (Main Story 10h 34m from 34 polled; Completionist 15h 15m from 20 polled; November 2026)
 [^ref-27]: [Rock Paper Shotgun – Impressions: Gabriel Knight 20th Anniversary](https://www.rockpapershotgun.com/gabriel-knight-20th-anniversary) – Richard Cobbett, August 26, 2014 pre-release impressions (Days 1–2 build); cut content, voice recording issues, Grace quote, police music inspiration
 [^ref-31]: [OpenCritic – Gabriel Knight 20th Anniversary Edition](https://opencritic.com/game/626/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition) – aggregate scores, multiple critic quotes
 [^ref-33]: [Gamepressure – Gabriel Knight 20th Anniversary Edition](https://www.gamepressure.com/games/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition/z239f0) – user score, release dates, platform information
@@ -286,8 +286,8 @@ The remake's reception illustrates the challenges inherent in updating beloved c
 [^ref-38]: [Metacritic – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://www.metacritic.com/game/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition/) – Metascore 74 (38 critic reviews)
 [^ref-39]: [Wikipedia – The Silver Lining (video game)](https://en.wikipedia.org/wiki/The_Silver_Lining_(video_game)) – free, unofficial King's Quest fangame by Phoenix Online Studios
 [^ref-40]: [The Digital Antiquarian – Gabriel Knight 3: Blood of the Sacred, Blood of the Damned](https://www.filfre.net/2026/02/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned/) – GK3 as "the last Sierra adventure game ever"
-[^ref-41]: [IMDb – Gabriel Knight: Sins of the Fathers (1993)](https://www.imdb.com/title/tt0109865/) – user rating 8.9/10 from 828 ratings (as read October 2026)
-[^ref-42]: [Steam – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://store.steampowered.com/app/262000/) – user review summary (Very Positive, 89% of 949, as of November 11, 2026); developers Phoenix Online Studios and Pinkerton Road Studio
+[^ref-41]: [IMDb – Gabriel Knight: Sins of the Fathers (1993)](https://www.imdb.com/title/tt0109865/) – user rating 8.9/10 from 828 ratings (October 2026)
+[^ref-42]: [Steam – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://store.steampowered.com/app/262000/) – user review summary (Very Positive, 89% of 958, December 2026); developers Phoenix Online Studios and Pinkerton Road Studio
 [^ref-43]: [Computer Gaming World #112 (November 1993)](https://archive.org/details/Computer_Gaming_World_Issue_112) – Johnny L. Wilson, "Between Dark and Daylight", preview of the 1993 original
 [^ref-44]: [Computer Gaming World #116 (March 1994)](https://archive.org/details/Computer_Gaming_World_Issue_116) – Charles Ardai's review of the 1993 original's CD-ROM edition (spec box "IBM CD-ROM"; text: "Even in its floppy-disk incarnation… Add the improvements the CD-ROM edition introduces")
 [^ref-45]: [Computer Gaming World #119 (June 1994)](https://archive.org/details/Computer_Gaming_World_Issue_119) – Premier Awards: Adventure Game of the Year shared with Day of the Tentacle; Virginia Capers voice-over award
