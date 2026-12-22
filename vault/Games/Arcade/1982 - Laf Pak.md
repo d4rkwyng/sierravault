@@ -9,7 +9,7 @@ platforms: [Apple II]
 series: Standalone
 protagonist: Various (compilation)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Laf Pak (sold as Chuckles' Laf Pak) is a compilation of four Apple II
   action games by Chuck Bueche, published by On-Line Systems, bundling Creepy Corridors,
   Apple Zap, Space Race and Mine Sweep on one disk.
@@ -17,13 +17,13 @@ tags: [1980s, sierra, standalone]
 ---
 # Laf Pak
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
 Laf Pak, sold as *Chuckles' Laf Pak*, is a compilation of four action games written by Chuck Bueche and published by On-Line Systems for the Apple II[^ref-20][^ref-21]. The disk holds Creepy Corridors, Apple Zap, Space Race and Mine Sweep[^ref-3][^ref-21]. *Softalk* listed it at $34.95 and pointed out that it was "four games on one disk—for the price of one disk."[^ref-21] A Sierra On-Line advertisement in *Softalk* (October 1982) priced it at $29.95[^ref-36].
 
-Game databases date the release to 1981 (MobyGames gives June 1981)[^ref-9][^ref-13][^ref-16]. The period evidence points to 1982. The earliest known period evidence is an On-Line Systems advertisement in *Softline* (May 1982): "LAF PAK runs on any 48K Apple II/II+ DOS 3.3 only. Available now for $34.95"[^ref-33]. The earliest known *Softalk* software listing is in the June 1982 issue: "Laf pak. Chuckles. Four-game variety disk by Lord British's roommate"[^ref-24]. The publisher's name changed during 1982: *Softalk*'s June and July 1982 listings give it as "On-Line"[^ref-24][^ref-35], while its September 1982 review gives "Sierra On-Line"[^ref-21]. Eli's Software Encyclopedia records a 1982 copyright date on the packaging[^ref-25]. The Minesweeper Game Database, relaying a statement attributed to Bueche's website, says he wrote the four games "during Summer 1981 and Spring 1982"[^ref-26]. On-Line Systems advertised it in *Softalk* in August 1982[^ref-31], *Softalk* reviewed the disk in September 1982, its December 1982 listings still carried it at $34.95[^ref-32], and *Creative Computing* reviewed it in February 1983[^ref-21][^ref-22]. The databases' June 1981 date is therefore likely wrong; 1982 is the year given by the Internet Archive's preservation copy[^ref-20].
+Game databases date the release to 1981 (MobyGames gives June 1981)[^ref-9][^ref-13][^ref-16]. The period evidence points to 1982. The earliest known period evidence is an On-Line Systems advertisement in *Softline* (May 1982): "LAF PAK runs on any 48K Apple II/II+ DOS 3.3 only. Available now for $34.95"[^ref-33]. The earliest known *Softalk* software listing is in the June 1982 issue: "Laf pak. Chuckles. Four-game variety disk by Lord British's roommate"[^ref-24]. The publisher's name changed during 1982: *Softalk*'s June and July 1982 listings give it as "On-Line"[^ref-24][^ref-35], while its September 1982 review gives "Sierra On-Line"[^ref-21]. Eli's Software Encyclopedia records a 1982 copyright date on the packaging[^ref-25]. The Minesweeper Game Database, relaying a statement attributed to Bueche's website, says he wrote the four games "during Summer 1981 and Spring 1982"[^ref-26]. On-Line Systems advertised it in *Softalk* in August 1982[^ref-31], *Softalk* reviewed the disk in September 1982, its December 1982 listings still carried it at $34.95[^ref-32], and *Creative Computing* reviewed it in February 1983[^ref-22]. The databases' June 1981 date is therefore likely wrong; 1982 is the year given by the Internet Archive's preservation copy[^ref-20].
 
 Bueche, already billed as "Chuckles" on this disk[^ref-24][^ref-25], went on to appear in the Ultima series as the court jester Chuckles and to co-found Origin Systems[^ref-6][^ref-34]. Laf Pak was his second published title, after Brainteaser Boulevard![^ref-6] Retro365 notes that the compilation "wasn't very successful and not many copies were sold."[^ref-6] Period support comes from *Softalk* (January 1983), which said Chuckles's first program for Sierra On-Line, *Laf Pak*, "was greeted by massive indifference in the marketplace."[^ref-28]
 
@@ -33,7 +33,7 @@ Bueche, already billed as "Chuckles" on this disk[^ref-24][^ref-25], went on to 
 > **Publisher:** [[On-Line Systems]][^ref-20]
 > **Platforms:** Apple II[^ref-20]
 > **Release Year:** 1982 (period listings, packaging); databases list 1981[^ref-9][^ref-24][^ref-25]
-> **Price:** $34.95 in listings[^ref-21]; $29.95 in a Sierra On-Line ad, October 1982[^ref-36]
+> **Price:** $34.95 in listings[^ref-21]; $29.95 in a Sierra On-Line ad, October 1982, which names the fourth game Mine Field[^ref-36]
 > **Series:** Standalone
 > **Protagonist:** Various (compilation)
 > **Sierra Lineage:** Core Sierra
