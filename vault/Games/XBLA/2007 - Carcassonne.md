@@ -10,14 +10,14 @@ series: "Standalone"
 engine: "Unknown"
 protagonist: null
 sierra_lineage: Sierra Published
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: "Carcassonne is a 2007 Xbox Live Arcade adaptation of Klaus-Jürgen Wrede's tile-laying board game, developed by Sierra Online Seattle and published by Sierra Online, with The River expansion included."
 tags: [2000s, board-game, xbla, xbox-360, sierra-online]
 ---
 
 # Carcassonne
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -126,11 +126,11 @@ Carcassonne was one of several Xbox Live Arcade titles from Sierra Online, which
 
 Microsoft gave Carcassonne away free to Xbox Live members for 48 hours from November 15, 2007, to mark the service's fifth anniversary; Korean members received Hexic 2 instead.[^ref-37][^ref-38]
 
-On February 29, 2016, Carcassonne joined the Xbox One backward compatibility program.[^ref-31][^ref-14]
+In late February 2016 Carcassonne joined the Xbox One backward compatibility program: *Windows Central* reported on February 26 that Xbox One owners could now buy and download the Xbox 360 version for $9.99,[^ref-39] and Microsoft's Major Nelson announced it as "now playable on Xbox One" on February 29.[^ref-31][^ref-40][^ref-14]
 
 ### Availability
 
-The game was added to Xbox One backward compatibility in 2016.[^ref-31] Whether it can still be bought today has not been verified for this page. Later Carcassonne video games for other platforms, including Nintendo DS (2009), iOS (2010) and Android (2011), are separate products.[^ref-33][^ref-34][^ref-35]
+The game was added to Xbox One backward compatibility in 2016.[^ref-31] As of December 2026 it is still sold on the Microsoft Store for Xbox One and Xbox Series X|S at $9.99, now listed under Microsoft Studios as publisher, with the King & Baron and Rivers II expansion packs as separate add-ons.[^ref-41] Later Carcassonne video games for other platforms, including Nintendo DS (2009), iOS (2010) and Android (2011), are separate products.[^ref-33][^ref-34][^ref-35]
 
 ## Downloads
 
@@ -138,7 +138,7 @@ The game was added to Xbox One backward compatibility in 2016.[^ref-31] Whether 
 
 | Store | Link | Notes |
 |-------|------|-------|
-| Xbox Marketplace | N/A | Original XBLA release; backward compatible on Xbox One since 2016[^ref-31]. Current store availability not verified |
+| Microsoft Store (Xbox One, Series X\|S) | $9.99 | Xbox 360 version via backward compatibility; King & Baron and Rivers II add-ons sold separately (December 2026)[^ref-41] |
 
 ## See Also
 
@@ -186,3 +186,6 @@ Carcassonne (June 2007) came before the two other Sierra Online Xbox Live Arcade
 [^ref-36]: [Carcassonne (2007, Xbox 360) credits - MobyGames](https://www.mobygames.com/game/29452/carcassonne/credits/xbox360/) - Credits list: Producer Becca Yucha, Lead Designer Isaac Barry, Lead Engineer Paul Burslem; Wrede for board game design
 [^ref-37]: [MS confirms downloadable Xbox games, free Carcassonne for Live anniversary - Engadget](https://www.engadget.com/2007-11-13-ms-confirms-downloadable-xbox-games-free-carcassonne-for-live-a.html) - James Ransom-Wiley, November 13, 2007; free to all subscribers for 48 hours from Nov. 15 for the fifth anniversary
 [^ref-38]: [Microsoft giving away free XBLA game, points - WorthPlaying](https://worthplaying.com/article/2007/11/13/news/46709-microsoft-giving-away-free-xbla-game-points-and-confirms-xbox-downloads/) - Rainier, November 13, 2007; Carcassonne free worldwide, Hexic 2 in Korea; fifth anniversary of Xbox Live on Nov. 15
+[^ref-39]: [Windows Central – Carcassonne is the latest addition to the Xbox One backward compatibility list (February 26, 2016)](https://www.windowscentral.com/carcassonne-latest-addition-xbox-one-backward-compatibility-list) – John Callaham; "can now purchase and download", $9.99
+[^ref-40]: [DualShockers – Xbox One getting strategic with Carcassonne added to backwards compatibility (February 29, 2016)](https://www.dualshockers.com/xbox-one-getting-strategic-with-carcassonne-title-added-to-backwards-compatibility/) – Ryan Meitzler; embeds Major Nelson: "Carcassonne is now playable on Xbox One via Backward Compatibility"
+[^ref-41]: [Microsoft Store – Carcassonne](https://www.microsoft.com/en-us/p/carcassonne/c4d1l5zrjd31) – checked December 22, 2026: $9.99; Published by Microsoft Studios, Developed by Sierra Online, release date 6/27/2007; Xbox One and Xbox Series X|S; King & Baron and Rivers II add-ons
