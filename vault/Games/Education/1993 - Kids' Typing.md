@@ -10,7 +10,7 @@ series: Talking Tutor
 engine: Unknown
 protagonist: Spooky the Ghost
 sierra_lineage: Core Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 composer: [Gordon van Ekström]
 description: Kid's Typing is a 1993 touch-typing tutor for children, developed by
   Bright Star Technology and published by Sierra On-Line in the Talking Tutor series,
@@ -19,7 +19,7 @@ tags: [1990s, educational, sierra, talking-tutor]
 ---
 # Kid's Typing
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ At the end of each session the game shows statistics: words per minute, accuracy
 
 The *Washington Post* (13 December 1993) listed "Kid's Typing (ages 7-10; IBM and Macintosh; $49.95)" and called Bright Star's program "The most creatively amusing of several interactive typing programs," describing its "personalized talking tutor for keyboarding techniques" as "a mischievous ghost named Spooky who rewards students with rascally jaunts through the house he haunts. The library has 30 classic children's books for extracurricular typing."[^ref-34] Sierra reprinted "The most creatively amusing of several interactive typing programs," credited to the *Washington Post*, in its Spring 1995 *InterAction* advertisement for the game.[^ref-37]
 
-*The Computer Museum Guide to the Best Software for Kids* (1995) gave Kid's Typing two stars on its one-to-four-star scale and rated it "Best for ages 6-8."[^ref-29] The guide praised its "crisp, colorful graphics, a friendly typing tutor named Spooky the Ghost and rewarding little animations," and concluded: "A series of typing lessons with a clean, contemporary look. But kids will need your encouragement to stick with the practice."[^ref-29][^ref-27] The guide's category ratings were two stars for Learning ("Basic touch-typing skills"), two for Looks ("Appealing haunted-attic setting") and one for Longevity, with the note that "Learning to type is still a chore that kids try to avoid."[^ref-29] Sierra listed the game on page 35 of its 15th-anniversary catalog for Winter 1994–95.[^ref-24]
+*The Computer Museum Guide to the Best Software for Kids* (1995) gave Kid's Typing two stars on its one-to-four-star scale and rated it "Best for ages 6-8."[^ref-29] The guide praised its "crisp, colorful graphics, a friendly typing tutor named Spooky the Ghost and rewarding little animations," noting that kids periodically help Spooky with his tricks ("Typing the home keys, for example, levitates a baby above the dining room table") and that each lesson ends with a diagnostic report, but it also wrote that "nothing can disguise the fact that learning to type is just a matter of practice, practice, practice." It concluded: "A series of typing lessons with a clean, contemporary look. But kids will need your encouragement to stick with the practice."[^ref-29][^ref-27] The guide's category ratings were two stars for Learning ("Basic touch-typing skills"), two for Looks ("Appealing haunted-attic setting") and one for Longevity, with the note that "Learning to type is still a chore that kids try to avoid."[^ref-29] Sierra listed the game on page 35 of its 15th-anniversary catalog for Winter 1994–95.[^ref-24]
 
 ### Awards and Publisher Claims
 
