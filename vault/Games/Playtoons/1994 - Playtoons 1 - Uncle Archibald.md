@@ -10,16 +10,16 @@ series: Playtoons
 engine: Gob
 protagonist: Peter and Ben
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: 'Playtoons 1: Featuring Uncle Archibald is an edutainment title developed
   by Coktel Vision and published by Sierra On-Line for Windows 3.x and Macintosh;
   sources disagree on its release year (1994 per Wikipedia and IGDB; period magazines
-  show it on sale in Europe and the US in 1995).'
+  list it in France in December 1994 and show it on sale in Europe and the US in 1995).'
 tags: [1990s, coktel, educational, playtoons, sierra]
 ---
 # Playtoons 1: Featuring Uncle Archibald
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -82,8 +82,8 @@ Period magazines did review the game, although none of those reviews is listed o
 - **PC Player (Germany), May 1995:** the "PC Junior" test gave an overall rating (Gesamtwertung) of 80, with Grafik "Gut", Sound "Gut", Bedienung "Sehr gut" and Spaßfaktor "Gut". The text calls the story "zwar kurz, aber gut erzählt" (short, but well told) and the product "empfehlenswert" (recommended), and credits the construction kit with keeping it enjoyable over the longer term.[^ref-27]
 - **PC Spiel (Germany), August 1995:** featured it as "Playtoons: Onkel Archibald", the first of three "book" programs due from August, and praised the story and the construction section. The same issue's "Bester Sound" pick for August was "Onkel Archibald".[^ref-28]
 - **Science et Vie Micro (France), June 1995:** reviewed "Oncle Archibald" (in which the boys are named Pierre et Benoît) as the first title of the Playtoons collection, for children aged 4 to 10, and judged the whole package "extrêmement bien fait". It noted that the story itself suits children from about 4 but the animation module needs a little more experience.[^ref-29]
-- **CD-ROM Today (UK):** reviewed it in issue 13 (May 1995); the September 1995 issue (17) notes that Coktel Vision had since pulled the disc and reworked sections of it.[^ref-31]
-- **MacFormat (UK), March 1996:** reviewed the Mac editions of Uncle Archibald, The Secret of the Castle and The Case of the Counterfeit Collaborator together (no separate score), calling Uncle Archibald "a great introduction to the range".[^ref-30]
+- **CD-ROM Today (UK):** reviewed it in issue 13 (May 1995); the September 1995 issue (17) notes that Coktel Vision had since pulled the disc and reworked sections of it, adding: "We sure hope they did something about the preposterous voices the children had in it!"[^ref-31]
+- **MacFormat (UK), March 1996:** reviewed the Mac editions of Uncle Archibald, The Secret of the Castle and The Case of the Counterfeit Collaborator together (no separate score), calling Uncle Archibald "a great introduction to the range"; of the series as a whole it added, "it's just a shame that each CD contains only one story."[^ref-30]
 
 The game was classified as an edutainment title in the "Miscellaneous" category by GameFAQs.[^ref-9]
 
@@ -127,7 +127,7 @@ The game was built on Coktel Vision's Gob engine.[^ref-18] ScummVM's Gob engine 
 ### Technical Specifications
 
 **CD-ROM Version:**[^ref-4]
-- **Media:** Hybrid Windows 3.1 / Macintosh CD-ROM (the Internet Archive's disc image is about 327 MB)
+- **Media:** Hybrid Windows 3.1 / Macintosh CD-ROM (the Internet Archive's disc image is about 343 MB)
 - **Perspective:** Fixed / Flip-screen[^ref-6]
 - **Windows requirements (CD-ROM User, April 1995):** a 486 SX with a CD-ROM drive and Windows 3.1, running in 640x480 SuperVGA at 256 colours.[^ref-26]
 - **Mac requirements (MacFormat, March 1996):** LC475 or better, 4 MB of free RAM (8 MB preferred), System 7.1 or later, a 13-inch 256-colour monitor and a double-speed CD-ROM drive; PowerMac-native.[^ref-30]
@@ -138,6 +138,7 @@ The game was built on Coktel Vision's Gob engine.[^ref-18] ScummVM's Gob engine 
 
 | Date | Platform | Region | Notes |
 |------|----------|--------|-------|
+| December 1994 | Windows 3.x | France | Listed by Joystick among the software visitors could try at its show stand, "même pour les tous petits (Adibou, Oncle Archibald...)"[^ref-35] |
 | By January 1995 | Windows 3.x | France | French release; on sale by January 1995 per French press, about 350 F TTC in June 1995[^ref-32][^ref-33][^ref-29] |
 | March 1995 | Windows 3.x | United Kingdom | CD-ROM User's April 1995 issue says Playtoons were "Launched in March"; it reviewed Uncle Archibald at £27.99[^ref-26] |
 | August 1995 | Windows 3.x | Germany | German edition "Onkel Archibald", about 80 DM; database sources give 1995[^ref-28][^ref-6][^ref-9] |
@@ -226,10 +227,11 @@ The series continued with at least four more installments: Playtoons 2: The Case
 [^ref-25]: [InterAction Magazine, Spring 1995 (Sierra On-Line, US) – Internet Archive](https://archive.org/details/InterAction_Magazine_Spring_1995_1995_Sierra_On-Line_US) – Sierra announcement: first volume "Playtoons: A Visit With Uncle Archibald, will be released in May"; "When? June '95"
 [^ref-26]: [CD-ROM User issue 9, April 1995, p. 53 – Internet Archive](https://archive.org/details/cd-rom-user-9-april-1995) – Geoff Spick review; "Launched in March" (news item); £27.99; ages four to ten; 486 SX, Windows 3.1, 640x480, 256 colours; five-star rating and Recommended badge
 [^ref-27]: [PC Player 5/1995, pp. 38-39 – Internet Archive](https://archive.org/details/PC-Player-German-Magazine-1995-05) – German test "Playtoons – Onkel Archibald"; Gesamtwertung 80; ages 4-12; about 80 DM
-[^ref-28]: [PC Spiel, August 1995 – Internet Archive](https://archive.org/details/PCSpiel0895) – German edition, three titles "ab August", Onkel Archibald first; Coktel Vision, 79 DM ("ca. 80 DM"); German and English on the CD; "Bester Sound: Onkel Archibald" (best sound of August)
+[^ref-28]: [PC Spiel, August 1995 – Internet Archive](https://archive.org/details/PCSpiel0895) – p. 84; German edition, three titles "ab August", Onkel Archibald first; Coktel Vision, 79 DM ("ca. 80 DM"); German and English on the CD; "Bester Sound: Onkel Archibald" (best sound of August)
 [^ref-29]: [Science et Vie Micro no. 128, June 1995 – Internet Archive](https://archive.org/details/science-et-vie-micro-128) – review of "Oncle Archibald"; first title of the Playtoons collection; ages 4 to 10; about 350 F TTC; characters named "Pierre et Benoît"
 [^ref-30]: [MacFormat issue 35, March 1996 – Internet Archive](https://archive.org/details/mac-format-035-mar-1996) – kids' multimedia review of Playtoons (Uncle Archibald, Secret of the Castle, Counterfeit Collaborator); £24.99 each; Mac requirements; English and French narration; up to 20 pages in the construction part; "Sierra promises to release a total of 12 titles by the end of next year"
 [^ref-31]: [CD-ROM Today issue 17, September 1995 – Internet Archive](https://archive.org/details/cd-rom-today-issue-17-1995-09) – Playtoons feature by Garrick Webster; aimed at four- to ten-year-olds, 12 to 15 screens per story; "Coktel Vision plans to release 15 Playtoons in all"; note that Uncle Archibald was reviewed in issue 13 and Coktel Vision has since pulled and reworked the disc
 [^ref-32]: [Joystick (France) no. 56, January 1995 – Internet Archive](https://archive.org/details/joystick056) – Playtoons for ages 4/10; "Deux titres ont déjà paru" including Oncle Archibald
 [^ref-33]: [PC Novice no. 20, January 1995 – Internet Archive](https://archive.org/details/pcnovice-magazine-20) – "Le premier titre de la série, Oncle Archibald"; Playtoons collection from Coktel Vision
 [^ref-34]: [ScummVM – engines/gob/detection/tables_playtoons.h](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/gob/detection/tables_playtoons.h) – detection entries for "playtoons1" (French, German, English; v1.001/v1.002)
+[^ref-35]: [Joystick no. 55, December 1994 – Internet Archive](https://archive.org/details/joystick055) – the magazine's trade-show stand: software "même pour les tous petits (Adibou, Oncle Archibald...)"
