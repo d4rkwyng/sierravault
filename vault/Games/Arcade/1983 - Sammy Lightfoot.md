@@ -7,16 +7,16 @@ publisher: Sierra On-Line
 genre: Platformer
 platforms: [Apple II, C64, ColecoVision, FM-7, PC-88]
 series: Standalone
-engine: Custom (assembly language)
+engine: Assembly language
 protagonist: Sammy Lightfoot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: 'Sammy Lightfoot is a 1983 multi-level platform game, called a "climbing game" in the United States at the time, written by Warren Schwader and published by Sierra On-Line.'
 tags: [1980s, sierra, standalone]
 ---
 # Sammy Lightfoot
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -30,7 +30,7 @@ The ColecoVision manual opens with carnival-barker enthusiasm: "Hurry, hurry, hu
 > **Developer:** [[Sierra On-Line]][^ref-4]
 > **Designer:** [[Warren Schwader]][^ref-3]
 > **Publisher:** Sierra On-Line; Comptiq (PC-88, FM-7)[^ref-4]
-> **Engine:** Custom (assembly language)[^ref-20]
+> **Engine:** Assembly language[^ref-20]
 > **Platforms:** Apple II, Commodore 64, ColecoVision, FM-7, PC-88[^ref-4]
 > **Release Year:** 1983
 > **Series:** None
@@ -83,6 +83,8 @@ Other period reviews were warmer. *Creative Computing*'s November 1983 software 
 
 *Computer Entertainer*'s September 1983 issue called it a "cute variation on the climbing game theme" and rated it "Recommended" (MSR $37.95).[^ref-32] *Videogaming and Computer Gaming Illustrated*'s October 1983 issue reviewed it together with *Apple Cider Spider*. Its reviewer, Richard Meyers, was lukewarm, writing that "Sierravision's Apple Cider Spider and Sammy Lightfoot are variants of the Donkey Kong school of games" and concluding: "Otherwise Sammy Lightfoot is a clever concept covering up the same old game."[^ref-33]
 
+*Computer Entertainer* reviewed the ColecoVision version in April 1984, finding it "just not quite as satisfying as the original." It said "The action is pretty good," but: "While it's certainly unfair to compare this version to the earlier Apple version, we did feel the graphics not very dazzling and crisp. The gameplay was a bit sluggish in our opinion; however, if you truly love climbing games, this is one you may want to check out (before purchase, if possible)."[^ref-34]
+
 *Family Computing*'s December 1983 holiday gift guide listed Sammy Lightfoot ("Ages 10+") for the Apple II, II Plus and IIe and the Commodore 64 and VIC-20; *Computer Entertainer* had announced in September 1983 plans to convert it to Atari computers, Commodore 64 and VIC-20.[^ref-29][^ref-32] No VIC-20 or Atari release is documented. In the same issue, an editorial wrote: "Show me a kid who won't choose Sammy Lightfoot or Archon over reruns of 'Mission Impossible,' and I'll [e]at my disk drive."[^ref-29]
 
 ### Modern Assessment
@@ -104,7 +106,7 @@ C64-Wiki users rate it 5.20 out of 10 from 15 votes.[^ref-8] Reviewer H.T.W call
 
 ### Origins
 
-Retro365 recounts that after his hit *Threshold*, Warren Schwader "had begun to question his part in creating violent games." With "certainly no violence" as a guideline, he began work on Sammy Lightfoot, a light-hearted, circus-themed, multi-screen platform game.[^ref-12] His *Halcyon Days* interviewer called Sammy Lightfoot Schwader's "last published Apple II game".[^ref-20]
+Retro365 recounts that after his hit *Threshold*, Warren Schwader "had started to question his part in creating violent games." With "certainly no violence" as a guideline, he began work on Sammy Lightfoot, a light-hearted, circus-themed, multi-screen platform game.[^ref-12] His *Halcyon Days* interviewer called Sammy Lightfoot Schwader's "last published Apple II game".[^ref-20]
 
 ### Production
 
@@ -266,3 +268,4 @@ Andrew Schultz (aschultz) wrote a GameFAQs walkthrough (version 1.0.0, April 15,
 [^ref-31]: [Softline, March/April 1984](https://archive.org/details/Softline_1984_03_04) – High Scores listing: "Sammy Lightfoot, Sierra On-Line", 281,080
 [^ref-32]: [Computer Entertainer, September 1983 (issue 2-6)](https://archive.org/details/computer-entertainer-2-6) – Apple software review: "cute variation on the climbing game theme", "Recommended (MSR $37.95)", planned Atari, Commodore 64 and VIC-20 conversions
 [^ref-33]: [Videogaming and Computer Gaming Illustrated, October 1983](https://archive.org/details/Videogaming_and_Computer_Gaming_Illustrated_1983-10_Ion_International_US) – review of Apple Cider Spider and Sammy Lightfoot by Richard Meyers: "Sierravision's" games, Donkey Kong variants, "clever concept covering up the same old game"
+[^ref-34]: [Computer Entertainer, vol. 3 no. 1 (April 1984) – Internet Archive](https://archive.org/details/computer-entertainer-3-1) – ColecoVision review, p. 13: "just not quite as satisfying as the original"
