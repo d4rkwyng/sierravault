@@ -10,7 +10,7 @@ series: Red Baron
 engine: Unknown
 protagonist: Player-customizable WWI pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: Curse You! Red Baron is an arcade-style World War I flight combat game
   developed by Dynamix and published by Sierra On-Line in 1999, with eight flyable
   aircraft and Dogfight, Red Baron Challenge and Hot Seat modes.
@@ -18,7 +18,7 @@ tags: [1990s, red-baron, sierra, simulation]
 ---
 # Curse You! Red Baron
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -91,6 +91,8 @@ Curse You! Red Baron received predominantly negative reviews upon release, with 
 IGN gave the game a score of **4.1 out of 10**, with reviewer Stephen Butts delivering particularly harsh criticism: "This game has got a perfect title. I was cursing within a few minutes of starting it up."[^ref-6] The review said "It half-asses the whole arcade approach to the game" and concluded that "the last thing a WWI air combat sim should be is boring."[^ref-6] The review's subtitle reads "Dynamix celebrates the infancy of air combat with a game for infants."[^ref-6]
 
 The Adrenaline Vault's Adam Swiderski (August 4, 1999) called it "basically a heavily stripped-down version of Red Baron 3D" aimed at more casual players.[^ref-22] It describes four styles of gameplay, praises the sound effects as "nicely put-together" and says the game has no music during play (only on the menus).[^ref-22][^ref-30] The review notes that the box copy promises "action-packed fun for the whole family," and concludes that, given Red Baron 3D, "there's really no need to play this game."[^ref-30]
+
+*FamilyPC*'s Rick Broida opened: "A game only Snoopy and younger kids could love, Curse You! Red Baron is a trimmed-down, "beginners" version of Dynamix's own Red Baron 3D." He listed less-than-convincing physics, no multiplayer options and unimpressive graphics, then concluded: "Still, with eight different aircraft to fly and three different modes of play, Curse You! Red Baron can be fun for younger, less demanding gamers. But for a few dollars more, Red Baron 3D outmaneuvers it at every turn." The magazine gave its original price as $19.99.[^ref-31]
 
 Children's Software Revue, in a review copyrighted 2000, offered an equally dismissive evaluation: "Graphics are marginal and the plane is difficult to control. Of the flights sims we've seen, this ranks low on the excitement scale."[^ref-8]
 
@@ -202,7 +204,7 @@ Curse You! Red Baron is included in the compilation *3-D Ultra: Planes, Trains a
 
 The game has also been preserved on the Internet Archive:[^ref-5]
 - Uploaded March 12, 2021
-- 2,139 views and 8 favorites as of October 2026[^ref-5]
+- 2,196 downloads and 9 favorites as of December 2026[^ref-5]
 
 ### Fan Projects
 
@@ -264,3 +266,4 @@ Curse You! Red Baron is a minor entry in the Red Baron series, an arcade-style s
 [^ref-28]: [Metacritic – Curse You! Red Baron](https://www.metacritic.com/game/curse-you-red-baron/) – "Critic reviews are not available yet", rated E, developer Dynamix
 [^ref-29]: [Computer Gaming World issue 186 (Jan 2000) – retailer price list](https://archive.org/details/Computer_Gaming_World_Issue_186) – lists "Curse You! Red Baron 06/99" under Simulation; an advertisement, not a review
 [^ref-30]: [The Adrenaline Vault – Curse You! Red Baron review by Adam Swiderski, page 3 (archived)](https://web.archive.org/web/20030929211505/http://www.avault.com/reviews/review_temp.asp?game=curseyou&page=3) – "CYRB's graphics engine is carried over from Red Baron 3D"; interface "easy enough to get used to"; sound FX; no music during play; box copy; closing verdict
+[^ref-31]: [FamilyPC – Curse You! Red Baron review by Rick Broida (Wayback, 2000)](https://web.archive.org/web/20000914053052/http://familypc.zdnet.com/fungames/simulation/redbaron/review_2f92.html) – "A game only Snoopy and younger kids could love"; physics, multiplayer and graphics criticisms; "can be fun for younger, less demanding gamers"; original MSRP $19.99
