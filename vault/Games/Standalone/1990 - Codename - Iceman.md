@@ -10,7 +10,7 @@ series: Codename (standalone)
 engine: SCI0
 protagonist: Johnny Westland
 sierra_lineage: Core Sierra
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 composer: [Mark Seibert]
 description: 'Codename: ICEMAN is a graphical adventure game made with the SCI engine
   and published by Sierra On-Line. The lead designer was Jim Walls, a retired California
@@ -19,7 +19,7 @@ tags: [1990s, adventure, codename-standalone, sci, sierra]
 ---
 # Codename: ICEMAN
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 
 ## Overview
@@ -90,6 +90,8 @@ Michael Chaut reviewed the IBM version in *Computer Gaming World* #72 (June 1990
 
 Theo Clarke reviewed the game in *Games International* #15 (June 1990), scoring it 10 for game play and 9 for graphics.[^ref-32] He wrote: "If you liked Jim Walls's Police Quest adventures you should love Code-Name: Iceman. It is the most sophisticated adventure game that I have ever played. Sierra have exceeded even their own remarkable standards."[^ref-32] He also advised that "Newcomers to Sierra would be well advised to try Code-Name: Iceman as a starting point."[^ref-32]
 
+*The One* #20 (May 1990) gave the game 80% overall (graphics 84%, sound 80%, playability 82%, value 70%), at £44.99, judging that "There's no doubt that Sierra has a classy product here" while wishing for a little more polish.[^ref-33]
+
 *ST Format* #21 (May 1991) reviewed the Atari ST version and scored it 77% overall.[^ref-9] Reviewer Ed Ricketts opened with "You can instantly recognise a game by Sierra On-Line." He noted that the company had "developed a 3D adventure environment and used it in virtually all of their games."[^ref-9] He criticized the version's speed: "Simply walking across a screen seems to take an eternity, and to top it all, moving to another screen for the first time requires disk accessing - and that takes ages."[^ref-9] Still, he acknowledged that "the backgrounds are well drawn and some of the animation is nicely done - particularly when you're drowning..."[^ref-9]
 
 ### Modern Assessment
@@ -102,8 +104,9 @@ George Starostin's 2025 review for *Only Solitaire* argued that the game "repres
 
 **Aggregate Scores:**
 - **Games International:** Game Play 10, Graphics 9[^ref-32]
+- **The One:** 80%[^ref-33]
 - **ST Format:** 77% (Atari ST)[^ref-9]
-- **GOG.com:** 3.1/5 (25 reviews)[^ref-4]
+- **GOG.com:** 3.0/5 (26 reviews, December 2026)[^ref-4]
 
 ## Development
 
@@ -204,7 +207,7 @@ Codename: ICEMAN is usually remembered as both ambitious and deeply flawed. Geor
 
 However, *Time Extension* observed that the game doesn't tend to command "the same amount of fondness as Sierra's other famous series like King's Quest, Space Quest, and Gabriel Knight, instead often finding itself as the butt of various community in-jokes."[^ref-5]
 
-Codename: ICEMAN was the only game Jim Walls designed at Sierra outside the Police Quest series. He went on to design Police Quest III: The Kindred (1991) before leaving the company.[^ref-27][^ref-28] He then designed Blue Force (1993) for Tsunami Media, and later worked at Westwood Studios, where he earned credits on Blade Runner (1997).[^ref-27][^ref-28][^ref-11]
+Codename: ICEMAN was the only game Jim Walls designed at Sierra outside the Police Quest series. He went on to design Police Quest III: The Kindred (1991) before leaving the company.[^ref-27][^ref-28] He then designed Blue Force (1993) for Tsunami Media, and later worked at Westwood Studios, where he earned credits on Blade Runner (1997).[^ref-27][^ref-28]
 
 ## Downloads
 
@@ -250,7 +253,7 @@ Codename: ICEMAN was the only game Jim Walls designed at Sierra outside the Poli
 [^ref-1]: [Wikipedia – Codename: ICEMAN](https://en.wikipedia.org/wiki/Codename:_ICEMAN) – plot, platforms, title styling, March 1990 release date, sequel/sales claim
 [^ref-2]: [Only Solitaire – Game Review: Codename ICEMAN (1990)](https://onlysolitaire.substack.com/p/game-review-codename-iceman-1990) – George Starostin, November 30, 2025; critical analysis
 [^ref-3]: [GameFAQs – Code-name: ICEMAN Review](https://gamefaqs.gamespot.com/pc/564617-code-name-iceman/reviews/90559) – user review by kain50bc (2005); controls, Boss Dice, clock issue
-[^ref-4]: [GOG.com – Codename: ICEMAN](https://www.gog.com/en/game/codename_iceman) – Sierra product description, store tags, user rating (3.1/5 from 25 reviews as of November 2026)
+[^ref-4]: [GOG.com – Codename: ICEMAN](https://www.gog.com/en/game/codename_iceman) – Sierra product description, store tags, user rating (3.0/5 from 26 reviews as of December 2026)
 [^ref-5]: [Time Extension – Codename: Iceman Fanmade Prequel](https://www.timeextension.com/news/2024/11/sierras-brutally-difficult-adventure-codename-iceman-just-got-a-hilarious-fanmade-prequel) – Jack Yarwood, November 22, 2024; difficulty reputation, fan project details
 [^ref-6]: [Police Quest Omnipedia – Codename: Iceman](https://policequest.fandom.com/wiki/Codename:_Iceman) – engine (SCI0), Activision ownership; release listed as December 1989; credits list "Atari ST Version: Corey Cole and John Rettig"
 [^ref-7]: [MobyGames – Code-Name: Iceman](https://www.mobygames.com/game/436/code-name-iceman/) – game description: interface, procedures, submarine simulation
@@ -276,3 +279,4 @@ Codename: ICEMAN was the only game Jim Walls designed at Sierra outside the Poli
 [^ref-30]: [MobyGames – Code-Name: Iceman credits (Atari ST)](https://www.mobygames.com/game/436/code-name-iceman/credits/atari-st/) – lists "Atari ST Version by" Corey Cole and John Rettig
 [^ref-31]: [Sierra News Magazine Vol. 2 No. 2 (Autumn 1989)](https://archive.org/details/Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989) – p. 29 product shipping schedule (Codename: Iceman, IBM, under November 1989)
 [^ref-32]: [Games International #15 (June 1990)](https://archive.org/details/GamesInternational) – Code-Name: Iceman review by Theo Clarke; £24.99; Game Play 10, Graphics 9 (issue file GI_15_Jun_1990)
+[^ref-33]: [The One #20 (May 1990) – Internet Archive](https://archive.org/details/TheOne19Apr90) – Codename: Iceman review, "OVERALL 80%"; graphics 84%, sound 80%, playability 82%, value 70%; £44.99; "Sierra has a classy product here"
