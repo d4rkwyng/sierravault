@@ -10,14 +10,14 @@ series: Hi-Res Adventure
 engine: Adventure Development Language (ADL)
 protagonist: Unnamed treasure hunter
 sierra_lineage: Core Sierra
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: 'Hi-Res Adventure #3: Cranston Manor is a text-and-graphics adventure
   game released in 1981 by On-Line Systems, the company that would later become Sierra On-Line.'
 tags: [1980s, adventure, hi-res-adventure, sierra]
 ---
 # Hi-Res Adventure #3: Cranston Manor
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -71,6 +71,8 @@ The manual warns that Cranston Manor "is not a game that will be solved at one s
 *Softalk* reviewed the game in its September 1981 issue. It judged the game "an able job of adventure devising; but it lacks the plot and purpose we've come to expect and enjoy in On-Line adventures," attributing those qualities to Roberta Williams, yet concluded that "Cranston Manor is much fun to play"[^ref-31]. The same issue's bestseller report, covering July 1981, noted that "On-Line snared another spot in the top ten with Hi-Res Adventure #3: Cranston Manor"[^ref-31]. The October 1981 issue's bestseller report listed it first on its Adventure chart and third in the overall Top Thirty, remarking that "Cranston Manor proved its heritage as an On-Line offspring by joining VisiCalc and Gorgon ahead of the fallen monarch" (Raster Blaster)[^ref-40]. In November 1981 it was still on the Adventure chart, and the report said Raster Blaster had overtaken "Hi-Res Adventure #3: Cranston Manor and Gorgon" in the Top Thirty[^ref-41].
 
 Not every reader was satisfied. In its April 1982 issue *Softalk* printed a reader's letter headed "Not a Good Rating" from a teenage adventurer who had expected "a huge house, unusual combinations, and an old man's ghost" but found "a house with about twenty-five rooms" with "treasures just lying out in the open, and several bugs." The writer also reported being told by On-Line that Old Man Cranston's spirit "had no bearing on the game," and concluded that, although "the format and the graphics are good," it was "a beginner's adventure which will be solved in no time"[^ref-50].
+
+On-Line answered in the June 1982 issue. Howard Luthy of On-Line Customer Support, who said he was the person the reader had spoken to, wrote that "this game does not deserve the bad rating that he gave it": Cranston's spirit is never seen, but "his influence is felt in the fact that there are strange forces in the house." Against the reader's twenty-five rooms, Luthy counted "over thirty rooms in the house, over thirty rooms in the labyrinth in the basement, and over thirty rooms outside," and said he received "many questions each day concerning this adventure from people who are stumped and in need of help." The same issue's software directory summed the game up as "Long on great riddles, short on plot."[^ref-51]
 
 ### Modern Assessment
 
@@ -209,3 +211,4 @@ Cranston Manor is a minor but telling entry in Sierra's history. By the Sierra C
 [^ref-48]: [Softalk, February 1982 (Vol. 2 No. 6)](https://archive.org/details/softalkv2n06feb1982) – bestseller report: Adventure chart #1
 [^ref-49]: [Softalk, March 1982 (Vol. 2 No. 7)](https://archive.org/details/softalkv2n07mar1982) – bestseller report: Adventure chart #4, previous month #1
 [^ref-50]: [Softalk, April 1982 (Vol. 2 No. 8)](https://archive.org/details/softalkv2n08apr1982) – reader letter "Not a Good Rating"; bestseller report: Adventure chart #4 (last month #4); reader-ballot results: second among adventures
+[^ref-51]: [Softalk, June 1982 (Vol. 2 No. 10)](https://archive.org/details/softalkv2n10jun1982) – p. 21 letter "Murderous Mansion Still on Rampage" by Howard Luthy, On-Line Customer Support, answering the April letter; software directory entry: "Long on great riddles, short on plot", $34.95
