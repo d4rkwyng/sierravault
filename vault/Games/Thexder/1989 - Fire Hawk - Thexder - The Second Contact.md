@@ -10,7 +10,7 @@ series: Thexder
 engine: null
 protagonist: Fire Hawk
 sierra_lineage: Sierra Published
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: 'Fire Hawk: Thexder - The Second Contact is Game Arts'' 1989 sequel to
   Thexder for the MSX2 and PC-8801, released in North America by Sierra On-Line for
   DOS in 1990: a run-and-gun shooter in which a transforming robot fights through nine
@@ -19,7 +19,7 @@ tags: [1980s, shooter, sierra, thexder]
 ---
 # Fire Hawk: Thexder - The Second Contact
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -203,6 +203,8 @@ In February 1991, The One printed a US top ten for IBM PC and compatibles, credi
 
 The DOS version was included in Sierra's 1992 compilation Action Five, alongside Thexder, Silpheed, Zeliard and Oil's Well.[^ref-1][^ref-33] GameFAQs also lists it in the Sierra Value Pack (1991).[^ref-17]
 
+In Japan, D4 Enterprise re-released the game for Windows through its Project EGG retro service: the PC-8801 version on December 27, 2019, as part of the service's 18th-anniversary site (¥500 at launch, ¥800 afterwards, before tax),[^ref-36] and the MSX2 version on May 26, 2020 (¥400 at launch, ¥700 afterwards).[^ref-37]
+
 The game is also preserved online. The Internet Archive hosts the DOS version with in-browser emulation.[^ref-9] MyAbandonware hosts a 749 KB download.[^ref-15] DOS.Zone offers browser play with virtual mobile controls.[^ref-25]
 
 ### Fan Projects
@@ -272,3 +274,5 @@ Period coverage concentrated on the game's presentation. MSX Magazine singled ou
 [^ref-33]: [MobyGames – Action Five](https://www.mobygames.com/game/47233/action-five/) – 1992 Sierra compilation of Thexder, Silpheed, Zeliard, Firehawk and Oil's Well
 [^ref-34]: [Internet Archive – Aktueller Software Markt, Aug/Sep 1990](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1990.08-09) – preview of "THEXDER 2:FIREHAWK": nine missions, eleven melodies, "Erscheinungstermin (ohne Gewähr...): Oktober für MS DOS" (OCR text)
 [^ref-35]: [Internet Archive – MSX Club, issue 61](https://archive.org/details/MSXClub) – Spanish review of the MSX2 version (file "MSX Club 61"; scan leaf n23): data panel, START/CONTINUE/PRACTICE/SYSTEM menu, LOAD/SAVE/MUSIC submenu
+[^ref-36]: [GAME Watch – Project EGG releases Fire Hawk (PC-8801) (December 27, 2019)](https://game.watch.impress.co.jp/docs/news/1227179.html) – D4 Enterprise; Windows; campaign ¥500, regular ¥800 (before tax)
+[^ref-37]: [GAME Watch – Project EGG releases Fire Hawk (MSX2) (May 26, 2020)](https://game.watch.impress.co.jp/docs/news/1254763.html) – D4 Enterprise; campaign ¥400, regular ¥700 (before tax)
