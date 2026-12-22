@@ -11,17 +11,17 @@ series: null
 engine: "Machine Language"
 protagonist: null
 sierra_lineage: "Core Sierra"
-last_updated: "2026-11-20"
+last_updated: '2026-12-22'
 description: "Pegasus II is a 1981 side-scrolling Apple II shooter in the Scramble mould, written by Olaf Lubeck and published by On-Line Systems, notable for its built-in terrain generator."
 tags: [1980s, arcade, shooter, apple-ii, on-line-systems, olaf-lubeck]
 ---
 # Pegasus II
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
-Pegasus II is a side-scrolling arcade shooter for the Apple II, written by Olaf Lubeck and published in 1981 by [[On-Line Systems]],[^ref-1][^ref-4] the company [[Ken Williams|Ken]] and [[Roberta Williams]] founded, and which was renamed Sierra On-Line in 1982.[^ref-29] MobyGames classes it as a "Scramble variant": the player flies over mountainous terrain, bombing ground installations and using lasers against rockets that launch from below.[^ref-1] It came after his Pac-Man clone [[1981 - Gobbler|Gobbler]] and his Apple conversion of John Harris's [[1981 - Jawbreaker|Jawbreaker]], which replaced it: Lubeck told *Softline* that Jawbreaker's royalty checks got him "all fired up" to start work on Red Alert and Pegasus II.[^ref-11]
+Pegasus II is a side-scrolling arcade shooter for the Apple II, written by Olaf Lubeck and published in 1981 by [[On-Line Systems]],[^ref-1][^ref-4] the company [[Ken Williams|Ken]] and [[Roberta Williams]] founded, and which was renamed Sierra On-Line in 1982.[^ref-29] MobyGames classes it as a "Scramble variant": the player flies over mountainous terrain, bombing ground installations and using lasers against rockets that launch from below.[^ref-1] Lubeck began it after his Pac-Man clone [[1981 - Gobbler|Gobbler]] and his Apple conversion of John Harris's [[1981 - Jawbreaker|Jawbreaker]], which replaced it: Lubeck told *Softline* that Jawbreaker's royalty checks got him "all fired up" to start work on Red Alert and Pegasus II.[^ref-11]
 
 The game shipped with a terrain generator. Players could draw their own landscape as twenty-one separate "frames" that the program then joined together at random.[^ref-5][^ref-1] Creative Computing reviewed it in August 1982 and called it a "challenging, fast moving flying game with the option of user-definable terrain".[^ref-6] Years later John Romero remembered first seeing Pegasus II in the Apple room at Sierra College, and, in an interview where David Lightbown called the terrain generator one of the first level editors Romero had played with, described the game as "one of the earliest games that let you generate mods".[^ref-7]
 
@@ -127,12 +127,12 @@ The game sits among Olaf Lubeck's early run of arcade-style games for On-Line Sy
 
 ### Collections
 
-Pegasus II has not appeared in any Sierra compilation, and it has never been sold digitally. The Internet Archive holds an Apple II disk image, filed in its "Software Library: Apple Floppy Contributions" collection of contributed disk images, and a boot video from the 4am project, which records the booting of deprotected Apple II programs. Only the boot video comes from 4am.[^ref-19][^ref-20] MyAbandonware also lists it as a 1981 Apple II release.[^ref-21]
+Pegasus II has not appeared in any Sierra compilation, and as of December 2026 it is not sold on GOG or Steam. The Internet Archive holds an Apple II disk image, filed in its "Software Library: Apple Floppy Contributions" collection of contributed disk images, and a boot video from the 4am project, which records the booting of deprotected Apple II programs. Only the boot video comes from 4am.[^ref-19][^ref-20] MyAbandonware also lists it as a 1981 Apple II release.[^ref-21]
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not available on any digital storefront
+- Not sold on GOG or Steam (December 2026)
 
 **Download / Preservation**
 - [Internet Archive – Pegasus II (Apple II disk)](https://archive.org/details/zm_Pegasus_II)[^ref-19]
