@@ -10,7 +10,7 @@ series: After Dark
 engine: Assembly language and C
 protagonist: N/A
 sierra_lineage: Acquired Franchise
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: After Dark is the screensaver series Berkeley Systems introduced for
   the Macintosh in 1989 and for Windows in 1991, home of the Flying Toasters; CUC International, Sierra
   On-Line's parent, acquired Berkeley Systems in April 1997.
@@ -18,13 +18,13 @@ tags: [1980s, after-dark, screensaver, sierra]
 ---
 # After Dark
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
 After Dark is a series of screensaver software introduced by Berkeley Systems for the Apple Macintosh in 1989 and for Microsoft Windows in 1991[^ref-9][^ref-76]. It began as a personal project by Jack Eastman, who "actually never intended it to see the light of day"[^ref-31], and there are two accounts of who created it. Wikipedia and Eastman's own interview credit Eastman together with Patrick Beard[^ref-9][^ref-31]. Berkeley Systems' 1997 corporate background instead says the product was "spearheaded by Jack Eastman, Nick Rush and Igor Gasowski"[^ref-69], and Eastman himself names Rush, then VP of Marketing, and Gasowski, who later built the design department, as the other creative forces[^ref-31]. Its best-known module, Flying Toasters, came from a late-night session in which Eastman's "sleep-deprived brain put wings on" a toaster he spotted in his kitchen[^ref-31].
 
-After Dark was not a Sierra product when it was created. It was developed and published by Berkeley Systems eight years before Sierra had any stake in it. CUC International, which had bought Sierra On-Line the year before and was Sierra's parent, acquired Berkeley Systems in April 1997[^ref-58]. *Wired* reported that the deal became official on 11 April 1997 and that no financial details had been disclosed[^ref-74]. FundingUniverse's history of Sierra lists it as a Sierra purchase of that month[^ref-59]. Sierra then repackaged the major versions under names such as After Dark Classic, After Dark Deluxe and After Dark Midnight Edition, and ended the line in the early 2000s[^ref-31].
+After Dark was not a Sierra product when it was created. It was developed and published by Berkeley Systems eight years before Sierra had any stake in it. CUC International, which had bought Sierra On-Line the year before and was Sierra's parent, acquired Berkeley Systems in April 1997[^ref-58]. *Wired* reported that the deal was to become official on 11 April 1997 and that no financial details had been disclosed[^ref-74]. FundingUniverse's history of Sierra lists it as a Sierra purchase of that month[^ref-59]. Sierra then repackaged the major versions under names such as After Dark Classic, After Dark Deluxe and After Dark Midnight Edition, and ended the line in the early 2000s[^ref-31].
 
 > [!info]- Game Info
 > **Developer:** [[Berkeley Systems]][^ref-9]
@@ -59,7 +59,7 @@ Eastman says the team deliberately avoided putting the toasters on a fixed track
 
 The Flying Toasters made After Dark popular, and Berkeley Systems also sold merchandise built around them, including a sweatshirt reading "The 51st Flying Toaster Squadron" and "On a mission to save your screen"[^ref-70]. In December 1990 *MacUser* named the Satori, Fish! and Flying Toasters modules as reasons Berkeley Systems' billing of After Dark 2.0 as "the ultimate screen-saver collection" was probably warranted[^ref-72]. In 1994 *Wired* called the flying toaster the "flagship of the popular After Dark screen-savers" and reported that it "earns the company millions of dollars"[^ref-61]. Asked what made After Dark unique, Eastman answered: "Charm; creativity; non-repetitiveness; stupidity"[^ref-31]. He also said the team's philosophy "was to remain 'aggressively stupid'"[^ref-31].
 
-Screensavers had typically circulated as freeware, but After Dark's attention to detail had PC users paying $30 to $40 for it, and according to Mental Floss Berkeley was selling 10,000 copies of After Dark 2.0 every month by 1992[^ref-63]. In September 1993 *The Seattle Times* reported that screen savers had become "one of the top-selling consumer software categories". It said Berkeley Systems "had the category pretty much to itself" for several years and that After Dark "set the standard for Macintosh from office to home"[^ref-64]. The program was popular enough to get its own companion book, Erfert Fenton's *Art of Darkness* (Peachpit Press, 1992), which came with a computer disk for Macintosh users of After Dark[^ref-68].
+Screensavers had typically circulated as freeware, but After Dark's attention to detail had PC users paying $30 to $40 for it, and according to Mental Floss Berkeley was selling 10,000 copies of After Dark 2.0 every month by 1992[^ref-63]. A period source agrees: in December 1991 the *Baltimore Sun*'s Lee Gomes reported industry estimates of "more than 10,000 units a month" for the $49.95 program, sold for both Macintosh and Windows. Gomes opened with wry praise: "Every now and then a piece of computer software comes along that is so thoroughly over-engineered, so utterly mission-uncritical and so manifestly productivity-diminishing that it can't help but become a major smash hit best-seller." Nicholas Rush, Berkeley's sales director, told Gomes that the biggest complaint from users was that they ended up wasting too much time playing with it. The same article noted that the finished toaster was drawn by company artist Tomoya Ikeda, after Eastman's crude original, and that rivals such as Icom Systems' Intermission had appeared[^ref-86]. In September 1993 *The Seattle Times* reported that screen savers had become "one of the top-selling consumer software categories". It said Berkeley Systems "had the category pretty much to itself" for several years and that After Dark "set the standard for Macintosh from office to home"[^ref-64]. The line did not survive the move to Mac OS 9: in January 2000 Berkeley Systems acknowledged that After Dark was incompatible with Mac OS 9 and said it had no plans to fix the problem[^ref-87]. The program was popular enough to get its own companion book, Erfert Fenton's *Art of Darkness* (Peachpit Press, 1992), which came with a computer disk for Macintosh users of After Dark[^ref-68].
 
 ## Development
 
@@ -140,3 +140,5 @@ No legitimate store sale and no download link has been verified for the 1989 rel
 [^ref-83]: [Infinisys - English home page (Wayback Machine, 14 July 2026)](https://web.archive.org/web/20260714163952/https://en.infinisys.co.jp/) - "sales of all of its products have been terminated from the 29th of March 2026"
 [^ref-84]: [Macworld - After Dark 3.0 news item (September 1994)](https://archive.org/details/MacWorld_9409_Sept_1994) - 30 modules, 15 new (Bad Dog, Fish Pro, Flying Toasters Pro), EcoLogic, street price around $29
 [^ref-85]: [MacUser - New products (October 1994)](https://archive.org/details/MacUser9410October1994) - After Dark 3.0 at $50; pro versions of Fish and Flying Toasters "with a karaoke anthem"
+[^ref-86]: [Baltimore Sun - After Dark excitement: Whimsical screen saver is the toast of personal computerdom (30 December 1991)](https://www.baltimoresun.com/1991/12/30/after-dark-excitement-whimsical-screen-saver-is-the-toast-of-personal-computerdom/) - Lee Gomes; $49.95, Mac and Windows; "more than 10,000 units a month"; Rush on wasted time; Tomoya Ikeda drew the toaster; Intermission
+[^ref-87]: [Macworld - Berkeley Grounds Flying Toasters (31 January 2000)](https://www.macworld.com/article/158288/berkeleygrounds.html) - "has acknowledged that After Dark is incompatible with Mac OS 9 and says it has no plans to fix the problem"
