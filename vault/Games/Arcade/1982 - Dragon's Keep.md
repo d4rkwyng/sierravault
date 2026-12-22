@@ -10,7 +10,7 @@ series: Hi-Res Learning
 engine: Dragon's Keep engine
 protagonist: Unnamed Child
 sierra_lineage: Core Sierra
-last_updated: '2026-11-20'
+last_updated: '2026-12-22'
 description: Dragon's Keep is a children's educational adventure game by Al Lowe and
   friends, first sold by SunnySide Soft for the Apple II in 1982, re-released by Sierra
   On-Line in 1983 and ported to the Atari 8-bit and Commodore 64 in 1984.
@@ -18,7 +18,7 @@ tags: [1980s, adventure, al-lowe, hi-res-learning, sierra]
 ---
 # Dragon's Keep
 
-<small style="color: gray">Last updated: November 20, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ The game was designed to help children develop reading comprehension through a c
 
 In Dragon's Keep, a magical dragon is holding sixteen animals captive in and around its magic house[^ref-14][^ref-4]. The player takes on the role of a young adventurer whose mission is to explore the dragon's territory and rescue all of the captive creatures. The animals have been scattered throughout the dragon's domain, hidden in various locations that the player must discover through careful exploration[^ref-2].
 
-The dragon serves as the primary antagonist, appearing at random throughout the game world. When the dragon is present in a location, the player cannot free any animals in that same picture[^ref-1]. Because the dragon appears on a "(sort of) random basis," *Windfall* noted, some scenes have to be revisited in order to release the animals[^ref-22]. Notably, the dragon does not directly harm the player, making the game suitable for young children without frightening content[^ref-16][^ref-7]. The September 1984 SCAT Newsletter reviewer likewise noted that the dragon stops you from rescuing animals but never harms the player, and found that a nice touch[^ref-29].
+The dragon serves as the primary antagonist, appearing at random throughout the game world. When the dragon is present in a location, the player cannot free any animals in that same picture[^ref-1]. Because the dragon appears on a "(sort of) random basis," *Windfall* noted, some scenes have to be revisited in order to release the animals[^ref-22]. Notably, the dragon does not directly harm the player[^ref-16][^ref-7]. The September 1984 SCAT Newsletter reviewer likewise noted that the dragon stops you from rescuing animals but never harms the player, and found that a nice touch[^ref-29].
 
 The adventure world is described as "very small," and the animals are designed to be easily found by young players who look everywhere[^ref-2]. *Creative Computing* found the game "delightfully free of arbitrary surprises—sudden death, endless mazes, lost treasures, etc." and said that "a modicum of common sense and an orderly approach to the exploration will lead to success"[^ref-25]. The game rewards thorough exploration and reading comprehension, as players must understand the options presented to make progress[^ref-5].
 
@@ -78,22 +78,23 @@ The game included a large map with peel-off stickers as part of its packaging, a
 
 Creative Computing's November 1983 evaluation called it a game for children aged "seven and up"[^ref-25], and Family Computing listed it as ages 7+[^ref-26]. Apple II pricing was $29.95 in contemporary listings[^ref-24][^ref-26], and ANALOG listed the Atari version at $29.95 on 48K disk[^ref-28]. *Computer Gaming World* reviewed the Apple II version in its July–August 1983 issue. Bob Proctor noted that the game was "originally published by Sunnyside Software but now being marketed by Sierra On-line" at $29.95, and that it was "designed especially for second-graders". He judged it "very well done" and concluded: "It is highly recommended"[^ref-16]. Jay Lucas also reviewed it at length in *InfoWorld* in 1983, opening with a complaint about the limited vocabularies of parser adventures and praising how the game "cleverly avoids" that problem[^ref-18].
 
+*Electronic Games* (March 1984) also approved. Joyce Worley found the sound track "quite unpretentious" and thought "a few dragonish roars might have added a little spice," but concluded: "There's hardly any young arcader who wouldn't get a kick out of Dragon's Keep. It's a good introduction to adventure gaming that's guaranteed to be easy enough to keep from daunting any youthful spirits, yet offers an entertaining challenge that kids will want to play over and over again."[^ref-23]
+
 Not every contemporary review was as warm. *Family Computing* (December 1983) reported that "some kids complain that the map in Dragon's Keep is confusing and unclear," noting that several routes, such as those between the school and the front of the house or the field and the zoo, were left off it. It also observed that the lack of a save option means each game must be started again from the beginning, and judged that "the actual educational value of these games is limited." Its closing line: "Better these two be regarded as simple introductions to fantasy adventures for young children, and leave it at that"[^ref-26]. In *Creative Computing*'s November 1983 evaluation of the Hi-Res Learning Games, Betsy Staples described each scene as "depicted in splendid hi-res graphics," but wrote that the dragon's hi-res image slows play "as his hi-res image spreads out on the screen pixel-by-pixel," that "we did, however, get tired of waiting for the hi-res pictures to materialize," and that players "had trouble remembering whether to press RETURN or the spacebar" (she suggested choosing by number key instead). Her verdict: "We like Dragon's Keep," adding that it "could certainly be useful in the classroom as a cooperative venture"[^ref-25].
 
 Dragon's Keep received attention as part of Sierra's Hi-Res Learning line of educational games that aimed to "sharpen children's thinking by combining the basic skill building exercises they need with the fun they deserve"[^ref-5]. The game was marketed as helping children develop reading comprehension through its controlled vocabulary approach[^ref-5].
-
-A user review on MobyGames titled "Hours of fun at an easy reading level" praised the game for its accessibility to young children[^ref-1]. The reviewer Katakis noted that children are given simple options that can be selected just by pressing two keys, making it ideal for beginning readers and young computer users[^ref-1].
 
 Personal testimonials from players who experienced the game during childhood indicate fond memories. An anonymous commenter on the Gaming After 40 playthrough wrote in 2014: "This was my favorite computer game when I was in elementary school"[^ref-8]. Another user, Max West, reminisced: "I played this game in 1st grade and it was fun!"[^ref-10].
 
 ### Modern Assessment
 
-Sierra Chest records Dragon's Keep as the first game ever made by Al Lowe[^ref-4]. The Gaming After 40 blog published a detailed playthrough of the Atari version in 2013, noting that "this isn't a particularly challenging game"[^ref-8]. In the comments, Rowan Lipkovits placed it alongside Troll's Tale, Mickey's Space Adventure and Winnie the Pooh in the Hundred Acre Wood, which he called "basically re-skins of this game"[^ref-8].
+Sierra Chest records Dragon's Keep as the first game ever made by Al Lowe[^ref-4]. The Gaming After 40 blog published a detailed playthrough of the Atari version in 2013, noting that "this isn't a particularly challenging game"[^ref-8]. In the comments, Rowan Lipkovits placed it alongside Troll's Tale, Mickey's Space Adventure and Winnie the Pooh in the Hundred Acre Wood, calling them "basically re-skins of this game"[^ref-8].
+
+A 2011 MobyGames player review of the Commodore 64 version by Katakis, titled "Hours of fun at an easy reading level", praised its two-key choices for beginning readers, but added: "I just don't see how it can be replayed. The animals are in the same locations in each game you play."[^ref-1] The Data Driven Gamer blog (August 2023) rated it "Below average", calling it "a pretty unsubstantial and uninteresting adventure" whose map "is illogical enough to be annoying to navigate".[^ref-33]
 
 **Aggregate Scores:**
 - **MobyGames:** 3.6/5 (user reviews)[^ref-1]
 - **My Abandonware:** 3/5[^ref-10]
-- **Glitchwave:** 2.04/5 (3 ratings)[^ref-11]
 
 ## Development
 
@@ -256,7 +257,7 @@ It came during what a Gaming After 40 commenter called Sierra's intermediary sta
 [^ref-20]: [MOCAGH – Dragon's Keep 1984 Manual (PDF)](http://mocagh.org/sierra/dragonskeep-alt-manual.pdf) – DKD-101, "Dragon's Keep © 1984, Sierra On-Line, Inc."; Apple, Atari, C64 and IBM PC/PCjr loading instructions and credits
 [^ref-21]: [MobyGames – Robert Eric Heitman credit sheet (Wayback, January 2023)](https://web.archive.org/web/20230121165831/http://www.mobygames.com/developer/sheet/view/developerId,2200/) – "Dragon's Keep (1984) (Commodore 64 Graphic Routines by)"
 [^ref-22]: [Windfall, vol. 3 no. 6 (December 1983)](https://archive.org/details/windfall-v3n6-1983-dec) – Sierra "acquired a product line developed by Sunnyside Soft. The founders of Sunnyside, Michael and Rae Lynn MacChesney and Al and Margaret Lowe, all wrote Dragon's Keep"; also "created with the help of Penguin's excellent Graphics Magician package", 7+ age range, Space bar and Return
-[^ref-23]: [Electronic Games, vol. 2 no. 12 (March 1984)](https://archive.org/details/Electronic_Games_Volume_02_Number_12_1984-03_Reese_Communications_US) – "Programmed by Al Lowe, Written by Mike MacChesney", Apple II/48K disc, 16 animals
+[^ref-23]: [Electronic Games, vol. 2 no. 12 (March 1984)](https://archive.org/details/Electronic_Games_Volume_02_Number_12_1984-03_Reese_Communications_US) – review by Joyce Worley: "Programmed by Al Lowe, Written by Mike MacChesney", Apple II/48K disc, 16 animals; "a good introduction to adventure gaming"
 [^ref-24]: [Peelings II, vol. 4 no. 8 (1983)](https://archive.org/details/peelings-ii-v4n8-1983) – "by Al Lowe and Michael MacChesney", $29.95, rating AA; "played using only two keys, the Space Bar and the RETURN key"
 [^ref-25]: [Creative Computing, November 1983](https://archive.org/details/creativecomputing-1983-11) – Betsy Staples's Hi-Res Learning Games evaluation: "an adventure-type game for children aged 'seven and up'"; "splendid hi-res graphics"; slow redraws; RETURN/spacebar confusion; "We like Dragon's Keep"
 [^ref-26]: [Family Computing, no. 4 (December 1983)](https://archive.org/details/family-computing-04) – "$29.95 ©1983", "for ages 7+", Apple II 48K disk; "learning game" series; Tony Morris review: map "confusing and unclear", no save option, educational value "limited"
@@ -266,3 +267,4 @@ It came during what a Gaming After 40 commenter called Sierra's intermediary sta
 [^ref-30]: [Arcade Express, vol. 1 no. 18 (10 April 1983)](https://archive.org/details/arcade_express_v1n18) – "Sierra On-Line has acquired the product line originally developed by Sunnyside Soft"; names Bop-A-Bet, Dragon's Keep and Troll's Tale, "all aimed at elementary students"
 [^ref-31]: [Adventure Classic Gaming – Al Lowe interview (Wayback, 3 February 2025)](https://web.archive.org/web/20250203002239/http://www.adventureclassicgaming.com/index.php/site/interviews/199/) – "I bought an Apple II in the very early days, about 1978-9… to further my work as a music teacher"; "I made three games and published them myself before I ever met Ken Williams"
 [^ref-32]: [Sierra Chest – Sunnyside Soft](https://sierrachest.com/index.php?a=devs&fld=general&id=151&title=sunnyside-soft) – Fresno, California studio; status "Absorbed by Sierra On-Line in 1982"
+[^ref-33]: [Data Driven Gamer – Games 380 & 381: Dragon's Keep & Troll's Tale (August 2023)](https://datadrivengamer.blogspot.com/2023/08/games-380-381-dragons-keep-trolls-tale.html) – GAB rating "Below average"; "a pretty unsubstantial and uninteresting adventure"
