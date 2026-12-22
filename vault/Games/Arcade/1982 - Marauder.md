@@ -10,14 +10,14 @@ series: None
 engine: Not documented
 protagonist: The Marauder
 sierra_lineage: Core Sierra
-last_updated: '2026-11-19'
+last_updated: '2026-12-22'
 description: '*Marauder* is a top-down arcade shooter developed by On-Line Systems
   and released in 1982 for the Apple II, Atari 2600, and Atari 8-bit computers. Designed by Eric Hammond and Rorke Weigandt, it pairs a rocket-shooter stage with a Berzerk-style robot maze.'
 tags: [1980s, shooter, sierra]
 ---
 # Marauder
 
-<small style="color: gray">Last updated: November 19, 2026</small>
+<small style="color: gray">Last updated: December 22, 2026</small>
 
 ## Overview
 
@@ -116,7 +116,7 @@ In a Backerkit discussion of NBC Magazine footage of Sierra On-Line from autumn 
 
 The original Apple II version utilized most of the platform's 48KB of memory to accommodate the full two-phase gameplay experience[^ref-3]. When the game was ported to the Atari 400/800 computers, Retro365 says the duo rewrote it and "managed to squeeze the game into only 20 KB"[^ref-3]. Other period sources give different figures. *Electronic Fun*'s July 1983 review says the two games "together they take up only 32K of memory"[^ref-19], while Sierra's own advertisement in *Computer Gaming World* (March-April 1983) lists the game as available for "Apple II/II+ (48K) and Atari 400/800 (40K)"[^ref-20]. The three figures do not agree.
 
-The Atari 2600 version presented the greatest technical challenge, as the console featured only 128 bytes of internal memory and cartridges were limited to 4KB of data[^ref-3][^ref-13]. This severe constraint necessitated removing the first phase entirely, resulting in a version that contains only the second part of the original game[^ref-3].
+The Atari 2600 version presented the greatest technical challenge, as the console featured only 128 bytes of internal memory and this cartridge held 4KB of data[^ref-3][^ref-13]. This severe constraint necessitated removing the first phase entirely, resulting in a version that contains only the second part of the original game[^ref-3].
 
 **Development Credits:**[^ref-3][^ref-5][^ref-12]
 - **Apple II (MobyGames credits):** Eric Hammond (programmer), Rorke Weigandt (designer); the Apple II manual and Woz-a-Day item credit both authors jointly[^ref-22][^ref-23]
@@ -150,7 +150,7 @@ The game also managed to implement room persistence within the constraints of th
 - **Perspective:** Top-down
 - **Visual Style:** Fixed / flip-screen
 - **Gameplay Phases:** Single phase only
-- **Regional Versions:** NTSC and PAL[^ref-10]
+- **Regional Versions:** NTSC and PAL[^ref-10][^ref-25]
 
 ### Cut Content
 
@@ -187,7 +187,7 @@ Several hidden mechanics and interesting facts about *Marauder* have been docume
 - **Piracy Origins:** Weeks before release, a copy was given to a joystick manufacturer for a tradeshow; days later, copies showed up on pirate boards[^ref-3]
 - **Company Transition:** *Marauder* released the same year On-Line Systems officially became Sierra On-Line[^ref-3][^ref-7]
 
-The game's wrap-around box art depicts robots chasing the titular marauder through the facility[^ref-8]. Tigervision only published two other space-related Atari 2600 games: *Espial* and *Threshold*[^ref-8].
+The game's wrap-around box art depicts robots chasing the titular marauder through the facility[^ref-8]. Orphaned Games notes that Tigervision has only two other space-related Atari 2600 games, *Espial* and *Threshold*[^ref-8].
 
 ## Legacy
 
@@ -270,14 +270,14 @@ The comparison to *Berzerk*, *Venture*, and *Room of Doom* provides useful conte
 [^ref-7]: [Tumblr – @oldschoolfrp](https://www.tumblr.com/oldschoolfrp/793702054461882368/1982-later-that-same-year-on-line-systems-was) – company renaming context, \#Softline-tagged magazine scan
 [^ref-8]: [Orphaned Computers – Marauder Review](https://orphanedgames.com/articles/Marauder_Review/Marauder_Review%20(Atari%202600).html) – detailed gameplay analysis and collector information
 [^ref-9]: [Doctor Spuds Reviews Things – Marauder Review](https://doctorspudsreviewsthings.wordpress.com/2019/05/20/marauder-tigervision-atari-2600-game-review/) – gameplay mechanics, pricing, collector value, comparisons
-[^ref-10]: [My Abandonware – Marauder](https://www.myabandonware.com/game/marauder-h9y) – NTSC and PAL ROM versions, basic metadata
+[^ref-10]: [My Abandonware – Marauder](https://www.myabandonware.com/game/marauder-h9y) – PAL ROM version, basic metadata
 [^ref-11]: [The Video Game Critic – Atari 2600 Reviews (M)](https://videogamecritic.com/2600mm.htm) – revised review, C+ grade, line-of-sight praise
 [^ref-12]: [MobyGames – Marauder (Apple II, Atari 8-bit)](https://www.mobygames.com/game/41173/marauder/) – 1982 Apple II and Atari 8-bit releases; programmer Eric Hammond, designer Rorke Weigandt
 [^ref-13]: [RetroGames.cz – Marauder](https://www.retrogames.cz/play_1388-Atari2600.php) – 4 kB game size, manual PDF scan, emulator access, MobyGames description
 [^ref-14]: [Atari Compendium – Marauder Manual](https://www.ataricompendium.com/archives/manuals/vcs/marauder.pdf) – original manual: eight-direction movement, power center respawns, scoring
 [^ref-15]: [Kotaku – Marauder](https://kotaku.com/games/marauder) – IGDB-sourced summary: Berzerk comparison, line of sight, harder restart
 [^ref-16]: [Softline – September 1982 (archive.org scan)](https://archive.org/details/Softline_1982_09) – period review of the Apple II version, pp. 23–24: credits, two-part structure, line of sight, verdict, $34.95 listing
-[^ref-17]: [Softalk – September 1982 (archive.org scan)](https://archive.org/details/softalkv3n01sep1982) – review of Marauder, p. 133: credits, two scenarios, nine difficulty levels, hidden maze aliens, $34.95
+[^ref-17]: [Softalk – September 1982 (archive.org scan)](https://archive.org/details/softalkv3n01sep1982) – review of Marauder, p. 133, and Top Thirty sales note, p. 220: credits, two scenarios, nine difficulty levels, hidden maze aliens, $34.95
 [^ref-18]: [Creative Computing – January 1983 (archive.org scan)](https://archive.org/details/creativecomputing-1983-01) – Software Profile: 48K Apple, $34.95, Berzerk-style maze, field of vision, 16 levels
 [^ref-19]: [Electronic Fun with Computers & Games – July 1983, pp. 65-66 (archive.org scan)](https://archive.org/details/electronic-fun-with-computers-and-games-volume-1-number-9-july-1983) – Paul Backer's Atari 400/800 review, including the 32K memory remark
 [^ref-20]: [Computer Gaming World, Vol. 3 No. 2, Mar-Apr 1983 (archive.org scan)](https://archive.org/download/cgw_museum_pdfs/cgw_3.2.pdf) – Sierra On-Line advertisement: Apple II/II+ (48K) and Atari 400/800 (40K), $34.95
