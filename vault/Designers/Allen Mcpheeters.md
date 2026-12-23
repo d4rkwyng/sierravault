@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Front Page Sports: Baseball '94", "Front Page Sports: Football", "Outpost 2: Divided Destiny", "Microsoft Baseball 2001"]
 companies: ["Sierra On-Line", "Cinemaware", "Dynamix", "Viacom New Media", "Synergistic Software", "Microsoft", "Exile Interactive"]
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 ---
 # Allen McPheeters
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ Synergistic's [[CXL - Front Page Sports - Football Pro '99|NFL Football Pro '99]
 
 ### Microsoft and Exile (1999–2005)
 
-In July 1999 Microsoft hired McPheeters as a game designer for Microsoft Baseball 2001.[^ref-1] His own later profile lists his Microsoft role as program manager, 1999–2001.[^ref-10] The game merged two code bases, Microsoft Baseball 2000 and Baseball Mogul, adding Mogul's season and career features to what had been an arcade-style game. He called it "about a 6-7 month project. In some ways, it was a miracle that it shipped at all."[^ref-9][^ref-19]
+In July 1999 Microsoft hired McPheeters as a game designer for Microsoft Baseball 2001.[^ref-1] A 2014 candidate profile lists his Microsoft role as program manager, 1999–2001.[^ref-10] The game merged two code bases, Microsoft Baseball 2000 and Baseball Mogul, adding Mogul's season and career features to what had been an arcade-style game. He called it "about a 6-7 month project. In some ways, it was a miracle that it shipped at all."[^ref-9][^ref-19]
 
 According to his MobyGames biography, sales were disappointing and Microsoft moved from Windows to Xbox development. McPheeters then became program manager for a new baseball product with an external developer, which eventually shipped as MLB Inside Pitch. He left that project after ten months because the role was not a good fit, and in August 2001 he left Microsoft and the game industry.[^ref-1]
 
@@ -120,7 +120,7 @@ McPheeters is best remembered for his work on the Front Page Sports series with 
 [^ref-6]: [MobyGames - L. Allen McPheeters Credits](https://www.mobygames.com/person/75/l-allen-mcpheeters/credits/) — Complete game development credits (30 credits on 18 games)
 [^ref-7]: [IGN - Why Sierra Dropped Baseball](https://www.ign.com/articles/1998/10/27/why-sierra-dropped-baseball) — McPheeters' 1998 Usenet letter as producer of Baseball PRO 2000: Grenewetzki's decision to cancel, legacy-code problems, his roles on Baseball '94 and Football
 [^ref-9]: [ActiveWin - Allen McPheeters Interview](http://www.activewin.com/interviews/microsoft/3.shtml) — Interview on Microsoft Baseball 2001: Baseball Mogul merge, "about a 6-7 month project" (ActiveWin spells his surname "McPheeter")
-[^ref-10]: [iVoterGuide - Allen McPheeters self-reported profile (2014)](https://ivoterguide.com/candidate/22680/race/4001/election/310) — Self-reported work history: Sierra On Line game designer 1996–1999, Microsoft program manager 1999–2001, Exile Interactive senior game designer 2004–2005; education Purdue University and University of Washington
+[^ref-10]: [iVoterGuide - Allen McPheeters candidate profile (2014)](https://ivoterguide.com/candidate/22680/race/4001/election/310) — Work history listed: Sierra On Line game designer 1996–1999, Microsoft program manager 1999–2001, Exile Interactive senior game designer 2004–2005; education Purdue University and University of Washington
 [^ref-11]: [Computer Gaming World #111, October 1993 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_111) — "The winner of 1993 Sports Game of the Year is: Front Page Sports: Football (Dynamix), Patrick Cook, designer"
 [^ref-12]: [Computer Gaming World #119, June 1994 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_119) — "The winner of the PREMIER Sports Game of the Year is Front Page Sports Football Pro from Dynamix"
 [^ref-13]: [Computer Gaming World #124, November 1994 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_124) — Front Page Sports Baseball review; specification box lists "Designer: L. Allen McPheeters"
