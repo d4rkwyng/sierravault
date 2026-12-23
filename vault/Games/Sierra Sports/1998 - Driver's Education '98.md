@@ -10,7 +10,7 @@ series: Sierra's Driver's Education
 engine: null
 protagonist: Student Driver
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 description: Driver's Education '98 is an educational driving simulator developed
   by Dynamix and published by Sierra On-Line in 1998, pairing a test-prep Driving
   Academy with a 3D Virtual City and a virtual driving instructor.
@@ -19,13 +19,13 @@ aliases: ["games/sierra-sports/1997-driver's-education-'98"]
 ---
 # Driver's Education '98
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
 Driver's Education '98 is an educational driving simulator developed by [[Dynamix]] and published by [[Sierra On-Line]] for Windows in 1998.[^ref-1][^ref-11][^ref-12] It was among the titles on Sierra's E3 1997 press CD (dated June 10, 1997), where it was listed as "Drivers Education".[^ref-25] MobyGames describes it as a simulator "to help prepare you for the driver's test and examination".[^ref-1] Its box described it as "TWO-PRODUCTS-IN-ONE", with an interactive test-prep Driving Academy and a 3D Virtual City with real-world physics.[^ref-3]
 
-Players drive around a virtual city with a talkative virtual driving instructor. The MobyGames credits name him "Driver Ed", voiced by Jim Waid, while abandonware descriptions call him "Ed".[^ref-23][^ref-4] The program took into account the driving laws of different U.S. states, offering lessons and tests appropriate to the state the user selected at the start.[^ref-4]
+Players drive around a virtual city with a talkative virtual driving instructor. The MobyGames credits name the instructor "Driver Ed", voiced by Jim Waid, while abandonware descriptions use "Ed".[^ref-23][^ref-4] The program took into account the driving laws of different U.S. states, offering lessons and tests appropriate to the state the user selected at the start.[^ref-4]
 
 Driver's Education was sold with a money-back guarantee.[^ref-4][^ref-7] According to Kids Domain, "Sierra guarantees that Driver's Education will help you pass your state's actual written driver's test or they'll refund your money (within 30 days of purchase.)"[^ref-27] Reviewing the Deluxe Edition in 1998, Cynthia A. Sorrels of Kids Domain concluded: "This program does exactly what it sets out to do: teaches Driver Education in a safe environment, without risking an accident."[^ref-27] Wired, previewing it in November 1997, called it "the first consumer-level driving instruction program in existence".[^ref-28]
 
@@ -85,7 +85,7 @@ An abandonware description adds: "Anyone familiar with Dynamix's superb flight s
 
 ### Contemporary Reviews
 
-Kids Domain, a family software review site, covered the Deluxe Edition in 1998. Reviewer Cynthia A. Sorrels had played the driving simulation at E3 that June, with foot pedals, a large screen television and a steering wheel, and wrote "the realism is amazing!"[^ref-27] She priced the Deluxe Edition, which bundled a Thrustmaster Grand Prix 1 steering wheel, at US$99.95, and the software alone at US$39.99.[^ref-27] Her verdict was that the program "does exactly what it sets out to do: teaches Driver Education in a safe environment, without risking an accident." She added that she had a 13-year-old who "can't wait to get started".[^ref-27]
+Kids Domain, a family software review site, covered the Deluxe Edition in 1998. Reviewer Cynthia A. Sorrels had played the driving simulation at E3 that June, with foot pedals, a large screen television and a steering wheel, and wrote "the realism is amazing!"[^ref-27] Sorrels priced the Deluxe Edition, which bundled a Thrustmaster Grand Prix 1 steering wheel, at US$99.95, and the software alone at US$39.99.[^ref-27] The review's verdict was that the program "does exactly what it sets out to do: teaches Driver Education in a safe environment, without risking an accident." Sorrels added: "I have a 13 year old who can't wait to get started".[^ref-27]
 
 Mike Tanner's Wired preview of November 17, 1997 put the price at "around US$40, or $89 bundled with the ThrustMaster force-feedback steering wheel".[^ref-28]
 
@@ -116,7 +116,7 @@ The game appeared on Sierra's E3 1997 screenshot CD, dated June 10, 1997. The di
 
 ### Production
 
-Development was led by Director Bill Money, with Jeffrey Tunnell as Executive Producer and Ken Embery as Producer.[^ref-23] Embery told Wired in 1997 that racing simulations are "set up for going fast in circles and occasionally colliding with things", and of the driving program: "There's no other street-driving simulation. We've created a genre." He also said that once the car runs a light, plunges into oncoming traffic, or leaves the road, "the lesson stops; you flunk."[^ref-28] Glenn Wallace was Lead Programmer, with sim programmer James Poelke and shell programmer Nancy Hamilton.[^ref-23] The AI programming was credited to Jon Milnes, Brian Apgar, Art Peregrine and Damon Mitchell. Dan White handled vehicle physics.[^ref-23]
+Development was led by Director Bill Money, with Jeffrey Tunnell as Executive Producer and Ken Embery as Producer.[^ref-23] Embery told Wired in 1997 that racing simulations are "set up for going fast in circles and occasionally colliding with things", and of the driving program: "There's no other street-driving simulation. We've created a genre." Embery also said that once the car runs a light, plunges into oncoming traffic, or leaves the road, "the lesson stops; you flunk."[^ref-28] Glenn Wallace was Lead Programmer, with sim programmer James Poelke and shell programmer Nancy Hamilton.[^ref-23] The AI programming was credited to Jon Milnes, Brian Apgar, Art Peregrine and Damon Mitchell. Dan White handled vehicle physics.[^ref-23]
 
 The digital artists were Robert Borth, Lael Salaets and Anthony Lewis, and Justin Holman was Assistant Director.[^ref-23] Audio and sound effects came from Loudmouth, Inc.[^ref-1][^ref-23] Jim Waid voiced Driver Ed and Jane Chase voiced the classroom instructor.[^ref-23]
 
