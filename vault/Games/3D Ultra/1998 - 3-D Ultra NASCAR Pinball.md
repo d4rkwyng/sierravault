@@ -10,17 +10,17 @@ series: 3-D Ultra Pinball
 engine: 3-D Ultra Pinball engine (improved; up to 800x600, 256 colors)
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: "2026-12-22"
+last_updated: '2026-12-23'
 description: '3-D Ultra NASCAR Pinball is a virtual pinball game that combines two
   of America''s favorite pastimes: energetic pinball and high-speed car racing. Released
   in late 1998 by Dynamix and Sierra Attractions, it is the fourth game in the 3-D
   Ultra Pinball series.'
 tags: [1990s, 3-d-ultra-pinball, dynamix, sierra]
-last_modified: 2026-12-04T12:00:00-07:00
+last_modified: 2026-12-23T12:00:00-07:00
 ---
 # 3-D Ultra NASCAR Pinball
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ The title features four professional NASCAR drivers—Dale Earnhardt, Bill Ellio
 
 ## Story Summary
 
-3-D Ultra NASCAR Pinball does not feature a traditional narrative story in the conventional sense. Instead, the game presents a simulation of the NASCAR race day experience through pinball mechanics[^ref-6]. Players assume the role of a NASCAR driver trying to win the NASCAR championship over a series of races[^ref-9], with the thematic progression following the typical stages of a professional stock car race.
+3-D Ultra NASCAR Pinball does not feature a traditional narrative story in the conventional sense. Instead, the game presents a simulation of the NASCAR race day experience through pinball mechanics[^ref-6]. Players assume the role of a NASCAR driver trying to win the NASCAR championship over a series of races[^ref-9].
 
 The experience begins in the Garage, where players prepare their vehicle for competition by working on steering, tune-ups, and brakes through pinball target objectives[^ref-6]. The main Speedway table represents the actual race, with four different ramps corresponding to different turns on the track[^ref-9]. A visual representation of the racing pack can be seen making laps around the outside of the main race board, creating an atmosphere of competitive racing even within the pinball format[^ref-9].
 
@@ -55,7 +55,7 @@ The Pitstop table introduces the element of racing strategy: if the player shoot
 
 3-D Ultra NASCAR Pinball employs landscape-shaped pinball tables, where some of the action occurs to the right and left of the main play area rather than in the traditional vertical layout[^ref-23]. The game features standard virtual pinball controls with flipper buttons and a plunger to launch the ball into play[^ref-31]. Players can nudge the table to influence ball trajectory, though nudging too hard triggers a voice comment: "Hey, take it easy, it's only pinball!"[^ref-23]. MacHome's review of the Macintosh version adds that players can customize the flipper, plunger and table-nudge controls, choose "easy" or "hard" play options, and consult a context-sensitive online manual[^ref-33].
 
-The interface includes flashing crosshairs that light up the next target, a helpful feature for players unfamiliar with pinball strategy that can be toggled off by more experienced players[^ref-23]. The game runs at up to 800x600 pixels in 256 colors using the Windows palette[^ref-23]; IGN allowed that the resolution had "been improved this time around"[^ref-10], though IGN noted that the series as a whole failed to employ basic techniques such as scrolling the screen[^ref-10].
+The interface includes flashing crosshairs that light up the next target, a helpful feature for players unfamiliar with pinball strategy that can be toggled off by more experienced players[^ref-23]. The game runs at up to 800x600 pixels in 256 colors[^ref-23] using the Windows palette[^ref-10]; IGN allowed that the resolution had "been improved this time around"[^ref-10], though IGN noted that the series as a whole failed to employ basic techniques such as scrolling the screen[^ref-10].
 
 ### Structure and Progression
 
@@ -65,7 +65,7 @@ The game advertises 12 original inter-linking pinball tables on its packaging[^r
 - **Speedway Table:** The primary racing table featuring four ramps that correspond to different turns on the track, with visible racing cars circling the perimeter[^ref-9]. A side table, the Backfield, has mini-flippers[^ref-31]. Sierra's own Holiday 1998 InterAction article describes four looping ramps for the four turns of the track, and six drop-targets spelling N-A-S-C-A-R that trigger one of ten "Special Events", with a different set of Special Events at each of the four racetracks[^ref-31]
 - **Pit Stop Table:** Features motion-captured animated pit crew members who "repair" the ball, simulating the strategic pit stop element of real NASCAR racing[^ref-3]. A player who skips the Pit Stop table risks the car's efficiency rating dropping to zero, which puts them out of the race[^ref-31]
 
-The game supports one to four players[^ref-31]. Players select from four NASCAR drivers at the start: Dale Earnhardt, Bill Elliott, Bobby Labonte, or Terry Labonte[^ref-3]. Each choice customizes the tables to display the chosen racer's name, number, car colors, and corporate sponsor[^ref-23]. Jeff Gordon was not included among the playable options; GameOver's reviewer, calling Gordon "my favorite driver," found the omission odd given his popularity at the time[^ref-9].
+The game supports one to four players[^ref-31]. Players select from four NASCAR drivers at the start: Dale Earnhardt, Bill Elliott, Bobby Labonte, or Terry Labonte[^ref-3]. Each choice customizes the tables to display the chosen racer's name, number, car colors, and corporate sponsor[^ref-23]. Jeff Gordon was not included among the playable options; GameOver's reviewer, calling Gordon "my favorite driver," found the omission odd given Gordon's popularity at the time[^ref-9].
 
 ### Puzzles and Mechanics
 
@@ -81,7 +81,7 @@ Sierra's InterAction article describes four race events held at Bristol Motor Sp
 
 Computer Gaming World offered a more moderate assessment with a 3 out of 5 score in its April 1999 issue, where Gordon Goble concluded that "as a short-term novelty, it's reasonable entertainment"[^ref-29]. PC Gamer US rated the game 65 out of 100[^ref-3][^ref-24], while Gamezilla! gave it 79%[^ref-24]. Gamezilla's Suzanne Houghton wrote that "3-D Ultra NASCAR Pinball is a good, solidly-constructed game that is fun to play," adding, "It doesn't break any significant ground in the gaming world, but it is entertaining"[^ref-23]. Happy Puppy's Pablo Garcia awarded a middling 5 out of 10 in a review dated 02/10/1999 on the page[^ref-28]. In Germany, Power Play's January 1999 review of the game under its European title, *3D Ultra Pinball: Turbo Racing*, scored it 39% solo and 42% multiplayer and judged that "Die Tische sind furchtbar mager, das Gameplay entsprechend fad" ("the tables are terribly thin, the gameplay correspondingly dull")[^ref-32]. MacHome's Art Jones reviewed the Macintosh version in July 1999 and wrote that it "is as addictive as the arcade versions and requires the same kind of dexterity and concentration to score points"[^ref-33].
 
-GameOver provided a 70% score, with reviewer cyrus expressing pleasant surprise: "You can only imagine my surprise when I found Nascar Pinball by Sierra to be an enjoyable experience," though he noted significant concerns about difficulty, stating "this game is way too easy. I was able to win the championship on my first try and I am not a pinball wizard by any means"[^ref-9]. In the Chicago Tribune on December 3, 1998, Kraig Kujawa gave the game two stars overall, writing that it "does a great job of presenting the sport by implementing the various stages of race day" but that "only die-hard NASCAR fans will enjoy NASCAR Pinball"[^ref-30].
+GameOver provided a 70% score, with reviewer cyrus expressing pleasant surprise: "You can only imagine my surprise when I found Nascar Pinball by Sierra to be an enjoyable experience," though the review raised concerns about difficulty, stating "this game is way too easy. I was able to win the championship on my first try and I am not a pinball wizard by any means"[^ref-9]. In the Chicago Tribune on December 3, 1998, Kraig Kujawa gave the game two stars overall, writing that it "does a great job of presenting the sport by implementing the various stages of race day" but that "only die-hard NASCAR fans will enjoy NASCAR Pinball"[^ref-30].
 
 ### Modern Assessment
 
@@ -183,14 +183,12 @@ The game was included in several compilations[^ref-13][^ref-19]:
 - [[1995 - 3-D Ultra Pinball]]
 - [[1996 - 3-D Ultra Pinball - Creep Night]]
 - [[1997 - 3-D Ultra MiniGolf]]
-- [[1997 - 3-D Ultra Pinball - The Lost Continent]]
 - [[1998 - 3-D Ultra MiniGolf Deluxe]]
 - [[1999 - 3-D Ultra Cool Pool]]
 - [[1999 - 3-D Ultra Lionel TrainTown]]
 - [[1999 - 3-D Ultra Pinball - Power]]
 - [[1999 - 3-D Ultra Radio Control Racers]]
 - [[2000 - 3-D Ultra Lionel TrainTown Deluxe]]
-- [[2000 - 3-D Ultra Pinball - Thrill Ride]]
 - [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition]]
 - [[2000 - Maximum Pool]]
 - [[2006 - 3D Ultra MiniGolf Adventures]]

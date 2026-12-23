@@ -155,7 +155,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1997** — [[1997 - 3-D Ultra Pinball - The Lost Continent|3-D Ultra Pinball: The Lost Continent]] — Last Updated: 2026-12-04
 - **1997** — [[1997 - 3-D Ultra MiniGolf|3D Ultra Minigolf]] — Last Updated: 2026-12-05
 - **1998** — [[1998 - 3-D Ultra MiniGolf Deluxe|3-D Ultra MiniGolf Deluxe]] — Last Updated: 2026-12-15
-- **1998** — [[1998 - 3-D Ultra NASCAR Pinball|3-D Ultra NASCAR Pinball]] — Last Updated: 2026-12-22
+- **1998** — [[1998 - 3-D Ultra NASCAR Pinball|3-D Ultra NASCAR Pinball]] — Last Updated: 2026-12-23
 - **1999** — [[1999 - 3-D Ultra Cool Pool|3-D Ultra Cool Pool]] — Last Updated: 2026-12-04
 - **1999** — [[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball Power!]] — Last Updated: 2026-12-21
 - **1999** — [[1999 - 3-D Ultra Radio Control Racers|3-D Ultra Radio Control Racers]] — Last Updated: 2026-12-20
