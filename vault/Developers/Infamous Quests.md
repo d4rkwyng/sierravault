@@ -7,17 +7,17 @@ headquarters: "Syracuse, New York, United States"
 notable_games: ["Quest for Infamy", "Order of the Thorne: The King's Challenge"]
 parent_company: null
 predecessor_company: "Infamous Adventures"
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 ---
 # Infamous Quests
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
 Infamous Quests is an independent adventure game developer based in Syracuse, New York. Steven Alexander and Shawn Mills founded it in 2012.[^ref-3][^ref-9] The studio's own *Quest for Infamy* website names James Broom as a third founder alongside Mills and Alexander.[^ref-17] The two had earlier run [[Infamous Adventures]], an amateur studio that made free remakes of Sierra adventures. They set up Infamous Quests "in order to separate it from their free fan-remake development company".[^ref-9] Its games are *Quest for Infamy* (2014), inspired by Sierra's Quest for Glory series, and *Order of the Thorne: The King's Challenge* (2016).[^ref-9][^ref-1]
 
-The studio is no longer a full-time developer. In an October 2025 post on the studio's Patreon (the account's Bluesky bio reads "Posts by Steven Alexander"), the studio wrote that after *Order of the Thorne* "we really couldn’t go on as a full-time game development company". Its two remaining announced games, *Roehm to Ruin* and *Fortress of Fire*, are unreleased.[^ref-21][^ref-36] In July 2026 posts on the studio's Bluesky account, Alexander said his desire to work on games "has been in a waning phase all year" and that "I find my heart not in it as much as it used to be".[^ref-34][^ref-35]
+The studio is no longer a full-time developer. In an October 2025 post on the studio's Patreon (the account's Bluesky bio reads "Posts by Steven Alexander"), the studio wrote that after *Order of the Thorne* "we really couldn’t go on as a full-time game development company". Its two remaining announced games, *Roehm to Ruin* and *Fortress of Fire*, are unreleased.[^ref-21][^ref-36] In July 2026 posts on the studio's Bluesky account, Alexander said the desire to work on games "has been in a waning phase all year" and that "I find my heart not in it as much as it used to be".[^ref-34][^ref-35]
 
 ## History
 
@@ -47,9 +47,9 @@ In *The King's Challenge*, the player guides Finn the bard "on his quest to writ
 
 ## Key People
 
-- **Shawn Mills**: co-founder. He is credited on *The King's Challenge* as director, writer and programmer.[^ref-9][^ref-22]
-- **Steven Alexander**: co-founder. He is credited on *The King's Challenge* as producer and writer, and for animation and additional lute themes.[^ref-9][^ref-22]
-- **James Broom**: named as a third founder on the studio's *Quest for Infamy* website,[^ref-17] and listed by Wikipedia as a key person. He is credited on *The King's Challenge* as writer and animator.[^ref-9][^ref-22]
+- **Shawn Mills**: co-founder. Mills is credited on *The King's Challenge* as director, writer and programmer.[^ref-9][^ref-22]
+- **Steven Alexander**: co-founder. Alexander is credited on *The King's Challenge* as producer, writer and programmer, and for animation and additional lute themes.[^ref-9][^ref-22]
+- **James Broom**: named as a third founder on the studio's *Quest for Infamy* website,[^ref-17] and listed by Wikipedia as a key person. Broom is credited on *The King's Challenge* as writer and animator.[^ref-9][^ref-22]
 
 ## Legacy
 
