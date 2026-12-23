@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: SCI2.1
 protagonist: Gabriel Knight
 sierra_lineage: Core Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 description: 'The Beast Within: A Gabriel Knight Mystery is a 1995 full-motion video
  adventure game by Sierra On-Line. Jimmy Maher wrote that "at its best and judged in
  the context of its time, it was one of the most impressive interactive narratives
@@ -19,13 +19,13 @@ tags: [1990s, adventure, gabriel-knight, jane-jensen, sci, sierra]
 ---
 # The Beast Within: A Gabriel Knight Mystery
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
 The Beast Within: A Gabriel Knight Mystery is a 1995 full-motion video adventure game by Sierra On-Line. Jimmy Maher wrote that "at its best and judged in the context of its time, it was one of the most impressive interactive narratives yet attempted on a computer by 1995", while cautioning that "it isn't always this best version of itself"[^ref-15]. Unlike its predecessor, this supernatural mystery was produced entirely in full-motion video (FMV)[^ref-12]. Created by Jane Jensen, the game follows Gabriel Knight's second case as a Schattenjäger (shadow hunter), investigating a series of killings around Munich believed to be the work of a werewolf[^ref-12].
 
-The game was a direct sequel to Gabriel Knight: Sins of the Fathers, continuing the story of bookstore owner Gabriel Knight who discovers his heritage as the last in a line of supernatural investigators[^ref-15]. Set several months after the first game, Gabriel has moved to his ancestral castle, Schloss Ritter in Rittersberg, to write a novel[^ref-15][^ref-12], only to be drawn into a new supernatural mystery involving werewolves, the composer Richard Wagner, and King Ludwig II of Bavaria[^ref-15], whose mysterious death the investigation eventually reaches[^ref-59]. Computer Gaming World's Johnny L. Wilson declared it "a graphic adventure benchmark", and PC Gamer US wrote that it "sets a new standard — within the graphic adventure genre, at any rate — for interactive entertainment"[^ref-12].
+The game was a direct sequel to Gabriel Knight: Sins of the Fathers, continuing the story of bookstore owner Gabriel Knight, who by the end of the first game has reluctantly taken up "the family business of shadow-hunting"[^ref-15]. Set several months after the first game, Gabriel has moved to his ancestral castle, Schloss Ritter in Rittersberg, to write a novel[^ref-15][^ref-12], only to be drawn into a new supernatural mystery involving werewolves, the composer Richard Wagner, and King Ludwig II of Bavaria[^ref-15], whose mysterious death the investigation eventually reaches[^ref-59]. Computer Gaming World's Johnny L. Wilson declared it "a graphic adventure benchmark", and PC Gamer US wrote that it "sets a new standard — within the graphic adventure genre, at any rate — for interactive entertainment"[^ref-12].
 
 > [!info]- Game Info
 > **Developer:** Sierra On-Line[^ref-12]
@@ -115,7 +115,7 @@ The Beast Within represented a significant technical achievement in FMV gaming, 
 
 [[Robert Holmes]] composed the main themes and wrote the music for a scene from the fictional opera "Der Fluch Des Engelhart" ("The Curse of Engelhart"); Jane Jensen wrote the libretto[^ref-12][^ref-16]. Jay D. Usher, the director of music/audio, is credited with additional orchestration and arrangement[^ref-70].
 
-Roughly 90 percent of the script was shot on the sound stage, with only a few scenes filmed on location[^ref-17]; the fictional Rittersberg was modelled on Rothenburg ob der Tauber[^ref-17].
+Filming took over Sierra's new Oakhurst sound stage in May 1995[^ref-15]. Only a few scenes were shot on location; Game Developer says "roughly 90 percent of the script" would be "conjured from movie magic"[^ref-17]; the fictional Rittersberg was modelled on Rothenburg ob der Tauber[^ref-17].
 
 ### System Requirements
 
@@ -172,10 +172,10 @@ Because the actors were chroma-keyed over the backgrounds, costumer Marcelle Gra
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Retail | December 1995 | DOS/Windows | Initial US release, six CDs[^ref-15][^ref-10] |
-| Retail | July 9, 1996 | Mac OS | Macintosh release[^ref-12][^ref-57] |
+| Retail | July 1996 | Mac OS | Macintosh release; GamePen reported on July 10, 1996 that Sierra had "yesterday announced the release" for Mac[^ref-12][^ref-57] |
 | Digital | February 23, 2010 | Windows | GOG.com release[^ref-67][^ref-41] |
 | Digital (Steam) | August 29, 2016 | Windows | SteamDB lists the Steam release as August 29, 2016[^ref-74]; store lists Activision as publisher[^ref-66][^ref-74] |
-| Digital (Steam) | June 30, 1995 | Windows | Date shown on the Steam store page, which is the original release date; store lists Activision as publisher[^ref-66] |
+| Digital (Steam) | June 30, 1995 | Windows | Date shown on the Steam store page and SteamDB as the original release date; period sources date the original release to December 1995[^ref-15][^ref-66][^ref-74] |
 | Digital | April 23, 2018 | Windows | GOG internal update: DOSBox replaced with ScummVM 2.0, cloud saves enabled; existing saves incompatible[^ref-73] |
 
 ### Patches and Technical Issues
