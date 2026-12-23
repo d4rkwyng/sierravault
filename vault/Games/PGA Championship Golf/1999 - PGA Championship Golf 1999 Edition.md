@@ -10,7 +10,7 @@ series: PGA Championship Golf
 engine: Custom (TrueSwing and TriClick swing models)
 protagonist: Custom Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 description: PGA Championship Golf 1999 Edition is a 1999 Windows golf simulation
   developed by Headgate Studios and published by Sierra Sports, the sequel to Front
   Page Sports Golf, with eight courses, the TrueSwing mouse swing, ReadyPlay and a
@@ -21,7 +21,7 @@ composer: [Chuck Barth]
 ---
 # PGA Championship Golf 1999 Edition
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -68,7 +68,7 @@ The eight courses are:[^ref-1]
 - the Prince Course at Princeville Resort (Hawaii)
 - Jocassee Shoals, a fantasy course
 
-GameSpot noted that five of the real courses were carried over from Sierra's earlier golf game, and that Pasatiempo and Royal Birkdale were new.[^ref-9] Each real course opens with a short narrated introductory film.[^ref-8][^ref-13]
+GameSpot noted that five of the real courses were carried over from what it called "Sierra's Golf Pro", and that Pasatiempo and Royal Birkdale were new.[^ref-9] Each real course opens with a short narrated introductory film.[^ref-8][^ref-13]
 
 Multiplayer supports hot seat, LAN and modem play. Internet play goes only through WON.net, Sierra's online gaming service, with no direct TCP/IP support.[^ref-1][^ref-3][^ref-5][^ref-9] MobyGames gives up to four players over LAN or modem, and up to 64 on WON.net.[^ref-1] On WON.net, the Sierra Sports Golf Association (SGA) ran organized online tours and tournaments.[^ref-17][^ref-18]
 
@@ -93,7 +93,7 @@ The Course Architect lets players build their own courses. A course wizard guide
 | PC Gamer (UK) | 73%[^ref-11] |
 | Computer Games Strategy Plus | 3.5/5[^ref-5] |
 | GameRankings (aggregate) | 79.81% (16 reviews)[^ref-16] |
-| MobyGames critics (aggregate) | 78% (12 ratings)[^ref-1] |
+| MobyGames critics (aggregate) | 76% (13 ratings), as of December 23, 2026[^ref-1] |
 
 Most of the praise went to TrueSwing. William Abner of *Computer Games Strategy Plus* wrote that "PGA Championship Golf is an enigma. It has the best swing method in the industry, a powerful course designer, addictive gameplay, and yet it feels unfinished."[^ref-5] Rosano of the *Hartford Courant* wrote that "the feel of the mouse swing is truly incredible, way ahead of the competition."[^ref-14] AllGame's Michael L. House said the game "achieves what I had begun to think of as the unattainable Holy Grail of golf simulation."[^ref-7] Stephen Poole of GameSpot called it "the best implementation of this swing method I've tried."[^ref-9]
 
@@ -107,7 +107,7 @@ Other reviewers were warmer. Rob Smolka of *PC Gamer* (US) scored it 90%, within
 
 ### Modern Assessment
 
-MobyGames gave the game a Moby Score of 7.5 and a critics average of 78% from 12 ratings as of April 2026 (the score has since drifted to 7.4).[^ref-1]
+MobyGames gave the game a Moby Score of 7.5 and a critics average of 78% from 12 ratings as of April 2026; by December 23, 2026 these stood at 7.4 and 76% from 13 ratings.[^ref-1]
 
 ## Development
 
@@ -140,7 +140,7 @@ The game's tournament commentary was provided by The Golf Channel's Mark Lye and
 
 ### Technical Achievements
 
-The 1999 Edition's TrueSwing was a reworked version of the system Sierra introduced in its earlier golf game, now with vertical and horizontal modes.[^ref-9][^ref-10] The golfers were built from more than 20,000 polygons, according to GamePro.[^ref-12] *Computer Games Strategy Plus* listed these requirements:[^ref-5]
+The 1999 Edition's TrueSwing was a reworked version of the system Sierra introduced in what GameSpot called "Golf Pro", now with vertical and horizontal modes.[^ref-9][^ref-10] The golfers were built from more than 20,000 polygons, according to GamePro.[^ref-12] *Computer Games Strategy Plus* listed these requirements:[^ref-5]
 - Windows 95/98
 - 200 MHz processor
 - 32 MB RAM
@@ -182,7 +182,7 @@ The game was followed in 2000 by [[2000 - PGA Championship Golf 2000|PGA Champio
 
 ## References
 
-[^ref-1]: [MobyGames – PGA Championship Golf: 1999 Edition](https://www.mobygames.com/game/49373/pga-championship-golf-1999-edition/) – June 1, 1999 release; Headgate Studios / Sierra On-Line; the 8 courses; 12 types of play; Lye and Boone commentary; WON.net play; Moby Score 7.5; critics 78% (12); German title DSF Golf '99; description: "very much the same as the 1998 version"
+[^ref-1]: [MobyGames – PGA Championship Golf: 1999 Edition](https://www.mobygames.com/game/49373/pga-championship-golf-1999-edition/) – June 1, 1999 release; Headgate Studios / Sierra On-Line; the 8 courses; 12 types of play; Lye and Boone commentary; WON.net play; Moby Score 7.5 and critics 78% (12) in April 2026, 7.4 and 76% (13) on December 23, 2026; German title DSF Golf '99; description: "very much the same as the 1998 version"
 [^ref-2]: [Computer Games Strategy Plus – PGA Championship Golf Goes Gold (May 20, 1999)](https://web.archive.org/web/20030709063901/http://www.cdmag.com/articles/020/035/pga_championship_golf_gold.html) – gone gold; sequel to Front Page Sports: Golf; 12 types of play; enhanced TrueSwing and TriClick swing models; Mark Lye commentary
 [^ref-3]: [Computer Games Strategy Plus – PGA Championship Golf 1999 Edition Coming June 1 (May 28, 1999)](https://web.archive.org/web/20030709074407/http://www.cdmag.com/articles/020/068/pga_champ_june1.html) – North American retail by June 1; sequel to Front Page Sports: Golf
 [^ref-4]: [Computer Games Strategy Plus – Sierra Sports teams with PGA Interactive (July 13, 1998)](https://web.archive.org/web/20030523203927/http://www.cdmag.com/articles/013/053/pga_championship_golf.html) – announcement; PGA Interactive alliance; seven courses incl. Sahalee; 20,000-polygon golfers; October ship target; $29.95
