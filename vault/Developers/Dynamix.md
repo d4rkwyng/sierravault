@@ -6,12 +6,12 @@ defunct: 2001
 headquarters: "Eugene, Oregon, USA"
 notable_games: ["Red Baron", "The Incredible Machine", "Tribes"]
 parent_company: "Sierra On-Line"
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 aliases: ["games/dynamix/1989-mechwarrior"]
 ---
 # Dynamix
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -23,7 +23,7 @@ Sierra On-Line bought the company in 1990.[^ref-11][^ref-14] MobyGames' Dynamix 
 
 ### Founding and Early Years
 
-Tunnell and Slye, both University of Oregon graduates, first called the company Software Entertainment Company and renamed it Dynamix in 1984, according to MobyGames.[^ref-11] Sierra News (Summer 1990) gives a different account: the company "was founded as Dynamix Software Development in 1984" and became Dynamix, Inc. in September 1986.[^ref-26] Kevin Ryan and Richard Hicks, also UO graduates, then joined them as co-owner partners.[^ref-11][^ref-14] Slye was working on Stellar 7 when he met Tunnell, and Stellar 7 (1983) was released before the company was founded.[^ref-9][^ref-1][^ref-18] Sword of Kadash followed in 1985 for the Apple II and Commodore 64.[^ref-1]
+Tunnell and Slye, both University of Oregon graduates, first called the company Software Entertainment Company and renamed it Dynamix in 1984, according to MobyGames.[^ref-11] Sierra News (Summer 1990) gives a different account: the company "was founded as Dynamix Software Development in 1984" and became Dynamix, Inc. in September 1986.[^ref-26] Kevin Ryan and Richard Hicks, also UO graduates, then joined them as co-owner partners.[^ref-11][^ref-14] Slye was working on Stellar 7 when Slye and Tunnell met, and Stellar 7 (1983) was released before the company was founded.[^ref-9][^ref-1][^ref-18] Sword of Kadash followed in 1985 for the Apple II and Commodore 64.[^ref-1]
 
 MobyGames says Dynamix's first contract was with Electronic Arts, which led to Arcticfox (1986), and that the game "was a hit and took home the SPA's Gold Award".[^ref-11] Sierra's own 1990 profile of the company dates the Electronic Arts deal to 1985, after Sword of Kadash, and says Arcticfox sold "over 100,000 copies".[^ref-26] Before joining Sierra, Dynamix made titles published by Penguin Software, Activision, Electronic Arts and others;[^ref-18] its 1989 releases included Project Firestart, Deathtrack and David Wolf: Secret Agent.[^ref-1] MobyGames credits Dynamix as developer of F-14 Tomcat (published by Activision; Commodore 64, February 1989) and, on DOS in 1989, Ghostbusters II.[^ref-30][^ref-31]
 
@@ -39,13 +39,13 @@ After finishing Willy Beamish, Tunnell left to start Jeff Tunnell Productions in
 
 Shortly after Tunnell's return, Ken Williams sold Sierra to CUC International in 1996.[^ref-11] Ken Williams later said Randy Dersham "was the head of our Dynamix subsidiary in Oregon" and "was still running Dynamix when we sold the company".[^ref-24] CUC merged with HFS to form Cendant in December 1997, and on 20 November 1998 Cendant announced the sale of its consumer software division, Sierra included, to Havas; the sale was completed on 12 January 1999.[^ref-34][^ref-35] Havas was renamed Vivendi Universal Publishing in 2000.[^ref-25]
 
-In September 1999 a restructuring of Sierra "resulted in the end of Dynamix as a brand and a separate business entity".[^ref-11] On August 14, 2001, Sierra closed the Dynamix studio as part of its restructuring under Vivendi Universal Interactive Publishing.[^ref-1] GameSpot reported that the closure "includes lay-offs for 97 Dynamix employees".[^ref-8] Tunnell had already left Dynamix in early 2000, and in July 2000 Game Developer reported that Dynamix alumni Rick Overman, Tunnell and Tim Gift were starting GarageGames, a company for independent developers.[^ref-23][^ref-36] GarageGames later licensed the Tribes 2 engine from Sierra.[^ref-1]
+In September 1999 a restructuring of Sierra "resulted in the end of Dynamix as a brand and a separate business entity".[^ref-11] On August 14, 2001, Sierra closed the Dynamix studio as part of its restructuring under Vivendi Universal Interactive Publishing.[^ref-1] GameSpot reported that the closure "includes lay-offs for 97 Dynamix employees".[^ref-8] Shacknews posted the announcement on the evening of August 13, 2001 (US time), reporting that Sierra "announced today the closing of its Dynamix studio in Eugene, Oregon".[^ref-38] Tunnell had already left Dynamix in early 2000, and in July 2000 Game Developer reported that Dynamix alumni Rick Overman, Tunnell and Tim Gift were starting GarageGames, a company for independent developers.[^ref-23][^ref-36] GarageGames later licensed the Tribes 2 engine from Sierra.[^ref-1]
 
 ## Notable Games
 
 ### Red Baron (1990)
 
-Red Baron, a World War I flight simulation, won Computer Gaming World's 1991 Simulation of the Year award, with Damon Slye credited as designer.[^ref-27] The magazine named it to its Hall of Fame in May 1993, calling it "the high watermark of realistic air combat for many gamers", and placed it fourth in its November 1996 list of the top 150 games of all time.[^ref-28][^ref-29] Dynamix followed it with [[1997 - Red Baron II|Red Baron II]] (1997) and [[1998 - Red Baron 3D|Red Baron 3D]] (1998).
+Red Baron, a World War I flight simulation, won Computer Gaming World's 1991 Simulation of the Year award, with Damon Slye credited as designer.[^ref-27] The magazine named it to its Hall of Fame in May 1993, calling it "the high watermark of realistic air combat for many gamers", and placed it fourth in its November 1996 list of the top 150 games of all time.[^ref-28][^ref-29] Dynamix followed it with [[1997 - Red Baron II|Red Baron II]] (1997) and [[1998 - Red Baron 3D|Red Baron 3D]] (1998).[^ref-1]
 
 ### The Incredible Machine (1992)
 
@@ -61,7 +61,7 @@ Starsiege: Tribes is a team-based online shooter whose players move with jetpack
 - **[[Damon Slye]]**: co-founder and flight-simulation designer (Red Baron, Aces of the Pacific, Aces Over Europe). In 1990 Sierra described him as head of Research and Development at Dynamix and the developer of its 3Space technology.[^ref-26] He left after Aces Over Europe, in 1993 or 1994.[^ref-9]
 - **[[Kevin Ryan]]** and **Richard Hicks**: co-owner partners after the 1984 renaming.[^ref-11][^ref-14] Ryan built The Incredible Machine's engine.[^ref-21]
 - **[[Randy Dersham]]**: head of the studio at the time of Sierra's 1996 sale.[^ref-24]
-- **[[Mark Crowe]]**: the Space Quest co-creator, who designed and directed Space Quest V: The Next Mutation at Dynamix (see his page).
+- **[[Mark Crowe]]**: the Space Quest co-creator, who designed Space Quest V: The Next Mutation at Dynamix and later worked on the Earthsiege games (see his page).[^ref-37]
 
 ## Legacy
 
@@ -131,3 +131,5 @@ A selection of notable Dynamix-developed titles that have SierraVault pages, not
 [^ref-34]: [The Digital Antiquarian - The End of Sierra as We Knew It, Part 4: Chainsaw Monday](https://www.filfre.net/2025/05/the-end-of-sierra-as-we-knew-it-part-4-chainsaw-monday/) — "On November 20, 1998 … it was announced that the now-former Cendant software division had become a new subsidiary of the Vivendi empire, under the name of Havas Interactive."
 [^ref-35]: [Cendant Corporation Form 10-K for 1998 (SEC EDGAR, via Wayback)](https://web.archive.org/web/20250430200024/https://www.sec.gov/Archives/edgar/data/723612/0000950136-99-000391.txt) — "on January 12, 1999, we completed the sale of our consumer software division, Cendant Software and its subsidiaries, to Paris-based Havas SA"
 [^ref-36]: [Game Developer – Garage Games (Quang Hong, July 21, 2000)](https://www.gamedeveloper.com/game-platforms/garage-games) — "Tribes 2 veteran Rick Overman is starting a new company. Along with fellow Dynamix alumni Jeff Tunnell and Tim Gift…"; "Garage Games CEO Jeff Tunnell"
+[^ref-37]: [MobyGames – Mark Crowe (archived November 4, 2025)](https://web.archive.org/web/20251104220326/https://www.mobygames.com/person/2192/mark-crowe/) – "At Dynamix, Crowe designed Space Quest V on his own and later worked on the Earthsiege games. He stopped working for Dynamix in 1999."
+[^ref-38]: [Shacknews – Dynamix Closing Official](https://www.shacknews.com/article/15418/dynamix-closing-official) – Steve Gibson, August 13, 2001 9:27 PM: "Sierra On-Line announced today the closing of its Dynamix studio in Eugene, Oregon. 97 employees will receive competitive severance packages"
