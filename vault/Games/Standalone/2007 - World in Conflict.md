@@ -10,7 +10,7 @@ series: World in Conflict
 engine: MassTech
 protagonist: Lieutenant Parker
 sierra_lineage: Sierra Published
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 description: 'World in Conflict is a real-time tactics video game developed by Swedish
   studio Massive Entertainment and published by Sierra Entertainment under Vivendi
   Games in 2007 for Windows, set in an alternate 1989 in which the Cold War turns hot.'
@@ -18,7 +18,7 @@ tags: [2000s, sierra, world-in-conflict]
 ---
 # World in Conflict
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -90,7 +90,7 @@ PC Gamer's modern retrospective noted that "World in Conflict never quite receiv
 **Aggregate Scores:**
 - **Metacritic:** 89/100 (44 critic reviews)[^ref-27]
 - **Metacritic (Soviet Assault):** 72/100 (21 critic reviews)[^ref-14]
-- **Steam User Reviews (Steambase score):** 77/100 (World in Conflict)[^ref-60], 89/100 (Soviet Assault)[^ref-61]
+- **Steam User Reviews (Steambase score):** 77/100 from 682 reviews (World in Conflict)[^ref-60]
 - **MobyGames Critics:** 90%[^ref-18]
 - **IMDB:** 8.5/10[^ref-12]
 - **GOG.com User Reviews:** 4.3/5[^ref-3]
@@ -363,8 +363,7 @@ As one retrospective observed, World in Conflict "purposely removes resource gat
 [^ref-57]: [Wayward Strategy – Time as a Resource Part 3: World in Conflict](https://waywardstrategy.com/2015/07/20/time-as-a-resource-part-3-world-in-conflict/) – resource removal design philosophy
 [^ref-58]: [PC Gamer – Ubisoft postpones World in Conflict server shutdown after outcry](https://www.pcgamer.com/ubisoft-postpones-world-in-conflict-server-shutdown-after-outcry/) – Massive forum post on server shutdown
 [^ref-59]: [Wikipedia – Massive Entertainment](https://en.wikipedia.org/wiki/Massive_Entertainment) – headquarters in Malmö, Sweden
-[^ref-60]: [Steambase – World in Conflict Reviews](https://steambase.io/games/world-in-conflict-ad/reviews) ([archived copy](https://web.archive.org/web/20260410143426/https://steambase.io/games/world-in-conflict-ad/reviews)) – player score 77/100 (Steam app 21760)
-[^ref-61]: [Steambase – World in Conflict: Soviet Assault Reviews](https://steambase.io/games/world-in-conflict-soviet-assault/reviews) – player score 89/100 (Steam app 21910)
+[^ref-60]: [Steambase – World in Conflict Reviews](https://web.archive.org/web/20260410143426/https://steambase.io/games/world-in-conflict-ad/reviews) (archived copy, snapshot of April 10, 2026) – "Steambase Player Score of 77 / 100 . This score is calculated from 682 total reviews on Steam"; 523 positive, 159 negative (Steam app 21760)
 [^ref-62]: [WorthPlaying – 'World in Conflict' - v1.005 Patches Available NOW](https://worthplaying.com/article/2007/12/17/news/47488-world-in-conflict-v1005-patches-available-now/) – v1.005 patch, December 17, 2007
 [^ref-63]: [CNET – World in Conflict review](https://www.cnet.com/reviews/world-in-conflict-review/) – David Power, October 3, 2007; "Each of the 14 missions throughout the campaign..."
 [^ref-64]: [Metacritic – World in Conflict details and credits](https://www.metacritic.com/game/world-in-conflict/details/) – cast list: "Alec Baldwin Cast: Narrator", "Philippe Bergeron Cast: Sabatier", "Brian Bloom Cast: Drill Commander", "Erik Bolin Cast: Parker - Gamer"

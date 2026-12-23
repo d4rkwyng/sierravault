@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity and Ink
 protagonist: Tilly Appleberry
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-11'
+last_updated: '2026-12-23'
 composer: [Brandon Blume, Paul Korman, Ryan Grogan]
 description: '*Summer Daze: Tilly''s Tale* is a visual novel set at Hero University,
   designed by Lori Ann Cole and Corey Cole and released by Transolar Games on March
@@ -19,7 +19,7 @@ tags: [2020s, coles, hero-u, sierra]
 ---
 # Summer Daze: Tilly's Tale
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 
 ## Overview
@@ -93,7 +93,7 @@ Steam user reviews show a "Mixed" rating, with 69% of 13 reviews being positive[
 **Aggregate Scores:**
 - **MobyGames:** 67% (based on 3 ratings)[^ref-5]
 - **Steam:** 69% positive (13 reviews)[^ref-1]
-- **Steambase:** 62/100 (21 reviews)[^ref-16]
+- **Steambase:** 58/100 (19 reviews)[^ref-16]
 
 ## Development
 
@@ -265,7 +265,7 @@ Jimmy Maher of The Digital Antiquarian, writing about the Coles' return to game-
 [^ref-12]: [Roundtable Co-op – Launch Announcement](https://roundtablecoop.com/news/summer-daze-tillys-tale-set-for-launch/) – Corey Cole quote comparing to Sierra games, Kickstarter history
 [^ref-13]: [Steam Community – "Game crashes constantly"](https://steamcommunity.com/app/1139490/discussions/0/3803901366003291982/) – user bug reports, crash issues; opening post June 26, 2023, replies through March 22, 2024
 [^ref-15]: [Metacritic – Critic Reviews](https://www.metacritic.com/game/summer-daze-tillys-tale/critic-reviews/) – Adventure Gamers review quote, Adventure Game Hotspot score
-[^ref-16]: [Steambase – Summer Daze: Tilly's Tale](https://steambase.io/games/summer-daze-tillys-tale/reviews) – Player Score 62/100 from 21 reviews
+[^ref-16]: [Steambase – Summer Daze: Tilly's Tale](https://web.archive.org/web/20240305042729/https://steambase.io/games/summer-daze-tillys-tale) (archived copy, snapshot of March 5, 2024) – Steambase Player Score 58 / 100, calculated from 19 total reviews (11 positive, 8 negative)
 [^ref-17]: [RPGFan – Cole Interview](https://www.rpgfan.com/feature/lori-and-corey-cole-interview-on-hero-u-and-summer-daze-part-1/) – five-game Hero-U series plan, development approach quote
 [^ref-19]: [IsThereAnyDeal – Summer Daze: Tilly's Tale](https://isthereanydeal.com/game/summer-daze-tillys-tale/info/) – last Steam update 03 Jun 2026 (public branch)
 [^ref-20]: [RPGFan – Cole Interview, Part 2](https://www.rpgfan.com/feature/lori-and-corey-cole-interview-on-hero-u-and-summer-daze-part-2/) – "strip out many of the more costly and time-consuming parts", Lori wrote the game "in under a year", prank on the Headmaster and harvest festival as punishment, Ifeyo's Adventure and Sami's Story planned
