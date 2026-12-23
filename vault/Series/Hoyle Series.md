@@ -7,12 +7,12 @@ first_release: 1989
 last_release: 2016
 total_games: 50
 genre: "Card Games, Casino, Board Games, Puzzle"
-last_updated: "2026-12-09"
+last_updated: "2026-12-23"
 ---
 
 # Hoyle Series
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -98,7 +98,7 @@ Sierra reported in its Fall 1990 newsletter that Volume 1 had sold more than 250
 
 ## Commercial History
 
-After the 1996 sale of [[Sierra On-Line]] (see [[Corporate Lineage]]) the series continued under the Sierra label, with yearly releases.[^ref-1] On December 21, 2004, VU Games announced the assignment of the Hoyle games licence to [[Encore Software]], effective December 23, 2004.[^ref-18] Encore's own announcement the same day described an exclusive five-year agreement with The United States Playing Card Company, a Jarden Corporation subsidiary, giving Encore worldwide publishing rights to the Hoyle brand for PC within most retail and electronic download channels.[^ref-28] Encore (MobyGames: "Encore, Inc.", also known as Encore Software, Inc.)[^ref-11] published Hoyle titles from 2005; the *Hoyle Casino* line continued through *Hoyle Official Casino Games Collection* in 2016, which Steam shows under Encore with an October 14, 2016 release; that page (app 532950) is now unlisted on the Steam store at the publisher's request.[^ref-17][^ref-13] Encore later put its Hoyle content on Steam as the *Encore Card Games Collection* (December 19, 2019) and *Encore Casino Games Collection* (December 29, 2019).[^ref-30][^ref-31]
+After the 1996 sale of [[Sierra On-Line]] (see [[Corporate Lineage]]) the series continued under the Sierra label, with yearly releases.[^ref-1] On December 21, 2004, VU Games announced the assignment of the Hoyle games licence to [[Encore Software]], effective December 23, 2004.[^ref-18] Encore's own announcement the same day described an exclusive five-year agreement with The United States Playing Card Company, a Jarden Corporation subsidiary, giving Encore worldwide publishing rights to the Hoyle brand for PC within most retail and electronic download channels.[^ref-28] Encore (MobyGames: "Encore, Inc.", also known as Encore Software, Inc.)[^ref-11] published Hoyle titles from 2005; the *Hoyle Casino* line continued through *Hoyle Official Casino Games Collection* in 2016, which Steam shows under Encore with an October 14, 2016 release; that page (app 532950) is now unlisted on the Steam store at the publisher's request.[^ref-17][^ref-13] Encore later put its Hoyle content on Steam as the *Encore Card Games Collection* (December 20, 2019) and *Encore Casino Games Collection* (December 29, 2019).[^ref-30][^ref-31]
 
 ## Critical Reception
 
@@ -159,7 +159,7 @@ For more on the founding era, see the [[Warren Schwader]] designer page; for the
 [^ref-27]: [Hoyle Gaming (Encore) — Hoyle Swashbucklin' Slots (Wayback, July 5, 2010)](https://web.archive.org/web/20100705114633/http://www.hoylegaming.com:80/p-34-hoyle-swashbucklin-slots.aspx) — store page selling the game, "© 2010 Encore Software, Inc."
 [^ref-28]: [Encore (Navarre) press release — exclusive Hoyle licensing agreement with The United States Playing Card Company (Wayback, April 28, 2005)](https://web.archive.org/web/20050428205939/http://www.encoreusa.com:80/PressRelease/Press263.htm) — "exclusive licensing agreement with The United States Playing Card Company"; "this five-year agreement"; worldwide publishing rights to the Hoyle brand for PC
 [^ref-29]: [Steam — Hoyle Official Card Games](https://store.steampowered.com/app/397420/) — Developer Webfoot Games, publisher Viva Media; released November 18, 2015; "Over 70 new and classic card games to learn, practice and master!"
-[^ref-30]: [Steam — Encore Card Games Collection](https://store.steampowered.com/app/906240/) — Developer Webfoot, publisher Encore Software; released December 19, 2019
+[^ref-30]: [Steam — Encore Card Games Collection](https://store.steampowered.com/app/906240/) — Developer Webfoot, publisher Encore Software; store page release date December 20, 2019
 [^ref-31]: [Steam — Encore Casino Games Collection](https://store.steampowered.com/app/906250/) — Developer Webfoot, publisher Encore Software LLC; released December 29, 2019
 [^ref-32]: [Steam — Encore Classic Card Games](https://store.steampowered.com/app/1246930/) — Developer Webfoot, publisher Encore Inc.; released September 15, 2020
 [^ref-33]: [Steam — Encore Classic Casino Games](https://store.steampowered.com/app/1246940/) — Developer Encore, publisher Encore Inc.; released October 5, 2020
