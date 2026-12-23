@@ -10,17 +10,17 @@ series: David Wolf
 engine: 3Space
 protagonist: David Wolf
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 description: 'David Wolf: Secret Agent is a 1989 DOS spy action game from Dynamix, billed as an "interactive movie": a James Bond-style story told in digitized still photographs of real actors, broken up by six polygon-graphics action sequences.'
 tags: [1980s, david-wolf, sierra]
 ---
 # David Wolf: Secret Agent
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
-David Wolf: Secret Agent is a spy action game developed and published by Dynamix for DOS in December 1989[^ref-3][^ref-19][^ref-20]. Billed as an "interactive movie," the game was described by Compute! as having "the look and feel of a James Bond film"[^ref-2]. Dynamix's own designer notes describe the goal as "an adult oriented story that contained interesting characters with personalities," told with real actors photographed in an in-house image production studio[^ref-6]. Players use what Dynamix called a "VCR Interface" to fast-forward, rewind, skip scenes and adjust difficulty[^ref-2][^ref-4].
+David Wolf: Secret Agent is a spy action game developed and published by Dynamix for DOS in December 1989[^ref-3][^ref-19][^ref-20]. Billed as an "interactive movie," the game was described by Compute! as having "the look and feel of a James Bond film"[^ref-2]. Dynamix's own designer notes describe the goal as "an adult oriented story that contained interesting characters with personalities," told with real actors photographed in an in-house image production studio[^ref-6]. Players use what Dynamix called a "VCR Interface" to fast-forward, rewind, skip scenes and adjust difficulty[^ref-2][^ref-4][^ref-5].
 
 Dynamix's designer notes describe it as one of the first titles the company released as an affiliated publisher, and as "by far the biggest project Dynamix has ever developed"[^ref-6]. It was distributed by Activision[^ref-2]. According to the Dynamix wiki, it was the company's first game to use digitized actors and electronically rotoscoped animation[^ref-4]. Its action sequences were drawn in polygon-filled 3D graphics[^ref-2].
 
@@ -45,7 +45,7 @@ The game follows David Wolf, a secret agent serving an intelligence agency named
 
 The story opens on the cliffs of Dover, where Wolf is testing an armed hang glider and is attacked by Viper agents[^ref-2]. The trail then leads to a Monte Carlo casino and a long car chase. Wolf learns that the stealth fighter is to be launched from Drax Island, west of Cyprus. After his plane is sabotaged, he steals a Viper agent's parachute in mid-air and lands on a truck heading to the Viper base. There he and O'Neal take the fighter and deliver it to the USS Nimitz[^ref-9].
 
-The script mixes spy drama with jokes. Computer Gaming World's reviewer noted it calls the villain "Mr. Fatso" as a half-pun on "Vasto". He felt it never decided whether it was a Bond parody or a straight thriller[^ref-21].
+The script mixes spy drama with jokes. Computer Gaming World's reviewer noted it calls the villain "Mr. Fatso" as a half-pun on "Vasto". The review felt it never decided whether it was a Bond parody or a straight thriller[^ref-21].
 
 ## Gameplay
 
@@ -55,7 +55,7 @@ David Wolf: Secret Agent supports keyboard and mouse, with an analog joystick as
 
 ### Structure and Progression
 
-The game alternates story scenes with action sequences. The story scenes are told through digitized still photographs of the actors with text dialogue, not moving footage[^ref-5][^ref-17]. Players cannot choose the actors' dialogue or select the hero's actions[^ref-7][^ref-11]. Like a VCR, the interface can fast-forward or rewind through the story and jump to any scene[^ref-5]. A player who fails an action sequence can skip it and carry on with the story[^ref-17]. However, Collection Chamber notes that the best ending cannot be reached if this feature is used[^ref-5].
+The game alternates story scenes with action sequences. The story scenes are told through digitized still photographs of the actors with text dialogue, not moving footage[^ref-5][^ref-17]. Players cannot choose the actors' dialogue or select the hero's actions[^ref-7][^ref-11]. Like a VCR, the interface can fast-forward or rewind through the story and jump to any scene[^ref-5]. A player who fails an action sequence can skip it and carry on with the story[^ref-17]. However, Collection Chamber notes that using the VCR fast-forward or rewind means "you can't get the best ending"[^ref-5].
 
 ### Action Sequences
 
@@ -79,9 +79,9 @@ Counting the two car chases and the two parts of the skydiving scene separately,
 | Compute! #117 (Feb 1990) | Mixed (no score) | Richard Sheffield: "a hint of things to come," too short for the $49.95 price[^ref-2] |
 | Dragon #154 (Feb 1990) | 3/5 stars[^ref-9] | Hartley, Patricia and Kirk Lesser: "Amazing graphics and animation cannot save this newest release from Dynamix from receiving a mediocre rating"[^ref-11] |
 
-Computer Gaming World's Charles Ardai compared the game's structure to Ms. Pac-Man. The arcade sequences carry the play, and the story scenes act as rewards between them[^ref-21][^ref-17]. He praised the opening scene, saying it "crackles with wittier dialogue than we've seen in the last three Bond films." He found the later acting and the uncertain tone weaker[^ref-21]. He concluded that "What Dynamix has done with David Wolf, Secret Agent has probably taken the genre about as far as it can go." The genre's problem, in his view, was that it makes "games that you won't want to play or watch twice"[^ref-21].
+Computer Gaming World's Charles Ardai compared the game's structure to Ms. Pac-Man. The arcade sequences carry the play, and the story scenes act as rewards between them[^ref-21][^ref-17]. Ardai praised the opening scene, saying it "crackles with wittier dialogue than we've seen in the last three Bond films." The review found the later acting and the uncertain tone weaker[^ref-21]. Ardai concluded that "What Dynamix has done with David Wolf, Secret Agent has probably taken the genre about as far as it can go." The genre's problem, in the review's view, was that it makes "games that you won't want to play or watch twice"[^ref-21].
 
-The Games Machine's Paul Rigby was enthusiastic. He noted the 16 actors photographed on real sets and the 400 digitised screens, and he preferred the game to Cinemaware's more cartoon-like products[^ref-25]. Compute!'s Richard Sheffield praised the VCR-style interface. However, he found the game too passive and too short: he finished it in just over two hours, including replays of some sequences[^ref-2].
+The Games Machine's Paul Rigby was enthusiastic. Rigby noted the 16 actors photographed on real sets and the 400 digitised screens, and preferred the game to Cinemaware's more cartoon-like products[^ref-25]. Compute!'s Richard Sheffield praised the VCR-style interface. However, Sheffield found the game too passive and too short, finishing it in just over two hours, including replays of some sequences[^ref-2].
 
 ### The "Worst Games" Legacy
 
@@ -97,7 +97,7 @@ In its 15th anniversary issue (November 1996), Computer Gaming World ranked Davi
 | PixelatedArcade | C- | Site's own rating[^ref-14] |
 | OldGames.sk | 45% | Site's own rating[^ref-15] |
 
-The Digital Antiquarian's Jimmy Maher was unimpressed. He wrote that "To accept Dynamix's own description of David Wolf as an interactive movie is to be quite generous indeed." He described it as a non-interactive story of still images with dialog, broken up by a handful of vehicular action sequences[^ref-17]. Collection Chamber called the "Interactive Movie" label "a bit of a misnomer" but rated the car chase "by far the most playable" sequence[^ref-5].
+The Digital Antiquarian's Jimmy Maher was unimpressed. Maher wrote that "To accept Dynamix's own description of David Wolf as an interactive movie is to be quite generous indeed." Maher described it as a non-interactive story of still images with dialog, broken up by a handful of vehicular action sequences[^ref-17]. Collection Chamber called the "Interactive Movie" label "a bit of a misnomer" but rated the car chase "by far the most playable" sequence[^ref-5].
 
 ## Development
 
@@ -169,7 +169,7 @@ The designer notes in the manual reject deliberately frustrating design: "We hav
 
 ### Historical Significance
 
-Jimmy Maher calls the game "an interesting piece of gaming history." He argues that its use of digitized actors, though only in still images, presaged the full-motion-video craze of the 1990s[^ref-17].
+Jimmy Maher calls the game "an interesting piece of gaming history." Maher argues that its use of digitized actors, though only in still images, presaged the full-motion-video craze of the 1990s[^ref-17].
 
 ### Influence on Dynamix
 
