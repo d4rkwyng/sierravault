@@ -6,11 +6,11 @@ defunct: 2017
 headquarters: "Bountiful, Utah, United States (Salt Lake City from 2010)"
 notable_games: ["Front Page Sports: Golf", "PGA Championship Golf series", "Tiger Woods PGA Tour (Windows versions)"]
 parent_company: "Sierra On-Line (1996-1999); Electronic Arts (2006-2017)"
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 ---
 # Headgate Studios
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ The studio was based in Bountiful, in the Salt Lake City area. Sierra's 1998 pro
 
 Sierra bought Headgate in April 1996: Sierra's annual report for that fiscal year lists an Agreement and Plan of Merger "dated as of April 12, 1996" among Sierra, its subsidiary Birdie Acquisition Corp., Headgate, Inc. (a Utah corporation) and Headgate's shareholders.[^ref-20][^ref-19][^ref-15] According to Game Developer's "The End Game", Sierra was then expanding its Front Page Sports line: "Although Headgate had not yet shipped a game, Sierra believed that Headgate's golf technology would allow them to enter this segment of the sports market more quickly and with less risk." Headgate was paid in restricted stock, and the restrictions were lifted when Sierra was sold to CUC.[^ref-1]
 
-Headgate's first Sierra game was Front Page Sports: Golf (1997), which Sierra said had been "nearly three years in development"; it introduced Headgate's TrueSwing mouse swing.[^ref-19][^ref-21] Three add-on course disks followed in 1997: Coeur d'Alene, Black Diamond Ranch and Pasatiempo Golf Club.[^ref-29][^ref-30][^ref-31] It then developed PGA Championship Golf 1999 Edition, released in the UK as PGA Championship Golf and catalogued by MobyGames as a 1998 game.[^ref-19][^ref-21][^ref-32]
+Headgate's first Sierra game was Front Page Sports: Golf (1997), which Sierra said had been "nearly three years in development"; it introduced Headgate's TrueSwing mouse swing.[^ref-19][^ref-21] Three add-on course disks followed in 1997: Coeur d'Alene, Black Diamond Ranch and Pasatiempo Golf Club.[^ref-29][^ref-30][^ref-31] It then developed PGA Championship Golf 1999 Edition.[^ref-19][^ref-21] MobyGames also lists a separate 1998 UK release, PGA Championship Golf (common title PGA Championship Golf '99), developed by Headgate Studios Inc. and distributed by Cendant Software UK Ltd.[^ref-32]
 
 ### Return to Independence
 
@@ -41,7 +41,7 @@ No period source for the sale has been found.
 
 The vault's pages for PGA Championship Golf 2000, its Titanium Edition and the 2001 Collector's Edition all list Sierra as publisher.
 
-### Electronic Arts (2000–2017)
+### Electronic Arts (2000 onward)
 
 From 2000, Headgate worked with Electronic Arts.[^ref-19][^ref-27] Its own website said in 2007: "In 2000, Headgate Studios Teamed up with EA SPORTS", and that it had developed Tiger Woods PGA TOUR 2001 to 2006.[^ref-26] It developed every Windows version of EA Sports' Tiger Woods PGA Tour from 2000 to 2007, starting with Tiger Woods PGA Tour 2001, along with PC versions of Madden NFL and The Godfather.[^ref-19][^ref-7] GameSpot called it "the developer of the last six PC installments in the Tiger Woods PGA Tour franchise and Madden NFL 07."[^ref-24] Tiger Woods PGA Tour 2003 was nominated for the Academy of Interactive Arts & Sciences' 2003 Computer Sports Game of the Year award.[^ref-18]
 
@@ -103,4 +103,4 @@ Other work (not Sierra-published): Tiger Woods PGA Tour for Windows (EA Sports, 
 [^ref-29]: [MobyGames - Front Page Sports: Golf - Add on Course: Coeur D' Alene](https://www.mobygames.com/game/247559/front-page-sports-golf-add-on-course-coeur-d-alene/) — 1997, Windows
 [^ref-30]: [MobyGames - Front Page Sports: Golf - Add on Course: Black Diamond Ranch](https://www.mobygames.com/game/247557/front-page-sports-golf-add-on-course-black-diamond-ranch/) — 1997, Windows
 [^ref-31]: [MobyGames - Front Page Sports: Golf - Add on Course: Pasatiempo Golf Club](https://www.mobygames.com/game/247558/front-page-sports-golf-add-on-course-pasatiempo-golf-club/) — 1997, Windows
-[^ref-32]: [MobyGames - PGA Championship Golf](https://www.mobygames.com/game/32505/pga-championship-golf/) — Windows, 1998
+[^ref-32]: [MobyGames - PGA Championship Golf](https://www.mobygames.com/game/32505/pga-championship-golf/) — Windows, 1998, United Kingdom; common title "PGA Championship Golf '99"; developed by Headgate Studios Inc., distributed by Cendant Software UK Ltd.
