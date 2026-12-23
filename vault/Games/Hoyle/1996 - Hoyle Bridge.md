@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: SCI2.1
 protagonist: Player
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-23'
 aliases: ["1992 - Hoyle Bridge", "games/hoyle/1992-hoyle-bridge"]
 composer: [Johnathan Cunningham]
 description: Hoyle Bridge is a 1996 contract bridge game for Windows 3.x and Windows
@@ -20,7 +20,7 @@ tags: [1990s, hoyle-s-official-book-of-games, sci, sierra]
 ---
 # Hoyle Bridge
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -136,7 +136,7 @@ One version is a Windows 16-bit release[^ref-1], and a modern buyer reported it 
 
 ### Content Rating
 
-MobyGames lists the ESRB rating as Kids to Adults[^ref-1]. The ESRB's own database lists Hoyle Bridge (Sierra Entertainment, Windows PC) as rated E for Everyone, with no content descriptors; the entry is undated[^ref-34]. LaunchBox also gives E[^ref-24].
+MobyGames lists the ESRB rating as Kids to Adults[^ref-1]. The ESRB's own database lists Hoyle Bridge (Sierra Entertainment, Windows PC) as rated E for Everyone, with no content descriptors; the entry is undated and does not say which Hoyle Bridge release it covers[^ref-34]. LaunchBox also gives E[^ref-24].
 
 ### Easter Eggs and Trivia
 
@@ -154,7 +154,7 @@ Documented versions:
 
 ScummVM's detection entry for the Windows release lists the same `resource.aud` audio file (257,585,548 bytes, identical checksum) as Hoyle Children's Collection, the other game derived from Hoyle Classic Games[^ref-28].
 
-No exact release date has been found. MobyGames gives only the year 1996[^ref-1]. A distributor's release schedule printed in Videogame Advisor's October and November 1996 issues still listed Sierra's "Hoyle Bridge" with an estimated ship date of "Early 1997"[^ref-32][^ref-33], but Sierra's own Holiday 1996 InterAction already listed "Bridge by Hoyle" among its Sierra Originals[^ref-30]. Wikipedia's list of other games in the Hoyle's Official Book of Games series gives "Hoyle Bridge (1997)"[^ref-41].
+No exact release date has been found. MobyGames gives only the year 1996[^ref-1]. A release table printed in Videogame Advisor's October and November 1996 issues still listed Sierra's "Hoyle Bridge" with an estimated ship date of "Early 1997"[^ref-32][^ref-33], but Sierra's own Holiday 1996 InterAction already listed "Bridge by Hoyle" among its Sierra Originals[^ref-30]. Wikipedia's list of other games in the Hoyle's Official Book of Games series gives "Hoyle Bridge (1997)"[^ref-41].
 
 Hoyle Bridge should not be confused with Hoyle Bridge and Euchre, a separate two-game product that Sierra introduced in 1998 alongside Hoyle Battling Ships and War and Hoyle Hearts and Spades; InterAction noted that its bridge had four variations[^ref-38].
 
