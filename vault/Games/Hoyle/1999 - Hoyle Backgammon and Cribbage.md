@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-23'
 composer: [Evan Schiller]
 description: Hoyle Backgammon & Cribbage is a digital adaptation of two classic board
   and card games, released by Sierra On-Line in 1999 for Windows and Macintosh.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle, sierra]
 ---
 # Hoyle Backgammon & Cribbage
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -149,7 +149,7 @@ No specific technical issues or compatibility problems have been documented in a
 
 ### Easter Eggs and Trivia
 
-Earlier Hoyle titles were known for featuring humorous computer opponents drawn from other Sierra video game series, a tradition that made the games particularly appealing to Sierra fans.[^ref-3] Whether this tradition continued in Hoyle Backgammon & Cribbage is not specifically documented in available sources.
+Earlier Hoyle titles were known for featuring humorous computer opponents drawn from other Sierra video game series.[^ref-3] Whether this tradition continued in Hoyle Backgammon & Cribbage is not specifically documented in available sources.
 
 The Hoyle series utilized trademarks and designs from the Hoyle brand of playing cards under license from Brown & Bigelow.[^ref-3]
 
@@ -163,11 +163,11 @@ The credits list nine voice actors without assigning roles: Pat Cashman, Jock Bl
 
 ### Sales and Commercial Impact
 
-Hoyle Backgammon & Cribbage was released during a tumultuous period in Sierra Entertainment's history. The game arrived only weeks after the February 22, 1999 "Black Monday" (or "Chainsaw Monday") reorganization, which closed several Sierra development studios; AGDB counts about 135 jobs lost, English Wikipedia about 250.[^ref-4][^ref-30] No sales figures for the game have been documented in available sources.
+Hoyle Backgammon & Cribbage was released during a tumultuous period in Sierra Entertainment's history. Sierra Chest and Wikipedia's list of WON-enabled games date its release to March 15, 1999, a few weeks after the February 22, 1999 "Black Monday" (or "Chainsaw Monday") reorganization, which closed several Sierra development studios; AGDB counts about 135 jobs lost, English Wikipedia about 250.[^ref-6][^ref-24][^ref-4][^ref-30] GameFAQs gives May 1999 for the Macintosh release.[^ref-2][^ref-29] No sales figures for the game have been documented in available sources.
 
 ### Collections
 
-The game was part of the broader Hoyle franchise, which Sierra Entertainment developed and published from 1989 through 2003.[^ref-3] The series continued under Encore, Inc. from 2005 to 2016, eventually leading to Encore's own Classic Games series beginning in 2020.[^ref-3]
+The game was part of the broader Hoyle franchise, which Sierra On-Line began in 1989; Wikipedia credits Sierra Entertainment as developer and publisher from 1996 to 2003.[^ref-3] The series continued under Encore, Inc. from 2005 to 2016, eventually leading to Encore's own Classic Games series beginning in 2020.[^ref-3]
 
 ### Fan Projects
 
