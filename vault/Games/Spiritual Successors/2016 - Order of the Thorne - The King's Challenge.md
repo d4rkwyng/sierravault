@@ -10,7 +10,7 @@ series: Order of the Thorne
 engine: Adventure Game Studio
 protagonist: Finn the Bard
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 description: '**Order of the Thorne: The King''s Challenge** is a point-and-click
   adventure game developed by Infamous Quests and released on January 26, 2016, for
   Windows, Mac and Linux. Inspired by King''s Quest, it follows Finn the Bard through
@@ -20,7 +20,7 @@ aliases: ["games/spiritual-successors/2015-order-of-the-thorne-the-king's-challe
 ---
 # Order of the Thorne: The King's Challenge
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -113,7 +113,7 @@ Beyond the musical elements, most puzzles are conventional inventory-based ones[
 | ActionTrip | 8/10 | Listed by OpenCritic[^ref-24] |
 | Metacritic | 71 | Score shown on the Steam store listing[^ref-23] |
 | GOG.com User Reviews | 4.1/5 | Average of 128 ratings; 31 written reviews[^ref-4] |
-| IMDb | 8.2/10 | User ratings (5 votes)[^ref-17] |
+| IMDb | 7.1/10 | User ratings (8), as of December 23, 2026[^ref-17] |
 | itch.io | 4.4/5 | 11 user ratings[^ref-11] |
 | HowLongToBeat | 65% | User rating[^ref-8] |
 | MobyGames Critics | 70% | Aggregate of one critic score[^ref-1] |
@@ -122,9 +122,9 @@ Beyond the musical elements, most puzzles are conventional inventory-based ones[
 
 ### Critical Analysis
 
-The critical reception was divided. Adventure Gamers praised its faithful recreation of classic Sierra aesthetics: "this feels as much like a 1991 release as you could hope for"[^ref-6]. Hardcore Gamer's Alexander Chatziioannou found the plot, setting and central characters strong enough to keep adventure fans pleased. He also criticised the bland, padded dialogue and descriptions[^ref-10].
+The critical reception was divided. Adventure Gamers praised its faithful recreation of classic Sierra aesthetics: "this feels as much like a 1991 release as you could hope for"[^ref-6]. Hardcore Gamer's Alexander Chatziioannou found the plot, setting and central characters strong enough to keep adventure fans pleased. The review also faulted the dialogue and descriptions for "all the verbosity of a paid-by-the-word freelancer," while calling the game "a perfectly serviceable old school point 'n' click adventure" and scoring it 2.5/5[^ref-10].
 
-Cubed3's Athanasios Aravositas was more critical, giving the game only 4/10 and calling it "mediocre to the point of annoyance"[^ref-9]. GamingOnLinux's reviewer "greatly enjoyed" it and wished he could have kept playing[^ref-21].
+Cubed3's Athanasios Aravositas was more critical, giving the game only 4/10 and calling it "mediocre to the point of annoyance"[^ref-9]. GamingOnLinux's reviewer "greatly enjoyed" it and wrote, "I wished I could have continued playing when it was over"[^ref-21].
 
 ### Community Response
 
