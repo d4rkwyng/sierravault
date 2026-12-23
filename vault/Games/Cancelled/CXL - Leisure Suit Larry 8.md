@@ -10,13 +10,13 @@ series: Leisure Suit Larry
 engine: Unknown (planned 3D)
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-23'
 description: '**Leisure Suit Larry 8: Lust in Space**, also known as **Leisure Suit Larry Explores Uranus**, was Al Lowe''s planned 3D sequel to Love for Sail!, cancelled by Sierra at the end of 1998 during contract negotiations.'
 tags: [adventure, al-lowe, leisure-suit-larry, sierra, cancelled]
 ---
 # Leisure Suit Larry 8: Lust in Space
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -49,7 +49,7 @@ Eventually Larry would discover that he was being used to father a generation of
 
 ### Interface and Controls
 
-No interface design was ever published. The only surviving material is a pre-rendered test movie, but Lowe has said that "in the real game you would have been able to move the camera up, down, and all around the scene, changing angles and distance at will."[^ref-18]
+No interface design was ever published. The only surviving material is a short test movie, but Lowe has said that "in the real game you would have been able to move the camera up, down, and all around the scene, changing angles and distance at will."[^ref-18]
 
 ### Structure and Progression
 
@@ -69,7 +69,7 @@ As a cancelled game that was never released, Leisure Suit Larry 8 received no co
 
 The cancellation has been documented by preservation sites such as Unseen64, which records the game's planned 3D presentation and the surviving test renders.[^ref-1]
 
-Some reviewers of later Larry games have referenced the cancelled eighth installment. A review of *Leisure Suit Larry: Wet Dreams Don't Dry* called the modern revival "very much the Leisure Suit Larry 8 you've dreamed of and never thought you'd get to actually play."[^ref-5]
+Some reviewers of later Larry games have referenced the cancelled eighth installment. Ragequit.gr's review of *Leisure Suit Larry: Wet Dreams Don't Dry*, quoted on Metacritic, called the modern revival "very much the Leisure Suit Larry 8 you've dreamed of and never thought you'd get to actually play."[^ref-5]
 
 **Aggregate Scores:**
 - Not applicable (game was never released)
@@ -86,7 +86,7 @@ Like a cancelled Space Quest sequel of the same period, Larry 8 was to be in ful
 
 Development never progressed beyond the earliest stages. According to Unseen64, "only some very early test stuff was being done while Al Lowe waited for the project to be approved, but in the end funding was cut and the project cancelled."[^ref-1]
 
-Lowe has said the new management after the CUC acquisition wanted him to design the game without a contract, promising to "work it out later." He refused to flesh out the design until terms were agreed, and when Sierra would not negotiate, he left.[^ref-17] At the end of 1998, while the contract was still being negotiated, Sierra cancelled production, and it later told Lowe it had no plans ever to make the game.[^ref-18]
+Lowe has said the new management after the CUC acquisition wanted him to design the game without a contract, promising to "work it out later." He refused to flesh out the design until terms were agreed, and when Sierra would not negotiate, he left.[^ref-17] At the end of 1998, while the contract was still being negotiated, Sierra cancelled production, and it soon told Lowe it had no plans ever to make the game.[^ref-18]
 
 During those months, Jason Zayas, lead animator on *Love for Sail!* and *King's Quest: Mask of Eternity*, built a prototype 3D Larry. The result was a 21-second test movie, with original music by David Henry and Larry voiced by Jan Rabson, that Lowe later published as "the only fragment of *Leisure Suit Larry 8* that you will ever get a chance to see."[^ref-18]
 
@@ -134,15 +134,15 @@ As an unreleased game, Leisure Suit Larry 8 had no direct sales or commercial im
 
 The next new Larry game did not appear until 2004, when *Leisure Suit Larry: Magna Cum Laude* was released, developed by High Voltage Software.[^ref-7] It was the first game in the series without any involvement from series creator Al Lowe, and it introduced a new protagonist, Larry Lovage, Larry Laffer's nephew.[^ref-7]
 
-Lowe has written that after cancelling Larry 8, Sierra "produced some games with the Larry name without me."[^ref-18]
+Lowe has written that after cancelling Larry 8, "Years later, they produced some games with the Larry name without me."[^ref-18]
 
 ### Later Developments
 
-*Leisure Suit Larry: Box Office Bust* (2009) continued the Larry Lovage storyline, featuring voice talent including Allen Covert, Jay Mohr, Dave Attell, Shannon Elizabeth, Carmen Electra, Patrick Warburton, and Jeffrey Tambor.[^ref-8]
+*Leisure Suit Larry: Box Office Bust* (2009) again starred Larry Lovage, the protagonist of *Magna Cum Laude*,[^ref-12] with voice talent including Allen Covert, Jay Mohr, Dave Attell, Shannon Elizabeth, Carmen Electra, Patrick Warburton, and Jeffrey Tambor.[^ref-8]
 
 In 2013 Lowe returned to the series with *Leisure Suit Larry: Reloaded*, a crowdfunded remake of the first game "released in collaboration with series creator Al Lowe."[^ref-12] That year he said Leisure Suit Larry 8 was "absolutely" still in the works: "Our fans deserve to see how Larry's life plays out!"[^ref-20] No such game has been released.
 
-The series was later revived with a more traditional approach in *Leisure Suit Larry: Wet Dreams Don't Dry* (2018), developed by CrazyBunch and published by Assemble Entertainment.[^ref-5][^ref-9] Shortly before its announced removal from Steam and GOG on October 23, 2026, it held a "Very Positive" rating there, with 85% of 1,414 user reviews positive (as captured on October 9, 2026).[^ref-9][^ref-23][^ref-25] As of November 2026, its Steam store page states that the game "is no longer available on the Steam store."[^ref-26] A sequel, *Leisure Suit Larry: Wet Dreams Dry Twice*, followed in 2020.[^ref-10]
+The series was later revived with a more traditional approach in *Leisure Suit Larry: Wet Dreams Don't Dry* (2018), developed by CrazyBunch and published by Assemble Entertainment.[^ref-5][^ref-9] Shortly before its publisher removed it from Steam on October 23, 2026 (Time Extension also reported a GOG delisting; Video Games Chronicle said removal from other stores was not yet clear)[^ref-27], it held a "Very Positive" rating there, with 85% of 1,414 user reviews positive (as captured on October 9, 2026).[^ref-9][^ref-23][^ref-25] As of December 2026, its Steam store page states that the game "is no longer available on the Steam store."[^ref-26] A sequel, *Leisure Suit Larry: Wet Dreams Dry Twice*, followed in 2020.[^ref-10]
 
 ### Historical Context
 
@@ -228,6 +228,7 @@ Fan discussion has sometimes confused *Magna Cum Laude* with "Larry 8". In a 200
 
 [^ref-24]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"; asked to clean out his office
 
-[^ref-25]: [Time Extension – Get Them Now Or Never: Leisure Suit Larry's Last Releases To Be Delisted From Steam And GOG This Month](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) – Wet Dreams Don't Dry and Wet Dreams Dry Twice delisted from Steam and GOG on October 23, 2026
+[^ref-25]: [Time Extension – Get Them Now Or Never: Leisure Suit Larry's Last Releases To Be Delisted From Steam And GOG This Month](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) – Wet Dreams Don't Dry and Wet Dreams Dry Twice to be delisted from Steam and GOG on October 23 (Time Extension's report; the publisher's Steam announcement names Steam only)
 
 [^ref-26]: [Steam – Leisure Suit Larry: Wet Dreams Don't Dry](https://store.steampowered.com/app/765870/) – Store page notice: "is no longer available on the Steam store"
+[^ref-27]: [Video Games Chronicle – After the first seven Leisure Suit Larry games were delisted last year, the last two are joining them](https://www.videogameschronicle.com/news/after-the-first-seven-leisure-suit-larry-games-were-delisted-last-year-the-last-two-are-joining-them/) – "It’s not yet clear whether this means the games will also be removed from other storefronts"; earlier Larry games remained on GOG after Steam delisting
