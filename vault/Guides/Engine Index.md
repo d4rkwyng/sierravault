@@ -1,11 +1,11 @@
 ---
 title: "Engine Index"
 type: index
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 ---
 # Engine Index
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 A listing of Sierra games organized by engine, with technical specifications and compatibility information. It is not exhaustive: some vault games are not listed yet, and games whose engine no source documents are grouped at the end. Use ScummVM for most adventure games, DOSBox for simulations and sports titles.
 
@@ -90,7 +90,7 @@ First SCI version, doubling AGI's resolution with sound card support.[^ref-7]
 |------|---------|
 | Resolution | 320×200 |
 | Colors | 16 (EGA) |
-| Interface | Enhanced text parser + mouse movement |
+| Interface | Text parser[^ref-7] |
 | Audio | SCI as a whole supported a variety of sound hardware, including AdLib, Sound Blaster and Roland MT-32[^ref-7] |
 
 **Play with:** ScummVM (recommended), DOSBox
@@ -270,7 +270,7 @@ Designed by Damon Slye with David McClurg; Slye lists Stellar 7, Arcticfox, Abra
 
 ### 3-D Ultra Series
 
-No source names the engine: Sierra Chest lists the 3-D Ultra series under "Unknown/unnamed".[^ref-12]
+No source names a shared engine for the series: Sierra Chest lists the 3-D Ultra series under "Unknown/unnamed".[^ref-12] See each game page for what is documented.
 
 **Play with:** DOSBox, Windows compatibility mode
 
@@ -314,7 +314,7 @@ Papyrus used its own in-house engines; no source gives them consistent names, an
 - **1989** — [[1989 - Indianapolis 500 - The Simulation|Indianapolis 500: The Simulation]]
 - **1993** — [[1993 - IndyCar Racing|IndyCar Racing]]
 - **1994** — [[1994 - NASCAR Racing|NASCAR Racing]]
-- **1995** — [[1995 - IndyCar Racing II|IndyCar Racing II]] (DOS; reviewed in *PC Games*' December 1995 issue. MobyGames gives 1996, and the Windows 95 and Mac versions followed in 1996)[^ref-25][^ref-19]
+- **1995** — [[1995 - IndyCar Racing II|IndyCar Racing II]] (DOS; reviewed in *PC Games*. MobyGames gives 1996, and the Windows 95 and Mac versions followed in 1996)[^ref-25][^ref-19]
 - **1996** — [[1996 - NASCAR Racing 2|NASCAR Racing 2]]
 - **1997** — [[1997 - CART Racing|CART Racing]]
 - **1998** — [[1998 - Grand Prix Legends|Grand Prix Legends]]
@@ -564,7 +564,7 @@ These games were listed under an engine above in earlier versions of this index,
 [^ref-22]: [Wikipedia – Emperor: Rise of the Middle Kingdom](https://en.wikipedia.org/wiki/Emperor:_Rise_of_the_Middle_Kingdom) – "the last of the series to use the same 2D-sprite game engine as seen in the earlier titles"
 [^ref-23]: [ScummVM source – engines/gob/detection](https://github.com/scummvm/scummvm/tree/master/engines/gob/detection) – detection tables include tables_inca2.h and tables_dynasty.h; none for the first Inca
 [^ref-24]: [Wikipedia – Tribes 2](https://en.wikipedia.org/wiki/Tribes_2) – infobox "engine = Torque"; [Torque (game engine)](https://en.wikipedia.org/wiki/Torque_(game_engine)): "originally developed by Dynamix for the 2001 first-person shooter Tribes 2"
-[^ref-25]: [PC Games – IndyCar Racing 2 review by Bill Meyer, December 1995 issue (Wayback, Feb 1997)](https://web.archive.org/web/19970207065818/http://www.pcgamesmag.com/games/Dec95/indy1295.html) – filed under games/Dec95: "IndyCar Racing 2 picks up where its predecessors left off, adding a full-service garage, crisp Super VGA graphics"
+[^ref-25]: [PC Games – IndyCar Racing 2 review by Bill Meyer (Wayback, Feb 1997)](https://web.archive.org/web/19970207065818/http://www.pcgamesmag.com/games/Dec95/indy1295.html) – filed under games/Dec95: "IndyCar Racing 2 picks up where its predecessors left off, adding a full-service garage, crisp Super VGA graphics"
 [^ref-26]: [Wikipedia – Quest for Glory II: Trial by Fire](https://en.wikipedia.org/wiki/Quest_for_Glory_II:_Trial_by_Fire) – "The game's interface is a text parser"
 [^ref-27]: [ScummVM source – engines/sci/detection.cpp](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection.cpp) – under "SCI2.1 games": "hoyle5" "Hoyle Classic Games", "hoyle5bridge" "Hoyle Bridge", "hoyle5solitaire" "Hoyle Solitaire", "realm" "The Realm"; source comments "floppy is SCI1, CD SCI1.1" (sq4) and "floppy is SCI2, CD SCI2.1" (pq4)
 [^ref-28]: [ScummVM Wiki – ADL (archived May 2024)](http://web.archive.org/web/20240505215014/https://wiki.scummvm.org/index.php/ADL) – "ADL stands for 'Adventure Development Language'. It was created by Ken Williams"; "known as the Hi-Res Adventure series"; "Hi-Res Adventure #2 - Wizard and the Princess/Adventure in Serenia (1980)"
