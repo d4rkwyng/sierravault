@@ -716,7 +716,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1998** — [[1998 - Driver's Education '98|Driver's Education '98]] — Last Updated: 2026-12-23
 - **1998** — [[1998 - Grand Prix Legends|Grand Prix Legends]] — Last Updated: 2026-12-14
-- **1998** — [[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports Skiing 1999 Edition]] — Last Updated: 2026-12-12
+- **1998** — [[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports Skiing 1999 Edition]] — Last Updated: 2026-12-23
 - **1999** — [[1999 - Professional Bull Rider|Professional Bull Rider]] — Last Updated: 2026-12-14
 
 ## Space Quest

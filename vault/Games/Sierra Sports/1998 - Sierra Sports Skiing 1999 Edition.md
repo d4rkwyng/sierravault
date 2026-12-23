@@ -10,7 +10,7 @@ series: Sierra Sports
 engine: Unknown
 protagonist: Player-controlled skier
 sierra_lineage: Core Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 description: 'Sierra Sports Skiing 1999 Edition is a 1998 alpine skiing simulation
   for Windows, developed by Dynamix as a lightly updated follow-up to Front Page Sports:
   Ski Racing.'
@@ -18,7 +18,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Sierra Sports Skiing 1999 Edition
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -111,9 +111,9 @@ Modern documentation of Sierra Sports Skiing 1999 Edition is limited. The Metacr
 
 Sierra Sports Skiing 1999 Edition was one of the titles published under Sierra Sports, which Sierra had unveiled at the 1998 Daytona 500 and described as "one of Sierra's six best-selling brands"[^ref-8]. The game built upon the foundation established by Front Page Sports: Ski Racing, which Dynamix had developed and released in late 1997[^ref-2][^ref-23].
 
-A period description of the Dynamix studio, based in Eugene, Oregon, said it was known for pushing the edge of technology and created most of Sierra's simulations and sports titles[^ref-6]. The Higher Intellect Vintage Wiki's entry on Dynamix describes Red Baron II and EarthSiege 3 as works in progress. It also mentions "upcoming sequels to Trophy Bass and other Front Page Sports titles, including one on skiing"[^ref-6].
+The Higher Intellect Vintage Wiki's entry on the Dynamix studio, based in Eugene, Oregon, says it was known for pushing the edge of technology and created most of Sierra's simulations and sports titles[^ref-6]. The same entry describes Red Baron II and EarthSiege 3 as works in progress. It also mentions "upcoming sequels to Trophy Bass and other Front Page Sports titles, including one on skiing"[^ref-6].
 
-Picabo Street had already appeared in video clips in the predecessor[^ref-2], and she returned in the 1999 Edition[^ref-17].
+Picabo Street had already appeared in video clips in the predecessor[^ref-2], and PC Gamer noted that "U.S. Olympian Picabo Street has returned" for the 1999 Edition, which it called "the second skiing game Sierra has released this year"[^ref-17].
 
 ### Production
 
@@ -169,7 +169,7 @@ PC Gamer called this "pretty buggy for what is essentially a patched version of 
 
 ### Easter Eggs and Trivia
 
-- The game featured Olympic skier Picabo Street in video clips, continuing her role from the predecessor[^ref-2][^ref-17]
+- The game featured Olympic skier Picabo Street in video clips, as in the predecessor[^ref-2][^ref-17]
 - The predecessor game was later repackaged simply as "Ski Racing"[^ref-2]
 
 ## Legacy
@@ -180,7 +180,7 @@ Sierra Sports Skiing 1999 Edition does not appear to have been included in any m
 
 ### Critical Perspective
 
-Sierra Sports Skiing 1999 Edition was a Dynamix game; a period description of the studio said it created most of Sierra's simulations and sports titles[^ref-6].
+Sierra Sports Skiing 1999 Edition was a Dynamix game; the Higher Intellect Vintage Wiki says the studio created most of Sierra's simulations and sports titles[^ref-6].
 
 Computer Gaming World suggested that Papyrus, the developer of Sierra's NASCAR racing simulations[^ref-8], might have made a more realistic skiing game[^ref-2]. Reviewers of the 1999 Edition mainly objected that it was a re-release of the earlier game[^ref-16][^ref-17][^ref-19].
 
