@@ -10,13 +10,13 @@ series: Standalone
 engine: null
 protagonist: Basketball Characters
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 description: 'Bouncers is an unconventional arcade basketball game developed by Dynamix and published by Sega of America exclusively for the Sega CD in December 1994, in which players control the ball itself.'
 tags: [1990s, dynamix, sierra, standalone]
 ---
 # Bouncers
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -100,7 +100,7 @@ Contemporary magazine scores ranged from 50 to 85 on Sega Retro's 100-point conv
 |-------------|-------|----------|------|
 | Electronic Gaming Monthly | 6/10 | Review Crew (Ed Semrad, Danyon Carpenter, Al Manuel, Sushi-X, Mike Weigand) | December 1994 |
 | Game Players | 81% | Staff | March 1995 |
-| GamePro | 4.25/5 | Staff | January 1995 |
+| GamePro | 4.25/5 (MobyGames lists 90%[^ref-1]) | Staff | January 1995 |
 | Next Generation | 3/5 stars | Staff | March 1995 |
 | VideoGames | 6/10 | Gabe Soria | February 1995 |
 | Gamers (Brazil) | 3.2/5 | Staff | 1995 |
@@ -125,9 +125,10 @@ Sega Visions (December 1994/January 1995, issue #22) covered the game in its "Re
 | MobyGames Players | 3.1/5 | 2 ratings[^ref-1] |
 | MobyGames Moby Score | 6.1 | Combined[^ref-1] |
 | Sega-16 | 3/10 | Review by Doug Jackson, May 2013[^ref-3] |
+| The Video Game Critic | F | Posted 2004/5/9; "practically unplayable" (MobyGames counts it as 0%)[^ref-32] |
 | IMDb | 5.4/10 | 24 ratings, as of October 2026[^ref-10] |
 
-Doug Jackson's Sega-16 review (May 2013) described the game as "shallow and rushed," criticizing its limited content while acknowledging the amusing intro cartoons for each character.[^ref-3] He called it "a mishmash of halfhearted ideas" and wrote that "the programmers at Dynamix came up with an idea that sounded pretty good for the most part but unfortunately, they never actually developed it into anything more than a rush job of a dull game."[^ref-3] His verdict was harsh: "Bouncers is just another game that ended up in discount bins real early on and makes the Sega CD look bad. It's a rush job and unneeded filler that never should've been released in the first place."[^ref-3] (The same review text also appears on GameFAQs under the name vgc2000.[^ref-11])
+Doug Jackson's Sega-16 review (May 2013) described the game as "shallow and rushed," criticizing its limited content while acknowledging the amusing intro cartoons for each character.[^ref-3] Jackson called it "a mishmash of halfhearted ideas" and wrote that "the programmers at Dynamix came up with an idea that sounded pretty good for the most part but unfortunately, they never actually developed it into anything more than a rush job of a dull game."[^ref-3] The verdict was harsh: "Bouncers is just another game that ended up in discount bins real early on and makes the Sega CD look bad. It's a rush job and unneeded filler that never should've been released in the first place."[^ref-3] (The same review text also appears on GameFAQs under the name vgc2000.[^ref-11])
 
 Used copies still trade on the collector market.[^ref-20] One reader commenting on the Sega-16 review disagreed with its score, finding that "playing with a friend/multiplayer really adds to the quality of gameplay."[^ref-3]
 
@@ -145,7 +146,7 @@ John Garvin, who created the game's art and cartoon cutscenes, described his car
 
 The development team was led by executive producer [[Jeff Tunnell]], a Dynamix co-founder,[^ref-15] with Randy Thompson serving as producer.[^ref-1][^ref-22] The original design was by Rhett Anderson and Dave Hensley; the Sega design credit went to Anderson, John Garvin, Randy Thompson and Tim Midkiff, and Anderson was credited as lead designer.[^ref-22] Thompson, Anderson and Midkiff programmed the game, and Thompson also wrote the manual.[^ref-22] Garvin was art director, handled art and animation, and wrote and animated the character cartoons.[^ref-22] Writing in 2012, he described his Dynamix experience as "art directing games like Sega CD's Bouncers."[^ref-24]
 
-Music and sound effects are credited to Christopher Stevens, Timothy Steven Clarke, Jan Paul Moorhead, and Ken Rogers, with Joe Weber on guitar.[^ref-1][^ref-12][^ref-22] Stevens and Clarke left Dynamix in November 1994, shortly before the game's release, to establish LoudMouth, Inc., a game music production company.[^ref-2][^ref-30] Tracks from Bouncers were included on the group's 1995 album *Get Loud! vol. 1*, which Stevens and Clarke produced and which was recorded and mastered at LoudMouth Studios in Springfield, Oregon.[^ref-2][^ref-23] (That album credits Bill Barrett for "Voice Characters"; he does not appear in the game's own credits.[^ref-22][^ref-23])
+Music and sound effects are credited to Christopher Stevens, Timothy Steven Clarke, Jan Paul Moorhead, and Ken Rogers, with Joe Weber on guitar.[^ref-1][^ref-12][^ref-22] Stevens and Clarke left Dynamix in November 1994, shortly before the game's release, to establish LoudMouth, Inc., a game music production company.[^ref-2][^ref-30] Tracks from Bouncers were included on the group's 1995 album *Get Loud! vol. 1*, which Stevens and Clarke produced and which was recorded and mastered at LoudMouth Studios in Springfield, Oregon.[^ref-2][^ref-23] (That album credits Bill Barrett for "Voice Characters"; Barrett does not appear in the game's own credits.[^ref-22][^ref-23])
 
 The in-game credits also list Rob Kraft and Peter Lewis for miscellaneous art, and James Domico as QA manager; the manual credits Shawn Bird with layout.[^ref-22]
 
@@ -271,3 +272,4 @@ Bouncers is a footnote in Sierra/Dynamix history and the Sega CD library. Review
 [^ref-29]: [Compute!'s Gazette issue 49 (July 1987), archive.org](https://archive.org/details/computes.gazette) - Contents list credits "Basketball Sam & Ed" to Rhett Anderson and David Hensley, Jr. (p. 64); the program is described as "a whimsical version of one-on-one basketball"
 [^ref-30]: [Ledger Lines, vol. VIII no. 1 (February 1996), University of Oregon School of Music, Wayback copy](https://web.archive.org/web/20241111012804/https://scholarsbank.uoregon.edu/server/api/core/bitstreams/1b2f8e2e-c30a-4bce-a84a-b840d1a2eaf8/content) - Clarke and Stevens left Dynamix in November 1994 to form LoudMouth, Inc.
 [^ref-31]: [GameFan vol. 2 issue 12 (November 1994), archive.org](https://archive.org/details/GamefanVolume2Issue12November1994) - Bouncers preview signed "Mr Goo"; the issue's letters page points to "Bouncers (pg. 58)"
+[^ref-32]: [The Video Game Critic, Sega CD review](https://videogamecritic.com/segacdbb.htm) - Bouncers, Grade: F, Publisher: Sega (1994), Posted: 2004/5/9: "I was hoping Bouncers could deliver on its bizarre premise, but it's practically unplayable."
