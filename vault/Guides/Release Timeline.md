@@ -1,13 +1,13 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
-Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—473 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
+Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Welcome to Sierra Vault"
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 ---
 # Welcome, Fellow Adventure Seeker
 <img src="sg-logo-roger-graham-400x400.webp" alt="Sierra Vault" width="200" style="float: right; margin: 0 0 10px 10px;">
@@ -8,7 +8,7 @@ Pull up a pixelated barstool and mind the slime on the floor—this vault is the
 
 From the parser-driven adventures of the 1980s through the multimedia extravaganzas of the 1990s, this archive documents Sierra's complete legacy—flagship series, hidden gems, acquired studios like Dynamix and Impressions, fan remakes, and spiritual successors from Sierra alumni still making games today.
 
-> **486 games** · **57 designers** · **46 years of history (1980–2026)** · **24,000+ research sources** · **median 26 citations per game page**
+> **486 games** · **57 designers** · **46 years of history (1980–2026)** · **24,000+ research sources** · **median 27 citations per game page**
 
 ## Quick Links
 
@@ -78,7 +78,7 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 > | Date | Project | Team | Status |
 > |------|---------|------|--------|
 > | Dec 2026 | [[Questing for Glory (Book)\|Questing for Glory]] (book) | Jason Mical / Bitmap Books | Announced — 536-page history of the Quest for Glory series, out February 1, 2027 |
-> | Nov 2026 | [[Sierra Documentary - Legends of Adventure\|Legends of Adventure]] | Documentary team | Update: animated AGI-style vignettes, CNN archive footage licensed, picture lock targeted by year-end |
+> | Dec 2026 | [[Sierra Documentary - Legends of Adventure\|Legends of Adventure]] | Documentary team | Update: film entering the final stages of post-production; first private backer screening set for March 6, 2027 (see [[News & Updates]]) |
 > | Oct 2026 | Sierra Quest | Point and Click Studios (Craig Harman) | Released Oct 31 — free, unofficial fan-made crossover adventure |
 > | Oct 2026 | [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry\|Wet Dreams Don't Dry]] & [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice\|Wet Dreams Dry Twice]] | Assemble Entertainment | Delisted from Steam and GOG (Oct 23) |
 > | Oct 2026 | [[Space Quest Series\|Space Quest]] (new game) | Guillotine Games / MMMera, Inc. | Announced Oct 12 — original game with a new hero; Steam lists it as coming soon |
@@ -116,7 +116,7 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 
 | Guide | Description |
 |-------|-------------|
-| [[Release Timeline]] | 473 entries from 1980–2026, chronologically |
+| [[Release Timeline]] | 470 entries from 1980–2026, chronologically |
 | [[Engine Index]] | AGI, SCI0–SCI32, Dynamix engines, modern Unity/Unreal |
 | [[Platform Guide]] | DOS, Windows, Mac, Amiga, consoles, and how to play today |
 | [[Buying Guide]] | GOG, Steam, Game Pass Retro Classics, collectors |
@@ -128,7 +128,7 @@ From the parser-driven adventures of the 1980s through the multimedia extravagan
 
 ## About This Archive
 
-Every page follows a consistent structure—overview, story, gameplay, development, reception, legacy, and references—so you always know where to look. Game pages carry a **median of 26 citations** (most have 15 or more) from MobyGames, Wikipedia, fan wikis, magazine scans, interviews, and contemporary reviews.
+Every page follows a consistent structure—overview, story, gameplay, development, reception, legacy, and references—so you always know where to look. Game pages carry a **median of 27 citations** (most have 15 or more) from MobyGames, Wikipedia, fan wikis, magazine scans, interviews, and contemporary reviews.
 
 > [!tip] Where This Came From
 > SierraVault grew out of **Sierra Classic Gaming**, my first Sierra fan site back in 2013. You can still see its animated [[splash|splash screen]], and the original site is preserved at **[old.sierraclassicgaming.com](https://old.sierraclassicgaming.com)**.
