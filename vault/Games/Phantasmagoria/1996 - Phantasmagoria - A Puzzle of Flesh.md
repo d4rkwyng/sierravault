@@ -10,13 +10,13 @@ series: Phantasmagoria
 engine: SCI32
 protagonist: Curtis Craig
 sierra_lineage: Core Sierra
-last_updated: '2026-12-01'
+last_updated: '2026-12-23'
 description: "Phantasmagoria: A Puzzle of Flesh is a 1996 psychological horror adventure game from Sierra On-Line, designed by Lorelei Shannon. It shares only its name with Roberta Williams' 1995 game Phantasmagoria."
 tags: [1990s, adventure, phantasmagoria, sci, sierra]
 ---
 # Phantasmagoria: A Puzzle of Flesh
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -57,7 +57,7 @@ Much of the game's running time is spent watching video rather than playing; Adv
 
 ### Puzzles and Mechanics
 
-The puzzle design in A Puzzle of Flesh received significant criticism from reviewers, with many describing the challenges as illogical or frustrating[^ref-29]. One reviewer specifically cited "one of the most irrational puzzles I've ever seen" involving Curtis's wallet being found under his sofa[^ref-30]. The game prioritizes cinematic presentation over traditional adventure game mechanics, leading to complaints that it felt more like watching a movie than playing a game[^ref-31].
+The puzzle design in A Puzzle of Flesh received significant criticism from reviewers, with several describing the challenges as illogical or frustrating[^ref-29][^ref-24][^ref-30]. One reviewer specifically cited "one of the most irrational puzzles I've ever seen" involving Curtis's wallet being found under his sofa[^ref-30]. The game prioritizes cinematic presentation over traditional adventure game mechanics, leading to complaints that it felt more like watching a movie than playing a game[^ref-31].
 
 The inventory is kept along the bottom of the screen, and Adventure Gamers found its inventory puzzles "just as simple and painless" as the rest of the game, with the answer "always the most obvious"[^ref-32]. Game Revolution called most puzzles "straight-forward password-key-inventory puzzles", the exception being a final mechanical puzzle "whose elements aren't all highlighted by cursor sweeping"[^ref-33]. Adventure Gamers summed the game up as "very easy and never really challenging"[^ref-34].
 
@@ -65,7 +65,7 @@ The inventory is kept along the bottom of the screen, and Adventure Gamers found
 
 ### Contemporary Reviews
 
-Phantasmagoria: A Puzzle of Flesh received largely negative reviews from critics. In a review published in 2000, GameSpot gave the game a harsh 3.7/10, with reviewer Ron Dulin stating, "As the credits rolled, all I felt was regret - regret that I had spent a good chunk of my life in this ugly world, with annoying, unappealing characters and their silly problems"[^ref-35]. The review particularly criticized the story quality, noting that "technical achievements don't amount to much when it seems like the story was written for the Halloween issue of a junior high school newspaper"[^ref-36].
+Phantasmagoria: A Puzzle of Flesh received largely negative reviews from the English-language press, though several European magazines scored it much higher; MobyGames' critic average is 63% from 32 ratings.[^ref-90] In a review published in 2000, GameSpot gave the game a harsh 3.7/10, with reviewer Ron Dulin stating, "As the credits rolled, all I felt was regret - regret that I had spent a good chunk of my life in this ugly world, with annoying, unappealing characters and their silly problems"[^ref-35]. *Next Generation* was milder, giving it three stars out of five: "A Puzzle of Flesh is entertaining, but offers little that's new in terms of gameplay, and in the scheme of things, little you won't have seen in terms of content."[^ref-89] The review particularly criticized the story quality, noting that "technical achievements don't amount to much when it seems like the story was written for the Halloween issue of a junior high school newspaper"[^ref-36].
 
 In the March 1997 issue of Computer Gaming World, Petra Schlunk wrote that "if one can grace this morally reprehensible product with such happy terms as 'play' and 'game,' is extremely unpleasant," and closed: "You have been duly warned."[^ref-78]
 
@@ -78,6 +78,7 @@ In the March 1997 issue of Computer Gaming World, Petra Schlunk wrote that "if o
 | Game Revolution | C- | Described as "short and meaningless"[^ref-39] |
 | Adventure Classic Gaming | 2/5 | Called it a "failed effort"[^ref-40] |
 | Just Adventure | B- | Acknowledged as "guilty pleasure"[^ref-41] |
+| Next Generation (March 1997) | 3/5 | "Entertaining, but offers little that's new"[^ref-89] |
 
 ### Modern Assessment
 
@@ -141,7 +142,7 @@ The video files were stored as DUK (Duck) movies, played in 16-bit color under W
 | French and German | After the US release | PC | Re-dubbed French and German versions were made after the US release (Sierra Chest)[^ref-13]. Wikipedia lists the European release as 1997[^ref-1]; German Wikipedia says the German version appeared in autumn 1996[^ref-83] |
 | Mac CD | Mid-February 1997 (planned) | Macintosh | Sierra's December 1996 page listed a Macintosh CD as "available mid-February 1997"; MobyGames records only DOS and Windows releases[^ref-69][^ref-9] |
 | GOG | March 2, 2010 | Windows | Digital release; PCGamingWiki's release-date table gives March 2, 2010, under its own label "Windows (ScummVM)", and cites a GOG.com new-release post[^ref-62] |
-| Steam | August 29, 2016 | Windows | Digital release published by Activision, sold as Phantasmagoria 2: A Puzzle of Flesh; Steam's store data gives August 29, 2016, while the store page itself displays December 3, 1996 as the release date[^ref-87][^ref-88] |
+| Steam | August 29, 2016 | Windows | Digital release published by Activision, sold as Phantasmagoria 2: A Puzzle of Flesh; MobyGames' release list gives August 29, 2016, while the Steam store page itself displays December 3, 1996 as the release date[^ref-87][^ref-88] |
 
 ## Legacy
 
@@ -244,5 +245,7 @@ The Sierra Chest lists the game as also included in the compilation Phantasmagor
 [^ref-84]: https://web.archive.org/web/20101126155915/http://anthonylarme.tripod.com/phantas/p2intls.html - Lorelei Shannon email interview, conducted January to August 1997 (Wayback copy of a fan site): "I was the first"; script originally "five hundred pages", "a little over two hundred" shot; "There was no plan to ship on 7 CDs"
 [^ref-85]: https://web.archive.org/web/20221202035600/https://www.mobygames.com/developer/sheet/view/developerId,3683/ - MobyGames Andy Hoyos credit sheet (Wayback, December 2022): Phantasmagoria: A Puzzle of Flesh, "Director" and "Creature Design"
 [^ref-86]: https://web.archive.org/web/19971022230858/http://www.game-revolution.com/games/pc/p2.htm - Game Revolution review: "you suggest a topic using an inventory item"; a button is needed "to initiate a certain topic of conversation" at the psychiatrist's office
-[^ref-87]: https://store.steampowered.com/api/appdetails?appids=501970&cc=us&l=english - Steam store data: "Phantasmagoria 2: A Puzzle of Flesh", release date "Aug 29, 2016", publisher Activision, Windows
+[^ref-87]: https://www.mobygames.com/game/1216/phantasmagoria-a-puzzle-of-flesh/releases/ - MobyGames releases: "Aug 29, 2016" row, Published by Activision Publishing, Inc., Distributed by Valve Corporation, Comments "Steam re-release"
 [^ref-88]: https://store.steampowered.com/app/501970/ - Steam store page: Phantasmagoria 2: A Puzzle of Flesh, publisher Activision, release date displayed as "Dec 3, 1996"
+[^ref-89]: https://archive.org/details/NEXT_Generation_27 - Next Generation #27 (March 1997), p. 98, "Skin Deep": unsigned review, three stars of five
+[^ref-90]: https://www.mobygames.com/game/1216/phantasmagoria-a-puzzle-of-flesh/reviews/ - MobyGames critic list: "Average score: 63% (based on 32 ratings)" (December 2026)

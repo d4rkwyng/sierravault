@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: '2026-12-22'
+last_updated: '2026-12-23'
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Vault Navigation
 
@@ -648,7 +648,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Phantasmagoria
 
 - **1995** — [[1995 - Phantasmagoria|Phantasmagoria]] — Last Updated: 2026-12-07
-- **1996** — [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria: A Puzzle of Flesh]] — Last Updated: 2026-12-01
+- **1996** — [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria: A Puzzle of Flesh]] — Last Updated: 2026-12-23
 
 ## Pharaoh
 
