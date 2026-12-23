@@ -22,7 +22,7 @@ tags: [adventure, order-of-the-thorne, sierra]
 
 ## Overview
 
-**Order of the Thorne: Fortress of Fire** is an unreleased point-and-click adventure game developed by [[Infamous Quests]], intended as the second and likely final installment in the *Order of the Thorne* fantasy anthology series[^ref-1]. First announced in 2015 after a successful Kickstarter campaign that raised $30,943 (Wikipedia gives $30,944) plus additional funds via PayPal[^ref-23][^ref-7], the game was billed as "the thrilling conclusion" to *The King's Challenge* (2016), set in the fantasy realm of Uir[^ref-3][^ref-20].
+**Order of the Thorne: Fortress of Fire** is an unreleased point-and-click adventure game developed by [[Infamous Quests]], intended as the second and likely final installment in the *Order of the Thorne* fantasy anthology series[^ref-1][^ref-12]. First announced in 2015 after a successful Kickstarter campaign that raised $30,943 (Wikipedia gives $30,944) plus additional funds via PayPal[^ref-23][^ref-7], the game was billed as "the thrilling conclusion" to *The King's Challenge* (2016), set in the fantasy realm of Uir[^ref-3][^ref-20].
 
 The game represents a significant departure from its predecessor, shifting focus from Finn the Bard to a new protagonist named Patrick, a young squire serving under the veteran knight Sir Caradoc of the Order of the Thorne[^ref-4]. Its itch.io page still carries a banner reading "Coming in 2020"[^ref-3], but it has remained in development limbo for years, with the developer acknowledging in October 2025 that significant work remains to complete the project[^ref-5].
 
