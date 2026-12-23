@@ -10,14 +10,14 @@ series: None
 engine: Torque
 protagonist: Unnamed pilot
 sierra_lineage: Alumni Project
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 composer: []
 description: 'Ace of Aces is a browser-based World War I flight combat game developed by Mad Otter Games and designed by Damon Slye, co-founder of Dynamix and creator of the Red Baron and Aces of the Pacific series.'
 tags: [2000s, flight-sim, damon-slye, browser-game, alumni-project, mad-otter-games, wwi]
 ---
 # Ace of Aces
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Ace of Aces is a 2008 browser-based World War I dogfighting game developed by Ma
 
 Ace of Aces marked Slye's return to game development after a 12-year hiatus[^ref-9][^ref-23]. Having left Dynamix in 1994, he earned a degree in mathematics and learned to fly[^ref-1][^ref-9][^ref-7]. He founded Mad Otter Games in 2007 with ex-Dynamix employees; the studio is based in Eugene, Oregon[^ref-7][^ref-9][^ref-18]. Polygon describes Ace of Aces as one of the studio's "fairly low budget titles", "a multiplayer flight-sim"[^ref-9]. In 2013 Mad Otter described its planned Red Baron as the successor to Ace of Aces, one that would "still feature multiplayer world war one air combat"[^ref-36].
 
-The game was part of InstantAction's catalogue, with single-player tutorials and multiplayer battle modes[^ref-10]. InstantAction took its game portal offline in March 2010 and announced it was "winding down" operations on November 11, 2010[^ref-10]. Mad Otter announced plans to re-release the game[^ref-10], but as of November 2026 the game is not sold on Steam or GOG.
+The game was part of InstantAction's catalogue, with single-player tutorials and multiplayer battle modes[^ref-10]. InstantAction took its game portal offline in March 2010 and announced it was "winding down" operations on November 11, 2010[^ref-10]. Mad Otter announced plans to re-release the game[^ref-10], but as of December 2026 the game is not sold on Steam or GOG.
 
 > [!info]- Game Info
 > **Developer:** Mad Otter Games[^ref-10]
@@ -102,7 +102,7 @@ Slye left Dynamix in 1994[^ref-1]. During the 12 years he spent away from games,
 
 Slye himself places his return around 2007: "It was a pretty good life. It was fun until about 2007. Then I just got bored. I thought, what's the point? This is dumb. I miss making games. I like working with a team of creative people."[^ref-9]
 
-Polygon says the turning point came "just before 2007". a chance encounter in Eugene, Oregon with his former Dynamix partner Jeff Tunnell led to a new start. "I yelled out the window, 'Hey Jeff!'" Slye recalled. "And he replied, 'Hey Damon, want to make games again?'"[^ref-6]
+Polygon says the turning point came "just before 2007": a chance encounter in Eugene, Oregon with his former Dynamix partner Jeff Tunnell led to a new start. "I yelled out the window, 'Hey Jeff!'" Slye recalled. "And he replied, 'Hey Damon, want to make games again?'"[^ref-6]
 
 Slye founded Mad Otter Games in 2007 with ex-Dynamix employees[^ref-6][^ref-18]. The studio is based in Eugene, Oregon[^ref-7][^ref-9], the city where Dynamix had its headquarters from its founding until Sierra closed it in 2001[^ref-8]. Wikipedia gives Dynamix's founding year as 1984[^ref-8], while Mad Otter's own biography of Slye says he co-founded the company in 1983[^ref-7]. In a 2008 studio bio, Slye wrote: "After a twelve year hiatus from game development, I've returned."[^ref-23]
 
@@ -126,11 +126,11 @@ On November 11, 2010, InstantAction announced it was "winding down" operations[^
 
 ### Re-release Efforts
 
-Wikipedia reports that Mad Otter Games planned to re-release Ace of Aces after InstantAction's closure[^ref-10]. The game's website, aceofacesgame.com, posted its first news item on November 17, 2010: "the website is ready to take her maiden flight!"[^ref-11] The game is not sold on Steam or GOG as of November 2026, and no physical releases are known.
+Wikipedia reports that Mad Otter Games planned to re-release Ace of Aces after InstantAction's closure[^ref-10]. The game's website, aceofacesgame.com, posted its first news item on November 17, 2010: "the website is ready to take her maiden flight!"[^ref-11] The game is not sold on Steam or GOG as of December 2026, and no physical releases are known.
 
 ### Technical Achievements
 
-InstantAction games ran on a cross-browser 150k custom plugin, not on Flash or Silverlight, downloaded once and shared by every game on the platform. TechCrunch said the games looked "more like Xbox or PC games"[^ref-15]. The platform broke game downloads into small "chunks" that streamed to disk in the background, so players could start playing much sooner than with an ordinary download[^ref-10]. Giant Bomb lists Ace of Aces as built on GarageGames' Torque engine[^ref-32][^ref-33]. Torque was originally developed by Dynamix for *Tribes 2* and was licensed by GarageGames, a company formed by many members of the Tribes 2 team[^ref-13].
+InstantAction games ran on a cross-browser 150k custom plugin, not on Flash or Silverlight, downloaded once and shared by every game on the platform. TechCrunch said the games looked "more like Xbox or PC games"[^ref-15]. The platform broke game downloads into small "chunks" that streamed to disk in the background, so players could start playing much sooner than with an ordinary download[^ref-10]. Giant Bomb lists Ace of Aces as built on GarageGames' Torque engine[^ref-32][^ref-33]. Torque was originally developed by Dynamix for *Tribes 2*[^ref-13]; "some of the core Dynamix members started GarageGames" and negotiated with Sierra for the Tribes 2 engine source code[^ref-8].
 
 IAC's launch announcement said InstantAction would offer games "with core-oriented mechanics and high-end visuals"[^ref-2].
 
@@ -168,7 +168,7 @@ The connections:
 ## Downloads
 
 > [!warning] Unavailable
-> Ace of Aces is no longer available to play. It was offered through InstantAction's browser platform, which took its game portal offline in March 2010 and wound down operations in November 2010[^ref-10]. It is not sold on Steam or GOG as of November 2026, and no physical releases are known.
+> Ace of Aces is no longer available to play. It was offered through InstantAction's browser platform, which took its game portal offline in March 2010 and wound down operations in November 2010[^ref-10]. It is not sold on Steam or GOG as of December 2026, and no physical releases are known.
 
 **Purchase / Digital Stores**
 
@@ -176,7 +176,7 @@ The connections:
 
 ## See Also
 
-Ace of Aces sits within the broader **Sierra diaspora** of post-Sierra projects by alumni of the original studios. As a Damon Slye / Dynamix alumni production, it shares lineage with Slye's classic flight sims, and as a 21st-century spiritual successor to Sierra-era work it sits alongside other independent revivals from former Sierra developers. The list below groups direct flight-sim antecedents from Slye's Dynamix career together with chronological siblings in the Spiritual Successors line.
+Ace of Aces is one of several post-Sierra projects by alumni of the original studios. As a Damon Slye / Dynamix alumni production, it shares lineage with Slye's classic flight sims, and it sits alongside other independent games from former Sierra developers. The list below groups direct flight-sim antecedents from Slye's Dynamix career together with chronological siblings in the Spiritual Successors line.
 
 **Direct lineage — Damon Slye / Dynamix flight sims**
 
