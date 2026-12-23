@@ -10,7 +10,7 @@ series: Gobliiins
 engine: Adventure Game Studio
 protagonist: Oups, Asgard, and Ignatius
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-07'
+last_updated: '2026-12-23'
 description: 'Gobliiins 5: The Morgloton Invasion (titled GOBLiiiNS5 on Steam) is a 2D
   point-and-click adventure game by Pierre Gilhodes, released in 2023 as the first
   new Gobliiins game since 2009.'
@@ -18,15 +18,15 @@ tags: [2020s, adventure, coktel, gobliiins, puzzle, sierra]
 ---
 # Gobliiins 5: The Morgloton Invasion
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
-Gobliiins 5: The Morgloton Invasion (stylized as GOBLiiiNS5) is a 2D point-and-click adventure game released in 2023, the first new entry in the Gobliiins series since the 3D Gobliiins 4 of 2009[^ref-1][^ref-25]. It was made independently by [[Pierre Gilhodes]], the artist and co-creator behind the original Coktel Vision games, and self-published under his Schnibble Productions label[^ref-20]; Coktel Vision itself had long since closed[^ref-11]. Development was crowdfunded through campaigns on Ulule and Kickstarter in 2022[^ref-2][^ref-26]. The game brings back the three goblins of the 1991 original—Oups, Asgard, and Ignatius—on a mission to find the source of a magic ray that turns people into anthropomorphic potatoes[^ref-1].
+Gobliiins 5: The Morgloton Invasion (stylized as GOBLiiiNS5) is a 2D point-and-click adventure game released in 2023, the first new entry in the Gobliiins series since the 3D Gobliiins 4 of 2009[^ref-1][^ref-25]. It was made independently by [[Pierre Gilhodes]], the artist and co-creator of the original Gobliiins series[^ref-1][^ref-5], and self-published under the Schnibble Productions label[^ref-20]; Coktel Vision itself had long since closed[^ref-11]. Development was crowdfunded through campaigns on Ulule and Kickstarter in 2022[^ref-2][^ref-26]. The game brings back the three goblins of the 1991 original—Oups, Asgard, and Ignatius—on a mission to find the source of a magic ray that turns people into anthropomorphic potatoes[^ref-1].
 
 Following the series' naming convention, the three 'i's in the title match the number of goblins the player controls[^ref-3]. The player directs one goblin at a time and switches between them, with each goblin bringing different abilities to the puzzles[^ref-1][^ref-5]. The game was first released on itch.io on May 2, 2023[^ref-34][^ref-8] and on Steam on July 20, 2023[^ref-1][^ref-15][^ref-20]. Unlike the poorly received 3D Gobliiins 4, it returns to the series' 2D look, with hand-drawn art at 640×480[^ref-2][^ref-5].
 
-The game was largely a solo effort, with Gilhodes handling the scenario, graphics, animation and programming in the Adventure Game Studio engine[^ref-8]. Fans on forums noted that he was not a programmer by trade[^ref-6]. As one itch.io commenter put it, "I honestly can't believe I got to play a new Gobliiins game after 30 years - very very happy!"[^ref-7]
+The game was largely a solo effort, with Gilhodes handling the scenario, graphics, animation and programming in the Adventure Game Studio engine[^ref-8]. Fans on forums noted that he was not a programmer[^ref-2][^ref-6]. As one itch.io commenter put it, "I honestly can't believe I got to play a new Gobliiins game after 30 years - very very happy!"[^ref-7]
 
 > [!info]- Game Info
 > **Developer:** [[Pierre Gilhodes]][^ref-20]
@@ -62,7 +62,7 @@ The game is divided into four parts of four levels each, for sixteen levels in t
 - **Part 3:** Morglot's kitchen, laboratory and memories; described by one forum player as the game's peak[^ref-14][^ref-16]
 - **Part 4:** Begins in the greenhouse and ends with "The Wedding of the King"[^ref-14]
 
-One forum player estimated 30 to 60 minutes per level and roughly 10 hours in total, similar to Gobliins 2[^ref-16]. Jefklak's Codex likewise counted "10 hours of head scratching"[^ref-5]. The game continues the series' tradition of no game over: failed experiments do not kill the goblins[^ref-1][^ref-25].
+Forum players estimated 30 to 60 minutes per level and roughly 10 hours in total, similar to Gobliins 2[^ref-16]. Jefklak's Codex likewise counted "10 hours of head scratching"[^ref-5]. The game continues the series' tradition of no game over: failed experiments do not kill the goblins[^ref-1][^ref-25].
 
 ### Puzzles and Mechanics
 
@@ -78,7 +78,7 @@ One Steam reviewer found the puzzles "logical and not to difficult" [sic][^ref-1
 
 Gobliiins 5 was received warmly by long-time fans of the series. Riot Pixels (Oleg Zaitsev, November 11, 2023) gave it 65%. The review summed it up as, in translation, "a curiosity from a half-forgotten era. Even if its puzzles aren't always logical, a seasoned adventurer will hardly regret a few evenings spent in its company"[^ref-25]. It criticised the abrupt story, the lack of saving within levels, the sparse animation and the rough English translation[^ref-25].
 
-Steam user reviews praised the game's faithfulness to the original trilogy. One reviewer wrote: "What an amazing game. It has the exact feel like the first three Gobliiins (haven't played 4 yet). It's funny, the puzzles are logical and not to difficult and the story is nice"[^ref-17]. Another wrote that it "feels unpolished on first glance but its a truly fun game and harks back to my childhood with GOBLIINS 3"[^ref-24]. On Steam, 92% of 71 user reviews are positive (November 2026), and on itch.io the game is rated 4.9 out of 5 from 40 ratings[^ref-10][^ref-20].
+Steam user reviews praised the game's faithfulness to the original trilogy. One reviewer wrote: "What an amazing game. It has the exact feel like the first three Gobliiins (haven't played 4 yet). It's funny, the puzzles are logical and not to difficult and the story is nice"[^ref-17]. Another wrote that it "feels unpolished on first glance but its a truly fun game and harks back to my childhood with GOBLIINS 3"[^ref-24]. On Steam, 91% of 72 user reviews are positive (December 2026), and on itch.io the game is rated 4.9 out of 5 from 40 ratings[^ref-10][^ref-20].
 
 ### Modern Assessment
 
@@ -88,7 +88,7 @@ A comment on Gobliiins 5's GOG.com wishlist page read: "This is a perfect match 
 
 **Scores:**
 - **Riot Pixels:** 65%[^ref-25]
-- **Steam:** 92% positive of 71 user reviews (November 2026)[^ref-20]
+- **Steam:** 91% positive of 72 user reviews (December 2026)[^ref-20]
 - **itch.io:** 4.9/5 from 40 user ratings[^ref-10]
 
 ## Development
@@ -149,7 +149,7 @@ Gilhodes released post-launch updates, for example fixing a major bug in Part 3'
 ### Easter Eggs and Trivia
 
 - The number of 'i's in each Gobliiins title matches the number of playable goblins, so this fifth game, with three goblins, has three 'i's[^ref-3]
-- Gilhodes self-publishes under the name Schnibble Productions, which shares the word "Schnibble" with his earlier Coktel game Woodruff and the Schnibble of Azimuth[^ref-1][^ref-20]
+- Gilhodes self-publishes under the name Schnibble Productions, which shares the word "Schnibble" with Gilhodes's earlier Coktel game Woodruff and the Schnibble of Azimuth[^ref-1][^ref-20]
 - The first part of the game is a free download, serving both as a demo and as the full first quarter of the game[^ref-8][^ref-16]
 - After the game's release, Gilhodes announced a sixth game, Gobliins 6, starring Fingus and Winkle from Gobliins 2; it was released in February 2026[^ref-1][^ref-2][^ref-28]
 
@@ -171,7 +171,7 @@ In May 2026, Red Art Games released the Gobliiins Collection for PlayStation 5, 
 
 ### Fan Projects
 
-Because the game was built in Adventure Game Studio, it can be played through ScummVM on platforms beyond Windows, including macOS, Linux, Android and iOS[^ref-1]. A fan made an unofficial Mac port of the demo using a modified ScummVM 2.7.0. It ran on Intel Macs with macOS 10.13 and later, and the porter hoped to add Mac OS X 10.9, Apple Silicon and PowerPC builds later[^ref-21]. He wrote: "I love all platforms equally and if I ever have the luck of being hired as a ports wizard in an official capacity... I'll do my darndest to deliver really optimized experiences for everybody"[^ref-21].
+Because the game was built in Adventure Game Studio, it can be played through ScummVM on platforms beyond Windows, including macOS, Linux, Android and iOS[^ref-1]. A fan made an unofficial Mac port of the demo using a modified ScummVM 2.7.0. It ran on Intel Macs with macOS 10.13 and later, and the porter hoped to add Mac OS X 10.9, Apple Silicon and PowerPC builds later[^ref-21]. The porter wrote: "I love all platforms equally and if I ever have the luck of being hired as a ports wizard in an official capacity... I'll do my darndest to deliver really optimized experiences for everybody"[^ref-21].
 
 ### Related Publications
 
