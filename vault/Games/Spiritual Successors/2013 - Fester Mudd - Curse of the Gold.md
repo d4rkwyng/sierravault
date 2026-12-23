@@ -10,7 +10,7 @@ series: Fester Mudd
 engine: Unity
 protagonist: Fester Mudd
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 description: 'Fester Mudd: Curse of the Gold is a 2013 point-and-click adventure game
   developed by Finnish indie studio Prank Ltd. and published by Replay Games, the only
   released episode of a planned Wild West trilogy.'
@@ -18,13 +18,13 @@ tags: [2010s, adventure, fester-mudd, sierra]
 ---
 # Fester Mudd: Curse of the Gold
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
 Fester Mudd: Curse of the Gold is a point-and-click adventure game developed by Finnish indie studio Prank Ltd. and published by Replay Games in 2013.[^ref-2] Conceived as the first episode of a planned trilogy, the game serves as a loving tribute to the golden age of adventure gaming, deliberately emulating the style and sensibilities of classic Sierra and LucasArts titles; ACG says it "pays homage to the golden age of the adventure genre,"[^ref-2] and GamesBeat described it as "a throwback to the old-school adventure games that dominated gaming in the '80s and '90s."[^ref-24] The game features a SCUMM-style verb interface, pixelated retro graphics, and MIDI music that authentically recreates the look and feel of adventure games from that era.[^ref-3][^ref-13]
 
-Set in the American Wild West, the game follows the misadventures of the titular Fester Mudd, a dimwitted, cowardly and lazy hero searching for his treasure-seeking brother, Bud.[^ref-4][^ref-18] The collaboration brought together Finnish designer Paavo Härkönen with industry veteran [[Josh Mandel]], who had previously created Freddy Pharkas: Frontier Pharmacist with [[Al Lowe]] at Sierra On-Line.[^ref-5] Replay's announcement said the company was "happy to be carrying on the adventure gaming torch."[^ref-6]
+Set in the American Wild West, the game follows the misadventures of the titular Fester Mudd, a dimwitted, cowardly and lazy hero searching for his treasure-seeking brother, Bud.[^ref-4][^ref-18] The collaboration brought together Finnish designer Paavo Härkönen with industry veteran [[Josh Mandel]], who had previously created Freddy Pharkas: Frontier Pharmacist with [[Al Lowe]] at Sierra On-Line.[^ref-5][^ref-19] Replay's announcement said the company was "happy to be carrying on the adventure gaming torch."[^ref-6]
 
 Despite generally favorable reviews praising its authentic retro aesthetic and clever puzzles, the game was short, at under a couple of hours,[^ref-2] and the planned trilogy was cancelled after the first episode.[^ref-18] User-contributed GameFAQs trivia attributes the cancellation to insufficient sales and gives Episode 2's title as "Injun Trouble."[^ref-21] No further episode was released,[^ref-8] leaving the series' story unresolved after its first chapter, subtitled "A Fistful of Pocket Lint."[^ref-2][^ref-14]
 
@@ -107,7 +107,7 @@ The game was published by Replay Games, an entertainment software publishing and
 
 ### Production
 
-Development was a collaborative effort between the Finnish studio Prank Ltd. (the name in the Steam copyright line),[^ref-18] billed as Prank Entertainment in the announcements,[^ref-6][^ref-24] and Replay Games in the United States. [[Josh Mandel]] served as a creative collaborator on the series[^ref-2] and was billed as its writer.[^ref-6] GamesBeat reported in December 2012 that Replay had hired Mandel as its chief creative officer, in the same exclusive that announced Replay would publish Fester Mudd.[^ref-24] Mandel had extensive credentials in the genre, having co-created Freddy Pharkas: Frontier Pharmacist with [[Al Lowe]],[^ref-5] and Pocket Gamer noted that he "designed games like Space Quest 6 and Freddy Pharkas at Sierra."[^ref-19]
+Development was a collaborative effort between the Finnish studio Prank Ltd. (the name in the Steam copyright line),[^ref-18] billed as Prank Entertainment in the announcements,[^ref-6][^ref-24] and Replay Games in the United States. [[Josh Mandel]] served as a creative collaborator on the series[^ref-2] and was billed as its writer.[^ref-6] GamesBeat reported in December 2012 that Replay had hired Mandel as its chief creative officer, in the same exclusive that announced Replay would publish Fester Mudd.[^ref-24] Mandel had extensive credentials in the genre, having co-created Freddy Pharkas: Frontier Pharmacist with [[Al Lowe]],[^ref-5] and Pocket Gamer noted that Mandel "designed games like Space Quest 6 and Freddy Pharkas at Sierra."[^ref-19]
 
 Paul Trowe, CEO of Replay Games, expressed pride in the collaboration, stating: "Fester Mudd is exactly like the type of games we used to create at Sierra On-Line back in the days of King's Quest, Space Quest and Leisure Suit Larry. If any of those games appealed to our audience, they will have a blast playing Fester."[^ref-6]
 
@@ -259,7 +259,7 @@ Riot Pixels was more reserved: "Yep, we've already seen everything Fester Mudd h
 [^ref-14]: [TV Tropes – Fester Mudd](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/FesterMuddCurseOfTheGold) – developer background, episode subtitle, cancellation, Adventure Game Studio mention
 [^ref-15]: [EGM – Fester Mudd Review](https://egmnow.com/egm-review-fester-mudd-curse-of-the-gold-episode-1/) – review score, technical issues, homage description
 [^ref-16]: [Metacritic – Fester Mudd Reviews](https://www.metacritic.com/game/fester-mudd-curse-of-the-gold-episode-1/critic-reviews/) – PC Metascore, individual review scores
-[^ref-17]: [IGN España – Fester Mudd News](https://es.ign.com/fester-mudd-the-curse-of-the-gold/62236/news/fester-mudd-nueva-aventura-grafica-a-la-vista) – notes the game was listed on Steam Greenlight at the time (January 2013 report); Mandel quote
+[^ref-17]: [IGN España – Fester Mudd News](https://es.ign.com/fester-mudd-the-curse-of-the-gold/62236/news/fester-mudd-nueva-aventura-grafica-a-la-vista) – notes the game was listed on Steam Greenlight at the time; Mandel quote
 [^ref-18]: [Steam Store – Fester Mudd](https://store.steampowered.com/app/253310/Fester_Mudd_Curse_of_the_Gold__Episode_1/) – cancellation notice, technical specs, Steam client 32-bit/macOS notice
 [^ref-19]: [Pocket Gamer – Retro-style point-and-click Fester Mudd is the closest you're gonna get to a new Sierra adventure](https://www.pocketgamer.com/fester-mudd-curse-of-the-gold/retro-style-point-and-click-fester-mudd-is-the-closest-youre-gonna-get-to-a-new/) – Mark Brown, March 28, 2013; Sierra comparison headline, Mandel credits
 [^ref-20]: [MobyGames – Fester Mudd: Curse of the Gold - Episode 1 Releases](https://www.mobygames.com/game/80490/fester-mudd-curse-of-the-gold-episode-1/releases/) – release dates by platform (iOS March 27, Android April 30, 2013; Android v1.0.0), engine credit (Unity Technologies), German retail release by UIG Entertainment GmbH (November 4, 2013)
