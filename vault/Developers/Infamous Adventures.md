@@ -7,11 +7,11 @@ headquarters: "International (online team)"
 notable_games: ["King's Quest III Remake", "Space Quest II VGA Remake"]
 parent_company: null
 successor_company: "Infamous Quests"
-last_updated: '2026-11-12'
+last_updated: '2026-12-23'
 ---
 # Infamous Adventures
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -54,7 +54,7 @@ The Space Quest II VGA remake presented the 1987 game with VGA graphics as a fre
 ## Key People
 
 - **Steven Alexander**: co-founder.[^ref-13][^ref-10]
-- **Shawn Mills**: co-founder, from Australia.[^ref-13][^ref-10] He later wrote *The Sierra Adventure*.[^ref-1]
+- **Shawn Mills**: co-founder, from Australia.[^ref-13][^ref-10] Mills later wrote *The Sierra Adventure*.[^ref-1]
 
 ## Legacy
 
