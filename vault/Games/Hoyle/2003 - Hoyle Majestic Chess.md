@@ -12,7 +12,7 @@ series: Hoyle
 engine: WChess 2000
 protagonist: The King
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-23'
 composer: [Clockwork Productions]
 description: Hoyle Majestic Chess is a chess video game developed by Fluent Entertainment,
   Inc. and published by Sierra Entertainment in North America in 2003. Its Chess
@@ -21,7 +21,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Majestic Chess
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -82,7 +82,7 @@ Hoyle Majestic Chess received generally favorable reviews upon release, with cri
 
 IGN awarded the game 8.5/10 in Steve Butts' September 8, 2003 review, subtitled "More than just chess? What a concept!" Butts wrote that "the real draw with Hoyle Majestic Chess is the Adventure Mode" and called the engine "a robust chess engine that is sure to please fans of the straight game."[^ref-21] GameZone gave an even more enthusiastic score of 8.6/10, with reviewer Aceinet praising that "from the detailed graphics, amazing music, excellent tutorial, and excellent concept, everyone should find something to enjoy with this game."[^ref-2][^ref-22]
 
-GameSpot's Jeff Lackey awarded the game 7.5/10 in his September 10, 2003 review, steering serious players toward Fritz 8 or Chessmaster 9000 but concluding the chess adventure offers "the best way to introduce any kid (or adult...) to the game of chess."[^ref-2][^ref-23] GameSpy's Kevin Rice gave it 4/5 stars on October 23, 2003, writing that it "offers an extremely solid competitor to Chessmaster, and the best training of any chess game yet."[^ref-27] Computer Gaming World offered a more measured assessment with 3.5/5 from Di Luo in December 2003,[^ref-28] who wrote: "While it ultimately fails to be an easily accessible, helpful tool to teach the true novice how to play chess well, Majestic Chess is a well-made product that provides good competition for amateur players who aren't too serious about their game."[^ref-2][^ref-26]
+GameSpot's Jeff Lackey awarded the game 7.5/10 in a September 10, 2003 review, steering serious players toward Fritz 8 or Chessmaster 9000 but concluding the chess adventure offers "the best way to introduce any kid (or adult...) to the game of chess."[^ref-2][^ref-23] GameSpy's Kevin Rice gave it 4/5 stars on October 23, 2003, writing that it "offers an extremely solid competitor to Chessmaster, and the best training of any chess game yet."[^ref-27] Computer Gaming World offered a more measured assessment with 3.5/5 from Di Luo in December 2003,[^ref-28] who wrote: "While it ultimately fails to be an easily accessible, helpful tool to teach the true novice how to play chess well, Majestic Chess is a well-made product that provides good competition for amateur players who aren't too serious about their game."[^ref-2][^ref-26]
 
 PC Gamer US awarded 79%, with Rob Smith calling it "an admirable chess experience, with enough lessons to keep you occupied for ages."[^ref-2][^ref-7] In November 2003, The Washington Post's Skip Singer praised the game's balance of education and entertainment: "This chess game's varying styles of play, traditional and inventive learning mechanisms and robust Internet play provide enough of a challenge to make you work on your game -- and enough fun to make that effort worthwhile."[^ref-30]
 
@@ -135,7 +135,7 @@ MobyGames credits Sidhe Interactive with additional software design and addition
 
 ### Technical Achievements
 
-The game offers 3D chess boards and pieces alongside 2D boards.[^ref-6] It supports three distinct viewing modes—2D, fixed perspective faux 3D, and fully rotatable 3D—giving players flexibility in how they experienced matches.[^ref-2]
+The game offers 3D chess boards and pieces alongside 2D boards.[^ref-6] It supports three distinct viewing modes—2D, fixed perspective faux 3D, and fully 3D—giving players flexibility in how they experienced matches.[^ref-2][^ref-23]
 
 GameSpot noted the AI can be set to levels that challenge any amateur, with opponents ranging "from the total klutz" to "virtual masters."[^ref-23] MobyGames lists Bink Video among the game's middleware.[^ref-1]
 
@@ -158,7 +158,7 @@ GameSpot noted the AI can be set to levels that challenge any amateur, with oppo
 
 ### Soundtrack
 
-The game features an original musical score produced by Clockwork Productions, with seven distinct tracks totaling approximately 15 minutes and 41 seconds of music:[^ref-14]
+The game features an original musical score credited to Clockwork Productions[^ref-1], with seven distinct tracks totaling approximately 15 minutes and 41 seconds of music:[^ref-14]
 
 | Track | Title | Duration |
 |-------|-------|----------|
