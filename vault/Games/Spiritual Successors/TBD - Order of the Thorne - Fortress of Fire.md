@@ -10,7 +10,7 @@ series: Order of the Thorne
 engine: Adventure Game Studio
 protagonist: Patrick (Addy)
 sierra_lineage: Fan Project
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 description: 'Order of the Thorne: Fortress of Fire is an unreleased point-and-click
   adventure game by Infamous Quests, intended as the second and likely final installment
   in the Order of the Thorne anthology series.'
@@ -18,7 +18,7 @@ tags: [adventure, order-of-the-thorne, sierra]
 ---
 # Order of the Thorne: Fortress of Fire
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ tags: [adventure, order-of-the-thorne, sierra]
 
 The game represents a significant departure from its predecessor, shifting focus from Finn the Bard to a new protagonist named Patrick, a young squire serving under the veteran knight Sir Caradoc of the Order of the Thorne[^ref-4]. Its itch.io page still carries a banner reading "Coming in 2020"[^ref-3], but it has remained in development limbo for years, with the developer acknowledging in October 2025 that significant work remains to complete the project[^ref-5].
 
-Infamous Quests, founded in 2012 by Steven Alexander and Shawn Mills, had previously founded Infamous Adventures, an amateur group that remade classic Sierra adventure games[^ref-7], including free remakes of *King's Quest III* and *Space Quest 2*[^ref-13][^ref-6]. Their first original commercial title, *Quest for Infamy* (2014), was followed in March 2015 by the announcement of *Order of the Thorne*, "the first in a planned anthology series of games"[^ref-8].
+Infamous Quests was founded in 2012 by Steven Alexander and Shawn Mills, who had previously founded Infamous Adventures, an amateur group that remade classic Sierra adventure games[^ref-7], including free remakes of *King's Quest III* and *Space Quest 2*[^ref-13][^ref-6]. Their first original commercial title, *Quest for Infamy* (2014), was followed in March 2015 by the announcement of *Order of the Thorne*, "the first in a planned anthology series of games"[^ref-8].
 
 > [!info]- Game Info
 > **Developer:** [[Infamous Quests]][^ref-7]
@@ -88,20 +88,20 @@ The developer has acknowledged in retrospective commentary that the reception to
 
 *Fortress of Fire* emerged from Infamous Quests' ambitious 2015 Kickstarter campaign, which sought funding for both a new *Order of the Thorne* adventure and a prequel to *Quest for Infamy* titled *Roehm to Ruin*[^ref-7][^ref-8]. The campaign successfully concluded on May 3, 2015, raising $30,943 (Wikipedia gives $30,944) plus additional funds via PayPal, which allowed the team to announce *Fortress of Fire* as a third game alongside the two promised in the original pitch[^ref-23][^ref-7]; Cliqist summarised the campaign as "two new games (three with stretch goals)"[^ref-13].
 
-The developer described *Order of the Thorne* as "our planned anthology featuring adventure games set in the fantasy realm of Uir"[^ref-20][^ref-12]; *The King's Challenge* starred Finn the Bard, while *Fortress of Fire* switches to Patrick the squire[^ref-20].
+The developer described *Order of the Thorne* as "our planned anthology featuring adventure games set in the fantasy realm of Uir"[^ref-20]; *The King's Challenge* starred Finn the Bard, while *Fortress of Fire* switches to Patrick the squire[^ref-20].
 
 ### Production
 
 Development of *Fortress of Fire* has been characterized by significant delays and shifting priorities. Following the release of *The King's Challenge* in January 2016, work on the sequel proceeded slowly. A September 2019 Kickstarter update said, "We have most backgrounds done, and about 60% of the animations. Music is all done. It will probably be a year before that is completed at this pace," adding that the team all had "different full time jobs now"[^ref-21]; the official site's front page that year likewise said "FoF is at least a year away"[^ref-22]. In a March 2021 reply on itch.io, the developer wrote that "it's slow going, as we are all working other jobs now but we're assembling assets and building the game in the engine"[^ref-3].
 
-By October 2025, the game remained in what the developers described as "a real state of limbo"[^ref-5]. According to developer Steven Alexander's Patreon update from October 2025, the team has "a lot of resources done for Fortress of Fire but a lot more need to be done - mostly animations"[^ref-5]. Alexander added: "I don't know when or if we will finish that game. There is a lot that has been done on it, but we just don't have the team or the budget to really complete it."[^ref-5]
+By October 2025, the game remained in what the developers described as "a real state of limbo"[^ref-5]. According to the studio's Patreon update from October 2025, the team has "a lot of resources done for Fortress of Fire but a lot more need to be done - mostly animations"[^ref-5]. The post added: "I don't know when or if we will finish that game. There is a lot that has been done on it, but we just don't have the team or the budget to really complete it."[^ref-5]
 
-In an April 4, 2026 Patreon post, Alexander said studio voice-recording time was booked for May 2026 to finish *Quest for Infamy: Roehm to Ruin*. The post did not mention *Fortress of Fire*.[^ref-19]
+In an April 4, 2026 Patreon post, the studio said voice-recording time was booked for May 2026 to finish *Quest for Infamy: Roehm to Ruin*. The post did not mention *Fortress of Fire*.[^ref-19]
 
 **Key people:** Infamous Quests lists Steven Alexander, Shawn Mills and James Broom as its key people; no per-game roles have been published[^ref-7].
 - **Steven "Blackthorne" Alexander:** co-founder[^ref-7]; named as creator of the studio's *Order of the Thorne* and *Roehm to Ruin* crowdfunding page[^ref-21]
 - **Shawn Mills:** co-founder[^ref-7]
-- **James "Broomie" Broom:** Alexander names "Shawn, James (Broomie) & I" as the three who discussed "what the game could have and should have been"[^ref-5]
+- **James "Broomie" Broom:** The October 2025 Patreon post names "Shawn, James (Broomie) & I" as the three who discussed "what the game could have and should have been"[^ref-5]
 
 ### Technical Achievements
 
@@ -116,9 +116,9 @@ The official FAQ says, "We use Adventure Game Studio", the engine the team had a
 
 ### Cut Content
 
-In an October 2025 Patreon post, developer Steven Alexander discussed how the original vision for the *Order of the Thorne* series was significantly altered during production of *The King's Challenge*[^ref-5]. According to Alexander, the team "had story ideas and elements for Order of the Thorne that were more developed and what one might say were more mature"[^ref-5]. 
+In an October 2025 Patreon post, the studio discussed how the original vision for the *Order of the Thorne* series was significantly altered during production of *The King's Challenge*[^ref-5]. According to the post, the team "had story ideas and elements for Order of the Thorne that were more developed and what one might say were more mature"[^ref-5]. 
 
-The developers were given "(bad) counsel to make a 'family friendly' game, like King's Quest", leading to what Alexander described as "a bowlderized [sic] version of what we initially designed"[^ref-5]. Specifically, "the rougher more mature edges were trimmed off, and things like character death were removed from the game"[^ref-5]. He has talked about "what it would be like if we went back and remade The King's Challenge with more of the original intent, but you can't change the past"[^ref-5].
+The developers were given "(bad) counsel to make a 'family friendly' game, like King's Quest", leading to what the post described as "a bowlderized [sic] version of what we initially designed"[^ref-5]. Specifically, "the rougher more mature edges were trimmed off, and things like character death were removed from the game"[^ref-5]. He has talked about "what it would be like if we went back and remade The King's Challenge with more of the original intent, but you can't change the past"[^ref-5].
 
 ### Version History
 
@@ -199,7 +199,7 @@ Interest in the game has outlasted its development. Fans were already discussing
 [^ref-15]: [King's Quest Omnipedia – King's Quest Style Games](https://kingsquest.fandom.com/wiki/King%27s_Quest_Style_Games) – series categorization among Sierra-inspired games
 [^ref-16]: [Steam Community – The King's Challenge Hub](https://steamcommunity.com/app/425600) – community discussion, bug reports
 [^ref-17]: [Kickstarter – Quest for Infamy Campaign](https://www.kickstarter.com/projects/infamousquests/quest-for-infamy-an-adventure-game-by-infamous-que/posts) – 1,656 backers pledged $63,281
-[^ref-19]: [Infamous Quests Patreon — update (April 4, 2026)](https://www.patreon.com/posts/154760603) — Steven Alexander confirms studio-time booked for *Roehm to Ruin* voice recording in May 2026; does not mention *Fortress of Fire*
+[^ref-19]: [Infamous Quests Patreon — update (April 4, 2026)](https://www.patreon.com/posts/154760603) — the studio confirms studio-time booked for *Roehm to Ruin* voice recording in May 2026; does not mention *Fortress of Fire*
 [^ref-20]: [Infamous Quests – Order of the Thorne: Fortress of Fire (official site, archived 2019-12-12)](https://web.archive.org/web/20191212014129/http://www.infamous-quests.com/home/games/fortress-of-fire/) – Patrick and Sir Caradoc, Land of Sunlight story, features, AGS, Steam plans, anthology FAQ
 [^ref-21]: [Infamous Quests – Kickstarter update mirrored on BackerKit (Sep 28, 2019)](https://infamousquestsgames.backerkit.com/hosted_preorders/project_updates) – "most backgrounds done, and about 60% of the animations. Music is all done"; team on full-time jobs
 [^ref-22]: [Infamous Quests – official home page (archived 2019-12-23)](https://web.archive.org/web/20191223002133/http://www.infamous-quests.com/home/) – "FoF is at least a year away"
