@@ -741,7 +741,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]] — Last Updated: 2026-12-12
 - **2015** — [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape from the Planet of the Poultroid]] — Last Updated: 2026-12-06
 - **2016** — [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] — Last Updated: 2026-12-12
-- **2018** — [[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]] — Last Updated: 2026-12-12
+- **2018** — [[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]] — Last Updated: 2026-12-23
 - **2018** — [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] — Last Updated: 2026-12-13
 - **2019** — [[2019 - Mage's Initiation - Reign of the Elements|Mage's Initiation: Reign of the Elements]] — Last Updated: 2026-12-12
 - **2022** — [[2022 - SpaceVenture|SpaceVenture]] — Last Updated: 2026-12-21

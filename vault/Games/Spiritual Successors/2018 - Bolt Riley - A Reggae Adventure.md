@@ -10,14 +10,14 @@ series: Bolt Riley
 engine: Unity
 protagonist: Bolt Riley
 sierra_lineage: Alumni Project
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 composer: [Omri Lahav]
 description: 'Bolt Riley: A Reggae Adventure is a classic 2D point-and-click adventure game co-designed by Quest for Glory creators Corey and Lori Cole, following a poor Jamaican boy on his pathway to reggae stardom.'
 tags: [2010s, adventure, coles, alumni, kickstarter, reggae]
 ---
 # Bolt Riley: A Reggae Adventure
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -73,7 +73,7 @@ Bolt Riley features classic adventure game puzzle design, including:
 
 ### Contemporary Reviews
 
-Bolt Riley: A Reggae Adventure received little critical coverage: Metacritic lists no critic reviews for the game[^ref-29]. Just Adventure's Cindy Kyser reviewed Chapter 1 on March 6, 2018 and graded it C+[^ref-34]. Her pros were that it "shows promise of evolving into a solid point-and-click adventure with a reggae theme", "excellent music with professional voice acting" and high-quality graphics and animation; her cons were that Chapter 1 "is so short that it almost qualifies as a teaser or a demo" and that the limited content offered for purchase was "very disappointing" after so long in development. She completed the chapter in "well under an hour"[^ref-34]. On technical problems, Kyser wrote that on a 9-inch Samsung Galaxy tablet running Android 7 "the top and bottom portions of the game screen were cut off", making dialog inaccessible, so she switched to the PC version. About halfway through, the game crashed and the save file could not be used to continue, which forced her to start over; she added that "there are still some kinks in the interface which need to be worked out"[^ref-34]. Before release, Rock Paper Shotgun's preview called the project "an interesting team-up"[^ref-5].
+Bolt Riley: A Reggae Adventure received little critical coverage: Metacritic lists no critic reviews for the game[^ref-29]. Choicest Games' Mark Goninon reviewed the Early Access Chapter 1 on April 24, 2016 and scored it 5/10, concluding that, since "the artwork still needs some touching up, bugs were encountered way too frequently, the UI needs fixing and the first chapter is way too short," the answer to whether it could be recommended in its current state was "probably not"[^ref-36]. Cubed3 scored Chapter 1 3/10 twice: Adam Riley (PC, 12 February 2018) wrote that "so much work needs to be done between now and the eventual second chapter's release"[^ref-37], and Lex Firth (iOS, 3 March 2018) called the first chapter "so unpolished and poorly optimised that it has Cubed3 fearing for the rest of the story"[^ref-38]. Just Adventure's Cindy Kyser reviewed Chapter 1 on March 6, 2018 and graded it C+[^ref-34]. Her pros were that it "shows promise of evolving into a solid point-and-click adventure with a reggae theme", "excellent music with professional voice acting" and high-quality graphics and animation; her cons were that Chapter 1 "is so short that it almost qualifies as a teaser or a demo" and that the limited content offered for purchase was "very disappointing" after so long in development. She completed the chapter in "well under an hour"[^ref-34]. On technical problems, Kyser wrote that on a 9-inch Samsung Galaxy tablet running Android 7 "the top and bottom portions of the game screen were cut off", making dialog inaccessible, so she switched to the PC version. About halfway through, the game crashed and the save file could not be used to continue, which forced her to start over; she added that "there are still some kinks in the interface which need to be worked out"[^ref-34]. Before release, Rock Paper Shotgun's preview called the project "an interesting team-up"[^ref-5].
 
 Chapter 1 debuted as an Early Access title on April 20, 2016, on Steam, the Humble Store, and Razer ForgeTV[^ref-26]. In February 2018 Sharon released iOS and Android versions and took the game out of Early Access on Steam[^ref-22]. In a February 2018 Patreon post, Sharon reported combined net revenue from Chapter 1 sales of $1,835, and said that, with no steady income, "every single person who worked for Adventure Mob is currently busy with other projects."[^ref-28] He estimated that $42,000 was needed to complete Chapter 2 and proposed funding it through Patreon[^ref-28][^ref-22]. In April 2018 Sharon told patrons that Bolt Riley had been accepted to ID@Xbox and that he was waiting for devkits[^ref-32]; a month later he wrote that getting the game onto tvOS and Xbox One was "a harder challenge than I would have expected", as obsolete Adventure Creator functions meant the project needed upgrading first[^ref-33]. MobyGames lists no tvOS or Xbox One release[^ref-9].
 
@@ -85,6 +85,8 @@ Steam user reviews are mixed[^ref-1]. Reviewers consistently criticise how short
 - **Steam User Reviews:** "Mixed": 41% of 24 user reviews positive on the store page[^ref-1]
 - **Metacritic:** No critic reviews listed[^ref-29]
 - **Just Adventure:** Grade C+ (Cindy Kyser, March 6, 2018)[^ref-34]
+- **Choicest Games:** 5/10 (Mark Goninon, April 24, 2016, Early Access)[^ref-36]
+- **Cubed3:** 3/10 (Adam Riley, PC, February 12, 2018)[^ref-37]; 3/10 (Lex Firth, iOS, March 3, 2018)[^ref-38]
 - **Episodic completion:** Only Chapter 1 of a planned two- or three-chapter story was released[^ref-28]
 - **Crowdfunding:** First campaign failed ($51,668 of $120,000)[^ref-2]; second succeeded ($32,104 of $31,668, 757 backers)[^ref-25]
 
@@ -210,3 +212,6 @@ Bolt Riley: A Reggae Adventure - Chapter 1 is available for purchase on:
 [^ref-33]: [Patreon – Oded Sharon, "Bolt Riley on TVoS and XBOX One" (2018-05-10)](https://www.patreon.com/posts/18639631) — "a harder challenge than I would have expected"; obsolete Adventure Creator functions require an upgrade
 [^ref-34]: [Just Adventure – Bolt Riley: A Reggae Adventure (Chapter 1) review by Cindy Kyser (2018-03-06)](https://www.justadventure.com/2018/03/06/bolt-riley-a-reggae-adventure-chapter-1/) — Grade C+; pros/cons; "well under an hour"; lists release date January 11, 2018; Chapter 1 content, Android screen cut-off and crash
 [^ref-35]: [NoCamels – Israeli Kickstarter Campaign Tries To Bring A Reggae Adventure Game To Life (Miles Rosenblatt, 2013-11-23, Wayback Machine)](https://web.archive.org/web/20131229104731/http://nocamels.com/2013/11/israeli-kickstarter-campaign-tries-to-bring-a-reggae-adventure-game-to-life/) — Origin of the reggae theme (publisher with reggae licensing), June 2011 production start, March 2012 distributor trouble
+[^ref-36]: [Choicest Games – Bolt Riley, A Reggae Adventure: Chapter 1 review](http://www.choicestgames.com/2016/04/bolt-riley-reggae-adventure-chapter-1.html) – Mark Goninon, April 24, 2016; "Score – 5/10 (Average)"
+[^ref-37]: [Cubed3 – Bolt Riley, A Reggae Adventure – Chapter 1 Review (PC)](https://www.cubed3.com/games/reviews/pc/bolt-riley-a-reggae-adventure-chapter-1-2) – Adam Riley, 12 February 2018; 3/10
+[^ref-38]: [Cubed3 – Bolt Riley, A Reggae Adventure – Chapter 1 Review (iOS)](https://www.cubed3.com/games/reviews/pc/bolt-riley-a-reggae-adventure-chapter-1) – Lex Firth, 3 March 2018; 3/10 "Bad"
