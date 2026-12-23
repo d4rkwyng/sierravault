@@ -2,14 +2,14 @@
 title: "AGD Interactive"
 type: publisher
 founded: 2001
-headquarters: "United States / Australia"
+headquarters: null
 parent_company: null
 related_companies: ["Himalaya Studios"]
-last_updated: '2026-12-02'
+last_updated: '2026-12-23'
 ---
 # AGD Interactive
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -30,7 +30,7 @@ The remakes were made with the knowledge of Sierra's owner. In 2006 Brimhall sai
 - **2008** — [[2008 - Quest for Glory II VGA Remake|Quest for Glory II VGA Remake]] — Notes: Released August 24, 2008[^ref-26], "after nearly 8 years in development"; Warren began it in late 2000[^ref-17]; Engadget described it as "in development off and on for nearly seven years"[^ref-23]
 - **2011** — [[2011 - King's Quest III Redux - To Heir is Human|King's Quest III Redux: To Heir is Human]] — Notes: Released February 24, 2011 per AGDI[^ref-1] (MobyGames lists February 20, 2011)[^ref-7]; described by AGDI as its "most polished remake ever"[^ref-1]
 
-As of November 2026, AGD Interactive has not announced a remake since King's Quest III Redux in February 2011; the newest post on its homepage is "Mage's Initiation Released," dated January 30, 2019.[^ref-1] AGDI did release King's Quest I version 4.2 Release Candidate 1 on July 21, 2024, saying it had decided to update its remakes, starting with King's Quest I.[^ref-27]
+As of December 2026, AGD Interactive has not announced a remake since King's Quest III Redux in February 2011; the newest post on its homepage is "Mage's Initiation Released," dated January 30, 2019.[^ref-1] AGDI did release King's Quest I version 4.2 Release Candidate 1 on July 21, 2024, saying it had decided to update its remakes, starting with King's Quest I; that build is still labelled a release candidate, and the forum thread had posts as recently as December 20, 2026.[^ref-27]
 
 ## Related
 
