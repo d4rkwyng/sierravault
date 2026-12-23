@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Threshold", "Hoyle Official Book of Games series", "Jones in the Fast Lane", "Jewel Quest series"]
 companies: ["On-Line Systems", "Sierra On-Line", "ImagiNation Network", "iWin", "Solitaire Network"]
-last_updated: '2026-12-01'
+last_updated: '2026-12-23'
 ---
 # Warren Schwader
 
-<small style="color: gray">Last updated: December 1, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -29,7 +29,7 @@ When Parker Pen closed his division, he set out to write a "real computer progra
 
 ### On-Line Systems (1980–1983)
 
-In 1980, while Ken and Roberta Williams were working on *The Wizard and the Princess*, one of Schwader's cribbage cassettes reached Ken, who offered him a job.[^ref-retro365] With his brother's blessing, Schwader left Wisconsin for the company in the Sierra Nevada foothills and moved into one of Williams' small two-bedroom houses, rent-free.[^ref-retro365][^ref-levy]
+In 1980, while Ken and Roberta Williams were working on *The Wizard and the Princess*, one of Schwader's cribbage cassettes reached Ken, who offered him a job.[^ref-retro365][^ref-sierranews1989] With his brother's blessing, Schwader left Wisconsin for the company in the Sierra Nevada foothills and moved into one of Williams' small two-bedroom houses, rent-free.[^ref-retro365][^ref-levy]
 
 His cribbage game was published on floppy disk as [[1980 - Hi-Res Cribbage|Hi-Res Cribbage]], and sold about two thousand copies, which he called "wasn't awful but not a hit."[^ref-halcyon] Sources date the disk release differently: MobyGames gives 1980, while Retro365 says early 1981 and Sierra's 1990 magazine says 1981.[^ref-mobygames][^ref-retro365][^ref-sierranews1990] On-Line also released Thrilogy of Games (1981), a set of his early games: Smash-Up, Bustout and William Tell.[^ref-halcyon]
 
@@ -53,7 +53,7 @@ The series continued with [[1990 - Hoyle Official Book of Games - Volume 2|Hoyle
 
 Sierra put Schwader on [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] (1990), a game it had bought as an outside design, and teamed him with Bill Davis and Bill Skirvin. He was its lead programmer and also wrote its dialogue.[^ref-sierranews1990][^ref-mobygames] He later recalled that when Sierra acquired it, "It was in text form," and that "Jones had a four-person design team."[^ref-retrogamer94] He called the 1992 CD-ROM edition "Sierra's first multimedia product released on CD."[^ref-halcyon] He was also the lead programmer of the "Original Board Game Challenge Team" credited on [[1992 - Crazy Nick's Software Picks - King Graham's Board Game Challenge|Crazy Nick's Software Picks: King Graham's Board Game Challenge]] (1992), which reused Hoyle Volume 3's games.[^ref-mobygames] He designed and programmed [[1993 - Hoyle Classic Card Games|Hoyle Classic Card Games]] (1993).[^ref-mobygames] Sierra's *InterAction* magazine traced it to Ken Williams learning Bridge on The Sierra Network: Ken "talked to Warren Schwader (designer of the original Hoyle games) about adding it to a VGA revision of Hoyle 1." Schwader and project manager Robert Holmes then added Euchre, and "Warren (who's originally from Wisconsin) was a Euchre expert." He also appeared in the game's video cameos: "Warren himself appears as the straight-jacketed card shark."[^ref-interaction1993][^ref-mobygames]
 
-### The Sierra Network and ImagiNation (1993–late 1990s)
+### The Sierra Network and ImagiNation (1993–)
 
 Sierra had created The Sierra Network (TSN), later The ImagiNation Network (INN).[^ref-halcyon] Schwader moved there in 1993, while it was still part of Sierra, "because they made the kind of games that had become my specialty through the years: card and board games." He had missed its start because he wanted to finish the Jones CD-ROM.[^ref-halcyon]
 
