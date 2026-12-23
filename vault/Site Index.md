@@ -67,7 +67,7 @@ Tier-1 flagship series plus umbrella overviews for major non-flagship lines.
 
 ## Overview
 
-This archive contains **486 game pages** in 75 folders, listed below in 76 sections. A few pages are cross-listed in a second section (for example Gobbler, SWAT: Urban Justice, and WizMath/WizType under Wizard of Id), so the section counts add up to 492.
+This archive contains **486 game pages** in 75 folders, listed below in 76 sections. A few pages are cross-listed in a second section (for example Gobbler, SWAT: Urban Justice, and WizMath/WizType under Wizard of Id), so the section counts add up to 490.
 
 - [[#3D Ultra|3D Ultra]] — Pages: 17
 - [[#A-10 Tank Killer|A-10 Tank Killer]] — Pages: 3
@@ -77,15 +77,15 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - [[#Arcade|Arcade]] — Pages: 20
 - [[#BC|BC]] — Pages: 2
 - [[#Caesar|Caesar]] — Pages: 4
-- [[#Cancelled|Cancelled]] — Pages: 10
+- [[#Cancelled|Cancelled]] — Pages: 11
 - [[#Civil War Generals|Civil War Generals]] — Pages: 2
 - [[#Coktel|Coktel]] — Pages: 6
 - [[#Conquests|Conquests]] — Pages: 2
 - [[#Crazy Nick's|Crazy Nick's]] — Pages: 5
-- [[#Discovery|Discovery]] — Pages: 3
+- [[#Discovery|Discovery]] — Pages: 4
 - [[#Disney|Disney]] — Pages: 4
 - [[#Dr. Brain|Dr. Brain]] — Pages: 8
-- [[#Dynamix|Dynamix]] — Pages: 13
+- [[#Dynamix|Dynamix]] — Pages: 11
 - [[#EcoQuest|EcoQuest]] — Pages: 2
 - [[#Education|Education]] — Pages: 9
 - [[#Empire Earth|Empire Earth]] — Pages: 2
@@ -118,7 +118,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - [[#NASCAR|NASCAR]] — Pages: 9
 - [[#Oils Well|Oils Well]] — Pages: 2
 - [[#Outpost|Outpost]] — Pages: 2
-- [[#PGA Championship Golf|PGA Championship Golf]] — Pages: 5
+- [[#PGA Championship Golf|PGA Championship Golf]] — Pages: 4
 - [[#Phantasmagoria|Phantasmagoria]] — Pages: 2
 - [[#Pharaoh|Pharaoh]] — Pages: 3
 - [[#Playtoons|Playtoons]] — Pages: 5
@@ -129,7 +129,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - [[#Shivers|Shivers]] — Pages: 2
 - [[#Sierra Attractions|Sierra Attractions]] — Pages: 2
 - [[#Sierra Pro Pilot|Sierra Pro Pilot]] — Pages: 3
-- [[#Sierra Sports|Sierra Sports]] — Pages: 5
+- [[#Sierra Sports|Sierra Sports]] — Pages: 4
 - [[#Space Quest|Space Quest]] — Pages: 7
 - [[#Spiritual Successors|Spiritual Successors]] — Pages: 18
 - [[#Standalone|Standalone]] — Pages: 26
