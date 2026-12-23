@@ -307,7 +307,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1994** — [[1994 - Bouncers|Bouncers]] — Last Updated: 2026-12-23
 - **1994** — [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer: World Challenge Edition]] — Last Updated: 2026-12-14
 - **1996** — [[1996 - CyberGladiators|CyberGladiators]] — Last Updated: 2026-12-14
-- **1996** — [[1996 - Hunter Hunted|Hunter Hunted]] — Last Updated: 2026-12-14
+- **1996** — [[1996 - Hunter Hunted|Hunter Hunted]] — Last Updated: 2026-12-23
 - **1996** — [[1996 - Rama|Rama]] — Last Updated: 2026-12-14
 
 ## EcoQuest

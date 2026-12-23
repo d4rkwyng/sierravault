@@ -10,14 +10,14 @@ series: k.a.a.
 engine: Proprietary
 protagonist: Jake / Garathe Den
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 description: Hunter Hunted is a side-scrolling action computer game developed by Dynamix
   under its k.a.a. label and published by Sierra On-Line in November 1996.
 tags: [1990s, dynamix, k.a.a., sierra]
 ---
 # Hunter Hunted
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -40,7 +40,7 @@ Sierra's InterAction magazine presented k.a.a. as a group of rebel developers wh
 
 ## Story Summary
 
-The year is 2015, and Earth has fallen to a technologically superior race of brutal alien warriors known as the Masters[^ref-6]. In a matter of days, five billion humans were exterminated, leaving humankind all but obliterated[^ref-7]. The Masters have invaded many planets throughout the galaxy, systematically exterminating or enslaving their populations[^ref-6]. Among their conquered worlds is Kullrathe, home to a minotaur-like species that has also been subjugated[^ref-1].
+The year is 2015, and Earth has fallen to a technologically superior race of brutal alien warriors known as the Masters[^ref-6][^ref-7]. In a matter of days, five billion humans were exterminated, leaving humankind all but obliterated[^ref-7]. The Masters have invaded many planets throughout the galaxy, systematically exterminating or enslaving their populations[^ref-6]. Among their conquered worlds is Kullrathe, home to a minotaur-like species that has also been subjugated[^ref-1].
 
 The surviving humans and the inhabitants of Kullrathe are forced to fight in the ruins of Earth's cities for the Masters' entertainment[^ref-1]. The box copy casts the player as the chosen champion: "You are the perfect specimen--the biggest, the baddest, the best of the best"[^ref-8]. The human champion is Jake, a muscular human; his opponent is Garathe Den, a Minotaur-like creature from the planet Kullrathe[^ref-1].
 
@@ -80,7 +80,7 @@ Players must collect parts throughout the game to ultimately build the SCURVe es
 
 ### Contemporary Reviews
 
-Hunter Hunted received moderately positive reviews upon release[^ref-1]. GameSpot's Chris Hudak, in a review posted December 17, 1996, gave the game 7.0 out of 10 (gameplay 7, graphics 8, sound 8, value 5)[^ref-28]. He praised the ability to move between multiple planes, the "terrific sound effects", and the soundtrack, and concluded that it was "a level-hopping step in the right direction...but only a small, tentative step"[^ref-28].
+Hunter Hunted received moderately positive reviews upon release[^ref-1]. GameSpot's Chris Hudak, in a review posted December 17, 1996, gave the game 7.0 out of 10 (gameplay 7, graphics 8, sound 8, value 5)[^ref-28]. Hudak praised the ability to move between multiple planes, the "terrific sound effects", and the soundtrack, and concluded that it was "a level-hopping step in the right direction...but only a small, tentative step"[^ref-28].
 
 *Next Generation* gave it three stars out of five in its March 1997 issue, calling Hunter Hunted "a strong showing in the world of side-scrolling platform shooters"[^ref-24]. The reviewer warned that "some of the controls are a bit sticky" but concluded: "It may not be the best platform shooter for the PC, but it's definitely worth some attention"[^ref-24].
 
@@ -99,7 +99,7 @@ One Reddit player posted in 2023 about finally finishing the game 27 years after
 
 ### Origins
 
-Hunter Hunted was developed by Sierra's Dynamix subsidiary[^ref-8], and released under the k.a.a. label[^ref-1]. Sierra's InterAction magazine described k.a.a. as "a militant group of developers" who "decided it was time to shake Sierra out of a mid-life crisis"[^ref-23]. Sierra CEO Ken Williams recalled that his first reaction was to shut them down, but that he relented: "OK, k.a.a. Give it your best shot."[^ref-23] Hunter Hunted and CyberGladiators were the first two k.a.a. titles[^ref-23].
+Hunter Hunted was developed by Sierra's Dynamix subsidiary[^ref-8], and released under the k.a.a. label[^ref-1]. Sierra's InterAction magazine described k.a.a. as "a militant group of developers" who "decided it was time to shake Sierra out of a mid-life crisis"[^ref-23]. Sierra CEO Ken Williams told the magazine: "Our first reaction was to shut them down… But I changed my mind… so I said 'OK, k.a.a. Give it your best shot.'"[^ref-23] Hunter Hunted and CyberGladiators were the first two k.a.a. titles[^ref-23].
 
 According to Wikipedia, citing the Starsiege Compendium Project, the story of Hunter Hunted was tied into the Metaltech: Earthsiege universe as a prequel of sorts[^ref-1][^ref-31]. While Hunter Hunted and the first two Earthsiege games make little reference to each other, the later Starsiege storyline retroactively makes Hunter Hunted a major part of the backstory, and characters in that universe reference a religious figure named "Jake Hunter" who, according to his followers, saved humanity from aliens[^ref-1].
 
