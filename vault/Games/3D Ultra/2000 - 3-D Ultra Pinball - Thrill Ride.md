@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: "2026-12-22"
+last_updated: '2026-12-23'
 description: '3-D Ultra Pinball: Thrillride is a Hersheypark-themed pinball game developed
   by Dynamix and published by Sierra On-Line in 2000 for Windows and Macintosh, with a Game Boy Color version by Left Field Productions.'
 tags: [2000s, 3-d-ultra-pinball, sierra]
@@ -18,11 +18,11 @@ last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3-D Ultra Pinball: Thrillride
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
-3-D Ultra Pinball: Thrillride is a pinball simulation game developed by [[Dynamix]] and published by [[Sierra On-Line]] in 2000 for Windows and Macintosh platforms, with a Game Boy Color version developed by Left Field Productions[^ref-1][^ref-19]. The game represents the fifth and final entry in Sierra's popular 3-D Ultra Pinball franchise, following the previous title 3-D Ultra NASCAR Pinball[^ref-2]. Featuring an amusement park theme based on Pennsylvania's Hersheypark, the game combines traditional pinball mechanics with colorful ride-themed attractions; the PC version has one main table plus a secondary Thrill Zone table and ride sub-games[^ref-1][^ref-3].
+3-D Ultra Pinball: Thrillride is a pinball simulation game developed by [[Dynamix]] and published by [[Sierra On-Line]] in 2000 for Windows and Macintosh platforms, with a Game Boy Color version developed by Left Field Productions[^ref-1][^ref-26]. The game represents the fifth and final entry in Sierra's popular 3-D Ultra Pinball franchise, following the previous title 3-D Ultra NASCAR Pinball[^ref-2]. Featuring an amusement park theme based on Pennsylvania's Hersheypark, the game combines traditional pinball mechanics with colorful ride-themed attractions; the PC version has one main table plus a secondary Thrill Zone table and ride sub-games[^ref-1][^ref-3].
 
 The game was developed as part of a partnership between Sierra, Dynamix, and Hersheypark, which was then promoting its new Lightning Racer coaster by Great Coasters International[^ref-2]. Sierra's box copy promised "15 different rides, including two mini-tables, Night-time Fantasy, and plenty of special surprises"[^ref-4]. Software Informer's listing describes it as having "a sort of Disney-like fun" in its graphics and gameplay[^ref-5]; the ball travels through roller coaster loops, waterfalls, and cascades in a vibrant amusement park setting[^ref-5].
 
@@ -33,7 +33,7 @@ Despite receiving mixed critical reviews that praised its visual presentation wh
 > **Designer:** Kyle Miller (PC)[^ref-16]
 > **Publisher:** [[Sierra On-Line]], Empire (UK budget release)[^ref-4]
 > **Engine:** Not documented (PC), Same engine as [[Disney]]'s Little Mermaid Pinball (GBC)[^ref-7]
-> **Platforms:** Windows, Macintosh[^ref-1][^ref-19], Game Boy Color[^ref-1][^ref-20]
+> **Platforms:** Windows, Macintosh[^ref-1][^ref-19], Game Boy Color[^ref-1][^ref-20][^ref-26]
 > **Release Year:** 2000
 > **Series:** 3-D Ultra Pinball
 > **Protagonist:** N/A
@@ -81,7 +81,7 @@ Special events and hidden features add depth to the experience. Each visit to th
 
 Critical reception for 3-D Ultra Pinball: Thrillride was mixed, with most reviewers praising the visual presentation while criticizing the lack of challenge and limited replay value.
 
-GameSpot's Ron Dulin awarded the PC version a score of 6.3/10, noting that the game "is meant as nothing more than a fun diversion and not as a hard-core pinball simulation aimed at silver-ball fanatics" and that "it is simply too easy. My first game lasted more than 30 minutes before I finally quit out, and I was only on ball two." He added that "the lack of a challenge makes the game seem a bit tedious"[^ref-21]. IGN's Jason Song gave the PC version a more favorable 7.9/10, praising the simulation quality: "The quality of the simulation is excellent. Balls roll convincingly around the table, losing or gaining momentum according to the rules of physics"[^ref-3]. However, Song also criticized the single table design, stating that "one lonely table's destined to lose its appeal faster than the Survivor phenomenon"[^ref-3].
+GameSpot's Ron Dulin awarded the PC version a score of 6.3/10, noting that the game "is meant as nothing more than a fun diversion and not as a hard-core pinball simulation aimed at silver-ball fanatics" and that "it is simply too easy. My first game lasted more than 30 minutes before I finally quit out, and I was only on ball two." Dulin added that "the lack of a challenge makes the game seem a bit tedious"[^ref-21]. IGN's Jason Song gave the PC version a more favorable 7.9/10, praising the simulation quality: "The quality of the simulation is excellent. Balls roll convincingly around the table, losing or gaining momentum according to the rules of physics"[^ref-3]. However, Song also criticized the single table design, stating that "one lonely table's destined to lose its appeal faster than the Survivor phenomenon"[^ref-3].
 
 Game Over Online's Dick Ritchie scored the game at 68%, praising the presentation while criticizing the difficulty: "The audio and visuals in 3D Ultra Pinball: Thrill Ride are spectacular" but noted "it's not difficult in the least. I was able to complete half of the events in just my first game"[^ref-6]. Ritchie concluded with a pointed comparison: "Think of 3D Ultra Pinball: Thrill Ride as that new rollercoaster that just opened up at your local amusement park... Now imagine having paid $30 for such a short ride... a little hard to swallow"[^ref-6].
 
@@ -98,7 +98,7 @@ Bunny Gamer's ElbinoBunny offered enthusiastic praise in a 2017 retrospective: "
 Nostalgic user comments still appear alongside reports of technical bugs. One fan on MyAbandonware wrote: "This game is what got me into pinball in general. I would play for hours at the arcade, come home... load up some 3D ultra pinball and play some more. To say it was addictive for me is an understatement"[^ref-10].
 
 **Aggregate Scores:**
-- **MobyGames:** 64% critic average (9 reviews), 4.2/5 player average (6 ratings)[^ref-11]
+- **MobyGames:** 65% critic average (10 reviews), Moby Score 6.9, 4.2/5 player average (6 ratings); critic scores run from 47% (*PC Player*, Germany) to 80% (*The Adrenaline Vault*)[^ref-11]
 - **MyAbandonware:** 4.6/5 (51 votes, as of November 11, 2026)[^ref-10]
 - **Amazon UK:** 5.0/5 stars (3 ratings)[^ref-4]
 - **Software Informer (users):** 4/5 stars (3 votes)[^ref-5]
@@ -300,3 +300,4 @@ The Game Boy Color port demonstrated the challenges of translating pinball physi
 [^ref-23]: [Adrenaline Vault – 3-D Ultra Pinball Thrillride review (Bob Mandel, October 16, 2000)](http://web.archive.org/web/20050206044836/http://avault.com/reviews/review_temp.asp?game=thrilr) – single table, 15 rides, fifty Chocolate World items, three-ball Flying Falcon multiball
 [^ref-24]: [AllGame – 3-D Ultra Pinball: Thrillride (PC) review by Jason White](https://web.archive.org/web/20101119145815/http://www.allgame.com/game.php?id=26756&tab=review) – Hersheypark advertisement criticism, keyboard-only controls, slowdown
 [^ref-25]: [Computer Games – Issue 119, October 2000 (Internet Archive)](https://archive.org/details/computer-games-issue-119-october-2000/page/n49) – cover-disc demo write-up, page A16
+[^ref-26]: [MobyGames – 3-D Ultra Pinball: Thrillride (Game Boy Color)](https://www.mobygames.com/game/53057/3-d-ultra-pinball-thrillride/) – separate Game Boy Color record: developed by Left Field Productions, Inc., released December 2000
