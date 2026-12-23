@@ -10,7 +10,7 @@ series: Hoyle
 engine: SCI1.1
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-23'
 description: Hoyle Classic Card Games (Hoyle 4) is Sierra On-Line's 1993 VGA remake
   of Hoyle's Official Book of Games Volume 1, with eight card games, speech and Sierra
   characters as opponents.
@@ -18,13 +18,13 @@ tags: [1990s, hoyle, sci, sierra]
 ---
 # Hoyle Classic Card Games
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
 Hoyle Classic Card Games, also known as Hoyle 4, is the fourth installment in Sierra On-Line's Hoyle series, released in 1993 for DOS, Windows 3.x and Macintosh[^ref-2][^ref-8]. It was a remake of 1989's Hoyle's Official Book of Games: Volume 1, rebuilt with VGA support, speech and an original soundtrack[^ref-3][^ref-4]. The collection offers eight card games: Bridge, Euchre, Old Maid, Gin Rummy, Hearts, Cribbage, Crazy Eights and Klondike[^ref-2]. Sierra's box copy billed it as "Eight Great Games, Now Including Bridge and Euchre!"[^ref-19].
 
-The game was designed and programmed by Warren Schwader, who had created the original Hoyle volumes, with [[Robert Holmes]] as producer, director and composer[^ref-2][^ref-3]. It was built on Sierra's Creative Interpreter ([[Sierra Creative Interpreter|SCI]])[^ref-2], and it is the last volume in the series to feature animated characters from other Sierra titles[^ref-2][^ref-15].
+The game was designed and programmed by [[Warren Schwader]], who had created the original Hoyle volumes, with [[Robert Holmes]] as producer, director and composer[^ref-2][^ref-3]. It was built on Sierra's Creative Interpreter ([[Sierra Creative Interpreter|SCI]])[^ref-2], and it is the last volume in the series to feature animated characters from other Sierra titles[^ref-2][^ref-15].
 
 This page covers the 1993 SCI game. Sierra released a different Windows CD-ROM game under the same name in 1997, which "is neither compatible with DOS nor does it use the SCI engine"[^ref-24]; see [[1997 - Hoyle Classic Card Games]].
 
@@ -44,7 +44,7 @@ This page covers the 1993 SCI game. Sierra released a different Windows CD-ROM g
 
 Hoyle Classic Card Games has no narrative. Its personality comes from the opponents at the table. The player chooses from 18 characters in two sets[^ref-3][^ref-18]. The "Classic Characters" are original characters made with digitized actors and sepia toning to look like old photographs: Dinky, Scout, Crazy Jack, Trudy, Josephine, Billy Joe, Chip, Winthorp and Fairbanks[^ref-3][^ref-18][^ref-25]. The "Sierra Characters" are guests from other Sierra games: King Graham, Pepper, Willy Beamish, Larry Laffer, Quarky, Laura Bow, Adam, Roger Wilco and Dr. Brain[^ref-3][^ref-18]. Adam appears in his look from EcoQuest 2: Lost Secret of the Rainforest[^ref-4]. Electronic Games described the Classic group as "1930's style stereotypes," naming the gangster Dinky, the intrepid explorer Fairbanks and the wealthy playboy Winthorp[^ref-27]. Per InterAction, each Classic character is tied to one game, though all can be challenged at any of them: Billy Joe hosts Bridge, Scout Euchre, Crazy Jack Crazy Eights, Trudy and Chip Old Maid, Dinky Gin Rummy, Josephine Hearts, Winthorp Cribbage and Fairbanks Klondike[^ref-25].
 
-Each character has five unique expressions in full speech, such as reactions to a play or responses to a compliment or taunt. A few more text messages relate to the game in progress, but the characters do not hold conversations with each other[^ref-3][^ref-4]. Loading screens show the Classic characters making silly comments about whichever game is loading[^ref-3][^ref-15].
+Each character has five unique expressions in full speech, such as reactions to a play or responses to a compliment or taunt. A few more text messages relate to the game in progress, but the characters do not hold conversations with each other during play[^ref-3][^ref-4]. Loading screens show the Classic characters making silly comments about whichever game is loading[^ref-3][^ref-15].
 
 ## Gameplay
 
@@ -129,7 +129,7 @@ Members of the team put on make-up and costumes to film the Classic Characters' 
 
 The game runs on SCI1.1[^ref-8]. Its DOS requirements were an Intel 286 with 640 KB of RAM and EGA or VGA graphics, and the Windows 3.x version needed Windows 3.1 and 2 MB of RAM[^ref-8]. Even the floppy releases include digitized speech, which ScummVM notes for both its DOS/Windows and Macintosh floppy entries ("Although this is a floppy game, it does have speech")[^ref-20]. All of the game's speech is stored in a single RESOURCE.AUD file[^ref-7].
 
-In a 2007 Vogons thread, a player running the game in DOSBox reported that the Sierra Characters spoke but the Classic Characters did not: "Although speech bubbles appear, there is no sound produced"[^ref-7]. The player was using an abandonware copy, and a reply suggested that downloaded versions often have speech files stripped out to save space. The thread never settled whether this was a fault in the game itself[^ref-7].
+In a 2007 Vogons thread, a player running the game in DOSBox reported that the Sierra Characters spoke but the Classic Characters did not: "Although speech bubbles appear, there is no sound produced"[^ref-7]. The player was using an abandonware copy, and a reply suggested there was "a good chance that the speech files have been ripped to make the size smaller". The thread never settled whether this was a fault in the game itself[^ref-7].
 
 ### Version History
 
