@@ -9,13 +9,13 @@ series: Tribes
 engine: Unreal Engine 5
 protagonist: null
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 description: "Tribes 3: Rivals is a 2024 first-person shooter continuing the Tribes series, developed by Prophecy Games using Unreal Engine 5."
 tags: [2020s, fps, multiplayer, tribes, dynamix]
 ---
 # Tribes 3: Rivals
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -82,7 +82,7 @@ Vehicles were not included during Early Access.[^ref-26]
 
 ### Contemporary Reviews
 
-Rock Paper Shotgun covered the Early Access launch as "another shot at making Tribes popular".[^ref-2] IGN reviewed the Early Access release on March 15, 2024, giving it a 7 out of 10. Reviewer Travis Northup called it "a rocket-powered sequel that packs some serious horsepower, but its current Early Access options run out of fuel quite quickly."[^ref-28]
+Rock Paper Shotgun covered the Early Access launch as "another shot at making Tribes popular".[^ref-2] IGN reviewed the Early Access release on March 15, 2024; Travis Northup's review was subtitled "This rocket-powered sequel packs some serious horsepower, but is short on fuel."[^ref-28] Metacritic records it as an "Early Access Provisional Score" of 70, with the excerpt "Tribes 3: Rivals is a rocket-powered sequel that packs some serious horsepower, but its current Early Access options run out of fuel quite quickly."[^ref-8]
 
 PC Gamer reported that the game's greatest number of simultaneous players was 890 at launch, and that by late June 2024 there were 27 players in the game.[^ref-4] SteamDB lists an all-time peak of 890 concurrent players, on March 12, 2024,[^ref-43] while SteamCharts lists an all-time peak of 536 players.[^ref-3]
 
@@ -97,7 +97,7 @@ On June 26, 2024, Prophecy Games posted an announcement on Steam. It said that n
 | Steam Reviews | Mixed[^ref-5] |
 
 **Aggregate Scores:**
-- **Steam User Reviews:** "Mixed": about 61% positive of roughly 1,300 reviews on the store page, as of November 2026 (the count changes daily)[^ref-5]
+- **Steam User Reviews:** "Mixed": 61% positive of 1,329 reviews on the store page, as of December 23, 2026 (the count changes daily)[^ref-5]
 - **Metacritic:** No Metascore ("tbd"; a score appears only after 4 critic reviews)[^ref-8]
 - **IGN:** 7/10 (Early Access review)[^ref-28]
 
@@ -179,11 +179,11 @@ The game is still sold in Early Access on Steam.[^ref-5] The official website st
 [^ref-16]: [Prophecy Games Official](https://www.prophecygames.com/) – studio founded late 2019 within Hi-Rez, independent from early 2020
 [^ref-26]: [TRIBES 3: Rivals – How To Play](https://www.tribes3rivals.com/how-to-play) – official guide: skiing, classes, weapons, perks, maps, vehicles, anti-cheat, accessibility
 [^ref-27]: [TRIBES 3: Rivals – Game FAQ](https://www.tribes3rivals.com/faq) – official FAQ: game modes, platforms, server regions, pricing
-[^ref-28]: [IGN – Tribes 3: Rivals Early Access Review](https://www.ign.com/articles/tribes-3-rivals-early-access-review) – Travis Northup, March 15, 2024; score 7/10
+[^ref-28]: [IGN – Tribes 3: Rivals Early Access Review](https://www.ign.com/articles/tribes-3-rivals-early-access-review) – Travis Northup, March 15, 2024; subtitle "This rocket-powered sequel packs some serious horsepower, but is short on fuel."
 [^ref-29]: [Wikipedia – Tribes (video game series)](https://en.wikipedia.org/wiki/Tribes_(video_game_series)) – series history, Hi-Rez acquisition of the IP (October 2010), Prophecy Games spin-off
 [^ref-30]: [IGN – Tribes 3: Rivals Fully Revealed, Screenshots and Gameplay Shown](https://www.ign.com/articles/tribes-3-rivals-fully-revealed-screenshots-and-gameplay-shown) – Wesley Yin-Poole, November 29, 2023; reveal, 5v5, planned platforms, Prophecy's founding and spin-off from Hi-Rez
 [^ref-31]: [Rock Paper Shotgun – Notes from the Tribes 3: Rivals playtest – it's fun, but is it Tribes?](https://www.rockpapershotgun.com/notes-from-the-tribes-3-rivals-playtest-its-fun-but-is-it-tribes) – James Archer, December 12, 2023; alpha playtest impressions
-[^ref-32]: [IGN – Tribes 3: Rivals Hands-On – Can This Old-School FPS Reinvent Itself?](https://www.ign.com/articles/tribes-3-rivals-hands-on-can-this-old-school-fps-reinvent-itself) – Travis Northup, December 13, 2023; alpha hands-on
+[^ref-32]: [IGN – Tribes 3: Rivals Hands-On – Can This Old-School FPS Reinvent Itself?](https://www.ign.com/articles/tribes-3-rivals-hands-on-can-this-old-school-fps-reinvent-itself) – Travis Northup, December 6, 2023 (updated December 13, 2023); alpha hands-on
 [^ref-33]: [Steam – TRIBES 3: Rivals: Early Access Announcement/FAQ](https://store.steampowered.com/news/app/2687970/view/5688680204375611223) – Prophecy Games, March 2, 2024; Early Access date, pricing, modes, platforms, server regions
 [^ref-34]: [Steam – Giving Back to TRIBES 3 & Starsiege: Deadzone Players](https://store.steampowered.com/news/app/2687970/view/5842939267307358530) – Prophecy Games, June 26, 2024; "limited updates", development-focus statement, Ultra Strikers credits
 [^ref-35]: [Steam – TRIBES 3: Rivals: Moonrise Patch Notes](https://store.steampowered.com/news/app/2687970/view/6890025005364705779) – Prophecy Games, June 17, 2024; Moonrise map, NVIDIA Reflex, friendly-fire mutator
