@@ -10,7 +10,7 @@ series: 3-D Ultra Minigolf
 engine: null
 protagonist: Hector, Rosie, Joe, or Kate (player-selected)
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-15'
+last_updated: '2026-12-23'
 description: '*3D Ultra Minigolf Adventures Deluxe* is an arcade-style miniature golf
   game developed by Wanako Games and published by Activision, released on July 23,
   2009 for Windows PC via Steam, combining the 2006 game with its Lost Island expansion.'
@@ -19,7 +19,7 @@ last_modified: 2026-03-15T15:49:44-07:00
 ---
 # 3D Ultra Minigolf Adventures Deluxe
 
-<small style="color: gray">Last updated: December 15, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -50,7 +50,7 @@ The Lost Island expansion adds a fourth theme, featuring courses named Whale Of 
 
 ### Interface and Controls
 
-The game offers two different control schemes for setting up shots and putting the ball, allowing players to choose their preferred method of play[^ref-19]. Players can control the direction and power of their shots, with the game featuring sweeping, panoramic views of each hole to help plan strategies[^ref-7]. The game offers a single-player mode and a multi-player mode for up to four players[^ref-7].
+Sierra Chest's description of the 2007 demo disks says the game offered two different control schemes for setting up shots and putting the ball[^ref-19]; Wikipedia lists three control styles for the Xbox 360 version (Hold and Release, 3-Click, and Analog Control)[^ref-24]. Players can control the direction and power of their shots, with the game featuring sweeping, panoramic views of each hole to help plan strategies[^ref-7]. The game offers a single-player mode and a multi-player mode for up to four players[^ref-7].
 
 The Steam version supports Windows PC with single-player functionality and family sharing features[^ref-1]. The Xbox 360 version of *3D Ultra Minigolf Adventures* was released on Xbox Live Arcade on April 18, 2007[^ref-24]; its current Xbox store listing supports multiple languages including English, Chinese, Danish, Dutch, Finnish, French, German, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, and Turkish[^ref-9].
 
@@ -81,7 +81,7 @@ No press reviews of the 2009 Steam Deluxe edition itself were found. Critics rev
 
 ### Modern Assessment
 
-On Steam the Deluxe release holds a "Mostly Positive" rating, with 71% of its 118 user reviews positive as of December 2026[^ref-16].
+On Steam the Deluxe release holds a "Mostly Positive" rating, with 71% of its 118 user reviews positive as of December 2026[^ref-16]. Critics were cooler on the 2006 base game: Wikipedia lists Metacritic aggregates of 35/100 for the PC version and 66/100 for Xbox 360[^ref-24].
 
 In a January 2014 post on the Steam discussion forum, one user answering a question about the Lost Island expansion wrote that it is included in the Deluxe package[^ref-13]. Community discussions have expressed interest in potential sequels, with players asking about the possibility of *Minigolf 2* coming to Steam[^ref-12].
 
@@ -124,7 +124,7 @@ The course editor represents a significant technical feature, allowing players t
 - **App ID:** 10140
 - **Price:** $9.99 USD
 - **Minimum system requirements:** Windows 2000/XP/Vista, Pentium 700 MHz, 256 MB RAM, Direct3D 32 MB graphics with DirectX 9.0c, 50 MB free disk space, DirectX-compliant sound card[^ref-16]
-- **Languages:** English only[^ref-16]
+- **Languages:** English, French, German, Italian and Spanish (Spain), per the Steam store's language table[^ref-16]
 
 **Xbox 360 Version of *3D Ultra Minigolf Adventures* (2007, not the Deluxe edition):**[^ref-9][^ref-24]
 - **Platform:** Xbox Live Arcade
