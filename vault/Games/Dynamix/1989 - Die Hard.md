@@ -11,7 +11,7 @@ series: null
 engine: null
 protagonist: "John McClane"
 sierra_lineage: "Sierra Label (Dynamix)"
-last_updated: '2026-12-14'
+last_updated: '2026-12-23'
 description: "Die Hard is a 1989 MS-DOS action game based on the 1988 film, developed by Dynamix and published by Activision before Sierra acquired Dynamix. The Commodore 64, NES and PC Engine Die Hard games are different products by other developers."
 tags: [1980s, action, licensed, die-hard, ms-dos, dynamix, activision, jerry-luttrell]
 composer: ["Bryce Morcello"]
@@ -19,7 +19,7 @@ composer: ["Bryce Morcello"]
 
 # Die Hard
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -79,16 +79,23 @@ Ammunition is scarce, so the player has to choose between fighting hand to hand 
 | *Computer and Video Games* (Paul Rand) | February 1990 | 80%[^ref-8] |
 | *Computer Gaming World*, Taking a Peek | March 1990 | Preview notice, no score[^ref-10] |
 | *Power Play* | Not recorded | 33%[^ref-4] |
+| *Génération 4* | Not recorded | 86%[^ref-5] |
+| *Tilt* | Not recorded | 85%[^ref-5] |
+| *Joystick* | Not recorded | 79%[^ref-5] |
+| *ASM (Aktueller Software Markt)* | Not recorded | 75%[^ref-5] |
+| *Retro Archives* | Not recorded | 68%[^ref-5] |
+| *PC Leisure* | Not recorded | 60%[^ref-5] |
+| *Just Games Retro* | Not recorded | 50%[^ref-5] |
 
 *The Games Machine* reviewed the game early, as a "stop press" cover feature in its seasonal January 1990 issue. It concluded: "For both a compelling action-biased arcade adventure and a great, representative movie licence look no further than Die Hard."[^ref-6] Its PC panel praised the 3D corridor movement, which it found "smooth, reasonably fast and quite believable" even on a slow PC, and McClane's digitized-looking sprite. It faulted the sound and keyboard control, and found "excessive and slothful loading" the game's "only real failing".[^ref-6]
 
-Paul Rand of *Computer and Video Games* scored it 89% for graphics, 62% for sound, 80% for value and 81% for playability. He wrote that the "amazing 3D graphics system" lifted "what could have been a fairly average arcade adventure". He was less impressed that McClane's sprite and the man on the box looked "nothing like Bruce Willis at all".[^ref-8] *Computer Gaming World*'s short notice said the "nifty 3-D graphics of the high-rise building put this game a cut above" other maze shooters, and that it "plays fairly faithfully to the movie".[^ref-10] The German magazine *Power Play* was far harsher, at 33%.[^ref-4]
+Paul Rand of *Computer and Video Games* scored it 89% for graphics, 62% for sound, 80% for value and 81% for playability. Rand wrote that the "amazing 3D graphics system" lifted "what could have been a fairly average arcade adventure". The review was less impressed that McClane's sprite and the man on the box looked "nothing like Bruce Willis at all".[^ref-8] *Computer Gaming World*'s short notice said the "nifty 3-D graphics of the high-rise building put this game a cut above" other maze shooters, and that it "plays fairly faithfully to the movie".[^ref-10] The German magazine *Power Play* was far harsher, at 33%.[^ref-4]
 
 ### Modern Assessment
 
 Writing for Hardcore Gaming 101 in 2022, Cassidy called the MS-DOS game "an admirably ambitious title with a ton of potential behind it". The review criticized its controls, repetitive grey corridors, scarce health and ammunition, and melee timing. It concluded that the Silent Software C64 conversion was "a better realization of the PC release's gameplay mechanics".[^ref-11] GameRevolution called the 1989 game "the action series' first foray into gaming", and "largely faithful to the first movie".[^ref-12]
 
-On MobyGames, the DOS entry averages 70% from ten critic ratings.[^ref-5]
+On MobyGames, the DOS entry averages 70% from ten critic ratings, ranging from 86% (*The Games Machine*, *Génération 4*) to 33% (*Power Play*); the French magazines *Génération 4*, *Tilt* and *Joystick* all scored it 79% or higher.[^ref-5]
 
 ## Development
 
@@ -137,7 +144,7 @@ Die Hard was the first game based on the *Die Hard* films.[^ref-12] Later *Die H
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available. As of November 2026 we found no GOG or Steam release.
+- Not currently available. As of December 2026 we found no GOG or Steam release.
 
 **Download / Preservation**
 - [Internet Archive – Die Hard (MS-DOS, 1989)](https://archive.org/details/msdos_Die_Hard_1989) (listing of the Dynamix/Activision release)[^ref-15]
