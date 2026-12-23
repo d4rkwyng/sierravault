@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Front Page Sports: Football Pro", "Outpost 2: Divided Destiny", "Microsoft Flight Simulator X"]
 companies: ["Cinemaware", "Dynamix", "Sierra On-Line", "Microsoft Game Studios"]
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 ---
 # Patrick Cook
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -57,7 +57,7 @@ As Designer and Director of [[1993 - Front Page Sports - Football Pro|Front Page
 
 ### Outpost 2: Divided Destiny (1997)
 
-Cook directed [[1997 - Outpost 2 - Divided Destiny|Outpost 2: Divided Destiny]], a real-time strategy sequel featuring warring factions of human colonists, which he designed with L. Allen McPheeters.[^ref-11][^ref-17] Sierra's InterAction magazine (Holiday 1996) reported that the designers on the project had changed and that Pat Cook and Alan McPheeters were now in charge.[^ref-22]
+Cook directed [[1997 - Outpost 2 - Divided Destiny|Outpost 2: Divided Destiny]], a real-time strategy sequel featuring warring factions of human colonists, which he designed with L. Allen McPheeters.[^ref-11][^ref-17] Sierra's InterAction magazine (Holiday 1996) reported that the designers on the project had changed and that "Pat Cook and Alan McPheeters are now in charge," adding that the two held "no less than THREE CGW Game of the Year Awards between them."[^ref-22]
 
 ### Microsoft Flight Simulator X (2006)
 
