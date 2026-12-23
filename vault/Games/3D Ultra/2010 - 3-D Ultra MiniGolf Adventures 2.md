@@ -10,14 +10,14 @@ series: 3D Ultra
 engine: Unknown
 protagonist: Customizable Golfer
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 description: "3-D Ultra MiniGolf Adventures 2 is a sports game developed by Wanako Games and published by Konami Digital Entertainment, released on October 27, 2010 for Xbox Live Arcade and on November 16, 2010 for PlayStation Network."
 tags: [2010s, 3d-ultra, sierra]
 last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3-D Ultra MiniGolf Adventures 2
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -82,13 +82,13 @@ Reviewers of the 2006 Adventures were critical of its physics, with GameSpot's A
 
 ### Contemporary Reviews
 
-Adventures 2 received mixed critical reception with too few aggregated reviews on Metacritic for a final score (marked "tbd" after three visible critic ratings of 78, 70, and 55)[^ref-16]. Game Chronicles offered a positive assessment, noting "There is something undeniably fun about miniature golf, even on the Xbox 360 and even when it's so crazy it no longer seems like golf"[^ref-16]. Official Xbox Magazine was more critical, observing that "ranked matches often become lopsided contests that favor folks who've memorized the most"[^ref-16]. The Metacritic user score averaged 6.1 out of 10 across seven ratings, classified as "Mixed or Average"[^ref-16].
+Adventures 2 received mixed critical reception with too few aggregated reviews on Metacritic for a final score (marked "tbd"). Its Xbox 360 critic list shows Game Chronicles 78, *Official Xbox Magazine* UK 70 and *Official Xbox Magazine* (US) 55[^ref-16]; its PlayStation 3 list adds *PlayStation Official Magazine UK* at 30 (November 2011 issue), with the verdict "Hideous graphics."[^ref-28] MobyGames' critic list instead shows Game Chronicles 78%, Jeuxvideo.com 70% and *Official XBox Magazine* 55%, a 68% average from three ratings[^ref-12]. Game Chronicles offered a positive assessment, noting "There is something undeniably fun about miniature golf, even on the Xbox 360 and even when it's so crazy it no longer seems like golf"[^ref-16]. Official Xbox Magazine was more critical, observing that "ranked matches often become lopsided contests that favor folks who've memorized the most"[^ref-16]. The Metacritic user score averaged 6.1 out of 10 across seven ratings, classified as "Mixed or Average"[^ref-16].
 
 **Series context (Adventures 1 predecessor reception, 2006).** The Adventures 2 sequel built upon a predecessor whose reception established the series' polarized critical reputation. Adventures 1 earned a 66/100 Metacritic aggregate on Xbox 360 and a 35/100 on PC[^ref-15][^ref-4]. IGN scored the Xbox 360 version 7.5/10[^ref-11], while GameSpot rated it 5.5/10[^ref-9] and Eurogamer 5/10[^ref-6]. These mixed reactions to Adventures 1 set the critical context for Adventures 2's similarly varied reception.
 
 ### Modern Assessment
 
-The Collection Chamber called the 1997 original "a worthy experiment in the 3D Ultra series - one that would see the series through to this day"[^ref-3]. The 2006 Adventures game is still sold on Steam, where its user reviews are rated "Mostly Positive" (71% of 118 reviews)[^ref-19].
+The Collection Chamber called the 1997 original "a worthy experiment in the 3D Ultra series - one that would see the series through to this day"[^ref-3]. The 2006 Adventures game is still sold on Steam, where its user reviews are rated "Mostly Positive" (71% of 118 reviews as of December 2026)[^ref-19].
 
 ## Development
 
@@ -204,3 +204,4 @@ Adventures 2 is documented across multiple gaming databases including MobyGames[
 [^ref-25]: [MobyGames – 3D Ultra Mini Golf Adventures, releases](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/releases/) – Windows release "Jul 23, 2009", "Steam release", published by Activision; earlier release "Dec 20, 2006"
 [^ref-26]: [Wikipedia – Dynamix](https://en.wikipedia.org/wiki/Dynamix) – Dynamix history: studio closed by Sierra On-Line on August 14, 2001
 [^ref-27]: [SteamDB – 3D Ultra Minigolf Adventures Deluxe (app 10140)](https://steamdb.info/app/10140/info/) – Steam release date 23 July 2009; original release date 20 December 2006
+[^ref-28]: [Metacritic – 3D Ultra Minigolf Adventures 2, PlayStation 3 critic reviews](https://www.metacritic.com/game/3d-ultra-minigolf-adventures-2/critic-reviews/?platform=playstation-3) – Playstation Official Magazine UK, 30, Oct 11, 2011: "Hideous graphics. [Nov 2011, p.99]"
