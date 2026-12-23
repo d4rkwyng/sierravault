@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Rise of the Dragon", "Trophy Bass", "Front Page Sports: Trophy Rivers", "Social City"]
 companies: ["Dynamix", "Jeff Tunnell Productions", "Sierra On-Line", "Electronic Arts", "Acclaim", "Playdom", "Disney Interactive", "Zynga"]
-last_updated: '2026-12-12'
+last_updated: '2026-12-23'
 ---
 # Randy Dersham
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -131,7 +131,7 @@ Roles follow MobyGames.[^ref-21] A blank company cell means the source used here
 [^ref-20]: [Travel McKenzie River Interview (Wayback)](https://web.archive.org/web/20250517112659/https://travelmckenzieriver.com/2025/04/25/interview-with-randy-dersham-director-of-oregons-boat/) — April 2025: University of Oregon photography major; built an art department for a new Eugene studio; interviewer: film "has won several awards and honorable mentions"
 [^ref-21]: [MobyGames - Randy Dersham credits (Wayback, September 2022)](http://web.archive.org/web/20220922060013/https://www.mobygames.com/developer/sheet/view/developerId,410/) — Full credit list by role
 [^ref-22]: [Adweek - New hires in social gaming: King.com, Wooga, Zynga](https://www.adweek.com/performance-marketing/new-hires-in-social-gaming-king-com-wooga-zynga/) — Kathleen De Vere, January 5, 2012: Zynga hires "Disney/Playdom's former VP-executive producer Randy Dersham as general manager"
-[^ref-23]: [InterAction Magazine, Vol. 10 No. 4 (Holiday 1997) – Internet Archive](https://archive.org/details/033_interaction_volume_10_number_4_holiday_1997) — John Sauer, "The Perfect Fishing", p. 64: "Says Trophy Bass originator Randy Dersham… it's taken real fishermen to make a series of fishing titles this good"
+[^ref-23]: [InterAction Magazine, Vol. 10 No. 4 (Holiday 1997) – Internet Archive](https://archive.org/details/033_interaction_volume_10_number_4_holiday_1997) — John Sauer, "Trophy Bass 2 Deluxe & Trophy Rivers" (page number not confirmed): "Says Trophy Bass originator Randy Dersham… it's taken real fishermen to make a series of fishing titles this good"
 [^ref-24]: [MobyGames - Turbo Learning: Mega Math](https://www.mobygames.com/game/3415/turbo-learning-mega-math/) — DOS release: developed by Jeff Tunnell Productions, published by Sierra On-Line
 [^ref-25]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — DOS release: developed by Jeff Tunnell Productions, published by Sierra On-Line
 [^ref-26]: [MobyGames - The Incredible Toon Machine](https://www.mobygames.com/game/9601/the-incredible-toon-machine/) — Windows 3.x releases: developed by Jeff Tunnell Productions
