@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: Proprietary (Windows)
 protagonist: Player Avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-23'
 description: 'Hoyle Casino 2004 is a casino simulation game developed and published
   by Sierra Entertainment, released on September 2, 2003 for Windows PC, with
   a drink reward system, talking opponents and character creation.'
@@ -18,7 +18,7 @@ tags: [2000s, hoyle-s-official-book-of-games, sierra]
 ---
 # Hoyle Casino 2004
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
@@ -71,13 +71,13 @@ Hoyle Casino 2004 received little press coverage; MobyGames records a single cri
 
 Amazon customer D. Gookin found the game to be "remarkably diverse and charmingly addicting."[^ref-3] However, not all reviews were positive. Amazon reviewer Lynn B. Bigelow criticized the release, stating "The makers of this software managed to take a good product and make it bad."[^ref-3] User Paul M noted that Sierra had added new games or modes each year, but "The 2004 release of Hoyle Casino breaks this trend. Hoyle Casino 2004 adds no new games into the mix, and offers little value compared to the 2003 edition."[^ref-3]
 
-Some players reported issues with what they perceived as a "skewed random number generator" affecting gameplay fairness.[^ref-3]
+One Amazon.ca reviewer reported what they perceived as a "skewed random number generator" affecting gameplay fairness.[^ref-3]
 
 ### Modern Assessment
 
 **Aggregate Scores:**
 - **MobyGames:** 74% critic average (1 review), 4.0/5 player average (1 rating)[^ref-11]
-- **Amazon Customer Reviews (as of October 28, 2026):** 3.9/5 from 36 global ratings on Amazon.ca; 4.0/5 from 30 global ratings on Amazon.es and Amazon.in[^ref-3][^ref-8][^ref-16]
+- **Amazon Customer Reviews (as of December 2026):** 3.9/5 from 36 global ratings on Amazon.ca; 4.0/5 from 30 global ratings on Amazon.es and Amazon.in[^ref-3][^ref-8][^ref-16]
 - **GameFAQs:** Outstanding rating (1 user rating)[^ref-1]
 
 The game received limited coverage from mainstream gaming publications, with Metacritic showing no aggregated critic scores available for the title.[^ref-2]
@@ -92,7 +92,7 @@ Hoyle Casino 2004 was developed as part of Sierra Entertainment's Hoyle Casino s
 
 Sierra Entertainment served as both developer and publisher for Hoyle Casino 2004.[^ref-1][^ref-2][^ref-10] Retail listings show the game branded under Sierra, with Vivendi Universal named as manufacturer; RAWG credits Vivendi Universal Games as developer and publisher.[^ref-3][^ref-18] The release kept the core casino simulation experience while offering character customization; the publisher's product page and MobyGames give up to four players on a single computer.[^ref-24][^ref-23]
 
-The ESRB's ratings entry lists both Windows PC and Pocket PC as platforms.[^ref-7] No other source consulted (MobyGames, IGDB, GameSpy, Metacritic, retail listings) documents a Pocket PC release; all list Windows only.[^ref-2][^ref-3][^ref-10][^ref-21][^ref-23]
+The ESRB's ratings entry lists both Windows PC and Pocket PC as platforms.[^ref-7] Sierra's own 2003 product page also lists handheld requirements (Palm OS 3.1 or later; any color Pocket PC, Pocket PC 2000 or Pocket PC 2002 device).[^ref-24] MobyGames, IGDB, GameSpy, Metacritic and retail listings give Windows only.[^ref-2][^ref-3][^ref-10][^ref-21][^ref-23]
 
 ### Technical Specifications
 
@@ -121,7 +121,7 @@ Several technical and gameplay issues were reported by users:
 
 - **CD Requirement:** The game required the CD to remain in the drive during play[^ref-3]
 - **Focus Issue:** AI players stopped playing when the window lost focus[^ref-3]
-- **RNG Concerns:** Some players reported a "skewed random number generator" affecting game outcomes[^ref-3]
+- **RNG Concerns:** One Amazon.ca reviewer reported a "skewed random number generator" affecting game outcomes[^ref-3]
 
 ## Legacy
 
