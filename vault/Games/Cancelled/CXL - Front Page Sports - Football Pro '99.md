@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: 3D-arcade engine (Direct3D support)
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: "2026-12-22"
+last_updated: '2026-12-23'
 description: NFL Football Pro '99 (developed as Front Page Sports Football Pro 99)
   was released on December 22, 1998 and recalled on January 21, 1999; its planned
   successor, NFL Football Pro 2000, was cancelled.
@@ -18,11 +18,11 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports Football Pro 99
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
-Front Page Sports Football Pro 99, released as NFL Football Pro '99[^ref-5] and reported in September 1998 as Sierra Sports Football Pro '99,[^ref-2] was the seventh and final release in the Front Page Sports Football series.[^ref-1][^ref-8] It was released for Windows on December 22, 1998,[^ref-5][^ref-16][^ref-19] and this installment marked a departure for the Front Page Sports franchise, abandoning the series' traditional "Front Page Sports" branding in favor of the new "Sierra Sports" label as part of a company-wide restructuring.[^ref-2] The game was developed by [[Synergistic Software]], the Renton, Washington studio behind Football Pro, and published by Sierra under its Sierra Sports division;[^ref-5][^ref-1] it was rebuilt with a new 3D engine to compete with the likes of the Madden NFL series.[^ref-1]
+Front Page Sports Football Pro 99, released as NFL Football Pro '99[^ref-5] and reported in September 1998 as Sierra Sports Football Pro '99,[^ref-2] was the seventh and final release in the Front Page Sports Football series.[^ref-1][^ref-8] It was released for Windows on December 22, 1998,[^ref-5][^ref-19] and this installment marked a departure for the Front Page Sports franchise, abandoning the series' traditional "Front Page Sports" branding in favor of the new "Sierra Sports" label as part of a company-wide restructuring.[^ref-2] The game was developed by [[Synergistic Software]], the Renton, Washington studio behind Football Pro, and published by Sierra under its Sierra Sports division;[^ref-5][^ref-1] it was rebuilt with a new 3D engine to compete with the likes of the Madden NFL series.[^ref-1]
 
 The game attempted to modernize the venerable franchise with an all-new 3D arcade engine featuring polygonal players and stadiums, a complete financial model for team management, and comprehensive simulation features.[^ref-4] GameOver credited the play-by-play to Howard Davis [sic], "the voice of the NFL on CBS radio";[^ref-4] the previous edition's press release and box named the commentator as CBS radio's Howard David.[^ref-24][^ref-25] The game was made under licence from NFL Properties, Inc.[^ref-5] However, the game was rushed out for the 1998 holiday season in what Wikipedia's series history calls "a completely unplayable state",[^ref-1] with reviewers documenting bugs ranging from kicking and ball handling to player AI.[^ref-4]
 
@@ -69,8 +69,6 @@ GameOver gave the game a 43% rating, with reviewer F. Krueger noting that "NFL F
 The contrast with previous entries in the series was stark. Computer Gaming World named the original Front Page Sports Football its 1993 Sports Game of the Year;[^ref-1] in its March 1993 review, as quoted by Wikipedia, the magazine said a better debut by Dynamix "would be hard to imagine" and called it "One of the top product releases of 1992."[^ref-1] Computer Gaming World later ranked Front Page Sports Football Pro '95 as the 11th best computer game of all-time in 1996.[^ref-1] Computer Game Review had noted of the '96 version that "it's difficult to conceive how this game could be made better."[^ref-1]
 
 ### Modern Assessment
-
-The game's legacy is defined primarily by its recall rather than its merits.
 
 **Review Scores:**
 - **PC Accelerator:** 0 (on a 1–10 scale)[^ref-18]
@@ -151,7 +149,7 @@ This was not the first time the series had experienced quality issues. The '96 v
 
 - The game was originally titled "Front Page Sports: Football Pro '99" before being renamed to "Sierra Sports Football Pro '99" due to company rebranding.[^ref-2]
 - Sierra announced the retirement of the Front Page Sports logo specifically for this game while upgrading to the new 3D engine.[^ref-3]
-- The game eliminated the FAST SIM mode, which had been a popular feature allowing quick game simulation.[^ref-4]
+- The game eliminated the FAST SIM mode, which allowed quick game simulation.[^ref-4]
 - The Jerry Maguire League used the game to pit the client lists of the top 16 NFL agents against one another.[^ref-6][^ref-7]
 - The review was so damning that GameOver's F. Krueger concluded "the game was clearly rushed out the door."[^ref-4]
 
@@ -188,9 +186,9 @@ NFL Football Pro '99 was the seventh release in the Front Page Sports Football l
 
 ### Critical Perspective
 
-The Front Page Sports football series had spent seven years as one of the leading PC football simulations, noted for features like aging players, career modes and extensive statistics.[^ref-1] NFL Football Pro '99 was the series' final release.[^ref-1]
+Wikipedia describes the Front Page Sports football series as "one of the first football simulations to include a career mode where players aged and retired", and notes the number of statistics it offered.[^ref-1] NFL Football Pro '99 was the series' final release.[^ref-1]
 
-The disaster also highlighted the increasingly challenging economics of PC sports games in the late 1990s. The '99 edition was rebuilt to compete with the Madden NFL series, which "had won over so many football fans", but, in Wikipedia's account, its graphics and audio aspects were still inferior to Madden's;[^ref-1] GameOver, by contrast, wrote of the graphics at full detail that "it even rivals Madden 99".[^ref-4] GameOver contrasted the series' league depth with Madden 99's focus on arcade action.[^ref-4]
+The '99 edition was rebuilt to compete with the Madden NFL series, which "had won over so many football fans", but, in Wikipedia's account, its graphics and audio aspects were still inferior to Madden's;[^ref-1] GameOver, by contrast, wrote of the graphics at full detail that "it even rivals Madden 99".[^ref-4] GameOver contrasted the series' league depth with Madden 99's focus on arcade action.[^ref-4]
 
 The planned NFL Football Pro 2000 was cancelled, and the Front Page Sports Football line ended with this release.[^ref-1] In September 1998 Ken Schramm had said, "We're not going to abandon the fan groups that have been loyal to the Front Page Sports brand."[^ref-2] Cyanide Studio later revived the Front Page Sports Football name for a new game in 2014.[^ref-10][^ref-14]
 

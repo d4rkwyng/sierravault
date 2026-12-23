@@ -232,7 +232,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Cancelled
 
-- **1998** — [[CXL - Front Page Sports - Football Pro '99|Front Page Sports Football Pro 99]] — Last Updated: 2026-12-22
+- **1998** — [[CXL - Front Page Sports - Football Pro '99|Front Page Sports Football Pro 99]] — Last Updated: 2026-12-23
 - **1998** — [[CXL - King's Quest IX|King's Quest IX (Cancelled)]] — Last Updated: 2026-12-03
 - **1999** — [[CXL - Babylon 5 - Into the Fire|Babylon 5: Into the Fire]] — Last Updated: 2026-12-20
 - **2006** — [[CXL - Leisure Suit Larry - Island Tale|Leisure Suit Larry: Island Tale]] — Last Updated: 2026-12-22
