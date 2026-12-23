@@ -10,20 +10,20 @@ series: Hoyle Casino
 engine: RenderWare
 protagonist: Player-created avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-23'
 description: Hoyle Casino 3D is a Windows casino game with a fully rendered 3D casino,
   released in the US by Encore Software on January 3, 2005.
 tags: [2000s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 3D
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
-Hoyle Casino 3D is a Windows casino game set in a "fully rendered 3D animated casino," marketed as "the only casino title powered by RenderWare"[^ref-1]. It was produced under Vivendi/Sierra: the ESRB first rated it under Vivendi Games, and the barcode on the US retail release contains Sierra's item number, 72199[^ref-3][^ref-9][^ref-24]. [[Encore Software]] released it in the US on January 3, 2005[^ref-2][^ref-12][^ref-22][^ref-23], shortly after Vivendi Universal Games divested its Hoyle-branded software to Navarre's Encore subsidiary in December 2004[^ref-17][^ref-19].
+Hoyle Casino 3D is a Windows casino game set in a "fully rendered 3D animated casino"[^ref-3], marketed as "the only casino title powered by RenderWare"[^ref-1]. It was produced under Vivendi/Sierra: the ESRB first rated it under Vivendi Games, and the barcode on the US retail release contains Sierra's item number, 72199[^ref-3][^ref-9][^ref-24]. [[Encore Software]] released it in the US on January 3, 2005[^ref-2][^ref-12][^ref-22][^ref-23], shortly after Vivendi Universal Games divested its Hoyle-branded software to Navarre's Encore subsidiary in December 2004[^ref-17][^ref-19].
 
-Store and database descriptions count the games differently. GameFAQs and Metacritic describe "more than 21 casino games," including blackjack, video slots, video poker, craps and roulette[^ref-2][^ref-4]. Retail copy claims "40 of your favorite casino games" with "over 300 different game variations"[^ref-3]; Amazon UK's description says "more than 300 different variations of 40 classic casino games"[^ref-1], and Encore's own catalog listed it with "over 300 casino game variations" at $29.99[^ref-20], while GameSpy's feature list says "over 500 game variations"[^ref-12]. Players create their own animated character and play against animated 3D opponents, in modes "ranging from tutorial to tournament"[^ref-4].
+Store and database descriptions count the games differently. GameFAQs and Metacritic describe "more than 21 casino games," including blackjack, video slots, video poker, craps and roulette[^ref-2][^ref-4]. Retail copy claims "40 of your favorite casino games" with "over 300 different game variations"[^ref-3]; Amazon UK's description says "more than 300 different variations of 40 classic casino games"[^ref-1], and Encore's own catalog listed it with "over 300 casino game variations" at $29.99[^ref-20]. GameSpy's Casino 3D listing gives "over 500 game variations", but that figure, like the rest of its feature list, repeats Sierra's 2003 copy for [[2004 - Hoyle Casino|Hoyle Casino (2004)]], which Encore's catalog sold separately "with over 500 games and variations"[^ref-12][^ref-27][^ref-20]. Players create their own animated character and play against animated 3D opponents, in modes "ranging from tutorial to tournament"[^ref-4].
 
 Writing in 2015, an Encore representative recalled the game as an experiment: "We even tried a 3D rendition of Hoyle Casino called Hoyle Casino 3D"[^ref-7]. The same post says Encore started by distributing Sierra's 2004-era Hoyle products under its own box branding[^ref-7]. It drew almost no professional reviews, and the few user reviews on record are mixed to negative[^ref-1][^ref-4][^ref-8].
 
@@ -42,13 +42,13 @@ Writing in 2015, an Encore representative recalled the game as an experiment: "W
 
 Hoyle Casino 3D has no narrative. Like the rest of the Hoyle Casino series, it is set in a virtual casino where players wager virtual money as they would in a real one[^ref-11]. The game's own pitch is "From Vegas to Atlantic City, Hoyle lets you experience the thrill of a casino in the comfort of your own home," ending with the question "Do you have the skill to build your fortune, or will you lose it all?"[^ref-3]
 
-Play begins with creating a character. GameSpy's feature list describes a "face maker tool" for building "unique-looking characters from hundreds of features"[^ref-12]. Players then sit down against animated opponents, "each with their own personality"[^ref-3].
+Play begins with creating a character[^ref-4]. Players then sit down against animated opponents, "each with their own personality"[^ref-3].
 
 ## Gameplay
 
 ### Interface and Controls
 
-The game presents a 3D casino in which players "select your character, choose your game, and experience the sights and sounds of a real casino"[^ref-3]. GameSpy lists a "Drink Reward System" (your character can order drinks on the house) and a "Backtalk" feature for reacting at the table, and says up to four people can play on the same computer[^ref-12]. One GameSpot user reviewer complained that in poker the betting prompt "pops up right over the flop cards," hiding them[^ref-8].
+The game presents a 3D casino in which players "select your character, choose your game, and experience the sights and sounds of a real casino"[^ref-3]. GameSpy's listing also names a "Drink Reward System", a "Backtalk" feature and play for up to four people on one computer, but those lines repeat Sierra's 2003 copy for Hoyle Casino (2004), and no source specific to Casino 3D mentions them[^ref-12][^ref-27]. One GameSpot user reviewer complained that in poker the betting prompt "pops up right over the flop cards," hiding them[^ref-8].
 
 ### Structure and Progression
 
@@ -91,7 +91,7 @@ Navarre's annual report for the year ending March 2005 describes the deal as "ex
 
 The game's paper trail starts before the sale. The ESRB holds two Teen ratings for Hoyle Casino 3D: rating #10146 under Vivendi Games, listing Windows PC, Palm Pilot and Pocket PC with a Strong Language descriptor[^ref-9], and a later re-rating, #10932, under Encore Software for Windows PC only, with Mild Language[^ref-15]. An Amazon India listing gives the manufacturer as Sierra (item model 72199) with a release date of 1 December 2004[^ref-3]. The Encore US release carries barcode 020626721998, which contains that same item number, 72199[^ref-24]. Together these show the game was produced under Vivendi/Sierra and released by Encore after the divestiture, but no source names the developer. GameSpy lists it as "Not Available"[^ref-12] and GameSpot as "n/a"[^ref-22]. No Palm or Pocket PC release has been confirmed beyond the ESRB entry.
 
-GameSpy gives "Hoyle Casino (2005)" as an alternate title for Hoyle Casino 3D[^ref-12]. It also keeps a closely related Sierra-published listing, Hoyle Casino [2005], dated December 1, 2004, whose feature list (Drink Reward System, BackTalk, 10 interactive 3D opponents, Facemaker, over 500 game variations) matches Casino 3D's[^ref-18]. IGN's summary for Hoyle Casino 3D uses the same pitch, "All the sights and sounds of Vegas are back"[^ref-23]. The two listings differ in rating (E for Everyone versus Teen) and in game count (14 games versus 40)[^ref-18][^ref-21], so whether they are one product is not settled.
+GameSpy gives "Hoyle Casino (2005)" as an alternate title for Hoyle Casino 3D[^ref-12]. It also keeps a closely related Sierra-published listing, Hoyle Casino [2005], dated December 1, 2004, whose feature list (Drink Reward System, BackTalk, 10 interactive 3D opponents, Facemaker, over 500 game variations) is the same Sierra copy for Hoyle Casino (2004) that GameSpy's Casino 3D page also repeats[^ref-18][^ref-12][^ref-27]. IGN's summary for Hoyle Casino 3D uses the same pitch, "All the sights and sounds of Vegas are back"[^ref-23]. The [2005] listing's 14 games and E rating fit the 2004 edition rather than Casino 3D (Teen, 40 games)[^ref-18][^ref-21], and Encore's April 2005 catalog sold "Hoyle Casino (2004)" at $19.99 and Hoyle Casino 3D at $29.99 as separate products[^ref-20]. What the [2005] listing describes is not settled.
 
 ### Production
 
@@ -101,7 +101,7 @@ In a 2015 Steam discussion about the later Hoyle Official Card Games Collection,
 
 ### Technical Achievements
 
-The game was marketed as "the only casino title powered by RenderWare, giving players unparalleled realism"[^ref-1]. Its feature list includes a "fully rendered 3D animated casino" and "10 interactive and entertaining 3d opponents"[^ref-12]. The Amazon India listing separately says "fully rendered 3D animated casino"[^ref-3].
+The game was marketed as "the only casino title powered by RenderWare, giving players unparalleled realism"[^ref-1]. Retail copy describes a "fully rendered 3D animated casino"[^ref-3].
 
 ### Technical Specifications
 
@@ -151,7 +151,7 @@ Encore released Hoyle Casino 2006 on September 27, 2005[^ref-13]. Wikipedia's ed
 
 ### Related Publications
 
-No hint books or strategy guides specific to Hoyle Casino 3D are known. The game shipped with an official Hoyle rulebook and strategy guide[^ref-12].
+No hint books or strategy guides specific to Hoyle Casino 3D are known. Encore's catalog says it "Includes official rulebook"[^ref-20].
 
 ### Critical Perspective
 
@@ -245,3 +245,4 @@ Hoyle Casino 3D sits at the handover of the Hoyle brand from Vivendi/Sierra to E
 [^ref-24]: [GameFAQs – Hoyle Casino 3D release data](https://gamefaqs.gamespot.com/pc/924222-hoyle-casino-3d/data) – US Encore Software release, barcode 020626721998, 01/03/05, T
 [^ref-25]: [Encore Forums – Hoyle Casino 3D: Patch Information](http://forums.encoreusa.com/tm.asp?m=25503) – Encore staff post, 8/19/2007: patches 1.1 to 1.3 and their fixes
 [^ref-26]: [Amazon US – Hoyle Casino 3D [Download]](https://us.amazon.com/Encore-40927e-Casino-3D4-Download/dp/B006ZNGIHU) – Manufacturer Encore, Inc., item model 40927e, Date First Available March 22, 2005
+[^ref-27]: [Sierra – Hoyle Casino (2004) product page (archived October 3, 2003)](https://web.archive.org/web/20031003033349/http://www.sierra.com/product.do?gamePlatformId=548) – the 2004 edition's feature copy: "NEW! Drink Reward System", "NEW! BackTalk Feature", "10 Interactive and entertaining 3D opponents", Facemaker, "Over 500 game variations", "Up to 4 people", "FREE Hoyle Rulebook and Strategy Guide"
