@@ -207,7 +207,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1982** — [[1982 - Creepy Corridors|Creepy Corridors]] — Last Updated: 2026-11-12
 - **1982** — [[1982 - Dragon's Keep|Dragon's Keep]] — Last Updated: 2026-12-22
 - **1982** — [[1982 - Laf Pak|Laf Pak]] — Last Updated: 2026-12-22
-- **1982** — [[1982 - Lunar Leeper|Lunar Leeper]] — Last Updated: 2026-12-04
+- **1982** — [[1982 - Lunar Leeper|Lunar Leeper]] — Last Updated: 2026-12-23
 - **1982** — [[1982 - Marauder|Marauder]] — Last Updated: 2026-12-22
 - **1982** — [[1982 - Mouskattack|Mouskattack]] — Last Updated: 2026-12-20
 - **1982** — [[1982 - Pest Patrol|Pest Patrol]] — Last Updated: 2026-12-02

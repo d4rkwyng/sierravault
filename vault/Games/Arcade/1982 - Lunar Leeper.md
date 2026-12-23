@@ -10,7 +10,7 @@ series: None
 engine: Machine Language
 protagonist: Unnamed spaceship pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-12-04'
+last_updated: '2026-12-23'
 description: 'Lunar Leeper is a horizontally scrolling arcade shooter written by Chuck
   Bueche for the Apple II and published by Sierra On-Line under its SierraVision label in 1982,
   in which a pilot rescues stranded crewmates from the one-eyed Leepers before descending into a cave to destroy a giant eyeball.'
@@ -18,11 +18,11 @@ tags: [1980s, shooter, sierra]
 ---
 # Lunar Leeper
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 23, 2026</small>
 
 ## Overview
 
-Lunar Leeper is a horizontally scrolling arcade shooter written by Chuck Bueche for the Apple II and published by Sierra On-Line in late 1982 as part of the first batch of games on its short-lived SierraVision action label[^ref-2][^ref-21]. The game tasks players with piloting a small spaceship across the surface of the planet Opthamalia, specifically in the Valley of the Leepers, where they must rescue stranded hostages while avoiding the titular Leepers—bizarre alien creatures characterized by "two long rubbery legs, a single eye and a massive green beak"[^ref-2].
+Lunar Leeper is a horizontally scrolling arcade shooter written by Chuck Bueche for the Apple II and published by Sierra On-Line in late 1982 on its short-lived SierraVision action label[^ref-2], as part of the label's first batch of games[^ref-21]. The game tasks players with piloting a small spaceship across the surface of the planet Opthamalia, specifically in the Valley of the Leepers, where they must rescue stranded hostages while avoiding the titular Leepers—bizarre alien creatures characterized by "two long rubbery legs, a single eye and a massive green beak"[^ref-2].
 
 Retro365 describes it as a side-scrolling action game that "blended elements of Williams Electronics' Defender with its own unique twists"[^ref-21], and a Lemon64 reviewer noted it takes "a few cues from Choplifter"[^ref-9]. *Softline* found it "very addictive, and you'll probably lose hours of sleep over it"[^ref-22]. The Apple II original was written by Chuck Bueche (known by his nickname "Chuckles")[^ref-22]; the VIC-20 and Commodore 64 versions were written from scratch by Robert Rassmussen ("Dr. Bob")[^ref-5][^ref-16], and the Atari 8-bit port was by Kevin Hunt[^ref-21]. The Leeper character later appeared in the 1983 educational title *[[1983 - Learning with Leeper|Learning with Leeper]]*[^ref-4].
 
@@ -106,9 +106,9 @@ Sierra's software catalog describes the game as: "Keep up with the fast pace of 
 
 ### Production
 
-The Commodore versions were written by Robert Rassmussen[^ref-5], known as "Dr. Bob," who described the work in a 2008 Lemon64 forum post: "I wrote both the VIC-20 and Commodore 64 versions of Lunar Leeper... These were the first and only video games I ever did"[^ref-16]. He worked from home "as a consultant to a subcontractor"[^ref-16]. Although he "was given access to the Apple ][ source code," he could not use any of it, so the VIC-20 version "was completely written from scratch"[^ref-16]. The VIC-20 version came first, "almost as an experiment," and he was given "only 10 weeks for the whole job"; development was done in assembly language on an Apple II, with binary downloads to the VIC-20 and a VIC-20 graphics emulator he wrote for the Apple to speed testing[^ref-16].
+The Commodore versions were written by Robert Rassmussen[^ref-5], known as "Dr. Bob," who described the work in a 2008 Lemon64 forum post: "I wrote both the VIC-20 and Commodore 64 versions of Lunar Leeper... These were the first and only video games I ever did"[^ref-16]. Rassmussen worked from home "as a consultant to a subcontractor"[^ref-16]. Although Rassmussen "was given access to the Apple ][ source code," none of it could be used, so the VIC-20 version "was completely written from scratch"[^ref-16]. The VIC-20 version came first, "almost as an experiment," with "only 10 weeks for the whole job"; development was done in assembly language on an Apple II, with binary downloads to the VIC-20 and a VIC-20 graphics emulator Rassmussen wrote for the Apple to speed testing[^ref-16].
 
-Due to the VIC-20's lack of hardware sprites, Rassmussen had to implement animated sprites in software[^ref-16]. The customer was "unhappy about needing a second ROM to make it all fit"[^ref-16]. He was then given the Commodore 64 version, "also on a very short schedule"; rendering artifacts made the C64's hardware sprites problematic to use[^ref-16].
+Due to the VIC-20's lack of hardware sprites, Rassmussen had to implement animated sprites in software[^ref-16]. The customer was "unhappy about needing a second ROM to make it all fit"[^ref-16]. The Commodore 64 version followed, "also on a very short schedule"; rendering artifacts made the C64's hardware sprites problematic to use[^ref-16].
 
 A notable technical anecdote from development: "Ironically, in the end, my optimizations resulted in a game that was too fast to play, and I had to slow it down a little"[^ref-16]. 
 
@@ -156,16 +156,16 @@ An interesting visual quirk appeared in the Commodore 64 port: Sierra On-Line's 
 | 1.0 | 1983 | VIC-20 | Cartridge by Robert Rassmussen[^ref-5][^ref-16]; sold only a small number of copies[^ref-21] |
 | 1.0 | November 1983 | Commodore 64 | By Robert Rassmussen[^ref-5][^ref-16]; new box art by Mark Crowe[^ref-21] |
 
-Note: MobyGames lists the VIC-20 version as 1981[^ref-5], and Rassmussen recalled writing it "early in 1981"[^ref-16], but he also says he "was given access to the Apple ][ source code" (though he could not use any of it), which implies the Apple II game already existed[^ref-16], *Ahoy!* called it "one of the newer VIC cartridges" in March 1984[^ref-23], and Retro365 dates the VIC-20 release to 1983[^ref-21].
+Note: MobyGames lists the VIC-20 version as 1981[^ref-5], and Rassmussen recalled writing it "early in 1981"[^ref-16], but the same post says Rassmussen "was given access to the Apple ][ source code" (though none of it could be used), which implies the Apple II game already existed[^ref-16], *Ahoy!* called it "one of the newer VIC cartridges" in March 1984[^ref-23], and Retro365 dates the VIC-20 release to 1983[^ref-21].
 
 ### Technical Issues
 
-Rassmussen recalled that his optimizations on the VIC-20 version initially made the game "too fast to play," and he had to slow it down[^ref-16].
+Rassmussen recalled that optimizations on the VIC-20 version initially made the game "too fast to play," so it had to be slowed down[^ref-16].
 
 ### Easter Eggs and Trivia
 
 - The game takes place specifically in the "Valley of the Leepers" on a planet called "Opthamalia"[^ref-2][^ref-25]
-- Dr. Bob said the VIC-20 and Commodore 64 versions "were the first and only video games I ever did," and that he "gave up all copies of the source code" when he finished[^ref-16]
+- Dr. Bob said the VIC-20 and Commodore 64 versions "were the first and only video games I ever did," and that Dr. Bob "gave up all copies of the source code" when the work was done[^ref-16]
 
 ## Legacy
 
