@@ -1,13 +1,13 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: '2026-12-23'
+last_updated: '2026-12-24'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
-Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
+Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are among the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
 ---
 
@@ -122,7 +122,7 @@ Sierra (On-Line Systems until 1982)[^ref-37] pioneered the graphic adventure wit
 
 ## 1990s: The Golden Age
 
-Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Impressions joined the family, and Sierra expanded into simulations, strategy, and online gaming. Over 250 releases this decade.
+Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Impressions joined the family, and Sierra expanded into simulations, strategy, and online gaming. This timeline lists 250 releases for the decade.
 
 ### 1990
 - [[1990 - Codename - Iceman|Codename - Iceman]] — Series: Codename (standalone), Type: Adventure
