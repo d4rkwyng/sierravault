@@ -684,7 +684,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1990** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II: Trial by Fire]] — Last Updated: 2026-12-07
 - **1992** — [[1992 - Quest for Glory I - So You Want to Be a Hero VGA|Quest for Glory I: So You Want to Be a Hero (VGA Remake)]] — Last Updated: 2026-12-09
 - **1992** — [[1992 - Quest for Glory III - Wages of War|Quest for Glory III: Wages of War]] — Last Updated: 2026-12-06
-- **1993** — [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory: Shadows of Darkness]] — Last Updated: 2026-12-12
+- **1993** — [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory: Shadows of Darkness]] — Last Updated: 2026-12-24
 - **1998** — [[1998 - Quest for Glory V - Dragon Fire|Quest for Glory V: Dragon Fire]] — Last Updated: 2026-12-08
 
 ## Red Baron

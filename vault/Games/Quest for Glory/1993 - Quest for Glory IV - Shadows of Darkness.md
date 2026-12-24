@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: SCI2
 protagonist: The Hero
 sierra_lineage: Core Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 composer: [Aubrey Hodges]
 description: 'Quest for Glory: Shadows of Darkness is a 1993 adventure/role-playing
   hybrid by Lori Ann Cole and Corey Cole, the fourth Quest for Glory game, set in the
@@ -19,7 +19,7 @@ tags: [1990s, adventure, coles, quest-for-glory, rpg, sci, sierra]
 ---
 # Quest for Glory: Shadows of Darkness
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 Quest for Glory: Shadows of Darkness is a 1993 adventure game/role-playing video game hybrid, the fourth installment in the Quest for Glory series by [[Sierra On-Line]][^ref-1].
@@ -86,12 +86,12 @@ The gameplay continued with Quest for Glory III's graphical, point-and-click int
 ### Contemporary Reviews
 A short product blurb in Computer Gaming World's "Taking A Peek" section (March 1994) said, "Offering a unique mix of dark mystery and light humor, Shadows of Darkness is another award winning adventure"[^ref-1][^ref-32]. The magazine's full review, by Scorpia in April 1994, was less positive: she liked the automatic combat option but found the puzzles ranged "from weak to obscure", and called the end game, with the Hero face-to-face with the villain, "a letdown"[^ref-1][^ref-33]. She especially criticized the bugs, saying the game "may well be the sloppiest product ever released by Sierra" and that Sierra had "tainted their near sterling reputation" by "releasing it prematurely for 'financial reasons'"[^ref-33]. Her verdict: "Overall, then, Shadows of Darkness was a disappointment"[^ref-33].
 
-James V. Trunzo reviewed the game in White Wolf #43 (May 1994), giving it a "Very Good" evaluation and stating "If you simply want some challenging fun presented in a gothic setting, try the newest Quest for Glory"[^ref-1]. In Game Bytes Magazine (1994), Steven D. Leung reviewed version 1.1 and called Shadows of Darkness "a worthy sequel with promising graphics, a good soundtrack, and enough variation to make it worth replaying", though "it does not have the depth of GABRIEL KNIGHT". He noted technical problems too: "Shadows of Darkness is Sierra's first attempt at a 32-bit game and there are some rough edges"[^ref-41]. The game was rated K-A (Kids to Adults) by the ESRB[^ref-19].
+James V. Trunzo reviewed the game in White Wolf #43 (May 1994), giving it a "Very Good" evaluation and stating "If you simply want some challenging fun presented in a gothic setting, try the newest Quest for Glory"[^ref-1]. In Game Bytes Magazine (1994), Steven D. Leung reviewed version 1.1 and called Shadows of Darkness "a worthy sequel with promising graphics, a good soundtrack, and enough variation to make it worth replaying", though "it does not have the depth of GABRIEL KNIGHT". Leung noted technical problems too: "Shadows of Darkness is Sierra's first attempt at a 32-bit game and there are some rough edges"[^ref-41]. The game was rated K-A (Kids to Adults) by the ESRB[^ref-19].
 
 ### Modern Assessment
-Rowan Kaiser of Engadget and, according to Wikipedia, Ryan Stevens of GameTrailers consider it the best entry of the entire series; Kaiser called it "the clear best of the bunch"[^ref-1][^ref-7]. Not every critic takes its horror seriously: The Digital Antiquarian calls it "strictly B-movie horror — or, perhaps better said, a parody of B-movie horror"[^ref-27]. Michael Baker for RPGamer considers it "worth the money even twenty years on," scoring it 4 out of 5 stars[^ref-1][^ref-8]. Adam Rosenberg of G4TV wrote that Shadows of Darkness "was probably the most elaborate and well-designed" entry in the series, though Trial by Fire remained his own favourite[^ref-39]. PC Gamer's Richard Cobbett considers the game "absolutely wonderful"[^ref-1][^ref-9].
+Rowan Kaiser of Engadget and, according to Wikipedia, Ryan Stevens of GameTrailers consider it the best entry of the entire series; Kaiser called it "the clear best of the bunch"[^ref-1][^ref-7]. Not every critic takes its horror seriously: The Digital Antiquarian calls it "strictly B-movie horror — or, perhaps better said, a parody of B-movie horror"[^ref-27]. Michael Baker for RPGamer considers it "worth the money even twenty years on," scoring it 4 out of 5 stars[^ref-1][^ref-8]. Adam Rosenberg of G4TV wrote that Shadows of Darkness "was probably the most elaborate and well-designed" entry in the series, though Rosenberg added that "nothing tops Trial By Fire"[^ref-39]. PC Gamer's Richard Cobbett considers the game "absolutely wonderful"[^ref-1][^ref-9].
 
-In 2011, Adventure Gamers named Shadows of Darkness the 23rd-best adventure game ever released, calling it "arguably the best chapter in the Quest for Glory series"[^ref-1][^ref-38]. IMDb users rate it 8.6/10 (233 votes)[^ref-4]. MobyGames critics average 76% (16 reviews)[^ref-19]. The CRPG Addict gave it a final rating of 47, ranking it in the top 8% of the games he had rated at the time[^ref-20]. HowLongToBeat reports the main story takes approximately 13½ hours to complete, with completionist runs taking about 22½ hours[^ref-10]. On Speedrun.com the fastest run in the standard Any% category is about 15 minutes, and Any% No Major Skips about 22 minutes[^ref-21].
+In 2011, Adventure Gamers named Shadows of Darkness the 23rd-best adventure game ever released, calling it "arguably the best chapter in the Quest for Glory series"[^ref-1][^ref-38]. IMDb users rate it 8.6/10[^ref-4]. MobyGames critics average 76% (16 reviews)[^ref-19]. The CRPG Addict gave it a final rating of 47, ranking it in the top 8% of the games rated on the blog at the time[^ref-20]. HowLongToBeat reports the main story takes approximately 13½ hours to complete, with completionist runs taking about 22½ hours[^ref-10]. On Speedrun.com the fastest run in the standard Any% category is about 15 minutes, and Any% No Major Skips about 22 minutes[^ref-21].
 
 - **Adventure Gamers:** #23 best adventure game of all time[^ref-1][^ref-38]
 - **White Wolf Magazine:** "Very Good" (May 1994)[^ref-1]
@@ -101,7 +101,7 @@ In 2011, Adventure Gamers named Shadows of Darkness the 23rd-best adventure game
 - **MobyGames:** 76% Critics (16 reviews)[^ref-19]
 - **CRPG Addict:** 47[^ref-20]
 - **GOG:** 4.9/5 (Quest for Glory 1-5 collection)[^ref-11]
-- **Steam:** Very Positive (95% of 400 Steam-purchaser reviews, collection)[^ref-12]
+- **Steam:** Very Positive (95% of 400 user reviews, collection)[^ref-12]
 - **HowLongToBeat:** 13½ hours main story, 22½ hours completionist[^ref-10]
 
 ## Development
@@ -257,7 +257,7 @@ This game has been included in the following collections:
 
 [^ref-1]: [Wikipedia – Quest for Glory: Shadows of Darkness](https://en.wikipedia.org/wiki/Quest_for_Glory%3A_Shadows_of_Darkness) – history, plot, gameplay, development, reception
 [^ref-3]: [Sierra Fandom Wiki – Quest for Glory IV](https://sierra.fandom.com/wiki/Quest_for_Glory%3A_Shadows_of_Darkness) – detailed game information
-[^ref-4]: [IMDb – Quest for Glory IV: Shadows of Darkness](https://www.imdb.com/title/tt0210246/) – voice cast credits, user rating (8.6/10 from 233 votes)
+[^ref-4]: [IMDb – Quest for Glory IV: Shadows of Darkness](https://www.imdb.com/title/tt0210246/) – voice cast credits, user rating (8.6/10)
 [^ref-5]: [PCGamingWiki – Quest for Glory: Shadows of Darkness](https://www.pcgamingwiki.com/wiki/Quest_for_Glory%3A_Shadows_of_Darkness) – technical specs
 [^ref-6]: [Wikipedia – Quest for Glory (Compilations)](https://en.wikipedia.org/wiki/Quest_for_Glory) – "Quest for Glory Anthology (1996) … Quest for Glory Collection Series (1997), a re-release of Anthology"
 [^ref-7]: [Engadget – The glory of Quest For Glory](https://www.engadget.com/2012/05/17/the-glory-of-quest-for-glory/) – retrospective review, Rowan Kaiser
