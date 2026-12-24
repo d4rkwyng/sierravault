@@ -12,7 +12,7 @@ series: PGA Championship Golf
 engine: Unknown
 protagonist: Golfer (player-created)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-24'
 description: >-
   PGA Championship Golf 2000 is a golf simulation developed by Headgate Studios
   for Sierra Sports, featuring the TrueSwing 3 mouse-based swing system and
@@ -26,11 +26,11 @@ tags:
 ---
 # PGA Championship Golf 2000
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
-PGA Championship Golf 2000 is a Windows golf simulation from Sierra Sports, the latest in a line of Sierra golf games that began with the Front Page Sports label[^ref-1]. Developed by Headgate Studios and released in North America on June 6, 2000[^ref-3][^ref-4], it was called by the Hartford Courant "by far the most developed and satisfying of what has become a long line of golf games from Sierra"[^ref-1]. The game holds an 88% aggregate score on GameRankings (87.77%)[^ref-3][^ref-28], and MobyGames credits it with GameSpy's 2000 Sports Game of the Year award[^ref-27].
+PGA Championship Golf 2000 is a Windows golf simulation from Sierra Sports, the latest in a line of Sierra golf games that began with the Front Page Sports label[^ref-1]. Developed by Headgate Studios and released in North America on June 6, 2000[^ref-3][^ref-36], it was called by the Hartford Courant "by far the most developed and satisfying of what has become a long line of golf games from Sierra"[^ref-1]. The game holds an 88% aggregate score on GameRankings (87.77%)[^ref-3][^ref-28], and MobyGames credits it with GameSpy's 2000 Sports Game of the Year award[^ref-27], which GameSpy's own year-end feature confirms[^ref-40].
 
 Its headline feature was TrueSwing 3, a mouse-based swing system in which pulling the mouse back and pushing it forward swings the club in real time; a conventional three-click swing remained available as an option[^ref-8][^ref-5]. Eurogamer wrote, "Quite frankly this is the best golfing simulation on the market," and awarded it 9/10[^ref-6], while GameSpot's Stephen Poole called it "currently the unrivaled king of golf sims" with a score of 8.9/10[^ref-4].
 
@@ -73,7 +73,7 @@ PGA Championship Golf 2000 was well received by critics on release.
 |-------------|-------|-------|
 | CNET Gamecenter | 8/10 | Highlighted innovative TrueSwing technology[^ref-8] |
 | Computer Games Strategy Plus (CDMag) | 4.5/5 | William Abner, June 14, 2000: "Virtual golfers rejoice!"; called it "arguably the best computer golf game on the market today"[^ref-31] |
-| Computer Gaming World | 5/5 | Jeff Lackey: "Simply the best golfing experience available on the PC"[^ref-30][^ref-3] |
+| Computer Gaming World | 5/5 | Jeff Lackey: "Simply the best golfing experience available on the PC"[^ref-30] |
 | Eurogamer | 9/10 | "Quite frankly this is the best golfing simulation on the market"[^ref-6] |
 | Game Over | 88% | "Arguably one of the best golf simulations ever to be released for the PC"[^ref-2] |
 | GameRankings | 88% | Aggregate score (87.77%)[^ref-3][^ref-28] |
@@ -81,7 +81,7 @@ PGA Championship Golf 2000 was well received by critics on release.
 | GameVortex | 95% | Impressed by extensive customization options[^ref-5] |
 | IGN | 7.7/10 | Mark Birnbaum: "A worthy successor to PGA '99, and a must have for golfers"[^ref-29] |
 | PC Format | 88% | Dave Perrett praised the choice of swing systems and the range of playing options[^ref-32][^ref-3] |
-| SportPlanet | 90/100 | Adam Swiderski, July 6, 2000: "one of the best sports simulations on the market, bar none"[^ref-33][^ref-3] |
+| SportPlanet (listed by Wikipedia under GameSpy) | 90/100 | Adam Swiderski, July 6, 2000: "one of the best sports simulations on the market, bar none"[^ref-33][^ref-3] |
 
 Stephen Poole's GameSpot review singled out the new season mode as one of the biggest improvements over the 1999 edition, while criticising the lack of a mid-round save in season play[^ref-4]. Game Over's Cody Nicholson declared it "arguably one of the best golf simulations ever to be released for the PC," noting it was one of the few Sierra Sports franchises kept alive after the NFL Football Pro 99 failure[^ref-2]. The Hartford Courant provided a comprehensive analysis praising the depth of play styles and course variety[^ref-1]. Computer Games Strategy Plus scored the interface 3.5 and stability 3.5 out of 5, and its reviewer reported a Match-event crash and unrealistically short CPU driving distances that Headgate promised to address in a patch[^ref-31].
 
@@ -95,7 +95,7 @@ MobyGames lists a MobyScore of 8.0 for the game[^ref-7]. A GOG community user re
 
 ### Origins
 
-PGA Championship Golf 2000 was developed by Headgate Studios and published by Sierra Sports, continuing a golf franchise that had evolved from Sierra's Front Page Sports line[^ref-1]. MobyGames credits Vance Cook as director and Mike Jacob as senior producer[^ref-26]. Brian Silvernail, one of the credited Course Architect design consultants, designed the Canaveral Dunes course[^ref-26][^ref-3]. The Gallery Models credits include [[Rabih AbouJaoudé]], who also worked on Sierra's Hoyle games[^ref-39]. Development focused on refining the TrueSwing interface introduced in the 1999 edition, with improved physics[^ref-8]. The game carried a $29.99 price at launch[^ref-4].
+PGA Championship Golf 2000 was developed by Headgate Studios and published by Sierra Sports, continuing a golf franchise that had evolved from Sierra's Front Page Sports line[^ref-1]. MobyGames credits Vance Cook as director and Mike Jacob as senior producer[^ref-26]. Brian Silvernail, one of the credited Course Architect design consultants, designed the Canaveral Dunes course[^ref-26][^ref-3]. The Gallery Models credits include [[Rabih AbouJaoudé]], who also worked on Sierra's Hoyle games[^ref-39]. Development focused on refining the TrueSwing interface carried over from the 1999 edition, with improved physics[^ref-8]. The game carried a $29.99 price at launch[^ref-4].
 
 In a June 28, 2000 SportPlanet interview, Sierra's senior producer Mike Jacob described his role as moving the project "from the (in this case) deal phase (contract with Headgate) to market smoothly," and said he assisted Headgate with interface flow and functionality as needed. He added that production delays on the 1999 edition had hurt its marketing[^ref-34].
 
@@ -109,7 +109,7 @@ TrueSwing 3 ran in real time, so the golfer's backswing followed the player's mo
 |---------|------|----------|-------|
 | 1.0 | June 6, 2000 | Windows | North American retail release[^ref-3][^ref-36] |
 | 1.0 UK | August 25, 2000 | Windows | United Kingdom release[^ref-3] |
-| Patch | August 22, 2000 | Windows | 18 bug fixes and around nine improvements[^ref-19] |
+| Patch | Reported August 22, 2000 | Windows | 18 bug fixes and around nine improvements[^ref-19] |
 | Patch 3.2.7.1 | Undated | Windows | Includes seven new courses[^ref-12] |
 | Patch 3.3.4.5 | Undated | Windows | Updates the base game and Titanium Edition to the latest version[^ref-12] |
 
@@ -176,13 +176,14 @@ PGA Championship Golf 2000 is not currently available on modern digital storefro
 [^ref-27]: [MobyGames – PGA Championship Golf 2000 Trivia](https://www.mobygames.com/game/2991/pga-championship-golf-2000/trivia/) – Awards: GameSpy 2000 – Sports Game of the Year
 [^ref-28]: [GameRankings – PGA Championship Golf 2000 (Wayback, 2019)](https://web.archive.org/web/20191209014447/https://www.gamerankings.com/pc/256377-pga-championship-golf-2000/index.html) – 87.77% aggregate
 [^ref-29]: [IGN – PGA Championship Golf 2000 Review](https://www.ign.com/articles/2000/06/27/pga-championship-golf-2000) – 7.7 by Mark Birnbaum; "A worthy successor to PGA '99, and a must have for golfers"
-[^ref-30]: [Computer Gaming World – It Don't Mean a Thing if It Ain't Got That Swing (Wayback, 2001)](https://web.archive.org/web/20010118225300/http://www.zdnet.com/cgw/stories/main/0,11529,2607697,00.html) – Jeff Lackey review, posted August 8, 2000; "Simply the best golfing experience available on the PC"; the 5/5 score is as listed in the Wikipedia review table (ref-3)
+[^ref-30]: [Computer Gaming World – It Don't Mean a Thing if It Ain't Got That Swing (Wayback, 2001)](https://web.archive.org/web/20010118225300/http://www.zdnet.com/cgw/stories/main/0,11529,2607697,00.html) – Jeff Lackey review, posted August 8, 2000; "Simply the best golfing experience available on the PC"; page heading: "CGW Editor's Choice 5 Stars: PGA Championship Golf 2000"
 [^ref-31]: [Computer Games Strategy Plus – PGA Championship Golf 2000 Review (Wayback, 2003)](https://web.archive.org/web/20030810221949/http://www.cdmag.com/articles/028/091/pga2000_review.html) – William Abner, posted June 14, 2000; overall rating 4.5 of 5
 [^ref-32]: [PC Format – Review: PGA Championship Golf 2000 (Wayback, 2000)](https://web.archive.org/web/20001203062900/http://www.pcformat.co.uk/gameplay/detail.asp?id=21529) – Dave Perrett review; page 2 at [Wayback, 2002](https://web.archive.org/web/20020104232008/http://www.pcformat.co.uk/gameplay/detail.asp?id=21529&PageNo=2); the 88% score is as listed in the Wikipedia review table (ref-3)
-[^ref-33]: [SportPlanet – PGA Championship Golf 2000 (Wayback, 2001)](https://web.archive.org/web/20010628033817/http://www.sportplanet.com/features/reviews/pgac2000/) – Adam Swiderski, July 6, 2000; the 90/100 score is as listed in the Wikipedia review table (ref-3)
+[^ref-33]: [SportPlanet – PGA Championship Golf 2000 (Wayback, 2001)](https://web.archive.org/web/20010628033817/http://www.sportplanet.com/features/reviews/pgac2000/) – Adam Swiderski, July 6, 2000; the 90/100 score is not in the review text; Wikipedia's review table (ref-3) lists it under GameSpy
 [^ref-34]: [SportPlanet – Interview: PGA Championship Golf 2000 (Wayback, 2001)](https://web.archive.org/web/20010501103026/http://www.sportplanet.com/features/interviews/pgac2000/) – Christopher E. Johnson interviews Senior Producer Mike Jacob, June 28, 2000
 [^ref-35]: [IGN – PGA Championship Golf 2000 (game page)](https://www.ign.com/games/pga-championship-golf-2000) – Initial Release: May 19, 2000
 [^ref-36]: [CDMag – PGA Championship Golf 2000 Ships (Wayback, 2003)](https://web.archive.org/web/20030709140515/http://www.cdmag.com/articles/028/071/pgacg2k.html) – James Fudge, posted June 6, 2000; "Sierra Sports today released PGA Championship Golf 2000 for the PC to North American retail outlets"
 [^ref-37]: [CDMag – PGA Championship Golf 2000 Goes Gold (Wayback, 2003)](https://web.archive.org/web/20030525162403/http://www.cdmag.com/articles/027/154/pga_gold.html) – James Fudge, posted May 9, 2000; game has gone gold, scheduled to hit retail by the end of May
 [^ref-38]: [CDMag – Sierra releases PGA Championship Golf Titanium Edition (Wayback, 2003)](https://web.archive.org/web/20030530105943/http://www.cdmag.com/articles/031/044/pga2000.html) – Posted December 16, 2000; Sierra Sports "yesterday released" the Titanium Edition
 [^ref-39]: [MobyGames – Rabih AbouJaoudé Credits](https://www.mobygames.com/person/109293/rabih-aboujaoude/credits/) – Credits include Hoyle Classic Games, Hoyle Bridge and PGA Championship Golf 2000
+[^ref-40]: [GameSpy – 2000 Game of the Year: Sports (Wayback, 2001)](https://web.archive.org/web/20010331184613/http://www.gamespy.com/articles/december00/goty2000/indexsports.shtm) – "Sports Game of the Year: PGA Championship 2000, Sierra and Headgate Studios"
