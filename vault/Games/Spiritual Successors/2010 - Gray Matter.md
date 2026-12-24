@@ -10,7 +10,7 @@ series: Gray Matter
 engine: null
 protagonist: Samantha Everett
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 description: Gray Matter is a supernatural point-and-click adventure game created
   by designer Jane Jensen, her first adventure game in over a decade after Gabriel
   Knight 3.
@@ -18,13 +18,13 @@ tags: [2010s, adventure, jane-jensen, sierra]
 ---
 # Gray Matter
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
 Gray Matter is a supernatural point-and-click adventure game created by designer Jane Jensen, her first adventure game in over a decade after Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (1999)[^ref-1]. The game follows American street magician Samantha Everett, who takes refuge at the English manor of neurobiologist Dr. David Styles after her motorbike breaks down in a storm[^ref-2]. Gray Matter "tackles questions concerning the nature of reality and the power of the human mind in constructing the world we take for granted"[^ref-3].
 
-The game's road to release was long. Adventure Gamers described Jensen's effort to get it made as "an odyssey that has taken seven years, two major publishers, two different developers, and numerous release delays"[^ref-1]. First announced at E3 2003 as "Project Jane-J" through The Adventure Company, it was officially "put on hold" in May 2004, revived by dtp entertainment's ANACONDA label in 2006, with Jensen slated to unveil it at the Games Convention in Leipzig that August, and moved from Hungarian developer Tonuzaba to French studio Wizarbox in 2008[^ref-21][^ref-47][^ref-4][^ref-36]. Release was staggered by country: Germany, Austria and Switzerland on 12 November 2010, France on 2 December 2010, Italy on 27 January 2011, the United States on 22 February 2011 and the United Kingdom on 25 February 2011[^ref-49][^ref-41][^ref-6]. (Gamersyde's October 2010 announcement had also named Italy for 2 December, while MobyGames lists 27 January 2011 for the Italian release.) Adventure Gamers praised Jensen's trademark storytelling but said that "an overall lack of polish keeps it from meeting the massive expectations of an instant classic"[^ref-1].
+The game's road to release was long. Adventure Gamers described Jensen's effort to get it made as "an odyssey that has taken seven years, two major publishers, two different developers, and numerous release delays"[^ref-1]. First announced at E3 2003 as "Project Jane-J" through The Adventure Company, it was officially "put on hold" in May 2004, revived by dtp entertainment's ANACONDA label in 2006, with Jensen slated to unveil it at the Games Convention in Leipzig that August, and moved from Hungarian developer Tonuzaba to French studio Wizarbox in 2008[^ref-21][^ref-47][^ref-4][^ref-36]. Release was staggered by country: Germany, Austria and Switzerland on 12 November 2010, France on 2 December 2010, Italy on 27 January 2011, the United States on 22 February 2011 and the United Kingdom on 25 February 2011[^ref-49][^ref-41][^ref-6]. MobyGames lists those 2011 dates for Windows; on Xbox 360 the game came out in Germany, Austria and Switzerland on 12 November 2010 and in Italy on 27 January 2011, with a UK download release on 24 January 2012.[^ref-41] (Gamersyde's October 2010 announcement had also named Italy for 2 December, while MobyGames lists 27 January 2011 for the Italian release.) Adventure Gamers praised Jensen's trademark storytelling but said that "an overall lack of polish keeps it from meeting the massive expectations of an instant classic"[^ref-1].
 
 Adventure Classic Gaming called it "a game that can easily measure up against the best of what the genre can offer"[^ref-44], while The A.V. Club praised it as "the best traditional adventure game in a decade"[^ref-6][^ref-48]. Metacritic aggregated the PC version to a score of 72/100 based on 27 critic reviews[^ref-7].
 
@@ -131,7 +131,7 @@ Gray Matter combines static, prerendered Oxford environments with 3D character m
 
 ### Platform Availability
 
-Gray Matter was released for Windows and Xbox 360[^ref-6]. Viva Media handled North American distribution[^ref-3], and Noviy Disk is also listed as a publisher[^ref-41]. A Steam release followed on April 1, 2014, and it is still sold there at $9.99 USD[^ref-10]. It was also sold on GOG.com, but the GOG store address for the game redirects to the general catalogue, and the game is no longer listed[^ref-42][^ref-52].
+Gray Matter was released for Windows and Xbox 360[^ref-6]. Viva Media handled North American distribution[^ref-3], and Noviy Disk is also listed as a publisher[^ref-41]. A Steam release followed on April 1, 2014, and it is still sold there at $9.99 USD; Steam shows 90% of 539 user reviews positive (December 2026)[^ref-10]. It was also sold on GOG.com, but the GOG store address for the game redirects to the general catalogue, and the game is no longer listed[^ref-42][^ref-52].
 
 ### Sequel
 
