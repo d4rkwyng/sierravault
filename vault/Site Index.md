@@ -721,7 +721,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Space Quest
 
-- **1986** — [[1986 - Space Quest - The Sarien Encounter|Space Quest: The Sarien Encounter]] — Last Updated: 2026-12-09
+- **1986** — [[1986 - Space Quest - The Sarien Encounter|Space Quest: The Sarien Encounter]] — Last Updated: 2026-12-24
 - **1987** — [[1987 - Space Quest II - Vohaul's Revenge|Space Quest II: Vohaul's Revenge]] — Last Updated: 2026-12-09
 - **1989** — [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III: The Pirates of Pestulon]] — Last Updated: 2026-12-09
 - **1991** — [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I: Roger Wilco in the Sarien Encounter]] — Last Updated: 2026-12-09

@@ -10,7 +10,7 @@ series: Space Quest
 engine: AGI
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-24'
 description: 'Space Quest: Chapter I – The Sarien Encounter is a graphic adventure
   game developed and published by Sierra On-Line, released in October 1986 for MS-DOS,
   in which janitor Roger Wilco must stop the Sariens from using the stolen Star Generator.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, agi, sierra, space-quest, two-guys]
 ---
 # Space Quest: The Sarien Encounter
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 Space Quest: Chapter I – The Sarien Encounter is a graphic adventure game developed and published by [[Sierra On-Line]], released in October 1986 for MS-DOS with subsequent ports to Apple II, Apple IIgs, Amiga, Atari ST, and Macintosh[^ref-5][^ref-14].
@@ -27,7 +27,7 @@ Designed by [[Mark Crowe]] and [[Scott Murphy]]—who became known as "The Two G
 
 Space Quest was a big hit, selling in excess of 100,000 copies and earning the SPA Gold Medal from the Software Publishers Association in fall 1988[^ref-4][^ref-5].
 
-The game's combination of science fiction setting, sardonic humor, and frequent humorous death scenes established a distinct identity that set it apart from Sierra's fantasy-themed adventures[^ref-6].
+The game's combination of science fiction setting, sardonic humor, and frequent humorous death scenes established a distinct identity that set it apart from Sierra's fantasy-themed adventures[^ref-6][^ref-19].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-14]
@@ -88,7 +88,7 @@ Adventure Gamers called the game "undeniably flawed, yet undeniably fun" and "pe
 ## Development
 
 ### Origins
-Mark Crowe and Scott Murphy teamed up while working on The Black Cauldron project at Sierra[^ref-3][^ref-11]. During that project, they found they were both "really into science fiction and space" and decided to develop a space adventure[^ref-11][^ref-31]. Crowe had joined Sierra's Art Department around 1983, designing packaging and documentation, before moving into computer graphics; Murphy had come up through Sierra's returns and customer-support desks and, wanting to be more creative, talked Ken Williams into letting him learn programming on The Black Cauldron[^ref-3][^ref-11][^ref-31].
+Mark Crowe and Scott Murphy teamed up while working on The Black Cauldron project at Sierra[^ref-3][^ref-11]. During that project, they found they were both "really into science fiction and space" and decided to develop a space adventure[^ref-11][^ref-31]. Crowe had joined Sierra's Art Department around 1983, designing packaging and documentation, before moving into computer graphics; Murphy had come up through Sierra's returns and customer-support desks and, wanting to be more creative, talked Ken Williams into letting Murphy learn programming on The Black Cauldron[^ref-3][^ref-11][^ref-31].
 
 Other adventure games at Sierra featured noble heroes, but Crowe and Murphy wanted something different: "What if this guy was just your average Joe, forced into the hero role? He gets lucky sometimes, and does the right thing, but he's nobody special"[^ref-11]. The premise may have been inspired by Infocom's Planetfall, whose player-character is also a lowly crew member performing menial labor aboard a spaceship[^ref-6]. The Digital Antiquarian notes, however, that "Crowe and Murphy have always maintained that they weren't even aware of Steve Meretzky's game at the time that they wrote Space Quest"[^ref-35].
 
@@ -146,19 +146,19 @@ Data mining has revealed several cut elements from the game[^ref-18]:
 - The Apple IIgs version "replaced the purple sky of Kerona with a dull looking orange"[^ref-30]
 - Mark Crowe, the game's graphic artist, is credited with composing the original theme song[^ref-23][^ref-30]; the Sierra Fandom wiki's credits instead list Al Lowe for music[^ref-5]
 - One early box printing ("that second box," per Scott Murphy) had the film put in backwards, mirroring the Sierra half-dome in the background. Murphy: "There are only a few thousand of them out there. Collectors items, maybe?"[^ref-23][^ref-30]
-- Mark Crowe said the "Two Guys" name was borrowed from "Two Guys from Italy," which he called an east coast pizza chain (Murphy remembered it as a local Italian restaurant chain)[^ref-30][^ref-22]
+- Mark Crowe said the "Two Guys" name was borrowed from "Two Guys from Italy," an east coast pizza chain by Crowe's account (Murphy remembered it as a local Italian restaurant chain)[^ref-30][^ref-22]
 - The store where Roger buys a droid is called Droids B Us, a parody of Toys 'R' Us. In versions 1.0X and 1.1a it was called Droids R Us; The Cutting Room Floor says it was changed in version 2.2 "to avoid possible litigation from Toys "R" Us," while the Sierra Fandom wiki says Toys 'R' Us sued[^ref-5][^ref-18]
 - Pressing the "Don't press" button in the escape pod puts Roger inside another Sierra adventure game, King's Quest; the game cannot be continued from there and must be restarted or restored[^ref-5][^ref-23]
 - In version 1.0x, typing "ken" on the Arcada made Ken Williams walk on screen and complain the game was behind schedule. It was removed from later versions[^ref-5][^ref-18][^ref-23]
-- Typing "scott" in version 2.2 displays a personal message from Scott Murphy asking players to drop him a line at Sierra. Earlier versions show "Don't snivel!" instead[^ref-5][^ref-18][^ref-23]
+- Typing "scott" in version 2.2 displays a personal message in Scott Murphy's name inviting players to "Drop me a line at Sierra". In earlier versions the word is in the parser's vocabulary but unused, and the message slot holds "Don't snivel!"; SpaceQuest.net notes the command does not work in version 1.0X[^ref-5][^ref-18][^ref-23][^ref-26]
 - Behind Droids B Us in Ulence Flats, typing "take leak" gives one of three joke messages, and a few buckazoids are stashed there (5 per SpaceQuest.net, which says they are missing in version 1.0X; one per the Space Quest FAQ)[^ref-26][^ref-23]
 - Traveling to a specific desert location (E,E,N,N,E,E from the escape pod) and waiting causes a meteor to crash directly on Roger[^ref-26]
 - Talk to one of the Sarien guards on the Deltaur and he will eventually ask if you've played King's Quest II. Talking to the guard earns 1 point and answering "yes" earns 5 more. Murphy, in the Space Quest FAQ: "Kissing the Sarien was all Ken Williams' doing, as was the KQ2 reference(s)."[^ref-7][^ref-23]
 - Typing "holy shit" while playing the slot machine in version 2.2 makes beating it trivially easy[^ref-30][^ref-32]. It brings up a menu that configures the next pull; its text exists in earlier versions, suggesting a debugging tool added back in due to player complaints[^ref-18]
 - Kicking a dead crew member on the Arcada costs you one point—though "who would do such a thing?"[^ref-30]
 - The code to disable the Star Generator (6858) matches the last four digits of Sierra's phone number from 1988: (209) 683-6858[^ref-30]
-- The ZZ Top aliens in the bar play "Sharp Dressed Man" from their 1983 album *Eliminator*, while the Blues Brothers play "Can't Turn You Loose"[^ref-30]
-- A point-scoring bug allows players to reach 254 points on a 202-point scale: keep shooting Sariens (each costs points) until you have no points left, then shoot one more[^ref-30]
+- The ZZ Top band in the bar plays "Sharp Dressed Man" from their 1983 album *Eliminator*, while the Blues Brothers play "Can't Turn You Loose"[^ref-30]
+- A point-scoring bug allows players to reach 254 points on a 202-point scale: the first Sarien shot earns a couple of points and later ones cost points; keep shooting until you have no points left, then shoot one more[^ref-30]
 - In version 1.0X, you can get 207 out of 202 points by typing "get kit" twice after the escape pod crash lands[^ref-30]
 - Murphy recalled fan mail from a computer club in Russia, where the games weren't sold and must have been smuggled in[^ref-11]
 
@@ -249,7 +249,7 @@ This game has been included in the following collections:
 [^ref-6]: [Hardcore Gaming 101 – Space Quest](https://www.hardcoregaming101.net/space-quest-i/) ([archived November 25, 2024](http://web.archive.org/web/20241125153450/http://www.hardcoregaming101.net/space-quest-i/)) – retrospective analysis
 [^ref-7]: [WiW – Space Quest Point List](https://wiw.org/~jess/sq1pts.html) – complete point list
 [^ref-8]: [GOG – Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – purchase, user reviews
-[^ref-9]: [Steam – Space Quest Collection](https://store.steampowered.com/app/10110) – purchase, user reviews; "Very Positive", 85% of 336 user reviews positive
+[^ref-9]: [Steam – Space Quest Collection](https://store.steampowered.com/app/10110) – purchase, user reviews; "Very Positive", 85% of user reviews positive
 [^ref-10]: [HowLongToBeat – Space Quest I](https://howlongtobeat.com/game/8863) – completion times (entry titled "Space Quest I: Roger Wilco in The Sarien Encounter", the VGA remake)
 [^ref-11]: [WiW – Two Guys from Andromeda Interview](https://wiw.org/~jess/2guysint.html) – development history, design philosophy
 [^ref-14]: [MobyGames – Space Quest I](https://www.mobygames.com/game/114/space-quest-chapter-i-the-sarien-encounter/) – Oct 1986; 69% critics; DOS Oct 1986, Amiga/Atari ST Dec 1986, Mac/Apple II/IIgs 1987; Sierra On-Line developer/publisher
