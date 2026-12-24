@@ -6,12 +6,12 @@ defunct: 2001
 headquarters: "Eugene, Oregon, USA"
 notable_games: ["Red Baron", "The Incredible Machine", "Tribes"]
 parent_company: "Sierra On-Line"
-last_updated: '2026-12-23'
+last_updated: '2026-12-24'
 aliases: ["games/dynamix/1989-mechwarrior"]
 ---
 # Dynamix
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -23,7 +23,7 @@ Sierra On-Line bought the company in 1990.[^ref-11][^ref-14] MobyGames' Dynamix 
 
 ### Founding and Early Years
 
-Tunnell and Slye, both University of Oregon graduates, first called the company Software Entertainment Company and renamed it Dynamix in 1984, according to MobyGames.[^ref-11] Sierra News (Summer 1990) gives a different account: the company "was founded as Dynamix Software Development in 1984" and became Dynamix, Inc. in September 1986.[^ref-26] Kevin Ryan and Richard Hicks, also UO graduates, then joined them as co-owner partners.[^ref-11][^ref-14] Slye was working on Stellar 7 when Slye and Tunnell met, and Stellar 7 (1983) was released before the company was founded.[^ref-9][^ref-1][^ref-18] Sword of Kadash followed in 1985 for the Apple II and Commodore 64.[^ref-1]
+Tunnell and Slye, described by MobyGames as University of Oregon graduates, first called the company Software Entertainment Company and renamed it Dynamix in 1984, according to MobyGames.[^ref-11] Slye later told Polygon that he got his Bachelor's degree after leaving Dynamix.[^ref-39] Sierra News (Summer 1990) gives a different account: the company "was founded as Dynamix Software Development in 1984" and became Dynamix, Inc. in September 1986.[^ref-26] Kevin Ryan and Richard Hicks, also UO graduates, then joined them as co-owner partners.[^ref-11][^ref-14] Slye was working on Stellar 7 when Slye and Tunnell met, and Stellar 7 (1983) was released before the company was founded.[^ref-9][^ref-1][^ref-18] Sword of Kadash followed in 1985 for the Apple II and Commodore 64.[^ref-1]
 
 MobyGames says Dynamix's first contract was with Electronic Arts, which led to Arcticfox (1986), and that the game "was a hit and took home the SPA's Gold Award".[^ref-11] Sierra's own 1990 profile of the company dates the Electronic Arts deal to 1985, after Sword of Kadash, and says Arcticfox sold "over 100,000 copies".[^ref-26] Before joining Sierra, Dynamix made titles published by Penguin Software, Activision, Electronic Arts and others;[^ref-18] its 1989 releases included Project Firestart, Deathtrack and David Wolf: Secret Agent.[^ref-1] MobyGames credits Dynamix as developer of F-14 Tomcat (published by Activision; Commodore 64, February 1989) and, on DOS in 1989, Ghostbusters II.[^ref-30][^ref-31]
 
@@ -133,3 +133,4 @@ A selection of notable Dynamix-developed titles that have SierraVault pages, not
 [^ref-36]: [Game Developer – Garage Games (Quang Hong, July 21, 2000)](https://www.gamedeveloper.com/game-platforms/garage-games) — "Tribes 2 veteran Rick Overman is starting a new company. Along with fellow Dynamix alumni Jeff Tunnell and Tim Gift…"; "Garage Games CEO Jeff Tunnell"
 [^ref-37]: [MobyGames – Mark Crowe (archived November 4, 2025)](https://web.archive.org/web/20251104220326/https://www.mobygames.com/person/2192/mark-crowe/) – "At Dynamix, Crowe designed Space Quest V on his own and later worked on the Earthsiege games. He stopped working for Dynamix in 1999."
 [^ref-38]: [Shacknews – Dynamix Closing Official](https://www.shacknews.com/article/15418/dynamix-closing-official) – Steve Gibson, August 13, 2001 9:27 PM: "Sierra On-Line announced today the closing of its Dynamix studio in Eugene, Oregon. 97 employees will receive competitive severance packages"
+[^ref-39]: [Polygon – Two decades after he vanished, Red Baron's creator is back](https://www.polygon.com/2013/10/25/5027564/two-decades-after-he-vanished-red-barons-creator-is-back) – Slye: "I left the company, got my Bachelor's degree, moved to SF, and got my pilot's license"

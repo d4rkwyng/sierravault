@@ -5,11 +5,11 @@ birth_year: 1962
 death_year: null
 notable_games: ["Red Baron", "Stellar 7", "Arcticfox", "Aces of the Pacific"]
 companies: ["Dynamix", "Mad Otter Games"]
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 ---
 # Damon Slye
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -37,7 +37,7 @@ Before Red Baron, Slye planned a single air-combat game called "The Great Warpla
 
 Slye left after Aces Over Europe: "That was in 1993 or 1994. I was burned out with the 80-hour weeks, and hadn't done a lot of the things that people normally do in their 20s and 30s."[^ref-12] Wikipedia, citing Computer Gaming World's May 1994 issue, reports that he wanted a "sabbatical" to study math and physics as well as "playing chess, and skiing, and playing basketball, and doing a lot of reading."[^ref-1] He told Polygon: "I left the company, got my Bachelor's degree, moved to SF, and got my pilot's license."[^ref-20] Sierra's 15th-anniversary advertising section in Computer Gaming World #148 (November 1996) described him as "a quiet University of Oregon graduate."[^ref-19]
 
-The return came "just before 2007," when Tunnell crossed the street in front of Slye's car in downtown Eugene and asked, "Hey Damon, want to make games again?"[^ref-20] Slye founded Mad Otter Games in 2007; in 2008 its site carried his note, "After a twelve year hiatus from game development, I've returned."[^ref-20][^ref-21] MobyGames likewise dates his return to 2007, "after a 12-year hiatus."[^ref-2]
+The return came "just before 2007," when Tunnell crossed the street in front of Slye's car in downtown Eugene and asked, "Hey Damon, want to make games again?"[^ref-20] Slye founded Mad Otter Games in 2007, which MobyGames says he formed "with a number of people who worked at Dynamix";[^ref-2] in 2008 its site carried his note, "After a twelve year hiatus from game development, I've returned."[^ref-20][^ref-21] MobyGames likewise dates his return to 2007, "after a 12-year hiatus."[^ref-2]
 
 By 2010 his priorities had changed: "My goals are different now. They are, in this order: #1 Have a great place to work #2 Stay in business (otherwise #1 goes away) #3 Build great games #4 Make a lot of money in games."[^ref-12]
 
@@ -89,7 +89,7 @@ Roles follow MobyGames' credit list for Slye[^ref-2] unless another source is gi
 | 1989 | Abrams Battle Tank | Director[^ref-2] |
 | 1989 | MechWarrior | Design[^ref-2] |
 | 1989 | Deathtrack | Actor ("Starring")[^ref-2] |
-| 1989 | [[1989 - David Wolf - Secret Agent\|David Wolf: Secret Agent]] | Design (with Kevin Ryan); Producer; Flight Model[^ref-2][^ref-38] |
+| 1989 | [[1989 - David Wolf - Secret Agent\|David Wolf: Secret Agent]] | Design (with Kevin Ryan); Producer; Flight Model; also cast (as Horowitz)[^ref-2][^ref-38] |
 | 1989 | [[1989 - A-10 Tank Killer\|A-10 Tank Killer]] | Director; Designer (with Jerry Luttrell); Mission Design (with David Selle)[^ref-2][^ref-39] |
 | 1990 | [[1990 - Stellar 7\|Stellar 7]] | Producer and Designer, of the remake of his 1983 original[^ref-2][^ref-37] |
 | 1990 | [[1990 - Red Baron\|Red Baron]] | Director, Designer, Flight Model Programmer[^ref-22] |
@@ -146,7 +146,7 @@ Roles follow MobyGames' credit list for Slye[^ref-2] unless another source is gi
 [^ref-35]: [Computer Gaming World #88 (November 1991), Game of the Year Awards — Internet Archive scan](https://archive.org/details/Computer_Gaming_World_Issue_88) — "the winner of 1991's Simulation of the Year is: Red Baron from Sierra/Dynamix (Damon Slye, designer)"
 [^ref-36]: [InterAction Magazine, Fall 1992 (Sierra On-Line) — Internet Archive scan](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) — WWII: 1946 advertisement: "Designed by Damon Slye"
 [^ref-37]: [MobyGames - Stellar 7 (1990)](https://www.mobygames.com/game/938/stellar-7/) — DOS credits: Producer, Damon Slye; Designer, Damon Slye
-[^ref-38]: [MobyGames - David Wolf: Secret Agent (DOS) credits](https://www.mobygames.com/game/1610/david-wolf-secret-agent/credits/dos/) — Design: Kevin Ryan, Damon Slye; Producer: Damon Slye; Flight Model: Damon Slye
+[^ref-38]: [MobyGames - David Wolf: Secret Agent (DOS) credits](https://www.mobygames.com/game/1610/david-wolf-secret-agent/credits/dos/) — Design: Kevin Ryan, Damon Slye; Producer: Damon Slye; Flight Model: Damon Slye; cast: "Damon Slye (as Horowitz)"
 [^ref-39]: [MobyGames - A-10 Tank Killer](https://www.mobygames.com/game/2467/a-10-tank-killer/) — DOS credits: Director, Damon Slye; Design, Jerry Luttrell and Damon Slye; Mission Design, David Selle and Damon Slye
 [^ref-40]: [MobyGames – Stellar 7 (1983)](https://www.mobygames.com/game/39286/stellar-7/) — publishers Software Entertainment Company and Penguin Software, Inc.
 [^ref-41]: [Steam – Red Baron Pack](https://store.steampowered.com/app/263940/Red_Baron_Pack/) — Developer: Mad Otter Games; Publisher: Mad Otter Games
