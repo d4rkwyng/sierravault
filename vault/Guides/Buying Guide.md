@@ -1,11 +1,11 @@
 ---
 title: "Where to Buy & Play"
 type: guide
-last_updated: "2026-12-09"
+last_updated: '2026-12-24'
 ---
 # Where to Buy & Play Sierra Classics
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 Legal ways to acquire Sierra games, from digital storefronts to physical collecting. Availability shifts over time; use this as a starting point. For compatibility help, see the [[Compatibility Guide]].
 
@@ -57,7 +57,7 @@ Activision's Sierra catalog on Steam overlaps heavily with GOG's. One notable di
 **Sierra games added so far:**
 - At launch (May 2025): Police Quest 1, Quest for Glory 1, Space Quest 2, Space Quest 6, Freddy Pharkas: Frontier Pharmacist, The Dagger of Amon Ra, The Adventures of Willy Beamish, Conquests of the Longbow, Torin's Passage, Caesar II[^ref-16]
 - July 2025: Gabriel Knight: Sins of the Fathers, Conquests of Camelot, Caesar[^ref-17]
-- September 2025: two Space Quest games[^ref-18]
+- September 2025: Space Quest: The Sarien Encounter and Space Quest III: The Pirates of Pestulon (Amiga versions)[^ref-18]
 - December 2025: Police Quest II: The Vengeance, Codename: Iceman[^ref-19]
 - January 2026: Rise of the Dragon[^ref-20]
 
