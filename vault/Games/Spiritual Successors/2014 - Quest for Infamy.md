@@ -12,7 +12,7 @@ engine: Adventure Game Studio
 protagonist: Mr. Roehm
 composer: [James Mulvale]
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 description: Quest for Infamy is a hybrid point-and-click adventure game and RPG developed
   by Infamous Quests and published by Phoenix Online Publishing in 2014, inspired by
   Sierra's Quest for Glory series and played from the perspective of an anti-hero.
@@ -20,7 +20,7 @@ tags: [2010s, adventure, rpg, sierra]
 ---
 # Quest for Infamy
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -83,7 +83,7 @@ Quest for Infamy combines traditional point-and-click adventure puzzles with RPG
 
 - **Metacritic (PC):** Metascore 63 based on 9 critic reviews ("Mixed or Average"); user score 7.6 based on 38 user ratings[^ref-27]
 - **OpenCritic:** Top Critic Average 65 from 14 critic reviews, with 23% of critics recommending the game[^ref-28]
-- **Steam:** lists a Metacritic score of 63[^ref-18]
+- **Steam:** 89% of 124 user reviews positive (December 2026); lists a Metacritic score of 63[^ref-18]
 - **GOG.com:** 3.9/5 from 43 reviews[^ref-4]
 - **itch.io:** 4.8/5 from 13 ratings[^ref-11]
 
@@ -169,7 +169,7 @@ The game was included in Time's "20 Best New Video Games for Summer 2014" list, 
 
 Despite these accolades, Hardcore Gaming 101 reports that sales "didn't quite make up for the huge amount of work required to create the game", leaving a sequel's future uncertain[^ref-7]. Developer Shawn Mills expressed enthusiasm for returning to the series, stating "Quest for Infamy is one of the greatest things I've done in my life, so I'd love to go back to that well again!"[^ref-7]
 
-In March 2015 Infamous Quests announced a prequel, *Quest for Infamy: Roehm to Ruin*, alongside *Order of the Thorne: The King's Challenge*, and both were funded through a Kickstarter campaign that succeeded on May 3, 2015[^ref-2]. *Order of the Thorne: The King's Challenge*, a point-and-click adventure from Infamous Quests, was released in 2016: Wikipedia says early in 2016[^ref-2], and GOG.com gives a release date of January 26, 2016[^ref-30]. *Roehm to Ruin* is still in development; its itch.io page lists the status "In development"[^ref-31] (see [[TBD - Quest for Infamy - Roehm to Ruin]]). Hardcore Gaming 101 describes it as a short prequel telling of "Roehm's ill-fated affair with a baron's daughter that led him to the valley of Krasna"[^ref-7].
+In March 2015 Infamous Quests announced a prequel, *Quest for Infamy: Roehm to Ruin*, alongside *Order of the Thorne: The King's Challenge*, and both were funded through a Kickstarter campaign that succeeded on May 3, 2015[^ref-2]. *Order of the Thorne: The King's Challenge*, a point-and-click adventure from Infamous Quests, was released in 2016: Wikipedia says early in 2016[^ref-2], and GOG.com gives a release date of January 26, 2016[^ref-30]. *Roehm to Ruin* is still in development; its itch.io page lists the status "In development"[^ref-31] (see [[TBD - Quest for Infamy - Roehm to Ruin]]). An Infamous Quests Patreon post of October 15, 2025 said the game "has been completed for a while, except for some voice acting", with editing, implementation in AGS and "a final round of testing" still to follow[^ref-38]. Hardcore Gaming 101 describes it as a short prequel telling of "Roehm's ill-fated affair with a baron's daughter that led him to the valley of Krasna"[^ref-7].
 
 ### Console Ports
 
@@ -238,3 +238,4 @@ The game was ported to Nintendo Switch, PlayStation 4/5, Xbox One and Xbox Serie
 [^ref-35]: [PopMatters – 'Quest for Infamy': A Second Opinion, by Eric Swain, 29 July 2014](https://www.popmatters.com/184088-quest-for-infamy-a-second-opinion-2495635478.html) – "a rather solidly designed game hampered by a few execution hiccups"
 [^ref-36]: [Switchaboo – Quest for Infamy - Switch Review, by Brian Stillwagon, Mar 10, 2022](https://www.switchaboo.com/quest-for-infamy-switch-review/) – 5/10; "A good game, just not a good Switch game."
 [^ref-37]: [Retro 101 – Quest for Infamy Review (Switch), 28 March 2022](https://www.retro101.co.uk/2022/03/quest-for-infamy-review-switch.html) – Overall 7/10
+[^ref-38]: [Infamous Quests on Patreon – Updates on RtR and Fortress of Fire](https://www.patreon.com/posts/141274312) – October 15, 2025: "Roehm to Ruin - this game has been completed for a while, except for some voice acting"
