@@ -10,14 +10,14 @@ series: Pharaoh
 engine: Caesar III engine
 protagonist: Player's family lineage (player-named)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: "2026-12-22"
+last_updated: '2026-12-24'
 description: Pharaoh is an isometric city-building game set in ancient Egypt, developed
   by Impressions Games and published by Sierra Studios for Windows around the turn of October and November 1999.
 tags: [1990s, impressions-city-building-series, sierra]
 ---
 # Pharaoh
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -86,7 +86,7 @@ Monuments are new to the series: they can be built on a variety of missions, req
 
 ### Modern Assessment
 
-GameSpot's Ron Dulin concluded that "Pharaoh is slow-paced but addictive and is immensely complex but incredibly easy to play"[^ref-14]. The Academy of Interactive Arts & Sciences named it a finalist for Outstanding Achievement in Art Direction at the 3rd Annual Interactive Achievement Awards[^ref-1]. MobyGames lists two German magazine awards for 1999: PC Player (issue 01/2000) named it "Best Managerial Simulation in 1999" and Power Play (issue 02/2000) named it "Best Building Strategy Game in 1999"[^ref-11]. Jimmy Maher's 2025 retrospective was more critical: he wrote that he "desperately wanted to love Pharaoh" but cited "the excruciating worker-recruitment system" and "the drawn-out, repetitive campaign"[^ref-20]. The GOG.com Pharaoh + Cleopatra release holds a 4.7/5 rating from over 300 user reviews[^ref-7].
+GameSpot's Ron Dulin concluded that "Pharaoh is slow-paced but addictive and is immensely complex but incredibly easy to play"[^ref-14]. The Academy of Interactive Arts & Sciences named it a finalist for Outstanding Achievement in Art Direction at the 3rd Annual Interactive Achievement Awards[^ref-1]. MobyGames lists two German magazine awards for 1999: PC Player (issue 01/2000) named it "Best Managerial Simulation in 1999" and Power Play (issue 02/2000) named it "Best Building Strategy Game in 1999"[^ref-11]. Jimmy Maher's 2025 retrospective was more critical: Maher "desperately wanted to love Pharaoh" but cited "the excruciating worker-recruitment system" and "the drawn-out, repetitive campaign"[^ref-20]. The GOG.com Pharaoh + Cleopatra release holds a 4.7/5 rating from over 300 user reviews[^ref-7].
 
 ### Sales
 
@@ -146,7 +146,7 @@ The Impressions Games Wiki places the Mission Editor in patch 1.1[^ref-32], whil
 
 ### Release
 
-Sources give different dates for the North American release. GameSpot's game page lists 31 October 1999[^ref-27]; Wikipedia gives 2 November 1999, citing a GameSpot news item of that date announcing that the game "releases to retailers nationwide"[^ref-1][^ref-28]; MobyGames lists November 1999[^ref-11]; and PCGamingWiki gives 5 November 1999[^ref-3]. The UK release was on 19 November 1999[^ref-1][^ref-11]. The retail CD offered small, medium and full installs[^ref-25]. The original game is still sold digitally, bundled with its expansion as Pharaoh + Cleopatra, which appeared on GOG on 24 May 2012[^ref-7] and is also sold on Steam[^ref-26].
+Sources give different dates for the North American release. GameSpot's game page lists 31 October 1999[^ref-27]; Wikipedia gives 2 November 1999, citing a GameSpot news item of that date announcing that the game "releases to retailers nationwide"[^ref-1][^ref-28]; MobyGames dates the US release 5 November 1999[^ref-40]; and PCGamingWiki gives 5 November 1999[^ref-3]. The UK release was on 19 November 1999[^ref-1][^ref-11]. The retail CD offered small, medium and full installs[^ref-25]. The original game is still sold digitally, bundled with its expansion as Pharaoh + Cleopatra, which appeared on GOG on 24 May 2012[^ref-7] and is also sold on Steam[^ref-26].
 
 ## Legacy
 
@@ -213,3 +213,4 @@ A remake, Pharaoh: A New Era, was released by Triskell Interactive and Dotemu on
 [^ref-36]: [MeriStation – Últimas noticias de Impressions Games, los padres de Faraón (Wayback Machine, 27 October 2004 capture)](https://web.archive.org/web/20041027004341/http://www.meristation.com/noticias/2000/julio/20000707-11.htm) – 7 July 2000 report: patch with level editor, more than 1,000,000 copies between Pharaoh and Caesar III
 [^ref-38]: [GameSpy – Pharaoh review by Allen "slowdrag" Eccles (Wayback Machine, 13 February 2002 capture)](https://web.archive.org/web/20020213162351/http://www.gamespy.com/legacy/reviews/pharaoh_a.shtm) – review dated 11/19/99, no numeric score shown
 [^ref-39]: [MobyGames – Pharaoh credits](https://www.mobygames.com/game/538/pharaoh/credits/) – lists Animation Lead Mike Malone
+[^ref-40]: [MobyGames – Pharaoh releases](https://www.mobygames.com/game/538/pharaoh/releases/) – "Nov 5, 1999" Sierra On-Line release, United States, MSRP $49.99; UK Nov 19, 1999
