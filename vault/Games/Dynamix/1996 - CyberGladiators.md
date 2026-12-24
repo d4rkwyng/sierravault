@@ -10,14 +10,14 @@ series: K.A.A. series
 engine: Unknown
 protagonist: Player-selected fighter
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 description: CyberGladiators is a one-on-one 3D fighting game released in November
   1996 for Windows 95, developed by Dynamix, Inc. under its short-lived k.a.a. action label and published by Sierra On-Line.
 tags: [1990s, k-a-a-series, sierra]
 ---
 # CyberGladiators
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -183,7 +183,7 @@ CyberGladiators supports Direct3D 2 and 3dfx Glide for 3D acceleration, and fall
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | November 1996 | Windows 95 | Initial retail release[^ref-4] |
-| Demo 1.0B | 1996 | Windows 95 | Promotional demo version[^ref-20] |
+| Demo 1.0B | November 1996 | Windows 95 | Promotional demo version[^ref-20]; OGR listed it among new Windows 95 playable demos on November 14, 1996[^ref-30] |
 
 Sources differ on the exact release day. Wikipedia gives November 18, 1996[^ref-4], and Online Gaming Review's news for November 18, 1996 reported that Sierra had released the game[^ref-30]. GameSpot lists November 30, 1996 as the first release[^ref-27], as do Giant Bomb[^ref-2] and Sierra Chest[^ref-40].
 
@@ -294,7 +294,7 @@ Reviewers mostly agreed on the game's strengths and weaknesses. Its 3D graphics 
 [^ref-27]: [GameSpot – CyberGladiators Review](https://www.gamespot.com/reviews/cybergladiators-review/1900-2538489/) – GameSpot Staff (published December 1996, last modified May 2000; GameSpot lists first release Nov 30, 1996); score 8.3; "eight metallic robotic fighters"; graphics praise, "As for the fighting, it's standard fare"
 [^ref-28]: [Sierra Chest – CyberGladiators Demos](https://sierrachest.com/index.php?a=games&id=216&title=cybergladiators&fld=demos) – Demo size, demo speed hex fix, wrapper note, bundled releases
 [^ref-29]: [InterAction Magazine, Fall 1996 (Vol. 9, No. 3)](https://wiki.sierrahelp.com/images/7/7c/InterActionMagazine-vol09num3-Fall1996.pdf) – Lead programmer quote on the meaning of "k.a.a." (p. ~57)
-[^ref-30]: [Online Gaming Review – News, November 1996 (Wayback Machine)](https://web.archive.org/web/19970227065708/http://www.ogr.com/news/news1196.html) – November 18, 1996: "Sierra On-Line has also released their entry into the three-dimensional fighting genre with CyberGladiators"
+[^ref-30]: [Online Gaming Review – News, November 1996 (Wayback Machine)](https://web.archive.org/web/19970227065708/http://www.ogr.com/news/news1196.html) – November 18, 1996: "Sierra On-Line has also released their entry into the three-dimensional fighting genre with CyberGladiators"; November 14, 1996: "We've added three new Windows 95 playable demos, all from Sierra On-Line : CyberGladiators , Lighthouse , and 3D Ultra Pinball 2: Creep Night"
 [^ref-31]: [MobyGames – CyberGladiators Critic Reviews](https://www.mobygames.com/game/2858/cybergladiators/reviews/) – 15 critic scores (30%–92%), average 60%; review excerpts (the Gamecenter and CNET entries are the same gamecenter.com review)
 [^ref-32]: [CNET Gamecenter – CyberGladiators Review (Wayback Machine)](https://web.archive.org/web/20001203193600/http://www.gamecenter.com/Reviews/Item/Textonly/0,78,0-441,00.html) – Shane Mooney, January 14, 1997; "Rating: 7"; "has enough unique features and killer graphics to make it appealing to fans of the genre"
 [^ref-33]: [Super Page 58 – Digitiser review archive: Cyber Gladiators (PC), 8/1/97](https://www.superpage58.com/digitiser-video-game-reviews-archive-cyber-gladiators-pc-1997.htm) – Teletext page 172 screen captures, January 8, 1997; Visuals 80%, Gameplay 69%, Overall 68%
