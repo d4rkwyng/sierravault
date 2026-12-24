@@ -10,14 +10,14 @@ series: The Incredible Machine
 engine: Physics simulation engine
 protagonist: Sid E. Mouse / Al E. Cat
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-24'
 composer: [Christopher Stevens, Kenneth Rogers, Timothy Steven Clarke, Jan Paul Moorhead, Brian Hahn]
 description: "The Incredible Toon Machine is a 1994 Rube Goldberg-style puzzle game for Windows and Macintosh, published by Sierra On-Line and developed by Jeff Tunnell Productions and Presage Software as an update of Sid & Al's Incredible Toons."
 tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Toon Machine
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -61,10 +61,10 @@ The interface includes a tutorial section to familiarize players with the game m
 
 The game's 100 puzzles are divided into four groups[^ref-12] (MobyGames' description lists "130 new" puzzles[^ref-1]); the GameFAQs walkthrough names them:[^ref-21]
 
-- **Cake Walk:** Introductory puzzles for learning the basics
-- **All Brawn No Brains:** Easy to moderate challenges
-- **Really REALLY Hard:** Advanced puzzles requiring careful planning
-- **LOONEY BIN!:** The most challenging puzzles in the game
+- **Cake Walk**
+- **All Brawn, No Brains**
+- **Really, REALLY Hard**
+- **LOONEY BIN!**
 
 According to Wikipedia, the first 30 puzzles serve as tutorials; each of the other three groups has 15 puzzles that unlock five more, and finishing all 60 non-tutorial puzzles opens 10 more.[^ref-12] The Windows CD version added animated cut scenes and CD music tracks to enhance the presentation between puzzle sections.[^ref-13]
 
@@ -80,7 +80,7 @@ Copy protection was implemented through a password system requiring players to r
 
 ### Contemporary Reviews
 
-*The Boston Globe* reviewer Adam Baratz gave The Incredible Toon Machine 4 out of 5 in his June 5, 1995 review, and *Computer Player* scored it 8/10 in April 1995. The *Evansville Courier and Press* scored it 2.5/4 on July 12, 1995, and *Computer Game Review* ran a preview in its December 1994 issue.[^ref-12] *Computer Gaming World*'s 1994 notice (quoted in the Overview) stressed that "the entertainment value has been punched up to the limit."[^ref-8]
+*The Boston Globe* reviewer Adam Baratz gave The Incredible Toon Machine 4 out of 5 in a June 5, 1995 review, and *Computer Player* scored it 8/10 in April 1995. The *Evansville Courier and Press* scored it 2.5/4 on July 12, 1995, and *Computer Game Review* ran a preview in its December 1994 issue.[^ref-12] *Computer Gaming World*'s 1994 notice (quoted in the Overview) stressed that "the entertainment value has been punched up to the limit."[^ref-8]
 
 **Reception of the 1993 original.** [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]], the game this release updates, was reviewed on its own: *Electronic Entertainment*'s March 1994 review scored it 8 on a 1-to-10 scale ("Rube Goldberg meets Wile E. Coyote"; Wikipedia's prose renders this as 80 out of 100), and it was a runner-up for *Computer Gaming World*'s Strategy Game of the Year in June 1994.[^ref-39][^ref-4] Those scores belong to the 1993 game, not to this one; see its page for its full reception.
 
@@ -184,7 +184,7 @@ Some users reported an "MCI Error: the specified parameter is out of range for t
 - **Mystery Message:** Two in-game puzzles, "Mystery Message Part 1" and "Part 2", spell out the cryptic message "TRY ROMKO ALL NEW GUIDED MISSILES"[^ref-21]
 - **Trading Cards:** The original Sid & Al's Incredible Toons shipped with 8 trading cards featuring the toon characters and a poster depicting "toon machine mayhem"[^ref-3][^ref-17]
 - **Character Detail:** Sid the mouse wears heart-patterned boxers beneath his yellow skin[^ref-13]
-- **Classical Music:** The soundtrack's track titles include four classical pieces, by Bach, Johann Strauss II, Offenbach and Rossini[^ref-29]
+- **Classical Music:** The soundtrack's track titles include four classical pieces[^ref-29]
 
 ## Legacy
 
