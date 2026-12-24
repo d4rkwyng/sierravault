@@ -10,14 +10,14 @@ series: Moebius
 engine: Unity
 protagonist: Malachi Rector
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 description: 'Moebius: Empire Rising is a 2014 point-and-click adventure designed by Jane Jensen, developed by Pinkerton Road and Phoenix Online Studios, and published by Phoenix Online Publishing.'
 tags: [2010s, adventure, jane-jensen, moebius, sierra]
 composer: [Robert Holmes]
 ---
 # Moebius: Empire Rising
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -134,7 +134,7 @@ The game was built with Unity engine build 4.7.1f1 and ships as a 32-bit executa
 
 Steam notes that the game is not recommended for Intel systems with integrated or shared video memory[^ref-4]. PCGamingWiki gives different figures for Windows: XP, 2 GHz single-core or 1.8 GHz dual-core, 1.5 GB RAM minimum and 2 GB recommended, 5 GB of storage, and an OpenGL 2.0-compatible video card[^ref-7].
 
-PCWorld's review reported "Cursor disappearances, sluggish animations, stuttering, unresponsive character or environment triggers"[^ref-26]. Choicest Games' reviewer was a Kickstarter backer and acknowledged the small $435,316 budget. Even so, he called the graphics "abysmal", mainly the animation and character models[^ref-16].
+PCWorld's review reported "Cursor disappearances, sluggish animations, stuttering, unresponsive character or environment triggers"[^ref-26]. Choicest Games' reviewer was a Kickstarter backer and acknowledged the small $435,316 budget. Even so, the reviewer called the graphics "abysmal", mainly the animation and character models[^ref-16].
 
 ### Version History
 
