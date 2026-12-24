@@ -735,7 +735,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2006** — [[2006 - Al Emmo and the Lost Dutchman's Mine|Al Emmo and the Lost Dutchman's Mine]] — Last Updated: 2026-12-12
 - **2008** — [[2008 - Ace of Aces|Ace of Aces]] — Last Updated: 2026-12-23
 - **2010** — [[2010 - Gray Matter|Gray Matter]] — Last Updated: 2026-12-12
-- **2012** — [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] — Last Updated: 2026-12-12
+- **2012** — [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] — Last Updated: 2026-12-24
 - **2013** — [[2013 - Fester Mudd - Curse of the Gold|Fester Mudd: Curse of the Gold]] — Last Updated: 2026-12-23
 - **2014** — [[2014 - Moebius - Empire Rising|Moebius: Empire Rising]] — Last Updated: 2026-12-12
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]] — Last Updated: 2026-12-12

@@ -10,7 +10,7 @@ series: Cognition
 engine: Unity
 protagonist: Erica Reed
 sierra_lineage: Alumni Project
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 composer: [Austin Haynes, Matthew Florianz]
 description: 'Cognition: An Erica Reed Thriller is a four-part episodic point-and-click
   adventure from Phoenix Online Studios, released 2012-2013, with Gabriel Knight creator
@@ -19,11 +19,11 @@ tags: [2010s, adventure, cognition, jane-jensen, sierra]
 ---
 # Cognition: An Erica Reed Thriller
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
-**Cognition: An Erica Reed Thriller** is a four-part episodic point-and-click adventure game developed by [[Phoenix Online Studios]] and released beginning in 2012.[^ref-1] The game follows FBI agent Erica Reed, who possesses supernatural psychic abilities that allow her to see into the past by touching objects.[^ref-2] Alternative Magazine Online called the first episode "a good old-fashioned adventure game like they used to make"[^ref-3], and the game was created with story consultation from renowned adventure game designer [[Jane Jensen]], known for her work on the [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight]] series.[^ref-4]
+**Cognition: An Erica Reed Thriller** is a four-part episodic point-and-click adventure game developed by [[Phoenix Online Studios]] and released beginning in 2012.[^ref-1] The game follows FBI agent Erica Reed, who possesses supernatural psychic abilities that allow her to see into the past by touching objects.[^ref-2] Alternative Magazine Online called the first episode "a good old-fashioned adventure game like they used to make"[^ref-3], and the game was created with story consultation from renowned adventure game designer [[Jane Jensen]], known for her work on the [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight]] series.[^ref-4][^ref-12]
 
 The game was Phoenix Online Studios' first commercial project[^ref-4] and was funded through a 2011 Kickstarter campaign that raised $34,247 from 634 backers against a $25,000 goal.[^ref-1][^ref-27] Adventure Classic Gaming called it "among the earliest adventure game projects to be successfully funded on Kickstarter."[^ref-4] Each episode functions as a self-contained investigation into a serial killer while advancing the larger story of who killed Erica's brother.[^ref-7]
 
@@ -128,6 +128,7 @@ The game was funded through a 2011 Kickstarter campaign that raised $34,247 from
 Following the campaign, the team developed the game using the Unity engine, with Skype and Dropbox used for communication within the team.[^ref-1][^ref-37] The store description of the iOS release calls the team an "indie dream team."[^ref-12] César Bittar is credited as director, producer, designer and writer.[^ref-34][^ref-9]
 
 **Voice Cast:**[^ref-9]
+
 | Actor | Character |
 |-------|-----------|
 | Raleigh Holmes | Erica Reed |
