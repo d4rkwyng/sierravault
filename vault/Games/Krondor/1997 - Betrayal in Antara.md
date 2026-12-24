@@ -10,7 +10,7 @@ series: Krondor Series
 engine: Updated version of Betrayal at Krondor engine
 protagonist: William Escobar, Aren Cordelaine, Kaelyn Usher
 sierra_lineage: Core Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 description: Betrayal in Antara is a 1997 role-playing game developed and published
   by Sierra On-Line as a follow-up to the acclaimed 1993 title Betrayal at
   Krondor.
@@ -18,13 +18,13 @@ tags: [1990s, krondor-series, rpg, sierra]
 ---
 # Betrayal in Antara
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
 Betrayal in Antara is a 1997 role-playing game developed and published by Sierra On-Line as a follow-up to the acclaimed 1993 title Betrayal at Krondor[^ref-1][^ref-6]. While utilizing an updated version of Betrayal at Krondor's game engine, the game takes place in an entirely new fantasy world called Ramar rather than Raymond E. Feist's Midkemia universe[^ref-7]. As author Raymond E. Feist himself clarified, "Betrayal in Antara by Sierra is a 'sequel' to BaK only insofar as it's using the same general game engine and is created by the company that owned Dynamix. Other than that it has nothing to do with my work"[^ref-3].
 
-The game emerged from Sierra's need to create a new RPG after losing the rights to produce another game based on Raymond Feist's The Riftwar Cycle[^ref-1]. Designer Peter Sarrett became involved with the project in an unusual way: during one of the long lunch breaks he spent playing Betrayal at Krondor, CEO Ken Williams stopped by and the two talked about the game and computer RPGs; later Sarrett wondered aloud to Williams why Sierra had not followed up on its success, and soon afterwards received an email from Ken saying simply "Come see me in my office", where he was asked to design Sierra's next role-playing game[^ref-5]. Sierra positioned the game as their return to role-playing games, with PC Gamer reporting on June 30, 1997 that "Sierra On-Line has begun shipping Betrayal in Antara, a follow-up to their award-winning roleplaying game Betrayal at Krondor"[^ref-6].
+The game emerged from Sierra's need to create a new RPG after losing the rights to produce another game based on Raymond Feist's The Riftwar Cycle[^ref-1]. Designer Peter Sarrett became involved with the project in an unusual way: during one of the long lunch breaks Sarrett spent playing Betrayal at Krondor, CEO Ken Williams stopped by and the two talked about the game and computer RPGs; later Sarrett wondered aloud to Williams why Sierra had not followed up on its success, and soon afterwards received an email from Ken saying simply "Come see me in my office", where Sarrett was asked to design Sierra's next role-playing game[^ref-5]. Sierra positioned the game as their return to role-playing games, with PC Gamer reporting on June 30, 1997 that "Sierra On-Line has begun shipping Betrayal in Antara, a follow-up to their award-winning roleplaying game Betrayal at Krondor"[^ref-6].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
@@ -67,7 +67,7 @@ Combat maintains the turn-based tactical approach of its predecessor, with battl
 
 ### Contemporary Reviews
 
-Betrayal in Antara received mixed reviews from critics, with many praising the gameplay while criticizing technical aspects. The game achieved a Metacritic user score of 7.4/10 based on 7 user ratings[^ref-16].
+Betrayal in Antara received mixed reviews from critics: MobyGames lists an average of 69% from 23 ratings, ranging from 40% (PC Player, Germany) to 90% (Game.EXE).[^ref-18] The game achieved a Metacritic user score of 7.4/10 based on 7 user ratings[^ref-16].
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
@@ -77,9 +77,9 @@ Betrayal in Antara received mixed reviews from critics, with many praising the g
 | MobyGames Critics | 69% average (23 ratings) | Mixed professional reception[^ref-18] |
 | IMDb | 6.9/10 (14 ratings) | User rating[^ref-19] |
 
-Computer Gaming World's Petra Schlunk reviewed the game in issue #160 (November 1997) under the headline "Not Feisty: Betrayal in Antara Tells a Good, Strong Tale, But It's Not Quite Krondor"[^ref-35]. She called it "a strong spiritual descendent" of Betrayal at Krondor, but wrote that "the world is dark and dreary-looking, the characters and their voices are not particularly interesting, the music is uninspired, and the interface feels dated and often counterintuitive," and that it is "a very long game," made longer by slow combat[^ref-35]. She also reported a bug that stops a party from entering chapter 9 if it completed all the chapter 5 side quests, with no patch available at the time of writing, and concluded: "Overall, Antara is a fair-to-middling role-playing game that lovers of Krondor should enjoy, but others probably won't."[^ref-35] Early in the review Schlunk notes that Antara "is not the sequel to Krondor", an honor she gives to the upcoming Return to Krondor, then in development with 7th Level[^ref-35]. Its verdict box lists as pros "A fine automap; interesting spell system; numerous side quests; and a long, involved story," and as cons "Lengthy and extremely slow combat; a cumbersome interface, an overly large world, dreary graphics, and uninteresting heroes," and gives the game three stars out of five[^ref-35].
+Computer Gaming World's Petra Schlunk reviewed the game in issue #160 (November 1997) under the headline "Not Feisty: Betrayal in Antara Tells a Good, Strong Tale, But It's Not Quite Krondor"[^ref-35]. The review called it "a strong spiritual descendent" of Betrayal at Krondor, but wrote that "the world is dark and dreary-looking, the characters and their voices are not particularly interesting, the music is uninspired, and the interface feels dated and often counterintuitive," and that it is "a very long game," made longer by slow combat[^ref-35]. The review also reported a bug that stops a party from entering chapter 9 if it completed all the chapter 5 side quests, with no patch available at the time of writing, and concluded: "Overall, Antara is a fair-to-middling role-playing game that lovers of Krondor should enjoy, but others probably won't."[^ref-35] Early in the review Schlunk notes that Antara "is not the sequel to Krondor", an honor she gives to the upcoming Return to Krondor, then in development with 7th Level[^ref-35]. Its verdict box lists as pros "A fine automap; interesting spell system; numerous side quests; and a long, involved story," and as cons "Lengthy and extremely slow combat; a cumbersome interface, an overly large world, dreary graphics, and uninteresting heroes," and gives the game three stars out of five[^ref-35].
 
-GameSpot's reviewer Desslock noted that "For gamers willing to tolerate substandard graphics and linear gameplay, Betrayal in Antara succeeds in providing an enjoyable role-playing experience"[^ref-17]. However, he criticized the visuals severely, stating the graphics are "frankly, as ugly as an orc" and describing the color palette as "muddy Monet"[^ref-17].
+GameSpot's reviewer Desslock noted that "For gamers willing to tolerate substandard graphics and linear gameplay, Betrayal in Antara succeeds in providing an enjoyable role-playing experience"[^ref-17]. However, the review criticized the visuals severely, stating the graphics are "frankly, as ugly as an orc" and describing the color palette as "muddy Monet"[^ref-17].
 
 ### Sales
 
@@ -97,7 +97,7 @@ On the RPG Codex forum, one poster summed it up: "Game's not as good as BaK but 
 
 The development of Betrayal in Antara arose from Sierra's desire to capitalize on the success of Betrayal at Krondor while navigating licensing constraints. As gaming historian Jimmy Maher noted, the game "copied some of the interface elements and gameplay approaches of its predecessor, but moved the action to a generic fantasy world, to less satisfying effect"[^ref-4]. Sierra had lost the rights to produce another game based on Raymond Feist's Midkemia, requiring them to create the new world of Ramar[^ref-1].
 
-Peter Sarrett's involvement as designer grew out of his own enthusiasm for Betrayal at Krondor after he joined Sierra in 1994. He recalled: "Loading it up at lunch time, I'd wind up playing well into the afternoon before I realized the time had passed. Many evenings I stayed at work past midnight hacking my way through just one more group of enemies"[^ref-5]. A conversation with Ken Williams during one of those lunch breaks, and Sarrett's later question about why Sierra had not followed up on the game, led to Williams asking him to design Sierra's next RPG[^ref-5].
+Peter Sarrett's involvement as designer grew out of enthusiasm for Betrayal at Krondor after Sarrett joined Sierra in 1994. Sarrett wrote in the manual: "Loading it up at lunch time, I'd wind up playing well into the afternoon before I realized the time had passed. Many evenings I stayed at work past midnight hacking my way through just one more group of enemies"[^ref-5]. A conversation with Ken Williams during one of those lunch breaks, and Sarrett's later question about why Sierra had not followed up on the game, led to Williams asking him to design Sierra's next RPG[^ref-5].
 
 ### Production
 

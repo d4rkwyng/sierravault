@@ -541,7 +541,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Krondor
 
 - **1993** — [[1993 - Betrayal at Krondor|Betrayal at Krondor]] — Last Updated: 2026-12-09
-- **1997** — [[1997 - Betrayal in Antara|Betrayal in Antara]] — Last Updated: 2026-12-12
+- **1997** — [[1997 - Betrayal in Antara|Betrayal in Antara]] — Last Updated: 2026-12-24
 - **1998** — [[1998 - Return to Krondor|Return to Krondor]] — Last Updated: 2026-12-22
 
 ## Laura Bow
