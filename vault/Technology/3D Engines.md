@@ -1,20 +1,20 @@
 ---
 title: "3D Engines"
 type: technology
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 description: "The 3D engines used by Sierra-published games — Dynamix's 3Space, Darkstar and Torque, Papyrus's in-house racing engines, Relic's Homeworld engines, Valve's GoldSrc, Monolith's LithTech, and Unreal Engine 3 for the 2015 King's Quest."
 tags: [technology, 3d-engines, dynamix, papyrus, relic, valve, unreal]
 ---
 
 # 3D Engines
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
 Alongside its in-house 2D adventure engines (AGI, and SCI, whose last version shipped in 1996[^ref-15]), Sierra's catalog ran on a diverse stable of 3D engines, most developed by acquired or partner studios rather than by Sierra itself. This page traces the major 3D engines used in the Sierra-extended catalog and the games each powered. For SCI-engine technical detail, see [[Engine History]] and [[Sierra Creative Interpreter]].
 
-Unlike the SCI generations, which Sierra developed in-house and shipped across most of its adventure catalog, these 3D engines were mostly one- or two-franchise specialists (the exception being the G-Engine Sierra built in-house for *Gabriel Knight 3*, described below): Dynamix's 3Space served flight and mech games, and its later Darkstar and Torque engines served shooters; Papyrus's engines served racing simulation; Relic's served *Homeworld*; Valve's GoldSrc served *Half-Life* and its spin-offs.
+Unlike the SCI generations, which Sierra developed in-house and shipped across most of its adventure catalog, most of these 3D engines came from studios Sierra bought or published, and each served only a few series (Sierra did build the G-Engine in-house for *Gabriel Knight 3*, described below): Dynamix's 3Space served flight and mech games, and its later Darkstar and Torque engines served shooters; Papyrus's engines served racing simulation; Relic's served *Homeworld*; Valve's GoldSrc served *Half-Life* and its spin-offs.
 
 ---
 
@@ -33,7 +33,7 @@ Unlike the SCI generations, which Sierra developed in-house and shipped across m
 | 1989 | *Abrams Battle Tank* | Named by Slye;[^ref-16] MobyGames dates the DOS release to April 1989,[^ref-37] Wikipedia to 1988[^ref-38] |
 | 1989 | [[1989 - A-10 Tank Killer\|A-10 Tank Killer]] | Flight combat |
 | 1989 | [[1989 - David Wolf - Secret Agent\|David Wolf: Secret Agent]] | Named by Slye[^ref-16] |
-| 1989 | MechWarrior | BattleTech mech combat (Activision-published) |
+| 1989 | MechWarrior | BattleTech mech combat (Activision-published)[^ref-16][^ref-53] |
 | 1990 | [[1990 - Red Baron\|Red Baron]] | WWI flight sim; DOS release December 1990[^ref-17] |
 | 1990 | [[1990 - Stellar 7\|Stellar 7]] | Tank-combat remake; 3-Space 1.0 game[^ref-16] |
 | 1991 | [[1991 - A-10 Tank Killer v1.5\|A-10 Tank Killer v1.5]] | In Sierra Chest's 3-Space group[^ref-16] |
@@ -43,6 +43,7 @@ Unlike the SCI generations, which Sierra developed in-house and shipped across m
 | 1992 | [[1992 - Red Baron - Mission Builder\|Red Baron: Mission Builder]] | In Sierra Chest's 3-Space group[^ref-16] |
 | 1993 | [[1993 - Aces Over Europe\|Aces Over Europe]] | WWII flight |
 | 1994 | [[1994 - Metaltech - Earthsiege\|Metaltech: Earthsiege]] | Mech combat |
+| 1994 | [[1994 - Metaltech - Battledrome\|Metaltech: Battledrome]] | One-on-one mech combat; the Dynamix Wiki files it under 3Space,[^ref-54] Sierra Chest under "unknown/unnamed"[^ref-18] |
 | 1995 | [[1995 - Metaltech - Earthsiege Expansion Pack\|Metaltech: Earthsiege Expansion Pack]] | In Sierra Chest's 3-Space group;[^ref-16] DOS 1995[^ref-44] |
 | 1996 | [[1996 - Earthsiege 2\|Earthsiege 2]] | Mech combat sequel |
 | 1996 | [[1996 - Silent Thunder - A-10 Tank Killer II\|Silent Thunder: A-10 Tank Killer II]] | Named by Slye;[^ref-16] GameSpot: "Employing Dynamix' Terrain and 3DSpace technologies"[^ref-50] |
@@ -139,7 +140,7 @@ GoldSrc is "a heavily modified version of id Software's Quake engine", which deb
 
 **Developer:** [[Monolith Productions]].
 
-LithTech is a discontinued game engine "developed by Monolith Productions and comparable with the Quake and Unreal engines".[^ref-10] Monolith's LithTech games with a Sierra publishing role (Fox Interactive, not Sierra, published *No One Lives Forever* on Windows):
+LithTech is a discontinued game engine "developed by Monolith Productions and comparable with the Quake and Unreal engines"; Wikipedia dates its effective end to the closure of Monolith on February 25, 2025.[^ref-10] Monolith's LithTech games with a Sierra publishing role (Fox Interactive, not Sierra, published *No One Lives Forever* on Windows):
 
 | Year | Title | Notes |
 |------|-------|-------|
@@ -243,3 +244,5 @@ ScummVM supports a few 3D adventure engines (for example *Grim Fandango* and *My
 [^ref-50]: [GameSpot — Silent Thunder: A-10 Tank Killer II review](https://www.gamespot.com/reviews/silent-thunder-a-10-tank-killer-ii-review/1900-2533002/) — "Employing Dynamix' Terrain and 3DSpace technologies, Silent Thunder sports astoundingly smooth, photo-realistic, texture-mapped terrain"
 [^ref-51]: [Well of Souls — Homeworld 2 info/history](https://well-of-souls.com/homeworld/hw2/info.htm) — fan-site history: the "rewritten from the ground up" HW2 engine, "by all accounts"
 [^ref-52]: [Wikipedia — Tribes 2](https://en.wikipedia.org/wiki/Tribes_2) — "The Tribes 2 engine, an early version of the Torque Game Engine"
+[^ref-53]: [Wikipedia — MechWarrior (1989 video game)](https://en.wikipedia.org/wiki/MechWarrior_(1989_video_game)) — developer Dynamix, publisher Activision; MS-DOS 1989
+[^ref-54]: [Dynamix Wiki — Metaltech: Battledrome](https://dynamix.fandom.com/wiki/Metaltech:_Battledrome) — category "3Space Games"
