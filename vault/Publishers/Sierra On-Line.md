@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -27,9 +27,9 @@ Sierra went public in October 1988 at $9.00 a share, trading on NASDAQ as "SIER"
 
 On March 8, 1991, Sierra and Broderbund announced a letter of intent to merge. The combined company was to be called Sierra-Broderbund, Inc., with Ken Williams as CEO. The talks were terminated on March 27, 1991.[^ref-18][^ref-19]
 
-Sierra was independent until 1996. In February 1996 it agreed to be acquired by CUC International in a stock swap valued at about $1.06 billion, and the deal closed on July 24, 1996, per Wikipedia and MobyGames;[^ref-3][^ref-16][^ref-1][^ref-2] Sierra's shareholder meeting on the merger was scheduled for that same day,[^ref-33] while HistoryLink gives July 26, 1996 as the completion date.[^ref-32] Ken Williams, Sierra's founder, chairman and CEO,[^ref-25][^ref-26] stayed on to guide its strategic direction until November 1997.[^ref-6] Michael Brochu had been Sierra's president and chief operating officer since October 1995.[^ref-25] In December 1997 CUC merged with HFS Incorporated to form Cendant.[^ref-1] Cendant completed the sale of its consumer software division, Sierra included, to Havas SA, a subsidiary of Vivendi, on January 12, 1999.[^ref-17][^ref-22] Havas was later renamed Vivendi Universal Publishing.[^ref-1][^ref-16]
+Sierra was independent until 1996. In February 1996 it agreed to be acquired by CUC International in a stock swap valued at about $1.06 billion, and the deal closed on July 24, 1996, per Wikipedia and MobyGames;[^ref-3][^ref-16][^ref-1][^ref-2] Sierra's shareholder meeting on the merger was scheduled for that same day,[^ref-33] while HistoryLink gives July 26, 1996 as the completion date.[^ref-32] Ken Williams, Sierra's founder, chairman and CEO,[^ref-25][^ref-26] stayed on to guide its strategic direction until November 1997.[^ref-6] Michael Brochu had been Sierra's president and chief operating officer since October 1995.[^ref-25] In December 1997 CUC merged with HFS Incorporated to form Cendant.[^ref-1] On April 15, 1998, Cendant announced that it had discovered accounting irregularities in certain former CUC business units.[^ref-17] Cendant completed the sale of its consumer software division, Sierra included, to Havas SA, a subsidiary of Vivendi, on January 12, 1999.[^ref-17][^ref-22] Havas was later renamed Vivendi Universal Publishing.[^ref-1][^ref-16]
 
-On February 22, 1999 ("Chainsaw Monday"), Sierra closed its Oakhurst office.[^ref-22] Sierra was formally disestablished as a company and re-formed as a division in August 2004. The division continued through Vivendi Games' merger with Activision on July 9, 2008,[^ref-23] but was shut down later that year. Activision revived the Sierra brand in 2014.[^ref-1]
+On February 22, 1999 ("Chainsaw Monday"), Sierra closed its Oakhurst office.[^ref-22] About 250 people in total lost their jobs in that reorganization.[^ref-1] Sierra was formally disestablished as a company and re-formed as a division in August 2004. The division continued through Vivendi Games' merger with Activision on July 9, 2008,[^ref-23] but was shut down later that year. Activision revived the Sierra brand in 2014.[^ref-1]
 
 Sierra's headquarters moved from Oakhurst to the West Lake Hills neighborhood of Bellevue, Washington, beginning in August 1993 and continuing into 1994.[^ref-30] A September 1999 restructuring of Sierra On-Line ended Dynamix as a brand and a separate business entity.[^ref-35] Under Vivendi, Dynamix was closed in August 2001, with 148 layoffs at the Bellevue headquarters.[^ref-1] Sierra's last owned studios, [[Impressions Games|Impressions Games]] and [[Papyrus Design Group|Papyrus Design Group]], were shut down in early 2004, and by June 2004 Vivendi had completely shut down Sierra's Bellevue location.[^ref-1]
 
@@ -103,7 +103,7 @@ This section lists games published by Sierra On-Line and its subsidiaries.[^ref-
 - **1982** — [[1982 - Pest Patrol|Pest Patrol]] — Notes: Fixed shooter
 
 #### Licensed/Published Titles
-- **1982** — [[1982 - Ultima II - The Revenge of the Enchantress|Ultima II]] — Notes: Richard Garriott; before he founded Origin
+- **1982** — [[1982 - Ultima II - The Revenge of the Enchantress|Ultima II]] — Notes: Richard Garriott; before Garriott founded Origin
 
 ### SierraVision/Early Sierra Era (1983-1984)
 
@@ -488,7 +488,7 @@ After the 1998 reorganization, many releases carried sub-labels such as Sierra S
 [^ref-12]: [Wikipedia - Adventure Game Interpreter](https://en.wikipedia.org/wiki/Adventure_Game_Interpreter) - AGI developed for King's Quest (1984)
 [^ref-13]: [Wikipedia - Sierra Creative Interpreter](https://en.wikipedia.org/wiki/Sierra_Creative_Interpreter) - "Sierra introduced SCI in 1988 with King's Quest IV"
 [^ref-16]: [Encyclopedia.com - Sierra On-Line, Inc.](https://www.encyclopedia.com/books/politics-and-business-magazines/sierra-line-inc) - Gale International Directory of Company Histories: 1983 Atari cartridges; Dynamix 1990; Bright Star 1992; Coktel 1993; Impressions, Papyrus and SubLogic 1995; CUC "$1.06 billion stock swap" announced February 1996; Havas Interactive renamed Vivendi Universal Publishing; four brands
-[^ref-17]: [Cendant Corporation Form 10-K for 1998 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0000723612/000095013699000391/0000950136-99-000391.txt) - "on January 12, 1999, we completed the sale of our consumer software division, Cendant Software and its subsidiaries, to Paris-based Havas SA, a subsidiary of Vivendi SA"
+[^ref-17]: [Cendant Corporation Form 10-K for 1998 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0000723612/000095013699000391/0000950136-99-000391.txt) - "On April 15, 1998, we announced ... we discovered accounting irregularities in certain CUC business units"; "on January 12, 1999, we completed the sale of our consumer software division, Cendant Software and its subsidiaries, to Paris-based Havas SA, a subsidiary of Vivendi SA"
 [^ref-18]: [Computer Gaming World #82 (May 1991), p. 58 - "Inside the Industry: Sierra/Broderbund Merger Intent Announced"](https://archive.org/details/Computer_Gaming_World_Issue_82) - "On March 8, 1991 ... announced the signing of a letter of intent to merge. The new company formed is expected to be called Sierra-Broderbund, Inc."
 [^ref-19]: [Computer Gaming World #83 (June 1991), p. 62 - "Inside the Industry: Sierra/Broderbund Merger Off"](https://archive.org/details/Computer_Gaming_World_Issue_83) - "Merger talks ... were terminated on March 27, 1991"
 [^ref-20]: [Berkeley Systems Acquired by CUC - Wired (April 1997)](https://www.wired.com/1997/04/berkeley-systems-acquired-by-cuc/) - CUC's purchase of Berkeley Systems; CUC had acquired Sierra On-Line the previous year
