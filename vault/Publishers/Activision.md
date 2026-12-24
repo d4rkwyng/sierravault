@@ -4,11 +4,11 @@ type: publisher
 founded: 1979
 headquarters: "Santa Monica, California, United States"
 parent_company: "Xbox (Microsoft; formerly Microsoft Gaming), via Activision Blizzard"
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 ---
 # Activision
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -73,7 +73,7 @@ Microsoft completed its acquisition of Activision Blizzard on October 13, 2023,[
 Notable studio acquisitions relevant to this archive:
 
 - **Raven Software** (1997) - $12 million[^ref-1][^ref-13]
-- **Neversoft** (1999 or 2000; Wikipedia gives both) - Tony Hawk's Pro Skater developers[^ref-1]
+- **Neversoft** (April 2000) - Tony Hawk's Pro Skater developers[^ref-1]
 - **Treyarch** (2001) - about $20 million[^ref-1][^ref-14]
 - **Infinity Ward** (2003) - $5 million, Call of Duty creators[^ref-1]
 - **RedOctane** (2006) - nearly $100 million, Guitar Hero publisher[^ref-1]
