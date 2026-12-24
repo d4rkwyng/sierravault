@@ -1,14 +1,14 @@
 ---
 title: "Cancelled Game Index"
 type: reference
-last_updated: '2026-12-22'
+last_updated: '2026-12-24'
 description: "Every game in the SierraVault Cancelled folder, with what the sources say about when and why it ended, who led it (where known), and what is known to survive."
 tags: [reference, cancelled, never-released]
 ---
 
 # Cancelled Game Index
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -39,14 +39,14 @@ The vault uses the `CXL -` filename prefix for cancelled games and a lower citat
 
 - **Type:** Cancelled franchise sequel
 - **Lead designer:** [[Al Lowe]]
-- **Cancellation:** "At the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production," Lowe writes.[^ref-13] Of the contract talks he says, "They didn't want to negotiate, so I left."[^ref-14]
+- **Cancellation:** "At the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production," Lowe writes.[^ref-13] He dates the formal notice to February 22, 1999, when "Sierra informed me they were going to stop development".[^ref-49] Of the contract talks he says, "They didn't want to negotiate, so I left."[^ref-14]
 - **Significance:** The next Larry game, *Leisure Suit Larry: Magna Cum Laude* (2004), was published by Vivendi Universal Games and its subsidiary Sierra Entertainment, without Lowe;[^ref-15] it was followed by *Box Office Bust* (2009) and, later, Replay Games' *Leisure Suit Larry: Reloaded*.[^ref-16]
 
 ### [[CXL - Leisure Suit Larry - Island Tale]]
 
 - **Type:** Cancelled franchise sequel
 - **Developer:** High Voltage Software, for Sierra and VU Games; its user interface lead names the producer as Josh VanVeld.[^ref-47]
-- **Cancellation:** "Cancelled at about 70% complete," by its UI lead's account; an earlier, 2016 version of his portfolio says about 90%.[^ref-47][^ref-48] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs were tied to the cancellation of this untitled Magna Cum Laude sequel and of a PSP spin-off.[^ref-46]
+- **Cancellation:** "Cancelled at about 70% complete," by its UI lead's account; an earlier, 2016 version of his portfolio says about 90%.[^ref-47][^ref-48] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs were tied to the cancellation of an untitled console Larry sequel and of a PSP spin-off.[^ref-46] The vault page treats that sequel as probably *Island Tale*, cancelled about 2006, though no source names it.
 - **Status today:** Only the UI lead's interface screenshots and a menu animation demo have been published.[^ref-47]
 
 ### [[CXL - Manhunter 3]]
@@ -67,7 +67,7 @@ The vault uses the `CXL -` filename prefix for cancelled games and a lower citat
 
 - **Type:** Cancelled MMO
 - **Senior designer:** Janus Anderson[^ref-20]
-- **Cancellation:** 1998–2001. Sierra began the game in 1998 for a planned 2000 release; it suffered layoffs and a move from California to Washington in 1999.[^ref-20] During Sierra's September 1999 reorganization a spokesperson said Sierra was "halting production on it now" to retool and restaff.[^ref-18] Vivendi Universal took over the license in 2001, and it passed to Turbine, "which took the IP and did its own thing".[^ref-20]
+- **Cancellation:** 1998–2001. Sierra began the game in 1998 for a planned 2000 release; it suffered layoffs and a move from California to Washington in 1999.[^ref-20] Sources differ on when it ended: TheOneRing.net says Sierra "fired the entire development team" in September 1999 and started over, and on December 18, 2000 it relayed a Xenite.org report that GameSpot listed the game as cancelled.[^ref-50] During Sierra's September 1999 reorganization a spokesperson said Sierra was "halting production on it now" to retool and restaff.[^ref-18] Vivendi Universal took over the license in 2001, and it passed to Turbine, "which took the IP and did its own thing".[^ref-20]
 
 ### [[CXL - SWAT - Urban Justice]]
 
@@ -113,12 +113,12 @@ These are NOT cancelled but unreleased. Listed for completeness; see each page f
 ### [[TBD - Gabriel Knight 4 - Five Hearts]]
 
 - **Lead designer:** [[Jane Jensen]]
-- **Status:** Jensen released *Five Hearts* as a short story on November 19, 2024 (not a video game).[^ref-30] A full GK4 video game has not been formally announced.
+- **Status:** Jensen released the first chapter of a *Five Hearts* short story on November 19, 2024 (not a video game).[^ref-30] A full GK4 video game has not been formally announced.
 
 ### [[TBD - King's Quest IV Remake (Infamous Adventures)]]
 
 - **Lead developer:** [[Infamous Adventures]]
-- **Status:** Unconfirmed. Infamous Adventures announced on July 27, 2012 that it was no longer producing games;[^ref-33] see the project page for the little that is known since.
+- **Status:** Unconfirmed. Infamous Adventures announced on July 27, 2012 that it was no longer producing games;[^ref-33] the studio's own post of that date lists King's Quest IV among remakes it had "started and stopped".[^ref-51] A patron-only January 2026 Patreon update is the only recent mention; see the project page for the little that is known since.
 
 ### [[TBD - Order of the Thorne - Fortress of Fire]]
 
@@ -190,3 +190,6 @@ Manhunter 3 fits none of these: no deal to make it was ever struck.[^ref-17]
 [^ref-46]: [GameSpot – "Leisure Suit Larry dumped by Vivendi?" (Brendan Sinclair, January 25, 2006)](https://www.gamespot.com/articles/leisure-suit-larry-dumped-by-vivendi/1100-6236568/) – untitled console Larry sequel and PSP spin-off cancelled; High Voltage layoffs
 [^ref-47]: [Chad Mirshak – Leisure Suit Larry: Island Tale (portfolio, Wayback, October 26, 2020)](https://web.archive.org/web/20201026060544/https://superpixelsprite.com/islandtale) – PS2 / Xbox / PC; cancelled at about 70% complete; key credits; UI screenshots and menu animation
 [^ref-48]: [Chad Mirshak – Leisure Suit Larry 2: Island Tale (portfolio, Wayback, November 6, 2016)](https://web.archive.org/web/20161106091440/http://superpixelsprite.com/leisure-suit-larry-2-island-tale) – earlier version of the portfolio page: "Cancelled at about 90% complete"
+[^ref-49]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"
+[^ref-50]: [TheOneRing.net – Sierra's Middle-earth Online Game Cancelled (December 18, 2000, Wayback)](https://web.archive.org/web/20210420154657/https://www.theonering.com/news/games/sierras-middle-earth-online-game-cancelled-rights-to-the-massively-multi-player-online-game-likely-to-have-reverted-to-tolkien-enterprises/) – "in September 1999 Sierra, under new management, fired the entire development team"; "Xenite.org reports that Gamespot lists Sierra's Middle-earth game as being cancelled"
+[^ref-51]: [Infamous Adventures – "One Door Closes..." (July 27, 2012, Wayback)](http://web.archive.org/web/20130116184010/http://www.infamous-adventures.com/home/) – "started and stopped production of a number of other remakes", naming Kings Quest IV
