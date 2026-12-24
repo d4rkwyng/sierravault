@@ -228,7 +228,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1992 - Caesar|Caesar]] — Last Updated: 2026-12-04
 - **1995** — [[1995 - Caesar II|Caesar II]] — Last Updated: 2026-12-08
 - **1998** — [[1998 - Caesar III|Caesar III]] — Last Updated: 2026-12-09
-- **2006** — [[2006 - Caesar IV|Caesar IV]] — Last Updated: 2026-12-12
+- **2006** — [[2006 - Caesar IV|Caesar IV]] — Last Updated: 2026-12-24
 
 ## Cancelled
 
