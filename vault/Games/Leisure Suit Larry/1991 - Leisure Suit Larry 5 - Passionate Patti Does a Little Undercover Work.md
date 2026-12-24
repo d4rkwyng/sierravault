@@ -11,7 +11,7 @@ series: Leisure Suit Larry
 engine: SCI1
 protagonist: Larry Laffer / Passionate Patti
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-24'
 description: 'Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work
   (1991) is the fourth game in Al Lowe''s Leisure Suit Larry series, alternating
   between Larry Laffer and Passionate Patti and skipping a Larry 4 that was never made.'
@@ -19,7 +19,7 @@ tags: [1990s, adventure, al-lowe, leisure-suit-larry, sci, sierra]
 ---
 # Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -228,7 +228,7 @@ The Sierra Chest lists the game as included in Leisure Suit Larry's Greatest Hit
 [^ref-37]: [Steam Store – Leisure Suit Larry 5](https://store.steampowered.com/app/765860/) – Release date December 18, 2017 (Steam store data; publisher Assemble Entertainment); store page notice: "no longer available on the Steam store"
 [^ref-39]: [Internet Archive Manual](https://archive.org/details/Leisure_Suit_Larry_5_-_Manual) – Manual preservation project
 [^ref-40]: [PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/Leisure_Suit_Larry_5:_Passionate_Patti_Does_a_Little_Undercover_Work) – Technical compatibility information
-[^ref-44]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791) – Announcement that LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude leave the Steam store; owners keep them
+[^ref-44]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/765900/view/545608109498826860) – Announcement that LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude leave the Steam store; owners keep them
 [^ref-45]: [Al Lowe – Is LSL5 LSL4?](https://allowe.com/games/larry/inside-stories/is-lsl5-lsl4.html) – Lowe on the airtight Larry 3 ending and the "mind share" problem
 [^ref-46]: [Computer Gaming World #88 (November 1991), "Uncovering Passionate Patti in Sierra's Leisure Suit Larry 5" by J.D. Lambright](https://archive.org/details/Computer_Gaming_World_Issue_88) – "LSL5 is a thoroughly enjoyable game"
 [^ref-47]: [Al Lowe – Where's LSL4?](https://allowe.com/games/larry/inside-stories/wheres-lsl4.html) – Larry 4 as a multiplayer online adventure, begun January 1991; "Constant Companion became The Sierra Network"

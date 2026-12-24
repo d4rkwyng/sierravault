@@ -4,11 +4,11 @@ type: publisher
 founded: 2016
 headquarters: "Wiesbaden, Germany"
 parent_company: null
-last_updated: "2026-12-09"
+last_updated: '2026-12-24'
 ---
 # Assemble Entertainment
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -51,7 +51,7 @@ On October 8, 2026, Assemble announced on Steam that both games "will only be av
 [^ref-21]: [Apple iTunes lookup – App Store ID 1534751079 (Wet Dreams Dry Twice)](https://itunes.apple.com/lookup?id=1534751079&country=us) and [ID 1456383070 (Wet Dreams Don't Dry)](https://itunes.apple.com/lookup?id=1456383070&country=us) - "resultCount":0 (no listing); ID 1441311278 likewise returns none
 [^ref-22]: [Wikipedia - Kalypso Media](https://en.wikipedia.org/wiki/Kalypso_Media) - "founded on 16 August 2006 by Simon Hellwig and Stefan Marcinek"; Marcinek sold his shares in January 2016
 [^ref-23]: [GamesWirtschaft - Leisure Suit Larry: Comeback der Kultserie auf Steam (December 20, 2017)](https://www.gameswirtschaft.de/marketing-pr/leisure-suit-larry-steam-assemble-entertainment/) - Classic LSL adventures plus "Magna Cum Laude" on Steam from December 22, 2017, published by Wiesbaden's Assemble Entertainment
-[^ref-24]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791) - Lists LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude as "leaving the Steam store"
+[^ref-24]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/765900/view/545608109498826860) - Lists LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude as "leaving the Steam store"
 [^ref-25]: [Time Extension - 'Get Them Now or Never' - Leisure Suit Larry's Last Releases To Be Delisted From Steam And GoG This Month (Kris Moyse, October 9, 2026)](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) - reports that both Wet Dreams games would be removed from Steam and GOG on October 23
 [^ref-26]: [PC Gamer - Leisure Suit Larry is about to take his final bow (Andy Chalk, October 9, 2026)](https://www.pcgamer.com/games/adventure/leisure-suit-larry-is-about-to-take-his-final-bow/) - Assemble's Steam announcement: both games removed from the store on October 23
 [^ref-27]: [Steam - Leisure Suit Larry - Magna Cum Laude Uncut and Uncensored (app 765900)](https://store.steampowered.com/app/765900/) - store page release date Dec 18, 2017; LSL 1 (app 763970) shows the same date

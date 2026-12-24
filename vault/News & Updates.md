@@ -1,11 +1,11 @@
 ---
 title: "News & Updates"
 type: guide
-last_updated: '2026-12-22'
+last_updated: '2026-12-24'
 ---
 # 📰 News & Updates
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 Latest releases, updates, and announcements for Sierra games and fan projects.
 
@@ -42,7 +42,7 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > [!note] Wet Dreams Games Delisted from Steam and GOG (October 23)
 > **October 8, 2026** — Publisher Assemble Entertainment announced that [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Wet Dreams Don't Dry]] and [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] will be sold on Steam **only until October 23, 2026**, after which both will be removed from the store. No reason was given ("we can't share anything about his future"), and the notice mentions Steam only. The classic titles — LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude — already left Steam after Assemble's earlier **April 30, 2025** announcement; existing owners kept them.
 >
-> [Steam announcement (Oct 8, 2026)](https://store.steampowered.com/news/app/765870/view/707785259656152016) · [Earlier classic-titles notice (Apr 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791)
+> [Steam announcement (Oct 8, 2026)](https://store.steampowered.com/news/app/765870/view/707785259656152016) · [Earlier classic-titles notice (Apr 30, 2025)](https://store.steampowered.com/news/app/765900/view/545608109498826860)
 >
 > **Update, October 23, 2026** — Both games were removed from Steam and GOG on October 23; GOG confirmed it would remove them that day as well. — [Delisted Games (Oct 23 update)](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) · Steam: [Don't Dry](https://store.steampowered.com/app/765870/), [Dry Twice](https://store.steampowered.com/app/1373430/) ("no longer available on the Steam store")
 

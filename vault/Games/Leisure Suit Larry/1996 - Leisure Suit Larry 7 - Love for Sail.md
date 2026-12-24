@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: SCI3
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 composer: [Frank Zottoli]
 description: '*Leisure Suit Larry: Love for Sail!* is the sixth and final Leisure
   Suit Larry adventure game written by series creator Al Lowe, released by Sierra
@@ -19,7 +19,7 @@ tags: [1990s, adventure, al-lowe, leisure-suit-larry, sci, sierra]
 ---
 # Leisure Suit Larry: Love for Sail!
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -368,7 +368,7 @@ Al Lowe himself reflected on the end of the adventure game era when cleaning out
 [^ref-40]: [Speedrun.com – Larry 7](https://www.speedrun.com/larry7) – speedrun records, community data
 [^ref-41]: [Amazon – Official Strategy Guide](https://www.amazon.com/Leisure-Suit-Larry-Official-Strategy/dp/0761508767) – guide details, publication info
 [^ref-43]: [Internet Archive – Manual](https://archive.org/details/Leisure_Suit_Larry_7_-_Manual) – manual preservation
-[^ref-44]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791) – announcement that LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude leave the Steam store; owners keep them
+[^ref-44]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/765900/view/545608109498826860) – announcement that LSL 1, 2, 3, 5, 6, 7 and Magna Cum Laude leave the Steam store; owners keep them
 [^ref-45]: [IGN – Leisure Suit Larry: Love for Sail! Walkthrough/FAQ](https://www.ign.com/articles/2003/07/18/leisure-suit-larry-love-for-sail-walkthroughfaq-429146) – Thygh's Man Trophy Contest
 [^ref-46]: [Al Lowe – Troubleshooting](https://allowe.com/games/troubleshooting.html) – Larry 7 "48/get" error patch, fart and balcony lockups
 [^ref-47]: [MobyGames – Trivia](https://www.mobygames.com/game/381/leisure-suit-larry-love-for-sail/trivia/) – picture-wall identifications (2011), 32 dildos, Freddy Pharkas spa music, Sailor Moon onlooker

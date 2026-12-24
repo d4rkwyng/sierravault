@@ -1,14 +1,14 @@
 ---
 title: "GOG and Steam Re-Releases"
 type: technology
-last_updated: "2026-12-10"
+last_updated: '2026-12-24'
 description: "Where to legally buy Sierra games today — the current GOG.com and Steam catalogues by series, with ScummVM/DOSBox packaging notes."
 tags: [technology, gog, steam, re-releases, preservation, commerce]
 ---
 
 # GOG and Steam Re-Releases
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -201,7 +201,7 @@ When adding a GOG or Steam URL to a vault page's References section, follow thes
 [^ref-46]: [Steam — Wet Dreams Don't Dry (app 765870)](https://store.steampowered.com/app/765870/) and [Wet Dreams Dry Twice (app 1373430)](https://store.steampowered.com/app/1373430/) — "no longer available on the Steam store"
 [^ref-47]: [Steam — 3D Ultra™ Minigolf Adventures](https://store.steampowered.com/app/10140/) — Wanako Games / Activision; on sale
 [^ref-48]: [Steam — Homeworld 3](https://store.steampowered.com/app/1840080/) — Developer Blackbird Interactive; publishers Gearbox Publishing, 2K; May 13, 2024
-[^ref-49]: [VGC – The first seven Leisure Suit Larry games are being delisted from Steam](https://www.videogameschronicle.com/news/the-first-seven-leisure-suit-larry-games-are-being-delisted-from-steam/) — Chris Scullion, May 1, 2025 (the Steam announcement itself is dated [April 30, 2025](https://store.steampowered.com/news/app/763970/view/1798454487579791)): "Leisure Suit Larry 1-7 (there was never a fourth game) and High Voltage Software’s Leisure Suit Larry: Magna Cum Laude are all being removed"
+[^ref-49]: [VGC – The first seven Leisure Suit Larry games are being delisted from Steam](https://www.videogameschronicle.com/news/the-first-seven-leisure-suit-larry-games-are-being-delisted-from-steam/) — Chris Scullion, May 1, 2025 (the Steam announcement itself is dated [April 30, 2025](https://store.steampowered.com/news/app/765900/view/545608109498826860)): "Leisure Suit Larry 1-7 (there was never a fourth game) and High Voltage Software’s Leisure Suit Larry: Magna Cum Laude are all being removed"
 [^ref-50]: [Steam — Leisure Suit Larry 1 - In the Land of the Lounge Lizards (app 763970)](https://store.steampowered.com/app/763970/) — "no longer available on the Steam store"; same notice on LSL 2 (765840), LSL 5 (765860) and LSL 7 (765890)
 [^ref-51]: [GOG.com — Return to Krondor](https://www.gog.com/en/game/return_to_krondor) — Developer PyroTechnix; publisher Activision
 [^ref-52]: [GOG.com — Arcanum: Of Steamworks and Magick Obscura](https://www.gog.com/en/game/arcanum_of_steamworks_and_magick_obscura) — Developer Troika Games; publisher Activision
