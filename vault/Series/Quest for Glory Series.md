@@ -7,12 +7,12 @@ first_release: 1989
 last_release: 1998
 total_games: 6
 genre: "Adventure RPG"
-last_updated: '2026-12-22'
+last_updated: '2026-12-24'
 ---
 
 # Quest for Glory Series
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -125,7 +125,7 @@ The Coles continued their work after Sierra:
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]] — Developer: Infamous Quests, Link: [Steam](https://store.steampowered.com/app/264560/Quest_for_Infamy/)[^ref-34]
 - **2018** — [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] — Developer: Transolar Games, Link: [Steam](https://store.steampowered.com/app/375440/HeroU_Rogue_to_Redemption/)[^ref-23]
 - **2023** — [[2023 - Summer Daze - Tilly's Tale|Summer Daze: Tilly's Tale]] — Developer: Transolar Games, Link: [Steam](https://store.steampowered.com/app/1139490/Summer_Daze_Tillys_Tale/)[^ref-6]
-- **TBD** — [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] — Developer: Infamous Quests, Notes: Prequel to Quest for Infamy[^ref-26]
+- **TBD** — [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] — Developer: Infamous Quests, Notes: Prequel to Quest for Infamy[^ref-26]; in an October 15, 2025 Patreon update the studio said it "has been completed for a while, except for some voice acting"[^ref-37]
 
 ## See Also
 
@@ -174,3 +174,4 @@ The Coles continued their work after Sierra:
 [^ref-34]: [Steam – Quest for Infamy](https://store.steampowered.com/app/264560/Quest_for_Infamy/) – Developer Infamous Quests; released Jul 10, 2014
 [^ref-35]: [The Otaku Authority — Quest for Glory Is Getting a 536-Page History Book From Bitmap Books (December 8, 2026)](https://theotakuauthority.com/quest-for-glory-getting-a-536-page-history-book-from-bitmap-books/) — Bitmap Books announcement; author Jason Mical; 536 pages; scheduled for February 1, 2027; interviews with Lori and Corey Cole, Ken Williams and more than 35 others
 [^ref-36]: [Bitmap Books — Questing for Glory: The Definitive History of the Quest for Glory Series](https://www.bitmapbooks.com/products/questing-for-glory-the-definitive-history-of-the-quest-for-glory-series) — publisher's product page: Jason Mical, 536 pages, hardback, interviews with the Coles and more than 35 others
+[^ref-37]: [Infamous Quests Patreon – "Updates on RtR and Fortress of Fire" (October 15, 2025)](https://www.patreon.com/posts/141274312) – "Roehm to Ruin - this game has been completed for a while, except for some voice acting"
