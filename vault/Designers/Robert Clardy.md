@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Dungeon Campaign", "Wilderness Campaign", "Odyssey: The Compleat Apventure", "Spirit of Excalibur", "Birthright: The Gorgon's Alliance", "Diablo: Hellfire"]
 companies: ["Synergistic Software", "Boeing", "Sierra On-Line"]
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 ---
 # Robert Clardy
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -51,7 +51,7 @@ In 1996, Comp-U-Card International (CUC) acquired Sierra On-Line and Davidson & 
 
 Clardy's own MobyGames biography dates his Synergistic years "1979 - 1996", and Black Gate says he left in 1996, but he was still running the studio through 1997: in early 1997 he was among the CUC studio heads who met in Las Vegas to plan projects, and MobyGames credits him as a designer of Birthright: The Gorgon's Alliance and as General Manager of Hellfire (both 1997).[^ref-1][^ref-4][^ref-9] In his own account, Synergistic "focused just on computer games for a few years" under Sierra before "the Clardys eventually left to seek new experiences."[^ref-9]
 
-Synergistic continued operating as an independent development division within Sierra. Its late projects included Diablo: Hellfire (1997), an expansion pack for Blizzard's Diablo developed at Sierra's request.[^ref-4] Polygon calls Hellfire Synergistic's last project, though MobyGames credits the studio with Front Page Sports: Football Pro '98 (1997) and NFL Football Pro '99 (December 1998).[^ref-4][^ref-27][^ref-28] According to Polygon, "Hellfire was far and away Synergistic's most financially successful project according to Bob Clardy."[^ref-4] Synergistic and three other Sierra divisions were closed on February 22, 1999, "Chainsaw Monday."[^ref-4][^ref-5] Clardy later said that "just about every principal from all the studios quit or moved to some other firm in the next few years as none of us could stand working for Cendant."[^ref-4]
+Synergistic continued operating as an independent development group within Sierra.[^ref-5] Its late projects included Diablo: Hellfire (1997), an expansion pack for Blizzard's Diablo developed at Sierra's request.[^ref-4] Polygon calls Hellfire Synergistic's last project, though MobyGames credits the studio with Front Page Sports: Football Pro '98 (1997) and NFL Football Pro '99 (December 1998).[^ref-4][^ref-27][^ref-28] According to Polygon, "Hellfire was far and away Synergistic's most financially successful project according to Bob Clardy."[^ref-4] Synergistic and three other Sierra divisions were closed on February 22, 1999, "Chainsaw Monday."[^ref-4][^ref-5] Clardy later said that "just about every principal from all the studios quit or moved to some other firm in the next few years as none of us could stand working for Cendant."[^ref-4]
 
 ### Post-Sierra Career (1996–2001)
 
@@ -87,7 +87,7 @@ Spirit of Excalibur, which Clardy directed, is an Arthurian game set in post-Art
 
 ### Birthright: The Gorgon's Alliance (1997)
 
-Birthright: The Gorgon's Alliance was a strategy game based on the Birthright campaign setting for Dungeons & Dragons, developed by Synergistic Software and published by Sierra On-Line; Wikipedia lists Robert C. Clardy and Kirt Lemons as its designers.[^ref-8] MobyGames credits him among its "Computer Game Designers" and voices.[^ref-9] Synergistic had just finished it when it was assigned Diablo: Hellfire.[^ref-4]
+Birthright: The Gorgon's Alliance was a strategy game based on the Birthright campaign setting for Dungeons & Dragons, developed by Synergistic Software and published by Sierra On-Line; Wikipedia lists Robert C. Clardy and Kirt Lemons as its designers.[^ref-8] MobyGames credits him among its "Computer Game Designers" and voices.[^ref-9][^ref-19] In Sierra's *InterAction* magazine (Holiday 1996) Clardy called the game "a dream come true" and said: "I was an early D&D gamer. Now I'm designing the ultimate AD&D PC game."[^ref-55] Synergistic had just finished it when it was assigned Diablo: Hellfire.[^ref-4]
 
 ### Diablo: Hellfire (1997)
 
@@ -164,7 +164,7 @@ Roles follow MobyGames.[^ref-9][^ref-19]
 
 ### Synergistic Software company credits (not personal credits)
 
-These are games and ports credited to Synergistic Software as a company, after Wikipedia's list; Clardy's own role on them is not established.[^ref-5]
+These are games and ports credited to Synergistic Software as a company, after Wikipedia's list; Clardy's own role on them is not established, except where an entry or the tables above say so.[^ref-5]
 
 - 1981 — Escape from Arcturus — Developer
 - 1982 — Bolo — Developer
@@ -231,3 +231,4 @@ These are games and ports credited to Synergistic Software as a company, after W
 [^ref-52]: [MobyGames – SideWinder](https://www.mobygames.com/game/15406/sidewinder/) – 1988 (PC Booter, Arcade), published by Arcadia Systems, developed by Synergistic Software
 [^ref-53]: [MobyGames – Triple Play 97](https://www.mobygames.com/game/10409/triple-play-97/) – DOS and Windows, September 1996, published by Electronic Arts (EA Sports label), developed by Electronic Arts Canada, ported by Synergistic Software
 [^ref-54]: [MobyGames – Front Page Sports: Football Pro '97](https://www.mobygames.com/game/145353/front-page-sports-football-pro-97/) — Publisher Sierra On-Line; developers include Synergistic Software
+[^ref-55]: [InterAction, Volume 9 Number 4, Holiday 1996 (Internet Archive)](https://archive.org/details/029_interaction_volume_9_number_4_holiday_1996) — Birthright feature quoting Clardy
