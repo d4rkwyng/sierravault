@@ -10,7 +10,7 @@ series: Dynamix Adventures
 engine: Dynamix Game Development System (DGDS)
 protagonist: Jake 'Lucky' Masters
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 description: Heart of China is a 1991 point-and-click adventure developed by Dynamix
  and published by Sierra On-Line, in which pilot Jake "Lucky" Masters sets out to rescue
  nurse Kate Lomax from a Chinese warlord, told with digitized actors over hand-painted backgrounds.
@@ -18,7 +18,7 @@ tags: [1990s, adventure, dgds, dynamix, dynamix-adventures, sierra]
 ---
 # Heart of China
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -64,7 +64,7 @@ The adventure spans several distinct locations across Asia and Europe:
 - **Kathmandu:** A stopover on the escape route featuring additional challenges
 - **Istanbul:** A pivotal location involving palace infiltration
 - **Orient Express:** The famous train serves as a key escape route
-- **Paris:** The potential final destination for the successful ending[^ref-12]
+- **Paris:** The potential final destination for the successful ending[^ref-12][^ref-43]
 
 Time plays a crucial role in Heart of China—it is "an ever-present companion. Even when the character doesn't do anything at all, time still progresses. This can sometimes be fatal"[^ref-12].
 
@@ -88,7 +88,7 @@ In Computer Gaming World #87 (October 1991), Charles Ardai wrote: "Heart of Chin
 
 Modern retrospectives have been more mixed, with critics acknowledging the game's technical achievements while noting certain limitations. Adventure Classic Gaming awarded the game 3 out of 5, with reviewer Ronny Zuschke stating that "Heart of China is not a game that is to be forgotten by fans familiar with the history of the adventure genre" while praising Dynamix for "having done literally everything to satisfy the player's needs"[^ref-16].
 
-Steve Wilkins of Lemon Amiga gave the Amiga version 5 out of 10, noting: "If I have to describe this title with one word, it would be 'shallow'" but acknowledging that "the strength of the game lies rather in the technical presentation. Particularly, the graphics are of superior quality"[^ref-13]. Jimmy Maher of The Digital Antiquarian (2018) was harsher still: he judged that the game "bears all the signs of a project that was scaled back dramatically in the making," called the writing "so ludicrously terrible," and recommended it "only to the truly dedicated student of adventure-game history," while granting that its integration of real people with computer graphics "comes off much better than it does in David Wolf"[^ref-41]. Some players found the experience "pretty difficult and boring" while others felt it would have been "among the AAA games line up" of its era[^ref-2][^ref-21].
+Steve Wilkins of Lemon Amiga gave the Amiga version 5 out of 10, noting: "If I have to describe this title with one word, it would be 'shallow'" but acknowledging that "the strength of the game lies rather in the technical presentation. Particularly, the graphics are of superior quality"[^ref-13]. Jimmy Maher of The Digital Antiquarian (2018) was harsher still, judging that the game "bears all the signs of a project that was scaled back dramatically in the making," called the writing "so ludicrously terrible," and recommended it "only to the truly dedicated student of adventure-game history," while granting that its integration of real people with computer graphics "comes off much better than it does in David Wolf"[^ref-41]. Some players found the experience "pretty difficult and boring" while others felt it would have been "among the AAA games line up" of its era[^ref-2][^ref-21].
 
 **Aggregate Scores:**
 - **MobyGames:** 79% critic average (26 ratings); players 3.6/5 (53 ratings)[^ref-8]
@@ -130,7 +130,7 @@ The actors were filmed in front of white backdrops and their digitised images su
 
 ### Technical Achievements
 
-Heart of China utilized the Dynamix Game Development System (DGDS), the same proprietary engine that powered Rise of the Dragon[^ref-7]. The engine supported multiple graphics modes including VGA (256 colors), EGA (16 colors), CGA, and MCGA, ensuring compatibility across a wide range of PC configurations[^ref-5].
+Heart of China utilized an upgraded version of the Dynamix Game Development System (DGDS), first used in Rise of the Dragon[^ref-43]; Maher notes that "the same engine and interface are used"[^ref-41]. The engine supported multiple graphics modes including VGA (256 colors), EGA (16 colors), CGA, and MCGA, ensuring compatibility across a wide range of PC configurations[^ref-5].
 
 The game used 256 colors in its VGA mode to render both the digitized actor sprites and the hand-painted backgrounds[^ref-3].
 
@@ -192,7 +192,7 @@ The game's design includes potential dead-ends where players can become stuck: a
 
 - **Dynamix Cast Appearances:** Over eighty actors appear in the game, drawn from Dynamix employees and their families. Among them is Dynamix co-founder Damon Slye, credited as a British Guard[^ref-6][^ref-36]. DGDS designer [[Kevin Ryan]] was pulled from his office by costume and casting lead Sher Alltucker and photographed as the Airfield Immigration Official "that you have to get past at the airport to get out of Hong Kong"[^ref-38].
 - **Film Influences:** The game draws explicit inspiration from Raiders of the Lost Ark and Romancing the Stone, with one reviewer noting it "plays out an awful lot like an Indiana Jones movie—the American protagonist, the ethnic sidekick, the love interest that isn't actually interested"[^ref-19].
-- **Alternative Title:** MobyGames lists "Shanghai Surprise" as an alternate title for the game[^ref-8].
+- **Working Title:** MobyGames lists "Shanghai Surprise" as the game's working title[^ref-8].
 - **Red Baron Plug?** Lemon Amiga's reviewer wondered whether the game's "3D flight simulator" demonstration was "surreptitious advertising" for Dynamix's Red Baron[^ref-13].
 - **Only Quarter in China:** Despite the title, only the first quarter of the game actually takes place in China; the remainder spans multiple countries across Asia and Europe[^ref-19]. Computer Gaming World likewise noted that "most of the game is actually set outside of China"[^ref-31].
 
@@ -289,3 +289,4 @@ Unlike Rise of the Dragon and Willy Beamish, it never received a CD-ROM release[
 [^ref-40]: [Dragon #176 (December 1991) – Heart of China review (Internet Archive)](https://archive.org/details/dragon-magazine-176) – "nearly perfect software entertainment"; PC/MS-DOS version $59.95; $200,000 reward less $20,000 per day; plot-branch signposts; "definite 'keeper'"
 [^ref-41]: [The Digital Antiquarian – "The Dynamic Interactive Narratives of Dynamix" by Jimmy Maher (May 25, 2018)](https://www.filfre.net/2018/05/the-dynamic-interactive-narratives-of-dynamix/) – 85 people photographed; production overlapping Rise of the Dragon from 1989; "plot branch" notices; scaled-back design; verdict on writing
 [^ref-42]: [CU Amiga Magazine Issue 023 (January 1992) – Heart of China review (Internet Archive)](https://archive.org/details/cuamiga-magazine-023) – over eighty actors in period costume, filmed in front of white backdrops, shooting "well over a year"; Amiga version 83%
+[^ref-43]: [Sierra Chest – Heart of China (general)](https://www.sierrachest.com/index.php?a=games&id=375&fld=general) – "an upgraded version of the Dynamix Game Development System (DGDS), first used in Rise of the Dragon"; route "from Hong Kong to Chengdu and further to Kathmandu, Istanbul and eventually Paris"; "over 200 hand-painted backgrounds"
