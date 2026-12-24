@@ -33,7 +33,7 @@ That pitch became Gabriel Knight. "I had the idea that a mystery plotline would 
 
 [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] (1993), which Jensen designed, directed and wrote, received high praise from reviewers and was greenlit for a sequel.[^ref-2][^ref-14] [[1995 - The Beast Within - A Gabriel Knight Mystery|The Beast Within: A Gabriel Knight Mystery]] (1995) was produced entirely in full-motion video.[^ref-2] *Computer Gaming World* named it the overall Game of the Year in its June 1996 awards issue, calling it "a clear-cut choice."[^ref-21] Jensen traveled to Germany to research the game's folklore.[^ref-1][^ref-4]
 
-Work on [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] began in 1995, according to a 2007 Game Developer profile; Jensen called it the "hardest of the three Gabriel Knight games" to develop, as the adventure genre was becoming less marketable.[^ref-6] Sources differ on the start date. In a June 1998 developer diary Jensen wrote that she had "now been working on GK3 since December 1996,"[^ref-37] and the Strong Museum of Play's biography says she began designing the third game "the following year" after The Beast Within's 1996 Game of the Year award, that is 1997.[^ref-2] On release in 1999 the press response was mixed: adventure game focused reviewers "viewed the game in a favorable light," while much of the mainstream gaming press "rated the game as little better than average." Old Man Murray's Erik Wolpaw famously called one of its puzzles "genuinely deranged."[^ref-6]
+Work on [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] began in 1995, according to a 2007 Game Developer profile; Jensen called it the "hardest of the three Gabriel Knight games" to develop, as the adventure genre was becoming less marketable.[^ref-6] Sources differ on the start date. In a June 1998 developer diary Jensen wrote that she had "now been working on GK3 since December 1996,"[^ref-37] Jimmy Maher writes that she "officially returned to Sierra in December of 1996" to begin the script and design document,[^ref-39] and the Strong Museum of Play's biography says she began designing the third game "the following year" after The Beast Within's 1996 Game of the Year award, that is 1997.[^ref-2] On release in 1999 the press response was mixed: adventure game focused reviewers "viewed the game in a favorable light," while much of the mainstream gaming press "rated the game as little better than average."[^ref-6] Metacritic's score, based on 19 critic reviews, is 80, "Generally Favorable."[^ref-40] Old Man Murray's Erik Wolpaw famously called one of its puzzles "genuinely deranged."[^ref-6]
 
 ### Oberon Media and Casual Games (2003–2011)
 
@@ -47,7 +47,7 @@ Asked by Adventure Game Hotspot in 2023 whether it was a big adjustment to tailo
 
 On April 5, 2012, Jensen and her husband, composer [[Robert Holmes]], announced their own studio, Pinkerton Road.[^ref-1][^ref-23] Launching it, she told Gamezebo: "I've always been an adventure game designer at heart, and I tried to incorporate as much of that as constraints allowed into my hidden object games." She added: "I think the casual market is ready for meatier material and I think third person adventure games will be a kind of revelation after all the first person HOGs."[^ref-19] After a Kickstarter campaign with more than 5,000 backers, Pinkerton Road's first games, [[2014 - Moebius - Empire Rising|Moebius: Empire Rising]] and [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|Gabriel Knight: Sins of the Fathers – 20th Anniversary Edition]], appeared in 2014.[^ref-2] [[Phoenix Online Studios]] co-developed both with Pinkerton Road. Moebius was published by Phoenix Online Publishing, the studio's publishing label, while Pinkerton Road is listed as the publisher of the Gabriel Knight remake on Steam.[^ref-33][^ref-34][^ref-35] She was also story consultant on Phoenix's [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] (2012–2013).[^ref-1]
 
-The studio did not continue. "It's a shame, because we could have done so much with Pinkerton Road. But if we do any more games, it will be with a publisher who fully finances them," Jensen told Adventure Game Hotspot in 2023.[^ref-10] In a mid-2024 interview she said she had written what was "basically like the first chapter of a new Gabriel Knight story," and that "Now that the licenses are with Microsoft, I think there's at least a chance" of it becoming a full game.[^ref-13] The first chapter, titled "Five Hearts," was released on November 19, 2024.[^ref-22] In a December 2025 episode of the Matt Chat podcast, reported by Multiplayer.it, Jensen described Gabriel Knight 4: Five Hearts as set in Salzburg, with a serial killer who removes his victims' hearts. Multiplayer.it adds that the franchise is held by Microsoft and that the company has so far shown no interest in the project, although she has pitched it more than once.[^ref-38]
+The studio did not continue. "It's a shame, because we could have done so much with Pinkerton Road. But if we do any more games, it will be with a publisher who fully finances them," Jensen told Adventure Game Hotspot in 2023.[^ref-10] In a mid-2024 interview she said she had written what was "basically like the first chapter of a new Gabriel Knight story," and that "Now that the licenses are with Microsoft, I think there's at least a chance" of it becoming a full game.[^ref-13] The first chapter, titled "Five Hearts," was released on November 19, 2024.[^ref-22] In a December 2025 episode of the Matt Chat podcast, reported by Multiplayer.it, Jensen described Gabriel Knight 4: Five Hearts as set in Salzburg, with a serial killer who apparently removes victims' hearts. Multiplayer.it adds that the franchise is held by Microsoft and that the company has so far shown no interest in the project, although she has pitched it more than once.[^ref-38]
 
 ### Novels and Eli Easton
 
@@ -92,24 +92,24 @@ According to the Strong Museum of Play, "Jensen's strong writing skills and exci
 
 ### Casual Games (2003–2011)
 
-Credits per MobyGames:[^ref-14]
+Credits per MobyGames:[^ref-14][^ref-41]
 
 - **2003** — Inspector Parker — Role: Designer
 - **2004** — Inspector Parker in Betrapped! — Role: Designer
 - **2005** — A Series of Unfortunate Events — Role: Designer
 - **2005** — Saints & Sinners Bingo — Role: Creative Director
-- **2007** — Agatha Christie: Death on the Nile — Role: Designer
-- **2007** — Agatha Christie: Peril at End House — Role: Designer
-- **2007** — James Patterson: Women's Murder Club – A Darker Shade of Grey — Role: Designer
-- **2008** — Dr. Lynch: Grave Secrets — Role: Game Designer
+- **2007** — Agatha Christie: Death on the Nile — Role: Designer, Creative Director
+- **2007** — Agatha Christie: Peril at End House — Role: Designer, Creative Director
+- **2007** — James Patterson: Women's Murder Club – A Darker Shade of Grey — Role: Designer, Creative Director
+- **2008** — Dr. Lynch: Grave Secrets — Role: Game Designer, Creative Director
 - **2008** — James Patterson: Women's Murder Club – Death in Scarlet — Role: Game Designer, Creative Director[^ref-32]
-- **2009** — James Patterson: Women's Murder Club – Twice in a Blue Moon — Role: Designer
+- **2009** — James Patterson: Women's Murder Club – Twice in a Blue Moon — Role: Designer, Creative Director
 - **2009** — James Patterson: Women's Murder Club – Games of Passion — Role: Game Designer & Creative Director
 - **2009** — Agatha Christie: Dead Man's Folly — Role: Creative Director
 - **2010** — Agatha Christie: 4:50 from Paddington — Role: Creative Director
 - **2010** — Deadtime Stories — Role: Game Designer/Creative Director
 - **2010** — James Patterson: Women's Murder Club – Little Black Lies — Role: Creative Director
-- **2011** — Charlaine Harris: Dying for Daylight — Role: Game Designer
+- **2011** — Charlaine Harris: Dying for Daylight — Role: Game Designer, Creative Director
 
 ### Post-Sierra Adventures (2010–Present)
 
@@ -152,3 +152,6 @@ Credits per MobyGames:[^ref-14]
 [^ref-36]: [GOG.com: Gabriel Knight: Sins of the Fathers](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers) — GOG v2 changelog (29 October 2026): "Added the Windows version running on ScummVM with its own tuned configuration, booting in SVGA mode"; DOS version on DOSBox in VGA mode; launcher and GOG Game Configurator
 [^ref-37]: [Gabriel Knight 3 Designer Diary 4 (Jane Jensen, June 1998, GK Pages)](http://gkpages.altervista.org/Interviews/DesignerDiaries_04.html) — "I myself have now been working on GK3 since December 1996"
 [^ref-38]: [Multiplayer.it: Gabriel Knight 4 è un progetto già avviato dall'autrice Jane Jensen](https://multiplayer.it/notizie/gabriel-knight-4-e-un-progetto-gia-avviato-dallautrice-jane-jensen-che-spera-di-poterlo-concludere.html) — Giorgio Melani, December 7, 2025; reports Jensen on the Matt Chat podcast: Gabriel Knight 4: Five Hearts set in Salzburg; Microsoft has shown no interest so far
+[^ref-39]: [The Digital Antiquarian: Gabriel Knight 3](https://www.filfre.net/2026/02/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned/) — Jimmy Maher, February 20, 2026
+[^ref-40]: [Metacritic: Gabriel Knight 3](https://www.metacritic.com/game/gabriel-knight-3-blood-of-the-sacred-blood-of-th/) — Metascore 80, "Generally Favorable," 19 critic reviews
+[^ref-41]: [MobyGames: Jane Jensen credits](https://www.mobygames.com/person/2199/jane-jensen/credits/) — Credits by role, including Creative Director (111 credits on 43 games, December 2026)
