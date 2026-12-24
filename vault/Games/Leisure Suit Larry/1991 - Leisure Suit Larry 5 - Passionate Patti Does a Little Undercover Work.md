@@ -25,7 +25,7 @@ tags: [1990s, adventure, al-lowe, leisure-suit-larry, sci, sierra]
 
 Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work, released in 1991 (September 7 according to Wikipedia and the Sierra Wiki[^ref-4][^ref-15]; the Sierra Chest gives 1991-09-11 as the first release date[^ref-16]), stands as the fourth entry in Al Lowe's infamous adventure series[^ref-4]. Despite being numbered as the fifth game, there was never a Leisure Suit Larry 4; skipping it served both as a joke and as a way to continue the plot[^ref-16][^ref-14]. It was the first new Larry adventure to drop the text parser for an icon-based point-and-click interface, following the VGA remake of the first game, released shortly before it, which had made the same switch[^ref-12][^ref-16][^ref-3].
 
-This adventure game alternates control between series protagonist Larry Laffer and Passionate Patti, each following separate storylines that eventually converge[^ref-4][^ref-14]. Larry's boss sends him out to find women for the company's new show, "America's Sexiest Home Videos", while Patti goes undercover for the FBI on a case that leads to the villain Julius Biggs[^ref-4][^ref-14]. IMDb trivia and the Sierra Wiki both report that Al Lowe intended the game as an "interactive cartoon", and give that as the reason neither character can die[^ref-6][^ref-15].
+This adventure game alternates control between series protagonist Larry Laffer and Passionate Patti, each following separate storylines that eventually converge[^ref-4][^ref-14]. Larry's boss sends him out to find women for the company's new show, "America's Sexiest Home Videos", while Patti goes undercover for the FBI on a case that leads to the villain, Julius Bigg[^ref-20][^ref-56]. IMDb trivia and the Sierra Wiki both report that Al Lowe intended the game as an "interactive cartoon", and give that as the reason neither character can die[^ref-6][^ref-15].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-7]
@@ -41,9 +41,9 @@ This adventure game alternates control between series protagonist Larry Laffer a
 
 ## Story Summary
 
-The plot begins with Larry Laffer being assigned a dream job: traveling across the United States to find and secretly film three of America's sexiest women for his company's show[^ref-16][^ref-14]. His boss, Silas Scruemall of PornProdCorp, sends him after three candidates for "America's Sexiest Home Videos": Michelle Milken, a junk bond dealer in New York City; Lana Luscious, a professional mud wrestler in Atlantic City; and Chi Chi Lambada, a dental hygienist in Miami[^ref-4][^ref-7]. The boss's logic is that a woman willing to go with someone as hapless as Larry must be ideal for the show[^ref-14]. Meanwhile, the FBI Inspector Desmond recruits Passionate Patti to go undercover and find out how organized crime has infiltrated the entertainment industry through subliminal messages hidden in rock and rap recordings; her targets are Des Rever Records in Baltimore and K-RAP Radio in Philadelphia[^ref-4].
+The plot begins with Larry Laffer being assigned a dream job: traveling across the United States to find and secretly film three of America's sexiest women for his company's show[^ref-16][^ref-14]. His boss, Silas Scruemall of PornProdCorp, sends him after three candidates for "America's Sexiest Home Videos": Michelle Milken, a junk bond dealer in New York City; Lana Luscious, a professional mud wrestler in Atlantic City; and Chi Chi Lambada, a dental hygienist in Miami[^ref-4][^ref-7]. The boss's logic is that a woman willing to go with someone as hapless as Larry must be ideal for the show[^ref-14]. Meanwhile, FBI Inspector Desmond recruits Passionate Patti to go undercover and find out how organized crime has infiltrated the entertainment industry through subliminal messages hidden in rock and rap recordings; her targets are Des Rever Records in Baltimore and K-RAP Radio in Philadelphia[^ref-4].
 
-The game's premise cleverly incorporates the mystery of the missing Leisure Suit Larry 4 into its narrative. Larry has supposedly forgotten his fourth adventure due to amnesia caused by the villainous Julius Biggs, who stole the "missing floppies" containing the fourth game[^ref-4][^ref-15]. This tongue-in-cheek explanation became part of the series mythology, with Larry 4 from then on referred to as "The Case of the Missing Floppies"[^ref-16].
+The game's premise cleverly incorporates the mystery of the missing Leisure Suit Larry 4 into its narrative. Larry has supposedly forgotten his fourth adventure due to amnesia caused by the villainous Julius Bigg, who stole the "missing floppies" containing the fourth game[^ref-4][^ref-15]. (Al Lowe's design document writes "Mr. Bigg";[^ref-56] Wikipedia and the Sierra Wiki spell the name "Biggs".) This tongue-in-cheek explanation became part of the series mythology, with Larry 4 from then on referred to as "The Case of the Missing Floppies"[^ref-16].
 
 ## Gameplay
 
@@ -63,7 +63,7 @@ Neither character can die, and unwinnable states are very rare[^ref-12]. As one 
 
 Reviewers found the puzzles easy: Adventure Classic Gaming rated the difficulty 1 of 5 ("Trivial")[^ref-7], and one walkthrough site calls the game "very enjoyable although a little easier than previous adventure games"[^ref-24]. One walkthrough author observed, "Larry 5 is the only adventure game I ever played without actually solving even ONE of the puzzles. Basically everything is optional except the introduction and the ending part"[^ref-5].
 
-The complete game is worth 1,000 points, though many items and puzzles are optional and don't affect progression[^ref-25]. This departure from traditional adventure game design led to criticism that the experience felt more like "clicking the up & down arrows on a notepad window to scroll a story up & down" rather than engaging puzzle-solving[^ref-26].
+The complete game is worth 1,000 points, though many items and puzzles are optional and don't affect progression[^ref-25][^ref-15]. This departure from traditional adventure game design led to criticism that the experience felt more like "clicking the up & down arrows on a notepad window to scroll a story up & down" rather than engaging puzzle-solving[^ref-26].
 
 ## Reception
 
@@ -105,11 +105,11 @@ Some MobyGames user reviews are harsh, with one reviewer stating "Larry 5 is una
 
 Al Lowe originally intended the Leisure Suit Larry series to be a trilogy ending with Larry 3[^ref-1]. When pressured to continue the series, he faced a creative challenge since Larry 3's ending had seemingly concluded the character's story arc[^ref-45]. His solution, as Just Games Retro puts it: "Don't make Larry 4. Skip to Larry 5."[^ref-28]
 
-This decision solved what Lowe called the "mind share problem" - how to grab people's attention and make them wonder if they had missed something[^ref-45]. The concept was incorporated into the game's plot, with Larry suffering from amnesia about his "fourth adventure" due to the villainous actions of Julius Biggs[^ref-15].
+This decision solved what Lowe called the "mind share problem": how to grab people's attention and make them wonder if they had missed something[^ref-45]. The concept was incorporated into the game's plot, with Larry suffering from amnesia about his "fourth adventure" due to the villainous actions of Julius Bigg[^ref-15].
 
 ### Production
 
-The game was developed using Sierra's SCI1 engine[^ref-12]. Like the VGA remake of the first game, released shortly before it, Larry 5's 256-colour version uses VGA graphics[^ref-16][^ref-7][^ref-55]. The production team included creative director Bill Davis alongside Al Lowe, producer Guruka Singh Khalsa, programmer Brian K. Hughes, and artist Jane Cardinal[^ref-4]. [[Andy Hoyos]] is credited under Graphics / Artwork and for Production[^ref-50][^ref-15].
+Al Lowe has published the game's design document on his website, noting that at some point he stopped updating such documents and made changes directly in the code[^ref-56][^ref-57]. The game was developed using Sierra's SCI1 engine[^ref-12]. Like the VGA remake of the first game, released shortly before it, Larry 5's 256-colour version uses VGA graphics[^ref-16][^ref-7][^ref-55]. The production team included creative director Bill Davis alongside Al Lowe, producer Guruka Singh Khalsa, programmer Brian K. Hughes, and artist Jane Cardinal[^ref-4]. [[Andy Hoyos]] is credited under Graphics / Artwork and for Production[^ref-50][^ref-15].
 
 Adventure Classic Gaming describes the game's original score as the work of "Emmy nominee and Hollywood composer Craig Safan, whose credits include the Cheers TV show, The Last Starfighter, and A Nightmare on Elm Street 4"[^ref-7]. The Sierra Wiki's credits list "Music: Christopher Braymen, Al Lowe, Craig Safan" and "Music / Sound Programming: Mark Seibert"[^ref-15]; MobyGames' credits name the same three composers (Christopher G. Braymen, Al Lowe, Craig Safan) and Mark Seibert[^ref-50], and VGMrips credits Al Lowe, Chris Braymen and Craig Safan[^ref-52]. The soundtrack was later preserved digitally, featuring Roland MT-32 score with Sound Canvas enhancements[^ref-31].
 
@@ -128,7 +128,7 @@ Adventure Classic Gaming describes the game's original score as the work of "Emm
 
 ### Technical Achievements
 
-According to Adventure Classic Gaming, all of the game's graphics were hand-painted and then digitized[^ref-7]. The move to Sierra's icon-based interface had unexpected consequences for gameplay difficulty[^ref-3].
+According to Adventure Classic Gaming, all of the game's graphics were hand-painted and then digitized[^ref-7].
 
 The game included copy protection through its airline booking system, requiring players to look up Aerodork Airline ticket codes in the game's documentation[^ref-32].
 
@@ -240,3 +240,5 @@ The Sierra Chest lists the game as included in Leisure Suit Larry's Greatest Hit
 [^ref-53]: [Sierra Help – Leisure Suit Larry 5 Help](https://sierrahelp.com/Games/LeisureSuitLarry/LSL5Help.html) – Installer system-test crash, hidden setup window on Windows XP
 [^ref-54]: [Sierra Help – Leisure Suit Larry Easter Eggs](https://sierrahelp.com/Misc/EasterEggs/LSLEasterEggs.html) – Leisure Suit Larry 5 entries
 [^ref-55]: [MobyGames – Leisure Suit Larry 5 trivia](https://www.mobygames.com/game/408/leisure-suit-larry-5-passionate-patti-does-a-little-undercover-w/trivia/) – Four packages: 16-colour (EGA, MCGA, VGA, Tandy/PCjr) and 256-colour (MCGA, VGA); awards (Enchanted Realms, Amiga Joker, GameStar); U.S. Sprint line
+[^ref-56]: [Al Lowe – Larry 5 design document (PDF)](https://allowe.com/gamedesign/Larry5%20Design.pdf) – 86-page design; names the villain "Mr. Bigg"
+[^ref-57]: [Al Lowe – Game Designs](https://allowe.com/games/game-designs.html) – "I stopped updating the design document as changes were made and we just made the changes directly into the code"
