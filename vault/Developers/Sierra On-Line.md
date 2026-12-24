@@ -6,11 +6,11 @@ defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 notable_games: ["King's Quest", "Space Quest", "Leisure Suit Larry"]
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: "2026-12-09"
+last_updated: '2026-12-24'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -24,7 +24,7 @@ Sierra was independent for seventeen years. CUC International bought it in 1996,
 
 Ken Williams, a Los Angeles programmer, and his wife Roberta founded the company as On-Line Systems in 1979, in Simi Valley, California.[^ref-9][^ref-7] Ken had come across text adventures on a remote mainframe. Roberta was soon "hooked on an early text-only, interactive game called Colossal Cave" and wanted to add graphics to the form.[^ref-7] She wrote Mystery House, and Ken wrote the code. Released by mail order in May 1980, it was the first computer adventure game to have graphics.[^ref-7][^ref-9] Roberta "stuffed disks into ziplock bags along with an instruction sheet run off at a copy shop."[^ref-15] Gale's company history gives more than 3,000 copies in the first six months.[^ref-7] Ken Williams recalled in 1995: "Our goal was to sell 10,000 copies. ... We wound up selling a LOT more than 10,000 copies."[^ref-57]
 
-More Hi-Res Adventures followed. The Wizard and the Princess sold more than 60,000 copies and offered color graphics.[^ref-7] Time Zone (1982) shipped on six double-sided floppy disks.[^ref-46] By August 1980, Ken Williams recalled, the company had moved near Yosemite; Gale places it in Oakhurst, California, that year.[^ref-57][^ref-7] It was renamed Sierra On-Line in 1982, after the nearby Sierra Nevada.[^ref-9][^ref-10] With the Mystery House profits, the Williamses moved to Oakhurst, California.[^ref-15] In 1983, at investors' urging, Sierra began making cartridges for early Atari game machines. Gale calls the result a "disaster" that forced Sierra to cut its staff from 120 to 30.[^ref-7]
+More Hi-Res Adventures followed. The Wizard and the Princess sold more than 60,000 copies and offered color graphics.[^ref-7] Time Zone (1982) shipped on six double-sided floppy disks.[^ref-46] Ken Williams recalled that by August 1980 the company had moved near Yosemite.[^ref-57] HistoryLink says the family moved to Coarsegold in October 1980 and opened the company's first official headquarters in nearby Oakhurst on December 1, 1980;[^ref-63] Gale also places the company in Oakhurst that year.[^ref-7] It was renamed Sierra On-Line in 1982, after the nearby Sierra Nevada.[^ref-9][^ref-10] With the Mystery House profits, the Williamses moved to Oakhurst, California.[^ref-15] In 1983, at investors' urging, Sierra began making cartridges for early Atari game machines. Gale calls the result a "disaster" that forced Sierra to cut its staff from 120 to 30.[^ref-7]
 
 ### The Golden Age of Adventure Games
 
@@ -56,7 +56,7 @@ Scott Murphy, a Space Quest designer, coined the name "Chainsaw Monday".[^ref-39
 
 ### Final Years
 
-Sierra kept publishing other studios' games, including Relic Entertainment's Homeworld in September 1999.[^ref-9] Havas became Vivendi Universal Publishing after the 2000 Vivendi–Seagram merger. Gale dates the rename to early 2001.[^ref-9][^ref-7] In August 2001[^ref-9] Sierra closed its Dynamix studio in Eugene, Oregon, with layoffs of 97 Dynamix employees.[^ref-64] Wikipedia separately reports layoffs of 148 employees at the company headquarters in Bellevue as part of the same August 2001 reorganization.[^ref-9] On February 19, 2002, Sierra On-Line announced its name change to Sierra Entertainment.[^ref-9] In May 2004 Vivendi shut Impressions and Papyrus.[^ref-67] By June 2004 it had closed the Bellevue office, and in August 2004 Sierra was formally disestablished as a company and re-formed as a division.[^ref-9]
+Sierra kept publishing other studios' games, including Relic Entertainment's Homeworld in September 1999.[^ref-9] Havas became Vivendi Universal Publishing after the 2000 Vivendi–Seagram merger. Gale dates the rename to early 2001.[^ref-9][^ref-7] In August 2001[^ref-9] Sierra closed its Dynamix studio in Eugene, Oregon, with layoffs of 97 Dynamix employees.[^ref-64] Sierra's August 14, 2001 announcement also eliminated another 148 positions at its Bellevue office.[^ref-69][^ref-9] On February 19, 2002, Sierra On-Line announced its name change to Sierra Entertainment.[^ref-9] In May 2004 Vivendi shut Impressions and Papyrus.[^ref-67] By June 2004 it had closed the Bellevue office, and in August 2004 Sierra was formally disestablished as a company and re-formed as a division.[^ref-9]
 
 Vivendi Games merged with Activision to form Activision Blizzard on July 9, 2008.[^ref-51] Sierra was shut down later that year.[^ref-9]
 
@@ -268,9 +268,10 @@ The Digital Antiquarian notes that after 1999, "surprisingly few of the prominen
 [^ref-60]: [InterAction Magazine, Vol. VI No. 4 (Spring 1994), Internet Archive](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_4_Spring_1994_1994_Sierra_On-Line_US) — "several units are now in the middle of relocating from California to Washington"; new Corporate Offices at 146th Place SE, Bellevue
 [^ref-61]: [Sierra On-Line Form 10-K for fiscal 1996 (SEC EDGAR, Wayback copy)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — Period ending March 31, 1996, filed July 1, 1996: Phantasmagoria "More than 600,000 copies of this product have been sold"; Note 2: Coktel acquired October 29, 1993 for approximately $5,332,000; Inspiration merger June 20, 1995 (730,352 shares); Papyrus merger November 30, 1995 (1,169,404 shares); merger agreement with CUC "dated as of February 19, 1996"
 [^ref-62]: [Sierra On-Line Form 10-Q for the quarter ended June 30, 1995 (SEC EDGAR, Wayback copy)](https://web.archive.org/web/20180917034309/https://www.sec.gov/Archives/edgar/data/724991/0000891020-95-000357.txt) — "On July 6, 1992, the Company acquired Bright Star ... for an initial purchase price of $1,000,000 plus transaction costs of $87,000"
-[^ref-63]: [HistoryLink - Williams, Roberta Lynn (b. 1953)](https://www.historylink.org/File/20912) — acquisition "completed on July 26, 1996"
+[^ref-63]: [HistoryLink - Williams, Roberta Lynn (b. 1953)](https://www.historylink.org/File/20912) — acquisition "completed on July 26, 1996"; "On December 1, 1980, they opened their first official headquarters in Oakhurst"
 [^ref-64]: [GameSpot - Sierra closes Dynamix (Wayback copy)](https://web.archive.org/web/20190718152841/https://www.gamespot.com/articles/sierra-closes-dynamix/1100-2804068/) — "The closure includes lay-offs for 97 Dynamix employees"
 [^ref-65]: [Guinness World Records - Best-selling videogame sleeper hit](https://www.guinnessworldrecords.com/world-records/88873-best-selling-videogame-sleeper-hit) — "sold just 2,000 copies in the first month ... over the first year, went onto sell 250,000 copies"
 [^ref-66]: [Al Lowe - Biography](https://allowe.com/al/bio1.html) — Leisure Suit Larry "spawned a new computer gaming genre of 'adult' titles"
 [^ref-67]: [CNN/Money - Vivendi cuts 40 percent of U.S. gaming workforce (Wayback, June 21, 2004)](https://web.archive.org/web/20050306231307/http://money.cnn.com/2004/06/21/technology/vugames/index.htm) — "The job cuts follow the May shutdown of a pair of longtime development studios. Papyrus Studios ... and Impressions Games ... were closed last month"
 [^ref-68]: [Adventure Classic Gaming – Interview with Roberta Williams (July 2006, Wayback)](https://web.archive.org/web/20130310053850/http://www.adventureclassicgaming.com/index.php/site/interviews/198/) — Phantasmagoria "sold more than a million copies in less than a year"
+[^ref-69]: [Sierra On-Line Announces Reorganization (press release, August 14, 2001; Stomped.com copy via Wayback)](https://web.archive.org/web/20011215113350/http://www.stomped.com/published/redwood997819940_1_1.html) — "In total, 97 positions will be eliminated with the closing of Dynamix, and another 148 will be eliminated in Sierra's Bellevue office"
