@@ -10,7 +10,7 @@ series: Hoyle Casino
 engine: Unknown
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-24'
 description: Hoyle Casino 2006 is a casino simulation for Windows PC, released in
   the US on September 27, 2005 by Encore Software, with more than 500 variants of
   16 casino games.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 2006
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ Hoyle Casino 2006 has no traditional puzzles; play consists of the casino games 
 
 ### Contemporary Reviews
 
-Game Over Online reviewed the game: Lawrence Wong's review, dated October 10, 2005, gave it 65% and judged that "Hoyle Casino 2006 is decent at everything but master of none"[^ref-26]. He credited the persona creation ("customizable portraits and voice") as a traditional Hoyle feature and said the included tutorials "do a good job in explaining the mechanics but aren't really guides to gambling success", while noting that "Notably missing in the game is some functionality to connect online"[^ref-26]. IGN lists the game without a review score ("NR")[^ref-8], GameSpot gave it no score of its own ("No Rating")[^ref-22], and Metacritic shows no critic reviews or aggregated score ("tbd")[^ref-3]. GameSpot's archived page showed a user score of 7.7 from 54 votes[^ref-22]. Its single player review, posted by user BAMFactor on July 16, 2006 with a 9.0, called it "The only casino game out so far that gets it right. A dizzying selection of casino games and excellent instruction."[^ref-23] GameZone's review of August 22, 2005 gave it 7.5 ("Good") overall, with Gameplay 8.0, Graphics 7.0, Sound 7.0 and Concept 7.0, and a Difficulty rating of "Medium"[^ref-28]. It judged the Hoyle games "a lot of bang for the buck" but found "not enough in the way of new content to justify releasing a new version every year", advising owners of the 2004 or 3D edition against the $30 upgrade[^ref-28]. On GameFAQs, the game's user product rating is "Flawless", based on a single rating[^ref-1].
+Game Over Online reviewed the game: Lawrence Wong's review, dated October 10, 2005, gave it 65% and judged that "Hoyle Casino 2006 is decent at everything but master of none"[^ref-26]. The review credited the persona creation ("customizable portraits and voice") as a traditional Hoyle feature and said the included tutorials "do a good job in explaining the mechanics but aren't really guides to gambling success", while noting that "Notably missing in the game is some functionality to connect online"[^ref-26]. IGN lists the game without a review score ("NR")[^ref-8], GameSpot gave it no score of its own ("No Rating")[^ref-22], and Metacritic shows no critic reviews or aggregated score ("tbd")[^ref-3]. GameSpot showed a user score of 7.7 from 54 votes[^ref-22]. Its single player review, posted by user BAMFactor on July 16, 2006 with a 9.0, called it "The only casino game out so far that gets it right. A dizzying selection of casino games and excellent instruction."[^ref-23] GameZone's review of August 22, 2005 gave it 7.5 ("Good") overall, with Gameplay 8.0, Graphics 7.0, Sound 7.0 and Concept 7.0, and a Difficulty rating of "Medium"[^ref-28]. It judged the Hoyle games "a lot of bang for the buck" but found "not enough in the way of new content to justify releasing a new version every year", advising owners of the 2004 or 3D edition against the $30 upgrade[^ref-28]. On GameFAQs, the game's user product rating is "Flawless", based on a single rating[^ref-1].
 
 ### Modern Assessment
 
@@ -134,7 +134,7 @@ No information regarding cut content or removed features is available in researc
 | Initial Release | September 27, 2005 | Windows PC | US retail release, Encore Software[^ref-1][^ref-16] |
 | Alternate Date | August 10, 2005 | Windows PC | Initial release date listed by IGN[^ref-8] |
 | Amazon listing | August 1, 2005 | Windows PC | Amazon.com "Date First Available" (a catalog date, not necessarily a release date); manufacturer Encore Software, item model number 20586[^ref-27] |
-| Trial | December 2006 | Windows PC | Encore's Hoyle site offered a 60-minute full-featured trial (412 MB download), with the full version at $19.99[^ref-20] |
+| Trial | By February 2006 | Windows PC | Encore's product page offered a free trial of the full game;[^ref-18] in December 2006 its Hoyle site described it as a 60-minute full-featured trial (412 MB download), with the full version at $19.99[^ref-20] |
 
 Wikipedia lists the following Hoyle Casino editions; its list does not include Hoyle Casino 2006 itself[^ref-4]:
 
@@ -156,7 +156,7 @@ Wikipedia lists the following Hoyle Casino editions; its list does not include H
 | Hoyle Casino Collection series | 2012–2015 |
 | Hoyle Official Casino Games Collection (re-released as Encore Casino Games Collection, 2019) | 2016 |
 
-GameSpy separately lists a Hoyle Casino [2005], developed and published by Sierra and released in the US on December 1, 2004[^ref-17]. Within this vault, the neighbouring Hoyle Casino entries are [[2004 - Hoyle Casino]] and [[2007 - Hoyle Casino]].
+GameSpy separately lists a Hoyle Casino [2005], developed and published by Sierra and released in the US on December 1, 2004[^ref-17]. Within this vault, the neighbouring Hoyle Casino entries are [[2005 - Hoyle Casino 3D]] and [[2007 - Hoyle Casino]].
 
 ### Technical Issues
 
@@ -164,7 +164,6 @@ No specific technical issues have been documented for Hoyle Casino 2006 in avail
 
 ### Easter Eggs and Trivia
 
-- GameFAQs' product description uses the Hoyle tagline "The official name in gaming"[^ref-16]
 - The Hoyle Casino series is set in a virtual Las Vegas casino[^ref-4]
 - Although released in September 2005, GameFAQs' product description bills the game as "New for 2006"[^ref-16]
 
