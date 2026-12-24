@@ -80,7 +80,7 @@ Tunnell produced [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toon
 
 ### Rise of the Dragon (1990)
 
-[[1990 - Rise of the Dragon|Rise of the Dragon]] drew on Tunnell's cinematic influences, particularly Blade Runner and William Gibson's cyberpunk works.[^ref-7] MobyGames credits him with its design.[^ref-8]
+[[1990 - Rise of the Dragon|Rise of the Dragon]] drew on Tunnell's cinematic influences, particularly Blade Runner and William Gibson's cyberpunk works.[^ref-7] MobyGames credits him as its designer and director.[^ref-35]
 
 Tunnell had mixed feelings about the work: "The funny thing is, I never considered RoD my best work. After Willy Beamish, I moved on to other game types at JTP. I felt frustrated with the adventure game as a method of making fun games and telling great stories. Years later, I truly miss adventure games, and realize that the Dynamix adventure games were pretty good."[^ref-3]
 
@@ -128,7 +128,7 @@ Roles follow MobyGames' credits (Wayback copy, 2016) unless noted; where MobyGam
 - **1989** — [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]] — Role: Executive Producer, Documentation, Cast
 - **1990** — [[1990 - Stellar 7|Stellar 7]] — Role: Co-Producer (1990 DOS release)[^ref-29]
 - **1990** — [[1990 - Red Baron|Red Baron]] — Role: Executive Producer[^ref-28]
-- **1990** — [[1990 - Rise of the Dragon|Rise of the Dragon]] — Role: Design (MobyGames); director per Kevin Ryan, and "hands-on director and designer" per Tunnell[^ref-6][^ref-5]
+- **1990** — [[1990 - Rise of the Dragon|Rise of the Dragon]] — Role: Designer and Director (MobyGames[^ref-35]); director per Kevin Ryan, and "hands-on director and designer" per Tunnell[^ref-6][^ref-5]
 - **1991** — [[1991 - Heart of China|Heart of China]] — Role: Designer and Director, Original Story
 - **1991** — [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Role: Director
 
@@ -209,3 +209,4 @@ Special Thanks only (not production roles): Take a Break! Crosswords (1992), [[1
 [^ref-32]: [MobyGames - Dynamix, Inc. (Wayback, June 2023)](https://web.archive.org/web/20230606025610/https://www.mobygames.com/company/42/dynamix-inc/) — "expanding from around 30 people to more than 100 in 1993"
 [^ref-33]: [Wikipedia - Dynamix](https://en.wikipedia.org/wiki/Dynamix) — Studio "closed by Sierra On-Line on August 14, 2001, as part of Sierra's restructuring under Vivendi Universal Interactive Publishing"
 [^ref-34]: [MobyGames - CyberGladiators credits](https://www.mobygames.com/game/2858/cybergladiators/credits/) — "Executive Producer: Jeffrey Tunnell"
+[^ref-35]: [MobyGames – Rise of the Dragon credits](https://www.mobygames.com/game/98/rise-of-the-dragon/credits/) — DOS credits: "Designer and Director Jeffrey Tunnell"

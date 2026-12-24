@@ -10,7 +10,7 @@ series: Dynamix Adventures
 engine: Dynamix Game Development System (DGDS)
 protagonist: William 'Blade' Hunter
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 description: Rise of the Dragon is a cyberpunk graphic adventure game developed by
   Dynamix and published by Sierra On-Line in 1990. Set in a dystopian Los Angeles
   in 2053, it follows former police detective William 'Blade' Hunter as he investigates
@@ -19,7 +19,7 @@ tags: [1990s, adventure, dgds, dynamix, dynamix-adventures, sierra]
 ---
 # Rise of the Dragon
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -59,7 +59,7 @@ Throughout his investigation, Blade must navigate complex relationships, includi
 
 Rise of the Dragon shows each room roughly from Blade's perspective, with a point-and-click interface.[^ref-2] In 1996 *Computer Gaming World* credited it with pioneering the use of "a dynamic, hot-spotted map" as the game world's travel interface.[^ref-8] The cursor changes when it is moved over an object, area or person Blade can interact with,[^ref-11] becoming, for example, an arrow to go to another room or a magnifying glass for a closer look.[^ref-2] *Computer Gaming World* liked its non-text parser interface,[^ref-2] and The Digital Antiquarian likens the art to "a glossy, stylized graphic novel."[^ref-16]
 
-The game came packaged with a comic book that continues where the introduction leaves off, providing additional context for the story.[^ref-44] Players have a VidPhone, "sort of an answering machine with pictures."[^ref-48] The interface shared similarities with other Dynamix adventure games like Heart of China and The Adventures of Willy Beamish, all built on the same DGDS engine.[^ref-3]
+The game came packaged with a comic book that continues where the introduction leaves off, providing additional context for the story.[^ref-44] Players have a VidPhone, "sort of an answering machine with pictures."[^ref-48] Heart of China and The Adventures of Willy Beamish were later built on the same DGDS engine.[^ref-45]
 
 ### Structure and Progression
 
@@ -104,7 +104,7 @@ Modern critics have also addressed problematic elements. Jimmy Maher of The Digi
 **Aggregate Scores:**
 - **MobyGames:** 77% (39 critic ratings); players 3.8/5 (94 ratings)[^ref-44]
 - **IMDB:** 8.3/10 (75 ratings)[^ref-9]
-- **GOG.com:** 3.9/5 (13 reviews)[^ref-33]
+- **GOG.com:** 3.9/5 (14 reviews, December 2026)[^ref-33]
 - **Adventure Gamers:** 2.5/5 stars[^ref-25]
 
 ## Development
@@ -119,11 +119,11 @@ Tunnell and David Selle's concept was inspired by Ridley Scott's Blade Runner an
 
 Development required an estimated 11,000 man-hours to complete.[^ref-47] The production utilized photography, lighting facilities, color scanning, and image processing to create game assets.[^ref-3] Veteran comic-book illustrator Robert Caracol, who had joined Dynamix from Dark Horse Comics, drew most of the scenery with pen and ink for digitization.[^ref-16][^ref-47] Art direction was handled by Randy Dersham.[^ref-47]
 
-The Dynamix wiki says the game appears to have been coded in Turbo C++; it was built using the Dynamix Game Development System (DGDS), which would later be used for Heart of China and The Adventures of Willy Beamish.[^ref-3] The Dynamix wiki says the company created DGDS for this game, building on the tools used for *David Wolf: Secret Agent*,[^ref-3] and ScummVM calls Rise of the Dragon the first of a small number of games built on the engine.[^ref-42] Sources disagree on the scene count. The Dynamix wiki says the game ended up with 105 scenes, 12,500 individual animations, and 26,000 pieces of text;[^ref-3] Retro365 gives the same animation and text figures but "over 80 scenes";[^ref-47] GOG's store page says "Over 85 scenes and location",[^ref-33] and Amiga Power counted "85 detail-packed locations".[^ref-48]
+The Dynamix wiki says the game appears to have been coded in Turbo C++; it was built using the Dynamix Game Development System (DGDS), which would later be used for Heart of China and The Adventures of Willy Beamish.[^ref-3][^ref-45] The Dynamix wiki says the company created DGDS for this game, building on the tools used for *David Wolf: Secret Agent*,[^ref-3] and ScummVM calls Rise of the Dragon the first of a small number of games built on the engine.[^ref-42] Sources disagree on the scene count. The Dynamix wiki says the game ended up with 105 scenes, 12,500 individual animations, and 26,000 pieces of text;[^ref-3] Retro365 gives the same animation and text figures but "over 80 scenes";[^ref-47] GOG's store page says "Over 85 scenes and location",[^ref-33] and Amiga Power counted "85 detail-packed locations".[^ref-48]
 
 **Development Credits:**[^ref-3]
 - **Designer and Director:** Jeff Tunnell
-- **Co-Director:** Alan McKean (per Wikipedia's infobox; MobyGames credits him as Audio Director)[^ref-2][^ref-54]
+- **Co-Director:** Alan McKean (per Wikipedia's infobox; MobyGames lists McKean as Audio Director)[^ref-2][^ref-54]
 - **Original Story:** David Selle, Jeff Tunnell
 - **Dialogue and Text:** Jerry Luttrell, David Selle
 - **Art Direction:** [[Randy Dersham]]
@@ -201,7 +201,7 @@ Rise of the Dragon offers different paths leading to multiple possible endings.[
 
 ## Voice Cast
 
-The Sega CD version added voice acting; the Dynamix wiki lists the English cast as uncredited,[^ref-2][^ref-3] though Sierra Chest notes that many gamers prefer the original VGA release because of the Sega CD's more limited color range.[^ref-45]
+The Sega CD version added voice acting, and the Dynamix wiki lists the English cast as uncredited.[^ref-2][^ref-3] Sierra Chest notes that many gamers prefer the original VGA release because of the Sega CD's more limited color range.[^ref-45]
 
 | Character | Voice Actor |
 |-----------|-------------|
