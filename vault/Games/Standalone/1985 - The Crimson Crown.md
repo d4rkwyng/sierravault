@@ -10,7 +10,7 @@ series: Transylvania
 engine: COMPREHEND
 protagonist: The Hero of Transylvania
 sierra_lineage: Third-Party Published
-last_updated: '2026-12-14'
+last_updated: '2026-12-24'
 description: 'The Crimson Crown (Transylvania II), Antonio Antiochia''s 1985 illustrated
   text adventure for Polarware and the sequel to Transylvania, with an IBM PC port
   by Dynamix.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, sierra, transylvania]
 ---
 # The Crimson Crown
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -57,7 +57,7 @@ Input is by keyboard.[^ref-1] The COMPREHEND engine handles the parser. Giant Bo
 
 ### Structure and Progression
 
-The game is split into two parts, and the Digital Antiquarian calls it effectively two adventure games, one on each side of its disk, with a bottleneck at the midpoint where the player loses their inventory and is moved to an entirely new area.[^ref-27] The first half takes place in much the same world as the first *Transylvania*.[^ref-7][^ref-10] One retrospective reviewer estimated that there are there are no more than 30 screens in either Transylvania or The Crimson Crown.[^ref-15] Most of the gameplay is item collection and backtracking.[^ref-16] Players have to say which character should perform an action, because Princess Sabrina and Prince Erik have abilities the hero lacks.[^ref-16]
+The game is split into two parts, and the Digital Antiquarian calls it effectively two adventure games, one on each side of its disk, with a bottleneck at the midpoint where the player loses their inventory and is moved to an entirely new area.[^ref-27] The first half takes place in much the same world as the first *Transylvania*.[^ref-7][^ref-10] One retrospective reviewer estimated that there are no more than 30 screens in either Transylvania or The Crimson Crown.[^ref-15] Most of the gameplay is item collection and backtracking.[^ref-16] Players have to say which character should perform an action, because Princess Sabrina and Prince Erik have abilities the hero lacks.[^ref-16][^ref-1]
 
 The main goal is to reach and defeat the Vampire Lord Drakul before he unlocks the secrets of the Crimson Crown.[^ref-1] Players must:
 
@@ -77,13 +77,13 @@ The copy protection is part of the gameplay. A Gryphon tells the player to answe
 
 *Page 6* (issue 20, March/April 1986) reviewed the Atari ST version, priced at £39.95 and requiring a colour monitor. The reviewer called it "an interesting adventure but it is not in the class of Infocom" and noted that the mouse is used for movement, loading, saving and quitting. The graphics were "good, but no better than on an 8-bit system" and "hardly live up to the box description of 'beautifully detailed'". The review concluded: "Definitely one for Adventure addicts but Graphics freaks should wait awhile."[^ref-28]
 
-*Antic*'s April 1986 "ST Product News" reviewed the Atari ST version at $34.95 alongside Transylvania. Mike Fleischmann rated The Crimson Crown "definitely harder" than Transylvania, "especially if you have trouble with riddles," and found its screens "somewhat superior". He wrote that the Comprehend parser "has a vocabulary of over 1,000 words" and understood what he wanted "about 80 percent of the time".[^ref-32]
+*Antic*'s April 1986 "ST Product News" reviewed the Atari ST version at $34.95 alongside Transylvania. Mike Fleischmann rated The Crimson Crown "definitely harder" than Transylvania, "especially if you have trouble with riddles," and found its screens "somewhat superior". Fleischmann wrote that the Comprehend parser "has a vocabulary of over 1,000 words" and understood what he wanted "about 80 percent of the time".[^ref-32]
 
 Period scans also show the game on sale. A Polarware advertisement in *Antic* (May 1986) promoted The Crimson Crown among its "Interactive Novels", advertising their "stunning graphics", and a mail-order discounter in the same issue listed "Crimson Crown 520ST" for the Atari ST at $25.[^ref-25]
 
 ### Modern Assessment
 
-Modern retrospectives are mixed. Alex Bevilacqua gave the game 40%. He criticized its heavy reliance on item collection and backtracking, found its loop of gathering items, trying them on each screen and moving on "a bit tedious", and noted that the parser requires precise input, but called it "an upgrade from the first title."[^ref-16] The Home of the Underdogs review called the plot predictable, but judged the game "a marked improvement over the first game" and recommended it to players who like the other games in the series.[^ref-12]
+Modern retrospectives are mixed. Alex Bevilacqua gave the game 40%. Bevilacqua criticized its heavy reliance on item collection and backtracking, found its loop of gathering items, trying them on each screen and moving on "a bit tedious", and noted that the parser requires precise input, but called it "an upgrade from the first title."[^ref-16] The Home of the Underdogs review called the plot predictable, but judged the game "a marked improvement over the first game" and recommended it to players who like the other games in the series.[^ref-12]
 
 DOSGames.com gives the game a site rating of 3.5 out of 5.[^ref-13] GameFAQs users rate it "Great" from 12 ratings.[^ref-3]
 
@@ -97,7 +97,7 @@ DOSGames.com gives the game a site rating of 3.5 out of 5.[^ref-13] GameFAQs use
 
 ### Origins
 
-Antonio Antiochia also wrote *Transylvania* (1982), one of the first two games Penguin Software published.[^ref-24] MobyGames credits Antiochia with both writing and illustrating The Crimson Crown.[^ref-1] Bevilacqua described the game as essentially a one-man show.[^ref-16] The Lysator archive, however, also credits Dallas Snell with the game's animations,[^ref-7] and the Dynamix Fandom wiki lists him for "Parser and Animation".[^ref-6]
+Antonio Antiochia also wrote *Transylvania* (1982), one of the first two games Penguin Software published.[^ref-24] MobyGames credits Antiochia with both writing and illustrating The Crimson Crown.[^ref-1] Bevilacqua described the game as essentially a one-man show.[^ref-16] The Lysator archive, however, also credits Dallas Snell with the game's animations,[^ref-7] and the Dynamix Fandom wiki lists Snell for "Parser and Animation".[^ref-6]
 
 The company behind the game began as Penguin Software. Penguin Books challenged it over the name, and founder Mark Pelczarski phased in the new name "Polarware".[^ref-24] Lysator says the company was called Penguin Software "until late 1985" and that the COMPREHEND system was finished at about the same time as the name change.[^ref-7] The Digital Antiquarian adds that Antiochia finished the sequel first, then returned to the original and made a new COMPREHEND version of it with more text, locations and puzzles.[^ref-27] According to the Digital Antiquarian, Penguin Software began introducing the public to the name "Polarware" as 1985 drew to a close, and a final agreement severing it from the Penguin name was signed in 1986.[^ref-30] Polarware's 1986 advertising still credited "Polarware/Penguin Software, Inc." and called the illustrations "Penguin Software's longtime specialty."[^ref-25]
 
