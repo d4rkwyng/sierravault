@@ -744,7 +744,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2018** — [[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]] — Last Updated: 2026-12-23
 - **2018** — [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] — Last Updated: 2026-12-13
 - **2019** — [[2019 - Mage's Initiation - Reign of the Elements|Mage's Initiation: Reign of the Elements]] — Last Updated: 2026-12-12
-- **2022** — [[2022 - SpaceVenture|SpaceVenture]] — Last Updated: 2026-12-21
+- **2022** — [[2022 - SpaceVenture|SpaceVenture]] — Last Updated: 2026-12-24
 - **2023** — [[2023 - Colossal Cave 3D Adventure|Colossal Cave 3D Adventure]] — Last Updated: 2026-12-12
 - **2023** — [[2023 - Summer Daze - Tilly's Tale|Summer Daze: Tilly's Tale]] — Last Updated: 2026-12-23
 - **TBA** — [[TBD - Order of the Thorne - Fortress of Fire|Order of the Thorne: Fortress of Fire]] — Last Updated: 2026-12-23

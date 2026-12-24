@@ -10,7 +10,7 @@ series: SpaceVenture
 engine: Unity
 protagonist: Ace Hardway
 sierra_lineage: Alumni Project
-last_updated: '2026-12-21'
+last_updated: '2026-12-24'
 description: SpaceVenture is a science fiction comedy adventure game developed by
   the Two Guys from Andromeda, the original creators of Sierra's classic Space Quest
   series, funded through Kickstarter in 2012 and released to backers in 2022.
@@ -18,7 +18,7 @@ tags: [2020s, adventure, sierra, spaceventure, two-guys]
 ---
 # SpaceVenture
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 
 ## Overview
@@ -63,12 +63,12 @@ SpaceVenture incorporates the quirky puzzles and offbeat humor that characterize
 | Adventure Game Hotspot (2026 full release) | 73% | Re-review of the post-Early Access release: "a fairly entertaining experience tailored especially for Space Quest fans that's still plagued by a significant number of unfortunate caveats"[^ref-20] |
 | Chordian.net | 6/10 | Called it "a buggy mess with a daft user interface"[^ref-11] |
 | Impulse Gamer | 4/5 | Reviewed the Early Access build; liked the pop culture references and easter eggs but found the controls and UI clunky[^ref-10] |
-| Steam User Reviews | 86% Very Positive | 86% of 83 user reviews positive (as of December 6, 2026)[^ref-3] |
+| Steam User Reviews | 87% Very Positive | 87% of 85 user reviews positive (as of December 24, 2026)[^ref-3] |
 | MobyGames (critic average) | 68% | Average of 3 critic ratings (as of November 11, 2026)[^ref-7] |
 
 ### Modern Assessment
 
-Wikipedia summarizes the game's reception as negative, with reviewers noting it still felt buggy and unfinished[^ref-5], though the published scores above run from 6/10 to 4/5[^ref-10][^ref-11], with many praising the nostalgic elements and humor while criticizing the technical execution. Adventure Game Hotspot's reviewer noted: "It's a shame that the lack of polish really lets it down in its current state, as at its core SpaceVenture is a funny, good-looking game with an interesting story that will surely be enough to satisfy Space Quest fans"[^ref-1]. John Walker of Kotaku, reviewing the April 2025 Early Access release, was harsher, calling it "a colossal disaster"[^ref-14]. Despite critical issues, Steam users rate the game "Very Positive", with 86% of 84 reviews positive (as of December 21, 2026)[^ref-3].
+Wikipedia summarizes the game's reception as negative, with reviewers noting it still felt buggy and unfinished[^ref-5], though the published scores above run from 6/10 to 4/5[^ref-10][^ref-11], with many praising the nostalgic elements and humor while criticizing the technical execution. Adventure Game Hotspot's reviewer noted: "It's a shame that the lack of polish really lets it down in its current state, as at its core SpaceVenture is a funny, good-looking game with an interesting story that will surely be enough to satisfy Space Quest fans"[^ref-1]. John Walker of Kotaku, reviewing the April 2025 Early Access release, was harsher, calling it "a colossal disaster"[^ref-14]. Despite critical issues, Steam users rate the game "Very Positive", with 87% of 85 reviews positive (as of December 24, 2026)[^ref-3].
 
 ## Development
 
@@ -78,7 +78,7 @@ The reunion of Scott Murphy and Mark Crowe began in 2012 when Mark reached out t
 The project's conception reflected the nostalgia wave sweeping through crowdfunded gaming. As the Two Guys themselves stated: "We aren't straying from what has been a successful formula. We're back to make more while also incorporating what we've learned from you via comments made from the days of snail-mail and moving to email and social media"[^ref-2]. They acknowledged fan feedback, noting "It's been interesting to learn what you've found fun, funny and/or annoying, and what games you've favored. Clearly, not everyone has well rated taste but we can work around that"[^ref-2].
 
 ### Production
-Development began after a Kickstarter campaign that ran from May 8 to June 12, 2012, which exceeded its $500,000 goal and raised $539,767 from 10,809 backers[^ref-4][^ref-23]. The initial delivery was estimated for February 2013[^ref-4], but the project experienced numerous delays; critics pointed to the developers being out of their depth with the Unity engine, lacking expertise and resources, and to personal problems unrelated to development[^ref-5]. The team faced significant setbacks when "Mark and Chris both lost their mothers during a span of time in the last few months," contributing to development delays[^ref-15].
+Development began after a Kickstarter campaign that ran from May 8 to June 12, 2012, which exceeded its $500,000 goal and raised $539,767 from 10,809 backers[^ref-4][^ref-23]. The initial delivery was estimated for February 2013[^ref-4], but the project experienced numerous delays; Wikipedia says the developers were unfamiliar with the Unity engine and lacked the expertise and resources to manage the project, and cites personal problems unrelated to development[^ref-5]. The team faced significant setbacks when "Mark and Chris both lost their mothers during a span of time in the last few months," contributing to development delays[^ref-15].
 
 ### Voice Cast
 
@@ -99,7 +99,7 @@ The game's credited voice cast[^ref-22]:
 | Chris Pope | Space-Pope[^ref-22] |
 | Mark Crowe, Scott Murphy | Themselves[^ref-22] |
 
-Robert Clotworthy was also among the voice actors announced for the game, though MobyGames' credits list no role for him[^ref-4][^ref-22].
+Robert Clotworthy was also among the voice actors announced for the game, though MobyGames' credits list no role for Clotworthy[^ref-4][^ref-22].
 
 Gary Owens, the narrator of Space Quest IV and Space Quest 6, was originally announced as SpaceVenture's narrator, but he died on February 12, 2015, before recording his lines. The team's February 2015 update said that Owens' health had declined before they could record him and that they would work to find the right talent to narrate in his place[^ref-25][^ref-4]. In Update 117, posted in August 2018, the team introduced the cast and said voice-over sessions would start in Los Angeles on Monday, August 13[^ref-26][^ref-4].
 
@@ -146,14 +146,14 @@ The v2 development cycle involved four phases: transitioning to the latest Unity
 
 ## Legacy
 
-Commenting on the backer release, Frank Cifaldi wrote that "Kickstarter money doesn't stretch very far in a dev cycle of literally a decade"[^ref-16]. Despite its troubled development and mixed critical reception, the game has found appreciation among Steam users, 86% of whose 83 reviews are positive (as of December 6, 2026)[^ref-3].
+Commenting on the backer release, Frank Cifaldi wrote that "Kickstarter money doesn't stretch very far in a dev cycle of literally a decade"[^ref-16]. Despite its troubled development and mixed critical reception, the game has found appreciation among Steam users, 87% of whose 85 reviews are positive (as of December 24, 2026)[^ref-3].
 
 ### Lessons Learned
 
 The project's decade-long development cycle highlighted several challenges facing nostalgia-driven crowdfunded projects:
 
 - **Scope vs. Budget**: Cifaldi judged that the team "overscoped and painted themselves in a corner" on Kickstarter money that "doesn't stretch very far"[^ref-16]
-- **Technical Expertise**: Critics described the developers as out of their depth with Unity, lacking the expertise and resources to manage the project[^ref-5]
+- **Technical Expertise**: The developers were unfamiliar with Unity and lacked the expertise and resources to manage the project[^ref-5]
 - **Personal Setbacks**: Deaths in the families of key team members contributed to delays[^ref-15]
 - **Engine Updates**: The v2 work began by moving the game to the latest version of Unity[^ref-18]
 
