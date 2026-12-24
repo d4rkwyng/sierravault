@@ -10,22 +10,22 @@ series: None
 engine: TsAGE
 protagonist: Jake Ryan
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 composer: [Ken Allen]
 description: 'Blue Force is a police procedural adventure game designed by Jim Walls, creator of the Police Quest series, representing his only Tsunami project.'
 tags: [1990s, adventure, jim-walls, police, spiritual-successor, tsunami]
 ---
 # Blue Force
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
 Blue Force is a 1993 point-and-click adventure game developed and published by Tsunami Media, Inc., designed by [[Jim Walls]]—the creator of Sierra On-Line's acclaimed Police Quest series[^ref-1][^ref-2]. Serving as a spiritual successor to the original Police Quest trilogy, Blue Force features similar police procedural gameplay in a new setting with a new protagonist, representing what Hardcore Gaming 101 called "an alternate version of Police Quest 4"[^ref-3].
 
-The game follows Jake Ryan, a rookie police officer in the fictional town of Jackson Beach, who uncovers clues to the unsolved murder of his parents while working his first days on the force[^ref-4][^ref-10]. Like its Police Quest predecessors, Blue Force emphasizes realistic police procedures, evidence gathering, and proper protocol—hallmarks of Jim Walls' design; PC Gamer's Richard Cobbett notes that the original Police Quest was "supposedly used by others as a training tool"[^ref-3][^ref-18].
+The game follows Jake Ryan, a rookie police officer in the town of Jackson Beach, who uncovers clues to the unsolved murder of his parents while working his first days on the force[^ref-4][^ref-10]. Like its Police Quest predecessors, Blue Force emphasizes realistic police procedures, evidence gathering, and proper protocol—hallmarks of Jim Walls' design; PC Gamer's Richard Cobbett notes that the original Police Quest was "supposedly used by others as a training tool"[^ref-3][^ref-18].
 
-Developed by Tsunami Media, Blue Force reunited several former Sierra contributors, including composer [[Ken Allen]] (King's Quest V, Space Quest IV), creating a game that felt distinctly like a Sierra adventure in everything but name[^ref-6][^ref-15]. MobyGames credits background renderings to [[Peter Ledger]], art designer of Sierra's Conquests of Camelot, though the printed manual does not name him[^ref-6][^ref-21][^ref-26]. My Abandonware describes it as "unarguably the best game from the group of renegade ex-Sierra employees that made up Tsunami"[^ref-8]. Despite mixed critical reception—Computer Gaming World later named it the 37th-worst game of all time—Blue Force shipped 20,000 units in its first month[^ref-1].
+Developed by Tsunami Media, Blue Force reunited several former Sierra contributors, including composer [[Ken Allen]] (King's Quest V, Space Quest IV)[^ref-6][^ref-15]; a 2022 retrospective found that "Sierra’s influence on this game’s design can definitely be seen"[^ref-4]. MobyGames credits background renderings to [[Peter Ledger]], art designer of Sierra's Conquests of Camelot, though the printed manual does not name him[^ref-6][^ref-21][^ref-26]. My Abandonware describes it as "unarguably the best game from the group of renegade ex-Sierra employees that made up Tsunami"[^ref-8]. Despite mixed critical reception—Computer Gaming World later named it the 37th-worst game of all time—Blue Force shipped 20,000 units in its first month[^ref-1].
 
 > [!info]- Game Info
 > **Developer:** Tsunami Media, Inc.[^ref-26][^ref-27]
@@ -40,7 +40,7 @@ Developed by Tsunami Media, Blue Force reunited several former Sierra contributo
 
 ## Story Summary
 
-Blue Force puts players in the role of Jake Ryan, whose father—also a police officer—was murdered along with Jake's mother[^ref-1][^ref-10]. Sources differ on dating: the police file printed on the box dates the double homicide to June 14, 1983, and the box text says "Ten years have passed" since the murder, which points to about 1993; Wikipedia gives 1984 for the murder and places the game in 1995[^ref-1][^ref-10]. Computer Gaming World's review noted that the game itself gives the murder date "variously" as 21 March 1983, 14 June 1983 and 16 May 1984[^ref-9]. The murder was never solved, and Jake's decision to join the Jackson Beach Police Department stems partly from a desire to follow in his father's footsteps and partly from a need to find answers[^ref-10]. From the game's box: "Ten years have passed since the unsolved murder of your parents, but threads of evidence still exist. Teamed with your father's partner, you begin to weave the all but forgotten strands together."[^ref-10]
+Blue Force puts players in the role of Jake Ryan, whose father—also a police officer—was murdered along with Jake's mother[^ref-1][^ref-10]. Sources differ on dating: the police file printed on the box dates the double homicide to June 14, 1983, and the box text says "Ten years have passed" since the murder, which points to about 1993; Wikipedia gives 1984 for the murder and places the game in 1995[^ref-1][^ref-10]. Computer Gaming World's review noted that the game itself gives the murder date "variously" as 21 March 1983, 14 June 1983 and 16 May 1984[^ref-9]. The murder was never solved, and MobyGames' description says Jake becomes a police officer "in order to find his parent's killer"[^ref-30]. From the game's box: "Ten years have passed since the unsolved murder of your parents, but threads of evidence still exist. Teamed with your father's partner, you begin to weave the all but forgotten strands together."[^ref-10]
 
 Jake graduates at the top of his academy class and joins the same department where his father served[^ref-1]. His first days on the job prove eventful, as he makes several arrests connected to a National Guard armory break-in[^ref-1][^ref-4]. Just as Jake begins connecting these crimes to his father's cold case, he's seriously injured in a motorcycle accident while on patrol[^ref-1].
 
@@ -50,7 +50,7 @@ After recovering, Jake's father's former partner Lyle Jamison offers him a posit
 
 ### Interface and Controls
 
-Blue Force employs a point-and-click interface built around a badge-shaped ACTION MENU opened with the right mouse button; the manual lists Walk, Look, Touch and Talk, plus a Tsunami-logo action that opens a sub-menu of utility functions such as saving and restoring[^ref-26]. Electronic Games described the icons as arranged "around the perimeter of a police badge"[^ref-25]. Clicking a vehicle's ignition brings up a map for travelling between locations[^ref-4]. The Adventurers Guild's reviewer singled out this command wheel, noting that it "freezes the game and gives you an opportunity to make your selection," though it felt "a bit jarring at first"[^ref-12].
+Blue Force employs a point-and-click interface built around a badge-shaped ACTION MENU opened with the right mouse button; the manual lists Walk, Look, Touch and Talk, plus a Tsunami-logo action that opens a sub-menu of utility functions such as saving and restoring[^ref-26]. Electronic Games described the icons as arranged "around the perimeter of a police badge"[^ref-25]. Players travel between locations by getting on Jake's motorcycle and choosing a destination from the game map[^ref-4]. The Adventurers Guild's reviewer singled out this command wheel, noting that it "freezes the game and gives you an opportunity to make your selection," though it felt "a bit jarring at first"[^ref-12].
 
 The interface was built on Tsunami's proprietary TsAGE (Tsunami Adventure Game Engine), which powered multiple Tsunami adventure games including the Ringworld series[^ref-11]. The inventory is constantly displayed on the bottom of the screen, though this "does eat up a lot of real estate"[^ref-12].
 
@@ -98,7 +98,7 @@ Modern retrospectives have been somewhat kinder, viewing the game through the le
 
 Hardcore Gaming 101 noted Blue Force "is not really a bad game, just a dated one, even back when it was released" and called it "a must for Police Quest fans, although most others will find its charms elusive"[^ref-3]. They noted it was "much closer to the spirit of the earlier [Police Quest] games than the one Daryl F. Gates did"[^ref-3].
 
-Alex Bevilacqua awarded it 77% in his 2022 retrospective series, scoring it: Atmosphere 16/20, Story 18/25, Experience 13/15, Impact 7/10[^ref-4]. He praised the tight story and smooth progression while acknowledging the puzzles could be frustrating[^ref-4]. "Though the game is fairly linear, I enjoyed the story and the overall game play experience," he wrote[^ref-4].
+Alex Bevilacqua awarded it 77% in a 2022 retrospective series, scoring it: Atmosphere 16/20, Story 18/25, Experience 13/15, Impact 7/10[^ref-4]. Bevilacqua praised the tight story and smooth progression while acknowledging the puzzles could be frustrating[^ref-4]. "Though the game is fairly linear, I enjoyed the story and the overall game play experience," Bevilacqua wrote[^ref-4].
 
 The Adventurers Guild's comprehensive 2022-2023 playthrough was more critical, particularly of the puzzle design: "The puzzles weren't much fun, nor did they provide a sense of accomplishment"[^ref-12]. The game finished with a final rating of 37[^ref-12].
 
@@ -106,12 +106,12 @@ Reddit's r/patientgamers community has discussed Blue Force nostalgically, with 
 
 | Publication | Year | Score | Notes |
 |-------------|------|-------|-------|
-| Alex Bevilacqua | 2022 | 77% | "Enjoyed the story and overall experience"[^ref-4] |
+| Alex Bevilacqua | 2022 | 77% | "I enjoyed the story and the overall game play experience"[^ref-4] |
 | Hardcore Gaming 101 | 2008 | Positive | "A must for Police Quest fans"[^ref-3] |
 | The Adventurers Guild | 2023 | 37 (PISSED) | Critical of puzzles[^ref-12] |
 | My Abandonware | - | 4.35/5 (40 user votes) | Hosts Home of the Underdogs review: "Best game from... ex-Sierra employees"[^ref-8] |
 
-MobyGames gives it a Moby Score of 6.3, based on 13 critic reviews and 27 player ratings[^ref-30].
+MobyGames shows a Moby Score of 6.3, a 62% critic average from 13 reviews, and 27 player ratings[^ref-30].
 
 Despite the harsh critical reception, the game shipped 20,000 units in its first month, indicating commercial viability even as critics panned it[^ref-1][^ref-14].
 

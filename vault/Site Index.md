@@ -731,7 +731,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Spiritual Successors
 
-- **1993** — [[1993 - Blue Force|Blue Force]] — Last Updated: 2026-12-12
+- **1993** — [[1993 - Blue Force|Blue Force]] — Last Updated: 2026-12-24
 - **2006** — [[2006 - Al Emmo and the Lost Dutchman's Mine|Al Emmo and the Lost Dutchman's Mine]] — Last Updated: 2026-12-12
 - **2008** — [[2008 - Ace of Aces|Ace of Aces]] — Last Updated: 2026-12-23
 - **2010** — [[2010 - Gray Matter|Gray Matter]] — Last Updated: 2026-12-12
