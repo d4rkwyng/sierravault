@@ -10,14 +10,14 @@ series: Homeworld
 engine: Modified Homeworld engine
 protagonist: Kiith Somtaaw Fleet Commander
 sierra_lineage: Core Sierra
-last_updated: "2026-12-22"
+last_updated: '2026-12-24'
 description: 'Homeworld: Cataclysm is a standalone real-time strategy sequel to the
   acclaimed Homeworld, developed by Barking Dog Studios and published by Sierra...'
 tags: [2000s, homeworld, sierra, strategy]
 ---
 # Homeworld: Cataclysm
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -42,7 +42,7 @@ The game takes place fifteen years after the Kushan people have returned to thei
 
 The Beast functions as a biomechanical parasite that converts any biological and technological systems it encounters, immediately turning them to its purpose[^ref-11]. As the infection spreads from vessel to vessel, turning both each ship and its crew into a biomechanical member of The Beast[^ref-41], the modest mining clan finds itself thrust into a desperate struggle for survival. The player must guide the Kuun-Lan and its crew as they battle to contain and ultimately destroy this ancient threat before it consumes all life in the galaxy[^ref-12].
 
-The narrative is delivered through Campbell Lane's narration, who also reprises his role as the voice of the Bentusi from the original game[^ref-2]. Additional voice acting was provided by Scott Swanson as Fleet Command, Heidi Ernest as Fleet Intelligence, and a cast including Brendan Beiser, Graem Castell, Arinn Dembo, and David Sobolov[^ref-2]. As CNET Gamecenter's review put it, the Beast virus "is a cross between Ebola and Star Trek's Borg"[^ref-41].
+The narrative is delivered through Campbell Lane's narration; Lane also voices the Bentusi, as in the original game[^ref-2]. Additional voice acting was provided by Scott Swanson as Fleet Command, Heidi Ernest as Fleet Intelligence, and a cast including Brendan Beiser, Graem Castell, Arinn Dembo, and David Sobolov[^ref-2]. As CNET Gamecenter's review put it, the Beast virus "is a cross between Ebola and Star Trek's Borg"[^ref-41].
 
 ## Gameplay
 
@@ -77,7 +77,7 @@ New unit types include the Mimic fighter, which can perfectly imitate other unit
 | GameSpy | 91% | "One of the best single-player campaigns ever"[^ref-18][^ref-38] |
 | Game Over Online | 90% | Story "much more coherent and interesting than the original"[^ref-12] |
 | All Game Guide | 90% | Strong aggregate score[^ref-18] |
-| Neoseeker | 90% | "Gracefully takes the series to a higher level in just about every facet of the game"[^ref-20][^ref-56] |
+| Neoseeker | 90% | "gracefully takes the series to a higher level in just about every facet of the game"[^ref-20][^ref-56][^ref-62] |
 | IGN | 9.2/10 | "Not better, not worse, just different and still a whole lot of fun"[^ref-11] |
 | Electric Playground | 9/10 | "Better, has more action, and plays longer"[^ref-40] |
 | CNET Gamecenter | 9/10 | "The game that the original Homeworld should have been"[^ref-1][^ref-41] |
@@ -91,7 +91,7 @@ New unit types include the Mimic fighter, which can perfectly imitate other unit
 
 The game maintains an aggregate Metacritic score of 89, rated "Generally Favorable" based on 25 critic reviews[^ref-18]. Contemporary reviews praised the game's improvements over the original Homeworld. Brian Wright of GamePro noted it "shows what can happen when developers listen to the fans and make changes according to their suggestions and complaints"[^ref-1]. Samuel Bass of NextGen called it "one of those rare sequels in which more of the same is definitely a good thing"[^ref-1]. FiringSquad declared "The gameplay of the Homeworld series is now cemented as revolutionary. Games in the future will either draw upon this series as influence, or out and out steal its ideas"[^ref-18]. Thomas L. McDonald gave it five stars in Computer Gaming World's December 2000 issue[^ref-1], writing that Barking Dog "produced a game that improves upon almost every aspect of the original"[^ref-60]. Eurogamer's Ben Carter was more measured, judging Cataclysm "marginally better than the original": "The single player game is undoubtedly more enjoyable, whilst the multiplayer is still flawed but nevertheless worth a few games"[^ref-61].
 
-The GOG.com re-release as "Homeworld: Emergence" (sold for US$9.99, with Gearbox Software listed as developer and publisher) holds a 4.6/5 user rating from 454 ratings (202 reviews)[^ref-3]. Players consistently praise the game's horror atmosphere, with one reviewer noting "it still is the scariest RTS I know"[^ref-3]. On ModDB, the community has given the game a 9.8/10 rating[^ref-45], with users calling it "Best game ever" and "a great sequel to the original game"[^ref-45]. One retrospective blog post described it as having "effectively combined a space-based strategy game with an organic B-movie horror plot"[^ref-47].
+The GOG.com re-release as "Homeworld: Emergence" (sold for US$9.99, with Gearbox Software listed as developer and publisher) holds a 4.6/5 user rating from 455 ratings (203 reviews, December 2026)[^ref-3]. Players consistently praise the game's horror atmosphere, with one reviewer noting "it still is the scariest RTS I know"[^ref-3]. On ModDB, the community has given the game a 9.8/10 rating[^ref-45], with users calling it "Best game ever" and "a great sequel to the original game"[^ref-45]. One retrospective blog post described it as having "effectively combined a space-based strategy game with an organic B-movie horror plot"[^ref-47].
 
 ## Development
 
@@ -103,7 +103,7 @@ Originally designed as an add-on to the original Homeworld, the project was expa
 
 ### Production
 
-The game uses the same engine as Relic Entertainment's original Homeworld[^ref-1]. Michael Gyori was lead designer, with Martin Cirulis, Christopher Mair, and Christopher Stewart also credited for design[^ref-6]. According to Chris Stewart, who later became a producer at Kerberos Studios, "Cataclysm existed in a weird space where Sierra wanted an expansion to the series, but Relic wanted it separated from the main line, hence the 'standalone expansion' marketing oxymoron"[^ref-48]. Stewart also noted that "Relic was pretty dismissive of Cataclysm, so I don't know what they would or would not have saved" regarding the source code[^ref-48].
+The game uses the same engine as Relic Entertainment's original Homeworld[^ref-1]. Michael Gyori was lead designer, with Martin Cirulis, Christopher Mair, and Christopher Stewart also credited for design[^ref-6]. According to Chris Stewart, by then a producer at Kerberos, "Cataclysm existed in a weird space where Sierra wanted an expansion to the series, but Relic wanted it separated from the main line, hence the 'standalone expansion' marketing oxymoron"[^ref-48]. Stewart also noted that "Relic was pretty dismissive of Cataclysm, so I don't know what they would or would not have saved" regarding the source code[^ref-48].
 
 The voice cast featured Campbell Lane returning as both the narrator and voice of the Bentusi, with Scott Swanson voicing Fleet Command and Heidi Ernest as Fleet Intelligence[^ref-2]. Additional voice actors included Peter Flemming, Pam Hyatt, Joe Keithly, Rob Morton, Sam Vincent, and designer Martin Cirulis himself[^ref-2].
 
@@ -125,17 +125,17 @@ Sierra's official 2000 specifications called for a Pentium II 233 MHz, 32 MB RAM
 
 ## Legacy
 
-Homeworld: Cataclysm was nominated for several industry awards, including Strategy Game of the Year by Computer Gaming World and GameSpot, as well as graphics and strategy game awards from The Electric Playground[^ref-1]. Brian Rubin of Space Game Junkie noted "I've been told many a time it's the best in the series"[^ref-48]. Despite critical acclaim, the game's legacy was complicated by the loss of its source code, preventing it from being included in later Homeworld remasters[^ref-28].
+Homeworld: Cataclysm was nominated for several industry awards, including Strategy Game of the Year by Computer Gaming World and GameSpot, as well as graphics and strategy game awards from The Electric Playground[^ref-1]. Brian Rubin of Space Game Junkie noted "I've been told many a time it's the best in the series"[^ref-48]. Despite critical acclaim, the game's legacy was complicated by the loss of its source code, which kept it out of the [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] (2015)[^ref-28].
 
 According to a 2013 RelicNews forum post quoted on Wikipedia, "Cataclysm's gone. No backups exist of its sourcecode afaik. Relic didn't consider it canon anyway (so neither should we!)"[^ref-1].
 
-Code copies had originally existed at Barking Dog, Relic, and Sierra, but according to Stewart "Sierra’s would be long gone" and "Barking Dog’s are certainly gone as well"[^ref-48].
+Stewart said "there should have been code copies at Barking Dog, Relic, and Sierra", but that "Sierra’s would be long gone" and "Barking Dog’s are certainly gone as well"[^ref-48].
 
 Stewart allowed that "It's possible that stuff still exists on back-ups that went to another Rockstar office, but honestly I doubt it"[^ref-48]; Barking Dog had been acquired by Take-Two Interactive in 2002 and renamed Rockstar Vancouver[^ref-21], which Rockstar closed in July 2012[^ref-59].
 
 [[Gearbox Software]]'s Brian Martel said in 2015 of the source code, "We don't know where it exists," adding that the studio "would love" to do something with the game[^ref-28].
 
-However, GOG.com released the game in June 2017 as "Homeworld: Emergence," a slight name change made because Blizzard claimed ownership of the "Cataclysm" trademark, as used in its World of Warcraft: Cataclysm expansion[^ref-6][^ref-7].
+However, GOG.com released the game in June 2017 as "Homeworld: Emergence," a slight name change made because Blizzard claimed ownership of the "Cataclysm" trademark, as used in its World of Warcraft: Cataclysm expansion[^ref-6].
 
 User reactions expressed surprise: "Everyone thought the source code for Cataclysm was lost, even Gearbox itself"[^ref-3].
 
@@ -159,7 +159,7 @@ The game's canonical status within the Homeworld universe remains ambiguous. Dan
 
 [^ref-1]: [Wikipedia - Homeworld: Cataclysm](https://en.wikipedia.org/wiki/Homeworld:_Cataclysm) – Basic game information and development details; review scores (PC Gamer US, NextGen); source-code quote
 [^ref-2]: [Homeworld Fandom Wiki](https://homeworld.fandom.com/wiki/Homeworld:_Cataclysm) – Development history from expansion to standalone game; voice cast list
-[^ref-3]: [GOG.com - Homeworld: Emergence](https://www.gog.com/game/homeworld_emergence) – Story summary, setting, user rating (4.6/5 from 454 ratings, 202 reviews), US$9.99 price, Gearbox Software listed as developer and publisher
+[^ref-3]: [GOG.com - Homeworld: Emergence](https://www.gog.com/game/homeworld_emergence) – Story summary, setting, user rating (4.6/5 from 455 ratings, 203 reviews, December 2026), US$9.99 price, Gearbox Software listed as developer and publisher
 [^ref-4]: [PCGamingWiki - Homeworld: Cataclysm](https://www.pcgamingwiki.com/wiki/Homeworld:_Cataclysm#Multiplayer) – system requirements (Pentium II 266 / 250 MB), multiplayer
 [^ref-5]: [GameSpot Review](https://www.gamespot.com/reviews/homeworld-cataclysm-review/1900-2628735/) – Gameplay comparison to original Homeworld; command ship "can actually move"
 [^ref-6]: [MobyGames](https://www.mobygames.com/game/2321/homeworld-cataclysm/) – Development credits; description of the Beast, Mimic and Ramming Frigate; trivia on the WON server shutdown (1 November 2008)
@@ -197,3 +197,4 @@ The game's canonical status within the Homeworld universe remains ambiguous. Dan
 [^ref-59]: [Polygon - Rockstar Expands Toronto, Closes Vancouver](https://www.polygon.com/gaming/2012/7/9/3147937/rockstar-expands-toronto-studio-to-ontario) – Rockstar Vancouver merged into Rockstar Toronto, July 2012
 [^ref-60]: [Internet Archive - Computer Gaming World Issue 197 (December 2000)](https://archive.org/details/Computer_Gaming_World_Issue_197) – "Unleash the Beast", review by Thomas L. McDonald, pp. 130–131: five-star CGW rating (per Wikipedia)
 [^ref-61]: [Web Archive - Eurogamer Review, page 2](https://web.archive.org/web/20011201181626/http://www.eurogamer.net:80/content/r_hwc/2) – Ben Carter's conclusions and "Rating - 8/10"
+[^ref-62]: [Neoseeker – Homeworld: Cataclysm review, page 4 (Wayback, June 2013)](https://web.archive.org/web/20130628151654/http://www.neoseeker.com/Articles/Games/Reviews/homworld_cataclysm/4.html) – "Overall Score: 90%"

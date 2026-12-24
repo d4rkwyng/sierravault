@@ -414,7 +414,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Homeworld
 
 - **1999** — [[1999 - Homeworld|Homeworld]] — Last Updated: 2026-12-22
-- **2000** — [[2000 - Homeworld - Cataclysm|Homeworld: Cataclysm]] — Last Updated: 2026-12-22
+- **2000** — [[2000 - Homeworld - Cataclysm|Homeworld: Cataclysm]] — Last Updated: 2026-12-24
 - **2003** — [[2003 - Homeworld 2|Homeworld 2]] — Last Updated: 2026-12-09
 - **2015** — [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] — Last Updated: 2026-12-22
 - **2016** — [[2016 - Homeworld - Deserts of Kharak|Homeworld: Deserts of Kharak]] — Last Updated: 2026-12-14
