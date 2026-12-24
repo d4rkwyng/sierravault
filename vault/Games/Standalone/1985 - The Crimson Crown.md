@@ -77,7 +77,7 @@ The copy protection is part of the gameplay. A Gryphon tells the player to answe
 
 *Page 6* (issue 20, March/April 1986) reviewed the Atari ST version, priced at £39.95 and requiring a colour monitor. The reviewer called it "an interesting adventure but it is not in the class of Infocom" and noted that the mouse is used for movement, loading, saving and quitting. The graphics were "good, but no better than on an 8-bit system" and "hardly live up to the box description of 'beautifully detailed'". The review concluded: "Definitely one for Adventure addicts but Graphics freaks should wait awhile."[^ref-28]
 
-*Antic*'s April 1986 "ST Product News" reviewed the Atari ST version at $34.95 alongside Transylvania. Mike Fleischmann rated The Crimson Crown "definitely harder" than Transylvania, "especially if you have trouble with riddles," and found its screens "somewhat superior". Fleischmann wrote that the Comprehend parser "has a vocabulary of over 1,000 words" and understood what he wanted "about 80 percent of the time".[^ref-32]
+*Antic*'s April 1986 "ST Product News" reviewed the Atari ST version at $34.95 alongside Transylvania. Mike Fleischmann rated The Crimson Crown "definitely harder" than Transylvania, "especially if you have trouble with riddles," and found its screens "somewhat superior". Fleischmann wrote that the Comprehend parser "has a vocabulary of over 1,000 words" and understood the reviewer's commands "about 80 percent of the time".[^ref-32]
 
 Period scans also show the game on sale. A Polarware advertisement in *Antic* (May 1986) promoted The Crimson Crown among its "Interactive Novels", advertising their "stunning graphics", and a mail-order discounter in the same issue listed "Crimson Crown 520ST" for the Atari ST at $25.[^ref-25]
 
