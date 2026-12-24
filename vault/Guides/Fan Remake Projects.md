@@ -1,11 +1,11 @@
 ---
 title: "Fan Remake Projects"
 type: guide
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 ---
 # Fan Remake Projects
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 When Sierra Entertainment stopped making classic adventure games, the fan community stepped in. These dedicated groups have spent decades creating faithful VGA remakes, enhanced editions, and spiritual successors to Sierra's beloved franchises; the fan remakes themselves are free downloads.
 
@@ -25,7 +25,7 @@ Several of the best-known remakes were built with **Adventure Game Studio (AGS)*
 
 **Founded:** 2001 (originally as Tierra Entertainment)
 **Website:** [agdinteractive.com](https://www.agdinteractive.com/)
-**Status:** The newest news item on the AGDI site is dated January 30, 2019, announcing the release of Mage's Initiation: Reign of the Elements[^ref-1]
+**Status:** The newest news item on the AGDI site is dated January 30, 2019, announcing the release of Mage's Initiation: Reign of the Elements;[^ref-1] on the AGDI forum, a test build of the King's Quest I remake (Version 4.2, Release Candidate 1) was posted on July 21, 2024[^ref-52]
 
 [[AGD Interactive|AGD Interactive]] is known for its King's Quest and Quest for Glory remakes. The company was founded by Britney K. Brimhall and Christopher T. Warren.[^ref-2][^ref-13]
 
@@ -142,10 +142,10 @@ Multiple teams have created Space Quest fan games over the years:
 
 ### Pierre Gilhodes (Gobliiins)
 
-The original artist and designer from Coktel Vision's Gobliiins series has made creator-made sequels (self-published under Schnibble Productions):[^ref-21]
+Pierre Gilhodes, the artist of Coktel Vision's Gobliiins series,[^ref-51] has made sequels (self-published under Schnibble Productions):[^ref-21]
 
 - **2023** — [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5 - The Morgloton Invasion]] — Status: Released July 20, 2023 (Steam)[^ref-38]
-- **2026** — [[2026 - Gobliins 6]] — Status: Released February 2026 (Steam: February 13, 2026)[^ref-21]
+- **2026** — [[2026 - Gobliins 6|Gobliins 6]] — Status: Released February 2026 (Steam: February 13, 2026)[^ref-21]
 
 **Gobliins 6** is a direct sequel to Gobliins 2, bringing back Fingus and Winkle against "the cruel conqueror Karcassio".[^ref-31]
 
@@ -183,7 +183,7 @@ Many original Sierra designers have created spiritual successors, many through c
 
 - [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition]] — Status: Steam release October 15, 2014, Platform: Steam,[^ref-41] GOG[^ref-42]
 - [[2014 - Moebius - Empire Rising|Moebius - Empire Rising]] — Status: Steam release April 15, 2014, Platform: Steam,[^ref-39] GOG[^ref-40]
-- [[2010 - Gray Matter|Gray Matter]] — Status: Released November 2010 in Continental Europe,[^ref-44] Platform: Steam (GOG delisted)[^ref-43]
+- [[2010 - Gray Matter|Gray Matter]] — Status: Released November 2010 in Continental Europe,[^ref-44] Platform: Steam;[^ref-43] its former GOG page now redirects to the store's general catalogue[^ref-50]
 - [[TBD - Gabriel Knight 4 - Five Hearts|Gabriel Knight 4: Five Hearts]] — Pitch only; Jensen discussed the unreleased GK pitch, set in Salzburg, in December 2025[^ref-10]
 
 ### Ken & Roberta Williams (Colossal Cave)
@@ -205,7 +205,7 @@ Many original Sierra designers have created spiritual successors, many through c
 ### Sierra Conversion Project (SCP)
 
 **Origin:** Spain; Estrayk describes "a group of Spanish people called SCP who have been preserving Amiga games in Spanish for years"[^ref-11]
-**Key Members:** DaRaSCo, kikems (AmigaWave), Estrayk
+**Key Members:** DaRaSCo of SCP, with kikems (AmigaWave)
 **Status:** Latest release January 15, 2026 (Space Quest IV);[^ref-25] Conquests of the Longbow reported at about 90% in January 2026[^ref-11]
 
 The [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] enhances Sierra's notoriously poor Amiga ports by modifying their graphics and re-injecting them into the game; the group has also announced a graphics injection tool.[^ref-11][^ref-12]
@@ -220,11 +220,11 @@ The [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] enhan
 
 | Game | Progress |
 |------|----------|
-| [[1991 - Conquests of the Longbow - The Legend of Robin Hood\|Conquests of the Longbow]] | ~90% (Jan 2026); release promised "soon", still unreleased as of October 2026[^ref-11][^ref-12] |
+| [[1991 - Conquests of the Longbow - The Legend of Robin Hood\|Conquests of the Longbow]] | ~90% (Jan 2026); release promised "soon", no release found as of December 2026[^ref-11][^ref-12] |
 
 **Technical Approach:**
 - Graphics are modified with Amiga tools (ImageFX, PPaint and Adpro)[^ref-11]
-- kikems says he used Amiga tools "to prove that Sierra didn't do better in those years because they didn't want to, not because the tools didn't exist"[^ref-11]
+- Estrayk wrote that kikems used Amiga tools "to prove that Sierra didn't do better in those years because they didn't want to, not because the tools didn't exist"[^ref-11]
 
 **Community:**
 - [English Amiga Board](https://eab.abime.net/) — Technical discussions
@@ -245,7 +245,7 @@ ScummVM has supported AGS games (versions 2.5 and later) since ScummVM 2.5.0 in 
 Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 
 - **AGDI** — Contacted by Vivendi Universal, which gave the team permission to make its remakes; co-founder Britney Brimhall said in 2006 that "we now have permission to create these games"[^ref-13]
-- **Phoenix Online** — Received a cease-and-desist from Vivendi in September 2005, then a fan license on November 29, 2005 on condition that "King's Quest" be removed from the title[^ref-16]
+- **Phoenix Online** — Received a cease-and-desist from Vivendi in September 2005, then a fan license on November 29, 2005 on condition that "King's Quest" be removed from the title. Activision, which took over the franchise, later revoked that license and issued its own cease-and-desist; on June 26, 2010 it agreed to let The Silver Lining be released free of charge[^ref-16]
 
 ---
 
@@ -285,7 +285,7 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-8]: [Infamous Quests Patreon — "Small Development Update" (Jan 11, 2026)](https://www.patreon.com/posts/small-update-147963671) — patron-only post; the only source for recent KQ4 remake activity
 [^ref-9]: [Summer Daze at Hero-U — BackerKit project updates ("What We Did Last Summer… and What We're Doing for Next Summer", Sep 16, 2026)](https://summerdaze.backerkit.com/hosted_preorders/project_updates) — Coles lacked resources for the planned Hero-U sequels and changed course to Summer Daze; Ifeyo's Adventure expected late spring or early summer 2027
 [^ref-10]: [Matt Chat 565 — Jane Jensen, creator of Gabriel Knight (YouTube, Dec 2025)](https://www.youtube.com/watch?v=UKI8t6KgAHc) — video description: "Jane shares details about an unreleased GK pitch set in Salzburg"
-[^ref-11]: IndieRetroNews — "Police Quest III - Another Amiga Adventure game by Sierra gets an enhancement by SCP" (Jan 5, 2026) (text-only citation) — PQ3 enhancement; SCP "preserving Amiga games in Spanish for years"; kikems' tools remark; Conquests of the Longbow (90%) under development
+[^ref-11]: IndieRetroNews — "Police Quest III - Another Amiga Adventure game by Sierra gets an enhancement by SCP" (Jan 5, 2026) (text-only citation) — PQ3 enhancement; SCP "preserving Amiga games in Spanish for years"; Estrayk's remark on kikems' tools; Conquests of the Longbow (90%) under development
 [^ref-12]: English Amiga Board — "Space Quest IV enhanced by SCP", post #62 by Darasco (Feb 17, 2026) (text-only citation) — "soon when we release Conquest of Longbow, we will also release the graphics injection tool"
 [^ref-13]: [Adventure Classic Gaming — Britney Brimhall interview (May 26, 2006)](http://www.adventureclassicgaming.com/index.php/site/interviews/210/) — "we were contacted … by … Vivendi Universal (VU) themselves … we now have permission to create these games"
 [^ref-14]: [SpaceQuest.net – Fan Games](https://spacequest.net/misc/fanfiction/fangames/) — "Made by: Vonster D Monster" (The Lost Chapter), "Made by: Jeff Stewart" (SQ0: Replicated), "Made by: Cris Ushko" (Incinerations, boxofmystery.com)
@@ -324,3 +324,6 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-47]: [GOG – Leisure Suit Larry: Reloaded](https://www.gog.com/en/game/leisure_suit_larry_reloaded) — store page, offered for sale
 [^ref-48]: [Phoenix Online Studios blog – The Silver Lining Progress Report (Katie Hallahan, January 31, 2019)](https://www.postudios.com/blog/the-silver-lining-updates/) — "No, this isn't a release date announcement. It's a progress report!"
 [^ref-49]: [Phoenix Online Store – The Silver Lining - Episodes 1-4](https://store.postudios.com/products/the-silver-lining) — "PC - $0.00", "FREE"; "The Silver Lining - Episodes 1-4"
+[^ref-50]: [GOG – Gray Matter (former store address)](https://www.gog.com/en/game/gray_matter) — redirects to the general games catalogue (December 2026)
+[^ref-51]: [Wikipedia – Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) — series infobox: artist Pierre Gilhodes, creator Muriel Tramis
+[^ref-52]: [AGDI forum – King's Quest I Remake v4.2 Release Candidate 1](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) — "Available for Testing," July 21, 2024
