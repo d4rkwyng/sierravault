@@ -7,12 +7,12 @@ first_release: 1989
 last_release: 2016
 total_games: 50
 genre: "Card Games, Casino, Board Games, Puzzle"
-last_updated: "2026-12-23"
+last_updated: '2026-12-24'
 ---
 
 # Hoyle Series
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ Years follow the vault's game pages. The vault holds 51 Hoyle pages, but one is 
 | 2015 | [[2015 - Hoyle Official Card Games Collection\|Hoyle Official Card Games Collection 2015]] | Webfoot/Viva Media; Steam release November 18, 2015; unlisted on the Steam store at the publisher's request ([store page](https://store.steampowered.com/app/397420/)) |
 | 2016 | [[2016 - Hoyle Casino Games Collection\|Hoyle Official Casino Games Collection]] | Latest release; Encore, September 2016 (Steam: October 14, 2016)[^ref-26][^ref-13][^ref-1] |
 
-The vault does not yet have a page for every Hoyle edition: Sierra Chest and Wikipedia list editions not covered here, such as *Hoyle Hearts & Spades*. The timeline above has 50 entries covering the vault's 51 Hoyle pages, with duplicate pages for one product grouped in a single entry.[^ref-4][^ref-1]
+The vault does not yet have a page for every Hoyle edition: Sierra Chest and Wikipedia list editions not covered here, such as *Hoyle Hearts & Spades*. The timeline above has 51 entries: 50 link to the vault's 51 Hoyle pages, with duplicate pages for one product grouped in a single entry, and one (*Hoyle Classic Games*, 1995) has no vault page.[^ref-4][^ref-1]
 
 ### Duplicate and uncertain pages
 
@@ -122,7 +122,7 @@ These Xbox Live Arcade card and board games were published by Sierra Online, not
 
 ## Legacy
 
-Hoyle ran for 27 years, from Volume 1 in 1989 to the 2016 *Hoyle Official Casino Games Collection*, the last two decades under first Sierra's later owners and then Encore.[^ref-1][^ref-18] Encore later continued with its own *Encore Classic Games* series from 2020, which Steam shows as *Encore Classic Card Games* (September 15, 2020), *Encore Classic Casino Games* (October 5, 2020) and *Encore Classic Puzzle & Board Games* (September 15, 2020).[^ref-1][^ref-32][^ref-33][^ref-34]
+Hoyle ran for 27 years, from Volume 1 in 1989 to the 2016 *Hoyle Official Casino Games Collection*, the last two decades under first Sierra's later owners and then Encore.[^ref-1][^ref-18] Encore later continued with its own *Encore Classic Games* series from 2020, which Steam shows as *Encore Classic Puzzle & Board Games* (January 30, 2020), *Encore Classic Card Games* (March 15, 2020) and *Encore Classic Casino Games* (October 5, 2020).[^ref-1][^ref-32][^ref-33][^ref-34]
 
 For more on the founding era, see the [[Warren Schwader]] designer page; for the engine, see [[Sierra Creative Interpreter]].
 
@@ -160,8 +160,8 @@ For more on the founding era, see the [[Warren Schwader]] designer page; for the
 [^ref-28]: [Encore (Navarre) press release — exclusive Hoyle licensing agreement with The United States Playing Card Company (Wayback, April 28, 2005)](https://web.archive.org/web/20050428205939/http://www.encoreusa.com:80/PressRelease/Press263.htm) — "exclusive licensing agreement with The United States Playing Card Company"; "this five-year agreement"; worldwide publishing rights to the Hoyle brand for PC
 [^ref-29]: [Steam — Hoyle Official Card Games](https://store.steampowered.com/app/397420/) — Developer Webfoot Games, publisher Viva Media; released November 18, 2015; "Over 70 new and classic card games to learn, practice and master!"
 [^ref-30]: [Steam — Encore Card Games Collection](https://store.steampowered.com/app/906240/) — Developer Webfoot, publisher Encore Software; store page release date December 20, 2019
-[^ref-31]: [Steam — Encore Casino Games Collection](https://store.steampowered.com/app/906250/) — Developer Webfoot, publisher Encore Software LLC; store page release date Dec 24, 2019 (Steam's appdetails data gives Dec 29, 2019)
-[^ref-32]: [Steam — Encore Classic Card Games](https://store.steampowered.com/app/1246930/) — Developer Webfoot, publisher Encore Inc.; released September 15, 2020
+[^ref-31]: [Steam — Encore Casino Games Collection](https://store.steampowered.com/app/906250/) — Developer Webfoot, publisher Encore Software LLC; store page release date Dec 24, 2019
+[^ref-32]: [Steam — Encore Classic Card Games](https://store.steampowered.com/app/1246930/) — Developer Webfoot, publisher Encore Inc.; store page release date Mar 15, 2020
 [^ref-33]: [Steam — Encore Classic Casino Games](https://store.steampowered.com/app/1246940/) — Developer Encore, publisher Encore Inc.; released October 5, 2020
-[^ref-34]: [Steam — Encore Classic Puzzle & Board Games](https://store.steampowered.com/app/1217380/) — Developer Webfoot, publisher Encore Software LLC; released September 15, 2020
+[^ref-34]: [Steam — Encore Classic Puzzle & Board Games](https://store.steampowered.com/app/1217380/) — Developer Webfoot, publisher Encore Software LLC; store page release date Jan 30, 2020
 [^ref-35]: [SteamDB – Encore Casino Games Collection (App 906250)](https://steamdb.info/app/906250/info/) – Store Release Date 24 December 2019; Steam Release Date 30 December 2019 – 06:46:42 UTC
