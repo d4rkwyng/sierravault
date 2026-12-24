@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Vancouver, British Columbia, Canada"
 notable_games: ["Homeworld", "Company of Heroes", "Warhammer 40,000: Dawn of War"]
 parent_company: "Independent (2024-present; formerly SEGA 2013-2024)"
-last_updated: "2026-12-09"
+last_updated: '2026-12-24'
 ---
 # Relic Entertainment
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -49,7 +49,7 @@ In March 2024, SEGA divested Relic to private investment via Emona Capital, retu
 
 In October 2025 Relic released *Earth vs Mars*, a turn-based strategy game published under its Relic Labs label.[^ref-42][^ref-44]
 
-In February 2025 Relic said it would "actively pursue the development and publishing of smaller-scope, in-house games" and re-imagine some older titles through remasters and remakes; CEO Justin Dowdeswell said the plans would not lead to more job cuts.[^ref-34] At Summer Game Fest in June 2026 Relic revealed *Company of Heroes: Definitive Edition*, a 64-bit remake of the 2006 game that includes the Opposing Fronts and Tales of Valor expansions; first slated for fall 2026,[^ref-35] it is now due in 2027.[^ref-43] On July 29, 2026, Relic released *Company of Heroes 3: Final Stand*, a standalone roguelite wave-defence game for PC via Steam.[^ref-46] On November 25, 2026, it followed with *Company of Heroes 3: Operation Torch*, a 15-mission North Africa DLC for Company of Heroes 3.[^ref-45]
+In February 2025 Relic said it would "actively pursue the development and publishing of smaller-scope, in-house games" and re-imagine some older titles through remasters and remakes; CEO Justin Dowdeswell said the plans would not lead to more job cuts.[^ref-34] At Summer Game Fest in June 2026 Relic revealed *Company of Heroes: Definitive Edition*, a 64-bit remake of the 2006 game that includes the Opposing Fronts and Tales of Valor expansions; first slated for fall 2026,[^ref-35] it is now due on February 11, 2027, per its Steam page.[^ref-43][^ref-47] On July 29, 2026, Relic released *Company of Heroes 3: Final Stand*, a standalone roguelite wave-defence game for PC via Steam.[^ref-46] On November 25, 2026, it followed with *Company of Heroes 3: Operation Torch*, a 15-mission North Africa DLC for Company of Heroes 3.[^ref-45]
 
 ## Sierra-Era Games in This Archive
 
@@ -82,7 +82,7 @@ In February 2025 Relic said it would "actively pursue the development and publis
 - **2025** — Earth vs Mars (Relic Labs; October 29)[^ref-42][^ref-44]
 - **2026** — Company of Heroes 3: Final Stand (Relic)[^ref-46]
 - **2026** — Company of Heroes 3: Operation Torch (DLC; Relic)[^ref-45]
-- **2027 (announced)** — Company of Heroes: Definitive Edition (Relic, developed in partnership with BBI)[^ref-35][^ref-43]
+- **2027 (announced)** — Company of Heroes: Definitive Edition (Relic, developed in partnership with BBI; February 11)[^ref-35][^ref-43][^ref-47]
 
 ## Key People
 
@@ -105,7 +105,7 @@ Later critics kept praising *Homeworld*. Maximum PC wrote in 2003 that it "did w
 ## References
 
 [^ref-1]: [Wikipedia — Relic Entertainment](https://en.wikipedia.org/wiki/Relic_Entertainment) — Founded May 1997 by seven founders; Homeworld September 28, 1999; Cataclysm by Barking Dog; Homeworld 2 September 16, 2003; THQ deal April 27, 2004; Company of Heroes "won many awards"
-[^ref-2]: [MobyGames — Relic Entertainment Inc (Wayback, April 2023)](https://web.archive.org/web/20230424154622/https://www.mobygames.com/company/278/relic-entertainment-inc/) — Company 278: founded May 1997 by Garden, Moloney, Daly, Kambeitz, Cunningham, Shaw and Alfreds; Sierra continued Homeworld "by a different development studio"
+[^ref-2]: [MobyGames — Relic Entertainment Inc (Wayback, April 2023)](https://web.archive.org/web/20230424154622/https://www.mobygames.com/company/278/relic-entertainment-inc/) — Company 278: founded May 1997 in Vancouver by Alex Garden and Luke Moloney (the other founders are named by GameSpy and Wikipedia); Sierra continued Homeworld "by a different development studio"
 [^ref-3]: [Wikipedia — Homeworld](https://en.wikipedia.org/wiki/Homeworld) — Sierra Studios publisher; director Alex Garden, designer Erin Daly; IGN and PC Gamer Game of the Year; Maximum PC and HardwareMAG quotes
 [^ref-4]: [Wikipedia — Homeworld 2](https://en.wikipedia.org/wiki/Homeworld_2) — Sierra Entertainment as publisher, September 16, 2003
 [^ref-6]: [Computerworld — Sega acquires game developer Relic from THQ auction](https://www.computerworld.com/article/1416014/sega-acquires-game-developer-relic-from-thq-auction.html) — 2013 acquisition at THQ auction for USD 26.6M
@@ -143,4 +143,5 @@ Later critics kept praising *Homeworld*. Maximum PC wrote in 2003 that it "did w
 [^ref-43]: [Gamers' Temple — Company of Heroes Definitive Edition coming next year](https://www.gamerstemple.com/news/2026/09/11/company-of-heroes-definitive-edition-coming-next-year) — September 11, 2026: Relic "will launch Company of Heroes - Definitive Edition in 2027"; PC via Steam; "Developed in partnership with BBI"
 [^ref-44]: [GamingOnLinux — Inspired by Advance Wars, the new Earth vs Mars from Relic Entertainment is out now](https://www.gamingonlinux.com/2025/10/inspired-by-advance-wars-the-new-earth-vs-mars-from-relic-entertainment-is-out-now/) — October 2025: released under the Relic Labs umbrella; described as a "love letter to the turn-based strategy genre"
 [^ref-46]: [Steam — Company of Heroes 3: Final Stand](https://store.steampowered.com/app/4836540/) — Release date Jul 29, 2026; developer Relic Entertainment; "a standalone roguelite wave-defense experience for solo and cooperative play"
+[^ref-47]: [Steam — Company of Heroes - Definitive Edition](https://store.steampowered.com/app/4691270/) — "Release Date: Feb 11, 2027"; Developer: Relic Entertainment, Blackbird Interactive; Publisher: Relic Entertainment
 [^ref-45]: [Steam — Company of Heroes 3: Operation Torch](https://store.steampowered.com/app/5210790/) — Release date Nov 25, 2026; Relic Entertainment; DLC requiring Company of Heroes 3; "North Africa, 1942… 15 epic missions"
