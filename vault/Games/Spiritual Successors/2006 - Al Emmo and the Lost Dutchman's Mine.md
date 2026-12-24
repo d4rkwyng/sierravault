@@ -10,7 +10,7 @@ series: Al Emmo
 engine: Adventure Game Studio
 protagonist: Al Emmo
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 description: Al Emmo and the Lost Dutchman's Mine is a point-and-click adventure game
   developed and published by Himalaya Studios, released in September 2006 for
   Windows, with later Linux and iOS versions.
@@ -18,7 +18,7 @@ tags: [2000s, adventure, al-emmo, sierra]
 ---
 # Al Emmo and the Lost Dutchman's Mine
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -89,7 +89,7 @@ The Enhanced Edition released in 2013 addressed many of the original's criticism
 
 Capsule Computers' Claire Phillips scored the Enhanced Edition 5.0 out of 10 in December 2013, finding it too long before the plot reaches the mine of the title but crediting the 2D artwork, music and puzzles, and noting that the replacement voice for Al was a clear improvement on the 2006 one[^ref-10].
 
-Adventure Classic Gaming's review, first posted on 21 February 2012, last updated on 7 December 2013 and covering version 3.0 and the 2013 Enhanced Edition, awarded the game 5 out of 5 (Excellent), with reviewer Mervyn Graham declaring it "undoubtedly among the funniest adventure games I have ever played" and "a breath of fresh air" that he could "unreservedly recommend to all adventure game fans who enjoy a witty, humorous, and engaging story"[^ref-3].
+Adventure Classic Gaming's review, first posted on 21 February 2012, last updated on 7 December 2013 and covering version 3.0 and the 2013 Enhanced Edition, awarded the game 5 out of 5 (Excellent), with reviewer Mervyn Graham declaring it "undoubtedly among the funniest adventure games I have ever played" and "a breath of fresh air", writing that it is a game "I can unreservedly recommend to all adventure game fans who enjoy a witty, humorous, and engaging story"[^ref-3].
 
 RPGFan gave the 2013 version 75 out of 100, with individual scores of 80 for Graphics, 70 for Sound, 80 for Gameplay, 90 for Control, but only 50 for Story. Reviewer Stephen Meyerink found "the game's utterly failed attempt at humor drove me away almost completely," describing it as "Freddy Pharkas without the charm"[^ref-19].
 
@@ -108,7 +108,7 @@ MobyGames lists 23 critic scores for the game, ranging from 100% (Adventurespiel
 
 ### Origins
 
-Himalaya Studios emerged from the team behind AGDI (Anonymous Game Developer Interactive, formerly Tierra Entertainment), a group of dedicated fans who had created acclaimed free remakes of classic Sierra adventures[^ref-3]. The team's King's Quest I VGA remake attracted over 700,000 downloads, establishing their reputation within the adventure gaming community[^ref-3]. According to designer Britney Brimhall, the team "wanted to be known as unidentified individuals who were taking action because of a belief that these games needed not to merely survive, but thrive"[^ref-3].
+Himalaya Studios emerged from the team behind AGDI (Anonymous Game Developer Interactive, formerly Tierra Entertainment), a group of dedicated fans who had created acclaimed free remakes of classic Sierra adventures[^ref-3]. The team's King's Quest I VGA remake was downloaded and played by an estimated 700,000 fans, establishing their reputation within the adventure gaming community[^ref-3]. According to designer Britney Brimhall, the team "wanted to be known as unidentified individuals who were taking action because of a belief that these games needed not to merely survive, but thrive"[^ref-3].
 
 Al Emmo was the studio's first original commercial game[^ref-1]. Himalaya's launch press release quoted Brimhall, as Chairman & CEO, on "spending several years in development, making certain to get all the details JUST right"[^ref-2]; Adventure Gamers' preview put it at three years in the making[^ref-5]. The original projected release date was mid-2005, but the team extended development to polish the final product[^ref-5].
 
@@ -157,7 +157,7 @@ Speech portraits for all characters are fully voiced and lip-synced[^ref-6].
 **Original Release (2006):**[^ref-3][^ref-4]
 - **Resolution:** 640x400, 32-bit color[^ref-9]
 - **Audio:** DirectX-compatible digital sound card, original musical score exceeding two hours
-- **Disk Space:** Approximately 350 MB (up to 1 GB for full installation)
+- **Disk Space:** Up to 350 MB free space[^ref-3]; the current Steam listing requires 1 GB[^ref-6]
 - **RAM:** 128 MB minimum
 - **Processor:** 800 MHz Pentium or higher
 - **Operating System:** Windows 95, 98, ME, 2000, XP, Vista
@@ -241,7 +241,7 @@ The original 2006 release featured voice acting that divided critics and players
 | Everette the Exterminator | Rick Deyer[^ref-8] | New Voice Actor[^ref-7] |
 | Johnny Kane | Rick Deyer[^ref-8] | Rick Deyer |
 | Bonnie/Lonnie/Connie | Rene Schlimm[^ref-8] | Rene Schlimm |
-| Valerie (credited in-game as "Valerie the Shemale") | Christopher T. Warren[^ref-8] | Unknown |
+| Valerie (credited in the manual, per MobyGames, as "Valerie the Shemale") | Christopher T. Warren[^ref-8] | Unknown |
 | Bubba's Son | Mikey Johnson[^ref-8] | Mikey Johnson |
 | FedUp Worker | Seth Rubin[^ref-8] | Seth Rubin |
 | Skeleton/Trial Door | Earth Sun Warren[^ref-8] | Earth Sun Warren |
