@@ -491,7 +491,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Inca
 
-- **1992** — [[1992 - Inca|Inca]] — Last Updated: 2026-12-09
+- **1992** — [[1992 - Inca|Inca]] — Last Updated: 2026-12-24
 - **1993** — [[1993 - Inca II - Wiracocha|Inca II: Nations of Immortality]] — Last Updated: 2026-12-21
 
 ## Incredible Machine
