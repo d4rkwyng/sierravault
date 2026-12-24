@@ -5,11 +5,11 @@ birth_year: 1963
 death_year: null
 notable_games: ["Gabriel Knight: Sins of the Fathers", "The Beast Within: A Gabriel Knight Mystery", "King's Quest VI: Heir Today, Gone Tomorrow"]
 companies: ["Sierra On-Line", "Pinkerton Road Studio", "Oberon Media", "Hewlett-Packard"]
-last_updated: "2026-11-12"
+last_updated: '2026-12-24'
 ---
 # Jane Jensen
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ That pitch became Gabriel Knight. "I had the idea that a mystery plotline would 
 
 [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] (1993), which Jensen designed, directed and wrote, received high praise from reviewers and was greenlit for a sequel.[^ref-2][^ref-14] [[1995 - The Beast Within - A Gabriel Knight Mystery|The Beast Within: A Gabriel Knight Mystery]] (1995) was produced entirely in full-motion video.[^ref-2] *Computer Gaming World* named it the overall Game of the Year in its June 1996 awards issue, calling it "a clear-cut choice."[^ref-21] Jensen traveled to Germany to research the game's folklore.[^ref-1][^ref-4]
 
-Work on [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] began in 1995, by Jensen's own account in 2007; she called it the "hardest of the three Gabriel Knight games" to develop, as the adventure genre was becoming less marketable.[^ref-6] Sources differ on the start date. In a June 1998 developer diary Jensen wrote that she had "now been working on GK3 since December 1996,"[^ref-37] and the Strong Museum of Play's biography says she began designing the third game "the following year" after The Beast Within's 1996 Game of the Year award, that is 1997.[^ref-2] On release in 1999 the press response was mixed: adventure game focused reviewers "viewed the game in a favorable light," while much of the mainstream gaming press "rated the game as little better than average." Old Man Murray's Erik Wolpaw famously called one of its puzzles "genuinely deranged."[^ref-6]
+Work on [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] began in 1995, according to a 2007 Game Developer profile; Jensen called it the "hardest of the three Gabriel Knight games" to develop, as the adventure genre was becoming less marketable.[^ref-6] Sources differ on the start date. In a June 1998 developer diary Jensen wrote that she had "now been working on GK3 since December 1996,"[^ref-37] and the Strong Museum of Play's biography says she began designing the third game "the following year" after The Beast Within's 1996 Game of the Year award, that is 1997.[^ref-2] On release in 1999 the press response was mixed: adventure game focused reviewers "viewed the game in a favorable light," while much of the mainstream gaming press "rated the game as little better than average." Old Man Murray's Erik Wolpaw famously called one of its puzzles "genuinely deranged."[^ref-6]
 
 ### Oberon Media and Casual Games (2003–2011)
 
