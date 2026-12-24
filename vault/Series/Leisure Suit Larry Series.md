@@ -7,16 +7,16 @@ first_release: 1987
 last_release: 2020
 total_games: 14
 genre: "Adventure, Comedy"
-last_updated: '2026-12-22'
+last_updated: '2026-12-24'
 ---
 
 # Leisure Suit Larry Series
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
-The Leisure Suit Larry series is Sierra On-Line's adult comedy adventure franchise. Created by [[Al Lowe]] in 1987, it follows Larry Laffer, whom MobyGames describes as "a short, tacky, balding, forty-year-old man" who "used to be in the software business".[^ref-9] What began as a graphical update to Chuck Benton's 1981 text adventure Softporn Adventure became "the biggest sleeper hit in adventure gaming history" according to Guinness World Records: it sold 2,000 copies in its first month and 250,000 in its first year.[^ref-2] Lowe himself recalls a lower start: "In its first month, it sold 4,000 copies—the worst sales of any game in Sierra history."[^ref-41]
+The Leisure Suit Larry series is Sierra On-Line's adult comedy adventure franchise. Created by [[Al Lowe]] in 1987, it follows Larry Laffer, whom MobyGames describes as "a short, tacky, balding, forty-year-old man" who "used to be in the software business".[^ref-9] What began as a graphical update to Chuck Benton's 1981 text adventure Softporn Adventure became "the biggest sleeper hit in adventure gaming history" according to Guinness World Records: it sold 2,000 copies in its first month and 250,000 in its first year.[^ref-2] Lowe himself recalls a different first month: "In its first month, it sold 4,000 copies—the worst sales of any game in Sierra history."[^ref-41]
 
 The series "spawned a new computer gaming genre of 'adult' titles", according to Lowe's official biography.[^ref-3] Lowe recalled that the first game's sales doubled every month "until after 8 months, it was in the top 10".[^ref-5] Lowe designed the Sierra-era adventures through Leisure Suit Larry 7 (1996) and wrote the 1997 design document for the 1998 Casino spin-off.[^ref-1][^ref-43] Magna Cum Laude and Box Office Bust, the two games starring Larry's nephew, were made without him,[^ref-21][^ref-22] but he headed the 2013 *Reloaded* remake.[^ref-40]
 
@@ -108,7 +108,7 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 - The age quiz at the start of the first game[^ref-18]
 - The California legislature once introduced a "Leisure Suit Larry" bill to prohibit adult themes in computer games; it died in committee[^ref-3]
 - In a message on the games' Steam pages, reported on May 1, 2025, Assemble Entertainment announced that LSL1, 2, 3, 5, 6, 7 and Magna Cum Laude would soon leave the Steam store; it gave no reason;[^ref-10][^ref-11] Video Game History Foundation's Phil Salvador suggested the Codemasters licence, now owned by EA, may not have been renewed[^ref-10]
-- On October 23, 2026, publisher Assemble Entertainment removed the last two games, Wet Dreams Don't Dry and Wet Dreams Dry Twice, from Steam and GOG. It gave no reason, adding "we can't share anything about [Larry's] future"[^ref-12][^ref-33]
+- On October 23, 2026, publisher Assemble Entertainment removed both Wet Dreams games, Wet Dreams Don't Dry and Wet Dreams Dry Twice, from Steam and GOG. It gave no reason, adding "we can't share anything about [Larry's] future"[^ref-12][^ref-33]
 
 ## Playing Today
 
@@ -119,6 +119,7 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 | Leisure Suit Larry 1 (AGI and VGA), 2, 3, 5, 6 (both versions) | [GOG](https://www.gog.com/game/leisure_suit_larry) |
 | Leisure Suit Larry 7 | [GOG](https://www.gog.com/game/leisure_suit_larry_love_for_sail) |
 | LSL: Reloaded | [GOG](https://www.gog.com/game/leisure_suit_larry_reloaded) |
+| LSL: Magna Cum Laude (Uncut and Uncensored) | [GOG](https://www.gog.com/en/game/leisure_suit_larry_magna_cum_laude_uncut_and_uncensored) |
 | LSL: Wet Dreams Don't Dry | Delisted October 23, 2026 (Steam and GOG)[^ref-33] |
 | LSL: Wet Dreams Dry Twice | Delisted October 23, 2026 (Steam and GOG)[^ref-33] |
 
@@ -140,8 +141,8 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 
 ## Cancelled Projects
 
-- **Leisure Suit Larry 8: Lust in Space.** Lowe says that "at the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production."[^ref-42] See [[CXL - Leisure Suit Larry 8]].
-- **Leisure Suit Larry: Island Tale.** High Voltage Software's sequel to Magna Cum Laude, for PlayStation 2, Xbox and PC, was "cancelled at about 70% complete," according to its user interface lead.[^ref-46] An earlier, 2016 version of the same portfolio page says about 90%.[^ref-47] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs followed the cancellation of this sequel and of a PSP spin-off.[^ref-45] See [[CXL - Leisure Suit Larry - Island Tale]].
+- **Leisure Suit Larry 8: Lust in Space.** Lowe says that "at the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production."[^ref-42] He dates Sierra's formal notice to February 22, 1999.[^ref-48] See [[CXL - Leisure Suit Larry 8]].
+- **Leisure Suit Larry: Island Tale.** High Voltage Software's sequel to Magna Cum Laude, for PlayStation 2, Xbox and PC, was "cancelled at about 70% complete," according to its user interface lead.[^ref-46] An earlier, 2016 version of the same portfolio page says about 90%.[^ref-47] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs followed the cancellation of an untitled console sequel, apparently this one, and of a PSP spin-off.[^ref-45] See [[CXL - Leisure Suit Larry - Island Tale]].
 
 ## See Also
 
@@ -208,3 +209,4 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 [^ref-45]: [GameSpot – "Leisure Suit Larry dumped by Vivendi?" (Brendan Sinclair, January 25, 2006)](https://www.gamespot.com/articles/leisure-suit-larry-dumped-by-vivendi/1100-6236568/) – untitled console sequel and PSP spin-off cancelled; High Voltage layoffs
 [^ref-46]: [Chad Mirshak – Leisure Suit Larry: Island Tale (portfolio, Wayback, October 26, 2020)](https://web.archive.org/web/20201026060544/https://superpixelsprite.com/islandtale) – cancelled at about 70% complete
 [^ref-47]: [Chad Mirshak – Leisure Suit Larry 2: Island Tale (portfolio, Wayback, November 6, 2016)](https://web.archive.org/web/20161106091440/http://superpixelsprite.com/leisure-suit-larry-2-island-tale) – earlier version of the portfolio page: "Cancelled at about 90% complete"
+[^ref-48]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"
