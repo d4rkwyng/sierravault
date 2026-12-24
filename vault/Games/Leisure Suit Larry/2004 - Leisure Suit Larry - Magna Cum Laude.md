@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: Proprietary
 protagonist: Larry Lovage
 sierra_lineage: Late Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-24'
 description: 'Leisure Suit Larry: Magna Cum Laude (2004) is the seventh main Leisure
   Suit Larry game, a minigame-driven 3D comedy by High Voltage Software starring Larry
   Laffer''s nephew Larry Lovage, made without series creator Al Lowe.'
@@ -18,7 +18,7 @@ tags: [2000s, adventure, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry: Magna Cum Laude
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ Leisure Suit Larry: Magna Cum Laude is the seventh installment in the long-runni
 
 The game represented a significant shift in both gameplay and tone, abandoning the adventure game elements in favor of a collection of mini-games while embracing a more explicit approach to adult humor.[^ref-4] Notably, series creator [[Al Lowe]] had no involvement in the game's development despite initial promises from Sierra, leading him to publicly denounce the title.[^ref-5] The game's product description says it was inspired by the humor of films such as American Pie and There's Something About Mary.[^ref-6] Vivendi Universal Games announced on September 16, 2004 that the game had gone gold, with production complete ahead of its October 5 release date for PC, PlayStation 2 and Xbox.[^ref-50][^ref-1]
 
-The game received mixed reviews, with critics often praising its humor and dialogue while panning its shallow mini-game gameplay; GameSpot also faulted the long load times of the console versions.[^ref-1][^ref-7] In North America it shipped as an edited, M-rated release on all three platforms; an unedited, Adults Only "Uncut and Uncensored!" edition with full frontal nudity followed in late 2004 for Windows only.[^ref-1][^ref-8][^ref-25] In Europe the standard release was the uncut version on all three systems, and the digital releases are also the uncut edition.[^ref-1][^ref-25]
+The game received mixed reviews, with critics often praising its humor and dialogue while panning its shallow mini-game gameplay; GameSpot also faulted the long load times of the console versions.[^ref-1][^ref-7] In North America it shipped as an edited, M-rated release on all three platforms; an unedited, Adults Only "Uncut and Uncensored!" edition with full frontal nudity followed in late 2004 for Windows only.[^ref-1][^ref-25] In Europe the standard release was the uncut version on all three systems, and the digital releases are also the uncut edition.[^ref-1][^ref-25]
 
 > [!info]- Game Info
 > **Developer:** High Voltage Software[^ref-1]
@@ -106,7 +106,7 @@ Leisure Suit Larry: Magna Cum Laude received mixed reviews upon release, with cr
 - Official Xbox Magazine (US, December 2004) scored it 2.3/10[^ref-1]
 - Computer Gaming World (issue 246, December 2004) rated it 2/5, and Official U.S. PlayStation Magazine rated the PS2 version 2.5/5[^ref-1]
 - PC Gamer (US, December 2004) awarded only 39%[^ref-1]
-- GameRevolution's Joe Dodson called it "Leisure Suit Larry: Magna Cum Laude is one of the worst games we've ever seen" and "possibly the most powerful anti-sex weapon ever devised."[^ref-21]
+- GameRevolution's Joe Dodson wrote that it "is one of the worst games we've ever seen" and "possibly the most powerful anti-sex weapon ever devised."[^ref-21]
 - GameCritics gave 3.5/10, stating "it's really just a terrible, terrible game that wouldn't be able to justify its own existence without the gleefully gratuitous content."[^ref-23]
 - GameSpy's Sal Accardo wrote: "This new Larry, sadly, oozes mediocrity in every department: the comedy falls flat, the gameplay quickly becomes boring and repetitive."[^ref-29]
 
@@ -118,10 +118,10 @@ Modern retrospectives have generally been unkind to Magna Cum Laude, viewing it 
 
 **Aggregate Scores:**
 - **Metacritic:** 59/100 (PC, 37 critic reviews), 60/100 (PS2, 44 reviews), 62/100 (Xbox, 49 reviews)[^ref-1][^ref-49][^ref-48][^ref-24]
-- **MobyGames:** 60% critic average (42 ratings, as archived May 2026)[^ref-3]
+- **MobyGames:** 61% critic average (50 ratings, December 2026)[^ref-2]
 - **IMDB:** 5.9/10[^ref-30]
 - **GOG User Reviews:** 2.6/5 (113 reviews, October 2026)[^ref-9]
-- **Steam User Reviews:** "Mostly Positive", 78% of 771 reviews positive[^ref-53]
+- **Steam User Reviews:** "Mostly Positive", 78% of 769 reviews positive[^ref-53]
 - **HowLongToBeat:** 61% user rating[^ref-32]
 
 **Awards and Dubious Honors:**[^ref-39]
@@ -142,11 +142,11 @@ High Voltage Software, best known at the time for the Hunter: The Reckoning seri
 
 ### Production
 
-[[Al Lowe]] has extensively documented his exclusion from the project on his personal website. According to Lowe, off and on over two years, various Sierra employees led him to think the company wanted him involved in the game's development, but nothing came of it and the company stopped contacting him during a period of downsizing.[^ref-5] Speaking to Frank Cifaldi in 2005, Lowe said of seeing the finished game: "It was like receiving a ransom video from your son's kidnappers. You're happy he's still alive, but at the same time, he's being tortured."[^ref-13]
+[[Al Lowe]] has extensively documented his exclusion from the project on his personal website. According to Lowe, off and on over two years, various Sierra employees led him to think the company wanted him involved in the game's development, but nothing came of it and the company stopped contacting him during a period of downsizing. His site also records a January 12, 2004 phone call in which VU executive producer Eric Hayashi said the company wanted to restart negotiations; the April 5 entry reads "Still nothing."[^ref-5] Speaking to Frank Cifaldi in 2005, Lowe said of seeing the finished game: "It was like receiving a ransom video from your son's kidnappers. You're happy he's still alive, but at the same time, he's being tortured."[^ref-13]
 
 In the same interview Lowe said: "They actually wanted me to sign a contract stating that I would never publicly say anything negative about the game... before I'd even seen it!"[^ref-13] On his own website he gave his verdict: "Those who seek 3D boobs, profanity, and fart jokes will be pleased. Those who fondly remember my games will be severely disappointed."[^ref-5]
 
-Writer Cary Okmin, who said he and his writing partner had been hired to write the game's dialogue, emailed Lowe on April 10, 2004 to thank him, noting that their work had been completed about a year earlier;[^ref-5] IMDb lists Okmin under "dialogue (uncredited)".[^ref-31] MobyGames credits the writing and design to Matthew Entin and Edward Kuehnel.[^ref-2]
+Writer Cary Okmin emailed Lowe on April 10, 2004 to thank him, saying that "My writing partner and I" had been hired to write the game's dialogue and that the work had been completed about a year earlier;[^ref-5] IMDb lists Okmin under "dialogue (uncredited)".[^ref-31] MobyGames credits the writing and design to Matthew Entin and Edward Kuehnel.[^ref-2]
 
 **Development Credits:**[^ref-2]
 - **Producer:** Joshua VanVeld
@@ -154,7 +154,7 @@ Writer Cary Okmin, who said he and his writing partner had been hired to write t
 - **Lead Artist:** David Leung
 - **Lead Designers:** Duncan McPherson, Tom Smith
 - **Writing/Design:** Matthew Entin, Edward Kuehnel
-- **Design:** Jason Ablett, Josh Bear
+- **Design:** Jason Ablett, Josh Bear, Brian Blair, Marion Dreo, Bill Sullivan[^ref-57]
 - **Developer:** High Voltage Software
 
 ### Voice Cast
@@ -232,8 +232,8 @@ The game's retail feature list advertised more than 90,000 words of dialogue, al
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 (Cut) | October 5, 2004 | Windows, PS2, Xbox | Initial North American release, M-rated[^ref-8] |
-| Uncut and Uncensored | Late 2004 (Oct 26 per Gamicus; MobyGames lists the US release as November 2004) | Windows | North American AO-rated version with full nudity[^ref-8][^ref-25] |
+| 1.0 (Cut) | October 5, 2004 | Windows, PS2, Xbox | Initial North American release, M-rated[^ref-2] |
+| Uncut and Uncensored | Late 2004 (MobyGames lists the US release as November 2004; its trivia page says the end of October) | Windows | North American AO-rated version with full nudity[^ref-25][^ref-39] |
 | European Release | Oct/Nov 2004 | Windows, PS2, Xbox | Released unedited on all three systems[^ref-1] |
 | GOG Release | May 14, 2013 | Windows | Digital distribution of Uncut version[^ref-36] |
 
@@ -289,7 +289,7 @@ The game has three endings.[^ref-2] At the finale the player chooses one of thre
 
 ### Sales and Commercial Impact
 
-Magna Cum Laude represented the final Leisure Suit Larry game released under the Sierra Entertainment banner before the rights were sold to Codemasters.[^ref-1] The game's controversial Adults Only rating for its uncut version meant that many stores, such as Toys R Us, refused to sell it.[^ref-8]
+Magna Cum Laude represented the final Leisure Suit Larry game released under the Sierra Entertainment banner before the rights were sold to Codemasters.[^ref-1]
 
 The game was effectively banned in Australia: the OFLC refused classification to both the cut and uncut versions.[^ref-1] The refusal took effect on 9 September 2004, after Vivendi Universal Australia submitted the less explicit US version; Vivendi declined to submit a further-edited version.[^ref-39]
 
@@ -297,6 +297,7 @@ The game was effectively banned in Australia: the OFLC refused classification to
 
 The game has been available through digital distribution:
 - **GOG.com:** Released May 14, 2013 as "Leisure Suit Larry: Magna Cum Laude - Uncut and Uncensored"[^ref-36]
+- **Zoom Platform:** Released December 2, 2014 and withdrawn March 31, 2023, per MobyGames[^ref-58]
 - **Steam:** Released on Steam on December 18, 2017 as "Leisure Suit Larry - Magna Cum Laude Uncut and Uncensored";[^ref-53] it was later removed from the Steam store following [[Assemble Entertainment]]'s April 30, 2025 announcement; existing owners keep it in their libraries[^ref-46][^ref-42]
 
 ### Cancelled Sequel
@@ -315,7 +316,7 @@ An unofficial nude patch was released on October 25, 2004, allowing players to r
 
 Leisure Suit Larry: Magna Cum Laude occupies an uncomfortable position in adventure gaming history. It represents both the commercial reality of the mid-2000s gaming market—where classic adventure games had fallen out of favor—and the dangers of reviving a beloved property without its original creative vision.
 
-The game's shift from point-and-click adventure to mini-game collection reflected broader industry trends but alienated the series' core fanbase. As one MobyGames reviewer pleaded: "Al Lowe, forgive them, for they do not know what they are doing."[^ref-2] Many critics found its sexual content and humor too direct and obvious, arguing that much of the series' charm had lain in its subtler double entendres.[^ref-1]
+The game replaced point-and-click adventure with a collection of mini-games. One MobyGames player review is titled: "Al Lowe, forgive them, for they do not know what they are doing."[^ref-59] Many critics found its sexual content and humor too direct and obvious, arguing that much of the series' charm had lain in its subtler double entendres.[^ref-1]
 
 However, some critics and players found genuine entertainment value in the game's unabashed crudeness. GameSpot's assessment that it was "not a recommendable 'game,' per se, so much as it is a recommendable experience"[^ref-7] captures the title's peculiar legacy—a game that works despite itself through sheer comedic commitment. Jeffrey McGee argued it may be "The Funniest Game Ever... and Nobody Knows It," noting that "Magna Cum Laude is one of the few games ever where it is actually fun to lose because by choosing the ill-advised dialogue choices, Larry will say some of the funniest things ever uttered by any video game character."[^ref-19]
 
@@ -349,12 +350,10 @@ The series continued with Leisure Suit Larry: Box Office Bust in 2009.[^ref-15] 
 
 [^ref-1]: [Wikipedia – Leisure Suit Larry: Magna Cum Laude](https://en.wikipedia.org/wiki/Leisure_Suit_Larry:_Magna_Cum_Laude) – release dates, ratings, awards, development history, version information; "Sixteen college girls"; OXM 2.3/10; GameSpot "Funniest Game" nomination; humor "too direct and obvious"
 [^ref-2]: [MobyGames – Leisure Suit Larry: Magna Cum Laude](https://www.mobygames.com/game/15118/leisure-suit-larry-magna-cum-laude/) – developer credits, awards, trivia, user reviews
-[^ref-3]: [MobyGames – Leisure Suit Larry: Magna Cum Laude (Wayback Machine, May 29, 2026)](http://web.archive.org/web/20260529013139/https://www.mobygames.com/game/15118/leisure-suit-larry-magna-cum-laude/) – "Critics Average score: 60% (based on 42 ratings)"
 [^ref-4]: [Hardcore Gaming 101 – Leisure Suit Larry: Magna Cum Laude (Wayback Machine, June 2026)](http://web.archive.org/web/20260606071805/https://www.hardcoregaming101.net/leisure-suit-larry-magna-cum-laude/) – development history, gameplay analysis, "play a handful of these before 'winning' the girl"
 [^ref-5]: [Al Lowe's Website – Magna Cum Laude](https://web.archive.org/web/20180504234238/http://allowe.com/games/larry/history-of-larry/magna-cum-laude.html) – creator's perspective, development exclusion, critical assessment
 [^ref-6]: [eBay Product Listings](https://www.ebay.com/p/30580734) – developer info, inspiration, platform details
 [^ref-7]: [GameSpot Review – PC Version](https://www.gamespot.com/reviews/leisure-suit-larry-magna-cum-laude-review/1900-6109830/) – Alex Navarro review, score 7.2/10
-[^ref-8]: [Gamicus Wiki – Leisure Suit Larry: Magna Cum Laude](https://gamicus.fandom.com/wiki/Leisure_Suit_Larry:_Magna_Cum_Laude) – version information, ESRB ratings, release dates
 [^ref-9]: [GOG.com Store Page](https://www.gog.com/en/game/leisure_suit_larry_magna_cum_laude_uncut_and_uncensored) – game description
 [^ref-10]: [Walkthrough King – LSL8](https://www.walkthroughking.com/text/leisuresuitlarry8.aspx) – walkthrough: winning each girl's token of affection, campus library; dorm room, main campus, Swingles stage, Greek Quad, Lefty's Too, Power Station club, Quarters
 [^ref-11]: [PS2 Home – Leisure Suit Larry: Magna Cum Laude](https://www.ps2home.co.uk/leisure-suit-larry-magna-cum-laude/) – publisher feature copy: "Explore 25 different locations including college campus and adjoining parts of town"; "More than 90,000 words of dialogue, all in real time"
@@ -387,14 +386,17 @@ The series continued with Leisure Suit Larry: Box Office Bust in 2009.[^ref-15] 
 [^ref-43]: GamePressure – Nude Patch – patch information, download statistics
 [^ref-44]: [Scribd – Prima Guide](https://www.scribd.com/document/392902090/Leisure-Suit-Larry-Magna-Cum-Laude-Prima-Official-EGuide) – official strategy guide
 [^ref-45]: [MobyGames – Specs](https://www.mobygames.com/game/15118/leisure-suit-larry-magna-cum-laude/specs/) – Windows media CD-ROM; keyboard and mouse supported
-[^ref-46]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/763970/view/1798454487579791) – announcement that Magna Cum Laude Uncut and Uncensored and LSL 1, 2, 3, 5, 6, 7 leave the Steam store; owners keep them
+[^ref-46]: [Steam News: "Time for Larry to Retire (Just a Little Bit)" (Assemble Entertainment, April 30, 2025)](https://store.steampowered.com/news/app/765900/view/545608109498826860) – announcement that Magna Cum Laude Uncut and Uncensored and LSL 1, 2, 3, 5, 6, 7 leave the Steam store; owners keep them
 [^ref-47]: [TV Tropes – Leisure Suit Larry: Magna Cum Laude](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LeisureSuitLarryMagnaCumLaude) – Lefty's Too bar, EGA portraits in the sorority house
 [^ref-48]: [Metacritic – PS2 Reviews](https://www.metacritic.com/game/leisure-suit-larry-magna-cum-laude/critic-reviews/?platform=playstation-2) – Warcry score; Metascore 60, 44 critic reviews
 [^ref-49]: [Metacritic – PC Reviews](https://www.metacritic.com/game/leisure-suit-larry-magna-cum-laude/critic-reviews/?platform=pc) – Metascore 59, 37 critic reviews
 [^ref-50]: [IGN – "Leisure Suit Larry Is Gold" (David Adams, September 16, 2004; archived copy)](https://web.archive.org/web/20250222041509/https://www.ign.com/articles/2004/09/16/leisure-suit-larry-is-gold) – Vivendi Universal Games announced the game "has officially gone gold"; October 5 release for PC, PlayStation 2 and Xbox
 [^ref-51]: [Electronic Gaming Monthly #185, December 2004 (Internet Archive)](https://archive.org/details/electronicgamingmonthlyissue185december2004600dpi) – Magna Cum Laude review by Demian, Crispin and Jon D.; "Bad: Playing Quarters for the 100th time"
 [^ref-52]: [Neoseeker – Leisure Suit Larry: Magna Cum Laude cheats (PC)](https://www.neoseeker.com/leisuresuitlarry-magna/cheats/pc/) – bonus media fairy locations list, including the Power Station V.I.P. Lounge
-[^ref-53]: [Steam – Leisure Suit Larry - Magna Cum Laude Uncut and Uncensored](https://store.steampowered.com/app/765900/) – release date Dec 18, 2017; user reviews "Mostly Positive", 78% of 771
+[^ref-53]: [Steam – Leisure Suit Larry - Magna Cum Laude Uncut and Uncensored](https://store.steampowered.com/app/765900/) – release date Dec 18, 2017; user reviews "Mostly Positive", 78% of 769
 [^ref-54]: [GameSpot – "Leisure Suit Larry dumped by Vivendi?" (Brendan Sinclair, January 25, 2006)](https://www.gamespot.com/articles/leisure-suit-larry-dumped-by-vivendi/1100-6236568/) – former High Voltage staffer: untitled console sequel (Larry Lovage on spring break) and a PSP spin-off cancelled
 [^ref-55]: [Chad Mirshak – Leisure Suit Larry: Island Tale (portfolio, Wayback, October 26, 2020)](https://web.archive.org/web/20201026060544/https://superpixelsprite.com/islandtale) – PS2 / Xbox / PC, High Voltage Software, cancelled at about 70% complete
 [^ref-56]: [Chad Mirshak – Leisure Suit Larry 2: Island Tale (portfolio, Wayback, November 6, 2016)](https://web.archive.org/web/20161106091440/http://superpixelsprite.com/leisure-suit-larry-2-island-tale) – earlier version of the portfolio page: "Cancelled at about 90% complete"
+[^ref-57]: [MobyGames – Magna Cum Laude credits (Windows)](https://www.mobygames.com/game/15118/leisure-suit-larry-magna-cum-laude/credits/windows/) – full design credits
+[^ref-58]: [MobyGames – Uncut and Uncensored! releases](https://www.mobygames.com/game/16003/leisure-suit-larry-magna-cum-laude-uncut-and-uncensored/releases/) – GOG, Zoom Platform and Steam release and end dates
+[^ref-59]: [MobyGames – Magna Cum Laude reviews](https://www.mobygames.com/game/15118/leisure-suit-larry-magna-cum-laude/reviews/) – player review "Al Lowe, forgive them, for they do not know what they are doing."
