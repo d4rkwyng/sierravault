@@ -10,7 +10,7 @@ series: The Incredible Machine
 engine: Physics simulation engine
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-07'
+last_updated: '2026-12-24'
 composer: [Christopher Stevens]
 description: The Even More Incredible Machine is a 1993 puzzle game that repackaged
   the original Incredible Machine's 87 puzzles with 73 new ones, plus new parts and
@@ -19,7 +19,7 @@ tags: [1990s, dynamix, puzzle, sierra, the-incredible-machine]
 ---
 # The Even More Incredible Machine
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -273,7 +273,7 @@ The game can now be played in browser through various classic gaming preservatio
 [^ref-22]: [Internet Archive – The Even More! Incredible Machine (1995, Windows, Japan)](https://archive.org/details/temim_jp_1995_win) – Japanese Windows CD-ROM published by Cybelle, 1995
 [^ref-23]: [Internet Archive – The Even More Incredible Machine Manual](https://archive.org/details/TheEvenMoreIncredibleMachineManual) – manual scan
 [^ref-24]: [Computer Gaming World #115 (February 1994) – Neil Harris, review of Sid & Al's Incredible Toons](https://archive.org/details/Computer_Gaming_World_Issue_115) – engineer friend, "a chain reaction that brought productive work to a halt at a major naval yard"
-[^ref-25]: [Steemit – Interesting People #25: Kevin Ryan on The Incredible Machine (2017 interview)](https://steemit.com/gaming/@badastroza/interesting-people-25-kevin-ryan-on-the-incredible-machine) – Ryan quit Dynamix November 1991, away about three weeks, returned to a message from Tunnell; "maybe a Rube Goldberg game"
+[^ref-25]: [Steemit – Interesting People #25: Kevin Ryan on The Incredible Machine (February 2018 interview)](https://steemit.com/gaming/@badastroza/interesting-people-25-kevin-ryan-on-the-incredible-machine) – Ryan quit Dynamix November 1991, away about three weeks, returned to a message from Tunnell; "maybe a Rube Goldberg game"
 [^ref-26]: [Academy of Interactive Arts & Sciences – Return of the Incredible Machine: Contraptions](https://www.interactive.org/games/video_game_details.asp?idAward=2001&idGame=619) – Awards Won: PC Family
 [^ref-27]: [Wikipedia – The Incredible Machine (1993 video game)](https://en.wikipedia.org/wiki/The_Incredible_Machine_(1993_video_game)) – "Kevin Ryan programmed The Incredible Machine in nine months, on a $36,000 budget"; Macintosh and Windows versions developed by Presage Software
 [^ref-28]: [PC Gamingworld – Garage Games interview with Jeff Tunnell (Wayback Machine, 10 January 2002)](https://web.archive.org/web/20020110220023/http://www.pcgameworld.com/features/articles/garagegamesinterview/index.htm) – "The original Incredible Machine was developed for $35,000, and went on to sell over 800,000 units"

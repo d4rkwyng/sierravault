@@ -10,13 +10,13 @@ series: The Incredible Machine
 engine: Integer-based physics engine
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-24'
 description: The Incredible Machine is a physics-based puzzle game in which players build Rube Goldberg-style contraptions from a supplied set of parts to complete simple tasks.
 tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Machine
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -182,5 +182,5 @@ The Incredible Machine Mega Pack, released on GOG.com on October 1, 2009, contai
 [^ref-50]: [Presage Software - The Even More Incredible Machine (Wayback Machine, June 1997)](https://web.archive.org/web/19970614015215/http://www.presage.com/pTEMIM.html) – "Presage developed both the Macintosh and Windows versions of The Even More Incredible Machine"
 [^ref-51]: [Jeff Tunnell - personal website](https://jefftunnell.com/) – "Last updated November 7, 2026"; "co-created The Incredible Machine with Kevin Ryan"; PlayWorlds described as "a web based, much expanded version of TIM", pre-production, with an AI companion named Fidget
 [^ref-52]: [Electronic Gaming Monthly Issue 59 (June 1994), Review Crew: Incredible Machine, p. 38](https://archive.org/details/Electronic_Gaming_Monthly_59) – 3DO review: "it's even better on the 3DO"; "Needs a mouse"
-[^ref-53]: [Steemit – "Interesting People #25: Kevin Ryan on The Incredible Machine" (June 2017)](https://steemit.com/gaming/@badastroza/interesting-people-25-kevin-ryan-on-the-incredible-machine) – Ryan: "Yeah – 37,500 dollars! It was March 17th when I put the design away and got coding, and I think it was mid-September when I finished it up"
+[^ref-53]: [Steemit – "Interesting People #25: Kevin Ryan on The Incredible Machine" (February 2018)](https://steemit.com/gaming/@badastroza/interesting-people-25-kevin-ryan-on-the-incredible-machine) – Ryan: "Yeah – 37,500 dollars! It was March 17th when I put the design away and got coding, and I think it was mid-September when I finished it up"
 [^ref-54]: [PC Gameworld – GarageGames interview with Jeff Tunnell (2002, Internet Archive)](https://web.archive.org/web/20020110220023/http://www.pcgameworld.com/features/articles/garagegamesinterview/index.htm) – "The original Incredible Machine was developed for $35,000, and went on to sell over 800,000 units"

@@ -4,11 +4,11 @@ type: designer
 death_year: null
 notable_games: ["The Incredible Machine", "Arcticfox", "Contraption Maker"]
 companies: ["Dynamix", "Jeff Tunnell Productions", "Sierra", "Top Meadow"]
-last_updated: '2026-12-07'
+last_updated: '2026-12-24'
 ---
 # Kevin Ryan
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -56,7 +56,7 @@ Designed and coded by Ryan and produced by Jeff Tunnell at Jeff Tunnell Producti
 
 ### Contraption Maker (2014)
 
-Ryan worked on the physics for Contraption Maker at Spotkin, alongside [[Brian Hahn]], who had also worked on the original game,[^ref-26][^ref-27] and Steam now lists him as developer and Top Meadow as publisher.[^ref-18][^ref-19]
+Ryan worked on the physics for Contraption Maker at Spotkin, alongside [[Brian Hahn]], who had also worked on the original game,[^ref-26][^ref-27] and Steam now lists him as developer and Top Meadow as publisher.[^ref-18][^ref-19] He has kept adding Contraption Maker content: Steam lists the Incredible Puzzles Pack (December 28, 2023) and the Mighty Knights Parts & Puzzles Pack (December 2, 2026), both with Ryan as developer.[^ref-36][^ref-37]
 
 ## Design Philosophy
 
@@ -144,3 +144,5 @@ Ryan is best known for The Incredible Machine, and he has said he is surprised w
 [^ref-33]: [MobyGames: Return of the Incredible Machine: Contraptions](https://www.mobygames.com/game/5142/return-of-the-incredible-machine-contraptions/) – Windows 2000 release: developed by Dynamix, Inc., published by Sierra On-Line, Inc.
 [^ref-34]: [MobyGames: The Incredible Machine: Even More Contraptions](https://www.mobygames.com/game/5256/the-incredible-machine-even-more-contraptions/) – Windows 2001 release: developed by Dynamix, Inc., published by Sierra On-Line, Inc.
 [^ref-35]: [MobyGames: Rise of the Dragon credits](https://www.mobygames.com/game/98/rise-of-the-dragon/credits/) — DOS credits list Ryan under Game Development System and Programmers
+[^ref-36]: [Steam – Contraption Maker: Incredible Puzzles Pack](https://store.steampowered.com/app/464480/) — store page: release date Dec 28, 2023; developer Kevin Ryan
+[^ref-37]: [Steam – Contraption Maker: Mighty Knights Parts & Puzzles Pack](https://store.steampowered.com/app/462540/) — store page: release date Dec 2, 2026; developer Kevin Ryan
