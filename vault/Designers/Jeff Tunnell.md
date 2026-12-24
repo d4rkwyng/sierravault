@@ -5,17 +5,17 @@ birth_year: null
 death_year: null
 notable_games: ["The Incredible Machine", "Rise of the Dragon", "The Adventures of Willy Beamish", "3-D Ultra Pinball", "Starsiege: Tribes"]
 companies: ["Dynamix", "Jeff Tunnell Productions", "Monster Studios", "GarageGames", "PushButton Labs", "Playdom", "Spotkin", "Monster Ideas"]
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 ---
 # Jeff Tunnell
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
 Jeffrey "Jeff" Tunnell is an American game designer, producer and entrepreneur. He co-founded Dynamix, designed or directed its cinematic adventure games of the early 1990s, and co-created The Incredible Machine with [[Kevin Ryan]].[^ref-6][^ref-8][^ref-19] Before Dynamix he ran a software store in Eugene, Oregon, which he and [[Damon Slye]] both call Computertutor.[^ref-9][^ref-21] Sega-16, introducing a 2005 interview, said he had "been involved in over seventy titles over the course of his career" and called him "a legend in the adventure gaming genre".[^ref-3] His own website, under "Selected games", says "Of 40+ shipped".[^ref-31]
 
-Tunnell co-founded Dynamix with Damon Slye in 1984, set up [[Jeff Tunnell Productions]] in early 1992, and co-founded GarageGames in 2000.[^ref-6][^ref-19][^ref-13] Sega-16 wrote that his adventure games "brought gamers engrossing experiences that allowed them to get closer to their characters", and that "PC gamers have been enjoying the fruits of his labors for over twenty years".[^ref-3]
+Tunnell co-founded Dynamix with Damon Slye in 1984, set up [[Jeff Tunnell Productions]] in early 1992, and co-founded GarageGames in 2000 (his own website dates it to 2001).[^ref-6][^ref-19][^ref-13][^ref-31] Sega-16 wrote that his adventure games "brought gamers engrossing experiences that allowed them to get closer to their characters", and that "PC gamers have been enjoying the fruits of his labors for over twenty years".[^ref-3]
 
 Beyond adventure games, Tunnell has said he is "credited with pioneering new game genres such as Outdoor Sports with Trophy Bass and Family Entertainment with the 3-D Ultra line of products that includes such mass-market titles as Pinball, Maximum Minigolf, and Cool Pool".[^ref-5] On those titles his credited role was usually Executive Producer.[^ref-8] The vault's pages for the line include [[1995 - 3-D Ultra Pinball|3-D Ultra Pinball]], [[1997 - 3-D Ultra MiniGolf|3-D Ultra MiniGolf]] and [[1999 - 3-D Ultra Cool Pool|3-D Ultra Cool Pool]].
 
@@ -26,7 +26,7 @@ Beyond adventure games, Tunnell has said he is "credited with pioneering new gam
 Tunnell co-founded Dynamix with Damon Slye in Eugene, Oregon. The surviving accounts of how it began differ in their details:
 
 - **Tunnell (2017):** "I got my Apple II in 1981, made my first game in 1982, and started the Computertutor software store in 1983 in my bedroom. Then I met Damon Slye, sold Computertutor, and started Dynamix in 1984."[^ref-9] In an earlier interview he put it more simply: "I founded Dynamix in Eugene, Oregon in 1984".[^ref-5]
-- **Damon Slye:** "Jeff owned a computer store in Eugene called Computertutor and it was one of the first software-only stores. So I would go in there and that's how I met him." Slye says he was already working on his game, and that Tunnell, who wanted to be a publisher, "partnered for a while... with a company called Software Entertainment Company, but that didn't work out."[^ref-21]
+- **Damon Slye:** "Jeff owned a computer store in Eugene called Computertutor and it was one of the first software-only stores. So I would go in there and that's how I met him." Slye recalls already working on a game at the time, and says that Tunnell, who wanted to be a publisher, "partnered for a while... with a company called Software Entertainment Company, but that didn't work out."[^ref-21]
 - **Sierra News Magazine (Summer 1990):** Dynamix "was founded as *Dynamix Software Development* in 1984 by Jeff Tunnell, owner of a Eugene software store, and Damon Slye, a University of Oregon computer science major". It became Dynamix, Inc. in September 1986.[^ref-22]
 - **Kevin Ryan (2007):** Slye "had just completed Stellar 7, an Apple II game, and Jeff was a computer store owner in downtown Eugene. One day Damon came by the shop, showed Jeff the game, and a computer game publishing company was born." Ryan says the company "was called Software Entertainment Corporation, but within a year they changed the name to Dynamix and changed the focus to game development from publishing."[^ref-6]
 
@@ -205,7 +205,7 @@ Special Thanks only (not production roles): Take a Break! Crosswords (1992), [[1
 [^ref-28]: [MobyGames - Red Baron credits (DOS, 1990)](https://www.mobygames.com/game/1766/red-baron/credits/) — "Executive Producer Jeffrey Tunnell"
 [^ref-29]: [MobyGames - Stellar 7 credits (DOS, 1990)](https://www.mobygames.com/game/938/stellar-7/credits/) — "Co-Producer Jeffrey Tunnell"; producer and designer Damon Slye
 [^ref-30]: [MobyGames - Lode Runner On-Line: The Mad Monks' Revenge credits](https://www.mobygames.com/game/2988/lode-runner-on-line-the-mad-monks-revenge/credits/) — "Executive Producer Jeffrey Tunnell (as Jeff Tunnell)"
-[^ref-31]: [Jeff Tunnell - official website](https://jefftunnell.com/) — "Last updated November 7, 2026": "Today we are building PlayWorlds, a web based, much expanded version of TIM"; PlayWorlds as current build, AI companion Fidget
+[^ref-31]: [Jeff Tunnell - official website](https://jefftunnell.com/) — "Last updated December 20, 2026": "Today we are building PlayWorlds, a web based, much expanded version of TIM"; PlayWorlds as current build, AI companion Fidget
 [^ref-32]: [MobyGames - Dynamix, Inc. (Wayback, June 2023)](https://web.archive.org/web/20230606025610/https://www.mobygames.com/company/42/dynamix-inc/) — "expanding from around 30 people to more than 100 in 1993"
 [^ref-33]: [Wikipedia - Dynamix](https://en.wikipedia.org/wiki/Dynamix) — Studio "closed by Sierra On-Line on August 14, 2001, as part of Sierra's restructuring under Vivendi Universal Interactive Publishing"
 [^ref-34]: [MobyGames - CyberGladiators credits](https://www.mobygames.com/game/2858/cybergladiators/credits/) — "Executive Producer: Jeffrey Tunnell"
