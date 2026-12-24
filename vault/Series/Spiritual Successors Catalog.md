@@ -7,12 +7,12 @@ first_release: 1993
 last_release: 2025
 total_games: 19
 genre: "Adventure (Sierra-tradition)"
-last_updated: '2026-12-12'
+last_updated: '2026-12-24'
 ---
 
 # Spiritual Successors Catalog
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 24, 2026</small>
 
 ## Overview
 
@@ -21,7 +21,7 @@ The Spiritual Successors catalog is the vault's umbrella for **19 entries (17 re
 The catalog spans three overlapping production threads:
 
 1. **Alumni studios** — Sierra veterans founding new companies or projects: Pinkerton Road (Jane Jensen + [[Robert Holmes]]), Guys From Andromeda (Mark Crowe + Scott Murphy), the Coles' [[Transolar Games]], Pierre Gilhodes's continuation of Gobliiins, Damon Slye's Mad Otter Games, and Ken & Roberta Williams's Cygnus Entertainment.[^ref-3][^ref-5][^ref-6][^ref-10][^ref-1][^ref-9]
-2. **Fan-developer indie studios** — Studios like [[Phoenix Online Studios]] (which began as the fan team behind *The Silver Lining*), [[Infamous Quests]] (ex-Infamous Adventures members making original IPs) and [[Himalaya Studios]] (Al Emmo, Mage's Initiation).[^ref-7][^ref-8][^ref-15]
+2. **Fan-developer indie studios** — Studios like [[Phoenix Online Studios]] (which began as the fan team behind *The Silver Lining*), [[Infamous Quests]] (ex-Infamous Adventures members making original IPs) and [[Himalaya Studios]] (Al Emmo, Mage's Initiation).[^ref-7][^ref-8][^ref-15][^ref-30]
 3. **Sierra-adjacent indie tributes** — Original games by indie developers working in the Sierra adventure style, such as *Fester Mudd*.[^ref-13]
 
 This catalog complements the Sierra-IP series pages (King's Quest Series, Quest for Glory Series, etc.) by documenting where those design traditions traveled after Sierra. The table's Thread column uses the three labels above: Alumni, Fan-developer and Indie tribute.
@@ -66,7 +66,7 @@ Jensen was a story consultant on Phoenix Online's *Cognition*.[^ref-4] In Novemb
 
 ### Transolar Games / Hero-U (Lori + Corey Cole)
 
-[[Lori Ann Cole]] and [[Corey Cole]] run [[Transolar Games]], Inc.[^ref-6] Before that, after leaving Sierra, they were the out-of-house designers of Legend Entertainment's [[1995 - Shannara|Shannara]] (1995), an original story set in Terry Brooks' fantasy world.[^ref-23][^ref-24] Their [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] took "six years, two Kickstarter campaigns" and was released in 2018 after "a lengthy, somewhat troubled development cycle," per PC Gamer.[^ref-12] The studio followed with [[2023 - Summer Daze - Tilly's Tale|Summer Daze: Tilly's Tale]], an interactive-fiction game set at Hero University.[^ref-6]
+[[Lori Ann Cole]] and [[Corey Cole]] run [[Transolar Games]], Inc.[^ref-6] Before that, after leaving Sierra, they were the out-of-house designers of Legend Entertainment's [[1995 - Shannara|Shannara]] (1995), an original story set in Terry Brooks' fantasy world.[^ref-23][^ref-24] Their [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] took "six years, two Kickstarter campaigns" and was released in 2018 after "a lengthy, somewhat troubled development cycle," per PC Gamer.[^ref-12] The studio followed with [[2023 - Summer Daze - Tilly's Tale|Summer Daze: Tilly's Tale]], an interactive-fiction game set at Hero University.[^ref-6] A follow-up, *Summer Daze: Ifeyo's Adventure*, is listed on Steam for Q2 2027.[^ref-48]
 
 ### Phoenix Online Studios (César Bittar et al.)
 
@@ -100,7 +100,7 @@ Several games in the catalog come from indie studios rather than Sierra alumni:
 - **[[2013 - Fester Mudd - Curse of the Gold|Fester Mudd: Curse of the Gold]]** — Prank Ltd.'s episodic adventure, published by Replay Games; it was meant to be a three-part series, but the other two episodes were cancelled.[^ref-13]
 - **[[2019 - Mage's Initiation - Reign of the Elements|Mage's Initiation: Reign of the Elements]]** — Himalaya Studios; QFG-style RPG-adventure hybrid.[^ref-15]
 
-*[[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]]*, by Adventure Mob / Corbomite Games, is an indie studio game but was co-designed by Sierra veterans Corey and Lori Cole.[^ref-14]
+*[[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]]*, by Adventure Mob / Corbomite Games, is an indie studio game but was co-designed by Sierra veterans Corey and Lori Cole; Steam sells it as Chapter 1.[^ref-14]
 
 ## Critical-reception arc
 
@@ -193,3 +193,4 @@ A Steam store search finds no listing for Blue Force, Shannara or Ace of Aces. *
 [^ref-45]: [Steam — Gold Rush! 2](https://store.steampowered.com/app/609100/Gold_Rush_2/) — Developer and publisher Sunlight Games; "The story of the sequel came from the pen of the developers of the original game"
 [^ref-46]: [GOG — Order of the Thorne: The King's Challenge](https://www.gog.com/en/game/order_of_the_thorne_the_kings_challenge) — Store page in stock
 [^ref-47]: [Giant Bomb — Mad Otter Games](https://giantbomb.com/wiki/Companies/Mad_Otter_Games) — company page listing Ace of Aces (2008), "a multiplayer flight combat simulator, built on Garage Game's 'Torque' engine and previously available on their InstantAction web gaming service"
+[^ref-48]: [Steam — Summer Daze: Ifeyo's Adventure](https://store.steampowered.com/app/3898030/) — "Release Date: Q2 2027"; developer and publisher Transolar Games
