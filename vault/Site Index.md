@@ -213,7 +213,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1982** — [[1982 - Pest Patrol|Pest Patrol]] — Last Updated: 2026-12-25
 - **1983** — [[1983 - Apple Cider Spider|Apple Cider Spider]] — Last Updated: 2026-12-04
 - **1983** — [[1983 - Aquatron|Aquatron]] — Last Updated: 2026-12-22
-- **1983** — [[1983 - Mine Shaft|Mine Shaft]] — Last Updated: 2026-12-22
+- **1983** — [[1983 - Mine Shaft|Mine Shaft]] — Last Updated: 2026-12-25
 - **1983** — [[1983 - Mr. Cool|Mr. Cool]] — Last Updated: 2026-12-10
 - **1983** — [[1983 - Sammy Lightfoot|Sammy Lightfoot]] — Last Updated: 2026-12-22
 - **1983** — [[1983 - WallWar|WallWar]] — Last Updated: 2026-12-13
