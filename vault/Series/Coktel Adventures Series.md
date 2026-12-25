@@ -16,7 +16,7 @@ last_updated: '2026-12-25'
 
 ## Overview
 
-The Coktel Adventures Series is SierraVault's umbrella for the games of the French developer and publisher [[Coktel Vision]], from its late-1980s releases to Sierra's ownership and on to the *Gobliiins* revivals of 2009–2026.[^ref-1][^ref-3] Coktel Vision was founded in 1984 by Roland Oskian (some sources give 1985); Sierra On-Line bought it on October 29, 1993.[^ref-17][^ref-4] Coktel was best known for its educational and adventure games.[^ref-1][^ref-2] Its best-known adventure series is [[Pierre Gilhodes]]'s *Gobliiins*, which he co-created with [[Muriel Tramis]].[^ref-1] This overview is a selection, not a full catalogue: it counts 35 games, of which 24 have SierraVault pages and 11 earlier titles from 1988–1991 are listed below without links. Wikipedia's Coktel Vision list starts a year earlier, with *Asterix and the Magic Carpet*, *Dakar Moto*, *Méwilo* and *Robinson Crusoe* in 1987, and also names titles missing here, such as *Freedom: Rebels in the Darkness* (1988) and *No Exit* (1990).[^ref-1][^ref-43]
+The Coktel Adventures Series is SierraVault's umbrella for the games of the French developer and publisher [[Coktel Vision]], from its late-1980s releases to Sierra's ownership and on to the *Gobliiins* revivals of 2009–2026.[^ref-1][^ref-3] Coktel Vision was founded in 1984 by Roland Oskian (some sources give 1985); Sierra On-Line bought it on October 29, 1993.[^ref-17][^ref-4] Coktel was best known for its educational and adventure games.[^ref-1][^ref-2] Its best-known adventure series is [[Pierre Gilhodes]]'s *Gobliiins*, which he co-created with [[Muriel Tramis]].[^ref-1][^ref-52] This overview is a selection, not a full catalogue: it counts 35 games, of which 24 have SierraVault pages and 11 earlier titles from 1988–1991 are listed below without links. Wikipedia's Coktel Vision list starts a year earlier, with *Asterix and the Magic Carpet*, *Dakar Moto*, *Méwilo* and *Robinson Crusoe* in 1987, and also names titles missing here, such as *Freedom: Rebels in the Darkness* (1988) and *No Exit* (1990).[^ref-1][^ref-43]
 
 Coktel was unusual among Sierra-lineage studios because:
 
@@ -25,7 +25,7 @@ Coktel was unusual among Sierra-lineage studios because:
 
 ## Pre-Sierra Coktel Era (1988–1993)
 
-Coktel published its simulation and erotic games under Tomahawk, which was "presented as a subsidiary" but "was only a label that Coktel Vision used to publish simulation and erotic games to distance themselves from edutainment titles".[^ref-1] MobyGames credits Tomahawk on 14 games from 1988 to 1991.[^ref-18] *Tilt* still named it as publisher of the *Fascination* CD-ROM in June 1992,[^ref-35] and Atari ST re-releases of *Emmanuelle*, *Geisha* and *Legend of Djel* carried the label into 1993.[^ref-36] Wikipedia also says Coktel localised Sierra's games and published them through Tomahawk,[^ref-1] but French magazines name Sierra itself as publisher, distributed by Ubi Soft during 1993[^ref-37][^ref-38][^ref-39][^ref-40] and by Coktel Vision in January 1994.[^ref-51] The table is likewise a selection: [[Tomahawk]] labelled 14 games in all, and some of them are not listed here. Designers for linked titles follow each game's SierraVault page. The 11 unlinked titles are pre-Sierra releases that have no page under the archive's Sierra-era inclusion rule; their designer credits follow each game's MobyGames credits.
+Coktel published many of its non-educational games, including the French release of *Gobliiins*,[^ref-54] under Tomahawk, which Wikipedia says was "presented as a subsidiary" but "was only a label that Coktel Vision used to publish simulation and erotic games to distance themselves from edutainment titles".[^ref-1] MobyGames credits Tomahawk on 14 games from 1988 to 1991.[^ref-18] *Tilt* still named it as publisher of the *Fascination* CD-ROM in June 1992,[^ref-35] and Atari ST re-releases of *Emmanuelle*, *Geisha* and *Legend of Djel* carried the label into 1993.[^ref-36] Wikipedia also says Coktel localised Sierra's games and published them through Tomahawk,[^ref-1] but *Tilt*'s listings name Sierra itself as publisher, distributed by Ubi Soft during 1993[^ref-37][^ref-38][^ref-39][^ref-40] and by Coktel Vision in January 1994.[^ref-51] The table is likewise a selection: [[Tomahawk]] labelled 14 games in all, and some of them are not listed here. Designers for linked titles follow each game's SierraVault page. The 11 unlinked titles are pre-Sierra releases that have no page under the archive's Sierra-era inclusion rule; their designer credits follow each game's MobyGames credits.
 
 | Year | Title | Designer | Notes |
 |------|-------|--------------------------|-------|
@@ -36,7 +36,7 @@ Coktel published its simulation and erotic games under Tomahawk, which was "pres
 | 1989 | *E.S.S.: European Space Simulator* | François Nédélec, Roland Oskian[^ref-28] | Simulation (Tomahawk) |
 | 1989 | *Legend of Djel* | Joseph Kluytmans, Muriel Tramis[^ref-29] | Adventure (Tomahawk) |
 | 1990 | *Cougar Force* | Joseph Kluytmans[^ref-30] | Action (Tomahawk) |
-| 1990 | *Galactic Empire* | François Nédélec, Frédéric Chauvelot[^ref-31] | Sci-fi action-adventure[^ref-31] |
+| 1990 | *Galactic Empire* | François Nédélec, Frédéric Chauvelot[^ref-31] | Sci-fi action-adventure (Tomahawk)[^ref-31][^ref-18] |
 | 1990 | *Geisha* | Muriel Tramis[^ref-32] | Erotic adventure (Tomahawk) |
 | 1991 | [[1991 - Gobliiins\|Gobliiins]] | Pierre Gilhodes, Muriel Tramis | **Founds the Gobliiins series** |
 | 1991 | *A.G.E.* | François Nédélec, Frédéric Chauvelot[^ref-33] | Simulation |
@@ -45,7 +45,7 @@ Coktel published its simulation and erotic games under Tomahawk, which was "pres
 | 1992 | [[1992 - Gobliins 2 - The Prince Buffoon\|Gobliins 2: The Prince Buffoon]] | Pierre Gilhodes (created by); Muriel Tramis (project manager)[^ref-45] | Second Gobliiins |
 | 1992 | [[1992 - Bargon Attack\|Bargon Attack]] | Claude Marc, Serge Marc | Sci-fi adventure |
 | 1992 | [[1992 - Ween - The Prophecy\|Ween: The Prophecy]] | Joseph Kluytmans, Corinne Perrot | Fantasy adventure |
-| 1992 | [[1992 - Inca\|Inca]] | Pierre Gilhodes, Yannick Chosse | Sci-fi action-adventure |
+| 1992 | [[1992 - Inca\|Inca]] | Pierre Gilhodes / Yannick Chosse (sources disagree; see the game page) | Sci-fi action-adventure |
 
 ## Sierra Era (1993–1996)
 
@@ -54,11 +54,11 @@ Coktel published its simulation and erotic games under Tomahawk, which was "pres
 | 1993 | [[1993 - Goblins Quest 3\|Goblins Quest 3]] | Pierre Gilhodes, Muriel Tramis | Third Gobliiins |
 | 1993 | [[1993 - Lost in Time\|Lost in Time]] | Muriel Tramis | First-person adventure |
 | 1993 | [[1993 - Inca II - Wiracocha\|Inca II: Nations of Immortality (*Wiracocha* in Europe)]] | Yannick Chosse, Stéphane Ressot[^ref-23] | Inca sequel |
-| 1995 | [[1995 - The Bizarre Adventures of Woodruff and the Schnibble\|The Bizarre Adventures of Woodruff and the Schnibble]] | Pierre Gilhodes, Muriel Tramis, Stéphane Fournier | Gilhodes's last Coktel game |
+| 1995 | [[1995 - The Bizarre Adventures of Woodruff and the Schnibble\|The Bizarre Adventures of Woodruff and the Schnibble]] | Pierre Gilhodes, Muriel Tramis, Stéphane Fournier | Called Gilhodes's last Coktel game in MobyGames' biography[^ref-9] |
 | 1995 | [[1995 - The Last Dynasty\|The Last Dynasty]] | Philippe Lamarque, Frédéric Chauvelot | Space combat and adventure |
 | 1996 | [[1996 - Urban Runner\|Urban Runner]] | Philippe Lamarque, Silvan Boris Schmid, Muriel Tramis | Interactive-movie adventure |
 
-After the acquisition Sierra became Coktel's games publisher in the United States and used the former Tomahawk distribution structure to build its own European distribution network.[^ref-2] In February 1996 CUC International agreed to buy Sierra (completed July 1996), and Coktel became part of CUC Software.[^ref-21][^ref-1]
+After the acquisition Sierra became Coktel's games publisher in the United States and used the former Tomahawk distribution structure to build its own European distribution network, according to MobyGames.[^ref-2] *Les Echos* reported in May 1994 that Coktel would distribute Sierra's programs in Europe, while Sierra represented Coktel's educational products in the United States under licence.[^ref-17] In February 1996 CUC International agreed to buy Sierra (completed July 1996), and Coktel became part of CUC Software.[^ref-21][^ref-1]
 
 ### The Gobliiins puzzle-adventure line
 
@@ -68,7 +68,7 @@ In the *Gobliiins* games the player usually controls several goblins, each with 
 
 After *Urban Runner* became a commercial failure in 1996, Coktel focused on educational titles rather than adventure games.[^ref-1] In October 2005 it was sold to the French publisher Mindscape, which "retained the Coktel brand until closing in 2011".[^ref-1][^ref-19]
 
-Coktel's educational lines were its own products, not Tomahawk's. Wikipedia credits *Adibou* to Coktel Vision as developer and publisher, and the vault's *Playtoons* pages give Coktel Vision as developer.[^ref-5] Coming Soon Magazine reported that over 1.5 million copies of the ADI series had been sold worldwide since its introduction in 1990.[^ref-48] Educational titles with SierraVault pages:
+Coktel's educational lines were its own products, not Tomahawk's. Wikipedia credits *Adibou* to Coktel Vision as developer and publisher, and the vault's *Playtoons* pages give Coktel Vision as developer.[^ref-5] Coming Soon Magazine reported that over 1.5 million copies of the ADI series had been sold worldwide since its introduction in 1990; it described ADI as for ages 7 to 15 and Adiboo (*Adibou* in French) as ADI's cousin, created for younger children.[^ref-48] Educational titles with SierraVault pages:
 
 | Year | Title | Developer / Publisher (per game page) |
 |------|-------|---------------------------------------|
@@ -84,7 +84,7 @@ Coktel's educational lines were its own products, not Tomahawk's. Wikipedia cred
 
 ## Gobliiins Revivals (2009–2026)
 
-In 2009, [[Pierre Gilhodes]] returned to the series with [[2009 - Gobliiins 4|Gobliiins 4]].[^ref-3] MobyGames lists Société Pollene as developer and 1C Company and Snowball Studios (Russia) and Kalypso Media (France, Germany, UK) as publishers.[^ref-6] Its game page credits the design to Gilhodes, with Tramis credited only in the thanks; MobyGames' credits list Gilhodes as designer and thank Tramis as co-author of the scenarios for the first three games, while Wikipedia's *Gobliiins* article says the game was "designed by Pierre Gilhodes and Muriel Tramis".[^ref-46][^ref-3] MobyGames' biography calls *Woodruff and the Schnibble* (1995) the last game Gilhodes worked on for Coktel, though his MobyGames credits also list graphics on Playtoons 4 and Playtoons 5 (both 1995).[^ref-9][^ref-42]
+In 2009, [[Pierre Gilhodes]] returned to the series with [[2009 - Gobliiins 4|Gobliiins 4]].[^ref-3] MobyGames lists Société Pollene as developer and 1C Company and Snowball Studios (Russia) and Kalypso Media (France, Germany, UK) as publishers.[^ref-6] MobyGames' credits name Gilhodes and Société Pollene as designers, and thank Tramis as co-author of the scenarios for the first three games and of the ergonomics system used in *Gobliiins 4*, while Wikipedia's *Gobliiins* article says the game was "designed by Pierre Gilhodes and Muriel Tramis".[^ref-46][^ref-3] MobyGames' biography calls *Woodruff and the Schnibble* (1995) the last game Gilhodes worked on for Coktel, though his MobyGames credits also list graphics on Playtoons 4 and Playtoons 5 (both 1995) and a thanks credit on Urban Runner (1996).[^ref-9][^ref-42]
 
 On 27 May 2026 Red Art Games and Red Art Studios released the *Gobliiins Collection*, five point-and-click adventure games, for PlayStation 5, Xbox Series and Switch; a Switch 2 version followed on 17 August 2026.[^ref-47][^ref-49]
 
@@ -93,7 +93,7 @@ On 27 May 2026 Red Art Games and Red Art Studios released the *Gobliiins Collect
 ## Designer Profiles
 
 - **[[Pierre Gilhodes]]** — co-created *Gobliiins* with Tramis; designer of *Gobliiins 4* and developer of *Gobliiins 5* and *GOBLiiNS6*.[^ref-1][^ref-7][^ref-8][^ref-9]
-- **[[Muriel Tramis]]** — joined Coktel in 1986 and became its leading designer; co-created *Gobliiins*.[^ref-1][^ref-10] *La Croix* calls her the creator of the *Adibou* educational series, while Wikipedia names Roland Oskian as *Adibou*'s creator.[^ref-20][^ref-5]
+- **[[Muriel Tramis]]** — joined Coktel in 1986 and became its leading designer; co-created *Gobliiins*.[^ref-1][^ref-10] *La Croix* calls her the creator of the *Adibou* educational series, while Wikipedia names Roland Oskian as *Adibou*'s creator.[^ref-20][^ref-5] *Konbini* calls Oskian and Manuelle Mauger its co-creators.[^ref-53]
 - **Roland Oskian** — founder of Coktel Vision, a former Matra Espace executive.[^ref-17]
 
 ## Legacy
@@ -103,7 +103,7 @@ Coktel's productions were mostly European. MobyGames' Tomahawk page says none of
 ## See Also
 
 - [[Coktel Vision]] — developer page
-- [[Tomahawk]] — Coktel's label for simulation and erotic games
+- [[Tomahawk]] — Coktel's label for non-educational games
 - [[Pierre Gilhodes]] — Gobliiins designer
 - [[Muriel Tramis]] — Coktel designer
 - [[Corporate Lineage]] — Sierra acquisition era
@@ -111,7 +111,7 @@ Coktel's productions were mostly European. MobyGames' Tomahawk page says none of
 
 ## References
 
-[^ref-1]: [Wikipedia — Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) — founded 1984 by Oskian; best known for educational and adventure games; Tomahawk "only a label … to publish simulation and erotic games"; says Coktel published Sierra's games through Tomahawk (Wikipedia's claim; not confirmed by the French magazine credits cited here); Urban Runner failure and turn to education (1996); CUC Software; sold to Mindscape October 2005; brand retained "until closing in 2011"; Tramis and Gilhodes
+[^ref-1]: [Wikipedia — Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) — founded 1984 by Oskian; best known for educational and adventure games; Tomahawk "only a label … to publish simulation and erotic games"; says Coktel published Sierra's games through Tomahawk (Wikipedia's claim; not confirmed by the Tilt credits cited here); Urban Runner failure and turn to education (1996); CUC Software; sold to Mindscape October 2005; brand retained "until closing in 2011"; Tramis and Gilhodes
 [^ref-2]: [MobyGames — Coktel Vision (Wayback, February 2023)](https://web.archive.org/web/20230228201255/https://www.mobygames.com/company/1127/coktel-vision/) — company 1127; game credits; Sierra "used the former Tomahawk distribution structure to build its own European distribution network"
 [^ref-3]: [Wikipedia — Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) — number of "i"s indicates the number of controllable characters; Gobliiins 4 (2009, Pollene), Gobliiins 5 (2023) and GOBLiiNS6 (2026), the last two built in Adventure Game Studio; Gobliiins 4 "designed by Pierre Gilhodes and Muriel Tramis, developed by Société Pollene"
 [^ref-4]: [The Digital Antiquarian — The Mortgaging of Sierra Online](https://www.filfre.net/2019/07/the-mortgaging-of-sierra-online/) — "On October 29, 1993, they bought the French developer and publisher Coktel Vision"; "Coktel had been around since 1985"
@@ -156,3 +156,6 @@ Coktel's productions were mostly European. MobyGames' Tomahawk page says none of
 [^ref-49]: [Gematsu — Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) — release list: "(Switch 2) Worldwide Aug 17 2026"; five games: Gobliiins, Gobliins 2, Goblins 3, Gobliiins 4, Gobliiins 5
 [^ref-50]: [itch.io – GOBLiiNS6 (Wayback Machine, February 10, 2026)](https://web.archive.org/web/20260210173355/https://pierre-gilhodes.itch.io/gobliins6) – Store page captured February 10, 2026, with "Buy Now" and status Released
 [^ref-51]: [Tilt n°122 (January 1994)](https://archive.org/details/Tilt122) — *Incredible Toons* review: "Editeur : Sierra; Distributeur : Coktel Vision"
+[^ref-52]: [TV Tropes — Coktel Vision](https://tvtropes.org/pmwiki/pmwiki.php/Creator/CoktelVision) — fan wiki: "best known for the Gobliiins series of adventure games"
+[^ref-53]: [Konbini — Dix bails sur Adibou que tu n'as (peut-être) jamais entendus](https://www.konbini.com/techno/dix-bails-sur-adibou-que-tu-nas-peut-etre-jamais-entendus/) — "le cocréateur du jeu Roland Oskian"; "la cocréatrice Manuelle Mauger"
+[^ref-54]: [Tilt n°98 (January 1992)](https://archive.org/details/Tilt098) — *Gobliiins* review: "Editeur : Tomahawk"
