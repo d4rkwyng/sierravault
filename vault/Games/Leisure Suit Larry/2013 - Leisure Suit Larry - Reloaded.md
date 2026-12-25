@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: Unity
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 description: 'Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded is a
   2013 HD remake of Al Lowe''s 1987 Sierra adventure game, crowdfunded on Kickstarter,
   developed by N-Fusion Interactive and published by Replay Games.'
@@ -18,7 +18,7 @@ tags: [2010s, adventure, al-lowe, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -39,9 +39,9 @@ The game follows the misadventures of Larry Laffer, a "40-year-old virgin in pur
 
 ## Story Summary
 
-The game centers on Larry Laffer, described as one of "gaming's more infamous characters"[^ref-24] and "one of the most iconic characters in the history of computer gaming"[^ref-15]. IMDb's synopsis calls him a "lovable loser"[^ref-40], and his quest is straightforward: when the remake was greenlit on Steam, the Financial Post summed up the 1987 original as a game about helping its hero find a sexual partner[^ref-9]. Set in the fictional city of Lost Wages, the game has five buildings to explore: Lefty's Bar, a mini-mart, a wedding chapel, a multi-floor casino and a disco[^ref-18].
+The game centers on Larry Laffer, called by Game Informer one of "gaming's more infamous characters, at least among the people who still remember him by name"[^ref-24], and by the game's own store description "one of the most iconic characters in the history of computer gaming"[^ref-15]. IMDb's synopsis calls him a "lovable loser"[^ref-40], and his quest is straightforward: when the remake was greenlit on Steam, the Financial Post summed up the 1987 original as a game about helping its hero find a sexual partner[^ref-9]. Set in the fictional city of Lost Wages, the game has five buildings to explore: Lefty's Bar, a mini-mart, a wedding chapel, a multi-floor casino and a disco[^ref-18].
 
-The remake expands on the original's narrative with additional character interactions and locations. The credited cast includes the women Larry pursues (Fawn, Faith, Eve and the new Jasmine) along with the Hooker outside Lefty's, and several voiced "Kickstarter Patron" characters[^ref-8]. Jasmine is a new character, absent from both the 1987 original and the 1991 SCI remake[^ref-21]. As one walkthrough noted, "this game differs slightly from the original. Most puzzles are the same, but a few of them are completely different, not to mention that Jasmine didn't even exist in the original game"[^ref-21].
+The remake expands on the original's narrative with additional character interactions and locations. The credited cast includes the women Larry pursues (Fawn, Faith, Eve and the new Jasmine) along with the Hooker upstairs at Lefty's Bar[^ref-21], and several voiced "Kickstarter Patron" characters[^ref-8]. Jasmine is a new character, absent from both the 1987 original and the 1991 SCI remake[^ref-21]. As one walkthrough noted, "this game differs slightly from the original. Most puzzles are the same, but a few of them are completely different, not to mention that Jasmine didn't even exist in the original game"[^ref-21].
 
 ## Gameplay
 
@@ -67,28 +67,29 @@ The age-check quiz returns: players must answer trivia that only an adult should
 
 ### Contemporary Reviews
 
-The 2013 remake received "mixed or average" reviews, with a Metacritic score of 56/100[^ref-18]. GameSpot awarded it 4/10, with reviewer Jason Venter writing that "there's not enough new gameplay to hide the fact that the original Leisure Suit Larry game was every bit as shallow as its sexually frustrated protagonist"[^ref-31]. Game Informer's Jeff Cork gave it 6/10, observing that "Newcomers may find the gameplay and core concept as chafing as a pair of sweaty polyester slacks"[^ref-24].
+The 2013 remake received "mixed or average" reviews, with a Metacritic score of 56/100[^ref-18]. GameSpot awarded it 4/10, with reviewer Jason Venter writing that "The remake is packed with clever dialogue, and the HD artwork looks very nice, but there's not enough new gameplay to hide the fact that the original Leisure Suit Larry game was every bit as shallow as its sexually frustrated protagonist"[^ref-31]. Game Informer's Jeff Cork gave it 6/10, observing that "Newcomers may find the gameplay and core concept as chafing as a pair of sweaty polyester slacks, but Leisure Suit Larry Reloaded will likely please the people who backed it on Kickstarter"[^ref-24].
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | GameSpot | 4/10 | "The problem is that even with improvements, Larry is a relic"[^ref-31] |
 | Game Informer | 6/10 | Criticized inconsistent visual quality[^ref-24] |
 | Gaming Nexus | 6.5/10 | Called the remake a "Betty White on Botox" clone[^ref-35] |
-| GodisaGeek | 4/10 | "The comedy does feel dated and it all comes across as a little lifeless"[^ref-36] |
+| GodisaGeek | 4/10 | For new players, "the comedy does feel dated and it all comes across as a little lifeless"; nostalgia should carry long-time fans through the weaker moments[^ref-36] |
 | PCMag | 3/5 | "The result is something more rickety than raunchy"[^ref-58] |
-| Adventure Gamers | 4/5[^ref-18] | More positive, calling it "an almost perfect remake"[^ref-45] |
+| Adventure Gamers | 4/5[^ref-18] | "An almost perfect remake", though short and with humour that "certainly won't be for everyone"[^ref-45] |
+| GamesRadar | 2.5/5 | "It only really works as a pure nostalgia play"[^ref-33] |
+
+JayIsGames reviewer Tricky wrote that "these guys get Larry... the obliviousness, the dorkiness, and all those other attributes that ensure this loser stays just that much more loveable than pathetic"[^ref-41]. GamesRadar was less taken, judging that its "gameplay doesn't translate nearly as well to the modern gaming era"[^ref-33].
 
 ### Modern Assessment
 
 User reception among GOG customers was more positive, averaging 4/5 stars[^ref-37], and Steam's user reviews were rated "Very Positive"[^ref-87]. On the GameFAQs boards, some Kickstarter backers were enthusiastic, with one stating "I contributed $125 to make this game happen, 6 times the price of the game itself, and I'm so happy I did it"[^ref-22]. Another poster wrote "I have not heard of a SINGLE kickstarter backer who was disappointed in Al Lowe's work here"[^ref-22].
 
-JayIsGames reviewer Tricky wrote that "these guys get Larry... the obliviousness, the dorkiness, and all those other attributes that ensure this loser stays just that much more loveable than pathetic"[^ref-41]. GamesRadar was less taken, judging that its "gameplay doesn't translate nearly as well to the modern gaming era"[^ref-33].
-
 ## Development
 
 ### Origins
 
-The remake project began when Replay Games, founded by Paul Trowe[^ref-55], reached a licensing agreement with IP holder Codemasters[^ref-18]. Replay originally planned to have Adventure Mob, a Tel Aviv-based game studio, build a cross-platform game using the Unity engine; in July 2012 Trowe said the company would instead use N-Fusion Interactive of Manalapan, New Jersey[^ref-86]. However, traditional publishers showed no interest in funding development[^ref-34]. As Al Lowe explained, "Replay Games had the rights to Leisure Suit Larry for months and was unable to find a publisher interested in funding development. Had Paul Trowe and I not stumbled into Tim Shaffer at a conference, we might still be hunting for funding"[^ref-34].
+The remake project began when Replay Games, founded by Paul Trowe[^ref-55], reached a licensing agreement with IP holder Codemasters[^ref-18]. Replay originally planned to have Adventure Mob, a Tel Aviv-based game studio, build a cross-platform game using the Unity engine; in July 2012 Trowe said the company would instead use N-Fusion Interactive of Manalapan, New Jersey[^ref-86]. Traditional publishers showed no interest in funding development[^ref-34]. As Al Lowe explained, "Replay Games had the rights to Leisure Suit Larry for months and was unable to find a publisher interested in funding development. Had Paul Trowe and I not stumbled into Tim Shaffer at a conference, we might still be hunting for funding"[^ref-34].
 
 The Kickstarter campaign, titled "Make Leisure Suit Larry come again!", ran from April 2 to May 2, 2012[^ref-42]. The campaign successfully raised $655,182 from 14,081 backers, exceeding the $500,000 goal[^ref-42]. This funding model proved crucial, as Al Lowe noted that Kickstarter made the project possible when traditional funding had failed[^ref-34].
 
@@ -139,17 +140,18 @@ The game was rebuilt and animated from scratch[^ref-24]. Game Informer's Jeff Co
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | June 27, 2013 | Windows, macOS, Linux | Original release[^ref-57][^ref-18] |
-| Mobile | July 17, 2013 | iOS, Android | Mobile release[^ref-18]; MobyGames also lists iPhone and iPad on this date[^ref-85] |
-| Android | August 13, 2013 | Android | Android version pulled from Google Play the day after launch[^ref-60]; MobyGames lists this release date[^ref-85] |
+| Mobile | July 17, 2013 | iOS, Android | Mobile release[^ref-18]; MobyGames also lists iPhone and iPad on this date[^ref-85]; the Android version was pulled from Google Play the day after it went live[^ref-60] |
+| Android | August 13, 2013 | Android | Android release date listed by MobyGames[^ref-85] |
+| Desura | February 6, 2014 | Desura | Release listed by Delisted Games[^ref-15] |
 | Boxed retail | October 29, 2013 | North America | Boxed edition announced by Replay Games[^ref-88] |
 | Windows Phone | January 20, 2015 | Windows Phone | Release listed by MobyGames[^ref-85] |
-| Steam delisting | November 24, 2017 | Windows | Removed from the Steam store[^ref-15] |
+| Steam delisting | November 24, 2017 | Windows, macOS, Linux | Removed from the Steam store[^ref-15][^ref-87] |
 
 ## Legacy
 
 Replay Games billed Reloaded as "the first major game to be released with funding by Kickstarter"[^ref-79], and Al Lowe told GamingBolt that, "to the best of my knowledge", it was "the very first game 'out the door'" among Kickstarter projects[^ref-34]. Both are the makers' own claims.
 
-Some backers were delighted with the result[^ref-22], while GamesRadar concluded that it "only really works as a pure nostalgia play"[^ref-33].
+Some backers were delighted with the result[^ref-22], while GamesRadar concluded that it "only really works as a pure nostalgia play", though one that "a multitude of loyal fans" would enjoy[^ref-33].
 
 A boxed version of Reloaded reached North American retail on October 29, 2013, Replay Games announced[^ref-88]. In December 2013 GameSpot reported that Al Lowe had left Replay Games, citing in part the arrest of Replay president Paul Trowe; Lowe said, "There were many reasons for my departure, including that [2012] incident," and added that, to his knowledge, Replay retained the rights to publish more Leisure Suit Larry games[^ref-89].
 
@@ -194,9 +196,9 @@ The game was delisted from Steam on November 24, 2017[^ref-15], and the Steam st
 [^ref-23]: [GameFAQs Walkthrough Discussion](https://gamefaqs.gamespot.com/boards/714533-leisure-suit-larry-reloaded/66610363) – Gameplay optimization tips
 [^ref-24]: [Game Informer Review](https://gameinformer.com/games/leisure_suit_larry_reloaded/b/pc/archive/2013/06/27/larry-laffer-rides-again.aspx) – Professional critical assessment
 [^ref-31]: [GameSpot Review](https://web.archive.org/web/20130702065034/http://www.gamespot.com/leisure-suit-larry-reloaded/reviews/leisure-suit-larry-reloaded-review-6410868/) – Jason Venter review, 4.0/10
-[^ref-33]: [GamesRadar Review](http://www.gamesradar.com/leisure-suit-larry-reloaded-review/) – Modern era gameplay assessment
+[^ref-33]: [GamesRadar Review](http://www.gamesradar.com/leisure-suit-larry-reloaded-review/) – July 2013 review, 2.5/5
 [^ref-34]: [GamingBolt Interview](http://gamingbolt.com/leisure-suit-larry-reloaded-interview-nsa-interference-unprintable-thoughts-kickstarter-benefits-and-more) – Al Lowe development insights
-[^ref-35]: [Gaming Nexus Review](https://www.gamingnexus.com/Article/Leisure-Suit-Larry-Reloaded/Item4070.aspx) – Critical assessment with harsh scoring
+[^ref-35]: [Gaming Nexus Review](https://www.gamingnexus.com/Article/Leisure-Suit-Larry-Reloaded/Item4070.aspx) – Review, 6.5/10
 [^ref-36]: [God is a Geek Review](https://web.archive.org/web/20130825085613/http://www.godisageek.com/2013/08/leisure-suit-larry-reloaded-review/) – Dated humor criticism
 [^ref-37]: [GOG Store Page](https://www.gog.com/en/game/leisure_suit_larry_reloaded) – Availability and user reviews; 69 reviews averaging 4/5, Windows
 [^ref-40]: [IMDb Database Entry](https://www.imdb.com/title/tt2446570/) – Cast information and plot description
