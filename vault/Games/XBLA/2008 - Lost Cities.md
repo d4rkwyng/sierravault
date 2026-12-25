@@ -23,7 +23,7 @@ tags: [2000s, card-game, xbla, sierra-online]
 
 **Lost Cities** is a digital card game for Xbox Live Arcade, developed by Sierra Online Shanghai (formerly Studio Ch'in) and published by Sierra Online, the Vivendi Games division that published its Xbox Live Arcade titles.[^ref-8][^ref-25][^ref-28] Sierra Online announced it on March 24, 2008,[^ref-7][^ref-26] and it was released on April 23, 2008, for 800 Microsoft Points, worldwide except Japan and Korea.[^ref-21][^ref-15] It adapts Reiner Knizia's 1999 card game of the same name.[^ref-2][^ref-6][^ref-25]
 
-Players mount expeditions to five lost cities, each represented by a colored suit of cards, and must manage risk and timing so that each expedition they start returns a profit rather than a loss.[^ref-22][^ref-23] The game was removed from the Xbox Live Arcade in early 2009, only the second game ever pulled from the service.[^ref-27][^ref-14]
+Players mount expeditions to five lost cities, each represented by a colored suit of cards, and must manage risk and timing so that each expedition they start returns a profit rather than a loss.[^ref-22][^ref-23] The game was removed from the Xbox Live Arcade in early 2009, only the second game ever pulled from the service.[^ref-27][^ref-15]
 
 > [!info]- Game Info
 > **Developer:** Sierra Online Shanghai[^ref-8][^ref-15]
@@ -58,7 +58,7 @@ The scoring creates tension between risk and reward:[^ref-22][^ref-24]
 
 1. **Base Cost**: starting an expedition costs 20 points.
 2. **Card Values**: the face value of each expedition card played is added.
-3. **Investment Multipliers**: investment cards must be played before any numbered card. One investment card doubles the expedition's total, so the starting cost becomes −40. Two make it ×3 and −60.
+3. **Investment Multipliers**: investment cards must be played before any numbered card. One investment card doubles the expedition's total, so the starting cost becomes −40. Two make it ×3 and −60, and all three make it ×4 and −80.[^ref-31]
 
 A well-planned expedition can score well, but a poorly managed one ends in heavy losses, especially when investment cards are involved.[^ref-23][^ref-24]
 
@@ -126,9 +126,9 @@ MobyGames counts roughly 15 Sierra Online releases between 2006 and 2008. It rec
 
 ### Delisting
 
-The sources differ on when Lost Cities disappeared from the Xbox Live Marketplace. Delisted Games dates the delisting to January–February 2009, with the game last confirmed available on January 22, 2009 and its availability questioned by February 20, 2009.[^ref-14] Joystiq, by contrast, wrote that the game had disappeared from Xbox Live Arcade "as recently as early March" 2009.[^ref-29] 1UP reported it on April 16, 2009, as "just the second time since the Xbox Live Arcade was launched" that a game had been removed; the first was *Yaris*.[^ref-27] At the time 1UP called the reason "unclear" and pointed to Joystiq's theory of licensing problems after the Activision–Vivendi merger.[^ref-27]
+The sources differ on when Lost Cities disappeared from the Xbox Live Marketplace. MobyGames says April 2009.[^ref-15] Delisted Games dates the delisting to January–February 2009, with the game last confirmed available on January 22, 2009 and its availability questioned by February 20, 2009.[^ref-14] Joystiq, by contrast, wrote that the game had disappeared from Xbox Live Arcade "as recently as early March" 2009.[^ref-29] 1UP reported it on April 16, 2009, as "just the second time since the Xbox Live Arcade was launched" that a game had been removed; the first was *Yaris*.[^ref-27] At the time 1UP called the reason "unclear" and pointed to Joystiq's theory of licensing problems after the Activision–Vivendi merger.[^ref-27]
 
-On April 28, 2009, Joystiq reported, citing *Official Xbox Magazine* via GamerBytes, that "the Lost Cities license reverted back to the original licensor after the merger". Without that license, Activision could no longer sell the game.[^ref-29] Joystiq added that the trial version could still be re-downloaded but the full version could not.[^ref-29] Delisted Games likewise attributes the delisting to Sierra Online losing the license from Reiner Knizia.[^ref-14] TrueAchievements lists the game as removed from the Microsoft Store.[^ref-12]
+On April 28, 2009, Joystiq reported, citing *Official Xbox Magazine* via GamerBytes, that "the Lost Cities license reverted back to the original licensor after the merger". Without that license, Activision could no longer sell the game.[^ref-29] Joystiq added that the trial version could still be re-downloaded but the full version could not.[^ref-29] Delisted Games likewise attributes the delisting to Sierra Online losing the license from Reiner Knizia.[^ref-14] The game's Xbox.com page in April 2008 carried the copyright line "© 2008 KOSMOS Verlag Germany".[^ref-32] TrueAchievements lists the game as removed from the Microsoft Store.[^ref-12]
 
 ### Related Games
 
@@ -182,3 +182,5 @@ When Lost Cities was announced in March 2008, Shacknews called it the latest add
 [^ref-28]: [Vivendi Acquires Secret Lair, Studio Ch'in - Gamasutra / Game Developer](https://www.gamedeveloper.com/game-platforms/vivendi-acquires-secret-lair-studio-ch-in) - Brandon Boyer, September 28, 2006: Studio Ch'in (Shanghai) and Secret Lair acquired to make Sierra Online a key XBLA publisher; planned XBLA titles
 [^ref-29]: [Lost Cities disappearance explained - Joystiq (Wayback)](https://web.archive.org/web/20090501130243/http://xbox.joystiq.com/2009/04/28/lost-cities-disappearance-explained) - Richard Mitchell, April 28, 2009: "the Lost Cities license reverted back to the original licensor after the merger"; trial still re-downloadable, full version not
 [^ref-30]: [Lost Cities - Steam](https://store.steampowered.com/app/520680/) - BlueLine Games' licensed PC version, released May 19, 2018
+[^ref-31]: [GameSpot – Lost Cities review (Wayback)](https://web.archive.org/web/20090205172638/http://www.gamespot.com:80/xbox360/puzzle/lostcities/review.html) – Three investment cards per color; multipliers of two, three and four; starting costs of -40, -60 and -80
+[^ref-32]: [Xbox.com – Lost Cities (Wayback, April 22, 2008)](https://web.archive.org/web/20080422195353/http://www.xbox.com:80/en-US/games/l/lostcitiesxboxlivearcade/) – "© 2008 KOSMOS Verlag Germany. All rights reserved. Published by Sierra Online"
