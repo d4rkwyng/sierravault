@@ -10,7 +10,7 @@ series: Ultima
 engine: Commodore BASIC with assembly language routines
 protagonist: Unnamed Prisoner
 sierra_lineage: Sierra Published
-last_updated: '2026-12-21'
+last_updated: '2026-12-25'
 description: 'Ultima: Escape from Mt. Drash is a rare 1983 VIC-20 maze game by Keith
   Zabalaoui, published by Sierra On-Line with Richard Garriott''s permission to use
   the Ultima name, and long the subject of a collectors'' legend that it was unauthorized.'
@@ -18,7 +18,7 @@ tags: [1980s, sierra, ultima]
 ---
 # Ultima: Escape from Mt. Drash
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ The player has been imprisoned within Mt. Drash by creatures called "garrintrots
 
 Wikipedia calls the name "garrintrots" a pun on Garriott's surname, and the CRPG Addict calls it "an obvious and weird play on 'Garriott'"; the Ultima Codex is more cautious and says the derivation is "uncertain"[^ref-1][^ref-11][^ref-3]. Beyond these names, the game shares virtually no story or setting with the mainline Ultima series[^ref-2][^ref-11].
 
-The box shows a castle on a mountain peak[^ref-17]. Sources agree it is reused Ultima-related artwork but disagree on where it came from. The Ultima Codex says it is a detail from the lesser-known half of the *Ultima II* box art[^ref-3]. The Computer Game Museum points to the art of Sierra's Atari release of *Ultima I*[^ref-14]. The CRPG Addict says it was taken from an ad for Sierra's re-release of *Ultima*[^ref-11].
+The box shows a castle on a mountain peak[^ref-17]. Sources agree it is reused Ultima-related artwork but disagree on where it came from. The Ultima Codex says it is a detail from the lesser-known half of the *Ultima II* box art[^ref-3]. The Computer Game Museum points to the art of Sierra's Atari release of *Ultima I*[^ref-14]. The CRPG Addict says it was taken from an ad for Sierra's re-release of *Ultima*[^ref-11]. A 2010 reader comment, by someone who wrote as a former Sierra employee, says it is "the art that was used for the original back cover of Ultima II"[^ref-26].
 
 ## Gameplay
 
@@ -77,9 +77,9 @@ MobyGames' only user review calls the 3D view "nearly useless since it doesn't s
 
 The game got little press, but it was not ignored. *Computer Gaming World*'s July–August 1983 issue (Vol. 3 No. 4, p. 9) included it in a round-up of new products, listed under Sierra On-Line. That entry was a short descriptive blurb with no score. It called the game "an intriguing adventure game because of its unique graphics and marvelous musical score (The Well-Tempered Commodore?)", and it noted the 15 levels, the escalating difficulty and the need for an 8K expander[^ref-18]. The CRPG Addict questions whether the magazine's writers were "doing anything other than parroting the press materials"[^ref-11].
 
-*Commander* reviewed it in its April 1984 issue (Vol. 2, No. 4), in Fred Darti's "Along the Adventure Game Trail" column. Darti called it "an adventure of a different sort": to the purist "not really an adventure game but rather a MAZE game." He described a 15-level mountain, three spells (sleep, blast and teleport) and a duel with a thrust and counter-thrust, and said the "sleep" spell was the only one that worked every time. He concluded that it "is pleasing as a strictly maze game, but cannot be fully recommended to adventure game purists"[^ref-21].
+*Commander* reviewed it in its April 1984 issue (Vol. 2, No. 4), in Fred Darti's "Along the Adventure Game Trail" column. The review called it "an adventure of a different sort": to the purist "not really an adventure game but rather a MAZE game." It described a 15-level mountain, three spells (sleep, blast and teleport) and a duel with a thrust and counter-thrust, and said the "sleep" spell was the only one that worked every time. It concluded that the game "is pleasing as a strictly maze game, but cannot be fully recommended to adventure game purists"[^ref-21].
 
-The February 1984 issue of *Computer Games* still listed the game under Sierra On-Line in its "Future Releases from the Top Game Companies" roundup, although *Computer Gaming World* had covered it the previous summer. The listing is not a release date[^ref-22].
+The February 1984 issue of *Computer Games* still listed the game under Sierra On-Line in its "Future Releases from the Top Game Companies" roundup, although *Computer Gaming World* had covered it the previous summer. The listing is not a release date[^ref-22]. By then the game was already on sale: a dealer's advertisement in the October 1983 *Compute!'s Gazette* offered it, crediting Zabalaoui by name[^ref-28]. *Ahoy!* included it in a February 1984 news item as one of two "spanking new" VIC-20 games, under the title "Ultima II: Escape from Mt. Drash"[^ref-29].
 
 Sierra's only known advertisement for the game was a VIC-20 page in the July 1983 *Compute!*, which promoted it alongside *Creepy Corridors* and *Flip-N-Match*[^ref-17][^ref-6].
 
@@ -100,9 +100,9 @@ That one review, written by Pix in 2008, says: "This is one of the single worst 
 
 Keith Zabalaoui was one of Garriott's high-school friends from Houston and had helped with Garriott's earlier projects[^ref-6][^ref-11]. He is also credited among the programmers of [[1982 - Ultima II - The Revenge of the Enchantress]]; Hardcore Gaming 101 describes him as a friend of Garriott's "who helped to program Ultima II"[^ref-12]. According to Maher, he visited Sierra in Garriott's company and was inspired to start a simple maze game. When he showed Sierra the finished product, the company was doubtful[^ref-6]. Sierra was then based in Coarsegold, California[^ref-17][^ref-18].
 
-The VIC-20 software market had already passed its peak by early 1983. The game also needed a memory expansion and a cassette drive, which many VIC-20 owners didn't have[^ref-6][^ref-1]. Sierra suggested that marketing the game as an Ultima might help. Garriott agreed, according to Maher "likely more as a personal favor" to Zabalaoui than anything else[^ref-6]. Pix reported Garriott's own account in 2012: "Garriott was well aware of Escape From Mt. Drash and agreed to the Ultima branding to help out the author as Sierra wouldn't have published the game otherwise"[^ref-16]. The cassette and title screen credit Garriott as owner of the Ultima trademark[^ref-13].
+The VIC-20 software market had already passed its peak by early 1983. The game also needed a memory expansion and a cassette drive, which many VIC-20 owners didn't have[^ref-6][^ref-1]. Sierra suggested that marketing the game as an Ultima might help. Garriott agreed, according to Maher "likely more as a personal favor" to Zabalaoui than anything else[^ref-6]. Pix reported Garriott's own account in 2012: "Garriott was well aware of Escape From Mt. Drash and agreed to the Ultima branding to help out the author as Sierra wouldn't have published the game otherwise"[^ref-16]. In March 2018 Garriott answered a post that called the game's Ultima status debatable and mentioned the blessing it had been given: "True. I would say it is." Such games, Garriott added, "were made to be an Ultima"[^ref-27]. The cassette and title screen credit Garriott as owner of the Ultima trademark[^ref-13].
 
-Even with the Ultima name, Sierra remained skeptical. It manufactured only the minimum quantity required by its contract with Zabalaoui, "on the order of a few thousand units", and placed a single advertisement[^ref-6]. Approximately 3,000 units is the figure usually given, though exact numbers are not known[^ref-1][^ref-3].
+Even with the Ultima name, Sierra remained skeptical. It manufactured only the minimum quantity required by its contract with Zabalaoui, "on the order of a few thousand units", and placed a single advertisement[^ref-6]. Approximately 3,000 units is the figure usually given, though exact numbers are not known[^ref-1][^ref-3]. The 2010 commenter recalled more than 2,500, "Maybe 5000 tops"[^ref-26].
 
 An early account of Zabalaoui's side comes from the Notable Ultima collectibles page, archived in November 2005, from the era when the legend was still current. It quotes him: "It wasn't REALLY an Ultima game, but Sierra thought it would sell better if we called it that." The same page also says Garriott never knew of the game, which later sources contradict, and it should be read as legend-era evidence for the quote only[^ref-23].
 
@@ -114,7 +114,7 @@ The legend is false. Pix reported in 2012, after meeting Garriott in Austin, tha
 
 ### Production
 
-The game was written in Commodore BASIC, with assembly language routines for faster graphics animation and for the background music[^ref-1]. It was sold on cassette rather than cartridge, and it required an 8K or 16K RAM expansion to run[^ref-1][^ref-18]. Nerdly Pleasures says Zabalaoui approached Sierra with a game he had written in BASIC that also contains "some machine code in binary"[^ref-13].
+The game was written in Commodore BASIC, with assembly language routines for faster graphics animation and for the background music[^ref-1]. It was sold on cassette rather than cartridge, and its manual asks for "an 8K memory extension cartridge"[^ref-24], as does *Computer Gaming World*'s listing[^ref-18]; Wikipedia says 8K or 16K[^ref-1]. Nerdly Pleasures says Zabalaoui approached Sierra with a game he had written in BASIC that also contains "some machine code in binary"[^ref-13]. *Retro Gamer* said in 2004 that it is "written purely in Basic"[^ref-25].
 
 **Development Credits:**[^ref-2][^ref-1]
 - **Designer/Programmer:** Keith Zabalaoui
@@ -128,7 +128,7 @@ The screen splits into first-person, overhead-map and combat views at the same t
 
 **Cassette Version:**[^ref-1][^ref-2]
 - **Media:** Cassette tape
-- **Memory Required:** 8K or 16K RAM expansion cartridge
+- **Memory Required:** 8K expansion cartridge (manual)[^ref-24]
 - **Input:** Keyboard only
 - **Players:** 1 Player
 - **Perspective:** 1st-person / Top-down hybrid
@@ -159,7 +159,7 @@ The first-person 3D view shows neither monsters nor gems, and the game gives no 
 - The name "garrintrots" is widely read as a play on Garriott's name[^ref-1][^ref-11]
 - One rumor claimed that Sierra buried its remaining stock at the foot of a mountain, echoing the Atari video game burial[^ref-1][^ref-6]
 - The Computer Game Museum's copy, which it calls the first "re-discovered" copy (and one of fewer than a dozen known complete copies), was found at the bottom of a cliff in British Columbia, where unsold software had been dumped[^ref-14][^ref-1]
-- Retellings commonly add that Sierra for years denied the game had ever existed, until Zabalaoui confirmed it had been finished and shipped[^ref-1][^ref-11]
+- Retellings commonly add that Sierra for years denied the game had ever existed, until Zabalaoui confirmed it had been finished and shipped[^ref-1][^ref-11]. The 2010 commenter disputed this: "no one at Sierra made any attempt to 'hide' the game. We just got it out too late for the market"[^ref-26]
 
 ## Legacy
 
@@ -167,7 +167,7 @@ The first-person 3D view shows neither monsters nor gems, and the game gives no 
 
 Sales were very poor[^ref-6]. Maher writes that most of the small production run was likely written off and thrown away, whether by Sierra or by its distributors[^ref-6].
 
-The first working copy surfaced online only in 2000. It came from an Indiana teenager whose parents had bought it at a garage sale several years earlier[^ref-6]. Polygon says the first complete copy was reportedly bought on eBay for $3,605 by collector Peter Olafson in 2004; Wikipedia dates the sale to March 2004. When Olafson resold it in 2014, it went for $3,050[^ref-19][^ref-1]. Counterfeit copies have also appeared on the market[^ref-1][^ref-3].
+The first working copy surfaced online only in 2000. It came from an Indiana teenager whose parents had bought it at a garage sale several years earlier[^ref-6]. In a 2017 comment on Maher's article, another collector claimed to have had the first copy to surface, found at the bottom of a cliff in Williams Lake, British Columbia[^ref-6]. Polygon says the first complete copy was reportedly bought on eBay for $3,605 by collector Peter Olafson in 2004; Wikipedia dates the sale to March 2004. When Olafson resold it in 2014, it went for $3,050[^ref-19][^ref-1]. Counterfeit copies have also appeared on the market[^ref-1][^ref-3].
 
 ### Collections
 
@@ -211,10 +211,10 @@ In Maher's view, the actual decision to attach the Ultima name to a slight VIC-2
 
 ## References
 
-[^ref-1]: [Wikipedia – Ultima: Escape from Mt. Drash](https://en.wikipedia.org/wiki/Ultima:_Escape_from_Mt._Drash) – developer, publisher, BASIC/assembly, cassette and RAM expansion, ~3,000 units, Q1 1984 price list, burial rumor, Vancouver cliff, 2004 sale
+[^ref-1]: [Wikipedia – Ultima: Escape from Mt. Drash](https://en.wikipedia.org/wiki/Ultima:_Escape_from_Mt._Drash) – developer, publisher, BASIC/assembly, cassette and RAM expansion, ~3,000 units, Q1 1984 price list, burial rumor, cliff find, 2004 sale
 [^ref-2]: [MobyGames – Ultima: Escape from Mt. Drash](https://www.mobygames.com/game/15218/ultima-escape-from-mt-drash/) – platform, publisher, credits, specs, player rating (2.3/5, 8 ratings, Oct 2026), Pix's 2008 user review, Ultima I dungeon trivia
 [^ref-3]: [Ultima Codex Wiki – Ultima: Escape from Mt. Drash](https://wiki.ultimacodex.com/wiki/Ultima:_Escape_from_Mt._Drash) – "Despite contrary popular belief, Garriott was well aware of this release and consented"; RUN/STOP-RESTORE copy protection; Ultima II cover-art claim; Fauerby port
-[^ref-6]: [The Digital Antiquarian – The Legend of Escape from Mt. Drash](https://www.filfre.net/2013/05/the-legend-of-escape-from-mt-drash/) – Jimmy Maher, 16 May 2013; true history, Garriott's consent, the legend's origins, "Holy Grail" quote, 2000 rediscovery; the late-1990s origin and "fan canon" lines are from Maher's reply of 17 May 2013 in the comments
+[^ref-6]: [The Digital Antiquarian – The Legend of Escape from Mt. Drash](https://www.filfre.net/2013/05/the-legend-of-escape-from-mt-drash/) – Jimmy Maher, 16 May 2013; true history, Garriott's consent, the legend's origins, "Holy Grail" quote, 2000 rediscovery; reader comments on the first copies; the late-1990s origin and "fan canon" lines are from Maher's reply of 17 May 2013 in the comments
 [^ref-7]: [Ultima Fandom Wiki – Ultima: Escape from Mt. Drash](https://ultima.fandom.com/wiki/Ultima:_Escape_from_Mt._Drash) – cited only as an example of a page still repeating the "without Garriott's permission" legend
 [^ref-8]: [CSDb – Ultima - Escape from Mt Drash by Aleksi Eeben (2025)](https://csdb.dk/release/?id=249443) – C64 port, released 25 January 2025, by Aleksi Eeben of CNCD
 [^ref-9]: [Giant Bomb – Ultima: Escape from Mt. Drash](https://www.giantbomb.com/ultima-escape-from-mt-drash/3030-5115/) – "Contrary to rumors, Garriott was fully aware of the game and consented to the use of the Ultima name"
@@ -232,3 +232,9 @@ In Maher's view, the actual decision to attach the Ultima name to a slight VIC-2
 [^ref-21]: [Commander Vol. 2 No. 4 (April 1984) – Fred Darti, "Along the Adventure Game Trail"](https://archive.org/details/Commander_Volume_2_Issue_04_1984-04_Microsystems_Specialties_US) – period scan: "adventure of a different sort," 15 levels, three spells, thrust/counter-thrust, "cannot be fully recommended to adventure game purists"
 [^ref-22]: [Computer Games, February 1984 – "Future Releases from the Top Game Companies"](https://archive.org/details/computer_games_feb84) – period scan: Sierra On-Line entry lists "Ultima: Escape from Mt. Drash"; a future-release listing, not a release date
 [^ref-23]: [Notable Ultima – collectibles, "Ultima: Escape from Mt. Drash" (Wayback, 10 Nov 2005)](http://web.archive.org/web/20051110123427/http://www.notableultima.com:80/collectibles/Title_Other.html) – used only for Keith Zabalaoui's quote, "Sierra thought it would sell better if we called it that"; legend-era page (says Garriott never knew), not used for other facts
+[^ref-24]: [Ultima: Escape from Mt. Drash manual (Internet Archive)](https://archive.org/details/vgmuseum_origin_drash-manual) – "You will need an 8K memory extension cartridge"
+[^ref-25]: [Retro Gamer no. 8 (2004) – Mat Allen, "The Mythical Mount Drash", p. 83 (Internet Archive)](https://archive.org/details/retro-gamer-686595) – history by an owner of the game
+[^ref-26]: [Gamesniped – reader comments on "World's most expensive video games" (Wayback, May 2011)](http://web.archive.org/web/20110521030930/http://www.gamesniped.com/2007/11/08/worlds-most-expensive-video-games/comment-page-2/) – 2010 comment by a self-described former Sierra employee; identity not confirmed
+[^ref-27]: [Richard Garriott on Twitter, March 8, 2018 (screenshot, Internet Archive)](https://archive.org/details/20210308_20210308_2217) – "they were made to be an Ultima"
+[^ref-28]: [Compute!'s Gazette, October 1983 (Internet Archive)](https://archive.org/details/computes-gazette-issue-004-october-1983) – dealer advertisement: "ESCAPE FROM MT. DRASH by Keith Zabalaoui from Sierra Venture"
+[^ref-29]: [Ahoy!, February 1984 (Internet Archive)](https://archive.org/details/ahoy-magazine-02) – news item on Sierra's new VIC-20 games
