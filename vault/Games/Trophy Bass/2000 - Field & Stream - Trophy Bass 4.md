@@ -12,7 +12,7 @@ series: Trophy Bass
 engine: null
 protagonist: Angler (player-created)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 description: "Field & Stream: Trophy Bass 4 is a bass fishing simulation developed by Dynamix and published by Sierra Sports in May 2000, featuring 25 tournament lakes, more than 30 game fish species and Force Feedback support."
 aliases: ["games/sierra-sports/1998-sierra-sports-bass-fishing"]
 tags:
@@ -24,7 +24,7 @@ tags:
 ---
 # Field & Stream: Trophy Bass 4
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -59,7 +59,7 @@ Multiplayer runs over the Internet (through WON.net), modem and LAN[^ref-24][^re
 
 ### Fishing Mechanics
 
-Fish can be found with a fish finder that shows their location and depth, or by spotting their shadows in the water, an aid that can be made harder in the options[^ref-24]. Strategy Plus noted that Sierra had tweaked the strike model so that real techniques, such as teasing a fish with small twitches, work in the game[^ref-24]. Once a fish is hooked, an on-screen indicator shows line tension; giving line when the fish runs and reeling when it tires works as it does in real life, but the line breaks easily without the feel of a real rod[^ref-24].
+Fish can be found with a fish finder that shows their location and depth, or by spotting their shadows in the water, and locating them can be made harder in the options[^ref-24]. Strategy Plus noted that Sierra had tweaked the strike model so that real techniques, such as teasing a fish with small twitches, work in the game[^ref-24]. Once a fish is hooked, an on-screen indicator shows line tension; Strategy Plus found landing a fish harder than in real life, because although the correct techniques work, the line is easy to break without the feel of a real rod[^ref-24].
 
 ## Reception
 
@@ -78,13 +78,13 @@ Most period reviews were positive; the British magazine PC Zone was the exceptio
 | PC Zone | 42% | Martin Korda | August 2000 (issue 92, p. 82)[^ref-27] |
 | GameRankings | 74% | Aggregate of 10 reviews | —[^ref-29] |
 
-Stephen Poole's GameSpot review praised the three new lakes, the angler and tackle customization and the pro tips, and concluded: "If you're in the market for a new fishing simulation, then Trophy Bass 4 is the game of choice." His main complaint was the 640x480 resolution limit[^ref-8]. Gordon Goble of CNET Gamecenter called it "a moderately enhanced version of an already good thing", but regretted that only one force-feedback joystick was supported[^ref-25]. GameZone's Michael Lafferty praised its "solid options package, solid sound and graphics, and thoughtful game play", but summed up: "Despite improvements over previous Sierra incarnations, this is the same program."[^ref-26] Jeff Lackey of Strategy Plus found the improvements "relatively minor", but called the game "a good, firm, and solid choice" for fans of the genre[^ref-24].
+Stephen Poole's GameSpot review praised the three new lakes, the angler and tackle customization and the pro tips, and concluded: "If you're in the market for a new fishing simulation, then Trophy Bass 4 is the game of choice." The review's main complaint was the 640x480 resolution limit[^ref-8]. Gordon Goble of CNET Gamecenter called it "a moderately enhanced version of an already good thing", but regretted that only one force-feedback joystick was supported[^ref-25]. GameZone's Michael Lafferty praised its "solid options package, solid sound and graphics, and thoughtful game play" and concluded that "Overall, this program is solid", though the scoring notes added: "Despite improvements over previous Sierra incarnations, this is the same program."[^ref-26] Jeff Lackey of Strategy Plus found the improvements "relatively minor", but called the game "a good, firm, and solid choice" for fans of the genre[^ref-24]. Eurogamer called it "very polished" but found the career-mode upgrades "minimal", said graphics had been "on something of a back burner", and concluded that "it's more or less the same each time you play it"[^ref-28].
 
-PC Zone's Martin Korda was the outlier. He scored it 42% and wrote that "Trophy Bass 4 isn't fun, although it's probably not aiming to appeal to the usual gamer", while allowing that avid fishermen might enjoy its equipment and features[^ref-27].
+PC Zone's Martin Korda was the outlier, scoring it 42% and writing that "Trophy Bass 4 isn't fun, although it's probably not aiming to appeal to the usual gamer", while allowing that avid fishermen might enjoy its equipment and features[^ref-27].
 
 ### Modern Assessment
 
-On Amazon the game averages 3.8 out of 5 stars from customer ratings[^ref-3]. MyAbandonware users rate it 4.62/5 from 13 votes[^ref-9], GamePressure users rate it 7.8/10[^ref-4], and GameFAQs users rate it "Good" from 9 ratings[^ref-18].
+MobyGames lists a 73% critic average from 3 ratings and a player average of 4.3 out of 5, also from 3 ratings[^ref-38]. On Amazon the game averages 3.8 out of 5 stars from customer ratings[^ref-3]. MyAbandonware users rate it 4.62/5 from 13 votes[^ref-9], GamePressure users rate it 7.8/10[^ref-4], and GameFAQs users rate it "Good" from 9 ratings[^ref-18].
 
 ## Development
 
@@ -105,28 +105,28 @@ The game runs at 640x480[^ref-8][^ref-24] and supports 3dfx hardware acceleratio
 | Display | SVGA 640-by-480 high-color |
 | Sound | DirectSound-compatible sound card |
 
-PC Zone and Strategy Plus likewise listed a Pentium 166 MHz and 32 MB of RAM as the minimum[^ref-27][^ref-24]. MobyGames records the game as CD-ROM media with a minimum of Windows 95, an Intel Pentium, 32 MB of RAM and an 8X CD-ROM drive[^ref-2].
+PC Zone and Strategy Plus likewise listed a Pentium 166 MHz and 32 MB of RAM as the minimum[^ref-27][^ref-24]. MobyGames records the game as CD-ROM media with a minimum of Windows 95, an Intel Pentium, 32 MB of RAM and an 8X CD-ROM drive[^ref-36].
 
 ### Technical Issues
 
-A 2016 thread on the VOGONS forum reports that on Windows 10, with nGlide installed, the game starts but closes after the first screen with the message "You need at least 50MB of Free disk Space to play Trophy Bass 4"; one reply suggested limiting the reported free disk space through the Compatibility Toolkit's EmulateGetDiskFreeSpace[^ref-33]. A 2019 post in the same thread says the problem appeared after installing patch 1.0.0.4 and went away with v1.0.0.2[^ref-33]. These are user reports, not confirmed by Sierra.
+A 2016 thread on the VOGONS forum reports that on Windows 10, with nGlide installed, the game starts but closes after the first screen with the message "You need at least 50MB of Free disk Space to play Trophy Bass 4"; one reply suggested limiting the reported free disk space through the Compatibility Toolkit's EmulateGetDiskFreeSpace[^ref-33]. A 2019 post in the same thread says the problem appeared after installing patch 1.0.0.4 and went away with v1.0.0.2, and a February 2020 post says a Compatibility Toolkit fix combining EmulateGetDiskFreeSpace and GlobalMemoryStatusLie solves it for 1.0.0.4[^ref-33]. These are user reports, not confirmed by Sierra.
 
 ### Audio and Presentation
 
-The music is credited to Christopher Stevens (www.fabmusic.com), and the sound effects to Christopher Stevens and Timothy Steven Clarke of Score! Music & Sound Design[^ref-22]. Gordon Goble called the soundtrack "just peachy", singling out its birds, frogs, jumping fish and whirring reels[^ref-25].
+The music is credited to Christopher Stevens, and the sound effects to Christopher Stevens and Timothy Steven Clarke of Score! Music & Sound Design[^ref-22]. Gordon Goble called the soundtrack "just peachy", singling out its birds, frogs, jumping fish and whirring reels[^ref-25].
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | May 2000 | Windows | Original release[^ref-23] |
-| 1.0 (EU) | 2000 | Windows | English/German edition in a flip-top box[^ref-32]; MobyGames lists a German release distributed by HAVAS Interactive Deutschland GmbH[^ref-2] |
-| 1.0.0.2 | August 2000 | Windows | Patch carried on the PC Zone issue 92 cover disc[^ref-27]; Sierra Help says it "fixes various Multiplayer issues, including some team play elimination tournament problems"[^ref-34] |
+| EU edition | 2000 | Windows | English/German edition in a flip-top box[^ref-32]; MobyGames lists a German release distributed by HAVAS Interactive Deutschland GmbH[^ref-35] |
+| 1.0.0.2 | By August 2000 | Windows | Patch carried on the PC Zone issue 92 cover disc[^ref-27]; Sierra Help says it "fixes various Multiplayer issues, including some team play elimination tournament problems"[^ref-34] |
 | 1.0.0.4 | — | Windows | Later update that "will update all versions of Trophy Bass 4 to 1.0.0.4"[^ref-34]; described as the last patch by a VOGONS poster[^ref-33] |
 
 ## Legacy
 
-Trophy Bass 4 followed Field & Stream: Trophy Bass 3D (1999) in a series that began with the original Trophy Bass in 1995[^ref-2][^ref-11]. The Trophy Bass name returned in 2006 with Bass Pro Shops: Trophy Bass 2007 for Windows and Xbox, developed by Big John Games and published by Vivendi Games[^ref-30]. Gaming historian Jimmy Maher has noted that Trophy Bass (he does not say which entry) "sold many more copies from the outdoor sections of Middle American Wal-Mart superstores than it did from computer and gaming stores", and called it Dynamix's most profitable game[^ref-6].
+Trophy Bass 4 followed Field & Stream: Trophy Bass 3D (1999) in a series that began with the original Trophy Bass in 1995[^ref-2][^ref-37][^ref-11]. The Trophy Bass name returned in 2006 with Bass Pro Shops: Trophy Bass 2007 for Windows and Xbox, developed by Big John Games and published by Vivendi Games[^ref-30]. Gaming historian Jimmy Maher has noted that Trophy Bass (without saying which entry) "sold many more copies from the outdoor sections of Middle American Wal-Mart superstores than it did from computer and gaming stores", and called it Dynamix's most profitable game[^ref-6].
 
 The game is preserved by MyAbandonware[^ref-9], and the Internet Archive holds Sierra's playable demo, which covers part of Lake Marion[^ref-31]. Sierra Chest catalogues the game's packaging and memorabilia[^ref-15].
 
@@ -164,7 +164,7 @@ Field & Stream: Trophy Bass 4 is not currently available on modern digital store
 [^ref-16]: [ESRB – Field & Stream Trophy Bass 4](https://www.esrb.org/ratings/5239/field-stream-trophy-bass-4/) – Rated E for Everyone
 [^ref-17]: [Wikidata – Field & Stream: Trophy Bass 4 (Q105975048)](https://www.wikidata.org/wiki/Q105975048) – Structured metadata; publication date 2000-05-25; ESRB ID 5239
 [^ref-18]: [GameFAQs – Field & Stream: Trophy Bass 4](https://gamefaqs.gamespot.com/pc/250560-field-and-stream-trophy-bass-4) – User rating "Good (9 ratings)"; release May 25, 2000
-[^ref-22]: [MobyGames – Field & Stream: Trophy Bass 4 credits](https://www.mobygames.com/game/2990/field-stream-trophy-bass-4/credits/) – Music Christopher Stevens (www.fabmusic.com); sound effects Stevens and Timothy Steven Clarke; designer Kurt Weber; bass pros
+[^ref-22]: [MobyGames – Field & Stream: Trophy Bass 4 credits](https://www.mobygames.com/game/2990/field-stream-trophy-bass-4/credits/) – Music Christopher Stevens; sound effects Stevens and Timothy Steven Clarke; designer Kurt Weber; bass pros
 [^ref-23]: [Computer Games Strategy Plus – "Trophy Bass 4 Ships" (James Fudge, May 25, 2000), Wayback copy](https://web.archive.org/web/20030525154506/http://www.cdmag.com/articles/028/038/tb4.html) – Sierra Sports ship announcement and new-feature list
 [^ref-24]: [Computer Games Strategy Plus – Field and Stream Trophy Bass 4 review (Jeff Lackey, September 25, 2000), Wayback copy](https://web.archive.org/web/20030709174113/http://www.cdmag.com/articles/029/177/trophy_bass_review.html) – 3.5 of 5; 166 MHz Pentium, 32MB RAM; 1–8 players, Internet, modem, LAN
 [^ref-25]: [CNET Gamecenter – Trophy Bass 4 review (Gordon Goble, June 8, 2000), Wayback copy](https://web.archive.org/web/20000816092442/http://www.gamecenter.com/Reviews/Item/0,6,0-4291,00.html) – 7/10; system requirements; WON.net; only the SideWinder Force Feedback Pro supported
@@ -177,3 +177,7 @@ Field & Stream: Trophy Bass 4 is not currently available on modern digital store
 [^ref-32]: [SierraChest – Field & Stream: Trophy Bass 4, Packaging & content](https://sierrachest.com/index.php?a=games&id=408&fld=box) – "PC CD-ROM, US, flip-top box with flap"; "PC CD-ROM, EU (English/German), flip-top box"
 [^ref-33]: [VOGONS – Trophy Bass 4 - Field & Stream Trophy Bass. No Work on Windows 10](https://www.vogons.org/viewtopic.php?t=50808) – 2016 user report; "The last patch is 1.0.0.4"; "You need at least 50MB of Free disk Space"; v1.0.0.2 reported working (2019 post)
 [^ref-34]: [Sierra Help – Trophy Bass Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/TrophyBassUpdates.html) – Trophy Bass 4 Update (tb41002): "fixes various Multiplayer issues, including some team play elimination tournament problems"; 1.0.0.4 Update: "will update all versions of Trophy Bass 4 to 1.0.0.4"
+[^ref-35]: [MobyGames – Field & Stream: Trophy Bass 4 releases](https://www.mobygames.com/game/2990/field-stream-trophy-bass-4/releases/) – German release distributed by HAVAS Interactive Deutschland GmbH
+[^ref-36]: [MobyGames – Field & Stream: Trophy Bass 4 specs](https://www.mobygames.com/game/2990/field-stream-trophy-bass-4/specs/) – Windows 95, Intel Pentium, 32 MB RAM, 8X CD-ROM
+[^ref-37]: [MobyGames – Trophy Bass](https://www.mobygames.com/game/4831/trophy-bass/) – Released 1995 on Windows
+[^ref-38]: [MobyGames – Field & Stream: Trophy Bass 4 reviews](https://www.mobygames.com/game/2990/field-stream-trophy-bass-4/reviews/) – critics 73% (3 ratings); players 4.3 out of 5 (3 ratings)
