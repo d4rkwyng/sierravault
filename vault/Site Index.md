@@ -839,7 +839,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Valve
 
-- **1998** — [[1998 - Half-Life|Half-Life]] — Last Updated: 2026-12-22
+- **1998** — [[1998 - Half-Life|Half-Life]] — Last Updated: 2026-12-25
 - **1999** — [[1999 - Half-Life - Opposing Force|Half-Life: Opposing Force]] — Last Updated: 2026-12-09
 - **1999** — [[1999 - Team Fortress Classic|Team Fortress Classic]] — Last Updated: 2026-12-11
 - **2000** — [[2000 - Gunman Chronicles|Gunman Chronicles]] — Last Updated: 2026-12-09
