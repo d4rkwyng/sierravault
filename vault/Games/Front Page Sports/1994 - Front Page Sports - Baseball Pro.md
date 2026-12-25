@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: 'Not documented (sound engine by Human Machine Interfaces)'
 protagonist: Team Manager (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-25'
 description: 'Front Page Sports: Baseball ''94 is a 1994 DOS baseball simulation developed
   by Dynamix and published by Sierra On-Line, the first baseball game in the Front Page
   Sports line, combining career-league management with physics-based on-field play.'
@@ -18,7 +18,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports: Baseball '94
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -70,9 +70,9 @@ The game includes twelve ballparks: The Ballpark at Arlington, the Astrodome, At
 | Component | Requirement |
 |-----------|-------------|
 | Processor | 386-33 or better, 486 "strongly recommended" (CGW)[^ref-26]; Intel i386 minimum[^ref-21] |
-| Operating System | DOS 4.0 to 6.22[^ref-21] |
+| Operating System | DOS 4.0 to 6.22 per MobyGames[^ref-21]; Sierra's support file says MS-DOS 5.0 or higher[^ref-38] |
 | Memory | 4 MB RAM[^ref-21][^ref-26]; 2.5 MB of EMS required (CGW)[^ref-26] |
-| Hard Disk | 15 MB per MobyGames and CGR[^ref-21][^ref-32]; CGW listed 21 MB[^ref-26] |
+| Hard Disk | 21 MB for the disk version per Sierra's support file[^ref-38] and CGW[^ref-26]; 15 MB per MobyGames and CGR[^ref-21][^ref-32] |
 | Graphics | VGA[^ref-21] |
 | Sound | AdLib, Pro Audio Spectrum, Sound Blaster, Sound Blaster Pro, Sound Blaster 16[^ref-21] |
 | Media | 3.5" floppy disk or CD-ROM[^ref-21] |
@@ -94,7 +94,7 @@ The game includes twelve ballparks: The Ballpark at Arlington, the Astrodome, At
 | PC Joker (Nov 1994) | 72 | German magazine[^ref-24] |
 | Next Generation (Apr 1995) | 4/5 stars | Issue 4[^ref-9][^ref-25] |
 
-MobyGames recorded a critic average of 78% from eight ratings as of August 2025[^ref-19]. George Jones wrote in CGW that the game "will be the baseball sim once a few glitches are ironed out", adding: "I'm a die-hard Tony LaRussa II fan, but I'll be switching to this game."[^ref-26] The review's cons noted that a full season took 36 hours on a Pentium, and that there were "some bugs to fix"[^ref-26]. He also flagged fielder AI that skips easy force-outs, too many hit batsmen, and sound-card detection problems[^ref-26]. PC Gamer wrote that "The career play, physics-based action, and unmatched graphics and sound set a new standard for baseball simulations," but that "Weak stats and a few annoying bugs" kept it from an Editor's Choice Award[^ref-24]. Next Generation called it "the best diamond sim"[^ref-25].
+MobyGames recorded a critic average of 78% from eight ratings as of August 2025[^ref-19]; by December 2026 it was 77% from nine[^ref-41]. George Jones wrote in CGW that the game "will be the baseball sim once a few glitches are ironed out", adding: "I'm a die-hard Tony LaRussa II fan, but I'll be switching to this game."[^ref-26] The review's cons noted that a full season took 36 hours on a Pentium, and that there were "some bugs to fix"[^ref-26]. The review also flagged fielder AI that skips easy force-outs, too many hit batsmen, and sound-card detection problems[^ref-26]. PC Gamer wrote that "The career play, physics-based action, and unmatched graphics and sound set a new standard for baseball simulations," but that "Weak stats and a few annoying bugs" kept it from an Editor's Choice Award[^ref-24]. Next Generation called it "the best diamond sim"[^ref-25].
 
 Not every critic was won over. A May 1995 CGW roundup of baseball games called the game "statistically suspect": player ratings barely changed from year to year, and the on-field fielding display was too basic. It also complained that the game "takes days to simulate a full season"[^ref-30].
 
@@ -132,7 +132,7 @@ MobyGames lists 63 people in the credits (48 developers, 15 thanks)[^ref-19]. Ke
 | Sound Effects | Christopher Stevens |
 | Manual Writer | Randy Chase |
 
-Bill James is among those listed under special thanks[^ref-20]. CGW's spec box named L. Allen McPheeters as designer and gave the copy protection as "Documentation Check"[^ref-26]. The sound engine was by Human Machine Interfaces (HMI), and STATS, Inc. contributed to the release[^ref-19][^ref-22]. At launch CGW listed the price as $54.95, while Computer Game Review gave a retail price of $59.95[^ref-26][^ref-32].
+Bill James is among those listed under special thanks[^ref-20]. CGW's spec box named L. Allen McPheeters as designer and gave the copy protection as "Documentation Check"[^ref-26]. The sound engine was by Human Machine Interfaces (HMI), and STATS, Inc. contributed to the release[^ref-19][^ref-22]. At launch CGW listed the price as $54.95, while Computer Game Review gave a retail price of $59.95[^ref-26][^ref-32]. Sierra's 1994-95 winter catalogue prints both prices, and describes the game as "licensed by the Major league Baseball Players Association"[^ref-39].
 
 ### Version History
 
@@ -141,8 +141,9 @@ Bill James is among those listed under special thanks[^ref-20]. CGW's spec box n
 | 1.0 | 1994 | DOS release, floppy and CD-ROM[^ref-4]; US and UK[^ref-22] |
 | 1.01 | 12/2/94 (listed in CGW, February 1995) | "fixes many reported problems, including crash bugs and General Manager AI"[^ref-28] |
 | 1.02 | 2/3/95 (listed in CGW, April 1995) | Also fixes "roster handling bugs"[^ref-29] |
+| 1.03 | January 1996 (file dates) | Free 1995 player rosters, a "Thank You" from the Baseball '96 team; removed the copy protection[^ref-38] |
 
-An official add-on, *Front Page Sports: Baseball '94 – Legends & Stadiums*, added rosters and stats for 48 of the greatest teams in baseball history and 16 more big-league ballparks[^ref-35]. CGW's May 1995 roundup described it as "much delayed" and still on its way[^ref-30].
+An official add-on, *Front Page Sports: Baseball '94 – Legends & Stadiums*, added rosters and stats for 48 of the greatest teams in baseball history and 16 more big-league ballparks[^ref-35]. CGW's May 1995 roundup described it as "much delayed" and still on its way[^ref-30]. Sierra's own Spring 1995 InterAction was already offering it free with the game[^ref-40].
 
 ## Legacy
 
@@ -200,3 +201,7 @@ CGW reported in May 1995 that a *Front Page Sports: Baseball '95* had been in th
 [^ref-35]: [MobyGames – Front Page Sports: Baseball '94 – Legends & Stadiums](https://www.mobygames.com/game/168618/front-page-sports-baseball-94-legends-stadiums/) – add-on: 48 historic teams, 16 more ballparks
 [^ref-36]: [COMPUTE! #166, July 1994, p. 84 (Internet Archive)](https://archive.org/details/1994-07-compute-magazine/page/84) – Peter Olafson, "This diamond is a gem" (Game Insider): preview with 450+ statistics per player, situational ratings, weather, general-manager AI; text also at [AtariMagazines](https://www.atarimagazines.com/compute/issue166/84_This_diamond_is_a_ge.php)
 [^ref-37]: [Interactive Entertainment CD-ROM Magazine Episode 06, October 1994 (Internet Archive)](https://archive.org/details/IE_Interactive_Entertainment_CD_ROM_EPISODE06) – Front Page Sports: Baseball preview (article file dated 1994-09-30): owner/manager/player roles, CPU-controlled options
+[^ref-38]: [Front Page Sports: Baseball '94 version 1.03 patch (Internet Archive)](https://archive.org/details/FPSBB103_ZIP) – README.103 (roster gift, copy protection removed) and BB94TS.TXT (hardware requirements)
+[^ref-39]: [Sierra Winter Catalog 1994-95 (Internet Archive)](https://archive.org/details/Sierra_Winter_Catalog_94-95_1994_Sierra-On_Line) – Baseball '94 entry: licence, $54.95 and $59.95
+[^ref-40]: [InterAction, Spring 1995 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1995_1995_Sierra_On-Line_US) – "Get the Baseball Legends & Expansion Disk FREE with the purchase of Front Page Sports: Baseball"
+[^ref-41]: [MobyGames – Front Page Sports: Baseball '94 reviews](https://www.mobygames.com/game/4437/front-page-sports-baseball-94/reviews/) – critic average 77% from nine ratings
