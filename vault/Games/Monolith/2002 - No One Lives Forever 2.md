@@ -10,7 +10,7 @@ series: No One Lives Forever
 engine: LithTech Jupiter
 protagonist: Cate Archer
 sierra_lineage: Sierra Published
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 composer: [Nathan Grigg]
 description: 'No One Lives Forever 2: A Spy in H.A.R.M.''s Way (NOLF 2) is a 2002
   first-person shooter developed by Monolith Productions and published under the Sierra
@@ -19,15 +19,15 @@ tags: [2000s, no-one-lives-forever, shooter, sierra]
 ---
 # No One Lives Forever 2: A Spy in H.A.R.M.'s Way
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
-No One Lives Forever 2: A Spy in H.A.R.M.'s Way (commonly abbreviated as NOLF 2) is a first-person shooter video game developed by Monolith Productions and published by Sierra Entertainment, released on October 1, 2002 for Windows in North America[^ref-1]. The game is a sequel to the award-winning 2000 title The Operative: No One Lives Forever, returning players to a world of espionage, intrigue, and dry humor inspired by the 1960s spy craze[^ref-2]. Unlike its predecessor, NOLF 2 was not released for PlayStation 2; MacPlay published a Mac OS X version in October 2003[^ref-1].
+No One Lives Forever 2: A Spy in H.A.R.M.'s Way (commonly abbreviated as NOLF 2) is a first-person shooter video game developed by Monolith Productions and published by Sierra Entertainment, released on October 1, 2002 for Windows in North America[^ref-1]. The game is a sequel to the award-winning 2000 title The Operative: No One Lives Forever, returning players to a world of espionage, intrigue, and dry humor set during the 1960s[^ref-29]. Unlike its predecessor, NOLF 2 was not released for PlayStation 2; MacPlay published a Mac OS X version in October 2003[^ref-1].
 
-The game received universal acclaim from critics, earning a Metacritic score of 91/100 based on 29 positive reviews[^ref-3]. Computer Games Magazine called it "the Godfather II of game sequels, and it further cements Monolith's spot at the top of the 3D gaming world"[^ref-1]. Computer Gaming World called it "among the funniest and most entertaining games of 2002"[^ref-1]. The game won numerous Game of the Year awards from publications including GameSpy and Computer Games Magazine, while also receiving recognition for Best Music, Best Writing, and Best AI[^ref-1].
+The game received universal acclaim from critics, earning a Metacritic score of 91/100 based on 29 positive reviews[^ref-3]. Computer Games Magazine called it "the Godfather II of game sequels, and it further cements Monolith's spot at the top of the 3D gaming world"[^ref-1]. Computer Gaming World called it "among the funniest and most entertaining games of 2002"[^ref-1]. GameSpy named it Game of the Year, and Computer Games Magazine named it the best computer game of 2002 in a tie with Battlefield 1942, along with its Best Music, Best Writing and Best AI awards[^ref-1].
 
-Set against the backdrop of escalating Cold War tensions between the United States and the Soviet Union, NOLF 2 follows UNITY operative Cate Archer as she investigates a super-secret Soviet project that threatens to trigger World War III[^ref-2]. The game blends action, stealth, and humor in equal measure, featuring exotic locales from Japan to India to—most memorably—Akron, Ohio during a tornado[^ref-22]. Its gameplay represents a significant evolution from the original, incorporating immersive sim elements reminiscent of Deus Ex while maintaining the series' signature comedic tone[^ref-5].
+Set against the backdrop of escalating Cold War tensions between the United States and the Soviet Union, NOLF 2 follows UNITY operative Cate Archer as she investigates a super-secret Soviet project that threatens to trigger World War III[^ref-2]. The game blends action, stealth, and humor in equal measure, featuring exotic locales from Japan to India to—most memorably—Akron, Ohio during a tornado[^ref-10][^ref-1]. Its gameplay represents a significant evolution from the original, incorporating immersive sim elements reminiscent of Deus Ex while maintaining the series' signature comedic tone[^ref-5].
 
 > [!info]- Game Info
 > **Developer:** [[Monolith Productions]][^ref-1]
@@ -46,7 +46,7 @@ A year has passed since Cate Archer foiled the plans of the terrorist organizati
 
 Cate Archer, introduced by UNITY's Temporary Director Bruno Lawrie as "one of our top undercover operatives," is once again called upon to battle the H.A.R.M. organization[^ref-8][^ref-1]. Project: Omega turns out to be a scheme to turn soldiers into "Super-Soldiers", indestructible cyborg-like fighting machines, for a H.A.R.M.-Soviet invasion of Khios[^ref-1]. Her investigation takes her through 15 chapters spanning locations from Japan and Siberia to a trailer park in Akron, Ohio during a tornado, India, Antarctica and an underwater H.A.R.M. base[^ref-1][^ref-10].
 
-Throughout her mission, Cate encounters a colorful cast of characters including her burly Scottish ally Magnus Armstrong, the deadly ninja assassin Isako, and the villainous Dimitri Volkov[^ref-11]. The game's narrative maintains the series' trademark blend of serious spy thriller and absurdist comedy, with players fighting enemies ranging from genetically enhanced Super Soldiers to an army of French mimes led by the villainous "Pierre, the Mime King"[^ref-11]. One memorable sequence has players riding on the back of a tricycle piloted by Magnus Armstrong through the streets of Calcutta while gunning down attacking mimes—a scenario that one reviewer noted "whoever doesn't think that... is the coolest thing ever should check himself into a clinic"[^ref-13].
+Throughout her mission, Cate encounters a colorful cast of characters including her burly Scottish ally Magnus Armstrong, the deadly ninja assassin Isako, and the villainous Dimitri Volkov[^ref-11]. The game's narrative maintains the series' trademark blend of serious spy thriller and absurdist comedy, with players fighting enemies ranging from genetically enhanced Super Soldiers to an army of French mimes led by the villainous "Pierre, the Mime King"[^ref-11]. One memorable sequence has players riding on the back of a tricycle piloted by Magnus Armstrong through the streets of Calcutta while gunning down attacking mimes—a scenario of which one MobyGames player review said "whoever doesn't think that... is the coolest thing ever should check himself into a clinic"[^ref-13].
 
 The narrative builds to a climax on Khios itself, where Cate uses a specially devised Anti Super-Soldier Serum against the Super-Soldiers and repels the H.A.R.M.-Soviet invasion[^ref-1].
 
@@ -89,15 +89,17 @@ No One Lives Forever 2 received universal critical acclaim upon release. GameSpo
 
 IGN gave the game 9/10, with Steve Butts stating "In a year of fantastic shooters, No One Lives Forever 2 stands with the best"[^ref-23]. The review earned the IGN Editors' Choice award[^ref-23]. Entertainment Weekly awarded an "A" grade, with Erik Wolpaw praising it as "relentlessly good-natured, brightly colored, and funny" and observing that "perhaps the best thing we can say about NOLF 2 is that it plays as if it were created by actual adults rather than sullen 14-year-old boys"[^ref-24].
 
-Eurogamer scored it 8/10, calling it "a bloody good game" and "a technical poster-child"[^ref-25]. The reviewer wrote that the sequel "has preserved everything that we loved about No One Lives Forever" and "cuts out all the junk that made it annoying"[^ref-25]. GameZone awarded 9.5/10[^ref-1], while PC Gamer US gave 90%[^ref-1]. GameRevolution scored it 8/10, playfully suggesting "perhaps H.A.R.M. really stands for Humorous Adventure, Resplendently Made"[^ref-19].
+Eurogamer scored it 8/10, calling it "a bloody good game", though "Flawed in places? Yes, thanks to backtracking, repetition and some curious design decisions"[^ref-25]. The reviewer wrote that the sequel "has preserved everything that we loved about No One Lives Forever" and "cuts out all the junk that made it annoying"[^ref-25]. GameZone awarded 9.5/10[^ref-1], while PC Gamer US gave 90%[^ref-1]. GameRevolution scored it 8/10, playfully suggesting "perhaps H.A.R.M. really stands for Humorous Adventure, Resplendently Made", but said that respawning enemies at times damaged the stealth, and listed a "shorter, less interesting story" and less humor than the original among its drawbacks[^ref-19].
 
-Multiple publications named it Game of the Year. FiringSquad declared "Game of the Year... Like 'Deus Ex' two years ago, there is simply nothing on the same level"[^ref-50]. Gamer's Pulse called it "Game of the year material. It's rare these days to play a game that excels in every area-but this one does so"[^ref-50]. GameNow praised the writing as "sharp enough to make sense of the fact that, at one point, you find yourself fighting ninjas in the middle of a tornado in Akron, Ohio"[^ref-50].
+Some reviews used the language of awards. FiringSquad declared "Game of the Year... Like 'Deus Ex' two years ago, there is simply nothing on the same level"[^ref-50]. Gamer's Pulse called it "Game of the year material. It's rare these days to play a game that excels in every area-but this one does so"[^ref-50].
 
-AllGame's Mark Hoogland noted that "most shooter fans will be shocked with the fun and hilarity of No One Lives Forever 2" and praised how "NOLF 2 never takes itself too seriously," though he criticized that "the snowmobile control is abysmal"[^ref-26].
+GameNow praised the writing as "sharp enough to make sense of the fact that, at one point, you find yourself fighting ninjas in the middle of a tornado in Akron, Ohio"[^ref-50].
+
+AllGame's Mark Hoogland noted that "most shooter fans will be shocked with the fun and hilarity of No One Lives Forever 2" and praised how "NOLF 2 never takes itself too seriously," though the review added that "the snowmobile control is abysmal, though the game is forgiving for every jump"[^ref-26].
 
 ### Modern Assessment
 
-The game has maintained its strong reputation over two decades. A 2022 GameFAQs user review rated it 9.6/10, stating "No One Lives Forever 2 does everything a good sequel should do, preserving what was good about the original and then simply go from there" and noting that "even after nearly two decades, No One Lives Forever 2 is most certainly worth the trouble"[^ref-27]. Reddit users in 2025 continue to praise it, with one calling it "a masterpiece of a game" whose "graphics are still pretty after nearly 23 years"[^ref-28].
+The game has maintained its strong reputation over two decades. A 2022 GameFAQs user review rated it 9.6/10, stating "No One Lives Forever 2 does everything a good sequel should do, preserving what was good about the original and then simply go from there" and noting that "even after nearly two decades, No One Lives Forever 2 is most certainly worth the trouble"[^ref-27]. In 2025 one Reddit poster called it "a masterpiece of a game" whose "graphics are still pretty after nearly 23 years", "though level design sometimes is confusing too much"[^ref-28].
 
 Gaming Pastime's modern review acknowledged that "I had a great time with No One Lives Forever 2. It doesn't feel quite as polished as the first game and the story isn't as good but I do feel the gameplay is an overall improvement"[^ref-29]. A 2014 PC Gamer guide to running the game on modern Windows counted both NOLF games among "some of the best shooters of all time: smart AI, inventive weaponry, and an endlessly witty script," adding that they "were also some of the best-looking games of the early 2000s, which means they hold up remarkably well today"[^ref-49].
 
@@ -105,25 +107,24 @@ The game's classification has been debated by immersive sim enthusiasts. One Red
 
 **Aggregate Scores:**
 - **Metacritic:** 91/100 (29 critics)[^ref-3]
-- **MobyGames Critics:** 89% (56 ratings)[^ref-12]
-- **IMDB:** 8.6/10 (560 ratings)[^ref-9]
-- **MyAbandonware User Rating:** 4.7/5 (249 votes)[^ref-31]
+- **MobyGames Critics:** 89% (57 ratings)[^ref-12]
+- **MyAbandonware User Rating:** 4.7/5 (270 votes)[^ref-31]
 
 ## Development
 
 ### Origins
 
-Creative Director Craig Hubbard outlined the development philosophy in his postmortem: "Our mantra for the recently released No One Lives Forever 2: A Spy in H.A.R.M.'S Way (NOLF 2) was to create a game in the spirit of the original but not necessarily in its image"[^ref-32]. The team sought to preserve what made the original successful—its humor, spy-movie atmosphere, and accessible gameplay—while addressing its weaknesses and evolving the formula.
+Creative Director Craig Hubbard outlined the development philosophy in a postmortem: "Our mantra for the recently released No One Lives Forever 2: A Spy in H.A.R.M.'S Way (NOLF 2) was to create a game in the spirit of the original but not necessarily in its image"[^ref-32]. The team sought to preserve what made the original successful—its humor, spy-movie atmosphere, and accessible gameplay—while addressing its weaknesses and evolving the formula.
 
-The original No One Lives Forever, released in 2000, had won GameSpot's 2000 Action Game of the Year[^ref-22]. However, the first game's stealth mechanics had proven frustrating for many players, and the team recognized this needed significant rework[^ref-20]. Players and reviewers have compared the sequel's additions, such as skill progression and searching bodies, to Deus Ex[^ref-5][^ref-18].
+The original No One Lives Forever, released in 2000, had won GameSpot's 2000 Action Game of the Year[^ref-22]. Hubbard's postmortem listed "frustrating stealth elements" among the first game's flaws, and said that making stealth more intuitive led to "a redesign of the entire AI system"[^ref-32]. Players and reviewers have compared the sequel's additions, such as skill progression and searching bodies, to Deus Ex[^ref-5][^ref-18].
 
 ### Production
 
-NOLF 2 was completed in an 18-month development cycle that began with a three-month preproduction phase[^ref-32]. The project was notably completed on time and on budget, which Hubbard cited as "evidence that an AAA title can be developed in 18 months with effective scheduling"[^ref-32]. However, this came at significant human cost: "Most of us worked at least 100 hours per week during the last several months of the project, and some people were crunching even before that"[^ref-32].
+NOLF 2 was completed in an 18-month development cycle that began with a three-month preproduction phase[^ref-32]. The project was notably completed on time and on budget, which Hubbard cited as "evidence that an AAA title can be developed in 18 months with effective scheduling"[^ref-32]. However, "unexpected budget cuts early in production ate up most of our buffer time", and the work came at a human cost: "Most of us worked at least 100 hours per week during the last several months of the project, and some people were crunching even before that"[^ref-32].
 
 The development faced additional challenges when several team members had to temporarily assist on Aliens Vs Predator 2[^ref-32]. The team employed innovative content creation pipelines including a "referential prefab system" and "robust exporters for 3DS Max and Maya"[^ref-32]. In a darkly humorous acknowledgment of their work conditions, "special thanks are given to Metrolabs, the developers of XTZ caffeine and herbal energy drinks, whose products sustained several team members in the absence of adequate sleep"[^ref-32].
 
-The game credits 188 people total—100 developers and 88 in the thanks section[^ref-12].
+MobyGames lists 188 people: 100 professional roles and 88 thanks[^ref-12].
 
 **Development Credits:**[^ref-51][^ref-1]
 - **Creative Director / Lead Game Designer:** Craig Hubbard
@@ -180,11 +181,11 @@ Cast per Gamicus and IMDb[^ref-11][^ref-9]:
 | Evil Alliance Guards | Todd Licea |
 | Additional Voices | Terrance Sloggins |
 
-Notably, Jen Taylor replaced Kit Harris as the voice of Cate Archer from the first game[^ref-8]. Cate's design was based on model Mitzi Martin, who provided motion capture for the original game[^ref-8]. MacPlay Director of Sales and Marketing Henry Price praised the voice work: "I'd say this is the funniest game I've played in a long time. I encourage players to stop and listen to the bad guys' conversations before doing away with them. Some of the dialogue is hysterical"[^ref-36].
+Notably, Jen Taylor replaced Kit Harris as the voice of Cate Archer from the first game[^ref-8]. Cate's design was based on model Mitzi Martin, who provided motion capture for the original game[^ref-8]. In MacPlay's own release announcement, its Director of Sales and Marketing, Henry Price, promoted the humor: "I'd say this is the funniest game I've played in a long time. I encourage players to stop and listen to the bad guys' conversations before doing away with them. Some of the dialogue is hysterical"[^ref-36].
 
 ### Technical Achievements
 
-The game utilized the LithTech Jupiter engine, an upgraded version of Monolith's proprietary technology[^ref-1]. This engine introduced graphical improvements including higher quality graphics, facial animation, pixel-shaded water, and rudimentary ragdoll physics[^ref-11]. For the cutscenes, Hubbard wrote that the team "scheduled motion capture and placeholder voice sessions", and character artist Scott Albaugh added "detailed facial animations and hair and finger movement"[^ref-32]. Eurogamer noted "NOLF2 looks stunning"[^ref-25] and called it "a technical poster-child"[^ref-25].
+The game utilized the LithTech Jupiter engine, an upgraded version of Monolith's proprietary technology[^ref-1]. This engine introduced graphical improvements including higher quality graphics, facial animation, pixel-shaded water, and rudimentary ragdoll physics[^ref-11]. For the cutscenes, Hubbard wrote that the team "scheduled motion capture and placeholder voice sessions", and character artist Scott Albaugh added "detailed facial animations and hair and finger movement"[^ref-32]. Eurogamer wrote that "NOLF2 looks stunning", praising its draw distance and architectural detail, and called it "a technical poster-child" for its simple setup[^ref-25].
 
 Wikipedia describes the game's AI as designed with a Goal-Oriented Action Planning architecture "where the enemies themselves have more control over the actions they perform"[^ref-1]. In Hubbard's account, AI engineer Jeff Orkin and lead level designer John Mulkey designed "a goal system that would give non-player characters a sense of purpose, as well as a Smart Object system that would provide them with cues on how to interact with the environment"[^ref-32]. In the Siberian levels, Soviet soldiers can spot footprints in the snow and follow them[^ref-17].
 
@@ -259,17 +260,17 @@ Modern systems experience additional compatibility issues:[^ref-30]
 
 PCGamingWiki notes that "the game has no major issues on modern systems, though the community fix known as the NOLF 2 Modernizer resolves most outstanding problems, and is a recommended installation on modern systems"[^ref-30]. PC Gamer's 2014 testing with a fan widescreen patch found the game ran at 1440p but crashed at higher resolutions, and the red damage flash stayed 4:3[^ref-49].
 
-The game runs on frame-dependent mechanics and can break at higher than 60 FPS; speedrunners recommend using MSI Afterburner to limit framerate[^ref-38].
+The game runs on frame-dependent mechanics and can break at higher than 60 FPS; a Speedrun.com guide recommends using MSI Afterburner to limit the framerate[^ref-38].
 
 ### Easter Eggs and Trivia
 
 - **Movie References:** After two guards have been man-handled, they talk about "The Brain That Wouldn't Die"[^ref-39]. IMDb also lists references to 1960s films including the James Bond film "You Only Live Twice" and "Ice Station Zebra"[^ref-39].
 - **The CT-180 Gadget:** Referenced throughout the first game, this gadget finally becomes part of Cate's arsenal in NOLF 2[^ref-9].
-- **Robotic Bird Easter Egg:** In the first level, shooting the robotic bird multiple times "won't help but is funny"[^ref-24].
+- **Robotic Bird Easter Egg:** In the first level, shooting the robotic bird a few times "won't really help, but it's funny", Entertainment Weekly advised[^ref-24].
 - **Secret Intelligence Items:** Entering random numbers at the Central Archives yields bonus intelligence items worth character points[^ref-17].
 - **Anachronistic Weapons:** The IMFDB notes several weapons are anachronistic for the 1960s setting, including the Beretta 81FS (first available 1976) and Steyr SSG 69 PII[^ref-40].
 - **Walking Kitty Bomb:** AllGame described the "walking kitty" bomb as "a glittering metallic cat" that supposedly fools enemies until "it's too late"[^ref-26].
-- **Forensic Files Reference:** A copy of the game appeared in an episode of the TV show "Forensic Files"[^ref-39].
+- **Forensic Files Reference:** A copy of the game is visible in a photograph shown in a 2009 episode of the TV show "Forensic Files"[^ref-39].
 - **Archer Surname Connection:** Cate Archer shares her surname with Sterling Archer from the animated sitcom "Archer"[^ref-8].
 - **Character Origin:** The original character concept was a male operative named "Adam Church" before being changed to Cate Archer; an early proposed name was "Holly"[^ref-8].
 
@@ -277,7 +278,7 @@ The game runs on frame-dependent mechanics and can break at higher than 60 FPS; 
 
 ### Sales and Commercial Impact
 
-The original No One Lives Forever sold approximately 35,000 copies by the end of 2000 before eventually moving over 350,000 units[^ref-41]. While specific sales figures for NOLF 2 are not publicly available, a 2022 GameFAQs user review noted that, though the games were a hit with critics, "they really where never big sellers"[^ref-27]. The game won numerous accolades that elevated Monolith's reputation:
+The original No One Lives Forever sold approximately 35,000 copies by the end of 2000 before eventually moving over 350,000 units[^ref-41]. A 2022 GameFAQs user review noted that, though the games were a hit with critics, "they really where never big sellers"[^ref-27]. The game won numerous accolades that elevated Monolith's reputation:
 
 **Awards:**[^ref-1][^ref-12]
 - **GameSpy:** PC Game of the Year 2002
@@ -288,7 +289,7 @@ The original No One Lives Forever sold approximately 35,000 copies by the end of
 - **Computer Games Magazine:** Best Writing
 - **Computer Games Magazine:** Best AI
 - **GameSpot:** Best Single-Player Action Game on PC
-- **Game Developers Choice Awards:** Excellence in Writing nomination[^ref-42]
+- **Game Developers Choice Awards:** Excellence in Writing nomination[^ref-42] (lost to Tom Clancy's Splinter Cell)[^ref-1]
 - **Golden Joystick Awards 2003:** Unsung Hero Game of the Year Runner-up[^ref-12]
 
 ### Collections
@@ -299,7 +300,7 @@ The game was included in "1001 Video Games You Must Play Before You Die" by Tony
 
 Due to the game's unavailability through legitimate digital channels, a dedicated fan community has worked to preserve and modernize it:[^ref-30]
 
-- **NOLF Revival Project (2017):** Fan-made patched versions enabling the game to run on modern PCs with HD widescreen support up to 3440x1440[^ref-43]
+- **NOLF Revival Project:** Fan-made patched versions enabling the game to run on modern PCs, with widescreen support "even in resolutions like 3440x1440". Rock Paper Shotgun wrote in July 2017 that they had "been available for over a year"[^ref-43]; Wikipedia dates the release to 2017[^ref-1]
 - **NOLF 2 Modernizer:** Community fix resolving most compatibility issues on modern systems[^ref-30]
 - **R.E.A.L. VR Mod:** A Reality Enhancement Augmentation Layer conversion allowing play in VR headsets including Oculus Rift and HTC Vive, extending save slots from 10 to 99[^ref-44]
 
@@ -307,13 +308,13 @@ The source code was released as part of the No One Lives Forever 2 Toolkit, enab
 
 ### Related Publications
 
-- **Prima's Official Strategy Guide:** Written by Steve Honeywell, published by Prima Games on October 8, 2002. 192 pages. Described as featuring "Blood, guts, bullets, and mascara" with coverage of all gadgets "from lipstick spy cameras to hairspray welders" and a "complete walkthrough of Cate's every adventure from Ohio to Japan"[^ref-46].
+- **Prima's Official Strategy Guide:** Written by Steve Honeywell, published by Prima Games on October 8, 2002. 192 pages. Described as featuring "Blood, guts, bullets, and mascara", it promises "Lipstick spy cameras to hairspray welders—all gadgets revealed" and "From Ohio to Japan—complete walkthrough of Cate's every adventure"[^ref-46].
 
 ### Ownership and Availability
 
-The game remains infamously unavailable for legal purchase due to complex ownership disputes. PCGamingWiki states "The game is not sold digitally due to various legality issues with several parties"[^ref-30]. Three companies potentially hold claims to the IP: 20th Century Fox, Activision, and Warner Bros. (owner of Monolith)[^ref-43]. PCGamingWiki now describes Monolith as defunct, with WB Games as its owner[^ref-30].
+The game remains infamously unavailable for legal purchase due to complex ownership disputes. PCGamingWiki states "The game is not sold digitally due to various legality issues with several parties"[^ref-30]. In July 2017 Rock Paper Shotgun named three contenders for the rights: 20th Century Fox, Activision and Warner Bros.[^ref-43] PCGamingWiki now describes the licensing issue as one between Activision Blizzard, as successor to Sierra Entertainment, and WB Games, as owner of the defunct Monolith[^ref-30].
 
-Night Dive Studios, known for resurrecting classic games, attempted to secure rights but was unsuccessful. As reported by Kotaku in 2015, "They come back with a response that said they're not looking to either publish the game themselves at this time, or to partner with us"[^ref-43]. Activision community manager Dan Amrich stated the company "does not believe that we currently have the rights"[^ref-41]. GOG representative Trevor Longino admitted they "looked into it, but it's not an easy thing to do"[^ref-41]. Night Dive CEO Stephen Kick remains determined: "I'm never going to stop. It'll happen one way or another"[^ref-41].
+Night Dive Studios, known for resurrecting classic games, attempted to secure rights but was unsuccessful. Night Dive told Kotaku in 2015 that Warner Bros. had turned it down: "They come back with a response that said they're not looking to either publish the game themselves at this time, or to partner with us"[^ref-43]. In 2013 Activision community manager Dan Amrich said its legal team "does not believe that we currently have the rights"[^ref-41]. GOG's Trevor Longino said the same year that the company had "looked into it, but it's not an easy thing to do"[^ref-41]. In a 2020 interview with Noclip, Night Dive CEO Stephen Kick said: "I'm never going to stop. It'll happen one way or another"[^ref-41].
 
 In March 2025, after Warner Bros. Games closed Monolith, Nightdive studio head Stephen Kick and director of business development Larry Kuperman told VGC that they remained hopeful of one day remastering the series' first game, The Operative: No One Lives Forever[^ref-52]. Kuperman said, "I'm still optimistic on that" and "I don't think we really know how that's going to shake out"; Kick said, "Never give up. We don't give up."[^ref-52] PCGamesN, reporting the interview, wrote that "the legal situation is still unclear", noting that Fox Interactive was bought by Vivendi in 2003, Vivendi later merged with Activision, and Activision is now owned by Microsoft[^ref-53].
 
@@ -321,7 +322,7 @@ In March 2025, after Warner Bros. Games closed Monolith, Nightdive studio head S
 
 No One Lives Forever 2 combines a 91 Metacritic score[^ref-3] with an unresolved rights situation that keeps it off every digital storefront[^ref-30]. GameSpot's Erik Wolpaw saw its humor as its distinction: "in an era when grim, humorless realism appears to be the sensibility of choice among shooters, a game as genuinely funny and good-natured as No One Lives Forever 2 is a welcome relief"[^ref-22].
 
-The game's legal limbo also makes it a case study in game preservation: with no company willing to confirm ownership, it survives through disc copies, abandonware sites and fan patches[^ref-43][^ref-30]. As one MyAbandonware commenter put it: "it's depressing to see such a great game being abandoned"[^ref-31].
+The game's legal limbo also makes it a case study in game preservation: Rock Paper Shotgun concluded in 2017 that "no one knows who owns NOLF, but no one involved is willing to relinquish their potential rights"[^ref-43]. As one MyAbandonware commenter put it: "it's depressing to see such a great game being abandoned"[^ref-31].
 
 ## Downloads
 
