@@ -52,7 +52,7 @@ The press release describes a Campaign that challenges players to develop cities
 
 The remake has a fully redesigned user interface[^ref-5]. MobyGames notes that the release adds new animated cutscenes, but that the ability to rotate the view has been removed[^ref-2]. The most visible change is zoom: players can zoom in to see the redrawn artwork up close[^ref-1][^ref-3]. New or redesigned mechanics listed by the publisher include a Workers Tooltip, a Fixed Worker Ratio setting and new tools for tracking the population's mood[^ref-5].
 
-The most significant addition, in Rock Paper Shotgun's view, is the optional global labor pool: industry and service buildings can draw workers from a shared pool instead of relying on recruiters who walk from house to house[^ref-3]. Wikipedia compares it to the system in Zeus: Master of Olympus[^ref-1], and Triskell's game designer said a switchable global workpool was the feature players had requested most[^ref-14]. Players can still use the original recruiter system if they prefer[^ref-7][^ref-25]. Other conveniences include copy-pasting buildings and an option to disable predators[^ref-5]. A Nilometer indicator tracks the timing and quality of the Nile's floods, so players can plan for lean years[^ref-3][^ref-5].
+The most significant addition, in Rock Paper Shotgun's view, is the optional global labor pool: industry and service buildings can draw workers from a shared pool instead of relying on recruiters who walk from house to house[^ref-3]. Wikipedia compares it to the system in Zeus: Master of Olympus[^ref-1], and Triskell's game designer said a switchable global workpool was the feature players had requested most, besides a remake of Zeus[^ref-14]. Players can still use the original recruiter system if they prefer[^ref-7][^ref-25]. Other conveniences include copy-pasting buildings and an option to disable predators[^ref-5]. A Nilometer indicator tracks the timing and quality of the Nile's floods, so players can plan for lean years[^ref-3][^ref-5].
 
 ### Structure and Progression
 
@@ -77,7 +77,7 @@ Pharaoh: A New Era received "generally favorable" reviews according to Metacriti
 | Rock Paper Shotgun | No score | "The definitive version of a stone-cold classic"[^ref-3] |
 | Shacknews | 8/10 | "An excellent spin on a classic"[^ref-4] |
 | Gamepressure | 8.5/10 | "A splendid opportunity to rediscover this timeless classic"[^ref-7] |
-| TheGamer | 4/5 | Describes the Global Labor Pool as taking over from the Zeus design ("there was so much that Zeus did better than Pharaoh"); the original recruiter mechanic can still be used[^ref-25] |
+| TheGamer | 4/5 | Says "there was so much that Zeus did better than Pharaoh" and that A New Era took advantage of this with the Global Labor Pool; the original recruiter mechanic can still be used[^ref-25] |
 | EIP Gaming | 8.0/10 | "Challenging, well-presented" with accessibility tweaks[^ref-26] |
 | MP1st | 8/10 | Faithful remake with a cleaner UI, Cleopatra expansion included[^ref-27] |
 | WayTooManyGames | 7.0/10 | Gameplay "slow-paced as hell, but intuitive"; "surprisingly good voice acting"[^ref-28] |
@@ -110,11 +110,13 @@ The game is sold DRM-free on GOG.com[^ref-9] and on Steam[^ref-5]. HowLongToBeat
 
 ### Origins
 
-According to Dotemu CEO Cyrille Imbert, Théophile and Guillaume of Triskell Interactive came to Dotemu in Paris looking for a publisher for their next city builder. The game didn't fit Dotemu's editorial line, so Imbert asked them for their favourite city builder of all time. They said "Pharaoh", and he asked whether they would be interested in a remake if Dotemu could get the license[^ref-14]. Dotemu then found that Activision held the IP, contacted Activision, and prepared a full pitch with Triskell[^ref-14].
+According to Dotemu CEO Cyrille Imbert, Théophile and Guillaume of Triskell Interactive came to Dotemu in Paris looking for a publisher for their next city builder. The game didn't fit Dotemu's editorial line, so Imbert asked them for their favourite city builder of all time. They said "Pharaoh", and Imbert asked whether they would be interested in a remake if Dotemu could get the license[^ref-14]. Dotemu then found that Activision held the IP, contacted Activision, and prepared a full pitch with Triskell[^ref-14].
 
 ### Production
 
-Triskell's game designer Théophile Noiré said the team saw little to expand on in Pharaoh. The priorities were quality-of-life features, bug fixes and better accessibility[^ref-14]. The game was programmed by Romain of Seaven Studio, which Triskell had worked with on the Switch port of Lethis – Path of Progress[^ref-14]. MobyGames credits Noiré as creative director. It also credits further help from EODEstudio, Nolan Games, Seenapsis, Tokiko Studio, Torpenn and Seaven Studio[^ref-23]. The remake was built with all-new code in the Unity engine[^ref-2][^ref-24].
+Triskell's game designer Théophile Noiré said the team saw little to expand on in Pharaoh. The priorities were quality-of-life features, bug fixes and better accessibility[^ref-14]. In a 2020 interview, Noiré said the programmer was Romain of Seaven Studio, which Triskell had worked with on the Switch port of Lethis – Path of Progress[^ref-14]. The released game's credits instead list Louis Schnellbach as lead programmer, under Tokiko Studio, and credit Seaven Studio with additional programming[^ref-23]. MobyGames credits Noiré as creative director, Guillaume Rousselot as art director, Leslie Bigo as lead artist and Briana Jackson as Egyptologist[^ref-23]. It also credits further help from EODEstudio, Nolan Games, Seenapsis, Tokiko Studio, Torpenn and Seaven Studio[^ref-23]. The remake was built with all-new code in the Unity engine[^ref-2][^ref-24].
+
+The remake was announced on Steam on August 27, 2020, for release in 2021[^ref-45]. In August 2021 it was postponed to 2022[^ref-46], and a free demo was available until February 28, 2022, during Steam Next Fest[^ref-47]. In November 2022 the launch was moved to the first quarter of 2023[^ref-48]. The January 2023 post announcing the February 15 date said the map editor would follow in a later update[^ref-49].
 
 ### Version History
 
@@ -122,6 +124,7 @@ Triskell's game designer Théophile Noiré said the team saw little to expand on
 |---------|------|----------|-------|
 | 1.0 | February 15, 2023 | Windows | Initial release[^ref-2] |
 | 1.0 (hotfix) | February 17, 2023 | Windows | First hotfix: debug-menu access removed, tooltip fixes, GOG achievements fixed[^ref-31] |
+| 1.0 (second hotfix) | February 27, 2023 | Windows | Fixes for gameplay, localization and corrupted saves; the proper briefing now plays in Cleopatra's Alexandria[^ref-50] |
 | 1.1.0 | March 21, 2023 | Windows | Mini-map added, balancing changes, city sentiment rework[^ref-32] |
 | 1.1.1 | March 27, 2023 | Windows | Hotfix for corrupted saves[^ref-33] |
 | 1.2.0 | April 5, 2023 | Windows | Ultra-wide support, higher building coverage, UI improvements, save-corruption and stuck-monument fixes[^ref-34] |
@@ -148,9 +151,9 @@ Pharaoh: A New Era is a remake within Impressions Games' City Building series, w
 
 The game was made under license from Activision, which holds the Pharaoh IP[^ref-14].
 
-Triskell's first-anniversary Steam post, dated February 15, 2024, said that over 150,000 players had begun their reign since launch[^ref-43]. On November 4, 2026, a Steam post announced a Pharaoh × Theos: Cities of Myth bundle at 10% off. It described Theos, set in ancient Greece, as the latest game from Pharaoh's re-makers and as available that day[^ref-44].
+Triskell's first-anniversary Steam post, dated February 15, 2024, said that over 150,000 players had begun their reign since launch[^ref-43]. In February 2026, a Steam post marked the third anniversary with a bundle pairing the game with the city builder Nebuchadnezzar[^ref-51]. On November 4, 2026, a Steam post announced a Pharaoh × Theos: Cities of Myth bundle at 10% off. It described Theos, set in ancient Greece, as the latest game from Pharaoh's re-makers and as available that day[^ref-44].
 
-Reviewers praised the art for staying faithful to the original. Gamepressure said the graphics "perfectly imitate the original", and Rock Paper Shotgun said it looks better than players remember[^ref-3][^ref-7]. The soundtrack was recreated rather than replaced. Musician Louis Godart transcribed and rearranged the original music by Keith Zizza and Henry Beckett, and it was performed on traditional oriental instruments[^ref-5][^ref-23]. Zizza is credited as a music consultant, and Godart consulted him to keep the spirit of the original score[^ref-23][^ref-24].
+Reviewers praised the art for staying faithful to the original. Gamepressure said the graphics "perfectly imitate the original", and Rock Paper Shotgun said it looks better than players remember[^ref-3][^ref-7]. The soundtrack was recreated rather than replaced. Musician Louis Godart transcribed and rearranged the original music by Keith Zizza and Henry Beckett, and it was performed on traditional oriental instruments[^ref-5][^ref-23]. Zizza is credited as a music consultant, and Godart consulted the composer to keep the spirit of the original score[^ref-23][^ref-24].
 
 ## Downloads
 
@@ -209,3 +212,10 @@ Reviewers praised the art for staying faithful to the original. Gamepressure sai
 [^ref-42]: [Steam News – PHARAOH: A NEW ERA - NEW HOTFIX 1.5.3 LIVE (Oct 30, 2023)](https://store.steampowered.com/news/app/1351080/view/3707084947561582870) – Save-load, performer school and custom-map fixes
 [^ref-43]: [Steam News – First Year Anniversary Celebration! (Feb 15, 2024)](https://store.steampowered.com/news/app/1351080/view/4214875956345708314) – "over 150,000 players began their reign" since launch
 [^ref-44]: [Steam News – Pharaoh Joins Theos: Cities of Myth in a New Bundle! (Nov 4, 2026)](https://store.steampowered.com/news/app/1351080/view/669507202639200909) – Pharaoh x Theos bundle at -10%; Theos "available now"
+[^ref-45]: [Steam News – Pharaoh: A New Era is coming in 2021 (Aug 27, 2020)](https://store.steampowered.com/news/app/1351080/view/2889576979867661643) – Announcement of the remake
+[^ref-46]: [Steam News – Pharaoh: A New Era is coming in 2022 (Aug 26, 2021)](https://store.steampowered.com/news/app/1351080/view/2986437439410611828) – "we must postpone the release of Pharaoh: A New Era to 2022"
+[^ref-47]: [Steam News – Steam Next Fest demo (Feb 21, 2022)](https://store.steampowered.com/news/app/1351080/view/3137323790652647495) – "The first FREE demo of Pharaoh: A New Era is now available until February 28!"
+[^ref-48]: [Steam News – Words from the Devs #2 (Nov 29, 2022)](https://store.steampowered.com/news/app/1351080/view/3452600498067833101) – "we're officially postponing the launch to Q1 2023!"
+[^ref-49]: [Steam News – Pharaoh: A New Era Launches Feb 15, 2023! (Jan 25, 2023)](https://store.steampowered.com/news/app/1351080/view/3662023588096627245) – Launch date; map editor postponed to a future update
+[^ref-50]: [Steam News – New Patch Available Now (Feb 27, 2023)](https://store.steampowered.com/news/app/1351080/view/3648515960079616621) – Hotfix for gameplay, localization and corrupted saves
+[^ref-51]: [Steam News – Pharaoh Joins Nebuchadnezzar in a Grand Double Anniversary Bundle (Feb 16, 2026)](https://store.steampowered.com/news/app/1351080/view/596299710423106007) – Third-anniversary bundle
