@@ -2,7 +2,7 @@
 title: Learning With Fuzzywomp
 release_year: 1984
 developer: Sierra On-Line
-designer: [Michael Mckee, Martin Shen]
+designer: [Michael McKee, Martin Shen]
 publisher: Sierra On-Line
 genre: Educational
 platforms: [Apple II]
@@ -10,7 +10,7 @@ series: Sierra Educational
 engine: Machine language
 protagonist: Fuzzywomp
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-25'
 description: Learning With Fuzzywomp is an educational software package developed
   and published by Sierra On-Line in 1984 for the Apple II computer. It collects four
   wordless, joystick-driven learning games for pre-readers aged three to six.
@@ -18,19 +18,19 @@ tags: [1980s, educational, sierra, sierra-educational]
 ---
 # Learning With Fuzzywomp
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
 Learning With Fuzzywomp is an educational software package developed and published by [[Sierra On-Line]] in 1984 for the Apple II computer.[^ref-1][^ref-6][^ref-16] Aimed at children aged three to six, it collects four animated learning games for pre-readers that, in *Creative Computing*'s words, "teach such basic skills as pattern matching, counting, number sequencing, and creative play."[^ref-16][^ref-17][^ref-19] Period coverage stressed that no adult supervision was required to play, and the game uses no words at all, so children who could not yet read could play it.[^ref-16][^ref-18][^ref-15]
 
-The program and graphics were by Michael Mckee and Martin Shen.[^ref-2][^ref-25] Sierra introduced it at CES in early 1984 alongside two other educational programs, Wizard of Id's Touch Type and Story Maker.[^ref-16][^ref-24] It received a Parent's Choice Award, which Sierra listed for premath skills, ages 3–6.[^ref-17]
+The program and graphics were by Michael McKee and Martin Shen.[^ref-2][^ref-18][^ref-25] Sierra introduced it at CES in early 1984 alongside two other educational programs, Wizard of Id's Touch Type and Story Maker.[^ref-16][^ref-24] It received a Parent's Choice Award, which Sierra listed for premath skills, ages 3–6.[^ref-17]
 
 The game sold for $29.95 and required a joystick.[^ref-16][^ref-18][^ref-19] Its format closely follows Sierra's earlier [[1983 - Learning with Leeper|Learning with Leeper]] (1983): a character guides the child to one of four games from a menu screen.[^ref-12][^ref-23][^ref-26]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1][^ref-6]
-> **Designer:** Michael Mckee, Martin Shen[^ref-1][^ref-18]
+> **Designer:** Michael McKee, Martin Shen[^ref-1][^ref-18]
 > **Publisher:** Sierra On-Line[^ref-1][^ref-6]
 > **Engine:** Machine language (per the Sierra Chest)[^ref-26]
 > **Platforms:** Apple II[^ref-1][^ref-2][^ref-6]
@@ -61,7 +61,7 @@ The packaging names the four games Domino Match, Juggling Clown, Bubble Up and M
 
 - **Bubble Up:** Numbered bubbles from one to ten float up, and Fuzzywomp, armed with a blow dryer, must shoot them in numerical order. The number needed next is shown at the side of the screen.[^ref-18] According to the Sierra Chest, a successful round repeats in reverse order, from 10 down to 1.[^ref-26] *Softalk* has the bubbles rising from a cauldron, while MobyGames and the Sierra Chest describe them coming out of a pipe.[^ref-18][^ref-2][^ref-26]
 
-- **Make-A-Monster:** The child builds a creature from a selection of heads, bodies and feet. The monster then comes to life and blasts Fuzzywomp four times with a blow dryer, and he turns into a different shape after each blast.[^ref-18] The Sierra Chest instead says the creature "will pull a gun".[^ref-26] This game returns to the menu automatically after one play.[^ref-18]
+- **Make-A-Monster:** The child builds a creature from a selection of heads, bodies and feet. The monster then comes to life and blasts Fuzzywomp four times with a blow dryer, and he turns into a different shape after each blast.[^ref-18] The Sierra Chest instead says the creature "will pull a gun".[^ref-26] In MobyGames' account it is the player who has to "shoot FuzzyWOMP".[^ref-2] This game returns to the menu automatically after one play.[^ref-18]
 
 ### Puzzles and Mechanics
 
@@ -72,6 +72,8 @@ The 1988 *Survey of Early Childhood Software* classed the program under counting
 ### Contemporary Reviews
 
 *Creative Computing*'s April 1984 CES report described the game as "four games for pre-readers which teach such basic skills as pattern matching, counting, number sequencing, and creative play" and noted that "No adult supervision is required to play this game, which is available for the Apple and sells for $29.95."[^ref-16]
+
+*Family Computing* reviewed it in September 1984, saying that "play advances gradually as child's skill improves" and calling it "well-planned so preschoolers won't outgrow it quickly".[^ref-28] A year later the magazine put it on its "Best of the Best" list, chosen by its reviewing families with preschool-aged children.[^ref-29]
 
 *Softalk* (August 1984) reviewed it at length. The review called the game "reminiscent of and a follow-up to the company's successful Learning with Leeper." It liked the gentle tone, calling "the pacifist sentiment evident in the choice of a hair dryer rather than a piece of state-of-the-art weaponry" "admirable". Its verdict was lukewarm: "All in all, this is an enjoyable but unremarkable piece of software."[^ref-18]
 
@@ -92,15 +94,15 @@ Vintage Sierra wrote: "This collection of four animated learning games is tailor
 
 ### Origins
 
-Sierra's plans for Fuzzywomp were public by January 1984. *Computer Entertainer* reported that Sierra was planning four new home education programs, including "FUZZYWOMP, four games in one for the Apple."[^ref-24] The game follows the format of Learning with Leeper (1983), which also offered four games chosen by steering a character around a menu screen. MobyGames calls Leeper "Similar to Learning with FuzzyWOMP", and Wikipedia calls the two similar.[^ref-12][^ref-23][^ref-1] *Softalk* called Fuzzywomp "a follow-up" to Leeper.[^ref-18]
+Sierra's 1983 catalogue already listed "Learning with Fuzzywomp" among its coming new releases.[^ref-27] In January 1984 *Computer Entertainer* reported that Sierra was planning four new home education programs, including "FUZZYWOMP, four games in one for the Apple."[^ref-24] The game follows the format of Learning with Leeper (1983), which also offered four games chosen by steering a character around a menu screen. MobyGames calls Leeper "Similar to Learning with FuzzyWOMP", and Wikipedia calls the two similar.[^ref-12][^ref-23][^ref-1] *Softalk* called Fuzzywomp "a follow-up" to Leeper.[^ref-18]
 
 ### Production
 
 *Creative Computing* reported that Sierra On-Line "added three programs to their line of educational software with Wizard of Id's Touch Type, Story Maker, and Learning with Fuzzywomp" at CES in early 1984.[^ref-16] The *Creative Computing Software Buyers Guide 1984* described it as "A collection of four educational games developed for prereaders" in which "The Fuzzywomp character acts as tutor, guiding children through the selection menu."[^ref-21]
 
 **Development Credits (Apple II):**[^ref-25]
-- **Program:** Michael Mckee, Martin Shen
-- **Graphics:** Michael Mckee, Martin Shen
+- **Program:** Michael McKee, Martin Shen
+- **Graphics:** Michael McKee, Martin Shen
 
 ### Technical Specifications
 
@@ -193,5 +195,8 @@ No hint books or strategy guides are known.
 [^ref-22]: [ERIC ED299022 – 1988 Survey of Early Childhood Software](https://archive.org/details/ERIC_ED299022) – ages 3–6, counting/matching/numerical order, joystick required, no reading required, final rating 73
 [^ref-23]: [Wikipedia – Learning with Leeper](https://en.wikipedia.org/wiki/Learning_with_Leeper) – 1983 Sierra title "Similar to Learning with FuzzyWOMP (1984)", four-choice menu
 [^ref-24]: [Computer Entertainer issue 2-10 (January 1984)](https://archive.org/details/computer-entertainer-2-10) – Sierra's planned education line: "FUZZYWOMP, four games in one for the Apple"
-[^ref-25]: [MobyGames – Learning with FuzzyWOMP credits (Apple II)](https://www.mobygames.com/game/9294/learning-with-fuzzywomp/credits/apple2/) – Program and Graphics: Michael Mckee, Martin Shen
+[^ref-25]: [MobyGames – Learning with FuzzyWOMP credits (Apple II)](https://www.mobygames.com/game/9294/learning-with-fuzzywomp/credits/apple2/) – Program and Graphics: Michael McKee, Martin Shen
 [^ref-26]: [The Sierra Chest – Learning with Fuzzywomp](https://sierrachest.com/index.php?a=games&id=361&fld=general) ([archived copy](http://web.archive.org/web/20250505031021/https://www.sierrachest.com/index.php?a=games&id=361&title=learning-with-fuzzywomp&fld=general)) – engine "Machine Language", similar to Learning With Leeper, detailed descriptions of the four games
+[^ref-27]: [Sierra On-Line catalogue, 1983 (Internet Archive)](https://archive.org/details/sierra-online-catalog-1983) – "new releases": Gelfling Adventure, Learning with Fuzzywomp
+[^ref-28]: [Family Computing #13, September 1984 (Internet Archive)](https://archive.org/details/family-computing-13) – software guide review: Apple II, 48K, $29.95
+[^ref-29]: [Family Computing #25, September 1985, p. 38 (Internet Archive)](https://archive.org/details/family-computing-25) – "Best of the Best" preschool programs: Apple II, 48K, $29
