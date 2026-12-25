@@ -201,7 +201,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1981** — [[1981 - Frogger|Frogger]] — Last Updated: 2026-12-08
 - **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-15
 - **1981** — [[1981 - Pegasus II|Pegasus II]] — Last Updated: 2026-12-22
-- **1981** — [[1981 - Sabotage|Sabotage]] — Last Updated: 2026-11-12
+- **1981** — [[1981 - Sabotage|Sabotage]] — Last Updated: 2026-12-25
 - **1981** — [[1981 - Threshold|Threshold]] — Last Updated: 2026-12-04
 - **1982** — [[1982 - Cannonball Blitz|Cannonball Blitz]] — Last Updated: 2026-12-03
 - **1982** — [[1982 - Creepy Corridors|Creepy Corridors]] — Last Updated: 2026-11-12

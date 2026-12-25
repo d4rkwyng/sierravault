@@ -48,7 +48,7 @@ The insect theme was a twist on the Space Invaders formula. Retro365 notes that 
 
 ### Interface and Controls
 
-Pest Patrol uses the classic fixed shooter control scheme: the player's can is restricted to horizontal movement at the bottom of the screen and fires upward at the insects.[^ref-3][^ref-21] Before play, the player chooses between keyboard, joystick, paddles or Atari joystick, and sets the speed to fast or slow.[^ref-21] Linzmayer did not recommend the keyboard, because "it is very difficult to come to a precise halt" and the keys cannot be redefined.[^ref-21] The can has an endless supply of insecticide and can fire rapid bursts. Continuous shooting drastically cuts its firepower, which recovers after a short pause.[^ref-21]
+Pest Patrol uses the classic fixed shooter control scheme: the player's can is restricted to horizontal movement at the bottom of the screen and fires upward at the insects.[^ref-21] Before play, the player chooses between keyboard, joystick, paddles or Atari joystick, and sets the speed to fast or slow.[^ref-21] Sierra's own catalogue chart lists only keyboard and paddles.[^ref-34] Linzmayer did not recommend the keyboard, because "it is very difficult to come to a precise halt" and the keys cannot be redefined.[^ref-21] The can has an endless supply of insecticide and can fire rapid bursts. Continuous shooting drastically cuts its firepower, which recovers after a short pause.[^ref-21]
 
 Linzmayer singled out "the excellent use of the hi-res graphics": "The squirming bugs are animated with detailed movements that give them a realistic, life-like appearance."[^ref-21]
 
@@ -58,7 +58,7 @@ Softalk's October 1982 review gives the level count: "The game has forty levels 
 
 **Level Structure:**
 - 40 levels, apparently numbered 0 to 39, per Softalk (October 1982), the 1983 review and Retro365 (MobyGames counts 39)[^ref-3][^ref-21][^ref-22][^ref-32]
-- The first twenty-nine levels are selectable with the plus key[^ref-3][^ref-22][^ref-32]
+- The first twenty-nine levels are selectable with the plus key[^ref-22][^ref-32]
 - Levels thirty to thirty-nine are reachable only through skilful play[^ref-3][^ref-22][^ref-32]
 
 A practice game gives the player 77 cans but cannot progress past level 29.[^ref-21][^ref-32] A normal game starts with four cans, and an extra can is awarded every 1,500 points.[^ref-21] Linzmayer noted that the practice mode at the slow setting suits less skilled players, while reaching "the attack waves that lay beyond level 30" is a real challenge.[^ref-21]
@@ -69,7 +69,7 @@ The insects follow "elaborate flight paths which are the same from game to game"
 
 The bugs drop four types of bomb:[^ref-21]
 - **Simple bombs:** thrown straight at the player and explode on impact with the ground
-- **Homing bombs:** move diagonally, following the player's can (Softalk's review says they "move horizontally"[^ref-32])
+- **Homing bombs:** move diagonally, following the player's can (Softalk's review says they "move horizontally toward the can"[^ref-32])
 - **Time bombs:** fall like simple bombs, then sit at the bottom of the screen for a few seconds before exploding harmlessly
 - **Homing time bombs:** combine both behaviours
 
@@ -109,7 +109,7 @@ Modern players can experience Pest Patrol through emulation. Because of the copy
 
 ### Origins
 
-Mark Allen met Richard Gleaves at UC San Diego, where the two developed the 6502 Pascal interpreter that became the basis of Apple Pascal.[^ref-22][^ref-25] Allen's first game, *Stellar Invaders*, was published by Apple in 1980. His second, *Sabotage*, was published by On-Line Systems in 1981.[^ref-22][^ref-26] Pest Patrol was his third and final game. After it, he stepped away from game development.[^ref-22]
+Mark Allen met Richard Gleaves at UC San Diego, where the two developed the 6502 Pascal interpreter that became the basis of Apple Pascal.[^ref-22][^ref-25] Allen's first published game, *Stellar Invaders*, was published by Apple in 1980. His second, *Sabotage*, was published by On-Line Systems in 1981.[^ref-22][^ref-26] Retro365 calls Pest Patrol his third and final game, and says he then stepped away from game development.[^ref-22]
 
 In 1982 On-Line Systems was renamed Sierra On-Line and moved to Oakhurst, California. The "Sierra" name came from the nearby Sierra Nevada mountain range.[^ref-27] Retro365 links the rebrand to venture investment and to the move "to the foothills of the Sierra Nevada Mountains".[^ref-22] The November 1982 Pest Patrol advertisement gave the company's mail-order address as "Sierra On-Line Inc., 36575 Mudge Ranch Rd. Coarsegold, CA 93614".[^ref-24]
 
@@ -172,7 +172,7 @@ Pest Patrol is part of Sierra On-Line's early-1980s attempt to win the action-ga
 
 ### Historical Significance
 
-Pest Patrol was Mark Allen's last game. His earlier *Sabotage* became an Apple II classic that spawned many clones.[^ref-22][^ref-25][^ref-26] In 1983 Linzmayer saw Pest Patrol's 40 waves and variety as what set it apart from similar shoot-'em-ups.[^ref-21] Retro365 argues that by late 1982 the home computer market was beginning to demand deeper games, and that Pest Patrol's simplicity "highlighted the changing expectations of players and the inherent limits of the SierraVision experiment".[^ref-22]
+Retro365 describes Pest Patrol as Mark Allen's final game. His earlier *Sabotage* became an Apple II classic that spawned many clones.[^ref-22][^ref-25][^ref-26] In 1983 Linzmayer saw Pest Patrol's 40 waves and variety as what set it apart from similar shoot-'em-ups.[^ref-21] Retro365 argues that by late 1982 the home computer market was beginning to demand deeper games, and that Pest Patrol's simplicity "highlighted the changing expectations of players and the inherent limits of the SierraVision experiment".[^ref-22]
 
 The game also shows the challenges of software preservation: its copy protection stops it running on later Apple II models.[^ref-9]
 
@@ -202,7 +202,7 @@ Sierra produced numerous action games for the Apple II during the early 1980s. P
 - **Sabotage** (1981): Mark Allen's earlier fixed shooter[^ref-26]
 - **Crossfire**: critters attack "from four directions on a grid laid out like city blocks"[^ref-11]
 - **Threshold**: arcade game by Schwader & Williams[^ref-11]
-- **Frogger** (1982): Sierra's "official" version of the arcade game[^ref-11]
+- **Frogger** (1981): Sierra's "official" version of the arcade game[^ref-11]
 - **Lunar Leeper** (1982): horizontally scrolling shooter by Chuck Bueche, also a SierraVision title[^ref-30]
 - **Cannonball Blitz** (1982): a "Donkey Kong" clone by Lubeck[^ref-11]
 
@@ -276,4 +276,4 @@ Sierra produced numerous action games for the Apple II during the early 1980s. P
 [^ref-31]: [Eli's Software Encyclopedia - Category:1982 Sierra](https://elisoftware.org/wiki/Category:1982_Sierra) - 1982 Sierra releases including Creepy Corridors (VIC-20) and Pest Patrol
 [^ref-32]: [Softalk, October 1982 (Internet Archive)](https://archive.org/details/softalkv3n02oct1982) - Pest Patrol software review, pp. 149-150, and new-products listing: forty levels, first twenty-nine selectable with the plus key, seventy-seven practice cans, six pest types, $34.95
 [^ref-33]: [Softalk, November 1982 (Internet Archive)](https://archive.org/details/softalkv3n03nov1982) - new-products listing: "Pest Patrol. Allen." Sierra On-Line, $34.95, 10/82
-[^ref-34]: [Sierra On-Line software catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) - SierraVision section: Pest Patrol blurb, "the 40 levels"
+[^ref-34]: [Sierra On-Line software catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) - SierraVision section: Pest Patrol blurb, "the 40 levels"; system requirements chart, p. 10

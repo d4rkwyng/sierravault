@@ -10,7 +10,7 @@ series: Standalone
 engine: Machine Language
 protagonist: Anti-aircraft gunner
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-25'
 description: Sabotage is a fixed shooter arcade game developed by Mark Allen and published
   by On-Line Systems in 1981 for the Apple II computer, an original design whose turret-versus-paratroopers
   concept was widely cloned.
@@ -18,7 +18,7 @@ tags: [1980s, shooter, sierra, standalone]
 ---
 # Sabotage
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -160,7 +160,7 @@ MobyGames reviewer Katakis criticised the placement of the score counter inside 
 - The game was an original concept at a time when most action games were arcade clones, which made it unusual for the era.[^ref-4][^ref-6]
 - Retro365 says Sabotage was "vastly pirated and became one of the most-played games on the Apple II in 1981"; no period source has been found for the piracy claim.[^ref-4]
 - *Softline*'s first issue (September 1981) listed Apple co-founder Steve Wozniak as the Sabotage high-score holder, with 13,678 points.[^ref-23] *Softalk*'s November 1981 subscription advertisement for *Softline* asked, "Can you top Woz's score in Sabotage?"[^ref-25] A year later *Softline* recalled readers' surprise at Wozniak being "the early record holder in Sabotage". The same article called the game "an adult favorite", one that busy adults played as a mantra-like way to switch off.[^ref-24]
-- The Sierra Chest says the game was not re-released as a SierraVision title.[^ref-6] Retro365 says it was later announced under the SierraVision label but isn't sure that release ever materialized.[^ref-4]
+- The Sierra Chest says the game was not re-released as a SierraVision title.[^ref-6] Retro365 says it was later announced under the SierraVision label but isn't sure that release ever materialized.[^ref-4] Sierra's own software catalogue does list Sabotage in its SierraVision section, on the same page as Pest Patrol.[^ref-28]
 - Each shell fired subtracts a point, a deliberate deterrent to "spray & pray" shooting.[^ref-1]
 
 ## Legacy
@@ -291,3 +291,4 @@ On the technical side, Andy McFadden's disassembly documents pixel-accurate coll
 [^ref-26]: [Softalk, August 1981 (Internet Archive)](https://archive.org/details/softalkv1n12aug1981) – Top Thirty (June sales) list includes "Sabotage, Mark Allen, On-Line Systems"; rank not confirmed from the page image
 
 [^ref-27]: [Softalk, December 1981 (Internet Archive)](https://archive.org/details/softalkv2n04dec1981) – On-Line Systems catalogue: "Sabotage... Paddle or keyboard controlled. Either DOS. $24.95."
+[^ref-28]: [Sierra On-Line software catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) – Table of contents: "SIERRAVISION ... Sabotage 8"; blurb on p. 8
