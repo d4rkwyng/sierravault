@@ -10,7 +10,7 @@ series: Krondor
 engine: True3D
 protagonist: Squire James
 sierra_lineage: Core Sierra
-last_updated: "2026-12-22"
+last_updated: '2026-12-25'
 composer: [Chuck Mitchell]
 description: Return to Krondor is a 1998 fantasy role-playing game by PyroTechnix and
   7th Level, published by Sierra Studios as the sequel to Betrayal at Krondor.
@@ -18,15 +18,15 @@ tags: [1990s, krondor, rpg, sierra]
 ---
 # Return to Krondor
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
-Return to Krondor is a fantasy role-playing game released in November 1998, serving as the direct sequel to Betrayal at Krondor (1993)[^ref-1]. Set in Raymond E. Feist's fictional world of Midkemia, the game follows Squire James—formerly known as Jimmy the Hand—as he leads a party of heroes on a quest to recover the Tear of the Gods, a sacred artifact of the Ishapian Church that has been lost to the depths of the Bitter Sea[^ref-2]. The game features pre-rendered backgrounds with changing camera angles, 3D character models, and a turn-based tactical combat system that critics praised as featuring "some of the juiciest turn-based battles ever to grace a role-playing game"[^ref-3].
+Return to Krondor is a fantasy role-playing game released in November 1998, serving as the direct sequel to Betrayal at Krondor (1993)[^ref-1]. Set in Raymond E. Feist's fictional world of Midkemia, the game follows Squire James—formerly known as Jimmy the Hand[^ref-11]—as he leads a party of heroes on a quest to recover the Tear of the Gods, a sacred artifact of the Ishapian Church that has been lost to the depths of the Bitter Sea[^ref-2]. The game features pre-rendered backgrounds with changing camera angles, 3D character models, and a turn-based tactical combat system that *Computer Games Strategy Plus* praised as featuring "some of the juiciest turn-based battles ever to grace a[n] role-playing game"[^ref-3].
 
 Developed by PyroTechnix using their proprietary True3D engine, Return to Krondor went through a troubled development history that saw the project pass between multiple companies before finally reaching completion[^ref-1]. The game also marked Sierra's return to the Krondor license: Dynamix, then a Sierra division, cancelled its planned sequel in 1994, 7th Level licensed the project in 1995, and Sierra regained it when it bought PyroTechnix, "and with PyroTechnix goes the rights to Return to Krondor"[^ref-1][^ref-34]. While the game was designed to be "Book 1: Harbinger of Shadows"—the first in a planned series—Sierra ultimately discontinued the franchise, leaving the storyline uncontinued in game form[^ref-5].
 
-Return to Krondor received above-average reviews according to GameRankings (72%), though critics faulted its short length and linear structure compared to its predecessor[^ref-1]. It earned nominations for multiple awards including Academy of Interactive Arts & Sciences PC Role Playing Game of the Year and Computer Gaming World Best RPG[^ref-1]. Its promotional copy, reproduced on ModDB, highlights an "Excellent story set in Raymond E. Feist's world of Midkemia with surprising plot twists" and a "Great, atmosphere-building soundtrack"[^ref-6].
+Return to Krondor received above-average reviews according to GameRankings (72%), though critics faulted its short length and linear structure[^ref-1][^ref-23]. It earned nominations for multiple awards including Academy of Interactive Arts & Sciences PC Role Playing Game of the Year and Computer Gaming World Best RPG[^ref-1]. Its promotional copy, reproduced on ModDB, highlights an "Excellent story set in Raymond E. Feist's world of Midkemia with surprising plot twists" and a "Great, atmosphere-building soundtrack"[^ref-6].
 
 > [!info]- Game Info
 > **Developer:** PyroTechnix, 7th Level[^ref-1]
@@ -46,7 +46,7 @@ The story revolves around the disappearance of the Ishapian Church's most sacred
 
 Squire James of Krondor, a reformed thief[^ref-8] who has risen to become one of Prince Arutha's most trusted servants[^ref-29], is tasked with investigating the disappearance. He is joined by Jazhara, a Keshian mage[^ref-22] making her first appearance in the Krondor universe[^ref-10]; William ConDoin, a warrior in the city guard; Brother Solon, a priest of the Ishapian order; and Kendaric, a mage of the Wrecker's Guild[^ref-22][^ref-9]. Together, this unlikely band must track down Bear, a madman seeking the relic for his own sinister purposes, while contending with the machinations of the necromancer Sidi who serves a mysterious "Dark One"[^ref-10].
 
-The quest takes the party from the streets and sewers of Krondor through various dangerous locations as they work to raise the sunken ship and retrieve the Tear before it falls into the wrong hands[^ref-11]. The narrative unfolds across eleven chapters[^ref-17]. Enemies include Izmali assassins, zombies, ghouls, vampires, goblins, and demons[^ref-10]. Feist was credited as one of the game's design and story consultants, while [[Neal Hallford]] is credited with the original story concept and Joshua Culp and William Maxwell as writers[^ref-51]; Feist later adapted the story into the novel "Krondor: Tear of the Gods"[^ref-1].
+The quest takes the party from the streets and sewers of Krondor through various dangerous locations as they work to raise the sunken ship and retrieve the Tear before it falls into the wrong hands[^ref-11][^ref-19]. The narrative unfolds across eleven chapters[^ref-17]. Enemies include Izmali assassins, zombies, ghouls, vampires, goblins, and demons[^ref-10]. Feist was credited as one of the game's design and story consultants, while [[Neal Hallford]] is credited with the original story concept and Joshua Culp and William Maxwell as writers[^ref-51]; Feist later adapted the story into the novel "Krondor: Tear of the Gods"[^ref-1].
 
 ## Gameplay
 
@@ -73,19 +73,19 @@ The game features several distinctive gameplay systems. Combat is turn-based and
 
 The alchemy system allows players to brew potions, though only mages can participate in this activity[^ref-15]. One walkthrough author noted that they "found alchemy a worthless skill to pursue"[^ref-19]. The lockpicking minigame is detailed, in which the player chooses among several tools and applies them to the lock[^ref-5].
 
-Character development uses a leveling system with manual skill point allocation[^ref-5]. Skills improve through use and direct point investment, and characters have specific skill development recommendations. The game features over 30 locks, traps, and puzzles to overcome[^ref-17].
+Character development uses a leveling system with manual skill point allocation[^ref-5]. Levelling up awards Advancement Points, which the player spends to raise skills[^ref-13]. The game features over 30 varieties of locks, traps and puzzles[^ref-17].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Return to Krondor received above-average reviews according to GameRankings (72%)[^ref-1], with critics generally praising its story and combat system while criticizing its short length and linear structure.
+Return to Krondor received above-average reviews according to GameRankings (72%)[^ref-1], with critics generally praising its story and combat system while criticizing its short length and linear structure[^ref-23].
 
-GameSpot awarded the game 7.9/10, with reviewer Desslock noting that "Return to Krondor may not be an epic sequel to Betrayal at Krondor, but its excellent graphics and immersive plot make it an enjoyable story-driven game"[^ref-21]. PC Gamer US gave it 80%, calling it "a fun, quick RPG with a good story"[^ref-1]. Computer Games Strategy Plus was highly enthusiastic, with John Altman calling it "very engaging" and concluding that it "is a stunning return to form for the Krondor series"; he also praised "some of the juiciest turn-based battles ever to grace a role-playing game"[^ref-3].
+GameSpot awarded the game 7.9/10, with reviewer Desslock noting that "Return to Krondor may not be an epic sequel to Betrayal at Krondor, but its excellent graphics and immersive plot make it an enjoyable story-driven game"[^ref-21]. PC Gamer US gave it 80%, calling it "a fun, quick RPG with a good story"[^ref-1]. Computer Games Strategy Plus was highly enthusiastic, with John Altman calling it "very engaging" and concluding that it "is a stunning return to form for the Krondor series"; the review also praised "some of the juiciest turn-based battles ever to grace a[n] role-playing game"[^ref-3].
 
 IGN scored the game 7.4/10, with Steve Butts stating that "Return to Krondor really delivers"[^ref-20]. Game Informer awarded 8.25/10[^ref-1]. CNET Gamecenter gave it 8/10, with Arinn Dembo describing it as "one of the most complex role-playing games of the year"[^ref-22]. GameRevolution (credited to "GR Staff", January 1, 1999) scored it 8, listing "Good Plot," "Terrific Graphics," "Excellent Sound," "Too Short" and "Just a Few Bugs," and concluding that "Slight bugs and lack of longevity aside, this is one of the most invigorating and addictive RPGs to come out since Diablo rocked the PC gaming world way back in 1996"[^ref-55].
 
-However, Computer Gaming World's Petra Schlunk was highly critical, writing that the game "is completely underdeveloped; too short; shamefully unfinished in terms of its story; and far too linear," though she conceded that "If all you want is a lightweight RPG for a long weekend, this game will serve you well"[^ref-23]. PC Accelerator gave only 5/10[^ref-1]. Next Generation scored it 3/5, noting "The game is well-made, and the plot will keep gamers on the edge of their seats. It's just too bad they won't stay there very long"[^ref-1].
+However, Computer Gaming World's Petra Schlunk was highly critical, writing that the game "is completely underdeveloped; too short; shamefully unfinished in terms of its story; and far too linear," though the review conceded that "If all you want is a lightweight RPG for a long weekend, this game will serve you well"[^ref-23]. PC Accelerator gave only 5/10[^ref-1]. Next Generation scored it 3/5, noting "The game is well-made, and the plot will keep gamers on the edge of their seats. It's just too bad they won't stay there very long"[^ref-1].
 
 AllGame's Joshua Roberts praised the visuals, stating "It's easily one of the most visually impressive computer RPGs I've ever seen," but criticized the voice acting: "You'll never find less inspired voice acting"[^ref-24].
 
@@ -106,7 +106,7 @@ Some retrospective voices are more enthusiastic. One MobyGames user declared tha
 
 ### Origins
 
-The development of Return to Krondor has its roots in the tremendous success of Betrayal at Krondor, released in 1993; one GameFAQs reviewer describes it as "widely considered one of the best PC RPGs ever made"[^ref-28]. The original development team at Dynamix, led by designers [[John Cutter]] and [[Neal Hallford]], had intended to create a sequel[^ref-29]. However, when Dynamix restructured and closed their role-playing department in 1994, the planned sequel—tentatively called "Thief of Dreams"—was cancelled[^ref-1][^ref-10]. Computer Gaming World reported in April 1994 that Dynamix had elected "to terminate both the project and the project's guiding force on the computer side, John Cutter"[^ref-53].
+The development of Return to Krondor has its roots in the tremendous success of Betrayal at Krondor, released in 1993; one GameFAQs reviewer describes it as "widely considered one of the best PC RPGs ever made"[^ref-28]. The original development team at Dynamix, led by designers [[John Cutter]] and [[Neal Hallford]], had intended to create a sequel[^ref-32]. However, when Dynamix restructured and closed their role-playing department in 1994, the planned sequel—tentatively called "Thief of Dreams"—was cancelled[^ref-1][^ref-10]. Computer Gaming World reported in April 1994 that Dynamix had elected "to terminate both the project and the project's guiding force on the computer side, John Cutter"[^ref-53].
 
 The rights to create Midkemia games had originally been secured through a licensing deal with Raymond E. Feist. Feist was protective of his intellectual property; when approached about contributing directly to game development, he stated that his time was money and noted flatly, "you couldn't afford me"[^ref-30]. By one account, it was "the most expensive literary license yet granted to a game developer"[^ref-30].
 
@@ -114,11 +114,13 @@ After Dynamix abandoned the sequel, 7th Level purchased the license in 1995[^ref
 
 ### Production
 
+An October 1998 *Computer Gaming World* feature reported that the game had more than 2,000 backgrounds covering over 200 locations, "180 real-time 3D characters, 25,000 frames of motion-capture, more than 100 inventory items, 30 cinematic scenes, and over 100 individually designed, turn-based combat scenes"[^ref-58].
+
 Development of Return to Krondor proved troubled and prolonged. 7th Level developed the game basics, produced screen backgrounds, and added character voices, but turned to their Cincinnati-based subsidiary PyroTechnix for the technical aspects[^ref-1]. PyroTechnix brought their True3D engine to the project, the same technology that Sony had licensed for EverQuest[^ref-33].
 
 In a 1998 interview with the Vault Network, PyroTechnix studio manager Sinjin Bain said the company had come to games through digital photo-retouching and multimedia technology that became "a large part of CorelDRAW! 5.0 and 6.0," then built True3D and licensed it to developers including Viacom New Media and Sony before being acquired by 7th Level[^ref-54]. He said 7th Level had "developed a great initial story with Ray [Feist], great graphics, sound, and other game assets" but, "due to internal problems they never quite got around to making the game," and that Dynamix "did not pick up the option for another title" after Betrayal at Krondor, so the rights reverted to Feist before 7th Level obtained them[^ref-54]. PyroTechnix, he said, had to "re-texture all the characters, all 150 of them"; he also named Mark Skelton, the lead 7th Level artist on the cinematics, who had since joined Blizzard, and Jeff Mills, the lead technical art director responsible for many of the pre-rendered backgrounds, who had joined PyroTechnix[^ref-54].
 
-As 7th Level faced financial difficulties and worked to exit the game publishing business, they agreed on December 8, 1997, to sell PyroTechnix to Sierra On-Line for $1.2 million[^ref-34][^ref-36]. The deal brought Return to Krondor back to Sierra—the original publishers of Betrayal at Krondor. Scott Lynch, Senior Vice President of Sierra, stated: "PyroTechnix is an innovative and talented team that complements Sierra's roster of industry-leading game developers and 'Return to Krondor' will be a key product in our 1998 line-up"[^ref-36]. He added, "As the original developers of 'Betrayal at Krondor' we're thrilled to welcome Raymond Feist and the 'Krondor' series back to the Sierra family"[^ref-36].
+As 7th Level faced financial difficulties and worked to exit the game publishing business, they agreed on December 8, 1997, to sell PyroTechnix to Sierra On-Line for $1.2 million[^ref-34][^ref-36]. The deal brought Return to Krondor back to Sierra—the original publishers of Betrayal at Krondor. Scott Lynch, Senior Vice President of Sierra, stated: "PyroTechnix is an innovative and talented team that complements Sierra's roster of industry-leading game developers and 'Return to Krondor' will be a key product in our 1998 line-up"[^ref-36]. Lynch added, "As the original developers of 'Betrayal at Krondor' we're thrilled to welcome Raymond Feist and the 'Krondor' series back to the Sierra family"[^ref-36].
 
 The game was completed by PyroTechnix under Sierra's direction and released in November 1998[^ref-1]. GamePro's review opened by recalling that Betrayal at Krondor had been a hit five years earlier, and that "its announced successor, Return to Krondor, took a long detour"[^ref-35].
 
@@ -195,7 +197,7 @@ The game has experienced various technical issues, particularly on modern system
 - Game crashes when conversation starts if install path contains a full stop[^ref-16]
 - Compatibility challenges with Windows 10/11[^ref-40]
 
-Players troubleshooting the game on Windows 11 have tried Direct3D wrappers such as dgVoodoo or WineD3D (one player found the game would not launch without one) and Data Execution Prevention adjustments, though that player reported the DEP change did not fix his access-violation crash[^ref-40]. One forum user noted: "It's a 1998 game which can use a DX5 implementation, but for this particular program software rendering works best"[^ref-37].
+Players troubleshooting the game on Windows 11 have tried Direct3D wrappers such as dgVoodoo or WineD3D (one player found the game would not launch without one) and Data Execution Prevention adjustments, though that player reported the DEP change did not fix the access-violation crash[^ref-40]. One forum user noted: "It's a 1998 game which can use a DX5 implementation, but for this particular program software rendering works best"[^ref-37].
 
 ### Easter Eggs and Trivia
 
@@ -338,3 +340,4 @@ No download is listed: the game is sold on GOG.com and Steam.
 [^ref-55]: [GameRevolution – "Stop that Bad Man…Kill him! Kill him dead!" Review (GR Staff, January 1, 1999)](https://www.gamerevolution.com/review/33070-return-to-krondor-review) – score 8, pros/cons list, closing verdict
 [^ref-56]: [VGMdb – The Original Soundtrack from Return To Krondor](https://vgmdb.net/album/2263) – composer Chuck Mitchell, 14 tracks, 34:45, Voice Of The Arts
 [^ref-57]: [MobyGames – Return to Krondor releases](https://www.mobygames.com/game/458/return-to-krondor/releases/) – "Dec 16, 2016 Release"; published by Activision Publishing, Inc.; distributed by Valve Corporation
+[^ref-58]: [Computer Gaming World #171, October 1998 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_171) – Jayne Hitchcock, Return to Krondor feature

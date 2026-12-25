@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Vault Navigation
 
@@ -542,7 +542,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1993** — [[1993 - Betrayal at Krondor|Betrayal at Krondor]] — Last Updated: 2026-12-09
 - **1997** — [[1997 - Betrayal in Antara|Betrayal in Antara]] — Last Updated: 2026-12-24
-- **1998** — [[1998 - Return to Krondor|Return to Krondor]] — Last Updated: 2026-12-22
+- **1998** — [[1998 - Return to Krondor|Return to Krondor]] — Last Updated: 2026-12-25
 
 ## Laura Bow
 
