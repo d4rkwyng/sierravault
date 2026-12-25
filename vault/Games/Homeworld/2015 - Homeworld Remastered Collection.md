@@ -10,14 +10,14 @@ series: Homeworld
 engine: Homeworld 2 Engine
 protagonist: Karan S'jet / Fleet Command
 sierra_lineage: Sierra Published
-last_updated: "2026-12-22"
+last_updated: '2026-12-25'
 composer: [Paul Ruskay]
 description: "Homeworld Remastered Collection is Gearbox Software's 2015 restoration of Relic Entertainment's space real-time strategy games Homeworld and Homeworld 2, released on February 25, 2015 alongside the original Classic versions."
 tags: [2010s, homeworld, sierra, strategy]
 ---
 # Homeworld Remastered Collection
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -30,7 +30,8 @@ Gearbox Software acquired the Homeworld intellectual property for $1.35 million 
 > [!info]- Game Info
 > **Developer:** [[Gearbox Software]], Aspyr (Mac)[^ref-1]
 > **Original Developer:** [[Relic Entertainment]][^ref-10]
-> **Original Designers (1999):** Alex Garden, Erin Daly[^ref-10]
+> **Original Director (1999):** Alex Garden[^ref-75]
+> **Original Lead Designer (1999):** Erin Daly[^ref-75]
 > **Publisher:** Gearbox Software (2015)[^ref-25][^ref-21]; now listed under Gearbox Publishing and 2K[^ref-68]
 > **Engine:** Homeworld 2 Engine[^ref-11]
 > **Platforms:** Windows, macOS[^ref-1]
@@ -49,7 +50,7 @@ The survivors journey across the galaxy with their Mothership, facing pirates, m
 
 The narrative draws heavily from science fiction influences, with Alex Garden describing his vision as "a 3D game that looked like you were watching Star Wars but had a storyline like Battlestar Galactica"[^ref-10].
 
-Writer David J. Williams is credited with the original story concept[^ref-10]. Garden entrusted the in-game script and manual to games journalist Martin Cirulis and the world-building to Arinn Dembo, an anthropologist and archaeologist[^ref-17]. In Dembo's own account, Cirulis "scripted the game's story campaign, including all dialogue and speech events," while she "helped to develop the basic social structure and cultural institutions of the Kushan"; the two are credited jointly under the pseudonym "Marcus Skyler"[^ref-72].
+Writer David J. Williams is credited with the original story concept[^ref-10]. Garden entrusted the in-game script and manual to games journalist Martin Cirulis and the world-building to Arinn Dembo, an anthropologist and archaeologist[^ref-17]. In Dembo's own account, Cirulis "scripted the game's story campaign, including all dialogue and speech events," while Dembo "helped to develop the basic social structure and cultural institutions of the Kushan"; the two are credited jointly under the pseudonym "Marcus Skyler"[^ref-72].
 
 This emotional journey through 16 missions became one of gaming's most celebrated narratives, with IGN noting that "Homeworld tells a fantastic, emotional story – something very few real-time strategy games have done"[^ref-2].
 
@@ -134,7 +135,7 @@ Garden secured Sierra On-Line's publishing agreement based on "two whiteboard pr
 
 ### Production
 
-Development of the original Homeworld took over two years, approximately 28 months in total[^ref-17]. Garden gathered a team of "twenty or so" around him[^ref-17], working to create the first fully 3D real-time strategy game[^ref-17]. Garden's management philosophy was pragmatic: "Figure out what you're good at, assume you're lousy at everything else, hire people to do all the things you're lousy at, and get out of their way"[^ref-17].
+Development of the original Homeworld took over two years, approximately 28 months in total[^ref-17]. Garden gathered a team of "twenty or so" around him[^ref-17], working on what The Digital Antiquarian calls "the canonical first 3D RTS"[^ref-17]. Garden's management philosophy was pragmatic: "Figure out what you're good at, assume you're lousy at everything else, hire people to do all the things you're lousy at, and get out of their way"[^ref-17].
 
 The game was originally planned to feature non-linear campaign progression with star system navigation, but this was changed to a fixed ladder of scenarios during development[^ref-17]. Other cut features included ship customization, convoy routes, and different unit types between the Kushan and Taiidan fleets[^ref-10]. Garden told GameSpot France that Sierra did not pressure the team during the extended development, instead telling them "Prenez le temps nécessaire. Vous y êtes presque, ça serait dommage de tout abandonner si près du but" (Take the time you need. You're almost there, it would be a shame to give up so close to the goal)[^ref-40].
 
@@ -159,7 +160,7 @@ The remastering process by Gearbox took approximately two years[^ref-7], beginni
 
 ### Technical Achievements
 
-Homeworld represented a quantum leap in RTS technology. It was the first major fully 3D RTS game, requiring revolutionary innovations in camera control, pathfinding, and user interface design[^ref-17]. The game originally shipped on a single CD with a footprint of around 650 MB[^ref-7]; the Remastered Collection expanded to close to 20GB[^ref-7], reflecting the massive increase in texture resolution and audio quality.
+Homeworld represented a quantum leap in RTS technology. Its full 3D space called for new approaches to camera control and user interface design[^ref-17]. The game originally shipped on a single CD with a footprint of around 650 MB[^ref-7]; the Remastered Collection expanded to close to 20GB[^ref-7], reflecting the massive increase in texture resolution and audio quality.
 
 The original game provided a Direct3D wrapper alongside its OpenGL renderer and appears to have been compiled with Microsoft Visual Studio 97, according to a Gearbox programmer's review of the source; the Homeworld 2 source, by contrast, used straight OpenGL with DirectSound audio[^ref-41]. The remaster added support for HD, UHD, and 4K resolutions[^ref-3][^ref-31], with the engine rebuilt to use OpenGL 3.3[^ref-25].
 
@@ -253,7 +254,7 @@ The Remastered Collection notably excluded **Homeworld: Cataclysm** (2000), deve
 
 - **Blade Runner Reference:** Autosave names reference Blade Runner's "Tenhauser Gate"[^ref-13]
 - **"Adagio for Strings":** The famous music in Mission 3: Return to Kharak is Samuel Barber's "Adagio for Strings," available in both string and choral versions[^ref-22]
-- **Yes Connection:** Rock band Yes created the song "Homeworld / The Ladder" specifically for the game[^ref-13]
+- **Yes Connection:** Rock band Yes created the song "Homeworld (The Ladder)" specifically for the game[^ref-13]
 - **Credits:** MobyGames lists 172 credited people for the original game[^ref-13]
 - **Company Name Origin:** Relic Entertainment's name was chosen because "it was easy to pronounce"[^ref-39]
 - **DOK Badge:** Added in updates as a reference to Homeworld: Deserts of Kharak[^ref-26]
@@ -266,7 +267,7 @@ The Remastered Collection notably excluded **Homeworld: Cataclysm** (2000), deve
 
 | Character | Voice Actor |
 |-----------|-------------|
-| Karan S'jet / Fleet Command | Heidi Ernest[^ref-16] |
+| Karan S'jet / Fleet Command | Heidi Eaves[^ref-75] (named as Heidi Ernest by composer Paul Ruskay[^ref-48]) |
 | Fleet Intelligence | Michael Sunczyk[^ref-16] |
 | Bentusi Traders | Campbell Lane[^ref-16] |
 | Pilot #1 | David Sobolov[^ref-16] |
@@ -279,7 +280,7 @@ The original voice cast was involved in the Remastered Collection[^ref-12], whic
 
 ### Sales and Commercial Impact
 
-The original Homeworld sold over 500,000 copies in its first six months, and debuted in third place on Germany's computer game sales rankings for October 1999[^ref-10]. The game became one of Sierra's flagship titles, listed among the company's popular software alongside King's Quest, Grand Prix Legends, and NASCAR Racing[^ref-49].
+The original Homeworld sold over 500,000 copies in its first six months, and debuted in third place on Germany's computer game sales rankings for October 1999[^ref-10]. The game became one of Sierra's popular titles, listed among the company's popular software alongside King's Quest, Grand Prix Legends, and NASCAR Racing[^ref-49].
 
 After THQ's bankruptcy, Gearbox acquired the Homeworld IP at auction in April 2013 for $1.35 million[^ref-11][^ref-8]. A fan group had attempted to raise funds via IndieGogo to acquire the franchise but only collected $13,000[^ref-9].
 
@@ -324,7 +325,7 @@ In September 2003, Relic publicly released the original Homeworld source code, e
 
 Homeworld's place in gaming history is secure as the progenitor of true 3D real-time strategy. PC Gamer's Fraser Brown reflected: "A fully 3D RTS set in space that looked that good didn't seem believable—surely it would end up being all eye candy and nothing else. But no, it was the real deal. From its hypnotic cosmic battles to its stirring orchestral score, it was, and still is, exceptional"[^ref-59]. The game proved that narrative could be central to the RTS experience, not merely decorative.
 
-The franchise's influence extends beyond gaming into other media, and an IMDb user review suggesting the original Homeworld "appears to have influenced" the reimagined Battlestar Galactica television series[^ref-16]. Maurice Pogue of Geeks Under Grace declared "[Homeworld] is the GOAT RTS franchise because it is the only RTS that has ever been able to execute true 3D z-axis movement with mastery"[^ref-60]. Screen Rant noted it "helped to shape the future of the RTS genre" and was the "highest-rated game of 1999 on the review site"[^ref-34].
+Maurice Pogue of Geeks Under Grace declared "[Homeworld] is the GOAT RTS franchise because it is the only RTS that has ever been able to execute true 3D z-axis movement with mastery"[^ref-60]. Screen Rant noted it "helped to shape the future of the RTS genre" and was the "highest-rated game of 1999 on the review site"[^ref-34].
 
 The Remastered Collection demonstrated how to properly preserve gaming history. Engadget's review concluded: "Homeworld and Homeworld 2 are a pair of beautiful, clever, groundbreaking games that deserve to be played"[^ref-61]. Rob Cunningham, CEO of Blackbird Interactive and original Homeworld art director, reflected: "When we first created the original Homeworld, I never imagined that it would resonate so deeply with so many people"[^ref-33].
 
@@ -412,6 +413,7 @@ The Remastered Collection demonstrated how to properly preserve gaming history. 
 [^ref-69]: [GameSpy – Developer Origins: Relic (Wayback, June 2007)](https://web.archive.org/web/20070609133126/http://www.gamespy.com/articles/697/697083p6.html) – Alex Garden: "Relic was founded in May of 1997 by Alex Garden, Luke Moloney, Erin Daly, Aaron Kambeitz, Rob Cunningham, Gary Shaw, and Shane Alfreds"
 [^ref-70]: [MobyGames – Relic Entertainment Inc (Wayback, April 2023)](https://web.archive.org/web/20230424154622/https://www.mobygames.com/company/278/relic-entertainment-inc/) – company 278: "founded in May of 1997" with all seven founders named
 [^ref-71]: [Wikipedia – Homeworld 2](https://en.wikipedia.org/wiki/Homeworld_2) – Vaygr and Makaan story premise, Vaygr/Hiigaran ship differences, September 16, 2003 North American release
-[^ref-72]: [Arinn Dembo – Early Games (Wayback, December 2016)](https://web.archive.org/web/20161207052509/http://arinndembo.com/early-games/) – Dembo on her and Martin Cirulis's roles; joint "Marcus Skyler" credit
+[^ref-72]: [Arinn Dembo – Early Games (Wayback, December 2016)](https://web.archive.org/web/20161207052509/http://arinndembo.com/early-games/) – first-person account of the Dembo and Martin Cirulis writing roles; joint "Marcus Skyler" credit
 [^ref-73]: [Game Critics Awards – 1998 Winners](http://www.gamecriticsawards.com/1998winners.html) – Homeworld won Most Promising New Game and Best Real-Time Strategy Game
 [^ref-74]: [GamesIndustry.biz – Embracer's Gearbox acquisition appears to have blocked Homeworld 3's Fig investment scheme](https://www.gamesindustry.biz/articles/2021-06-08-embracers-gearbox-acquisition-appears-to-have-blocked-homeworld-3s-fig-investment-scheme) – June 8, 2021; "It raised over $1.5 million from more than 8,400 backers."
+[^ref-75]: [MobyGames – Homeworld Remastered Collection credits (Windows)](https://www.mobygames.com/game/72831/homeworld-remastered-collection/credits/windows/) – remaster team; original Relic team with director and lead designer; voice credits
