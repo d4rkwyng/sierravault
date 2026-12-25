@@ -797,7 +797,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## SWAT
 
 - **1995** — [[1995 - Police Quest - SWAT|Police Quest: SWAT]] — Last Updated: 2026-12-11
-- **1998** — [[1998 - Police Quest - SWAT 2|Police Quest: SWAT 2]] — Last Updated: 2026-12-12
+- **1998** — [[1998 - Police Quest - SWAT 2|Police Quest: SWAT 2]] — Last Updated: 2026-12-25
 - **1999** — [[1999 - SWAT 3 - Close Quarters Battle|SWAT 3: Close Quarters Battle]] — Last Updated: 2026-12-11
 - **2003** — [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]] — Last Updated: 2026-12-08
 - **2005** — [[2005 - SWAT 4|SWAT 4]] — Last Updated: 2026-12-10

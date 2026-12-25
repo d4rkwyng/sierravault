@@ -10,7 +10,7 @@ series: Police Quest / SWAT
 engine: null
 protagonist: SWAT Commander / Dante (Terrorist Campaign)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-25'
 description: 'Police Quest: SWAT 2 is a real-time tactics game from 1998, developed
   by Yosemite Entertainment and published by Sierra FX. Where its predecessor was
   an interactive movie, it puts players in command of an LAPD SWAT team or a domestic
@@ -19,7 +19,7 @@ tags: [1990s, police-quest-swat, sierra]
 ---
 # Police Quest: SWAT 2
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ Police Quest: SWAT 2 is a real-time tactics game developed by Yosemite Entertain
 
 The game distinguished itself by offering dual campaigns—players could take command of an LAPD SWAT team or, unusually for the genre, lead a left-wing domestic terrorist organization called Five Eyes.[^ref-1] Sierra's own 1996 preview billed this as a "major first," letting players "delve deep into the criminal mind,"[^ref-30] and one GOG.com user review later called SWAT 2 "the only game I'm aware of with a full terrorist campaign."[^ref-4] The title blended strategic planning with real-time action, letting players build teams from a pool of 100 SWAT officers or 100 terrorists.[^ref-5]
 
-Created with the assistance of former Los Angeles Police Chief [[Daryl Gates|Daryl F. Gates]]—billed by Sierra's InterAction magazine as "the creator of the original SWAT team in the 1960's"—the game emphasized authentic police procedures and realistic tactical situations.[^ref-6][^ref-30] Many missions were based on actual LAPD cases, including scenarios inspired by the North Hollywood shootout of February 1997 and events paralleling the 1992 Los Angeles riots.[^ref-1] The game shipped with a 206-page manual containing an extensive database on SWAT tactics and procedures.[^ref-3]
+Created with the assistance of former Los Angeles Police Chief [[Daryl Gates|Daryl F. Gates]]—billed by Sierra's InterAction magazine as "the creator of the original SWAT team in the 1960's"—the game emphasized authentic police procedures and realistic tactical situations.[^ref-6][^ref-30] Many missions were based on actual LAPD cases, including scenarios inspired by the North Hollywood shootout of February 1997 and events paralleling the 1992 Los Angeles riots.[^ref-1] Computer Gaming World also named the 1974 shoot-out with the Symbionese Liberation Army as a basis for missions.[^ref-32] The game shipped with a 206-page manual containing an extensive database on SWAT tactics and procedures.[^ref-3]
 
 > [!info]- Game Info
 > **Developer:** [[Yosemite Entertainment]][^ref-1]
@@ -79,19 +79,19 @@ The SWAT campaign provides access to different equipment than the terrorist camp
 
 Police Quest: SWAT 2 received mixed reviews upon release, with critics praising its unique premise while criticizing interface and AI issues. The game earned a GameRankings aggregate score of 70%; Wikipedia describes the reviews as "average" and "much more positive than the previous two games."[^ref-1]
 
-GameSpot awarded the game 5.7/10, with reviewer Scott Krol stating that "SWAT 2 could have been filled with nail-biting intensity and adrenaline-pumping action; instead, it's composed of a frustrating command system and messy gameplay."[^ref-11] He concluded that "the designers of SWAT 2 really missed the boat by choosing to use real time. As a turn-based game it could have been a winner."[^ref-11]
+GameSpot awarded the game 5.7/10, with reviewer Scott Krol stating that "SWAT 2 could have been filled with nail-biting intensity and adrenaline-pumping action; instead, it's composed of a frustrating command system and messy gameplay."[^ref-11] Krol concluded that "the designers of SWAT 2 really missed the boat by choosing to use real time. As a turn-based game it could have been a winner."[^ref-11]
 
 IGN's Jason Bates gave the game 7/10[^ref-1], offering a more balanced assessment: "At first glance, SWAT 2 looks like a pretty bad game. The graphics are dated, the characters on screen are miniscule and indistinct, and the control is clunky and poorly explained. [...] But if you take the time to learn the interface, look past the dated graphics and get into the design of the game itself, you'll be pleasantly surprised by what you find. SWAT 2 is a good little strategy game."[^ref-10]
 
-Computer Gaming World's Dennis McCauley gave it 3.5 out of 5 stars in the November 1998 issue under the headline "Despite Flaws, SWAT 2 Is the Best Police Game in Years." He praised its "authentic police tactical flavor" but criticized veteran officers who "act like raw recruits," concluding: "Although its flaws are significant, SWAT 2 is the best law-enforcement sim yet."[^ref-32]
+Computer Gaming World's Dennis McCauley gave it 3.5 out of 5 stars in the November 1998 issue under the headline "Despite Flaws, SWAT 2 Is the Best Police Game in Years." McCauley praised its "authentic police tactical flavor" but criticized veteran officers who "act like raw recruits," concluding: "Although its flaws are significant, SWAT 2 is the best law-enforcement sim yet."[^ref-32]
 
-PC Gamer US was notably harsh, with Stephen Poole scoring the game at 52% in the November 1998 issue. He wrote that "SWAT 2's real-life setting and emphasis on saving lives is undeniably a breath of fresh air" but that "numerous flaws ultimately keep it from being the compelling experience gamers were hoping for."[^ref-12] He concluded: "With the excellent Rainbow Six now available, though, SWAT 2 is relegated to a second-place finish -- and not even a close one at that."[^ref-12]
+PC Gamer US was notably harsh, with Stephen Poole scoring the game at 52% in the November 1998 issue. Poole wrote that "SWAT 2's real-life setting and emphasis on saving lives is undeniably a breath of fresh air" but that "numerous flaws ultimately keep it from being the compelling experience gamers were hoping for."[^ref-12] Poole concluded: "With the excellent Rainbow Six now available, though, SWAT 2 is relegated to a second-place finish -- and not even a close one at that."[^ref-12]
 
 Computer Games Strategy Plus's Ryan Brush (September 4, 1998) rated it 2.5 stars[^ref-1], writing that "SWAT 2 has some nifty features but they are offset by an ill-fitting real-time implementation."[^ref-33]
 
 GameRevolution provided one of the most positive reviews, with Nebojsa Radakovic praising the atmosphere: "Yosemite Entertainment did a great job creating the proper feel and atmosphere for this game... I cannot rave about this game enough!"[^ref-15] The publication awarded an A- grade.[^ref-1]
 
-Game Informer scored the game 6/10 in July 1998.[^ref-1] PC Gamer UK gave 68% in 1999.[^ref-1] Germany's PC Joker reviewed it in its 8/98 issue at 79%.[^ref-34] AllGame's Peter Suciu praised the realism, claiming "it is so realistic that the game may be used as part of future SWAT training!"[^ref-6]
+Game Informer scored the game 6/10 in July 1998.[^ref-1] PC Gamer UK gave 68% in 1999.[^ref-1] Germany's PC Joker reviewed it in its 8/98 issue at 79%.[^ref-34] AllGame's Peter Suciu gave it 4.5 out of 5[^ref-1] and praised the realism, claiming "it is so realistic that the game may be used as part of future SWAT training!"[^ref-6]
 
 ### Modern Assessment
 
@@ -159,6 +159,7 @@ The development team was substantial, with MobyGames crediting 545 people (510 p
 | Chadwick | David Scully |
 | Tammany | John Patrick Lowrie |
 | Various Officers | Chuck McQuary, Eric Mills, Robert Nadir, Chris Wicklund, Bob Wright, Rob Granlund |
+| Additional Voices | Anne Christianson, Elizabeth Dixon, Krisha Fairchild, Xuan-Ha Hoang, Tracey Leigh, Lori Lynner, Kari McGee, Laurel Anne White, Kate Wisniewsky |
 | Child Hostage | Billy O'Sullivan |
 | Terrorist | Arnie Stenseth |
 
@@ -191,7 +192,7 @@ The isometric engine portrays urban, suburban and rural terrain, with settings i
 - **OS:** Windows XP / Vista
 - **CPU:** 1.0 GHz
 - **RAM:** 256 MB
-- **Graphics:** DirectX 7 compatible
+- **Graphics:** DirectX 7 compatible AMD or NVIDIA card; integrated video not supported[^ref-24]
 - **Storage:** 700 MB
 
 **Multiplayer:**[^ref-12]
@@ -210,10 +211,11 @@ TV Tropes notes that some unused voice lines of the chief giving a debriefing co
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | July 11, 1998 (scheduled) | Windows | Initial North American release[^ref-1][^ref-19] |
-| PAL | 1998 | Windows | European release[^ref-1] |
+| 1.0 | July 11, 1998 (scheduled) | Windows | Initial North American release[^ref-1][^ref-19]; MobyGames dates it July 25, 1998[^ref-40] |
+| PAL | 1998 | Windows | European release[^ref-1]; MobyGames lists the Netherlands and France[^ref-40] |
 | Japan | March 26, 1999 | Windows | CyberFront release[^ref-17] |
-| XP Compatible | 2004 | Windows | Updated for Windows XP[^ref-23] |
+| Budget re-releases | 2001-2002 | Windows | Polish magazine covermount (April 2001); UK Sold Out Software (2002)[^ref-40] |
+| XP edition | 2004 | Windows | Amazon lists a "(XP)" edition, first available there on February 19, 2004[^ref-23] |
 | Steam | April 18, 2017 | Windows | Digital re-release; SteamDB lists the Steam release as April 18, 2017[^ref-38]; the store page shows June 30, 1998[^ref-24] |
 | GOG | By February 2011 | Windows | Digital re-release bundled with SWAT 1[^ref-4] |
 
@@ -242,7 +244,7 @@ Compatibility issues on modern systems:[^ref-22]
 - Stability issues with high resolutions
 - LAN play uses deprecated serial modem connections only
 
-Individual Amazon customer reviews also report no sound under Windows 7 and cut-scene videos that show only a colored box (with working audio) under Windows Vista.[^ref-29]
+Individual Amazon customer reviews also report no sound under Windows 7 and cut-scene videos that show only a colored box (with working audio) under Windows Vista.[^ref-29] One GOG user reported running the game on Vista by disabling User Account Control, and curing videos that did not play properly by installing the IV50 codec.[^ref-4]
 
 ### Easter Eggs and Trivia
 
@@ -260,7 +262,7 @@ Individual Amazon customer reviews also report no sound under Windows 7 and cut-
 
 Police Quest: SWAT 2 was a commercial success.[^ref-1] During its debut week of July 12-18, 1998, Sierra reported that the game "shot pass [sic] titles such as GT Interactive's Unreal and Blizzard's Diablo to debut in the number 4 slot" on the Top PC Games Sales list, earning "the honor of highest-ranking newcomer" (PC Data figures).[^ref-19]
 
-By late 1999, the game had surpassed 400,000 copies sold.[^ref-1][^ref-13] In a November 1999 interview, SWAT 3 producer Rod Fung cited that figure alongside the first game's close to one million units, saying the series "has been really good to Sierra in general" and that there were "huge expectations" for SWAT 3.[^ref-13] The franchise continued with SWAT 3: Close Quarters Battle (1999) and SWAT 4 (2005).
+By late 1999, the game had surpassed 400,000 copies sold.[^ref-1][^ref-13] In a November 1999 interview, SWAT 3 producer Rod Fung cited that figure alongside the first game's close to one million units, saying the series "has been really good to Sierra in general" and that there were "huge expectations" for SWAT 3.[^ref-13] SWAT 3 developer Jim Napier wrote in 2000 that "while SWAT and SWAT2 received only marginal reviews, they sold like crazy."[^ref-39] The franchise continued with SWAT 3: Close Quarters Battle (1999).[^ref-1]
 
 ### Collections
 
@@ -351,9 +353,11 @@ The game's transition from the Police Quest adventure format to real-time tactic
 [^ref-30]: [InterAction Magazine, Fall 1996 – "Daryl F. Gates: Police Quest SWAT 2" by John Sauer, pp. 96–97 (Internet Archive scan)](https://archive.org/details/InterAction_Magazine_Fall_1996_1996_Sierra_On-Line_US/page/n97/mode/2up) – Gates "creator of the original SWAT team," co-designer Susan Frischer, 30 missions, on-line hints from Gates
 [^ref-31]: [InterAction Magazine, Summer 1998 – "SWAT 2: Making the World a Safer Place—Again" by William R. Trotter, pp. 26–29 (Internet Archive scan)](https://archive.org/details/inter-action-issue-35-summer-1998/page/n29/mode/2up) – mission diary, AI caption, Fresno/LA SWAT officers' comments (p. 29)
 [^ref-32]: [Computer Gaming World #172, November 1998 – "Is Your Number Still 911?" by Dennis McCauley, pp. 314, 320 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_172/page/n317/mode/2up) – 3.5/5 stars, scoring system, containment flaws, replay value, terrain editor
-[^ref-33]: [Internet Archive – Computer Games Strategy Plus Review (September 4, 1998)](https://web.archive.org/web/20030518210729/http://www.cdmag.com/articles/014/033/swat2_review.html) – Ryan Brush review, 2.5 rating, one-floor limit, vanishing criminals, invincible escape vehicles
+[^ref-33]: [Internet Archive – Computer Games Strategy Plus Review (September 4, 1998)](https://web.archive.org/web/20030518210729/http://www.cdmag.com/articles/014/033/swat2_review.html) – Ryan Brush review, one-floor limit, vanishing criminals, invincible escape vehicles
 [^ref-34]: [PC Joker 9/98 – "Der Joker Index," p. 128 (Internet Archive scan)](https://archive.org/details/PCJoker199809/page/n123/mode/2up) – index of past reviews listing Police Quest: SWAT 2, issue 8/98, Strategie, 79%
 [^ref-35]: [MobyGames – Police Quest: SWAT 2 Trivia](https://www.mobygames.com/game/153/police-quest-swat-2/trivia/) – Gates in-game hints, Sonny Bonds cameo, Mayor Preston/Tom Bradley speculation
 [^ref-36]: [MobyGames – Police Quest: SWAT 2 Reviews](https://www.mobygames.com/game/153/police-quest-swat-2/reviews/) – player reviews on door handling, officers under fire, missions ending before evidence collection
 [^ref-37]: [TV Tropes – Police Quest SWAT 2 (YMMV)](https://tvtropes.org/pmwiki/pmwiki.php/YMMV/PoliceQuestSWAT2) – college-classroom recruiting mission, invisible exit in final SWAT mission
 [^ref-38]: [SteamDB – Police Quest: SWAT 2 (App 607120)](https://steamdb.info/app/607120/info/) – Steam release date (April 18, 2017) and store-listed original release date (June 30, 1998)
+[^ref-39]: [Gamasutra – Postmortem: Sierra's SWAT3 Close Quarters Battle, Jim Napier, March 6, 2000 (Wayback)](https://web.archive.org/web/20121110234059/http://www.gamasutra.com/view/feature/3436/postmortem_sierras_swat3_close_.php) – SWAT and SWAT 2 "sold like crazy"
+[^ref-40]: [MobyGames – Police Quest: SWAT 2 releases](https://www.mobygames.com/game/153/police-quest-swat-2/releases/) – Netherlands and France 1998, US and Canada July 25, 1998, Poland April 2001, UK 2002
