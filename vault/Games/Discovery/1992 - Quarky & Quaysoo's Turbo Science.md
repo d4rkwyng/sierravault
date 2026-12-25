@@ -10,7 +10,7 @@ series: Sierra Discovery Series
 engine: Dynamix Game Development System (DGDS)
 protagonist: Quarky O'Ghandi / Quaysoo O'Ghandi
 sierra_lineage: Sierra Label (Discovery)
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 description: Quarky & Quaysoo's Turbo Science is an educational science quiz-race game
   developed by Jeff Tunnell Productions and published by Sierra On-Line for DOS in 1992
   as part of the Sierra Discovery Series.
@@ -19,7 +19,7 @@ tags: [1990s, dgds, educational, sierra, sierra-discovery-series]
 ---
 # Quarky & Quaysoo's Turbo Science
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ Quarky & Quaysoo's Turbo Science is an educational puzzle game developed by [[Je
 
 The game features two space "elfs" named Quarky (green) and Quaysoo (yellow) O'Ghandi (Wikipedia spells it O'Gandi), who, according to *Compute!*, "hail from New Delhi, India."[^ref-2][^ref-24] As members of the team Los Turbos, players compete against rival teams in a science race run against the clock: the opponents keep moving while the player researches and answers questions.[^ref-7][^ref-24] The objective is to win a series of races and climb the ranks, progressing from "Squid" to "Turbo Science Champ" by correctly answering science questions to earn money and advance through checkpoints.[^ref-6]
 
-A capsule review on Old-Games.com's page, printed after the site's main review, calls it "a pleasant surprise by master puzzler Jeff Tunnell" and "'edutainment' at its best."[^ref-7] The game included over 2,300 questions and experiments, along with a printed Research Guide that the box describes as a 150-page reference book.[^ref-3] *Compute!* called it "a delightful game in Sierra On-Line's Discovery series."[^ref-24]
+A Home of the Underdogs review, reprinted on MyAbandonware and Old-Games.com, calls it "a pleasant surprise by master puzzler Jeff Tunnell" and "'edutainment' at its best."[^ref-7][^ref-13] The game included over 2,300 questions and experiments, along with a printed Research Guide that the box describes as a 150-page reference book.[^ref-3] *Compute!* called it "a delightful game in Sierra On-Line's Discovery series."[^ref-24]
 
 > [!info]- Game Info
 > **Developer:** [[Jeff Tunnell Productions]][^ref-1]
@@ -84,13 +84,13 @@ The game's approach combines several educational strategies:
 
 ### Contemporary Reviews
 
-Upon release, Quarky & Quaysoo's Turbo Science was reviewed positively in the computer press. David Sears reviewed it for *Compute!* in October 1993 and called it "a delightful game in Sierra On-Line's Discovery series." He wrote that it "manages to integrate scientific investigations, spirited competition, and some hilarious cartoon humor," and that "the research guide stands up fine on its own."[^ref-24]
+Upon release, Quarky & Quaysoo's Turbo Science was reviewed positively in the computer press. David Sears reviewed it for *Compute!* in October 1993 and called it "a delightful game in Sierra On-Line's Discovery series." Sears wrote that it "manages to integrate scientific investigations, spirited competition, and some hilarious cartoon humor," and that "the research guide stands up fine on its own."[^ref-24]
 
-In *PC Magazine*'s June 15, 1993 roundup of science software, Peter Scisco described a "frenetic, science-based race game for kids 9 to 14 years old." He praised the Research Guide as "straightforward, accurate, and amazingly thorough" and added that "this guide should be a textbook."[^ref-25] He also had reservations. Conservative parents might dislike the game's "frantic pace, blaring rock track, and slang-heavy text." The guide's section on famous scientists "lists no women," and the game lacks a two-player mode.[^ref-25]
+In *PC Magazine*'s June 15, 1993 roundup of science software, Peter Scisco described a "frenetic, science-based race game for kids 9 to 14 years old." Scisco praised the Research Guide as "straightforward, accurate, and amazingly thorough" and added that "this guide should be a textbook."[^ref-25] The review also raised reservations. Conservative parents might dislike the game's "frantic pace, blaring rock track, and slang-heavy text." The guide's section on famous scientists "lists no women," and the game lacks a two-player mode.[^ref-25]
 
 The Oppenheim Toy Portfolio Guide Book, by Joanne and Stephanie Oppenheim (1993), described the game as a set of "fun science problems" focused on energy, chemistry, magnetism, and air and water pressure, and judged it best suited to children aged 9 and older.[^ref-2]
 
-A capsule review on Old-Games.com's page called it "a pleasant surprise by master puzzler Jeff Tunnell" and "'edutainment' at its best."[^ref-7] The site's main review, which gave the game 4/5, noted that "Quarky & Quaysoo's Turbo Science has a really funny setting and story which make up for the rather dry questioning style."[^ref-7]
+The Home of the Underdogs review called it "one of the strongest educational titles ever released" and gave it "Two thumbs up!"[^ref-13] Old-Games.com's own review, which rated the game a 4, noted that "Quarky & Quaysoo's Turbo Science has a really funny setting and story which make up for the rather dry questioning style."[^ref-7]
 
 *Computer Gaming World* covered the game twice. Its December 1992 holiday software guide listed it under Dynamix at $49.95 and described it as played "in an arena that looks vaguely reminiscent of the junkyard in the old Bill Cosby / Fat Albert cartoon show," "a race against opposing science teams and toward scientific knowledge," with "enough clever cartoon graphics and impressively animated discoveries to keep most any budding Einstein enthralled."[^ref-29] The March 1993 issue repeated the junkyard comparison and said children are introduced to "the properties of matter in different states, the behavior of light, basic mechanics, nuclear energy, and so on, in a hip language that kids supposedly, like, speak, ya know?"[^ref-30]
 
@@ -106,7 +106,7 @@ Modern retrospectives are generally positive. The Collection Chamber called the 
 - **Abandonware DOS:** 4.00/5.00 (11 votes)[^ref-1]
 - **MobyGames:** 76% critics average (2 ratings: Génération 4 77%, ASM 75%)[^ref-6]
 - **MyAbandonware:** 5/5 (16 votes)[^ref-13]
-- **Old-Games.com:** 4/5[^ref-7]
+- **Old-Games.com:** 4 (reviewer's rating; no scale stated)[^ref-7]
 - **GamePressure User Rating:** 5.5/10[^ref-8]
 
 The game has 264 votes on GOG.com's wishlist from users requesting its release on the platform.[^ref-15]
@@ -127,7 +127,11 @@ The game was developed using the Dynamix Game Development System (DGDS).[^ref-11
 - **Director / Designer:** Jeffrey Tunnell
 - **Assistant Director / Writer:** Ken Embery
 - **Senior Software Engineer:** Richard Rayl
+- **Programming / Assistant Designer:** Chris Cole
 - **Art Director:** Brian Hahn
+- **Characters & Backgrounds:** Shawn Bird
+- **Artists:** Travis Clark, Becki Parker, Richard Tunnell, Matt Uhre
+- **Writers:** Marilyn Husser, Michael Waite, Jeff Defty, Julie Salmon
 - **Music:** Christopher Stevens, Timothy Steven Clarke, Ken Rogers, Robert Caracol
 - **Educational Consultants (manual):** Sam Miller (PhD), Richard C. Adams, Marilyn Husser
 
@@ -150,12 +154,12 @@ With more than 2,300 questions, Old-Games.com noted, the game "can go on for hou
 MobyGames and PCGamingWiki both list an Intel i386 as the minimum CPU and 640 KB of RAM.[^ref-6][^ref-11] GamePressure lists a 286 instead.[^ref-8]
 
 **File Sizes:**
-- Internet Archive version: 12.7 MB[^ref-5]
+- Internet Archive version: 7.0 MB (zip file)[^ref-5]
 - MyAbandonware version: 3 MB[^ref-13]
 - Old-Games.com versions: 3.33 MB / 4.51 MB[^ref-7]
 - Collection Chamber version: 59.3 MB (install size: 92.2 MB)[^ref-3]
 
-For modern emulation, the Speedrun.com guide recommends running DOSBox at 10,000 cycles. Lower settings add load times, and at higher speeds the mouse stops working.[^ref-12]
+For modern emulation, the Speedrun.com guide recommends running DOSBox at 10,000 cycles. Lower settings add load times, and at higher speeds the mouse stops working.[^ref-12] The ScummVM wiki lists the game as not supported.[^ref-34]
 
 ### Version History
 
@@ -165,7 +169,7 @@ For modern emulation, the Speedrun.com guide recommends running DOSBox at 10,000
 | — | 1993 | DOS | Sierra Discovery Series release[^ref-27] |
 | — | 1993 | DOS | Value Priced Merchandise release, distributed by Slash Corporation[^ref-27] |
 
-Most sources give 1992 as the release year[^ref-1], and Wikipedia specifies early 1992[^ref-2]. The Sierra Fandom wiki lists 1993.[^ref-16]
+Most sources give 1992 as the release year.[^ref-1] The Sierra Chest dates the first release to November 19, 1992,[^ref-32] while Wikipedia says early 1992;[^ref-2] Sierra's own Summer 1992 *InterAction* still previewed the game as upcoming.[^ref-31] The Sierra Fandom wiki lists 1993.[^ref-16]
 
 ### Easter Eggs and Trivia
 
@@ -175,6 +179,7 @@ The game features several notable design choices and quirky elements:
 - **Team Names:** The rival teams are Das Liquidators, Cool City Maulers, and Valiant Cubed.[^ref-12]
 - **Character Selection:** Players can choose to race as either Quarky or Quaysoo.[^ref-12]
 - **Educational Characters:** The Research Guide's Sheik Oil Slick teaches energy-related concepts.[^ref-2]
+- **Cameos:** The Sierra Chest records Johnny Castaway "living the good life with Mary Mermaid" at the Ghost Ship Despicable checkpoint, and a blimp at Mt. Baldy advertising *Turbo Earth Science*, which was never released, and *Turbo Math*. It also spots Quarky in [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] and [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]].[^ref-33]
 - **Post-Race Interviews:** Paco de Suave, a TV newscaster, interviews the winners or losers after each race.[^ref-10][^ref-24]
 
 ## Legacy
@@ -206,9 +211,9 @@ Speedrun.com tracks the game and hosts a beginner's guide with route and strateg
 
 Quarky & Quaysoo's Turbo Science dates from the early 1990s, when Sierra was publishing a whole line of educational software. It combines quiz-based learning with a racing framework and comic characters, the "edutainment" idea of making learning feel like play.[^ref-7][^ref-17]
 
-The capsule review on Old-Games.com's page said it "shows off Jeff's versatility as an astute game designer."[^ref-7] Tunnell remains best known for The Incredible Machine series.[^ref-8][^ref-16]
+The Home of the Underdogs review said it "shows off Jeff's versatility as an astute game designer."[^ref-13] Tunnell remains best known for The Incredible Machine series.[^ref-8][^ref-16]
 
-Period reviewers praised the game and especially its Research Guide.[^ref-24][^ref-25] *PC Magazine* did criticise the guide's all-male list of famous scientists, along with the game's frantic pace.[^ref-25] The game is still hosted on abandonware sites and has a speedrunning community.[^ref-1][^ref-12]
+Period reviewers praised the game and especially its Research Guide.[^ref-24][^ref-25] *PC Magazine* did criticise the guide's all-male list of famous scientists, along with the game's frantic pace.[^ref-25] The game is still hosted on abandonware sites and has a Speedrun.com leaderboard.[^ref-1][^ref-12]
 
 ## Downloads
 
@@ -258,3 +263,6 @@ Period reviewers praised the game and especially its Research Guide.[^ref-24][^r
 [^ref-29]: [Computer Gaming World #101, December 1992, holiday software guide, "Turbo Science" capsule](https://archive.org/details/Computer_Gaming_World_Issue_101) – capsule listing (Dynamix, IBM, $49.95), ages 9 to 14
 [^ref-30]: [Computer Gaming World #104, March 1993, "Quarky and Quaysoo's Turbo Science" capsule under Dynamix, Eugene, OR](https://archive.org/details/Computer_Gaming_World_Issue_104) – capsule; topics covered, ages 9 to 14, $49.95
 [^ref-31]: [InterAction, Vol. V No. 2, Summer 1992, Jeff Tunnell Productions profile](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) – pre-release preview; first JTP offering, 20+ locations, 120-page resource comic book, Tunnell quotes
+[^ref-32]: [The Sierra Chest – Turbo Science](https://sierrachest.com/index.php?a=games&id=383&title=turbo-science&fld=general) – first release 1992-11-19, developer, publisher, engine
+[^ref-33]: [The Sierra Chest – Turbo Science Easter eggs](https://sierrachest.com/index.php?a=games&id=383&title=turbo-science&fld=eggs) – Johnny Castaway and blimp cameos; Quarky in the Toons games
+[^ref-34]: [ScummVM Wiki – Quarky & Quaysoo's Turbo Science](https://wiki.scummvm.org/index.php/Quarky_%26_Quaysoo%27s_Turbo_Science) – support status
