@@ -103,7 +103,7 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 
 **Major releases:**
 - [[2008 - Lost Cities|Lost Cities]] (XBLA / Sierra Online)[^ref-100]
-- [[2006 - Gin Rummy|Gin Rummy]] (XBLA / Sierra Online; released September 3, 2008)[^ref-101]
+- [[2008 - Gin Rummy|Gin Rummy]] (XBLA / Sierra Online; released September 3, 2008)[^ref-101]
 - [[2008 - Red Baron Arcade|Red Baron Arcade]] (Stainless Games / Sierra; Windows and PlayStation 3)[^ref-102]
 - [[2008 - Ace of Aces|Ace of Aces]] (browser game by Mad Otter Games, designed by Dynamix co-founder Damon Slye; published by InstantAction)[^ref-103][^ref-123]
 

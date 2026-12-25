@@ -10,14 +10,14 @@ series: "Standalone"
 engine: null
 protagonist: null
 sierra_lineage: Sierra Published
-last_updated: '2026-12-20'
+last_updated: '2026-12-25'
 description: "Lost Cities is a 2008 Xbox Live Arcade adaptation of Reiner Knizia's card game, developed by Sierra Online Shanghai and published by Sierra Online. It was removed from the service in early 2009."
 tags: [2000s, card-game, xbla, sierra-online]
 ---
 
 # Lost Cities
 
-<small style="color: gray">Last updated: December 20, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -156,9 +156,9 @@ When Lost Cities was announced in March 2008, Shacknews called it the latest add
 **Related Sierra XBLA releases**
 
 - [[2007 - Carcassonne|Carcassonne]]: board game adaptation, Sierra Online Seattle
-- [[2006 - Gin Rummy|Gin Rummy]]: card game adaptation for XBLA
+- [[2008 - Gin Rummy|Gin Rummy]]: card game adaptation for XBLA
 
-**Previous / Next in the vault's XBLA folder:** *[[2007 - Carcassonne|← Carcassonne (June 2007)]]* | *[[2006 - Gin Rummy|Gin Rummy (September 2008) →]]*
+**Previous / Next in the vault's XBLA folder:** *[[2007 - Carcassonne|← Carcassonne (June 2007)]]* | *[[2008 - Gin Rummy|Gin Rummy (September 2008) →]]*
 
 ## References
 

@@ -505,7 +505,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 
 ### 2008
 - [[2008 - Ace of Aces|Ace of Aces]] — Developer: Mad Otter Games, Type: Flight Simulation
-- [[2006 - Gin Rummy|Gin Rummy]] — Developer: Sierra Online Shanghai, Type: Card Game[^ref-34]
+- [[2008 - Gin Rummy|Gin Rummy]] — Developer: Sierra Online Shanghai, Type: Card Game[^ref-34]
 - [[2008 - Lost Cities|Lost Cities]] — Developer: Sierra Online Shanghai, Type: Card Game[^ref-33]
 - **[[2008 - Quest for Glory II VGA Remake|Quest for Glory II VGA Remake]]** *(Fan)* — Series: Quest for Glory, Type: Adventure/RPG
 - [[2008 - Red Baron Arcade|Red Baron Arcade]] — Series: Red Baron, Type: Arcade Flight Combat Simulator

@@ -142,15 +142,15 @@ The game was added to Xbox One backward compatibility in 2016.[^ref-31] As of De
 
 ## See Also
 
-Carcassonne (June 2007) came before the two other Sierra Online Xbox Live Arcade releases covered in the vault, [[2008 - Lost Cities|Lost Cities (XBLA, April 2008)]] and [[2006 - Gin Rummy|Gin Rummy (XBLA, September 2008)]]. Sierra Online's XBLA output also included titles not covered here, such as Assault Heroes.[^ref-26][^ref-25]
+Carcassonne (June 2007) came before the two other Sierra Online Xbox Live Arcade releases covered in the vault, [[2008 - Lost Cities|Lost Cities (XBLA, April 2008)]] and [[2008 - Gin Rummy|Gin Rummy (XBLA, September 2008)]]. Sierra Online's XBLA output also included titles not covered here, such as Assault Heroes.[^ref-26][^ref-25]
 
 **Sierra XBLA releases in the vault**
 
 - [[2007 - Carcassonne]] — board game adaptation, Sierra Online Seattle (this page)
 - [[2008 - Lost Cities]] — Reiner Knizia card game adaptation
-- [[2006 - Gin Rummy]] — card game adaptation
+- [[2008 - Gin Rummy]] — card game adaptation
 
-**Previous / Next in the vault's XBLA folder:** *— first of the three in the vault —* | *[[2008 - Lost Cities|Lost Cities (April 2008) →]]* then *[[2006 - Gin Rummy|Gin Rummy (September 2008) →]]*
+**Previous / Next in the vault's XBLA folder:** *— first of the three in the vault —* | *[[2008 - Lost Cities|Lost Cities (April 2008) →]]* then *[[2008 - Gin Rummy|Gin Rummy (September 2008) →]]*
 
 ## References
 

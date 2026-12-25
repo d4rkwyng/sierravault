@@ -10,14 +10,15 @@ series: "Standalone"
 engine: "Unknown"
 protagonist: null
 sierra_lineage: Sierra Published
-last_updated: '2026-12-20'
+aliases: ["games/xbla/2006-gin-rummy"]
+last_updated: '2026-12-25'
 description: "Gin Rummy is a 2008 Xbox Live Arcade card game developed by Sierra Online Shanghai and published by Sierra Online, with six rule variants and four-player online matches."
 tags: [2000s, card-game, xbla, xbox-360, sierra-online]
 ---
 
 # Gin Rummy
 
-<small style="color: gray">Last updated: December 20, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -90,7 +91,7 @@ A paid Theme Deck add-on was released in 2008. VG-Reloaded reported that new dec
 ### Aggregate Scores
 
 - **Metacritic:** 63/100, "Mixed or Average", based on 10 critic reviews[^ref-9]
-- **MobyGames:** Critics score 63% (8 reviews), ranging from 72% (TeamXbox) to 43% (GamePro)[^ref-28]
+- **MobyGames:** Critics score 63% (8 reviews), ranging from 72% (TeamXbox) to 43% (GamePro)[^ref-28]. Metacritic instead records the GamePro review as 80[^ref-29]
 
 ## Development
 
@@ -161,7 +162,7 @@ Sierra Online published Gin Rummy during its Xbox Live Arcade run under Vivendi 
 
 - [[2007 - Carcassonne]] — board game adaptation (2007)
 - [[2008 - Lost Cities]] — Reiner Knizia card game adaptation (2008)
-- [[2006 - Gin Rummy|Gin Rummy (2008)]] — classic card game adaptation by Sierra Online Shanghai (this page)
+- [[2008 - Gin Rummy|Gin Rummy (2008)]] — classic card game adaptation by Sierra Online Shanghai (this page)
 
 **Previous / Next in Sierra's XBLA timeline:** *[[2008 - Lost Cities|← Lost Cities (2008)]]* | *— last of the three in the vault —*
 
@@ -189,3 +190,4 @@ Sierra Online published Gin Rummy during its Xbox Live Arcade run under Vivendi 
 [^ref-26]: [Xbox Live Arcade Review - 'Gin Rummy' - WorthPlaying](https://worthplaying.com/article/2008/10/3/reviews/55417-xbox-live-arcade-review-gin-rummy/) - October 3, 2008 review; source of the quote
 [^ref-27]: [Gin Rummy credits (Xbox 360) - MobyGames](https://www.mobygames.com/game/47669/gin-rummy/credits/xbox360/) - In-game credits: Sierra Online Shanghai Studio team, Sierra Online production, localization, music and sound
 [^ref-28]: [Gin Rummy reviews - MobyGames](https://www.mobygames.com/game/47669/gin-rummy/reviews/) - 63% critic average from 8 ratings; individual scores
+[^ref-29]: [Metacritic – Gin Rummy critic reviews](https://www.metacritic.com/game/gin-rummy-2008/critic-reviews/?platform=xbox-360) – GamePro 80, TeamXbox 72

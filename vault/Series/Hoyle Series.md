@@ -7,12 +7,12 @@ first_release: 1989
 last_release: 2016
 total_games: 50
 genre: "Card Games, Casino, Board Games, Puzzle"
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 ---
 
 # Hoyle Series
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -118,7 +118,7 @@ These Xbox Live Arcade card and board games were published by Sierra Online, not
 
 - **2007** — [[2007 - Carcassonne|Carcassonne]] — developed by Sierra Online Seattle, published by Vivendi Games[^ref-15]
 - **2008** — [[2008 - Lost Cities|Lost Cities]] — published by Sierra Online for Xbox Live Arcade on April 23, 2008[^ref-16]
-- **2008** — [[2006 - Gin Rummy|Gin Rummy]] — Sierra Online Shanghai
+- **2008** — [[2008 - Gin Rummy|Gin Rummy]] — Sierra Online Shanghai
 
 ## Legacy
 
