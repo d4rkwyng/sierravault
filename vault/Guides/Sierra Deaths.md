@@ -25,7 +25,7 @@ The Space Quest series perfected the art of the humorous death, with Roger Wilco
 **Notable Death Mechanics:**
 - [[1986 - Space Quest - The Sarien Encounter|Space Quest I]] established the series' identity with sardonic humor where "at least if you do something wrong, it tends to garner a chuckle"[^ref-6]
 - [[1987 - Space Quest II - Vohaul's Revenge|Space Quest II]] featured memorable deaths including being squished into a pancake by a floor waxer and causing a methane explosion by lighting a lighter in the bathroom[^ref-28]. One generic message was cut before release: "Thank you for playing Space Quest. Too bad you've failed miserably and doomed all your people to a horrible death."[^ref-27]
-- [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]] was ranked **#2** on Computer Gaming World's 1996 list "The Best Ways To Die in A PC Game": "After your death, you see your various body parts moving down a conveyor belt to be sold at the local butcher shop."[^ref-7]
+- [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]] was ranked **#2** on Computer Gaming World's 1996 list "The 15 Best Ways To Die In Computer Gaming": "After your death, you see your various body parts moving down a conveyor belt to be sold at the local butcher shop."[^ref-7]
 - [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I VGA]] has a death scene where the Two Guys from Andromeda pop up and "announce an instant replay of one of Roger's particularly stupid moments"[^ref-6]
 - [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV]] included a death that parodies the "This is your brain on drugs" PSA when Roger visits the surface of Ortega[^ref-8]
 - [[1993 - Space Quest V - The Next Mutation|Space Quest V]] featured a hidden "death message viewer" accessible via an invisible button below "Space" on the death screen title bar—a feature of version 0.028, reputed to crash the game often[^ref-9]
@@ -86,7 +86,7 @@ The Laura Bow mysteries featured death from both sides—investigating murders w
 - [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest: In Pursuit of the Death Angel]] set procedure against the series' comic deaths: Wikipedia calls it the most realistic of Sierra's late-1980s games, and failing to follow proper procedure can get Sonny killed. If he does not store his sidearm in a gun locker while processing a suspect at the jail, the suspect steals it and shoots him, ending the game[^ref-51]
 
 **Gabriel Knight:**
-- [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] was listed as **#7** on Computer Gaming World's "The Best Ways To Die in A PC Game" for the scene where a zombie rips out the player's heart[^ref-7]
+- [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] was listed as **#7** on Computer Gaming World's "The 15 Best Ways To Die In Computer Gaming" for the scene where a zombie rips out the player's heart[^ref-7]
 
 ## The Narrator's Role
 
@@ -99,9 +99,9 @@ According to an InterAction magazine article, his part took more than three week
 **Bill Ratner (King's Quest VI):**
 Provided the narration for King's Quest VI.[^ref-48]
 
-## Computer Gaming World's "The Best Ways To Die in A PC Game" (1996)
+## Computer Gaming World's "The 15 Best Ways To Die In Computer Gaming" (1996)
 
-In November 1996, Computer Gaming World published a 15-entry list of the best ways to die in a PC game.[^ref-7] Sierra placed three games on the list:
+In November 1996, Computer Gaming World published its list as part of a fifteenth-anniversary special.[^ref-7] Sierra placed three games on the list:
 
 | Rank | Game | Death Description |
 |------|------|-------------------|
@@ -128,7 +128,7 @@ As [[Al Lowe]] told GameCenter in March 1999, after cleaning out his Sierra offi
 [^ref-1]: [Virtual Broomcloset – Two Guys from Andromeda Interview](https://wiw.org/~jess/2guysint.html) – Scott Murphy: "What if this guy was just your average Joe"
 [^ref-5]: [Guys from Andromeda – Space Quest IV](http://guysfromandromeda.com/space-quest-iv-roger-wilco-time-rippers/) – Gary Owens biography: 30,000+ voice jobs, Roger Ramjet, Space Ghost
 [^ref-6]: [Hardcore Gaming 101 – Space Quest](https://web.archive.org/web/20260702000638/https://www.hardcoregaming101.net/space-quest-i/) – Analysis of humorous death design philosophy
-[^ref-7]: [Computer Gaming World – November 1996 (Issue 148)](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The Best Ways To Die in A PC Game" (p. 107: SQ3 #2, Gabriel Knight #7, Mission Force: Cyberstorm #12) and "The Funniest Games Of All Time" (p. 113: SQ4 #1)
+[^ref-7]: [Computer Gaming World – November 1996 (Issue 148)](https://archive.org/details/Computer_Gaming_World_Issue_148) – "The 15 Best Ways To Die In Computer Gaming" (p. 107: SQ3 #2, Gabriel Knight #7, Mission Force: Cyberstorm #12) and "The Funniest Games Of All Time" (p. 113: SQ4 #1)
 [^ref-8]: [SpaceQuest.net – SQ4 Spoofs and References](https://spacequest.net/sq4/spoofref/) – Ortega death scene parodies "This is your brain on drugs" PSA
 [^ref-9]: [SpaceQuest.net – SQ5 Cheats & Debug](https://spacequest.net/sq5/cheatdebug/) – Hidden death message viewer in version 0.028, reputed to crash often
 [^ref-10]: [SpaceQuest.net – SQ5 Spoofs and References](https://spacequest.net/sq5/spoofref/) – Goliath elevator-shaft death message refers to Mixed Up Mother Goose
