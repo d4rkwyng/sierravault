@@ -11,7 +11,7 @@ series: Standalone
 engine: null
 protagonist: Captain of UNS Calypso
 sierra_lineage: Sierra Published
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 description: Alien Legacy is a 1994 science fiction real-time strategy game for DOS, developed
   by Ybarra Productions under producer Joe Ybarra and published by Sierra On-Line, in which the
   captain of the seedship UNS Calypso colonizes the Beta Caeli system.
@@ -19,7 +19,7 @@ tags: [1990s, sierra, standalone, strategy]
 ---
 # Alien Legacy
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -73,7 +73,7 @@ Time-limited objectives create urgency throughout the game. For example, at the 
 
 ### Puzzles and Mechanics
 
-Colony construction is limited to 16 buildings per site, requiring careful planning of each settlement's purpose[^ref-1]. Two main resources drive the economy: ore and energy[^ref-1]. Colonies require a steady supply of people, materials, and robots to function effectively[^ref-1]. Players can build space stations in orbit around various worlds to support their colonization efforts[^ref-7][^ref-21].
+Colony construction is limited to 16 buildings per site, requiring careful planning of each settlement's purpose[^ref-1]. The manual describes three consumable resources: ore, energy and life support[^ref-10]. Colonies require a steady supply of people, materials, and robots to function effectively[^ref-1]. Players can build space stations in orbit around various worlds to support their colonization efforts[^ref-7][^ref-21].
 
 Research plays a central role, powered by research points distributed across categories including biology and mathematics[^ref-1]. Some research paths are deliberately misleading—a Reddit retrospective recalls red herrings like a method to convert shiitake mushrooms into "fungal fake-beef" that is prohibitively expensive[^ref-14]. The same retrospective recalls the Grand Unified Theory result as "a brave little theory, and actually quite coherent for a system of five or seven dimensions -- if only we lived in one"[^ref-14].
 
@@ -85,9 +85,9 @@ According to a VOGONS forum thread, the Biota attack—a major plot event—is t
 
 ### Contemporary Reviews
 
-Alien Legacy received generally positive reviews upon release, though critics noted significant issues. **Computer Game Review** (October 1994) ran three reviews. Ted wrote: "If you got suckered into buying Outpost, you're probably very wary of buying another space colonization game from Sierra. Put your fears aside. Alien Legacy plays well, and keeps you interested and intrigued"[^ref-32]. Tasos called it possibly "one of the best" of the recent space colonization games, while Kevin felt that "with extended play, however, the paradigm begins to break down"[^ref-32].
+Alien Legacy received generally positive reviews upon release, though critics noted significant issues. **Computer Game Review** (October 1994) ran three reviews. Ted wrote: "If you got suckered into buying Outpost, you're probably very wary of buying another space colonization game from Sierra. Put your fears aside. Alien Legacy plays well, and keeps you interested and intrigued"[^ref-32]. Tasos called it possibly "one of the best" of the recent space colonization games, while Kevin felt that "with extended play, however, the paradigm begins to break down" and that "the management scheme needs an overhaul before AL becomes truly playable"[^ref-32].
 
-**Computer Gaming World** (#123, October 1994) ran Martin E. Cirulis's review, "Sierra's ALIEN LEGACY Quests For A Place To Hang Humanity's Hat", rating the game three and a half stars. Cirulis wrote that "Alien Legacy is a solid game that reflects the adventure and danger of trying to colonize an alien star system" and concluded: "This is a space game that delivers almost all of what it promises." He judged it a better product than "the far more technically advanced Outpost"[^ref-37].
+**Computer Gaming World** (#123, October 1994) ran Martin E. Cirulis's review, "Sierra's ALIEN LEGACY Quests For A Place To Hang Humanity's Hat", rating the game three and a half stars. Cirulis wrote that "Alien Legacy is a solid game that reflects the adventure and danger of trying to colonize an alien star system...give or take a little" and concluded: "This is a space game that delivers almost all of what it promises." The review judged it "a superior product to the far more technically advanced Outpost", but found that "sometimes the simplicity robs the game of satisfaction", and the rating box warned that the linear storyline, "the second half of which is a bit weak", made more than one play-through unlikely[^ref-37].
 
 **PC Zone** #20 (November 1994) scored it **80** and marked it Recommended, calling it a "space strategy thing which is a bit like Outpost without the pretty bits. Daunting at first, but ultimately very rewarding"[^ref-34].
 
@@ -95,18 +95,19 @@ Alien Legacy received generally positive reviews upon release, though critics no
 
 The Finnish magazine **Pelit** (June 1994) gave the game **82%**. Reviewer Niko Nirvi placed it among "strategialla höystetyt juonelliset avaruusoopperat" (story-driven space operas seasoned with strategy) and wrote that as a strategy or adventure game it is "aika heppoista kamaa" (rather flimsy stuff), but the plot kept him interested to the end[^ref-20]. His verdict: "Alien Legacy on ihan kiva välipala, ei sen enempää. Pehmeä lasku peliuraansa aloitteleville." ("Alien Legacy is quite a nice snack, nothing more. A soft landing for those starting their gaming careers.")[^ref-20]
 
-**Game Bytes** (Issue 21, 1994) reviewer Philip Chiu compared it to its inspirations: "The game is a combination of Sim City and Starflight," noting that "despite only being able to explore a single star system, the mechanics and story line of the game can provide countless hours of fun and excitement"[^ref-21]. He concluded that "the good aspects of this game far outweigh the bad" and recommended it "for those who like an intriguing mystery and a knack for managing cities"[^ref-21].
+**Game Bytes** (Issue 21, 1994) reviewer Philip Chiu compared it to its inspirations: "The game is a combination of Sim City and Starflight," noting that "despite only being able to explore a single star system, the mechanics and story line of the game can provide countless hours of fun and excitement", although "the replayability is limited"[^ref-21]. Chiu concluded that "the good aspects of this game far outweigh the bad" and recommended it "for those who like an intriguing mystery and a knack for managing cities"[^ref-21].
 
 ### Modern Assessment
 
 Modern retrospectives have been more divided. A 2024 GameFAQs user review by spiceworm gave the game only **4/10**, titled "Could Have Been So Much More," lamenting that "it really is a shame that the state this game was released in was so bad, as it had so much potential to be so much more"[^ref-6]. The same reviewer asserts, without naming the source, that a Sierra developer admitted in a 1995 interview that the game "was essentially unfinished at the time of release and was near unplayable" and that an executive wanted it shipped anyway[^ref-6]. SierraVault has not located any such interview, so this remains one user's unsourced claim. Writing in 2019, Jimmy Maher of *The Digital Antiquarian* placed the game among Sierra's rushed releases of the period, calling it "an ambitious attempt to combine strategy with adventure gaming" that "shipped unfinished and essentially unplayable"[^ref-36].
 
-MobyGames user "Afterburner" wrote in 2001 that the game "made me feel like I really was colonizing wildly disparate environments in a solar system light years from Earth. It had an immersiveness for me that no other game in the 'colonize remote planets' genre has provided"[^ref-1]. However, he called it "a game that toyed with greatness, but was gutted by bugs"[^ref-1]. User "Shoddyan" noted in 2003 that "the CDROM version fixes many if not most of the bugs that plagued the disk version"[^ref-1].
+MobyGames user "Afterburner" wrote in 2001 that the game "made me feel like I really was colonizing wildly disparate environments in a solar system light years from Earth. It had an immersiveness for me that no other game in the 'colonize remote planets' genre has provided"[^ref-1]. However, the same review called it "a game that toyed with greatness, but was gutted by bugs"[^ref-1]. User "Shoddyan" noted in 2003 that "the CDROM version fixes many if not most of the bugs that plagued the disk version"[^ref-1].
 
 The game maintains a devoted cult following decades after release. Amazon customer reviews show **4.8 out of 5 stars** from five ratings[^ref-22]. A GOG.com community wishlist entry for the game has garnered 225 votes, with fans describing it as "a masterpiece of a game" and "my favorite PC game of all time"[^ref-23].
 
 **Aggregate Scores:**
 - **MobyGames Critics Average:** 79% (26 ratings, ranging from 60% to 100%)[^ref-1]
+- **MobyGames Player Average:** 3.7 out of 5 (29 ratings)[^ref-40]
 - **AbandonwareDOS:** 3.85/5.00 (73 votes)[^ref-3]
 - **MyAbandonware:** 4.5/5 (53 votes)[^ref-13]
 - **OldGames.sk:** 80% (the site's own score; visitor average 71%, 31 ratings)[^ref-24]
@@ -123,7 +124,7 @@ Alien Legacy was produced by Joe Ybarra, whom Sierra's packaging billed as the "
 
 Development took place at Ybarra Productions, Inc., "a Creative Insights, Inc. Company," with the game published by Sierra On-Line[^ref-1][^ref-10]. The manual's credits list Andy Riedel as Team Leader; he also programmed alongside Mike McAulay, Jeffrey McArthur, and Roy Eltham[^ref-10]. Design was shared among Scot Amos, Michael E. Moore, and Rich Waters, while Mark Dickenson was Art Director[^ref-10]. Dynamix, Inc. handled quality assurance and the manual's editing and design[^ref-10], and some period press credited the game to "Dynamix"[^ref-21][^ref-32].
 
-Sierra released one patch, v1.01 (December 1994), for the floppy version only. MobyGames describes it as correcting "all identified technical issues in v1.00", including time not stopping during exploration[^ref-1], and Sierra's patch page words it as correcting "all identified technical issues in version 1.00 of Alien Legacy"[^ref-38]. A 1995 player FAQ was more cautious, saying only that 1.01 "is supposed to take care of many of the errors/problems"[^ref-16]. The later CD-ROM version v1.10 was reported by players to fix "many if not most" of the floppy version's bugs[^ref-1].
+Sierra released one patch, v1.01 (December 1994), for the floppy version only. MobyGames describes it as correcting "all identified technical issues in v1.00", including time not stopping during exploration[^ref-1], and Sierra's patch page words it as correcting "all identified technical issues in version 1.00 of Alien Legacy"[^ref-38]. A 1995 player FAQ was more cautious, saying only that 1.01 "is supposed to take care of many of the errors/problems"[^ref-16]. The later CD-ROM version v1.10 fixes "many if not most" of the floppy version's bugs, according to one MobyGames reviewer[^ref-1].
 
 **Development Credits:**[^ref-10]
 - **Producer:** Joe Ybarra
@@ -168,7 +169,7 @@ The planetary exploration segments use 3D fractal landscape rendering[^ref-14]. 
 **Floppy Version:**[^ref-1]
 - **Media:** 3.5" Floppy Disks
 - **Audio:** Music and sound effects; advisor voices were added with the CD-ROM version
-- **Notes:** Better cinematics and music quality than CD version according to some players[^ref-13]
+- **Notes:** Better cinematics and music than the CD version, according to one MyAbandonware commenter[^ref-13]
 
 ### Version History
 
@@ -188,14 +189,14 @@ The planetary exploration segments use 3D fractal landscape rendering[^ref-14]. 
 
 Alien Legacy was notoriously buggy at release, with issues that significantly impacted gameplay:
 
-- **Game-breaking bugs:** "Major show-stopping, game-killing bugs" including crashes at the finale[^ref-1]
+- **Game-breaking bugs:** One MobyGames reviewer described "major show-stopping, game-killing bugs"; another said the game crashed each time at the grand finale[^ref-1]
 - **Time system bugs:** Time was supposed to stop during certain phases but didn't[^ref-1]
-- **Save corruption:** The 1995 FAQ's author blamed some of his "weird errors" on a save file that became corrupted while on a floppy carried between work and home, an anecdote rather than a documented floppy bug[^ref-16]
+- **Save corruption:** The 1995 FAQ's author blamed some "weird errors" on a save file that became corrupted while on a floppy carried between work and home, an anecdote rather than a documented floppy bug[^ref-16]
 - **Mission scripting bugs:** Failed mission triggers and contradictory advisor behavior[^ref-6]
 - **Weird errors:** The same FAQ passes on hearsay: "Somebody else said they got this error by pressing the [esc] key too much, or at inopportune moments"[^ref-16]
 - **Shuttle bugs:** One VOGONS poster wrote that "crashes/bugs (like shuttles stuck forever) are part of the game"[^ref-19]
-- **Mass driver bug:** Using mass driver to send ore to space station around alien world causes permanent crash[^ref-13]
-- **Colony limit bug:** Building too many colonies causes data overwrite and permanent crash[^ref-13]
+- **Mass driver bug:** One MyAbandonware commenter warned that using mass drivers to send ore to the space station around the alien world crashes the game permanently[^ref-13]; a fan-made patch for a mass driver crash was published in 2026[^ref-39]
+- **Colony limit bug:** The same commenter reported that building too many colonies causes a permanent crash, and guessed that some data is overwritten[^ref-13]
 - **Turn on leaving exploration:** An RPG Codex Let's Play found that a turn always passes when leaving the planetary exploration screen, a feature that "seems to be at least partially bugged"[^ref-28]
 - **CD launch issues:** Some Sierra Originals releases failed to launch due to blank CD labels[^ref-1]
 
@@ -247,6 +248,7 @@ The game is absent from modern digital distribution platforms, with a GOG.com co
 ### Fan Projects
 
 The game has inspired community preservation efforts including:
+- **ALFIX:** A 2026 fan patch for versions 1.01 and 1.10 that its author says fixes the mass driver crash, makes mass drivers deliver properly and adds an autosave[^ref-39]
 - **Czech Fan Translation:** A fan-created localization for Czech-speaking players[^ref-27]
 - **Detailed Strategy Guides:** GameFAQs hosts Michael Andersson's 1995 FAQ[^ref-31][^ref-16], and a Reddit user wrote a strategy guide because they're "probably one of the very last humans alive that keeps this knowledge"[^ref-17]
 - **Internet Archive Preservation:** The Internet Archive's MS-DOS software library offers the game for online play through browser-based DOSBox emulation[^ref-4]
@@ -277,6 +279,7 @@ Alien Legacy is remembered as an ambitious hybrid of colony management, planetar
 
 ## See Also
 
+- [[1994 - Outpost]]
 - [[1995 - High Seas Trader]]
 - [[1997 - Birthright - The Gorgon's Alliance]]
 - [[1996 - Space Bucks]]
@@ -317,3 +320,5 @@ Alien Legacy is remembered as an ambitious hybrid of colony management, planetar
 [^ref-36]: [Jimmy Maher – "The Mortgaging of Sierra Online", The Digital Antiquarian (July 2019)](https://www.filfre.net/2019/07/the-mortgaging-of-sierra-online/) – Alien Legacy "shipped unfinished and essentially unplayable"
 [^ref-37]: [Computer Gaming World #123, October 1994, Martin E. Cirulis review, pp. 158–162](https://archive.org/details/Computer_Gaming_World_Issue_123/page/n159) – "Sierra's ALIEN LEGACY Quests For A Place To Hang Humanity's Hat" (headline "On Target, More Or Less"); review box lists Price $45.95 and Protection: None
 [^ref-38]: [Sierra Help – Miscellaneous Game Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MiscGamesUpdates.html) – Alien Legacy Patch (al101): "This patch will update Alien Legacy to version 1.01"
+[^ref-39]: [GitHub – alien-legacy-alfix](https://github.com/johnsonfarmsus/alien-legacy-alfix) – fan-made patch, published September 2026, for v1.01 and v1.10: fixes the mass driver divide-by-zero crash and adds autosave; contains no game files
+[^ref-40]: [MobyGames – Alien Legacy reviews](https://www.mobygames.com/game/1234/alien-legacy/reviews/) – critics 79% (26 ratings); players 3.7 out of 5 (29 ratings); reviews by Shoddyan, Steve Hall and Afterburner
