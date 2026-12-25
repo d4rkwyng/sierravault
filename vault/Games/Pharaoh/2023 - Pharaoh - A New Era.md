@@ -38,6 +38,7 @@ Rock Paper Shotgun called it "the definitive version of a stone-cold classic"[^r
 > **Release Year:** 2023[^ref-2]
 > **Series:** Pharaoh / City Building (Impressions)
 > **Designer:** Théophile Noiré[^ref-14]
+> **Audio Languages:** English, French, Italian, German, Spanish (Spain)[^ref-5]
 > **Protagonist:** N/A
 > **Original Game:** [[1999 - Pharaoh|Pharaoh (1999)]]
 > **Sierra Lineage:** Post-Sierra
@@ -65,6 +66,8 @@ Players manage the city's economy, internal and external trade, culture, health,
 As in the original, the challenge is logistical: players build supply chains of food and goods, staff them with workers, and keep houses supplied so they upgrade[^ref-3]. On the flood plain, workers harvest before the waters rise again, so supply chains end up running in rhythm with the river[^ref-3]. Each god expects temples and festivals, and neglected gods can curse the city[^ref-3].
 
 The publisher describes "hundreds of gameplay changes and improvements"[^ref-5]. Triskell's designer said that at its core it is the same game, with many changes in the details; for example, the original's 16-day months became 32-day months internally[^ref-14].
+
+Battles are fought automatically, where the original had players control their armies by hand[^ref-52]. Noiré told Gamepressure that the team tried real-time combat "but nothing fun came out of it", and that they had talked it over with Chris Beatrice, whom Noiré called "the original director", before settling on auto battles and revamped forts[^ref-52].
 
 ## Reception
 
@@ -116,7 +119,7 @@ According to Dotemu CEO Cyrille Imbert, Théophile and Guillaume of Triskell Int
 
 Triskell's game designer Théophile Noiré said the team saw little to expand on in Pharaoh. The priorities were quality-of-life features, bug fixes and better accessibility[^ref-14]. In a 2020 interview, Noiré said the programmer was Romain of Seaven Studio, which Triskell had worked with on the Switch port of Lethis – Path of Progress[^ref-14]. The released game's credits instead list Louis Schnellbach as lead programmer, under Tokiko Studio, and credit Seaven Studio with additional programming[^ref-23]. MobyGames credits Noiré as creative director, Guillaume Rousselot as art director, Leslie Bigo as lead artist and Briana Jackson as Egyptologist[^ref-23]. It also credits further help from EODEstudio, Nolan Games, Seenapsis, Tokiko Studio, Torpenn and Seaven Studio[^ref-23]. The remake was built with all-new code in the Unity engine[^ref-2][^ref-24].
 
-The remake was announced on Steam on August 27, 2020, for release in 2021[^ref-45]. In August 2021 it was postponed to 2022[^ref-46], and a free demo was available until February 28, 2022, during Steam Next Fest[^ref-47]. In November 2022 the launch was moved to the first quarter of 2023[^ref-48]. The January 2023 post announcing the February 15 date said the map editor would follow in a later update[^ref-49].
+The remake was announced on August 27, 2020, for release in 2021[^ref-45]. In August 2021 it was postponed to 2022[^ref-46], and a free demo was available until February 28, 2022, during Steam Next Fest[^ref-47]. In November 2022 the launch was moved to the first quarter of 2023[^ref-48]. The January 2023 post announcing the February 15 date said the map editor would follow in a later update[^ref-49].
 
 ### Version History
 
@@ -151,7 +154,7 @@ Pharaoh: A New Era is a remake within Impressions Games' City Building series, w
 
 The game was made under license from Activision, which holds the Pharaoh IP[^ref-14].
 
-Triskell's first-anniversary Steam post, dated February 15, 2024, said that over 150,000 players had begun their reign since launch[^ref-43]. In February 2026, a Steam post marked the third anniversary with a bundle pairing the game with the city builder Nebuchadnezzar[^ref-51]. On November 4, 2026, a Steam post announced a Pharaoh × Theos: Cities of Myth bundle at 10% off. It described Theos, set in ancient Greece, as the latest game from Pharaoh's re-makers and as available that day[^ref-44].
+The first-anniversary Steam post, dated February 15, 2024, said that over 150,000 players had begun their reign since launch[^ref-43]. In February 2026, a Steam post marked the third anniversary with a bundle pairing the game with the city builder Nebuchadnezzar[^ref-51]. On November 4, 2026, a Steam post announced a Pharaoh × Theos: Cities of Myth bundle at 10% off. It described Theos, set in ancient Greece, as the latest game from Pharaoh's re-makers and as available that day[^ref-44].
 
 Reviewers praised the art for staying faithful to the original. Gamepressure said the graphics "perfectly imitate the original", and Rock Paper Shotgun said it looks better than players remember[^ref-3][^ref-7]. The soundtrack was recreated rather than replaced. Musician Louis Godart transcribed and rearranged the original music by Keith Zizza and Henry Beckett, and it was performed on traditional oriental instruments[^ref-5][^ref-23]. Zizza is credited as a music consultant, and Godart consulted the composer to keep the spirit of the original score[^ref-23][^ref-24].
 
@@ -219,3 +222,4 @@ Reviewers praised the art for staying faithful to the original. Gamepressure sai
 [^ref-49]: [Steam News – Pharaoh: A New Era Launches Feb 15, 2023! (Jan 25, 2023)](https://store.steampowered.com/news/app/1351080/view/3662023588096627245) – Launch date; map editor postponed to a future update
 [^ref-50]: [Steam News – New Patch Available Now (Feb 27, 2023)](https://store.steampowered.com/news/app/1351080/view/3648515960079616621) – Hotfix for gameplay, localization and corrupted saves
 [^ref-51]: [Steam News – Pharaoh Joins Nebuchadnezzar in a Grand Double Anniversary Bundle (Feb 16, 2026)](https://store.steampowered.com/news/app/1351080/view/596299710423106007) – Third-anniversary bundle
+[^ref-52]: [Gamepressure – Interview with Pharaoh: A New Era's project director (Feb 17, 2023)](https://www.gamepressure.com/newsroom/interview-with-pharaoh-a-new-eras-project-director-making-a-90s-g/za5104) – Théophile Noiré on auto battles, forts and Chris Beatrice
