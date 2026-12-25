@@ -1,14 +1,14 @@
 ---
 title: "Timeline 2000–present"
 type: reference
-last_updated: '2026-12-12'
+last_updated: '2026-12-25'
 description: "Post-acquisition Sierra catalog timeline — Vivendi era through Activision Blizzard mothballing, alumni studios continuing the lineage, and Microsoft Gaming acquisition. Year by year through 2026."
 tags: [reference, timeline, post-sierra-history]
 ---
 
 # Timeline 2000–present
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -123,7 +123,7 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 
 **Major releases:**
 - [[2010 - Gray Matter|Gray Matter]] (Wizarbox / dtp entertainment — designed by Jane Jensen)[^ref-105]
-- [[2010 - 3-D Ultra MiniGolf Adventures 2|3-D Ultra MiniGolf Adventures 2]] (Wanako Games / Konami; XBLA / PSN)[^ref-96]
+- [[2010 - 3-D Ultra MiniGolf Adventures 2|3-D Ultra MiniGolf Adventures 2]] (Wanako Games / Konami; XBLA, October 27, 2010; PSN, November 16, 2010)[^ref-127]
 
 **Corporate:** [[Phoenix Online Studios]]' fan-made *[[2010 - The Silver Lining|The Silver Lining]]*: Activision revoked the non-commercial licence Vivendi had granted and issued a cease-and-desist, then on June 26, 2010 agreed to let the game be released free of charge, with Activision keeping the rights. Its episodes appeared from July 10, 2010 (some sources give July 18) to November 6, 2011 (Wikipedia's lead gives November 8).[^ref-19][^ref-45]
 
@@ -165,7 +165,7 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 
 **Major releases:**
 - [[2015 - King's Quest|King's Quest (2015)]] (The Odd Gentlemen / Activision under the Sierra brand) — Episodic franchise reboot; first chapter July 28, 2015[^ref-33]
-- [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] (Gearbox)[^ref-112][^ref-126]
+- [[2015 - Homeworld Remastered Collection|Homeworld Remastered Collection]] (Gearbox)[^ref-126]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape From The Planet of The Poultroid]] (Guys From Andromeda)[^ref-113]
 
 ## 2016
@@ -232,21 +232,25 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 ## 2025
 
 **Major releases:**
-- [[2021 - King's Quest IV Retold|King's Quest IV Retold VGA Talkie]] (enhanced version of the freeware fan remake; November 29, 2025)[^ref-125]
+- [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] (PlayStation 4 and 5 editions; Silesia Games; April 24, 2025)[^ref-128]
+- Assemble Entertainment announces that the classic Leisure Suit Larry games will soon leave Steam (April 30, 2025)[^ref-129]
 - *Warhammer 40,000: Dawn of War — Definitive Edition* (Relic Entertainment; August 14, 2025)[^ref-26]
+- [[2021 - King's Quest IV Retold|King's Quest IV Retold VGA Talkie]] (enhanced version of the freeware fan remake; November 29, 2025)[^ref-125]
 
 ## 2026
 
 **Major releases:**
-- [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] (Amiga conversions; first release January 3, 2026)
-- [[2026 - Gobliins 6|GOBLiiNS6]] (Pierre Gilhodes; itch.io February 10, 2026; Steam February 13, 2026)[^ref-49][^ref-121][^ref-27]
+- [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] (Amiga conversions; first release January 3, 2026)[^ref-130]
+- [[2026 - Gobliins 6|GOBLiiNS6]] (Pierre Gilhodes; itch.io February 10, 2026; Steam February 13, 2026)[^ref-121][^ref-49][^ref-27]
+- [[2001 - Empire Earth|Empire Earth: Gold Edition]] (Steam release by Rebellion; May 26, 2026)[^ref-131]
 - *Gobliiins Collection* (Red Art Games; [[1991 - Gobliiins|Gobliiins]], [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]], [[1993 - Goblins Quest 3|Goblins 3]], [[2009 - Gobliiins 4|Gobliiins 4]] and [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] for PlayStation 5, Xbox Series and Switch; May 27, 2026; Switch 2, August 17, 2026)[^ref-72][^ref-124]
+- [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] (joins the GOG Preservation Program, with DOS and Windows versions; October 29, 2026)[^ref-132]
 
 **Delistings:** Assemble Entertainment's [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Leisure Suit Larry: Wet Dreams Don't Dry]] and [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] were removed from Steam and GOG on October 23, 2026.[^ref-70][^ref-21]
 
 **Obituary:** Tim Curry, the voice of Gabriel Knight in [[1993 - Gabriel Knight - Sins of the Fathers|Sins of the Fathers]] (1993) and [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] (1999), died on August 25, 2026, aged 80.[^ref-71]
 
-**Current state (October 2026):**
+**Current state (December 2026):**
 Most of the Sierra IP catalog sits with Microsoft Gaming after the Activision Blizzard acquisition.[^ref-12] Exceptions include *Homeworld* (Gearbox bought the series in 2013 and Take-Two now owns it),[^ref-8][^ref-35] *Leisure Suit Larry* (Codemasters bought the IP in February 2009; Electronic Arts bought Codemasters in 2021),[^ref-5][^ref-42] *Tribes* (sold to Hi-Rez Studios in 2010, now with its spin-off Prophecy Games)[^ref-24] and the *Hoyle* games licence (assigned to Encore effective December 23, 2004).[^ref-43] *Leisure Suit Larry*'s two newest games left Steam and GOG on October 23, 2026, after the classic titles had already been delisted from Steam.[^ref-70][^ref-42] Alumni projects continue (Jane Jensen, the Guys from Andromeda, the Coles, Pierre Gilhodes).
 
 ---
@@ -375,7 +379,6 @@ Three patterns characterize this period:
 [^ref-109]: [Wikipedia — Fester Mudd: Curse of the Gold](https://en.wikipedia.org/wiki/Fester_Mudd:_Curse_of_the_Gold) — platforms, Metacritic scores, cancellation during Episode 2 development
 [^ref-110]: [MobyGames — Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://www.mobygames.com/game/68982/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition/) — developer credits, platforms
 [^ref-111]: [Wikipedia — Moebius: Empire Rising](https://en.wikipedia.org/wiki/Moebius:_Empire_Rising) — developers, designer, Kickstarter history
-[^ref-112]: [2K Games — Homeworld Remastered Collection (Wayback, May 4, 2026)](http://web.archive.org/web/20260504045441/https://2k.com/games/homeworld/homeworld-remastered-collection/) — release date, platforms, developers
 [^ref-113]: [Wikipedia — Cluck Yegger in Escape from the Planet of the Poultroid](https://en.wikipedia.org/wiki/Cluck_Yegger_in_Escape_from_the_Planet_of_the_Poultroid) — release dates, developer
 [^ref-114]: [Steam — Homeworld: Deserts of Kharak](http://store.steampowered.com/app/281610/) — developer Blackbird Interactive, publishers Gearbox Publishing and 2K; "Jan 20, 2016"
 [^ref-115]: [Steam — Hoyle Official Casino Games](https://store.steampowered.com/app/532950/Hoyle_Official_Casino_Games/) — developer and publisher Encore; "Oct 14, 2016"
@@ -390,3 +393,9 @@ Three patterns characterize this period:
 [^ref-124]: [Gematsu — Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) — Switch 2 release Aug 17 2026; "Gobliiins Collection now available for Switch 2"
 [^ref-125]: [Adventure Game Studio — King's Quest IV Retold VGA Talkie](https://www.adventuregamestudio.co.uk/play/game/2907-king-s-quest-iv-retold-vga-talkie-/) — "Release Date 29 November 2025"; "Release Type Freeware"
 [^ref-126]: [Steam — Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) — "Feb 25, 2015"
+[^ref-127]: [MobyGames — 3D Ultra Mini Golf Adventures 2](https://www.mobygames.com/game/53716/3d-ultra-mini-golf-adventures-2/) — publisher Konami Digital Entertainment, Inc.; Xbox 360 October 27, 2010; PlayStation 3 November 16, 2010
+[^ref-128]: [PlayStation Store — Hero-U: Rogue to Redemption](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048) — "Release: 4/24/2025"; publisher Silesia Games
+[^ref-129]: [Steam — Time for Larry to Retire (April 30, 2025)](https://store.steampowered.com/news/app/765900/view/545608109498826860) — Assemble Entertainment's announcement
+[^ref-130]: English Amiga Board. "Police Quest III enhanced by SCP," post #1 by Estrayk, 3 January 2026. *(link removed: the page links to downloads of full modified builds of a commercially sold game)*
+[^ref-131]: [SteamDB — Empire Earth: Gold Edition](https://steamdb.info/app/254760/info/) — "Release Date 26 May 2026"; publisher Rebellion
+[^ref-132]: [GamingOnLinux — Five more classics join the GOG Preservation Program](https://www.gamingonlinux.com/2026/10/five-more-classics-join-the-gog-preservation-program/) — "GOG v2 changelog (29 October 2026)"
