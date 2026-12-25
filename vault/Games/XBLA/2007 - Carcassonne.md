@@ -10,14 +10,14 @@ series: "Standalone"
 engine: "Unknown"
 protagonist: null
 sierra_lineage: Sierra Published
-last_updated: '2026-12-22'
+last_updated: '2026-12-25'
 description: "Carcassonne is a 2007 Xbox Live Arcade adaptation of Klaus-Jürgen Wrede's tile-laying board game, developed by Sierra Online Seattle and published by Sierra Online, with The River expansion included."
 tags: [2000s, board-game, xbla, xbox-360, sierra-online]
 ---
 
 # Carcassonne
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -114,11 +114,11 @@ Sierra Online game designer Isaac Barry described the guiding principle at a May
 ### Downloadable Content
 
 As with the board game, expansion packs were made available; each can be switched on or off in the options.[^ref-13]
-- **"The River"** - 12 river tiles, included with the main download[^ref-23][^ref-8]
+- **"The River"** - 12 river tiles, included with the main download[^ref-23][^ref-8]. Microsoft's launch press release called this set "Rivers II",[^ref-24] but Xbox.com listed it as "Rivers 1"[^ref-23] and The River II was sold separately in August
 - **"The River II"** - released August 8, 2007 for 300 Microsoft Points; 12 more river tiles, including a fork[^ref-29][^ref-13]
-- **"King & Baron"** - released October 3, 2007 for 300 Microsoft Points; 7 new tiles and King and Baron bonus scoring[^ref-30][^ref-13]
+- **"King & Baron"** - released October 3, 2007 for 300 Microsoft Points; 7 new tiles and King and Baron bonus scoring[^ref-30][^ref-13] (Shacknews counted five new tiles[^ref-43])
 
-Major Nelson's marketplace listings noted that both paid packs were not available in Korea.[^ref-29][^ref-30] Before launch, Sierra Online said that further board game add-ons such as "Inns & Cathedrals" and "The Tower" would be released through Xbox Live.[^ref-27][^ref-1]
+Major Nelson's marketplace listings noted that both paid packs were not available in Korea,[^ref-29][^ref-30] and the launch listing said the same of the game itself.[^ref-42] Before launch, Sierra Online said that further board game add-ons such as "Inns & Cathedrals" and "The Tower" would be released through Xbox Live.[^ref-27][^ref-1]
 
 ## Legacy
 
@@ -126,7 +126,7 @@ Carcassonne was one of several Xbox Live Arcade titles from Sierra Online, which
 
 Microsoft gave Carcassonne away free to Xbox Live members for 48 hours from November 15, 2007, to mark the service's fifth anniversary; Korean members received Hexic 2 instead.[^ref-37][^ref-38]
 
-In late February 2016 Carcassonne joined the Xbox One backward compatibility program: *Windows Central* reported on February 26 that Xbox One owners could now buy and download the Xbox 360 version for $9.99,[^ref-39] and Microsoft's Major Nelson announced it as "now playable on Xbox One" on February 29.[^ref-31][^ref-40][^ref-14]
+In late February 2016 Carcassonne joined the Xbox One backward compatibility program: *Windows Central* reported on February 26 that Xbox One owners could now buy and download the Xbox 360 version for $9.99,[^ref-39] and Microsoft's Major Nelson announced it as "now playable on Xbox One" the same day.[^ref-40] TrueAchievements also lists it as backward compatible.[^ref-14]
 
 ### Availability
 
@@ -189,3 +189,5 @@ Carcassonne (June 2007) came before the two other Sierra Online Xbox Live Arcade
 [^ref-39]: [Windows Central – Carcassonne is the latest addition to the Xbox One backward compatibility list (February 26, 2016)](https://www.windowscentral.com/carcassonne-latest-addition-xbox-one-backward-compatibility-list) – John Callaham; "can now purchase and download", $9.99
 [^ref-40]: [DualShockers – Xbox One getting strategic with Carcassonne added to backwards compatibility (February 29, 2016)](https://www.dualshockers.com/xbox-one-getting-strategic-with-carcassonne-title-added-to-backwards-compatibility/) – Ryan Meitzler; embeds Major Nelson: "Carcassonne is now playable on Xbox One via Backward Compatibility"
 [^ref-41]: [Microsoft Store – Carcassonne](https://www.microsoft.com/en-us/p/carcassonne/c4d1l5zrjd31) – listing as of December 2026: $9.99; Published by Microsoft Studios, Developed by Sierra Online, release date 6/27/2007; Xbox One and Xbox Series X|S; King & Baron and Rivers II add-ons
+[^ref-42]: [Arcade: Carcassonne - Xbox Wire](https://news.xbox.com/en-us/2007/06/27/arcade-carcassonne/) - Major Nelson, June 27, 2007: 800 Points; "Not available in South Korea"
+[^ref-43]: [Kings and Barons Invade Carcassonne - Shacknews](https://www.shacknews.com/article/49279/kings-and-barons-invade-carcassonne) - "in addition to five new tiles"; 300 Microsoft Points
