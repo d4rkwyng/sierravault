@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity and Ink
 protagonist: Tilly Appleberry
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-23'
+last_updated: '2026-12-25'
 composer: [Brandon Blume, Paul Korman, Ryan Grogan]
 description: '*Summer Daze: Tilly''s Tale* is a visual novel set at Hero University,
   designed by Lori Ann Cole and Corey Cole and released by Transolar Games on March
@@ -19,7 +19,7 @@ tags: [2020s, coles, hero-u, sierra]
 ---
 # Summer Daze: Tilly's Tale
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 
 ## Overview
@@ -43,19 +43,19 @@ Billed by its store description as "a funny and charming visual novel adventure"
 
 ## Story Summary
 
-*Summer Daze: Tilly's Tale* follows Tilly Appleberry, the adopted daughter of the Healer of Spielburg—a location fans will recognize from the original *Quest for Glory* games[^ref-3]. Tilly is a Rogue student at Hero University, a school where famous adventurers teach young people how to be heroes[^ref-1]. Unlike the typical hero-in-training, Tilly values having fun and connecting with people over following rules and respecting authority figures[^ref-1].
+*Summer Daze: Tilly's Tale* follows Tilly Appleberry, the half-elf adopted daughter of Amelia Appleberry, the Healer of Spielburg[^ref-6]—a location fans will recognize from the original *Quest for Glory* games[^ref-3]. Tilly is a Rogue student at Hero University, a school where famous adventurers teach young people how to be heroes[^ref-1]. Unlike the typical hero-in-training, Tilly values having fun and connecting with people over following rules and respecting authority figures[^ref-1].
 
 Facing expulsion after a prank, Tilly has two weeks to organize a successful Harvest Festival at Hero-U[^ref-3][^ref-8]. The Coles describe the festival as her punishment for a prank on the Headmaster[^ref-20]. Players must help Tilly navigate her relationships with various quirky characters while using her wit, charm, and rogueish skills to make the upcoming festival a success[^ref-2][^ref-11]. The focus is squarely on the story and the fantasy characters she meets, among them Mooella, a self-conscious minotaur paladin, and Sitari, a shy katta bard[^ref-3], as well as a "Doggie Chef" and other potential friends and love interests[^ref-1][^ref-11].
 
-As a visual novel, the narrative is shaped by player choices, with multiple endings and "hundreds of paths through the game"[^ref-1]. Before release, the project was described as featuring 23 characters and 25 locations at Hero-U[^ref-7]. [[Corey Cole]] called it "the opposite of a high stakes, stressful game"[^ref-6], and the store description bills it as suitable for all ages[^ref-1].
+As a visual novel, the narrative is shaped by player choices, with multiple endings and "hundreds of paths through the game"[^ref-1]. Before release, the project was described as featuring 23 characters and 25 locations at Hero-U[^ref-7]. In a comment on one blog's review, [[Corey Cole]] called it "the opposite of a high stakes, stressful game"[^ref-6], and the store description bills it as suitable for all ages[^ref-1].
 
 ## Gameplay
 
 ### Interface and Controls
 
-*Summer Daze: Tilly's Tale* operates as a visual novel, presenting the story through static backgrounds and character art that is "not animated but rather a series of still images – a handful for each character, depending on their current emotion"[^ref-3]. In [[Corey Cole]]'s words, "think of it as just like a Sierra adventure game without having to walk everywhere"[^ref-12]. Players progress through the narrative by clicking to advance text and making choices when presented with dialogue options[^ref-1].
+*Summer Daze: Tilly's Tale* operates as a visual novel, presenting the story through static backgrounds and character art that is "not animated but rather a series of still images – a handful for each character, depending on their current emotion"[^ref-3]. In [[Corey Cole]]'s words, "think of it as just like a Sierra adventure game without having to walk everywhere"[^ref-12]. Players progress through the narrative by clicking to advance text and making choices when presented with dialogue options[^ref-1][^ref-8].
 
-The game is fully voiced; according to Adventure Game Hotspot, "each character and every line is voiced by a professional actor"[^ref-3]. Players can use a Fast Forward button to skip through previously read text, though players reported crashes tied to it as late as 2024[^ref-13].
+The game is fully voiced; according to Adventure Game Hotspot, "each character and every line is voiced by a professional actor"[^ref-3]. Players can fast-forward through conversations[^ref-3], though one Steam user reported that the Fast Forward button crashed the game when a line of dialogue got stuck[^ref-13].
 
 ### Structure and Progression
 
@@ -107,7 +107,7 @@ The project was originally conceived as *Summer Daze at Hero-U*, featuring two p
 
 The Kickstarter campaign ran from October 1 to November 5, 2019, and was successfully funded, with 1,639 backers pledging $106,155 USD[^ref-7][^ref-25]. The Coles chose the visual novel format because it allowed them to create a quality experience "with fixed sets and minimal animation" while keeping their development budget "slightly more reasonable"[^ref-17].
 
-Choicest Games' reviewer gave the development time as four years[^ref-8], while Corey Cole's September 2026 BackerKit update says Tilly's Tale took "another three years" after the more than five years spent on *Hero-U: Rogue to Redemption*[^ref-24]. The Coles say Lori finished writing the game in under a year[^ref-20]. In January 2022 the game was announced for a March 31, 2022 release[^ref-7], but it did not ship until March 28, 2023[^ref-1]. Cole wrote that the original schedule was "close to accurate until we decided to add professional voiceovers"[^ref-24]. Choicest Games' reviewer noted that many studios struggled with development during COVID-19[^ref-8]. Voice acting management was handled by Dave Gilbert of Wadjet Eye Games, ensuring professional quality across the fully voiced cast[^ref-8].
+Choicest Games' reviewer gave the development time as four years[^ref-8], while Corey Cole's September 2026 BackerKit update says Tilly's Tale took "another three years" after the more than five years spent on *Hero-U: Rogue to Redemption*[^ref-24]. The Coles say Lori finished writing the game in under a year[^ref-20]. In January 2022 the game was announced for a March 31, 2022 release[^ref-7], but it did not ship until March 28, 2023[^ref-1]. Cole cited the "90/90 Rule", under which the last 10% of a game takes as long as the first 90%, and wrote that for *Tilly's Tale* it "was close to accurate until we decided to add professional voiceovers"[^ref-24]. Choicest Games' reviewer noted that many studios struggled with development during COVID-19[^ref-8]. Voice acting management was handled by Dave Gilbert of Wadjet Eye Games, ensuring professional quality across the fully voiced cast[^ref-8].
 
 **Development Credits:**[^ref-5][^ref-1]
 - **Designer:** [[Lori Ann Cole]], [[Corey Cole]]
@@ -154,18 +154,21 @@ The most significant cut content involved the splitting of the original project.
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | March 28, 2023 | Windows, macOS, Linux | Initial Steam release[^ref-1] |
+| 1.0.7 | April 2023 | Steam | Adds Steam Achievements[^ref-26] |
 | 1.0 | June 15, 2023 | Nintendo Switch | Console release via Silesia Games[^ref-2] |
+| 1.0.10 | September 6, 2023 | Steam | Audio compression fix to reduce memory use and prevent freezes and crashes[^ref-26] |
+| 1.1.0 | January 23, 2025 | Steam | "Complete audio system rebuilt for the full game"[^ref-26] |
 | 20260602 | June 2026 | Windows, macOS, Linux (itch.io) | Current itch.io builds; devlog "Tilly's Tale endgame improvements and fixes" posted June 5, 2026[^ref-10] |
-| Update | June 3, 2026 | Steam | Most recent Steam public-branch update recorded by IsThereAnyDeal[^ref-19] |
+| Update | June 2, 2026 | Steam | Improved endgame flow and fixes to the final exam[^ref-26]; IsThereAnyDeal records the public branch as updated June 3[^ref-19] |
 
 ### Technical Issues
 
 The game suffered from several technical problems at launch that affected player experience:
 
 - **Transition Freezing:** The original release tended to freeze when moving to a new location, though this issue was reportedly fixed in patches[^ref-3]
-- **Text Advancement Bug:** Some players reported clicking would not transition to the next text bubble, requiring saves and restarts to progress[^ref-8]
-- **Fast Forward Crashes:** Several Steam users reported that clicking the Fast Forward button while stuck on a line of dialogue crashed the game[^ref-13]
-- **Linux Steam License Issue:** An itch.io user reported that the Linux build launched Steam and complained about a missing license; the developer suspected a stray "SteamSettings.ini" file that "should not be in the itch.io build" and later uploaded updated builds[^ref-10]
+- **Text Advancement Bug:** Choicest Games' reviewer reported that clicking would not transition to the next text bubble, requiring saves and restarts to progress[^ref-8]
+- **Crashes:** A Steam user reported in June 2023 that dialogue got stuck and that clicking Fast Forward then crashed the game; others in the thread reported repeated crashes as late as March 2024[^ref-13]. Build 1.0.10 (September 2023) reduced memory use "to prevent game freezing and unexpected game crashes"[^ref-26]
+- **Linux Steam License Issue:** An itch.io user reported that the Linux build launched Steam and complained about a missing license; the developer suspected a stray "SteamSettings.ini" file that "should not be in the itch.io build" and later uploaded updated builds. The user said the game still crashed without that file, and the developer then named a system locale mismatch as the likely cause[^ref-10]
 
 One Steam user reported: "But in every other dialogue between Tilly & another character, I get stuck on one line of text. If I then click on the Fast Forward button at top right, the game crashes. How can I play a game if it constantly crashes?"[^ref-13]
 
@@ -218,7 +221,7 @@ With two critic reviews listed on Metacritic[^ref-15] and 13 Steam user reviews[
 
 The game is described as "the first game in a new series of interactive visual novels set at Hero-U"[^ref-1][^ref-12]. *Ifeyo's Adventure*, featuring the wizard character originally planned for this game, was announced as the next installment[^ref-7][^ref-8]. The Hero-U site lists Ifeyo, a Wizard Apprentice, and Sami as protagonists of the Summer Daze series, each assigned to organize the Harvest Festival[^ref-21].
 
-In his September 16, 2026 BackerKit update, Corey Cole wrote that "we still plan to finish all three games" (*Tilly's Tale*, *Ifeyo's Adventure* and *Sami's Story*), though he called them "an expensive hobby rather than money-making professional productions"[^ref-24]. He said the game takes place "a year after Tilly's Tale, and just after the events of Hero-U: Rogue to Redemption", with Lori Ann Cole as lead writer and designer, and that the principal art for the second and third games and the music for *Ifeyo's Adventure* are done[^ref-24]. He also wrote that *Tilly's Tale* had been updated "a few months ago with improvements to the endgame and faster loading times"[^ref-24].
+In his September 16, 2026 BackerKit update, Corey Cole wrote that "we still plan to finish all three games" (*Tilly's Tale*, *Ifeyo's Adventure* and *Sami's Story*), though he called them "an expensive hobby rather than money-making professional productions"[^ref-24]. He said *Ifeyo's Adventure* takes place "a year after Tilly's Tale, and just after the events of Hero-U: Rogue to Redemption", with Lori Ann Cole as lead writer and designer, and that the principal art for the second and third games and the music for *Ifeyo's Adventure* are done[^ref-24]. Its Steam page lists release as "Q2 2027"[^ref-27]. He also wrote that *Tilly's Tale* had been updated "a few months ago with improvements to the endgame and faster loading times"[^ref-24].
 
 ### Related Publications
 
@@ -274,3 +277,5 @@ Jimmy Maher of The Digital Antiquarian, writing about the Coles' return to game-
 [^ref-23]: [Steam Community – Summer Daze: Tilly's Tale user reviews](https://steamcommunity.com/app/1139490/reviews/) – one reviewer completed the game in roughly 2 hours
 [^ref-24]: [BackerKit – Summer Daze at Hero-U project updates](https://summerdaze.backerkit.com/hosted_preorders/project_updates) – Corey Cole, "What We Did Last Summer... and What We're Doing for Next Summer", September 16, 2026; Ifeyo's Adventure timing, three games, Sami as a Corgi, development time, team size, endgame update, voiceovers
 [^ref-25]: [Kickstarter – Summer Daze at Hero-U (Wayback Machine, December 2019)](https://web.archive.org/web/20191216093500/https://www.kickstarter.com/projects/transolargames/summer-daze-at-hero-u/) – funding period Oct 1 – Nov 5, 2019; 1,639 backers
+[^ref-26]: [Steam News – Summer Daze: Tilly's Tale](https://store.steampowered.com/news/app/1139490) – developer patch notes: Build 1.0.7, Build 1.0.10, 1.1.0, and "endgame improvements June 2, 2026"
+[^ref-27]: [Steam – Summer Daze: Ifeyo's Adventure](https://store.steampowered.com/app/3898030/) – store page, release "Q2 2027"
