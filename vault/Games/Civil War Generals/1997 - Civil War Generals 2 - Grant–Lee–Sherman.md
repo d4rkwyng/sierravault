@@ -10,14 +10,14 @@ series: Civil War Generals
 engine: null
 protagonist: Army Commander (Union or Confederate)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-25'
 description: 'Turn-based hex wargame from Impressions Games and Sierra On-Line (1997), the sequel to Robert E. Lee: Civil War General, letting players fight the American Civil War from either side in both theaters.'
 tags: [1990s, civil-war-generals, impressions-games, sierra, strategy, wargame]
 composer: [Keith Zizza]
 ---
 # Civil War Generals 2: Grant, Lee, Sherman
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -79,7 +79,7 @@ A scenario editor lets players change existing battles or build a battlefield fr
 | PC Gamer US (Feb 1998) | 86% | Keith Sullivan: "a good, competent offering" for casual war and strategy gamers[^ref-66] |
 | GameSpot | 6.7/10 | Michael E.: "a good game, but not a great one"[^ref-30] |
 | Computer Gaming World (Feb 1998, issue 163) | 2/5 | Jim Cobb, "A Pale Shadow": "anything but an improvement"[^ref-83][^ref-67] |
-| Computer Games Strategy Plus | — | Jim Pedicord: "the game the original should have been"[^ref-68] |
+| Computer Games Strategy Plus | 4/5 stars | Jim Pedicord: "the game the original should have been"[^ref-68] |
 | PC Zone (March 1998) | 63/100 | Andrew Wright, per Wikipedia[^ref-65] |
 | PC Magazine (March 24, 1998) | 4/5 | Bertrand C. Emmett, per Wikipedia[^ref-65] |
 
@@ -119,7 +119,8 @@ Computer Gaming World listed the requirements as a 486-66 (Pentium recommended),
 |---------|------|----------|-------|
 | 1.0 | October 6, 1997 | Windows / Windows 16-bit | US release by Sierra On-Line[^ref-64]. Sierra's press index dates its release announcement October 20, 1997[^ref-82] |
 | 1.0.1 patch | After launch (date not documented) | Windows | Fixed the launch bugs and crashes, per GameSpot[^ref-13] |
-| 1.04 patch | 1998 | Windows | "official 1998 patch to update CWG2 to ver 1.04"[^ref-3] |
+| 1.03 patch | Before July 14, 1998 | Windows / Windows 16-bit | Updates and fixes to the editor and single-player game[^ref-87] |
+| 1.04 patch | July 14, 1998 | Windows / Windows 16-bit | AI follows the line-of-sight rule; on Windows 95, games over the World Opponent Network record scores automatically[^ref-87] |
 | German release | June 1, 1998 | Windows | Distributed by HAVAS Interactive Deutschland[^ref-64] |
 | Dice Multimedia | 2003 | Windows | Re-release in France and the Netherlands[^ref-64] |
 
@@ -184,7 +185,7 @@ Civil War Generals 2 is not sold digitally. Searches of GOG's catalog and Steam'
 [^ref-65]: https://en.wikipedia.org/wiki/Grant,_Lee,_Sherman:_Civil_War_Generals_2 - Wikipedia: Grant, Lee, Sherman: Civil War Generals 2 (gameplay section)
 [^ref-66]: https://web.archive.org/web/19991205134554/http://www.pcgamer.com/reviews/254.html - Keith Sullivan, "Civil War Generals II" review, PC Gamer, February 1998 (86%)
 [^ref-67]: https://web.archive.org/web/20000816004906/http://www.gamespot.com/strategy/civgen2/review_cgw.html - Jim Cobb, Computer Gaming World review of Civil War Generals 2, posted December 19, 1997 (via GameSpot)
-[^ref-68]: https://web.archive.org/web/20050428043056/http://www.cdmag.com/articles/007/040/cwg2_review.html - Jim Pedicord, "Civil War Generals 2" review, Computer Games Strategy Plus
+[^ref-68]: https://web.archive.org/web/20050428043056/http://www.cdmag.com/articles/007/040/cwg2_review.html - Jim Pedicord, "Civil War Generals 2" review, Computer Games Strategy Plus (rating shown as an image: four of five stars)
 [^ref-69]: https://web.archive.org/web/19970605212624/http://www.cdmag.com/strategy_vault/impressions_preview/text.html - Scott Udell, "Fewer, better games", Computer Games Strategy Plus (1997)
 [^ref-70]: https://web.archive.org/web/19980214050439/http://sierra.com/info/press/0067.html - Sierra press release, "Impressions Announces Civil War Generals II" (October 20, 1997)
 [^ref-71]: https://web.archive.org/web/20000423152935/http://pc.ign.com/news/5279.html - IGN, "Best-Selling PC Games", week of September 27–October 3, 1998
@@ -203,3 +204,4 @@ Civil War Generals 2 is not sold digitally. Searches of GOG's catalog and Steam'
 [^ref-84]: https://archive.org/details/Computer_Gaming_World_Issue_162 - Computer Gaming World issue 162 (January 1998): cover-disc note and Sierra advertisement for the online "Ultimate Civil War" contest
 [^ref-85]: https://www.mobygames.com/game/39921/the-great-civil-war/ - MobyGames: The Great Civil War (1998), a bundle of Robert E. Lee: Civil War General, Grant - Lee - Sherman: Civil War 2: Generals and The Blue & The Gray
 [^ref-86]: https://sierrachest.com/index.php?a=games&id=157&title=great-civil-war&fld=general - The Sierra Chest: Great Civil War (The), first release 1998, included titles ([Wayback copy](http://web.archive.org/web/20250207055847/https://www.sierrachest.com/index.php?a=games&id=157&title=great-civil-war&fld=general))
+[^ref-87]: https://web.archive.org/web/20011214081525/http://impressionsgames.com/games/cwg2/download/text.html - Impressions Games, official Civil War Generals 2 downloads: 1.03 and 1.04 updates for Windows 95 and Windows 3.1, 1.04 "Posted on 7/14/98"
