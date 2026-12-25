@@ -643,7 +643,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - PGA Championship Golf 1999 Edition|PGA Championship Golf 1999 Edition]] — Last Updated: 2026-12-23
 - **2000** — [[2000 - PGA Championship Golf 2000|PGA Championship Golf 2000]] — Last Updated: 2026-12-24
 - **2000** — [[2000 - PGA Championship Golf 2000 - Titanium Edition|PGA Championship Golf 2000 Titanium Edition]] — Last Updated: 2026-12-14
-- **2001** — [[2001 - PGA Championship Golf - Collector's Edition|PGA Championship Golf Collector's Edition]] — Last Updated: 2026-12-14
+- **2001** — [[2001 - PGA Championship Golf - Collector's Edition|PGA Championship Golf Collector's Edition]] — Last Updated: 2026-12-25
 
 ## Phantasmagoria
 
