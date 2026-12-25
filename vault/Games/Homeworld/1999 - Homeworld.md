@@ -10,14 +10,14 @@ series: Homeworld
 engine: Custom 3D engine (audio mixed with Relic Audio Tool)
 protagonist: Karan S'jet / The Kushan Fleet
 sierra_lineage: Sierra Published
-last_updated: "2026-12-22"
+last_updated: '2026-12-25'
 description: Homeworld is a groundbreaking real-time strategy game released on September
   28, 1999, that revolutionized the RTS genre by introducing fully three-dimensional space combat.
 tags: [1990s, homeworld, sierra, strategy]
 ---
 # Homeworld
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -77,7 +77,7 @@ The game featured two playable factions—Kushan and Taiidan—each with distinc
 
 ### Contemporary Reviews
 
-Homeworld received extraordinary critical acclaim upon release. IGN awarded the game 9.5/10, with reviewer Vincent Lopez declaring: "Welcome to the best game of the year" and "Relic not only tackled space, but may have just changed strategy games forever."[^ref-19] He further proclaimed: "Saying that Homeworld is just a well-done strategy game is like saying that Blade Runner was a nice little Sci-Fi movie."[^ref-19]
+Homeworld received extraordinary critical acclaim upon release. IGN awarded the game 9.5/10, with reviewer Vincent Lopez declaring: "Welcome to the best game of the year" and "Relic not only tackled space, but may have just changed strategy games forever."[^ref-19] The review also said: "Saying that Homeworld is just a well-done strategy game is like saying that Blade Runner was a nice little Sci-Fi movie."[^ref-19]
 
 GameSpot gave the game 9/10, with Michael E. writing: "Homeworld is both an excellent game and one that may well reshape the entire real-time strategy genre."[^ref-15] The review praised the visuals: "Every ship, from the tiny scout fighter to the lumbering heavy cruiser, is amazingly detailed, right down to markings on the hull and individually animated gun turrets."[^ref-15]
 
@@ -126,7 +126,7 @@ The development approach was unconventional—the team built Homeworld as a mult
 - **Lead Artist:** Aaron Kambeitz
 - **Original Music and Lead Sound Design:** Paul Ruskay (Studio X Labs)
 - **Sound Design and Dialogue Editing:** Roger Savoie (Headroom Studios)
-- **Writers:** David J. Williams (story concept); Martin Cirulis and Arinn Dembo, whose credit differs by source. MobyGames lists Cirulis for manual and story (credited as Montgomery E. Crabapple) and Dembo for script, campaign co-design and manual (credited as Marcus Skyler).[^ref-50] Dembo's own website says she and Cirulis "are credited under a joint pseudonym, 'Marcus Skyler'", and describes Cirulis as scripting the campaign and writing most of the manual, with her own contribution being the culture and history of Kharak, including the Soban, Manaan and Paktu Kiith histories.[^ref-55] Wikipedia likewise says Cirulis and Dembo were credited jointly as "Marcus Skyler".[^ref-3]
+- **Writers:** David J. Williams (story concept); Martin Cirulis and Arinn Dembo, whose credit differs by source. MobyGames lists Cirulis for manual and story (credited as Montgomery E. Crabapple) and Dembo for script, campaign co-design and manual (credited as Marcus Skyler).[^ref-50] Dembo's own website says Dembo and Cirulis "are credited under a joint pseudonym, 'Marcus Skyler'", and describes Cirulis as scripting the campaign and writing most of the manual, and gives Dembo's own contribution as the culture and history of Kharak, including the Soban, Manaan and Paktu Kiith histories.[^ref-55] Wikipedia likewise says Cirulis and Dembo were credited jointly as "Marcus Skyler".[^ref-3]
 - **Executive Producer/COO:** Ron Moravek
 - **CFO:** Curtis Terry
 - **Sierra Studios, Producer (Ext. Development):** Jeff Pobst
@@ -163,7 +163,7 @@ During development, Relic said the game would feature five races (Taiidan, Kusha
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | Sept 28, 1999 | Windows | Initial release[^ref-1][^ref-24] |
-| 1.03 | Sept 16, 1999 | Windows | Early fixes[^ref-28] |
+| 1.03 | Sept 16, 1999 | Windows | Early fixes; the listed date precedes the September 28 retail release[^ref-28] |
 | 1.04 | Oct 21, 1999 | Windows | Ship balance adjustments and multiplayer changes[^ref-28] |
 | 1.05 | March 27, 2000 | Windows | Removed "super" and "dancing" scouts; reduced support frigate repair rate[^ref-28] |
 | GOTY Edition | 2000 | Windows | Bundled with strategy guide and soundtrack[^ref-29] |
@@ -189,7 +189,8 @@ A significant bug in Level 7 "Gardens of Kadesh" could make the mission impossib
 
 - **Blade Runner Reference:** The autosave names reference Blade Runner's famous "Tannhäuser Gate" line from Roy Batty's death scene.[^ref-10]
 - **Musical Choice:** The "Return to Kharak" mission features Samuel Barber's "Adagio for Strings," which Garden proposed after hearing it on the radio; because the license fees for that recording were too high, Ruskay had a new recording made by a University of California choir.[^ref-3][^ref-11]
-- **Yes Song:** Rock band Yes created a song called "The Ladder" specifically for the game, which played during the credits.[^ref-10] This was removed from the Remastered version due to licensing issues.[^ref-6]
+- **Choral Recording:** The credits list Samuel Barber's "Agnus Dei" performed by the choir Quire of Voyces, directed by Nathan Kreitzer, with Jeff Hall and [[Mark Seibert]] as engineers.[^ref-50]
+- **Yes Song:** Rock band Yes produced the closing song, "Homeworld (The Ladder)", for the game;[^ref-3] it also opened the band's 1999 album *The Ladder*.[^ref-10][^ref-50] The song was removed from the Remastered version due to licensing issues.[^ref-6]
 - **Artist Tribute:** Captain Elson is named after Peter Elson, a cover artist for the Terran Trade Authority books whose art helped inspire Homeworld's ship designs and art style.[^ref-9]
 - **Voice Actor Connection:** Campbell Lane, who voiced the Narrator and Bentusi, was later cast on the 2003 Battlestar Galactica reboot, playing the Hybrid in the 2007 TV movie *Battlestar Galactica: Razor*.[^ref-9][^ref-54]
 - **Sequel Plans:** The original story for Homeworld 2 was already outlined in 1999 during the first game's development.[^ref-9]
@@ -207,13 +208,13 @@ A significant bug in Level 7 "Gardens of Kadesh" could make the mission impossib
 | Pilot #3 | Jason Wingham[^ref-12] |
 | Additional Voices | Brian Arnold, Tina Savoie, Lucas Wolf[^ref-12] |
 
-*Note on the Fleet Command credit:* MobyGames' transcription of the in-game credits lists the "Voice of Fleet Command" as Heidi Eaves,[^ref-50] while Paul Ruskay's 2015 Kotaku piece names her as Heidi Ernest,[^ref-38] and IMDb lists the role under Heidi Eaves, credited as Heidi Ernest.[^ref-12]
+*Note on the Fleet Command credit:* MobyGames' transcription of the in-game credits lists the "Voice of Fleet Command" as Heidi Eaves,[^ref-50] while Paul Ruskay's 2015 Kotaku piece gives the name as Heidi Ernest,[^ref-38] and IMDb lists the role under Heidi Eaves, credited as Heidi Ernest.[^ref-12]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-Homeworld achieved remarkable commercial success, selling more than 250,000 copies within a few weeks of release[^ref-39] and over 500,000 in its first six months.[^ref-3] It debuted third on Germany's computer game sales chart for October 1999[^ref-3] and earned an ELSPA "Silver" sales award, indicating at least 100,000 copies sold in the United Kingdom.[^ref-40][^ref-3] This success was particularly impressive for a first title from a newly formed studio working in an experimental new genre space.
+Homeworld achieved remarkable commercial success, selling more than 250,000 copies within a few weeks of release[^ref-39] and over 500,000 in its first six months.[^ref-3] United States sales passed 95,000 by the end of 1999, and German sales reached 60,000 by April 2000.[^ref-3] It debuted third on Germany's computer game sales chart for October 1999[^ref-3] and earned an ELSPA "Silver" sales award, indicating at least 100,000 copies sold in the United Kingdom.[^ref-40][^ref-3] This success was particularly impressive for a first title from a newly formed studio working in an experimental new genre space.
 
 ### Awards
 
@@ -331,7 +332,7 @@ Series composer Paul Ruskay created the atmospheric score with minimal resources
 [^ref-23]: [GameSpot – Homeworld Remastered Review](https://archive.today/20170306173625/http://www.gamespot.com/reviews/homeworld-remastered-collection-review/1900-6416056/) – Kevin VanOrd quotes, score
 [^ref-24]: [Sierra Studios – Homeworld Is Gold! (archived)](https://web.archive.org/web/20010119103700/http://www.sierrastudios.com/news/990916.shtml) – Sept 16, 1999 press release: gone gold, shipping September 28
 [^ref-25]: [Metacritic – Homeworld Remastered Collection](https://www.metacritic.com/game/homeworld-remastered-collection/critic-reviews/?platform=pc) – aggregate score
-[^ref-27]: [Gearbox Software – Inside the Box](http://www.gearboxsoftware.com/2013/08/inside-the-box-homeworld/) ([archived](https://web.archive.org/web/20260312082607/https://www.gearboxsoftware.com/2013/08/inside-the-box-homeworld/)) – source code size, development tools
+[^ref-27]: [Gearbox Software – Inside the Box (archived)](https://web.archive.org/web/20260312082607/https://www.gearboxsoftware.com/2013/08/inside-the-box-homeworld/) – source code size, development tools
 [^ref-28]: [GameFAQs – Homeworld In-Depth FAQ](https://gamefaqs.gamespot.com/pc/141615-homeworld/faqs/20042) – patch version dates and changes, system requirements quoted from the readme
 [^ref-29]: [MobyGames – Homeworld GOTY Edition](https://www.mobygames.com/game/2579/homeworld-game-of-the-year-edition/) – GOTY contents, pricing
 [^ref-30]: [PCGamingWiki Community – Homeworld Patch](https://community.pcgamingwiki.com/files/file/65-homeworld-patch/) – v1.05 patch notes
@@ -358,7 +359,7 @@ Series composer Paul Ruskay created the atmospheric score with minimal resources
 [^ref-52]: [Gamasutra – Relic Entertainment Celebrates 15th Anniversary (archived)](https://web.archive.org/web/20161010173251/http://www.gamasutra.com/view/pressreleases/171655/RELIC_ENTERTAINMENTreg_CELEBRATES_15TH_ANNIVERSARY.php) – THQ press release dated June 1, 2012: "Founded in 1997 on a personal credit card and based out of a 1,600 sq. ft. office above a night club"
 [^ref-53]: [Gearbox Publishing – Homeworld Mobile Launches Globally on iOS and Android (archived)](https://web.archive.org/web/20221209233229/https://www.gearboxpublishing.com/press_release/homeworld-mobile-launches-globally-on-ios-and-android/) – October 11, 2022 global launch; free-to-play MMO developed by Stratosphere Games
 [^ref-54]: [IMDb – Battlestar Galactica: Razor (2007), Full Cast & Crew](https://www.imdb.com/title/tt0991178/fullcredits/) – Campbell Lane as the Hybrid
-[^ref-55]: [Arinn Dembo – Early Games (Wayback, December 2016)](https://web.archive.org/web/20161207052509/http://arinndembo.com/early-games/) – Dembo's account of the Homeworld writing credit: she and Martin Cirulis credited under the joint pseudonym "Marcus Skyler"
+[^ref-55]: [Arinn Dembo – Early Games (Wayback, December 2016)](https://web.archive.org/web/20161207052509/http://arinndembo.com/early-games/) – Dembo's account of the Homeworld writing credit: Dembo and Martin Cirulis credited under the joint pseudonym "Marcus Skyler"
 [^ref-56]: [GameSpy – Homeworld review by John Keefer III, 10/22/99 (Wayback, September 2008)](https://web.archive.org/web/20080905044816/http://www.gamespy.com/legacy/reviews/homeworld_a.shtm) – "The visuals are astounding and the gameplay remarkable"; 16 missions; 54 different ship types
 [^ref-57]: [CDMag – Homeworld preview, "Calling all Starbucks", 08/31/1998 (Wayback, February 2005)](https://web.archive.org/web/20050221104409/http://www.cdmag.com/articles/014/025/homeworld_preview.html) – Battlestar Galactica similarities; Garden's "almost a fluke" remark
-[^ref-58]: [Computer Gaming World #188 (March 2000) – Premier Awards](https://archive.org/details/Computer_Gaming_World_Issue_188) – Homeworld review: "a title that deserves CGW's Strategy Game Of The Year award"
+[^ref-58]: [Computer Gaming World #188 (March 2000) – Premier Awards](https://archive.org/details/Computer_Gaming_World_Issue_188) – Strategy Game of the Year write-up: "a title that deserves CGW's Strategy Game Of The Year award"
