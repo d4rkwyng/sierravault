@@ -2,7 +2,7 @@
 title: 'Babylon 5: Into the Fire'
 release_year: 1999
 developer: Yosemite Entertainment
-designer: [Randy Littlejohn, Dan Foy]
+designer: [Marc Hudgins, Dan Foy, Randy Littlejohn]
 publisher: Sierra Entertainment
 genre: Space Combat
 platforms: [Windows]
@@ -10,7 +10,7 @@ series: Babylon 5
 engine: Proprietary (patent-pending inertial flight mode)
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-20'
+last_updated: '2026-12-25'
 composer: [Christopher Franke, Victor Crews]
 description: 'Babylon 5: Into the Fire was a space combat simulator developed by Yosemite
   Entertainment and published by Sierra Entertainment, based on the Babylon 5 television
@@ -19,7 +19,7 @@ tags: [1990s, babylon-5, sierra]
 ---
 # Babylon 5: Into the Fire
 
-<small style="color: gray">Last updated: December 20, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -27,11 +27,11 @@ Babylon 5: Into the Fire was an ambitious space combat simulator developed by Yo
 
 Development began in 1998[^ref-5] with the goal of creating what Sierra described as a "self-evolving universe" that would allow players to experience the major conflicts of the Babylon 5 timeline[^ref-3]. The game utilized ships based on the television show's original digital models, created in Lightwave 3D but optimized with lower polygon counts for real-time gameplay[^ref-1]. Sierra cited figures of up to 1,000 simultaneous ships in some battles[^ref-1], with over 60 unique ship models from Earth Alliance and alien factions[^ref-3][^ref-5].
 
-Tragically, despite being approximately 65% complete[^ref-1][^ref-16], with live-action footage already filmed with the primary cast[^ref-2][^ref-4], the game was cancelled on September 21, 1999[^ref-2][^ref-18] (MobyGames gives the date as 20 September 1999[^ref-25]), as part of Sierra's corporate reorganization—one of four titles IGN reported Sierra dropping as it laid off more than 100 people (Wired put the figure at 105, matching Sierra's announcement as quoted on Usenet)[^ref-16][^ref-17][^ref-24]. The development team was laid off, and the project was shelved just months before its intended late spring 2000 release[^ref-25][^ref-1]. A beta build dated September 1999 surfaced online in 2014, fifteen years after the cancellation[^ref-1].
+Tragically, despite being approximately 65% complete[^ref-1][^ref-16], with live-action footage already filmed with the primary cast[^ref-2][^ref-4], the game was cancelled on September 21, 1999[^ref-27][^ref-2][^ref-18] (MobyGames gives the date as 20 September 1999[^ref-25]), as part of Sierra's corporate reorganization—one of four titles IGN reported Sierra dropping as it laid off more than 100 people (Wired put the figure at 105, matching Sierra's announcement as quoted on Usenet)[^ref-16][^ref-17][^ref-24]. The development team was laid off, and the project was shelved just months before its intended late spring 2000 release[^ref-25][^ref-1]. A beta build dated September 1999 surfaced online in 2014, fifteen years after the cancellation[^ref-1].
 
 > [!info]- Game Info
 > **Developer:** Yosemite Entertainment[^ref-1]
-> **Designer:** Randy Littlejohn[^ref-2]; Dan Foy (credited as principal designer by Abandonware France)[^ref-1]
+> **Designer:** Marc Hudgins (head designer), Dan Foy (technical designer), Randy Littlejohn (co-designer)[^ref-26]
 > **Writers:** Randy Littlejohn, [[Christy Marx]][^ref-2]
 > **Lead Programmer:** Dan Foy[^ref-16]
 > **Publisher:** Sierra Entertainment[^ref-1]
@@ -91,7 +91,7 @@ The project originated from a partnership between Sierra and Warner Bros., which
 
 Development began in earnest in 1998, with the team utilizing the same 3D models created for the television series' special effects, albeit with reduced polygon counts for real-time gameplay[^ref-1]. Series creator J. Michael Straczynski had input on all game elements, ensuring authenticity to the Babylon 5 universe[^ref-1]. The game's 100-page script was written by Randy Littlejohn and [[Christy Marx]], who had written the first-season episode "Grail" of the television series[^ref-1][^ref-2].
 
-Sources disagree on who held the lead design role. The Babylon 5 Fandom wiki lists Randy Littlejohn as Designer[^ref-2]. Abandonware France says "Le concepteur principal d'Into the Fire était Dan Foy" (the principal designer of Into the Fire was Dan Foy), a longtime Sierra programmer and one of the authors of the SCI engine, "assisted" by Randy Littlejohn and Christy Marx, "qui se chargeaient des scripts intermédiaires" (who handled the intermediate scripts)[^ref-1]. Wired, for its part, describes Foy as the game's lead programmer[^ref-16].
+Sources disagree on who held the lead design role. Sierra's own *InterAction* magazine (Spring 1999) wrote that "The head designer is Marc Hudgins", with Dan Foy as technical designer and Randy Littlejohn as co-designer[^ref-26]. The Babylon 5 Fandom wiki lists Randy Littlejohn as Designer[^ref-2]. Abandonware France says "Le concepteur principal d'Into the Fire était Dan Foy" (the principal designer of Into the Fire was Dan Foy), a longtime Sierra programmer and one of the authors of the SCI engine, "assisted" by Randy Littlejohn and Christy Marx, "qui se chargeaient des scripts intermédiaires" (who handled the intermediate scripts)[^ref-1]. Wired, for its part, describes Foy as the game's lead programmer[^ref-16].
 
 Jimmy Maher of The Digital Antiquarian says the game was "[c]reated with heavy input from Christy Marx" and that it "got to within a few months of completion, got as far as having the box art prepared" before its cancellation in late 1999[^ref-9]. He quotes its pitch as promising "a brilliant modular refit job on nearly five hours of [television composer] Christopher Franke's music"[^ref-9].
 
@@ -100,7 +100,9 @@ In February 1999, the development team was relocated to Bellevue, Washington as 
 By E3 1999, a playable demo was shown that demonstrated the game's potential[^ref-1]. After the cancellation, Wired reported that lead programmer Dan Foy described the game as 65 percent complete, with the engine "pretty much done" but artificial intelligence and some missions still needing work[^ref-16].
 
 **Development Credits:**[^ref-1][^ref-2][^ref-16]
-- **Designer:** Randy Littlejohn (Fandom wiki); Dan Foy (principal designer per Abandonware France)
+- **Head Designer:** Marc Hudgins[^ref-26]
+- **Technical Designer:** Dan Foy[^ref-26] (principal designer per Abandonware France[^ref-1])
+- **Co-designer:** Randy Littlejohn[^ref-26]
 - **Lead Programmer:** Dan Foy
 - **Writers:** Randy Littlejohn, [[Christy Marx]]
 - **Composer:** Christopher Franke, Victor Crews
@@ -231,3 +233,5 @@ Into the Fire was never released or sold. An unfinished alpha leaked online in 2
 [^ref-23]: [IndieDB – Space Dream Factory](https://www.indiedb.com/company/space-dream-factory) – "Danger & Opportunity" listed as released 2003; the team later fell apart
 [^ref-24]: [alt.babylon5.uk – "B5 game DEAD!" (22 Sep 1999)](https://groups.google.com/g/alt.babylon5.uk/c/2atrocFoKUU) – Usenet quote of Sierra's announcement: Babylon 5 among cancelled titles, loss of 105 jobs
 [^ref-25]: [MobyGames – Babylon 5: Into the Fire](https://www.mobygames.com/game/263647/babylon-5-into-the-fire/) – game description states it "was cancelled on 20 September 1999"
+[^ref-26]: [InterAction, Spring 1999 (Internet Archive)](https://archive.org/details/038_interaction_volume_12_number_1_spring_1999) – Sierra's magazine on the game's creative team: head designer, technical designer, co-designer and writers
+[^ref-27]: [Sierra Studios – Babylon 5: Into the Fire Cancelled (September 23, 1999, archived)](https://web.archive.org/web/19991012141423/http://sierrastudios.com:80/games/babylon5/index.html) – "was cancelled Tuesday as part of a company-wide restructuring effort"
