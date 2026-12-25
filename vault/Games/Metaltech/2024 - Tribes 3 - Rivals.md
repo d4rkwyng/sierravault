@@ -9,13 +9,13 @@ series: Tribes
 engine: Unreal Engine 5
 protagonist: null
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-23'
+last_updated: '2026-12-25'
 description: "Tribes 3: Rivals is a 2024 first-person shooter continuing the Tribes series, developed by Prophecy Games using Unreal Engine 5."
 tags: [2020s, fps, multiplayer, tribes, dynamix]
 ---
 # Tribes 3: Rivals
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -62,7 +62,7 @@ Players choose from three armor classes:[^ref-26]
 - **Medium:** The most balanced and versatile class[^ref-26]
 - **Heavy:** The most durable class, with some of the hardest-hitting weapons[^ref-26]
 
-There are six perks: Pathfinder, Sentinel, Raider, Technician, Doombringer and Juggernaut.[^ref-26] Weapon and equipment categories include spinfusors, launchers, grenades, packs, shields, a sniper rifle, a pistol and a shotgun, the chain gun and the shocklance.[^ref-26] All weapons fire projectiles except the shotgun and shocklance, which are hitscan.[^ref-26]
+There are six perks: Pathfinder, Sentinel, Raider, Technician, Doombringer and Juggernaut.[^ref-26] Weapon and equipment categories include spinfusors, launchers, grenades, packs, shields, a sniper rifle, a pistol and a shotgun, the chain gun and the shocklance.[^ref-26] A Plasma Gun was added in April 2024.[^ref-40] All weapons fire projectiles except the shotgun and shocklance, which are hitscan.[^ref-26]
 
 ### Maps and Modes
 
@@ -74,7 +74,8 @@ The official guide lists seven maps: Katabatic, Wavemist, DryDock, Dangerous Cro
 - Shooting range
 - Tutorial
 - Custom lobbies with adjustable team sizes, physics and settings
-- Team Deathmatch in custom lobbies on the smaller Honor Dome, Ice Dome and Magma Dome maps
+- 4v4 Team Deathmatch on small arena maps (Honor Dome, Ice Dome and Magma Dome), in the main Play screen since March 2024[^ref-39]
+- HonorBall, added in April 2024[^ref-40]
 
 Vehicles were not included during Early Access.[^ref-26]
 
@@ -184,13 +185,13 @@ The game is still sold in Early Access on Steam.[^ref-5] The official website st
 [^ref-30]: [IGN – Tribes 3: Rivals Fully Revealed, Screenshots and Gameplay Shown](https://www.ign.com/articles/tribes-3-rivals-fully-revealed-screenshots-and-gameplay-shown) – Wesley Yin-Poole, November 29, 2023; reveal, 5v5, planned platforms, Prophecy's founding and spin-off from Hi-Rez
 [^ref-31]: [Rock Paper Shotgun – Notes from the Tribes 3: Rivals playtest – it's fun, but is it Tribes?](https://www.rockpapershotgun.com/notes-from-the-tribes-3-rivals-playtest-its-fun-but-is-it-tribes) – James Archer, December 12, 2023; alpha playtest impressions
 [^ref-32]: [IGN – Tribes 3: Rivals Hands-On – Can This Old-School FPS Reinvent Itself?](https://www.ign.com/articles/tribes-3-rivals-hands-on-can-this-old-school-fps-reinvent-itself) – Travis Northup, December 6, 2023 (updated December 13, 2023); alpha hands-on
-[^ref-33]: [Steam – TRIBES 3: Rivals: Early Access Announcement/FAQ](https://store.steampowered.com/news/app/2687970/view/5688680204375611223) – Prophecy Games, March 2, 2024; Early Access date, pricing, modes, platforms, server regions
-[^ref-34]: [Steam – Giving Back to TRIBES 3 & Starsiege: Deadzone Players](https://store.steampowered.com/news/app/2687970/view/5842939267307358530) – Prophecy Games, June 26, 2024; "limited updates", development-focus statement, Ultra Strikers credits
-[^ref-35]: [Steam – TRIBES 3: Rivals: Moonrise Patch Notes](https://store.steampowered.com/news/app/2687970/view/6890025005364705779) – Prophecy Games, June 17, 2024; Moonrise map, NVIDIA Reflex, friendly-fire mutator
+[^ref-33]: [Steam – TRIBES 3: Rivals: Early Access Announcement/FAQ](https://store.steampowered.com/news/app/2687970/view/4156330431175830305) – Prophecy Games, March 2, 2024; Early Access date, pricing, modes, platforms, server regions
+[^ref-34]: [Steam – Giving Back to TRIBES 3 & Starsiege: Deadzone Players](https://store.steampowered.com/news/app/2687970/view/4252042698953314184) – Prophecy Games, June 26, 2024; "limited updates", development-focus statement, Ultra Strikers credits
+[^ref-35]: [Steam – TRIBES 3: Rivals: Moonrise Patch Notes](https://store.steampowered.com/news/app/2687970/view/7075798737620650540) – Prophecy Games, June 17, 2024; Moonrise map, NVIDIA Reflex, friendly-fire mutator
 [^ref-36]: [MobyGames – Tribes III: Rivals](https://www.mobygames.com/game/219378/tribes-iii-rivals/) – Windows release 2024-03-12; developed and published by Prophecy Games, Inc.
-[^ref-37]: [Steam – TRIBES 3: Rivals: Steam Next Fest Demo & Patch Notes](https://store.steampowered.com/news/app/2687970/view/5582843074956393359) – Prophecy Games, February 5, 2024; free Next Fest demo
-[^ref-39]: [Steam – QOL/DLC Update Patch Notes](https://store.steampowered.com/news/app/2687970/view/5686430301719310320) – Prophecy Games, March 21, 2024; 4x4 Team Deathmatch queue, first-time voice chat, language and region select
-[^ref-40]: [Steam – Plasma Gun/Honor Ball Update](https://store.steampowered.com/news/app/2687970/view/5756237364309827548) – Prophecy Games, April 5, 2024; Plasma Gun and HonorBall game mode released
-[^ref-41]: [Steam – 4/5 Emergency Patch](https://store.steampowered.com/news/app/2687970/view/5756237364312960788) – Prophecy Games, April 5, 2024; 12v12 CTF server crash fix, Plasma Gun on Heavy loadouts
-[^ref-42]: [Steam – April Patch Update](https://store.steampowered.com/news/app/2687970/view/5759616966683054465) – Prophecy Games, April 30, 2024; developer notice that the upcoming patch was pushed back
+[^ref-37]: [Steam – TRIBES 3: Rivals: Steam Next Fest Demo & Patch Notes](https://store.steampowered.com/news/app/2687970/view/4035856766971095834) – Prophecy Games, February 5, 2024; free Next Fest demo
+[^ref-39]: [Steam – QOL/DLC Update Patch Notes](https://store.steampowered.com/news/app/2687970/view/4134940230102686849) – Prophecy Games, March 21, 2024; 4x4 Team Deathmatch queue, first-time voice chat, language and region select
+[^ref-40]: [Steam – Plasma Gun/Honor Ball Update](https://store.steampowered.com/news/app/2687970/view/4204747292686906805) – Prophecy Games, April 5, 2024; Plasma Gun and HonorBall game mode released
+[^ref-41]: [Steam – 4/5 Emergency Patch](https://store.steampowered.com/news/app/2687970/view/4204747292690004348) – Prophecy Games, April 5, 2024; 12v12 CTF server crash fix, Plasma Gun on Heavy loadouts
+[^ref-42]: [Steam – April Patch Update](https://store.steampowered.com/news/app/2687970/view/4201371495622063032) – Prophecy Games, April 30, 2024; developer notice that the upcoming patch was pushed back
 [^ref-43]: [SteamDB – Tribes 3: Rivals Charts](https://steamdb.info/app/2687970/charts/) – player counts; all-time peak 890 on 12 March 2024
