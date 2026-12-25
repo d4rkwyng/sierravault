@@ -7,16 +7,16 @@ first_release: 1992
 last_release: 2023
 total_games: 12
 genre: "City-Building Strategy"
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 ---
 
 # City Builders Series
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
-The City Builders series, which Wikipedia calls the **City Building** series, is a line of historical city-building games developed by [[Impressions Games]], BreakAway Games and Tilted Mill Entertainment and mostly published by Sierra.[^ref-1] It began in 1992 with *Caesar* and covers four ancient civilizations: Roman, Egyptian, Greek and Chinese.[^ref-1] Wikipedia counts twelve games, including expansion packs, from *Caesar* (1992) to the remake *Pharaoh: A New Era* (2023).[^ref-1] Indie city-builders such as *Nebuchadnezzar* have been compared to the series, especially *Pharaoh*.[^ref-17]
+The City Builders series, which Wikipedia calls the **City Building** series, is a line of historical city-building games developed by [[Impressions Games]], BreakAway Games and Tilted Mill Entertainment and mostly published by Sierra.[^ref-1] It began in 1992 with *Caesar* and covers four ancient civilizations: Roman, Egyptian, Greek and Chinese.[^ref-1] Wikipedia counts twelve games, including expansion packs, from *Caesar* (1992) to the remake *Pharaoh: A New Era* (2023).[^ref-1] The indie city-builder *Nebuchadnezzar* has been compared to the series, especially *Pharaoh*.[^ref-17]
 
 [[David Lester]] founded Impressions Games, and Sierra owned the studio from 1995 to 2004.[^ref-18] Lester designed [[1992 - Caesar|Caesar]] (1992), which [[Simon Bradbury]] programmed; Lester and Bradbury held the same roles on *Caesar III* (1998).[^ref-5][^ref-7]
 
@@ -45,9 +45,9 @@ The two *Children of the Nile* games have no SierraVault pages yet; Wikipedia li
 
 ## Impressions under Sierra: Caesar III through Emperor (1998–2002)
 
-The developers of [[1998 - Caesar III|Caesar III]] (1998) designed it in response to critiques of its predecessor, adding branching missions, a merged map for city-building and combat, and a "walker" mechanic through which citizens affect their surroundings.[^ref-7] It is still sold on GOG.com.[^ref-8]
+The developers of [[1998 - Caesar III|Caesar III]] (1998) designed it in response to critiques of its predecessor, adding branching missions, a merged map for city-building and combat, and a "walker" mechanic through which citizens affect their surroundings;[^ref-7] some *Caesar II* buildings had already sent walkers out onto the roads.[^ref-45] *Caesar III* is still sold on GOG.com.[^ref-8]
 
-[[1999 - Pharaoh|Pharaoh]] (1999), designed by [[Chris Beatrice]], moved the formula to Ancient Egypt and follows the order of major events in Egyptian history, including monument construction.[^ref-9][^ref-19] Its expansion, [[2000 - Cleopatra - Queen of the Nile|Cleopatra: Queen of the Nile]] (2000), was developed by BreakAway Games and extended the main campaign into the Hellenistic period.[^ref-9] MobyGames credits Charles Kibler as its designer.[^ref-20]
+[[1999 - Pharaoh|Pharaoh]] (1999), designed by [[Chris Beatrice]], moved the formula to Ancient Egypt and follows the order of major events in Egyptian history, including monument construction.[^ref-9][^ref-19] Its expansion, [[2000 - Cleopatra - Queen of the Nile|Cleopatra: Queen of the Nile]] (2000), was developed by BreakAway Games with Impressions Games[^ref-20] and extended the main campaign into the Hellenistic period.[^ref-9] MobyGames credits Charles Kibler as its designer.[^ref-20]
 
 [[2000 - Zeus - Master of Olympus|Zeus: Master of Olympus]] (2000), designed by [[Chris Beatrice]], moved to Ancient Greece: monsters from Greek mythology arrive as disasters that the player usually handles by hiring the right hero, and well-worshipped gods bless the city.[^ref-10] Its expansion, [[2001 - Poseidon - Master of Atlantis|Poseidon: Master of Atlantis]] (2001), was designed by Tony Leier.[^ref-21]
 
@@ -59,18 +59,19 @@ Former Impressions lead designer and general manager [[Chris Beatrice]] co-found
 
 ## Pharaoh: A New Era (2023)
 
-Triskell Interactive pitched a city-building game to Dotemu, which asked whether it would remake a City Building game; Triskell chose *Pharaoh*, and Dotemu licensed it from Activision.[^ref-14] Dotemu released [[2023 - Pharaoh - A New Era|Pharaoh: A New Era]] on February 15, 2023, as a remake of *Pharaoh* and its *Cleopatra* expansion.[^ref-14][^ref-13] It scored 76/100 on Metacritic.[^ref-14]
+Triskell Interactive came to Dotemu looking for a publisher for its next city builder. It did not fit Dotemu's editorial line, Cyrille Imbert of Dotemu recalled, so Imbert asked for the team's favorite city builder. They answered *Pharaoh*, and Imbert asked whether they would remake it if Dotemu could get the license.[^ref-26] Dotemu licensed it from Activision.[^ref-14] Dotemu released [[2023 - Pharaoh - A New Era|Pharaoh: A New Era]] on February 15, 2023, as a remake of *Pharaoh* and its *Cleopatra* expansion.[^ref-14][^ref-13] It scored 76/100 on Metacritic.[^ref-14]
 
 ## Legacy
 
 - *Immortal Cities: Children of the Nile* (2004) and *Alexandria* (2008) — Tilted Mill's entries, counted in the series by Wikipedia.[^ref-1]
 - *Pharaoh: A New Era* (2023) — licensed remake.[^ref-14]
 - *Nebuchadnezzar* — city-builder by Nepos Games, compared to the series, "especially the fourth entry, Pharaoh".[^ref-17]
+- *Julius* and *Augustus* — open-source re-implementations of *Caesar III*.[^ref-46][^ref-47]
 - *Theos: Cities of Myth* — announced June 1, 2026 by publisher Dotemu and *Pharaoh: A New Era* developer Triskell Interactive as a Greek-mythology city builder and "a modern homage to the greatest city builders released in the aughts"; the release says *Pharaoh: A New Era*'s building tools return in it. It is a new game, not an entry in the original series.[^ref-43] It was released on Steam on November 4, 2026.[^ref-44]
 
 ## Playing Today
 
-A New Era is a 2023 remake of *Pharaoh* and its *Cleopatra* expansion (see above); the others are the original releases, sold on one or both stores.
+A New Era is a 2023 remake of *Pharaoh* and its *Cleopatra* expansion (see above), and *Children of the Nile* is sold in its later *Enhanced Edition*;[^ref-34][^ref-40] the others are the original games, sold on one or both stores.
 
 | Game | GOG | Steam |
 |------|-----|-------|
@@ -134,3 +135,6 @@ A New Era is a 2023 remake of *Pharaoh* and its *Cleopatra* expansion (see above
 [^ref-42]: [Steam — Pharaoh: A New Era](https://store.steampowered.com/app/1351080/) — store page; Triskell Interactive / Dotemu; February 15, 2023
 [^ref-43]: [Cosmocover — Dotemu Announces Greek Pantheon-Themed Strategic City Builder Theos: Cities of Myth, Launching on PC in 2026](https://www.cosmocover.com/newsroom/dotemu-announces-greek-pantheon-themed-strategic-city-builder-theos-cities-of-myth-launching-on-pc-in-2026/) — press release, June 1, 2026: "Pharaoh: A New Era developer Triskell Interactive"; "A New Era's acclaimed suite of building tools also returns"
 [^ref-44]: [Steam — Theos: Cities Of Myth](https://store.steampowered.com/app/3002130/Theos_Cities_Of_Myth/) — release date Nov 4, 2026; developer Triskell Interactive; publisher Dotemu
+[^ref-45]: [Caesar II FAQ (caesar2.com)](https://www.caesar2.com/caesar-ii-faq/) — "Walker-producing structures: Those that send walkers out onto adjacent roads"
+[^ref-46]: [GitHub — Julius](https://github.com/bvschaik/julius) — "An open source re-implementation of Caesar III"
+[^ref-47]: [GitHub — Augustus](https://github.com/Keriew/augustus) — "An open source re-implementation of Caesar III"

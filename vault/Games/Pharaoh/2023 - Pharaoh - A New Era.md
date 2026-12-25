@@ -170,6 +170,7 @@ Reviewers praised the art for staying faithful to the original. Gamepressure sai
 
 ## See Also
 
+- [[City Builders Series]]
 - [[1998 - Caesar III|Caesar III]] (1998)
 - [[1999 - Pharaoh|Pharaoh]] (1999) — Original game
 - [[2000 - Cleopatra - Queen of the Nile|Cleopatra: Queen of the Nile]] (2000) — Original expansion
