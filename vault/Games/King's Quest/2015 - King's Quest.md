@@ -10,7 +10,7 @@ series: King's Quest
 engine: Unreal Engine 3
 protagonist: Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-25'
 description: King's Quest is a 2015 episodic adventure game developed by The Odd Gentlemen
   and published by Activision under the revived Sierra Entertainment brand, in which an
   elderly King Graham tells his granddaughter Gwendolyn stories of his youthful adventures.
@@ -18,7 +18,7 @@ tags: [2010s, adventure, king-s-quest, sierra]
 ---
 # King's Quest
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 King's Quest is a 2015 episodic adventure game developed by The Odd Gentlemen and published by [[Activision]] under the revived Sierra Entertainment brand for Windows, PlayStation 3, PlayStation 4, Xbox 360, and Xbox One[^ref-1][^ref-3][^ref-13].
@@ -109,14 +109,14 @@ According to Metacritic aggregate scores, the individual chapters received the f
 - PlayStation 4: 79/100 (10 reviews)
 - Xbox One: 80/100 (8 reviews)
 
-**Chapter 4: Snow Place Like Home** received mixed reviews with Destructoid's Chris Carter giving it 9/10, while PlayStation Lifestyle's Chandler Wood gave it 5.5/10, being happy with "some great cultural references" but criticizing the "cold and dull environment" and "boring and dated puzzle design"[^ref-1].
+**Chapter 4: Snow Place Like Home** received mixed reviews with Destructoid's Chris Carter giving it 9/10, while PlayStation Lifestyle's Chandler Wood gave it 5.5/10, being happy with "some great cultural references" but criticizing the "cold and dull environment" and "boring and dated puzzle design"[^ref-1]. An archived 2017 copy of the PlayStation Lifestyle review shows the 5.5[^ref-30]; the live page now shows 6.
 
 **Chapter 5: The Good Knight** received generally positive reviews with Destructoid's Chris Carter giving it 8.5/10, while PlayStation Lifestyle praised its exploration of "deep subjects of mortality, life accomplishments, and what we leave behind" and awarded it 8/10[^ref-1]. On Metacritic, the PlayStation 4 version of Chapter 4 scored 67/100 and that of Chapter 5 scored 78/100[^ref-1].
 
 ### Modern Assessment
 The Complete Collection holds a MobyScore of 7.5/10 from 15 votes (as of October 2026)[^ref-3].
 
-On Steam, the game holds a "Very Positive" rating (89% of 2,290 English-language user reviews, as of November 11, 2026)[^ref-17]. Chapter 1: A Knight to Remember is free to play on Steam[^ref-17].
+On Steam, the game holds a "Very Positive" rating (89% of 2,290 English-language user reviews, as of November 11, 2026)[^ref-17]. Chapter 1: A Knight to Remember is free to play on Steam[^ref-17]. It cost $9.99 at launch[^ref-31] and became free on Steam in May 2016[^ref-32].
 
 - **Steam:** Very Positive (89% of 2,290 English reviews, Nov 11, 2026)[^ref-17]
 - **MobyGames:** 7.5/10 MobyScore (15 votes, Oct 2026)[^ref-3]
@@ -180,13 +180,13 @@ The game blends traditional adventure-game mechanics with choice-driven storytel
 ### Version History
 | Release | Date | Platforms | Notes |
 |---------|------|-----------|-------|
-| Chapter 1: A Knight to Remember | July 28, 2015 (Windows, PlayStation 3, PlayStation 4); July 29, 2015 (Xbox 360, Xbox One) | Windows, PS3, PS4, Xbox 360, Xbox One | Free base game on Steam[^ref-1][^ref-17][^ref-28] |
+| Chapter 1: A Knight to Remember | July 28, 2015 (Windows, PlayStation 3, PlayStation 4); July 29, 2015 (Xbox 360, Xbox One) | Windows, PS3, PS4, Xbox 360, Xbox One | $9.99 at launch[^ref-31]; free on Steam since May 2016[^ref-32]. Activision announced July 29 for Xbox[^ref-33], as MobyGames and Wikipedia list[^ref-1][^ref-28], but the launch press release promised Xbox "later today" on release day[^ref-31] |
 | Chapter 2: Rubble Without a Cause | December 15, 2015 (Steam) | Windows and consoles | Paid DLC on Steam[^ref-27]; Wikipedia lists Windows as December 16, 2015[^ref-1] |
 | Chapter 3: Once Upon a Climb | April 26, 2016 (Steam) | Windows and consoles | Paid DLC on Steam[^ref-27][^ref-1] |
 | Chapter 4: Snow Place Like Home | September 27, 2016 (Steam) | Windows and consoles | Paid DLC on Steam[^ref-27][^ref-1] |
 | Chapter 5: The Good Knight | October 25, 2016 (Steam) | Windows and consoles | Paid DLC on Steam[^ref-27][^ref-1] |
 | Epilogue | December 20, 2016 | Complete Collection edition | Included only in the Complete Collection[^ref-1] |
-| The Complete Collection | MobyGames lists it under Chapter I's dates (July 28, 2015 for Windows, PS3 and PS4; July 29, 2015 for Xbox One) | Windows, PS3, PS4, Xbox One | Listed under its own MobyGames entry[^ref-3] |
+| The Complete Collection | MobyGames lists it under Chapter I's dates (July 28, 2015 for Windows, PS3 and PS4; July 29, 2015 for Xbox One)[^ref-3]; disc edition announced for October 25, 2016[^ref-34] | Windows, PS3, PS4, Xbox One[^ref-3], Xbox 360[^ref-35] | Sold as a digital bundle from launch[^ref-31]; discs for PS4, Xbox One and Xbox 360 only[^ref-34] |
 
 ## Downloads
 
@@ -243,3 +243,9 @@ This game is not available on GOG[^ref-7].
 [^ref-27]: Steam chapter pages – [Chapter 2](https://store.steampowered.com/app/360270/) (Dec 15, 2015), [Chapter 3](https://store.steampowered.com/app/360280/) (Apr 26, 2016), [Chapter 4](https://store.steampowered.com/app/373490/) (Sep 27, 2016), [Chapter 5](https://store.steampowered.com/app/373491/) (Oct 25, 2016) – release dates as shown on each store page
 [^ref-28]: [MobyGames – King's Quest: Chapter I - A Knight to Remember](https://www.mobygames.com/game/74032/kings-quest-chapter-i-a-knight-to-remember/) – Chapter 1 entry, Windows/PS3/PS4 July 28, 2015 and Xbox 360/Xbox One July 29, 2015
 [^ref-29]: [Wikipedia – Loretta Devine](https://en.wikipedia.org/wiki/Loretta_Devine) – filmography lists her as "Muriel Hobblepot" in the King's Quest (2015) video game
+[^ref-30]: [PlayStation LifeStyle – King's Quest Chapter 4 review, October 4, 2016 (Wayback Machine, August 14, 2017)](https://web.archive.org/web/20170814214938/http://www.playstationlifestyle.net/2016/10/04/kings-quest-chapter-4-review-the-cold-shoulder-ps4/) – score 5.5
+[^ref-31]: [Action Figure Insider – Sierra press release, "The Debut Chapter of King's Quest from Sierra Is Now Available"](https://www.actionfigureinsider.com/the-debut-chapter-of-kings-quest-from-sierra-is-now-available/) – $9.99 launch price, platforms, Complete Collection bundle
+[^ref-32]: [Steam – King's Quest - Chapter 1 Now Available For Free](https://store.steampowered.com/oldnews/21908) – May 18, 2016 (UTC)
+[^ref-33]: [Activision Blog – King's Quest: A Knight to Remember Launches July 28](https://blog.activision.com/more-games/archives/kings-quest-a-knight-to-remember-launches-july-28) – PS4, PS3 and PC July 28; Xbox One and Xbox 360 July 29
+[^ref-34]: [PlayStation LifeStyle – King's Quest Chapter 5 and Complete Collection retail release, October 14, 2016](https://www.playstationlifestyle.net/2016/10/14/kings-quest-chapter-5-complete-retail-collection-release-october-25) – disc edition for PS4, Xbox One and Xbox 360
+[^ref-35]: [Xbox Wire – King's Quest Chapter 5: The Good Knight Is Now Available for Xbox, October 25, 2016](https://news.xbox.com/en-us/2016/10/25/kings-quest-chapter-5-the-good-knight-is-now-available-for-xbox/) – Complete Collection sold for Xbox One and Xbox 360

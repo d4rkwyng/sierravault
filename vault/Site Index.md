@@ -536,7 +536,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI: Heir Today, Gone Tomorrow]] — Last Updated: 2026-12-10
 - **1994** — [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII: The Princeless Bride]] — Last Updated: 2026-12-08
 - **1998** — [[1998 - King's Quest - Mask of Eternity|King's Quest: Mask of Eternity]] — Last Updated: 2026-12-10
-- **2015** — [[2015 - King's Quest|King's Quest]] — Last Updated: 2026-12-05
+- **2015** — [[2015 - King's Quest|King's Quest]] — Last Updated: 2026-12-25
 
 ## Krondor
 
