@@ -1,7 +1,7 @@
 ---
 title: "Sierra Deaths"
 type: guide
-last_updated: "2026-12-14"
+last_updated: "2026-12-25"
 ---
 # The Art of Dying: A Celebration of Sierra's Creative Deaths
 
@@ -10,11 +10,11 @@ last_updated: "2026-12-14"
 
 ## The Philosophy of "Learning by Dying"
 
-Sierra On-Line adventure games became legendary for two things: groundbreaking storytelling and the remarkable number of ways players could meet their untimely demise. Unlike modern games with forgiving checkpoints and gentle tutorials, Sierra embraced death as both gameplay mechanic and entertainment.
+Sierra On-Line's adventure games could kill the player in a great many ways, and the comic series turned those deaths into jokes.
 
-This wasn't cruelty—it was a design philosophy. As Scott Murphy later recalled, "Sierra was in a mindset where everything was medieval and it was all fairly serious."[^ref-22] As he told an interviewer, he wanted something different: "What if this guy was just your average Joe, forced into the hero role? He gets lucky sometimes, and does the right thing, but he's nobody special."[^ref-1] The result? Games where exploring every wrong choice became as enjoyable as finding the right one.
+Scott Murphy later recalled that when Space Quest began, "Sierra was in a mindset where everything was medieval and it was all fairly serious. I wanted to do a game that was more fun. We even liked the idea of 'fun death'!"[^ref-22] Murphy described the hero to an interviewer: "What if this guy was just your average Joe, forced into the hero role? He gets lucky sometimes, and does the right thing, but he's nobody special."[^ref-1]
 
-The universal advice for Sierra games became a mantra: **"Save early and often!"** One Leisure Suit Larry 2 walkthrough credits the line to *The Official Book of Leisure Suit Larry*.[^ref-23]
+The standard advice was **"Save early and often!"** One Leisure Suit Larry 2 walkthrough credits the line to *The Official Book of Leisure Suit Larry*.[^ref-23]
 
 ## Deaths by Series
 
@@ -24,9 +24,9 @@ The Space Quest series perfected the art of the humorous death, with Roger Wilco
 
 **Notable Death Mechanics:**
 - [[1986 - Space Quest - The Sarien Encounter|Space Quest I]] established the series' identity with sardonic humor where "at least if you do something wrong, it tends to garner a chuckle"[^ref-6]
-- [[1987 - Space Quest II - Vohaul's Revenge|Space Quest II]] featured memorable deaths including being squished into a pancake by a floor waxer and causing a methane explosion by lighting a lighter in the bathroom[^ref-28]
+- [[1987 - Space Quest II - Vohaul's Revenge|Space Quest II]] featured memorable deaths including being squished into a pancake by a floor waxer and causing a methane explosion by lighting a lighter in the bathroom[^ref-28]. One generic message was cut before release: "Thank you for playing Space Quest. Too bad you've failed miserably and doomed all your people to a horrible death."[^ref-27]
 - [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]] was ranked **#2** on Computer Gaming World's 1996 list "The Best Ways To Die in A PC Game": "After your death, you see your various body parts moving down a conveyor belt to be sold at the local butcher shop."[^ref-7]
-- [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I VGA]] introduced an "instant replay death" scene where the Two Guys from Andromeda pop up to replay Roger's particularly stupid moment[^ref-6]
+- [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I VGA]] has a death scene where the Two Guys from Andromeda pop up and "announce an instant replay of one of Roger's particularly stupid moments"[^ref-6]
 - [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV]] included a death that parodies the "This is your brain on drugs" PSA when Roger visits the surface of Ortega[^ref-8]
 - [[1993 - Space Quest V - The Next Mutation|Space Quest V]] featured a hidden "death message viewer" accessible via an invisible button below "Space" on the death screen title bar—a feature of version 0.028, reputed to crash the game often[^ref-9]
 - [[2011 - Space Quest - Vohaul Strikes Back|Vohaul Strikes Back]] (fan game) contained 60-70 unique ways for Roger to die[^ref-46]
@@ -41,8 +41,8 @@ Space Quest V's death messages even referenced other Sierra games: when the elev
 **Notable Death Mechanics:**
 - [[1984 - King's Quest - Quest for the Crown|King's Quest I]] featured random encounters with dangerous wanderers (the ogre, the wolf, the sorcerer and the witch) that Graham had to evade, while a dwarf stole from his inventory rather than killing him[^ref-49]
 - [[1985 - King's Quest II - Romancing the Throne|King's Quest II]] displayed a personal message from Roberta and Ken Williams when the player died[^ref-32]
-- [[1986 - King's Quest III - To Heir Is Human|King's Quest III]] was notoriously unforgiving—even Manannan's cat "purposefully tries to trip you up, which results in you falling to your death, snickering as you fall."[^ref-30] One reviewer warned of "disastrous results in store for anyone who mistypes a single step when casting the spells."[^ref-31]
-- [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]] was one of the first computer adventure games with a female protagonist.[^ref-24] Williams said "Having the women die bothered me more than I expected"[^ref-24] and told Sierra's newsletter: "And girls die differently. I discovered a lot of these things, like the way she falls, which has to be different from the way a guy falls."[^ref-11]
+- [[1986 - King's Quest III - To Heir Is Human|King's Quest III]] was notoriously unforgiving—even Manannan's cat "purposefully tries to trip you up, which results in you falling to your death, snickering as you fall."[^ref-30] One reviewer noted the "disastrous results in store for anyone who mistypes a single step when casting the spells", but felt they suited Gwydion's hurried, fearful situation[^ref-31]
+- [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]] was one of the first computer adventure games with a female protagonist.[^ref-24] Williams recalled in a 1997 manual that "Having the woman die bothered me more than I expected"[^ref-52] and told QuestBusters, in an interview reprinted in Sierra's newsletter: "And girls die differently. I discovered a lot of these things, like the way she falls, which has to be different from the way a guy falls."[^ref-11]
 - [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] was criticized by Hardcore Gaming 101 as "filled to the brim with impossibly frustrating dead ends and illogical puzzles"[^ref-25]
 - [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]] still had dead ends: one reviewer called the Minotaur's Labyrinth "the mother of all dead ends in the game"[^ref-43]
 - [[2015 - King's Quest|King's Quest (2015)]] cleverly explained deaths through the framing device: Graham's narration always implies that the "deaths" never actually took place[^ref-42]
@@ -66,14 +66,14 @@ The Leisure Suit Larry series had a complex relationship with death—some entri
 The hybrid adventure-RPG series featured both traditional deaths and unique mechanics.
 
 **Notable Deaths:**
-- [[1992 - Quest for Glory I - So You Want to Be a Hero VGA|Quest for Glory I VGA]] added a stamina death mechanic: unlike the original, "running out of stamina points here can kill the hero outright"[^ref-40]. Picking your nose with the lockpick is a running joke in the first game, in both the 1989 original and the VGA remake: with enough lock-picking skill the game responds "Success! You now have an open nose", but with too little the hero pushes the pick in too far and dies[^ref-26]
+- [[1992 - Quest for Glory I - So You Want to Be a Hero VGA|Quest for Glory I VGA]] has a stamina death: "running out of stamina points here can kill the hero outright"[^ref-40]. The hero can also pick their nose with the lockpick, in both the 1989 original and the VGA remake: with enough lock-picking skill the game responds "Success! You now have an open nose", but with too little the hero pushes the pick in too far and dies[^ref-26]
 - [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory IV]] maintained humor despite darker themes through "Boris Karloff and Peter Lorre parodies"[^ref-13]
 
 ### Laura Bow: Murder Most Foul
 
 The Laura Bow mysteries featured death from both sides—investigating murders while avoiding becoming a victim.
 
-- [[1989 - The Colonel's Bequest|The Colonel's Bequest]] had fewer ways to die than most Sierra games, but still included a tribute to Hitchcock's *Psycho* if Laura takes a shower, and a fatal fall from an old bannister[^ref-14]
+- [[1989 - The Colonel's Bequest|The Colonel's Bequest]] does not have "many ways you can die", one reviewer wrote, but the ones it has include a tribute to Hitchcock's *Psycho* if Laura takes a shower, and a fatal fall from an old bannister[^ref-14]
 - [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]] tied each death to the museum, including one inspired by the Dermestid beetles used to strip bones of flesh; writer Josh Mandel called the death scenes "Bruce's (slightly perverse) imagination at work"[^ref-34]
 
 ### Other Series
@@ -90,10 +90,8 @@ The Laura Bow mysteries featured death from both sides—investigating murders w
 
 ## The Narrator's Role
 
-The narrator became one of Sierra's most beloved features, particularly in comedy series. The voice brought death scenes to life—quite literally.
-
 **Gary Owens (Space Quest IV & VI):**
-The legendary voice actor (with over 30,000 voice-over jobs including Roger Ramjet and Space Ghost)[^ref-5] provided sardonic commentary that made every death entertaining. When writing narrator lines, Scott Murphy "always imagined Gary speaking the lines he wrote," and signing Owens "was a dream come true."[^ref-5] When Owens died on February 12, 2015, at 80,[^ref-47] Mark Crowe, posting for both Two Guys from Andromeda, called him "a living legend in the entertainment biz whom we were both extremely privileged to have had the opportunity to work with."[^ref-17]
+The legendary voice actor (with over 30,000 voice-over jobs including Roger Ramjet and Space Ghost)[^ref-5] narrated the CD-ROM version of Space Quest IV and Space Quest 6.[^ref-47] When writing narrator lines, Scott Murphy "always imagined Gary speaking the lines he wrote," and signing Owens "was a dream come true."[^ref-5] When Owens died on February 12, 2015, at 80,[^ref-47] Mark Crowe, posting for both Two Guys from Andromeda, called him "a living legend in the entertainment biz whom we were both extremely privileged to have had the opportunity to work with."[^ref-17]
 
 **John Rhys-Davies (Quest for Glory IV):**
 According to an InterAction magazine article, his part took more than three weeks to record.[^ref-13]
@@ -101,17 +99,9 @@ According to an InterAction magazine article, his part took more than three week
 **Bill Ratner (King's Quest VI):**
 Provided the narration for King's Quest VI.[^ref-48]
 
-## Famous Death Messages
-
-Sierra death messages became an art form. Some highlights:
-
-**Space Quest II:** "Thank you for playing Space Quest. Too bad you've failed miserably and doomed all your people to a horrible death." (cut from the final release)[^ref-27]
-
-**Quest for Glory (lockpick nose, success):** "Success! You now have an open nose"[^ref-26]
-
 ## Computer Gaming World's "The Best Ways To Die in A PC Game" (1996)
 
-In November 1996, Computer Gaming World published their definitive ranking of PC gaming's most memorable death scenes.[^ref-7] Sierra placed three games on the list:
+In November 1996, Computer Gaming World published a 15-entry list of the best ways to die in a PC game.[^ref-7] Sierra placed three games on the list:
 
 | Rank | Game | Death Description |
 |------|------|-------------------|
@@ -123,21 +113,9 @@ The same issue ranked **Space Quest IV as #1 on "The Funniest Games Of All Time,
 
 ## The End of an Era
 
-By the mid-1990s, the adventure game landscape was changing. LucasArts used its game manuals to take a dig at Sierra, with a line about not wanting to spoil players' fun by killing them every two minutes.[^ref-20] Some Sierra games did without deaths or dead ends: in [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII]] "it is also entirely impossible to make the game unwinnable,"[^ref-44] and the earlier children's game [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] was built so the player cannot "die" or reach a point where onward play is impossible.[^ref-45]
+LucasArts set out a different approach in the manual for *The Secret of Monkey Island*: "We believe that you buy games to be entertained, not to be whacked over the head every time you make a mistake."[^ref-53] Eurogamer's John Walker later described such manual lines as "a dig at Sierra".[^ref-20] Some Sierra games did without dead ends, or without deaths at all: in [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII]] "it is also entirely impossible to make the game unwinnable,"[^ref-44] and the earlier children's game [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] was built so the player cannot "die" or reach a point where onward play is impossible.[^ref-45]
 
 As [[Al Lowe]] told GameCenter in March 1999, after cleaning out his Sierra office: "The adventure game business has died."[^ref-21]
-
-But the deaths themselves? They live on in memory—funny, frustrating, and utterly unforgettable.
-
-## A Final Word
-
-Sierra's approach to death reflected something important about game design: failure can be fun. Every death was a punchline, every game over screen a comedy sketch. Players didn't just tolerate the frequent deaths—they sought them out, saved before dangerous choices specifically to see what would happen.
-
-In an age of infinite retries and gentle tutorials, there's something to be said for games that turned player death into an art form. Sierra didn't just kill you—they entertained you while doing it.
-
----
-
-*Save early and often, my friends!* — Universal Sierra wisdom
 
 ## See Also
 
@@ -154,7 +132,7 @@ In an age of infinite retries and gentle tutorials, there's something to be said
 [^ref-8]: [SpaceQuest.net – SQ4 Spoofs and References](https://spacequest.net/sq4/spoofref/) – Ortega death scene parodies "This is your brain on drugs" PSA
 [^ref-9]: [SpaceQuest.net – SQ5 Cheats & Debug](https://spacequest.net/sq5/cheatdebug/) – Hidden death message viewer in version 0.028, reputed to crash often
 [^ref-10]: [SpaceQuest.net – SQ5 Spoofs and References](https://spacequest.net/sq5/spoofref/) – Goliath elevator-shaft death message refers to Mixed Up Mother Goose
-[^ref-11]: [Sierra Newsletter Winter 1988](https://www.mocagh.org/sierra/sierranews-winter88.pdf) – Roberta Williams: "And girls die differently..."
+[^ref-11]: [Sierra Newsletter Winter 1988](https://www.mocagh.org/sierra/sierranews-winter88.pdf) – QuestBusters interview, reprinted by permission; Roberta Williams: "And girls die differently..."
 [^ref-12]: [PC Gamer – Great moments in PC gaming: Dying in Sierra adventure games (Richard Cobbett, 2019)](https://www.pcgamer.com/au/great-moments-in-pc-gaming-dying-in-sierra-adventure-games) – Larry taken to "the Sierra factory, where heroes are made"
 [^ref-13]: [Wikipedia – Quest for Glory: Shadows of Darkness](https://en.wikipedia.org/wiki/Quest_for_Glory%3A_Shadows_of_Darkness) – Boris Karloff and Peter Lorre parodies; Rhys-Davies' part took more than three weeks to record (per InterAction)
 [^ref-14]: [Choicest Games – The Colonel's Bequest Review (2020)](https://www.choicestgames.com/2020/06/the-colonels-bequest-review.html) – "there aren't actually many ways you can die"; Psycho shower tribute; bannister fall
@@ -163,9 +141,9 @@ In an age of infinite retries and gentle tutorials, there's something to be said
 [^ref-21]: [GameCenter – Game Spin: R.I.P. Leisure Suit Larry (Mark Asher, March 10, 1999)](https://web.archive.org/web/20000817175057/http://www.gamecenter.com/News/Item/0,3,0-2559,00.html) – Lowe: "The adventure game business has died."
 [^ref-22]: [Wikipedia – Space Quest](https://en.wikipedia.org/wiki/Space_Quest) – quotes Scott Murphy from Sierra's *The History of Space Quest* (1997): "everything was medieval"; "fun death"
 [^ref-23]: [GameFAQs – Leisure Suit Larry 2 Walkthrough by FastaKilla](https://gamefaqs.gamespot.com/pc/565081-leisure-suit-larry-goes-looking-for-love-in-several-wrong/faqs/8143) – "Like Al Lowe says in The Official Book of Leisure Suit Larry, 'Save early and often!'"
-[^ref-24]: [King's Quest Omnipedia – King's Quest IV](https://kingsquest.fandom.com/wiki/King%27s_Quest_IV:_The_Perils_of_Rosella) – "one of the first computer adventure games with a female protagonist"; Williams: "Having the women die bothered me more than I expected"
+[^ref-24]: [King's Quest Omnipedia – King's Quest IV](https://kingsquest.fandom.com/wiki/King%27s_Quest_IV:_The_Perils_of_Rosella) – "one of the first computer adventure games with a female protagonist"
 [^ref-25]: [Hardcore Gaming 101 – King's Quest V](https://web.archive.org/web/20260212093447/http://www.hardcoregaming101.net/kings-quest-v-absence-makes-the-heart-go-yonder/) – "filled to the brim with impossibly frustrating dead ends"
-[^ref-26]: [Wikipedia – Quest for Glory](https://en.wikipedia.org/wiki/Quest_for_Glory) – lockpick nose joke in the first game and its VGA remake: "Success! You now have an open nose"; low skill kills the hero
+[^ref-26]: [Wikipedia – Quest for Glory](https://en.wikipedia.org/wiki/Quest_for_Glory) – lockpick nose response in the first game and its VGA remake: "Success! You now have an open nose"; low skill kills the hero
 [^ref-27]: [The Cutting Room Floor – Space Quest II](https://web.archive.org/web/20240523201206/https://tcrf.net/Space_Quest_II:_Vohaul%27s_Revenge) – unused Logic 100 death message
 [^ref-28]: [TV Tropes – Space Quest II](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SpaceQuestIIVohaulsRevenge) – floor waxer "pancake" death; restroom lighter explosion
 [^ref-30]: [Rock Paper Shotgun – Have You Played King's Quest III](https://www.rockpapershotgun.com/have-you-played-kings-quest-iii-to-heir-is-human) – Manannan's cat "purposefully tries to trip you up"
@@ -190,3 +168,5 @@ In an age of infinite retries and gentle tutorials, there's something to be said
 [^ref-49]: [TV Tropes – King's Quest I](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/KingsQuestIQuestForTheCrown) – random encounters: ogre, wolf, sorcerer, witch; the dwarf steals an item
 [^ref-50]: Home of the Underdogs review of Rise of the Dragon, reproduced on the MyAbandonware game page – "Even the death scenes are so well done that I remember trying different ways to die just to see them all … Review By HOTUD"
 [^ref-51]: [Wikipedia – Police Quest: In Pursuit of the Death Angel](https://en.wikipedia.org/wiki/Police_Quest:_In_Pursuit_of_the_Death_Angel) – "the most realistic of those developed by Sierra in the late 1980s"; gun-locker failure leads to Sonny being shot, "resulting in a game over"
+[^ref-52]: [King's Quest Collection Series manual (1997)](https://archive.org/details/Kings_Quest_-_Collection_Series_-_Manual) – Roberta Williams on King's Quest IV: "Having the woman die bothered me more than I expected"
+[^ref-53]: [The Secret of Monkey Island manual](https://archive.org/details/mi-manual) – "Our Game Design Philosophy": "not to be whacked over the head every time you make a mistake"
