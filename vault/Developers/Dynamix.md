@@ -6,12 +6,12 @@ defunct: 2001
 headquarters: "Eugene, Oregon, USA"
 notable_games: ["Red Baron", "The Incredible Machine", "Tribes"]
 parent_company: "Sierra On-Line"
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 aliases: ["games/dynamix/1989-mechwarrior"]
 ---
 # Dynamix
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -29,7 +29,7 @@ MobyGames says Dynamix's first contract was with Electronic Arts, which led to A
 
 ### Sierra Era
 
-On March 27, 1990, Sierra announced its intent to acquire Dynamix; the two companies had been in close contact since Sierra licensed Dynamix's 3Space technology in mid-1989.[^ref-26] Retro365 reports that the agreement with the four owners was valued at $1.5 million and that the deal closed that summer.[^ref-14] MobyGames gives August 1990 for the sale and says Sierra bought the company for its know-how in simulations, genres in which Sierra was weak.[^ref-11] After the buyout the studio grew from around 30 people to more than 100 by 1993 and moved to the University of Oregon's Riverfront Research Park.[^ref-11]
+On March 27, 1990, Sierra announced its intent to acquire Dynamix; the two companies had been in close contact since Sierra licensed Dynamix's 3Space technology in mid-1989.[^ref-26] Retro365 reports that the agreement with the four owners was valued at $1.5 million and that the deal closed that summer.[^ref-14] MobyGames gives August 1990 for the sale and says Sierra bought the company for its know-how in simulation games and in genres where Sierra was weak.[^ref-11] After the buyout the studio grew from around 30 people to more than 100 by 1993 and moved to the University of Oregon's Riverfront Research Park.[^ref-11]
 
 Slye recalled that after the acquisition "half the company stayed focused on simulations and 3D games", among them Red Baron, Aces of the Pacific, Aces of the Deep and Aces Over Europe, while Tunnell championed non-parser adventure games.[^ref-9] Red Baron (1990) won Computer Gaming World's 1991 Simulation of the Year award and was named to the magazine's Hall of Fame in 1993.[^ref-27][^ref-28] The studio's adventures included Rise of the Dragon (1990), Heart of China and The Adventures of Willy Beamish (1991), and Betrayal at Krondor (1993).[^ref-11][^ref-1]
 

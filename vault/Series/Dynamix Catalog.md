@@ -7,12 +7,12 @@ first_release: 1985
 last_release: 2001
 total_games: 112
 genre: "Multiple (flight sim, mech, adventure, puzzle, sports, action)"
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 ---
 
 # Dynamix Catalog
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ The Metaltech line that began in 1994 led to two Earthsiege games and Starsiege,
 
 *Starsiege: Tribes* is a team-based shooter in which players move with jetpacks; it won "Best Online Game of the Year" at IGN's Best of 1998 Awards.[^ref-4]
 
-**Later Tribes games by other studios** (licensed sequels, not Dynamix work):
+**Later Tribes games by other studios** (not Dynamix work):
 
 | Year | Title | Developer |
 |------|-------|-----------|
@@ -103,7 +103,7 @@ The Front Page Sports line began with *Front Page Sports Football* in 1992.[^ref
 
 - [[1992 - Front Page Sports Football 92]], [[1993 - Front Page Sports - Football Pro]], [[1994 - Front Page Sports - Football Pro '95]], [[1995 - Front Page Sports - Football Pro '96]], [[1996 - Front Page Sports - Football Pro '97]]
 - [[1994 - Front Page Sports - Baseball Pro]], [[1996 - Front Page Sports - Baseball Pro '96]], [[1997 - Front Page Sports - Baseball Pro '98]]
-- [[1997 - Front Page Sports - Ski Racing]], [[1999 - Front Page Sports - Ski Racing 99]], [[1997 - Front Page Sports - Trophy Rivers]]
+- [[1997 - Front Page Sports - Ski Racing]], [[1999 - Front Page Sports - Ski Racing 99]] (the German edition of Sierra Sports Skiing 1999 Edition, listed below), [[1997 - Front Page Sports - Trophy Rivers]]
 
 *Football Pro '98* (Synergistic Software) and *Golf* (Headgate Studios) carried the brand but were made elsewhere, per their vault pages. See [[Front Page Sports Series]] for full coverage.
 
@@ -116,7 +116,7 @@ The Front Page Sports line began with *Front Page Sports Football* in 1992.[^ref
 
 Dynamix made Sierra's 3-D Ultra line of pinball and casual games.[^ref-1][^ref-2]
 
-- Pinball: [[1995 - 3-D Ultra Pinball]], [[1996 - 3-D Ultra Pinball - Creep Night]], [[1997 - 3-D Ultra Pinball - The Lost Continent]], [[1998 - 3-D Ultra NASCAR Pinball]], [[1999 - 3-D Ultra Pinball - Power]], [[2000 - 3-D Ultra Pinball - Thrill Ride]]
+- Pinball: [[1995 - 3-D Ultra Pinball]], [[1996 - 3-D Ultra Pinball - Creep Night]], [[1997 - 3-D Ultra Pinball - The Lost Continent]], [[1998 - 3-D Ultra NASCAR Pinball]], [[1999 - 3-D Ultra Pinball - Power]] (compilation), [[2000 - 3-D Ultra Pinball - Thrill Ride]]
 - Other: [[1997 - 3-D Ultra MiniGolf]], [[1998 - 3-D Ultra MiniGolf Deluxe]], [[1999 - 3-D Ultra Cool Pool]], [[2000 - Maximum Pool]], [[1999 - 3-D Ultra Lionel TrainTown]], [[2000 - 3-D Ultra Lionel TrainTown Deluxe]], [[1999 - 3-D Ultra Radio Control Racers]], [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition]]
 
 See [[3D Ultra Series]].
@@ -147,7 +147,7 @@ The later Krondor games were made by other teams: *Betrayal in Antara* (Sierra O
 
 ## Other Sierra-Era Titles
 
-- [[1992 - Johnny Castaway]] — animated screen saver
+- [[1992 - Johnny Castaway]] — animated screen saver (Dynamix and Jeff Tunnell Productions, per its vault page)
 - [[1992 - Take a Break! Crosswords]], [[1993 - Take a Break! Pinball]][^ref-1]
 - [[1992 - Quarky & Quaysoo's Turbo Science]] and [[1993 - Turbo Learning - Mega Math]] — educational (Jeff Tunnell Productions, per their vault pages)
 - [[1994 - Bouncers]] — Sega CD, published by Sega[^ref-1]
@@ -164,6 +164,7 @@ Before 1989 Dynamix's games were published by other companies, among them Pengui
 | Year | Title | Publisher |
 |------|-------|-----------|
 | 1985 | *Sword of Kadash* | Penguin Software |
+| 1986 | [[1985 - The Crimson Crown\|The Crimson Crown]] (IBM PC port; developed by Polarware)[^ref-50] | Polarware |
 | 1986 | *Arcticfox* | Electronic Arts |
 | 1986 | *GBA Championship Basketball: Two-on-Two* (Amiga and Atari ST ports; developed by Gamestar)[^ref-36] | Activision |
 | 1987 | *Championship Baseball* (Atari ST and Amiga ports; developed by Gamestar)[^ref-35] | Activision |
@@ -182,7 +183,7 @@ Before 1989 Dynamix's games were published by other companies, among them Pengui
 | 1989 | [[1989 - A-10 Tank Killer\|A-10 Tank Killer]] | Dynamix label, distributed by Activision |
 | 1989 | [[1989 - David Wolf - Secret Agent\|David Wolf: Secret Agent]] | Dynamix label, distributed by Activision |
 
-Sources for the table: Wikipedia's list of Dynamix games[^ref-1] and MobyGames.[^ref-2] *Sword of Kadash* came out in 1985 for the Apple II and Commodore 64.[^ref-1][^ref-29] Where MobyGames credits Dynamix only with a port, the table says so.
+Sources for the table: Wikipedia's list of Dynamix games[^ref-1] and MobyGames.[^ref-2] *Sword of Kadash* came out in 1985 for the Apple II and Commodore 64.[^ref-1][^ref-29] Rows marked as ports are games developed by another studio; the port credit comes from MobyGames for *The Crimson Crown* and *The Train*, and from Wikipedia's list for the two Gamestar games.
 
 ## Playing Today
 
@@ -193,16 +194,18 @@ GOG sells these catalog games:
 - [[1991 - Heart of China]] ([GOG](https://www.gog.com/en/game/heart_of_china))[^ref-40]
 - [[1993 - Betrayal at Krondor]] ([GOG](https://www.gog.com/en/game/betrayal_at_krondor)), sold as the *Betrayal at Krondor Pack*, which also includes *Betrayal in Antara*[^ref-41]
 - [[1998 - Red Baron 3D]], [[1990 - Red Baron]] and [[1992 - Red Baron - Mission Builder]] ([GOG](https://www.gog.com/en/game/red_baron_pack)), sold together as the *Red Baron Pack*[^ref-42]
+- [[1993 - Space Quest V - The Next Mutation]] ([GOG](https://www.gog.com/en/game/space_quest_4_5_6)), sold as part of *Space Quest 4+5+6*[^ref-47]
+- *The Train: Escape to Normandy* ([GOG](https://www.gog.com/en/game/the_train_escape_to_normandy)), in the DOS version that Dynamix ported[^ref-48][^ref-37]
 - [[1996 - MissionForce - Cyberstorm]] ([GOG](https://www.gog.com/en/game/missionforce_cyberstorm))[^ref-43]
 - [[1997 - Outpost 2 - Divided Destiny]] ([GOG](https://www.gog.com/en/game/outpost_2_divided_destiny))[^ref-44]
 
-On Steam, the *Red Baron Pack* by Mad Otter Games is listed ([store page](https://store.steampowered.com/app/263940/)), as is the later, non-Dynamix [[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]] ([store page](https://store.steampowered.com/app/2687970/)).[^ref-45][^ref-46]
+On Steam, the *Red Baron Pack* by Mad Otter Games is listed ([store page](https://store.steampowered.com/app/263940/)), as are *The Train: Escape to Normandy* ([store page](https://store.steampowered.com/app/1315920/))[^ref-49] and the later, non-Dynamix [[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]] ([store page](https://store.steampowered.com/app/2687970/)).[^ref-45][^ref-46]
 
 ## Studio History
 
 ### Founding and pre-Sierra (1984–1990)
 
-Tunnell and Slye first called the company Software Entertainment Company and renamed it Dynamix in 1984; Kevin Ryan and Richard Hicks then joined as co-owner partners.[^ref-2] Dynamix decided to publish its own games, but the 1989 Activision affiliated-label releases did not make enough money to keep the company going.[^ref-2] Retro365 reports that on March 27, 1990, the owners reached an agreement to sell to Sierra On-Line, valued at $1.5 million.[^ref-18] MobyGames gives August 1990 for the sale and says Sierra bought the company for its know-how in simulations, genres in which Sierra was weak.[^ref-2]
+Tunnell and Slye first called the company Software Entertainment Company and renamed it Dynamix in 1984; Kevin Ryan and Richard Hicks then joined as co-owner partners.[^ref-2] Dynamix decided to publish its own games, but the 1989 Activision affiliated-label releases did not make enough money to keep the company going.[^ref-2] Sierra's own magazine says it announced its intent to acquire Dynamix on March 27, 1990.[^ref-51] Retro365 values the agreement at $1.5 million.[^ref-18] MobyGames gives August 1990 for the sale and says Sierra bought the company for its know-how in simulation games and in genres where Sierra was weak.[^ref-2]
 
 ### The Sierra years (1990–1996)
 
@@ -210,11 +213,11 @@ After the buyout the studio grew from around 30 people to more than 100 by 1993.
 
 ### CUC, Havas and closure (1996–2001)
 
-Shortly after Tunnell's return, Ken Williams sold Sierra to CUC International in 1996.[^ref-2] CUC merged with HFS to form Cendant in December 1997, and on November 20, 1998, Cendant announced the sale of its consumer software division, Sierra included, to Havas; Havas was renamed Vivendi Universal Publishing in 2000.[^ref-23] A Sierra restructuring in September 1999 "resulted in the end of Dynamix as a brand and a separate business entity".[^ref-2] Sierra closed the studio on August 14, 2001; GameSpot reported that the closure "includes lay-offs for 97 Dynamix employees".[^ref-22][^ref-1]
+Shortly after Tunnell's return, Ken Williams sold Sierra to CUC International in 1996.[^ref-2] CUC merged with HFS to form Cendant in December 1997, and on November 20, 1998, Cendant announced the sale of its consumer software division, Sierra included, to Havas; Havas was renamed Vivendi Universal Publishing in 2000.[^ref-23] A Sierra restructuring in September 1999 "resulted in the end of Dynamix as a brand and a separate business entity".[^ref-2] Sierra closed the studio on August 14, 2001; GameSpot reported that the closure "includes lay-offs for 97 Dynamix employees".[^ref-22][^ref-1] Shacknews had posted the announcement on the evening of August 13.[^ref-52]
 
 ### Legacy
 
-Several Dynamix veterans, Tunnell among them, stayed in Eugene and founded GarageGames, which licensed the Tribes 2 engine from Sierra and turned it into the Torque Game Engine.[^ref-1] Wikipedia lists GarageGames' founders as Jeff Tunnell, Tim Gift, Rick Overman and Mark Frohnmayer, and dates its founding to 2000.[^ref-8]
+Several Dynamix veterans, Tunnell among them, stayed in Eugene and founded GarageGames, which licensed the Tribes 2 engine from Sierra and turned it into the Torque Game Engine.[^ref-1] Wikipedia lists GarageGames' founders as Jeff Tunnell, Tim Gift, Rick Overman and Mark Frohnmayer, and dates its founding to 2000.[^ref-8] That was before the studio closed: Game Developer reported the new company in July 2000.[^ref-53]
 
 ## Critical Reception
 
@@ -259,7 +262,7 @@ Several Dynamix veterans, Tunnell among them, stayed in Eugene and founded Garag
 [^ref-34]: [MobyGames — Motocross](https://www.mobygames.com/game/1915/) — DOS 1989-06; developed by Dynamix, published by Gamestar
 [^ref-35]: [MobyGames — Championship Baseball](https://www.mobygames.com/game/1901/) — Atari ST 1987, Amiga 1988; developed by Gamestar, published by Activision; Wikipedia's Dynamix games list credits the Dynamix version
 [^ref-36]: [MobyGames — GBA Championship Basketball: Two-on-Two](https://www.mobygames.com/game/9031/) — Amiga and Atari ST 1986-10; developed by Gamestar, published by Activision; Wikipedia's Dynamix games list credits the Dynamix version
-[^ref-37]: [MobyGames — The Train: Escape to Normandy](https://www.mobygames.com/game/2276/) — DOS 1988; developed by Artech, published by Accolade; Wikipedia's Dynamix games list credits the Dynamix version
+[^ref-37]: [MobyGames — The Train: Escape to Normandy releases](https://www.mobygames.com/game/2276/the-train-escape-to-normandy/releases/) — DOS 1988; developed by Artech, published by Accolade; the DOS version is listed as "Ported by: Dynamix, Inc.", and the 2020 Steam and 2021 GOG releases as "DOS version"
 [^ref-38]: [GOG — Rise of the Dragon](https://www.gog.com/en/game/rise_of_the_dragon) — store page; developer listed as Dynamix
 [^ref-39]: [GOG — The Adventures of Willy Beamish](https://www.gog.com/en/game/the_adventures_of_willy_beamish) — store page; developer listed as Dynamix
 [^ref-40]: [GOG — Heart of China](https://www.gog.com/en/game/heart_of_china) — store page; developer listed as Dynamix
@@ -269,3 +272,10 @@ Several Dynamix veterans, Tunnell among them, stayed in Eugene and founded Garag
 [^ref-44]: [GOG — Outpost 2: Divided Destiny](https://www.gog.com/en/game/outpost_2_divided_destiny) — store page
 [^ref-45]: [Steam — Red Baron Pack](https://store.steampowered.com/app/263940/) — Mad Otter Games; the store page shows the original December 19, 1990 date, and [SteamDB](https://steamdb.info/app/263940/info/) lists the Steam release as January 7, 2016; original Red Baron, Red Baron 3D and Mission Builder
 [^ref-46]: [Steam — TRIBES 3: Rivals](https://store.steampowered.com/app/2687970/) — Prophecy Games, released March 12, 2024
+[^ref-47]: [GOG — Space Quest 4+5+6](https://www.gog.com/en/game/space_quest_4_5_6) — store page; includes "Space Quest V: The Next Mutation"
+[^ref-48]: [GOG — The Train: Escape to Normandy](https://www.gog.com/en/game/the_train_escape_to_normandy) — store page
+[^ref-49]: [Steam — The Train: Escape to Normandy](https://store.steampowered.com/app/1315920/) — released August 7, 2020
+[^ref-50]: [MobyGames — The Crimson Crown releases](https://www.mobygames.com/game/86/the-crimson-crown/releases/) — DOS, January 1986: developed by Polarware, "Ported by: Dynamix, Inc."
+[^ref-51]: [Sierra News Magazine Vol. 3 No. 2 (Summer 1990)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990) — Marti McKenna on the Dynamix purchase: Sierra "announced intent to acquire" on March 27, 1990
+[^ref-52]: [Shacknews — Dynamix Closing Official](https://www.shacknews.com/article/15418/dynamix-closing-official) — Steve Gibson, August 13, 2001 9:27 PM
+[^ref-53]: [Game Developer — Garage Games](https://www.gamedeveloper.com/game-platforms/garage-games) — Quang Hong, July 21, 2000: Rick Overman, Jeff Tunnell and Tim Gift start Garage Games
