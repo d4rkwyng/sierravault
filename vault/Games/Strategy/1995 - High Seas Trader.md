@@ -10,14 +10,14 @@ series: Standalone
 engine: null
 protagonist: Ship Captain (player-named)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-12'
+last_updated: '2026-12-25'
 description: High Seas Trader is a naval strategy and trading simulation game that
   puts players in the role of a young impoverished nobleman who must take to the high seas to regain fame and fortune.
 tags: [1990s, sierra, standalone, strategy]
 ---
 # High Seas Trader
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ The central goal is to become the best merchant sailing the seven seas[^ref-11].
 
 ### Interface and Controls
 
-High Seas Trader is mouse-driven: port activities are presented as paintings with clickable hotspots that open spreadsheet-style screens for the dock, market, charthouse, bank and tavern[^ref-29]. A mouse is required, but there are keyboard equivalents for sailing: [Z] for steering left, [S] for raising and lowering sails, [C] for steering right, [P] to pause, [=] to increase game speed, [-] to decrease game speed, and [ALT] + [X] to exit to DOS[^ref-40][^ref-2]. The game runs at 320x200 resolution and requires VGA graphics[^ref-9].
+High Seas Trader is mouse-driven: port activities are presented as paintings with clickable hotspots that open spreadsheet-style screens for the dock, market, charthouse, bank and tavern[^ref-29]. A mouse is required, but there are keyboard equivalents for sailing: [Z] for steering left, [S] for raising and lowering sails, [C] for steering right, [P] to pause, [=] to increase game speed, [-] to decrease game speed, and [ALT] + [X] to exit to DOS[^ref-40]. The game runs at 320x200 resolution and requires VGA graphics[^ref-9].
 
 Players navigate through various port cities where they engage in trading activities, deal with banks and merchants, acquire property, and outfit their ships with guns, equipment, and crew[^ref-8]. The market screen shows buying and selling prices, the amount available and the amount aboard, and a Logs button keeps price records from other ports[^ref-29]. Combat lets players fight enemy nations and pirate ships, adding an action element to the primarily economic gameplay[^ref-10].
 
@@ -59,7 +59,7 @@ Trading forms the core of the gameplay experience, with players buying commoditi
 
 High Seas Trader combines economic simulation with real-time sailing and combat. The trading system is based on what one reviewer called "a reasonable economic model"[^ref-3]. Players hire three types of crew: apprentices, sailors, and soldiers, each with different skills and wages[^ref-39]. Rations of meat, fruit and water keep the crew healthy; fruit spoils and runs out faster than meat, and rum is not needed for health but keeps up morale[^ref-39].
 
-Ship combat takes place in the same first-person view as sailing, with a choice of round, chain and grape shot[^ref-39][^ref-29]. Period reviewers were unimpressed with it: *Computer Gaming World* found the combat "doesn't quite hold together" and the boarding sequence "a battle of attrition"[^ref-29], and *Dragon* wrote that the first-person sailing "falls short in execution"[^ref-38]. Players can collect treasures and artifacts during their travels, including the Mona Lisa[^ref-19].
+Ship combat takes place in the same first-person view as sailing, with a choice of round, chain and grape shot[^ref-39][^ref-29]. Period reviewers were unimpressed with it: *Computer Gaming World* found the combat "doesn't quite hold together" and the boarding sequence "a battle of attrition"[^ref-29], and *Dragon* wrote that in combat "the 3-D gameplay, such as it was, was not up to the task"[^ref-38]. *Computer Games Strategy Plus* called combat "the weakest point of the game"[^ref-46]. Players can collect treasures and artifacts during their travels, including the Mona Lisa[^ref-19].
 
 ## Reception
 
@@ -71,14 +71,15 @@ Ship combat takes place in the same first-person view as sailing, with a choice 
 | Next Generation | 3/5 | July 1995: "Although the subject material may be a little too dry for some gamers, High Seas Trader is definitely a must for strategy fans"[^ref-33] |
 | Dragon | 2 stars (2/5 per Wikipedia[^ref-6])[^ref-38] | John Brunkhart, "Eye of the Monitor" column, issue #221 (September 1995)[^ref-38] |
 | PC Games (UK) | 73% | Alex Simmons, June 1995[^ref-37] |
-| Amiga Action | 81% | Andy Sharp, June 1995[^ref-20] |
-| CU Amiga | 80% | Rik Skews, June 1995[^ref-20] |
-| Amiga Format | 68% | James Leach, June 1995[^ref-20] |
-| Amiga Computing | 66% | Tina Hackett, July 1995[^ref-20] |
-| The One | 60% | Andy Nuttall, June 1995[^ref-20] |
-| Amiga Power | 22% | Steve Faragher, July 1995[^ref-20] |
+| Amiga Action | 81% | Amiga version; Andy Sharp, June 1995[^ref-20] |
+| CU Amiga | 80% | Amiga version; Rik Skews, June 1995[^ref-20]: "relies on its engrossing content and theme rather than audiovisual thrills"[^ref-48] |
+| Amiga Format | 68% | Amiga version; James Leach, June 1995[^ref-20] |
+| Amiga Computing | 66% | Amiga version; Tina Hackett, July 1995[^ref-20] |
+| Amiga-Magazin (Germany) | 65% | Amiga version; July 1995[^ref-49] |
+| The One | 60% | Amiga version; Andy Nuttall, June 1995[^ref-20] |
+| Amiga Power | 22% | Amiga version; Steve Faragher, July 1995[^ref-20] |
 
-Johnny L. Wilson of *Computer Gaming World* wrote that he "wanted to like this game" and that "if the sailing and combat had been designed as well as the trading and navigational approach, it would be an outstanding game"[^ref-29]. He also noted that the setup allowed only one sound card, so players had to choose between sound effects and General MIDI music[^ref-29]. In *Dragon*, John Brunkhart called the trading "quite frankly the game's best feature" but said of the 3-D sailing view: "Five years ago, such a presentation would have been ground-breaking, but today, it seems rather uninspiring"[^ref-38]. Alex Simmons of *PC Games* judged it "a well-designed game" that "hasn't got quite enough fluency or style to get its hooks into me"[^ref-37]. He also called it better than "the game which is its obvious inspiration, The Patrician"[^ref-37].
+Johnny L. Wilson of *Computer Gaming World* wrote that he "wanted to like this game" and that "if the sailing and combat had been designed as well as the trading and navigational approach, it would be an outstanding game"[^ref-29]. The review also noted that the setup allowed only one sound card, so players had to choose between sound effects and General MIDI music[^ref-29]. In *Dragon*, John Brunkhart called the trading "quite frankly the game's best feature" but said of the 3-D sailing view: "Five years ago, such a presentation would have been ground-breaking, but today, it seems rather uninspiring"[^ref-38]. In *Computer Games Strategy Plus*, Peter Smith called it "the best of the bunch thus far" among recent trading games and concluded, "This one's a keeper"[^ref-46]. Alex Simmons of *PC Games* judged it "a well-designed game" that "hasn't got quite enough fluency or style to get its hooks into me"[^ref-37]. The review also called it better than "the game which is its obvious inspiration, The Patrician"[^ref-37].
 
 ### Modern Assessment
 
@@ -92,7 +93,7 @@ One GOG wishlist commenter wrote: "I learned so much about the spice trades, wor
 
 High Seas Trader was developed by Impressions, a strategy publisher founded in the UK in 1989 by David Lester; in 1992 it opened a US division in Farmington, Connecticut, which eventually moved to Cambridge, Massachusetts[^ref-41]. MobyGames lists Edward Grabowski among its "partners and freelancers", while a 1993 *Computer Gaming World* profile describes Lester and Grabowski as the two partners who established it[^ref-41][^ref-32]. *Computer Gaming World* described Lester in 1993 as "Impressions President and Managing Director"[^ref-32], and by 1995 the company was based in Cambridge, Massachusetts[^ref-29]. MobyGames describes the game as a follow-up to Impressions' earlier Merchant Colony[^ref-8].
 
-During development, under the working title High Seas Trader, the design team chose to leave slavery out of the game. *Computer Gaming World* reported in September 1994 that the team, like the designers of Sid Meier's Colonization, found the idea "to be repugnant" and resisted "rewarding" the gamer for it[^ref-31].
+While the game was still in development, its design team chose to leave slavery out. *Computer Gaming World* reported in September 1994 that the team, like the designers of Sid Meier's Colonization, found the idea "to be repugnant" and resisted "rewarding" the gamer for it[^ref-31].
 
 Sierra On-Line announced in 1995 that it had acquired Impressions Software, "creators of the popular strategy titles Front Lines, High Seas Trader, and Powerhouse"[^ref-34]. MobyGames' Sierra history records that the purchase "improved Sierra's strategy game offerings"[^ref-21].
 
@@ -117,6 +118,7 @@ Players can edit saved games with a hex editor to change money and ship or cargo
 | Floppy and CD-ROM | 1995 | DOS | Shipped on both 3.5" floppy disks and CD-ROM[^ref-29][^ref-8] |
 | 1.02 patch | 1995 | DOS | Internet Archive item "High Seas Trader 1.02 Patch"; its archive holds one file, an updated HST.EXE[^ref-45] |
 | 1.02 patch (CD) | 1995 | DOS | Internet Archive item "High Seas Trader 1.02 (CD-version) Patch"; likewise a single HST.EXE[^ref-44] |
+| Sound update | April 4, 1995 | DOS | "Should fix any soundcard-related crashes", per *Computer Gaming World*'s patch list[^ref-47] |
 | Amiga | 1995 | Amiga | AGA, four disks; published by Impressions[^ref-43] |
 
 ## Legacy
@@ -148,7 +150,6 @@ After the acquisition, Sierra sold the CD-ROM version for $24.95 in its Holiday 
 ## References
 
 [^ref-1]: [Archive.org](https://archive.org/details/msdos_High_Seas_Trader_1995) – Game description and premise
-[^ref-2]: [Abandonware DOS](https://www.abandonwaredos.com/docawd.php?sf=highseastmanual.txt&st=manual&sg=High+Seas+Trader&idg=2184) – Keyboard equivalents (a cracker's "MERLIN" doc file, not the official manual)
 [^ref-3]: [MyAbandonware](https://www.myabandonware.com/game/high-seas-trader-24p) – User rating and HOTUD review
 [^ref-4]: [Metacritic](https://www.metacritic.com/game/high-seas-trader/) – Summary text ("you are there 3-D perspective"); author of the blurb not stated
 [^ref-5]: [GOG Wishlist – High Seas Trader](https://www.gog.com/wishlist/games/high_seas_trader) – User comments
@@ -187,3 +188,7 @@ After the acquisition, Sierra sold the CD-ROM version for $24.95 in its Holiday 
 [^ref-43]: [Lemon Amiga – High Seas Trader](https://www.lemonamiga.com/games/details.php?id=1573) – Amiga credits (conversion, manager, coder, graphics, musicians, documentation); hardware AGA, 4 disks
 [^ref-44]: [High Seas Trader 1.02 (CD-version) Patch (Internet Archive)](https://archive.org/details/HSTCD102_ZIP) – item title and date 1995; archive contains HST.EXE only
 [^ref-45]: [High Seas Trader 1.02 Patch (Internet Archive)](https://archive.org/details/HSTDK102_ZIP) – item title and date 1995; archive contains HST.EXE only
+[^ref-46]: [Computer Games Strategy Plus #54 (May 1995), p. 68](https://archive.org/details/computer-games-strategy-plus-issue-54-may-1995/page/n67) – Peter Smith's review; no score seen
+[^ref-47]: [Computer Gaming World #132 (July 1995)](https://archive.org/details/Computer_Gaming_World_Issue_132/page/n209) – patch list: "High Seas Trader Sound Update", 4/4/95
+[^ref-48]: [CU Amiga (June 1995), p. 48](https://archive.org/details/cuamiga-magazine-064/page/n48) – review conclusion
+[^ref-49]: [Amiga-Magazin 7/1995, p. 68](https://archive.org/details/amiga-magazin-1995-07/page/n67) – German review signed "rk": 65%, "befriedigend"
