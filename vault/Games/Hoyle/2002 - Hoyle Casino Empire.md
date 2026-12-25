@@ -29,7 +29,7 @@ Unlike the card-and-table Hoyle Casino editions, Casino Empire is a building and
 Critics were divided. Wikipedia sums up the reception as "a number of mixed reviews"[^ref-17]; MobyGames averages 14 critic scores at 65%, ranging from GameZone's 84% down to 40%[^ref-21].
 
 > [!info]- Game Info
-> **Developer:** [[Sierra On-Line|Sierra Entertainment]][^ref-17] (GameSpy lists Sierra Attractions[^ref-37])
+> **Developer:** [[Sierra On-Line|Sierra Entertainment]][^ref-17] (GameSpy lists Sierra Attractions[^ref-22])
 > **Designer:** Jason Piel, Scott Bodenbender[^ref-19]
 > **Publisher:** Sierra Entertainment[^ref-17]
 > **Engine:** Unnamed (an "entirely new engine" per IGN's preview; uses Bink Video and the Miles Sound System middleware)[^ref-29][^ref-18]
@@ -44,7 +44,7 @@ Critics were divided. Wikipedia sums up the reception as "a number of mixed revi
 
 The campaign has a light comic frame. The player's cousin Buddy owes money to mob boss Al Guccini, and his only asset is a run-down casino; the player is brought in to make it profitable, with a first target of $25,000 profit and Level II status within two years[^ref-24]. GameSpy describes this opening as a training mode in which "your idiot cousin can't seem to run a simple casino"[^ref-22].
 
-From Buddy's small casino the player moves on to progressively larger properties, each run by a new boss who hires the player at the start of the mission[^ref-23]. The casinos parody real Las Vegas resorts. IGN's June 2002 preview called Buddy's Casino "an ersatz Golden Nugget" and matched the Egyptian to the Luxor, the Medieval to the Excalibur, the Solid Gold to the Hard Rock and the Poseidon to the Bellagio[^ref-29]; IGN's review named the same Luxor, Excalibur, Hard Rock and Bellagio knock-offs[^ref-25], and Gaming Nexus noted versions of Excalibur, Luxor and the Stratosphere[^ref-27]. The second casino, The Egyptian, asks the player to earn $200,000, reach Level III and achieve a 250 casino rating[^ref-24]. Along the way the player meets celebrity parodies; GameSpot heard spoofs of Bill Cosby, Siegfried & Roy and Regis Philbin[^ref-23], and Gaming Nexus mentioned takes on Michael Jackson and Arnold Schwarzenegger[^ref-27]. IGN's preview listed "pretty boy Brad Cruise", "Slick Willy" standing in for Bill Clinton, and "Mike Bison", who says "I'm will eat your children. I'll eat all the children."[^ref-29] Computer Gaming World's reviewer named that "thinly disguised Mike Tyson" his favourite of the visiting personalities[^ref-31].
+From Buddy's small casino the player moves on through the Egyptian, the Medieval, the Solid Gold, the Big Top, Pirate's Gold, the Poseidon and the Grand Hoyle,[^ref-37] each run by a new boss who hires the player at the start of the mission[^ref-23]. The casinos parody real Las Vegas resorts. IGN's June 2002 preview called Buddy's Casino "an ersatz Golden Nugget" and matched the Egyptian to the Luxor, the Medieval to the Excalibur, the Solid Gold to the Hard Rock and the Poseidon to the Bellagio[^ref-29]; IGN's review named the same Luxor, Excalibur, Hard Rock and Bellagio knock-offs[^ref-25], and Gaming Nexus noted versions of Excalibur, Luxor and the Stratosphere[^ref-27]. The second casino, The Egyptian, asks the player to earn $200,000, reach Level III and achieve a 250 casino rating[^ref-24]. Along the way the player meets celebrity parodies; GameSpot heard spoofs of Bill Cosby, Siegfried & Roy and Regis Philbin[^ref-23], and Gaming Nexus mentioned takes on Michael Jackson and Arnold Schwarzenegger[^ref-27]. IGN's preview listed "pretty boy Brad Cruise", "Slick Willy" standing in for Bill Clinton, and "Mike Bison", who says "I'm will eat your children. I'll eat all the children."[^ref-29] Computer Gaming World's reviewer named that "thinly disguised Mike Tyson" as a favourite of the visiting personalities[^ref-31].
 
 ## Gameplay
 
@@ -52,7 +52,7 @@ From Buddy's small casino the player moves on to progressively larger properties
 
 The casino is shown from a fixed isometric viewpoint[^ref-18][^ref-27]. Objects are placed by drag and drop and can be rotated before placement, while wall-mounted facilities such as the cashier's booth and security office need a free section of wall; an object's icon turns red when it cannot go where the player wants it[^ref-24]. An event ticker at the top of the screen flags important issues, and icons let the player zoom in and out[^ref-23].
 
-Reviewers consistently criticised what the interface left out. The map cannot be rotated[^ref-25][^ref-27], there is no minimap for jumping around large casinos[^ref-22][^ref-23], and the camera cannot be locked onto a patron, an employee or a ticker event, so troublemakers have to be found by scrolling[^ref-23][^ref-27]. IGN noted that there is no speed slider, but thought the omission justified: "There's good reason a speed slider was omitted from this game, such a thing would make everything absolutely pointless"[^ref-25].
+Reviewers consistently criticised what the interface left out. The map cannot be rotated[^ref-25][^ref-27], there is no minimap for jumping around large casinos[^ref-22][^ref-23], and the camera cannot be locked onto a patron, an employee or a ticker event, so troublemakers have to be found by scrolling[^ref-23][^ref-27]. The manual does describe a shortcut: pressing the Spacebar soon after a message about a specific place centers the camera there[^ref-37]. IGN noted that there is no speed slider, but thought the omission justified: "There's good reason a speed slider was omitted from this game, such a thing would make everything absolutely pointless"[^ref-25].
 
 ### Structure and Progression
 
@@ -62,9 +62,9 @@ Each casino has a Level Status that controls which games and services can be bui
 
 ### Puzzles and Mechanics
 
-The player fills the floor with games such as blackjack, poker, craps, roulette, baccarat, Pai Gow poker, slot machines and video poker, and adds facilities including cashier's booths, restrooms, bars, lounges, bingo, keno and gift shops; hotels can offer in-room keno, video games and Internet access[^ref-18]. Decorations such as statues, fountains and plants draw customers toward nearby games[^ref-18][^ref-22]. MobyGames' description lists four kinds of patron: Tourists (60% of the clientele), Gamblers, High Rollers and celebrity VIP High Rollers[^ref-18].
+The player fills the floor with games such as blackjack, poker, craps, roulette, baccarat, Pai Gow poker, slot machines and video poker, and adds facilities including cashier's booths, restrooms, bars, lounges, bingo, keno and gift shops; hotels can offer in-room keno, video games and Internet access[^ref-18]. Decorations such as statues, fountains and plants draw customers toward nearby games[^ref-18][^ref-22]. MobyGames' description lists four kinds of patron: Tourists (60% of the clientele), Gamblers, High Rollers and celebrity VIP High Rollers[^ref-18]. The manual adds a fifth, cheaters[^ref-37].
 
-Customers need cash desks or ATMs, restrooms, food and drink, and hotel rooms; neglecting these makes them leave and give bad reviews[^ref-17]. Staff include machine attendants, custodians, waitresses and security guards[^ref-17], and Gaming Nexus noted that showgirls can be hired and that each worker can be assigned a route[^ref-27]. Rival casinos send spies and saboteurs, so security has to be managed[^ref-23][^ref-22]. In the version Sierra showed IGN in June 2002, each kind of rival used its own method: the family-owned Medieval sent clowns to lure customers away, the mob-run Poseidon sent thugs to wreck machines, and corporate casinos such as the Pirate's Gold used lawyers to obstruct business[^ref-29].
+Customers need cash desks or ATMs, restrooms, food and drink, and hotel rooms; neglecting these may make them leave and give bad reviews[^ref-17]. Staff include machine attendants, custodians, waitresses and security guards[^ref-17], and Gaming Nexus noted that showgirls can be hired and that each worker can be assigned a route[^ref-27]. Rival casinos send spies and saboteurs, so security has to be managed[^ref-23][^ref-22]. The player can strike back: after hiring a spy to watch another casino, the player can launch a limited number of attacks on it, and can try to bribe attackers sent the other way[^ref-37]. In the version Sierra showed IGN in June 2002, each kind of rival used its own method: the family-owned Medieval sent clowns to lure customers away, the mob-run Poseidon sent thugs to wreck machines, and corporate casinos such as the Pirate's Gold used lawyers to obstruct business[^ref-29].
 
 According to Wikipedia, the player can raise the house edge as far as a cheating mode and accept crooked deals such as money laundering, at the risk of financial and rating penalties if the city authorities find out[^ref-17]. The player can also host poker and blackjack tournaments, which Computer Gaming World called "quite fun"[^ref-31]; Gaming Nexus described tournaments of Texas Hold'em or Five Card Draw played over 16 rounds in a Hoyle-style card table view[^ref-27].
 
@@ -83,13 +83,13 @@ According to Wikipedia, the player can raise the house edge as far as a cheating
 
 GameZone's Michael Lafferty was the most positive, calling it "a smooth, glitzy program" and praising its sound in particular (8.7): "this is one of the few 'tycoon' class games that seems to have paid as much attention to the sound quality as to the graphical quality"[^ref-24].
 
-GameSpot's Andrew Park gave it 5.9, writing that it "lacks a lot of features that you'd expect from any good management game, though it still manages to be enjoyable at times," and that the developer's inexperience with the genre was "pretty obvious"[^ref-23]. He also found it hard to justify the $40 retail price[^ref-23].
+GameSpot's Andrew Park gave it 5.9, writing that it "lacks a lot of features that you'd expect from any good management game, though it still manages to be enjoyable at times," and that the developer's inexperience with the genre was "pretty obvious"[^ref-23]. The review also found it hard to justify the $40 retail price[^ref-23].
 
-GameSpy's Kevin Rice listed "nice graphics, easy learning curve, sandbox mode, decent music and voice work" as pros and "perhaps too easy" among the cons, reporting that he finished all the scenarios "in a weekend of relatively casual play"[^ref-22].
+GameSpy's Kevin Rice listed "nice graphics, easy learning curve, sandbox mode, decent music and voice work" as pros and "perhaps too easy" among the cons, reporting that all the scenarios could be finished "in a weekend of relatively casual play"[^ref-22].
 
 Computer Gaming World's John Fletcher gave it three stars out of five, finding it "entertaining and technologically impressive, but also shallow and vaguely unsatisfying"[^ref-31]. Fletcher judged that it "obviously aims to emulate the classic RollerCoaster Tycoon" but lacks that game's hook, since the player can only place objects rather than build or customise the casino; the verdict was "Holds two pair when it really needs a full house"[^ref-31]. CGW listed the price as $39.99[^ref-31].
 
-IGN's Ivan Sulic was the harshest of the major sites, calling it "a tycoon game with zero lasting appeal and even less challenge" and reporting that the game, left running for twenty minutes "on a couple of different casinos", still completed the missions[^ref-25]. Gaming Nexus's John Yan called it "a valiant attempt at developing a fun and addicting tycoon type game" that "ultimately fails in keeping you interested after a few scenarios"[^ref-27].
+IGN's Ivan Sulic was also sharply critical, calling it "a tycoon game with zero lasting appeal and even less challenge" and reporting that the game, left running for twenty minutes "on a couple of different casinos", still completed the missions[^ref-25]. Gaming Nexus's John Yan called it "a valiant attempt at developing a fun and addicting tycoon type game" that "ultimately fails in keeping you interested after a few scenarios"[^ref-27].
 
 ### Modern Assessment
 
@@ -99,6 +99,7 @@ MobyGames averages 14 critic reviews at 65%. The highest are GameZone (84%) and 
 
 - **MobyGames critic average:** 65% from 14 reviews[^ref-21]
 - **MobyGames player average:** 3.5 out of 5 from nine ratings[^ref-21]
+- **Metacritic:** 65 from 10 critic reviews[^ref-39]
 - **My Abandonware user rating:** 4.14/5 from 58 votes[^ref-13]
 
 ## Development
@@ -107,7 +108,7 @@ MobyGames averages 14 critic reviews at 65%. The highest are GameZone (84%) and 
 
 Sierra, then a Vivendi Universal studio, announced Casino Empire on February 19, 2002 for a worldwide release that fall[^ref-28][^ref-30]. Product manager Steve Beinner said: "We've captured the essence of Las Vegas, from the massive scale of the buildings and structures to the sights and sounds that you'd really see in a casino"[^ref-28][^ref-30].
 
-In June 2002 producer Steve van Horn and designer/programmer Scott Bodenbender showed the game to IGN. The preview reported that it used "an entirely new engine", would ship in October with eight playable casinos, each based on a real Vegas casino, and let players place Blackjack, Craps, Roulette, Pai Gow, 5-card draw, Texas Hold 'Em and slots[^ref-29]. Computer Gaming World's November 2002 preview described a "Casino Theme Park" in which the player hires dealers, feeds players, sabotages rivals and fends off the mob[^ref-32].
+In June 2002 producer Steve van Horn and designer/programmer Scott Bodenbender showed the game to IGN. The preview reported that it used "an entirely new engine", would ship in October with eight playable casinos, each based on a real Vegas casino, and let players place Blackjack, Craps, Roulette, Pai Gow, 5-card draw, Texas Hold 'Em and slots[^ref-29]. Computer Gaming World's November 2002 preview described a "Casino Theme Park" in which the player hires dealers, feeds players, sabotages rivals and fends off the mob[^ref-32]. It promised "12 gaudily themed casino challenges"[^ref-32]; the finished game's manual describes eight casinos[^ref-37].
 
 ### Production
 
@@ -164,7 +165,7 @@ Computer Gaming World's review box lists the following requirements[^ref-31]:
 | Hard drive | 665 MB (565 MB per the game's readme[^ref-36]) | Not listed (565 MB per the readme[^ref-36]) |
 | Multiplayer | None | |
 
-MobyGames' record for the Windows release adds Windows 98 as the minimum operating system, DirectX 7.0, a 4x CD-ROM drive, full-screen display at 800x600, keyboard and mouse input, and one offline player[^ref-20]. The game shipped on CD-ROM, and the 2008 iWin release was a download[^ref-20]. Computer Gaming World gave the game's website as casinoempire.sierra.com[^ref-31].
+MobyGames' record for the Windows release adds Windows 98 as the minimum operating system, DirectX 7.0, a 4x CD-ROM drive, full-screen display at 800x600, keyboard and mouse input, and one offline player[^ref-38]. The game shipped on CD-ROM, and the 2008 iWin release was a download[^ref-20]. Computer Gaming World gave the game's website as casinoempire.sierra.com[^ref-31].
 
 ### Version History
 
@@ -174,14 +175,14 @@ MobyGames' record for the Windows release adds Windows 98 as the minimum operati
 | Casino Empire | October 2002 | Windows | Germany, Italy, United Kingdom (Vivendi Universal distribution)[^ref-20] |
 | Casino Empire | October 18, 2002 | Windows | France[^ref-20] |
 | Sold Out Software | 2004 | Windows | United Kingdom budget re-release, Sold Out Sales & Marketing[^ref-20] |
-| Encore Software | Not established | Windows | Re-release under the Encore Software name, rated T by the ESRB[^ref-34] |
+| Encore Software | Not established | Windows | The ESRB also lists a Teen rating under Encore Software[^ref-34] |
 | iWin download | March 19, 2008 | Windows | Worldwide download release distributed by iWin[^ref-20] |
 
 **Release date variations:** Wikipedia gives September 23, 2002 for North America and October 25, 2002 for Europe[^ref-17]. GameSpot also lists September 23[^ref-23], GameZone gives September 27[^ref-24], and GameSpy and IGN list October 7, 2002[^ref-22][^ref-26]. MobyGames dates the French release October 18, 2002 and gives only "Oct 2002" for Germany, Italy and the UK[^ref-20].
 
 **Alternate titles:** Casino Empire; Hoyle Casino Empire: Build It. Run It. Rule It.; Casino Empire: Construisez et bâtissez Las Vegas (French); Casino Empire: Construa, administre e domine Las Vegas (Portuguese)[^ref-18][^ref-13].
 
-**Age ratings:** MobyGames lists USK 0 (Germany), ELSPA 11+ (UK), ACB G8+ (Australia) and SELL TP (France) alongside the ESRB's Teen[^ref-20].
+**Age ratings:** MobyGames lists USK 0 (Germany), ELSPA 11+ (UK), ACB G8+ (Australia) and SELL TP (France) alongside the ESRB's Teen[^ref-38].
 
 **ESRB rating:** Teen. The ESRB's record for the original Sierra Entertainment release gives the descriptors Gambling, Mild Language and Suggestive Themes[^ref-33]; GameSpy and IGN listed Mild Language, Simulated Gambling and Suggestive Themes[^ref-22][^ref-26], the same descriptors as the ESRB's later Encore Software rating[^ref-34].
 
@@ -225,7 +226,7 @@ Reviewers at the time treated Casino Empire as Sierra's first try at taking the 
 [^ref-17]: [Wikipedia – Hoyle Casino Empire](https://en.wikipedia.org/wiki/Hoyle_Casino_Empire) – in-house Sierra development, release dates, genre, series, game modes and mechanics, review scores
 [^ref-18]: [MobyGames – Hoyle Casino Empire](https://www.mobygames.com/game/8033/hoyle-casino-empire/) – release date, credits count, genre/perspective, ESRB, middleware, alternate titles, game description
 [^ref-19]: [MobyGames – Hoyle Casino Empire credits (Windows)](https://www.mobygames.com/game/8033/hoyle-casino-empire/credits/windows/) – full development credits, composer, voice cast, licensed music
-[^ref-20]: [MobyGames – Hoyle Casino Empire releases](https://www.mobygames.com/game/8033/hoyle-casino-empire/releases/) – regional release dates and distributors, 2004 UK Sold Out re-release, 2008 iWin download release, system requirement attributes, USK/ELSPA/ACB/SELL ratings
+[^ref-20]: [MobyGames – Hoyle Casino Empire releases](https://www.mobygames.com/game/8033/hoyle-casino-empire/releases/) – regional release dates and distributors, 2004 UK Sold Out re-release, 2008 iWin download release
 [^ref-21]: [MobyGames – Hoyle Casino Empire reviews](https://www.mobygames.com/game/8033/hoyle-casino-empire/reviews/) – 14 critic scores, 65% average, CGW 60%, player average
 [^ref-22]: [GameSpy – Casino Empire review, Kevin Rice, October 30, 2002 (Wayback)](https://web.archive.org/web/20120101191715/http://pc.gamespy.com/pc/casino-empire/582653p1.html) – pros/cons, "first building sim-type game with the Hoyle name", ESRB descriptors, release date
 [^ref-23]: [GameSpot – Casino Empire review, Andrew Park, October 4, 2002 (Wayback)](https://web.archive.org/web/20070930230411/http://www.gamespot.com/pc/strategy/casinoempire/review.html) – 5.9 score, "Sierra Attractions", missing interface features, celebrity spoofs, licensed music, $40 price
@@ -242,4 +243,6 @@ Reviewers at the time treated Casino Empire as Sierra's first try at taking the 
 [^ref-34]: [ESRB – Casino Empire (Encore Software)](https://www.esrb.org/ratings/11005/casino-empire/) – Teen rating for the Encore Software release, Mild Language, Simulated Gambling, Suggestive Themes
 [^ref-35]: [Internet Archive – Hoyle Casino Empire Demo](https://archive.org/details/si_casinoempire_demo) – 2002 demo item, Sierra Entertainment, single installer file
 [^ref-36]: Hoyle Casino Empire retail CD-ROM, Readme.txt – "565MB Hard Disk Space" under both required and recommended systems
-[^ref-37]: [GameSpy – Casino Empire (Wayback)](https://web.archive.org/web/20120101191715/http://pc.gamespy.com/pc/casino-empire/582653p1.html) – "Developer: Sierra Attractions"
+[^ref-37]: Hoyle Casino Empire manual (CasinoEmpireManual.pdf on the re-release CD-ROM), Sierra Entertainment, 2002 – patrons, attacks, message shortcut, pp. 11, 21, 27, 33-36, 46-48
+[^ref-38]: [MobyGames – Hoyle Casino Empire specs](https://www.mobygames.com/game/8033/hoyle-casino-empire/specs/) – system requirements, media, input devices, age ratings
+[^ref-39]: [Metacritic – Casino Empire](https://www.metacritic.com/game/casino-empire/) – Metascore 65, 10 critic reviews
