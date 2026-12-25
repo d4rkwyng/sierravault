@@ -10,14 +10,14 @@ series: Standalone
 engine: Apple II Assembly
 protagonist: None (player controls a can of insecticide)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-02'
+last_updated: '2026-12-25'
 description: Pest Patrol is a fixed shooter written by Mark Allen and published by
   Sierra On-Line under its SierraVision label in 1982 for the Apple II.
 tags: [1980s, shooter, sierra, standalone]
 ---
 # Pest Patrol
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -69,7 +69,7 @@ The insects follow "elaborate flight paths which are the same from game to game"
 
 The bugs drop four types of bomb:[^ref-21]
 - **Simple bombs:** thrown straight at the player and explode on impact with the ground
-- **Homing bombs:** move diagonally, following the player's can
+- **Homing bombs:** move diagonally, following the player's can (Softalk's review says they "move horizontally"[^ref-32])
 - **Time bombs:** fall like simple bombs, then sit at the bottom of the screen for a few seconds before exploding harmlessly
 - **Homing time bombs:** combine both behaviours
 
@@ -91,13 +91,13 @@ Points are scored for destroying insects, and every 1,500 points awards an extra
 
 Owen Linzmayer reviewed Pest Patrol in *Creative Computing Video & Arcade Games* (Vol. 1, No. 2, Fall 1983, p. 93).[^ref-21] He said its 40 waves made it "unique in a crowd of games with similar themes" and praised its hi-res animation. He closed: "I continue to enjoy this game because it has something that many other programs need desperately: variety."[^ref-21]
 
-Softalk's October 1982 software review, written a year earlier, described Pest Patrol as "taking Threshold out of space and combining it with elements of Centipede", from "good old On-Line with an image lift". It praised the practice mode: "In the practice mode you have seventy-seven cans and can still play any level up to level twenty-nine". It concluded that "while the arcade freak will certainly like the intense challenge of the higher levels, the ordinary player is more likely to enjoy the cleverness of the graphics and the surprises of each level."[^ref-32] Softalk's price in that review was $34.95.[^ref-32] Its November 1982 new-products listing described the game as a "Frenzied new bug game with hopping spiders, killer butterflies, and shielding snails — all with dive-bombing capabilities."[^ref-33]
+Softalk's October 1982 software review, written a year earlier, described Pest Patrol as "taking Threshold out of space and combining it with elements of Centipede", from "good old On-Line with an image lift". It praised the practice mode: "In the practice mode you have seventy-seven cans and can still play any level up to level twenty-nine". It concluded that "while the arcade freak will certainly like the intense challenge of the higher levels, the ordinary player is more likely to enjoy the cleverness of the graphics and the surprises of each level."[^ref-32] Softalk's price in that review was $34.95.[^ref-32] Its new-products listing, printed in both the October and November 1982 issues, described the game as a "Frenzied new bug game with hopping spiders, killer butterflies, and shielding snails — all with dive-bombing capabilities."[^ref-32][^ref-33] Sierra's own catalogue promised: "This game will drive you buggy! ... Squirt fast through the 40 levels or squirt your last!"[^ref-34]
 
 ### Modern Assessment
 
 **Aggregate Scores:**
 - **MyAbandonware:** No user ratings yet[^ref-1]
-- **MobyGames:** 1 rating, no score displayed (as of November 2026)[^ref-3]
+- **MobyGames:** 5.0 out of 5 from a single player rating; no critic reviews[^ref-3]
 
 Retro365's 2025 retrospective credits Allen with "crisp control with interesting enemy design and tight animation", saying the game "felt fast and reactive" on the Apple II.[^ref-22] It also argues that the Space Invaders concept "had largely exhausted itself", that the game "struggled to stand out", and that it "became one of Sierra's more obscure releases, a clever, well-made game that never had a chance to find its place in the market."[^ref-22]
 
@@ -274,5 +274,6 @@ Sierra produced numerous action games for the Apple II during the early 1980s. P
 [^ref-29]: [Sierra On-Line product catalog (mocagh.org scan)](https://mocagh.org/sierra/sierra-catalog2.pdf) - lists "PEST PATROL APPLE Price: $29.95"
 [^ref-30]: [Wikipedia - Lunar Leeper](https://en.wikipedia.org/wiki/Lunar_Leeper) - horizontally scrolling shooter by Chuck Bueche, SierraVision label, 1982
 [^ref-31]: [Eli's Software Encyclopedia - Category:1982 Sierra](https://elisoftware.org/wiki/Category:1982_Sierra) - 1982 Sierra releases including Creepy Corridors (VIC-20) and Pest Patrol
-[^ref-32]: [Softalk, October 1982 (Internet Archive)](https://archive.org/details/softalkv3n02oct1982) - Pest Patrol software review, p. 150: forty levels, first twenty-nine selectable with the plus key, seventy-seven practice cans, six pest types, $34.95
+[^ref-32]: [Softalk, October 1982 (Internet Archive)](https://archive.org/details/softalkv3n02oct1982) - Pest Patrol software review, pp. 149-150, and new-products listing: forty levels, first twenty-nine selectable with the plus key, seventy-seven practice cans, six pest types, $34.95
 [^ref-33]: [Softalk, November 1982 (Internet Archive)](https://archive.org/details/softalkv3n03nov1982) - new-products listing: "Pest Patrol. Allen." Sierra On-Line, $34.95, 10/82
+[^ref-34]: [Sierra On-Line software catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) - SierraVision section: Pest Patrol blurb, "the 40 levels"
