@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity
 protagonist: Shawn O'Conner
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-13'
+last_updated: '2026-12-25'
 composer: [Ryan Grogan]
 description: 'Hero-U: Rogue to Redemption is an epic fantasy adventure and role-playing
   game created by Lori Ann Cole and Corey Cole, the designers behind Sierra On-Line''s
@@ -19,7 +19,7 @@ tags: [2010s, adventure, coles, hero-u, rpg, sierra]
 ---
 # Hero-U: Rogue to Redemption
 
-<small style="color: gray">Last updated: December 13, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ The game places players in the role of Shawn O'Conner, a young wannabe thief who
 
 ## Story Summary
 
-The story begins with Shawn O'Conner, a would-be thief whose very first burglary attempt goes wrong[^ref-46]. When he is caught, rather than facing imprisonment, he receives an unusual sentence: attendance at Hero University, ostensibly to become a better citizen[^ref-9]. However, beneath this surface story lies a deeper mystery that Shawn must unravel over the course of his education. The school operates under the Latin motto "Per Lucem Tenabras Frangimus"—Through Light We Shatter the Darkness[^ref-10].
+The story begins with Shawn O'Conner, a would-be thief whose very first burglary attempt goes wrong[^ref-46]. When he is caught, rather than facing imprisonment, he receives an unusual sentence: attendance at Hero University, ostensibly to become a better citizen[^ref-9]. However, beneath this surface story lies a deeper mystery that Shawn must unravel over the course of his education. The school operates under the Latin motto "Per Lucem Tenabras Frangimus"[^ref-10].
 
 Hero University is no ordinary academy. It houses multiple schools training different types of heroes, though Shawn specifically enters the Rogues class—which operates undercover as Bard students to conceal their true nature[^ref-11]. The castle itself sits atop a labyrinth of abandoned wine cellars, stunning sea caves, creepy catacombs, and deadly dungeons, all of which Shawn must explore during his nighttime adventures[^ref-5]. As he navigates both the social hierarchy of the university and the physical dangers beneath it, Shawn encounters supernatural threats including ghosts who require his help—though communicating with them first requires crafting a special gris-gris charm with the cook's assistance[^ref-12].
 
@@ -70,7 +70,7 @@ The guide principle "DOING is better than TRAINING" reflects the game's skill sy
 
 ### Puzzles and Mechanics
 
-Hero-U features adventure game puzzles integrated with its RPG systems, including the game's motto puzzle[^ref-10] and a secret passage behind the shield relief in the Hall of Heroes[^ref-21]. The puzzle design emphasizes multiple solutions based on character build and player approach—"Figuring out puzzles, exploring the consequences of dialogue options, and playing according to your own path are the elements that make this game fun"[^ref-21].
+Hero-U features adventure game puzzles integrated with its RPG systems, including the game's motto puzzle[^ref-10] and a secret passage behind the shield relief in the Hall of Heroes[^ref-21]. The GameFAQs guide's author writes that "Figuring out puzzles, exploring the consequences of dialogue options, and playing according to your own path are the elements that make this game fun"[^ref-21].
 
 Combat, while present, is entirely optional for players who prefer a pure adventure experience[^ref-22]. As a Rogue, Shawn can sneak around many combat situations, and the game even includes an achievement for completing it without ever getting into a fight[^ref-23]. For those who choose to engage enemies, the turn-based system allows for tactical positioning and sneak attacks; as one fan guide puts it, "If you do manage to sneak up on an enemy unnoticed, your attack damage will dramatically increase"[^ref-21]. The same guide names the Serpent's Tooth as the game's strongest weapon: its "Base damage is higher than any other weapon, even at maximum stats"[^ref-21].
 
@@ -82,7 +82,7 @@ The game also includes a card game called Poobah that provides both entertainmen
 
 The original PC release in July 2018 drew a small set of critic reviews; Metacritic's PC page lists four, from Ragequit.gr, Adventure Gamers, RPGamer and CD-Action, each scoring 80[^ref-29]. Ragequit.gr (July 2018) noted the game was "Made unapologetically for the die-hard Quest For Glory fans" and called it "part journey through time, part heartfelt tribute to an innocence you believed long lost and a damn addictive game in its own right"[^ref-29]. Adventure Gamers (July 2018) wrote: "The founding family of Quest for Glory has returned with an all-new unofficial entry that proves worthy of its predecessors' legacy yet still manages to distinguish itself entirely on its own"[^ref-29].
 
-RPGWatch's Corwin (September 2018) wrote: "The Coles have picked up right where they left off twenty years ago with a game I thoroughly enjoyed from start to finish", though he called it "A very good game that is just short of being excellent, because of one or more minor issues that reduce the level of enjoyment a little bit"[^ref-24]. RPGamer's Michael Baker (September 2018) observed that "Hero-U: Rogue to Redemption couldn't get everything absolutely perfect, but no game ever really does. Instead, it got a whole lot of things just right, which was enough to counterbalance most issues"[^ref-11].
+RPGWatch's Corwin (September 2018) wrote: "The Coles have picked up right where they left off twenty years ago with a game I thoroughly enjoyed from start to finish", though the review called it "A very good game that is just short of being excellent, because of one or more minor issues that reduce the level of enjoyment a little bit"[^ref-24]. RPGamer's Michael Baker (September 2018) observed that "Hero-U: Rogue to Redemption couldn't get everything absolutely perfect, but no game ever really does. Instead, it got a whole lot of things just right, which was enough to counterbalance most issues"[^ref-11].
 
 ### Modern Assessment
 
@@ -90,13 +90,13 @@ The Nintendo Switch port of February 2021 brought a second, larger round of revi
 
 Not all Switch reviews were positive. GameCritics (February 2021) awarded 6/10, describing it as "a love letter to fans of this genre and of these developers" while acknowledging its limitations[^ref-25][^ref-30]. GameGrin (July 2021) gave only 50/100, finding it "too slow for my liking" with "sedate pace and minimalist mechanics"[^ref-30].
 
-The latest major review came from RPGFan in September 2022, when Hilary Andreff scored the Switch version 88/100 and advised "If you're a fan of Quest for Glory, school-based adventures, or rogues, you want to sign up at Hero-U right now"[^ref-28].
+A later review came from RPGFan in September 2022, when Hilary Andreff scored the Switch version 88/100 and advised "If you're a fan of Quest for Glory, school-based adventures, or rogues, you want to sign up at Hero-U right now"[^ref-28].
 
 **Aggregate Scores:**
 - **Metacritic (PC):** 80/100 (4 critic reviews)[^ref-29]
 - **Metacritic (Switch):** 76/100 (14 critic reviews)[^ref-30]
 - **OpenCritic:** 76 average, 53% critics recommend[^ref-31]
-- **MobyGames:** Moby Score 7.3; Critics 74% (16 reviews); Players (1 rating)[^ref-15]
+- **MobyGames:** Critics 74% (23 ratings); Players 4.0/5 (1 rating), as of December 2026[^ref-15]
 - **GOG User Reviews:** 4.4/5[^ref-3]
 
 ## Development
@@ -113,12 +113,14 @@ The Coles were candid about the commercial challenges facing their style of game
 
 The first Kickstarter campaign launched in October 2012, seeking $400,000 to fund development[^ref-32]. The campaign met its goal with four hours left[^ref-13], ultimately raising $409,150 from 6,093 backers[^ref-17]. A second Kickstarter campaign, which ran from May 12 to June 16, 2015 (35 days), sought $100,000 and raised $116,888 from 1,869 backers[^ref-52][^ref-17], bringing total crowdfunding to over half a million dollars. According to the postmortem, fans wanted a game like Quest for Glory IV, which had a $1.5 million budget in 2015 dollars, and "The Kickstarter provided 25% of that"[^ref-7].
 
-Development proved far more challenging than anticipated. "We figured we could turn out the original concept game in 1-2 years, but development ballooned to over five years," Corey Cole later admitted[^ref-33]. The game was developed by a remote, part-time team facing numerous hurdles. In January 2015, the project underwent a significant reboot when experienced Unity developers were added to address technical challenges[^ref-1]. The original concept changed considerably during this period—the final product "bears little resemblance to early concept art" according to contemporary coverage[^ref-18].
+Development proved far more challenging than anticipated. "We figured we could turn out the original concept game in 1-2 years, but development ballooned to over five years," Corey Cole later admitted[^ref-33]. The game was developed by a remote, part-time team facing numerous hurdles[^ref-7]. In January 2015, the project underwent a significant reboot when experienced Unity developers were added to address technical challenges[^ref-1]. The original concept changed considerably during this period—the final product "bears little resemblance to early concept art" according to contemporary coverage[^ref-18].
 
 Cidney Hamilton, the game's programmer, provided detailed insight into the production challenges in a postmortem: "We could have shipped sooner by cutting features; the Coles chose not to do this"[^ref-7]. The Coles used Patreon support alongside Kickstarter funds to complete the project[^ref-28]. The game's total budget exceeded $1 million by the time of release[^ref-1].
 
 **Development Credits:**[^ref-15]
-- **Lead Designers:** Lori Ann Cole, Corey Cole
+- **Created, Designed, and Directed by:** Lori Ann Cole, Corey Cole
+- **Lead Designer:** Lori Ann Cole
+- **Concept and Technical Designer:** Corey Cole
 - **Composer:** Ryan Grogan
 - **Studio:** Transolar Games, the Coles' own studio (their earlier FAR Studio was by then used for art and web development)[^ref-34]
 - **Writer:** Josh Mandel, hired to help with the writing backlog[^ref-7]
@@ -148,12 +150,12 @@ Character interaction and dialogue received particular attention. "To Lori, inte
 **Nintendo Switch Version:**[^ref-38]
 - **File Size:** 4.3 GB
 - **Supported Modes:** TV mode, Tabletop mode, Handheld mode
-- **Languages:** French, American English
+- **Languages:** American English, French[^ref-55], German[^ref-56]
 - **Touch Controls:** Touchscreen supported; TechRaptor praised the port's touchscreen use[^ref-16]
 
 ### Cut Content
 
-The extended development period and budget constraints inevitably resulted in some features being scaled back or removed from the original vision. The combat system underwent significant changes from early designs—the original Quest for Glory-style action-oriented 1v1 duels were replaced with a turn-based system[^ref-18]. Corey Cole later wrote on the Steam forums, "I originally designed the combat to use an Action Point system, but the programmer had a lot of problems implementing it"[^ref-14]. The postmortem adds that stretch goals "such as voice acting, some boss fights, and a companion NPC" had to be scrapped after the second Kickstarter met its goal without vastly exceeding it[^ref-7].
+The extended development period and budget constraints inevitably resulted in some features being scaled back or removed from the original vision. The combat system changed during development, although the 2012 Kickstarter pitch already described a "turn-based RPG with adventure game puzzles and immersive story"[^ref-58]. Corey Cole later wrote on the Steam forums, "I originally designed the combat to use an Action Point system, but the programmer had a lot of problems implementing it"[^ref-14]. The postmortem adds that stretch goals "such as voice acting, some boss fights, and a companion NPC" had to be scrapped after the second Kickstarter met its goal without vastly exceeding it[^ref-7].
 
 ### Version History
 
@@ -161,10 +163,13 @@ The extended development period and budget constraints inevitably resulted in so
 |---------|------|----------|-------|
 | 1.0 | July 10, 2018 | PC/Mac/Linux | Initial release on Steam[^ref-18][^ref-37]; GOG page lists July 9, 2018[^ref-3] |
 | Mac App Store | December 20, 2018 | macOS | Initial Mac App Store release, published by MacPlay Digital, LLC[^ref-15] |
-| 1.5 | February 25, 2019 | All | Quality of life improvements, pacifist route fixes, UI improvements[^ref-39] |
+| 1.5 | February 2019 | All | Quality of life improvements, pacifist route fixes, UI improvements[^ref-39] |
+| 2.1 | March 23, 2020 | All | Bug fixes; full French translation[^ref-55] |
 | 2.2 | July 25, 2020 | All | Multiple bug fixes[^ref-41] |
 | Switch | February 9, 2021 | Nintendo Switch | Console port release[^ref-38] |
-| 20210817 | August 17, 2021 | All | Latest major version[^ref-42] |
+| German | August 5, 2021 | All | German translation by Fabian Wiescher[^ref-56] |
+| 20210817 | August 17, 2021 | All | Build listed on GOGDB[^ref-42] |
+| 2.2.1 | September 3, 2021 | All | Updated German localization; autosave fix[^ref-57] |
 | PS4/PS5 | April 24, 2025 | PlayStation 4, PlayStation 5 | Console release published by Silesia Games[^ref-53][^ref-54] |
 
 ### Technical Issues
@@ -178,7 +183,7 @@ PCGamingWiki notes that as of version 1.5 the resolution cannot be changed in-ga
 Hero-U contains numerous pop culture references spanning fantasy and '90s cinema to Baroque music and Stephen King[^ref-16]. Specific examples include:
 
 - A character named "Caesari Sosi," a reference to Keyser Söze from The Usual Suspects[^ref-16]
-- The game's motto "Per Lucem Tenabras Frangimus" (Through Light We Shatter the Darkness) serves as a puzzle hint[^ref-10]
+- The game's motto "Per Lucem Tenabras Frangimus" serves as a puzzle hint[^ref-10]
 - Multiple references to the Quest for Glory series, though not direct story continuity
 - Puns and wordplay throughout the dialogue, continuing the Coles' trademark humor[^ref-43]
 
@@ -208,7 +213,7 @@ The game earned award nominations including "Best Writing - Comedy" and "Best No
 
 ### Collections
 
-Hero-U: Rogue to Redemption has remained available as a standalone title across multiple digital storefronts including Steam, GOG, Humble Bundle, the Mac App Store, itch.io, and Fireflower Games[^ref-35]. It has not been included in any major compilation releases as of 2026. A Nintendo Switch port published by Silesia Games followed on February 9, 2021[^ref-38], and PlayStation 4 and PlayStation 5 editions, also published by Silesia Games, were released on April 24, 2025[^ref-53][^ref-54].
+Hero-U: Rogue to Redemption has been sold as a standalone title on digital storefronts including Steam, GOG, Humble Bundle, the Mac App Store, itch.io, and Fireflower Games[^ref-35]. It has not been included in any major compilation releases as of 2026. A Nintendo Switch port published by Silesia Games followed on February 9, 2021[^ref-38], and PlayStation 4 and PlayStation 5 editions, also published by Silesia Games, were released on April 24, 2025[^ref-53][^ref-54].
 
 ### Fan Projects
 
@@ -272,7 +277,7 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 [^ref-12]: ChapterCheats – "Hero-U: Rogue to Redemption" hint page (cited as text only; the site's sidebar promotes adult games) – ghost communication mechanics
 [^ref-13]: [Forbes Kickstarter Coverage](https://www.forbes.com/sites/erikkain/2012/11/19/hero-u-rogue-to-redemption-approaches-the-kickstarter-finish-line/) – Kickstarter page quote on commercial challenges; goal met with four hours left
 [^ref-14]: [Steam Community Discussion](https://steamcommunity.com/app/375440/discussions/0/1743355067136229554/?ctp=2) – Corey Cole on the abandoned Action Point combat design; player notes on story events and lack of voice acting
-[^ref-15]: [MobyGames – Hero-U: Rogue to Redemption](https://www.mobygames.com/game/111162/hero-u-rogue-to-redemption/) – credits, platforms, ratings (Moby Score 7.3, Critics 74% from 16 reviews), releases (Mac App Store, Dec 20, 2018, MacPlay Digital, LLC), technical details
+[^ref-15]: [MobyGames – Hero-U: Rogue to Redemption](https://www.mobygames.com/game/111162/hero-u-rogue-to-redemption/) – credits, platforms, ratings (critics 74% from 23 ratings, December 2026), releases (Mac App Store, Dec 20, 2018, MacPlay Digital, LLC), technical details
 [^ref-16]: [TechRaptor Switch Review](https://techraptor.net/gaming/reviews/hero-u-rogue-to-redemption-nintendo-switch-review) – review score, touchscreen praise, easter eggs, technical issues
 [^ref-17]: [Choicest Games Review](https://www.choicestgames.com/2018/10/hero-u-rogue-to-redemption-review.html) – both Kickstarter campaigns ($409,150 / $116,888), visual novel comparison, no voice acting
 [^ref-18]: [Rock Paper Shotgun Release Coverage](https://www.rockpapershotgun.com/2018/07/10/hero-u-rogue-to-redemption-sneaks-into-stores-today/) – release date, concept changes, combat system changes
@@ -305,10 +310,14 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 [^ref-45]: [Steam Community Forum – "Student hanbook with map"](https://steamcommunity.com/app/375440/discussions/0/3160848559774044051/) – July 2018 thread: the handbook "is labelled 'Quick Reference' on the store page"; a reply notes the backer-reward copy "has been sent in a separate e-mail"
 [^ref-46]: [Hero-U Official Website](http://www.hero-u.com/) – story premise (wannabe thief caught in first burglary, sent to Hero University)
 [^ref-47]: [Kickstarter – Hero-U: Rogue to Redemption](https://www.kickstarter.com/projects/transolargames/hero-u-rogue-to-redemption) – funding period Oct 19, 2012 – Nov 20, 2012; $409,150 pledged of $400,000 goal, 6,093 backers
-[^ref-48]: [MobyGames – Corey Cole profile](https://www.mobygames.com/person/3682/corey-cole/) – biography: after Sierra closed Yosemite Entertainment in 1999, online games "Explorati (2001), and JetSetPoker.com (2003)"; worked with Lori on TheSchoolForHeroes.com (dossier copy, January 2026)
+[^ref-48]: [MobyGames – Corey Cole profile](https://www.mobygames.com/person/3682/corey-cole/) – biography: after Sierra closed Yosemite Entertainment in 1999, online games "Explorati (2001), and JetSetPoker.com (2003)"; worked with Lori on TheSchoolForHeroes.com
 [^ref-49]: [Adventure Gamers – Corey Cole interview (Evan Dickens, May 20, 2002; Wayback 2022)](https://web.archive.org/web/20220407063816/https://adventuregamers.com/articles/view/17520) – "Lori and I are currently working with a company named 'Explorati, Inc.'"
 [^ref-50]: [Strange Horizons – Games to Life: An Interview with Lori, Corey, and Michael Cole of Transolar Games (Joseph Howse, 26 May 2008)](http://strangehorizons.com/non-fiction/articles/games-to-life-an-interview-with-lori-corey-and-michael-cole-of-transolar-games/) – "We are now creating the School for Heroes game"
 [^ref-51]: [Summer Daze at Hero-U – BackerKit project updates](https://summerdaze.backerkit.com/hosted_preorders/project_updates) – "Tilly's Tale launch on Nintendo Switch" (Jun 17, 2023: "Thanks to our partner in Poland, Silesia Games, you can now play Summer Daze: Tilly's Tale on the Nintendo Switch"); Corey Cole, Sep 16, 2026: "released Summer Daze: Tilly's Tale in time for the Summer of 2023. In 2024, Silesia Games converted Summer Daze to run on the Nintendo Switch" (differs from the Jun 17, 2023 post; the page uses 2023); "Expect Ifeyo's Adventure in late Spring or early Summer 2027"
 [^ref-52]: [Kickstarter – Hero-U Fantasy Adventure Role-Playing Game](https://www.kickstarter.com/projects/transolargames/hero-u-adventure-role-playing-game) – funding period May 12, 2015 – Jun 16, 2015 (35 days); $116,888 pledged of $100,000 goal; 1,869 backers
 [^ref-53]: [PlayStation Store — Hero-U: Rogue to Redemption](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048) — "Platform: PS4 Release: 4/24/2025"; publisher Silesia Games Sp. z o.o. (PS4 edition)
 [^ref-54]: [PlayStation Store — Hero-U: Rogue to Redemption (PS5)](https://store.playstation.com/en-us/product/UP6989-PPSA16009_00-0513494356829247) — "Platform: PS5 Release: 4/24/2025"; publisher Silesia Games Sp. z o.o.
+[^ref-55]: [Steam – Hero-U: Version 2.1 Available](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2698159409988445960) – March 23, 2020; "fully translated and playable in French"
+[^ref-56]: [Steam – Hero-U: Now playable in German!](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4032396530938716509) – August 5, 2021; translation by Fabian Wiescher
+[^ref-57]: [Steam – Hero-U: Patch 2.2.1 September 2021](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4020014099092903136) – September 3, 2021
+[^ref-58]: [Eurogamer – Quest for Glory creators take to Kickstarter with Hero-U: Rogue to Redemption](https://www.eurogamer.net/articles/2012-10-23-quest-for-glory-creators-take-to-kickstarter-with-hero-u-rogue-to-redemption) – 2012 campaign pitch
