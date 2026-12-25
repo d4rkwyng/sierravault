@@ -1,14 +1,14 @@
 ---
 title: "Cancelled Game Index"
 type: reference
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 description: "Every game in the SierraVault Cancelled folder, with what the sources say about when and why it ended, who led it (where known), and what is known to survive."
 tags: [reference, cancelled, never-released]
 ---
 
 # Cancelled Game Index
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -59,7 +59,7 @@ The vault uses the `CXL -` filename prefix for cancelled games and a lower citat
 ### [[CXL - Babylon 5 - Into the Fire]]
 
 - **Type:** Cancelled licensed game
-- **Designers:** Randy Littlejohn (listed as Designer on the Babylon 5 Fandom wiki)[^ref-43]; Abandonware France names Dan Foy, a longtime Sierra programmer, as the principal designer.[^ref-19]
+- **Designers:** Marc Hudgins (head designer), Dan Foy (technical designer) and Randy Littlejohn (co-designer), per Sierra's *InterAction* magazine[^ref-52]. The Babylon 5 Fandom wiki lists Littlejohn as Designer[^ref-43]; Abandonware France names Dan Foy, a longtime Sierra programmer, as the principal designer.[^ref-19]
 - **Cancellation:** 1999. IGN reported that "due to this reorganization" Sierra cancelled four titles, including *Babylon 5* and *Orcs: Revenge of the Ancients*, along with *Desert Fighters* and *Pro Pilot Paradise*.[^ref-18]
 - **Status today:** A beta build dated September 1999 surfaced online in 2014.[^ref-19]
 
@@ -193,3 +193,4 @@ Manhunter 3 fits none of these: no deal to make it was ever struck.[^ref-17]
 [^ref-49]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"
 [^ref-50]: [TheOneRing.net – Sierra's Middle-earth Online Game Cancelled (December 18, 2000, Wayback)](https://web.archive.org/web/20210420154657/https://www.theonering.com/news/games/sierras-middle-earth-online-game-cancelled-rights-to-the-massively-multi-player-online-game-likely-to-have-reverted-to-tolkien-enterprises/) – "in September 1999 Sierra, under new management, fired the entire development team"; "Xenite.org reports that Gamespot lists Sierra's Middle-earth game as being cancelled"
 [^ref-51]: [Infamous Adventures – "One Door Closes..." (July 27, 2012, Wayback)](http://web.archive.org/web/20130116184010/http://www.infamous-adventures.com/home/) – "started and stopped production of a number of other remakes", naming Kings Quest IV
+[^ref-52]: [InterAction, Spring 1999 (Internet Archive)](https://archive.org/details/038_interaction_volume_12_number_1_spring_1999) — "The head designer is Marc Hudgins"

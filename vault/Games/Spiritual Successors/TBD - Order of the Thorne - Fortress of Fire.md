@@ -10,7 +10,7 @@ series: Order of the Thorne
 engine: Adventure Game Studio
 protagonist: Patrick (Addy)
 sierra_lineage: Fan Project
-last_updated: '2026-12-23'
+last_updated: '2026-12-25'
 description: 'Order of the Thorne: Fortress of Fire is an unreleased point-and-click
   adventure game by Infamous Quests, intended as the second and likely final installment
   in the Order of the Thorne anthology series.'
@@ -18,7 +18,7 @@ tags: [adventure, order-of-the-thorne, sierra]
 ---
 # Order of the Thorne: Fortress of Fire
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -94,7 +94,7 @@ The developer described *Order of the Thorne* as "our planned anthology featurin
 
 Development of *Fortress of Fire* has been characterized by significant delays and shifting priorities. Following the release of *The King's Challenge* in January 2016, work on the sequel proceeded slowly. A September 2019 Kickstarter update said, "We have most backgrounds done, and about 60% of the animations. Music is all done. It will probably be a year before that is completed at this pace," adding that the team all had "different full time jobs now"[^ref-21]; the official site's front page that year likewise said "FoF is at least a year away"[^ref-22]. In a March 2021 reply on itch.io, the developer wrote that "it's slow going, as we are all working other jobs now but we're assembling assets and building the game in the engine"[^ref-3].
 
-By October 2025, the game remained in what the developers described as "a real state of limbo"[^ref-5]. According to the studio's Patreon update from October 2025, the team has "a lot of resources done for Fortress of Fire but a lot more need to be done - mostly animations"[^ref-5]. The post added: "I don't know when or if we will finish that game. There is a lot that has been done on it, but we just don't have the team or the budget to really complete it."[^ref-5]
+By October 2025, the game remained in what the developers described as "a real state of limbo"[^ref-5]. According to the studio's Patreon update from October 2025, the team has "a lot of resources done for Fortress of Fire but a lot more need to be done - mostly animations"[^ref-5]. The post added: "I don't know when or if we will finish that game. There is a lot that has been done on it, but we just don't have the team or the budget to really complete it. At least anytime soon."[^ref-5]
 
 In an April 4, 2026 Patreon post, the studio said voice-recording time was booked for May 2026 to finish *Quest for Infamy: Roehm to Ruin*. The post did not mention *Fortress of Fire*.[^ref-19]
 
@@ -127,6 +127,7 @@ The developers were given "(bad) counsel to make a 'family friendly' game, like 
 | N/A | Announced 2015 | TBD | Third game announced after Kickstarter success[^ref-7] |
 | In Development | September 2019 | TBD | Most backgrounds, ~60% of animations and all music done[^ref-21] |
 | In Development | March 2021 | TBD | Assets being assembled in the engine[^ref-3] |
+| In Development | December 2021 | TBD | Backgrounds in engine; story path and puzzles begun[^ref-24] |
 | Development Limbo | October 2025 | TBD | Many resources done; more needed, mostly animations[^ref-5] |
 
 ### Technical Issues
@@ -147,7 +148,7 @@ Despite successful crowdfunding campaigns, including the 2012 campaign that rais
 
 ### Collections
 
-No collection or combined release has been announced.
+In December 2021 the studio said it was working on a director's cut of *The King's Challenge* and that "there will be a version of the game called 'Order of the Thorne' which is just one game, containing the entirety of The King's Challenge and Fortress of Fire"[^ref-24]. No later announcement of either had been found as of December 2026.
 
 ### Fan Projects
 
@@ -163,7 +164,7 @@ No official hint books or strategy guides have been announced for *Fortress of F
 
 The game's prolonged development limbo illustrates the challenges facing nostalgic indie projects: crowdfunding success and a mixed-to-favourable critical reception for *The King's Challenge* (Metascore 71)[^ref-10] did not translate into revenue that covered development costs[^ref-6]. The developers' candid reflections on creative compromises—particularly the decision to pursue a "family friendly" approach that may have alienated their core audience of adult adventure gaming enthusiasts—offers valuable insight into the tensions between market assumptions and actual player demographics[^ref-5].
 
-Interest in the game has outlasted its development. Fans were already discussing *Fortress of Fire* on *The King's Challenge*'s Steam Community hub in January 2016[^ref-16], and itch.io's Sierra-style adventures collection still lists it as "The conclusion to the Order of the Thorne story!"[^ref-9] The studio, meanwhile, said that after *Fortress of Fire* and *Roehm to Ruin* it would "most likely not be producing any more games"[^ref-14].
+Interest in the game has outlasted its development. Fans were asking about *Fortress of Fire* on *The King's Challenge*'s Steam Community hub in September 2017, and the developer replied that October that it would not be ready "until 2018 at this point"[^ref-16]. The Sierra-style adventures collection on itch.io still lists it as "The conclusion to the Order of the Thorne story!"[^ref-9] The studio, meanwhile, said that after *Fortress of Fire* and *Roehm to Ruin* it would "most likely not be producing any more games"[^ref-14].
 
 ## Downloads
 
@@ -197,10 +198,11 @@ Interest in the game has outlasted its development. Fans were already discussing
 [^ref-13]: [Cliqist – The King's Challenge Review](http://cliqist.com/2016/02/02/order-of-the-thorne-the-kings-challenge-plays-a-wonderful-melody/) – series background, Kickstarter history, gameplay praise
 [^ref-14]: [RPG Codex – Order of the Thorne Discussion](https://mail.rpgcodex.net/forums/goto/post?id=4646798) – developer interaction, fan reception
 [^ref-15]: [King's Quest Omnipedia – King's Quest Style Games](https://kingsquest.fandom.com/wiki/King%27s_Quest_Style_Games) – series categorization among Sierra-inspired games
-[^ref-16]: [Steam Community – The King's Challenge Hub](https://steamcommunity.com/app/425600) – community discussion, bug reports
+[^ref-16]: [Steam Community – "Order of the Thorne: Fortress of Fire" thread](https://steamcommunity.com/app/425600/discussions/0/1495615865207591040/) – September 20, 2017 question; developer reply October 9, 2017
 [^ref-17]: [Kickstarter – Quest for Infamy Campaign](https://www.kickstarter.com/projects/infamousquests/quest-for-infamy-an-adventure-game-by-infamous-que/posts) – 1,656 backers pledged $63,281
 [^ref-19]: [Infamous Quests Patreon — update (April 4, 2026)](https://www.patreon.com/posts/154760603) — the studio confirms studio-time booked for *Roehm to Ruin* voice recording in May 2026; does not mention *Fortress of Fire*
 [^ref-20]: [Infamous Quests – Order of the Thorne: Fortress of Fire (official site, archived 2019-12-12)](https://web.archive.org/web/20191212014129/http://www.infamous-quests.com/home/games/fortress-of-fire/) – Patrick and Sir Caradoc, Land of Sunlight story, features, AGS, Steam plans, anthology FAQ
 [^ref-21]: [Infamous Quests – Kickstarter update mirrored on BackerKit (Sep 28, 2019)](https://infamousquestsgames.backerkit.com/hosted_preorders/project_updates) – "most backgrounds done, and about 60% of the animations. Music is all done"; team on full-time jobs
 [^ref-22]: [Infamous Quests – official home page (archived 2019-12-23)](https://web.archive.org/web/20191223002133/http://www.infamous-quests.com/home/) – "FoF is at least a year away"
 [^ref-23]: [Kickstarter – "Order of the Thorne" & "Roehm To Ruin" by Infamous Quests](https://www.kickstarter.com/projects/1992695780/order-of-the-thorne-and-roehm-to-ruin-by-infamous) – "836 backers pledged $30,943 to help bring this project to life"
+[^ref-24]: [Infamous Quests Patreon – "Infamous Quest Updates" (December 4, 2021)](https://www.patreon.com/posts/59516801) – production status, director's cut and combined edition plans
