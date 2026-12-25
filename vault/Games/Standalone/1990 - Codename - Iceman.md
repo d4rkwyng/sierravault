@@ -10,7 +10,7 @@ series: Codename (standalone)
 engine: SCI0
 protagonist: Johnny Westland
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-25'
 composer: [Mark Seibert]
 description: 'Codename: ICEMAN is a graphical adventure game made with the SCI engine
   and published by Sierra On-Line. The lead designer was Jim Walls, a retired California
@@ -19,12 +19,12 @@ tags: [1990s, adventure, codename-standalone, sci, sierra]
 ---
 # Codename: ICEMAN
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 
 ## Overview
 
-Codename: ICEMAN is a graphical adventure game made with the SCI engine and published by Sierra On-Line.[^ref-1] Sources disagree on the release year: MobyGames records a December 1989 US release for DOS (the Police Quest Omnipedia also gives December 1989), and IGDB, Wikidata and PCGamingWiki also give 1989. Wikipedia gives March 1990 (see Version History), although its own Jim Walls article lists the game under 1989.[^ref-13][^ref-6][^ref-15][^ref-16][^ref-17][^ref-1][^ref-27] The lead designer was [[Jim Walls]], a retired California Highway Patrol officer who also designed the first three Police Quest games.[^ref-27][^ref-28] *Computer Gaming World* introduced the game as "the latest adventure by retired law enforcement officer Jim Walls."[^ref-23] The game was an ambitious attempt to combine a parser-driven adventure with detailed simulations of real-world procedures, from CPR to piloting a submarine.[^ref-2]
+Codename: ICEMAN is a graphical adventure game made with the SCI engine and published by Sierra On-Line.[^ref-1] Sierra's copyright registration gives March 2, 1990 as the date of first publication.[^ref-34] Other sources disagree on the year: MobyGames records a December 1989 US release for DOS (the Police Quest Omnipedia also gives December 1989), and IGDB, Wikidata and PCGamingWiki also give 1989. Wikipedia gives March 1990 (see Version History), although its own Jim Walls article lists the game under 1989.[^ref-13][^ref-6][^ref-15][^ref-16][^ref-17][^ref-1][^ref-27] The lead designer was [[Jim Walls]], a retired California Highway Patrol officer who also designed the first three Police Quest games.[^ref-27][^ref-28] *Computer Gaming World* introduced the game as "the latest adventure by retired law enforcement officer Jim Walls."[^ref-23] The game was an ambitious attempt to combine a parser-driven adventure with detailed simulations of real-world procedures, from CPR to piloting a submarine.[^ref-2]
 
 Set during a near-future global oil shortage, the game casts the player as naval officer Johnny Westland, who is sent on a mission to rescue a kidnapped US ambassador from terrorists in Tunisia.[^ref-1] It is known for its emphasis on realistic military procedures, which require players to consult the manual often.[^ref-3] Sierra's product description calls the game "a thrilling adventure" with "a story as chillingly authentic as tomorrow's headlines."[^ref-4]
 
@@ -37,7 +37,7 @@ Mention of a "Codename: PHOENIX" in Sierra promotional material suggests that IC
 > **Producer:** [[Guruka Singh Khalsa]][^ref-29]
 > **Engine:** SCI0[^ref-6][^ref-17]
 > **Platforms:** MS-DOS, Amiga, Atari ST[^ref-1][^ref-24]
-> **Release Year:** 1990 (MobyGames lists a December 1989 US DOS release)[^ref-1][^ref-13]
+> **Release Year:** 1990 (first published March 2, 1990, per Sierra's copyright registration; MobyGames lists a December 1989 US DOS release)[^ref-34][^ref-1][^ref-13]
 > **Series:** Codename (standalone)
 > **Protagonist:** Lt. Commander Johnny Westland[^ref-9]
 > **Sierra Lineage:** Core Sierra
@@ -163,12 +163,12 @@ One reviewer noted an issue with the game's internal clock: "in some situations 
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| — | December 1989 | MS-DOS | US release as listed by MobyGames[^ref-13]. Sierra's Autumn 1989 shipping schedule had projected the IBM version for November 1989[^ref-31]. Its Spring 1990 shipping schedule projected March 1990, the date Wikipedia uses, and the order form in that issue lists it as "1st qtr."[^ref-25][^ref-1] |
+| — | March 1990 | MS-DOS | Sierra's copyright registration gives March 2, 1990 as the date of first publication, without naming a platform[^ref-34]. *QuestBusters* reported the game's arrival in May 1990[^ref-35]. MobyGames lists a December 1989 US release[^ref-13]. Sierra's Autumn 1989 shipping schedule had projected the IBM version for November 1989[^ref-31]. Its Spring 1990 shipping schedule projected March 1990, the date Wikipedia uses, and the order form in that issue lists it as "1st qtr."[^ref-25][^ref-1] |
 | 1.023 | March 1990 | MS-DOS | Canadian release distributed by InterTAN[^ref-13] |
 | 1.033 | June 8, 1990 | MS-DOS | US release[^ref-13] |
 | — | 1990 | Atari ST | MobyGames lists 1989[^ref-13]. Sierra's Spring 1990 newsletter said it would ship "Later in the year" and projected April 1990 on the shipping schedule, while the issue's order form lists the Atari ST version as "2nd qtr."[^ref-25]. The Atari ST version is credited to [[Corey Cole]] and John Rettig.[^ref-30][^ref-6] It appears in Sierra's Fall 1990 catalog at $59.95[^ref-24] |
-| — | 1990 | Amiga | Year per MobyGames[^ref-13]. Listed in Sierra's Fall 1990 catalog at $59.95 ("requires 1 meg")[^ref-24] |
-| — | 1989 | Mac OS (Classic) | Listed by PCGamingWiki as a 1989 release[^ref-17] |
+| — | Summer 1990 | Amiga | Sierra's Fall 1990 newsletter counts it among the games Amiga owners received "this summer"[^ref-24]. Listed in Sierra's Fall 1990 catalog at $59.95 ("requires 1 meg")[^ref-24] |
+| — | 1989 | Mac OS (Classic) | Listed by PCGamingWiki as a 1989 release[^ref-17], but *QuestBusters* still described a Mac version as a planned conversion in May 1990[^ref-35] |
 | — | April 13, 2017 | Windows | GOG.com release, published by Activision[^ref-13] |
 
 ### Easter Eggs and Trivia
@@ -280,3 +280,5 @@ Codename: ICEMAN was the only game Jim Walls designed at Sierra outside the Poli
 [^ref-31]: [Sierra News Magazine Vol. 2 No. 2 (Autumn 1989)](https://archive.org/details/Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989) – p. 29 product shipping schedule (Codename: Iceman, IBM, under November 1989)
 [^ref-32]: [Games International #15 (June 1990)](https://archive.org/details/GamesInternational) – Code-Name: Iceman review by Theo Clarke; £24.99; Game Play 10, Graphics 9 (issue file GI_15_Jun_1990)
 [^ref-33]: [The One #20 (May 1990) – Internet Archive](https://archive.org/details/TheOne19Apr90) – Codename: Iceman review, "OVERALL 80%"; graphics 84%, sound 80%, playability 82%, value 70%; £44.99; "Sierra has a classy product here"
+[^ref-34]: [US Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – registration PA0000659027, "Codename Iceman.", Sierra On-Line, Inc.; first published March 2, 1990; registered August 25, 1992 (search by registration number)
+[^ref-35]: [QuestBusters Vol. 7 No. 5 (May 1990) – Internet Archive](https://archive.org/details/questbusters-v7n05) – "Codename: Iceman also showed up"; it and Conquests of Camelot "will be converted for Amiga, Mac, ST and NEC 9801"
