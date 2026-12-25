@@ -10,7 +10,7 @@ series: Arcanum
 engine: Custom in-house engine
 protagonist: The Living One
 sierra_lineage: Sierra Published
-last_updated: '2026-12-12'
+last_updated: '2026-12-25'
 composer: [Ben Houge]
 description: 'Arcanum: Of Steamworks & Magick Obscura is a notable role-playing
   game that merges Tolkienian high fantasy with Victorian-era steampunk, creating
@@ -19,7 +19,7 @@ tags: [2000s, arcanum, rpg, sierra]
 ---
 # Arcanum: Of Steamworks & Magick Obscura
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -84,13 +84,15 @@ Tim Cain explained that almost every object in the world can be damaged and dest
 
 ### Contemporary Reviews
 
-Arcanum received generally positive reviews upon release, with critics praising its ambition and depth while noting significant technical problems. GameSpot awarded 7.3/10, calling it a "captivating and immersive role-playing experience" while lamenting that "there's nothing flattering about the dated, washed-out, low-resolution graphics."[^ref-2] IGN gave 8.7/10, noting that "the story is rich and complex."[^ref-2] PC Gamer US awarded 90/100, with the editors writing that "Arcanum greatly exceeded our expectations, optimizing everything we hold dear about roleplaying on the computer."[^ref-2] Ben Houge's soundtrack page lists a PC Gamer Editor's Choice Award among its accolades.[^ref-4]
+Arcanum received generally positive reviews upon release, with critics praising its ambition and depth while noting significant technical problems. GameSpot awarded 7.3/10,[^ref-2] saying that serious flaws, including an overall lack of polish, "veil what's an otherwise captivating and immersive role-playing experience," and that "there's nothing flattering about the dated, washed-out, low-resolution graphics."[^ref-61] IGN gave 8.7/10, noting that "the story is rich and complex."[^ref-2] PC Gamer US awarded 90/100.[^ref-2] In its annual awards (March 2002), its editors wrote that "Arcanum greatly exceeded our expectations, optimizing everything we hold dear about roleplaying on the computer."[^ref-2] Ben Houge's soundtrack page lists a PC Gamer Editor's Choice Award among its accolades.[^ref-4]
 
 GameSpy scored it 89/100, while GameZone gave 90/100 with an Editor's Choice designation.[^ref-2] Next Generation magazine's Carla Hacker awarded 4/5 stars, describing it as "an in-depth and engaging role-playing game that deviates from the traditional fantasy setting."[^ref-2] Computer Games Magazine named it their Best Role-Playing Game of 2001 (tied with Wizardry 8) and awarded Best Writing, calling it "phenomenally well-written."[^ref-2] The Electric Playground declared it "the most diverse and open-ended RPG to date."[^ref-2]
 
 However, some reviewers were less impressed. RPGamer's Simon Seamann gave only 2.0/5, stating that "in many ways, the battle system is Arcanum's biggest failure" while acknowledging that "Arcanum practically oozes flavor, between the setting, Industrial Revolution-style dialogue, and general description of the environment."[^ref-22] GameRevolution gave a B- grade.[^ref-2] Game Informer scored it 6.75/10.[^ref-2] RPGnet's Jeffrey Greene, reviewing it on August 22, 2001, rated it 3 (Average) for style and 4 (Meaty) for substance, calling it "a very good effort, with quite a few problems."[^ref-20]
 
-In the UK, PC Zone's Chris Anderson gave it 84% in the September 2001 issue (#106), summing it up as "It's no looker, but it has gameplay in spades." He called the character development "second to none" and recommended fast turn-based combat, but listed "Terrible graphics" and a cumbersome interface among the downers.[^ref-50]
+In the UK, PC Zone's Chris Anderson gave it 84% in the September 2001 issue (#106), summing it up as "It's no looker, but it has gameplay in spades." The review called the character development "second to none" and recommended fast turn-based combat, but listed "Terrible graphics" and a cumbersome interface among the downers.[^ref-50]
+
+In Computer Gaming World's October 2001 issue (#207), Robert Coffey wrote: "There is more hardcore, satisfying character sculpting in this game than in any other on the market. Unfortunately, there are more good, solid kicks to the shin in it as well."[^ref-62]
 
 ### Modern Assessment
 
@@ -111,7 +113,7 @@ A 2024 Grindingcast retrospective by Manoel Nogueira, written in Portuguese, rat
 
 Troika Games was founded on April 1, 1998, by Tim Cain, Leonard Boyarsky, and Jason Anderson after they left Interplay Entertainment;[^ref-49] RPGreats describes them as having become dissatisfied with the direction Interplay was taking.[^ref-9] The three were, in Wikipedia's words, "the three key developers behind the critically acclaimed Fallout,"[^ref-49] and RPGreats says their first game "placed heavy focus on storytelling, player choice and character customization."[^ref-9] Cain said he was trying to make "a world which contains a story" rather than "a story set in a world,"[^ref-5] emphasizing player agency and systemic interaction.
 
-The concept merged fantasy with the Industrial Revolution; Tim Cain described a world where technology and magic had reached an unstable equilibrium, "with technology being on the rise in the last 70 years, and magic being in decline from its once penultimate position in the world."[^ref-5] The team drew inspiration from various sources, ultimately creating what fans describe as having "a steampunk meets Fallout meets Lord of the Rings meets Shadowrun feel."[^ref-10]
+The concept merged fantasy with the Industrial Revolution; Tim Cain described a world where technology and magic had reached an unstable equilibrium, "with technology being on the rise in the last 70 years, and magic being in decline from its once penultimate position in the world."[^ref-5] A Destructoid community blogger later wrote that the game had "a steam punk meets fallout meets lord of the rings meets shadowrun feel."[^ref-10]
 
 ### Production
 
@@ -133,7 +135,7 @@ Public beta testing commenced in September 2000,[^ref-2] with an initially plann
 
 ### Technical Achievements
 
-The game ran on a custom in-house engine (Destructoid notes it "was developed from scratch internally")[^ref-10] with several notable capabilities: dynamic lighting with shadows and destructible environments,[^ref-5] plus a full day/night cycle "supported by a 16-bit-color, dynamic lighting engine" and combat that runs in real time as well as in turns.[^ref-29] The lighting system allowed players to affect the environment: a thief-type character could shoot out streetlights, each of which has its own hit points, and windows could be used as exits.[^ref-29]
+The game ran on a custom in-house engine that, according to the same Destructoid community blogger, "was developed from scratch internally and was not entirely ready to be pushed out the door with the game."[^ref-10] It had several notable capabilities: dynamic lighting with shadows and destructible environments,[^ref-5] plus a full day/night cycle "supported by a 16-bit-color, dynamic lighting engine" and combat that runs in real time as well as in turns.[^ref-29] The lighting system allowed players to affect the environment: a thief-type character could shoot out streetlights, each of which has its own hit points, and windows could be used as exits.[^ref-29]
 
 The game shipped with WorldEdit, an editor allowing players to create custom maps, campaigns, and NPCs.[^ref-2] A free mod pack containing six new adventures was released on January 7, 2002.[^ref-17]
 
@@ -158,7 +160,9 @@ The game shipped with WorldEdit, an editor allowing players to create custom map
 
 A sequel titled "Journey to the Centre of Arcanum" was planned using Valve's Source Engine, but development was curtailed by disputes between Sierra and Valve and the project was shelved.[^ref-2] The planned sequel would have featured the player character being "hired by the wife of Franklin Payne, known from the first part. Her husband built a large machine capable of drilling deep into the earth and went on an expedition in it to search for the remains of ancient civilizations."[^ref-25] The game was to take place largely underground and was inspired by Jules Verne's Journey to the Center of the Earth, featuring underground civilizations and dinosaurs, plus a special ore that would let players craft items where magic and technology could be combined without conflict.[^ref-25]
 
-Troika Games filed for dissolution on September 30, 2005, ending any possibility of an official sequel.[^ref-2]
+GameSpot reported on February 24, 2005 that Troika Games had "apparently closed its doors for good."[^ref-63] The company filed for dissolution on September 30, 2005, and the sequel was never made.[^ref-2]
+
+PC Gamer reported in August 2025 that Tim Cain had recompiled the game's code as a Windows 10 version, but quoted Cain as saying that "we can't, under the original publishing agreement, release [Arcanum's source code]."[^ref-64]
 
 ### Version History
 
@@ -176,7 +180,7 @@ Troika Games filed for dissolution on September 30, 2005, ending any possibility
 | Version | Date | Creator | Notes |
 |---------|------|---------|-------|
 | v091225 | December 27, 2009 (GameBanshee release news)[^ref-35] | Drog Black Tooth | Major community patch |
-| v2.0.2 | August 16, 2019 | Drog Black Tooth | Comprehensive fix bundle with high resolution support |
+| v2.0.2 | June 11, 2020[^ref-65] | Drog Black Tooth | Comprehensive fix bundle with high resolution support |
 
 ### Technical Issues
 
@@ -184,7 +188,7 @@ The game launched with numerous compatibility and stability problems—typical o
 
 TV Tropes contributors report that, because of a bug, the final boss Kerghan "deals very small damage in melee," and that before the final official patch the Looking Glass Rifle dealt a fixed 40-40 damage instead of its intended 10-30.[^ref-8] Character-related bugs included "Virgil not dying at the Sobbing Onion,"[^ref-35] and the official 1.0.7.4 readme lists the fix "Magnus will rejoin properly after waiting."[^ref-54]
 
-One ModDB commenter wrote that "this patch was basically essential to my enjoyment when I played this game"[^ref-33]—referring to Drog Black Tooth's Unofficial Arcanum Patch, which "eliminates loads of bugs, inconsistencies, and discrepancies. Restores, adds, changes, and improves some content."[^ref-33]
+One ModDB commenter, recalling an earlier version from "probably a decade ago", wrote in 2023 that "this patch was basically essential to my enjoyment"[^ref-33]—referring to Drog Black Tooth's Unofficial Arcanum Patch, which "eliminates loads of bugs, inconsistencies, and discrepancies. Restores, adds, changes, and improves some content."[^ref-33]
 
 ### Easter Eggs and Trivia
 
@@ -255,7 +259,7 @@ Houge notes that several tracks were included on the CD-ROM that accompanied Com
 
 ### Sales and Commercial Impact
 
-Arcanum performed moderately well commercially. It "debuted at fourth place in NPD Intelect's latest list of best-selling games" for the week of August 19-25, 2001, with an average retail price of $49.[^ref-39] By the first week of November 2001, the game had sold 69,522 units domestically.[^ref-2] Total sales reached 234,000 copies generating $8.8 million in revenue by February 2005.[^ref-2]
+Accounts of Arcanum's sales differ: Wikipedia calls it a commercial success for Troika, but says GameDaily characterized its performance as substandard.[^ref-2] The game "debuted at fourth place in NPD Intelect's latest list of best-selling games" for the week of August 19-25, 2001, with an average retail price of $49.[^ref-39] By the first week of November 2001, the game had sold 69,522 units domestically.[^ref-2] Total sales reached 234,000 copies generating $8.8 million in revenue by February 2005.[^ref-2]
 
 **Awards:**[^ref-2]
 - PC Gamer US Role-Playing Game of the Year 2001
@@ -282,7 +286,7 @@ The game shipped with WorldEdit and the Vormantown module, "a standalone mini ad
 
 ### Fan Projects
 
-The community has maintained Arcanum through extensive patching and modding. The Unofficial Arcanum Patch by Drog Black Tooth became the standard way to play, fixing critical bugs and adding high resolution support.[^ref-33] The Terra-Arcanum fan community continues to host guides, tools, and discussions.[^ref-41]
+The community has maintained Arcanum through extensive patching and modding. PCGamingWiki lists the Unofficial Arcanum Patch by Drog Black Tooth among its essential improvements;[^ref-34] it fixes bugs and adds high resolution support.[^ref-33] The Terra-Arcanum fan community continues to host guides, tools, and discussions.[^ref-41]
 
 The Multiverse Edition mod goes beyond patching: "It's not merely a patching project. It's a true mod."[^ref-42] For modern systems, PCGamingWiki recommends replacing the patch's bundled ddraw.dll with the DDrawCompat wrapper.[^ref-34]
 
@@ -297,9 +301,9 @@ The official online multiplayer servers were shut down on November 1, 2008.[^ref
 
 ### Critical Perspective
 
-Arcanum represents one of the most ambitious attempts to create a truly open-ended role-playing experience, "since their inception, CRPGs have tried with varying degrees of success to create an open-ended, choice-driven roleplaying experience. Arcanum: of Steamworks & Magick Obscura is among first to do it legitimately well."[^ref-9] Retrospectives stress how rarely later games matched it: SUPERJUMP's Gavin Annand wrote in 2023 that "there have been few games since that have matched Arcanum in reactivity and impact of consequence,"[^ref-56] and CBR's Lukasz Furmaniak wrote in 2021 that "no other game has really done what Arcanum did."[^ref-57]
+Arcanum represents one of the most ambitious attempts to create a truly open-ended role-playing experience. RPGreats wrote that "since their inception, CRPGs have tried with varying degrees of success to create an open-ended, choice-driven roleplaying experience. Arcanum: of Steamworks & Magick Obscura is among first to do it legitimately well."[^ref-9] Retrospectives stress how rarely later games matched it: SUPERJUMP's Gavin Annand wrote in 2023 that "there have been few games since that have matched Arcanum in reactivity and impact of consequence,"[^ref-56] and CBR's Lukasz Furmaniak wrote in 2021 that "no other game has really done what Arcanum did."[^ref-57]
 
-The game's troubled technical state became emblematic of Troika's legacy—"Troika's games were full of great ideas, but they all debuted in a technical state that left a lot to be desired."[^ref-25] Troika's later games drew similar complaints: Wikipedia records mixed reviews for The Temple of Elemental Evil (2003) citing gameplay bugs and a lacking plot, and critics' warnings of bugs for Vampire: The Masquerade - Bloodlines (2004).[^ref-58] SUPERJUMP's Annand calls Arcanum "riddled with bugs on release" and describes Bloodlines as released "in its buggy and unfinished state," yet says all three of Troika's RPGs have become cult classics.[^ref-56]
+The game's troubled technical state became emblematic of Troika's legacy—"Troika's games were full of great ideas, but they all debuted in a technical state that left a lot to be desired."[^ref-25] Troika's later games drew similar complaints: Wikipedia records mixed reviews for The Temple of Elemental Evil (2003) citing gameplay bugs and a lacking plot, and critics' warnings of bugs for Vampire: The Masquerade - Bloodlines (2004).[^ref-49] SUPERJUMP's Annand calls Arcanum "riddled with bugs on release" and describes Bloodlines as released "in its buggy and unfinished state," yet says all three of Troika's RPGs have become cult classics.[^ref-56]
 
 The magic/technology dichotomy created real mechanical tension: the game derives each character's aptitude toward magic or technology from their skills, and that aptitude modifies the effectiveness of every spell and every technological skill the character uses.[^ref-44]
 
@@ -370,7 +374,7 @@ As MobyGames user reviewer MasterMegid summarized: "At the end of the day Arcanu
 [^ref-46]: [MobyGames – Arcanum Player Reviews](https://www.mobygames.com/game/4498/arcanum-of-steamworks-magick-obscura/reviews/) – Terrence Bosky ("a failed masterpiece") and MasterMegid user reviews
 [^ref-47]: [Steam – Arcanum: Of Steamworks and Magick Obscura](https://store.steampowered.com/app/500810/Arcanum_Of_Steamworks_and_Magick_Obscura/) – feature list: 80 spells in 16 colleges, 56 technological degrees in 8 disciplines
 [^ref-48]: [Steam Community Guide – Patching Arcanum with UAP, High Resolution Patch & DDraw](https://steamcommunity.com/sharedfiles/filedetails/?id=2311393823) – original 800×600 resolution and 16-bit depth (config.ini comments)
-[^ref-49]: [Wikipedia – Troika Games](https://en.wikipedia.org/wiki/Troika_Games) – founded April 1, 1998, by Cain, Boyarsky and Anderson
+[^ref-49]: [Wikipedia – Troika Games](https://en.wikipedia.org/wiki/Troika_Games) – founded April 1, 1998, by Cain, Boyarsky and Anderson; reception of The Temple of Elemental Evil and Bloodlines
 [^ref-50]: [PC Zone #106 (September 2001), pp. 58–61 – Arcanum review by Chris Anderson (Internet Archive scan)](https://archive.org/details/PC_Zone_Issue_106_2001-09_Dennis_Publishing_GB) – 84% score, three combat modes, real-time default, verdict
 [^ref-51]: [Arcanum manual (PDF, Sierra Help mirror)](https://sierrahelp.com/Documents/Manuals/Arcanum_-_Manual.pdf) – Intelligence and dialogue options, space bar toggles turn-based combat
 [^ref-52]: [MobyGames – Arcanum Patches](https://www.mobygames.com/game/4498/arcanum-of-steamworks-magick-obscura/patches/) – patch 1.0.7.4 dated 2001-09-28
@@ -379,6 +383,10 @@ As MobyGames user reviewer MasterMegid summarized: "At the end of the day Arcanu
 [^ref-55]: [Forbes – The Top 12 Video Game Soundtracks Of All Time (Erik Kain, September 8, 2012)](https://www.forbes.com/sites/erikkain/2012/09/08/the-top-12-video-game-soundtracks-of-all-time/) – Arcanum listed at No. 10 of 12; list compiled from reader picks
 [^ref-56]: [SUPERJUMP – The Brief Reign of Troika Games (Gavin Annand, April 28, 2023)](https://www.superjumpmagazine.com/the-brief-reign-of-troika-games/) – "riddled with bugs on release", Bloodlines "buggy and unfinished state", Troika RPGs as cult classics, RPG Codex 2019 poll, reactivity and consequence
 [^ref-57]: [CBR – Arcanum: Of Steamworks and Magick Obscura Deserves Another Look (Lukasz Furmaniak, May 5, 2021)](https://www.cbr.com/arcanum-steamworks-magick-obscura-rpg/) – retrospective: "no other game has really done what Arcanum did"
-[^ref-58]: [Wikipedia – Troika Games](https://en.wikipedia.org/wiki/Troika_Games) – Temple of Elemental Evil mixed reviews citing gameplay bugs; Bloodlines critics warned of bugs
 [^ref-59]: [Arcanum Fandom Wiki – Endings](https://arcanum.fandom.com/wiki/Endings) – 36 ending slides, each with its own trigger conditions (fan-maintained)
 [^ref-60]: [SteamDB – Arcanum: Of Steamworks and Magick Obscura (App 500810)](https://steamdb.info/app/500810/info/) – Steam release date 29 August 2016
+[^ref-61]: [GameSpot – Arcanum review (Wayback)](https://web.archive.org/web/20100121162936/http://www.gamespot.com/pc/rpg/arcanumofsteamworksamo/review.html) – flaws, setting, graphics
+[^ref-62]: [Computer Gaming World #207 (October 2001) – Robert Coffey, Arcanum review (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_207) – character creation praised, design lapses and flat combat criticised
+[^ref-63]: [GameSpot – Troika closes (Tor Thorsen, February 24, 2005; Wayback)](https://web.archive.org/web/20070303110604/http://www.gamespot.com:80/news/6119143.html) – studio closure
+[^ref-64]: [PC Gamer – Arcanum remaster prospects (Ted Litchfield, August 2, 2025)](https://www.pcgamer.com/games/rpg/it-sounds-like-all-the-pieces-are-in-place-for-one-of-the-most-underrated-rpgs-of-all-time-from-the-creators-of-fallout-no-less-to-get-the-remaster-it-deserves-but-good-luck-getting-someone-to-make-it-happen) – Tim Cain on the source code
+[^ref-65]: [Terra-Arcanum – Unofficial Arcanum Patch (Wayback, December 2020)](https://web.archive.org/web/20201229153735/https://terra-arcanum.com/drog/uap.html) – "Current Version: 2.0.2 (June 11, 2020)"
