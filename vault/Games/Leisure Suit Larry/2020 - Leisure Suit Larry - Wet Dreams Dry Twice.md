@@ -12,14 +12,14 @@ series: Leisure Suit Larry
 engine: Unity
 protagonist: Larry Laffer
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-08'
+last_updated: '2026-12-25'
 description: 'Leisure Suit Larry: Wet Dreams Dry Twice is a 2020 point-and-click adventure
   game developed by German studio CrazyBunch and published by Assemble Entertainment.'
 tags: [2020s, adventure, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry: Wet Dreams Dry Twice
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -222,7 +222,7 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 [^ref-49]: [Thumb Culture](https://www.thumbculture.co.uk/leisure-suit-larry-wet-dreams-dry-twice-review-ooh-la-la) – Gold Award review with story praise
 [^ref-52]: [TrueAchievements Main](https://www.trueachievements.com/game/Leisure-Suit-Larry-Wet-Dreams-Dry-Twice/walkthrough) – Complete achievement resource
 [^ref-53]: [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LeisureSuitLarryWetDreamsDryTwice) – Comprehensive gameplay analysis and plot summary
-[^ref-62]: [Steam News: "Larry Is Retiring Soon" (Assemble Entertainment, October 8, 2026)](https://store.steampowered.com/news/app/1373430/view/1846018067930700) – Announcement that both Wet Dreams games leave Steam after October 23, 2026
+[^ref-62]: [Steam News: "Larry Is Retiring Soon" (Assemble Entertainment, October 8, 2026)](https://store.steampowered.com/news/app/1373430/view/694274460775089070) – Announcement that both Wet Dreams games leave Steam after October 23, 2026
 [^ref-63]: [MobyGames – Release Info](https://www.mobygames.com/game/leisure-suit-larry-wet-dreams-dry-twice/release-info) – platforms (incl. Xbox Series), additional design, sound and voice-recording companies
 [^ref-64]: [VGMdb – Leisure Suit Larry: Wet Dreams Dry Twice soundtrack](https://vgmdb.net/album/106511) – composers Tilo Alpermann and Kai Rosenkranz
 [^ref-65]: [Time Extension – 'Get Them Now or Never' - Leisure Suit Larry's Last Releases To Be Delisted From Steam And GoG This Month](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) – Kris Moyse, October 9, 2026; Assemble Entertainment removing both Wet Dreams games from Steam and GOG on October 23

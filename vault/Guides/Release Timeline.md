@@ -1,11 +1,11 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are among the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
@@ -293,7 +293,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1996 - Hoyle Blackjack|Hoyle Blackjack]] — Series: Hoyle, Type: Card Game
 - [[1996 - Hoyle Bridge|Hoyle Bridge]] — Series: Hoyle, Type: Card Game[^ref-8]
 - [[1996 - Hoyle Casino|Hoyle Casino]] — Series: Hoyle, Type: Casino Simulation
-- [[1996 - Hoyle Solitaire|Hoyle Solitaire]] (Hoyle Official Book of Games Volume 5) — Series: Hoyle, Type: Puzzle / Card Game[^ref-10]
+- [[1996 - Hoyle Solitaire|Hoyle Solitaire]] — Series: Hoyle, Type: Puzzle / Card Game[^ref-10]
 - [[1996 - Hunter Hunted|Hunter Hunted]] — Series: K.A.A. (Knot Another Adventure Game), Type: Action Platformer
 - **[[1996 - Leisure Suit Larry 7 - Love for Sail|Leisure Suit Larry 7 - Love for Sail]]** — Series: Leisure Suit Larry, Type: Adventure
 - [[1996 - Lighthouse - The Dark Being|Lighthouse - The Dark Being]] — Series: Lighthouse, Type: Adventure

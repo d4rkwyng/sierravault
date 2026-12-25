@@ -10,8 +10,8 @@ series: Hoyle
 engine: SCI2.1
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
-aliases: ["Hoyle Official Book of Games Volume 5", "Hoyle Official Book of Games Volume 5 (Hoyle Solitaire)", "Hoyle Volume 5", "games/hoyle/1993-hoyle-official-book-of-games-volume-5", "games/hoyle/1996-hoyle-official-book-of-games-volume-5"]
+last_updated: '2026-12-25'
+aliases: ["games/hoyle/1993-hoyle-official-book-of-games-volume-5", "games/hoyle/1996-hoyle-official-book-of-games-volume-5"]
 composer: [Johnathan Cunningham]
 description: Hoyle Solitaire is a 1996 Sierra On-Line card game collection, the Windows
   version of Hoyle Official Book of Games Volume 2 with its 28 solitaire games.
@@ -19,7 +19,7 @@ tags: [1990s, hoyle, sci, sierra]
 ---
 # Hoyle Solitaire
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -42,7 +42,7 @@ Beyond the core solitaire games, Hoyle Solitaire included a Card Flick arcade mi
 
 ## Story Summary
 
-As a solitaire card game collection, Hoyle Solitaire does not feature a narrative story. Instead, the game is a collection of 28 different solitaire variations.[^ref-2] The game serves as a digital implementation of traditional patience card games that have been played for centuries, with rules and strategies formalized by gaming authorities including the historical Edmond Hoyle.[^ref-3]
+As a solitaire card game collection, Hoyle Solitaire does not feature a narrative story. Instead, the game is a collection of 28 different solitaire variations.[^ref-2] They are traditional patience (solitaire) card games.
 
 The Hoyle series itself was already established in Sierra's catalog. The franchise began in 1989 with *Hoyle's Official Book of Games: Volume 1*, which featured Sierra game characters as computer opponents—players could compete against the likes of Leisure Suit Larry and Princess Rosella.[^ref-3] While Volume 1 featured multiplayer card games with these humorous opponents, *Volume 2* and *Hoyle Solitaire* are one-player solitaire collections; MobyGames describes Hoyle Solitaire as the Windows version of *Volume 2*.[^ref-1]
 
@@ -95,7 +95,7 @@ Each solitaire variant presents its own strategic puzzle. The game keeps score s
 
 The Card Flick mini-game provides an arcade-style reward after winning solitaire games, offering a change of pace from the strategic card play.[^ref-5][^ref-9] GameSpot's reviewer said it "does offer hours and hours of gameplay".[^ref-5]
 
-Each game has its own Rules, and the Main Menu offers a Tutorial and a Glossary that defines standard solitaire terms such as the Tableau, Stock pile and Foundations.[^ref-9] Sierra's catalogue said "the on-line tutorial makes learning each game a snap";[^ref-23] a Tutorial button toggles messages when the player tries an invalid move.[^ref-9]
+Each game has its own Rules, and the Main Menu offers a Tutorial and a Glossary of standard solitaire terms.[^ref-9] Sierra's catalogue said "the on-line tutorial makes learning each game a snap";[^ref-23] a Tutorial button toggles messages when the player tries an invalid move.[^ref-9]
 
 ## Reception
 
@@ -103,7 +103,7 @@ Each game has its own Rules, and the Main Menu offers a Tutorial and a Glossary 
 
 GameSpot awarded Hoyle Solitaire a score of **7.8 out of 10** ("Good"), praising its addictive gameplay and its 28 variations.[^ref-5] The reviewer recommended the game as a pleasant alternative to more intense gaming experiences, but was not uniformly positive: "I didn't much care for Bowling," the traditional Klondike "isn't much of a challenge," and "most of the soundtracks are nothing more than 60-second sound bites in a perpetual loop."[^ref-5] The reviewer also found it difficult to learn some of the games and advised readers to read the instructions.[^ref-5]
 
-*PC Games* (October 1996) found the game "not flashy" but "a solid addition to the ranks", noting its 28 games and "Replay, Redeal, and Restore options". It faulted the basic instructions, saying Sierra "shouldn't refer to them as a 'tutorial'", and called Card Flick "all very handsomely done".[^ref-34]
+Barry Brenesal, reviewing the game for *PC Games* (October 1996), found it "not flashy" but "a solid addition to the ranks", noting its 28 games and "Replay, Redeal, and Restore options". The review faulted the basic instructions, saying Sierra "shouldn't refer to them as a 'tutorial'", and called Card Flick "all very handsomely done". Brenesal concluded that it was "a decent buy" and "a good stopgap until something more elaborate comes along for Windows 95."[^ref-34]
 
 For the series' origins, Computer Gaming World's Michael S. Lasky reviewed *Volume 1* in January 1990 (issue 67). He called the humor of interacting with the familiar Sierra characters, such as Leisure Suit Larry and Princess Rosella, "the best part of the game for most people", but wrote: "Those of us who prefer competition over comedy may find the humor grating, however." He also referred to the game's "incredible plodding speed" and said that, apart from Cribbage, which does not follow Hoyle's rules, the other games "are really children's games and offer no great excitement".[^ref-22]
 
@@ -111,15 +111,13 @@ Sierra Chest's walkthrough warns that the Card Flick bonus game is "quite addict
 
 ### Modern Assessment
 
-MyAbandonware's listing for the 1998 Windows release (also covering Windows 3.x and Mac) has a user rating of **3.9 out of 5** from 8 votes.[^ref-11] Its separate listing for the 2000 *Hoyle Solitaire* has **4.4 out of 5**.[^ref-17] MobyGames gives a critic average of **64%** from five ratings.[^ref-1]
+MyAbandonware's listing for the 1998 Windows release (also covering Windows 3.x and Mac) has a user rating of **3.9 out of 5** from 8 votes.[^ref-11] MobyGames gives a critic average of **64%** from five ratings.[^ref-1]
 
 Fan views of the later Hoyle titles are mixed. In a 2010 Sierra Gamers forum thread, user C_Guy wrote that "Hoyle" made him think of "the first three in the series which I played a lot. Definitely Sierra classics." He added that the many later titles "aren't really an important part of the Sierra we know and love."[^ref-12]
 
 **Aggregate Scores:**
 - **MobyGames:** 64% (Critics)[^ref-1]
-- **MyAbandonware:** 3.9/5, 8 votes (1998 Windows listing)[^ref-11], 4.4/5 (2000 version)[^ref-17]
-- **WildTangent:** 3.5/5 (later Hoyle Solitaire & More)[^ref-13]
-- **GameFAQs:** "Good" (2 user ratings for Solitaire and Mahjong Tiles)[^ref-14]
+- **MyAbandonware:** 3.9/5, 8 votes (1998 Windows listing)[^ref-11]
 
 ## Development
 
@@ -166,7 +164,7 @@ MobyGames notes that a Card Flick game was added to the 28 solitaire games, the 
 - **Install options:** two versions can be installed side by side; the Hoyle Solitaire HD (hard drive) version can be played without the CD in the drive, sacrificing only the music, while sound effects are heard in either version[^ref-1]
 - **Settings:** Easy and Difficult settings per game, with unlimited undo[^ref-1]
 
-**System Requirements (1996, Windows 3.x release):**[^ref-1]
+**System Requirements (1996, Windows 3.x release):**[^ref-33]
 - **Processor:** Intel i486
 - **OS:** Windows 3.1
 - **RAM:** 8 MB
@@ -175,12 +173,6 @@ MobyGames notes that a Card Flick game was added to the 28 solitaire games, the 
 **Macintosh Version:**
 - **Release:** 1997[^ref-1]
 - **Minimum requirements:** Motorola 68040 processor, 8 MB RAM, 2x CD-ROM drive[^ref-33]
-- **Archived download size:** 114 MB[^ref-11]
-
-**System Requirements (Hoyle Solitaire & More, 2013):**[^ref-13]
-- **Processor:** Pentium 4 2.4GHz or Athlon XP 2400+
-- **RAM:** 512MB (Windows XP), 1GB (Windows Vista)
-- **OS:** Windows XP, Vista, 7, 8
 
 ### Version History
 
@@ -190,7 +182,7 @@ MobyGames notes that a Card Flick game was added to the 28 solitaire games, the 
 | - | June 1996 | Windows 3.x | Windows 16-bit version[^ref-1] |
 | - | Summer 1996 | Windows 95 CD, Windows 3.1 CD | Listed as "Available Now" at $14.95 in Sierra's *InterAction*[^ref-23] |
 | - | 1997 | Macintosh | Mac release[^ref-1] |
-| - | January 1998 | Windows | Budget re-release as *Hoyle Classic Solitaire*[^ref-1]; Internet Archive disc image titled "Hoyle Solitaire (Sierra On-Line) (1998)"[^ref-32] |
+| - | January 1998 | Windows | Budget re-release as *Hoyle Classic Solitaire*[^ref-1][^ref-35]; Internet Archive disc image titled "Hoyle Solitaire (Sierra On-Line) (1998)"[^ref-32] |
 
 **Related Hoyle Solitaire Releases:**
 
@@ -198,8 +190,8 @@ MobyGames notes that a Card Flick game was added to the 28 solitaire games, the 
 |---------|------|----------|-------|
 | Volume 2 | 1990 | DOS, Amiga, Atari ST | Original 28-game solitaire collection[^ref-2] |
 | Volume 2 | 1991 | Macintosh | Mac port of original[^ref-2] |
-| Solitaire & Mahjong | April 22, 2000 | PC | Later Hoyle solitaire and mahjong product[^ref-14] |
-| Hoyle Solitaire | 2000 | Windows | Later Hoyle Solitaire product[^ref-17] |
+| [[2000 - Hoyle Solitaire and Mahjong Tiles\|Solitaire and Mahjong Tiles]] | April 22, 2000 | PC | Later product; date per GameFAQs[^ref-14] |
+| Hoyle Solitaire | 2000 | Windows | Later product listed by MyAbandonware[^ref-17] |
 | Hoyle Solitaire & More | March 6, 2013 | Windows | Encore release, "50 variations of Solitaire, Memory, Spite & Malice and more"[^ref-13] |
 
 ### Technical Issues
@@ -214,8 +206,6 @@ While Hoyle Solitaire (1996) focused on solo card play without Sierra character 
 - When players took too long making a decision in Volume 1, the characters started having dialogues, each according to their background; Larry comments about women, while Roger Wilco wants to escape the game to save the universe again[^ref-3]
 - All the opponents taunt the player in character, and the conversation can be switched off[^ref-18]
 - Computer opponents were divided into "Serious" and "Not-So-Serious" categories[^ref-18]
-
-The Hoyle brand itself was noteworthy for being licensed from Brown & Bigelow Inc., lending authenticity to Sierra's card game implementations.[^ref-3]
 
 ## Voice Cast
 
@@ -245,8 +235,6 @@ The game itself is preserved on abandonware archives,[^ref-11] and a disk image 
 ### Fan Projects
 
 ScummVM, the open-source engine reimplementation project, has supported Hoyle Solitaire itself (as an SCI game) since ScummVM 2.1.0, whose compatibility list rates the Windows version "Good".[^ref-21] The 2.6.0 compatibility list rates it "Excellent" ("Game has no known issues"),[^ref-29] and the 2026.4.0 list still does,[^ref-30] so the game can be played on modern systems.
-
-On the Sierra Gamers forum, one fan recalled playing the first three Hoyle volumes a lot.[^ref-12]
 
 ### Related Publications
 
@@ -359,5 +347,6 @@ The Hoyle series ran from 1989's *Volume 1* through Encore's 2013 *Hoyle Solitai
 [^ref-29]: [ScummVM – Compatibility 2.6.0: Hoyle Solitaire](https://www.scummvm.org/compatibility/2.6.0/sci:hoyle5solitaire/) – ScummVM ID hoyle5solitaire, support level "Excellent" ("Game has no known issues"), Windows
 [^ref-30]: [ScummVM – Compatibility 2026.4.0: Hoyle Solitaire](https://www.scummvm.org/compatibility/2026.4.0/sci:hoyle5solitaire/) – support level "Excellent" ("Game has no known issues"), Windows
 [^ref-32]: [Internet Archive – Hoyle Solitaire Sierra On-Line 1998](https://archive.org/details/Hoyle_Solitaire_Sierra_On-Line_1998) – 1998 version details, file size
-[^ref-33]: [MobyGames – Hoyle Solitaire: Tech Specs](https://www.mobygames.com/game/1232/hoyle-solitaire/specs/) – Macintosh: Motorola 68040, 8 MB RAM, CD-ROM, 2X drive
+[^ref-33]: [MobyGames – Hoyle Solitaire: Tech Specs](https://www.mobygames.com/game/1232/hoyle-solitaire/specs/) – Windows 16-bit: Intel i486, Windows 3.1, 8 MB RAM, 2X CD-ROM; Macintosh: Motorola 68040, 8 MB RAM, CD-ROM, 2X drive
 [^ref-34]: [PC Games Vol. 3 No. 10 (October 1996) – Hoyle Solitaire review](https://archive.org/details/pc-games-vol.-3-no.-10-october-1996) – 28 games, Replay/Redeal/Restore, tutorial criticism, Card Flick
+[^ref-35]: [Sierra Chest – Hoyle Solitaire packaging](https://sierrachest.com/index.php?a=games&id=524&title=hoyle-solitaire-1996&fld=box) – "1998 Classic Solitaire re-release"

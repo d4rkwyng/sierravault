@@ -1,11 +1,11 @@
 ---
 title: "Projects in Progress"
 type: guide
-last_updated: '2026-12-22'
+last_updated: '2026-12-25'
 ---
 # Projects in Progress
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 Sierra-affiliated games currently in development or recently updated. Statuses checked December 22, 2026.
 
@@ -68,7 +68,7 @@ Sierra-affiliated games currently in development or recently updated. Statuses c
 - **Series:** Successor to Dynamix's [[1998 - Starsiege - Tribes|Starsiege: Tribes]]
 - **Team:** Prophecy Games
 - **Status:** In Early Access on Steam since Mar 12, 2024, as of Oct 26, 2026 ([Steam](https://store.steampowered.com/app/2687970/TRIBES_3_Rivals/)).
-- **Latest:** (Jun 26, 2024) [Steam announcement](https://store.steampowered.com/news/app/2687970/view/5842939267307358530): "We're doing our best to support TRIBES 3 with limited updates", but "neither game had enough success yet to support the studio and can't be our main development focus right now." No newer Steam announcement has been posted.
+- **Latest:** (Jun 26, 2024) [Steam announcement](https://store.steampowered.com/news/app/2687970/view/4252042698953314184): "We're doing our best to support TRIBES 3 with limited updates", but "neither game had enough success yet to support the studio and can't be our main development focus right now." No newer Steam announcement has been posted.
 
 ---
 

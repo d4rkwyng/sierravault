@@ -1,11 +1,11 @@
 ---
 title: "Where to Buy & Play"
 type: guide
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 ---
 # Where to Buy & Play Sierra Classics
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 Legal ways to acquire Sierra games, from digital storefronts to physical collecting. Availability shifts over time; use this as a starting point. For compatibility help, see the [[Compatibility Guide]].
 
@@ -168,7 +168,7 @@ Some storefront titles are not sold in every country. Check storefront availabil
 [^ref-24]: [Delisted Games – The last two Leisure Suit Larry games are being delisted on October 23rd](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) – update of October 23, 2026: "GOG has confirmed that the games will be leaving their storefront today as well at 5pm EST"; Android, iOS and Xbox Store links struck through as already delisted
 [^ref-25]: [Time Extension – 'Get Them Now or Never' - Leisure Suit Larry's Last Releases To Be Delisted From Steam And GoG This Month](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) – Kris Moyse, October 9, 2026; both games "will be delisted later this month from Steam and GoG"
 [^ref-26]: [Steam – Wet Dreams Don't Dry (app 765870)](https://store.steampowered.com/app/765870/) and [Wet Dreams Dry Twice (app 1373430)](https://store.steampowered.com/app/1373430/) – "no longer available on the Steam store"
-[^ref-27]: [Steam – "Is That a Phone in your Pocket? Wet Dreams Dry Twice available on iOS & Android!"](https://store.steampowered.com/news/app/1373430/view/4237325463688992580) – Assemble Entertainment announcement of the iOS and Android release (title and gid confirmed via the Steam news API, 2026-10-26)
+[^ref-27]: [Steam – "Is That a Phone in your Pocket? Wet Dreams Dry Twice available on iOS & Android!"](https://store.steampowered.com/news/app/1373430/view/3114803256561183588) – Assemble Entertainment announcement of the iOS and Android release (title and gid confirmed via the Steam news API, 2026-10-26)
 [^ref-28]: [GOG – Leisure Suit Larry: Magna Cum Laude: Uncut and Uncensored!](https://www.gog.com/en/game/leisure_suit_larry_magna_cum_laude_uncut_and_uncensored) – live store page; US base price $5.99
 [^ref-29]: [GOG – The Colonel's Bequest](https://www.gog.com/en/game/the_colonels_bequest) – live store page, US base price $5.99, Windows; also [The Dagger of Amon Ra](https://www.gog.com/en/game/the_dagger_of_amon_ra), [Conquests of Camelot: The Search for the Grail](https://www.gog.com/en/game/conquests_of_camelot), [Conquests of the Longbow: The Legend of Robin Hood](https://www.gog.com/en/game/conquests_of_the_longbow) and [Shivers II: Harvest of Souls](https://www.gog.com/en/game/shivers_ii_harvest_of_souls) live at $5.99 each
 [^ref-30]: [AGD Interactive](https://www.agdinteractive.com/) – news: "King's Quest III Redux Released" (February 24th, 2011), which "resumes where our previous remake, King's Quest II: Romancing the Stones, ended"; "Quest for Glory II v2.0 released on PC and Mac"
