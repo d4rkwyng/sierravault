@@ -78,6 +78,8 @@ The game received mixed reviews[^ref-1][^ref-48]. Professional reviewers general
 | Screen Rant | 6/10 | "a bit of fun, and most of that comes at Larry's expense"[^ref-13] |
 | Gaming Respawn | 5/10 | "Feels like a relic of what gaming used to be"[^ref-15] |
 
+The game's Steam page lists three awards: the Adventure Gamers Aggie Awards Readers' Choice 2018, an AdventureCorner Award and a Gameswelt Design Award[^ref-72].
+
 ### Modern Assessment
 
 Contemporary criticism focused on the challenge of updating Larry's character for modern audiences. Common Sense Media noted the game was "content to more or less disregard the \#MeToo movement, not only allowing Larry to get away with making inappropriate comments to and hit on just about every woman he meets"[^ref-20]. However, Screen Rant's Rob Gordon observed that the game "feels much less predatory than it could do, with characters - both men and women - more accepting to Larry's 'charms'"[^ref-13].
@@ -88,13 +90,13 @@ A GameFAQs user review rated it 8/10, stating: "While it is a shame that Al Lowe
 
 ### Origins
 
-The new Larry title was developed by CrazyBunch[^ref-2] and published by German company Assemble Entertainment. User-contributed IMDb trivia says Assemble acquired the rights from Codemasters to distribute the original Leisure Suit Larry games 1 through 7 plus Magna Cum Laude, and requested and was allowed to produce its own new Larry title[^ref-7]. Video Games Chronicle (October 2026) describes the arrangement differently, citing a 2018 Steam message from an Assemble staff member that the Leisure Suit Larry IP was owned by Codemasters and "licensed out to Assemble Games for exclusive online distribution rights"[^ref-61]. At PAX West 2018, Operation Rainfall reported that the game's director described himself and his team as fans of the classic Sierra and LucasArts adventure games who hoped to live up to that legacy[^ref-14]. The story picks up shortly after the events of the original Land of the Lounge Lizards[^ref-16]; one GameFAQs guide writer describes it as "retconning anything that came after LSL1"[^ref-21].
+The new Larry title was developed by CrazyBunch[^ref-2] and published by German company Assemble Entertainment. CrazyBunch CEO Malte Schmidt recalled in 2020 that Assemble founder Stefan Marcinek got in touch through Facebook, said the company had acquired the rights to create a new Larry game, and asked CrazyBunch to develop it[^ref-69]. Assemble already had the idea of moving Larry to the present day, and the team kept a rule that "every joke has to be on Larry"[^ref-69]. User-contributed IMDb trivia says Assemble acquired the rights from Codemasters to distribute the original Leisure Suit Larry games 1 through 7 plus Magna Cum Laude, and requested and was allowed to produce its own new Larry title[^ref-7]. Video Games Chronicle (October 2026) describes the arrangement differently, citing a 2018 Steam message from an Assemble staff member that the Leisure Suit Larry IP was owned by Codemasters and "licensed out to Assemble Games for exclusive online distribution rights"[^ref-61]. At PAX West 2018, Operation Rainfall reported that the game's director described himself and his team as fans of the classic Sierra and LucasArts adventure games who hoped to live up to that legacy[^ref-14]. The story picks up shortly after the events of the original Land of the Lounge Lizards[^ref-16]; one GameFAQs guide writer describes it as "retconning anything that came after LSL1"[^ref-21].
 
 Notably absent from development was series creator Al Lowe[^ref-9], who "only found out about the game when it was first announced to the public in May 2018, six months before the game's release"[^ref-7]. Lowe expressed his feelings about the project's title, stating: "if that title is the best they could come up with, I'm glad I'm not."[^ref-9]
 
 ### Production
 
-The game was developed using Unity engine (specifically build 2017.4.29f1)[^ref-26] with a team of 61 people credited, in 33 professional roles plus 28 thanks[^ref-8].
+The game was developed using Unity engine (specifically build 2017.4.29f1)[^ref-26] with 59 people credited on MobyGames, 31 in professional roles and 28 thanked[^ref-8].
 
 Special Thanks in the credits include Al Lowe and [[Chuck Benton]][^ref-8], who originally wrote *Softporn Adventure*, the text adventure that inspired the Leisure Suit Larry series[^ref-65].
 
@@ -126,7 +128,7 @@ Cast as listed by IMDb[^ref-64]. IMDb also lists a German-language cast, with Ph
 
 The game was released for Windows, macOS, PlayStation 4, Nintendo Switch and Xbox One[^ref-1], plus iOS[^ref-50]. PCGamingWiki lists Windows Vista as the minimum PC operating system[^ref-26], while GOG's listing (before the game left the store) gave Windows 7/8/10[^ref-36]. Post-release support included patches rolled out differently between Steam and GOG.com platforms, with Steam typically receiving updates first[^ref-31].
 
-After fan comments that the original ending seemed abrupt[^ref-7], a free "Happy Ending Update" was released on Steam on November 7, 2019 and on GOG.com on November 14, 2019[^ref-31]; it reached the Switch version by January 2020[^ref-32]. This content served as an epilogue expanding upon Larry's misadventures and providing closure to the Faith storyline[^ref-32]. MobyGames lists the update as v1.2.0.49, which added new scenes after the previous ending showing Faith's fate, and added controller support[^ref-31]; MobyGames also lists the game under the alternate title "Leisure Suit Larry: Wet Dreams Don't Dry - Happy Ending Edition" (described as the updated release title)[^ref-2]. An earlier patch, v1.0.7 (January 29, 2019 on Steam, January 31 on GOG.com), added Spanish, Italian and French subtitles[^ref-31].
+After fan comments that the original ending seemed abrupt[^ref-7], a free "Happy Ending Update" was released on Steam on November 7, 2019 and on GOG.com on November 14, 2019[^ref-31]; it reached the Switch version by January 2020[^ref-32]. This content served as an epilogue expanding upon Larry's misadventures and providing closure to the Faith storyline[^ref-32]. MobyGames lists the update as v1.2.0.49, which added new scenes after the previous ending showing Faith's fate, and added controller support[^ref-31]; MobyGames also lists the game under the alternate title "Leisure Suit Larry: Wet Dreams Don't Dry - Happy Ending Edition"[^ref-2]. An earlier patch, v1.0.7 (January 29, 2019 on Steam, January 31 on GOG.com), added Spanish, Italian and French subtitles[^ref-31].
 
 ### Version History
 
@@ -135,7 +137,7 @@ After fan comments that the original ending seemed abrupt[^ref-7], a free "Happy
 | Original release | November 7, 2018 | Windows, macOS | Release dates per PCGamingWiki[^ref-26] |
 | Patch v1.0.3 / v1.0.4 | November 9 and November 20, 2018 | Windows, macOS | v1.0.3 (Steam and GOG.com) fixed several bugs; v1.0.4 (Steam, then GOG.com on November 22) reworked and extended the inventory[^ref-31] |
 | Patch v1.0.7 | January 29, 2019 (Steam); January 31, 2019 (GOG.com) | Windows, macOS | Added Spanish, Italian and French subtitles[^ref-31] |
-| Console | June 13, 2019 | Nintendo Switch, PlayStation 4 | [^ref-1] |
+| Console | June 13, 2019 | Nintendo Switch, PlayStation 4 | Assemble gave June 19 for the European release;[^ref-70] Switch port by Tiny Roar[^ref-71][^ref-1] |
 | Mobile | August 7, 2019 | iOS | [^ref-50] |
 | Happy Ending Update | November 7, 2019 (Steam); November 14, 2019 (GOG.com) | Windows, macOS | v1.2.0.49: new scenes after the previous ending; controller support[^ref-31] |
 | Hotfix v1.2.0.49b | November 14, 2019 (Steam); November 18, 2019 (GOG.com) | Windows, macOS | Fixed a savegame bug that made it impossible to save the game after the Happy Ending update[^ref-31] |
@@ -160,7 +162,9 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 - iOS version (August 7, 2019)[^ref-50]; no longer on the App Store (see note below)[^ref-56]
 
 **Other Platforms**
-- PlayStation 4 and Nintendo Switch versions released June 13, 2019[^ref-1]
+- PlayStation 4 version released June 13, 2019[^ref-1]
+- Nintendo Switch version released June 13, 2019;[^ref-1] Nintendo's price service marks its sales as ended in the US, Canada and Mexico,[^ref-66] and its former US store page[^ref-67] now returns a "not found" error
+- The *Wet Dreams Saga* bundle of both Wet Dreams games was announced for Xbox on October 1, 2021[^ref-68]
 
 > [!note] Delisted from Steam and GOG (October 23, 2026)
 > On October 8, 2026, publisher Assemble Entertainment announced on Steam that *Wet Dreams Don't Dry* and *Wet Dreams Dry Twice* would be sold on Steam only until October 23, 2026, after which both games would be removed from the store. No reason was given, and Assemble said only that "we can't share anything about his future"; the notice does not mention GOG or the console stores.[^ref-49]
@@ -235,6 +239,13 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 [^ref-59]: [iphone-ticker.de – "Wet Dreams Don't Dry: Leisure Suit Larry springt aufs iPhone" (August 8, 2019)](https://www.iphone-ticker.de/wet-dreams-dont-dry-leisure-suit-larry-springt-aufs-iphone-144983/) – iOS release coverage linking App Store ID 1456383070
 [^ref-61]: [Video Games Chronicle: "After the first seven Leisure Suit Larry games were delisted last year, the last two are joining them" (Chris Scullion, October 9, 2026)](https://www.videogameschronicle.com/news/after-the-first-seven-leisure-suit-larry-games-were-delisted-last-year-the-last-two-are-joining-them/) – Codemasters licence to Assemble for exclusive online distribution rights (2018 Steam message); Phil Salvador's suggestion on Bluesky
 [^ref-62]: [Game*Spark: Leisure Suit Larry series Steam versions to be delisted (May 1, 2025)](https://www.gamespark.jp/article/2025/05/01/152148.html) – Japanese-language report of the 2025 delisting of seven earlier Larry games; Codemasters licence and Phil Salvador's suggestion
-[^ref-63]: [Wikipedia - Jan Rabson](https://en.wikipedia.org/wiki/Jan_Rabson) – Video games table lists Rabson as Larry Laffer from Leisure Suit Larry 6 (1993) through Wet Dreams Don't Dry (2018)
+[^ref-63]: [Wikipedia - Jan Rabson](https://en.wikipedia.org/wiki/Jan_Rabson) – Video games table lists Rabson as Larry Laffer from Leisure Suit Larry 6 through Wet Dreams Don't Dry (2018)
 [^ref-64]: [IMDb Full Cast & Crew](https://www.imdb.com/title/tt9175418/fullcredits/) – English and German voice cast; director and writers
 [^ref-65]: [MobyGames – Softporn Adventure](https://www.mobygames.com/game/9303/softporn-adventure/) – Description: "originally written by Chuck Benton for Apple II and became the inspiration for the animated Leisure Suit Larry series"
+[^ref-66]: [Nintendo eShop price service – title 70010000016451](https://api.ec.nintendo.com/v1/price?country=US&lang=en&ids=70010000016451) – "sales_status": "sales_termination"
+[^ref-67]: [Nintendo – Wet Dreams Don't Dry (Switch), 2024 Wayback copy](https://web.archive.org/web/20240908152333/https://www.nintendo.com/us/store/products/leisure-suit-larry-wet-dreams-dont-dry-switch/) – The former US store page; the live address returned a 404 error in December 2026
+[^ref-68]: [Steam News – Wet Dreams Saga Bundle Available on Xbox (Oct 1, 2021)](https://store.steampowered.com/news/app/765870/view/2858087930322943100) – Both games sold as a bundle through the Microsoft Store
+[^ref-69]: [Press Play News – Developer interview: Wet Dreams Dry Twice (Sep 29, 2020)](https://pressplaynews.net/2020/09/29/developer-interview-leisure-suit-larry-wet-dreams-dry-twice/) – CrazyBunch CEO Malte Schmidt on how the reboot began
+[^ref-70]: [Steam News – We finally arrived on Nintendo Switch and Playstation 4! (Jun 13, 2019)](https://store.steampowered.com/news/app/765870/view/4579554195997251049) – "releasing at June 19 in the european market"
+[^ref-71]: [MobyGames – Wet Dreams Don't Dry releases](https://www.mobygames.com/game/116522/leisure-suit-larry-wet-dreams-dont-dry/releases/) – Nintendo Switch: "Ported by: Tiny Roar UG"
+[^ref-72]: [Steam Store page (app 765870)](https://store.steampowered.com/app/765870/) – Awards list
