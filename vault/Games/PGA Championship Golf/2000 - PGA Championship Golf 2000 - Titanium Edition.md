@@ -7,16 +7,16 @@ publisher: Sierra
 genre: Sports
 platforms: [Windows]
 series: PGA Championship Golf
-engine: TrueSwing 3
+engine: Unknown
 protagonist: Golfer (player-created)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 description: An enhanced December 2000 re-release of PGA Championship Golf 2000 by Headgate Studios and Sierra Sports, adding seven new 18-hole courses and improved multiplayer.
 tags: [2000s, pga-championship-golf, sierra]
 ---
 # PGA Championship Golf 2000 Titanium Edition
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ PGA Championship Golf 2000 Titanium Edition is an enhanced edition of [[2000 - P
 > **Developer:** [[Headgate Studios]][^ref-11][^ref-12][^ref-23]
 > **Designer:** Unknown
 > **Publisher:** Sierra Sports (Sierra On-Line)[^ref-23][^ref-21]
-> **Engine:** TrueSwing 3 (inherited from PGA Championship Golf 2000)[^ref-32]
+> **Engine:** Unknown (swing systems: TrueSwing 3 and three-click)[^ref-43][^ref-44]
 > **Platforms:** Windows[^ref-21]
 > **Release Year:** 2000[^ref-11][^ref-28]
 > **Series:** PGA Championship Golf
@@ -45,7 +45,7 @@ The Titanium Edition is built on PGA Championship Golf 2000, whose swing system 
 
 ### Structure and Progression
 
-Sierra described the seven new 18-hole courses as "designed specifically for PGA Championship Golf Titanium Edition by some of the top designers in the PGA 2000 community"[^ref-35]: Beartooth Pass Golf Course (Brian Silvernail), Cutter Bay Golf Club (Tom Steenstrup), Eman Hills Golf Course (Chris Anderson), Rugged Cross Desert Course (Ken McHale), Sammamish Hills Golf Club (Jim Mattler), Saxe Gotha Golf Club (Jim Dickson) and Tulaichean Bay (Alan Toft)[^ref-35][^ref-28]. Alongside them the edition kept the base game's seven real-world courses, among them Royal Birkdale, Pasatiempo and Sahalee, and Sierra Sports' own original courses[^ref-35]. Sierra said it would post one new course per day during launch week, so existing owners could add them free[^ref-28][^ref-39]; the edition also expanded the Course Architect's art library[^ref-29]. Multiplayer supports Internet, LAN and modem play[^ref-33].
+Sierra described the seven new 18-hole courses as "designed specifically for PGA Championship Golf Titanium Edition by some of the top designers in the PGA 2000 community"[^ref-35]: Beartooth Pass Golf Course (Brian Silvernail), Cutter Bay Golf Club (Tom Steenstrup), Eman Hills Golf Course (Chris Anderson), Rugged Cross Desert Course (Ken McHale), Sammamish Hills Golf Club (Jim Mattler), Saxe Gotha Golf Club (Jim Dickson) and Tulaichean Bay (Alan Toft)[^ref-35][^ref-28]. Their settings range from the mountains of Montana (Beartooth Pass) and the Arizona desert (Rugged Cross) to Long Island (Cutter Bay) and a links course in northern Scotland (Tulaichean Bay)[^ref-35]. Alongside them the edition kept the base game's seven real-world courses, among them Royal Birkdale, Pasatiempo and Sahalee, and Sierra Sports' own original courses[^ref-35]. Sierra said it would post one new course per day during launch week, so existing owners could add them free[^ref-28][^ref-39]; the edition also expanded the Course Architect's art library[^ref-29]. Multiplayer supports Internet, LAN and modem play[^ref-33]. By February 2001 Sierra's site was also advertising more than 250 free downloadable courses at a site called the Copyright Club[^ref-34].
 
 Although the game carries the PGA name, and MobyGames groups it with "PGA licensees"[^ref-29], Wikipedia notes that PGA Championship Golf 2000 "does not include any professional PGA golfers"[^ref-27].
 
@@ -53,9 +53,9 @@ Although the game carries the PGA name, and MobyGames groups it with "PGA licens
 
 ### Contemporary Reviews
 
-The Titanium Edition got little separate coverage. MobyGames lists a 77% critic average from three German magazines: GameStar (79%), PC Games (78%) and PC Action (74%)[^ref-19]. The GameSpot score sometimes attached to this title belongs to the original PGA Championship Golf 2000.
+The Titanium Edition got little separate coverage. MobyGames lists a 77% critic average from three German magazines: GameStar (79%), PC Games (78%) and PC Action (74%)[^ref-19].
 
-Gameswelt's Tobias Straßer reviewed the German-titled release "PGA Championship Golf 2001" on January 24, 2002. He called it "für sein Genre ein wirklich sehr gutes Spiel" (a really very good game for its genre) and described the graphics as low-level, with the game running in a window, a static environment and trees that cannot be seen through. He also covered the TrueSwing and three-click swing options, the multiplayer modes and the course editor[^ref-43]. The review does not say which edition's content it covers.
+Gameswelt's Tobias Straßer reviewed the German-titled release "PGA Championship Golf 2001" on January 24, 2002. The review called it "für sein Genre ein wirklich sehr gutes Spiel" (a really very good game for its genre) but criticised its opaque trees and dated technology, found that it would not hold beginners for long, and recommended it mainly to golf enthusiasts and experts. It described the graphics as low-level, with the game running in a window and a static environment, and also covered the TrueSwing and three-click swing options, the multiplayer modes and the course editor[^ref-43]. The review does not say which edition's content it covers.
 
 The new courses themselves were well received by players. Reviewing the later Collector's Edition in November 2001, SportPlanet's John Cauthen wrote that "the Titanium Edition courses quickly established themselves as 'must haves' for online play," adding that "the fact that they were downloadable seems to have had a big bearing on their popularity"[^ref-38].
 
@@ -72,7 +72,7 @@ The game is rated "Everyone" by the ESRB and "0" by the USK[^ref-33].
 
 ### Origins
 
-Headgate Studios developed the Titanium Edition, and Sierra Sports published it[^ref-11][^ref-23]. Sierra had bought the studio in April 1996, but on February 22, 1999 it announced a restructuring and sold the rights of the original studio back to its founder Vance Cook as a new corporate entity; Headgate began publishing games through Electronic Arts in 2000[^ref-31], and EA later said it had "partnered with Headgate since 2000"[^ref-40]. On November 30, 2006, EA announced that the Headgate Studios development team had joined it[^ref-40]; Wikipedia dates the acquisition to December 1, 2006, when Headgate "was renamed EA Salt Lake"[^ref-31]. Justin Kubiak, brand manager for Sierra Sports, said at launch: "We've published the Titanium Edition to present to the PC gaming community another opportunity to experience the award-winning PGA Championship Golf product line"[^ref-28].
+Headgate Studios developed the Titanium Edition, and Sierra Sports published it[^ref-11][^ref-23]. Sierra had bought the studio in April 1996, but according to Wikipedia it announced a restructuring on February 22, 1999 and sold the rights of the original studio back to its founder Vance Cook as a new corporate entity; Headgate then worked with Electronic Arts from 2000[^ref-31]; EA later said it had "partnered with Headgate since 2000"[^ref-40]. On November 30, 2006, EA announced that the Headgate Studios development team had joined it[^ref-40]; Wikipedia dates the acquisition to December 1, 2006, when Headgate "was renamed EA Salt Lake"[^ref-31]. Justin Kubiak, brand manager for Sierra Sports, said at launch: "We've published the Titanium Edition to present to the PC gaming community another opportunity to experience the award-winning PGA Championship Golf product line"[^ref-28].
 
 ### Production
 
@@ -80,7 +80,7 @@ GameSpot reported the game in stores on December 11, 2000, at about US$29.99. It
 
 ### Technical Achievements
 
-The minimum requirements are Windows 95, an Intel Pentium, 32 MB of RAM and a 4X CD-ROM drive. The game runs at 640×480[^ref-33].
+The minimum requirements are Windows 95, an Intel Pentium, 32 MB of RAM and a 4X CD-ROM drive. MobyGames lists 640×480 as a supported resolution[^ref-33], while a review of the base game gave its maximum as 1920×1600[^ref-45].
 
 ### Version History
 
@@ -88,8 +88,12 @@ The minimum requirements are Windows 95, an Intel Pentium, 32 MB of RAM and a 4X
 |---------|------|--------|-------|
 | Titanium Edition | December 2000 | United States | Seven new courses; UPC 0-20626-71191-3[^ref-11][^ref-30] |
 | PGA Championship Golf 2001 | 2001 | Germany | German title; MobyGames says 20 courses, Gameswelt says 20 new and 33 in total[^ref-21][^ref-29][^ref-42] |
-| Patch 3.2.7.1 | By February 2001 | — | Updated PGA 2000 owners to 3.2.7.1 and "includes seven new courses"[^ref-37]; Sierra's page for the original PGA Golf 2000 offered the 3.2.7.1 patch[^ref-34] |
+| Patch 3.2.7.1 | By February 2001 | — | Updated PGA 2000 owners to 3.2.7.1 and "includes seven new courses"[^ref-37]; Sierra's page for the original PGA Golf 2000 offered the 3.2.7.1 patch[^ref-34], which moved PGA 2000 owners to "the NEW Titan Server" for multiplayer[^ref-36] |
 | Patch 3.3.4.5 | — | — | Updated "PGA 2000 and PGA 2000 Titanium Edition"; a German version of the patch also exists[^ref-37] |
+
+## Legacy
+
+The Titanium Edition was followed in 2001 by the [[2001 - PGA Championship Golf - Collector's Edition|Collector's Edition]], which Cauthen summed up as "PGA 2000/PGA Titanium Edition with 12 new courses and an up-to-date patch"[^ref-38].
 
 ## Downloads
 
@@ -129,3 +133,5 @@ The minimum requirements are Windows 95, an Intel Pentium, 32 MB of RAM and a 4X
 [^ref-41]: [CNET Gamecenter – PGA Championship Golf 2000 review](https://web.archive.org/web/20001029055452/http://gamecenter.com/Reviews/Item/0,6,0-4344,00.html) – Jason Ocampo, June 20, 2000; "There are 13 courses in the game"
 [^ref-42]: [Gameswelt – PGA Championship Golf 2001 (feature list, page 1)](https://www.gameswelt.de/pga-championship-golf-2001/test/pga-championship-golf-2001-3386) – German-titled release; "20 komplett neue Kurse (insgesamt nun 33 Kurse)"
 [^ref-43]: [Gameswelt – PGA Championship Golf 2001 review (pages 1–2)](https://www.gameswelt.de/pga-championship-golf-2001/test/pga-championship-golf-2001-3386/2) – Tobias Straßer, 24.01.2002; review of the German-titled release; "für sein Genre ein wirklich sehr gutes Spiel"
+[^ref-44]: [GameVortex – PGA Championship Golf 2000 review](https://www.gamevortex.com/gamevortex/soft_rev.php/1735) – base-game review; three-click swing meter and TrueSwing 3
+[^ref-45]: [Game Over – PGA Championship Golf 2000 review (Wayback, October 2003)](https://web.archive.org/web/20031013074429/http://www.game-over.net/review/june2000/pga2000/) – base-game review; "extremely crisp at the maximum resolution (1920x1600)"
