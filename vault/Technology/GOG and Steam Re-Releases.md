@@ -1,14 +1,14 @@
 ---
 title: "GOG and Steam Re-Releases"
 type: technology
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 description: "Where to legally buy Sierra games today — the current GOG.com and Steam catalogues by series, with ScummVM/DOSBox packaging notes."
 tags: [technology, gog, steam, re-releases, preservation, commerce]
 ---
 
 # GOG and Steam Re-Releases
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -16,7 +16,7 @@ The legal commercial path to playing Sierra games on modern systems runs primari
 
 This page describes legal availability in the US GOG and Steam stores as of December 2026. The picture changes as rights holders adjust back-catalogue licensing — see [[Corporate Lineage|Corporate Lineage]] for the IP-rights context.
 
-**Verification protocol:** Never trust a GOG link in a citation without first checking the title is actually available. A search such as `site:gog.com "Game Title"` (Brave or Google) is the recommended verification step; GOG redirects dead product links to its catalogue page rather than showing an error.
+**About GOG links:** GOG redirects dead product links to its catalogue page rather than showing an error, so an old link that opens the catalogue may mean the game is no longer sold there.
 
 ---
 
@@ -24,7 +24,7 @@ This page describes legal availability in the US GOG and Steam stores as of Dece
 
 GOG's catalogue lists 28 products under its "Sierra" developer filter, plus 6 Dynamix and 8 Impressions Games products.[^ref-1][^ref-16][^ref-17] Most classic adventure series are sold as multi-game packs; many other titles are sold individually.
 
-GOG has been moving its Sierra packages to ScummVM. The King's Quest 1+2+3 and Space Quest 1+2+3 pages say "This game is powered by ScummVM"; Space Quest 1+2+3 replaced DOSBox with ScummVM 2.0 in April 2018 and updated ScummVM to 2026.1.0 on February 20, 2026, the same day the Police Quest Collection "Switched emulation from DOSBox to ScummVM".[^ref-18][^ref-19][^ref-20] The Gabriel Knight: Sins of the Fathers page says "This game is powered by DOSBox, ScummVM".[^ref-21] On October 29, 2026 it received a GOG v2 update that added a DOS version running on DOSBox and a Windows version running on ScummVM, with a launcher, the GOG Game Configurator and cloud saves in both.[^ref-54]
+GOG has been moving its Sierra packages to ScummVM. The King's Quest 1+2+3 and Space Quest 1+2+3 pages say "This game is powered by ScummVM"; Space Quest 1+2+3 replaced DOSBox with ScummVM 2.0 in April 2018 and updated ScummVM to 2026.1.0 on February 20, 2026, the same day the Police Quest Collection "Switched emulation from DOSBox to ScummVM", although that store page's engine line still says DOSBox (as of December 2026).[^ref-18][^ref-19][^ref-20] The Gabriel Knight: Sins of the Fathers page says "This game is powered by DOSBox, ScummVM".[^ref-21] On October 29, 2026 it received a GOG v2 update that added a DOS version running on DOSBox and a Windows version running on ScummVM, with a launcher, the GOG Game Configurator and cloud saves in both.[^ref-54]
 
 ### Adventure flagship series on GOG
 
@@ -99,7 +99,7 @@ Steam's Sierra coverage is smaller than GOG's but includes the main classic coll
 - **[[2023 - Pharaoh - A New Era|Pharaoh: A New Era]]** (Triskell Interactive / Dotemu, February 15, 2023)[^ref-10][^ref-64]
 - **[[1998 - Half-Life|Half-Life]]** — Valve owns and sells it.[^ref-41]
 
-**No longer on Steam:** [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry: Reloaded]] — its store page says it "is no longer available on the Steam store"; it is still sold on GOG.[^ref-42] The classic Leisure Suit Larry games are gone too: on April 30, 2025 Assemble Entertainment announced that LSL 1, 2, 3, 5, 6, 7 (Love for Sail) and Magna Cum Laude were being removed from Steam, while the GOG versions stayed on sale.[^ref-49] The Steam pages for LSL 1, 2, 5 and 7 now say they are "no longer available on the Steam store".[^ref-50]
+**No longer on Steam:** [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry: Reloaded]] — its store page says it "is no longer available on the Steam store"; it is still sold on GOG.[^ref-42] The classic Leisure Suit Larry games are gone too: on April 30, 2025 Assemble Entertainment announced that LSL 1, 2, 3, 5, 6, 7 (Love for Sail) and Magna Cum Laude were being removed from Steam, while the GOG versions stayed on sale.[^ref-49] The Steam pages for LSL 1, 2, 3, 5, 7 and Magna Cum Laude now say they are "no longer available on the Steam store".[^ref-50]
 
 ### Steam-only vs. GOG
 
@@ -113,7 +113,7 @@ SpaceVenture, Gray Matter, King's Quest (2015) and the GOBLiiiNS5/GOBLiiNS6 sequ
 
 - **[[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers — 20th Anniversary Edition]]** (2014) — Remake by Phoenix Online Studios and Pinkerton Road, the studio of Jane Jensen and Robert Holmes.[^ref-7][^ref-39]
 - **[[2015 - King's Quest|King's Quest (2015)]]** (The Odd Gentlemen, Activision/Sierra) — Activision announced in August 2014 that "The Odd Gentleman studio will bring back King's Quest"; it was released in chapters from July 2015.[^ref-8][^ref-6]
-- **[[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry: Reloaded]]** (Replay Games, 2013) — Crowdfunded HD remake of LSL1; GOG describes it as "From original designer Al Lowe".[^ref-9][^ref-43]
+- **[[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry: Reloaded]]** (Replay Games, 2013) — Kickstarter-funded remake of LSL1;[^ref-67] GOG describes it as "From original designer Al Lowe".[^ref-9][^ref-43]
 - **[[2023 - Pharaoh - A New Era|Pharaoh: A New Era]]** (Triskell Interactive / Dotemu, 2023) — "a remake of Pharaoh (and the expansion Cleopatra: Queen of the Nile)".[^ref-10]
 
 ### Fan remakes
@@ -178,8 +178,8 @@ When adding a GOG or Steam URL to a vault page's References section, follow thes
 [^ref-23]: [Steam — Homeworld Remastered Collection](https://store.steampowered.com/app/244160/) — Gearbox Software / Gearbox Publishing; also on GOG (developer and publisher Gearbox Software)
 [^ref-24]: [GOG.com — Moebius: Empire Rising](https://www.gog.com/en/game/moebius) — Pinkerton Road (2014)
 [^ref-25]: [Steam — Hero-U: Rogue to Redemption](https://store.steampowered.com/app/375440/) — Transolar Games, July 10, 2018; GOG release 2018-07-09 (`herou_rogue_to_redemption`)
-[^ref-26]: [Steam — Mage's Initiation: Reign of the Elements](https://store.steampowered.com/app/270610/) — Developer and publisher Himalaya Studios; Quest for Infamy on Steam (264560) and GOG; Mage's Initiation also on GOG
-[^ref-27]: [GOG Dreamlist — Manhunter: New York](https://www.gog.com/dreamlist/game/manhunter-new-york) — Dreamlist entry; also Castle of Dr. Brain, The Black Cauldron, Hoyle Classic Card Games entries
+[^ref-26]: [Steam — Mage's Initiation: Reign of the Elements](https://store.steampowered.com/app/270610/) — Developer and publisher Himalaya Studios; [Quest for Infamy on Steam](https://store.steampowered.com/app/264560/), also on GOG; Mage's Initiation also on GOG
+[^ref-27]: [GOG Dreamlist — Manhunter: New York](https://www.gog.com/dreamlist/game/manhunter-new-york) — Dreamlist entry; also [Castle of Dr. Brain](https://www.gog.com/dreamlist/game/castle-of-dr-brain), [The Black Cauldron](https://www.gog.com/dreamlist/game/the-black-cauldron-1986) and [Hoyle Classic Card Games](https://www.gog.com/dreamlist/game/hoyle-classic-card-games)
 [^ref-28]: [Steam — Gray Matter](https://store.steampowered.com/app/260570/) — WizarBox Production / Viva Media Inc; on sale on Steam; no GOG product
 [^ref-29]: [Steam — SpaceVenture](https://store.steampowered.com/app/1374960/) — Guys from Andromeda, December 23, 2025; not on GOG
 [^ref-30]: [Steam — King's Quest™ Collection](https://store.steampowered.com/app/10100/) — Sierra / Activision; "Seven classic games in one collection"
@@ -202,7 +202,7 @@ When adding a GOG or Steam URL to a vault page's References section, follow thes
 [^ref-47]: [Steam — 3D Ultra™ Minigolf Adventures](https://store.steampowered.com/app/10140/) — Wanako Games / Activision; on sale
 [^ref-48]: [Steam — Homeworld 3](https://store.steampowered.com/app/1840080/) — Developer Blackbird Interactive; publishers Gearbox Publishing, 2K; May 13, 2024
 [^ref-49]: [VGC – The first seven Leisure Suit Larry games are being delisted from Steam](https://www.videogameschronicle.com/news/the-first-seven-leisure-suit-larry-games-are-being-delisted-from-steam/) — Chris Scullion, May 1, 2025 (the Steam announcement itself is dated [April 30, 2025](https://store.steampowered.com/news/app/765900/view/545608109498826860)): "Leisure Suit Larry 1-7 (there was never a fourth game) and High Voltage Software’s Leisure Suit Larry: Magna Cum Laude are all being removed"
-[^ref-50]: [Steam — Leisure Suit Larry 1 - In the Land of the Lounge Lizards (app 763970)](https://store.steampowered.com/app/763970/) — "no longer available on the Steam store"; same notice on LSL 2 (765840), LSL 5 (765860) and LSL 7 (765890)
+[^ref-50]: [Steam — Leisure Suit Larry 1 - In the Land of the Lounge Lizards (app 763970)](https://store.steampowered.com/app/763970/) — "no longer available on the Steam store"; same notice on LSL 2 (765840), LSL 3 (765850), LSL 5 (765860), LSL 7 (765890) and Magna Cum Laude (765900)
 [^ref-51]: [GOG.com — Return to Krondor](https://www.gog.com/en/game/return_to_krondor) — Developer PyroTechnix; publisher Activision
 [^ref-52]: [GOG.com — Arcanum: Of Steamworks and Magick Obscura](https://www.gog.com/en/game/arcanum_of_steamworks_and_magick_obscura) — Developer Troika Games; publisher Activision
 [^ref-53]: [GOG.com — Quest for Infamy](https://www.gog.com/en/game/quest_for_infamy) — Developer Infamous Quests; release July 10, 2014
@@ -219,3 +219,4 @@ When adding a GOG or Steam URL to a vault page's References section, follow thes
 [^ref-64]: [Steam — Pharaoh™: A New Era](https://store.steampowered.com/app/1351080/) — Triskell Interactive / Dotemu; February 15, 2023
 [^ref-65]: [GOG.com — Pharaoh: A New Era](https://www.gog.com/en/game/pharaoh_a_new_era) — Triskell Interactive; publisher DotEmu; release date February 15, 2023
 [^ref-66]: [GOG.com — Hero-U: Rogue to Redemption](https://www.gog.com/en/game/herou_rogue_to_redemption) — Transolar Games; release date July 9, 2018
+[^ref-67]: [Wikipedia — Leisure Suit Larry: Reloaded](https://en.wikipedia.org/wiki/Leisure_Suit_Larry:_Reloaded) — second remake of the 1987 game, crowdfunded via Kickstarter
