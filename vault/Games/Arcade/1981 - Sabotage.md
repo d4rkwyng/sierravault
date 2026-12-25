@@ -62,7 +62,7 @@ The game follows a continuous wave-based structure. The following can be on scre
 - **Bombs:** Up to 2 active at once.
 - **Shells:** Up to 8 of the player's shells in flight at once.
 
-There are no discrete levels, and difficulty rises over time rather than with score. Helicopters start in two "lanes" near the top of the screen. Every 768 frames (about 40 seconds) more lanes open, allowing lower flights. After the fifth expansion the game switches to a bomber phase, which lasts until (N+1)×4 bombs have been dropped, where N is the difficulty level. The difficulty level starts at 0, can rise to 5, and increases at the end of each bombing phase. Higher levels also bring denser helicopter traffic and more paratrooper drops.[^ref-1] Data Driven Gamer found that the first few minutes of play are "really easy".[^ref-7]
+Difficulty rises with time and with each completed bombing phase. Helicopters start in two "lanes" near the top of the screen. Every 768 frames (about 40 seconds) more lanes open, allowing lower flights. After the fifth expansion the game switches to a bomber phase, which lasts until (N+1)×4 bombs have been dropped, where N is the difficulty level. The difficulty level starts at 0, can rise to 5, and increases at the end of each bombing phase. Higher levels also bring denser helicopter traffic and more paratrooper drops.[^ref-1] Data Driven Gamer found that the first few minutes of play are "really easy".[^ref-7]
 
 ### Puzzles and Mechanics
 
@@ -95,7 +95,7 @@ Retrospective analysis has been mixed. Data Driven Gamer rated Sabotage "Below a
 MobyGames user Katakis noted that "Mark Allen did a good job at making a version for the Apple II; the game was remarkable for the time, with its color graphics, smooth animation, and sound effects."[^ref-2] The same reviewer observed that "Like all of their other games, On-Line Systems has done a great job at bringing arcade games to the Apple II. The quality of the game may be crap today, but it was good for its time."[^ref-2]
 
 **Aggregate Scores:**
-- **MobyGames:** 67% (Critics aggregate, 1 rating)[^ref-2]
+- **MobyGames:** 67% (one critic rating, from *Tilt*, the same review behind UVList's figure)[^ref-2]
 - **UVList:** 66% (external review average, from Tilt)[^ref-14]
 - **My Abandonware:** 5/5 (3 votes)[^ref-9]
 
@@ -109,7 +109,7 @@ Rather than copying an existing arcade game, Allen created a defensive shooter c
 
 ### Production
 
-Sabotage was written in machine language.[^ref-6][^ref-20] No exact release day is documented, but period sources show it was on sale by May 1981. *Softalk*'s Top Thirty for May 1981 listed it at no. 11 as a new entry.[^ref-18] On-Line Systems' June 1981 "An Apple Arcade" advertisements in *Softalk* and *Creative Computing* offered it at $24.95 and said the arcade games were "available now at your local computer store".[^ref-19][^ref-21] Retro365 also reproduces an On-Line Systems advertisement featuring the game from the May 1981 issue of InfoWorld.[^ref-4] Retro365's "summer of 1981" and MobyGames' October 1, 1981 date both come later than these period sources, so this page does not use them.[^ref-2][^ref-4] The Player/Missile Podcast covered the game in its March 1981 magazine episode, but it does not date the game's release.[^ref-10]
+Sabotage was written in machine language.[^ref-6][^ref-20] No exact release day is documented, but period sources show it was on sale by May 1981. *Softalk*'s Top Thirty for May 1981 listed it at no. 11 as a new entry.[^ref-18] On-Line Systems' June 1981 "An Apple Arcade" advertisements in *Softalk* and *Creative Computing* offered it at $24.95 and said the arcade games were "available now at your local computer store".[^ref-19][^ref-21] Retro365 also reproduces an On-Line Systems advertisement featuring the game from the May 1981 issue of InfoWorld.[^ref-4] Retro365's "summer of 1981" and MobyGames' October 1, 1981 date both come later than these period sources.[^ref-2][^ref-4]
 
 Softalk noted that both Sabotage and Missile Defense were "arcade games authored outside the company but published by On-Line."[^ref-18] Allen followed it with *Pest Patrol*, which Sierra On-Line advertised in 1982 as "another fine HI-RES game by Mark Allen, author of SABOTAGE."[^ref-24]
 
@@ -132,7 +132,7 @@ Shells move roughly 8 or 12 pixels per frame, depending on whether the optional 
 - **Collision Detection:** Pixel-accurate[^ref-1]
 - **Media:** 5.25" Floppy Disk[^ref-2]
 - **DOS:** Either DOS, according to On-Line Systems' *Softalk* catalogue entry (December 1981)[^ref-27]
-- **Requirements:** 48K Apple II or II Plus with a disk drive, according to On-Line Systems' ads and *Creative Computing*. *Softalk*'s July 1981 capsule listed 32K.[^ref-18][^ref-19][^ref-20]
+- **Requirements:** 48K Apple II or II Plus with a disk drive, according to On-Line Systems' ads and *Creative Computing*. *Softalk*'s July 1981 capsule and the game's own package insert list 32K; the insert also gives DOS 3.2 or 3.3.[^ref-18][^ref-19][^ref-20][^ref-29]
 - **Price:** $24.95[^ref-19][^ref-20][^ref-22]
 - **Perspective:** Side view, Fixed / Flip-screen[^ref-2][^ref-9]
 - **File Size:** 16 KB[^ref-9]
@@ -158,8 +158,9 @@ MobyGames reviewer Katakis criticised the placement of the score counter inside 
 ### Easter Eggs and Trivia
 
 - The game was an original concept at a time when most action games were arcade clones, which made it unusual for the era.[^ref-4][^ref-6]
-- Retro365 says Sabotage was "vastly pirated and became one of the most-played games on the Apple II in 1981"; no period source has been found for the piracy claim.[^ref-4]
-- *Softline*'s first issue (September 1981) listed Apple co-founder Steve Wozniak as the Sabotage high-score holder, with 13,678 points.[^ref-23] *Softalk*'s November 1981 subscription advertisement for *Softline* asked, "Can you top Woz's score in Sabotage?"[^ref-25] A year later *Softline* recalled readers' surprise at Wozniak being "the early record holder in Sabotage". The same article called the game "an adult favorite", one that busy adults played as a mantra-like way to switch off.[^ref-24]
+- Retro365 says Sabotage was "vastly pirated and became one of the most-played games on the Apple II in 1981".[^ref-4]
+- The back of the package insert carries a joke warning: "This game has been known to cause addiction and should be used with extreme caution."[^ref-29]
+- *Softline*'s first issue (September 1981) listed Apple co-founder Steve Wozniak as the Sabotage high-score holder, with 13,678 points.[^ref-23] By May 1982 its high-score list showed 86,431, by Steve Cloutier.[^ref-30] *Softalk*'s November 1981 subscription advertisement for *Softline* asked, "Can you top Woz's score in Sabotage?"[^ref-25] In November 1982 *Softline* wrote that readers "may have been surprised" to see Wozniak as "the early record holder in Sabotage". The same article called the game "an adult favorite", one that busy adults played as a mantra-like way to switch off.[^ref-24]
 - The Sierra Chest says the game was not re-released as a SierraVision title.[^ref-6] Retro365 says it was later announced under the SierraVision label but isn't sure that release ever materialized.[^ref-4] Sierra's own software catalogue does list Sabotage in its SierraVision section, on the same page as Pest Patrol.[^ref-28]
 - Each shell fired subtracts a point, a deliberate deterrent to "spray & pray" shooting.[^ref-1]
 
@@ -167,7 +168,7 @@ MobyGames reviewer Katakis criticised the placement of the score counter inside 
 
 ### Sales and Commercial Impact
 
-No sales figures have been documented. Sabotage reached no. 11 on *Softalk*'s Top Thirty retail bestseller list for May 1981, its first month on the chart.[^ref-18] It was listed on the Top Thirty again for June 1981, in the August 1981 issue.[^ref-26] It placed 17th in *Softalk*'s readers' poll of the most popular programs of 1981.[^ref-17] Retro365 says it was also widely pirated.[^ref-4]
+No sales figures have been documented. Sabotage reached no. 11 on *Softalk*'s Top Thirty retail bestseller list for May 1981, its first month on the chart.[^ref-18] It rose to no. 9 for June 1981.[^ref-26] It placed 17th in *Softalk*'s readers' poll of the most popular programs of 1981.[^ref-17] Retro365 says it was also widely pirated.[^ref-4]
 
 ### Clones and Derivatives
 
@@ -215,7 +216,7 @@ On the technical side, Andy McFadden's disassembly documents pixel-accurate coll
 - [Virtual Apple ][ – Sabotage (play in browser)](https://www.virtualapple.org/sabotagedisk.html)[^ref-5]
 
 **Manuals & Extras**
-- None documented
+- [On-Line Systems package insert (scan, PDF)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/games/misc/Sabotage.pdf)[^ref-29]
 
 **Technical Documentation**
 - [6502 Disassembly – Sabotage](https://6502disassembly.com/a2-sabotage/) – Full technical disassembly by Andy McFadden[^ref-1]
@@ -288,7 +289,9 @@ On the technical side, Andy McFadden's disassembly documents pixel-accurate coll
 
 [^ref-25]: [Softalk, November 1981 (Internet Archive)](https://archive.org/details/softalkv2n03nov1981) – *Softline* subscription advertisement: "Can you top Woz's score in Sabotage?"
 
-[^ref-26]: [Softalk, August 1981 (Internet Archive)](https://archive.org/details/softalkv1n12aug1981) – Top Thirty (June sales) list includes "Sabotage, Mark Allen, On-Line Systems"; rank not confirmed from the page image
+[^ref-26]: [Softalk, August 1981 (Internet Archive)](https://archive.org/details/softalkv1n12aug1981) – Top Thirty (June sales) list includes "Sabotage, Mark Allen, On-Line Systems"; p. 92: no. 9, up from no. 11, index 26.17
 
 [^ref-27]: [Softalk, December 1981 (Internet Archive)](https://archive.org/details/softalkv2n04dec1981) – On-Line Systems catalogue: "Sabotage... Paddle or keyboard controlled. Either DOS. $24.95."
 [^ref-28]: [Sierra On-Line software catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) – Table of contents: "SIERRAVISION ... Sabotage 8"; blurb on p. 8
+[^ref-29]: [On-Line Systems – Sabotage package insert (scan, Asimov mirror)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/games/misc/Sabotage.pdf) – $24.95, 32K, DOS 3.2 or 3.3, feature list
+[^ref-30]: [Softline, May 1982 – High Scores (Internet Archive)](https://archive.org/details/Softline_Magazine_Issue_1.5) – "Sabotage, On-Line 86,431 Steve Cloutier"
