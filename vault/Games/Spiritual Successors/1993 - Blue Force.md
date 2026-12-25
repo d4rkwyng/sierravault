@@ -10,14 +10,14 @@ series: None
 engine: TsAGE
 protagonist: Jake Ryan
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 composer: [Ken Allen]
 description: 'Blue Force is a police procedural adventure game designed by Jim Walls, creator of the Police Quest series, representing his only Tsunami project.'
 tags: [1990s, adventure, jim-walls, police, spiritual-successor, tsunami]
 ---
 # Blue Force
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -70,25 +70,25 @@ Rather than traditional adventure game puzzles, Blue Force challenges players wi
 
 The Adventurers Guild found the puzzles underwhelming: "Most of the time, it was a click-fest to find the thing you know you need... The puzzles, such as they existed, when they weren't just 'Go here and click this thing on that guy' were just kind of silly"[^ref-12]. They did praise using Jake's father's nickel to distract a character, calling it one of the few satisfying puzzle solutions[^ref-12].
 
-Jim Walls himself makes a cameo appearance in the game as a worker at the city records department[^ref-3].
+Jim Walls himself makes a cameo appearance in the game as a worker at the city records department[^ref-3]. *Electronic Games* wrote that Walls "plays two roles, alongside other Tsunami employees and actors"[^ref-31].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Blue Force received mixed to negative reviews upon release. Computer Gaming World's Charles Ardai wrote in November 1993 that the game "is simply not as strong as Walls' previous games," criticizing the game world as "prop-up facades" and calling the dialogues "abysmal" with "appalling spelling errors and factual inconsistencies"[^ref-1][^ref-9]. Ardai concluded that "Walls and Tsunami both have better work in them... they have nowhere to go but up"[^ref-1].
+Blue Force received mixed reviews upon release: the 1993 scores listed by MobyGames run from 45% (Génération 4) to 85% (Electronic Games)[^ref-32]. Computer Gaming World's Charles Ardai wrote in November 1993 that the game "is simply not as strong as Walls' previous games," criticizing the game world as "prop-up facades" and calling the dialogues "abysmal" with "appalling spelling errors and factual inconsistencies"[^ref-1][^ref-9]. Ardai concluded that "Walls and Tsunami both have better work in them... they have nowhere to go but up"[^ref-1].
 
 PC Format's September 1993 review complained about restrictive progression requiring trial and error and repetitive bureaucracy, concluding that "some good sequences and average graphics" were outweighed by "clicking on the mouse to keep the conversation moving, too many sudden deaths, a storyline that's way too tight, sterile unpopulated settings, characters walking at a snail's pace and no apparent logic in some situations"[^ref-1].
 
-Electronic Games offered a more positive contemporary assessment: Russ Ceccola's review scored it 85% overall, though the review survives only through archived Tsunami promotional materials[^ref-1][^ref-25].
+Electronic Games offered a more positive contemporary assessment: Russ Ceccola's review scored it 85% overall in the September 1993 issue and wrote that the game "will appeal to adventurers of all skill levels and starts a new chapter in the design career of Jim Walls"[^ref-31]. Tsunami later reproduced the review on its website[^ref-25].
 
 In 1996, Computer Gaming World declared Blue Force the 37th-worst computer game ever released, summing it up as "CHiPs with worse writing than the TV series and nearly the same amount of gameplay"[^ref-1][^ref-17]. Hardcore Gaming 101 paraphrased the verdict as writing "on par with the worst episode of the TV show CHiPs"[^ref-3].
 
 | Publication | Year | Score | Notes |
 |-------------|------|-------|-------|
 | Computer Gaming World | 1993 | Negative | "Simply not as strong as Walls' previous games"[^ref-1] |
-| PC Format | 1993 | Mixed | "Some good sequences" but too many issues[^ref-1] |
-| Electronic Games | — | 85% | Russ Ceccola's review[^ref-1][^ref-25] |
+| PC Format | 1993 | 53% | John Ricketts: "some good sequences" but "too many niggly frustrations"[^ref-32] |
+| Electronic Games | 1993 | 85% | Russ Ceccola, September 1993, pp. 74–75: graphics 85%, sound 80%, playability 85%[^ref-31][^ref-25] |
 | CGW Worst List | 1996 | #37 | Named 37th-worst computer game ever released[^ref-1][^ref-17] |
 | Adventure Classic Gaming | 2009 | 2/5 (Fair) | Davide Tomei, posted 5 April 2009: "short, linear, and predictable"[^ref-29] |
 
@@ -113,13 +113,13 @@ Reddit's r/patientgamers community has discussed Blue Force nostalgically, with 
 
 MobyGames shows a Moby Score of 6.3, a 62% critic average from 13 reviews, and 27 player ratings[^ref-30].
 
-Despite the harsh critical reception, the game shipped 20,000 units in its first month, indicating commercial viability even as critics panned it[^ref-1][^ref-14].
+Tsunami shipped 20,000 copies in the game's first month, according to *The Fresno Bee*[^ref-1][^ref-14].
 
 ## Development
 
 ### Origins
 
-Tsunami Media, Inc. (called Tsunami Games by Wikipedia and some reviews; the manual and Tsunami's own site print Tsunami Media, Inc.) was founded in 1991 by former Sierra On-Line CFO Edmond Heinbockel and was headquartered in Oakhurst, California—the same small mountain town that housed Sierra's headquarters[^ref-2][^ref-10][^ref-26][^ref-27]. The company attracted numerous former Sierra employees, making it something of a Sierra diaspora. As The Adventurers Guild noted, Heinbockel "got out of Sierra while the going was good"—before the financial troubles that would later plague the company in the late 1990s[^ref-10].
+Tsunami Media, Inc. (called Tsunami Games by Wikipedia and some reviews; the manual and Tsunami's own site print Tsunami Media, Inc.) was founded in 1991 by former Sierra On-Line CFO Edmond Heinbockel and was headquartered in Oakhurst, California—the same small mountain town that housed Sierra's headquarters[^ref-2][^ref-10][^ref-26][^ref-27]. *The Fresno Bee* reported in 1993 that Heinbockel "left in 1990 to start Tsunami with several other Sierra employees"[^ref-14]. The company attracted numerous former Sierra employees, making it something of a Sierra diaspora. As The Adventurers Guild noted, Heinbockel "got out of Sierra while the going was good"—before the financial troubles that would later plague the company in the late 1990s[^ref-10].
 
 Jim Walls joined Tsunami in 1992 after leaving Sierra around the end of Police Quest III: The Kindred (1991)[^ref-2][^ref-23]. Accounts of the timing differ: Wikipedia says he left before the game was completed, "for reasons that have still not been publicly explained," while Walls himself says only that "after PQ3, circumstances developed causing me to decide it was time that I leave"[^ref-5][^ref-23].
 
@@ -134,7 +134,7 @@ The development team included several notable Sierra alumni[^ref-6]:
 - MobyGames lists **Cheryl Loyd** as Art Director[^ref-6]; the manual prints **Cheryl Cornelius** for Art Direction and Background Layouts[^ref-26]
 - **Desie Hartman**, **Kim Walls**, and **Donald C. Soper** (printed "Don Soper" in the manual) handled video capture and clean-up[^ref-6][^ref-26]
 
-Released to the public in June 1993, the game took over a year to program and was designed with the assistance of veteran federal drug enforcement agent Michael Levine[^ref-14]. It was released on both floppy disk and CD-ROM[^ref-3]. Despite being a CD release, the CD version contains no voice acting—only an audio interview with Jim Walls as bonus content; Hardcore Gaming 101 describes it as "almost identical to the disk release, other than an audio interview with Walls"[^ref-3].
+Released to the public in June 1993 (Walls' own online biography says it "shipped in 1992"[^ref-23]), the game took over a year to program and was designed with the assistance of veteran federal drug enforcement agent Michael Levine[^ref-14]. It was released on both floppy disk and CD-ROM[^ref-3]. Despite being a CD release, the CD version contains no voice acting. It adds an audio interview with Jim Walls and the score as CD audio tracks[^ref-33]; Hardcore Gaming 101 describes it as "almost identical to the disk release, other than an audio interview with Walls"[^ref-3].
 
 ### Technical Achievements
 
@@ -239,3 +239,6 @@ Despite its troubled reception, Blue Force remains historically significant as a
 [^ref-28]: [Precinct project site (Wayback, 11 Oct 2013)](https://web.archive.org/web/20131011002353/http://fund.precinctgame.com/) — "Goal $400,000 3% $11,961 Raised 431 Supporters Project Closed"
 [^ref-29]: [Adventure Classic Gaming - Blue Force review](http://www.adventureclassicgaming.com/index.php/site/reviews/346/) — Davide Tomei, first posted 5 April 2009 (updated 17 July 2010); Overall 2 of 5 (Fair); CD stereo soundtrack; later floppy release with 2 patch disks
 [^ref-30]: [MobyGames - Blue Force](https://www.mobygames.com/game/1478/blue-force/) — Moby Score, critic and player counts
+[^ref-31]: [Electronic Games, September 1993 - Internet Archive](https://archive.org/details/Electronic-Games-1993-09) — Russ Ceccola's review, pp. 74-75: overall 85%
+[^ref-32]: [MobyGames - Blue Force Reviews](https://www.mobygames.com/game/1478/blue-force/reviews/) — critic scores by issue; PC Format (September 1993) 53, linked to a [scan of the review](https://i.imgur.com/tHTymTh.jpg)
+[^ref-33]: [MobyGames - Blue Force Trivia](https://www.mobygames.com/game/1478/blue-force/trivia/) — CD version: score as CD tracks and Jim Walls interview
