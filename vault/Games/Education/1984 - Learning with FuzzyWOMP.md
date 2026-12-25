@@ -53,7 +53,7 @@ The child steers Fuzzywomp with a joystick to pick one of the four games from th
 
 ### Structure and Progression
 
-The packaging names the four games Domino Match, Juggling Clown, Bubble Up and Make-A-Monster. It lists the skill focus as pattern matching, counting, number sequencing and eye-hand coordination.[^ref-19]
+The packaging names the four games Domino Match, Juggling Clown, Bubble Up and Make-A-Monster. It lists the skill focus as pattern matching, counting, number sequencing and eye-hand coordination, and says the games prepare children "for reading, writing, and math".[^ref-19]
 
 - **Domino Match:** A machine displays a domino, and the child must move Fuzzywomp to the identical one among eight shown on screen, according to *Softalk* and the Sierra Chest. MobyGames instead describes the domino as shown and then hidden, with the player choosing from "six possible variants". After a wrong choice, Fuzzywomp points out the correct domino.[^ref-18][^ref-26][^ref-2]
 
@@ -61,7 +61,7 @@ The packaging names the four games Domino Match, Juggling Clown, Bubble Up and M
 
 - **Bubble Up:** Numbered bubbles from one to ten float up, and Fuzzywomp, armed with a blow dryer, must shoot them in numerical order. The number needed next is shown at the side of the screen.[^ref-18] According to the Sierra Chest, a successful round repeats in reverse order, from 10 down to 1.[^ref-26] *Softalk* has the bubbles rising from a cauldron, while MobyGames and the Sierra Chest describe them coming out of a pipe.[^ref-18][^ref-2][^ref-26]
 
-- **Make-A-Monster:** The child builds a creature from a selection of heads, bodies and feet. The monster then comes to life and blasts Fuzzywomp four times with a blow dryer, and he turns into a different shape after each blast.[^ref-18] The Sierra Chest instead says the creature "will pull a gun".[^ref-26] In MobyGames' account it is the player who has to "shoot FuzzyWOMP".[^ref-2] This game returns to the menu automatically after one play.[^ref-18]
+- **Make-A-Monster:** The child builds a creature from a selection of heads, bodies and feet. According to *Softalk*, the monster then comes to life and turns a blow dryer on Fuzzywomp, who changes shape, "from fish to sun to ball to elongated worm", over four blasts.[^ref-18] The Sierra Chest says the creature "will pull a gun and a ball will start bouncing in the right panel", and tells the player to "shoot it four times to view various animations".[^ref-26] MobyGames says the player has to "shoot FuzzyWOMP".[^ref-2] This game returns to the menu automatically after one play.[^ref-18]
 
 ### Puzzles and Mechanics
 
@@ -73,7 +73,7 @@ The 1988 *Survey of Early Childhood Software* classed the program under counting
 
 *Creative Computing*'s April 1984 CES report described the game as "four games for pre-readers which teach such basic skills as pattern matching, counting, number sequencing, and creative play" and noted that "No adult supervision is required to play this game, which is available for the Apple and sells for $29.95."[^ref-16]
 
-*Family Computing* reviewed it in September 1984, saying that "play advances gradually as child's skill improves" and calling it "well-planned so preschoolers won't outgrow it quickly".[^ref-28] A year later the magazine put it on its "Best of the Best" list, chosen by its reviewing families with preschool-aged children.[^ref-29]
+*Family Computing* reviewed it in September 1984, saying that "play advances gradually as child's skill improves" and calling it "well-planned so preschoolers won't outgrow it quickly".[^ref-28] A year later the magazine's "Critics' Choices" feature put it on the "Best of the Best" list chosen by reviewing families with preschool-aged children.[^ref-29]
 
 *Softalk* (August 1984) reviewed it at length. The review called the game "reminiscent of and a follow-up to the company's successful Learning with Leeper." It liked the gentle tone, calling "the pacifist sentiment evident in the choice of a hair dryer rather than a piece of state-of-the-art weaponry" "admirable". Its verdict was lukewarm: "All in all, this is an enjoyable but unremarkable piece of software."[^ref-18]
 
@@ -94,7 +94,7 @@ Vintage Sierra wrote: "This collection of four animated learning games is tailor
 
 ### Origins
 
-Sierra's 1983 catalogue already listed "Learning with Fuzzywomp" among its coming new releases.[^ref-27] In January 1984 *Computer Entertainer* reported that Sierra was planning four new home education programs, including "FUZZYWOMP, four games in one for the Apple."[^ref-24] The game follows the format of Learning with Leeper (1983), which also offered four games chosen by steering a character around a menu screen. MobyGames calls Leeper "Similar to Learning with FuzzyWOMP", and Wikipedia calls the two similar.[^ref-12][^ref-23][^ref-1] *Softalk* called Fuzzywomp "a follow-up" to Leeper.[^ref-18]
+Sierra's 1983 catalogue already listed "Learning with Fuzzywomp" among its coming new releases.[^ref-27] In January 1984 *Computer Entertainer* reported that Sierra was planning four new home education programs, including "FUZZYWOMP, four games in one for the Apple."[^ref-24] The same month *Softalk* said it was "now being field-tested with preschoolers".[^ref-30] The game follows the format of Learning with Leeper (1983), which also offered four games chosen by steering a character around a menu screen. MobyGames calls Leeper "Similar to Learning with FuzzyWOMP", and Wikipedia calls the two similar.[^ref-12][^ref-23][^ref-1] *Softalk* called Fuzzywomp "a follow-up" to Leeper.[^ref-18]
 
 ### Production
 
@@ -187,7 +187,7 @@ No hint books or strategy guides are known.
 [^ref-14]: [RedKingsDream – Toddler Games: What we're playing (Evan Stubbs, Wayback 2013 copy)](http://web.archive.org/web/20130521133845/http://redkingsdream.com/2010/10/toddler-games-what-were-playing/) – family play-test, skills developed, quote (live domain now serves gambling spam; archived copy only)
 [^ref-15]: [Vintage Sierra – Learning with Fuzzy Womp](https://web.archive.org/web/20140915205524/http://www.vintage-sierra.net/childrens/fuzzywomp.php) – "no words are used", joystick and demonstration quote
 [^ref-16]: [Creative Computing Vol. 10 No. 4 (April 1984) – Getting educated at CES](https://www.atarimagazines.com/creative/v10n4/154_Getting_educated_at_CES_.php) – CES introduction with Touch Type and Story Maker, skills, no adult supervision, Apple, $29.95
-[^ref-17]: [Sierra On-Line product registration card (MOCAGH)](http://www.mocagh.org/sierra/sierra-regcard27.pdf) – Parent's Choice Award, premath skills (ages 3–6 per OCR of the scan), $29.95 in the Apple II column only
+[^ref-17]: [Sierra On-Line product registration card (MOCAGH)](http://www.mocagh.org/sierra/sierra-regcard27.pdf) – Parent's Choice Award, premath skills (the scan's text layer garbles the ages as "3-0"; Wikipedia gives 3–6 from this card), $29.95 in the Apple II column only
 [^ref-18]: [Softalk Vol. 4 No. 12 (August 1984) – Learning with Fuzzywomp review](https://archive.org/details/softalkv4n12aug1984) – full review: by Mike McKee and Martin Shen, follow-up to Leeper, four games described, "enjoyable but unremarkable", $29.95, requires joystick
 [^ref-19]: [Eli's Software Encyclopedia – Learning With Fuzzywomp (Apple II, 5 1/4" Disk)](https://elisoftware.org/wiki/Learning_With_Fuzzywomp_(Apple_II,_5_1/4%22_Disk)_Sierra_-_1984_USA,_Canada_Release) – packaging text: four named games, skill focus, ages 3–6, plastic clamshell, product ID, requires joystick
 [^ref-20]: [The Sierra News Magazine Vol. 3 No. 2 (Summer 1990)](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_2_Summer_1990_1990_Sierra_On-Line_US) – company timeline, 1985: "Sierra wins Family Computing Magazine's Critic's Choice Award for Fuzzywomp"
@@ -199,4 +199,5 @@ No hint books or strategy guides are known.
 [^ref-26]: [The Sierra Chest – Learning with Fuzzywomp](https://sierrachest.com/index.php?a=games&id=361&fld=general) ([archived copy](http://web.archive.org/web/20250505031021/https://www.sierrachest.com/index.php?a=games&id=361&title=learning-with-fuzzywomp&fld=general)) – engine "Machine Language", similar to Learning With Leeper, detailed descriptions of the four games
 [^ref-27]: [Sierra On-Line catalogue, 1983 (Internet Archive)](https://archive.org/details/sierra-online-catalog-1983) – "new releases": Gelfling Adventure, Learning with Fuzzywomp
 [^ref-28]: [Family Computing #13, September 1984 (Internet Archive)](https://archive.org/details/family-computing-13) – software guide review: Apple II, 48K, $29.95
-[^ref-29]: [Family Computing #25, September 1985, p. 38 (Internet Archive)](https://archive.org/details/family-computing-25) – "Best of the Best" preschool programs: Apple II, 48K, $29
+[^ref-29]: [Family Computing #25, September 1985, p. 38 (Internet Archive)](https://archive.org/details/family-computing-25) – "Critics' Choices" feature, "Best of the Best" preschool programs: Apple II, 48K, $29
+[^ref-30]: [Softalk Vol. 4 No. 5 (January 1984)](https://archive.org/details/softalkv4n05jan1984) – "now being field-tested with preschoolers"
