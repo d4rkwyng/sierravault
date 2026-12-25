@@ -7,12 +7,12 @@ first_release: 1987
 last_release: 2020
 total_games: 14
 genre: "Adventure, Comedy"
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 ---
 
 # Leisure Suit Larry Series
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -92,7 +92,7 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 | LSL3 | First Larry game in which the player also controls Patti[^ref-17] |
 | LSL7 | Lowe's own favourite: asked which game he is proudest of, he answered "Easy: Leisure Suit Larry 7: Love For Sail!"[^ref-5] |
 | Magna Cum Laude | Mixed reviews[^ref-23]; Lowe: "Those who fondly remember my games will be severely disappointed."[^ref-22] |
-| Box Office Bust | GameRankings placed it "next to last place among all games" at 16%; Lowe thanked "VU Games, for keeping me completely away from this latest disaster!"[^ref-21] |
+| Box Office Bust | GameRankings placed it in "next to last place among all games" at 16%, the PlayStation 3 version's score;[^ref-49] Lowe thanked "VU Games, for keeping me completely away from this latest disaster!"[^ref-21] |
 | Reloaded | Funded on Kickstarter[^ref-24]; "mixed to average reviews"[^ref-23] |
 
 ## Legacy
@@ -210,3 +210,4 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 [^ref-46]: [Chad Mirshak – Leisure Suit Larry: Island Tale (portfolio, Wayback, October 26, 2020)](https://web.archive.org/web/20201026060544/https://superpixelsprite.com/islandtale) – cancelled at about 70% complete
 [^ref-47]: [Chad Mirshak – Leisure Suit Larry 2: Island Tale (portfolio, Wayback, November 6, 2016)](https://web.archive.org/web/20161106091440/http://superpixelsprite.com/leisure-suit-larry-2-island-tale) – earlier version of the portfolio page: "Cancelled at about 90% complete"
 [^ref-48]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"
+[^ref-49]: [GameRankings – Leisure Suit Larry: Box Office Bust, PlayStation 3 (Wayback, May 1, 2013)](https://web.archive.org/web/20130501082351/http://www.gamerankings.com/ps3/944567-leisure-suit-larry-box-office-bust/index.html) – 16.00%
