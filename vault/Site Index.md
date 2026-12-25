@@ -597,7 +597,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1996** — [[1996 - MissionForce - Cyberstorm|MissionForce: CyberStorm]] — Last Updated: 2026-12-03
 - **1998** — [[1998 - Cyberstorm 2 - Corporate Wars|Cyberstorm 2: Corporate Wars]] — Last Updated: 2026-12-07
 - **1998** — [[1998 - Starsiege - Tribes|Starsiege: Tribes]] — Last Updated: 2026-12-08
-- **1999** — [[1999 - Starsiege|Starsiege]] — Last Updated: 2026-12-22
+- **1999** — [[1999 - Starsiege|Starsiege]] — Last Updated: 2026-12-25
 - **2001** — [[2001 - Tribes 2|Tribes 2]] — Last Updated: 2026-12-07
 - **2002** — [[2002 - Tribes - Aerial Assault|Tribes: Aerial Assault]] — Last Updated: 2026-12-11
 - **2004** — [[2004 - Tribes - Vengeance|Tribes: Vengeance]] — Last Updated: 2026-12-21

@@ -10,7 +10,7 @@ series: Earthsiege / Metaltech
 engine: Darkstar
 protagonist: Harabec Weathers (Human Campaign) / Prometheus (Cybrid Campaign)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-25'
 composer: [Timothy Steven Clarke (Loudmouth Studios)]
 description: Starsiege is a mecha-style vehicle simulation game developed by Dynamix
   and published by Sierra On-Line, released in March 1999 for Microsoft Windows.
@@ -18,7 +18,7 @@ tags: [1990s, earthsiege-metaltech, sierra, simulation]
 ---
 # Starsiege
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -47,7 +47,7 @@ The human campaign follows the rebellion brewing on Mars and Venus, where coloni
 
 The Cybrid campaign offers a radically different perspective, allowing players to experience the conflict through the mechanical intelligence of Prometheus and his forces. One player wrote that "The Cybrid campaign was sooo different from the human campaign. The latter tugged at your heartstrings, the former demanded you disregard your heart and think like a machine."[^ref-14]
 
-The game's lore was set out in the included Compendium, and Dynamix writer Blake Hutchins contributed a detailed history of the Starsiege universe to Prima's official strategy guide.[^ref-15] The fan-preserved backstory traces a future history beginning with the Devastation of 1996–2015.[^ref-16] Key figure Jake Hunter became a mythical character in this timeline, and the world experiences multiple eras including the Devastation, Age of Decay, and Age of Hope as humanity gradually rebuilds after catastrophic events.[^ref-16] The narrative explores philosophical themes through moments like Prometheus asking his creator Petresun, "What is 'freedom', Father?"—a question that haunts the entire conflict.[^ref-12]
+The game's lore was set out in the included Compendium, and Dynamix writer Blake Hutchins contributed a detailed history of the Starsiege universe to Prima's official strategy guide.[^ref-15] The fan-preserved backstory traces a future history beginning with the Devastation of 1996–2015.[^ref-16] Key figure Jake Hunter became a mythical character in this timeline, and the world experiences multiple eras including the Devastation, Age of Decay, and Age of Hope as humanity gradually rebuilds after catastrophic events.[^ref-16] The narrative explores philosophical themes through moments like Prometheus asking his creator Petresun, "What is 'freedom', Father?"[^ref-12]
 
 ## Gameplay
 
@@ -83,7 +83,7 @@ CNET Gamecenter's Paul Schuytema offered the most enthusiastic assessment at 9/1
 
 PC Gamer US awarded 80% in their June 1999 issue, advising readers to "Learn the controls, and you'll get your money's worth out of this one."[^ref-28] PC Zone UK was more generous with 88/100, in a review GameRankings dates to August 2001.[^ref-29] GameRevolution gave a B+ (approximately 8/10), calling it "a commendable effort rife with addictive action, stellar graphics, and unforgettable atmosphere."[^ref-20] GameOver provided 82%, though their reviewer was highly critical of the OpenGL performance issues.[^ref-19]
 
-Next Generation praised the game as "a worthy successor to the Earthsiege series [that] should be just as attractive to fans of Heavy Gear or Mechwarrior II."[^ref-1] However, Tom Chick at Strategy Plus offered a more negative assessment, writing that "Starsiege may have beat Mechwarrior 3, Heavy Gear II, and Slave Zero to the shelves, but otherwise it doesn't contribute much to the genre."[^ref-4]
+Computer Gaming World's Greg Fortune gave it 4.5/5,[^ref-1] writing that it "has wrested the crown from the MechWarrior 2 series, the long-time king of the giant robot hill."[^ref-57] Next Generation praised the game as "a worthy successor to the Earthsiege series [that] should be just as attractive to fans of Heavy Gear or Mechwarrior II."[^ref-1] However, Tom Chick at Strategy Plus offered a more negative assessment, writing that "Starsiege may have beat Mechwarrior 3, Heavy Gear II, and Slave Zero to the shelves, but otherwise it doesn't contribute much to the genre."[^ref-4]
 
 ### Modern Assessment
 
@@ -160,7 +160,7 @@ The Direct3D driver was put on indefinite hold after Dynamix could not work arou
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0.0.0 | March 1999 | Windows | Initial release[^ref-38] |
+| 1.0.0.0 | March 1999 | Windows | Initial release[^ref-38][^ref-56] |
 | 1.0.0.2 | Undated | Windows | First patch[^ref-38] |
 | 1.0.0.3 | Undated | Windows | Additional fixes[^ref-38] |
 | 1.004 | Undated | Windows | Final official patch, adds Mission Editor[^ref-30] |
@@ -194,7 +194,7 @@ Starsiege's commercial performance was disappointing despite Sierra's significan
 
 The underperformance had significant consequences for Dynamix. Calling the sales figures "pitiful", Mark Asher of CNET Gamecenter wrote: "Sierra gave this game a big push and it just didn't sell, and now most of Dynamix is gone."[^ref-55] When Sierra announced 105 layoffs in a 1999 reorganization, Dynamix in Eugene, Oregon, was the hardest-hit group: 60 of the 105 laid-off employees worked there on the Pro Pilot flight simulation series.[^ref-43] Dynamix eventually closed entirely in August 2001.[^ref-44]
 
-The game's copy protection was notably robust for its era. Unlike its companion title Tribes, which intentionally shipped without copy protection, "StarSiege is not capable of being copied in this manner and as such was limited to a customer base that actually was required to buy the game to enjoy it to its fullest extent."[^ref-42]
+A fan petition for a sequel argued that Tribes was easy to copy, while "StarSiege is not capable of being copied in this manner and as such was limited to a customer base that actually was required to buy the game".[^ref-42]
 
 ### Collections
 
@@ -231,16 +231,15 @@ Prophecy Games announced Starsiege: Deadzone in September 2022;[^ref-1] released
 
 Starsiege was the last of the Earthsiege games. Reviewers praised its visuals, extensive lore and dual human/Cybrid campaigns, and CNET Gamecenter called it "easily the best of the lot",[^ref-8] but it struggled to stand out against the MechWarrior series.[^ref-14]
 
-The game's legacy is complicated by its commercial failure, which CNET Gamecenter's Mark Asher linked to the loss of most of Dynamix.[^ref-55] Yet for those who experienced Starsiege, it left a lasting impression. As one fan eloquently stated: "I feel like Starsiege was the best mecha game ever made, yet very little attention was paid to it because of the Mechwarrior series."[^ref-14] Hi-Rez Studios' 2015 decision to offer the game as a free download has kept it available to players.[^ref-50]
+The game's legacy is complicated by its commercial failure, which CNET Gamecenter's Mark Asher linked to the loss of most of Dynamix.[^ref-55] Yet for those who experienced Starsiege, it left a lasting impression. As one fan eloquently stated: "I feel like Starsiege was the best mecha game ever made, yet very little attention was paid to it because of the Mechwarrior series."[^ref-14] In 2015 Hi-Rez Studios offered the game as a free download on its Tribes Universe website,[^ref-50] which was no longer online as of December 2026.
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on GOG or Steam (as of November 2026)
-- Currently unavailable on major digital storefronts (as of November 2026)
+- Not available on GOG or Steam (as of December 2026)
 
 **Download / Preservation**
-- Hi-Rez Studios' official 2015 freeware release was hosted on its Tribes Universe website[^ref-50]
+- Hi-Rez Studios' official 2015 freeware release was hosted on its Tribes Universe website[^ref-50] (offline as of December 2026)
 - [Internet Archive – Starsiege Patches](https://archive.org/details/StarsiegePatches) - Compatibility patches[^ref-49]
 - [MyAbandonware](https://www.myabandonware.com/game/starsiege-a7c) - Full game download[^ref-32]
 
@@ -278,7 +277,7 @@ The game's legacy is complicated by its commercial failure, which CNET Gamecente
 [^ref-11]: [Internet Archive – Starsiege Pilot Guide](https://archive.org/stream/Starsiege_Pilot_Guide/Starsiege_Pilot_Guide_djvu.txt) – system requirements, manual details, platform support
 [^ref-12]: [TV Tropes – Starsiege](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/Starsiege) – opening narration quotes, Prometheus dialogue
 [^ref-13]: [Tropedia – Starsiege](https://tropedia.fandom.com/wiki/Starsiege) – narrative summary, opening monologue
-[^ref-14]: [GOG.com Dreamlist – Starsiege](https://www.gog.com/dreamlist/game/starsiege) – community quotes, campaign comparisons, fan perspectives
+[^ref-14]: [GOG.com Community Wishlist – Starsiege](https://www.gog.com/wishlist/games/starsiege) – community quotes, campaign comparisons, fan perspectives
 [^ref-15]: [Internet Archive – Prima's Official Strategy Guide](https://archive.org/details/starsiege-primas-official-strategy-guide) – Blake Hutchins contribution, strategy guide details
 [^ref-16]: [Starsiege Compendium – Backstory](https://starsiegecompendium.com/writersguide/wg-backstory.html) – Chris Cole backstory, timeline details
 [^ref-18]: [IGN – Starsiege (Archive)](https://web.archive.org/web/20210501234053/https://www.ign.com/articles/1999/04/07/starsiege) – Tal Blevins review, control praise, vehicle/weapon counts
@@ -300,7 +299,7 @@ The game's legacy is complicated by its commercial failure, which CNET Gamecente
 [^ref-35]: [GameSpot – Playing Starsiege](https://www.gamespot.com/articles/playing-starsiege/1100-2451871/) – demo releases, Tribes connection
 [^ref-37]: [The Junkyard Forums – SS Soundtrack](https://forums.the-junkyard.net/forum/general/general-discussion/9701-ss-soundtrack#post144548) – composer details, voice cast
 [^ref-38]: [Sierra Help – Metaltech Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetaltechUpdates.html) – patch history, Windows 2000 issues
-[^ref-39]: [Reddit r/starsiege – Windows 10 Compatibility](https://www.reddit.com/r/starsiege/comments/hfg1hx/music_in_starsiege_complete_on_windows_10/) – modern compatibility issues
+[^ref-39]: [Reddit r/starsiege – Windows 10 Compatibility](https://web.archive.org/web/20230615223247/https://old.reddit.com/r/starsiege/comments/hfg1hx/music_in_starsiege_complete_on_windows_10/) – modern compatibility issues
 [^ref-40]: [PCGamingWiki – Starsiege](https://www.pcgamingwiki.com/wiki/Starsiege) – technical issues, freeware details, engine ("Engines Darkstar")
 [^ref-41]: [Reddit r/starsiege – Starsiege on Windows 10](https://www.reddit.com/r/starsiege/comments/eus9xf/starsiege_on_windows_10/) – Windows 10 help request; poster mentions the nursery rhyme
 [^ref-42]: [GoPetition – A Call for Starsiege 2](https://www.gopetition.com/petitions/a-call-for-the-development-of-starsiege-2.html) – fan petition, community perspective
@@ -317,3 +316,4 @@ The game's legacy is complicated by its commercial failure, which CNET Gamecente
 [^ref-54]: [GameDaily – Dynamix Finishes Starsiege (Archived May 2001)](https://web.archive.org/web/20010520134922/http://www.gamedaily.com/news/february_99/2_24/index.shtml) – February 24, 1999: "The company initially plans to ship 250,000 units of the sci-fi game"
 [^ref-55]: [CNET Gamecenter – Game Spin by Mark Asher (Archived June 2000)](https://web.archive.org/web/20000614023813/http://gamecenter.com/News/Item/Textonly/0,78,0-3226,00.html) – PC Data sales through end of July 1999: Starsiege "sold a pitiful 36,000 copies"
 [^ref-56]: [MobyGames – Starsiege releases](https://www.mobygames.com/game/364/starsiege/releases/) – "Mar 24, 1999 Release" (US, Sierra On-Line); June 1999 release; Aug 2015 freeware release
+[^ref-57]: [Computer Gaming World #179, June 1999 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_179) – Greg Fortune, "Robots Rising", Starsiege review
