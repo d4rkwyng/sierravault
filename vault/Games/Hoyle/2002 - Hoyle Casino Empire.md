@@ -10,7 +10,7 @@ series: Hoyle Casino
 engine: null
 protagonist: Player (casino manager)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-02'
+last_updated: '2026-12-25'
 description: Hoyle Casino Empire (Casino Empire in Europe) is a 2002 Windows casino-management
   simulation developed in-house and published by Sierra Entertainment, in which the
   player builds and runs a series of Las Vegas casinos.
@@ -18,7 +18,7 @@ tags: [2000s, simulation, hoyle-casino, sierra]
 ---
 # Hoyle Casino Empire
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -29,7 +29,7 @@ Unlike the card-and-table Hoyle Casino editions, Casino Empire is a building and
 Critics were divided. Wikipedia sums up the reception as "a number of mixed reviews"[^ref-17]; MobyGames averages 14 critic scores at 65%, ranging from GameZone's 84% down to 40%[^ref-21].
 
 > [!info]- Game Info
-> **Developer:** [[Sierra On-Line|Sierra Entertainment]][^ref-17]
+> **Developer:** [[Sierra On-Line|Sierra Entertainment]][^ref-17] (GameSpy lists Sierra Attractions[^ref-37])
 > **Designer:** Jason Piel, Scott Bodenbender[^ref-19]
 > **Publisher:** Sierra Entertainment[^ref-17]
 > **Engine:** Unnamed (an "entirely new engine" per IGN's preview; uses Bink Video and the Miles Sound System middleware)[^ref-29][^ref-18]
@@ -87,9 +87,9 @@ GameSpot's Andrew Park gave it 5.9, writing that it "lacks a lot of features tha
 
 GameSpy's Kevin Rice listed "nice graphics, easy learning curve, sandbox mode, decent music and voice work" as pros and "perhaps too easy" among the cons, reporting that he finished all the scenarios "in a weekend of relatively casual play"[^ref-22].
 
-Computer Gaming World's John Fletcher gave it three stars out of five, finding it "entertaining and technologically impressive, but also shallow and vaguely unsatisfying"[^ref-31]. He judged that it "obviously aims to emulate the classic RollerCoaster Tycoon" but lacks that game's hook, since the player can only place objects rather than build or customise the casino; his verdict was "Holds two pair when it really needs a full house"[^ref-31]. CGW listed the price as $39.99[^ref-31].
+Computer Gaming World's John Fletcher gave it three stars out of five, finding it "entertaining and technologically impressive, but also shallow and vaguely unsatisfying"[^ref-31]. Fletcher judged that it "obviously aims to emulate the classic RollerCoaster Tycoon" but lacks that game's hook, since the player can only place objects rather than build or customise the casino; his verdict was "Holds two pair when it really needs a full house"[^ref-31]. CGW listed the price as $39.99[^ref-31].
 
-IGN's Ivan Sulic was the harshest of the major sites, calling it "a tycoon game with zero lasting appeal and even less challenge" and reporting that he left the game running unattended for twenty minutes on several casinos and still completed the missions[^ref-25]. Gaming Nexus's John Yan called it "a valiant attempt at developing a fun and addicting tycoon type game" that "ultimately fails in keeping you interested after a few scenarios"[^ref-27].
+IGN's Ivan Sulic was the harshest of the major sites, calling it "a tycoon game with zero lasting appeal and even less challenge" and reporting that the game, left running for twenty minutes "on a couple of different casinos", still completed the missions[^ref-25]. Gaming Nexus's John Yan called it "a valiant attempt at developing a fun and addicting tycoon type game" that "ultimately fails in keeping you interested after a few scenarios"[^ref-27].
 
 ### Modern Assessment
 
@@ -161,7 +161,7 @@ Computer Gaming World's review box lists the following requirements[^ref-31]:
 |---|---------|-------------|
 | CPU | Pentium II 300 | Pentium II 450 |
 | RAM | 64 MB | 128 MB |
-| Hard drive | 665 MB | Not listed |
+| Hard drive | 665 MB (565 MB per the game's readme[^ref-36]) | Not listed (565 MB per the readme[^ref-36]) |
 | Multiplayer | None | |
 
 MobyGames' record for the Windows release adds Windows 98 as the minimum operating system, DirectX 7.0, a 4x CD-ROM drive, full-screen display at 800x600, keyboard and mouse input, and one offline player[^ref-20]. The game shipped on CD-ROM, and the 2008 iWin release was a download[^ref-20]. Computer Gaming World gave the game's website as casinoempire.sierra.com[^ref-31].
@@ -241,3 +241,5 @@ Reviewers at the time treated Casino Empire as Sierra's first try at taking the 
 [^ref-33]: [ESRB – Casino Empire (Sierra Entertainment)](https://www.esrb.org/ratings/7855/casino-empire/) – Teen rating, Gambling, Mild Language, Suggestive Themes
 [^ref-34]: [ESRB – Casino Empire (Encore Software)](https://www.esrb.org/ratings/11005/casino-empire/) – Teen rating for the Encore Software release, Mild Language, Simulated Gambling, Suggestive Themes
 [^ref-35]: [Internet Archive – Hoyle Casino Empire Demo](https://archive.org/details/si_casinoempire_demo) – 2002 demo item, Sierra Entertainment, single installer file
+[^ref-36]: Hoyle Casino Empire retail CD-ROM, Readme.txt – "565MB Hard Disk Space" under both required and recommended systems
+[^ref-37]: [GameSpy – Casino Empire (Wayback)](https://web.archive.org/web/20120101191715/http://pc.gamespy.com/pc/casino-empire/582653p1.html) – "Developer: Sierra Attractions"

@@ -451,7 +451,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2002** — [[2003 - Hoyle Board Games|Hoyle Board Games 2003]] — Last Updated: 2026-12-10
 - **2002** — [[2003 - Hoyle Card Games|Hoyle Card Games 2003]] — Last Updated: 2026-12-10
 - **2002** — [[2003 - Hoyle Casino|Hoyle Casino 2003]] — Last Updated: 2026-12-10
-- **2002** — [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] — Last Updated: 2026-12-02
+- **2002** — [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] — Last Updated: 2026-12-25
 - **2002** — [[2002 - Hoyle Puzzle Games|Hoyle Puzzle Games 2002]] — Last Updated: 2026-12-10
 - **2003** — [[2004 - Hoyle Casino|Hoyle Casino 2004]] — Last Updated: 2026-12-23
 - **2003** — [[2003 - Hoyle Majestic Chess|Hoyle Majestic Chess]] — Last Updated: 2026-12-23
