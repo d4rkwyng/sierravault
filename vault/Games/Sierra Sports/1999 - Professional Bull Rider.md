@@ -10,7 +10,7 @@ series: Professional Bull Rider
 engine: Proprietary (Windows)
 protagonist: Player-created bull rider
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 composer: [Craig Utterback]
 description: Professional Bull Rider is a 1999 bull-riding sports simulation for Windows
   published by Sierra On-Line under its Sierra Sports label, letting players ride as
@@ -19,11 +19,11 @@ tags: [1990s, professional-bull-rider, sierra]
 ---
 # Professional Bull Rider
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
-Professional Bull Rider is a sports simulation video game developed and published by [[Sierra On-Line|Sierra On-Line, Inc.]] under its Sierra Sports label, released for Windows in 1999[^ref-1][^ref-2]. Built in partnership with Professional Bull Riders, Inc. (PBR), it features over 40 of the top bull riders on the PBR circuit[^ref-3]; GameSpot's review of the sequel, Professional Bull Rider 2, says that "As with the previous game, Professional Bull Rider 2 is an officially sanctioned computer-game re-creation of the sport of bull riding"[^ref-11]. Marketed with the tagline "Play as the bull or pray as the cowboy," the game offered a unique twist on the sports genre by allowing players to control either the cowboy attempting to stay mounted for eight seconds or the bull trying to dislodge its rider[^ref-5].
+Professional Bull Rider is a sports simulation video game developed and published by [[Sierra On-Line|Sierra On-Line, Inc.]] under its Sierra Sports label, released for Windows in 1999[^ref-1][^ref-2]. Built in partnership with Professional Bull Riders, Inc. (PBR), it features over 40 of the top bull riders on the PBR circuit[^ref-3]; GameSpot's review of the sequel, Professional Bull Rider 2, says that "As with the previous game, Professional Bull Rider 2 is an officially sanctioned computer-game re-creation of the sport of bull riding"[^ref-11]. Marketed with the tagline "Play as the bull or pray as the cowboy," the game let players control either the cowboy attempting to stay mounted for eight seconds or the bull trying to dislodge its rider[^ref-5].
 
 The game distinguished itself through its use of motion-captured riding sequences to create lifelike arcade play, combined with authentic running color commentary[^ref-7]. GameSpot framed it as an offbeat sports game that treads the line between simulation and arcade action, a line Metacritic reuses as its game summary[^ref-4][^ref-8]. Sierra's own press release billed Sierra Sports as "the first software company to sponsor cowboys in the Professional Bull Riders, Inc. 1999 Bud Light Cup Tour season"[^ref-3].
 
@@ -69,11 +69,11 @@ The bull gameplay was particularly noted for its visceral appeal, with IGN's Tal
 
 ### Contemporary Reviews
 
-Professional Bull Rider drew mixed reviews. Web reviewers were warm: GameSpot's Andrew Park, in a review dated May 2, 2000, awarded the game 8 out of 10, declaring it "an offbeat but nonetheless great sports game that successfully treads the line between orthodox simulation and arcade action."[^ref-4][^ref-5] Park further noted that "Simply put, Professional Bull Rider looks great, sounds great, and plays pretty durn well too."[^ref-4]
+Professional Bull Rider drew mixed reviews. GameSpot and IGN were warm. GameSpot's Andrew Park, in a review posted November 2, 1999, awarded the game 8 out of 10, declaring it "an offbeat but nonetheless great sports game that successfully treads the line between orthodox simulation and arcade action."[^ref-4][^ref-5][^ref-21] Park further noted that "Simply put, Professional Bull Rider looks great, sounds great, and plays pretty durn well too."[^ref-4]
 
 IGN gave the game 7 out of 10, with reviewer Tal Blevins stating that "PBR is one of those games that turned out to be a lot more fun than we first expected" and calling it "a great bull riding simulation and well worth the money if you're looking for something a bit different."[^ref-6] The IGN staff summary noted that "We grabbed the bull by the horns and were happily surprised in return."[^ref-6]
 
-The print magazines were far harsher. Computer Gaming World's Tom Price gave the game one star out of five in its January 2000 issue, writing that "the miserable gameplay consists only of leaning from side to side via your keyboard" and ending, "The goal of bull riding is to stay on for eight seconds. That's eight seconds longer than you'll play this game."[^ref-18] Game Informer's December 1999 "PC Quickies" column gave it a "Bottom Line" of 0.9, with its reviewer writing of the two-sided premise, "I find the concept absurd."[^ref-19]
+Two print magazines were far harsher, although MobyGames records an 88% score from a third, FamilyPC.[^ref-22] Computer Gaming World's Tom Price gave the game one star out of five in its January 2000 issue, writing that "the miserable gameplay consists only of leaning from side to side via your keyboard" and ending, "The goal of bull riding is to stay on for eight seconds. That's eight seconds longer than you'll play this game."[^ref-18] Game Informer's December 1999 "PC Quickies" column gave it a "Bottom Line" of 0.9, with its reviewer writing of the two-sided premise, "I find the concept absurd."[^ref-19]
 
 PCMag UK, in a review dated August 2001, was more reserved, awarding an average score of 3.0 and commenting that "Graphically PBR isn't spectacular, and game play is pretty straightforward."[^ref-9] However, the publication praised the two-player feature as a standout element.
 
@@ -104,7 +104,7 @@ The game was built on Sierra Sports' relationship with Professional Bull Riders,
 
 The development utilized motion capture technology to create realistic bull and rider animations, which reviewers noted contributed significantly to the game's visual appeal[^ref-4][^ref-7]. The game includes FMV sequences, and GameSpot judged that it treads the line between simulation and arcade action[^ref-4].
 
-Sierra Sports set up interactive booths at PBR events featuring virtual bull riding experiences, allowing fans to take a spin on a 2,000-pound virtual bull to see if they could make the eight seconds[^ref-3].
+For the PBR Finals in Las Vegas, Sierra Sports announced interactive booths where fans could try the game and "take a spin on a 2,000 pound virtual bull to see if they can make the 8 seconds"[^ref-3].
 
 **Development Credits:**[^ref-1]
 - **Executive Producer:** Dan Rogers
@@ -119,6 +119,8 @@ Sierra Sports set up interactive booths at PBR events featuring virtual bull rid
 - **3D Engine Programming:** Simon Boily, Steve Messick
 - **Sound and Music Designer/Producer/Composer:** Craig Utterback
 - **Music Instrumentals:** Craig Utterback (guitars and basses), Kevin Blackwood (drums and percussion)
+- **Consultants:** Cody Lambert, Tuff Hedeman, Ty Murray, Tandy Freeman, Randy Bernard and others
+- **Creative Director:** Jeremy Jones
 - **Digital Video:** James Carey (director), Sage Freeman (editor), Tom Myrdahl (camera)
 - **Play-by-Play Announcer:** Justin McKee
 - **Director of Marketing:** Sean Gleason
@@ -158,11 +160,11 @@ GameSpot singled out the bull's animation, describing "astonishing realism" in i
 
 GameSpot noted that "the polygonal bulltenders and the bitmapped crowds are completely static and look quite bad," and that there are no rodeo clowns in the gameplay arena[^ref-4]. The fixed camera angle, while providing consistency, could make spatial orientation challenging during intense riding sequences[^ref-4].
 
-Modern compatibility issues have been reported, with some users noting the game "doesn't work on Windows 10," although other users have successfully run the game on modern systems[^ref-10].
+Reports on modern systems conflict: a My Abandonware commenter wrote in November 2024 that the game "doesn't work on windows 10", and another replied in January 2026 that it ran fine there[^ref-10].
 
 ### Easter Eggs and Trivia
 
-- The game featured real PBR riders and bulls from the 1999 circuit, providing authentic roster representation[^ref-4][^ref-7]
+- The game featured real PBR riders and bulls[^ref-4][^ref-7]
 - Players could control either the cowboy or the bull, as the company tagline put it: "Play as the bull or pray as the cowboy"[^ref-5]
 - Sierra's press release claimed Sierra Sports was the first software company to sponsor cowboys in the PBR's 1999 Bud Light Cup Tour[^ref-3]
 - The entire riding event lasts only eight seconds, faithfully recreating the real sport's timeframe[^ref-6]
@@ -197,7 +199,7 @@ The Professional Bull Riders license continued in gaming beyond Sierra's involve
 Developed by RED Games Co., LLC for iOS devices, this mobile game featured legendary bull Bushwacker and 13 PBR and fantasy bulls[^ref-14]. The app received a 4.0/5 rating from a single review on the App Store but has since become incompatible with current iOS versions[^ref-14].
 
 **8 To Glory (2018)**
-Published by Jumpgate AB (copyright Three Gates AB), this title was released for PlayStation 4 on July 31, 2018[^ref-15][^ref-16]. Marketed as "The only officially licensed video game of the PBR," it featured the 2018 PBR circuit and received a 4.02/5 rating from 97 ratings on the US PlayStation Store[^ref-15][^ref-16]. The game was also available on console and mobile platforms[^ref-17].
+Published by Jumpgate AB (copyright Three Gates AB), this title was released for PlayStation 4 on July 31, 2018[^ref-15][^ref-16]. Marketed as "The only officially licensed video game of the PBR," it featured the 2018 PBR circuit and is rated about 4 out of 5 on the US PlayStation Store[^ref-15][^ref-16]. The game was also available on console and mobile platforms[^ref-17].
 
 ### Critical Perspective
 
@@ -241,3 +243,5 @@ Professional Bull Rider was not the first bull-riding game: IGN's review noted t
 [^ref-18]: [Computer Gaming World, issue 186 (January 2000), p. 135](https://archive.org/details/Computer_Gaming_World_Issue_186) – Tom Price's one-star review, ESRB Everyone, $20, publisher
 [^ref-19]: [Game Informer, issue 80 (December 1999), p. 76](https://archive.org/details/game-informer-issue-80-december-1999) – "PC Quickies" review, 0.9 score
 [^ref-20]: [PC Player (Germany), February 2000](https://archive.org/details/PC-Player-German-Magazine-2000-02) – cover-disc demo listing, requirements, Havas Interactive
+[^ref-21]: [GameSpot – Professional Bull Rider Review (Wayback, September 2004)](https://web.archive.org/web/20040920203822/http://www.gamespot.com/pc/sports/professionalbullrider/review.html) – by Andrew Seyoon Park, "POSTED: 11/02/99"
+[^ref-22]: [MobyGames – Professional Bull Rider reviews](https://www.mobygames.com/game/58224/professional-bull-rider/reviews/) – FamilyPC 88%, All Game Guide 70%, PCMag.com 60%, Computer Gaming World 20%
