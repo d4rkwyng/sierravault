@@ -10,7 +10,7 @@ series: Standalone
 engine: null
 protagonist: Leader of one of six ancient cultures
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 composer: [Keith Zizza]
 description: The Rise & Rule of Ancient Empires is a 1996 turn-based empire-building
   strategy game developed by Impressions Games and published by Sierra On-Line, in
@@ -19,13 +19,13 @@ tags: [1990s, sierra, standalone, strategy]
 ---
 # The Rise & Rule of Ancient Empires
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
 The Rise & Rule of Ancient Empires is a 1996 empire-building strategy game developed by [[Impressions Games]] and published by [[Sierra On-Line]].[^ref-1] Computer Gaming World's preview said the game was "expected to challenge Sid Meier's Civilization II".[^ref-23] Players guide one of six ancient cultures, starting in 5000 BC, and try to overtake their neighbors by military or diplomatic means by 500 AD.[^ref-8] The box copy carried the line "EMPEROR WANTED: Must be ruthless, cunning, motivated. Experience pillaging, plundering and ransacking essential."[^ref-3] The Internet Archive's description calls it "a chance to check out mankind's favorite pastime: world conquest!"[^ref-2]
 
-GameSpot's review set Rise & Rule apart from Civilization II by its limited time span, its smaller number of unit types (around 12) and its simpler research, in which a slider divides effort among five areas of study.[^ref-14] According to the game manual, players begin as the leader of a small band of settlers on an insignificant patch of land, surrounded by unexplored darkness, with the goal of extending that land into an empire and eventually conquering the entire world.[^ref-30] An Impressions employee posting as "Ironrod" later wrote that the game "was Impressions' answer to Civilization. It was meant to be a beer-and-pretzels version."[^ref-6]
+GameSpot's review found Rise & Rule "sadly lacking in just about every area that Civ 2 succeeds in," citing its limited time span, its smaller number of unit types (around 12) and its limited research, in which a slider divides effort among five areas of study.[^ref-14] According to the game manual, players begin as the leader of a small band of settlers on an insignificant patch of land, surrounded by unexplored darkness, with the goal of extending that land into an empire and eventually conquering the entire world.[^ref-30] An Impressions employee posting as "Ironrod" later wrote that the game "was Impressions' answer to Civilization. It was meant to be a beer-and-pretzels version."[^ref-6]
 
 The box copy names the six cultures as Egypt, Greece, Mesopotamia-Persia, Northern Europe, China, and India, "each with a unique legacy of cultural, scientific and military achievement."[^ref-19][^ref-3] Reviewers listed the Celts among the six.[^ref-11][^ref-24] Reviews were mixed. GameSpot praised the cultural detail but found the game short on strategy,[^ref-14] while Computer Gaming World said it "fails to immerse you in the flavor of the historical period— or the fun."[^ref-24]
 
@@ -59,7 +59,7 @@ The Rise & Rule of Ancient Empires is a turn-based strategy game that requires a
 The game follows the "4X" (explore, expand, exploit, exterminate) structure that Computer Gaming World described in its 1996 preview of upcoming strategy games.[^ref-23] PCGamingWiki compares it to the Civilization series, but notes that it covers a more narrowly focused historical period.[^ref-7] Players begin with a small band of settlers and must gradually expand their territory, build cities, and develop their civilization.[^ref-30]
 
 - **Exploration Phase:** Players start with the map obscured and must explore it with armies built in their first city.[^ref-30]
-- **City Building:** The city is "the very heart and soul of any good empire," and the interface lets players micro-manage every aspect of a city's development.[^ref-12]
+- **City Building:** Computer Game Review called the city "the very heart and soul of any good empire" and said the interface lets players micro-manage every aspect of its development.[^ref-12] Computer Gaming World described city management as "very simple," with sliders conveying the information.[^ref-25]
 - **Technology Research:** Players cannot research specific advances.[^ref-12] Instead, sliders split effort among five disciplines: Sage, Engineering, Medical, Martial, and General Knowledge.[^ref-25][^ref-14]
 - **Military Expansion:** GameSpot counted around 12 unit types, compared with more than 50 in Civilization II.[^ref-14] Computer Gaming World listed three weights of infantry, archers, light and heavy cavalry, and catapults. Units can be stacked into armies.[^ref-25]
 - **Diplomatic Relations:** Players can overtake rivals through diplomacy as well as military conquest.[^ref-8]
@@ -68,25 +68,25 @@ The game follows the "4X" (explore, expand, exploit, exterminate) structure that
 
 Philosophers carry knowledge from city to city, so new cities do not have to research everything themselves.[^ref-11][^ref-14] Ironrod later called this "a unique and clever touch."[^ref-6] Computer Gaming World disagreed. It complained that players were forced "to create a finely tuned network of Philosophers to carry knowledge back and forth from city to city, instead of having one general pool of knowledge."[^ref-25] Cities need constant attention. Coming Soon Magazine warned that "people could starve to death within two turns."[^ref-11]
 
-Sources disagree on how long a game takes. Computer Gaming World's preview said that "games are expected to average around two hours."[^ref-23] PC Zone said a game "can be played in just two to four hours depending on the difficulty of the scenario."[^ref-26] The box promised "Complete a full game in one sitting."[^ref-19] In practice, Coming Soon Magazine's reviewer reported that "it was almost after ten hours of game time before I encountered my first civilization."[^ref-11]
+Sources disagree on how long a game takes. Computer Gaming World's preview said that "games are expected to average around two hours."[^ref-23] A PC Zone preview said a game "can be played in just two to four hours depending on the difficulty of the scenario."[^ref-26] The box promised "Complete a full game in one sitting."[^ref-19] In practice, Coming Soon Magazine's reviewer reported that "it was almost after ten hours of game time before I encountered my first civilization."[^ref-11]
 
 ## Reception
 
 ### Contemporary Reviews
 
-Reviews of The Rise & Rule of Ancient Empires were mixed, and scores varied widely between publications. Scott Gehrs of Computer Game Review gave the game 87%. He wrote that he "found the action to be slow at first, but still interesting, and the activity of building my empire quite an enjoyable task."[^ref-12] He said the game "will delight empire builder fans and those who liked Civilization." He also wrote that anyone "who has a taste for the power and glory of building a city, gathering a populace, taxing them to death, discovering the wheel, building a cannon, raising an army and subjugating the world will like it."[^ref-12]
+Reviews of The Rise & Rule of Ancient Empires were mixed, and scores varied widely between publications. Scott Gehrs of Computer Game Review gave the game 87%, writing "I found the action to be slow at first, but still interesting, and the activity of building my empire quite an enjoyable task."[^ref-12] The review said the game "will delight empire builder fans and those who liked Civilization" and that anyone "who has a taste for the power and glory of building a city, gathering a populace, taxing them to death, discovering the wheel, building a cannon, raising an army and subjugating the world will like it." Gehrs still found its way of handling research and city development "cumbersome and not especially well designed."[^ref-12]
 
-In a review published in May 1996, GameSpot's Trent Ward gave the game 6.2/10 and wrote: "Openly taking on Civilization 2 (Civ 2), the folks at Impressions have taken loads of interesting cultural information, fantastic sound and graphics, and full network support and combined them in a title that is full of atmosphere and life, but slightly lacking in its strategy content."[^ref-14] He praised that "Rise & Rule does a fantastic job of making players feel like they belong to their selected culture." He criticized that "in their attempt to one-up Civilization 2, the designers at Impressions seem to have forgotten to make the game fun to play."[^ref-14]
+In a review published in May 1996, GameSpot's Trent Ward gave the game 6.2/10 and wrote: "Openly taking on Civilization 2 (Civ 2), the folks at Impressions have taken loads of interesting cultural information, fantastic sound and graphics, and full network support and combined them in a title that is full of atmosphere and life, but slightly lacking in its strategy content."[^ref-14] Ward added that "Rise & Rule does a fantastic job of making players feel like they belong to their selected culture." The review also complained that "in their attempt to one-up Civilization 2, the designers at Impressions seem to have forgotten to make the game fun to play."[^ref-14]
 
-Computer Gaming World reviewed the game twice. T. Coleman's short June 1996 review said that, unlike Lords of the Realm or Caesar II, the game "fails to immerse you in the flavor of the historical period— or the fun."[^ref-24] In July 1996, Martin E. Cirulis reviewed it in full, under a caption calling it "a watered-down version of the great original." He concluded that "in trying to do both, Rise and Rule achieves neither, and becomes yet another strategy near-miss from Sierra."[^ref-25] MobyGames records CGW's score as 40%.[^ref-27]
+Computer Gaming World reviewed the game twice. T. Coleman's short June 1996 review said that, unlike Lords of the Realm or Caesar II, the game "fails to immerse you in the flavor of the historical period— or the fun."[^ref-24] In July 1996, Martin E. Cirulis reviewed it in full, under a caption calling it "a watered-down version of the great original." Cirulis concluded that "in trying to do both, Rise and Rule achieves neither, and becomes yet another strategy near-miss from Sierra."[^ref-25] MobyGames records CGW's score as 40%.[^ref-27]
 
-Coming Soon Magazine gave the game 72%.[^ref-27] Reviewer Anil Chhabra criticized the slow turn times: "It would take anywhere between one to two minutes before your turn would come again!!! One to Two MINUTES!!! That made the game completely unbearable." He concluded: "Overall, this isn't the best sim out there. It plodded along, and needs some improvements. Civilization still remains the king."[^ref-11]
+Coming Soon Magazine gave the game 72%.[^ref-27] Reviewer Anil Chhabra criticized the slow turn times: "It would take anywhere between one to two minutes before your turn would come again!!! One to Two MINUTES!!! That made the game completely unbearable." Chhabra concluded: "Overall, this isn't the best sim out there. It plodded along, and needs some improvements. Civilization still remains the king."[^ref-11]
 
-Other contemporary scores included PC Gameplay (Benelux) at 70%, PC Games (Germany) at 56%, Power Play at 54%, and PC Player (Germany) at 40%.[^ref-27] MobyGames also lists an undated Game Revolution score of 16%.[^ref-27] UK magazines PC Review and PC Format gave 6/10 and 43/100. The French magazine Génération 4 gave the game 2/6.[^ref-15] Writing in The Observer, Cal Jones found the game slower-paced than Civilization II but easier for novice gamers as an introduction to empire building.[^ref-1]
+Other contemporary scores included PC Gameplay (Benelux) at 70%, PC Games (Germany) at 56%, Power Play at 54%, and PC Player (Germany) at 40%.[^ref-27] MobyGames also lists an undated Game Revolution score of 16%.[^ref-27] UK magazines PC Review and PC Format gave 6/10 and 43/100. The French magazine Génération 4 gave the game 2/6.[^ref-15] Writing in The Observer, Cal Jones found the game "somewhat slower-paced than Civilization II" and said it "gets a bit dull on occasion", but thought it easier for novice gamers as an introduction to empire building, according to Wikipedia.[^ref-1]
 
 ### Modern Assessment
 
-MobyGames has a single player review (2023), titled "Great for the Time," whose bottom line is "Worth beating at least once." Players there rate it 6.0 out of 10 from 12 votes.[^ref-16] MyAbandonware users rate it 4.83/5 from 12 votes.[^ref-17] Metacritic shows a user score of 6.0 from 4 ratings.[^ref-18]
+MobyGames has a single player review (2023), titled "Great for the Time," whose bottom line is "Worth beating at least once." Players there rate it 3.2 out of 5 from 12 ratings, and its overall Moby Score is 6.0.[^ref-16] MyAbandonware users rate it 4.83/5 from 12 votes.[^ref-17] Metacritic shows a user score of 6.0 from 4 ratings.[^ref-18]
 
 **Aggregate Scores:**
 - **MobyGames:** 55% (critics, 13 ratings)[^ref-6]
@@ -139,7 +139,7 @@ The box listed "High-moving digital sound" and "Spectacular 256 SVGA graphics an
 
 ### Technical Issues
 
-The most common complaint was the slow pace of play, especially during computer turns. Reviewer Anil Chhabra reported waits of one to two minutes between turns, which he said made "the game completely unbearable."[^ref-11] Cities also needed constant attention to keep their people from starving.[^ref-11]
+Coming Soon Magazine's Anil Chhabra reported waits of one to two minutes between turns, which "made the game completely unbearable, and I surprised myself by playing as much as I did."[^ref-11] Cities also needed constant attention to keep their people from starving.[^ref-11]
 
 On modern systems, PCGamingWiki says the game "cannot run on Windows XP or later Windows versions without an emulator." It adds that the Windows 3.x version "might be playable on a 64-bit OS using winevdm."[^ref-7]
 
@@ -152,7 +152,7 @@ On modern systems, PCGamingWiki says the game "cannot run on Windows XP or later
 
 ### Sales and Commercial Impact
 
-Accounts of the game's sales conflict. Per Wikipedia, citing The Washington Post's bestseller lists, the game appeared on US best-seller lists from the week ending April 27 to the week ending May 25, 1996.[^ref-1] Ironrod, the Impressions employee quoted above, wrote in 2002 that "It didn't sell well." He said Impressions would more likely start a new Civilization-like project "rather than do a sequel to a 'failed' brand."[^ref-6]
+Accounts of the game's sales conflict. Per Wikipedia, citing The Washington Post's bestseller lists, the game appeared on US best-seller lists from the week ending April 27 to the week ending May 25, 1996.[^ref-1] Ironrod, the Impressions employee quoted above, wrote in 2002 that "It didn't sell well" and that Impressions would more likely start a new Civilization-like project "rather than do a sequel to a 'failed' brand."[^ref-6]
 
 ### Critical Perspective
 
@@ -193,7 +193,7 @@ The Rise & Rule of Ancient Empires was released at almost the same time as Civil
 [^ref-12]: [CGR Reviews via Wayback Machine](https://web.archive.org/web/19961221190424/http://www.nuke.com/cgr/reviews/9607/riseru/riseru.htm) – Scott Gehrs review (score 87), July 1996
 [^ref-14]: [GameSpot Review](https://www.gamespot.com/reviews/the-rise-and-rule-of-ancient-empires-review/1900-2532812/) – Trent Ward review (6.2; published May 8, 1996): ~12 unit types, five areas of study, win by AD 500; "First Released Feb 29, 1996"
 [^ref-15]: [UV List](https://www.uvlist.net/game-220074-The+Rise+Rule+of+Ancient+Empires) – external review scores (Génération 4, PC Review, PC Format)
-[^ref-16]: [MobyGames – Reviews](https://www.mobygames.com/game/1936/the-rise-rule-of-ancient-empires/reviews/) – single player review ("Great for the Time", 2023) and player score (6.0/10 from 12 votes)
+[^ref-16]: [MobyGames – Reviews](https://www.mobygames.com/game/1936/the-rise-rule-of-ancient-empires/reviews/) – single player review ("Great for the Time", 2023) and player average (3.2/5 from 12 ratings) and Moby Score (6.0)
 [^ref-17]: [MyAbandonware](https://www.myabandonware.com/game/the-rise-rule-of-ancient-empires-dei) – user rating, release regions (France 2000)
 [^ref-18]: [Metacritic](https://www.metacritic.com/game/the-rise-and-rule-of-ancient-empires/) – user score, initial release date Feb 29, 1996
 [^ref-19]: [GameFAQs](https://gamefaqs.gamespot.com/pc/198983-the-rise-and-rule-of-ancient-empires) – box copy (six cultures, "leader of one of six ancient cultures", feature list, "one sitting"), user ratings, release date Feb 29, 1996
