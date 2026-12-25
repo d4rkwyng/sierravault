@@ -562,7 +562,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2004** — [[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry: Magna Cum Laude]] — Last Updated: 2026-12-24
 - **2009** — [[2009 - Leisure Suit Larry - Box Office Bust|Leisure Suit Larry: Box Office Bust]] — Last Updated: 2026-12-14
 - **2013** — [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded]] — Last Updated: 2026-12-14
-- **2018** — [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Leisure Suit Larry: Wet Dreams Don't Dry]] — Last Updated: 2026-12-09
+- **2018** — [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Leisure Suit Larry: Wet Dreams Don't Dry]] — Last Updated: 2026-12-25
 - **2020** — [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Leisure Suit Larry: Wet Dreams Dry Twice]] — Last Updated: 2026-12-25
 
 ## Lode Runner

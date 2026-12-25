@@ -42,7 +42,7 @@ The game initially launched for PC on October 23, 2020, after being delayed from
 
 The game picks up directly where Wet Dreams Don't Dry concluded, with Larry Laffer having lost track of his beloved Faith and finding himself stranded on the fictional island of Cancúm[^ref-17][^ref-25]. Larry must explore the mysterious Kalau'a archipelago to reunite with Faith, whom he was prepared to marry at the end of the previous game[^ref-17]. The story takes Larry through various island locations as he encounters both new characters and familiar faces from the previous installment[^ref-53].
 
-Facing a forced marriage to the island chief's daughter, Larry sets out to find Faith[^ref-25][^ref-3]. The narrative maintains the series' trademark blend of romantic comedy and sexual innuendo while updating the humor for contemporary audiences[^ref-3]. As described by one reviewer, Larry is portrayed as "a likeable protagonist ripped directly from the eighties" who "has a lot to learn about modern sensibilities"[^ref-15].
+Facing a forced marriage to the island chief's daughter, Larry sets out to find Faith[^ref-25][^ref-3]. Adventure Gamers said the game delivers the sexual innuendo, bad puns and slapstick humour expected of the series[^ref-3]. As described by one reviewer, Larry is portrayed as "a likeable protagonist ripped directly from the eighties" who "has a lot to learn about modern sensibilities"[^ref-15].
 
 ## Gameplay
 
@@ -50,7 +50,7 @@ Facing a forced marriage to the island chief's daughter, Larry sets out to find 
 
 Leisure Suit Larry: Wet Dreams Dry Twice features what one reviewer called "the pinnacle of point and click adventure game user interface"[^ref-48]. Left-clicking performs an action and right-clicking observes, a scroll of the mouse wheel opens the inventory and Larry's PiPhone, and the space bar or middle mouse button highlights all interactive objects[^ref-48]. Push Square's review of the console version criticized the cursor controls as "incredibly sensitive, with no option to tweak them"[^ref-41].
 
-Larry's smartphone, the PiPhone, is home to Pi, an artificial intelligence who acts as the disapproving voice of modern sensibility, and carries apps including a to-do list that reminds Larry what he needs to do next, a camera and a blueprint app for crafting larger items[^ref-3]. Players can navigate through the game's numerous locations with a hotspot-highlight key (space bar or middle mouse button) that "helps with the occasional pixel hunt"[^ref-3].
+Larry's smartphone, the PiPhone, is home to Pi, an artificial intelligence who acts as the disapproving voice of modern sensibility, and carries apps including a to-do list that reminds Larry what he needs to do next, a camera and a blueprint app for crafting larger items[^ref-3]. A hotspot-highlight key (space bar or middle mouse button) shows everything clickable on screen and "helps with the occasional pixel hunt"[^ref-3].
 
 ### Structure and Progression
 
@@ -62,7 +62,7 @@ One unique aspect noted by players is that the game requires two complete playth
 
 Opinions on the puzzle logic vary: one GOG user review says "There is very little 'moon logic' in this game"[^ref-20], Adventure Gamers found the challenges "reasonable and intuitive without much moon logic involved"[^ref-3], while GameOver.gr noted that "moon logic" "does show its head now and then"[^ref-27] and Third Coast Review found "a good amount of moon logic in use here, but fortunately not a lot"[^ref-48]. The puzzles generally follow logical patterns while maintaining the humorous tone expected from the series[^ref-3].
 
-The game includes various interactive elements and inventory-based puzzles typical of point-and-click adventures[^ref-48]. Some puzzles incorporate elements of random chance, making them slightly more challenging than traditional adventure game fare[^ref-39]. Third Coast Review finished it in "a little under eight hours"[^ref-48], while Adventure Gamers put the game's length at five hours[^ref-3].
+The game includes various interactive elements and inventory-based puzzles typical of point-and-click adventures[^ref-48]. The PlayStation Trophies guide calls the puzzles "a bit more difficult" than those in *Wet Dreams Don't Dry* because some rely on random chance[^ref-39]. Third Coast Review finished it in "a little under eight hours"[^ref-48], while Adventure Gamers put the game's length at five hours[^ref-3].
 
 ## Reception
 
@@ -78,29 +78,29 @@ Leisure Suit Larry: Wet Dreams Dry Twice received "mixed or average" reviews fro
 | OpenCritic | 67/100 | 50% Critics Recommend[^ref-36] |
 | TechRaptor | 6.5/10 | Mixed review citing gameplay strengths but humor weaknesses[^ref-47] |
 | Push Square | 6/10 | Found it "does little to make newcomers feel welcome"[^ref-41] |
-| Steam Users | Very Positive (85%) | 1,009 user reviews[^ref-66] |
+| Steam Users | Very Positive (85%) | 1,013 user reviews[^ref-66] |
 
 The game received particular praise from Ragequit.gr, which awarded it 91/100 and called it "One of the best point 'n' click adventures of recent years, a worthy continuation of Sierra's classic Leisure Suit Larry games"[^ref-27].
 
 ### Modern Assessment
 
-Player reception has been mixed by platform: Steam users rate it Very Positive (85%)[^ref-66], while Metacritic's user score is 6.9, "mixed or average", against the PC Metascore of 73[^ref-27]. Trophy-hunting communities have provided detailed analyses of the game's structure and requirements[^ref-38]. One Reddit user described it as having "surprisingly good" production values with "overall good voice acting, some nice music and nicely drawn 2d graphics"[^ref-42].
+Player reception has been mixed by platform: Steam users rate it Very Positive (85%)[^ref-66], while Metacritic's user score is 6.8, "mixed or average", against the PC Metascore of 73[^ref-27]. Trophy-hunting communities have provided detailed analyses of the game's structure and requirements[^ref-38]. One Reddit user described it as having "surprisingly good" production values with "overall good voice acting, some nice music and nicely drawn 2d graphics"[^ref-42].
 
-The game received recognition from Thumb Culture, which awarded it a "Gold Award" and praised its story structure: "The story builds up beautifully and keeps you engaged throughout your exploration and puzzle-solving, leading to a very satisfying climax"[^ref-49]. However, some players criticized technical issues, with loading times being described as "atrocious" by one PSNProfiles user[^ref-14]. In the same June 2021 PSNProfiles thread, one poster called the late-game labyrinth section "HORRIBLE" and another said it "took me hours" to find a character in the cage[^ref-14]. Adventure Gamers likewise called the late-game labyrinth "confusing and easy to get lost in"[^ref-3].
+The game received recognition from Thumb Culture, which awarded it a "Gold Award" and praised its story structure: "The story builds up beautifully and keeps you engaged throughout your exploration and puzzle-solving, leading to a very satisfying climax"[^ref-49]. However, some players criticized technical issues, with loading times being described as "atrocious" by one PSNProfiles user[^ref-14]. In the same June 2021 PSNProfiles thread, one poster called the late-game labyrinth section "HORRIBLE" and another said it "took me hours" to find a character in the cage[^ref-14]. Adventure Gamers likewise called the late-game labyrinth "confusing and easy to get lost in"[^ref-3]. An update on November 5, 2021 shortened both labyrinth sequences and let players skip the labyrinth after failing it five times[^ref-71].
 
 ## Development
 
 ### Origins
 
-Leisure Suit Larry: Wet Dreams Dry Twice was developed by CrazyBunch, a German independent studio that had previously revived the Leisure Suit Larry franchise with 2018's Wet Dreams Don't Dry[^ref-34]. According to user-contributed IMDb trivia, the developers made a conscious decision not to include original series creator Al Lowe, despite Lowe saying he would help if asked[^ref-26]; GameOver.gr's review noted that "Al Lowe's absence" was "acutely visible"[^ref-27].
+Leisure Suit Larry: Wet Dreams Dry Twice was developed by CrazyBunch, a German independent studio that had previously revived the Leisure Suit Larry franchise with 2018's Wet Dreams Don't Dry[^ref-34]. Before release, CrazyBunch CEO Malte Schmidt said that "since Al Lowe is retired and passed the torch, we never reached out to anyone of the original Sierra team"[^ref-72]. Schmidt also said the team wanted the sequel to connect closely to the second and third Larry games[^ref-72]. According to user-contributed IMDb trivia, the developers made a conscious decision not to include original series creator Al Lowe, despite Lowe saying he would help if asked[^ref-26]; GameOver.gr's review noted that "Al Lowe's absence" was "acutely visible"[^ref-27].
 
 The project was based on an original idea by Stefan Marcinek and received funding support from the Creative Europe Media Programme of the European Union[^ref-34]. As Assemble Entertainment CEO Stefan Marcinek stated, "Bringing Larry Laffer back to his adoring fans has been a labor of love and something that we've not taken lightly"[^ref-7].
 
 ### Production
 
-The game's voice cast was led by Jan Rabson reprising his role as Larry Laffer, a character he had voiced since Leisure Suit Larry 6 in 1993[^ref-3]. This would prove to be Rabson's final performance in the role before his death in October 2022[^ref-11]. The supporting cast included Charlotte Moore as Faith, Melli Bond as Nari, and several other voice actors bringing the game's diverse cast of characters to life[^ref-22].
+The game's voice cast was led by Jan Rabson reprising his role as Larry Laffer, a character he had voiced since Leisure Suit Larry 6[^ref-3]. This would prove to be Rabson's final performance in the role before his death in October 2022[^ref-11]. The supporting cast included Charlotte Moore as Faith, Melli Bond as Nari, and several other voice actors bringing the game's diverse cast of characters to life[^ref-22].
 
-Music was composed by Kai Rosenkranz and Tilo Alpermann; the digital soundtrack album, included with the "Save the World Edition", has 41 tracks running 71:33[^ref-64]. Additional design work was provided by Tiny Roar UG, with sound production by Double Shot Audio and voice recording by Outsource Media Ltd. and toneworx GmbH[^ref-63].
+The credits list Tilo Alpermann for music, with additional music by Kai Rosenkranz and Johannes Semm[^ref-73]; the digital soundtrack album, included with the "Save the World Edition", has 41 tracks running 71:33[^ref-64]. Additional design work was provided by Tiny Roar UG, with sound production by Double Shot Audio and voice recording by Outsource Media Ltd. and toneworx GmbH[^ref-63].
 
 ### Voice Cast
 
@@ -128,15 +128,17 @@ The game is rated PEGI 16[^ref-34]. It supports eight languages: English, German
 
 - Adventure Gamers notes that the failed sci-fi festival Larry visits, a parody of the Fyre festival, includes stereotypical nerds in cosplay, among them Roger Wilco from *Space Quest*[^ref-3].
 - Adventure Gamers assumes that a confrontation in which Larry uses his collection of pickup lines to defeat someone is "a nod to the insult fighting of the Monkey Island series"[^ref-3].
-- The two suits Larry can choose between, the leisure suit and the wedding suit, are the same garment; the PlayStation Trophies guide says "the joke is that the two suits are exactly the same"[^ref-39].
+- The two suits Larry can choose between, the leisure suit and the wedding suit, look the same; the PlayStation Trophies guide says "the joke is that the two suits are exactly the same"[^ref-39].
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original release | October 23, 2020 | Windows, macOS | Launched on Steam and GOG at $34.99, after a delay from October 15[^ref-63][^ref-7][^ref-37] |
+| Update | November 26, 2020 | PC (Steam announcement) | Full controller support; Italian and Polish added[^ref-74] |
 | Console | May 17, 2021 | Xbox One, Xbox Series | Release date as given by MobyGames[^ref-63] |
 | Console | May 18, 2021 | PlayStation 4, Nintendo Switch | Digital launch at $44.99; retail PS4 and Switch versions at $39.99[^ref-18][^ref-63] |
+| Update | November 5, 2021 | PC (Steam announcement) | Shorter labyrinth sequences, option to skip, bug fixes[^ref-71] |
 | Mobile | January 25, 2022 | iOS, Android | $14.99[^ref-40] |
 
 ## Legacy
@@ -145,14 +147,14 @@ Leisure Suit Larry: Wet Dreams Dry Twice serves as both the conclusion to the "W
 
 Push Square's review opened: "In a world where the point-and-click genre has passed its heyday, this notorious series is one of the few keeping it going"[^ref-41].
 
-The game also holds historical significance as Jan Rabson's final portrayal of Larry Laffer, ending nearly three decades of voice work on the character that began with Leisure Suit Larry 6 in 1993[^ref-11][^ref-3]. Assemble also partnered with ShareTheMeal on a "Save the World" Edition on Steam, where every purchase provided two meals for hungry children[^ref-40].
+The game also holds historical significance as Jan Rabson's final portrayal of Larry Laffer, ending nearly three decades of voice work on the character that began with Leisure Suit Larry 6[^ref-11][^ref-3]. Assemble also partnered with ShareTheMeal on a "Save the World" Edition on Steam, where every purchase provided two meals for hungry children[^ref-40].
 
 In October 2026, Assemble announced that both Wet Dreams games would leave the Steam store after October 23, 2026, saying only that Larry was "getting ready to hang up his leisure suit"[^ref-62].
 
 ### Collections
 
 - **Save the World Edition** (Steam): a bundle of the main game, the official soundtrack and the artbook, priced at $44.99, with 10% of the edition's revenues donated to the ShareTheMeal initiative[^ref-45][^ref-40]. MobyGames lists it as a separate 2020 release[^ref-34].
-- **Leisure Suit Larry: Wet Dreams Saga:** a Steam bundle of four items: *Wet Dreams Don't Dry*, its soundtrack and artbook, and *Wet Dreams Dry Twice* (Standard Edition)[^ref-45]. MobyGames lists a 2020 release of the same name for Windows, Nintendo Switch and Xbox One[^ref-34].
+- **Leisure Suit Larry: Wet Dreams Saga:** a Steam bundle of four items: *Wet Dreams Don't Dry*, its soundtrack and artbook, and *Wet Dreams Dry Twice* (Standard Edition)[^ref-45]. MobyGames lists a 2020 release of the same name for Windows, Nintendo Switch and Xbox One[^ref-34], but Assemble announced the Xbox bundle on October 1, 2021[^ref-75] and Nintendo's store dates the Switch bundle October 15, 2021[^ref-76].
 - A free demo was offered on Steam[^ref-45].
 
 ## Downloads
@@ -171,10 +173,10 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 >
 > The removal went ahead as announced. The Steam store pages for both games now state that they are "no longer available on the Steam store",[^ref-66] and Time Extension reported that both were also being withdrawn from GOG.[^ref-65] On October 23, Delisted Games reported that GOG had confirmed the games would leave its storefront "today as well at 5pm EST".[^ref-67] GOG's store pages for the two games now redirect to its general catalogue.
 >
-> The mobile and Xbox versions are gone too: Delisted Games' October 23, 2026 update strikes through the game's Android, iOS and Xbox Store links as already delisted.[^ref-67] The iOS app no longer appears in Apple's store,[^ref-68] the Google Play listing returns a "not found" (404) error,[^ref-70] and the Xbox Store page offers no purchase option.[^ref-69]
+> The mobile and Xbox versions are gone too: Delisted Games' October 23, 2026 update strikes through the game's Android, iOS and Xbox Store links as already delisted.[^ref-67] The iOS app no longer appears in Apple's store,[^ref-68] the Google Play listing returns a "not found" (404) error,[^ref-70] and the Xbox Store page offers no purchase option.[^ref-69] Nintendo's US store page for the Switch version also returns a "not found" error,[^ref-77] and Nintendo's price service marks its sales as ended in the US, Canada and Mexico.[^ref-78]
 
 **Guides and Resources**
-- [PlayStation Trophies Walkthrough](https://www.playstationtrophies.org/game/leisure-suit-larry-dreams-dont-die-twice/guide/)[^ref-39]
+- [PlayStation Trophies Walkthrough (Wayback)](https://web.archive.org/web/20210625204025/https://www.playstationtrophies.org/game/leisure-suit-larry-dreams-dont-die-twice/guide/)[^ref-39]
 - [TrueAchievements Guide](https://www.trueachievements.com/game/Leisure-Suit-Larry-Wet-Dreams-Dry-Twice/walkthrough)[^ref-52]
 
 ## See Also
@@ -212,7 +214,7 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 [^ref-36]: [OpenCritic](https://opencritic.com/game/10428/leisure-suit-larry-wet-dreams-dry-twice) – Review aggregation with critic scores
 [^ref-37]: [PC Gamer Delay](https://www.pcgamer.com/leisure-suit-larry-wet-dreams-dry-twice-delayed-to-october-23/) – Release date delay announcement
 [^ref-38]: [PlayStation Trophies Forum](https://www.playstationtrophies.org/forum/topic/325269-leisure-suit-larry-wet-dreams-dry-twice-~-trophy-walkthrough/) – Detailed trophy guide
-[^ref-39]: [PlayStation Trophies Guide](https://www.playstationtrophies.org/game/leisure-suit-larry-dreams-dont-die-twice/guide/) – Achievement completion guide
+[^ref-39]: [PlayStation Trophies Guide (Wayback)](https://web.archive.org/web/20210625204025/https://www.playstationtrophies.org/game/leisure-suit-larry-dreams-dont-die-twice/guide/) – Achievement completion guide
 [^ref-40]: [Pocket Gamer](https://www.pocketgamer.com/leisure-suit-larry-wet-dreams-dry-twice/launches-on-ios-and-android-devices-today/) – Mobile version release coverage
 [^ref-41]: [Push Square Review](https://www.pushsquare.com/reviews/ps4/leisure_suit_larry_wet_dreams_dry_twice) – PlayStation review with control criticism
 [^ref-42]: [Reddit Discussion](https://www.reddit.com/r/adventuregames/comments/16k5hy1/just_finished_leisure_suit_larry_wet_dreams_dry/) – Player review from adventure games community
@@ -226,8 +228,16 @@ In October 2026, Assemble announced that both Wet Dreams games would leave the S
 [^ref-63]: [MobyGames – Release Info](https://www.mobygames.com/game/leisure-suit-larry-wet-dreams-dry-twice/release-info) – platforms (incl. Xbox Series), additional design, sound and voice-recording companies
 [^ref-64]: [VGMdb – Leisure Suit Larry: Wet Dreams Dry Twice soundtrack](https://vgmdb.net/album/106511) – composers Tilo Alpermann and Kai Rosenkranz
 [^ref-65]: [Time Extension – 'Get Them Now or Never' - Leisure Suit Larry's Last Releases To Be Delisted From Steam And GoG This Month](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) – Kris Moyse, October 9, 2026; Assemble Entertainment removing both Wet Dreams games from Steam and GOG on October 23
-[^ref-66]: [Steam Store page (app 1373430)](https://store.steampowered.com/app/1373430/) – "no longer available on the Steam store"; review summary "85% of the 1,009 user reviews for this game are positive"
+[^ref-66]: [Steam Store page (app 1373430)](https://store.steampowered.com/app/1373430/) – "no longer available on the Steam store"; review summary "85% of the 1,013 user reviews for this game are positive"
 [^ref-67]: [Delisted Games – The last two Leisure Suit Larry games are being delisted on October 23rd](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) – October 23, 2026 update: "Versions already delisted as of this morning have been struck through"; GOG confirmed removal "today as well at 5pm EST"; Wet Dreams Dry Twice's Mobile (Android, iOS) and Xbox Store links are struck through
 [^ref-68]: [Apple iTunes lookup – App Store ID 1534751079 ("Larry - Wet Dreams Dry Twice")](https://itunes.apple.com/lookup?id=1534751079&country=us) – "resultCount":0 (no App Store listing)
 [^ref-69]: [Xbox Store – Leisure Suit Larry - Wet Dreams Dry Twice](https://www.xbox.com/en-US/games/store/leisure-suit-larry-wet-dreams-dry-twice/9P0L9HQ9TT2V) – no purchasable offer listed for the product (offer marked out of stock, no price)
 [^ref-70]: [Google Play – Larry - Wet Dreams Dry Twice (com.crazybunch.lslwetdreamsdrytwice)](https://play.google.com/store/apps/details?id=com.crazybunch.lslwetdreamsdrytwice) ([archived copy, September 10, 2026](https://web.archive.org/web/20260910130629/https://play.google.com/store/apps/details?id=com.crazybunch.lslwetdreamsdrytwice)) – the Android listing Delisted Games links to; the archived copy shows it live from Assemble Entertainment GmbH ("Updated on Jan 24, 2022"); the live listing returns HTTP 404 (not found)
+[^ref-71]: [Steam News – 'Take that, Labyrinth!' Update released! (Nov 5, 2021)](https://store.steampowered.com/news/app/1373430/view/3082145182491442526) – Labyrinths cut from five rooms to three and nine to four; skip option after five failures
+[^ref-72]: [Press Play News – Developer interview: Wet Dreams Dry Twice (Sep 29, 2020)](https://pressplaynews.net/2020/09/29/developer-interview-leisure-suit-larry-wet-dreams-dry-twice/) – CrazyBunch CEO Malte Schmidt on Al Lowe and the links to Larry 2 and 3
+[^ref-73]: [MobyGames – Wet Dreams Dry Twice credits (Windows)](https://www.mobygames.com/game/152034/leisure-suit-larry-wet-dreams-dry-twice/credits/windows/) – "Music: Tilo Alpermann; Additional Music: Kai Rosenkranz, Johannes Semm"
+[^ref-74]: [Steam News – Update available (Nov 26, 2020)](https://store.steampowered.com/news/app/1373430/view/2901970123580216477) – "Adding full controller support, two new languages: Italian and Polish and more!"
+[^ref-75]: [Steam News – Wet Dreams Saga Bundle Available on Xbox (Oct 1, 2021)](https://store.steampowered.com/news/app/1373430/view/2880605928457699258) – Both games sold as a bundle through the Microsoft Store
+[^ref-76]: [Nintendo – Leisure Suit Larry: Wet Dreams Saga (Switch)](https://www.nintendo.com/us/store/products/leisure-suit-larry-wet-dreams-saga-switch/) – Release date October 15, 2021
+[^ref-77]: [Nintendo – Wet Dreams Dry Twice (Switch), 2024 Wayback copy](https://web.archive.org/web/20240413192751/https://www.nintendo.com/us/store/products/leisure-suit-larry-wet-dreams-dry-twice-switch/) – The former US store page; the live address returned a 404 error in December 2026
+[^ref-78]: [Nintendo eShop price service – title 70010000036374](https://api.ec.nintendo.com/v1/price?country=US&lang=en&ids=70010000036374) – "sales_status": "sales_termination"

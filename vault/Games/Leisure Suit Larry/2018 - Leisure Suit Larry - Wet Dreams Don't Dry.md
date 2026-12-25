@@ -11,7 +11,7 @@ engine: Unity
 composer: [Johannes Semm, Kai Rosenkranz]
 protagonist: Larry Laffer
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-25'
 description: 'Leisure Suit Larry: Wet Dreams Don''t Dry is the ninth installment in
   the Leisure Suit Larry series, a 2018 point-and-click adventure by CrazyBunch that
   sends Larry Laffer from the late 1980s into the age of smartphones and dating apps.'
@@ -19,7 +19,7 @@ tags: [2010s, adventure, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry: Wet Dreams Don't Dry
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -98,7 +98,7 @@ The game was developed using Unity engine (specifically build 2017.4.29f1)[^ref-
 
 Special Thanks in the credits include Al Lowe and [[Chuck Benton]][^ref-8], who originally wrote *Softporn Adventure*, the text adventure that inspired the Leisure Suit Larry series[^ref-65].
 
-Jan Rabson, who had voiced Larry Laffer since Leisure Suit Larry 6 in 1993, played Larry in this game[^ref-63]. According to user-contributed IMDb trivia, the role was recast at the last minute with Rabson after fan backlash to the Larry voice heard in the first trailer, and the other voice actor had already recorded around 25% of Larry's dialogue[^ref-7]. The soundtrack was composed by Johannes Semm and Kai Rosenkranz[^ref-28] (IMDb spells the first name "Johannes Senn"[^ref-64]) and was sold separately as DLC on Steam; like the game, the soundtrack's Steam page now says it is "no longer available on the Steam store"[^ref-58].
+Jan Rabson, who had voiced Larry Laffer since Leisure Suit Larry 6, played Larry in this game[^ref-63]. According to user-contributed IMDb trivia, the role was recast at the last minute with Rabson after fan backlash to the Larry voice heard in the first trailer, and the other voice actor had already recorded around 25% of Larry's dialogue[^ref-7]. The soundtrack was composed by Johannes Semm and Kai Rosenkranz[^ref-28] (IMDb spells the first name "Johannes Senn"[^ref-64]) and was sold separately as DLC on Steam; like the game, the soundtrack's Steam page now says it is "no longer available on the Steam store"[^ref-58].
 
 ### Voice Cast
 
