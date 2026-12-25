@@ -10,7 +10,7 @@ series: Standalone
 engine: Proprietary
 protagonist: Soccer Team (player-controlled)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 composer: [Charles Callet]
 description: '*Sierra Soccer: World Challenge Edition* is an arcade-style soccer game designed and
   programmed by Steven A. Dunn, with additional development by Dynamix and music by Coktel Vision''s
@@ -19,7 +19,7 @@ tags: [1990s, dynamix, sierra, standalone]
 ---
 # Sierra Soccer: World Challenge Edition
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -38,7 +38,7 @@ The Dynamix fan wiki describes it as the last title Sierra published for the Ami
 > **Art Design:** Steven A. Dunn[^ref-21]
 > **Artwork:** Thomas Van Velkinburgh, Steven A. Dunn[^ref-21]
 > **Composer:** Charles Callet (Coktel Vision)[^ref-21]
-> **Publisher:** [[Sierra On-Line]][^ref-1]
+> **Publisher:** [[Sierra On-Line]][^ref-1]; [[Coktel Vision]] (France)[^ref-43]
 > **Engine:** Proprietary
 > **Platforms:** Amiga (OCS, ECS)[^ref-6]
 > **Release Year:** 1994[^ref-1]
@@ -50,7 +50,7 @@ The Dynamix fan wiki describes it as the last title Sierra published for the Ami
 
 ## Story Summary
 
-*Sierra Soccer: World Challenge Edition* has no narrative story. Players take part in an unlicensed World Cup '94, playing either with the original group draw or random groups.[^ref-2] CU Amiga stressed that, although based on that year's World Cup, the game was not an official licence.[^ref-20] Amiga Computing counted 24 teams, and pointed out that England is included even though it did not qualify for the 1994 tournament.[^ref-23]
+*Sierra Soccer: World Challenge Edition* has no narrative story. Players take part in an unlicensed World Cup '94, playing either with the original group draw or random groups.[^ref-2] CU Amiga stressed that, although based on that year's World Cup, the game was not an official licence.[^ref-20] Amiga Computing counted 24 teams (Sierra's own advert promised "26 of the World's top teams"[^ref-20]), and pointed out that England is included even though it did not qualify for the 1994 tournament.[^ref-23]
 
 Teams are either national sides with slightly changed player names or new teams with custom players.[^ref-2] Teams differ in strength: CU Amiga noted that Italy were a far better team than England, which made the choice of team a way of setting the difficulty.[^ref-20]
 
@@ -95,7 +95,7 @@ More than 4,000 frames of animation show players running, jumping, sliding and f
 
 ### A1200 Enhancements
 
-The game runs on both the A500 and the A1200, and "A1200 owners get the benefit of a full 3D crowd".[^ref-4][^ref-20] Lemon Amiga lists the game as OCS/ECS.[^ref-6]
+The game runs on both the A500 and the A1200, and CU Amiga reported that "A1200 owners get the benefit of a full 3D crowd".[^ref-4][^ref-20] Two other reviewers disagreed: *The One* wrote that there was no A1200 version, and *Amiga Power*'s A1200 verdict was "No graphic enhancement".[^ref-40][^ref-26] *The One* added that Sierra was developing a CD32 version.[^ref-40] Lemon Amiga lists the game as OCS/ECS.[^ref-6]
 
 ## Reception
 
@@ -162,7 +162,7 @@ Lemon Amiga records an average magazine rating of 80% from 10 reviews, while Mob
 
 Dunn's CV dates the project to 1993-1994 and describes the game as an original 3D overhead arcade football simulation based on the 1994 World Cup.[^ref-24] Amiga Power ran an in-depth preview in issue 36 (April 1994), previewing the game as Sierra World Cup Soccer 94.[^ref-35]
 
-The credits list contributors from Dynamix, Coktel Vision and Sierra On-Line UK, but the core of the game was the work of one person, Steven A. Dunn.[^ref-21][^ref-24] Hall of Light likewise lists Steven Dunn under coder, graphician and misc artist, with Mark Dunn as a further coder.[^ref-25]
+A 1994 Amiga Action preview quoted Dunn: "I have really tried to incorporate as much realism as possible, whilst obviously making it playable".[^ref-44] The credits list contributors from Dynamix, Coktel Vision and Sierra On-Line UK, but the core of the game was the work of one person, Steven A. Dunn.[^ref-21][^ref-24] Hall of Light likewise lists Steven Dunn under coder, graphician and misc artist, with Mark Dunn as a further coder.[^ref-25]
 
 **Steven A. Dunn:**
 - Design
@@ -216,10 +216,10 @@ French and German translations were credited to Mireille Wheeldon and Kai Brinkm
 More than 4,000 frames of animation cover players running, jumping, sliding and falling face down, along with a fully mobile referee with a working whistle.[^ref-4][^ref-20] The referee shows yellow and red cards, and a physio and stretcher appear for injured players.[^ref-23]
 
 **A1200 Features:**
-On the Amiga 1200, the game adds a full 3D crowd.[^ref-4][^ref-20]
+CU Amiga credited the Amiga 1200 with a full 3D crowd,[^ref-4][^ref-20] but *The One* and *Amiga Power* reported no A1200 improvements.[^ref-40][^ref-26]
 
 **Multi-Language Support:**
-The game shipped in English, German and French.[^ref-6] French and German translations were credited.[^ref-21]
+The game shipped in English, German and French.[^ref-6] Hall of Light also lists an Italian manual.[^ref-41] French and German translations were credited.[^ref-21]
 
 ### Technical Specifications
 
@@ -229,8 +229,8 @@ The game shipped in English, German and French.[^ref-6] French and German transl
 |---------------|-------------|
 | **Memory** | 1 MB[^ref-2] |
 | **Hardware** | OCS or ECS chipset[^ref-6] |
-| **Disks** | 2 floppy disks[^ref-6] |
-| **Graphics** | Standard Amiga, A1200 3D crowd[^ref-20] |
+| **Disks** | 2 floppy disks[^ref-6][^ref-41] (Amiga Computing and Games World listed 1)[^ref-26][^ref-42] |
+| **Graphics** | Standard Amiga; A1200 3D crowd per CU Amiga,[^ref-20] disputed by other magazines[^ref-40][^ref-26] |
 | **Perspective** | Top-down, slightly angled[^ref-2] |
 | **Players** | 1-8 (2 simultaneous)[^ref-5] |
 | **Languages** | English, German, French[^ref-6] |
@@ -332,3 +332,8 @@ The game is preserved through various Amiga preservation efforts:[^ref-1][^ref-6
 [^ref-37]: [WHDLoad – Sierra Soccer (Dynamix) install](https://www.whdload.de/games/SierraSoccer.html) – Install package created 2012-01-20, authors JOTD & StingRay; applies to Sierra Soccer: World Challenge Edition (c) 1994 Dynamix; full load from HD, protection removed
 [^ref-38]: [The Games Machine (Italy) issue 65, June 1994, Sierra Soccer review by Mirko "TMB" Marangoni – Internet Archive](https://archive.org/details/the-games-machine-italia-65/page/n102) – Review score 93 (Globale); "è la migliore simulazione del genere uscita quest'anno"
 [^ref-39]: [MobyGames – Sierra Soccer: World Challenge Edition critic reviews](https://www.mobygames.com/game/55121/sierra-soccer-world-challenge-edition/reviews/) – Critic list, average 70% from 12 ratings: CU Amiga 87, The One Amiga 83, Play Time 81, Amiga Computing 80, ASM 75, Power Play 74, Amiga Joker 70, Amiga Format 68, Amiga Power 62, CVG 58, Independent Zin 55, Amiga Games 50
+[^ref-40]: [The One Amiga issue 68, Sierra Soccer review – Internet Archive](https://archive.org/details/theone-magazine-68) – No A1200 version; a CD32 version in development
+[^ref-41]: [Hall of Light – Sierra Soccer, 2023 Wayback copy](https://web.archive.org/web/20230529194033id_/https://hol.abime.net/1922) – 2 disks; manual in English, French, German and Italian
+[^ref-42]: [Games World issue 1, Sierra Soccer review – Internet Archive](https://archive.org/details/games-world-01) – "1 Disk"
+[^ref-43]: [Amiga Concept issue 5, Sierra Soccer review – Internet Archive](https://archive.org/details/amiga-concept-05) – In French: Dynamix's game "en France, est édité par Coktel Vision"
+[^ref-44]: [Amiga Action issue 56, Sierra Soccer preview – Internet Archive](https://archive.org/details/amigaaction56) – Interview quote from "Stephen" Dunn
