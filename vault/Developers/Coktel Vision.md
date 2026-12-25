@@ -14,9 +14,9 @@ last_updated: '2026-12-25'
 
 ## Overview
 
-Coktel Vision was a French developer and publisher founded in 1984 by Roland Oskian, a former executive at Matra Espace.[^ref-16][^ref-8] Some databases give 1985 as its founding year.[^ref-18][^ref-6] By 1993 it was best known for its "Adi" range of educational software and for interactive CD games such as Inca. Les Echos reported in 1994 that Coktel estimated that, through the Adi range, it alone held 65% of the French educational software market and 35% of the European one.[^ref-16] Among adventure-game players it is best known for the Gobliiins series.[^ref-2]
+Coktel Vision was a French developer and publisher founded in 1984 by Roland Oskian, a former executive at Matra Espace.[^ref-16][^ref-8] Some databases give 1985 as its founding year.[^ref-18][^ref-6] By 1993 it was best known for its "Adi" range of educational software and for interactive CD games such as Inca. Les Echos reported in 1994 that Coktel estimated that, through the Adi range, it alone held 65% of the French educational software market and 35% of the European market for interactive educational software.[^ref-16] Among adventure-game players it is best known for the Gobliiins series.[^ref-2]
 
-Sierra On-Line acquired the company on 29 October 1993.[^ref-22] Under the deal, Coktel distributed Sierra's games in Europe and Sierra represented Coktel's educational products in the United States under licence.[^ref-16] In December 1993 the French magazine Tilt reported that the combined group, led by Oskian, would distribute Coktel, Sierra, Dynamix and Bright Star Technology products in Europe.[^ref-39] Wikipedia says Coktel also localised Sierra's games and published them through its Tomahawk label;[^ref-8] French magazines of 1993 do not bear this out, as Tilt's reviews credited Sierra's French releases to Sierra as publisher and Ubi Soft as distributor.[^ref-37][^ref-38]
+Sierra On-Line acquired the company on 29 October 1993.[^ref-22] Under the deal, Coktel distributed Sierra's games in Europe and Sierra represented Coktel's educational products in the United States under licence.[^ref-16] In December 1993 the French magazine Tilt reported that the combined group, led by Oskian, would distribute Coktel, Sierra, Dynamix and Bright Star Technology products in Europe.[^ref-39] Wikipedia says Coktel also localised Sierra's games and published them through its Tomahawk label.[^ref-8] During 1993 Tilt had still named Ubi Soft as distributor of Sierra's games in France.[^ref-37][^ref-38] In January 1994 it named Coktel Vision as distributor of Sierra's Incredible Toons,[^ref-49] and a February 1994 Sierra advertisement offered new games entirely in French, with customer service by Coktel Vision.[^ref-50] Neither mentions Tomahawk as the label for these games.
 
 ## History
 
@@ -29,6 +29,8 @@ Muriel Tramis joined in 1986 and became the studio's leading designer, later ear
 ### Sierra Era
 
 Sierra acquired Coktel Vision S.A. on 29 October 1993, for an initial purchase price of about $5.3 million.[^ref-22] When Les Echos reported the deal on 4 May 1994, Coktel had just finalised the merger; the paper reported that Coktel's revenue had risen to 75 million francs in 1993, from 30 million in 1992.[^ref-16] Ken Williams later said Sierra was more interested in expanding its European educational sales than in Coktel's games.[^ref-8]
+
+Coktel also contributed to Dynamix's [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer]] (1994): the credits list Philippe Evrard of Coktel for European production and Charles Callet of Coktel for the music.[^ref-51] The French magazine Amiga Concept wrote that Coktel published the game in France.[^ref-52]
 
 ### CUC, Havas and Vivendi
 
@@ -54,15 +56,15 @@ Woodruff and the Schnibble carried over the visual style of Gobliiins; Pierre Gi
 
 ## Key People
 
-- **Roland Oskian**: founder, a former Matra Espace executive.[^ref-16] Wikipedia says he left the company in 1999,[^ref-8] while Génération 4's September 1996 issue reported that he had just left his former company.[^ref-47]
+- **Roland Oskian**: founder, a former Matra Espace executive.[^ref-16] Wikipedia says he left the company in 1999,[^ref-8] while Génération 4's September 1996 issue reported that he had just left the company, which it said had recently become Sierra France.[^ref-47]
 - **Muriel Tramis** ([[Muriel Tramis]]): joined in 1986 and stayed until 2003; co-created Gobliiins with Pierre Gilhodes.[^ref-8] La Croix calls her the creator of the Adibou educational series, while Wikipedia names Roland Oskian as Adibou's creator.[^ref-29][^ref-28] Konbini calls Oskian "le cocréateur du jeu" and Manuelle Mauger "la cocréatrice".[^ref-46]
 - **Pierre Gilhodes** ([[Pierre Gilhodes]]): artist and designer who co-created Gobliiins with Tramis.[^ref-8]
 
 ## Legacy
 
-Sierra published some of Coktel's games in the United States; Goblins Quest 3, for example, was released there by Sierra on 18 March 1994.[^ref-36] Muriel Tramis explored political and social themes, such as imperialism and slavery, that were unusual for the time.[^ref-8] Coming Soon Magazine reported that over 1.5 million copies of the ADI educational series, the parent line that includes Adibou, had been sold since its introduction in 1990.[^ref-40]
+Sierra published some of Coktel's games in the United States; Goblins Quest 3, for example, was released there by Sierra on 18 March 1994.[^ref-36] Muriel Tramis explored political and social themes, such as imperialism, slavery and eroticism, that were unusual for the time.[^ref-8] Coming Soon Magazine reported that over 1.5 million copies of the ADI educational series, for ages 7 to 15, had been sold since its introduction in 1990, and described Adiboo (Adibou in French) as ADI's cousin, created for younger children.[^ref-40]
 
-The Gobliiins series outlived the studio. [[2009 - Gobliiins 4|Gobliiins 4]] appeared in 2009, developed by Société Pollene and designed by Pierre Gilhodes. Wikipedia also names Muriel Tramis as a designer,[^ref-44] but the game's credits only thank Tramis, as co-author of the first three games' scenarios.[^ref-48] Gilhodes then released [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] (Steam, 20 July 2023) and [[2026 - Gobliins 6|Gobliins 6]] (Steam, 13 February 2026), both published by his Schnibble Productions label.[^ref-42][^ref-43] On 27 May 2026 Red Art Games released the Gobliiins Collection, which bundles five of the games, for PlayStation 5, Xbox Series and Switch.[^ref-41]
+The Gobliiins series outlived the studio. [[2009 - Gobliiins 4|Gobliiins 4]] appeared in 2009, developed by Société Pollene and designed by Pierre Gilhodes. Wikipedia also names Muriel Tramis as a designer,[^ref-44] but the game's credits name Gilhodes and Société Pollene as designers, and thank Tramis as co-author of the first three games' scenarios and of the ergonomics system used in Gobliiins 4.[^ref-48] Gilhodes then released [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] (Steam, 20 July 2023) and [[2026 - Gobliins 6|Gobliins 6]] (Steam, 13 February 2026), both published by his Schnibble Productions label.[^ref-42][^ref-43] On 27 May 2026 Red Art Games released the Gobliiins Collection, which bundles five of the games, for PlayStation 5, Xbox Series and Switch.[^ref-41] A Switch 2 version followed in August 2026.[^ref-53]
 
 ## Games
 
@@ -126,3 +128,8 @@ Coktel titles with SierraVault pages are listed below; Adventure Gamers keeps a 
 [^ref-46]: [Konbini – Dix bails sur Adibou que tu n'as (peut-être) jamais entendus](https://www.konbini.com/techno/dix-bails-sur-adibou-que-tu-nas-peut-etre-jamais-entendus/) — "le cocréateur du jeu Roland Oskian"; "la cocréatrice Manuelle Mauger"
 [^ref-47]: [Génération 4 no. 91, September 1996 (Internet Archive)](https://archive.org/details/generation4-magazine-091) — news brief: Roland Oskian, "créateur de Coktel Vision, devenu depuis peu Sierra France, qui vient de quitter son ancienne société"
 [^ref-48]: [MobyGames – Gobliiins 4 credits (Wayback Machine, July 7, 2016)](http://web.archive.org/web/20160707233658/http://www.mobygames.com:80/game/windows/gobliiins-4/credits) – "Designed by Pierre Gilhodes, Société Pollene"
+[^ref-49]: [Tilt n°122 (January 1994)](https://archive.org/details/Tilt122) — *Incredible Toons* review: "Editeur : Sierra; Distributeur : Coktel Vision"
+[^ref-50]: [Génération 4 no. 63, February 1994, Sierra advertisement](https://archive.org/details/generation4-magazine-063) — "Les nouveaux jeux SIERRA disponibles entièrement en français"; "Un service consommateur assuré par COKTEL VISION"
+[^ref-51]: [MobyGames – Sierra Soccer: World Challenge Edition credits](https://www.mobygames.com/game/55121/sierra-soccer-world-challenge-edition/credits/amiga/) — European production Philippe Evrard and music Charles Callet, both Coktel Vision
+[^ref-52]: [Amiga Concept issue 5, June 1994 (Internet Archive)](https://archive.org/details/amiga-concept-05) — "en France, est édité par Coktel Vision"
+[^ref-53]: [Gematsu – Gobliiins Collection now available for Switch 2, 17 August 2026](https://www.gematsu.com/2026/08/gobliiins-collection-now-available-for-switch-2) — a free upgrade for Switch owners

@@ -7,12 +7,12 @@ first_release: 1987
 last_release: 2026
 total_games: 35
 genre: "Adventure, Edutainment, Simulation"
-last_updated: '2026-12-09'
+last_updated: '2026-12-25'
 ---
 
 # Coktel Adventures Series
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Coktel was unusual among Sierra-lineage studios because:
 
 ## Pre-Sierra Coktel Era (1988–1993)
 
-Coktel published its simulation and erotic games under Tomahawk, which was "presented as a subsidiary" but "was only a label that Coktel Vision used to publish simulation and erotic games to distance themselves from edutainment titles".[^ref-1] MobyGames credits Tomahawk on 14 games from 1988 to 1991.[^ref-18] *Tilt* still named it as publisher of the *Fascination* CD-ROM in June 1992,[^ref-35] and Atari ST re-releases of *Emmanuelle*, *Geisha* and *Legend of Djel* carried the label into 1993.[^ref-36] Wikipedia also says Coktel localised Sierra's games and published them through Tomahawk,[^ref-1] but 1993 French magazines credit Sierra's French releases to Sierra as publisher, with Ubi Soft as distributor.[^ref-37][^ref-38][^ref-39][^ref-40] The table is likewise a selection: [[Tomahawk]] labelled 14 games in all, and some of them are not listed here. Designers for linked titles follow each game's SierraVault page. The 11 unlinked titles are pre-Sierra releases that have no page under the archive's Sierra-era inclusion rule; their designer credits follow each game's MobyGames credits.
+Coktel published its simulation and erotic games under Tomahawk, which was "presented as a subsidiary" but "was only a label that Coktel Vision used to publish simulation and erotic games to distance themselves from edutainment titles".[^ref-1] MobyGames credits Tomahawk on 14 games from 1988 to 1991.[^ref-18] *Tilt* still named it as publisher of the *Fascination* CD-ROM in June 1992,[^ref-35] and Atari ST re-releases of *Emmanuelle*, *Geisha* and *Legend of Djel* carried the label into 1993.[^ref-36] Wikipedia also says Coktel localised Sierra's games and published them through Tomahawk,[^ref-1] but French magazines name Sierra itself as publisher, distributed by Ubi Soft during 1993[^ref-37][^ref-38][^ref-39][^ref-40] and by Coktel Vision in January 1994.[^ref-51] The table is likewise a selection: [[Tomahawk]] labelled 14 games in all, and some of them are not listed here. Designers for linked titles follow each game's SierraVault page. The 11 unlinked titles are pre-Sierra releases that have no page under the archive's Sierra-era inclusion rule; their designer credits follow each game's MobyGames credits.
 
 | Year | Title | Designer | Notes |
 |------|-------|--------------------------|-------|
@@ -111,7 +111,7 @@ Coktel's productions were mostly European. MobyGames' Tomahawk page says none of
 
 ## References
 
-[^ref-1]: [Wikipedia — Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) — founded 1984 by Oskian; best known for educational and adventure games; Tomahawk "only a label … to publish simulation and erotic games"; says Coktel published Sierra's games through Tomahawk (Wikipedia's claim; 1993 French magazine credits name Sierra as publisher and Ubi Soft as distributor); Urban Runner failure and turn to education (1996); CUC Software; sold to Mindscape October 2005; brand retained "until closing in 2011"; Tramis and Gilhodes
+[^ref-1]: [Wikipedia — Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) — founded 1984 by Oskian; best known for educational and adventure games; Tomahawk "only a label … to publish simulation and erotic games"; says Coktel published Sierra's games through Tomahawk (Wikipedia's claim; not confirmed by the French magazine credits cited here); Urban Runner failure and turn to education (1996); CUC Software; sold to Mindscape October 2005; brand retained "until closing in 2011"; Tramis and Gilhodes
 [^ref-2]: [MobyGames — Coktel Vision (Wayback, February 2023)](https://web.archive.org/web/20230228201255/https://www.mobygames.com/company/1127/coktel-vision/) — company 1127; game credits; Sierra "used the former Tomahawk distribution structure to build its own European distribution network"
 [^ref-3]: [Wikipedia — Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) — number of "i"s indicates the number of controllable characters; Gobliiins 4 (2009, Pollene), Gobliiins 5 (2023) and GOBLiiNS6 (2026), the last two built in Adventure Game Studio; Gobliiins 4 "designed by Pierre Gilhodes and Muriel Tramis, developed by Société Pollene"
 [^ref-4]: [The Digital Antiquarian — The Mortgaging of Sierra Online](https://www.filfre.net/2019/07/the-mortgaging-of-sierra-online/) — "On October 29, 1993, they bought the French developer and publisher Coktel Vision"; "Coktel had been around since 1985"
@@ -155,3 +155,4 @@ Coktel's productions were mostly European. MobyGames' Tomahawk page says none of
 [^ref-48]: [Coming Soon Magazine — Adiboo: I can read, I can count! (Wayback, 16 May 2019)](http://web.archive.org/web/20190516154903/http://www.csoon.com/issue21/adiboo.htm) — "Since its introduction in 1990, over 1.5 million copies of the ADI series were sold throughout the world"
 [^ref-49]: [Gematsu — Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) — release list: "(Switch 2) Worldwide Aug 17 2026"; five games: Gobliiins, Gobliins 2, Goblins 3, Gobliiins 4, Gobliiins 5
 [^ref-50]: [itch.io – GOBLiiNS6 (Wayback Machine, February 10, 2026)](https://web.archive.org/web/20260210173355/https://pierre-gilhodes.itch.io/gobliins6) – Store page captured February 10, 2026, with "Buy Now" and status Released
+[^ref-51]: [Tilt n°122 (January 1994)](https://archive.org/details/Tilt122) — *Incredible Toons* review: "Editeur : Sierra; Distributeur : Coktel Vision"
