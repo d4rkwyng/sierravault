@@ -382,7 +382,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1995** — [[1995 - The Bizarre Adventures of Woodruff and the Schnibble|The Bizarre Adventures of Woodruff and the Schnibble]] — Last Updated: 2026-12-08
 - **2009** — [[2009 - Gobliiins 4|Gobliiins 4]] — Last Updated: 2026-12-08
 - **2023** — [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5: The Morgloton Invasion]] — Last Updated: 2026-12-23
-- **2026** — [[2026 - Gobliins 6|Gobliins 6: The Madmen of the Year 1000]] — Last Updated: 2026-12-07
+- **2026** — [[2026 - Gobliins 6|Gobliins 6: The Madmen of the Year 1000]] — Last Updated: 2026-12-25
 
 ## Gold Rush
 
