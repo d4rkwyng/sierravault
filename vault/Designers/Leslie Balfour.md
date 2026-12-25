@@ -6,11 +6,11 @@ death_year: null
 notable_games: ["The Dagger of Amon Ra", "Space Quest 6: Roger Wilco in the Spinal Frontier", "Space Quest VII: Return to Roman Numerals"]
 companies: ["Sierra On-Line"]
 mobygames_id: 42242
-last_updated: '2026-12-13'
+last_updated: '2026-12-25'
 ---
 # Leslie Balfour
 
-<small style="color: gray">Last updated: December 13, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -98,7 +98,7 @@ Josh Mandel credited her with coining "In Space, Nobody Can Hear You Clean," whi
 | 1995 | [[1995 - The Beast Within - A Gabriel Knight Mystery\|Gabriel Knight 2: The Beast Within]] | Documentation[^ref-10]; audio coordinator (Sierra Chest only)[^ref-7] |
 | 1996 | Quest for Glory Anthology | Producer[^ref-14] |
 | 1996 | The Roberta Williams Anthology | Special Thanks[^ref-10] |
-| 1996 | [[1996 - The Realm Online\|The Realm]] | Writer (per her own account; MobyGames lists a special-thanks credit and dates the game 1997)[^ref-2][^ref-10] |
+| 1996 | [[1996 - The Realm Online\|The Realm]] | Writer (credited on MobyGames, which dates the game 1997)[^ref-2][^ref-10][^ref-22] |
 | 1997 | King's Quest Collection Series | Writer[^ref-10] |
 | 1998 | [[1998 - Police Quest - SWAT 2\|Police Quest: SWAT 2]] | Manual Proofreader[^ref-10] |
 | 2006 | King's Quest Collection | Writers[^ref-10] |
@@ -126,3 +126,4 @@ Josh Mandel credited her with coining "In Space, Nobody Can Hear You Clean," whi
 [^ref-19]: [Adventure Classic Gaming – Interview with Scott Murphy (2006)](http://www.adventureclassicgaming.com/index.php/site/interviews/234/) — "I didn't actually lose my job on Chainsaw Monday. I was dumped a month and a half previous to that."
 [^ref-20]: [Amazon - Outpost: The Official Strategy Guide](https://www.amazon.com/Outpost-Official-Strategy-Guide-Secrets/dp/1559585080) — "by Bruce Balfour (Author)"; Prima Games, May 9, 1994
 [^ref-21]: [Internet Archive - Outpost manual (OCR text)](https://archive.org/download/Outpost_-_Manual/Outpost_-_Manual_djvu.txt) — "Responsible Parties" credits (p. 94): Manual Writers Peter Spear, Ronald Wartow; no Leslie Wilson or Balfour
+[^ref-22]: [MobyGames – The Realm credits (Windows)](https://www.mobygames.com/game/4363/the-realm/credits/windows/) – "Realm Team for Version 3.0"; Writer: Leslie Balfour; prior contributors

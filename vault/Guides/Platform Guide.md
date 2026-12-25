@@ -1,11 +1,11 @@
 ---
 title: "Platform Guide"
 type: guide
-last_updated: "2026-12-14"
+last_updated: '2026-12-25'
 ---
 # Platform Guide
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 Sierra games were released across dozens of platforms from 1980 to the present. This guide organizes releases by platform type, with example titles for each. Release platforms and dates below come from each game's MobyGames entry unless another source is cited.
 
@@ -107,7 +107,7 @@ The primary platforms for Sierra's catalog.
 
 - [[1991 - The Shadow of Yserbius|Shadow of Yserbius]] (1991 or 1992; sources differ)[^ref-40][^ref-41][^ref-48], [[1993 - Fates of Twinion|Fates of Twinion]] (1993)[^ref-41] — Platform: **The Sierra Network / ImagiNation Network**. Both were later sold as standalone DOS releases in 1993.[^ref-42][^ref-43]
 
-[[1996 - The Realm Online|The Realm Online]] was a separate Windows online game, not part of TSN/INN (MobyGames lists a Windows release in May 1997).[^ref-44] Its current operator released native macOS and Linux clients in beta in November 2026.[^ref-64]
+[[1996 - The Realm Online|The Realm Online]] was a separate Windows online game, not part of TSN/INN. Its CD version shipped in December 1996,[^ref-65] though MobyGames lists May 1997.[^ref-44] Its current operator released native macOS and Linux clients in beta in November 2026.[^ref-64]
 
 ---
 
@@ -217,3 +217,4 @@ The Linux releases above are listed on their MobyGames entries[^ref-19][^ref-20]
 [^ref-62]: [PlayStation Store – Hero-U: Rogue to Redemption (PS4)](https://store.playstation.com/en-us/product/UP6989-CUSA42932_00-0745759548738048) – "Platform: PS4", "Release: 4/24/2025"
 [^ref-63]: [PlayStation Store – Hero-U: Rogue to Redemption (PS5)](https://store.playstation.com/en-us/product/UP6989-PPSA16009_00-0513494356829247) – "Platform: PS5", "Release: 4/24/2025"
 [^ref-64]: [The Realm Server – Cross-Platform Client & Launcher – Beta Release!](https://www.realmserver.com/post/cross-platform-client-launcher-beta-release) – November 10, 2026: "cross-platform launcher and client are now available in BETA for macOS and Linux"
+[^ref-65]: [The Realm official site – News (Wayback, April 15, 1997)](https://web.archive.org/web/19970415113151/http://realmserver.com:80/news.html) – "12/17/96: The Realm CD Finally Ships"; "12/31/96: ... After eleven months The Realm's open beta is over!"
