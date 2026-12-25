@@ -6,11 +6,11 @@ defunct: 2011
 headquarters: "Paris, France"
 notable_games: ["Gobliiins", "Lost in Time", "The Bizarre Adventures of Woodruff and the Schnibble"]
 parent_company: "Sierra On-Line (1993-1996); CUC Software, Havas and Vivendi Universal (1996-2005); Mindscape (2005-2011)"
-last_updated: '2026-12-14'
+last_updated: '2026-12-25'
 ---
 # Coktel Vision
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -62,7 +62,7 @@ Woodruff and the Schnibble carried over the visual style of Gobliiins; Pierre Gi
 
 Sierra published some of Coktel's games in the United States; Goblins Quest 3, for example, was released there by Sierra on 18 March 1994.[^ref-36] Muriel Tramis explored political and social themes, such as imperialism and slavery, that were unusual for the time.[^ref-8] Coming Soon Magazine reported that over 1.5 million copies of the ADI educational series, the parent line that includes Adibou, had been sold since its introduction in 1990.[^ref-40]
 
-The Gobliiins series outlived the studio. [[2009 - Gobliiins 4|Gobliiins 4]] appeared in 2009, developed by Société Pollene and designed by Pierre Gilhodes and Muriel Tramis.[^ref-44] Gilhodes then released [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] (Steam, 20 July 2023) and [[2026 - Gobliins 6|Gobliins 6]] (Steam, 13 February 2026), both published by his Schnibble Productions label.[^ref-42][^ref-43] On 27 May 2026 Red Art Games released the Gobliiins Collection, which bundles five of the games, for PlayStation 5, Xbox Series and Switch.[^ref-41]
+The Gobliiins series outlived the studio. [[2009 - Gobliiins 4|Gobliiins 4]] appeared in 2009, developed by Société Pollene and designed by Pierre Gilhodes. Wikipedia also names Muriel Tramis as a designer,[^ref-44] but the game's credits only thank Tramis, as co-author of the first three games' scenarios.[^ref-48] Gilhodes then released [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] (Steam, 20 July 2023) and [[2026 - Gobliins 6|Gobliins 6]] (Steam, 13 February 2026), both published by his Schnibble Productions label.[^ref-42][^ref-43] On 27 May 2026 Red Art Games released the Gobliiins Collection, which bundles five of the games, for PlayStation 5, Xbox Series and Switch.[^ref-41]
 
 ## Games
 
@@ -125,3 +125,4 @@ Coktel titles with SierraVault pages are listed below; Adventure Gamers keeps a 
 [^ref-45]: [Coktel Vision – MobyGames](https://www.mobygames.com/company/1127/coktel-vision/) — Paris-based; MDO, "another subsidiary, was established in Bordeaux and was responsible for most of the engineering, while graphics and design came from the headquarters in Paris"
 [^ref-46]: [Konbini – Dix bails sur Adibou que tu n'as (peut-être) jamais entendus](https://www.konbini.com/techno/dix-bails-sur-adibou-que-tu-nas-peut-etre-jamais-entendus/) — "le cocréateur du jeu Roland Oskian"; "la cocréatrice Manuelle Mauger"
 [^ref-47]: [Génération 4 no. 91, September 1996 (Internet Archive)](https://archive.org/details/generation4-magazine-091) — news brief: Roland Oskian, "créateur de Coktel Vision, devenu depuis peu Sierra France, qui vient de quitter son ancienne société"
+[^ref-48]: [MobyGames – Gobliiins 4 credits (Wayback Machine, July 7, 2016)](http://web.archive.org/web/20160707233658/http://www.mobygames.com:80/game/windows/gobliiins-4/credits) – "Designed by Pierre Gilhodes, Société Pollene"

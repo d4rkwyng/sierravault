@@ -53,11 +53,11 @@ The setting is "a troubled time for the people of King Angoulafre": the approach
 
 ### Interface and Controls
 
-*Gobliins 6* is a single-player, mouse-driven point-and-click adventure in 2D, drawn in "large scenery in 16/9th".[^ref-14][^ref-18][^ref-20] It ships as a single executable, and the language (English or French) can be changed "directly without leaving the application".[^ref-1][^ref-14] Display options such as full-screen or windowed mode are set through the separate `winsetup.exe` file.[^ref-14][^ref-20]
+*Gobliins 6* is a single-player, mouse-driven point-and-click adventure in 2D, drawn in "large scenery in 16/9th".[^ref-14] It ships as a single executable, and the language (English or French) can be changed "directly without leaving the application".[^ref-1][^ref-14] Display options such as full-screen or windowed mode are set through the separate `winsetup.exe` file.[^ref-14][^ref-20]
 
 ### Structure and Progression
 
-The game spans 16 levels "packed with puzzles, characters, music and humor", and progress is saved automatically at the start of each level; players can also save at any time.[^ref-1][^ref-20][^ref-24] Gilhodes's April 2025 progress report described level 13 as "a level on the edge of a lake that has some quietness, centered on the Buffoon", level 14 as an underwater level, and level 15 as the penultimate one.[^ref-28] Later patch notes name level 14 "Les profondeurs, Le grand rêveur" (The Depths, The Dreamer) and the second-to-last level the Castle of Sombrague.[^ref-22]
+The game spans 16 levels "packed with puzzles, characters, music and humor", and progress is saved automatically at the start of each level.[^ref-20][^ref-24] The campaign page promised saving at any time;[^ref-1] Riot Pixels found only a quick save with a single slot.[^ref-35] A player on itch.io reports using F5 to save and F7 to load.[^ref-37] Gilhodes's April 2025 progress report described level 13 as "a level on the edge of a lake that has some quietness, centered on the Buffoon", level 14 as an underwater level, and level 15 as the penultimate one.[^ref-28] Later patch notes name level 14 "Les profondeurs, Le grand rêveur" (The Depths, The Dreamer) and the second-to-last level the Castle of Sombrague.[^ref-22]
 
 ### Puzzles and Mechanics
 
@@ -75,7 +75,7 @@ The Kickstarter campaign lists these improvements over *Gobliiins 5*:[^ref-1][^r
 
 ### Contemporary Reviews
 
-As of December 2026, *Gobliins 6* has no aggregate critic score and no GOG listing. Metacritic lists one critic review:[^ref-36] on July 9, 2026 the Russian site Riot Pixels gave the game 75%.[^ref-35] Metacritic's English summary of it reads "a fun puzzle game — old-school and not always friendly".[^ref-36] Other press coverage has been news: Adventure Gamers and Multiplayer.it reported the crowdfunding launch in October 2024, and Indie Retro News covered the itch.io launch on February 10, 2026, reporting that players could "download and play" it from that day.[^ref-2][^ref-15][^ref-26]
+As of December 2026, *Gobliins 6* has no aggregate critic score and no GOG listing. Metacritic lists one critic review:[^ref-36] on July 9, 2026 the Russian site Riot Pixels gave the game 75%, praising its clearer story, widescreen support and music while faulting an intrusive inventory, the lack of hotspot highlighting and English that is "at times very strange" (translated from Russian).[^ref-35] Metacritic's English summary of it reads "a fun puzzle game — old-school and not always friendly".[^ref-36] Other press coverage has been news: Adventure Gamers and Multiplayer.it reported the crowdfunding launch in October 2024, and Indie Retro News covered the itch.io launch on February 10, 2026, reporting that players could "download and play" it from that day.[^ref-2][^ref-15][^ref-26]
 
 ### Modern Assessment
 
@@ -100,7 +100,7 @@ According to the Kickstarter campaign, work on the game had "been underway since
 
 ### Crowdfunding
 
-Crowdfunding ran on two platforms at once. The Ulule campaign started on October 9, 2024 and closed on November 13, 2024 with €5,040 from 154 supporters against a €4,000 goal (126%).[^ref-25][^ref-10] The Kickstarter campaign ran from October 10 to November 9, 2024, also with a €4,000 goal.[^ref-1] In an October 29, 2024 update, Gilhodes referred to "the funding difficulties on both platforms".[^ref-29][^ref-9]
+Crowdfunding ran on two platforms at once. The Ulule campaign started on October 9, 2024[^ref-10] and closed on November 13, 2024 with €5,040 from 154 supporters against a €4,000 goal (126%).[^ref-25] The Kickstarter campaign ran from October 10 to November 9, 2024, also with a €4,000 goal.[^ref-1] In an October 29, 2024 update, Gilhodes referred to "the funding difficulties on both platforms".[^ref-29][^ref-9]
 
 At its close the Kickstarter had raised €9,524 from 388 backers, 238% of the goal, according to the funding banner RPG Codex reposted.[^ref-9] Late pledges have since raised the total shown on the campaign page to €11,448 from 470 backers.[^ref-1]
 
@@ -108,7 +108,7 @@ According to the campaign page, the money would "finance production, which is ex
 
 ### Production
 
-The campaign's "Risks and challenges" section stated that the game, begun in April 2023, "will be finished in a year or a year and a half"; the base reward's estimated delivery was December 2025.[^ref-1] In an April 6, 2025 Kickstarter update, Gilhodes reported: "Although 75% of the game is almost finished, the last quarter started well, there is still a lot of work to do." The same update said the English translation by Carole was "moving slowly".[^ref-28][^ref-9] In a Kickstarter update that a forum post dates to August 2025, Gilhodes put the game at about 80% (up from 75%) and wrote: "Muriel Tramis helped me with the screenwriting of the 2nd and 12th, the psychedelic level, which is very heavy."[^ref-33][^ref-34] MobyGames credits Gilhodes with the scenario, graphics, animation and programming, Carole Corvisy with the English translation, Claire Taupin as lead tester, and Butterfly Tea Music for the music.[^ref-6]
+The campaign's "Risks and challenges" section stated that the game, begun in April 2023, "will be finished in a year or a year and a half"; the base reward's estimated delivery was December 2025.[^ref-1] In an April 6, 2025 Kickstarter update, Gilhodes reported: "Although 75% of the game is almost finished, the last quarter started well, there is still a lot of work to do." The same update said the English translation by Carole was "moving slowly".[^ref-28][^ref-9] In an update dated August 12, 2025, Gilhodes put the game at about 80% (up from 75%) and wrote: "Muriel Tramis helped me with the screenwriting of the 2nd and 12th, the psychedelic level, which is very heavy."[^ref-33][^ref-34] MobyGames credits Gilhodes with the scenario, graphics, animation and programming, Carole Corvisy with the English translation, Claire Taupin as lead tester, and Butterfly Tea Music for the music.[^ref-6] On January 21, 2026, Gilhodes reported that the game was finished but that the last level had not been fully tested.[^ref-39] Butterfly Tea's soundtrack, 25 tracks including several marked unused, is on Bandcamp, dated February 6, 2026.[^ref-38]
 
 #### Development Credits
 
@@ -145,12 +145,12 @@ From the Steam and itch.io store listings:[^ref-14][^ref-20]
 | **Graphics** | DirectX 11 compatible |
 | **Languages** | English and French (in-game selection) |
 | **Input** | Mouse |
-| **Save System** | Auto-save per level + manual saves[^ref-1] |
+| **Save System** | Auto-save per level[^ref-24] + one quick-save slot[^ref-35] |
 | **Download** | itch.io build: 497 MB zip |
 
 ### Version History
 
-Builds announced in the Kickstarter updates:[^ref-22]
+Builds announced in the Kickstarter updates and on itch.io:[^ref-22][^ref-37]
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
@@ -164,7 +164,7 @@ Builds announced in the Kickstarter updates:[^ref-22]
 | Update | March 25, 2026 | Steam, itch.io | Fix for an issue that could stop level 14 from starting (Update #17)[^ref-22] |
 | Latest | April 19, 2026 | itch.io | "I put a new version, two small bugs fixed" (developer comment)[^ref-37] |
 
-As of November 12, 2026, the itch.io download list shows "Version 12" for the Windows build,[^ref-20] and the Kickstarter updates tab lists 18 updates.[^ref-22]
+As of December 25, 2026, the itch.io download list shows "Version 12" for the Windows build.[^ref-20] The Kickstarter updates tab listed 18 updates in November 2026.[^ref-22]
 
 ## Legacy
 
@@ -223,7 +223,7 @@ Gilhodes created the visual look of the series and its characters at Coktel Visi
 [^ref-13]: [Kickstarter – Gobliins 6 Update #8: Imminent game release](https://www.kickstarter.com/projects/pierregilhodes/gobliins6/posts/4600616) – February 2, 2026 release announcement
 [^ref-14]: [Steam – GOBLiiNS6](https://store.steampowered.com/app/4293620/GOBLiiNS6/) – store page, publisher Schnibble Productions, user reviews, release date, Windows-only system requirements
 [^ref-15]: [Indie Retro News – GOBLiiNS6](https://www.indieretronews.com/2026/02/gobliins6-retro-classic-gobliiins-are.html) – February 10, 2026 release coverage
-[^ref-16]: [IGDB – GOBLiiNS6](https://www.igdb.com/games/gobliins6) — Internet Games Database entry, PC (Windows) full release (shown as 2/12/2026 in its date display)
+[^ref-16]: [IGDB – GOBLiiNS6](https://www.igdb.com/games/gobliins6) — Internet Games Database entry, PC (Windows) release dated February 13, 2026
 [^ref-18]: [LaunchBox Games Database – GOBLiiNS 6: The Madmen of the Year 1000](https://gamesdb.launchbox-app.com/games/details/435587) — release date February 13, 2026, Windows, max players 1, sequel to GOBLiiNS2
 [^ref-19]: [Adventure Game Studio (engine) – Wikipedia](https://en.wikipedia.org/wiki/Adventure_Game_Studio) — open-source engine for graphic adventure games
 [^ref-20]: [itch.io – GOBLiiNS6](https://pierre-gilhodes.itch.io/gobliins6) — itch.io listing: made with AGS, English/French, 16 levels, $10, rating 5.0 (17 ratings)
@@ -240,7 +240,9 @@ Gilhodes created the visual look of the series and its characters at Coktel Visi
 [^ref-31]: [Gematsu – Gobliiins Collection](https://www.gematsu.com/games/gobliiins-collection) – release May 27, 2026 on PS5, Xbox Series, Switch (Switch 2 August 17, 2026); lists five games, Gobliiins (1991) to Gobliiins 5 (2023); Gobliins 6 not mentioned
 [^ref-32]: [Movies, Games and Tech – Review: Gobliiins Collection](https://moviesgamesandtech.com/2026/11/10/review-gobliiins-collection/) – November 10, 2026: published by Red Art Games; "The Gobliiins Collection does not feature the sixth installment due to its recency."
 [^ref-33]: [Kickstarter – Gobliins 6 Update: GOBLiiNS6 Progress](https://www.kickstarter.com/projects/pierregilhodes/gobliins6/posts/4456688) – "Last time, I was at 75%, now I would say 80%"; "Muriel Tramis helped me with the screenwriting of the 2nd and 12th, the psychedelic level, which is very heavy."
-[^ref-34]: [Planète Aventure forum – Gobliins 6 thread](https://www.planete-aventure.net/forums/viewtopic.php?p=260050) – post of October 4, 2025 refers to Gilhodes's August Kickstarter update saying Muriel Tramis helped write the scenario of levels 2 and 12
+[^ref-34]: [Ulule – GOBLiiNS6 progress](https://www.ulule.com/gobliins6/news/gobliins6-progress-450403/) – August 12, 2025 (in French): "Muriel Tramis m'a aidé sur la scénarisation du 2 et du 12"
 [^ref-35]: [Riot Pixels – Gobliins 6 review, Oleg Zaitsev, July 9, 2026](https://riotpixels.com/gobliins-6-review/) – In Russian; 75%
 [^ref-36]: [Metacritic – GOBLiiNS6 critic reviews](https://www.metacritic.com/game/gobliins6/critic-reviews/) – One critic review: Riot Pixels, 75
-[^ref-37]: [itch.io – GOBLiiNS6 comments](https://pierre-gilhodes.itch.io/gobliins6/comments) – Pierre Gilhodes: "I put a new version, two small bugs fixed."
+[^ref-37]: [itch.io – GOBLiiNS6 comments](https://pierre-gilhodes.itch.io/gobliins6/comments) – Pierre Gilhodes: "I put a new version, two small bugs fixed."; player comments on F5/F7 saving
+[^ref-38]: [Bandcamp – Gobliins 6 OST](https://lightelves.bandcamp.com/album/gobliins-6-ost) – Music by Butterfly Tea / Olivier Renouard; released February 6, 2026
+[^ref-39]: [Ulule – Gobliins 6 news, "Très bientôt"](https://www.ulule.com/gobliins6/news/tres-bientot---466653/) – January 21, 2026 (in French)
