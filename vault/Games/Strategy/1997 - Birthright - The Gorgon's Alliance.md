@@ -10,7 +10,7 @@ series: Birthright
 engine: Nova engine
 protagonist: Regent of Anuire (choice of 34 regents)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-12'
+last_updated: '2026-12-25'
 description: 'Birthright: The Gorgon''s Alliance is a 1997 Sierra strategy game based on TSR''s
   Birthright setting, combining turn-based realm management, real-time battles and first-person adventures.'
 tags: [1990s, birthright, rpg, sierra, strategy]
@@ -18,7 +18,7 @@ aliases: ["games/strategy/1996-birthright-the-gorgon's-alliance"]
 ---
 # Birthright: The Gorgon's Alliance
 
-<small style="color: gray">Last updated: December 12, 2026</small>
+<small style="color: gray">Last updated: December 25, 2026</small>
 
 ## Overview
 
@@ -49,7 +49,7 @@ In the Birthright setting, the gods have died and passed their powers to their d
 
 Birthright operates through three distinct modes. On the strategic map, each turn is divided into three actions covering tasks such as collecting taxes, casting realm spells, hiring lieutenants and conducting diplomacy[^ref-34]. Adventures are played in a first-person view that CGW compared to Hexen and Quake, in which the party explores castles, temples and dungeons[^ref-24]. Battles are fought on terrain represented by a 3 x 5 grid, which GameSpot found "slightly reminiscent of the classic Archon"[^ref-34].
 
-The game supports single-player campaigns against AI opponents and multiplayer for 2-8 players via Internet, LAN, modem or serial connection[^ref-36][^ref-78]; multiplayer is available only in the Windows version[^ref-62]. GameSpy's 2004 retrospective complained that the game "threw so much data at the player it was impossible to get a handle on exactly what the hell was going on"[^ref-20].
+The game supports single-player campaigns against AI opponents and multiplayer for 2-8 players via Internet, LAN, modem or serial connection[^ref-36][^ref-78]; PCGamingWiki and Kiran Welle say multiplayer works only in the Windows version[^ref-62][^ref-65], though MobyGames also lists Internet, IPX and modem play for DOS[^ref-93]. According to Welle, multiplayer games replace the playable battles with quick AI battles, and all players take their turns simultaneously[^ref-65]. GameSpy's 2004 retrospective complained that the game "threw so much data at the player it was impossible to get a handle on exactly what the hell was going on"[^ref-20].
 
 ### Structure and Progression
 
@@ -80,12 +80,12 @@ GameSpot's review said that "at times, Birthright looks like Cacadius Maximus du
 
 ### Modern Assessment
 
-Some later players have been kinder. A 2023 post on Reddit's r/patientgamers suggested readers "imagine Pathfinder: Kingmaker releasing in 1997"[^ref-40], and Collection Chamber called it "essentially three games in one"[^ref-1]. MyAbandonware shows a 4.5/5 rating from 45 votes[^ref-41].
+Some later players have been kinder. A 2023 post on Reddit's r/patientgamers suggested readers "imagine Pathfinder: Kingmaker releasing in 1997"[^ref-40], and Collection Chamber called it "essentially three games in one"[^ref-1].
 
 **Aggregate Scores:**
 - MobyGames critics' average: 67% (26 ratings)[^ref-87]
 - MobyGames players' average: 3.4 out of 5 (19 ratings)[^ref-87]
-- MyAbandonware players' average: 4.5/5 (45 votes)[^ref-41]
+- MyAbandonware players' average: 4.5/5 (46 votes)[^ref-41]
 
 Technical issues persist on modern systems. A 2018 user report said "the game will randomly crash with a 'the memory could not be read from' error during adventures," and because the game cannot be saved during adventures, a crash can cost a lot of progress[^ref-42]. GameSpy's 2004 retrospective was harsh, calling the game "utterly without merit" and saying "players justifiably ignored Birthright: Gorgon's Alliance, which eventually sunk into well-deserved obscurity"[^ref-20].
 
@@ -134,7 +134,7 @@ The Sierra Help Pages say the game was designed for DirectX 2.0 and does not wor
 
 ## Legacy
 
-Despite its mixed reception, Birthright: The Gorgon's Alliance has kept a following among retrogamers[^ref-82]. In spring 1998 Sierra offered it as one of "three complete downloadable games" at www.sierra.com/free, alongside Red Baron and Betrayal at Krondor[^ref-81]. According to Kiran Welle, the game's source code was among the Sierra backup disks Al Lowe sold in 2018, and it appeared on the Internet Archive a year later[^ref-65]. Community projects such as the Birthright Preservation Patch work to fix bugs and improve the Windows version[^ref-66].
+In spring 1998 Sierra offered it as one of "three complete downloadable games" at www.sierra.com/free, alongside Red Baron and Betrayal at Krondor[^ref-81]. According to Kiran Welle, the game's source code was among the Sierra backup disks Al Lowe sold in 2018, and it appeared on the Internet Archive a year later[^ref-47]. Community projects such as the Birthright Preservation Patch work to fix bugs and improve the Windows version[^ref-66].
 
 The game's GOG wishlist entry had 2,102 votes and 278 comments[^ref-86], and one 2023 comment reads "No game scratches this itch, would love to get it on GoG"[^ref-86][^ref-64]. Modern guides cover running the game on Windows 10 and 11, including multiplayer over a LAN[^ref-65].
 
@@ -147,6 +147,10 @@ MobyGames lists the game as included in three compilations: Dragon Stories (2000
 **Purchase / Digital Stores**
 - Not sold on any digital storefront[^ref-65]
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/birthright-the-gorgon-s-alliance) - Community Dreamlist[^ref-64]
+
+**Manuals & Extras**
+
+- [Sierra Help Pages](https://sierrahelp.com/Games/BirthrightHelp.html) - manual, quick reference and character editor[^ref-61]
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/birthright-the-gorgon-s-alliance-cov)[^ref-41]
@@ -171,7 +175,7 @@ MobyGames lists the game as included in three compilations: Dragon Stories (2000
 [^ref-24]: Wayback Machine - Computer Gaming World. "Birthright: The Gorgon's Alliance" review by Gavin Hachiya Wasserman, posted 10/22/97. Accessed October 14, 2026. https://web.archive.org/web/20000816004654/http://www.gamespot.com/strategy/birthrig/review_cgw.html
 [^ref-25]: HonestGamers. "Birthright: The Gorgon's Alliance (PC) Review" by zanzard, January 5, 2008. Accessed October 14, 2026. http://www.honestgamers.com/6679/pc/birthright-the-gorgons-alliance/review.html
 [^ref-33]: Wayback Machine - PC Gamer. "Birthright: The Gorgon's Alliance" review by Keith Sullivan, December 1997. Accessed October 14, 2026. https://web.archive.org/web/20000312052612/http://www.pcgamer.com/reviews/184.html
-[^ref-34]: GameSpot. "Birthright: The Gorgon's Alliance Review" by Gamespot Staff, May 1, 2000. Accessed October 14, 2026. https://www.gamespot.com/reviews/birthright-the-gorgons-alliance-review/1900-2538176/
+[^ref-34]: GameSpot. "Birthright: The Gorgon's Alliance Review" by GameSpot Staff, September 5, 1997. Accessed October 14, 2026. https://www.gamespot.com/reviews/birthright-the-gorgons-alliance-review/1900-2538176/
 [^ref-36]: Wayback Machine - Computer Games Strategy Plus. "Birthright: The Gorgon's Alliance" review by Peter Smith (1997). Accessed October 14, 2026. https://web.archive.org/web/20050511041440/http://www.cdmag.com/articles/003/151/birthright_review.html
 [^ref-40]: Reddit r/patientgamers. "Birthright: The Gorgon's Alliance - The Good, The Bad" (2023). Accessed October 14, 2026. https://www.reddit.com/r/patientgamers/comments/13a3brl/birthright_the_gorgons_alliance_the_good_the_bad/
 [^ref-41]: MyAbandonware. "Birthright: The Gorgon's Alliance." Accessed November 12, 2026. https://www.myabandonware.com/game/birthright-the-gorgon-s-alliance-cov
@@ -190,7 +194,6 @@ MobyGames lists the game as included in three compilations: Dragon Stories (2000
 [^ref-79]: Computer Gaming World #150 (January 1997). "Crystal Ball" sidebar in Scorpia's Adventure/RPG column, p. 145. Accessed October 14, 2026. https://archive.org/details/Computer_Gaming_World_Issue_150/page/n148/mode/2up
 [^ref-80]: Computer Gaming World #153 (April 1997). "Pipeline" release schedule, p. 38 ("Birthright Sierra 4/97"). Accessed October 14, 2026. https://archive.org/details/Computer_Gaming_World_Issue_153/page/n41/mode/2up
 [^ref-81]: InterAction Magazine (Sierra On-Line), Spring 1998 (Issue 34). "WebTrek," p. 92. Accessed October 14, 2026. https://archive.org/details/inter-action-issue-34-spring-1998/page/n93/mode/2up
-[^ref-82]: Wayback Machine - GOG.com Community Wishlist. "Birthright: The Gorgon's Alliance" (captured August 18, 2025). Accessed October 14, 2026. https://web.archive.org/web/20250818080515/https://www.gog.com/wishlist/games/birthright_the_gorgons_alliance
 [^ref-83]: Wikipedia. "Birthright (campaign setting)." Accessed October 14, 2026. https://en.wikipedia.org/wiki/Birthright_(campaign_setting)
 [^ref-84]: Wikipedia. "Diablo: Hellfire." Accessed October 14, 2026. https://en.wikipedia.org/wiki/Diablo:_Hellfire
 [^ref-85]: Sierra Help Pages. "Birthright Updates." Accessed November 12, 2026. https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/BirthrightUpdates.html
@@ -201,3 +204,4 @@ MobyGames lists the game as included in three compilations: Dragon Stories (2000
 [^ref-90]: Wayback Machine - Academy of Adventure Gaming Arts and Design. "1996 Awards, Presented at Origins 1997" (captured February 13, 2009). Accessed December 1, 2026. https://web.archive.org/web/20090213205541/http://www.originsgamefair.com/awards/1996
 [^ref-91]: Wayback Machine - Academy of Adventure Gaming Arts and Design. "1997 Awards, Presented at Origins 1998" (captured May 4, 2009). Accessed December 1, 2026. https://web.archive.org/web/20090504042524/http://www.originsgamefair.com/awards/1997
 [^ref-92]: Computer Gaming World #150 (January 1997). Sierra On-Line advertisement, "Birthright". Accessed December 1, 2026. https://archive.org/details/Computer_Gaming_World_Issue_150/page/n111/mode/2up
+[^ref-93]: MobyGames. "Birthright: The Gorgon's Alliance - Specs." Accessed December 25, 2026. https://www.mobygames.com/game/1410/birthright-the-gorgons-alliance/specs/
