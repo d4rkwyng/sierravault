@@ -2,7 +2,7 @@
 title: Ricochet
 release_year: 2000
 developer: Valve
-designer: [Robin Walker]
+designer: [Unknown]
 publisher: Valve
 genre: FPS
 platforms: [Windows, Mac, Linux]
@@ -12,7 +12,7 @@ protagonist: N/A
 sierra_lineage: Spinoff
 last_updated: '2026-12-25'
 description: Ricochet is a multiplayer disc-throwing arena game developed and published
-  by Valve, released on November 1, 2000 as a free official mod for the Sierra-published
+  by Valve, first released in November 2000 as an official mod for the Sierra-published
   Half-Life and sold on Steam since 2003.
 tags: [2000s, half-life, shooter, sierra]
 ---
@@ -22,7 +22,7 @@ tags: [2000s, half-life, shooter, sierra]
 
 ## Overview
 
-Ricochet is a multiplayer deathmatch game developed and published by Valve and released on November 1, 2000 as a free official modification for Half-Life.[^ref-1][^ref-7][^ref-13][^ref-16] Valve's own company timeline records that with Ricochet, Robin Walker "demonstrates to the mod community how a game can be created quickly and easily with Valve's SDK."[^ref-21] The game was later folded into Half-Life's 1.1.1.0 update, and when Valve moved its GoldSrc games to Steam it became a paid product, with owners of retail Half-Life CD keys receiving it free.[^ref-1]
+Ricochet is a multiplayer deathmatch game developed and published by Valve and first released in November 2000 as an official modification for Half-Life. Steam and most databases date it to November 1, 2000,[^ref-1][^ref-7][^ref-13][^ref-16] while a November 10 preview describes it as a previously unannounced extra in Sierra's retail boxes.[^ref-33] Valve's own company timeline records that with Ricochet, Robin Walker "demonstrates to the mod community how a game can be created quickly and easily with Valve's SDK."[^ref-21] The game was later folded into Half-Life's 1.1.1.0 update, and when Valve moved its GoldSrc games to Steam it became a paid product, with owners of retail Half-Life CD keys receiving it free.[^ref-1]
 
 Players jump between neon-lit platforms suspended above an abyss and throw discs at one another, trying to push opponents off the platforms; horizontal barriers let discs bounce, which gives the game its name.[^ref-13] On Steam the game holds a "Very Positive" rating, with 86% of about 3,000 English-language user reviews positive.[^ref-7]
 
@@ -30,7 +30,7 @@ Steam, SteamDB and MobyGames all list Valve as developer and publisher.[^ref-7][
 
 > [!info]- Game Info
 > **Developer:** [[Valve Corporation|Valve]][^ref-1][^ref-7]
-> **Designer:** Robin Walker[^ref-1][^ref-21]
+> **Designer:** Not credited; Valve's company handbook links the game to Robin Walker[^ref-21]
 > **Publisher:** Valve[^ref-7][^ref-13]
 > **Engine:** GoldSrc[^ref-1]
 > **Platforms:** Windows, Mac, Linux[^ref-7][^ref-22]
@@ -57,7 +57,7 @@ A direct hit that knocks a player off the platform scores 1 point. Each bounce o
 
 ### Maps
 
-Three official maps ship with the game: rc_arena, rc_deathmatch and rc_deathmatch2.[^ref-1] Two are deathmatch maps and one is for duels.[^ref-25]
+Three official maps ship with the game: rc_arena, rc_deathmatch and rc_deathmatch2.[^ref-1][^ref-35] Two are deathmatch maps and one is for duels.[^ref-25] Stomped's November 2000 preview of the retail version counted four: two deathmatch levels, an arena map and a team map.[^ref-33]
 
 ### Powerups
 
@@ -72,24 +72,24 @@ Unused models in the game files point to two cut powerups, "curve" and "visual";
 
 ### Interface and Controls
 
-Ricochet uses GoldSrc's first-person view and Half-Life's standard keyboard-and-mouse controls.[^ref-1][^ref-6] There is no jump key: players jump only by stepping onto the directional pads. Discs cannot be aimed up or down.[^ref-33] The HUD shows a crosshair and three disc markers at the bottom of the screen; a thrown disc appears grayed out until it returns or regenerates.[^ref-6]
+Sources disagree on the view. Stomped's preview and Valve's Erik Johnson describe a third-person game; Johnson said in 2002 that it "was first person project initially, but play-testing taught us that it was more interesting as a third person game."[^ref-33][^ref-35] Wikipedia, PCGamingWiki and the Steam guide call it first-person.[^ref-25][^ref-15][^ref-6] It uses Half-Life's standard keyboard-and-mouse controls.[^ref-6] There is no jump key: players jump only by stepping onto the directional pads. Discs cannot be aimed up or down.[^ref-33] The HUD shows a crosshair and three disc markers at the bottom of the screen; a thrown disc appears grayed out until it returns or regenerates.[^ref-6]
 
 ## Development
 
 ### Origins
 
-Ricochet was a side project by Robin Walker, made to demonstrate how quickly and easily a mod could be built with the Half-Life SDK.[^ref-1][^ref-21] Valve's 2012 Handbook for New Employees lists it in the company timeline for 2000.[^ref-21] The game's source code is part of the Half-Life SDK repository.[^ref-1] Valve's public Half-Life SDK repository on GitHub has a `ricochet` folder, with `cl_dll`, `dlls` and `pm_shared` subfolders.[^ref-30]
+Valve project manager Erik Johnson said in 2002 that Ricochet "started off as a very informal project a few years ago that people were doing after hours."[^ref-35] Valve's 2012 Handbook for New Employees lists it in the company timeline for 2000, saying that Robin Walker used it to show modders how quickly and easily a game could be made with Valve's SDK.[^ref-21] The game's source code is part of the Half-Life SDK repository.[^ref-1] Valve's public Half-Life SDK repository on GitHub has a `ricochet` folder, with `cl_dll`, `dlls` and `pm_shared` subfolders.[^ref-30]
 
 ### Release and Distribution
 
-Valve released Ricochet as a free Half-Life mod on November 1, 2000, the Windows date given by Steam, the Valve Developer Community and MobyGames.[^ref-1][^ref-7][^ref-13] The Cutting Room Floor and PCGamingWiki list November 14, 2000 instead, the date of Sierra's announcement that its Half-Life: Counter-Strike retail box was in stores.[^ref-3][^ref-15][^ref-23] The free release may have come later than November 1: on November 10, Stomped's John Callaham called Ricochet a "new" and "until now, unannounced" mod and wrote that there was "no word from Valve on when or if Ricochet will be released as a free download for owners of Half-Life."[^ref-33] It was later included in Half-Life's 1.1.1.0 update,[^ref-1][^ref-16][^ref-25] which Valve released on June 12, 2002.[^ref-9] The Mac and Linux versions arrived with a 2013 Steam update[^ref-22] that MobyGames, Wikipedia and The Cutting Room Floor date to August 1, 2013.[^ref-13][^ref-16][^ref-3]
+Steam, the Valve Developer Community and MobyGames date Ricochet's Windows release to November 1, 2000.[^ref-1][^ref-7][^ref-13] The Cutting Room Floor and PCGamingWiki list November 14, 2000 instead, the date of Sierra's announcement that its Half-Life: Counter-Strike retail box was in stores.[^ref-3][^ref-15][^ref-23] When it first became a free download is unclear. On November 10, Stomped's John Callaham called Ricochet a "new" and "until now, unannounced" mod and wrote that there was "no word from Valve on when or if Ricochet will be released as a free download for owners of Half-Life."[^ref-33] GameSpot's review of the box, posted November 27, named it among mods "also available free off the Internet".[^ref-34] It was included in Half-Life's 1.1.1.0 update,[^ref-1][^ref-16][^ref-25] which Valve released on June 12, 2002.[^ref-9][^ref-36] Computer and Video Games presented it that day as "a brand new multiplayer mod".[^ref-35] The Mac and Linux versions arrived with a 2013 Steam update[^ref-22] that MobyGames, Wikipedia and The Cutting Room Floor date to August 1, 2013.[^ref-13][^ref-16][^ref-3]
 
 ### Version History
 
 | Version | Date | Notes |
 |---------|------|-------|
-| 1.0 | November 1, 2000 | Free mod release[^ref-1] |
-| Retail | November 2000 | Included in Sierra's Half-Life: Counter-Strike box[^ref-33][^ref-34] |
+| 1.0 | November 1, 2000 | Date given by Steam and databases[^ref-1][^ref-7] |
+| Retail | About November 10, 2000 | Included in Sierra's Half-Life: Counter-Strike box[^ref-33][^ref-34] |
 | Half-Life 1.1.1.0 | June 12, 2002 | Ricochet included in the Half-Life update[^ref-1][^ref-16]; date per Shacknews[^ref-9] |
 | Steam | September 12, 2003 | Standalone Steam release[^ref-13][^ref-18] |
 | Steam update | August 1, 2013 | Mac OS X and Linux support, SteamPipe conversion, Cloud saves[^ref-22][^ref-13] |
@@ -118,13 +118,13 @@ The game files contain a nearly complete female player model, alongside the one 
 
 ### Contemporary Reception
 
-Previewing Ricochet on November 10, 2000, Stomped's John Callaham wrote that it "is not designed for hard core gaming but rather is a simple arcade game akin to last year's Nerf Arena Blast and this year's Laser Arena."[^ref-33] GameSpot's review of the Half-Life: Counter-Strike box named it among the best of the package's extra mods and modes, all "also available free off the Internet."[^ref-34]
+Previewing Ricochet on November 10, 2000, Stomped's John Callaham wrote that it "is not designed for hard core gaming but rather is a simple arcade game akin to last year's Nerf Arena Blast and this year's Laser Arena."[^ref-33] GameSpot's review of the Half-Life: Counter-Strike box listed it among the package's extra mods and modes, "the best of which are also available free off the Internet."[^ref-34]
 
 ### Modern Assessment
 
 On Steam, the game holds a "Very Positive" rating, with 86% of about 3,000 English-language user reviews positive.[^ref-7] SteamDB counts about 6,300 reviews across all languages, 83.2% of them positive.[^ref-32]
 
-The Cutting Room Floor calls it "the undeserved black sheep of Valve's games and their first foray into quirky FPS games, which eventually led to Portal and Portal 2."[^ref-3] Kotaku's Luke Plunkett was blunter in 2012, telling a colleague, "it was shit. So shit, in fact, that on Valve's site the company likes to pretend it never existed."[^ref-11]
+The Cutting Room Floor calls it "the undeserved black sheep of Valve's games and their first foray in quirky FPS games that eventually led to Portal and Portal 2."[^ref-3] Kotaku's Luke Plunkett was blunter in 2012, telling a colleague, "it was shit. So shit, in fact, that on Valve's site the company likes to pretend it never existed."[^ref-11]
 
 ### Cultural Legacy and Memes
 
@@ -196,7 +196,7 @@ Owners of retail Half-Life CD keys registered on Steam receive Ricochet free.[^r
 
 ## References
 
-[^ref-1]: [Valve Developer Community - Ricochet](https://developer.valvesoftware.com/wiki/Ricochet) - Developer/publisher Valve, release date, Robin Walker side project, 1.1.1.0 inclusion, grandfathering of retail Half-Life owners, maps
+[^ref-1]: [Valve Developer Community - Ricochet](https://developer.valvesoftware.com/wiki/Ricochet) - Developer/publisher Valve, release date, 1.1.1.0 inclusion, grandfathering of retail Half-Life owners, maps
 [^ref-2]: [ModDB - Ricochet](https://www.moddb.com/games/ricochet) - Mod database entry and community projects
 [^ref-3]: [The Cutting Room Floor - Ricochet](https://tcrf.net/Ricochet) - "Black sheep" quote, unused powerups and content; lists Sierra Studios as publisher, citing a Sierra news item that doesn't name Ricochet
 [^ref-6]: [Steam Community Guide - Ricochet Master's Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=137883201) - Fan guide (2013, updated 2023): scoring, HUD, Discs of Tron suggestion
@@ -222,3 +222,5 @@ Owners of retail Half-Life CD keys registered on Steam receive Ricochet free.[^r
 [^ref-32]: [SteamDB - Ricochet](https://steamdb.info/app/60/info/) - Developer/publisher Valve, review count (6,302; 83.2% positive), lowest recorded price (-90%)
 [^ref-33]: [Stomped - Half-Life: Ricochet Preview (Wayback, December 2000)](https://web.archive.org/web/20001204134100/http://www.stomped.com/published/jcal973833907_1_1.html) - John "JCal" Callaham, November 10, 2000: preview, and Gabe Newell on the contents of the Counter-Strike retail product
 [^ref-34]: [GameSpot - Half-Life: Counter-Strike review (Wayback, June 2003)](https://web.archive.org/web/20030622195933/http://www.gamespot.com/pc/action/halflifecounterstrike/review.html) - Scott Osborne, posted November 27, 2000; lists Ricochet among the retail package's mods
+[^ref-35]: [Computer and Video Games - Ricochet interview with Valve's Erik Johnson, June 12, 2002 (Wayback)](https://web.archive.org/web/20030113081211/http://www.computerandvideogames.com/news/news_story.php?id=58121) - Origins as an after-hours project, third-person view, maps
+[^ref-36]: [Blue's News, June 12, 2002](https://www.bluesnews.com/cgi-bin/blammo.pl?mode=archive&display=20020612) - Half-Life 1.1.1.0: "This release includes the Ricochet mod"
