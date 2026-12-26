@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-26'
 composer: [Evan Schiller]
 description: Hoyle Battling Ships And War is a 1998 Sierra On-Line compilation for Windows
   pairing Battling Ships, a Battleship variant, with the card game War.
@@ -18,13 +18,13 @@ tags: [1990s, hoyle-s-official-book-of-games, sierra]
 ---
 # Hoyle Battling Ships And War
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Hoyle Battling Ships And War is a two-game compilation released by [[Sierra On-Line]] in 1998, pairing *Battling Ships*, a variant of the naval guessing game Battleship, with the card game War[^ref-1][^ref-23]. Neither game was exclusive to this release: Battling Ships had already appeared in Hoyle Classic Board Games, and War went on to appear in Hoyle Card Games the following year[^ref-1].
+Hoyle Battling Ships And War is a two-game compilation released by [[Sierra On-Line]] in 1998, pairing *Battling Ships*, a variant of the naval guessing game Battleship, with the card game War[^ref-1][^ref-23]. Neither game was new: Battling Ships came from [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]] and War from [[1997 - Hoyle Classic Card Games|Hoyle Classic Card Games]], both released in 1997[^ref-28]. Sierra sold it as a budget title at $14.95, alongside two more two-game sets, *Hearts & Spades* and *Bridge & Euchre*[^ref-29].
 
-The title belongs to Sierra's Hoyle's Official Book of Games line, a series of card, board and puzzle games that Sierra On-Line began in 1989[^ref-18]. It shipped on CD-ROM for Windows 3.1 and Windows 95/98[^ref-2][^ref-13], and supported play against the computer, hot-seat play (War only) and two-player online play under Windows 95[^ref-2].
+The title belongs to Sierra's Hoyle's Official Book of Games line, a series of card, board and puzzle games that Sierra On-Line began in 1989[^ref-18]. It shipped on CD-ROM for Windows 3.1 and Windows 95/98[^ref-2][^ref-13], and supported play against the computer, hot-seat play (War only) and two-player online play of Battling Ships under Windows 95[^ref-2][^ref-24].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]], Inc.[^ref-1]
@@ -43,7 +43,7 @@ As a compilation of a board game and a card game, Hoyle Battling Ships And War h
 
 In Battling Ships, two players each place five ships of different sizes on a 10-by-10 grid and take turns trying to sink the opponent's fleet with missiles. Unlike classic Battleship, the number of missiles fired per turn can be set by the player; by default it depends on how many ships the player has left[^ref-1][^ref-23].
 
-In War, each player starts with 26 cards; both draw, and the higher card takes both. A tied pair declares "war": each player lays three cards face-down and one face-up, and the higher face-up card wins the whole pile. Sierra's version adds three tanks per player that fire at each other as cards are drawn. Losing a war costs a tank, and a player wins either by destroying all the opponent's tanks or by collecting every card[^ref-1][^ref-23].
+In War, each player starts with 26 cards; both draw, and the higher card takes both. A tied pair declares "war": each player lays three cards face-down and one face-up, and the higher face-up card wins the whole pile. Sierra's version adds three tanks per player that fire at each other as cards are drawn. Losing a war costs a tank, and a player wins either by destroying all the opponent's tanks or by collecting every card[^ref-1][^ref-23]. The game's help file also offers shorter contests that end after three, six or nine battles[^ref-30].
 
 ## Gameplay
 
@@ -51,20 +51,20 @@ In War, each player starts with 26 cards; both draw, and the higher card takes b
 
 The game is played with the mouse; there is no controller support and no key remapping[^ref-2]. It runs in a window that adjusts to the desktop resolution, though the actual game area stays at 640x480[^ref-2].
 
-The credits list ten voice actors and dedicated lip-synching staff, so the on-screen characters were voiced and animated[^ref-21].
+The credits list ten voice actors and dedicated lip-synching staff, so the on-screen characters were voiced and animated[^ref-21]. The disc names the twelve opponents as Bart, Elayne, Gax, Harley, Jasper, Langley, Maurice, Miranda, Mrs. O'Shea, Primus, Robin, and the pair Nitro and Terra[^ref-30].
 
 ### Structure and Progression
 
 The game offers two distinct games within a single package:
 
-- **Battling Ships:** Players place five ships on a 10x10 grid, then fire missiles at the opponent's grid. The number of missiles per turn is adjustable and by default tracks the number of surviving ships[^ref-1].
+- **Battling Ships:** Players place five ships on a 10x10 grid, then fire missiles at the opponent's grid. The number of missiles per turn is adjustable and by default tracks the number of surviving ships[^ref-1]. When it does, the aircraft carrier *Nimitz* is worth two shots and every other ship one[^ref-30].
 
 - **War:** A card-comparison game in which the higher card wins each round, ties trigger a "war", and each side's three tanks provide a second victory condition[^ref-1].
 
 Play modes, per PCGamingWiki[^ref-2]:
 - Single-player against the computer
 - Local hot-seat play for 2 players (War only)
-- Online play for 2 players, peer-to-peer, for most games; requires Windows 95. The official multiplayer service is no longer available.
+- Online play for 2 players, peer-to-peer; requires Windows 95. PCGamingWiki says "for most games"; of the two main games, the box promises it only for Battling Ships[^ref-24]. The official multiplayer service is no longer available.
 
 ### Puzzles and Mechanics
 
@@ -83,13 +83,13 @@ No contemporary reviews from gaming publications have been documented for Hoyle 
 - **MobyGames:** no rating (no votes)[^ref-1]
 - **MyAbandonware (Users):** 5/5 from 2 votes (community rating)[^ref-17]
 
-Running the game today takes legacy Windows or emulation. In DOSBox Staging's tracker, the Windows 3.1 executable is listed among Windows 3.1 titles that use PE32-type executables and need a specific CPU setting to avoid crashing[^ref-6].
+Running the game today takes legacy Windows or emulation. In DOSBox Staging's tracker, a program from the disc is listed among Windows 3.1 titles that use PE32-type executables and need a specific CPU setting to avoid crashing[^ref-6].
 
 ## Development
 
 ### Origins
 
-Hoyle Battling Ships And War was developed and published by Sierra On-Line[^ref-1]. Sierra had been publishing the Hoyle series since 1989, and later Hoyle titles saw yearly releases or specialized in particular types of games[^ref-18]. Both halves of this compilation were shared with other Hoyle products: Battling Ships came from Hoyle Classic Board Games and War later reappeared in Hoyle Card Games[^ref-1]. Sierra announced the title in the Spring 1998 issue of its *InterAction* magazine: "Hoyle Battling Ships and War, Hoyle Hearts and Spades, and Hoyle Bridge and Euchre— each for only $14! Containing two complete games, each product features several variations on some of the games: Battling Ships has seven variations"[^ref-27]. The same item says the games were "Internet playable over WON"[^ref-27]. Reviewing Classic Board Games (not this CD), TechnoFILE's Jim Bray described Battleship as "called Battling Ships here, undoubtedly for copyright reasons" and named Battling Ships his favourite game in that collection[^ref-25]. Craig Sorrels's 1998 Kids Domain review of the same collection listed "Chess, Battling Ships, & Chinese Checkers" among its games and noted "three skill levels & 12 opponents, including a bear"[^ref-26].
+Hoyle Battling Ships And War was developed and published by Sierra On-Line[^ref-1]. Sierra had been publishing the Hoyle series since 1989, and later Hoyle titles saw yearly releases or specialized in particular types of games[^ref-18]. Both halves of this compilation came from 1997 collections: Battling Ships from Hoyle Classic Board Games and War from Hoyle Classic Card Games[^ref-28]. An insert in the 1998 jewel case lists the two games under those titles as well[^ref-31]. Sierra announced the title in the Spring 1998 issue of its *InterAction* magazine: "Hoyle Battling Ships and War, Hoyle Hearts and Spades, and Hoyle Bridge and Euchre— each for only $14! Containing two complete games, each product features several variations on some of the games: Battling Ships has seven variations"[^ref-27]. The same item says the games were "Internet playable over WON"[^ref-27]. Reviewing Classic Board Games (not this CD), TechnoFILE's Jim Bray described Battleship as "called Battling Ships here, undoubtedly for copyright reasons"[^ref-25]; Sierra's own help file says that the game "is also known under its trademarked name, Battleship(tm)"[^ref-30]. Bray named Battling Ships a favourite game in that collection[^ref-25]. Craig Sorrels's 1998 Kids Domain review of the same collection listed "Chess, Battling Ships, & Chinese Checkers" among its games and noted "three skill levels & 12 opponents, including a bear"[^ref-26].
 
 ### Production
 
@@ -104,7 +104,7 @@ Jim Love is credited as designer (and with additional sound and music), under ex
 - **Associate Producer:** Robert L. Jerauld
 - **Sr. Software Engineers:** Michael Katz[^ref-8], John Gilmore, Frank T. Hollander
 - **Composer:** Evan Schiller
-- **Script Writers:** Rodney Sherwood (his MobyGames profile lists both script writer and voice actor for this game)[^ref-5]; MobyGames' game credits also list Jeff Hoyt and Allan Batchelder under Script Writers[^ref-21], although Batchelder's own profile lists him as a voice actor for this game[^ref-4]
+- **Script Writers:** Rodney Sherwood (whose MobyGames profile lists both script writer and voice actor for this game)[^ref-5]; MobyGames' game credits also list Jeff Hoyt and Allan Batchelder under Script Writers[^ref-21], although Batchelder's own profile lists him as a voice actor for this game[^ref-4]
 - **Program Manager:** Brick Baldwin[^ref-7]
 - **QA Analysts (selected):** Eric Tangborn[^ref-11], Torsten Reinl[^ref-12], Julie Bazuzi[^ref-10]
 - **Corporate Products Certification:** Beth Quintana[^ref-9]
@@ -140,8 +140,10 @@ Rodney Sherwood is credited as both voice actor and script writer[^ref-5]. MobyG
 
 **System Requirements (Windows 95/98):**[^ref-2]
 - **Operating System:** Windows 95, Windows 98
-- **CPU:** Intel Pentium (minimum)
+- **CPU:** Intel Pentium
 - **RAM:** 16 MB
+
+The disc's README gives the Pentium and 16 MB as recommended, not required. Its minimum is a 486DX-66 with 8 MB on either system, which matches the box[^ref-30][^ref-24].
 
 **Per the retail box (as transcribed by Eli's Software Encyclopedia):**[^ref-24]
 - Requirements for both the Windows 3.1 and Windows 95 versions: 486-66 CPU, 8 MB RAM, 2X CD-ROM, mouse, SVGA 256 colour
@@ -163,21 +165,19 @@ Rodney Sherwood is credited as both voice actor and script writer[^ref-5]. MobyG
 
 ### Technical Issues
 
-A DOSBox Staging issue lists Hoyle Battling Ships And War (executable `cdrom/sigspat.exe`) among Windows 3.1 titles that need `cputype=pentium_slow`; the issue notes[^ref-6]:
+A DOSBox Staging issue lists Hoyle Battling Ships And War (checked on the file `cdrom/sigspat.exe`) among Windows 3.1 titles that need `cputype=pentium_slow`; the issue notes[^ref-6]:
 
 "Some Windows 3.1 game's use PE32-type executables, and these almost always require `cputype=pentium_slow`, otherwise they crash with errors ..."[^ref-6]
 
 **Known Compatibility Issues:**[^ref-6]
-- May crash with `cputype=auto` in DOSBox Staging
-- Use `cputype=pentium_slow` instead
-- Executable file located at `cdrom/sigspat.exe`
+- The issue recommends `cputype=pentium_slow` in place of `cputype=auto`
+- The file it lists, `sigspat.exe`, is Sierra's "SIGS Automated Update" tool; the game itself is `BATTLWAR.EXE`, so whether the game needs the setting is not established[^ref-30]
 
 ### Version History
 
 | Date | Platform | Notes |
 |------|----------|-------|
-| 1998 | Windows 16-bit (Windows 3.x) | Listed as a separate release on MobyGames[^ref-1][^ref-2] |
-| 1998 | Windows (95/98) | Listed as a separate release on MobyGames[^ref-1][^ref-2] |
+| Spring 1998 | Windows 3.1 and 95 (one CD) | New in Sierra's Spring 1998 Buyer's Guide at $14.95, product no. 70415[^ref-29]; on sale at the New York retailer J&R for $12.99 in PC Magazine's May 26, 1998 issue[^ref-32] |
 
 ### Easter Eggs and Trivia
 
@@ -193,7 +193,7 @@ No sales figures for Hoyle Battling Ships And War have been located.
 
 ### Collections
 
-Neither game was exclusive to this release: Battling Ships was previously included in [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]], and War appeared in Hoyle Card Games the following year[^ref-1].
+Neither game was exclusive to this release: Battling Ships was previously included in [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]] and War in [[1997 - Hoyle Classic Card Games|Hoyle Classic Card Games]][^ref-28].
 
 ### Fan Projects
 
@@ -205,7 +205,7 @@ No official hint books or strategy guides for Hoyle Battling Ships And War have 
 
 ### Critical Perspective
 
-Hoyle Battling Ships And War is a minor entry in Sierra's Hoyle line: a small package that reused one game from Hoyle Classic Board Games and preceded the appearance of its other game, War, in the next year's Hoyle Card Games[^ref-1]. Its own touches were a missile-count rule for Battling Ships and a tank-battle layer for War[^ref-1][^ref-23], plus a ten-person voice cast[^ref-21]. It drew no recorded critical coverage[^ref-22].
+Hoyle Battling Ships And War is a minor entry in Sierra's Hoyle line: a small budget package that reused one game each from Hoyle Classic Board Games and Hoyle Classic Card Games[^ref-28]. It offered an adjustable missile count in Battling Ships and a tank battle in War[^ref-1][^ref-23], with a ten-person voice cast[^ref-21]. It drew no recorded critical coverage[^ref-22].
 
 ## Purchase
 
@@ -302,3 +302,8 @@ Hoyle Battling Ships And War is a minor entry in Sierra's Hoyle line: a small pa
 [^ref-25]: [TechnoFILE – "Going to Hoyle in a Handcart" (Jim Bray)](https://www.technofile.com/articles/classicgames.html) – review of Hoyle Classic Board Games, not this CD; used only for Battling Ships' earlier appearance
 [^ref-26]: [Kids Domain – Hoyle Classic Board Games review (Craig Sorrels, 1998; copy on a Kids Domain cover CD, August 1998, via Discmaster)](https://discmaster.textfiles.com/file/19539/K_CD_8_98.iso/kdomain/wwwkid~1.com/review/kdr/hoyle~1.htm) – review of Hoyle Classic Board Games, not this CD; "three skill levels & 12 opponents, including a bear"
 [^ref-27]: [InterAction Issue 34 (Spring 1998) – Internet Archive](https://archive.org/details/inter-action-issue-34-spring-1998) – Sierra's customer magazine, News Notes: announcement of Hoyle Battling Ships and War at $14, seven Battling Ships variations, Internet play over WON
+[^ref-28]: [The Sierra Chest – Hoyle Battling Ships (Wayback Machine, April 20, 2023)](https://web.archive.org/web/20230420022029/https://www.sierrachest.com/index.php?a=games&id=518&title=hoyle-battling-ships&fld=general) – "Battling Ships was originally included among the games of Hoyle Classic Board Games"; "War was originally included among the games of Hoyle Classic Card Games"
+[^ref-29]: [Sierra Buyer's Guide, Spring 1998, p. 18 (Internet Archive)](https://archive.org/details/RetroGamingProductCatalogs) – "New Hoyle Games Only $14.95": Battling Ships and War (#70415 Win CD), Hearts & Spades, Bridge & Euchre
+[^ref-30]: Hoyle Battling Ships and War CD-ROM (Sierra On-Line, 1998) – README, help file and file list on the disc: requirements, War and Battling Ships options, opponents, program names
+[^ref-31]: [eBay listing photographs – Hoyle Battling Ships and War jewel case](https://www.ebay.com/itm/188117512429) – insert, © 1998 Sierra On-Line: Battling Ships listed under Classic Board Games, War under Classic Card Games
+[^ref-32]: [PC Magazine, May 26, 1998 (Internet Archive)](https://archive.org/details/PC-Mag-1998-05-26) – J&R Computer World advertisement: "Hoyle Battling Ships and War by Sierra $12.99"

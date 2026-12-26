@@ -434,7 +434,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1997** — [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]] — Last Updated: 2026-12-23
 - **1997** — [[1997 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Last Updated: 2026-12-10
 - **1997** — [[1997 - Hoyle Poker|Hoyle Poker]] — Last Updated: 2026-12-11
-- **1998** — [[1998 - Hoyle Battling Ships and War|Hoyle Battling Ships And War]] — Last Updated: 2026-12-10
+- **1998** — [[1998 - Hoyle Battling Ships and War|Hoyle Battling Ships And War]] — Last Updated: 2026-12-26
 - **1998** — [[1999 - Hoyle Casino|Hoyle Casino 1999]] — Last Updated: 2026-12-11
 - **1999** — [[1999 - Hoyle Backgammon and Cribbage|Hoyle Backgammon & Cribbage]] — Last Updated: 2026-12-23
 - **1999** — [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]] — Last Updated: 2026-12-23
