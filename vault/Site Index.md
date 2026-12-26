@@ -199,7 +199,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1981** — [[1981 - Crossfire|Crossfire]] — Last Updated: 2026-12-04
 - **1981** — [[1981 - Frogger|Frogger]] — Last Updated: 2026-12-08
-- **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-15
+- **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-26
 - **1981** — [[1981 - Pegasus II|Pegasus II]] — Last Updated: 2026-12-22
 - **1981** — [[1981 - Sabotage|Sabotage]] — Last Updated: 2026-12-25
 - **1981** — [[1981 - Threshold|Threshold]] — Last Updated: 2026-12-04
@@ -522,7 +522,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Jawbreaker
 
-- **1981** — [[1981 - Jawbreaker|Jawbreaker]] — Last Updated: 2026-12-05
+- **1981** — [[1981 - Jawbreaker|Jawbreaker]] — Last Updated: 2026-12-26
 - **1982** — [[1982 - Jawbreaker II|Jawbreaker II]] — Last Updated: 2026-12-07
 
 ## King's Quest
@@ -752,7 +752,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Standalone
 
-- **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-15
+- **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-26
 - **1981** — [[1981 - Softporn Adventure|Softporn Adventure]] — Last Updated: 2026-12-08
 - **1983** — [[1985 - Sierra Championship Boxing|Sierra Championship Boxing]] — Last Updated: 2026-12-05
 - **1983** — [[1983 - Troll's Tale|Troll's Tale]] — Last Updated: 2026-12-14
