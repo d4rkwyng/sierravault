@@ -777,7 +777,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1996** — [[1996 - Stay Tooned!|Stay Tooned!]] — Last Updated: 2026-12-26
 - **1997** — [[1997 - Diablo - Hellfire|Diablo: Hellfire]] — Last Updated: 2026-12-25
 - **2001** — [[2001 - Arcanum|Arcanum: Of Steamworks & Magick Obscura]] — Last Updated: 2026-12-25
-- **2007** — [[2007 - World in Conflict|World in Conflict]] — Last Updated: 2026-12-23
+- **2007** — [[2007 - World in Conflict|World in Conflict]] — Last Updated: 2026-12-26
 
 ## Stellar 7
 
