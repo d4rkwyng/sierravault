@@ -10,7 +10,7 @@ series: Empire Earth
 engine: Titan
 protagonist: Player-controlled Civilization
 sierra_lineage: Sierra Published
-last_updated: '2026-12-14'
+last_updated: '2026-12-26'
 description: Empire Earth is a 2001 real-time strategy game by Stainless Steel Studios that
   spans 500,000 years of human history across fourteen epochs, from the Prehistoric
   Age to a speculative Nano Age.
@@ -18,13 +18,13 @@ tags: [2000s, empire-earth, sierra, strategy]
 ---
 # Empire Earth
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Empire Earth is an ambitious real-time strategy game that spans 500,000 years of human history, from the prehistoric age through a speculative Nano Age in the 22nd century[^ref-3]. Released on November 13, 2001 in the United States[^ref-8], the game was developed by Stainless Steel Studios under the direction of Rick Goodman, who had previously served as lead designer on Age of Empires[^ref-2]. The game features fourteen historical epochs, more than 200 different kinds of units, and 21 predefined civilizations[^ref-3]; GameSpot judged it to have "by far the broadest scope and the greatest breadth of content of any real-time strategy game to date"[^ref-4].
+Empire Earth is an ambitious real-time strategy game that spans 500,000 years of human history, from the prehistoric age through a speculative Nano Age in the 22nd century[^ref-3]. Released on November 13, 2001 in the United States[^ref-8], the game was developed by Stainless Steel Studios under the direction of Rick Goodman, whom the studio's 1998 announcement called the creator and lead designer of Age of Empires[^ref-5]. The game features fourteen historical epochs, more than 200 different kinds of units, and 21 predefined civilizations[^ref-3]; GameSpot judged it to have "by far the broadest scope and the greatest breadth of content of any real-time strategy game to date"[^ref-4].
 
-The game represented Stainless Steel Studios' debut title and their ambitious goal to "become the industry's premier developer in real-time strategy games"[^ref-35]. Building upon the foundation laid by Age of Empires, Empire Earth expanded the scope dramatically while retaining the accessible interface that made its predecessor successful[^ref-5]. IGN noted that anyone familiar with Age of Empires would "hit the ground running in Empire Earth" due to the similar economic model and interface design[^ref-6].
+The game represented Stainless Steel Studios' debut title and their ambitious goal to "become the industry's premier developer in real-time strategy games"[^ref-35]. GameSpot wrote that the game "borrows most" of the controls and interface features of Age of Empires II, so that players of that game "should be able to jump right in"[^ref-4]. IGN noted that anyone familiar with Age of Empires would "hit the ground running in Empire Earth" due to the similar economic model and interface design[^ref-6].
 
 Empire Earth achieved significant commercial success, selling over one million copies worldwide by May 2002[^ref-7]. The game won GameSpy's 2001 PC Game of the Year award[^ref-7][^ref-47] and spawned a franchise that would continue with an expansion pack and sequels[^ref-1].
 
@@ -47,7 +47,7 @@ The **Greek Campaign** opens with two scenarios about the founding of Greek citi
 
 The **English Campaign** "runs from William to Wellington"[^ref-6].
 
-The **German Campaign** "picks up in the First World War and concludes with the realization of Hitler's grand empire"[^ref-6], while the **Russian Campaign** presents a unique fictional future scenario where Soviet Russia reunites under a single banner to conquer the world using advanced robotic technology[^ref-12]. This final campaign showcases the speculative future epochs of the game, featuring a tyrant named Grigor who attempts world domination[^ref-13].
+The **German Campaign** "picks up in the First World War and concludes with the realization of Hitler's grand empire"[^ref-6], while the **Russian Campaign** presents a unique fictional future scenario in which a world-conquering "Novaya Russia" uses advanced robotic technology[^ref-9][^ref-12]. This final campaign showcases the speculative future epochs of the game, featuring a tyrant named Grigor who attempts world domination[^ref-13].
 
 ## Gameplay
 
@@ -93,7 +93,7 @@ Each of the 21 predefined civilizations has its own bonuses and a specific set o
 
 ### Contemporary Reviews
 
-Empire Earth received generally positive reviews upon release, with critics praising its ambitious scope while noting some technical shortcomings. **GameSpy** awarded the game a score of **94/100**[^ref-20] and later named it its 2001 PC Game of the Year[^ref-47]. Its review said "What impresses us the most is the sheer size of it -- each epoch feels fleshed out and playable, and every era has its own nuances, so it's almost like getting 14 games in one"[^ref-20].
+Empire Earth received generally positive reviews upon release, with critics praising its ambitious scope while noting some technical shortcomings. **GameSpy** awarded the game a score of **94/100**[^ref-20] and later named it its 2001 PC Game of the Year[^ref-47]. Its review said "What impresses us the most is the sheer size of it -- each epoch feels fleshed out and playable, and every era has its own nuances, so it's almost like getting 14 games in one"[^ref-20]. Sierra also reported a "Gold Award" from the German magazine PC Action and a "Trophy Award" from the French magazine PC Team[^ref-7].
 
 **IGN** gave Empire Earth an **8.5/10** with an Editor's Choice award, stating it was "ambitious, addictive and more than just a 3D Age of Empires II clone"[^ref-6]. Reviewer Steve Butts observed that "the game lives up to its own ambitions" while acknowledging it "sometimes paints with a very broad brush."[^ref-6]
 
@@ -103,6 +103,8 @@ Empire Earth received generally positive reviews upon release, with critics prai
 
 **G4 TV** scored the game **60/100**, describing it as "the most ambitious and complicated real-time strategy game ever made," noting this would "make it a joy to devout fans of the genre, but an overwhelming mess to everyone else"[^ref-20].
 
+IGN's reviewer regretted that the campaigns represent nothing of "the 1300 years between the death of Alexander the Great and the Battle of Hastings. Where's Rome? Where's Charlemagne?"[^ref-6] Julius Caesar and Charlemagne do appear in the game as Dark Age heroes[^ref-3].
+
 ### Modern Assessment
 
 The game holds a **Metacritic score of 81/100** based on 23 critic reviews, with a user score of **8.3/10** from 219 ratings[^ref-20].
@@ -110,7 +112,7 @@ The game holds a **Metacritic score of 81/100** based on 23 critic reviews, with
 **Aggregate Scores:**
 - **Metacritic:** 81/100 (23 reviews)[^ref-20]
 - **GameRankings:** 82%[^ref-2]
-- **MobyGames Critics:** 83%[^ref-1]
+- **MobyGames Critics:** 83%[^ref-63]
 - **IMDb:** 8.0/10 (392 ratings)[^ref-23]
 - **GOG.com Users:** 4.4/5 (1,469 reviews)[^ref-24]
 
@@ -134,7 +136,7 @@ Goodman hand-picked talented designers, artists, and programmers for the develop
 
 The game appeared at E3 2000 and E3 2001, and a beta test was released in early August 2001[^ref-2]. Later that month IGN was told the game was "pretty much in final QA"[^ref-26].
 
-One of Goodman's most ambitious features was "interactive unpredictability," which he described as including "earthquakes, plagues, tax revolts, religious persecution, famine, pollution, civil war, global warming and nuclear disasters, among other natural and manmade events" that would "impact a player's empire both directly and indirectly"[^ref-5].
+In the May 1998 announcement Goodman said he was particularly excited about a planned feature called "interactive unpredictability": "Earthquakes, plagues, tax revolts, religious persecution, famine, pollution, civil war, global warming and nuclear disasters, among other natural and manmade events will impact a player's empire both directly and indirectly"[^ref-5]. In the released game, earthquakes and plagues are among the calamities a Prophet can cast[^ref-3][^ref-19].
 
 **Development Credits:**[^ref-27]
 - **Game Design:** Jon Alenson, Rick Goodman
@@ -155,7 +157,7 @@ Press material of May 1998 describes Rick Goodman as "the president of Stainless
 
 The Titan engine renders fully 3D environments through Direct3D 7[^ref-51]. Designer Jon Alenson told IGN, "Our gigantic map takes a standard unit twenty minutes or half an hour to walk across"[^ref-26].
 
-The game utilized the Miles Sound System by RAD Game Tools for audio and Bink Video for cutscenes[^ref-27][^ref-51]. The engine was designed with photo-realistic graphics rendered from an isometric perspective[^ref-5], though structures were not fully rendered except for walls and docks[^ref-9].
+The game utilized the Miles Sound System by RAD Game Tools for audio and Bink Video for cutscenes[^ref-27][^ref-51]. The May 1998 announcement promised "photo-realistic graphics" and an isometric view[^ref-5]; in the finished game, structures were not fully rendered except for walls and docks[^ref-9].
 
 ### Technical Specifications
 
@@ -177,29 +179,32 @@ The game utilized the Miles Sound System by RAD Game Tools for audio and Bink Vi
 
 ### Cut Content
 
-A **Global Ranking System** was originally planned and even described on the box of the European release, but was never implemented[^ref-29]. IGN's reviewer regretted that the campaigns represent nothing of "the 1300 years between the death of Alexander the Great and the Battle of Hastings. Where's Rome? Where's Charlemagne?"[^ref-6] Julius Caesar and Charlemagne do appear in the game as Dark Age heroes[^ref-3].
+A **Global Ranking System** was originally planned and even described on the box of the European release, but was never implemented, according to a user-submitted note on GameFAQs[^ref-62]. Another note there says an early build had a unit that could plant mines on the map[^ref-62].
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | November 13, 2001 | Windows | US initial release[^ref-8] |
-| 1.0 | November 16, 2001 | Windows | Worldwide release[^ref-8] |
-| 1.0 | November 23, 2001 | Windows | EU release[^ref-29] |
+| 1.0 | November 13, 2001 | Windows | US initial release, suggested price $49.99[^ref-8] |
+| 1.0.4.0 | November 13, 2001 | Windows | Update required for online play[^ref-61] |
+| 1.0 | November 16, 2001 | Windows | Date Sierra announced for the start of shipments outside the US[^ref-8] |
+| 1.0 | November 21, 2001 | Windows | German release[^ref-59] |
+| 1.0 | November 23, 2001 | Windows | EU release[^ref-29]; MobyGames gives this date for France and the Nordic countries[^ref-59] |
+| 1.0 | November 30, 2001 | Windows | UK release[^ref-59] |
 | 1.0 | April 12, 2002 | Windows | Japan release[^ref-29] |
-| 2.0 | December 2002 | Windows | Update from v1.0.4.0; brings difficulty options in line with The Art of Conquest[^ref-46] |
+| 2.0 | December 2002 | Windows | Update from v1.0.4.0[^ref-46]; adds multiplayer functions and options to raise or lower the difficulty of the single-player campaigns[^ref-61] |
 | Gold Edition | 2003 (GameFAQs gives March 6; Steam and Wikipedia give May 6) | Windows | Includes Art of Conquest[^ref-29][^ref-48][^ref-54] |
-| 1.0 | 2003 | Windows | German release published by Novitas Publishing GmbH[^ref-59] |
+| 1.0 | 2003 | Windows | German budget release published by Novitas Publishing GmbH[^ref-59] |
 | 1.0 | January 13, 2006 | Windows | UK release published by Mastertronic Games Ltd.[^ref-59] |
 | GOG Release | July 16, 2009 | Windows | Digital distribution[^ref-30] |
 | GOG v1 (game v2.0.0) | November 29, 2018 | Windows | GOG internal update: improved compatibility with newer systems[^ref-30][^ref-31] |
 | GOG v2 | November 28, 2024 | Windows | Updated GOG DirectX wrapper, fixed launch crashes, verified Windows 10 and 11 compatibility[^ref-30][^ref-31] |
 | GOG v3 | December 11, 2024 | Windows | Fixed multiplayer lobby[^ref-30][^ref-31] |
-| Steam Release | May 26, 2026 | Windows | SteamDB lists a Steam release date of 26 May 2026[^ref-58]; Gold Edition, published by Rebellion; includes The Art of Conquest[^ref-48][^ref-55] |
+| Steam Release | May 26, 2026 | Windows | First release on Steam[^ref-60]; Gold Edition, published by Rebellion; includes The Art of Conquest[^ref-48][^ref-55] |
 
 ### Technical Issues
 
-The game has experienced various compatibility issues with modern operating systems. GameSpot noted that pathfinding "isn't quite perfect", with units sometimes "taking detours from point A to point B"[^ref-4]. MobyGames user reviews complain that "this AI cheats so much" with free resource deliveries, that the screen jumps back when alt-selecting a team, that planes "fly around in circles", and that AA guns proved ineffective against an atomic bomber[^ref-1].
+The game has experienced various compatibility issues with modern operating systems. GameSpot noted that pathfinding "isn't quite perfect", with units sometimes "taking detours from point A to point B"[^ref-4]. MobyGames user reviews complain that "this AI cheats so much" with free resource deliveries, that the screen jumps back when alt-selecting a team, that planes "fly around in circles", and that AA guns proved ineffective against an atomic bomber[^ref-63].
 
 The GOG.com release has addressed many compatibility issues through DirectX wrapper updates and stability validation for Windows 10 and 11[^ref-31]. Users may experience black blocks in The Art of Conquest main menu, which can be resolved by switching to Direct3D Hardware TnL renderer in video options[^ref-31].
 
@@ -214,7 +219,7 @@ Empire Earth includes numerous cheat codes accessible through the in-game chat w
 - **"brainstorm"** – Fast Build
 - **"coffee train"** – Restores Health of Player Units
 
-Prophet units yell different Latin phrases depending on the epoch: "Deus vult!" (God wills it) from Copper Age to Dark Age and Industrial Age onwards, while Dark Age to Industrial Age Prophets yell "Deus absconditus!" (the hidden God)[^ref-19].
+Prophet units yell different Latin phrases depending on the epoch: "Deus vult!" (God wills it) from Copper Age to Dark Age and Industrial Age onwards, while Dark Age to Industrial Age Prophets yell "Deus abscondicus!" (the wiki's spelling; it translates this as "the hidden God")[^ref-19].
 
 The Cutting Room Floor notes the game "is full of references to unused items"[^ref-33], and voice work includes David J. Fielding, known for his work on Power Rangers[^ref-9].
 
@@ -235,7 +240,7 @@ Voice credits are from MobyGames[^ref-27].
 
 ### Sales and Commercial Impact
 
-Empire Earth was a commercial success, selling over one million units worldwide by 2002[^ref-7]. In the United States alone, the game sold 390,000 copies generating $16.7 million in revenue by August 2006, ranking as the 41st best-selling computer game in the US from January 2000 to August 2006[^ref-2].
+Empire Earth was a commercial success, selling over one million units worldwide by May 2002[^ref-7]. Rebellion, the current publisher, puts sales at over 2 million by the time Empire Earth II was released in 2005[^ref-60]. In the United States alone, the game sold 390,000 copies generating $16.7 million in revenue by August 2006, ranking as the 41st best-selling computer game in the US from January 2000 to August 2006[^ref-2].
 
 The game earned a Silver award from ELSPA for sales exceeding 100,000 copies in the United Kingdom, a Gold prize in Spain for 40,000 sales in its first year, and sold 110,000 units in France by March 2005[^ref-2].
 
@@ -256,7 +261,7 @@ Empire Earth was released in several compilation editions:
 
 ### Steam Relaunch (2026)
 
-Empire Earth Gold Edition returned to sale on Steam in late May 2026. SteamDB lists a Steam release date of 26 May 2026[^ref-58]. PC Games Hardware reported on May 27, 2026 that the Gold Edition, which includes The Art of Conquest, was available on Steam "ab sofort" (from now on) for 6 euros[^ref-55]. GamingOnLinux, also on May 27, 2026, noted that none of the Steam releases appeared to have been updated, that official online support had ended, and that community patches (empireearth.eu for the first game) could restore online play; it listed Empire Earth as "Playable" on Steam Deck[^ref-56].
+On May 26, 2026 Rebellion announced that the Empire Earth series was "now available on Steam for the first time ever"[^ref-60]. SteamDB lists the same release date for the Gold Edition[^ref-58]. PC Games Hardware reported on May 27, 2026 that the Gold Edition, which includes The Art of Conquest, was available on Steam "ab sofort" (from now on) for 6 euros[^ref-55]. GamingOnLinux, also on May 27, 2026, noted that none of the Steam releases appeared to have been updated, that official online support had ended, and that community patches (empireearth.eu for the first game) could restore online play; it listed Empire Earth as "Playable" on Steam Deck[^ref-56].
 
 ### Mobile Version
 
@@ -355,4 +360,8 @@ Critics split on whether the game's scale was a strength. GameSpot warned that "
 [^ref-56]: [GamingOnLinux – Empire Earth 1, 2 and 3 arrive on Steam](https://www.gamingonlinux.com/2026/05/classic-strategy-games-empire-earth-1-2-3-arrive-on-steam/page=1/) – May 27, 2026; no apparent updates, official online support ended, community patches, Steam Deck "Playable"
 [^ref-57]: [GamesIndustry.biz – WonderPhone announces Empire Earth](https://www.gamesindustry.biz/wonderphone-announces-empire-earth-a-made-for-mobile-version-of-the-best-selling-pc-strategy-game-from-vivendi-universal-games) – October 14, 2005 announcement of the Java mobile version
 [^ref-58]: [SteamDB – Empire Earth Gold Edition](https://steamdb.info/app/254760/info/) – Steam release date 26 May 2026
-[^ref-59]: [MobyGames – Empire Earth releases](https://www.mobygames.com/game/5374/empire-earth/releases/) – regional releases: Novitas Publishing GmbH (Germany, 2003), Mastertronic Games Ltd. (UK, January 13, 2006)
+[^ref-59]: [MobyGames – Empire Earth releases](https://www.mobygames.com/game/5374/empire-earth/releases/) – regional releases: Germany (November 21, 2001), France and the Nordic countries (November 23), UK (November 30); Novitas Publishing GmbH (Germany, 2003), Mastertronic Games Ltd. (UK, January 13, 2006)
+[^ref-60]: [Rebellion – Empire Earth: Classic strategy series is now available on Steam](https://rebellion.com/empire-earth-classic-strategy-series-is-now-available-on-steam/) – May 26, 2026; "for the first time ever"; "over 2 million copies sold by the time Empire Earth II was released in 2005"
+[^ref-61]: [The Sierra Help Pages – Empire Earth Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/EmpireEarthUpdates.html) – 1.0.4.0 update (November 13, 2001) and Update 2.0 descriptions
+[^ref-62]: [GameFAQs – Empire Earth Trivia](https://gamefaqs.gamespot.com/pc/376328-empire-earth/trivia) – user-submitted notes on the Global Ranking System and a mine-laying unit in an early build
+[^ref-63]: [MobyGames – Empire Earth Reviews](https://www.mobygames.com/game/5374/empire-earth/reviews/) – critic average 83%; player reviews
