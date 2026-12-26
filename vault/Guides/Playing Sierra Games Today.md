@@ -1,11 +1,11 @@
 ---
 title: "Playing Sierra Games Today"
 type: guide
-last_updated: "2026-12-15"
+last_updated: "2026-12-26"
 ---
 # Playing Sierra Games Today
 
-<small style="color: gray">Last updated: December 15, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 A guide to running Sierra's classic games on modern computers and handhelds. Whether you're revisiting childhood favorites or discovering these adventures for the first time, this guide will get you playing. Store contents, prices and ScummVM support levels can change.
 
@@ -183,7 +183,7 @@ install
 
 - **Check SierraHelp** — [SierraHelp.com](https://sierrahelp.com/) offers game installers, patches and technical help for running Sierra games on modern PCs[^ref-4]
 - **Joystick calibration** — Flight sims need calibration; use `[joystick]` section in config
-- **CPU cycles** — Adjust `cpu_cycles=` if games run too fast or slow (since DOSBox Staging 0.82.0 the legacy `cycles=` setting still works "for backward compatibility")[^ref-47]
+- **CPU cycles** — If a game runs too fast or slow, change its speed with the hotkeys described under [[#Speed Problems]]. The `[cpu]` section has two settings: `cpu_cycles` for real-mode games (default 3000) and `cpu_cycles_protected` for protected-mode games (default 60000)[^ref-64] (since DOSBox Staging 0.82.0 the legacy `cycles=` setting still works "for backward compatibility")[^ref-47]
 - **Sound configuration** — Run `INSTALL.EXE` or `SETUP.EXE` in games to configure audio
 
 ---
@@ -233,10 +233,12 @@ Prices are US list prices.
 | [Freddy Pharkas: Frontier Pharmacist](https://www.gog.com/en/game/freddy_pharkas_frontier_pharmacist) | Freddy Pharkas[^ref-59] | $5.99 |
 | [Codename: ICEMAN](https://www.gog.com/en/game/codename_iceman) | Code-Name: Iceman[^ref-60] | $5.99 |
 
+GOG also sells these Sierra strategy, simulation and adventure titles, all for Windows: [Caesar](https://www.gog.com/en/game/caesar) ($5.99), [Caesar II](https://www.gog.com/en/game/caesar_ii) ($5.99), [Caesar 3](https://www.gog.com/en/game/caesar_3) ($5.99), [Caesar IV](https://www.gog.com/en/game/caesar_iv) ($9.99), [Pharaoh + Cleopatra](https://www.gog.com/en/game/pharaoh_cleopatra) ($9.99), [Zeus + Poseidon](https://www.gog.com/en/game/zeus_poseidon) ($9.99), [Lords of the Realm: Royal Edition](https://www.gog.com/en/game/lords_of_the_realm_royal_edition) ($5.99), [Lords of the Realm 3](https://www.gog.com/en/game/lords_of_the_realm_3) ($5.99), [Red Baron Pack](https://www.gog.com/en/game/red_baron_pack) ($9.99), [MissionForce: CyberStorm](https://www.gog.com/en/game/missionforce_cyberstorm) ($5.99), [SWAT 3: Tactical Game of the Year Edition](https://www.gog.com/en/game/swat_3_tactical_game_of_the_year_edition) ($9.99), [Lighthouse: The Dark Being](https://www.gog.com/en/game/lighthouse_the_dark_being) ($5.99) and the [Gobliiins pack](https://www.gog.com/en/game/gobliiins_pack) ($5.99).[^ref-66] The [[Buying Guide]] has more.
+
 ### GOG Caveats
 
 - **King's Quest I remake missing** — GOG's King's Quest 1+2+3 "Includes the original King's Quest", not the 1990 SCI remake[^ref-5]
-- **Windows-only installers** — For macOS, run the game data in ScummVM instead
+- **Windows-only installers** — On macOS or Linux, unpack the installer with innoextract, or run it under Wine, and add the game folder to ScummVM[^ref-65]. This only works for games ScummVM supports: Quest for Glory V, Mask of Eternity, Gabriel Knight 3, SWAT 2 and Shivers II are not on its compatibility list[^ref-1]
 - **Bundled emulator versions** — GOG may bundle an older ScummVM or DOSBox than the current release; update manually if needed
 
 ---
@@ -245,7 +247,7 @@ Prices are US list prices.
 
 ### King's Quest I remake on Steam
 
-According to a 2013 review, the King's Quest I in Steam's King's Quest Collection is the updated 1990 version, which GOG's pack lacks; Steam's own description names only "Quest for the Crown" and does not state a year.[^ref-31][^ref-28] PCGamingWiki lists both the EGA and VGA versions of Space Quest I in the Space Quest Collection; GOG's Space Quest 1+2+3 now has both too.[^ref-29][^ref-14]
+According to a 2009 Gamezebo review, the King's Quest I in Steam's King's Quest Collection is the updated 1990 version, which GOG's pack lacks; Steam's own description names only "Quest for the Crown" and does not state a year.[^ref-31][^ref-28] PCGamingWiki lists both the EGA and VGA versions of Space Quest I in the Space Quest Collection; GOG's Space Quest 1+2+3 now has both too.[^ref-29][^ref-14]
 
 ### Available on Steam
 
@@ -256,10 +258,11 @@ US prices:[^ref-28]
 - [Police Quest Collection](https://store.steampowered.com/app/494740/) — $9.99
 - [Gabriel Knight: Sins of the Fathers](https://store.steampowered.com/app/495700/), [The Beast Within](https://store.steampowered.com/app/496760/) and [Gabriel Knight 3](https://store.steampowered.com/app/497360/) — sold separately, $5.99 each
 - [Phantasmagoria](https://store.steampowered.com/app/501990/) ($9.99) and [Phantasmagoria 2](https://store.steampowered.com/app/501970/) ($5.99) — sold separately
+- [Police Quest: SWAT](https://store.steampowered.com/app/560350/), [SWAT 2](https://store.steampowered.com/app/607120/) and [Caesar 3](https://store.steampowered.com/app/517790/) — $5.99 each; [Pharaoh + Cleopatra](https://store.steampowered.com/app/564530/) — $9.99
 
 ### Running Steam Games with ScummVM
 
-Steam versions can be extracted and run with ScummVM for better features:
+The data files of Steam versions can be used with ScummVM, if ScummVM supports the game:
 1. Right-click game in Steam library
 2. Select "Manage" → "Browse local files"
 3. In ScummVM, click **Add Game** and select the folder that holds the game's data files[^ref-41]
@@ -290,7 +293,7 @@ Windows games from 1995–2000 often need special handling. (Gabriel Knight 2 an
 
 **Option 1: dgVoodoo2 (for 3D games)**
 [dgVoodoo2](http://dege.freeweb.hu/dgVoodoo2/) implements Glide 2.11–3.1 and DirectX 1–7 (plus Direct3D 8.1/9) on modern Direct3D:[^ref-6]
-1. Download dgVoodoo2 (v2.87.6, released October 25, 2026)[^ref-46]
+1. Download dgVoodoo2 (v2.87.8, released December 18, 2026)[^ref-46]
 2. Copy the 32-bit DLLs from the `MS\x86` folder (D3D8, D3D9, D3DImm, DDraw), or from `3Dfx\x86` for Glide games, into the game folder; the DirectX DLLs only work as a local installation in the game's folder, never in a system folder[^ref-46][^ref-45][^ref-44]
 3. Run dgVoodooCpl.exe (the dgVoodoo Control Panel) to configure[^ref-44]
 
@@ -321,7 +324,7 @@ For stubborn titles, run Windows 98/XP in:
 **For DOSBox Games:**
 - Install DOSBox Staging via Flathub (`io.github.dosbox-staging`)[^ref-38]
 - RetroDECK runs DOS games through RetroArch's DOSBox Pure core[^ref-43]
-- GOG/Steam installers work via Proton
+- Windows games bought on Steam run through Proton, Valve's compatibility layer
 
 ### macOS
 
@@ -368,10 +371,11 @@ Many Sierra games use copy protection requiring the physical manual.
 ### Speed Problems
 
 **Game Too Fast:**
-- In DOSBox Staging: Lower the `cpu_cycles` value (try `cpu_cycles=10000`)[^ref-47]
+- In DOSBox Staging: press Ctrl+F11 (Cmd+F11 on macOS) to lower the speed while playing. When it feels right, save the number shown in the window's title bar as `cpu_cycles` (real-mode games) or `cpu_cycles_protected` (protected-mode games)[^ref-64]
+- To tell which kind a game is, look at the title bar before changing anything: with default settings it shows 3000 for real mode and 60,000 for protected mode[^ref-64]
 
 **Game Too Slow:**
-- In DOSBox Staging: Increase the `cpu_cycles` value or use `cpu_cycles=max`[^ref-47]
+- In DOSBox Staging: press Ctrl+F12 (Cmd+F12 on macOS) to raise the speed, then save the value the same way. The manual advises the lowest value that runs the game well, because going higher "only increases the chance of audio glitches"[^ref-64]
 - Check that you're using 64-bit emulator versions
 
 ### Graphics Issues
@@ -393,7 +397,7 @@ Many Sierra games use copy protection requiring the physical manual.
 | Store | Pros | Cons |
 |-------|------|------|
 | **GOG.com** | DRM-free, includes manuals, pre-configured | KQ1 pack lacks the 1990 remake; mostly Windows-only |
-| **Steam** | KQ Collection's KQ1 is reported to be the 1990 remake (per a 2013 review) | May need Proton/extraction |
+| **Steam** | KQ Collection's KQ1 is reported to be the 1990 remake (per a 2009 review) | May need Proton/extraction |
 | **Xbox Game Pass** | Retro Classics app, made with Antstream Arcade, with Activision-owned classics. Sierra titles added so far include Space Quest I, II and III, Caesar, Conquests of Camelot, Gabriel Knight: Sins of the Fathers, Code-Name: Iceman, Police Quest II, Rise of the Dragon, and Dynamix's Willy Beamish and Heart of China[^ref-32][^ref-33][^ref-61][^ref-62][^ref-63] | Streaming only, limited selection |
 
 ### Physical Copies
@@ -469,7 +473,7 @@ If you want enhanced versions of classic games:
 [^ref-28]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100/) — "Seven classic games in one collection"; $19.99. Other prices from the Steam store pages linked in the list (Space Quest Collection $19.99; QFG 1-5 and Police Quest Collection $9.99; GK1–3 $5.99 each; Phantasmagoria $9.99; Phantasmagoria 2 $5.99)
 [^ref-29]: [PCGamingWiki – Space Quest I: Roger Wilco in The Sarien Encounter](https://www.pcgamingwiki.com/wiki/Space_Quest_I:_Roger_Wilco_in_The_Sarien_Encounter) — Steam Space Quest Collection: "EGA and VGA versions"; GOG space_quest_1_2_3: EGA and VGA versions
 [^ref-30]: [PCGamingWiki – King's Quest: Quest for the Crown](https://www.pcgamingwiki.com/wiki/King%27s_Quest) — Steam King's Quest Collection: "Comes bundled with all other King's Quest games (excluding King's Quest 8)"
-[^ref-31]: [Gamezebo – King's Quest I review (Wayback, 2013)](http://web.archive.org/web/20131113034647/http://www.gamezebo.com:80/games/kings-quest-i-quest-crown/review) — "The version of King's Quest included in the King's Quest Collection is an updated version from 1990"
+[^ref-31]: [Gamezebo – King's Quest I review, August 6, 2009 (Wayback, November 13, 2013)](http://web.archive.org/web/20131113034647/http://www.gamezebo.com:80/games/kings-quest-i-quest-crown/review) — "The version of King's Quest included in the King's Quest Collection is an updated version from 1990"
 [^ref-32]: [IGN – Microsoft Announces Retro Classics With Game Pass](https://www.ign.com/articles/microsoft-announces-retro-classics-with-game-pass-kicks-things-off-with-over-50-activision-games-from-the-80s-and-90s) — May 21, 2025: "a collaboration with Antstream Arcade to bring a collection of over 50 classic Activision games"
 [^ref-33]: [TrueAchievements – Retro Classics September 2025 update](https://www.trueachievements.com/news/xbox-game-pass-retro-classics-september-2025) — "adds four more games to the streaming service, including the two Space Quest titles"
 [^ref-34]: [AGD Interactive – Games](https://www.agdinteractive.com/games/games.html) — "AGDI's King's Quest I remake was the first since 1990"; homepage news: "King's Quest III Redux Released", "Quest for Glory II v2.0 released", previous remake "King's Quest II: Romancing the Stones"
@@ -484,7 +488,7 @@ If you want enhanced versions of classic games:
 [^ref-43]: [RetroDECK Wiki – RetroArch general guide](https://retrodeck.readthedocs.io/en/latest/wiki_multi_emulator_guides/retroarch/retroarch-guide/) — DOS system mapped to the DOSBox Pure core
 [^ref-44]: [dgVoodoo2 – General Readme](http://dege.freeweb.hu/dgVoodoo2/ReadmeGeneral/) — "you can either use dgVoodoo Control Panel (dgVoodooCpl) or edit it manually"; "For native usage you always need the 32bit (x86) version dlls"
 [^ref-45]: [dgVoodoo2 – DirectX Readme](http://dege.freeweb.hu/dgVoodoo2/ReadmeDirectX/index.html) — "NEVER COPY DDRAW.DLL, D3D8.DLL and D3D9.DLL INTO SYSTEM FOLDERS!! ALWAYS USE A LOCAL INSTALLATION FOR A GAME!"; dgVoodoo's d3dimm.dll holds Direct3D up to version 7
-[^ref-46]: [dgVoodoo2 – Release 2.87.6 (GitHub)](https://github.com/dege-diosg/dgVoodoo2/releases/tag/2.87.6) — released 25 Oct 2026; the dgVoodoo2_87_6.zip archive holds dgVoodooCpl.exe, MS/x86 (D3D8.dll, D3D9.dll, D3DImm.dll, DDraw.dll) and 3Dfx/x86 (Glide DLLs)
+[^ref-46]: [dgVoodoo2 – Release 2.87.8 (GitHub)](https://github.com/dege-diosg/dgVoodoo2/releases/tag/v2.87.8) — released 18 Dec 2026; the dgVoodoo2_87_8.zip archive holds dgVoodooCpl.exe, MS/x86 (D3D8.dll, D3D9.dll, D3DImm.dll, DDraw.dll) and 3Dfx/x86 (Glide DLLs)
 [^ref-47]: [DOSBox Staging – 0.82.0 release notes](https://www.dosbox-staging.org/download/release-notes/0.82.0/) — "cpu_cycles — Global or real mode only cycles setting"; "The legacy cycles setting is still available for backward compatibility with existing configs"
 [^ref-48]: [Apple Support – Safely open apps on your Mac](https://support.apple.com/en-us/102445) — "Open System Settings. Click Privacy & Security, scroll down, and click the Open Anyway button"
 [^ref-49]: [GOG – The Colonel's Bequest](https://www.gog.com/en/game/the_colonels_bequest) — US price $5.99; Windows
@@ -502,3 +506,6 @@ If you want enhanced versions of classic games:
 [^ref-61]: [TrueAchievements – Retro Classics December 2025](https://www.trueachievements.com/news/xbox-game-pass-retro-classics-december-2025) — "Codename: Iceman — Amiga (1990)"; "Police Quest II: The Vengeance — Amiga"
 [^ref-62]: [TrueAchievements – Retro Classics January 2026](https://www.trueachievements.com/news/xbox-game-pass-retro-classics-january-2026) — "Rise of the Dragon — Amiga (1990)"; Dynamix's "The Adventures of Willy Beamish and Heart of China" named as other Retro Classics; the September 2025 article (ref-33) lists Space Quest: The Sarien Encounter and Space Quest III and notes Space Quest II was already available
 [^ref-63]: [Multiplayer.it – Retro Classics adds 7 games](https://multiplayer.it/notizie/la-libreria-di-retro-classics-per-game-pass-si-arricchisce-di-7-giochi.html) — lists "Caesar (1992) - Amiga", "Conquests of Camelot: The Search for the Grail (1990) - Amiga" and "Gabriel Knight: Sins of the Fathers (1993) - MS DOS"
+[^ref-64]: [DOSBox Staging 0.83 manual – CPU](https://www.dosbox-staging.org/0.83/manual/system/cpu/) — real-mode and protected-mode cycle settings and defaults; Ctrl+F11 and Ctrl+F12 hotkeys; title-bar value
+[^ref-65]: [ScummVM documentation – Game files](https://docs.scummvm.org/en/latest/use_scummvm/game_files.html) — "for GOG.com games, use innoextract to unpack game files from the installer without actually running it"; Wine as the alternative
+[^ref-66]: [GOG – game catalogue](https://www.gog.com/en/games) — US list prices, December 26, 2026

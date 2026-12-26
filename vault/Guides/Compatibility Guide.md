@@ -1,11 +1,11 @@
 ---
 title: "Patch & Compatibility Guide"
 type: guide
-last_updated: "2026-12-10"
+last_updated: "2026-12-26"
 ---
 # Patch & Compatibility Guide
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 This guide highlights essential fixes, installers, and configuration tips for running Sierra-era games on modern systems. Combine these with the [[Platform Guide]] and [[Buying Guide]] for best results.
 
@@ -148,7 +148,7 @@ Use SierraHelp's DOSBox installers when available; they set the game up to start
 - **Antivirus false positives** – SierraHelp notes that some anti-virus programs may give a false positive for some of its installers, "particularly true of Avast, Norton and McAfee"[^ref-18]
 
 ### Windows 95/98 Titles on Windows 11
-- Use a current dgVoodoo2 release (v2.87.6 as of October 2026) for DirectDraw/Direct3D games[^ref-25]
+- Use a current dgVoodoo2 release (v2.87.8 as of December 2026) for DirectDraw/Direct3D games[^ref-25]
 
 ## macOS Compatibility (Sonoma/Sequoia/Tahoe/Golden Gate)
 
@@ -234,7 +234,7 @@ For original Macintosh Sierra games:
 [^ref-22]: [SierraHelp – SWAT Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/SWATUpdates.html) – SWAT 3 patches and data updaters
 [^ref-23]: [SierraHelp – Lighthouse Patches](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/LighthouseUpdates.html) – Lighthouse 2.0 and 2.0a patches
 [^ref-24]: [otya128/winevdm – README](https://github.com/otya128/winevdm) – "16-bit Windows (Windows 1.x, 2.x, 3.0, 3.1, etc.) on 64-bit Windows… a 16-bit Windows emulator, ported to 64-bit Windows"
-[^ref-25]: [dgVoodoo2 – GitHub releases](https://github.com/dege-diosg/dgVoodoo2/releases) – latest release v2.87.6 (Oct 25, 2026); [project site](http://dege.freeweb.hu/dgVoodoo2/): "implementation of old graphics API's for Windows 7 and later"
+[^ref-25]: [dgVoodoo2 – GitHub releases](https://github.com/dege-diosg/dgVoodoo2/releases) – latest release v2.87.8 (Dec 18, 2026); [project site](http://dege.freeweb.hu/dgVoodoo2/): "implementation of old graphics API's for Windows 7 and later"
 [^ref-26]: [CodeWeavers – CrossOver Change Log](https://www.codeweavers.com/crossover/changelog) – 26.3.0 (July 21, 2026); CrossOver 26 "includes Wine 11.0… UI updates for macOS Tahoe"
 [^ref-27]: [Apple Support – 32-bit app compatibility with macOS](https://support.apple.com/en-us/103076) – "Starting with macOS Catalina 10.15, 32-bit apps are no longer compatible with macOS"
 [^ref-28]: [MaddTheSane/Boxer – Releases](https://github.com/MaddTheSane/Boxer/releases) – "This is a beta release that adds Apple Silicon support" (AS-beta-4.1, Apr 2022)

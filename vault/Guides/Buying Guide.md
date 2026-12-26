@@ -1,11 +1,11 @@
 ---
 title: "Where to Buy & Play"
 type: guide
-last_updated: '2026-12-25'
+last_updated: '2026-12-26'
 ---
 # Where to Buy & Play Sierra Classics
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 Legal ways to acquire Sierra games, from digital storefronts to physical collecting. Availability shifts over time; use this as a starting point. For compatibility help, see the [[Compatibility Guide]].
 
@@ -153,7 +153,7 @@ Some storefront titles are not sold in every country. Check storefront availabil
 [^ref-9]: [GOG – Gabriel Knight: Sins of the Fathers](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers) – GK1, GK2 and GK3 each $5.99; 20th Anniversary Edition $19.99
 [^ref-10]: [GOG – Betrayal at Krondor Pack](https://www.gog.com/en/game/betrayal_at_krondor) – $5.99; GOG store pages for Phantasmagoria, Phantasmagoria 2, Torin's Passage, Shivers, Arcanum, Caesar 3, Pharaoh + Cleopatra, Zeus + Poseidon, Red Baron Pack and SWAT 3 live on 2026-10-16, while the old RAMA, Aces and Incredible Machine Mega Pack URLs redirect to the catalogue
 [^ref-11]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100/Kings_Quest_Collection/) – "Seven classic games in one collection"; also the Steam store pages for the Space Quest, QFG, Police Quest, Gabriel Knight, Phantasmagoria, King's Quest (2015) and modern-title listings above
-[^ref-12]: [GameZebo – King's Quest I review (Wayback, 2013)](http://web.archive.org/web/20131113034647/http://www.gamezebo.com:80/games/kings-quest-i-quest-crown/review) – "The version of King's Quest included in the King's Quest Collection is an updated version from 1990"
+[^ref-12]: [GameZebo – King's Quest I review, August 6, 2009 (Wayback, November 13, 2013)](http://web.archive.org/web/20131113034647/http://www.gamezebo.com:80/games/kings-quest-i-quest-crown/review) – "The version of King's Quest included in the King's Quest Collection is an updated version from 1990"
 [^ref-13]: [VGC – The first seven Leisure Suit Larry games are being delisted from Steam](https://www.videogameschronicle.com/news/the-first-seven-leisure-suit-larry-games-are-being-delisted-from-steam/) – Chris Scullion, 1 May 2025
 [^ref-14]: [Steam – "Larry Is Retiring Soon" (Assemble Entertainment announcement)](https://store.steampowered.com/news/app/765870/view/707785259656152016) – "will only be available on Steam until October 23. After that, both games will be removed from the store."
 [^ref-15]: [VGC – After the first seven Leisure Suit Larry games were delisted last year, the last two are joining them](https://www.videogameschronicle.com/news/after-the-first-seven-leisure-suit-larry-games-were-delisted-last-year-the-last-two-are-joining-them/) – 95% discount on Steam, GOG and Switch; earlier games "remained on GOG and are still there"
