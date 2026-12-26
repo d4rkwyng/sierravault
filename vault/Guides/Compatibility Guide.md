@@ -140,7 +140,7 @@ These titles do not appear on ScummVM's compatibility list:[^ref-1]
 
 If a game runs too fast or too slow, see "Speed Problems" in [[Playing Sierra Games Today]].
 
-If you own the original discs or floppies, SierraHelp's installers can set a game up to start in DOSBox from a Windows shortcut. They do not include the games. They download DOSBox if it is missing; the page does not mention DOSBox Staging.[^ref-18]
+If you own the original discs or floppies, SierraHelp's installers can set a game up to start in DOSBox from a Windows shortcut. They do not include the games. They use standard DOSBox, and download it if it is missing.[^ref-18]
 
 ## Windows 11 Compatibility
 
