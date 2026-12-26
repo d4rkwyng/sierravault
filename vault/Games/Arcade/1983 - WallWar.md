@@ -10,14 +10,14 @@ series: Standalone
 engine: Machine Language
 protagonist: Player-controlled Microbot
 sierra_lineage: Core Sierra
-last_updated: '2026-12-13'
+last_updated: '2026-12-26'
 description: WallWar is an action game designed by Peter Oliphant and published by
   Sierra On-Line under its SierraVision label for the Atari 8-bit computers in 1983. It was originally titled "Force Fields" during development.
 tags: [1980s, sierra, standalone]
 ---
 # WallWar
 
-<small style="color: gray">Last updated: December 13, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ WallWar is an action game designed by Peter Oliphant and published by Sierra On-
 
 Two joystick-controlled "Microbots" each defend a plasma field behind a moving, multi-layered wall of colored bricks, and the first player to destroy the opponent's plasma wins[^ref-24][^ref-25]. Retro365 described the game as "visually impressive with a lot of things going on at once", noting that it borrowed elements from different games, such as the kinetic brick wall in the middle[^ref-3]. One player can face the computer, or two players can play head to head[^ref-1][^ref-24][^ref-25].
 
-Period reviews were split. *Softline* called it "slick"[^ref-27] and the Atari Computer Enthusiasts newsletter called it "an innovative game"[^ref-24], while *A.N.A.L.O.G. Computing* found it "totally pointless"[^ref-32] and *The Book of Atari Software 1984* gave it an overall rating of D despite a B+ for graphics[^ref-25]. WallWar "sold only a very limited number of copies"[^ref-3].
+Period reviews were split. *Softline* called it "slick"[^ref-27] and the Atari Computer Enthusiasts newsletter called it "an innovative game"[^ref-24], while *A.N.A.L.O.G. Computing* found it "totally pointless"[^ref-32] *Computers & Electronics* gave it four stars for graphics but one for gameplay[^ref-39], and *The Book of Atari Software 1984* gave it an overall rating of D despite a B+ for graphics[^ref-25]. WallWar "sold only a very limited number of copies"[^ref-3].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
@@ -42,7 +42,7 @@ Period reviews were split. *Softline* called it "slick"[^ref-27] and the Atari C
 
 WallWar has no story beyond its premise. Sierra's catalog described it as "Two futuristic robots engage in their favorite game. Or is it a game?"[^ref-26]
 
-Each player controls a "Microbot" protecting a "plasma field". The two sides are separated by a five-layer light barrier that must be penetrated[^ref-24]. Sierra's new-product blurb in *Software Merchandising* pitched it as a race to "knock out your opponent's glowing plasma field and release the Balls of Death to finish off your foe", after first getting "through a barrier of light"[^ref-28]. *Softline* noted that destroying a plasma field frees the "Microcytes of Death", which then disintegrate the Microbot behind it[^ref-27].
+Each player controls a "Microbot" protecting a "plasma field". The two sides are separated by a five-layer light barrier that must be penetrated[^ref-24]. The manual says the Microbots "spar constantly until aggressive humans take them over"[^ref-42]. Sierra's new-product blurb in *Software Merchandising* pitched it as a race to "knock out your opponent's glowing plasma field and release the Balls of Death to finish off your foe", after first getting "through a barrier of light"[^ref-28]. *Softline* noted that destroying a plasma field frees the "Microcytes of Death", which then disintegrate the Microbot behind it[^ref-27].
 
 ## Gameplay
 
@@ -78,6 +78,10 @@ In its June 1983 newsletter, ACE gave Wall War four stars out of five in a star-
 
 *A.N.A.L.O.G. Computing* #12 (p. 17) was harsher. Its "New Products" column by The Program Doctors listed Wall War with *Marauder*, *Lunar Leeper* and the rewritten *Jawbreaker* as releases through which Sierra was "rapidly losing the respect they have earned from ATARI owners". It wrote: "WALL WAR is a graphic symphony, and upon first boot-up, we began to think that maybe On-Line had come to their senses. Then we played it, and realized that the game is totally pointless"[^ref-32].
 
+*Computers & Electronics* (July 1983, p. 14) gave the game four stars for graphics, one for gameplay and two for sustained interest. It asked, "Do superb graphics make a game great or just 'interesting'?", and answered that here "they carry the entire weight of this particular disk". It called the game "well thought-out" but repetitive, and, unlike *Softline*, found the computer a hard opponent: "you don't stand much of a chance!"[^ref-39]
+
+Readers were no kinder. In the March/April 1984 issue of *St.Game*, the renamed *Softline*, Wall War placed tenth, with 39 points, on the Atari half of the "Dog of the Year" list, a readers' vote for the least popular programs of 1983[^ref-40].
+
 *The Book of Atari Software 1984* (p. 118) gave WallWar an overall rating of D and a B+ for graphics. Its other grades included Controllability C, Documentation D+, Holds Interest D- and Value for Money D[^ref-25]. The review concluded: "It is a pointless abstract game with exceptionally beautiful and colorful graphics ... It is, unfortunately, one of those non-entity games with nice graphics"[^ref-25].
 
 ### Modern Assessment
@@ -98,15 +102,15 @@ Atarimania gives the game a rarity rating of 8 and hosts a disk dump and instruc
 
 By 1982, Peter Oliphant was a programmer at Mattel and wanted to move into personal computers. During a one-week vacation he programmed a small Atari 8-bit prototype arcade game called "Force Fields"[^ref-3]. Mattel had no interest in supporting a competitor's hardware, so Oliphant kept refining the game during evenings and nights. By early autumn 1982 it was ready to show to publishers[^ref-3].
 
-A July 1983 *Video Games* report on a UCLA conference about video games and graphic design, by David Rowe, tells the same story from the period. It quotes Oliphant: "I worked at Mattel for three years ... They turned me into a manager". He left Mattel "armed with an Atari 800, three disk drives and an idea for a game that eventually became Wall War", which the magazine called "his first independently-produced computer game"[^ref-33]. Oliphant explained that he preferred working alone: "At Mattel, they were having people help me with graphics. I didn't like that. I prefer doing the sound, the graphics, the whole thing myself"[^ref-33]. (The article calls him "Mike" and "Michael" Oliphant. The other sources consulted here, including *Softline* and *Software Merchandising*'s new-product listing, names him Peter Oliphant[^ref-27][^ref-28].)
+A July 1983 *Video Games* report on a UCLA conference about video games and graphic design, by David Rowe, tells the same story from the period. It quotes Oliphant: "I worked at Mattel for three years ... They turned me into a manager". He left Mattel "armed with an Atari 800, three disk drives and an idea for a game that eventually became Wall War", which the magazine called "his first independently-produced computer game"[^ref-33]. Oliphant explained that he preferred working alone: "At Mattel, they were having people help me with graphics. I didn't like that. I prefer doing the sound, the graphics, the whole thing myself"[^ref-33]. (The article calls him "Mike" and "Michael" Oliphant. The other sources consulted here, including *Softline* and *Software Merchandising*'s new-product listing, name him Peter Oliphant[^ref-27][^ref-28].)
 
 (Retro365's mention of MOS Technology's 6502 refers to the handheld prototypes Oliphant programmed at Mattel, not to WallWar specifically[^ref-3].)
 
 ### Production
 
-Oliphant took a day off and went to Oakhurst to show the game to Ken Williams of Sierra On-Line[^ref-3]. Williams liked it and saw potential. Oliphant thought he needed only a month to finish it, but Williams gave him two months and offered $16,000, "three times the amount he had hoped for"[^ref-3]. Oliphant quit Mattel to go independent[^ref-3].
+Oliphant took a day off and went to Oakhurst to show the game to Ken Williams of Sierra On-Line[^ref-3]. Williams liked it and saw potential. Oliphant thought he needed only a month to finish it, but Williams gave him two months and offered $16,000, "three times the amount he had hoped for"[^ref-3]. In a 2012 Matt Chat interview, Oliphant said he had decided beforehand that an offer of $5,000 would be enough for him to quit Mattel[^ref-41]. Oliphant quit Mattel to go independent[^ref-3].
 
-Mattel had rejected the game, but it still regarded it as company property. Oliphant was subpoenaed at his going-away party to give the game up. With help from a lawyer, he resolved the dispute[^ref-3]. He then completed the game and added a splash screen at Williams' request, and Sierra released it as WallWar[^ref-3].
+Mattel had rejected the game, but it still regarded it as company property. Oliphant was subpoenaed at his going-away party to give the game up. With help from a lawyer, he resolved the dispute[^ref-3]; he said in 2012 that it never went to court[^ref-41]. He then completed the game and added a splash screen at Williams' request, and Sierra released it as WallWar[^ref-3].
 
 **Development Credits:**
 - **Designer/Programmer:** Peter Oliphant[^ref-3][^ref-5][^ref-27][^ref-28]; Pixelated Arcade credits the Atari version to him as well[^ref-38]
@@ -114,13 +118,13 @@ Mattel had rejected the game, but it still regarded it as company property. Olip
 
 ### Technical Achievements
 
-Both period reviewers praised WallWar's visuals. ACE wrote that "the graphics are done in very fine resolution"[^ref-24], and *The Book of Atari Software 1984* said it had "exceptionally beautiful and colorful graphics"[^ref-25]. The game was written in machine language[^ref-9][^ref-25].
+Period reviewers praised WallWar's visuals. ACE wrote that "the graphics are done in very fine resolution"[^ref-24], and *The Book of Atari Software 1984* said it had "exceptionally beautiful and colorful graphics"[^ref-25]. The game was written in machine language[^ref-9][^ref-25].
 
 ### Technical Specifications
 
 **Atari 8-bit Version:**
 - **Media:** 5.25" Floppy Disk[^ref-1]
-- **Memory:** 40K according to ACE, Sierra's catalog and Sierra's March 1983 advertisement[^ref-24][^ref-26][^ref-29]; 48K according to *Softline*, the Computer Palace mail-order catalog and *The Book of Atari Software 1984*[^ref-25][^ref-27][^ref-35]
+- **Memory:** 40K according to ACE, *Computers & Electronics*, Sierra's catalog and Sierra's March 1983 advertisement[^ref-24][^ref-26][^ref-29][^ref-39]; 48K according to *Softline*, the Computer Palace mail-order catalog and *The Book of Atari Software 1984*[^ref-25][^ref-27][^ref-35]
 - **Compatibility:** Atari 400/800[^ref-28]; *Softline* listed the Atari 400, 800 or 1200[^ref-27]
 - **Input Devices:** Joystick[^ref-24][^ref-27], Keyboard[^ref-1]
 - **Players:** 1-2 Players[^ref-1][^ref-26]
@@ -136,7 +140,7 @@ No information about cut content has been documented in available sources.
 |---------|------|----------|-------|
 | Original release | Early 1983 (on sale by March 1983) | Atari 8-bit | Released under the SierraVision label[^ref-3][^ref-9][^ref-29][^ref-30] |
 
-Note: The Internet Archive and Atarimania date the game to 1982[^ref-4][^ref-5]. MobyGames and Retro365 give 1983[^ref-1][^ref-3]. The earliest dated period evidence is Sierra's advertisement in the March 1983 *Creative Computing* and the Twin City Atari Interest Group's March 1983 report that Sierra "has released" it[^ref-29][^ref-30]. ACE reviewed it in its April 1983 newsletter[^ref-24]. The Sierra Chest lists no release date for it[^ref-9].
+Note: The Internet Archive and Atarimania date the game to 1982[^ref-4][^ref-5]. MobyGames and Retro365 give 1983[^ref-1][^ref-3]. The earliest dated period evidence is Sierra's advertisement in the March 1983 *Creative Computing* and the Twin City Atari Interest Group's March 1983 report that Sierra "has released" it[^ref-29][^ref-30]. ACE reviewed it in its April 1983 newsletter[^ref-24]. The Sierra Chest's page listed no release date in 2016[^ref-9]; it now shows January 1, 1983[^ref-43].
 
 ### Technical Issues
 
@@ -198,7 +202,7 @@ Not currently sold on GOG or Steam.
 - Not currently available on GOG or Steam
 
 **Download / Preservation**
-- [Internet Archive – WallWar (SierraVision) Atari 8-bit](https://archive.org/details/cssa8d_WallWar_1982_SierraVision_US) – Atari 8-bit disk image with documentation text[^ref-22]
+- [Internet Archive – WallWar (SierraVision) Atari 8-bit](https://archive.org/details/cssa8d_WallWar_1982_SierraVision_US) – Atari 8-bit disk image[^ref-22]
 - [Internet Archive – Wallwar (1982)](https://archive.org/details/a8b_WallWar_1982_Sierra_On_Line_US_k_file) – alternate ATRUtil k-file disk image[^ref-4]
 
 **Manuals & Extras**
@@ -250,3 +254,8 @@ Not currently sold on GOG or Steam.
 [^ref-36]: [Wikipedia – Mr. Cool (video game)](https://en.wikipedia.org/wiki/Mr._Cool_(video_game)) – "After finishing his first game for Sierra On-Line, Wall War, Peter Oliphant became interested in Q*bert"
 [^ref-37]: [Video Games Player, November 1983 (Vol. 2 No. 2), reader classifieds (Internet Archive)](https://archive.org/details/Video_Games_Player_Vol_2_No_2_1983-11_Carnegie_Publications_US) – Oliphant's own ad for the Atari 400/800 games he designed, Wall War (disk) and Mr. Cool (cartridge): "Also available from Sierra On-Line"
 [^ref-38]: [Pixelated Arcade – WallWar](https://pixelatedarcade.com/games/wallwar) – "Atari Version by: Peter Oliphant"; hosts the Atari instruction manual and a March 1983 magazine ad scan
+[^ref-39]: [Computers & Electronics, July 1983, "Computer Video Games": "Wall War" (p. 14, World Radio History)](https://worldradiohistory.com/Archive-Poptronics/80s/1983/CE-1983-07r.pdf) – graphics 4 stars, gameplay 1, sustained interest 2; $29.95, 40K
+[^ref-40]: [St.Game (formerly Softline), March/April 1984, "Dog of the Year" (p. 49, Internet Archive)](https://archive.org/details/Softline_Magazine_Issue_3.4/page/n50/mode/1up) – readers' poll of the least popular programs of 1983; Atari list, 10th: Wall War, 39 points
+[^ref-41]: [Matt Chat 135 – interview with Peter Oliphant (YouTube, February 6, 2012)](https://www.youtube.com/watch?v=ki0-3CKRiZY) – "Force Field", the Mattel vacation project, $5,000 threshold and $16,000 offer (from 7:50)
+[^ref-42]: [WallWar Atari instruction manual (PDF, Pixelated Arcade)](https://pixelatedarcade.s3.us-east-005.dream.io/pdf/Game/2166/WallWar-Atari-Instruction-Manual.pdf) – Microbots, five layers of light plates
+[^ref-43]: [The Sierra Chest – WallWar (current page)](https://sierrachest.com/index.php?a=g&id=271&fld=general) – "First release: 1983-01-01"
