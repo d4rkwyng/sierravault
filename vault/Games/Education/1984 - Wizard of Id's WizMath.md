@@ -10,7 +10,7 @@ series: N/A
 engine: Machine Language
 protagonist: Spook
 sierra_lineage: Sierra Published
-last_updated: '2026-12-03'
+last_updated: '2026-12-26'
 composer: [Paul Butler]
 description: Wizard of Id's WizMath is a 1984 educational mathematics game published
   by Sierra On-Line and developed by Sydney Development Corp., starring Spook from
@@ -19,7 +19,7 @@ tags: [1980s, educational, sierra]
 ---
 # Wizard of Id's WizMath
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -53,7 +53,7 @@ The manual is written in Spook's own voice: "Call me Spook. I've escaped from my
 
 Players move Spook around each dungeon cell and arrange blocks painted with numbers and mathematical symbols to form correct equations. Spook can grab a block and drag it, or kick it into place.[^ref-12] A pushed block flies until it hits a wall or another block.[^ref-4]
 
-Controls differ by version. The ColecoVision reference card covers one or two players on joysticks.[^ref-12] The Apple II reference card offers joystick or keyboard control and accepts "a number from 1 to 6" players.[^ref-23] MobyGames lists 1-6 players for the Commodore 64 version and 1-2 for ColecoVision.[^ref-21] The manual itself says "Up to six people may play WIZMATH at one time (some versions vary)."[^ref-12]
+Controls differ by version. The ColecoVision reference card covers one or two players on joysticks.[^ref-12] The Apple II reference card offers joystick or keyboard control and accepts "a number from 1 to 6" players, although the box says only that "Two can play competitively".[^ref-23] MobyGames lists 1-6 players for the Commodore 64 version and 1-2 for ColecoVision.[^ref-21] The manual itself says "Up to six people may play WIZMATH at one time (some versions vary)."[^ref-12]
 
 ### Structure and Progression
 
@@ -111,9 +111,11 @@ On My Abandonware, user Olddantrucker recalled: "I played this at age 5 when Dad
 
 Sydney Development Corporation was a Vancouver-based software company, founded in 1978, that moved from business software into publishing and developing microcomputer games; it filed for bankruptcy on 23 May 1989.[^ref-27] It had already worked with Sierra on a Johnny Hart license. B.C.'s Quest for Tires (1983), based on Hart's B.C. strip, was developed by Sydney and published by Sierra.[^ref-24]
 
+The licensing agreement was announced in New York on July 28, 1983. *The Logical Gamer* reported that it brought Sydney an initial $1 million in royalty advances and called for at least eight programs within a year and a half, WizMath among them.[^ref-33]
+
 In February 1984, Computer Games reported an agreement between Sierra On-Line and Sydney Development Corp. to turn Johnny Hart's comic strips, B.C. and Wizard of Id, into computer games. The first batch of an announced 80 games was to be Quest for Tires, Wiztype, Wizworld, Wizlab, Wizmath, Wizspell, Dot to Dot Zot and Bung Juggler. The educational titles were to be available for "all major home computers" and ColecoVision, with Wiztype the first independent product for Coleco's Adam computer.[^ref-31]
 
-The Wizard of Id began on November 9, 1964. In 1984 it was syndicated by Publishers Newspaper Syndicate/North America Syndicate, which handled the strip from 1964 to 1989; Creators Syndicate took it over in 1989.[^ref-20] The 1984 packaging credits the characters to News Group Chicago, Inc., and the reference card credits them to Field Enterprises, Inc.[^ref-23]
+The Wizard of Id began on November 9, 1964. In 1984 it was syndicated by Publishers Newspaper Syndicate/North America Syndicate, which handled the strip from 1964 to 1989; Creators Syndicate took it over in 1989.[^ref-20] The Apple II box and the ColecoVision reference card credit the characters to News Group Chicago, Inc., while the Apple II reference card credits them to Field Enterprises, Inc.[^ref-23][^ref-1]
 
 ### Production
 
@@ -141,6 +143,7 @@ In versions that include it, Floor 13 lets players build their own games. The Ap
 
 **Commodore 64 Version:**
 - **Media:** Floppy Disk[^ref-21]
+- **Mail-order price:** $23 (November 1984)[^ref-35]
 - **Input:** Keyboard, digital joystick[^ref-21]
 - **Players:** 1-6[^ref-21]
 
@@ -162,6 +165,8 @@ The MobyGames reviewer complained that the game "doesn't let you advance a floor
 | — | 1984 | Apple II | 48K disk; programmed by [[Chuck Benton]][^ref-22][^ref-23] |
 
 Note: PriceCharting lists a release date of January 1, 1983 for the ColecoVision version. MobyGames, Sierra Chest, and IGDB all give 1984, and the packaging is copyrighted 1984.[^ref-6][^ref-2][^ref-19][^ref-16][^ref-23]
+
+An Adam version may also have been sold in Canada. In October 1984 *Computer Entertainer* wrote that Coleco's Canadian arm "is marketing programs in Canada in the ADAM DataPack", WizMath and WizType among them, and that Coleco had made no move to sell them in the United States.[^ref-34] No other evidence of that release has been found.
 
 ### Easter Eggs and Trivia
 
@@ -235,3 +240,6 @@ WizMath and WizType are the only two Wizard of Id educational games known to hav
 [^ref-30]: [Internet Archive – ROM Magazine, vol. 1 no. 7 (August 1984)](https://archive.org/details/ROM_Magazine_v1i7) – summer CES report; "Wizard of ID'S Wizmath" comment
 [^ref-31]: [Internet Archive – Computer Games, February 1984](https://archive.org/details/computer_games_feb84) – "Video Game Gazette" item on the Sierra On-Line and Sydney Development Corp. Johnny Hart agreement and the eight announced titles
 [^ref-32]: [CollectorVision – B.C.'s Quest for Tires](https://www.collectorvision.com/games/bcquest.php) – "The video game was first designed by Rick Banks and Michael Bate."
+[^ref-33]: [The Logical Gamer, September 1983](https://archive.org/details/logical_gamer_sep83) – Sydney and Sierra licensing agreement announced July 28 in New York; $1 million in royalty advances; list of planned titles
+[^ref-34]: [Computer Entertainer, October 1984 (vol. 3 no. 7)](https://archive.org/details/computer-entertainer-3-7) – "New ADAM Programs in Canada": WizType and WizMath on Adam DataPack from Coleco Canada
+[^ref-35]: [Compute!'s Gazette, issue 17 (November 1984)](https://archive.org/details/computes-gazette-issue-17-november-1984) – mail-order advertisement listing "Wiz Math (D)" at $23

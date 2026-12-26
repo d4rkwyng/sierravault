@@ -320,7 +320,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1982** — [[1982 - Bop-A-Bet|Bop-A-Bet]] — Last Updated: 2026-12-21
 - **1983** — [[1983 - Learning with Leeper|Learning with Leeper]] — Last Updated: 2026-12-04
 - **1984** — [[1984 - Learning with FuzzyWOMP|Learning With Fuzzywomp]] — Last Updated: 2026-12-25
-- **1984** — [[1984 - Wizard of Id's WizMath|Wizard of Id's WizMath]] — Last Updated: 2026-12-03
+- **1984** — [[1984 - Wizard of Id's WizMath|Wizard of Id's WizMath]] — Last Updated: 2026-12-26
 - **1984** — [[1984 - Wizard of Id's WizType|Wizard of Id's WizType]] — Last Updated: 2026-12-26
 - **1992** — [[1982 - Alphabet Blocks|Alphabet Blocks]] — Last Updated: 2026-11-16
 - **1993** — [[1983 - Early Math|Early Math]] — Last Updated: 2026-12-22
@@ -852,7 +852,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Wizard of Id
 
-- **1984** — [[1984 - Wizard of Id's WizMath|Wizard of Id's WizMath]] — Last Updated: 2026-12-03
+- **1984** — [[1984 - Wizard of Id's WizMath|Wizard of Id's WizMath]] — Last Updated: 2026-12-26
 - **1984** — [[1984 - Wizard of Id's WizType|Wizard of Id's WizType]] — Last Updated: 2026-12-26
 
 ## XBLA
