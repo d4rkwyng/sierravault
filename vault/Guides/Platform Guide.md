@@ -1,11 +1,11 @@
 ---
 title: "Platform Guide"
 type: guide
-last_updated: '2026-12-25'
+last_updated: '2026-12-26'
 ---
 # Platform Guide
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 Sierra games were released across dozens of platforms from 1980 to the present. This guide organizes releases by platform type, with example titles for each. Release platforms and dates below come from each game's MobyGames entry unless another source is cited.
 
@@ -48,7 +48,7 @@ The primary platforms for Sierra's catalog.
 
 - [[1984 - King's Quest - Quest for the Crown|King's Quest I]], [[1985 - King's Quest II - Romancing the Throne|II]], [[1986 - King's Quest III - To Heir Is Human|III]] and [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|V]] (King's Quest IV had no Mac release)[^ref-2][^ref-10][^ref-11][^ref-12][^ref-13] — Platform: **Classic Mac (1980s–early 1990s)**
 - [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight]] (1994)[^ref-14], [[1995 - Phantasmagoria|Phantasmagoria]] (1995)[^ref-15] — Platform: **Classic Mac OS (CD-ROM era)**
-- [[2013 - Leisure Suit Larry - Reloaded|LSL Reloaded]][^ref-19], [[2018 - Hero-U - Rogue to Redemption|Hero-U]][^ref-20], [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|LSL: Wet Dreams Don't Dry]][^ref-21] — Platform: **macOS**
+- [[2013 - Leisure Suit Larry - Reloaded|LSL Reloaded]][^ref-19], [[2018 - Hero-U - Rogue to Redemption|Hero-U]][^ref-20], [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|LSL: Wet Dreams Don't Dry]][^ref-21], [[1996 - The Realm Online|The Realm Online]] (client in beta, 2026)[^ref-64] — Platform: **macOS**
 
 **Emulation:** Basilisk II (68k Macintosh)[^ref-59] and SheepShaver (PowerPC Macintosh)[^ref-60]; ScummVM is an alternative for the games it supports[^ref-51]
 
@@ -63,13 +63,13 @@ The primary platforms for Sierra's catalog.
 - [[1984 - King's Quest - Quest for the Crown|King's Quest I]] (1989)[^ref-2] — Platform: **Sega Master System**
 - Abrams Battle Tank (1991): a Dynamix tank simulation first published for DOS by Electronic Arts; the Genesis port, renamed *M-1 Abrams Battle Tank*, was made by Realtime Games Software and published by Sega[^ref-23][^ref-47] — Platform: **Sega Genesis**
 - [[1990 - Rise of the Dragon|Rise of the Dragon]] (1992)[^ref-24], [[1991 - The Adventures of Willy Beamish|Willy Beamish]] (1993)[^ref-25], [[1993 - Stellar-Fire|Stellar-Fire]] (1993)[^ref-26] — Platform: **Sega CD**
-- [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] (1996)[^ref-27], [[1995 - Phantasmagoria|Phantasmagoria]] (1997)[^ref-15] — Platform: **Sega Saturn**
+- [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] (1996)[^ref-27], [[1995 - Phantasmagoria|Phantasmagoria]] (1997)[^ref-15]; both released only in Japan, by Petra and Outrigger Koubou — Platform: **Sega Saturn**
 - [[1992 - Inca|Inca]] (1993)[^ref-28] — Platform: **CD-i**
 - [[2000 - Maximum Pool|Maximum Pool]] (2000)[^ref-29] — Platform: **Dreamcast**
 
 ### PlayStation
 
-- [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] (1996)[^ref-27], [[1994 - Battle Bugs|Battle Bugs]] (1997)[^ref-30], [[1996 - Rama|Rama]] (1998)[^ref-16] — Platform: **PlayStation**
+- [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] (1996)[^ref-27], [[1994 - Battle Bugs|Battle Bugs]] (1997)[^ref-30], [[1996 - Rama|Rama]] (1998)[^ref-16]; all three released only in Japan, the first editions by Petra, Manning and Softbank — Platform: **PlayStation**
 - [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]][^ref-31], [[2004 - Leisure Suit Larry - Magna Cum Laude|LSL: Magna Cum Laude]][^ref-17] — Platform: **PlayStation 2**
 - [[2009 - Leisure Suit Larry - Box Office Bust|LSL: Box Office Bust]][^ref-18], [[2015 - King's Quest|King's Quest (2015)]][^ref-32], [[2009 - Thexder Neo|Thexder Neo]] (2010)[^ref-33] — Platform: **PlayStation 3**
 - [[2015 - King's Quest|King's Quest (2015)]][^ref-32], [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|LSL: Wet Dreams Don't Dry]][^ref-21], [[2014 - Quest for Infamy|Quest for Infamy]] (2022)[^ref-34], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]] (2023)[^ref-35], [[2018 - Hero-U - Rogue to Redemption|Hero-U]] (2025)[^ref-62] — Platform: **PlayStation 4**
@@ -81,6 +81,7 @@ The primary platforms for Sierra's catalog.
 - [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]][^ref-31], [[2004 - Leisure Suit Larry - Magna Cum Laude|LSL: Magna Cum Laude]][^ref-17] — Platform: **Xbox**
 - [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra MiniGolf Adventures]] (2007)[^ref-38], [[2009 - Leisure Suit Larry - Box Office Bust|LSL: Box Office Bust]] (2009)[^ref-18] — Platform: **Xbox 360**
 - [[2015 - King's Quest|King's Quest (2015)]][^ref-32], [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|LSL: Wet Dreams Don't Dry]] (2020)[^ref-21], [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra MiniGolf Adventures]] (2017)[^ref-38], [[2014 - Quest for Infamy|Quest for Infamy]][^ref-34], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]][^ref-35] — Platform: **Xbox One**
+- [[2014 - Quest for Infamy|Quest for Infamy]] (2022)[^ref-34] — Platform: **Xbox Series X|S**
 
 ### Nintendo
 
@@ -93,7 +94,7 @@ The primary platforms for Sierra's catalog.
 
 ### Mobile
 
-- [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] (iPhone, 2009)[^ref-1], [[2013 - Leisure Suit Larry - Reloaded|LSL Reloaded]] (2013)[^ref-19], [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|GK 20th Anniversary]] (iPad, 2015)[^ref-39], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]] (2023)[^ref-35] — Platform: **iOS**
+- [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] (a third-party iPhone adaptation by Artsiness, 2009)[^ref-1][^ref-66], [[2013 - Leisure Suit Larry - Reloaded|LSL Reloaded]] (2013)[^ref-19], [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|GK 20th Anniversary]] (iPad, 2015)[^ref-39], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]] (2023)[^ref-35] — Platform: **iOS**
 - [[2013 - Leisure Suit Larry - Reloaded|LSL Reloaded]] (2013)[^ref-19], [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|GK 20th Anniversary]] (2015)[^ref-39] — Platform: **Android**
 - [[2013 - Leisure Suit Larry - Reloaded|LSL Reloaded]] (2015)[^ref-19] — Platform: **Windows Phone**
 
@@ -116,15 +117,15 @@ The primary platforms for Sierra's catalog.
 - [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] (1983)[^ref-1], [[1983 - Sammy Lightfoot|Sammy Lightfoot]] (1985)[^ref-6], [[1989 - Fire Hawk - Thexder - The Second Contact|Fire Hawk: Thexder – The Second Contact]] (1989)[^ref-45] — Platform: **PC-8801**
 - [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] (1983)[^ref-1], [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] (1991)[^ref-13], [[1992 - The Incredible Machine|The Incredible Machine]] (1994)[^ref-46] — Platform: **PC-9801**
 - [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] (1991)[^ref-13], [[1992 - The Incredible Machine|The Incredible Machine]] (1994)[^ref-46] — Platform: **FM Towns**
-- [[1989 - Fire Hawk - Thexder - The Second Contact|Fire Hawk]] (1989)[^ref-45], [[1983 - Oils Well|Oil's Well]] (1985)[^ref-5] — Platform: **MSX**
+- [[1989 - Fire Hawk - Thexder - The Second Contact|Fire Hawk]] (1989, for the MSX2)[^ref-45], [[1983 - Oils Well|Oil's Well]] (1985)[^ref-5] — Platform: **MSX**
 
 ---
 
 ## Linux
 
-- [[2013 - Leisure Suit Larry - Reloaded|LSL Reloaded]][^ref-19], [[2014 - Quest for Infamy|Quest for Infamy]][^ref-34], [[2018 - Hero-U - Rogue to Redemption|Hero-U]][^ref-20], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]][^ref-36]
+- [[2013 - Leisure Suit Larry - Reloaded|LSL Reloaded]][^ref-19], [[2014 - Quest for Infamy|Quest for Infamy]][^ref-34], [[2018 - Hero-U - Rogue to Redemption|Hero-U]][^ref-20], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]][^ref-36], [[1996 - The Realm Online|The Realm Online]] (client in beta, 2026)[^ref-64]
 
-The Linux releases above are listed on their MobyGames entries[^ref-19][^ref-20][^ref-34][^ref-36]. ScummVM lists Linux among its supported systems[^ref-51], and DOSBox runs on Linux[^ref-57].
+Apart from The Realm Online, the Linux releases above are listed on their MobyGames entries[^ref-19][^ref-20][^ref-34][^ref-36]. ScummVM lists Linux among its supported systems[^ref-51], and DOSBox runs on Linux[^ref-57].
 
 ---
 
@@ -218,3 +219,4 @@ The Linux releases above are listed on their MobyGames entries[^ref-19][^ref-20]
 [^ref-63]: [PlayStation Store – Hero-U: Rogue to Redemption (PS5)](https://store.playstation.com/en-us/product/UP6989-PPSA16009_00-0513494356829247) – "Platform: PS5", "Release: 4/24/2025"
 [^ref-64]: [The Realm Server – Cross-Platform Client & Launcher – Beta Release!](https://www.realmserver.com/post/cross-platform-client-launcher-beta-release) – November 10, 2026: "cross-platform launcher and client are now available in BETA for macOS and Linux"
 [^ref-65]: [The Realm official site – News (Wayback, April 15, 1997)](https://web.archive.org/web/19970415113151/http://realmserver.com:80/news.html) – "12/17/96: The Realm CD Finally Ships"; "12/31/96: ... After eleven months The Realm's open beta is over!"
+[^ref-66]: [TouchArcade – 1980 Adventure 'Mystery House' Comes to the iPhone (Wayback, 7 March 2013)](https://web.archive.org/web/20130307004432/http://toucharcade.com/2009/03/12/1980-adventure-mystery-house-comes-to-the-iphone/) – March 12, 2009; "Artsiness' recently released iPhone adaptation"
