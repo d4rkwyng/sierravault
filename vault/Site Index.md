@@ -401,7 +401,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1980** — [[1980 - Hi-Res Adventure 0 - Mission Asteroid|Hi-Res Adventure #0: Mission Asteroid]] — Last Updated: 2026-12-03
 - **1980** — [[1980 - Hi-Res Adventure 1 - Mystery House|Hi-Res Adventure #1: Mystery House]] — Last Updated: 2026-12-06
 - **1980** — [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|Hi-Res Adventure #2: The Wizard and the Princess]] — Last Updated: 2026-12-05
-- **1980** — [[1980 - Hi-Res Cribbage|Hi-Res Cribbage]] — Last Updated: 2026-12-21
+- **1980** — [[1980 - Hi-Res Cribbage|Hi-Res Cribbage]] — Last Updated: 2026-12-26
 - **1980** — [[1980 - Hi-Res Football|Hi-Res Football]] — Last Updated: 2026-12-21
 - **1981** — [[1981 - Hi-Res Adventure 3 - Cranston Manor|Hi-Res Adventure #3: Cranston Manor]] — Last Updated: 2026-12-22
 - **1981** — [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece|Hi-Res Adventure #4: Ulysses and the Golden Fleece]] — Last Updated: 2026-12-08
