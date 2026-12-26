@@ -10,7 +10,7 @@ series: 3D Ultra
 engine: null
 protagonist: Player-controlled golfer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-15'
+last_updated: '2026-12-26'
 description: 3-D Ultra MiniGolf Deluxe (1998) is Dynamix's expanded edition of the 1997
   3-D Ultra MiniGolf, adding nine new holes for 27 in total plus online play.
 tags: [1990s, 3d-ultra, sierra]
@@ -18,13 +18,13 @@ last_modified: 2026-11-12T12:00:00-07:00
 ---
 # 3-D Ultra MiniGolf Deluxe
 
-<small style="color: gray">Last updated: December 15, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-3-D Ultra MiniGolf Deluxe is "a minigolf game for the Windows PC, designed by Dynamix and published by Sierra. It was released in 1998 as a sequel to the 1997 game 3-D Ultra Minigolf, and it features 9 brand-new holes."[^ref-2] It is an expanded edition of [[1997 - 3-D Ultra MiniGolf|3-D Ultra MiniGolf]] rather than a new design: "9 new holes are added, overall 27 holes playable. No changes to gameplay were made."[^ref-7] Unlike the original, Deluxe shipped with online play built in[^ref-6].
+3-D Ultra MiniGolf Deluxe is "a minigolf game for the Windows PC, designed by Dynamix and published by Sierra. It was released in 1998 as a sequel to the 1997 game 3-D Ultra Minigolf, and it features 9 brand-new holes."[^ref-2] It is an expanded edition of [[1997 - 3-D Ultra MiniGolf|3-D Ultra MiniGolf]] rather than a new design: "9 new holes are added, overall 27 holes playable."[^ref-7] Sierra's magazine also listed three new clubs.[^ref-32] Unlike the original, Deluxe shipped with online play built in[^ref-6].
 
-Sierra's summary pitched it this way: "Minigolf was never like this. 3-D Ultra Minigolf Deluxe takes the classic game you love to whole new level of fun! Your favorite holes are here, plus some very unique new holes that have been created with adventure in mind."[^ref-13] Vivendi Universal Games' description on its CNET download listing called it "a strange hybrid of golf, pool, and pinball"[^ref-4], and it came from the same studio as "the critically-acclaimed Tribes series and the widely-known puzzle game The Incredible Machine"[^ref-12]. It is also known by the alternate titles *MaxiMiniGolf* and *MiniGolf Fantasy*[^ref-10].
+Sierra's summary pitched it this way: "Minigolf was never like this. 3-D Ultra Minigolf Deluxe takes the classic game you love to whole new level of fun! Your favorite holes are here, plus some very unique new holes that have been created with adventure in mind."[^ref-13] The Personal Caddy PC Golf Software Library, quoted on Sierra's site, called it "a strange hybrid of golf, pool, and pinball"[^ref-33], and it came from the same studio as "the critically-acclaimed Tribes series and the widely-known puzzle game The Incredible Machine"[^ref-12]. It is also known by the alternate titles *MaxiMiniGolf* and *MiniGolf Fantasy*[^ref-10].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-2]
@@ -42,7 +42,7 @@ Sierra's summary pitched it this way: "Minigolf was never like this. 3-D Ultra M
 
 ## Gameplay
 
-Gameplay is unchanged from the 1997 original[^ref-7]; see [[1997 - 3-D Ultra MiniGolf]] for its putting controls (EasyPutt and TruePutt) and course design. Vivendi's description on CNET adds: "The 3D graphics are pretty cool and the gameplay is simple, controlled by intuitive mouse movements."[^ref-4] Dynamix's announcement noted that the new holes "introduce real-time 3-D animated characters that interact unpredictably with their ball each time they play"[^ref-28]. The release describes the examples: "A killer shark may eat their ball in the deep sea adventure, or they may encounter a creepy spider in the banshee hole, or a bird may fly off with their ball on the cloud nine hole," and if a player putts "their ball into the 50’s monster movie screen during the popcorn commercial they may find themselves in the snack bar."[^ref-28]
+The basics carry over from the 1997 original; see [[1997 - 3-D Ultra MiniGolf]] for its putting controls (EasyPutt and TruePutt) and course design. Besides the nine holes, Sierra's *InterAction* magazine listed built-in multiplayer and "three new clubs: light, medium, and heavy"[^ref-32]; it had described the original as "Eighteen holes, one digital club."[^ref-35] Personal Caddy's write-up of the demo adds: "The 3D graphics are pretty cool and the gameplay is simple, controlled by intuitive mouse movements."[^ref-33] Dynamix's announcement noted that the new holes "introduce real-time 3-D animated characters that interact unpredictably with their ball each time they play"[^ref-28]. The release describes the examples: "A killer shark may eat their ball in the deep sea adventure, or they may encounter a creepy spider in the banshee hole, or a bird may fly off with their ball on the cloud nine hole," and if a player putts "their ball into the 50’s monster movie screen during the popcorn commercial they may find themselves in the snack bar."[^ref-28]
 
 ### Structure and Modes
 
@@ -52,17 +52,27 @@ The Deluxe version contains 27 holes in total, combining the original 18 with 9 
 
 The nine holes added in Deluxe are Banshee Castle, On Cloud 9, Drive In Movie, Road Repair, Future City, Tornado Alley, Mad Scientist's Lab, Deep Sea Diving and Even More Incredible Machine[^ref-10]. The credits list Susan Campbell for the "Concept for Road Repair Hole"[^ref-18]. Dynamix's press release explains that her hole won the "Let Your Imagination Run Wild" contest and "was chosen from a mountain of artistic contest entries"[^ref-28].
 
-The Collection Chamber writes that the new holes have "each of which have been upped in imagination and ambition," but that "some are a little too large and complex which highlights the issues with the static-screen approach to game design moreso than the original." It singles out On Cloud 9, which "gives you few visual clues to truly understand the geography of your surroundings"[^ref-3].
+The Collection Chamber writes of the nine new holes, "each of which have been upped in imagination and ambition," but finds that "some are a little too large and complex which highlights the issues with the static-screen approach to game design moreso than the original." It singles out On Cloud 9, which "gives you few visual clues to truly understand the geography of your surroundings"[^ref-3].
 
 ## Reception
 
 ### Contemporary Reviews
 
-MobyGames lists a critic average of 65% from 8 ratings[^ref-11]. A 2010 user review by sb1254 on the MMO Central forums gave it 9/10, calling it "a gem of a game with fun holes, great gameplay, and lots of replayability" and adding "If you're looking for a fun and wacky minigolf game, this one is for you!"[^ref-16]
+Critics were divided: the eight scores MobyGames lists run from 43% to 80%[^ref-11]. Gamezilla's Tim Miser, in a review posted on September 10, 1998, was most impressed by the sound but felt that nine more holes were "not enough to constitute a new release." Miser's "biggest drawback" was "the inability to change your view angle for a shot," and owners of the original were advised to "think twice," even with a $10 rebate[^ref-34].
+
+A 2010 user review by sb1254 on the MMO Central forums gave it 9/10, calling it "a gem of a game with fun holes, great gameplay, and lots of replayability" and adding "If you're looking for a fun and wacky minigolf game, this one is for you!"[^ref-16]
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| MobyGames (critic average) | 65% | Based on 8 critic ratings[^ref-11] |
+| The Adrenaline Vault | 80% | As listed by MobyGames[^ref-11] |
+| GameBlitz | 80% | As listed by MobyGames[^ref-11] |
+| Electric Games | 80% | As listed by MobyGames[^ref-11] |
+| Gamezilla | 75% | As listed by MobyGames[^ref-11] |
+| PC Action (Germany) | 66% | As listed by MobyGames[^ref-11] |
+| GamePower | 50% | As listed by MobyGames[^ref-11] |
+| PC Games (Germany) | 47% | As listed by MobyGames[^ref-11] |
+| PC Gamer | 43% | As listed by MobyGames[^ref-11] |
+| MobyGames (critic average) | 65% | Based on the 8 ratings above[^ref-11] |
 | CNET Download | 3.2/5 | User rating on the trial-version listing[^ref-4] |
 | MyAbandonware | 4.6/5 | User rating[^ref-19] |
 
@@ -72,11 +82,11 @@ The Collection Chamber's Deluxe update finds that "a lot of the courses are more
 
 ## Development
 
-3-D Ultra MiniGolf Deluxe was developed by Dynamix[^ref-2] and published by Sierra On-Line on July 1, 1998[^ref-7]. Dynamix announced it in a May 15, 1998 press release, which gave a July 1998 Windows 95 release at a suggested retail price of $29.95 and said it would be "the first title to ship under the Sierra Attractions Brand," a new line "appealing to the casual entertainment market"[^ref-28]. It followed the May 1997 *3-D Ultra Minigolf*[^ref-6], adding content rather than changing the core mechanics[^ref-7]. The Deluxe release "featured online game play, although the original had a patch to version 1.01 available that also allowed online play"[^ref-6].
+3-D Ultra MiniGolf Deluxe was developed by Dynamix[^ref-2] and published by Sierra On-Line in July 1998[^ref-30]; LaunchBox gives the day as July 1[^ref-7]. Dynamix announced it in a May 15, 1998 press release, which gave a July 1998 Windows 95 release at a suggested retail price of $29.95 and said it would be "the first title to ship under the Sierra Attractions Brand," a new line "appealing to the casual entertainment market"[^ref-28]. It followed the May 1997 *3-D Ultra Minigolf*[^ref-6], adding nine holes, a choice of clubs and built-in multiplayer[^ref-32]. The Deluxe release "featured online game play, although the original had a patch to version 1.01 available that also allowed online play"[^ref-6].
 
 ### Credits
 
-MobyGames credits Kevin Ryan as Designer, Jeffrey Tunnell as Co-Designer/Executive Director, Ken Embery as Producer, Randy Thompson as Director and David McClurg as Lead Programmer, with multiplayer programming by John Leavens and David McClurg[^ref-18]. Anthony Lewis is credited as Art Director. The music is credited to LoudMouth, and the voices to Bill Barrett, Lloyd Brass and Lani Minella, with voice scripts by Ken Embery, Lani Minella and Kevin Ryan. Ball physics consulting is credited to Rhett Anderson, Chris Cole and Mike Gingerich[^ref-18].
+MobyGames credits [[Kevin Ryan]] as Designer, [[Jeff Tunnell|Jeffrey Tunnell]] as Co-Designer/Executive Director, Ken Embery as Producer, Randy Thompson as Director and David McClurg as Lead Programmer, with multiplayer programming by John Leavens and David McClurg[^ref-18]. Anthony Lewis is credited as Art Director. The music is credited to LoudMouth, and the voices to Bill Barrett, Lloyd Brass and Lani Minella, with voice scripts by Ken Embery, Lani Minella and Kevin Ryan. Ball physics consulting is credited to Rhett Anderson, Chris Cole and Mike Gingerich[^ref-18].
 
 The ESRB rated the game E for Everyone, listing the publisher as "Dynamix, Inc."[^ref-29] The Computing History museum records a Windows CD-ROM release from Sierra On-Line, authored by Dynamix, dated July 1998[^ref-30].
 
@@ -126,13 +136,13 @@ Not currently sold digitally. GOG lists it only as a Dreamlist (wishlist) entry:
 
 [^ref-2]: [Internet Archive - 3D Ultra Minigolf Deluxe](https://archive.org/details/3DUltraMinigolfDeluxe_201809) - Game description, player count and modes
 [^ref-3]: [Collection Chamber Blog - 3D Ultra Mini Golf & Deluxe](https://collectionchamber.blogspot.com/p/3d-ultra-mini-golf.html) - Retrospective review; Deluxe covered in its "UPDATE" section
-[^ref-4]: [CNET Download - 3D Ultra Mini Golf Deluxe](https://download.cnet.com/3d-ultra-mini-golf-deluxe/3000-2117_4-10019371.html) - Trial-version listing with user rating; ["Developer's Description By Vivendi Universal Games"](https://web.archive.org/web/20221210193314/https://download.cnet.com/3D-Ultra-Mini-Golf-Deluxe/3000-2117_4-10019371.html)
+[^ref-4]: [CNET Download - 3D Ultra Mini Golf Deluxe](https://download.cnet.com/3d-ultra-mini-golf-deluxe/3000-2117_4-10019371.html) - Trial-version listing; [3.2/5 from 13 user votes (Wayback, July 9, 2025)](https://web.archive.org/web/20250709135352/https://download.cnet.com/3d-ultra-mini-golf-deluxe/3000-2117_4-10019371.html)
 [^ref-6]: [Wikipedia - 3D Ultra Minigolf (game series)](https://en.wikipedia.org/wiki/3D_Ultra_Minigolf_(game_series)) - Series overview; Deluxe release and online play
 [^ref-7]: [LaunchBox Games Database - 3-D Ultra Minigolf Deluxe](https://gamesdb.launchbox-app.com/games/details/424355-3-d-ultra-minigolf-deluxe) - Release date (July 01, 1998) and overview
 [^ref-8]: [LaunchBox Games Database - 3D Ultra Minigolf Deluxe](https://gamesdb.launchbox-app.com/games/details/76259-3d-ultra-minigolf-deluxe) - Entry whose overview covers Minigolf Maniacs / Adventures history
 [^ref-9]: [Gamicus Wiki - 3D Ultra Minigolf Adventures](https://gamicus.fandom.com/wiki/3D_Ultra_Minigolf_Adventures) - 2001 Dynamix closure
 [^ref-10]: [MobyGames – 3-D Ultra MiniGolf Deluxe](https://www.mobygames.com/game/38197/3-d-ultra-minigolf-deluxe/) - Platform, new hole list and alternate titles
-[^ref-11]: [MobyGames – 3-D Ultra MiniGolf Deluxe Reviews](https://www.mobygames.com/game/38197/3-d-ultra-minigolf-deluxe/reviews/) - Critic average 65% (8 ratings)
+[^ref-11]: [MobyGames – 3-D Ultra MiniGolf Deluxe Reviews](https://www.mobygames.com/game/38197/3-d-ultra-minigolf-deluxe/reviews/) - Eight critic scores, average 65%
 [^ref-12]: [lupine.dev - 3D Ultra Minigolf Deluxe](https://lupine.dev/3d-ultra-minigolf-deluxe/) - Personal tribute page with setup recommendations
 [^ref-13]: [Metacritic - 3D Ultra Mini Golf Deluxe](https://www.metacritic.com/game/3d-ultra-mini-golf-deluxe/) - Official game summary
 [^ref-16]: [MMO Central Forums - User Review](https://www.mmocentralforums.com/forums/showthread.php?t=245391&page=3) - User review (sb1254) with scoring breakdown
@@ -144,3 +154,7 @@ Not currently sold digitally. GOG lists it only as a Dreamlist (wishlist) entry:
 [^ref-29]: [ESRB - 3-D Ultra MiniGolf Deluxe](https://www.esrb.org/ratings/6284/3-d-ultra-minigolf-deluxe/) - Rating E for Everyone; publisher listed as Dynamix, Inc.
 [^ref-30]: [Computing History - 3D Minigolf Deluxe](https://www.computinghistory.org.uk/det/71835/3D%20Minigolf%20Deluxe/) - Museum record: PC Windows CD-ROM, Sierra On-Line / Dynamix, July 1998
 [^ref-31]: [Sierra Chest - 3-D Ultra Minigolf](https://web.archive.org/web/20241210162841/https://sierrachest.com/index.php?a=games&id=108) - Collections and compilations list
+[^ref-32]: [InterAction, Vol. 11 No. 2, Summer 1998 (Sierra On-Line)](https://archive.org/details/035_interaction_volume_11_number_2_summer_1998) - Deluxe feature: "built-in multiplayer feature", "three new clubs: light, medium, and heavy"
+[^ref-33]: [Sierra Attractions - MiniGolf Deluxe reviews page (Wayback, March 9, 2001)](https://web.archive.org/web/20010309214745/http://www.sierra.com/attractions/titles/minigolf_deluxe/reviews.html) - Quotes the Personal Caddy PC Golf Software Library's write-up of the Deluxe demo
+[^ref-34]: [Gamezilla! - 3-D Ultra MiniGolf Deluxe review by Tim Miser (Wayback, December 5, 1998)](https://web.archive.org/web/19981205221036/http://www.gamezilla.com:80/reviews/na/3dminigolf.asp) - Posted September 10, 1998; three club sizes, fixed view angle, $10 rebate for owners of the original
+[^ref-35]: [InterAction, Summer 1997 (Sierra On-Line)](https://archive.org/details/inter-action-issue-31-summer-1997) - Feature on the original game: "Eighteen holes, one digital club"
