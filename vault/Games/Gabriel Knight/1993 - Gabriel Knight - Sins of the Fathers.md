@@ -10,7 +10,7 @@ series: Gabriel Knight
 engine: SCI2
 protagonist: Gabriel Knight
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-26'
 composer: [Robert Holmes]
 description: 'Gabriel Knight: Sins of the Fathers is a point-and-click adventure game
   developed and published by Sierra On-Line, released on December 17, 1993. Designed
@@ -19,19 +19,19 @@ tags: [1990s, adventure, gabriel-knight, jane-jensen, sci, sierra]
 ---
 # Gabriel Knight: Sins of the Fathers
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Gabriel Knight: Sins of the Fathers is a point-and-click adventure game developed and published by Sierra On-Line, released on December 17, 1993.[^ref-2] Designed by [[Jane Jensen]], it was her chance, in Jimmy Maher's words, "to make her very own game on her own terms" after co-designing EcoQuest and King's Quest VI.[^ref-5] Unlike Sierra's Quest games, it has a realistic New Orleans setting and focuses, despite its supernatural elements, on mature themes and detective work.[^ref-1]
+Gabriel Knight: Sins of the Fathers is a point-and-click adventure game developed and published by Sierra On-Line, released on December 17, 1993.[^ref-2] Designed by [[Jane Jensen]], it was her chance, in Jimmy Maher's words, "to make her very own game on her own terms" after co-designing EcoQuest and King's Quest VI.[^ref-5] Unlike Sierra's Quest games, it has a realistic New Orleans setting and focuses, despite its supernatural elements and humor, on mature themes and detective work.[^ref-1]
 
-A 2021 retrospective on Only Solitaire calls it "the best adventure game ever made by Sierra On-Line".[^ref-44]
+A 2021 retrospective on Only Solitaire calls it "the best adventure game ever made by Sierra On-Line", while adding that it shares with every other great video game a "lack of conceptual and literary depth".[^ref-44]
 
 MobyGames player reviewer Zovni similarly described it as "probably the finest Sierra adventure ever made".[^ref-35]
 
 The CD-ROM version's voice cast includes Tim Curry as the protagonist Gabriel Knight, Mark Hamill as Detective Mosely, Leah Remini as Grace Nakimura, and Michael Dorn as Dr. John.[^ref-2][^ref-3] Critics praised its story, voice cast and graphics,[^ref-2] and Computer Gaming World named it Adventure Game of the Year in its June 1994 issue (shared with Day of the Tentacle).[^ref-61] Despite not being a commercial success upon release,[^ref-2] the game spawned a beloved trilogy and has been consistently ranked among the greatest adventure games of all time.[^ref-5]
 
-Adventure Classic Gaming's retrospective concluded that Sierra On-Line "makes a splash in the history of adventure gaming" with this release, which "sets a standard for all other developers on how an adventure game should be made."[^ref-3] In the same review, the site argues that the game's "detailed blend of fiction with history has not been previously seen in adventure games".[^ref-3]
+Adventure Classic Gaming's retrospective concluded that Sierra On-Line "makes a splash in the history of adventure gaming" with this release, which "sets a standard for all other developers on how an adventure game should be made."[^ref-3]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-2]
@@ -70,7 +70,7 @@ Jensen explained her reasoning: "The really good thing about a mystery is there 
 
 The game spans ten days, each a chapter in the investigation;[^ref-26] within each day the plot advances step by step through cut scenes as the player completes key actions.[^ref-5] A running score tracks the actions the player completes, both required and optional.[^ref-2] The original release has a maximum score of 342.[^ref-26]
 
-The 2014 20th Anniversary Edition remake raises the maximum to 362 points (achieved via the "Master Schattenjager" path).[^ref-41][^ref-10]
+The 2014 20th Anniversary Edition remake raises the maximum to 362 points (which earns the "Master Schattenjager" achievement).[^ref-41][^ref-10]
 
 According to a GameFAQs walkthrough of the original release:[^ref-26]
 - **Days 1-5:** Investigation in New Orleans: the police station, crime scenes at Jackson Square and Lake Pontchartrain, the Voodoo Museum, a Tulane University lecture, St. Louis Cathedral, and the Gedde house
@@ -90,15 +90,15 @@ A notable mechanic is Gabriel's tape recorder, which lets the player replay earl
 
 ### Contemporary Reviews
 
-Gabriel Knight: Sins of the Fathers received exceptional critical acclaim upon release. In its June 1994 Premier Awards, Computer Gaming World named it co-Adventure Game of the Year, sharing the honor with LucasArts' Day of the Tentacle; the editors wrote that it "introduced elements from graphic novels", "nightmarish dream sequences and a dark human story that reads and plays extremely well." Narrator Virginia Capers received the magazine's inaugural Premier Award for Best Voice-over Acting (Female).[^ref-61] In November 1993, Johnny L. Wilson of Computer Gaming World said the opening dream sequence "was the first time I've actually experienced fear when viewing a computer game" and called it "an exceptional blend of art, game and understanding. It is for mature audiences for all the right reasons."[^ref-59] In the magazine's March 1994 issue, Charles Ardai wrote that even the floppy version "contains audio and video that outshines any cartoon on television and a story that could scare the bejeebers out of Stephen King."[^ref-60]
+Gabriel Knight: Sins of the Fathers received favorable reviews on release.[^ref-2] In its June 1994 Premier Awards, Computer Gaming World named it co-Adventure Game of the Year, sharing the honor with LucasArts' Day of the Tentacle; the editors wrote that it "introduced elements from graphic novels", "nightmarish dream sequences and a dark human story that reads and plays extremely well." Narrator Virginia Capers received the magazine's inaugural Premier Award for Best Voice-over Acting (Female).[^ref-61] In a sneak preview in the November 1993 issue, before the game was finished, Johnny L. Wilson said the opening dream sequence "was the first time I've actually experienced fear when viewing a computer game" and called it "an exceptional blend of art, game and understanding. It is for mature audiences for all the right reasons."[^ref-59] In the magazine's March 1994 issue, Charles Ardai, who also covered the CD-ROM edition, wrote that even in its floppy-disk incarnation the game "contains audio and video that outshines any cartoon on television and a story that could scare the bejeebers out of Stephen King." Looking back, Ardai found it "really a preposterous bit of silliness" but still "top-notch, Hollywood-quality entertainment."[^ref-60]
 
-White Wolf magazine gave the game an "Excellent" rating in May 1994, with reviewer James V. Trunzo writing that it "creates a New Orleans ambiance that's exciting and frightening."[^ref-2] Sierra's own Gabriel Knight website listed two further honours: Best of Show at CES 1993 and Computer Game Review's 1994 Adventure Game of the Year.[^ref-58] Sierra's own press release claimed the writing could "rival the best film scripts."[^ref-5]
+White Wolf magazine gave the game an "Excellent" rating in May 1994, with reviewer James V. Trunzo writing that it "creates a New Orleans ambiance that's exciting and frightening."[^ref-2] Sierra's own Gabriel Knight website listed two further honours: Best of Show at CES 1993 and Computer Game Review's 1994 Adventure Game of the Year.[^ref-58] Sierra's own press release claimed the story could "rival the best film scripts."[^ref-5]
 
 The Dutch magazine Power Unlimited gave the game 79% (database entry dated April 1994), noting, in Wikipedia's translation, "The further you penetrate New Orleans, city of Voodoo, the more exciting it becomes. Although there is a lot of clicking and the music is very disappointing, the game is still very absorbing."[^ref-62][^ref-2]
 
 ### Modern Assessment
 
-The game's reputation has endured. Adventure Classic Gaming awarded it a perfect 5/5, stating that "Sierra On-Line makes a splash in the history of adventure gaming with the release of Gabriel Knight: Sins of the Fathers" and that it "sets a standard for all other developers on how an adventure game should be made."[^ref-3]
+The game's reputation has endured. Adventure Classic Gaming awarded it a perfect 5/5.[^ref-3]
 
 Just Adventure gave the game an A grade. Reviewer Katie Scarlett declared: "In 15+ years of playing hundreds of adventure games, I can unequivocally state that this is one of finest I have ever had the pleasure to play. Simply put, GK is more than a classic, it is a masterpiece."[^ref-37]
 
@@ -122,9 +122,9 @@ By Jimmy Maher's account in The Digital Antiquarian, Jane Jensen "badgered them 
 
 Her background included a BA in Computer Science from Anderson University in Indiana and experience as a systems programmer at Hewlett-Packard.[^ref-4] She co-designed the first EcoQuest with Gano Haine and King's Quest VI with [[Roberta Williams]] before being given the opportunity to create her own project.[^ref-5]
 
-Ken Williams, Sierra's co-founder, was, by Jensen's account, highly skeptical of the project's commercial viability, telling her: "Okay, I'll let you do it, but I wish you'd come up with something happier!"[^ref-5] Jensen nonetheless recalled that "one of the great things about Sierra was that Ken Williams really believed in the artistic vision. If he gave you the chance to do a game, that was your responsibility. Nobody told you what to do with it."[^ref-2] In Jimmy Maher's words, she "was to be given carte blanche by the biggest adventure developer in the industry at the height of the genre's popularity to make exactly the game she wanted to make."[^ref-5]
+Ken Williams, Sierra's co-founder, was, by Jensen's account, highly skeptical of the project's commercial viability, telling her: "Okay, I'll let you do it, but I wish you'd come up with something happier!"[^ref-5] Jensen nonetheless recalled that "one of the great things about Sierra was that Ken Williams really believed in the artistic vision. If he gave you the chance to do a game, that was your responsibility. Nobody told you what to do with it. If it didn't sell, then you wouldn't do another game for him, but he would let you have that freedom."[^ref-2] In Jimmy Maher's words, she "was to be given carte blanche by the biggest adventure developer in the industry at the height of the genre's popularity to make exactly the game she wanted to make."[^ref-5]
 
-According to Wikipedia, the plot and atmosphere of Gabriel Knight: Sins of the Fathers were inspired by the film Angel Heart.[^ref-2] Jensen herself, in a Reddit AMA, named Blade Runner, The Others, and Angel Heart among her cinematic touchstones, adding that "Downtown was definitely inspiration for Anglophile Adventure and Angel Heart for GK1."[^ref-40] The story is loosely based on real-life voodoo culture, a "detailed blend of fiction with history" that Adventure Classic Gaming had not seen before in adventure games,[^ref-3] and its New Orleans settings include real landmarks such as Jackson Square, St. Louis Cathedral and St. Louis Cemetery.[^ref-26]
+According to Wikipedia, the plot and atmosphere of Gabriel Knight: Sins of the Fathers were inspired by the film Angel Heart.[^ref-2] Jensen herself, in a Reddit AMA, named Blade Runner, The Others, and Angel Heart among her cinematic touchstones, and singled out Angel Heart as an inspiration for this game.[^ref-40] The story is loosely based on real-life voodoo culture, a "detailed blend of fiction with history" that Adventure Classic Gaming had not seen before in adventure games,[^ref-3] and its New Orleans settings include real landmarks such as Jackson Square, St. Louis Cathedral and St. Louis Cemetery.[^ref-26]
 
 ### Production
 
@@ -194,7 +194,7 @@ CD-ROM version cast, per MobyGames' credits and Wikipedia:[^ref-63][^ref-2][^ref
 | Phone Guy #5 | Stuart M. Rosen |
 | Beignet Vendor | Stuart M. Rosen |
 
-Voice direction by Stuart M. Rosen, who had won numerous Emmy awards;[^ref-3] Rosen, a Los Angeles director, also arranged the cast auditions.[^ref-17]
+Tim Curry died on August 25, 2026, at the age of 80.[^ref-69]
 
 ### Technical Achievements
 
@@ -226,7 +226,7 @@ The game included a 20-minute behind-the-scenes AVI file on the CD version.[^ref
 | CPU | Intel 80386[^ref-13] | Intel 486DX[^ref-13] |
 | RAM | 4 MB[^ref-13] | 8 MB[^ref-13] |
 | Storage | 20 MB (floppy) / 1 MB (CD-ROM)[^ref-13] | |
-| Graphics | VGA[^ref-13] | SVGA (640x480, 256 colors)[^ref-46] |
+| Graphics | VGA (DOS); SVGA, 640x480, 256 colors (Windows)[^ref-13][^ref-46] | |
 | Sound | Sound Blaster and compatibles[^ref-46] | |
 
 #### Modern Compatibility
@@ -240,8 +240,8 @@ The game included a 20-minute behind-the-scenes AVI file on the CD version.[^ref
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | December 17, 1993 | MS-DOS, Windows 3.x | Initial release (floppy and CD-ROM)[^ref-2] |
-| 1.0a (GKCDPAT) | 1993-1994 | MS-DOS | CD-ROM version patch[^ref-13] |
-| 1.0b (GKPAT10B) | 1993-1994 | MS-DOS | Floppy release patch[^ref-13] |
+| 1.0a (GKCDPAT) | | MS-DOS | CD-ROM version patch;[^ref-13] Computer Gaming World's June 1994 patch list dates a Gabriel Knight CD-ROM update to January 21, 1994[^ref-61] |
+| 1.0b (GKPAT10B) | | MS-DOS | Floppy release patch[^ref-13] |
 | Macintosh | 1994 | Macintosh | Mac port[^ref-45] |
 | France Release | 1994 | MS-DOS | French localization[^ref-45] |
 | Budget Re-release | 1996 | MS-DOS | SierraOriginals budget re-release[^ref-45] |
@@ -268,7 +268,7 @@ The original release suffered from significant bugs. As MobyGames reviewer Ray S
 - **Day 6 Police Station Timing Issue:** Might be impossible to get into Mosely's office because the solution is timer-based and the distraction might not last long enough[^ref-13]
 - **Day 6 Sergeant Issue:** Sergeant returning too early; patch provides 30 seconds[^ref-47]
 - **African Snake Mound:** Mummies 'float' instead of walk if you leave the room too quickly[^ref-47]
-- **German CD-ROM Version:** Has major bug causing crashes at three points due to corrupted soundfile[^ref-1]
+- **German CD-ROM Version:** Has major bug causing crashes at at least three points due to corrupted soundfile[^ref-1]
 - **Windows 3.x Compatibility:** The Windows 3.x release does not work on 64-bit versions of Windows[^ref-13]
 - **Soft-lock Bug:** Can break the entire game by failing to pick up an easily missable single snake scale from a busy crime scene[^ref-48]
 
@@ -291,7 +291,7 @@ IMDb's user-submitted "Goofs" list notes a logic error: Gabriel records a colleg
 
 The game has two endings, decided by the player's choice in the final confrontation with the voodoo cult:[^ref-26]
 - **Try to save Malia:** Gabriel reaches out to Malia Gedde (worth 10 points in the original's points list)
-- **Betray Malia:** Gabriel uses the knife on her, or does nothing
+- **Betray Malia:** Gabriel uses the knife on her, or does nothing; she drags him into the fissure and both die[^ref-2]
 
 ## Legacy
 
@@ -317,6 +317,7 @@ The current digital releases carry Activision's name: GOG's store page lists the
 Fan-created patches have been developed to address technical issues with the original release, including:
 - **Gabriel Knight XP Installer 1.03:** Enrico Rolfi's unofficial replacement installer for the English CD-ROM version, fixing bugs on modern computers;[^ref-19] it does not work on 64-bit Windows[^ref-9]
 - **GK Speech Fix:** Community mod addressing DPCM audio encoding issues[^ref-22]
+- **ScummVM:** AllTinker also wrote a simpler realtime version of the speech fix, included in ScummVM 2.9.0 and later[^ref-22]
 - **NewRisingSun Patch:** Addresses the game's timer bugs and various gameplay issues[^ref-47][^ref-27]
 
 ### 20th Anniversary Edition
@@ -334,13 +335,11 @@ Jensen reflected on the novelization: "I didn't think about novels when I design
 
 ### Critical Perspective
 
-Gabriel Knight: Sins of the Fathers is often cited as evidence that adventure games could deliver mature, literary storytelling. Jimmy Maher notes that it "still places regularly at or near the top of lists of 'best adventure games of all time'" and has "received an unusual amount of academic attention for a point-and-click graphic adventure".[^ref-5]
+Gabriel Knight: Sins of the Fathers is often cited as evidence that adventure games could deliver mature, literary storytelling.[^ref-5] Jimmy Maher notes that it "still places regularly at or near the top of lists of 'best adventure games of all time'" and has "received an unusual amount of academic attention for a point-and-click graphic adventure". Maher's own verdict is more reserved: the game "strikes me as having been given the benefit of an awful lot of doubts". Maher faults its pixel hunts and several of its puzzles, finds the romance with Malia unconvincing, and says much of Gabriel's treatment of Grace "hasn't aged well".[^ref-5]
 
-Reviewers singled out its blend of real voodoo history with supernatural fiction.[^ref-3] The character of Grace Nakimura has been particularly praised as a groundbreaking female character: "Grace was acerbic, loyal, modest, courageous, and easily the most intelligent character, without any of the usual trappings of exaggerated nerdiness or arrogance... You don't get the feeling that she's a guaranteed prize to be handed to Gabriel when he becomes good enough at hero-ing."[^ref-48]
+Rock Paper Shotgun's Rebecca Jones called Grace Nakimura "an early exemplar of well-rounded female characters in video games": "Grace was acerbic, loyal, modest, courageous, and easily the most intelligent character, without any of the usual trappings of exaggerated nerdiness or arrogance... You don't get the feeling that she's a guaranteed prize to be handed to Gabriel when he becomes good enough at hero-ing."[^ref-48]
 
-The game attracted an unusual demographic for its time. Jensen observed in 2003: "I get a lot of letters from women and older people who want a great story, a beautiful environment to explore, and who hate shooters and 'twitch' games".[^ref-4]
-
-Tim Curry, who voiced Gabriel Knight, died on August 25, 2026, at the age of 80.[^ref-69]
+Maher also notes that "an unusual number of its fans were female".[^ref-5]
 
 ## Downloads
 
@@ -349,8 +348,6 @@ Tim Curry, who voiced Gabriel Knight, died on August 25, 2026, at the age of 80.
 - [Steam – Original Version](https://store.steampowered.com/app/495700/)
 - [GOG – 20th Anniversary Edition](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers_20th_anniversary_edition)
 - [Steam – 20th Anniversary Edition](https://store.steampowered.com/app/262000/)
-
-**Download / Preservation**
 
 **Manuals & Extras**
 - Manual PDF included with GOG release[^ref-20]
@@ -379,7 +376,7 @@ Tim Curry, who voiced Gabriel Knight, died on August 25, 2026, at the age of 80.
 [^ref-17]: [Episodic Content Magazine – Gabriel Knight Chapter 2 (Jane Jensen interview)](https://episodiccontentmag.com/2015/10/13/gabrielknight_ch2/) — Jensen's design process, "more extensive interface," sleeping bag anecdote, 100-150/300-400 page design docs
 [^ref-18]: [Steam – Gabriel Knight: Sins of the Fathers 20th Anniversary Edition](https://store.steampowered.com/app/262000/Gabriel_Knight_Sins_of_the_Fathers/) — 20AE store listing: developers/publisher, Oct 15, 2014 release, "all-new puzzles, scenes, and HD graphics," remastered Robert Holmes soundtrack, award claims
 [^ref-19]: [Enrico Rolfi's Gaming Tools – Gabriel Knight Installers and Patches](https://erolfi.wordpress.com/gabriel-knight-installers-and-patches/) — Gabriel Knight XP Installer 1.03, an unofficial replacement installer for the English CD-ROM version
-[^ref-20]: [GOG Manual Documentation](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers) — 36-page manual PDF; company listed as "Sierra / Activision", © 1993 Activision Publishing
+[^ref-20]: [GOG Manual Documentation](https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers) — Manual listed among the goodies; company listed as "Sierra / Activision", © 1993 Activision Publishing
 [^ref-21]: [Eurogamer – Gabriel Knight: Sins of the Fathers remake now on iOS and Android](https://www.eurogamer.net/articles/2015-07-23-gabriel-knight-sins-of-the-fathers-remake-now-on-ios-and-android) — July 23, 2015 mobile release of the 20th Anniversary Edition
 [^ref-22]: [AllTinker – GK Speech Fix (itch.io)](https://alltinker.itch.io/gk-speech-fix) — DPCM audio fix community patch and technical explanation
 [^ref-24]: [GameFAQs – Gabriel Knight: Sins of the Fathers Trivia](https://gamefaqs.gamespot.com/pc/562666-gabriel-knight-sins-of-the-fathers/trivia) — User-contributed trivia, including the "I Only Have Eyes for You" reference
@@ -408,7 +405,7 @@ Tim Curry, who voiced Gabriel Knight, died on August 25, 2026, at the age of 80.
 [^ref-58]: [Sierra Studios – The Gabriel Knight Mysteries: Overview](https://web.archive.org/web/20010626195137/http://www.sierrastudios.com/games/gk1/cindex2.html) — Sierra's own award list (Computer Game Review 1994 Adventure Game of the Year; CES 1993 Best of Show); "Tormented by terrifying nightmares"
 [^ref-59]: [Computer Gaming World #112 (November 1993), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_112) — Johnny L. Wilson: "first time I've actually experienced fear"; "It is for mature audiences for all the right reasons"
 [^ref-60]: [Computer Gaming World #116 (March 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_116) — Charles Ardai, "A Knight in Shining Horror": "outshines any cartoon on television"
-[^ref-61]: [Computer Gaming World #119 (June 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_119) — 1994 Premier Awards: Adventure Game of the Year shared with Day of the Tentacle; Virginia Capers, Best Voice-over Acting (Female)
+[^ref-61]: [Computer Gaming World #119 (June 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_119) — 1994 Premier Awards: Adventure Game of the Year shared with Day of the Tentacle; Virginia Capers, Best Voice-over Acting (Female); patch list: "Gabriel Knight CD-ROM Update … 1/21/94"
 [^ref-62]: [Power Unlimited Game Database](https://web.archive.org/web/20030926034952/http://www.powerweb.nl/database/index.php?&query%5border%5d=datum&ending=DESC&query%5bstart%5d=460) — Entry dated 1994-04-01: Gabriel Knight, PC, 79 (Dutch)
 [^ref-63]: [MobyGames – Gabriel Knight: Sins of the Fathers credits (DOS)](https://www.mobygames.com/game/116/gabriel-knight-sins-of-the-fathers/credits/dos/) — Voice cast and roles; voice director Stuart M. Rosen; Audio Engineers (Richard and Kelli Spurgeon), Sound Effects (Braymen, Holmes, Hanley, R. Spurgeon, Seibert), Music Conversions (Grandstaff, Usher, Braymen)
 [^ref-64]: [Adventure Classic Gaming – Jane Jensen Interview (Sierra News One, 1998)](http://www.adventureclassicgaming.com/index.php/site/interviews/128/) — Posted 1 November 1999, "courtesy of Sierra News One © 1998": "I joined them in Feb. of '91."
