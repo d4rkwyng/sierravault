@@ -10,7 +10,7 @@ series: Wizard of Id
 engine: Unknown
 protagonist: The Wizard
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-26'
 description: Wizard of Id's WizType is an educational typing game released in 1984
  by Sierra On-Line, designed to give keyboard novices lessons on improving their
  typing accuracy and speed.
@@ -18,7 +18,7 @@ tags: [1980s, educational, sierra, wizard-of-id]
 ---
 # Wizard of Id's WizType
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -82,6 +82,10 @@ COMPUTE! (issue 54, November 1984, p. 131) gave WizType a full review by James V
 
 Tony Morris reviewed the game for Family Computing (November 1984), describing it as "a strong contender in the touch-typing tutorial field" and adding that "Many kids enjoy the challenging arcade pace." He opened with the line "Learning to touch-type can be about as much fun as pulling weeds. WizType sets out to change that."[^ref-21] RUN's October 1984 new-products column described the Commodore 64 version: if the player types too slowly, the Spirit "turns into a dragon" and destroys the Wizard, and Bung the king's jester also appears.[^ref-22]
 
+*Computer Entertainer* reviewed the Apple version in June 1984, gave it 3½ stars out of 4 for both graphics and play action, and recommended it as "fun and worthwhile".[^ref-34] It had one complaint: a typing tutor with mistakes in its own text. "Unrequited" was misspelled as "unrequieted" in one of the practice paragraphs, and there were punctuation errors as well.[^ref-34] *Softalk* spotted the same slip in July, calling it "especially unfortunate to run across 'unrequieted love' in the paragraph typing drill of an educational program."[^ref-35] The Commodore 64 version spelled the word correctly. "The proofreader caught the error this time!" wrote *Computer Entertainer*.[^ref-34]
+
+Joyce Worley of *Electronic Games* (November 1984) found the documentation "a bit weak" but called the program "a guaranteed winner for anyone who'd like to learn to touch-type".[^ref-36] *InfoWorld* was cooler, warning that the Wizard "may also teach you some bad typing habits that may be hard to break and frustrate you with menus that don't allow you to escape."[^ref-37] *The Addison-Wesley Book of Atari Software 1985* judged it "probably the strongest software product of the genre", with 9.0 for video design and 8.5 for overall efficiency.[^ref-38]
+
 Antic's December 1984 Atari buyers guide said that "More than typing practice, WizType teaches you proper finger positioning on the keys and lets you work up to the amusing typing game."[^ref-24] In TPUG Magazine (issue 15, June/July 1985), reviewer Marya Miller called it "the first typing tutor of any nature that I have been able to stick with" and wrote that "Using Wiztype is more like playing a very good game than learning a skill."[^ref-23]
 
 ### Modern Assessment
@@ -97,7 +101,11 @@ A 2017 retrospective on megalextoria said that "in 1984 The Wizard of Id's WizTy
 
 ### Origins
 
-In 1984, Sierra On-Line put out two games based on the Wizard of Id comic strip, WizType and WizMath.[^ref-6][^ref-19] The strip had been running since November 9, 1964.[^ref-19] In its February 1984 "Video Game Gazette," Computer Games reported an agreement between Sierra On-Line and Sydney Development Corp. to turn Johnny Hart's comic strips into computer games. The first batch of "an announced 80 (!) games" was Quest for Tires, Wiztype, Wizworld, Wizlab, Wizmath, Wizspell, Dot to Dot Zot and Bung Juggler, and the educational titles were to be available for "all major home computers" and ColecoVision.[^ref-29] The same item said "Wiztype will be the first independent product for Coleco's Adam computer."[^ref-29] Apple II Bits ties the choice of format to the education market: "With the Apple II being popular in education, it made sense to shoehorn this license into a pair of edutainment titles."[^ref-6]
+In 1984, Sierra On-Line put out two games based on the Wizard of Id comic strip, WizType and WizMath.[^ref-6][^ref-19] The strip had been running since November 9, 1964.[^ref-19]
+
+The licensing agreement between Sydney and Sierra was announced in New York on July 28, 1983. *The Logical Gamer* reported that it brought Sydney an initial $1 million in royalty advances and called for at least eight educational and entertainment programs within a year and a half. Michael Bate, later credited as one of WizType's designers, was then Sydney's Director of Design/Graphics, and told the magazine: "We have scored a coup."[^ref-31] *Video Games* reported in October 1983 that Sydney had introduced WizType at the Consumer Electronics Show.[^ref-32] *Computer Entertainer* said in September that Sierra hoped to have it out for Christmas on Apple, Atari, Coleco and Commodore 64 computers.[^ref-33]
+
+In its February 1984 "Video Game Gazette," Computer Games reported an agreement between Sierra On-Line and Sydney Development Corp. to turn Johnny Hart's comic strips into computer games. The first batch of "an announced 80 (!) games" was Quest for Tires, Wiztype, Wizworld, Wizlab, Wizmath, Wizspell, Dot to Dot Zot and Bung Juggler, and the educational titles were to be available for "all major home computers" and ColecoVision.[^ref-29] The same item said "Wiztype will be the first independent product for Coleco's Adam computer."[^ref-29] Apple II Bits ties the choice of format to the education market: "With the Apple II being popular in education, it made sense to shoehorn this license into a pair of edutainment titles."[^ref-6]
 
 ### Production
 
@@ -117,11 +125,11 @@ WizType was developed by Sydney Development Corp. and published by Sierra.[^ref-
 - **DOS:** 128 KB RAM, CGA graphics (including CGA composite) and PC speaker sound[^ref-2]
 - **Media:** 5.25" floppy disk[^ref-16][^ref-20]
 - **Input:** Keyboard[^ref-10]
-- **Price:** $34.95; the Commodore 64 cartridge version was $39.95[^ref-17][^ref-21][^ref-22]
+- **Price:** $34.95; the Commodore 64 cartridge version was $39.95.[^ref-17][^ref-21][^ref-22] *Computer Entertainer* listed the Apple version at $29.95 in June 1984.[^ref-34] Radio Shack's 1987 computer catalog still listed it at $34.95.[^ref-39]
 
 ### Cut Content
 
-According to MobyGames, a ColecoVision/ADAM version of WizType was planned but never released.[^ref-2] The plan dates to early 1984, when Computer Games reported that Wiztype would be the first independent product for Coleco's Adam computer.[^ref-29]
+According to MobyGames, a ColecoVision/ADAM version of WizType was planned but never released.[^ref-2] The plan dates to 1983. *Computer Entertainer* listed Coleco among the systems in September,[^ref-33] and *Video Games* wrote in December that "hopefully" WizType would be the first independent product for Coleco's new Adam computer.[^ref-32] Computer Games repeated the claim in February 1984, without the "hopefully".[^ref-29]
 
 ### Easter Eggs and Trivia
 
@@ -206,3 +214,12 @@ WizType is one of Sierra's early edutainment titles, released in the same year a
 [^ref-28]: [Atarimania – Wizard of Id's WizType (Atari 8-bit)](https://www.atarimania.com/game-atari-400-800-xl-xe-wizard-of-id-s-wiztype-_5790.html) – developer Sydney Development Corp., publisher Sierra On-Line, 1984, disk, keyboard controls, serial SRL-231
 [^ref-29]: [Internet Archive – Computer Games, February 1984](https://archive.org/details/computer_games_feb84) – "Video Game Gazette" item on the Sierra On-Line and Sydney Development Corp. Johnny Hart agreement, the first batch of an announced 80 games including Wiztype, and Wiztype as the first independent product for Coleco's Adam
 [^ref-30]: [MobyGames – Chuck Benton credits](https://www.mobygames.com/person/6030/chuck-benton/credits/) – Wizard of Id's WizType (1984, Apple II): Programmed by
+[^ref-31]: [The Logical Gamer, September 1983](https://archive.org/details/logical_gamer_sep83) – Sydney and Sierra licensing agreement announced July 28 in New York; $1 million in royalty advances; Michael Bate quote
+[^ref-32]: [Video Games, October and December 1983 (both in this archive.org item)](https://archive.org/details/video_games_jan84) – October: Wiztype "introduced at the CES by Sydney Development Corp."; December, "Cartoon Capers": hoped to be the first independent product for the Coleco Adam
+[^ref-33]: [Computer Entertainer, September 1983 (vol. 2 no. 6)](https://archive.org/details/computer-entertainer-2-6) – "B.C. Comes to Sierra On-Line": hoped-for Christmas release on Apple, Atari, Coleco and Commodore 64
+[^ref-34]: [Computer Entertainer, June 1984 (vol. 3 no. 3), p. 37](https://archive.org/details/computer-entertainer-3-3) – Apple review, 3½ stars for graphics and play action, $29.95; "unrequieted" misspelling, corrected in the Commodore 64 version
+[^ref-35]: [Softalk, July 1984, p. 86](https://archive.org/details/softalkv4n11jul1984) – Apple review; "unrequieted love"; $34.95; credits Chuck Benton with the four designers
+[^ref-36]: [Electronic Games, November 1984](https://archive.org/details/Electronic_Games_Volume_02_Number_16_1984-11_Reese_Communications_US) – review by Joyce Worley; "a guaranteed winner"
+[^ref-37]: [InfoWorld, October 22, 1984, p. 72](https://archive.org/details/bub_gb_nC4EAAAAMBAJ) – summary of its September 17, 1984 review
+[^ref-38]: [The Addison-Wesley Book of Atari Software 1985, pp. 146–147](https://archive.org/details/addison-wesley-atari-software-1985) – ratings; "probably the strongest software product of the genre"; 32K, disk, $35
+[^ref-39]: [Radio Shack Computer Catalog RSC-17 (1987)](https://archive.org/details/RSC-17_Computer_Catalog_1987_Radio_Shack_a) – "Wiz Type", $34.95, "Twenty typing levels to choose from"
