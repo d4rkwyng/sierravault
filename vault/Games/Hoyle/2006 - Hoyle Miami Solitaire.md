@@ -10,7 +10,7 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: ''
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-26'
 description: Hoyle Miami Solitaire is a 2006 Windows solitaire compilation developed
   and published by Encore Software under the Hoyle brand, offering 55 solitaire games
   in a 1920s Art Deco Miami setting.
@@ -18,11 +18,11 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Miami Solitaire
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Hoyle Miami Solitaire is a solitaire compilation for Windows PCs, developed and published by Encore Software under the Hoyle brand [^ref-1][^ref-2][^ref-10][^ref-27]. GameFAQs and Metacritic give its release date as November 15, 2006 [^ref-1][^ref-31], and Gamezebo's review of the game was published on November 17, 2006 [^ref-5]. The game wraps its card play in the Art Deco Jazz Age of Miami [^ref-5], and an Australian retailer's product listing advertises "55 Favourites Played in an Exciting 1920's Storyline" [^ref-3]. The game was also sold as *Hoyle South Beach Solitaire*: the ESRB rated it under that title for Windows PC with Encore Software as publisher [^ref-25], GameFAQs lists the name as a European alternate title [^ref-1], and MobyGames records a 2007 United Kingdom release under that name by Greenstreet Software [^ref-12][^ref-23].
+Hoyle Miami Solitaire is a solitaire compilation for Windows PCs, developed and published by Encore Software under the Hoyle brand [^ref-1][^ref-2][^ref-10][^ref-27]. GameFAQs and Metacritic give its release date as November 15, 2006 [^ref-1][^ref-31], and Gamezebo's review of the game was published on November 17, 2006 [^ref-5]. Amazon's listing for the download version gives an earlier "Date First Available" of October 10, 2006 [^ref-33]. The game wraps its card play in the Art Deco Jazz Age of Miami [^ref-5], and an Australian retailer's product listing advertises "55 Favourites Played in an Exciting 1920's Storyline" [^ref-3]. The game was also sold as *Hoyle South Beach Solitaire*: the ESRB rated it under that title for Windows PC with Encore Software as publisher [^ref-25], GameFAQs lists the name as a European alternate title [^ref-1], and MobyGames records a 2007 United Kingdom release under that name by Greenstreet Software [^ref-12][^ref-23]. The British box is titled "South Beach Solitaire Games" and carries a 2007 Encore copyright [^ref-34].
 
 The collection offers 55 solitaire games, including four new and exclusive bonus games, split between a Quick Play mode and a Story mode of more than 100 levels [^ref-30][^ref-28]. In Story mode, host John Carlisle Dunsworthy guides the player through the annual Miami Beach Solitaire Invitational, and winnings are spent decorating a mansion at Key Biscayne [^ref-5].
 
@@ -70,7 +70,7 @@ The collection includes 55 solitaire games, among them four new and exclusive bo
 
 ### Contemporary Reviews
 
-Documented contemporary coverage is thin. In a review published November 17, 2006, Gamezebo awarded the game 70/100, with reviewer Joel Brodie calling it "a collection of over 55 original diversions officially branded by the leading name in PC and tabletop playing card manufacturing" and saying "you won't find a classier, or more relaxing, casual amusement around" [^ref-5]. He found the starring characters "pleasingly stylized, yet a bit too static," wanted more play modes, and warned that players "will soon tire of scenarios which simply rehash existing challenges" [^ref-5]. He concluded that "Hoyle Miami Solitaire might not be the most awe-inspiring offering of its kind, but it does an excellent job of capturing both the authentic pastime (and metropolis on which it's based)'s sunny disposition" [^ref-5].
+Documented contemporary coverage is thin. In a review published November 17, 2006, Gamezebo awarded the game 70/100, with reviewer Joel Brodie calling it "a collection of over 55 original diversions officially branded by the leading name in PC and tabletop playing card manufacturing" and saying "you won't find a classier, or more relaxing, casual amusement around" [^ref-5]. Brodie found the starring characters "pleasingly stylized, yet a bit too static," wanted more play modes, and warned that players "will soon tire of scenarios which simply rehash existing challenges" [^ref-5]. The review concluded that "Hoyle Miami Solitaire might not be the most awe-inspiring offering of its kind, but it does an excellent job of capturing both the authentic pastime (and metropolis on which it's based)'s sunny disposition" [^ref-5].
 
 Gamezebo's 2008 game page rated it three and a half stars, listing "Art deco styling," "Huge assortment of games" and "Collectible mansion accessories" among its pros and "Rehashes certain challenges" and "Two play modes only" among its cons [^ref-32].
 
@@ -97,7 +97,7 @@ The game was developed and published by Encore Software [^ref-1][^ref-2][^ref-11
 ### Technical Specifications
 
 **System Requirements:**[^ref-3][^ref-30]
-- **Operating System:** Windows XP (Home & Pro) SP2 / Windows Vista
+- **Operating System:** Windows XP (Home & Pro) SP2 / Windows Vista (the front of the British box says "Windows 98/ME/2000/XP/Vista"; its back lists only XP and Vista)[^ref-34]
 - **Processor:** Pentium III 866 MHz or higher
 - **RAM:** 128 MB
 - **Hard Disk Space:** 34 MB free
@@ -113,6 +113,7 @@ The game was developed and published by Encore Software [^ref-1][^ref-2][^ref-11
 | Initial | November 15, 2006 | PC | Release by Encore Software; GameFAQs lists it as an online release on this date[^ref-1] (Gamezebo review dated November 17, 2006[^ref-5]) |
 | Australia (PAL) | Undated | PC | Mindscape retail release as "HOYLE Miami Solitaire"[^ref-3] |
 | UK | 2007 | PC | Greenstreet Software release as "Hoyle South Beach Solitaire"[^ref-12][^ref-23] |
+| Bundle with Hoyle Backgammon | © 2007 | PC | Encore CD-ROM, with the game titled "South Beach Solitaire"[^ref-35] |
 
 ### Easter Eggs and Trivia
 
@@ -130,7 +131,7 @@ No sales figures have been found. Australian retailer The Gamesmen listed the ti
 
 ### Collections
 
-The game is catalogued as part of the Hoyle franchise [^ref-1][^ref-2]. The Gamesmen filed it under the "Casino & Cards" genre [^ref-3].
+The game is catalogued as part of the Hoyle franchise [^ref-1][^ref-2]. The Gamesmen filed it under the "Casino & Cards" genre [^ref-3]. Encore also sold it on one CD-ROM with Hoyle Backgammon, under the *South Beach Solitaire* name; the box has a 2007 copyright and an ESRB rating of Everyone [^ref-35].
 
 ### Critical Perspective
 
@@ -220,3 +221,6 @@ Hoyle Miami Solitaire comes from the later, Encore-published stretch of a series
 [^ref-30]: [Encore (Hoyle Gaming) – HOYLE Miami Solitaire product page (Wayback, December 6, 2006)](https://web.archive.org/web/20061206004254/http://www.hoylegaming.com:80/product.asp?id=1117) – "more than 100 levels and 55 different game types, including four new and exclusive bonus games"; $19.99; 60-minute trial; system requirements; Encore, Inc., a Navarre Corporation Company
 [^ref-31]: [Metacritic – Hoyle Miami Solitaire details](https://www.metacritic.com/game/hoyle-miami-solitaire/details/) – PC, Encore Software, initial release date Nov 15, 2006; genre "Board"
 [^ref-32]: [Gamezebo – Hoyle Miami Solitaire game page (Wayback, August 2008)](https://web.archive.org/web/20080828160629/http://www.gamezebo.com/games/hoyle-miami-solitaire) – Encore Software publisher/developer; three and a half stars; pros and cons list
+[^ref-33]: [Amazon – Hoyle Miami Solitaire (Download)](https://www.amazon.com/dp/B006ZNGN66) – "Date First Available: October 10, 2006" (a catalogue field)
+[^ref-34]: [eBay – Hoyle South Beach Solitaire, UK box photographs](https://www.ebay.com/itm/287437513392) – front and back of the sealed Greenstreet box: title, © 2007 Encore Software, Inc., system requirements
+[^ref-35]: [eBay – Hoyle South Beach Solitaire & Backgammon, box photographs](https://www.ebay.com/itm/168948502318) – front and back of the Encore bundle: "Hoyle Backgammon and Hoyle South Beach Solitaire © 2007 Encore Software, Inc."
