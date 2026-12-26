@@ -15,7 +15,7 @@ last_updated: "2026-12-26"
 
 Muriel Tramis is recognized as the first credited Black female game designer.[^ref-4] Born in 1958 in Fort-de-France, Martinique,[^ref-2] she made adventure games that took on themes the industry usually left alone, such as colonisation and slavery.[^ref-11] She joined Coktel Vision in 1986 and quickly became the studio's leading talent, earning the informal title of "the Roberta Williams of France."[^ref-3] Tramis herself has said: "I've often been compared to Roberta Williams."[^ref-8]
 
-Tramis describes her approach to design simply: "I don't design a game for a particular message or meaning. I create what I think would be fun. Games are meant to be enjoyable, and if you learn something along the way, that's great."[^ref-4] Phil Salvador of The Obscuritory notes that although she is best known for adventure games such as The Bizarre Adventures of Woodruff and the Schnibble and the Gobliiins series, her earlier games, "Méwilo" (1987) and "Freedom: Rebels in the Darkness" (1988), are "more provocative."[^ref-5] She co-created the Gobliiins series with Pierre Gilhodes.[^ref-3] As USC Games put it, while her design philosophy begins with the joy of play, "her games often spark deeper conversations about real-world issues."[^ref-4]
+Tramis describes her approach to design simply: "I don't design a game for a particular message or meaning. I create what I think would be fun. Games are meant to be enjoyable, and if you learn something along the way, that's great."[^ref-4] Phil Salvador of The Obscuritory notes that although she is best known for adventure games such as The Bizarre Adventures of Woodruff and the Schnibble and the Gobliiins series, her earlier games are "more provocative, often dealing explicitly with race and sexuality at a time when few games approached either subject."[^ref-5] She co-created the Gobliiins series with Pierre Gilhodes.[^ref-3] As USC Games put it, while her design philosophy begins with the joy of play, "her games often spark deeper conversations about real-world issues."[^ref-4]
 
 ## Career
 
@@ -33,7 +33,7 @@ Her debut came in 1987 with "Méwilo," created in collaboration with créolité 
 
 Tramis then directed "Freedom: Rebels in the Darkness" in 1988,[^ref-2] a game that Phil Salvador of The Obscuritory describes as still shocking today: "Freedom still shocks today, and that it debuted the same year as Super Mario Bros. 2 is almost unfathomable in the traditional framework of game history and culture."[^ref-5]
 
-Through the late 1980s and 1990s, Tramis worked on most of Coktel's adventure games, in roles ranging from conception and scenario writing to project management.[^ref-17] With Pierre Gilhodes, she co-created the Gobliiins series.[^ref-3] La Croix calls her the creator of [[1991 - A.J.'s World of Discovery|Adibou]]; other sources credit Roland Oskian and Manuelle Mauger,[^ref-19][^ref-21] and Le Temps calls her a co-designer ("co-conceptrice") of the game.[^ref-29] Coming Soon Magazine reported that over 1.5 million copies of the ADI series, the line that includes Adibou, had been sold worldwide since its introduction in 1990.[^ref-25] Les Echos reported in 1994 that Coktel estimated its Adi range held 65% of the French educational software market and 35% of the European one.[^ref-26]
+Through the late 1980s and 1990s, Tramis worked on most of Coktel's adventure games, in roles ranging from conception and scenario writing to project management.[^ref-17] With Pierre Gilhodes, she co-created the Gobliiins series.[^ref-3] Accounts of her part in [[1991 - A.J.'s World of Discovery|Adibou]] differ. La Croix calls her its creator,[^ref-19] Le Temps a co-designer ("co-conceptrice"),[^ref-29] and Phil Salvador writes that she co-created the Adi and Adibou franchise.[^ref-31] Konbini calls her the game's designer ("la conceptrice du jeu") while naming Roland Oskian and Manuelle Mauger as co-creators.[^ref-21] Coming Soon Magazine reported that over 1.5 million copies of the ADI series, for children from 7 to 15, had been sold worldwide since 1990; it presented Adiboo as ADI's cousin, for the youngest.[^ref-25] Les Echos reported in 1994 that Coktel estimated its Adi range held 65% of the French educational software market and 35% of the European one.[^ref-26]
 
 Sierra On-Line's acquisition of Coktel Vision, finalised in October 1993, widened the studio's international distribution.[^ref-3] As Tramis explained: "We benefited from an expanded sales and marketing environment, as our product catalog grew but it was positive because we opened up to the world."[^ref-8]
 
@@ -41,13 +41,13 @@ Sierra On-Line's acquisition of Coktel Vision, finalised in October 1993, widene
 
 In 2003, following new management's decision to subcontract some of Coktel's major titles, Tramis departed and founded Avantilles, a company specializing in real-time 3D applications for the web.[^ref-2][^ref-3]
 
-Recent years have brought increasing recognition for Tramis's pioneering role in gaming history. In February 2025, she became the first recipient of the USC Games Lifetime Achievement Award.[^ref-4] In March 2025, the IGDA Foundation named her the recipient of its Gerald Lawson Award for Achievement in Game Development, announced on March 3, 2025, and the Foundation said the award would be presented during the Game Developers Conference on March 18.[^ref-13][^ref-23] Her current project, "Remembrance: Les Jarres d'or de la Pelée," is an adventure game produced between Martinique and La Réunion; the player takes the role of Philadora, a young science journalist, in a story set partly in Saint-Pierre in 1900. In a La 1ère interview published on May 1, 2026, Tramis said she had first meant to remake Méwilo for its 30th anniversary before writing a new game, and that a crowdfunding campaign originally planned for May was now expected in September 2026. She said a 2027 release would be ideal, with a PC version first and console and mobile versions to follow.[^ref-27] The Haitian artist Kendy Joseph is the project's art director.[^ref-29] USC Games describes the project as exploring the history of Martinique as a French colony through the story of several generations of a family both before and after slavery.[^ref-4]
+Recent years have brought increasing recognition for Tramis's pioneering role in gaming history. In February 2025, she became the first recipient of the USC Games Lifetime Achievement Award.[^ref-4] In March 2025, the IGDA Foundation named her the recipient of its Gerald Lawson Award for Achievement in Game Development, announced on March 3, 2025, and the Foundation said the award would be presented during the Game Developers Conference on March 18.[^ref-13][^ref-23] Her current project, "Remembrance: Les Jarres d'or de la Pelée," is an adventure game produced between Martinique and La Réunion; the player takes the role of Philadora, a young science journalist, in a story set partly in Saint-Pierre in 1900. She had launched a crowdfunding campaign for a Méwilo remake in early 2018.[^ref-31] In a La 1ère interview published on May 1, 2026, Tramis said she had first meant to remake Méwilo for its 30th anniversary before writing a new game, and that a crowdfunding campaign was planned; the article, updated on June 13, moved it from May to September 2026. She said a 2027 release would be ideal, with a PC version first and console and mobile versions to follow.[^ref-27] The Haitian artist Kendy Joseph is the project's art director.[^ref-29] USC Games describes the project as exploring the history of Martinique as a French colony through the story of several generations of a family both before and after slavery.[^ref-4]
 
 ## Notable Works
 
 ### Méwilo (1987)
 
-Tramis's debut game drew from the legend of the golden jars in Martinique—a dark tradition where slave masters had trusted slaves bury jars of gold, then killed them so their spirits would guard the treasure.[^ref-1] The game cast players as paranormal investigators seeking to lay these spirits to rest by finding their descendants and performing rituals.[^ref-1] Created with Patrick Chamoiseau, it won a silver medal from the department of culture in Paris for its exploration of French-Caribbean culture.[^ref-10]
+Tramis's debut game drew on a Martinican legend, that of the golden jars. It tells of plantation masters who, at the height of the slave revolts, had their most trusted slave bury their gold, then killed the slave so that the ghost would guard it.[^ref-1][^ref-32] The player is a parapsychologist called to Saint-Pierre to investigate a zombie haunting a plantation, who proves to be the ghost of the murderous master. The solution involves finding the jar and bringing the descendants of those involved to a ceremony.[^ref-32] Created with Patrick Chamoiseau, it won a silver medal from the department of culture in Paris for its exploration of French-Caribbean culture.[^ref-10]
 
 ### Freedom: Rebels in the Darkness (1988)
 
@@ -55,7 +55,7 @@ Freedom tackled slavery head-on, combining adventure and strategy elements as pl
 
 ### Gobliiins Series (1991–1993)
 
-[[1991 - Gobliiins|Gobliiins]] was co-created with Pierre Gilhodes.[^ref-3] Tramis credits Gilhodes with its system of three characters with complementary talents, and compares its absurd humour to that of Monty Python.[^ref-8] She was project manager on [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]] and co-creator and project manager of [[1993 - Goblins Quest 3|Goblins Quest 3]].[^ref-17] According to a Planète Aventure forum post relaying Pierre Gilhodes's August 2025 Kickstarter update, she also helped write the scenario of two levels of [[2026 - Gobliins 6|Gobliins 6]], the 2nd and the 12th.[^ref-28]
+[[1991 - Gobliiins|Gobliiins]] was co-created with Pierre Gilhodes.[^ref-3] Tramis says that its system of cooperating characters with complementary talents "belongs primarily to Pierre Gilhodes", and compares its absurd humour to that of Monty Python.[^ref-8] She was project manager on [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]] and co-creator and project manager of [[1993 - Goblins Quest 3|Goblins Quest 3]].[^ref-17] According to a Planète Aventure forum post relaying Pierre Gilhodes's August 2025 Kickstarter update, she also helped write the scenario of two levels of [[2026 - Gobliins 6|Gobliins 6]], the 2nd and the 12th.[^ref-28] Red Art Games released the *Gobliiins Collection*, a set of five of the series' games, for PlayStation 5, Xbox Series and Switch in May 2026.[^ref-33]
 
 ### Lost in Time (1993)
 
@@ -69,13 +69,14 @@ Tramis was project leader on [[1995 - The Bizarre Adventures of Woodruff and the
 
 Tramis's approach to game design focuses on entertainment value while allowing deeper meanings to emerge. As she explains: "I don't design a game for a particular message or meaning. I create what I think would be fun. Games are meant to be enjoyable, and if you learn something along the way, that's great."[^ref-4] Of her early work, she noted: "With just my computer science training, I worked only with intuition, because the game designer job did not exist yet. There was no guide, no recipe, no teaching. Everything had to be invented."[^ref-8]
 
-Among the people she admires, she names Martin Luther King Jr. and Nelson Mandela, who both fought for Black people's rights, and in France Christiane Taubira.[^ref-6] She was also influenced by early LucasFilm games' style and her childhood love of board games, as well as the "murder parties" she organized at home for friends, which she transposed into the interactive mechanisms of Méwilo and Freedom.[^ref-8]
+Among the people she admires, she names Martin Luther King Jr. and Nelson Mandela, who both fought for Black people's rights, and in France Christiane Taubira.[^ref-6] She has said she was "probably influenced by the first LucasFilm games' style", and also cites her childhood love of board games, as well as the "murder parties" she organized at home for friends, which she transposed into the interactive mechanisms of Méwilo and Freedom.[^ref-8]
 
 Tramis also advocates strongly for women in the gaming industry: "Women are 50% of the population playing video games, so I think they should be 50% of the video game designers."[^ref-6] Her two mottos for young women: "Don't dream your life but live your dream" and "She didn't know it was impossible, so she did it."[^ref-6]
 
 ## Awards and Honors
 
 - **Chevalier de la Légion d'Honneur** (by decree of 13 July 2018, in the 14 July promotion)[^ref-2][^ref-19] — Presented at the opening of Paris Games Week on October 25, 2018. She is the first woman from the games industry to receive this distinction.[^ref-7][^ref-19] La Croix and Game Developer called her the second games-industry figure after David Cage (2014),[^ref-12][^ref-19] but Yves Guillemot had been made chevalier on 14 July 2016;[^ref-22] French Wikipedia counts her as the third.[^ref-7]
+- **100 Femmes de Culture** (2021) — Named among the year's hundred women at the Palais de Tokyo in Paris on October 14, 2021.[^ref-7]
 - **Pégase d'honneur** (March 7, 2024) — Prix d'honneur for her whole career at the Pégases, the French video game awards modelled on the César awards.[^ref-15]
 - **USC Games Lifetime Achievement Award** (February 2025) — First recipient of this inaugural award.[^ref-4]
 - **Gerald Lawson Award for Achievement in Game Development** (2025) — Announced by the IGDA Foundation on March 3, 2025, to be presented during the Game Developers Conference on March 18, 2025; the award honors "underrepresented minorities in the game development community."[^ref-13][^ref-23]
@@ -84,9 +85,9 @@ Tramis also advocates strongly for women in the gaming industry: "Women are 50% 
 
 ## Legacy
 
-USC Games describes Tramis as the first credited Black female game designer, adding that she "pioneered a path for Black female game designers."[^ref-4] Her work has been described as "interesting not just as one of the first female game designers, but also as probably the first game designer hailing from Martinique."[^ref-16]
+USC Games describes Tramis as the first credited Black female game designer, adding that she "pioneered a path for Black female game designers."[^ref-4] She has been described as "interesting not just as one of the first female game designers, but also as probably the first game designer hailing from Martinique."[^ref-16]
 
-Video game journalist Elijah Lee, whose "A First Lady of Gaming" micro-documentary identified her, described working through company photos and directories to confirm her place in history.[^ref-1] Her work has also been the subject of academic study.[^ref-14]
+Video game journalist Elijah Lee, whose "A First Lady of Gaming" micro-documentary identified her, first searched company photos and lists of employees, which "didn't lead me anywhere". Lee eventually asked Tramis directly who the first Black female game designer was, and she replied: "Well, I'm pretty sure that it's me!"[^ref-1] Her work has also been the subject of academic study.[^ref-14]
 
 ## Games
 
@@ -102,6 +103,7 @@ Credits per MobyGames unless noted.[^ref-17]
 - **1989** — Oliver & Compagnie — Role: Conception
 - **1990** — Cougar Force — Role: Project Manager
 - **1990** — Geisha — Role: Author
+- **1991** — [[1991 - A.J.'s World of Discovery|Adibou (A.J.'s World of Discovery)]] — Role: called creator, co-designer or designer depending on the source; not in her MobyGames credits[^ref-19][^ref-29][^ref-21]
 - **1991** — [[1991 - Fascination|Fascination]] — Role: Conception
 - **1991** — [[1991 - Gobliiins|Gobliiins]] — Role: Conception (co-created with Pierre Gilhodes)
 - **1992** — [[1992 - Bargon Attack|Bargon Attack]] — Role: Product Manager
@@ -115,11 +117,12 @@ Credits per MobyGames unless noted.[^ref-17]
 ### Post-Coktel Era (2003–Present)
 
 - **2009** — [[2009 - Gobliiins 4|Gobliiins 4]] — Role: Special Thanks (co-author of the scenarios for the first three Goblins games and of the ergonomics system)[^ref-20]
-- TBA — Remembrance: Les Jarres d'or de la Pelée (in development; in May 2026 La 1ère reported a crowdfunding campaign expected in September 2026)[^ref-27]
+- **2026** — [[2026 - Gobliins 6|Gobliins 6]] — Role: helped write the scenario of levels 2 and 12[^ref-28]
+- TBA — Remembrance: Les Jarres d'or de la Pelée (in development as of June 2026, when La 1ère gave September 2026 for its crowdfunding campaign)[^ref-27]
 
 ## References
 
-[^ref-1]: [Video Game History Foundation Podcast](https://gamehistory.org/ep-4-elijah-lee-finds-the-first-black-female-game-designer/) — Elijah Lee's research on Tramis; golden-jar legend, company photos and directories
+[^ref-1]: [Video Game History Foundation Podcast](https://gamehistory.org/ep-4-elijah-lee-finds-the-first-black-female-game-designer/) — Elijah Lee's research on Tramis; golden-jar legend, the search through company photos and documents, "I'm pretty sure that it's me!"
 [^ref-2]: [Wikipedia](https://en.wikipedia.org/wiki/Muriel_Tramis) — Birth year and place, schooling, Aérospatiale, Méwilo and Freedom, Lost in Time, Légion d'honneur, Avantilles
 [^ref-3]: [Wikipedia - Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) — Joined 1986, "Roberta Williams of France", Gobliiins with Gilhodes, Sierra deal finalised 29 October 1993, 2003 departure
 [^ref-4]: [USC Games News](http://cinema.usc.edu/news/article.cfm?id=72232) — USC Games Lifetime Achievement Award, February 27, 2025; "first credited Black female game designer"; Tramis quote; Remembrance
@@ -149,3 +152,6 @@ Credits per MobyGames unless noted.[^ref-17]
 [^ref-28]: [Planète Aventure forum – Gobliins 6 thread](https://www.planete-aventure.net/forums/viewtopic.php?p=260050) — Forum post relaying Pierre Gilhodes's August 2025 Kickstarter update: Muriel Tramis helped write the scenario of levels 2 and 12
 [^ref-29]: [Le Temps - On a rencontré Muriel Tramis, co-conceptrice du mythique jeu vidéo «Adibou» (9 August 2022)](https://www.letemps.ch/culture/on-rencontre-muriel-tramis-coconceptrice-mythique-jeu-video-adibou) — Calls her "co-conceptrice" of Adibou; photo caption names Kendy Joseph as art director of "Remembrance"
 [^ref-30]: [MO5.COM - Muriel Tramis membre d'honneur de MO5.COM](https://mag.mo5.com/muriel-tramis-membre-dhonneur-de-mo5-com/) — Announces she "vient de rejoindre l'association en tant que membre d'honneur"
+[^ref-31]: [The Obscuritory - Muriel Tramis interview (2018)](https://obscuritory.com/essay/muriel-tramis-interview/) — Phil Salvador: Méwilo remake campaign launched "last week"; "She also co-created the Adi and Adibou educational franchise"
+[^ref-32]: [Wikipedia (French) - Méwilo](https://fr.wikipedia.org/wiki/M%C3%A9wilo) — "légende des jarres d'or", "au plus fort des révoltes d'esclaves"; the zombie "n'est autre que le fantôme du maître assassin"
+[^ref-33]: [Gematsu - Gobliiins Collection announced for PS5, Xbox Series, and Switch; now available (27 May 2026)](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available) — five point-and-click games, publisher Red Art Games
