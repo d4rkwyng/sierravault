@@ -11,7 +11,7 @@ series: Ultima
 engine: Custom (Assembly Language)
 protagonist: The Stranger
 sierra_lineage: Sierra Published
-last_updated: '2026-12-21'
+last_updated: '2026-12-26'
 description: 'Ultima II: The Revenge of the Enchantress is a fantasy role-playing
   game created by Richard Garriott and released by Sierra On-Line for the Apple II
   in 1982. It is the only new main-series Ultima first published by Sierra.'
@@ -19,11 +19,11 @@ tags: [1980s, rpg, sierra, ultima]
 ---
 # Ultima II: The Revenge of the Enchantress
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Ultima II: The Revenge of the Enchantress is a fantasy role-playing game created by Richard Garriott, with MobyGames also crediting Kenneth Arnold and Keith Zabalaoui for programming,[^ref-2] released for the Apple II in 1982.[^ref-1][^ref-10][^ref-23] The exact release date is uncertain: Wikipedia and IGDB give August 24, 1982, but Softline's May 1982 dealer price list already shows the game as "NEW," while Jimmy Maher places its debut at that December's AppleFest.[^ref-1][^ref-10][^ref-23][^ref-22] It is the only new numbered Ultima first published by Sierra On-Line, though Sierra also re-released the original Ultima and published the spin-off [[1983 - Ultima - Escape from Mt. Drash]].[^ref-12] Taking place across multiple time periods on Earth rather than the fantasy land of Sosaria from the first game, the game features an ambitious time-travel premise inspired by the 1981 Terry Gilliam film Time Bandits.[^ref-1][^ref-11]
+Ultima II: The Revenge of the Enchantress is a fantasy role-playing game created by Richard Garriott, with MobyGames also crediting Kenneth Arnold and Keith Zabalaoui for programming,[^ref-2] released for the Apple II in 1982.[^ref-1][^ref-10][^ref-23] It appears to have reached shops around December 1982, after months of advertising: Softalk's January 1983 issue called it "at last being sold", and Jimmy Maher places its debut at that December's AppleFest.[^ref-32][^ref-22] The often-quoted date of August 24, 1982 is the one given in its copyright registration.[^ref-1][^ref-33] It is the only new numbered Ultima first published by Sierra On-Line, though Sierra also re-released the original Ultima and published the spin-off [[1983 - Ultima - Escape from Mt. Drash]].[^ref-12] Taking place across multiple time periods on Earth rather than the fantasy land of Sosaria from the first game, the game features an ambitious time-travel premise inspired by the 1981 Terry Gilliam film Time Bandits.[^ref-1][^ref-11]
 
 The game marked several significant firsts for the Ultima franchise: it was the first game in the series to include a cloth map as part of its packaging,[^ref-1][^ref-13] the first Ultima game Garriott wrote completely in assembly language,[^ref-1] and the first game in the series officially ported to platforms other than the Apple II.[^ref-1][^ref-3] Sources differ on how long development took: the manual's author's note says "more than fourteen months," Maher says "a full eighteen months," and the Official Book says almost two years, longer than it should have been because Garriott was attending the University of Texas.[^ref-13][^ref-22][^ref-11] Before starting it he learned assembly language in an intensive, roughly month-long "boot camp" with programmer Tom Luhrs.[^ref-22][^ref-24]
 
@@ -79,6 +79,8 @@ Computer Gaming World's James A. McPherson reviewed the Apple II version in its 
 
 Troy Christensen of Different Worlds magazine (issue 41, 1986) proclaimed that "Ultima II: The Revenge of the Enchantress is a classic fantasy computer adventure game that is a must for anyone serious in computer gaming."[^ref-18] Softline's report on the 1983 Origins awards lists Ultima II among the nominees for "Best Adventure Game for Home Computer", which went to Sir-tech's Wizardry: Knight of Diamonds.[^ref-21]
 
+Computer Entertainer reviewed the Commodore 64 version in April 1984, giving it three stars out of four for graphics and four for play action, and recommended it.[^ref-38] SoftSide's Carl M. Firman called the game "one of the best fantasy role playing games presently available".[^ref-39] Of the Macintosh version, Computer Gaming World's Patricia Fitzgibbons wrote in 1985 that it "is a joy to play" but had "a number of atrocious misspellings" and bugs, among them that "Female characters undergo an irreversible sex change when their attributes are modified".[^ref-36]
+
 ### Modern Assessment
 
 Modern retrospective reviews have been more mixed, with Ultima II widely considered the weakest entry in the series.[^ref-4][^ref-9] MobyGames user Salim Farhat titled his review "More like Time Bandit fanfiction than Ultima," writing that "the game wasn't so much Ultima as it was Time Bandits with a twist."[^ref-2] Daniel Saner wrote that "at most times, Ultima II more resembles work than play."[^ref-2]
@@ -109,6 +111,7 @@ Garriott had written his first games in BASIC on his high school's teletype and 
 - **Assembly Language Mentor:** Tom Luhrs[^ref-11][^ref-22]
 - **Atari Version:** Chuckles (Charles Bueche)
 - **Atari ST Version:** [[Bob Heitman|Robert Heitman]][^ref-12]
+- **Macintosh Version:** [[Bob Heitman]][^ref-36]
 - **IBM PC Version:** Jay Sullivan[^ref-12]
 - **Commodore 64 Version:** credited to "bobbit," identity unknown[^ref-12]
 - **Documentation:** Mary Taylor Rollo
@@ -166,7 +169,7 @@ While no specific cut content has been documented, the game as released containe
 | DOS version | November 5, 2026 | Windows/macOS | Individual GOG.com release[^ref-2] |
 | DOS version | November 5, 2026 | Windows | Steam release, published by Electronic Arts[^ref-2][^ref-29] |
 
-Release-date note: Wikipedia (which cites US Copyright Office number PA-317-502 beside the date) and IGDB give August 24, 1982, while MobyGames gives only "1982." Softline's March 1982 preview said the game was "scheduled for April release,"[^ref-24] and its May 1982 dealer price list under On-Line Systems already lists "Ultima II NEW 54 95." Maher writes that the game appeared "just in time for Christmas," debuting at December's San Francisco AppleFest. This page does not settle the conflict.[^ref-1][^ref-10][^ref-2][^ref-23][^ref-22]
+Release-date note: Wikipedia and IGDB give August 24, 1982, while MobyGames gives only "1982." The August date is the "first published" date in Garriott's US Copyright Office registration, PA0000317502.[^ref-33] Softline's March 1982 preview said the game was "scheduled for April release,"[^ref-24] and a mail-order advertisement in its May 1982 issue already lists "Ultima II NEW 54 95" under On-Line Systems. Sierra's advertisement in the October 1982 Softalk said it was "Available on APPLE and ATARI".[^ref-34] Maher writes that the game appeared "just in time for Christmas," debuting at December's San Francisco AppleFest.[^ref-1][^ref-10][^ref-2][^ref-23][^ref-22] Period magazines support Maher. Softalk's January 1983 review opened: "Hooray! Hooray! Ultima II is actually, finally out!" The same issue's sales column described it as "at last being sold" and "white hot among fantasy games" in its first look at December's sales.[^ref-32] Softline wrote in late 1983 that the game "had been advertised for six months by Sierra On-Line before it was finally released a year ago".[^ref-35]
 
 The IBM PC version did not reach every IBM machine at once: in January 1984 Computer Entertainer still listed an IBM PCjr version of Ultima II among Sierra conversions "on the boards".[^ref-20]
 
@@ -198,7 +201,9 @@ Additional documented bugs include:[^ref-3][^ref-4][^ref-5]
 
 ### Sales and Commercial Impact
 
-Ultima II sold over 50,000 copies, earning a Certified Silver award from the Software Publishers Association, and nearly 100,000 copies by the early 1990s (the Official Book's second edition says "By now nearly 100,000 have been sold").[^ref-11] Accounts of why Garriott left Sierra differ. In Shay Addams's Official Book, the Ultima II contract "hadn't even mentioned royalty rates for an IBM version" and assigned all publishing rights for Ultima II to Sierra; Garriott recalls that Sierra said "here's the deal, take it or leave it," and he accepted the lower royalty rate ("I could have turned it down"). Addams quotes him saying that around Ultima III he "was beginning to fall out with Sierra," and that his brother then suggested forming their own company; the Garriotts and Bueche founded Origin in 1983.[^ref-11] In a 1986 Computer Gaming World interview, as quoted in Matt Barton's Game Developer book extract, Garriott said Sierra "did not seem very author friendly" and "I never really knew if I was getting a fair shake."[^ref-28] In a 2026 Dragon Con panel interview he said that "they also quit paying me," after which he took his trademarks back and his brother proposed the business that became Origin.[^ref-27]
+Ultima II entered Softalk's Fantasy 5 bestseller list for the Apple II at number two in the February 1983 issue, behind Wizardry, and still held that place in the May issue.[^ref-40][^ref-41]
+
+Ultima II sold over 50,000 copies, earning a Certified Silver award from the Software Publishers Association, and nearly 100,000 copies by the early 1990s (the Official Book's second edition says "By now nearly 100,000 have been sold").[^ref-11] Accounts of why Garriott left Sierra differ. In Shay Addams's Official Book, the Ultima II contract "hadn't even mentioned royalty rates for an IBM version" and assigned all publishing rights for Ultima II to Sierra; Garriott recalls that Sierra said "here's the deal, take it or leave it," and he accepted the lower royalty rate ("I could have turned it down"). Addams quotes him saying that around Ultima III he "was beginning to fall out with Sierra," and that his brother then suggested forming their own company; the Garriotts and Bueche founded Origin in 1983.[^ref-11] In a 1986 Computer Gaming World interview, Garriott said: "Sierra did very well for me but they did not seem very 'author friendly' to me, and I never really knew if I was getting a fair shake."[^ref-37][^ref-28] Bueche gave Softline two reasons in late 1983 for publishing their own games: "We feel we have more control over our products than we did before" and "More money."[^ref-35] In a 2026 Dragon Con panel interview he said that "they also quit paying me," after which he took his trademarks back and his brother proposed the business that became Origin.[^ref-27]
 
 The relationship between Garriott and Sierra On-Line deteriorated after the game's release, leading to difficulties when Origin Systems wanted to re-release the title.[^ref-3][^ref-12] Sierra refused to sell the rights to Origin for many years and did not relinquish the original cover artwork until 1998 at the latest.[^ref-3] There are two DOS ports of Revenge of the Enchantress; the second, released on the various Ultima collections, removes all mention of Sierra On-Line from the title.[^ref-12]
 
@@ -278,3 +283,13 @@ The game's historical significance lies in several areas: Shay Addams's Official
 [^ref-29]: [Steam – Ultima II: The Revenge of the Enchantress](https://store.steampowered.com/app/3067490/) – release date November 5, 2026; developer Origin Systems, publisher Electronic Arts; Ultima bundle of 11 items
 [^ref-30]: [RPGamer, "Ultima Titles Now Available on Steam" (November 5, 2026)](https://rpgamer.com/2026/11/ultima-titles-now-available-on-steam/) – eleven Ultima RPGs released on Steam by EA, Ultima II among them
 [^ref-31]: [Adam Vitale, "Eleven classic Ultima games are now available on Steam," RPG Site (November 5, 2026)](https://www.rpgsite.net/news/21672-eleven-classic-ultima-games-are-now-available-on-steam) – first time the series has been available on Steam
+[^ref-32]: [Softalk, January 1983 (Internet Archive)](https://archive.org/details/softalkv3n05jan1983) – review ("actually, finally out!") and sales column ("at last being sold, was white hot among fantasy games")
+[^ref-33]: [US Copyright Office, Public Records System](https://publicrecords.copyright.gov/) – registration PA0000317502, "Ultima II: Revenge of the enchantress", claimant Richard A. Garriott, first published August 24, 1982
+[^ref-34]: [Softalk, October 1982 (Internet Archive)](https://archive.org/details/softalkv3n02oct1982) – Sierra On-Line advertisement: $59.95, "Available on APPLE and ATARI"
+[^ref-35]: [Softline, November–December 1983 (vol. 3 no. 1) (Internet Archive)](https://archive.org/details/Softline_Magazine_Issue_3.2) – on Origin Systems: "advertised for six months"; Bueche on control and money
+[^ref-36]: [Computer Gaming World vol. 5 no. 4 (1985) (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_5.4) – Patricia Fitzgibbons on the Macintosh version by Bob Heitman
+[^ref-37]: [Computer Gaming World no. 26 (1986) (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_26) – Lord British interview
+[^ref-38]: [Computer Entertainer, April 1984 (vol. 3 no. 1) (Internet Archive)](https://archive.org/details/computer-entertainer-3-1) – Commodore 64 review, $59.95
+[^ref-39]: [SoftSide no. 44 (1983) (Internet Archive)](https://archive.org/details/softside-magazine-59) – review by Carl M. Firman
+[^ref-40]: [Softalk, February 1983 (Internet Archive)](https://archive.org/details/softalkv3n06feb1983) – Fantasy 5: Ultima II second, a new entry
+[^ref-41]: [Softalk, May 1983 (Internet Archive)](https://archive.org/details/softalkv3n09may1983) – Fantasy 5: Ultima II second this month and last

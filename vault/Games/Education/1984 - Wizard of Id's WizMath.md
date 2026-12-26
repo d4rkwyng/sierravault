@@ -109,7 +109,7 @@ On My Abandonware, user Olddantrucker recalled: "I played this at age 5 when Dad
 
 ### Origins
 
-Sydney Development Corporation was a Vancouver-based software company, founded in 1978, that moved from business software into publishing and developing microcomputer games; it filed for bankruptcy on 23 May 1989.[^ref-27] *Computer Entertainer* reported in November 1985 that Sydney, the designer of WizMath and WizType among others, had decided to leave the home entertainment market.[^ref-36] It had already worked with Sierra on a Johnny Hart license. B.C.'s Quest for Tires (1983), based on Hart's B.C. strip, was developed by Sydney and published by Sierra.[^ref-24]
+Sydney Development Corporation was a Vancouver-based software company, founded in 1978, that moved from business software into publishing and developing microcomputer games; it filed for bankruptcy on 23 May 1989.[^ref-27] It had already worked with Sierra on a Johnny Hart license. B.C.'s Quest for Tires (1983), based on Hart's B.C. strip, was developed by Sydney and published by Sierra.[^ref-24] *Computer Entertainer* reported in November 1985 that Sydney, the designer of WizMath and WizType among others, had decided to leave the home entertainment market.[^ref-36]
 
 The licensing agreement was announced in New York on July 28, 1983. *The Logical Gamer* reported that it brought Sydney an initial $1 million in royalty advances and called for at least eight programs within a year and a half, WizMath among them.[^ref-33]
 
