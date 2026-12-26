@@ -62,7 +62,7 @@ The Hoyle series began in 1989 and was initially developed and published by Sier
 
 Years follow each game's SierraVault page. Hoyle Board Games was developed by Sierra Entertainment; GameFAQs lists Encore Software as publisher of the US release (barcode 705381100270), while MobyGames credits Sierra Entertainment as its publisher.[^ref-28][^ref-20]
 
-Encore also sold older Sierra titles. Its online catalogue in April 2005 offered [[2004 - Hoyle Casino|Hoyle Casino 2004]] and [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle and Board Games 2005]] at $19.99 each,[^ref-38] and it reissued [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] under its own name.[^ref-39]
+Encore also sold older Sierra titles. Its online catalogue in April 2005 offered [[2004 - Hoyle Casino|Hoyle Casino 2004]] and [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle and Board Games 2005]] at $19.99 each,[^ref-38] and it reissued [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] under its own name.[^ref-39] Its 2005 *Hoyle Slots & Video Poker* was a reissue of a 2001 Sierra edition of [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]].[^ref-41]
 
 ## Current Status
 
@@ -104,3 +104,4 @@ The Hoyle line has stayed on sale under Encore's own name. In December 2019 the 
 [^ref-38]: [Encore - Hoyle product list (Wayback Machine, April 18, 2005)](https://web.archive.org/web/20050418111017/http://www.encoreusa.com/products.aspx?ChannelID=2&BrandID=9) - Hoyle Casino (2004) and Hoyle Puzzle and Board Games (2005) among the titles on sale
 [^ref-39]: [ESRB - Hoyle Solitaire and Mahjong Tiles (Encore Software)](https://www.esrb.org/ratings/11000/hoyle-solitaire-and-mahjong-tiles/) - Company shown: Encore Software; Windows PC
 [^ref-40]: [Encore - Games store](https://www.encore.com/encore-games) - "Encore Casino Games (formerly Hoyle)", "Encore Puzzle & Board Games (formerly Hoyle)", Macintosh and Windows downloads
+[^ref-41]: Hoyle Slots & Video Poker, Encore Software, 2005 – CD-ROM ("Version 1.0.0.2 / Encore Software / June 2005") and back cover ("Portions of the content and technology provided by Sierra Entertainment"); data files match Sierra's May 2001 disc
