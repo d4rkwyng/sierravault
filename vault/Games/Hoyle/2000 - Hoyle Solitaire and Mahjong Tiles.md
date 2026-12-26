@@ -10,20 +10,20 @@ series: Hoyle Series
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-26'
 description: Hoyle Solitaire And Mahjong Tiles 2000 is a Hoyle-branded solitaire and
   mahjong tile game from Sierra for Windows and Macintosh under the Sierra Attractions
-  label; databases date this edition to April 2000, and Sierra was already selling a
-  Hoyle Solitaire and Mahjong in 1999.
+  label; this April 2000 edition has 50 solitaire games, up from 30 in the first
+  edition of 1999.
 tags: [2000s, hoyle-series, sierra]
 ---
 # Hoyle Solitaire And Mahjong Tiles 2000
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Hoyle Solitaire And Mahjong Tiles 2000 is a solitaire and mahjong tile game from [[Sierra On-Line]]'s Hoyle series[^ref-2][^ref-11]. Databases date this edition to April 2000[^ref-4][^ref-5][^ref-6][^ref-9], but it was not the first: Sierra's own website was already selling "Hoyle Solitaire and Mahjong" for Windows and Power Macintosh at $19.95, marked "available now", in October 1999[^ref-23], and Sierra Chest catalogues a separate 1999 edition[^ref-26]. No source found says whether the 1999 and 2000 packages differ in content. Sierra Chest lists it as "Hoyle Solitaire & Mahjong Tiles 2", published under the Sierra Attractions label for IBM PC and Macintosh on a hybrid PC/Mac CD-ROM[^ref-5]. The ESRB rating entry lists it as E for Everyone, names Sierra Entertainment as the company, and gives Macintosh and Windows PC as platforms[^ref-21].
+Hoyle Solitaire And Mahjong Tiles 2000 is a solitaire and mahjong tile game from [[Sierra On-Line]]'s Hoyle series[^ref-2][^ref-11]. Databases date this edition to April 2000[^ref-4][^ref-5][^ref-6][^ref-9], but it was not the first: Sierra's own website was already selling "Hoyle Solitaire and Mahjong" for Windows and Power Macintosh at $19.95, marked "available now", in October 1999[^ref-23], and Sierra Chest catalogues a separate 1999 edition[^ref-26]. Sierra's copyright registration for the first edition gives May 18, 1999 as its publication date[^ref-33]. The two differ in content: the 1999 booklet promises "30 Solitaire Variations! 30 Mahjong Variations!"[^ref-34], while the 2000 box has "Fifty Solitaire games and three Mahjong Tiles games with over sixty different variations"[^ref-35]. Sierra Chest lists it as "Hoyle Solitaire & Mahjong Tiles 2", published under the Sierra Attractions label for IBM PC and Macintosh on a hybrid PC/Mac CD-ROM[^ref-5]. The ESRB rating entry lists it as E for Everyone, names Sierra Entertainment as the company, and gives Macintosh and Windows PC as platforms[^ref-21].
 
 Sierra Attractions was one of the sub-brands Sierra created in 1998 for casual games[^ref-12]. The Hoyle franchise itself dates back to Hoyle Official Book of Games Volume 1 in 1989[^ref-11].
 
@@ -46,13 +46,15 @@ As a collection of solitaire and tile games, Hoyle Solitaire And Mahjong Tiles 2
 
 ### Structure and Progression
 
-The package combines two parts, solitaire card games and mahjong tile games[^ref-5][^ref-21]. Sierra advertised 30 variations of Solitaire and over 30 ways to play Mahjong Tiles, an editor for creating your own Mahjong layouts, and play with a friend or family member on the same PC for head-to-head Mahjong Tiles[^ref-23]. No source found names the individual solitaire variants.
+The package combines two parts, solitaire card games and mahjong tile games[^ref-5][^ref-21]. The box of the 2000 edition lists 50 solitaire games, naming Klondike, Pyramid, Canfield, Clock, Golf and Yukon, the double-deck games Spider and Forty Thieves, and the arcade games 3 Towers and Fast 21, with instructions for all 50[^ref-35]. It also offers an editor for designing Mahjong layouts, several backgrounds, and head-to-head Mahjong Tiles for two players on one computer[^ref-35]. The 1999 edition had 30 solitaire variations and over 30 ways to play Mahjong Tiles, with the same kind of layout editor and two-player mode[^ref-23].
 
-The game could be installed to the hard drive and run without the CD, but in that mode character speech, background music and many animations were unavailable[^ref-23][^ref-27]. The disc also carried Windows-only Internet versions of Hoyle Board, Card and Casino games, played through WON.NET, and an AT&T WorldNet installer for Windows[^ref-27]. Sierra noted that Internet play was not available on Macintosh[^ref-23].
+The 1999 edition could be installed to the hard drive and run without the CD, but in that mode character speech, background music and many animations were unavailable[^ref-23][^ref-27]; the 2000 box also advertises a hard drive option[^ref-35]. According to the quick-start card, the disc also carried Windows-only Internet versions of Hoyle Board, Card and Casino games, played through WON.NET, and an AT&T WorldNet installer for Windows[^ref-27]. Sierra noted that Internet play was not available on Macintosh[^ref-23].
 
 ### Mahjong Tiles
 
-MobyGames has no entry for this bundle. It does catalogue a standalone Sierra product, Hoyle Mahjong Tiles (2000, Windows and Macintosh), whose official description says it "includes the traditional rules plus also Memory Tiles and Gravity Tiles", with two tile styles and 60 board configurations in the classic rules mode[^ref-3]. The Argentine magazine Xtreme PC reviewed that standalone Hoyle MahJong Tiles in September 2000, giving it a 63% average in the magazine's scorebox and describing the same three modes (classic MahJong Tiles with the option to create your own levels, Memory Tiles and Gravity Tiles) and support for several player profiles with their own statistics[^ref-30]. The magazine places the review in its 60-69% "Bueno" band[^ref-30]. MobyGames lists one critic score for the standalone product, All Game Guide's 60% for the Windows version[^ref-32]. Whether the bundle's mahjong component is identical to that standalone release is not confirmed by any source found.
+The 2000 edition has three tile games, Classic, Gravity Tiles and Memory Tiles, and two tile sets, Classic and Egyptian[^ref-35].
+
+MobyGames has no entry for this bundle. It does catalogue a standalone Sierra product, Hoyle Mahjong Tiles (2000, Windows and Macintosh), whose official description says it "includes the traditional rules plus also Memory Tiles and Gravity Tiles", with two tile styles and 60 board configurations in the classic rules mode[^ref-3]. The Argentine magazine Xtreme PC reviewed that standalone Hoyle MahJong Tiles in September 2000, giving it an average score ("promedio") of 74% and describing the same three modes (classic MahJong Tiles with the option to create your own levels, Memory Tiles and Gravity Tiles) and support for several player profiles with their own statistics[^ref-30]. MobyGames lists one critic score for the standalone product, All Game Guide's 60% for the Windows version[^ref-32]. The bundle's three mahjong games match those of the standalone release[^ref-35][^ref-3], though no source found says the two are identical.
 
 ## Reception
 
@@ -72,15 +74,15 @@ Hoyle Solitaire And Mahjong Tiles 2000 was part of Sierra's Hoyle series[^ref-5]
 
 ### Production
 
-Sierra's product page, copyright 1999, listed the game at $19.95 as "available now" by October 9, 1999, with Windows 95/98 (486/66, 8 MB RAM) and Power Macintosh (System 7.5.3, 16 MB RAM) requirements[^ref-23]. The same page, unchanged, was still up in August 2000[^ref-24], and a Sierra.com "standard" product page captured on January 10, 2001 still listed "Hoyle Solitaire and Mahjong" at $19.95, "available now", with the tagline "Authentic Hoyle rules from the name synonymous with accuracy"[^ref-31]. For the 2000 edition, Sierra Chest gives a first release date of April 5, 2000[^ref-5], while GameFAQs and Metacritic give April 22, 2000[^ref-4][^ref-6]. The in-box quick-start card titles the game "Hoyle Solitaire & Mah Jong Tiles" and gives install steps for Windows 95/98, Windows 3.1 and Macintosh; it does not say which edition it shipped with[^ref-27]. Because Sierra's 1999 product page lists only Windows 95/98 and Power Macintosh[^ref-23], the card's Windows 3.1 steps leave open which edition the card belongs to; that is unconfirmed.
+Sierra's product page, copyright 1999, listed the game at $19.95 as "available now" by October 9, 1999, with Windows 95/98 (486/66, 8 MB RAM) and Power Macintosh (System 7.5.3, 16 MB RAM) requirements[^ref-23]. The same page, describing the 30-game edition, was still up in August 2000[^ref-24], and a Sierra.com "standard" product page captured on January 10, 2001 still listed "Hoyle Solitaire and Mahjong" at $19.95, "available now", with the tagline "Authentic Hoyle rules from the name synonymous with accuracy"[^ref-31]. The 2000 edition's box asks for more: a Pentium with 16 MB RAM on Windows 95/98, or a PowerPC Macintosh with System 7.5.3 and 16 MB of free RAM[^ref-5]. For that edition, Sierra Chest gives a first release date of April 5, 2000[^ref-5], while GameFAQs and Metacritic give April 22, 2000[^ref-4][^ref-6]. The in-box quick-start card titles the game "Hoyle Solitaire & Mah Jong Tiles" and gives install steps for Windows 95/98, Windows 3.1 and Macintosh; it does not say which edition it shipped with[^ref-27]. Because Sierra's 1999 product page lists only Windows 95/98 and Power Macintosh[^ref-23], the card's Windows 3.1 steps leave open which edition the card belongs to; that is unconfirmed.
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1999 edition | By October 1999 | Windows 95/98, Power Macintosh CD | "Hoyle Solitaire and Mahjong", $19.95 on Sierra.com[^ref-23]; Sierra Chest records a 1999 release[^ref-26] |
-| 2000 edition | April 5, 2000 (Sierra Chest); April 22, 2000 (GameFAQs, Metacritic) | PC/Mac hybrid CD-ROM | Sierra Attractions, US flip-top box; Sierra Chest titles it "Tiles 2"[^ref-4][^ref-5][^ref-6] |
-| Encore re-release | Undated | Windows PC | Rated E by the ESRB, with Encore Software named as the company[^ref-22] |
+| 1999 edition | May 18, 1999 (copyright registration)[^ref-33] | Windows 95/98, Power Macintosh CD | "Hoyle Solitaire and Mahjong", 30 solitaire and 30 mahjong variations[^ref-34], $19.95 on Sierra.com[^ref-23]; Sierra Chest records a 1999 release[^ref-26] |
+| 2000 edition | April 5, 2000 (Sierra Chest); April 22, 2000 (GameFAQs, Metacritic) | PC/Mac hybrid CD-ROM | Sierra Attractions, 50 solitaire games and over 60 mahjong variations[^ref-35], US flip-top box; Sierra Chest titles it "Tiles 2"[^ref-4][^ref-5][^ref-6] |
+| Encore re-release | 2005 (copyright date) | Windows PC | The 30-variation edition, for Windows 98 to XP[^ref-36]; rated E by the ESRB, with Encore Software named as the company[^ref-22] |
 
 ### Easter Eggs and Trivia
 
@@ -93,7 +95,7 @@ Sierra's product page, copyright 1999, listed the game at $19.95 as "available n
   - Hoyle Word Games 1 Demo
   - Trophy Buck demo
   - You Don't Know Jack Offline demo
-- The game's UPC code was 0-20626-76981-8, and Sierra Chest records it under box ID 3079[^ref-5]. GameFAQs lists a different US barcode, 020626707596, with the April 22, 2000 date[^ref-29]; no source found explains the difference
+- Sierra Chest records the 2000 box under ID 3079; its scan shows a sticker with the UPC 0-20626-75961-8 placed over the printed barcode[^ref-5]. GameFAQs pairs the April 22, 2000 date with the barcode 020626707596[^ref-29], which belongs to the 1999 edition[^ref-34]
 - The retail packaging was a flip-top box containing a PC/Mac hybrid CD-ROM for the US market[^ref-5]
 
 ## Legacy
@@ -104,7 +106,7 @@ No sales figures were found for this title.
 
 ### Re-releases
 
-The ESRB lists a separate rating entry for a Windows PC edition, naming Encore Software as the company, rated E for Everyone[^ref-22]. In July 2001 Gateway offered a "Hoyle Games" software pack at time of system purchase that included "Hoyle Solitaire and Mahjong", alongside Hoyle Word Games 2001, Casino 2001, Card Games 2001, Board Games and Crosswords[^ref-28].
+The ESRB lists a separate rating entry for a Windows PC edition, naming Encore Software as the company, rated E for Everyone[^ref-22]. Encore's disc, copyright 2005, is the older edition with 30 solitaire and 30 mahjong variations; its case names La Belle Lucie, Scorpion and Beleaguered Castle among the solitaire games[^ref-36]. In July 2001 Gateway offered a "Hoyle Games" software pack at time of system purchase that included "Hoyle Solitaire and Mahjong", alongside Hoyle Word Games 2001, Casino 2001, Card Games 2001, Board Games and Crosswords[^ref-28].
 
 ### Related Publications
 
@@ -197,6 +199,10 @@ No hint books or strategy guides for this title were found.
 [^ref-27]: [Hoyle Solitaire & Mah Jong Tiles quick-start card (Internet Archive)](https://archive.org/details/Macintosh_Garden_Manuals_2021_G-I/Hoyle_Solitaire_MahJong_Tiles.pdf) – in-box title, install steps (Win 95/98, Win 3.1, Mac), no-CD mode limits, WON.NET Internet games, AT&T WorldNet
 [^ref-28]: [Gateway Guide, July 2001 (Internet Archive)](https://archive.org/details/gateway-guide-2001-07) – "Hoyle Games" pack offered at system purchase, including Hoyle Solitaire and Mahjong
 [^ref-29]: [GameFAQs – Hoyle Solitaire and Mahjong Tiles release data](https://gamefaqs.gamespot.com/pc/681888-hoyle-solitaire-and-mahjong-tiles/data) – US release 04/22/00, Sierra Entertainment, barcode 020626707596, rated E
-[^ref-30]: [Xtreme PC No. 35, September 2000, p. 54 (Internet Archive)](https://archive.org/details/xtreme-pc-35-septiembre-2000) – Erica Núñez Boess's review of the standalone Hoyle MahJong Tiles (not this bundle): three modes, level creator, player profiles; 63% average, 60-69% "Bueno" band
+[^ref-30]: [Xtreme PC No. 35, September 2000, p. 54 (Internet Archive)](https://archive.org/details/xtreme-pc-35-septiembre-2000) – Erica Núñez Boess's review of the standalone Hoyle MahJong Tiles (not this bundle): three modes, level creator, player profiles; "Promedio 74%"
 [^ref-31]: [Sierra.com – Hoyle Solitaire and Mahjong standard product page (Wayback, 2001-01-10)](https://web.archive.org/web/20010110223500/http://www.sierra.com:80/attractions/hoyle/product/standard/0,3217,soltiles,00.html) – listing still live in January 2001; $19.95 "available now"; "Authentic Hoyle rules" tagline; 30 solitaire variations
 [^ref-32]: [MobyGames – Hoyle Mahjong Tiles reviews](https://www.mobygames.com/game/49372/hoyle-mahjong-tiles/reviews/) – standalone product (not this bundle): All Game Guide, Windows, 60%
+[^ref-33]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – registration PA0000951811, "Hoyle Solitaire and Mahjong tiles", first published May 18, 1999, registered June 24, 1999
+[^ref-34]: [eBay listing photographs – Hoyle Solitaire and Mahjong Tiles (1999)](https://www.ebay.com/itm/226303294854) – booklet and disc, © 1999: "30 Solitaire Variations! 30 Mahjong Variations!"; UPC 0-20626-70759-6
+[^ref-35]: [Sierra Chest – box back scan, 2000 edition](https://sierrachest.com/gfx/games/Hoyle_2000_SolitaireMahjong/box/01_back.jpg) – © 2000: 50 solitaire games, three Mahjong Tiles games, over sixty variations, feature list
+[^ref-36]: [eBay listing photographs – Hoyle Solitaire and Mahjong Tiles, Encore/Selectsoft disc](https://www.ebay.com/itm/920278054176) – © 2005 Encore Software: "30 variations of Solitaire", Windows 98, Me, 2000, XP
