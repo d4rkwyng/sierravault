@@ -93,7 +93,7 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 | Société Pollene | — | — | — | Gobliiins 4 (2009)[^ref-47] |
 | [[Schnibble Productions]] | — | [[Pierre Gilhodes]] (Coktel alumnus) | Active | GOBLiiiNS5 (2023), GOBLiiNS6 (2026)[^ref-48][^ref-49] |
 | [[Sunlight Games]] | 2008 (Cologne, Germany) | — | — | Gold Rush! Classic (2014 re-release), Gold Rush! Anniversary (2014), Gold Rush! 2 (2017)[^ref-120] |
-| [[Blackbird Interactive]] | 2007 per the studio; 2010 per MobyGames and Rob Cunningham[^ref-100][^ref-101][^ref-102] | Former Relic and EA Canada staff | Active | Homeworld: Deserts of Kharak (2016), Homeworld 3, Hardspace: Shipbreaker[^ref-50] |
+| [[Blackbird Interactive]] | 2007 per the studio's 2015 site; 2010 per its current site, MobyGames and Rob Cunningham[^ref-100][^ref-121][^ref-101][^ref-102] | Former Relic and EA Canada staff | Active | Homeworld: Deserts of Kharak (2016), Homeworld 3, Hardspace: Shipbreaker[^ref-50] |
 
 ## Fan / community studios (Sierra remakes and spiritual successors)
 
@@ -230,3 +230,4 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 [^ref-118]: [Wikipedia — Moebius: Empire Rising](https://en.wikipedia.org/wiki/Moebius:_Empire_Rising) — "In 2016, Jane Jensen announced that Pinkerton had no games currently under development and the website was closing"
 [^ref-119]: [Himalaya Studios — News](https://www.himalayastudios.com/news.php) — newest post dated March 23, 2019
 [^ref-120]: [Sunlight Games — Company](https://web.archive.org/web/20260216165127/https://www.sunlight-games.com/en/company.php) — founded 2008 in Cologne; release years from [Steam: Gold Rush! Classic](https://store.steampowered.com/app/308000/), [Steam: Anniversary](https://store.steampowered.com/app/319230/Gold_Rush_Anniversary/) and [Steam: Gold Rush! 2](https://store.steampowered.com/app/609100/Gold_Rush_2/)
+[^ref-121]: [Blackbird Interactive — home page (read December 2026)](https://www.blackbirdinteractive.com/) — "Established in 2010"
