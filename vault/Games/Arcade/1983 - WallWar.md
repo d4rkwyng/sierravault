@@ -25,7 +25,7 @@ WallWar is an action game designed by Peter Oliphant and published by Sierra On-
 
 Two joystick-controlled "Microbots" each defend a plasma field behind a moving, multi-layered wall of colored bricks, and the first player to destroy the opponent's plasma wins[^ref-24][^ref-25]. Retro365 described the game as "visually impressive with a lot of things going on at once", noting that it borrowed elements from different games, such as the kinetic brick wall in the middle[^ref-3]. One player can face the computer, or two players can play head to head[^ref-1][^ref-24][^ref-25].
 
-Period reviews were split. *Softline* called it "slick"[^ref-27] and the Atari Computer Enthusiasts newsletter called it "an innovative game"[^ref-24], while *A.N.A.L.O.G. Computing* found it "totally pointless"[^ref-32] *Computers & Electronics* gave it four stars for graphics but one for gameplay[^ref-39], and *The Book of Atari Software 1984* gave it an overall rating of D despite a B+ for graphics[^ref-25]. WallWar "sold only a very limited number of copies"[^ref-3].
+Period reviews were split. *Softline* called it "slick"[^ref-27] and the Atari Computer Enthusiasts newsletter called it "an innovative game"[^ref-24], while *A.N.A.L.O.G. Computing* found it "totally pointless"[^ref-32], *Computers & Electronics* gave it four stars for graphics but one for gameplay[^ref-39], and *The Book of Atari Software 1984* gave it an overall rating of D despite a B+ for graphics[^ref-25]. WallWar "sold only a very limited number of copies"[^ref-3].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
