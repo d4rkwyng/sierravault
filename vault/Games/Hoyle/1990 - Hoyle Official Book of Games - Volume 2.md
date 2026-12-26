@@ -14,7 +14,7 @@ last_updated: '2026-12-26'
 composer: [Robert Atesalp]
 description: 'Hoyle Official Book of Games Volume 2: Solitaire is a collection of 28
   solitaire card games designed by Warren Schwader and published by Sierra On-Line
-  in 1990 for DOS, Amiga and Atari ST, with a Macintosh version in 1991.'
+  in 1990 for DOS, Amiga, Atari ST and Macintosh.'
 tags: [1990s, hoyle-official-book-of-games, sci, sierra]
 ---
 # Hoyle Official Book of Games Volume 2: Solitaire
@@ -27,7 +27,7 @@ Hoyle Official Book of Games Volume 2: Solitaire is a card game collection devel
 
 Unlike its predecessor, which let players choose opponents drawn partly from Sierra's adventure games, Volume 2 was purely single-player: because every game was a solitaire variant, there were no opponents to choose and no Sierra characters at the table.[^ref-2][^ref-20] The game was built on Sierra's Creative Interpreter, in its SCI0 form.[^ref-4][^ref-19]
 
-The Amiga, Atari ST and DOS versions appeared in 1990 and the Macintosh version in 1991.[^ref-21] The US Copyright Office records the game as first published on June 21, 1990.[^ref-28] MobyGames classifies the presentation as top-down with fixed/flip-screen visuals.[^ref-1]
+The DOS, Amiga and Atari ST versions appeared in 1990.[^ref-21] Sierra's Fall 1990 price list also offers the Macintosh version as new, at $34.95, although MobyGames dates it 1991.[^ref-23][^ref-21] The US Copyright Office records the game as first published on June 21, 1990.[^ref-28] MobyGames classifies the presentation as top-down with fixed/flip-screen visuals.[^ref-1]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]], Inc.[^ref-1]
@@ -44,13 +44,13 @@ The Amiga, Atari ST and DOS versions appeared in 1990 and the Macintosh version 
 
 As a collection of solitaire card games, Hoyle Official Book of Games Volume 2 has no storyline. It is a digital implementation of 28 patience games, each with its own rules.[^ref-1][^ref-2]
 
-The absence of Sierra characters as opponents, a notable feature of Volume 1, meant that players got a plain solitaire environment.[^ref-2] *Computer Gaming World* noted that it "doesn't offer the graphics or competitive play of volume 1".[^ref-16]
+The absence of Sierra characters as opponents, a notable feature of Volume 1, meant that players got a plain solitaire environment.[^ref-2] *Computer Gaming World* noted that it "doesn't offer the graphics or competitive play of volume I".[^ref-16]
 
 ## Gameplay
 
 ### Interface and Controls
 
-The player picks a game and a difficulty level with the mouse or the arrow keys, and plays with the keyboard, a joystick or the mouse. *Video Games & Computer Entertainment* judged the mouse's "point-and-click methodology" the most natural fit.[^ref-18] Each of the 28 games has two difficulty levels (Easy and Hard).[^ref-17][^ref-24] The games can be played with mouse, keyboard or joystick.[^ref-23] After a round, the player can quit, replay the same game, or pick a new one.[^ref-18]
+The player picks a game and a difficulty level with the mouse or the arrow keys, and plays with the keyboard, a joystick or the mouse. *Video Games & Computer Entertainment* judged the mouse's "point-and-click methodology" "probably the most natural in a game of this type".[^ref-18] Each of the 28 games has two difficulty levels (Easy and Hard).[^ref-17][^ref-24] The games can be played with mouse, keyboard or joystick.[^ref-23] After a round, the player can quit, replay the same game, or pick a new one.[^ref-18]
 
 The rules for every game appear in the printed manual and on screen, through a pull-down menu that breaks each rule set into short sections.[^ref-16][^ref-18] The rules were written by Bridget McKenna.[^ref-18] A pull-down menu can also mute the sound and music.[^ref-18]
 
@@ -99,15 +99,15 @@ All games are played alone against the shuffled deck, with no computer opponents
 
 Contemporary reviews were mixed:
 
-- **Computer Gaming World** (No. 75, October 1990) gave it a short preview in its "Taking a Peek" column. It found it lacked "the graphics or competitive play of volume 1, but it's still a fairly solid product", and listed the IBM version at $34.95.[^ref-16]
+- **Computer Gaming World** (No. 75, October 1990) gave it a short preview in its "Taking a Peek" column. It found it lacked "the graphics or competitive play of volume I, but it's still a fairly solid product", and listed the IBM version at $34.95.[^ref-16]
 - **Power Play** (October 1990, German) reviewed the MS-DOS/EGA version and scored it 30%; the score is printed in the review's rating box (MS-DOS 30%, graphics 34%, sound 40%).[^ref-17] The reviewer liked the first Hoyle's witty computer opponents but said the sequel stood out for "markerschütternde Langeweile" ("bone-chilling boredom"). The review saw little advantage over real cards and expected more from a program costing over 100 marks.[^ref-17]
 - **Video Games & Computer Entertainment** (January 1991) was the most positive. Its reviewer, credited as "A. K.", praised the easy-to-read card images and brisk animation, and its "extreme user-friendliness and hassle-free operation". The review concluded it was "an excellent card anthology for one-player fun. Its quality is worthy of its famous name." MobyGames records the score as 9/10.[^ref-18][^ref-22]
-- **Compute!** (No. 124, December 1990) ran a short capsule on the Amiga version ($34.95, 1 MB) in its "Fast Looks" section (p. 115), saying that "with 28 game variations to choose from, Hoyle will hold your attention for hours at a time" and that "the Amiga makes a great solitaire partner." It found the game "challenging, even on the easy level" and described the sounds as "excellent". No score was given.[^ref-25]
+- **Compute!** (No. 124, December 1990) ran a short capsule on the Amiga version ($34.95, 1 MB) in its "Fast Looks" section (p. 115), saying that "with 28 game variations to choose from, Hoyle will hold your attention for hours at a time" and that "the Amiga makes a great solitaire partner." It found the game "challenging, even on the easy level" and called the few sounds "excellent". No score was given.[^ref-25]
 - **Raze** (Issue 1, November 1990) covered 28 solitaire versions on two 5.25-inch disks or one 3.5-inch disk, with a 72-page manual and an IBM PC price of £29.99. It called the graphics "unspectacular" next to Volume 1, but concluded that Volume 2 "is good value for your money as it will provide long term enjoyment."[^ref-27]
 
 MobyGames also lists Raze (78%), Génération 4 (68%) and PC-Spiele '92 (60%) among its critic scores.[^ref-22] It also counts a 69% from *The Games Machine* (Atari ST, September 1990), but that review is of the first volume: it describes choosing three computer opponents from a selection of 18 for Gin Rummy, Crazy Eights, Old Maid, Cribbage or Hearts.[^ref-29]
 
-The German yearbook *PC-Spiele '92* printed an overall rating of 6. It found the program plain and the sound rather nerve-racking, and called the keyboard control "grausam" (cruel) for a game sold as suitable for laptops, but thought the variety of 28 games made up for some of that.[^ref-30] The Dutch magazine *Hoog Spel* (November 1990) carried staff opinions, one of which called it a mystery what had possessed Sierra to collect 28 variants without adding anything to them.[^ref-31]
+The German yearbook *PC-Spiele '92* printed an overall rating of 6. It found the program technically plain and the sound rather nerve-racking, and called the keyboard control "grausam" (cruel) for a game sold as suitable for laptops, but thought the variety of 28 games made up for some of that. It also welcomed the lack of copy protection.[^ref-30] The Dutch magazine *Hoog Spel* (November 1990) carried staff opinions, one of which called it a mystery what had possessed Sierra to collect 28 variants without adding anything to them.[^ref-31]
 
 ### Modern Assessment
 
@@ -128,11 +128,11 @@ Warren Schwader designed and programmed the game and also worked on its artwork.
 **Development Credits:**[^ref-1]
 - **Executive Producer:** [[Ken Williams]]
 - **Designer/Programmer:** Warren Schwader
-- **Artists:** Warren Schwader, James Larsen, Gerald Moore (*Video Games & Computer Entertainment* prints "Jerry Moor")[^ref-18]
+- **Artists:** Warren Schwader, James Larsen, [[Jerry Moore]] (Gerald Moore; *Video Games & Computer Entertainment* prints "Jerry Moor")[^ref-18]
 - **Composer:** Robert Atesalp
 - **Rules text:** Bridget McKenna (credited for documentation in the game's manual)[^ref-18][^ref-32]
-- **Atari Version By:** John Rettig, Steve Coallier
-- **Development System By:** [[Jeff Stephenson]], Robert Eric Heitman, [[Pablo Ghenis]], John Hartin, Dan Foy, John Rettig, Corinna Abdul, [[Corey Cole]]
+- **Atari Version By (Atari ST credits):** John Rettig, Steve Coallier
+- **Development System By (Atari ST credits):** [[Jeff Stephenson]], Robert Eric Heitman, [[Pablo Ghenis]], John Hartin, Dan Foy, John Rettig, Corinna Abdul, [[Corey Cole]]
 
 ### Technical Achievements
 
@@ -144,7 +144,8 @@ The game runs on Sierra's SCI0 interpreter, the engine behind the company's adve
 - **Video Modes:** Hercules, CGA, MCGA, EGA, Tandy/PCjr, VGA[^ref-4]
 - **RAM:** 512 KB[^ref-4][^ref-17]
 - **Minimum CPU:** Intel 8088[^ref-4]
-- **Media:** two disks[^ref-17]
+- **Media:** two 5.25-inch disks or one 3.5-inch disk[^ref-27]
+- **Sound cards:** AdLib, Sound Blaster and Roland[^ref-30]
 
 *Power Play* noted that the PC version supports Hercules, CGA, EGA and VGA cards but uses only the EGA palette.[^ref-17]
 
@@ -154,13 +155,13 @@ The game runs on Sierra's SCI0 interpreter, the engine behind the company's adve
 
 | Date | Platform | Notes |
 |------|----------|-------|
-| 1990 | Amiga | Sierra On-Line, US[^ref-21] |
+| Summer 1990 | Amiga | Sierra On-Line, US[^ref-21][^ref-24] |
 | 1990 | Atari ST | Atari version by John Rettig and Steve Coallier; also distributed in Germany by United Software[^ref-1][^ref-21] |
-| By summer 1990 | DOS | Sierra On-Line, US; first published June 21, 1990 per the Copyright Office[^ref-28]; MobyGames says December 1990[^ref-21] |
-| 1991 | Macintosh | Sierra On-Line, US[^ref-21] |
+| By summer 1990 | DOS | Sierra On-Line, US; MobyGames says December 1990[^ref-21]. The Copyright Office gives June 21, 1990 as first publication, without naming a platform[^ref-28] |
+| 1990 | Macintosh | Sierra On-Line, US; "NEW" in Sierra's Fall 1990 price list, 1 MB required, $34.95[^ref-23]; MobyGames says 1991[^ref-21] |
 | 1994 | Amiga | UK re-release by U.S. Gold (Kixx XL)[^ref-21] |
 
-MobyGames dates the DOS release to December 1990, but period sources show the game on sale earlier. *Sierra News* (Fall 1990) listed it first among Sierra's best sellers for July 1 to September 1, 1990.[^ref-33] *Computer Gaming World* No. 75 (October 1990) lists "IBM ($34.95)".[^ref-16] *Sierra News* (Fall 1990), in its article on Sierra's laptop games, says "Volumes I & 2 are available now".[^ref-23] *Raze* Issue 1 (November 1990) lists an IBM PC version, with the Atari ST and Amiga prices still "TBA".[^ref-27]
+MobyGames dates the DOS release to December 1990, but period sources show the game on sale earlier. *Sierra News* (Fall 1990) listed it first among Sierra's best sellers for July 1 to September 1, 1990.[^ref-33] *Computer Gaming World* No. 75 (October 1990) lists "IBM ($34.95)".[^ref-16] *Sierra News* (Fall 1990), in its article on Sierra's laptop games, says of the laptop editions that "Volumes I & 2 are available now in most software specialty stores", although its preview of the game says to look for the EGA and laptop versions "in the fall of 1990".[^ref-23] *Raze* Issue 1 (November 1990) lists an IBM PC version, with the Atari ST and Amiga prices still "TBA".[^ref-27]
 
 **SCI Interpreter Version (DOS):**[^ref-19]
 
@@ -176,7 +177,7 @@ ScummVM has supported the game since version 1.2.0.[^ref-20]
 
 - All 28 games are solitaire variants, unlike Volume 1, which featured multiplayer card games.[^ref-2]
 - There was no option to choose opponents, and no Sierra characters appear as co-players.[^ref-2]
-- *Sierra News* said both Volume 1 and Volume 2 would soon be sold in special laptop versions in airport and train-station gift shops, and *Raze* likewise suggested the game suited a laptop on a long flight or train journey.[^ref-23][^ref-27] *Power Play* reported that the box carried the slogan "Läuft toll auf Laptops! Die perfekte Art, sich während Flugreisen die Zeit zu vertreiben" (roughly: runs great on laptops, the perfect way to pass time on flights).[^ref-17]
+- *Sierra News* said both Volume 1 and Volume 2 would soon be sold in special laptop versions in airport and train-station gift shops, and *Raze* likewise suggested the game suited a laptop on a long flight or train journey.[^ref-23][^ref-27] The box itself carried the slogan "Runs great on laptops! The perfect way to pass the time during air travel".[^ref-23][^ref-31]
 
 ## Legacy
 
@@ -275,8 +276,8 @@ The game is playable through ScummVM.[^ref-20] ClassicReload hosts the DOS versi
 [^ref-20]: [ScummVM Wiki – Hoyle's Official Book of Games: Volume 2](https://wiki.scummvm.org/index.php?title=Hoyle%27s_Official_Book_of_Games:_Volume_2) – 28 solitaire variations; no Sierra characters as opponents; supported since ScummVM 1.2.0; not available for purchase
 [^ref-21]: [MobyGames – Releases](https://www.mobygames.com/game/760/hoyle-official-book-of-games-volume-2-solitaire/releases/) – Amiga/Atari ST 1990, DOS Dec 1990, Mac 1991; U.S. Gold Kixx XL UK re-release 1994
 [^ref-22]: [MobyGames – Reviews](https://www.mobygames.com/game/760/hoyle-official-book-of-games-volume-2-solitaire/reviews/) – critics 66% (6), players 4.1/5 (18); VG&CE 9/10, Raze 78, TGM 69, Génération 4 68, PC-Spiele '92 60, Power Play 30
-[^ref-23]: [Sierra News Magazine, Vol. 3 No. 3 (Fall 1990), "Solitary Pursuits"](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) – Schwader's Hoyle's II: Solitaire with 28 games; Slide and Bowling new; Williams's Klondike remark; "more than 250,000 copies"; mouse, keyboard or joystick; laptop versions ("Volumes I & 2 are available now"; laptop order page, $19.95, 3.5" only, 512K, no music, monochrome)
-[^ref-24]: [Sierra News Magazine, Vol. 3 No. 3 (Fall 1990), "New Games" box](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) – "28 old and new solitaire games… Slide and Bowling… Each game features Easy and Hard variations"
+[^ref-23]: [Sierra News Magazine, Vol. 3 No. 3 (Fall 1990), "Solitary Pursuits"](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) – Schwader's Hoyle's II: Solitaire with 28 games; Slide and Bowling new; Williams's Klondike remark; p. 12 box art; p. 56 price lists; "more than 250,000 copies"; mouse, keyboard or joystick; laptop versions ("Volumes I & 2 are available now"; laptop order page, $19.95, 3.5" only, 512K, no music, monochrome)
+[^ref-24]: [Sierra News Magazine, Vol. 3 No. 3 (Fall 1990), "Amiga Summer: Six New Releases"](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) – "28 old and new solitaire games… Slide and Bowling… Each game features Easy and Hard variations"
 [^ref-25]: [Compute! No. 124 (December 1990), Amiga capsule](https://archive.org/details/1990-12-compute-magazine) – "With 28 game variations to choose from, Hoyle will hold your attention for hours at a time"; Amiga, 1 MB, $34.95; short capsule in "Fast Looks", p. 115
 [^ref-26]: [Sierra News Magazine, Vol. 2 No. 2 (Autumn 1989)](https://archive.org/details/Sierra_News_Magazine_The_Volume_2_Number_2_Autumn_1989_1989_Sierra_On-Line_US) – Volume 1 launch story; Schwader: "I was living in Wisconsin in 1980, when Ken (Williams) called me up"
 [^ref-27]: [Raze, Issue 1 (November 1990)](https://archive.org/details/Raze_Magazine_Issue_001) – 28 solitaire versions, two 5.25-inch disks or one 3.5-inch, 72-page manual, IBM PC £29.99, "unspectacular" graphics, "good value for your money"
