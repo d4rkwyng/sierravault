@@ -36,7 +36,7 @@ On November 11 (2008, per Wikipedia), Navarre announced an expanded agreement gi
 
 ### After Navarre (2014-2017)
 
-On July 9, 2014, Speed Commerce, Inc. sold substantially all of the assets of its retail distribution and software publishing business (the "Navarre Business Assets") to Wynit Distribution, LLC.[^ref-25] Wikipedia says the company changed its name from Navarre Corporation to Speed Commerce after a 2013 merger, and that the July 2014 sale included Encore.[^ref-26] By 2017 the business was held as WD Encore Software, LLC, one of the Wynit companies that filed for Chapter 11 bankruptcy in Minnesota on September 8, 2017. On November 9, 2017, the court approved the sale of Encore's business and assets to Sereno Ventures, LLC for $1.7 million; the sale closed on November 13, 2017.[^ref-27] In between, Encore's Hoyle store (captured July 2017) described the publisher as "WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC".[^ref-35]
+On July 9, 2014, Speed Commerce, Inc. sold substantially all of the assets of its retail distribution and software publishing business (the "Navarre Business Assets") to Wynit Distribution, LLC.[^ref-25] Wikipedia says the company changed its name from Navarre Corporation to Speed Commerce after a 2013 merger, and that the July 2014 sale included Encore.[^ref-26] By 2017 the business was held as WD Encore Software, LLC, one of the Wynit companies that filed for Chapter 11 bankruptcy in Minnesota on September 8, 2017. On November 9, 2017, the court approved the sale of Encore's business and assets to Sereno Ventures, LLC for $1.7 million; the sale closed on November 13, 2017.[^ref-27] Before the sale, in July 2017, Encore's Hoyle store described the publisher as "WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC".[^ref-35]
 
 ## Sierra Connection
 
@@ -44,29 +44,31 @@ The Hoyle series began in 1989 and was initially developed and published by Sier
 
 ## Games Published (Sierra Archive)
 
-- **2004** — [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] — Notes: Sierra-built; VU Games released it September 14, 2004; MobyGames lists an Encore slipcase re-release in 2005[^ref-30]
-- **2005** — [[2005 - Hoyle Board Games|Hoyle Board Games]] — Notes: Sierra-built; Encore US retail (IGN dates it July 13, 2005)[^ref-28][^ref-29]
+- **2004** — [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] — Notes: Sierra-built; VU Games released it September 14, 2004;[^ref-36] Encore reissued it in 2005, as a slipcase[^ref-30] and as a two-disc box titled *Hoyle Card Games*[^ref-37]
+- **2005** — [[2005 - Hoyle Board Games|Hoyle Board Games 2005]] — Notes: Sierra-built; Encore US retail (IGN dates it July 13, 2005)[^ref-28][^ref-29]
 - **2005** — [[2005 - Hoyle Casino 3D|Hoyle Casino 3D]] — Notes: 3D casino games
-- **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Notes: Poker compilation
-- **2005** — [[2005 - Hoyle Texas Hold Em|Hoyle Texas Hold Em]] — Notes: Texas Hold'em focus
-- **2005** — [[2006 - Hoyle Casino|Hoyle Casino]] — Notes: Updated casino collection
+- **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Notes: Sierra-built; poker compilation
+- **2005** — [[2005 - Hoyle Texas Hold Em|Hoyle Texas Hold 'Em 2005]] — Notes: Texas Hold'em focus
+- **2005** — [[2006 - Hoyle Casino|Hoyle Casino 2006]] — Notes: Sierra-built; updated casino collection
 - **2006** — [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]] — Notes: Solitaire compilation
-- **2006** — [[2007 - Hoyle Casino|Hoyle Casino]] — Notes: Annual update
-- **2007** — [[2007 - Hoyle Card Games 2008|Hoyle Card Games]] — Notes: Card game collection; Greenstreet Games published the European release
+- **2006** — [[2007 - Hoyle Casino|Hoyle Casino 2007]] — Notes: Annual update
+- **2007** — [[2007 - Hoyle Card Games 2008|Hoyle Card Games 2008]] — Notes: Card game collection; Greenstreet Games published the European release
 - **2007** — [[2007 - Hoyle Casino 2008|Hoyle Casino 2008]] — Notes: Casino games update
-- **2007** — [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games]] — Notes: Puzzle compilation
+- **2007** — [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games 2008]] — Notes: Puzzle compilation
 - **2010** — [[2010 - Hoyle Puzzle and Board Games 2011|Hoyle Puzzle and Board Games 2011]] — Notes: Updated edition
 - **2010** — [[2010 - Hoyle Swashbucklin Slots|Hoyle Swashbucklin' Slots]] — Notes: Pirate-themed slots
-- **2015** — [[2015 - Hoyle Official Card Games Collection|Hoyle Official Card Games Collection]] — Notes: Webfoot-developed; Viva Media on Steam, Encore US retail edition dated November 6, 2015[^ref-31]
-- **2016** — [[2016 - Hoyle Casino Games Collection|Hoyle Casino Games Collection]] — Notes: Casino collection
+- **2015** — [[2015 - Hoyle Official Card Games Collection|Hoyle Official Card Games Collection 2015]] — Notes: Webfoot-developed; Viva Media on Steam, Encore US retail edition dated November 6, 2015[^ref-31]
+- **2016** — [[2016 - Hoyle Casino Games Collection|Hoyle Official Casino Games Collection]] — Notes: Casino collection
 
 Years follow each game's SierraVault page. Hoyle Board Games was developed by Sierra Entertainment; GameFAQs lists Encore Software as publisher of the US release (barcode 705381100270), while MobyGames credits Sierra Entertainment as its publisher.[^ref-28][^ref-20]
+
+Encore also sold older Sierra titles. Its online catalogue in April 2005 offered [[2004 - Hoyle Casino|Hoyle Casino 2004]] and [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle and Board Games 2005]] at $19.99 each,[^ref-38] and it reissued [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] under its own name.[^ref-39]
 
 ## Current Status
 
 Encore Software, LLC continues to operate as a software publisher. Besides retail publishing, it sells directly to customers through its managed sites.[^ref-2] Its contact page gives an address in Novato, California.[^ref-10]
 
-The Hoyle line has stayed on sale under Encore's own name. In December 2019 the 2015 card collection returned on Steam as *Encore Card Games Collection*, with Encore Software as publisher,[^ref-32] and the 2016 casino collection returned there as *Encore Casino Games Collection*, also in December 2019.[^ref-34][^ref-33] In 2020 Encore re-released further Hoyle titles as its *Encore Classic Games* line, including *Encore Classic Card Games*, *Encore Classic Puzzle & Board Games* and *Encore Classic Casino Games*.[^ref-33][^ref-21]
+The Hoyle line has stayed on sale under Encore's own name. In December 2019 the 2015 card collection returned on Steam as *Encore Card Games Collection*, with Encore Software as publisher,[^ref-32] and the 2016 casino collection returned there as *Encore Casino Games Collection*, also in December 2019.[^ref-34][^ref-33] In 2020 Encore re-released further Hoyle titles as its *Encore Classic Games* line, including *Encore Classic Card Games*, *Encore Classic Puzzle & Board Games* and *Encore Classic Casino Games*.[^ref-33][^ref-21] As of December 2026, Encore's own store sells casino and puzzle and board game downloads for Windows and Macintosh labelled "formerly Hoyle".[^ref-40]
 
 ## References
 
@@ -97,3 +99,8 @@ The Hoyle line has stayed on sale under Encore's own name. In December 2019 the 
 [^ref-33]: [Wikipedia - Hoyle Casino](https://en.wikipedia.org/wiki/Hoyle_Casino) - "re-released as Encore Casino Games Collection (2019)"; Hoyle Casino Games (2011) "re-released as Encore Classic Casino Games (2020)"
 [^ref-34]: [Steam - Encore Casino Games Collection (App 906250)](https://store.steampowered.com/app/906250/) - Release date Dec 24, 2019; publisher Encore Software
 [^ref-35]: [Hoyle Gaming (Encore) - Hoyle Official Casino Games Collection product page (Wayback Machine, July 6, 2017)](https://web.archive.org/web/20170706024035/http://www.hoylegaming.com/p-153-hoyle-official-casino-games-collection.aspx?utm_source=Home-Page&utm_medium=Banner&utm_campaign=Casino%20Games&utm_nooverride=1) - "Published by WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC"
+[^ref-36]: [Metacritic - Hoyle Card Games 2005](https://www.metacritic.com/game/hoyle-card-games-2005/) - Released September 14, 2004; publisher VU Games
+[^ref-37]: [MobyGames - Hoyle Card Games (Encore, 2005) covers](https://www.mobygames.com/game/246913/hoyle-card-games/covers/) - Encore box and discs, including Friday Night Poker
+[^ref-38]: [Encore - Hoyle product list (Wayback Machine, April 18, 2005)](https://web.archive.org/web/20050418111017/http://www.encoreusa.com/products.aspx?ChannelID=2&BrandID=9) - Hoyle Casino (2004) and Hoyle Puzzle and Board Games (2005) among the titles on sale
+[^ref-39]: [ESRB - Hoyle Solitaire and Mahjong Tiles (Encore Software)](https://www.esrb.org/ratings/11000/hoyle-solitaire-and-mahjong-tiles/) - Company shown: Encore Software; Windows PC
+[^ref-40]: [Encore - Games store](https://www.encore.com/encore-games) - "Encore Casino Games (formerly Hoyle)", "Encore Puzzle & Board Games (formerly Hoyle)", Macintosh and Windows downloads
