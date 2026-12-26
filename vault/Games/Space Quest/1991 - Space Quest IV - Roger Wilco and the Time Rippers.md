@@ -10,23 +10,23 @@ series: Space Quest
 engine: 'SCI1 (floppy), SCI1.1 (CD)'
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-26'
 description: 'Space Quest IV: Roger Wilco and the Time Rippers is a graphic adventure
   game developed and published by Sierra On-Line, released on March 4, 1991 for MS-DOS, with later ports to Windows, Macintosh, Amiga, PC-98 and a CD-ROM edition with narration by Gary Owens.'
 tags: [1990s, adventure, sci, sierra, space-quest, two-guys]
 ---
 # Space Quest IV: Roger Wilco and the Time Rippers
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
-Space Quest IV: Roger Wilco and the Time Rippers is a graphic adventure game developed and published by [[Sierra On-Line]], released on March 4, 1991 for MS-DOS[^ref-9] with subsequent ports to Windows, Macintosh, Amiga, and PC-98[^ref-6][^ref-68].
+Space Quest IV: Roger Wilco and the Time Rippers is a graphic adventure game developed and published by [[Sierra On-Line]], released on March 4, 1991 for MS-DOS[^ref-9][^ref-69] with subsequent ports to Windows, Macintosh, Amiga, and PC-98[^ref-6][^ref-68].
 
-Designed by [[Mark Crowe]] and [[Scott Murphy]], the game is the fourth installment in the Space Quest series and the first to feature Sierra's icon-based point-and-click SCI interface and 256-color VGA graphics[^ref-3][^ref-6].
+Designed by [[Mark Crowe]] and [[Scott Murphy]], the game is the fourth installment in the Space Quest series and the first of them to feature Sierra's icon-based point-and-click SCI interface and 256-color VGA graphics[^ref-3][^ref-6].
 
 The game was released on floppy disks in March 1991 and later re-released on CD-ROM in December 1992 with full speech support, featuring Laugh-In announcer Gary Owens as the narrator[^ref-4][^ref-32].
 
-The game cost about one million dollars to produce and was a commercial success, selling more copies than all three previous Space Quest games combined[^ref-3][^ref-4].
+According to the fan site SpaceQuest.net, the game cost about one million dollars to produce and sold more copies than all three previous Space Quest games combined[^ref-3].
 
 SpaceQuest.net describes it as "one of the first games ever with video captured animation"[^ref-3]. Mark Crowe recalled in 2015 that the team had "what was considered then to be a state- of- the-art video captured animation studio setup in a warehouse across town"[^ref-63].
 
@@ -72,7 +72,7 @@ Space Quest IV was developed using Sierra's SCI engine with 256-color hand-paint
 ### Structure and Progression
 - The game features time travel through multiple "Space Quest" eras, including the dystopian future of "Space Quest XII," "Space Quest X: Latex Babes of Estros," and the original Space Quest I[^ref-4][^ref-5]
 - Features scrolling screens, which Sierra's CD-ROM box copy billed as "the first scrolling screens ever in a Sierra game"[^ref-4]
-- Like other Sierra games, players must deal with deadly situations quickly to avoid game over sequences[^ref-35]
+- Like other Sierra games, players must deal with deadly situations quickly to avoid game over sequences[^ref-1]
 
 ### Puzzles and Mechanics
 - Ms. Astro Chicken: Flight of the Pullet is an embedded minigame in the Latex Babes of Estros portion, appearing in a mall arcade[^ref-1]
@@ -87,14 +87,16 @@ Dragon Magazine (September 1991) praised the game's "brilliant" humor and "metic
 
 While noting that the CD-ROM did not change the brevity of the gameplay, Ardai added that while "there are better adventure games than Space Quest IV, there are few games that are more entertaining. Fewer still are improved so much in the transition to CD-ROM"[^ref-39]. He concluded that "In some ways, Space Quest IV is the perfect multimedia game: it looks and sounds great and it offers an experience one could not get from a floppy-based game"[^ref-39].
 
-In April 1994, Computer Gaming World said the CD version's voices "bring Roger Wilco's campy world to life... one of his finest and funniest adventures"[^ref-40]. Jim Trunzo reviewed the game in White Wolf #30 (1992), rating it 4 out of 5, stating: "The game's comedic bent camouflages the underlying tenseness of the conflict between the good guys and the bad guys. Great futuristic graphics blend perfectly with the simplified game play to make Space Quest IV: Roger Wilco and the Time Rippers one of life's rare creatures - a successful sequel"[^ref-1].
+In April 1994, Computer Gaming World said that Owens and the rest of the CD version's voice cast "bring Roger Wilco's campy world to life", and called the game "one of his finest and funniest adventures"[^ref-40]. Jim Trunzo reviewed the game in White Wolf #30 (1992), rating it 4 out of 5, stating: "The game's comedic bent camouflages the underlying tenseness of the conflict between the good guys and the bad guys. Great futuristic graphics blend perfectly with the simplified game play to make Space Quest IV: Roger Wilco and the Time Rippers one of life's rare creatures - a successful sequel"[^ref-1].
 
-The Amiga release was not as well received, with some reviewers citing poor quality of the conversion; Wikipedia says some Amiga magazines graded it as low as 19%[^ref-1].
+French and British magazines rated the PC version highly in 1991: 96% in Génération 4 (May), 93% in Joystick (April) and 86% in Zero (June), as listed by Amiga Magazine Rack[^ref-70].
+
+The Amiga release was not as well received, with some reviewers citing poor quality of the conversion[^ref-1]. Its 1992 scores ranged from 19% in Amiga Power and 43% in CU Amiga to 75% in Amiga Joker and 86% in Datormagazin[^ref-70].
 
 ### Modern Assessment
-In 1996, Computer Gaming World ranked Space Quest IV #1 of 15 in "The Funniest Games Of All Time", writing that it "transformed every sci-fi time-travel cliche with Gary Owens' voice (Laugh-In, Space Ghost) providing perfect comedic counterpoint"[^ref-41]. Adventure Gamers' Top 100 list, republished by Kotaku in January 2012, ranked Space Quest IV the 48th-best adventure game of all time[^ref-43]. In a 2002 interview, Mark Crowe stated: "I've always considered Space Quest 4 to be our (Scott and I) masterpiece. From the wild *time-travel tru sequels* concept to the first-ever (for Sierra) VGA graphics"[^ref-47].
+In 1996, Computer Gaming World ranked Space Quest IV #1 of 15 in "The Funniest Games Of All Time", writing that it "transformed every sci-fi time-travel cliche with Gary Owens' voice (Laugh-In, Space Ghost) providing perfect comedic counterpoint"[^ref-41]. Adventure Gamers' Top 100 list, republished by Kotaku in January 2012, ranked Space Quest IV the 48th-best adventure game of all time[^ref-43]. In a 2002 interview, Mark Crowe stated: "I've always considered Space Quest 4 to be our (Scott and I) masterpiece. From the wild *time-travel tru sequels* concept to the first-ever (for Sierra) VGA graphics"[^ref-47]. (Sierra's [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] had used 256-color VGA graphics in 1990.)
 
-Rock Paper Shotgun's retrospective declared "Space Quest IV is really, really funny," noting that "every single detail on every single screen has had about five jokes written for it, depending upon what cursor icon you click on it"[^ref-48]. Eurogamer observed that "SQ4 is about gags, lots and lots of gags, everywhere," praising the density of humor despite acknowledging the game's structural flaws[^ref-49]. Hardcore Gaming 101 called the voice acting "far and away the best aspect," noting that "the narrator is played by Gary Owens... and it takes on a whole new life when even the most mundane lines are delivered with a sense of sarcastic gravitas"[^ref-50].
+Rock Paper Shotgun's retrospective declared "Space Quest IV is really, really funny," noting that "every single detail on every single screen has had about five jokes written for it, depending upon what cursor icon you click on it"[^ref-48]. Eurogamer observed that "SQ4 is about gags, lots and lots of gags, everywhere," praising the density of humor despite acknowledging the game's structural flaws[^ref-49]. Hardcore Gaming 101 called the CD version's voice acting "far and away the best aspect," but its praise was for Owens's narration: it found the voices of Sierra's own untrained staff underwhelming, while with Owens "it takes on a whole new life when even the most mundane lines are delivered with a sense of sarcastic gravitas"[^ref-50].
 
 On MobyGames the game holds a Moby Score of 7.5, with critics averaging 70% (27 ratings) and players 3.8/5 (131 ratings)[^ref-6]. On GOG, the Space Quest 4+5+6 collection is rated 4.6/5 (771 ratings, 38 reviews)[^ref-7]. My Abandonware users rate it 4.53/5 from 70 votes[^ref-8]. HowLongToBeat puts the main story at about 4½ hours[^ref-9].
 
@@ -108,13 +110,13 @@ On MobyGames the game holds a Moby Score of 7.5, with critics averaging 70% (27 
 ## Development
 
 ### Origins
-Space Quest IV was the last game the Two Guys from Andromeda made together before their 20-year estrangement[^ref-51]. Designer Scott Murphy recalled: "We were the only two people in the building who understood each other on some levels... In that time we were working together, I had never had a partner before, and I didn't realize how well Mark and I had it"[^ref-51]. After the game's completion, Crowe left for Sierra subsidiary Dynamix in Eugene, Oregon[^ref-47]—a decision that initially felt like betrayal to Murphy, who didn't realize Crowe "was raising a family" and needed more stability[^ref-51].
+Space Quest IV was the last game the Two Guys from Andromeda made together before their 20-year estrangement[^ref-51]. Designer Scott Murphy recalled: "We were the only two people in the building who understood each other on some levels... In that time we were working together, I had never had a partner before, and I didn't realize how well Mark and I had it"[^ref-51]. After the game's completion, Crowe left for Sierra subsidiary Dynamix in Eugene, Oregon[^ref-47]—a move by which Murphy "seemed to feel betrayed", according to Game Developer, and he didn't realize Crowe "was raising a family" and needed more stability[^ref-51].
 
-The game was developed using 256-color hand-painted graphics[^ref-3][^ref-31], and SpaceQuest.net describes it as one of the first games with video-captured animation[^ref-3]. The game cost about one million dollars to produce[^ref-3].
+The game was developed using 256-color hand-painted graphics[^ref-3][^ref-31], and SpaceQuest.net describes it as one of the first games with video-captured animation[^ref-3]. SpaceQuest.net puts its cost at about one million dollars[^ref-3].
 
 Crowe described the production of the Latex Babes of Estros animation: "There was the Latex Babes of Estros video capture session. We had what was considered then to be a state- of- the-art video captured animation studio setup in a warehouse across town"[^ref-63].
 
-The game was released originally on six high-density floppy disks[^ref-3] on March 4, 1991 in North America[^ref-9], and later re-released on CD-ROM in December 1992 with full speech support[^ref-36][^ref-45].
+The game was released originally on six high-density floppy disks[^ref-3] on March 4, 1991 in North America[^ref-9]; Sierra's copyright registration gives the same date of first publication[^ref-69]. It was later re-released on CD-ROM in December 1992 with full speech support[^ref-36][^ref-45].
 
 The CD-ROM version featured voices from Sierra employees, except the narrator[^ref-3], Gary Owens—a legendary voice actor with over 30,000 voice-over jobs and commercials, including Roger Ramjet and Space Ghost[^ref-36].
 
@@ -124,11 +126,11 @@ When writing narrator lines, Scott Murphy always imagined Gary Owens speaking th
 
 After Owens' death in February 2015, Mark Crowe posted on behalf of both Guys: "Scott and I are both very saddened... the man was a living legend in the entertainment biz whom we were both extremely privileged to have had the opportunity to work with"[^ref-37].
 
-Scott Murphy has said that some changes in the CD-ROM version, such as the Galaxy Galleria's renamed electronics store Hz. So Good, were made by other developers without the Two Guys' involvement[^ref-31]. Both designers did take part in the CD release, however: Crowe pushed to hire Gary Owens ("When I pushed to get Gary Owens, I expected to get the big 'NO' because of the cost")[^ref-47] and traveled to Burbank to work with Owens on the recording for the CD edition[^ref-63], and Murphy voiced Sludge Vohaul[^ref-38].
+The Adventure Gamer's 2015 epilogue on the game says the Galaxy Galleria's electronics store was renamed Hz. So Good without input from Scott Murphy or Mark Crowe, who "only found out about it much later"[^ref-71]. The Space Quest wiki reports Murphy as saying that many of the CD-ROM version's changes were "likely" added by other developers[^ref-31]. Both designers did take part in the CD release, however: Crowe pushed to hire Gary Owens ("When I pushed to get Gary Owens, I expected to get the big 'NO' because of the cost")[^ref-47] and traveled to Burbank to work with Owens on the recording for the CD edition[^ref-63], and Murphy voiced Sludge Vohaul[^ref-38].
 
 An Atari ST version was announced via Sierra News Magazine but was later canceled[^ref-1].
 
-Space Quest IV was the only game in the series to use digitally scanned artwork for its backgrounds; the Space Quest wiki's development article describes them as "unlike those in any previous Space Quest games"[^ref-31]. While Roger remained a bitmap-animated character, environments were created from acrylic paintings scanned into computer memory. Roger's sprite was constructed within a 33×16-18 square grid, with animators creating hundreds of individual frames to simulate movement[^ref-31]. Developers organized rooms using 16 priority bands (horizontal grid divisions) to control object placement and character movement[^ref-31].
+Space Quest IV used digitally scanned artwork for its backgrounds; the Space Quest wiki's development article describes them as "unlike those in any previous Space Quest games"[^ref-31]. While Roger remained a bitmap-animated character, environments were created from acrylic paintings scanned into computer memory. Roger's sprite was constructed within a 33×16-18 square grid, with animators creating hundreds of individual frames to simulate movement[^ref-31]. Developers organized rooms using 16 priority bands (horizontal grid divisions) to control object placement and character movement[^ref-31].
 
 The original game came with: a box, six 3.5" game disks (seven for Macintosh), Sierra game manual, Space Piston Magazine booklet, optional hint book for $9.95, Sierra games catalogue, and several leaflets from third-party companies[^ref-3]. The game was originally sold for $59.95[^ref-3].
 
@@ -243,7 +245,7 @@ The CD-ROM version (December 1992) featured full speech support. Apart from narr
 ### Cut Content
 - **Dacron Danny:** SpaceQuest.net says this Software Excess bargain bin item is not in the game's bargain bin but remains in its source code, with its sound fragment in resource.aud ("a character so offensive, so sexually inept, and so lame-brained"), and calls it a reference to the Leisure Suit Larry series[^ref-26]. A fan transcription of the Software Excess catalogue on Steam Community lists "Dacron Danny Does Dirty Deeds in the Dark Wearing Drip-dry Duds" at 51 Buckazoids[^ref-58]
 - **Stunt Flyer:** SpaceQuest.net describes it as another bargain bin item that did not make it into the final game[^ref-26]; the same fan transcription lists it at 48 Buckazoids[^ref-58]. NewRisingSun's fan update for the CD version adds both "Stunt Flyer" and "Dacron Danny" bargain bin games[^ref-22]
-- **Hidden KQ6 room:** An unused room discovered in source code via SCI Studio containing removed references to ZZ Top, the original Droids'R'Us logo, Hero Quest banner (renamed Quest for Glory), the Dinosaurs TV series character, and "Radio Shock" signage (changed to "Hz So Good" in CD-ROM)[^ref-26]
+- **Unused room:** A room, which SpaceQuest.net thinks was taken from King's Quest VI, discovered in source code via SCI Studio containing removed references to ZZ Top, the original Droids'R'Us logo, Hero Quest banner (renamed Quest for Glory), the Dinosaurs TV series character, and "Radio Shock" signage (changed to "Hz So Good" in CD-ROM)[^ref-26]
 - **Unused audio:** Multiple sound fragments exist in resource files that weren't incorporated into the final game[^ref-26]
 - **Roger's original design:** Early artwork showed Roger with a white shirt and purple sleeves; the final version unified his clothing colors[^ref-31]
 - **Alternate title screen:** An earlier title screen appeared in 1990 promotional materials; the EGA conversion preserved the original design[^ref-31]
@@ -258,7 +260,7 @@ The CD-ROM version (December 1992) featured full speech support. Apart from narr
 
 ## Legacy
 
-According to Sierra On-Line's SEC filing, combined sales of the Space Quest series surpassed 1.2 million units by the end of March 1996[^ref-42]. Space Quest IV was an instant success, selling more copies than all three previous Space Quest games combined[^ref-3][^ref-4].
+According to Sierra On-Line's SEC filing, combined sales of the Space Quest series surpassed 1.2 million units by the end of March 1996[^ref-42]. SpaceQuest.net calls Space Quest IV "an instant success" that sold more copies than the previous three games together[^ref-3].
 
 After Space Quest IV, Mark Crowe went to work for Sierra subsidiary Dynamix in Eugene, Oregon, where he produced Space Quest V without Scott Murphy's assistance[^ref-11][^ref-47].
 
@@ -276,7 +278,7 @@ This game has been included in the following collections:
 
 ### Amiga Port & SCP Enhancement
 
-Sierra's original Amiga port of Space Quest IV was poorly received; Wikipedia says some Amiga magazines rated it as low as 19%[^ref-1], and the SCP release notes quoted by IndieRetroNews called it "perhaps the one most in need of a remaster"[^ref-46]. The SCI engine's Amiga implementation used a single color palette for the entire game, resulting in graphics that poorly translated the DOS VGA visuals; one Lemon Amiga user called it "a daft excuse for a port"[^ref-46].
+Sierra's original Amiga port of Space Quest IV had mixed reviews, with a low of 19% in Amiga Power[^ref-70], and the SCP release notes quoted by IndieRetroNews called it "perhaps the one most in need of a remaster"[^ref-46]. The SCI engine's Amiga implementation used a single color palette for the entire game, resulting in graphics that poorly translated the DOS VGA visuals; one Lemon Amiga user called it "a daft excuse for a port"[^ref-46].
 
 In January 2026, DaRaSCo of the Spanish Amiga group [[2025 - SCP Sierra Conversion Project|SCP]] released an enhanced OCS version that reconstructs the palette and graphics[^ref-46][^ref-56]. DaRaSCo spent considerable time finding a more consistent palette that works across all game screens while maintaining the spirit of the original DOS VGA graphics. The music is the original Amiga version's, with MIDI support via Roland MT-32[^ref-46].
 
@@ -337,7 +339,7 @@ In January 2026, DaRaSCo of the Spanish Amiga group [[2025 - SCP Sierra Conversi
 - [[1995 - Space Quest 6 - Roger Wilco in the Spinal Frontier]]
 
 ## References
-[^ref-1]: [Wikipedia – Space Quest IV](https://en.wikipedia.org/wiki/Space_Quest_IV) – White Wolf 4/5 review (Jim Trunzo), Amiga 19% reviews
+[^ref-1]: [Wikipedia – Space Quest IV](https://en.wikipedia.org/wiki/Space_Quest_IV) – White Wolf 4/5 review (Jim Trunzo), Amiga reception
 [^ref-2]: [Sierra Chest – Space Quest IV](https://www.sierrachest.com/index.php?a=games&id=12&title=space-quest-4&fld=general) – Sierra history, collections, platforms
 [^ref-3]: [SpaceQuest.net – Space Quest 4 Game Information](https://spacequest.net/sq4/gameinfo.php) – release details, original packaging
 [^ref-4]: [Sierra Fandom Wiki – Space Quest IV](https://sierra.fandom.com/wiki/Space_Quest_IV%3A_Roger_Wilco_and_the_Time_Rippers) – plot, technical details, production cost
@@ -352,7 +354,7 @@ In January 2026, DaRaSCo of the Spanish Amiga group [[2025 - SCP Sierra Conversi
 [^ref-20]: [Adventure Classic Gaming – Mark Crowe Interview](https://www.adventureclassicgaming.com/index.php/site/interviews/729/) – design regrets, Sequel Police criticism
 [^ref-21]: [ScummVM Wiki – Space Quest IV](https://wiki.scummvm.org/index.php?title=Space_Quest_IV) ([Internet Archive](https://web.archive.org/web/20250321024016/https://wiki.scummvm.org/index.php?title=Space_Quest_IV)) – ScummVM 1.2.0 support, SCI engine, 320x200 resolution, 256 colors, simultaneous speech+text
 [^ref-22]: [Sierra Help – Space Quest IV](https://sierrahelp.com/Games/SpaceQuest/SQ4Help.html) – system requirements, speed bugs, patches
-[^ref-23]: [SpaceQuest.net – SQ4 Easter Eggs](https://spacequest.net/sq4/eastereggs/) – Ortega time code, Lunacy easter egg, Star Wars references, H.R. Giger influence
+[^ref-23]: [SpaceQuest.net – SQ4 Easter Eggs](https://spacequest.net/sq4/eastereggs/) – Ortega time code, Lunacy easter egg
 [^ref-24]: [SpaceQuest.net – SQ4 Fun Facts](https://spacequest.net/sq4/funfacts/) – Gary Owens biography, disk vs CD differences, Energizer Bunny permission, CD typo
 [^ref-25]: [Sierra Help – Space Quest Easter Eggs](https://sierrahelp.com/Misc/EasterEggs/SQEasterEggs.html) – Bob Andrews cameo, King Graham condor, Luke's speeder, Cedric, ProBots, Get Smart reference
 [^ref-26]: [SpaceQuest.net – SQ4 Cancelled Content](https://spacequest.net/sq4/cancelled/) – Dacron Danny, Stunt Flyer, hidden KQ6 room, unused audio
@@ -363,7 +365,6 @@ In January 2026, DaRaSCo of the Spanish Amiga group [[2025 - SCP Sierra Conversi
 [^ref-32]: [Space Quest Fandom Wiki – Gary Owens](https://spacequest.fandom.com/wiki/Gary_Owens_%28narrator%29) – narrator role in SQ4/SQ6, sarcastic commentary style, character interactions
 [^ref-33]: [Space Quest Fandom Wiki – Technical Solutions](https://spacequest.fandom.com/wiki/Technical_Solutions) – SQ4 timer issues, animation speed problems
 [^ref-34]: [SpaceQuest.net – SQ4 Fixes](https://spacequest.net/sq4/fixes/) – file not found errors, sound issues, format countdown fix, ScummVM/DOSBox solutions
-[^ref-35]: [TV Tropes – Space Quest IV](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SpaceQuestIVRogerWilcoAndTheTimeRippers) – tropes, game-breaking bugs, continuity snarl, easter eggs
 [^ref-36]: [Guys from Andromeda – Space Quest IV](http://guysfromandromeda.com/space-quest-iv-roger-wilco-time-rippers/) – official Two Guys site, Gary Owens 30K voice jobs, Roger Ramjet/Space Ghost, Scott Murphy "dream come true" quote
 [^ref-37]: [NeoGAF – Gary Owens Obituary thread](https://web.archive.org/web/20150217013051/http://www.neogaf.com:80/forum/showthread.php?t=991874) – Mark Crowe's "living legend" memorial post on behalf of both Two Guys
 [^ref-38]: [IMDB – Space Quest IV](https://www.imdb.com/title/tt0448772/) – 7.9/10 rating, voice cast (Jeff Bender, Scott Murphy as Vohaul, Jane Jensen, Josh Mandel), point glitch bug, trivia
@@ -397,3 +398,6 @@ In January 2026, DaRaSCo of the Spanish Amiga group [[2025 - SCP Sierra Conversi
 [^ref-66]: [MobyGames – Stuart Moulder credits](https://www.mobygames.com/person/6024/stuart-moulder/credits/) – "Producer" for Space Quest IV: Roger Wilco and the Time Rippers (1991, Macintosh)
 [^ref-67]: [Sierra Classic Gaming – Sierra Versions](http://web.archive.org/web/20191022122735/https://wiki.sierraclassicgaming.com/sierra:versions) – separate listings for Space Quest 15th Anniversary Collector's Edition (1994) and Roger Wilco Unclogged (1995), the latter including a Space Quest 6 demo
 [^ref-68]: [MobyGames – Space Quest IV releases](https://www.mobygames.com/game/143/space-quest-iv-roger-wilco-and-the-time-rippers/releases/) – Sierra On-Line Japan, Inc. publisher of the PC-98 release (Feb 21, 1992, Japan); U.S. Gold Ltd. publisher of the 1993 Kixx XL releases (France, Germany, Italy, UK, Spain); Windows 16-bit and PC-98 releases
+[^ref-69]: [US Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – registration PA0000659015, claimant Sierra On-Line, Inc.; date of first publication March 4, 1991
+[^ref-70]: [Amiga Magazine Rack – Space Quest IV reviews](https://amr.abime.net/review_23404) – list of 1991 PC and 1992 Amiga magazine scores
+[^ref-71]: [The Adventure Gamer – Space Quest IV epilogue (June 2015)](https://advgamer.blogspot.com/2015/06/space-quest-iv-epilogue-marmota-monax_13.html) – "Hertz So Good" change made "without the input or interaction of either Scott or Mark"
