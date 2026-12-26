@@ -10,14 +10,14 @@ series: Playtoons
 engine: Gob Engine
 protagonist: Prince Arthur
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-22'
+last_updated: '2026-12-26'
 composer: [Big Wheels, Charles Callet]
 description: 'Playtoons 3: Secret of the Castle is a 1995 Coktel Vision interactive storybook and animation construction kit for Windows and Mac, set in medieval Pendragon Castle and published by Sierra On-Line.'
 tags: [1990s, coktel, educational, playtoons, sierra]
 ---
 # Playtoons 3: Secret of the Castle
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ The game was released in France and Germany in 1995 and in the United States in 
 
 ## Story Summary
 
-The Sierra Chest's synopsis sets the story in the kingdom of Avalon, ruled by good King Hector. The king, Queen Eleanor and their children Arthur and Marianne live in the highest tower of the castle (spelled "Pentragorn" on that site; the packaging calls it Pendragon Castle), guarded by knights who protect the family from barbarian invasions. Arthur often tries to talk to the knights, but they only look at him silently.[^ref-7][^ref-3]
+The Sierra Chest's synopsis sets the story in the kingdom of Avalon, ruled by good King Hector[^ref-7] ("roi Flamberge" in the French magazine PC Fun's account).[^ref-36] The king, Queen Eleanor and their children Arthur and Marianne live in the highest tower of the castle (spelled "Pentragorn" on that site; the packaging calls it Pendragon Castle), guarded by knights who protect the family from barbarian invasions. Arthur often tries to talk to the knights, but they only look at him silently.[^ref-7][^ref-3]
 
 One night Arthur's curiosity leads him to the knights' chamber and then down a secret passage to a great hall, where he sees the king seemingly plunge both arms into a knight's stomach. The next day his father explains the secret: the knights are ingenious mechanical devices. Their ancestor, Allosius the Ingenious, began building mechanical knights so that the kingdom would not lose its brave knights in the fighting against the barbarians, but died before finishing them, and the king continues his work. Just as Arthur learns the secret, a vast barbarian army attacks the castle.[^ref-7]
 
@@ -85,7 +85,13 @@ The British magazine MacFormat (issue 35, March 1996, p. 97) covered the Mac edi
 
 The French magazine SVM Multimédia (no. 1, October 1995, p. 70) reviewed *Le Secret du château* in a piece by Martine Guenzet headed "Il était deux fois". It carries a "Note globale" of 18. The text says the child can trigger "près d'une centaine d'animations" with a mouse click and, because the CD-ROM is bilingual, can also follow the story "en anglais ou en allemand". The review's information box lists the PC Windows edition as "Bilingue : français-anglais", published and distributed by Coktel Vision at about 280 F TTC, with "Version Mac à paraître" (Mac version to come).[^ref-33]
 
+PC Fun (October 1995, pp. 96–97) gave the French edition 16/20 and concluded "Découverte, création et imaginaire : un cocktail réussi" (discovery, creation and imagination: a successful cocktail). The review found "L'animation et les graphismes sont parfaits" (the animation and graphics are perfect), but the voices, though improving, "toujours un peu «gnan-gnan»" (still a bit soppy). It listed the reading karaoke and the ergonomics of the animation tool as weak points.[^ref-37]
+
+The German magazine PC Spiel (10/95, p. 72) headed its review "Blechkameraden" (tin comrades). It said the program "mag zwar kein Spiel im ursprünglichen Sinn sein, macht aber mindestens genauso viel Spaß wie ein gutes Buch" (may not be a game in the original sense, but is at least as much fun as a good book), and praised the construction kit as a fantastic creative tool. It priced the game at about 90 DM and rated it with stars, without explaining the scale on the page.[^ref-38]
+
 ### Pre-release Coverage
+
+The German magazine PC Player reported in August 1995 that Coktel had put the first two volumes back to September and was reworking the series, adding direct jumps to a story's chapters, and that all three German versions were to appear together in September.[^ref-39]
 
 Before launch, CD-ROM Today (UK, issue 17, September 1995) previewed the series in an article by Garrick Webster. It said the third Playtoon, *Secret of the Castle*, "will be about two royal children living in Arthurian times", and that each title would feature an interactive storybook of 12 to 15 screens aimed at four- to ten-year-olds. It described the assets from each disc being pooled into "a library of story 'bricks'" shared across titles, and reported that Coktel Vision "plans to release 15 Playtoons in all".[^ref-28] PC Review (issue 47, September 1995) likewise reported that Sierra planned 15 titles over two years, naming the first three as *Uncle Archibald*, *Spirou* and *The Secret of the Castle*, "a medieval adventure".[^ref-29]
 
@@ -98,6 +104,7 @@ User ratings are sparse. On SensCritique the game averages 7.2/10.[^ref-12] Moby
 **Scores:**
 - **MobyGames (critics):** 83%, based on 1 review[^ref-23]
 - **MacFormat (UK):** 90% for the Playtoons set (issue 35, March 1996), repeated for this title in the March 1997 Buyer's Guide[^ref-31][^ref-32]
+- **PC Fun (France):** 16/20[^ref-37]
 - **SVM Multimédia (France):** "Note globale" 18, scale not stated on the page[^ref-33]
 - **SensCritique (users):** 7.2/10[^ref-12]
 
@@ -105,7 +112,7 @@ User ratings are sparse. On SensCritique the game averages 7.2/10.[^ref-12] Moby
 
 ### Origins
 
-Playtoons 3: Secret of the Castle was developed by Coktel Vision.[^ref-1][^ref-2] MobyGames credits Jeff Rey as story writer and artistic director. He is also credited for graphics.[^ref-22]
+Playtoons 3: Secret of the Castle was developed by Coktel Vision.[^ref-1][^ref-2] MobyGames credits Jeff Rey as story writer and artistic director. Rey is also credited for graphics.[^ref-22]
 
 ### Production
 
@@ -114,20 +121,23 @@ The game runs on Coktel's Gob engine.[^ref-7] The ScummVM wiki identifies it as 
 **Development Credits:**[^ref-22]
 - **Story Writer / Artistic Director:** Jeff Rey
 - **Graphics:** Jean-Christophe Charter, Frédéric Chauvelot, Jacques Dimier, Patrick Dumas, Kaki, Millimages, Pascal Pautrot, Jeff Rey
-- **Sound Track:** Big Wheels, Charles Callet
+- **Sound Track:** Big Wheels, Charles Callet (the French compilation manual credits only Big Wheels on this story)[^ref-40]
 - **Programming Manager:** Arnaud Delrue
 - **Project Manager:** Valérie Courtial
 
-Wikipedia's infobox for the Playtoons series names Paco Salamander as the series' artist.[^ref-5] He does not appear in MobyGames' credits for this title.[^ref-22]
+Wikipedia's infobox for the Playtoons series names Paco Salamander as the series' artist.[^ref-5] That name does not appear in MobyGames' credits for this title.[^ref-22]
 
 ### Voice Cast
 
-MobyGames credits two voice actors for the German version.[^ref-22]
+MobyGames credits two voice actors for the German version.[^ref-22] The manual of a later French compilation credits the French voices on this story.[^ref-40]
 
 | Release | Voice Actor |
 |---------|-------------|
 | German | Brigitta Scholtz |
 | German | Peter Semmler |
+| French | P.A. de Garrigues |
+| French | Annabelle Roux |
+| French | Société Macleay (company credit) |
 
 ### Technical Achievements
 
@@ -163,9 +173,9 @@ The UK edition reviewed by MacFormat lists different requirements: "LC475 or bet
 | Release | Date | Platform | Region | Notes |
 |---------|------|----------|--------|-------|
 | German release | 1995 | Windows 3.x, Macintosh | Germany | Published by Sierra On-Line; distributed by Sierra Coktel Deutschland[^ref-21] |
-| French release | 1995 | Windows 3.x, Macintosh | France | Published by Coktel Vision[^ref-21] |
+| French release | Summer 1995 (Windows) | Windows 3.x, Macintosh | France | Published by Coktel Vision;[^ref-21] marked "Nouveau !" in Coktel's advertisement and sold at 279 F by a retailer in the July–August 1995 issue of Science & Vie Micro[^ref-35] |
 | UK English release (Mac) | By March 1996 | Macintosh | United Kingdom | Reviewed by MacFormat at £24.99, "Out: now", with Sierra's UK telephone line as the contact[^ref-31] |
-| North American release | 1996 | Windows 3.x/95, Macintosh | USA, Canada | Published by Sierra On-Line[^ref-21][^ref-3] |
+| North American release | 1996 | Windows 3.x/95, Macintosh | USA, Canada | Published by Sierra On-Line;[^ref-21][^ref-3] $24.95 in Sierra's Spring 1996 Buyer's Guide, $14.95 by Fall 1996[^ref-41] |
 
 The Fall 1995 issue of Sierra's *InterAction* announced a September 1995 arrival for the game, which was a plan rather than a release date.[^ref-30] SVM Multimédia's October 1995 review of the French PC edition gave the Mac version as still to come ("Version Mac à paraître").[^ref-33]
 
@@ -191,6 +201,8 @@ ScummVM's detection tables label one French and one English Windows variant as v
 ## Legacy
 
 ### Collections
+
+The Bibliothèque nationale de France catalogues *RécréAclic* (copyright 1998), a compilation of *Oncle Archibald*, *Le secret du château* and *La pierre de Wakan*.[^ref-42]
 
 MyAbandonware's Windows 3.x download of Playtoons 3 is the eXoWin3x version (Volumes 1–4), a 1.8 GB file.[^ref-8]
 
@@ -250,3 +262,11 @@ ScummVM's Gob engine includes detection entries for several Playtoons 3 releases
 [^ref-32]: [MacFormat, issue 48, March 1997, Buyer's Guide p. 140 (Internet Archive scan)](https://archive.org/details/mac-format-048-mar-1997) – "The Secret of the Castle" £28, 90%, reviewed MF35, Classic badge
 [^ref-33]: [SVM Multimédia, no. 1, October 1995, p. 70 (Internet Archive scan)](https://archive.org/details/svm-multimedia-01) – Martine Guenzet's review of *Le Secret du château*: "Note globale" 18, about 280 F TTC, bilingual, Mac version to come
 [^ref-34]: [ESRB – Playtoons: The Secret of the Castle](https://www.esrb.org/ratings/1592/playtoons-the-secret-of-the-castle/) – "rated E for Everyone by the ESRB"
+[^ref-35]: [Science & Vie Micro no. 129, July–August 1995 (Internet Archive scan)](https://archive.org/details/science-et-vie-micro-129) – Coktel's Playtoons advertisement ("Nouveau !" on volume 3, offer from 1 June to 31 July); retailer price list, "Le secret du château" 279 F
+[^ref-36]: [PC Fun no. 7, August–September 1995 (Internet Archive scan)](https://archive.org/details/pcfun-magazine-007) – "Coktel Vision lance pour les vacances le troisième titre de la série"; "le château du doux roi Flamberge"
+[^ref-37]: [PC Fun no. 8, October 1995, pp. 96–97 (Internet Archive scan)](https://archive.org/details/pcfun-magazine-008) – review, 16/20
+[^ref-38]: [PC Spiel 10/95, p. 72 (Internet Archive scan)](https://archive.org/details/pc-spiel-1995-10) – "Blechkameraden", review of *Das Geheimnis des Schlosses*, about 90 DM
+[^ref-39]: [PC Player (Germany) 8/95 (Internet Archive scan)](https://archive.org/details/PC-Player-German-Magazine-1995-08) – "Alle drei Teile der Serie sollen im September gleichzeitig erscheinen"
+[^ref-40]: [Playtoons: 3 histoires animées, French compilation manual (Internet Archive PDF)](https://archive.org/download/playtoons-3-histoires-animees-pc-france/manual.pdf) – credits for "L'histoire «Le Secret du Château»": "Sonorisation : BIG WHEELS", "Voix françaises : PA de GARRIGUES Annabelle ROUX Société MACLEAY"
+[^ref-41]: [Sierra Buyer's Guides, Spring and Fall 1996 (Internet Archive)](https://archive.org/details/RetroGamingProductCatalogs) – "Playtoons: The Secret of the Castle", $24.95 and $14.95 (seasons as labelled by the archive)
+[^ref-42]: [Bibliothèque nationale de France – RécréAclic](http://catalogue.bnf.fr/ark:/12148/cb38443880d) – catalogue record: CD-ROM compilation, 1998 (cop.)
