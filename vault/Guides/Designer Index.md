@@ -1,11 +1,11 @@
 ---
 title: "Designer Index"
 type: index
-last_updated: "2026-12-14"
+last_updated: "2026-12-26"
 ---
 # Designer Index
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 This index profiles **57 key figures** who shaped Sierra On-Line and its affiliated studios. Organized by primary role, many individuals contributed across multiple disciplines throughout their careers. Rows follow each person's own profile page; footnotes give the credit source where one is cited.
 
@@ -36,7 +36,7 @@ Key executives who shaped Sierra's creative direction and industry practices.
 
 The storytellers behind Sierra's legendary adventure franchises.
 
-### Flagship Series Creators
+### Flagship Series Designers
 
 | Name | Primary Series | Notable Games |
 |------|----------------|---------------|
@@ -48,7 +48,7 @@ The storytellers behind Sierra's legendary adventure franchises.
 | [[Mark Crowe]] | Space Quest | SQ I–IV (Two Guys), SQ V; [[1991 - Police Quest III - The Kindred\|Police Quest III: The Kindred]] (director, art designer); [[1994 - Metaltech - Earthsiege\|Metaltech: Earthsiege]] (producer, game design)[^ref-36] |
 | [[Scott Murphy]] | Space Quest | SQ I–IV (Two Guys), SQ6[^ref-2] |
 | [[Jim Walls]] | Police Quest | PQ 1-3, [[1990 - Codename - Iceman\|Codename: ICEMAN]] (designer, writer), Blue Force[^ref-46] |
-| [[Daryl Gates]] | Police Quest/SWAT | Namesake and consultant: PQ: Open Season, Police Quest: SWAT series (Tammy Dargan designed Open Season)[^ref-5] |
+| [[Daryl Gates]] | Police Quest/SWAT | Namesake: PQ: Open Season, Police Quest: SWAT (both designed by Tammy Dargan);[^ref-5][^ref-57] consultant: SWAT 2, SWAT 3[^ref-58][^ref-59] |
 
 ### Writers & Designers
 
@@ -82,7 +82,7 @@ Architects of Sierra's expansion beyond adventure games.
 | [[Jeff Tunnell]] | The Incredible Machine; [[1990 - Rise of the Dragon\|Rise of the Dragon]] (design), [[1991 - Heart of China\|Heart of China]] (designer, director), [[1991 - The Adventures of Willy Beamish\|The Adventures of Willy Beamish]] (director); Trophy Bass (executive producer)[^ref-33][^ref-45] |
 | [[Richard Tunnell]] | Incredible Machine 2, 3-D Ultra Pinball (additional design)[^ref-41] |
 | [[Kevin Ryan]] | The Incredible Machine (designer and programmer)[^ref-14] |
-| [[Randy Dersham]] | Trophy Bass series; Rise of the Dragon (art director); later head of Dynamix[^ref-11] |
+| [[Randy Dersham]] | Trophy Bass series; Rise of the Dragon (art director); later head of Dynamix[^ref-11][^ref-56] |
 | [[Allen Mcpheeters\|Allen McPheeters]] | Front Page Sports series |
 | [[Patrick Cook]] | Front Page Sports: Football, Outpost 2[^ref-16] |
 | [[Doug Johnson]] | FPS: Baseball Pro '96/'98, Curse You! Red Baron[^ref-17][^ref-28] |
@@ -94,7 +94,7 @@ Architects of Sierra's expansion beyond adventure games.
 
 | Name | Notable Work |
 |------|--------------|
-| [[David Lester]] | Founder; Caesar II, Caesar III, Lords of the Realm II[^ref-12] |
+| [[David Lester]] | Co-founder of Impressions Games (with Edward Grabowski);[^ref-55] Caesar II, Caesar III, Lords of the Realm II[^ref-12] |
 | [[Chris Beatrice]] | Pharaoh (lead designer), Zeus; studio head on Caesar III[^ref-20][^ref-32] |
 | [[Simon Bradbury]] | Caesar, Caesar II, Caesar III (programming; design assistance on Caesar and Caesar II), Lords of the Realm I-II, Stronghold, CivCity: Rome (game design)[^ref-49] |
 
@@ -169,7 +169,7 @@ The technical pioneers who built the foundations of Sierra's games.
 
 | Name | Achievement |
 |------|-------------|
-| [[Jeff Stephenson]] | Created SCI engine; Ken Williams called SCI "99% Jeff Stephenson's invention"[^ref-29] |
+| [[Jeff Stephenson]] | Led creation of the SCI engine; Ken Williams called SCI "99% Jeff Stephenson's invention"[^ref-29] |
 | [[Bob Heitman]] | Co-developed SCI; one of AGI's designers[^ref-42][^ref-43] |
 | [[Pablo Ghenis]] | King's Quest V, Quest for Glory II, Space Quest IV |
 | [[Carlos Escobar]] | Lead programmer on Mixed-Up Mother Goose (SCI remake), Pepper's Adventures in Time, LSL6; programming on KQ V and Phantasmagoria[^ref-23] |
@@ -268,3 +268,8 @@ The project leaders who brought games from concept to completion.
 [^ref-52]: [MobyGames – Pierre Gilhodes credits](https://www.mobygames.com/person/10718/pierre-gilhodes/credits/) – Inca (1992) "Created by"; The Bizarre Adventures of Woodruff and the Schnibble (1995) "Scenario" and "Graphics / Artwork"
 [^ref-53]: [MobyGames – Ken Allen credits](https://web.archive.org/web/20240213112141/https://www.mobygames.com/person/273/ken-allen/credits/) – The Colonel's Bequest ("Music by"); Space Quest I (1991, "Composer"); Descent ("Music"); Return to Ringworld ("Designer", "Director")
 [^ref-54]: [Jeff Tunnell – Johnny Castaway Common Questions](https://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) – "Brian Hahn and I, but mostly Brian, came up with most of the gags"
+[^ref-55]: [Computer Gaming World #103 (February 1993) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_103) – David Lester and Edward Grabowski "established their company"
+[^ref-56]: [Sierra Gamers – Questions for Ken](https://www.sierragamers.com/forums/topic/questions-for-ken/) – Ken Williams: "Randy Dersham was the head of our Dynamix subsidiary in Oregon"
+[^ref-57]: [MobyGames – Daryl F. Gates' Police Quest: SWAT DOS credits (Archived May 2026)](http://web.archive.org/web/20260516224857/https://www.mobygames.com/game/150/daryl-f-gates-police-quest-swat/credits/dos/) — Credits: Director, Designer and Writer Tammy Dargan; "Special Thanks: Daryl F. Gates (Chief / Ret. LAPD)"
+[^ref-58]: [MobyGames – Police Quest: SWAT 2 Credits (Archived April 2019)](http://web.archive.org/web/20190406132712/https://www.mobygames.com/game/police-quest-swat-2/credits) — "Content Consultant: Daryl F. Gates"
+[^ref-59]: [MobyGames – SWAT 3: Close Quarters Battle Credits (Archived September 2005)](http://web.archive.org/web/20050912074406/http://www.mobygames.com:80/game/swat-3-close-quarters-battle/credits) — "Consultant: Daryl F. Gates (LAPD Ret.)"
