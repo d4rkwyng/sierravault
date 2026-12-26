@@ -332,7 +332,7 @@ For stubborn titles, run Windows 98/XP in:
 - ScummVM: one macOS build for Intel and Apple Silicon[^ref-8]
 - DOSBox Staging: ARM 64-bit dynamic recompilation[^ref-2]
 - CrossOver: commercial Wine-based option for Windows games
-- Boxer: the original Boxer DOS front end has an Apple Silicon fork by MaddTheSane, released as betas[^ref-13]
+- Boxer: use the Apple Silicon fork by MaddTheSane, released as betas;[^ref-13] the original DOS front end is a 32-bit app that current macOS can't run (see the [[Compatibility Guide]])
 
 **Gatekeeper Issues:**
 Since macOS Sequoia (15), Control-click → Open no longer overrides Gatekeeper for apps that aren't signed or notarized.[^ref-11] Try to open the app first, then open **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.[^ref-48]

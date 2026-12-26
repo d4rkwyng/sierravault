@@ -40,7 +40,8 @@ For DOS-based Sierra games not supported by ScummVM (flight sims, strategy games
 
 ### Proton/Wine for Windows Versions
 For Windows 95/98 Sierra titles:
-- Use the `PROTON_USE_WINED3D=1 %command%` launch option to switch from DXVK to the OpenGL-based wined3d renderer for older DirectX games[^ref-16]
+- Steam runs Windows games through Proton on the Deck
+- The `PROTON_USE_WINED3D=1` launch option, sometimes suggested for old games, only changes how Direct3D 9, 10 and 11 are handled,[^ref-16] so don't expect it to fix a Windows 95/98-era game
 
 ### Sierra Game Compatibility Summary (Steam Deck)
 
@@ -131,20 +132,22 @@ These titles do not appear on ScummVM's compatibility list:[^ref-1]
 - Modern fork with built-in MIDI support[^ref-11]
 
 ### Key Features for Sierra Games
-- **MT-32 emulation** – Integrated Roland MT-32 emulation, no hardware needed[^ref-11]
+- **MT-32 emulation** – Integrated Roland MT-32 emulation; no hardware needed, but you must supply the MT-32 ROM files yourself (see [[Playing Sierra Games Today]])[^ref-11]
 - **FluidSynth integration** – Built-in FluidSynth MIDI synth for General MIDI via soundfonts[^ref-11]
 - **CRT shaders** – Zero-config CRT emulation[^ref-11]
 - **Dynamic recompilation** – 64-bit dynamic recompilation on ARM and x64[^ref-11]
 - **Mouse improvements** – Advanced built-in mouse driver[^ref-11]
 
-Use SierraHelp's DOSBox installers when available; they set the game up to start in DOSBox from a Windows shortcut and download DOSBox if it is missing.[^ref-18]
+If a game runs too fast or too slow, see "Speed Problems" in [[Playing Sierra Games Today]].
+
+If you own the original discs or floppies, SierraHelp's installers can set a game up to start in DOSBox from a Windows shortcut. They do not include the games. They download DOSBox if it is missing; the page does not mention DOSBox Staging.[^ref-18]
 
 ## Windows 11 Compatibility
 
 ### Known Issues
 - **16-bit installers fail** – x64-based versions of Windows don't support 16-bit programs.[^ref-51] Use:
-  - [OTVDM (winevdm)](https://github.com/otya128/winevdm) – a 16-bit Windows emulator ported to 64-bit Windows, for running `SETUP.EXE`[^ref-24]
-  - SierraHelp's modern installers (they download and install DOSBox or ScummVM if needed)[^ref-18]
+  - [OTVDM (winevdm)](https://github.com/otya128/winevdm) – a 16-bit Windows emulator ported to 64-bit Windows, for running `SETUP.EXE`: download it, run its "install" shortcut (or right-click `install.inf` and select "Install"), and 16-bit programs will then run directly[^ref-24]
+  - SierraHelp's modern installers, if you own the original discs (they download and install DOSBox or ScummVM if needed)[^ref-18]
 - **Antivirus false positives** – SierraHelp notes that some anti-virus programs may give a false positive for some of its installers, "particularly true of Avast, Norton and McAfee"[^ref-18]
 
 ### Windows 95/98 Titles on Windows 11
@@ -167,10 +170,12 @@ Apple Silicon Macs require specific approaches:
 **CrossOver** (v26.3.0, July 2026) – For Windows Sierra games
 - CrossOver 26 is based on Wine 11.0 and added UI updates for macOS Tahoe[^ref-26]
 - Based on Wine; runs Windows programs on macOS
+- Apple says Rosetta, which runs Intel apps on Apple Silicon, is available up to macOS 27; from macOS 28 it will work only for "certain older, unmaintained games".[^ref-52] Check CodeWeavers' site before moving to macOS 28
 - [CrossOver compatibility database](https://www.codeweavers.com/compatibility)
 
 **Boxer** – macOS-native DOSBox wrapper
-- The original Boxer has had no commits since 2019;[^ref-31] the MaddTheSane fork on GitHub offers beta builds with Apple Silicon support[^ref-28]
+- The original Boxer is a 32-bit app,[^ref-53] so it does not run on macOS 10.15 or later;[^ref-27] its last release was in February 2016[^ref-54] and it has had no commits since 2019[^ref-31]
+- Use the MaddTheSane fork on GitHub instead: it offers beta builds with Apple Silicon support, the latest from April 2022[^ref-28]
 - Games are added by dragging and dropping them onto Boxer[^ref-43]
 
 ### macOS-Specific Issues
@@ -190,7 +195,7 @@ For original Macintosh Sierra games:
 ## Dynamix Sims & 3-D Ultra
 - *Aces*/*Red Baron* – SierraHelp hosts official updates for both series, including an *Aces over Europe* patch with new joystick drivers and a *Red Baron* (VGA) patch that improves joystick response on faster systems.[^ref-41][^ref-42]
 - *Earthsiege / Starsiege* – SierraHelp hosts official Earthsiege and Starsiege updates, including a *Starsiege* Windows 2000 update.[^ref-40]
-- *3-D Ultra* series – SierraHelp hosts the official 1990s updates (for example, *MiniGolf* 1.1 and *Pinball: Thrillride* 1.01).[^ref-36]
+- *3-D Ultra* series – SierraHelp hosts the official updates (for example, *MiniGolf* 1.1 and *Pinball: Thrillride* 1.01).[^ref-36]
 
 ## Windows 95/98 Releases
 - Many Win95 titles rely on 16-bit installers; use SierraHelp or *OTVDM* (a 16-bit Windows emulator) to run setup programs.[^ref-24]
@@ -225,7 +230,7 @@ For original Macintosh Sierra games:
 [^ref-13]: [Flathub – DOSBox Staging](https://flathub.org/apps/io.github.dosbox-staging) – Flatpak ID io.github.dosbox-staging
 [^ref-14]: [EmuDeck – Supported emulators (SteamOS)](https://emudeck.github.io/emulators/steamos/supported-emulators/) – ScummVM listed
 [^ref-15]: [RetroDECK Wiki – RetroArch general guide](https://retrodeck.readthedocs.io/en/latest/wiki_multi_emulator_guides/retroarch/retroarch-guide/) – DOS system mapped to the DOSBox Pure core
-[^ref-16]: [Valve – Proton README](https://github.com/ValveSoftware/Proton/blob/proton_10.0/README.md) – "PROTON_USE_WINED3D=1 %command%" to use the OpenGL-based wined3d renderer
+[^ref-16]: [Valve – Proton README](https://github.com/ValveSoftware/Proton/blob/proton_10.0/README.md) – PROTON_USE_WINED3D: "Use OpenGL-based wined3d instead of Vulkan-based DXVK for d3d11, d3d10, and d3d9"
 [^ref-17]: [Steam Deck – Tech specs](https://www.steamdeck.com/en/tech) – display 1280 x 800
 [^ref-18]: [SierraHelp – New Sierra Installers](https://sierrahelp.com/Patches-Updates/NewSierraInstallers.html) – installers set games up in DOSBox from a Windows shortcut; download DOSBox if missing; check online for current DOSBox/ScummVM; antivirus false positives noted
 [^ref-19]: [SierraHelp – New Timer Bug Updates](https://sierrahelp.com/Patches-Updates/NewTimerBugUpdates.html) – "fan made patches that fix these bugs, most notably from NewRisingSun"
@@ -270,3 +275,6 @@ For original Macintosh Sierra games:
 - [[Playing Sierra Games Today]]
 - [[Platform Guide]]
 - [[Engine Index]]
+[^ref-52]: [Apple Support – Using Intel-based apps on a Mac with Apple silicon](https://support.apple.com/en-us/102527) – Rosetta "is available for any Mac with Apple silicon using macOS 27 or earlier"; limited from macOS 28
+[^ref-53]: [alinebee/Boxer – README](https://github.com/alinebee/Boxer) – "Boxer currently does not compile for 64-bit because DOSBox is not fully 64-bit compatible"
+[^ref-54]: [alinebee/Boxer – Releases](https://github.com/alinebee/Boxer/releases) – v1.4.0, February 16, 2016
