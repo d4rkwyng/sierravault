@@ -10,8 +10,8 @@ series: Tribes
 engine: null
 protagonist: J. Ransom
 sierra_lineage: Sierra Published
-last_updated: '2026-12-11'
-composer: [Timothy Steven Clark]
+last_updated: '2026-12-26'
+composer: [Timothy Steven Clarke]
 description: 'Tribes: Aerial Assault is a 2002 online first-person shooter for the PlayStation
   2, developed by Inevitable Entertainment and published by Sierra Entertainment as
   a simplified console version of Tribes 2.'
@@ -19,7 +19,7 @@ tags: [2000s, shooter, sierra, tribes]
 ---
 # Tribes: Aerial Assault
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ In October 2015, Hi-Rez Studios released the game as freeware alongside the othe
 
 ## Story Summary
 
-The game is set in the year 3945, five years after the events of Tribes 2.[^ref-1] On the frontier "Wilderzone" of human space, hardy neo-barbarian tribes compete for possession of new worlds, while invading BioDerm Hordes, a genetically modified race bred for battle, threaten tribal space.[^ref-1][^ref-2] The fan community's lore summary names the four great tribes as the Blood Eagle, the Children of the Phoenix, Diamond Sword and Starwolf.[^ref-6]
+The game is set in the year 3945, five years after the events of Tribes 2.[^ref-1] On the frontier "Wilderzone" of human space, hardy neo-barbarian tribes compete for possession of new worlds, while invading BioDerm Hordes, a genetically modified race bred for battle, threaten tribal space.[^ref-1][^ref-2] The fan community's lore summary names the four great tribes as the Blood Eagle, the Children of the Phoenix, Diamond Sword and Starwolf.[^ref-6] The game's manual calls the second of these the Harbingers of Phoenix, "formerly the Children of Phoenix".[^ref-32]
 
 According to Wikipedia, the player controls J. Ransom, a recently recruited "newblood". After a training segment, the story follows Ransom through missions to fight off the BioDerm horde and keep control of tribal space.[^ref-1] The offline campaign runs to 11 missions; PlayStation Magazine's reviewer put it at "around 11 different missions" on top of a tutorial mode.[^ref-2][^ref-5][^ref-24] GameSpot noted that "the plot won't matter one bit" once the online battles start, and the Wikipedia series article says Aerial Assault does not significantly contribute to the plot of the wider Tribes series.[^ref-16][^ref-9]
 
@@ -51,7 +51,7 @@ According to Wikipedia, the player controls J. Ransom, a recently recruited "new
 
 Tribes: Aerial Assault is a first-person shooter with an emphasis on mobility; its unusual jetpack runs on armor energy and lets players fly short to medium distances.[^ref-1] By default the left analog stick moves the warrior and the right stick aims, while the jetpack and most weapon controls sit on the shoulder buttons.[^ref-16] A lock-on function automatically targets enemies in range; players can disable it, and servers can force it off for everyone.[^ref-16] Electronic Gaming Monthly's Joe Rybicki wrote that the generous auto-targeting and lock-on features helped ease the lack of a mouse and keyboard.[^ref-25]
 
-The game supports 1-2 players offline and 2-16 players online.[^ref-4] Electronic Gaming Monthly's listing gave 2-4 players for online dial-up and 2-16 for broadband.[^ref-25] Online play requires the PS2 Network Adaptor. Broadband hosts can run games of up to 16 players, while narrowband games are typically limited to about four, though GamePro's online review said dial-up users could not host a game with more than two players. Two players can also play online together on one console via split screen.[^ref-4][^ref-16][^ref-27] The only team communication is a set of simple positive and negative comments, a limitation GameSpot criticized.[^ref-16] GamePro's November 2002 review said Sierra "had to sacrifice team communication to get 16 players in the game at once".[^ref-26]
+The game supports 1-2 players offline and 2-16 players online.[^ref-4] Electronic Gaming Monthly's listing gave 2-4 players for online dial-up and 2-16 for broadband.[^ref-25] Online play requires the PS2 Network Adaptor. The number of players depends on the host's connection. The manual advises 56K modem users not to host at all, or to allow at most two players. It sets limits of six for cable modems and 12 for 256K DSL, and allows 16 only with at least 384 Kbps of upstream bandwidth.[^ref-32] Reviews put the dial-up limit at two or four players.[^ref-16][^ref-27][^ref-33] Two players can also play online together on one console via split screen.[^ref-4][^ref-16] The only team communication is a set of simple positive and negative comments, a limitation GameSpot criticized.[^ref-16] GamePro's November 2002 review said Sierra "had to sacrifice team communication to get 16 players in the game at once".[^ref-26]
 
 ### Structure and Progression
 
@@ -72,11 +72,11 @@ As a tactics-oriented online shooter, the game emphasizes teamwork over puzzle-s
 
 ### Contemporary Reviews
 
-Reviews were mixed to positive. Metacritic rates the game 73 out of 100, "Mixed or Average", based on 23 critic reviews.[^ref-11] Electronic Gaming Monthly's three reviewers scored it 7, 5 and 6.5 out of 10, an average of 6.17. Game Informer gave it 8 out of 10, calling it "a good intro to online FPS" but suggesting players "take the plunge on SOCOM first".[^ref-1][^ref-20][^ref-21]
+Reviews were mixed to positive. Metacritic rates the game 73 out of 100, "Mixed or Average", based on 23 critic reviews.[^ref-11] Electronic Gaming Monthly's three reviewers scored it 7, 5 and 6.5 out of 10, an average of 6.17.[^ref-1][^ref-20] Game Informer gave it 8 out of 10. Its main review called the online play "truly a sight to behold" but the single-player action "dull". A second opinion, also an 8, called it "a good intro to online FPS" but advised players to "take the plunge on SOCOM first".[^ref-21][^ref-34]
 
 GameSpot's Ryan Mac Donald rated it 7.2 ("Good"), concluding that "Broadband-enabled PS2 owners will find that Tribes Aerial Assault is a fun, tactics-oriented online first-person shooter with some impressive technical features."[^ref-16] IGN's David Smith also gave it 7.2 and said that the single-player mode was "not enough to justify the purchase price on its own".[^ref-10]
 
-GameZone's Louis Bedigian scored it 8.5 out of 10.[^ref-22] PSM's Stephen Frost rated it "Very Good" (listed by Metacritic as 80 out of 100, and by Wikipedia as 8 out of 10), saying playing online was "amazingly fun and addictive".[^ref-24][^ref-29] Wikipedia also lists a 3.5 out of 5 from Joe Rybicki in Official U.S. PlayStation Magazine.[^ref-1]
+GameZone's Louis Bedigian scored it 8.5 out of 10.[^ref-22] PSM's Stephen Frost rated it "Very Good" (listed by Metacritic as 80 out of 100, and by Wikipedia as 8 out of 10), saying playing online was "amazingly fun and addictive".[^ref-24][^ref-29] Joe Rybicki gave it 3.5 out of 5 in *Official U.S. PlayStation Magazine*, praising its many multiplayer options but finding it "strangely bland" with "a fairly steep learning curve", and suggested "renting it first before you buy".[^ref-33]
 
 ### Modern Assessment
 
@@ -92,20 +92,21 @@ A Neoseeker user comment called it "PS2 Halo with jetpacks".[^ref-5]
 
 ### Origins
 
-Sierra hoped that, as with Halo: Combat Evolved the year before, gameplay popular on the PC would translate well to consoles and reach a bigger audience.[^ref-1] Inevitable Entertainment developed the game as a port of Tribes 2, making it the third Tribes game after Starsiege: Tribes and Tribes 2.[^ref-1][^ref-6] It was announced at E3 2001 in tandem with Sony's online strategy for the PlayStation 2.[^ref-1]
+Sierra hoped that, as with Halo: Combat Evolved the year before, gameplay popular on the PC would translate well to consoles and reach a bigger audience.[^ref-1] Inevitable Entertainment developed the game as a port of Tribes 2, making it the third Tribes game after Starsiege: Tribes and Tribes 2.[^ref-1][^ref-6] It was announced at E3 2001 in tandem with Sony's online strategy for the PlayStation 2.[^ref-1] GameSpot played it there under the name *Tribes 2*, when 19 single-player missions were planned and release was expected around Christmas 2001.[^ref-35] In February 2002 Sierra told GameSpot that it should be a launch title for Sony's online network in North America.[^ref-36]
 
 ### Production
 
-In a March 2002 interview, producer Chris Mahnken said the game had "over a year of development behind it", that Inevitable had added four exclusive vehicles, and that it did not support the PS2 hard drive. He expected team sizes of four to eight, so "10-16-player games online", with up to 32 players possible "with appropriate bandwidth".[^ref-31]
+In a March 2002 interview, producer Chris Mahnken said the game had "over a year of development behind it", that Inevitable had added four exclusive vehicles, and that it did not support the PS2 hard drive. Mahnken expected team sizes of four to eight, so "10-16-player games online", with up to 32 players possible "with appropriate bandwidth".[^ref-31]
 
 The Tribes series article describes the result as simplified but significantly swifter than Tribes 2, with fewer maps and vehicles, a subset of the original's voice commands, and network support for up to sixteen players.[^ref-9] Unlike the Xbox, the PlayStation 2 needed an external device to go online, which limited the potential audience. PlayStation online functionality did not reach Europe until June 2003, and Ethernet ports were not added to the PlayStation 2 until 2004.[^ref-1]
 
-**Development Credits:**[^ref-4][^ref-6]
+**Development Credits:**[^ref-4][^ref-32]
 - **Designer:** Bey "Hasselhoff" Bickerton
 - **Designer:** Jim "ATXjimATX" Richardson
 - **Designer:** Eric "Rated z" Lanz
-- **Designer:** Dave "Daimondback" Meddish
-- **Composer:** Timothy Steven Clark[^ref-6]
+- **Designer:** Dave "Diamondback" Meddish
+- **Composer:** Timothy Steven Clarke[^ref-32]
+- **Campaign voices:** J.C. Shakespeare, Marie Marshall[^ref-32]
 
 ### Technical Achievements
 
@@ -130,11 +131,11 @@ In July 2003, after launch, Inevitable Entertainment announced PC-based server s
 | PC server software | July 2003 | PC (server) | Inevitable's dedicated server software, up to 32 players[^ref-18] |
 | Freeware | October 2015 | PlayStation 2 | Released as freeware by Hi-Rez Studios[^ref-1][^ref-19] |
 
-Note: Sources vary slightly on the exact release date. Some list September 23, 2002,[^ref-2][^ref-3][^ref-4] Wikipedia gives September 24, 2002,[^ref-1] and Neoseeker gives September 25, 2002.[^ref-5]
+Note: Sources vary slightly on the exact release date. Some list September 23, 2002,[^ref-2][^ref-3][^ref-4] Wikipedia gives September 24, 2002,[^ref-1] and Neoseeker gives September 25, 2002.[^ref-5] Game Informer's review printed September 27.[^ref-34] Sierra's own press release, dated September 24, 2002, said that the game had shipped to stores nationwide at a suggested price of $49.99.[^ref-38] GameFAQs lists a European release as canceled.[^ref-37]
 
 ### Technical Issues
 
-Sierra's November 1, 2008 shutdown of online servers for 21 older games covered Tribes 2 but not Aerial Assault.[^ref-23] The fan site says the official servers ran until Sony shut them down.[^ref-6] The fan community later restored online play through private servers.[^ref-6]
+Sierra's November 1, 2008 shutdown of online servers for 21 older games covered Tribes 2 but not Aerial Assault, according to the list published at the time.[^ref-23] Wikipedia's article nevertheless includes Aerial Assault in that shutdown.[^ref-1] The fan site says the official servers ran until Sony shut them down.[^ref-6] The fan community later restored online play through private servers.[^ref-6]
 
 ### Easter Eggs and Trivia
 
@@ -216,3 +217,10 @@ Critics generally saw Aerial Assault as a capable but compromised translation of
 [^ref-29]: [Metacritic – Tribes: Aerial Assault (PS2) critic reviews](https://www.metacritic.com/game/tribes-aerial-assault/critic-reviews/?platform=playstation-2) – PSM Magazine, 80, Nov 2002, p.51
 [^ref-30]: [AADS – Aerial Assault Dedicated Server (archived 2006)](https://web.archive.org/web/20060718063211/http://aads.gamerplug.com/) – "May 12th, 2004 … AADS was officially released to the public"; v0.4.1 posted May 13, 2004
 [^ref-31]: [PSX Extreme – Interview with Chris Mahnken, Producer of Tribes: Aerial Assault (archived 2004)](https://web.archive.org/web/20040222195542/http://www.psxextreme.com/scripts/misc/misc.asp?miscID=49) – over a year of development; 4 exclusive vehicles; no HDD support; 10-16 player games, up to 32 with bandwidth
+[^ref-32]: [Tribes: Aerial Assault manual (PS2, USA), scan at the Internet Archive](https://archive.org/details/ps2_Tribes-_Aerial_Assault_USA) – tribes (p. 7), bandwidth limits (p. 14), credits (p. 36)
+[^ref-33]: [Official U.S. PlayStation Magazine #62 (November 2002), p. 194](https://archive.org/details/official-us-playstation-magazine-issue-62-november-2002) – Joe Rybicki's review, 3.5 out of 5; dial-up hosts limited to four players
+[^ref-34]: [Game Informer #115 (November 2002), p. 116](https://archive.org/details/game-informer-issue-115-november-2002) – print review by Kristian with a second opinion by Justin, 8 from each; release date September 27
+[^ref-35]: [GameSpot – E3 2001 Hands-on: Tribes 2 PS2](https://www.gamespot.com/articles/e3-2001-hands-on-tribes-2-ps2/1100-2761897/) – 19 planned single-player missions; release expected "sometime during the Christmas season"
+[^ref-36]: [GameSpot – Tribes Aerial Assault still on track (archived)](https://web.archive.org/web/20160105134500/http://www.gamespot.com/articles/tribes-aerial-assault-still-on-track/1100-2851196/) – "should be one of the launch titles when Sony launches its online network in North America"
+[^ref-37]: [GameFAQs – Tribes: Aerial Assault release data](https://gamefaqs.gamespot.com/ps2/516242-tribes-aerial-assault/data) – US September 23, 2002; EU canceled
+[^ref-38]: [Worthplaying – Sierra Ships 'Tribes Aerial Assault' (press release, September 24, 2002)](https://worthplaying.com/article/2002/9/24/news/5917-sierra-ships-tribes-aerial-assault-ps2-screens/) – shipped to retailers nationwide; $49.99; Teen rating
