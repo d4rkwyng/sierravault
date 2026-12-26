@@ -22,7 +22,7 @@ tags: [1980s, sierra, standalone, strategy]
 
 Kempelen is a chess program developed by Andromeda Software and published by Sierra On-Line for the Commodore 64 in 1986[^ref-16][^ref-2][^ref-3]. Sierra's own price list and the period press called it *Kempelen Chess*[^ref-21][^ref-24]. It is named after Wolfgang von Kempelen, the Hungarian inventor who built "The Turk", an 18th-century chess-playing automaton later shown to be a hoax[^ref-1][^ref-10]. The Commodore 64 title screen credits Attila Kovács, István Bilek and Tamás Révbíró[^ref-17][^ref-16].
 
-Sierra also sold an Atari ST version, which magazines previewed in 1986 and reviewed in 1989[^ref-23][^ref-24][^ref-26][^ref-27]. An MSX2 version followed in Japan in December 1988, ported by Pony Canyon under the title ケンペレンチェス[^ref-5][^ref-7]. Under the Kempelen name, the program played in the World Microcomputer Chess Championships of the 1980s, but it finished at or near the bottom in each recorded result[^ref-1][^ref-12][^ref-18][^ref-20].
+Sierra also sold an Atari ST version, which magazines previewed in 1986 and reviewed in 1989[^ref-23][^ref-24][^ref-26][^ref-27]. An MSX2 version followed in Japan in December 1988, ported by Pony Canyon under the title ケンペレンチェス[^ref-5][^ref-7]. Programs entered under the Kempelen name played in the World Microcomputer Chess Championships of the 1980s, but finished at or near the bottom in each recorded result[^ref-1][^ref-12][^ref-18][^ref-20].
 
 The Spacious Mind, a retro computer-chess site, puts the Commodore 64 version's strength at roughly 1150–1250 Elo. The site calls the program "suitable for beginners and casual players"[^ref-6].
 
@@ -77,11 +77,11 @@ The MSX2 version animates the pieces as they move and offers several board desig
 
 ### Contemporary Reviews
 
-Sierra's first announcement was confident. In January 1986, *Computer Entertainer* reported that Kempelen Chess "has been battling it out with Hayden's SARGON III in Europe for several months, with the Sierra game the apparent victor". Sierra had therefore decided to release it in the U.S. for the C64/128 and Atari ST. The newsletter had been told that it "may be Sierra's last release for C64"[^ref-21]. ST-Log's report from the 1986 Consumer Electronics Show repeated the claim that it was "said to be one of the most powerful chess games on any microcomputer"[^ref-23].
+Early reports were confident. In January 1986, *Computer Entertainer* reported that Kempelen Chess "has been battling it out with Hayden's SARGON III in Europe for several months, with the Sierra game the apparent victor". Sierra had therefore decided to release it in the U.S. for the C64/128 and Atari ST. The newsletter had been told that it "may be Sierra's last release for C64"[^ref-21]. ST-Log's report from the 1986 Consumer Electronics Show repeated the claim that it was "said to be one of the most powerful chess games on any microcomputer"[^ref-23].
 
 Two French reviews of the Atari ST version were negative:
 
-- **Atari 1ST Magazine** (France, February 1989, issue 17) matched four ST chess programs against each other. Kempelen came last with 0 points, behind Psion Chess, Sargon 3 and Chessmaster[^ref-27]. The reviewer dismissed its configurable 3-D board as mere gadgets. He also said it made crude errors and that its move-entry system was "assez lamentable" ("rather pitiful"). He concluded that he could find no positive point that would lead him to recommend it[^ref-27].
+- **Atari 1ST Magazine** (France, February 1989, issue 17) matched four ST chess programs against each other. Kempelen came last with 0 points, behind Psion Chess, Sargon 3 and Chessmaster[^ref-27]. The reviewer dismissed its configurable 3-D board as mere gadgets. The review also said it made crude errors and that its move-entry system was "assez lamentable" ("rather pitiful"). It concluded that there was no positive point that would justify a recommendation[^ref-27].
 - **Micro News** (France, September 1989, issue 24; reviewer "J.-Y. T.") praised the 3-D board as "un modèle du genre". However, it found the opening library thin and called the endgame play "une véritable catastrophe". It said that, next to Sargon 3 or Psion Chess, Kempelen Chess looked like a bad joke. The review closed: "Un soft formellement déconseillé tant que le nain ne sera pas fourni avec !" ("Firmly not recommended until the dwarf comes with it!"), which refers to the Turk's hidden operator[^ref-26].
 
 ### Tournament Results
@@ -89,10 +89,10 @@ Two French reviews of the Atari ST version were negative:
 The Chess Programming Wiki's Kempelen page lists four World Microcomputer Chess Championship (WMCCC) appearances: 1985, 1986, 1988 and 1989[^ref-1]. Its standings pages tell a slightly different story. They have no Kempelen in 1988, but they do show it in 1987 and in the 1986 World Computer Chess Championship (WCCC), the general championship for computers of all sizes:
 
 - **WMCCC 1985 (Amsterdam), Amateurs section:** Kempelen ran on a Commodore 128 and scored 1½ out of 7, finishing 4th of 5. Its only win was against PK83, and it drew one other game[^ref-12][^ref-1].
-- **WCCC 1986 (Cologne):** Kovács's program ran on an Atari 520 ST and finished 23rd and last[^ref-31].
+- **WCCC 1986 (Cologne):** Kovács's program ran on an Atari 520 ST and is listed 23rd and last with no points. The table shows only a bye and one lost game for it[^ref-31].
 - **WMCCC 1986 (Dallas):** Kempelen ran on a 68000 machine and scored 0 out of 7, finishing 14th of 14[^ref-18].
 - **WMCCC 1987 (Rome):** Kempelen ran on an Atari ST and scored 1 point, finishing 6th of 7. Its one win was against Horváth's Pandix[^ref-32], as Kovács noted in a 1988 interview[^ref-33].
-- **WMCCC 1988 (Almería):** Kempelen does not appear in the wiki's standings, and Kovács said that he had prepared for the event but could not take part[^ref-33]. The Hungarian entry that year was Pandix, by Gyula and Zsuzsa Horváth[^ref-19].
+- **WMCCC 1988 (Almería):** Kempelen does not appear in the wiki's standings, and Kovács reported having prepared for the event but being unable to take part[^ref-33]. The Hungarian entry that year was Pandix, by Gyula and Zsuzsa Horváth[^ref-19].
 - **WMCCC 1989 (Portorož), Software Group:** "Kempelen Atari" scored 1 point from 8 games, finishing 7th of 9[^ref-20].
 
 ### Modern Assessment
@@ -107,28 +107,30 @@ Andromeda Software was a British distributor that acted as a go-between for East
 
 The Chess Programming Wiki describes Kempelen as "a chess program written by Attila Kovács for 6502 and later 68000 based home computers". It says the commercial Commodore version was co-authored by Grandmaster István Bilek and Tamás Révkirá, and that the name honours Wolfgang von Kempelen[^ref-1].
 
+The Hungarian computer paper *Mikrovilág* followed the project from its first issue in 1985. It reported that Kovács, a keen club chess player, began writing the program in February 1985 and finished it in half a year alongside university studies. This "Kempelen I" was written for the Commodore 64, although it ran on a Commodore 128 at the Amsterdam championship[^ref-35]. In February 1986 László Lindner, who headed the Hungarian Chess Federation's computer committee, called it the first Hungarian chess program. Lindner said that Novotrade had provided a machine for Kovács and paid for the trip to Amsterdam. Lindner also admitted that Kempelen I still had serious faults, but expected it to hold its own against other Commodore 64 chess programs[^ref-36].
+
 ### Production
 
 **Commodore 64.** The C64 title screen credits Attila Kovács, István Bilek and Tamás Révbíró, under Andromeda Software and Sierra branding with a 1986 copyright[^ref-17]. MobyGames credits the same three people[^ref-16]. Lemon64 lists all three as coders[^ref-2].
 
-**Spelling conflict.** The third name is spelled differently across sources. MobyGames credits "Tamás Révbíró"[^ref-16]. On the title screen, the letter after "Rév" is a tall solid glyph unlike the "k" in "Bilek" on the same screen, so it reads as "b", and the name ends in an accented "-ró". The mark over the "i" is too small to tell an acute accent from a plain dot[^ref-17]. Lemon64 and the Chess Programming Wiki give "Tamás Révkirá"[^ref-2][^ref-1]. This page follows the in-game title screen and MobyGames.
+**Spelling conflict.** The third name is spelled differently across sources. MobyGames credits "Tamás Révbíró"[^ref-16]. On the title screen, the letter after "Rév" is a tall solid glyph unlike the "k" in "Bilek" on the same screen, so it reads as "b", and the name ends in an accented "-ró". The mark over the "i" is too small to tell an acute accent from a plain dot[^ref-17]. Lemon64 and the Chess Programming Wiki give "Tamás Révkirá"[^ref-2][^ref-1]. *Mikrovilág* also used the spelling "Révbíró Tamás" in 1985, in an article on a translator of P. G. Wodehouse who had written popular books about the Commodore 16 and 64[^ref-35]. This is probably the same person, though the article does not mention Kempelen. This page follows the in-game title screen and MobyGames.
 
 **Atari ST.** A first-hand account complicates the Kovács-only credit for the 68000 version. In *Mikroszámítógép Magazin* (July 1987), Gyula Horváth wrote about the 1986 Dallas championship and called the Atari Kempelen "my program". The magazine's game score likewise credits "Atari Kempelen (Készítette: Horváth Gyula)", meaning "made by Gyula Horváth"[^ref-25].
 
-Horváth also described how the ST version came about. In 1985 Andromeda commissioned Novotrade to produce a chess program that would sell well in the U.S. market. The result looked attractive, with three-dimensional graphics, but the client rejected it because its playing strength still fell short after half a year. Horváth was then given the program's "thinking" part, which he had two and a half months to write on a machine and language new to him. As a result, he said, it went to Dallas without thorough testing[^ref-25]. The Chess Programming Wiki still lists Attila Kovács as the programmer of the 1986 entry[^ref-18]. Its photo caption for 1985 says Kempelen was "operated by Gyula Horváth"[^ref-1].
+Horváth also described how the ST version came about. In 1985 Andromeda commissioned Novotrade to produce a chess program that would sell well in the U.S. market. The result looked attractive, with three-dimensional graphics, but the client rejected it because its playing strength still fell short after half a year. Horváth was then given the program's "thinking" part, with two and a half months to write it on an unfamiliar machine and in an unfamiliar language. As a result, by Horváth's account, it went to Dallas without thorough testing[^ref-25]. The Chess Programming Wiki still lists Attila Kovács as the programmer of the 1986 entry[^ref-18]. Its photo caption for 1985 says Kempelen was "operated by Gyula Horváth"[^ref-1].
 
-A joint interview in the Hungarian paper *Mikrovilág* (December 21, 1988) suggests that each of them wrote a chess program for the Atari ST. Horváth said that he was commissioned in 1986 to write one, had only three months, and took it to Dallas without scoring a point. Kovács said that the software company Novotrade supported his work and supplied an Atari ST, and that he played in Cologne in 1986 and in Rome[^ref-33]. The sources seen do not say whose program Sierra sold.
+A joint interview in the Hungarian paper *Mikrovilág* (December 21, 1988) suggests that each of them wrote a chess program for the Atari ST. Horváth described a 1986 commission to write one in only three months, and taking it to Dallas without scoring a point. Kovács described support from Novotrade, which supplied an Atari ST, and playing in Cologne in 1986 and in Rome[^ref-33]. A month earlier the same paper had said that Kovács wrote the Kempelen programs for the Atari 1040 ST[^ref-37]. Whose program Sierra sold is not established.
 
-**MSX2.** The 1988 MSX2 version credits "Logic by" to Attila Kovács. MobyGames lists "Made by" as SCH and Kadocsa Tassonyi (credited as "Kadocsa")[^ref-29]. Generation MSX lists Andromeda Software as developer and Pony Canyon as the porter[^ref-7]. Kovács said in 1988 that he had also converted the program to the Sinclair Spectrum and the MSX, partly with his friend László Lovas[^ref-33]. The Japanese magazine *Technopolis* described the MSX2 game as a port of software developed in America[^ref-34].
+**MSX2.** The 1988 MSX2 version credits "Logic by" to Attila Kovács. MobyGames lists "Made by" as SCH and Kadocsa Tassonyi (credited as "Kadocsa")[^ref-29]. Generation MSX lists Andromeda Software as developer and Pony Canyon as the porter[^ref-7]. Kovács said in 1988 that the program had also been converted to the Sinclair Spectrum and the MSX, partly together with László Lovas[^ref-33]. The Japanese magazine *Technopolis* described the MSX2 game as a port of software developed in America[^ref-34].
 
 **Development credits (as given by each source):**
 - **C64:** Attila Kovács, István Bilek, Tamás Révbíró / Révkirá[^ref-17][^ref-16][^ref-2]
-- **Atari ST (WMCCC 1986 entry):** Attila Kovács per the Chess Programming Wiki[^ref-18]; Gyula Horváth by his own 1987 account[^ref-25]
+- **Atari ST (WMCCC 1986 entry):** Attila Kovács per the Chess Programming Wiki[^ref-18]; Gyula Horváth, by a first-hand 1987 account[^ref-25]
 - **MSX2:** Logic by Attila Kovács; made by SCH and Kadocsa Tassonyi[^ref-29]
 
 ### Technical Achievements
 
-The Spacious Mind's feature table shows the C64 version could set up and verify positions, solve mates, take back moves and save games. It also had an opening library. It did not offer a hint mode, a teach mode, analysis display or pondering[^ref-6]. In his 1987 article, Horváth said a particular kind of attacking move cost the ST version game after game in Dallas, because the program did not foresee it. He wrote that he could correct the flaw only after returning home[^ref-25].
+The Spacious Mind's feature table shows the C64 version could set up and verify positions, solve mates, take back moves and save games. It also had an opening library. It did not offer a hint mode, a teach mode, analysis display or pondering[^ref-6]. In the 1987 article, Horváth said a particular kind of attacking move cost the ST version game after game in Dallas, because the program did not foresee it. The flaw was corrected only after the return home[^ref-25].
 
 ### Technical Specifications
 
@@ -157,7 +159,7 @@ The Spacious Mind's feature table shows the C64 version could set up and verify 
 | Atari ST | 1986 (announced; exact release date unconfirmed) | Atari ST | Sierra On-Line | Announced January 1986 and shown at CES 1986[^ref-21][^ref-23]. Listed on a Sierra price list at $39.95, where it is offered only for the ST[^ref-24]. Reviewed as a "Disquette Sierra on Line pour ST"[^ref-26] |
 | MSX2 | December 1988 (scheduled for December 21) | MSX2 | Pony Canyon, Inc. | Japanese cartridge release as ケンペレンチェス[^ref-5][^ref-7], priced at ¥5,500[^ref-34] |
 
-*Computer Entertainer*'s April 1986 release schedule listed Kempelen Chess as due in March for both the Atari ST and the Commodore 64/128[^ref-22]. ST-Log called the ST version a "soon-to-be-released, $34.95 program" in September 1986[^ref-23].
+*Computer Entertainer*'s April 1986 release schedule listed Kempelen Chess as due in March for both the Atari ST and the Commodore 64/128[^ref-22]. By June both versions had slipped to the second quarter, and in the August issue neither was yet marked as shipped[^ref-38][^ref-39]. ST-Log called the ST version a "soon-to-be-released, $34.95 program" in September 1986[^ref-23].
 
 ### Technical Issues
 
@@ -253,3 +255,8 @@ Sierra's own price list advertised Kempelen Chess as "State-of-the-art in chess 
 [^ref-32]: [Chess Programming Wiki – WMCCC 1987](https://www.chessprogramming.org/WMCCC_1987) – Rome, Software Event: Kempelen (HU, 68000, Atari ST) 6th of 7 with 1 point, a win over Pandix
 [^ref-33]: [Mikrovilág, December 21, 1988, pp. 30–31, interview with Attila Kovács and Gyula Horváth (in Hungarian; Internet Archive text)](https://archive.org/download/mikrovilag_1985_1992/mikrovilag_1988-26%28dec21%29_djvu.txt) – "Rómában már nyert Kempelen Pandix ellen"; Spectrum and MSX conversions; Horváth's 1986 Atari ST commission and Dallas
 [^ref-34]: [Technopolis, January 1989, pp. 40 and 48 (in Japanese; Internet Archive)](https://archive.org/details/technopolis-1989-01) – ケンペレンチェス: MSX2 ROM, ¥5,500, due December 21; Normal, Battle and RPG pieces; seven levels; computer hints
+[^ref-35]: [Mikrovilág, first issue (1985), "Amatőrként – világszínvonalon" and an article on Tamás Révbíró's books (in Hungarian; Internet Archive text)](https://archive.org/download/mikrovilag_1985_1992/mikrovilag_1985-01_djvu.txt) – Kempelen I begun in February 1985, written for the Commodore 64 in half a year, run on a Commodore 128 in Amsterdam
+[^ref-36]: [Mikrovilág, February 1986, interview with László Lindner (in Hungarian; Internet Archive text)](https://archive.org/download/mikrovilag_1985_1992/mikrovilag_1986-02_djvu.txt) – Novotrade as sponsor, travel to Amsterdam, faults and prospects of Kempelen I, "az első magyar sakkprogram"
+[^ref-37]: [Mikrovilág, November 23, 1988 (in Hungarian; Internet Archive text)](https://archive.org/download/mikrovilag_1985_1992/mikrovilag_1988-24%28nov23%29_djvu.txt) – Kovács "aki Atari ST 1040-es gépre írja Kempelen programjait"
+[^ref-38]: [Computer Entertainer, June 1986, p. 14, Availability Update](https://archive.org/details/computer-entertainer-5-3/page/n13) – Kempelen Chess under Second Quarter for Atari ST and Commodore 64/128, not marked as shipped
+[^ref-39]: [Computer Entertainer, August 1986, p. 14, Availability Update](https://archive.org/details/computer-entertainer-5-5/page/n13) – same listing, still without the "x" that marks shipped programs
