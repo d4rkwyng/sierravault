@@ -10,13 +10,13 @@ series: Standalone
 engine: Macromedia Director
 protagonist: The Player
 sierra_lineage: Sierra Published
-last_updated: '2026-12-22'
+last_updated: '2026-12-26'
 description: Stay Tooned! is a 1996 cartoon adventure developed by Funnybone Interactive and published by Sierra On-Line for Windows and Macintosh, in which escaped toons steal the player's TV remote and overrun an apartment building.
 tags: [1990s, adventure, sierra, standalone]
 ---
 # Stay Tooned!
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -32,7 +32,7 @@ Stay Tooned! was built with Macromedia Director[^ref-3][^ref-15]. Funnybone Inte
 > **Publisher:** [[Sierra On-Line]][^ref-16][^ref-21]
 > **Engine:** Macromedia Director[^ref-3][^ref-15]
 > **Platforms:** Windows 95, Windows 3.1, Macintosh / Power Macintosh[^ref-16]
-> **Release Year:** 1996 (Sierra began shipping it in the week before October 7, 1996)[^ref-16]
+> **Release Year:** 1996 (Sierra began shipping it in the week before October 7, 1996;[^ref-16] the copyright registration gives September 24, 1996 as the date of first publication[^ref-35])
 > **Series:** Standalone
 > **Protagonist:** The Player
 > **Sierra Lineage:** Sierra Published
@@ -71,7 +71,7 @@ The manual marks five games as ToonVision 3-D: "Ask Frank", "Ham-a-roids", "Make
 
 ### Contemporary Reviews
 
-MobyGames lists an average critic score of 76% from five ratings: Gamezilla 83% (a later review, which MobyGames dates to 13 December 2000), HonestGamers 80%, World Village (Gamer's Zone) 80%, The Electric Playground 75% (Windows and Mac) and Gamecenter 60%[^ref-20][^ref-3].
+MobyGames lists an average critic score of 76% from five ratings: Gamezilla 83% (MobyGames dates it 13 December 2000, but the review itself is dated February 18, 1999[^ref-34]), HonestGamers 80%, World Village (Gamer's Zone) 80%, The Electric Playground 75% (Windows and Mac) and Gamecenter 60%[^ref-20][^ref-3].
 
 Bonnie James of The Electric Playground gave the game 7.5 out of 10 on December 5, 1996. She called it "Itchy and Scratchy meets Tiny Toons" and praised its humour as "truly unique." She concluded: "If you find yourself getting up Saturday mornings to watch cartoons in your pajamas and eat sugar cereal on the couch, then I think you'll like Stay Tooned"[^ref-17].
 
@@ -81,9 +81,11 @@ Barry Brenesal's Gamecenter review opened by saying that Stay Tooned "doesn't si
 
 Rich Cunningham of World Village's Gamer's Zone praised the graphics ("It is almost like watching Saturday morning cartoons") and "the high level of randomization." He was less impressed by the ToonVision glasses and wrote that "this attempt still leaves a lot to be desired"[^ref-24].
 
-### Modern Assessment
+Ethan Yarbrough's Gamezilla review (February 18, 1999) liked the graphics and the cleverness of the mini-games, and said "I'd love to give it to an eight-year-old". But Yarbrough found the plot "no better than one-dimensional" and the 3-D glasses "really unnecessary", and concluded that, "a few exceptions aside, Stay Tooned really isn't suitable for adults". The advice to adventure fans was "Pass on Stay Tooned"[^ref-34].
 
-PC Computing's March 1998 software roundup gave it three of five circles, calling it "a game oscillating somewhere between a children's game and an adult satire." The unsigned review found that the adults-oriented satires "don't last long" and advised: "Turn this one over to the kids, turn down the volume on the PC, and take two aspirin"[^ref-29].
+In PC Computing's March 1998 column on "lost" CDs, Ron White gave it three of five circles ("Unearthed oversight"), calling it "a game oscillating somewhere between a children's game and an adult satire." White complained of an "idiotic, endless musical loop", found that the adults-oriented satires "don't last long" and advised: "Turn this one over to the kids, turn down the volume on the PC, and take two aspirin"[^ref-29].
+
+### Modern Assessment
 
 In a January 2006 staff review for HonestGamers (4/5), Zack Little called it "a decade-old graphic adventure that gets wrongly marked as edutainment"[^ref-25]. The Collection Chamber's 2018 retrospective by Austin Brewer suggested it is "probably one of Sierra's least remembered titles." Brewer enjoyed the "Schleopardy!" mini-game but called the mini-games in general "shameless clones of other better known games"[^ref-13].
 
@@ -158,7 +160,7 @@ The 3-D effects came from clear-cellophane ToonVision glasses. In the press rele
 - **PC requirements:** 486DX/33 MHz (486/66 recommended), 8 MB RAM, double-speed CD-ROM, 256-colour 640×480, QuickTime (included)
 - **Mac requirements:** Centris, Performa or better, System 7.1 or higher, 3,500K free memory, double-speed CD-ROM, QuickTime 2.0 (included)
 - **Mac requirements (MacAddict review):** 2X CD-ROM, System 7.1 or later, 68040 or faster, 8 MB RAM[^ref-28]
-- **Price at launch:** approximately $40[^ref-27][^ref-28]
+- **Price:** approximately $40 at launch;[^ref-27][^ref-28] the official website offered it for $19.95 by March 1997[^ref-36]
 - **Preserved download size (Windows 3.x):** 330 MB[^ref-5]
 - **Preserved download size (Macintosh):** 302 MB[^ref-5]
 
@@ -172,6 +174,7 @@ Stay Tooned! contains several creator cameos and fourth-wall jokes:
 
 - **Ben Howard:** the lead programmer appears as himself and offers playing tips on one of the TV channels[^ref-21][^ref-17][^ref-2]
 - **Joel Fried:** Funnybone's president voices Chisel[^ref-21][^ref-19]
+- **Hallway cheat:** according to the official website, holding Shift and Control and clicking the upper right-hand lamp in the hallway gives the player every key, along with a message calling them a cheater[^ref-37]
 - **Fake errors:** error boxes such as "Punchline unfulfilled" pop up, followed by a giggling toon[^ref-17]
 
 Additional trivia:
@@ -200,7 +203,7 @@ The manual includes a page of hints, and Sierra's press release said the officia
 
 ### Critical Perspective
 
-Stay Tooned! arrived in 1996, the same year as Burst Studios' *Toonstruck*. Gamecenter's review (archived April 1997) made the same comparison at the time, saying it "treads on its corns"[^ref-31], and The Collection Chamber suggests this competition helps explain why it is little remembered[^ref-13]. HonestGamers argues that it is often wrongly filed as edutainment when it is really a graphic adventure[^ref-25]. Reviewers in 1996–97 and later retrospectives agree on its strengths: the cartoon humour aimed at the player, the shuffled building that rewards replaying, and a large set of mini-games that vary in quality[^ref-17][^ref-24][^ref-13]. MyAbandonware users remember it fondly. One calls it "one of the greatest memories" of their childhood, and another was "so happy" to share it with a daughter[^ref-5].
+Stay Tooned! arrived in 1996, the same year as Burst Studios' *Toonstruck*. Gamecenter's review (archived April 1997) made the same comparison at the time, saying it "treads on its corns"[^ref-31], and The Collection Chamber suggests this competition helps explain why it is little remembered[^ref-13]. HonestGamers argues that it is often wrongly filed as edutainment when it is really a graphic adventure[^ref-25]. Several reviewers liked its cartoon look and humour and the shuffled building that rewards replaying[^ref-17][^ref-24][^ref-13]. Gamezilla and PC Computing both thought it better suited to children than to adults[^ref-34][^ref-29]. MyAbandonware users remember it fondly. One calls it "one of the greatest memories" of their childhood, and another was "so happy" to share it with a daughter[^ref-5].
 
 ## Downloads
 
@@ -243,10 +246,14 @@ Stay Tooned! arrived in 1996, the same year as Burst Studios' *Toonstruck*. Game
 [^ref-24]: [World Village Gamer's Zone – Stay Tooned! review by Rich Cunningham (1997, archived)](https://web.archive.org/web/19970709101550/http://www.worldvillage.com:80/wv/gamezone/html/reviews/tooned.htm) – review by Rich Cunningham: graphics, randomisation, Duncan the doughnut, ToonVision 3-D glasses assessment
 [^ref-25]: [HonestGamers – Stay Tooned! staff review by Zack Little (13 January 2006)](https://www.honestgamers.com/4454/pc/stay-tooned/review.html) – "decade-old graphic adventure that gets wrongly marked as edutainment"; 4/5 on game page
 [^ref-26]: [Official Stay Tooned! website – Stay Tooned Games! (archived 2 March 1997)](https://web.archive.org/web/19970302001630/http://www.stay-tooned.com:80/ARCADE.HTML) – Shockwave web mini-games featuring Frank, the "resident strongman"
-[^ref-27]: [PC Magazine, 17 December 1996, p. 354 (holiday gift guide, unsigned)](https://archive.org/details/PC-Mag-1996-12-17) – $40, over 30 games, over 50 environments, five 3-D games
+[^ref-27]: [PC Magazine, 17 December 1996, p. 354 (holiday gift guide)](https://archive.org/details/PC-Mag-1996-12-17) – $40, over 30 games, over 50 environments, five 3-D games
 [^ref-28]: [MacAddict, issue 7 (March 1997), p. 86 (kids' CD-ROM panel, Brisbane Elementary School)](https://archive.org/details/MacAddict-007-199703) – Mac requirements, $40 street price, grades 5 to Adult, panel quotes, final report, all eight panelists' "Pick of the month", demo on the cover disc
-[^ref-29]: [PC Computing, March 1998, p. 162 (Stay Tooned review, unsigned)](https://archive.org/details/PC_Computing_1998_03) – three of five circles, "between a children's game and an adult satire", "take two aspirin"
+[^ref-29]: [PC Computing, March 1998, pp. 162 and 164, Ron White, "The Lost CDs"](https://archive.org/details/PC_Computing_1998_03) – three of five circles, "between a children's game and an adult satire", "take two aspirin"
 [^ref-30]: [Animation World Magazine vol. 1 no. 9 (December 1996), p. 14, Judith Shane, "Lettuce Entertain You: A Visit to Sierra On-Line"](https://archive.org/details/awn-magazine-volume-1-9) – CUC purchase of Sierra and Davidson; Funnybone acquired by Davidson; released under the Sierra label
 [^ref-31]: [Gamecenter – StayTooned review by Barry Brenesal (archived April 1997)](https://web.archive.org/web/19970401005519/http://gamecenter.com/Reviews/Item/0,6,552,00.html) – "treads on its corns" (Toonstruck comparison), Nickelodeon "purple goop pie" line, "a strength, and a weakness"
 [^ref-32]: [Disney Adventures, vol. 6 no. 14 (November 1996), Sierra "Stay Tooned!" advertisement](https://archive.org/details/disney-adventures-magazine-volume-06-number-14-november-1996) – "Start Your Day off with an Explosive Cartoon Adventure"; call for a Stay Tooned! demo CD-ROM "(while supplies last)"; "Free demo CD-ROM offer expires 12/31/96"
 [^ref-33]: [Disney Adventures, vol. 7 no. 2 (December 1996), Sierra "Stay Tooned!" advertisement](https://archive.org/details/disney-adventures-magazine-volume-07-number-02-december-1996) – same ad; "Free demo CD-ROM offer expires 12/31/96"
+[^ref-34]: [Gamezilla – Stay Tooned review by Ethan Yarbrough (February 18, 1999, archived the same day)](https://web.archive.org/web/19990218080410/http://www.gamezilla.com:80/reviews/t/tooned.asp) – "really isn't suitable for adults"; "Pass on Stay Tooned"; glasses "really unnecessary"
+[^ref-35]: [U.S. Copyright Office public records](https://publicrecords.copyright.gov/) – registration TX0004420787, "Stay Tooned.", Davidson & Associates, Inc.; first published 1996-09-24, registered 1996-10-07
+[^ref-36]: [Official Stay Tooned! website – main page (archived 2 March 1997)](https://web.archive.org/web/19970302001558/http://www.stay-tooned.com:80/FULLMAIN.HTML) – "a new special low price of $19.95"
+[^ref-37]: [Official Stay Tooned! website – Cheats (archived 2 March 1997)](https://web.archive.org/web/19970302001616/http://www.stay-tooned.com:80/CHEATS.HTML) – how to get all the keys
