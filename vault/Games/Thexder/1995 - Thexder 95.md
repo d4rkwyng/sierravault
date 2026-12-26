@@ -10,7 +10,7 @@ series: Thexder
 engine: Microsoft Game SDK
 protagonist: Thexder (transforming robot)
 sierra_lineage: Sierra Published
-last_updated: '2026-12-15'
+last_updated: '2026-12-26'
 composer: [Christopher Barker, Craig Utterback]
 description: Thexder 95, also known as Thexder for Windows 95, is a 1995 Windows 95
   action platformer developed by Synergistic Software and published by Sierra On-Line,
@@ -19,11 +19,11 @@ tags: [1990s, sierra, thexder]
 ---
 # Thexder 95
 
-<small style="color: gray">Last updated: December 15, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Thexder 95, sold as *Thexder* and also known as *Thexder for Windows 95*, is a side-scrolling action game developed by [[Synergistic Software]] and published by [[Sierra On-Line]] for Windows 95 on CD-ROM in 1995[^ref-2][^ref-29][^ref-45]. It is an update of the original [[1985 - Thexder|Thexder]]: *Computer Gaming World* called it "a Win95-only update of the IBM/Commodore 64 game"[^ref-45], and MobyGames describes it as a "remake of the 1987 game"[^ref-2]. It was built with Microsoft's Game SDK, the forerunner of DirectX[^ref-2][^ref-26][^ref-29]. Sierra's own magazine described it as "Sierra's new space-adventure game written exclusively for the 32-bit processing of Windows 95," based on "the wildly popular 1980s computer game"[^ref-46].
+Thexder 95, sold as *Thexder* and also known as *Thexder for Windows 95*, is a side-scrolling action game developed by [[Synergistic Software]] and published by [[Sierra On-Line]] for Windows 95 on CD-ROM in 1995[^ref-2][^ref-29][^ref-45]. It is an update of the original [[1985 - Thexder|Thexder]]; MobyGames describes it as a "remake of the 1987 game"[^ref-2]. It was built with Microsoft's Game SDK, the forerunner of DirectX[^ref-2][^ref-26][^ref-29]. Sierra's own magazine described it as "Sierra's new space-adventure game written exclusively for the 32-bit processing of Windows 95," based on "the wildly popular 1980s computer game"[^ref-46].
 
 The player pilots a Thexder robot that morphs between walking, crawling and flying forms, fighting through 50 levels to hunt down Primus Tech, a security fighter that has gone rogue[^ref-44][^ref-46]. The game runs in several windows at once, with the main playing field alongside separate panels for weapons, equipment, enemies and the level map, and it supports modem and network play[^ref-45][^ref-46].
 
@@ -65,7 +65,7 @@ Hazards include electric fences, gyrobot mines, autoturrets that fire only when 
 
 ### Structure
 
-There are 50 levels in all[^ref-45][^ref-46]. Sierra's materials split them two ways. The Holiday 1995 *InterAction* feature gives "five levels on 10 planets," while the Fall 1995 preview and Sierra's *Computer Gaming World* advertisement give five worlds of ten levels each[^ref-44][^ref-46][^ref-47]. A second Sierra advertisement in *Computer Gaming World*'s December 1995 issue says Thexder "blasts his way through five worlds, each with ten different levels"[^ref-52].
+There are 50 levels in all[^ref-45][^ref-46]. They are arranged as ten worlds of five levels: *InterAction*'s Holiday 1995 feature gives "five levels on 10 planets"[^ref-46], a player review on MobyGames describes "ten planets" with "five regions" each[^ref-2], and the game's help file speaks of power-ups spread through "the first nine worlds"[^ref-55]. Sierra's Fall 1995 preview and its *Computer Gaming World* advertisement instead gave five worlds of ten levels each[^ref-44][^ref-47]. A second Sierra advertisement in *Computer Gaming World*'s December 1995 issue says Thexder "blasts his way through five worlds, each with ten different levels"[^ref-52].
 
 ### Windows Interface
 
@@ -73,7 +73,7 @@ Five on-screen panels stay open at once: weapons, equipment inventory, enemies l
 
 ### Multiplayer
 
-Thexder 95 supports modem and network play[^ref-44][^ref-45]. *InterAction* said the network option let "up to nine players" duel in real time[^ref-46]. The Fall 1995 preview promised eight-player LAN battles in which players could fight alone or form alliances[^ref-47]. *Next Generation* noted that "with DirectPlay, hooking up with friend is a cinch"[^ref-49]. MobyGames lists LAN, modem and same-screen multiplayer[^ref-2]. In spring 1996 Sierra ran a "Thexder 2-For-1 Special" that sold two copies of the Windows 95 CD for $44.95[^ref-48].
+Thexder 95 supports modem and network play[^ref-44][^ref-45]; the help file lists modem, IPX and TCP connections[^ref-55]. *InterAction* said the network option let "up to nine players" duel in real time[^ref-46]. The Fall 1995 preview promised eight-player LAN battles in which players could fight alone or form alliances[^ref-47]. *Next Generation* noted that "with DirectPlay, hooking up with friend is a cinch"[^ref-49]. In spring 1996 Sierra ran a "Thexder 2-For-1 Special" that sold two copies of the Windows 95 CD for $44.95[^ref-48].
 
 ## Reception
 
@@ -92,17 +92,19 @@ In its fifteenth-anniversary issue (November 1996), *Computer Gaming World* rank
 - **MobyGames critic average:** 49% from 9 ratings[^ref-2]
 - **MobyGames player average:** 3.7 out of 5 from 6 ratings[^ref-2]
 
-Player reviews on MobyGames are more positive. Adam Baratz (2000) summed it up as "a pure adaption of the original game," adding: "If you loved the original Thexder, you'll love this version." A 2017 review said "Synergistic Software took what makes the Thexder series great and went one step further with cut-scenes, added gameplay elements and a high degree of customization"[^ref-2].
+Player reviews on MobyGames are more positive, with reservations. Adam Baratz (2000) summed it up as "a pure adaption of the original game," adding: "If you loved the original Thexder, you'll love this version." For newcomers, though, Baratz warned that "the action will appear very stilted" and the animation "very poor." A 2017 review said "Synergistic Software took what makes the Thexder series great and went one step further with cut-scenes, added gameplay elements and a high degree of customization"[^ref-2].
 
 Hardcore Gaming 101's 2009 history of the series was harsh, calling the Windows 95 game "dreadful, because the sprites were tiny, the action was choppy, and somehow the level design was even worse than ever"[^ref-16].
 
 ## Development
 
-Thexder 95 was developed by Synergistic Software and published by Sierra On-Line[^ref-2][^ref-29]. It was built with Microsoft's Game SDK[^ref-2][^ref-26]. MobyGames' trivia entry describes it as one of Sierra's showcase games at the launch of Windows 95, built with the Game SDK to give smooth animation and sound[^ref-2].
+Thexder 95 was developed by Synergistic Software and published by Sierra On-Line[^ref-2][^ref-29]. It was built with Microsoft's Game SDK[^ref-2][^ref-26]. MobyGames' trivia entry calls it one of Sierra's showcase games at the launch of Windows 95, and says the Game SDK gave it smooth animation and sound[^ref-2]. The program files in the playable demo are dated October 25, 1995, two months after Windows 95 went on sale[^ref-55].
 
 *InterAction* listed the game as "Available: Fall '95 for Win 95" at $44.95 in its Fall 1995 issue[^ref-47]. By the Holiday 1995 issue it was "Available Now" at the same price as a Windows 95 CD[^ref-46]. The mail-order dealer Chips & Bits advertised the CD at $40 in December 1995, describing 50 science-fiction environments[^ref-53].
 
-**Development Credits** (selected, from MobyGames)[^ref-2]:
+The help file also advertised an add-on, *Thexder Extras*, "Available January, 1996" for $14.95 plus shipping. It was to include cheat codes, hints, maps with solutions, new levels and a level editor, described as "the development tool used to create and decorate all of the levels in Thexder"[^ref-55].
+
+**Development Credits** (selected, from MobyGames; the help file gives the same designers and directors)[^ref-2][^ref-55]:
 - **Designers:** [[Robert Clardy|Robert C. Clardy]], Kirt Lemons
 - **Directors:** Michael D. Branham, Robert C. Clardy
 - **Producer:** Steven Lee Miles
@@ -110,8 +112,8 @@ Thexder 95 was developed by Synergistic Software and published by Sierra On-Line
 - **Music:** Christopher Barker, Craig Utterback
 - **Sound Effects:** Craig Utterback
 - **Art:** Jeremy Jones, Kirt Lemons, Mike McMillen, Kate Policani, Kevin Ring, Alan Speed, Jerry Speed, Carl Square, Patrick Watje, Peter Watje, Linda Westerfield
-- **Level Design:** Derek Clardy, Robert C. Clardy, Bob Westerfield
-- **Special Thanks:** [[Hibiki Godai]], the designer of the original Thexder
+- **Level Design:** Derek Clardy, Robert C. Clardy, Bob Westerfield, Linda Westerfield
+- **Special Thanks:** Michael D. Branham, Derek Clardy, [[Hibiki Godai]], Steven Lee Miles, Satoshi Uesaka, Ken Williams. Godai and Uesaka designed the original Thexder[^ref-23]
 - **Team:** 30 people credited (24 developers, 6 thanks)
 
 ### Technical Specifications
@@ -121,6 +123,8 @@ Thexder 95 was developed by Synergistic Software and published by Sierra On-Line
 - **Engine:** Microsoft Game SDK[^ref-2][^ref-26]
 - **Minimum system:** 486DX2/66 with 8 MB RAM, per *Next Generation*[^ref-49]
 - **MobyGames minimum specs:** Intel i486 CPU, 8 MB RAM, Windows 95, 2x CD-ROM drive (300 KB/s), 640×480 resolution, windowed[^ref-2]
+- **Graphics detail:** low, medium and high; the demo offers only low[^ref-55]
+- **Sound:** over 200 sound effects and more than two hours of music, according to the demo's readme[^ref-55]
 - **Copy protection:** Manual check[^ref-26]
 - **ESRB rating:** Teen[^ref-2]
 
@@ -129,11 +133,11 @@ Thexder 95 was developed by Synergistic Software and published by Sierra On-Line
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Retail | 1995 | Windows 95 | CD-ROM, $44.95[^ref-46] |
-| Demo | by May 1996 | Windows 95 | On the PC Zone #38 cover CD (May 1996)[^ref-50]; also on Sierra's Conqueror A.D. 1086 CD[^ref-51] |
+| Demo | by May 1996 | Windows 95 | Five levels, low resolution only, no network play;[^ref-55] on the PC Zone #38 cover CD (May 1996)[^ref-50]; also on Sierra's Conqueror A.D. 1086 CD[^ref-51] |
 
 ## Legacy
 
-The next entry in the series, Thexder Neo, was developed by Zereo and published by Square Enix in 2009[^ref-2][^ref-40]. A year after release, *Computer Gaming World* ranked "Thexder (Sierra, 1995)" number 23 among its 50 worst games of all time, in an entry that faulted the series on every platform from C64 to Windows 95[^ref-43].
+The next entry in the series, Thexder Neo, was developed by Zereo and published by Square Enix in 2009[^ref-2][^ref-40]. A year after release, *Computer Gaming World* ranked "Thexder (Sierra, 1995)" number 23 among its 50 worst games of all time[^ref-43].
 
 ## Downloads
 
@@ -168,3 +172,4 @@ Thexder 95 is not sold on GOG or Steam; the Sierra Help wiki also lists it as no
 [^ref-52]: [Computer Gaming World #137 (December 1995), Sierra advertisement](https://archive.org/details/Computer_Gaming_World_Issue_137/page/n257/mode/1up) – Two-page Sierra ad (scan pages n257-n258, "Sierra" banner): "Thexder flies, runs, jumps, morphs into a tank or plane, and blasts his way through five worlds, each with ten different levels"; 50th level and Primus Tech
 [^ref-53]: [Computer Gaming World #137 (December 1995), Chips & Bits advertisement](https://archive.org/details/Computer_Gaming_World_Issue_137/page/n160/mode/1up) – Retailer ad: "'Thexder' players control a transformer type robot called THX-DR122... through 50 different science fiction environments... CD $40"
 [^ref-54]: [Génération 4 #85 (February 1996), p. 132](https://archive.org/details/generation4-magazine-085/page/n131/mode/1up) – "Test Express" review of Thexder (PC CD-ROM, Windows 95, Sierra); quotes above translated from the French ("d'une banalité et d'un manque d'intérêt aussi affligeant", "ça a tendance à ramer un tantinet sur Pentium")
+[^ref-55]: [Internet Archive – Thexder Demo (32-bit)](https://archive.org/details/Thexder_1020) – Synergistic Software's five-level demo; help file (October 23, 1995) with credits, network play and "Thexder Extras"; readme (January 12, 1996) with the full game's resolutions and sound
