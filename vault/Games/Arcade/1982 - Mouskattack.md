@@ -10,7 +10,7 @@ series: Standalone
 engine: Machine Language
 protagonist: Larry Bain
 sierra_lineage: Core Sierra
-last_updated: '2026-12-20'
+last_updated: '2026-12-26'
 description: Mouskattack is an action arcade game developed and published by On-Line
   Systems (later Sierra On-Line) in 1982. The game is a Pac-Man variant that casts
   players as Larry Bain, a plumber laying pipe through the rat-infested tunnels of
@@ -19,7 +19,7 @@ tags: [1980s, sierra, standalone]
 ---
 # Mouskattack
 
-<small style="color: gray">Last updated: December 20, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -87,7 +87,7 @@ Modern gaming databases carry a handful of user ratings for Mouskattack.[^ref-1]
 
 ### Origins
 
-Mouskattack grew out of On-Line Systems' early Pac-Man-style arcade games. Softline reported that after *Jawbreaker*, Harris wanted to stop "taking someone else's idea and changing it," and his next assignment was "an original idea of Ken Williams's."[^ref-17] According to Sierra Chest, the game's code was based on *Jawbreaker*, which Sierra Chest describes as a modification of the earlier *Gobbler*, and it says the company was sued over *Gobbler* for resembling Pac-Man too much.[^ref-5] Softline's contemporary account instead ties the legal pressure to *Jawbreaker*. It reports that Atari lost a bid for an injunction against it and that Midway threatened On-Line with legal action.[^ref-17]
+Mouskattack grew out of On-Line Systems' early Pac-Man-style arcade games. Softline reported that after *Jawbreaker*, Harris wanted to stop "taking someone else's idea and changing it," and his next assignment was "an original idea of Ken Williams's."[^ref-17] According to Sierra Chest, the game's code was based on *Jawbreaker*, which Sierra Chest describes as a modification of the earlier *Gobbler*, and it says the company was sued over *Gobbler* for resembling Pac-Man too much.[^ref-5] Softline's contemporary account instead ties the legal pressure to *Jawbreaker*. It reports that Atari lost a bid for an injunction against it and that Midway threatened On-Line with legal action.[^ref-17] Both games were involved: testimony from November 1981 says that Atari's temporary restraining order covered *Gobbler* and *Jawbreaker* alike.[^ref-28]
 
 The original Atari version was written by John Harris, who was John Williams' roommate at the time.[^ref-5] Softline says Harris started it in November 1981 and finished it "early this year" (1982) for the Atari.[^ref-17] Sierra Chest says John Williams thinks Harris "whipped it out in less than two weeks", which sits awkwardly with Softline's November-to-early-1982 timeline.[^ref-5][^ref-17] On-Line Systems advertised the game in Softline (Vol. 1 No. 3, 1982), crediting it to "John Harris and Ken Williams," and in Antic's April 1982 issue as "an original arcade game by JOHN HARRIS (author of Jawbreaker)."[^ref-16][^ref-18]
 
@@ -234,3 +234,4 @@ Today the game is best understood as a Pac-Man variant with some twists of its o
 [^ref-25]: Atarimania, Mouskattack (Atari 400/800/XL/XE) entry, atarimania.com – lists programmer John Harris, machine language, year 1981, publisher Sierra On-Line
 [^ref-26]: [Wikipedia – John Harris (software developer)](https://en.wikipedia.org/wiki/John_Harris_(software_developer)) – lists Mouskattack among Harris's Atari 8-bit games
 [^ref-27]: [John Harris Interview (Jawbreaker) – Internet Archive](https://archive.org/details/JohnHarrisJawbreaker) – item description: interview of June 10, 2016 about Jawbreaker, Frogger and Mouskattack
+[^ref-28]: [Trial transcript, November 25, 1981 (Internet Archive)](https://archive.org/details/19811125Pages1157) – testimony in another Pac-Man case that Atari obtained a temporary restraining order against Gobbler and Jawbreaker
