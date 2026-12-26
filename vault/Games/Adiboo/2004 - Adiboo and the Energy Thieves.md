@@ -22,7 +22,7 @@ tags: [2000s, adiboo, educational, sierra]
 
 ## Overview
 
-Adiboo and the Energy Thieves is an educational action-adventure game released in 2004, developed by [[Coktel Vision]] and published by Vivendi Universal Games International S.A.[^ref-1][^ref-20] It followed *Adiboo & Paziral's Secret* (2003), also a 3D action-adventure[^ref-21]. Designed for children aged five and up, it mixes a freely explorable 3D hub world with 2D side-scrolling platforming sections and races[^ref-1]. The title was released for Windows PC and PlayStation 2[^ref-20][^ref-16].
+Adiboo and the Energy Thieves is an educational action-adventure game released in 2004, developed by [[Coktel Vision]] and published by Vivendi Universal Games International S.A.[^ref-1][^ref-20] It followed *Adiboo & Paziral's Secret* (2002), also a 3D action-adventure[^ref-21]. Designed for children aged five and up, it mixes a freely explorable 3D hub world with 2D side-scrolling platforming sections and races[^ref-1]. The title was released for Windows PC and PlayStation 2[^ref-20][^ref-16].
 
 The game casts players in the role of Adiboo, a character described by one nostalgic reviewer (writing in French) as "the famous character of our first steps on computers"[^ref-3]. Set on the planet Celesta[^ref-8], the adventure tasks young players with stopping a mysterious robot from stealing the planet's vital natural resources[^ref-4]. The French site 01net described it in November 2004 as made, unlike the earlier edutainment series, "dans une optique purement ludique" (purely for play)[^ref-24].
 
@@ -94,7 +94,7 @@ TheGamer's Hilton Webster was far harsher in 2025, under the heading "I Don't Ca
 
 ### Origins
 
-Adiboo and the Energy Thieves emerged from Coktel Vision's long-running Adiboo educational software franchise[^ref-12]. Like *Adiboo & Paziral's Secret* (2003), which was already a 3D action adventure with racing and platforming[^ref-21], it was built as an action game for young children rather than a traditional educational title[^ref-1].
+Adiboo and the Energy Thieves emerged from Coktel Vision's long-running Adiboo educational software franchise[^ref-12]. Like *Adiboo & Paziral's Secret* (2002), which was already a 3D action adventure with racing and platforming[^ref-21], it was built as an action game for young children rather than a traditional educational title[^ref-1].
 
 One retrospective blogger relayed a suggestion, "pointed out to me" rather than documented, that the move to 3D "may have been Sierra, the publisher of the Adiboo series, trying to keep up with the developing world of video games, competing with more popular game titles such as Jak II, The Simpsons: Hit & Run, and Prince of Persia: Sands of Time"[^ref-6]. Release records for this 2004 game credit Vivendi Universal Games International S.A. as publisher[^ref-20].
 
@@ -173,7 +173,7 @@ In TheGamer, Webster looked back "fondly" on the period of childhood it came fro
 
 ## See Also
 
-- [[2003 - Adiboo - Paziral's Secret|← Previous: Adiboo - Paziral's Secret]]
+- [[2002 - Adiboo - Paziral's Secret|← Previous: Adiboo - Paziral's Secret]]
 
 - [[Coktel Adventures Series]]
 - [[1991 - A.J.'s World of Discovery]]

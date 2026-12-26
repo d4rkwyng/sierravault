@@ -79,7 +79,7 @@ Coktel's educational lines were its own products, not Tomahawk's. Wikipedia cred
 | 1995 | [[1995 - Playtoons 4 - The Mandarine Prince\|Playtoons 4: The Mandarine Prince]] | Coktel Vision / Sierra On-Line |
 | 1995 | [[1995 - Playtoons 5 - The Stone of Wakan\|Playtoons 5: The Stone of Wakan]] | Coktel Vision / Sierra On-Line |
 | 1996 | [[1996 - Adiboo - Magical Playland\|Adiboo: Magical Playland]] | Coktel Vision / Knowledge Adventure, Sierra On-Line[^ref-22] |
-| 2003 | [[2003 - Adiboo - Paziral's Secret\|Adiboo & Paziral's Secret]] | Coktel Vision, Neko Entertainment / Vivendi Universal Games |
+| 2002 | [[2002 - Adiboo - Paziral's Secret\|Adiboo & Paziral's Secret]] | Coktel Vision, Neko Entertainment / Vivendi Universal Games |
 | 2004 | [[2004 - Adiboo and the Energy Thieves\|Adiboo and the Energy Thieves]] | Coktel Vision / Vivendi Universal Games |
 
 ## Gobliiins Revivals (2009–2026)

@@ -442,6 +442,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2001 - Tribes 2|Tribes 2]] — Series: Starsiege, Type: First-person shooter
 
 ### 2002
+- [[2002 - Adiboo - Paziral's Secret|Adiboo - Paziral's Secret]] — Series: Adibou, Type: Action
 - [[2002 - Emperor - Rise of the Middle Kingdom|Emperor - Rise of the Middle Kingdom]] — Series: City Building Series, Type: City-Building Strategy
 - [[2002 - Empire Earth - The Art of Conquest|Empire Earth - The Art of Conquest]] — Series: Empire Earth, Type: Real-Time Strategy
 - [[2003 - Hoyle Board Games|Hoyle Board Games 2003]] — Series: Hoyle, Type: Board Games/Compilation
@@ -455,7 +456,6 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2002 - Tribes - Aerial Assault|Tribes - Aerial Assault]] — Series: Tribes, Type: First-Person Shooter
 
 ### 2003
-- [[2003 - Adiboo - Paziral's Secret|Adiboo - Paziral's Secret]] — Series: Adibou, Type: Action
 - [[2003 - Contract J.A.C.K.|Contract J.A.C.K.]] — Series: No One Lives Forever, Type: First-Person Shooter
 - [[2003 - Homeworld 2|Homeworld 2]] — Series: Homeworld, Type: Real-Time Strategy
 - [[2004 - Hoyle Casino|Hoyle Casino 2004]] — Series: Hoyle, Type: Casino/Gambling[^ref-18]

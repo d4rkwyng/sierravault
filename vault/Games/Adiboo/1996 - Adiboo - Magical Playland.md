@@ -216,7 +216,7 @@ The game occupies an interesting position within Sierra's broader catalog: Cokte
 ## See Also
 
 - [[1991 - A.J.'s World of Discovery|← Previous: A.J.'s World of Discovery]]
-- [[2003 - Adiboo - Paziral's Secret|→ Next: Adiboo - Paziral's Secret]]
+- [[2002 - Adiboo - Paziral's Secret|→ Next: Adiboo - Paziral's Secret]]
 - [[2004 - Adiboo and the Energy Thieves]]
 - [[Coktel Adventures Series]]
 

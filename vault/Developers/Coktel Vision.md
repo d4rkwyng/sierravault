@@ -89,7 +89,7 @@ Coktel titles with SierraVault pages are listed below; Adventure Gamers keeps a 
 - **1995** — [[1995 - The Last Dynasty|The Last Dynasty]] — Genre: Action Adventure
 - **1996** — [[1996 - Adiboo - Magical Playland|Adiboo: Magical Playland]] — Genre: Educational
 - **1996** — [[1996 - Urban Runner|Urban Runner]] — Genre: Adventure
-- **2003** — [[2003 - Adiboo - Paziral's Secret|Adiboo & Paziral's Secret]] — Genre: Action Platformer
+- **2002** — [[2002 - Adiboo - Paziral's Secret|Adiboo & Paziral's Secret]] — Genre: Action Platformer
 - **2004** — [[2004 - Adiboo and the Energy Thieves|Adiboo and the Energy Thieves]] — Genre: Educational
 
 ## References
