@@ -10,7 +10,7 @@ series: Cohort
 engine: Proprietary (Impressions)
 protagonist: Roman Legion Commander
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-22'
+last_updated: '2026-12-26'
 description: 'Cohort: Fighting for Rome is a real-time tactical wargame of Roman
   battles developed by Impressions Games and released in 1991 for DOS, Amiga, and
   Atari ST; the US release was published by Merit Software as Fighting for Rome.'
@@ -18,11 +18,11 @@ tags: [1990s, cohort, impressions, sierra, strategy]
 ---
 # Cohort: Fighting for Rome
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Cohort: Fighting for Rome is a real-time tactical war game developed by [[Impressions Games]] and released in 1991 for DOS, Amiga, and Atari ST.[^ref-1][^ref-2][^ref-13] Players command Roman armies in small, self-contained battles made up of infantry, archers, and cavalry, and can pause the game to give orders.[^ref-1][^ref-16] CU Amiga described it as "the follow up to Rorke's Drift, repeating the formula of a 'miniature-style' computer war game."[^ref-17] In Europe it was published by Impressions itself; in the United States it was released by Merit Software under the title Fighting for Rome.[^ref-2][^ref-13][^ref-18]
+Cohort: Fighting for Rome is a real-time tactical war game developed by [[Impressions Games]] and released in 1991 for DOS, Amiga, and Atari ST.[^ref-1][^ref-2][^ref-13] Players command Roman armies in small, self-contained battles made up of infantry, archers, and cavalry, and can pause the game to give orders.[^ref-1][^ref-16] CU Amiga described it as "the follow up to Rorke's Drift, repeating the formula of a 'miniature-style' computer war game."[^ref-17] In Europe it was published by Impressions itself on all three platforms, under the title Cohort; in North America it was released by Merit Software as Fighting for Rome.[^ref-2][^ref-13][^ref-18][^ref-34]
 
 British reviewers were broadly positive in 1991: ACE awarded it 890/1000 and called it "a killer", Zero gave it 85%, and CU Amiga gave it 70% and recommended it to newcomers to war games.[^ref-13][^ref-16][^ref-17][^ref-23] In the United States, wargame critic M. Evan Brooks rated it two stars and called it "superseded by Cohort II."[^ref-20] Impressions followed it in 1993 with Cohort II, an upgrade that interlocked with its city-builder Caesar.[^ref-4][^ref-18]
 
@@ -35,11 +35,11 @@ British reviewers were broadly positive in 1991: ACE awarded it 890/1000 and cal
 > **Release Year:** 1991
 > **Series:** Cohort
 > **Protagonist:** Roman Legion Commander
-> **Sierra Lineage:** Third-Party
+> **Sierra Lineage:** Sierra Label (Impressions)
 
 ## Story Summary
 
-Cohort has no narrative campaign. The player commands a Roman army in individual battles; as ACE put it, "you fight a small battle rather than an extended campaign."[^ref-16] ACE counted a dozen scenarios, each with a definite objective such as taking a bridge or holding a hill, and players can also define their own.[^ref-16] Other reviews counted differently: Amiga Action mentioned "20 pre-designed ones", CGW's European correspondent reported "twenty battle variations over four centuries", ST Format counted five, and the German Amiga Joker counted four ("vier Szenarios").[^ref-21][^ref-24][^ref-26][^ref-27]
+Cohort has no narrative campaign. The player commands a Roman army in individual battles; as ACE put it, "you fight a small battle rather than an extended campaign."[^ref-16] ACE counted a dozen scenarios, each with a definite objective such as taking a bridge or holding a hill, and players can also define their own.[^ref-16] Other reviews counted differently: Amiga Action mentioned "20 pre-designed ones", CGW's European correspondent reported "twenty battle variations over four centuries", ST Format counted five, and the German Amiga Joker counted four ("vier Szenarios").[^ref-21][^ref-24][^ref-26][^ref-27] Strategy Plus explains the larger number: details of 20 scenarios are provided, "five for each of the terrain types", though it thought them "really lists of the units involved, rather than pre-set battles".[^ref-35]
 
 CU Amiga framed the setting around the Pax Romana, noting that "during that period, the Romans were almost continuously at war!"[^ref-17] The package included a history pamphlet, which the same review mentioned in connection with the Pyrrhic wars.[^ref-17]
 
@@ -83,11 +83,11 @@ Rather than puzzles, Cohort is built around unit management. ACE counted seven t
 
 UK magazines reviewed the Amiga and Atari ST versions in mid-1991, and the verdicts were mixed to positive.[^ref-13][^ref-19]
 
-**ACE** (issue 45, June 1991) gave it 890/1000 in a review by Chris Jenkins, who wrote that "it's difficult to combine strategy and tactics with colourful graphics and animation... In the case of Cohort, though, the combination comes off fairly well." He singled out "the realistic background soundtrack of thundering hooves, clashing swords and the screams of dying men" and concluded: "Cohort manages to present all these challenges in a colourful, entertaining and fast-moving form. It's a killer!"[^ref-13][^ref-16]
+**ACE** (issue 45, June 1991) gave it 890/1000 in a review by Chris Jenkins, who wrote that "it's difficult to combine strategy and tactics with colourful graphics and animation... In the case of Cohort, though, the combination comes off fairly well." The review singled out "the realistic background soundtrack of thundering hooves, clashing swords and the screams of dying men" and concluded: "Cohort manages to present all these challenges in a colourful, entertaining and fast-moving form. It's a killer!"[^ref-13][^ref-16]
 
-**CU Amiga** (June 1991) gave it 70% in a review by Fiona Keating. She found the graphics basic ("The soldiers are cartoon-style, cuddly characters and representations of the background are fairly basic") but judged that "Cohort is a good place for newcomers to lock horns with war strategy games." She added that "Cohort is not in the same league as other recent Roman war games such as EA's Centurion. The appeal of Cohort lies in it being basic and accessible."[^ref-13][^ref-17]
+**CU Amiga** (June 1991) gave it 70% in a review by Fiona Keating. Keating found the graphics basic ("The soldiers are cartoon-style, cuddly characters and representations of the background are fairly basic") but judged that "Cohort is a good place for newcomers to lock horns with war strategy games." The review added that "Cohort is not in the same league as other recent Roman war games such as EA's Centurion. The appeal of Cohort lies in it being basic and accessible."[^ref-13][^ref-17]
 
-**Zero** (issue 20, June 1991) gave it 85% in a review by Paul Lakin, who compared it with Impressions' earlier Rorke's Drift: "Happily, Cohort is a considerable improvement on the same theme." He judged that "Cohort is very effective and it doesn't take too long to get to grips with the ins and outs of the control system."[^ref-23]
+**Zero** (issue 20, June 1991) gave it 85% in a review by Paul Lakin, who compared it with Impressions' earlier Rorke's Drift: "Happily, Cohort is a considerable improvement on the same theme." Lakin judged that "Cohort is very effective and it doesn't take too long to get to grips with the ins and outs of the control system."[^ref-23]
 
 **Amiga Action** (issue 21, June 1991) gave it 78%. The reviewer, a table-top wargamer, found the menus "simple to use" but wrote that "Tactically the game is a bit limited. I would have preferred more different types of troops, perhaps some chariots and war machines."[^ref-24]
 
@@ -95,9 +95,13 @@ On the Atari ST, **ST Action** (June 1991) rated it 70%, praising the Roman hist
 
 The French magazine **Joystick** (issue 16, May 1991) reviewed the ST and Amiga versions together, with Moulinex as reviewer, and gave them 80% (graphisme 14, son 15, animation 14, difficulté 16). Moulinex opened by calling Cohort proof that "Impressions est de loin l'éditeur de Wargame le plus prometteur", and the ST verdict begins: "Bien que les menus ne soient pas tout à fait aussi pratiques qu'ils le devraient, voilà un superbe logiciel." The Amiga verdict ends: "un wargame convivial, ça fait plaisir à voir."[^ref-30]
 
-**Amiga Power** (issue 6, October 1991) ran Cohort in its review round-up with the verdict "A fine off-beat wargame, but overpriced." Its listed upsides were "(Relatively) excellent graphics and helpful user-interface" and its listed downsides were that "the controls system isn't as good as it should be."[^ref-28] Hall of Light separately lists an Amiga Power score of 62% (it gives the issue as 4).[^ref-13]
+The French magazine **Tilt** (issue 93, p. 120) was less taken with the PC version. Jean-Loup Jovanovic gave it an interest rating of 9 and summed it up as "Peu de stratégie dans ce wargame d'une ergonomie douteuse" (little strategy in this wargame with dubious ergonomics), noting that the sound effects had disappeared altogether.[^ref-36]
 
-The German magazine **Amiga Joker** (June/July 1991) was the harshest. Hall of Light lists its score as 19%, and the magazine placed Cohort second in its "Redaktions-Flops" list of the editors' least favourite games.[^ref-13][^ref-27] The review treated Cohort as a repeat of Impressions' earlier Rorke's Drift: the reviewer wrote that "der Fall" lay "genauso wie bei Rorke's Drift" (the case stands exactly as it did with Rorke's Drift), and complained of the same clumsy mouse control, jerky scrolling and modest graphics, with worse sound and a price ten Deutschmarks higher.[^ref-27]
+**Amiga Power** (issue 4, August 1991) gave it 62% in a review by Paul Lyons: "A fine off-beat battle sim, more accessable than most. Not worth £29.99 though." Lyons liked the improvements over Rorke's Drift and its "immediate appeal", but "was locked into it for a couple of days before its attraction started to fade."[^ref-37] A later round-up (issue 6, October 1991) repeated the verdict: "A fine off-beat wargame, but overpriced." Its listed upsides were "(Relatively) excellent graphics and helpful user-interface" and its listed downsides were that "the controls system isn't as good as it should be."[^ref-28]
+
+German opinion was split. **ASM** (June 1991) liked the Amiga version: "Unter dem Strich bleibt aber ein mehr als positiver Eindruck zurück" (all in all, a more than positive impression remains).[^ref-38] Its October 1991 review of the PC version was cooler, finding the graphics and sound weaker than the Amiga's and the hard-disk installation annoying, and rated it "Brauchbar" (usable).[^ref-39]
+
+The German magazine **Amiga Joker** (June/July 1991) was far harsher. Hall of Light lists its score as 19%, and the magazine placed Cohort second in its "Redaktions-Flops" list of the editors' least favourite games.[^ref-13][^ref-27] The review treated Cohort as a repeat of Impressions' earlier Rorke's Drift: the reviewer wrote that "der Fall" lay "genauso wie bei Rorke's Drift" (the case stands exactly as it did with Rorke's Drift), and complained of the same clumsy mouse control, jerky scrolling and modest graphics, with worse sound and a price ten Deutschmarks higher.[^ref-27]
 
 Germany's **Power Play** (July 1991, p. 116) was no kinder. Its Amiga review, headed "Niederschmetternd" (devastating), gave Cohort 14% (graphics 39%, sound 9%). It called Rorke's Drift a "üble Schundwerk" and said Cohort was the same game, "nur notdürftig verändert und kaum verbessert", concluding that it "in etwa soviel Vergnügen bereitet wie eine Stunde Marathonsitzen im Ameisenhaufen."[^ref-29]
 
@@ -110,8 +114,6 @@ US coverage was cooler. Computer Gaming World's July 1992 "Taking a Peek" column
 - **MobyGames Player Score:** 3.3 out of 5[^ref-2]
 - **MobyGames Moby Score:** 5.8[^ref-2]
 - **MyAbandonware User Rating:** 3.9 out of 5, 16 votes, as of November 2026[^ref-3]
-
-According to MobyGames, 10 of its users have the game in their collections.[^ref-2]
 
 ## Development
 
@@ -153,13 +155,14 @@ No documented cut content has been identified in available research materials fo
 |---------|------|----------|-------|
 | 1.0 | 1991 | Amiga | Impressions (rest of world); Merit (USA)[^ref-13] |
 | 1.0 | 1991 | Atari ST | Impressions[^ref-19] |
-| 1.0 | 1991 | DOS | Merit Software (US), titled Fighting for Rome[^ref-2][^ref-3][^ref-18] |
+| 1.0 | 1991 | DOS | Impressions (Europe), titled Cohort[^ref-34][^ref-39][^ref-16] |
+| 1.0 | 1991 (copyright date) | DOS | Merit Software (North America), titled Fighting for Rome[^ref-2][^ref-18][^ref-34] |
 
 In its June 1991 issue ACE listed Amiga, Atari ST, and IBM PC versions, each at £29.99 and marked "out now".[^ref-16] Impressions' own advertising gave the same £29.99 price; Zero, ST Action and ST Format listed it at £24.99.[^ref-23][^ref-25][^ref-26] In the US, Computer Gaming World listed the IBM version from "Impressions c/o Merit Software, Dallas, TX" at $49.95 in July 1992.[^ref-22] Atarimania dates the first UK reviews of the Atari ST and Amiga versions to May 1991.[^ref-19] The DOS version was released on both 3.5" and 5.25" floppy disks.[^ref-2]
 
 ### Technical Issues
 
-M. Evan Brooks faulted the game's "clumsy interface" and "mediocre graphics."[^ref-20] Zero's reviewer found he could "only give precise orders over one screen's-worth of terrain", and was confused that the blue heavy infantry wore red.[^ref-23] CU Amiga likewise found the graphics "fairly basic."[^ref-17]
+M. Evan Brooks faulted the game's "clumsy interface" and "mediocre graphics."[^ref-20] Zero's reviewer could "only give precise orders over one screen's-worth of terrain", and was confused that the blue heavy infantry wore red.[^ref-23] CU Amiga likewise found the graphics "fairly basic."[^ref-17]
 
 ### Easter Eggs and Trivia
 
@@ -177,7 +180,7 @@ Cohort: Fighting for Rome has no voice cast; MobyGames credits only programming,
 
 No sales figures for Cohort: Fighting for Rome have been found. Impressions released Cohort II in 1993.[^ref-4] According to Computer Gaming World, Cohort II upgraded the graphics and gameplay and was "part of an interlocking game system module with Caesar, allowing the user to 'drop down' and play out the tactical battles."[^ref-18]
 
-The Amiga version was published by Impressions outside North America and by Merit in the USA. The DOS release was published by Merit Software.[^ref-2][^ref-13]
+The Amiga version was published by Impressions outside North America and by Merit in the USA. The DOS version likewise came from Impressions in Europe and Merit Software in North America; the American box says it was "published and distributed in North America exclusively by Merit Software."[^ref-34][^ref-39]
 
 ### Collections
 
@@ -256,3 +259,9 @@ The game is also documented on IGDB.[^ref-8]
 [^ref-31]: [PC Review Issue 9, July 1992 – Internet Archive](https://archive.org/details/PC_Review_Issue_9_1992-07_EMAP_Images_GB) – Wargames feature: Impressions produces the "Miniatures" series; "To date there has been Rourke's Drift, Fort Apache, Charge of the Light Brigade, and Cohort."
 [^ref-32]: [Computer Gaming World Issue 103, February 1993 – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_103) – Impressions profile of David Lester: "David Lester and Edward Grabowski established their company"
 [^ref-33]: [Sierra On-Line Form 10-K for fiscal year ended March 31, 1996 (SEC EDGAR, Wayback Machine)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – Note 2: "On June 20, 1995 the Company also merged with Inspiration, a developer of strategy games, in exchange for 730,352 shares of Sierra's common stock."
+[^ref-34]: [MobyGames – Fighting for Rome covers](https://www.mobygames.com/game/11756/fighting-for-rome/covers/) – European PC 5.25" box: "Cohort", Impressions; US box: "Fighting for Rome", © 1991 Impressions, "Published and distributed in North America exclusively by Merit Software"
+[^ref-35]: [Strategy Plus Issue 8, June 1991 – Internet Archive](https://archive.org/details/strategy-plus-issue-008-june-1991) – review: "Details of 20 scenarios are provided, five for each of the terrain types"
+[^ref-36]: [Tilt No. 93 – Internet Archive](https://archive.org/details/Tilt093) – p. 120, PC review by Jean-Loup Jovanovic, intérêt 9
+[^ref-37]: [Amiga Power Issue 4, August 1991 – Internet Archive](https://archive.org/details/amiga-power) – p. 79, review by Paul Lyons, 62%, £29.99
+[^ref-38]: [ASM (Aktueller Software Markt) 6/1991 – Internet Archive](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1991.06) – p. 34, Amiga review by Dirk Fuchser; category scores of 9 to 10 out of 12
+[^ref-39]: [ASM (Aktueller Software Markt) 10/1991 – Internet Archive](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1991.10) – p. 101, PC review by Dirk Fuchser, manufacturer Impressions, "Brauchbar"
