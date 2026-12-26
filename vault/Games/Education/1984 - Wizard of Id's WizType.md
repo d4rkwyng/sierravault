@@ -9,7 +9,7 @@ platforms: [DOS, Apple II, C64, Atari 8-bit]
 series: Wizard of Id
 engine: Unknown
 protagonist: The Wizard
-sierra_lineage: Core Sierra
+sierra_lineage: Sierra Published
 last_updated: '2026-12-26'
 description: Wizard of Id's WizType is an educational typing game released in 1984
  by Sierra On-Line, designed to give keyboard novices lessons on improving their
@@ -37,7 +37,7 @@ WizType was one of two 1984 edutainment titles built on the Wizard of Id license
 > **Release Year:** 1984[^ref-1]
 > **Series:** Wizard of Id
 > **Protagonist:** The Wizard
-> **Sierra Lineage:** Core Sierra
+> **Sierra Lineage:** Sierra Published
 
 ## Story Summary
 
