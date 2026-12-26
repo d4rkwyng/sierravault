@@ -154,7 +154,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1996** — [[1996 - 3-D Ultra Pinball - Creep Night|3-D Ultra Pinball: Creep Night]] — Last Updated: 2026-12-04
 - **1997** — [[1997 - 3-D Ultra Pinball - The Lost Continent|3-D Ultra Pinball: The Lost Continent]] — Last Updated: 2026-12-04
 - **1997** — [[1997 - 3-D Ultra MiniGolf|3D Ultra Minigolf]] — Last Updated: 2026-12-05
-- **1998** — [[1998 - 3-D Ultra MiniGolf Deluxe|3-D Ultra MiniGolf Deluxe]] — Last Updated: 2026-12-15
+- **1998** — [[1998 - 3-D Ultra MiniGolf Deluxe|3-D Ultra MiniGolf Deluxe]] — Last Updated: 2026-12-26
 - **1998** — [[1998 - 3-D Ultra NASCAR Pinball|3-D Ultra NASCAR Pinball]] — Last Updated: 2026-12-23
 - **1999** — [[1999 - 3-D Ultra Cool Pool|3-D Ultra Cool Pool]] — Last Updated: 2026-12-04
 - **1999** — [[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball Power!]] — Last Updated: 2026-12-21
@@ -606,7 +606,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Mixed Up
 
 - **1987** — [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] — Last Updated: 2026-12-07
-- **1990** — [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose]] — Last Updated: 2026-12-15
+- **1990** — [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose]] — Last Updated: 2026-12-26
 - **1991** — [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Last Updated: 2026-12-07
 - **1995** — [[1995 - Mixed-Up Mother Goose Deluxe|Mixed-Up Mother Goose Deluxe]] — Last Updated: 2026-12-21
 
@@ -815,7 +815,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1985** — [[1985 - Thexder|Thexder]] — Last Updated: 2026-12-11
 - **1989** — [[1989 - Fire Hawk - Thexder - The Second Contact|Fire Hawk: Thexder - The Second Contact]] — Last Updated: 2026-12-22
-- **1995** — [[1995 - Thexder 95|Thexder 95]] — Last Updated: 2026-12-15
+- **1995** — [[1995 - Thexder 95|Thexder 95]] — Last Updated: 2026-12-26
 - **2009** — [[2009 - Thexder Neo|Thexder Neo]] — Last Updated: 2026-12-22
 
 ## Trophy Bass
