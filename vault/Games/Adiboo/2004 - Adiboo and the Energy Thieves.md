@@ -24,9 +24,9 @@ tags: [2000s, adiboo, educational, sierra]
 
 Adiboo and the Energy Thieves is an educational action-adventure game released in 2004, developed by [[Coktel Vision]] and published by Vivendi Universal Games International S.A.[^ref-1][^ref-20] It followed *Adiboo & Paziral's Secret* (2003), also a 3D action-adventure[^ref-21]. Designed for children aged five and up, it mixes a freely explorable 3D hub world with 2D side-scrolling platforming sections and races[^ref-1]. The title was released for Windows PC and PlayStation 2[^ref-20][^ref-16].
 
-The game casts players in the role of Adiboo, a character described by one nostalgic reviewer (writing in French) as "the famous character of our first steps on computers"[^ref-3]. Set on the planet Celesta[^ref-8], the adventure tasks young players with stopping a mysterious robot from stealing the planet's vital natural resources[^ref-4]. Despite being designed as edutainment to "stimulate the minds of a child while also giving them a fun time," the game received mixed reception, with one retrospective writer judging that "this game was a failure in both regards"[^ref-5].
+The game casts players in the role of Adiboo, a character described by one nostalgic reviewer (writing in French) as "the famous character of our first steps on computers"[^ref-3]. Set on the planet Celesta[^ref-8], the adventure tasks young players with stopping a mysterious robot from stealing the planet's vital natural resources[^ref-4]. The French site 01net described it in November 2004 as made, unlike the earlier edutainment series, "dans une optique purement ludique" (purely for play)[^ref-24].
 
-One retrospective blogger felt the franchise lost much of its distinctive charm in the move to 3D, lamenting that "all the creativity, inventiveness, and bizarre art have disappeared, and we're left with an uninspired, terribly modelled copy"[^ref-6]. Nevertheless, the game found its audience among younger players, with one contemporary review noting "the kids loved it"[^ref-7].
+One retrospective blogger felt the franchise lost much of its distinctive charm in the move to 3D, lamenting that "all the creativity, inventiveness, and bizarre art have disappeared, and we're left with an uninspired, terribly modelled copy", while allowing that nostalgia for *Magical Playland* might explain the reaction[^ref-6]. French coverage at release was kinder: 01net rated the PC version "Bien" (good)[^ref-24].
 
 > [!info]- Game Info
 > **Developer:** [[Coktel Vision]][^ref-1]
@@ -51,7 +51,7 @@ Wikipedia describes the gameplay as simple[^ref-21], and the game is aimed at ch
 
 ### Interface and Controls
 
-Adiboo and the Energy Thieves presents a 3D adventure experience where players explore Adiboo's house and the wider world of Celesta[^ref-3]. The game alternates between a 3D third-person hub world set in Adiboo's home, platforming, vehicle chase sequences, and boss battles, with several minigames in the hub world[^ref-21]. The game was designed with young children in mind, suitable for players as young as five years old[^ref-1].
+Adiboo and the Energy Thieves presents a 3D adventure experience where players explore Adiboo's house and world[^ref-3]. The game alternates between a 3D third-person hub world set in Adiboo's home, platforming, vehicle chase sequences, and boss battles, with several minigames in the hub world[^ref-21]. The game was designed with young children in mind, suitable for players as young as five years old[^ref-1].
 
 ### Structure and Progression
 
@@ -74,16 +74,18 @@ The personalized gameplay system analyses the child's ability and automatically 
 
 ### Contemporary Reviews
 
-Adiboo and the Energy Thieves received limited mainstream coverage, reflecting its niche status as a children's educational title. The Official UK PlayStation 2 Magazine reviewed the game in their March 2005 issue (#52), covering the EU version[^ref-7]. While their specific score was not documented in available sources, the reviewer acknowledged the game's target audience while suggesting alternatives: "The kids loved it, which shows it serves a market. But even they would do well to avoid it and head for Jak or Ratchet instead"[^ref-7].
+The French newspaper *20 Minutes* (October 12, 2004) wrote: "Fidèle à la réputation d'Adibou, ce jeu est facile, ludo-écolo et non dépourvu de tendresse" (true to Adibou's reputation, this game is easy, playfully green and not without tenderness)[^ref-25]. On 01net (November 18, 2004), Stéphane Viossat wrote "Les graphismes sont agréables, le jeu bien conçu" (the graphics are pleasant, the game well designed), but thought it risked losing part of its 5-to-10 audience, because some moves were too hard for small children and others a little easy for older ones. The review also thought its 14 levels went by quickly, and gave it "Mention Bien"[^ref-24].
+
+The Official UK PlayStation 2 Magazine reviewed the PlayStation 2 version and was unimpressed: "The kids loved it, which shows it serves a market. But even they would do well to avoid it and head for Jak or Ratchet instead"[^ref-7].
 
 ### Modern Assessment
 
-Modern retrospective assessment of Adiboo and the Energy Thieves tends toward nostalgia tempered with critical acknowledgment of the game's limitations. One HowLongToBeat user rated the game 95% (the site's average rating is 72%), describing it in French as a very good adventure game and praising the ability to explore Adiboo's house and world[^ref-3][^ref-22].
+One HowLongToBeat user rated the game 95% (the site's average rating is 72%), describing it in French as a very good adventure game[^ref-3][^ref-22].
 
-TheGamer's Hilton Webster offered a more critical perspective in a retrospective piece, declaring: "I Don't Care If It Was For Children, It Was Still Awful"[^ref-5]. Webster noted the game's lasting impact on memory despite its perceived quality issues: "This damn game has been carved into my mind. I do not remember when or where I got it, or where it is now. But it is burned into my memory"[^ref-5].
+TheGamer's Hilton Webster was far harsher in 2025, under the heading "I Don't Care If It Was For Children, It Was Still Awful". Webster counted it as edutainment and wrote: "To my memory, this game was a failure in both regards"[^ref-5]. Webster still could not forget it: "This damn game has been carved into my mind. I do not remember when or where I got it, or where it is now. But it is burned into my memory"[^ref-5].
 
 **Aggregate Scores:**
-- **MobyGames:** 71% (1 critic rating)[^ref-10]
+- **MobyGames:** 71% (1 critic rating, from the German magazine *PC Action* for the Windows version)[^ref-10]
 - **Backloggd:** 2.6/5 (47 ratings, as of October 27, 2026)[^ref-11]
 - **GameFAQs:** "Fair" (11 user ratings, as of October 27, 2026)[^ref-2]
 - **IGN:** Not Rated[^ref-4]
@@ -109,6 +111,7 @@ Development was handled by Coktel Vision, the French studio founded in 1984 that
 - **Lead Programmers:** Xavier Laisney, Stéphane Allegro[^ref-23]
 - **Lead Artist:** Maurice Changy[^ref-23]
 - **Sound Designer:** Jean-Michel Cerutti[^ref-23]
+- **Voices:** Dolly Vanden and Studio Heliox XVI[^ref-23][^ref-26]
 - **Music:** Composed and performed by Talkover and Vert Pomme[^ref-23]
 - **Engine:** Criterion Software Ltd. (RenderWare)[^ref-20]
 
@@ -127,17 +130,19 @@ The game was developed using the RenderWare engine[^ref-1].
 
 **PC Version:**[^ref-9]
 - **Supported OS:** Windows 98, Windows 2000, Windows NT, Windows Me, Windows XP
+- **Requirements (French edition):** Pentium III 600 MHz, 128 MB RAM, 32 MB DirectX 3D card[^ref-27]; 530 MB of disk space[^ref-24]
 
 ### Version History
 
 | Version | Date | Platform | Region | Notes |
 |---------|------|----------|--------|-------|
 | SLES-52521 | September 24, 2004 | PlayStation 2 | PAL/Europe | Initial European release[^ref-8][^ref-15][^ref-19] |
+| SLES-52521 / PC | Around October 2004 | PlayStation 2, Windows | France | *Adibou & les voleurs d'énergie*; priced at 45 and 30 euros in *20 Minutes*[^ref-25][^ref-26][^ref-27] |
 | PC | 2004 | Windows | Germany | German retail release (Vivendi Universal Games Deutschland)[^ref-20] |
 | PC | May 28, 2004 (GameSpy) / October 1, 2004 (Amazon UK) | Windows | UK | The two sources disagree: GameSpy's PC listing gives May 28, 2004[^ref-13], while the Amazon UK product listing gives October 1, 2004[^ref-9] |
 
 **Regional Releases:**
-The game was released in multiple European territories, distributed by Vivendi Universal Games' regional subsidiaries in Germany (as "Adiboo: Die Jagd auf die Energiepiraten"), France, Spain, Italy and the United Kingdom, with a Dutch release on October 6, 2004[^ref-20][^ref-14]. According to MobyGames, the PlayStation 2 version was released in the United Kingdom, Spain and Italy on September 24, 2004, and in Germany and France in 2004 (no month or day given), while the Windows version is listed for Germany in 2004[^ref-20]. MobyGames credits Criterion Software Ltd. as "Game Engine by" on these releases[^ref-20].
+The game was released in multiple European territories, distributed by Vivendi Universal Games' regional subsidiaries in Germany (as "Adiboo: Die Jagd auf die Energiepiraten"), France, Spain, Italy and the United Kingdom, with a Dutch release on October 6, 2004[^ref-20]. LaunchBox also holds box art by region[^ref-14]. According to MobyGames, the PlayStation 2 version was released in the United Kingdom, Spain and Italy on September 24, 2004, and in Germany and France in 2004 (no month or day given), while the Windows version is listed for Germany in 2004[^ref-20]. MobyGames credits Criterion Software Ltd. as "Game Engine by" on these releases[^ref-20].
 
 ### Trivia
 
@@ -155,11 +160,11 @@ Specific sales figures for Adiboo and the Energy Thieves have not been documente
 
 ### Critical Perspective
 
-Adiboo and the Energy Thieves occupies an interesting position in gaming history as an example of educational software adapting to the demands of the 3D gaming era. One retrospective blogger felt the transition to 3D action-adventure gameplay cost the Adiboo franchise much of its charm[^ref-6].
+One retrospective blogger felt the transition to 3D action-adventure gameplay cost the Adiboo franchise much of its charm[^ref-6].
 
 On release in 2004 it faced established console platformers: the Official UK PlayStation 2 Magazine suggested that even its young fans "head for Jak or Ratchet instead"[^ref-7].
 
-Retrospectively, the game serves as a nostalgic touchstone for a generation who encountered it during childhood, even among those who acknowledge its limitations[^ref-5]. The publisher's description highlights the adaptive difficulty system and the non-violent "intelligent" duels[^ref-8], while TheGamer's retrospective judged the game harshly[^ref-5].
+In TheGamer, Webster looked back "fondly" on the period of childhood it came from, "though not this game in particular"[^ref-5]. The publisher's description highlights the adaptive difficulty system and the non-violent "intelligent" duels[^ref-8].
 
 ## Downloads
 
@@ -199,3 +204,7 @@ Retrospectively, the game serves as a nostalgic touchstone for a generation who 
 [^ref-21]: [Wikipedia – Adibou](https://en.wikipedia.org/wiki/Adibou) – plot (robots power a massive drill), gameplay structure, platforms
 [^ref-22]: [HowLongToBeat – Adiboo and the Energy Thieves](https://howlongtobeat.com/game/31529) – 72% site rating, polled main-story time
 [^ref-23]: [MobyGames – The Energy Thieves: Credits](https://www.mobygames.com/game/138556/the-energy-thieves/credits/) – PlayStation 2 credits (182 people): production, programming, art, sound and music credits
+[^ref-24]: [01net – Adibou et les voleurs d'énergie (November 18, 2004)](https://www.01net.com/actualites/adibou-et-les-voleurs-denergie-257074.html) – PC review by Stéphane Viossat, "Mention Bien"; 35 euros; requirements
+[^ref-25]: [20 Minutes – Adibou militant écolo (October 12, 2004)](https://www.20minutes.fr/high-tech/36983-20041012-high-tech-adibou-militant-ecolo) – French newspaper notice; PC and PS2, 30 and 45 euros
+[^ref-26]: [Bibliothèque nationale de France – Adibou & les voleurs d'énergie (PlayStation 2)](https://catalogue.bnf.fr/ark:/12148/cb39262373q) – catalogue record: Vivendi Universal Games, cop. 2004; SLES-52521, 44.98 euros; voices (spelled "Studio helios XVI")
+[^ref-27]: [Bibliothèque nationale de France – Adibou & les voleurs d'énergie (PC)](https://catalogue.bnf.fr/ark:/12148/cb392623475) – catalogue record: Vivendi Universal Games, cop. 2004; system requirements
