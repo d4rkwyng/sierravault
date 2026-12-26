@@ -361,7 +361,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1997** — [[1997 - Front Page Sports - Football Pro '98|Front Page Sports Football Pro 98]] — Last Updated: 2026-12-03
 - **1997** — [[1997 - Front Page Sports - Baseball Pro '98|Front Page Sports: Baseball Pro '98]] — Last Updated: 2026-12-05
 - **1997** — [[1997 - Front Page Sports - Golf|Front Page Sports: Golf]] — Last Updated: 2026-12-06
-- **1997** — [[1997 - Front Page Sports Golf - Tour Course Add-On|Front Page Sports: Golf – Add-on Courses]] — Last Updated: 2026-12-05
+- **1997** — [[1997 - Front Page Sports Golf - Tour Course Add-On|Front Page Sports: Golf – Add-on Courses]] — Last Updated: 2026-12-26
 - **1997** — [[1997 - Front Page Sports - Ski Racing|Front Page Sports: Ski Racing]] — Last Updated: 2026-12-03
 - **1997** — [[1997 - Front Page Sports - Trophy Rivers|Front Page Sports: Trophy Rivers]] — Last Updated: 2026-12-22
 - **1999** — [[1999 - Front Page Sports - Ski Racing 99|Front Page Sports: Ski Racing '99]] — Last Updated: 2026-12-21

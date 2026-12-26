@@ -10,13 +10,13 @@ series: Front Page Sports
 engine: Unknown/unnamed
 protagonist: null
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-26'
 description: 'Three separate 18-hole course disks for Front Page Sports: Golf (Coeur d''Alene, Black Diamond Ranch and Pasatiempo), developed by Headgate Studios and published by Sierra On-Line in 1997, plus the free Sahalee download of 1998.'
 tags: [1990s, front-page-sports, sierra, golf, add-on]
 ---
 # Front Page Sports: Golf – Add-on Courses
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -50,7 +50,7 @@ Each add-on adds one 18-hole course to Front Page Sports: Golf; the Sierra Chest
 
 MobyGames describes this disk as adding "an additional 18 holes of golf featuring Idaho's Coeur D' Alene golf course"[^ref-19]. Sierra's course page called the Coeur d'Alene Resort Golf Course "America's most beautiful resort golf course" and gave it as a 6,309-yard, par-71 layout on the shore of Lake Coeur d'Alene. Its signature feature is what Sierra called "the planet's only floating, moveable green". Sierra credited the design to Scott Miller and gave its opening year as 1991[^ref-21].
 
-Before the base game shipped, Sierra promised "a free add-on course disk with each copy of Front Page Sports: Golf" while supplies lasted. The bonus course would be "the Coeur d'Alene Resort in Coeur d'Alene, ID". Sierra warned that "We only have a few thousand of these add-on disks"; once they ran out, the next batch would sell separately "for about 25 bucks each"[^ref-16]. Sierra's own advertising in the same CGW issue told players they would "tee up" on the Prince Course, the Pete Dye Golf Club, and "the course at Coeur d'Alene"[^ref-17]. The same spring 1997 InterAction feature called it "the immediately available add-on course, Coeur d'Alene Resort Golf Course in Idaho"[^ref-33]. The disk shipped with the base game, which Sierra had planned for late April 1997[^ref-16]; Online Gaming Review's news for 16 May 1997 reported that "Sierra On-Line has released Front Page Sports: Golf"[^ref-37]. That summer Sierra's catalogue offered the base game at $54.95 with "the beautiful Coeur d'Alene Resort Course Add-On (a $24.95 value) for no extra charge" for a limited time[^ref-34].
+Before the base game shipped, Sierra promised "a free add-on course disk with each copy of Front Page Sports: Golf" while supplies lasted. The bonus course would be "the Coeur d'Alene Resort in Coeur d'Alene, ID". Sierra warned that "We only have a few thousand of these add-on disks"; once they ran out, the next batch would sell separately "for about 25 bucks each"[^ref-16]. Sierra's own advertising in the same CGW issue told players they would "tee up" on the Prince Course, the Pete Dye Golf Club, and "the course at Coeur d'Alene"[^ref-17]. The same spring 1997 InterAction feature called it "the immediately available add-on course, Coeur d'Alene Resort Golf Course in Idaho"[^ref-33]. The disk shipped with the base game, which Sierra had planned for late April 1997[^ref-16]; Online Gaming Review's news for 16 May 1997 reported that "Sierra On-Line has released Front Page Sports: Golf"[^ref-37]. That summer Sierra's catalogue offered the base game at $54.95 with "the beautiful Coeur d'Alene Resort Course Add-On (a $24.95 value) for no extra charge" for a limited time[^ref-34]. Sierra's Winter 1997 Buyer's Guide listed it separately as #83607 at $24.95[^ref-42]. By 1998 the course was part of the base game: Sierra's Summer 1998 Buyer's Guide lists Golf Pro '98 with "three world-class courses", the Prince Course, Pete Dye and Coeur d'Alene[^ref-43].
 
 ### Black Diamond Ranch
 
@@ -58,7 +58,7 @@ MobyGames describes this disk as adding "an additional 18 holes of golf featurin
 
 ### Pasatiempo Golf Club
 
-MobyGames describes this disk as adding "an additional 18 holes of golf featuring California's Pasatiempo Golf Club"[^ref-20]. Sierra's Holiday 1997 InterAction told readers to "Watch for the next FPS: Golf add-on course, Pasatiempo. Coming in December."[^ref-29] By spring 1998, Sierra's catalogue described the disk as "the most realistic representation of the challenging golf found on California's rugged Monterey Peninsula", listing it as #69980 at $19.95; the summer 1998 catalogue repeated the entry at the same price[^ref-30][^ref-31]. Sierra's "Monterey Peninsula" is its own wording: the real Pasatiempo Golf Club is in Pasatiempo, Santa Cruz County, California[^ref-41]. MobyGames dates it to 1997[^ref-20].
+MobyGames describes this disk as adding "an additional 18 holes of golf featuring California's Pasatiempo Golf Club"[^ref-20]. Sierra's Holiday 1997 InterAction told readers to "Watch for the next FPS: Golf add-on course, Pasatiempo. Coming in December."[^ref-29] By spring 1998, Sierra's catalogue described the disk as "the most realistic representation of the challenging golf found on California's rugged Monterey Peninsula", listing it as #69980 at $19.95; the summer 1998 catalogue repeated the entry at the same price[^ref-30][^ref-31]. Sierra's "Monterey Peninsula" is its own wording: the real Pasatiempo Golf Club is in Pasatiempo, Santa Cruz County, California[^ref-41]. The club's own site says the course "was designed by world-renowned golf architect Alister MacKenzie"[^ref-44]. MobyGames dates the disk to 1997[^ref-20].
 
 ### Sahalee (free download)
 
@@ -88,11 +88,11 @@ The add-on courses were used in Sierra's organized online play. Sierra's summer 
 
 ### Contemporary Reviews
 
-No dedicated contemporary review of any of the three add-on disks has been located. Computer Gaming World's September 1997 review of the base game mentioned the add-ons only in passing ("So far, add-on courses include Coeur d'Alene and Black Diamond Ranch")[^ref-17]. Sierra's own InterAction magazine, in its Summer 1997 review of the base game (by John Zhaski, p. 59), ended: "With three immediately available world-class courses, additional course disks on the way, Internet and LAN play, and beautifully 3D-rendered golfers and landscapes, Sierra offers the only definitive golf simulation experience."[^ref-34] MobyGames shows no Moby Score for any of the three disks[^ref-18][^ref-19][^ref-20]. Reviews of the base game are summarised on the [[1997 - Front Page Sports - Golf]] page.
+No dedicated contemporary review of any of the three add-on disks has been located. PC Gamer's August 1997 review of the base game, an Editors' Choice, called Coeur d'Alene "a *great* add-on course" in a photo caption and its 14th "a beautiful, yet unforgiving hole"[^ref-45]. GameFan Sports Network's Summer 1997 issue called it "the first course disk, the beautiful Coeur d'Alene"[^ref-46]. Computer Gaming World's September 1997 review of the base game mentioned the add-ons only in passing ("So far, add-on courses include Coeur d'Alene and Black Diamond Ranch")[^ref-17]. Sierra's own InterAction magazine, in its Summer 1997 review of the base game (by John Zhaski, p. 59), ended: "With three immediately available world-class courses, additional course disks on the way, Internet and LAN play, and beautifully 3D-rendered golfers and landscapes, Sierra offers the only definitive golf simulation experience."[^ref-34] MobyGames shows no Moby Score for any of the three disks[^ref-18][^ref-19][^ref-20]. Reviews of the base game are summarised on the [[1997 - Front Page Sports - Golf]] page.
 
 ### Modern Assessment
 
-No modern retrospective of the add-on disks has been located. A collector writing in 2021 said he could not "find any info on any of the add on courses online"[^ref-3].
+No modern retrospective of the add-on disks has been located. A collector writing in 2021 could not "find any info on any of the add on courses online"[^ref-3].
 
 ## Development
 
@@ -112,11 +112,11 @@ Before the base game shipped, Cook told InterAction that the courses in most oth
 
 | Course | Date | Format | Notes |
 |--------|------|--------|-------|
-| Coeur d'Alene | Spring 1997 (with the base game) | Windows 95 CD | Free disk with early copies of the base game while supplies lasted, then sold separately; Sierra valued it at $24.95[^ref-16][^ref-33][^ref-34][^ref-37] |
+| Coeur d'Alene | Spring 1997 (with the base game) | Windows 95 CD | Free disk with early copies of the base game while supplies lasted, then sold separately; Sierra valued it at $24.95; #83607 in the Winter 1997 Buyer's Guide[^ref-16][^ref-33][^ref-34][^ref-37][^ref-42] |
 | Black Diamond Ranch | By summer 1997 | Windows 95 CD | #83610: $24.95 (summer and Holiday 1997), $19.95 (spring 1998), $9.95 (summer 1998)[^ref-34][^ref-29][^ref-30][^ref-31] |
-| Pasatiempo Golf Club | Announced for December 1997 | Windows 95 CD | 1997 per MobyGames; #69980, $19.95 in the spring and summer 1998 catalogues[^ref-20][^ref-29][^ref-30][^ref-31] |
+| Pasatiempo Golf Club | Announced for December 1997 | Windows 95 CD | 1997 per MobyGames; #69980, $19.95 in the spring and summer 1998 InterAction catalogues; #70448, $9.95 by fall 1998[^ref-20][^ref-29][^ref-30][^ref-31][^ref-36] |
 | Sahalee | 1998 | Download (45 MB) | Free download tied to the August 1998 PGA Championship[^ref-23][^ref-24] |
-| Golf Pro Bundle | Fall 1998 | Windows 95 CD | Sierra Sports Golf Pro '98 with the Black Diamond Ranch and Pasatiempo add-ons "All for just $29.95!"; add-ons also sold separately as #70417 and #70448[^ref-36] |
+| Golf Pro Bundle | Fall 1998 | Windows 95 CD | Sierra Sports Golf Pro '98 with the Black Diamond Ranch and Pasatiempo add-ons "All for just $29.95!"; add-ons also sold separately as #70417 and #70448, $9.95 each[^ref-36] |
 
 The Dynamix wiki notes that the exact release dates of the three retail disks are unknown[^ref-25]. Sierra's fall 1997 advertisement for Black Diamond Ranch was still headed "The Exceptional Black Diamond Ranch Course is Coming to FPS: Golf" while asking readers to order it "today"[^ref-35]. In spring 1998, Sierra's catalogue advertised "Sierra Sports Golf 1.0— Plus Black Diamond Ranch & Pasatiempo Expansion Packs" as available now[^ref-30].
 
@@ -124,11 +124,11 @@ The Fall 1998 Golf Pro Bundle listing shows Black Diamond Ranch as #70417 and Pa
 
 ### Disc Labelling
 
-In 2021, a collector on the Vintage Computer Federation forums reported how the discs are labelled. The base game is marked "Vol.1 no.1", the Coeur d'Alene disk "Vol.1 no.3" and the Black Diamond Ranch disk "Vol.1 no.4". He then guessed that the Pasatiempo add-on was "no.2" ("I guess that's my 'no.2'")[^ref-3]. That Pasatiempo numbering is unconfirmed.
+In 2021, a collector on the Vintage Computer Federation forums reported how the discs are labelled. The base game is marked "Vol.1 no.1", the Coeur d'Alene disk "Vol.1 no.3" and the Black Diamond Ranch disk "Vol.1 no.4". The collector then guessed that the Pasatiempo add-on was "no.2" ("I guess that's my 'no.2'")[^ref-3]. That Pasatiempo numbering is unconfirmed.
 
 ## Legacy
 
-Sierra's catalogues and the Dynamix wiki list three retail add-on courses for Front Page Sports: Golf, and Sierra's download page added the free Sahalee course[^ref-25][^ref-23][^ref-30][^ref-31]. During 1998 Sierra marketed the base game as "Sierra Sports Golf 1.0" and "Golf Pro '98", and kept the add-on courses in its catalogue alongside it[^ref-30][^ref-31]. In fall 1998 Sierra bundled Golf Pro '98 with the Black Diamond Ranch and Pasatiempo add-ons, and announced that its next golf game, PGA Championship Golf 1999 Edition, would include Sahalee, "site of the 80th PGA Championship"[^ref-36]. A 2001 Sierra Sports course page for "PGA Golf -- Championship Edition" still offered course videos for Black Diamond Ranch, "Couer d'Alene Resort Golf Course", Pasatiempo and Sahalee alongside the Prince Course and the Pete Dye Golf Club[^ref-38]. A collector writing in 2021 said he had found almost no information on the add-ons online[^ref-3].
+Sierra's catalogues and the Dynamix wiki list three retail add-on courses for Front Page Sports: Golf, and Sierra's download page added the free Sahalee course[^ref-25][^ref-23][^ref-30][^ref-31]. During 1998 Sierra marketed the base game as "Sierra Sports Golf 1.0" and "Golf Pro '98", and kept the add-on courses in its catalogue alongside it[^ref-30][^ref-31]. In fall 1998 Sierra bundled Golf Pro '98 with the Black Diamond Ranch and Pasatiempo add-ons, and announced that its next golf game, PGA Championship Golf 1999 Edition, would include Sahalee, "site of the 80th PGA Championship"[^ref-36]. A 2001 Sierra Sports course page for "PGA Golf -- Championship Edition" still offered course videos for Black Diamond Ranch, "Couer d'Alene Resort Golf Course", Pasatiempo and Sahalee alongside the Prince Course and the Pete Dye Golf Club[^ref-38]. A collector writing in 2021 reported finding almost no information on the add-ons online[^ref-3].
 
 ### Collections
 
@@ -143,7 +143,7 @@ Sierra's catalogues and the Dynamix wiki list three retail add-on courses for Fr
 - The free Sahalee add-on was distributed by Sierra as sahalee.exe; the original Sierra download page survives only as a Wayback Machine capture[^ref-23].
 
 **Manuals & Extras**
-- No manual or extras specific to the add-on disks have been located.
+- No manual specific to the add-on disks has been located. The base game's manual says add-on courses "are available through software retailers" and names Coeur d'Alene as the first, with Black Diamond Ranch next[^ref-47].
 
 ## See Also
 
@@ -166,7 +166,7 @@ Sierra's catalogues and the Dynamix wiki list three retail add-on courses for Fr
 ## References
 
 [^ref-1]: [Wikipedia – Front Page Sports: Golf](https://en.wikipedia.org/wiki/Front_Page_Sports:_Golf) – base game: developed by Headgate Studios, published by Sierra On-Line, released 1997; TrueSwing; Pete Dye Golf Club and Prince Course
-[^ref-3]: [VCF Forum – Front Page Sports Golf Add on courses (Vol.1 no.2 specifically)](https://forum.vcfed.org/index.php?threads/front-page-sports-golf-add-on-courses-vol-1-no-2-specifically.1227038/) – Overmann, 2 October 2021: disc labels Vol.1 no.1/no.3/no.4, guess that Pasatiempo is no.2, scarcity of information
+[^ref-3]: [VCF Forum – Front Page Sports Golf Add on courses (Vol.1 no.2 specifically)](https://forum.vcfed.org/index.php?threads/front-page-sports-golf-add-on-courses-vol-1-no-2-specifically.1227038/) – collector's post, 2 October 2021: disc labels Vol.1 no.1/no.3/no.4, guess that Pasatiempo is no.2, scarcity of information
 [^ref-16]: [Sierra On-Line – Front Page Sports: Golf (February 1997, Wayback Machine)](https://web.archive.org/web/19970216055215/http://www.sierra.com/entertainment/golf/) – base courses, TrueSwing, twelve types of play; free Coeur d'Alene add-on disk, "a few thousand", "about 25 bucks each"
 [^ref-17]: [Computer Gaming World #158 (September 1997)](https://archive.org/details/Computer_Gaming_World_Issue_158) – FPS: Golf review: "So far, add-on courses include Coeur d'Alene and Black Diamond Ranch"; Sierra advertisement naming Coeur d'Alene
 [^ref-18]: [MobyGames – Front Page Sports: Golf - Add on Course: Black Diamond Ranch](https://www.mobygames.com/game/247557/front-page-sports-golf-add-on-course-black-diamond-ranch/) – 1997, Windows, Headgate Studios, Sierra On-Line; 18 holes of Florida's Black Diamond Ranch; Moby Score n/a
@@ -192,3 +192,9 @@ Sierra's catalogues and the Dynamix wiki list three retail add-on courses for Fr
 [^ref-39]: [InterAction Magazine, Issue 37 (Holiday 1998)](https://archive.org/details/inter-action-issue-37-holiday-1998) – designer profile of Vance Cook and Headgate Studios: left Access 1992, Salt Lake City, TrueSwing, "Sierra acquired Headgate in 1996"
 [^ref-40]: [Electronic Arts – Headgate Studios Team Joins EA (Business Wire, November 30, 2006; PDF)](https://s204.q4cdn.com/701424631/files/doc_news/2006/11/1/313912.pdf) – "Utah-based developer Headgate Studios, Inc."; "The development team will remain in Bountiful, Utah"
 [^ref-41]: [Wikipedia – Pasatiempo Golf Club](https://en.wikipedia.org/wiki/Pasatiempo_Golf_Club) – infobox: located in Pasatiempo, Santa Cruz County, California; established 1929 (tier 4; location only)
+[^ref-42]: [Sierra Buyer's Guide (Winter 1997) – Internet Archive, Retro Gaming Product Catalogs](https://archive.org/details/RetroGamingProductCatalogs) – "#83607 Coeur d'Alene Resort Course Add-On", $24.95, requires Front Page Sports: Golf
+[^ref-43]: [Sierra Buyer's Guide (Summer 1998) – Internet Archive, Retro Gaming Product Catalogs](https://archive.org/details/RetroGamingProductCatalogs) – Golf Pro '98 "(Formerly Front Page Sports: Golf)" with the Prince Course, Pete Dye Golf Club and Coeur d'Alene Resort Golf Course
+[^ref-44]: [Pasatiempo Golf Club – official site](https://www.pasatiempo.com/) – "designed by world-renowned golf architect Alister MacKenzie"
+[^ref-45]: [PC Gamer, issue 39 (August 1997) – Internet Archive](https://archive.org/details/pc-gamer-issue-039-august-1997) – p. 114, FPS: Golf review, Editors' Choice; Coeur d'Alene photo caption
+[^ref-46]: [GameFan Sports Network, issue 1 (Summer 1997) – Internet Archive](https://archive.org/details/gamefan-sports-network-issue-1-summer-1997) – FPS: Golf coverage: "The first course disk, the beautiful Coeur d'Alene, is already available"
+[^ref-47]: [Front Page Sports: Golf manual (1997) – Internet Archive](https://archive.org/details/Front_Page_Sports_Golf_Manual_1997) – add-on courses: Coeur d'Alene first, Black Diamond Ranch next; "available through software retailers"
