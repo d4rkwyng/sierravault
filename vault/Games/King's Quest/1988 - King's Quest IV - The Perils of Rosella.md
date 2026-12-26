@@ -10,7 +10,7 @@ series: King's Quest
 engine: AGI/SCI0
 protagonist: Princess Rosella
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-26'
 composer: [William Goldstein]
 description: 'King''s Quest IV: The Perils of Rosella (1988) is Roberta Williams''s
   fourth King''s Quest adventure, starring Princess Rosella. It introduced Sierra''s
@@ -19,7 +19,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest IV: The Perils of Rosella
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -45,13 +45,13 @@ The story begins directly where King's Quest III concluded, with King Graham's t
 
 The good fairy Genesta appears through Daventry's magic mirror, revealing that a magical fruit tree in the distant land of Tamir bears fruit once every hundred years that can cure any ailment. Genesta offers to transport Rosella to Tamir, but reveals her own crisis: the evil fairy Lolotte has stolen Genesta's life-giving talisman, and without it, her powers are fading.[^ref-7][^ref-8]
 
-Rosella accepts both quests. Disguised as a peasant girl, she must navigate the land of Tamir, complete three impossible tasks for Lolotte to gain access to the magical fruit, recover Genesta's talisman, and return home before her father dies, all within a single day.[^ref-8][^ref-9] The game's 35 characters draw on fairy tale and myth: the seven dwarfs, the ogre from Jack and the Beanstalk, a unicorn, Pan, Cupid, and three one-eyed witches modeled on the Graeae of Greek mythology.[^ref-11][^ref-18][^ref-48] The subtitle is inspired by the classic serial The Perils of Pauline, and Lolotte is modeled on the Wicked Witch of the West from The Wizard of Oz, complete with green skin and flying monkey bodyguards.[^ref-11]
+Rosella accepts both quests. Disguised as a peasant girl, she must navigate the land of Tamir, complete three impossible tasks for Lolotte to gain access to the magical fruit, recover Genesta's talisman, and return home before her father dies, all within a single day.[^ref-8][^ref-9] The game's 35 characters draw on fairy tale and myth: the seven dwarfs, the ogre from Jack and the Beanstalk, a unicorn, Pan, Cupid, and three one-eyed witches modeled on the Graeae of Greek mythology.[^ref-11][^ref-18][^ref-48] The subtitle "was sort of based on The Perils of Pauline," Williams said before release,[^ref-61] and Lolotte is modeled on the Wicked Witch of the West from The Wizard of Oz, complete with green skin and flying monkey bodyguards.[^ref-11]
 
 ## Gameplay
 
 ### Interface and Controls
 
-King's Quest IV was the last entry in the series to utilize a text parser for player interaction, requiring players to type commands such as "look," "take," and "talk to" rather than point-and-click selections.[^ref-12] The SCI version introduced mouse support for character movement, though commands still required keyboard input. The manual lists 100 sample verbs the parser understands, including specialized actions like "bridle," "tickle," and "polish."[^ref-13]
+King's Quest IV was the last new King's Quest to use a text parser (the [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|1990 remake of the first game]] kept one), requiring players to type commands such as "look," "take," and "talk to" rather than point-and-click selections.[^ref-12] The SCI version introduced mouse support for character movement, though commands still required keyboard input. The manual lists 100 sample verbs the parser understands, including specialized actions like "bridle," "tickle," and "polish."[^ref-13]
 
 Unlike the AGI version where typing did not pause the game, the SCI version pauses action during text entry, providing a more forgiving experience during time-sensitive sequences.[^ref-14] Players navigate Princess Rosella through Tamir's environments, interacting with characters and objects to solve puzzles and advance the story.
 
@@ -61,7 +61,7 @@ Like King's Quest III before it, the game runs on a real-time clock: its story c
 
 The world design follows a geographic pattern where safety generally lies to the west (beaches and meadows) while danger increases to the east (forests and mountains). Lolotte's fortress crowns the eastern mountains, providing the climactic location.[^ref-17]
 
-Roberta Williams put the game at "about 95" rooms, adding that "it actually has more" because the graphics for each room were redrawn for the night scenes.[^ref-5] The Official Book of King's Quest counts about 30 rooms with moonlight versions of their daylight art.[^ref-18] Players can complete the main quests in different orders, with Lolotte demanding three items in sequence: a unicorn, the magic hen that lays golden eggs, and Pandora's Box.[^ref-8]
+Roberta Williams put the game at "about 95" rooms, adding that "it actually has more" because the graphics for each room were redrawn for the night scenes.[^ref-5] The Official Book of King's Quest counts about 30 rooms with moonlight versions of their daylight art.[^ref-18] Lolotte demands three items, one at a time: a unicorn, the magic hen that lays golden eggs, and Pandora's Box.[^ref-8]
 
 ### Puzzles and Mechanics
 
@@ -82,7 +82,7 @@ King's Quest IV received critical acclaim upon release, with Computer & Video Ga
 
 The Amiga version earned strong reviews averaging 82% across seven publications, including Datormagazin's 9/10 and CU Amiga's 85%.[^ref-24] King's Quest IV won "Best Adventure or Fantasy/Role-Playing Program" at the Software Publishers Association's 1989 awards.[^ref-46][^ref-47]
 
-Computer Gaming World's Scorpia was far cooler. Her review was full of adjectives like "exasperating," "irritating," "tedious," and "boring," and it concluded that "it's a matter of personal taste."[^ref-6] Her review, "Hints and Harangues for 'Rosella'" in the December 1988 issue, also summed the game up this way: "Bottom line: Excellent graphics, good music, uneven puzzles, and deliberate pace."[^ref-55]
+Computer Gaming World's Scorpia was far cooler. Her review used words like "exasperating," "tedious," and "boring," and it concluded that "it's a matter of personal taste."[^ref-6] Her review, "Hints and Harangues for 'Rosella'" in the December 1988 issue, also summed the game up this way: "Bottom line: Excellent graphics, good music, uneven puzzles, and deliberate pace."[^ref-55]
 
 ### Modern Assessment
 
@@ -103,9 +103,9 @@ HowLongToBeat data from 32 players puts the average completion time at about fou
 
 Roberta Williams conceived King's Quest IV specifically to feature a female protagonist, believing that "men and boys would accept a female heroine and think it was okay. Then, possibly the women and girls would notice it and become attracted to it."[^ref-26] Corporate concerns at Sierra questioned whether a female lead was viable, but testing revealed male players cared more about story and puzzles than protagonist gender.[^ref-12]
 
-Before release, word leaked that King Graham might die in the game, prompting fans to write letters pleading with Roberta Williams to save him.[^ref-12] Williams herself grew attached to Rosella, describing the character as "a part of me that's coming out" who is "sometimes delicate, but she's strong, knows what she wants, she's not afraid to do what she has to do."[^ref-26]
+Before release, word leaked that King Graham might die in the game, prompting fans to write letters pleading with Roberta Williams to save him.[^ref-12] Williams herself grew attached to Rosella, describing the character as "a part of me that's coming out" and adding: "Sometimes she's delicate, but she's strong, knows what she wants, she's not afraid to do what she has to do."[^ref-26]
 
-The decision to animate female movement differently became an unexpected creative challenge. "And girls die differently. I discovered lots of these things, like the way she falls, which has to be different from the way a guy falls," Williams said at the time.[^ref-6] In a later recollection, printed in the 1997 King's Quest Collection Series manual, she added, "Having the woman die bothered me more than I expected."[^ref-54][^ref-46]
+The decision to animate female movement differently became an unexpected creative challenge. "And girls die differently. I discovered a lot of these things, like the way she falls, which has to be different from the way a guy falls," Williams said at the time.[^ref-61] In a later recollection, printed in the 1997 King's Quest Collection Series manual, she added, "Having the woman die bothered me more than I expected."[^ref-54][^ref-46]
 
 ### Production
 
@@ -141,7 +141,7 @@ Sound card support transformed PC gaming audio. In Ken Williams's own account in
 ### Technical Specifications
 
 **SCI Version (DOS):**[^ref-20]
-- **System:** DOS 2.11, Intel 80286, 512 KB RAM
+- **System:** DOS 2.11 and 512 KB RAM. MobyGames gives an 8088/8086 as the minimum processor and DOS Days an 80286;[^ref-20][^ref-60] Sierra's newsletter promised "enhanced animation" on a fast 80286 or 80386[^ref-61]
 - **Graphics:** Hercules monochrome, CGA or EGA
 - **Audio:** PC speaker, Tandy, AdLib, CMS, Disney Sound Source, IBM Music Feature Card and Roland MT-32
 - **Media:** 9 x 5.25" 360 KB disks or four 3.5" 720 KB (DD) disks; a later release came on 8 x 5.25" 360 KB disks or four 3.5" 720 KB disks
@@ -153,7 +153,7 @@ A 1989 Sierra On-Line-credited feature in Computer Game Strategy magazine gave t
 
 King's Quest IV was uniquely released in both AGI and SCI versions simultaneously—the only Sierra game to do so.[^ref-3][^ref-20][^ref-27]
 
-**North American Release Date:** HowLongToBeat and The Cutting Room Floor both give 16 August 1988,[^ref-21][^ref-43] while Sierra Gamers gives 23 September 1988[^ref-25] and MobyGames lists a DOS release dated 1988-09-23.[^ref-4]
+**North American Release Date:** HowLongToBeat and The Cutting Room Floor both give 16 August 1988,[^ref-21][^ref-43] while Sierra Gamers gives 23 September 1988[^ref-25] and MobyGames lists a DOS release dated 1988-09-23.[^ref-4] The August date is hard to square with Al Lowe's account of the team still finishing the game in September,[^ref-6] and Sierra's own King's Quest Collection manual dates the game to September 1988.[^ref-54]
 
 **SCI Versions:**
 
@@ -194,17 +194,17 @@ King's Quest IV was uniquely released in both AGI and SCI versions simultaneousl
 
 ### Commercial Impact
 
-King's Quest IV achieved remarkable commercial success, selling 100,000 copies in its first two weeks.[^ref-6][^ref-23] Jimmy Maher adds that "Sales of the game may ultimately have reached as high as 500,000 copies."[^ref-6] In a 2023 interview, Roberta Williams said the game "sold twice as much as the prior three."[^ref-38] From KQ4 onward, the series consistently sold 300,000-400,000 copies per game in the United States alone, according to PC Data.[^ref-39] GameSpot named King's Quest IV one of the "15 Most Influential Games of All Time," noting it "marked a dramatic increase in the series' commercial success."[^ref-39]
+King's Quest IV achieved remarkable commercial success, selling 100,000 copies in its first two weeks.[^ref-6][^ref-23] Jimmy Maher adds that "Sales of the game may ultimately have reached as high as 500,000 copies."[^ref-6] In a 2023 interview, Roberta Williams said the game "sold twice as much as the prior three."[^ref-38] From KQ4 onward, the series sold 300,000-400,000 copies per game in the United States alone, according to PC Data.[^ref-39] GameSpot named King's Quest IV one of the "15 Most Influential Games of All Time," noting it "marked a dramatic increase in the series' commercial success."[^ref-39]
 
-This success helped propel Sierra's October 6, 1988 initial public offering, where 1.4 million shares were issued at $9 per share; the stock approached $20 within a year.[^ref-5][^ref-6]
+Al Lowe recalled that the game "was going to be the flagship product for the company when we went public."[^ref-6] In Sierra's initial public offering on October 6, 1988, 1.4 million shares were issued at $9 per share; the stock approached $20 within a year.[^ref-5][^ref-6]
 
 ### Industry Influence
 
-King's Quest IV was one of the first games to support sound cards, and Sierra ran promotions encouraging players to buy them and became a reseller of AdLib and Roland cards.[^ref-47] TV Tropes goes further, saying the game made sound cards "a must-have for PC gamers" and that the AdLib and Roland MT-32 became de facto standards for game music.[^ref-29] Sierra's demographics revealed that fully one quarter of their players were women or girls, with King's Quest specifically reaching 40 percent female players, directly contradicting industry assumptions that women were "not a viable market."[^ref-6]
+King's Quest IV was one of the first games to support sound cards, and Sierra ran promotions encouraging players to buy them and became a reseller of AdLib and Roland cards.[^ref-47] TV Tropes goes further, saying the game made sound cards "a must-have for PC gamers" and that the AdLib and Roland MT-32 became de facto standards for game music.[^ref-29] Sierra's demographics revealed that fully one quarter of their players were women or girls, and for King's Quest the figure rose as high as 40 percent. Bruce Davis of Mediagenic, by contrast, declared that women and girls were "not a viable market" for games.[^ref-6]
 
 Ron Gilbert, designer of numerous LucasArts adventures, told GameSpot that seeing King's Quest while he was working on Maniac Mansion showed him how simple visuals could let core gameplay shine through: "What dawned on me when I saw King's Quest was how simple it was... The backgrounds were very, very simple." GameSpot places this comment before its discussion of the fourth game, so it concerns the series' earlier, simpler look rather than King's Quest IV itself.[^ref-39]
 
-Roberta Williams later reflected: "Of all the King's Quests, I think that one is the strongest in my mind, partly because it has a female protagonist... I really think King's Quest IV with Rosella really did open up that. It really opened up everybody's eyes like 'Girls like to play computer games too.'"[^ref-38]
+In a 2023 interview Roberta Williams said that of all the King's Quests, "I think that one is the strongest in my mind, partly because it has a female protagonist." On publishers who showed only boys in their adverts, she said: "I really think King's Quest IV with Rosella really did open up that. It really opened up everybody's eyes like 'Girls like to play computer games too.'"[^ref-38]
 
 ### Remakes
 
@@ -212,7 +212,7 @@ Roberta Williams later reflected: "Of all the King's Quests, I think that one is
 
 **[[2021 - King's Quest IV Retold|King's Quest IV Retold]]** by DrSlash, released May 5, 2021, is a point-and-click fan remake. It keeps the original 320x200 EGA graphics, a deliberate choice to avoid the "blurry" results of many earlier EGA-to-VGA conversions[^ref-42]. The remake combines Roland MT-32 music, Apple IIGS sound effects, and Amiga environmental sounds, while optionally removing dead ends and the game's time limit (which the King's Quest Omnipedia calls "the 4 hours time limit")[^ref-42]. The frustrating troll caves received new backgrounds replacing the original pitch-black screens[^ref-42]. On 29 November 2025, Magic Quest Entertainment released *King's Quest IV Retold VGA + Talkie*, a standalone version made with DrSlash's blessing that swaps in 256-colour graphics and adds voices. Its authors acknowledge "the controversies that surrounded this experiment by its earlier release"[^ref-30].
 
-**Unicorn Tales** is a 3D fan remake still in development. A December 2025 update reported that all assets for the game's introduction were complete, with a possible teaser to follow.[^ref-31]
+**Unicorn Tales** is a 3D fan remake that entered beta testing in November 2026.[^ref-58] In a December 7, 2026 update the team said that "all of the missing assets for the game are finally done" and that bugs were still being worked out.[^ref-59] A year earlier it had finished the assets for the introduction.[^ref-31]
 
 ### The King's Quest Companion
 
@@ -223,11 +223,11 @@ The book became an important part of King's Quest canon—facts from the Compani
 ### Easter Eggs and Unused Content
 
 **Easter Eggs:**[^ref-10][^ref-14]
-- **"beam me"** (AGI only, removed v2.2+) - After defeating Lolotte, typing this in the corridor outside the prison cell teleports Rosella to a Star Trek-inspired spaceship where members of the development team appear, including Vu Nguyen, Chris Hoyt, John Hamilton, Teresa Baker, and Ken Koch[^ref-8][^ref-14]
-- **"rap kq"** (AGI only) - After defeating Lolotte, typing this back in the prison cell makes Rosella dance while a rap about the game's development appears, referring to Roberta Williams as "the Bert"[^ref-8][^ref-14]
-- **"pirate"** (AGI only) - At copy protection, debug mode (Alt+D) + "pirate" displays a jolly pirate picture while "Drunken Sailor" plays[^ref-8]
+- **"beam me"** (AGI only, removed v2.2+) - After defeating Lolotte, typing this in the corridor outside the prison cell teleports Rosella to a Star Trek-inspired spaceship where members of the development team appear, including Vu Nguyen, Chris Hoyt, John Hamilton, Teresa Baker, and Ken Koch[^ref-62][^ref-14]
+- **"rap kq"** (AGI only) - After defeating Lolotte, typing this back in the prison cell makes Rosella dance while a rap about the game's development appears, referring to Roberta Williams as "the Bert"[^ref-62][^ref-14]
+- **"pirate"** (AGI only) - At copy protection, debug mode (Alt+D) + "pirate" displays a jolly pirate picture while "Drunken Sailor" plays[^ref-62]
 - **Whale Bottle Note** - Inside the whale there is a bottle holding a note on which "many questions of troubled adventurers are written"[^ref-10]
-- **Profanity Response** - Swear words yield different responses: SCI suggests buying Leisure Suit Larry; AGI responds "You were raised better than that!"[^ref-10][^ref-37]
+- **Profanity Response** - Swear words yield different responses: SCI suggests buying Leisure Suit Larry; AGI responds "You were raised better than that!"[^ref-10][^ref-62]
 - **Dennis Jonathan** - The parser accepts "dennis" as a synonym for "wear" and "jonathan" for "crown", so "dennis jonathan" puts on the crown. A Dennis Jonathan worked in Sierra's customer service team at the time but is not in the game's credits[^ref-43]
 
 **Trivia:**
@@ -326,7 +326,6 @@ Rosella returned in King's Quest VII: The Princeless Bride. Edgar appears in tha
 [^ref-33]: [Steam - King's Quest Collection](https://store.steampowered.com/app/10100/Kings_Quest_Collection/) – 7-game collection availability
 [^ref-35]: [ScummVM Wiki - King's Quest IV](https://wiki.scummvm.org/index.php?title=King%27s_Quest_IV) – Compatibility since ScummVM 0.10.0 (AGI) and 1.2.0 (SCI)
 [^ref-36]: [Sierra Help Pages - King's Quest Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/KingsQuestUpdates.html) – KQ4FIX patch and technical support
-[^ref-37]: [VGFacts - King's Quest IV Trivia](https://www.vgfacts.com/game/kingsquestivtheperilsofrosella/) – "beam me" and "rap kq" easter egg details
 [^ref-38]: [Time Extension - Roberta and Ken Williams Interview, page 2](https://www.timeextension.com/features/interview-roberta-and-ken-williams-on-how-colossal-cave-led-to-a-life-of-adventure?page=2) – KQ4 sold 2x prior three games, internal opposition to female protagonist, Roberta's personal connection
 [^ref-39]: [GameSpot - 15 Most Influential Games](https://web.archive.org/web/20050525130158/http://gamespot.com/gamespot/features/pc/most_influential/p13.html) – 300K-400K copies per game (PC Data), Ron Gilbert quote on KQ influence
 [^ref-40]: [King's Quest Omnipedia - The King's Quest Companion](https://kingsquest.fandom.com/wiki/The_King%27s_Quest_Companion) – Official novelization, Chapter 8 KQ4 from Valanice perspective, Roberta Williams endorsement
@@ -346,3 +345,8 @@ Rosella returned in King's Quest VII: The Princeless Bride. Edgar appears in tha
 [^ref-55]: [Computer Gaming World, December 1988 (issue 54)](https://archive.org/details/Computer_Gaming_World_Issue_54) – Scorpia, "King's Quest IV: Hints and Harangues for 'Rosella'", pp. 19-20: install size and "Bottom line" verdict
 [^ref-56]: [MobyGames - Leisure Suit Larry III trivia](https://www.mobygames.com/game/412/leisure-suit-larry-iii-passionate-patti-in-pursuit-of-the-pulsat/trivia/) – Rosella on a set at the end of the game, climbing on the whale's tongue
 [^ref-57]: [Wikipedia - King's Quest IV](https://en.wikipedia.org/wiki/King%27s_Quest_IV) – Unofficial remakes released in 2021 and 2025
+[^ref-58]: [Unicorn Tales – The Perils of Rosella is in beta testing!](https://unicorntales.org/kq4-perilsofrosella-remake/forum/thread-171.html) – posted November 13, 2026
+[^ref-59]: [Unicorn Tales – Holiday Update 2026](https://unicorntales.org/kq4-perilsofrosella-remake/forum/thread-173.html) – posted December 7, 2026; missing assets done, beta-testing bugs remain
+[^ref-60]: [MobyGames – King's Quest IV specs](https://www.mobygames.com/game/129/kings-quest-iv-the-perils-of-rosella/specs/) – DOS: Intel 8088/8086 minimum, 512 KB
+[^ref-61]: [Sierra newsletter, winter 1988 (PDF, Museum of Computer Adventure Game History)](https://www.mocagh.org/sierra/sierranews-winter88.pdf) – pre-release Roberta Williams interview (Perils of Pauline, animating Rosella); enhanced animation on 80286/80386
+[^ref-62]: [Sierra Chest – King's Quest IV Easter eggs](https://sierrachest.com/index.php?a=games&id=4&fld=eggs) – "beam me," "rap kq," "pirate," profanity replies in AGI and SCI

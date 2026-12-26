@@ -90,7 +90,7 @@ Blocks also work against the jailers. "If you kick a block into a Turnkey, you'l
 
 ### Contemporary Reviews
 
-ROM Magazine's report from the Summer Consumer Electronics Show (vol. 1 no. 7, which the Internet Archive dates to August 1984) singled out WizMath among Sierra's new Wizard of Id educational games. The writer said the line had "good graphics and gameplay" and that "One that impressed me was 'Wizard of ID'S Wizmath' which makes addition through algebra more enjoyable."[^ref-30]
+ROM Magazine, a Canadian magazine for Atari 8-bit computers, covered Sierra's "whole new line of Atari games" in its report from the Summer Consumer Electronics Show (vol. 1 no. 7, which the Internet Archive dates to August 1984) and singled out WizMath among the Wizard of Id educational games. No Atari release of WizMath is known.[^ref-30][^ref-22] The writer said the line had "good graphics and gameplay" and that "One that impressed me was 'Wizard of ID'S Wizmath' which makes addition through algebra more enjoyable."[^ref-30]
 
 ### Modern Assessment
 
@@ -109,7 +109,7 @@ On My Abandonware, user Olddantrucker recalled: "I played this at age 5 when Dad
 
 ### Origins
 
-Sydney Development Corporation was a Vancouver-based software company, founded in 1978, that moved from business software into publishing and developing microcomputer games; it filed for bankruptcy on 23 May 1989.[^ref-27] It had already worked with Sierra on a Johnny Hart license. B.C.'s Quest for Tires (1983), based on Hart's B.C. strip, was developed by Sydney and published by Sierra.[^ref-24]
+Sydney Development Corporation was a Vancouver-based software company, founded in 1978, that moved from business software into publishing and developing microcomputer games; it filed for bankruptcy on 23 May 1989.[^ref-27] *Computer Entertainer* reported in November 1985 that Sydney, the designer of WizMath and WizType among others, had decided to leave the home entertainment market.[^ref-36] It had already worked with Sierra on a Johnny Hart license. B.C.'s Quest for Tires (1983), based on Hart's B.C. strip, was developed by Sydney and published by Sierra.[^ref-24]
 
 The licensing agreement was announced in New York on July 28, 1983. *The Logical Gamer* reported that it brought Sydney an initial $1 million in royalty advances and called for at least eight programs within a year and a half, WizMath among them.[^ref-33]
 
@@ -154,7 +154,7 @@ In versions that include it, Floor 13 lets players build their own games. The Ap
 
 ### Technical Issues
 
-The MobyGames reviewer complained that the game "doesn't let you advance a floor automatically after you solve enough equations. You have to restart the game to get to the elevator again."[^ref-2] The manuals, however, say a player can exit a cell to the left at any time to return to the elevator, and the Apple II reference card lists a key that "Returns to elevator from a cell."[^ref-12][^ref-23]
+The MobyGames reviewer complained that the game "doesn't let you advance a floor automatically after you solve enough equations. You have to restart the game to get to the elevator again."[^ref-2] The ColecoVision and Apple II manuals, however, say a player can exit a cell to the left at any time to return to the elevator, and the Apple II reference card lists a key that "Returns to elevator from a cell."[^ref-12][^ref-23]
 
 ### Version History
 
@@ -166,7 +166,7 @@ The MobyGames reviewer complained that the game "doesn't let you advance a floor
 
 Note: PriceCharting lists a release date of January 1, 1983 for the ColecoVision version. MobyGames, Sierra Chest, and IGDB all give 1984, and the packaging is copyrighted 1984.[^ref-6][^ref-2][^ref-19][^ref-16][^ref-23]
 
-An Adam version may also have been sold in Canada. In October 1984 *Computer Entertainer* wrote that Coleco's Canadian arm "is marketing programs in Canada in the ADAM DataPack", WizMath and WizType among them, and that Coleco had made no move to sell them in the United States.[^ref-34] No other evidence of that release has been found.
+An Adam version may also have been sold in Canada. In October 1984 *Computer Entertainer* wrote that Coleco's Canadian arm "is marketing programs in Canada in the ADAM DataPack", WizMath and WizType among them, and that, as far as it knew, Coleco's American arm had not moved to sell them in the United States.[^ref-34] No other evidence of an Adam WizMath has been found.
 
 ### Easter Eggs and Trivia
 
@@ -243,3 +243,4 @@ WizMath and WizType are the only two Wizard of Id educational games known to hav
 [^ref-33]: [The Logical Gamer, September 1983](https://archive.org/details/logical_gamer_sep83) – Sydney and Sierra licensing agreement announced July 28 in New York; $1 million in royalty advances; list of planned titles
 [^ref-34]: [Computer Entertainer, October 1984 (vol. 3 no. 7)](https://archive.org/details/computer-entertainer-3-7) – "New ADAM Programs in Canada": WizType and WizMath on Adam DataPack from Coleco Canada
 [^ref-35]: [Compute!'s Gazette, issue 17 (November 1984)](https://archive.org/details/computes-gazette-issue-17-november-1984) – mail-order advertisement listing "Wiz Math (D)" at $23
+[^ref-36]: [Computer Entertainer, November 1985 (vol. 4 no. 8)](https://archive.org/details/computer-entertainer-4-8) – "SYDNEY Abandons Entertainment Market"

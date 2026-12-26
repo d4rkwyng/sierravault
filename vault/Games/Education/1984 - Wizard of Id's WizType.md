@@ -131,7 +131,7 @@ WizType was developed by Sydney Development Corp. and published by Sierra.[^ref-
 
 According to MobyGames, a ColecoVision/ADAM version of WizType was planned but never released.[^ref-2] The plan dates to 1983. *Computer Entertainer* listed Coleco among the systems in September,[^ref-33] and *Video Games* wrote in December that "hopefully" WizType would be the first independent product for Coleco's new Adam computer.[^ref-32] Computer Games repeated the claim in February 1984, without the "hopefully".[^ref-29]
 
-One period report suggests that an Adam version did reach shops in Canada. In October 1984 *Computer Entertainer* wrote that Coleco's Canadian arm "is marketing programs in Canada in the ADAM DataPack", WizType and WizMath among them, and that Coleco had made no move to sell them in the United States.[^ref-40] No other evidence of that release has been found.
+Period reports suggest that the Adam version was at least finished. In October 1984 *Computer Entertainer* wrote that Coleco's Canadian arm "is marketing programs in Canada in the ADAM DataPack", WizType and WizMath among them, and that, as far as it knew, Coleco's American arm had not moved to sell them in the United States.[^ref-40] In May 1985 the newsletter reported that Sydney had WizType ready for packaging on the Adam but was waiting to see how its *Best of B.C.* sold before committing to more Adam programs.[^ref-41] A month later it reviewed WizType on Adam data pack and recommended it, while listing it as a pre-order in its own mail-order form.[^ref-42] *Expandable Computer News*, an Adam newsletter, wrote that summer that Sydney was "supposed to be shipping" it.[^ref-43] No firm proof has been found that copies reached buyers.
 
 ### Easter Eggs and Trivia
 
@@ -226,3 +226,6 @@ WizType is one of Sierra's early edutainment titles, released in the same year a
 [^ref-38]: [The Addison-Wesley Book of Atari Software 1985, pp. 146–147](https://archive.org/details/addison-wesley-atari-software-1985) – ratings; "probably the strongest software product of the genre"; 32K, disk, $35
 [^ref-39]: [Radio Shack Computer Catalog RSC-17 (1987)](https://archive.org/details/RSC-17_Computer_Catalog_1987_Radio_Shack_a) – "Wiz Type", $34.95, "Twenty typing levels to choose from"
 [^ref-40]: [Computer Entertainer, October 1984 (vol. 3 no. 7)](https://archive.org/details/computer-entertainer-3-7) – "New ADAM Programs in Canada": WizType and WizMath on Adam DataPack from Coleco Canada
+[^ref-41]: [Computer Entertainer, May 1985 (vol. 4 no. 2)](https://archive.org/details/computer-entertainer-4-2) – "ADAM Clarification": Sydney has WizType available for packaging for the Adam, weighing sales of Best of B.C.
+[^ref-42]: [Computer Entertainer, June 1985 (vol. 4 no. 3)](https://archive.org/details/computer-entertainer-4-3) – review of WizType on Adam "Digital data pack", Recommended; order form lists it at $23.00 as a pre-order
+[^ref-43]: [Expandable Computer News no. 9, July–August 1985 (PDF)](https://colecovisionadam.com/Coleco/adam/Documents/Newsletters/ECN/E.C.N.%20%2309%20-%20July-August%201985.pdf) – "Sydney Software is supposed to be shipping WIZTYPE"
