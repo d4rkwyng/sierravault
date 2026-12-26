@@ -527,7 +527,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## King's Quest
 
-- **1984** — [[1984 - King's Quest - Quest for the Crown|King's Quest: Quest for the Crown]] — Last Updated: 2026-12-14
+- **1984** — [[1984 - King's Quest - Quest for the Crown|King's Quest: Quest for the Crown]] — Last Updated: 2026-12-26
 - **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II: Romancing the Throne]] — Last Updated: 2026-12-09
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III: To Heir Is Human]] — Last Updated: 2026-12-07
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Last Updated: 2026-12-26

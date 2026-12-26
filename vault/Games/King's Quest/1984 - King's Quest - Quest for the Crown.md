@@ -11,19 +11,19 @@ series: King's Quest
 engine: AGI
 protagonist: Sir Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-26'
 description: 'King''s Quest: Quest for the Crown is a landmark adventure game, credited
-  with saving Sierra On-Line from the effects of the 1983 video game crash and considered
-  the start of the graphic adventure genre.'
+  with saving Sierra On-Line from the effects of the 1983 video game crash and with
+  setting the standard for the graphical adventure genre.'
 tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest: Quest for the Crown
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-King's Quest: Quest for the Crown is a landmark adventure game, credited with saving Sierra On-Line from the effects of the 1983 video game crash and considered the start of the graphic adventure genre[^ref-2].
+King's Quest: Quest for the Crown is a landmark adventure game, credited with saving Sierra On-Line from the effects of the 1983 video game crash[^ref-2]. The Strong Museum says it "set the standard for the graphical adventure game genre"[^ref-1].
 
 Originally commissioned by IBM to showcase their PCjr home computer and released in May 1984, the game introduced players to the kingdom of Daventry and protagonist Sir Graham, a brave knight tasked with recovering three stolen magical treasures to inherit the throne from the dying King Edward[^ref-3][^ref-4].
 
@@ -46,7 +46,7 @@ IEEE Spectrum has called it "the first animated 3D adventure game"[^ref-6].
 
 The original 1984 release told its story mainly through the manual, where the hero was Sir Grahame and three legendary treasures could end Daventry's troubles. Later releases renamed him Graham and expanded the manual's backstory, which the 1990 remake brought into the game itself; the summary below follows that expanded account.[^ref-2]
 
-The kingdom of Daventry faces ruin after King Edward was tricked three times by magical beings who stole its three magical treasures[^ref-2][^ref-9]. The magic mirror, which could foretell the future and help farmers plan planting, was taken by a powerful wizard who promised to bring King Edward an heir[^ref-10]. The enchanted shield, which protected its bearer from all harm, was stolen by a dwarf who promised to cure the dying queen[^ref-10]. The chest of gold, which was never empty, was stolen by Princess Dahlia of Cumberland, whom the king had rescued from wolves and taken into his castle[^ref-10]. The King's Quest Companion later expanded the tale: on the night before their wedding she stole the chest, turned back into a witch and flew off on her broom[^ref-49].
+The kingdom of Daventry faces ruin after King Edward was tricked three times by magical beings who stole its three magical treasures[^ref-2][^ref-9]. The magic mirror, which could foretell the future and help farmers plan planting, was taken by a powerful wizard who promised to bring King Edward an heir[^ref-10]. The enchanted shield, whose bearer was "always victorious in battles", was stolen by a dwarf who promised to cure the dying queen[^ref-10]. The chest of gold, which was never empty, was stolen by Princess Dahlia of Cumberland, whom the king had rescued from wolves and taken into his castle[^ref-10]. The King's Quest Companion later expanded the tale: on the night before their wedding she stole the chest, turned back into a witch and flew off on her broom[^ref-49].
 
 The aging King Edward, without an heir and near death, summons his bravest knight, Sir Graham, and charges him with recovering these artifacts[^ref-2][^ref-4]. Success in this quest would prove Graham worthy of the crown. Graham's journey takes him past a bridge guarded by a troll[^ref-51], up to the Land of the Clouds to recover the chest of gold, underground among leprechauns to retrieve the shield, and to a dragon that he must outwit to get back the mirror[^ref-2]. Along the way, he encounters characters drawn from classic fairy tales including Rumplestiltskin, leprechauns, a fairy godmother, and creatures from folklore and legend[^ref-11].
 
@@ -56,7 +56,7 @@ The aging King Edward, without an heir and near death, summons his bravest knigh
 
 King's Quest employs a hybrid interface combining keyboard-controlled character movement with text parser commands for actions[^ref-4]. Players use arrow keys or joystick to guide Sir Graham around each scene in real time, positioning him near objects or characters before typing simple verb-noun commands such as "Take a carrot," "Kill the troll," or "Look at the river"[^ref-51]. This represented a significant departure from earlier text adventures and illustrated adventure games, where interaction was purely text-based.
 
-The game pioneered animated interaction between the player's avatar and the environment. Graham could disappear behind trees, duck behind rocks, climb trees, swim lakes and enter buildings[^ref-26][^ref-51]. COMPUTE! magazine observed: "The three-dimensional quality makes it seem like Sir Grahame is moving through an animated cartoon"[^ref-14]. Roberta Williams recalled: "People were amazed you could walk around these detailed screens, behind trees and in front of rocks"[^ref-10].
+The player's character interacts with an animated environment. Graham could disappear behind trees, duck behind rocks, climb trees, swim lakes and enter buildings[^ref-26][^ref-51]. COMPUTE! magazine observed: "The three-dimensional quality makes it seem like Sir Grahame is moving through an animated cartoon"[^ref-14]. Roberta Williams recalled: "People were amazed you could walk around these detailed screens, behind trees and in front of rocks"[^ref-10].
 
 ### Structure and Progression
 
@@ -68,7 +68,7 @@ The order in which players solve puzzles and find locations is restricted only b
 
 The design philosophy emphasizes exploration and experimentation. IBM specifically asked "that puzzles have multiple solutions, that there be many different possible paths through the game"[^ref-3]. COMPUTE! noted that there are several solutions to each puzzle, and "the more innovative and peaceful Sir Grahame is, the more points he gets"[^ref-51].
 
-One puzzle achieved particular notoriety—the gnome's name riddle. Players encounter a gnome who offers three chances to guess his name, with the hint "Sometimes it is wise to think backwards"[^ref-12]. The solution requires applying a backwards alphabet cipher (A=Z, B=Y, etc.) to "Rumplestiltskin," producing the answer "Ifnkovhgroghprm"[^ref-11]. Designer Roberta Williams later acknowledged: "I received a LOT of letters about the old gnome's name. In retrospect, it was an awfully nasty puzzle (using a backwards alphabet to spell Rumpelstiltskin), but that was a typical 'advanced' puzzle in those days. At least you had an alternate path to win the game if you couldn't figure it out"[^ref-10].
+One puzzle achieved particular notoriety—the gnome's name riddle. Players encounter a gnome who offers three guesses at his name[^ref-40], with the hint "Sometimes it is wise to think backwards"[^ref-12]. The solution requires applying a backwards alphabet cipher (A=Z, B=Y, etc.) to "Rumplestiltskin," producing the answer "Ifnkovhgroghprm"[^ref-11]. Designer Roberta Williams later acknowledged: "I received a LOT of letters about the old gnome's name. In retrospect, it was an awfully nasty puzzle (using a backwards alphabet to spell Rumpelstiltskin), but that was a typical 'advanced' puzzle in those days. At least you had an alternate path to win the game if you couldn't figure it out"[^ref-10].
 
 Random encounters with hostile creatures—a thieving dwarf, an ogre, a witch, and a wolf—add tension and unpredictability[^ref-11]. These enemies appear semi-randomly in specific rooms, requiring quick reflexes or strategic item use to survive. Graham can die from hazards such as drowning or falling, the game supports only a single saved game, and crucial items can be stolen, leaving the game unwinnable[^ref-2].
 
@@ -93,7 +93,7 @@ Modern retrospectives acknowledge the game's historical importance while noting 
 **Ratings:**
 - MobyGames: 6.9 MobyScore, 69% critics (20 ratings), 3.5/5 players (196 ratings)[^ref-8]
 - GOG: 4.1/5 (42 reviews)[^ref-23]
-- Steam: Very Positive (87%, 334 reviews)[^ref-24]
+- Steam: Very Positive (87%, 335 reviews as of December 26, 2026)[^ref-24]
 - Adventure Gamers: 3/5 stars[^ref-21]
 - HowLongToBeat: 60% user rating, 2½ hours main story[^ref-25]
 
@@ -105,11 +105,11 @@ In late 1982, about a year before the PCjr was announced in November 1983, IBM a
 
 Sierra co-founder Ken Williams and programmer [[Jeff Stephenson]] pitched the concept during meetings at IBM's Boca Raton offices in Florida. According to historian Jimmy Maher, "the most important proposal, the biggest in the history of Sierra On-Line and one which would change adventure gaming forever, was made up on the fly, drawn up on the back of a napkin during a pause in the proceedings"[^ref-3].
 
-IBM demanded secrecy about the project; Sierra referred to it as "BFC" in documents and never saw a PCjr before launch, instead using modified IBM PCs, according to Wikipedia[^ref-2]; the Official Book of King's Quest instead says "IBM supplied the company with a prototype Junior"[^ref-26]. King's Quest was first shown to the public at the Winter Consumer Electronics Show in January 1984[^ref-2]. Creative Computing's report on the games at that show, published in May 1984, said of Sierra: "Their co-founder, Roberta Williams, has come up with yet another adventure game (she's done five). This one's called King's Quest, which has animation, enhanced graphics and sound, and simulated 3-D screens. The program accepts entire sentences, and the game is replayable since there are two ways to solve each challenge"[^ref-59].
+IBM demanded secrecy about the project, and Sierra referred to it as "BFC" in documents, according to Wikipedia[^ref-2]. Sources disagree about the hardware. COMPUTE! reported in February 1985 that "IBM supplied Sierra with a prototype Junior"[^ref-51], and the 1988 Official Book of King's Quest says the same[^ref-26]; Wikipedia says Sierra never saw a PCjr before launch and used modified IBM PCs[^ref-2]. King's Quest was first shown to the public at the Winter Consumer Electronics Show in January 1984[^ref-2]. Creative Computing's report on the games at that show, published in May 1984, said of Sierra: "Their co-founder, Roberta Williams, has come up with yet another adventure game (she's done five). This one's called King's Quest, which has animation, enhanced graphics and sound, and simulated 3-D screens. The program accepts entire sentences, and the game is replayable since there are two ways to solve each challenge"[^ref-59].
 
 ### Production
 
-COMPUTE! and the Official Book both date IBM's request to "a year before the PCjr was announced"[^ref-51][^ref-26]; the PCjr projects as a whole were given the code-name "Project Siesta"[^ref-3]. COMPUTE! magazine reported the game cost over $700,000 and required 18 months of development with "six programmers and artists" working alongside designer Roberta Williams[^ref-14]. According to Wikipedia, King's Quest was the first Sierra game to feature a third-person character as the protagonist[^ref-2]. The Digital Antiquarian puts the cost at $850,000, noting that "much of the game's $850,000 development cost had been funded by IBM"[^ref-3]. According to the King's Quest Omnipedia, a 27-page design document attributed to the original game in the Strong Museum's listings turned out, when people looked into it, to be King's Quest VIII material[^ref-18].
+COMPUTE! and the Official Book both date IBM's request to "a year before the PCjr was announced"[^ref-51][^ref-26]; the PCjr projects as a whole were given the code-name "Project Siesta"[^ref-3]. COMPUTE! magazine reported the game cost over $700,000 and required 18 months of development with "six programmers and artists" working alongside designer Roberta Williams[^ref-14]. Roberta Williams later said she "had been wanting to create a game with a third-person character," which she had been unable to do on the Apple II[^ref-62]. The Digital Antiquarian puts the cost at $850,000, noting that "much of the game's $850,000 development cost had been funded by IBM"[^ref-3]. According to the King's Quest Omnipedia, a 27-page design document attributed to the original game in the Strong Museum's listings turned out, when people looked into it, to be King's Quest VIII material[^ref-18].
 
 **Development Credits:**[^ref-8][^ref-29]
 - **Design:** [[Roberta Williams]]
@@ -152,7 +152,7 @@ Nerdly Pleasures counts "no less than eight distinct versions" of the AGI game b
 
 | Version | Date | Platform | AGI | Notes |
 |---------|------|----------|-----|-------|
-| — | May 10, 1984 | IBM PCjr | — | First release, 128KB, non-standard sector protection[^ref-39] |
+| — | May 10, 1984 | IBM PCjr | — | First release, 128KB, non-standard sector protection[^ref-39]; IBM's copyright registration also gives May 10, 1984 as the date of first publication[^ref-61] |
 | — | May 30, 1984 | IBM PC | — | Composite CGA only, Formaster Copylock, "Grahame" → "Graham"[^ref-39] |
 | — | Aug 16, 1984 | IBM PC | — | CGA RGB support added, Chris Iden first credited[^ref-39] |
 | — | May 24, 1985 | Tandy 1000 | — | Sierra On-Line Protection #2[^ref-39] |
@@ -188,7 +188,7 @@ Nerdly Pleasures counts "no less than eight distinct versions" of the AGI game b
 
 ## Legacy
 
-King's Quest's success, and the reuse of its AGI engine, led to Sierra's success in the following years[^ref-2]. Its AGI engine was reused for the early Space Quest, Leisure Suit Larry and Police Quest games[^ref-45], and the Strong Museum credits King's Quest with paving the way for those series[^ref-1]. Sierra reported that the game had sold over 100,000 copies by 1986, and by mid-1987 the combined sales of the game and its first two sequels surpassed 500,000, according to Wikipedia[^ref-2]. By late 1988, the King's Quest series had sold over 800,000 copies[^ref-15]. The original game spawned seven direct sequels through 1998, and later Sierra packaging (the King's Quest Collection Series box and a King's Quest VIII box sticker) claimed over 7 million copies sold across the series, a figure that appears to include sales of the collections[^ref-32].
+King's Quest's success, and the reuse of its AGI engine, led to Sierra's success in the following years[^ref-2]. Its AGI engine was reused for the early Space Quest, Leisure Suit Larry and Police Quest games[^ref-45], and the Strong Museum credits King's Quest with paving the way for those series[^ref-1]. According to Wikipedia, which cites Sierra's game boxes, the game had sold over 100,000 copies by 1986, and combined sales of the game and its first two sequels passed 500,000 by mid-1987[^ref-2]. An Amiga box carries a Software Publishers Association seal reading "Certified Gold, over 100,000 sold"[^ref-63]. By late 1988, the King's Quest series had sold over 800,000 copies[^ref-15]. The original game spawned seven direct sequels through 1998, and later Sierra packaging (the King's Quest Collection Series box and a King's Quest VIII box sticker) claimed over 7 million copies sold across the series, a figure that appears to include sales of the collections[^ref-32].
 
 ### Remakes
 
@@ -204,7 +204,7 @@ The game's influence extended beyond Sierra's own franchises. Homestar Runner's 
 
 ### The King's Quest Companion
 
-*The King's Quest Companion* by Peter Spear provides extended backstory for the events of King's Quest[^ref-37][^ref-40]. According to the Companion, Graham had a sweet tooth as a child and was known to snitch desserts[^ref-40]. He rose through the ranks to become "the best climber in the army"[^ref-40]. The River Fools near Castle Daventry got its name from thrill-seekers who attempted to raft its rapids on inflated pig bladders[^ref-40].
+*The King's Quest Companion* by Peter Spear provides extended backstory for the events of King's Quest[^ref-37][^ref-40]. According to the Companion, Graham had a sweet tooth as a child and was known to snitch desserts[^ref-40]. He was "always considered the best climber in the army"[^ref-40]. The River Fools near Castle Daventry got its name from thrill-seekers who attempted to raft its rapids on inflated pig bladders[^ref-40].
 
 The Companion describes the dragon as twelve feet long, iridescent and green-scaled[^ref-40], and it is consistently shown or described as green[^ref-46]. Roberta Williams endorsed the book, calling it "an interesting blend of fiction and helpful information" that was "invaluable" for anyone wanting to understand the story behind King's Quest[^ref-41].
 
@@ -295,7 +295,7 @@ The 2006 King's Quest Collection, sold on Steam, contains the 1990 SCI remake ra
 [^ref-21]: [Adventure Gamers – King's Quest I: Quest for the Crown](https://web.archive.org/web/20250610182127/https://adventuregamers.com/games/kings-quest-quest-for-the-crown) – 3-star "Decent" review score; #10 in Top 20 Adventure Games of All-Time
 [^ref-22]: [RetroFreak Reviews – King's Quest I](https://retrofreakreviews.com/2017/02/01/kings-quest-i-review/) – Modern criticism: gnome puzzle, dead ends, random encounters
 [^ref-23]: [GOG – King's Quest 1+2+3](https://www.gog.com/en/game/kings_quest_1_2_3) – Purchase, 4.1/5 user rating
-[^ref-24]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100) – Purchase; "87% of the 334 user reviews for this game are positive" (Very Positive)
+[^ref-24]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100) – Purchase; "87% of the 335 user reviews for this game are positive" (Very Positive)
 [^ref-25]: [HowLongToBeat – King's Quest](https://howlongtobeat.com/game/5036) – 2½ hours average completion
 [^ref-26]: [The Official Book of King's Quest (1988)](https://archive.org/details/the-official-book-of-kings-quest) – IBM commission "a year before the IBM PCjr was announced", "Peanut"
 [^ref-28]: [VGSales Wiki – 1984](https://vgsales.fandom.com/wiki/1984) – Estimates: rank #50, 13,000 units, $400,000 revenue (points from Billboard chart rankings)
@@ -329,3 +329,6 @@ The 2006 King's Quest Collection, sold on Steam, contains the 1990 SCI remake ra
 [^ref-58]: [King's Quest Omnipedia – King's Quest Collections](https://kingsquest.fandom.com/wiki/King%27s_Quest_Collections) – Collector's Edition (1994), Collector's Series (1995) and Collection Series (1997) contain "1 (AGI & SCI versions)"; Anthology (1996) lists "King's Quest 1 AGI, King's Quest 1 SCI"; the 2006 collection "lacks… the original AGI King's Quest"
 [^ref-59]: [Creative Computing – May 1984, "Games at CES" by Ken Uston and Arthur Leyenberger, p. 146](https://archive.org/details/sim_creative-computing_1984-05_10_5/page/n151) – report on new games at the Winter Consumer Electronics Show; Sierra On-Line section on King's Quest
 [^ref-60]: [King's Quest Omnipedia – King's Quest I: Quest for the Crown (Tierra)](https://kingsquest.fandom.com/wiki/King%27s_Quest_I:_Quest_for_the_Crown_%28Tierra%29) – version 1.0 August 7, 2001; version 2.0 (voice pack) September 1, 2001; Enhanced Edition (version 4.0) under the AGDI name, January 17, 2009
+[^ref-61]: [US Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – registration TX0001460659, "King's quest (1502265): IBM PN 6024093", claimant International Business Machines Corporation, program code by Sierra On-Line; first published May 10, 1984 (search by registration number)
+[^ref-62]: [Time Extension – interview with Roberta and Ken Williams](https://www.timeextension.com/features/interview-roberta-and-ken-williams-on-how-colossal-cave-led-to-a-life-of-adventure) – Roberta Williams on wanting a third-person character and the limits of the Apple II
+[^ref-63]: [Retro365 – photograph of the Amiga box (Wayback, May 2024)](https://web.archive.org/web/20240523210742/https://retro365.blog/wp-content/uploads/2024/02/billede-10.11.2022-13.17.28-1.jpg) – Software Publishers Association "Certified Gold, over 100,000 sold" seal
