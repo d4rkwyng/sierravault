@@ -46,7 +46,7 @@ As a card game collection, Hoyle Official Book of Games: Volume 1 has no traditi
 
 The game's charm lies in its character interactions rather than plot. Players choose from 18 opponents, divided between nine "not-so-serious" and nine "serious" players[^ref-3]. The cast mixes characters from Sierra games, Sierra staff such as Warren Schwader and Jerry Moore, their children, and others, including a card-playing dog named Bulldog[^ref-1][^ref-32][^ref-21].
 
-If a game is left idle, the computer players start talking amongst themselves[^ref-29]; *Computer Gaming World* noted that "Roger Wilco complains of being in the wrong game" and characters recount "their adventures in other Sierra games"[^ref-21]. The conversations can be toggled off from the Game menu[^ref-28].
+If a game is left idle, the computer players start talking amongst themselves[^ref-29]. Of the table talk in general, *Computer Gaming World* noted that "Roger Wilco complains of being in the wrong game" and characters recount "their adventures in other Sierra games"[^ref-21]. The conversations can be toggled off from the Game menu[^ref-28].
 
 ## Gameplay
 
@@ -79,11 +79,11 @@ Players can select multiple opponents for games that support more than two playe
 
 ### Contemporary Reviews
 
-Contemporary critical response to Volume 1 was mixed. *Computer Gaming World*'s Michael S. Lasky reviewed the game in January 1990, complaining of its "incredible plodding speed" and writing that apart from Cribbage the games "are really children's games and offer no great excitement." He called the humor of the Sierra characters "the best part of the game for most people," but added: "Those of us who prefer competition over comedy may find the humor grating, however." He judged Klondike "the package's best executed game" and concluded the $39.95 price was "reasonable enough to make the package worth considering"[^ref-21]. On rules, he wrote that one of the games did not follow the exact rules of Hoyle's Book of Rules and that Cribbage was "the obvious culprit", "with scoring techniques that are absolutely unique to this package," and for players who wanted Cribbage and Gin Rummy "with all the bells and whistles, as well as tournament play capability," he said Software Toolworks' Cribbage King/Gin King "has more to offer"[^ref-21]. *Computer Gaming World* had teased the game in its October 1989 industry news as a card game letting players "compete against characters from other Sierra games"[^ref-24].
+Contemporary critical response to Volume 1 was mixed. *Computer Gaming World*'s Michael S. Lasky reviewed the game in January 1990, complaining of its "incredible plodding speed" and writing that apart from Cribbage the games "are really children's games and offer no great excitement." Lasky called the humor of the Sierra characters "the best part of the game for most people," but added: "Those of us who prefer competition over comedy may find the humor grating, however." The review judged Klondike "the package's best executed game" and concluded the $39.95 price was "reasonable enough to make the package worth considering"[^ref-21]. On rules, it said that one of the games did not follow the exact rules of Hoyle's Book of Rules and that Cribbage was "the obvious culprit", "with scoring techniques that are absolutely unique to this package," and for players who wanted Cribbage and Gin Rummy "with all the bells and whistles, as well as tournament play capability," it said Software Toolworks' Cribbage King/Gin King "has more to offer"[^ref-21]. *Computer Gaming World* had teased the game in its October 1989 industry news as a card game letting players "compete against characters from other Sierra games"[^ref-24].
 
-European publications provided varied assessments. *The Games Machine* awarded the game 67% in its December 1989 issue, calling it "not a release to excite" but "handy to have if you need a change in your gaming diet"[^ref-23][^ref-5]. Its September 1990 review of the Atari ST version gave 69%; the reviewer found the computer characters' chatter "more interesting than the card games themselves"[^ref-34]. (MobyGames files that score under Volume 2.) *Power Play* gave 63/100 in December 1989[^ref-5]. French magazine *Tilt* rated the game 13/20 (65%) in November 1989[^ref-5]. German publication *ASM (Aktueller Software Markt)* was notably harsh, awarding only 2/12 (16%) in issue 37 from 1989[^ref-5].
+European publications provided varied assessments. *The Games Machine* awarded the game 67% in its December 1989 issue, calling it "not a release to excite" but "handy to have if you need a change in your gaming diet"[^ref-23][^ref-5]. Its September 1990 review of the Atari ST version gave 69%; the reviewer found the computer characters' chatter "more interesting than the card games themselves"[^ref-34]. (MobyGames files that score under Volume 2.) *Power Play* gave 63/100 in December 1989[^ref-5]. French magazine *Tilt* rated the game 13/20 (65%) in November 1989[^ref-5]. The German magazine *ASM (Aktueller Software Markt)* printed no overall score in its December 1989 review of the PC version. Michael Suck marked graphics 7, handling 10, technique/strategy 5, play value 4 and value for money 2, and complained that for about 100 DM the buyer gets only "einen erneuten Aufguß uralter Kartenspiele" (another rehash of age-old card games), few of which stay appealing for long[^ref-35]. (UVList reports the value-for-money mark alone, as 2/12.)
 
-Reviews from 1990 scored it higher. *DOS International* gave the game 7/10 in its February 1990 issue[^ref-5]. *VideoGames & Computer Entertainment* gave it 8/10 in its June 1990 issue[^ref-5].
+Reviews from 1990 scored it higher. *DOS International* gave the game 7 out of 10 for fun in its February 1990 issue and called it "hervorragend programmiert" (excellently programmed), with full use of the AdLib card[^ref-36]. *VideoGames & Computer Entertainment* gave it 8/10 in its June 1990 issue[^ref-5].
 
 ### Modern Assessment
 
@@ -94,7 +94,6 @@ The Retro Spirit's 2010 Norwegian-language review called the game a tribute ("hy
 **Aggregate Scores:**
 - **MobyGames:** 7.0 MobyScore; critics 65% (10 ratings)[^ref-1]; players 3.8/5 (18 ratings)[^ref-30]
 - **MyAbandonware:** 4.42/5 user rating[^ref-3]
-- **UVList:** 60.2% average, 66% median (6 reviews)[^ref-5]
 
 ## Development
 
@@ -113,7 +112,7 @@ The game was programmed using the SCI0 interpreter, the earliest version of Sier
 - **Producer:** [[Guruka Singh Khalsa]]
 - **Designer:** Warren Schwader
 - **Programmers:** Warren Schwader, David Slayback
-- **Graphics:** Eileen Fisher, Jerry (Gerald) Moore, Warren Schwader (Sierra's InterAction credits Moore alone for graphics)[^ref-31]
+- **Graphics:** Eileen Fisher, Jerry (Gerald) Moore, Warren Schwader (*Sierra News Magazine* credits Moore alone for graphics)[^ref-31]
 - **Music and Sound:** Robert Atesalp
 - **Development System:** Jeff Stephenson, Robert E. Heitman, [[Pablo Ghenis]], Stuart Goldstein
 - **Writers:** Ellen Guon (Beeman), David Skinner
@@ -141,7 +140,6 @@ The music was composed by Robert Atesalp[^ref-28]; an Old-Games.ru commenter not
 **Audio Support:**[^ref-5]
 - AdLib SPU
 - Creative Game Blaster
-- General MIDI
 - IBM Music Feature Card
 - Roland MT-32
 - PC Speaker
@@ -166,10 +164,11 @@ No documented cut content has been identified in available sources.
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| - | September 1989 | DOS | Original US release[^ref-1][^ref-27] |
+| - | September 1989 | DOS | Original US release[^ref-1][^ref-27]; Sierra's copyright registration gives August 8, 1989 as first publication[^ref-37] |
 | - | 1990 | Amiga | US release by Sierra[^ref-27]; listed among *CGW*'s "Conversions Received" in April 1990[^ref-25] |
 | - | 1990 | Atari ST | US release by Sierra[^ref-27] |
-| - | 1990 | Macintosh | US release by Sierra[^ref-27] |
+| - | 1990 | Macintosh | US release by Sierra[^ref-27]; marked "NEW" in Sierra's Fall 1990 price list[^ref-38] and "now shipping" in Spring 1991[^ref-39] |
+| - | 1990 | DOS (laptops) | $19.95 edition for laptop computers: 3.5" disks only, monochrome, no music support[^ref-38] |
 | - | 1994 | Amiga | UK re-release by U.S. Gold on the Kixx XL label[^ref-27] |
 
 **SCI Interpreter Versions:**[^ref-5][^ref-7]
@@ -184,7 +183,7 @@ ScummVM, the open-source engine reimplementation project that runs classic games
 
 ### Easter Eggs and Trivia
 
-- **Character Conversations:** If Roger Wilco and King Graham are playing together and the game is left idle, they will discuss Roger's crash landing in the King's Quest Castle moat, referencing events from Space Quest: The Sarien Encounter[^ref-29]
+- **Character Conversations:** If Roger Wilco and King Graham are playing together and the game is left idle, one of the things they will talk about is Roger's crash landing in the King's Quest Castle moat, referencing events from Space Quest: The Sarien Encounter[^ref-29]
 - **Idle Chatter System:** Computer players will begin conversations amongst themselves if a running game is left alone for a while[^ref-29]
 - **Canine Competitor:** Among the 18 opponents is Bulldog, "a card playing dog"[^ref-21][^ref-6]
 - **The Designer at the Table:** Warren Schwader himself is one of the selectable opponents[^ref-21]
@@ -214,7 +213,7 @@ Reviewers singled out the presence of Sierra's characters as the game's main dra
 
 Several of those characters returned in later entries: Larry Laffer and Roger Wilco appear as opponents again in Volume 3 and Hoyle Classic Card Games[^ref-15].
 
-Some modern players view Volume 1 more favorably than its contemporary reviews, with one MyAbandonware user calling the later, better-looking entries "more sterile"[^ref-3].
+One MyAbandonware user prefers Volume 1 to the series' later, better-looking entries, calling those "more sterile"[^ref-3].
 
 ## Downloads
 
@@ -259,7 +258,12 @@ Some modern players view Volume 1 more favorably than its contemporary reviews, 
 [^ref-28]: [Hoyle Official Book of Games Volume 1 manual (Museum of Computer Adventure Game History)](https://www.mocagh.org/sierra/hoyle-manual-alt.pdf) – credits, game list, menus (conversation toggle, Start a New Game, Rules)
 [^ref-29]: [MobyGames – Hoyle: Official Book of Games - Volume 1 trivia](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/trivia/) – idle conversations, Roger Wilco/King Graham moat exchange
 [^ref-30]: [MobyGames – Hoyle: Official Book of Games - Volume 1 reviews](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/reviews/) – critic and player averages
-[^ref-31]: [Sierra InterAction, Issue 6 (Fall 1989) – "Hoyles Book of Games" by Bridget McKenna (fan transcription)](http://sierrainteraction.wikidot.com/hoyles-book-of-games) – "Designer/Programmer: Warren Schwader Graphics: Jerry Moore"
+[^ref-31]: [Sierra News Magazine, Vol. 2 No. 2, Autumn 1989 – Internet Archive](https://archive.org/details/Sierra_News_Magazine_The_Volume_2_Number_2_Autumn_1989_1989_Sierra_On-Line_US) – p. 9, "Hoyle's Book of Games": "Designer\Programmer Warren Schwader", "Graphics: Jerry Moore"; eighteen characters
 [^ref-32]: [MobyGames – Hoyle: Official Book of Games - Volume 1 (Wayback, October 2023)](http://web.archive.org/web/20231021195937/https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/) – description: opponents include "Sierra employees (Warren Schwader and Jerry Moore) and their children"
 [^ref-33]: [MobyGames – Hi-Res Cribbage](https://www.mobygames.com/game/45146/hi-res-cribbage/) – Apple II release year 1980
 [^ref-34]: [The Games Machine no. 34, September 1990 (Internet Archive)](https://archive.org/details/the-games-machine-pdf-newsfield-magazine-from-high-res-source-600-dpi-source) – p. 56, "Hoyle's Book of Games", Atari ST, £24.99, 69%
+[^ref-35]: [ASM (Aktueller Software Markt) 12/1989 – Internet Archive](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1989.12) – "Starparade", review by Michael Suck: Grafik 7, Handhabung 10, Technik/Strategie 5, Spielwert 4, Preis/Leistung 2
+[^ref-36]: [DOS International 2/1990 – Internet Archive](https://archive.org/details/dos-international_1990-02) – p. 249, "Kurz angespielt": Spielspaß 7 of 10
+[^ref-37]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – registration PA0000659025, "Hoyle's I.", first published August 8, 1989, registered August 25, 1992
+[^ref-38]: [Sierra News Magazine, Vol. 3 No. 3, Fall 1990 – Internet Archive](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) – p. 56, price lists: Macintosh "Hoyle's Book of Games (requires 1 meg) NEW 34.95"; "New laptop specific versions"
+[^ref-39]: [Sierra News Magazine, Vol. 4 No. 1, Spring 1991 – Internet Archive](https://archive.org/details/Sierra_News_Magazine_The_Volume_4_Number_1_Spring_1991_1991_Sierra_On-Line_US) – p. 12, Macintosh: "Now shipping are Hoyle's Book of games, Volume I"
