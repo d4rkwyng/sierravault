@@ -248,7 +248,7 @@ The early Hoyle volumes used Sierra adventure game characters as opponents; Comp
 - [[2004 - Hoyle Puzzle Games]]
 - [[2004 - Hoyle Table Games]]
 - [[2005 - Hoyle Board Games]]
-- [[2005 - Hoyle Card Games]]
+- [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Texas Hold Em]]
 - [[2006 - Hoyle Casino]]
 - [[2006 - Hoyle Miami Solitaire]]

@@ -471,7 +471,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2004 - Counter-Strike - Condition Zero|Counter-Strike - Condition Zero]] — Series: Counter-Strike, Type: First-Person Shooter
 - [[2004 - Ground Control II - Operation Exodus|Ground Control II - Operation Exodus]] — Series: Ground Control, Type: Real-time tactics
 - [[2004 - Half-Life 2|Half-Life 2]] — Series: Half-Life, Type: First-Person Shooter
-- [[2005 - Hoyle Card Games|Hoyle Card Games 2005]] — Series: Hoyle Card Games, Type: Card Game[^ref-45]
+- [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] — Series: Hoyle Card Games, Type: Card Game[^ref-45]
 - [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle and Board Games 2005]] — Series: Hoyle, Type: Compilation
 - **[[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry - Magna Cum Laude]]** — Series: Leisure Suit Larry, Type: Action-Adventure
 - [[2004 - Lords of the Realm III|Lords of the Realm III]] — Series: Lords of the Realm, Type: Real-Time Strategy

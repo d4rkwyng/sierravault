@@ -160,7 +160,7 @@ The 2008 edition was used as the active control condition in a randomized contro
 - [[2004 - Hoyle Puzzle and Board Games 2005]]
 - [[2004 - Hoyle Table Games]]
 - [[2005 - Hoyle Board Games]]
-- [[2005 - Hoyle Card Games]]
+- [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Casino 3D]]
 - [[2005 - Hoyle Poker Series]]
 - [[2005 - Hoyle Texas Hold Em]]

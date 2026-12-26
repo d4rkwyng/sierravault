@@ -216,7 +216,7 @@ MyAbandonware hosts a 601 MB ISO of the game[^ref-4]. Amazon.ca has shown only a
 - [[2004 - Hoyle Casino]]
 - [[2004 - Hoyle Puzzle Games]]
 - [[2005 - Hoyle Board Games]]
-- [[2005 - Hoyle Card Games]]
+- [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Casino 3D]]
 - [[2005 - Hoyle Poker Series]]
 - [[2004 - Hoyle Puzzle and Board Games 2005]]

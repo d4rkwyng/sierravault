@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Hoyle Puzzle & Board Games", "Hoyle Card Games", "Hoyle Poker Series", "Little Shop Series"]
 companies: ["Sierra Entertainment", "Big Top Games", "GameHouse"]
-last_updated: '2026-12-22'
+last_updated: '2026-12-26'
 ---
 # Rabih AbouJaoudé
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -88,7 +88,7 @@ At GameHouse he did graphic design on three Little Shop games: Road Trip, Memori
 | 2003 | [[2004 - Hoyle Table Games\|Hoyle Table Games 2004]] (developed by Buzz Monkey Software, published by Sierra) | Designer, Art Director[^ref-19] |
 | 2004 | Card Games: Hoyle 2004 Edition | Designer, Art Director |
 | 2005 | [[2005 - Hoyle Board Games\|Hoyle Board Games 2005]] | Additional Design, Art Director |
-| 2005 | [[2005 - Hoyle Card Games\|Hoyle Card Games 2005]] | Additional Design, Art Director |
+| 2004 | [[2004 - Hoyle Card Games 2005\|Hoyle Card Games 2005]] | Additional Design, Art Director |
 | 2005 | [[2005 - Hoyle Poker Series\|Hoyle Poker Series]] (developed by Sierra, published by Encore Software) | Designer, Lead Artist - 3D Illustrator[^ref-14] |
 | 2005 | Hoyle Puzzle Games 2005 | Additional Design, Art Director |
 
