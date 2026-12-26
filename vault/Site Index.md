@@ -558,7 +558,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1991** — [[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work]] — Last Updated: 2026-12-24
 - **1993** — [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!|Leisure Suit Larry 6: Shape Up or Slip Out!]] — Last Updated: 2026-12-09
 - **1996** — [[1996 - Leisure Suit Larry 7 - Love for Sail|Leisure Suit Larry: Love for Sail!]] — Last Updated: 2026-12-26
-- **1998** — [[1998 - Leisure Suit Larry's Casino|Leisure Suit Larry's Casino]] — Last Updated: 2026-12-21
+- **1998** — [[1998 - Leisure Suit Larry's Casino|Leisure Suit Larry's Casino]] — Last Updated: 2026-12-26
 - **2004** — [[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry: Magna Cum Laude]] — Last Updated: 2026-12-24
 - **2009** — [[2009 - Leisure Suit Larry - Box Office Bust|Leisure Suit Larry: Box Office Bust]] — Last Updated: 2026-12-25
 - **2013** — [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded]] — Last Updated: 2026-12-25
