@@ -10,14 +10,14 @@ series: Half-Life
 engine: Source
 protagonist: Gordon Freeman
 sierra_lineage: Sierra Published
-last_updated: '2026-12-14'
+last_updated: '2026-12-26'
 composer: [Kelly Bailey]
 description: "Half-Life 2 is a first-person shooter developed and published by Valve Corporation, released on November 16, 2004 for Windows PC, in which physicist Gordon Freeman fights the Combine occupation of Earth."
 tags: [2000s, half-life, shooter, sierra]
 ---
 # Half-Life 2
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ Half-Life 2's release marked a pivotal moment in PC gaming history as it was the
 
 Half-Life 2 opens with the enigmatic G-Man awakening Gordon Freeman from stasis with the cryptic words: "Rise and shine, Mister Freeman. Rise and shine. Not that I wish to imply you have been sleeping on the job. No one is more deserving of a rest, and all the effort in the world would have gone to waste until... well, let's just say your hour has come again. The right man in the wrong place can make all the difference in the world."[^ref-8] Gordon finds himself on a train bound for City 17, a dystopian Eastern European metropolis that serves as the seat of power for Earth's new alien overlords, the Combine[^ref-8].
 
-The Combine invaded Earth through dimensional portals created during the Black Mesa Incident from the first game, defeating all of Earth's armed forces in only seven hours[^ref-52]. Earth is now administered by Dr. Wallace Breen, Gordon's former employer at Black Mesa, who has become humanity's puppet administrator and broadcasts propaganda encouraging acceptance of Combine rule[^ref-7]. Upon arriving in City 17, Gordon reunites with former colleagues including Dr. Isaac Kleiner, Barney Calhoun, and meets new allies such as Eli Vance and his daughter Alyx, who have formed a resistance movement against the Combine occupation[^ref-8].
+The Combine invaded Earth through dimensional portals created during the Black Mesa Incident from the first game, defeating all of Earth's armed forces in only seven hours[^ref-52]. Earth is now administered by Dr. Wallace Breen, the former Black Mesa administrator, who has become the Combine's puppet ruler and broadcasts propaganda encouraging acceptance of Combine rule[^ref-3][^ref-7]. Upon arriving in City 17, Gordon reunites with former colleagues including Dr. Isaac Kleiner, Barney Calhoun, and meets new allies such as Eli Vance and his daughter Alyx, who have formed a resistance movement against the Combine occupation[^ref-8].
 
 After Kleiner's attempt to teleport him to the Resistance base fails, Gordon travels through the zombie-infested town of Ravenholm and along the coastline to the Combine prison of Nova Prospekt, before returning to City 17, where the Resistance has launched an armed rebellion, and fighting his way to the Citadel[^ref-3]. Throughout his journey, Gordon wields an increasingly powerful arsenal, most notably the Gravity Gun—officially the Zero Point Energy Field Manipulator[^ref-10]—which is supercharged inside the Citadel when a security system vaporizes his other weapons[^ref-3].
 
@@ -92,7 +92,7 @@ The New York Times declared "This is the game you have to buy. Do not finish rea
 
 PC Gamer noted that the game "forged the framework for the next generation of games" and praised the graphics: "The first time you see ribbed glass blurring the ominous shape of a soldier on the other side, or any time that you happen to be moving through water, you will see next-generation visuals implemented in a casual, capable manner."[^ref-1] Maximum PC awarded an unprecedented 11 on their rating scale which peaked at 10, declaring it the "best game ever made"[^ref-10].
 
-Not all reviews were uniformly positive. Netjak's reviewer wrote, "I think this is probably the worst teammate AI I've seen in an FPS since 'Daikatana'"[^ref-17], though such criticisms were rare among the otherwise glowing coverage.
+Even favourable reviews had complaints. Netjak, which scored the game 85, wrote, "I think this is probably the worst teammate AI I've seen in an FPS since 'Daikatana'"[^ref-17].
 
 ### Modern Assessment
 
@@ -112,7 +112,7 @@ Development of Half-Life 2 began in June 1999, six months after the release of t
 
 Valve's approach to game development had challenged industry conventions from the start. Recalling the company's 1996 founding, Newell said: "On the surface, we should have failed. Realistically, both Mike and I thought we would get about a year into it, realize we'd made horrible mistakes, and go back to our friends at Microsoft and ask for our jobs back."[^ref-20] To make the original Half-Life, the founders hired a few dozen designers, programmers and artists, many with no prior professional games-industry experience, drawing on the online DOOM and Quake modding communities[^ref-20].
 
-The creative team wanted to expand beyond the original's achievements. "It sounds really goofy, but what we wanted to do was broaden the emotional palette in games," Newell stated[^ref-4]. Art director Viktor Antonov suggested the Eastern European setting that would become City 17, giving the game its distinctive visual identity[^ref-3].
+The creative team wanted to expand beyond the original's achievements. "It sounds really goofy, but what we wanted to do was broaden the emotional palette in games," Newell stated[^ref-4]. Art director Viktor Antonov suggested the Eastern European setting that would become City 17, giving the game its distinctive visual identity[^ref-3]. Antonov died in February 2025[^ref-60].
 
 ### Production
 
@@ -165,7 +165,7 @@ Writer Marc Laidlaw and the narrative team pioneered environmental storytelling 
 
 ### Source Code Leak
 
-The most devastating setback occurred on October 2, 2003, when German hacker Axel Gembe successfully infiltrated Valve's network and downloaded the game's source code[^ref-25]. The leak was publicly confirmed when Gabe Newell acknowledged: "Yes, the source code that has been posted is the HL-2 source code."[^ref-25]
+The most devastating setback came in the autumn of 2003. German hacker Axel Gembe, who had broken into Valve's network months earlier, downloaded the unfinished game's source code on September 19[^ref-25][^ref-3]. It had leaked onto the Internet by October 2, when Gabe Newell confirmed on the official Half-Life 2 forum: "Yes, the source code that has been posted is the HL-2 source code."[^ref-25]
 
 The leaked code reportedly represented "about a third of the total game" and included anti-piracy and network security systems[^ref-26]. When Gembe was arrested, he was told he was charged with causing "damages in excess of $250 million"[^ref-25]. In an interview, Gembe said that if he had the chance to speak to Newell he would say: "I am so very sorry for what I did to you. You are my favourite developer, and I will always buy your games."[^ref-25]
 
@@ -173,11 +173,11 @@ Newell described the aftermath: "We were paralyzed. We knew we weren't going to 
 
 ### Legal Battles
 
-Valve's relationship with publisher Vivendi Universal Games (parent company of Sierra Entertainment) deteriorated during development. The dispute centered on Sierra's distribution of Valve games to Internet cafés, unpaid royalties and the delay of Counter-Strike: Condition Zero, and Vivendi's counterclaim[^ref-28]. Game Developer reported that the original complaint "was that Sierra was placing copies of Valve games in Internet cafes across the globe – a practice that Valve claim was not covered by the publisher's license."[^ref-28]
+Valve's relationship with publisher Vivendi Universal Games (parent company of Sierra Entertainment) deteriorated during development. Valve sued Sierra in federal court in Washington state on August 14, 2002[^ref-59]. The dispute centered on Sierra's distribution of Valve games to Internet cafés, unpaid royalties and the delay of Counter-Strike: Condition Zero, and Vivendi's counterclaim[^ref-28]. Game Developer reported that the original complaint "was that Sierra was placing copies of Valve games in Internet cafes across the globe – a practice that Valve claim was not covered by the publisher's license."[^ref-28]
 
 Valve alleged that "Vivendi has refused to pay the developer royalties owed and unreasonably delayed Counter-Strike: Condition Zero so that it missed the Christmas 2003 retail period."[^ref-28] In response, "Vivendi lawyers made a counter-claim that they hoped would invalidate their publishing agreement with Valve and grant them ownership of the Half-Life intellectual property."[^ref-28]
 
-Annette Hurst, a lawyer representing Sierra, said that "Valve was aware of its business plan for Steam long before" the contract was signed: "They considered that Steam would be revolutionary technology that would take sales away from the traditional retail channel. None of that was disclosed."[^ref-29] On November 22, 2004, the court granted Valve's cross-motion on cyber-café rights and denied Sierra and Vivendi's motion[^ref-56]. Its written opinion of December 14, 2004 held that the 2001 agreement licensed distribution only as "Retail Packaged Product" in the "Retail Channel", and that this did not cover cyber cafés[^ref-55]. Valve and Vivendi announced a settlement on April 29, 2005[^ref-3]. VU Games president Phil O'Neil stated: "We have actually settled our dispute very very amicably."[^ref-30]
+Steam became a central issue. According to GameSpot, "the crux of Vivendi's lawsuit related to Steam", which the publisher said undermined its rights to publish and distribute Valve's games[^ref-4]. Annette Hurst, a lawyer representing Sierra, said that "Valve was aware of its business plan for Steam long before" the contract was signed: "They considered that Steam would be revolutionary technology that would take sales away from the traditional retail channel. None of that was disclosed."[^ref-29] On November 22, 2004, the court granted Valve's cross-motion on cyber-café rights and denied Sierra and Vivendi's motion[^ref-56]. Its written opinion of December 14, 2004 held that the 2001 agreement licensed distribution only as "Retail Packaged Product" in the "Retail Channel", and that this did not cover cyber cafés[^ref-55]. The case was closed on April 12, 2005[^ref-59], and Valve and Vivendi announced a settlement on April 29[^ref-3]. VU Games president Phil O'Neil stated: "We have actually settled our dispute very very amicably."[^ref-30]
 
 ### Cut Content
 
@@ -188,7 +188,7 @@ Half-Life 2 underwent substantial revision during its long development, with ent
 - **Darker Tone:** The game was originally intended to be "a far darker game with far grittier artwork"[^ref-10]
 - **Additional City 17 Levels:** Several City 17 levels at the start of the game and complete chapters from the second half of the game were removed, and some were later re-introduced in the episodes[^ref-10]
 - **Cremator Enemy:** A cut enemy whose helmet appears as an easter egg in Eli's Lab[^ref-31]
-- **Voice Recognition Gameplay:** An experimental feature that was abandoned[^ref-4]
+- **Voice Recognition:** Talking to characters by voice was one of the ideas raised in the first brainstorming sessions in 1999[^ref-4]
 - **30-Minute Alyx E3 Demo:** An ambitious demonstration concept that was cut[^ref-4]
 - **E3 2002 Presentation:** A complete demo was built but Valve "decided at the last minute we weren't ready to show the game"[^ref-32]
 
@@ -214,11 +214,11 @@ Marc Laidlaw's experimental surreal visual concepts were also abandoned, with La
 
 ### Technical Issues
 
-The 64-bit version released in December 2005 caused problems for some users, including "bizarre in-game errors including characters dropping dead, game script files not being pre-cached, map rules being bent by AI"[^ref-10]. The PlayStation 3 version of The Orange Box suffered from "pervasive frame rate issues" that critics said "at best merely hinder gameplay and at worst make the experience downright unplayable"[^ref-34].
+The 64-bit version released in December 2005 caused problems for some users, including "bizarre in-game errors including characters dropping dead, game script files not being pre-cached, map rules being bent by AI"[^ref-10]. Previewing a late beta of the PlayStation 3 version of The Orange Box, 1UP.com reported frame rate problems that it said "at best merely hinder gameplay and at worst make the experience downright unplayable". IGN's Hilary Goldstein disagreed that they were that bad[^ref-34].
 
-Early Steam authentication requirements frustrated many players at launch, with Chris Deeming, lead editor of fan site HalfLife2.net, noting: "There are still a lot of people who are 'anti-Steam,' but now it is completely mandatory to play all of Valve's back catalog." He added, "People have learned to live with it, and most actually quite like it now."[^ref-29]
+Steam was contentious before the game came out. A week before launch, Chris Deeming, lead editor of fan site HalfLife2.net, told GameSpot: "There are still a lot of people who are 'anti-Steam,' but now it is completely mandatory to play all of Valve's back catalog." Deeming added, "People have learned to live with it, and most actually quite like it now."[^ref-29]
 
-Eurogamer's retrospective faulted the Havok physics implementation for "the crazy vibrating dance any object does as you carry it too close to things"[^ref-7]. The 20th Anniversary Update addressed numerous longstanding issues including "pops, holes in the world, fading-out and disappearing objects, missing grass sprites and blacked-out models"[^ref-32].
+Eurogamer's retrospective faulted the Havok physics implementation for "the crazy vibrating dance any object does as you carry it too close to things"[^ref-7]. The 20th Anniversary Update addressed numerous longstanding issues including "pops, holes in the world, fading-out and disappearing objects", as well as "missing grass sprites and blacked-out models"[^ref-32].
 
 ### Easter Eggs and Trivia
 
@@ -261,7 +261,7 @@ Voice production by Pure Audio[^ref-36]. One critic noted that "if there's one t
 
 ### Sales and Commercial Impact
 
-Half-Life 2 achieved significant commercial success. The game sold 1.7 million retail copies in less than two months after launch, with particularly strong sales in Germany, UK, France, Italy, Spain, and Scandinavia[^ref-38]. By 2008, retail sales reached 6.5 million units[^ref-39]. Forbes reported in 2011 that "Steam's sci-fi shoot-'em-up thriller Half-Life 2 has sold 12 million copies since 2004"[^ref-40]. Steam sales have not been disclosed; the Half-Life fan wiki speculates the total "may be around 15 million including retail and Steam"[^ref-10].
+Half-Life 2 achieved significant commercial success. The game sold almost 1.7 million retail copies in less than two months after launch, with particularly strong sales in Germany, UK, France, Italy, Spain, and Scandinavia[^ref-38]. By 2008, retail sales reached 6.5 million units[^ref-39]. Forbes reported in 2011 that "Steam's sci-fi shoot-'em-up thriller Half-Life 2 has sold 12 million copies since 2004"[^ref-40]. Steam sales have not been disclosed; the Half-Life fan wiki speculates the total "may be around 15 million including retail and Steam"[^ref-10].
 
 The game's requirement of Steam authentication proved transformative for the industry. GameSpot observed at launch that "by selling the games directly over the Web, the company is experimenting with a model that could substantially transform the video game business, which now rivals Hollywood in annual revenue"[^ref-29]. According to Game Developer, "Reports in the year following the game's release pegged Steam sales as roughly equivalent to 25% of retail sales, but that proportion is known to have increased since."[^ref-39]
 
@@ -311,11 +311,11 @@ Half-Life 2 earned 39 Game of the Year awards[^ref-3]; IMDb's awards listing rec
 
 Half-Life 2 was re-released as part of The Orange Box compilation on October 10, 2007, alongside Half-Life 2: Episode One, Half-Life 2: Episode Two, Portal, and Team Fortress 2[^ref-34]. This compilation sold over 3 million copies by November 2008[^ref-34]. IGN declared: "There's never been a package on a console like The Orange Box... If there's one must buy game of the year, it is, without a doubt, The Orange Box."[^ref-42]
 
-The compilation faced criticism for its PlayStation 3 port, which was outsourced to Electronic Arts and suffered from technical issues. Gabe Newell had once called the PlayStation 3 a "total disaster"[^ref-40], though he later stated: "I think the people who have The Orange Box on the PS3 are going to be happy with their game experience."[^ref-34]
+The compilation faced criticism for its PlayStation 3 port, which was outsourced to Electronic Arts and suffered from technical issues. Gabe Newell had once called the PlayStation 3 a "total disaster"[^ref-40], though before the compilation's release Newell told *Edge*: "I think the people who have The Orange Box on the PS3 are going to be happy with their game experience."[^ref-34]
 
 ### 20th Anniversary Update
 
-On November 16, 2024, Valve released a comprehensive 20th Anniversary Update[^ref-32]. The update bundled Episodes One and Two with the base game, added developer commentary featuring original team members, implemented Steam Workshop support, and included extensive bug fixes. New graphics options included ultrawide support, 4x MSAA by default, and full HDR lighting.
+On November 16, 2024, Valve released a comprehensive 20th Anniversary Update[^ref-32]. The update bundled Episodes One and Two with the base game, added developer commentary featuring original team members, implemented Steam Workshop support, and included extensive bug fixes. New graphics options included ultrawide support, 4x MSAA by default, and full HDR lighting[^ref-32].
 
 Valve also released a two-hour documentary[^ref-44], which it said covers more than the making of the game: "Running out of money. Getting hacked, and an early version being leaked online. Being sued by our publisher. Trying to build Steam."[^ref-32] The update included the previously unreleased E3 2002 demo, with Valve noting: "We built this demo to bring to E3 a year earlier, and then decided at the last minute we weren't ready to show the game. 20 years later, we're okay with you seeing this stuff."[^ref-32]
 
@@ -328,13 +328,14 @@ The Source engine's modding tools spawned an extensive community of fan creation
 - **Garry's Mod:** A sandbox mode that lets players experiment with the game's physics system[^ref-3]
 - **Black Mesa:** A complete fan remake of the original Half-Life in the Source engine, described as "what we had all hoped Half-Life: Source would have been"[^ref-45]
 - **Minerva: Metastasis:** Called "the best Half-Life game Valve never made" by Polygon, this mod by Adam Foster told an original story in the Half-Life 2 universe[^ref-46]. Foster was later hired by Valve.
+- **Half-Life 2 RTX:** Orbifold Studios' ray-traced reimagining made with RTX Remix, listed on Steam since March 18, 2025 and free for owners of Half-Life 2[^ref-63]
 - **Missing Information:** A mod recreating cut content from the leaked beta, with the team noting it was created "for our own admiration and interest in the old content"[^ref-51]
 - **Half-Life 2: VR Mod:** A free VR adaptation that adds "full room-scale VR gameplay to the seminal 2004 shooter"[^ref-47]
 
 ### Related Publications
 
 - **Half-Life 2: Prima Official Game Guide:** Written by David Hodgson, 320 pages[^ref-19]
-- **Half-Life 2: Raising the Bar:** A comprehensive art book and development retrospective, described as "long-out-of-print account of the game's making"[^ref-7]
+- **Half-Life 2: Raising the Bar:** A comprehensive art book and development retrospective, long out of print[^ref-7]. In December 2026 Valve announced a 344-page revised edition with Dark Horse, due on June 15, 2027, with a new foreword by Gabe Newell and concept art from the episodes, including ideas for the unreleased third one[^ref-61][^ref-62]
 - **Source SDK Game Development Essentials:** Technical guide for mod creation using Half-Life 2's tools[^ref-48]
 
 ### Soundtrack
@@ -431,3 +432,8 @@ The game's unresolved narrative has become part of gaming culture. After canceli
 [^ref-56]: [CourtListener – Valve Corporation v. Sierra Entertainment, 2:02-cv-01683 docket](https://www.courtlistener.com/docket/4409951/valve-corporation-v-sierra-entertainment/?page=3) – entry 226, November 22, 2004 order; entry 258, April 12, 2005 dismissal with prejudice
 [^ref-57]: [Steam – Half-Life 2 (app 220)](https://store.steampowered.com/app/220/HalfLife_2/) – release date, developer and publisher, platforms (Windows, Linux), $9.99 USD price, minimum system requirements
 [^ref-58]: [MobyGames – Half-Life 2 releases](https://www.mobygames.com/game/15564/half-life-2/releases/) – Windows release of November 16, 2004, published by Sierra Entertainment, Inc.
+[^ref-59]: [CourtListener – Valve Corporation v. Sierra Entertainment, 2:02-cv-01683 (W.D. Wash.)](https://www.courtlistener.com/docket/4409951/valve-corporation-v-sierra-entertainment/) – filed August 14, 2002; terminated April 12, 2005
+[^ref-60]: [Wikipedia – Viktor Antonov](https://en.wikipedia.org/wiki/Viktor_Antonov_(artist)) – 5 February 1972 – 7 February 2025
+[^ref-61]: [Valve, "Half-Life 2: Raising The Bar Returns to Print" (Steam, December 14, 2026)](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129864) – revised edition, 344 pages, Dark Horse, June 15
+[^ref-62]: [PC Gamer – Half-Life 2 history book Raising the Bar is returning to print in 2027 (Steam news copy)](https://steamstore-a.akamaihd.net/news/externalpost/PC%20Gamer/1851729137130837) – release year, new material on the episodes
+[^ref-63]: [Steam – Half-Life 2 RTX](https://store.steampowered.com/app/2477290/) – Orbifold Studios, March 18, 2025; free for Half-Life 2 owners
