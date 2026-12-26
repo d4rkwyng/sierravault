@@ -10,7 +10,7 @@ series: Jawbreaker
 engine: Machine Language
 protagonist: The Jawbreaker (a set of teeth)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2026-12-26'
 description: Jawbreaker II is a 1982 Sierra On-Line arcade game programmed by Chuck
   Bueche ("Chuckles"), a set of teeth eating candies across five horizontal levels,
   based on the Atari 2600 version of Jawbreaker rather than the Pac-Man-style original.
@@ -18,7 +18,7 @@ tags: [1980s, jawbreaker, sierra]
 ---
 # Jawbreaker II
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -94,7 +94,7 @@ User comments are mixed. One Lemon64 commenter called the C64 version "Well exec
 
 ### Origins
 
-The original Jawbreaker, John Harris's Pac-Man-style game for the Atari 8-bit, drew Atari into court. Atari sought a preliminary injunction against On-Line. The judge applied the "ten-foot rule" from Midway v. Dirkschneider and found that Jawbreaker looked different enough from Pac-Man to refuse Atari's motion[^ref-13].
+The original Jawbreaker, John Harris's Pac-Man-style game for the Atari 8-bit, drew Atari into court. Atari sought a preliminary injunction against On-Line. According to Jimmy Maher's history of the case, the judge applied the "ten-foot rule" from Midway v. Dirkschneider and found that Jawbreaker looked different enough from Pac-Man to refuse Atari's motion[^ref-13].
 
 Harris then wrote a very different Jawbreaker for the Atari 2600[^ref-14]. Legal issues made that 2600 design the template for the later computer versions[^ref-5].
 

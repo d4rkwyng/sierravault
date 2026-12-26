@@ -523,7 +523,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Jawbreaker
 
 - **1981** — [[1981 - Jawbreaker|Jawbreaker]] — Last Updated: 2026-12-26
-- **1982** — [[1982 - Jawbreaker II|Jawbreaker II]] — Last Updated: 2026-12-07
+- **1982** — [[1982 - Jawbreaker II|Jawbreaker II]] — Last Updated: 2026-12-26
 
 ## King's Quest
 
