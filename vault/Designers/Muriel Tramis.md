@@ -5,11 +5,11 @@ birth_year: 1958
 death_year: null
 notable_games: ["Freedom: Rebels in the Darkness", "Méwilo", "Gobliiins", "Lost in Time", "The Bizarre Adventures of Woodruff and the Schnibble"]
 companies: ["Coktel Vision", "Tomahawk", "Avantilles"]
-last_updated: "2026-12-06"
+last_updated: "2026-12-26"
 ---
 # Muriel Tramis
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ Her debut came in 1987 with "Méwilo," created in collaboration with créolité 
 
 Tramis then directed "Freedom: Rebels in the Darkness" in 1988,[^ref-2] a game that Phil Salvador of The Obscuritory describes as still shocking today: "Freedom still shocks today, and that it debuted the same year as Super Mario Bros. 2 is almost unfathomable in the traditional framework of game history and culture."[^ref-5]
 
-Through the late 1980s and 1990s, Tramis worked on most of Coktel's adventure games, in roles ranging from conception and scenario writing to project management.[^ref-17] With Pierre Gilhodes, she co-created the Gobliiins series.[^ref-3] La Croix calls her the creator of [[1992 - A.J.'s World of Discovery|Adibou]]; other sources credit Roland Oskian and Manuelle Mauger,[^ref-19][^ref-21] and Le Temps calls her a co-designer ("co-conceptrice") of the game.[^ref-29] Coming Soon Magazine reported that over 1.5 million copies of the ADI series, the line that includes Adibou, had been sold worldwide since its introduction in 1990.[^ref-25] Les Echos reported in 1994 that Coktel estimated its Adi range held 65% of the French educational software market and 35% of the European one.[^ref-26]
+Through the late 1980s and 1990s, Tramis worked on most of Coktel's adventure games, in roles ranging from conception and scenario writing to project management.[^ref-17] With Pierre Gilhodes, she co-created the Gobliiins series.[^ref-3] La Croix calls her the creator of [[1991 - A.J.'s World of Discovery|Adibou]]; other sources credit Roland Oskian and Manuelle Mauger,[^ref-19][^ref-21] and Le Temps calls her a co-designer ("co-conceptrice") of the game.[^ref-29] Coming Soon Magazine reported that over 1.5 million copies of the ADI series, the line that includes Adibou, had been sold worldwide since its introduction in 1990.[^ref-25] Les Echos reported in 1994 that Coktel estimated its Adi range held 65% of the French educational software market and 35% of the European one.[^ref-26]
 
 Sierra On-Line's acquisition of Coktel Vision, finalised in October 1993, widened the studio's international distribution.[^ref-3] As Tramis explained: "We benefited from an expanded sales and marketing environment, as our product catalog grew but it was positive because we opened up to the world."[^ref-8]
 

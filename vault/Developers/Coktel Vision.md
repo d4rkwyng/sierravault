@@ -6,11 +6,11 @@ defunct: 2011
 headquarters: "Paris, France"
 notable_games: ["Gobliiins", "Lost in Time", "The Bizarre Adventures of Woodruff and the Schnibble"]
 parent_company: "Sierra On-Line (1993-1996); CUC Software, Havas and Vivendi Universal (1996-2005); Mindscape (2005-2011)"
-last_updated: '2026-12-25'
+last_updated: '2026-12-26'
 ---
 # Coktel Vision
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -72,7 +72,7 @@ Coktel titles with SierraVault pages are listed below; Adventure Gamers keeps a 
 
 - **1991** — [[1991 - Fascination|Fascination]] — Genre: Adventure
 - **1991** — [[1991 - Gobliiins|Gobliiins]] — Genre: Puzzle
-- **1992** — [[1992 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Genre: Educational
+- **1991** — [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Genre: Educational
 - **1992** — [[1992 - Bargon Attack|Bargon Attack]] — Genre: Adventure
 - **1992** — [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2: The Prince Buffoon]] — Genre: Puzzle
 - **1992** — [[1992 - Inca|Inca]] — Genre: Action Adventure

@@ -1,11 +1,11 @@
 ---
 title: "Engine Index"
 type: index
-last_updated: '2026-12-23'
+last_updated: '2026-12-26'
 ---
 # Engine Index
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 A listing of Sierra games organized by engine, with technical specifications and compatibility information. It is not exhaustive: some vault games are not listed yet, and games whose engine no source documents are grouped at the end. Use ScummVM for most adventure games, DOSBox for simulations and sports titles.
 
@@ -370,7 +370,7 @@ No source names a shared engine; Sierra Chest lists these under "Unknown/unnamed
 
 - **1991** — [[1991 - Fascination|Fascination]]
 - **1991** — [[1991 - Gobliiins|Gobliiins]]
-- **1992** — [[1992 - A.J.'s World of Discovery|A.J.'s World of Discovery]]
+- **1991** — [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]]
 - **1992** — [[1992 - Bargon Attack|Bargon Attack]]
 - **1992** — [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]]
 - **1992** — [[1992 - Ween - The Prophecy|Ween: The Prophecy]]

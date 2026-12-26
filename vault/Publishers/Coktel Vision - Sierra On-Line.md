@@ -5,11 +5,11 @@ founded: 1984
 defunct: 2011
 headquarters: "Paris, France"
 parent_company: "Sierra On-Line (1993-1996); CUC Software, Havas and Vivendi Universal (1996-2005); Mindscape (2005-2011)"
-last_updated: '2026-12-25'
+last_updated: '2026-12-26'
 ---
 # Coktel Vision
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -32,7 +32,7 @@ In February 1996 CUC International agreed to buy Sierra, and the purchase was co
 Years are original release years; Sierra's own US dates can differ (see the game pages).
 
 - **1991** — [[1991 - Gobliiins|Gobliiins]] — Series: Gobliiins
-- **1992** — [[1992 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Series: Adibou
+- **1991** — [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Series: Adibou
 - **1992** — [[1992 - Bargon Attack|Bargon Attack]] — Standalone
 - **1992** — [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2: The Prince Buffoon]] — Series: Gobliiins
 - **1992** — [[1992 - Inca|Inca]] — Series: Inca

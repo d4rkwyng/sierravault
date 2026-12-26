@@ -7,12 +7,12 @@ first_release: 1987
 last_release: 2026
 total_games: 35
 genre: "Adventure, Edutainment, Simulation"
-last_updated: '2026-12-25'
+last_updated: '2026-12-26'
 ---
 
 # Coktel Adventures Series
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -72,7 +72,7 @@ Coktel's educational lines were its own products, not Tomahawk's. Wikipedia cred
 
 | Year | Title | Developer / Publisher (per game page) |
 |------|-------|---------------------------------------|
-| 1992 | [[1992 - A.J.'s World of Discovery\|A.J.'s World of Discovery]] | Coktel Vision |
+| 1991 | [[1991 - A.J.'s World of Discovery\|A.J.'s World of Discovery]] | Coktel Vision |
 | 1994 | [[1994 - Playtoons 1 - Uncle Archibald\|Playtoons 1: Featuring Uncle Archibald]] | Coktel Vision / Sierra On-Line |
 | 1995 | [[1995 - Playtoons 2 - The Case of the Counterfeit Collaborator\|Playtoons 2: The Case of the Counterfeit Collaborator]] | Coktel Vision / Sierra On-Line |
 | 1995 | [[1995 - Playtoons 3 - The Secret of the Castle\|Playtoons 3: Secret of the Castle]] | Coktel Vision / Sierra On-Line |

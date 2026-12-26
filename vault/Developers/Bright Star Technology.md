@@ -6,11 +6,11 @@ defunct: "1999 (merged into Sierra On-Line)"
 headquarters: "Bellevue, Washington"
 notable_games: ["Spelling Jungle", "The Lost Mind of Dr. Brain", "Ready, Set, Read with Bananas & Jack"]
 parent_company: "Sierra On-Line"
-last_updated: "2026-12-02"
+last_updated: "2026-12-26"
 ---
 # Bright Star Technology
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -32,7 +32,7 @@ Sierra's 10-Q for the quarter ended June 30, 1995 states: "On July 6, 1992, the 
 
 When Sierra moved its corporate headquarters to Bellevue in 1993, Maher describes Bellevue as "close to Microsoft, Nintendo of America, and of course Sierra's own new subsidiary of Bright Star".[^ref-25] Sierra's InterAction magazine reported in Holiday 1993 that management was "temporarily taking refuge in the offices of Bright Star" while a new headquarters was built, and the same issue describes Bright Star Technology, Inc. as "a wholly owned subsidiary of Sierra On-Line, Inc."[^ref-30] The Washington Post's December 1993 survey of children's software placed Bright Star in Bellevue, named its "Dream Team" line, and reviewed Kid's Typing.[^ref-26]
 
-Alphabet Blocks was first released for the Macintosh on October 16, 1992, and Early Math followed in 1993.[^ref-23][^ref-24] Bright Star's other titles include Kid's Typing, Spelling Jungle, Spelling Blizzard and The Lost Mind of Dr. Brain.[^ref-1] Wikipedia also lists two products made with Golden Books Family Entertainment and two Berlitz language titles (see Games).[^ref-1] MobyGames credits Bright Star on seven games from 1992 to 1994, including Math and Spelling with Monker (1994), which has no vault page.[^ref-29] A February 1994 ST Report review says [[1992 - A.J.'s World of Discovery|A.J.'s World of Discovery]] "was developed by Sierra's subsidiaries Coktel Vision and Bright Star Technology", though the vault's game page lists Coktel Vision as the sole developer.[^ref-32][^ref-1] Sierra's InterAction (Summer 1993) also called it "a Bright Star product", with A.J.'s World of Math and A.J.'s World of Language as add-on lessons.[^ref-35]
+Alphabet Blocks was first released for the Macintosh on October 16, 1992, and Early Math followed in 1993.[^ref-23][^ref-24] Bright Star's other titles include Kid's Typing, Spelling Jungle, Spelling Blizzard and The Lost Mind of Dr. Brain.[^ref-1] Wikipedia also lists two products made with Golden Books Family Entertainment and two Berlitz language titles (see Games).[^ref-1] MobyGames credits Bright Star on seven games from 1992 to 1994, including Math and Spelling with Monker (1994), which has no vault page.[^ref-29] A February 1994 ST Report review says [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] "was developed by Sierra's subsidiaries Coktel Vision and Bright Star Technology", though the vault's game page lists Coktel Vision as the sole developer.[^ref-32][^ref-1] Sierra's InterAction (Summer 1993) also called it "a Bright Star product", with A.J.'s World of Math and A.J.'s World of Language as add-on lessons.[^ref-35]
 
 ### Later Years and Closure
 

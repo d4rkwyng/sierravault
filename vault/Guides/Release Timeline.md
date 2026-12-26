@@ -1,11 +1,11 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: '2026-12-25'
+last_updated: '2026-12-26'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are among the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
@@ -140,6 +140,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1990 - Zeliard|Zeliard]] — Type: Action RPG
 
 ### 1991
+- [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Series: Adibou, Type: Educational
 - [[1991 - A-10 Tank Killer v1.5|A-10 Tank Killer v1.5]] — Series: A-10 Tank Killer Series, Type: Flight Simulation
 - [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]] — Series: Dr. Brain, Type: Educational Puzzle
 - [[1991 - Cohort Fighting for Rome|Cohort Fighting for Rome]] — Series: Cohort, Type: Strategy/Tactics
@@ -161,7 +162,6 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]] — Series: Shadow of Yserbius, Type: Role-Playing Game[^ref-39] (online 1992 per InterAction)[^ref-42]
 
 ### 1992
-- [[1992 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Series: Adibou, Type: Educational
 - [[1992 - Aces of the Pacific - WWII 1946|Aces of the Pacific - WWII 1946]] — Series: Aces, Type: Expansion
 - [[1992 - Aces of the Pacific|Aces of the Pacific]] — Series: Aces Series, Type: Flight Simulation
 - [[1992 - Air Bucks|Air Bucks]] — Series: Bucks, Type: Business Simulation

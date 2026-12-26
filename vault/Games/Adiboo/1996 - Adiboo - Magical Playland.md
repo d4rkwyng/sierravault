@@ -10,7 +10,7 @@ series: Adiboo
 engine: Coktel Vision engine (supported by ScummVM's Gob engine); VMD video
 protagonist: Adiboo
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-10'
+last_updated: '2026-12-26'
 description: 'Adiboo: Magical Playland (Adibou 2 in France) is a 1996 edutainment game
   for children aged 4-7, developed by Sierra subsidiary Coktel Vision for Windows and
   Macintosh and published in the US by Sierra On-Line and Knowledge Adventure.'
@@ -18,11 +18,11 @@ tags: [1990s, adiboo, educational, sierra]
 ---
 # Adiboo: Magical Playland
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Adiboo: Magical Playland is a French edutainment game developed by [[Coktel Vision]] and released in 1996 for Windows and Macintosh platforms[^ref-1][^ref-13]. Originally titled "Adibou 2" (also "Adibou : Disque environnement") in France, it is the successor to the 1992 MS-DOS game Adibou[^ref-13]. Coktel Vision had been a subsidiary of Sierra On-Line since a deal finalised on 29 October 1993[^ref-18], and in the United States the game was published by Sierra On-Line and Knowledge Adventure[^ref-3][^ref-4]. The game stars Adiboo, described as a "wise and acclaimed extraterrestrial" who teaches children reading, counting, and various life skills through interactive mini-games set in a vibrant, animated world[^ref-5][^ref-6].
+Adiboo: Magical Playland is a French edutainment game developed by [[Coktel Vision]] and released in 1996 for Windows and Macintosh platforms[^ref-1][^ref-13]. Originally titled "Adibou 2" (also "Adibou : Disque environnement") in France, it is the successor to the first Adibou[^ref-13]. Coktel Vision had been a subsidiary of Sierra On-Line since a deal finalised on 29 October 1993[^ref-18], and in the United States the game was published by Sierra On-Line and Knowledge Adventure[^ref-3][^ref-4]. The game stars Adiboo, described as a "wise and acclaimed extraterrestrial" who teaches children reading, counting, and various life skills through interactive mini-games set in a vibrant, animated world[^ref-5][^ref-6].
 
 The game achieved significant popularity among young children during the late 1990s, becoming what one user described as "a smash hit at my kindergarten"[^ref-1]. Separate "I can read and I can count" lesson discs (ages 4-5 and 6-7), released in 1996 alongside the main disc, offered "30 exercises covering 3 levels of difficulty"[^ref-5][^ref-13]. Players interact with Adiboo's colorful house and garden environment, engaging in activities ranging from baking cakes and gardening to a construction game, a mask game and a Breakout-style bricks game[^ref-13][^ref-8].
 
@@ -100,7 +100,7 @@ User testimonials highlight strong nostalgic attachment: "Pure soul. Might be th
 
 ### Origins
 
-Adiboo: Magical Playland was developed by [[Coktel Vision]], a French game development studio known for educational software[^ref-4][^ref-18]. The game is the second major entry in the Adibou franchise, originally released in France as "Adibou 2"[^ref-4], and the successor to Adibou (1992, MS-DOS), with a new look for Adibou, improved graphics, a Windows port and new activities[^ref-13]. ScummVM's 2022 announcement calls it "a popular educational game developed by Coktel Vision in 1996" for children aged 4 to 7[^ref-20]. The series was co-created by Roland Oskian, Coktel Vision's founder, and Manuelle Mauger[^ref-17][^ref-18][^ref-24]. Oskian told Konbini that the team tested every recipe in the game before it was added[^ref-24]. The name Adibou derives from the French acronym ADI, "Accompagnement Didacticiel Intelligent"[^ref-17].
+Adiboo: Magical Playland was developed by [[Coktel Vision]], a French game development studio known for educational software[^ref-4][^ref-18]. The game is the second major entry in the Adibou franchise, originally released in France as "Adibou 2"[^ref-4], and the successor to the first Adibou, with a new look for Adibou, improved graphics, a Windows port and new activities[^ref-13]. ScummVM's 2022 announcement calls it "a popular educational game developed by Coktel Vision in 1996" for children aged 4 to 7[^ref-20]. The series was co-created by Roland Oskian, Coktel Vision's founder, and Manuelle Mauger[^ref-17][^ref-18][^ref-24]. Oskian told Konbini that the team tested every recipe in the game before it was added[^ref-24]. The name Adibou derives from the French acronym ADI, "Accompagnement Didacticiel Intelligent"[^ref-17].
 
 ### Production
 
@@ -215,7 +215,7 @@ The game occupies an interesting position within Sierra's broader catalog: Cokte
 
 ## See Also
 
-- [[1992 - A.J.'s World of Discovery|← Previous: A.J.'s World of Discovery]]
+- [[1991 - A.J.'s World of Discovery|← Previous: A.J.'s World of Discovery]]
 - [[2003 - Adiboo - Paziral's Secret|→ Next: Adiboo - Paziral's Secret]]
 - [[2004 - Adiboo and the Energy Thieves]]
 - [[Coktel Adventures Series]]

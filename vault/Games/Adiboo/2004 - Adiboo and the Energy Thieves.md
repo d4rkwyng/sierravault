@@ -10,7 +10,7 @@ series: Adiboo
 engine: RenderWare
 protagonist: Adiboo
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-03'
+last_updated: '2026-12-26'
 description: Adiboo and the Energy Thieves is an educational action-adventure game
   released in 2004, developed by Coktel Vision and published by Vivendi Universal
   Games International S.A.
@@ -18,7 +18,7 @@ tags: [2000s, adiboo, educational, sierra]
 ---
 # Adiboo and the Energy Thieves
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -171,7 +171,7 @@ Retrospectively, the game serves as a nostalgic touchstone for a generation who 
 - [[2003 - Adiboo - Paziral's Secret|← Previous: Adiboo - Paziral's Secret]]
 
 - [[Coktel Adventures Series]]
-- [[1992 - A.J.'s World of Discovery]]
+- [[1991 - A.J.'s World of Discovery]]
 - [[1996 - Adiboo - Magical Playland]]
 
 ## References

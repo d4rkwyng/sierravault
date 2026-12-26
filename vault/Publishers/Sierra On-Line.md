@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-24'
+last_updated: '2026-12-26'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -273,7 +273,7 @@ Sierra bought Coktel Vision in 1993.[^ref-16] Earlier Coktel games were publishe
 - 1988 — Abracadabra — Adventure
 - **1991** — [[1991 - Fascination|Fascination]] — Notes: Adventure; published by Tomahawk
 - **1991** — [[1991 - Gobliiins|Gobliiins]] — Notes: Puzzle adventure; Sierra published the US release
-- **1992** — [[1992 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Notes: Educational; published by Coktel Vision
+- **1991** — [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Notes: Educational; published by Coktel Vision
 - **1992** — [[1992 - Bargon Attack|Bargon Attack]] — Notes: Sci-fi adventure; published by Coktel Vision
 - **1992** — [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]] — Notes: Sequel
 - **1992** — [[1992 - Inca|Inca]] — Notes: Action-adventure

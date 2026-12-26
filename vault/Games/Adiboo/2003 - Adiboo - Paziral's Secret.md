@@ -10,7 +10,7 @@ series: Adibou
 engine: RenderWare (Windows)
 protagonist: Adiboo
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-10'
+last_updated: '2026-12-26'
 description: Adiboo & Paziral's Secret is a 3D action-adventure platform game released
   in 2003 for PlayStation and 2004 for Windows PC, developed by Coktel Vision and Neko
   Entertainment.
@@ -18,7 +18,7 @@ tags: [2000s, adibou, coktel, racing, sierra]
 ---
 # Adiboo & Paziral's Secret
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -218,7 +218,7 @@ Jeuxvideo.com framed the game as an unexpected turn for Coktel Vision's edutainm
 - [[1996 - Adiboo - Magical Playland|← Previous: Adiboo - Magical Playland]]
 - [[2004 - Adiboo and the Energy Thieves|→ Next: Adiboo and the Energy Thieves]]
 - [[Coktel Adventures Series]] – Series overview
-- [[1992 - A.J.'s World of Discovery]] – Related: A.J.'s World of Discovery (1992)
+- [[1991 - A.J.'s World of Discovery]] – Related: A.J.'s World of Discovery (1991)
 
 ## References
 
