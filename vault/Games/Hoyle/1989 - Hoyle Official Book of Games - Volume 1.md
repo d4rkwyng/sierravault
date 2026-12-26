@@ -10,7 +10,7 @@ series: Hoyle
 engine: SCI0
 protagonist: None (card game collection)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-04'
+last_updated: '2026-12-26'
 composer: [Robert Atesalp]
 description: 'Hoyle Official Book of Games: Volume 1 is a 1989 Sierra On-Line collection
   of six card games, designed by Warren Schwader, in which players face 18 computer
@@ -19,7 +19,7 @@ tags: [1980s, hoyle, sci, sierra]
 ---
 # Hoyle Official Book of Games: Volume 1
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -81,7 +81,7 @@ Players can select multiple opponents for games that support more than two playe
 
 Contemporary critical response to Volume 1 was mixed. *Computer Gaming World*'s Michael S. Lasky reviewed the game in January 1990, complaining of its "incredible plodding speed" and writing that apart from Cribbage the games "are really children's games and offer no great excitement." He called the humor of the Sierra characters "the best part of the game for most people," but added: "Those of us who prefer competition over comedy may find the humor grating, however." He judged Klondike "the package's best executed game" and concluded the $39.95 price was "reasonable enough to make the package worth considering"[^ref-21]. On rules, he wrote that one of the games did not follow the exact rules of Hoyle's Book of Rules and that Cribbage was "the obvious culprit", "with scoring techniques that are absolutely unique to this package," and for players who wanted Cribbage and Gin Rummy "with all the bells and whistles, as well as tournament play capability," he said Software Toolworks' Cribbage King/Gin King "has more to offer"[^ref-21]. *Computer Gaming World* had teased the game in its October 1989 industry news as a card game letting players "compete against characters from other Sierra games"[^ref-24].
 
-European publications provided varied assessments. *The Games Machine* awarded the game 67% in its December 1989 issue, calling it "not a release to excite" but "handy to have if you need a change in your gaming diet"[^ref-23][^ref-5]. *Power Play* gave 63/100 in December 1989[^ref-5]. French magazine *Tilt* rated the game 13/20 (65%) in November 1989[^ref-5]. German publication *ASM (Aktueller Software Markt)* was notably harsh, awarding only 2/12 (16%) in issue 37 from 1989[^ref-5].
+European publications provided varied assessments. *The Games Machine* awarded the game 67% in its December 1989 issue, calling it "not a release to excite" but "handy to have if you need a change in your gaming diet"[^ref-23][^ref-5]. Its September 1990 review of the Atari ST version gave 69%; the reviewer found the computer characters' chatter "more interesting than the card games themselves"[^ref-34]. (MobyGames files that score under Volume 2.) *Power Play* gave 63/100 in December 1989[^ref-5]. French magazine *Tilt* rated the game 13/20 (65%) in November 1989[^ref-5]. German publication *ASM (Aktueller Software Markt)* was notably harsh, awarding only 2/12 (16%) in issue 37 from 1989[^ref-5].
 
 Reviews from 1990 scored it higher. *DOS International* gave the game 7/10 in its February 1990 issue[^ref-5]. *VideoGames & Computer Entertainment* gave it 8/10 in its June 1990 issue[^ref-5].
 
@@ -262,3 +262,4 @@ Some modern players view Volume 1 more favorably than its contemporary reviews, 
 [^ref-31]: [Sierra InterAction, Issue 6 (Fall 1989) – "Hoyles Book of Games" by Bridget McKenna (fan transcription)](http://sierrainteraction.wikidot.com/hoyles-book-of-games) – "Designer/Programmer: Warren Schwader Graphics: Jerry Moore"
 [^ref-32]: [MobyGames – Hoyle: Official Book of Games - Volume 1 (Wayback, October 2023)](http://web.archive.org/web/20231021195937/https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/) – description: opponents include "Sierra employees (Warren Schwader and Jerry Moore) and their children"
 [^ref-33]: [MobyGames – Hi-Res Cribbage](https://www.mobygames.com/game/45146/hi-res-cribbage/) – Apple II release year 1980
+[^ref-34]: [The Games Machine no. 34, September 1990 (Internet Archive)](https://archive.org/details/the-games-machine-pdf-newsfield-magazine-from-high-res-source-600-dpi-source) – p. 56, "Hoyle's Book of Games", Atari ST, £24.99, 69%

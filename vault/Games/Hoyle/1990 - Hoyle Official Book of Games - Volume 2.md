@@ -10,7 +10,7 @@ series: Hoyle Official Book of Games
 engine: SCI0
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-26'
 composer: [Robert Atesalp]
 description: 'Hoyle Official Book of Games Volume 2: Solitaire is a collection of 28
   solitaire card games designed by Warren Schwader and published by Sierra On-Line
@@ -19,7 +19,7 @@ tags: [1990s, hoyle-official-book-of-games, sci, sierra]
 ---
 # Hoyle Official Book of Games Volume 2: Solitaire
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ Hoyle Official Book of Games Volume 2: Solitaire is a card game collection devel
 
 Unlike its predecessor, which let players choose opponents drawn partly from Sierra's adventure games, Volume 2 was purely single-player: because every game was a solitaire variant, there were no opponents to choose and no Sierra characters at the table.[^ref-2][^ref-20] The game was built on Sierra's Creative Interpreter, in its SCI0 form.[^ref-4][^ref-19]
 
-The Amiga, Atari ST and DOS versions appeared in 1990 and the Macintosh version in 1991.[^ref-21] MobyGames classifies the presentation as top-down with fixed/flip-screen visuals.[^ref-1]
+The Amiga, Atari ST and DOS versions appeared in 1990 and the Macintosh version in 1991.[^ref-21] The US Copyright Office records the game as first published on June 21, 1990.[^ref-28] MobyGames classifies the presentation as top-down with fixed/flip-screen visuals.[^ref-1]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]], Inc.[^ref-1]
@@ -105,12 +105,14 @@ Contemporary reviews were mixed:
 - **Compute!** (No. 124, December 1990) ran a short capsule on the Amiga version ($34.95, 1 MB) in its "Fast Looks" section (p. 115), saying that "with 28 game variations to choose from, Hoyle will hold your attention for hours at a time" and that "the Amiga makes a great solitaire partner." It found the game "challenging, even on the easy level" and described the sounds as "excellent". No score was given.[^ref-25]
 - **Raze** (Issue 1, November 1990) covered 28 solitaire versions on two 5.25-inch disks or one 3.5-inch disk, with a 72-page manual and an IBM PC price of £29.99. It called the graphics "unspectacular" next to Volume 1, but concluded that Volume 2 "is good value for your money as it will provide long term enjoyment."[^ref-27]
 
-MobyGames also lists Raze (78%), Génération 4 (68%) and PC-Spiele '92 (60%) among its critic scores.[^ref-22] It also lists a 69% from *The Games Machine* (Atari ST, September 1990).[^ref-22]
+MobyGames also lists Raze (78%), Génération 4 (68%) and PC-Spiele '92 (60%) among its critic scores.[^ref-22] It also counts a 69% from *The Games Machine* (Atari ST, September 1990), but that review is of the first volume: it describes choosing three computer opponents from a selection of 18 for Gin Rummy, Crazy Eights, Old Maid, Cribbage or Hearts.[^ref-29]
+
+The German yearbook *PC-Spiele '92* printed an overall rating of 6. It found the program plain and the sound rather nerve-racking, and called the keyboard control "grausam" (cruel) for a game sold as suitable for laptops, but thought the variety of 28 games made up for some of that.[^ref-30] The Dutch magazine *Hoog Spel* (November 1990) carried staff opinions, one of which called it a mystery what had possessed Sierra to collect 28 variants without adding anything to them.[^ref-31]
 
 ### Modern Assessment
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 66% (6 ratings)[^ref-22]
+- **MobyGames Critics:** 66% (6 ratings, one of which is a review of Volume 1)[^ref-22][^ref-29]
 - **MobyGames Players:** 4.1/5 (18 ratings)[^ref-22]
 
 ## Development
@@ -128,7 +130,7 @@ Warren Schwader designed and programmed the game and also worked on its artwork.
 - **Designer/Programmer:** Warren Schwader
 - **Artists:** Warren Schwader, James Larsen, Gerald Moore (*Video Games & Computer Entertainment* prints "Jerry Moor")[^ref-18]
 - **Composer:** Robert Atesalp
-- **Rules text:** Bridget McKenna (credited by VG&CE, not MobyGames)[^ref-18]
+- **Rules text:** Bridget McKenna (credited for documentation in the game's manual)[^ref-18][^ref-32]
 - **Atari Version By:** John Rettig, Steve Coallier
 - **Development System By:** [[Jeff Stephenson]], Robert Eric Heitman, [[Pablo Ghenis]], John Hartin, Dan Foy, John Rettig, Corinna Abdul, [[Corey Cole]]
 
@@ -146,7 +148,7 @@ The game runs on Sierra's SCI0 interpreter, the engine behind the company's adve
 
 *Power Play* noted that the PC version supports Hercules, CGA, EGA and VGA cards but uses only the EGA palette.[^ref-17]
 
-**Laptop Edition:** *Sierra News* (Fall 1990) also lists a separate laptop edition, "Hoyle's Book of [Games] Vol.2 for Laptops", at $19.95. The order page gives "3.5" disks only", 512K, and "no music support, monochrome only".[^ref-23]
+**Laptop Edition:** *Sierra News* (Fall 1990) also lists a separate laptop edition, "Hoyle's Book of Games Vol. 2 for Laptops", at $19.95. The order page gives "3.5" disks only", 512K, and "no music support, monochrome only".[^ref-23]
 
 ### Version History
 
@@ -154,11 +156,11 @@ The game runs on Sierra's SCI0 interpreter, the engine behind the company's adve
 |------|----------|-------|
 | 1990 | Amiga | Sierra On-Line, US[^ref-21] |
 | 1990 | Atari ST | Atari version by John Rettig and Steve Coallier; also distributed in Germany by United Software[^ref-1][^ref-21] |
-| Dec 1990 | DOS | Sierra On-Line, US; date per MobyGames[^ref-21] |
+| By summer 1990 | DOS | Sierra On-Line, US; first published June 21, 1990 per the Copyright Office[^ref-28]; MobyGames says December 1990[^ref-21] |
 | 1991 | Macintosh | Sierra On-Line, US[^ref-21] |
 | 1994 | Amiga | UK re-release by U.S. Gold (Kixx XL)[^ref-21] |
 
-MobyGames dates the DOS release to December 1990, but period sources show the game on sale earlier. *Computer Gaming World* No. 75 (October 1990) lists "IBM ($34.95)".[^ref-16] *Sierra News* (Fall 1990), in its article on Sierra's laptop games, says "Volumes I & 2 are available now".[^ref-23] *Raze* Issue 1 (November 1990) lists an IBM PC version, with the Atari ST and Amiga prices still "TBA".[^ref-27]
+MobyGames dates the DOS release to December 1990, but period sources show the game on sale earlier. *Sierra News* (Fall 1990) listed it first among Sierra's best sellers for July 1 to September 1, 1990.[^ref-33] *Computer Gaming World* No. 75 (October 1990) lists "IBM ($34.95)".[^ref-16] *Sierra News* (Fall 1990), in its article on Sierra's laptop games, says "Volumes I & 2 are available now".[^ref-23] *Raze* Issue 1 (November 1990) lists an IBM PC version, with the Atari ST and Amiga prices still "TBA".[^ref-27]
 
 **SCI Interpreter Version (DOS):**[^ref-19]
 
@@ -180,11 +182,11 @@ ScummVM has supported the game since version 1.2.0.[^ref-20]
 
 ### Sales and Commercial Impact
 
-No sales figures for Volume 2 have been found. The first volume sold over 250,000 copies by 1990.[^ref-2][^ref-23] The series ran from 1989 to 2016. [[Encore Software]] published it from 2005 to 2016.[^ref-2][^ref-8]
+No sales figures for Volume 2 have been found, but it is listed first in Sierra's own top ten best sellers for July 1 to September 1, 1990.[^ref-33] The first volume sold over 250,000 copies by 1990.[^ref-2][^ref-23] The series ran from 1989 to 2016. [[Encore Software]] published it from 2005 to 2016.[^ref-2][^ref-8]
 
 ### Collections
 
-Volume 2 was part of Sierra's Hoyle line, which began in 1989 with the first volume.[^ref-11][^ref-15] Sierra's later *Hoyle Solitaire* (1996) again offered 28 solitaire variations.[^ref-8]
+In Fall 1991 Sierra's *InterAction* offered both Hoyle volumes together for $29.95.[^ref-34] Volume 2 was part of Sierra's Hoyle line, which began in 1989 with the first volume.[^ref-11][^ref-15] Sierra's later *Hoyle Solitaire* (1996) again offered 28 solitaire variations.[^ref-8]
 
 ### Fan Projects
 
@@ -278,3 +280,10 @@ The game is playable through ScummVM.[^ref-20] ClassicReload hosts the DOS versi
 [^ref-25]: [Compute! No. 124 (December 1990), Amiga capsule](https://archive.org/details/1990-12-compute-magazine) – "With 28 game variations to choose from, Hoyle will hold your attention for hours at a time"; Amiga, 1 MB, $34.95; short capsule in "Fast Looks", p. 115
 [^ref-26]: [Sierra News Magazine, Vol. 2 No. 2 (Autumn 1989)](https://archive.org/details/Sierra_News_Magazine_The_Volume_2_Number_2_Autumn_1989_1989_Sierra_On-Line_US) – Volume 1 launch story; Schwader: "I was living in Wisconsin in 1980, when Ken (Williams) called me up"
 [^ref-27]: [Raze, Issue 1 (November 1990)](https://archive.org/details/Raze_Magazine_Issue_001) – 28 solitaire versions, two 5.25-inch disks or one 3.5-inch, 72-page manual, IBM PC £29.99, "unspectacular" graphics, "good value for your money"
+[^ref-28]: [US Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – registration PA0000659021, "Hoyle's book of games: vol. 2", claimant Sierra On-Line, first published June 21, 1990 (search by registration number)
+[^ref-29]: [The Games Machine no. 34, September 1990 (Internet Archive)](https://archive.org/details/the-games-machine-pdf-newsfield-magazine-from-high-res-source-600-dpi-source) – p. 56, "Hoyle's Book of Games", Atari ST, £24.99, 69%: a review of Volume 1
+[^ref-30]: [PC-Spiele '92 (Internet Archive)](https://archive.org/details/pc-spiele-92) – pp. 62-63, "Hoyle's Book of Games II: Solitaire", Gesamtwertung 6, about 80 marks
+[^ref-31]: [Hoog Spel, November 1990 (Internet Archive)](https://archive.org/details/hoogspel-01) – pp. 12-13, Dutch notice of Volume 2 with staff opinions
+[^ref-32]: [MobyGames – Credits](https://www.mobygames.com/game/760/hoyle-official-book-of-games-volume-2-solitaire/credits/) – "Documentation: Bridget McKenna", as printed in the 1990 manual
+[^ref-33]: [Sierra News Magazine, Vol. 3 No. 3 (Fall 1990), "Sierra's Top Ten Best Sellers"](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) – p. 27, July 1 to September 1, 1990: "Hoyle's Book of Games II" listed first
+[^ref-34]: [InterAction Magazine, Vol. IV No. 3 (Fall 1991)](https://archive.org/details/InterAction_Magazine_Vol._IV_Number_3_Fall_1991_1991_Sierra_On-Line_US) – "both volumes of our best-selling Hoyle Book of Games software for just $29.95"
