@@ -148,7 +148,7 @@ The game is also listed on RAWG and IGDB.[^ref-11][^ref-14]
 
 ## See Also
 
-- [[2004 - Hoyle Table Games|← Previous: Hoyle Table Games]]
+- [[2004 - Hoyle Card Games 2005|← Previous: Hoyle Card Games 2005]]
 - [[2005 - Hoyle Board Games|→ Next: Hoyle Board Games]]
 - [[Hoyle Series]]
 

@@ -189,7 +189,7 @@ Encore currently sells **Encore Classic Puzzle & Board Games** on Steam (store p
 ## See Also
 
 - [[2004 - Hoyle Puzzle and Board Games 2005|← Previous: Hoyle Puzzle and Board Games 2005]]
-- [[2004 - Hoyle Card Games 2005|→ Next: Hoyle Card Games]]
+- [[2005 - Hoyle Casino 3D|→ Next: Hoyle Casino 3D]]
 
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
 - [[1990 - Hoyle Official Book of Games - Volume 2]]

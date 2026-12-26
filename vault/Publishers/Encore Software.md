@@ -4,11 +4,11 @@ type: publisher
 founded: 1994
 headquarters: "San Francisco Bay Area, California, United States"
 parent_company: "Navarre Corporation (2002-2014); Wynit Distribution / WD Navarre Holdings (2014-2017); Sereno Ventures, LLC (2017)"
-last_updated: "2026-12-06"
+last_updated: "2026-12-26"
 ---
 # Encore Software
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -44,6 +44,7 @@ The Hoyle series began in 1989 and was initially developed and published by Sier
 
 ## Games Published (Sierra Archive)
 
+- **2004** — [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] — Notes: Sierra-built; VU Games released it September 14, 2004; MobyGames lists an Encore slipcase re-release in 2005[^ref-30]
 - **2005** — [[2005 - Hoyle Board Games|Hoyle Board Games]] — Notes: Sierra-built; Encore US retail (IGN dates it July 13, 2005)[^ref-28][^ref-29]
 - **2005** — [[2005 - Hoyle Casino 3D|Hoyle Casino 3D]] — Notes: 3D casino games
 - **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Notes: Poker compilation
@@ -51,7 +52,6 @@ The Hoyle series began in 1989 and was initially developed and published by Sier
 - **2005** — [[2006 - Hoyle Casino|Hoyle Casino]] — Notes: Updated casino collection
 - **2006** — [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]] — Notes: Solitaire compilation
 - **2006** — [[2007 - Hoyle Casino|Hoyle Casino]] — Notes: Annual update
-- **2004** — [[2004 - Hoyle Card Games 2005|Hoyle Card Games]] — Notes: Sierra-built; VU Games released it September 14, 2004; MobyGames lists an Encore slipcase re-release in 2005[^ref-30]
 - **2007** — [[2007 - Hoyle Card Games 2008|Hoyle Card Games]] — Notes: Card game collection; Greenstreet Games published the European release
 - **2007** — [[2007 - Hoyle Casino 2008|Hoyle Casino 2008]] — Notes: Casino games update
 - **2007** — [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games]] — Notes: Puzzle compilation

@@ -9,7 +9,7 @@ platforms: [Windows, Pocket PC, Palm Organizer]
 series: Hoyle Card Games
 engine: null
 protagonist: Player-created avatar
-sierra_lineage: Post-Sierra
+sierra_lineage: Core Sierra
 last_updated: '2026-12-26'
 composer: [Mike Caviezel]
 description: Hoyle Card Games 2005 is a Windows card game collection from Sierra Entertainment,
@@ -25,7 +25,7 @@ aliases: ["games/hoyle/2005-hoyle-card-games"]
 
 Hoyle Card Games 2005 is a Windows card game collection published in the United States by VU Games on September 14, 2004[^ref-15][^ref-22][^ref-4]. MobyGames credits Sierra Entertainment, Inc. as developer and publisher, with a slipcase re-release from Encore, Inc.[^ref-7][^ref-23]; GameFAQs, Metacritic and GameSpot list the developer as Encore Software[^ref-15][^ref-4][^ref-24]. The ESRB rating for the title covers Windows PC, Pocket PC and Palm Pilot versions[^ref-19], and IGN lists Pocket PC and Palm Organizer editions published by Vivendi Games and Encore with a January 1, 2005 date[^ref-2]. It is one of the later entries in the Hoyle line, which began with [[1989 - Hoyle Official Book of Games - Volume 1|Hoyle Official Book of Games: Volume 1]] in 1989[^ref-16].
 
-The retail blurb promises "over 30 classic card games, including everything from solitaire to seven-card stud", along with in-game tutorials[^ref-2][^ref-4]. Other sources count differently: the Amazon product description says "18 great games in all"[^ref-6], while MobyGames lists 20 card games plus 50 Solitaire variations[^ref-7]. The game includes a Facemaker feature for customizing a player character, adjustable skill levels "so you can start as amateur and play like a pro", and computer opponents (10 per the product listing; 12 per MobyGames and the box of Encore's re-release)[^ref-6][^ref-7][^ref-32]. Points earned in play, called Hoyle Bucks, buy cosmetic customizations[^ref-6][^ref-8].
+The retail blurb promises "over 30 classic card games, including everything from solitaire to seven-card stud"[^ref-2], along with in-game tutorials[^ref-2][^ref-4]. The 2004 package held two discs[^ref-34], and a customer review of October 3, 2004 mentions "Friday Night Poker which was included"[^ref-34]. Counts of the games vary: one buyer in November 2004 made it "33 card games total"[^ref-34], the Amazon product description says "18 great games in all"[^ref-6], and MobyGames lists 20 card games plus 50 Solitaire variations[^ref-7]. The game includes a Facemaker feature for customizing a player character, adjustable skill levels "so you can start as amateur and play like a pro", and computer opponents (10 per the product listing; 12 per MobyGames and the box of Encore's two-disc 2005 edition)[^ref-6][^ref-7][^ref-32]. Points earned in play, called Hoyle Bucks, buy cosmetic customizations[^ref-6][^ref-8].
 
 The game shipped during Sierra's dismantling: by June 2004 Vivendi had closed Sierra's Bellevue location, and Sierra was disestablished as a company on August 24, 2004, continuing as a label of Vivendi Games[^ref-17].
 
@@ -37,7 +37,7 @@ The game shipped during Sierra's dismantling: by June 2004 Vivendi had closed Si
 > **Release Year:** 2004
 > **Series:** Hoyle Card Games
 > **Protagonist:** Player-created avatar
-> **Sierra Lineage:** Post-Sierra
+> **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
@@ -85,7 +85,7 @@ A May 2024 Backloggd user review called it "handily the best of their card game 
 
 ### Production
 
-MobyGames credits 61 people on the Windows version, including designer and documentation manager Ryan Spain, executive producer Stephen H. Van Horn, project lead John Gilmore, art director [[Rabih AbouJaoudé]], and composer and sound engineer Mike Caviezel[^ref-7]. MobyGames describes the game as an updated version of the 1999 *Hoyle Card Games* whose content "closely resembles" the previous year's *Card Games: Hoyle 2004 Edition*[^ref-7].
+MobyGames credits 51 people on the Windows version, including designer and documentation manager Ryan Spain, executive producer Stephen H. Van Horn, project lead John Gilmore, art director [[Rabih AbouJaoudé]], and composer and sound engineer Mike Caviezel[^ref-7]. MobyGames describes the game as an updated version of the 1999 *Hoyle Card Games* whose content "closely resembles" the previous year's *Card Games: Hoyle 2004 Edition*[^ref-7].
 
 **Development Credits:**[^ref-7]
 - **Designer:** Ryan Spain
@@ -113,7 +113,8 @@ Three months after the game's September 2004 release, VU Games announced an agre
 |---------|------|----------|-------|
 | US retail | September 14, 2004 | Windows | VU Games release[^ref-22][^ref-4][^ref-9] |
 | Handheld | January 1, 2005 (IGN listing) | Pocket PC, Palm | Vivendi Games / Encore[^ref-2]; PCMag instead describes "bonus solitaire and spades games" for Palm OS and Windows CE handhelds included with the PC version[^ref-33], so a separate handheld release is unconfirmed |
-| Encore slipcase | 2005 | Windows | Re-release by Encore, Inc.[^ref-23]; box promises "over 70 classic games" and 12 opponents[^ref-32] |
+| Encore boxed edition | 2005 | Windows | Titled "Hoyle Card Games", with a second disc, Friday Night Poker; box promises "over 70 classic games" and 12 opponents[^ref-32] |
+| Encore slipcase | 2005 | Windows | Re-release by Encore, Inc.[^ref-23]; back cover lists "18 Classic Games Including Solitaire", without Rummy 500 or Spite & Malice[^ref-35] |
 
 ### Trivia
 
@@ -140,8 +141,8 @@ No sales figures for Hoyle Card Games 2005 have been published. As of November 2
 
 ## See Also
 
-- [[2005 - Hoyle Board Games|← Previous: Hoyle Board Games]]
-- [[2005 - Hoyle Casino 3D|→ Next: Hoyle Casino 3D]]
+- [[2004 - Hoyle Table Games|← Previous: Hoyle Table Games]]
+- [[2004 - Hoyle Puzzle and Board Games 2005|→ Next: Hoyle Puzzle and Board Games 2005]]
 
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
@@ -177,8 +178,8 @@ No sales figures for Hoyle Card Games 2005 have been published. As of November 2
 - [[2003 - Hoyle Majestic Chess]]
 - [[2004 - Hoyle Casino]]
 - [[2004 - Hoyle Puzzle Games]]
-- [[2004 - Hoyle Table Games]]
-- [[2004 - Hoyle Puzzle and Board Games 2005]]
+- [[2005 - Hoyle Board Games]]
+- [[2005 - Hoyle Casino 3D]]
 - [[2005 - Hoyle Poker Series]]
 - [[2005 - Hoyle Texas Hold Em]]
 - [[2006 - Hoyle Casino]]
@@ -199,7 +200,7 @@ No sales figures for Hoyle Card Games 2005 have been published. As of November 2
 [^ref-4]: [Metacritic – Hoyle Card Games 2005](https://www.metacritic.com/game/hoyle-card-games-2005/) – Sep 14, 2004 release, VU Games, no reviews
 [^ref-6]: [Amazon Singapore – Hoyle Card Games 2005](https://www.amazon.sg/Hoyle-Card-Games-2005-PC/dp/B0001BR9Q6) – product listing, customer reviews and ratings
 [^ref-7]: [MobyGames – Hoyle Card Games 2005](https://www.mobygames.com/game/178234/hoyle-card-games-2005/) – credits, games list, description
-[^ref-8]: [GameSpot User Review (archived January 2012 user-review list)](https://web.archive.org/web/20120114161200/http://www.gamespot.com/hoyle-card-games-2005/user-reviews/platform/pc/) – user score 8.8 and Feb 27, 2006 (GMT) date; the [live review page](https://www.gamespot.com/hoyle-card-games-2005/user-reviews/2200-232693/) no longer shows the review text
+[^ref-8]: [GameSpot User Review (archived January 2012 user-review list)](https://web.archive.org/web/20120114161200/http://www.gamespot.com/hoyle-card-games-2005/user-reviews/platform/pc/) – user score 8.8 and Feb 27, 2006 (GMT) date; the [live review page](https://www.gamespot.com/hoyle-card-games-2005/user-reviews/2200-232693/) no longer shows the review text, which is quoted here from a copy read in January 2026
 [^ref-9]: [GameSpot – Hoyle Card Games 2005](https://www.gamespot.com/hoyle-card-games-2005/) – first released Sep 14, 2004
 [^ref-11]: [My Abandonware – Hoyle Card Games 2005](https://www.myabandonware.com/game/hoyle-card-games-2005-hzi) – user rating, file size, comments
 [^ref-15]: [GameFAQs – Hoyle Card Games 2005](https://gamefaqs.gamespot.com/pc/924221-hoyle-card-games-2005) – database entry, release date, developer/publisher
@@ -215,6 +216,7 @@ No sales figures for Hoyle Card Games 2005 have been published. As of November 2
 [^ref-29]: [GOG Dreamlist – Hoyle Card Games 2005](https://www.gog.com/dreamlist/game/hoyle-card-games-2005-2004) – Dreamlist entry for the game
 [^ref-30]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – "Encore Software took over publishing the series from 2005 to 2016"; Hoyle Card Games editions list
 [^ref-31]: [ESRB – Hoyle Card Games 2005 (Encore Software record)](https://www.esrb.org/ratings/10997/hoyle-card-games-2005/) – Encore Software; Palm Pilot, Windows PC, Pocket PC; E, Comic Mischief and Simulated Gambling
-[^ref-32]: [MobyGames – Hoyle Card Games, Encore re-release covers](https://www.mobygames.com/game/246913/hoyle-card-games/covers/) – back cover: "Over 70 classic games!", "Compete with 12 savvy opponents"
+[^ref-32]: [MobyGames – Hoyle Card Games, Encore two-disc edition covers](https://www.mobygames.com/game/246913/hoyle-card-games/covers/) – back cover: "Over 70 classic games!", "Compete with 12 savvy opponents"
 [^ref-33]: [PCMag UK – Hoyle Card Games 2005](https://uk.pcmag.com/mobile-utilities/26767/hoyle-card-games-2005) – review, "4.0 Excellent"; 45 versions of solitaire; handheld bonus games
 [^ref-34]: [Amazon – Hoyle Card Games 2005 (Wayback Machine, February 29, 2008)](https://web.archive.org/web/20080229101218/http://www.amazon.com/gp/product/B0001BR9Q6%3ftag=mobygames%26link_code=xm2%26camp=2025%26dev-t=D12JEXH87B4VLK) – customer reviews from October and November 2004
+[^ref-35]: [MobyGames – Hoyle Card Games 2005 covers](https://www.mobygames.com/game/178234/hoyle-card-games-2005/covers/) – Encore slipcase, © 2005: "18 Classic Games Including Solitaire", UPC 756059112958

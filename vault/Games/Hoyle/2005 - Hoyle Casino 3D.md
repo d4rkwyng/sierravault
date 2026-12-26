@@ -168,7 +168,7 @@ Hoyle Casino 3D sits at the handover of the Hoyle brand from Vivendi/Sierra to E
 
 ## See Also
 
-- [[2004 - Hoyle Card Games 2005|← Previous: Hoyle Card Games]]
+- [[2005 - Hoyle Board Games|← Previous: Hoyle Board Games]]
 - [[2005 - Hoyle Poker Series|→ Next: Hoyle Poker Series]]
 - [[Hoyle Series]]
 
