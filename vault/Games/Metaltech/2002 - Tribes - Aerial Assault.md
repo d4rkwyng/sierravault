@@ -25,13 +25,14 @@ tags: [2000s, shooter, sierra, tribes]
 
 Tribes: Aerial Assault is an online first-person shooter developed by Inevitable Entertainment and published by [[Sierra On-Line|Sierra Entertainment]] for the PlayStation 2 in September 2002.[^ref-1][^ref-4] It was a port of the PC game Tribes 2, essentially a simplified Tribes 2 for the PlayStation 2.[^ref-1][^ref-9] Set in the Wilderzone, the 40th century's wild frontier, the game pits the tribes of man against genetically modified Bioderm hordes in jetpack-equipped combat across massive battlefields.[^ref-2]
 
-It was one of the first PlayStation 2 titles designed almost exclusively for online play, and, GameSpot reported, the first online PlayStation 2 shooter to support both modem and broadband connections.[^ref-17] IGN called it "the first game sold for PlayStation 2 that is almost entirely meant to be played online".[^ref-10] It was announced in tandem with Sony's online strategy for the PlayStation 2 at E3 2001.[^ref-1] Online games supported up to 16 players, hosted on dedicated or integrated PlayStation 2 servers.[^ref-5][^ref-16] GamePro's October 2002 preview described it as Sierra's first PS2 online game and said up to 16 players could play at once.[^ref-28]
+It was one of the first PlayStation 2 titles designed almost exclusively for online play[^ref-1] and, GameSpot reported, the first online PlayStation 2 shooter to support both modem and broadband connections.[^ref-17] IGN called it "the first game sold for PlayStation 2 that is almost entirely meant to be played online".[^ref-10] It was announced in tandem with Sony's online strategy for the PlayStation 2 at E3 2001.[^ref-1] Online games supported up to 16 players, hosted on dedicated or integrated PlayStation 2 servers.[^ref-5][^ref-16] GamePro's October 2002 preview described it as Sierra's first PS2 online game and said up to 16 players could play at once.[^ref-28]
 
 In October 2015, Hi-Rez Studios released the game as freeware alongside the other Tribes games.[^ref-4][^ref-19] PC Gamer suggested it "might be the first PS2 game released as freeware by its developer", and MobyGames describes it as the first and so far only commercially released PlayStation 2 game to become freeware.[^ref-19][^ref-4] A fan community ran private servers (using the Aerial Assault Dedicated Server, AADS) on cloud-based AWS hosting, and said it had expanded them from 16 to 32 players.[^ref-6]
 
 > [!info]- Game Info
 > **Developer:** Inevitable Entertainment[^ref-1]
 > **Designer:** Bey Bickerton, Jim Richardson, Eric Lanz, David Meddish[^ref-4]
+> **Composer:** Timothy Steven Clarke[^ref-32]
 > **Publisher:** Sierra Entertainment[^ref-1]
 > **Platforms:** PlayStation 2[^ref-1]
 > **Release Year:** 2002
@@ -72,11 +73,11 @@ As a tactics-oriented online shooter, the game emphasizes teamwork over puzzle-s
 
 ### Contemporary Reviews
 
-Reviews were mixed to positive. Metacritic rates the game 73 out of 100, "Mixed or Average", based on 23 critic reviews.[^ref-11] Electronic Gaming Monthly's three reviewers scored it 7, 5 and 6.5 out of 10, an average of 6.17.[^ref-1][^ref-20] Game Informer gave it 8 out of 10. Its main review called the online play "truly a sight to behold" but the single-player action "dull". A second opinion, also an 8, called it "a good intro to online FPS" but advised players to "take the plunge on SOCOM first".[^ref-21][^ref-34]
+Reviews were mixed to positive. Metacritic rates the game 73 out of 100, "Mixed or Average", based on 23 critic reviews.[^ref-11] Electronic Gaming Monthly's three reviewers scored it 7, 5 and 6.5 out of 10, an average of 6.17.[^ref-1][^ref-20] Game Informer gave it 8 out of 10. Its main review called 16-player online deathmatch "truly a sight to behold", but found the single-player action "dull" and warned dial-up players about lag. A second opinion, also an 8, called it "a good intro to online FPS" but advised players to "take the plunge on SOCOM first".[^ref-21][^ref-34]
 
-GameSpot's Ryan Mac Donald rated it 7.2 ("Good"), concluding that "Broadband-enabled PS2 owners will find that Tribes Aerial Assault is a fun, tactics-oriented online first-person shooter with some impressive technical features."[^ref-16] IGN's David Smith also gave it 7.2 and said that the single-player mode was "not enough to justify the purchase price on its own".[^ref-10]
+GameSpot's Ryan Mac Donald rated it 7.2 ("Good"). The review concluded that dial-up players and people interested mainly in single-player were not "likely to find enough" to warrant a purchase, but that "broadband-enabled PS2 owners will find that Tribes Aerial Assault is a fun, tactics-oriented online first-person shooter with some impressive technical features."[^ref-16] IGN's David Smith also gave it 7.2 and said that the single-player mode was "not enough to justify the purchase price on its own".[^ref-10]
 
-GameZone's Louis Bedigian scored it 8.5 out of 10.[^ref-22] PSM's Stephen Frost rated it "Very Good" (listed by Metacritic as 80 out of 100, and by Wikipedia as 8 out of 10), saying playing online was "amazingly fun and addictive".[^ref-24][^ref-29] Joe Rybicki gave it 3.5 out of 5 in *Official U.S. PlayStation Magazine*, praising its many multiplayer options but finding it "strangely bland" with "a fairly steep learning curve", and suggested "renting it first before you buy".[^ref-33]
+GameZone's Louis Bedigian scored it 8.5 out of 10.[^ref-22] PSM's Stephen Frost rated it "Very Good" (listed by Metacritic as 80 out of 100, and by Wikipedia as 8 out of 10), writing that "more dedicated single-player missions would have made Tribes even better, but playing it online is amazingly fun and addictive".[^ref-24][^ref-29] Joe Rybicki gave it 3.5 out of 5 in *Official U.S. PlayStation Magazine*, praising its many multiplayer options but finding it "strangely bland" with "a fairly steep learning curve", and suggested "renting it first before you buy".[^ref-33]
 
 ### Modern Assessment
 
@@ -105,6 +106,10 @@ The Tribes series article describes the result as simplified but significantly s
 - **Designer:** Jim "ATXjimATX" Richardson
 - **Designer:** Eric "Rated z" Lanz
 - **Designer:** Dave "Diamondback" Meddish
+- **Creative Director:** Bey Bickerton[^ref-32]
+- **Art Director:** Cyrus Lum[^ref-32]
+- **Producer (Sierra):** Chris Mahnken[^ref-32]
+- **Executive Producer (Sierra):** Bill Dugan[^ref-32]
 - **Composer:** Timothy Steven Clarke[^ref-32]
 - **Campaign voices:** J.C. Shakespeare, Marie Marshall[^ref-32]
 
@@ -128,14 +133,14 @@ In July 2003, after launch, Inevitable Entertainment announced PC-based server s
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Initial release | September 23-25, 2002 | PlayStation 2 | Initial North American release[^ref-2][^ref-4][^ref-5] |
-| PC server software | July 2003 | PC (server) | Inevitable's dedicated server software, up to 32 players[^ref-18] |
+| PC server software | Announced July 2003; public release April to May 2004 | PC (server) | Dedicated server software (AADS) for up to 32 players[^ref-18][^ref-30] |
 | Freeware | October 2015 | PlayStation 2 | Released as freeware by Hi-Rez Studios[^ref-1][^ref-19] |
 
 Note: Sources vary slightly on the exact release date. Some list September 23, 2002,[^ref-2][^ref-3][^ref-4] Wikipedia gives September 24, 2002,[^ref-1] and Neoseeker gives September 25, 2002.[^ref-5] Game Informer's review printed September 27.[^ref-34] Sierra's own press release, dated September 24, 2002, said that the game had shipped to stores nationwide at a suggested price of $49.99.[^ref-38] GameFAQs lists a European release as canceled.[^ref-37]
 
 ### Technical Issues
 
-Sierra's November 1, 2008 shutdown of online servers for 21 older games covered Tribes 2 but not Aerial Assault, according to the list published at the time.[^ref-23] Wikipedia's article nevertheless includes Aerial Assault in that shutdown.[^ref-1] The fan site says the official servers ran until Sony shut them down.[^ref-6] The fan community later restored online play through private servers.[^ref-6]
+Sierra's November 1, 2008 shutdown of online servers for 21 older games covered Tribes 2 but not Aerial Assault, according to the list published at the time.[^ref-23] Wikipedia's article nevertheless includes Aerial Assault in that shutdown.[^ref-1] The fan site says that Sony eventually shut down the game's servers.[^ref-6] The fan community later restored online play through private servers.[^ref-6]
 
 ### Easter Eggs and Trivia
 
@@ -158,7 +163,7 @@ Hi-Rez Studios, the current Tribes rights owner, released Tribes: Aerial Assault
 
 ### Fan Projects
 
-AADS was officially released to the public on May 12, 2004, and version 0.4.1 followed on May 13.[^ref-30] A fan site, tribesaerialassault.com, maintained online play through AADS servers on cloud-based AWS hosting. It reported almost 100% uptime and said it had expanded the servers from 16 to 32 players.[^ref-6] The community also said it had made the game playable on PC, Xbox and Steam Deck. In the site's own words, "Community interaction is what made Tribes: Aerial Assault special. The game itself is a wonderful platform but the people made it special."[^ref-6]
+The AADS distribution site reported a public release on April 3, 2004 and an "official" one on May 12, with version 0.4.1 following on May 13.[^ref-30] A fan site, tribesaerialassault.com, maintained online play through AADS servers on cloud-based AWS hosting. It reported almost 100% uptime and said it had expanded the servers from 16 to 32 players.[^ref-6] The community also said it had made the game playable on PC, Xbox and Steam Deck. In the site's own words, "Community interaction is what made Tribes: Aerial Assault special. The game itself is a wonderful platform but the people made it special."[^ref-6]
 
 ### Critical Perspective
 
