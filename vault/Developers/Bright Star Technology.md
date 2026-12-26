@@ -26,13 +26,17 @@ Williams called Bright Star a "small Seattle-based educational software company"
 
 Gasper's US Patent 4,884,972, "Speech synchronized animation", was filed on November 26, 1986 and granted on December 5, 1989; USPTO records show Gasper and Goedert assigning it to Bright Star Technology, Inc. of Washington, effective November 22, 1988.[^ref-27] Encyclopedia.com's company history describes Bright Star as "an educational software firm founded by programmer Elon Gasper".[^ref-15]
 
+Bright Star was publishing for the Macintosh well before Sierra bought it. At Macworld Expo in San Francisco in January 1988, where Gasper was billed to speak as its president, it introduced "Hyperanimation" and showed Talking Tiles and Alphabet Blocks.[^ref-38] A mail-order advertisement in MacWorld that November sold Alphabet Blocks 3.01 for $32.[^ref-39] Alan J. Higginson became Bright Star's president in 1990.[^ref-40]
+
 ### Sierra Era
 
-Sierra's 10-Q for the quarter ended June 30, 1995 states: "On July 6, 1992, the Company acquired Bright Star, a developer and publisher of educational computer software, for an initial purchase price of $1,000,000 plus transaction costs of $87,000."[^ref-33] The same note says Bright Star's common and preferred shareholders as of July 2, 1992, "certain key executives and a financial advisor" obtained the right to receive "a maximum of up to $2,500,000 in cash or a maximum of up to 400,000 shares of the Company's common stock over a five-year period based on the attainment of certain revenue goals"; $307,000 was earned in fiscal 1994 and nothing in fiscal 1993 or 1995.[^ref-33] Jimmy Maher of The Digital Antiquarian gives the price as $1 million, which matches the initial payment.[^ref-25][^ref-12][^ref-29] He writes that Bright Star brought technology for syncing recorded voices to the mouths of on-screen characters, and that King's Quest VI was the first Sierra game to use it.[^ref-25] Computer Gaming World (September 1993) described Leisure Suit Larry 6 as using a "talker technology" from "Bright Star (Sierra's wholly-owned subsidiary)".[^ref-37] According to Encyclopedia.com, the deal came "just as the educational software market was becoming the fastest-growing segment of the software industry"; Bright Star gained improved distribution and marketing, Sierra built on its HyperAnimation, Talking Tiles and Alphabet Blocks products, and Bright Star hired 19 new employees in the first year, "quadrupling the work force".[^ref-15] After the acquisition Gasper became Sierra's VP of Educational Games.[^ref-22] Popular Science (May 1993) described Bright Star's Alphabet Blocks as a DOS and Macintosh program that teaches letters and sounds through a talking tutor, using "Hyperanimation" to give the tutor humanlike facial movements while it speaks.[^ref-31]
+Sierra signed the agreement to buy Bright Star on May 27, 1992.[^ref-41] Its own filings differ on the completion date: the quarterly report for June 1992 says July 2, and a later one says July 6.[^ref-42][^ref-33]
+
+Sierra's 10-Q for the quarter ended June 30, 1995 states: "On July 6, 1992, the Company acquired Bright Star, a developer and publisher of educational computer software, for an initial purchase price of $1,000,000 plus transaction costs of $87,000."[^ref-33] The same note says Bright Star's common and preferred shareholders as of July 2, 1992, "certain key executives and a financial advisor" obtained the right to receive "a maximum of up to $2,500,000 in cash or a maximum of up to 400,000 shares of the Company's common stock over a five-year period based on the attainment of certain revenue goals"; $307,000 was earned in fiscal 1994 and nothing in fiscal 1993 or 1995.[^ref-33] Jimmy Maher of The Digital Antiquarian gives the price as $1 million, which matches the initial payment.[^ref-25][^ref-12][^ref-29] He writes that Bright Star brought technology for syncing recorded voices to the mouths of on-screen characters, and that King's Quest VI was the first Sierra game to use it.[^ref-25] Computer Gaming World (September 1993), previewing Leisure Suit Larry 6, described it as using a "talker technology" from "Bright Star (Sierra's wholly-owned subsidiary)".[^ref-37] According to Encyclopedia.com, the deal came "just as the educational software market was becoming the fastest-growing segment of the software industry"; Bright Star gained improved distribution and marketing, Sierra built on its HyperAnimation, Talking Tiles and Alphabet Blocks products, and Bright Star hired 19 new employees in the first year, "quadrupling the work force".[^ref-15] After the acquisition Gasper became Sierra's VP of Educational Games.[^ref-22] Popular Science (May 1993) described Bright Star's Alphabet Blocks as a DOS and Macintosh program that teaches letters and sounds through a talking tutor, using "Hyperanimation" to give the tutor humanlike facial movements while it speaks.[^ref-31]
 
 When Sierra moved its corporate headquarters to Bellevue in 1993, Maher describes Bellevue as "close to Microsoft, Nintendo of America, and of course Sierra's own new subsidiary of Bright Star".[^ref-25] Sierra's InterAction magazine reported in Holiday 1993 that management was "temporarily taking refuge in the offices of Bright Star" while a new headquarters was built, and the same issue describes Bright Star Technology, Inc. as "a wholly owned subsidiary of Sierra On-Line, Inc."[^ref-30] The Washington Post's December 1993 survey of children's software placed Bright Star in Bellevue, named its "Dream Team" line, and reviewed Kid's Typing.[^ref-26]
 
-Alphabet Blocks was first released for the Macintosh on October 16, 1992, and Early Math followed in 1993.[^ref-23][^ref-24] Bright Star's other titles include Kid's Typing, Spelling Jungle, Spelling Blizzard and The Lost Mind of Dr. Brain.[^ref-1] Wikipedia also lists two products made with Golden Books Family Entertainment and two Berlitz language titles (see Games).[^ref-1] MobyGames credits Bright Star on seven games from 1992 to 1994, including Math and Spelling with Monker (1994), which has no vault page.[^ref-29] A February 1994 ST Report review says [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] "was developed by Sierra's subsidiaries Coktel Vision and Bright Star Technology", though the vault's game page lists Coktel Vision as the sole developer.[^ref-32][^ref-1] Sierra's InterAction (Summer 1993) also called it "a Bright Star product", with A.J.'s World of Math and A.J.'s World of Language as add-on lessons.[^ref-35]
+Sierra's edition of Alphabet Blocks came out for the Macintosh on October 16, 1992, according to MobyGames, and Early Math followed in 1993.[^ref-23][^ref-24] Bright Star's other titles include Kid's Typing, Spelling Jungle, Spelling Blizzard and The Lost Mind of Dr. Brain.[^ref-1] Wikipedia also lists two products made with Golden Books Family Entertainment and two Berlitz language titles (see Games).[^ref-1] MobyGames credits Bright Star on seven games from 1992 to 1994, including Math and Spelling with Monker (1994), which has no vault page.[^ref-29] A February 1994 ST Report review says [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] "was developed by Sierra's subsidiaries Coktel Vision and Bright Star Technology", though the vault's game page lists Coktel Vision as the sole developer.[^ref-32][^ref-1] Sierra's InterAction (Summer 1993) also called it "a Bright Star product", with A.J.'s World of Math and A.J.'s World of Language as add-on lessons.[^ref-35]
 
 ### Later Years and Closure
 
@@ -40,9 +44,9 @@ USPTO assignment records show Bright Star's patents passing to Sierra On-Line, a
 
 ## Notable Games
 
-### Alphabet Blocks (1992)
+### Alphabet Blocks (by 1988; Sierra edition 1992)
 
-Alphabet Blocks was first released for the Macintosh on October 16, 1992, and for 16-bit Windows on May 11, 1993.[^ref-23] Popular Science (May 1993) described it as a DOS and Macintosh program teaching letters and sounds through a talking tutor animated with "Hyperanimation".[^ref-31]
+Bright Star was selling Alphabet Blocks for the Macintosh by 1988.[^ref-38][^ref-39] MobyGames lists only the later Sierra edition: October 16, 1992 for the Macintosh and May 11, 1993 for 16-bit Windows.[^ref-23] Popular Science (May 1993) described it as a DOS and Macintosh program teaching letters and sounds through a talking tutor animated with "Hyperanimation".[^ref-31]
 
 ### Kid's Typing (1993)
 
@@ -54,12 +58,14 @@ MobyGames credits Bright Star on both: Spelling Jungle (1993) and Spelling Blizz
 
 ### The Lost Mind of Dr. Brain (1995)
 
-Wikipedia lists The Lost Mind of Dr. Brain among Bright Star's games.[^ref-1] MobyGames' Bright Star credits (1992 to 1994) do not include it.[^ref-29]
+Wikipedia lists The Lost Mind of Dr. Brain among Bright Star's games.[^ref-1] MobyGames' Bright Star credits (1992 to 1994) do not include it,[^ref-29] but Sierra's InterAction (Holiday 1995), reporting an award for the game, referred to "the Dr. Brain development team at Bright Star".[^ref-43]
 
 ## Key People
 
 - **Elon Gasper**: co-founder; inventor on Bright Star's speech-synchronised animation patents; afterwards Sierra's VP of Educational Games.[^ref-1][^ref-22][^ref-27][^ref-28]
 - **Nedra Goedert**: co-founder.[^ref-1][^ref-27]
+- **Alan J. Higginson**: president from 1990; also Sierra's Executive Vice President, Marketing and Sales from 1993.[^ref-40]
+- **Lynn Luukinen**: vice president of marketing from October 1991 and general manager from October 1994.[^ref-40]
 
 ## Legacy
 
@@ -69,7 +75,7 @@ Maher writes that King's Quest VI "became the first Sierra game to make use of" 
 
 | Year | Game | Genre |
 |------|------|-------|
-| 1992 | [[1982 - Alphabet Blocks\|Alphabet Blocks]] | Educational |
+| 1988 (Sierra edition 1992) | [[1982 - Alphabet Blocks\|Alphabet Blocks]] | Educational |
 | 1993 | [[1983 - Early Math\|Early Math]] | Educational |
 | 1993 | [[1993 - Kids' Typing\|Kid's Typing]] | Educational |
 | 1993 | [[1992 - Ready, Set, Read with Bananas & Jack\|Ready, Set, Read with Bananas & Jack]] | Educational |
@@ -78,10 +84,10 @@ Maher writes that King's Quest VI "became the first Sierra game to make use of" 
 | 1994 | Math and Spelling with Monker (Golden Books partner; no vault page)[^ref-34][^ref-29] | Educational |
 | 1995 | [[1995 - The Lost Mind of Dr. Brain\|The Lost Mind of Dr. Brain]] | Puzzle/Educational |
 | n/d | Discover ABC and 123 with Hickory & Me (with Golden Books Family Entertainment; no vault page)[^ref-1] | Educational |
-| n/d | Berlitz Live! Spanish (with Berlitz International; no vault page)[^ref-1] | Language learning |
-| n/d | Berlitz Live! Japanese (with Berlitz International; no vault page)[^ref-1] | Language learning |
+| by 1995 | Berlitz Live! Spanish (with Berlitz International; no vault page)[^ref-1][^ref-43] | Language learning |
+| 1994 | Berlitz for Business Japanese, later Berlitz Live! Japanese (with Berlitz International; no vault page)[^ref-1][^ref-44][^ref-45] | Language learning |
 
-Per Wikipedia, Discover ABC and 123 with Hickory & Me was also sold as separate ABC and 123 products, and Discover Math and Spelling with Monker as separate Math and Spelling products.[^ref-1] The year is not given by Wikipedia for the undated rows, and no second source was found for the Hickory and Berlitz titles. Wikipedia also lists A.J.'s World of Language and A.J.'s World of Math, plus Beginning Reading, none of which has a sourced year.[^ref-1]
+Per Wikipedia, Discover ABC and 123 with Hickory & Me was also sold as separate ABC and 123 products, and Discover Math and Spelling with Monker as separate Math and Spelling products.[^ref-1] Wikipedia gives no year for the undated row, and no second source was found for the Hickory title. Wikipedia also lists A.J.'s World of Language and A.J.'s World of Math, plus Beginning Reading, none of which has a sourced year.[^ref-1]
 
 ## References
 
@@ -105,3 +111,11 @@ Per Wikipedia, Discover ABC and 123 with Hickory & Me was also sold as separate 
 [^ref-35]: [InterAction Magazine, Vol. VI No. 2, Summer 1993 (Sierra On-Line; archive.org scan)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) — Ken Williams: Bright Star "had spent nearly a decade wrestling with lip synching"; Gasper "a genius ex-college professor specializing in linguistics"; News Notes: "will maintain its present offices in Bellevue, WA"; A.J.'s World of Discovery, "a Bright Star product"
 [^ref-36]: [The New York Times - Peripherals; Ways to Make Learning Feel More Like a Game (L. R. Shannon, October 5, 1993)](https://www.nytimes.com/1993/10/05/science/peripherals-ways-to-make-learning-feel-more-like-a-game.html) — "Bright Star Technology of Bellevue, Wash., has produced a sequel to its successful Alphabet Blocks"
 [^ref-37]: [Computer Gaming World issue 110, September 1993](https://archive.org/details/Computer_Gaming_World_Issue_110) — Leisure Suit Larry 6 uses a "talker technology" from "Bright Star (Sierra's wholly-owned subsidiary)"
+[^ref-38]: [Macworld Expo San Francisco program guide, January 1988 (Internet Archive)](https://archive.org/details/1988-01-macworld-expo-sanfrancisco-program-guide) — p. 38, exhibitor entry: "INTRODUCING Hyperanimation"; "FEATURING TalkingTiles and AlphabetBlocks"; speaker list: "Elon Gasper, President, Bright Star Technology, Inc."
+[^ref-39]: [MacWorld, November 1988 (Internet Archive)](https://archive.org/details/MacWorld_8811_November_1988) — mail-order advertisement: Bright Star Technology, Alphabet Blocks 3.01, $32
+[^ref-40]: [Sierra On-Line proxy statement, 1995 (SEC accession 0000891020-95-000273; Wayback)](https://web.archive.org/web/2017/http://www.sec.gov/Archives/edgar/data/724991/0000891020-95-000273.txt) — Higginson president of Bright Star "since 1990"; Luukinen general manager from October 1994, vice president of marketing from October 1991
+[^ref-41]: [Sierra On-Line annual report on Form 10-K, fiscal 1992 (microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_1137) — "On May 27, 1992, the Company entered into an Agreement and Plan of Reorganization" with Bright Star Technology, Inc., "a Washington corporation"
+[^ref-42]: [Sierra On-Line Form 10-Q, quarter ended June 30, 1992 (microfiche, Internet Archive)](https://archive.org/details/micro_IA41159601_0216) — "On July 2, 1992, the Company acquired Bright Star Technology, Inc."
+[^ref-43]: [InterAction Magazine, Holiday 1995 (Sierra On-Line; archive.org scan)](https://archive.org/details/InterAction_Magazine_Holiday_1995_1995_Sierra_On-Line_US) — "everyone on the Dr. Brain development team at Bright Star"; Berlitz Live! Spanish listed
+[^ref-44]: [InterAction Magazine, Vol. VI No. 4, Spring 1994 (Sierra On-Line; archive.org scan)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_4_Spring_1994_1994_Sierra_On-Line_US) — Berlitz for Business Japanese, in the contents and on the order form
+[^ref-45]: [Mangajin no. 39 (Internet Archive)](https://archive.org/details/magazine-mangajin-39) — "Berlitz LIVE! Japanese (previously Berlitz Japanese for Business)", Bright Star Technology/Berlitz

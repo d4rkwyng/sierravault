@@ -10,7 +10,7 @@ series: Sierra Discovery Series
 engine: Unknown/unnamed
 protagonist: Bananas and Jack (coaches)
 sierra_lineage: Sierra Label (Bright Star)
-last_updated: '2026-11-16'
+last_updated: '2026-12-26'
 description: Alphabet Blocks is an interactive multimedia educational program designed
  to teach young children the letters and sounds of the English alphabet, developed by
  Bright Star Technology and published by Sierra On-Line in its Sierra Discovery Series.
@@ -18,11 +18,11 @@ tags: [1990s, educational, sierra, sierra-discovery-series]
 ---
 # Alphabet Blocks
 
-<small style="color: gray">Last updated: November 16, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Alphabet Blocks is an interactive multimedia educational program designed to teach young children the letters and sounds of the English alphabet. Developed by Bright Star Technology, Inc. and published by Sierra On-Line as part of the Sierra Discovery Series[^ref-1][^ref-13], it was released first for Macintosh on October 16, 1992 and then for Windows 3.1, which MobyGames dates to May 11, 1993[^ref-19]; Sierra's Winter 1992 order form already listed a Windows version at $42.95[^ref-25]. Sierra had acquired Bright Star in 1992 and, according to FundingUniverse, "was able to build on Bright Star's HyperAnimation, Talking Tiles, and Alphabet Blocks offerings"[^ref-2].
+Alphabet Blocks is an interactive multimedia educational program designed to teach young children the letters and sounds of the English alphabet. Developed by Bright Star Technology, Inc. and published by Sierra On-Line as part of the Sierra Discovery Series[^ref-1][^ref-13], this edition was released for Macintosh on October 16, 1992 and for Windows 3.1 on May 11, 1993, according to MobyGames[^ref-19]; Sierra's Winter 1992 order form already listed a Windows version at $42.95[^ref-25]. Bright Star had been selling a Macintosh program called Alphabet Blocks since at least 1988, before Sierra owned the company: it showed the program at Macworld Expo that January[^ref-26], and a November 1988 advertisement in *MacWorld* offered version 3.01 for $32[^ref-27]. Sierra acquired Bright Star in 1992 and, according to FundingUniverse, "was able to build on Bright Star's HyperAnimation, Talking Tiles, and Alphabet Blocks offerings"[^ref-2].
 
 The game features two animated coach characters, a cheerful chimp named Bananas and a jolly jack-in-the-box named Jack (the box text in Sierra's InterAction magazine calls them "a cheerful chimp named Bananas and a jolly jack-in-the-box named Jack"[^ref-25]), who guide children through four learning activities focused on letter names, letter sounds and beginning reading skills[^ref-1][^ref-3]. The box carried a blurb attributed to MacUser magazine: "Even a very young child needs a little or no guidance in it's use..."[^ref-4]. The packaging also used the line "Now any child who can use a mouse can learn to read," and gave a recommended age of 3+[^ref-4].
 
@@ -34,7 +34,7 @@ The packaging promoted "Positive reinforcement instruction, with vocal and anima
 > **Publisher:** [[Sierra On-Line]], Inc.[^ref-1]
 > **Engine:** Unknown/unnamed[^ref-5]
 > **Platforms:** Macintosh, Windows 3.1[^ref-1]
-> **Release Year:** 1992[^ref-19]
+> **Release Year:** 1992 (Sierra edition)[^ref-19]; sold by Bright Star by 1988[^ref-27]
 > **Series:** Sierra Discovery Series, Bananas & Jack series, Talking Tutor series[^ref-5]
 > **Protagonist:** Bananas (a chimp, per the box) and Jack (jack-in-the-box) as teaching coaches
 > **Sierra Lineage:** Sierra Subsidiary (Bright Star Technology)
@@ -98,7 +98,7 @@ Corum Group, the adviser on the sale, names Alphabet Blocks among Bright Star's 
 
 Alphabet Blocks was invented by Elon Gasper[^ref-1], who founded Bright Star Technology[^ref-16] in the early 1980s[^ref-22]; Wikipedia names Nedra Goedert as his co-founder, citing *Popular Science* (May 1993)[^ref-23]. MobyGames' Sierra company history describes Gasper as the "inventor of HyperAnimation and the principal author of Alphabet Blocks"[^ref-8].
 
-Sierra's InterAction magazine announced the game before release. Its Fall 1992 issue carried a Bright Star profile listing "Products to be released this year: Talking Tiles, Alphabet Blocks", and an article on the title said it was "the first in a series of language arts software that Bright Star and Sierra will be releasing for new readers" and described its phonetic instruction, in which the on-screen tutor shows the mouth movement and makes the letter sound. The issue's order form listed Alphabet Blocks at $42.45[^ref-24].
+Sierra's InterAction magazine announced its edition of the game before release. Its Fall 1992 issue carried a Bright Star profile listing "Products to be released this year: Talking Tiles, Alphabet Blocks", and an article on the title said it was "the first in a series of language arts software that Bright Star and Sierra will be releasing for new readers" and described its phonetic instruction, in which the on-screen tutor shows the mouth movement and makes the letter sound. The issue's order form listed Alphabet Blocks at $42.45[^ref-24].
 
 Sierra On-Line acquired Bright Star Technology in July 1992[^ref-16][^ref-22], "just as the educational software market was becoming the fastest-growing segment of the software industry"[^ref-2]. The game was published under the Sierra Discovery Series label, which MobyGames describes as "a series of educational games released by Sierra On-line in the early 90's"[^ref-13].
 
@@ -150,7 +150,8 @@ The box claimed it was "the only program on the subject to use accurate, synchro
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 2.1 | October 16, 1992 | Macintosh | Initial release[^ref-19] |
+| 3.01 | By November 1988 | Macintosh | Sold by Bright Star before the Sierra acquisition[^ref-27] |
+| 2.1 | October 16, 1992 | Macintosh | First Sierra release[^ref-19] |
 | 2.1 | May 11, 1993 (per MobyGames) | Windows 16-bit | PC release[^ref-19]; Sierra's Winter 1992 order form already listed a Windows version at $42.95[^ref-25] |
 | Talking Tutor | Later | Multiple | Re-release in Bright Star's Talking Tutor series[^ref-5] |
 
@@ -259,3 +260,5 @@ IGDB lists the game as an educational title for Mac (1992) and PC (Microsoft Win
 [^ref-21]: [The Computer Museum Guide to the Best Software for Kids (HarperPerennial, 1995), p.89 – Alphabet Blocks](https://archive.org/details/computermuseumguid00mira/page/89/mode/1up) – period review scan: one star, "Best for ages 3-4", Macintosh and Windows on CD-ROM or floppy, about $35
 [^ref-24]: [InterAction Magazine, Vol. V No. 3 (Fall 1992), Sierra On-Line](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) – period scan: Bright Star blurb "Products to be released this year: Talking Tiles, Alphabet Blocks"; article on the game and its phonetic instruction; sale list price $42.45
 [^ref-25]: [InterAction Magazine, Vol. V No. 4 (Winter 1992), Sierra On-Line](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US) – period scan: box text (pp. 52-55) with "a cheerful chimp named Bananas and a jolly jack-in-the-box named Jack"; order form (p. 18) lists Alphabet Blocks at $42.95 under a Windows heading, prices effective 9/1/92-12/31/92
+[^ref-26]: [Macworld Expo San Francisco program guide, January 1988 (Internet Archive)](https://archive.org/details/1988-01-macworld-expo-sanfrancisco-program-guide) – p. 38, Bright Star exhibitor entry: "FEATURING TalkingTiles and AlphabetBlocks educational systems"
+[^ref-27]: [MacWorld, November 1988 (Internet Archive)](https://archive.org/details/MacWorld_8811_November_1988) – mail-order advertisement: Bright Star Technology, "Alphabet Blocks 3.01", $32
