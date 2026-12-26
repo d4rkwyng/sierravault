@@ -41,7 +41,7 @@ The Hoyle series began in 1989 with Sierra On-Line, which initially developed an
 
 ## Story Summary
 
-Hoyle Miami Solitaire is set during Miami's Art Deco Jazz Age [^ref-5]. The Australian retailer's product listing describes the game as "Inspired by Miami's vibrant Art Deco and Latin styles" [^ref-3], and IGN's summary speaks of "Latin tempos and flourishes of Art Deco style" [^ref-27]. The retail listing presents its "Exciting 1920's Storyline" as a headline feature [^ref-3].
+Hoyle Miami Solitaire is set during Miami's Art Deco Jazz Age [^ref-5]. The Australian retailer's product listing describes the game as "Inspired by Miami's vibrant Art Deco and Latin styles" [^ref-3], and Encore's own site promised "Latin tempos and flourishes of Art Deco style" [^ref-38]. The retail listing presents its "Exciting 1920's Storyline" as a headline feature [^ref-3].
 
 Players are welcomed by John Carlisle Dunsworthy, described by Gamezebo as a "dashing, monocle-bedecked host," who takes the player on a tour of the town during the annual Miami Beach Solitaire Invitational [^ref-5]. An adventure map, with locations such as High Street in Coral Gables and Hialeah Park, is traveled by winning stages in sequence [^ref-5].
 
@@ -72,23 +72,22 @@ The collection includes 55 solitaire games, among them four new and exclusive bo
 
 Documented contemporary coverage is thin. In a review published November 17, 2006, Gamezebo awarded the game 70/100, with reviewer Joel Brodie calling it "a collection of over 55 original diversions officially branded by the leading name in PC and tabletop playing card manufacturing" and saying "you won't find a classier, or more relaxing, casual amusement around" [^ref-5]. Brodie found the starring characters "pleasingly stylized, yet a bit too static," wanted more play modes, and warned that players "will soon tire of scenarios which simply rehash existing challenges" [^ref-5]. The review concluded that "Hoyle Miami Solitaire might not be the most awe-inspiring offering of its kind, but it does an excellent job of capturing both the authentic pastime (and metropolis on which it's based)'s sunny disposition" [^ref-5].
 
-Gamezebo's 2008 game page rated it three and a half stars, listing "Art deco styling," "Huge assortment of games" and "Collectible mansion accessories" among its pros and "Rehashes certain challenges" and "Two play modes only" among its cons [^ref-32].
+Gamezebo's game page, as captured in 2008, showed three and a half stars, listing "Art deco styling," "Huge assortment of games" and "Collectible mansion accessories" among its pros and "Rehashes certain challenges" and "Two play modes only" among its cons [^ref-32].
 
 The Australian retailer's product listing described the game as follows: "Hoyle puts a new twist on a classic favourite! Inspired by Miami's vibrant Art Deco and Latin styles, this solitaire game will mesmerise players of all levels!" [^ref-3].
 
 ### Modern Assessment
 
-Hoyle Miami Solitaire is unrated on GameFAQs [^ref-1], and its MobyGames entry carries no Moby Score [^ref-12].
+The game's MobyGames entry carries no Moby Score [^ref-12].
 
 **Aggregate Scores:**
 - **Gamezebo:** 70/100[^ref-5]
-- **GameFAQs:** Unrated (user reviews)[^ref-1]
 
 ## Development
 
 ### Origins
 
-The Hoyle series was initially developed and published by Sierra On-Line, beginning in 1989 [^ref-13]. After Sierra's restructuring, the Hoyle franchise was sold to other publishers [^ref-17], and Encore Software published the series from 2005 to 2016 [^ref-13]. Encore's catalogue included Hoyle Card Games, Hoyle Casino and Hoyle Puzzle & Board Games product lines [^ref-16].
+The Hoyle series was initially developed and published by Sierra On-Line, beginning in 1989 [^ref-13]. In December 2004 VU Games announced "the assignment of the Hoyle games license" to Encore, effective December 23, and called it a "sale of the Hoyle product line" [^ref-36]. Encore announced its own exclusive licensing agreement with The United States Playing Card Company on December 21, 2004 [^ref-37]. Wikipedia dates Encore's publishing of the series from 2005 to 2016 [^ref-13]. Encore's catalogue included Hoyle Card Games, Hoyle Casino and Hoyle Puzzle & Board Games product lines [^ref-16].
 
 ### Production
 
@@ -110,7 +109,7 @@ The game was developed and published by Encore Software [^ref-1][^ref-2][^ref-11
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Initial | November 15, 2006 | PC | Release by Encore Software; GameFAQs lists it as an online release on this date[^ref-1] (Gamezebo review dated November 17, 2006[^ref-5]) |
+| Initial | October or November 2006 | PC | Encore Software download release; Amazon's catalogue gives October 10[^ref-33], GameFAQs (online) and Metacritic give November 15[^ref-1][^ref-31]; Gamezebo's review is dated November 17[^ref-5] |
 | Australia (PAL) | Undated | PC | Mindscape retail release as "HOYLE Miami Solitaire"[^ref-3] |
 | UK | 2007 | PC | Greenstreet Software release as "Hoyle South Beach Solitaire"[^ref-12][^ref-23] |
 | Bundle with Hoyle Backgammon | © 2007 | PC | Encore CD-ROM, with the game titled "South Beach Solitaire"[^ref-35] |
@@ -127,7 +126,7 @@ The game was developed and published by Encore Software [^ref-1][^ref-2][^ref-11
 
 ### Sales and Commercial Impact
 
-No sales figures have been found. Australian retailer The Gamesmen listed the title at $9.95 AUD, reduced from $19.95, and marked it "No Longer Available" [^ref-3]. The game also sold as a download: a 2011 Hoyle download-review site listed it at $9.99 [^ref-28], and in 2012 Gamezebo's game page credited it to Encore Software and tracked an offer at $6.99 with a free trial [^ref-26]. As of 2026, GameFools still offers the full PC version with a 60-minute free trial, alongside a free online version [^ref-29].
+No sales figures have been found. Australian retailer The Gamesmen listed the title at $9.95 AUD, reduced from $19.95, and marked it "No Longer Available" [^ref-3]. The game also sold as a download: a 2011 Hoyle download-review site listed it at $9.99 [^ref-28], and in 2012 Gamezebo's game page credited it to Encore Software and tracked an offer at $6.99 with a free trial [^ref-26]. Download.com listed a trial version from SpinTop Games, added on December 14, 2006, at $19.99 to buy [^ref-39]. As of December 2026 Amazon still sells the download at $9.99 [^ref-33], and GameFools still offers the full PC version with a 60-minute free trial, alongside a free online version [^ref-29].
 
 ### Collections
 
@@ -135,12 +134,13 @@ The game is catalogued as part of the Hoyle franchise [^ref-1][^ref-2]. The Game
 
 ### Critical Perspective
 
-Hoyle Miami Solitaire comes from the later, Encore-published stretch of a series that Sierra On-Line launched in 1989 [^ref-13]. Its themed story mode, mansion decoration and unlockables set it apart from a plain solitaire collection, though Gamezebo judged that the format eventually rehashes its challenges [^ref-3][^ref-5].
+Hoyle Miami Solitaire comes from the later, Encore-published stretch of a series that Sierra On-Line launched in 1989 [^ref-13]. It adds a themed story mode, mansion decoration and unlockables to its solitaire games, though Gamezebo judged that the format eventually rehashes its challenges [^ref-3][^ref-5].
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- [GameFools – Hoyle Miami Solitaire](https://www.gamefools.com/onlinegames/free/hoylemiamisolitaire.html) – full PC version with 60-minute trial; free online version
+- [GameFools – Hoyle Miami Solitaire](https://www.gamefools.com/onlinegames/play/hoylemiamisolitaire.html) – full PC version with 60-minute trial; free online version
+- [Amazon – Hoyle Miami Solitaire (Download)](https://www.amazon.com/dp/B006ZNGN66) – PC download, $9.99
 
 **Databases**
 - [MobyGames – Hoyle South Beach Solitaire](https://www.mobygames.com/game/61052/hoyle-south-beach-solitaire/)
@@ -217,10 +217,14 @@ Hoyle Miami Solitaire comes from the later, Encore-published stretch of a series
 [^ref-26]: [Gamezebo – Hoyle Miami Solitaire game page (Wayback, June 2012)](http://web.archive.org/web/20120613183840/http://www.gamezebo.com:80/games/hoyle-miami-solitaire) – "By: Encore Software"; $6.99 plus free trial
 [^ref-27]: [IGN – Hoyle Miami Solitaire](https://www.ign.com/games/hoyle-miami-solitaire) – developer and publisher Encore; summary quote (its "Dec 31, 2008" release date is a placeholder and not used)
 [^ref-28]: [Download Hoyle Games – Hoyle Solitaire Games (Wayback, October 2011)](http://web.archive.org/web/20111005170114/http://downloadhoylegames.com/hoyle-solitaire-games) – product blurb: 100+ levels, 16 card-backs, Quick Play and Story Mode, mansion; $9.99
-[^ref-29]: [GameFools – Hoyle Miami Solitaire](https://www.gamefools.com/onlinegames/free/hoylemiamisolitaire.html) – still sold: full PC version with 60-minute trial, plus free online version
+[^ref-29]: [GameFools – Hoyle Miami Solitaire](https://www.gamefools.com/onlinegames/play/hoylemiamisolitaire.html) – still sold: full PC version with 60-minute trial, plus free online version
 [^ref-30]: [Encore (Hoyle Gaming) – HOYLE Miami Solitaire product page (Wayback, December 6, 2006)](https://web.archive.org/web/20061206004254/http://www.hoylegaming.com:80/product.asp?id=1117) – "more than 100 levels and 55 different game types, including four new and exclusive bonus games"; $19.99; 60-minute trial; system requirements; Encore, Inc., a Navarre Corporation Company
 [^ref-31]: [Metacritic – Hoyle Miami Solitaire details](https://www.metacritic.com/game/hoyle-miami-solitaire/details/) – PC, Encore Software, initial release date Nov 15, 2006; genre "Board"
 [^ref-32]: [Gamezebo – Hoyle Miami Solitaire game page (Wayback, August 2008)](https://web.archive.org/web/20080828160629/http://www.gamezebo.com/games/hoyle-miami-solitaire) – Encore Software publisher/developer; three and a half stars; pros and cons list
-[^ref-33]: [Amazon – Hoyle Miami Solitaire (Download)](https://www.amazon.com/dp/B006ZNGN66) – "Date First Available: October 10, 2006" (a catalogue field)
+[^ref-33]: [Amazon – Hoyle Miami Solitaire (Download)](https://www.amazon.com/dp/B006ZNGN66) – "Date First Available: October 10, 2006" (a catalogue field); $9.99, available in December 2026
 [^ref-34]: [eBay – Hoyle South Beach Solitaire, UK box photographs](https://www.ebay.com/itm/287437513392) – front and back of the sealed Greenstreet box: title, © 2007 Encore Software, Inc., system requirements
 [^ref-35]: [eBay – Hoyle South Beach Solitaire & Backgammon, box photographs](https://www.ebay.com/itm/168948502318) – front and back of the Encore bundle: "Hoyle Backgammon and Hoyle South Beach Solitaire © 2007 Encore Software, Inc."
+[^ref-36]: [Worthplaying – Vivendi Passes On 'Hoyle' Brand to Encore (December 21, 2004)](https://www.worthplaying.com/article/2004/12/21/news/21356-vivendi-passes-on-hoyle-brand-to-encore/) – "assignment of the Hoyle games license", effective December 23, 2004; Bruce Hack on "the sale of the Hoyle product line"
+[^ref-37]: [Encore Software / Navarre press release, December 21, 2004 (Wayback, April 2005)](https://web.archive.org/web/20050428205939/http://www.encoreusa.com:80/PressRelease/Press263.htm) – exclusive licensing agreement with The United States Playing Card Company
+[^ref-38]: [Hoyle Gaming (Encore) – home page (Wayback, December 5, 2006)](https://web.archive.org/web/20061205034608/http://hoylegaming.com/) – "Latin tempos and flourishes of Art Deco style energize this unique and captivating solitaire game"; $19.99
+[^ref-39]: [Download.com – Hoyle Miami Solitaire (Wayback, February 2008)](https://web.archive.org/web/20080225215710/http://www.download.com:80/Hoyle-Miami-Solitaire/3000-2647_4-10612361.html) – SpinTop Games listing; "Date Added: December 14, 2006"; $19.99, 60-minute trial
