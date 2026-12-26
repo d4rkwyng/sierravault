@@ -10,7 +10,7 @@ series: Playtoons
 engine: Gob
 protagonist: Spirou and Fantasio
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-11-12'
+last_updated: '2026-12-26'
 composer: [Emmanuel Chagnas]
 description: 'Playtoons 4: The Mandarine Prince is a 1995 interactive comic book and
   animation kit by Coktel Vision, published by Sierra On-Line, in which Spirou and
@@ -19,11 +19,11 @@ tags: [1990s, adventure, coktel, playtoons, sierra]
 ---
 # Playtoons 4: The Mandarine Prince
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
-Playtoons 4: The Mandarine Prince is an interactive comic book and animation kit developed by [[Coktel Vision]] and published by [[Sierra On-Line]].[^ref-2][^ref-3][^ref-7] Like the rest of the series, it lets players read through an interactive comic book and also build their own animated stories with an integrated editor.[^ref-3] It was released for Windows 3.x and Macintosh: Coktel published it in France in 1995, Sierra published it in Germany in 1995 (distributed by Sierra Coktel Deutschland), and Sierra released it in the United States in 1996.[^ref-18] The French magazine *SVM Multimédia* reported in October 1995 that Coktel planned to launch "le Prince Mandarine (avec Spirou)" that autumn,[^ref-29] and a retailer's advertisement in its December 1995 issue already listed the PC version.[^ref-30] *PC Novice* no. 32 (January 1996) listed it among five Playtoons titles "déjà disponibles" [already available], describing "Le Prince Mandarine, une nouvelle aventure du célèbre Spirou" ["Le Prince Mandarine, a new adventure of the famous Spirou"],[^ref-34] and *SVM Multimédia* no. 6 (March 1996) captioned a Dupuis feature "LE PRINCE MANDARINE : SPIROU DANS LA COLLECTION PLAYTOONS" [The Mandarine Prince: Spirou in the Playtoons collection].[^ref-35]
+Playtoons 4: The Mandarine Prince is an interactive comic book and animation kit developed by [[Coktel Vision]] and published by [[Sierra On-Line]].[^ref-2][^ref-3][^ref-7] Like the rest of the series, it lets players read through an interactive comic book and also build their own animated stories with an integrated editor.[^ref-3] It was released for Windows 3.x and Macintosh: Coktel published it in France in 1995, and Sierra released it in Germany (distributed by Sierra Coktel Deutschland) and, in 1996, in the United States.[^ref-18] MobyGames dates the German edition to 1995,[^ref-18] but *PC Spiel* was still calling it the newest Playtoons adventure in July 1996.[^ref-23] The French magazine *SVM Multimédia* reported in October 1995 that Coktel planned to launch "le Prince Mandarine (avec Spirou)" that autumn,[^ref-29] and a retailer's advertisement in its December 1995 issue already listed the PC version.[^ref-30] *PC Novice* no. 32 (January 1996) listed it among five Playtoons titles "déjà disponibles" [already available], describing "Le Prince Mandarine, une nouvelle aventure du célèbre Spirou" ["Le Prince Mandarine, a new adventure of the famous Spirou"],[^ref-34] and *SVM Multimédia* no. 6 (March 1996) captioned a Dupuis feature "LE PRINCE MANDARINE : SPIROU DANS LA COLLECTION PLAYTOONS" [The Mandarine Prince: Spirou in the Playtoons collection].[^ref-35]
 
 The fourth game again features the Franco-Belgian comic heroes Spirou and Fantasio, who had already starred in the second Playtoons game. This time they are up against crime boss Don Vito Cortizone in the country of Mandarine.[^ref-3] Like the other entries in the series, the game was aimed at children aged 4 to 10.[^ref-25] *PC Spiel* filed it under "Edutainment",[^ref-23] and Wikipedia describes the series as focused on teaching school topics.[^ref-1]
 
@@ -42,6 +42,8 @@ The fourth game again features the Franco-Belgian comic heroes Spirou and Fantas
 ## Story Summary
 
 Spirou first appeared in the comic strip that Rob-Vel created for the launch of *Le Journal de Spirou* on April 21, 1938, and Jijé introduced Fantasio in 1944.[^ref-19] In this adventure, Spirou and Fantasio are invited to Mandarine for the engagement party of Princess Clementine. When they arrive at the airport, Don Vito Cortizone makes them "a very strange proposition".[^ref-25] Their old enemy has just been made head of security for the country of Mandarine.[^ref-5] Cortizone, a Mafia boss modeled on Vito Corleone from *The Godfather*, first appeared in the comic album *Spirou à New York* (1987).[^ref-19] According to *MacFormat*, which calls him "Don Vito Bad-A-Luck", he has been hired to protect the princess by her father, Prince Sunkist, and enlists Spirou and Fantasio to help.[^ref-21]
+
+An episode of the Spirou animated television series has the same title, "Le prince Mandarine", and a similar premise: Spirou and Fantasio land at the airport of the principality of Mandarine and find Vito Cortizone working as its chief of police.[^ref-38] The game's credits name the broadcaster TF1 and Ciné-Groupe alongside Dupuis,[^ref-16] though no source found says outright that the game adapts the episode.
 
 Each Playtoons game includes a cartoon that introduces the characters and situations. Players can read the story straight through or jump to any page in it.[^ref-1]
 
@@ -67,6 +69,7 @@ MobyGames records no critic score for the game ("Moby Score n/a"),[^ref-3] but i
 
 - **MacFormat (UK), issue 37, May 1996:** Mike Goldsmith reviewed it together with *The Stone of Wakan* and gave the pair 88%. He describes Spirou as "a feisty hybrid of Tintin and Jimmy Olsen", covers both the Story and Construction options, and concludes that the two titles "are fine examples of how good children's titles can be".[^ref-21] The magazine's later buyers' guide listed it with its 88% from issue 37, calling it a "fine title".[^ref-22]
 - **PC Spiel (Germany), July 1996:** a short unscored review of *Der Mandarin-Prinz* said that "Die gewohnt hohe Qualität macht den Titel vor allem für die Jüngeren empfehlenswert" (its usual high quality makes it recommended above all for younger players).[^ref-23]
+- **MacAddict (US), September 1996:** a panel of children reviewed volumes 1 to 4 together and disliked them; the summary reads "Dull toon tales are pre-packed with gratuitous violence". The magazine added that "most of the adults found it charming".[^ref-39]
 - **l'Unità (Italy), 26 May 1997:** Roberto Giovannini described *Il Principe di Mandarancia* as part of a successful series for school-age and pre-school children, mixing stories to discover with a construction game in which the child can add their own voice or music and record the result.[^ref-24]
 
 In the United States, *PC Magazine* included the Playtoons Collection, whose four stories include The Mandarine Prince, in its "Top 100 CD-ROMs" of September 1996.[^ref-31]
@@ -110,14 +113,16 @@ Sierra's Spring 1996 catalogue sold the game for $24.95 for ages 4 to 10, or for
 | Date | Platform | Notes |
 |------|----------|-------|
 | 1995 | Windows 3.x, Macintosh | France; published by Coktel Vision[^ref-18] |
-| 1995 | Windows 3.x, Macintosh | Germany; published by Sierra On-Line, distributed by Sierra Coktel Deutschland[^ref-18] |
-| 1996 | Windows 3.x, Macintosh | United States; published by Sierra On-Line[^ref-18] |
+| 1995 per MobyGames; reviewed July 1996 | Windows 3.x, Macintosh | Germany; published by Sierra On-Line, distributed by Sierra Coktel Deutschland[^ref-18][^ref-23] |
+| 1996 | Windows 3.x, Macintosh | United States; published by Sierra On-Line,[^ref-18] in its Spring 1996 catalogue[^ref-25] |
+| By May 1996 | Not stated | Spain; *Super PC* listed *Espiru y el príncipe mandarín* among the newest Playtoons titles, 6,250 pesetas, with Spanish and English versions[^ref-40] |
 | Feb 1996 (announced) | Windows, Macintosh | Italy; *PC Open* announced *Il principe di Mandarancia* as the fourth Playtoons title, distributed by CTO[^ref-33] |
 | By May 1997 | Windows | Italy; reviewed in *l'Unità* as *Playtoons 4 - Il Principe di Mandarancia*, distributed by CTO[^ref-24] |
 
 ### Easter Eggs and Trivia
 
-- The game also has a German title, *Playtoons Nr. 4: Der Mandarin Prinz*, and a French jewel-case title, *Playtoons Nr. 4: Le Prince Mandarine*.[^ref-3] In Italy it was sold as *Playtoons 4 - Il Principe di Mandarancia*.[^ref-24]
+- The game also has a German title, *Playtoons Nr. 4: Der Mandarin Prinz*, and a French jewel-case title, *Playtoons Nr. 4: Le Prince Mandarine*.[^ref-3] In Italy it was sold as *Playtoons 4 - Il Principe di Mandarancia*,[^ref-24] and in Spain as *Espiru y el príncipe mandarín*.[^ref-40]
+- *CD-ROM Today* previewed the game in September 1995, before it had an English title: "it will star Spirou in an old manor house - or something."[^ref-41]
 
 ## Legacy
 
@@ -181,3 +186,7 @@ The ScummVM wiki (archived April 2026) lists the game as unsupported ("Support: 
 [^ref-35]: [SVM Multimédia, issue 6 (March 1996)](https://archive.org/details/svm-multimedia-06) – photo caption "LE PRINCE MANDARINE : SPIROU DANS LA COLLECTION PLAYTOONS" in a Dupuis feature; caption-level mention only
 [^ref-36]: [Sierra Buyer's Guide, Summer 1996 (Retro Gaming Product Catalogs)](https://archive.org/details/RetroGamingProductCatalogs) – "Playtoons: The Mandarin Prince $24.95"; Playtoons Bundle 2 $34.90
 [^ref-37]: [MacFormat, issue 50 (May 1997), retailer price list](https://archive.org/details/mac-format-050-may-1997) – "The Mandarine Prince £14.95" among the Playtoons titles
+[^ref-38]: [TV5Monde USA – Spirou, "Le prince Mandarine"](https://www.tivi5mondeusa.com/en/tv-guide/favorite-heroes/spirou/le-prince-mandarine-1104602) – episode summary (in French)
+[^ref-39]: [MacAddict no. 1, September 1996 (Internet Archive)](https://archive.org/details/MacAddict-001-199609) – children's panel review of "Playtoons Vols. 1-4"
+[^ref-40]: [Super PC no. 35, May 1996, p. 24 (Internet Archive)](https://archive.org/details/Super_PC_35) – five Playtoons titles on sale in Spain, ages 4 to 10, distributed by Coktel Educative
+[^ref-41]: [CD-ROM Today no. 17, September 1995 (Internet Archive)](https://archive.org/details/cd-rom-today-issue-17-1995-09) – preview of the coming Playtoons titles

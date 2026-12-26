@@ -661,7 +661,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1994** — [[1994 - Playtoons 1 - Uncle Archibald|Playtoons 1: Featuring Uncle Archibald]] — Last Updated: 2026-12-22
 - **1995** — [[1995 - Playtoons 2 - The Case of the Counterfeit Collaborator|Playtoons 2: The Case of the Counterfeit Collaborator]] — Last Updated: 2026-12-04
 - **1995** — [[1995 - Playtoons 3 - The Secret of the Castle|Playtoons 3: Secret of the Castle]] — Last Updated: 2026-12-26
-- **1995** — [[1995 - Playtoons 4 - The Mandarine Prince|Playtoons 4: The Mandarine Prince]] — Last Updated: 2026-11-12
+- **1995** — [[1995 - Playtoons 4 - The Mandarine Prince|Playtoons 4: The Mandarine Prince]] — Last Updated: 2026-12-26
 - **1995** — [[1995 - Playtoons 5 - The Stone of Wakan|Playtoons 5: The Stone of Wakan]] — Last Updated: 2026-12-21
 
 ## Police Quest
