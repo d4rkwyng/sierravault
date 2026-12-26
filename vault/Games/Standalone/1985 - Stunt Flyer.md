@@ -11,13 +11,13 @@ series: Standalone
 engine: null
 protagonist: Player (Stunt Pilot)
 sierra_lineage: Sierra Published
-last_updated: '2026-11-15'
+last_updated: '2026-12-26'
 description: Stunt Flyer is a precision-aerobatics flight simulator for the Commodore 64, developed by Nice Ideas of Sophia Antipolis, France, and published by Sierra On-Line in 1985.
 tags: [1980s, sierra, simulation, standalone]
 ---
 # Stunt Flyer
 
-<small style="color: gray">Last updated: November 15, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -69,13 +69,15 @@ According to Retro365, Aubry wrote a routine that scored each figure by how clos
 
 ### Contemporary Reviews
 
-*Compute!'s Gazette* reviewed the game in its January 1986 issue (David Florance, p. 55). It called the competition "the most enjoyable thing about Stunt Flyer". It also said the game was "for those who like excitement in their software. There won't be any dull moments"[^ref-16]. The review listed the price as $24.95 on disk[^ref-16]. The October 1985 issue of the *Computer Entertainer* newsletter likewise gave a list price of $24.95, described watching an expert fly "twenty aerobatic maneuvers" and noted that the keyboard "offers more precise control" than the joystick[^ref-23].
+*Compute!'s Gazette* reviewed the game in its January 1986 issue (David Florance, p. 55). It called the competition "the most enjoyable thing about Stunt Flyer". It also said the game was "for those who like excitement in their software. There won't be any dull moments"[^ref-16]. The review listed the price as $24.95 on disk[^ref-16]. The October 1985 issue of the *Computer Entertainer* newsletter likewise gave a list price of $24.95, described watching an expert fly "twenty aerobatic maneuvers" and noted that the keyboard "offers more precise control" than the joystick. It gave two and a half stars out of four for graphics and three and a half for play action, called the game "a welcome change of pace from the more straightforward flight simulators" and recommended it[^ref-23].
+
+Ervin Bobo's review in *RUN* (January 1986) was more mixed. It praised the manual as "the best tutorial I've seen on the aerodynamics of flight" but called the landscape graphics "mediocre" and the crash scene "a static rendering that looks as if it were lifted out of a coloring book". Without the replay, Bobo wrote, Stunt Flyer would be "only a mediocre simulator"; the replay was "the saving grace of the game"[^ref-30].
 
 The competition crash feature looked worse in hindsight. In 1994 Sierra's *InterAction* magazine described Stunt Flyer as "perhaps the one game that Ken Williams heavily evangelized that he would now rather forget". It said the crash-the-software feature produced angry customer letters and a short shelf life[^ref-17].
 
 ### Modern Assessment
 
-There is little modern commentary on the game. On Lemon64, the only user comment (by Frightmare, March 31, 2025) rates it 6/10. The commenter wrote: "I hadn't the patience to master the controls, but I must admit that watching the replay of the flight is pretty entertaining and probably the best part of the game"[^ref-2].
+There is little modern commentary on the game. On Lemon64, the only user comment (March 31, 2025) rates it 6/10. The commenter wrote: "I hadn't the patience to master the controls, but I must admit that watching the replay of the flight is pretty entertaining and probably the best part of the game"[^ref-2].
 
 **Aggregate Scores:**
 - **Lemon64:** 6/10 (1 vote)[^ref-2]
@@ -84,11 +86,13 @@ There is little modern commentary on the game. On Lemon64, the only user comment
 
 ### Origins
 
-The manual credits the game as "Programmed by Nice Ideas, Sophia Antipolis, France"[^ref-20]. Retro365 reports that Nice Ideas was the former French office of Mattel Electronics, which became independent in 1984. It also reports that Patrick Aubry, who had studied aeronautics, spent a full year modelling the Pitts Special and its aerobatic maneuvers[^ref-3]. Lemon64 credits Aubry as the coder[^ref-2].
+The manual credits the game as "Programmed by Nice Ideas, Sophia Antipolis, France"[^ref-20]. Retro365 reports that Nice Ideas was the former French office of Mattel Electronics, which became independent in 1984[^ref-3]. In the Gamotek interview, given more than 30 years later, programmer and co-founder Patrick Aubry said that Mattel gave up Intellivision game development in 1984 and that about a dozen of the team formed Nice Ideas that April. The company took Stunt Flyer as a commission from Sierra. Aubry, who had studied aeronautics, simplified the equations for an aircraft's behaviour so that they would fit in the program, and named the game as the best memory of those programming years. Development took "une année pleine, soirées et week-end compris" ("a full year, evenings and weekends included")[^ref-26]. Lemon64 also credits Aubry as the coder[^ref-2].
+
+Sierra's plans were public by July 1984, when *Computer Entertainer* reported that Stunt Flyer was coming for the Apple, C64, IBM PC/PCjr and Coleco[^ref-27]. In May 1985 the newsletter said that Sierra had taken it off the schedule for the time being: it was "90% finished", but "some bugs" were "driving them buggy"[^ref-28].
 
 ### Production
 
-Retro365 reports that Aubry made a 4,000-mile trip from France to California late in development. There he spent two weeks with Sierra and with aerobatic pilot and flying coach Alan Gerringer (spelled "Geringer" by Retro365)[^ref-3]. The manual credits Gerringer as "Aerobatic Consultant"[^ref-20].
+Retro365 reports that Aubry made a 4,000-mile trip from France to California late in development[^ref-3]. Aubry recalled spending 15 days at Sierra to finish the game and meeting an aerobatic pilot there[^ref-26]. Retro365 names the pilot as flying coach Alan Gerringer (spelled "Geringer")[^ref-3]. The manual credits Gerringer as "Aerobatic Consultant"[^ref-20].
 
 *Compute!'s Gazette* gave the manual as 47 pages[^ref-16]. The scanned manual's numbered pages also run to page 47 (the warranty)[^ref-20]. Retro365 gives 48 pages[^ref-3]. The manual credits Annette Gerth Childs as its author[^ref-20].
 
@@ -116,7 +120,9 @@ According to Retro365, the most significant technical feature was the scoring ro
 
 ### Cut Content
 
-No cut content has been documented for the Commodore 64 release.
+The Apple, IBM PC/PCjr and Coleco versions planned in 1984[^ref-27] are not known to have been released.
+
+Aubry remembered designing an "erase floppy" function for the competition: a crash would have wiped the game disk. Aubry thought it was left out of the final version[^ref-26]. Before release, *Electronic Games* (March 1985) still warned that a crash "will cause your disk to crash as well". Sierra's John Williams told the magazine, "It's sort of crazy"[^ref-29].
 
 ### Version History
 
@@ -124,7 +130,7 @@ No cut content has been documented for the Commodore 64 release.
 |---------|------|----------|-------|
 | Original release | 1985 | Commodore 64 | MobyGames gives September 1985[^ref-1]; advertised in *RUN*, October 1985[^ref-19] |
 
-Sources disagree on the release year. *InterAction* (1994), Sierra Gamers and The Sierra Chest give 1983[^ref-17][^ref-7][^ref-10]. The October 1985 advertisement, the January 1986 *Gazette* review (which calls it "Sierra's new action software") and MobyGames all point to 1985[^ref-19][^ref-16][^ref-1]. The manual itself carries the line "© 1985 Sierra On-Line, Inc." (p. 47)[^ref-20].
+Sources disagree on the release year, but the newsletter reports show that the game was still unfinished in May 1985[^ref-28]. *InterAction* (1994), Sierra Gamers and The Sierra Chest give 1983[^ref-17][^ref-7][^ref-10]. The October 1985 advertisement, the January 1986 *Gazette* review (which calls it "Sierra's new action software") and MobyGames all point to 1985[^ref-19][^ref-16][^ref-1]. The manual itself carries the line "© 1985 Sierra On-Line, Inc." (p. 47)[^ref-20].
 
 ### Technical Issues
 
@@ -186,7 +192,7 @@ Writing in 1994, *InterAction* used Stunt Flyer as a cautionary "then" example i
 ## References
 
 [^ref-1]: [MobyGames – Stunt Flyer](https://www.mobygames.com/game/122956/stunt-flyer/) – September 1985 Commodore 64 release, Nice Ideas developer, Sierra publisher, 20 stunts, 1st-person and side-scrolling replay modes, keyboard or joystick
-[^ref-2]: [Lemon64 – Stunt Flyer](https://www.lemon64.com/game/stunt-flyer) – 1985, coder Patrick Aubry, aerobatic consultant Alan Gerringer, Frightmare's 6/10 comment (March 31, 2025)
+[^ref-2]: [Lemon64 – Stunt Flyer](https://www.lemon64.com/game/stunt-flyer) – 1985, coder Patrick Aubry, aerobatic consultant Alan Gerringer, a user's 6/10 comment (March 31, 2025)
 [^ref-3]: [Retro365 – Stunt Flyer, the first game from Europe](https://retro365.blog/2023/05/24/stunt-flyer-the-first-game-from-europe/) – 2023 blog post citing a Gamotek interview with Patrick Aubry: Nice Ideas history, the year-long Pitts Special modelling, the 4,000-mile trip, Alan Geringer, the scoring routine, the competition deadline, and "first published game developed in Europe"
 [^ref-5]: [Space Quest Omnipedia – Stunt Flyer](https://spacequest.fandom.com/wiki/Stunt_Flyer) – unused SQ4 bargain-bin item, box-text transcription, restoration in NewRisingSun's CD Version Update
 [^ref-7]: [Sierra Gamers – Stunt Flyer](https://www.sierragamers.com/stunt-flyer/) – fan catalog entry (lists release date as 1983)
@@ -205,3 +211,8 @@ Writing in 1994, *InterAction* used Stunt Flyer as a cautionary "then" example i
 [^ref-23]: [Computer Entertainer, Vol. 4 No. 7 (October 1985) – Stunt Flyer review](https://archive.org/details/computer-entertainer-4-7) – "twenty aerobatic maneuvers", Pitts Special, keyboard "offers more precise control", "at least 15 maneuvers with a minimum score of 50%", $1000 contest, MSR $24.95
 [^ref-24]: [Stunt Flyer competition card, scan hosted by PixelatedArcade](https://pixelatedarcade.s3.us-east-005.dream.io/pictures/package-contents/2075/picture_Sierra-Stunt-Flyer-Competition.jpg) – "$1,000 GRAND PRIZE TO THE MOST SKILLED STUNT PILOT!", entries postmarked by March 31, 1986, P.O. Box 485 Coarsegold, CA
 [^ref-25]: [PixelatedArcade – Stunt Flyer releases](https://pixelatedarcade.com/games/stunt-flyer/releases) – SRL-823, 1985, 5.25" disk; package contents: instruction manual, reference card, competition card, warranty registration card
+[^ref-26]: [Gamotek – interview with Patrick Aubry, by Pascal Bernard (in French)](https://www.gamotek.fr/patrick-aubry/) – Nice Ideas founded April 1984, commission from Sierra, year-long development, 15 days in California, the "erase floppy" idea
+[^ref-27]: [Computer Entertainer, July 1984](https://archive.org/details/computer-entertainer-3-4) – "STUNT FLYER, for Apple, C64, PC/PCjr, and Coleco"
+[^ref-28]: [Computer Entertainer, May 1985, p. 10, "Sierra Update"](https://archive.org/details/computer-entertainer-4-2) – taken off schedule, "90% finished", bugs
+[^ref-29]: [Electronic Games, March 1985, p. 9](https://archive.org/details/Electronic_Games_Volume_03_Number_03_1985-03_Reese_Communications_US) – the contest, judged by a professional stunt flyer; John Williams quote
+[^ref-30]: [RUN, January 1986, Software Gallery, review by Ervin Bobo](https://archive.org/details/run-magazine-25) – manual, graphics, instant replay, $24.95
