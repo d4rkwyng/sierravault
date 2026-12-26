@@ -1,14 +1,14 @@
 ---
 title: "Timeline 2000–present"
 type: reference
-last_updated: '2026-12-25'
+last_updated: '2026-12-26'
 description: "Post-acquisition Sierra catalog timeline — Vivendi era through Activision Blizzard mothballing, alumni studios continuing the lineage, and Microsoft Gaming acquisition. Year by year through 2026."
 tags: [reference, timeline, post-sierra-history]
 ---
 
 # Timeline 2000–present
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -251,7 +251,7 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 **Obituary:** Tim Curry, the voice of Gabriel Knight in [[1993 - Gabriel Knight - Sins of the Fathers|Sins of the Fathers]] (1993) and [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] (1999), died on August 25, 2026, aged 80.[^ref-71]
 
 **Current state (December 2026):**
-Most of the Sierra IP catalog sits with Microsoft Gaming after the Activision Blizzard acquisition.[^ref-12] Exceptions include *Homeworld* (Gearbox bought the series in 2013 and Take-Two now owns it),[^ref-8][^ref-35] *Leisure Suit Larry* (Codemasters bought the IP in February 2009; Electronic Arts bought Codemasters in 2021),[^ref-5][^ref-42] *Tribes* (sold to Hi-Rez Studios in 2010, now with its spin-off Prophecy Games)[^ref-24] and the *Hoyle* games licence (assigned to Encore effective December 23, 2004).[^ref-43] *Leisure Suit Larry*'s two newest games left Steam and GOG on October 23, 2026, after the classic titles had already been delisted from Steam.[^ref-70][^ref-42] Alumni projects continue (Jane Jensen, the Guys from Andromeda, the Coles, Pierre Gilhodes).
+Most of the Sierra IP catalog sits with Microsoft's Xbox division (called Microsoft Gaming until April 2026)[^ref-133] after the Activision Blizzard acquisition.[^ref-12] Exceptions include *Homeworld* (Gearbox bought the series in 2013 and Take-Two now owns it),[^ref-8][^ref-35] *Leisure Suit Larry* (Codemasters bought the IP in February 2009; Electronic Arts bought Codemasters in 2021),[^ref-5][^ref-42] *Empire Earth*, *Evil Genius*, *Ground Control*, *Lords of Magic* and *Lords of the Realm* (acquired by Rebellion in July 2009),[^ref-5] *Tribes* (sold to Hi-Rez Studios in 2010, now with its spin-off Prophecy Games)[^ref-24] and the *Hoyle* games licence (assigned to Encore effective December 23, 2004).[^ref-43] *Leisure Suit Larry*'s two newest games left Steam and GOG on October 23, 2026, after the classic titles had already been delisted from Steam.[^ref-70][^ref-42] Alumni projects continue (Jane Jensen, the Guys from Andromeda, the Coles, Pierre Gilhodes).
 
 ---
 
@@ -399,3 +399,4 @@ Three patterns characterize this period:
 [^ref-130]: English Amiga Board. "Police Quest III enhanced by SCP," post #1 by Estrayk, 3 January 2026. *(link removed: the page links to downloads of full modified builds of a commercially sold game)*
 [^ref-131]: [SteamDB — Empire Earth: Gold Edition](https://steamdb.info/app/254760/info/) — "Release Date 26 May 2026"; publisher Rebellion
 [^ref-132]: [GamingOnLinux — Five more classics join the GOG Preservation Program](https://www.gamingonlinux.com/2026/10/five-more-classics-join-the-gog-preservation-program/) — "GOG v2 changelog (29 October 2026)"
+[^ref-133]: [Xbox Wire — We Are XBOX (April 23, 2026)](https://news.xbox.com/en-us/2026/04/23/we-are-xbox/) — Microsoft's gaming team drops the name "Microsoft Gaming"
