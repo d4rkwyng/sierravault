@@ -24,9 +24,9 @@ tags: [1990s, adiboo, educational, sierra]
 
 Adiboo: Magical Playland is a French edutainment game developed by [[Coktel Vision]] and released in 1996 for Windows and Macintosh platforms[^ref-1][^ref-13]. Originally titled "Adibou 2" (also "Adibou : Disque environnement") in France, it is the successor to the first Adibou[^ref-13]. Coktel Vision had been a subsidiary of Sierra On-Line since a deal finalised on 29 October 1993[^ref-18], and in the United States the game was published by Sierra On-Line and Knowledge Adventure[^ref-3][^ref-4]. The game stars Adiboo, described as a "wise and acclaimed extraterrestrial" who teaches children reading, counting, and various life skills through interactive mini-games set in a vibrant, animated world[^ref-5][^ref-6].
 
-The game achieved significant popularity among young children during the late 1990s, becoming what one user described as "a smash hit at my kindergarten"[^ref-1]. Separate "I can read and I can count" lesson discs (ages 4-5 and 6-7), released in 1996 alongside the main disc, offered "30 exercises covering 3 levels of difficulty"[^ref-5][^ref-13]. Players interact with Adiboo's colorful house and garden environment, engaging in activities ranging from baking cakes and gardening to a construction game, a mask game and a Breakout-style bricks game[^ref-13][^ref-8].
+CNET France dates the character's real success ("un véritable succès") to this game's release in 1996[^ref-30], and one Glitchwave user remembered it as "a smash hit at my kindergarten"[^ref-1]. Separate "I can read and I can count" lesson discs (ages 4-5 and 6-7), released in 1996 alongside the main disc, offered "30 exercises covering 3 levels of difficulty"[^ref-5][^ref-13]. Players interact with Adiboo's colorful house and garden environment, engaging in activities ranging from baking cakes and gardening to a construction game, a mask game and a Breakout-style bricks game[^ref-13][^ref-8].
 
-The Adibou series was Coktel Vision's long-running commercial success, selling over 1.5 million copies by 1997[^ref-18][^ref-17]. Coktel Vision was sold to Mindscape in October 2005, and Mindscape kept the Coktel brand until it closed in 2011[^ref-18]. The game has been retrospectively described as "one of the most unusual, weird, bizarre games I've ever played," with its distinctive art style featuring faces on nearly every object and occasionally jarring content that "would surely fall into a Buzzfeed list of 'Kids' Games We Can't Believe Were For Kids'"[^ref-9][^ref-10].
+Le Monde has called the Adibou series a commercial success ("succès commercial")[^ref-27]. Coktel Vision was sold to Mindscape in October 2005, and Mindscape kept the Coktel brand until it closed in 2011[^ref-18]. The game has been retrospectively described as "one of the most unusual, weird, bizarre games I've ever played," with its distinctive art style featuring faces on nearly every object; the same blogger thought it so weird that it "would surely fall into a Buzzfeed list of 'Kids' Games We Can't Believe Were For Kids'"[^ref-9][^ref-10].
 
 > [!info]- Game Info
 > **Developer:** [[Coktel Vision]][^ref-1]
@@ -34,7 +34,7 @@ The Adibou series was Coktel Vision's long-running commercial success, selling o
 > **Publisher:** [[Knowledge Adventure]] (US), Coktel Vision (EU), [[Sierra On-Line]] (US)[^ref-3]
 > **Engine:** Coktel Vision engine, now supported by ScummVM's "Gob" engine[^ref-17]; VMD video[^ref-19]
 > **Platforms:** Windows, Mac[^ref-1]
-> **Release Year:** 1996[^ref-13][^ref-15]
+> **Release Year:** 1996[^ref-13][^ref-15][^ref-31]
 > **Series:** Adiboo
 > **Protagonist:** Adiboo
 > **Sierra Lineage:** Sierra Label (Coktel)
@@ -43,7 +43,7 @@ The Adibou series was Coktel Vision's long-running commercial success, selling o
 
 The game introduces players to the world of Adiboo, a blonde-haired, pointed-eared alien child who lives in a charming house designed to resemble his own appearance, complete with a turned-up cap[^ref-9]. Adiboo shares his home with Pup (Plop in French), a yellow dog with "a suction cup for legs"[^ref-9][^ref-4]. Together, they inhabit a "living" world that grows with the child player, teaching responsibility and creative skills through interactive exploration[^ref-5].
 
-The setting centers on Adiboo's house and its surrounding garden[^ref-13]. Inside the house, the player can bake cakes with Kicook, watch a television showing two songs and other short clips, listen to Radio Adibou, and play a construction game, a mask game and Bricks[^ref-13]. On a birthday or at Christmas, two CDs to listen to appear at the foot of the television[^ref-13]. The separate lessons develop reading and counting skills[^ref-5].
+The setting centers on Adiboo's house and its surrounding garden[^ref-13]. Inside the house, the player can bake cakes with Kicook, watch a television (two songs and other short clips according to French Wikipedia, "twelve cartoons" according to Coming Soon Magazine[^ref-26]), listen to Radio Adibou, and play a construction game, a mask game and Bricks[^ref-13]. On a birthday or at Christmas, two CDs to listen to appear at the foot of the television[^ref-13]. The separate lessons develop reading and counting skills[^ref-5].
 
 In the garden, players grow fruit and vegetables in the vegetable patch with Robitok (Robbytock in English), grow flowers, change Pup's kennel or the birds' shelter, and play with the red ball[^ref-13][^ref-4]. The game also features an antagonist element, with players occasionally encountering and combating "the mean monster-blob" in certain mini-games[^ref-6]. The narrative structure is loose, focusing primarily on open-ended exploration and skill-building rather than a linear story progression, with Adiboo serving as a friendly guide and companion throughout the child's educational journey[^ref-5][^ref-6].
 
@@ -63,7 +63,7 @@ The game is structured as a collection of interconnected mini-games and activiti
 - **Cake-Making:** Baking cakes with Kicook, the robot cook[^ref-13][^ref-4]
 - **Drawing Minigame:** The player can place elements in a drawing[^ref-4]
 - **The Garden:** Outdoor area for growing flowers, fruit and vegetables[^ref-13]
-- **Indoor Games:** A construction game, a mask game, Bricks, a face maker and a match-the-face game[^ref-13][^ref-8][^ref-10]
+- **Indoor Games:** Coming Soon Magazine counts four: a portrait game, a construction game, an animated jigsaw and a "wall game" played with a racket, apparently the one French Wikipedia calls Bricks[^ref-26][^ref-13]
 
 ### Puzzles and Mechanics
 
@@ -71,8 +71,8 @@ The game incorporates diverse mini-games designed to teach different skills. The
 
 Additional gameplay elements include:
 - **Breakout Game:** An arcade-style brick-breaking game[^ref-8][^ref-9]
-- **Face Maker:** A creative tool for constructing faces[^ref-8]
-- **Match-the-Face Game:** A memory and matching puzzle[^ref-10]
+- **Portrait Game:** "Two games in one": a freehand mode for making funny characters, and a recognition and memory game of matching faces[^ref-26][^ref-8][^ref-10]
+- **Animated Jigsaw:** 9 to 20 pieces, depending on the difficulty chosen[^ref-26]
 - **Sims-type Minigame:** LaunchBox's description mentions "a Sims-type minigame"[^ref-8]
 - **Gardening System:** Players grow plants, which are then used in the kitchen[^ref-9][^ref-13]
 
@@ -82,7 +82,7 @@ The game also includes content from Play Toons 1: Uncle Archibald, another Cokte
 
 ### Contemporary Reviews
 
-Coming Soon Magazine reviewed the US release, *Adiboo: I can read, I can count!*, for PC and Macintosh. It described two CDs, one labeled Environment and the other Application, with two applications "each containing fifteen different activities". It also noted the 12 kitchen recipes made with Keecook the robot cook, and a construction game built from the "Playtoons" range, "another series from Sierra Edutainment"[^ref-26]. The 1996 "Lecture et Calcul" add-on disc was rated 18/20 by the French magazine PC Team, which also gave it its quality label[^ref-13]. The review was Valérie Robert's "Découvrir : Adibou 2 - Je lis, je calcule", in *PC Team* no. 16, September 1996, p. 70[^ref-13]. No ESRB rating is confirmed: LaunchBox lists "E - Everyone" on an entry that dates the game to 1999[^ref-8], while Kotaku's database lists its content rating as N/A[^ref-16].
+Coming Soon Magazine reviewed the English-language package *Adiboo: I can read, I can count!* for PC and Macintosh and rated it 90% overall (graphics 90%, sound 85%, music 88%, gameplay 90%, interest 94%)[^ref-26]. It described two CDs, one labeled Environment and the other Application, with two applications "each containing fifteen different activities". It also noted the 12 kitchen recipes made with Keecook the robot cook, and a construction game built from the "Playtoons" range, "another series from Sierra Edutainment"[^ref-26]. The 1996 "Lecture et Calcul" add-on disc was rated 18/20 by the French magazine PC Team, which also gave it its quality label[^ref-13]. The review was Valérie Robert's "Découvrir : Adibou 2 - Je lis, je calcule", in *PC Team* no. 16, September 1996, p. 70[^ref-13]. No ESRB rating is confirmed: LaunchBox lists "E - Everyone" on an entry that dates the game to 1999[^ref-8], while Kotaku's database lists its content rating as N/A[^ref-16].
 
 ### Modern Assessment
 
@@ -139,7 +139,7 @@ No specific cut content has been documented in available research materials.
 | 2.12 | Undated | Windows/Mac | Win/Mac Hybrid release[^ref-5] |
 | 2.13 | Undated | Windows/Mac | Labelled "US Release"; reported to be the European English release[^ref-5] |
 | 2.13 | Undated | Windows/Mac | Win/Mac Hybrid[^ref-5] |
-| Adibou : environnement | 1996 | Windows/Mac | French release[^ref-1] |
+| Adibou : environnement | 1996 | Windows/Mac | French release[^ref-1]; the French national library holds a 1996 two-disc set with the "environnement" disc (ages 4-7) and an "application" disc (ages 4-5)[^ref-31] |
 | Addy Junior: Natur + Technik | - | Windows/Mac | German 2×CD-ROM; likely the Nature and Science add-on[^ref-1][^ref-5] |
 
 ### Technical Issues
@@ -152,7 +152,7 @@ Modern compatibility presents challenges for players attempting to run Adiboo: M
 
 ### Easter Eggs and Trivia
 
-The Cutting Room Floor wiki documents several hidden developer messages and easter eggs within the game files:
+The Cutting Room Floor wiki documents two hidden files, which it says were added "in the latest releases of the game"[^ref-3]. These and other easter eggs include:
 
 - **Hidden Developer Message:** A 256-color BMP file named BOU.KEY contains French text with development team credits encoded as flipped pixel values, including the phrase "THE TALKING GARDEN GNOME!" (in TCRF's translation of the French "LE NAIN DE JARDIN QUI PARLE!")[^ref-3]
 - **Hidden Audio Easter Egg:** The file BOU1.KEY contains the Magnum P.I. TV series intro theme, hidden within the game data[^ref-3]
@@ -167,15 +167,15 @@ The game contains surprisingly dark moments for children's software. One scene f
 
 ## Voice Cast
 
-Voice cast information is not documented in available research materials. The game features spoken dialogue from Adiboo and other characters, and one Glitchwave commenter called the theme song "Insanely catchy"[^ref-1].
+Sources differ on the French voices. Konbini says Pierre-Alain de Garrigues voiced Adibou and all the characters of the house[^ref-24]. French Wikipedia credits Annabelle Roux as Adibou in *Adibou 2*, lists Dolly Vanden in the role from 1996 to 2005, and gives Robitoc to Garrigues[^ref-32]. No credits for other languages have been found. One Glitchwave commenter called the theme song "Insanely catchy"[^ref-1].
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-Sales figures for this title alone are not available, but the Adibou series as a whole had sold over 1.5 million copies by 1997[^ref-17][^ref-18]. In 1993 the series covered 65% of the French edutainment market, rising to 75% by 1996[^ref-18]. One user recalled the game being "a smash hit at my kindergarten"[^ref-1].
+No sales figure for this game or for the Adibou series has been verified. English Wikipedia gives over 1.5 million copies for Adibou[^ref-17], but its source is Coming Soon Magazine, which was describing the ADI series for children aged 7 to 15[^ref-26]. A 65% share of the French educational software market was likewise Coktel's own estimate, reported in 1994, for its international "Adi" range[^ref-28]. One user recalled the game being "a smash hit at my kindergarten"[^ref-1].
 
-After Mindscape's closure, the Adibou rights were sold to Ubisoft. The series went dormant in 2009, and in 2020 Wiloki, an educational start-up founded by the children of series co-creator Roland Oskian, partnered with Ubisoft to revive the character, releasing Adibou: La Chanson d'Adibou in May 2022[^ref-17]. Before that revival, The Casual Gamer blog quoted Giant Bomb describing the series as "long forgotten"[^ref-9].
+After Mindscape's closure, the Adibou rights were sold to Ubisoft. The series went dormant in 2009, and in 2020 Wiloki, an educational start-up founded by the children of series co-creator Roland Oskian, partnered with Ubisoft to revive the character, leading to a new game, *Adibou by Wiloki*[^ref-17][^ref-33]. On April 28, 2022 Ubisoft announced it as available in French, English and German on iOS, Android, PC and Mac[^ref-29]; CNET France called it a faithful remake of *Adibou 2*[^ref-30]. Before that revival, The Casual Gamer blog quoted Giant Bomb describing the series as "long forgotten"[^ref-9].
 
 ### Publishers and Distribution
 
@@ -236,7 +236,7 @@ The game occupies an interesting position within Sierra's broader catalog: Cokte
 [^ref-15]: [Giant Bomb – Adiboo: Magical Playland](https://giantbomb.com/wiki/Games/Adiboo_Magical_Playland) – database entry: 1996, Coktel Vision
 [^ref-16]: [Kotaku – Adiboo: Magical Playland](https://kotaku.com/games/adiboo-magical-playland) – database entry: Knowledge Adventure publisher, content rating N/A
 [^ref-17]: [Wikipedia – Adibou](https://en.wikipedia.org/wiki/Adibou) – series overview, creator Roland Oskian, ScummVM Gob engine support, 2009 dormancy, 2022 Wiloki/Ubisoft revival
-[^ref-18]: [Wikipedia – Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) – Sierra acquisition (29 October 1993), Adibou sales and market share, 2005 sale to Mindscape
+[^ref-18]: [Wikipedia – Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) – Sierra acquisition (29 October 1993), 2005 sale to Mindscape
 [^ref-19]: [MultimediaWiki – VMD](https://wiki.multimedia.cx/index.php?title=VMD) – "Video and Music Data" format, use in Coktel's ADI/Addy series
 [^ref-20]: [ScummVM – Welcome to Adibou's magical wonderland](https://www.scummvm.org/news/20221210/) – 10 December 2022 news post: Adibou 2 support added, Environment CD requirement, Read/Count discs supported first
 [^ref-21]: [ScummVM – Off to Adibou's Land of Sciences!](https://scummvm.org/news/20250702) – 2 July 2025 news post: Nature & Sciences, a 1998 expansion, now supported; 3D car minigame not supported
@@ -244,4 +244,11 @@ The game occupies an interesting position within Sierra's broader catalog: Cokte
 [^ref-23]: [GOG Dreamlist – Adiboo: Magical Playland (1996)](https://www.gog.com/dreamlist/game/adiboo-magical-playland-1996) – Dreamlist entry: Coktel Vision, Knowledge Adventure, PC (Windows), point-and-click, educational
 [^ref-24]: [Konbini – Dix bails sur Adibou que tu n'as peut-être jamais entendus](https://www.konbini.com/techno/dix-bails-sur-adibou-que-tu-nas-peut-etre-jamais-entendus/) – Nailabouakaz, 9 November 2021: Manuelle Mauger called co-creator ("cocréatrice"), Roland Oskian "cocréateur"; recipes tested by the team
 [^ref-25]: [Coktel – Adibou Musique minisite (Wayback Machine, 12 April 2001)](https://web.archive.org/web/20010412230048/http://www.coktel.fr/minisites/adiboumusique/sommaire.html) – French publisher description of the Musique disc: Mélodica, the Musicotron, Bouzzy Goulum
-[^ref-26]: [Coming Soon Magazine – Adiboo: I can read, I can count! PC & Macintosh Review (Wayback)](http://web.archive.org/web/20190516154903/http://www.csoon.com/issue21/adiboo.htm) – issue 21 review: two CDs (Environment, Application), fifteen activities per application, 12 recipes with Keecook, Playtoons construction game, Sierra as US publisher
+[^ref-26]: [Coming Soon Magazine – Adiboo: I can read, I can count! PC & Macintosh Review (Wayback)](http://web.archive.org/web/20190516154903/http://www.csoon.com/issue21/adiboo.htm) – issue 21 review: two CDs (Environment, Application), fifteen activities per application, ratings, 12 recipes with Keecook, four house games, 1.5 million copies of the ADI series, Sierra as US publisher
+[^ref-27]: [Le Monde – Muriel Tramis, première créatrice de jeux vidéo décorée de la Légion d'honneur (Wayback, 18 October 2019)](http://web.archive.org/web/20191018143857/https://www.lemonde.fr/pixels/article/2018/07/19/muriel-tramis-premiere-creatrice-de-jeux-video-decoree-de-la-legion-d-honneur_5333620_4408996.html) – 19 July 2018; "La série, succès commercial"
+[^ref-28]: [Les Echos – L'américain Sierra-On-Line absorbe Coktel Vision, 4 May 1994 (Wayback)](https://web.archive.org/web/20190820163413/https://www.lesechos.fr/1994/05/lamericain-sierra-on-line-absorbe-coktel-vision-881547) – "gamme internationale de programmes « Adi »", Coktel's estimate of 65% of the French market
+[^ref-29]: [Ubisoft News – Meet Adibou, the Alien Who Introduced Many French Speakers to Videogames](https://news.ubisoft.com/en-us/article/6DGyBZhaDiUfrZy3P0SWwN/meet-adibou-the-alien-who-introduced-many-french-speakers-to-videogames) – April 28, 2022; Wiloki partnership, platforms and languages
+[^ref-30]: [CNET France – Retour en enfance, le remaster d'Adibou est dispo sur Android et iOS (Wayback, 14 September 2025)](http://web.archive.org/web/20250914062048/https://www.cnetfrance.fr/news/retour-en-enfance-le-remaster-d-adibou-est-dispo-sur-android-et-ios-39941243.htm) – April 28, 2022; "remake fidèle à Adibou 2"
+[^ref-31]: [Bibliothèque nationale de France – Adibou : accompagnement scolaire, je lis, je calcule ! 2](https://catalogue.bnf.fr/ark:/12148/cb38339017h) – © 1996, Coktel Vision; two CD-ROMs, catalogued August 1996
+[^ref-32]: [Wikipédia (FR) – Adi (série de jeux vidéo)](https://fr.wikipedia.org/wiki/Adi_(s%C3%A9rie_de_jeux_vid%C3%A9o)) – French voices of the Adibou series
+[^ref-33]: [Google Play – Adibou by Wiloki](https://play.google.com/store/apps/details?id=com.adel.adibou&hl=en) – store title of the 2022 game
