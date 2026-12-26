@@ -34,7 +34,7 @@ The fourth game again features the Franco-Belgian comic heroes Spirou and Fantas
 > **Engine:** Gob engine[^ref-2][^ref-5]
 > **Composer:** Emmanuel Chagnas[^ref-16]
 > **Platforms:** Windows 3.x, Macintosh[^ref-3][^ref-7]
-> **Release Year:** 1995[^ref-3][^ref-7]
+> **Release Year:** 1995[^ref-3][^ref-7][^ref-30]
 > **Series:** Playtoons
 > **Protagonist:** Spirou and Fantasio
 > **Sierra Lineage:** Sierra Label (Coktel)
@@ -43,7 +43,7 @@ The fourth game again features the Franco-Belgian comic heroes Spirou and Fantas
 
 Spirou first appeared in the comic strip that Rob-Vel created for the launch of *Le Journal de Spirou* on April 21, 1938, and Jijé introduced Fantasio in 1944.[^ref-19] In this adventure, Spirou and Fantasio are invited to Mandarine for the engagement party of Princess Clementine. When they arrive at the airport, Don Vito Cortizone makes them "a very strange proposition".[^ref-25] Their old enemy has just been made head of security for the country of Mandarine.[^ref-5] Cortizone, a Mafia boss modeled on Vito Corleone from *The Godfather*, first appeared in the comic album *Spirou à New York* (1987).[^ref-19] According to *MacFormat*, which calls him "Don Vito Bad-A-Luck", he has been hired to protect the princess by her father, Prince Sunkist, and enlists Spirou and Fantasio to help.[^ref-21]
 
-An episode of the Spirou animated television series has the same title, "Le prince Mandarine", and a similar premise: Spirou and Fantasio land at the airport of the principality of Mandarine and find Vito Cortizone working as its chief of police.[^ref-38] The game's credits name the broadcaster TF1 and Ciné-Groupe alongside Dupuis,[^ref-16] though no source found says outright that the game adapts the episode.
+A 1993 episode of the Spirou animated television series has the same title, "Le prince Mandarine", and the same villain. In it, Spirou and Fantasio arrive at the airport of the principality of Mandarine to report a story, rather than for an engagement party. They are arrested on arrival and taken to prison, where they find that Vito Cortizone has become the principality's chief of police.[^ref-38] The game's credits name the broadcaster TF1 and Ciné-Groupe alongside Dupuis,[^ref-16] though no source found says outright that the game adapts the episode.
 
 Each Playtoons game includes a cartoon that introduces the characters and situations. Players can read the story straight through or jump to any page in it.[^ref-1]
 
@@ -51,7 +51,7 @@ Each Playtoons game includes a cartoon that introduces the characters and situat
 
 ### Interface and Controls
 
-The game uses a fixed, flip-screen view with a point-and-select interface.[^ref-3] Each panel starts with narrated text. When the cursor changes, the player can click an item or person, which starts either an animation or a video sequence.[^ref-3]
+The game uses a fixed, flip-screen view with a point-and-select interface.[^ref-3] Each panel starts with narrated text. When the cursor changes, the player can click an item or person, which starts either an animation or a video sequence.[^ref-42]
 
 ### Structure and Progression
 
@@ -106,7 +106,7 @@ MobyGames' specification list matches the processor and system versions but give
 
 ### Pricing and Ratings
 
-Sierra's Spring 1996 catalogue sold the game for $24.95 for ages 4 to 10, or for $34.90 in "Playtoons Bundle 2" with *The Secret of the Castle*.[^ref-25] Sierra's Summer 1996 guide still listed it at $24.95,[^ref-36] and by the Fall 1996 catalogue the price had dropped to $14.95.[^ref-26] A retailer's price list in *MacFormat* no. 50 (May 1997) gave £14.95.[^ref-37] *MacFormat* listed it at £24.99,[^ref-21] and in Italy CTO distributed it for 119,000 lire.[^ref-24] The ESRB rated it E (Everyone) with no content descriptors, for Macintosh and Windows PC;[^ref-27] GameFAQs records the original US rating as K-A.[^ref-28]
+Sierra's Spring 1996 catalogue sold the game for $24.95 for ages 4 to 10, or for $34.90 in "Playtoons Bundle 2" with *The Secret of the Castle*.[^ref-25] Sierra's Summer 1996 guide still listed it at $24.95,[^ref-36] and by the Fall 1996 catalogue the price had dropped to $14.95.[^ref-26] In the United Kingdom, *MacFormat*'s May 1996 review gave a price of £24.99,[^ref-21] a retailer's list in *PC Zone* that month gave £16.50,[^ref-43] and a retailer's list in *MacFormat* a year later gave £14.95.[^ref-37] In Italy CTO distributed it for 119,000 lire.[^ref-24] The ESRB rated it E (Everyone) with no content descriptors, for Macintosh and Windows PC;[^ref-27] GameFAQs records the original US rating as K-A.[^ref-28]
 
 ### Version History
 
@@ -115,7 +115,8 @@ Sierra's Spring 1996 catalogue sold the game for $24.95 for ages 4 to 10, or for
 | 1995 | Windows 3.x, Macintosh | France; published by Coktel Vision[^ref-18] |
 | 1995 per MobyGames; reviewed July 1996 | Windows 3.x, Macintosh | Germany; published by Sierra On-Line, distributed by Sierra Coktel Deutschland[^ref-18][^ref-23] |
 | 1996 | Windows 3.x, Macintosh | United States; published by Sierra On-Line,[^ref-18] in its Spring 1996 catalogue[^ref-25] |
-| By May 1996 | Not stated | Spain; *Super PC* listed *Espiru y el príncipe mandarín* among the newest Playtoons titles, 6,250 pesetas, with Spanish and English versions[^ref-40] |
+| By May 1996 | Not stated | Spain; *Super PC* listed *Espiru y el príncipe mandarín* among the newest Playtoons titles, with Spanish and English versions; its entry for the Playtoons collection gives a price of 6,250 pesetas[^ref-40] |
+| By May 1996 | Windows, Macintosh | United Kingdom; reviewed in *MacFormat* no. 37[^ref-21] and in a retailer's list in *PC Zone* no. 38[^ref-43] |
 | Feb 1996 (announced) | Windows, Macintosh | Italy; *PC Open* announced *Il principe di Mandarancia* as the fourth Playtoons title, distributed by CTO[^ref-33] |
 | By May 1997 | Windows | Italy; reviewed in *l'Unità* as *Playtoons 4 - Il Principe di Mandarancia*, distributed by CTO[^ref-24] |
 
@@ -186,7 +187,9 @@ The ScummVM wiki (archived April 2026) lists the game as unsupported ("Support: 
 [^ref-35]: [SVM Multimédia, issue 6 (March 1996)](https://archive.org/details/svm-multimedia-06) – photo caption "LE PRINCE MANDARINE : SPIROU DANS LA COLLECTION PLAYTOONS" in a Dupuis feature; caption-level mention only
 [^ref-36]: [Sierra Buyer's Guide, Summer 1996 (Retro Gaming Product Catalogs)](https://archive.org/details/RetroGamingProductCatalogs) – "Playtoons: The Mandarin Prince $24.95"; Playtoons Bundle 2 $34.90
 [^ref-37]: [MacFormat, issue 50 (May 1997), retailer price list](https://archive.org/details/mac-format-050-may-1997) – "The Mandarine Prince £14.95" among the Playtoons titles
-[^ref-38]: [TV5Monde USA – Spirou, "Le prince Mandarine"](https://www.tivi5mondeusa.com/en/tv-guide/favorite-heroes/spirou/le-prince-mandarine-1104602) – episode summary (in French)
+[^ref-38]: [TV5Monde USA – Spirou, "Le prince Mandarine"](https://www.tivi5mondeusa.com/en/tv-guide/favorite-heroes/spirou/le-prince-mandarine-1104602) – episode summary (in French); directed by Jacques Peyrache, France, 1993
 [^ref-39]: [MacAddict no. 1, September 1996 (Internet Archive)](https://archive.org/details/MacAddict-001-199609) – children's panel review of "Playtoons Vols. 1-4"
 [^ref-40]: [Super PC no. 35, May 1996, p. 24 (Internet Archive)](https://archive.org/details/Super_PC_35) – five Playtoons titles on sale in Spain, ages 4 to 10, distributed by Coktel Educative
 [^ref-41]: [CD-ROM Today no. 17, September 1995 (Internet Archive)](https://archive.org/details/cd-rom-today-issue-17-1995-09) – preview of the coming Playtoons titles
+[^ref-42]: [MobyGames – Playtoons 4: The Mandarine Prince screenshots](https://www.mobygames.com/game/185156/playtoons-4-the-mandarine-prince/screenshots/) – captions on narrated panels, the changing cursor, animations and video sequences
+[^ref-43]: [PC Zone, issue 38 (May 1996), retailer's price list (Internet Archive)](https://archive.org/details/PC_Zone_38_May_1996) – "PLAYTOONS MANDARINE PRINCE £16.50"
