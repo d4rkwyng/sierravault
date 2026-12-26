@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Vancouver, British Columbia, Canada"
 notable_games: ["Homeworld: Deserts of Kharak", "Hardspace: Shipbreaker", "Homeworld 3"]
 parent_company: "Independent"
-last_updated: "2026-12-06"
+last_updated: "2026-12-26"
 ---
 # Blackbird Interactive
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -49,6 +49,8 @@ From September to December 2021 Blackbird trialled a four-day work week with two
 In August 2023 the studio laid off 41 employees after "several unannounced projects" were cancelled.[^ref-23] In February 2024 it confirmed a second round of layoffs, its second in six months, while working on *Earthless* and *Homeworld 3*.[^ref-24]
 
 In March 2025 Blackbird announced a leadership restructuring: Eric Torin, previously chief strategy officer, became CEO, while founder Rob Cunningham moved to chair of the board of directors. The studio also took a minority investment from London-based Emona Capital, and president Rory McGuire additionally became chief creative officer.[^ref-26] The company's announcement described "an evolved business strategy focusing on external development partnerships".[^ref-32] In August 2025 the publisher Lyrical Games, newly established by Lyrical Media, said it had three titles in production with developers including Blackbird Interactive.[^ref-29] Blackbird co-developed the PS5 and Xbox Series versions of *Escape the Backrooms*, published by Secret Mode and originally developed by Fancy Games; they were announced in October 2025 and released on May 28, 2026.[^ref-30][^ref-31]
+
+On December 16, 2026, the union CWA Canada announced that it had been certified to represent more than 160 Blackbird staff in British Columbia, Ontario and Quebec. It had filed for certification on November 6, after a majority signed union cards. Torin said the studio looked forward to "a positive and productive working relationship with the union."[^ref-33]
 
 ## Key People
 
@@ -109,3 +111,4 @@ Blackbird links the *Homeworld* series back to its origins: it was founded by Re
 [^ref-30]: [Gematsu — Escape the Backrooms for PS5 and Xbox Series now available (28 May 2026)](https://www.gematsu.com/2026/05/escape-the-backrooms-for-ps5-xbox-series-now-available) — publisher Secret Mode; developers Fancy Games and Blackbird Interactive; console versions available May 28, 2026
 [^ref-31]: [Gematsu — Escape the Backrooms coming to PS5, Xbox Series in 2026 (23 October 2025)](https://www.gematsu.com/2025/10/escape-the-backrooms-coming-to-ps5-xbox-series-in-2026) — developer Fancy Games; "The console versions are co-developed by Blackbird Interactive"
 [^ref-32]: [Blackbird Interactive — Launches Exciting Next Chapter With New Investor and Leadership (press release, 13 March 2025)](https://www.gamespress.com/Blackbird-Interactive-Launches-Exciting-Next-Chapter-With-New-Investor) — "an evolved business strategy focusing on external development partnerships"
+[^ref-33]: [CWA Canada — Blackbird Interactive game workers unionize with CWA Canada (December 16, 2026)](https://cwacanada.ca/2026/12/16/blackbird-interactive-game-workers-unionize-with-cwa-canada/) — "Over 160 Blackbird staff in B.C., Ontario and Quebec were certified"; filed November 6

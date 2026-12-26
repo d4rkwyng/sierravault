@@ -10,15 +10,15 @@ series: Homeworld
 engine: Unreal Engine 4
 composer: Paul Ruskay
 protagonist: Imogen S'Jet
-sierra_lineage: Sierra Published
-last_updated: '2026-12-15'
+sierra_lineage: Post-Sierra
+last_updated: '2026-12-26'
 description: Homeworld 3 is a real-time strategy game developed by Blackbird Interactive
   and published by Gearbox Publishing, released on May 13, 2024 for Windows PC.
 tags: [2020s, homeworld, sierra, strategy]
 ---
 # Homeworld 3
 
-<small style="color: gray">Last updated: December 15, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -33,18 +33,18 @@ Blackbird Interactive bills the game as "Tactical, beautiful, and wholly unique,
 > **Designers:** Rob Cunningham, Lance Mueller, Aaron Kambeitz, Rory McGuire[^ref-8]
 > **Publisher:** [[Gearbox Publishing]][^ref-1]
 > **Engine:** Unreal Engine 4 (build 4.27.2)[^ref-9]
-> **Platforms:** Windows (Steam, Epic Games Store)[^ref-1]
+> **Platforms:** Windows (Steam, Epic Games Store)[^ref-71][^ref-87]
 > **Release Year:** 2024
 > **Series:** Homeworld
 > **Composer:** Paul Ruskay[^ref-8]
 > **Protagonist:** Imogen S'Jet
-> **Sierra Lineage:** Franchise Acquisition
+> **Sierra Lineage:** Post-Sierra
 
 ## Story Summary
 
-Homeworld 3 is set in 9745 GSY, 100 years after the events of Homeworld 2.[^ref-72] It follows the "Age of S'Jet," a golden age that began after Karan S'Jet unlocked an ancient hyperspace gate network.[^ref-10] The galaxy has enjoyed "an age of abundance thanks to the Hyperspace Gate Network," but the gates are now "catastrophically failing."[^ref-3] A mysterious, destructive Anomaly is shutting down the gates that connected the galaxy and its peoples.[^ref-4]
+Homeworld 3 is billed as taking place 100 years after Homeworld 2.[^ref-11] The fan wiki dates it to 9745 GSY,[^ref-72] which is 120 years after the 9625 GSY it gives for Homeworld 2.[^ref-90] The story follows the "Age of S'Jet," a golden age that began after Karan S'Jet unlocked an ancient hyperspace gate network.[^ref-10] The galaxy has enjoyed "an age of abundance thanks to the Hyperspace Gate Network," but the gates are now "catastrophically failing."[^ref-3]
 
-The narrative centers on Imogen S'Jet, a scientist and the protégé of Karan S'Jet,[^ref-11] described by CGMagazine as "Karan's grandaughter and mentee."[^ref-7] Karan and the previous Mothership, the Khar Sajuuk, "mysteriously disappeared into something known as The Anomaly,"[^ref-7] and Karan has since passed into myth and religious idolatry.[^ref-3] Imogen, navigator of the new Mothership Khar-Kushan,[^ref-5] must become Fleet Command and piece together the mystery behind Karan's disappearance and the Anomaly.[^ref-11]
+The narrative centers on Imogen S'Jet, a scientist and the protégé of Karan S'Jet.[^ref-11] Official tie-in fiction calls Karan her ancestor,[^ref-91] and the fan wiki makes her a granddaughter of D'lore S'jet, leader of Kiith (clan) S'jet;[^ref-92] CGMagazine's description of her as Karan's own granddaughter[^ref-7] does not match either. Karan and the previous Mothership, the Khar Sajuuk, "mysteriously disappeared into something known as The Anomaly."[^ref-7] Imogen, navigator of the new Mothership Khar-Kushan,[^ref-5] must become Fleet Command and piece together the mystery behind Karan's disappearance and the Anomaly.[^ref-11]
 
 Isaac Paktu is the story's other key character, and the Incarnate faction is the main threat to the Hiigaran fleet.[^ref-12] The story unfolds across 13 missions.[^ref-13] The developers deliberately kept players in the dark about the enemy early in the game, with lead writer Martin Cirulis explaining: "We didn't want to front-load it so that players would've been like, 'Oh yeah, we're going there to defeat that person because that faction does this.' Nope, you are flying by the seat of your pants just like our heroes are."[^ref-69]
 
@@ -106,8 +106,6 @@ Inverse provided one of the most enthusiastic reviews, with Hayes Madsen scoring
 
 ### Modern Assessment
 
-Critic and player scores diverged sharply.[^ref-36]
-
 **Aggregate Scores:**
 - **Metacritic (Critic):** 75/100 (41 reviews, Generally Favorable)[^ref-36]
 - **Metacritic (User):** 3.1/10 (86 ratings, Generally Unfavorable)[^ref-36]
@@ -116,7 +114,7 @@ Critic and player scores diverged sharply.[^ref-36]
 
 According to PCGamesN, the game was criticized for its story and for mechanics "which felt overly streamlined compared to other games in the series."[^ref-16] Technical issues at launch, including what Digital Trends called "egregious pathfinding problems and combat AI woes" and co-op disconnections, further dampened reception.[^ref-33]
 
-In November 2024, when Blackbird announced that Update 1.3 would be the game's "last major content update," PCGamesN reported an average concurrent Steam player base of less than 50.[^ref-38] On October 28, 2026, SteamCharts showed a 30-day average of 26.8 concurrent players, with a peak of 62.[^ref-81]
+In November 2024, when Blackbird announced that Update 1.3 would be the game's "last major content update," PCGamesN reported an average concurrent Steam player base of less than 50.[^ref-38] SteamCharts recorded an average of 27.2 concurrent players in October 2026, with a peak of 62.[^ref-81]
 
 ## Development
 
@@ -142,7 +140,7 @@ The game underwent multiple delays from its original Q4 2022 target.[^ref-3] In 
 
 ### Studio and Publisher Changes
 
-The final stretch of development coincided with upheaval at both companies. In August 2023 Blackbird confirmed it had laid off 41 employees after several unannounced projects were cancelled.[^ref-73] A second round of layoffs followed on February 14, 2024, a week after the final delay.[^ref-74] On March 27, 2024, Take-Two Interactive announced a definitive agreement to acquire Gearbox from Embracer Group in a deal valued at $460 million, with Homeworld among the intellectual property included.[^ref-75] Game Developer reported on June 12, 2024 that Embracer had confirmed the sale to Take-Two was completed, with Homeworld among the franchises that moved with Gearbox.[^ref-86] Steam now lists Gearbox Publishing and 2K as publishers of Homeworld 3,[^ref-71] and the Epic Games Store lists 2K Games, Inc.[^ref-87] On March 13, 2025, Blackbird announced a minority investment and strategic partnership with London-based investment firm Emona Capital, together with changes to the studio's leadership team.[^ref-89]
+The final stretch of development coincided with upheaval at both companies. In August 2023 Blackbird confirmed it had laid off 41 employees after several unannounced projects were cancelled.[^ref-73] A second round of layoffs followed on February 14, 2024, a week after the final delay.[^ref-74] On March 27, 2024, Take-Two Interactive announced a definitive agreement to acquire Gearbox from Embracer Group in a deal valued at $460 million, with Homeworld among the intellectual property included.[^ref-75] Game Developer reported on June 12, 2024 that Embracer had confirmed the sale to Take-Two was completed, with Homeworld among the franchises that moved with Gearbox.[^ref-86] Steam now lists Gearbox Publishing and 2K as publishers of Homeworld 3,[^ref-71] and the Epic Games Store lists 2K Games, Inc.[^ref-87] On March 13, 2025, Blackbird announced a minority investment and strategic partnership with London-based investment firm Emona Capital, together with changes to the studio's leadership team.[^ref-89] In December 2026 the union CWA Canada was certified to represent more than 160 Blackbird staff in three provinces.[^ref-93]
 
 **Development Credits:**[^ref-8]
 
@@ -224,8 +222,6 @@ Reviewers reported several technical problems at launch:
 ## Legacy
 
 ### Sales and Commercial Impact
-
-Third-party revenue calculators estimate the Year One Pass DLC at roughly 25,600 units sold on Steam.[^ref-56]
 
 The game launched at $59.99 for the Standard Edition, with premium editions ranging up to $174.99 for the Collector's Edition, which included physical ship models, a lithograph, and a keychain.[^ref-57] Early access for Fleet Command and Collector's Edition pre-orders began May 10, 2024, three days before the general release.[^ref-24]
 
@@ -316,12 +312,11 @@ Update 1.3, about six months after launch, was the game's last major content upd
 [^ref-54]: [Inverse – Developer Interview](https://www.inverse.com/gaming/homeworld-3-interview-rts-future-campaign-work-week) – May 14, 2024; four-day week from "the beginning of 2022, midway through development"; Myers-Smith quote; Mission 06 asteroid homage
 [^ref-47]: [Engadget – Delay Announcement](https://www.engadget.com/homeworld-3-delay-gearbox-interactive-blackbird-rts-165808680.html) – Jun 10, 2022; "in a healthy and sustainable way for all those involved"
 [^ref-48]: [Gematsu – May 2024 Delay](https://www.gematsu.com/2024/02/homeworld-3-delayed-to-may-13) – Feb 7, 2024; delayed "from its previously planned March 8 release date to May 13"
-[^ref-49]: [GamesBeat – After 20 years, get ready for Homeworld 3's massive sci-fi fleet battles](https://gamesbeat.com/after-20-years-get-ready-for-homeworld-3s-massive-sci-fi-fleet-battles/) – Lance Mueller interview, terrain mechanics
+[^ref-49]: [VentureBeat/GamesBeat – After 20 years, get ready for Homeworld 3's massive sci-fi fleet battles (Wayback, June 6, 2023)](https://web.archive.org/web/20230606055446/https://venturebeat.com/games/after-20-years-get-ready-for-homeworld-3s-massive-sci-fi-fleet-battles/) – Lance Mueller interview, terrain mechanics
 [^ref-50]: [Aftermath – Concept Art Interview](https://aftermath.site/homeworld-3-concept-art-making-of) – art direction quotes
 [^ref-51]: [PCGamingWiki – Homeworld 3](https://www.pcgamingwiki.com/wiki/Homeworld_3) – system requirements
 [^ref-52]: [New Game Network – Homeworld 3 Review](https://web.archive.org/web/20240625014851/https://www.newgamenetwork.com/article/2778/homeworld-3-review/) (the live domain now serves casino pages) – "War Games mode feels unfinished though—a good idea lacking the depth and variety"
 [^ref-53]: [Gaming Bolt – Final Update](https://gamingbolt.com/homeworld-3s-final-update-and-dlc-are-now-available) – Update 1.3 details
-[^ref-56]: [IMPRESS Games – Revenue Calculator](https://impress.games/steam-revenue-calculator/2689700/homeworld-3---year-one-pass) – DLC sales estimates
 [^ref-57]: [Escapist Magazine – Pre-order Editions](https://www.escapistmagazine.com/all-pre-order-bonuses-and-editions-for-homeworld-3/) – edition details and pricing
 [^ref-58]: [PC Gamer – Homeworld 3 is Blackbird's ambitious vision for a cinematic sci-fi RTS](https://www.pcgamer.com/homeworld-3-is-blackbirds-ambitious-vision-for-a-cinematic-sci-fi-rts-that-was-utterly-impossible-to-make-20-years-ago) – Wes Fenlon, Nov 30, 2023; "landed the new RTS at #8 in the PC Gaming Show: Most Wanted"
 [^ref-59]: [Deku Deals – Historical Manual](https://www.dekudeals.com/items/homeworld-3-historical-and-technical-manual) – DLC description
@@ -345,7 +340,7 @@ Update 1.3, about six months after launch, was the game's last major content upd
 [^ref-78]: [IGN – Homeworld 3 Has Been Delayed to 2024](https://www.ign.com/articles/homeworld-3-has-been-delayed-to-2024) – May 25, 2023; "delayed to February 2024"
 [^ref-79]: [Homeworld Universe – Kalan Raiders join War Games on August 15!](https://www.homeworlduniverse.com/kalan-raiders-join-war-games-on-august-15/) – Aug 13, 2024; "Update 1.2 ... will arrive on August 15"
 [^ref-80]: [Wikipedia – Blackbird Interactive](https://en.wikipedia.org/wiki/Blackbird_Interactive) – "From September to December 2021, Blackbird trialed the four-day work week with two of its teams"; all teams "beginning in April 2022"
-[^ref-81]: [SteamCharts – Homeworld 3](https://steamcharts.com/app/1840080) – "Last 30 Days 26.83" average players, peak 62
+[^ref-81]: [SteamCharts – Homeworld 3](https://steamcharts.com/app/1840080) – October 2026: 27.16 average players, peak 62
 [^ref-82]: [Techcouver – Blackbird Interactive To Implement Four-day Work Week](https://techcouver.com/2022/02/10/blackbird-interactive-to-implement-four-day-work-week/) – Feb 10, 2022; "implementing a studio-wide four-day work week beginning in April of 2022"
 [^ref-83]: [Steam News – Homeworld 3 Mod Tools & Editor is Now Available for Modders!](https://store.steampowered.com/news/app/1840080/view/4149584538798546297) – Jun 13, 2024; "download the Homeworld 3 Mod Tools & Editor for free on the Epic Game Store"; maps published via mod.io
 [^ref-84]: [Steam News – Homeworld 3 Update 1.1](https://store.steampowered.com/news/app/1840080/view/4172101902792400725) – Jun 10, 2024; "over 100 bug fixes and gameplay improvements"
@@ -354,3 +349,7 @@ Update 1.3, about six months after launch, was the game's last major content upd
 [^ref-87]: [Epic Games Store – Homeworld 3](https://store.epicgames.com/en-US/p/homeworld-3) – lists "Publisher 2K Games, Inc."
 [^ref-88]: [Steam News – Homeworld 3](https://store.steampowered.com/news/app/1840080) – items after "Homeworld 3 Update 1.31 Notes" (Dec 18, 2024) are 2K/Gearbox sale posts only
 [^ref-89]: [Games Press – Blackbird Interactive Launches Exciting Next Chapter With New Investor](https://www.gamespress.com/Blackbird-Interactive-Launches-Exciting-Next-Chapter-With-New-Investor) – Mar 13, 2025; minority investment and strategic partnership with Emona Capital; "several key changes to Blackbird Interactive's leadership team"
+[^ref-90]: [Homeworld Fandom – Homeworld 2](https://homeworld.fandom.com/wiki/Homeworld_2) – "Year 9625 GSY/115 AHL"
+[^ref-91]: [Homeworld Universe – "Walkabout"](https://www.homeworlduniverse.com/homeworld-3-imogen-sjet-walkabout/) – tie-in story; Karan S'jet as Imogen's ancestor
+[^ref-92]: [Homeworld Fandom – Imogen S'jet](https://homeworld.fandom.com/wiki/Imogen_S%27jet) – "granddaughter of the current Kiith-Sa of Kiith S'jet, D'lore S'jet"
+[^ref-93]: [CWA Canada – Blackbird Interactive game workers unionize with CWA Canada (December 16, 2026)](https://cwacanada.ca/2026/12/16/blackbird-interactive-game-workers-unionize-with-cwa-canada/) – "Over 160 Blackbird staff in B.C., Ontario and Quebec were certified"; filed November 6
