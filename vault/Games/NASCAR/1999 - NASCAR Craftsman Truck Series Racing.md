@@ -10,7 +10,7 @@ series: NASCAR Racing
 engine: NASCAR Racing 1999 Edition engine
 protagonist: N/A (racing simulation)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-21'
+last_updated: '2026-12-26'
 description: NASCAR Craftsman Truck Series Racing is a 1999 Windows racing simulation
   by Papyrus Design Group, published by Sierra, that sold the truck-racing portion of
   NASCAR Racing 1999 Edition as a standalone game.
@@ -18,7 +18,7 @@ tags: [1990s, nascar-racing, racing, sierra]
 ---
 # NASCAR Craftsman Truck Series Racing
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 26, 2026</small>
 
 ## Overview
 
@@ -62,10 +62,11 @@ Squakenet calls the trucks "very different beasts from most racing games, and wh
 - Paint kit for custom truck designs[^ref-3]
 - Championship mode, plus quick race and qualifying screens[^ref-3][^ref-21]
 - Instant replay[^ref-21]
+- Crew chief and spotter who alert the driver to track conditions, and an arcade mode for beginners[^ref-25]
 
 ### Tracks
 
-The 1999 Edition announcement listed its Craftsman Truck Series tracks as Evergreen, Flemington, Heartland Park Topeka, I-70, Las Vegas, Louisville, Memphis, Metro Dade/Homestead, Mesa Marin, Pikes Peak and Portland.[^ref-4] The standalone game's credits carry track licences for I-70, Mesa Marin, Flemington, Heartland Park Topeka, Portland, Louisville, Evergreen and Memphis, among others.[^ref-23]
+The 1999 Edition announcement listed its Craftsman Truck Series tracks as Evergreen, Flemington, Heartland Park Topeka, I-70, Las Vegas, Louisville, Memphis, Metro Dade/Homestead, Mesa Marin, Pikes Peak and Portland.[^ref-4] The standalone game has eight tracks.[^ref-27][^ref-33] Sierra's announcement named them as I-70, Mesa Marin, Flemington, Heartland Park Topeka, Portland, Louisville, Evergreen and Memphis, and said none had been in a racing simulation before.[^ref-25]
 
 ### Compatibility with Other NASCAR Games
 
@@ -75,6 +76,8 @@ The MobyGames player review notes that owners of NASCAR Racing 2 with the Grand 
 
 ### Contemporary Reviews
 
+The Australian magazine *PC PowerPlay* (July 1999) gave the game 80%. John Dewhurst called it "a solid title for fanatical petrolheads" with "enough detail in it to satisfy the interested for many hours", but warned: "Those who lack the love of the engine need not look at this game at all."[^ref-33] The Turkish magazine *Level* scored it 7 out of 10 the same month.[^ref-34]
+
 MobyGames records a critic average of 78% from five ratings as of December 2026: *FamilyPC* (89%), *Gaming Entertainment Monthly* (85%), Electric Games (80%), GamePower (75%) and *Game World Navigator* (60%). It gives a player average of 4.6 out of 5 from two ratings.[^ref-3] Reviewing the parent game, NASCAR Racing 1999 Edition, in Gamecenter (January 14, 1999), Gordon Goble called it "essentially a reworked NASCAR 2" and "a stopgap", while listing "most realistic stock-car racing available" among its strengths.[^ref-30]
 
 The Daily Downforce writes that the parent game, NASCAR Racing 1999 Edition, "was not as well received by critics as its predecessors".[^ref-10]
@@ -82,6 +85,8 @@ The Daily Downforce writes that the parent game, NASCAR Racing 1999 Edition, "wa
 ### Modern Assessment
 
 **Aggregate Scores:**
+- **PC PowerPlay:** 80%[^ref-33]
+- **Level (Turkey):** 7/10[^ref-34]
 - **MobyGames:** 78% critics (5 ratings); players 4.6/5 (2 ratings)[^ref-3]
 - **MyAbandonware:** 5/5 (8 votes)[^ref-1]
 
@@ -93,7 +98,7 @@ Race Sim Central's database entry notes that "only eight tracks were included" a
 
 ### Origins
 
-The game is the truck-racing portion of NASCAR Racing 1999 Edition, released on its own.[^ref-3][^ref-7] Sierra's April 1999 release called it "the first stand alone truck title available to consumers", sold on CD-ROM for Windows 95 at a suggested $19.99.[^ref-25] Sierra's InterAction magazine (Holiday 1998) called the truck game "the first racing game to feature all the high-speed, door-to-door truck racing excitement of the 1998 NASCAR Craftsman Truck Series", and described it as "an integral part of NASCAR Racing - 1999 Edition" that was "also available as a standalone title"; this is Sierra's own claim.[^ref-26] Papyrus's product page likewise calls it "a standalone game based on the NASCAR Racing 1999 Edition".[^ref-27]
+The game is the truck-racing portion of NASCAR Racing 1999 Edition, released on its own.[^ref-3][^ref-7] Sierra's April 1999 release called it "the first stand alone truck title available to consumers", sold on CD-ROM for Windows 95 at a suggested $19.99.[^ref-25] Sierra's Spring 1999 Buyer's Guide listed it as new, #70600, at $19.95.[^ref-35] Sierra's InterAction magazine (Holiday 1998) called the truck game "the first racing game to feature all the high-speed, door-to-door truck racing excitement of the 1998 NASCAR Craftsman Truck Series", and described it as "an integral part of NASCAR Racing - 1999 Edition" that was "also available as a standalone title"; this is Sierra's own claim.[^ref-26] Papyrus's product page likewise calls it "a standalone game based on the NASCAR Racing 1999 Edition".[^ref-27]
 
 ### Production
 
@@ -113,6 +118,8 @@ Papyrus was founded in 1987 by David Kaemmer and Omar Khudari and was acquired b
 - **Resolution:** 640×480
 - **Rating:** ESRB Everyone
 
+Sierra's own catalogue asked for more: a Pentium 100 or faster and 32 MB of RAM.[^ref-35]
+
 The Internet Archive copy describes it as a "NASCAR Racing video game for Windows 95".[^ref-2] MyAbandonware's ISO download is 93 MB.[^ref-1]
 
 ### Version History
@@ -120,6 +127,7 @@ The Internet Archive copy describes it as a "NASCAR Racing video game for Window
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | April 1, 1999 | Windows | US release[^ref-11][^ref-12] |
+| 1.1 | Undated | Windows | Patch; adds a Voodoo Banshee and Voodoo3 fix[^ref-36] |
 
 ### Trivia
 
@@ -144,6 +152,11 @@ Papyrus's NASCAR Racing 3, also released in 1999, won GameSpot's 1999 "Driving G
 - [[2001 - NASCAR Racing 4|NASCAR Racing 4]] (2001)
 - [[2002 - NASCAR Racing 2002 Season|NASCAR Racing 2002 Season]] (2002)
 - [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] (2003)
+
+### Collections
+
+- *Ultimate NASCAR Speed Pack* – with NASCAR Racing 3 and NASCAR Legends, listed in Sierra's German catalogue for 2001[^ref-37]
+- *The Great Indoors* – a $99 package of seven games that Gateway offered to buyers of its PCs in late 1999[^ref-38]
 
 ### The Real Series
 
@@ -203,3 +216,9 @@ As of December 2026, the game is not sold on GOG or Steam. It is preserved on th
 [^ref-30]: [Gamecenter (CNET) - NASCAR Racing 1999 Edition review by Gordon Goble (Wayback, Aug 2000)](https://web.archive.org/web/20000816100312/http://www.gamecenter.com/Reviews/Item/0,6,0-2409,00.html) - 1/14/1999 review of the parent game: "essentially a reworked NASCAR 2"; "A stopgap, if you will"; Ups: "Most realistic stock-car racing available"
 [^ref-31]: [MobyGames - NASCAR Racing: 1999 Edition](https://www.mobygames.com/game/3223/nascar-racing-1999-edition/) - Windows, 1999
 [^ref-32]: [Race Sim Central - NASCAR Craftsman Truck Racing](https://racesimcentral.net/nascar-craftsman-truck-racing/) - unsigned, undated database entry: eight tracks, poor timing of release
+[^ref-33]: [PC PowerPlay no. 38, July 1999 (Internet Archive)](https://archive.org/details/PCPowerplay-038-1999-07) - p. 99, review by John Dewhurst, 80%; "There are 8 tracks"
+[^ref-34]: [Level (Turkey), July 1999 (Internet Archive)](https://archive.org/details/level-dergisi-arsivi) - pp. 56-57, review by Ozan Ali Dönmez, 7 out of 10
+[^ref-35]: [Sierra Buyer's Guide, Spring 1999 (Internet Archive)](https://archive.org/download/RetroGamingProductCatalogs/Sierra%20Buyer%27s%20Guide%20%28Spring%201999%29.pdf) - p. 15: #70600, $19.95; Pentium 100, Windows 95, 32 MB RAM
+[^ref-36]: [soggi.org - 3dfx Voodoo game patches](https://soggi.org/misc/3dfx-voodoo-game-patches.htm) - "adds Voodoo Banshee and Voodoo³ fix", patch 1.1
+[^ref-37]: [Sierra Games Katalog 2001 (Internet Archive)](https://archive.org/details/sierra-games-katalog-2001) - "Ultimate NASCAR Speed Pack": NASCAR 3, NASCAR Legends, NASCAR Craftsman Truck Racing
+[^ref-38]: [PC Magazine, November 2, 1999 (Internet Archive)](https://archive.org/details/PC-Mag-1999-11-02) - Gateway advertisement: "The Great Indoors", $99
