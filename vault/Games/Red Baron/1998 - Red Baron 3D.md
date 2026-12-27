@@ -99,7 +99,7 @@ The patch added trees and shrubs, layered cloud effects, smoke, fog and other vi
 
 | Version | Platform | Notes |
 |---------|----------|-------|
-| 1.0.7.7 ("Superpatch") | Windows | "Recently released" on October 29, 1998[^ref-41]; the build with 3D graphics for 3Dfx Voodoo adapters; the Wings of Honour fan site dates the massively multiplayer mode from this patch[^ref-14] |
+| 1.0.7.7 ("Superpatch") | Windows | "Recently released" on October 29, 1998[^ref-30]; the build with 3D graphics for 3Dfx Voodoo adapters; the Wings of Honour fan site dates the massively multiplayer mode from this patch[^ref-14] |
 | 1.0.7.8 | Windows | Lets game servers be seen from within the game interface; applies only to version 1.0.7.7[^ref-1]. MobyGames lists a v1.078 patch described as fixing a problem that made server access unstable[^ref-2] |
 | Server Update | Windows | Lets a system act as a dedicated server for multiplayer[^ref-1] |
 | Sound fix (RB3DSoundFix) | Windows | Turns the game's sound on[^ref-1] |
@@ -174,4 +174,3 @@ The game's manual pairs gameplay instructions with a historical section[^ref-28]
 [^ref-38]: [Computer Gaming World #88 (November 1991), Game of the Year awards](https://archive.org/details/Computer_Gaming_World_Issue_88) – Red Baron from Sierra/Dynamix (Damon Slye) named Simulation of the Year
 [^ref-39]: [Computer Gaming World #106 (May 1993), Hall of Fame](https://archive.org/details/Computer_Gaming_World_Issue_106) – Red Baron (Dynamix, 1990) welcomed into the CGW Hall of Fame
 [^ref-40]: [GameSpot Best & Worst of 1998 – simulation winner (Archive.org)](https://web.archive.org/web/20001025164036/http://gamespot.com:80/features/awards1998/genre6b.html) – European Air War
-[^ref-41]: [CD Mag – Red Baron 3D Announcement (Archive.org)](https://web.archive.org/web/20030710225317/http://www.cdmag.com/articles/015/054/rb2.html) – posted October 29, 1998
