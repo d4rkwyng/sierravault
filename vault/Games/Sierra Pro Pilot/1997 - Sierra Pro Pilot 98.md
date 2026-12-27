@@ -9,8 +9,8 @@ platforms: [Windows 95]
 series: Pro Pilot
 engine: Dynamix proprietary 3D tool set
 protagonist: Pilot (player-named)
-sierra_lineage: Core Sierra
-last_updated: '2026-12-06'
+sierra_lineage: Sierra Label (Dynamix)
+last_updated: '2026-12-27'
 description: 'Sierra Pro Pilot 98: The Complete Flight Simulator is a 1997 civilian
   flight simulator for Windows 95, developed by Dynamix with former Sub-Logic staff
   and published by Sierra as a challenger to Microsoft Flight Simulator.'
@@ -18,7 +18,7 @@ tags: [1990s, pro-pilot, sierra, simulation]
 ---
 # Sierra Pro Pilot 98
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ Reviewers were less impressed. GameSpot's Denny Atkin wrote that "Sierra touts P
 > **Series:** Pro Pilot
 > **Protagonist:** Pilot (player-named)
 > **ESRB Rating:** Everyone (K-A)[^ref-6][^ref-10]
-> **Sierra Lineage:** Core Sierra
+> **Sierra Lineage:** Sierra Label (Dynamix)
 
 ## Story Summary
 

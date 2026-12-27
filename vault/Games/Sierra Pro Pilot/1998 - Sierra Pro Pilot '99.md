@@ -9,15 +9,15 @@ platforms: [Windows]
 series: Pro Pilot
 engine: null
 protagonist: null
-sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+sierra_lineage: Sierra Label (Dynamix)
+last_updated: '2026-12-27'
 description: 'Pro Pilot ''99: The Complete Flight Simulator was Dynamix''s 1998 follow-up to Pro Pilot 98,
   adding 3Dfx graphics, a pop-up Operator''s Handbook, NAFI-developed tutorials, the Cessna 172R and Western European scenery.'
 tags: [1990s, pro-pilot, sierra, dynamix, simulation]
 ---
 # Sierra Pro Pilot '99
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -36,7 +36,7 @@ Critics praised its flight instruction, manuals and cloud rendering, but critici
 > **Release Year:** 1998[^ref-1][^ref-9]
 > **Series:** Pro Pilot
 > **Protagonist:** None (flight simulator)
-> **Sierra Lineage:** Core Sierra
+> **Sierra Lineage:** Sierra Label (Dynamix)
 > **Production:** Graeme Bayless[^ref-2]
 
 ## Story Summary

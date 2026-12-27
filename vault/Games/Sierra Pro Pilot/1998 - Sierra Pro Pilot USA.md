@@ -25,14 +25,14 @@ tags: [1990s, pro-pilot, sierra, simulation]
 
 Sierra Pro Pilot USA, which Sierra's press release called "the second Pro Pilot title," is a civilian flight simulator announced as available nationwide on October 1, 1998 for Windows 95[^ref-17][^ref-24]. Computer Games Magazine posted the same release news on October 1, 1998[^ref-25]. Developed by [[Dynamix]], the studio Sierra acquired on March 27, 1990 for $1.5 million[^ref-21], Pro Pilot USA was one of two follow-ups to Pro Pilot '98 released in 1998[^ref-3]. Sierra's press release described it as featuring "the full functionality of Pro Pilot '98 while offering enhanced beginner assistance for novice users," sold at a price of $19.95 through mass merchandisers and software retailers[^ref-17]; Computer Games Magazine gave an estimated street price of $19.95[^ref-25]. IGN's news brief summed it up as "a modified version of Sierra Pro Pilot, with extra help for novices added to the package"[^ref-13].
 
-"Pro Pilot '98" was an unofficial name for the original, *Sierra Pro Pilot*, by the time USA came out[^ref-31]. MobyGames says USA omitted that game's European terrain[^ref-24], but the original as first sold in the United States covered only North America[^ref-10][^ref-32]; the European scenery came on a separate disc in the edition MobyGames describes[^ref-4]. USA has a "Virtual Co-pilot" to help novices with radio communications and with the altitude and course changes required in controlled airspace[^ref-24]. MobyGames lists it among the additions, though Sierra was already advertising a virtual co-pilot in the original in spring 1998[^ref-32][^ref-26]. The box and disc carry the label "Dynamix, a Sierra Company"[^ref-30]. The original Pro Pilot had been Sierra's attempt to challenge Microsoft Flight Simulator's "virtual lock on the civilian flight sim market"[^ref-2], building on Sierra's late-1995 acquisition of Sublogic[^ref-22], whose staff brought a huge geographical database "massaged" from USGS maps to the project[^ref-2]. GameSpot's preview of that original described the effort as "a full-blown, private and commercial flight training system"[^ref-2].
+The original was released as *Sierra Pro Pilot*; "Pro Pilot '98" was an informal name among flight-sim fans[^ref-31], and Sierra was using it too by the time USA came out[^ref-17]. MobyGames says USA omitted that game's European terrain[^ref-24], but the original as first sold in the United States covered only North America[^ref-10][^ref-32]; the European scenery came on a separate disc in the edition MobyGames describes[^ref-4]. USA has a "Virtual Co-pilot" to help novices with radio communications and with the altitude and course changes required in controlled airspace[^ref-24]. MobyGames lists it among the additions, though Sierra was already advertising a virtual co-pilot in the original in spring 1998[^ref-32][^ref-26]. The box and disc carry the label "Dynamix, a Sierra Company"[^ref-30]. The original Pro Pilot had been Sierra's attempt to challenge Microsoft Flight Simulator's "virtual lock on the civilian flight sim market"[^ref-2], building on Sierra's late-1995 acquisition of Sublogic[^ref-22], whose staff brought a huge geographical database "massaged" from USGS maps to the project[^ref-2]. GameSpot's preview of that original described the effort as "a full-blown, private and commercial flight training system"[^ref-2].
 
 Dynamix's launch press release for the original had billed it as "The Most Authentic and Accurate Flight Simulator for Home PCs"[^ref-10]. The series continued with Pro Pilot '99, also released in 1998[^ref-3][^ref-14].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-24]
 > **Publisher:** [[Sierra On-Line]], Inc.[^ref-24]
-> **Engine:** Dynamix 3D tool set, as built for the original Pro Pilot[^ref-2]
+> **Engine:** Dynamix 3D tool set (documented for the original Pro Pilot)[^ref-2]
 > **Platforms:** Windows 95, Windows 98[^ref-17][^ref-30]
 > **Release Year:** 1998 (October 1)[^ref-17]
 > **Series:** Pro Pilot
@@ -59,7 +59,7 @@ A "simple select-and-click" Flight Planning Wizard lets players choose a departu
 
 There are six aircraft in Pro Pilot USA, "each one selected to assist in the understanding of basic aviation to advanced piloting"[^ref-17]:
 
-- **Cessna 172R Skyhawk (1997):** Marked "New in this title" in Sierra's press release[^ref-17]; MobyGames lists a 172R for Pro Pilot USA[^ref-24] and also in its Pro Pilot '98 entry[^ref-4]
+- **Cessna 172R Skyhawk (1997):** Marked "New in this title" in Sierra's press release[^ref-17]; MobyGames lists a 172R for Pro Pilot USA[^ref-24] and also in its entry for the US-and-Europe edition of the original[^ref-4]
 - **Cessna 172P Skyhawk:** "The classic Cessna 172P Skyhawk"[^ref-17]
 - **Beechcraft Bonanza V35**[^ref-17]
 - **Beechcraft Baron B58**[^ref-17]
@@ -72,13 +72,13 @@ MobyGames also lists tutorial videos, online help and preconfigured Quick Flight
 
 Rather than traditional puzzles, Pro Pilot USA challenges players with flight planning, navigation and ATC communication[^ref-17]. The scenery uses over 27 million elevation points from the U.S. Geological Survey to model landmarks, mountains, valleys and rivers for visual navigation[^ref-17].
 
-The simulation includes 29 highly detailed major metropolitan areas covering over 100,000 square miles and over 2,500 airports[^ref-17]. MobyGames lists the urban areas with more photographic scenery detail as Albuquerque, Atlanta, Boston, Chicago, Cleveland, Dallas, Denver, Detroit, Houston, Kansas City, Las Vegas, Los Angeles, Miami, Minneapolis, Montreal, New Orleans, New York City, Philadelphia, Phoenix, Pittsburgh, Portland, St. Louis, Salt Lake City, San Diego, San Francisco, Seattle, Tampa, Toronto and Washington DC[^ref-24]. (Pro Pilot '98, with its North American and European scenery, is credited with over 3,000 airports across the U.S. and parts of Canada[^ref-3].)
+The simulation includes 29 highly detailed major metropolitan areas covering over 100,000 square miles and over 2,500 airports[^ref-17]. MobyGames lists the urban areas with more photographic scenery detail as Albuquerque, Atlanta, Boston, Chicago, Cleveland, Dallas, Denver, Detroit, Houston, Kansas City, Las Vegas, Los Angeles, Miami, Minneapolis, Montreal, New Orleans, New York City, Philadelphia, Phoenix, Pittsburgh, Portland, St. Louis, Salt Lake City, San Diego, San Francisco, Seattle, Tampa, Toronto and Washington DC[^ref-24]. (For the original, Dynamix's launch release claimed over 3,000 airports[^ref-10], while Sierra's Spring 1998 catalog said more than 2,500[^ref-32].)
 
 ## Reception
 
 ### Contemporary Reviews
 
-No contemporary review scored specifically for Pro Pilot USA has been found; its MobyGames entry carries no critic score[^ref-24]. IGN reported its release in an October 1998 news brief, noting that Sierra had released it "for only $20"[^ref-13]. Because USA was a modified version of the original[^ref-13], reviews of Pro Pilot '98 are the closest guide to how the underlying simulator was received. The reviews below are of that earlier release.
+The one period verdict found on Pro Pilot USA itself is a few unscored lines in the French magazine PC Soluces (no. 27, June 1999). Its budget-games column told readers to avoid it ("à fuir"), citing "une réalisation misérable, des graphismes très moches et un réalisme à revoir" (wretched production, very ugly graphics and realism that needs rework)[^ref-35]. No scored review has been found, and its MobyGames entry carries no critic score[^ref-24]. IGN reported its release in an October 1998 news brief, noting that Sierra had released it "for only $20"[^ref-13]. Because USA was a modified version of the original[^ref-13], reviews of Pro Pilot '98 are the closest guide to how the underlying simulator was received. The reviews below are of that earlier release.
 
 GameSpot awarded Pro Pilot '98 a score of 6.1 out of 10, with reviewer Denny Atkin concluding that "with the glaring omissions fixed and a graphics overhaul, Pro Pilot could be contender. As it stands now, it's primarily of interest to potential student pilots looking for a good instrument flying simulator"[^ref-3][^ref-11].
 
@@ -115,7 +115,7 @@ Pro Pilot USA was conceived as a cheaper, beginner-oriented repackaging of Pro P
 
 During development of the original Pro Pilot, Sierra hoped flight sim enthusiasts, student pilots and would-be pilots would switch because of its "dramatic" improvements in accuracy[^ref-2]. "We wanted to combine Dynamix's proprietary 3-D tool set with the sharp minds and massive data of Sub-Logic," producer Graeme Bayless said, adding that "Pro Pilot is not based on the old Sub-Logic technology"[^ref-2]. Beyond Microsoft, Sierra was also looking at high-end instrument trainers such as X-Plane and FS-200; "They are superlative products," Bayless said, "but they don't bother with visuals"[^ref-2].
 
-The Pro Pilot '98 CD-ROM included two separate map installation discs, one for the US and one for Europe, which used the same registry keys and so could not be installed simultaneously[^ref-4]. Pro Pilot USA has no European terrain[^ref-24].
+The edition of the original that MobyGames describes had two map installation discs, one for the US and one for Europe, which used the same registry keys and so could not be installed together[^ref-4]. Pro Pilot USA has no European terrain[^ref-24].
 
 **Development Credits:**
 - **Developer:** Dynamix, Inc.[^ref-24]
@@ -159,9 +159,7 @@ No information regarding cut content or removed features has been documented in 
 
 ### Technical Issues
 
-In 2001, an Airliners.net user reported that in full screen mode "the image quality is really low," with resolution and colors "way below what it's supposed to be," and that they could not take screenshots in full screen mode[^ref-6]. After another user said the scenery they got was similar, the original poster concluded "maybe this resolution is the way it is supposed to be"[^ref-6].
-
-A known installation conflict exists in the original Pro Pilot '98: the two regional map installations (US and Europe) cannot be installed simultaneously because they share the same registry keys[^ref-4].
+In 2001, an Airliners.net user reported that in full screen mode "the image quality is really low," with resolution and colors "way below what it's supposed to be," and that they could not take screenshots in full screen mode[^ref-6]. After another owner said it was the best scenery they had managed to get, the original poster concluded "maybe this resolution is the way it is supposed to be"[^ref-6].
 
 ### Easter Eggs and Trivia
 
@@ -186,7 +184,7 @@ The Pro Pilot series represented Sierra's attempt to compete in the civilian fli
 
 The game belongs to Sierra's Pro Pilot series alongside Pro Pilot '98 (1997) and Pro Pilot '99 (1998)[^ref-3]. All three titles were released between 1997 and 1998[^ref-3].
 
-The Redump wiki's Sierra/Vivendi USA publisher list includes a "Sierra Pro Pilot (USA)" disc with barcode 0 20626 70849 4 and serial S7048910; a barcode database lists that number as "Pro Pilot 98", and USA's own product number was 70612, so it is probably not the USA edition[^ref-7][^ref-34][^ref-33].
+The Redump wiki's Sierra/Vivendi USA publisher list includes a "Sierra Pro Pilot (USA)" disc with barcode 0 20626 70849 4 and serial S7048910; a barcode database lists that number as "Pro Pilot 98", and USA under 0 20626 70612 4, which matches Sierra's product number for USA, so the disc is probably not the USA edition[^ref-7][^ref-34][^ref-36][^ref-33].
 
 ### Fan Projects
 
@@ -198,7 +196,7 @@ Pro Pilot USA shipped with an eighty-page "Pilot Guide" covering simulator setup
 
 ### Critical Perspective
 
-The original Pro Pilot was Sierra's attempt to challenge Microsoft's Flight Simulator in the civilian flight sim market[^ref-2]; PC Gamer's May 1998 review described it as "billed as a feature-rich competitor to Microsoft's Flight Simulator"[^ref-26]. GameSpot later wrote that Pro Pilot '98 "was far from the Microsoft Flight Simulator killer it was touted as," released "in a buggy, unfinished state"[^ref-12]. Critics such as GameSpot saw the original's main value as an instrument flying trainer[^ref-3].
+The original Pro Pilot was Sierra's attempt to challenge Microsoft's Flight Simulator in the civilian flight sim market[^ref-2]; PC Gamer's May 1998 review described it as "billed as a feature-rich competitor to Microsoft's Flight Simulator"[^ref-26]. GameSpot later wrote that Pro Pilot '98 "was far from the Microsoft Flight Simulator killer it was touted as," released "in a buggy, unfinished state"[^ref-12]. GameSpot's Denny Atkin saw the original as mainly of interest to student pilots wanting an instrument flying simulator[^ref-11].
 
 Pro Pilot USA was Sierra's attempt to widen that niche: rather than overhaul the simulator, it lowered the price and added beginner material in the hope of reaching "a new audience of general home PC users"[^ref-17]. At the time, Sierra described itself as a division of Havas Interactive[^ref-17].
 
@@ -248,3 +246,5 @@ Pro Pilot USA was Sierra's attempt to widen that niche: rather than overhaul the
 [^ref-32]: Sierra Buyer's Guide, Spring 1998, p. 16 – Sierra Pro Pilot: "Your virtual co-pilot will help you get off the ground"; 2,500 airports "across all of North America"; Official Pro Pilot Strategy Guide, 202 pages
 [^ref-33]: Sierra Buyer's Guide, Holiday 1998, p. 16 – Pro Pilot USA, #70612, $19.95; 100 MB hard disk space, joystick, 4X CD-ROM
 [^ref-34]: [UPCitemdb – 020626708494](https://www.upcitemdb.com/upc/20626708494) – "Pro Pilot 98 - Win - CD - English"
+[^ref-35]: [PC Soluces no. 27, June 1999, p. 113, Internet Archive](https://archive.org/details/pc-soluces-027) – "Petites bourses" budget column by Léo de Urlevan, "En bref": "On a aussi Pro Pilot USA, à fuir"
+[^ref-36]: [UPCitemdb – 020626706124](https://www.upcitemdb.com/upc/20626706124) – "Pro Pilot Usa"
