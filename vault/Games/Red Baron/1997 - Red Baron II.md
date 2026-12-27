@@ -52,7 +52,7 @@ The career carried personal stakes. A pilot started "at the bottom of the ladder
 
 ### Interface and Controls
 
-GameRevolution found the game "easy to learn and use, but challenging to master"[^ref-11]. The game supported multiple input methods including keyboard, mouse, joystick, flight yoke, and gamepad[^ref-3]. However, GameRevolution's Tom Anderson was emphatic that "You absolutely have to use a joystick to play this game or you will get nowhere"[^ref-11]. The game offered a slewable camera system with 360-degree rotation and zoom features, along with various targeting modes to track enemy aircraft[^ref-10].
+GameRevolution found the game "easy to learn and use, but challenging to master"[^ref-11]. The game supported multiple input methods including keyboard, mouse, joystick, flight yoke, and gamepad[^ref-3]. The game offered a slewable camera system with 360-degree rotation and zoom features, along with various targeting modes to track enemy aircraft[^ref-10].
 
 ### Structure and Progression
 
@@ -170,8 +170,8 @@ The initial release had no 3D acceleration support[^ref-6]. GameSpot also report
 | 1.002 | Undated | Windows | Update (archive named "rb2beta"; no description given)[^ref-29] |
 | 1.05 | Undated | Windows | Patch with new flight model and fixes[^ref-29] |
 | 3D upgrade, first download | By August 24, 1998 | Windows | 3Dfx support, flight model changes and AI improvements[^ref-56][^ref-57] |
-| 1.0.7.7 | By October 29, 1998 | Windows | "Super Patch" converting the game to Red Baron 3D[^ref-29]; "recently released" when Dynamix announced on October 29 that Red Baron 3D was in stores[^ref-27] |
-| 1.0.7.8 | Undated | Windows | Red Baron 3D update letting players see game servers in the interface; applies only to 1.0.7.7[^ref-29] |
+| 1.0.7.7 | October 26, 1998 | Windows | "Super Patch" converting the game to Red Baron 3D[^ref-29][^ref-59] |
+| 1.0.7.8 | February 22, 1999[^ref-60] | Windows | Red Baron 3D update letting players see game servers in the interface; applies only to 1.0.7.7[^ref-29] |
 
 Other sources give different dates for the original release: the Dynamix wiki lists October 17, 1997[^ref-46], the Sierra Chest 1997-10-30[^ref-45], and GameRankings November 30, 1997[^ref-17]; Dynamix's press release announcing the game's release is dated December 16, 1997[^ref-14].
 
@@ -215,7 +215,7 @@ Steam lists Mad Otter Games as both developer and publisher of the Red Baron Pac
 
 ### Fan Projects
 
-In 2004, Computer Gaming World's staff nominated the Full Canvas Jacket mod for their 2003 "Flight Simulation of the Year" award, which went to Flight Simulator 2004: A Century of Flight[^ref-1].
+In 2004, Computer Gaming World's staff nominated the Full Canvas Jacket mod for their 2003 "Flight Simulation of the Year" award, which went to Flight Simulator 2004: A Century of Flight[^ref-61].
 
 Fan patches for the 1990 game, and the 2013 Kickstarter campaign to remake it, are covered on the [[1990 - Red Baron]] page.
 
@@ -303,3 +303,6 @@ Next Generation called Red Baron II "a fine addition to the series, and despite 
 [^ref-56]: [CD Mag – Red Baron 3D patch news (Archive.org)](https://web.archive.org/web/19990501233843/http://www.cdmag.com:80/articles/013/199/red_baron3d_patch_here.html) – posted August 24, 1998
 [^ref-57]: [Dynamix – Red Baron 3D FAQ (Archive.org, December 1998)](https://web.archive.org/web/19981206031403/http://www.redbaron3d.com:80/faq.html) – contents of the two downloads
 [^ref-58]: [Dynamix – Red Baron II version 1.6 readme (Archive.org)](https://web.archive.org/web/19981203063946/http://www.redbaron3d.com:80/readme.html) – dated July 20, 1998
+[^ref-59]: [Dynamix – Red Baron Players news archive (Archive.org)](https://web.archive.org/web/19990203234755/http://www.redbaronplayers.com/news.html) – October 26, 1998: Super Patch ready
+[^ref-60]: [Dynamix – Red Baron Players downloads (Archive.org, April 1999)](https://web.archive.org/web/19990423082119/http://www.redbaronplayers.com/downloads.html) – "New MMP Client Patch 2/22/99", version 1.0.7.8
+[^ref-61]: [Computer Gaming World #236 (March 2004)](https://archive.org/details/Computer_Gaming_World_Issue_236) – awards, p. 63: winner and nominees, "Full Canvas Jacket for Red Baron II"
