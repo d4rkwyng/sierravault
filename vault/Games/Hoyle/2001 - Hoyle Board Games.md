@@ -213,7 +213,7 @@ Reviewing a later edition in 2002, GameSpot's Gord Goble observed that Hoyle Boa
 ## See Also
 
 - [[2000 - Hoyle Solitaire and Mahjong Tiles|← Previous: Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Casino|→ Next: Hoyle Casino]]
+- [[2001 - Hoyle Card Games 2002|→ Next: Hoyle Card Games 2002]]
 
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
@@ -237,7 +237,7 @@ Reviewing a later edition in 2002, GameSpot's Gord Goble observed that Hoyle Boa
 - [[2000 - Hoyle Kids Games]]
 - [[2001 - Hoyle Kids Games]]
 - [[2001 - Hoyle Word Games]]
-- [[2002 - Hoyle Card Games]]
+- [[2001 - Hoyle Casino]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
 - [[2003 - Hoyle Board Games]]

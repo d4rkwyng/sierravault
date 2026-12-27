@@ -430,7 +430,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2001 - Deathmatch Classic|Deathmatch Classic]] — Series: Half-Life, Type: First-Person Shooter
 - [[2001 - Empire Earth|Empire Earth]] — Series: Empire Earth, Type: Real-Time Strategy
 - [[2001 - Half-Life - Blue Shift|Half-Life - Blue Shift]] — Series: Half-Life, Type: First-Person Shooter
-- [[2002 - Hoyle Card Games|Hoyle Card Games 2002]] — Series: Hoyle Card Games, Type: Card Games[^ref-44]
+- [[2001 - Hoyle Card Games 2002|Hoyle Card Games 2002]] — Series: Hoyle Card Games, Type: Card Games[^ref-44]
 - [[2001 - Hoyle Casino|Hoyle Casino 2002]] — Series: Hoyle Casino, Type: Casino & Card Games
 - [[2001 - Hoyle Kids Games|Hoyle Kids Games 2001]] — Series: Hoyle Games, Type: Strategy/Puzzle
 - **[[2001 - King's Quest I VGA Remake|King's Quest I VGA Remake]]** *(Fan)* — Series: King's Quest, Type: Adventure

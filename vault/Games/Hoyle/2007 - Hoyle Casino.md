@@ -159,7 +159,7 @@ Encore continued publishing Hoyle titles through 2016[^ref-5][^ref-16]. On May 2
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
 - [[2001 - Hoyle Word Games]]
-- [[2002 - Hoyle Card Games]]
+- [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
 - [[2003 - Hoyle Board Games]]

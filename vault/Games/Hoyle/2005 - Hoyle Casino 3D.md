@@ -197,7 +197,7 @@ Hoyle Casino 3D sits at the handover of the Hoyle brand from Vivendi/Sierra to E
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
 - [[2001 - Hoyle Word Games]]
-- [[2002 - Hoyle Card Games]]
+- [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
 - [[2003 - Hoyle Board Games]]

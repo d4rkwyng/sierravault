@@ -221,7 +221,7 @@ Hoyle Puzzle Games was published during Sierra's ownership by Vivendi Universal 
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
 - [[2001 - Hoyle Word Games]]
-- [[2002 - Hoyle Card Games]]
+- [[2001 - Hoyle Card Games 2002]]
 - [[2003 - Hoyle Card Games]]
 - [[2003 - Hoyle Casino]]
 - [[2003 - Hoyle Majestic Chess]]

@@ -159,7 +159,7 @@ The Macintosh Repository hosts the hybrid Mac/PC disc as "Hoyle Kids' Games 2".[
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
 - [[2001 - Hoyle Board Games]]
-- [[2002 - Hoyle Card Games]]
+- [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
 - [[2003 - Hoyle Board Games]]

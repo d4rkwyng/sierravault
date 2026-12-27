@@ -180,7 +180,7 @@ By April 1997 Sierra named Hoyle Casino among the members of its "best-selling H
 - [[2001 - Hoyle Board Games]]
 - [[2001 - Hoyle Kids Games]]
 - [[2001 - Hoyle Word Games]]
-- [[2002 - Hoyle Card Games]]
+- [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Puzzle Games]]
 - [[2003 - Hoyle Board Games]]
 - [[2003 - Hoyle Card Games]]

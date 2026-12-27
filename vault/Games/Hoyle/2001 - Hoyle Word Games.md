@@ -200,7 +200,7 @@ The game is documented in gaming databases.[^ref-12][^ref-23] GameSpot's archive
 ## See Also
 
 - [[2001 - Hoyle Kids Games|← Previous: Hoyle Kids Games]]
-- [[2002 - Hoyle Card Games|→ Next: Hoyle Card Games]]
+- [[2002 - Hoyle Casino Empire|→ Next: Hoyle Casino Empire]]
 
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
@@ -225,7 +225,7 @@ The game is documented in gaming databases.[^ref-12][^ref-23] GameSpot's archive
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
 - [[2001 - Hoyle Board Games]]
 - [[2001 - Hoyle Casino]]
-- [[2002 - Hoyle Casino Empire]]
+- [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Puzzle Games]]
 - [[2003 - Hoyle Board Games]]
 - [[2003 - Hoyle Card Games]]

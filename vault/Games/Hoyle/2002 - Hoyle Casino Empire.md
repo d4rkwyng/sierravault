@@ -205,7 +205,7 @@ Reviewers at the time treated Casino Empire as Sierra's first try at taking the 
 ## See Also
 
 - [[Hoyle Series]]
-- [[2002 - Hoyle Card Games|← Previous: Hoyle Card Games]]
+- [[2001 - Hoyle Word Games|← Previous: Hoyle Word Games 2001]]
 - [[2002 - Hoyle Puzzle Games|→ Next: Hoyle Puzzle Games]]
 - [[1996 - Hoyle Casino]]
 - [[1999 - Hoyle Casino]]
