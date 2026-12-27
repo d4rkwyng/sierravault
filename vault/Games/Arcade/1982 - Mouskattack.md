@@ -29,7 +29,7 @@ Harris began the game in November 1981 and finished it for the Atari 400/800 ear
 
 Mouskattack was not a commercial hit. Softline's 1982 profile of Harris called it "not nearly as successful as Jawbreaker," a game that got "lost in the flood."[^ref-17][^ref-9] Sierra Chest says its code was based on Harris's earlier *Jawbreaker*.[^ref-5]
 
-**Release year:** Sierra On-Line's copyright registration gives January 10, 1982 as the date of first publication, without naming a platform.[^ref-29] MobyGames and GameSpot also give January 1982 for the first version, and Softline says Harris finished the Atari original early that year.[^ref-2][^ref-3][^ref-17] Sierra Chest ("in late 1981"), Atarimania and the Internet Archive's title for the Atari manual give 1981.[^ref-5][^ref-25][^ref-24] The "1981" printed in that manual sits beside the name Derrick Gross and reads as an artwork credit, not a release date.[^ref-24]
+**Release year:** Sierra On-Line's copyright registration gives January 10, 1982 as the date of first publication, without naming a platform.[^ref-29] MobyGames and GameSpot also give January 1982 for the first version, and Softline says Harris finished the Atari original early that year.[^ref-2][^ref-3][^ref-17] Sierra Chest ("in late 1981"), Atarimania and the Internet Archive's title for the Atari manual give 1981.[^ref-5][^ref-25][^ref-24] The "1981" printed in that manual sits beside the name Derrick Gross and reads as an artwork credit, not a release date.[^ref-24] The cover painting, as printed in Electronic Games, bears a partly cropped signature ending "rrick Gross."[^ref-36]
 
 > [!info]- Game Info
 > **Developer:** [[On-Line Systems]][^ref-1][^ref-2]
@@ -60,9 +60,11 @@ Mouskattack uses a top-down perspective typical of maze-chase games of the era.[
 
 Pipe is laid automatically as the plumber moves through the maze, and the whole of Rat Alley has to be piped to clear a level.[^ref-20][^ref-22] Some pipe is randomly bad or badly joined and has to be re-laid, sometimes several times over.[^ref-20][^ref-22] The maze differs between the Atari and Apple II versions; Sierra Chest describes the Apple II remake as having a "different maze and slightly different game play."[^ref-5]
 
+Electronic Games' October 1982 strategy guide gives the scoring as 10 points for each section of pipe, and 200, 400 or 800 points for killing one, two or three rats in a trap. The rats get faster with each level, and the player earns an extra life for every two levels completed.[^ref-36] The IBM PC version scores differently: 100 points for each trapped rat killed and 660 for each completed level.[^ref-37]
+
 ### Puzzles and Mechanics
 
-Larry is pursued through the corridors by giant rats.[^ref-19][^ref-20] His defenses are traps and cats: the SD-ACE review lists two mousetraps and two cats, while the IBM PC review and the Apple II manual both describe starting with three plumbers, two cats and a single trap.[^ref-19][^ref-22][^ref-23] The manual says fresh cats and traps are dropped in the centre of the maze from time to time.[^ref-23] Trapped rats hold only briefly and can be killed by running over them.[^ref-20][^ref-22] The cats do not attack, but their presence turns ordinary rats aside, and the player can carry and place them anywhere in the maze.[^ref-20][^ref-22] Kill too many ordinary rats, or let one escape a trap, and a Super Rat appears.[^ref-20][^ref-22] Electronic Games says Super Rats "eat cats, traps and plumbers," and the manual warns that "Super rats eat cats, WHOLE!"; Electronic Fun's IBM PC review instead says they "totally ignore" the cats.[^ref-20][^ref-23][^ref-22] The combination of maze traversal, pursuit evasion and trap and cat placement is the "quick thinking arcade action" the advertising promised.[^ref-16]
+Larry is pursued through the corridors by giant rats.[^ref-19][^ref-20] His defenses are traps and cats: the SD-ACE review lists two mousetraps and two cats, while the IBM PC review and the Apple II manual both describe starting with three plumbers, two cats and a single trap.[^ref-19][^ref-22][^ref-23] The manual says fresh cats and traps are dropped in the centre of the maze from time to time.[^ref-23] Trapped rats hold only briefly and can be killed by running over them.[^ref-20][^ref-22] The cats do not attack, but their presence turns ordinary rats aside, and the player can carry and place them anywhere in the maze.[^ref-20][^ref-22] Kill too many ordinary rats, or let one escape a trap, and a Super Rat appears.[^ref-20][^ref-22] In the Atari and Apple II versions Super Rats eat the cats; the Apple II manual warns that "Super rats eat cats, WHOLE!"[^ref-20][^ref-23] In the IBM PC version they ignore them, "passing right by them as if they didn't exist."[^ref-37][^ref-22] The combination of maze traversal, pursuit evasion and trap and cat placement is the "quick thinking arcade action" the advertising promised.[^ref-16]
 
 ## Reception
 
@@ -73,9 +75,11 @@ Mouskattack drew several contemporary reviews:
 - **SD-ACE newsletter (San Diego Atari Computer Enthusiasts), March 1982:** Perris Baxter praised its "spectacular graphics" and found the two-player game "more fun to play."[^ref-19]
 - **Electronic Games, July 1982:** Reviewer Bill Kunkel noted that it "takes the now-famous Jawbreaker maze" and compared it to the arcade game *Frisky Tom*. It judged the play mechanics "tiresome," the graphics "only mediocre, at least by On-Line's incredibly high standards," and the instructions "cute but scanty." Kunkel found the subject matter "fairly distasteful," wrote that the game was "only partially successful and even, hard though it is to believe, looks rushed," and closed by quoting a character in the *Wizard of Id* comic strip: "a good rat. . . but it wasn't a great rat."[^ref-20]
 - **Creative Computing, August 1982 (Atari):** The review said the game "has a personality all its own" and called it "tough." It found moving the traps and cats "much more engaging than beating Pac Man with maps," but thought the animation lacked "the inspiration and sparkle" of *Jawbreaker*, and concluded that it "has a lot of staying power as a maze game."[^ref-30]
+- **Computer and Video Games (UK), August 1982 (Atari):** "This game is very difficult as well as addictive making each game a constant challenge."[^ref-38]
 - **Softalk, September 1982 (Apple II):** An "enjoyably frustrating new game from the author of Jawbreaker."[^ref-31]
 - **Electronic Games' 1983 Software Encyclopedia (Atari):** Listed as "Mouseattack," with an overall rating of 6. Graphics and sound were rated Excellent, play-action and solitaire play Fair, and the entry called it an "unsatisfactory wrinkle in the maze-chase category."[^ref-32]
-- **Electronic Fun with Computers & Games, September 1983 (IBM PC):** Hartley G. Lesser called it "very challenging," though he complained that the rats looked "a good deal like a teddy bear."[^ref-22]
+- **The Book of Atari Software 1983 and The Book of Apple Software 1983:** The two guides, which share most of their text, graded the Atari version B and the Apple II version C-. Both called it "just an average maze game with a slightly different twist." The Apple book added that it was "the only maze game to date on the Apple that allows a friend to play simultaneously."[^ref-39][^ref-40]
+- **Electronic Fun with Computers & Games, September 1983 (IBM PC):** Hartley G. Lesser called it "very challenging," but complained that the rats looked "a good deal like a teddy bear."[^ref-22]
 
 ### Modern Assessment
 
@@ -96,7 +100,7 @@ The original Atari version was written by John Harris, who was John Williams' ro
 
 ### Production
 
-After the Atari original was finished, it "was promptly translated for the Apple."[^ref-17] Sierra Chest credits the Apple II remake to [[Ken Williams]] and Al Nystrom in early 1982, with a different maze layout and slightly altered gameplay.[^ref-5] Both versions sold on disk for $34.95, requiring a 48K Apple II (DOS 3.2 or 3.3) or a 32K Atari 400/800.[^ref-16] The IBM PC version was programmed by Dick Taylor.[^ref-2] It was reviewed as a Sierra On-Line release in September 1983.[^ref-22] Sierra On-Line's software catalog lists Mouskattack in its SierraVision line of arcade games.[^ref-21]
+After the Atari original was finished, it "was promptly translated for the Apple."[^ref-17] Sierra Chest credits the Apple II remake to [[Ken Williams]] and Al Nystrom in early 1982, with a different maze layout and slightly altered gameplay.[^ref-5] The Apple II title screen reads "by Ken Williams and Al Nystrom,"[^ref-41] although an advertisement for that version in the March 1982 Peelings II credits it to John Harris and Olaf Lubeck.[^ref-42] Both versions first sold on disk for $34.95, requiring a 48K Apple II (DOS 3.2 or 3.3) or a 32K Atari 400/800;[^ref-16] Creative Computing listed the Atari version at $39.95 in August 1982.[^ref-30] In Britain, Gemini Electronics sold it for £22.95.[^ref-38] The IBM PC version was programmed by Dick Taylor and issued under the SierraVision label.[^ref-2][^ref-37] It was reviewed as a Sierra On-Line release in September 1983.[^ref-22] Sierra On-Line's software catalog lists Mouskattack in its SierraVision line of arcade games.[^ref-21]
 
 **Development Credits:**[^ref-5][^ref-2][^ref-16]
 - **Atari Version Designer/Programmer:** John Harris (from an idea by Ken Williams)
@@ -136,7 +140,7 @@ Mouskattack was programmed in machine language; the manual advertises it as "100
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original | Early 1982 (begun November 1981) | Atari 400/800 | Original by John Harris[^ref-17][^ref-18] |
-| Remake | By February 1982 (MobyGames: June 1982) | Apple II | Remake by Ken Williams and Al Nystrom with different maze; listed as "recently released" in the Washington Apple Pi journal for February 1982[^ref-5][^ref-33][^ref-2] |
+| Remake | By January 1982 (MobyGames: June 1982) | Apple II | Remake by Ken Williams and Al Nystrom with different maze; named in a dealer's Apple software advertisement in Softalk, January 1982,[^ref-43] and listed as "recently released" in the Washington Apple Pi journal for February 1982[^ref-5][^ref-33][^ref-2] |
 | Port | By 1983 (MobyGames: 1982) | IBM PC Booter | Port by Dick Taylor; Sierra On-Line; one player only per Sierra's catalog (MobyGames lists 1-2)[^ref-2][^ref-21][^ref-22] |
 
 ### Easter Eggs and Trivia
@@ -150,7 +154,7 @@ Mouskattack was programmed in machine language; the manual advertises it as "100
 
 ### Sales and Commercial Impact
 
-By John Williams' account, Mouskattack "wasn't a great seller."[^ref-5] Softline called it "not nearly as successful as Jawbreaker," and Retro365 likewise calls it "much less successful."[^ref-17][^ref-9] It did find an audience for a time: the newsletter Arcade Express ranked the Atari version seventh among the most popular computer games in December 1982, calling it "strongest of the newcomers."[^ref-35]
+By John Williams' account, Mouskattack "wasn't a great seller."[^ref-5] Softline called it "not nearly as successful as Jawbreaker," and Retro365 likewise calls it "much less successful."[^ref-17][^ref-9] It did find an audience for a time. Electronic Games placed it tenth on its list of popular computer games in October 1982,[^ref-36] and the newsletter Arcade Express ranked the Atari version seventh among the most popular computer games in December 1982, calling it "strongest of the newcomers."[^ref-35]
 
 ### Collections
 
@@ -163,6 +167,7 @@ No fan remake or modification projects are documented for Mouskattack.
 ### Related Publications
 
 - **Interview:** A June 10, 2016 interview with John Harris on the Internet Archive covers his games *Jawbreaker*, *Frogger* and *Mouskattack*.[^ref-27]
+- **Strategy guide:** Electronic Games' "Strategy Session" column for October 1982 advises players to take a trap first and finish the corners early. It misnames the plumber "Barry Bain."[^ref-36]
 - **Game Manual:** The Apple II manual, credited to "John Harris & Ken Williams," covers the story, one- and two-player play, keyboard and joystick controls, and scoring.[^ref-23]
 
 ### Critical Perspective
@@ -243,3 +248,11 @@ Today the game is best understood as a Pac-Man variant with some twists of its o
 [^ref-33]: [Washington Apple Pi, February 1982 – Internet Archive](https://archive.org/details/washingtonapplepijournal1982v4no2feb82) – "Recently released software … From On-Line Systems: Mouskattack"
 [^ref-34]: [Halcyon Days – John Harris interview](https://www.dadgum.com/halcyon/BOOK/HARRIS.HTM) – Harris on "Mousekattack"
 [^ref-35]: [Arcade Express, December 19, 1982 – Internet Archive](https://archive.org/details/arcade_express_v1n10) – "Most Popular Computer Games" list
+[^ref-36]: [Electronic Games, October 1982 – Internet Archive](https://archive.org/details/Electronic_Games_Volume_01_Number_08_1982-10_Reese_Communications_US) – popularity list, p. 13 onward; "Strategy Session" with scoring and the cover painting
+[^ref-37]: [Mouskattack IBM PC instruction card – PixelatedArcade (PDF)](https://pixelatedarcade.s3.us-east-005.dream.io/pdf/Game/2128/Mouskattack-IBM-PC-Instruction-Manual.pdf) – SierraVision; "IBM version by Dick Taylor"; scoring; Super Rats ignore cats
+[^ref-38]: [Computer and Video Games, August 1982 – Internet Archive](https://archive.org/details/ComputerAndVideoGamesIssue010Aug82) – "Where the Rodents Run Riot"; 32K Atari disk, Gemini Electronics, £22.95
+[^ref-39]: The Book of Atari Software 1983, p. 141 – "Mousekattack," overall rating B
+[^ref-40]: The Book of Apple Software 1983, p. 423 – "Mousekattack," overall rating C-
+[^ref-41]: [MobyGames – Apple II title screen](https://cdn.mobygames.com/screenshots/3983782-mouskattack-apple-ii-title-screen.png) – "Copyright 1982 Online Systems by Ken Williams and Al Nystrom"
+[^ref-42]: [Peelings II Vol. 3 No. 3, March 1982 – Internet Archive](https://archive.org/details/peelings-ii-v3n3-1982) – On-Line Systems ad for the Apple II version: "by John Harris and Olaf Lubeck"
+[^ref-43]: [Softalk, January 1982, p. 151 – Internet Archive](https://archive.org/details/softalkv2n05jan1982) – Calsoft "Apple software" ad listing Mouskattack under On-Line Systems
