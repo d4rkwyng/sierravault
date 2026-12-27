@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: Unknown/unnamed
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-21'
+last_updated: '2026-12-27'
 description: 3-D Ultra Pinball Power! is a 1999 Sierra compilation of Dynamix's 3-D
   Ultra Pinball games, released in two editions with different contents in North America
   and Europe.
@@ -19,7 +19,7 @@ last_modified: 2026-11-06T22:33:17-07:00
 ---
 # 3-D Ultra Pinball Power!
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -65,7 +65,7 @@ Released in September 1996, this horror-themed sequel had three tables, followed
 The May 1997 release (Gamepressure's series page gives May 31, 1997[^ref-14]) was set in a prehistoric jungle[^ref-1]. Wikipedia describes it as having no challenges but 16 tables, divided into three sectors (Jungle, Temple and Chambers)[^ref-2], and Gamepressure's series page also says 16[^ref-14]. Sierra's own Summer 1998 Buyer's Guide advertised "15 incredible 3D tables"[^ref-26], and IGN's listing for Power! also counts 15[^ref-3], so the sources disagree by one table. Dinosaurs were among the series' temporary targets[^ref-2].
 
 ### 3-D Ultra NASCAR Pinball, as "Turbo Racing" (EU edition only)
-Originally released in September 1998 as 3-D Ultra NASCAR Pinball[^ref-8]. MobyGames lists it in Power! as "3-D Ultra Pinball: Turbo Racing" and links that entry to NASCAR Pinball[^ref-5]. The 12 tables IGN counts for it in the compilation's 36-table total[^ref-3] match the figure on the NASCAR Pinball box, which a collector's review says is really three tables (Garage, Speedway and Pitstop) with a different background for each of four drivers[^ref-27]. Wikipedia says the game has only three fields: garage, track and pitstop[^ref-2]. Sierra's Spring 1999 Buyer's Guide, which is marketing copy, described "three main tables — the Garage, Speedway and Pit Stop" followed by a multiball Winner's Circle for five championship races[^ref-26]. Power Play's January 1999 review (in German) called it the fourth game in the 3D Ultra Pinball line ("Zum vierten Mal beglückt uns Dynamix bereits mit einem Spiel aus der 3D Ultra Pinball-Produktlinie", roughly "for the fourth time Dynamix is already delighting us with a game from the 3D Ultra Pinball line") and described three different tables[^ref-25]. It scored it 39% solo and 42% multiplayer, judging "Die Tische sind furchtbar mager, das Gameplay entsprechend fad" ("the tables are terribly thin, the gameplay correspondingly dull")[^ref-25].
+Originally released as 3-D Ultra NASCAR Pinball. Sierra's September 21, 1998 press release announced it for November 1998[^ref-28]; GRY-Online.pl lists September[^ref-8]. MobyGames lists it in Power! as "3-D Ultra Pinball: Turbo Racing" and links that entry to NASCAR Pinball[^ref-5]. The 12 tables IGN counts for it in the compilation's 36-table total[^ref-3] match the figure on the European *Turbo Racing* packaging, which a collector's review says is really three tables (Garage, Speedway and Pitstop) with a different background for each of four drivers[^ref-27]. Wikipedia says the game has only three fields: garage, track and pitstop[^ref-2]. Sierra's Spring 1999 Buyer's Guide, which is marketing copy, described "three main tables — the Garage, Speedway and Pit Stop" followed by a multiball Winner's Circle for five championship races[^ref-26]. Power Play's January 1999 review (in German) called it the fourth game in the 3D Ultra Pinball line ("Zum vierten Mal beglückt uns Dynamix bereits mit einem Spiel aus der 3D Ultra Pinball-Produktlinie", roughly "for the fourth time Dynamix is already delighting us with a game from the 3D Ultra Pinball line") and described three different tables[^ref-25]. It scored it 39% solo and 42% multiplayer, judging "Die Tische sind furchtbar mager, das Gameplay entsprechend fad" ("the tables are terribly thin, the gameplay correspondingly dull")[^ref-25].
 
 ### The Incredible Machine 3.0 (US edition only)
 The US edition included The Incredible Machine 3.0 as a full bonus game, along with a demo of 3-D Ultra Minigolf[^ref-16]. This made the US release highly similar to the slightly older 3-D Ultra Pinball: Collector's Edition[^ref-16][^ref-6].
@@ -255,3 +255,4 @@ The 3-D Ultra Pinball series continued after Power! with 3-D Ultra Pinball: Thri
 [^ref-25]: [Power Play, January 1999 (archive.org scan)](https://archive.org/details/powerplaymagazine-1999-01) – German review of 3D Ultra Pinball: Turbo Racing, fourth in the line, three tables, SOLO 39% / MULTI 42%
 [^ref-26]: [Sierra Buyer's Guides, Summer 1998 and Spring 1999 (archive.org, Retro Gaming Product Catalogs)](https://archive.org/details/RetroGamingProductCatalogs) – publisher marketing, files "Sierra Buyer's Guide (Summer 1998)" and "(Spring 1999)": Collector's Edition contents (Lost Continent with 15 new tables, 60-minute video, Incredible Machine 3.0); Lost Continent 15 tables; NASCAR Pinball tables (Garage, Speedway, Pit Stop, Winner's Circle)
 [^ref-27]: [Collection Chamber – 3D Ultra NASCAR Pinball](https://collectionchamber.blogspot.com/p/3d-ultra-nascar-pinball-aka-3d-ultra.html) – back-of-box "12 inter-linking tables"; reviewer: only three tables (Garage, Speedway, Pitstop) with four driver backgrounds
+[^ref-28]: [Sierra Attractions – press release, September 21, 1998 (Wayback Machine)](https://web.archive.org/web/20010118233500/http://www.sierra.com/attractions/titles/pinball4/pinball4_pr.html) – 3-D Ultra NASCAR Pinball, "available November 1998"
