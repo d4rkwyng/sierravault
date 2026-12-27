@@ -10,18 +10,18 @@ series: Hoyle Casino
 engine: null
 protagonist: Player-created character
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-27'
 description: Hoyle Casino 2008 is Encore Software's fall 2007 edition of the Hoyle
  casino series, a combined Windows/Mac DVD marketed as "the best-selling casino game of all time."
 tags: [2000s, hoyle-casino, sierra]
 ---
 # Hoyle Casino 2008
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
-Hoyle Casino 2008 is an edition of the long-running Hoyle casino game franchise, marketed as "the best-selling casino game of all time."[^ref-1][^ref-2] Published by Encore Software, it was advertised as offering more than 600 variations of 16 popular casino games, set in a "realistic Vegas environment" pitched at "novice and expert computer users alike."[^ref-1][^ref-2] Despite the "2008" in its title, it reached US shelves in fall 2007, with GameFAQs, Metacritic and RAWG giving October 1, 2007 and IGN September 11, 2007.[^ref-7][^ref-9][^ref-10][^ref-20] It shipped on a combined PC/Mac DVD, and one Inside Mac Games forum user, Rob052067, greeted it as the return of Hoyle games to the Mac with Mac OS X support, the last Mac OS 9 versions having come from Sierra in 2002.[^ref-4][^ref-23]
+Hoyle Casino 2008 is an edition of the long-running Hoyle casino game franchise, marketed as "the best-selling casino game of all time."[^ref-1][^ref-2] Published by Encore Software, it was advertised as offering more than 600 variations of 16 popular casino games, set in a "realistic Vegas environment" pitched at "novice and expert computer users alike."[^ref-1][^ref-2] Despite the "2008" in its title, it reached US shelves in fall 2007, with GameFAQs, Metacritic and RAWG giving October 1, 2007 and IGN September 11, 2007.[^ref-7][^ref-9][^ref-10][^ref-20] It shipped on a combined PC/Mac DVD, and one Inside Mac Games forum user greeted it as the return of Hoyle games to the Mac with Mac OS X support, the last Mac OS 9 versions having come from Sierra in 2002.[^ref-4][^ref-23]
 
 The game follows the tradition of Sierra's Hoyle's Official Book of Games series, which began in 1989 and spun off the dedicated Hoyle Casino line in 1996.[^ref-5][^ref-25] Wikipedia states that a bug in the 2007 edition, which froze card games for 30 seconds after each bet, was fixed in Hoyle Casino 2008, although that statement carries a "citation needed" tag. Wikipedia's editions list also includes a "Hoyle Casino Games (2007)," and it is unclear which product its "2007 version" refers to.[^ref-5]
 
@@ -63,13 +63,13 @@ Hoyle Casino 2008 included an online version of Texas Hold 'Em.[^ref-2][^ref-8]
 
 ### Contemporary Reviews
 
-Impulse Gamer's James Wright reviewed the PC version in February 2008 and scored it 7.2 overall, with sub-scores of 7.0 for gameplay, 7.5 for graphics, 7.0 for sound and 7.5 for value. He praised the variety of games and the realistic games that use "real-world odds," but found the graphics dated, the sound effects "a little sparse," and the AI "extremely harsh and unforgiving." He concluded that the game "feels a little 'lacking' when compared to other Hoyle game titles," though it was "Still worth the price."[^ref-23]
+Impulse Gamer's James Wright reviewed the PC version in February 2008 and scored it 7.2 overall, with sub-scores of 7.0 for gameplay, 7.5 for graphics, 7.0 for sound and 7.5 for value. Wright praised the variety of games and the realistic games that use "real-world odds," but found the graphics dated, the sound effects "a little sparse," and the AI "extremely harsh and unforgiving." The review concluded that the game "feels a little 'lacking' when compared to other Hoyle game titles," though it was "Still worth the price."[^ref-23]
 
-Amazon's listing shows an average of 3.6 out of 5 stars from 44 global ratings; the UK store itself has no UK reviews, and the written reviews shown come from US and Canadian buyers.[^ref-1] US reviewer Robert C. Walker called them "boring games," while another buyer, Sam, was "very disappointed in this dvd-not very realistic,not much fun and not so user friendly."[^ref-1]
+Amazon's listing shows an average of 3.6 out of 5 stars from 44 global ratings; the UK store itself has no UK reviews, and the written reviews shown come from US and Canadian buyers.[^ref-1] One US buyer called them "boring games," while another was "very disappointed in this dvd-not very realistic,not much fun and not so user friendly."[^ref-1]
 
 ### Technical Criticisms
 
-In an Inside Mac Games forum thread, a player called jeffsters reported that the same cards and outcomes recurred when he restarted the game. Another poster, Eric5h5, suggested the developers "didn't seed the RNG properly." jeffsters concluded that "your winning or losing is preordained at the start of the hand/game and no amount of thought or strategy is going to change that."[^ref-4] One of the porting developers explained in the same thread that "The window sizes are fixed due to the sprite artwork."[^ref-4]
+In an Inside Mac Games forum thread, a player reported that the same cards and outcomes recurred after restarting the game. Another poster suggested the developers "didn't seed the RNG properly." The first player concluded that "your winning or losing is preordained at the start of the hand/game and no amount of thought or strategy is going to change that."[^ref-4] One of the porting developers explained in the same thread that "The window sizes are fixed due to the sprite artwork."[^ref-4]
 
 ### Modern Assessment
 
@@ -90,11 +90,11 @@ Sierra Entertainment developed and published the Hoyle Casino series from 1996 t
 
 ### Production
 
-Hoyle Casino 2008 was published by Encore Software, which GameFAQs and Metacritic also list as its developer.[^ref-7][^ref-20] Impulse Gamer's review header lists "Developer: Mindscape," which conflicts with the Encore Software listing from GameFAQs and Metacritic.[^ref-23] A developer posting as "Hippieman" on the Inside Mac Games forum, whose posts carry a website link to freeverse.com, wrote that his team "did the porting work for both the Mac and Windows versions," including "updates and such (like Vista stuff IIRC)," and added: "We were just finishing up Marathon when this started."[^ref-4]
+Hoyle Casino 2008 was published by Encore Software, which GameFAQs and Metacritic also list as its developer.[^ref-7][^ref-20] Impulse Gamer's review header lists "Developer: Mindscape," which conflicts with the Encore Software listing from GameFAQs and Metacritic.[^ref-23] A developer on the Inside Mac Games forum, whose posts carry a website link to freeverse.com, wrote that their team "did the porting work for both the Mac and Windows versions," including "updates and such (like Vista stuff IIRC)," and added: "We were just finishing up Marathon when this started."[^ref-4]
 
 ### Technical Achievements
 
-Hoyle Casino 2008 shipped Windows and Mac OS X versions on a single DVD.[^ref-4][^ref-23] Unlike older Hoyle releases, which needed the CD in the drive for full visual and audio effects, the game installed entirely to the hard drive, taking nearly 1 GB.[^ref-4] It also included online Texas Hold 'Em.[^ref-2][^ref-8]
+Hoyle Casino 2008 shipped Windows and Mac OS X versions on a single DVD.[^ref-4][^ref-23] Unlike older Hoyle releases, which needed the CD in the drive for full visual and audio effects, the game installed entirely to the hard drive, taking nearly 1 GB.[^ref-4] The PC version used SecuROM copy protection,[^ref-30] and a user on Encore's support forum said the disc had to be in the drive the first time it ran.[^ref-31] It also included online Texas Hold 'Em.[^ref-2][^ref-8]
 
 ### Technical Specifications
 
@@ -118,7 +118,11 @@ The requirements quoted in the Inside Mac Games forum are lower: a Pentium 266 M
 
 ### Technical Issues
 
-According to Wikipedia's uncited statement, the 30-second freeze after bets in the 2007 edition no longer occurs in this version.[^ref-5] One Amazon buyer said they had not noticed that the game works only from a DVD drive.[^ref-1] The fixed window sizes limited display flexibility, and in full-screen mode the game did not run at high resolutions.[^ref-4] One forum user complained that outcomes repeated across restarts, which another user put down to an improperly seeded random number generator.[^ref-4]
+According to Wikipedia's uncited statement, the 30-second freeze after bets in the 2007 edition no longer occurs in this version.[^ref-5] Encore's support forum announced patches for the PC version on December 6, 2007: one for the DVD and two for the downloaded versions.[^ref-32]
+
+The forum's advice on Windows 10 conflicts. A July 2015 post says Hoyle Casino "2008 and up" had been tested to run "without difficulty or very minor issues", but one from October 2015 lists Hoyle Casino 2008 among titles of which "some versions" will not work on Windows 10, because of SecuROM.[^ref-33][^ref-34] An October 2009 post says the game was supported on 32-bit Windows 7.[^ref-35] RoaringApps lists the Mac version as a 32-bit app, which macOS 10.15 Catalina and later cannot run.[^ref-36]
+
+One Amazon buyer said they had not noticed that the game works only from a DVD drive.[^ref-1] The fixed window sizes limited display flexibility, and in full-screen mode the game did not run at high resolutions.[^ref-4] One forum user complained that outcomes repeated across restarts, which another user put down to an improperly seeded random number generator.[^ref-4]
 
 ### Easter Eggs and Trivia
 
@@ -131,6 +135,7 @@ According to Wikipedia's uncited statement, the 30-second freeze after bets in t
 |---------|------|----------|-------|
 | 2008 | September 11, 2007 | Windows, Mac | Initial release date per IGN[^ref-9] |
 | 2008 | October 1, 2007 | Windows, Mac | US release (Encore Software), ESRB T[^ref-7][^ref-20] |
+| Digital | By October 17, 2007 | Windows | Encore's store offered a 417 MB download with a 60-minute trial, $19.99[^ref-37] |
 | 2008 | April 7, 2008 | Windows, Mac | EU release (Greenstreet Games, per GameFAQs)[^ref-20] |
 | Digital | April 2008 | Mac | First digital download of the Mac version, via Macgamestore.com, $19.95[^ref-8]; Newegg separately notes that its download version "is only available for Windows"[^ref-2] |
 
@@ -142,7 +147,7 @@ The Hoyle Casino franchise was already a commercial success before this edition.
 
 ### Platform Expansion
 
-Hoyle Casino 2008 was one of the 2008-branded Hoyle titles that brought the series back to the Mac. The forum user Rob052067 wrote in October 2007: "For the first time ever, the family-favorite Hoyle Games have finally been released with Mac OS X compatiblity!" He added that the last Mac OS 9-compatible versions had come from Sierra in 2002, while Encore's updates since then had been PC-only.[^ref-4] Impulse Gamer's feature list likewise advertised it as "PC/MAC compatible and on DVD for the first time!"[^ref-23]
+Hoyle Casino 2008 was one of the 2008-branded Hoyle titles that brought the series back to the Mac. A Mac forum user wrote in October 2007: "For the first time ever, the family-favorite Hoyle Games have finally been released with Mac OS X compatiblity!" The post added that the last Mac OS 9-compatible versions had come from Sierra in 2002, while Encore's updates since then had been PC-only.[^ref-4] Impulse Gamer's feature list likewise advertised it as "PC/MAC compatible and on DVD for the first time!"[^ref-23]
 
 ### Digital Distribution
 
@@ -247,3 +252,11 @@ The game is also listed in IGDB and GameFAQs.[^ref-13][^ref-20][^ref-22]
 [^ref-27]: [MacDailyNews – Macgamestore releases Hoyle Casino 2008 as digital download](https://macdailynews.com/2008/04/23/macgamestore_releases_hoyle_casino_2008_as_digital_download/) – April 23, 2008 press-release reprint: US$19.95 through Macgamestore, Mac requirements; "best-selling casino game of all time" is the announcement's own wording
 [^ref-28]: [Macgamestore – Hoyle Casino 2008 is now available!](https://www.macgamestore.com/news/article-186143/Hoyle-Casino-2008-is-now-available/) – news item: released on the MacGameStore for $19.95, repeats the marketing line
 [^ref-29]: [Engadget – According to Hoyle, it's 2009](https://www.engadget.com/2008/09/26/according-to-hoyle-its-2009/) – Steve Sande, September 26, 2008: the next (2009) Mac edition, Royle Suite and online tournaments, $19.99, Mac OS X 10.4.10
+[^ref-30]: [Redump – Hoyle Casino Games 2008](http://redump.org/disc/106453/) – serial 14280-DVD; "PC/Mac Hybrid"; SecuROM 7.33.0014
+[^ref-31]: [Encore support forum – run casino 2008 without dvd (January 2009)](https://forums.encoreusa.com/t/3518) – "you only need to run the game once with the disc in the drive"
+[^ref-32]: [Encore support forum – Hoyle Casino 2008 Patches are here! (December 6, 2007)](https://forums.encoreusa.com/t/3768) – patches for the DVD, Digital River and Trymedia versions
+[^ref-33]: [Encore support forum – Windows 10 Compatibility (July 31, 2015)](https://forums.encoreusa.com/t/1267) – "Hoyle Casino (2008 and up)"
+[^ref-34]: [Encore support forum – SecurRom and Windows 10 (October 7, 2015)](https://forums.encoreusa.com/t/1201) – "any product where we use 'SecurROM' protection will not work on Windows 10"
+[^ref-35]: [Encore support forum – Windows 7 Support for Hoyle Casino 2008! (October 26, 2009)](https://forums.encoreusa.com/t/3381) – "supported on only the 32-bit version of Windows 7"
+[^ref-36]: [RoaringApps – Hoyle Casino 2008](https://roaringapps.com/app/hoyle-casino-2008) – 32-bit app warning
+[^ref-37]: [Encore's Hoyle store – Hoyle Casino (2008) (Wayback, October 17, 2007)](https://web.archive.org/web/20071017015957/http://www.hoylegaming.com:80/product.asp?id=1428) – "60 minute trial"; "only $19.99"
