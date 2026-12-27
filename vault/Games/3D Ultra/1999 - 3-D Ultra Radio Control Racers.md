@@ -126,7 +126,7 @@ PCGamingWiki calls the v1.1 patch "Highly recommended"[^ref-13]. Its joystick fi
 
 ### Editions and Collections
 
-In Germany the game was sold as *Funk-Flitzer*.[^ref-37] The full game was on the cover disc of *Computer Bild Spiele* 2/2000,[^ref-46] and German Wikipedia says it also came with *Micky Maus Magazin* no. 34 that August.[^ref-41] MobyGames lists a French release titled *Mini Rally* and a 2003 reissue by Dice Multi Media, *RC Racing*, for France and the Netherlands.[^ref-1][^ref-20] The game is also part of the *3-D Ultra Fun Center* collection (2001).[^ref-1]
+In Germany the game was sold as *Funk-Flitzer*.[^ref-37] The full game was on the cover disc of *Computer Bild Spiele* 2/2000,[^ref-46] and German Wikipedia says it also came with *Micky Maus Magazin* no. 34 that August.[^ref-41] MobyGames lists a French release titled *Mini Rally* and a 2003 reissue by Dice Multi Media, *RC Racing*, for France and the Netherlands.[^ref-1][^ref-20] The game is also part of the *3-D Ultra Fun Center* collection (2001).[^ref-1] It was also sold in the compilation *Planes, Trains & Automobiles*, with *Red Baron* and *3-D Ultra Lionel TrainTown*.[^ref-47]
 
 ## Downloads
 
@@ -198,3 +198,4 @@ In Germany the game was sold as *Funk-Flitzer*.[^ref-37] The full game was on th
 [^ref-44]: [InterAction, Spring 1999 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1999_1999_Sierra_On-Line_US) – preview as "3-D Ultra RC Racing"
 [^ref-45]: [Sierra – 3D Ultra RC Racers demo (Wayback, December 2000)](https://web.archive.org/web/20001214003400/http://www.sierra.com/demos/preview/1,1690,2323,00.html) – 21.4 MB
 [^ref-46]: [GamePro (Germany) – Cooles Rennspiel von Heft-CD](https://www.gamepro.de/artikel/cooles-rennspiel-von-heft-cd,3424822.html) – full version on the Computer Bild Spiele 02/2000 disc
+[^ref-47]: [GameSpy – Planes, Trains & Automobiles](http://pc.gamespy.com/pc/planes-trains-automobiles-3-complete-games/) – "Includes Red Baron, 3-D Ultra Lionel: TrainTown, and 3-D Ultra Radio Control Racers"

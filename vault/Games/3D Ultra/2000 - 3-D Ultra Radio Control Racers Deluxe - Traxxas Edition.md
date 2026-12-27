@@ -26,7 +26,7 @@ last_modified: 2026-11-12T12:00:00-07:00
 
 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition is a top-down radio-controlled car racing game developed by [[Dynamix]] and published by [[Sierra On-Line]] in August 2000.[^ref-1][^ref-25] It expands [[1999 - 3-D Ultra Radio Control Racers|3-D Ultra Radio Control Racers]] (1999), doubling its eight tracks to sixteen: six new racing tracks, for fourteen in all, plus arenas for two new modes, Soccer and Battle Ball.[^ref-26][^ref-28] It also adds a paint editor for the cars.[^ref-28]
 
-The Traxxas name comes from the radio-controlled car maker, which is credited as licensor. The box promised three indoor tracks "including the Traxxas Raceway with real Traxxas intensity."[^ref-1] The ESRB rated the game "E for Everyone".[^ref-1][^ref-7]
+The Traxxas name comes from the radio-controlled car maker, which is credited as licensor. The box says the Rustler and Bandit names are used with Traxxas's permission,[^ref-35] and lists support for "the Traxxas Free Wheel RC Controller".[^ref-35] It promised three indoor tracks "including the Traxxas Raceway with real Traxxas intensity."[^ref-1] The ESRB rated the game "E for Everyone".[^ref-1][^ref-7]
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-1]
@@ -53,12 +53,12 @@ The tracks are pre-rendered and seen from a fixed overhead view.[^ref-30] The ga
 
 There are four modes:[^ref-2]
 
-- **Race Computer:** single races against computer opponents, whose number can be chosen[^ref-30]
+- **Race Computer:** single races against up to three computer opponents[^ref-36]
 - **Race a Friend:** split-screen racing for two players
 - **Race Circuit:** a career against fifteen opponents[^ref-9]
 - **R/C Battle:** Soccer, in which cars push a ball into the opponent's goal, and Battle Ball, in which they knock balls of their own color into a scoring pit[^ref-28]
 
-All tracks are open from the start.[^ref-28] In the career mode, which has amateur, pro and custom circuits, a qualifying round decides the player's place in the main event. Prize money buys engine, shock and tire upgrades, and an optional wear-and-tear setting makes the upgrades less effective with each race.[^ref-27][^ref-28] There are easy and hard settings.[^ref-9]
+All tracks are open from the start.[^ref-28] The career mode has four circuits: amateur and pro, with seven races each; super, which runs all fourteen; and custom, which the player puts together.[^ref-36] A qualifying round decides the player's place in the main event. Prize money buys engine, shock and tire upgrades, and an optional wear-and-tear setting makes the upgrades less effective with each race.[^ref-27][^ref-28] There are easy and hard settings,[^ref-9] and a Controlled Steering option for players who find the cars difficult to steer.[^ref-36]
 
 Two people can play Soccer and Battle Ball as well as race, but only on one computer: the game has no LAN or Internet play.[^ref-30][^ref-27]
 
@@ -105,14 +105,21 @@ The six power-ups are the same as in the original, and they can be disabled:[^re
 | Publication | Date | Score | Reviewer |
 |---|---|---|---|
 | GameSpot | September 2000 | 7.1/10 | Trey Walker[^ref-27] |
-| The Adrenaline Vault | November 6, 2000 | — | Bob Mandel[^ref-28] |
+| IGN | August 22, 2000 | 8.3/10 | Scott Steinberg[^ref-37] |
+| The Adrenaline Vault | November 6, 2000 | 3.5/5 | Bob Mandel[^ref-28][^ref-30] |
+| GameZone | September 14, 2000 | 8/10 | Michael Lafferty[^ref-45] |
+| *576 Kbyte* (Hungary) | September 2000 | 79% | VargaB.[^ref-38] |
+| *Xtreme PC* (Argentina) | October 2000 | 72% | Rodolfo A. Laborde[^ref-39] |
+| *Computer Shopper* | January 2001 | 7.0/10 | Rick Broida[^ref-40] |
 | Neoseeker | November 23, 2000 | 78% | Adam Byrant[^ref-2] |
 | All Game Guide | — | 60% | —[^ref-22] |
 | Gamekult | September 2000 | 50% | Christian Sonnic[^ref-22][^ref-32] |
 
-MobyGames averages the last two at 55%.[^ref-22]
+MobyGames averages the All Game Guide and Gamekult scores at 55%.[^ref-22]
 
 GameSpot wrote that "While the graphics and sound could have been better, the fast-paced gameplay and circuit options make the game interesting and enjoyable."[^ref-27] The Adrenaline Vault said that with Soccer, Battle Ball and twice the tracks "the replay value is quite respectable", but complained of "incredibly tiny vehicles that are not really well integrated into the environments."[^ref-30]
+
+IGN called it "an excellent title that the whole family will go head over heels for", but wanted Internet play and "more vicious weaponry".[^ref-37] *Computer Shopper* thought adults were "likely to tire of it fairly quickly, but the game is fun while it lasts".[^ref-40]
 
 Neoseeker called the tracks "very well crafted" but the cars "incredibly small and pixilated", and named the sound as its biggest problem. It judged that "the weak points tend to outweigh the strong ones, therefore making this game better left on the shelves of the local game retailer rather than your home shelves," though it allowed that younger players might enjoy it.[^ref-2]
 
@@ -167,10 +174,11 @@ A later Sierra product page lists Windows 95, 98 and 2000, and 90 MB of disk spa
 
 ## Legacy
 
-### Collections
+### Editions
 
-The game appeared in compilation releases:
-- **Planes, Trains & Automobiles -- 3 Complete Games!** - A compilation bundle[^ref-7]
+In Germany the game was sold as *3D-Ultra RC Racers Deluxe*, fully in German and "powered by Graupner", a model maker.[^ref-41] The magazine *Micky Maus Magazin* gave the full game away as *Funk Flitzer 2* with its issue 42 of October 11, 2001.[^ref-42]
+
+GameSpy's page for this edition mentions the compilation *Planes, Trains & Automobiles*,[^ref-7] but its own contents list and The Sierra Chest name the 1999 original.[^ref-43][^ref-44]
 
 ### Fan Projects
 
@@ -244,3 +252,14 @@ RC Racers LAN Mod, an unofficial fan mod released in November 2026, adds local-n
 [^ref-32]: [German Wikipedia – Funk-Flitzer](https://de.wikipedia.org/wiki/Funk-Flitzer) – cites the Gamekult review by Christian Sonnic
 [^ref-33]: [MobyGames – 3-D Ultra Radio Control Racers (1999)](https://www.mobygames.com/game/3044/3-d-ultra-radio-control-racers/) – project leader Randy Thompson; the original game
 [^ref-34]: [Sierra – RC Racers system requirements (Wayback, August 2000)](https://web.archive.org/web/20000818044554/http://www.nowthisisfun.com:80/rcracers/sysreqs.html)
+[^ref-35]: [The Sierra Chest – Traxxas Edition box scans](https://www.sierrachest.com/index.php?a=games&id=250&fld=box) – back: Rustler, Bandit and Traxxas trademarks "used with permission"; bottom: supported controllers
+[^ref-36]: [3-D Ultra Radio Control Racers Deluxe manual (The Sierra Chest, PDF)](https://www.sierrachest.com/gfx/games/3D_Radio_D/box/01_manual.pdf) – circuits, opponents, Controlled Steering
+[^ref-37]: [IGN – RC Racers Deluxe: Traxxas Edition review, August 22, 2000](https://www.ign.com/articles/2000/08/22/rc-racers-deluxe-traxxas-edition) – Scott Steinberg, 8.3
+[^ref-38]: [576 Kbyte, September 2000, p. 55 (Internet Archive)](https://archive.org/details/576-kbyte/2000/576%20Kbyte-2000-09/page/n56/mode/1up) – 79%
+[^ref-39]: [Xtreme PC 36, October 2000, p. 45 (Internet Archive)](https://archive.org/details/xtreme-pc-36-octubre-2000/page/n46/mode/1up) – 72%
+[^ref-40]: [Computer Shopper, January 2001, p. 122 (Internet Archive)](https://archive.org/details/computer_shopper_2001-01/page/n125/mode/1up) – 7.0; $29.95
+[^ref-41]: [MobyGames – Deluxe: Traxxas Edition covers](https://www.mobygames.com/game/192321/3-d-ultra-radio-control-racers-deluxe-traxxas-edition/covers/) – German box: "Komplett in Deutsch", "powered by Graupner Modellbau"
+[^ref-42]: Micky Maus Magazin 42, October 11, 2001, cover – "CD-ROM Funk Flitzer 2 ... Radio Control Racers Deluxe Vollversion"
+[^ref-43]: [GameSpy – Planes, Trains & Automobiles](http://pc.gamespy.com/pc/planes-trains-automobiles-3-complete-games/) – "Includes Red Baron, 3-D Ultra Lionel: TrainTown, and 3-D Ultra Radio Control Racers"
+[^ref-44]: [The Sierra Chest – Radio Control Racers (1999)](https://www.sierrachest.com/index.php?a=games&id=111&title=radio-control-racers) – "also included in: 3-D Ultra: Planes, Trains and Automobiles"
+[^ref-45]: [GameZone – 3-D Ultra RC Racers Deluxe review (Wayback, December 2001)](https://web.archive.org/web/20011223110620/http://www.gamezone.com/gzreviews/r15414.htm) – Michael Lafferty
