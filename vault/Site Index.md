@@ -209,7 +209,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1982** — [[1982 - Laf Pak|Laf Pak]] — Last Updated: 2026-12-22
 - **1982** — [[1982 - Lunar Leeper|Lunar Leeper]] — Last Updated: 2026-12-23
 - **1982** — [[1982 - Marauder|Marauder]] — Last Updated: 2026-12-22
-- **1982** — [[1982 - Mouskattack|Mouskattack]] — Last Updated: 2026-12-26
+- **1982** — [[1982 - Mouskattack|Mouskattack]] — Last Updated: 2026-12-27
 - **1982** — [[1982 - Pest Patrol|Pest Patrol]] — Last Updated: 2026-12-25
 - **1983** — [[1983 - Apple Cider Spider|Apple Cider Spider]] — Last Updated: 2026-12-04
 - **1983** — [[1983 - Aquatron|Aquatron]] — Last Updated: 2026-12-22
