@@ -24,14 +24,14 @@ tags: [1990s, casino-deluxe, impressions, sierra]
 
 Casino De Luxe is a casino gambling simulation game developed and published by [[Impressions Games]] in 1995 for Windows 3.x[^ref-1][^ref-2]. Conceived by Impressions founder [[David Lester]], it collects seven casino games in a single SVGA virtual casino[^ref-3][^ref-14]. The game was marketed as "the best-looking gaming collection on the market," promising to combine "the elegance of Monte Carlo and the fun of Las Vegas"[^ref-5][^ref-6][^ref-22].
 
-Sierra On-Line acquired Impressions shortly before the game came out: it merged with the studio's parent company, Software Inspiration, on June 20, 1995[^ref-26][^ref-27]. Domestic re-releases and international distribution were published under the Sierra brand[^ref-3]. Computer Game Review's September 1995 issue reported that Impressions products had been distributed in the U.S. by Davidson and Associates until the sale, and that Sierra would begin publishing Impressions titles with Breach 3[^ref-23]. The US box carried only the Impressions name[^ref-28], although Sierra advertised the game under its own logo in September 1995[^ref-29]. The Sierra Chest dates the first release to July 1995[^ref-7], but the known US disc was mastered on October 5, 1995[^ref-30]; by November 1995 the French magazine Joystick already listed Sierra as its publisher, and the game appeared in Sierra's own Spring 1996 catalog[^ref-17][^ref-16]. The game shipped on CD-ROM[^ref-1][^ref-2].
+Sierra On-Line acquired Impressions shortly before the game came out: it merged with the studio's parent company, Software Inspiration, on June 20, 1995[^ref-26][^ref-27]. Domestic re-releases and international distribution were published under the Sierra brand[^ref-3]. Computer Game Review's September 1995 issue reported that Impressions products had been distributed in the U.S. by Davidson and Associates until the sale, and that Sierra would begin publishing Impressions titles with Breach 3[^ref-23]. The US box carried only the Impressions name[^ref-28], although Sierra advertised the game under its own logo in September 1995[^ref-29]. The Sierra Chest dates the first release to July 1995[^ref-7], but the two original US pressings recorded by Redump carry a disc date of October 5, 1995[^ref-30][^ref-36]; by November 1995 the French magazine Joystick already listed Sierra as its publisher, and the game appeared in Sierra's own Spring 1996 catalog[^ref-17][^ref-16].
 
 The publisher's description promised "you-are-there-graphics, sound effects, speech AND special on-line gambling strategies"[^ref-5][^ref-6]. A sequel, Casino Deluxe 2, was released in 1996 with Sierra On-Line as publisher[^ref-8].
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-1]
 > **Designer:** [[David Lester]] (Original Concept), Dean Lawson, Glenn Oliver[^ref-2][^ref-3]
-> **Publisher:** Impressions Games (original), [[Sierra On-Line]] (re-releases)[^ref-3]
+> **Publisher:** Impressions Games (US box)[^ref-28], [[Sierra On-Line]] (advertising and European release)[^ref-29][^ref-22]
 > **Engine:** Unknown[^ref-7]
 > **Platforms:** Windows 3.x (16-bit)[^ref-1][^ref-2]
 > **Release Year:** 1995
@@ -55,7 +55,7 @@ Next Generation saw it differently, praising the game for sparing players "the F
 
 ### The Games
 
-The game has seven games, one of which seems to have been replaced shortly before the discs were pressed:
+There are seven games, one of which appears to have been changed in a late revision:
 
 - **Blackjack**[^ref-14][^ref-18]
 - **Pai Gow Poker**[^ref-14][^ref-18]
@@ -65,15 +65,15 @@ The game has seven games, one of which seems to have been replaced shortly befor
 - **Craps** — PC Gamer noted that the game handles double odds correctly, a common weak spot in gambling games[^ref-18]
 - **Roulette**[^ref-14][^ref-18]
 
-Reviews in Computer Game Review, PC Gamer and Next Generation list Caribbean Stud (or "Caribbean Poker")[^ref-14][^ref-18][^ref-10], and so does Sierra's September 1995 advertisement[^ref-29]. The finished product has Red Dog: it is named on the US Impressions box[^ref-28], the European Sierra box[^ref-22], Sierra's Spring 1996 Buyer's Guide[^ref-16] and in two Spanish reviews[^ref-20][^ref-21].
+Reviews in Computer Game Review, PC Gamer and Next Generation list Caribbean Stud (or "Caribbean Poker")[^ref-14][^ref-18][^ref-10], and so does Sierra's September 1995 advertisement[^ref-29]. The preserved discs have Red Dog instead, and it is named on the US Impressions box[^ref-28], the European Sierra box[^ref-22], Sierra's Spring 1996 Buyer's Guide[^ref-16] and in two Spanish reviews[^ref-20][^ref-21].
 
-The files on the disc suggest a late change. The programs for blackjack and craps are dated June 13, 1995, but the one for Red Dog is dated September 28, a week before the disc was mastered[^ref-31][^ref-30]. The main help file, also dated September 28, explains Red Dog but still gives the ranking of hands "for Video Poker, Pai Gow Poker, and Caribbean Poker"[^ref-32]. The reviewers may therefore have played an earlier version. No copy with Caribbean Stud has been found, and no source explains the change.
+The files on the disc suggest a revision in late September. The programs for the other six games are dated June 13, 1995, but the one for Red Dog is dated September 28, a week before the disc itself[^ref-31][^ref-30]. The main help file, also dated September 28, explains Red Dog but still gives the ranking of hands "for Video Poker, Pai Gow Poker, and Caribbean Poker"[^ref-32]. The reviewers may therefore have played an earlier version.
 
 Tables have a minimum bet of $1, except blackjack ($2) and craps ($5), and a maximum of $1,000[^ref-32].
 
 ### Strategy Help
 
-Each game comes with on-line strategy tips[^ref-14]. Reviewers found them thin: PC Gamer said "the online strategies... offer minimal advice to novice gamers" and could not be opened while a game was in progress[^ref-18], and Next Generation said the strategy guides "cover only the basics"[^ref-10]. PC Gamer listed the lack of multiplayer options among its lows[^ref-18].
+Each game comes with on-line strategy tips[^ref-14]. Opinions of them differed. Computer Game Review's reviewers welcomed the help, one calling it "thorough"[^ref-14], but PC Gamer said "the online strategies... offer minimal advice to novice gamers" and could not be opened while a game was in progress[^ref-18], and Next Generation said the strategy guides "cover only the basics"[^ref-10]. PC Gamer listed the lack of multiplayer options among its lows[^ref-18].
 
 ## Reception
 
@@ -81,13 +81,13 @@ Each game comes with on-line strategy tips[^ref-14]. Reviewers found them thin: 
 
 Wikipedia summarizes the game's reception as mixed[^ref-3]. US reviews were mostly favorable, while several European ones were more reserved.
 
-Computer Game Review gave the game 85/100 in its September 1995 issue, with reviewers Frank Snyder, Ted Chapman and Tasos Kaiafas[^ref-14][^ref-3]. Its verdict: "A dealer that makes you feel like you are in a real casino," against "Not enough variety to make you feel like you are in a real casino"[^ref-14]. PC Gamer awarded 80% in its October 1995 review by Todd Vaughn, praising "beautiful graphics" and "accurate representations of popular casino games" and summing it up as "a great way to get your gambling fix without taking a big hit to your wallet"[^ref-18].
+Computer Game Review gave the game 85/100 in its September 1995 issue, with reviewers Frank Snyder, Ted Chapman and Tasos Kaiafas[^ref-14][^ref-3]. Its summary listed as good "A dealer that makes you feel like you are in a real casino" and as bad "Not enough variety to make you feel like you are in a real casino"[^ref-14]. PC Gamer awarded 80% in its October 1995 review by Todd Vaughn, praising "beautiful graphics" and "accurate representations of popular casino games" and summing it up as "a great way to get your gambling fix without taking a big hit to your wallet"[^ref-18].
 
 Computer Game Review's text also said "Casino De Luxe is to computer casino games what a Rolls Royce is to a drive around town: you get to the same place but in much nicer surroundings," though one reviewer added that it "suffers from an overall feeling of incompleteness, though; there ought to be more games included"[^ref-14].
 
 Next Generation gave the game 3 out of 5 stars in its November 1995 issue: "Still, if you're into these games, this is one of the best around"[^ref-10].
 
-European publications were more mixed. In Joystick's November 1995 issue, reviewer Moulinex dismissed casino games of this kind as hopelessly dated, giving it 50 for interest and 50 for technique[^ref-17]. Génération 4's November 1995 Test Express called it "sans doute le meilleur « jeux de casino » réalisé à ce jour" ("undoubtedly the best casino game made to date") but scored it 59%, noting that the real losses and hopes of winning that make casino games thrilling cannot be reproduced by software[^ref-25][^ref-3]. German magazine PC Joker, reviewing it in April 1996, called the graphics more functional than glamorous and found the croupiers' comments quickly repetitive, scoring it 43%[^ref-19]. Computer Gaming World Spain's March 1996 review ran under the headline "Un juego de niños... Casino de Luxe" ("Child's play...")[^ref-20]. The Spanish magazine PC Top Player gave 61, summing up: "La banca te ha robado la diversión" ("The bank has robbed you of the fun")[^ref-21][^ref-3].
+European publications were more mixed. In Joystick's November 1995 issue, reviewer Moulinex dismissed casino games of this kind as hopelessly dated, giving it 50 for interest and 50 for technique[^ref-17]. Génération 4's November 1995 Test Express called it "sans doute le meilleur « jeux de casino » réalisé à ce jour" ("probably the best casino game made to date") but scored it 59%, noting that the real losses and hopes of winning that make casino games thrilling cannot be reproduced by software[^ref-25][^ref-3]. German magazine PC Joker, reviewing it in April 1996, called the graphics more functional than glamorous and found the croupiers' comments quickly repetitive, scoring it 43%[^ref-19]. Computer Gaming World Spain's March 1996 review ran under the headline "Un juego de niños... Casino de Luxe" ("Child's play...")[^ref-20]. The Spanish magazine PC Top Player gave 61, summing up: "La banca te ha robado la diversión" ("The bank has robbed you of the fun")[^ref-21][^ref-3].
 
 ### Modern Assessment
 
@@ -103,7 +103,7 @@ The game holds a MobyGames critic average of 58% based on 5 ratings[^ref-2]. My 
 
 ### Origins
 
-Casino De Luxe was conceived by [[David Lester]], the founder of Impressions Games[^ref-2][^ref-3]. GamesNostalgia's profile of Lester notes that he had a hand in making Casino De Luxe in 1995, the same year he sold Impressions to Sierra On-Line[^ref-15]. PC Gamer observed that gambling simulations had mostly come from first-time developers, and welcomed "the sim and strategy experts at Impressions" turning to the genre[^ref-18].
+Casino De Luxe was conceived by [[David Lester]], the founder of Impressions Games[^ref-2][^ref-3]. GamesNostalgia's profile of Lester notes that Lester had a hand in making Casino De Luxe in 1995, the year Impressions was sold to Sierra On-Line[^ref-15]. PC Gamer observed that gambling simulations had mostly come from first-time developers, and welcomed "the sim and strategy experts at Impressions" turning to the genre[^ref-18].
 
 ### Production
 
@@ -113,7 +113,7 @@ The game was first released in July 1995 for Windows 3.x on CD-ROM, according to
 
 **Development Credits:**[^ref-2]
 
-The game's own credits spell four names differently: Dave Mitton, Scot Forbes, Jeremy Bell and "Micheal" Stanton[^ref-33][^ref-35].
+The names below follow MobyGames. The game's own credits give some of them differently, among them Dave Mitton, Scot Forbes, Jeremy Bell, "Micheal" Stanton, Chin Mei Yu, Philip Conrad, Chris Foster and Joe McGuire[^ref-33][^ref-35][^ref-37].
 
 *Creative Direction:*
 - **Original Concept:** David Lester
@@ -172,8 +172,10 @@ Reviewers singled out the presentation. PC Gamer noted that the games were "lovi
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | 1995 | Windows 3.x | Impressions box. July according to the Sierra Chest[^ref-7]; disc mastered October 5[^ref-30] |
+| 1.0 | 1995 | Windows 3.x | Impressions box. July according to the Sierra Chest[^ref-7]; disc dated October 5[^ref-30] |
 | Sierra-branded editions | Late 1995–1996 | Windows 3.x | Sierra listed as publisher in France (Joystick, Nov 1995) and Germany (PC Joker, Apr 1996); in Sierra's Spring 1996 catalog[^ref-17][^ref-19][^ref-16] |
+| *Casino De Luxe: Las Vegas* | 1997 | Windows | German "Game-Pack" edition; disc dated January 23, 1997. The game is in English, the help files in German[^ref-38] |
+| 1.01 | 1998 | Windows | US re-release; disc dated August 5, 1998. Includes demos of *Civil War Generals II*, *Lords of Magic* and *Caesar II*[^ref-39] |
 | Grand Casino Deluxe | Unknown | Compilation | Listed by Sierra Chest among the compilations that include the game[^ref-7] |
 | Best of Sierra Nr. 7 | July/August 1998 | Windows | Included in compilation alongside 3-D Ultra Pinball[^ref-2][^ref-13] |
 
@@ -183,23 +185,17 @@ The disc's readme says the game had not been tested with Windows 95, "since the 
 
 ### Easter Eggs and Trivia
 
-- The back cover of the Sierra-branded box described it as "the only collection to combine the elegance of Monte Carlo and the fun of Las Vegas to bring you 7 classic games"[^ref-22]
 - The elevator has a working alarm button[^ref-14]
 
 ## Voice Cast
 
-| Character/Role | Voice Actor |
-|----------------|-------------|
-| Unknown Role | Michael Stanton |
-| Unknown Role | Lezli Whitehouse |
-
-Voice credits are documented in the MobyGames database, though specific character assignments are not detailed[^ref-2].
+The voices are by Michael Stanton and Lezli Whitehouse[^ref-35].
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-No sales figures for Casino De Luxe have been documented. GamesNostalgia's profile of David Lester groups it with Powerhouse and the first Ultimate Soccer Manager as 1995 titles that were "basically a flop"[^ref-15]. The game was later included in Sierra's "Best of Sierra Nr. 7" compilation in 1998[^ref-2][^ref-13].
+GamesNostalgia's profile of David Lester groups it with Powerhouse and the first Ultimate Soccer Manager as 1995 titles that were "basically a flop"[^ref-15].
 
 ### Collections
 
@@ -210,7 +206,7 @@ Casino De Luxe was included in the following compilation releases:
 
 ### Critical Perspective
 
-Casino De Luxe was a departure for Impressions, a studio better known for strategy and simulation games, and PC Gamer credited that background for the accurate way it reproduced each game[^ref-18]. Next Generation's verdict was qualified praise: playing casino games "isn't that fun on the PC," but "if you're into these games, this is one of the best around"[^ref-10]. A sequel, Casino Deluxe 2, followed in 1996 under Sierra On-Line[^ref-8].
+Casino De Luxe was a departure for Impressions, a studio better known for strategy and simulation games, and PC Gamer credited that background for the accurate way it reproduced each game[^ref-18]. Next Generation's verdict was qualified praise: "unless you're testing your 'system,' playing casino games isn't that fun on the PC," but "if you're into these games, this is one of the best around"[^ref-10]. A sequel, Casino Deluxe 2, followed in 1996 under Sierra On-Line[^ref-8].
 
 ## Downloads
 
@@ -219,7 +215,6 @@ Casino De Luxe was a departure for Impressions, a studio better known for strate
 - Not available for purchase; listed as abandonware by My Abandonware[^ref-11]
 
 **Download / Preservation**
-- [Internet Archive](https://archive.org/details/casino-de-luxe) – CD-ROM preservation[^ref-1]
 - [MyAbandonware](https://www.myabandonware.com/game/casino-de-luxe-fny) – Abandonware download[^ref-11]
 
 **Database Entries**
@@ -241,7 +236,7 @@ Casino De Luxe was a departure for Impressions, a studio better known for strate
 
 ## References
 
-[^ref-1]: [Internet Archive – Casino De Luxe](https://archive.org/details/casino-de-luxe) – CD-ROM image "Casino De Luxe (1995)(Sierra).iso" (26,140,672 bytes); description lists Red Dog Poker among the seven games
+[^ref-1]: Internet Archive, item "casino-de-luxe" – CD-ROM image "Casino De Luxe (1995)(Sierra).iso" (26,140,672 bytes); description lists Red Dog Poker among the seven games
 [^ref-2]: [MobyGames – Casino De Luxe](https://www.mobygames.com/game/1145/casino-de-luxe/) – Full development credits, ratings (critics 58% from 5), specs, Best of Sierra Nr. 7 inclusion
 [^ref-3]: [Wikipedia – Casino De Luxe](https://en.wikipedia.org/wiki/Casino_De_Luxe) – Review scores, David Lester concept, sale of Impressions to Sierra, Sierra-branded re-releases and international distribution
 [^ref-5]: [GameFAQs – Casino De Luxe](https://gamefaqs.gamespot.com/pc/227504-casino-de-luxe) – Game description, marketing copy, user ratings
@@ -274,3 +269,7 @@ Casino De Luxe was a departure for Impressions, a studio better known for strate
 [^ref-33]: [Casino De Luxe disc – first credits screen (Internet Archive)](https://archive.org/download/casino-de-luxe/Casino%20De%20Luxe%20%281995%29%28Sierra%29.iso/HD%2FLBMS%2FCRED1F.LBM)
 [^ref-34]: [Casino De Luxe disc – README.WRI (Internet Archive)](https://archive.org/download/casino-de-luxe/Casino%20De%20Luxe%20%281995%29%28Sierra%29.iso/HD%2FREADME.WRI)
 [^ref-35]: [Casino De Luxe disc – second credits screen (Internet Archive)](https://archive.org/download/casino-de-luxe/Casino%20De%20Luxe%20%281995%29%28Sierra%29.iso/HD%2FLBMS%2FCRED2F.LBM)
+[^ref-36]: [Redump – Casino De Luxe, second US pressing](http://redump.org/disc/105942/) – volume created October 5, 1995
+[^ref-37]: [Casino De Luxe disc – third credits screen (Internet Archive)](https://archive.org/download/casino-de-luxe/Casino%20De%20Luxe%20%281995%29%28Sierra%29.iso/HD%2FLBMS%2FCRED3F.LBM)
+[^ref-38]: [Redump – Casino De Luxe: Las Vegas](http://redump.org/disc/43435/) – Germany, "Game-Pack"; volume created January 23, 1997; "Game is english, help files are German only"
+[^ref-39]: [Redump – Casino De Luxe, version 1.01](http://redump.org/disc/59030/) – US, "Rerelease"; volume created August 5, 1998; playable demos
