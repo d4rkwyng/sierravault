@@ -27,13 +27,13 @@ Hoyle Official Casino Games Collection, first released in September 2016, is the
 
 The game is a virtual casino simulation in which players create profiles and are given virtual money to gamble with, the core mechanic of the Hoyle Casino series[^ref-1]. Available games include Blackjack, Craps, Baccarat, Roulette, and eleven popular variations of Poker[^ref-3]. The collection also features a Face Creator tool allowing players to customize their in-game avatars[^ref-2].
 
-IGN gives its initial release as September 19, 2016[^ref-3], and Encore's own Hoyle store sold it as a Windows download, a Mac download and a Mac/Windows CD at $19.99 each[^ref-24]. The game reached Steam on October 14, 2016[^ref-19][^ref-5], but the buy button was hidden at first; Encore announced on October 17 that it had been fixed[^ref-26]. User reception on Steam was negative: the store page shows an overall rating of "Negative" (16% of 18 reviews)[^ref-19]. The original Steam listing is now unlisted "at the request of the publisher"[^ref-19]. The game has not left sale, however. It was re-released in December 2019 as *Encore Casino Games Collection*[^ref-1], which is still sold on Steam for $19.99 (publisher Encore Software LLC, developer listed as Webfoot) with the same game list, including Video Keno[^ref-23]. The Mac version also remains on sale at MacGameStore[^ref-2].
+IGN gives its initial release as September 19, 2016[^ref-3], and Encore's own Hoyle store sold it as a Windows download, a Mac download and a Mac/Windows CD at $19.99 each[^ref-24]. The game reached Steam on October 14, 2016[^ref-19][^ref-5], but the buy button was hidden at first; Encore announced on October 17 that it had been fixed[^ref-26]. User reception on Steam was negative: as of December 2026 the store page shows an overall rating of "Negative" (16% of 18 reviews)[^ref-19]. The original Steam listing is now unlisted "at the request of the publisher"[^ref-19]. The game has not left sale, however. It was re-released in December 2019 as *Encore Casino Games Collection*[^ref-1], which is still sold on Steam for $19.99 (publisher Encore Software LLC, developer listed as Webfoot) with the same game list, including Video Keno[^ref-23]; Encore's own shop sells it as "Encore Casino Games (formerly Hoyle)"[^ref-35]. The Mac version also remains on sale at MacGameStore[^ref-2].
 
 > [!info]- Game Info
 > **Developer:** [[Encore Software]][^ref-6]
 > **Publisher:** WD Encore Software LLC[^ref-24] (listed as Encore on Steam[^ref-19]); MacGameStore lists Viva Media LLC for the Mac version[^ref-2]
 > **Platforms:** Windows, macOS[^ref-5]
-> **Release Year:** 2016 (September 19, per IGN)[^ref-3][^ref-20]
+> **Release Year:** 2016 (September 19, per IGN)[^ref-3]
 > **Series:** Hoyle Casino
 > **Engine:** Proprietary
 > **Protagonist:** N/A
@@ -46,8 +46,6 @@ IGN gives its initial release as September 19, 2016[^ref-3], and Encore's own Ho
 Hoyle Official Casino Games Collection does not feature a traditional narrative or story mode. As a casino simulation, the game presents a virtual gambling environment where players create custom profiles and receive virtual currency to use across various casino games[^ref-1].
 
 The game is set in a virtual casino, continuing the tradition established by earlier entries in the Hoyle Casino series, which are set in a virtual Las Vegas casino[^ref-1]. Players sit at tables with AI opponents who talk during play; a Steam reviewer called the table chatter "crazy repetive", though the same reviewer noted it can be disabled[^ref-29].
-
-The broader Hoyle Casino series also spawned a related business simulation game, Hoyle Casino Empire, released in 2002[^ref-1].
 
 ## Gameplay
 
@@ -69,7 +67,7 @@ Encore's product page, Wikipedia and the Steam listing of the 2019 re-release na
 
 As a casino simulation, the game focuses on gambling mechanics rather than traditional puzzles. The store listing promises players can "Select from a variety of rules variations, speed of play and more!"[^ref-2] The Face Creator tool allows players to customize their avatar's appearance[^ref-2].
 
-AI opponents populate the various game tables. A Steam reviewer complained, "The AI won't shut the heck up! They're compelled to talk during every bet and there's no way (that I know of) to hurry them along."[^ref-7] Other reviewers disagreed on whether the chatter could be turned off (in a Steam discussion thread, a player, HanSoloEater, replied on February 1, 2018 that "There is a speech frequency option that will get them to stop talking if you slide it down"[^ref-31]): one wrote that "you can easily go to "optiones" and mute them"[^ref-7], and another that "You can disable to annoying player tables chatter (it's crazy repetive) but you still get to watch their talking animation"[^ref-29]. Voice acting was also criticized, with a Steam reviewer writing: "Seems they asked the same guy to do all the voices, which is extremely obvious during game play"[^ref-7].
+AI opponents populate the various game tables. A Steam reviewer complained, "The AI won't shut the heck up! They're compelled to talk during every bet and there's no way (that I know of) to hurry them along."[^ref-7] Others found that it could be turned off. A player in a Steam discussion thread wrote in February 2018, "There is a speech frequency option that will get them to stop talking if you slide it down"[^ref-31]. One reviewer wrote that "you can easily go to "optiones" and mute them"[^ref-7], and another that "You can disable to annoying player tables chatter (it's crazy repetive) but you still get to watch their talking animation"[^ref-29]. Voice acting was also criticized, with a Steam reviewer writing: "Seems they asked the same guy to do all the voices, which is extremely obvious during game play"[^ref-7].
 
 ## Reception
 
@@ -77,11 +75,11 @@ AI opponents populate the various game tables. A Steam reviewer complained, "The
 
 The game launched without significant coverage from major gaming publications. IGN lists the game in its database but has not reviewed it, marking it as "NR" (Not Rated)[^ref-3]. Metacritic shows "tbd" for the Metascore, noting "There are no critic reviews for this game yet"[^ref-11].
 
-User reception was predominantly negative. Raijin.gg counts 22 Steam reviews in all, for a 27% score ("Mostly negative")[^ref-4]. Common complaints centered on bugs, missing features compared to previous Hoyle games, the betting controls, and the AI opponents' chatter and voice acting[^ref-7].
+User reception was predominantly negative. As of December 2026, Raijin.gg counts 22 Steam reviews in all, for a 27% score ("Mostly negative")[^ref-4]. Common complaints centered on bugs, missing features compared to previous Hoyle games, the betting controls, and the AI opponents' chatter and voice acting[^ref-7].
 
 ### Modern Assessment
 
-The original Steam listing is unlisted at the publisher's request, and PCGamingWiki lists both Steam and the Mac App Store as unavailable[^ref-19][^ref-5]. The game itself remains available: the Mac version is still sold by MacGameStore, and the 2019 re-release *Encore Casino Games Collection* is sold on Steam[^ref-2][^ref-23]. Later Steam reviews are more mixed, with a Steam reviewer in 2024 calling it "a really nice gambling game! It's a shame that it doesn't have a slot machine"[^ref-7].
+The original Steam listing is unlisted at the publisher's request, and PCGamingWiki lists both Steam and the Mac App Store as unavailable[^ref-19][^ref-5]. The game itself remains available: the Mac version is still sold by MacGameStore, and the 2019 re-release *Encore Casino Games Collection* is sold on Steam[^ref-2][^ref-23]. A few later Steam reviews are favorable; one in 2024 called it "a really nice gambling game! It's a shame that it doesn't have a slot machine"[^ref-7].
 
 **Aggregate Scores:**
 - **Steam User Reviews (store page):** "Negative" (16% of 18 reviews)[^ref-19]
@@ -96,13 +94,14 @@ The original Steam listing is unlisted at the publisher's request, and PCGamingW
 
 The Hoyle Casino series began in 1996 as a spin-off of the *Hoyle's Official Book of Games* series developed and published by Sierra[^ref-1]; the first *Hoyle's Official Book of Games* volume dates to 1989[^ref-5].
 
-Sierra began the Hoyle Casino series in 1996, establishing its core gameplay of virtual casino gambling with player profiles and virtual money[^ref-1]. It released an edition as late as December 2004, the month Vivendi sold the Hoyle line to Encore[^ref-33][^ref-34]. In North America, *Hoyle Casino 2000* sold 230,365 units and earned $6.15 million from January through October 2000, according to PC Data[^ref-1].
+Sierra began the Hoyle Casino series in 1996, establishing its core gameplay of virtual casino gambling with player profiles and virtual money[^ref-1]. It released an edition as late as December 2004, the month Vivendi sold the Hoyle line to Encore[^ref-33][^ref-34].
+By its developer's account, the 2016 game was a new build rather than a port. Two days after the Steam release, an account that Steam marks as the developer wrote in the game's forum: "we did not port anything when designing this game. Everything was designed from scratch and all the characters voices were done from scratch. Licensing agreements prevented us from using the assets and other stuff from Sierra's programming so we went with a new approach"[^ref-36].
 
 ### Production
 
-After 2005, publication of the Hoyle Casino series moved to Encore, Inc., which is credited as the series' developer and publisher from 2005 to 2016[^ref-1]. Steam lists Encore as both developer and publisher of the 2016 release[^ref-19].
+After the December 2004 sale the Hoyle Casino series moved to Encore, Inc., which is credited as the series' developer and publisher from 2005 to 2016[^ref-1]. Steam lists Encore as both developer and publisher of the 2016 release[^ref-19].
 
-Encore's own store page, which sold both the Windows and Mac versions, states that the game was "Published by WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC" and that "Encore and Viva Media are registered trademarks of WD Navarre Holdings"[^ref-24]. MacGameStore lists Viva Media LLC as publisher of the Mac version[^ref-2]. The 2019 re-release, *Encore Casino Games Collection*, lists Encore Software LLC as publisher and Webfoot as developer on Steam[^ref-23].
+Encore's own store page, which sold both the Windows and Mac versions, states that the game was "Published by WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC" and that "Encore and Viva Media are registered trademarks of WD Navarre Holdings"[^ref-24]. MacGameStore lists Viva Media LLC as publisher of the Mac version[^ref-2]. The 2019 re-release, *Encore Casino Games Collection*, lists Encore Software LLC as publisher and Webfoot as developer on Steam[^ref-23]. Webfoot may have worked on the 2016 version too: Encore's March 2017 troubleshooting post tells players to look for the game's data in "a folder named Webfoot"[^ref-27].
 
 **Development Credits:**
 - **Developer:** Encore Software[^ref-6]
@@ -145,7 +144,7 @@ At launch, however, a Steam reviewer reported that the game "Does not have prope
 
 Compared to previous entries in the Hoyle Casino series, the 2016 release omitted several features that players noticed:
 
-- **Slot machines** – "So OK it doesn't have slots", wrote a Steam reviewer, and a 2024 review called it "a shame that it doesn't have a slot machine"[^ref-7]; within days of the Steam release, a player asked in the Steam discussions (October 16, 2016) whether slots would be included[^ref-8]; a reply in the thread (sailorbear510) said "I'm not sure if slots will be added to our Casino title but we do have some new Casino games that were never part of a previous Hoyle game"[^ref-30]
+- **Slot machines** – "So OK it doesn't have slots", wrote a Steam reviewer, and a 2024 review called it "a shame that it doesn't have a slot machine"[^ref-7]; within days of the Steam release, a player asked in the Steam discussions (October 16, 2016) whether slots would be included[^ref-8]; a reply from an account Steam marks as the developer said "I'm not sure if slots will be added to our Casino title but we do have some new Casino games that were never part of a previous Hoyle game"[^ref-30]
 - **Multiplayer** – "No multi-player. Granted, I knew this going in since the store page states single player."[^ref-7]
 - **Horse betting** – One reviewer compared it to "an older version I played which had horse betting, slots, keno, as well as table games"[^ref-7]
 - **Casino rooms** – Another wrote that it was "Missing viral elements like the CASINO rooms, the loan room, the casino member card and a lot more."[^ref-29]
@@ -160,7 +159,7 @@ Keno itself was not cut: Video Keno is in the 2016 game list[^ref-1][^ref-23].
 | Release | October 11, 2016 | macOS | MacGameStore release date[^ref-2] |
 | Release | October 14, 2016 | Windows/Steam | Steam release[^ref-19] |
 | Fix | October 17, 2016 | Steam | Encore announces the hidden buy button has been fixed[^ref-26] |
-| Retail | December 8, 2016 | PC | Australian retail release (GameFAQs); Metacritic gives the same date[^ref-6][^ref-11] |
+| Australia | December 8, 2016 | PC | Australian release (GameFAQs); Metacritic gives the same date[^ref-6][^ref-11] |
 | Support | March 20, 2017 | Windows | Encore acknowledges a recent update may have made the game malfunction on Windows 10 and posts troubleshooting steps[^ref-27] |
 | Update | June 2017 | Windows | Windows 10 Creators Update launch fix (Encore, June 23)[^ref-28]; widescreen display working afterwards, per a Steam reviewer[^ref-7] |
 | Re-release | December 2019 | Windows/Mac (Steam) | Re-released as *Encore Casino Games Collection*, publisher Encore Software LLC, developer listed as Webfoot, $19.99[^ref-1][^ref-23] |
@@ -204,7 +203,6 @@ Steam reviewers reported a number of problems:
 
 - Players create customizable profiles with the Face Creator tool to represent themselves in the virtual casino[^ref-2]
 - Reviewers disagreed on the AI table chatter: some found it unskippable, while others noted it can be muted in the options[^ref-7]
-- The related Hoyle Casino Empire (2002) is a business simulation rather than a gambling game[^ref-1]
 
 ## Legacy
 
@@ -316,7 +314,6 @@ Hoyle Official Casino Games Collection is the latest game in a series that began
 
 
 [^ref-19]: [Steam Store – Hoyle Official Casino Games (unlisted)](https://store.steampowered.com/app/532950/Hoyle_Official_Casino_Games/) – App ID 532950, release date October 14, 2016, Encore as developer/publisher, system requirements, review summary, notice that it is unlisted at the publisher's request
-[^ref-20]: [IGDB – Hoyle Official Casino Games Collection](https://www.igdb.com/games/hoyle-official-casino-games-collection) – release year, platform list, developer/publisher attribution
 [^ref-23]: [Steam Store – Encore Casino Games Collection](https://store.steampowered.com/app/906250/) – 2019 re-release (store page release date Dec 24, 2019), publisher Encore Software LLC, developer Webfoot, $19.99, full game list incl. Video Keno, system requirements, still on sale
 [^ref-24]: [Hoyle Gaming (Encore) – Hoyle Official Casino Games Collection product page (Wayback Machine, July 6, 2017)](https://web.archive.org/web/20170706024035/http://www.hoylegaming.com/p-153-hoyle-official-casino-games-collection.aspx?utm_source=Home-Page&utm_medium=Banner&utm_campaign=Casino%20Games&utm_nooverride=1) – Windows/Mac downloads and CD at $19.99, full game list, widescreen support, Face Creator, minimum requirements, "Published by WD Encore Software LLC"
 [^ref-25]: [ESRB – Hoyle Official Casino Games Collection](https://www.esrb.org/ratings/34593/hoyle-official-casino-games-collection/) – rated T for Teen, Simulated Gambling, Encore Software, Macintosh and Windows PC, "collection of twenty-two casino-based gambling games"
@@ -324,8 +321,10 @@ Hoyle Official Casino Games Collection is the latest game in a series that began
 [^ref-27]: [Steam – "Issues with Windows 10" (Encore announcement, March 20, 2017)](https://steamcommunity.com/games/532950/announcements/detail/484540733153969934) – recent update may have caused the game to malfunction; troubleshooting steps
 [^ref-28]: [Steam – "Windows 10 Creators Update launch fix released" (Encore announcement, June 23, 2017)](https://steamcommunity.com/games/532950/announcements/detail/1336855736856383992) – update fixing crashing / non-launching on Windows 10
 [^ref-29]: [Steam Community Reviews – Hoyle Official Casino Games (Wayback Machine, April 18, 2019)](https://web.archive.org/web/20190418023050/https://steamcommunity.com/app/532950/reviews/?browsefilter=toprated) – archived reviews since removed from the live page, incl. "(it's crazy repetive)" (July 24, 2017) and "Missing viral elements like the CASINO rooms" (July 5, 2017)
-[^ref-30]: [Steam Community – "Wil be there some slots?" (Hoyle Official Casino Games General Discussions, October 16, 2016)](https://steamcommunity.com/app/532950/discussions/0/341537671987494746/) – player asks about slots; reply by sailorbear510: "we do have some new Casino games that were never part of a previous Hoyle game"
-[^ref-31]: [Steam Community – "Can I turn off the other players?" (Hoyle Official Casino Games General Discussions, January 1, 2018)](https://steamcommunity.com/app/532950/discussions/0/1620599015911637667/) – reply by HanSoloEater (February 1, 2018): "There is a speech frequency option that will get them to stop talking if you slide it down"
+[^ref-30]: [Steam Community – "Wil be there some slots?" (Hoyle Official Casino Games General Discussions, October 16, 2016)](https://steamcommunity.com/app/532950/discussions/0/341537671987494746/) – player asks about slots; developer-marked reply: "we do have some new Casino games that were never part of a previous Hoyle game"
+[^ref-31]: [Steam Community – "Can I turn off the other players?" (Hoyle Official Casino Games General Discussions, January 1, 2018)](https://steamcommunity.com/app/532950/discussions/0/1620599015911637667/) – a player's reply (February 1, 2018): "There is a speech frequency option that will get them to stop talking if you slide it down"
 [^ref-32]: [Wikipedia – Edmond Hoyle](https://en.wikipedia.org/wiki/Edmond_Hoyle) – "English writer best known for his works on the rules and play of card games"; modern rule books carrying the "Hoyle" name
 [^ref-33]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
 [^ref-34]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"
+[^ref-35]: [Encore – Encore Games shop page](https://www.encore.com/encore-games) – "Encore Casino Games (formerly Hoyle)" for Windows and Macintosh
+[^ref-36]: [Steam Community – Hoyle Official Casino Games General Discussions, October 2016](https://steamcommunity.com/app/532950/discussions/0/341537671982724121/) – developer-marked reply of October 16, 2016: "Everything was designed from scratch"
