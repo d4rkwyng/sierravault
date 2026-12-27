@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-27'
 description: Hoyle Board Games 2003 is Sierra Entertainment's 18-game Hoyle board
   game collection for Windows and Macintosh, released in autumn 2002 with bonus
   Palm OS and Windows CE handheld games.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Board Games 2003
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -70,7 +70,7 @@ The game was structured around its collection of 18 board games, allowing player
 - **Gravity Tiles:** "a hybrid of mahjong tiles and Tetris"[^ref-19]
 - **Mahjong Tiles:** Tile matching
 - **Mancala:** Ancient African counting game
-- **Master Match:** Memory matching game
+- **Master Match:** Code-breaking game in the style of Mastermind[^ref-30]
 - **Pachisi:** Traditional Indian cross-and-circle game
 - **Reversi:** Strategy game of disc flipping
 - **Rummy Squares:** Tile game
@@ -231,3 +231,4 @@ Hoyle Board Games 2003 is a snapshot of casual computer gaming in the early 2000
 [^ref-27]: [Sierra – Hoyle Catalog (Wayback Machine, 22 Feb 2003)](https://web.archive.org/web/20030222094028/http://www.sierra.com:80/games/hoyle/hoylecatalog.html) – catalog entry for Hoyle Board Games alongside Casino, Card Games, Puzzle Games
 [^ref-28]: [WorthPlaying – Sierra Goes 'Hoyle' Crazy (April 15, 2002)](https://worthplaying.com/article/2002/4/15/news/3235-sierra-goes-hoyle-crazy) – Hoyle Board Games (previous edition): "Platform: PC/Mac Available: May 31st 2002"; 16 games including Line 'em Up, Placer Racer and Snakes & Ladders
 [^ref-29]: [GameSpot – Hoyle Board Games](https://www.gamespot.com/games/hoyle-board-games/) – game hub: first released September 7, 2002, PC
+[^ref-30]: [MobyGames – Hoyle Table Games 2004](https://www.mobygames.com/game/13166/hoyle-table-games-2004/) – description of Master Match in the next year's edition, which kept the game
