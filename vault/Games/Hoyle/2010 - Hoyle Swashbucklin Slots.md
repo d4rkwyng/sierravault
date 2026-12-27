@@ -26,7 +26,7 @@ Hoyle Swashbucklin' Slots is a pirate-themed slot machine game released under th
 
 iOS versions followed in 2011: an iPhone/iPad edition released February 15, 2011, and an iPad "HD" edition released February 26, 2011[^ref-5][^ref-26][^ref-28]. GameFAQs and GamePressure give March 29, 2011 for the PC version[^ref-1][^ref-10], a database date later than Encore's own 2010 listings[^ref-22][^ref-23].
 
-The Hoyle Casino series began at Sierra Entertainment in 1996, with publication moving to Encore, Inc. after 2005[^ref-3]; Swashbucklin' Slots belongs to the Encore era and has no documented Sierra involvement. Its mobile promotional description opens "Sail Ho All Ye Landlubbers and Seafarers! Get ready for a brand-new treasure chest of fun from HOYLE, the official name in gaming"[^ref-1][^ref-2].
+The Hoyle Casino series began at Sierra Entertainment in 1996, and passed to Encore in December 2004, when Vivendi sold its Hoyle software line[^ref-3][^ref-32]; Swashbucklin' Slots belongs to the Encore era and has no documented Sierra involvement. Its mobile promotional description includes the line "Sail Ho All Ye Landlubbers and Seafarers! Get ready for a brand-new treasure chest of fun from HOYLE, the official name in gaming"[^ref-1][^ref-2].
 
 Encore's product copy for the PC/Mac edition promises "loot-filled mechanical and video slots" with "eye-catching graphics and exciting sound effects on every machine," wagers in denominations from 1¢ to $500, and progressive and standard play[^ref-22]. Players wager virtual credits rather than real money[^ref-21].
 
@@ -51,7 +51,7 @@ The promotional text carried on Metacritic and GameFAQs is written in pirate dia
 
 ### Interface and Controls
 
-Players wager virtual credits on slot machines, winning or losing credits depending on where the reels land[^ref-21]. According to the ESRB, "Hoyle Bucks" can be spent in a shopping section on items such as posters, trinkets and décor items[^ref-21]. Specific interface details for the PC and iOS versions are not documented in the sources consulted.
+Players wager virtual credits on slot machines, winning or losing credits depending on where the reels land[^ref-21]. According to the ESRB, "Hoyle Bucks" can be spent in a shopping section on items such as posters, trinkets and décor items[^ref-21]. GamePressure says some elements, "including the user interface," were borrowed from earlier Hoyle games[^ref-10].
 
 ### Structure and Progression
 
@@ -117,14 +117,14 @@ GameFAQs and GamePressure credit Encore Software as developer and publisher[^ref
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | PC download | By July 5, 2010 | Windows | $19.99 download on Encore's Hoyle store[^ref-22] |
-| Mac | October 14, 2010 | Mac | MacGameStore release date[^ref-30] |
-| PC/Mac DVD | By December 30, 2010 | Windows, Mac | DVD in sleeve and retail box on Encore.com[^ref-23] |
+| PC/Mac DVD | By July 22, 2010 | Windows, Mac | DVD in sleeve, $19.99, on Encore's Hoyle store[^ref-33] |
+| PC/Mac retail | September 11, 2010 | Windows, Mac | Amazon's first-available date[^ref-34]; retail box on Encore's store by October 15, 2010[^ref-35] |
+| Mac download | October 14, 2010 | Mac | MacGameStore release date[^ref-30] |
 | iOS | February 15, 2011 | iOS | Metacritic and GameFAQs release date[^ref-5][^ref-28] |
 | iOS HD | February 26, 2011 | iPad | App Store version 1.0[^ref-26][^ref-28] |
 | PC | March 29, 2011 | Windows | GameFAQs and GamePressure database date[^ref-1][^ref-10] |
 | iOS HD Lite 1.1 | May 3, 2011 | iPad | Free two-slot edition update[^ref-27] |
-| PC retail | June 30, 2011 | Windows | Date first listed on Newegg[^ref-4] |
-| Mac download | By October 7, 2011 | Mac | Listed on Encore.com[^ref-24] |
+| Mac download (Encore) | By October 7, 2011 | Mac | Listed on Encore.com[^ref-24] |
 
 *Note: The PC/Mac edition was on sale in 2010 per Encore's own store pages[^ref-22][^ref-23]; the 2011 dates in some databases postdate those listings.*
 
@@ -137,11 +137,11 @@ GameFAQs and GamePressure credit Encore Software as developer and publisher[^ref
 
 ### Sales and Commercial Impact
 
-No sales figures were found. The PC edition was sold at retail, including through Newegg (first listed June 30, 2011)[^ref-4]. The Mac version is still sold digitally by MacGameStore[^ref-30].
+No sales figures were found. The PC/Mac DVD was sold at retail, including through Amazon (first available September 11, 2010) and Newegg (first listed June 30, 2011)[^ref-34][^ref-4]. The Mac version is still sold digitally by MacGameStore[^ref-30].
 
 ### Collections
 
-Wikipedia lists Hoyle Swashbucklin' Slots (2010) as part of the compilation Hoyle Casino Games [2010], alongside Hoyle Casino Games (2009) and Hoyle Slots (2009)[^ref-3].
+Wikipedia lists Hoyle Swashbucklin' Slots (2010) as part of the compilation Hoyle Casino Games [2010], alongside Hoyle Casino Games (2009) and Hoyle Slots (2009)[^ref-3]. A 2011 post on Encore's support forum says Hoyle Casino 2012 also installed it as a stand-alone program, "but only on PCs"[^ref-36].
 
 ### Fan Projects
 
@@ -243,3 +243,7 @@ With no critic reviews on record[^ref-5] and only a handful of GameFAQs user rat
 [^ref-30]: [MacGameStore – Hoyle Swashbucklin' Slots](https://www.macgamestore.com/product/1579/Hoyle-Swashbucklin-Slots/) – still sold, $19.95, release date 10/14/2010, Intel Mac, OS 10.5.8 minimum, not compatible with macOS 10.15+
 [^ref-31]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
 [^ref-32]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"
+[^ref-33]: [Encore's Hoyle store – Hoyle Swashbucklin' Slots (Wayback, July 22, 2010)](https://web.archive.org/web/20100722193935/http://www.hoylegaming.com:80/p-34-hoyle-swashbucklin-slots.aspx) – "DVD in Sleeve - Macintosh/Windows - $19.99"
+[^ref-34]: [Amazon – Hoyle Swashbucklin' Slots](https://www.amazon.com/dp/B003Y5I7Y4) – manufacturer Encore; date first available September 11, 2010
+[^ref-35]: [Encore's Hoyle store – Hoyle Swashbucklin' Slots (Wayback, October 15, 2010)](https://web.archive.org/web/20101015225313/http://www.hoylegaming.com:80/p-34-hoyle-swashbucklin-slots.aspx) – "Retail Box - Macintosh/Windows - $19.99"
+[^ref-36]: [Encore support forum – Hoyle Casino 2012 (August 19, 2011)](https://forums.encoreusa.com/t/2595) – "installed as stand-alone programs - but only on PCs"
