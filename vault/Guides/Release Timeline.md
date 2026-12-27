@@ -1,11 +1,11 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: '2026-12-26'
+last_updated: '2026-12-27'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are among the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
@@ -61,7 +61,7 @@ Sierra (On-Line Systems until 1982)[^ref-37] pioneered the graphic adventure wit
 - [[1983 - Oils Well|Oils Well]] — Type: Maze/Arcade
 - [[1983 - Sammy Lightfoot|Sammy Lightfoot]] — Type: Platform
 - [[1983 - Troll's Tale|Troll's Tale]] — Type: Adventure
-- [[1983 - Ultima - Escape from Mt. Drash|Ultima - Escape from Mt. Drash]] — Series: Ultima, Type: Adventure
+- [[1983 - Ultima - Escape from Mt. Drash|Ultima - Escape from Mt. Drash]] — Series: Ultima, Type: RPG
 - [[1983 - WallWar|WallWar]] — Type: Action
 
 ### 1984
