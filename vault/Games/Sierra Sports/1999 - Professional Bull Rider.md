@@ -7,10 +7,10 @@ publisher: Sierra Sports
 genre: Sports
 platforms: [Windows]
 series: Professional Bull Rider
-engine: Proprietary (Windows)
+engine: null
 protagonist: Player-created bull rider
 sierra_lineage: Core Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-27'
 composer: [Craig Utterback]
 description: Professional Bull Rider is a 1999 bull-riding sports simulation for Windows
   published by Sierra On-Line under its Sierra Sports label, letting players ride as
@@ -19,7 +19,7 @@ tags: [1990s, professional-bull-rider, sierra]
 ---
 # Professional Bull Rider
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -27,13 +27,13 @@ Professional Bull Rider is a sports simulation video game developed and publishe
 
 The game distinguished itself through its use of motion-captured riding sequences to create lifelike arcade play, combined with authentic running color commentary[^ref-7]. GameSpot framed it as an offbeat sports game that treads the line between simulation and arcade action, a line Metacritic reuses as its game summary[^ref-4][^ref-8]. Sierra's own press release billed Sierra Sports as "the first software company to sponsor cowboys in the Professional Bull Riders, Inc. 1999 Bud Light Cup Tour season"[^ref-3].
 
-Sierra's September 8, 1999 press release announced an October release at a retail price of $19.95[^ref-3]. Sources differ on the exact date: GameSpot and Metacritic give September 30, 1999[^ref-4][^ref-8], IGN lists October 27, 1999[^ref-6], and ESPN's review page lists "10/99"[^ref-5]. The game featured tutorial narration by bull-riding legends Ty Murray and Tuff Hedeman, with play-by-play commentary provided by PBR announcer Justin McKee[^ref-1][^ref-4][^ref-7].
+Sierra's September 8, 1999 press release announced an October release at a retail price of $19.95[^ref-3]. The US copyright record gives September 29, 1999 as the date of first publication[^ref-23], and GameSpot and Metacritic list September 30[^ref-4][^ref-8]. IGN's October 27, 1999[^ref-6] is too late, since Computer Games Online posted its review on October 21[^ref-24]. The game featured tutorial narration by bull-riding legends Ty Murray and Tuff Hedeman, with play-by-play commentary provided by PBR announcer Justin McKee[^ref-1][^ref-4][^ref-7].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line|Sierra On-Line, Inc.]][^ref-1]
 > **Designer:** Dan Rogers, Jeremy Jones, Mike Jacob[^ref-1]
 > **Publisher:** Sierra Sports[^ref-3]
-> **Engine:** Proprietary
+> **Engine:** Not documented
 > **Platforms:** Windows 95, Windows 98[^ref-5]
 > **Release Year:** 1999
 > **Series:** Professional Bull Rider
@@ -75,6 +75,8 @@ IGN gave the game 7 out of 10, with reviewer Tal Blevins stating that "PBR is on
 
 Two print magazines were far harsher, although MobyGames records an 88% score from a third, FamilyPC.[^ref-22] Computer Gaming World's Tom Price gave the game one star out of five in its January 2000 issue, writing that "the miserable gameplay consists only of leaning from side to side via your keyboard" and ending, "The goal of bull riding is to stay on for eight seconds. That's eight seconds longer than you'll play this game."[^ref-18] Game Informer's December 1999 "PC Quickies" column gave it a "Bottom Line" of 0.9, with its reviewer writing of the two-sided premise, "I find the concept absurd."[^ref-19]
 
+Computer Games Online's William Abner gave it three stars out of five[^ref-25], writing that "It's not a game of the year candidate, but if you go into it with an open mind you will find a decent game buried underneath the twanging country music and bizarre bull-riding lingo"[^ref-24].
+
 PCMag UK, in a review dated August 2001, was more reserved, awarding an average score of 3.0 and commenting that "Graphically PBR isn't spectacular, and game play is pretty straightforward."[^ref-9] However, the publication praised the two-player feature as a standout element.
 
 **GameSpot Detailed Scoring:**[^ref-5]
@@ -95,6 +97,8 @@ PCMag UK, in a review dated August 2001, was more reserved, awarding an average 
 ## Development
 
 ### Origins
+
+Sierra Sports announced the game in March 1999, planning a September release[^ref-26]. Sierra registered its copyright as Sierra On-Line, Inc., "employer for hire", with the imprint Sierra Attractions of Bellevue, Washington[^ref-23].
 
 In the official press release, Sean Gleason, Director of Marketing, stated: "Sierra Sports has made a significant commitment to the category of rodeo and our first PC game release, Professional Bull Rider, will show fans just how committed we are to delivering quality games to a large and growing audience."[^ref-3]
 
@@ -135,7 +139,7 @@ GameSpot singled out the bull's animation, describing "astonishing realism" in i
 ### Technical Specifications
 
 **System Requirements:**[^ref-5]
-- **Processor:** Pentium-166 MHz minimum
+- **Processor:** Pentium 166 with 3D hardware support, or Pentium 200 without it[^ref-27]
 - **RAM:** 32 MB
 - **CD-ROM:** 8X speed
 - **Video:** SVGA with 2MB VRAM
@@ -144,13 +148,13 @@ GameSpot singled out the bull's animation, describing "astonishing realism" in i
 
 **Media:** CD-ROM[^ref-1]
 
-**Additional specifications:** MobyGames lists a minimum of DirectX 7.0, 640×480 and 800×600 video resolutions, analog joystick support and Internet multiplayer[^ref-1]
+**Additional specifications:** Sierra required DirectX 6.1 or later[^ref-27] (MobyGames says 7.0). MobyGames also lists 640×480 and 800×600 video resolutions, analog joystick support and Internet multiplayer[^ref-1]; online play ran through WON.net[^ref-27]
 
 **Players:** 1-2[^ref-5]
 
 **ESRB Rating:** Everyone[^ref-9]
 
-**Difficulty:** Medium[^ref-5]
+**Difficulty:** Hard per GameSpot[^ref-21]; Medium in ESPN's copy of the review[^ref-5]
 
 **Learning Curve:** 2 to 2.5 hours[^ref-5]
 
@@ -164,10 +168,8 @@ Reports on modern systems conflict: a My Abandonware commenter wrote in November
 
 ### Easter Eggs and Trivia
 
-- The game featured real PBR riders and bulls[^ref-4][^ref-7]
-- Players could control either the cowboy or the bull, as the company tagline put it: "Play as the bull or pray as the cowboy"[^ref-5]
-- Sierra's press release claimed Sierra Sports was the first software company to sponsor cowboys in the PBR's 1999 Bud Light Cup Tour[^ref-3]
-- The entire riding event lasts only eight seconds, faithfully recreating the real sport's timeframe[^ref-6]
+- Sierra reported that stock contractor Sammy Andrews named a real bull after one of the game's characters, Rankenstein[^ref-28]
+- The game includes "Up All Night", a track from Tracy Lawrence's album *Lessons Learned* that Sierra said was previously unreleased[^ref-27]
 
 ## Voice Cast
 
@@ -203,7 +205,7 @@ Published by Jumpgate AB (copyright Three Gates AB), this title was released for
 
 ### Critical Perspective
 
-Professional Bull Rider was not the first bull-riding game: IGN's review noted that the reviewers had already played "games like Extreme Bullrider and Extreme Rodeo" and had not expected much fun from another bull-riding sim[^ref-6]. GameSpot nonetheless called it "an offbeat but nonetheless great sports game that successfully treads the line between orthodox simulation and arcade action"[^ref-4], while IGN concluded it was "a lot more fun than we first expected"[^ref-6].
+Professional Bull Rider was not the first bull-riding game: IGN's review noted that the reviewers had already played "games like Extreme Bullrider and Extreme Rodeo" and had not expected much fun from another bull-riding sim[^ref-6].
 
 ## Downloads
 
@@ -245,3 +247,9 @@ Professional Bull Rider was not the first bull-riding game: IGN's review noted t
 [^ref-20]: [PC Player (Germany), February 2000](https://archive.org/details/PC-Player-German-Magazine-2000-02) – cover-disc demo listing, requirements, Havas Interactive
 [^ref-21]: [GameSpot – Professional Bull Rider Review (Wayback, September 2004)](https://web.archive.org/web/20040920203822/http://www.gamespot.com/pc/sports/professionalbullrider/review.html) – by Andrew Seyoon Park, "POSTED: 11/02/99"
 [^ref-22]: [MobyGames – Professional Bull Rider reviews](https://www.mobygames.com/game/58224/professional-bull-rider/reviews/) – FamilyPC 88%, All Game Guide 70%, PCMag.com 60%, Computer Gaming World 20%
+[^ref-23]: [US Copyright Office – Public Records](https://publicrecords.copyright.gov/), registration PA0000967780 – Professional Bull Rider, first published September 29, 1999; registered November 3, 1999; imprint Sierra Attractions, Bellevue, WA
+[^ref-24]: [Computer Games Online – Professional Bull Rider review (William Abner, October 21, 1999; Wayback)](https://web.archive.org/web/20001005135158/http://www.cdmag.com/articles/023/145/bullrider_review.html)
+[^ref-25]: [Sierra Sports – Professional Bull Rider reviews (Wayback, January 2001)](https://web.archive.org/web/20010111083000/http://www.sierra.com/sierrasports/outdoor/pbr/pbrreviews.html) – Abner's rating, "3/5 stars"
+[^ref-26]: [Computer Games Online – Professional Bull Riders announced (March 29, 1999; Wayback)](https://web.archive.org/web/20001007015022/http://www.cdmag.com/articles/018/170/pbr_announced.html)
+[^ref-27]: [Sierra Sports – Professional Bull Rider features (Wayback, January 2001)](https://web.archive.org/web/20010111080200/http://www.sierra.com/sierrasports/outdoor/pbr/pbrfeatures.html) – system requirements, WON.net, Tracy Lawrence track
+[^ref-28]: [Sierra Sports – Professional Bull Rider news (Wayback, January 2001)](https://web.archive.org/web/20010111081300/http://www.sierra.com/sierrasports/outdoor/pbr/pbrnews.html) – Rankenstein
