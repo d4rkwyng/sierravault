@@ -10,7 +10,7 @@ series: 3D Ultra
 engine: 3D Ultra Engine
 protagonist: ''
 sierra_lineage: Core Sierra
-last_updated: '2026-12-20'
+last_updated: '2026-12-27'
 composer: [Christopher Stevens]
 description: 3-D Ultra Lionel TrainTown Deluxe is a stand-alone 2000 reissue of the 1999
   railroading puzzle game 3-D Ultra Lionel TrainTown, developed by Dynamix and published
@@ -20,7 +20,7 @@ last_modified: 2026-11-12T12:00:00-06:00
 ---
 # 3-D Ultra Lionel TrainTown Deluxe
 
-<small style="color: gray">Last updated: December 20, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -30,7 +30,7 @@ The Deluxe box promises "more than 80 jobs, from building an Eiffel Tower at the
 
 The publisher's description, quoted on MyAbandonware, says: "3-D Ultra Lionel Traintown Deluxe may well be everything both a parent and a child could want. It's engaging, well designed, and informative. Best of all, playing it is a lot of fun"[^ref-13].
 
-For the original game's history, the 1999 Interactive Achievement Award and its reception, see [[1999 - 3-D Ultra Lionel TrainTown]].
+For the original game's history, its Interactive Achievement Award and its reception, see [[1999 - 3-D Ultra Lionel TrainTown]].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-8][^ref-23]

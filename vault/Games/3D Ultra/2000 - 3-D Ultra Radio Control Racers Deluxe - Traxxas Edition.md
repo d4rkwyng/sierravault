@@ -182,7 +182,7 @@ GameSpy's page for this edition mentions the compilation *Planes, Trains & Autom
 
 ### Fan Projects
 
-RC Racers LAN Mod, an unofficial fan mod released in November 2026, adds local-network multiplayer for up to four players to the Deluxe edition, with computer players filling empty slots, plus a borderless window and full-screen races. It supports three version 2.0 builds: the English Deluxe, the English Traxxas Edition and the German Graupner Edition. Its author says it has only been tested on Linux with Wine/Proton.[^ref-23]
+RC Racers LAN Mod, an unofficial fan mod released in November 2026 and updated that December, adds local-network multiplayer for up to four players to the Deluxe edition, with computer players filling empty slots, plus a borderless window and full-screen races. It supports three version 2.0 builds: the English Deluxe, the English Traxxas Edition and the German Graupner Edition. Its author says it has only been tested on Linux with Wine/Proton.[^ref-23]
 
 ## Downloads
 
@@ -239,7 +239,7 @@ RC Racers LAN Mod, an unofficial fan mod released in November 2026, adds local-n
 [^ref-21]: [Sierra Entertainment – 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition (Wayback, 2003)](https://web.archive.org/web/20031003001620/http://www.sierra.com/product.do?gamePlatformId=292) – Sierra's product page: "hot-selling" original, eight new tracks, Windows 95/98/2000, Pentium 90 MHz, 32 MB RAM, 4X CD-ROM, 90 MB hard drive space
 
 [^ref-22]: [MobyGames – 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition reviews](https://www.mobygames.com/game/192321/3-d-ultra-radio-control-racers-deluxe-traxxas-edition/reviews/) – critic average 55% based on 2 ratings (All Game Guide 60%, Gamekult 50%)
-[^ref-23]: [GitHub – Berny23/rcracers-lan](https://github.com/Berny23/rcracers-lan) – unofficial LAN multiplayer mod for the Deluxe edition: up to 4 players, Traxxas (English, built June 6, 2000) and Graupner (German, built July 28, 2000) editions, version 2.0; v1.0.0 released November 4, 2026
+[^ref-23]: [GitHub – Berny23/rcracers-lan](https://github.com/Berny23/rcracers-lan) – unofficial LAN multiplayer mod for the Deluxe edition: up to 4 players, Traxxas (English, built June 6, 2000) and Graupner (German, built July 28, 2000) editions, version 2.0; v1.0.0 released November 4, 2026; v1.1.0 December 13, 2026
 
 [^ref-24]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – PA0000967779, 3D Ultra Radio Control Racers; first published September 16, 1999
 [^ref-25]: [Sierra – RC Racers Deluxe home page (Wayback, August 16, 2000)](https://web.archive.org/web/20000816000106/http://www.nowthisisfun.com:80/rcracers/home.html) – "Now Available!"; July 17 demo; full version "coming August 2000"

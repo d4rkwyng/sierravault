@@ -18,13 +18,13 @@ last_updated: "2026-12-27"
 
 The 3D Ultra series is Sierra's casual-game line of pinball, mini-golf, model-train, radio-control racing and pool games. MobyGames groups the "Games by Sierra On-Line/Dynamix bearing the 3D-Ultra label", 23 items from 1995 to 2002 counting compilations and re-releases.[^ref-1] SierraVault has pages for 16 games from 1995 to 2010, plus the 1999 *3-D Ultra Pinball: Power!* compilation. The game pages credit the 1995–2000 games to [[Dynamix]], and several of them (*MiniGolf*, *Power!*, *Traxxas Edition*, *Cool Pool* and *Maximum Pool*) also credit or note [[Jeff Tunnell Productions]]. They credit the 2006–2010 mini-golf revival to Wanako Games.[^ref-18]
 
-[[Jeff Tunnell]] created the 3-D Ultra Pinball series at Jeff Tunnell Productions, the studio he ran apart from Dynamix before returning to it in 1995.[^ref-2][^ref-11] MobyGames says JTP's last titles, *3-D Ultra Pinball* and *The Incredible Machine 3.0*, came out in 1995 "before Dynamix took over later that year".[^ref-11] Jimmy Maher writes that *Trophy Bass* and *3-D Ultra Pinball* "became the two best-selling games Dynamix would ever release".[^ref-6] The pinball series sold more than half a million copies by 1998.[^ref-16]
+[[Jeff Tunnell]] created the 3-D Ultra Pinball series at Jeff Tunnell Productions (JTP), which he has described as still part of Dynamix at the time.[^ref-2][^ref-36] MobyGames says JTP's last titles, *3-D Ultra Pinball* and *The Incredible Machine 3.0*, came out in 1995 "before Dynamix took over later that year".[^ref-11] Jimmy Maher writes that *Trophy Bass* and *3-D Ultra Pinball* "became the two best-selling games Dynamix would ever release".[^ref-6] Sierra reported in 1996 that the first game had sold more than 250,000 copies,[^ref-37] and Wikipedia puts the pinball series at more than half a million by 1998.[^ref-16]
 
 ## Series Timeline
 
 | Year | Title | Subgenre | Platforms (per game page) | Developer / Publisher |
 |------|-------|----------|---------------------------|-----------------------|
-| 1995 | [[1995 - 3-D Ultra Pinball\|3-D Ultra Pinball]] | Pinball | Windows, Windows 3.x, Mac[^ref-19] | Dynamix / Sierra On-Line (MobyGames' Jeff Tunnell Productions company page names it as one of JTP's last titles)[^ref-11] |
+| 1995 | [[1995 - 3-D Ultra Pinball\|3-D Ultra Pinball]] | Pinball | Windows, Windows 3.x, Mac[^ref-19] | Dynamix, Jeff Tunnell Productions / Sierra On-Line[^ref-11] |
 | 1996 | [[1996 - 3-D Ultra Pinball - Creep Night\|3-D Ultra Pinball: Creep Night]] | Pinball | Windows, Windows 3.x, Mac | Dynamix / Sierra On-Line |
 | 1997 | [[1997 - 3-D Ultra MiniGolf\|3-D Ultra MiniGolf]] | Mini-golf | Windows, Windows 3.x | Dynamix / Sierra On-Line[^ref-18] |
 | 1997 | [[1997 - 3-D Ultra Pinball - The Lost Continent\|3-D Ultra Pinball: The Lost Continent]] | Pinball | Windows, Windows 3.x, Mac | Dynamix / Sierra |
@@ -48,7 +48,7 @@ Platforms, years and companies follow each game's SierraVault page; the *Adventu
 
 ### 3-D Ultra Pinball (1995–2000)
 
-Five pinball games: *3-D Ultra Pinball* (1995), *Creep Night* (1996), *The Lost Continent* (1997), *NASCAR Pinball* (1998) and *Thrillride* (2000), which Wikipedia calls "the final title of the series"; Hardcore Gaming 101 says the 3-D Ultra brand name "was retired in 2001, following Sierra's acquisition by Vivendi Universal".[^ref-34] *Thrillride*'s Game Boy Color version was developed by Left Field Productions.[^ref-16] *Power!* (1999) was "a compilation" of the first game, *Creep Night* and *Lost Continent*, with *The Incredible Machine* and a demo as a bonus.[^ref-16] *NASCAR Pinball*, the fourth game in the pinball series, has a NASCAR theme and multimedia information about four NASCAR tracks; in Europe it was titled *3-D Ultra Pinball: Turbo Racing*.[^ref-3]
+Five pinball games: *3-D Ultra Pinball* (1995), *Creep Night* (1996), *The Lost Continent* (1997), *NASCAR Pinball* (1998) and *Thrillride* (2000), which Wikipedia calls "the final title of the series".[^ref-16] Hardcore Gaming 101 says the 3-D Ultra brand name "was retired in 2001, following Sierra's acquisition by Vivendi Universal",[^ref-34] though it returned for the mini-golf games of 2006 to 2010. *Thrillride*'s Game Boy Color version was developed by Left Field Productions.[^ref-16] *Power!* (1999) was a compilation whose contents differed between the US and Europe (see the timeline).[^ref-32] *NASCAR Pinball*, the fourth game in the pinball series, has a NASCAR theme and multimedia information about four NASCAR tracks; in Europe it was titled *3-D Ultra Pinball: Turbo Racing*.[^ref-3]
 
 ### 3D Ultra MiniGolf (1997–2010)
 
@@ -56,7 +56,7 @@ Five pinball games: *3-D Ultra Pinball* (1995), *Creep Night* (1996), *The Lost 
 
 ### 3-D Ultra Radio Control Racers (1999–2000)
 
-*Radio Control Racers* (1999) and *Radio Control Racers Deluxe: Traxxas Edition* (2000).[^ref-1]
+*Radio Control Racers* (1999) has eight tracks. *Radio Control Racers Deluxe: Traxxas Edition* (2000) has sixteen, and adds Soccer and Battle Ball modes.[^ref-1][^ref-38]
 
 ### 3-D Ultra Lionel TrainTown (1999–2000)
 
@@ -66,31 +66,46 @@ Five pinball games: *3-D Ultra Pinball* (1995), *Creep Night* (1996), *The Lost 
 
 *Maximum Pool* (2000), developed by Dynamix and published under Sierra's Sierra Sports label for Windows and Dreamcast, is "the tenth game in the 3D Ultra series, and the successor to the 1999 game Cool Pool".[^ref-17] MobyGames also lists a Macintosh release on September 14, 2000, the same day as Windows.[^ref-15]
 
+### Compilations
+
+MobyGames lists these collections in the series:[^ref-1]
+
+- *3-D Ultra Pinball (Collector's Edition)* and *Fun & Tilt 3-D Ultra Pack* (1998)
+- *3-D Ultra Deluxe*, *3-D Ultra Pinball Pack* and *3-D Ultra Pinball: Power!* (1999)
+- *3-D Ultra Fun Center* (2001)
+- *Pinball Collection* (2002)
+
 ## Studio Lineage
 
-Wikipedia says Tunnell left Dynamix in 1990 to start Jeff Tunnell Productions and returned to Dynamix in 1995.[^ref-2] MobyGames instead dates JTP's founding to 1992 and describes it as a one-man developer.[^ref-11] MobyGames groups the 1995–2002 releases as Sierra On-Line/Dynamix titles.[^ref-1] Tunnell co-founded GarageGames in Eugene; Wikipedia's GarageGames article gives 2000 and its Tunnell article 2001.[^ref-5][^ref-2] Wanako Games developed the three *Adventures* games.[^ref-18][^ref-4]
+Wikipedia says Tunnell left Dynamix in 1990 to start Jeff Tunnell Productions and returned to Dynamix in 1995.[^ref-2] MobyGames instead dates JTP's founding to 1992.[^ref-11] Tunnell co-founded GarageGames in Eugene; Wikipedia's GarageGames article gives 2000 and its Tunnell article 2001.[^ref-5][^ref-2]
 
 ## Critical Reception
 
-Reception was uneven across the line. Contemporary reviews of the first pinball game were warm, the 1997 mini-golf game had mixed reviews, the Lionel train game drew a high online score and an industry award, and the Wanako-developed revival was received as mediocre. These notes summarise the series' game pages and carry over their sources.
+Reception was uneven across the line. Reviews of the first pinball game ranged from 2/5 (*Next Generation*, on the Mac version) to 86% (*PC Gamer*),[^ref-39] the 1997 mini-golf game had mixed reviews, the Lionel train game drew a high online score and an industry award, and the Wanako-developed revival was received as mediocre. These notes summarise the series' game pages and carry over their sources.
 
 | Game | Notable Reception |
 |------|-------------------|
-| 3-D Ultra Pinball (1995) | Arinn Dembo, in *Computer Gaming World*'s "Blazing Paddles" pinball survey (issue 138, January 1996), called the three-in-one table formation "something I've never seen before" and judged the game "recommended more for newcomers than old pros, but for those who want a pinball trainer, this game is the best I've seen"; she also found the shots and combinations "extremely easy to make".[^ref-23] |
+| 3-D Ultra Pinball (1995) | Arinn Dembo, in *Computer Gaming World*'s "Blazing Paddles" pinball survey (issue 138, January 1996), called the three-in-one table formation "something I've never seen before" and judged the game "recommended more for newcomers than old pros, but for those who want a pinball trainer, this game is the best I've seen"; the review also found the shots and combinations "extremely easy to make".[^ref-23] |
 | 3-D Ultra MiniGolf (1997) | Reviews were mixed: 4.3/10 at GameSpot, where Jeff Sengstack wrote of its "unrealized potential",[^ref-24] and 4/5 at The Adrenaline Vault.[^ref-35] |
+| 3-D Ultra NASCAR Pinball (1998) | IGN gave it 3/10.[^ref-40] |
+| 3-D Ultra Radio Control Racers (1999) | IGN gave it 6.2/10.[^ref-41] |
 | 3-D Ultra Lionel TrainTown (1999) | Gamezilla's Christine and Mike Messersmith gave it 89 in a review posted March 27, 2000.[^ref-25] It won Family Entertainment Title of the Year at the 3rd Annual Interactive Achievement Awards; the Academy's own PC list marks it as the winner,[^ref-26] and Wikipedia records the same win.[^ref-13] |
+| 3-D Ultra Pinball: Thrillride (2000) | IGN gave it 7.9/10.[^ref-42] |
+| Maximum Pool (2000) | IGN gave it 7.9/10.[^ref-43] |
 | 3D Ultra MiniGolf Adventures (2006) | IGN scored the Xbox 360 version 7.5/10, calling its holes "a 10-year-old course designer's dream" while noting that "the single-player options are very thin".[^ref-27] GameSpot's Aaron Thomas gave it 5.5/10 ("Mediocre"), calling it "an unremarkable game that fails to capture the fun of real miniature golf".[^ref-28] Eurogamer's Dan Whitehead scored it 5/10 and called it "a curiously inert affair".[^ref-29] Wikipedia lists Metacritic aggregates of 66/100 (Xbox 360) and 35/100 (PC).[^ref-4] |
 | 3D Ultra MiniGolf Adventures 2 (2010) | Metacritic showed no Metascore ("tbd") with four critic reviews and a user score of 6.1 from seven ratings.[^ref-31] |
 
 ## Legacy
 
-The pinball games were the line's commercial peak: Wikipedia reports that the series sold more than half a million copies by 1998,[^ref-16] and Jimmy Maher writes that *Trophy Bass* and *3-D Ultra Pinball* "became the two best-selling games Dynamix would ever release".[^ref-6]
-
-The 2006 *Adventures* game had a long gestation. The Sierra Chest records that it was originally created in 2000 as a sequel to *3D Ultra Minigolf Deluxe*, titled *Mini Golf Maniacs* (Windows and PlayStation 2); when the Dynamix game division in charge of it was shut down in 2001 it went unreleased for five years, until Wanako completed its development in 2006.[^ref-30] The Xbox 360 version of *Adventures* sold 11,049 units by January 2011.[^ref-4]
+The Sierra Chest records that *Adventures* was originally created in 2000 as a sequel to *3D Ultra Minigolf Deluxe*, titled *Mini Golf Maniacs* (Windows and PlayStation 2); when the Dynamix game division in charge of it was shut down in 2001 it went unreleased for five years, until Wanako completed its development in 2006.[^ref-30]
 
 ### Fan Community
 
-No fan community, fan remake or fan sequel for the series is documented in the sources consulted for this page.
+Fans have kept parts of the series going:
+
+- A fan team began a mod to make the unfinished *Minigolf Maniacs* playable.[^ref-44]
+- A project called Online Forever ran private servers for *Cool Pool* and *Maximum Pool* after Sierra shut down its pool servers on August 16, 2007.[^ref-45]
+- An unofficial mod released in November 2026 adds local-network play to *Radio Control Racers Deluxe*.[^ref-46]
 
 ## Playing Today
 
@@ -100,7 +115,7 @@ No fan community, fan remake or fan sequel for the series is documented in the s
 
 The Steam page is published by Activision and developed by Wanako Games, and describes 36 holes on three themed courses. It shows an original release date of December 20, 2006. Steam's listing is titled *3D Ultra Minigolf Adventures*, without "Deluxe"; the Sierra Chest describes the *Deluxe* edition as combining those 36 holes with the 18-hole *Lost Island* expansion for 54 holes.[^ref-22][^ref-30]
 
-No series title is listed on GOG, and this is the only series entry on Steam.
+No series title is listed on GOG, and this is the only series entry on Steam. *Adventures 2* has been removed from sale on Xbox 360.[^ref-47]
 
 ### Compatibility
 
@@ -145,3 +160,15 @@ The Steam page lists Windows 2000/XP/Vista system requirements and Windows as th
 [^ref-33]: [Sierra Games Catalogue 2000/2001, UK (archive.org scan)](https://archive.org/details/sierra-games-catalogue-2000-2001) — "Pinball Power - 4 classic pinball products in one great pack, totalling 36 Tables!"
 [^ref-34]: [Hardcore Gaming 101 — 3-D Ultra Pinball (Corwin Brence, November 28, 2011)](https://www.hardcoregaming101.net/3dultrapinball/3dultrapinball.htm) — non-pinball 3-D Ultra games; "The 3-D Ultra brand name was retired in 2001, following Sierra's acquisition by Vivendi Universal"
 [^ref-35]: [The Adrenaline Vault — 3-D Ultra Mini-Golf review (Wayback, June 1997)](https://web.archive.org/web/19970606184058/http://www.avault.com:80/reviews/3dgolf2.asp) — 4 stars
+[^ref-36]: [Jeff Tunnell — "Johnny Castaway Common Questions" (Wayback, September 2026)](https://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) — "it was a JTP game, and was the biggest seller ever for Dynamix (of which JTP was still a part of)"
+[^ref-37]: [Sierra On-Line — annual report (10-K), 1996 (Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — "Released in fiscal 1996, this title has sold more than 250,000 copies"
+[^ref-38]: [Sierra — The RC Racers Tracks (Wayback, December 2000)](https://web.archive.org/web/20001214234500/http://www.nowthisisfun.com:80/rcracers/tracks.html) — new and original tracks, Soccer and Battle Ball
+[^ref-39]: [Wikipedia — 3-D Ultra Pinball (video game)](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball_(video_game)) — Next Generation 2/5, MacUser 3.5/5, PC Gamer 86%
+[^ref-40]: [IGN — 3D Ultra NASCAR Pinball review, January 28, 1999](https://www.ign.com/articles/1999/01/28/3d-ultra-nascar-pinball) — 3
+[^ref-41]: [IGN — 3D Ultra Radio Control Racers review, December 22, 1999](https://www.ign.com/articles/1999/12/22/3d-ultra-radio-control-racers) — 6.2
+[^ref-42]: [IGN — 3D Ultra Pinball Thrill Ride review, September 2, 2000](https://www.ign.com/articles/2000/09/02/3d-ultra-pinball-thrill-ride) — 7.9
+[^ref-43]: [IGN — Maximum Pool review, September 29, 2000](https://www.ign.com/articles/2000/09/29/maximum-pool-2) — 7.9
+[^ref-44]: [Minigolf Maniacs mod — About (Wayback, September 2009)](https://web.archive.org/web/20090917162439/http://minigolfmaniacs.sourceforge.net/about.htm) — "creating a mod for the unfinished Minigolf Maniacs to make it playable"
+[^ref-45]: [PAuth — Online Forever (Wayback, January 2014)](https://web.archive.org/web/20140110001732/http://pauth.com/) — private servers "after Sierra shut down the pool room servers on Aug 16, 2007"
+[^ref-46]: [GitHub — Berny23/rcracers-lan](https://github.com/Berny23/rcracers-lan) — v1.0.0, November 4, 2026; v1.1.0, December 13, 2026
+[^ref-47]: [Delisted Games — 3D Ultra Minigolf Adventures 2](https://delistedgames.com/3d-ultra-minigolf-adventures-2/) — last confirmed available September 5, 2012; reported removed by February 13, 2013

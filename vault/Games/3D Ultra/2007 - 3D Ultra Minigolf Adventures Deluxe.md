@@ -10,7 +10,7 @@ series: 3-D Ultra Minigolf
 engine: null
 protagonist: Hector, Rosie, Joe, or Kate (player-selected)
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-23'
+last_updated: '2026-12-27'
 description: '*3D Ultra Minigolf Adventures Deluxe* is an arcade-style miniature golf
   game developed by Wanako Games and published by Activision, released on July 23,
   2009 for Windows PC via Steam, combining the 2006 game with its Lost Island expansion.'
@@ -19,7 +19,7 @@ last_modified: 2026-03-15T15:49:44-07:00
 ---
 # 3D Ultra Minigolf Adventures Deluxe
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -100,7 +100,7 @@ The development history of *3D Ultra Minigolf Adventures Deluxe* traces back to 
 
 ### Production
 
-Wanako Games, a Chilean developer[^ref-23] founded in 2002, was acquired by Vivendi Games in February 2007 and ended up under Artificial Mind and Movement in December 2008[^ref-27]. The studio eventually completed development of the title, releasing it as *3D Ultra Minigolf Adventures* on December 20, 2006 for Windows PC and April 18, 2007 for Xbox 360[^ref-3][^ref-24]. The majority of the original *Minigolf Maniacs* content was preserved in the final product, with graphical tweaks to existing holes, replacement of the original animal characters with human players, and additional hole designs[^ref-20].
+Wanako Games, a Chilean developer[^ref-23] founded in 2002, completed the title, which was released as *3D Ultra Minigolf Adventures* on December 20, 2006 for Windows PC and April 18, 2007 for Xbox 360[^ref-3][^ref-24]. Vivendi Games acquired the studio in February 2007, and it passed to Artificial Mind and Movement in December 2008[^ref-27]. The majority of the original *Minigolf Maniacs* content was preserved in the final product, with graphical tweaks to existing holes, replacement of the original animal characters with human players, and additional hole designs[^ref-20].
 
 The original unfinished *Minigolf Maniacs* has since received a fan completion in collaboration with the original Dynamix developers, released as freeware in 2007[^ref-3]. The *Lost Island* expansion pack was released for Xbox Live on July 25, 2007, adding an 18-hole course[^ref-24].
 
