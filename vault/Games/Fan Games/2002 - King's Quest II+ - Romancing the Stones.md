@@ -10,7 +10,7 @@ series: King's Quest
 engine: Adventure Game Studio
 protagonist: King Graham
 sierra_lineage: Fan Project
-last_updated: '2026-12-21'
+last_updated: '2026-12-27'
 description: 'King''s Quest II: Romancing the Stones is a fan-made remake of Sierra''s
  1985 classic *King''s Quest II: Romancing the Throne*, developed and released free
  of charge by AGD Interactive in 2002.'
@@ -19,7 +19,7 @@ composer: [Tom Lewandowski, Dianne Lewandowski]
 ---
 # King's Quest II: Romancing the Stones
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -53,7 +53,7 @@ The game also contains references to Graham's past and future, including an appe
 
 ### Interface and Controls
 
-Romancing the Stones abandons the text parser of the original 1985 game in favor of the familiar Sierra point-and-click interface[^ref-5]. Wikipedia describes the interface as functionally identical to an advanced SCI game engine, with VGA graphics and digital sound, including full speech for all characters[^ref-26].
+Romancing the Stones abandons the text parser of the original 1985 game in favor of the familiar Sierra point-and-click interface[^ref-5]. Wikipedia describes the interface as functionally identical to an advanced SCI game engine, with VGA graphics and digital sound, including full speech for all characters[^ref-26]. The speech came with the voice pack of April 2003; the first release had none[^ref-23][^ref-40].
 
 ### Structure and Progression
 
@@ -69,7 +69,7 @@ AGD Interactive's FAQ says players who know the original should not expect an ea
 
 ### Contemporary Reviews
 
-Although it was a free fan project, Romancing the Stones was reviewed by several adventure game sites. Dimitris Manos, in a review first published in the December 2002 issue of *The Inventory* and reprinted by *Just Adventure*, gave it an A and called it "Definitely the best fan-made project made so far". He also noted that it had no voice pack at release and that the version he played had "a couple of bugs"[^ref-40]. MobyGames lists a critic average of 91% from seven ratings as of December 2026, ranging from 100% (*Just Adventure*, Abandonia Reloaded and GameHippo.com) to 80% (*Quandary* and Jeuxvideo.com)[^ref-43].
+Although it was a free fan project, Romancing the Stones was reviewed by several adventure game sites. Dimitris Manos, in a review first published in the December 2002 issue of *The Inventory* and reprinted by *Just Adventure*, called it "Definitely the best fan-made project made so far". He also noted that it had no voice pack at release and that the version reviewed had "a couple of bugs"[^ref-40]. *The Inventory* printed a score of 93 overall, with 97 for story and 85 for gameplay[^ref-44]; the *Just Adventure* reprint carries an A[^ref-40]. MobyGames lists a critic average of 91% from seven ratings as of December 2026, ranging from 100% (*Just Adventure*, Abandonia Reloaded and GameHippo.com) to 80% (*Quandary* and Jeuxvideo.com)[^ref-43].
 
 Within the Adventure Game Studio community, it won six categories at the 2002 AGS Awards: Best Game Created with AGS, Best Story, Best Animation, Best Music, Best Scripting and Best AGS Documentation[^ref-27]. It was also a nominee, without winning, in Best Dialogue Scripting, Best Supporting Character (for Hagatha and Caldaur), Best Gameplay, Best Puzzles, Best Room Art, Best Character Art and Best Sound Effects[^ref-27]. Wikipedia's article on AGD Interactive reports that Sierra fans greeted the KQ1 and KQ2 remakes with enthusiasm[^ref-1].
 
@@ -87,16 +87,16 @@ By September 2010, AGD Interactive reported the remake had been downloaded over 
 
 ### Origins
 
-AGD Interactive was founded in 2001 by Britney Brimhall and Christopher Warren as Tierra Entertainment; its first release was a remake of King's Quest I in August 2001[^ref-1]. The team's December 3, 2002 designer journal entry says the game was ready to download "after over a year of nonstop hard work"[^ref-31]. According to AGD Interactive, many people regarded King's Quest II as the King's Quest game most in need of an update, since players felt the puzzles did not vary widely from the first game and the storyline was sparse[^ref-5]. Sierra had made no plans to give it an official upgrade after the commercial failure of its own SCI remake of King's Quest I[^ref-5].
+AGD Interactive was founded in 2001 by Britney Brimhall and Christopher Warren as Tierra Entertainment; its first release was a remake of King's Quest I in August 2001[^ref-1]. In a January 2003 interview, Stacey put development at "about 18 months", from June 2001 to December 2002, and said the team had had no contact with Roberta Williams[^ref-49]. The team's December 3, 2002 designer journal entry says the game was ready to download "after over a year of nonstop hard work"[^ref-31]. According to AGD Interactive, many people regarded King's Quest II as the King's Quest game most in need of an update, since players felt the puzzles did not vary widely from the first game and the storyline was sparse[^ref-5]. Sierra had made no plans to give it an official upgrade after the commercial failure of its own SCI remake of King's Quest I[^ref-5].
 
-The team retitled the game *Romancing the Stones*: "Aside from bringing it closer to the film from which the original title was derived, the new title more accurately reflects the revamped plot"[^ref-25]. Wikipedia notes the project was meant as a "retelling" of the game, a form of fan fiction[^ref-26]. On December 10, 2003, a year after release, the group stopped using the Tierra name and became AGD Interactive[^ref-1]. In a 2006 Adventure Classic Gaming interview Britney Brimhall said the team was contacted "both by past and present employees, supporting our work, and Vivendi Universal (VU) themselves," and that "we had made it apparent from the get go that we would discontinue our project if VU decided it was inappropriate"; "luckily, this never happened and we now have permission to create these games"[^ref-39]. Wikipedia likewise describes the game as released under a fan license from Vivendi[^ref-26]. The team's own journal entry says that "after more than 2 years in the remake business" Tierra had become Anonymous Game Developers Interactive, or AGDI[^ref-32].
+The team retitled the game *Romancing the Stones*: "Aside from bringing it closer to the film from which the original title was derived, the new title more accurately reflects the revamped plot"[^ref-25]. Wikipedia notes the project was meant as a "retelling" of the game, a form of fan fiction[^ref-26]. On December 10, 2003, a year after release, the group stopped using the Tierra name and became AGD Interactive[^ref-1]. In a 2006 Adventure Classic Gaming interview Britney Brimhall said the team was contacted "both by past and present employees, supporting our work, and Vivendi Universal (VU) themselves," and that "we had made it apparent from the get go that we would discontinue our project if VU decided it was inappropriate"; "luckily, this never happened and we now have permission to create these games"[^ref-39]. Wikipedia describes the game as released under a fan license from Vivendi[^ref-26], but the permission appears to have come after the 2002 release. In October 2003 the developers told *Computer Games* that they had put up a notice telling Sierra that "if they felt the need to shut our projects down, we'd respectfully abide by their wishes"[^ref-45], and AGDI's legal page in December 2003 said its games "are not endorsed, sponsored, or affiliated with Sierra"[^ref-46]. AGDI's newsletter for version 3.0 (2009) said Activision, the new owner of Sierra's titles, would honor the outstanding agreements but would not permit "any new Sierra remakes in the future"[^ref-47]. The team's own journal entry says that "after more than 2 years in the remake business" Tierra had become Anonymous Game Developers Interactive, or AGDI[^ref-32].
 
 ### Production
 
 **Development Team**[^ref-24]
 - **Britney Brimhall** ("Anonymous Game Developer #1") – dialogue pictures and backgrounds
 - **Christopher Warren** ("Anonymous Game Developer #2") – backgrounds, animations, voice casting and scripting
-- **Daniel Stacey** – plot writer
+- **Daniel Stacey** ("Cadbury Wookie") – plot writer[^ref-48]
 - **Tom and Dianne Lewandowski** – original score
 - **Brandon Klassen** ("Relight") – opening 3D cutscene[^ref-33]
 - **John Paul Selwood, Emily Selwood and Johan Botes** – background overhaul for version 3.0
@@ -113,7 +113,7 @@ Josh Mandel also voiced Graham in Sierra's official CD-ROM full-speech versions 
 
 ### Technical Achievements
 
-The remake replaced the original's 16-color AGI graphics with 256-color graphics with a point-and-click interface, MIDI music and full voice acting, roughly in the style of King's Quest V[^ref-11][^ref-5]. AGD Interactive describes the Lewandowskis' contribution as "an absolutely breathtaking original score"[^ref-24]. AGD Interactive's published statistics for the game list 5,500 sprites, 77 inventory items and 56 characters[^ref-23]. Klassen's behind-the-scenes article says the opening cutscene was built in 3D Studio Max 4, runs just over one minute and took nearly a year to complete[^ref-33]. The v3.0 newsletter describes the update as adding refined character portraits with lip-syncing for over 1000 spoken lines and a complete narration audio track by John Bell[^ref-34]. The Adventure Game Studio database entry credits the current version with a fully narrated audio track of over 3,800 lines and lip-synced character speech portraits[^ref-29].
+The remake replaced the original's 16-color AGI graphics with 256-color graphics with a point-and-click interface, MIDI music and, from version 2.0, full voice acting, roughly in the style of King's Quest V[^ref-11][^ref-5]. AGD Interactive describes the Lewandowskis' contribution as "an absolutely breathtaking original score"[^ref-24]. AGD Interactive's published statistics for the game list 5,500 sprites, 77 inventory items and 56 characters[^ref-23]. The manual counts about 140 screens, half of them entirely original, and around thirty speaking characters, and says all 185 points of the original game are still there; Stacey's screenplay ran to more than 300 pages[^ref-48]. Klassen's behind-the-scenes article says the opening cutscene was built in 3D Studio Max 4, runs just over one minute and took nearly a year to complete[^ref-33]. The v3.0 newsletter describes the update as adding refined character portraits with lip-syncing for over 1000 spoken lines and a complete narration audio track by John Bell[^ref-34]. The Adventure Game Studio database entry credits the current version with a fully narrated audio track of over 3,800 lines and lip-synced character speech portraits[^ref-29].
 
 ### Technical Specifications
 
@@ -132,7 +132,7 @@ The remake replaced the original's 16-color AGI graphics with 256-color graphics
 | 3.0 | March 14, 2009 | Windows | Enhanced Edition: music and speech packs included, redrawn backgrounds, narration[^ref-23][^ref-24] |
 | 3.1 | September 1, 2010 | Windows, Mac | First Mac release; minor bug fixes[^ref-23] |
 
-Wikipedia lists later builds 3.1b and 3.1c without dates[^ref-26]. Saved games from earlier versions are not compatible with version 3.1, and the release no longer supports translation packs[^ref-3].
+Wikipedia calls the September 2010 release 3.1a and lists later builds 3.1b and 3.1c without dates[^ref-26]. ScummVM's wiki rates version 3.1 "Good", with small graphical artifacts during the introduction[^ref-50]. AGDI's download page warns that saved games from earlier versions are not compatible with version 3.1 (it says "King's Quest I remake", apparently a slip), and the release no longer supports translation packs[^ref-3].
 
 ### Easter Eggs and Trivia
 
@@ -145,7 +145,7 @@ Wikipedia lists later builds 3.1b and 3.1c without dates[^ref-26]. Saved games f
 
 ### Sales and Commercial Impact
 
-As a freeware project, Romancing the Stones generated no direct revenue; AGD Interactive reported more than 510,400 downloads by September 2010[^ref-23]. The team's journal records the game being downloaded 113,087 times in its first year, with the music pack at 47,771 and the speech pack at 31,614[^ref-32]. Brimhall and Warren also formed Himalaya Studios, a commercial company for original adventure games[^ref-1].
+As a freeware project, Romancing the Stones generated no direct revenue; AGD Interactive reported more than 510,400 downloads by September 2010[^ref-23]. Stacey counted about 12,800 downloads in the first three weeks[^ref-49]. The team's journal records the game being downloaded 113,087 times in its first year, with the music pack at 47,771 and the speech pack at 31,614[^ref-32]. Brimhall and Warren also formed Himalaya Studios, a commercial company for original adventure games[^ref-1].
 
 ### Collections
 
@@ -216,3 +216,10 @@ AGD Interactive's *King's Quest III Redux* (2011) continues the non-canon plot a
 [^ref-41]: [Adventure Gamers – King's Quest II: Romancing the Stones review, by Shuva Raha, page 1](https://web.archive.org/web/20110505061224/http://www.adventuregamers.com/article/id,1300) – May 2, 2011 (Wayback copy, May 5, 2011)
 [^ref-42]: [Adventure Gamers – King's Quest II: Romancing the Stones review, by Shuva Raha, page 2](https://web.archive.org/web/20110505061224/http://www.adventuregamers.com/article/id,1300/p,2) – conclusion (Wayback copy, May 5, 2011)
 [^ref-43]: [MobyGames – King's Quest II: Romancing the Stones, critic reviews](https://www.mobygames.com/game/8028/kings-quest-ii-romancing-the-stones/reviews/) – seven critic ratings, average 91%
+[^ref-44]: [The Inventory, No. 2 (December 2002), pp. 19-26, Internet Archive](https://archive.org/details/the-inventory-2-december-2002) – review by Dimitris Manos; Story 97, Graphics 93, Sound 91, Gameplay 85, Overall 93
+[^ref-45]: [Computer Games, October 2003, pp. 48-50 – "A Fascinating Re-Quest" by Jeff Lackey (scan on AGDI's site)](https://www.agdinteractive.com/pressmedia/pub-09.jpg) – developers on Sierra and permission
+[^ref-46]: [AGD Interactive – Legal (Wayback Machine, December 19, 2003)](https://web.archive.org/web/20031219051715/http://www.agdinteractive.com:80/legal.php) – "strictly non-commercial, and are not endorsed, sponsored, or affiliated with Sierra"
+[^ref-47]: [AGD Interactive – Newsletter 7](https://agdinteractive.com/development/newsletter7.html) – Activision and the existing Vivendi agreements; no new Sierra remakes
+[^ref-48]: [King's Quest II VGA manual, Internet Archive](https://archive.org/details/Kings_Quest_2_VGA_-_Manual) – "Written By Daniel Stacey (AKA Cadbury Wookie)"; screens, characters, points and screenplay length
+[^ref-49]: [The Inventory, No. 3 (January 2003), p. 7, Internet Archive](https://archive.org/details/inventory-3-january-2003) – interview with the Tierra team
+[^ref-50]: [ScummVM Wiki – AGS games](https://wiki.scummvm.org/index.php?title=AGS/Games) – version 3.1 Enhanced rated "Good", tested with 2.6.0pre
