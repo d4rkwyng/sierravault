@@ -10,7 +10,7 @@ series: Red Baron
 engine: 3-Space 2.0
 protagonist: WWI Fighter Pilot (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2026-12-27'
 description: Red Baron 3D is a World War I combat flight simulation developed by Dynamix
   and published by Sierra On-Line in 1998, essentially a heavily patched version of
   Red Baron II.
@@ -18,7 +18,7 @@ tags: [1990s, red-baron, sierra, simulation]
 ---
 # Red Baron 3D
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -99,7 +99,7 @@ The patch added trees and shrubs, layered cloud effects, smoke, fog and other vi
 
 | Version | Platform | Notes |
 |---------|----------|-------|
-| 1.0.7.7 ("Superpatch") | Windows | The build with 3D graphics for 3Dfx Voodoo adapters; the Wings of Honour fan site dates the massively multiplayer mode from this patch[^ref-14] |
+| 1.0.7.7 ("Superpatch") | Windows | "Recently released" on October 29, 1998[^ref-41]; the build with 3D graphics for 3Dfx Voodoo adapters; the Wings of Honour fan site dates the massively multiplayer mode from this patch[^ref-14] |
 | 1.0.7.8 | Windows | Lets game servers be seen from within the game interface; applies only to version 1.0.7.7[^ref-1]. MobyGames lists a v1.078 patch described as fixing a problem that made server access unstable[^ref-2] |
 | Server Update | Windows | Lets a system act as a dedicated server for multiplayer[^ref-1] |
 | Sound fix (RB3DSoundFix) | Windows | Turns the game's sound on[^ref-1] |
@@ -107,7 +107,7 @@ The patch added trees and shrubs, layered cloud effects, smoke, fog and other vi
 
 ## Legacy
 
-Red Baron 3D continued a series that began with the 1990 Red Baron, which Computer Gaming World named its 1991 Simulation of the Year[^ref-38], inducted into its Hall of Fame in 1993[^ref-39] and ranked #4 on its 1996 list of the best games of all time[^ref-37]; Wikipedia summarises the same honours[^ref-32], and TV Tropes notes the 1991 award and its place among the best games of all time[^ref-24]. Red Baron 3D was nominated for "Simulation of the Year" at GameSpot's Best & Worst of 1998 Awards[^ref-36][^ref-5][^ref-1]; European Air War won the award[^ref-5][^ref-1]. Red Baron 3D and the 1990 original are still sold together as the Red Baron Pack on Steam and GOG[^ref-28][^ref-29]. Steam lists Mad Otter Games as the pack's developer and publisher, GOG lists its company as "Dynamix / Mad Otter Games", and GOG's notice states that Red Baron, Red Baron II and Red Baron 3D are registered trademarks of Mad Otter Games, Inc.[^ref-28][^ref-29]
+Red Baron 3D continued a series that began with the 1990 Red Baron, which Computer Gaming World named its 1991 Simulation of the Year[^ref-38], inducted into its Hall of Fame in 1993[^ref-39] and ranked #4 on its 1996 list of the best games of all time[^ref-37]; Wikipedia summarises the same honours[^ref-32], and TV Tropes notes the 1991 award and its place among the best games of all time[^ref-24]. Red Baron 3D was nominated for "Simulation of the Year" at GameSpot's Best & Worst of 1998 Awards[^ref-36][^ref-5][^ref-1]; European Air War won the award[^ref-40]. Red Baron 3D and the 1990 original are still sold together as the Red Baron Pack on Steam and GOG[^ref-28][^ref-29]. Steam lists Mad Otter Games as the pack's developer and publisher, GOG lists its company as "Dynamix / Mad Otter Games", and GOG's notice states that Red Baron, Red Baron II and Red Baron 3D are registered trademarks of Mad Otter Games, Inc.[^ref-28][^ref-29]
 
 ### Community and Modding
 
@@ -169,7 +169,9 @@ The game's manual pairs gameplay instructions with a historical section[^ref-28]
 [^ref-33]: [Sierra Chest - 3-Space engine (Web Archive, 2019)](https://web.archive.org/web/20190512155308/http://sierrachest.com/index.php?a=engines&id=30) – Engine list: "3-Space 2.0 - Red Baron II - Red Baron 3D"
 [^ref-34]: [Orlando Sentinel Online via The Cincinnati Enquirer - D. Ian Hopper, "Dynamix makes good" (Web Archive)](https://web.archive.org/web/20010428145351/http://www.cincinnati.com/freetime/games/reviews/hopper/redbaron.html) – Red Baron 3D review, 3.5 stars out of 4
 [^ref-35]: [The Adrenaline Vault - Red Baron 3D review, Craig Miller (Web Archive)](https://web.archive.org/web/20050405095215/http://avault.com/reviews/review_temp.asp?game=rb3d&page=1) – Review dated October 27, 1998
-[^ref-36]: [GameSpot's Best and Worst of 1998 - Simulation of the Year nominees (Web Archive)](https://web.archive.org/web/20001003072542/http://www.gamespot.com/features/awards1998/genre6.html) – Lists Red Baron 3D among the nominees; does not name the winner
+[^ref-36]: [GameSpot's Best and Worst of 1998 - Simulation of the Year nominees (Web Archive)](https://web.archive.org/web/20001003072542/http://www.gamespot.com/features/awards1998/genre6.html) – Lists Red Baron 3D among the nominees
 [^ref-37]: [Computer Gaming World #148 (November 1996), "The Top 150 Games"](https://archive.org/details/Computer_Gaming_World_Issue_148) – Entry "4. Red Baron, Sierra, 1990"
 [^ref-38]: [Computer Gaming World #88 (November 1991), Game of the Year awards](https://archive.org/details/Computer_Gaming_World_Issue_88) – Red Baron from Sierra/Dynamix (Damon Slye) named Simulation of the Year
 [^ref-39]: [Computer Gaming World #106 (May 1993), Hall of Fame](https://archive.org/details/Computer_Gaming_World_Issue_106) – Red Baron (Dynamix, 1990) welcomed into the CGW Hall of Fame
+[^ref-40]: [GameSpot Best & Worst of 1998 – simulation winner (Archive.org)](https://web.archive.org/web/20001025164036/http://gamespot.com:80/features/awards1998/genre6b.html) – European Air War
+[^ref-41]: [CD Mag – Red Baron 3D Announcement (Archive.org)](https://web.archive.org/web/20030710225317/http://www.cdmag.com/articles/015/054/rb2.html) – posted October 29, 1998
