@@ -1,11 +1,11 @@
 ---
 title: "Fan Remake Projects"
 type: guide
-last_updated: '2026-12-24'
+last_updated: '2026-12-27'
 ---
 # Fan Remake Projects
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 When Sierra Entertainment stopped making classic adventure games, the fan community stepped in. These dedicated groups have spent decades creating faithful VGA remakes, enhanced editions, and spiritual successors to Sierra's beloved franchises; the fan remakes themselves are free downloads.
 
@@ -135,6 +135,15 @@ Multiple teams have created Space Quest fan games over the years:
 - King's Quest IV Retold was made by DrSlash and released as freeware in May 2021[^ref-28][^ref-20]
 - November 2025: Magic Quest Entertainment (with Jorge Pecador) released a VGA + Talkie version "patched with 256 colored graphics and voices", made "by courtesy of Dr Slash… and with his blessing"; Download: [AGS Forums](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/)[^ref-20]
 - Separate from Infamous Adventures' KQ4 remake project, though MQE's 2025 graphics draw on unfinished KQ4 projects, with support from Infamous Quests' Steven Alexander[^ref-20]
+
+### Leisure Suit Larry for the Commodore 64 (RetroBytes)
+
+**Website:** [itch.io page](https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards)
+
+- **2026** — *Leisure Suit Larry in the Land of the Lounge Lizards* (C64) — Original: [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards]], Status: Released December 25, 2026[^ref-53][^ref-54]
+- A free, unofficial port with graphics reworked for the C64, SID music and some changed puzzles; players type commands as in the 1987 original[^ref-53]
+- Runs on a Commodore 64, a C128 in C64 mode, a C64 Ultimate or the VICE emulator, with five save slots[^ref-53]
+- Generation Amiga reports that it uses the team's own engine, not Sierra's AGI, and took about 31 months[^ref-54]
 
 ---
 
@@ -327,3 +336,5 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-50]: [GOG – Gray Matter (former store address)](https://www.gog.com/en/game/gray_matter) — redirects to the general games catalogue (December 2026)
 [^ref-51]: [Wikipedia – Gobliiins](https://en.wikipedia.org/wiki/Gobliiins) — series infobox: artist Pierre Gilhodes, creator Muriel Tramis
 [^ref-52]: [AGDI forum – King's Quest I Remake v4.2 Release Candidate 1](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) — "Available for Testing," July 21, 2024
+[^ref-53]: [RetroBytes – Leisure Suit Larry in the Land of the Lounge Lizards (itch.io)](https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards) — "We reworked the graphics for the C64 and handed the SID over for the music and sound effects"
+[^ref-54]: [Generation Amiga – Leisure Suit Larry in the Land of the Lounge Lizards arrives on the C64 (December 27, 2026)](https://www.generationamiga.com/2026/12/27/leisure-suit-larry-in-the-land-of-the-lounge-lizards-arrives-on-the-c64/) — engine, development time

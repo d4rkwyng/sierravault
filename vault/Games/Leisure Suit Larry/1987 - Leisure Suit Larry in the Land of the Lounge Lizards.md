@@ -10,13 +10,13 @@ series: Leisure Suit Larry
 engine: AGI
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-08'
+last_updated: '2026-12-27'
 description: 'Sierra On-Line''s 1987 AGI adventure, Al Lowe''s comedic remake of the text game Softporn Adventure, in which Larry Laffer tries to lose his virginity in the neon city of Lost Wages, Nevada.'
 tags: [1980s, adventure, agi, al-lowe, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry in the Land of the Lounge Lizards
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -173,6 +173,8 @@ The franchise would go on to span multiple sequels, and Sierra co-founder Ken Wi
 
 An essay in the anthology *Critical Hits* described the series as a "profoundly lonely" representation of American masculinity[^ref-35]. Other modern coverage has been harsher: Metro's May 2025 report on the series being delisted from Steam called it a "super sexist" franchise[^ref-36].
 
+On December 25, 2026, RetroBytes released a free, unofficial version for the Commodore 64, with reworked graphics, SID music and what its makers call "a few liberties with the puzzles"[^ref-48][^ref-49].
+
 ### Collections
 
 The game was bundled in several compilations, among them *3-D Animated Adventure Games Starter Pack*, *Leisure Suit Larry Collection*, *Leisure Suit Larry Triple Pack*, *Leisure Suit Larry: Ultimate Pleasure Pack* and *Leisure Suit Larry's Greatest Hits and Misses!*[^ref-45]. PCGamingWiki notes a Polish localisation in the retail *Greatest Hits & Misses!* collection and a Spanish translation, VGA version only, in the *Ultimate Pleasure Pack*[^ref-17]. The GOG.com bundle is based on the 1997 *Leisure Suit Larry: Collection Series* and contains this game (EGA and VGA versions), *Goes Looking for Love (in Several Wrong Places)*, *III*, *5* (VGA only) and *6* (VGA and SVGA CD-ROM)[^ref-17].
@@ -240,3 +242,5 @@ The game was bundled in several compilations, among them *3-D Animated Adventure
 [^ref-45]: [GameFAQs – Leisure Suit Larry in the Land of the Lounge Lizards (PC) release data](https://gamefaqs.gamespot.com/pc/565080-leisure-suit-larry-in-the-land-of-the-lounge-lizards/data) – Two US SKUs: SRL-046 (06/04/87) and SRL-117 (07/05/87); compilations list
 [^ref-46]: [Al Lowe – Clues & Cheats (LSL1 age quiz)](https://allowe.com/games/larry/tips-manuals/clues-cheats.html) – "In the original, 1987 EGA version, you can bypass the trivia quiz completely by just pressing Alt-X"
 [^ref-47]: [MobyGames – Leisure Suit Larry in the Land of the Lounge Lizards credits](https://www.mobygames.com/game/379/leisure-suit-larry-in-the-land-of-the-lounge-lizards/credits/) – Programming: Al Lowe, Ken Williams; Interpreter / Development System: Robert Eric Heitman, Chris Iden, Jeff Stephenson
+[^ref-48]: [RetroBytes – Leisure Suit Larry in the Land of the Lounge Lizards for the C64 (itch.io)](https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards) – "our take on Al Lowe's 1987 Sierra adventure"; graphics reworked, SID music, changed puzzles
+[^ref-49]: [Generation Amiga – Leisure Suit Larry in the Land of the Lounge Lizards arrives on the C64 (December 27, 2026)](https://www.generationamiga.com/2026/12/27/leisure-suit-larry-in-the-land-of-the-lounge-lizards-arrives-on-the-c64/) – release coverage

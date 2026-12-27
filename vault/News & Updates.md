@@ -1,17 +1,22 @@
 ---
 title: "News & Updates"
 type: guide
-last_updated: '2026-12-24'
+last_updated: '2026-12-27'
 ---
 # 📰 News & Updates
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 Latest releases, updates, and announcements for Sierra games and fan projects.
 
 ---
 
 ## 🔥 Q4 2026 (Oct–Dec)
+
+> [!example] Leisure Suit Larry — Free Fan-Made Commodore 64 Port
+> **December 25, 2026** — RetroBytes released a free, unofficial Commodore 64 version of [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry in the Land of the Lounge Lizards]], a game Sierra never brought to that computer. It has graphics reworked for the C64, SID music and some changed puzzles, and runs on a real machine or in an emulator.
+>
+> [RetroBytes on itch.io](https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards) · [Generation Amiga (Dec 27)](https://www.generationamiga.com/2026/12/27/leisure-suit-larry-in-the-land-of-the-lounge-lizards-arrives-on-the-c64/) · [GamersExtra](https://gamersextra.com/news/leisure-suit-larry-brings-lost-wages-to-the-commodore-64/)
 
 > [!tip] Legends of Adventure — First Screening Set for March 6, 2027
 > **December 2026** — A BackerKit update from the [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] team said the film is "entering the final stages of post-production" and will have its first in-person, private screening on March 6, 2027, for backers at the Premiere Quest tier and above, with "at least two Sierra On-Line 'legends'" attending.
