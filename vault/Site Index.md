@@ -210,10 +210,10 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1982** — [[1982 - Lunar Leeper|Lunar Leeper]] — Last Updated: 2026-12-23
 - **1982** — [[1982 - Marauder|Marauder]] — Last Updated: 2026-12-27
 - **1982** — [[1982 - Mouskattack|Mouskattack]] — Last Updated: 2026-12-27
-- **1982** — [[1982 - Pest Patrol|Pest Patrol]] — Last Updated: 2026-12-25
+- **1982** — [[1982 - Pest Patrol|Pest Patrol]] — Last Updated: 2026-12-27
 - **1983** — [[1983 - Apple Cider Spider|Apple Cider Spider]] — Last Updated: 2026-12-04
 - **1983** — [[1983 - Aquatron|Aquatron]] — Last Updated: 2026-12-22
-- **1983** — [[1983 - Mine Shaft|Mine Shaft]] — Last Updated: 2026-12-25
+- **1983** — [[1983 - Mine Shaft|Mine Shaft]] — Last Updated: 2026-12-27
 - **1983** — [[1983 - Mr. Cool|Mr. Cool]] — Last Updated: 2026-12-10
 - **1983** — [[1983 - Sammy Lightfoot|Sammy Lightfoot]] — Last Updated: 2026-12-22
 - **1983** — [[1983 - WallWar|WallWar]] — Last Updated: 2026-12-26
@@ -354,7 +354,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1992 - Front Page Sports Football 92|Front Page Sports: Football]] — Last Updated: 2026-12-06
 - **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports Football Pro]] — Last Updated: 2026-12-06
 - **1994** — [[1994 - Front Page Sports - Baseball Pro|Front Page Sports: Baseball '94]] — Last Updated: 2026-12-25
-- **1994** — [[1994 - Front Page Sports - Football Pro '95|Front Page Sports: Football Pro '95]] — Last Updated: 2026-12-05
+- **1994** — [[1994 - Front Page Sports - Football Pro '95|Front Page Sports: Football Pro '95]] — Last Updated: 2026-12-27
 - **1995** — [[1995 - Front Page Sports - Football Pro '96|Front Page Sports Football Pro '96]] — Last Updated: 2026-11-12
 - **1996** — [[1996 - Front Page Sports - Football Pro '97|Front Page Sports Football Pro '97]] — Last Updated: 2026-12-22
 - **1996** — [[1996 - Front Page Sports - Baseball Pro '96|Front Page Sports: Baseball Pro '96 Season]] — Last Updated: 2026-12-21

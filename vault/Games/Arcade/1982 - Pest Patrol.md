@@ -10,14 +10,14 @@ series: Standalone
 engine: Apple II Assembly
 protagonist: None (player controls a can of insecticide)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-27'
 description: Pest Patrol is a fixed shooter written by Mark Allen and published by
   Sierra On-Line under its SierraVision label in 1982 for the Apple II.
 tags: [1980s, shooter, sierra, standalone]
 ---
 # Pest Patrol
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -121,7 +121,7 @@ The game was released in the same period as other Sierra arcade titles:[^ref-11]
 
 **1982 Sierra Arcade/Action Releases:**
 - Cannonball Blitz[^ref-11]
-- Creepy Corridors (VIC-20)[^ref-31]
+- Creepy Corridors (Apple II, on the Laf Pak disk)[^ref-31]
 - Crossfire[^ref-11]
 - Frogger (an "official" version of the arcade game)[^ref-11]
 - Jawbreaker[^ref-11]
@@ -273,7 +273,7 @@ Sierra produced numerous action games for the Apple II during the early 1980s. P
 [^ref-28]: [Wikipedia - Time Zone (video game)](https://en.wikipedia.org/wiki/Time_Zone_(video_game)) - shipped on six double-sided floppy disks, released 1982
 [^ref-29]: [Sierra On-Line product catalog (mocagh.org scan)](https://mocagh.org/sierra/sierra-catalog2.pdf) - lists "PEST PATROL APPLE Price: $29.95"
 [^ref-30]: [Wikipedia - Lunar Leeper](https://en.wikipedia.org/wiki/Lunar_Leeper) - horizontally scrolling shooter by Chuck Bueche, SierraVision label, 1982
-[^ref-31]: [Eli's Software Encyclopedia - Category:1982 Sierra](https://elisoftware.org/wiki/Category:1982_Sierra) - 1982 Sierra releases including Creepy Corridors (VIC-20) and Pest Patrol
+[^ref-31]: [Eli's Software Encyclopedia - Category:1982 Sierra](https://elisoftware.org/wiki/Category:1982_Sierra) - 1982 Sierra releases including Laf Pak (Apple II) and Pest Patrol
 [^ref-32]: [Softalk, October 1982 (Internet Archive)](https://archive.org/details/softalkv3n02oct1982) - Pest Patrol software review, pp. 149-150, and new-products listing: forty levels, first twenty-nine selectable with the plus key, seventy-seven practice cans, six pest types, $34.95
 [^ref-33]: [Softalk, November 1982 (Internet Archive)](https://archive.org/details/softalkv3n03nov1982) - new-products listing: "Pest Patrol. Allen." Sierra On-Line, $34.95, 10/82
 [^ref-34]: [Sierra On-Line software catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) - SierraVision section: Pest Patrol blurb, "the 40 levels"; system requirements chart, p. 10

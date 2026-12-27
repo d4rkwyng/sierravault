@@ -10,7 +10,7 @@ series: None
 engine: Unknown
 protagonist: None (player-controlled mine cart)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-27'
 description: Mine Shaft is a maze action game developed by Sierra On-Line for IBM
   and released as one of the four launch cartridges for the IBM PCjr entry model.
   The player steers a mine cart collecting diamonds while shooting runaway mining robots.
@@ -18,11 +18,11 @@ tags: [1980s, sierra]
 ---
 # Mine Shaft
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
-Mine Shaft is a maze action game developed by [[Sierra On-Line]] for IBM, which sold it as a $35 ROM cartridge for the IBM PCjr[^ref-18][^ref-20][^ref-21][^ref-31]. It was one of the four action cartridges IBM announced for the PCjr entry model, alongside Sierra's Crossfire and two non-Sierra titles, Mouser (developed by Gebelli Software) and ScubaVenture[^ref-20][^ref-21][^ref-23]. IBM's copyright registrations give December 1, 1983 as the date of first publication[^ref-40], though sources differ on when the game reached buyers. *PC Magazine* (24 January 1984) named Mine Shaft among game products "represented by finished products at the November PCjr announcement" (1983)[^ref-26]. *InfoWorld* (20 February 1984) reported that IBM had been shipping the PCjr to dealers since 13 January and that four game cartridges, including Mine Shaft, were released, though it also said initial supplies would be limited and dealers had no PCjrs to take home[^ref-30]. Sierra Chest gives 1984-01-01[^ref-3], while Retro365 says March 1984, when the PCjr became available[^ref-24]. MobyGames credits the programming to John Redekopp[^ref-1].
+Mine Shaft is a maze action game developed by [[Sierra On-Line]] for IBM, which sold it as a $35 ROM cartridge for the IBM PCjr[^ref-18][^ref-20][^ref-21][^ref-31]. It was one of the four action cartridges IBM announced for the PCjr entry model, alongside Sierra's Crossfire and two non-Sierra titles, Mouser (developed by Gebelli Software) and ScubaVenture[^ref-20][^ref-21][^ref-23]. IBM's copyright registrations give December 1, 1983 as the date of first publication[^ref-40], though sources differ on when the game reached buyers. *PC Magazine* (24 January 1984) said Sierra and three other firms IBM had approached "were represented by finished products at the November PCjr announcement" (1983), and named Mine Shaft as one of Sierra's two cartridges[^ref-26]. *InfoWorld* (20 February 1984) reported that IBM had been shipping the PCjr to dealers since 13 January and that four game cartridges, including Mine Shaft, were released, though it also said initial supplies would be limited and dealers had no PCjrs to take home[^ref-30]. Sierra Chest gives 1984-01-01[^ref-3], while Retro365 says March 1984, when the PCjr became available[^ref-24]. MobyGames credits the programming to John Redekopp[^ref-1].
 
 The player steers a mining car through a network of tunnels, collecting diamonds while shooting the mine's robots, which have gone haywire[^ref-1][^ref-18][^ref-20]. *PCjr Magazine* reviewed it at launch and called it "yet another variation of Pac Man"[^ref-18]. *PC Magazine* (24 January 1984) described it as "a version of Creepy Corridors"[^ref-26], and Retro365 says it was John Redekopp's PCjr port of Chuck Bueche's Apple II game *[[1982 - Creepy Corridors|Creepy Corridors]]*[^ref-24].
 
@@ -108,7 +108,7 @@ Nerdly Pleasures notes that Sierra's PCjr games "do not really support more than
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | *Creepy Corridors* (original) | 1982 | Apple II | Chuck Bueche's game, on the four-game *Laf Pak* disk, advertised as "available now" in *Softline*, May 1982[^ref-38][^ref-36][^ref-24] |
-| PCjr cartridge | December 1, 1983 (registered publication date)[^ref-40] | IBM PCjr | Named by *PC Magazine* as one of Sierra's two PCjr ROM cartridges, "both of which are available for other computers"; it was among the games "represented by finished products" at the November 1983 PCjr announcement[^ref-26] |
+| PCjr cartridge | December 1, 1983 (registered publication date)[^ref-40] | IBM PCjr | Named by *PC Magazine* as one of Sierra's two PCjr ROM cartridges, "both of which are available for other computers"[^ref-26] |
 | PCjr cartridge (shipping) | From January 1984 | IBM PCjr | IBM shipping the PCjr to dealers from 13 January; Mine Shaft among the four game cartridges released[^ref-30] |
 | Apple II | 1983 | Apple II | MobyGames lists a 1983 Apple II release published and developed by Sierra On-Line, Inc.[^ref-1][^ref-39]; *PeaNut* describes the Apple original as part of a four-game disk[^ref-33] |
 | PC Booter | 1983 | PC Booter | MobyGames lists a 1983 PC Booter release published by IBM and developed by Sierra On-Line, Inc.[^ref-1][^ref-39] |
@@ -179,7 +179,7 @@ Critics at launch found the game competent but derivative. *PCjr Magazine* judge
 [^ref-23]: [PCjr Magazine Vol. 1 No. 2 (March 1984) – software capsule reviews](https://archive.org/details/pcjr-magazine-1984-volume-1) – "A tougher variation of Pac Man that lets you shoot back"
 [^ref-24]: [Retro365 – Bits from my personal collection: Creepy Corridors](https://retro365.blog/2022/09/19/bits-from-my-personal-collection-creepy-corridors/) – Creepy Corridors ported by John Redekopp as Mine Shaft; PCjr availability 1984
 [^ref-25]: [MobyGames – Mine Shaft tech specs](https://www.mobygames.com/game/79/mine-shaft/specs/) – Intel 8088/8086, 64 KB, PCjr cartridge, Tandy/PCjr video, PC speaker, keyboard, analog joystick
-[^ref-26]: [PC Magazine, January 24, 1984, pp. 142-143](https://archive.org/details/pc_magazine-1984_01_24) – Sierra developed Crossfire and Mine Shaft ROM cartridges; "Mine Shaft is a version of Creepy Corridors"; products "represented by finished products at the November PCjr announcement"
+[^ref-26]: [PC Magazine, January 24, 1984, pp. 142-143](https://archive.org/details/pc_magazine-1984_01_24) – Sierra developed Crossfire and Mine Shaft ROM cartridges; "Mine Shaft is a version of Creepy Corridors"; the four firms "represented by finished products at the November PCjr announcement"
 [^ref-27]: [IBM Service for Consultants, December 1983 – Machines](https://archive.org/details/bitsavers_ibmserviceceForConsultants198312Complete14Machines_100163051) – "Mine Shaft Cartridge (#4092)" catalogue entry: mining car, diamonds, runaway robot miners, next level after clearing all diamonds or all robots
 [^ref-29]: [IBM, The Guide (Fall 1983 – Winter 1984), pp. 106-107](https://archive.org/details/ibm-the-guide-fall-83-winter-84) – Mine Shaft premise (flood, runaway robot miners); program cartridge; PCjr with at least 64 KB
 [^ref-30]: [InfoWorld, February 20, 1984](https://archive.org/details/bub_gb_hS4EAAAAMBAJ) – PCjr shipping to dealers since January 13; four game cartridges released: Mouser, Scuba Venture, Mine Shaft and Crossfire; limited supplies
