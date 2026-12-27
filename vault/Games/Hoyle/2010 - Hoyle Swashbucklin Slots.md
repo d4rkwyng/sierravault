@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-27'
 description: Hoyle Swashbucklin' Slots is a pirate-themed slot machine game published
   by Encore Software in 2010 for Windows PC and Macintosh, with iOS versions following
   in 2011, under the Hoyle brand.
@@ -18,7 +18,7 @@ tags: [2010s, hoyle, sierra]
 ---
 # Hoyle Swashbucklin' Slots
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -87,7 +87,7 @@ On GameFAQs, the PC version carries a user rating of "Great" (5 ratings), a diff
 
 ### Origins
 
-The Hoyle name entered computer games with Sierra On-Line's Hoyle's Official Book of Games series, which began in 1989[^ref-14]. Its Hoyle Casino spin-off series was developed and published by Sierra Entertainment from 1996 to 2003 and by Encore, Inc. from 2005 to 2016[^ref-3]. Wikipedia lists Hoyle Swashbucklin' Slots (dated 2010) among the Hoyle Casino spin-offs, and records a compilation, Hoyle Casino Games [2010], that "includes Hoyle Casino Games (2009), Hoyle Slots (2009) and Hoyle Swashbucklin' Slots (2010)"[^ref-3]. On Encore's website the game sat in the "Hoyle Games 2011" category alongside Hoyle Card Games 2011, Hoyle Casino 2011, Hoyle Puzzle & Board Games 2011 and Hoyle Slots 2011[^ref-25].
+The Hoyle name entered computer games with Sierra On-Line's Hoyle's Official Book of Games series, which began in 1989[^ref-14]. Its Hoyle Casino spin-off series was begun by Sierra in 1996, continued by it until December 2004[^ref-31][^ref-32], and published by Encore from 2005 to 2016[^ref-3]. Wikipedia lists Hoyle Swashbucklin' Slots (dated 2010) among the Hoyle Casino spin-offs, and records a compilation, Hoyle Casino Games [2010], that "includes Hoyle Casino Games (2009), Hoyle Slots (2009) and Hoyle Swashbucklin' Slots (2010)"[^ref-3]. On Encore's website the game sat in the "Hoyle Games 2011" category alongside Hoyle Card Games 2011, Hoyle Casino 2011, Hoyle Puzzle & Board Games 2011 and Hoyle Slots 2011[^ref-25].
 
 ### Production
 
@@ -241,3 +241,5 @@ With no critic reviews on record[^ref-5] and only a handful of GameFAQs user rat
 [^ref-28]: [GameFAQs – Hoyle Swashbucklin' Slots Release Data](https://gamefaqs.gamespot.com/pc/625642-hoyle-swashbucklin-slots/data) – iOS 02/15/11, iOS HD 02/26/11 (both 12+), PC 03/29/11 (T)
 [^ref-29]: [Redump – Hoyle Swashbucklin' Slots 2011 (USA)](http://redump.org/disc/132526/) – PC/Mac hybrid DVD-5, serial 21360-DVD v1.0, volume created 2010-08-12; tracks marked "Dumped from original media" (single dump), ring code and PVD marked "Has to be confirmed"
 [^ref-30]: [MacGameStore – Hoyle Swashbucklin' Slots](https://www.macgamestore.com/product/1579/Hoyle-Swashbucklin-Slots/) – still sold, $19.95, release date 10/14/2010, Intel Mac, OS 10.5.8 minimum, not compatible with macOS 10.15+
+[^ref-31]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
+[^ref-32]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"

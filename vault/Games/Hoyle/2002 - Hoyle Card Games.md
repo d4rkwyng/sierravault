@@ -10,14 +10,14 @@ series: Hoyle Card Games
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-27'
 description: Fifth release of Sierra's Hoyle Card Games, shipped autumn 2001 as a hybrid
   PC/Mac CD that added Skat and Tarot and bundled Palm OS solitaire.
 tags: [2000s, hoyle-card-games, sierra]
 ---
 # Hoyle Card Games 2002
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -104,7 +104,7 @@ Today Amazon India shows 4.2 out of 5 stars from 4 global ratings.[^ref-4] GameF
 ## Development
 
 ### Origins
-The Hoyle series began in 1989 with Hoyle's Official Book of Games and was initially developed and published by Sierra On-Line. Sierra Entertainment developed and published the series from 1996 to 2003.[^ref-13]
+The Hoyle series began in 1989 with Hoyle's Official Book of Games and was initially developed and published by Sierra On-Line. Sierra continued it until December 2004, when its owner Vivendi sold the Hoyle line to Encore.[^ref-34][^ref-35]
 
 ### Production
 Hoyle Card Games 2002 was one of five titles in Sierra's 2002 Hoyle line, alongside Hoyle Casino 2002, Hoyle Board Games 2002, Hoyle Word Games 2002 and Hoyle Kids Games 2002. All shipped as hybrid PC/Mac CD-ROMs, and every title except Kids Games sold for US$29.95.[^ref-3] The main new feature for the card games edition was the Hoyle International Game Section, which added Skat and Tarot.[^ref-21][^ref-3][^ref-24]
@@ -158,7 +158,7 @@ Note: Contemporary sources place the release in autumn 2001; "2002" is part of t
 ## Legacy
 
 ### Publisher Transition
-Sierra Entertainment published the Hoyle series from 1996 through 2003. Encore took over publishing from 2005 to 2016.[^ref-13] Encore Software developed Hoyle Card Games 2005 (published by VU Games), and Freeverse developed Hoyle Card Games 2009 for publisher Encore.[^ref-11][^ref-15]
+Encore published the Hoyle series from 2005 to 2016.[^ref-13] Encore Software developed Hoyle Card Games 2005 (published by VU Games), and Freeverse developed Hoyle Card Games 2009 for publisher Encore.[^ref-11][^ref-15]
 
 ### Digital Distribution
 A later, different product, *Hoyle Official Card Games*, came to Steam on November 18, 2015; the store page is now unlisted at the publisher's request[^ref-33]. Its developers called it "our very first release in the Hoyle Series on Steam" and noted that "Hoyle Bucks are no longer part of the game."[^ref-8] One Steam user wrote that its "graphics and interface haven't changed a bit from Hoyle Card Games 2002/2003."[^ref-8]
@@ -263,3 +263,5 @@ The wider Hoyle series also reached the Dreamcast.[^ref-13] A separate Game Boy 
 [^ref-31]: [Jefklak's Codex – Hoyle Card Games (2002 Edition) (22 Aug 2025)](https://jefklakscodex.com/games/pc/hoyle-card-games-2002/) – personal-blog retrospective (opinion only): nothing special, music, Internet play no longer works
 [^ref-32]: [The Sierra Chest – Hoyle Card Games 5 (2001) (Wayback, 30 Apr 2023)](https://web.archive.org/web/20230430175923/http://sierrachest.com/index.php?a=games&id=807&title=hoyle-card-games-5&fld=general) – database record: first release 2001-09-25, developer Sierra On-Line, platforms IBM PC and Macintosh
 [^ref-33]: [Steam – Hoyle Official Card Games](https://store.steampowered.com/app/397420/) – release date Nov 18, 2015; unlisted on the Steam store at the publisher's request
+[^ref-34]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
+[^ref-35]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"

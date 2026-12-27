@@ -10,7 +10,7 @@ series: Hoyle Casino
 engine: Proprietary
 protagonist: ''
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-27'
 description: Hoyle Official Casino Games Collection is a 2016 Encore compilation of
   over 20 casino games for Windows and macOS, the last Hoyle-branded edition in
   the Hoyle Casino series that Sierra began in 1996; it was re-released in December
@@ -19,7 +19,7 @@ tags: [2010s, hoyle-casino, sierra]
 ---
 # Hoyle Official Casino Games Collection
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -96,7 +96,7 @@ The original Steam listing is unlisted at the publisher's request, and PCGamingW
 
 The Hoyle Casino series began in 1996 as a spin-off of the *Hoyle's Official Book of Games* series developed and published by Sierra[^ref-1]; the first *Hoyle's Official Book of Games* volume dates to 1989[^ref-5].
 
-Sierra Entertainment developed and published the Hoyle Casino series from 1996 through 2003, establishing the franchise's core gameplay of virtual casino gambling with player profiles and virtual money[^ref-1]. In North America, *Hoyle Casino 2000* sold 230,365 units and earned $6.15 million from January through October 2000, according to PC Data[^ref-1].
+Sierra began the Hoyle Casino series in 1996, establishing its core gameplay of virtual casino gambling with player profiles and virtual money[^ref-1]. It released an edition as late as December 2004, the month Vivendi sold the Hoyle line to Encore[^ref-33][^ref-34]. In North America, *Hoyle Casino 2000* sold 230,365 units and earned $6.15 million from January through October 2000, according to PC Data[^ref-1].
 
 ### Production
 
@@ -327,3 +327,5 @@ Hoyle Official Casino Games Collection is the latest game in a series that began
 [^ref-30]: [Steam Community – "Wil be there some slots?" (Hoyle Official Casino Games General Discussions, October 16, 2016)](https://steamcommunity.com/app/532950/discussions/0/341537671987494746/) – player asks about slots; reply by sailorbear510: "we do have some new Casino games that were never part of a previous Hoyle game"
 [^ref-31]: [Steam Community – "Can I turn off the other players?" (Hoyle Official Casino Games General Discussions, January 1, 2018)](https://steamcommunity.com/app/532950/discussions/0/1620599015911637667/) – reply by HanSoloEater (February 1, 2018): "There is a speech frequency option that will get them to stop talking if you slide it down"
 [^ref-32]: [Wikipedia – Edmond Hoyle](https://en.wikipedia.org/wiki/Edmond_Hoyle) – "English writer best known for his works on the rules and play of card games"; modern rule books carrying the "Hoyle" name
+[^ref-33]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
+[^ref-34]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"

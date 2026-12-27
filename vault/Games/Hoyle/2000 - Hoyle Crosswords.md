@@ -10,14 +10,14 @@ series: Hoyle
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-27'
 description: Hoyle Crosswords is a 2000 Windows/Macintosh crossword puzzle game from Sierra
   On-Line's Hoyle line, offering 500 puzzles across five skill levels.
 tags: [2000s, hoyle, puzzle, sierra]
 ---
 # Hoyle Crosswords
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -113,7 +113,7 @@ No sales figures for Hoyle Crosswords have been found. In mid-2001 Gateway's PC 
 
 ### Series Context
 
-Sierra published the Hoyle series through 2003, after which Encore took over publishing from 2005 to 2016[^ref-13][^ref-14]. Later Hoyle compilations again included crosswords: GameFAQs describes Hoyle Puzzle & Board Games 2007 as featuring "puzzle classics like Sudoku, Kakuro and Crosswords"[^ref-11].
+Sierra published Hoyle games until December 2004, when Vivendi sold the line to Encore[^ref-27][^ref-28], which published the series from 2005 to 2016[^ref-13][^ref-14]. Later Hoyle compilations again included crosswords: GameFAQs describes Hoyle Puzzle & Board Games 2007 as featuring "puzzle classics like Sudoku, Kakuro and Crosswords"[^ref-11].
 
 ## Downloads
 
@@ -218,3 +218,5 @@ Sierra published the Hoyle series through 2003, after which Encore took over pub
 [^ref-25]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – 1998 split into five sub-brands; Sierra Attractions "for casual games such as poker", composed of Berkeley Systems; label 1998–2001
 
 [^ref-26]: [Game Over Online – The New York Times Crossword Puzzles review](http://web.archive.org/web/2012/http://www.game-over.com/review/may2000/newyork/index.html) – Nicky Dimes, May 2000; "a little over a month ago when Sierra released their word puzzle title, Hoyle Crosswords"; "Both are budget titles"
+[^ref-27]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
+[^ref-28]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"

@@ -69,11 +69,11 @@ Amazon's listing shows an average of 3.6 out of 5 stars from 44 global ratings; 
 
 ### Technical Criticisms
 
-In an Inside Mac Games forum thread, a player reported that the same cards and outcomes recurred after restarting the game. Another poster suggested the developers "didn't seed the RNG properly." The first player concluded that "your winning or losing is preordained at the start of the hand/game and no amount of thought or strategy is going to change that."[^ref-4] One of the porting developers explained in the same thread that "The window sizes are fixed due to the sprite artwork."[^ref-4]
+In an Inside Mac Games forum thread, a player who had repeatedly deleted, reinstalled and restored the game's files reported that "history kept repeating itself", with the same cards and outcomes each time. Another poster suggested the developers "didn't seed the RNG properly." The first player concluded that "your winning or losing is preordained at the start of the hand/game and no amount of thought or strategy is going to change that."[^ref-4] One of the porting developers explained in the same thread that "The window sizes are fixed due to the sprite artwork."[^ref-4]
 
 ### Modern Assessment
 
-Major gaming publications appear not to have reviewed the game: IGN lists it as "NR" (Not Rated), and Metacritic's page shows no critic reviews or user scores.[^ref-9][^ref-7]
+Neither IGN nor Metacritic records a critic review of the game: IGN lists it as "NR" (Not Rated), and Metacritic's page shows no critic reviews or user scores.[^ref-9][^ref-7]
 
 **Aggregate Scores:**
 - **Impulse Gamer:** 7.2[^ref-23]
@@ -86,7 +86,7 @@ Major gaming publications appear not to have reviewed the game: IGN lists it as 
 
 ### Origins
 
-Sierra Entertainment developed and published the Hoyle Casino series from 1996 through 2003, as part of the broader Hoyle's Official Book of Games series.[^ref-5][^ref-25] The games are set in virtual Las Vegas casinos where players wager virtual money.[^ref-5] Encore took over developing and publishing the series, which it handled from 2005 through 2016.[^ref-5]
+The Hoyle Casino series began at Sierra in 1996, as part of the broader Hoyle's Official Book of Games series.[^ref-5][^ref-25] Wikipedia ends Sierra's run in 2003, but GameSpy lists a further Sierra edition, *Hoyle Casino 2005*, released on December 1, 2004.[^ref-5][^ref-38] Later that month Vivendi sold its Hoyle software line to Encore.[^ref-39] The games are set in virtual Las Vegas casinos where players wager virtual money.[^ref-5] Encore published the series from 2005 through 2016.[^ref-5]
 
 ### Production
 
@@ -106,7 +106,7 @@ Hoyle Casino 2008 shipped Windows and Mac OS X versions on a single DVD.[^ref-4]
 - **Display:** 640 x 480 at 16-bit color
 - **Media:** DVD-ROM drive
 
-The requirements quoted in the Inside Mac Games forum are lower: a Pentium 266 MHz, 16 MB RAM (64 MB for XP) and an 800x600 16-bit display.[^ref-4]
+The disc's own readme (August 1, 2007) gives the same figures and also requires Microsoft .NET Framework 2.0.[^ref-40]
 
 **Macintosh Requirements:**[^ref-2][^ref-4][^ref-8]
 - **Operating System:** Mac OS X 10.4.10 (Macworld gives 10.4.11 for the download version)
@@ -120,9 +120,9 @@ The requirements quoted in the Inside Mac Games forum are lower: a Pentium 266 M
 
 According to Wikipedia's uncited statement, the 30-second freeze after bets in the 2007 edition no longer occurs in this version.[^ref-5] Encore's support forum announced patches for the PC version on December 6, 2007: one for the DVD and two for the downloaded versions.[^ref-32]
 
-The forum's advice on Windows 10 conflicts. A July 2015 post says Hoyle Casino "2008 and up" had been tested to run "without difficulty or very minor issues", but one from October 2015 lists Hoyle Casino 2008 among titles of which "some versions" will not work on Windows 10, because of SecuROM.[^ref-33][^ref-34] An October 2009 post says the game was supported on 32-bit Windows 7.[^ref-35] RoaringApps lists the Mac version as a 32-bit app, which macOS 10.15 Catalina and later cannot run.[^ref-36]
+The forum's advice on Windows 10 conflicts. A July 2015 post says Hoyle Casino "2008 and up" had been tested to run "without difficulty or very minor issues", but one from October 2015 lists Hoyle Casino 2008 among titles of which "some versions" will not work on Windows 10, because of SecuROM.[^ref-33][^ref-34] An October 2009 post says the game was supported only on 32-bit Windows 7, though it could also be installed on the 64-bit version with a "clean" install.[^ref-35]
 
-One Amazon buyer said they had not noticed that the game works only from a DVD drive.[^ref-1] The fixed window sizes limited display flexibility, and in full-screen mode the game did not run at high resolutions.[^ref-4] One forum user complained that outcomes repeated across restarts, which another user put down to an improperly seeded random number generator.[^ref-4]
+One Amazon buyer said they had not noticed that the game works only from a DVD drive.[^ref-1] The fixed window sizes limited display flexibility, and in full-screen mode the game did not run at high resolutions.[^ref-4] One forum user complained of repeating cards after restoring the game's files, which another user put down to an improperly seeded random number generator.[^ref-4]
 
 ### Easter Eggs and Trivia
 
@@ -136,7 +136,7 @@ One Amazon buyer said they had not noticed that the game works only from a DVD d
 | 2008 | September 11, 2007 | Windows, Mac | Initial release date per IGN[^ref-9] |
 | 2008 | October 1, 2007 | Windows, Mac | US release (Encore Software), ESRB T[^ref-7][^ref-20] |
 | Digital | By October 17, 2007 | Windows | Encore's store offered a 417 MB download with a 60-minute trial, $19.99[^ref-37] |
-| 2008 | April 7, 2008 | Windows, Mac | EU release (Greenstreet Games, per GameFAQs)[^ref-20] |
+| 2008 | April 7, 2008 | Windows | EU release (Greenstreet Games, per GameFAQs)[^ref-20] |
 | Digital | April 2008 | Mac | First digital download of the Mac version, via Macgamestore.com, $19.95[^ref-8]; Newegg separately notes that its download version "is only available for Windows"[^ref-2] |
 
 ## Legacy
@@ -258,5 +258,7 @@ The game is also listed in IGDB and GameFAQs.[^ref-13][^ref-20][^ref-22]
 [^ref-33]: [Encore support forum – Windows 10 Compatibility (July 31, 2015)](https://forums.encoreusa.com/t/1267) – "Hoyle Casino (2008 and up)"
 [^ref-34]: [Encore support forum – SecurRom and Windows 10 (October 7, 2015)](https://forums.encoreusa.com/t/1201) – "any product where we use 'SecurROM' protection will not work on Windows 10"
 [^ref-35]: [Encore support forum – Windows 7 Support for Hoyle Casino 2008! (October 26, 2009)](https://forums.encoreusa.com/t/3381) – "supported on only the 32-bit version of Windows 7"
-[^ref-36]: [RoaringApps – Hoyle Casino 2008](https://roaringapps.com/app/hoyle-casino-2008) – 32-bit app warning
 [^ref-37]: [Encore's Hoyle store – Hoyle Casino (2008) (Wayback, October 17, 2007)](https://web.archive.org/web/20071017015957/http://www.hoylegaming.com:80/product.asp?id=1428) – "60 minute trial"; "only $19.99"
+[^ref-38]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
+[^ref-39]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"
+[^ref-40]: *Hoyle Casino 2008* Version 1.0.0.0 PC ReadMe file, dated August 1, 2007, on the retail disc – hardware requirements
