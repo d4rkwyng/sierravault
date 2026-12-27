@@ -8,9 +8,9 @@ genre: Action Platformer
 platforms: [Windows, PlayStation]
 series: Adibou
 engine: RenderWare (Windows)
-protagonist: Adiboo
+protagonist: Tiltili and Adiboo
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-26'
+last_updated: '2026-12-27'
 description: Adiboo & Paziral's Secret is a 3D action-adventure platform game released
   in 2002 for Windows and 2003 for PlayStation, developed by Coktel Vision and Neko
   Entertainment.
@@ -19,13 +19,13 @@ aliases: ["games/adiboo/2003-adiboo-paziral's-secret"]
 ---
 # Adiboo & Paziral's Secret
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
 Adiboo & Paziral's Secret is a 3D action-adventure platform game released for Windows in 2002 and for PlayStation in 2003[^ref-26][^ref-27][^ref-2]. The Belgian newspaper *La Dernière Heure* covered the Windows game in December 2002, in a Christmas box with a gamepad at €39.99[^ref-26]. Many databases give only later dates: MobyGames lists a German Windows release of June 11, 2004[^ref-2]. Developed jointly by [[Coktel Vision]] and Neko Entertainment, the game took the Adibou franchise, until then known for educational software, in what Jeuxvideo.com called a rather unexpected new direction focused on action and platforming[^ref-19][^ref-20], offering a family-friendly action experience combining platforming, racing, and arcade gameplay across twelve distinct levels[^ref-1][^ref-3]. The French national library's records name the publisher of the 2002 CD-ROM as Vivendi Universal Interactive Publishing[^ref-27]; MobyGames gives Vivendi Universal Games International for the PlayStation version[^ref-2].
 
-Set on the fictional Planet Celesta, players take control of the intrepid explorer Adiboo as he embarks on a quest to save the peaceful Tonies Island from the mysterious villain Paziral and his army of robots[^ref-1][^ref-4]. PSX Data Center's description likens it to Naughty Dog's Crash Bandicoot series, with both 2D side-scrolling sections and 3D adventure gameplay, and calls it "Great for the kids"[^ref-5]. The PlayStation version was released in France, Germany, Italy and the United Kingdom, with Spanish among its five supported languages[^ref-2][^ref-5][^ref-24].
+The game is set on the fictional Planet Celesta, where Adiboo sets out to save the peaceful Tonies Island from the mysterious villain Paziral and his army of robots[^ref-1][^ref-4]. Despite the title, the player mostly controls Adiboo's friend Tiltili, a young Tonie who looks like a small monkey, while Adiboo comes along and gives advice[^ref-33][^ref-21]. PSX Data Center's description likens it to Naughty Dog's Crash Bandicoot series, with both 2D side-scrolling sections and 3D adventure gameplay, and calls it "Great for the kids"[^ref-5]. The PlayStation version was released in France, Germany, Italy and the United Kingdom, with Spanish among its five supported languages[^ref-2][^ref-5][^ref-24].
 
 > [!info]- Game Info
 > **Developer:** [[Coktel Vision]], Neko Entertainment[^ref-2]
@@ -35,7 +35,7 @@ Set on the fictional Planet Celesta, players take control of the intrepid explor
 > **Platforms:** Windows, PlayStation[^ref-1][^ref-14][^ref-15][^ref-16][^ref-17]
 > **Release Year:** 2002 (Windows)[^ref-26][^ref-27], 2003 (PlayStation)[^ref-2]
 > **Series:** Adibou[^ref-8]
-> **Protagonist:** Adiboo
+> **Protagonist:** Tiltili (player character for most of the game), with Adiboo[^ref-33][^ref-21]
 > **Sierra Lineage:** Sierra Label (Coktel)
 
 ## Story Summary
@@ -65,7 +65,7 @@ The game features a total of twelve levels divided across three distinct gamepla
 
 ### Puzzles and Mechanics
 
-The core gameplay centers on rescuing the citizens of Tonies Island while navigating through Paziral's robotic forces[^ref-1]. Players control Adiboo through a combination of 2D side-scrolling platforming sections and 3D sections[^ref-5]. Alongside the platforming, the game includes racing and arcade-style stages[^ref-1][^ref-8].
+The core gameplay centers on rescuing the citizens of Tonies Island while navigating through Paziral's robotic forces[^ref-1]. The game combines 2D side-scrolling platforming sections with 3D sections[^ref-5]. Portugal's *Revista Oficial PlayStation* said "você joga quase exclusivamente como Tiltili" ("you play almost exclusively as Tiltili") and joked that Adiboo vanishes at the slightest sign of danger[^ref-33]. Finding every item and defeating every enemy in a level unlocks a time trial for it[^ref-33]. Alongside the platforming, the game includes racing and arcade-style stages[^ref-1][^ref-8].
 
 PSX Data Center compares the game directly to Naughty Dog's Crash Bandicoot series and says the 3D section "includes boat races down lava streams"[^ref-5].
 
@@ -77,9 +77,13 @@ Jeuxvideo.com also notes a "mode Contre-la-montre" (time-trial mode) in which pl
 
 MobyGames lists an aggregate critic score of 49% based on two reviews[^ref-3][^ref-9].
 
-In June 2003 Coktel announced that the German magazine *Computer BILD* had named the game best children's game among eight it tested[^ref-28].
+The French computer magazine *SVM* listed the Windows game in February 2003 for ages 5 to 7. It was supplied with a gamepad and cost €30[^ref-34].
 
-The German children's-software guide Feibel.de reviewed the Windows version (for ages 5 and up), criticising the thin story framing and the push to collect every bonus item, and concluded: "Fazit: Es gibt bessere Jump-and-Run-Spiele" ("there are better jump-and-run games")[^ref-21]. Feibel's entry differs from other sources on two points: it lists "Veröffentlicht 01/03", which looks like January 2003 (MobyGames and PCGamingWiki give 11 June 2004 for the German Windows release), and it says the player takes the role of Adiboo's friend Tiltili, a small monkey, whereas Backloggd says players take control of Adiboo and Metacritic calls Tiltili a young Tonie villager[^ref-1][^ref-2][^ref-4][^ref-8][^ref-21].
+The PlayStation version scored 5/10 in both the Portuguese and the British official PlayStation magazines[^ref-33][^ref-35]. The Portuguese review (March 2004) called it "Divertido para os miúdos, mas fácil demais para os jogadores experientes" ("fun for kids, but too easy for experienced players"), with 4 for graphics and 5 each for playability and longevity[^ref-33].
+
+In June 2003 Coktel announced that the German magazine *Computer BILD* had named the game best children's game among eight it tested[^ref-28]. A later German budget box from Tandem Verlag carries the magazine's seal: issue 13/2003, "Test-Sieger" (test winner), rated "gut" (good)[^ref-36].
+
+The German children's-software guide Feibel.de reviewed the Windows version (for ages 5 and up), criticising the thin story framing and the push to collect every bonus item, and concluded: "Fazit: Es gibt bessere Jump-and-Run-Spiele" ("there are better jump-and-run games")[^ref-21]. Feibel lists "Veröffentlicht 01/03", which looks like January 2003, whereas MobyGames and PCGamingWiki give 11 June 2004 for the German Windows release[^ref-2][^ref-8]. It also says the player takes the role of Tiltili, "einem kleinen Affen" (a small monkey)[^ref-21].
 
 The game's PSX Data Center database entry describes it positively for its target audience: "Adiboo and Paziral's Secret is a pretty good platform game for an old console. Great for the kids"[^ref-5]. The same entry comments on the visuals: "And for a last generation PlayStation game, Adiboo looks quite respectable in the visuals department. Although pixelated, the game is reasonably smooth and for the most part, looks as good as any other PlayStation offering"[^ref-5].
 
@@ -136,7 +140,7 @@ The same list says Dolly Vanden voiced Adibou in the French versions from 1996 t
 
 ### Technical Achievements
 
-PCGamingWiki lists RenderWare as the engine of the Windows version[^ref-8]. PSX Data Center judged the PlayStation version's visuals "quite respectable" for the hardware[^ref-5]. UVList describes the display as textured polygons[^ref-11].
+PCGamingWiki lists RenderWare as the engine of the Windows version[^ref-8], and the RenderWare logo is printed on the German budget and Dutch boxes[^ref-36][^ref-37]. PSX Data Center judged the PlayStation version's visuals "quite respectable" for the hardware[^ref-5]. UVList describes the display as textured polygons[^ref-11].
 
 ### Technical Specifications
 
@@ -145,7 +149,7 @@ PCGamingWiki lists RenderWare as the engine of the Windows version[^ref-8]. PSX 
 - **Disc Size:** 618 MB (bin/cue format), 538 MB content
 - **Memory Card:** 1 Block required
 - **Languages:** English, French, German, Italian, Spanish
-- **Barcode/EAN:** 3348542178885
+- **Barcode/EAN:** 3348542178885 (English-language edition)[^ref-5]; 3348542178892 (France)[^ref-32]
 - **Region:** PAL
 - **Vibration Support:** No
 - **Multi-tap Support:** No
@@ -170,8 +174,9 @@ No documented cut content has been identified in available research sources.
 |---------|------|----------|--------|-------|
 | CD-ROM | By December 2002 | Windows | Belgium | Christmas box with gamepad, distributed by ABC Soft[^ref-26] |
 | CD-ROM | © 2002 | Windows | France | Two editions in the French national library, catalogued in February 2003[^ref-27] |
+| CD-ROM | 2004 | Windows | Netherlands and Belgium | Dutch-language edition, *Adiboo & het Geheim van Paziral*, published by Transposia[^ref-37] |
 | SLES-04108 | October 24, 2003 | PlayStation | United Kingdom | PAL release[^ref-2][^ref-5] |
-| — | 2003 | PlayStation | France | French release[^ref-2] |
+| SLES-04108 | 2003 | PlayStation | France | Barcode 3348542178892[^ref-32] |
 | — | 2003 | PlayStation | Germany | German release[^ref-2] |
 | — | 2003 | PlayStation | Italy | Italian release[^ref-2] |
 | — | June 11, 2004 | Windows | Germany | German PC release listed by MobyGames[^ref-2] |
@@ -258,3 +263,8 @@ Jeuxvideo.com framed the game as an unexpected turn for Coktel Vision's edutainm
 [^ref-30]: [Bibliothèque nationale de France – Coffret 3 jeux Adibou (© 2005)](https://catalogue.bnf.fr/ark:/12148/cb40083616w) – Vivendi Universal Games; three CD-ROMs, contents listed
 [^ref-31]: [Bibliothèque nationale de France – Pack Adibou & les voleurs d'énergie, Adibou & le secret de Paziral](https://catalogue.bnf.fr/ark:/12148/cb40002109b) – catalogued July 2005
 [^ref-32]: [Bibliothèque nationale de France – Adibou & le secret de Paziral (PlayStation, © 2003)](https://catalogue.bnf.fr/ark:/12148/cb39099952c) – Coktel, developed by Neko Entertainment; 26-page manual
+[^ref-33]: [Revista Oficial PlayStation (Portugal), March 2004, pp. 32–33 – Adiboo & Paziral's Secret review](https://archive.org/details/play-station_20220107) – 5/10; "você joga quase exclusivamente como Tiltili"
+[^ref-34]: [SVM (Science & Vie Micro) No. 212, February 2003, p. 36](https://archive.org/details/science-et-vie-micro-212) – "est livré avec une manette"; "CD pour PC édité par Vivendi, 30 € (200 F)"
+[^ref-35]: [Official UK PlayStation Magazine No. 108 (March 2004), review directory](https://archive.org/details/official-uk-play-station-magazine-108-2004-03-searchable) – 5/10; "Fun for kids but easier than Jordan for experienced players", from issue 106
+[^ref-36]: [MobyGames – Adiboo & Paziral's Secret, cover art](https://www.mobygames.com/game/60768/adiboo-pazirals-secret/covers/) – German Tandem Verlag box: "Computer Bild 13/2003 Test-Sieger, Testurteil: gut"; RenderWare logo
+[^ref-37]: *Adiboo & het Geheim van Paziral* box (Transposia), scans at the Nationaal Archief Educatieve Games, which dates the edition 2004 – Coktel Studio, Neko Entertainment and RenderWare logos

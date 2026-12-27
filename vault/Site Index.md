@@ -186,7 +186,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1991** — [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Last Updated: 2026-12-26
 - **1996** — [[1996 - Adiboo - Magical Playland|Adiboo: Magical Playland]] — Last Updated: 2026-12-26
-- **2002** — [[2002 - Adiboo - Paziral's Secret|Adiboo & Paziral's Secret]] — Last Updated: 2026-12-26
+- **2002** — [[2002 - Adiboo - Paziral's Secret|Adiboo & Paziral's Secret]] — Last Updated: 2026-12-27
 - **2004** — [[2004 - Adiboo and the Energy Thieves|Adiboo and the Energy Thieves]] — Last Updated: 2026-12-26
 
 ## After Dark
