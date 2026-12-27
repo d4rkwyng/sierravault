@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: '2026-12-26'
+last_updated: '2026-12-27'
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Vault Navigation
 
@@ -859,7 +859,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **2007** — [[2007 - Carcassonne|Carcassonne]] — Last Updated: 2026-12-25
 - **2008** — [[2008 - Gin Rummy|Gin Rummy]] — Last Updated: 2026-12-25
-- **2008** — [[2008 - Lost Cities|Lost Cities]] — Last Updated: 2026-12-25
+- **2008** — [[2008 - Lost Cities|Lost Cities]] — Last Updated: 2026-12-27
 
 ## Zeus
 
