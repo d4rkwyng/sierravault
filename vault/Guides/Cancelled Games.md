@@ -5,25 +5,23 @@ last_updated: '2026-12-27'
 description: "Sierra's most significant cancelled projects, from Space Quest VII and King's Quest IX to the 2013 Kickstarters, with what the sources say about why each one ended and what survives."
 tags: [guide, cancelled, never-released]
 ---
-# Sierra's Cancelled Games: The Ones That Got Away
+# Sierra's Cancelled Games
 
-Sierra Entertainment built long-running series such as King's Quest, Space Quest and Leisure Suit Larry, but for every game that shipped, others died on the vine. This guide documents Sierra's most significant cancelled projects—ambitious games that never saw release, leaving fans to wonder what might have been.
+Sierra Entertainment built long-running series such as King's Quest, Space Quest and Leisure Suit Larry, but several planned games were cancelled before release. This guide covers the best-documented of them, along with two later crowdfunded projects by former Sierra designers, Precinct and the Red Baron remake, that were independent of Sierra. The [[Cancelled Game Index]] lists every cancelled game in the vault.
 
 ## Overview
 
-Sierra's cancelled games represent a fascinating cross-section of gaming history. Several were substantial projects led by well-known designers. Their cancellations reveal the corporate dysfunction, industry shifts, and creative conflicts that marked Sierra's decline in the late 1990s and early 2000s.[^ref-1]
+Planned sequels to King's Quest, Space Quest and Leisure Suit Larry were all cancelled between 1997 and 2013. CUC International bought Sierra in 1996; the company then passed through the merger that created Cendant and a sale to the group that became Vivendi.[^ref-1] On February 22, 1999, known as "Chainsaw Monday," Sierra closed its Oakhurst, California studio, home to several of the projects below.[^ref-1][^ref-3]
 
-The pattern is striking: multiple beloved franchises—King's Quest, Space Quest, Leisure Suit Larry—all had planned sequels cancelled during the tumultuous period between 1997 and 2013. The corporate upheaval following CUC International's acquisition of Sierra, culminating in "Chainsaw Monday" (February 22, 1999), decimated Sierra's development teams.[^ref-2][^ref-1]
-
-> [!note] A Timeline of Loss
+> [!note] Timeline
 > - **1989:** Manhunter 3: London (Evryware's partnership with Sierra ends)[^ref-28]
-> - **1997-1999:** Space Quest VII
+> - **1997-1999:** Space Quest VII (a separate console reboot ended in 2002)[^ref-3][^ref-4]
 > - **1998:** Leisure Suit Larry 8 (cancelled at the end of the year)[^ref-29]
-> - **1998-2001:** Middle-earth Online (Sierra version)[^ref-18]
+> - **1998-c. 2000:** Middle-earth Online (Sierra version)[^ref-18][^ref-27]
 > - **1999:** Babylon 5: Into the Fire[^ref-27]
 > - **c. 1999-2002:** King's Quest IX (Twins of Change)[^ref-6]
 > - **2004:** SWAT: Urban Justice (discontinued April 2004)[^ref-30]
-> - **2013:** King's Quest IX (Telltale), Precinct, Red Baron Remake
+> - **2013:** Telltale's King's Quest, Precinct, Red Baron Remake
 
 ## Major Cancelled Games
 
@@ -31,17 +29,17 @@ The pattern is striking: multiple beloved franchises—King's Quest, Space Quest
 
 Space Quest VII went through multiple development iterations between 1997 and 2002, including both an internal Sierra version and a later Escape Factory console reboot.[^ref-3]
 
-**What Happened:** Development began in early 1997 under series co-creator [[Scott Murphy]] and co-designer [[Leslie Balfour]].[^ref-3] The project was announced for late 1998[^ref-3] but placed on indefinite hold by December 1997. By mid-February 1998, rumors were spreading that Murphy had been fired. A restart was proposed in early 1999 but quickly stalled.[^ref-3][^ref-4] The project died when Sierra closed its Oakhurst, California facility on "Chainsaw Monday," firing two-thirds of the employees there.[^ref-3] SpaceQuest.net says Murphy's contract "had expired and was not renewed,"[^ref-3] but Murphy himself said in 2006: "I didn't actually lose my job on Chainsaw Monday. I was dumped a month and a half previous to that."[^ref-37]
+**What Happened:** Development began in early 1997 under series co-creator [[Scott Murphy]] and co-designer [[Leslie Balfour]].[^ref-3] The project was announced for late 1998[^ref-3] but placed on indefinite hold by December 1997. By mid-February 1998, rumors were spreading that Murphy had been fired. Sources disagree about early 1999: SpaceQuest.net says the project was restarted,[^ref-3] while the wiw.org archive says a restart quickly stalled.[^ref-4] The project died when Sierra closed its Oakhurst, California facility on "Chainsaw Monday," firing two-thirds of the employees there.[^ref-3] SpaceQuest.net says Murphy's contract "had expired and was not renewed,"[^ref-3] but Murphy himself said in 2006: "I didn't actually lose my job on Chainsaw Monday. I was dumped a month and a half previous to that."[^ref-37]
 
-**Why It Was Cancelled:** Corporate pressure to add multiplayer functionality fundamentally compromised the design. Murphy later admitted: "We were being pressured to make Space Quest 7 a multiplayer game, which, by its nature, it just never should have been. Therefore, the design had to be something that I didn't want it to be and I thought it sucked for the most part."[^ref-26]
+**Why It Was Cancelled:** In a December 1997 e-mail to fans, Murphy and Balfour wrote that "other projects just have more to offer both to the company and to our customers."[^ref-3] SpaceQuest.net adds that the Space Quest Collection had "flopped" and that management thought "there wasn't enough interest for another Space Quest."[^ref-3] Murphy said he was told on Christmas Eve 1997 that the game was "cancelled": "That was the word used."[^ref-26] He also disliked the design, saying "we were being pressured to make Space Quest 7 a multiplayer game, which, by its nature, it just never should have been."[^ref-26]
 
-**What Would Have Been:** Concept art of a slime monster on the streets of Polysorbate LX, the polluted planet from Space Quest 6, led fans to speculate that Roger would return there, but this was never confirmed.[^ref-3] Scott Murphy later revealed that the 1997 Sierra design's "big twist" was that Sludge Vohaul was Roger Wilco's brother—a failed clone. A later Escape Factory console reboot was cancelled by Sierra on December 19, 2002.[^ref-4]
+**What Would Have Been:** Concept art of a slime monster on the streets of Polysorbate LX, the polluted planet from Space Quest 6, led fans to speculate that Roger would return there, but this was never confirmed.[^ref-3] Scott Murphy later revealed that the 1997 Sierra design's "big twist" was that Sludge Vohaul was Roger Wilco's brother—a failed clone. A later Escape Factory console reboot ended in December 2002; the wiw.org archive says Sierra cancelled it on December 19.[^ref-4]
 
-**What Survives:** A promotional trailer included with The Space Quest Collection shows Roger "dying" while self-referentially joking about the game's likely cancellation. The trailer "had nothing to do with what Space Quest 7 was supposed to be" according to developers—it was "merely eye candy for management."[^ref-4]
+**What Survives:** A promotional trailer included with The Space Quest Collection shows Roger "dying" while self-referentially joking about the game's likely cancellation. The trailer "had nothing to do with what Space Quest 7 was supposed to be" according to Murphy; it was "merely eye candy for management."[^ref-4]
 
 ---
 
-### King's Quest IX: The Long Wait
+### King's Quest IX
 
 "King's Quest IX" is an umbrella term for **several failed attempts** to continue Sierra's flagship adventure game series between 1998 and 2013—three official attempts (Twins of Change, Silicon Knights and Telltale), after Roberta Williams's own ideas for a sequel were never greenlit (the Omnipedia says she "was never able get Sierra greenlight development on a new game"; Sierra did greenlight a follow-up without her), plus a fan game that was eventually released under another name.[^ref-2] The King's Quest Omnipedia stresses that "King's Quest IX is not The Silver Lining."[^ref-2]
 
@@ -53,13 +51,13 @@ Space Quest VII went through multiple development iterations between 1997 and 20
 | c. 2007 | Silicon Knights | Silicon Knights | Prototype; code probably destroyed under court order |
 | 2011–2013 | Telltale Games | Telltale Games | Cancelled (confirmed April 3, 2013)[^ref-40][^ref-41] |
 
-**Twins of Change:** King's Quest: Twins of Change was directed by [[Mark Seibert]] and written by Cindy Vanous at Sierra Studios Seattle. It featured Alexander and Rosella transformed by wild magic, able to change into animal forms, in a Zelda-inspired action-adventure. Seibert recalled that the concept "got 2 green lights" but "never got fully funded." The studio "finally died under Vivendi Games" before completion.[^ref-6]
+**Twins of Change:** King's Quest: Twins of Change was directed by [[Mark Seibert]] and written by Cindy Vanous at Sierra Studios Seattle. It was to feature Alexander and Rosella transformed by wild magic, able to change into animal forms, in a Zelda-inspired action-adventure. Seibert recalled that the concept "got 2 green lights" but "never got fully funded." The studio "finally died under Vivendi Games" before completion.[^ref-6]
 
-**The Strangest Fate:** Silicon Knights' c. 2007 King's Quest prototype only came to light during its lawsuit with Epic Games over the Unreal Engine. The judge ordered Silicon Knights to destroy code from games that had used Unreal Engine 3, "so if there was anything related to the prototype its probably been destroyed."[^ref-2]
+**Silicon Knights:** The studio's c. 2007 King's Quest prototype only came to light during its lawsuit with Epic Games over the Unreal Engine. The judge ordered Silicon Knights to destroy code from games that had used Unreal Engine 3, "so if there was anything related to the prototype its probably been destroyed."[^ref-2]
 
 **Telltale:** Telltale's King's Quest project was first announced on February 17, 2011. Wikipedia says it was "confirmed to be canceled by Telltale senior vice president of publishing, Steve Allison, on April 3, 2013"[^ref-40]; Telltale told Digital Trends, "we can confirm that we are no longer working on the franchise."[^ref-41]
 
-**What Survives:** [[2010 - The Silver Lining|The Silver Lining]] began as "King's Quest IX: Every Cloak Has A Silver Lining" (production began in October 2000) before cease-and-desist letters from Vivendi and later Activision forced it to continue under a new name. Four of five planned episodes were released between July 2010 and November 2011.[^ref-7][^ref-31]
+**What Survives:** [[2010 - The Silver Lining|The Silver Lining]] began as "King's Quest IX: Every Cloak Has A Silver Lining" (production began in October 2000) before a 2005 cease-and-desist from Vivendi led to a fan license that required dropping the King's Quest name.[^ref-31] Four of five planned episodes were released between July 2010 and November 2011.[^ref-7][^ref-31]
 
 The series eventually continued with [[2015 - King's Quest|The Odd Gentlemen's 2015 reboot]], which developers explicitly stated was **not** King's Quest IX.[^ref-2]
 
@@ -71,7 +69,7 @@ Al Lowe's planned sequel would have taken Larry Laffer into space as the series'
 
 **What Happened:** Work began in 1998 under series creator [[Al Lowe]], who had designed every mainline Larry game. Lowe says that "at the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production."[^ref-29][^ref-8]
 
-**Why It Was Cancelled:** Corporate turmoil following Sierra's acquisition by CUC International. Lowe described the situation: "Sierra management was in turmoil after Ken and Roberta got bought out by CUC. The new management tried to get me to design my next game without a contract, saying 'we'll work it out later.'"[^ref-9]
+**Why It Was Cancelled:** Lowe ties it to the turmoil after CUC bought Sierra: "Sierra management was in turmoil after Ken and Roberta got bought out by CUC. The new management tried to get me to design my next game without a contract, saying 'we'll work it out later.'"[^ref-9]
 
 Lowe has written that he "refused to flesh out the design until we reached an agreement on terms. They didn't want to negotiate, so I left." He gives no exact date for his departure, but dates Sierra's notice that it would stop development to 22 February 1999.[^ref-32][^ref-47]
 
@@ -83,27 +81,25 @@ Lowe has written that he "refused to flesh out the design until we reached an ag
 
 ### Babylon 5: Into the Fire
 
-A space combat game that was **65% complete** when it was cancelled, with live-action sequences filmed with four of the TV series' leads.[^ref-11][^ref-33]
+A space combat game based on the television series, which lead programmer Dan Foy described as 65 percent complete after it was cancelled.[^ref-50]
 
-**What Happened:** Developed by Yosemite Entertainment, this ambitious space combat simulator featured several of the TV series' main actors—Bruce Boxleitner, Jerry Doyle, Mira Furlan and Tracy Scoggins—reprising their roles in filmed sequences.[^ref-11][^ref-33] It was in development by October 1997[^ref-49]; the release slipped to spring 2000.[^ref-11]
+**What Happened:** Developed by [[Yosemite Entertainment]], the game was in development by October 1997.[^ref-49] The team moved to Bellevue, Washington, in February 1999, and the release slipped to spring 2000.[^ref-11] Four of the show's leads, Bruce Boxleitner, Jerry Doyle, Mira Furlan and Tracy Scoggins, filmed scenes for it, over a week on the standing Babylon 5 sets plus a three-day blue-screen shoot.[^ref-33]
 
-**Why It Was Cancelled:** Sierra cancelled the project in a September 1999 reorganization that also cancelled Desert Fighters, Pro Pilot Paradise and Orcs: Revenge of the Ancient; more than 100 people working on those titles were laid off.[^ref-27]
+**Why It Was Cancelled:** In a September 1999 reorganization Sierra cancelled the game along with Desert Fighters, Pro Pilot Paradise and Orcs: Revenge of the Ancient, saying they "did not meet its success criteria"; more than 100 people working on those titles were laid off.[^ref-27]
 
-**Technical Achievements:** The game used an inertial flight model and featured over 60 combat ships; Sierra cited a figure of 1,000 simultaneous ships for some battles, while IGN's preview reported "engagements between hundreds of ships at once."[^ref-11][^ref-12] IGN wrote that "Sierra may be the first company to really get space flight accurate while keeping it fun."[^ref-12]
+**What Was Planned:** The game used an inertial flight model and featured over 60 combat ships; Sierra cited a figure of 1,000 simultaneous ships for some battles.[^ref-11] IGN wrote that "Sierra may be the first company to really get space flight accurate while keeping it fun."[^ref-12]
 
-**What's Lost Forever:** The filmed sequences were shot over a week on the standing Babylon 5 sets, plus a three-day blue-screen shoot.[^ref-33] A 2014 fan forum post, relaying a second-hand account attributed to series creator J. Michael Straczynski, claims further cast recordings were made; that claim is unverified.[^ref-13]
-
-**What Survives:** A beta build dated September 1999 surfaced in 2014, fifteen years after cancellation. Abandonware France identifies it as the demo shown at E3 1999 and says it is playable but rather temperamental to run.[^ref-11]
+**What Survives:** An unfinished build dated September 1999 leaked online in 2014. Abandonware France says it seems temperamental to run but is playable.[^ref-11]
 
 ---
 
-### Precinct: Jim Walls Returns
+### Precinct
 
-In 2013, [[Jim Walls]]—creator of the Police Quest series—attempted to revive police procedural adventures with Precinct, a spiritual successor to his beloved franchise.[^ref-14]
+In 2013, [[Jim Walls]]—creator of the Police Quest series—attempted to revive police procedural adventures with Precinct, a spiritual successor made independently of Sierra.[^ref-14]
 
 **What Happened:** The Kickstarter campaign launched July 16, 2013, seeking $500,000 to develop a first-person police adventure set in the fictional corrupt town of Fraser Canyon, California. With $85,756 pledged (17% of goal), it was cancelled by its creators on August 6, 2013.[^ref-48][^ref-14][^ref-34]
 
-**Why It Was Cancelled:** Robert Lindsley, president of Jim Walls Reloaded, said the campaign was cancelled so the team could build a playable pilot version, letting potential backers "experience" the vision rather than judge it from a tech demo video.[^ref-48]
+**Why It Was Cancelled:** The team told backers that the campaign was "just over 15% funded and it's clear that we're not going to hit our goal."[^ref-51] Robert Lindsley, president of Jim Walls Reloaded, said it was cancelled so the team could build a playable pilot version, letting potential backers "experience" the vision rather than judge it from a tech demo video.[^ref-48]
 
 **What Was Planned:** Players would control Officer Maxwell Jones, combining real police procedures with action sequences—shootouts, high-speed car chases, foot pursuits, and hand-to-hand combat.[^ref-34]
 
@@ -116,6 +112,8 @@ Sierra's planned fourth SWAT game, Urban Justice, designed by Travis Steiner,[^r
 **What Happened:** Set in 2006 Los Angeles on the eve of the city's 225th anniversary, the game featured three rival gangs—the Loco Riders, Krazy Boyz, and Compton 187—in open warfare.[^ref-17] The game slipped out of 2002 and then 2003,[^ref-38] and in April 2004 Vivendi Universal said work on it had been "discontinued" in favor of SWAT 4.[^ref-16][^ref-30]
 
 **Technical Details:** The Takedown 3D engine supported 5,000-polygon character models with 29 differentiated impact points for realistic damage modeling.[^ref-17]
+
+**Recording:** Sound designer Evan Buehler flew from Bellevue to Idaho to record over 40 firearms for the game.[^ref-25]
 
 **What Survives:** A 2002 trailer was included on Disc 2 of No One Lives Forever 2. An easter egg in SWAT 4's Victory Imports Auto Center mission shows Urban Justice as an arcade cabinet—a company in-joke acknowledging the cancelled project.[^ref-16]
 
@@ -130,17 +128,17 @@ Sierra's Middle-earth Online was an early attempt to bring Tolkien's world into 
 - **Few Elves:** Higher-ups pushed for "loads more Elves" and more magic, which the team resisted[^ref-18]
 - **Restricted Magic:** One fan reviewer at TheOneRing.net noted that even Gandalf "didn't show a full array of fire balls and lightening [sic] bolts"[^ref-19]
 
-**What Happened:** Development began at Sierra in 1998, targeting a 2000 release, but faced layoffs and a 1999 move from California to Washington amid what Engadget calls "some serious lack of management." Vivendi Universal took over the license in 2001, and it later passed to Turbine, "which took the IP and did its own thing" with The Lord of the Rings Online.[^ref-18] Senior designer Janus Anderson said he "began to think the license was cursed like the one ring, and that the game would never ship."[^ref-18]
+**What Happened:** Development began at Sierra in 1998, targeting a 2000 release, but faced layoffs and a 1999 move from California to Washington amid what Engadget calls "some serious lack of management." In the September 1999 reorganization a Sierra spokesperson told IGN that "they are halting production on it now. Sierra will be retooling and restaffing for the project."[^ref-27] Vivendi Universal took over the license in 2001, and it later passed to Turbine, "which took the IP and did its own thing" with The Lord of the Rings Online.[^ref-18] Senior designer Janus Anderson said he "began to think the license was cursed like the one ring, and that the game would never ship."[^ref-18]
 
 ---
 
 ### Manhunter 3: London
 
-The Manhunter series—Barry, Dave, and Dee Dee Murry's dark post-apocalyptic adventure games—was planned as a trilogy, but the third game was never made.[^ref-20]
+The Manhunter series—Barry, Dave, and Dee Dee Murry's dark post-apocalyptic adventure games—ended with its second game; a third was planned but never made.[^ref-20]
 
-**What Happened:** A poster in [[1989 - Manhunter - San Francisco|Manhunter 2]] advertised "Manhunter 3: London," teasing the planned sequel.[^ref-20] The association between Evryware and Sierra ended in 1989, and "there was never a deal struck between Evryware and Sierra to actually move the game into production."[^ref-28] A 2003 post on the Sierra Gamers forum, written from the point of view of Sierra's management (the author now shows only as "Unknown") and opening "I hope I am remembering this right," says Brøderbund won the Murrys' Ancient Art of War and that "one of my 'rules' was to never be the 'high bidder'"; a reply in the same thread points out that Ancient Art of War (1984) came out before Manhunter, so the account does not fit the published chronology.[^ref-21]
+**What Happened:** A poster in [[1989 - Manhunter - San Francisco|Manhunter 2]] advertised "Manhunter 3: London," teasing the planned sequel.[^ref-20] The association between Evryware and Sierra ended in 1989, and "there was never a deal struck between Evryware and Sierra to actually move the game into production."[^ref-28] A 2003 post on the Sierra Gamers forum, signed "Ken W" and attributed to [[Ken Williams]], opening "I hope I am remembering this right," says Brøderbund won the Murrys' Ancient Art of War and that "one of my 'rules' was to never be the 'high bidder'"; a reply in the same thread points out that Ancient Art of War (1984) came out before Manhunter, so the account does not fit the published chronology.[^ref-21]
 
-**Revival Attempt:** In 2008, an anonymous forum poster claimed to have emailed one of the Murrys ("Mike") about a Manhunter London game with a dual protagonist structure. The thread's last reply notes that "Nothing has been confirmed," and nothing further appeared.[^ref-22]
+**Later Interest:** In August 2008 a post in the same thread, signed Mike Murry, said that Evryware "seriously pursued Manhunter 3 about 10 years ago" but that Sierra was not interested, "Nor would they release the rights to the series."[^ref-21]
 
 ---
 
@@ -150,27 +148,13 @@ Damon Slye, creator of the Red Baron flight simulator, attempted to revive the f
 
 **What Happened:** Mad Otter Games launched a Kickstarter on October 22, 2013, seeking $250,000. Mad Otter posted that it would cancel the campaign "for now," but it ran to its November 22 deadline and failed, with $40,493 pledged by 1,118 backers (about 16% of goal).[^ref-24]
 
-**Why It Failed:** Slye candidly assessed the problems: "We didn't build a community before we launched the Kickstarter. We didn't present it very well. The game didn't look right. It looked a little arcade-ey. It didn't look like living history, interactive history."[^ref-15]
+**Why It Failed:** Slye said: "We didn't build a community before we launched the Kickstarter. We didn't present it very well. The game didn't look right. It looked a little arcade-ey. It didn't look like living history, interactive history."[^ref-15]
 
 ---
 
-## Why They Were Cancelled
+## Adventure Games in Decline
 
-### Corporate Instability
-
-Sierra's acquisition by CUC International in 1996, followed by the merger into Cendant and sale to Havas/Vivendi, created constant leadership changes that disrupted ongoing projects.[^ref-1]
-
-### Adventure Game Decline
-
-The late 1990s saw traditional adventure games fall out of commercial favor. Sierra President Mike Ryder declared in 2002 that "the adventure genre as we knew it may no longer be viable."[^ref-4]
-
-### Original Creators Departing
-
-[[Roberta Williams]] left Sierra in 1999;[^ref-43][^ref-44] [[Al Lowe]] left after Larry 8 was cancelled during contract talks at the end of 1998, with Sierra telling him on 22 February 1999 that development would stop;[^ref-29][^ref-47] and [[Scott Murphy]], by his own account, was let go about a month and a half before Chainsaw Monday.[^ref-37] The designers who had built Sierra's franchises were gone.
-
-### Chainsaw Monday
-
-February 22, 1999 devastated Sierra's studios. Ken Williams described it in a letter to former employees: "This is a sad ending to Sierra's twenty-year operating history in Oakhurst, which at one time, represented over 550 Oakhurst-based employees."[^ref-3]
+A 2002 report quoted Sierra president Mike Ryder, in translation from German, as saying that "the adventure genre which we knew back then may not be viable in this form," though its themes could move to action or strategy games.[^ref-52] By then [[Roberta Williams]] had left Sierra, in 1999;[^ref-43][^ref-44] so had [[Al Lowe]] and [[Scott Murphy]].[^ref-32][^ref-37]
 
 ---
 
@@ -189,38 +173,7 @@ Several Sierra alumni turned to Kickstarter in 2012–13:
 
 ### Fan Projects
 
-The King's Quest community maintained hope through multiple cancelled official projects. *King's Quest: Kingdom of Sorrow*, a fan sequel by Infamous Adventures based on the *King's Quest* novel of the same name, was announced in June 2010 (Wikipedia gives June 18; the King's Quest Omnipedia says June 20 after two days of delays). Wikipedia says it "was announced to be cancelled on 27 July 2012", while the Omnipedia says only that the studio was forced to cancel it or put it on indefinite hold.[^ref-45][^ref-46] [[2010 - The Silver Lining|The Silver Lining]] came closest to being a "King's Quest IX," releasing four of five planned episodes before development stalled—though it was forced to drop the KQ name entirely.[^ref-7][^ref-31]
-
-### Official Revivals
-
-Some cancelled projects eventually led to official revivals in different forms:
-
-- **Middle-earth Online** → The Lord of the Rings Online (2007) (license passed to Turbine, which built its own game)[^ref-18]
-- **King's Quest IX** → [[2015 - King's Quest|King's Quest (2015)]] (not considered KQ9)
-- **SWAT: Urban Justice** → [[2005 - SWAT 4]] (different developer)
-
----
-
-## The Human Cost
-
-Behind every cancelled game were developers who poured years into projects that would never see release.
-
-**Evan Buehler**, sound designer on SWAT: Urban Justice, flew from Sierra's office in Bellevue, Washington, to Idaho to record over 40 firearms with professional studio equipment—audio work that would never be heard in a finished game.[^ref-25]
-
-The **Babylon 5: Into the Fire** team filmed its live-action sequences with series leads Bruce Boxleitner, Jerry Doyle, Mira Furlan and Tracy Scoggins; the game was 65% complete when it was cancelled.[^ref-33][^ref-11]
-
-**Scott Murphy** learned his project was cancelled on Christmas Eve 1997: "That was the word used. And wasn't that a nice Christmas present?"[^ref-26]
-
----
-
-## Lessons Learned
-
-Sierra's cancelled games offer cautionary tales about:
-
-1. **Corporate Acquisition:** The CUC/Cendant/Vivendi ownership changes repeatedly disrupted projects in progress[^ref-1]
-2. **Chasing Trends:** Scott Murphy said the pressure to make Space Quest VII multiplayer meant "the design had to be something that I didn't want it to be"[^ref-26]
-3. **Timing:** Babylon 5: Into the Fire was 65% complete when it was cancelled[^ref-11]
-4. **Crowdfunding:** Damon Slye said of the failed Red Baron campaign, "We didn't build a community before we launched the Kickstarter. We didn't present it very well."[^ref-15]
+*King's Quest: Kingdom of Sorrow*, a fan sequel by Infamous Adventures based on the *King's Quest* novel of the same name, was announced in June 2010 (Wikipedia gives June 18; the King's Quest Omnipedia says June 20 after two days of delays). Wikipedia says it "was announced to be cancelled on 27 July 2012", while the Omnipedia says only that the studio was forced to cancel it or put it on indefinite hold.[^ref-45][^ref-46]
 
 ---
 
@@ -242,6 +195,7 @@ Sierra's cancelled games offer cautionary tales about:
 - [[CXL - Middle-earth Online]]
 - [[CXL - Manhunter 3]]
 - [[CXL - Red Baron (2013 Remake)]]
+- [[CXL - Leisure Suit Larry - Island Tale]] — High Voltage Software's cancelled sequel to Magna Cum Laude
 - [[CXL - Front Page Sports - Football Pro '99]] — shipped 22 Dec 1998 and recalled 21 Jan 1999; the cancelled follow-up was Football Pro 2000
 
 ---
@@ -259,7 +213,6 @@ Sierra's cancelled games offer cautionary tales about:
 [^ref-10]: [Wikipedia – Leisure Suit Larry: Magna Cum Laude](https://en.wikipedia.org/wiki/Leisure_Suit_Larry:_Magna_Cum_Laude) – First game without Al Lowe
 [^ref-11]: [Abandonware France – Babylon 5: Into the Fire](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=2287) – 65% complete, development history
 [^ref-12]: [IGN – Babylon 5: Into the Fire Preview](https://www.ign.com/articles/1999/05/15/babylon-5-into-the-fire) – technical achievements, flight mechanics praise
-[^ref-13]: [Frontier Forums – Babylon 5: Into the Fire Discussion (Wayback, Aug 2025)](http://web.archive.org/web/20250817100927/https://forums.frontier.co.uk/threads/babylon-5-into-the-fire-abandoned-1999-space-game.61329/) – 2014 fan post relaying cast claims second-hand (unverified)
 [^ref-14]: [Kicktraq – Precinct Campaign](https://www.kicktraq.com/projects/precinctgame/precinct/) – "Funded: $85,756 of $500,000"; launched Jul 16, 2013, cancelled by its creators (scheduled to run to Aug 16)
 [^ref-15]: [Polygon – The Red Baron is Ready to Fly Again](https://www.polygon.com/2015/9/22/9354153/the-red-baron-is-ready-to-fly-again/) – Damon Slye interview on Kickstarter failures
 [^ref-16]: [Police Quest Omnipedia – SWAT: Urban Justice](https://policequest.fandom.com/wiki/SWAT:_Urban_Justice) – cancellation details, SWAT 4 easter egg
@@ -268,7 +221,6 @@ Sierra's cancelled games offer cautionary tales about:
 [^ref-19]: [The One Ring – Game Reviews: Middle-Earth Online](http://haven.theonering.net/reviews/games/middleearth.html) – permanent death analysis, magic restrictions
 [^ref-20]: [Manhunter Wiki – Manhunter 3: London](https://manhunter.fandom.com/wiki/Manhunter_3:_London) – cancelled game information
 [^ref-21]: [Sierra Gamers Forums – Why was there never a third game?](https://www.sierragamers.com/forums/topic/why-was-there-never-a-third-game/) – October 2003 recollection ("I hope I am remembering this right…") and the reply questioning its chronology
-[^ref-22]: [AGD Interactive Forums – Manhunter 3: London coming soon](http://www.agdinteractive.com/forum/viewtopic.php?t=12634) – 2008 revival information
 [^ref-24]: [Kickstarter – Red Baron by Mad Otter Games (Wayback, Nov 22, 2013)](http://web.archive.org/web/20131122151847/http://www.kickstarter.com/projects/madottergames/red-baron) – "1,118 Backers $40,493 pledged of $250,000 goal"; "Funding Unsuccessful"; funding period Oct 22–Nov 22, 2013
 [^ref-25]: [IGN – SWAT: Urban Justice Developer Diary #5](https://www.ign.com/articles/2002/05/01/swat-urban-justice-developer-diary-5) – Evan Buehler sound design
 [^ref-26]: [Wiw.org – Old SQ7 Archive](http://www.wiw.org/~jess/old_sq7.html) – Christmas Eve cancellation quote; Murphy on multiplayer pressure
@@ -295,3 +247,6 @@ Sierra's cancelled games offer cautionary tales about:
 [^ref-47]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"
 [^ref-48]: [Engadget (Joystiq) – Precinct Kickstarter canceled, moves to its own tiered funding](https://www.engadget.com/2013-08-06-precinct-kickstarter-canceled-moves-to-its-own-tiered-funding.html) – Robert Lindsley told Joystiq the campaign was canceled so the team could build a playable pilot, letting backers "experience" the vision rather than judge from a tech demo video
 [^ref-49]: [J. Michael Straczynski – b5jms archive, October 12, 1997](https://lists.fsl.cs.sunysb.edu/pipermail/b5jms/1997-October/002239.html) – "The other game is still being developed"
+[^ref-50]: [Wired – 'B5': Back B4 U Know It? (October 20, 1999)](https://www.wired.com/1999/10/b5-back-b4-u-know-it/) – lead programmer Dan Foy "described the game as 65 percent complete"
+[^ref-51]: [Kickstarter – Precinct updates (Wayback, 2013)](https://web.archive.org/web/2013/https://www.kickstarter.com/projects/precinctgame/precinct/posts) – Update #7, August 6, 2013
+[^ref-52]: [SpaceQuest.net – Escape Factory's Space Quest](https://spacequest.net/sq7/escapefactory/index.php) – translated report quoting Mike Ryder
