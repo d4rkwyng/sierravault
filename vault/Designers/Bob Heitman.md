@@ -25,7 +25,7 @@ After leaving Sierra, Heitman worked under contract to Tsunami Media, and MobyGa
 
 Heitman joined Sierra On-Line in 1982 as a conversion programmer, porting Sierra's early graphics adventures to the Commodore 64.[^ref-3] MobyGames credits him with the Commodore 64 graphics routines for the 1984 versions of Troll's Tale and Dragon's Keep, and with utilities and graphics routines for Mickey's Space Adventure and Winnie the Pooh in the Hundred Acre Wood.[^ref-16] He joined Sierra's original educational software group and was responsible for several titles including a completely revised Commodore 64 version of Learning with Leeper and an original product called Story Maker, a text and graphics editor designed to allow children to create shareable stories.[^ref-3]
 
-He is credited with the Atari ST conversion of Ultima II: The Revenge of the Enchantress (1985).[^ref-16] Computer Gaming World's 1985 review credits Heitman with the Macintosh version too, praising the "good use of the Mac's user interface",[^ref-32] and the Ultima Codex adds the Commodore 64 version.[^ref-33] LaunchBox's community description calls that port one of the earliest commercially released games for the system.[^ref-5]
+He is credited with the Atari ST conversion of Ultima II: The Revenge of the Enchantress (1985).[^ref-16] Computer Gaming World's 1985 review credits Heitman with the Macintosh version too, praising the "good use of the Mac's user interface",[^ref-32] and the Ultima Codex adds the Commodore 64 version.[^ref-33] LaunchBox's community description calls the Atari ST port one of the earliest commercially released games for the system.[^ref-5]
 
 ### Sierra Years (1982–1991)
 
