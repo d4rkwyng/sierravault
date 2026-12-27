@@ -10,7 +10,7 @@ series: Red Baron
 engine: 3-Space
 protagonist: Player-created WWI pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-27'
 composer: [Charles (Chuck) Barth]
 description: Red Baron II is a World War I combat flight simulation developed by Dynamix
   and published by Sierra On-Line in December 1997, later patched into Red Baron 3D.
@@ -18,7 +18,7 @@ tags: [1990s, red-baron, sierra, simulation]
 ---
 # Red Baron II
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -220,7 +220,7 @@ In 2013, Dynamix veteran Damon Slye, by then running Mad Otter, tried to raise $
 
 ### Related Publications
 
-- **Red Baron II: The Official Strategy Guide:** Written by Chris Jensen for Prima Games, published February 1, 1998. 240 pages. Received criticism from reviewer M. Fazekas who called it "simply a repeat of the manual that comes with the game"[^ref-34]
+- **Red Baron II: The Official Strategy Guide:** Written by Chris Jensen for Prima Games, published February 1, 1998. 240 pages. A January 1999 Amazon customer review called it "simply a repeat of the manual that comes with the game"[^ref-34]
 - **Game Manual:** 228 numbered pages, ending with an index from page 225; the historical overview covers pages 5–64, the reference, tactics, aircraft and medals sections run through page 156, and game play begins on page 157[^ref-38]. A seller listing describes its diagrams, photographs, color illustrations of Allied and German planes, medals, and maps[^ref-32]
 
 ### Critical Perspective
