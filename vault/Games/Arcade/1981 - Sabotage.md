@@ -10,7 +10,7 @@ series: Standalone
 engine: Machine Language
 protagonist: Anti-aircraft gunner
 sierra_lineage: Core Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-27'
 description: Sabotage is a fixed shooter arcade game developed by Mark Allen and published
   by On-Line Systems in 1981 for the Apple II computer, an original design whose turret-versus-paratroopers
   concept was widely cloned.
@@ -18,7 +18,7 @@ tags: [1980s, shooter, sierra, standalone]
 ---
 # Sabotage
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -86,13 +86,15 @@ David Lubar's review in *Creative Computing* (November 1981) called Sabotage "a 
 
 In *Softalk*'s readers' poll of programs first marketed in late 1980 and 1981, published in April 1982, Sabotage placed 17th with an index of 48.07. Bill Budge's *Raster Blaster* won.[^ref-17] Retro365 gives the placing as 16th, but the poll table itself shows 17th.[^ref-4][^ref-17]
 
+*The Book of Apple Software 1983* graded it B+ overall, with an A for controllability and for holding interest and a C for game depth. It wrote that "While it might appear to be a trivial shoot-'em-up game, it's not — it is addictive", and called it "A very enjoyable and highly recommended game."[^ref-31] *The Survival Kit for Apple Computer Games* (1983) rated it "Good", two on a scale of four, and called paddles "almost a necessity".[^ref-32]
+
 The French magazine *Tilt* (#8, November/December 1983) included Sabotage in its "300 cartouches, cassettes et disquettes" buyer's guide. The guide listed it as a Mark Allen action game for the Apple II on disk at 250 F, gave it five stars for originality and four for interest, and summed it up as "Défendez un canon antiaérien des attaques d'un commando de parachutistes". Its verdict: "Quatre parachutistes au pied du canon et tout est fini pour vous."[^ref-16] UVList records Tilt's overall rating as 4/6 (66%).[^ref-14]
 
 ### Modern Assessment
 
-Retrospective analysis has been mixed. Data Driven Gamer rated Sabotage "Below average" in a June 2020 post, with the reviewer Ahab commenting "This was fun for a few minutes, but got old fast."[^ref-7]
+Retrospective analysis has been mixed. Data Driven Gamer rated Sabotage "Below average" in a June 2020 post, commenting "This was fun for a few minutes, but got old fast."[^ref-7]
 
-MobyGames user Katakis noted that "Mark Allen did a good job at making a version for the Apple II; the game was remarkable for the time, with its color graphics, smooth animation, and sound effects."[^ref-2] The same reviewer observed that "Like all of their other games, On-Line Systems has done a great job at bringing arcade games to the Apple II. The quality of the game may be crap today, but it was good for its time."[^ref-2]
+A MobyGames user review called it "remarkable for the time, with its color graphics, smooth animation, and sound effects."[^ref-2]
 
 **Aggregate Scores:**
 - **MobyGames:** 67% (one critic rating, from *Tilt*, the same review behind UVList's figure)[^ref-2]
@@ -103,13 +105,13 @@ MobyGames user Katakis noted that "Mark Allen did a good job at making a version
 
 ### Origins
 
-Mark Allen developed Sabotage as an original concept during a period when most home computer action games were direct clones of popular arcade titles.[^ref-4][^ref-6] His previous game, *Stellar Invaders*, was a Space Invaders clone that Apple published in 1980 as *Apple Stellar Invaders*.[^ref-4] In 1978 at the University of California, San Diego, Allen and Richard Gleaves had developed a 6502 interpreter for the Pascal programming language, which later became the foundation for Apple Pascal.[^ref-4]
+Mark Allen developed Sabotage as an original concept during a period when most home computer action games were direct clones of popular arcade titles.[^ref-4][^ref-6] His previous game, *Stellar Invaders*, was a Space Invaders clone that Apple published in 1980 as *Apple Stellar Invaders*.[^ref-4] In 1978 at the University of California, San Diego, Allen and Richard Gleaves had developed a 6502 interpreter for the Pascal programming language, which later became the foundation for Apple Pascal.[^ref-4] Gleaves recalled that the two "spent the summer of 1978 working on-campus at UCSD" on it.[^ref-33]
 
 Rather than copying an existing arcade game, Allen created a defensive shooter concept that would itself become widely imitated.[^ref-4][^ref-6]
 
 ### Production
 
-Sabotage was written in machine language.[^ref-6][^ref-20] No exact release day is documented, but period sources show it was on sale by May 1981. *Softalk*'s Top Thirty for May 1981 listed it at no. 11 as a new entry.[^ref-18] On-Line Systems' June 1981 "An Apple Arcade" advertisements in *Softalk* and *Creative Computing* offered it at $24.95 and said the arcade games were "available now at your local computer store".[^ref-19][^ref-21] Retro365 also reproduces an On-Line Systems advertisement featuring the game from the May 1981 issue of InfoWorld.[^ref-4] Retro365's "summer of 1981" and MobyGames' October 1, 1981 date both come later than these period sources.[^ref-2][^ref-4]
+Sabotage was written in machine language.[^ref-6][^ref-20] On-Line Systems' newsletter for June 1981 says the game had been introduced at the West Coast Computer Faire, where "we were surprised at the great reception it got."[^ref-34] No exact release day is documented, but period sources show it was on sale by May 1981. *Softalk*'s Top Thirty for May 1981 listed it at no. 11 as a new entry.[^ref-18] On-Line Systems' June 1981 "An Apple Arcade" advertisements in *Softalk* and *Creative Computing* offered it at $24.95 and said the arcade games were "available now at your local computer store".[^ref-19][^ref-21] Retro365 also reproduces an On-Line Systems advertisement featuring the game from the May 1981 issue of InfoWorld.[^ref-4] Retro365's "summer of 1981" and MobyGames' October 1, 1981 date both come later than these period sources.[^ref-2][^ref-4]
 
 Softalk noted that both Sabotage and Missile Defense were "arcade games authored outside the company but published by On-Line."[^ref-18] Allen followed it with *Pest Patrol*, which Sierra On-Line advertised in 1982 as "another fine HI-RES game by Mark Allen, author of SABOTAGE."[^ref-24]
 
@@ -138,37 +140,30 @@ Shells move roughly 8 or 12 pixels per frame, depending on whether the optional 
 - **File Size:** 16 KB[^ref-9]
 - **Input:** Paddle, Keyboard (D/F keys), Single-axis joystick[^ref-1][^ref-3]. On-Line Systems' catalogue entry says "Paddle or keyboard controlled."[^ref-27]
 
-### Cut Content
-
-No cut content has been documented in available research materials.
-
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original | By May 1981 | Apple II | Initial release, on *Softalk*'s May 1981 bestseller chart. Retro365 (summer 1981) and MobyGames (October 1, 1981) give later dates.[^ref-2][^ref-4][^ref-18] |
+| SierraVision | By October 1982 | Apple II | Advertised at $24.95 under the SierraVision and Sierra On-Line logos,[^ref-36] and listed in the SierraVision section of Sierra's catalogue.[^ref-28] The Sierra Chest says it was not re-released under that label, and no SierraVision box has been documented.[^ref-6] |
 | Atari conversion | Unknown | Atari 8-bit | Unofficial conversion. Player/Missile credits AtariAge user Shamus, and Retro365 credits "Hacker Cracker" (distributed as S.A.B.O.T.A.G.E).[^ref-4][^ref-10] |
 
 ### Technical Issues
 
 Andy McFadden's disassembly identified an apparent bug in the collision detection for falling bombs. The code at $6ae0 walks through the list of shell structures but uses the wrong structure size, so every entry after the first reads incorrect data and will likely fail to detect a collision.[^ref-1] Because bombs fall up to 5 pixels per frame, a bomb near the gun can also step over a shell that should hit it.[^ref-1]
 
-MobyGames reviewer Katakis criticised the placement of the score counter inside the turret rather than at the top of the screen. The review asks what would happen when a score passes 100 and spills beyond the edge of the turret.[^ref-2]
-
 ### Easter Eggs and Trivia
 
-- The game was an original concept at a time when most action games were arcade clones, which made it unusual for the era.[^ref-4][^ref-6]
 - Retro365 says Sabotage was "vastly pirated and became one of the most-played games on the Apple II in 1981".[^ref-4]
-- The back of the package insert carries a joke warning: "This game has been known to cause addiction and should be used with extreme caution."[^ref-29]
+- The back of the package carries a joke warning: "This game has been known to cause addiction and should be used with extreme caution."[^ref-29]
 - *Softline*'s first issue (September 1981) listed Apple co-founder Steve Wozniak as the Sabotage high-score holder, with 13,678 points.[^ref-23] By May 1982 its high-score list showed 86,431, by Steve Cloutier.[^ref-30] *Softalk*'s November 1981 subscription advertisement for *Softline* asked, "Can you top Woz's score in Sabotage?"[^ref-25] In November 1982 *Softline* wrote that readers "may have been surprised" to see Wozniak as "the early record holder in Sabotage". The same article called the game "an adult favorite", one that busy adults played as a mantra-like way to switch off.[^ref-24]
-- The Sierra Chest says the game was not re-released as a SierraVision title.[^ref-6] Retro365 says it was later announced under the SierraVision label but isn't sure that release ever materialized.[^ref-4] Sierra's own software catalogue does list Sabotage in its SierraVision section, on the same page as Pest Patrol.[^ref-28]
-- Each shell fired subtracts a point, a deliberate deterrent to "spray & pray" shooting.[^ref-1]
+- Jordan Mechner, later the author of *Karateka*, wrote in a journal on March 14, 1982, of Sabotage: "That's such a great game — it's original, fun, and a super programming job." That May the journal named On-Line as a second choice of publisher after Brøderbund: "They published Sabotage, after all, which I admire greatly."[^ref-35]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-No sales figures have been documented. Sabotage reached no. 11 on *Softalk*'s Top Thirty retail bestseller list for May 1981, its first month on the chart.[^ref-18] It rose to no. 9 for June 1981.[^ref-26] It placed 17th in *Softalk*'s readers' poll of the most popular programs of 1981.[^ref-17] Retro365 says it was also widely pirated.[^ref-4]
+No sales figures have been documented. Sabotage reached no. 11 on *Softalk*'s Top Thirty retail bestseller list for May 1981, its first month on the chart.[^ref-18] It rose to no. 9 for June 1981,[^ref-26] and was off the list for July and August.[^ref-37] It placed 17th in *Softalk*'s readers' poll of the most popular programs of 1981.[^ref-17] Retro365 says it was also widely pirated.[^ref-4]
 
 ### Clones and Derivatives
 
@@ -197,13 +192,7 @@ Sabotage was unofficially converted to the Atari 8-bit. The Player/Missile Podca
 
 ### Related Publications
 
-No official hint books or strategy guides have been documented.
-
-### Critical Perspective
-
-Retro365 frames Sabotage as an exception in an era when most home computer action titles "either were inspired by or directly copied" the arcade hits of the day. It also says the game "went on to become a classic" and spawned numerous clones.[^ref-4] The design was still being cloned more than two decades later, when Parachute came preloaded on the third-generation iPod in 2003.[^ref-3]
-
-On the technical side, Andy McFadden's disassembly documents pixel-accurate collision detection, single-pixel horizontal movement using seven pre-shifted copies of each shape, and exclusive-OR drawing on a single hi-res page.[^ref-1]
+On-Line Systems printed a strategy article by Ed Peters, "Strategy at Sabotage", in its June 1981 newsletter.[^ref-34] *The Survival Kit for Apple Computer Games* also covers the game's strategy.[^ref-32]
 
 ## Downloads
 
@@ -247,7 +236,7 @@ On the technical side, Andy McFadden's disassembly documents pixel-accurate coll
 
 [^ref-1]: [6502 Disassembly – Sabotage Technical Analysis](https://6502disassembly.com/a2-sabotage/) – Controls (D/F keys, paddle), time-based difficulty (768-frame lane expansions, bomber phases, levels 0–5), entity limits, XOR graphics, pixel-accurate collision, $6ae0 bug
 
-[^ref-2]: [MobyGames – Sabotage](https://www.mobygames.com/game/30150/sabotage/) – Release date (October 1, 1981, later than period sources show), credits, 67% critic aggregate (1 rating), Katakis user review, media and perspective
+[^ref-2]: [MobyGames – Sabotage](https://www.mobygames.com/game/30150/sabotage/) – Release date (October 1, 1981, later than period sources show), credits, 67% critic aggregate (1 rating), user review, media and perspective
 
 [^ref-3]: [Wikipedia – Sabotage (video game)](https://en.wikipedia.org/wiki/Sabotage_(video_game)) – Controls, turret swivel, scoring values, score floor, game-over conditions, clone list
 
@@ -295,3 +284,10 @@ On the technical side, Andy McFadden's disassembly documents pixel-accurate coll
 [^ref-28]: [Sierra On-Line software catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) – Table of contents: "SIERRAVISION ... Sabotage 8"; blurb on p. 8
 [^ref-29]: [On-Line Systems – Sabotage package insert (scan, Asimov mirror)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/games/misc/Sabotage.pdf) – $24.95, 32K, DOS 3.2 or 3.3, feature list
 [^ref-30]: [Softline, May 1982 – High Scores (Internet Archive)](https://archive.org/details/Softline_Magazine_Issue_1.5) – "Sabotage, On-Line 86,431 Steve Cloutier"
+[^ref-31]: The Book of Apple Software 1983, p. 389 – Sabotage: overall rating B+; 32K, $24.95; cited as text only
+[^ref-32]: Spangenburg and Moser, The Survival Kit for Apple Computer Games (1983), pp. xi, 60–62 – rating "Good" (two of four); strategy; cited as text only
+[^ref-33]: [Jefferson Computer Museum – UCSD P-System Museum](http://www.threedee.com/jcm/psystem/) – letter from Richard Gleaves on writing the 6502 interpreter with Mark Allen
+[^ref-34]: [The On-Line Letter, vol. 1 no. 1 (June 1981), p. 16 (Internet Archive)](https://archive.org/details/Sierra_On_Line_Letter_Volume_1_Number_1_June_1981) – "Strategy at Sabotage"; introduced at the "West Coast Computer Fairs"
+[^ref-35]: Jordan Mechner, The Making of Karateka: Journals 1982–1985 – entries for March 14 and May 12, 1982; cited as text only
+[^ref-36]: [Softalk, October 1982, p. 171 (Internet Archive)](https://archive.org/details/softalkv3n02oct1982) – Sabotage advertisement with SierraVision logo, $24.95
+[^ref-37]: Softalk, September and October 1981 – Top Thirty lists for July and August 1981 sales, without Sabotage; cited as text only
