@@ -78,7 +78,7 @@ The game has five aircraft[^ref-4][^ref-5]:
 **Jet:**
 - **Cessna CitationJet 525**[^ref-5].
 
-MobyGames' description lists both the 172P and 172R Skyhawks[^ref-12]. Sierra's October 1998 release calls the 1997 Cessna 172R "New in this title" for Pro Pilot USA[^ref-19], although PC Joker had already counted six aircraft in the German release of the original[^ref-29]. Games Domain reported that a beta of the game's second patch "added a new version of the Cessna 172"[^ref-31]. IGN's review says Pro Pilot '99 "adds only one new plane, and it's just a more recent version of the original game's Cessna 172"[^ref-15].
+MobyGames' description lists both the 172P and 172R Skyhawks[^ref-12]. Sierra's October 1998 release calls the 1997 Cessna 172R "New in this title" for Pro Pilot USA[^ref-19], although PC Joker had already counted six aircraft in the German release of the original[^ref-29]. PC Player explained that in the European edition the 172R had to be unlocked with an entry in an INI file[^ref-36]. Games Domain reported that a beta of the game's second patch "added a new version of the Cessna 172"[^ref-31]. IGN's review says Pro Pilot '99 "adds only one new plane, and it's just a more recent version of the original game's Cessna 172"[^ref-15].
 
 ### World and Scenery
 
@@ -234,3 +234,4 @@ The game was included in Gold Games 4 (1999) and X:Treme Flight Pack (1998)[^ref
 [^ref-33]: [Computer Games Magazine – Sierra announces release of Pro Pilot USA (Wayback Machine)](https://web.archive.org/web/20030810000935/http://www.cdmag.com/articles/014/135/sierra.html) - Joel Hulsey, posted October 1, 1998; "The second title in the Pro Pilot series"
 [^ref-34]: [Sierra UK – ProPilot highlights (Wayback Machine, October 23, 2000)](https://web.archive.org/web/20001023172320/http://www.sierra-online.co.uk:80/games/propilot/hilites.html) - "designed by Mark Peschnik, head of Sublogic" (sic); "Dynamix 3Space" engine; over 3,000 U.S. and European airports; 35 cities; five aircraft
 [^ref-35]: Sierra Buyer's Guide, Spring 1998, p. 16 - Sierra Pro Pilot, #83461, $54.95; five aircraft, 29 cities, "more than 2,500 airports across all of North America"
+[^ref-36]: [PC Player (Germany), March 1999, p. 103, Internet Archive](https://archive.org/details/PC-Player-German-Magazine-1999-03/page/n75/mode/2up) – Martin Schnelle, "Pro Pilot '99": 69; European edition of the original already had Western Europe, with the Cessna 172R unlocked by an INI-file entry
