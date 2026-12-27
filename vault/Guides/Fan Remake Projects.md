@@ -140,7 +140,7 @@ Multiple teams have created Space Quest fan games over the years:
 
 **Website:** [itch.io page](https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards)
 
-- **2026** — *Leisure Suit Larry in the Land of the Lounge Lizards* (C64) — Original: [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards]], Status: Released December 25, 2026[^ref-53][^ref-54]
+- **2026** — *Leisure Suit Larry in the Land of the Lounge Lizards* (C64) — Original: [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards]], Status: Released December 25, 2026[^ref-55]
 - A free, unofficial port with graphics reworked for the C64, SID music and some changed puzzles; players type commands as in the 1987 original[^ref-53]
 - Runs on a Commodore 64, a C128 in C64 mode, a C64 Ultimate or the VICE emulator, with five save slots[^ref-53]
 - Generation Amiga reports that it uses the team's own engine, not Sierra's AGI, and took about 31 months[^ref-54]
@@ -338,3 +338,4 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-52]: [AGDI forum – King's Quest I Remake v4.2 Release Candidate 1](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) — "Available for Testing," July 21, 2024
 [^ref-53]: [RetroBytes – Leisure Suit Larry in the Land of the Lounge Lizards (itch.io)](https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards) — "We reworked the graphics for the C64 and handed the SID over for the music and sound effects"
 [^ref-54]: [Generation Amiga – Leisure Suit Larry in the Land of the Lounge Lizards arrives on the C64 (December 27, 2026)](https://www.generationamiga.com/2026/12/27/leisure-suit-larry-in-the-land-of-the-lounge-lizards-arrives-on-the-c64/) — engine, development time
+[^ref-55]: [GamersExtra – Leisure Suit Larry Brings Lost Wages to the Commodore 64 (December 26, 2026)](https://gamersextra.com/news/leisure-suit-larry-brings-lost-wages-to-the-commodore-64/) — "released on Christmas Day, December 25, 2026"

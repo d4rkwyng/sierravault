@@ -10,7 +10,7 @@ series: Leisure Suit Larry
 engine: SCI1
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-08'
+last_updated: '2026-12-27'
 composer: [Christopher Braymen, Al Lowe]
 description: 'Leisure Suit Larry 1: In the Land of the Lounge Lizards VGA is a 1991
   remake of Sierra On-Line''s influential 1987 adult comedy adventure game, featuring
@@ -19,7 +19,7 @@ tags: [1990s, adventure, al-lowe, leisure-suit-larry, sci, sierra]
 ---
 # Leisure Suit Larry 1: In the Land of the Lounge Lizards (VGA)
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -127,7 +127,7 @@ This offhand comment sparked the entire concept. Williams agreed, and Lowe set a
 
 ### Production (original 1987 release)
 
-The original 1987 game was written in about three months, followed by two months of beta testing and refinement; Lowe later said he feared he had "blown six months of my life."[^ref-22] Lowe worked primarily from his home for the project.[^ref-21] Artist Mark Crowe, co-creator of the Space Quest series, created all the graphics in just four weeks while simultaneously working on Space Quest I, completing the art during weekends and evenings.[^ref-22]
+The original 1987 game was written in about three months, followed by two months of beta testing and refinement; Lowe later said he feared he had "blown six months of my life."[^ref-22] Lowe worked primarily from his home for the project.[^ref-21] Artist Mark Crowe, co-creator of the Space Quest series, created all the graphics in just four weeks while working full-time on another project, completing the art during weekends and evenings.[^ref-22]
 
 According to MobyGames' trivia for the 1987 original, Larry owes his first name to a friend of Lowe's "who believed himself to be a great lover", and his surname to economist Arthur Laffer.[^ref-40] According to Esquire, Lowe said in a Reddit AMA that the character was inspired by a Sierra software salesman who bragged about his conquests on sales trips.[^ref-20] In the original's small sprite, Larry's large nose was a technical limitation: "On the standard character, if you add a dot, he had a huge nose. If he had no dot, he had no nose," Lowe explained.[^ref-20]
 
