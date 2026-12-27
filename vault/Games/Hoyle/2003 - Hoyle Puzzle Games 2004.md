@@ -12,6 +12,7 @@ protagonist: ''
 sierra_lineage: Core Sierra
 last_updated: '2026-12-09'
 description: Hoyle Puzzle Games 2004 is a collection of 17 puzzle and arcade games, including two new games, Rays and Word Searches, released by Sierra Entertainment on September 2, 2003 for Windows.
+aliases: ["games/hoyle/2004-hoyle-puzzle-games"]
 tags: [2000s, hoyle, puzzle, sierra]
 ---
 # Hoyle Puzzle Games 2004
@@ -155,8 +156,8 @@ In a December 21, 2004 announcement, VU Games said it had reached an agreement w
 
 ## See Also
 
-- [[2004 - Hoyle Casino|← Previous: Hoyle Casino]]
-- [[2004 - Hoyle Table Games|→ Next: Hoyle Table Games]]
+- [[2003 - Hoyle Casino 2004|← Previous: Hoyle Casino]]
+- [[2003 - Hoyle Table Games 2004|→ Next: Hoyle Table Games]]
 
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
@@ -179,16 +180,16 @@ In a December 21, 2004 announcement, VU Games said it had reached an agreement w
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2002 - Hoyle Card Games 2003]]
+- [[2002 - Hoyle Casino 2003]]
 - [[2003 - Hoyle Majestic Chess]]
 - [[2004 - Hoyle Puzzle and Board Games 2005]]
 - [[2005 - Hoyle Board Games]]

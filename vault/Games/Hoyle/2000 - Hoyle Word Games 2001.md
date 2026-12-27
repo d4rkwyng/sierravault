@@ -14,6 +14,7 @@ last_updated: '2026-12-11'
 description: Hoyle Word Games 2001 is a nine-game word puzzle compilation developed
   and published by Sierra Entertainment, released for PC on November 14, 2000, with
   Windows and Mac OS requirements listed by Sierra.
+aliases: ["games/hoyle/2001-hoyle-word-games"]
 tags: [2000s, hoyle, puzzle, sierra]
 ---
 # Hoyle Word Games 2001
@@ -223,17 +224,17 @@ The game is documented in gaming databases.[^ref-12][^ref-23] GameSpot's archive
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2002 - Hoyle Card Games 2003]]
+- [[2002 - Hoyle Casino 2003]]
 - [[2003 - Hoyle Majestic Chess]]
-- [[2004 - Hoyle Casino]]
-- [[2004 - Hoyle Puzzle Games]]
-- [[2004 - Hoyle Table Games]]
+- [[2003 - Hoyle Casino 2004]]
+- [[2003 - Hoyle Puzzle Games 2004]]
+- [[2003 - Hoyle Table Games 2004]]
 - [[2005 - Hoyle Board Games]]
 - [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Casino 3D]]

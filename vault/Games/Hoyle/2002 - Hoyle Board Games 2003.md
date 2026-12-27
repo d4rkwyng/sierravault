@@ -14,6 +14,7 @@ last_updated: '2026-12-27'
 description: Hoyle Board Games 2003 is Sierra Entertainment's 18-game Hoyle board
   game collection for Windows and Macintosh, released in autumn 2002 with bonus
   Palm OS and Windows CE handheld games.
+aliases: ["games/hoyle/2003-hoyle-board-games"]
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Board Games 2003
@@ -22,7 +23,7 @@ tags: [2000s, hoyle, sierra]
 
 ## Overview
 
-Hoyle Board Games 2003 is Sierra Entertainment's 18-game edition of its Hoyle board game collection, first published on September 3, 2002, according to Sierra's copyright registration.[^ref-31] GameSpot lists a first release of September 7 and reviewed it that October.[^ref-29][^ref-19] "2003" is the edition name, though some databases date the game to January 2003.[^ref-1][^ref-7] The collection features 18 games, from Backgammon, Checkers, Chess and Pachisi to Gravity Tiles and Rummy Squares.[^ref-6][^ref-9][^ref-20] Sierra's Hoyle catalog page (captured February 2003) still described it as "Backgammon, Checkers, Chess, Dominoes, Pachisi, Mahjong Tiles, or 12 other classics."[^ref-27] The next year's edition was renamed [[2004 - Hoyle Table Games|Hoyle Table Games]], with Mancala replaced by Maximum Pool.[^ref-32]
+Hoyle Board Games 2003 is Sierra Entertainment's 18-game edition of its Hoyle board game collection, first published on September 3, 2002, according to Sierra's copyright registration.[^ref-31] GameSpot lists a first release of September 7 and reviewed it that October.[^ref-29][^ref-19] "2003" is the edition name, though some databases date the game to January 2003.[^ref-1][^ref-7] The collection features 18 games, from Backgammon, Checkers, Chess and Pachisi to Gravity Tiles and Rummy Squares.[^ref-6][^ref-9][^ref-20] Sierra's Hoyle catalog page (captured February 2003) still described it as "Backgammon, Checkers, Chess, Dominoes, Pachisi, Mahjong Tiles, or 12 other classics."[^ref-27] The next year's edition was renamed [[2003 - Hoyle Table Games 2004|Hoyle Table Games]], with Mancala replaced by Maximum Pool.[^ref-32]
 
 The ESRB rated the game E for Everyone (Comic Mischief) and lists it for Macintosh, Palm Pilot, Windows PC and Pocket PC.[^ref-4] The handheld entries reflect bonus PDA versions of two of the games, Mahjong Tiles and Backgammon, which could be uploaded to a Palm or Windows handheld.[^ref-19] Sierra's product page says these bonus games were "available in specially marked versions," so not every copy included them.[^ref-20] The package included Webster's New World College Dictionary and a free Hoyle rulebook and strategy guide.[^ref-6]
 
@@ -188,13 +189,13 @@ GameSpot found it well suited "to those quick breaks during the day," but noted 
 ## See Also
 
 - [[2002 - Hoyle Puzzle Games|← Previous: Hoyle Puzzle Games]]
-- [[2003 - Hoyle Card Games|→ Next: Hoyle Card Games]]
+- [[2002 - Hoyle Card Games 2003|→ Next: Hoyle Card Games]]
 
 - [[Hoyle Series]]
 - [[1997 - Hoyle Classic Board Games]]
-- [[2001 - Hoyle Board Games]]
-- [[2003 - Hoyle Casino]]
-- [[2004 - Hoyle Table Games]]
+- [[2000 - Hoyle Board Games 2001]]
+- [[2002 - Hoyle Casino 2003]]
+- [[2003 - Hoyle Table Games 2004]]
 - [[2005 - Hoyle Board Games]]
 
 ## References

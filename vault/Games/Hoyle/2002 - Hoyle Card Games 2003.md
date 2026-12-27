@@ -13,6 +13,7 @@ sierra_lineage: Core Sierra
 last_updated: '2026-12-10'
 description: Hoyle Card Games 2003 is a comprehensive digital card game collection
   developed and published by Sierra Entertainment as part of the long-running Hoyle franchise.
+aliases: ["games/hoyle/2003-hoyle-card-games"]
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Card Games 2003
@@ -193,8 +194,8 @@ GameSpot's verdict framed the edition as a competent but incremental annual upda
 
 ## See Also
 
-- [[2003 - Hoyle Board Games|← Previous: Hoyle Board Games]]
-- [[2003 - Hoyle Casino|→ Next: Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003|← Previous: Hoyle Board Games]]
+- [[2002 - Hoyle Casino 2003|→ Next: Hoyle Casino]]
 
 - [[Hoyle Series]]
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
@@ -218,17 +219,17 @@ GameSpot's verdict framed the edition as a competent but incremental annual upda
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
 - [[2003 - Hoyle Majestic Chess]]
-- [[2004 - Hoyle Casino]]
-- [[2004 - Hoyle Puzzle Games]]
-- [[2004 - Hoyle Table Games]]
+- [[2003 - Hoyle Casino 2004]]
+- [[2003 - Hoyle Puzzle Games 2004]]
+- [[2003 - Hoyle Table Games 2004]]
 - [[2005 - Hoyle Board Games]]
 - [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Casino 3D]]

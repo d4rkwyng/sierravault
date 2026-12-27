@@ -14,6 +14,7 @@ last_updated: '2026-12-27'
 description: Hoyle Table Games 2004 is an 18-game collection of classic table games
   in Sierra's Hoyle series, released for Windows on September 2, 2003, with pool programming
   by Buzz Monkey Software.
+aliases: ["games/hoyle/2004-hoyle-table-games"]
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Table Games 2004
@@ -103,7 +104,7 @@ Amazon.ca customer reviews were mixed. One customer called the set "addictive, e
 
 ### Production
 
-GameZone described the game as "the renamed [[2003 - Hoyle Board Games|Hoyle Board Games 2003]]," with Mancala removed and Maximum Pool added[^ref-34]. Buzz Monkey Software, founded in 2001 by five senior Dynamix employees, programmed its version of Maximum Pool[^ref-33][^ref-36]. MobyGames credits 78 people[^ref-23].
+GameZone described the game as "the renamed [[2002 - Hoyle Board Games 2003|Hoyle Board Games 2003]]," with Mancala removed and Maximum Pool added[^ref-34]. Buzz Monkey Software, founded in 2001 by five senior Dynamix employees, programmed its version of Maximum Pool[^ref-33][^ref-36]. MobyGames credits 78 people[^ref-23].
 
 **Development Credits:**[^ref-23]
 - **Executive Producer:** Stephen H. Van Horn
@@ -162,7 +163,7 @@ Encore Software published the series from 2005 to 2016[^ref-1]. Vivendi Universa
 
 ## See Also
 
-- [[2004 - Hoyle Puzzle Games|← Previous: Hoyle Puzzle Games]]
+- [[2003 - Hoyle Puzzle Games 2004|← Previous: Hoyle Puzzle Games]]
 - [[2004 - Hoyle Card Games 2005|→ Next: Hoyle Card Games 2005]]
 
 - [[Hoyle Series]]
@@ -187,19 +188,19 @@ Encore Software published the series from 2005 to 2016[^ref-1]. Vivendi Universa
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2002 - Hoyle Card Games 2003]]
+- [[2002 - Hoyle Casino 2003]]
 - [[2003 - Hoyle Majestic Chess]]
-- [[2004 - Hoyle Casino]]
-- [[2004 - Hoyle Puzzle Games]]
+- [[2003 - Hoyle Casino 2004]]
+- [[2003 - Hoyle Puzzle Games 2004]]
 - [[2004 - Hoyle Card Games 2005]]
 - [[2004 - Hoyle Puzzle and Board Games 2005]]
 - [[2005 - Hoyle Board Games]]

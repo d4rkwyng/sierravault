@@ -411,12 +411,12 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2000 - Ground Control - Dark Conspiracy|Ground Control - Dark Conspiracy]] — Series: Ground Control, Type: Real-Time Tactics
 - [[2000 - Gunman Chronicles|Gunman Chronicles]] — Type: First-Person Shooter
 - [[2000 - Homeworld - Cataclysm|Homeworld - Cataclysm]] — Series: Homeworld, Type: Real-Time Strategy
-- [[2001 - Hoyle Board Games|Hoyle Board Games 2001]] — Series: Hoyle Board Games, Type: Board Game Compilation[^ref-16]
+- [[2000 - Hoyle Board Games 2001|Hoyle Board Games 2001]] — Series: Hoyle Board Games, Type: Board Game Compilation[^ref-16]
 - [[2000 - Hoyle Casino|Hoyle Casino 2001]] — Series: Hoyle, Type: Gambling
 - [[2000 - Hoyle Crosswords|Hoyle Crosswords]] — Series: Hoyle, Type: Puzzle
 - [[2000 - Hoyle Kids Games|Hoyle Kids Games 2000]] — Series: Hoyle Series, Type: Board and Card Games
 - [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] — Series: Hoyle Series, Type: Board games
-- [[2001 - Hoyle Word Games|Hoyle Word Games 2001]] — Series: Hoyle, Type: Puzzle
+- [[2000 - Hoyle Word Games 2001|Hoyle Word Games 2001]] — Series: Hoyle, Type: Puzzle
 - [[2000 - Maximum Pool|Maximum Pool]] — Series: 3D Ultra, Type: Sports/Pool
 - [[2000 - No One Lives Forever|No One Lives Forever]] — Series: No One Lives Forever, Type: First-Person Shooter/Stealth
 - [[2000 - PGA Championship Golf 2000|PGA Championship Golf 2000]] — Series: PGA Championship Golf, Type: Sports
@@ -445,9 +445,9 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2002 - Adiboo - Paziral's Secret|Adiboo - Paziral's Secret]] — Series: Adibou, Type: Action
 - [[2002 - Emperor - Rise of the Middle Kingdom|Emperor - Rise of the Middle Kingdom]] — Series: City Building Series, Type: City-Building Strategy
 - [[2002 - Empire Earth - The Art of Conquest|Empire Earth - The Art of Conquest]] — Series: Empire Earth, Type: Real-Time Strategy
-- [[2003 - Hoyle Board Games|Hoyle Board Games 2003]] — Series: Hoyle, Type: Board Games/Compilation
-- [[2003 - Hoyle Card Games|Hoyle Card Games 2003]] — Series: Hoyle, Type: Card Games
-- [[2003 - Hoyle Casino|Hoyle Casino 2003]] — Series: Hoyle, Type: Casino Simulation[^ref-17]
+- [[2002 - Hoyle Board Games 2003|Hoyle Board Games 2003]] — Series: Hoyle, Type: Board Games/Compilation
+- [[2002 - Hoyle Card Games 2003|Hoyle Card Games 2003]] — Series: Hoyle, Type: Card Games
+- [[2002 - Hoyle Casino 2003|Hoyle Casino 2003]] — Series: Hoyle, Type: Casino Simulation[^ref-17]
 - [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] — Series: Hoyle Casino, Type: Casino Simulation
 - [[2002 - Hoyle Puzzle Games|Hoyle Puzzle Games 2002]] — Series: Hoyle Series, Type: Puzzle
 - **[[2002 - King's Quest II+ - Romancing the Stones|King's Quest II+ - Romancing the Stones]]** *(Fan)* — Series: King's Quest, Type: Adventure
@@ -458,10 +458,10 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 ### 2003
 - [[2003 - Contract J.A.C.K.|Contract J.A.C.K.]] — Series: No One Lives Forever, Type: First-Person Shooter
 - [[2003 - Homeworld 2|Homeworld 2]] — Series: Homeworld, Type: Real-Time Strategy
-- [[2004 - Hoyle Casino|Hoyle Casino 2004]] — Series: Hoyle, Type: Casino/Gambling[^ref-18]
+- [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] — Series: Hoyle, Type: Casino/Gambling[^ref-18]
 - [[2003 - Hoyle Majestic Chess|Hoyle Majestic Chess]] — Series: Hoyle, Type: Chess / Strategy / Educational
-- [[2004 - Hoyle Puzzle Games|Hoyle Puzzle Games 2004]] — Series: Hoyle, Type: Puzzle
-- [[2004 - Hoyle Table Games|Hoyle Table Games 2004]] — Series: Hoyle, Type: Board Game[^ref-19]
+- [[2003 - Hoyle Puzzle Games 2004|Hoyle Puzzle Games 2004]] — Series: Hoyle, Type: Puzzle
+- [[2003 - Hoyle Table Games 2004|Hoyle Table Games 2004]] — Series: Hoyle, Type: Board Game[^ref-19]
 - [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] — Series: NASCAR Racing, Type: Racing Simulation
 - [[2003 - SWAT - Global Strike Team|SWAT - Global Strike Team]] — Series: SWAT, Type: Tactical Shooter
 - **[[2003 - Space Quest 0 - Replicated|Space Quest 0 - Replicated]]** *(Fan)* — Series: Space Quest (Fan Game), Type: Adventure

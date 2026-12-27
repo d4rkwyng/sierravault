@@ -14,6 +14,7 @@ last_updated: '2026-12-10'
 description: Hoyle Casino 2003 is a casino simulation released under the Sierra Entertainment
   label in September 2002 for Windows and Macintosh, with Blackjack and Video Poker for
   Palm OS and Windows CE handhelds.
+aliases: ["games/hoyle/2003-hoyle-casino"]
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Casino 2003
@@ -22,7 +23,7 @@ tags: [2000s, hoyle, sierra]
 
 ## Overview
 
-Hoyle Casino 2003 is a casino simulation released under the [[Sierra On-Line|Sierra Entertainment]] label in September 2002 for Windows and Macintosh[^ref-1][^ref-2][^ref-22]. The "2003" in its title names the edition year, not the release year: Sierra announced the Hoyle 2003 titles as "now offered in stores nationwide" on 20 September 2002, and US listings date the game to September 2002[^ref-23][^ref-24][^ref-25]. The Sierra Chest catalogues it as "Hoyle Casino 7", and the ESRB rated it under the title "Hoyle Casino Games 2003"[^ref-8][^ref-22]. As part of Sierra's Hoyle Casino series, itself a spin-off of Hoyle's Official Book of Games, it followed Hoyle Casino 2002 ([[2001 - Hoyle Casino]]) and preceded Hoyle Casino 2004 ([[2004 - Hoyle Casino]])[^ref-3]. Its retail listing advertised over 400 variations of classic casino games set within a realistic Las Vegas environment[^ref-4].
+Hoyle Casino 2003 is a casino simulation released under the [[Sierra On-Line|Sierra Entertainment]] label in September 2002 for Windows and Macintosh[^ref-1][^ref-2][^ref-22]. The "2003" in its title names the edition year, not the release year: Sierra announced the Hoyle 2003 titles as "now offered in stores nationwide" on 20 September 2002, and US listings date the game to September 2002[^ref-23][^ref-24][^ref-25]. The Sierra Chest catalogues it as "Hoyle Casino 7", and the ESRB rated it under the title "Hoyle Casino Games 2003"[^ref-8][^ref-22]. As part of Sierra's Hoyle Casino series, itself a spin-off of Hoyle's Official Book of Games, it followed Hoyle Casino 2002 ([[2001 - Hoyle Casino]]) and preceded Hoyle Casino 2004 ([[2003 - Hoyle Casino 2004]])[^ref-3]. Its retail listing advertised over 400 variations of classic casino games set within a realistic Las Vegas environment[^ref-4].
 
 The title featured fourteen standard casino games including Blackjack, Craps, Roulette, Poker, Slots, Baccarat, Caribbean Stud Poker, Three Card Poker, Let It Ride, Pai Gow Poker, Video Blackjack, Video Poker, Horse Racing, and Keno[^ref-5][^ref-6]. Its marketing promised ten animated 3D characters, five of them new for the 2003 edition[^ref-4][^ref-5]; Sierra's own product page for the game offered multi-player mode for up to four people on one computer and tournament play[^ref-27], and described the characters as having 8,500 phrases between them[^ref-28]. The game also supported handheld gaming, with Blackjack and Video Poker available for Palm OS and Windows CE devices[^ref-4][^ref-7][^ref-23].
 
@@ -198,10 +199,10 @@ Customer reviews written more than a decade after release show players still usi
 
 ## See Also
 
-- [[2003 - Hoyle Card Games|← Previous: Hoyle Card Games]]
+- [[2002 - Hoyle Card Games 2003|← Previous: Hoyle Card Games]]
 - [[2003 - Hoyle Majestic Chess|→ Next: Hoyle Majestic Chess]]
 - [[2001 - Hoyle Casino|← Previous Hoyle Casino edition: Hoyle Casino 2002]]
-- [[2004 - Hoyle Casino|→ Next Hoyle Casino edition: Hoyle Casino 2004]]
+- [[2003 - Hoyle Casino 2004|→ Next Hoyle Casino edition: Hoyle Casino 2004]]
 
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
 - [[1990 - Hoyle Official Book of Games - Volume 2]]
@@ -224,17 +225,17 @@ Customer reviews written more than a decade after release show players still usi
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2004 - Hoyle Casino]]
-- [[2004 - Hoyle Puzzle Games]]
-- [[2004 - Hoyle Table Games]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2003 - Hoyle Casino 2004]]
+- [[2003 - Hoyle Puzzle Games 2004]]
+- [[2003 - Hoyle Table Games 2004]]
 - [[2005 - Hoyle Board Games]]
 - [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Casino 3D]]

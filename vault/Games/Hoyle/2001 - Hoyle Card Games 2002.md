@@ -137,7 +137,7 @@ A 2025 personal retrospective by the blogger Jefklak found that the game "does n
 | September 30, 2001 | PC/Mac | Macworld reports the 2002 Hoyle line "has released"[^ref-3] |
 | 2002 | Windows, Macintosh | MobyGames dates both platforms 2002[^ref-1] |
 
-Note: "2002" is the edition name; the game was on sale in autumn 2001, and Amazon.com customers were reviewing it by November 8, 2001.[^ref-23] GameFAQs and Metacritic give September 7, 2002,[^ref-7][^ref-16] which is the first release date The Sierra Chest lists for the following edition, [[2003 - Hoyle Card Games|Hoyle Card Games 2003]].[^ref-36] WorthPlaying's April 15, 2002 report on the Hoyle line gave "Available: May 31st 2002".[^ref-30]
+Note: "2002" is the edition name; the game was on sale in autumn 2001, and Amazon.com customers were reviewing it by November 8, 2001.[^ref-23] GameFAQs and Metacritic give September 7, 2002,[^ref-7][^ref-16] which is the first release date The Sierra Chest lists for the following edition, [[2002 - Hoyle Card Games 2003|Hoyle Card Games 2003]].[^ref-36] WorthPlaying's April 15, 2002 report on the Hoyle line gave "Available: May 31st 2002".[^ref-30]
 
 ### Trivia
 
@@ -171,7 +171,7 @@ A separate Game Boy Color *Hoyle Card Games* (2000) was developed by Sandbox Stu
 ## See Also
 
 - [[Hoyle Series]]
-- [[2001 - Hoyle Board Games|← Previous: Hoyle Board Games 2001]]
+- [[2000 - Hoyle Board Games 2001|← Previous: Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino|→ Next: Hoyle Casino 2002]]
 
 - [[1989 - Hoyle Official Book of Games - Volume 1]]
@@ -196,16 +196,16 @@ A separate Game Boy Color *Hoyle Card Games* (2000) was developed by Sandbox Stu
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2002 - Hoyle Card Games 2003]]
+- [[2002 - Hoyle Casino 2003]]
 - [[2003 - Hoyle Majestic Chess]]
-- [[2004 - Hoyle Casino]]
-- [[2004 - Hoyle Puzzle Games]]
-- [[2004 - Hoyle Table Games]]
+- [[2003 - Hoyle Casino 2004]]
+- [[2003 - Hoyle Puzzle Games 2004]]
+- [[2003 - Hoyle Table Games 2004]]
 - [[2005 - Hoyle Board Games]]
 - [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Casino 3D]]

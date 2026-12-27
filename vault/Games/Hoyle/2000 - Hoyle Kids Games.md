@@ -204,8 +204,8 @@ Sierra followed it with Hoyle Kids Games 2002, which GameFAQs dates to September
 - [[Hoyle Series]] — Series overview
 - [[2001 - Hoyle Kids Games]] — Follow-up edition
 - [[2000 - Hoyle Casino]] — Sierra Attractions Hoyle release of the same year
-- [[2001 - Hoyle Board Games]] — Companion Hoyle board-game collection
-- [[2001 - Hoyle Word Games]] — Companion Hoyle word-game collection
+- [[2000 - Hoyle Board Games 2001]] — Companion Hoyle board-game collection
+- [[2000 - Hoyle Word Games 2001]] — Companion Hoyle word-game collection
 
 ## References
 

@@ -14,6 +14,7 @@ last_updated: '2026-12-23'
 description: 'Hoyle Casino 2004 is a casino simulation game developed and published
   by Sierra Entertainment, released on September 2, 2003 for Windows PC, with
   a drink reward system, talking opponents and character creation.'
+aliases: ["games/hoyle/2004-hoyle-casino"]
 tags: [2000s, hoyle-s-official-book-of-games, sierra]
 ---
 # Hoyle Casino 2004
@@ -178,19 +179,19 @@ Hoyle Casino 2004 is a modest, little-documented entry in a long-running series.
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2002 - Hoyle Card Games 2003]]
+- [[2002 - Hoyle Casino 2003]]
 - [[2003 - Hoyle Majestic Chess]]
-- [[2004 - Hoyle Puzzle Games]]
-- [[2004 - Hoyle Table Games]]
+- [[2003 - Hoyle Puzzle Games 2004]]
+- [[2003 - Hoyle Table Games 2004]]
 - [[2005 - Hoyle Board Games]]
 - [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Casino 3D]]

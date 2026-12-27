@@ -23,7 +23,7 @@ tags: [2000s, hoyle-casino, sierra]
 
 Hoyle Casino 3D is a Windows casino game set in a "fully rendered 3D animated casino"[^ref-3], marketed as "the only casino title powered by RenderWare"[^ref-1]. It was produced under Vivendi/Sierra: the ESRB first rated it under Vivendi Games, and the barcode on the US retail release contains Sierra's item number, 72199[^ref-3][^ref-9][^ref-24]. [[Encore Software]] released it in the US on January 3, 2005[^ref-2][^ref-12][^ref-22][^ref-23], shortly after Vivendi Universal Games divested its Hoyle-branded software to Navarre's Encore subsidiary in December 2004[^ref-17][^ref-19].
 
-Store and database descriptions count the games differently. GameFAQs and Metacritic describe "more than 21 casino games," including blackjack, video slots, video poker, craps and roulette[^ref-2][^ref-4]. Retail copy claims "40 of your favorite casino games" with "over 300 different game variations"[^ref-3]; Amazon UK's description says "more than 300 different variations of 40 classic casino games"[^ref-1], and Encore's own catalog listed it with "over 300 casino game variations" at $29.99[^ref-20]. GameSpy's Casino 3D listing gives "over 500 game variations", but that figure, like the rest of its feature list, repeats Sierra's 2003 copy for [[2004 - Hoyle Casino|Hoyle Casino (2004)]], which Encore's catalog sold separately "with over 500 games and variations"[^ref-12][^ref-27][^ref-20]. Players create their own animated character and play against animated 3D opponents, in modes "ranging from tutorial to tournament"[^ref-4].
+Store and database descriptions count the games differently. GameFAQs and Metacritic describe "more than 21 casino games," including blackjack, video slots, video poker, craps and roulette[^ref-2][^ref-4]. Retail copy claims "40 of your favorite casino games" with "over 300 different game variations"[^ref-3]; Amazon UK's description says "more than 300 different variations of 40 classic casino games"[^ref-1], and Encore's own catalog listed it with "over 300 casino game variations" at $29.99[^ref-20]. GameSpy's Casino 3D listing gives "over 500 game variations", but that figure, like the rest of its feature list, repeats Sierra's 2003 copy for [[2003 - Hoyle Casino 2004|Hoyle Casino (2004)]], which Encore's catalog sold separately "with over 500 games and variations"[^ref-12][^ref-27][^ref-20]. Players create their own animated character and play against animated 3D opponents, in modes "ranging from tutorial to tournament"[^ref-4].
 
 Writing in 2015, an Encore representative recalled the game as an experiment: "We even tried a 3D rendition of Hoyle Casino called Hoyle Casino 3D"[^ref-7]. The same post says Encore started by distributing Sierra's 2004-era Hoyle products under its own box branding[^ref-7]. It drew almost no professional reviews, and the few user reviews on record are mixed to negative[^ref-1][^ref-4][^ref-8].
 
@@ -193,20 +193,20 @@ Hoyle Casino 3D sits at the handover of the Hoyle brand from Vivendi/Sierra to E
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2002 - Hoyle Card Games 2003]]
+- [[2002 - Hoyle Casino 2003]]
 - [[2003 - Hoyle Majestic Chess]]
-- [[2004 - Hoyle Casino]]
-- [[2004 - Hoyle Puzzle Games]]
-- [[2004 - Hoyle Table Games]]
+- [[2003 - Hoyle Casino 2004]]
+- [[2003 - Hoyle Puzzle Games 2004]]
+- [[2003 - Hoyle Table Games 2004]]
 - [[2004 - Hoyle Puzzle and Board Games 2005]]
 - [[2005 - Hoyle Board Games]]
 - [[2005 - Hoyle Texas Hold Em]]

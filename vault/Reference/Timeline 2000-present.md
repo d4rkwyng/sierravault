@@ -49,7 +49,7 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 - [[2002 - Emperor - Rise of the Middle Kingdom|Emperor: Rise of the Middle Kingdom]] (Impressions / BreakAway / Sierra)[^ref-83]
 - [[2002 - NASCAR Racing 2002 Season|NASCAR Racing 2002 Season]] (Papyrus / Sierra)[^ref-84]
 - [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] (Sierra)[^ref-85]
-- [[2003 - Hoyle Card Games|Hoyle Card Games]] (Sierra; released September 2002)[^ref-86]
+- [[2002 - Hoyle Card Games 2003|Hoyle Card Games]] (Sierra; released September 2002)[^ref-86]
 - [[2002 - No One Lives Forever 2|No One Lives Forever 2: A Spy in H.A.R.M.'s Way]] (Monolith Productions / Sierra; October 1, 2002)[^ref-55]
 
 ## 2003
@@ -57,8 +57,8 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 **Major releases:**
 - [[2003 - Homeworld 2|Homeworld 2]] (Relic / Sierra) — Last Sierra-published Relic title before THQ bought the studio[^ref-87]
 - [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] (Papyrus / Sierra) — Final entry in the series[^ref-88]
-- [[2004 - Hoyle Casino|Hoyle Casino 2004]] (Sierra; released September 2, 2003)[^ref-89]
-- [[2004 - Hoyle Puzzle Games|Hoyle Puzzle Games]] (Sierra; released September 2, 2003)[^ref-90]
+- [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] (Sierra; released September 2, 2003)[^ref-89]
+- [[2003 - Hoyle Puzzle Games 2004|Hoyle Puzzle Games]] (Sierra; released September 2, 2003)[^ref-90]
 - [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]] (Argonaut Games / Sierra; PlayStation 2 and Xbox, October 28, 2003)[^ref-56]
 
 ## 2004

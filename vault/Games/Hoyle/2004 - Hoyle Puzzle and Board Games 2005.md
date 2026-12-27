@@ -41,7 +41,7 @@ Metacritic and GameFAQs credit Sierra Entertainment as developer and VU Games as
 
 ### Puzzle Games
 
-Best Buy's listing says players can "Try to complete 18 different puzzle games, including crosswords and word searches"[^ref-12]. Metacritic describes the puzzle half as 18 puzzle games ranging "from Mahjong Titles to Word Searches"[^ref-3]; Sierra's own product page says "from crosswords to word searches"[^ref-15]. In March 2005 the official Hoyle site described the then-current Hoyle Puzzle Games as adding "two new puzzle games—Rays and Word Searches," along with 1,000 crossword puzzles[^ref-18]; that page carries a 2003 Sierra Entertainment copyright, so it may describe an earlier edition (see [[2004 - Hoyle Puzzle Games]]) rather than this compilation's puzzle disc[^ref-18]. eBay's catalog entry for the bundle (same UPC) names Anagrams, Crosswords, Gravity Tiles, Hangman, The Incredible Machine, MahJonng Tiles, Slide Tiles, Edge Tiles, Maze Racer, Maze Raider, Memory Tiles, Placer Racer, Solitaire Arcade, Star Collector and Time Breaker among the puzzle games[^ref-19], though that catalog text also contains evident errors (it repeats Gravity Tiles and MahJonng Tiles in the board-game list).
+Best Buy's listing says players can "Try to complete 18 different puzzle games, including crosswords and word searches"[^ref-12]. Metacritic describes the puzzle half as 18 puzzle games ranging "from Mahjong Titles to Word Searches"[^ref-3]; Sierra's own product page says "from crosswords to word searches"[^ref-15]. In March 2005 the official Hoyle site described the then-current Hoyle Puzzle Games as adding "two new puzzle games—Rays and Word Searches," along with 1,000 crossword puzzles[^ref-18]; that page carries a 2003 Sierra Entertainment copyright, so it may describe an earlier edition (see [[2003 - Hoyle Puzzle Games 2004]]) rather than this compilation's puzzle disc[^ref-18]. eBay's catalog entry for the bundle (same UPC) names Anagrams, Crosswords, Gravity Tiles, Hangman, The Incredible Machine, MahJonng Tiles, Slide Tiles, Edge Tiles, Maze Racer, Maze Raider, Memory Tiles, Placer Racer, Solitaire Arcade, Star Collector and Time Breaker among the puzzle games[^ref-19], though that catalog text also contains evident errors (it repeats Gravity Tiles and MahJonng Tiles in the board-game list).
 
 The puzzle disc itself is titled Hoyle Puzzle Games 2005: Redump records it as part of this bundle, paired with the board disc[^ref-25]. MobyGames' entry under that title lists 21 games, among them Edge Tiles, Slide Tiles, Rays and The Incredible Machine: Even More Contraptions[^ref-5]. That list names no crosswords, hangman or word searches, so it is not a full match for the 18 games advertised, and no complete list of the 18 has been found.
 
@@ -156,20 +156,20 @@ The game is also listed on RAWG and IGDB.[^ref-11][^ref-14]
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2002 - Hoyle Card Games 2003]]
+- [[2002 - Hoyle Casino 2003]]
 - [[2003 - Hoyle Majestic Chess]]
-- [[2004 - Hoyle Casino]]
-- [[2004 - Hoyle Puzzle Games]]
-- [[2004 - Hoyle Table Games]]
+- [[2003 - Hoyle Casino 2004]]
+- [[2003 - Hoyle Puzzle Games 2004]]
+- [[2003 - Hoyle Table Games 2004]]
 - [[2005 - Hoyle Board Games]]
 - [[2004 - Hoyle Card Games 2005]]
 - [[2005 - Hoyle Casino 3D]]

@@ -62,7 +62,7 @@ The Hoyle series began in 1989 and was initially developed and published by Sier
 
 Years follow each game's SierraVault page. Hoyle Board Games was developed by Sierra Entertainment; GameFAQs lists Encore Software as publisher of the US release (barcode 705381100270), while MobyGames credits Sierra Entertainment as its publisher.[^ref-28][^ref-20]
 
-Encore also sold older Sierra titles. Its online catalogue in April 2005 offered [[2004 - Hoyle Casino|Hoyle Casino 2004]] and [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle and Board Games 2005]] at $19.99 each,[^ref-38] and it reissued [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] under its own name.[^ref-39] Its 2005 *Hoyle Slots & Video Poker* was a reissue of a 2001 Sierra edition of [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]].[^ref-41]
+Encore also sold older Sierra titles. Its online catalogue in April 2005 offered [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] and [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle and Board Games 2005]] at $19.99 each,[^ref-38] and it reissued [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] under its own name.[^ref-39] Its 2005 *Hoyle Slots & Video Poker* was a reissue of a 2001 Sierra edition of [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]].[^ref-41]
 
 ## Current Status
 

@@ -80,12 +80,12 @@ At GameHouse he did graphic design on three Little Shop games: Road Trip, Memori
 | 1999 | [[1999 - Hoyle Word Games\|Hoyle Word Games]] | Sr. Artist - Project Lead (Macintosh) |
 | 2000 | [[2000 - Hoyle Casino\|Hoyle Casino (2000)]] (sold as Hoyle Casino 2001) | Sr. Artist, 3D Illustrator (Windows); Designer, Lead Artist (Macintosh); Lead Artist (Dreamcast)[^ref-20][^ref-21] |
 | 2000 | [[2000 - Hoyle Kids Games\|Hoyle Kids Games]] | Designer, Lead Artist[^ref-8] |
-| 2000 | [[2001 - Hoyle Board Games\|Hoyle Board Games 2001]] | Designer, Lead Artist |
+| 2000 | [[2000 - Hoyle Board Games 2001\|Hoyle Board Games 2001]] | Designer, Lead Artist |
 | 2000 | [[2000 - PGA Championship Golf 2000\|PGA Championship Golf 2000]] | Gallery Models (credited as Rabih Abourjaoude) |
 | 2001 | [[2001 - Hoyle Casino\|Hoyle Casino (2001)]] (sold as Hoyle Casino 2002) | Art Director |
 | 2002 | [[2002 - Hoyle Casino Empire\|Hoyle Casino Empire]] | Additional Art |
 | 2002 | Dell Magazines Crosswords | Art Director |
-| 2003 | [[2004 - Hoyle Table Games\|Hoyle Table Games 2004]] | Designer, Art Director[^ref-19] |
+| 2003 | [[2003 - Hoyle Table Games 2004\|Hoyle Table Games 2004]] | Designer, Art Director[^ref-19] |
 | 2004 | Card Games: Hoyle 2004 Edition | Designer, Art Director |
 | 2004 | [[2004 - Hoyle Card Games 2005\|Hoyle Card Games 2005]] | Additional Design, Art Director |
 | 2005 | [[2005 - Hoyle Board Games\|Hoyle Board Games 2005]] | Additional Design, Art Director |

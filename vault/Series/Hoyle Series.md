@@ -49,20 +49,20 @@ Years follow the vault's game pages. The vault holds 51 Hoyle pages, but one is 
 | 2000 | [[2000 - Hoyle Crosswords\|Hoyle Crosswords]] | |
 | 2000 | [[2000 - Hoyle Kids Games\|Hoyle Kids Games 2000]] | |
 | 2000 | [[2000 - Hoyle Solitaire and Mahjong Tiles\|Hoyle Solitaire and Mahjong Tiles 2000]] | |
-| 2000 | [[2001 - Hoyle Board Games\|Hoyle Board Games 2001]] | |
-| 2000 | [[2001 - Hoyle Word Games\|Hoyle Word Games 2001]] | |
+| 2000 | [[2000 - Hoyle Board Games 2001\|Hoyle Board Games 2001]] | |
+| 2000 | [[2000 - Hoyle Word Games 2001\|Hoyle Word Games 2001]] | |
 | 2001 | [[2001 - Hoyle Casino\|Hoyle Casino 2002]] | Hoyle Casino 6, sold as Hoyle Casino 2002; first release September 25, 2001 ([Sierra Chest](https://sierrachest.com/index.php?a=games&id=810&title=hoyle-casino-6&fld=box)) |
 | 2001 | [[2001 - Hoyle Kids Games\|Hoyle Kids Games 2001]] | Retail title Hoyle Kids Games 2002; first release October 26, 2001 ([Sierra Chest](https://sierrachest.com/index.php?a=games&id=826&title=hoyle-kids-games-2&fld=general)) |
 | 2001 | [[2001 - Hoyle Card Games 2002\|Hoyle Card Games 2002]] | |
 | 2002 | [[2002 - Hoyle Casino Empire\|Hoyle Casino Empire]] | Casino business simulation related to *Hoyle Casino*[^ref-17] |
 | 2002 | [[2002 - Hoyle Puzzle Games\|Hoyle Puzzle Games 2002]] | |
-| 2002 | [[2003 - Hoyle Board Games\|Hoyle Board Games 2003]] | |
-| 2002 | [[2003 - Hoyle Card Games\|Hoyle Card Games 2003]] | |
-| 2002 | [[2003 - Hoyle Casino\|Hoyle Casino 2003]] | Hoyle Casino 7, sold as Hoyle Casino 2003; first release September 7, 2002 ([Sierra Chest](https://www.sierrachest.com/index.php?a=games&id=812&title=hoyle-casino-7)) |
+| 2002 | [[2002 - Hoyle Board Games 2003\|Hoyle Board Games 2003]] | |
+| 2002 | [[2002 - Hoyle Card Games 2003\|Hoyle Card Games 2003]] | |
+| 2002 | [[2002 - Hoyle Casino 2003\|Hoyle Casino 2003]] | Hoyle Casino 7, sold as Hoyle Casino 2003; first release September 7, 2002 ([Sierra Chest](https://www.sierrachest.com/index.php?a=games&id=812&title=hoyle-casino-7)) |
 | 2003 | [[2003 - Hoyle Majestic Chess\|Hoyle Majestic Chess]] | |
-| 2003 | [[2004 - Hoyle Casino\|Hoyle Casino 2004]] | |
-| 2003 | [[2004 - Hoyle Puzzle Games\|Hoyle Puzzle Games 2004]] | |
-| 2003 | [[2004 - Hoyle Table Games\|Hoyle Table Games 2004]] | |
+| 2003 | [[2003 - Hoyle Casino 2004\|Hoyle Casino 2004]] | |
+| 2003 | [[2003 - Hoyle Puzzle Games 2004\|Hoyle Puzzle Games 2004]] | |
+| 2003 | [[2003 - Hoyle Table Games 2004\|Hoyle Table Games 2004]] | |
 | 2004 | [[2004 - Hoyle Card Games 2005\|Hoyle Card Games 2005]] | |
 | 2004 | [[2004 - Hoyle Puzzle and Board Games 2005\|Hoyle Puzzle & Board Games 2005]] | |
 | 2005 | [[2005 - Hoyle Board Games\|Hoyle Board Games 2005]] | |

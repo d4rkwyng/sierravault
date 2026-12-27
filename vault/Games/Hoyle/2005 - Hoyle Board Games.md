@@ -46,7 +46,7 @@ MobyGames classifies the collection as a turn-based board game presented in firs
 
 ### Structure and Progression
 
-The game uses the "Hoyle Bucks" system: players earn bucks and spend them on extra content and music, which MobyGames describes as unlocking customization options.[^ref-6][^ref-17] Hoyle Bucks were not new to this edition. Sierra's 2003 pages already advertise them as new, together with a "BackTalk" feature, for both [[2004 - Hoyle Table Games|Hoyle Table Games]], released September 2, 2003,[^ref-29] and that year's Hoyle Card Games.[^ref-41]
+The game uses the "Hoyle Bucks" system: players earn bucks and spend them on extra content and music, which MobyGames describes as unlocking customization options.[^ref-6][^ref-17] Hoyle Bucks were not new to this edition. Sierra's 2003 pages already advertise them as new, together with a "BackTalk" feature, for both [[2003 - Hoyle Table Games 2004|Hoyle Table Games]], released September 2, 2003,[^ref-29] and that year's Hoyle Card Games.[^ref-41]
 
 **Games Included:**[^ref-36][^ref-37]
 - **Backgammon**
@@ -195,19 +195,19 @@ Encore currently sells **Encore Classic Puzzle & Board Games** on Steam (store p
 - [[2000 - Hoyle Crosswords]]
 - [[2000 - Hoyle Kids Games]]
 - [[2000 - Hoyle Solitaire and Mahjong Tiles]]
-- [[2001 - Hoyle Board Games]]
+- [[2000 - Hoyle Board Games 2001]]
 - [[2001 - Hoyle Casino]]
 - [[2001 - Hoyle Kids Games]]
-- [[2001 - Hoyle Word Games]]
+- [[2000 - Hoyle Word Games 2001]]
 - [[2001 - Hoyle Card Games 2002]]
 - [[2002 - Hoyle Casino Empire]]
 - [[2002 - Hoyle Puzzle Games]]
-- [[2003 - Hoyle Board Games]]
-- [[2003 - Hoyle Card Games]]
-- [[2003 - Hoyle Casino]]
+- [[2002 - Hoyle Board Games 2003]]
+- [[2002 - Hoyle Card Games 2003]]
+- [[2002 - Hoyle Casino 2003]]
 - [[2003 - Hoyle Majestic Chess]]
-- [[2004 - Hoyle Casino]]
-- [[2004 - Hoyle Puzzle Games]]
+- [[2003 - Hoyle Casino 2004]]
+- [[2003 - Hoyle Puzzle Games 2004]]
 - [[2004 - Hoyle Puzzle and Board Games 2005]]
 - [[2005 - Hoyle Casino 3D]]
 - [[2005 - Hoyle Poker Series]]
