@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Hoyle Puzzle & Board Games", "Hoyle Card Games", "Hoyle Poker Series", "Little Shop Series"]
 companies: ["Sierra Entertainment", "Big Top Games", "GameHouse"]
-last_updated: '2026-12-26'
+last_updated: '2026-12-27'
 ---
 # Rabih AbouJaoudé
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ By his own account he joined Sierra On-Line as an artist in March 1994 and, from
 
 In the late 1990s his credits widened from art into design. He is credited under Design as well as Graphics/Artwork on Hoyle Board Games (1998) and Hoyle Card Games (1999), and among the Designers of Hoyle Backgammon & Cribbage (1999).[^ref-6][^ref-16]
 
-In the 2000s he took on design and art direction roles. He was a Designer and Lead Artist on Hoyle Kids Games (2000)[^ref-8], Lead Artist on the Macintosh and Dreamcast releases of [[2000 - Hoyle Casino|Hoyle Casino (2000)]] (sold as Hoyle Casino 2001), where he is also among the Designers of the Macintosh version,[^ref-20][^ref-21] Art Director on Hoyle Casino (2001)[^ref-7], Designer and Art Director on Hoyle Table Games 2004 (2003), a Sierra release developed by Buzz Monkey Software,[^ref-19][^ref-16] and did additional design and art direction on the 2005 Card Games, Board Games and Puzzle Games editions.[^ref-16] On Hoyle Poker Series (2005), which MobyGames lists as developed by Sierra Entertainment and published by Encore Software, he is credited among the Designers and as Lead Artist - 3D Illustrator.[^ref-14][^ref-16]
+In the 2000s he took on design and art direction roles. He was a Designer and Lead Artist on Hoyle Kids Games (2000)[^ref-8], Lead Artist on the Macintosh and Dreamcast releases of [[2000 - Hoyle Casino|Hoyle Casino (2000)]] (sold as Hoyle Casino 2001), where he is also among the Designers of the Macintosh version,[^ref-20][^ref-21] Art Director on Hoyle Casino (2001)[^ref-7], Designer and Art Director on Hoyle Table Games 2004 (2003),[^ref-19][^ref-16] and did additional design and art direction on the 2005 Card Games, Board Games and Puzzle Games editions.[^ref-16] On Hoyle Poker Series (2005), which MobyGames lists as developed by Sierra Entertainment and published by Encore Software, he is credited among the Designers and as Lead Artist - 3D Illustrator.[^ref-14][^ref-16]
 
 ### Hoyle Puzzle & Board Games (2009, Encore)
 
@@ -85,7 +85,7 @@ At GameHouse he did graphic design on three Little Shop games: Road Trip, Memori
 | 2001 | [[2001 - Hoyle Casino\|Hoyle Casino (2001)]] (sold as Hoyle Casino 2002) | Art Director |
 | 2002 | [[2002 - Hoyle Casino Empire\|Hoyle Casino Empire]] | Additional Art |
 | 2002 | Dell Magazines Crosswords | Art Director |
-| 2003 | [[2004 - Hoyle Table Games\|Hoyle Table Games 2004]] (developed by Buzz Monkey Software, published by Sierra) | Designer, Art Director[^ref-19] |
+| 2003 | [[2004 - Hoyle Table Games\|Hoyle Table Games 2004]] | Designer, Art Director[^ref-19] |
 | 2004 | Card Games: Hoyle 2004 Edition | Designer, Art Director |
 | 2004 | [[2004 - Hoyle Card Games 2005\|Hoyle Card Games 2005]] | Additional Design, Art Director |
 | 2005 | [[2005 - Hoyle Board Games\|Hoyle Board Games 2005]] | Additional Design, Art Director |
@@ -128,6 +128,6 @@ Credits are from MobyGames unless marked otherwise.[^ref-16]
 [^ref-16]: [MobyGames - Rabih AbouJaoudé Credits](https://www.mobygames.com/person/109293/rabih-aboujaoude/credits/) — Full credits by role ("66 credits on 34 games", re-fetched 2026-10-26)
 [^ref-17]: [MobyGames - Little Shop series](https://web.archive.org/web/20250906081306/https://www.mobygames.com/group/8899/little-shop-series/) — "The Little Shop games are hidden object titles developed by GameHouse" (Wayback, 2025-09-06)
 [^ref-18]: [InterAction Magazine, Holiday 1996 – "The Hoyle Series" (Internet Archive)](https://archive.org/details/029_interaction_volume_9_number_4_holiday_1996) — Nancy King profile of the Hoyle team, pp. 36–37: Steve Van Horn names "Rabih AbouJaoude, lead artist" and Heather Ivy as the Casino character artists
-[^ref-19]: [MobyGames - Hoyle Table Games 2004](https://www.mobygames.com/game/13166/hoyle-table-games-2004/) — Windows, 2003-09-02: developed by Buzz Monkey Software, LLC; published by Sierra Entertainment
+[^ref-19]: [MobyGames - Hoyle Table Games 2004](https://www.mobygames.com/game/13166/hoyle-table-games-2004/) — Windows, 2003-09-02; published by Sierra Entertainment
 [^ref-20]: [MobyGames - Hoyle Casino (Macintosh, 2000) Credits](https://www.mobygames.com/game/2686/hoyle-casino/credits/macintosh/) — Designers and Lead Artists lists both include Rabih AbouJaoudé (fetched 2026-11-11)
 [^ref-21]: [MobyGames - Hoyle Casino (Dreamcast, 2000) Credits](https://www.mobygames.com/game/2686/hoyle-casino/credits/dreamcast/) — Lead Artists list includes Rabih AbouJaoudé (fetched 2026-11-11)

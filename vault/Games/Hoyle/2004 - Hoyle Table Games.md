@@ -1,7 +1,7 @@
 ---
 title: Hoyle Table Games 2004
 release_year: 2003
-developer: Buzz Monkey Software, LLC
+developer: Sierra Entertainment
 designer: [Ryan Spain, Rabih AbouJaoudé, Eric Fleming, Michael Katz, Cara Ely]
 publisher: Sierra Entertainment
 genre: Board Game
@@ -10,30 +10,32 @@ series: Hoyle
 engine: Unknown
 protagonist: Player-created avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-27'
 description: Hoyle Table Games 2004 is an 18-game collection of classic table games
-  in Sierra's Hoyle series, developed by Buzz Monkey Software and released for Windows
-  on September 2, 2003.
+  in Sierra's Hoyle series, released for Windows on September 2, 2003, with pool programming
+  by Buzz Monkey Software.
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Table Games 2004
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
-Hoyle Table Games 2004 is part of Sierra's long-running Hoyle series, which began in 1989 and is named after the 18th-century playing card expert Edmond Hoyle[^ref-1]. It was released in the United States on September 2, 2003 for Windows PC[^ref-6][^ref-18][^ref-20][^ref-24][^ref-26], with a UK release following in 2004[^ref-20]. The manufacturer's description carried the tagline "A Game for Every Player. A Game for Every Night! All of the best classic table games with a brand-new twist!"[^ref-3]. The title was developed by Buzz Monkey Software, LLC and published by Sierra Entertainment[^ref-11][^ref-20][^ref-24]; Amazon.ca lists the manufacturer as Vivendi Universal[^ref-3]. GameSpot's archived listing and GameFAQs name Sierra Entertainment as the developer[^ref-10][^ref-18], while MobyGames and Wikipedia's list of Vivendi Games titles name Buzz Monkey Software[^ref-11][^ref-24].
+Hoyle Table Games 2004 is part of Sierra's long-running Hoyle series, which began in 1989 and is named after the 18th-century playing card expert Edmond Hoyle[^ref-1]. It was released in the United States on September 2, 2003 for Windows PC, the date also given in Sierra's copyright registration[^ref-30][^ref-6][^ref-18][^ref-20][^ref-24][^ref-26], with a UK release following in 2004[^ref-20]. The manufacturer's description carried the tagline "A Game for Every Player. A Game for Every Night! All of the best classic table games with a brand-new twist!"[^ref-3]. Sierra Entertainment published it[^ref-20][^ref-24]. "2004" is the edition name: the US box says only "Hoyle Table Games," while the UK box adds "2004 Edition"[^ref-31][^ref-32].
+
+Sources disagree about the developer. GameSpot, GameFAQs and Metacritic name Sierra Entertainment[^ref-10][^ref-18][^ref-25]; MobyGames and Wikipedia's list of Vivendi Games titles name Buzz Monkey Software[^ref-11][^ref-24]. Buzz Monkey's own website claimed a smaller part, listing the game under consulting work as "Hoyle Table Games (Maximum Pool programming)"[^ref-33].
 
 The collection contains 18 table games[^ref-3][^ref-6][^ref-25][^ref-27]. MyGamer's September 2, 2003 listing described it this way: "Hoyle Table Games represents the cutting edge of computer technology with its beautiful graphics and involving gameplay, but the games themselves belong to history"[^ref-7]. The box advertised "Hoyle Bucks" virtual currency and a BackTalk Feature as new, along with the Facemaker Tool for creating a character, and named Maximum Pool as a new game[^ref-3].
 
 The game is rated E for Everyone by the ESRB[^ref-5][^ref-9], and Metacritic and Amazon.com also list it as Rated E for Everyone[^ref-25][^ref-26]. MobyGames lists a PEGI rating of 3 and an Australian Classification Board (ACB) rating of G[^ref-11].
 
 > [!info]- Game Info
-> **Developer:** Buzz Monkey Software, LLC[^ref-11][^ref-20]; GameSpot, GameFAQs and Metacritic list Sierra Entertainment[^ref-10][^ref-18][^ref-25]
+> **Developer:** Sierra Entertainment[^ref-10][^ref-18][^ref-25]; Maximum Pool programming by Buzz Monkey Software[^ref-33]
 > **Designer:** Ryan Spain, [[Rabih AbouJaoudé]], Eric Fleming, Michael Katz, Cara Ely[^ref-23]
 > **Publisher:** Sierra Entertainment[^ref-5]
 > **Engine:** Unknown
-> **Platforms:** Windows 95, Windows 98, Windows Me[^ref-3][^ref-26]
+> **Platforms:** Windows[^ref-31]
 > **Release Year:** 2003
 > **Series:** Hoyle
 > **Protagonist:** Player-created avatar
@@ -59,7 +61,7 @@ The collection comprises[^ref-3][^ref-10][^ref-11]:
 - **Mahjong Tiles** – For one or two players, with 62 layouts and a level editor
 - **Master Match** – Two-player Mastermind-style code-breaking game
 - **Pachisi** – Four-player dice race game very similar to Ludo
-- **Maximum Pool** – Billiards with seven variants, including Snooker and Cutthroat
+- **Maximum Pool** – Billiards with several variants, including Snooker and Cutthroat; the box promises "12 different pool games," while MobyGames counts seven[^ref-31][^ref-11]
 - **Reversi** – Standard two-player disc-flipping game
 - **Rummy Squares** – Four-player tile game resembling Rummikub
 - **Word Yacht** – Yahtzee-like game played with letter dice
@@ -70,13 +72,13 @@ The collection comprises[^ref-3][^ref-10][^ref-11]:
 
 ### Interface and Controls
 
-Most of the games are played with the mouse; Maximum Pool uses a keyboard/mouse combination[^ref-11]. The manufacturer's description lists adjustable skill levels (Beginner, Intermediate or Expert), selectable game variations and music, in-game tutorials, and a Hoyle rulebook and strategy guide[^ref-3]. Some games support hot-seat multiplayer[^ref-6][^ref-10].
+Most of the games are played with the mouse; Maximum Pool uses a keyboard/mouse combination[^ref-11]. The manufacturer's description lists adjustable skill levels (Beginner, Intermediate or Expert), selectable game variations and music, in-game tutorials, and a Hoyle rulebook and strategy guide[^ref-3]. Up to four people can play many of the games at one computer, and many could also be played online[^ref-34].
 
 ### Features and Mechanics
 
 Winning games and completing various objectives earns "Hoyle Bucks", which can be spent to unlock music tracks, environments and other features[^ref-11]; GamePressure's description likewise says victories earn virtual money exchangeable for special music tracks and extra content[^ref-27]. MobyGames notes an online gaming feature whose site was no longer active when tried in 2021[^ref-11].
 
-The Facemaker Tool lets players create their own character, and the manufacturer's description promised "animated opponents who talk back and speak their minds"[^ref-3].
+The Facemaker Tool lets players create their own character, and the manufacturer's description promised "animated opponents who talk back and speak their minds"[^ref-3]. The box counts "10 animated characters" with "6,500 funny phrases"[^ref-31]; Sierra's website introduced "jazz artist Jasper, the big and burly bear Harley, outspoken game champion Hedda, or retired alien janitor Roswell"[^ref-35].
 
 ### Difficulty and AI
 
@@ -86,7 +88,7 @@ One Amazon customer titled a one-star review "They don't even know the rules of 
 
 ### Contemporary Reviews
 
-No full critic review of the game has been located. MobyGames records a critic average of 82% from two ratings: GameZone (85%) and 7Wolf Magazine (78%)[^ref-13]. Metacritic shows no critic reviews for the game[^ref-25].
+GameZone's Anise Hollingshead gave the game 8.5 out of 10 on October 29, 2003, calling it "a great game made better!" The review praised the new tutorials and clearer graphics, but advised owners of the previous year's edition that there was "not enough new content to warrant spending $30"[^ref-34]. MobyGames records a critic average of 82% from two ratings: GameZone (85%) and 7Wolf Magazine (78%)[^ref-13]. Metacritic shows no critic reviews for the game[^ref-25].
 
 Amazon.ca customer reviews were mixed. One customer called the set "addictive, especially if you are competitive and you enjoy playing pool"[^ref-3], while another, rating it two stars, objected to the copy protection and AI[^ref-3].
 
@@ -115,7 +117,7 @@ The Hoyle video game series dates back to 1989, when Warren Schwader submitted t
 
 ### Production
 
-Hoyle Table Games 2004 was developed by Buzz Monkey Software, LLC and published by Sierra Entertainment[^ref-11][^ref-20]. MobyGames credits 78 people[^ref-23].
+GameZone described the game as "the renamed Hoyle Board Games 2003," with Mancala removed and Maximum Pool added[^ref-34]. Buzz Monkey Software, founded in 2001 by five senior [[Dynamix]] employees, programmed Maximum Pool[^ref-33][^ref-36]. MobyGames credits 78 people[^ref-23].
 
 **Development Credits:**[^ref-23]
 - **Executive Producer:** Stephen H. Van Horn
@@ -136,8 +138,11 @@ Hoyle Table Games 2004 was developed by Buzz Monkey Software, LLC and published 
 - **File Size:** 601 MB (ISO)[^ref-4]
 - **Physical Dimensions:** 18.03 x 13.72 x 3.3 cm; 317.51 g[^ref-3]
 
-**System Requirements:**[^ref-3]
-- Windows 95, Windows 98, Windows Me
+**System Requirements:**[^ref-31][^ref-37]
+- Windows 98, 2000, Me or XP
+- Pentium 233 or higher, 32 MB RAM
+- 8x CD-ROM drive, 800 x 600 screen resolution
+- 350 MB minimum install space
 
 ## Technical Issues
 
@@ -149,14 +154,15 @@ Hoyle Table Games 2004 was developed by Buzz Monkey Software, LLC and published 
 ### Easter Eggs and Trivia
 
 - One Amazon customer reported: "You can throw a pie in one of the characters faces."[^ref-3]
-- The UK disc also includes Placer Racer and Mahjong Tiles for transfer to a Palm PDA or Windows CE device[^ref-11]
+- The game came with handheld versions of Placer Racer and Mahjong Tiles for Palm and Windows CE devices[^ref-34][^ref-11]
+- One US box included a second CD, Hoyle Friday Night Poker, which held a playable demo of [[2003 - Hoyle Majestic Chess|Hoyle Majestic Chess]][^ref-31]
 
 ## Legacy
 
 ### Publishing and Distribution
 
 - **Sierra Entertainment** – Published the US release (September 2, 2003) and the UK release (2004); the UK release was licensed by The United States Playing Card Company[^ref-20]
-- **Encore Software** – Holds a separate ESRB rating for the title[^ref-9]
+- **Encore Software** – Holds a separate ESRB rating for the title[^ref-9]; its brand appears on a later jewel-case edition[^ref-38]. A 2010 notice on Encore's forum said the game had been discontinued[^ref-39]
 
 ### Series Position
 
@@ -255,3 +261,13 @@ MyAbandonware hosts a 601 MB ISO of the game[^ref-4]. Amazon.ca has shown only a
 [^ref-27]: [GamePressure – Hoyle Table Games](https://www.gamepressure.com/games/hoyle-table-games/z0146e) – Release date September 2, 2003; eighteen board and table games; virtual money for extra content; user rating 3.4
 [^ref-28]: [WorthPlaying – Vivendi Passes On 'Hoyle' Brand to Encore](https://worthplaying.com/article/2004/12/21/news/21356-vivendi-passes-on-hoyle-brand-to-encore) – December 21, 2004 news; Hoyle license assigned to Encore effective December 23, 2004
 [^ref-29]: [SoCalTech – Vivendi Sells Hoyle Brand](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – December 23, 2004; Vivendi Universal Games divested Hoyle products to Navarre's Encore subsidiary
+[^ref-30]: [U.S. Copyright Office – Hoyle Table Games 2004](https://publicrecords.copyright.gov/) – Registration PA0001218116; first published September 2, 2003
+[^ref-31]: [The Sierra Chest – Hoyle Table Games packaging](https://sierrachest.com/index.php?a=games&id=829&title=hoyle-table-games&fld=box) – US box and disc scans: requirements, features, characters, Friday Night Poker CD
+[^ref-32]: [MobyGames – Hoyle Table Games 2004 covers](https://www.mobygames.com/game/13166/hoyle-table-games-2004/covers/) – UK "Hoyle 2004 Edition" cover
+[^ref-33]: [Buzz Monkey Software – titles (Wayback, September 2004)](https://web.archive.org/web/20040917041337/http://www.buzzmonkeysoftware.com:80/games.htm) – "Buzz Monkey Consulting: Hoyle Table Games (Maximum Pool programming)"
+[^ref-34]: [GameZone – Hoyle Table Games 2004 review (Wayback)](https://web.archive.org/web/20041220101202/http://pc.gamezone.com:80/gzreviews/r22814.htm) – Anise Hollingshead, October 29, 2003; 8.5/10
+[^ref-35]: [Sierra – Hoyle characters (Wayback, December 2003)](https://web.archive.org/web/20031207150740/http://www.hoylegames.com:80/characters.jsp) – Table Games opponents
+[^ref-36]: [Buzz Monkey Software – about (Wayback, September 2004)](https://web.archive.org/web/20040917035344/http://www.buzzmonkeysoftware.com:80/about.htm) – Founded in 2001 by five senior Dynamix employees
+[^ref-37]: [Sierra – Hoyle support (Wayback, September 2003)](https://web.archive.org/web/20030909044558/http://hoylegames.com:80/support.jsp) – System requirements
+[^ref-38]: [Amazon.com – Hoyle Table Games, jewel case](https://www.amazon.com/dp/B000RDINF4) – Encore-branded cover
+[^ref-39]: [Encore Forums – Hoyle Table Games Support](https://forums.encoreusa.com/t/2928) – October 2010 notice
