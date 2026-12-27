@@ -1,14 +1,14 @@
 ---
 title: "Corporate Lineage"
 type: reference
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 description: "The acquisition chain that took Sierra On-Line from its 1979 founding to Microsoft's Xbox catalog, including dates, dollar amounts, and key executives."
 tags: [reference, sierra-history, acquisitions, corporate]
 ---
 
 # Corporate Lineage
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -75,7 +75,7 @@ In 2001 Havas Interactive became Vivendi Universal Interactive Publishing (Wikip
 
 Sierra-label releases of this era included *[[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry: Magna Cum Laude]]* (2004), published by Vivendi Universal Games and its subsidiary Sierra Entertainment,[^ref-56] and [[2005 - SWAT 4|SWAT 4]] (2005), developed by Irrational Games and published by Sierra Entertainment.[^ref-47]
 
-In early 2004 Vivendi shut Sierra's last owned studios, Impressions and Papyrus, and by June 2004 it had closed Sierra's Bellevue office. Sierra was disestablished as a company on August 24, 2004, and continued as a division of Vivendi's games business.[^ref-1] VU Games assigned the Hoyle games license to [[Encore Software]]; effective December 23, 2004, Encore took over sales, distribution and marketing of the [[Hoyle Series|Hoyle]] products.[^ref-62]
+In spring 2004 Vivendi shut Sierra's last owned studios, Impressions and Papyrus (May, according to CNN), and in June 2004 it announced the closure of Sierra's Bellevue office.[^ref-83] Sierra was disestablished as a company on August 24, 2004, and continued as a division of Vivendi's games business.[^ref-1] VU Games assigned the Hoyle games license to [[Encore Software]]; effective December 23, 2004, Encore took over sales, distribution and marketing of the [[Hoyle Series|Hoyle]] products.[^ref-62]
 
 In late 2005 the Sierra brand was relaunched from Los Angeles, and a new subsidiary, **Sierra Online**, was founded to focus on downloadable and online-only games.[^ref-1]
 
@@ -191,3 +191,4 @@ The current state of major Sierra-lineage IPs:
 [^ref-80]: [US Department of Justice, District of New Jersey — news release, November 14, 2006 (PDF)](https://www.justice.gov/archive/usao/nj/Press/files/pdffiles/Older/shel1114rel.pdf) — convictions of E. Kirk Shelton and Walter A. Forbes
 [^ref-81]: [Rebellion — Empire Earth: Classic strategy series is now available on Steam](https://rebellion.com/empire-earth-classic-strategy-series-is-now-available-on-steam/) — May 26, 2026; "for the first time ever"
 [^ref-82]: [Wikipedia — Activision Blizzard](https://en.wikipedia.org/wiki/Activision_Blizzard) — 2013 share purchase from Vivendi, completed October 12, 2013
+[^ref-83]: [Race Sim Central — Vivendi Shuts Down Sierra, Papyrus](https://racesimcentral.net/vivendi-shuts-down-sierra-papyrus/) — repost of a CNN/Money report, June 21, 2004: "The job cuts follow the May shutdown" of Papyrus and Impressions

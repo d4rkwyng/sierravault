@@ -10,14 +10,14 @@ series: NASCAR Racing
 engine: Papy3D
 protagonist: Player-created driver
 sierra_lineage: Core Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-27'
 description: NASCAR Racing 2003 Season (commonly abbreviated as NR2003) is a stock
   car racing simulator developed by Papyrus Design Group and published by Sierra.
 tags: [2000s, nascar-racing, racing, sierra]
 ---
 # NASCAR Racing 2003 Season
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ NASCAR Racing 2003 Season (commonly abbreviated as NR2003) is a stock car racing
 
 Papyrus partnered with Goodyear and Jasper Motorsports (Winston Cup team #77) to make the game's physics modeling even more realistic than in the series' earlier entries.[^ref-3] "Many have tried, but to date no other game has delivered the same level of authenticity; the same feeling that you are indeed in control of a large and very powerful stock car," noted GameSpot's review.[^ref-4] The game supported up to 42 players online in the same race, used an adaptive AI meant to keep it challenging at all skill levels, and offered tutorials and driving aids for newcomers.[^ref-29]
 
-NR2003 was Papyrus's last game before Electronic Arts took the NASCAR license exclusively from 2004 to 2009, and the game was pulled from shelves at the end of March 2004 when EA acquired the exclusive rights.[^ref-1][^ref-6] Despite this, the game has kept a dedicated modding community for over two decades; one GOG Dreamlist commenter called it "the greatest representation of NASCAR in gaming history."[^ref-7] Its source code and assets were later bought by [[Dave Kaemmer|David Kaemmer]] for his company FIRST, LLC, where they became the starting point for iRacing.[^ref-1][^ref-40]
+NR2003 was Papyrus's last game before Electronic Arts took the NASCAR license exclusively until 2009, a deal reported in September 2003.[^ref-6] According to Wikipedia, the game was pulled from shelves at the end of March 2004.[^ref-1] Despite this, the game has kept a dedicated modding community for over two decades; one GOG Dreamlist commenter called it "the greatest representation of NASCAR in gaming history."[^ref-7] Its source code and assets were later bought by [[Dave Kaemmer|David Kaemmer]] for his company FIRST, LLC, where they became the starting point for iRacing.[^ref-1][^ref-40]
 
 > [!info]- Game Info
 > **Developer:** [[Papyrus Design Group]][^ref-1]
@@ -237,7 +237,7 @@ MobyGames' company history says: "As simulations became hard to market, as they 
 
 ### iRacing Foundation
 
-Following Papyrus's closure, Dave Kaemmer bought the NR2003 source code and assets a couple of months later for his company FIRST, LLC, where it became the starting point for iRacing.[^ref-1][^ref-40] Wikipedia's Papyrus article dates the sale of the copyrights to May 28, 2004.[^ref-59] iRacing was released to the public in 2008.[^ref-8] Sources differ on when it began: Traxion says Kaemmer and John Henry "started the project back in September 2004,"[^ref-8] while iRacing's own ownership page says the company "was founded in 2003 by Dave Kaemmer and John Henry."[^ref-51]
+Following Papyrus's closure, Dave Kaemmer bought the NR2003 source code and assets a couple of months later for his company FIRST, LLC, where it became the starting point for iRacing.[^ref-1][^ref-40] The US Copyright Office recorded a document about the game between Papyrus, Sierra On-Line and First, LLC, dated May 28, 2004; Wikipedia's Papyrus article gives that day for the sale of the copyrights.[^ref-61][^ref-59] iRacing was released to the public in 2008.[^ref-8] Sources differ on when it began: Traxion says Kaemmer and John Henry "started the project back in September 2004,"[^ref-8] while iRacing's own ownership page says the company "was founded in 2003 by Dave Kaemmer and John Henry."[^ref-51]
 
 "We used the NR2003 code as a starting point, taking advantage of its greatest strengths, such as the net code, which allows full fields of drivers to race online in real time, and the replay system," the iRacing FAQ explained, adding that "every major section of the code has been substantially improved" and "large portions are all new."[^ref-40] "iRacing was designed to bring all racers under one roof but at the same time accommodate all of the various types of racing interests and levels."[^ref-40]
 
@@ -367,3 +367,4 @@ Its net code and replay system were among the strengths iRacing built on when it
 [^ref-58]: [Next Generation – notes to the same list (Wayback, May 4, 2007)](https://web.archive.org/web/20070504021103/http://www.next-gen.biz/index.php?option=com_content&task=view&id=3695&Itemid=34&limit=1&limitstart=10) – U.S. market only; games released since January 2000; "roughly speaking" above 100,000 units
 [^ref-59]: [Wikipedia – Papyrus Design Group](https://en.wikipedia.org/wiki/Papyrus_Design_Group) – copyrights sold to FIRST.net, LLC on May 28, 2004
 [^ref-60]: [Daily Downforce – 2026 – The NR2003 Renaissance (November 24, 2026)](https://dailydownforce.com/2026-the-nr2003-renaissance/) – new modding tools
+[^ref-61]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – recorded document V3526D291, executed as of May 28, 2004, recorded June 28, 2005 (search by document number)
