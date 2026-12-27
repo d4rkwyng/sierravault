@@ -11,21 +11,21 @@ series: Standalone
 engine: null
 protagonist: Player (Stunt Pilot)
 sierra_lineage: Sierra Published
-last_updated: '2026-12-26'
+last_updated: '2026-12-27'
 description: Stunt Flyer is a precision-aerobatics flight simulator for the Commodore 64, developed by Nice Ideas of Sophia Antipolis, France, and published by Sierra On-Line in 1985.
 tags: [1980s, sierra, simulation, standalone]
 ---
 # Stunt Flyer
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
-Stunt Flyer is a stunt-flying simulation for the Commodore 64, which MobyGames dates to September 1985[^ref-1]. Sierra advertised it in October 1985 as a "professionally designed" simulator "for precision aerobatics"[^ref-19], and its reference card billed it as "The Precision Aerobatics Flight Simulator"[^ref-22]. The player flies a small prop-plane at an airshow and tries to perform a set of airplane stunts[^ref-1]. The game was programmed by Nice Ideas of Sophia Antipolis, France, and published by Sierra On-Line[^ref-20][^ref-1]. According to the retro blog Retro365, which draws on a Gamotek interview with programmer Patrick Aubry, it was Sierra's first published game developed in Europe[^ref-3].
+Stunt Flyer is a stunt-flying simulation for the Commodore 64, which MobyGames dates to September 1985[^ref-1]. Sierra advertised it in October 1985 as a "professionally designed" simulator "for precision aerobatics"[^ref-19], and its reference card billed it as "The Precision Aerobatics Flight Simulator"[^ref-22]. The player flies a small prop-plane at an airshow and tries to perform a set of airplane stunts[^ref-1]. The game was programmed by Nice Ideas of Sophia Antipolis, France, and published by Sierra On-Line[^ref-20][^ref-1]. The retro blog Retro365 calls it Sierra's first published game developed in Europe[^ref-3].
 
 The plane is a Pitts Special biplane, which *Compute!'s Gazette* called "the most maneuverable of all stunt planes"[^ref-16][^ref-12]. The manual's note from the designers says, "Professional stunt pilots have evaluated it to ensure that it realistically simulates a real-life stunt plane"[^ref-20]. The player flies from a first-person cockpit view, and a side-scrolling 2D view replays the stunts afterwards[^ref-1][^ref-13].
 
-The game's Competition Mode had a feature the Space Quest Omnipedia calls "a notorious feature": crashing the plane there also crashed the program[^ref-5]. Sierra's own *InterAction* magazine later said the feature brought "lots of angry letters from customers and a game with a very short software store shelf life"[^ref-17].
+The game's Competition Mode had a feature the Space Quest Omnipedia calls "a notorious feature": crashing the plane there also crashed the program[^ref-5][^ref-17]. Sierra's own *InterAction* magazine later said the feature brought "lots of angry letters from customers and a game with a very short software store shelf life"[^ref-17].
 
 > [!info]- Game Info
 > **Developer:** Nice Ideas[^ref-1][^ref-20]
@@ -63,7 +63,7 @@ Completing at least 15 maneuvers with a score of 50% or better unlocks the compe
 
 Stunt Flyer has no traditional puzzles. Its challenge comes from the flight model. The 47-page manual covers the basic principles of aerodynamics and shows how to combine individual moves into an aerobatics sequence[^ref-16]. Its lessons run from the four basic maneuvers (slow roll, inside loop, hammerhead and spin) through Aresti-card sequence planning[^ref-20][^ref-19].
 
-According to Retro365, Aubry wrote a routine that scored each figure by how closely it followed the ideal flight curve[^ref-3]. After a stunt, the flight is replayed from the side and judged. As the *Gazette* put it, "If your flying is up to par, you'll hear the spectators below applaud your efforts"[^ref-16][^ref-1].
+Aubry wrote a routine that scored each figure by how closely it followed the ideal flight curve[^ref-3][^ref-26]. After a stunt, the flight is replayed from the side and judged. As the *Gazette* put it, "If your flying is up to par, you'll hear the spectators below applaud your efforts"[^ref-16][^ref-1].
 
 ## Reception
 
@@ -72,6 +72,8 @@ According to Retro365, Aubry wrote a routine that scored each figure by how clos
 *Compute!'s Gazette* reviewed the game in its January 1986 issue (David Florance, p. 55). It called the competition "the most enjoyable thing about Stunt Flyer". It also said the game was "for those who like excitement in their software. There won't be any dull moments"[^ref-16]. The review listed the price as $24.95 on disk[^ref-16]. The October 1985 issue of the *Computer Entertainer* newsletter likewise gave a list price of $24.95, described watching an expert fly "twenty aerobatic maneuvers" and noted that the keyboard "offers more precise control" than the joystick. It gave two and a half stars out of four for graphics and three and a half for play action, called the game "a welcome change of pace from the more straightforward flight simulators" and recommended it[^ref-23].
 
 Ervin Bobo's review in *RUN* (January 1986) was more mixed. It praised the manual as "the best tutorial I've seen on the aerodynamics of flight" but called the landscape graphics "mediocre" and the crash scene "a static rendering that looks as if it were lifted out of a coloring book". Without the replay, Bobo wrote, Stunt Flyer would be "only a mediocre simulator"; the replay was "the saving grace of the game"[^ref-30].
+
+Two later surveys of flight simulators also mentioned it. *Ahoy!* (February 1986) said it "involves more than just preventing the craft from digging a hole in the runway"[^ref-31]. In 1989 *Video Games & Computer Entertainment* wrote that "the graphics are not very impressive but the subject can be compelling"[^ref-32].
 
 The competition crash feature looked worse in hindsight. In 1994 Sierra's *InterAction* magazine described Stunt Flyer as "perhaps the one game that Ken Williams heavily evangelized that he would now rather forget". It said the crash-the-software feature produced angry customer letters and a short shelf life[^ref-17].
 
@@ -94,8 +96,6 @@ Sierra's plans were public by July 1984, when *Computer Entertainer* reported th
 
 Retro365 reports that Aubry made a 4,000-mile trip from France to California late in development[^ref-3]. Aubry recalled spending 15 days at Sierra to finish the game and meeting an aerobatic pilot there[^ref-26]. Retro365 names the pilot as flying coach Alan Gerringer (spelled "Geringer")[^ref-3]. The manual credits Gerringer as "Aerobatic Consultant"[^ref-20].
 
-*Compute!'s Gazette* gave the manual as 47 pages[^ref-16]. The scanned manual's numbered pages also run to page 47 (the warranty)[^ref-20]. Retro365 gives 48 pages[^ref-3]. The manual credits Annette Gerth Childs as its author[^ref-20].
-
 **Development Credits:**[^ref-20][^ref-2]
 - **Programming:** Nice Ideas (Patrick Aubry, credited as coder by Lemon64)
 - **Aerobatic Consultant:** Alan Gerringer
@@ -107,7 +107,7 @@ The game has no voice acting.
 
 ### Technical Achievements
 
-According to Retro365, the most significant technical feature was the scoring routine, which compared each flown figure with an ideal flight curve[^ref-3]. The game pairs the first-person 3D flying view with a side-scrolling 2D replay of the same flight[^ref-1].
+The game pairs the first-person 3D flying view with a side-scrolling 2D replay of the same flight[^ref-1].
 
 ### Technical Specifications
 
@@ -138,10 +138,8 @@ The best-known "issue" was deliberate. In Competition Mode, crashing the plane a
 
 ### Easter Eggs and Trivia
 
-- According to Retro365, it was the first published title developed in Europe for Sierra On-Line[^ref-3]
-- According to Retro365, Patrick Aubry made a 4,000-mile trip from France to California during final development[^ref-3]
 - The flight model is based on the Pitts Special aerobatic biplane[^ref-16][^ref-12]
-- Sierra offered a $1,000 prize to the best Stunt Flyer pilot[^ref-16]. The competition card packed with the game offered a "$1,000 Grand Prize to the most skilled stunt pilot" and said entries had to be postmarked by March 31, 1986, with disks mailed to a Sierra post office box in Coarsegold, California[^ref-24]
+- Sierra offered a $1,000 prize to the best Stunt Flyer pilot[^ref-16]. The competition card packed with the game offered a "$1,000 Grand Prize to the most skilled stunt pilot" and said entries had to be postmarked by March 31, 1986, with disks mailed to a Sierra post office box in Coarsegold, California. Only registered owners could enter, and Sierra employees were excluded[^ref-24]. *Electronic Games* said entries would be judged by "professional stunt flyer Al Gehringer", evidently the game's consultant, Alan Gerringer[^ref-29][^ref-20]
 - *Space Quest IV* contains an unused "Bargain Bin" item for Stunt Flyer at the Software Excess store, which fans found in the game's data[^ref-21][^ref-5]. The Space Quest Omnipedia transcribes its box text as a joke about the original game's crashing ("Still looking for a sim that really crashes?") and gives it a fake former title, "Hero's Flyer"[^ref-5]
 
 ## Legacy
@@ -161,10 +159,6 @@ The Space Quest Omnipedia reports that NewRisingSun's Space Quest 4 CD Version U
 ### Related Publications
 
 - **Game Manual:** 47-page instruction manual by Annette Gerth Childs, with a separate reference card[^ref-16][^ref-20][^ref-22]. PixelatedArcade's release listing (catalog number SRL-823, 5.25" disk, 1985) shows the package also held a competition card, and a warranty registration card[^ref-25]
-
-### Critical Perspective
-
-Writing in 1994, *InterAction* used Stunt Flyer as a cautionary "then" example in a feature on how Sierra's flight simulations had changed, saying Ken Williams would now rather forget it[^ref-17]. Retro365 describes it as Sierra's first published game developed in Europe[^ref-3], and in 1990 *Computer Gaming World* still named it among the stunt-capable flight products that followed Sublogic's *Flight Simulator*[^ref-18].
 
 ## Downloads
 
@@ -216,3 +210,5 @@ Writing in 1994, *InterAction* used Stunt Flyer as a cautionary "then" example i
 [^ref-28]: [Computer Entertainer, May 1985, p. 10, "Sierra Update"](https://archive.org/details/computer-entertainer-4-2) – taken off schedule, "90% finished", bugs
 [^ref-29]: [Electronic Games, March 1985, p. 9](https://archive.org/details/Electronic_Games_Volume_03_Number_03_1985-03_Reese_Communications_US) – the contest, judged by a professional stunt flyer; John Williams quote
 [^ref-30]: [RUN, January 1986, Software Gallery, review by Ervin Bobo](https://archive.org/details/run-magazine-25) – manual, graphics, instant replay, $24.95
+[^ref-31]: [Ahoy! No. 26 (February 1986), flight simulator survey](https://archive.org/details/ahoy-magazine-26) – "a creation of the French design group Nice Ideas"; airshow, training and competition programs
+[^ref-32]: [Video Games & Computer Entertainment (April 1989), flight simulator survey](https://archive.org/details/vgce_89-04) – Stunt Flyer "from the French design house Nice Ideas"
