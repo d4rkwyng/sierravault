@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Threshold", "Hoyle Official Book of Games series", "Jones in the Fast Lane", "Jewel Quest series"]
 companies: ["On-Line Systems", "Sierra On-Line", "ImagiNation Network", "iWin", "Solitaire Network"]
-last_updated: '2026-12-23'
+last_updated: '2026-12-27'
 ---
 # Warren Schwader
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Warren Schwader's introduction to computers came in 1977, when his older brother
 
 He worked at the Parker Pen Company, where he rose to machinist apprentice and wrote programs on paper between machine cycles.[^ref-halcyon] His early games included Bustout, a Breakout game that came first, and then Smash-Up, a clone of the arcade game Head On.[^ref-retro365][^ref-halcyon] He struggled for two years to learn hi-res graphics and assembly language with no tutorials beyond Apple's own technical manual.[^ref-halcyon] He sold the games on cassette, "a couple hundred total."[^ref-halcyon]
 
-When Parker Pen closed his division, he set out to write a "real computer program" and continued work on his cribbage game.[^ref-halcyon] An avid cribbage player who often lacked opponents, he wrote the game in the Apple II's built-in mini-assembler, evaluating hands by 12 major rules.[^ref-retro365]
+When Parker Pen closed his division, he set out to write a "real computer program" and continued work on his cribbage game.[^ref-halcyon] A cribbage player who often lacked opponents, he wrote the game in the Apple II's built-in mini-assembler, evaluating hands by 12 major rules.[^ref-retro365]
 
 ### On-Line Systems (1980–1983)
 
