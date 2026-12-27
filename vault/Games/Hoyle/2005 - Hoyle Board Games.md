@@ -10,30 +10,30 @@ series: Hoyle
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-27'
 description: Hoyle Board Games 2005 is a Windows collection of classic board games
   built by Sierra Entertainment and released standalone in the US by Encore Software
-  in July 2005; Sierra's 2004 Hoyle Puzzle & Board Games 2005 bundle included a Hoyle
-  Board Games half that may be the same collection.
+  in July 2005; it was first sold as half of Sierra's 2004 Hoyle Puzzle & Board Games
+  2005 bundle.
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Board Games 2005
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
-Hoyle Board Games 2005 is a collection of classic board and table games for Windows, built by an internal Sierra Entertainment team; its credits carry a "Copyright © 2004 Sierra Entertainment Inc." notice.[^ref-8] Sierra's own Hoyle Puzzle & Board Games 2005 bundle, dated September 16, 2004, paired Hoyle Puzzle Games with a Hoyle Board Games half; the matching 18-game count suggests that half is the same collection, but no source confirms that directly.[^ref-27][^ref-14] After [[Encore Software]] took over Hoyle PC publishing in December 2004, Encore issued the game on its own at US retail; IGN dates that standalone release to July 13, 2005.[^ref-26][^ref-11][^ref-25] It continues the Hoyle series that Sierra On-Line began in 1989 with Hoyle's Official Book of Games.[^ref-3] The ESRB rated it E for Everyone (Comic Mischief), listing Vivendi Games as the publisher of record.[^ref-5]
+Hoyle Board Games 2005 is a collection of classic board and table games for Windows, built by an internal Sierra Entertainment team; its credits carry a "Copyright © 2004 Sierra Entertainment Inc." notice.[^ref-8] Sierra's own Hoyle Puzzle & Board Games 2005 bundle, dated September 16, 2004, paired this collection with Hoyle Puzzle Games.[^ref-27][^ref-14] A Sierra disc titled Hoyle Board Games 2005, version 1.0.0.0, dated August 20, 2004, tells the user to install extras "from the Hoyle Puzzle Games CD," and Redump catalogues version 1.0.0.1 under the bundle's name.[^ref-35][^ref-37] After [[Encore Software]] took over Hoyle PC publishing in December 2004, Encore issued the game on its own at US retail; IGN dates that standalone release to July 13, 2005.[^ref-26][^ref-11][^ref-25] It continues the Hoyle series that Sierra On-Line began in 1989 with Hoyle's Official Book of Games.[^ref-3] The ESRB rated it E for Everyone (Comic Mischief), listing Vivendi Games as the publisher of record.[^ref-5]
 
-The collection's games are Backgammon, Battling Ships, Bump'em, Chess, Chinese Checkers, Dominoes, DoubleCross, Master Match, Maximum Pool, Pachisi, Reversi, Rummy Squares, Triple Yacht, Wordox, Word Yacht and Zilch.[^ref-17][^ref-11] The game count is unreconciled: MobyGames and IGN list 16 games, none of them Checkers, while Encore's retail text advertises "18 of your favorite board games" and names Checkers among them.[^ref-17][^ref-11][^ref-6] MobyGames and IGN print "World Yacht", but the game is "Word Yacht" in Hoyle's word-game collections.[^ref-17][^ref-11][^ref-34] Encore's description also offers "12 pool games included for free," and promotes in-game tutorials, the "Hoyle Bucks" reward currency, and "animated opponents who talk back and speak their minds."[^ref-6]
+The collection has 18 games, all named on its main menu and in Redump's disc record.[^ref-36][^ref-37] Encore's retail text also advertises "18 of your favorite board games."[^ref-6] MobyGames and IGN list only 16, leaving out Checkers and Yacht, and misprint Word Yacht as "World Yacht".[^ref-17][^ref-11][^ref-34] Encore's description also offers "12 pool games included for free," and promotes in-game tutorials, the "Hoyle Bucks" reward currency, and "animated opponents who talk back and speak their minds."[^ref-6]
 
 > [!info]- Game Info
 > **Developer:** Sierra Entertainment[^ref-8][^ref-2]
 > **Designer:** Ryan Spain[^ref-8]
-> **Publisher:** [[Encore Software]] (2005 standalone US retail)[^ref-25]; Sierra Entertainment / Vivendi Universal Games (2004 bundle that included a Hoyle Board Games half)[^ref-27]; Vivendi Games (ESRB listing)[^ref-5]
+> **Publisher:** [[Encore Software]] (2005 standalone US retail)[^ref-25]; Sierra Entertainment / Vivendi Universal Games (2004 bundle)[^ref-27]; Vivendi Games (ESRB listing)[^ref-5]
 > **Engine:** Not documented; audio via Miles Sound System[^ref-8]
-> **Platforms:** Windows XP, Windows 98, Windows Me[^ref-6]
-> **Release Year:** 2005 standalone[^ref-11]; Sierra's 2004 Hoyle Puzzle & Board Games 2005 bundle (September 16, 2004) included a Hoyle Board Games half that may be the same collection[^ref-27][^ref-14]
+> **Platforms:** Windows 98, Me, 2000 and XP[^ref-35]
+> **Release Year:** 2005 standalone[^ref-11]; Sierra's 2004 Hoyle Puzzle & Board Games 2005 bundle (September 16, 2004) included the same collection[^ref-27][^ref-14][^ref-35]
 > **Series:** Hoyle
 > **Protagonist:** N/A (player avatar customizable)
 > **Sierra Lineage:** Core Sierra
@@ -48,10 +48,11 @@ MobyGames classifies the collection as a turn-based board game presented in firs
 
 The game uses the "Hoyle Bucks" system: players earn bucks and spend them on extra content and music, which MobyGames describes as unlocking customization options.[^ref-6][^ref-17] Hoyle Bucks were not new to this edition. Sierra had introduced them, together with a "BackTalk" feature and the Maximum Pool game, in [[2004 - Hoyle Table Games|Hoyle Table Games]], released September 2, 2003.[^ref-29]
 
-**Games Included:**[^ref-17][^ref-11]
+**Games Included:**[^ref-36][^ref-37]
 - **Backgammon**
 - **Battling Ships**
 - **Bump'em**
+- **Checkers**
 - **Chess**
 - **Chinese Checkers**
 - **Dominoes**
@@ -64,11 +65,12 @@ The game uses the "Hoyle Bucks" system: players earn bucks and spend them on ext
 - **Triple Yacht**
 - **Wordox**
 - **Word Yacht**
+- **Yacht**
 - **Zilch**
 
 ### Puzzles and Mechanics
 
-The predecessor, Hoyle Table Games, advertised a Facemaker tool for creating your own character, Beginner, Intermediate and Expert skill levels, and a free Hoyle Rulebook and Strategy Guide.[^ref-29] Sierra's 2004 bundle page still lists Facemaker among Sierra's trademarks,[^ref-27] but no source specific to this edition confirms which of those features carried over.
+The predecessor, Hoyle Table Games, advertised a Facemaker tool for creating your own character, Beginner, Intermediate and Expert skill levels, and a free Hoyle Rulebook and Strategy Guide.[^ref-29] Facemaker carried over: it is on this edition's main menu, beside Hoyle Bucks.[^ref-36] Sierra's readme warns that on some machines, installing a 2004 Hoyle product after a 2005 one could disable the Facemaker faces in both.[^ref-35]
 
 ## Reception
 
@@ -78,9 +80,9 @@ Hoyle Board Games 2005 drew little press attention. IGN lists it as "NR" with no
 
 ### Modern Assessment
 
-User ratings are the main measure of its reception. Amazon.ca shows 3.4 out of 5 stars from 17 global ratings.[^ref-6] A Canadian buyer, Rayne Bryon, wrote: "This product is better than I expected to be. Bought it for Backgammon which is a favourite game of mine."[^ref-6] A US reviewer on the same page complained that the "screen is too small, and it doesn't have zen bones in it."[^ref-6]
+User ratings are the main measure of its reception. Amazon.ca shows 3.4 out of 5 stars from 17 global ratings.[^ref-6] One buyer wrote: "This product is better than I expected to be. Bought it for Backgammon which is a favourite game of mine."[^ref-6] A US reviewer on the same page complained that the "screen is too small, and it doesn't have zen bones in it."[^ref-6]
 
-GameFAQs users rate it "Good" across 4 ratings.[^ref-2] On My Abandonware it holds 4.31 out of 5 from 13 votes.[^ref-9] Comments there are nostalgic: sirgalgo wrote "very nice !! my grandfather played this game in 2007 !! good times !! gold times !!", and bico wrote "its 2022 and i m still playing that game."[^ref-9] Dan DCool asked: "omg why arent they releasing this on Steam with multiplayer Literally THIS same game is good enough for 2022 even they could earn millions if they just put this on steam omg with online multiplayer."[^ref-9]
+GameFAQs users rate it "Good" across 4 ratings.[^ref-2] On My Abandonware it holds 4.31 out of 5 from 13 votes.[^ref-9] Comments there are nostalgic: one player wrote "its 2022 and i m still playing that game," and another asked why it was not on Steam with online multiplayer.[^ref-9]
 
 **Aggregate Scores:**
 - **Amazon.ca:** 3.4/5 (17 ratings)[^ref-6]
@@ -97,11 +99,11 @@ The series is named after the 18th-century playing-card expert Edmond Hoyle.[^re
 
 ### Production
 
-The credits list a Sierra Entertainment team: executive producer Stephen H. Van Horn, designer Ryan Spain, project lead Eric Fleming, art director [[Rabih AbouJaoudé]], and composer and sound engineer Mike Caviezel. MobyGames credits 48 people.[^ref-8] The credits also note use of the Miles Sound System audio library (RAD Game Tools) and LIPSinc voice synchronization.[^ref-8]
+The credits list a Sierra Entertainment team: executive producer Stephen H. Van Horn, designer Ryan Spain, project lead Eric Fleming, art director [[Rabih AbouJaoudé]], and composer and sound engineer Mike Caviezel. MobyGames credits 59 people.[^ref-8] The credits also note use of the Miles Sound System audio library (RAD Game Tools) and LIPSinc voice synchronization.[^ref-8]
 
-The game was built under Sierra and sold on its own by Encore; Sierra also sold a bundle with a Hoyle Board Games half. Sierra's late-2003 Hoyle catalog listed Hoyle Table Games ("Backgammon, Checkers, Dominoes, Pool & More!") as its board-game title,[^ref-30] and Sierra's fall-2004 product index listed Hoyle Card Games 2005 and Hoyle Puzzle & Board 2005 but no standalone Hoyle Board Games 2005.[^ref-28] Sierra's Puzzle & Board bundle, which its product page dates to September 16, 2004 and copyrights to Sierra Entertainment and Vivendi Universal Games (Metacritic gives September 14, 2004), pairs "Hoyle Puzzle Games and Hoyle Board Games"; whether that board half is this exact release is not confirmed by any source naming the bundle, though the 18-game count matches.[^ref-27][^ref-14]
+The game was built under Sierra, which sold it in a bundle, and was later sold on its own by Encore. Sierra's late-2003 Hoyle catalog listed Hoyle Table Games ("Backgammon, Checkers, Dominoes, Pool & More!") as its board-game title,[^ref-30] and Sierra's fall-2004 product index listed Hoyle Card Games 2005 and Hoyle Puzzle & Board 2005 but no standalone Hoyle Board Games 2005.[^ref-28] Sierra's Puzzle & Board bundle, which its product page dates to September 16, 2004 and copyrights to Sierra Entertainment and Vivendi Universal Games (Metacritic gives September 14, 2004), pairs "Hoyle Puzzle Games and Hoyle Board Games".[^ref-27][^ref-14]
 
-On December 21, 2004, Navarre Corporation announced that its subsidiary Encore Software had signed an exclusive five-year agreement with The United States Playing Card Company for worldwide Hoyle PC publishing rights. Encore also secured "worldwide, perpetual licensed rights to certain industry-leading software content and technology."[^ref-26] Wikipedia records that Encore Software took over publishing the Hoyle series from 2005 to 2016.[^ref-3] An Encore developer account later explained on Steam's Hoyle forum: "When we acquired Hoyle, we pretty much started distributing 2004 versions and up and then some changes to the box were made as Encore instead of Sierra on the box."[^ref-23] The US retail SKU carries Encore Software as publisher (barcode 705381100270).[^ref-25] MobyGames, by contrast, lists Sierra Entertainment as both developer and publisher of the 2005 US retail release, and the ESRB lists Vivendi Games.[^ref-17][^ref-5] The ESRB's entries for the sibling Hoyle Card Games 2005 and Hoyle Puzzle Games 2005 name Vivendi Games too, while its entry for Hoyle Puzzle and Board Games 2005 (the title of the bundle that included a Hoyle Board Games half) names Encore Software as the publisher.[^ref-32][^ref-33]
+On December 21, 2004, Navarre Corporation announced that its subsidiary Encore Software had signed an exclusive five-year agreement with The United States Playing Card Company for worldwide Hoyle PC publishing rights. Encore also secured "worldwide, perpetual licensed rights to certain industry-leading software content and technology."[^ref-26] Wikipedia records that Encore Software took over publishing the Hoyle series from 2005 to 2016.[^ref-3] An Encore developer account later explained on Steam's Hoyle forum: "When we acquired Hoyle, we pretty much started distributing 2004 versions and up and then some changes to the box were made as Encore instead of Sierra on the box."[^ref-23] The US retail SKU carries Encore Software as publisher (barcode 705381100270).[^ref-25] MobyGames, by contrast, lists Sierra Entertainment as both developer and publisher of the 2005 US retail release, and the ESRB lists Vivendi Games.[^ref-17][^ref-5] The ESRB's entries for the sibling Hoyle Card Games 2005 and Hoyle Puzzle Games 2005 name Vivendi Games too, while its entry for Hoyle Puzzle and Board Games 2005 (the bundle's title) names Encore Software as the publisher.[^ref-32][^ref-33]
 
 Navarre Corporation's annual report for the fiscal year ended March 31, 2005 describes the arrangement from the Encore side: "In December 2004, we entered into exclusive licensing agreements with Vivendi and The United States Playing Card Company, Inc. for the sales and marketing of the Hoyle brand of family entertainment software products."[^ref-31]
 
@@ -138,9 +140,17 @@ The animated opponents are fully voiced, with voice synchronization by Mike and 
 
 ### Technical Specifications
 
-**System Requirements:**[^ref-6]
-- **Operating Systems:** Windows XP, Windows 98, Windows Me
-- **Media:** PC CD-ROM
+**System Requirements (Sierra's readme):**[^ref-35]
+- **Operating Systems:** Windows 98, Me, 2000 or XP
+- **CPU:** Pentium II 233 or higher
+- **RAM:** 16 MB (64 MB for Windows XP)
+- **Hard drive:** 265 MB (630 MB recommended)
+- **Display:** 800x600, 16-bit color; DirectX 8
+- **Media:** CD-ROM, 8x
+
+**Known Problems (Encore's support forum):**[^ref-39]
+- Maximum Pool freezes at the start if a USB joystick or gamepad is connected; unplug it first
+- Some integrated sound hardware can cause crashes; Encore advised updating the sound driver
 
 **Physical Product (Amazon.ca listing):**[^ref-6]
 - **Dimensions:** 14.48 x 12.7 x 1.52 cm
@@ -158,11 +168,11 @@ Historical trivia about the Hoyle series:[^ref-3]
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Sierra bundle | September 16, 2004 | Windows PC | Bundle with a Hoyle Board Games half that may be this collection (unconfirmed), in Sierra's Hoyle Puzzle & Board 2005[^ref-27][^ref-14] |
+| 1.0.0.0 | September 16, 2004 | Windows PC | Sold in Sierra's Hoyle Puzzle & Board Games 2005 bundle; the disc is dated August 20, 2004. Redump also records a bundle disc with version 1.0.0.1, date not given[^ref-27][^ref-14][^ref-35][^ref-37] |
 | Encore retail | July 13, 2005 | Windows PC | Standalone US release; Sierra-built, © 2004[^ref-11][^ref-8] |
 
 **Related Bundle Release:**
-- **Hoyle Puzzle and Board Games 2005**: dated September 16, 2004 by Sierra and September 14, 2004 by Metacritic (publisher VU Games), combining Hoyle Puzzle Games and Hoyle Board Games; no source confirms that its board half is this exact release[^ref-27][^ref-14]
+- **Hoyle Puzzle and Board Games 2005**: dated September 16, 2004 by Sierra and September 14, 2004 by Metacritic (publisher VU Games), combining Hoyle Puzzle Games and Hoyle Board Games[^ref-27][^ref-14]
 
 ## Legacy
 
@@ -172,7 +182,7 @@ No sales figures for Hoyle Board Games 2005 have been published. For the series 
 
 ### Collections
 
-- **Standalone Release:** Encore Software US retail SKU[^ref-25]
+- **Standalone Release:** Encore Software US retail SKU[^ref-25]; by December 2006 Encore also sold it as a $19.99 download with a 60-minute trial[^ref-38]
 - **Hoyle Puzzle and Board Games 2005:** "Two Hoyle titles for one great price," pairing 18 puzzle games with Backgammon, Chess, "and 16 other favorites" from Hoyle Board Games[^ref-14]
 
 Encore currently sells **Encore Classic Puzzle & Board Games** on Steam (store page release date January 30, 2020; developer webfoot, publisher Encore Software). Its store listing names several of the same games, including Chess, Dominoes and Master Match.[^ref-24]
@@ -180,11 +190,11 @@ Encore currently sells **Encore Classic Puzzle & Board Games** on Steam (store p
 ## Downloads
 
 **Purchase / Digital Stores**
-- The standalone 2005 edition is not sold digitally; [Encore Classic Puzzle & Board Games on Steam](https://store.steampowered.com/app/1217380/Encore_Classic_Puzzle__Board_Games/) is Encore's current puzzle and board collection[^ref-24]
+- The standalone 2005 edition is no longer sold digitally, and Encore's forum said in 2010 that it had been discontinued[^ref-40]; [Encore Classic Puzzle & Board Games on Steam](https://store.steampowered.com/app/1217380/Encore_Classic_Puzzle__Board_Games/) is Encore's current puzzle and board collection[^ref-24]
 - [Amazon.ca](https://www.amazon.ca/Encore-10027-Hoyle-Board-Games/dp/B0009YN1RQ)[^ref-6]
 
 **Download / Preservation**
-- No download link is listed, because the game is still sold on Amazon.ca[^ref-6]
+- No full-game download is linked here
 
 ## See Also
 
@@ -264,3 +274,9 @@ Encore currently sells **Encore Classic Puzzle & Board Games** on Steam (store p
 [^ref-32]: ESRB – [Hoyle Card Games 2005](https://www.esrb.org/ratings/10148/) and [Hoyle Puzzle Games 2005](https://www.esrb.org/ratings/10156/) – both list Vivendi Games as publisher (sibling titles, not this game)
 [^ref-33]: [ESRB – Hoyle Puzzle and Board Games 2005](https://www.esrb.org/ratings/11010/) – E for Everyone, Comic Mischief; publisher listed as Encore Software
 [^ref-34]: [GameSpot – Hoyle Word Games Review (Tim Soete)](https://www.gamespot.com/reviews/hoyle-word-games-review/1900-2664509/) – review of Hoyle Word Games 2001: "Word Yacht, which is Hoyle's version of Yahtzee played with lettered dice"
+[^ref-35]: *Hoyle Board Games 2005* disc, text files (VERSION.TXT, ReadMe.txt, AUTORUN.INF), read on December 27, 2026 – "Version 1.0.0.0 / Sierra Entertainment, Inc. / August 20, 2004"; requirements; "The Hoyle Games Demo can be installed from the Hoyle Puzzle Games CD"
+[^ref-36]: *Hoyle Board Games 2005*, main menu (screenshot) – 18 games, with Hoyle Bucks and Facemaker
+[^ref-37]: [Redump – Hoyle Board Games 2005](http://redump.org/disc/94553/) – version 1.0.0.1, serial 72200-CD1, "Edition Hoyle Puzzle & Board Games"; contents list of 18 Windows games
+[^ref-38]: [Encore – Hoyle Board Games (2005) product page (Wayback, December 6, 2006)](https://web.archive.org/web/20061206004057/http://www.hoylegaming.com/product.asp?id=214) – "Get it for only $19.99"; 402 MB, 60-minute trial
+[^ref-39]: [Encore support forum – Known issues on Hoyle Board Games 2005](https://forums.encoreusa.com/t/3823) – August 20, 2007
+[^ref-40]: [Encore support forum – Hoyle Board Games 2005 Support](https://forums.encoreusa.com/t/2930) – October 9, 2010, "has been discontinued"
