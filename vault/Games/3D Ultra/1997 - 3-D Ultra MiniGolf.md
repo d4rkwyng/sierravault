@@ -23,7 +23,7 @@ last_modified: 2026-12-04T22:00:00-07:00
 
 ## Overview
 
-3D Ultra Minigolf is a miniature golf simulation game released in May 1997 by Sierra On-Line, developed by [[Dynamix]] and [[Jeff Tunnell Productions]].[^ref-13][^ref-17] It took the 3D Ultra line beyond pinball; as The Collection Chamber puts it, "In 1997 the developers at Dynamix decided to branch out away from pinball into another sport: mini-golf."[^ref-3] The GamesFirst reviewer introduced it as coming "From the makers of the Best Selling 3D Ultra Pinball series" and called it "the first ever Minigolf game,"[^ref-2] but that was the reviewer's overstatement rather than a fact: Electronic Arts had published *Zany Golf*, "a fantasy take on miniature golf," in 1988.[^ref-22] The box promised to deliver "the most realistic physics and accurate ball movement of any computer mini golf game" while offering players a mix of traditional holes and fantastical settings.[^ref-3]
+3D Ultra Minigolf is a miniature golf simulation game released in May 1997 by Sierra On-Line, developed by [[Dynamix]] and [[Jeff Tunnell Productions]].[^ref-13][^ref-17] It took the 3D Ultra line beyond pinball; as The Collection Chamber puts it, "In 1997 the developers at Dynamix decided to branch out away from pinball into another sport: mini-golf."[^ref-3] The box promised to deliver "the most realistic physics and accurate ball movement of any computer mini golf game".[^ref-3]
 
 It has eighteen holes, from a windmill and a lighthouse to a moon base and a dinosaur jungle, for one to four players.[^ref-30][^ref-17] Each hole is shown in pre-rendered still views, and several reviewers complained that the fixed cameras could hide the cup.[^ref-2][^ref-21][^ref-34] An expanded edition, [[1998 - 3-D Ultra MiniGolf Deluxe]], followed in July 1998, and the series continued until 2010.[^ref-5]
 
@@ -46,7 +46,7 @@ There is no story. Announcers introduce each hole and comment on play.[^ref-37]
 
 ### Interface and Controls
 
-There are two ways to putt. EasyPutt uses a power bar; TruePutt has the player draw the putter back and swing with the mouse.[^ref-23] The aiming line and power bar can be turned off.[^ref-37] The camera angles are fixed.[^ref-21]
+There are two ways to putt. EasyPutt uses a power bar; TruePutt has the player draw the putter back and swing with the mouse.[^ref-23] The aiming line and power bar can be turned off.[^ref-37] GameSpot thought that "Neither works well."[^ref-21] The camera angles are fixed.[^ref-21]
 
 ### Structure and Progression
 
@@ -78,7 +78,7 @@ Many holes hide shortcuts that can lead to a hole-in-one.[^ref-2]
 
 GamesFirst described two on the par-5 Jungle Ruins hole. Hitting the ball through the temple's opening and closing doors on the first shot makes it "appear right in front of the hole," and hitting a tiny bird in the corner makes it carry the ball over the hole and drop it for a hole-in-one, although the reviewer warned that "if you try this again, it may not always work."[^ref-2]
 
-The game's physics system was marketed as highly realistic: the box claimed "the most realistic physics and accurate ball movement of any computer mini golf game."[^ref-3] Reviewers were less sure: GameSpot said of the two putting methods, "Neither works well,"[^ref-21] and *PC Action* complained of "Wischiwaschi-Ballphysik" (wishy-washy ball physics).[^ref-39]
+The box's claim of realistic physics did not convince everyone. *PC Action* complained of "Wischiwaschi-Ballphysik" (wishy-washy ball physics),[^ref-39] and *PC Games* found the way the ball rolled and rebounded completely unpredictable.[^ref-36]
 
 ## Reception
 
@@ -86,22 +86,22 @@ The game's physics system was marketed as highly realistic: the box claimed "the
 
 | Publication | Date | Score | Reviewer |
 |---|---|---|---|
-| The Adrenaline Vault | By June 6, 1997 | 4/5 | —[^ref-37] |
-| GamesFirst | — | 4/5 | —[^ref-21] |
+| The Adrenaline Vault | May 26, 1997 | 4/5 | Pete[^ref-45][^ref-37] |
+| GamesFirst | — | 4/5 | Craig[^ref-2][^ref-21] |
 | *Computer Gaming World* | September 1997 | 3.5/5 | Charlotte Panther[^ref-33] |
 | Online Gaming Review | August 20, 1997 | 7/10 | Doug Radcliffe[^ref-38] |
 | *Power Play* (Germany) | June 1997 | 66% | Michael Galuschka[^ref-35] |
 | *PC Player* (Germany) | July 1997 | 3/5 | Alex Brante[^ref-34] |
 | *PC Games* (Germany) | June 1997 | 54% | Petra Maueröder[^ref-36] |
-| *PC Joker* (Germany) | June 1997 | 49% | —[^ref-40] |
+| *PC Joker* (Germany) | June 1997 | 49% | Manfred[^ref-40] |
 | *PC Action* (Germany) | June 1997 | 43% | Christian Bigge[^ref-39] |
 | GameSpot | August 5, 1997 | 4.3/10 | Jeff Sengstack[^ref-21] |
 
-GameSpot's page also listed a D+ from Game Revolution and 0.5/5 from Hot Games.[^ref-21] MobyGames averaged 67% across 25 critic ratings in October 2026.[^ref-15]
+GameSpot's page also listed a D+ from Game Revolution and 0.5/5 from Hot Games.[^ref-21] MobyGames averages 66% across 26 critic ratings (December 2026).[^ref-15]
 
-*Computer Gaming World* called it "a well thought-out, original, entertaining game that will appeal to more than just the mini-golf fanatic", but listed "Holes are too easy and too few" among its faults and missed Internet, modem and LAN play.[^ref-33] The Adrenaline Vault praised the graphics, music and announcers, and wished for more than one course.[^ref-37] Online Gaming Review found that some of the harder holes "feel more like adventure game puzzles than minigolf".[^ref-38] *Power Play* thought the sound the high point.[^ref-35]
+*Computer Gaming World* called it "a well thought-out, original, entertaining game that will appeal to more than just the mini-golf fanatic", but listed "Holes are too easy and too few" among its faults and missed Internet, modem and LAN play.[^ref-33] The Adrenaline Vault praised the graphics, music and announcers, and wished for more than one course.[^ref-37] Online Gaming Review found that some of the harder holes "feel more like adventure game puzzles than minigolf".[^ref-38] *Power Play* thought the sound the high point and liked TruePutt,[^ref-35] and *PC Player* found it a very successful time-filler within real limits.[^ref-34]
 
-The camera was the commonest complaint. Sengstack, who lamented the game's "unrealized potential", wrote that "Lining up your putts is a pain since there are no variable camera angles."[^ref-21] GamesFirst said of the Dinosaurs hole, "It is impossible to see the hole," and suggested that "the title should be changed to 2D Ultra Minigolf", though it recommended the game to anyone who likes minigolf with friends.[^ref-2] *PC Games* made the camera its headline, "Versteckte Kamera" (hidden camera).[^ref-36]
+The camera was the commonest complaint. Sengstack, who lamented the game's "unrealized potential", wrote that "Lining up your putts is a pain since there are no variable camera angles."[^ref-21] GamesFirst said of the Dinosaurs hole, "It is impossible to see the hole," though it recommended the game to anyone who likes minigolf with friends.[^ref-2] *PC Games* made the camera its headline, "Versteckte Kamera" (hidden camera), and compared the game unfavorably with Electronic Arts' *Zany Golf* (1988).[^ref-36][^ref-22]
 
 ### Modern Assessment
 
@@ -113,19 +113,17 @@ GameSpot's Aaron Thomas, reviewing the 2006 sequel in 2007, wrote that "The orig
 
 ### Origins
 
-3D Ultra Minigolf emerged as an expansion of Sierra's 3D Ultra brand, which had been established through the 3D Ultra Pinball series.[^ref-3]
-
-The game was developed by [[Dynamix]], a Sierra subsidiary, in collaboration with [[Jeff Tunnell Productions]].[^ref-13][^ref-17] Jeff Tunnell had co-founded Dynamix with Damon Slye in 1984, and Sierra acquired the studio in 1990.[^ref-10][^ref-11] The 3-D Ultra line later fell under Sierra's Sierra Attractions brand,[^ref-20] which the Dynamix press release of May 15, 1998 introduced with *3-D Ultra MiniGolf Deluxe*: "This will be the first title to ship under the Sierra Attractions Brand."[^ref-23]
+The game was developed by [[Dynamix]], a Sierra subsidiary, in collaboration with [[Jeff Tunnell Productions]].[^ref-13][^ref-17] Jeff Tunnell had co-founded Dynamix with Damon Slye in 1984, and Sierra acquired the studio in 1990.[^ref-10][^ref-11] The 3-D Ultra line later fell under the Sierra Attractions brand,[^ref-20] which the Dynamix press release of May 15, 1998 introduced with *3-D Ultra MiniGolf Deluxe*: "This will be the first title to ship under the Sierra Attractions Brand."[^ref-23]
 
 ### Production
 
 James Bryan of Golf Projects of America was design consultant.[^ref-30] Before release, Sierra's *InterAction* magazine ran a contest for "the wackiest hole", which might appear in a sequel;[^ref-41] the winning entry became the "Road Repair" hole in the Deluxe edition.[^ref-23]
 
-The development team created a game that combined pre-rendered CGI backgrounds with gameplay mechanics designed to simulate realistic ball physics.[^ref-3] The visual approach used static screenshots rather than real-time 3D rendering, which some critics felt undermined the "3D Ultra" branding.[^ref-2]
+The holes use pre-rendered backgrounds.[^ref-3] GamesFirst found the 3D weak and joked that "the title should be changed to 2D Ultra Minigolf".[^ref-2]
 
-As first released, the game was for up to four players sharing one computer, according to the American reviews;[^ref-33][^ref-37] some German magazines listed modem and network play as well.[^ref-36][^ref-39][^ref-40] A patch, version 1.1, added modem, network and Internet play, for Windows 95 only.[^ref-42]
+Before release, *InterAction* promised "four-player LAN and modem play".[^ref-41] American reviewers of the first release found that up to four players had to share one computer,[^ref-33][^ref-37] and one was told that network and Internet play were "coming soon".[^ref-38] German magazines nonetheless listed modem, network or Internet play.[^ref-34][^ref-36][^ref-39][^ref-40] A patch, version 1.1, added modem, network and Internet play, for Windows 95 only.[^ref-42]
 
-**Development Credits:** from the game's own credits screen.[^ref-30]
+**Selected Development Credits:** from the game's own credits screen.[^ref-30]
 
 - **Co-Designer/Executive Producer:** [[Jeff Tunnell]]
 - **Co-Designer:** [[Kevin Ryan]]
@@ -145,7 +143,7 @@ As first released, the game was for up to four players sharing one computer, acc
 - **Sound Effects:** Ken Rogers, Loudmouth
 - **Lead Quality Analyst:** Garrett Turner
 
-MobyGames instead credits the music and sound effects to Christopher Stevens and Ken Rogers.[^ref-14]
+Loudmouth was an audio company founded in 1994 by former Dynamix composers Christopher Stevens and Timothy Clarke.[^ref-46] MobyGames credits the music and sound effects to Stevens and Ken Rogers.[^ref-14]
 
 ### Voice Cast
 
@@ -162,15 +160,15 @@ The credits name Bill Barrett, Lloyd Brass and Lani Minella as the voices, witho
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | May 1997 | Windows 3.1, 95 | Initial release, $44.95.[^ref-33] *PC Games* gave May 1997,[^ref-36] as does the Sierra Chest's text, though its header says April 15;[^ref-17] GameSpot lists May 31[^ref-21] |
-| 1.1 patch | Unknown | Windows 95 | Adds modem, network and Internet play.[^ref-42] The Sierra Chest calls it 1.01[^ref-17] |
-| Later pressing | — | Windows | The Internet Archive's disc includes the patch and carries product number 70552,[^ref-43] not the first box's 83609[^ref-24] |
+| 1.1 patch | Unknown; the patch file is dated August 21, 1997[^ref-9] | Windows 95 | Adds modem, network and Internet play.[^ref-42] The Sierra Chest calls it 1.01[^ref-17] |
+| Later pressing | — | Windows | The Internet Archive's disc includes the patch[^ref-42] |
 | Deluxe | July 1998 (announced May 15, 1998) | Windows 95 | Added 9 additional holes (27 total); suggested retail price $29.95; first title announced under the Sierra Attractions brand[^ref-5][^ref-23] |
 
 ### Technical Issues
 
 The game has known compatibility issues with modern operating systems. My Abandonware users report mixed results on current Windows: some needed a fix or compatibility settings, and one said it worked on Windows 10 without a patch.[^ref-6]
 
-Additionally, the Collection Chamber preservation site notes that the "Preferences button on main menu crashes the game" in their preserved version.[^ref-3]
+Additionally, the Collection Chamber preservation site notes that the "Preferences button on main menu crashes the game" in their preserved version, though the settings can be reached during play.[^ref-3]
 
 ## Legacy
 
@@ -178,9 +176,9 @@ Additionally, the Collection Chamber preservation site notes that the "Preferenc
 
 No sales figures have been found. In May 1998 Dynamix called it "the best selling miniature golf game played and loved by thousands around the world."[^ref-23] The series went on to include:
 
-- **3D Ultra Minigolf Deluxe** (July 1998) – Windows 95 release with nine additional holes, announced at $29.95[^ref-5][^ref-23]
+- **3D Ultra Minigolf Deluxe** (July 1998)[^ref-5]
 - **3D Ultra Minigolf Adventures** (December 2006 PC; April 2007 Xbox 360)[^ref-8][^ref-5]
-- **3D Ultra Minigolf Adventures 2** (October 2010 on Xbox Live Arcade) – Xbox 360 and PlayStation 3[^ref-5][^ref-28]
+- **3D Ultra Minigolf Adventures 2** (October 2010 on Xbox Live Arcade, later on PlayStation 3)[^ref-5][^ref-28]
 
 ### Collections
 
@@ -237,7 +235,7 @@ Dynamix was working on a follow-up, *Minigolf Maniacs*, when Sierra closed the s
 [^ref-12]: [Mini Golf Maniacs Mod](https://minigolfmaniacs.sourceforge.net/) — Fan mod site for the completed Minigolf Maniacs, with 2007 release news
 [^ref-13]: [MobyGames – 3-D Ultra Minigolf (1997)](https://www.mobygames.com/game/2295/3-d-ultra-minigolf/) — Canonical MobyGames database record for the 1997 original
 [^ref-14]: [MobyGames – 3-D Ultra Minigolf (1997) credits](https://www.mobygames.com/game/2295/3-d-ultra-minigolf/credits/) — Development team attribution, Dynamix and Jeff Tunnell Productions personnel
-[^ref-15]: [MobyGames – 3-D Ultra Minigolf (1997) reviews (Wayback Machine, 2026-10-04)](https://web.archive.org/web/20261004155201/https://www.mobygames.com/game/2295/3-d-ultra-minigolf/reviews/) — Aggregate critic and player reviews of the 1997 release
+[^ref-15]: [MobyGames – 3-D Ultra Minigolf (1997) reviews](https://www.mobygames.com/game/2295/3-d-ultra-minigolf/reviews/) — Aggregate critic and player reviews of the 1997 release
 [^ref-17]: [Sierra Chest – 3-D Ultra Minigolf](https://sierrachest.com/index.php?a=g&id=108&fld=s) — First release 1997-04-15, Jeff Tunnell Productions, hole list, modes, putting techniques, patch 1.01, compilations
 [^ref-18]: [Internet Archive – Best Buy Presents 3-D Ultra Minigolf](https://archive.org/details/best-buy-presents-3-d-ultra-minigolf) — Best Buy-exclusive Sierra disc (install build 2/9/00) with Sierra demos and "3D Ultra Mini Golf 1.1 (1/28/00)"
 [^ref-20]: [MobyGames – Sierra Entertainment, Inc. (Sierra On-Line) company profile](https://www.mobygames.com/company/17/sierra-entertainment-inc/) — "Dynamix has developed products for three of Sierra's family of brands: Sierra Attractions (3-D Ultra' line)..."
@@ -261,5 +259,6 @@ Dynamix was working on a follow-up, *Minigolf Maniacs*, when Sierra closed the s
 [^ref-40]: [PC Joker 6/97, p. 78 (Internet Archive)](https://archive.org/details/pcjoker-juni-1997-images) — 49%
 [^ref-41]: [InterAction, Spring 1997 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1997_1997_Sierra_On-Line_US) — "Let Your Imagination Run Wild" hole-design contest
 [^ref-42]: [3-D Ultra MiniGolf disc – README.WRI (Internet Archive)](https://archive.org/download/3-d-ultra-minigolf/iso-cue/MINIGOLF.ISO/README.WRI) — Version 1.1 patch notes
-[^ref-43]: [3-D Ultra MiniGolf disc – SIERRA.INF (Internet Archive)](https://archive.org/download/3-d-ultra-minigolf/iso-cue/MINIGOLF.ISO/SIERRA.INF) — ProductID 70552
 [^ref-44]: [Minigolf Maniacs Mod – About Us (Wayback, September 2009)](https://web.archive.org/web/20090917162439/http://minigolfmaniacs.sourceforge.net/about.htm) — Fan team's history of the unfinished game
+[^ref-45]: [The Adrenaline Vault – 3-D Ultra Mini-Golf review, page 1 (Wayback, June 1997)](https://web.archive.org/web/19970606145326/http://www.avault.com:80/reviews/3dgolf.asp) — "Review by: Pete Published: May 26, 1997"
+[^ref-46]: [Dynamix Wiki – Loudmouth](https://dynamix.fandom.com/wiki/Loudmouth) — Audio company founded in late 1994 by Christopher Stevens and Timothy Clarke

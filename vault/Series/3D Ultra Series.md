@@ -7,12 +7,12 @@ first_release: 1995
 last_release: 2010
 total_games: 16
 genre: "Casual, Pinball, Mini-Golf, Sports"
-last_updated: "2026-12-06"
+last_updated: "2026-12-27"
 ---
 
 # 3D Ultra Series
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -72,12 +72,12 @@ Wikipedia says Tunnell left Dynamix in 1990 to start Jeff Tunnell Productions an
 
 ## Critical Reception
 
-Reception was uneven across the line. Contemporary reviews of the first pinball game were warm, the 1997 mini-golf game was panned, the Lionel train game drew a high online score and an industry award, and the Wanako-developed revival was received as mediocre. These notes summarise the series' game pages and carry over their sources.
+Reception was uneven across the line. Contemporary reviews of the first pinball game were warm, the 1997 mini-golf game had mixed reviews, the Lionel train game drew a high online score and an industry award, and the Wanako-developed revival was received as mediocre. These notes summarise the series' game pages and carry over their sources.
 
 | Game | Notable Reception |
 |------|-------------------|
 | 3-D Ultra Pinball (1995) | Arinn Dembo, in *Computer Gaming World*'s "Blazing Paddles" pinball survey (issue 138, January 1996), called the three-in-one table formation "something I've never seen before" and judged the game "recommended more for newcomers than old pros, but for those who want a pinball trainer, this game is the best I've seen"; she also found the shots and combinations "extremely easy to make".[^ref-23] |
-| 3-D Ultra MiniGolf (1997) | GameSpot's Jeff Sengstack scored it 4.3 ("poor") and wrote of its "unrealized potential".[^ref-24] |
+| 3-D Ultra MiniGolf (1997) | Reviews were mixed: 4.3/10 at GameSpot, where Jeff Sengstack wrote of its "unrealized potential",[^ref-24] and 4/5 at The Adrenaline Vault.[^ref-35] |
 | 3-D Ultra Lionel TrainTown (1999) | Gamezilla's Christine and Mike Messersmith gave it 89 in a review posted March 27, 2000.[^ref-25] It won Family Entertainment Title of the Year at the 3rd Annual Interactive Achievement Awards; the Academy's own PC list marks it as the winner,[^ref-26] and Wikipedia records the same win.[^ref-13] |
 | 3D Ultra MiniGolf Adventures (2006) | IGN scored the Xbox 360 version 7.5/10, calling its holes "a 10-year-old course designer's dream" while noting that "the single-player options are very thin".[^ref-27] GameSpot's Aaron Thomas gave it 5.5/10 ("Mediocre"), calling it "an unremarkable game that fails to capture the fun of real miniature golf".[^ref-28] Eurogamer's Dan Whitehead scored it 5/10 and called it "a curiously inert affair".[^ref-29] Wikipedia lists Metacritic aggregates of 66/100 (Xbox 360) and 35/100 (PC).[^ref-4] |
 | 3D Ultra MiniGolf Adventures 2 (2010) | Metacritic showed no Metascore ("tbd") with four critic reviews and a user score of 6.1 from seven ratings.[^ref-31] |
@@ -144,3 +144,4 @@ The Steam page lists Windows 2000/XP/Vista system requirements and Windows as th
 [^ref-32]: [The Sierra Chest — 3-D Ultra Pinball Power: General](https://sierrachest.com/index.php?a=games&id=105&title=pinball-power&fld=general) ([Wayback copy, July 2025](https://web.archive.org/web/20250710082609/https://sierrachest.com/index.php?a=games&id=105&title=pinball-power&fld=general)) — "there is a difference in content between the North American and European release"; EU release contains 3-D Ultra Pinball 1 through 4; US release 1 through 3 plus The Incredible Machine 3.0 and the Minigolf demo
 [^ref-33]: [Sierra Games Catalogue 2000/2001, UK (archive.org scan)](https://archive.org/details/sierra-games-catalogue-2000-2001) — "Pinball Power - 4 classic pinball products in one great pack, totalling 36 Tables!"
 [^ref-34]: [Hardcore Gaming 101 — 3-D Ultra Pinball (Corwin Brence, November 28, 2011)](https://www.hardcoregaming101.net/3dultrapinball/3dultrapinball.htm) — non-pinball 3-D Ultra games; "The 3-D Ultra brand name was retired in 2001, following Sierra's acquisition by Vivendi Universal"
+[^ref-35]: [The Adrenaline Vault — 3-D Ultra Mini-Golf review (Wayback, June 1997)](https://web.archive.org/web/19970606184058/http://www.avault.com:80/reviews/3dgolf2.asp) — 4 stars
