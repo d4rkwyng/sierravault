@@ -88,13 +88,13 @@ User ratings have been more favorable than professional reviews, with My Abandon
 
 ### Origins
 
-The game was developed by Dynamix, Inc. under the executive production of Jeffrey Tunnell, with Ken Embery as producer and Randy Thompson as project leader[^ref-1]. Richard Tunnell handled game design, David McClurg was lead programmer, and Danny Ngan and Jonathan Faton were lead artists[^ref-1]. Christopher Stevens composed the soundtrack and Ken Rogers created the sound effects[^ref-31]. The overall artistic direction was handled by Jay Dee Alley with assistance from Doug Kelly[^ref-1]. IGN characterized the finished product as "a low-budget version of Super Sprint that allows you to try out RC racing on cleanly rendered tracks"[^ref-4].
+The game was developed by Dynamix, Inc. under the executive production of Jeffrey Tunnell, with Ken Embery as producer and Randy Thompson as project leader[^ref-1]. Richard Tunnell handled game design, David McClurg was lead programmer, and Danny Ngan and Jonathan Paton (spelled "Faton" on MobyGames) were lead artists[^ref-1][^ref-40]. Christopher Stevens composed the soundtrack and Ken Rogers created the sound effects[^ref-31]. The overall artistic direction was handled by Jay Dee Alley with assistance from Doug Kelly[^ref-1]. IGN characterized the finished product as "a low-budget version of Super Sprint that allows you to try out RC racing on cleanly rendered tracks"[^ref-4].
 
 ### Production
 
 IGN, which judged it "standard budget fare", placed it in the "Sierra Attractions 3D Ultra line"[^ref-4]; the Sound Effects Wiki likewise gives Sierra Attractions as publisher[^ref-16]. The game featured pre-rendered graphics with a realistic art style and bird's-eye view perspective[^ref-13]. Developer messages in the Help > About credits reveal personal touches, in two forms. Holding M, K, L, B or P while the credits scroll temporarily replaces a developer's name with a message, such as "Hi Mom!" for David McClurg on M[^ref-10]. Pressing the Control key on every fifth repeat of the credits roll permanently replaces other names, including "Hello Slugo" for John Leavens, "I love Victoria, Carly, Colin and Sierra" for Richard Gabrielson, and "Pure quality since 1993" for John Wolf[^ref-10].
 
-MobyGames lists Funk-Flitzer among the game's alternate titles[^ref-1]; a 2017 Steam forum post says the game was known as "Funk Flitzer in Germany"[^ref-11].
+MobyGames lists Funk-Flitzer among the game's alternate titles[^ref-1]; a 2017 Steam forum post says the game was known as "Funk Flitzer in Germany"[^ref-11]. According to German Wikipedia, it was given away with the February 2000 issue of *Computer Bild Spiele* and with *Micky Maus Magazin* that August[^ref-41].
 
 ### Technical Achievements
 
@@ -116,7 +116,7 @@ Sierra ran a "Make Tracks!" contest that asked players to design a track. The wi
 |---------|------|-------|
 | 1.0 | 1999 | Original release[^ref-10] |
 | 1.1 | October 25, 1999 | US patch, announced on Sierra's site on November 16[^ref-29] - added bugoff cheat, custom vehicle skins (128x128 24-bit BMP), fixed joystick bug, the Minigolf track description's golf warning "Fore!" was incorrectly changed to "Four!" (the Traxxas Edition add-on does not include this change)[^ref-10] |
-| 2.0 (Deluxe: Traxxas Edition) | 2000 | 6 new tracks (14 total), R/C Battle mode with Soccer and Battle Ball minigames, controlled steering and wear & tear options[^ref-8][^ref-10] |
+| 2.0 (Deluxe: Traxxas Edition) | 2000 | 6 new racing tracks (14 in all) plus two arenas for the new R/C Battle mode, with Soccer and Battle Ball minigames, controlled steering and wear & tear options[^ref-8][^ref-10] |
 
 PCGamingWiki calls the v1.1 patch "Highly recommended"[^ref-13]. Its joystick fix addressed a bug affecting multiple human players using joysticks[^ref-10].
 
@@ -192,3 +192,5 @@ The game retains fans. One MyAbandonware user credited the game as "the reason w
 [^ref-37]: [PC Action (Germany), March 2000, Internet Archive](https://archive.org/details/pc-action-2000-03) – Funk-Flitzer, 61%; about 50 DM
 [^ref-38]: [Sierra – RC Racers system requirements (Wayback, June 2000)](https://web.archive.org/web/20000611183217/http://www.sierra.com/attractions/titles/rcracing/sysreqs.html)
 [^ref-39]: [Sierra – "Make Tracks!" grand prize (Wayback, March 2000)](https://web.archive.org/web/20000302145120/http://www.sierra.com:80/attractions/titles/rcracing/grandprize.html) – Traxxas Stampede
+[^ref-40]: [The Sierra Chest – making of 3-D Ultra Radio Control Racers](https://www.sierrachest.com/index.php?a=games&id=111&title=radio-control-racers&fld=making) – credits, "Jonathan Paton"
+[^ref-41]: [German Wikipedia – Funk-Flitzer](https://de.wikipedia.org/wiki/Funk-Flitzer) – cover-disc releases, citing Computer Bild Spiele 2/2000 and Micky Maus Magazin No. 34 (August 17, 2000)
