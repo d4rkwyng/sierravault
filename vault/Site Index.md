@@ -760,7 +760,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1985** — [[1985 - The Crimson Crown|The Crimson Crown]] — Last Updated: 2026-12-24
 - **1986** — [[1986 - Kempelen|Kempelen]] — Last Updated: 2026-12-26
 - **1986** — [[1986 - Wrath of Denethenor|Wrath of Denethenor]] — Last Updated: 2026-12-04
-- **1987** — [[1987 - 3-D Helicopter Simulator|3-D Helicopter Simulator]] — Last Updated: 2026-12-21
+- **1987** — [[1987 - 3-D Helicopter Simulator|3-D Helicopter Simulator]] — Last Updated: 2026-12-27
 - **1988** — [[1988 - Silpheed|Silpheed]] — Last Updated: 2026-12-11
 - **1990** — [[1990 - Codename - Iceman|Codename: ICEMAN]] — Last Updated: 2026-12-25
 - **1990** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] — Last Updated: 2026-12-22

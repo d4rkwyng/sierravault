@@ -10,7 +10,7 @@ series: Standalone
 engine: null
 protagonist: Helicopter pilot (player)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-21'
+last_updated: '2026-12-27'
 description: Sierra's 3-D Helicopter Simulator is a 1987 DOS helicopter flight and
   combat simulator programmed by Joe Wofford, notable for head-to-head play by modem
   or null-modem cable.
@@ -18,16 +18,16 @@ tags: [1980s, sierra, simulation, standalone]
 ---
 # 3-D Helicopter Simulator
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 
 ## Overview
 
-Sierra's 3-D Helicopter Simulator is a helicopter flight and combat simulation released by Sierra On-Line in September 1987 for DOS[^ref-1][^ref-3][^ref-11]. It was programmed by Joe Wofford, who was assisted in development by John Hartin and [[Ken Williams]][^ref-23][^ref-26]. Sierra's box copy called it "a red hot combination of computerized flight training with realistic action"[^ref-3][^ref-4][^ref-25].
+Sierra's 3-D Helicopter Simulator is a helicopter flight and combat simulation released by Sierra On-Line in September 1987 for DOS[^ref-1][^ref-3][^ref-11][^ref-42]. It was programmed by Joe Wofford, who was assisted in development by John Hartin and [[Ken Williams]][^ref-23][^ref-26]. Sierra's box copy called it "a red hot combination of computerized flight training with realistic action"[^ref-3][^ref-4][^ref-25].
 
 The game's headline feature was head-to-head play: two owners of the program could fight each other over a Hayes-compatible modem, or in the same room over a null-modem cable[^ref-23][^ref-27]. Sierra's box claimed that "never before has a computer program permitted head-to-head flight simulation competition...until now!"[^ref-3][^ref-25], and Computer Gaming World's M. Evan Brooks called modem play "a unique twist that has not appeared heretofore"[^ref-18].
 
-The aircraft itself is not a named military type in the period materials. COMPUTE! described it as "a generic helicopter", and Computer Gaming World called the game "a somewhat generalized helicopter simulation"[^ref-27][^ref-18]. MobyGames' description names the McDonnell Douglas AH-64A Apache[^ref-1]. Sierra's own 1987 catalog, a marketing piece, likewise said the game "is based on the power and performance of McDonnell/Douglas's powerful 'Apache' helicopter"[^ref-29], but neither the box nor the manual mentions the Apache. The manual's specifications appendix is headed "Robinson R-22 Technical Specs"[^ref-23][^ref-25].
+The game flies as a civilian helicopter that can be made to look like a military one. COMPUTE! described it as "a generic helicopter", and Computer Gaming World called the game "a somewhat generalized helicopter simulation"[^ref-27][^ref-18]. MobyGames' description names the McDonnell Douglas AH-64A Apache[^ref-1]. Sierra's own 1987 catalog, a marketing piece, likewise said the game "is based on the power and performance of McDonnell/Douglas's powerful 'Apache' helicopter"[^ref-29], but the manual's specifications appendix is headed "Robinson R-22 Technical Specs"[^ref-23]. Sierra's addendum file on the disk explains both: "We have included a loadable helicopter modeled on the Apache AH-64 military attack helicopter. Although this will change your appearance, your helicopter will still fly as though it is a Robinson R-22"[^ref-36]. Computer Entertainer likewise told readers they could choose "the Sierra Helicopter or an Apache attack helicopter"[^ref-37].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
@@ -72,6 +72,8 @@ Fuel is limited ("Топливо в игре конечно")[^ref-9]. Landing o
 
 ### Contemporary Reviews
 
+Computer Entertainer (November 1987) marked the game "Recommended", with three and a half stars each in its two ratings. It called it "a terrific simulator, the first to allow two pilots to fly simultaneously via modem, and a fine combat adventure"[^ref-37].
+
 M. Evan Brooks covered the game in "Choppers!", Computer Gaming World's survey of helicopter simulators in issue #44 (February 1988)[^ref-18][^ref-5]. He was impressed by the modem play, in which players can "even write nasty messages to one's opponent". He also wrote that the game "does offer graphics which are a cut above the competition". He found the helicopters themselves "somewhat chunky and boxish", but called the surrounding vistas "wonders to behold"[^ref-18]. His summary: "While 3-D Helicopter Simulator offers an interesting flight experience and a challenging two player modem game, the game is somewhat predictable as a solitaire combat simulator"[^ref-18][^ref-5]. Of the helicopter programs in his survey, he wrote that "this reviewer was most impressed with 3-D Helicopter Simulator because of its modem capabilities and better scenery"[^ref-18]. Brooks went on to qualify the praise: "Then again, as a sixteen-bit product, such is to be expected"[^ref-18]. Sierra later quoted the verdict in its Fall 1988 catalog, but in an abridged form: the catalog's quotation breaks off after "most impressed with Sierra's 3-D Helicopter Simulator...", leaving out both Brooks' stated reason ("because of its modem capabilities and better scenery") and the sixteen-bit qualifier[^ref-30][^ref-18].
 
 Ervin Bobo reviewed it for COMPUTE! (issue 95, April 1988, p. 22) and made a similar split[^ref-27]. He compared the solid 3-D scenery with Microsoft's Flight Simulator, "perhaps even better in some instances". However, he found the combat routines "both slow (even at turbo speed) and noiseless" and the aircraft graphics "disappointing"[^ref-27]. In its March 1988 preview of the year's games, Computer Gaming World referred to Sierra's "popular 3-D Helicopter Simulator"[^ref-22].
@@ -84,7 +86,7 @@ Video Games & Computer Entertainment covered it in a survey of flight simulators
 
 The Let's Play Oldies! blog gave the game 6 out of 10 in 2009: "I'm actually rather impressed with this first game I try out. While the helicopter is hard to control, I think it could have been something that would have sucked away my time if no better alternatives were available"[^ref-7].
 
-Old-Games.RU's reviewer kreol wrote that "the game can only be called three-dimensional with great reservation" ("игру можно назвать трёхмерной с большой натяжкой"). He also called it, for its time, "in many ways innovative" ("для своего времени она была во многом инновационной")[^ref-9].
+Old-Games.RU's reviewer kreol wrote that "the game can only be called three-dimensional with great reservation" ("игру можно назвать трёхмерной с большой натяжкой"). The review also called it, for its time, "in many ways innovative" ("для своего времени она была во многом инновационной")[^ref-9].
 
 **Aggregate Scores:**
 - **MobyGames:** critics 67% (one review, *ASM*, whose printed category scores average 8 out of 10); players 3.0 out of 5 (4 ratings)[^ref-1][^ref-35]
@@ -95,7 +97,7 @@ Old-Games.RU's reviewer kreol wrote that "the game can only be called three-dime
 
 ### Origins
 
-According to the manual, Joe Wofford studied physics at Clemson University. He was 26 and "has been working on the 3-D Helicopter Simulator for over three years"[^ref-23]. The box adds that this was his first published program[^ref-25]. The manual says "Joe was assisted in development by John Hartin and Ken Williams. Documentation was written by Ken Williams and Jerry Albright"[^ref-23].
+According to the manual, Joe Wofford studied physics at Clemson University. He was 26 and "has been working on the 3-D Helicopter Simulator for over three years"[^ref-23]. The box adds that this was his first published program[^ref-25]. Computer Entertainer reported in September 1986 that the program was "an unsolicited submission from a college student" that Sierra bought immediately[^ref-41]. The manual says "Joe was assisted in development by John Hartin and Ken Williams. Documentation was written by Ken Williams and Jerry Albright"[^ref-23].
 
 The manual's acknowledgements thank Robert Mack (Director of Public Affairs) and Linda Willis of McDonnell Douglas Helicopter Company of Mesa, Arizona. They also thank Tom Van Gilder and the staff at Mazzei Flying Service of Fresno, and the Robinson Helicopter Company of Torrance[^ref-23][^ref-26]. The manual's diagrams were reprinted from the TAB Books title *Flying the Helicopter*[^ref-23][^ref-26].
 
@@ -138,14 +140,15 @@ Sierra announced add-on material for the game that is not known to have appeared
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original | September 1987 | DOS | Initial release[^ref-1][^ref-3] |
+| 1.0 | September 1987 | DOS | Initial release; the disk's addendum file is dated August 28, 1987[^ref-1][^ref-3][^ref-36] |
 | 1.1 | By Spring 1988 | DOS | Listed as the latest version in Sierra's newsletter[^ref-21] |
+| 2.00 | 1988 (copyright) | DOS | Title screen credits Joseph Wofford and John Hartin and shows heat seekers and flares[^ref-40]; Sierra's Spring 1990 list of updates gives version 2.0BH, "New Features"[^ref-39] |
 | Apple IIGS (listed) | Listed 1987; "to be shipped during 1988" | Apple IIGS | On the 1987 catalog's order form; planned in the Spring 1988 newsletter; shipping unconfirmed[^ref-29][^ref-21] |
-| Atari ST (listed) | Listed 1987 | Atari ST | On the 1987 catalog's order form; shipping unconfirmed[^ref-29] |
+| Atari ST (listed) | Announced 1986; listed 1987 | Atari ST | Expected "before Christmas" 1986 according to Computer Entertainer; on the 1987 catalog's order form; shipping unconfirmed[^ref-41][^ref-29] |
 | Amiga (listed) | Fall 1989 | Amiga | Listed in AC's Guide to the Amiga; shipping unconfirmed[^ref-34] |
-| Macintosh (announced) | Early May 1989 (scheduled) | Macintosh | Announced in Sierra's Spring 1989 newsletter; whether it shipped is unverified[^ref-31] |
+| Macintosh (shelved) | Scheduled for early May 1989 | Macintosh | Announced in spring 1989, "delayed indefinitely" by autumn and shelved by spring 1990[^ref-31][^ref-38][^ref-39] |
 
-Sierra's Spring 1989 newsletter announced a Macintosh version, saying "3-D Helicopter Simulator is scheduled for shipment in early May" and crediting "Mac programmer John Hardin, creator of Macintosh Helicopter Simulator", with its playing fields. The newsletter spells the name "Hardin"; the DOS manual and MobyGames credits spell it "Hartin", which this page keeps. These are Sierra's own announcements, and no source found confirms the Mac release date[^ref-31][^ref-23][^ref-26].
+Sierra's Spring 1989 newsletter announced a Macintosh version, saying "3-D Helicopter Simulator is scheduled for shipment in early May" and crediting "Mac programmer John Hardin, creator of Macintosh Helicopter Simulator", with its playing fields. The newsletter spells the name "Hardin"; the DOS manual and MobyGames credits spell it "Hartin", which this page keeps.[^ref-31][^ref-23][^ref-26] It did not ship as planned. In autumn 1989 Sierra was "embarrassed to report" that the Mac version had been "delayed indefinitely"[^ref-38], and in spring 1990 it said Hartin had been moved to its SCI system for the Macintosh, "causing the project to be shelved"[^ref-39].
 
 MobyGames lists only a DOS release[^ref-1], but Sierra's own materials and one third-party guide list other platforms. The 1987 catalog's order form lists "3-D Helicopter Simulator" at $49.95 in its Apple II series section as an (IIGS) title and in its Atari ST section, as well as under IBM MS-DOS[^ref-29]. AC's Guide to the Amiga, Fall '89 (p. 41) lists "Sierra's 3-D Helicopter Simulator" among Amiga entertainment titles at $49.95 from Sierra On-Line Inc., in wording that closely follows Sierra's own catalog copy[^ref-34][^ref-30]. Sierra's 1987 catalog does not list an Amiga version on its order form[^ref-29]. A catalog or guide listing does not show that a version shipped, and no source confirms the IIGS, Atari ST or Amiga releases.
 
@@ -168,7 +171,7 @@ The game has no voice acting. Its sound comes from the PC speaker[^ref-1].
 
 ### Sales and Commercial Impact
 
-No sales figures have been found. Sierra's own 1987 newsletter announced "Sierra Ships 3-D Helicopter Simulator!", and a Radio Shack retailer writing in its Retailer's Corner column said his customers rated the game "the best out of all" the flying software that year[^ref-28]. In March 1988, Computer Gaming World called it "popular" and reported that it would "soon be accompanied by a 3-D Tank Simulator"[^ref-22].
+No unit sales figures have been found, but Sierra's fiscal 1989 annual report names the game among five (with Thexder, Leisure Suit Larry, Police Quest and Space Quest II) that "accounted for substantially all of fiscal 1988's increase in net sales"[^ref-43]. Sierra's own 1987 newsletter announced "Sierra Ships 3-D Helicopter Simulator!", and a Radio Shack retailer writing in its Retailer's Corner column said customers rated the game "the best out of all" the flying software that year[^ref-28]. In March 1988, Computer Gaming World called it "popular" and reported that it would "soon be accompanied by a 3-D Tank Simulator"[^ref-22].
 
 Both the manual and Brooks' review said Sierra planned upgrades and optional scenery disks[^ref-23][^ref-18], and Video Games & Computer Entertainment repeated in 1989 that "Sierra promises scenery disks and upgrades for this program"[^ref-32]. Computer Entertainer's February 1988 report of a planned Mission Disk #1 and a 3-D Tank Simulator that could be combined with the game is covered under Cut Content[^ref-33]. By Spring 1988, additional scenery files could be downloaded from the Library of Sierra's BBS[^ref-21].
 
@@ -253,3 +256,11 @@ Reviews in 1988 agreed on the game's strengths and weaknesses. They praised the 
 
 [^ref-34]: [AC's Guide to the Amiga, Fall '89, p. 41 (PiM Publications)](https://archive.org/details/ACs_Guide_To_The_Commodore_Amiga_Fall_89_1989_PiM_Publications_US) – period scan: Amiga entertainment listing for "Sierra's 3-D Helicopter Simulator", $49.95, Sierra On-Line Inc.
 [^ref-35]: [ASM (Aktueller Software Markt) 1/88, January 1988, p. 61 – Internet Archive](https://archive.org/details/asm_magazine-1988-01) – Torsten Blum, "Hubschrabb auf IBM": review of Helicopter Simulator, ca. 70 marks, category scores 8/8/8/9/7
+[^ref-36]: *3-D Helicopter Simulator* disk, READ.ME addendum to the manual, version 1.0, August 28, 1987 – loadable Apache AH-64 model that "will still fly as though it is a Robinson R-22"
+[^ref-37]: [Computer Entertainer, vol. 6 no. 8 (November 1987), p. 4](https://archive.org/details/computer-entertainer-6-8) – period scan: 3½/3½ stars, "Recommended (MSR $49.95)"; choice of two helicopters
+[^ref-38]: [Sierra News Magazine, vol. 2 no. 2 (Autumn 1989)](https://archive.org/details/Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989) – Macintosh version "delayed indefinitely"
+[^ref-39]: [Sierra News Magazine, vol. 3 no. 1 (Spring 1990)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_1_Spring_1990) – Macintosh project shelved; update list with "Helicopter Sim. 2.0BH"
+[^ref-40]: *3-D Helicopter Simulator*, version 2.00 title screen (screenshot) – "by Joseph Wofford and John Hartin / Copyright (c) Sierra On-Line Inc 1987,1988"
+[^ref-41]: [Computer Entertainer, vol. 5 no. 6 (September 1986)](https://archive.org/details/computer-entertainer-5-6) – "Helicopter Simulator from Sierra": unsolicited submission; Atari ST version promised before Christmas
+[^ref-42]: [Computer Entertainer, vol. 6 no. 7 (October 1987), p. 14](https://archive.org/details/computer-entertainer-6-7) – "Availability Update": marked as shipped in September for IBM PC/Tandy 1000
+[^ref-43]: [Sierra On-Line annual report, fiscal 1989, Internet Archive](https://archive.org/details/micro_IA41159618_0440) – products behind the fiscal 1988 increase in net sales
