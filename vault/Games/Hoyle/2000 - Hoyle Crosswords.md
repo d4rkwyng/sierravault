@@ -21,9 +21,9 @@ tags: [2000s, hoyle, puzzle, sierra]
 
 ## Overview
 
-Hoyle Crosswords is a crossword puzzle game developed and published by Sierra On-Line for Windows and Macintosh in 2000, as part of its Hoyle line of classic games[^ref-1][^ref-16]. Amazon's listing gives the retail PC/Mac release (item model number 71016) a first-available date of March 24, 2000[^ref-3], a catalog listing date rather than a confirmed street date; Game Over Online reviewed it on April 4, 2000 as "The latest Hoyle product"[^ref-20]. Game Over's May 2000 review of The New York Times Crossword Puzzles says Sierra released Hoyle Crosswords "a little over a month ago," and calls both "budget titles"[^ref-26]. The game offers 500 puzzles arranged around a calendar with a daily puzzle, five skill levels from beginner to expert, and solo, same-computer or Internet play against another player[^ref-1]. AllGame notes that online games were played over Sierra's WON.net service[^ref-22].
+Hoyle Crosswords is a crossword puzzle game developed and published by Sierra On-Line for Windows and Macintosh in 2000, as part of its Hoyle line of classic games[^ref-1][^ref-16]. Amazon's listing gives the retail PC/Mac release (item model number 71016) a first-available date of March 24, 2000[^ref-3], a catalog listing date rather than a confirmed street date; Game Over Online reviewed it on April 4, 2000 as "The latest Hoyle product"[^ref-20]. Game Over's May 2000 review of The New York Times Crossword Puzzles says Sierra released Hoyle Crosswords "a little over a month ago," and calls both "budget titles"[^ref-26]. The game offers 500 puzzles arranged around a calendar with a daily puzzle, five skill levels from beginner to expert, and solo, same-computer or Internet play against another player[^ref-1]. AllGame notes that online games were played over Sierra's WON.net service[^ref-22]; the manual says Internet play was not available on Macintosh[^ref-29].
 
-Sierra had grouped its Hoyle license into Sierra Attractions, a brand for family and board-style games, when the company reorganized into separate divisions in 1998[^ref-2][^ref-4]. Wikipedia's Sierra Entertainment article likewise lists Sierra Attractions among five sub-brands created in 1998, describing it as "for casual games such as poker" and composed of Berkeley Systems[^ref-25]. In 2000 the company "continued to build upon its popular Hoyle CD-ROM series," according to a corporate history of Sierra[^ref-17]. The title's notable extra was an in-program copy of Webster's New World College Dictionary for checking words and their meanings[^ref-1].
+Sierra had grouped its Hoyle license into Sierra Attractions, a brand for family and board-style games, when the company reorganized into separate divisions in 1998[^ref-2][^ref-4]. In 2000 the company "continued to build upon its popular Hoyle CD-ROM series," according to a corporate history of Sierra[^ref-17]. The title's notable extra was an in-program copy of Webster's New World College Dictionary for checking words and their meanings[^ref-1].
 
 > [!info]- Game Info
 > **Developer:** Sierra On-Line[^ref-1]
@@ -54,7 +54,7 @@ The game contains 500 puzzles, presented through a calendar with a daily puzzle 
 
 ### Modes
 
-Besides solo play, Hoyle Crosswords supports a head-to-head contest against a friend on the same computer, over the Internet, or against the computer[^ref-1][^ref-3]. Game Over Online notes that two players can either compete or play cooperatively[^ref-20].
+Besides solo play, Hoyle Crosswords supports a head-to-head contest against a friend on the same computer, over the Internet (Windows only), or against the computer[^ref-1][^ref-3][^ref-29]. Game Over Online notes that two players can either compete or play cooperatively[^ref-20].
 
 ## Reception
 
@@ -76,7 +76,7 @@ Amazon customer ratings average 3.3 out of 5 from seven ratings[^ref-3]. The pag
 
 ### Modern Assessment
 
-The game has received little retrospective attention. MobyGames, GameFAQs, PCGamingWiki and Wikipedia's list of Sierra games all catalog it as a 2000 release[^ref-1][^ref-11][^ref-12][^ref-16]; Wikipedia's Hoyle series article lists it under 1999[^ref-14], but no period source found supports a 1999 release; the earliest dated evidence is from March and April 2000[^ref-3][^ref-20]. In a 2010 Sierra Gamers forum discussion about which titles count as "Sierra," one poster called the first three Hoyle games "Definitely Sierra classics" but said the many later titles "aren't really an important part of the Sierra we know and love"[^ref-10].
+The game has received little retrospective attention. MobyGames, GameFAQs, PCGamingWiki and Wikipedia's list of Sierra games all catalog it as a 2000 release[^ref-1][^ref-11][^ref-12][^ref-16]; Wikipedia's Hoyle series article lists it under 1999[^ref-14], but no period source found supports a 1999 release. The disc's readme and version files are dated December 15, 1999[^ref-30], while the earliest dated evidence of sale is from March and April 2000[^ref-3][^ref-20]. In a 2010 Sierra Gamers forum discussion about which titles count as "Sierra," one poster called the first three Hoyle games "Definitely Sierra classics" but said the many later titles "aren't really an important part of the Sierra we know and love"[^ref-10].
 
 ## Development
 
@@ -88,16 +88,16 @@ The crossword title sat alongside Sierra's other Hoyle word products; GameFAQs l
 
 ### Production
 
-MobyGames credits Sierra On-Line, Inc. as both developer and publisher of the Windows and Macintosh releases, but records no individual credits for the game[^ref-1]. AllGame lists the publisher label as Sierra Attractions and the package contents as an 8-page installation manual and a registration card[^ref-22]. An "Extra Credits" note on AllGame's overview states that the crossword puzzles used in the game are copyrighted by Penny Press, Inc.[^ref-22] The disc also included five demos of other Sierra games and a trial copy of AT&T's WorldNet service[^ref-22].
+MobyGames credits Sierra On-Line, Inc. as both developer and publisher of the Windows and Macintosh releases, but records no individual credits for the game[^ref-1]. AllGame lists the publisher label as Sierra Attractions and the package contents as an 8-page installation manual and a registration card[^ref-22]. An "Extra Credits" note on AllGame's overview states that the crossword puzzles used in the game are copyrighted by Penny Press, Inc.[^ref-22] The disc also carried "bonus versions of other Hoyle games"[^ref-29] and a trial copy of AT&T's WorldNet service[^ref-22]. AllGame counts five demos of other Sierra games[^ref-22], but the disc itself holds eleven demo folders, among them *You Don't Know Jack* and *Acrophobia*[^ref-30].
 
 In August 2001, the year after the game's release, Sierra, by then a subsidiary of Vivendi Universal Publishing, announced a reorganization under which its Bellevue studio would handle the Tribes, SWAT and Hoyle franchises[^ref-8]. Sierra president Michael Ryder said at the time: "This reorganization creates a more efficient operating model"[^ref-8].
 
 ### Technical Specifications
 
 - **Platforms:** Windows 95, 98 and Me; Macintosh[^ref-3]
-- **Requirements (Windows):** Pentium 133, 32 MB RAM, 4x CD-ROM[^ref-20]
+- **Requirements (Windows):** Pentium, Windows 95, 16 MB RAM, 2x CD-ROM; recommended Pentium II, Windows 98, 32 MB RAM, 4x CD-ROM[^ref-30]. Game Over Online's review lists a Pentium 133, 32 MB RAM and a 4x CD-ROM[^ref-20]
 - **Media:** CD-ROM, Win/Mac hybrid release[^ref-1][^ref-3]
-- **Notes:** Runs without the CD once installed[^ref-3]
+- **Notes:** Runs without the CD once installed, though "some features (such as music) are not available"[^ref-3][^ref-29]
 
 ### Version History
 
@@ -215,8 +215,9 @@ Sierra published Hoyle games until December 2004, when Vivendi sold the line to 
 
 [^ref-24]: [Gateway Guide, July 2001](https://archive.org/details/gateway-guide-2001-07) – Gateway PC catalog; "Hoyle Games" bundle including Hoyle Crosswords, all for $99, offered at time of system purchase only
 
-[^ref-25]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – 1998 split into five sub-brands; Sierra Attractions "for casual games such as poker", composed of Berkeley Systems; label 1998–2001
 
-[^ref-26]: [Game Over Online – The New York Times Crossword Puzzles review](http://web.archive.org/web/2012/http://www.game-over.com/review/may2000/newyork/index.html) – Nicky Dimes, May 2000; "a little over a month ago when Sierra released their word puzzle title, Hoyle Crosswords"; "Both are budget titles"
+[^ref-26]: [Game Over Online – The New York Times Crossword Puzzles review](https://web.archive.org/web/2012/http://www.game-over.com/reviews/pc/New_York_Times_Crossword_Puzzles.html) – Nicky Dimes, May 19, 2000; "a little over a month ago when Sierra released their word puzzle title, Hoyle Crosswords"; "Both are budget titles"
 [^ref-27]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
 [^ref-28]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"
+[^ref-29]: *Hoyle Crosswords* manual, Sierra On-Line, 2000 – running without the CD, bonus Hoyle games, "Hoyle Internet play is not available for Macintosh"
+[^ref-30]: *Hoyle Crosswords* retail disc, README file (Version 1.0.0.0, December 15, 1999), version file and disc contents – hardware requirements; demo and bonus folders

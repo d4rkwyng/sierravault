@@ -10,7 +10,7 @@ series: Hoyle Series
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-26'
+last_updated: '2026-12-27'
 description: Hoyle Slots & Video Poker is a Hoyle-branded casino game from Sierra,
   first released in 1999 under the Sierra Attractions label, with slot machines,
   video poker machines and a bonus horse racing game.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle-series, sierra]
 ---
 # Hoyle Slots and Video Poker
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -159,7 +159,7 @@ No sales figures for Hoyle Slots and Video Poker have been found.
 
 ### Publisher Transition
 
-According to Wikipedia, publication of the Hoyle Casino series moved from Sierra Entertainment to Encore, Inc. after 2005[^ref-9]. PCGamingWiki lists Encore Software as a publisher of Hoyle Slots & Video Poker[^ref-8]. Encore's disc was a 2005 reissue of Sierra's 2001 edition, *Hoyle Slots & Video Poker 3*, rather than of the 1999 game[^ref-29][^ref-37]; its case says that portions of the content were provided by Sierra Entertainment[^ref-37]. Newegg first listed it on March 29, 2007[^ref-6].
+Vivendi sold the Hoyle software line, including the Hoyle Casino series, to Encore in December 2004[^ref-38]; Wikipedia dates the change of publisher "after 2005"[^ref-9]. PCGamingWiki lists Encore Software as a publisher of Hoyle Slots & Video Poker[^ref-8]. Encore's disc was a 2005 reissue of Sierra's 2001 edition, *Hoyle Slots & Video Poker 3*, rather than of the 1999 game[^ref-29][^ref-37]; its case says that portions of the content were provided by Sierra Entertainment[^ref-37]. Newegg first listed it on March 29, 2007[^ref-6].
 
 ### Related Publications
 
@@ -266,3 +266,4 @@ According to Wikipedia, publication of the Hoyle Casino series moved from Sierra
 [^ref-35]: [Hoyle Slots & Video Poker help file, 2001 edition (Macintosh Garden manuals collection, Internet Archive)](https://archive.org/download/Macintosh_Garden_Manuals_2023_G-H-I/hoyleslotspoker3_help.pdf) – PDF created April 30, 2001: "over 350 slot machine variations and 36 Video Poker variations"; machine list
 [^ref-36]: Hoyle Slots & Video Poker, Sierra jewel case, © 2001 Sierra Entertainment, Inc. – front ("over 400 slot & video poker variations") and back cover (Windows 95/98/2000/Me; Mac logo)
 [^ref-37]: Hoyle Slots & Video Poker, Encore Software, 2005 – CD-ROM (VERSION.TXT: "Version 1.0.0.2 / Encore Software / June 2005"; OPTIONAL.PRF and Slotsvp3.prf match Sierra's 2001 disc in size and date) and back cover ("Portions of the content and technology provided by Sierra Entertainment")
+[^ref-38]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"

@@ -437,7 +437,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1998** — [[1998 - Hoyle Battling Ships and War|Hoyle Battling Ships And War]] — Last Updated: 2026-12-26
 - **1998** — [[1999 - Hoyle Casino|Hoyle Casino 1999]] — Last Updated: 2026-12-11
 - **1999** — [[1999 - Hoyle Backgammon and Cribbage|Hoyle Backgammon & Cribbage]] — Last Updated: 2026-12-23
-- **1999** — [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]] — Last Updated: 2026-12-26
+- **1999** — [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]] — Last Updated: 2026-12-27
 - **1999** — [[1999 - Hoyle Word Games|Hoyle Word Games]] — Last Updated: 2026-12-10
 - **2000** — [[2001 - Hoyle Board Games|Hoyle Board Games 2001]] — Last Updated: 2026-12-10
 - **2000** — [[2000 - Hoyle Casino|Hoyle Casino 2001]] — Last Updated: 2026-12-10
@@ -463,7 +463,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2005** — [[2006 - Hoyle Casino|Hoyle Casino 2006]] — Last Updated: 2026-12-24
 - **2005** — [[2005 - Hoyle Casino 3D|Hoyle Casino 3D]] — Last Updated: 2026-12-23
 - **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Last Updated: 2026-12-09
-- **2005** — [[2005 - Hoyle Texas Hold Em|Hoyle Texas Hold 'Em 2005]] — Last Updated: 2026-12-10
+- **2005** — [[2005 - Hoyle Texas Hold Em|Hoyle Texas Hold 'Em 2005]] — Last Updated: 2026-12-27
 - **2006** — [[2007 - Hoyle Casino|Hoyle Casino 2007]] — Last Updated: 2026-12-09
 - **2006** — [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]] — Last Updated: 2026-12-26
 - **2007** — [[2007 - Hoyle Card Games 2008|Hoyle Card Games 2008]] — Last Updated: 2026-12-11

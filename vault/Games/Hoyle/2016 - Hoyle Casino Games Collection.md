@@ -23,7 +23,7 @@ tags: [2010s, hoyle-casino, sierra]
 
 ## Overview
 
-Hoyle Official Casino Games Collection, first released in September 2016, is the latest edition listed in the Hoyle Casino series, which Sierra Entertainment began in 1996 as a spin-off of *Hoyle's Official Book of Games*[^ref-1]. Sierra developed and published the series through 2003; after 2005, publication moved to Encore, Inc., which is credited for the series from 2005 to 2016[^ref-1]. This collection promised players the chance to "Live the life of a High Roller" with over 20 casino games to choose from[^ref-2][^ref-19][^ref-24].
+Hoyle Official Casino Games Collection, first released in September 2016, is the latest edition listed in the Hoyle Casino series, which Sierra Entertainment began in 1996 as a spin-off of *Hoyle's Official Book of Games*[^ref-1]. Sierra published editions until December 2004, when Vivendi sold its Hoyle software line to Encore[^ref-33][^ref-34], which is credited for the series from 2005 to 2016[^ref-1]. This collection promised players the chance to "Live the life of a High Roller" with over 20 casino games to choose from[^ref-2][^ref-19][^ref-24].
 
 The game is a virtual casino simulation in which players create profiles and are given virtual money to gamble with, the core mechanic of the Hoyle Casino series[^ref-1]. Available games include Blackjack, Craps, Baccarat, Roulette, and eleven popular variations of Poker[^ref-3]. The collection also features a Face Creator tool allowing players to customize their in-game avatars[^ref-2].
 
