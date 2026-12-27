@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-04'
+last_updated: '2026-12-27'
 composer: [LoudMouth Productions]
 description: 3-D Ultra Pinball is a pinball game developed by Dynamix and published
   by Sierra On-Line in 1995, built around three tables themed on Sierra's space game
@@ -20,7 +20,7 @@ last_modified: 2026-12-04T12:00:00-07:00
 ---
 # 3-D Ultra Pinball
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -176,7 +176,7 @@ The game was followed by several sequels[^ref-18]:
 - **[[1996 - 3-D Ultra Pinball - Creep Night|3-D Ultra Pinball: Creep Night]]** (1996) – Horror themed[^ref-18]
 - **[[1997 - 3-D Ultra Pinball - The Lost Continent|3-D Ultra Pinball: The Lost Continent]]** (1997) – Dinosaur adventure themed; Sierra's product description advertised "15 interlinked tables"[^ref-5][^ref-18]
 - **[[1998 - 3-D Ultra NASCAR Pinball|3-D Ultra NASCAR Pinball]]** (1998) – NASCAR themed[^ref-18]
-- **[[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball: Power]]** (1999) – A compilation of the first game, Creep Night and The Lost Continent, with The Incredible Machine as a bonus[^ref-18]
+- **[[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball: Power]]** (1999) – A compilation of the first game, Creep Night and The Lost Continent, with The Incredible Machine 3.0 as a bonus in the US edition[^ref-18] and 3-D Ultra NASCAR Pinball, renamed Turbo Racing, in the European one[^ref-30]
 - **[[2000 - 3-D Ultra Pinball - Thrill Ride|3-D Ultra Pinball: Thrillride]]** (2000) – Hersheypark amusement-park themed; also released on Game Boy Color[^ref-18]
 
 ### Reception of Sequels (summary)
@@ -249,3 +249,4 @@ In his GameSpot review of Thrillride, Ron Dulin contrasted the series with Empir
 [^ref-26]: [Sierra On-Line – 3D Ultra Pinball product page (Wayback Machine, 1998)](https://web.archive.org/web/19980214125503fw_/http://sierra.com/titles/3dupb/cindex.html) — "Designed with help from pinball pros"; "four different playfields"; goal "build a starship to send life to another world"
 [^ref-27]: [Jeff Tunnell – Johnny Castaway: Common Questions (Wayback Machine copy)](http://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) — Tunnell: "3D Ultra Pinball was labeled Sierra, but it was a JTP game, and was the biggest seller ever for Dynamix"
 [^ref-28]: [Next Generation – "1996 PC Best Sellers" (February 26, 1997, Wayback)](https://web.archive.org/web/19970606030526/http://www.next-generation.com/news/022697a.chtml) — PC Data list: "18 3D Ultra Pinball Sierra"
+[^ref-30]: [MobyGames – 3-D Ultra Pinball: Power!, European box front](https://cdn.mobygames.com/covers/300212-3-d-ultra-pinball-power-windows-front-cover.jpg) – four pinball games, including Turbo Racing

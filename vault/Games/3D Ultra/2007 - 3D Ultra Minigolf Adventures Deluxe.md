@@ -172,8 +172,8 @@ No official sales figures have been published. The Xbox 360 version of *3D Ultra
 The 3-D Ultra series appeared in numerous Sierra compilation packages throughout the late 1990s and early 2000s[^ref-4]:
 
 - **1997:** On-Line Games Collection Series, Best of Sierra Nr.3
-- **1998:** 3-D Ultra Deluxe, 3-D Ultra Pinball (Collector's Edition), Fun & Tilt 3-D Ultra Pack, Best of Sierra Nr.7
-- **1999:** Best of Sierra Nr.11, Best of Sierra Nr.14, 3-D Ultra Pinball Pack
+- **1998:** 3-D Ultra Pinball (Collector's Edition), Fun & Tilt 3-D Ultra Pack, Best of Sierra Nr.7
+- **1999:** 3-D Ultra Deluxe[^ref-30], Best of Sierra Nr.11, Best of Sierra Nr.14, 3-D Ultra Pinball Pack
 - **2000:** 3-D Ultra: Planes, Trains and Automobiles, Best of Sierra Nr.19
 - **2001:** 3-D Ultra Fun Center
 - **2002:** Pinball Collection[^ref-4]
@@ -242,3 +242,4 @@ The game has a listing on GOG's Dreamlist from users hoping to see the title add
 [^ref-27]: [Wikipedia – Behaviour Santiago](https://en.wikipedia.org/wiki/Behaviour_Santiago) – Wanako Games founded 2002; acquired by Vivendi Games February 2007; under Artificial Mind and Movement December 2008
 [^ref-28]: [MobyGames – 3D Ultra Mini Golf Adventures, releases](https://www.mobygames.com/game/27662/3d-ultra-mini-golf-adventures/releases/) – Windows release "Jul 23, 2009", "Steam release", published by Activision, distributed by Valve
 [^ref-29]: [SteamDB – 3D Ultra Minigolf Adventures Deluxe (app 10140)](https://steamdb.info/app/10140/info/) – Steam release date 23 July 2009; original release date 20 December 2006
+[^ref-30]: [MobyGames – 3-D Ultra Deluxe](https://www.mobygames.com/game/18281/3-d-ultra-deluxe/) – Windows, 1999
