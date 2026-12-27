@@ -10,13 +10,13 @@ series: Standalone
 engine: Unknown
 protagonist: Player as Bug General
 sierra_lineage: Sierra Published
-last_updated: '2026-12-22'
+last_updated: '2026-12-27'
 description: Battle Bugs is a real-time tactics video game developed by Epyx, Inc. and published by Sierra On-Line in 1994 for MS-DOS, in which the player commands insect armies across household battlefields.
 tags: [1990s, sierra, standalone]
 ---
 # Battle Bugs
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -222,7 +222,7 @@ The *Game Bytes Magazine* review noted that the game "warns about using disk cac
 
 Specific sales figures are not documented. The game was released in France and Germany in 1994, re-released at budget price in Germany in 1996, and ported to the PlayStation in Japan in 1997.[^ref-5] It returned on Steam in 2020, 26 years after its original release.[^ref-5]
 
-One Amazon customer reviewer, Jonathan J. Schisler, recalled the game's scarcity in the 1990s: "It was so hard to get ahold of back in the 90's but miraculously I got it for my birthday. The game-box cover is still framed in my room."[^ref-4]
+One Amazon customer recalled the game's scarcity in the 1990s: "It was so hard to get ahold of back in the 90's but miraculously I got it for my birthday. The game-box cover is still framed in my room."[^ref-4]
 
 ### Collections
 

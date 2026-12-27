@@ -453,7 +453,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2002** — [[2002 - Hoyle Casino 2003|Hoyle Casino 2003]] — Last Updated: 2026-12-10
 - **2002** — [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] — Last Updated: 2026-12-25
 - **2002** — [[2002 - Hoyle Puzzle Games|Hoyle Puzzle Games 2002]] — Last Updated: 2026-12-10
-- **2003** — [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] — Last Updated: 2026-12-23
+- **2003** — [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] — Last Updated: 2026-12-27
 - **2003** — [[2003 - Hoyle Majestic Chess|Hoyle Majestic Chess]] — Last Updated: 2026-12-23
 - **2003** — [[2003 - Hoyle Puzzle Games 2004|Hoyle Puzzle Games 2004]] — Last Updated: 2026-12-09
 - **2003** — [[2003 - Hoyle Table Games 2004|Hoyle Table Games 2004]] — Last Updated: 2026-12-27
@@ -768,7 +768,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1993** — [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas: Frontier Pharmacist]] — Last Updated: 2026-12-11
 - **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Last Updated: 2026-12-07
 - **1993** — [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping: A Talking Book I Can Read]] — Last Updated: 2026-12-22
-- **1994** — [[1994 - Battle Bugs|Battle Bugs]] — Last Updated: 2026-12-22
+- **1994** — [[1994 - Battle Bugs|Battle Bugs]] — Last Updated: 2026-12-27
 - **1995** — [[1995 - Fast Attack - High Tech Submarine Warfare|Fast Attack: High Tech Submarine Warfare]] — Last Updated: 2026-11-12
 - **1995** — [[1995 - Shannara|Shannara]] — Last Updated: 2026-12-11
 - **1995** — [[1995 - The Ruins of Cawdor|The Ruins of Cawdor]] — Last Updated: 2026-12-22

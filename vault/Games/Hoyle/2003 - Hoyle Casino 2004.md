@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: Proprietary (Windows)
 protagonist: Player Avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-23'
+last_updated: '2026-12-27'
 description: 'Hoyle Casino 2004 is a casino simulation game developed and published
   by Sierra Entertainment, released on September 2, 2003 for Windows PC, with
   a drink reward system, talking opponents and character creation.'
@@ -19,7 +19,7 @@ tags: [2000s, hoyle-s-official-book-of-games, sierra]
 ---
 # Hoyle Casino 2004
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -70,9 +70,7 @@ Beginners and experts alike could enjoy the variety of games available, with the
 
 Hoyle Casino 2004 received little press coverage; MobyGames records a single critic score of 74%, from GameZone.[^ref-11] User opinion was mixed. GameFAQs user "wizard1" gave the game an 8/10 overall score on April 29, 2004, with component scores of 8/10 for graphics, 7/10 for sound, and a perfect 10/10 for gameplay.[^ref-9] The reviewer praised the game enthusiastically: "What could be better than to risk millions of fake dollars? Probably a lot of things but still this game is the greatest gambling sim that I have ever played."[^ref-9]
 
-Amazon customer D. Gookin found the game to be "remarkably diverse and charmingly addicting."[^ref-3] However, not all reviews were positive. Amazon reviewer Lynn B. Bigelow criticized the release, stating "The makers of this software managed to take a good product and make it bad."[^ref-3] User Paul M noted that Sierra had added new games or modes each year, but "The 2004 release of Hoyle Casino breaks this trend. Hoyle Casino 2004 adds no new games into the mix, and offers little value compared to the 2003 edition."[^ref-3]
-
-One Amazon.ca reviewer reported what they perceived as a "skewed random number generator" affecting gameplay fairness.[^ref-3]
+One Amazon customer called the game "remarkably diverse and charmingly addicting."[^ref-3] Another wrote, "The makers of this software managed to take a good product and make it bad."[^ref-3] A third noted that Sierra had added new games or modes each year, but "The 2004 release of Hoyle Casino breaks this trend. Hoyle Casino 2004 adds no new games into the mix, and offers little value compared to the 2003 edition."[^ref-3]
 
 ### Modern Assessment
 
@@ -87,7 +85,7 @@ The game received limited coverage from mainstream gaming publications, with Met
 
 ### Origins
 
-Hoyle Casino 2004 was developed as part of Sierra Entertainment's Hoyle Casino series, itself a spin-off of the Hoyle's Official Book of Games series.[^ref-5] Wikipedia's edition list shows a new Hoyle Casino edition each year from 1996 through 2004.[^ref-5] Amazon reviewer Paul M described the same pattern: "Each year, Sierra and Hoyle have released a new version of Hoyle Casino."[^ref-3]
+Hoyle Casino 2004 was developed as part of Sierra Entertainment's Hoyle Casino series, itself a spin-off of the Hoyle's Official Book of Games series.[^ref-5] Wikipedia's edition list shows a new Hoyle Casino edition each year from 1996 through 2004.[^ref-5]
 
 ### Production
 
@@ -104,8 +102,6 @@ The ESRB's ratings entry lists both Windows PC and Pocket PC as platforms.[^ref-
 - **Best Buy model number:** 72009[^ref-17]
 - **Minimum requirements:** Intel Pentium class CPU, Windows 95, 16 MB RAM, 4x CD-ROM drive, 640x480 full-screen video[^ref-23]
 - **Australian rating:** ACB G8+[^ref-23]
-
-The game required the CD to remain in the drive during play, and AI players did not play while the application window lacked focus.[^ref-3]
 
 ### Version History
 
@@ -144,7 +140,7 @@ PCGamingWiki's Hoyle series list places several Hoyle titles around this release
 
 ### Critical Perspective
 
-Hoyle Casino 2004 is a modest, little-documented entry in a long-running series. Its retail description promised the familiar mix of Vegas games with talking opponents and drink rewards,[^ref-1] but customer reviews on Amazon split between players who found it enjoyable and those who, like Paul M, felt it offered too little over the 2003 edition and added an annoying CD requirement.[^ref-3]
+Hoyle Casino 2004 is a modest, little-documented entry in a long-running series. Its retail description promised the familiar mix of Vegas games with talking opponents and drink rewards,[^ref-1] but customer reviews on Amazon split between players who enjoyed it and those who felt it offered too little over the 2003 edition and added an annoying CD requirement.[^ref-3]
 
 ## Downloads
 
