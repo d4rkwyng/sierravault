@@ -462,7 +462,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2005** — [[2005 - Hoyle Board Games|Hoyle Board Games 2005]] — Last Updated: 2026-12-10
 - **2005** — [[2006 - Hoyle Casino|Hoyle Casino 2006]] — Last Updated: 2026-12-24
 - **2005** — [[2005 - Hoyle Casino 3D|Hoyle Casino 3D]] — Last Updated: 2026-12-23
-- **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Last Updated: 2026-12-09
+- **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Last Updated: 2026-12-27
 - **2005** — [[2005 - Hoyle Texas Hold Em|Hoyle Texas Hold 'Em 2005]] — Last Updated: 2026-12-27
 - **2006** — [[2007 - Hoyle Casino|Hoyle Casino 2007]] — Last Updated: 2026-12-09
 - **2006** — [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]] — Last Updated: 2026-12-26

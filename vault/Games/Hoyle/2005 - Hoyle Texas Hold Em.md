@@ -22,11 +22,11 @@ tags: [2000s, hoyle, sierra]
 
 ## Overview
 
-Hoyle Texas Hold 'Em is a poker game for Windows, developed and published by Encore Software and released in the United States on February 28, 2005, according to GameSpot[^ref-20]; GameFAQs gives February 2005[^ref-16][^ref-1]. Encore's own 2005 catalogue described it as teaching "the hottest game of poker according to the official rules with complex opponents and 14 different poker games to challenge all players," priced at $9.99[^ref-22]. The 14 games include Texas Hold'em, 5 Card Draw, 7 Card Stud and Omaha, with built-in tutorials[^ref-23]. Wikipedia lists it among the spin-offs of the Hoyle Casino series, dating it to 2006[^ref-4].
+Hoyle Texas Hold 'Em is a poker game for Windows, developed and published by Encore Software and released in the United States on February 28, 2005, according to GameSpot[^ref-20]; GameFAQs gives February 2005[^ref-16][^ref-1]. Encore's own 2005 catalogue described it as teaching "the hottest game of poker according to the official rules with complex opponents and 14 different poker games to challenge all players," priced at $9.99[^ref-22]. The 14 games include Texas Hold'em, 5 Card Draw, 7 Card Stud and Omaha, with built-in tutorials[^ref-23]. Wikipedia lists it among the spin-offs of the Hoyle Casino series, dating it to 2006[^ref-4], although Encore's 2005 catalogue already listed it[^ref-22].
 
 Encore published it under an exclusive licence with The United States Playing Card Company, announced on December 21, 2004, which gave Encore worldwide PC publishing rights to the Hoyle brand in most retail and electronic-download channels[^ref-28].
 
-The game sits within the Hoyle brand, whose Hoyle Casino line was published by Sierra Entertainment until December 2004, when Vivendi sold its Hoyle software line to Encore[^ref-4][^ref-31][^ref-32]. No source found credits Sierra with any role in this title; GameFAQs and Metacritic both list Encore Software as developer[^ref-16][^ref-17].
+The game sits within the Hoyle brand. Sierra was still publishing Hoyle Casino in December 2004[^ref-31], the month Vivendi sold its Hoyle software line to Encore[^ref-32]. No source found credits Sierra with any role in this title; GameFAQs and Metacritic both list Encore Software as developer[^ref-16][^ref-17].
 
 > [!info]- Game Info
 > **Developer:** [[Encore Software]][^ref-16][^ref-17]
@@ -55,7 +55,7 @@ The game offers 14 poker games in total, Texas Hold 'Em among them, along with O
 
 ### Puzzles and Mechanics
 
-A reseller's feature list for the game includes "Learn the official rules and master the game of Texas Hold'em"[^ref-18]. The ESRB rated it E for Everyone with the content descriptor "Simulated Gambling"[^ref-21], as GameFAQs also lists[^ref-16].
+The product description on Amazon includes "Learn the official rules and master the game of Texas Hold'em"[^ref-23]. The ESRB rated it E for Everyone with the content descriptor "Simulated Gambling"[^ref-21], as GameFAQs also lists[^ref-16].
 
 ## Reception
 
@@ -91,11 +91,13 @@ GameFAQs, GameSpot and Metacritic all credit Encore Software as developer and pu
 
 ### Collections
 
-According to MobyGames, the Hoyle Friday Night Poker part of the later Hoyle Poker Series is based on Hoyle Texas Hold 'Em[^ref-2].
+According to MobyGames, the Hoyle Friday Night Poker part of the later Hoyle Poker Series is based on Hoyle Texas Hold 'Em[^ref-2]. The dates suggest otherwise: the version file on a Friday Night Poker disc is signed Sierra Entertainment and dated June 30, 2004, eight months before this game's release[^ref-33].
+
+Hoyle Classic Games [2006], an Encore compilation, included the 2005 edition of Hoyle Texas Hold 'Em along with Hoyle Slots & Video Poker, Hoyle Board Games and Hoyle Card Games[^ref-34].
 
 ### Related Products
 
-Hoyle Card Games 2005, released September 14, 2004, featured "more than 30 classic card games with in-game tutorials to help you become a better player"; Metacritic lists it as developed by Encore Software and published by VU Games[^ref-6]. Encore's 2005 catalogue listed Hoyle Poker Series as a separate product from Hoyle Texas Hold 'Em, describing it as having "Texas Hold'em and 13 other games both online and offline" at PC $19.99, against $9.99 for Hoyle Texas Hold 'Em[^ref-22]. Metacritic gives Hoyle Poker Series an initial release date of May 11, 2005 and Encore Software as publisher[^ref-29]; MobyGames lists it for Windows in 2005, published by Encore Software, Inc. and developed by Sierra Entertainment, Inc.[^ref-2]. The ESRB rates Hoyle Card Games 2005, published by Encore Software, E for Everyone with Comic Mischief and Simulated Gambling[^ref-30].
+Hoyle Card Games 2005, released September 14, 2004, featured "more than 30 classic card games with in-game tutorials to help you become a better player"; Metacritic lists VU Games as its publisher[^ref-6]. Encore's 2005 catalogue listed Hoyle Poker Series as a separate product from Hoyle Texas Hold 'Em, describing it as having "Texas Hold'em and 13 other games both online and offline" at PC $19.99, against $9.99 for Hoyle Texas Hold 'Em[^ref-22]. Metacritic gives Hoyle Poker Series an initial release date of May 11, 2005 and Encore Software as publisher[^ref-29]; MobyGames lists it for Windows in 2005, published by Encore Software, Inc. and developed by Sierra Entertainment, Inc.[^ref-2]. The ESRB rates Hoyle Card Games 2005, published by Encore Software, E for Everyone with Comic Mischief and Simulated Gambling[^ref-30].
 
 Sierra's own earlier Hoyle Poker, released for Windows on April 30, 1997 and described by MobyGames as Sierra's "first foray into the world of poker," also included Texas Hold 'Em among its variations[^ref-24]; GameSpot counted "more than a dozen" and judged that "Sierra has done an admirable job of creating a sharp and faithful rendition of poker"[^ref-7].
 
@@ -103,6 +105,7 @@ Sierra's own earlier Hoyle Poker, released for Windows on April 30, 1997 and des
 
 **Purchase / Digital Stores**
 - No digital storefront release has been found; used retail CD copies turn up through resellers[^ref-18]
+- Encore's support forum says customer service and technical support "are no longer being provided" for the game[^ref-35]
 
 ## See Also
 
@@ -184,3 +187,6 @@ Sierra's own earlier Hoyle Poker, released for Windows on April 30, 1997 and des
 [^ref-30]: [ESRB – Hoyle Card Games 2005](https://www.esrb.org/ratings/10997/hoyle-card-games-2005/) – Encore Software; Palm Pilot, Windows PC, Pocket PC; E for Everyone, Comic Mischief and Simulated Gambling
 [^ref-31]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
 [^ref-32]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"
+[^ref-33]: *Hoyle Friday Night Poker* disc, text files (VERSION.TXT and ReadMe.txt), read on December 27, 2026 – "Version 2.0.0.0 / Sierra Entertainment, Inc. / June 30, 2004"; readme headed "Hoyle Friday Night Poker (Hoyle Poker 2005) Version 2.0.0.1 January 4, 2005"
+[^ref-34]: [GameSpy – Hoyle Classic Games [2006]](http://pc.gamespy.com/pc/hoyle-classic-games-2006/) – Encore compilation with "the 2005 editions of Hoyle Slots & Video Poker, Hoyle Board Games, Hoyle Card Games and Hoyle Texas Hold 'em"
+[^ref-35]: [Encore support forum – Hoyle Texas Hold'em Poker](https://forums.encoreusa.com/t/2784) – support no longer provided
