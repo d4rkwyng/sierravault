@@ -10,14 +10,14 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: Player-created avatar
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-27'
 description: Hoyle Puzzle & Board Games 2005 is a Sierra compilation, released in
   September 2004, that bundled Hoyle Puzzle Games and Hoyle Board Games in one package.
 tags: [2000s, hoyle, puzzle, sierra]
 ---
 # Hoyle Puzzle & Board Games 2005
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -47,7 +47,7 @@ MobyGames documents a separate, standalone Hoyle Puzzle Games 2005 with a 21-gam
 
 ### Board Games
 
-Metacritic gives the board half as "Backgammon, Chess, and 16 other favorites"[^ref-3], and Sierra's page promises "backgammon, chess, pachisi, and more than a dozen other board favorites"[^ref-15], making 36 games in all, which matches GameSpy's "36 classic games"[^ref-4]. Best Buy's listing says "Play more than 12 classic board games, including Backgammon, Chess and more"[^ref-12]. The vault's [[2005 - Hoyle Board Games]] page covers a separate Hoyle Board Games 2005 release, whose MobyGames game list names 16 games: Backgammon, Battling Ships, Bump'em, Chess, Chinese Checkers, Dominoes, DoubleCross, Master Match, Maximum Pool, Pachisi, Reversi, Rummy Squares, Triple Yacht, Wordox, World Yacht and Zilch[^ref-23]. Best Buy states that this bundle combines Hoyle Board Games[^ref-12], but no source that names the bundle confirms that its board half is that exact release or has that exact game list. eBay's catalog text adds Mancala, Reversi, Wordox, Yacht and "Zilch (new for this edition)" to the board list[^ref-19].
+Metacritic gives the board half as "Backgammon, Chess, and 16 other favorites"[^ref-3], and Sierra's page promises "backgammon, chess, pachisi, and more than a dozen other board favorites"[^ref-15], making 36 games in all, which matches GameSpy's "36 classic games"[^ref-4]. Best Buy's listing says "Play more than 12 classic board games, including Backgammon, Chess and more"[^ref-12]. Redump's record of the bundle's board disc, version 1.0.0.1, names 18: Backgammon, Battling Ships, Bump'em, Checkers, Chess, Chinese Checkers, Dominoes, DoubleCross, Master Match, Maximum Pool, Pachisi, Reversi, Rummy Squares, Triple Yacht, Wordox, Word Yacht, Yacht and Zilch[^ref-24]. These are the same games as in the separately sold [[2005 - Hoyle Board Games|Hoyle Board Games 2005]], for which MobyGames lists only 16[^ref-23]. eBay's catalog text also names Mancala[^ref-19], which is not on the disc record.
 
 ### Package Highlights (GameSpy)
 
@@ -224,3 +224,4 @@ The game is also listed on RAWG and IGDB.[^ref-11][^ref-14]
 [^ref-21]: [SoCalTech – Vivendi Sells Hoyle Brand (Dec 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – VU Games divested its Hoyle branded software products to Encore; Encore handles sales, distribution and marketing
 [^ref-22]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – series list entry "Hoyle Puzzle & Board Games (2004)"; series released 1989 to 2016; Encore Software publisher 2005–2016
 [^ref-23]: [MobyGames – Hoyle Board Games 2005](https://www.mobygames.com/game/178238/hoyle-board-games-2005/) – game list of the separate Hoyle Board Games 2005 release
+[^ref-24]: [Redump – Hoyle Board Games 2005, "Edition Hoyle Puzzle & Board Games"](http://redump.org/disc/94553/) – version 1.0.0.1, disc created January 4, 2005; contents list of 18 Windows games
