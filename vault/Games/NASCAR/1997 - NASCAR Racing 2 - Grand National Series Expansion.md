@@ -9,7 +9,7 @@ platforms: [DOS]
 series: NASCAR Racing
 protagonist: NASCAR Driver (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-06'
+last_updated: '2026-12-27'
 description: NASCAR Racing 2 Grand National Series Expansion was a 1997 DOS add-on
   for Sierra's NASCAR Racing 2, developed by Papyrus Design Group, adding Busch Grand
   National drivers, 10 official tracks and two fantasy tracks.
@@ -17,7 +17,7 @@ tags: [1990s, nascar-racing, racing, sierra]
 ---
 # NASCAR Racing 2 Grand National Series Expansion
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -173,10 +173,11 @@ The base game is no longer commercially available and is considered abandonware;
 
 ## See Also
 
-- [[1996 - NASCAR Racing 2|NASCAR Racing 2]] (1996), required base game
+- [[NASCAR Racing Series]]
+- [[1996 - NASCAR Racing 2|← Previous: NASCAR Racing 2]] (required base game)
+- [[1999 - NASCAR Craftsman Truck Series Racing|→ Next: NASCAR Craftsman Truck Series Racing]]
 - [[1994 - NASCAR Racing|NASCAR Racing]] (1994)
 - [[1999 - NASCAR Racing 3|NASCAR Racing 3]] (1999)
-- [[1999 - NASCAR Craftsman Truck Series Racing|NASCAR Craftsman Truck Series Racing]] (1999)
 - [[1999 - NASCAR Legends|NASCAR Legends]] (1999)
 - [[2001 - NASCAR Racing 4|NASCAR Racing 4]] (2001)
 - [[2002 - NASCAR Racing 2002 Season|NASCAR Racing 2002 Season]] (2002)

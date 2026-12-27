@@ -7,12 +7,12 @@ first_release: 1994
 last_release: 2003
 total_games: 13
 genre: "Racing Simulation"
-last_updated: '2026-12-14'
+last_updated: '2026-12-27'
 ---
 
 # NASCAR Racing Series
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -30,9 +30,9 @@ Papyrus was founded in 1987 by [[Dave Kaemmer]] and Omar Khudari and was acquire
 | 1996 | [[1996 - NASCAR Racing 2\|NASCAR Racing 2]] | Sierra | DOS and Windows[^ref-30] |
 | 1997 | [[1997 - NASCAR Racing 2 - Grand National Series Expansion\|NASCAR Racing 2: Grand National Series Expansion]] | Sierra | Expansion pack[^ref-1] |
 | 1999 | NASCAR Racing 1999 Edition | Sierra | Windows[^ref-1][^ref-14][^ref-24] |
+| 1999 | [[1999 - NASCAR Craftsman Truck Series Racing\|NASCAR Craftsman Truck Series Racing]] | Sierra | Truck-series spin-off, April 1999[^ref-1] |
 | 1999 | [[1999 - NASCAR Racing 3\|NASCAR Racing 3]] | Sierra Sports[^ref-12] | Main-line entry; shipped to North American retail in September 1999[^ref-23] |
 | 1999 | [[1999 - NASCAR Legends\|NASCAR Legends]] | Sierra | Recreates the 1970 Grand National season[^ref-19] |
-| 1999 | [[1999 - NASCAR Craftsman Truck Series Racing\|NASCAR Craftsman Truck Series Racing]] | Sierra | Truck-series spin-off[^ref-1] |
 | 2000 | NASCAR Racing 3 Craftsman Truck Series Expansion Pack | Sierra | Windows expansion[^ref-1][^ref-25] |
 | 2001 | [[2001 - NASCAR Racing 4\|NASCAR Racing 4]] | Sierra | 2000 Winston Cup tracks, 2001 drivers and teams[^ref-20] |
 | 2002 | [[2002 - NASCAR Racing 2002 Season\|NASCAR Racing 2002 Season]] | Sierra; Aspyr (Mac)[^ref-33] | Uses the NASCAR Racing 4 physics engine[^ref-7] |
