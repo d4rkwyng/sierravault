@@ -10,7 +10,7 @@ series: 3-D Ultra
 engine: Unknown/unnamed
 protagonist: N/A (Player-controlled RC cars)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-27'
 description: '3-D Ultra Radio Control Racers Deluxe: Traxxas Edition is an arcade-style
   RC racing game developed by Dynamix and published by Sierra On-Line in 2000, an expanded
   update of the 1999 original with sixteen tracks and new Soccer and Battle Ball modes.'
@@ -19,7 +19,7 @@ last_modified: 2026-11-12T12:00:00-07:00
 ---
 # 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -184,7 +184,7 @@ PCGamingWiki's page for the 1999 original documents a Patch 1.1 that "allows cus
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original (3-D Ultra Radio Control Racers) | September 1, 1999 | Windows | Initial release with 8 tracks[^ref-10] |
+| Original (3-D Ultra Radio Control Racers) | September 16, 1999 | Windows | First publication date in Sierra's copyright registration;[^ref-24] initial release with 8 tracks[^ref-10] |
 | Deluxe: Traxxas Edition | September 4, 2000 | Windows | Enhanced edition with 16 tracks[^ref-9] |
 | US Retail Release | November 2, 2000 | Windows | North American retail[^ref-7] |
 
@@ -303,3 +303,5 @@ Collection Chamber, reviewing the 1999 original, observed that "3D Ultra has alw
 
 [^ref-22]: [MobyGames – 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition reviews](https://www.mobygames.com/game/192321/3-d-ultra-radio-control-racers-deluxe-traxxas-edition/reviews/) – critic average 55% based on 2 ratings (All Game Guide 60%, Gamekult 50%)
 [^ref-23]: [GitHub – Berny23/rcracers-lan](https://github.com/Berny23/rcracers-lan) – unofficial LAN multiplayer mod for the Deluxe edition: up to 4 players, Traxxas (English, built June 6, 2000) and Graupner (German, built July 28, 2000) editions, version 2.0; v1.0.0 released November 4, 2026
+
+[^ref-24]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – PA0000967779, 3D Ultra Radio Control Racers; first published September 16, 1999

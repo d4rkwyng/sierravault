@@ -181,7 +181,7 @@ Game Bytes also reported that there was "no copy protection to hassle about".[^r
 
 | Version | Date | Platform | Notes |
 |---|---|---|---|
-| 1.0x | August–September 1994 | Windows 3.1 | The US copyright record gives August 26, 1994 as the date of first publication; Game Bytes gives an official release date of September 1 and reviewed version 1.02; the Sierra Chest lists September 23[^ref-35][^ref-7][^ref-12] |
+| 1.0x | August–September 1994 | Windows 3.1 | The US copyright record gives August 26, 1994 as the date of first publication (the copy registered was a CD-ROM); Game Bytes gives an official release date of September 1 and reviewed version 1.02; the Sierra Chest lists September 23[^ref-35][^ref-7][^ref-12] |
 | 1.3 | November 22, 1994 | Windows 3.1 | Patch: faster engine logic, a high scores list, and fixes for crashes, saved games and freezing in two-player mode[^ref-36] |
 | Release | 1994 | MS-DOS | Game Bytes expected it "late this month or early next month"; Sierra's ads listed DOS, Windows, Mac and DOS CD-ROM editions[^ref-7][^ref-5] |
 | Release | 1994–1995 | Macintosh | MobyGames dates it 1994; *Next Generation* reviewed it in August 1995[^ref-1][^ref-9] |
