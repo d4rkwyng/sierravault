@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest IV", "Space Quest III", "Manhunter: New York", "Ringworld: Revenge of the Patriarch", "Blue Force"]
 companies: ["Sierra On-Line", "Tsunami Media", "Triton Interactive", "Legend Entertainment"]
-last_updated: '2026-12-04'
+last_updated: '2026-12-27'
 ---
 # Bob Heitman
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ After leaving Sierra, Heitman worked under contract to Tsunami Media, and MobyGa
 
 Heitman joined Sierra On-Line in 1982 as a conversion programmer, porting Sierra's early graphics adventures to the Commodore 64.[^ref-3] MobyGames credits him with the Commodore 64 graphics routines for the 1984 versions of Troll's Tale and Dragon's Keep, and with utilities and graphics routines for Mickey's Space Adventure and Winnie the Pooh in the Hundred Acre Wood.[^ref-16] He joined Sierra's original educational software group and was responsible for several titles including a completely revised Commodore 64 version of Learning with Leeper and an original product called Story Maker, a text and graphics editor designed to allow children to create shareable stories.[^ref-3]
 
-He is credited with the Atari ST conversion of Ultima II: The Revenge of the Enchantress (1985).[^ref-16] LaunchBox's community description calls that port one of the earliest commercially released games for the system.[^ref-5]
+He is credited with the Atari ST conversion of Ultima II: The Revenge of the Enchantress (1985).[^ref-16] Computer Gaming World's 1985 review credits Heitman with the Macintosh version too, praising the "good use of the Mac's user interface",[^ref-32] and the Ultima Codex adds the Commodore 64 version.[^ref-33] LaunchBox's community description calls that port one of the earliest commercially released games for the system.[^ref-5]
 
 ### Sierra Years (1982–1991)
 
@@ -98,7 +98,7 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 - 1984 — [[1982 - Dragon's Keep|Dragon's Keep]] (C64) — Commodore 64 Graphic Routines
 - 1984 — [[1984 - Mickey's Space Adventure|Mickey's Space Adventure]] — Utilities and Graphics Routines; also thanked
 - 1984 — [[1984 - Winnie the Pooh in the Hundred Acre Wood|Winnie the Pooh in the Hundred Acre Wood]] — Utilities and Graphics Routines
-- 1985 — [[1982 - Ultima II - The Revenge of the Enchantress|Ultima II: The Revenge of the Enchantress]] (Atari ST) — Atari ST conversion
+- 1985 — [[1982 - Ultima II - The Revenge of the Enchantress|Ultima II: The Revenge of the Enchantress]] (Atari ST, Macintosh) — conversions
 - **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II: Romancing the Throne]] — Role: Development System
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III: To Heir Is Human]] — Role: Programming
 - **1987** — [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry in the Land of the Lounge Lizards]] — Role: Game Development System
@@ -181,3 +181,5 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 [^ref-29]: [Blue Force (1993) Manual - Internet Archive](https://archive.org/details/00308-blue-force-1993-manual) — Printed manual: "(c) Tsunami Media, Inc., 1993"; credits list (Game Programming, Art Direction, Background Renderings, TsAGE Developed By)
 [^ref-30]: [MobyGames - Police Quest 2: The Vengeance](https://www.mobygames.com/game/147/police-quest-2-the-vengeance/) — DOS credits: Programming lists Robert Fischbach, Robert Eric Heitman, Chris Hoyt, Mickie Lee, Jerry Shaw, David Slayback (Moby ID 147)
 [^ref-31]: [Wikipedia - Codename: ICEMAN](https://en.wikipedia.org/wiki/Codename:_ICEMAN) — "published by the American computer game company Sierra On-Line in 1990"
+[^ref-32]: [Computer Gaming World Vol. 5 No. 4 (1985) - Patricia Fitzgibbons, Ultima II for the Macintosh (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_5.4) — Macintosh version by Bob Heitman
+[^ref-33]: [Ultima Codex Wiki - Computer ports of Ultima II](https://wiki.ultimacodex.com/wiki/Computer_ports_of_Ultima_II) — Commodore 64 and Atari ST ports
