@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: Unknown
 protagonist: Player (customizable via Face Creator)
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-23'
+last_updated: '2026-12-27'
 description: A 2015 Hoyle card game collection for Windows and macOS, developed by
   Webfoot Technologies and published by Viva Media on Steam and by Encore at retail, with
   23 card games and 50 solitaire games.
@@ -18,7 +18,7 @@ tags: [2010s, hoyle-s-official-book-of-games, sierra, simulation]
 ---
 # Hoyle Official Card Games Collection 2015
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -94,7 +94,7 @@ The Hoyle series began at Sierra On-Line with Warren Schwader's concept for *Hoy
 
 ### Production
 
-By 2015 the series was no longer made by Sierra. Webfoot Technologies, Inc. developed the 2015 collection[^ref-2][^ref-6][^ref-11]. Viva Media, LLC, described as "a privately owned New York company dedicated to publishing a wide array of interactive content of the highest standards," published it on Steam[^ref-9][^ref-19]; MobyGames notes that Viva Media was at some point purchased by WD Encore Software[^ref-9].
+By 2015 the series was no longer made by Sierra. Webfoot Technologies, Inc. developed the 2015 collection[^ref-2][^ref-6][^ref-11]. Developer-tagged posts on Steam called it "a complete re-write of the series" that did not use the earlier code[^ref-17], because "we don't have the rights to use the Sierra Entertainment assets anymore so it was designed from scratch"[^ref-8]. Viva Media, LLC, described as "a privately owned New York company dedicated to publishing a wide array of interactive content of the highest standards," published it on Steam[^ref-9][^ref-19]; MobyGames notes that Viva Media was at some point purchased by WD Encore Software[^ref-9].
 
 Boxed retail copies carried the Encore name: GameFAQs lists a US release by Encore Software on November 6, 2015 (UPC 705381412502)[^ref-18], and the Amazon UK listing gives a release date of October 7, 2015 with Encore as manufacturer[^ref-4]. The Steam forum's community moderator signed posts as "Community Moderator at Encore Software"[^ref-8].
 
@@ -142,17 +142,18 @@ The same post noted that "Hoyle Bucks are no longer part of the game," and calle
 
 ### Cut Content
 
-No cut content has been documented for the 2015 release. Encore's community moderator said on the Steam forum that licensing kept the older games' characters out: "due to licensing restrictions we're unable to include the original voices and other likenesses that Sierra owns the IP to"[^ref-14].
+A developer-tagged post on the Steam forum said voice-overs had been planned for all the characters, "but due to development constraints this was not possible", and that "BlackJack and Texas Hold Em" also "did not make the cut"[^ref-27]. A free update of September 30, 2016 later added "a fully voiced character cast"[^ref-28]. Encore's community moderator said on the Steam forum that licensing kept the older games' characters out: "due to licensing restrictions we're unable to include the original voices and other likenesses that Sierra owns the IP to"[^ref-14].
 
 ### Version History
 
 | Release | Date | Platform | Notes |
 |---------|------|----------|-------|
-| UK retail | October 7, 2015 | Windows/Mac | Amazon UK listing release date, Encore[^ref-4] |
+| Retail | October 7, 2015 | Windows/Mac | Amazon UK listing date, Encore[^ref-4]; a developer-tagged post says the disc reached shops before the Steam launch, in a version "a little bit rough around the edges"[^ref-27] |
 | US retail | November 6, 2015 | PC | Encore Software, UPC 705381412502[^ref-18] |
-| Steam launch | November 18, 2015 | Windows/macOS (Steam) | Steam digital release[^ref-3]; SteamDB lists the same date[^ref-25] |
+| Steam launch | November 18, 2015 | Windows/macOS (Steam) | Steam digital release[^ref-3]; SteamDB lists the same date[^ref-25]; improved version 1.05[^ref-27] |
 | Patch 1.07 | December 9, 2015 | Steam | French/German localization, solitaire options, bug fixes[^ref-20] |
-| Last Steam build | June 23, 2017 | Windows/macOS | Last public build update[^ref-25] |
+| Interface update | September 30, 2016 | Steam | "Brand new interface", more characters and full voice acting[^ref-28] |
+| Last Steam build | June 23, 2017 | Windows/macOS | Last public build update[^ref-25]; fixed crashes after the Windows 10 Creators Update[^ref-28] |
 | Re-release | December 20, 2019 | Windows/macOS (Steam) | Re-released as "Encore Card Games Collection"[^ref-1]; Steam lists Webfoot as developer and Encore Software as publisher[^ref-21] |
 
 ### Technical Issues
@@ -186,6 +187,8 @@ gg.deals lists the game on Amazon.com at $19.99 as a Steam code and as a downloa
 ### Collections
 
 The 2015 Hoyle Official Card Games Collection was re-released in 2019 as the "Encore Card Games Collection"[^ref-1]. Its Steam store page gives a release date of December 20, 2019, lists Webfoot as developer and Encore Software as publisher, and advertises "over 70 games" at $19.99[^ref-21].
+
+Encore's store page for the 2015 game said the Hoyle name was a trademark of the U.S. Playing Card Company, "used under license by Encore"[^ref-29]. In August 2022 a developer-tagged post explained that "due to licensing rights we are unable to use the Hoyle trademark or fix the Hoyle games", and that Encore's games now appeared as "Encore Classic or Encore Collection"[^ref-30].
 
 ### Fan Projects
 
@@ -332,3 +335,7 @@ Its marketing promised "a new look, better AI and new opponents"[^ref-3]. At lea
 [^ref-24]: [MacGameStore – Hoyle Official Card Games](https://www.macgamestore.com/product/5134/Hoyle-Official-Card-Games/) – Mac edition, publisher Encore Software, $19.99, single-player, 32-bit notice that it will not run on macOS 10.15 or newer
 [^ref-25]: [SteamDB – Hoyle Official Card Games Collection (app 397420)](https://steamdb.info/app/397420/info/) – Steam release date 18 November 2015; 37 positive and 32 negative reviews, SteamDB rating 52.61%; all-time peak 35 players (25 March 2020); depot sizes; public branch updated 23 June 2017; restricted countries: Germany
 [^ref-26]: [Wikipedia – Edmond Hoyle](https://en.wikipedia.org/wiki/Edmond_Hoyle) – "according to Hoyle" "came into the language as a reflection of his broadly perceived authority on the subject"
+[^ref-27]: [Steam Community – developer-tagged post on the making of the game](https://steamcommunity.com/app/397420/discussions/0/492378806388233100/) – planned voice-overs, Blackjack and Texas Hold'em cut; disc version and Steam version 1.05
+[^ref-28]: [Steam – news posts for app 397420](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=397420) – September 30, 2016 update ("brand new interface ... a fully voiced character cast"); "Windows 10 Creator Update fix released", June 23, 2017
+[^ref-29]: [Encore's Hoyle store – Hoyle Official Card Games (Wayback, November 21, 2015)](https://web.archive.org/web/20151121013937/http://www.hoylegaming.com:80/p-142-hoyle-official-card-games.aspx) – download, boxed and DVD editions at $19.99; trademark notice
+[^ref-30]: [Steam Community – developer-tagged reply, August 22, 2022](https://steamcommunity.com/app/397420/discussions/0/3434577854911511114/) – "we are unable to use the Hoyle trademark"
