@@ -10,7 +10,7 @@ series: Hoyle
 engine: SCI0
 protagonist: None (card game collection)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-26'
+last_updated: '2026-12-27'
 composer: [Robert Atesalp]
 description: 'Hoyle Official Book of Games: Volume 1 is a 1989 Sierra On-Line collection
   of six card games, designed by Warren Schwader, in which players face 18 computer
@@ -19,7 +19,7 @@ tags: [1980s, hoyle, sci, sierra]
 ---
 # Hoyle Official Book of Games: Volume 1
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -44,7 +44,7 @@ Built with Sierra's Creative Interpreter (SCI), the engine Sierra developed for 
 
 As a card game collection, Hoyle Official Book of Games: Volume 1 has no traditional narrative. Instead, players sit down to cards against a cast of computer-controlled opponents[^ref-1].
 
-The game's charm lies in its character interactions rather than plot. Players choose from 18 opponents, divided between nine "not-so-serious" and nine "serious" players[^ref-3]. The cast mixes characters from Sierra games, Sierra staff such as Warren Schwader and Jerry Moore, their children, and others, including a card-playing dog named Bulldog[^ref-1][^ref-32][^ref-21].
+The game's charm lies in its character interactions rather than plot. Players choose from 18 opponents, divided on the selection screen between nine "more-serious" and nine "not-so serious" players[^ref-3][^ref-40]. The cast mixes characters from Sierra games, Sierra staff such as Warren Schwader and Jerry Moore, their children, and others, including a card-playing dog named Bulldog[^ref-1][^ref-32][^ref-21].
 
 If a game is left idle, the computer players start talking amongst themselves[^ref-29]. Of the table talk in general, *Computer Gaming World* noted that "Roger Wilco complains of being in the wrong game" and characters recount "their adventures in other Sierra games"[^ref-21]. The conversations can be toggled off from the Game menu[^ref-28].
 
@@ -83,7 +83,11 @@ Contemporary critical response to Volume 1 was mixed. *Computer Gaming World*'s 
 
 European publications provided varied assessments. *The Games Machine* awarded the game 67% in its December 1989 issue, calling it "not a release to excite" but "handy to have if you need a change in your gaming diet"[^ref-23][^ref-5]. Its September 1990 review of the Atari ST version gave 69%; the reviewer found the computer characters' chatter "more interesting than the card games themselves"[^ref-34]. (MobyGames files that score under Volume 2.) *Power Play* gave 63/100 in December 1989[^ref-5]. French magazine *Tilt* rated the game 13/20 (65%) in November 1989[^ref-5]. The German magazine *ASM (Aktueller Software Markt)* printed no overall score in its December 1989 review of the PC version. Michael Suck marked graphics 7, handling 10, technique/strategy 5, play value 4 and value for money 2, and complained that for about 100 DM the buyer gets only "einen erneuten Aufguß uralter Kartenspiele" (another rehash of age-old card games), few of which stay appealing for long[^ref-35]. (UVList reports the value-for-money mark alone, as 2/12.)
 
-Reviews from 1990 scored it higher. *DOS International* gave the game 7 out of 10 for fun in its February 1990 issue and called it "hervorragend programmiert" (excellently programmed), with full use of the AdLib card[^ref-36]. *VideoGames & Computer Entertainment* gave it 8/10 in its June 1990 issue[^ref-5].
+Two other reviews from 1990 were kinder. *DOS International* gave the game 7 out of 10 for fun in its February 1990 issue and called it "hervorragend programmiert" (excellently programmed), with full use of the AdLib card[^ref-36]. *VideoGames & Computer Entertainment* gave it 8/10 in its June 1990 issue[^ref-5].
+
+The Amiga version divided reviewers. *Génération 4* gave it 74% for interest but regretted that long Cribbage games could not be saved[^ref-41], and *Joystick* gave 72% in April 1990, unimpressed by the presentation but sure that card players would be amused for a long time[^ref-42]. *Amiga Action* gave 62% in June 1990; one of its two reviewers thought it "probably the best card game on the Amiga at present", while the other found "little that keeps you coming back for more"[^ref-40]. *.info* gave three stars in September 1990 and disliked "these lethargic PC ports"[^ref-43]. *Amiga Joker* was harshest, with 43% in April 1990 and only 18% for value at about 109 DM[^ref-44].
+
+Budget reissues brought a second round. In December 1993 *ST Format*'s Ed Ricketts gave the £12.99 Atari ST version 27% and advised readers to "invest in a pack of cards instead"[^ref-45]. In April 1994 *CU Amiga*'s Mark Patterson gave the Kixx editions of Volumes 1 and 2 a joint 74%, recommending them for learning to play properly against real people[^ref-46].
 
 ### Modern Assessment
 
@@ -102,6 +106,8 @@ The Retro Spirit's 2010 Norwegian-language review called the game a tribute ("hy
 According to Wikipedia, the concept for Hoyle Official Book of Games was submitted by designer [[Warren Schwader]] to Sierra co-founder [[Ken Williams]][^ref-4]. Schwader had "always enjoyed playing cards," which had led to his earlier [[1980 - Hi-Res Cribbage|Hi-Res Cribbage]] (1980[^ref-33]; Sierra's own magazine dates it 1981); Volume 1 combined "six card games for gamers to play against eighteen computer opponents, including characters from several of Sierra's most popular adventure games"[^ref-22].
 
 ### Production
+
+Sierra's Winter 1988 newsletter announced the game as "Hoyle's Book of Cards", Schwader's first new design "in over four years"[^ref-47]. In Sierra's tenth-anniversary catalog Schwader explained: "I had to develop a system for card games within the Sierra system. The program had to include not only the rules, but the strategies that the computer will use against the player."[^ref-48]
 
 The manual credits Warren Schwader as designer and programmer, with additional programming by David Slayback[^ref-28]. Wikipedia notes that SCI was originally created for Sierra's adventure games, and that using it to implement card games and opponent AI "proved challenging"[^ref-4].
 
@@ -267,3 +273,12 @@ One MyAbandonware user prefers Volume 1 to the series' later, better-looking ent
 [^ref-37]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – registration PA0000659025, "Hoyle's I.", first published August 8, 1989, registered August 25, 1992
 [^ref-38]: [Sierra News Magazine, Vol. 3 No. 3, Fall 1990 – Internet Archive](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) – p. 56, price lists: Macintosh "Hoyle's Book of Games (requires 1 meg) NEW 34.95"; "New laptop specific versions"
 [^ref-39]: [Sierra News Magazine, Vol. 4 No. 1, Spring 1991 – Internet Archive](https://archive.org/details/Sierra_News_Magazine_The_Volume_4_Number_1_Spring_1991_1991_Sierra_On-Line_US) – p. 12, Macintosh: "Now shipping are Hoyle's Book of games, Volume I"
+[^ref-40]: [*Amiga Action* no. 9, June 1990, p. 30 (Internet Archive)](https://archive.org/details/amiga-action-09/page/n31/mode/1up) – 62%, £24.95; two reviewers' comments; screenshot of "The More-Serious Players" and "The Not-So Serious Players"
+[^ref-41]: [*Génération 4* no. 21, 1990, p. 63 (Internet Archive)](https://archive.org/details/generation4-magazine-021/page/n86/mode/1up) – French review of the Amiga version; "Intérêt" 74%, graphics 46%, sound 53%
+[^ref-42]: [*Joystick* no. 4, April 1990, p. 108 (Internet Archive)](https://archive.org/details/joystick004/page/n107/mode/1up) – French review of the Amiga version, 72%
+[^ref-43]: [*.info* no. 32, September 1990, p. 44 (Internet Archive)](https://archive.org/details/info_Issue_32_1990-09.info_Publications_US/page/n43/mode/1up) – Tom Malcom's joint review of four Sierra games for the Amiga; Hoyle's Book of Games, three stars
+[^ref-44]: [*Amiga Joker*, April 1990, p. 48 (Internet Archive)](https://archive.org/details/Amiga_Joker_1990-04_Joker_Verlag_DE/page/n47/mode/1up) – German review by C. Borgmeier; 43%, value 18%, about 109 DM
+[^ref-45]: *ST Format* no. 53, December 1993, p. 77 – Ed Ricketts, "Hoyle's Book of Games", 27%, £12.99
+[^ref-46]: [*CU Amiga* no. 50, April 1994, p. 93 (Internet Archive)](https://archive.org/details/cuamiga-magazine-050/page/n92/mode/1up) – Mark Patterson, budget review of Volumes I and II together, Kixx, £16.99 each, 74%
+[^ref-47]: [*Sierra Newsletter* Vol. 1 No. 4, Winter 1988 (Internet Archive)](https://archive.org/details/Sierra_Newsletter_Volume_1_Number_4_Winter_1988) – "the first of Sierra's new releases in 1989 will be Hoyle's Book of Cards"
+[^ref-48]: [Sierra On-Line, Tenth Anniversary catalog, 1990 (Internet Archive)](https://archive.org/details/Tenth_Anniversary_1990_Sierra-On_Line) – Schwader on the card-game system, the opponents and their dialogue
