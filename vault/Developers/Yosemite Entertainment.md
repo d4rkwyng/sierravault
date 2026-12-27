@@ -6,12 +6,12 @@ defunct: 1999
 headquarters: "Oakhurst, California, USA"
 notable_games: ["Police Quest: SWAT 2", "Quest for Glory V: Dragon Fire", "The Realm Online", "Babylon 5: Into the Fire"]
 parent_company: "Sierra On-Line"
-last_updated: "2026-12-03"
+last_updated: "2026-12-27"
 ---
 
 # Yosemite Entertainment
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -39,7 +39,7 @@ The Realm Online, which Sierra had released in December 1996, was also run from 
 
 As of February 1999 Yosemite had three major projects in development, none of them an adventure game: a *Babylon 5* space simulator, a Middle-earth MMORPG conceived as "a far more ambitious successor to The Realm," and an Unreal-engine shooter made in consultation with a former Navy SEAL commander.[^ref-19] The first two were to resume production in Bellevue and the shooter was cancelled outright. An expansion pack for Quest for Glory V was also cancelled.[^ref-19] The May 1998 press release had listed the same slate, giving the Middle-earth online game a beta "in mid-1999" and a "squad-based 3D tactical" Navy SEALs game, drawing on the work of author Richard Marcinko, as "slated for completion in May 2000."[^ref-28] Both relocated projects were then "cancelled just six months later in Bellevue, as part of another round of 'reorganizing.'"[^ref-19]
 
-Babylon 5: Into the Fire was a space combat simulator based on the television series. According to Sierra, it was to feature more than 1,000 different ships and 200 unique locations.[^ref-14] In October 1999 lead programmer Dan Foy described the game to Wired as 65 percent complete.[^ref-20]
+Babylon 5: Into the Fire was a space combat simulator based on the television series. Sierra advertised over 60 unique ships, up to 1,000 of them in a battle, and more than 100 combat and mission locations.[^ref-35] In October 1999 lead programmer Dan Foy described the game to Wired as 65 percent complete.[^ref-20]
 
 Middle-earth Online was an early attempt to bring J.R.R. Tolkien's world to the MMORPG genre. Its team's best-remembered ideas included permanently killing characters in certain situations and keeping Elves few.[^ref-22] The Sierra project did not become The Lord of the Rings Online: Vivendi announced a separate agreement with Turbine in 2003 to produce a Middle-earth Online, and Engadget describes the license as passing to Turbine, "which took the IP and did its own thing."[^ref-15][^ref-22]
 
@@ -74,7 +74,6 @@ Chance Thomas's Quest for Glory V soundtrack was released alongside a demo befor
 [^ref-1]: [Wikipedia - Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) — Oakhurst location renamed Yosemite Entertainment; 1998 sub-brands incl. Sierra FX "publicly referred to as Yosemite Entertainment"; The Realm Online released December 1996; about 250 jobs lost; warehouse and distribution exception
 [^ref-4]: [Vice - How Sierra Was Captured, Then Killed](https://www.vice.com/en/article/inside-story-sierra-online-death-cuc-cendant-fraud/) — CUC accounting fraud; sale of Cendant's software studios to Havas in November 1998; Craig Alexander "general manager of Sierra's Oakhurst studio"; "Three months later, the majority of Sierra's staff were laid off"
 [^ref-5]: [Wikipedia - Quest for Glory V: Dragon Fire](https://en.wikipedia.org/wiki/Quest_for_Glory_V:_Dragon_Fire) — Released December 8, 1998; designer Lori Ann Cole; programmers Eric Lengyel and Larry Scott; 3D character creation; fans' enthusiasm; soundtrack 50,000 copies and $500,000; Yosemite closed February 22, 1999
-[^ref-14]: [Tom's Hardware - Best Games Never Published Part 3: Babylon 5](https://www.tomshardware.com/picturestory/46-best-games-never-published-part-3-babylon-5.html) — Planned features (1,000+ ships, 200 locations) and 1999 cancellation
 [^ref-15]: [Wikipedia - The Lord of the Rings Online](https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Online) — "Vivendi announced an agreement with Turbine in 2003 to produce Middle-earth Online"
 [^ref-18]: [JMS on CompuServe, Oct 1997 (b5jms archive)](https://lists.fsl.cs.sunysb.edu/pipermail/b5jms/1997-October/002239.html) — "The other game is still being developed... Christy Marx is involved, though."
 [^ref-19]: [The Digital Antiquarian - The End of Sierra As We Knew It, Part 4: Chainsaw Monday](https://www.filfre.net/2025/05/the-end-of-sierra-as-we-knew-it-part-4-chainsaw-monday/) — Jimmy Maher, May 23, 2025 (revised): Chainsaw Monday; three projects; B5 and Middle-earth cancelled six months later in Bellevue; Craig Alexander; Mandel's eulogy; Codemasters purchase and hiring trouble
@@ -93,3 +92,4 @@ Chance Thomas's Quest for Glory V soundtrack was released alongside a demo befor
 [^ref-32]: [The Realm Server - FAQ](https://www.realmserver.com/faq) — Mabons Gamble subscription instructions; "1 month subscription at $4.49 per month"; footer "The Realm Online © 2023 - Digital Alchemy Studios, LLC"
 [^ref-33]: [TheOneRing.net - Sierra's Middle-earth Online Game Cancelled (18 December 2000, Wayback)](https://web.archive.org/web/20210420154657/https://www.theonering.com/news/games/sierras-middle-earth-online-game-cancelled-rights-to-the-massively-multi-player-online-game-likely-to-have-reverted-to-tolkien-enterprises/) — relaying Xenite.org: GameSpot lists the game as cancelled (unconfirmed); "in September 1999 Sierra, under new management, fired the entire development team and started developing... over again"
 [^ref-34]: [RPG Vault - David Grenewetzki (Sierra) Tolkien License Interview (24 August 2000, Wayback)](https://web.archive.org/web/20090220025338/http://rpgvaultarchive.ign.com/features/interviews/sierratolkien.shtml) — "The original Middle Earth development team was released and a redesign and restaffing of the development team were announced around that time."
+[^ref-35]: [Sierra Studios – Babylon 5 combat simulator features (Wayback, Aug 27, 1999)](https://web.archive.org/web/19990827034411/http://www.sierrastudios.com:80/games/babylon5/sim/sim_fea.html) — "Over 60 unique ships with up to 1000 ships for epic battles"; "over 100 combat and missions locations"

@@ -1,7 +1,7 @@
 ---
 title: "Cancelled Games"
 type: guide
-last_updated: '2026-12-09'
+last_updated: '2026-12-27'
 description: "Sierra's most significant cancelled projects, from Space Quest VII and King's Quest IX to the 2013 Kickstarters, with what the sources say about why each one ended and what survives."
 tags: [guide, cancelled, never-released]
 ---
@@ -85,9 +85,9 @@ Lowe has written that he "refused to flesh out the design until we reached an ag
 
 A space combat game that was **65% complete** when it was cancelled, with live-action sequences filmed with four of the TV series' leads.[^ref-11][^ref-33]
 
-**What Happened:** Developed by Yosemite Entertainment, this ambitious space combat simulator featured several of the TV series' main actors—Bruce Boxleitner, Jerry Doyle, Mira Furlan and Tracy Scoggins—reprising their roles in filmed sequences.[^ref-11][^ref-33] Sierra announced its partnership with Warner Bros. in October 1997; the release slipped to spring 2000.[^ref-11]
+**What Happened:** Developed by Yosemite Entertainment, this ambitious space combat simulator featured several of the TV series' main actors—Bruce Boxleitner, Jerry Doyle, Mira Furlan and Tracy Scoggins—reprising their roles in filmed sequences.[^ref-11][^ref-33] It was in development by October 1997[^ref-49]; the release slipped to spring 2000.[^ref-11]
 
-**Why It Was Cancelled:** Sierra cancelled the project in a September 1999 reorganization that also cancelled Desert Fighters, Pro Pilot Paradise and Orcs: Revenge of the Ancients; more than 100 people working on those titles were laid off.[^ref-27]
+**Why It Was Cancelled:** Sierra cancelled the project in a September 1999 reorganization that also cancelled Desert Fighters, Pro Pilot Paradise and Orcs: Revenge of the Ancient; more than 100 people working on those titles were laid off.[^ref-27]
 
 **Technical Achievements:** The game used an inertial flight model and featured over 60 combat ships; Sierra cited a figure of 1,000 simultaneous ships for some battles, while IGN's preview reported "engagements between hundreds of ships at once."[^ref-11][^ref-12] IGN wrote that "Sierra may be the first company to really get space flight accurate while keeping it fun."[^ref-12]
 
@@ -294,3 +294,4 @@ Sierra's cancelled games offer cautionary tales about:
 [^ref-46]: [King's Quest Omnipedia – King's Quest: Kingdom of Sorrow (Infamous Adventures)](https://kingsquest.fandom.com/wiki/King%27s_Quest:_Kingdom_of_Sorrow_(Infamous_Adventures)) – announced June 20, 2010 after two days of delays; "forced to cancel or put on indefinite hold"
 [^ref-47]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"
 [^ref-48]: [Engadget (Joystiq) – Precinct Kickstarter canceled, moves to its own tiered funding](https://www.engadget.com/2013-08-06-precinct-kickstarter-canceled-moves-to-its-own-tiered-funding.html) – Robert Lindsley told Joystiq the campaign was canceled so the team could build a playable pilot, letting backers "experience" the vision rather than judge from a tech demo video
+[^ref-49]: [J. Michael Straczynski – b5jms archive, October 12, 1997](https://lists.fsl.cs.sunysb.edu/pipermail/b5jms/1997-October/002239.html) – "The other game is still being developed"

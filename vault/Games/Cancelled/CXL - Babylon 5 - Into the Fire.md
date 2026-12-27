@@ -3,39 +3,39 @@ title: 'Babylon 5: Into the Fire'
 release_year: 1999
 developer: Yosemite Entertainment
 designer: [Marc Hudgins, Dan Foy, Randy Littlejohn]
-publisher: Sierra Entertainment
+publisher: Sierra On-Line
 genre: Space Combat
 platforms: [Windows]
 series: Babylon 5
-engine: Proprietary (patent-pending inertial flight mode)
+engine: Proprietary (Direct3D)
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-27'
 composer: [Christopher Franke, Victor Crews]
-description: 'Babylon 5: Into the Fire was a space combat simulator developed by Yosemite
-  Entertainment and published by Sierra Entertainment, based on the Babylon 5 television
-  series. Sierra cancelled it in September 1999, when it was about 65% complete.'
+description: 'Babylon 5: Into the Fire was a space combat simulator based on the Babylon 5
+  television series, in development at Sierra''s Yosemite Entertainment by 1997 and cancelled
+  in September 1999. Its lead programmer described it as 65 percent complete.'
 tags: [1990s, babylon-5, sierra]
 ---
 # Babylon 5: Into the Fire
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
-Babylon 5: Into the Fire was an ambitious space combat simulator developed by Yosemite Entertainment and published by Sierra Entertainment, based on the critically acclaimed science fiction television series that won two Emmy Awards and two Hugo Awards[^ref-1]. Abandonware France dates Sierra's announcement of the partnership with Warner Bros. to 27 October, in 1997, setting in motion the game's development[^ref-1]. The game promised to deliver an unprecedented combination of authentic Babylon 5 universe combat, innovative flight mechanics, and involvement from the television series' original cast and crew[^ref-2].
+Babylon 5: Into the Fire was a space combat simulator developed by Yosemite Entertainment for [[Sierra On-Line]], based on the science fiction television series *Babylon 5*. Sierra promised real-time, first-person space combat with ships based on the show's digital models and new music by Christopher Franke, and billed series creator J. Michael Straczynski as co-designer[^ref-28].
 
-Development began in 1998[^ref-5] with the goal of creating what Sierra described as a "self-evolving universe" that would allow players to experience the major conflicts of the Babylon 5 timeline[^ref-3]. The game utilized ships based on the television show's original digital models, created in Lightwave 3D but optimized with lower polygon counts for real-time gameplay[^ref-1]. Sierra cited figures of up to 1,000 simultaneous ships in some battles[^ref-1], with over 60 unique ship models from Earth Alliance and alien factions[^ref-3][^ref-5].
+The game was in development by October 1997, when Straczynski wrote that it was "still being developed, and it's too early to get into the details yet"[^ref-29]. It was first shown publicly at E3 in Atlanta in May 1998[^ref-30]. Its release slipped from Christmas 1998[^ref-31] to spring 2000[^ref-32], and in February 1999 the team was moved to Bellevue, Washington[^ref-1][^ref-3].
 
-Tragically, despite being approximately 65% complete[^ref-1][^ref-16], with live-action footage already filmed with the primary cast[^ref-2][^ref-4], the game was cancelled on September 21, 1999[^ref-27][^ref-2][^ref-18] (MobyGames gives the date as 20 September 1999[^ref-25]), as part of Sierra's corporate reorganization—one of four titles IGN reported Sierra dropping as it laid off more than 100 people (Wired put the figure at 105, matching Sierra's announcement as quoted on Usenet)[^ref-16][^ref-17][^ref-24]. The development team was laid off, and the project was shelved just months before its intended late spring 2000 release[^ref-25][^ref-1]. A beta build dated September 1999 surfaced online in 2014, fifteen years after the cancellation[^ref-1].
+Sierra cancelled the game on September 21, 1999[^ref-27][^ref-33], one of four titles dropped in a reorganization that cost 105 jobs[^ref-33][^ref-16][^ref-17][^ref-24]. Live-action scenes with the show's lead actors had already been filmed[^ref-2][^ref-4], and lead programmer Dan Foy described the game as 65 percent complete[^ref-16]. A build dated September 1999 surfaced online in 2014[^ref-1].
 
 > [!info]- Game Info
-> **Developer:** Yosemite Entertainment[^ref-1]
-> **Designer:** Marc Hudgins (head designer), Dan Foy (technical designer), Randy Littlejohn (co-designer)[^ref-26]
+> **Developer:** Yosemite Entertainment[^ref-1]; moved to Bellevue under Sierra Studios in 1999[^ref-3][^ref-33]
+> **Designer:** Marc Hudgins (head designer), Dan Foy (technical designer), Randy Littlejohn (co-designer)[^ref-26]; J. Michael Straczynski (co-designer per Sierra)[^ref-28]
 > **Writers:** Randy Littlejohn, [[Christy Marx]][^ref-2]
 > **Lead Programmer:** Dan Foy[^ref-16]
-> **Publisher:** Sierra Entertainment[^ref-1]
-> **Engine:** Proprietary, with a patent-pending inertial flight mode[^ref-5]
+> **Publisher:** Sierra On-Line (Sierra Studios label)[^ref-36]
+> **Engine:** Sierra's own 3D engine, written for Direct3D[^ref-32]
 > **Platforms:** Windows[^ref-1]
 > **Release Year:** Cancelled (1999)
 > **Series:** Babylon 5
@@ -46,9 +46,9 @@ Tragically, despite being approximately 65% complete[^ref-1][^ref-16], with live
 
 The game was set during a pivotal moment in the Babylon 5 timeline, beginning on the third anniversary of the Interstellar Alliance—two years after the end of Season 5 of the television series and falling chronologically between Babylon 5 and its spin-off series Crusade[^ref-2][^ref-3]. Aside from one brief conflict with the Centauri Republic early in its first year, ISA President John Sheridan had delivered on his promise to keep the peace among its member worlds[^ref-2].
 
-The main storyline placed players after the conclusion of the devastating war against the Shadows, though an in-game simulator would have allowed players to experience combat against Shadow vessels[^ref-4]. Series creator J. Michael Straczynski described the game's ambitious scope: "The game would have allowed players to go through all of the major wars of the B5 universe—the Dilgar War, the Earth/Minbari War, the Shadow War and the Earth Civil War—with a chance of affecting the outcomes and dealing with the temporal stresses caused by that"[^ref-2].
+The main storyline placed players after the conclusion of the devastating war against the Shadows, though an in-game simulator would have allowed players to experience combat against Shadow vessels[^ref-4]. Straczynski told *Computer Gaming World* that he "came up with the basic storyline, which goes back and forth in time"[^ref-35]. After the cancellation he wrote: "The game would have allowed players to go through all of the major wars of the B5 universe—the Dilgar War, the Earth/Minbari War, the Shadow War and the Earth Civil War—with a chance of affecting the outcomes and dealing with the temporal stresses caused by that"[^ref-18].
 
-A 100-page script was developed for the game's narrative sequences[^ref-2]. In single-player, players would fly for the Earth Alliance and "move up through the ranks", while the Minbari, Centauri, Narn and Drazi fighters were reserved for multiplayer[^ref-4][^ref-3]. Alongside the original storyline, some space battles from the television series were to be included as optional historic missions[^ref-3]. The narrative featured the return of major characters from the show, including President John Sheridan, Ambassador Delenn, Michael Garibaldi, and Captain Elizabeth Lochley, all portrayed by their original actors[^ref-2].
+In single-player, players would fly for the Earth Alliance and "move up through the ranks", while the Minbari, Centauri, Narn and Drazi fighters were reserved for multiplayer[^ref-4][^ref-3]. Alongside the original storyline, some space battles from the television series were to be included as optional historic missions[^ref-3]. The narrative featured the return of major characters from the show, including President John Sheridan, Ambassador Delenn, Michael Garibaldi, and Captain Elizabeth Lochley, all portrayed by their original actors[^ref-2].
 
 ## Gameplay
 
@@ -56,48 +56,38 @@ A 100-page script was developed for the game's narrative sequences[^ref-2]. In s
 
 Into the Fire was designed as a real-time, 3D, first-person space combat simulator with what Sierra called a "patent pending inertial flight mode"[^ref-5]. IGN's hands-on preview described an "ultra-realistic physics engine" and noted that "it actually does feel like you're floating around in space"[^ref-3].
 
-The control system featured innovative mechanics such as the ability to lock certain axes while moving, as one forum member recalled from the alpha footage[^ref-6]. Sierra was credited as potentially being "the first company to really get space flight accurate while keeping it fun"[^ref-3]. The game required a 3D accelerator and was optimized for Pentium III processors, with support for resolutions exceeding 1600x1200[^ref-1][^ref-3].
+Sierra said the inertial flight mode would allow a "sideways strafing run and other unique maneuvers"[^ref-28]. IGN wrote that Sierra might be "the first company to really get space flight accurate while keeping it fun"[^ref-3]. The game required a 3D accelerator and was optimized for Pentium III processors, with support for resolutions exceeding 1600x1200[^ref-1][^ref-3].
 
 ### Structure and Progression
 
 Players would progress through a military career structure, rising through the ranks of the Earth Alliance (alien fighters were multiplayer-only)[^ref-4][^ref-3]. The game was designed so that players did not need to be fans of the television series to enjoy the experience[^ref-3]. The structure included:
 
 - **Campaign Mode:** A story-driven experience following the post-series timeline
-- **Historical Missions:** Optional missions recreating space battles from the TV series[^ref-3]; Straczynski later said the game would have let players go through all the major wars of the B5 universe[^ref-2]
+- **Historical Missions:** Optional missions recreating space battles from the TV series[^ref-3]
 - **Simulator Mode:** Practice missions including the opportunity to fight against Shadow ships[^ref-4]
-- **Multiplayer Mode:** A robust online component designed "from day one", according to the official site's FAQ[^ref-4]
+- **Multiplayer Mode:** An online component designed "from day one", according to the official site's FAQ[^ref-4]
 
 ### Ships and Combat
 
-The game featured over 60 combat ships from various factions, including Earth Alliance vessels like the Starfury and Thunderbolt fighters[^ref-1][^ref-5]. Players could also test their skills aboard alien fighters in the multiplayer mode[^ref-5]. One My Abandonware user who tried the leaked alpha described "2 type of fighters slow and fast"[^ref-7].
-
-## Reception
-
-### Contemporary Reviews
-
-As Into the Fire was cancelled before release, it never received final review scores. However, preview coverage was enthusiastic. IGN's hands-on preview praised the space flight mechanics and the project's scope, and a short E3 1999 update reported that the release had slipped to early 2000 after the team was moved to Washington[^ref-3]. The game's multiplayer mode was demonstrated at both E3 1999 and GenCon[^ref-4].
-
-### Modern Assessment
-
-The surviving alpha version has been evaluated by preservationists and fans who have managed to run the incomplete build. The French abandonware site noted that the beta version is "assez capricieuse à faire tourner, mais elle est jouable" (quite finicky to run, but playable)[^ref-1].
+Sierra advertised "over 60 unique ships with up to 1000 ships for epic battles" and more than 100 combat and mission locations[^ref-28]. Players would fly Earth Alliance fighters such as the Starfury and Thunderbolt, or alien fighters in multiplayer[^ref-28].
 
 ## Development
 
 ### Origins
 
-The project originated from a partnership between Sierra and Warner Bros., which Abandonware France says was announced on 27 October 1997[^ref-1]. Abandonware France credits Sierra with originality here: in 1997, when Star Wars and Star Trek adaptations were competing heavily, Sierra took a different path and licensed Babylon 5[^ref-1]. Development of the game began in 1998 under Sierra FX, Yosemite Entertainment and Warner Bros.[^ref-5]
+The project grew out of a partnership between Sierra and Warner Bros.[^ref-1] By mid-October 1997 Straczynski was describing the game as in development, with [[Christy Marx]] involved[^ref-29]. When Sierra put *Space Quest VII* on hold that winter, members of its team moved to a *Babylon 5* space combat game and a separate *Babylon 5* adventure game, then planned for Christmas 1998 and 1999[^ref-31]. *Computer Gaming World* reported that the adventure would use the *Unreal* engine[^ref-35].
 
 ### Production
 
-Development began in earnest in 1998, with the team utilizing the same 3D models created for the television series' special effects, albeit with reduced polygon counts for real-time gameplay[^ref-1]. Series creator J. Michael Straczynski had input on all game elements, ensuring authenticity to the Babylon 5 universe[^ref-1]. The game's 100-page script was written by Randy Littlejohn and [[Christy Marx]], who had written the first-season episode "Grail" of the television series[^ref-1][^ref-2].
+The team used the 3D models made for the television series' special effects, with fewer polygons for real-time play[^ref-1]. The game's 100-page script was written by Randy Littlejohn and Christy Marx, who had written the first-season episode "Grail"[^ref-1][^ref-2].
 
-Sources disagree on who held the lead design role. Sierra's own *InterAction* magazine (Spring 1999) wrote that "The head designer is Marc Hudgins", with Dan Foy as technical designer and Randy Littlejohn as co-designer[^ref-26]. The Babylon 5 Fandom wiki lists Randy Littlejohn as Designer[^ref-2]. Abandonware France says "Le concepteur principal d'Into the Fire était Dan Foy" (the principal designer of Into the Fire was Dan Foy), a longtime Sierra programmer and one of the authors of the SCI engine, "assisted" by Randy Littlejohn and Christy Marx, "qui se chargeaient des scripts intermédiaires" (who handled the intermediate scripts)[^ref-1]. Wired, for its part, describes Foy as the game's lead programmer[^ref-16].
+Sources disagree on who held the lead design role. Sierra's own *InterAction* magazine (Spring 1999) wrote that "The head designer is Marc Hudgins", with Dan Foy as technical designer and Randy Littlejohn as co-designer[^ref-26]. The Babylon 5 Fandom wiki lists Randy Littlejohn as Designer[^ref-2]. Abandonware France says "Le concepteur principal d'Into the Fire était Dan Foy" (the principal designer of Into the Fire was Dan Foy), a longtime Sierra programmer and one of the authors of the SCI engine, "assisted" by Randy Littlejohn and Christy Marx, "qui se chargeaient des scripts intermédiaires" (who handled the intermediate scripts)[^ref-1]. Wired describes Foy as the game's lead programmer[^ref-16]. The crew page on Sierra's official site, preserved by a fan mirror, lists Hudgins as art director, Littlejohn as designer, Foy as a programmer and Marx as consultant and writer[^ref-36].
 
 Jimmy Maher of The Digital Antiquarian says the game was "[c]reated with heavy input from Christy Marx" and that it "got to within a few months of completion, got as far as having the box art prepared" before its cancellation in late 1999[^ref-9]. He quotes its pitch as promising "a brilliant modular refit job on nearly five hours of [television composer] Christopher Franke's music"[^ref-9].
 
-In February 1999, the development team was relocated to Bellevue, Washington as part of broader changes at Sierra[^ref-1][^ref-3]. The FMV (full-motion video) sequences were directed by Janet Greek, featuring a week-long shoot on the standing Babylon 5 sets followed by a three-day blue screen shoot[^ref-2]. Optic Nerve Studios provided the alien makeup effects for the live-action sequences[^ref-2].
+The full-motion video sequences were directed by Janet Greek, with a week-long shoot on the standing Babylon 5 sets followed by a three-day blue screen shoot[^ref-2]. Optic Nerve Studios provided the alien makeup[^ref-2].
 
-By E3 1999, a playable demo was shown that demonstrated the game's potential[^ref-1]. After the cancellation, Wired reported that lead programmer Dan Foy described the game as 65 percent complete, with the engine "pretty much done" but artificial intelligence and some missions still needing work[^ref-16].
+IGN's hands-on preview of May 1999 praised the flight mechanics and the project's scope[^ref-3]. A multiplayer demo was shown at E3 1999 and GenCon[^ref-4].
 
 **Development Credits:**[^ref-1][^ref-2][^ref-16]
 - **Head Designer:** Marc Hudgins[^ref-26]
@@ -105,51 +95,47 @@ By E3 1999, a playable demo was shown that demonstrated the game's potential[^re
 - **Co-designer:** Randy Littlejohn[^ref-26]
 - **Lead Programmer:** Dan Foy
 - **Writers:** Randy Littlejohn, [[Christy Marx]]
+- **Story:** J. Michael Straczynski[^ref-35]
+- **Producers:** Ken Prugh, Byrt Martinez[^ref-36]
 - **Composer:** Christopher Franke, Victor Crews
 - **FMV Director:** Janet Greek
 - **Makeup Effects:** Optic Nerve Studios
 - **3D Models:** Based on Lightwave 3D models from TV series
 
+### Cancellation
+
+Sierra announced a reorganization into three business units on September 21, 1999. It cancelled four titles that, it said, did not meet its "success criteria": *Babylon 5*, *Desert Fighters*, *Pro Pilot Paradise* and *Orcs: Revenge of the Ancient*[^ref-33]. In *Computer Games*, Denny Atkin called *Babylon 5* a "multi-million-dollar project" with significant delays and rising costs, and reported that "Sierra said it couldn't have made a profit on the title"[^ref-37]. Foy told Wired that the engine was "pretty much done" but artificial intelligence and some missions still needed work[^ref-16].
+
 ### Technical Achievements
 
-Sierra's advertising promoted the game's "patent pending inertial flight mode"[^ref-5], and IGN credited Sierra as potentially "the first company to really get space flight accurate while keeping it fun"[^ref-3]. The engine supported resolutions up to 1600x1200[^ref-1][^ref-3]. Sierra cited a figure of 1,000 simultaneous ships for some battles[^ref-1], while IGN's preview described "engagements between hundreds of ships at once"[^ref-3].
+The 3D engine was "of Sierra's own design, written using Direct3D (DirectX 6.x)"[^ref-32]. IGN's preview described "engagements between hundreds of ships at once"[^ref-3].
 
 The game engine incorporated built-in logic to dynamically match Christopher Franke's music to in-game situations and events[^ref-8]. Music themes were designed as modular pieces, mostly around 30 seconds in length, that could be seamlessly combined based on gameplay circumstances[^ref-8].
 
 ### Technical Specifications
 
-**System Requirements:**[^ref-3]
+**System Requirements (Sierra's FAQ, August 1999):**[^ref-32]
+- **Processor:** Development versions ran on a Pentium II 233; optimized for Pentium III and Athlon
 - **3D Accelerator:** Required
-- **Processor:** Optimized for Pentium III
-- **Resolution:** Support up to 1600x1200+
-- **Media:** CD-ROM
-
-**Game Features:**[^ref-1][^ref-5]
-- **Ships:** 60+ unique models
-- **Battle Scale:** Up to 1,000 simultaneous ships
-- **3D Modeling:** Lightwave 3D (based on TV series models)
-
-### Cut Content
-
-The entire game represents cut content, as it was cancelled before completion. According to Dan Foy, artificial intelligence and some missions still needed work at the time of cancellation[^ref-16]. Footage of the surviving alpha shows models of the major Babylon 5 ships, but no Shadow vessels[^ref-6].
+- **Resolution:** Up to 1600x1200
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| E3 Demo | May 1999 | Windows | Multiplayer demonstration[^ref-4] |
-| Alpha/Beta | September 1999 | Windows | 65% complete when cancelled[^ref-1][^ref-16] |
-| Leaked Alpha | Autumn 2014 | Windows | Surfaced on The Iso Zone[^ref-1][^ref-5] |
+| E3 showing | May 1998 | Windows | First public showing[^ref-30] |
+| E3 demo | May 1999 | Windows | Multiplayer demonstration[^ref-4] |
+| Unfinished build | September 1999 | Windows | Leaked online in autumn 2014[^ref-1][^ref-5] |
 
 ### Technical Issues
 
-The surviving alpha can be difficult to run on modern systems. One My Abandonware user reported that the ISO file was empty[^ref-7]. Abandonware France nonetheless calls the beta finicky to run but playable, and notes that other ships can be flown by editing the B5.INI file[^ref-1].
+Abandonware France says the leaked build "semble assez capricieuse à faire tourner, mais elle est jouable" (seems quite finicky to run, but is playable), and notes that other ships can be flown by editing the B5.INI file[^ref-1].
 
 ### Easter Eggs and Trivia
 
 - Promotional merchandise was produced including a prototype flip box, poster, 3D lenticular mouse pad, wristwatch, and magnet[^ref-5]
 - Only five copies of the complete Christopher Franke soundtrack CD were reportedly issued[^ref-8]
-- Two tracks of Christopher Franke's game music were included on a separate music disc with "The Official Guide to Babylon 5" CD-ROM, the first product of the Sierra–Warner Bros. deal, described by Abandonware France as released shortly after the October 1997 announcement, though Springbringer dates it to 1998[^ref-1][^ref-5]; a 1997 Sierra promotional music CD, subtitled "Space Simulation Preview", also carried two previously unreleased themes from the game[^ref-21]
+- Two tracks written for the game were released: Sierra's *Official Guide to Babylon 5* CD-ROM (November 17, 1997) came with *The Best of Babylon 5*, a music CD with the two tracks and a trailer for the game[^ref-30]. Discogs notes that the disc was also given away with Sierra purchases[^ref-21]
 - Actress Suanne Braun, credited as D'Bok[^ref-2], described the unusual experience of being in full Narn makeup with thick contact lenses and not recognizing herself in the mirror[^ref-10]
 
 ## Cast
@@ -167,40 +153,28 @@ The surviving alpha can be difficult to run on modern systems. One My Abandonwar
 | President Luchenko | Beata Pozniak |
 | D'Bok | Suanne Braun |
 
-Four series leads—Bruce Boxleitner, Jerry Doyle, Mira Furlan and Tracy Scoggins—reprised their roles, per a 1 April 1999 post by J. Michael Straczynski and Sierra's partial cast list, alongside veteran B5 character players such as Wayne Alexander in new roles[^ref-2]. The FMV sequences were shot over a week on the standing Babylon 5 sets, plus a three-day blue screen shoot[^ref-2].
+Four series leads—Bruce Boxleitner, Jerry Doyle, Mira Furlan and Tracy Scoggins—reprised their roles, per a 1 April 1999 post by J. Michael Straczynski and Sierra's partial cast list, alongside veteran B5 character players such as Wayne Alexander in new roles[^ref-2].
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-Into the Fire never reached commercial release, representing a significant financial loss for Sierra. Following the cancellation, Abandonware France says four unnamed publishers came forward to take over the project[^ref-1]. Wired quoted Dave Williamson, Sierra's senior vice president of business development: "There are four companies who have shown interest in purchasing B5. We are now in discussions with all of them"[^ref-16]. Negotiations occurred with Codemasters, but nothing materialized[^ref-1]. Giant Bomb's wiki adds that a few of the developers set up their own company, Sector 14 Studios, and almost put together a deal to rework the game as an Xbox launch title[^ref-15]. Sector 14's CEO, Richard Brewer, thanked Mike Abrash for helping the studio "get in touch with the X-box team at Microsoft"[^ref-19]. On October 5, 2000, a Wing Commander fan forum reprinted Brewer's message to FirstOnes.com announcing that the effort to finish the game had failed: "It is not due to problems with Sector 14 Studios, nor is it due to lack of interest by publishers, or lack of funding, but rather the current holder of the materials recently informed us they were no longer interested in selling the game assets. Appeals to the highest levels of management at Havas in France were not able to change their stance"[^ref-19]. GameSpot's report of the announcement says the same, naming Sierra as the party no longer interested in selling the assets[^ref-20]. Giant Bomb adds that Sierra's owner Havas was at first unwilling to sell the rights and that a fan campaign came too late for the Xbox launch[^ref-15]; Brewer's statement does not mention a change of heart and says Havas did not change its stance, so this Giant Bomb clause is unconfirmed by Sector 14's own account. A 2014 forum post claims, unverified, that Sierra cancelled the game to move funds to a WWF tie-in game[^ref-6].
-
-### Collections
-
-The game was never released in any collection. The only publicly available version is the leaked alpha that surfaced in 2014, preserved by abandonware communities[^ref-1][^ref-5].
+Into the Fire was never released. Following the cancellation, Abandonware France says four unnamed publishers came forward to take over the project[^ref-1]. Wired quoted Dave Williamson, Sierra's senior vice president of business development: "There are four companies who have shown interest in purchasing B5. We are now in discussions with all of them"[^ref-16]. Negotiations occurred with Codemasters, but nothing materialized[^ref-1]. Giant Bomb's wiki adds that a few of the developers set up their own company, Sector 14 Studios, and almost put together a deal to rework the game as an Xbox launch title[^ref-15]. Sector 14's CEO, Richard Brewer, thanked Mike Abrash for helping the studio "get in touch with the X-box team at Microsoft"[^ref-19]. On October 5, 2000, a Wing Commander fan forum reprinted Brewer's message to FirstOnes.com announcing that the effort to finish the game had failed: "It is not due to problems with Sector 14 Studios, nor is it due to lack of interest by publishers, or lack of funding, but rather the current holder of the materials recently informed us they were no longer interested in selling the game assets. Appeals to the highest levels of management at Havas in France were not able to change their stance"[^ref-19]. GameSpot's report of the announcement says the same, naming Sierra as the party no longer interested in selling the assets[^ref-20]. Giant Bomb adds that Sierra's owner Havas was at first unwilling to sell the rights and that a fan campaign came too late for the Xbox launch[^ref-15]; Brewer's statement does not mention a change of heart and says Havas did not change its stance, so this Giant Bomb clause is unconfirmed by Sector 14's own account.
 
 ### Fan Projects
 
-Fans have pointed to "Babylon Project," a fan-based mod for FreeSpace that was later released as a standalone free game with the FreeSpace SCP (Source Code Project), as an alternative[^ref-7]. "Babylon 5: I've Found Her" is a freeware space combat simulator by Space Dream Factory set in the Babylon 5 universe[^ref-22]; IndieDB lists its prequel campaign "Danger & Opportunity" as released in 2003 and says the team and its projects later fell apart[^ref-23]. A 2014 forum poster recalled it as a fan-made game[^ref-6].
-
-### Related Publications
-
-- **The Official Guide to Babylon 5 (CD-ROM; Abandonware France says shortly after the October 1997 announcement, Springbringer says 1998):** Its companion music disc included two tracks of Christopher Franke's music composed for Into the Fire[^ref-1][^ref-5]. Separately, Discogs documents a 1997 Sierra promotional CD, "The Best Of Babylon 5" ("Space Simulation Preview"), with two previously unreleased themes from the unreleased game; its notes say it was a teaser given with Sierra purchases[^ref-21]
-- **Promotional Materials:** Prototype flip box, poster, 3D lenticular mouse pad, wristwatch, and magnet were produced[^ref-5]
-- **Soundtrack CD:** A full soundtrack was produced with five tracks (each approximately 11 minutes 20 seconds), but only five copies were reportedly issued[^ref-8]
+*The Babylon Project* is a free fan-made space combat simulation built on the *FreeSpace 2* engine[^ref-30]. "Babylon 5: I've Found Her" is a freeware space combat simulator by Space Dream Factory set in the Babylon 5 universe[^ref-22]; IndieDB lists its prequel campaign "Danger & Opportunity" as released in 2003 and says the team and its projects later fell apart[^ref-23].
 
 ### Critical Perspective
 
 Jimmy Maher of The Digital Antiquarian calls Into the Fire "the most high-profile of the cancellations" among the space sims that died as the genre faded at the end of the 1990s[^ref-9]. It had the series' creator, composer and principal cast behind it[^ref-1][^ref-2].
 
-The cancellation came at a particularly unfortunate moment—the game was demonstrably playable and impressive at E3 1999, yet fell victim to Sierra's broader corporate troubles just months later[^ref-4][^ref-17]. As one forum commenter bitterly noted: "It's an absolute travesty that this was cancelled back then—I never forgave Sierra, who, I'm extremely glad to say went bust about 2 years later"[^ref-6].
-
 ## Downloads
 
-Into the Fire was never released or sold. An unfinished alpha leaked online in 2014[^ref-1], and its unreleased soundtrack has also circulated[^ref-8]; SierraVault does not link to either.
+Into the Fire was never released or sold. An unfinished alpha leaked online in 2014[^ref-1], and its unreleased soundtrack has also circulated[^ref-8]; no download is linked here.
 
 **Related Fan Games**
-- Babylon Project (FreeSpace mod/standalone) - Free alternative[^ref-7]
+- The Babylon Project (free, FreeSpace 2 engine)[^ref-30]
 
 ## See Also
 
@@ -217,9 +191,7 @@ Into the Fire was never released or sold. An unfinished alpha leaked online in 2
 [^ref-3]: [IGN – Babylon 5: Into the Fire Preview (May 15, 1999)](https://www.ign.com/articles/1999/05/15/babylon-5-into-the-fire) – hands-on impressions, technical specifications, release date information
 [^ref-4]: [Unseen64 – Babylon 5: Into the Fire (Cancelled)](https://www.unseen64.net/2010/11/12/babylon-5-into-the-fire-pc-cancelled/) – cancellation details, E3/GenCon demonstrations, multiplayer information
 [^ref-5]: [Springbringer – Babylon 5: Into the Fire Blog](https://www.springbringer.com/web/fantasya/blog1.html) – promotional materials, alpha release information, Christopher Franke music details
-[^ref-6]: [Frontier Forums – Babylon 5: Into the Fire Discussion](https://forums.frontier.co.uk/threads/babylon-5-into-the-fire-abandoned-1999-space-game.61329/) – fan recollections, voice recording details, cast information
-[^ref-7]: My Abandonware – Babylon 5: Into the Fire (game page, myabandonware.com; read 2026-10-27; not linked because the page hosts the leaked alpha) – user ratings and user comments ("slow and fast" fighters, empty ISO, Babylon Project recommendation)
-[^ref-8]: X-Bomber – "Games - Babylon 5 Into the Fire" (Piers Bell, xbomber.com, 2020; read 2026-10-27; not linked because the page hosts the leaked soundtrack) – modular 30-second music themes, five-track soundtrack CD, "only 5 copies"
+[^ref-8]: X-Bomber – "Games - Babylon 5 Into the Fire" (Piers Bell, xbomber.com, 2020; not linked because the page hosts the leaked soundtrack) – modular 30-second music themes, five-track soundtrack CD, "only 5 copies"
 [^ref-9]: [The Digital Antiquarian – The Space Sim's Last Hurrah (Jimmy Maher, 7 Nov 2025)](https://www.filfre.net/2025/11/the-space-sims-last-hurrah/) – "the most high-profile of the cancellations"
 [^ref-10]: [B5TV Forums – Into the Fire Discussion](https://www.b5tv.com/threads/into-the-fire-aborted-video-game.42560/) – Suanne Braun (spelled "Brown" in the thread) on the Narn makeup, completion status
 [^ref-15]: [Giant Bomb – Babylon 5: Into the Fire](https://www.giantbomb.com/babylon-5-into-the-fire/3030-38000/) ([Wayback copy, 23 Nov 2022](http://web.archive.org/web/20221123093848/https://www.giantbomb.com/babylon-5-into-the-fire/3030-38000/)) – wiki overview: move to Bellevue, Sector 14 Studios' Xbox revival attempt, Havas and the rights
@@ -232,6 +204,14 @@ Into the Fire was never released or sold. An unfinished alpha leaked online in 2
 [^ref-22]: [LinuxLinks – Babylon 5: I've Found Her (14 Dec 2017)](https://www.linuxlinks.com/babylon5ivefoundher/) – freeware space combat simulator by Space Dream Factory
 [^ref-23]: [IndieDB – Space Dream Factory](https://www.indiedb.com/company/space-dream-factory) – "Danger & Opportunity" listed as released 2003; the team later fell apart
 [^ref-24]: [alt.babylon5.uk – "B5 game DEAD!" (22 Sep 1999)](https://groups.google.com/g/alt.babylon5.uk/c/2atrocFoKUU) – Usenet quote of Sierra's announcement: Babylon 5 among cancelled titles, loss of 105 jobs
-[^ref-25]: [MobyGames – Babylon 5: Into the Fire](https://www.mobygames.com/game/263647/babylon-5-into-the-fire/) – game description states it "was cancelled on 20 September 1999"
 [^ref-26]: [InterAction, Spring 1999 (Internet Archive)](https://archive.org/details/038_interaction_volume_12_number_1_spring_1999) – Sierra's magazine on the game's creative team: head designer, technical designer, co-designer and writers
 [^ref-27]: [Sierra Studios – Babylon 5: Into the Fire Cancelled (September 23, 1999, archived)](https://web.archive.org/web/19991012141423/http://sierrastudios.com:80/games/babylon5/index.html) – "was cancelled Tuesday as part of a company-wide restructuring effort"
+[^ref-28]: [Sierra Studios – Babylon 5 combat simulator features (Wayback, Aug 27, 1999)](https://web.archive.org/web/19990827034411/http://www.sierrastudios.com:80/games/babylon5/sim/sim_fea.html) – "Over 60 unique ships with up to 1000 ships for epic battles"; "Co-designed by TV show creator J.M. Straczynski"; inertial flight mode; over 100 locations
+[^ref-29]: [J. Michael Straczynski – b5jms archive, October 12, 1997](https://lists.fsl.cs.sunysb.edu/pipermail/b5jms/1997-October/002239.html) – "The other game is still being developed ... Christy Marx is involved, though"
+[^ref-30]: [The Lurker's Guide to Babylon 5 – Products](http://www.midwinter.com/lurk/resources/products.html) – first shown May 29, 1998 at E3 in Atlanta; Official Guide released November 17, 1997, with a music CD including two tracks for the game; fan games
+[^ref-31]: [GameSpot – Space Quest Fan Fights Sierra (Wayback)](https://web.archive.org/web/20211213040409/https://www.gamespot.com/articles/space-quest-fan-fights-sierra/1100-2462412/) – Space Quest VII staff moved to Babylon 5 space combat and adventure games, planned for Christmas 1998 and 1999
+[^ref-32]: [Sierra Studios – Babylon 5 combat simulator official FAQ (Wayback, Aug 27, 1999)](https://web.archive.org/web/19990827032321/http://www.sierrastudios.com:80/games/babylon5/sim/sim_faq.html) – Sierra's own Direct3D engine, hardware, "slated for a Spring 2000 release"
+[^ref-33]: [GameSpot – Sierra Reorgs (September 21, 1999)](https://www.gamespot.com/articles/sierra-reorgs/1100-2450153/) – four titles cancelled for not meeting "success criteria"; 105 jobs; "Sierra Studio's Babylon 5"
+[^ref-35]: *Computer Gaming World* no. 175, February 1999 – preview and Straczynski interview: "I came up with the basic storyline"; follow-up adventure "based on the Unreal engine"
+[^ref-36]: [FirstOnes.com mirror of Sierra's Babylon 5 site – development crew (Wayback, Sep 3, 2000)](https://web.archive.org/web/20000903030848/http://www.firstones.com:80/b5games/sim/sim_development_crew.html) – crew list with roles; "©1998-1999 Sierra Studios, a division of Sierra On-Line, Inc."
+[^ref-37]: *Computer Games* no. 109, December 1999 – Denny Atkin, "When Good Games Die": multi-million-dollar project, delays, "Sierra said it couldn't have made a profit on the title"
