@@ -10,7 +10,7 @@ series: NASCAR Racing
 engine: NASCAR Racing 3 Engine
 protagonist: Player-created driver
 sierra_lineage: Sierra Label (Papyrus)
-last_updated: '2026-12-21'
+last_updated: '2026-12-27'
 description: NASCAR Legends is a 1999 Windows racing simulation by Papyrus Design
   Group, published by Sierra Sports, that recreates the 1970 NASCAR Grand National
   season on the NASCAR Racing 3 engine.
@@ -18,13 +18,13 @@ tags: [1990s, nascar-racing, racing, sierra]
 ---
 # NASCAR Legends
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
-NASCAR Legends is a racing simulation developed by [[Papyrus Design Group]] and published by [[Sierra On-Line]] under its Sierra Sports label for Windows in late 1999.[^ref-1][^ref-2] Sources disagree on the exact day: Wikipedia and PriceCharting give November 22, 1999, IGN and LaunchBox give November 20, 1999, and Metacritic lists October 31, 1999.[^ref-1][^ref-7][^ref-4][^ref-13][^ref-15] A Papyrus press release dated October 18, 1999 said the game "will be available in early November," which is an expectation rather than a ship date.[^ref-22] GameSpot called the game "an homage to the 1970 NASCAR season," and it recreates the drivers, cars and venues of the 1970 NASCAR Grand National Series.[^ref-1][^ref-3][^ref-25] It uses the same engine as NASCAR Racing 3.[^ref-1][^ref-4][^ref-5]
+NASCAR Legends is a racing simulation developed by [[Papyrus Design Group]] and published by [[Sierra On-Line]] under its Sierra Sports label for Windows in late 1999.[^ref-1][^ref-2] Papyrus announced on November 22, 1999 that it was "now on the shelves," the first 50,000 copies including a die-cast Ford Torino or Plymouth Superbird.[^ref-31] Wikipedia and PriceCharting also give November 22; IGN and LaunchBox give November 20, and Metacritic lists October 31.[^ref-1][^ref-7][^ref-4][^ref-13][^ref-15] A Papyrus press release dated October 18, 1999 said the game "will be available in early November," which is an expectation rather than a ship date.[^ref-22] GameSpot called the game "an homage to the 1970 NASCAR season," and it recreates the drivers, cars and venues of the 1970 NASCAR Grand National Series.[^ref-1][^ref-3][^ref-25] It uses the same engine as NASCAR Racing 3.[^ref-1][^ref-4][^ref-5]
 
-The game features 42 drivers from the 1970 season and 16 of that year's tracks.[^ref-3][^ref-5] Wikipedia counts 48 real events in the 1970 season, while GameSpot's review gives 49.[^ref-1][^ref-3][^ref-18] Players can drive the Plymouth Superbird, Dodge Daytona, Ford Torino or a Mercury Cyclone, and MobyGames notes that each of the four cars has "a different look and feel."[^ref-3][^ref-6][^ref-23][^ref-24] The racing rules follow the period: there is no pit road speed limit and no restrictor plates.[^ref-5][^ref-24]
+GameSpot counts 42 drivers in the game; Papyrus's own FAQ says 20 are "official NASCAR drivers," among them Richard Petty, David Pearson and Bobby Allison.[^ref-3][^ref-32] It has 16 tracks, two of which, Texas World and Ontario, were not raced in 1970 but were added "because of their historical significance and popularity."[^ref-5][^ref-32] The real season had 49 races, but no driver could enter more than 48, because each ran in only one of the two qualifying races at Daytona.[^ref-33] Players can drive the Plymouth Superbird, Dodge Daytona, Ford Torino or a Mercury Cyclone, and MobyGames notes that each of the four cars has "a different look and feel."[^ref-3][^ref-6][^ref-23][^ref-24] The racing rules follow the period: there is no pit road speed limit and no restrictor plates.[^ref-5][^ref-24]
 
 NASCAR Legends was well reviewed on release. GameSpot gave it 9/10 and IGN 8.9/10.[^ref-3][^ref-4] Critics praised its recreation of the 1970 season. GameSpot and GameGenie.com both suggested it might have worked better as an add-on to NASCAR Racing 3 than as a standalone product.[^ref-3][^ref-5]
 
@@ -43,7 +43,7 @@ NASCAR Legends was well reviewed on release. GameSpot gave it 9/10 and IGN 8.9/1
 
 NASCAR Legends has no narrative story mode. It is a historical simulation of the 1970 NASCAR Grand National Series season.[^ref-1][^ref-3] According to GameSpot, it includes online bios of the drivers and a detailed history of the 1970 season, with anecdotes and comments from some of the drivers.[^ref-3]
 
-The 1970 season featured the winged "aero" cars, the Plymouth Superbird and Dodge Daytona, with their protruding nose cones and high-mounted rear wings.[^ref-14] In the game they race alongside the Ford Torino and a Mercury Cyclone.[^ref-23][^ref-24][^ref-28] NASCAR banned all four winged "aero" cars (from Dodge, Ford, Mercury and Plymouth) by the end of 1970.[^ref-21] Players race as, or against, 42 drivers from that season, and IGN notes that any driver's name can be changed to the player's own.[^ref-3][^ref-4]
+The 1970 season featured the winged "aero" cars, the Plymouth Superbird and Dodge Daytona, with their protruding nose cones and high-mounted rear wings.[^ref-14] In the game they race alongside the Ford Torino and a Mercury Cyclone.[^ref-23][^ref-24][^ref-28] NASCAR banned all four winged "aero" cars (from Dodge, Ford, Mercury and Plymouth) by the end of 1970.[^ref-21] Players race as, or against, drivers from that season, and IGN notes that any driver's name can be changed to the player's own.[^ref-3][^ref-4]
 
 GameGenie.com noted that the game follows the rules of 1970, so there is no pit road speed limit and no restrictor plates.[^ref-5]
 
@@ -65,7 +65,7 @@ GameGenie.com noted that there is no career mode spanning several seasons, and 1
 
 ### Tracks and Venues
 
-The game features 16 tracks from the 1970 season.[^ref-3][^ref-5][^ref-25] A pre-release preview listed Alabama, Atlanta, Bowman-Gray, Bristol, Charlotte, Darlington, Greenville-Pickens, Martinsville, Michigan, North Carolina, North Wilkesboro, Ontario, Richmond Fairgrounds, Riverside, Texas World and Thompson.[^ref-24] They include:
+The game features 16 tracks, 14 of them from the 1970 season.[^ref-3][^ref-5][^ref-32] A pre-release preview listed Alabama, Atlanta, Bowman-Gray, Bristol, Charlotte, Darlington, Greenville-Pickens, Martinsville, Michigan, North Carolina, North Wilkesboro, Ontario, Richmond Fairgrounds, Riverside, Texas World and Thompson.[^ref-24] They include:
 
 - Riverside, a nine-turn road course[^ref-3][^ref-5]
 - Ontario, a defunct track. According to MobyGames, it wasn't raced on until 1971.[^ref-5][^ref-6] Wikipedia lists the track's NASCAR Cup race (the Los Angeles Times 500) as first held in 1971, and the speedway itself opened in August 1970.[^ref-19]
@@ -158,20 +158,19 @@ The game supports force-feedback steering wheels.[^ref-3][^ref-6] GameSpot noted
 
 **Media:**
 - **Format:** CD-ROM[^ref-6]
-- **Players:** 1–20[^ref-2]
-- **Retail Price:** $49.95 at launch[^ref-5][^ref-22]
+- **Players:** 1–20 according to GameSpot; Papyrus said a fast host "may be able to host 20 or more"[^ref-2][^ref-32]
+- **Retail Price:** $49.95 at launch[^ref-5][^ref-22] ($49.99 in Papyrus's FAQ[^ref-32])
 
 ### Cut Content
 
-Several tracks from the real 1970 NASCAR season are missing from the game. The most notable is Daytona International Speedway, reportedly left out because of licensing issues.[^ref-3][^ref-4] Hickory and the Smokey Mountain Speedway are also absent, along with many lesser-known venues.[^ref-3] Sources differ on the size of the real 1970 schedule: Wikipedia gives 48 events, GameSpot 49.[^ref-1][^ref-3]
+Several tracks from the real 1970 NASCAR season are missing from the game. The most notable is Daytona International Speedway, reportedly left out because of licensing issues.[^ref-3][^ref-4] Hickory and the Smokey Mountain Speedway are also absent, along with many lesser-known venues.[^ref-3] The real 1970 schedule is given as 48 events by Wikipedia and 49 by GameSpot; the game's manual explains that there were 49 races but a limit of 48 for any one driver.[^ref-1][^ref-3][^ref-33]
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | November 1999 (exact day disputed) | Windows | Initial release[^ref-1][^ref-2][^ref-4] |
-| 1.0.2.4 (per My Abandonware) | Unknown | Windows | Patch listed by My Abandonware[^ref-8] |
-| v1.2.0.4 (Race Sim Central listing title) | Unknown | Windows | Patch listed by Race Sim Central[^ref-27] |
+| 1.0.0.0 | November 22, 1999 | Windows | Initial release[^ref-31][^ref-34] |
+| 1.2.0.4 | April 20, 2000 | Windows | Patch; its readme is dated April 4, 2000. Fixes crashes and championship bugs, adds cloudy weather and three-wide spotter calls, and cannot race online against the original version[^ref-34][^ref-35] |
 
 Race Sim Central and the Sierra Help Pages both describe the patch as updating the game to version 1.2.0.4; My Abandonware labels its copy 1.0.2.4.[^ref-27][^ref-30][^ref-8]
 
@@ -187,7 +186,7 @@ Race Sim Central and the Sierra Help Pages both describe the patch as updating t
 
 **Recommended Solutions** (user reports):[^ref-8]
 - Use the nGlide 3dfx emulator and select 3dfx in the game's options
-- Community user 'Benny' reported: "For best results on win10 you must use nglide 3dfx emulator and of course select 3dfx in the game"
+- One user reported: "For best results on win10 you must use nglide 3dfx emulator and of course select 3dfx in the game"
 - With proper configuration: "The game never looked this great back in the days"
 
 ### Easter Eggs and Trivia
@@ -265,3 +264,8 @@ Players on abandonware sites still post compatibility advice and rate the game h
 [^ref-28]: [Computer Gaming World, issue 188 (March 2000), p. 133 – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_188) – Brett Todd, "Doing the Time Warp, NASCAR-Style": 3½ stars, add-on verdict, control and crash problems, Mercury Cyclone caption
 [^ref-29]: [MobyGames – NASCAR Legends critic reviews](https://www.mobygames.com/game/1668/nascar-legends/reviews/) – eight critic scores, 69% average; player average 2.0/5 from 1 rating
 [^ref-30]: [Sierra Help Pages – NASCAR Racing updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/NASCARRacingUpdates.html) – NASCAR Legends patch nl_1204, "will update Nascar Legends to version 1.2.0.4"
+[^ref-31]: [Papyrus news page (Wayback, March 4, 2000)](https://web.archive.org/web/20000304161433/http://www.papy.com/n3_release_main/main1.html) – "11/22/99: NASCAR Legends is now on the shelves! The first 50,000 units include a limited edition Papyrus 1970 diecast car"
+[^ref-32]: [Papyrus – NASCAR Legends FAQ (Wayback, December 11, 2000)](https://web.archive.org/web/20001211044500/http://www.papy.com/new_nl/nl_faq.html) – 16 tracks, 20 official drivers, Texas World and Ontario added, $49.99, multiplayer hosting
+[^ref-33]: [NASCAR Legends instruction manual, Internet Archive](https://archive.org/details/nascar-legends-instruction-manual) – "There would be forty-nine races in all, but no driver would be able to compete in more than forty-eight"; full credits
+[^ref-34]: [Papyrus – NASCAR Legends patch readme, version 1.2.0.4, April 4, 2000 (Wayback)](https://web.archive.org/web/20000816004815id_/http://www.papy.com/downloads/readme12-nl.txt) – fixes, additions, incompatible with release version 1.0.0.0
+[^ref-35]: [Papyrus news archive (Wayback, November 5, 2001)](https://web.archive.org/web/20011105010412/http://www.papy.com/html/news_old.htm) – "04/20/2000 NASCAR Racing 3 and NASCAR Legends Patches are now available"
