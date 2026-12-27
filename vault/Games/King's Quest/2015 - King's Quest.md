@@ -258,7 +258,7 @@ This game is not available on GOG[^ref-7].
 [^ref-34]: [PlayStation LifeStyle – King's Quest Chapter 5 and Complete Collection retail release, October 14, 2016](https://www.playstationlifestyle.net/2016/10/14/kings-quest-chapter-5-complete-retail-collection-release-october-25) – disc edition for PS4, Xbox One and Xbox 360
 [^ref-35]: [Xbox Wire – King's Quest Chapter 5: The Good Knight Is Now Available for Xbox, October 25, 2016](https://news.xbox.com/en-us/2016/10/25/kings-quest-chapter-5-the-good-knight-is-now-available-for-xbox/) – Complete Collection sold for Xbox One and Xbox 360
 [^ref-36]: Adventure Gamers – GDC 2016 demo of King's Quest: Chapter 3 with Matt Korba – "We're kind of playing with the King's Quest II stuff" (cited as text only)
-[^ref-37]: [MobyGames – King's Quest: Chapter I credits](https://www.mobygames.com/game/74032/kings-quest-2015-the-odd-gentlemen/credits/) – voice cast and roles
+[^ref-37]: [MobyGames – King's Quest: Chapter I credits](https://www.mobygames.com/game/74032/kings-quest-chapter-i-a-knight-to-remember/credits/) – voice cast and roles
 [^ref-38]: [Activision Blog – King's Quest: Rubble Without a Cause Is Available Now, December 15, 2015](https://blog.activision.com/more-games/archives/kings-quest-rubble-without-a-cause-is-available-now) – Xbox One, Xbox 360, PS3, PS4 and PC
 [^ref-39]: [Dernières Nouvelles d'Alsace – "King's Quest": ce qu'en dit Matt Korba, July 11, 2015](https://www.dna.fr/loisirs/2015/07/11/king-s-quest-ce-qu-en-dit-matt-korba) – interview, in French
 [^ref-40]: [Game Informer – Ken Williams interview, January 2, 2015](https://gameinformer.com/b/features/archive/2015/01/02/ken-williams-interview-kings-quest-sierra-game-informer.aspx)

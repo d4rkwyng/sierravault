@@ -92,7 +92,7 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 | [[Assemble Entertainment]] | 2016 (Wiesbaden, Germany) | Stefan Marcinek (Kalypso Media co-founder) | Active | LSL: Wet Dreams Don't Dry (2018), Wet Dreams Dry Twice (2020)[^ref-45][^ref-46] |
 | Société Pollene | — | — | — | Gobliiins 4 (2009)[^ref-47] |
 | [[Schnibble Productions]] | — | [[Pierre Gilhodes]] (Coktel alumnus) | Active | GOBLiiiNS5 (2023), GOBLiiNS6 (2026)[^ref-48][^ref-49] |
-| [[Sunlight Games]] | 2008 (Cologne, Germany) | — | — | Gold Rush! Classic (2014 re-release), Gold Rush! Anniversary (2014), Gold Rush! 2 (2017)[^ref-120] |
+| [[Sunlight Games - KISS ltd\|Sunlight Games]] | 2008 (Cologne, Germany) | — | — | Gold Rush! Classic (2014 re-release), Gold Rush! Anniversary (2014), Gold Rush! 2 (2017)[^ref-120] |
 | [[Blackbird Interactive]] | 2007 per the studio's 2015 site; 2010 per its current site, MobyGames and Rob Cunningham[^ref-100][^ref-121][^ref-101][^ref-102] | Former Relic and EA Canada staff | Active | Homeworld: Deserts of Kharak (2016), Homeworld 3, Hardspace: Shipbreaker[^ref-50] |
 
 ## Fan / community studios (Sierra remakes and spiritual successors)
