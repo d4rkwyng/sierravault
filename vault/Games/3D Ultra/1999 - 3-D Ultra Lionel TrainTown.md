@@ -9,8 +9,8 @@ platforms: [Windows]
 series: 3D Ultra
 engine: Unknown
 protagonist: N/A
-sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+sierra_lineage: Sierra Label (Dynamix)
+last_updated: '2026-12-27'
 composer: [Christopher Stevens]
 description: 3D Ultra Lionel Traintown is a third-person railroading puzzle game developed
   by Dynamix and published by Sierra Attractions for Windows PC in 1999.
@@ -19,7 +19,7 @@ last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3D Ultra Lionel Traintown
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -37,7 +37,7 @@ The game won Family Entertainment Title of the Year (personal computer category)
 > **Release Year:** 1999
 > **Series:** 3D Ultra
 > **Protagonist:** N/A (Player-controlled trains)
-> **Sierra Lineage:** Core Sierra (Sierra Attractions label)
+> **Sierra Lineage:** Sierra Label (Dynamix)
 
 ## Story Summary
 
@@ -149,8 +149,8 @@ The game used commercial sound effect libraries, including Hollywood Edge and So
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | August 31, 1999 | Windows | Initial release (Metacritic date; GameFAQs also lists August 31, 1999; Wikipedia gives September 20, 1999)[^ref-7][^ref-27][^ref-1] |
-| 1.1 | Unknown | Windows | Patch needed for the NoFuel cheat code[^ref-8] |
-| Deluxe | September 30, 2000 | Windows | Separate enhanced release with 50 new missions and a track creation system[^ref-1][^ref-6] |
+| 1.1 | By October 2000 | Windows | Patch that "updates the original TrainTown with several new features"[^ref-29]; needed for the NoFuel cheat code[^ref-8] |
+| Deluxe | September 30, 2000 | Windows | Separate enhanced release with more jobs, new worlds and an improved track editor[^ref-1][^ref-30] |
 
 ### Technical Issues
 
@@ -183,7 +183,7 @@ The game was released under the Sierra Attractions casual gaming label, announce
 
 ### Sequels and Related Games
 
-The Deluxe version, released in 2000, was an enhanced release adding 50 new missions and a new track creation system[^ref-6]. Review Corner's children's software review of the Deluxe edition describes 80+ puzzles, three new train worlds for a total of ten, and a newly designed track layout system[^ref-28]. Lionel later licensed other train games, including Lionel Trains: On Track for the Nintendo DS[^ref-1].
+The Deluxe version, released in 2000, was an enhanced release. The D.I.C.E. database credits it with 50 new missions and a new track creation system[^ref-6], but Sierra's website counted "12 all new puzzle jobs" and a "greatly enhanced" editor[^ref-30]; the original already had one[^ref-22]. Review Corner's children's software review of the Deluxe edition describes 80+ puzzles, three new train worlds for a total of ten, and a newly designed track layout system[^ref-28]. Lionel later licensed other train games, including Lionel Trains: On Track for the Nintendo DS[^ref-1].
 
 ### Critical Perspective
 
@@ -247,3 +247,5 @@ The Deluxe version, released in 2000, was an enhanced release adding 50 new miss
 [^ref-26]: [IGN – 3-D Three (Wayback Machine)](https://web.archive.org/web/20240629193048/https://www.ign.com/articles/1999/09/21/3-d-three) – September 1999 announcement with Radio Control Racers and Cool Pool, ~$19.95 price
 [^ref-27]: [GameFAQs – 3D Ultra Lionel Traintown](https://gamefaqs.gamespot.com/pc/196509-3d-ultra-lionel-traintown) – release August 31, 1999; developer Dynamix; box description of more than 70 assignments from Caboose Washer to Whistle Blower
 [^ref-28]: [Review Corner – 3D Ultra Lionel Train Town Deluxe (Wayback Machine)](https://web.archive.org/web/20060219081156/http://reviewcorner.com/software/3dultralioneldlx.html) – children's software review of the Deluxe edition; 80+ puzzles, 3 new train worlds (10 in total), newly designed track layout system
+[^ref-29]: [Sierra – Lionel TrainTown downloads (Wayback, October 2000)](https://web.archive.org/web/20001019013213/http://gregor.sierra.com/3dultra/traintown/downloads.html) – version 1.1 patch for the original
+[^ref-30]: [Sierra – Lionel TrainTown Deluxe features (Wayback, October 2000)](https://web.archive.org/web/20001019020240/http://gregor.sierra.com/3dultra/traintown/features.html) – Deluxe job counts and editor
