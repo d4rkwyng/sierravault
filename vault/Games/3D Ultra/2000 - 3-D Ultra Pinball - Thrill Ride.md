@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-23'
+last_updated: '2026-12-27'
 description: '3-D Ultra Pinball: Thrillride is a Hersheypark-themed pinball game developed
   by Dynamix and published by Sierra On-Line in 2000 for Windows and Macintosh, with a Game Boy Color version by Left Field Productions.'
 tags: [2000s, 3-d-ultra-pinball, sierra]
@@ -18,13 +18,13 @@ last_modified: 2026-12-03T12:00:00-07:00
 ---
 # 3-D Ultra Pinball: Thrillride
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
-3-D Ultra Pinball: Thrillride is a pinball simulation game developed by [[Dynamix]] and published by [[Sierra On-Line]] in 2000 for Windows and Macintosh platforms, with a Game Boy Color version developed by Left Field Productions[^ref-1][^ref-26]. The game represents the fifth and final entry in Sierra's popular 3-D Ultra Pinball franchise, following the previous title 3-D Ultra NASCAR Pinball[^ref-2]. Featuring an amusement park theme based on Pennsylvania's Hersheypark, the game combines traditional pinball mechanics with colorful ride-themed attractions; the PC version has one main table plus a secondary Thrill Zone table and ride sub-games[^ref-1][^ref-3].
+3-D Ultra Pinball: Thrillride is a pinball simulation game developed by [[Dynamix]] and published by [[Sierra On-Line]] in 2000 for Windows and Macintosh platforms, with a Game Boy Color version developed by Left Field Productions[^ref-1][^ref-26]. The US copyright record gives August 20, 2000 as the computer version's date of first publication[^ref-27]. The game represents the fifth and final entry in Sierra's popular 3-D Ultra Pinball franchise, following the previous title 3-D Ultra NASCAR Pinball[^ref-2]. Featuring an amusement park theme based on Pennsylvania's Hersheypark, the game combines traditional pinball mechanics with colorful ride-themed attractions; the PC version has a single table, with a smaller Thrill Zone section on its left side, and two rides played on separate tables[^ref-28].
 
-The game was developed as part of a partnership between Sierra, Dynamix, and Hersheypark, which was then promoting its new Lightning Racer coaster by Great Coasters International[^ref-2]. Sierra's box copy promised "15 different rides, including two mini-tables, Night-time Fantasy, and plenty of special surprises"[^ref-4]. Software Informer's listing describes it as having "a sort of Disney-like fun" in its graphics and gameplay[^ref-5]; the ball travels through roller coaster loops, waterfalls, and cascades in a vibrant amusement park setting[^ref-5].
+The game was developed as part of a partnership between Sierra, Dynamix, and Hersheypark, which was then promoting its new Lightning Racer coaster by Great Coasters International[^ref-2]. Sierra's box copy promised "15 different rides, including two mini-tables, Nighttime Fantasy, and plenty of special surprises"[^ref-29]. Software Informer's listing describes it as having "a sort of Disney-like fun" in its graphics and gameplay[^ref-5]; the ball travels through roller coaster loops, waterfalls, and cascades in a vibrant amusement park setting[^ref-5].
 
 Despite receiving mixed critical reviews that praised its visual presentation while criticizing its lack of difficulty and replay value, the game has kept admirers among abandonware users, one of whom credits it with getting them into pinball[^ref-10]. The title was later republished in Europe by Empire Interactive under their Xplosiv budget label in 2003[^ref-4]. The game is documented across multiple gaming databases including Giant Bomb[^ref-13], IGDB[^ref-14], and GameFAQs[^ref-15].
 
@@ -43,9 +43,9 @@ Despite receiving mixed critical reviews that praised its visual presentation wh
 
 Unlike traditional narrative-driven games, 3-D Ultra Pinball: Thrillride does not feature a conventional story. Instead, the game presents a thematic setting based on an amusement park, specifically Pennsylvania's Hersheypark[^ref-3]. Players navigate a pinball table that serves as an intersection of entrances to multiple amusement park rides, creating an atmosphere of carnival excitement and entertainment[^ref-8].
 
-The game's setting incorporates real attractions from Hersheypark, including The Great Bear, Sidewinder, SooperDooperLooper, and Tidal Force water ride[^ref-2]. The main table is divided into distinct areas including the Thrill Zone and Fun Zone, each offering different challenges and attractions[^ref-3]. Players experience the excitement of roller coasters, water rides, and snack stands through pinball gameplay rather than direct narrative progression[^ref-6].
+The game's setting incorporates real attractions from Hersheypark, including The Great Bear, Sidewinder, SooperDooperLooper, and Tidal Force water ride[^ref-2]. Its fifteen rides are split evenly between the main table, the Thrill Zone and the Fun Zone[^ref-28]. Players experience the excitement of roller coasters, water rides, and snack stands through pinball gameplay rather than direct narrative progression[^ref-6].
 
-The ultimate goal is to reach the final event, Lights Out, by completing a series of tasks: riding all the rides, completing the Thrill Zone and the Fun Zone, starting the Multiball events and the Nighttime Fantasy event, and collecting 10 items from the Snack Bar[^ref-6]. Sierra's box copy describes Night-time Fantasy as "hit all the rides, then sit back and enjoy the fireworks"[^ref-4]. Marketing materials captured this experience with the tagline: "The rides are always open. The lines are always short"[^ref-9].
+The ultimate goal is to reach the final event, Lights Out, by completing a series of tasks: riding all the rides, completing the Thrill Zone and the Fun Zone, starting the Multiball events and the Nighttime Fantasy event, and collecting 10 items from the Snack Bar[^ref-6]. Sierra's box copy describes Nighttime Fantasy as "hit all the rides then sit back and enjoy the fireworks"[^ref-29]. Marketing materials captured this experience with the tagline: "The rides are always open. The lines are always short"[^ref-9].
 
 ## Gameplay
 
@@ -59,9 +59,9 @@ The Game Boy Color version features a built-in Rumble cartridge feature that all
 
 The game features a comprehensive structure built around amusement park attractions:
 
-- **Main Table (PC):** One primary table, featuring the intersection of multiple ride entrances, plus a secondary Thrill Zone table[^ref-1][^ref-8]. Game Over Online noted it offers "only one table"[^ref-6]
+- **Main Table (PC):** One table in two sections, the main area and the smaller Thrill Zone on its left; its own five rides are the Wildcat, Sooper Dooper Looper, Coal Cracker, Wave Swinger and Ferris Wheel[^ref-28]
 - **Thrill Zone:** Five rides, each replacing the last once completed: The Great Bear, The Lightning Racer, The Sidewinder, The Sooper Dooper Looper and Tidal Force[^ref-6]
-- **Fun Zone:** The Kissing Tower, Bumper Cars, Canyon River Rapids, Virtual Coaster and The Flying Falcon; some play on the main table, others as sub-games[^ref-6]. Two direct the player to secondary tables, a River Rafting table and a Lightning Racer Virtual Coaster[^ref-1]
+- **Fun Zone:** The Kissing Tower, Bumper Cars, Canyon River Rapids, Virtual Coaster and The Flying Falcon; Canyon River Rapids and Virtual Coaster each take place on a separate table[^ref-6][^ref-28]
 - **Multiball Ramps:** The Wildcat and the Coal Cracker[^ref-1]
 - **Game Boy Color version:** The box advertises "14 separate tables": "2 full-sized tables and 12 mini-tables"[^ref-9]
 
@@ -73,7 +73,7 @@ The game offers three preset difficulty levels, Easy, Medium and Hard, plus a fo
 
 The primary gameplay mechanic involves completing various "events" themed around amusement park rides. Featured attractions include The Wave Swinger, Coal Cracker, and The Wildcat roller coaster[^ref-5]. The Flying Falcon attraction is a three-ball multiball: the manual's objective is to "get each of the three colored balls into the matching colored section of the Flying Falcon," "Yellow is wild," and "Getting all three balls to match scores 500,000 points"[^ref-22]. Adrenaline Vault likewise describes it as "Flying Falcon (with three-ball multi-ball)"[^ref-23].
 
-Special events and hidden features add depth to the experience. Each visit to the Chocolate World snack shop awards one of fifty snacks or gifts, and the manual says "if you collect them all, you'll get a special surprise"[^ref-22]. Wikipedia describes a Hershey's Hide and Seek event triggered after hitting the Snack Bar target 50 times, a detail the manual and Adrenaline Vault do not mention[^ref-1]. Mini-games include river rafting adventures and virtual coaster rides that provide variety beyond standard pinball gameplay[^ref-3]. Multi-ball madness is a core feature across all versions, with the system supporting up to 4 players taking turns, mimicking the traditional arcade pinball experience[^ref-4].
+Special events and hidden features add depth to the experience. Each visit to the Chocolate World snack shop awards one of fifty snacks or gifts, and the manual says "if you collect them all, you'll get a special surprise"[^ref-22]. Sierra's online strategy guide names the surprise: a Hide and Seek event, in which characters run out of Chocolate World and hide on the table[^ref-28]. Mini-games include river rafting adventures and virtual coaster rides that provide variety beyond standard pinball gameplay[^ref-3]. Multi-ball madness is a core feature across all versions, with the system supporting up to 4 players taking turns, mimicking the traditional arcade pinball experience[^ref-4].
 
 ## Reception
 
@@ -86,6 +86,8 @@ GameSpot's Ron Dulin awarded the PC version a score of 6.3/10, noting that the g
 Game Over Online's Dick Ritchie scored the game at 68%, praising the presentation while criticizing the difficulty: "The audio and visuals in 3D Ultra Pinball: Thrill Ride are spectacular" but noted "it's not difficult in the least. I was able to complete half of the events in just my first game"[^ref-6]. Ritchie concluded with a pointed comparison: "Think of 3D Ultra Pinball: Thrill Ride as that new rollercoaster that just opened up at your local amusement park... Now imagine having paid $30 for such a short ride... a little hard to swallow"[^ref-6].
 
 Bob Mandel's October 16, 2000 review for Adrenaline Vault noted that Sierra's series had no entry in 1999, and that Thrillride "offers a single table with a wide variety of 15 amusement park rides"[^ref-23]. Computer Games' October 2000 issue (#119) covered the demo on its cover disc, calling it "colorful," "loud," and "in your face," and saying "it is pretty fun"; it described the game as "RollerCoaster Tycoon Pinball, minus the tycoon bit"[^ref-25]. AllGame's Jason White found it "a fairly decent game" that "doesn't do anything special to further the pinball genre," said "at times it seems like just one huge advertisement for Hershypark," and faulted keyboard-only play for lacking nudge controls and the occasional slowdown[^ref-24]. Wikipedia's review table lists Adrenaline Vault at 4/5 and AllGame at 2.5/5 for the PC version, and AllGame at 3/5 for the Game Boy Color version[^ref-1].
+
+Two magazine reviews were more favorable. Scott Steinberg gave it three and a half stars out of five in *Computer Games* (January 2001), calling the package "enjoyable, yet somehow wanting in several departments" and the $30 price "a bit steep for what you're buying into"[^ref-30]. Argentina's *Xtreme PC* scored it 80% in September 2000, praising the mini-games and table design; it lowered the score for Voodoo3 video problems, sound that cut out and occasional crashes to the desktop[^ref-31].
 
 The Game Boy Color version received significantly lower scores. IGN's Nix awarded it only 5/10, harshly criticizing the visuals: "3D Ultra Pinball is an absolute misnomer -- the visuals are flat as a pinball table's glass"[^ref-7]. AllGame's Jon Thompson criticized the portable version's physics, noting "the physics of the table are not great...as the ball is quite floaty and reacts oddly to many hits and shots"[^ref-1].
 
@@ -100,7 +102,6 @@ Nostalgic user comments still appear alongside reports of technical bugs. One fa
 **Aggregate Scores:**
 - **MobyGames:** 65% critic average (10 reviews), Moby Score 6.9, 4.2/5 player average (6 ratings); critic scores run from 47% (*PC Player*, Germany) to 80% (*The Adrenaline Vault*)[^ref-11]
 - **MyAbandonware:** 4.6/5 (51 votes, as of November 11, 2026)[^ref-10]
-- **Amazon UK:** 5.0/5 stars (3 ratings)[^ref-4]
 - **Software Informer (users):** 4/5 stars (3 votes)[^ref-5]
 
 ## Development
@@ -111,7 +112,7 @@ Nostalgic user comments still appear alongside reports of technical bugs. One fa
 
 ### Production
 
-The PC and Macintosh versions were developed by Dynamix, Inc.[^ref-10][^ref-19] Adrenaline Vault and AllGame both name Sierra Attractions as the PC publisher, and AllGame gives the release date as August 2000[^ref-23][^ref-24]. The Game Boy Color version was outsourced to Left Field Productions, who utilized the same engine they had developed for Disney's Little Mermaid Pinball[^ref-7].
+The PC and Macintosh versions were developed by Dynamix, Inc.[^ref-10][^ref-19] Adrenaline Vault and AllGame both name Sierra Attractions as the PC publisher, and AllGame gives the release date as August 2000[^ref-23][^ref-24]; the box carries the Sierra Attractions logo[^ref-29]. The Game Boy Color version was outsourced to Left Field Productions, who utilized the same engine they had developed for Disney's Little Mermaid Pinball[^ref-7].
 
 The partnership with Hersheypark provided authentic ride names and theming, including its new Lightning Racer coaster by Great Coasters International, which the park was promoting at the time[^ref-2].
 
@@ -169,8 +170,9 @@ The game was noted for having improved ball physics compared to its predecessors
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.00 | June 25, 2000 | Windows/Mac | Initial release[^ref-17] |
-| 1.01 | Unknown | Windows | 1.00 to 1.01 update (available via sierrahelp.com)[^ref-17] |
+| Demo | By August 18, 2000 | Windows/Mac | Two-million-point demo[^ref-32] |
+| 1.00 | August 20, 2000 | Windows/Mac | Date of first publication[^ref-27]; PCGamingWiki says June 25[^ref-17] |
+| 1.01 | By December 8, 2000 | Windows/Mac | Final score always shown, faster bonus countdown; on PC, a workaround for unreadable "Green Screen" displays, mostly on Voodoo cards[^ref-33] |
 | GBC | December 29, 2000 | Game Boy Color | North American release[^ref-1] |
 | Xplosiv | April 4, 2003 | Windows | UK budget re-release by Empire[^ref-4] |
 | German | 2005 | Windows | Re-release by Dice Multi Media[^ref-10][^ref-19] |
@@ -195,10 +197,8 @@ The Collection Chamber has tested the game with DxWind for Windows 10 compatibil
 
 ### Easter Eggs and Trivia
 
-- **Snack collection:** Collecting all fifty Chocolate World snacks earns a "special surprise," per the manual[^ref-22]; Wikipedia separately names a Hershey's Hide and Seek event triggered by hitting the Snack Bar target 50 times[^ref-1]
 - **Extra Bonus:** IGN's Game Boy Color review mentions "an extra bonus hidden deep if you're a good player"[^ref-7]
 - **Real Rides Featured:** The Great Bear, Sidewinder, SooperDooperLooper, and Tidal Force from Hersheypark[^ref-2]
-- **Night-time Fantasy:** Complete all rides to unlock a fireworks celebration[^ref-4]
 - **Multiball Colors:** The Flying Falcon ride is a three-ball multiball with colored balls, where yellow is wild[^ref-22][^ref-23]; Bunny Gamer's first-impressions post describes four colors[^ref-8]
 - **Alternate Titles:** Released in Germany as "3-D Ultra Pinball: Achterwahn" and in France as "3-D Ultra Pinball: Le Grand Huit"[^ref-11]
 
@@ -206,7 +206,7 @@ The Collection Chamber has tested the game with DxWind for Windows 10 compatibil
 
 ### Sales and Commercial Impact
 
-While specific sales figures are not available, 3-D Ultra Pinball: Thrillride was marketed on its box as "the latest pinball adventure from the best-selling 3D Ultra Pinball series"[^ref-4]. At the time of release, only two major pinball game developers remained active: Empire Interactive with their Pro Pinball series and Sierra with 3D Ultra Pinball, giving the game limited competition in the market[^ref-6].
+While specific sales figures are not available, 3-D Ultra Pinball: Thrillride was marketed on its box as "the latest pinball adventure from the best-selling 3D Ultra Pinball series"[^ref-29]. At the time of release, only two major pinball game developers remained active: Empire Interactive with their Pro Pinball series and Sierra with 3D Ultra Pinball, giving the game limited competition in the market[^ref-6].
 
 The game received a budget re-release in the UK through Empire's Xplosiv label in April 2003[^ref-4], and a German re-release through Dice Multi Media Europe in 2005[^ref-10][^ref-19].
 
@@ -301,3 +301,10 @@ The Game Boy Color port demonstrated the challenges of translating pinball physi
 [^ref-24]: [AllGame – 3-D Ultra Pinball: Thrillride (PC) review by Jason White](https://web.archive.org/web/20101119145815/http://www.allgame.com/game.php?id=26756&tab=review) – Hersheypark advertisement criticism, keyboard-only controls, slowdown
 [^ref-25]: [Computer Games – Issue 119, October 2000 (Internet Archive)](https://archive.org/details/computer-games-issue-119-october-2000/page/n49) – cover-disc demo write-up, page A16
 [^ref-26]: [MobyGames – 3-D Ultra Pinball: Thrillride (Game Boy Color)](https://www.mobygames.com/game/53057/3-d-ultra-pinball-thrillride/) – separate Game Boy Color record: developed by Left Field Productions, Inc., released December 2000
+[^ref-27]: [US Copyright Office – Public Records](https://publicrecords.copyright.gov/), registration PA0001003170 – 3-D Ultra pinball thrillride, first published August 20, 2000; registered August 31, 2000
+[^ref-28]: [Sierra Attractions – A Guide to Thrill Ride Features (pinballthrillride.com, Wayback, August 18, 2000)](https://web.archive.org/web/20000818195024/http://www.pinballthrillride.com:80/features.html) – table sections, fifteen rides, separate-table events, Hide and Seek
+[^ref-29]: 3D Ultra Pinball Thrillride, US retail box (Sierra Attractions, 2000), back cover – feature list and description
+[^ref-30]: [Computer Games, issue 122 (January 2001), p. 151](https://archive.org/details/computer-games-issue-122-january-2001) – Scott Steinberg's review, 3.5 stars out of 5
+[^ref-31]: [Xtreme PC (Argentina), issue 35 (September 2000), p. 42](https://archive.org/details/xtreme-pc-35-septiembre-2000) – Diego Vitorero's review, 80%
+[^ref-32]: [Sierra FTP – demo listing for Thrillride (Wayback, August 18, 2000)](https://web.archive.org/web/20000818041400/http://www.sierra.com:80/demos/search/results/1,2458,prod%255Fkey%253Dthrillride%2526os%255Fid%253D0%2526type%255Fid%253D0%2526genre%255Fid%253D0,00.html) – "two-million point demo", Mac and PC
+[^ref-33]: [Sierra Attractions – Thrillride Patch, version 1.01 (Wayback, December 8, 2000)](https://web.archive.org/web/20001208115900/http://www.pinballthrillride.com:80/patch.html) – fixes, PC and Mac downloads
