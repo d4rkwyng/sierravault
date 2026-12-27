@@ -6,11 +6,11 @@ defunct: "1999 (merged into Sierra On-Line)"
 headquarters: "Bellevue, Washington"
 notable_games: ["Spelling Jungle", "The Lost Mind of Dr. Brain", "Ready, Set, Read with Bananas & Jack"]
 parent_company: "Sierra On-Line"
-last_updated: "2026-12-26"
+last_updated: '2026-12-27'
 ---
 # Bright Star Technology
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -44,9 +44,9 @@ USPTO assignment records show Bright Star's patents passing to Sierra On-Line, a
 
 ## Notable Games
 
-### Alphabet Blocks (by 1988; Sierra edition 1992)
+### Alphabet Blocks (1988; Sierra edition 1992)
 
-Bright Star was selling Alphabet Blocks for the Macintosh by 1988.[^ref-38][^ref-39] MobyGames lists only the later Sierra edition: October 16, 1992 for the Macintosh and May 11, 1993 for 16-bit Windows.[^ref-23] Popular Science (May 1993) described it as a DOS and Macintosh program teaching letters and sounds through a talking tutor animated with "Hyperanimation".[^ref-31]
+Bright Star first published Alphabet Blocks for the Macintosh on January 14, 1988, with an animated elf as its only coach.[^ref-46][^ref-47] Bananas and Jack came with Sierra's 1992 edition. MobyGames lists only the later Sierra edition: October 16, 1992 for the Macintosh and May 11, 1993 for 16-bit Windows.[^ref-23] Popular Science (May 1993) described it as a DOS and Macintosh program teaching letters and sounds through a talking tutor animated with "Hyperanimation".[^ref-31]
 
 ### Kid's Typing (1993)
 
@@ -119,3 +119,5 @@ Per Wikipedia, Discover ABC and 123 with Hickory & Me was also sold as separate 
 [^ref-43]: [InterAction Magazine, Holiday 1995 (Sierra On-Line; archive.org scan)](https://archive.org/details/InterAction_Magazine_Holiday_1995_1995_Sierra_On-Line_US) — "everyone on the Dr. Brain development team at Bright Star"; Berlitz Live! Spanish listed
 [^ref-44]: [InterAction Magazine, Vol. VI No. 4, Spring 1994 (Sierra On-Line; archive.org scan)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_4_Spring_1994_1994_Sierra_On-Line_US) — Berlitz for Business Japanese, in the contents and on the order form
 [^ref-45]: [Mangajin no. 39 (Internet Archive)](https://archive.org/details/magazine-mangajin-39) — "Berlitz LIVE! Japanese (previously Berlitz Japanese for Business)", Bright Star Technology/Berlitz
+[^ref-46]: [U.S. Copyright Office – registration TX0002511132](https://publicrecords.copyright.gov/) — "Alphabet blocks", first published January 14, 1988 (search by registration number)
+[^ref-47]: [MacUser, May 1988 (Internet Archive)](https://archive.org/details/MacUser8805May1988) — review of version 1.0, describing the elf
