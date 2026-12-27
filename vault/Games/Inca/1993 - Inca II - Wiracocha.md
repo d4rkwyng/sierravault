@@ -24,14 +24,16 @@ tags: [1990s, adventure, inca, sierra]
 
 Inca II: Nations of Immortality is the sequel to Inca, the surreal space combat/adventure game with a fantasy take on Incan mythologies[^ref-12]. Developed by Coktel Vision and published by Sierra On-Line, Inc.[^ref-12][^ref-30], it was released in Europe in late 1993 and in the United States on March 22, 1994[^ref-28][^ref-30]. It combined adventure puzzles with arcade-style space combat sequences, a mix that divided critics: two French magazines (Tilt and Génération 4) rated it above 90% and Joystick gave it 89%, while Computer Gaming World found it "fun to watch, but it isn't all that much fun to play"[^ref-25][^ref-26][^ref-27][^ref-32].
 
-The game opens with Atahualpa, son of El Dorado, before control passes back to El Dorado himself in the fight against his arch-enemy Aguirre[^ref-12], across settings that include the Australian desert and outer space[^ref-16][^ref-17]. Like its predecessor, Inca II used pre-rendered bitmaps and digitized video cutscenes[^ref-12]. Besides the standard release, a "Série limitée" edition released in France, Germany, Italy and the UK bundled the 3.5" floppy version with a soundtrack disc[^ref-7].
+The game opens with Atahualpa, son of El Dorado, before control passes back to El Dorado himself in the fight against his arch-enemy Aguirre[^ref-12], across settings that include the Australian desert and outer space[^ref-16][^ref-17].
+
+The European box carries the title *Inca II: Wiracocha*;[^ref-50] Sierra's US box says simply *Inca II*,[^ref-51] and Computer Gaming World reviewed the game as *Inca II: Nations of Immortality*.[^ref-25]
 
 > [!info]- Game Info
 > **Developer:** [[Coktel Vision]], MDO[^ref-12][^ref-33]
 > **Designers:** Yannick Chosse, Stéphane Ressot[^ref-12][^ref-26]
 > **Publisher:** [[Sierra On-Line]][^ref-12][^ref-30]
 > **Engine:** Gob (Coktel Vision engine)[^ref-16]
-> **Platforms:** DOS, Macintosh[^ref-12][^ref-17][^ref-39]
+> **Platforms:** DOS, Macintosh[^ref-39][^ref-49]
 > **Release Year:** 1993 (Europe); US: March 22, 1994[^ref-18][^ref-30]
 > **Series:** Inca
 > **Protagonist:** Atahualpa / El Dorado[^ref-12]
@@ -39,19 +41,19 @@ The game opens with Atahualpa, son of El Dorado, before control passes back to E
 
 ## Story Summary
 
-Set in a fantastical interpretation of Incan mythology, Inca II: Nations of Immortality continues the adventures begun in its predecessor. The player starts as Atahualpa, El Dorado's "spunky and arrogant kid", whose joyride in the family starship lands him in trouble near a strange asteroid; the role then returns to El Dorado, who must save his son and stop Aguirre's plans for the asteroid[^ref-12]. With new ally Kelt Cartier, a "flight goggle-clad Indiana Jones wannabe", El Dorado hops from planet to planet to stop Aguirre from harnessing the power of the asteroid[^ref-25]. Sierra's own preview described the sequel's new central character as a "stereotype 1920's barnstorming pilot complete with a stinky cigar and the old-style leather flight helmet"[^ref-29]. The story takes players from the Australian desert to outer space[^ref-16][^ref-17].
+Set in a fantastical interpretation of Incan mythology, Inca II: Nations of Immortality continues the adventures begun in its predecessor. The player starts as Atahualpa, El Dorado's "spunky and arrogant kid", whose joyride in the family starship lands him in trouble near a strange asteroid; the role then returns to El Dorado, who must stop Aguirre's plans for the asteroid[^ref-12]. With new ally Kelt Cartier, a "flight goggle-clad Indiana Jones wannabe", El Dorado hops from planet to planet to stop Aguirre from harnessing the power of the asteroid[^ref-25]. Sierra's own preview described the sequel's new central character as a "stereotype 1920's barnstorming pilot complete with a stinky cigar and the old-style leather flight helmet"[^ref-29]. The story takes players from the Australian desert to outer space[^ref-16][^ref-17].
 
-The filmed cast included Ivan Bond as the antagonist Aguirre and Yasmine Moïra as Aclla[^ref-12]; the French national library's catalogue lists the on-screen actors separately from the voices[^ref-40]. The voice acting would become one of the game's most notorious elements. As one player fondly recalled, "the voice acting is laughable but it's part of the fun like a hilarious b movie"[^ref-5].
+The filmed cast included Ivan Bond as the antagonist Aguirre and Yasmine Moïra as Aclla[^ref-12].
 
 ## Gameplay
 
 ### Interface and Controls
 
-Inca II supports keyboard and mouse input, with optional analog joystick support[^ref-21]. MobyGames lists minimum requirements of an Intel i386 processor, 2 MB of RAM and PC/MS-DOS 5.0, noting that Sierra's original release required at least a 486DX 33 MHz, 4 MB RAM and a 2X CD-ROM drive[^ref-21].
+Inca II supports keyboard and mouse input, with optional analog joystick support[^ref-21].
 
 ### Structure and Progression
 
-The game combined adventure gameplay with arcade-style space combat and puzzle-solving[^ref-12], using pre-rendered bitmaps and digitized video cutscenes[^ref-12]. Some levels are purely shooting, some involve maze exploration, and others include inventory-based puzzles or riddles[^ref-17]. Computer Gaming World reported no save-game feature[^ref-25], and Tilt likewise said the game does not allow saves but records a password at the end of each sequence, which lets the player resume at any level[^ref-26]; Joystick, by contrast, mentions "sauvegardes effectuées automatiquement aux moments clés" (saves made automatically at key moments)[^ref-32]. A "video" feature replays movie sequences already seen[^ref-25]. The game was distributed on both 3.5" floppy disks and CD-ROM[^ref-21]; Tilt noted that the floppy version lacked the digitized voices and animations[^ref-26].
+The game combined adventure gameplay with arcade-style space combat and puzzle-solving[^ref-12]. Some levels are purely shooting, some involve maze exploration, and others include inventory-based puzzles or riddles[^ref-17]. The game saves automatically at the start of each interactive sequence, and the player can load any of those points later;[^ref-49] reviewers noted that there is no way to save by hand[^ref-25][^ref-26]. A "video" feature replays movie sequences already seen[^ref-25]. The game was distributed on both 3.5" floppy disks and CD-ROM[^ref-21]; Tilt noted that the floppy version lacked the digitized voices and animations[^ref-26].
 
 ### Puzzles and Mechanics
 
@@ -67,13 +69,14 @@ Inca II drew mixed reviews; MobyGames aggregates a critic average of about 70%[^
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| Génération 4 #62 (Jan. 1994) | 92% | Review signed "Cédric" ("L'avis de Cédric")[^ref-27] |
+| Génération 4 #62 (Jan. 1994) | 92% | CD-ROM review[^ref-27] |
 | Tilt #122 (Jan. 1994) | 91% | Verdicts by Serge D. Grun and Jacques Harbonn[^ref-26] |
 | Joystick #45 (Jan. 1994) | 89% | "Megastar" award; the same issue's list of rated games says 82%[^ref-32] |
 | PC Games (Germany) 2/94 | 86% | Review by Petra Maueröder; award[^ref-41] |
 | PC Gamer US (July 1994) | 81% | "Inca II is ultimately a winner"[^ref-22] |
 | Power Play 2/94 | 76% | CD-ROM version[^ref-42] |
 | PC Joker 2/94 | 75% (CD), 73% (floppy) | "Überwiegend gelungener Mix aus Action und Adventure" (a mostly successful mix of action and adventure)[^ref-43] |
+| Electronic Games (Sept. 1994) | B+ | Review by Russ Ceccola: "a nice blend of computer graphics, game variety, and action"[^ref-54] |
 | PC Zone #12 (March 1994) | 75 | "Almost a good game, almost..."[^ref-44] |
 | ASM 2/94 | 9 ("gut") | Advised trying it before buying[^ref-45] |
 | PC Review (March 1994) | 7 | Review by Cal Jones: "A stunning game, but the appeal is short-lived"[^ref-46] |
@@ -84,13 +87,13 @@ Inca II drew mixed reviews; MobyGames aggregates a critic average of about 70%[^
 
 PC Gamer praised the "great diversity of gameplay" and the $34.95 price, while noting that "the acting is pretty cheesy (not necessarily a bad thing!)"; its bottom line called it "a weird mix" that is "fun to play, easy on the wallet, and often stunning to look at"[^ref-22].
 
-Tilt's verdict was emphatic: "Vous n'avez pas encore de lecteur de CD-ROM ? Eh bien, courez en acheter un ! Inca II justifie amplement à lui seul un tel investissement"[^ref-26]. Génération 4 called it "Superbe !", with better-judged difficulty than the first game, and faulted only some lip-sync, digitizations and explosions[^ref-27]. Joystick was more measured: it called the game "un patchwork de scènes aussi différentes que réussies" (a patchwork of scenes as different as they are successful), praised the music and visuals, but noted that the end arrives quickly ("à peine une après-midi, en ce qui me concerne", barely an afternoon, in the reviewer's case); it still concluded "allez-y, c'est du tout bon !" (go for it, it's all good)[^ref-32].
+Tilt's verdict was emphatic: "Vous n'avez pas encore de lecteur de CD-ROM ? Eh bien, courez en acheter un ! Inca II justifie amplement à lui seul un tel investissement"[^ref-26]. Génération 4 called it "Superbe !", with better-judged difficulty than the first game, and faulted some lip-sync, digitizations and explosions[^ref-27]. Joystick was more measured. It praised the music and visuals and called the game "un patchwork de scènes aussi différentes que réussies, toutes plus ou moins inspirées de jeux existants" (a patchwork of scenes as different as they are successful, all more or less inspired by existing games), but found it far too easy and finished it in barely an afternoon. Inveterate players would be left wanting, it said, "Mais les autres, allez-y, c'est du tout bon !" (but the rest of you, go for it, it's all good)[^ref-32].
 
-Computer Gaming World liked the game's graphics, action and music but criticized its "schizophrenic gameplay" and voice acting[^ref-17], writing that "the schizophrenic gameplay is aggravated by the voice acting, which is so bad in spots that you have to think it's a joke"[^ref-23].
+Computer Gaming World's short notice in August 1994 said that "the schizophrenic gameplay is aggravated by the voice acting, which is so bad in spots that you have to think it's a joke". It allowed that "beautiful artwork, good action sequences, and a solid soundtrack may be enough for fans of the first Inca", but advised others "to excavate carefully" before buying[^ref-23].
 
-Its full review in the September 1994 issue, by Charles Ardai, said "Inca II contains some of the best animation ever seen in a computer game" but concluded that it "is fun to watch, but it isn't all that much fun to play"; Ardai applauded Sierra's decision to give the title "a shot at the U.S. market"[^ref-25].
+Its full review in the September 1994 issue, by Charles Ardai, said "Inca II contains some of the best animation ever seen in a computer game" but concluded that it "is fun to watch, but it isn't all that much fun to play"; Ardai applauded Sierra's decision to give "this unique and occasionally stunning title a shot at the U.S. market", but urged Sierra and Coktel "to give their next game a better shot, by the simple expedient of making it a better game"[^ref-25].
 
-In White Wolf, James V. Trunzo wrote that "Inca II was designed in France; a European sense of humor certainly comes through. While this arcade adventure has several unique features and a few [really] enjoyable segments [...] much of the game may strike you as bizarre." He expected it might "garner a cult following", but "everyone else is going to wonder what the heck the game is about"[^ref-17].
+In White Wolf, James V. Trunzo wrote that "Inca II was designed in France; a European sense of humor certainly comes through. While this arcade adventure has several unique features and a few really enjoyable segments [...] much of the game may strike you as bizarre." Trunzo expected it might "garner a cult following", but "everyone else is going to wonder what the heck the game is about"[^ref-17].
 
 The German magazines were divided. Power Play saw an "interaktiver Film" (interactive film) with hugely impressive presentation that is over too quickly to count as a real game, yet still told CD-ROM fans to buy it: "es lohnt sich" (it's worth it)[^ref-31]. PC Player was unimpressed: "Von jedem etwas, aber nix richtig: Dieser 200-MByte-Eintopf liegt schwer im Magen" (a bit of everything, but nothing done properly: this 200-megabyte stew sits heavy in the stomach)[^ref-31].
 
@@ -98,27 +101,23 @@ The German magazines were divided. Power Play saw an "interaktiver Film" (intera
 
 Later reviews have been harsher. MobyGames lists a 30% from Random Access (August 29, 2013), which said the game "may try to be serious, but it falls flat on its face in this respect"[^ref-31], and scores of 53% and 50% from the French site Retro Archives[^ref-38].
 
-The game has a small nostalgic following among retro players. One player commented, "This was a masterpiece of my childhood"[^ref-5], and another recalled it as "the first CD ROM game I owned"[^ref-5].
-
-Inca II also earned a dubious honor: Computer Gaming World's November 1996 list of the worst games of all time placed it at #18, calling it "an indescribably incoherent action/adventure blend, with uneven graphics and ridiculous premise"[^ref-24].
+Inca II also earned a dubious honor: Computer Gaming World's November 1996 list of "The Worst 50 Games Of All Time" placed it at #18, calling it "an indescribably incoherent action/adventure blend, with uneven graphics and ridiculous premise"[^ref-24].
 
 ## Development
 
 ### Origins
 
-Developed by French studio Coktel Vision[^ref-12][^ref-25], Inca II was the company's follow-up to its 1992 original Inca[^ref-12][^ref-35]. It runs on Coktel's Gob engine[^ref-16]. Sierra's own magazine InterAction noted that both Inca II and Goblins Quest 3 were "originally developed in France"[^ref-34].
+Developed by French studio Coktel Vision[^ref-12][^ref-25], Inca II was the company's follow-up to its 1992 original Inca[^ref-12][^ref-35]. Yannick Chosse told Joystick that the first game went back to two months spent in Peru in 1982: at Coktel, Chosse proposed a scenario mixing Inca legends and technology to the company's head, Roland Oskian[^ref-32]. It runs on Coktel's Gob engine[^ref-16]. Sierra's own magazine InterAction noted that both Inca II and Goblins Quest 3 were "originally developed in France"[^ref-34].
 
 ### Production
 
-The game's production involved digitized video cutscenes and pre-rendered graphics[^ref-12]. Chosse told Joystick that the idea went back to two months spent in Peru in 1982. After joining Coktel Vision as an illustrator of game boxes, Chosse proposed a scenario mixing Inca legends and technology to the company's head, Roland Oskian[^ref-32]. Asked by Tilt about a third game, Chosse answered: "Je n'envisage pas un Inca 3" (I'm not planning an Inca 3)[^ref-48].
+The game uses pre-rendered graphics and digitized video, like its predecessor[^ref-12]. Asked by Tilt about a third game, Chosse answered: "Je n'envisage pas un Inca 3" (I'm not planning an Inca 3)[^ref-48].
 
-Joystick #45 introduced Yannick Chosse as the person behind the product ("à l'initiative du produit") and reported that Inca 2 "a demandé un an de développement" (took a year of development) and was "le fruit du travail d'une douzaine de personnes" (the work of about a dozen people)[^ref-32]. Chosse told the magazine that development began with 3D ships made on a Getris system, but "très vite, 3D Studio de Autodesk s'est imposé" (3D Studio quickly took over); the Getris ships were kept and the other 3D scenes were made in 3D Studio. He also said a Speech Pack would probably follow[^ref-32]. Power Play's December 1993 preview, which gave a fourth-quarter 1993 release, said most of the cut-scenes were produced with 3D Studio and Vista Pro, that the characters were filmed with a video camera and converted to VGA before being built into the game, and that a stripped-down floppy version would appear alongside the CD-ROM[^ref-37]. Joystick #42 reported that the programming was done not at Coktel's offices but in Bordeaux by the MDO team led by Arnaud Delrue, five programmers at that point, and that fifteen audio tracks were planned for the final version[^ref-33]. It described Gilles Douïeb composing on an Atari ST with Cubase and a Roland Sound Canvas[^ref-33]. Tilt's credits list the scenario by Y. Chosse and S. Ressot, programming by D. Giraudeau and O. Guerrier, and graphics by Y. Chosse, J. Kluytmans and J. Rey[^ref-26]; MobyGames credits Yannick Chosse and Stéphane Ressot with the script and adaptation[^ref-12]. The voice cast featured Ivan Bond as the villainous Aguirre and Yasmine Moïra as Aclla[^ref-12], while Gilles Douieb composed the musical score[^ref-12].
+Joystick #45 introduced Yannick Chosse as the person behind the product ("à l'initiative du produit") and reported that Inca 2 "a demandé un an de développement" (took a year of development) and was "le fruit du travail d'une douzaine de personnes" (the work of about a dozen people)[^ref-32]. Chosse told the magazine that development began with 3D ships made on a Getris system, but "très vite, 3D Studio de Autodesk s'est imposé" (3D Studio quickly took over); the Getris ships were kept and the other 3D scenes were made in 3D Studio. He also said a Speech Pack would probably follow[^ref-32]. Power Play's December 1993 preview, which gave a fourth-quarter 1993 release, said most of the cut-scenes were produced with 3D Studio and Vista Pro, that the characters were filmed with a video camera and converted to VGA before being built into the game, and that a stripped-down floppy version would appear alongside the CD-ROM[^ref-37]. Joystick #42 reported that the programming was done not at Coktel's offices but in Bordeaux by the MDO team led by Arnaud Delrue, five programmers at that point, and that fifteen audio tracks were planned for the final version[^ref-33]. It described Gilles Douïeb composing on an Atari ST with Cubase and a Roland Sound Canvas[^ref-33]. Tilt's credits list the scenario by Y. Chosse and S. Ressot, programming by D. Giraudeau and O. Guerrier, and graphics by Y. Chosse, J. Kluytmans and J. Rey[^ref-26]; MobyGames credits Yannick Chosse and Stéphane Ressot with the script and adaptation[^ref-12].
 
 ### Release
 
 Coktel Vision ran a contest with Génération 4 in December 1993 "à l'occasion de la sortie du jeu Inca 2 sur PC et CD-Rom PC"[^ref-28]. MobyGames credits Sierra On-Line as publisher of the 1993 German and UK releases (distributed in Germany by Bomico) and of the US "Enhanced CD-ROM Version" released March 22, 1994; Crucial Entertainment reissued it in the UK in 2000[^ref-30]. French press credited Coktel Vision as publisher and distributor in France[^ref-26]. Sierra's spring 1994 InterAction preview expected it at "around $30 on 3.5 disk for MS-DOS, and around $35 for multimedia CD"[^ref-29]; PC Gamer and Computer Gaming World both gave the price as $34.95[^ref-22][^ref-25]. In its Fall 1994 issue, Sierra's InterAction listed Inca II in a tie for 10th place in its "Top Ten Games" feature, describing it as "a combination of adventure game, flight simulation, and futuristic puzzles with a twist of ancient mysticism"; the feature, written by Sierra, does not say what the ranking measures[^ref-34].
-
-The "Série limitée" edition, released in France, Germany, Italy and the UK, contained the 3.5" floppy version of the game plus a soundtrack disc[^ref-7].
 
 ### Voice Cast
 
@@ -145,7 +144,7 @@ MobyGames' DOS credits list a starring cast and eight further voice credits; cha
 | Component | Requirement |
 |-----------|-------------|
 | Processor | Intel i386 or higher[^ref-21] |
-| Memory | 2 MB RAM minimum[^ref-21] |
+| Memory | 4 MB RAM on Sierra's US box;[^ref-51] MobyGames says 2 MB[^ref-21] |
 | Operating System | PC/MS-DOS 5.0[^ref-21] |
 | Graphics | MCGA/VGA support[^ref-21] |
 | CD-ROM | 1X (150 KB/s) minimum[^ref-21] |
@@ -153,7 +152,7 @@ MobyGames' DOS credits list a starring cast and eight further voice credits; cha
 | Input | Keyboard, Mouse, Analog Joystick[^ref-21] |
 | Distribution | 3.5" floppy disks or CD-ROM[^ref-21] |
 
-Period sources give differing requirements. Computer Gaming World's spec box listed a 386 at 25 MHz or better, 4 MB RAM, VGA, a CD-ROM drive and a mouse, with Pro Audio and Sound Blaster support and no copy protection[^ref-25]; Tilt listed a 386SX at 25 MHz minimum (386DX or 486 recommended) and a hard-disk install of 8 to 31 MB (the figure in its spec box; its body text says 9 to 31 MB)[^ref-26]. Tilt also reported that version 1.0 could not play digitized speech on a Sound Blaster 16 ASP card[^ref-26]. The Dutch magazine Software Gids said version 1.0 had no speech or sound effects on various computers and that a patch disk still gave problems, but that the versions Sierra was selling by autumn 1994 were free of bugs[^ref-39]. PC Player noted copy protection on the floppy version only[^ref-47].
+Period sources give differing requirements. Sierra's US 3.5" box asked for a 386 at 25 MHz or better, VGA, a mouse, 20 MB of hard disk space, MS-DOS 5.0 or above and 4 MB of RAM[^ref-51]. The later SierraOriginals budget CD asked for more: a 486DX at 33 MHz and a double-speed CD-ROM drive[^ref-52]. Computer Gaming World's spec box listed a 386 at 25 MHz or better, 4 MB RAM, VGA, a CD-ROM drive and a mouse, with Pro Audio and Sound Blaster support and no copy protection[^ref-25]; Tilt listed a 386SX at 25 MHz minimum (386DX or 486 recommended) and a hard-disk install of 8 to 31 MB (the figure in its spec box; its body text says 9 to 31 MB)[^ref-26]. Tilt also reported that version 1.0 could not play digitized speech on a Sound Blaster 16 ASP card[^ref-26]. The Dutch magazine Software Gids said version 1.0 had no speech or sound effects on various computers and that a patch disk still gave problems, but that the versions Sierra was selling by autumn 1994 were free of bugs[^ref-39]. PC Player noted copy protection on the floppy version only[^ref-47].
 
 ### Version History
 
@@ -166,8 +165,9 @@ Period sources give differing requirements. Computer Gaming World's spec box lis
 | Macintosh, floppy and CD-ROM | By autumn 1994 | Macintosh | Listed as released by Software Gids; the manual has Macintosh installation instructions[^ref-39][^ref-49] |
 | CD-i version | Cancelled | CD-i | Planned but cancelled before release, according to Giant Bomb[^ref-18] |
 | Collector's Edition | 1995 | DOS | Compilation of Inca and Inca II with a soundtrack disc[^ref-8] |
+| SierraOriginals | Year not established | DOS | Budget CD-ROM reissue in English[^ref-52] |
 | Crucial Entertainment reissue | 2000 | DOS | UK release[^ref-30] |
-| GamesLife x4: Volume Thirteen | 2001 | n/a | Compilation that includes Inca II[^ref-12] |
+| GamesLife x4: Volume Thirteen | 2001 | Windows | Compilation that includes Inca II[^ref-53] |
 
 ## Legacy
 
@@ -180,8 +180,7 @@ Players have requested an official re-release on GOG's wishlist[^ref-5].
 ### Collections
 
 - Inca I & II: Collector's Edition (1995): both games plus a soundtrack disc with music from both[^ref-8]
-- GamesLife x4: Volume Thirteen (2001)[^ref-12]
-
+- GamesLife x4: Volume Thirteen (2001): with Caesar II, Torin's Passage and The Rise & Rule of Ancient Empires[^ref-53]
 
 ## Downloads
 
@@ -191,7 +190,8 @@ Players have requested an official re-release on GOG's wishlist[^ref-5].
 
 ## See Also
 
-- [[1992 - Inca]]
+- [[Coktel Adventures Series]]
+- [[1992 - Inca|← Previous: Inca]]
 
 ## References
 
@@ -222,7 +222,6 @@ Players have requested an official re-release on GOG's wishlist[^ref-5].
 [^ref-37]: [Power Play #12/93 (December 1993), p. 18](https://archive.org/details/powerplaymagazine-1993-12) – German magazine preview "Inca 2: Wiracocha": expected 4th quarter 1993; cut-scenes made with 3D Studio and Vista Pro; characters filmed on video camera and converted to VGA; stripped-down floppy version planned
 [^ref-38]: [MobyGames – Inca II: Nations of Immortality, critic reviews](https://www.mobygames.com/game/4553/inca-ii-nations-of-immortality/reviews/) – current critic list, including Retro Archives (53% and 50%)
 [^ref-39]: [Software Gids #27 (September/October 1994), Internet Archive](https://archive.org/details/software-gids-nr.-27-sep-oct-1994) – Dutch review of "Inca 2: Wiracocha": "Ook uitgebracht voor Macintosh op zowel disk als CD"; version 1.0 problems
-[^ref-40]: [Bibliothèque nationale de France, catalogue record for Inca II](http://catalogue.bnf.fr/ark:/12148/cb384017637) – credits listing "voix" and "act." separately; copyright 1993
 [^ref-41]: [PC Games 2/94 (Germany), pp. 88–90, Internet Archive](https://archive.org/details/PC.Games.N017.1994.02-fl0n) – review by Petra Maueröder; Spielspaß 86%
 [^ref-42]: [Power Play 2/94, pp. 30–31, Internet Archive](https://archive.org/details/powerplaymagazine-1994-02) – CD-ROM 76%
 [^ref-43]: [PC Joker 2/94, p. 72, Internet Archive](https://archive.org/details/pcjoker_2_94) – floppy 73%, CD 75%
@@ -232,3 +231,8 @@ Players have requested an official re-release on GOG's wishlist[^ref-5].
 [^ref-47]: [PC Player 2/94 (Germany), pp. 92–93, Internet Archive](https://archive.org/details/PC-Player-German-Magazine-1994-02) – review by Heinrich Lenhardt; CD-ROM 56, floppy 52
 [^ref-48]: [Tilt #118, Internet Archive](https://archive.org/details/Tilt118) – interview with Yannick Chosse on the making of Inca 2
 [^ref-49]: [Inca 2: Wiracocha manual (German and Italian), Internet Archive](https://archive.org/details/inca-2-wirachoa-1993-handbuch) – "3- MACINTOSH - FESTPLATTE UND CD-ROM"; full credits
+[^ref-50]: [MobyGames – European box front, Inca II: Wiracocha (Coktel Vision)](https://cdn.mobygames.com/covers/4814627-inca-ii-nations-of-immortality-dos-front-cover.jpg) – box scan, German 3.5" edition
+[^ref-51]: [MobyGames – US box spine, Inca II (Sierra)](https://cdn.mobygames.com/covers/10920158-inca-ii-nations-of-immortality-dos-spinesides.jpg) – title and "REQ: 386-25 OR BTR, VGA ... 4MB RAM"
+[^ref-52]: [MobyGames – SierraOriginals box back, Inca II](https://cdn.mobygames.com/covers/330895-inca-ii-nations-of-immortality-dos-back-cover.jpg) – "Minimums: 486 DX 33 ... 4 MB RAM ... Double speed CD ROM drive"
+[^ref-53]: [MobyGames – GamesLife x4: Volume Thirteen](https://www.mobygames.com/game/253308/gameslife-x4-volume-thirteen/) – Windows, 2001; contents
+[^ref-54]: [Electronic Games, September 1994, p. 98 (Internet Archive)](https://archive.org/details/Electronic-Games-1994-09) – review by Russ Ceccola, B+
