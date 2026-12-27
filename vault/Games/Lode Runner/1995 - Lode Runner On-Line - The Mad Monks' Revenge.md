@@ -14,13 +14,13 @@ series: "Lode Runner"
 engine: "Custom (32-bit update of The Legend Returns engine)"
 protagonist: "Jake Peril"
 sierra_lineage: "Sierra Published"
-last_updated: '2026-11-17'
+last_updated: '2026-12-27'
 description: "Lode Runner On-Line: The Mad Monks' Revenge is Presage Software's 1995 enhanced edition of Lode Runner: The Legend Returns for Windows 95 and Macintosh, published by Sierra. It adds two-player modem and network play, two new worlds, new single-player and two-player levels (sources differ on the exact count) and new hazards."
 tags: [1990s, lode-runner, presage, multiplayer, puzzle-platform, windows-95]
 ---
 # Lode Runner On-Line: The Mad Monks' Revenge
 
-<small style="color: gray">Last updated: November 17, 2026</small>
+<small style="color: gray">Last updated: December 27, 2026</small>
 
 ## Overview
 
@@ -120,7 +120,7 @@ Home of the Underdogs summed up the additions as "regenerating bombs, disappeari
 
 **Philadelphia Daily News.** Marianne Costantinou's August 1996 roundup of kids' games said some of the moves "were frustrating", that the laser gun seemed to shoot only left, and that "a joystick is recommended".[^ref-21]
 
-**Awards.** Presage's product page listed honours alongside the game. These were *Games Magazine*'s "Best New Arcade Game", Top 100 Products finalist (*Home PC*), Best Macintosh Game of the Year finalist (*MacUser*), All Star Software (*Children's Software Revue*), and Best Action Arcade finalist at the SPA Codie Awards, the last marked "(1994)".[^ref-3] At least two of these belong to the 1994 game. In autumn 1995, before *On-Line* shipped, Sierra's *InterAction* reported that "The new Legend Returns has already taken Best New Arcade Game honors (Games Magazine) and was a finalist for Best Macintosh Game of the Year (Mac User Magazine)."[^ref-17] The lead programmer also dates the *Games Magazine* award to 1994.[^ref-7] Presage's page does not separate the two releases.
+**Awards.** Presage's product page listed honours alongside the game. These were *Games Magazine*'s "Best New Arcade Game", Top 100 Products finalist (*Home PC*), Best Macintosh Game of the Year finalist (*MacUser*), All Star Software (*Children's Software Revue*), and Best Action Arcade finalist at the SPA Codie Awards, the last marked "(1994)".[^ref-3] At least two of these belong to the 1994 game. In autumn 1995, before *On-Line* shipped, Sierra's *InterAction* reported that "The new Legend Returns has already taken Best New Arcade Game honors (Games Magazine) and was a finalist for Best Macintosh Game of the Year (Mac User Magazine)."[^ref-17] *MacUser*'s own March 1995 awards list *The Legend Returns* as a finalist for Best Game.[^ref-24] The lead programmer also dates the *Games Magazine* award to 1994.[^ref-7] Presage's page does not separate the two releases.
 
 ### Modern Assessment
 
@@ -196,7 +196,7 @@ No compilation or digital-store re-release of *Lode Runner On-Line* was found du
 *The Mad Monks' Revenge* is the second of Presage's two Lode Runner games for Sierra. It reworks *The Legend Returns* for Windows 95 with online play.[^ref-1][^ref-7]
 
 - **Previous:** [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] (1994)
-- **Next:** None in the vault (*Lode Runner 2* was not a Sierra release)
+- **Next:** None (*Lode Runner 2* was not a Sierra release)
 - [[Sierra On-Line]]
 
 ## References
@@ -224,3 +224,4 @@ No compilation or digital-store re-release of *Lode Runner On-Line* was found du
 [^ref-21]: [Philadelphia Daily News, 1 August 1996, p. 27 – Marianne Costantinou's multimedia reviews (Newspapers.com clipping, Wayback copy)](https://web.archive.org/web/20241204110809/https://www.newspapers.com/article/philadelphia-daily-news/112563291/) – "more than 300 levels of play", 30 levels for solo play and 150 new levels for two players, some frustrating moves, joystick recommended
 [^ref-22]: [PC Player 12/98 – Lode Runner 2 feature, Internet Archive](https://archive.org/details/PC-Player-German-Magazine-1998-12) – Presage's Legend Returns (1994) and "Lode Runner Online" a year later with 150 additional two-player and 30 new single-player levels
 [^ref-23]: [Computer & Games (Brazil) No. 27 (October 1996), pp. 38-40 – Lode Runner On Line review, Internet Archive](https://archive.org/details/computer-games-br-27) – Sierra, Windows 95, 486 DX33/8 MB, Brasoft, R$80; 12 underground worlds, 180 stages, 120 stages created for two players
+[^ref-24]: [MacUser (US), March 1995, Internet Archive](https://archive.org/details/MacUserUSMar1995) – Eddy Awards, Best Game: winner and finalists

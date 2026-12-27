@@ -26,7 +26,7 @@ composer: ["Matthew Berardo", "Brian Salter"]
 
 The rules are those of the original. The runner collects every piece of gold on a single-screen level while avoiding the robed "mad monks", and digs holes with his blaster to trap them. Collecting the gold opens the exit to the next level.[^ref-7][^ref-2] Presage added collectible tools such as bombs, jackhammers, slime buckets and monk snares. It also added head-to-head and cooperative play for two players on one computer, and a level editor called the Game Generator.[^ref-7][^ref-5] The single-player game holds 150 levels in ten themed worlds of fifteen levels each.[^ref-2][^ref-8]
 
-Critics split over whether a faithful remake was enough. *Computer Gaming World* called it "a great game, but it arrives in a world which might have already passed it by".[^ref-5] *Next Generation* gave the PC version two stars out of five, and later gave the Mac version four.[^ref-6][^ref-9][^ref-2] *Games Magazine* named it Best New Arcade Game of 1994, and *Computer Games Strategy Plus* gave it its Best Arcade Game award.[^ref-1][^ref-10][^ref-28] Sierra followed it in 1995 with an enhanced edition, *[[1995 - Lode Runner On-Line - The Mad Monks' Revenge|Lode Runner On-Line: The Mad Monks' Revenge]]*.[^ref-2]
+Critics split over whether a faithful remake was enough. *Next Generation* gave the PC version two stars out of five, and later gave the Mac version four,[^ref-6][^ref-9][^ref-2] while *Computer Game Review* scored the Windows version 89%.[^ref-30] *Games Magazine* named it Best New Arcade Game of 1994, and *Computer Games Strategy Plus* gave it its Best Arcade Game award.[^ref-1][^ref-10][^ref-28] Sierra followed it in 1995 with an enhanced edition, *[[1995 - Lode Runner On-Line - The Mad Monks' Revenge|Lode Runner On-Line: The Mad Monks' Revenge]]*.[^ref-2]
 
 > [!info]- Game Info
 > **Developer:** Presage Software[^ref-1][^ref-3]
@@ -34,7 +34,7 @@ Critics split over whether a faithful remake was enough. *Computer Gaming World*
 > **Publisher:** [[Sierra On-Line]][^ref-1]
 > **Producer:** [[Jeff Tunnell]] (executive producer), [[Randy Dersham]] (producer), for [[Jeff Tunnell Productions]][^ref-4]
 > **Engine:** Custom, written in C/C++[^ref-10][^ref-1]
-> **Platforms:** Windows 3.1, MS-DOS, Macintosh (1994); PlayStation, Sega Saturn (Japan, 1996)[^ref-1][^ref-26]
+> **Platforms:** Windows 3.1, MS-DOS, Macintosh (1994); PlayStation (Japan 1996, North America 1998), Sega Saturn (Japan 1996)[^ref-1][^ref-26]
 > **Release Year:** 1994[^ref-1]
 > **Series:** Lode Runner
 > **Protagonist:** Jake Peril
@@ -43,9 +43,9 @@ Critics split over whether a faithful remake was enough. *Computer Gaming World*
 
 ## Story Summary
 
-Sierra's own magazine *InterAction* set out the premise in a sidebar on the series' history, where it is presented as the story of the 1983 original. The mad monks of the Evil Empire have stolen all the gold and gems in the world. The player is Jake Peril, "a notorious bounty hunter and all-around hero-type with indefatigable legs", whose job is to infiltrate their underground labyrinths and steal the riches back.[^ref-8] *Electronic Games* noted, however, that this "wacky backstory" was new to the remake and replaced the original game's Bungeling Empire.[^ref-11] The back of the Macintosh CD box still sends the player "racing underground through the evil Bungeling Empire".[^ref-29]
+The manual casts the player as Jake Peril, a "fearless bounty hunter known to your enemies as the Lode Runner". The rulers of the Evil Empire have plundered the world's gems and gold, and the goal is "to infiltrate their underground treasuries and win back every coin, trinket, and gemstone", past the robed mad monks who guard them.[^ref-29] *Electronic Games* noted that this "wacky backstory" was new to the remake and replaced the original game's Bungeling Empire.[^ref-11] The back of the Macintosh CD box still sends the player "racing underground through the evil Bungeling Empire".[^ref-29]
 
-The descent runs through ten underground worlds. The Sierra Chest's music list calls them Moss, Fungus, Ancient, Crystal, Ice, Fossil, Lava, Phosphorus, Dark and Industrial.[^ref-19] Wikipedia gives their in-game titles, such as Moss Caverns, the Lost City of Ur, Winter's Dungeon, Inferno's Playground, the Shadowlands and Meltdown Metropolis. In the Shadowlands the screen is dark except for a circle of light around the player.[^ref-2] A second player can join as Jake's partner Wes Reckless, who wears blue.[^ref-12][^ref-2] Short animations play between worlds. The manual warns that players who skip levels or play them out of order will miss these, including the final scene.[^ref-7]
+The descent runs through ten underground worlds. In order they are Moss Caverns, Fungus Delvings, the Lost City of Ur, the Crystal Hoard, Winter's Dungeon, Skeleton's Keep, Inferno's Playground, the Shimmering Caverns, the Shadowlands and Meltdown Metropolis.[^ref-29][^ref-41][^ref-2] In the Shadowlands the screen is dark except for a circle of light around the player.[^ref-2] A second player can join as Jake's partner Wes Reckless, who wears blue.[^ref-12][^ref-2] Short animations play between worlds. The manual warns that players who skip levels or play them out of order will miss these, including the final scene.[^ref-7]
 
 > [!warning]- Ending Spoiler
 > According to Wikipedia, the game ends in the industrial world with Jake calling an elevator to the surface. It arrives but malfunctions, leaving him to climb what is presumably a very tall staircase.[^ref-2]
@@ -74,18 +74,20 @@ Jake is introduced to new tools as he progresses, so the arsenal grows through t
 
 The blaster digs temporary holes. Monks that fall in are delayed, can be walked over, and always drop any gold they are carrying.[^ref-7] *Computer Gaming World* found the monks "proximity sensitive": they try to get as close to the player as they can, without realising they sometimes need to take the long way round. Players can exploit this by luring a monk to pick up unreachable gold and then trapping him to release it.[^ref-5] *InterAction* reported that "some of Doug Smith's original artificial intelligence programming was incorporated into the game's engine."[^ref-8]
 
-New tools, as listed by Game Bytes, *Electronic Games* and Wikipedia:[^ref-7][^ref-11][^ref-2]
+The manual introduces a new tool in each world:[^ref-29]
 
-- **Bombs:** small and large. Large bombs permanently destroy turf.
-- **Jackhammer:** breaks through bedrock.
-- **Slime bucket:** slows pursuers.
-- **Mad Monk Snare** and **Befuddlement Gas:** hold or stun monks.
-- **Pickaxe:** brings down rock from the ceiling to block enemies.
-- **Hideouts:** spots where Jake can hide from the monks.
-- **Spotlight:** for the dark levels.
-- **Transporter:** moves the player across the level.
+- **Laser blaster:** Jake's default tool, which never runs out.
+- **Small bomb and Boss Bomb:** the small one does no permanent damage and up to four can be carried. The Boss Bomb destroys everything in range for good, and only one can be carried.
+- **Hideout:** a cave where Jake can wait for the monks to pass.
+- **Mad Monk Snare:** hangs a monk upside down, but can catch Jake too.
+- **Slime bucket:** slows monks down; each bucket works once.
+- **Jackhammer:** drills permanent holes in bedrock.
+- **Befuddlement Gas:** disorients monks for several seconds and never runs out.
+- **Pickaxe:** brings down overhead turf and bedrock as a temporary barricade.
+- **Darkness spotlight:** the glow of Jake's pendant, his only light in the Shadowlands.
+- **Transporter:** a one-way link across the level, which monks can use too.
 
-New terrain includes "gooey turf" that slows everyone down, as well as trapdoor turf and bedrock.[^ref-2] *Next Generation* singled out "ice and slime".[^ref-6] Keys and locked doors also appear.[^ref-5][^ref-12]
+New terrain includes tar turf, which slows everyone down, trapdoor turf and bedrock.[^ref-29] *Next Generation* singled out "ice and slime".[^ref-6] Keys and locked doors also appear.[^ref-5][^ref-12]
 
 The Game Generator lets players build levels and whole level groups. Levels can be set by day or night, use any tile set and use any background music.[^ref-2][^ref-7] *Computer Gaming World* called its interface "solid, intuitive, and a 'lode' of fun".[^ref-5]
 
@@ -95,49 +97,48 @@ The Game Generator lets players build levels and whole level groups. Levels can 
 
 | Publication | Date | Platform | Verdict |
 |---|---|---|---|
+| *PC Player* (Germany) | October 1994 | Windows | 79, Heinrich Lenhardt[^ref-42] |
 | *Computer Gaming World* | November 1994 | Windows | 4/5 stars (Editors Speak box, p. 126), review by Paul C. Schuytema; pros "A classic game is reborn, and it plays like a dream"[^ref-5] |
 | *Computer Game Review* | November 1994 | Windows | 89% overall, from three reviewers' scores of 89, 91 and 88[^ref-30] |
+| *Power Play* (Germany) | November 1994 | Windows | 65%[^ref-43] |
 | *Electronic Games* | December 1994 | Not stated | B+, Bill Kunkel[^ref-11] |
 | *PC Joker* (Germany) | December 1994 | MS-DOS | 72%[^ref-31] |
+| *Play Time* (Germany) | December 1994 | PC | Fun 80%, graphics 75%, sound 80%[^ref-44] |
+| *Génération 4* (France) | December 1994 | PC | 50%[^ref-45] |
 | *PC Zone* (UK) | January 1995 | Windows | 50, Gareth Ramsay[^ref-32] |
 | *Pyramid* No. 11 | January 1995 | Not stated | Pyramid Pick[^ref-2] |
 | *Next Generation* No. 3 | March 1995 | PC | 2/5[^ref-6][^ref-2] |
-| *Wired* | April 1995 | Mac/DOS/Windows | Positive, Zach Meston[^ref-13] |
+| *Wired* | April 1995 | Mac/DOS/Windows | Positive: "even better" than the original, Zach Meston[^ref-13] |
+| *MacUser* (US) | May 1995 | Macintosh | Four mice, Roman Victor Loyola[^ref-46] |
 | *Next Generation* No. 8 | August 1995 | Macintosh | 4/5[^ref-9][^ref-2] |
 
-**Computer Gaming World.** Paul C. Schuytema loved the play but questioned the point of a straight remake. Judged as if seen for the first time, it was "a wonderful, wonderful product". Judged against late-1994 design, he wrote that it "falls a little short, being only a rehash of an earlier design". The magazine listed the cons as "More of a rehash than a reinvention. Doesn't push the envelope."[^ref-5]
+**Computer Gaming World.** Paul C. Schuytema loved the play but questioned the point of a straight remake. Judged as if seen for the first time, it was "a wonderful, wonderful product". Judged against late-1994 design, it "falls a little short, being only a rehash of an earlier design". The review then set that analysis aside: "The true measure of any game is how fun it is", and "Analysis aside, Loderunner will live on my hard drive long after this issue of CGW gets dog-eared and coffee stained."[^ref-5]
 
-**Electronic Games.** Bill Kunkel found the remake "remarkably faithful to the original, almost to the point of visual austerity". He argued that "A great game in 1983 should still be a great game today", but admitted the nagging feeling that it would have been more fun with state-of-the-art graphics.[^ref-11]
+**Electronic Games.** Bill Kunkel found the remake "remarkably faithful to the original, almost to the point of visual austerity". Kunkel argued that "A great game in 1983 should still be a great game today", but admitted the nagging feeling that it would have been more fun with state-of-the-art graphics.[^ref-11]
 
-**Computer Game Review.** One reviewer called the level builder "hands-down the best part of the product"; another found the Windows version "somewhat buggy, but not fatally so".[^ref-30]
+**Computer Game Review.** One reviewer called the level builder "hands-down the best part of the product"; another found the Windows version "somewhat buggy, but not fatally so", and thought Windows memory management might be more to blame than the game.[^ref-30]
+
+**German and French magazines.** *PC Player*'s Heinrich Lenhardt preferred it to run-of-the-mill platform games, calling it an intelligent test of reflexes with a first-class level editor.[^ref-42] *Power Play* enjoyed the chase and the editor but complained that Windows errors and crashes interrupted play.[^ref-43] *Génération 4* was disappointed: Sierra had not brought the game up to date, its graphics were still tiny, and it had too few new ideas to be a hit.[^ref-45]
 
 **PC Zone.** Gareth Ramsay granted that the game captured "all the atmosphere of the original", but objected that the original was ten years old and wrote that "There is far, far better value shareware available."[^ref-32]
 
 **Next Generation.** The PC review praised the 256-colour graphics, soundtrack and "gruesome" sound effects. It concluded that basic play "is about the same as the original, a fact that may not appeal to those looking for a unique challenge".[^ref-6] The Mac review a few months later was far warmer: "there isn't one aspect of it that isn't better than the original one." It added that "Internal arguments have prevented us from rating this game with five stars."[^ref-9]
 
-**Wired.** Zach Meston called it "even better" than the original and said it "drags Lode Runner kicking and screaming into the era of SVGA graphics and MIDI sound".[^ref-13]
-
 **Game Bytes.** Angel Lynn reported finishing all 150 levels and building 30 new ones after two weeks with the game. The review recommended the game "very highly" to fans of the original, while noting occasional Windows protection faults and video-driver complaints.[^ref-7]
 
-**Pyramid.** According to Wikipedia, the magazine contrasted the remake with a classic "which was almost instantly addictive", and noted that the monks now tear the player apart "in a delightfully graphic manner".[^ref-2]
-
-**Awards.** *Games Magazine* named the game Best New Arcade Game of 1994.[^ref-1][^ref-10] The game's lead programmer recalled that it won in the same year that *Myst* took *Games*' Game of the Year.[^ref-10] *Computer Games Strategy Plus* chose it as Best Arcade Game in its February 1995 awards, calling it "the hands down favorite to walk off with this award"; the runners-up were *Blackthorne*, *Pinball Fantasies* and *Monty Python's Complete Waste of Time*.[^ref-28] In autumn 1995 Sierra's *InterAction* added that *The Legend Returns* had been a finalist for *MacUser*'s Best Macintosh Game of the Year.[^ref-23] *PC Gamer US* nominated it for Best Puzzle Game of 1994, but the award went to Coktel Vision's *[[1993 - Goblins Quest 3|Goblins Quest 3]]*.[^ref-2]
+**Awards.** *Games Magazine* named the game Best New Arcade Game of 1994.[^ref-1][^ref-10] *Computer Games Strategy Plus* chose it as Best Arcade Game in its February 1995 awards, calling it "the hands down favorite to walk off with this award"; the runners-up were *Blackthorne*, *Pinball Fantasies* and *Monty Python's Complete Waste of Time*.[^ref-28] *MacUser* named it a finalist for Best Game in its Eddy Awards, which *SimCity 2000* won.[^ref-47] *PC Gamer US* nominated it for Best Puzzle Game of 1994, but the award went to Coktel Vision's *[[1993 - Goblins Quest 3|Goblins Quest 3]]*.[^ref-2]
 
 ### Modern Assessment
 
-MobyGames lists a 76% critic average from 17 ratings and a 3.7/5 player average from 38 ratings, for a Moby Score of 7.4 (as of December 2026).[^ref-1] The critic scores run from 50% (*Génération 4*, Windows version) to 92% (*Playmag*, PlayStation version). German magazines ranged from 65% (*Power Play* and *Video Games*) to 82% (*PC Games*).[^ref-27] On MyAbandonware the game holds about 4.4/5 from more than 200 votes (as of December 2026). Its Home of the Underdogs review calls it "not only worthy of the name, but ... also leaps and bounds better" than Brøderbund's original.[^ref-14] The GOG Dreamlist entry asking for a re-release had 628 votes as of December 2026, up from 411 that January. Several of its posts single out the level editor and couch co-op.[^ref-15]
+MobyGames lists a 76% critic average from 17 ratings and a 3.7/5 player average from 38 ratings, for a Moby Score of 7.4 (as of December 2026).[^ref-1] The critic scores run from 50% (*Génération 4*, Windows version) to 92% (*Playmag*, PlayStation version). German magazines ranged from 65% (*Power Play* and *Video Games*) to 82% (*PC Games*).[^ref-27] A Home of the Underdogs review reproduced on MyAbandonware calls it "not only worthy of the name, but ... also leaps and bounds better" than Brøderbund's original.[^ref-14] The GOG Dreamlist entry asking for a re-release had more than 600 votes as of December 2026. Several of its posts single out the level editor and couch co-op.[^ref-15]
 
 Later console versions drew a cooler response. IGN's 1998 review of Natsume's PlayStation compilation scored it 6 ("okay"), saying it was "just what you remember", though the characters were "extremely tiny".[^ref-16] *Next Generation* said the PlayStation release "adds little that's new" but was "well worth a look" for newcomers.[^ref-17]
-
-**Aggregate Scores:**
-- **MobyGames:** 76% critics (17 ratings); 3.7/5 players (38 ratings); Moby Score 7.4 (as of December 2026)[^ref-1]
-- **MyAbandonware:** 4.4/5 from 228 votes (as of December 2026)[^ref-14]
 
 ## Development
 
 ### Origins
 
-Presage Software was founded in 1986 and was based in San Rafael, California. Its company page listed *The Prince of Persia*, *Lemmings*, *Lode Runner* and *Star Wars Screen Entertainment* among its entertainment successes.[^ref-18] In 1993, according to lead programmer Daggert's own project page, "Presage Software acquired the rights to the classic Lode Runner game by Doug Smith and set out to create a new, updated version for modern machines."[^ref-10] The manual credits Doug Smith with the original game design.[^ref-29] The Italian magazine *K* reported that Smith took no direct part in the remake and gave only some advice.[^ref-33]
+Presage Software was founded in 1986 and was based in San Rafael, California. Its company page listed *The Prince of Persia*, *Lemmings*, *Lode Runner* and *Star Wars Screen Entertainment* among its entertainment successes.[^ref-18] In 1993, according to lead programmer Daggert's own project page, "Presage Software acquired the rights to the classic Lode Runner game by Doug Smith and set out to create a new, updated version for modern machines."[^ref-10] The manual credits Doug Smith with the original game design.[^ref-29] The Italian magazine *K* reported that Smith took no direct part in the remake and gave only some advice.[^ref-33] Hoelter said Smith visited the office a couple of times, answered questions about how the monks think and explained some of his choices, but "wasn't very involved with the development".[^ref-25]
 
 The project ran under [[Jeff Tunnell Productions]].[^ref-4] *InterAction* pointed out that these were "the same people who brought the world The Incredible Machine".[^ref-8] *Electronic Games* wrote that Presage re-created the game "under the guiding hand of Jeff Tunnell", and that Tunnell gave it its new backstory.[^ref-11] *InterAction* likewise credited "Jeff Tunnell and company" with adding the new features.[^ref-8]
 
@@ -147,16 +148,18 @@ MobyGames' Windows credits list:[^ref-4]
 
 - **Director:** Jake Hoelter
 - **Game engine:** Todd Daggert, Craig A. Vinet (the Macintosh manual adds Jake Hoelter[^ref-29])
-- **Platform programmers:** Jake Hoelter (Macintosh), Craig A. Vinet (MS-DOS), Todd Daggert (Windows)
+- **Platform programmers:** Jake Hoelter (Macintosh), Craig A. Vinet (MS-DOS), Todd Daggert (Windows)[^ref-29]
 - **Art director:** Steve Snyder
 - **Level director:** Dane Bigham (one of thirteen credited level designers)
 - **Music director:** Matthew Berardo
 - **Composition:** Matthew Berardo, Brian Salter
 - **Executive producer:** Jeffrey Tunnell (Jeff Tunnell Productions)
 - **Producer:** Randy Dersham
-- **Quality assurance:** Sierra's team under David Steele
+- **Quality assurance manager:** David Steele (Sierra)
 
-*Inside Mac Games* previewed the game in September 1994, before release, and called Hoelter "the most responsible party for the coding of this new release". It said he cited *Prince of Persia* as his inspiration.[^ref-24] In the same issue's interview with Presage, Hoelter said: "In the credits I'm listed as director, and that was really what I did." He added that he "wouldn't be comfortable taking design credit for the game".[^ref-25]
+*Inside Mac Games* previewed the game in September 1994, before release, and called Hoelter "the most responsible party for the coding of this new release". It said he cited *Prince of Persia* as his inspiration.[^ref-24] In the same issue's interview with Presage, the magazine introduced Hoelter as "the director and principle designer". Hoelter was more modest: "I wouldn't be comfortable taking design credit for the game. In the credits I'm listed as director, and that was really what I did. I organized a lot of good ideas from a lot of people. I had the final say on it, but it was really very much a group effort here at Presage."[^ref-25]
+
+The hero's name embarrassed him. The writer of the manual at Dynamix, who did not know who Hoelter was at first, chose the name "Jake Peril", and it was kept. "It's not in the game anywhere, but it's all through the manual," Hoelter said. "Now I'm afraid everyone will think I'm an egomaniac."[^ref-25]
 
 Daggert was lead programmer on both Presage Lode Runner games. The project page describes the job as dividing work among the team, shepherding "the Windows 3.1 and Windows 95 efforts" (the Windows 95 version being the 1995 follow-up) and maintaining the code base "between two different remote offices". It adds that the programmers also did design work: "there was no significant paper design to begin with. Game elements were brainstormed, added and balanced exclusively by the programmers as needed, especially in the case of Lode Runner Online."[^ref-10] In a later *Retro Gamer* interview, one of its programmers said the game "had been absolutely rushed", and that some ideas left on "the cutting-room floor" returned in the follow-up.[^ref-34]
 
@@ -182,15 +185,15 @@ Game Bytes also reported that there was "no copy protection to hassle about".[^r
 | Version | Date | Platform | Notes |
 |---|---|---|---|
 | 1.0x | August–September 1994 | Windows 3.1 | The US copyright record gives August 26, 1994 as the date of first publication (the copy registered was a CD-ROM); Game Bytes gives an official release date of September 1 and reviewed version 1.02; the Sierra Chest lists September 23[^ref-35][^ref-7][^ref-12] |
-| 1.3 | November 22, 1994 | Windows 3.1 | Patch: faster engine logic, a high scores list, and fixes for crashes, saved games and freezing in two-player mode[^ref-36] |
-| Release | 1994 | MS-DOS | Game Bytes expected it "late this month or early next month"; Sierra's ads listed DOS, Windows, Mac and DOS CD-ROM editions[^ref-7][^ref-5] |
-| Release | 1994–1995 | Macintosh | MobyGames dates it 1994; *Next Generation* reviewed it in August 1995[^ref-1][^ref-9] |
+| 1.3 | November 22, 1994 | Windows 3.1 | Patch: CD-ROM optimizations, faster engine logic, a high scores list, and fixes for crashes, saved games and freezing in two-player mode[^ref-36] |
+| Release | 1994 | MS-DOS | Game Bytes expected it "late this month or early next month"; Sierra's ads listed DOS, Windows, Mac and DOS CD-ROM editions. *PC Player* called it still in preparation in October; *PC Joker* reviewed it in December[^ref-7][^ref-5][^ref-42][^ref-31] |
+| Release | 1994 | Macintosh | On floppy ($49.95) and CD-ROM ($54.95) by *MacUser*'s May 1995 review[^ref-1][^ref-46] |
 | Release | February 16, 1996 | PlayStation (Japan) | Published by Patra (SLPS-00182)[^ref-37] |
 | Release | March 8, 1996 | Sega Saturn (Japan) | Published by Patra; MobyGames credits Presage as developer, while Wikipedia names Game Arts[^ref-38][^ref-26][^ref-2] |
 | Release | 1998 | PlayStation (North America) | Natsume's *Lode Runner*, packaged with *Lode Runner Extra*[^ref-16][^ref-2] |
-| Reissue | July 1, 1999 | PlayStation (Japan) | Budget release in Success's "SuperLite 1500" series (SLPM-86238); the March 30, 2000 date on MobyGames belongs to the SuperLite *Lode Runner 2*[^ref-39][^ref-38][^ref-40] |
+| Reissue | July 1, 1999 | PlayStation (Japan) | Budget release in Success's "SuperLite 1500" series (SLPM-86238); MobyGames dates it March 30, 2000, which PSXDataCenter gives to the SuperLite *Lode Runner 2*[^ref-39][^ref-38][^ref-40] |
 
-*Inside Mac Games* reported in September 1994 that Presage was already working on a CD-ROM version, planned for release "before Christmas", which was to feature "two new worlds" and Red Book audio.[^ref-24] That was a plan stated before the game's release.
+*Inside Mac Games* reported in September 1994 that Presage was already working on a CD-ROM version, planned for release "before Christmas", which was to feature "two new worlds" and Red Book audio.[^ref-24] Hoelter said its main addition would be new music, recorded with live musicians, and 16-bit sound.[^ref-25] CD-ROM editions did follow, including a Macintosh disc whose box still lists ten worlds.[^ref-46][^ref-29] The two extra worlds and the Red Book audio are not confirmed.
 
 Presage's later product page says it "ported LodeRunner 1.5 to the Playstation, called LodeRunner Extra".[^ref-20]
 
@@ -229,7 +232,7 @@ The PlayStation *Lode Runner* (1998) combined *The Legend Returns* with *Lode Ru
 
 *The Legend Returns* was the first of Presage's two Lode Runner games for Sierra. Its follow-up was built on the same code base, updated from 16-bit to 32-bit for Windows 95, and added network and modem play.[^ref-10]
 
-- **Previous:** None in the vault (the 1983 original was published by Brøderbund)
+- **Previous:** None (the 1983 original was a Brøderbund game)
 - **Next:** [[1995 - Lode Runner On-Line - The Mad Monks' Revenge|Lode Runner On-Line: The Mad Monks' Revenge]] (1995)
 - [[Jeff Tunnell Productions]]
 - [[Jeff Tunnell]]
@@ -260,7 +263,6 @@ The PlayStation *Lode Runner* (1998) combined *The Legend Returns* with *Lode Ru
 [^ref-20]: [Presage Software – LodeRunner Extra product page (Wayback, 1999)](https://web.archive.org/web/19991004042959/http://www.presage.com:80/pLRPSX.html) – "Presage ported LodeRunner 1.5 to the Playstation, called LodeRunner Extra"; publisher Natsume
 [^ref-21]: [Wikipedia – Lode Runner](https://en.wikipedia.org/wiki/Lode_Runner) – series table: The Legend Returns (1994, Presage/Sierra), Lode Runner Online (1995), Lode Runner 2 (1998, Presage, GT Interactive and MacSoft)
 [^ref-22]: [Mad Monks' Revenge: Definitive Edition (Quark Robot)](https://mmr.quarkrobot.com/) – fan-made cross-platform re-creation of Lode Runner Online, same graphics and gameplay; notes both games were developed by Presage and that the Presage Lode Runner titles are owned by Activision/Sierra
-[^ref-23]: [InterAction (Sierra), Fall 1995, Internet Archive](https://archive.org/details/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US) – "The new Legend Returns has already taken Best New Arcade Game honors (Games Magazine) and was a finalist for Best Macintosh Game of the Year (Mac User Magazine)"
 [^ref-24]: [Inside Mac Games, September 1994 – "Sneak Peek: Lode Runner: The Legend Returns" by Hartley G. Lesser (discmaster.textfiles.com)](https://discmaster.textfiles.com/file/2769/TricksOfTheMacGameProgrammingGurus.iso/Information/Inside%20Mac%20Games/9409%20%28September%201994%29/IMG%20Sep%E2%81%8494/IMG%20Sep_94.rsrc/TEXT_137.txt) – pre-release preview (not a review): Hoelter "the most responsible party for the coding", published by Sierra/Dynamix, planned CD-ROM with two new worlds, 150 regular levels and "20 or so" two-player levels
 [^ref-25]: [Inside Mac Games, September 1994 – "IMG Interview: Presage Software" by Richard Rouse III (discmaster.textfiles.com)](https://discmaster.textfiles.com/file/2769/TricksOfTheMacGameProgrammingGurus.iso/Information/Inside%20Mac%20Games/9409%20%28September%201994%29/IMG%20Sep%E2%81%8494/IMG%20Sep_94.rsrc/TEXT_135.txt) – interview with Jake Hoelter: his role as director
 [^ref-26]: [MobyGames – Lode Runner: The Legend Returns, releases](https://www.mobygames.com/game/1131/lode-runner-the-legend-returns/releases/) – dates, publishers and countries by platform
@@ -278,3 +280,10 @@ The PlayStation *Lode Runner* (1998) combined *The Legend Returns* with *Lode Ru
 [^ref-38]: [Japanese Wikipedia – Lode Runner](https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%89%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC) – PlayStation (February 16, 1996) and Saturn (March 8, 1996) versions from Patra; SuperLite 1500 reissue July 1, 1999
 [^ref-39]: [PSXDataCenter – SLPM-86238](https://psxdatacenter.com/games/J/L/SLPM-86238.html) – The Legend Returns, SuperLite 1500 Series; publisher Success; July 1, 1999
 [^ref-40]: [PSXDataCenter – SLPM-86460](https://psxdatacenter.com/games/J/L/SLPM-86460.html) – Lode Runner 2, SuperLite 1500 Series; March 30, 2000
+[^ref-41]: [Lode Runner: The Legend Returns – The Official Guide to the Evil Empire (Prima), Internet Archive](https://archive.org/details/Lode_Runner_Legend_Returns_Guide) – chapter for each world, including the Lost City of Ur, Shimmering Caverns and the Shadowlands
+[^ref-42]: [PC Player (Germany), October 1994, Internet Archive](https://archive.org/details/PC-Player-German-Magazine-1994-10) – Heinrich Lenhardt, score 79; Windows 3.1, about 100 DM; CD-ROM and DOS versions in preparation
+[^ref-43]: [Power Play (Germany), November 1994, pp. 86-87, Internet Archive](https://archive.org/details/powerplaymagazine-1994-11) – 65%; "runs only under Windows"; about 120 DM
+[^ref-44]: [Play Time (Germany), December 1994, p. 88, Internet Archive](https://archive.org/details/play-time-1994-12) – fun 80%
+[^ref-45]: [Génération 4 No. 72 (December 1994), Internet Archive](https://archive.org/details/generation4-magazine-072) – "Tests express", 50%
+[^ref-46]: [MacUser (US), May 1995, p. 61, Internet Archive](https://archive.org/details/MacUserUSMay1995) – Roman Victor Loyola, four mice; $49.95, CD-ROM $54.95
+[^ref-47]: [MacUser (US), March 1995, Internet Archive](https://archive.org/details/MacUserUSMar1995) – Eddy Awards, Best Game: winner and finalists
