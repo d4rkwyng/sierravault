@@ -23,11 +23,9 @@ tags: [1990s, metaltech, sierra, simulation]
 
 ## Overview
 
-The *Metaltech Earthsiege Expansion Pack* was an add-on expansion for the original *[[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]]*, developed by [[Dynamix]] and published by [[Sierra On-Line]] in 1995.[^ref-1][^ref-24][^ref-49] The expansion continued the struggle between humanity and the Cybrid war machines, picking up the narrative three months after the events of the base game.[^ref-1][^ref-17] Sierra's own *InterAction* preview puts the nearest Cybrid ships 90 days from Earth's orbit.[^ref-58] It adds three new campaigns, several new landscapes, a new HERC (the Apocalypse) and several new Cybrid weapons, and it requires the original game to play.[^ref-1][^ref-24]
+The *Metaltech Earthsiege Expansion Pack* was an add-on expansion for the original *[[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]]*, developed by [[Dynamix]] and published by [[Sierra On-Line]] in 1995.[^ref-1][^ref-24][^ref-49] Humanity has just beaten the Cybrid war machines when a second wave of them approaches from the space colonies.[^ref-64] The pack adds three new campaigns, two new terrains, a new HERC (the Apocalypse) and new weapons on both sides, and it requires the original game to play.[^ref-64]
 
-The setting is the 25th or 26th century,[^ref-27] and the expansion keeps the game's core premise of piloting HERCs (Humaniform-Emulation Roboticized Combat Unit with Leg-Articulated Navigation) against automated Cybrid enemies.[^ref-3] The game's official description sets it up this way: "The attack on Earth by the Cybrids has been repelled and humanity is starting to rebuild. But a second wave is already incoming, and the battle starts again."[^ref-1]
-
-Dynamix created the Metaltech universe as its own setting after losing the Battletech licence to Activision,[^ref-52] and the *Tribes* series of multiplayer shooters later grew out of it as a spin-off.[^ref-53]
+The expansion is set in the 26th century; Sierra's preview in *InterAction* opens with a log entry dated March 2, 2553.[^ref-58][^ref-52] Like the base game, it puts the player in the cockpit of a HERC (Humaniform-Emulation Roboticized Combat Unit with Leg-Articulated Navigation).[^ref-3]
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-17]
@@ -51,31 +49,19 @@ Dynamix created the Metaltech universe as its own setting after losing the Battl
 
 In the series backstory, the Cybrids (cybernetic-hybrid machines) were mass-produced and used for war, to the point of a nuclear war that devastated Earth's population, before they turned against their human creators.[^ref-27]
 
-### The First Wave Repelled
-
-The original *Metaltech: Earthsiege* contains 45 missions across 8 campaigns.[^ref-27] By the end of it the Cybrid attack on Earth has been repelled and humanity is starting to rebuild.[^ref-1]
-
 ### The Second Wave
 
-The expansion pits humanity against a second wave of Cybrid attackers three months after the end of the original game.[^ref-17][^ref-27] It opens with a full-motion video introduction,[^ref-17][^ref-27] and players return to their HERC cockpits across new landscapes, with new hardware on both sides.[^ref-1] The box tells it this way: "Swarming in from our space colonies are glittering clouds of transports bursting with advanced new Cybrid warcraft." The player must disrupt the landings and "find Prometheus—the coldly murderous AI that began the EarthSiege".[^ref-64] Sierra's own magazine, *InterAction*, previewed the setup in a Mark Crowe feature in Spring 1995: after twenty years of war mankind has won back its homeworld, but a massive Cybrid re-invasion fleet of 10,000 ships is on its way from the outer colony worlds, the nearest only 90 days from Earth's orbit.[^ref-58] The preview is framed as a personal log dated March 2, 2553, by Maj-Gen J. Gierling, commander-in-chief of the Earth Defense Force.[^ref-58] *The Encyclopedia of Science Fiction* describes the expansion as one that "largely repeats the structure of the first game, centred on an attack on Earth by Cybrids who have been rebuilding their strength in space colonies," and notes that *Earthsiege 2* continues the story from the expansion pack.[^ref-52]
+The Dynamix Wiki and Wikipedia place the new campaigns three months after the original game, and *InterAction*'s preview had the nearest Cybrid ships "only 90 days" away. The box says the siege will begin again "within days".[^ref-17][^ref-27][^ref-58][^ref-64] It describes the invasion this way: "Swarming in from our space colonies are glittering clouds of transports bursting with advanced new Cybrid warcraft." The player must disrupt the landings and "find Prometheus—the coldly murderous AI that began the EarthSiege".[^ref-64] A full-motion video introduction sets the scene.[^ref-17][^ref-27] Sierra's own magazine, *InterAction*, previewed the setup in a Mark Crowe feature in Spring 1995: after twenty years of war mankind has won back its homeworld, but a Cybrid fleet of 10,000 ships is on its way from the outer colony worlds.[^ref-58] The preview is framed as the personal log of Maj-Gen J. Gierling, commander-in-chief of the Earth Defense Force.[^ref-58] *The Encyclopedia of Science Fiction* describes the expansion as one that "largely repeats the structure of the first game, centred on an attack on Earth by Cybrids who have been rebuilding their strength in space colonies," and notes that *Earthsiege 2* continues the story from the expansion pack.[^ref-52]
 
 ## Gameplay
 
 ### Interface and Controls
 
-The *Earthsiege Expansion Pack* keeps the first-person mech simulation gameplay of the base game, placing players in the cockpit of HERC war machines.[^ref-3][^ref-6] The expansion requires the original *Metaltech: Earthsiege* to play.[^ref-24]
-
-Each HERC has its own HUD layout, but all of them show radar, weapons and damage information.[^ref-3] *PC Games* noted that the expansion extended the support for Thrustmaster controllers and otherwise left the graphics, sound and controls unchanged.[^ref-65] The base game's page covers [[1994 - Metaltech - Earthsiege|its controls and combat]] in more detail.
+The *Earthsiege Expansion Pack* keeps the first-person mech simulation of the base game.[^ref-3][^ref-6] *PC Games* noted that the expansion extended the support for Thrustmaster controllers and otherwise left the graphics, sound and controls unchanged.[^ref-65] The base game's page covers [[1994 - Metaltech - Earthsiege|its controls and combat]] in more detail.
 
 ### Structure and Progression
 
-The expansion's new campaigns plug into the original game's three modes of play:[^ref-3][^ref-17]
-
-**Instant Action:** Drops players straight into a combat scenario. According to Collection Chamber's retrospective, "This is the most frenetic option, but you never know what you're gonna get."[^ref-3]
-
-**Single Mission:** Lets players choose from a number of levels for a single playthrough.[^ref-3]
-
-**Career Mode:** Links missions together into an ongoing story, with the added bonus of scavenging for parts and upgrading your HERC.[^ref-3] The expansion is switched on with a toggle in the options menu, which resets the game with the new career mode replacing the old. Save files are separate, so salvaged weapons cannot be carried over, according to Collection Chamber.[^ref-3] Two magazines of the time say that a pilot can move across: *PC Zone* mentioned "the ability to import a character from the original product",[^ref-66] and *Power Play* wrote that veterans could take over their careers.[^ref-67] Career difficulty can be set to one of four levels.[^ref-65]
+The expansion adds its three campaigns to career play.[^ref-64] A toggle in the options menu switches to it, and its career then takes the place of the original one.[^ref-3] Save files are separate, so salvaged weapons cannot be carried over, according to Collection Chamber.[^ref-3] Two magazines of the time say that a pilot can move across: *PC Zone* mentioned "the ability to import a character from the original product",[^ref-66] and *Power Play* wrote that veterans could take over their careers.[^ref-67] Career difficulty can be set to one of four levels.[^ref-65]
 
 ### Expansion Content
 
@@ -94,13 +80,13 @@ Collection Chamber found the expansion missions "far more diverse" than the orig
 
 ### Contemporary Reviews
 
-MobyGames lists a 76% critic average for the expansion, based on three ratings: *PC Games* (87%), *Score* (70%) and *Play Time* (70%).[^ref-1] *Power Play*'s 86% is not among them.[^ref-67]
+MobyGames lists a 76% critic average for the expansion, based on three ratings: *PC Games* (87%), *Score* (70%) and *Play Time* (70%).[^ref-1]
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | Power Play (Germany), July 1995 | 86% (Graphics 76%, Sound 64%) | Awarded its "Besonders empfehlenswert" (especially recommended) badge. The new scenario "motiviert dank neuer Waffen und Gegner nachhaltig" (stays motivating thanks to new weapons and enemies). Signed "sg"; about DM 50[^ref-67] |
 | PC Games (Germany), August 1995 | 87% | For owners of the original who crave new missions, "führt an diesem Zusatz kein Weg vorbei" (there is no way around this add-on). Signed "pm"; about DM 70[^ref-65] |
-| Play Time (Germany), August/September 1995 | Graphics 68%, Sound 65%, Fun 70% | Short review signed "lg", priced at about DM 110. It praised the "grafisch neu gestalteten Landschaften" (graphically redesigned landscapes) of the new campaigns, but found the disk only "einigermaßen" (somewhat) worth a look, and only for owners of the base game[^ref-63] |
+| Play Time (Germany), August/September 1995 | Graphics 68%, Sound 65%, Fun 70% | Short review signed "lg", priced at about DM 110. It said the "grafisch neu gestalteten Landschaften" (graphically redesigned landscapes) of the new campaigns gave real value for the money, and called the disk "einigermaßen" (somewhat) worth a look for owners of the base game[^ref-63] |
 
 ### German Localization
 
@@ -108,16 +94,13 @@ MobyGames lists a 76% critic average for the expansion, based on three ratings: 
 
 ### Modern Assessment
 
-| Source | Score |
-|--------|-------|
-| MobyGames (expansion) | 76% critic average, 3 ratings[^ref-1] |
-| MyAbandonware (expansion) | 4.56/5 from 18 votes[^ref-24] |
+MyAbandonware users rate the expansion 4.56 out of 5, from 18 votes.[^ref-24]
 
 ## Development
 
 ### Origins
 
-Dynamix had developed the first *MechWarrior* game in 1989, when it still had a publishing agreement with Activision.[^ref-11] After that, Dynamix lost the Battletech licence to Activision and responded by creating its own Metaltech continuity with its own HERCULAN war machines.[^ref-52] *Earthsiege* is not part of FASA's BattleTech universe.[^ref-6]
+Dynamix had developed the first *MechWarrior* game in 1989, when it still had a publishing agreement with Activision.[^ref-11] According to *The Encyclopedia of Science Fiction*, Dynamix then lost the Battletech licence to Activision and responded by creating its own Metaltech setting.[^ref-52] *Earthsiege* is not part of FASA's BattleTech universe.[^ref-6]
 
 ### Production
 
@@ -153,17 +136,17 @@ MobyGames credits 25 people on the expansion.[^ref-1] MobyGames and the Dynamix 
 
 ### Technical Development
 
-The original *Earthsiege* initially suffered from many problems, including a badly implemented career mode, but these subsided once updates arrived.[^ref-3] Sierra issued a patch for the expansion in September 1995. Its readme says that it "will fix lockups during a mission usually around CAMPAIGN 4 MISSION 8".[^ref-68]
+PCGamingWiki says the CD version added a new introductory video and spoken mission briefings that the floppy version lacked.[^ref-70] Sierra issued a patch for the expansion in September 1995. Its readme says that it "will fix lockups during a mission usually around CAMPAIGN 4 MISSION 8".[^ref-68]
 
 ### Release Context
 
-The expansion was out by mid-1995: *Power Play* reviewed it in its July issue.[^ref-67] Sierra's UK mail-order list of 11 August 1995 still marked both the CD and the 3.5" disk version, at £19.99 each, as not yet released.[^ref-69] Activision's *MechWarrior 2: 31st Century Combat* shipped for DOS on July 24, 1995.[^ref-54] Earlier, the UK magazine *PC Games* (issue 10, catalogued by the Internet Archive as May 1995; not the German *PC Games*) reported in its news pages that "an Earthsiege expansion disk will be available from next month," with new enemy HERCs, upgradeable versions of existing weapons and approximately 20 new missions interspersed with previously unseen cinematic sequences.[^ref-59] The preceding issue (#9, catalogued as April 1995), reviewing the CD-ROM version of the base game, had already told readers to "look out for the inevitable expansion disk and then EarthSiege 2 later this year."[^ref-62]
+The expansion was out by mid-1995: *Power Play* reviewed it in its July issue.[^ref-67] Sierra's UK mail-order list of 11 August 1995 still marked both the CD and the 3.5" disk version, at £19.99 each, as not yet released.[^ref-69] Earlier, the UK magazine *PC Games* (issue 10, catalogued by the Internet Archive as May 1995; not the German *PC Games*) reported in its news pages that "an Earthsiege expansion disk will be available from next month," with new enemy HERCs, upgradeable versions of existing weapons and approximately 20 new missions interspersed with previously unseen cinematic sequences.[^ref-59] The preceding issue (#9, catalogued as April 1995), reviewing the CD-ROM version of the base game, had already told readers to "look out for the inevitable expansion disk and then EarthSiege 2 later this year."[^ref-62]
 
 ### Technical Specifications
 
 #### System Requirements
 
-The expansion requires the base game.[^ref-24] MobyGames lists these specifications for the expansion's own DOS release:[^ref-1]
+MobyGames lists these specifications for the expansion's own DOS release:[^ref-1]
 
 **Expansion Pack (per MobyGames):**
 | Component | Requirement |
@@ -171,7 +154,7 @@ The expansion requires the base game.[^ref-24] MobyGames lists these specificati
 | CPU | Intel i386 DX |
 | RAM | 4 MB |
 | Operating System | PC/MS-DOS 5.0 |
-| Media | CD-ROM (1× drive); also sold on 3.5" disk[^ref-69] |
+| Media | CD-ROM (1× drive); also a 3.5" disk version[^ref-69][^ref-70] |
 | Video | VGA |
 | Sound | General MIDI, Pro Audio Spectrum, Sound Blaster |
 
@@ -179,20 +162,18 @@ The expansion requires the base game.[^ref-24] MobyGames lists these specificati
 
 | Version | Date | Notes |
 |---------|------|-------|
-| Speech Pack | 1994 | Added digitized speech to the base game[^ref-27] |
-| Expansion Pack | 1995 | New campaigns, HERC, weapons[^ref-1] |
+| Expansion Pack | 1995 | CD-ROM and 3.5" disk versions[^ref-69][^ref-70] |
 | Expansion patch | September 1995 | Fixes the Campaign 4, Mission 8 lockup[^ref-68] |
-| Base-game freeware release | 2015 | Hi-Rez Studios made the base *Earthsiege* free; no source found names the expansion[^ref-55][^ref-27] |
 
 ## Legacy
 
 ### Evolution to Tribes
 
-The Metaltech universe that *Earthsiege* began went on to include *[[1996 - Earthsiege 2|Earthsiege 2]]* (1996), *Metaltech: Battledrome* (1994), the strategy games *MissionForce: CyberStorm* (1996) and *Cyberstorm 2: Corporate Wars* (1998), and the direct sequel *Starsiege* (1999). It also produced the first-person shooters *Starsiege: Tribes* (1998), *Tribes 2* (2001), *Tribes: Aerial Assault* (2002), *Tribes: Vengeance* (2004) and *Tribes: Ascend* (2012).[^ref-27] The *Tribes* series is a spin-off from the Metaltech mecha simulation series.[^ref-53]
+The story continues in *[[1996 - Earthsiege 2|Earthsiege 2]]*, which follows on from this expansion.[^ref-52] The wider Metaltech setting later led to *[[1999 - Starsiege|Starsiege]]* and the *Tribes* series of multiplayer shooters.[^ref-27][^ref-53]
 
 ### Preservation Status
 
-MyAbandonware lists the expansion as abandonware.[^ref-24] On October 23, 2010, Hi-Rez Studios announced that it had bought the *Tribes* IP from InstantAction.[^ref-53] In 2015, for the franchise's 21st anniversary, Hi-Rez made every game in the franchise free to download, starting with 1994's *Metaltech: Earthsiege*.[^ref-53][^ref-27] *PC Gamer*'s list of the newly free games names *Earthsiege* and *Earthsiege 2* but not the expansion pack.[^ref-55]
+MyAbandonware lists the expansion as abandonware.[^ref-24] On October 23, 2010, Hi-Rez Studios announced that it had bought the *Tribes* IP from InstantAction.[^ref-53] In 2015, for the franchise's 21st anniversary, Hi-Rez made every game in the franchise free to download, starting with 1994's *Metaltech: Earthsiege*.[^ref-53][^ref-27] *PC Gamer*'s list of the newly free games names *Earthsiege* and *Earthsiege 2* but not the expansion pack.[^ref-55] PCGamingWiki, without citing a source, says the English floppy version of the expansion was released as freeware with the main game.[^ref-70]
 
 The Collection Chamber maintains a pre-configured DOSBox package that includes the Expansion Pack and the Campaign 4, Mission 8 fix.[^ref-3]
 
@@ -200,7 +181,6 @@ The Collection Chamber maintains a pre-configured DOSBox package that includes t
 
 **Purchase / Digital Stores**
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/metaltech-earthsiege-expansion-pack) – Community Dreamlist (not officially available)
-- Hi-Rez Studios made the base *Earthsiege* free in 2015; no source found says the expansion was included[^ref-55]
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/metaltech-earthsiege-expansion-pack-2wb) – DOS version download[^ref-24]
@@ -237,7 +217,6 @@ The Collection Chamber maintains a pre-configured DOSBox package that includes t
 [^ref-51]: [Sierra Chest – Metaltech: Earthsiege: Expansion Pack](https://sierrachest.com/index.php?a=games&id=218&title=earthsiege-1-expansion&fld=general) – Developer, publisher, 3-Space engine
 [^ref-52]: [The Encyclopedia of Science Fiction – Metaltech](https://sf-encyclopedia.com/entry/metaltech) – Dynamix lost the Battletech licence to Activision and created the Metaltech continuity; the expansion's space-colony premise; *Earthsiege 2* continues from the expansion
 [^ref-53]: [Wikipedia – Tribes (video game series)](https://en.wikipedia.org/wiki/Tribes_(video_game_series)) – Tribes as a Metaltech spin-off; Hi-Rez's 2010 IP purchase from InstantAction; 2015 free release
-[^ref-54]: [Wikipedia – MechWarrior 2: 31st Century Combat](https://en.wikipedia.org/wiki/MechWarrior_2:_31st_Century_Combat) – MS-DOS release date, July 24, 1995
 [^ref-55]: [PC Gamer – Hi-Rez makes previous Tribes games free (Wayback, 2015)](https://web.archive.org/web/20151030184042/http://www.pcgamer.com/hi-rez-makes-previous-tribes-games-free/) – Full list of newly free games: Earthsiege, Earthsiege 2 and the Tribes titles; no expansion listed
 [^ref-58]: [InterAction Magazine, Spring 1995 (Sierra On-Line) – Internet Archive](https://archive.org/details/InterAction_Magazine_Spring_1995_1995_Sierra_On-Line_US) – Sierra's own magazine; "NEW! EarthSiege Expansion Pack" by Mark Crowe, pp. 44–45: Maj-Gen J. Gierling's in-universe log dated March 2, 2553; re-invasion fleet 90 days out, three new campaigns, Apocalypse HERC, new weapons (OCR text read; p.45 page image checked)
 [^ref-59]: [PC Games (UK) issue 10 – Internet Archive](https://archive.org/details/pcgames-10) – News item: Earthsiege expansion disk "available from next month", about 20 new missions, new enemy HERCs (OCR text read); the UK magazine, distinct from the German PC Games
@@ -249,3 +228,4 @@ The Collection Chamber maintains a pre-configured DOSBox package that includes t
 [^ref-67]: [Power Play 7/95, p. 105 – Internet Archive](https://archive.org/details/powerplaymagazine-1995-07) – review of the expansion, 86%
 [^ref-68]: [Sierra – Earthsiege Expansion Patch (Internet Archive)](https://archive.org/details/ESXPANPT_ZIP) – official patch; readme dated September 26, 1995
 [^ref-69]: [Sierra On-Line Ltd – mail order catalogue list, 11/08/95 (Internet Archive)](https://archive.org/details/sierra-on-line-uk-support-correspondence-order-form) – Earthsiege Expansion Disk, PC CD and PC 3.5, *19.99; "* – game not yet released"
+[^ref-70]: [PCGamingWiki – Metaltech: Earthsiege](https://www.pcgamingwiki.com/wiki/Metaltech:_Earthsiege) – CD and floppy differences for the expansion; freeware note
