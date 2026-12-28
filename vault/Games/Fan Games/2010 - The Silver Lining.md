@@ -22,7 +22,7 @@ tags: [2010s, adventure, king-s-quest-unofficial-fan-game, sierra]
 
 ## Overview
 
-The Silver Lining (TSL) is an episodic fan-made adventure game based on Sierra's King's Quest series, developed and released in free download format by [[Phoenix Online Studios]] for Microsoft Windows, beginning with Episode 1 on July 10, 2010.[^ref-35] Phoenix's own project page described a 1,500+ page script spanning nine chapters, hundreds of characters, gigabytes of 2D and 3D artwork, and both a live and online voice-over cast.[^ref-2] Originally titled *King's Quest IX: Every Cloak Has A Silver Lining*, the game was in production from October 2000 and was made by an unpaid, all-volunteer group working online from several countries.[^ref-19][^ref-23]
+The Silver Lining (TSL) is a free, episodic fan game for Windows that continues Sierra's [[King's Quest Series|King's Quest series]]. [[Phoenix Online Studios]] released its first episode on July 10, 2010.[^ref-35] Originally titled *King's Quest IX: Every Cloak Has A Silver Lining*, the game was in production from October 2000 and was made by an unpaid, all-volunteer group working online from several countries.[^ref-19][^ref-23]
 
 Phoenix's own blurb describes the game as the King's Quest series rising again, with Daventry "recreated in a 3D environment with a talented cast of voice actors"; King Graham searches for a way to save his children from a curse and uncovers shadows from Queen Valanice's past.[^ref-10] Five episodes were planned; four were released between 2010 and 2011, while the fifth and final episode, "A Thousand Times Good Night," remained unreleased after multiple delays.[^ref-19][^ref-5]
 
@@ -43,15 +43,15 @@ The project faced legal obstacles from two successive rights holders. Vivendi Un
 
 The Silver Lining opens on what should be a joyous occasion: the wedding of Princess Rosella and Edgar on the Isle of the Crown, in the Land of the Green Isles, where her twin brother Alexander rules with Cassima.[^ref-5][^ref-21] As Rosella is about to take her vow, a stranger in a black cloak casts a spell that renders her unconscious, and Alexander suffers the same fate elsewhere in the castle.[^ref-5] King Graham, who was present with Queen Valanice but unable to prevent the tragedy, must once again find the courage to save his family.[^ref-21][^ref-10]
 
-As Graham searches for answers, his journey takes him across the Green Isles, the setting of King's Quest VI: Heir Today, Gone Tomorrow, visiting the Oracle on the Isle of the Sacred Mountain and the Arch Druid on the Isle of the Mists.[^ref-5][^ref-19] He seeks the help of ancient druidic artifacts with the power to undo the evil cast upon his children.[^ref-19]
+As Graham searches for answers, his journey takes him across the Green Isles, the setting of King's Quest VI: Heir Today, Gone Tomorrow, visiting the Oracle on the Isle of the Sacred Mountain and the Arch Druid on the Isle of the Mists.[^ref-5][^ref-19] The druids' old artifacts may hold the power to lift the curse.[^ref-19]
 
-Throughout his journey, Graham uncovers shadows from Queen Valanice's past that bear on the curse and the figure behind it.[^ref-10] The story draws on characters from across the King's Quest series, including the return of Mannanan from King's Quest III: To Heir Is Human and Pan from King's Quest IV: The Perils of Rosella.[^ref-19] Phoenix's blurb closes on the question: "Can he come to terms with the past in order to ensure a happy future for the Royal family?"[^ref-10]
+Throughout his journey, Graham uncovers shadows from Queen Valanice's past that bear on the curse and the figure behind it.[^ref-10] The story draws on characters from across the King's Quest series, including the return of Manannan from King's Quest III: To Heir Is Human and Pan from King's Quest IV: The Perils of Rosella.[^ref-19] Phoenix's blurb closes on the question: "Can he come to terms with the past in order to ensure a happy future for the Royal family?"[^ref-10]
 
 ## Gameplay
 
 ### Interface and Controls
 
-The Silver Lining is designed as a 3D cinematic third-person point-and-click adventure game.[^ref-2] While the game features 3D graphics, its gameplay departs from Sierra On-Line's last official King's Quest release, King's Quest: Mask of Eternity, which was mainly criticized for its RPG-like atmosphere, and settles into the style created by the earlier titles in the series.[^ref-19]
+The Silver Lining is designed as a 3D cinematic third-person point-and-click adventure game.[^ref-2]
 
 Phoenix described the game as "screen-to-screen," and King Graham is controlled with an icon-based interface in a 3D world built with the Torque Game Engine.[^ref-2][^ref-21] The common actions (walk, look, interact and talk) sit alongside the inventory, with four slots for recently used items, and a narrator voices the reaction to every player action.[^ref-21]
 
@@ -60,24 +60,24 @@ Phoenix described the game as "screen-to-screen," and King Graham is controlled 
 The game was designed as an episodic adventure divided into multiple chapters:[^ref-4]
 
 - **Episode 1: What Is Decreed Must Be** – Released July 10, 2010; introduces the curse and Graham's initial investigation[^ref-5][^ref-21]
-- **Episode 2: Two Households** – Released September 18, 2010; adds new locations such as Chess Land and Nymph Island, plus interface improvements[^ref-5][^ref-22]
+- **Episode 2: Two Households** – Released September 18, 2010; adds new locations such as Chess Land and Nymph Island, plus interface improvements[^ref-5][^ref-58]
 - **Episode 3: My Only Love Sprung from My Only Hate** – Released February 17, 2011; contains more puzzles than the first two episodes[^ref-5][^ref-19]
-- **Episode 4: 'Tis in My Memory Locked, And You Yourself Shall Keep the Key of It** – Released November 6, 2011; the final released episode[^ref-5][^ref-27]
+- **Episode 4: 'Tis in My Memory Locked, And You Yourself Shall Keep the Key of It** – Released November 6, 2011; the final released episode, in which Queen Valanice is briefly playable[^ref-5][^ref-27][^ref-48]
 - **Episode 5: A Thousand Times Good Night** – Announced but never released; remains unreleased; see Legacy for Phoenix's later announcements[^ref-19][^ref-5][^ref-31][^ref-32]
 
 ### Puzzles and Mechanics
 
-True to its King's Quest heritage, The Silver Lining has Graham collect inventory items, hold conversations, examine the environment, and use a map to sail between the isles of the archipelago.[^ref-21] Episode 1 leans heavily on animated sequences. From Episode 2, players can switch between short and extended narrations and toggle between walking and running.[^ref-21][^ref-22] Episode 3 returns to more classic problem-solving, and note-taking is recommended.[^ref-19]
+True to its King's Quest heritage, The Silver Lining has Graham collect inventory items, hold conversations, examine the environment, and use a map to sail between the isles of the archipelago.[^ref-21] Episode 1 leans heavily on animated sequences. From Episode 2, players can switch between short and extended narrations and toggle between walking and running.[^ref-58]
 
 ## Reception
 
 ### Contemporary Reviews
 
-**Episode 1.** Critics admired the effort more than the game. John Walker of Rock Paper Shotgun called its cutscenes, dialogue and "piles of love" a "remarkable achievement," but thought it a shame that so much time went on the story and so little on puzzles.[^ref-40] HonestGamers gave it 2.5 out of 5: "As a paean to Roberta Williams it's admirable, but as a game it just doesn't live up to its billing."[^ref-41] GamesRadar's Joe Newman found it about an hour long and "a glorified demo," and concluded that "it's pretty, it's free, and it has a ton of promise."[^ref-34] Just Adventure gave it a B.[^ref-42] South Africa's *NAG* was scathing, calling it "one of the most horrid games I've ever played."[^ref-43]
+**Episode 1.** Reviews were divided: Metacritic averages five critics at 66 and MobyGames ten at 70%.[^ref-18][^ref-21] Many praised the care behind it and faulted its short length and lack of puzzles. John Walker of Rock Paper Shotgun called its cutscenes, dialogue and "piles of love" a "remarkable achievement," but thought it a shame that so much time went on the story and so little on puzzles.[^ref-40] HonestGamers gave it 2.5 out of 5: "As a paean to Roberta Williams it's admirable, but as a game it just doesn't live up to its billing."[^ref-41] GamesRadar's Joe Newman found it about an hour long and "a glorified demo," and concluded that "it's pretty, it's free, and it has a ton of promise."[^ref-34] Just Adventure gave it a B,[^ref-42] and Impulse Gamer 7.5, saying it was "definitely not a shoddy title."[^ref-37] John Teti of The A.V. Club found it "a charming curio, but that's the extent of it."[^ref-30] South Africa's *NAG* was scathing, calling it "one of the most horrid games I've ever played."[^ref-43]
 
 **Episode 2.** Family Friendly Gaming raised its score from 74 for the first episode to 79, finding the second "much more reminiscent of the classic adventure game."[^ref-44][^ref-45] The Finnish magazine *Pelit* gave the two episodes 82 and 85. Juho Kuorikoski praised the voice acting, the melancholy music and the authentic King's Quest feel, but not the graphics, the narrator or the pathfinding.[^ref-46]
 
-**Episode 3.** Just Adventure was troubled by crashes and graded it "C+ once they fix the crashing bugs; D if not."[^ref-47]
+**Episode 3.** Germany's Adventurespiele gave it 90%.[^ref-59] Just Adventure called the puzzles "obtuse at best," was troubled by crashes, and graded it "C+ once they fix the crashing bugs; D if not."[^ref-47]
 
 **Episode 4.** Opinions split. Just Adventure's Jeffry Houser gave it an A,[^ref-48] and Brutal Gamer 7 out of 10.[^ref-49] Andy Chalk of HonestGamers gave it 1.5 out of 5 and wrote that "what it needs above all else is an editor."[^ref-50]
 
@@ -91,14 +91,13 @@ The King's Quest Omnipedia lists the game among King's Quest fan games and descr
 
 **Aggregate Scores:**
 - **Metacritic:** Episode 1 – 66 ("Mixed or Average", 5 critic reviews)[^ref-18]
-- **MobyGames:** Episode 1 – 70% critic average (10 ratings); Episode 2 – 70% (9 ratings)[^ref-21][^ref-53]
-- **Wikidata:** Documented as a 2010 fan video game, part of King's Quest fan games series[^ref-7]
+- **MobyGames:** Episode 1 – 70% critic average (10 ratings); Episode 2 – 70% (9 ratings); Episode 3 – 65% (7 ratings)[^ref-21][^ref-53][^ref-60]
 
 ## Development
 
 ### Origins
 
-Production of The Silver Lining began in October 2000 as a fan project to create an unofficial ninth entry in the King's Quest series. In January 2002, the original team was reorganized under César Bittar, previously one of the project's writers.[^ref-19] Phoenix described it as "the fan-designed ninth episode inspired by the King's Quest series," the series designed by [[Roberta Williams]].[^ref-2] According to Giant Bomb, the team had been disappointed by The Mask of Eternity and set out to wrap up the loose ends that game left behind.[^ref-11]
+Production of The Silver Lining began in October 2000 as a fan project to create an unofficial ninth entry in the King's Quest series. César Bittar, who had joined as a writer, took over and reorganized the team in January 2002.[^ref-19] Phoenix described it as "the fan-designed ninth episode inspired by the King's Quest series," the series designed by [[Roberta Williams]].[^ref-2] According to Giant Bomb, the team had been disappointed by The Mask of Eternity and set out to wrap up the loose ends that game left behind.[^ref-11]
 
 The development team set out to create what they described as "a 3D cinematic 3rd person screen-to-screen, point-and-click adventure game that you have never experienced before."[^ref-2] The project's scope was enormous: over 1,500 pages of script covering nine chapters, hundreds of characters, and gigabytes of 2D and 3D artwork.[^ref-2]
 
@@ -106,21 +105,22 @@ The development team set out to create what they described as "a 3D cinematic 3r
 
 The Silver Lining was made by volunteers. In 2005 MTV News described an unpaid group of about 50 designers working online in several countries, including the U.S., Canada, Venezuela and the Netherlands.[^ref-23] The project used both a live and an online voice-over cast, and the soundtrack featured hundreds of songs.[^ref-2] A public demo (RC1) was released on July 30, 2006. It was 75.8MB and required the .NET Framework 1.1 or higher.[^ref-2]
 
-Vivendi Universal, which held the King's Quest rights at the time, sent the team a cease-and-desist in September 2005, shortly after the team released its first trailer and announced a release date. Phoenix halted work immediately.[^ref-19][^ref-23] In a GameSpy interview, the team credited the fan campaign, including the SaveKQIX site, with getting Vivendi to reconsider.[^ref-25] On November 29, 2005, Vivendi granted a Fan License that required the title be changed to remove the "King's Quest" reference.[^ref-19][^ref-24] Phoenix later reworked the game into five episodes and submitted the first for review, hoping to release it in the spring of 2010. By then Vivendi Games had merged with Activision. In a statement dated February 28, 2010, Phoenix told fans that after months of talks Activision was "not interested in granting a non-commercial license to The Silver Lining" and had asked the team to "cease production and take down all related materials on our website." It added that "after eight years of dedicated work and even more dedicated fans, The Silver Lining project is closing down."[^ref-36] Impulse Gamer's 2010 review, like Wikipedia, says Activision removed the license Vivendi had issued.[^ref-37][^ref-19]
+Vivendi Universal, which held the King's Quest rights at the time, sent the team a cease-and-desist in September 2005, shortly after the team released its first trailer and announced a release date. Phoenix halted work immediately.[^ref-19][^ref-23] In a GameSpy interview, the team credited both the quality of its work and the fans' efforts, including the SaveKQIX site, with getting Vivendi to reconsider.[^ref-25] On November 29, 2005, Vivendi granted a Fan License that required the title be changed to remove the "King's Quest" reference.[^ref-19][^ref-24] Phoenix later reworked the game into five episodes and submitted the first for review, hoping to release it in the spring of 2010. By then Vivendi Games had merged with Activision. In a statement dated February 28, 2010, Phoenix told fans that after months of talks Activision was "not interested in granting a non-commercial license to The Silver Lining" and had asked the team to "cease production and take down all related materials on our website." It added that "after eight years of dedicated work and even more dedicated fans, The Silver Lining project is closing down."[^ref-36] A 2010 Impulse Gamer review and Wikipedia say Activision withdrew Vivendi's license;[^ref-37][^ref-19] Phoenix's statement says only that Activision would not grant one.[^ref-36]
 
-The closure lasted about four months. On June 26, 2010 Phoenix announced that it would release the game with Activision's permission,[^ref-37] and Gamasutra reported the go-ahead two days later.[^ref-29] The A.V. Club wrote that the team had "finally wrested a license from Activision this June."[^ref-30] Giant Bomb reports that the license required Phoenix to make clear the game was not an official sequel or Activision product, and to host it only on its own website.[^ref-11]
+The closure lasted about four months. On June 26, 2010 Phoenix announced that Activision had reached out "a few months ago" to revisit the decision, that "the C&D has been officially rescinded," and that it now had a non-commercial license.[^ref-61] Gamasutra reported the go-ahead two days later.[^ref-29] The A.V. Club wrote that the team had "finally wrested a license from Activision this June."[^ref-30] Activision's explanation, as quoted from *PC Gamer* on Phoenix's blog, was: "We like what we've seen, and we like that the fans are so excited to see it themselves."[^ref-62] Giant Bomb reports that the license required Phoenix to make clear the game was not an official sequel or Activision product, and to host it only on its own website.[^ref-11]
 
-The plan for the ending also changed. In January 2011 Bittar wrote that the planned Episodes 4 and 5 had been combined into a new Episode 4, and that a new Episode 5, with a second playable character, was being built almost from scratch.[^ref-38]
+After Episodes 3 and 4, many team members moved to paid work on the studio's second game, *Cognition*.[^ref-19]
 
 **Development Credits:**[^ref-22]
 - **Directed by:** César Bittar, Richard Flores
 - **Designed and Written by:** César Bittar, Katie Hallahan Rahhal
 - **Based on the King's Quest series by:** Roberta Williams
 - **Music (Episode 1):** Austin Haynes, Nick Boland; additional music by Michael Fortunato[^ref-39]
+- **Voices (Episode 1):** Amy Kurylo (Narrator), Jason Michael Victor (Graham), Elizabeth Gee (Valanice), Faith Morril (Rosella), Michael Fortunato (Alexander)[^ref-39]
 
-### Technical Achievements
+### Cut Content
 
-The game presents the Green Isles as a 3D world built with the Torque Game Engine, while keeping a classic adventure-game icon interface.[^ref-21][^ref-6]
+An earlier plan had nine chapters;[^ref-2] the game was later reworked into five episodes.[^ref-36] The ending changed again. In January 2011 Bittar wrote that the planned Episodes 4 and 5 had been combined into a new Episode 4, and that a new Episode 5, with a second playable character, was being built almost from scratch.[^ref-38]
 
 ### Technical Specifications
 
@@ -153,8 +153,6 @@ Episodes 1 to 4 can misbehave on modern computers. A beta tester who moderates P
 
 ### Easter Eggs and Trivia
 
-- The Silver Lining features numerous references to classic King's Quest games, including callbacks to locations and characters from King's Quest III, IV, and VI.[^ref-19]
-- The game's setting returns to the Land of the Green Isles, first visited in King's Quest VI: Heir Today, Gone Tomorrow.[^ref-19]
 - *King's Quest IX: The Silver Lining VGA* (2010) is a separate project. It is a demo of an AGS remake of The Silver Lining by the "KQIX-Team" in 320x200 VGA graphics, not a Phoenix release.[^ref-26]
 
 ## Legacy
@@ -165,19 +163,11 @@ As a free fan-made game, The Silver Lining was never sold commercially; Phoenix'
 
 ### Collections
 
-Activision's terms required the game to stay free and hosted only on Phoenix's own website, so it has been distributed as a free download rather than in commercial compilations.[^ref-19][^ref-11]
-
-### Fan Projects
-
-After Episodes 3 and 4, many team members moved to paid work on the studio's second game, *Cognition*.[^ref-19] Wikipedia states that the company "made a statement of releasing all rights to the game to Activision upon request," and that "Sometime in June 2014, Phoenix has turned over the rights to Activision"; it adds that Activision announced the opening of Sierra Entertainment on August 7, 2014.[^ref-19]
-
-### Related Publications
-
-- **Fan Hintbook:** Community-created guide, adopted as the official TSL Fan Hintbook, downloaded 13,714 times as of October 26, 2026[^ref-2]
+None. The four released episodes are offered together as one free installer.[^ref-28]
 
 ### Critical Perspective
 
-The Silver Lining represents roughly a decade of volunteer effort to continue a beloved series. It never reached completion. In May 2015 Katie Hallahan reported that Episode 5 could be played from start to finish, though much of its art was still missing.[^ref-55] On November 10, 2016 Phoenix released the free Haunted Castle Experience teaser and announced that Episode 5 "will be releasing in 2017"; that did not happen.[^ref-31] The last progress report on Phoenix's site, dated January 31, 2019, stated "No, this isn't a release date announcement. It's a progress report!"[^ref-32] On January 17, 2022 a beta tester passed on a director's words to Phoenix's forum: "I'd say its more sleeping right now But it ain't canceled yet."[^ref-56] The Omnipedia calls it likely cancelled.[^ref-5] MTV News reported its 2005 rescue from Vivendi's cease-and-desist as "evidence that fan campaigns to save a scuttled project or canceled series sometimes do have happy endings."[^ref-23] 
+The Silver Lining represents roughly a decade of volunteer effort to continue a beloved series. It never reached completion. In May 2015 Katie Hallahan reported that Episode 5 could be played from start to finish, though much of its art was still missing.[^ref-55] On November 10, 2016 Phoenix released the free Haunted Castle Experience teaser and announced that Episode 5 "will be releasing in 2017"; that did not happen.[^ref-31] The last progress report on Phoenix's site, dated January 31, 2019, stated "No, this isn't a release date announcement. It's a progress report!"[^ref-32] In April 2020 Hallahan wrote on Phoenix's forum that there was little to report, but "This doesn't mean the project is dead."[^ref-63] In January 2022 a beta tester passed on what a director had said on December 2, 2021: "I'd say its more sleeping right now But it ain't canceled yet."[^ref-56][^ref-64] The Omnipedia calls it likely cancelled.[^ref-5] MTV News reported its 2005 rescue from Vivendi's cease-and-desist as "evidence that fan campaigns to save a scuttled project or canceled series sometimes do have happy endings."[^ref-23]
 
 ## Downloads
 
@@ -191,10 +181,6 @@ The Silver Lining represents roughly a decade of volunteer effort to continue a 
 ## Related Games
 
 *The Silver Lining* is an unofficial fan continuation of Sierra's King's Quest. Its developer, [[Phoenix Online Studios]], went on to make *Cognition*,[^ref-19] and later launched the publishing label [[Phoenix Online Publishing]].
-
-**Phoenix Online Fan Game Timeline:**
-- **Previous:** N/A
-- **Next:** N/A (the studio's next game, [[2012 - Cognition - An Erica Reed Thriller]], is an original title)
 
 ## See Also
 
@@ -217,7 +203,6 @@ The Silver Lining represents roughly a decade of volunteer effort to continue a 
 [^ref-4]: [MobyGames – The Silver Lining series](https://www.mobygames.com/group/9365/the-silver-lining-series/) – Lists the four released Silver Lining episodes
 [^ref-5]: [King's Quest Omnipedia – The Silver Lining](https://kingsquest.fandom.com/wiki/The_Silver_Lining) – Plot opening (Rosella and Edgar's wedding), episode dates, reception, unfinished status
 [^ref-6]: [PCGamingWiki – The Silver Lining](https://www.pcgamingwiki.com/wiki/The_Silver_Lining) – Engine (Torque Game Engine), freeware, genre classification
-[^ref-7]: [Wikidata – Q7764297](https://www.wikidata.org/wiki/Q7764297) – Publication date, country of origin, official website, database identifiers
 [^ref-10]: [Free Games Utopia – King's Quest: The Silver Lining](https://www.freegamesutopia.com/game/king-s-quest-the-silver-lining/625/) – Phoenix Online Studios' official blurb, release year, free version
 [^ref-11]: [Giant Bomb – The Silver Lining (archived May 17, 2025)](https://web.archive.org/web/20250517230147/https://www.giantbomb.com/the-silver-lining/3030-22124/) – Conception, Vivendi and Activision legal history, license terms, system requirements
 [^ref-12]: [IGDB - The Silver Lining](https://www.igdb.com/games/the-silver-lining) – game database entry
@@ -225,7 +210,7 @@ The Silver Lining represents roughly a decade of volunteer effort to continue a 
 [^ref-18]: [Metacritic – The Silver Lining - Episode 1: What is Decreed Must Be](https://www.metacritic.com/game/the-silver-lining-episode-1-what-is-decreed-mus/) – Metascore 66, "Mixed or Average", based on 5 critic reviews
 [^ref-19]: [Wikipedia - The Silver Lining (video game)](https://en.wikipedia.org/wiki/The_Silver_Lining_(video_game)) – Development history, Vivendi and Activision licensing, episode releases, reception
 [^ref-21]: [MobyGames – The Silver Lining: Episode One - What is Decreed Must Be](https://www.mobygames.com/game/47324/the-silver-lining-episode-one-what-is-decreed-must-be/) – Released July 10, 2010; Torque Game Engine; wedding of Rosella and Edgar; critic average 70%
-[^ref-22]: [MobyGames – The Silver Lining: Episode Two - Two Households (Windows credits)](https://www.mobygames.com/game/48338/the-silver-lining-episode-two-two-households/credits/windows/) – "Designed and Written by Cesar Bittar, Katie Hallahan Rahhal"; Episode 2 overview gives September 18, 2010 and 70% critic average
+[^ref-22]: [MobyGames – The Silver Lining: Episode Two (Windows credits)](https://www.mobygames.com/game/48338/the-silver-lining-episode-two-two-households/credits/windows/) – "Designed and Written by Cesar Bittar, Katie Hallahan Rahhal"
 [^ref-23]: [MTV News – Vivendi Games Agrees To Crown Fan-Created 'King's Quest' Sequel (Stephen Totilo, December 9, 2005; archived)](https://web.archive.org/web/20150129090506/http://www.mtv.com/news/1517812/vivendi-games-agrees-to-crown-fan-created-kings-quest-sequel/) – Volunteer team, cease-and-desist, fan campaign, Vivendi approval
 [^ref-24]: [IGN – King's Quest Lives Again (David Adams, December 9, 2005; archived)](https://web.archive.org/web/20051212060506/http://pc.ign.com/articles/674/674825p1.html) – VU Games approval provided the game be renamed The Silver Lining
 [^ref-25]: [GameSpy – KQIX: The Silver Lining – A Talk with Phoenix Online Studios, page 3 (December 2005; archived)](https://web.archive.org/web/20130414213037/http://pc.gamespy.com/pc/freeware-king8217s-quest-ix/677071p3.html) – Bittar and Salazar on the C&D and the fan campaign's role
@@ -260,4 +245,11 @@ The Silver Lining represents roughly a decade of volunteer effort to continue a 
 [^ref-54]: [Phoenix Online Studios forum – TSL Updates, December 4, 2018](https://www.postudios.com/blog/forum/index.php?topic=14520.460) – old engine's problems; "Episode 5 is being made in Unity"
 [^ref-55]: [Phoenix Online Studios forum – TSL Updates (Katie Hallahan, May 21, 2015)](https://www.postudios.com/blog/forum/index.php?topic=14520.0) – "we can actually play through all of Episode 5 from front to back!"; characters 30% complete
 [^ref-56]: [Phoenix Online Studios forum – TSL Updates, January 17, 2022](https://www.postudios.com/blog/forum/index.php?topic=14520.680) – "more sleeping right now But it ain't canceled yet"
-[^ref-57]: [Phoenix Online Studios blog – The Silver Lining posts, July 2010](https://www.postudios.com/blog/category/tsl/page/16/) – post of July 22, 2010 quoting Ken Williams, Roberta Williams and reviewers
+[^ref-57]: [Phoenix Online Studios blog – The Silver Lining posts, July 2010](https://www.postudios.com/blog/520/) – post of July 22, 2010 quoting Ken Williams, Roberta Williams and reviewers
+[^ref-58]: [MobyGames – The Silver Lining: Episode Two - Two Households](https://www.mobygames.com/game/48338/the-silver-lining-episode-two-two-households/) – released September 18, 2010; new places, narration and walking options
+[^ref-59]: [Adventurespiele – The Silver Lining Episode 3 review (German)](https://www.adventurespiele.net/Reviews-req-showcontent-id-675.htm) – overall score 90%
+[^ref-60]: [MobyGames – The Silver Lining: Episode Three reviews](https://www.mobygames.com/game/50500/the-silver-lining-episode-three-my-only-love-sprung-from-my-only/reviews/) – critic average 65%, 7 ratings
+[^ref-61]: [Phoenix Online Studios blog – To Our Fans (Katie Hallahan, June 26, 2010)](https://www.postudios.com/blog/to-our-fans/) – "the C&D has been officially rescinded"
+[^ref-62]: [Phoenix Online Studios blog – TSL on PC Gamer! (Katie Hallahan, July 8, 2010)](https://www.postudios.com/blog/tsl-on-pc-gamer/) – quotes Activision's statement to *PC Gamer*
+[^ref-63]: [Phoenix Online Studios forum – TSL Updates (Katie Hallahan, April 10, 2020)](https://www.postudios.com/blog/forum/index.php?topic=14520.580) – "This doesn't mean the project is dead"
+[^ref-64]: [Phoenix Online Studios forum – TSL Updates, January 2022](https://www.postudios.com/blog/forum/index.php?topic=14520.700) – dates the director's remark to December 2, 2021
