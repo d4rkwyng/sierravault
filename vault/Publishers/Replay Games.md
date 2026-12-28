@@ -4,11 +4,11 @@ type: publisher
 founded: 2008
 headquarters: "Austin, Texas, United States"
 parent_company: null
-last_updated: '2026-12-13'
+last_updated: '2026-12-28'
 ---
 # Replay Games
 
-<small style="color: gray">Last updated: December 13, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ Replay funded the first remake with a single Kickstarter campaign in April–May
 ## Key People
 
 - **Paul Trowe**: Founder and CEO. GamesBeat reports that "Trowe was the first teenage beta tester at Sierra On-Line".[^ref-17][^ref-19]
-- **[[Josh Mandel]]**: Chief Creative Officer, hired in December 2012. He was formerly director of Sierra On-Line's design department, and worked as a designer and writer on *Leisure Suit Larry: Reloaded* (Wikipedia lists him as a consultant on *Fester Mudd*) before leaving some time after Reloaded's release.[^ref-18][^ref-24]
+- **[[Josh Mandel]]**: Chief Creative Officer, hired in December 2012. He was formerly director of Sierra On-Line's design department, and worked as a designer and writer on *Leisure Suit Larry: Reloaded* (and is credited as consulting designer on *Fester Mudd*[^ref-31]) before leaving some time after Reloaded's release.[^ref-18][^ref-24]
 - **[[Al Lowe]]**: Leisure Suit Larry creator; worked with Replay on the remakes until December 2013.[^ref-19][^ref-8]
 
 ## Later Years
@@ -66,3 +66,4 @@ Replay Games has no recorded closing date. *Leisure Suit Larry: Reloaded* was de
 [^ref-28]: [Replay Games - Leisure Suit Larry Reloaded store page](https://web.archive.org/web/20140724142903/https://www.replaygamesinc.com/store/index/products/item/leisure-suit-larry-reloaded) - "the first major game to be released with funding by Kickstarter"; PC/Mac/Linux digital download, $19.95
 [^ref-29]: [Replay Games - home page](https://web.archive.org/web/20141221214635/https://www.replaygamesinc.com/) - "Leisure Suit Larry Reloaded is NOW AVAILABLE!"
 [^ref-30]: [Rock Paper Shotgun - "The Messy Saga Of Replay's Paul Trowe, As Al Lowe Quits" (13 Dec 2013)](https://www.rockpapershotgun.com/the-messy-saga-of-replays-paul-trowe-as-al-lowe-quits) - Quotes Lowe: "My agreement with Replay Games was for a two-year period, which recently ended"; VentureBeat's first story had suggested an amicable exit
+[^ref-31]: [MobyGames - Fester Mudd: Curse of the Gold - Episode 1 credits](https://www.mobygames.com/game/80490/fester-mudd-curse-of-the-gold-episode-1/credits/windows/) - "Consulting Designer Josh Mandel"
