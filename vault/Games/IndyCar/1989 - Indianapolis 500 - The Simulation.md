@@ -22,7 +22,7 @@ composer: ["Rob Hubbard"]
 
 ## Overview
 
-Indianapolis 500: The Simulation is a racing simulation of the Indianapolis 500. It was developed by [[Papyrus Design Group]] and published by [[Electronic Arts]] for MS-DOS in December 1989, and an Amiga version followed in 1990.[^ref-1][^ref-3] It was the first game from Papyrus, the Massachusetts studio that David Kaemmer and Omar Khudari founded in 1987. Sierra On-Line acquired Papyrus in late 1995.[^ref-5] Indianapolis 500 was the first of the studio's Indy-car games, and iRacing's 2025 press release lists *IndyCar Racing* and *IndyCar Racing II* as the games that followed it.[^ref-21]
+Indianapolis 500: The Simulation is a racing simulation of the Indianapolis 500. It was developed by [[Papyrus Design Group]] and published by [[Electronic Arts]] for MS-DOS in December 1989, and an Amiga version followed in 1990.[^ref-1][^ref-3] It was the first game from Papyrus, the Massachusetts studio that David Kaemmer and Omar Khudari founded in 1987. Sierra On-Line acquired Papyrus in late 1995.[^ref-5]
 
 The game models a single track, the Indianapolis Motor Speedway, and the field of 33 cars from the 1989 race.[^ref-1][^ref-6] Kaemmer built it around a detailed physics model. In his words, "when you move the joystick, it does no more than change the steering angle of the front wheels", and every change in speed or direction is then worked out "using gobs of Newtonian mechanics".[^ref-7] Players can adjust wings, tyre pressures, wheel stagger, suspension, gearing and turbo boost, and test each change in practice.[^ref-1][^ref-6]
 
@@ -47,7 +47,7 @@ Reviewers in 1990 rated it highly. *Computer Gaming World* called it "a hyper-re
 
 The race is seen from the cockpit, in first person.[^ref-1][^ref-7] The game supports keyboard and joystick control on PC, and the Amiga version adds mouse steering.[^ref-14][^ref-4] *Computer Gaming World* found the keyboard workable "once one gets used to it". With a joystick, the review said, "control is natural and transparent", and steering felt "highly responsive, a pleasant surprise after so many recent sluggish driving games".[^ref-6]
 
-Players can call up an instant replay at any time. It has six camera angles: driver's view, behind the car, track-mounted, grandstand, helicopter, and a leader/crash camera that shows events the driver could not have seen.[^ref-6] Up to three car set-ups and one replay can be saved to disk, but a race in progress cannot be saved.[^ref-14]
+On machines with enough memory (512 KB or more on PC), players can stop the action and replay the last 20 seconds.[^ref-31][^ref-26] The replay has six camera angles: driver's view, behind the car, track-mounted, grandstand, helicopter, and a leader/crash camera that shows events the driver could not have seen.[^ref-6] Up to three car set-ups and one replay can be saved to disk, but a race in progress cannot be saved.[^ref-14]
 
 ### Structure and Progression
 
@@ -90,15 +90,15 @@ Most European magazines gave it high marks. Scores without their own note come f
 | CU Amiga (October 1990), Tony Dillon | Amiga | 85% |
 | Amiga Joker (December 1990), Max Magenauer | Amiga | 82% |
 
-Not every review was as warm. The same index lists lower marks for the original release from *The Games Machine* (83%, PC) and, for the Amiga, *Amiga Action* (79%), *ACAR* (73%) and *Zzap!* (69%).[^ref-13]
+Not every review was as warm. The same index lists lower marks for the original release from *The Games Machine* (83%, PC) and, for the Amiga, *Amiga Action* (79%), *ACAR* (73%) and *Zzap!* (69%).[^ref-13] One complaint was the single track. *Zzap!* wrote that "One track just isn't enough, especially when it involves 200 rather repetitive laps".[^ref-32] Tony Dillon of *CU Amiga*, who scored it 85%, praised the "amazing polygon graphics" but called it "pretty basic" as a race game and said that "the race soon becomes repetitive".[^ref-33]
 
 Electronic Arts' 1990–91 catalogue quoted *Automobile Magazine*: "This might be the best-ever computer simulation of competition driving".[^ref-12]
 
 ### Modern Assessment
 
-As of December 2026, MobyGames lists a critic average of 85% from 23 reviews and a Moby Score of 7.7.[^ref-1] The Amiga budget re-release divided reviewers in January 1994: *Amiga Power* gave it 85%, *Amiga Force* 44%.[^ref-13] *Computer Gaming World* ranked the game 122nd in "The Top 150 Games Of All Time", a feature in its November 1996 issue, noting that it let players "go backwards on the Indianapolis 'Brickyard' for the first time".[^ref-8] GameSpot's 2004 history of Papyrus, by Gord Goble, said it is "generally and justifiably regarded as the PC's first true auto racing simulation". Goble also noted that Geoff Crammond's *Revs* (1986) had already offered a semi-realistic driving model on the Commodore 64.[^ref-9]
+As of December 2026, MobyGames lists a critic average of 85% from 23 reviews and a Moby Score of 7.7.[^ref-1] The Amiga budget re-release divided reviewers in January 1994: *Amiga Power* gave it 85%, *Amiga Force* 44%.[^ref-13] *Computer Gaming World* ranked the game 122nd in "The Top 150 Games Of All Time", a feature in its November 1996 issue, noting that it let players "go backwards on the Indianapolis 'Brickyard' for the first time".[^ref-8] GameSpot's 2004 history of Papyrus, by Gord Goble, said it is "generally and justifiably regarded as the PC's first true auto racing simulation". Goble also noted that Geoff Crammond's *Revs*, a 1985 game first written for the BBC Micro, had already offered a semi-realistic driving model.[^ref-9][^ref-34]
 
-Later retrospectives agree. Top Gear's Mike Channell wrote in 2021 that the game "could make a reasonable claim to being the first proper PC sim", while comparing its crowds to "the world's most painful magic eye puzzle".[^ref-15] The Highway Forever blog wrote in 2016 that "like all the best simulators, Indianapolis 500 balances accessibility and realism very well". The same post called the DOS engine sound "a swarm of angry, metallic hornets" and found the computer drivers "a bit clumsy".[^ref-16]
+Later retrospectives are also warm. Top Gear's Mike Channell wrote in 2021 that the game "could make a reasonable claim to being the first proper PC sim", while comparing its crowds to "the world's most painful magic eye puzzle".[^ref-15] The Highway Forever blog wrote in 2016 that "like all the best simulators, Indianapolis 500 balances accessibility and realism very well". The same post called the DOS engine sound "a swarm of angry, metallic hornets" and found the computer drivers "a bit clumsy".[^ref-16] In *Motor Sport* in October 2021, Preston Lerner called it "the first legitimate racing sim to reach the market". Lerner added that the memory limits of the day meant "primitive vehicle dynamics, with the cars moving unrealistically along x-y axes".[^ref-35] Kaemmer said much the same in 2020: "The physics for the cars was basically a 2D model".[^ref-36]
 
 ## Development
 
@@ -116,13 +116,13 @@ The sources give different development times. The *Boston Globe* reported 18 mon
 
 Kaemmer's accounts of his track research differ a little. In 1993 he said, "The only research I did at the 'Brickyard' was visiting the museum and riding around the track in a bus." In 1990 he had described two trips: a guided tour in December 1987, and a second visit in May 1988 "while the races were on so I could get a feel for the atmosphere".[^ref-30] He also worked from "a lot of books, maps, and video footage". The game shows the speedway as it was in 1988, before the 1989 resurfacing and the VIP boxes added in 1990.[^ref-7]
 
-The credits printed inside the box name Kaemmer for original design and programming, Richard Garcia for additional programming, Rob Hubbard for sound and music programming and Wilfredo Aguilar for graphics. Richard Hilleman was producer, Randy Breen assistant producer, Scott Cronce technical director and Nancy L. Fong art director.[^ref-31] Garcia had programmed supercomputers at Cray Research before joining Papyrus.[^ref-31] Kaemmer singled out Hubbard's Ad Lib and Roland drivers. He said Indy "was one of the first games, if not the first, that used those boards for sound effects". That is his own claim, and no other source here confirms it.[^ref-7]
+The credits printed inside the box name Kaemmer for original design and programming, Richard Garcia for additional programming, Rob Hubbard for sound and music programming and Wilfredo Aguilar for graphics. Richard Hilleman was producer, Randy Breen assistant producer, Scott Cronce technical director and Nancy L. Fong art director.[^ref-31] Garcia had programmed supercomputers at Cray Research before joining Papyrus.[^ref-31] Kaemmer singled out Hubbard's Ad Lib and Roland drivers. He claimed that Indy "was one of the first games, if not the first, that used those boards for sound effects".[^ref-7]
 
 ### Technical Specifications
 
 **MS-DOS Version:**[^ref-14]
 - **CPU:** Intel 8088/8086 or better (DOS Days recommends a 386DX-25 for full detail)
-- **Memory:** 384 KB (512 KB recommended)
+- **Memory:** 384 KB; 512 KB needed for instant replays[^ref-31]
 - **Graphics:** Tandy/PCjr, CGA, composite CGA, EGA, VGA/MCGA (320×200, 256 colours)
 - **Sound:** PC speaker, Tandy, Ad Lib, Roland MT-32
 - **Media:** Two 5.25" 360 KB disks or one 3.5" 720 KB disk; 685 KB installed
@@ -140,6 +140,7 @@ The credits printed inside the box name Kaemmer for original design and programm
 | 1.0 | December 1989 | MS-DOS | Electronic Arts, US. Disk files dated 22 December 1989[^ref-3][^ref-14] |
 | — | January 1990 | MS-DOS | UK release date given by *The One*, at £24.99[^ref-30] |
 | — | 1990 | Amiga | Electronic Arts, US[^ref-3] |
+| — | by October 1990 | Amiga | Electronic Arts, UK; reviewed by *CU Amiga* that month at £24.95[^ref-33] |
 | — | December 1990 | MS-DOS | Brazil, distributed by Brasoft[^ref-3] |
 | Budget | 1993 | Amiga | UK re-release by Ocean under The Hit Squad label[^ref-3] |
 
@@ -151,7 +152,7 @@ Computer Entertainer's November 1989 issue announced the game for MS-DOS "next m
 
 The sources disagree on how well the game sold. In 1993 Kaemmer told *Computer Gaming World* that "Indy 500 never sold as well as we and EA thought it would", and that for Papyrus "financially for us it's been about a break-even". He added that the game had helped the studio's visibility.[^ref-7] He later said that Amiga sales "helped get us to the break-even point".[^ref-22] A year later the *Boston Globe* reported that it "sold more than 200,000 units, noted Kaemmer", and GameSpot later gave the same figure.[^ref-10][^ref-9]
 
-The game also helped pay for Papyrus's next project. The *Globe* reported that Steven Dalton, an Indianapolis financial adviser and "a fan of their first game", funded most of *IndyCar Racing*'s $550,000 development cost.[^ref-10] GameSpot wrote that Indy 500 "was to form the nucleus for every Papyrus game to follow".[^ref-9] Papyrus followed it with *IndyCar Racing* (1993), *NASCAR Racing* (1994) and *IndyCar Racing II* (1995).[^ref-14] Sierra On-Line acquired the studio in late 1995.[^ref-5] Papyrus's technology later passed to iRacing, and Top Gear calls Papyrus the studio "that eventually morphed into simracing behemoth iRacing".[^ref-5][^ref-15] iRacing's August 2025 press release calls Papyrus Racing Games the company's predecessor and says iRacing was founded in 2003 by Kaemmer. It announced a standalone INDYCAR game for the second half of 2026.[^ref-21] On 10 July 2026 INDYCAR and iRacing announced the game, *INDYCAR Racing The Game*, for early 2027 on PlayStation 5, Xbox and PC via Steam.[^ref-24]
+The game also helped Papyrus find money for its next project. The *Globe* reported that Steven Dalton, an Indianapolis financial adviser and "a fan of their first game", funded most of *IndyCar Racing*'s $550,000 development cost.[^ref-10] GameSpot wrote that Indy 500 "was to form the nucleus for every Papyrus game to follow".[^ref-9] Papyrus followed it with *IndyCar Racing* (1993), *NASCAR Racing* (1994) and *IndyCar Racing II* (1995).[^ref-14] Sierra On-Line acquired the studio in late 1995.[^ref-5] Papyrus's technology later passed to iRacing, and Top Gear calls Papyrus the studio "that eventually morphed into simracing behemoth iRacing".[^ref-5][^ref-15] iRacing's August 2025 press release calls Papyrus Racing Games the company's predecessor and says iRacing was founded in 2003 by Kaemmer and John Henry. It announced a standalone INDYCAR game for the second half of 2026.[^ref-21] On 10 July 2026 INDYCAR and iRacing announced the game, *INDYCAR Racing The Game*, for early 2027 on PlayStation 5, Xbox and PC via Steam.[^ref-24]
 
 ### Collections
 
@@ -168,11 +169,10 @@ MobyGames lists the game in several compilations: *Air●Land●Sea* (1992), *Sp
 - [Race Sim Central – Indianapolis 500: The Simulation](https://racesimcentral.net/indianapolis-500-the-simulation/) (browser-playable versions, videos and scans)[^ref-17]
 
 **Manuals & Extras**
+- [Internet Archive – Indianapolis 500 manual](https://archive.org/details/indy-500-manual) (scan)
 - [DOS Days – Indianapolis 500](https://dosdays.co.uk/topics/Games/game_indy500.php) (manual PDF, car configuration guide, disk listings)[^ref-14]
 
 ## See Also
-
-Indianapolis 500: The Simulation was Papyrus Design Group's first game. Its physics-first approach carried into the studio's later IndyCar and NASCAR games. According to GameSpot, *IndyCar Racing* was "published by Virgin rather than EA", and Wikipedia says *NASCAR Racing* (1994) was published by Virgin for MS-DOS, with Sierra On-Line publishing its Mac and PlayStation versions.[^ref-22][^ref-23]
 
 - **Next:** [[1993 - IndyCar Racing|IndyCar Racing]] (1993)
 - [[1995 - IndyCar Racing II]]
@@ -189,9 +189,9 @@ Indianapolis 500: The Simulation was Papyrus Design Group's first game. Its phys
 [^ref-5]: [Wikipedia – Papyrus Design Group](https://en.wikipedia.org/wiki/Papyrus_Design_Group) – founded 1987 by Kaemmer and Khudari, acquired by Sierra On-Line in late 1995, code later sold to FIRST/iRacing
 [^ref-6]: [Computer Gaming World #71 (May 1990) – Barry Werger, "A Driver's View Of Electronic Arts' Indianapolis 500", p. 38](https://archive.org/details/Computer_Gaming_World_Issue_71) – review: setup parameters, practice/pit rules, six replay cameras, graphics, PC speaker sound, controls, "stick to Out Run", $49.95
 [^ref-7]: [Computer Gaming World #108 (July 1993) – Gordon Goble, "An Interview With David Kaemmer Of Papyrus Design Group"](https://archive.org/details/Computer_Gaming_World_Issue_108) – physics model, development time, track research, credits, founding dates, EA deal and sales comments
-[^ref-8]: [Computer Gaming World #148 (November 1996) – "The Top 150 Games Of All Time", p. 64](https://archive.org/details/Computer_Gaming_World_Issue_148) – Indianapolis 500 ranked 122nd (the issue's separate "The Worst 50 Games Of All Time" feature begins on p. 84)
+[^ref-8]: [Computer Gaming World #148 (November 1996) – "The Top 150 Games Of All Time", p. 64](https://archive.org/details/Computer_Gaming_World_Issue_148) – Indianapolis 500 ranked 122nd
 [^ref-9]: [GameSpot – Gord Goble, "History of Papyrus Racing Games", p. 2 "Born to Race" (2004, Wayback Machine)](http://web.archive.org/web/20130620135429/http://www.gamespot.com/features/6103365/p-2.html) – Kaemmer quotes on Flight Simulator inspiration, "PC's first true auto racing simulation", 200,000 units, nucleus of later Papyrus games, Revs comparison
-[^ref-10]: [The Boston Globe, 18 May 1994, p. 46 – "Race Cars, kings & castles" (Newspapers.com clip)](https://www.newspapers.com/clip/107876381/the-boston-globe/) – $70,000 EA contract, 18 months development, more than 200,000 units, Steven Dalton funding IndyCar Racing ($550,000)
+[^ref-10]: [The Boston Globe, 18 May 1994, p. 46 – "Race Cars, kings & castles" (Newspapers.com clip)](https://www.newspapers.com/article/107876381/the-boston-globe/) – $70,000 EA contract, 18 months development, more than 200,000 units, Steven Dalton funding IndyCar Racing ($550,000)
 [^ref-11]: [Computer Entertainer, November 1989 (Vol. 8 No. 8)](https://archive.org/details/computer-entertainer-8-8) – pre-release announcement: due next month for MS-DOS, MSR $49.95, "only Indianapolis 500-licensed computer game"
 [^ref-12]: [Electronic Arts 1990–91 catalogue (MOCAGH scan on Internet Archive)](https://archive.org/details/vgmuseum_ea_ea-90-91catalog) – catalogue entry quoting Automobile Magazine; IBM and Amiga availability
 [^ref-13]: [Amiga Magazine Rack – Indianapolis 500 review index](https://amr.abime.net/review_54326) – review scores from Zero, Joystick, Génération 4, AUI, Amiga Format, C+VG, The One, CU Amiga, Amiga Joker and others
@@ -202,9 +202,8 @@ Indianapolis 500: The Simulation was Papyrus Design Group's first game. Its phys
 [^ref-18]: [MyAbandonware – Indianapolis 500: The Simulation](https://www.myabandonware.com/game/indianapolis-500-the-simulation-oe) – release regions (US 1989, Brazil 1990), Amiga availability
 [^ref-19]: [Internet Archive – Indianapolis 500: The Simulation (MS-DOS)](https://archive.org/details/msdos_Indianapolis_500_The_Simulation_1989) – preserved, browser-playable DOS version
 [^ref-20]: [GOG Dreamlist – Indianapolis 500: The Simulation](https://www.gog.com/dreamlist/game/indianapolis-500-the-simulation-1989) – listed as a requested title, not sold on GOG
-[^ref-21]: [iRacing – "iRacing Studios To Produce Standalone INDYCAR Video Game in 2026" (26 August 2025)](https://www.iracing.com/iracing-studios-to-produce-standalone-indycar-video-game-in-2026/) – "The company's predecessor, Papyrus Racing Games, created the iconic Indianapolis 500: The Simulation in 1989, followed by IndyCar Racing and IndyCar Racing II in 1993 and 1995"; iRacing founded 2003 by Dave Kaemmer; INDYCAR title planned for the second half of 2026
+[^ref-21]: [iRacing – "iRacing Studios To Produce Standalone INDYCAR Video Game in 2026" (26 August 2025)](https://www.iracing.com/iracing-studios-to-produce-standalone-indycar-video-game-in-2026/) – "The company's predecessor, Papyrus Racing Games, created the iconic Indianapolis 500: The Simulation in 1989, followed by IndyCar Racing and IndyCar Racing II in 1993 and 1995"; iRacing founded 2003 by Dave Kaemmer and John Henry; INDYCAR title planned for the second half of 2026
 [^ref-22]: [GameSpot – Gord Goble, "History of Papyrus Racing Games" (Wayback Machine, January 2020)](https://web.archive.org/web/20200104210717/https://www.gamespot.com/articles/history-of-papyrus-racing-games/1100-6103365/) – "In IndyCar, published by Virgin rather than EA"; Sierra as Papyrus's parent company; Indy 500's budget, team and Amiga version
-[^ref-23]: [Wikipedia – NASCAR Racing (video game)](https://en.wikipedia.org/wiki/NASCAR_Racing_(video_game)) – published in 1994 by Virgin for MS-DOS; Sierra On-Line published the Mac and PlayStation versions
 [^ref-24]: [INDYCAR – "Name, Logo, Launch Plan Unveiled for INDYCAR Video Game" (10 July 2026)](https://www.indycar.com/news/2026/07/07-10-video-game-title) – INDYCAR Racing The Game "set to launch in early 2027 on PlayStation 5, Xbox consoles and PC via Steam"
 [^ref-25]: [Computer Gaming World #74 (September 1990) – Games of the Year awards](https://archive.org/details/Computer_Gaming_World_Issue_74) – Simulation Game of the Year nominees and winner
 [^ref-26]: [Computer + Video Games #98 (January 1990), p. 99 – Paul Glancey](https://archive.org/details/ComputerAndVideoGamesIssue098Dec89) – PC, overall 96%, £24.99
@@ -213,3 +212,8 @@ Indianapolis 500: The Simulation was Papyrus Design Group's first game. Its phys
 [^ref-29]: [Power Play 3/90 – Indianapolis 500 review](https://archive.org/details/powerplay_1990-03) – PC, 80%
 [^ref-30]: [The One for 16-bit Games #16 (January 1990) – Indianapolis 500 review and David Kaemmer interview](https://archive.org/details/theone-magazine-16) – Indiana childhood, two visits to the track, £24.99, "Release date January", overall 89%
 [^ref-31]: [Indianapolis 500: The Simulation – US box scan (Internet Archive)](https://archive.org/details/indy500box_full) – credits, biographies of Kaemmer and Garcia, trademark notice
+[^ref-32]: [Zzap! #70 (February 1991), p. 88 – Indianapolis 500 review](https://archive.org/details/zzap64-magazine-070) – Amiga, £24.99, overall 69%
+[^ref-33]: [CU Amiga (October 1990), p. 60 – Tony Dillon](https://archive.org/details/cuamiga-magazine-008) – Amiga, £24.95, overall 85%
+[^ref-34]: [Wikipedia – Revs (video game)](https://en.wikipedia.org/wiki/Revs_(video_game)) – 1985, "written initially for the BBC Micro"
+[^ref-35]: [Motor Sport – Preston Lerner, "The man who made iRacing: Dave Kaemmer's smash hit" (October 2021)](https://www.motorsportmagazine.com/archive/article/october-2021/106/the-man-who-made-iracing-dave-kaemmers-smash-hit/) – 512K memory limits, "primitive vehicle dynamics", "first legitimate racing sim"
+[^ref-36]: [Autoweek – Mike Pryson, "How a Book about Racetracks Helped Take iRacing to the Next Level" (18 March 2020)](https://www.autoweek.com/racing/more-racing/a31737380/how-a-book-about-racetracks-helped-take-iracing-to-the-next-level/) – Kaemmer on the 2D physics model
