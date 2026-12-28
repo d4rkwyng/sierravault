@@ -10,14 +10,14 @@ series: Standalone
 engine: Apple II Assembly
 protagonist: None (player controls a can of insecticide)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 description: Pest Patrol is a fixed shooter written by Mark Allen and published by
   Sierra On-Line under its SierraVision label in 1982 for the Apple II.
 tags: [1980s, shooter, sierra, standalone]
 ---
 # Pest Patrol
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -111,7 +111,7 @@ Modern players can experience Pest Patrol through emulation. Because of the copy
 
 Mark Allen met Richard Gleaves at UC San Diego, where the two developed the 6502 Pascal interpreter that became the basis of Apple Pascal.[^ref-22][^ref-25] Allen's first published game, *Stellar Invaders*, was published by Apple in 1980. His second, *Sabotage*, was published by On-Line Systems in 1981.[^ref-22][^ref-26] Retro365 calls Pest Patrol his third and final game, and says he then stepped away from game development.[^ref-22]
 
-In 1982 On-Line Systems was renamed Sierra On-Line and moved to Oakhurst, California. The "Sierra" name came from the nearby Sierra Nevada mountain range.[^ref-27] Retro365 links the rebrand to venture investment and to the move "to the foothills of the Sierra Nevada Mountains".[^ref-22] The November 1982 Pest Patrol advertisement gave the company's mail-order address as "Sierra On-Line Inc., 36575 Mudge Ranch Rd. Coarsegold, CA 93614".[^ref-24]
+In 1982 On-Line Systems was renamed Sierra On-Line and moved to Oakhurst, California. The "Sierra" name came from the nearby Sierra Nevada mountain range.[^ref-27] Retro365 links the rebrand to venture investment and to the move "to the foothills of the Sierra Nevada Mountains".[^ref-22] The November 1982 Pest Patrol advertisement still gave a Coarsegold mailing address.[^ref-24]
 
 The Williamses' first game, Mystery House (1980), was a breakthrough hit. By 1982 Sierra was organising a growing portfolio of adventure and action games into dedicated sub-brands.[^ref-22][^ref-27] Ken Williams saw the action label as a way to compete with the industry's biggest brands and to win shelf space in mainstream retail.[^ref-22]
 
@@ -266,7 +266,7 @@ Sierra produced numerous action games for the Apple II during the early 1980s. P
 [^ref-21]: [Creative Computing Video & Arcade Games, Fall 1983 - Pest Patrol review by Owen Linzmayer](https://www.atarimagazines.com/cva/v1n2/pestpatrol.php) - Vol. 1 No. 2, p. 93: Mark Allen credit, 40 waves, controls, practice mode, bomb types, enemy list
 [^ref-22]: [Retro365 - Pest Patrol, A Small Piece of Sierra's Quest to Conquer the Action Market](https://retro365.blog/2025/08/15/pest-patrol-a-small-piece-of-sierras-quest-to-conquer-the-action-market/) - Ernst Krogtoft, 2025: Mark Allen's third and final game, autumn 1982 SierraVision release, forty levels, limited sales
 [^ref-23]: [Eli's Software Encyclopedia - Pest Patrol (Apple II, 5 1/4" Disk) Sierra - 1982](https://elisoftware.org/wiki/Pest_Patrol_(Apple_II,_5_1/4%22_Disk)_Sierra_-_1982_USA,_Canada_Release) - packaging description text, SierraVision label, developer Mark Allen, DOS 3.3, 48K
-[^ref-24]: [Softline, November 1982 (Internet Archive)](https://archive.org/details/Softline_1982_11) - Pest Patrol advertisement: "By Mark Allen, author of SABOTAGE", 48K, DOS 3.3, $29.95, Hi-Res graphics, "Sierra On-Line Inc., 36575 Mudge Ranch Rd. Coarsegold, CA 93614"
+[^ref-24]: [Softline, November 1982 (Internet Archive)](https://archive.org/details/Softline_1982_11) - Pest Patrol advertisement: "By Mark Allen, author of SABOTAGE", 48K, DOS 3.3, $29.95, Hi-Res graphics, Coarsegold mailing address
 [^ref-25]: [Wikipedia - Mark Allen (software developer)](https://en.wikipedia.org/wiki/Mark_Allen_(software_developer)) - UCSD Pascal interpreter with Richard Gleaves; Apple II games Stellar Invaders, Sabotage, Pest Patrol
 [^ref-26]: [Wikipedia - Sabotage (video game)](https://en.wikipedia.org/wiki/Sabotage_(video_game)) - fixed shooter written by Mark Allen, published by On-Line Systems in 1981
 [^ref-27]: [Wikipedia - Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) - 1982 rename to Sierra On-Line, move to Oakhurst, name from the Sierra Nevada

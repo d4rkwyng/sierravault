@@ -9,12 +9,12 @@ status: "Post-production (~2-hour cut, July 2026; picture lock targeted by end o
 announced: 2024
 expected_release: 2026
 subjects: [Ken Williams, Roberta Williams, Sierra On-Line, Adventure Games]
-last_updated: '2026-12-02'
+last_updated: '2026-12-28'
 ---
 
 # Sierra Documentary — Legends of Adventure
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -49,6 +49,7 @@ This page is a vault-side tracker for the documentary's interviewees, production
 | Jul 9, 2026 | **"a nearly completed two hour cut of the documentary in hand"**, on the crowdfund's two-year anniversary | Executive producer Will Perkins on Bluesky[^ref-18] |
 | Jul 2026 | Core post-production team screens a cut in person in Toronto | Backerkit Update #48022[^ref-22][^ref-17] |
 | Nov 2026 | "Re-animating the History of Sierra On-Line!" update: animated vignettes in the style of Sierra's AGI engine by Ernst Krogtoft (Retro365); licensed CNN archive footage; stated goal of picture lock by the end of 2026 | Backerkit Update #56463[^ref-25] |
+| Dec 2026 | First private screening of the completed film announced for March 6, 2027, in person, for backers at the Premiere Quest tier and above | Backerkit Update #59745[^ref-27] |
 
 ## Subject Matter
 
@@ -103,3 +104,4 @@ Related vault pages:
 [^ref-24]: [Ars Technica — Roberta and Ken Williams open up about their first video game in 25 years (April 8, 2022)](https://arstechnica.com/gaming/2022/04/roberta-and-ken-williams-open-up-about-their-first-video-game-in-25-years/) — "The artist in question, Marcus Maximus Mera… eventually joining the Colossal Cave 3D team"
 [^ref-25]: [Backerkit Update #56463 — "Project Update: Re-animating the History of Sierra On-Line!" (November 2026)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/56463) — "Ernst will produce a series of animated vignettes for the doc in the style of Sierra's classic AGI"; "our goal is to complete picture lock of the documentary by the end of this year"
 [^ref-26]: [Decently Creative — "Adventuring to the End of a Legendary Campaign" (Dave Hodgson, August 1, 2024)](https://www.decently.co/newsfeed/sierra-online-documentary-legends-of-adventure) — "Together, with my co-executive producers Will Perkins and Cade Peterson, we created a crowdfunding campaign on BackerKit"
+[^ref-27]: [Backerkit Update #59745 — "Project Update: First Screening Announcement – The Wait is Almost Over!" (December 2026)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/59745) — "first in-person, private screening on March 6, 2027 for our backers at the Premiere Quest tier and above"

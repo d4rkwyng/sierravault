@@ -210,7 +210,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1982** — [[1982 - Lunar Leeper|Lunar Leeper]] — Last Updated: 2026-12-23
 - **1982** — [[1982 - Marauder|Marauder]] — Last Updated: 2026-12-27
 - **1982** — [[1982 - Mouskattack|Mouskattack]] — Last Updated: 2026-12-27
-- **1982** — [[1982 - Pest Patrol|Pest Patrol]] — Last Updated: 2026-12-27
+- **1982** — [[1982 - Pest Patrol|Pest Patrol]] — Last Updated: 2026-12-28
 - **1983** — [[1983 - Apple Cider Spider|Apple Cider Spider]] — Last Updated: 2026-12-04
 - **1983** — [[1983 - Aquatron|Aquatron]] — Last Updated: 2026-12-22
 - **1983** — [[1983 - Mine Shaft|Mine Shaft]] — Last Updated: 2026-12-27
@@ -402,7 +402,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1980** — [[1980 - Hi-Res Adventure 1 - Mystery House|Hi-Res Adventure #1: Mystery House]] — Last Updated: 2026-12-28
 - **1980** — [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|Hi-Res Adventure #2: The Wizard and the Princess]] — Last Updated: 2026-12-28
 - **1980** — [[1980 - Hi-Res Cribbage|Hi-Res Cribbage]] — Last Updated: 2026-12-27
-- **1980** — [[1980 - Hi-Res Football|Hi-Res Football]] — Last Updated: 2026-12-21
+- **1980** — [[1980 - Hi-Res Football|Hi-Res Football]] — Last Updated: 2026-12-28
 - **1981** — [[1981 - Hi-Res Adventure 3 - Cranston Manor|Hi-Res Adventure #3: Cranston Manor]] — Last Updated: 2026-12-28
 - **1981** — [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece|Hi-Res Adventure #4: Ulysses and the Golden Fleece]] — Last Updated: 2026-12-08
 - **1981** — [[1981 - Hi-Res Soccer|Hi-Res Soccer]] — Last Updated: 2026-12-21

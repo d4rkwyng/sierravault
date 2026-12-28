@@ -10,7 +10,7 @@ series: Hi-Res Sports
 engine: Machine Language
 protagonist: Football Team (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-21'
+last_updated: '2026-12-28'
 description: Hi-Res Football is a real-time American football game for the Apple II
   by Jay Sullivan and Ken Williams, released by On-Line Systems (later Sierra) in
   late 1980.
@@ -18,7 +18,7 @@ tags: [1980s, hi-res-sports, sierra]
 ---
 # Hi-Res Football
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ A 2022 Retro365 retrospective called it "a simple real-time sports game" and wro
 
 ### Origins
 
-On-Line Systems was founded in 1979 by Ken and [[Roberta Williams]] in Simi Valley, California, and released Mystery House, the first graphic adventure game, in May 1980[^ref-14]. By the time Hi-Res Football shipped, the company's address was 36575 Mudge Ranch Road, Coarsegold, California[^ref-2].
+On-Line Systems was founded in 1979 by Ken and [[Roberta Williams]] in Simi Valley, California, and released Mystery House, the first graphic adventure game, in May 1980[^ref-14]. By the time Hi-Res Football shipped, the company was in Coarsegold, California[^ref-2].
 
 Jay Sullivan had worked with Ken Williams at Informatics. According to Retro365, he was hired in 1980 to help Williams write a compiler, but after Mystery House succeeded the two turned to games[^ref-3][^ref-19]. Softalk wrote in February 1981 that Williams wanted to keep On-Line from being known "as only an adventure programming house", and had diversified "first with games such as Hi-Res Football and Cribbage"[^ref-19].
 
