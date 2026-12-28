@@ -103,7 +103,7 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 - **1988** — [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry 2]] — Role: Game Development System
 - **1988** — [[1988 - Police Quest II - The Vengeance|Police Quest II: The Vengeance]] — Role: Game Development System (MobyGames' person credit sheet; the game's own MobyGames credits list "Robert Eric Heitman" under Programming[^ref-30])
 - **1988** — [[1988 - Manhunter - New York|Manhunter: New York]] — Role: Interpreter / Development System
-- **1988** — [[1988 - Gold Rush|Gold Rush!]] — Role: Graphics Utilities; Graphics / Artwork
+- **1988** — [[1988 - Gold Rush|Gold Rush!]] — Role: Graphics Utilities
 - **1989** — [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III: The Pirates of Pestulon]] — Role: Sierra Creative Interpreter (SCI)
 - **1989** — [[1989 - Manhunter - San Francisco|Manhunter 2: San Francisco]] — Role: Game System
 - **1989** — [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals|Leisure Suit Larry III]] — Role: Interpreter / Development System
