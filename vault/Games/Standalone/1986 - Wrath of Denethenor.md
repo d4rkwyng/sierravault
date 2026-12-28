@@ -23,9 +23,9 @@ tags: [1980s, rpg, sierra, standalone]
 
 Wrath of Denethenor is a fantasy role-playing game developed by Christopher Crim and published by Sierra On-Line in 1986 for the Apple II and Commodore 64 platforms.[^ref-1] Set in the war-torn world of Deledain, the game tasks players with defeating the evil Lord Denethenor, who has embraced dark mysticism and plunged the realm into chaos.[^ref-2][^ref-9] It was developed independently and published by Sierra,[^ref-4] and a 1987 review in the *Washington Apple Pi* journal said Crim "wrote the program specifically for novice gamers".[^ref-28][^ref-23]
 
-The CRPG Addict called it "the most competent Ultima clone that we've seen,"[^ref-4] and Giant Bomb describes it as "an early fantasy RPG in the vein of the Ultima games".[^ref-16] It draws heavily on Richard Garriott's Ultima II and III, using a similar top-down graphic tile perspective while adding its own complexities and expanded scope.[^ref-5] The developer later acknowledged this influence, noting "It's easy to see the influence of Ultima II and III, games which led me to want to make a game using a similar graphic tile style."[^ref-5] Its box copy promoted a role-playing system that "doesn't limit you to a set character class" and "10 different magic spells with unique visual effects",[^ref-8] and dimension doors carry the player between lands.[^ref-6][^ref-9]
+Giant Bomb describes it as "an early fantasy RPG in the vein of the Ultima games".[^ref-16] It draws heavily on Richard Garriott's Ultima II and III, using a similar top-down graphic tile perspective while adding its own complexities and expanded scope.[^ref-5] The developer later acknowledged this influence, noting "It's easy to see the influence of Ultima II and III, games which led me to want to make a game using a similar graphic tile style."[^ref-5] Its box copy promoted a role-playing system that "doesn't limit you to a set character class" and "10 different magic spells with unique visual effects",[^ref-8] and dimension doors carry the player between lands.[^ref-6][^ref-9]
 
-The Apple II version sold for $24.95 and the Commodore 64 version for $19.95.[^ref-21] The low price was at the designer's request, with Crim saying "I honestly think Sierra will sell three times as many copies of my game at $25 as opposed to $50."[^ref-3] He also asked Sierra to release the game without copy protection, and Sierra presented the cheap, unprotected release as an experiment.[^ref-5] Ken Williams judged the result in late 1987: "There seemed to be a lot of people playing it (we were getting lots of players calling Customer Service for hints), but we didn't sell very many. So we figured a lot of people were pirating it, and that the world wasn't mature enough for unprotected game software."[^ref-23] By spring 1988, a QuestBusters review of Police Quest, reprinted in Sierra's newsletter, reported that Sierra said the experiment "wasn't successful when tried with Wrath of Denethenor", because calls to its customer service line were "way out of proportion to the number of games actually sold".[^ref-22]
+The Apple II version sold for $24.95 and the Commodore 64 version for $19.95.[^ref-21] The low price was at the designer's request, with Crim saying "I honestly think Sierra will sell three times as many copies of my game at $25 as opposed to $50."[^ref-3] He also asked Sierra to release the game without copy protection, and Sierra presented the cheap, unprotected release as an experiment.[^ref-5] Ken Williams judged the result in late 1987: "There seemed to be a lot of people playing it (we were getting lots of players calling Customer Service for hints), but we didn't sell very many. So we figured a lot of people were pirating it, and that the world wasn't mature enough for unprotected game software." Williams added that Wrath "wasn't one of our mainstream products", and that Sierra wondered whether a 3-D adventure would have been a better test. *Police Quest* was then released unprotected as a second try.[^ref-23] By spring 1988, a QuestBusters review of Police Quest, reprinted in Sierra's newsletter, reported that Sierra said the experiment "wasn't successful when tried with Wrath of Denethenor", because calls to its customer service line were "way out of proportion to the number of games actually sold".[^ref-22]
 
 > [!info]- Game Info
 > **Developer:** Christopher Crim[^ref-1]
@@ -40,13 +40,13 @@ The Apple II version sold for $24.95 and the Commodore 64 version for $19.95.[^r
 
 ## Story Summary
 
-"Welcome to Deledain, an imaginary world ravaged by the torrents of war," the box copy begins.[^ref-7][^ref-8] The manual describes four major lands, Nisondel, Cestiona, Arveduin and Mystenor, each once ruled independently by its own Lord.[^ref-9] According to Sierra's promotional text, "a small border skirmish mushroomed into the destruction of their four lands."[^ref-8][^ref-23]
+"Welcome to Deledain, an imaginary world ravaged by the torrents of war," the box copy begins.[^ref-7][^ref-8] The manual describes four major lands, Nisondel, Cestiona, Arveduin and Mystenor, each once ruled independently by its own Lord.[^ref-9] With the Isles of Bregalad they make up the game's five areas.[^ref-9] According to Sierra's promotional text, "a small border skirmish mushroomed into the destruction of their four lands."[^ref-8][^ref-23]
 
 "On an evil day for Deledain," the manual says, Lord Denethenor, ruler of Mystenor, "became interested in the dark side of mysticism" and began to want more than his share of the realm.[^ref-9] The CRPG Addict calls the name "a likely play on The Lord of The Rings' Denethor."[^ref-4] Crim says the name was simply made up, and that after a friend pointed out Tolkien's Denethor, "it's possible that had a subconscious effect".[^ref-5]
 
 The player takes on the role of "the most unlikely of heroes, a scoundrel explorer out to pillage the war-torn countryside."[^ref-8] In the manual's opening story, the young stranger says: "Maybe youth and cunning are the ways to defeat Denethenor."[^ref-9] A 1987 walkthrough for The Electronic Gamer, written in the hero's voice, begins: "They had challenged me with their words, but I knew in my heart that I could reach Denethenor's castle and destroy him."[^ref-10]
 
-The journey spans five continents of Deledain, requiring the player to traverse dangerous territories, collect ten spells, and ultimately confront Denethenor in his stronghold.[^ref-10][^ref-22] Dimension doors allow travel between the different lands, adding a layer of complexity to exploration and progression.[^ref-6][^ref-9]
+The journey spans five continents of Deledain, requiring the player to traverse dangerous territories, collect ten spells, and ultimately confront Denethenor in his stronghold.[^ref-10][^ref-22] Dimension doors allow travel between the different lands.[^ref-6][^ref-9]
 
 ## Gameplay
 
@@ -76,28 +76,28 @@ The box promised "Over 300K of game maps".[^ref-8] There is a day and night cycl
 
 The game has no character classes. As one Lemon64 commenter put it, "You didn't roll for attributes or choose a class, just name the character."[^ref-11] Designer Christopher Crim explained his philosophy: "I wasn't much interested in creating a stats-heavy RPG or rolling characters with predefined roles. It was my intention that your character started out generic and you played it as you wished."[^ref-5]
 
-Players commented positively on this approach: "Best part was you didn't have to pick between fighter, magic user, thief, main character had components of all character classes."[^ref-14] Characters begin with standardized stats: Strength 5, Intelligence 5, Hit Points 1000, Stamina 600, and Gold 300.[^ref-4]
+One MyAbandonware commenter liked this approach: "Best part was you didn't have to pick between fighter, magic user, thief, main character had components of all character classes."[^ref-14] Characters begin with standardized stats: Strength 5, Intelligence 5, Hit Points 1000, Stamina 600, and Gold 300.[^ref-4]
 
 Stamina is the resource that matters most. The CRPG Addict wrote that it "is boosted by food and depleted with every action and with every spell cast", while hit points are worth little.[^ref-4] The manual calls stamina the character's vitality, which "can only be replenished through nourishment".[^ref-9] Food costs money, and gold from fighting is scarce, so the CRPG Addict found the best income was burglarizing treasure chests in towns and castles, "just like in Ultima III". Stealing turns the chests' owners and guards hostile.[^ref-4]
 
-The magic system includes ten different spells, each with unique visual effects.[^ref-6][^ref-8] Some spells require components to cast, adding a resource management element to gameplay.[^ref-11] Players can interact with townsfolk for information, though attacking them triggers law enforcement responses.[^ref-11]
+The magic system includes ten different spells, each with unique visual effects.[^ref-6][^ref-8] Some spells require components to cast.[^ref-11] Players can interact with townsfolk for information, though attacking them triggers law enforcement responses.[^ref-11]
 
-The CRPG Addict counted "maybe 8 weapons, ranging in quality from whip to rapier", and four types of armor, from cloaks to plate.[^ref-4] The game writes character and world state to all four of its disks, so NPC deaths are permanent.[^ref-4]
+The CRPG Addict counted "maybe 8 weapons, ranging in quality from whip to rapier", and four types of armor, from cloaks to plate.[^ref-4] The game writes character and world state to all four disk sides, so NPC deaths are permanent.[^ref-4]
 
 **Enemy Types (as described on the box):**[^ref-8]
-- **Orcs:** Savage but stupid creatures who attack any wandering adventurer
+- **Orcs:** "Savage but stupid"; they attack any wandering adventurer
 - **Dragons:** Multiple varieties exist, including winged dragons that can fly over mountains and multi-headed dungeon dwellers
 - **Crachen:** Denethenor's front-line soldiers, imp-like creatures that can blind players with their breath and fight to the death
 
-Crim later said the box used "the common names of things" that Sierra had asked him to strip out of the game, so that in the game itself he "had to make up new names for many of the creatures: worgrecs instead of orcs, crachens instead of dragons, klinkens instead of skeletons".[^ref-5] The manual describes the game's own versions: worgrecs are "orc-like beings", and crachens are "otherwise known as turkey dragons", winged but no longer able to fly, with "the special ability of temporarily blinding an opponent".[^ref-17]
+Crim later said the box used "the common names of things" that Sierra had asked him to strip out of the game, so that in the game itself he "had to make up new names for many of the creatures: worgrecs instead of orcs, crachens instead of dragons, klinkens instead of skeletons".[^ref-5] The manual describes the game's own versions: worgrecs are "orc-like beings", and crachens are "otherwise known as turkey dragons", winged but no longer able to fly, with "the special ability of temporarily blinding an opponent".[^ref-17] The box nevertheless lists dragons and crachen as separate creatures.[^ref-8]
 
 ## Reception
 
 ### Contemporary Reviews
 
-*Computer Entertainer* reviewed the game in February 1987 and recommended it. It said the game "harks back to days when role-playing games were somewhat less complex than they have become lately".[^ref-31] Ann A. Flowers, in *QuestBusters* the next month, noted "the many resemblances" to the Ultima games and thought its most unusual feature was that Denethenor "will start tracking you down instead of waiting around in his lair".[^ref-32]
+*Computer Entertainer* reviewed the game in February 1987 and recommended it. It said the game "harks back to days when role-playing games were somewhat less complex than they have become lately".[^ref-31] Ann A. Flowers, in *QuestBusters* the next month, noted "the many resemblances" to the Ultima games, called it "both harder and easier than Ultima IV" and thought its most unusual feature was that Denethenor "will start tracking you down instead of waiting around in his lair". The verdict was "a game for the determined player with plenty of leisure time and some experience in fantasy games", though the editor added that it was "also accessible by daring novices".[^ref-32]
 
-Scorpia reviewed the game in the May 1987 issue of Computer Gaming World. She called it "well-crafted", but said "it offers nothing fresh (except perhaps in the way it handles hit points) to the RPG genre."[^ref-21] Her bottom line was "An easy-playing game of moderate accomplishments, best suited to those who haven't played too many games of the RPG type."[^ref-21]
+Scorpia reviewed the game in the May 1987 issue of Computer Gaming World. The review called it "well-crafted", but said "it offers nothing fresh (except perhaps in the way it handles hit points) to the RPG genre."[^ref-21] Scorpia's bottom line was "An easy-playing game of moderate accomplishments, best suited to those who haven't played too many games of the RPG type."[^ref-21]
 
 Charles Don Hall reviewed the Apple II version in the April 1987 *Washington Apple Pi*, the journal of a Washington, D.C. Apple user group, and Sierra reprinted the review in its newsletter later that year.[^ref-28][^ref-23] Hall called it "a quality program" despite its low price. At the going rate of about $50 "I'd give it an 8 out of 10", but because it cost half that and was not copy-protected, "it easily earns a 10 out of 10."[^ref-23] Hall's "biggest complaint" was the day-night cycle, "an interesting idea, but can get irritating fast", while the closing sequence was praised: "The grand finale is a masterpiece of programming."[^ref-23] The CRPG Addict later took this "glowing review" for the work of "Sierra's own magazine",[^ref-4] but the newsletter credits the user group.[^ref-23]
 
@@ -105,7 +105,7 @@ A round-up in *Commodore Magazine* (August 1987) called the game "well-suited fo
 
 Computist (issue 49, November 1987) reviewed the Apple II version and opened its verdict with "Clever and well-planned", describing the game as adventuring on a grand scale. It said the game offered more castle, town, dungeon and countryside than Ultima IV and Questron combined, and that its sound was adequate.[^ref-26]
 
-Saul Cohen reviewed the game in Info No. 23 (Nov/Dec 1988, p. 66), and Lemon64 records his rating as 2/5.[^ref-11][^ref-24] He found character creation's disk swaps "confusing and time-consuming" and concluded that "there are other role-playing games I would much rather play than this one."[^ref-24]
+Saul Cohen reviewed the game in Info No. 23 (Nov/Dec 1988, p. 66), and Lemon64 records his rating as 2/5.[^ref-11][^ref-24] Cohen found character creation's disk swaps "confusing and time-consuming" and concluded that "there are other role-playing games I would much rather play than this one."[^ref-24]
 
 ### Modern Assessment
 
@@ -125,13 +125,13 @@ Christopher Crim began writing Wrath of Denethenor during his last year of high 
 
 In hindsight, Crim reflected that he "probably should've avoided many of the tropes that Richard Garriott used in Ultima so that Denethenor wouldn't seem so similar."[^ref-5]
 
-The designer's philosophy emphasized accessibility: "I wasn't much interested in creating a stats-heavy RPG or rolling characters with predefined roles."[^ref-5] Hall's review said Crim aimed to give novices "an alternative to dealing with the complicated combat and magic systems and multiple character parties of most of the recent role-playing games."[^ref-3][^ref-23]
+Hall's review said Crim aimed to give novices "an alternative to dealing with the complicated combat and magic systems and multiple character parties of most of the recent role-playing games."[^ref-3][^ref-23]
 
 ### Production
 
-Crim finished and playtested the game with friends, then submitted the complete game to three of the better-known publishers. The other two turned him down, while Sierra invited him to fly out to its headquarters for a tour and to discuss publishing it. Sierra's QA team found few if any issues.[^ref-5]
+Crim finished and playtested the game with friends, then submitted the complete game to three of the better-known publishers. The other two turned him down, while Sierra invited him to fly out to its headquarters for a tour and to discuss publishing it. Crim was told that Sierra's testers were surprised to find so little wrong with it.[^ref-5]
 
-Crim wrote the game for the Apple II in 1984–85. At Sierra's request, he then spent a few more months porting it to the Commodore 64, rewriting all of the graphics routines. Crim says the C64 disks were "distributed by Sierra back in 1986".[^ref-5] He described it as "more of a hack-and-slash adventure game", saying it was Sierra that insisted on calling it an RPG.[^ref-5]
+Crim wrote the game for the Apple II in 1984–85. At Sierra's request, he then spent a few more months porting it to the Commodore 64, rewriting all of the graphics routines.[^ref-5] Crim described it as "more of a hack-and-slash adventure game", saying it was Sierra that insisted on calling it an RPG.[^ref-5]
 
 Crim and Kevin Christiansen asked Sierra up front to "charge half the usual price (like $25 instead of $50-60) and skip the copy protection", because they felt as teenagers that most games were pirated for being so expensive.[^ref-5] A signed note from Crim in the box said the disks were "supplied completely free of copy-protection".[^ref-34] A press release sent to GameSIG quoted Crim as saying: "I honestly think Sierra will sell three times as many copies of my game at $25 as opposed to $50."[^ref-3][^ref-23]
 
@@ -151,7 +151,7 @@ One Lemon64 commenter, who admitted never having played the game, wrote: "This g
 ### Technical Specifications
 
 **Apple II Version:**
-- **Memory Required:** 48K according to Eli's packaging record;[^ref-8] Crim recalls a 64K requirement[^ref-5]
+- **Memory Required:** 48K according to Eli's packaging record;[^ref-8] Computist and Crim say 64K[^ref-26][^ref-5]
 - **Media:** Two double-sided 5¼" floppy disks[^ref-5][^ref-21]
 - **Price:** $24.95 (1987);[^ref-21] $14.95 in Sierra's Spring 1988 order form[^ref-22]
 - **Download size (MyAbandonware):** 314 KB[^ref-14]
@@ -166,7 +166,7 @@ One Lemon64 commenter, who admitted never having played the game, wrote: "This g
 
 ### Technical Issues
 
-Some players reported crashes on the Commodore 64 version. One Lemon64 forum user wrote: "I think I got to the final stronghold and then the game just crashed."[^ref-13] Crim later found three corrupt files on disk 3 and one on disk 4 of his original C64 masters. Sierra had apparently reproduced and distributed those files, and he says this "may explain a random crashing bug on the C64 version".[^ref-5] Even with the corrected files, Crim could not get the game to run in Virtual C64 on macOS or in VICE on macOS or Windows; in his words it "quits before you can actually enter the world".[^ref-5] He reports that the Apple II version runs on various emulators on macOS.[^ref-5] The original source code is no longer available.[^ref-5][^ref-13]
+Some players reported crashes on the Commodore 64 version. One Lemon64 forum user wrote: "I think I got to the final stronghold and then the game just crashed and the disks failed to work right afterwards."[^ref-13] Crim later found three corrupt files on disk 3 and one on disk 4 of his original C64 masters. Sierra had apparently reproduced and distributed those files, and he says this "may explain a random crashing bug on the C64 version".[^ref-5] Even with the corrected files, Crim could not get the game to run in Virtual C64 on macOS or in VICE on macOS or Windows; in his words it "quits before you can actually enter the world".[^ref-5] He reports that the Apple II version runs on various emulators on macOS.[^ref-5] The original source code is no longer available.[^ref-5][^ref-13]
 
 One walkthrough author found the combat controls hard to master: they require the control key plus a direction, followed by choosing where to strike.[^ref-12] Scorpia thought combat "fairly simple" once learned.[^ref-21]
 
@@ -174,14 +174,15 @@ One walkthrough author found the combat controls hard to master: they require th
 
 | Release | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original | 1986 | Apple II | Written 1984–85[^ref-5]; released 1986[^ref-4] |
-| Port | 1986 | Commodore 64 | Ported at Sierra's request[^ref-5] |
+| Original | 1986 or January 1987 (see below) | Apple II | Written 1984–85[^ref-5] |
+| Port | 1986 or January 1987 (see below) | Commodore 64 | Ported at Sierra's request[^ref-5] |
 
-Sources disagree on whether the game shipped in late 1986 or January 1987. *QuestBusters* said in November 1986 that Sierra "has released" it,[^ref-35] and Ken Williams said in late 1987 that Sierra had tried it "last year".[^ref-23] *Computer Entertainer*'s February 1987 list marks both versions as shipped under January 1987,[^ref-29] the date MobyGames uses.[^ref-15] Computer Gaming World still billed it as "Sierra's New Adventure Game" in May 1987.[^ref-21]
+Sources disagree on whether the game shipped in late 1986 or January 1987. *QuestBusters* said in November 1986 that Sierra "has released" it,[^ref-35] and Ken Williams said in late 1987 that Sierra had tried it "last year".[^ref-23] *Computer Entertainer*'s February 1987 list marks both versions as shipped under January 1987,[^ref-29] the date MobyGames uses.[^ref-15] The magazine's two earlier lists had it due in November[^ref-36] and then December,[^ref-37] not yet shipped. Crim recalls Sierra distributing the disks "back in 1986".[^ref-5]
 
 ### Easter Eggs and Trivia
 
 - The CRPG Addict calls the name "Denethenor" a likely play on Denethor from The Lord of the Rings. Crim says the name was invented and any resemblance may have been subconscious.[^ref-4][^ref-5]
+- *QuestBusters* reported in 1986 that Denethenor was "a figure from an ancient Nordic myth".[^ref-35] Crim says Sierra's claim of a Nordic background "was nonsense".[^ref-5]
 - The CRPG Addict found the message "UrenDuirEsex" in the ruins left after defeating the fake Denethenor.[^ref-4]
 - The game hints at a potential sequel after the credits,[^ref-23] though none was ever produced. Crim told a fan "It's not likely that there will be a sequel".[^ref-5]
 
@@ -189,7 +190,7 @@ Sources disagree on whether the game shipped in late 1986 or January 1987. *Ques
 
 ### Sales and Commercial Impact
 
-Sales were modest: "we didn't sell very many", Ken Williams said in 1987.[^ref-23] Crim estimates "a few thousand units for both the Apple and Commodore versions. Maybe as much as 5,000 but certainly not much more than that."[^ref-5] He also recalls receiving letters from fans over the years.[^ref-5]
+Sales were modest: "we didn't sell very many", Ken Williams said in 1987.[^ref-23] Crim estimates "a few thousand units for both the Apple and Commodore versions. Maybe as much as 5,000 but certainly not much more than that."[^ref-5] "It was never a big hit though and I always wondered why Sierra didn't seem to put much effort into marketing it," Crim wrote.[^ref-5]
 
 By spring 1988, Sierra's order form listed the Apple II version at $14.95.[^ref-22]
 
@@ -214,7 +215,7 @@ No fan remakes, ports or mods turned up in the sources consulted for this page. 
 - **Original Game Manual:** Included with retail packaging, contains detailed background on Deledain and gameplay instructions[^ref-9]
 - **Documentation by:** Annette Gerth Childs[^ref-9]
 - **Sierra Newsletter hints (Spring 1988):** continent order and hints for each land[^ref-22]
-- **The Electronic Gamer walkthrough (1987):** a full story walkthrough by "The Phoenix", reproduced on Crim's site[^ref-10]
+- **The Electronic Gamer walkthrough (1987):** a full story walkthrough, reproduced on Crim's site[^ref-10]
 
 ## Downloads
 
@@ -234,7 +235,6 @@ No fan remakes, ports or mods turned up in the sources consulted for this page. 
 - [[Sierra On-Line]] — publisher
 - [[1984 - Donald Duck's Playground]] — Sierra contemporary in the publisher's mid-1980s catalog
 - [[1986 - The Black Cauldron]] — Sierra contemporary released the same year as Wrath
-- [[1990 - Codename - Iceman]] — later (1990) Sierra adventure
 - [[1985 - The Crimson Crown]] — contemporary 1985 adventure, published by Polarware rather than Sierra
 - [[Bibliography]] — canonical Sierra-history sources
 
@@ -242,14 +242,14 @@ No fan remakes, ports or mods turned up in the sources consulted for this page. 
 
 [^ref-1]: [Wikipedia – Wrath of Denethenor](https://en.wikipedia.org/wiki/Wrath_of_Denethenor) – development history, reviews, technical specifications, credits
 [^ref-2]: [Internet Archive – C64 Disk Images](https://archive.org/details/d64_Wrath_of_Denethenor_The_1986_Sierra_Online_Disk_1_of_2_Side_A) – game description, release information, setting details, "Disk 1 of 2 Side A" image set
-[^ref-3]: [Sierra InterAction Wiki – Review](http://sierrainteraction.wikidot.com/wrath-of-denethenor:a-review) – transcription of "Wrath of Denethenor: A Review", Sierra newsletter Issue 2 (1987), reprinted from the *Washington Apple Pi*: pricing, Crim press-release quote, 8/10 vs 10/10 verdict, sequel hint
+[^ref-3]: [Sierra InterAction Wiki – Review](https://sierrainteraction.wikidot.com/wrath-of-denethenor:a-review) – transcription of "Wrath of Denethenor: A Review", Sierra newsletter Issue 2 (1987), reprinted from the *Washington Apple Pi*: pricing, Crim press-release quote, 8/10 vs 10/10 verdict, sequel hint
 [^ref-4]: [CRPG Addict – Game 246](http://crpgaddict.blogspot.com/2017/03/game-246-wrath-of-denethenor-1986.html) – modern review, GIMLET rating, gameplay analysis, trivia
 [^ref-5]: [Crimdom.net – Developer Website](https://crimdom.net/wrath-of-denethenor/) – first-hand development account, design philosophy, pricing/copy-protection request, sales estimates, C64 disk corruption, source-code status
 [^ref-6]: [Sierra Help Wiki](https://wiki.sierrahelp.com/index.php/Wrath_of_Denethenor) – technical details, engine information, features
 [^ref-7]: [VideoGameGeek](https://videogamegeek.com/videogame/217058/wrath-of-denethenor) – game description, setting background
 [^ref-8]: [Eli Software Encyclopedia](https://elisoftware.org/wiki/Wrath_Of_Denethenor_(Apple_II,_5_1/4%22_Disk)_Sierra_-_1986_USA,_Canada_Release) – package description, features, enemy types, technical specs
 [^ref-9]: [Internet Archive – Manual Text](https://archive.org/stream/vgmuseum_sierra_denethenor-manual/denethenor-manual_djvu.txt) – storyline, credits, world details
-[^ref-10]: [Crimdom.net – Walkthrough](https://crimdom.net/wrath-of-denethenor/the-wrath-of-denethenor-walkthrough/) – 1987 Electronic Gamer walkthrough by "The Phoenix", written in the hero's voice
+[^ref-10]: [Crimdom.net – Walkthrough](https://crimdom.net/wrath-of-denethenor/the-wrath-of-denethenor-walkthrough/) – 1987 Electronic Gamer walkthrough, written in the hero's voice
 [^ref-11]: [Lemon64 – Game Page](https://www.lemon64.com/game/wrath-of-denethenor) – user comments, C64 specs, Info No. 23 review listing (2/5)
 [^ref-12]: [GameFAQs – Walkthrough](https://gamefaqs.gamespot.com/appleii/941616-wrath-of-denethenor/faqs/49071) – gameplay analysis, criticism, combat details
 [^ref-13]: [Lemon64 – Forum Discussion](https://www.lemon64.com/forum/viewtopic.php?t=27106) – user experiences, technical issues, source code status
@@ -270,6 +270,8 @@ No fan remakes, ports or mods turned up in the sources consulted for this page. 
 [^ref-30]: [Crimdom.net – Reference Card](https://crimdom.net/wordpress/wp-content/uploads/2021/02/IMG_3271.jpg) – "Apple and Commodore Versions": Control key attacks, aiming, optional joystick
 [^ref-31]: [Computer Entertainer, February 1987 (Internet Archive)](https://archive.org/details/computer-entertainer-5-11) – p. 7, unsigned review
 [^ref-32]: [QuestBusters, March 1987 (MOCAGH)](https://mocagh.org/questbusters/qbustersIV3.pdf) – Ann A. Flowers's review, pp. 3 and 8
-[^ref-33]: [Commodore Magazine, August 1987 (Internet Archive)](https://archive.org/details/cbm_magazine_index-cbm) – p. 70, games for first-time role-players
+[^ref-33]: [Commodore Magazine, August 1987 (Internet Archive)](https://archive.org/download/cbm_magazine_index-cbm/cbm/1987/cbm-08-198708.pdf) – p. 70, games for first-time role-players
 [^ref-34]: [Crimdom.net – Box Insert](https://crimdom.net/wordpress/wp-content/uploads/2021/02/IMG_3269.jpg) – note signed by Christopher Crim
 [^ref-35]: [QuestBusters, November 1986 (Internet Archive)](https://archive.org/details/questbusters-v3n11) – p. 2, "Wrath of Who?": "Sierra has released their first RPG in a long time"
+[^ref-36]: [Computer Entertainer, December 1986 (Internet Archive)](https://archive.org/details/computer-entertainer-5-9) – p. 14, availability list: both versions under November, not marked as shipped
+[^ref-37]: [Computer Entertainer, January 1987 (Internet Archive)](https://archive.org/details/computer-entertainer-5-10) – p. 14, availability list: both versions under December 1986, not marked as shipped
