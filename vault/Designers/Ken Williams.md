@@ -76,7 +76,7 @@ Credits follow MobyGames unless noted.[^ref-15]
 - **1980** — [[1980 - Hi-Res Adventure 0 - Mission Asteroid|Hi-Res Adventure 0: Mission Asteroid]] — Role: Designer
 - **1980** — [[1980 - Hi-Res Adventure 1 - Mystery House|Hi-Res Adventure 1: Mystery House]] — Role: Programmer
 - **1980** — [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|Hi-Res Adventure 2: The Wizard and the Princess]] — Role: Programmer, Designer
-- **1980** — [[1980 - Hi-Res Football|Hi-Res Football]] — Role: Programmer
+- **1980** — [[1980 - Hi-Res Football|Hi-Res Football]] — Role: Co-author, with Jay Sullivan (see the game page)
 - **1981** — [[1981 - Hi-Res Adventure 3 - Cranston Manor|Hi-Res Adventure 3: Cranston Manor]] — Role: Programmer
 - **1981** — [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece|Hi-Res Adventure 4: Ulysses and the Golden Fleece]] — Role: Designer
 - **1981** — [[1981 - Hi-Res Soccer|Hi-Res Soccer]] — Role: Designer, with Jay Sullivan (see the game page)
