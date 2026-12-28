@@ -10,7 +10,7 @@ series: Ultimate Soccer Manager
 engine: null
 protagonist: Football Club Manager
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-05'
+last_updated: '2026-12-28'
 description: Ultimate Soccer Manager 2 is a 1996 football management game for DOS,
   developed by Impressions and published by Sierra On-Line, with English, French and
   German leagues, a tactics editor for set plays and hotseat play for up to eight managers.
@@ -18,7 +18,7 @@ tags: [1990s, sierra, impressions, ultimate-soccer-manager, sports-management]
 ---
 # Ultimate Soccer Manager 2
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -134,7 +134,7 @@ A playable demo appeared on the cover CD of PC Gamer UK #38 (Christmas 1996). It
 
 ## Legacy
 
-Series: USM2 followed [[1995 - Ultimate Soccer Manager]] and was followed by [[1998 - Ultimate Soccer Manager 98]] and [[1999 - Ultimate Soccer Manager 98-99]][^ref-34]. A later USM 2000 was cancelled. According to an unnamed developer quoted by Games That Weren't, Sierra wanted it for Christmas 2000 and "were not willing to give the team more time beyond that"[^ref-18].
+Series: USM2 followed [[1995 - Ultimate Soccer Manager]] and was followed by [[1998 - Ultimate Soccer Manager 98]] and [[1999 - Ultimate Soccer Manager 98-99]][^ref-34]. A later USM 2000 was cancelled. Games That Weren't, citing an unnamed developer, says Sierra wanted it for Christmas 2000 and "were not willing to give the team more time beyond that"[^ref-18].
 
 The game is not sold today. It is preserved on the Internet Archive and playable in a browser on DOS Zone[^ref-3][^ref-21].
 

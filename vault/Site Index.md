@@ -759,7 +759,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1985** — [[1985 - Stunt Flyer|Stunt Flyer]] — Last Updated: 2026-12-27
 - **1985** — [[1985 - The Crimson Crown|The Crimson Crown]] — Last Updated: 2026-12-24
 - **1986** — [[1986 - Kempelen|Kempelen]] — Last Updated: 2026-12-26
-- **1986** — [[1986 - Wrath of Denethenor|Wrath of Denethenor]] — Last Updated: 2026-12-04
+- **1986** — [[1986 - Wrath of Denethenor|Wrath of Denethenor]] — Last Updated: 2026-12-28
 - **1987** — [[1987 - 3-D Helicopter Simulator|3-D Helicopter Simulator]] — Last Updated: 2026-12-27
 - **1988** — [[1988 - Silpheed|Silpheed]] — Last Updated: 2026-12-11
 - **1990** — [[1990 - Codename - Iceman|Codename: ICEMAN]] — Last Updated: 2026-12-25
@@ -833,7 +833,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Ultimate Soccer Manager
 
 - **1995** — [[1995 - Ultimate Soccer Manager|Ultimate Soccer Manager]] — Last Updated: 2026-12-20
-- **1996** — [[1996 - Ultimate Soccer Manager 2|Ultimate Soccer Manager 2]] — Last Updated: 2026-12-05
+- **1996** — [[1996 - Ultimate Soccer Manager 2|Ultimate Soccer Manager 2]] — Last Updated: 2026-12-28
 - **1998** — [[1998 - Ultimate Soccer Manager 98|Ultimate Soccer Manager 98]] — Last Updated: 2026-12-21
 - **1999** — [[1999 - Ultimate Soccer Manager 98-99|Ultimate Soccer Manager 98-99]] — Last Updated: 2026-12-28
 
