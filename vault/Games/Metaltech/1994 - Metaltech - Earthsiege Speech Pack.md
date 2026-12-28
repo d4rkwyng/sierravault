@@ -88,9 +88,10 @@ Hi-Rez Studios re-released Earthsiege for free in 2015. PCGamingWiki notes that 
 
 ## See Also
 
-- **Base Game:** [[1994 - Metaltech - Earthsiege]] (required)
+- [[1994 - Metaltech - Earthsiege|← Previous: Metaltech - Earthsiege]] (base game, required)
+- [[1995 - Metaltech - Earthsiege Expansion Pack|→ Next: Metaltech - Earthsiege Expansion Pack]]
+
 - [[1994 - Metaltech - Battledrome|Metaltech: Battledrome]] (1994)
-- [[1995 - Metaltech - Earthsiege Expansion Pack|Metaltech: Earthsiege Expansion Pack]] (1995)
 - [[1996 - Earthsiege 2|Earthsiege 2]] (1996)
 - [[1996 - MissionForce - Cyberstorm]]
 - [[1998 - Cyberstorm 2 - Corporate Wars]]

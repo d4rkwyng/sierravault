@@ -209,6 +209,7 @@ The Collection Chamber maintains a pre-configured DOSBox package that includes t
 
 ## See Also
 
+- [[1994 - Metaltech - Earthsiege Speech Pack|← Previous: Metaltech - Earthsiege Speech Pack]]
 - [[1996 - Earthsiege 2|→ Next: Earthsiege 2]]
 
 - [[1994 - Metaltech - Battledrome]]
@@ -221,8 +222,6 @@ The Collection Chamber maintains a pre-configured DOSBox package that includes t
 - [[2002 - Tribes - Aerial Assault]]
 - [[2004 - Tribes - Vengeance]]
 - [[2024 - Tribes 3 - Rivals]]
-
-- **Related:** [[1994 - Metaltech - Earthsiege Speech Pack]]
 
 ## References
 
