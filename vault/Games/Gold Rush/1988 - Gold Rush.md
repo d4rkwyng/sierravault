@@ -156,7 +156,7 @@ The game's copy protection uses text from the included manual: before play the g
 
 ## Legacy
 
-The MacNeill brothers received the rights to the game from Ken Williams in the 1990s, according to Marco Sowa of Sunlight Games[^ref-36]. Starostin notes that Williams does not mention the game in his book[^ref-5].
+The MacNeill brothers received the rights to the game from Ken Williams in the 1990s, according to Marco Sowa of Sunlight Games[^ref-36]; Hardcore Gaming 101 says their company bought the rights from Sierra[^ref-48]. Starostin notes that Williams does not mention the game in his book[^ref-5].
 
 Starostin wrote that the MacNeills "seem to have vanished" after the game shipped and apparently left the industry[^ref-5]. In fact, MobyGames notes that the designers re-released the game in 1998 as *California Gold Rush!*[^ref-22]. Their company, The Software Farm, sold it as a $19.95 Economy Pack and a $39.95 Collector's Edition[^ref-45] in a wooden box that Doug MacNeill made by hand[^ref-46].
 
@@ -226,3 +226,4 @@ The game contains at least one documented Easter egg. According to fan-documente
 [^ref-45]: [The Software Farm – Ordering Information](https://www.softwarefarm.com/gr_ordering.htm) – prices
 [^ref-46]: [The Software Farm – Collector's Edition](https://www.softwarefarm.com/gr_collector.htm) – note from Doug MacNeill
 [^ref-47]: [dasklapptsonicht.de – "Gold Rush! (2)", September 2, 2026](https://www.dasklapptsonicht.de/gold-rush-2/) – in German: interview with Marco Sowa-Israel
+[^ref-48]: [Hardcore Gaming 101 – Gold Rush!](https://www.hardcoregaming101.net/gold-rush/) – The Software Farm "bought the rights to the game from Sierra"
