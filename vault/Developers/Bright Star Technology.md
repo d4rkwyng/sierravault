@@ -6,11 +6,11 @@ defunct: "1999 (merged into Sierra On-Line)"
 headquarters: "Bellevue, Washington"
 notable_games: ["Spelling Jungle", "The Lost Mind of Dr. Brain", "Ready, Set, Read with Bananas & Jack"]
 parent_company: "Sierra On-Line"
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 ---
 # Bright Star Technology
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -80,6 +80,7 @@ Maher writes that King's Quest VI "became the first Sierra game to make use of" 
 | 1993 | [[1993 - Kids' Typing\|Kid's Typing]] | Educational |
 | 1993 | [[1992 - Ready, Set, Read with Bananas & Jack\|Ready, Set, Read with Bananas & Jack]] | Educational |
 | 1993 | [[1993 - Spelling Jungle\|Spelling Jungle]] | Educational |
+| 1993 | [[1993 - Turbo Learning - Mega Math\|Turbo Learning: Mega Math]] (developed by Jeff Tunnell Productions for Bright Star, per the box)[^ref-48] | Educational |
 | 1994 | [[1994 - Spelling Blizzard\|Spelling Blizzard]] | Educational |
 | 1994 | Math and Spelling with Monker (Golden Books partner; no vault page)[^ref-34][^ref-29] | Educational |
 | 1995 | [[1995 - The Lost Mind of Dr. Brain\|The Lost Mind of Dr. Brain]] | Puzzle/Educational |
@@ -121,3 +122,4 @@ Per Wikipedia, Discover ABC and 123 with Hickory & Me was also sold as separate 
 [^ref-45]: [Mangajin no. 39 (Internet Archive)](https://archive.org/details/magazine-mangajin-39) — "Berlitz LIVE! Japanese (previously Berlitz Japanese for Business)", Bright Star Technology/Berlitz
 [^ref-46]: [U.S. Copyright Office – registration TX0002511132](https://publicrecords.copyright.gov/) — "Alphabet blocks", first published January 14, 1988 (search by registration number)
 [^ref-47]: [MacUser, May 1988 (Internet Archive)](https://archive.org/details/MacUser8805May1988) — review of version 1.0, describing the elf
+[^ref-48]: [The Sierra Chest – Mega Math box](https://sierrachest.com/index.php?a=games&id=469&title=megamath&fld=box) – box scan: developed "for Bright Star Technology, Inc., a wholly owned subsidiary of Sierra On-Line, Inc."

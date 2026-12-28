@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["The Incredible Machine", "Rise of the Dragon", "The Adventures of Willy Beamish", "3-D Ultra Pinball", "Starsiege: Tribes"]
 companies: ["Dynamix", "Jeff Tunnell Productions", "Monster Studios", "GarageGames", "PushButton Labs", "Playdom", "Spotkin", "Monster Ideas"]
-last_updated: '2026-12-24'
+last_updated: '2026-12-28'
 ---
 # Jeff Tunnell
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -137,7 +137,7 @@ Roles follow MobyGames' credits (Wayback copy, 2016) unless noted; where MobyGam
 - **1992** — [[1992 - The Incredible Machine|The Incredible Machine]] — Role: Design, Producer
 - **1992** — [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]] — Role: Designer
 - **1992** — [[1992 - Johnny Castaway|Johnny Castaway]] — Role: Producer and concept (vault page)
-- **1993** — [[1993 - Turbo Learning - Mega Math|Turbo Learning: Mega Math]] — Role: Design
+- **1993** — [[1993 - Turbo Learning - Mega Math|Turbo Learning: Mega Math]] — Role: Design, Producer[^ref-36]
 - **1993** — [[1993 - The Even More Incredible Machine|The Even More! Incredible Machine]] — Role: Designer, Producer
 - **1993** — [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] — Role: Producer, Puzzlomaniac
 - **1994** — [[1994 - Bouncers|Bouncers]] — Role: Executive Producer
@@ -210,3 +210,4 @@ Special Thanks only (not production roles): Take a Break! Crosswords (1992), [[1
 [^ref-33]: [Wikipedia - Dynamix](https://en.wikipedia.org/wiki/Dynamix) — Studio "closed by Sierra On-Line on August 14, 2001, as part of Sierra's restructuring under Vivendi Universal Interactive Publishing"
 [^ref-34]: [MobyGames - CyberGladiators credits](https://www.mobygames.com/game/2858/cybergladiators/credits/) — "Executive Producer: Jeffrey Tunnell"
 [^ref-35]: [MobyGames – Rise of the Dragon credits](https://www.mobygames.com/game/98/rise-of-the-dragon/credits/) — DOS credits: "Designer and Director Jeffrey Tunnell"
+[^ref-36]: [Mega Math manual (Sierra Chest scan, PDF)](https://sierrachest.com/gfx/games/MegaMath/box/02_manual.pdf) — p. 18, game credits: "Producer: Jeff Tunnell"; "Design: Randy Dersham, Jeff Tunnell"

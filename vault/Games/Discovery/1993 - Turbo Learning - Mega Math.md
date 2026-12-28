@@ -23,11 +23,9 @@ tags: [1990s, dgds, educational, sierra, turbo-learning]
 
 ## Overview
 
-Turbo Learning: Mega Math is an educational mathematics game developed by [[Jeff Tunnell Productions]] and published by Sierra On-Line in 1993[^ref-1][^ref-22]. The box says it was developed "for Bright Star Technology, Inc., a wholly owned subsidiary of Sierra On-Line, Inc."[^ref-22] Sources disagree on the exact date: The Sierra Chest gives a first release of October 27, 1993[^ref-22], while MobyGames dates its Version 1.01 release record to December 20, 1993[^ref-6] and the Dynamix Wiki also gives December 20, 1993[^ref-2]. Ken Williams's 2020 memoir lists the game under December 1993[^ref-29]. Sierra's Summer 1993 order form had expected it that September[^ref-30]. As the second and final title in the short-lived Turbo Learning series[^ref-2][^ref-3], the game drills children in addition, subtraction, multiplication and division through three mini-games, with tests to advance to the next level[^ref-22][^ref-2]. Sierra's *InterAction* magazine (Spring 1994) gave the age range as six to twelve and said the game was produced by "a team of Ph.D. math experts" together with designer Randy Dersham[^ref-26]. It was released as part of Sierra's Discovery Series[^ref-3][^ref-21].
+Turbo Learning: Mega Math is an educational mathematics game developed by [[Jeff Tunnell Productions]] and published by Sierra On-Line in 1993[^ref-1][^ref-22]. The box says it was developed for [[Bright Star Technology]], Sierra's educational software company and "a wholly owned subsidiary of Sierra On-Line, Inc."[^ref-22] Sources disagree on the exact date: The Sierra Chest gives a first release of October 27, 1993[^ref-22], while MobyGames dates its Version 1.01 release record to December 20, 1993[^ref-6] and the Dynamix Wiki also gives December 20, 1993[^ref-2]. Ken Williams's 2020 memoir lists the game under December 1993[^ref-29]. Sierra's Summer 1993 order form had expected it that September[^ref-30]. The order form for the 1993 holidays, with prices effective November 1, lists it as new without the estimated shipping month it prints for games still to come[^ref-38]. As the second and final title in the short-lived Turbo Learning series[^ref-2][^ref-3], the game drills children in addition, subtraction, multiplication and division through three mini-games, with tests to advance to the next level[^ref-22][^ref-2]. Sierra's *InterAction* magazine (Spring 1994) gave the age range as six to twelve and said the game was produced by "a team of Ph.D. math experts" together with designer Randy Dersham[^ref-26]. It was released as part of Sierra's Discovery Series[^ref-3][^ref-21].
 
 The MobyGames description calls it "One of the least known Sierra games ever"[^ref-6], and abandonware sites repeat that text[^ref-4][^ref-11]. Mega Math followed its predecessor, [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]], and features the same alien characters[^ref-4]. Turbo Science had already teased it: at the Mt. Baldy checkpoint in that game, a blimp's sign announces upcoming games including "Turbo Math"[^ref-24]. The game was designed to help children practice fundamental math facts, with the stated philosophy "Practice, practice, practice"[^ref-3]. Players are guided by Dr. Krista, an intelligent talking teacher who greets them at Knowledge Central and tracks their progress[^ref-6][^ref-3].
-
-The game included full speech despite being released only on floppy disks, which a 2015 MobyGames reviewer singled out: "Not many games do that"[^ref-7]. The same reviewer noted that children "can come home from elementary school and have fun with this game, while solving basic equations in the process"[^ref-7].
 
 > [!info]- Game Info
 > **Developer:** [[Jeff Tunnell Productions]][^ref-1]
@@ -44,7 +42,7 @@ The game included full speech despite being released only on floppy disks, which
 
 Turbo Learning: Mega Math presents a light narrative framework designed to engage young learners in mathematical practice. Upon starting the game, players find themselves at Knowledge Central, where they are greeted by Dr. Krista, a scientist character who serves as the game's guide and instructor[^ref-6]. Dr. Krista asks for the player's name and introduces them to the mathematical challenges ahead, establishing a personalized learning experience[^ref-6].
 
-The game features the returning alien characters Quarky and Quaysoo, who had previously appeared in [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]][^ref-4]. The player picks one of them as a partner for each of the Mega Math games, and can change partners at Knowledge Central[^ref-21]. Rather than Yes and No buttons, the aliens answer by moving their heads[^ref-6].
+The game features the returning alien characters Quarky and Quaysoo, who had previously appeared in [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]][^ref-4]. The player picks one of them as a partner for each of the Mega Math games, and can change partners at Knowledge Central[^ref-21]. In place of plain Yes and No buttons, the player clicks on the two aliens, who move their heads beside speech bubbles labelled Yes and No[^ref-6].
 
 The underlying educational philosophy is summed up in the game's own description of math facts as "building blocks to the much larger world of mathematics"[^ref-3]. It states that "It takes practice to build flash memory of basic math facts that we use every day," and positions the game as a way to make that practice fun[^ref-3].
 
@@ -52,13 +50,11 @@ The underlying educational philosophy is summed up in the game's own description
 
 ### Interface and Controls
 
-Players navigate by clicking on screen elements with the mouse, for example to choose a partner or answer Dr. Krista's sign-in prompts[^ref-21]. Answers to math problems are entered on the keyboard[^ref-4], and in Odessa's Fast Facts they can also be entered with the mouse on an on-screen 10-key pad[^ref-21]. Each player signs in by name, and Dr. Krista records each player's progress separately[^ref-21][^ref-3].
-
-A notable technical quirk involves the game's mouse functionality being tied to sound card configuration. Users running the game in DOSBox have discovered that setting the Sound Blaster type to "sb2" in the configuration file and selecting "Sound Blaster Card" in the installation program is necessary for proper mouse operation[^ref-9].
+Players navigate by clicking on screen elements with the mouse, for example to choose a partner or answer Dr. Krista's sign-in prompts[^ref-21]. The way of answering depends on the game. In Das Liquidator's Challenge the player hits the robot animal carrying the right answer with the mouse, and in Dr. D. Vious' Mind Masher clicks on the right number. In Orff Strategy and Odessa's Fast Facts answers are entered on the computer's keypad, or with the mouse on an on-screen one[^ref-39][^ref-21]. Each player signs in by name, and Dr. Krista records each player's progress separately[^ref-21][^ref-3].
 
 ### Structure and Progression
 
-The game is structured around three distinct mini-games that each teach the same mathematical concepts through different gameplay approaches[^ref-4]. Players begin at Knowledge Central with Dr. Krista and progress through increasingly difficult sets of math facts by passing tests[^ref-2][^ref-3].
+The game has three practice games, a test area and a hub, all built on the same sets of math facts[^ref-31]. Players begin at Knowledge Central with Dr. Krista and progress through increasingly difficult sets of math facts by passing tests[^ref-2][^ref-3].
 
 - **Knowledge Central:** The hub where players change player data or partner, print information, or open the teacher's area[^ref-21]
 - **Das Liquidator's Challenge:** A "frantic high energy" game in which Quarky or Quaysoo, steered with the mouse, smash robot animals carrying the correct answer with a hammer[^ref-3][^ref-21]; a wrong answer or running out of time costs one of five hammers[^ref-26]; *InterAction* describes the targets as "creatures (mostly ladybugs and spiders)" with answers on their backs[^ref-26]
@@ -68,15 +64,15 @@ The game is structured around three distinct mini-games that each teach the same
 
 ### Puzzles and Mechanics
 
-The core gameplay is practice in the four basic operations. Some online descriptions call this "simple algebra"[^ref-2], but the box lists only addition, subtraction, multiplication and division[^ref-22]. Children solve equations within the three mini-games, with Quarky or Quaysoo as their chosen partner[^ref-21]. According to the game's description, it is "designed to use the full potential of a computer's ability to remember, analyze information, create reports, and even talk to the player"[^ref-3]. Dr. Krista records each player's progress, offers suggestions, and builds custom sets of equations aimed at that player's problem areas[^ref-3]. A teacher's area lets a player, parent or teacher create their own sets "with any numbers from zero to fifteen", change the order of sets, or print tests[^ref-3][^ref-31].
+The core gameplay is practice in the four basic operations. Some online descriptions call this "simple algebra"[^ref-2], but the box lists only addition, subtraction, multiplication and division[^ref-22]. Children solve equations within the three mini-games, with Quarky or Quaysoo as their chosen partner[^ref-21]. According to the game's description, it is "designed to use the full potential of a computer's ability to remember, analyze information, create reports, and even talk to the player"[^ref-3]. Dr. Krista records each player's progress, offers suggestions, and builds custom sets of equations aimed at that player's problem areas[^ref-3]. A teacher's area lets a player, parent or teacher create their own sets "with any numbers from zero to fifteen", or change the order of sets[^ref-3][^ref-31]. The print area prints reports, awards, and a written test of 100 facts for each set[^ref-31].
 
-The game's design philosophy emphasizes repetition as the path to mathematical fluency, with the mini-games serving as entertaining vehicles for drill-and-practice exercises[^ref-3]. One later write-up says that answers are entered the same way in all three games, so the mini-games offer little real variation[^ref-4].
+The game's design philosophy emphasizes repetition as the path to mathematical fluency, with the mini-games serving as entertaining vehicles for drill-and-practice exercises[^ref-3].
 
 ## Reception
 
 ### Contemporary Reviews
 
-*Electronic Entertainment* covered the game in its June 1994 children's column, written by a child with a parent's help. It gave no score but was favourable. The column compared Mega Math with two rival maths programs, said that it "has more variety, with three games that let you practice doing your problems", and called "its multimedia stuff" the best thing about it. It judged one rival, *Math Blaster Mystery*, less attractive but more challenging[^ref-32].
+*Electronic Entertainment* covered the game in its June 1994 children's column, written by a child with a parent's help. It gave no score but was favorable. The column compared Mega Math with two rival math programs, said that it "has more variety, with three games that let you practice doing your problems", and called "its multimedia stuff" the best thing about it. It judged one rival, *Math Blaster Mystery*, less attractive but more challenging[^ref-32].
 
 *InterAction* (Spring 1994), Sierra's house magazine, quoted *Seattle Times* software reviewer Steve Kent: "Mega Math is wonderful. It's not just good, it's incredible"[^ref-26].
 
@@ -111,7 +107,7 @@ Jeff Tunnell Productions utilized the Dynamix Game Development System (DGDS) for
 
 The development team included designers Randy Dersham and Jeff Tunnell, with music composed by Timothy Steven Clarke (credited as Tim Clark)[^ref-2]. MobyGames also credits Randy Dersham as director and Jeff Tunnell as producer[^ref-6]. Jane Chase, Lloyd Brass, Emily Orton and Emily Kokal are credited as voice talent, though the credits do not say which characters each voiced[^ref-2].
 
-**Development Credits** (as listed by MobyGames[^ref-6]; the Dynamix Wiki lists designers, composer, voice cast and a longer QA team[^ref-2]):
+**Development Credits** (as listed by MobyGames from the game itself[^ref-40], compared with the manual[^ref-31]):
 - **Design:** Randy Dersham, Jeffrey Tunnell
 - **Producer:** Jeffrey Tunnell
 - **Director:** Randy Dersham
@@ -127,7 +123,9 @@ The development team included designers Randy Dersham and Jeff Tunnell, with mus
 - **Voice Talent:** Jane Chase, Lloyd Brass, Emily Orton, Emily Kokal
 - **Music:** Timothy Steven Clarke (credited as Tim Clark)
 - **Sound, Voice & Effects:** Jan Paul Moorhead, Ken Rogers
-- **Quality Assurance:** David Steele[^ref-6]; the Dynamix Wiki lists David Steele, John Wolf, Christopher K. Singleton, Tim Knappenberger, Jay Williams, Zachary Marcus, Barbara Beyer and Eli Hayworth[^ref-2]
+- **Quality Assurance:** David Steele, John Wolf, Christopher K. Singleton, Tim Knappenberger, Jay Williams, Zachary Marcus, Barbara Beyer, Eli Hayworth (the manual names only Steele, Singleton and Knappenberger)
+- **Manual Design:** Shawn Bird[^ref-31]
+- **Manual Editing & Writing:** Randy Dersham, Michael Waite, Leslie Geller[^ref-31]
 
 ### Design Goals
 
@@ -135,9 +133,9 @@ In the same *InterAction* feature, Dersham said one of his main priorities was e
 
 ### Technical Achievements
 
-A 2015 MobyGames player reviewer was impressed by the full recorded speech on a floppy-disk-only release[^ref-7]. *InterAction* (Spring 1994) lists "VGA graphics, digitized speech, sound effects and music" among the game's features[^ref-26].
+*InterAction* (Spring 1994) lists "VGA graphics, digitized speech, sound effects and music" among the game's features[^ref-26].
 
-The opening music notably transitions from a rendition of "Twinkle Twinkle, Little Star" to a heavy metal arrangement, demonstrating the playful approach to audio design[^ref-7].
+The opening music goes from "Twinkle Twinkle, Little Star" into a heavy metal arrangement[^ref-7].
 
 ### Technical Specifications
 
@@ -160,39 +158,27 @@ The opening music notably transitions from a rendition of "Twinkle Twinkle, Litt
 
 ### Technical Issues
 
-The game exhibits compatibility issues when running on modern systems through emulation. The mouse driver (STDMOUSE.DRV) requires specific sound card configuration to function properly[^ref-9]. Users have discovered that the mouse functionality is unexpectedly linked to the Sound Blaster settings, requiring the soundblaster type to be set to "sb2" in DOSBox configuration for proper operation[^ref-9].
+One MobyGames forum user reported that the mouse worked in DOSBox after they set the Sound Blaster type to "sb2" and chose "Sound Blaster Card" in the installation program, without knowing why[^ref-9].
 
 Sound card compatibility problems with Sound Blaster 16 and Pro Audio Spectrum cards were addressed by an official Sierra patch[^ref-2][^ref-34].
 
-ScummVM's list of supported games for the DGDS engine has no entry for Mega Math as of December 2026[^ref-35].
+The detection table of ScummVM's DGDS engine had no entry for Mega Math as of December 2026[^ref-35].
 
 ### Easter Eggs and Trivia
 
 The predecessor game, [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]], contained a reference to Mega Math before its release. At the Mt. Baldy checkpoint in Turbo Science, the blimp's sign announces upcoming games including "Turbo Earth Science" (which was never produced) and "Turbo Math"[^ref-24]. The Sierra Chest lists no Easter eggs in Mega Math itself[^ref-24].
 
-The game's opening sequence features a musical transition from the children's song "Twinkle Twinkle, Little Star" into a heavy metal rendition, setting a playful tone for the educational content to follow[^ref-7].
-
-- Mega Math was the final game in the Turbo Learning series, ending the brand after just two titles[^ref-2]
-- The game reuses characters Quarky and Quaysoo from the earlier Turbo Science title[^ref-4]
 - Released in Canada and the United States[^ref-11]
 
 ## Voice Cast
 
-| Character | Voice Actor |
-|-----------|-------------|
-| Dr. Krista | Not specified (the credits do not assign roles) |
-| Various Characters | Jane Chase |
-| Various Characters | Lloyd Brass |
-| Various Characters | Emily Orton |
-| Various Characters | Emily Kokal |
-
-Voice cast credited in full credits[^ref-2].
+The voice talent was Jane Chase, Lloyd Brass, Emily Orton and Emily Kokal. The credits do not say who played which character[^ref-31][^ref-40].
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-No sales figures for Mega Math have been found. Sierra's own order forms priced it at $42.45 in Summer 1993 and $39.95 in Spring 1994[^ref-30][^ref-36], while *Electronic Entertainment* gave $49.95[^ref-32]. It was the second and last title in the Turbo Learning series[^ref-2]. On MobyGames, Mega Math averages 3.7/5 from 3 player ratings[^ref-10], against 4.5/5 from 7 player ratings for Turbo Science[^ref-13].
+No sales figures for Mega Math have been found. Sierra's own order forms gave it a sale price of $42.45 in Summer 1993 and $39.95 in Spring 1994[^ref-30][^ref-36], while *Electronic Entertainment* gave $49.95[^ref-32].
 
 ### Collections
 
@@ -226,6 +212,7 @@ Mega Math is a straightforward drill-and-practice title. Its own description sum
 
 ## See Also
 
+- [[1992 - Quarky & Quaysoo's Turbo Science]]
 - [[1992 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Spelling Jungle]]
 - [[1994 - Spelling Blizzard]]
@@ -265,3 +252,6 @@ Mega Math is a straightforward drill-and-practice title. Its own description sum
 [^ref-35]: [ScummVM – DGDS engine detection tables](https://github.com/scummvm/scummvm/blob/master/engines/dgds/detection_tables.h) – games recognised by the DGDS engine
 [^ref-36]: [InterAction Magazine, Spring 1994 order form (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_4_Spring_1994_1994_Sierra_On-Line_US) – p. 25: Mega Math, $39.95
 [^ref-37]: [ST Report No. 1028, July 8, 1994 (Internet Archive)](https://archive.org/details/st-report-1028) – Sierra bundles through July 31: "Edutainment Bundle", $49.95
+[^ref-38]: [InterAction Magazine, Holiday 1993 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_3_Holiday_1993_1993_Sierra_On-Line_US) – p. 59, order form: "Mega Math - New!", $42.45; "New = estimated to be shipping by date in parentheses"
+[^ref-39]: [Mega Math Quick Reference Card (Sierra Chest scan, PDF)](https://sierrachest.com/gfx/games/MegaMath/box/02_QRC.pdf) – how to answer in each game: "Use your mouse to bash the bug with the right answer", "Use the keypad on the screen and mouse or the keypad on your computer"
+[^ref-40]: [MobyGames – Turbo Learning: Mega Math credits (DOS)](https://www.mobygames.com/game/3415/turbo-learning-mega-math/credits/dos/) – full credits, "Source: in game"
