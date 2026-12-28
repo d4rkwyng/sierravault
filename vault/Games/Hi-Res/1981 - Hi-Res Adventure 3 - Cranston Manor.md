@@ -10,14 +10,14 @@ series: Hi-Res Adventure
 engine: Adventure Development Language (ADL)
 protagonist: Unnamed treasure hunter
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-28'
 description: 'Hi-Res Adventure #3: Cranston Manor is a text-and-graphics adventure
   game released in 1981 by On-Line Systems, the company that would later become Sierra On-Line.'
 tags: [1980s, adventure, hi-res-adventure, sierra]
 ---
 # Hi-Res Adventure #3: Cranston Manor
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -165,16 +165,13 @@ Cranston Manor is a minor but telling entry in Sierra's history. By the Sierra C
 ## See Also
 
 - [[Hi-Res Adventures Series]]
-- [[1980 - Hi-Res Adventure 0 - Mission Asteroid|← Previous: Mission Asteroid]]
+- [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|← Previous: The Wizard and the Princess]]
 - [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece|→ Next: Ulysses and the Golden Fleece]]
-
 - [[1980 - Hi-Res Adventure 0 - Mission Asteroid]]
 - [[1980 - Hi-Res Adventure 1 - Mystery House]]
-- [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess]]
 - [[1980 - Hi-Res Cribbage]]
 - [[1980 - Hi-Res Football]]
 - [[1981 - Hi-Res Soccer]]
-- [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece]]
 - [[1982 - Adventure in Serenia]]
 - [[1982 - Hi-Res Adventure 5 - Time Zone]]
 - [[1983 - Hi-Res Adventure 6 - The Dark Crystal]]

@@ -11,7 +11,7 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: The Wanderer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-28'
 description: 'Hi-Res Adventure #2: The Wizard and the Princess is Roberta Williams''
   1980 fairy-tale graphic adventure for the Apple II, On-Line Systems'' first adventure
   with colour graphics and a precursor to King''s Quest.'
@@ -19,7 +19,7 @@ tags: [1980s, adventure, hi-res-adventure, roberta-williams, sierra]
 ---
 # Hi-Res Adventure #2: The Wizard and the Princess
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -159,12 +159,12 @@ In the rerelease prologue Harlin says he "created deserts and mountains to cross
 ## See Also
 
 - [[Hi-Res Adventures Series]]
+- [[1980 - Hi-Res Adventure 1 - Mystery House|← Previous: Mystery House]]
+- [[1981 - Hi-Res Adventure 3 - Cranston Manor|→ Next: Cranston Manor]]
 - [[1980 - Hi-Res Adventure 0 - Mission Asteroid]]
-- [[1980 - Hi-Res Adventure 1 - Mystery House]]
 - [[1980 - Hi-Res Cribbage]]
 - [[1980 - Hi-Res Football]]
 - [[1981 - Hi-Res Soccer]]
-- [[1981 - Hi-Res Adventure 3 - Cranston Manor]]
 - [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece]]
 - [[1982 - Adventure in Serenia]]
 - [[1982 - Hi-Res Adventure 5 - Time Zone]]
