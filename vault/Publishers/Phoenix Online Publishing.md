@@ -4,11 +4,11 @@ type: publisher
 founded: 2014
 headquarters: "San Jose, California, USA"
 parent_company: "Phoenix Online Studios"
-last_updated: '2026-12-14'
+last_updated: '2026-12-28'
 ---
 # Phoenix Online Publishing
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -22,7 +22,7 @@ For the studio's full history, see [[Phoenix Online Studios|Phoenix Online Studi
 
 Phoenix began as the volunteer team behind *The Silver Lining*, a fan-made continuation of the King's Quest series. MobyGames says the group was formed in 2004 to work on it.[^ref-1] Gamasutra reported on 28 June 2010 that Activision had "at last given the go-ahead" for the game to be released for free,[^ref-43][^ref-25] and the first episode came out on 10 July 2010.[^ref-24][^ref-16]
 
-Phoenix also worked with Sierra designer [[Jane Jensen]]. This label published *Moebius: Empire Rising* (2014), which Phoenix Online Studios and Jensen's Pinkerton Road developed.[^ref-17][^ref-11][^ref-22] Her *Gabriel Knight: Sins of the Fathers 20th Anniversary Edition* (2014) was released by Phoenix Online Studios, with Pinkerton Road Studio as publisher on Steam, not by this label.[^ref-21][^ref-2]
+Phoenix also worked with Sierra designer [[Jane Jensen]]. This label published *Moebius: Empire Rising* (2014), which Phoenix Online Studios and Jensen's Pinkerton Road developed.[^ref-17][^ref-11][^ref-22] Her *Gabriel Knight: Sins of the Fathers 20th Anniversary Edition* (2014) was co-developed by the same two studios and published by Pinkerton Road Studio, not by this label.[^ref-21][^ref-44]
 
 ## Games Published (Sierra Archive)
 
@@ -104,3 +104,4 @@ The company's About page lists:[^ref-3]
 [^ref-41]: [Steam - Face Noir](https://store.steampowered.com/app/244690/) - Developer Mad Orange; publisher Phoenix Online Publishing; 17 Oct 2013
 [^ref-42]: [Steam - The Last Door - Collector's Edition](https://store.steampowered.com/app/284390/) - Developer The Game Kitchen; publisher Phoenix Online Publishing; 20 May 2014
 [^ref-43]: [Gamasutra - Activision To Allow King's Quest Fan Sequel (Leigh Alexander, June 28, 2010)](https://gamedeveloper.com/game-platforms/activision-to-allow-i-king-s-quest-i-fan-sequel) - Activision "has at last given the go-ahead" to Phoenix Online Studios; first episode set for July 10
+[^ref-44]: [Game Developer – Remaking Gabriel Knight: A 20th anniversary postmortem (Katie Hallahan)](https://www.gamedeveloper.com/audio/remaking-i-gabriel-knight-i-a-20th-anniversary-postmortem) – "Publisher: Pinkerton Road Studio"

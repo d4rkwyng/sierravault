@@ -1,11 +1,11 @@
 ---
 title: "Fan Remake Projects"
 type: guide
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 ---
 # Fan Remake Projects
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 When Sierra Entertainment stopped making classic adventure games, the fan community stepped in. These dedicated groups have spent decades creating faithful VGA remakes, enhanced editions, and spiritual successors to Sierra's beloved franchises; the fan remakes themselves are free downloads.
 
@@ -254,7 +254,7 @@ ScummVM has supported AGS games (versions 2.5 and later) since ScummVM 2.5.0 in 
 Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 
 - **AGDI** — Contacted by Vivendi Universal, which gave the team permission to make its remakes; co-founder Britney Brimhall said in 2006 that "we now have permission to create these games"[^ref-13]
-- **Phoenix Online** — Received a cease-and-desist from Vivendi in September 2005, then a fan license on November 29, 2005 on condition that "King's Quest" be removed from the title. Activision, which took over the franchise, later revoked that license and issued its own cease-and-desist; on June 26, 2010 it agreed to let The Silver Lining be released free of charge[^ref-16]
+- **Phoenix Online** — Received a cease-and-desist from Vivendi in September 2005, then a fan license on November 29, 2005 on condition that "King's Quest" be removed from the title.[^ref-16] Activision, which took over the franchise, refused a license of its own and asked the team to stop, and Phoenix announced on February 28, 2010 that the project was closing;[^ref-56] on June 26, 2010 Phoenix announced that Activision had relented and granted a non-commercial license[^ref-57]
 
 ---
 
@@ -339,3 +339,5 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-53]: [RetroBytes – Leisure Suit Larry in the Land of the Lounge Lizards (itch.io)](https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards) — "We reworked the graphics for the C64 and handed the SID over for the music and sound effects"
 [^ref-54]: [Generation Amiga – Leisure Suit Larry in the Land of the Lounge Lizards arrives on the C64 (December 27, 2026)](https://www.generationamiga.com/2026/12/27/leisure-suit-larry-in-the-land-of-the-lounge-lizards-arrives-on-the-c64/) — engine, development time
 [^ref-55]: [GamersExtra – Leisure Suit Larry Brings Lost Wages to the Commodore 64 (December 26, 2026)](https://gamersextra.com/news/leisure-suit-larry-brings-lost-wages-to-the-commodore-64/) — "released on Christmas Day, December 25, 2026"
+[^ref-56]: [The Silver Lining – "To Our Fans", February 28, 2010 (Wayback Machine)](https://web.archive.org/web/20100309090054/http://www.tsl-game.com:80/) — Activision "not interested in granting a non-commercial license"
+[^ref-57]: [Phoenix Online Studios blog – To Our Fans (Katie Hallahan, June 26, 2010)](https://www.postudios.com/blog/to-our-fans/) — "the C&D has been officially rescinded"

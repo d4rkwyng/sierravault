@@ -1,14 +1,14 @@
 ---
 title: "Timeline 2000–present"
 type: reference
-last_updated: '2026-12-26'
+last_updated: '2026-12-28'
 description: "Post-acquisition Sierra catalog timeline — Vivendi era through Activision Blizzard mothballing, alumni studios continuing the lineage, and Microsoft Gaming acquisition. Year by year through 2026."
 tags: [reference, timeline, post-sierra-history]
 ---
 
 # Timeline 2000–present
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -125,7 +125,7 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 - [[2010 - Gray Matter|Gray Matter]] (Wizarbox / dtp entertainment — designed by Jane Jensen)[^ref-105]
 - [[2010 - 3-D Ultra MiniGolf Adventures 2|3-D Ultra MiniGolf Adventures 2]] (Wanako Games / Konami; XBLA, October 27, 2010; PSN, November 16, 2010)[^ref-127]
 
-**Corporate:** [[Phoenix Online Studios]]' fan-made *[[2010 - The Silver Lining|The Silver Lining]]*: Activision revoked the non-commercial licence Vivendi had granted and issued a cease-and-desist, then on June 26, 2010 agreed to let the game be released free of charge, with Activision keeping the rights. Its episodes appeared from July 10, 2010 (some sources give July 18) to November 6, 2011 (Wikipedia's lead gives November 8).[^ref-19][^ref-45]
+**Corporate:** [[Phoenix Online Studios]]' fan-made *[[2010 - The Silver Lining|The Silver Lining]]*: Activision declined to license the game, and on February 28, 2010 the team announced that it was closing down.[^ref-134] On June 26, 2010 the team announced that Activision had granted a non-commercial licence after all.[^ref-135] Its episodes appeared from July 10, 2010 to November 6, 2011.[^ref-19][^ref-45]
 
 ## 2011
 
@@ -286,7 +286,7 @@ Three patterns characterize this period:
 [^ref-16]: [Kotaku — Roberta Williams interview (Luke Plunkett, July 2022)](https://kotaku.com/sierra-roberta-williams-kings-quest-interview-feature-1849192779) — Ken and Roberta at "a co-owned studio called Cygnus Entertainment"; first project a remake of Colossal Cave Adventure
 [^ref-17]: [Wikipedia — Impressions Games](https://en.wikipedia.org/wiki/Impressions_Games) — "shut down in April 2004 when Vivendi Universal closed most of its game development studios. Many members… form Tilted Mill Entertainment"
 [^ref-18]: [MobyGames — Gobliiins 4 (Moby ID 40608; Wayback, January 2024)](http://web.archive.org/web/20240127232039/https://www.mobygames.com/game/40608/gobliiins-4/) — "Released March 11, 2009 on Windows"; developer Société Pollene
-[^ref-19]: [Wikipedia — The Silver Lining (video game)](https://en.wikipedia.org/wiki/The_Silver_Lining_(video_game)) — Activision revoked the Vivendi licence and issued a cease-and-desist; "On June 26, 2010, Activision had changed its mind"
+[^ref-19]: [Wikipedia — The Silver Lining (video game)](https://en.wikipedia.org/wiki/The_Silver_Lining_(video_game)) — episode release dates; Activision's 2010 change of mind
 [^ref-20]: [Wikipedia — Leisure Suit Larry](https://en.wikipedia.org/wiki/Leisure_Suit_Larry) — Magna Cum Laude introduced Larry Lovage; Assemble Entertainment released Wet Dreams Don't Dry (2018) and Wet Dreams Dry Twice (2020)
 [^ref-21]: [Steam — Leisure Suit Larry: Wet Dreams Dry Twice (Wayback, October 9, 2026)](http://web.archive.org/web/20261009060112/https://store.steampowered.com/app/1373430/Leisure_Suit_Larry__Wet_Dreams_Dry_Twice/) — developer CrazyBunch, publisher Assemble Entertainment, released "Oct 23, 2020"; store page delisted October 23, 2026
 [^ref-22]: [Steam — Mage's Initiation: Reign of the Elements](https://store.steampowered.com/app/270610/) — developer and publisher Himalaya Studios; "Jan 30, 2019"
@@ -400,3 +400,5 @@ Three patterns characterize this period:
 [^ref-131]: [SteamDB — Empire Earth: Gold Edition](https://steamdb.info/app/254760/info/) — "Release Date 26 May 2026"; publisher Rebellion
 [^ref-132]: [GamingOnLinux — Five more classics join the GOG Preservation Program](https://www.gamingonlinux.com/2026/10/five-more-classics-join-the-gog-preservation-program/) — "GOG v2 changelog (29 October 2026)"
 [^ref-133]: [Xbox Wire — We Are XBOX (April 23, 2026)](https://news.xbox.com/en-us/2026/04/23/we-are-xbox/) — Microsoft's gaming team drops the name "Microsoft Gaming"
+[^ref-134]: [The Silver Lining — "To Our Fans", February 28, 2010 (Wayback Machine)](https://web.archive.org/web/20100309090054/http://www.tsl-game.com:80/) — "The Silver Lining project is closing down"
+[^ref-135]: [Phoenix Online Studios blog — To Our Fans (Katie Hallahan, June 26, 2010)](https://www.postudios.com/blog/to-our-fans/) — "granted a non-commercial license to release The Silver Lining"
