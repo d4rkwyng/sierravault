@@ -179,13 +179,14 @@ The game was included in several compilations[^ref-13][^ref-19]:
 ## See Also
 
 - [[3D Ultra Series]]
-- Previous in series: [[1997 - 3-D Ultra Pinball - The Lost Continent]]
-- Next in series: [[2000 - 3-D Ultra Pinball - Thrill Ride]]
+- [[1998 - 3-D Ultra MiniGolf Deluxe|← Previous: 3-D Ultra MiniGolf Deluxe]]
+- [[1999 - 3-D Ultra Cool Pool|→ Next: 3-D Ultra Cool Pool]]
+
 - [[1995 - 3-D Ultra Pinball]]
 - [[1996 - 3-D Ultra Pinball - Creep Night]]
 - [[1997 - 3-D Ultra MiniGolf]]
-- [[1998 - 3-D Ultra MiniGolf Deluxe]]
-- [[1999 - 3-D Ultra Cool Pool]]
+- [[1997 - 3-D Ultra Pinball - The Lost Continent]]
+- [[2000 - 3-D Ultra Pinball - Thrill Ride]]
 - [[1999 - 3-D Ultra Lionel TrainTown]]
 - [[1999 - 3-D Ultra Pinball - Power]]
 - [[1999 - 3-D Ultra Radio Control Racers]]

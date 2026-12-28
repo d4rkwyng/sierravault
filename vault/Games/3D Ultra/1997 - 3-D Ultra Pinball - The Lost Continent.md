@@ -158,7 +158,7 @@ MobyGames records German ("3-D Ultra Pinball: Der Vergessene Kontinent"), Brazil
 
 - [[3D Ultra Series]]
 - [[1997 - 3-D Ultra MiniGolf|← Previous: 3-D Ultra MiniGolf]]
-- [[1998 - 3-D Ultra NASCAR Pinball|→ Next: 3-D Ultra NASCAR Pinball]]
+- [[1998 - 3-D Ultra MiniGolf Deluxe|→ Next: 3-D Ultra MiniGolf Deluxe]]
 
 - [[1995 - 3-D Ultra Pinball]]
 - [[1996 - 3-D Ultra Pinball - Creep Night]]

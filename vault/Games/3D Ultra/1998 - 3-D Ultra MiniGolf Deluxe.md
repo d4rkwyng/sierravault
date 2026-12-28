@@ -114,8 +114,8 @@ Not currently sold digitally. GOG lists it only as a Dreamlist (wishlist) entry:
 ## See Also
 
 - [[3D Ultra Series]] — Series overview
-- [[1998 - 3-D Ultra NASCAR Pinball|← Previous: 3-D Ultra NASCAR Pinball]]
-- [[1999 - 3-D Ultra Cool Pool|→ Next: 3-D Ultra Cool Pool]]
+- [[1997 - 3-D Ultra Pinball - The Lost Continent|← Previous: 3-D Ultra Pinball - The Lost Continent]]
+- [[1998 - 3-D Ultra NASCAR Pinball|→ Next: 3-D Ultra NASCAR Pinball]]
 
 - [[1995 - 3-D Ultra Pinball]]
 - [[1996 - 3-D Ultra Pinball - Creep Night]]
