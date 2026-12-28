@@ -10,7 +10,7 @@ series: Metaltech
 engine: 3Space
 protagonist: HERC Pilot (player-named)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-03'
+last_updated: '2026-12-28'
 description: 'Metaltech: Earthsiege is a 1994 mech combat simulation developed by Dynamix
   and published by Sierra On-Line for DOS, in which players pilot giant HERCs against
   the rebel Cybrid war machines.'
@@ -18,7 +18,7 @@ tags: [1990s, metaltech, sierra, simulation, two-guys]
 ---
 # Metaltech: Earthsiege
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -88,6 +88,9 @@ Career mode includes a salvaging mechanic where players can recover components f
 |-------------|-------|-------|
 | Next Generation | 4/5 | Called it "Without a doubt, the finest mech simulator available"[^ref-27][^ref-4] |
 | Computer Gaming World | 2.5/5 | Praised the "stunning graphics and animation"; criticized "overly difficult career missions" and "tiny, but irritating, glitches"[^ref-26][^ref-4] |
+| Electronic Entertainment, March 1995 | No overall score | Vox Day: "a good game that disappoints only because it contains the elements of a great game — but doesn't quite deliver on its promise"[^ref-32] |
+| Computer Player, April 1995 | 8/10 | Bernard Dy: it "does up the ante in the giant robot games", though the plot is "a little thin"[^ref-33] |
+| PC Games (UK) #9, April 1995 | 85% | Review of the CD-ROM version[^ref-34] |
 | Critics Average | 74% | MobyGames average of 13 critic ratings (January 2026 snapshot)[^ref-28] |
 
 Initial reviews at the time were somewhat mixed, with the game suffering from many problems including a badly implemented career mode.[^ref-6][^ref-26] However, once updates arrived, these issues subsided. A later expansion pack that added extra environments, missions, and mechs beefed up the game even more, addressing many of the initial criticisms.[^ref-6]
@@ -114,7 +117,7 @@ The game featured voice acting from several performers, including Andre Rosey Br
 
 The original music was composed by Timothy Steven Clarke and Christopher Stevens, with sound effects and digitized speech by Ken Rogers.[^ref-1][^ref-4]
 
-In 1995, an expansion pack was released featuring a full-motion video introduction, new vehicles and weapons.[^ref-11] It added three new campaigns, new landscapes and the Apocalypse HERC, with original music by LoudMouth.[^ref-22] The expansion missions were far more diverse than the original campaign, though they were structured similarly with the standard waypoint-destroy-repeat pattern.[^ref-6] Access to the expansion content required toggling an option in the menu, which would basically reset the game with the new career mode replacing the old, with separate save files meaning salvaged weapons could not be carried over.[^ref-6]
+In 1995, an expansion pack was released featuring a full-motion video introduction, new vehicles and weapons.[^ref-11] It added three new campaigns, new landscapes and the Apocalypse HERC, with original music by LoudMouth.[^ref-22] The expansion missions were far more diverse than the original campaign, though they were structured similarly with the standard waypoint-destroy-repeat pattern.[^ref-6] Access to the expansion content required toggling an option in the menu, which would basically reset the game with the new career mode replacing the old, with separate save files meaning salvaged weapons could not be carried over.[^ref-6] Germany's *Power Play* wrote in July 1995 that pilots could take their careers over from the original game.[^ref-35]
 
 ### Development Credits
 
@@ -223,3 +226,7 @@ Hi-Rez Studios made the Earthsiege series available for free; PC Gamer's report,
 [^ref-29]: [The Sierra Chest - Metaltech: Earthsiege (General)](https://sierrachest.com/index.php?a=games&id=217&title=earthsiege-1&fld=general) – First release 1994-10-25; included in the German releases Best of Sierra: Limited Edition and Best of Sierra Nr.1
 [^ref-30]: [The Sierra Chest - Metaltech: Earthsiege (Publications)](https://sierrachest.com/index.php?a=games&id=217&title=earthsiege-1&fld=publications) – Appearances in the Multimedia Catalogue 1994-1995, the Sierra 15th anniversary catalog (Winter 94-95) and The Game Catalogue 1996-1997 (page 21, Sierra Originals)
 [^ref-31]: [PC Gamer - Hi-Rez makes previous Tribes games free (Wayback, October 30, 2015)](https://web.archive.org/web/20151030184042/http://www.pcgamer.com/hi-rez-makes-previous-tribes-games-free/) – Tom Sykes: "Hi-Rez has made all the Tribes games available for free, as well as the Earthsiege series that predated it"
+[^ref-32]: [Electronic Entertainment, March 1995 (Internet Archive scan)](https://archive.org/details/ElectronicEntertainment15Mar1995) – Vox Day review, p. 73
+[^ref-33]: [Computer Player, April 1995 (Internet Archive scan)](https://archive.org/details/computer-player-april-1995) – Bernard Dy review, pp. 64–65
+[^ref-34]: [PC Games (UK) issue 9 (Internet Archive scan)](https://archive.org/details/pcgames-09_202012) – "EarthSiege CD" review, p. 73
+[^ref-35]: [Power Play 7/95, p. 105 (Internet Archive scan)](https://archive.org/details/powerplaymagazine-1995-07) – review of the expansion
