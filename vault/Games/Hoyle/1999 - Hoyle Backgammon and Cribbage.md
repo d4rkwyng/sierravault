@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-23'
+last_updated: '2026-12-28'
 composer: [Evan Schiller]
 description: Hoyle Backgammon & Cribbage is a digital adaptation of two classic board
   and card games, released by Sierra On-Line in 1999 for Windows and Macintosh.
@@ -18,13 +18,13 @@ tags: [1990s, hoyle, sierra]
 ---
 # Hoyle Backgammon & Cribbage
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
 Hoyle Backgammon & Cribbage is a digital adaptation of two classic board and card games released by [[Sierra On-Line]] in 1999 for Windows and Macintosh platforms.[^ref-1][^ref-2][^ref-15][^ref-25] The game was part of Sierra's long-running Hoyle series, which had been bringing traditional games to home computers since 1989.[^ref-3][^ref-21] The series is named after 18th-century playing card expert Edmond Hoyle.[^ref-3]
 
-The title combined two games: backgammon, in which players move their markers around the board and off it, the first to remove all their pieces winning, and cribbage, played with a deck of cards and a cribbage board.[^ref-1] Players could challenge ten computer-controlled opponents or play against friends over the internet.[^ref-1] Online play ran through Sierra's WON.NET service: Wikipedia's list of WON-enabled games gives a WON launch date of March 15, 1999, and lists the original retail servers as shut down on February 29, 2000, in favour of Sierra's free, browser-based Hoyle Channel, which launched in July 1999; that list names the entry "Hoyle Classic Backgammon & Cribbage".[^ref-24][^ref-26][^ref-31]
+The title combined two games: backgammon, in which players move their markers around the board and off it, the first to remove all their pieces winning, and cribbage, played with a deck of cards and a cribbage board.[^ref-1] Players could challenge ten computer-controlled opponents, play a friend on the same computer or, on Windows only, play over the internet.[^ref-1][^ref-32] Online play ran through Sierra's WON.NET service: Wikipedia's list of WON-enabled games gives a WON launch date of March 15, 1999, and lists the original retail servers as shut down on February 29, 2000, in favour of Sierra's free, browser-based Hoyle Channel, which launched in July 1999; that list names the entry "Hoyle Classic Backgammon & Cribbage".[^ref-24][^ref-26][^ref-31]
 
 The game arrived during a turbulent period in Sierra's corporate history, shortly after the February 1999 studio closures known as "Black Monday" or "Chainsaw Monday". Accounts of the job losses differ: AGDB puts them at about 135, while English Wikipedia says about 250 people lost their jobs.[^ref-4][^ref-30] The game was rated Everyone by the ESRB.[^ref-1][^ref-2][^ref-15]
 
@@ -59,10 +59,12 @@ A Customise option lets players change the controls and background and add a pho
 
 The game offered two distinct gaming experiences packaged together:
 
-- **Backgammon:** played against a computer or online opponent[^ref-1]
-- **Cribbage:** dealing, discards to the crib, pegging and scoring on the board[^ref-28]
+- **Backgammon:** with a doubling cube[^ref-32]
+- **Cribbage:** dealing, discards to the crib, pegging and scoring on the board,[^ref-28] with either automatic counting or "muggins"[^ref-32]
 
-Players could compete against ten computer-controlled opponents,[^ref-1] among them Roswell, a friendly alien whose eyes flash now and then, who waves its arms and occasionally claims to have Elvis, and Jasper.[^ref-28] For human competition, the game supported play against friends over the internet.[^ref-1]
+Sierra's product page names the ten computer opponents as Ethel, Bart, Elayne, Gax, Harley, Jasper, Maurice, Robin, Marvin and Roswell. Their skill levels and attitudes can be adjusted, and they "gloat when they're winning, sulk when they're behind".[^ref-32] Roswell is a friendly alien whose eyes flash now and then, who waves its arms and occasionally claims to have Elvis.[^ref-28] Two people can also play on one computer. Windows players could meet opponents online, but Sierra noted that "Internet play not available on Macintosh".[^ref-32]
+
+The game could also be installed to run from the hard drive, for use on laptops, without the character voices and animations.[^ref-32]
 
 ### Puzzles and Mechanics
 
@@ -72,14 +74,16 @@ There are no puzzles in the adventure-game sense; play consists of the standard 
 
 ### Contemporary Reviews
 
-Due to the limited availability of contemporary gaming magazine reviews in the research data, specific publication scores from the release era are not documented. The game was released on Macintosh in the US in May 1999.[^ref-2][^ref-29]
+Australia's *PC PowerPlay* covered the game in October 1999 without printing a score. Agata Budinksa wrote that Sierra succeeded in "first tutoring the player" in backgammon, "then hooking them in to a state of near-permanent addiction". Cribbage remained a puzzle to the reviewer, though "Sierra do their best to make you understand". The verdict: "You've got to bless Sierra for having the conscience to bring the magic of Backgammon and Cribbage to the masses."[^ref-33]
+
+Deaf Gamers gave the UK budget release 8.5 out of 10, with 10 for gameplay, and called it "The Benchmark for Backgammon & Cribbage". Its one complaint was that cribbage offers only a spiral board. It noted that deaf players miss only the opponents' occasional remarks, "which have no bearing on the gameplay at all".[^ref-34]
 
 ### Modern Assessment
 
-Modern retrospective assessments of Hoyle Backgammon & Cribbage have been modest. GameFAQs users rated the PC version "Fair" based on 2 ratings;[^ref-5] the Mac version is unrated there.[^ref-29] Metacritic lists no critic or user reviews.[^ref-15]
+GameFAQs users rated the PC version "Fair" based on 2 ratings;[^ref-5] the Mac version is unrated there.[^ref-29] Metacritic lists no critic or user reviews.[^ref-15]
 
 **Aggregate Scores:**
-- **MobyGames:** 85% critic average (a single critic rating, from Deaf Gamers); players 2.0 out of 5 (2 ratings)[^ref-27]
+- **MobyGames:** 85% critic average (Deaf Gamers' review only); players 2.0 out of 5 (2 ratings)[^ref-27]
 - **GameFAQs:** Fair (2 ratings)[^ref-5]
 - **Metacritic:** tbd (no reviews)[^ref-15]
 
@@ -93,7 +97,9 @@ Hoyle Backgammon & Cribbage emerged from Sierra's successful Hoyle series, which
 
 The game was developed internally at Sierra On-Line, Inc.[^ref-1] In a 1998 reorganization, Sierra Attractions became the division responsible for series such as Hoyle.[^ref-10] Following CUC International's acquisition of Sierra in July 1996[^ref-4] and CUC's merger with HFS Incorporated (Hospitality Franchise Systems) to form Cendant Corporation on December 18, 1997,[^ref-10][^ref-23] the company faced significant corporate upheaval.[^ref-4] In April 1998 Cendant uncovered massive accounting improprieties at CUC, one of the largest financial scandals of the 1990s.[^ref-23]
 
-Sierra Chest gives the game's first release date as March 15, 1999.[^ref-6] All voices were recorded at Clatter and Din Studios in Seattle, with a cast of nine, and the score was composed by Evan Schiller.[^ref-26]
+Sierra's *InterAction* magazine announced the game in its Spring 1999 issue as *Hoyle Classic Backgammon and Cribbage*, promising it for "this spring".[^ref-35] Sierra's Spring 1999 catalogue listed it as new, for Windows, at $14.95, or $34.95 together with *Hoyle Casino*.[^ref-36]
+
+All voices were recorded at Clatter and Din Studios in Seattle, with a cast of nine, and the score was composed by Evan Schiller.[^ref-26]
 
 **Development Credits:**[^ref-26]
 - **Executive Producer:** Stephen H. Van Horn
@@ -120,18 +126,19 @@ Sierra Chest gives the game's first release date as March 15, 1999.[^ref-6] All 
 
 ### Technical Achievements
 
-Hoyle Backgammon & Cribbage was released for both Windows and Macintosh.[^ref-1][^ref-2] Its internet play was built on WON.NET, and the credits list a separate WON.NET team.[^ref-24][^ref-26]
+Hoyle Backgammon & Cribbage was released for both Windows and Macintosh.[^ref-1][^ref-2] Its Windows-only internet play was built on WON.NET, and the credits list a separate WON.NET team.[^ref-24][^ref-26]
 
 ### Technical Specifications
 
-**Minimum requirements:**[^ref-1]
-- **Windows:** Windows 95, Intel Pentium, 8 MB RAM, 640×480 with 256 colors; CD-ROM (also listed as a download); keyboard and mouse
-- **Macintosh:** PowerPC G3, Mac OS 8.1, 32 MB RAM, 4X CD-ROM; mouse
+**Minimum requirements (US release, 1999):**[^ref-32]
+- **Windows:** Windows 95/98, 486/66, 8 MB RAM, 640×480 with 256 colors, 2X CD-ROM, mouse; 28,000 bps modem for internet play
+- **Macintosh:** Power PC or Power Mac G3 (including iMac), System 7.5.3, 16 MB RAM, 640×480 with 256 colors, 2X CD-ROM
+
+**Minimum requirements (UK release, 2001):**[^ref-37]
+- **Windows:** Windows 95/98/Me, Pentium, 8 MB RAM, 640×480 with 256 colors, mouse
+- **Macintosh:** Power Mac G3 (including iMac), System 8.1, 32 MB RAM, 4X CD-ROM, mouse
+
 - **Ratings:** ESRB Everyone (Windows); ELSPA 3+[^ref-1][^ref-2][^ref-15]
-
-### Cut Content
-
-No specific information about cut content has been documented in available sources.
 
 ### Version History
 
@@ -139,17 +146,11 @@ No specific information about cut content has been documented in available sourc
 |---------|------|----------|-------|
 | Initial | March 15, 1999 | IBM PC | First release date[^ref-6][^ref-24] |
 | US Retail | May 1999 | Macintosh | US release[^ref-2][^ref-29] |
-| EU Release | 2001 | PC | European release; GameFAQs prints the date as "08/10/01"[^ref-1][^ref-2] |
+| UK Release | 2001 | PC, Macintosh | Budget edition at £9.99;[^ref-34] box dated 2001;[^ref-37] GameFAQs prints the European date as "08/10/01"[^ref-2] |
 
 Sierra Chest gives a first release date of March 15, 1999,[^ref-6] matching the WON launch date;[^ref-24] GameFAQs lists the US Mac release as May 1999[^ref-29] and a European PC release dated "08/10/01" as printed,[^ref-2] while MobyGames lists a UK release in 2001.[^ref-1]
 
-### Technical Issues
-
-No specific technical issues or compatibility problems have been documented in available sources. The game was designed for Windows systems of its era and Macintosh computers.[^ref-1][^ref-2]
-
 ### Easter Eggs and Trivia
-
-Earlier Hoyle titles were known for featuring humorous computer opponents drawn from other Sierra video game series.[^ref-3] Whether this tradition continued in Hoyle Backgammon & Cribbage is not specifically documented in available sources.
 
 The Hoyle series utilized trademarks and designs from the Hoyle brand of playing cards under license from Brown & Bigelow.[^ref-3]
 
@@ -163,23 +164,11 @@ The credits list nine voice actors without assigning roles: Pat Cashman, Jock Bl
 
 ### Sales and Commercial Impact
 
-Hoyle Backgammon & Cribbage was released during a tumultuous period in Sierra Entertainment's history. Sierra Chest and Wikipedia's list of WON-enabled games date its release to March 15, 1999, a few weeks after the February 22, 1999 "Black Monday" (or "Chainsaw Monday") reorganization, which closed several Sierra development studios; AGDB counts about 135 jobs lost, English Wikipedia about 250.[^ref-6][^ref-24][^ref-4][^ref-30] GameFAQs gives May 1999 for the Macintosh release.[^ref-2][^ref-29] No sales figures for the game have been documented in available sources.
+No sales figures for the game have been found.
 
 ### Collections
 
-The game was part of the broader Hoyle franchise, which Sierra On-Line began in 1989; Wikipedia credits Sierra Entertainment as developer and publisher from 1996 to 2003.[^ref-3] The series continued under Encore, Inc. from 2005 to 2016, eventually leading to Encore's own Classic Games series beginning in 2020.[^ref-3]
-
-### Fan Projects
-
-No specific fan projects or modifications for Hoyle Backgammon & Cribbage have been documented.
-
-### Related Publications
-
-The game was associated with the broader Hoyle brand, which had connections to Edmond Hoyle's historical rule books and the Brown & Bigelow playing card company.[^ref-3] No specific hint books or strategy guides for this particular title have been documented.
-
-### Critical Perspective
-
-Hoyle Backgammon & Cribbage was released after Sierra had passed from independent ownership to CUC International and then Cendant.[^ref-4][^ref-7] Little critical writing about the game survives: MobyGames records a single critic rating, from Deaf Gamers,[^ref-27] and Metacritic has no reviews.[^ref-15] Its internet play ran on WON.NET; the original retail Hoyle servers closed on February 29, 2000, after Sierra moved online Hoyle play to the free Hoyle Channel.[^ref-24][^ref-31]
+Sierra's Spring 1999 catalogue sold the game in a pair with *Hoyle Casino*.[^ref-36] The series continued under Encore, Inc. from 2005 to 2016, eventually leading to Encore's own Classic Games series beginning in 2020.[^ref-3]
 
 ## Purchase
 
@@ -271,3 +260,9 @@ Hoyle Backgammon & Cribbage was released after Sierra had passed from independen
 [^ref-29]: [GameFAQs – Hoyle Backgammon & Cribbage (Mac)](https://gamefaqs.gamespot.com/mac/350627-hoyle-backgammon-and-cribbage) – Macintosh version, Sierra On-Line, released May 1999, unrated by users
 [^ref-30]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – February 22, 1999 reorganization known as "Chainsaw Monday"; "About 250 people in total lost their jobs"
 [^ref-31]: [WON.net – Hoyle Channel Answers to Frequently Asked Questions (Wayback, August 15, 2000)](https://web.archive.org/web/20000815065930/http://www.won.net/channels/hoyle/faq.html) – "The old Hoyle site will be closing February 29, 2000"; Hoyle Channel is web-based and free
+[^ref-32]: [Sierra Attractions – Hoyle Backgammon & Cribbage product page (Wayback, January 19, 2000)](https://web.archive.org/web/20000119083343/http://www.sierra.com/attractions/hoyle/product/standard/0,3217,backcrib,00.html) – opponents, features, requirements, "Internet play not available on Macintosh", Win/PMac CD $14.95
+[^ref-33]: [Agata Budinksa, "Hoyle Backgammon and Cribbage", *PC PowerPlay* 41, October 1999, p. 86 (Internet Archive)](https://archive.org/details/PCPowerplay-041-1999-10/page/n85/mode/2up) – no score
+[^ref-34]: [Deaf Gamers – Hoyle Backgammon & Cribbage (Wayback, October 19, 2004)](https://web.archive.org/web/20041019071258/http://www.deafgamers.com/hoyleback&crib.htm) – 8.5/10; UK release, £9.99, Vivendi UIP
+[^ref-35]: ["Shutout or Skunk?", *InterAction*, Spring 1999 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1999_1999_Sierra_On-Line_US/page/n19/mode/2up) – "the upcoming Hoyle Classic Backgammon and Cribbage"
+[^ref-36]: [Sierra Buyer's Guide, Spring 1999, p. 23 (Internet Archive)](https://archive.org/details/RetroGamingProductCatalogs) – #70768, Win CD, $14.95; with Hoyle Casino, $34.95
+[^ref-37]: [UK back cover, 2001 (MobyGames scan)](https://cdn.mobygames.com/covers/6397211-hoyle-backgammon-cribbage-windows-back-cover.jpg) – minimum requirements for Windows and Macintosh
