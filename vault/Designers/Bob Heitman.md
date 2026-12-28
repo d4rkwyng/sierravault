@@ -103,7 +103,7 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 - **1988** — [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry 2]] — Role: Game Development System
 - **1988** — [[1988 - Police Quest II - The Vengeance|Police Quest II: The Vengeance]] — Role: Game Development System (MobyGames' person credit sheet; the game's own MobyGames credits list "Robert Eric Heitman" under Programming[^ref-30])
 - **1988** — [[1988 - Manhunter - New York|Manhunter: New York]] — Role: Interpreter / Development System
-- **1988** — [[1988 - Gold Rush|Gold Rush!]] — Role: Graphics Utilities
+- **1988** — [[1988 - Gold Rush|Gold Rush!]] — Role: Graphics Utilities (as credited in the manual)[^ref-37]
 - **1989** — [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III: The Pirates of Pestulon]] — Role: Sierra Creative Interpreter (SCI)
 - **1989** — [[1989 - Manhunter - San Francisco|Manhunter 2: San Francisco]] — Role: Game System
 - **1989** — [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals|Leisure Suit Larry III]] — Role: Interpreter / Development System
@@ -180,3 +180,4 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 [^ref-34]: [AGI Wiki - Adventure Game Interpreter (Wayback, 2025)](https://web.archive.org/web/20250702012015/http://agiwiki.sierrahelp.com/index.php/Adventure_Game_Interpreter) — Ken Williams on who created AGI and SCI
 [^ref-35]: [Sierra News Magazine Vol. 3 No. 1 (Spring 1990) - Al Lowe interview (Internet Archive)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_1_Spring_1990) — Heitman's development tools
 [^ref-36]: [Creative Computing, April 1984 - Getting educated at CES](https://www.atarimagazines.com/creative/v10n4/154_Getting_educated_at_CES_.php) — Story Maker announced by Sierra On-Line
+[^ref-37]: [Gold Rush! manual, Sierra On-Line, 1988 (Internet Archive)](https://archive.org/details/vgmuseum_sierra_goldrush-manual) – credits page: "Graphics Utilities: Robert Heitman"
