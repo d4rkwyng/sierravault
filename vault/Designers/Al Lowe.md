@@ -5,11 +5,11 @@ birth_year: 1946
 death_year: null
 notable_games: ["Leisure Suit Larry in the Land of the Lounge Lizards", "Torin's Passage", "Freddy Pharkas: Frontier Pharmacist", "The Black Cauldron"]
 companies: ["Sierra On-Line"]
-last_updated: "2026-12-07"
+last_updated: "2026-12-28"
 ---
 # Al Lowe
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -43,7 +43,7 @@ Lowe was not involved in Vivendi's Leisure Suit Larry: Magna Cum Laude, and he h
 
 By his own later account he was not retired after leaving Sierra. He told FiringSquad on December 1, 2006 that he was a part owner of iBase Games, developer of the action-comedy Sam Suede: Undercover Exposure; that his last day there was September 11, when most of the team of about 20 learned the company was shutting down; and that the game had been in deep production for about a year. He said publishers had told the team a PC-only release would not sell enough copies to be worthwhile, and that he doubted he would try to get into the game industry again.[^ref-35] In 2010 the Binary Mill released Al Lowe's Comedy Club, a 99-cent joke app for iPhone, iPod and iPad. The developer's page described it as made by "the man behind the original Leisure Suit Larry series" with comedian Chuck Myers, who performed the recorded jokes.[^ref-36]
 
-He has turned down offers to collaborate on fan games: "Once you have been at the top of the hill, had the best tools, the best artists, and the best programmers at your disposal, it doesn't sound fun to start over with nothing."[^ref-5] He did return to the series for Replay Games' Kickstarter-funded Leisure Suit Larry: Reloaded (2013).[^ref-17] He left Replay on December 11, 2013. Replay called the departure amicable, but Lowe disputed this, saying the parting did not happen on good terms.[^ref-4][^ref-17]
+He has turned down offers to collaborate on fan games: "Once you have been at the top of the hill, had the best tools, the best artists, and the best programmers at your disposal, it doesn't sound fun to start over with nothing."[^ref-5] He did return to the series for Replay Games' Kickstarter-funded Leisure Suit Larry: Reloaded (2013).[^ref-17] News that he had left Replay broke on December 11, 2013. Replay called the departure amicable, but Lowe disputed this, saying the parting did not happen on good terms.[^ref-4][^ref-17]
 
 In November 2018 Lowe showed his personal archive of Sierra floppies, boxes, manuals and source code in a video with former Sierra employee MetalJesusRocks, then began selling it on eBay.[^ref-8][^ref-18][^ref-4] In 2026 he told Spillhistorie.no that Activision, which he called Sierra's current owner, sent him a cease-and-desist letter warning that the disks might hold material it owned, and that he pulled the sale.[^ref-33] He explained, "I'm 72 years old, and none of my kids want this junk! Does anybody?"[^ref-8] He also said, "I backed everything up because I knew Sierra didn't."[^ref-8] In January 2024 he gave a three-hour video interview about his career to Daniel Albu's Tech Talk, by which time he was a nominee for the inaugural Adventure Game Hall of Fame.[^ref-1] Outside games, he has said he plays lead alto saxophone in two big bands and has built N-scale model railways for about 35 years.[^ref-33]
 

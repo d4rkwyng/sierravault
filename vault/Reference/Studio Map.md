@@ -1,14 +1,14 @@
 ---
 title: "Studio Map"
 type: reference
-last_updated: '2026-12-26'
+last_updated: '2026-12-28'
 description: "Acquired, partner, alumni, and fan studios in the Sierra extended catalogue, with founding date, status and notable games, plus location and parent company where known. The cross-reference for `developer:` and `publisher:` YAML values."
 tags: [reference, studios, developers, publishers]
 ---
 
 # Studio Map
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -88,7 +88,7 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 
 | Studio | Founded | Founders | Status | Notable games |
 |--------|---------|----------|--------|---------------|
-| [[Replay Games]] | 2008 (Austin, TX) | Paul Trowe, an early Sierra beta tester | — | Leisure Suit Larry: Reloaded (with Al Lowe)[^ref-44] |
+| [[Replay Games]] | 2008 (Austin, TX) | Paul Trowe, "the first teenage beta tester at Sierra On-Line" according to GamesBeat | — | Leisure Suit Larry: Reloaded (with Al Lowe)[^ref-44] |
 | [[Assemble Entertainment]] | 2016 (Wiesbaden, Germany) | Stefan Marcinek (Kalypso Media co-founder) | Active | LSL: Wet Dreams Don't Dry (2018), Wet Dreams Dry Twice (2020)[^ref-45][^ref-46] |
 | Société Pollene | — | — | — | Gobliiins 4 (2009)[^ref-47] |
 | [[Schnibble Productions]] | — | [[Pierre Gilhodes]] (Coktel alumnus) | Active | GOBLiiiNS5 (2023), GOBLiiNS6 (2026)[^ref-48][^ref-49] |
