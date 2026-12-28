@@ -10,7 +10,7 @@ series: Gold Rush
 engine: AGI
 protagonist: Jerrod Wilson
 sierra_lineage: Core Sierra
-last_updated: '2026-12-04'
+last_updated: '2026-12-28'
 description: Gold Rush! is a 1988 AGI adventure game by Doug and Ken MacNeill for
   Sierra On-Line, in which Brooklyn newspaperman Jerrod Wilson travels to the California
   Gold Rush by one of three historical routes.
@@ -18,7 +18,7 @@ tags: [1980s, adventure, agi, sierra]
 ---
 # Gold Rush!
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -151,7 +151,7 @@ Starostin wrote that the MacNeills "seem to have vanished" after the game shippe
 
 According to Wikipedia, German developer [[Sunlight Games - KISS ltd|Sunlight Games]] later "secured the rights"[^ref-1]. It re-released the original game on Steam as *Gold Rush! Classic* on 25 July 2014[^ref-12], and the Classic edition is also listed on the Epic Games Store[^ref-26]. Sunlight's *Gold Rush! Anniversary*, a 2014 remake with pre-rendered HD graphics, new voiceovers and remade music, kept the original story[^ref-1][^ref-3][^ref-18]. Adventure Gamers gave the remake 1½ stars out of 5[^ref-1].
 
-Sunlight Games released Gold Rush! 2 in April 2017 as a sequel to Gold Rush! Anniversary[^ref-1]. Sunlight says the sequel's story "came from the pen of the developers of the original game"[^ref-18]. 3rd-Strike gave it 6.1/10 and said its voice acting was "about as captivating as listening to sandpaper grinding along a wooden 2 by 4"[^ref-16].
+According to Marco Sowa of Sunlight Games in 2014, a sequel had been planned in the original game's day, but Sierra and the MacNeills never carried it out[^ref-36]. Sunlight Games released Gold Rush! 2 in April 2017 as a sequel to Gold Rush! Anniversary[^ref-1]. Sunlight says the sequel's story "came from the pen of the developers of the original game"[^ref-18]. 3rd-Strike gave it 6.1/10 and said its voice acting was "about as captivating as listening to sandpaper grinding along a wooden 2 by 4"[^ref-16].
 
 In October 2019 Sunlight Games announced a boxed Special Edition of Gold Rush! for classic Amiga computers, the first release of its "RetroTainment" retro label[^ref-18]. The second and last batch of the Special Edition was released on 25 February 2022; the box includes a postcard with original signatures of the 1980s developers[^ref-31][^ref-29].
 
@@ -163,7 +163,6 @@ The game contains at least one documented Easter egg. According to fan-documente
 
 **Purchase / Digital Stores**
 - [Steam - Gold Rush! Classic](https://store.steampowered.com/app/308000/Gold_Rush_Classic/)
-- [Steam - Gold Rush! Complete-Collection (Classic, Anniversary, Gold Rush! 2)](https://store.steampowered.com/bundle/61279/Gold_Rush_CompleteCollection/)
 - [Epic Games Store - Gold Rush! Classic](https://store.epicgames.com/en-US/p/gold-rush-classic-34d7d5)
 - [Steam - Gold Rush! Anniversary](https://store.steampowered.com/app/319230/Gold_Rush_Anniversary/)
 
@@ -207,3 +206,4 @@ The game contains at least one documented Easter egg. According to fan-documente
 [^ref-33]: [Sierra Newsletter, Winter 1988 (Internet Archive)](https://archive.org/details/Sierra_Newsletter_The_Volume_1_Number_4_Winter_1988_1988_Sierra_On-Line_US) – pp. 2 and 6, "Gold Rush!--Sierra's 3-D Animated Historical Simulation" by Jerry Albright; Ken and Doug MacNeill quotes
 [^ref-34]: [Gold Rush! manual, Sierra On-Line, 1988 (Internet Archive)](https://archive.org/details/vgmuseum_sierra_goldrush-manual) – Credits page: "Created and designed by Ken and Doug MacNeill", Graphics Utilities: Robert Heitman, Documentation: Jerry Albright
 [^ref-35]: [Sierra Newsletter, Spring 1989 (Internet Archive)](https://archive.org/details/Sierra_Newsletter_The_Volume_2_Number_1_Spring_1989_1989_Sierra_On-Line_US) – p. 9, "Sierra's Top Ten Best Sellers", January-March 1989
+[^ref-36]: [Adventure Corner – community interview with Marco Sowa of Sunlight Games, 2014](https://www.adventurecorner.de/articles/8284/community-interview-mit-sunlight-games) – in German: the unmade sequel; rights received from Ken Williams in the 1990s
