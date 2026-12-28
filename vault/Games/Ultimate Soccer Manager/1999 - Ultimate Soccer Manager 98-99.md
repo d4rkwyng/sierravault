@@ -7,10 +7,10 @@ publisher: Sierra On-Line
 genre: Sports Management
 platforms: [Windows]
 series: Ultimate Soccer Manager
-engine: USM98 engine (unchanged)
+engine: USM98 engine
 protagonist: Player-created Manager
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-13'
+last_updated: '2026-12-28'
 description: Ultimate Soccer Manager 98-99 (version 2.00) is a season update to Ultimate
   Soccer Manager 98 by Impressions Games, adding 1998-99 data and the Dutch league;
   it was sold both as a full game and as an add-on that installs over USM98.
@@ -18,21 +18,21 @@ tags: [1990s, sierra, ultimate-soccer-manager]
 ---
 # Ultimate Soccer Manager 98-99
 
-<small style="color: gray">Last updated: December 13, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
 Ultimate Soccer Manager 98-99 is an update to [[1998 - Ultimate Soccer Manager 98|Ultimate Soccer Manager 98]], not a new game in the series. The readme on its CD identifies it as "Ultimate Soccer Manager 98-99 / Version 2.00 / 15 October 1998" and notes that "USM98-99 will install over USM98".[^ref-20] It was developed by [[Impressions Games]] and published by [[Sierra On-Line]].[^ref-4][^ref-23] The update brought the player and team data up to the 1998-99 season and added the Dutch league, giving seven playable European leagues.[^ref-21][^ref-22][^ref-23] Period reviewers stressed how little else had changed. France's Joystick wrote that there was "aucun changement dans le moteur" (no change to the engine) and that a patch would have been enough.[^ref-21]
 
-The update was sold in two forms. In the UK, CVG listed it at £29.99, or £14.99 for the "add-on edition".[^ref-23] In France it was sold as *Football Manager 98-99* at 299 F for the full version or 99 F for the update.[^ref-21] In Germany it appeared as *DSF Fussball Manager: Saison 98/99*.[^ref-4][^ref-22] It was the last Ultimate Soccer Manager title to be released.[^ref-4] A planned USM 2000 was cancelled.[^ref-27]
+The update was sold in two forms. In the UK, CVG listed it at £29.99, or £14.99 for the "add-on edition".[^ref-23] In France it was sold as *Football Manager 98-99* at 299 F for the full version or 99 F for the update.[^ref-21] In Germany it appeared as *DSF Fussball Manager: Saison 98/99*.[^ref-4][^ref-22] The Italian version, *Stagione 98/99*, was distributed by Leader with the program and manual in Italian.[^ref-38][^ref-39] It was the last Ultimate Soccer Manager title to be released.[^ref-4] A planned USM 2000 was cancelled.[^ref-27]
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-4]
 > **Designer:** No credits listed for 98-99 on MobyGames; the USM98 design credits are Mark Howman, Andrew Prime and Neal Sumsion[^ref-30][^ref-3]
 > **Publisher:** [[Sierra On-Line]], Inc.[^ref-4]
-> **Engine:** USM98 engine, unchanged[^ref-21]
+> **Engine:** USM98 engine[^ref-21]
 > **Platforms:** Windows[^ref-4]
-> **Release Year:** 1999 per MobyGames; CD readme dated 15 October 1998[^ref-4][^ref-20]
+> **Release Year:** 1999 (*PC Zone* listed the UK release for 8 January); CD readme dated 15 October 1998[^ref-37][^ref-4][^ref-20]
 > **Series:** Ultimate Soccer Manager
 > **Protagonist:** Player-created Manager
 > **Sierra Lineage:** Sierra Label (Impressions)
@@ -65,13 +65,17 @@ PC Player also reported that players now have hidden attributes. It said manager
 
 ### Contemporary Reviews
 
-Reviewers judged 98-99 as an update. Most agreed it was still a decent game but offered little new.
+Reviewers judged 98-99 as an update. Most agreed it was still a decent game but offered little new. They differed on the details: *Joystick* saw no change to the engine, while *PC Gaming World* noted "a few cosmetic, but pleasant changes to the interface and some additional match commentary", and Poland's *Secret Service* said the match engine had been slightly improved.[^ref-21][^ref-40][^ref-41]
 
 - **Joystick** (France, issue 101, February 1999, p.104, Ivan Le Fou) scored it 79 for *intérêt*, 55 for technique and 60 for design. The review called Football Manager 98 the best choice among management sims so far. It said the update left the engine unchanged and added the Dutch clubs. It ended: "Ce n'est d'ailleurs rien de plus. Un rien payant." (That's all it is. A paid nothing.)[^ref-21]
 - **Computer and Video Games** (UK, issue 208, March 1999, p.57, Alex Huhtala) gave it three out of five. The review called the Dutch league "one major addition". It concluded: "It's still a good game, but we would have liked a few more reasons to go out and buy the update."[^ref-23]
 - **PC Player** (Germany, March 1999, p.93, Alex Brante) scored the German version 51 for *Spielspaß*. Brante called the improvements "minimal" and gave fans only a limited recommendation.[^ref-22]
+- **Ultimate PC** (UK, issue 20, March 1999, p.72) gave it 80 out of 100. "The only discernible differences between this and *USM 98* are the updated player names and clubs", it said, but it called the game "one of the best football management games around".[^ref-42]
+- **PC Gaming World** (UK, February 1999, p.104, John Houlihan) gave it three stars and called it "a decent enough add-on for a very playable management game".[^ref-40]
+- **CD-Action** (Poland, May 1999, p.60) gave it 5 out of 10, averaging 7 for newcomers and 2 for owners of USM98.[^ref-43]
+- **Secret Service** (Poland, issue 66, March 1999) gave it 3 out of 10. The reviewer would have given about 7 for the play alone, but objected to paying for it: "To wszystko można było przecież załatwić kilkoma darmowymi patchami." (All of this could have been handled with a few free patches.)[^ref-41]
 
-MobyGames lists five critic scores averaging 65%. Besides the three above, they are Gameplay (Benelux) at 84% and Génération 4 at 50%.[^ref-29]
+MobyGames lists five critic scores averaging 65%. Besides Joystick, CVG and PC Player, they are Gameplay (Benelux) at 84% and Génération 4 at 50%.[^ref-29]
 
 ### Modern Assessment
 
@@ -90,7 +94,7 @@ The Ultimate Soccer Manager series was made by Impressions and distributed by Si
 
 ### Production
 
-98-99 was a data and feature update built on USM98's code. The CD readme dates version 2.00 to 15 October 1998.[^ref-20] CVG's November 1998 release schedule listed "USM 98/99 Add On (Cendant)" for PC CD-ROM on 23 October 1998.[^ref-25] MobyGames lists a 1999 UK release.[^ref-4] In 2001, fan site USM Online listed the series' distribution as "USM 98, USM 98/99, USM 98 US edition, German USM called DSF Fußballmanager, French USM called Football Manager".[^ref-28]
+98-99 was a data and feature update built on USM98's code. The CD readme dates version 2.00 to 15 October 1998.[^ref-20] CVG's November 1998 release schedule listed "USM 98/99 Add On (Cendant)" for PC CD-ROM on 23 October 1998.[^ref-25] An Italian magazine carried a full-page advertisement for it that same month.[^ref-38] *PC Zone*'s January 1999 diary then gave 8 January for the "USM 98/99 Season update", with a warning that all dates could change.[^ref-37] No source found shows it on sale before 1999. MobyGames lists a 1999 UK release.[^ref-4] In 2001, fan site USM Online listed the series' distribution as "USM 98, USM 98/99, USM 98 US edition, German USM called DSF Fußballmanager, French USM called Football Manager".[^ref-28]
 
 **Development Credits:** MobyGames lists no credits for 98-99.[^ref-30] Home of the Underdogs names Mark Howman and Andrew Prime as designers.[^ref-31] For reference, MobyGames credits USM98's design to Mark Howman, Andrew Prime and Neal Sumsion, and its music to Andi McGinty and Richard Parret.[^ref-3]
 
@@ -98,7 +102,7 @@ The Ultimate Soccer Manager series was made by Impressions and distributed by Si
 
 **System Requirements (CD readme):**[^ref-20][^ref-13]
 - **Operating System:** Windows 95
-- **CPU:** Pentium 75 MHz (Pentium 120 MHz or higher recommended)
+- **CPU:** Pentium 75 MHz (Pentium 120 MHz or higher recommended); the Italian advertisement and *PC Gaming World* say Pentium 90[^ref-38][^ref-40]
 - **RAM:** 16 MB
 - **CD-ROM:** dual speed (quad speed or higher recommended)
 - **Hard Drive Space:** 65 MB free
@@ -111,7 +115,7 @@ The Ultimate Soccer Manager series was made by Impressions and distributed by Si
 
 ### Cut Content
 
-A successor, USM 2000, was in development but was cancelled. A former developer told USM Online that Sierra "called a halt" when it emerged that the team might miss its Christmas 2000 deadline. Its listed features included "an all-new 3D match engine with advanced Artificial Intelligence".[^ref-27] USM Online also reported that Sierra and Havas Interactive had removed the USM series from their future sales plans.[^ref-28]
+A successor, USM 2000, was in development but was cancelled. USM Online quoted Sierra as saying that it would have "a smaller number of enhancements than before but each one will be a far more significant change".[^ref-44] A former developer told USM Online that Sierra "called a halt" when it emerged that the team might miss its Christmas 2000 deadline. Its listed features included "an all-new 3D match engine with advanced Artificial Intelligence".[^ref-27] USM Online also reported that Sierra and Havas Interactive had removed the USM series from their future sales plans, in July 2000.[^ref-28][^ref-44]
 
 ### Version History
 
@@ -122,7 +126,7 @@ A successor, USM 2000, was in development but was cancelled. A former developer 
 
 **Related patches and community updates:**
 - **USM98 patch 1.0.1.1 (usm98111):** a patch for USM98, not 98-99. It "updates USM98 to version 1.0.1.1" and fixes the 8th-season crash bug. Sierra Help lists it on its 98-99 page.[^ref-17]
-- **Mega Update 00-01:** a community roster update by Lasse Hansen for the 2000-01 season. USM Online called it the "greatest update for USM 98/99 fans".[^ref-17][^ref-28]
+- **Mega Update 00-01:** a community roster update for the 2000-01 season. USM Online called it the "greatest update for USM 98/99 fans".[^ref-17][^ref-28]
 
 ### Technical Issues
 
@@ -132,14 +136,14 @@ A successor, USM 2000, was in development but was cancelled. A former developer 
 ### Easter Eggs and Trivia
 
 - The tweaker author's blog describes analysing the English 98-99 executable and finding a hidden cheat screen.[^ref-32]
-- The game had different titles in different markets: *DSF Fussball Manager: Saison 98/99* in Germany and a Spanish title.[^ref-4] In France it was *Football Manager 98-99*.[^ref-21]
+- The game had different titles in different markets: *DSF Fussball Manager: Saison 98/99* in Germany,[^ref-4] *Football Manager 98-99* in France[^ref-21] and *Ultimate Soccer Manager: Stagione 98/99* in Italy.[^ref-39]
 - PC Player noted that the German version used altered names for German clubs and players. It said the real names could be recovered with a hex editor.[^ref-22]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-CVG's UK PC CD-ROM chart in March 1999 shows "Ultimate Soccer: Add On" (Cendant) as a new entry at number 2.[^ref-24]
+The UK PC CD-ROM chart in CVG's March 1999 issue shows "Ultimate Soccer: Add On" (Cendant) as a new entry at number 2.[^ref-24]
 
 ### Fan Projects
 
@@ -196,3 +200,11 @@ CVG's UK PC CD-ROM chart in March 1999 shows "Ultimate Soccer: Add On" (Cendant)
 [^ref-34]: [PC Zone #60 (February 1998), "First Encounter" preview, p. 38 (Internet Archive)](https://archive.org/details/PC_Zone_60_February_1998/page/n39/mode/2up) – USM98 preview: "leagues from England, Scotland, Italy, France, Spain and Germany"
 [^ref-35]: [PC Review #83 (July 1998), review, p. 47 (Internet Archive)](https://archive.org/details/pc-review-83/page/n46/mode/2up) – USM98 review: "half a dozen different countries (England, Scotland, Italy, France, Spain and Germany)"
 [^ref-36]: [Ultimate PC #9 (May 1998), review, pp. 84–86 (Internet Archive)](https://archive.org/details/ultimate-pc-09/page/n83/mode/2up) – USM98 review: players can pick "any team from the English, Scottish, Spanish, German, French and Italian leagues"; "six leagues running concurrently"
+[^ref-37]: [PC Zone #72, January 1999, p.38 – "Hotline" release diary (Internet Archive)](https://archive.org/details/PC_Zone_72_January_1999/page/n37) – Friday 8 January: "USM 98/99 Season update (Sierra)"; "all release dates are subject to change"
+[^ref-38]: [The Games Machine (Italy) #113, November 1998 – Leader advertisement (Internet Archive)](https://archive.org/details/the-games-machine-n-113-novembre-1998/page/n171) – "Versione aggiornata alla stagione 1998/99"; "Programma e manuale in italiano"; Pentium 90
+[^ref-39]: [Redump – Ultimate Soccer Manager: Stagione 98/99](http://redump.org/disc/94443/) – Italian disc, version 2.00, Sierra no. S0013990
+[^ref-40]: [PC Gaming World (UK) #26, February 1999, p.104 – John Houlihan (Internet Archive)](https://archive.org/details/pc-gaming-world-issue-26-february-1999/page/n103) – "Ultimate Soccer Manager Season 98/99 Edition", three stars; "Release date: Out now"
+[^ref-41]: [Secret Service (Poland) #66, March 1999 (Internet Archive, 1999 issues)](https://archive.org/details/secretservice74199912) – "Ultimate Soccer Manager 98-99", 3/10; distributor Optimus
+[^ref-42]: [Ultimate PC #20, March 1999, p.72 – "USM 98-99" (Internet Archive)](https://archive.org/details/ultimate-pc-20/page/n71) – 80 out of 100; £29.99, or £14.99 for owners of the original
+[^ref-43]: [CD-Action (Poland) 05/99, p.60 – "Ultimate Soccer Manager 98/99" (Internet Archive, 1999 issues)](https://archive.org/details/cda-12-99) – 5/10, explained as the average of 7 and 2
+[^ref-44]: [USM Online – series information (Wayback Machine, August 2001)](https://web.archive.org/web/20010803121957/http://usm.footymanager.net/info.html) – fan site quoting Sierra on USM 2000; series dropped in July 2000
