@@ -1,11 +1,11 @@
 ---
 title: "Platform Guide"
 type: guide
-last_updated: '2026-12-26'
+last_updated: '2026-12-28'
 ---
 # Platform Guide
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 Sierra games were released across dozens of platforms from 1980 to the present. This guide organizes releases by platform type, with example titles for each. Release platforms and dates below come from each game's MobyGames entry unless another source is cited.
 
@@ -69,7 +69,7 @@ The primary platforms for Sierra's catalog.
 
 ### PlayStation
 
-- [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] (1996)[^ref-27], [[1994 - Battle Bugs|Battle Bugs]] (1997)[^ref-30], [[1996 - Rama|Rama]] (1998)[^ref-16]; all three released only in Japan, the first editions by Petra, Manning and Softbank — Platform: **PlayStation**
+- [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] (1996)[^ref-27], [[1994 - Battle Bugs|Battle Bugs]] (1997)[^ref-30], [[1996 - Rama|Rama]] (1998)[^ref-16]; all three released only in Japan, the first editions by Petra, Vantan International and Softbank — Platform: **PlayStation**
 - [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]][^ref-31], [[2004 - Leisure Suit Larry - Magna Cum Laude|LSL: Magna Cum Laude]][^ref-17] — Platform: **PlayStation 2**
 - [[2009 - Leisure Suit Larry - Box Office Bust|LSL: Box Office Bust]][^ref-18], [[2015 - King's Quest|King's Quest (2015)]][^ref-32], [[2009 - Thexder Neo|Thexder Neo]] (2010)[^ref-33] — Platform: **PlayStation 3**
 - [[2015 - King's Quest|King's Quest (2015)]][^ref-32], [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|LSL: Wet Dreams Don't Dry]][^ref-21], [[2014 - Quest for Infamy|Quest for Infamy]] (2022)[^ref-34], [[2023 - Colossal Cave 3D Adventure|Colossal Cave]] (2023)[^ref-35], [[2018 - Hero-U - Rogue to Redemption|Hero-U]] (2025)[^ref-62] — Platform: **PlayStation 4**
@@ -183,7 +183,7 @@ Apart from The Realm Online, the Linux releases above are listed on their MobyGa
 [^ref-27]: [MobyGames – Lode Runner: The Legend Returns](https://www.mobygames.com/game/1131/lode-runner-the-legend-returns/) – PlayStation 1996-02-16, SEGA Saturn 1996-03-08
 [^ref-28]: [MobyGames – Inca](https://www.mobygames.com/game/4198/inca/) – CD-i 1993
 [^ref-29]: [MobyGames – Maximum Pool](https://www.mobygames.com/game/3046/maximum-pool/) – Dreamcast 2000-11-16
-[^ref-30]: [MobyGames – Battle Bugs](https://www.mobygames.com/game/308/battle-bugs/) – PlayStation 1997-09-18
+[^ref-30]: [MobyGames – Battle Bugs](https://www.mobygames.com/game/308/battle-bugs/) – PlayStation 1997-09-18; first publisher Vantan International per the [PlayStation Japan catalogue](https://web.archive.org/web/20190705122110/https://www.jp.playstation.com/software/title/slps00991.html)
 [^ref-31]: [MobyGames – SWAT: Global Strike Team](https://www.mobygames.com/game/40822/swat-global-strike-team/) – PlayStation 2 2003-10-28, Xbox 2003
 [^ref-32]: [MobyGames – King's Quest: The Complete Collection](https://www.mobygames.com/game/74033/kings-quest-the-complete-collection/) – Windows, PS3, PS4 2015-07-28; Xbox One 2015-07-29
 [^ref-33]: [MobyGames – Thexder Neo](https://www.mobygames.com/game/43121/thexder-neo/) – PSP 2009-10-01, PlayStation 3 2010-01-28
