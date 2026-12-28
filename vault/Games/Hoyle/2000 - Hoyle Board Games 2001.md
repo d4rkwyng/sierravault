@@ -23,11 +23,9 @@ tags: [2000s, hoyle-board-games, sierra]
 
 ## Overview
 
-Hoyle Board Games 2001 is a compilation of classic board games developed and published by [[Sierra On-Line]][^ref-1]. Sierra's own demo page calls it Hoyle Board Games 4[^ref-26]; "Hoyle Board Games 5", which MobyGames gives as its install title, belongs to the next year's edition[^ref-1][^ref-27]. It was released in 2000 for Windows and Macintosh[^ref-1]. Macworld credited the Mac version to Sierra Attractions, Sierra's casual gaming division, and gave its price as US$29.99[^ref-3]. The collection features sixteen classic board games, augmented by multimedia and full-color graphics[^ref-3]. TechWithKids described it as "a fabulous way to play 16 favorite board games," and named Sierra Attractions as the company[^ref-21].
+Hoyle Board Games 2001 is a compilation of classic board games developed and published by [[Sierra On-Line]][^ref-1]. Sierra's own demo page calls it Hoyle Board Games 4[^ref-26]; "Hoyle Board Games 5", which MobyGames gives as its install title, belongs to the next year's edition[^ref-1][^ref-27]. It was released in 2000 for Windows and Macintosh[^ref-1]. Macworld credited the game to Sierra Attractions, Sierra's casual gaming division, and gave the Mac version's price as US$29.99[^ref-3]. The collection features sixteen classic board games, augmented by multimedia and full-color graphics[^ref-3]. TechWithKids described it as "a fabulous way to play 16 favorite board games," and named Sierra Attractions as the company[^ref-21].
 
-GameSpot's Tim Soete wrote that the games keep "the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5]. Players can compete against animated computer opponents or play with other people[^ref-1][^ref-3]; most games support up to four players on one computer, and an Internet option lets Windows players challenge live opponents online[^ref-5][^ref-21][^ref-28].
-
-The package includes a manual, both electronic and hard copy, "detailing the rules and histories of all its games," and Macworld concluded that "players of all ages and skill levels will find something to enjoy"[^ref-3]. It is rated E for Everyone by the ESRB[^ref-17].
+Players can compete against ten animated computer characters or play with other people[^ref-33][^ref-3]. Most games support up to four players on one computer, and Windows players could also meet live opponents online[^ref-5][^ref-28]. It is rated E for Everyone by the ESRB[^ref-17].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]], Inc.[^ref-1]
@@ -48,7 +46,7 @@ Hoyle Board Games 2001 is a board game compilation and has no narrative. Players
 
 ### Interface and Controls
 
-MobyGames classifies the interface as point and select[^ref-1]. In GameSpot's review, any of the games "are accessible from a pull-down menu at the bottom of the screen," and "the interface for each game is simple and intuitive"; most games can be played entirely with the mouse, with the keyboard as an option[^ref-5]. Macworld wrote that "pointing, clicking, and dragging are the only skills needed to enjoy the games provided"[^ref-3]. Soete singled out the backgammon move preview: running the cursor over a piece "brings up a pop-up graphic on the board" showing its possible moves[^ref-5].
+In GameSpot's review, any of the games "are accessible from a pull-down menu at the bottom of the screen," and "the interface for each game is simple and intuitive"; most games can be played entirely with the mouse, with the keyboard as an option[^ref-5]. Macworld wrote that "pointing, clicking, and dragging are the only skills needed to enjoy the games provided"[^ref-3]. Soete singled out the backgammon move preview: running the cursor over a piece "brings up a pop-up graphic on the board" showing its possible moves[^ref-5].
 
 The game features Sierra's patented "facemaker" character creation system, which lets players "custom-tailor your own personality" by mixing and matching facial features and skin tones[^ref-5]. MobyGames' description states that the players' avatars can be customized, speak and are fully animated[^ref-1]. Personalized characters also carry over into the game's Internet play[^ref-5].
 
@@ -78,20 +76,18 @@ Hoyle Board Games 2001 contains 16 games, as counted by IGN, Macworld and GameSp
 - **Snakes & Ladders** – Sierra's version of Chutes & Ladders
 - **Yacht** – Yahtzee
 
-IGN adds that the package includes "three card games" as well[^ref-6].
+The disc also carried demonstration versions of other Hoyle games, among them Hoyle Card Games 3[^ref-28][^ref-37].
 
 #### Play Modes
 
 The collection supports multiple play modes[^ref-1]:
 - **Solo Play** – Against computer-controlled opponents[^ref-3]
 - **Local Multiplayer** – Most games can be played by up to four players on one computer[^ref-5]
-- **Internet Play** – Challenge and chat with live players over the Internet[^ref-5]; Macworld's reviewer found the in-game Internet button did not work for him, and noted the option was not mentioned in the manual[^ref-3]. Sierra's installation guide says that "Hoyle Internet games are not available for Macintosh"[^ref-28]
-
-Some games allow choice between solo play and multiplayer with other people or computer controlled characters[^ref-1].
+- **Internet Play** – Challenge and chat with live players over the Internet[^ref-5]; Sierra's demo page advertised eleven of the games as "all playable online for free at WON.net"[^ref-26]. On the Mac, Macworld found that the button "did not launch a browser"[^ref-3]; Sierra's installation guide says that "Hoyle Internet games are not available for Macintosh"[^ref-28]
 
 ### Puzzles and Mechanics
 
-For solo players the game includes computer opponents, which Macworld found "much less obnoxious than typical computer players"; they are "creatively voiced and often comment on specific action in the game"[^ref-3]. GameSpot noted that "the characters each have unique animations"[^ref-5], and each computer opponent has its own biography screen[^ref-8]. GameSpot described their personalities as "pretty odd," ranging "from a schizophrenic puppeteer to a Jamaican jazz bass player," and noted that the game lets players adjust the opponents' chattiness[^ref-5].
+For solo players the game includes computer opponents, which Macworld found "much less obnoxious than typical computer players"; they are "creatively voiced and often comment on specific action in the game"[^ref-3]. GameSpot noted that "the characters each have unique animations"[^ref-5], and opponents have biography screens[^ref-8]. GameSpot described their personalities as "pretty odd," ranging "from a schizophrenic puppeteer to a Jamaican jazz bass player," and noted that the game lets players adjust the opponents' chattiness[^ref-5].
 
 Macworld pointed players to the manual for the rules: "Don't know the rules to Reversi or Pachisi? That's not a problem, as this collection also includes an excellent, interesting manual"[^ref-3]. The Mahjong component includes a layouts editor for creating custom tile arrangements[^ref-8].
 
@@ -99,28 +95,19 @@ Macworld pointed players to the manual for the rules: "Don't know the rules to R
 
 ### Contemporary Reviews
 
-MobyGames lists Tech with Kids at 100% and GameSpot at 70%[^ref-11]. It also files a GamePen review here, but that review is of Hoyle Board Games 2002[^ref-27]. GameSpot's Tim Soete gave the game a score of 7 out of 10 (Good) in his December 14, 2000 review, praising the collection while noting its limited appeal to existing Hoyle fans[^ref-5]. Soete wrote that "the games have the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5].
+MobyGames lists Tech with Kids at 100% and GameSpot at 70%[^ref-11]. GameSpot's Tim Soete gave the game a score of 7 out of 10 (Good) on December 14, 2000, praising the collection while noting its limited appeal to existing Hoyle fans[^ref-5]. Soete wrote that "the games have the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5].
 
 The review noted that "board game fans will appreciate the graphics and easy interface found in Hoyle Board Games, though some of the opponents' chatter may be a bit off-putting"[^ref-5]. However, Soete concluded that "the only real drawback is that if you're not new to the Hoyle Board Game series, you may not find much reason to upgrade to this version"[^ref-5].
 
-Macworld's Danilo Campos called it "a job very well done," noting that play is "simple and intuitive" and that the collection includes a manual, both electronic and hard copy, "detailing the rules and histories of all its games"[^ref-3].
+Soete still called the CD "a good value if you don't already own a collection of these games for the PC"[^ref-5].
 
-### Later Editions Reception
-
-GameSpot's Gord Goble reviewed a later edition (the one following Hoyle Board Games 2002) on October 22, 2002, giving it a score of 7.5 out of 10 (Good)[^ref-10]. Goble noted that the series "proves just how enduring and intriguing some classic strategy and board games can be," while acknowledging that "it may only appeal to players who are unfamiliar with any of the previous editions"[^ref-10]. He concluded that "although the package is a great choice for newcomers, it probably won't be as satisfying to old hands"[^ref-10].
-
-### Modern Assessment
-
-**Aggregate Scores:**
-- **MobyGames Players:** 4.2 out of 5 (1 rating)[^ref-11]
-- **My Abandonware Users:** about 4.3 out of 5[^ref-12]
-- **GameFAQs Users:** Good (6 ratings)[^ref-13]
+Macworld's Danilo Campos called it "a job very well done," reported an installation without crashes, and praised the manual, supplied both on disc and in print, for "detailing the rules and histories of all its games". Campos concluded that "players of all ages and skill levels will find something to enjoy"[^ref-3].
 
 ## Development
 
 ### Origins
 
-Hoyle Board Games 2001 followed a fourteen-game edition that Sierra sold as Hoyle Board Games 2000[^ref-30], itself the successor to the 1998 Hoyle Board Games[^ref-14]. The new edition added Master Match and Rummy Squares, and Mahjong Tiles took the place of Zen Bones[^ref-30][^ref-29]. Sierra's Hoyle board game compilations date back at least to 1991's *Hoyle: Official Book of Games – Volume 3*, which brought six board games to the computer[^ref-20].
+Hoyle Board Games 2001 followed the 1999 edition, Hoyle Board Games 3[^ref-39], which Sierra sold as Hoyle Board Games 2000 with fourteen games[^ref-30]. That one had followed the 1998 Hoyle Board Games, which added four games to the ten of [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]][^ref-40]. The new edition added Master Match and Rummy Squares, and Mahjong Tiles took the place of Zen Bones[^ref-30][^ref-29]. Sierra's Hoyle board game compilations date back at least to 1991's *Hoyle: Official Book of Games – Volume 3*, which brought six board games to the computer[^ref-20].
 
 ### Production
 
@@ -133,6 +120,7 @@ The game was developed by Sierra On-Line, Inc.[^ref-1] Its four credited designe
 - **Creative Director:** Herb Perez
 - **Lead Artists:** [[Rabih AbouJaoudé]], Julian Love
 - **Designers:** [[Rabih AbouJaoudé]], Paul Horn, Robert L. Jerauld, Michael Katz
+- **Script Writers:** Jeff Hoyt, Rodney Sherwood, Robert L. Jerauld, Michael Katz, Allan Batchelder[^ref-31]
 - **Composers:** Mike Caviezel, Evan Schiller[^ref-29]
 - **Voices:** Allan Batchelder, Jock Blaney, Pat Cashman, Cynthia Doyer, Amy Frazier, William Hall Jr., Jeff Hoyt, M. J. King, Rodney Sherwood; recorded at Clatter and Din Studios, Seattle[^ref-29][^ref-31]
 
@@ -153,61 +141,30 @@ Sierra Chest reports that the menu theme and the Placer Racer song are new, and 
 
 Macworld noted the game can be played without its CD, though without it the game animations and character voices are lost[^ref-3].
 
-### Localization
-
-The game was released in both English and German versions as a hybrid Mac/PC release[^ref-7].
-
-### Technical Issues
-
-Users have reported various compatibility issues when running the game on modern systems[^ref-12]:
-
-- Install screen appears but play option shows spinning wheel then nothing
-- Facemaker feature crashes the game in some configurations
-- Some users report 'NOT RESPONDING' during installation
-- One user wondered whether a failed launch was because the game wanted a CD drive their laptop lacked
-
-However, some users have reported that the game runs well on Windows 10[^ref-12].
-
 ### Version History
 
 | Date | Platform | Notes |
 |------|----------|-------|
-| August 25, 2000 | Windows | Release date listed by IGN, five weeks before Sierra's own first publication date[^ref-6] |
 | September 30, 2000 | Not stated | First publication date in Sierra's copyright registration, PA0000953940[^ref-34] |
 | October 3, 2000 | Windows, Macintosh | Release date given by Sierra Chest[^ref-35]; hoylegames.com announced that day that the new board games could be bought online[^ref-36] |
 | November 3, 2000 | Windows | European release date listed by GameFAQs[^ref-13] |
 | November 14, 2000 | Windows | Release date listed by GameFAQs and Metacritic[^ref-13][^ref-17] |
 
-The US disc is version 1.0.0.0[^ref-37]. Sierra's online shop sold the game at US$29.95 in July 2001[^ref-38].
+The US disc is version 1.0.0.0[^ref-37]. The disc was still being mastered on September 6, 2000[^ref-41], which rules out the August 25 release date that IGN lists[^ref-6]. Sierra's online shop sold the game at US$29.95 in July 2001[^ref-38].
 
 ### Easter Eggs and Trivia
 
-- MobyGames' entry for Hoyle Card Games (2002) says player identities created there can be used in Hoyle Board Games and Hoyle Casino, and vice versa[^ref-9]
 - The game features multiple tile sets for Mahjong, including Classic tiles and Egyptian tiles[^ref-8]
 
 ## Legacy
 
 ### Collections and Related Titles
 
-The game was later included in the compilation "3 Hoyles: Card, Casino and Board Games" (2003)[^ref-1].
-
 The Hoyle Board Games series continued after this release, with Sierra Entertainment and later [[Encore Software]] publishing additional editions[^ref-25]:
 
-- **Hoyle Board Games 2002** – Very similar to the 2001 edition[^ref-10]; Sierra's own site (October 2001 snapshot) listed the same 16 games, with a new Palm OS version of Backgammon[^ref-22], and Macworld reported it shipping as a hybrid PC/Mac CD-ROM at US$29.95[^ref-24]
-- **Hoyle Board Games 2003** – Goble wrote that Sierra "added two more games to last year's list for a grand total of 18," while also describing four new Sierra-devised games and captioning a screenshot "one of 16 different board games"[^ref-10]; Sierra's own site (December 2002 snapshot) advertised "multiple variations of 18 classic games"[^ref-23]
+- **Hoyle Board Games 2002** – "Almost a dead ringer for Hoyle Board Games 2001," according to GameSpot's Gord Goble[^ref-10]. Sierra's own site (October 2001) listed the same 16 games, with a new Palm OS version of Backgammon[^ref-22], and Macworld reported it shipping as a hybrid PC/Mac CD-ROM at US$29.95[^ref-24]
+- **[[2002 - Hoyle Board Games 2003|Hoyle Board Games 2003]]** – Sierra's own site (December 2002) advertised "multiple variations of 18 classic games"[^ref-23]
 - **Hoyle Board Games 2005** – Published by Encore Software[^ref-16]
-
-The game was also part of a larger Hoyle ecosystem that included card game collections, which shared the same avatar system[^ref-9]. The edition GameSpot reviewed in October 2002 added bonus PDA versions of mahjong tiles and backgammon for Palm or Windows handhelds[^ref-10]; Sierra's site described these as bonus games for Palm OS and Windows CE handhelds, available in specially marked versions[^ref-23].
-
-### Related Publications
-
-- **Manual:** Electronic and hard-copy manual covering the rules and histories of all included games[^ref-3]
-
-### Critical Perspective
-
-Both period reviews were favourable: Macworld's Campos called it "a job very well done"[^ref-3], and GameSpot's Soete scored it 7 out of 10[^ref-5]. Soete felt existing Hoyle owners might not find much reason to upgrade, but called the CD "a good value if you don't already own a collection of these games for the PC"[^ref-5].
-
-Reviewing a later edition in 2002, GameSpot's Gord Goble observed that Hoyle Board Games 2002 "was almost a dead ringer for Hoyle Board Games 2001," and that the newer package "may only appeal to players who are unfamiliar with any of the previous editions"[^ref-10].
 
 ## Downloads
 
@@ -220,6 +177,7 @@ Reviewing a later edition in 2002, GameSpot's Gord Goble observed that Hoyle Boa
 
 ## See Also
 
+- [[Hoyle Series]] - Series overview
 - [[2000 - Hoyle Solitaire and Mahjong Tiles|← Previous: Hoyle Solitaire and Mahjong Tiles]]
 - [[2001 - Hoyle Card Games 2002|→ Next: Hoyle Card Games 2002]]
 
@@ -280,7 +238,6 @@ Reviewing a later edition in 2002, GameSpot's Gord Goble observed that Hoyle Boa
 [^ref-6]: [IGN – Hoyle Board Games 2001](https://www.ign.com/games/hoyle-board-games-2001) – release date, game list, developer, publisher
 [^ref-7]: [Macintosh Repository – Hoyle Board Games 2001](https://www.macintoshrepository.org/5852-hoyle-board-games-2001) – technical specifications, game list, localization, avatar features
 [^ref-8]: [MobyGames – Screenshots](https://www.mobygames.com/game/windows/hoyle-board-games-2001/screenshots) – game features, opponent biographies, tile sets
-[^ref-9]: [MobyGames – Hoyle Card Games](https://www.mobygames.com/game/72768/hoyle-card-games/) – cross-product avatar compatibility
 [^ref-10]: [GameSpot Review by Gord Goble (October 2002)](https://www.gamespot.com/reviews/hoyle-board-games-review/1900-2895435/) – review of the later (2003) edition; score 7.5/10, comparison with 2001/2002 editions, PDA versions
 [^ref-11]: [MobyGames – Reviews](https://www.mobygames.com/game/31043/hoyle-board-games-2001/reviews/) – aggregate ratings
 [^ref-12]: [My Abandonware – Hoyle Board Games 2001](https://www.myabandonware.com/game/hoyle-board-games-2001-dk0) – user ratings (about 4.3/5), technical issues, compatibility notes
@@ -301,9 +258,12 @@ Reviewing a later edition in 2002, GameSpot's Gord Goble observed that Hoyle Boa
 [^ref-30]: [Sierra – Hoyle Board Games 2000 product page (Wayback, Nov 2, 2000)](https://web.archive.org/web/20001102131706/http://sierra.com:80/attractions/hoyle/product/standard/0,3217,boardgames,00.html) – previous edition: fourteen games, including Zen Bones
 [^ref-31]: [MobyGames – Hoyle Board Games 2001 credits (Windows)](https://www.mobygames.com/game/31043/hoyle-board-games-2001/credits/windows/) – voice actors
 [^ref-32]: [Sierra Chest – Hoyle Board Games 4, music (Wayback)](https://web.archive.org/web/20230602224825/https://sierrachest.com/index.php?a=games&id=582&title=hoyle-board-games-4&fld=music) – new menu theme and Placer Racer song
-[^ref-33]: [Sierra – Hoyle Board Games page (Wayback, Oct 19, 2000)](https://web.archive.org/web/20001019012437/http://www.hoylegames.com:80/hoyleboard_board.html) – Windows and Macintosh requirements, sixteen games
+[^ref-33]: [Sierra – Hoyle Board Games page (Wayback, Oct 19, 2000)](https://web.archive.org/web/20001019012437/http://www.hoylegames.com:80/hoyleboard_board.html) – Windows and Macintosh requirements, "cast of 10 animated characters"
 [^ref-34]: [US Copyright Office – Public Records](https://publicrecords.copyright.gov/) – PA0000953940, "Hoyle board games.", first published September 30, 2000
 [^ref-35]: [Sierra Chest – Hoyle Board Games 4 (Wayback)](https://web.archive.org/web/20241010130738/https://sierrachest.com/index.php?a=games&id=582&title=hoyle-board-games-4&fld=general) – first release 2000-10-03
 [^ref-36]: [hoylegames.com front page (Wayback, Dec 4, 2000)](https://web.archive.org/web/20001204042900/http://www.hoylegames.com/) – post of 10/03/00: new Word, Card, Board and Casino games available to buy online
 [^ref-37]: [Sierra Chest – Hoyle Board Games 4, packaging (Wayback)](https://web.archive.org/web/20230602215359/https://sierrachest.com/index.php?a=games&id=582&title=hoyle-board-games-4&fld=box) – "PC/Mac CD-ROM, US, version 1.0.0.0"
 [^ref-38]: [Sierra online shop (Wayback, July 9, 2001)](https://web.archive.org/web/20010709055942/http://shop.sierra.com/OMBasketDetail.process?OMAction=AddToBasket&RestartFlow=t&OMLineMerchantId=1&OMQuantity=1&SKU=70988) – US$29.95
+[^ref-39]: [Sierra Chest – Hoyle Board Games 3 (Wayback)](https://web.archive.org/web/20201028025013/http://sierrachest.com/index.php?a=games&id=798&title=hoyle-board-games-3&fld=general) – first release 1999
+[^ref-40]: [Sierra Chest – Hoyle Board Games 2 (Wayback)](https://web.archive.org/web/20210417055505/http://sierrachest.com/index.php?a=games&id=663&title=hoyle-board-games-2&fld=general) – 1998; "includes all 10 games from Classic Board Games and adds four new games"
+[^ref-41]: [Redump – Hoyle Board Games 4 disc record](http://redump.org/disc/28786/) – version 1.0.0.0; volume modified 2000-09-06
