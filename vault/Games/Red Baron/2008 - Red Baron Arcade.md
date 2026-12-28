@@ -10,7 +10,7 @@ series: Red Baron
 engine: Stainless™ Software Engine Technology
 protagonist: Unnamed WWI Pilot
 sierra_lineage: Sierra Published
-last_updated: '2026-12-22'
+last_updated: '2026-12-28'
 description: Red Baron Arcade is an arcade-style World War I flight combat game developed
   by Stainless Games Ltd. and published by Sierra Entertainment, released for Windows in
   February 2008 and on the PlayStation Network in March 2009.
@@ -18,15 +18,15 @@ tags: [2000s, red-baron, sierra, simulation]
 ---
 # Red Baron Arcade
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
 Red Baron Arcade is an arcade-style World War I flight combat game developed by Stainless Games Ltd. and published by Sierra Entertainment ([[Sierra On-Line|Sierra]]) in 2008[^ref-1]. Unlike the original Red Baron flight simulator developed by [[Dynamix]] in 1990, it offers "Fast paced, arcade-style, dog-fighting action"[^ref-1]. IGN's Sam Bishop opened his PlayStation 3 review by imagining the game's intro as a taunt aimed at "one of the greatest franchises in PC history"[^ref-7]; this arcade reimagining was a budget title, and Gas Bandit Gaming noted that its choice of "arcade" or "simulation" controls lets it "appeal to both the casual gamer and the flight sim enthusiast"[^ref-3].
 
-The official description reproduced by MobyGames advertises 20 historic WWI planes and "over 36 varied levels" of battles against "huge zeppelins, powerful battleships and authentic WWI aircraft"[^ref-1], and a 2008 Shacknews preview reported that the PlayStation 3 version would "sport 36 single-player missions"[^ref-20]. Players progress through missions set during the First World War, earning the right to fly increasingly capable aircraft as they rise through the ranks toward becoming the "Ace" in the Red Baron's squadron[^ref-4]. The game supports up to 8 players in online multiplayer through GameSpy, offering competitive dogfighting matches alongside its single-player campaign[^ref-1].
+The two versions differ. Developer Stainless Games advertised 21 aircraft and 24 single-player missions on PC, and 22 aircraft and 36 missions on PlayStation 3[^ref-31]. Players progress through missions set during the First World War, earning the right to fly increasingly capable aircraft as they rise through the ranks toward becoming the "Ace" in the Red Baron's squadron[^ref-4]. Up to eight players could fight online[^ref-1]; the PC version used GameSpy, whose servers have since been taken down[^ref-32].
 
-The PC version was released on February 19, 2008[^ref-1]. The PlayStation 3 version had a more troubled path: GamesRadar+ reported that it was "penciled in for a release last year" before it "disappeared into the ether after Activision swallowed the whole of Sierra"[^ref-6], and IGN noted that its release slid almost six months beyond the date originally planned after its September 2008 preview[^ref-7]. It reached the PlayStation Network in March 2009[^ref-16][^ref-22]. Critical reception was sharply divided between platforms, with the PC version receiving moderate scores while the PlayStation 3 version was savaged; IGN called it possibly "the worst $10 you can spend on the PSN right now"[^ref-7].
+The PC version was released in North America on February 19, 2008[^ref-1][^ref-31]. The PlayStation 3 version had a more troubled path: GamesRadar+ reported that it was "penciled in for a release last year" before it "disappeared into the ether after Activision swallowed the whole of Sierra"[^ref-6], and IGN noted that its release slid almost six months beyond the date originally planned after its September 2008 preview[^ref-7]. It reached the PlayStation Network in March 2009 in North America[^ref-16][^ref-22] and on July 2, 2009 in Europe[^ref-33]. English-language reviews were middling for the PC version and scathing for the PlayStation 3 one; IGN called it possibly "the worst $10 you can spend on the PSN right now"[^ref-7].
 
 > [!info]- Game Info
 > **Developer:** Stainless Games Ltd.[^ref-1]
@@ -43,7 +43,7 @@ The PC version was released on February 19, 2008[^ref-1]. The PlayStation 3 vers
 
 Red Baron Arcade places players in the cockpit of a pilot serving in the Imperial German Army Air Service beginning in 1915[^ref-8]. The narrative follows the player's journey from novice aviator to ace, chronicling their rise through the ranks of Germany's aerial forces during the Great War. Gas Bandit Gaming noted that the game is "naked of cut scenes, voices, complex mission structure and other high dollar features"[^ref-3].
 
-The campaign structure pits players against increasingly dangerous opposition, including encounters with famous historical aces. Retail marketing promised 30 complete missions, including boss encounters "with famous enemy aces like Eddie Rickenbacker"[^ref-9], although the PC version reviewed by Gas Bandit Gaming has 23 single-player missions[^ref-3][^ref-8]. These climactic battles serve as milestone challenges that test players' mastery of aerial combat before advancing to more difficult stages of the war.
+The campaign structure pits players against increasingly dangerous opposition, including encounters with famous historical aces. Retail marketing promised 30 complete missions, including boss encounters "with famous enemy aces like Eddie Rickenbacker"[^ref-9], although Stainless advertised 24[^ref-31] and Gas Bandit Gaming and Sierra Chest count 23[^ref-3][^ref-8]. These climactic battles serve as milestone challenges that test players' mastery of aerial combat before advancing to more difficult stages of the war.
 
 Players must contend with enemy biplanes, massive zeppelins, powerful battleships, and ground structures[^ref-1][^ref-2] as they work toward becoming the "Ace" of the Red Baron's squadron[^ref-4]. Sierra Chest's list of the 23 missions runs from balloon strafing in the tutorial through bomber intercepts and escort missions such as "Zeppelin Escort" and "Bomber Escort" to all-out dogfights such as "Overwhelming Odds"[^ref-8].
 
@@ -57,9 +57,9 @@ The heads-up display provides targeting brackets around enemy aircraft to assist
 
 ### Structure and Progression
 
-The single-player campaign comprises 23 missions in the PC version[^ref-3][^ref-8], while the official description for the PlayStation 3 release and a 2008 Shacknews preview both give 36 single-player missions[^ref-1][^ref-20]. Missions are structured around specific objectives that players must complete to advance, though the lack of a checkpoint system meant that failure required restarting entire missions[^ref-2]. IGN objected to this, concluding that the game "is built on the die-until-you-get-lucky approach, which simply isn't good design"[^ref-2]. Gas Bandit Gaming disagreed: because "a single click starts the mission again" and missions rarely last more than 20 minutes, "it isn't overly punishing"[^ref-3].
+The PC campaign has 23 missions by reviewers' counts, or 24 according to Stainless[^ref-3][^ref-8][^ref-31]; the PlayStation 3 version has 36[^ref-1][^ref-20][^ref-31]. Missions are structured around specific objectives that players must complete to advance, though the lack of a checkpoint system meant that failure required restarting entire missions[^ref-2]. IGN objected to this, concluding that the game "is built on the die-until-you-get-lucky approach, which simply isn't good design"[^ref-2]. Gas Bandit Gaming disagreed: because "a single click starts the mission again" and missions rarely last more than 20 minutes, "it isn't overly punishing"[^ref-3].
 
-Progression through the campaign unlocks access to new aircraft, with 8 different planes available to earn through gameplay[^ref-3]. The starting Albatross D.III is described as a slow plane that does little damage and has little energy, but is the toughest of all planes; the Fokker Eindecker is the first plane unlocked, on completing the tutorial mission[^ref-8]. Marketing material is inconsistent on the total aircraft count: the official description advertises 20 WWI planes[^ref-1], while the Amazon retail listing advertises "21 detailed models of classic WWI Aircraft including the Sopwith Camel and the Baron's own Fokker"[^ref-9].
+Progression through the campaign unlocks access to new aircraft, with 8 different planes available to earn through gameplay[^ref-3]. The starting Albatross D.III is described as a slow plane that does little damage and has little energy, but is the toughest of all planes; the Fokker Eindecker is the first plane unlocked, on completing the tutorial mission[^ref-8]. Stainless gave 21 aircraft for the PC version and 22 for PlayStation 3[^ref-31], while the PlayStation Store description says 20[^ref-1].
 
 ### Combat Mechanics
 
@@ -73,15 +73,17 @@ Mission variety includes aerial combat against enemy fighters, bombing runs agai
 
 ### Contemporary Reviews
 
-Critics were harsher on the PlayStation 3 release than on the PC version. IGN's PC review awarded it 5.8 out of 10 and noting that while the core gameplay could be enjoyable, fundamental design decisions undermined the experience[^ref-2]. Jimmy Thang of IGN wrote that "Red Baron Arcade is built on the die-until-you-get-lucky approach, which simply isn't good design," criticizing the cheap artificial intelligence, lack of checkpoints, dated graphics with poor anti-aliasing, and empty multiplayer servers[^ref-2].
+Critics were harsher on the PlayStation 3 release than on the PC version. IGN's PC review awarded it 5.8 out of 10, noting that while the core gameplay could be enjoyable, fundamental design decisions undermined the experience[^ref-2]. Jimmy Thang of IGN wrote that "Red Baron Arcade is built on the die-until-you-get-lucky approach, which simply isn't good design," criticizing the cheap artificial intelligence, lack of checkpoints, dated graphics with poor anti-aliasing, and empty multiplayer servers[^ref-2].
 
 Independent reviewers offered more favorable assessments of the budget-priced PC release. Gas Bandit Gaming awarded the title a B+ grade, praising it as a surprisingly enjoyable budget game that offered "short, casual fun" for its $19.99 price point[^ref-3]. The reviewer emphasized the value proposition, noting that "sometimes the game market seems so choked with multi-year-in-development multimillion dollar budget ubergames that so often fall tragically short of expectations that it's often surprising when a budget title actually brings more fun to the table than many a "real" game"[^ref-3].
 
-The PlayStation 3 version received devastating criticism. IGN's Sam Bishop scored the PSN release 2 out of 10, calling it "a lifeless, joyless abomination of its namesake"[^ref-7]. Bishop's review condemned nearly every aspect of the port, from its "piss poor" graphics and water resembling "a flat sheet of cheaply bump-mapped stained glass" to its poor framerate despite low-quality visuals[^ref-7]. The review notably opened with the interpretation that the game's introduction—featuring a plane shooting holes through the Sierra logo—represented the message "F you, one of the greatest franchises in PC history, we're going to ruin all the good you did and wreck the nostalgia people still have for you in one fell swoop"[^ref-7].
+The PlayStation 3 version was panned in the English-language press. IGN's Sam Bishop scored the PSN release 2 out of 10, calling it "a lifeless, joyless abomination of its namesake"[^ref-7]. Bishop's review condemned nearly every aspect of the port, from its "piss poor" graphics and water resembling "a flat sheet of cheaply bump-mapped stained glass" to its poor framerate despite low-quality visuals[^ref-7]. The review notably opened with the interpretation that the game's introduction—featuring a plane shooting holes through the Sierra logo—represented the message "F you, one of the greatest franchises in PC history, we're going to ruin all the good you did and wreck the nostalgia people still have for you in one fell swoop"[^ref-7].
 
 GamesRadar+ scored the PlayStation 3 version 1.5 out of 5, describing Red Baron Arcade as "one of the most poorly presented PSN titles in recent memory" and offering "36 missions of face-melting monotony"[^ref-6]. The review advised readers that "If you need to know the quickest way to flush your money down the toilet, Red Baron Arcade is the answer"[^ref-6].
 
-User reviews presented a more varied picture. GameSpot user kzoneoo1 awarded the PC version 8 out of 10 in a December 2008 review titled "Simple Arcade, graphics a joy!"[^ref-10]. Amazon customer reviews averaged 3.8 out of 5 stars from four ratings, with individual opinions ranging from "good deal" to disappointment that "its not the old red baron"[^ref-9].
+Russia's *Strana Igr* was kinder, giving the PlayStation 3 version 3½ stars out of 5. Reviewer Alexey Kosozhikhin liked its short missions and motion controls, but thought success owed more to luck than to skill, called the graphics dated and regretted that trophies were not supported[^ref-34].
+
+User reviews presented a more varied picture. One GameSpot user gave the PC version 8 out of 10 in December 2008[^ref-10]. Amazon customer reviews averaged 3.8 out of 5 stars from four ratings, with individual opinions ranging from "good deal" to disappointment that "its not the old red baron"[^ref-9].
 
 ### Modern Assessment
 
@@ -93,7 +95,7 @@ MyAbandonware lists the game as abandonware and offers it as a free download[^re
 - **IGN (PS3):** 2/10[^ref-7]
 - **Amazon Customer Reviews:** 3.8/5 (4 ratings)[^ref-9]
 
-IGN reported that a planned Xbox 360 version never appeared: Sam Bishop wrote that the game "was originally planned for the 360 as well, but was canned," adding: "When the already clogged 360 Marketplace won't have your game, perhaps it's best left to a could-have-been"[^ref-7].
+IGN reported that a planned Xbox 360 version never appeared: Sam Bishop wrote that the game "was originally planned for the 360 as well, but was canned," adding: "When the already clogged 360 Marketplace won't have your game, perhaps it's best left to a could-have-been"[^ref-7]. The ESRB's rating entry lists Xbox 360 alongside Windows and PlayStation 3[^ref-35].
 
 ## Development
 
@@ -105,7 +107,7 @@ The project was handled by Stainless Games Ltd., a British studio based in Newpo
 
 ### Production
 
-The PC version shipped on February 19, 2008[^ref-1]. The PlayStation 3 version's release was then delayed: Shacknews reported on August 26, 2008 that it would be released as a downloadable game on September 18[^ref-20], and Engadget's September 8, 2008 hands-on said to expect it on the PlayStation Store "later this month"[^ref-21]. GamesRadar+ wrote in August 2009 that the game was "Originally penciled in for a release last year" but "disappeared into the ether after Activision swallowed the whole of Sierra," before it "crash-landed on the PSN store" six months later[^ref-6].
+In late 2007 Stainless called the game "Sierra Online's first PS3 title"[^ref-36]. The PC version shipped on February 19, 2008[^ref-1]. The PlayStation 3 version's release was then delayed: Shacknews reported on August 26, 2008 that it would be released as a downloadable game on September 18[^ref-20], and Engadget's September 8, 2008 hands-on said to expect it on the PlayStation Store "later this month"[^ref-21]. GamesRadar+ wrote in August 2009 that the game was "Originally penciled in for a release last year" but "disappeared into the ether after Activision swallowed the whole of Sierra," before it "crash-landed on the PSN store" six months later[^ref-6].
 
 IGN's Sam Bishop wrote that he had previewed the PlayStation 3 version "at the start of last September" and that "not a single thing has changed from that build"; the release slid "from what was originally going to be a few weeks after our preview all the way until now, almost six months later"[^ref-7]. MobyGames lists the PlayStation 3 download release as March 12, 2009[^ref-16]. On release day the PlayStation Blog said the game was "coming out today exclusively on the PlayStation Store" with a free demo, 20 WWI aircraft and online battles against "up to 7 other players" in Deathmatch, Team-Deathmatch and Capture the Flag[^ref-26]; Engadget reported the price as $9.99[^ref-25]. Engadget had reported in November 2008 that the game's fate was unclear after Activision's acquisition of Sierra[^ref-24], and Gamasutra later described it as a "poorly-received new game"[^ref-28].
 
@@ -148,9 +150,10 @@ Red Baron Arcade featured support for online multiplayer accommodating up to 8 s
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | — | February 19, 2008 | Windows | Initial PC release[^ref-1][^ref-16] |
-| — | June 30, 2008 | Windows | US release date listed by GameFAQs and Metacritic[^ref-4][^ref-15]; Gas Bandit Gaming's review, dated 2 April 2008, already shows the game on sale at Amazon[^ref-3] |
+| — | June 30, 2008 | Windows | US release date listed by GameFAQs and Metacritic[^ref-4][^ref-15]; Gas Bandit Gaming's review, dated 2 April 2008, already shows the game on sale at Amazon[^ref-3], and Stainless had announced it as available by early March[^ref-37] |
 | — | September 18, 2008 (planned; not released) | PlayStation 3 | Planned PSN date only: GameFAQs and HonestGamers list it, and Shacknews (26 August 2008) reported it as the planned date[^ref-4][^ref-13][^ref-20]. The game did not release then: Engadget reported on 13 November 2008 that its fate was unclear, quoting a contact who could not confirm cancellation but said "Sierra Online is no longer however, so they won't publish"[^ref-24]; Engadget's 12 March 2009 report said the game, "originally scheduled for a September release last year, mysteriously disappeared once Activision Blizzard acquired Sierra Games"[^ref-25]; IGN reports the release slid almost six months past its planned date[^ref-7] |
 | — | March 12, 2009 | PlayStation 3 | PSN download release (US), with a free demo and a $9.99 price[^ref-16][^ref-22][^ref-25][^ref-26]; IGN review published March 18, 2009[^ref-7] |
+| — | July 2, 2009 | PlayStation 3 | European release: free trial, with the full game unlocked for £6.29 or €7.99[^ref-33] |
 
 ### Technical Issues
 
@@ -197,6 +200,7 @@ Players made the same comparison. As one Amazon customer reviewer put it, "its n
 ## Purchase
 
 **Purchase / Digital Stores**
+- PlayStation 3: Sony's store data still listed the game in December 2026, at $9.99 in the US and £6.49 in the UK[^ref-38]. Sony says the PlayStation 3 store will close in most countries in July 2027[^ref-39].
 - As of November 2026, Red Baron Arcade has no Steam or GOG listing. Mad Otter Games' Red Baron Pack on Steam and GOG is a different product (the original Red Baron, Red Baron 3D and the Mission Builder)[^ref-30].
 
 ## Downloads
@@ -228,7 +232,7 @@ Players made the same comparison. As one Amazon customer reviewer put it, "its n
 [^ref-7]: [IGN – Red Baron Arcade Review (PS3)](https://www.ign.com/articles/2009/03/18/red-baron-arcade-review) – PS3 review score 2/10, technical criticisms, Xbox 360 cancellation
 [^ref-8]: [Sierra Chest – Red Baron Arcade Walkthrough](https://sierrachest.com/index.php?a=games&id=333&title=red-baron-arcade&fld=walkthrough&pid=100) – mission count, gameplay mechanics, aircraft descriptions
 [^ref-9]: [Amazon India – Red Baron Arcade](https://www.amazon.in/Sierra-72739-Red-Baron-Arcade/dp/B000VIHARM) – system requirements, marketing copy, customer reviews
-[^ref-10]: [GameSpot – Red Baron Arcade PC User Reviews (archived March 2012)](https://web.archive.org/web/20120313195114/http://www.gamespot.com:80/red-baron-arcade/user-reviews/platform/pc/) – kzoneoo1 review "Simple Arcade, graphics a joy!", user score 8.0, posted Dec 26, 2008
+[^ref-10]: [GameSpot – Red Baron Arcade PC User Reviews (archived March 2012)](https://web.archive.org/web/20120313195114/http://www.gamespot.com:80/red-baron-arcade/user-reviews/platform/pc/) – one user review, score 8.0, posted December 26, 2008
 [^ref-11]: [MyAbandonware – Red Baron: Arcade](https://www.myabandonware.com/game/red-baron-arcade-n5a) – abandonware status, basic metadata
 [^ref-12]: [Arcade Museum – Red Baron](https://www.arcade-museum.com/Videogame/red-baron) – the Atari arcade game Red Baron (dated 1980 here; Wikipedia gives May 1981; not Red Baron Arcade): description, Atari's Greatest Hits availability
 [^ref-13]: [Honest Gamers – Red Baron Arcade](http://www.honestgamers.com/61889/playstation-3/red-baron-arcade/game.html) – lists a 09/18/2008 NA PS3 date (consistent with the planned date IGN describes, "a few weeks after" its early-September 2008 preview; see ref-7, ref-16), developer confirmation
@@ -248,3 +252,12 @@ Players made the same comparison. As one Amazon customer reviewer put it, "its n
 [^ref-28]: [Gamasutra via Wayback (captured 2009-09-11)](https://web.archive.org/web/20090911223623/https://www.gamasutra.com/php-bin/news_index.php?story=25194) – "Earlier this year, Sierra released a poorly-received new game, Red Baron Arcade, to PlayStation 3 via PlayStation Network"
 [^ref-29]: [Wikipedia – Red Baron (1981 video game)](https://en.wikipedia.org/wiki/Red_Baron_(1981_video_game)) – Atari arcade game; infobox release May 1981
 [^ref-30]: [Steam – Red Baron Pack (app 263940)](https://store.steampowered.com/app/263940/) – Mad Otter Games collection of the original Red Baron, Red Baron 3D and the Mission Builder
+[^ref-31]: [Stainless Games – Red Baron Arcade (Wayback, January 2010)](https://web.archive.org/web/20100105220437/http://www.stainlessgames.com/games/go/55) – aircraft, missions and online modes for each version; PC version "available in North America only"
+[^ref-32]: [Sierra Chest – Red Baron Arcade, menus](https://sierrachest.com/index.php?a=games&id=333&title=red-baron-arcade&fld=walkthrough&pid=002) – online play through GameSpy no longer possible
+[^ref-33]: [PlayStation.Blog Europe – PlayStation Store update, July 2, 2009 (Wayback)](https://web.archive.org/web/20090705022517/http://blog.eu.playstation.com:80/2009/07/02/playstation-store-update/) – "Trial free – unlock key £6.29/€7.99"
+[^ref-34]: [Strana Igr no. 15 (288), 2009, p. 117, Internet Archive](https://archive.org/details/Game_Land_2009-15-288) – PlayStation 3 review by Alexey Kosozhikhin, in Russian: 3½ stars
+[^ref-35]: [ESRB – Red Baron Arcade](https://www.esrb.org/ratings/24594/red-baron-arcade/) – Teen; Windows PC, PlayStation 3, Xbox 360
+[^ref-36]: [Stainless Games – Red Baron (Wayback, December 2007)](https://web.archive.org/web/20071211153729/http://www.stainlessgames.com:80/games/go/55) – "Sierra Online's first PS3 title"
+[^ref-37]: [Stainless Games – news item (Wayback, March 11, 2008)](https://web.archive.org/web/20080311050820/http://www.stainlessgames.com:80/news/go/71) – "now available in North America"
+[^ref-38]: [PlayStation Store data – Red Baron Arcade, US](https://store.playstation.com/store/api/chihiro/00_09_000/tumbler/US/en/999/Red%20Baron?suggested_size=10&mode=game) – PlayStation 3, March 12, 2009, $9.99
+[^ref-39]: [PlayStation.Blog – An update on PlayStation Store for PS3 and PS Vita (July 1, 2026)](https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/) – closing dates

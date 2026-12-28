@@ -694,7 +694,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1997** — [[1997 - Red Baron II|Red Baron II]] — Last Updated: 2026-12-27
 - **1998** — [[1998 - Red Baron 3D|Red Baron 3D]] — Last Updated: 2026-12-27
 - **1999** — [[1999 - Curse You! Red Baron|Curse You! Red Baron]] — Last Updated: 2026-12-22
-- **2008** — [[2008 - Red Baron Arcade|Red Baron Arcade]] — Last Updated: 2026-12-22
+- **2008** — [[2008 - Red Baron Arcade|Red Baron Arcade]] — Last Updated: 2026-12-28
 
 ## Shivers
 
