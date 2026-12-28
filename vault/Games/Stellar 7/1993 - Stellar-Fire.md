@@ -7,28 +7,29 @@ publisher: Dynamix
 genre: Simulation
 platforms: [Sega CD]
 series: Stellar 7
-engine: Unknown/unnamed
+engine: Custom 3-D engine
 protagonist: Raven Pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-22'
-description: Stellar-Fire is a first-person hovercraft combat game in the Stellar 7 series, released by Dynamix for the Sega CD in late 1993. MobyGames credits Infinite Laser Dog as developer.
+last_updated: '2026-12-28'
+description: Stellar-Fire is a first-person hovercraft combat game in the Stellar 7 series, released by Dynamix for the Sega CD in late 1993. It was made by Infinite Laser Dog, a development team inside Dynamix.
 tags: [1990s, dynamix, sierra, simulation, stellar-7]
 ---
 # Stellar-Fire
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
-Stellar-Fire is a first-person hovercraft combat game in the Stellar 7 series, released for the Sega CD in late 1993; GamePro's February 1994 review listed it as "Available December"[^ref-18][^ref-16]. MobyGames credits Infinite Laser Dog as the developer and Dynamix as the publisher[^ref-2]. Period coverage presented it as a Dynamix production: Sierra's InterAction magazine called it "the first title Dynamix created especially for Sega CD," and both GamePro and Electronic Gaming Monthly credited the game to Dynamix[^ref-17][^ref-18][^ref-19]. The game continues the series' war against the Draxon, putting the player in the experimental Raven hovermorph as the last surviving pilot of an attack squadron[^ref-13][^ref-2].
+Stellar-Fire is a first-person hovercraft combat game in the Stellar 7 series, released for the Sega CD in late 1993; GamePro's February 1994 review listed it as "Available December"[^ref-18][^ref-16]. MobyGames credits Infinite Laser Dog as the developer and Dynamix as the publisher[^ref-2]. A 1993 signature by assistant designer Gregg Giles shows that Infinite Laser Dog was a development team within Dynamix[^ref-31]. Period coverage presented it as a Dynamix production: Sierra's InterAction magazine called it "the first title Dynamix created especially for Sega CD," and both GamePro and Electronic Gaming Monthly credited the game to Dynamix[^ref-17][^ref-18][^ref-19]. The game continues the series' war against the Draxon, putting the player in the experimental Raven hovermorph as the last surviving pilot of an attack squadron[^ref-13][^ref-2].
 
-Set in the year 2206, Stellar-Fire uses 3-D polygon graphics that run on the standard Sega CD hardware[^ref-16], a CD audio soundtrack, and a full-motion video introduction narrated by Star Trek: The Next Generation actor Michael Dorn[^ref-3]. Players cross the surfaces of five Draxon moons collecting Moon Crystals before fighting each moon's Guardian, then assault the Draxon homeworld of Arctura[^ref-13]. Reception was mixed: GamePro and Electronic Gaming Monthly praised the sound and the opening cinematic but found the shooting action thin, while Game Players and GameFan were warmer, and later reviewers have been harsher[^ref-18][^ref-19][^ref-20][^ref-22][^ref-3][^ref-10].
+Set in the year 2206, Stellar-Fire uses 3-D polygon graphics that run on the standard Sega CD hardware[^ref-16], a CD audio soundtrack, and a full-motion video introduction narrated by Star Trek: The Next Generation actor Michael Dorn[^ref-3]. Players cross the surfaces of five Draxon moons collecting Moon Crystals before fighting each moon's Guardian, then assault the Draxon homeworld of Arctura[^ref-13]. Reception was mixed: GamePro and Electronic Gaming Monthly praised the sound and the opening cinematic but found the shooting action thin, while Game Players and GameFan were warmer. Two British magazines, Sega Pro and Mega Power, scored it below 25%, and later reviewers have mostly been harsh too[^ref-18][^ref-19][^ref-20][^ref-22][^ref-30][^ref-32][^ref-3][^ref-10].
 
 > [!info]- Game Info
-> **Developer:** Infinite Laser Dog[^ref-2]
-> **Designer:** Unknown (John Garvin is credited as writer; Rhett Anderson and Randy Thompson were the lead programmers)[^ref-6][^ref-25]
+> **Developer:** Infinite Laser Dog, a team within [[Dynamix]][^ref-2][^ref-31]
+> **Designer:** Unknown (John Garvin wrote and directed; Gregg Giles was assistant designer)[^ref-33][^ref-31]
+> **Lead Programmers:** Rhett Anderson, Randy Thompson[^ref-25]
 > **Publisher:** [[Dynamix]][^ref-2]
-> **Engine:** Unknown/unnamed[^ref-7]
+> **Engine:** Custom 3-D engine by Rhett Anderson[^ref-25]
 > **Platforms:** Sega CD[^ref-2]
 > **Release Year:** 1993[^ref-2]
 > **Series:** Stellar 7
@@ -47,7 +48,7 @@ Each moon generates part of the shield around Arctura, so the player must defeat
 
 ### Interface and Controls
 
-Stellar-Fire is played from a first-person view inside the Raven's cockpit[^ref-2]. The manual's cockpit indicators include a radar (enemies in red, power-ups in yellow, obstacles in blue), a Crystal Compass that points to the next Moon Crystal, cannon and laser strength bars, a Fat Boy counter, shield status, an impact detector, score, lives remaining, and a Guardian Meter that appears during boss fights[^ref-13]. Sega-16's reviewer said he was "at a loss as to where to go" until he read the manual and understood the gauges[^ref-3].
+Stellar-Fire is played from a first-person view inside the Raven's cockpit[^ref-2]. The manual's cockpit indicators include a radar (enemies in red, power-ups in yellow, obstacles in blue), a Crystal Compass that points to the next Moon Crystal, cannon and laser strength bars, a Fat Boy counter, shield status, an impact detector, score, lives remaining, and a Guardian Meter that appears during boss fights[^ref-13]. Sega-16's reviewer was "at a loss as to where to go" until reading the manual[^ref-3].
 
 Button A fires the cannon (slower but stronger), button B the laser (faster but weaker), and button C the Fat Boy smart bomb; the D-pad's up and down set speed and its left and right turn the Raven[^ref-13]. Weapons fire only forward, and the Raven cannot strafe[^ref-8]. GamePro noted that the Raven "doesn't move quickly enough, nor does it go in reverse or spin sharply"[^ref-18]. Because of these limits, one 2024 reviewer fought bosses by "staying stationary in front of the boss, as far away as possible while it was visible," and moving only to dodge secondary attacks[^ref-8].
 
@@ -57,7 +58,7 @@ The game has six stages: five moons and Arctura itself[^ref-13][^ref-18]. On eac
 
 **Stages** (terrain from the manual's map). The manual begins the attack on Xarz Voor, says Mok Zoh generates the shield around Arctura and that Ta Eliab Vee generates the shield around Mok Zoh[^ref-13], and InterAction's moon guide lists Nibor-Fren, Ta Eliab Vee and Mok Zoh in that order, with Mok Zoh as "your last challenge before arriving on Arctura itself"[^ref-16]:
 
-- **Xarz Voor:** The outermost moon, where the attack begins
+- **Xarz Voor:** A rocky moon, the outermost, where the attack begins
 - **Zoreq:** Spire terrain
 - **Nibor-Fren:** An ice moon, where the Raven slides on the slick surface[^ref-16]
 - **Ta Eliab Vee:** A fire moon
@@ -72,7 +73,7 @@ When the Raven reaches each new moon, a spoken mission briefing introduces the m
 
 Each stage follows the radar's pointer to the next crystal while a steady stream of ground and air enemies attacks[^ref-8][^ref-2]. The landscape is effectively endless, but each moon looks the same throughout[^ref-9]. The manual lists power-ups for weapon strength, stacked cannon shells, double shots, 25 seeking shells, zig-zag lasers, extra Fat Boys, damage repair, and extra lives[^ref-13]. It also notes that some ground aliens, such as Zoreq's Gyrosled, leave Damage Repair power-ups when killed[^ref-13]. One player found the off-path power-up caches necessary only on Ta Eliab Vee and Arctura[^ref-8]. Without strong weapons, boss fights can take a long time to "whittle-down their life bars"[^ref-5].
 
-The manual lists three difficulty levels: easy, normal, and difficult. On easy, obstacles do no damage, aliens fire less often, and shield power-ups are more frequent. Difficult "reeks of absolute death and is intended only for the truly insane"[^ref-13]. The player starts with two extra lives and gets 3, 2 or 1 continues depending on difficulty[^ref-13]. Sega-16's reviewer complained that dying "anywhere on the stage" sends the player back to the start of that stage[^ref-3].
+The manual lists three difficulty levels: easy, normal, and difficult. On easy, obstacles do no damage, aliens fire less often, and shield power-ups are more frequent. Difficult "reeks of absolute death and is intended only for the truly insane"[^ref-13]. The player starts with two extra lives and gets 3, 2 or 1 continues depending on difficulty[^ref-13]. The German magazine MAN!AC complained that with neither passwords nor battery saves, the long game has to be finished in one sitting[^ref-34]. Sega-16's reviewer complained that dying "anywhere on the stage" sends the player back to the start of that stage[^ref-3].
 
 ## Reception
 
@@ -82,7 +83,15 @@ The manual lists three difficulty levels: easy, normal, and difficult. On easy, 
 
 **Electronic Gaming Monthly** (#55, p. 42, "Major Mike's Game Roundup") gave scores of 6, 7, 4, 4 and 6 from its five reviewers, calling it "a first-person perspective shooter that looks a little like Battlezone, but doesn't really hack it. The sounds are alright and the cinemas are dynamite, but they are so good that they make the game a real letdown."[^ref-19]
 
-**Video Games** (Germany, January 1994) is listed by MobyGames with a MobyRank of 63%. Its excerpt called the game "flotte Minimalgrafik mit viel Action und bärenstarker Rockmusik" (brisk minimal graphics with plenty of action and powerful rock music) with enemies that demand tactics, and said the action holds its interest for a long time. It added that, as on the 3DO, the intro promises far more than the game's graphics deliver, and concluded that action fans would be satisfied[^ref-27].
+**Video Games** (Germany, 2/94, p. 43) gave it 63%, with 56% for graphics, 76% for music and 45% for sound effects. The reviewer, "jb", called it "flotte Minimalgrafik mit viel Action und bärenstarker Rockmusik" (brisk minimal graphics with plenty of action and powerful rock music). As on the 3DO, the intro promised far more than the game's graphics could deliver, but within the limits of the Mega-CD the review judged it a success and thought action fans would be satisfied[^ref-27].
+
+**MAN!AC** (Germany, February 1994, p. 42) gave it 57%, with 43% for graphics and 62% for sound. It found the controls precise and the pace often fast, but the idea outdated: "Rasantes Polygon-Ballerspiel, das schnell langweilig wird" (a fast polygon shooter that soon gets boring)[^ref-34].
+
+**Joypad** (France, #27, January 1994, p. 154) reviewed the American import and gave it 64%. The reviewer, TSR, liked the intro and the music but called the game "ennuyeux à mourir" (deadly boring), and its headline was "Star Wing sans le talent!" (Star Wing without the talent)[^ref-35].
+
+**Mega Power** (UK, #7, February 1994, p. 65) gave it 24%, despite 84 for sound: "This deadly dull space shoot-'em-up is undoubtedly one of the worst Mega-CD releases to date. The blasting action is extremely repetitive and there's nothing very exciting to see as you travel laboriously around each moon."[^ref-32]
+
+**MegaZone** (Australia, #41, July 1994, p. 44) gave it 56%. Steven Miller praised the cinemas, voices and music but found the gameplay "in a word, dull" and the enemies "almost indistinguishable from each other". The review also describes the ending credits, in which mugshots of the programmers melt into one another[^ref-36].
 
 **Game Players** (#40, May 1994, p. 124, "Now Playing" capsule of its earlier review) gave it 82%, citing "lots of variety from planet to planet, a sneaky bunch of bosses and hot music." It added that "the game is hard and even the easy mode has enough enemies to keep you busy."[^ref-20]
 
@@ -100,7 +109,7 @@ Sierra's own **InterAction** magazine (Holiday 1993, p. 50) ran a promotional fe
 
 A 2002 GameFAQs user review called it "perhaps the coolest Sega CD game I've ever played." It scored graphics 6, sound 9, story 6 and concept 6, with a 7 overall, and wrote of the soundtrack: "if you love base [sic], you'll love this soundtrack"[^ref-9].
 
-Sega-16's 2009 review by Doug Jackson scored it 4 out of 10. It found the gameplay "too vague to make it last long enough" and wrote that "every objective is the same for each stage, and each one feels like a more difficult repeat of the last stage except with new backgrounds"[^ref-3]. The Video Game Critic gave it a grade of F in 2018: "Stellar-Fire does not live up to its name"[^ref-10]. A 2024 review on Blaqthourne's site rated it 4/10 ("I beat it on Easy, and nothing about it made me want to try the higher difficulties") and said that after enjoying Nova 9 he "had high hopes for this" but "it came well short of that"[^ref-8].
+Sega-16's 2009 review by Doug Jackson scored it 4 out of 10. It found the gameplay "too vague to make it last long enough" and wrote that "every objective is the same for each stage, and each one feels like a more difficult repeat of the last stage except with new backgrounds"[^ref-3]. The Video Game Critic gave it a grade of F in 2018: "Stellar-Fire does not live up to its name"[^ref-10]. A 2024 review on Blaqthourne's site rated it 4/10 ("I beat it on Easy, and nothing about it made me want to try the higher difficulties") and said that after Nova 9 the reviewer "had high hopes for this" but "it came well short of that"[^ref-8].
 
 A 2025 MobyGames user review, titled "Better Than the Reviews Would Have You Think," praised the "early polygon graphics" as "quite impressive back in 1993" and called it a "rockin' soundtrack that deserves more attention"[^ref-5]. A 2016 retail customer review said "the soundtracks on this game make it worth playing in my opinion"[^ref-11].
 
@@ -114,19 +123,24 @@ A 2025 MobyGames user review, titled "Better Than the Reviews Would Have You Thi
 
 Stellar-Fire belongs to the Stellar 7 series, which began with the 1983 Stellar 7 and continued through Arcticfox, the 1990 Stellar 7 remake, Nova 9: The Return of Gir Draxon and the 3DO game Stellar 7: Draxon's Revenge[^ref-12]. InterAction described it as "based on Damon Slye's classic space shooter Stellar 7"[^ref-17], and GamePro noted its "stellar heritage (it's based on an acclaimed PC game)"[^ref-18].
 
-MobyGames lists Infinite Laser Dog as developer and Dynamix as publisher, and Sega-16 and GameFAQs list the same split[^ref-2][^ref-3][^ref-9]. At the time, Sierra's InterAction called Stellar-Fire "the first title Dynamix created especially for Sega CD" and credited "the techno-wizards at Dynamix" and "the sensational artistic talents at Dynamix," while GamePro and EGM attributed the game to Dynamix[^ref-17][^ref-16][^ref-18][^ref-19]. The Sierra Chest also lists Dynamix as developer[^ref-7]. VideoGames magazine's February 1994 interview introduced Rhett Anderson and Randy Thompson as "the lead programmers of Stellar Fire"[^ref-25]. IMDb credits John Garvin as writer[^ref-6].
+MobyGames lists Infinite Laser Dog as developer and Dynamix as publisher, and Sega-16 and GameFAQs list the same split[^ref-2][^ref-3][^ref-9]. Infinite Laser Dog was a team inside Dynamix, not a separate company. In July 1993 Gregg Giles signed a newsgroup post as assistant designer of "Stellar Fire", "Infinite Laser Dog Development Team, Dynamix, Inc."[^ref-31] MAN!AC printed Infinite Laser Dog as developer and called Dynamix's programmers its makers[^ref-34]. At the time, Sierra's InterAction called Stellar-Fire "the first title Dynamix created especially for Sega CD" and credited "the techno-wizards at Dynamix" and "the sensational artistic talents at Dynamix," while GamePro and EGM attributed the game to Dynamix[^ref-17][^ref-16][^ref-18][^ref-19]. The Sierra Chest also lists Dynamix as developer[^ref-7]. VideoGames magazine's February 1994 interview introduced Rhett Anderson and Randy Thompson as "the lead programmers of Stellar Fire"[^ref-25]. IMDb credits John Garvin as writer[^ref-6]. Garvin's own biography calls it Garvin's "first full, original game as art director and writer" and "first opportunity to write and direct a game"[^ref-33].
+
+Sierra also planned a second version. InterAction's Summer 1993 issue said the game "will also be available on 3DO this Fall"[^ref-37]. No 3DO *Stellar-Fire* is known; the series' 3DO game was *[[1993 - Stellar 7 - Draxon's Revenge|Stellar 7: Draxon's Revenge]]*.
+
+The game was on sale by early December: a newsgroup post dated December 3, 1993 said it was "out"[^ref-38].
 
 ### Production
 
-InterAction emphasized that the game's 3-D polygon graphics needed no extra chip: "Stellar Fire, however, makes use of the hardware found inside every Sega CD console"[^ref-16]. The full-motion video introduction, which GamePro called a "great opening sequence," mixes footage of actors in a cockpit with computer-generated space battles[^ref-18][^ref-10]. DieHard GameFan's earlier preview called it "The SGI intro" and said it "lasts for nearly 5 minutes"; that preview covered a pre-release build with "only one level complete," and described the game as a "planet based, futuristic tank" shooter[^ref-24]. Michael Dorn, Worf on Star Trek: The Next Generation, narrates the opening cinematic[^ref-3][^ref-9]. A GameFAQs trivia note calls it "a bit part" that was "still promoted on the back of the box"[^ref-9].
+InterAction emphasized that the game's 3-D polygon graphics needed no extra chip: "Stellar Fire, however, makes use of the hardware found inside every Sega CD console"[^ref-16]. The full-motion video introduction, which GamePro called a "great opening sequence," mixes footage of actors in a cockpit with computer-generated space battles[^ref-18][^ref-10]. DieHard GameFan's earlier preview called it "The SGI intro" and said it "lasts for nearly 5 minutes"; that preview covered a pre-release build with "only one level complete," and described the game as a "planet based, futuristic tank" shooter[^ref-24]. Michael Dorn, Worf on Star Trek: The Next Generation, narrates the opening cinematic[^ref-3][^ref-9]. Garvin directed Dorn for the intro, a "first job directing Hollywood talent"[^ref-33]. A GameFAQs trivia note calls it "a bit part" that was "still promoted on the back of the box"[^ref-9].
 
-In a February 1994 VideoGames interview (p. 11), Rhett Anderson said the game "was designed from scratch," that he "designed and wrote the entire 3-D system," and that it did not use Dynamix's 3Space graphic system. He described the engine as "a 3-D system optimized for the 68000 and optimized for this game." He also said he was pulled off Stellar Fire for a time to help with The Adventures of Willy Beamish, which he called "the sacrificial lamb that let Randy and me call the shots on Stellar Fire"[^ref-25].
+In a February 1994 VideoGames interview (p. 11), Rhett Anderson said the game "was designed from scratch" and that "I designed and wrote the entire 3-D system", which did not use Dynamix's 3Space graphic system. Anderson described the engine as "a 3-D system optimized for the 68000 and optimized for this game." Anderson was also pulled off Stellar Fire for a time to help with The Adventures of Willy Beamish, which Anderson called "the sacrificial lamb that let Randy and me call the shots on Stellar Fire"[^ref-25].
 
 **Development Credits:**
 
 - **Team (MobyGames):** Randy Thompson, John Garvin, Rhett Anderson, Robert Kraft, Christopher Stevens, Tim Midkiff, Julie Anderson, Ken Rogers, Gregg Giles, Peter Lewis, Ron Clayborn, Damon Mitchell, David McClurg, Gerald Azenaro[^ref-21]
 - **Lead programmers:** Rhett Anderson and Randy Thompson (per VideoGames magazine, Feb 1994)[^ref-25]
-- **Writer:** John Garvin[^ref-6]
+- **Writer, Director and Art Director:** John Garvin[^ref-6][^ref-33]
+- **Assistant Designer:** Gregg Giles[^ref-31]
 - **Music and Sound:** Ken Rogers, Christopher Stevens. The Dynamix Wiki gives them this role; MobyGames lists both in the team[^ref-1][^ref-21]
 - **Narrator:** Michael Dorn[^ref-21][^ref-6]
 - **Cover illustration:** John Garvin, Peter Lewis[^ref-21]
@@ -134,7 +148,7 @@ In a February 1994 VideoGames interview (p. 11), Rhett Anderson said the game "w
 
 ### Technical Achievements
 
-The game runs on a custom 3-D engine written for it rather than Dynamix's 3Space system, which Rhett Anderson said was optimized for the 68000 processor[^ref-25]. For the vehicle preview screen, Tim Midkiff wrote a graphics converter that turns a VGA image into a Sega shadow/highlight-mode screen using his own palette selection routine, which Anderson said "does an unbelievable job"[^ref-25]. Randy Thompson said the game's full-motion video uses a lossless compression method, unlike the "lossy" compression of games such as Night Trap, and runs at 30 frames per second over a larger screen area than most other games' FMV[^ref-25].
+The game runs on a custom 3-D engine written for it rather than Dynamix's 3Space system, which Rhett Anderson said was optimized for the 68000 processor[^ref-25]. Sierra's own magazine had credited "Dynamix' celebrated 3Space animation" before release[^ref-37]. For the vehicle preview screen, Tim Midkiff wrote a graphics converter that turns a VGA image into a Sega shadow/highlight-mode screen using Midkiff's own palette selection routine, which Anderson said "does an unbelievable job"[^ref-25]. Randy Thompson said the game's full-motion video uses a lossless compression method, unlike the "lossy" compression of games such as Night Trap, and runs at 30 frames per second over a larger screen area than most other games' FMV[^ref-25].
 
 InterAction promoted the game's use of "3-D polygon technology to create a hyper-realistic 3-D environment" on stock Sega CD hardware[^ref-16]. A player review describes the graphics as simple 3-D geometric figures, often "different shade[s] of one color," and notes that "some enemies are simply wire frame (you can see right through them)"[^ref-9]. Sega-16 likewise found the enemies and bosses "done with simple wire frame builds and in limited colors"[^ref-3]. GamePro singled out the windshield cracks after collisions and the "splat" when a flying enemy hits the glass[^ref-18].
 
@@ -188,7 +202,7 @@ MobyGames lists only the original 1993 Sega CD release[^ref-2].
 
 ### Critical Perspective
 
-Reviewers of the day agreed on what Stellar-Fire did well, praising its sound and its opening cinematic, and on what it lacked: GamePro found "not enough action," and EGM said the cinemas "make the game a real letdown"[^ref-18][^ref-19]. Scores ranged from Sega Pro's 19% to VideoGames' 9 of 10, with EGM, GamePro and Game Players (82%) in between[^ref-30][^ref-29][^ref-19][^ref-18][^ref-20], and GameFan's E. Storm was also warm toward it[^ref-22]. Later reviews have been harsher, from Sega-16's 4/10 to The Video Game Critic's F, although some players still defend its polygon graphics and soundtrack[^ref-3][^ref-10][^ref-5].
+Reviewers of the day mostly agreed on what Stellar-Fire did well, praising its sound and its opening cinematic, and on what it lacked: GamePro found "not enough action," and EGM said the cinemas "make the game a real letdown"[^ref-18][^ref-19]. Scores ranged from Sega Pro's 19% and Mega Power's 24% to VideoGames' 9 of 10, with most others in between[^ref-30][^ref-32][^ref-29][^ref-19][^ref-18][^ref-20], and GameFan's E. Storm was also warm toward it[^ref-22]. Later reviews have mostly been harsh, from Sega-16's 4/10 to The Video Game Critic's F, although some players still defend its polygon graphics and soundtrack[^ref-3][^ref-10][^ref-5].
 
 ## Downloads
 
@@ -211,11 +225,11 @@ Reviewers of the day agreed on what Stellar-Fire did well, praising its sound an
 [^ref-2]: [MobyGames – Stellar-Fire](https://www.mobygames.com/game/27337/stellar-fire/) – developer/publisher credit, description, ratings, release
 [^ref-3]: [Sega-16 – Stellar Fire Review](https://www.sega-16.com/2009/05/stellar-fire/) – Doug Jackson, May 28, 2009; 4/10; FMV intro narrated by Michael Dorn
 [^ref-4]: [Retro Game Wiki – Stellar-Fire](https://retro-game.fandom.com/wiki/Stellar-Fire) – stage-skip cheat, Ta Eliab Vee power-up stash
-[^ref-5]: [MobyGames User Review – SegaReplay](https://www.mobygames.com/game/27337/stellar-fire/user-review/2766313/) – 2025 player review
+[^ref-5]: [MobyGames – Stellar-Fire user review](https://www.mobygames.com/game/27337/stellar-fire/user-review/2766313/) – 2025 player review
 [^ref-6]: [IMDB – Stellar-Fire](https://www.imdb.com/title/tt0402509/) – Writer: John Garvin; Michael Dorn as Narrator (voice)
 [^ref-7]: [Sierra Chest – Stellar Fire](https://sierrachest.com/index.php?a=games&id=558&title=stellar-fire&fld=general) – platform, genre, engine, developer listing
 [^ref-8]: [Blaqthourne Neocities – Stellar-Fire Review](https://blaqthourne.neocities.org/Stellar-Fire_SCD_review) – 2024 review, 4/10; controls, power-ups, boss tactics
-[^ref-9]: [GameFAQs User Review – vgp_roadkill](https://gamefaqs.gamespot.com/segacd/588003-stellar-fire/reviews/29914) – 2002 user review; page trivia note on Michael Dorn's narration
+[^ref-9]: [GameFAQs – Stellar-Fire user review](https://gamefaqs.gamespot.com/segacd/588003-stellar-fire/reviews/29914) – 2002 user review; page trivia note on Michael Dorn's narration
 [^ref-10]: [The Video Game Critic – Stellar-Fire](https://www.videogamecritic.com/segacdss.htm#rev5003) – Grade: F, posted 2018/7/1
 [^ref-11]: [Lukie Games – Stellar-Fire](https://www.lukiegames.com/stellar-fire-sega-cd-game) – customer review (2016)
 [^ref-12]: [Dynamix Wiki – Stellar 7 Series](https://dynamix.fandom.com/wiki/Stellar_7_(series)) – series overview, game list
@@ -231,7 +245,15 @@ Reviewers of the day agreed on what Stellar-Fire did well, praising its sound an
 [^ref-24]: [DieHard GameFan Vol. 1 #11, 1993 – Stellar-Fire preview](https://archive.org/details/diehard-gamefan-v1-n11/page/n38/mode/1up) – Talko; SGI intro of nearly 5 minutes; only one level complete at the time
 [^ref-25]: [VideoGames: The Ultimate Gaming Magazine #61, February 1994, p. 11 – "Come On Baby, Right My Fire"](https://archive.org/details/Video_Games_The_Ultimate_Gaming_Magazine_Issue_61_February_1994/page/n10/mode/1up) – Zach Meston and Mike Miles interview Rhett Anderson and Randy Thompson, lead programmers; custom 3-D engine (not 3Space), lossless 30 fps FMV, Tim Midkiff's graphics converter
 [^ref-26]: [Sega Visions, December/January 1994 (Issue 16), p. 59 – Stellar-Fire "Just Review It" preview](https://archive.org/details/Sega_Visions_Issue_16_December-January_1994/page/n60/mode/1up) – "NOT YET RATED"; "six moons and a planet"; five weapon types; Hot Hints
-[^ref-27]: [MobyGames – Stellar-Fire MobyRank, Wayback snapshot 2017-12-10](https://web.archive.org/web/20171210044256/http://www.mobygames.com/game/sega-cd/stellar-fire/mobyrank) – lists Video Games (Germany), Jan 1994, 63%, with a German-language excerpt
+[^ref-27]: [Video Games (Germany) 2/94, p. 43, Internet Archive](https://archive.org/details/video-games-de-1994-02/page/n40/mode/1up) – review by "jb", 63%
 [^ref-28]: [GOG Dreamlist – Stellar-Fire](https://www.gog.com/dreamlist/game/stellar-fire-1993) – community wishlist entry for the game
 [^ref-29]: [VideoGames: The Ultimate Gaming Magazine #62 (March 1994), p. 66 – Internet Archive](https://archive.org/details/Video_Games_The_Ultimate_Gaming_Magazine_Issue_62_March_1994/page/n63/mode/1up) – Zach Meston review: overall 9 ("Great"), Graphics 8, Sound/Music 9, Playability 9, Bang for the Buck 8; $59.95
 [^ref-30]: [Sega Pro #29 (March 1994) – Internet Archive](https://archive.org/details/sega-pro-29/page/n54/mode/1up) – Mark "Raven" Hill review: Proscore 19%; Graphics 59%, Sound 62%, Gameplay 17%, Challenge 13%; panel Pete 2/10, Colin 3/10, Simon 6/10; £49.99
+[^ref-31]: [comp.sys.atari.st newsgroup archive, June–September 1993, Internet Archive](https://archive.org/details/comp_sys_atari_st_1993_06_1993_09) – Gregg Giles's signature, July 4, 1993: "Assistant Designer, 'Stellar Fire'", "Infinite Laser Dog Development Team", "Dynamix, Inc."
+[^ref-32]: [Mega Power #7 (February 1994), pp. 64-65, Internet Archive](https://archive.org/details/mega-power-uk-07/page/n63/mode/1up) – 24%, £49.99
+[^ref-33]: [John Garvin – Biography](https://www.johngarvin.com/biography.php) – writer, director and art director of Stellar-Fire; directed Michael Dorn
+[^ref-34]: [MAN!AC (Germany), February 1994, p. 42, Internet Archive](https://archive.org/details/MANIAC.N004.1994.02-DURiAN/page/n41/mode/1up) – 57%; "Entwickler: Infinite Laser Dog"
+[^ref-35]: [Joypad #27 (January 1994), p. 154, Internet Archive](https://archive.org/details/joypad-027-janvier-1994/page/n147/mode/1up) – import review by TSR, 64%
+[^ref-36]: [MegaZone #41 (July 1994), p. 44, Internet Archive](https://archive.org/details/megazoneau41/page/n43/mode/1up) – Steven Miller, 56%
+[^ref-37]: [InterAction Magazine, Summer 1993 (Vol. VI No. 2), Internet Archive](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) – 3DO plan; "3Space animation"
+[^ref-38]: [rec.games.video.sega newsgroup, December 3, 1993](https://groups.google.com/g/rec.games.video.sega/c/ShP3uYuhgM4/m/Uk0p3j-SgzUJ) – post saying the game is out

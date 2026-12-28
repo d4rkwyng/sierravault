@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-26'
+last_updated: '2026-12-28'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -217,7 +217,7 @@ This section lists games published by Sierra On-Line and its subsidiaries.[^ref-
 - **1991** — [[1991 - Nova 9 - The Return of Gir Draxon|Nova 9]] — Notes: Stellar 7 sequel
 - **1990** — [[1990 - Stellar 7|Stellar 7]] — Notes: Tank action; published by Dynamix
 - **1993** — [[1993 - Stellar 7 - Draxon's Revenge|Stellar 7: Draxon's Revenge]] — Notes: 3DO version
-- **1993** — [[1993 - Stellar-Fire|Stellar-Fire]] — Notes: 3DO
+- **1993** — [[1993 - Stellar-Fire|Stellar-Fire]] — Notes: Sega CD (Dynamix label)
 
 #### Dynamix Flight Simulations
 - **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]] — Notes: Attack aircraft sim; published by Dynamix before Sierra's 1990 acquisition
