@@ -24,9 +24,9 @@ tags: [1980s, educational, hi-res-learning-series, sierra]
 
 Bop-A-Bet is an educational letter-recognition and alphabetization game for young children, originally released by Sunnyside Soft of Fresno, California, for the Apple II in 1982 and republished by Sierra On-Line in 1983 as part of its Hi-Res Learning series.[^ref-1][^ref-3][^ref-27][^ref-32][^ref-34] It was the second game written by [[Al Lowe]], who would later create the Leisure Suit Larry series; Lowe called it "my second game" when he auctioned his own copy in 2018.[^ref-2]
 
-The game is a maze game in which the player steers a boxing glove and "bops" letters in alphabetical order.[^ref-27] Softalk's February 1983 review called it "a learning game based on maze-chase game techniques" and argued that "Pac-Man style learning is probably more appropriate than McGuffey's readers in most households."[^ref-32] Retro365 likewise likens the maze to Pac-Man.[^ref-3] Wikipedia notes that the game's speed increases as the child becomes more proficient.[^ref-1] The setup screens let a parent change the time limit and the speed of the bopper.[^ref-27]
+The game is a maze game in which the player steers a boxing glove and "bops" letters in alphabetical order.[^ref-27] Softalk's February 1983 review called it "a learning game based on maze-chase game techniques" and argued that "Pac-Man style learning is probably more appropriate than McGuffey's readers in most households, even if the learning is then more subliminal and less conscious."[^ref-32] Retro365 likewise likens the maze to Pac-Man.[^ref-3] Wikipedia notes that the game's speed increases as the child becomes more proficient.[^ref-1]
 
-Only 200 copies of the original Sunnyside Soft version were made, and Al Lowe later described both that edition and the 1983 Sierra-boxed edition as extremely rare.[^ref-2] A King's Quest fan wiki lists it among Sierra's titles as "the cult classic".[^ref-6]
+Only 200 copies of the original Sunnyside Soft version were made, and Al Lowe later described both that edition and the 1983 Sierra-boxed edition as extremely rare.[^ref-2] Lowe's own list of his work labels it "The cult classic".[^ref-43]
 
 > [!info]- Game Info
 > **Developer:** Sunnyside Soft[^ref-1]
@@ -46,19 +46,19 @@ Only 200 copies of the original Sunnyside Soft version were made, and Al Lowe la
 
 As an educational game designed for young children, Bop-A-Bet has no narrative; MobyGames describes it as "an educational typing and letter-recognition game."[^ref-8] The player guides a boxing glove around a maze and learns alphabetical order through play rather than through a story.[^ref-27]
 
-Four letters appear on the screen at a time, and the player must choose them in alphabetical order. When a letter is bopped correctly it disappears and the next letter in the alphabet appears somewhere else on the screen.[^ref-8]
+The maze holds four letters at once. Bopping the right one removes it and brings the next letter of the alphabet into the maze.[^ref-8]
 
 ## Gameplay
 
 ### Interface and Controls
 
-The player steers the boxing glove with four keys and presses the space bar to bop a letter.[^ref-27] According to a transcription of the instruction manual, A moves the bopper up, Z moves it down, and the left and right arrow keys move it sideways; the keys can be reassigned at the start of the game. The bopper can only "bop" while moving left or right.[^ref-37] The Sierra edition's setup screen also offers a joystick.[^ref-40] The box was marked for ages 5 to 8, according to the box text quoted in Wikipedia's citations.[^ref-1]
+The player steers the boxing glove with four keys and presses the space bar to bop a letter.[^ref-27] According to a transcription of the instruction manual, A moves the bopper up, Z moves it down, and the left and right arrow keys move it sideways; the keys can be reassigned at the start of the game. The bopper can only "bop" while moving left or right.[^ref-37] The Sierra edition's setup screen also offers a joystick.[^ref-40][^ref-42]
 
 When the disk boots, a series of questions lets the player change the time limit, the speed of the bopper and the keys used, and choose upper- or lower-case letters.[^ref-27] The manual names three speeds (beginning, intermediate and advanced) and notes that the player may practice before starting a game.[^ref-37] Computer Gaming World's reviewer said this part "requires an older person who can read but once started, four and five year-olds will have no trouble."[^ref-27]
 
 ### Structure and Progression
 
-According to Computer Gaming World, "The object is to bop as many as you can within a time limit."[^ref-27] The player earns 10 points for each correct letter and loses 5 for a wrong one.[^ref-37][^ref-8] After reaching Z, the player enters a bonus mode in which punching bags can be bopped for 20 points each.[^ref-37][^ref-8] The time limit is set in minutes for the whole game.[^ref-37][^ref-40] At the end of each round, the manual says, "you get a star by your score. The game then recycles at a slightly faster speed."[^ref-37]
+According to Computer Gaming World, "The object is to bop as many as you can within a time limit."[^ref-27] The player earns 10 points for each correct letter and loses 5 for a wrong one.[^ref-37][^ref-8] Finishing the alphabet opens a bonus round with punching bags worth 20 points each.[^ref-37][^ref-8] The time limit is set in minutes for the whole game.[^ref-37][^ref-40] At the end of each round, the manual says, "you get a star by your score. The game then recycles at a slightly faster speed."[^ref-37]
 
 ### Puzzles and Mechanics
 
@@ -81,7 +81,7 @@ Family Computing's January 1984 software guide was much harsher on the Sierra ed
 Modern coverage of Bop-A-Bet focuses on its place in Al Lowe's career rather than on its gameplay. Retro365 and Jason Dyer's *Renga in Blue* blog both treat it as one of Sunnyside Soft's first two titles.[^ref-3][^ref-29]
 
 **Collector Market:**
-- **Original Sunnyside Soft copy #18:** Al Lowe's own copy, kept for 36 years, drew a winning bid of $10,200 on eBay in December 2018. Sierra Chest's coverage of the auction called it "a new record".[^ref-2]
+- **Original Sunnyside Soft copy #18:** Al Lowe's own copy, kept for 36 years, drew a winning bid of $10,200 on eBay in December 2018. Sierra Chest's coverage of the auction called it "a new record".[^ref-2] The collector behind Retro365 later wrote of having acquired it.[^ref-3]
 - **Sierra On-Line edition:** Lowe wrote that the 1983 Sierra-boxed version "is extremely rare. It was never a big seller".[^ref-2]
 
 ## Development
@@ -90,20 +90,20 @@ Modern coverage of Bop-A-Bet focuses on its place in Al Lowe's career rather tha
 
 Bop-A-Bet came out of a collaboration between two Fresno families, all four of them educators: Al and Margaret Lowe, and their neighbours Mike and Rae Lynn MacChesney.[^ref-3][^ref-27][^ref-29][^ref-33] Al Lowe described Sunnyside Soft as "the software company that I created along with my wife and the MacChesneys."[^ref-2] Retro365 writes that Lowe and MacChesney set out to use the computer as a teaching tool, mixing arcade play with basic lessons.[^ref-3] After attending the National Educational Computing Conference in summer 1982, Al Lowe was unimpressed by the educational software on offer, and the group founded Sunnyside Soft with Dragon's Keep and Bop-a-Bet as its first titles.[^ref-29] "I said to myself, 'I can do better than this,'" he told InfoWorld.[^ref-41]
 
-Al Lowe recalled: "My second game, I wrote it in my home office, before our new daughter took it away from me for her bedroom, relegating me to code in our laundry room."[^ref-2]
+Lowe recalled: "My second game, I wrote it in my home office".[^ref-2]
 
 ### Production
 
 Lowe programmed the game.[^ref-1][^ref-2] InfoWorld's January 1983 profile called Lowe the "head programmer", said Margaret Lowe "works on ideas for the games" and said Mike MacChesney "invents Apple graphics effects".[^ref-41] The back of the Sunnyside Soft box lists all four partners as the company's staff, without roles, and says the animation routines were made with Penguin Software's Graphics Magician.[^ref-39] Later databases differ. Wikipedia credits Margaret Lowe and Rae Lynn MacChesney with the design and Mike MacChesney with the art, while MobyGames credits all four as creators.[^ref-1][^ref-26] Pixelated Arcade gives "Design and Graphics by: Al Lowe" and "Concept by" Rae Lynn MacChesney, Michael MacChesney and Margaret Lowe.[^ref-36] Wikidata also lists Al Lowe as the developer.[^ref-15]
 
-The initial Sunnyside Soft release was small. Only 200 copies were made, and they were sold from the Lowes' home "for a few months in genuine zip-lock baggies," with the family's home address and telephone number on the packaging.[^ref-2]
+The initial Sunnyside Soft release was small. Only 200 copies were made, and they were sold from the Lowes' home "for a few months in genuine zip-lock baggies."[^ref-2]
 
 **Development Credits:**[^ref-26]
 - **Created by:** Al Lowe, Margaret Lowe, Michael MacChesney, Rae Lynn MacChesney
 
 ### Technical Achievements
 
-Bop-A-Bet ran on a 48K Apple II+ under Apple DOS 3.3 and was distributed on a 5.25-inch floppy disk.[^ref-2][^ref-10][^ref-27] The box billed it as "A HI-RES LEARNING GAME".[^ref-1] The disk was copy-protected; Computer Gaming World noted that pressing RESET rebooted the disk.[^ref-27]
+Bop-A-Bet ran on a 48K Apple II+ under Apple DOS 3.3 and was distributed on a 5.25-inch floppy disk.[^ref-2][^ref-10][^ref-27] Box text quoted in Wikipedia's citations bills it as "A HI-RES LEARNING GAME" for ages 5 to 8;[^ref-1] the Sunnyside Soft box instead says "An A-mazing Alphabet Game".[^ref-44] The disk was copy-protected; Computer Gaming World noted that pressing RESET rebooted the disk.[^ref-27]
 
 ### Technical Specifications
 
@@ -120,15 +120,14 @@ Bop-A-Bet ran on a 48K Apple II+ under Apple DOS 3.3 and was distributed on a 5.
 | Original | 1982 (autumn or December; accounts differ) | Sunnyside Soft | 200 copies sold in zip-lock bags[^ref-2]; listed by Softalk in February 1983 at $29.95, while the same issue's review prints $34.95[^ref-32]; Retro365 says "early autumn of 1982"[^ref-3], while InfoWorld (17 January 1983) says Sunnyside "last month released" its first two games[^ref-41] |
 | Sierra Release | 1983 | Sierra On-Line | Repackaged in Sierra boxes, Hi-Res Learning series, Apple II only[^ref-2][^ref-3][^ref-12]; Sierra product number SRL-021, with disk, manual and warranty card (per Pixelated Arcade's release data)[^ref-38]; advertised by Sierra in Softalk in August 1983[^ref-34]; listed at $27.95 in Softalk in December 1983[^ref-35] |
 
-Sierra On-Line acquired the Sunnyside Soft product line. Softalk's April 1983 news column reported that Sierra had "entered the educational software market, acquiring the rights to all the present and future educational software produced by Sunnyside Soft (Fresno, CA)", after the Lowes and MacChesneys said they did not want to give up more of their time as professional educators to software marketing.[^ref-33] Arcade Express (10 April 1983) reported that Ken Williams expected the three Sunnyside titles to "fit in very nicely with our plans to enter the home educational software market."[^ref-30] The acquisition eventually led to Al Lowe joining Sierra as a developer.[^ref-3]
+Sierra On-Line acquired the Sunnyside Soft product line. Softalk's April 1983 news column reported that Sierra had "entered the educational software market, acquiring the rights to all the present and future educational software produced by Sunnyside Soft (Fresno, CA)". It said the Lowes and MacChesneys had "approached them with the proposition," not wishing to give up more of their time as professional educators to software marketing.[^ref-33] Retro365 tells it the other way round, with the Williamses introducing themselves at the Applefest and making the offer.[^ref-3] Arcade Express (10 April 1983) reported that Ken Williams expected the three Sunnyside titles to "fit in very nicely with our plans to enter the home educational software market."[^ref-30] The acquisition eventually led to Al Lowe joining Sierra as a developer.[^ref-3]
 
 ### Technical Issues
 
-The main usability issue raised in the contemporary review was the setup questions, which a pre-reading child could not answer alone.[^ref-27] Computer Gaming World also noted that, as with two of the other games reviewed, pressing RESET rebooted the disk.[^ref-27]
+The main usability issue raised in the contemporary review was the setup questions, which a pre-reading child could not answer alone.[^ref-27]
 
 ### Easter Eggs and Trivia
 
-- Al Lowe kept his personal copy of the Sunnyside Soft release, numbered "18," for 36 years before auctioning it in 2018.[^ref-2]
 - Unlike the other two Sunnyside Soft titles, Bop-A-Bet was only released for the Apple II.[^ref-3]
 - At the San Francisco Applefest, Softalk photographed a young visitor playing Bop-A-Bet "under the tutelage of Margaret Lowe of Sunnyside Soft."[^ref-28]
 
@@ -140,7 +139,7 @@ All but one of the original 200 Sunnyside Soft copies sold.[^ref-2] The Sierra O
 
 Period sources differ on the price, and Softalk printed both figures in its February 1983 issue: $29.95 in its Home Education listing and $34.95 at the foot of its own review. Computer Gaming World and InfoWorld also gave $34.95.[^ref-27][^ref-32][^ref-41] Sierra's edition was $29.95 in Family Computing's January 1984 guide.[^ref-42] Softalk's December 1983 listing of Sierra's educational titles gave Bop-A-Bet at $27.95.[^ref-35]
 
-The game's main legacy is its connection to Al Lowe's career. Sunnyside Soft took a booth at the San Francisco Applefest in late 1982. *Renga in Blue* dates the show to early December, while Retro365 gives both November and December. Softalk's January 1983 show report pictured Margaret Lowe demonstrating Bop-A-Bet there.[^ref-3][^ref-28][^ref-29] There Ken and Roberta Williams met the Sunnyside Soft team, which led to Sierra acquiring the product line and eventually hiring Al Lowe.[^ref-3] Lowe went on to create the Leisure Suit Larry series.
+The game's main legacy is its connection to Al Lowe's career. Sunnyside Soft took a booth at the San Francisco Applefest in late 1982. *Renga in Blue* dates the show to early December, while Retro365 gives both November and December. Softalk's January 1983 show report pictured Margaret Lowe demonstrating Bop-A-Bet there.[^ref-3][^ref-28][^ref-29] Retro365 says Ken and Roberta Williams met the Sunnyside Soft team there, before Sierra acquired the product line and eventually hired Al Lowe.[^ref-3] Lowe went on to create the Leisure Suit Larry series.
 
 ### Collections
 
@@ -152,19 +151,13 @@ A list of Sierra products posted to the Sierra Gamers forum, which its poster sa
 
 The Sierra On-Line edition has been preserved on the Internet Archive. One copy was preserved by 4am in 2020, the first time the game had been preserved there. There is also a Woz-A-Day disk image.[^ref-25][^ref-31]
 
-### Fan Projects
-
-No fan projects or remakes have been documented.
-
 ### Related Publications
 
 The Sunnyside Soft package contained the game disk in an "Elephant Disk" sleeve, a parent's guide and a Sunnyside Soft registration card.[^ref-2] Sierra later repackaged the game in its own boxes.[^ref-2][^ref-3]
 
 ### Critical Perspective
 
-Bop-A-Bet sits at a turning point in Sierra's history. It is one of the small independent titles that Sierra bought in 1983 to enter the home educational market, and the deal brought Al Lowe into the company.[^ref-3][^ref-30][^ref-33] The game itself was modest in scope and sales, but its role in that story makes it historically significant.[^ref-2][^ref-3]
-
-The 2018 sale of Al Lowe's personal copy for $10,200 shows how much collectors value early, obscure titles from designers who later became famous.[^ref-2]
+Bop-A-Bet was one of the small independent titles that Sierra bought in 1983 to enter the home educational market, and the deal brought Al Lowe into the company.[^ref-3][^ref-30][^ref-33]
 
 ## Purchase
 
@@ -177,7 +170,6 @@ The 2018 sale of Al Lowe's personal copy for $10,200 shows how much collectors v
 
 **Download / Preservation**
 - [Internet Archive – Bop-A-Bet (Woz-A-Day collection)](https://archive.org/details/wozaday_Bop_A_Bet) – preserved Apple II disk image of the Sierra On-Line edition
-- [Sierra Chest – Box Scans](https://sierrachest.com/index.php?a=games&id=728&title=bop-a-bet&fld=box) – Sunnyside Soft packaging scans
 
 **Manuals & Extras**
 - [Pixelated Arcade – Instruction Manual](https://pixelatedarcade.com/games/bop-a-bet/documents/instruction-manual/700) – transcription of the Sunnyside Soft manual[^ref-37]
@@ -200,7 +192,6 @@ The 2018 sale of Al Lowe's personal copy for $10,200 shows how much collectors v
 [^ref-1]: [Wikipedia – Bop-A-Bet](https://en.wikipedia.org/wiki/Bop-A-Bet) – credits, publisher history, speed increasing with proficiency; its citations quote the box ("Ages 5 to 8", "A HI-RES LEARNING GAME") and InfoWorld 17 Jan 1983 ("last month released two educational games")
 [^ref-2]: [Sierra Chest – Bop-A-Bet news (Al Lowe's 2018 auction)](https://sierrachest.com/index.php?a=games&id=728&title=bop-a-bet&fld=news) – Al Lowe's listing text: "my second game", 200 copies, copy "18", zip-lock baggies, parent's guide, 48KB/DOS 3.3, winning bid $10,200
 [^ref-3]: [Retro365 – Bop-A-Bet, a new chapter](https://retro365.blog/2021/05/23/bits-from-my-personal-collection-bop-a-bet-al-lowes-second-game-kansasfest-san-francisco-november-1982/) – San Francisco Applefest, Sunnyside Soft history, Sierra acquisition, 1983 Hi-Res Learning reissue for Apple II only
-[^ref-6]: [King's Quest Omnipedia – Sierra](https://kingsquest.fandom.com/wiki/Sierra) – fan wiki list: "Bop-A-Bet (1983), the cult classic"
 [^ref-8]: [MobyGames – Bop-A-Bet](https://www.mobygames.com/game/122928/bop-a-bet/) – gameplay description: four letters on screen, 10 points per correct letter, −5 per mistake, punching-bag bonus after Z
 [^ref-10]: [MobyGames – Bop-A-Bet tech specs](https://www.mobygames.com/game/122928/bop-a-bet/specs/) — Apple DOS 3.3, 48 KB RAM, 5.25" floppy, 1 player
 [^ref-11]: [Sierra Gamers Forum – List of Sierra Products](https://www.sierragamers.com/forums/topic/list-of-sierra-products/) – forum post of a product list "produced at the time the Oakhurst offices were shut down"; lists Bop-A-Bet
@@ -224,3 +215,5 @@ The 2018 sale of Al Lowe's personal copy for $10,200 shows how much collectors v
 [^ref-40]: [MobyGames – Bop-A-Bet setup screen (Apple II)](https://cdn.mobygames.com/screenshots/11770916-bop-a-bet-apple-ii-game-setup.png) – "Keyboard or joystick?"; "Enter number of minutes per game"
 [^ref-41]: [InfoWorld, January 17, 1983 (Google Books)](https://books.google.com/books?id=AjAEAAAAMBAJ&pg=PA16) – p. 16, Scott Mace, "Neighbors form game-software firm": roles, release in December 1982, $34.95
 [^ref-42]: [Family Computing, January 1984 (Internet Archive)](https://archive.org/details/family-computing-05) – p. 136, Software Guide: Sierra edition, ratings, $29.95, "joystick optional"
+[^ref-43]: [Al Lowe – Disc-O-Graphy](https://allowe.com/al/disc-o-graphy.html) – "1982 Bop-A-Bet", with the comment "The cult classic"
+[^ref-44]: Sunnyside Soft box, front cover (1982) – "An A-mazing Alphabet Game"

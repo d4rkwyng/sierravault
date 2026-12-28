@@ -10,7 +10,7 @@ series: Hi-Res Learning
 engine: Dragon's Keep engine
 protagonist: Unnamed Child
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-28'
 description: Dragon's Keep is a children's educational adventure game by Al Lowe and
   friends, first sold by SunnySide Soft for the Apple II in 1982, re-released by Sierra
   On-Line in 1983 and ported to the Atari 8-bit and Commodore 64 in 1984.
@@ -18,7 +18,7 @@ tags: [1980s, adventure, al-lowe, hi-res-learning, sierra]
 ---
 # Dragon's Keep
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -108,7 +108,7 @@ The educational game was designed specifically for young children, reflecting th
 
 Electronic Games' March 1984 listing credits the Apple II game as "Programmed by Al Lowe, Written by Mike MacChesney" and describes 16 captive animals[^ref-23]; *Peelings II* credits it "by Al Lowe and Michael MacChesney"[^ref-24].
 
-The game was discovered at the San Francisco Applefest in late 1982, where it caught the attention of Sierra On-Line founders Ken and Roberta Williams at SunnySide's small booth[^ref-4][^ref-18]. *Softalk*'s report on the show pictured Margaret Lowe of Sunnyside Soft demonstrating the company's other title, Bop-A-Bet[^ref-17]. This discovery proved pivotal—not only would Sierra agree to rerelease Dragon's Keep, but it also launched Al Lowe's career in the game industry[^ref-4].
+By later accounts, Sierra On-Line founders Ken and Roberta Williams came across the game at SunnySide's small booth at the San Francisco Applefest in late 1982[^ref-4][^ref-18]. *Softalk* reported in April 1983 that the Lowes and MacChesneys had "approached them with the proposition" that Sierra take over the rights[^ref-34]. *Softalk*'s report on the show pictured Margaret Lowe of Sunnyside Soft demonstrating the company's other title, Bop-A-Bet[^ref-17]. Sierra re-released Dragon's Keep, and the deal launched Al Lowe's career in the game industry[^ref-4].
 
 It was agreed that Dragon's Keep would be rereleased by Sierra and also converted for the Commodore 64 and Atari 400/800, as well as for the IBM PC/PCjr with enhanced graphics[^ref-4].
 
@@ -268,3 +268,4 @@ It came during what a Gaming After 40 commenter called Sierra's intermediary sta
 [^ref-31]: [Adventure Classic Gaming – Al Lowe interview (Wayback, 3 February 2025)](https://web.archive.org/web/20250203002239/http://www.adventureclassicgaming.com/index.php/site/interviews/199/) – "I bought an Apple II in the very early days, about 1978-9… to further my work as a music teacher"; "I made three games and published them myself before I ever met Ken Williams"
 [^ref-32]: [Sierra Chest – Sunnyside Soft](https://sierrachest.com/index.php?a=devs&fld=general&id=151&title=sunnyside-soft) – Fresno, California studio; status "Absorbed by Sierra On-Line in 1982"
 [^ref-33]: [Data Driven Gamer – Games 380 & 381: Dragon's Keep & Troll's Tale (August 2023)](https://datadrivengamer.blogspot.com/2023/08/games-380-381-dragons-keep-trolls-tale.html) – GAB rating "Below average"; "a pretty unsubstantial and uninteresting adventure"
+[^ref-34]: [Softalk, April 1983 (Internet Archive)](https://archive.org/details/softalkv3n08apr1983) – p. 227, news item on Sierra acquiring the rights to Sunnyside Soft's educational software
