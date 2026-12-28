@@ -91,7 +91,7 @@ Home of the Underdogs, whose review appears on several download sites, calls the
 
 ### Origins
 
-The Ultimate Soccer Manager series was made by Impressions and distributed by Sierra from 1995 to 1999.[^ref-2] The games before this one were Ultimate Soccer Manager (1995), Ultimate Soccer Manager 2 (1996) and Ultimate Soccer Manager 98 (1998).[^ref-2][^ref-3]
+Impressions made the Ultimate Soccer Manager series, which ran from 1995 to 1999.[^ref-2] It published the first game itself; Sierra's purchase of the company was reported in September 1995,[^ref-46] and the later games carried Sierra's name.[^ref-2] The games before this one were Ultimate Soccer Manager (1995), Ultimate Soccer Manager 2 (1996) and Ultimate Soccer Manager 98 (1998).[^ref-2][^ref-3]
 
 ### Production
 
@@ -210,3 +210,4 @@ The UK PC CD-ROM chart in CVG's March 1999 issue shows "Ultimate Soccer: Add On"
 [^ref-43]: [CD-Action (Poland) 05/99, p.60 – "Ultimate Soccer Manager 98/99" (Internet Archive, 1999 issues)](https://archive.org/details/cda-12-99) – 5/10, explained as the average of 7 and 2
 [^ref-44]: [USM Online – series information (Wayback Machine, August 2001)](https://web.archive.org/web/20010803121957/http://usm.footymanager.net/info.html) – fan site quoting Sierra on USM 2000; series dropped in July 2000
 [^ref-45]: [PC Format, October 1999 (Internet Archive)](https://archive.org/details/pc-format-october-1999-issue-100) – issue 100, buyer's guide, pp. 198–199: "USM 98/99 Season", PCF 93, 86%
+[^ref-46]: [PC Gamer (US) #16 (September 1995), "Sierra acquires Impressions Software", p. 40](https://archive.org/details/pc-gamer-issue-16-september-1995/page/n41/mode/2up) – Sierra's acquisition of Impressions
