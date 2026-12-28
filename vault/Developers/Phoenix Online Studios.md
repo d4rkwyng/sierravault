@@ -6,11 +6,11 @@ defunct: null
 headquarters: "San Jose, California, USA"
 notable_games: ["The Silver Lining", "Cognition: An Erica Reed Thriller", "Moebius: Empire Rising", "Gabriel Knight: Sins of the Fathers 20th Anniversary Edition"]
 parent_company: null
-last_updated: "2026-12-07"
+last_updated: "2026-12-28"
 ---
 # Phoenix Online Studios
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -24,7 +24,7 @@ The studio's stated ambition was to do for Sierra what Telltale Games had done f
 
 Production of The Silver Lining began in October 2000. After a long stretch of limited progress, the team was reorganized in January 2002 under César Bittar, who had joined as one of the project's writers. He split the crew into art, design, audio, programming and public relations departments, and that team became Phoenix.[^ref-15] Bittar had found the volunteer project while searching the web for news of the cancelled King's Quest IX, and he holds a digital media degree. Richard Flores, a 3D animator with a film background, joined as art director. By 2004 about 70 people were working on the game, some of them up to four hours a day outside their regular jobs.[^ref-4] MobyGames dates the group's formation as Phoenix Freeware Online to 2004 and lists that name for 2004–2006.[^ref-3]
 
-In September 2005, soon after the team released its first trailer and announced a release date, Vivendi Universal sent a cease-and-desist. Phoenix halted work, and on 29 November 2005 Vivendi granted it a fan license on condition that "King's Quest" be removed from the title.[^ref-15] After Activision merged with Vivendi Games in 2008, it revoked that license and issued its own cease-and-desist. Gamasutra reported on 28 June 2010 that Activision had "at last given the go-ahead" to release the game for free.[^ref-31] The first episode was released on 10 July 2010.[^ref-4][^ref-15][^ref-29]
+In September 2005, soon after the team released its first trailer and announced a release date, Vivendi Universal sent a cease-and-desist. Phoenix halted work, and on 29 November 2005 Vivendi granted it a fan license on condition that "King's Quest" be removed from the title.[^ref-15] After Activision merged with Vivendi Games in 2008, it revoked that license and issued its own cease-and-desist.[^ref-15] On 28 February 2010 Phoenix told fans that Activision was "not interested in granting a non-commercial license" and that the project was closing down.[^ref-39] Four months later the decision was reversed: Gamasutra reported on 28 June 2010 that Activision had "at last given the go-ahead" to release the game for free.[^ref-31] The first episode was released on 10 July 2010.[^ref-4][^ref-15][^ref-29]
 
 ### Commercial Development Era
 
@@ -114,3 +114,4 @@ The Sierra Classic Gaming developer profile for Phoenix lists the last two title
 [^ref-36]: [Phoenix Online Studios blog – The Silver Lining Progress Report (Katie Hallahan, 31 January 2019)](https://www.postudios.com/blog/the-silver-lining-updates/) — "No, this isn't a release date announcement. It's a progress report!"
 [^ref-37]: [Phoenix Online Store – The Silver Lining - Episodes 1-4](https://store.postudios.com/products/the-silver-lining) — listed as "PC - $0.00" and "FREE"
 [^ref-38]: [Steam Developer Page – Phoenix Online Studios](https://store.steampowered.com/developer/PhoenixOnline) — lists Cornerstone: The Song of Tyrim, Apr 26, 2016
+[^ref-39]: [The Silver Lining – "To Our Fans", 28 February 2010 (Wayback Machine)](https://web.archive.org/web/20100309090054/http://www.tsl-game.com:80/) — "The Silver Lining project is closing down"
