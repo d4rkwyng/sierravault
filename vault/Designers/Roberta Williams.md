@@ -5,7 +5,7 @@ birth_year: 1953
 death_year: null
 notable_games: ["Mystery House", "King's Quest", "Phantasmagoria"]
 companies: ["On-Line Systems", "Sierra On-Line", "Cygnus Entertainment"]
-last_updated: "2026-12-28"
+last_updated: '2026-12-28'
 ---
 # Roberta Williams
 
@@ -33,7 +33,7 @@ Mystery House was released on May 5, 1980.[^ref-4] On-Line Systems advertised it
 
 Mystery House went on sale under a name Ken already used for consulting work, On-Line Systems.[^ref-25] Sources date the company to 1979 or to the game's release in May 1980.[^ref-19][^ref-4][^ref-5]
 
-The game's success let the couple relocate to the Sierra Nevada foothills near Yosemite in October 1980, and on December 1, 1980 they opened the company's first office in nearby Oakhurst.[^ref-4][^ref-39] The company was later renamed Sierra On-Line, after the nearby Sierra Nevada. MobyGames' biography gives 1982; HistoryLink connects the change with a new Oakhurst headquarters, planned in 1982 and opened in 1983.[^ref-39][^ref-4][^ref-41] See [[On-Line Systems]] for the fuller account.
+The game's success let the couple relocate to the Sierra Nevada foothills near Yosemite. *Softalk* reported the move in September 1980; HistoryLink dates it to October.[^ref-58][^ref-4] On December 1, 1980 they opened the company's first office in nearby Oakhurst.[^ref-4][^ref-39] In 1982 the company was renamed Sierra On-Line, after the nearby Sierra Nevada.[^ref-39][^ref-59] See [[On-Line Systems]] for the fuller account.
 
 Mystery House became Hi-Res Adventure #1; the numbered [[Hi-Res Adventures Series|series]] ran from #0 (Mission Asteroid) to #6 (The Dark Crystal).[^ref-15][^ref-40] IEEE Spectrum says that "between 1980 and 1982" the couple created [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|The Wizard and the Princess]], "the first adventure game with color graphics," and Time Zone.[^ref-5] The last of the series, The Dark Crystal, followed in 1983.[^ref-4] HistoryLink says The Wizard and the Princess was released in September 1980 and sold more than 60,000 copies.[^ref-4]
 
@@ -150,7 +150,6 @@ Roles follow her MobyGames credits.[^ref-15]
 [^ref-38]: [Wikipedia – Colossal Cave Adventure](https://en.wikipedia.org/wiki/Colossal_Cave_Adventure) — remake "released by Cygnus Entertainment as its first title on January 19, 2023"
 [^ref-39]: [MobyGames – Roberta Williams biography (Wayback, April 2023)](https://web.archive.org/web/20230414183118/https://www.mobygames.com/person/60/roberta-williams/) — "With Ken she founded On-Line Systems in 1980, later known as Sierra On-Line (1982)"; move to Coarsegold; first office at Oakhurst; "a series of six adventures called Hi-Res Adventures"
 [^ref-40]: [Wikipedia – Hi-Res Adventures](https://en.wikipedia.org/wiki/Hi-Res_Adventure) — "all seven graphic adventure games released by the company prior to the release of the company's landmark King's Quest", #0 to #6
-[^ref-41]: [HistoryLink – Sierra On-Line moves to Bellevue](https://www.historylink.org/File/20919) — 1983: company moved into its own building; "its name was changed to Sierra On-Line to reflect the location near the Sierra mountains"
 [^ref-42]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR, Wayback copy)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — Agreement and Plan of Merger with CUC International "dated as of February 19, 1996"; filed July 1, 1996, Item 1: "More than 600,000 copies of this product have been sold" (Phantasmagoria)
 [^ref-43]: [The Digital Antiquarian – The End of Sierra as We Knew It, Part 1: The Acquisition](https://www.filfre.net/2025/04/the-end-of-sierra-as-we-knew-it-part-1-the-acquisition/) — quotes the CUC announcement: "The transaction is valued at approximately $1.06 billion"
 [^ref-44]: [Creative Computing Vol. 11 No. 12, December 1985 (Internet Archive scan), Sierra advertisement](https://archive.org/details/creativecomputing-1985-12/page/n12/mode/1up) — "NEW! The Black Cauldron … Developed with Walt Disney Personal Computer Software Staff. For IBM PC/PCjr, $39.95"
@@ -167,3 +166,5 @@ Roles follow her MobyGames credits.[^ref-15]
 [^ref-55]: [Gamezebo (Wayback) – Legendary King's Quest designer Roberta Williams working on Facebook's Odd Manor](https://web.archive.org/web/20141230144906/http://www.gamezebo.com/2011/08/14/legendary-kings-quest-designer-roberta-williams-working-facebooks-odd-manor/) — Andrew Webster, August 14, 2011
 [^ref-56]: [1UP (Wayback) – CGW's Hall of Fame](https://web.archive.org/web/20110805051232/http://www.1up.com/do/feature?pager.offset=9&cId=3139081) — Roberta Williams listed under People
 [^ref-57]: [BackerKit – Legends of Adventure: The Story of Sierra On-Line](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure) — campaign page, ended August 6, 2024
+[^ref-58]: [Softalk, September 1980 (Internet Archive)](https://archive.org/details/softalkv1n01sep1980) — News item: "On-Line Systems has relocated" from Simi to Coarsegold
+[^ref-59]: [Softalk, December 1982, p. 280 (Internet Archive)](https://archive.org/details/softalkv3n04dec1982/page/n285/mode/1up) — Tradetalk item on why On-Line changed its name

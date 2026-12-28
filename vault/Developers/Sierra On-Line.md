@@ -6,11 +6,11 @@ defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 notable_games: ["King's Quest", "Space Quest", "Leisure Suit Larry"]
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-24'
+last_updated: '2026-12-28'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -24,7 +24,7 @@ Sierra was independent for seventeen years. CUC International bought it in 1996,
 
 Ken Williams, a Los Angeles programmer, and his wife Roberta founded the company as On-Line Systems in 1979, in Simi Valley, California.[^ref-9][^ref-7] Ken had come across text adventures on a remote mainframe. Roberta was soon "hooked on an early text-only, interactive game called Colossal Cave" and wanted to add graphics to the form.[^ref-7] She wrote Mystery House, and Ken wrote the code. Released by mail order in May 1980, it was the first computer adventure game to have graphics.[^ref-7][^ref-9] Roberta "stuffed disks into ziplock bags along with an instruction sheet run off at a copy shop."[^ref-15] Gale's company history gives more than 3,000 copies in the first six months.[^ref-7] Ken Williams recalled in 1995: "Our goal was to sell 10,000 copies. ... We wound up selling a LOT more than 10,000 copies."[^ref-57]
 
-More Hi-Res Adventures followed. The Wizard and the Princess sold more than 60,000 copies and offered color graphics.[^ref-7] Time Zone (1982) shipped on six double-sided floppy disks.[^ref-46] Ken Williams recalled that by August 1980 the company had moved near Yosemite.[^ref-57] HistoryLink says the family moved to Coarsegold in October 1980 and opened the company's first official headquarters in nearby Oakhurst on December 1, 1980;[^ref-63] Gale also places the company in Oakhurst that year.[^ref-7] It was renamed Sierra On-Line in 1982, after the nearby Sierra Nevada.[^ref-9][^ref-10] With the Mystery House profits, the Williamses moved to Oakhurst, California.[^ref-15] In 1983, at investors' urging, Sierra began making cartridges for early Atari game machines. Gale calls the result a "disaster" that forced Sierra to cut its staff from 120 to 30.[^ref-7]
+More Hi-Res Adventures followed. The Wizard and the Princess sold more than 60,000 copies and offered color graphics.[^ref-7] Time Zone (1982) shipped on six double-sided floppy disks.[^ref-46] *Softalk*'s September 1980 issue reported that the company had moved from Simi to Coarsegold, near Yosemite, and Ken Williams recalled the move as done by August.[^ref-70][^ref-57] HistoryLink dates the family's move to October and says they opened the company's first official headquarters in nearby Oakhurst on December 1, 1980;[^ref-63] Gale also places the company in Oakhurst that year.[^ref-7] It was renamed Sierra On-Line in 1982, after the nearby Sierra Nevada.[^ref-9][^ref-10] In 1983, at investors' urging, Sierra began making cartridges for early Atari game machines. Gale calls the result a "disaster" that forced Sierra to cut its staff from 120 to 30.[^ref-7]
 
 ### The Golden Age of Adventure Games
 
@@ -275,3 +275,4 @@ The Digital Antiquarian notes that after 1999, "surprisingly few of the prominen
 [^ref-67]: [CNN/Money - Vivendi cuts 40 percent of U.S. gaming workforce (Wayback, June 21, 2004)](https://web.archive.org/web/20050306231307/http://money.cnn.com/2004/06/21/technology/vugames/index.htm) — "The job cuts follow the May shutdown of a pair of longtime development studios. Papyrus Studios ... and Impressions Games ... were closed last month"
 [^ref-68]: [Adventure Classic Gaming – Interview with Roberta Williams (July 2006, Wayback)](https://web.archive.org/web/20130310053850/http://www.adventureclassicgaming.com/index.php/site/interviews/198/) — Phantasmagoria "sold more than a million copies in less than a year"
 [^ref-69]: [Sierra On-Line Announces Reorganization (press release, August 14, 2001; Stomped.com copy via Wayback)](https://web.archive.org/web/20011215113350/http://www.stomped.com/published/redwood997819940_1_1.html) — "In total, 97 positions will be eliminated with the closing of Dynamix, and another 148 will be eliminated in Sierra's Bellevue office"
+[^ref-70]: [Softalk, September 1980 (Internet Archive)](https://archive.org/details/softalkv1n01sep1980) — News item: "On-Line Systems has relocated" from Simi to Coarsegold

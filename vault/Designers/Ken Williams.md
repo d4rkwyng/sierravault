@@ -5,11 +5,11 @@ birth_year: 1954
 death_year: null
 notable_games: ["Mystery House", "The Wizard and the Princess", "Colossal Cave 3D Adventure"]
 companies: ["On-Line Systems", "Sierra On-Line", "CUC International", "Cygnus Entertainment"]
-last_updated: "2026-12-02"
+last_updated: '2026-12-28'
 ---
 # Ken Williams
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Williams took a computer programming course in college in 1973, then left colleg
 
 ### Sierra Years (1979–1997)
 
-Williams and Roberta founded On-Line Systems in 1979;[^ref-16] MobyGames' biography and Game Developer's 2005 interview give 1980.[^ref-13][^ref-1] "Immediately after starting Sierra we moved to Yosemite," Ken recalled.[^ref-17] The family moved to Coarsegold, near Yosemite National Park, in October 1980, and on December 1, 1980, the company opened its first office in nearby Oakhurst.[^ref-25] It was renamed Sierra On-Line in 1982;[^ref-25] Sierra's own 1990 timeline dates the move of its headquarters from Coarsegold to Oakhurst to April 1983.[^ref-26] Their first game, [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] (1980), is considered the first graphic adventure.[^ref-1][^ref-25] Williams was "Sierra's Chairman and CEO throughout the 18 year period from 1979 to 1996."[^ref-17] He described the division of labour in a 2022 interview: "I ran the company while she shipped all of her hits, but other than occasionally being involved in decisions that affected her products, I didn't really work directly with her."[^ref-6] Franchises developed under his supervision included [[1984 - King's Quest - Quest for the Crown|King's Quest]], [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry]], [[1986 - Space Quest - The Sarien Encounter|Space Quest]], Gabriel Knight, Laura Bow and Phantasmagoria.[^ref-1]
+Williams and Roberta founded On-Line Systems in 1979;[^ref-16] MobyGames' biography and Game Developer's 2005 interview give 1980.[^ref-13][^ref-1] "Immediately after starting Sierra we moved to Yosemite," Ken recalled.[^ref-17] *Softalk* reported in September 1980 that the company had moved to Coarsegold, near Yosemite National Park (HistoryLink says October),[^ref-33][^ref-25] and on December 1, 1980, the company opened its first office in nearby Oakhurst.[^ref-25] It was renamed Sierra On-Line in 1982;[^ref-34] Sierra's own 1990 timeline dates the move of its headquarters from Coarsegold to Oakhurst to April 1983.[^ref-26] Their first game, [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] (1980), is considered the first graphic adventure.[^ref-1][^ref-25] Williams was "Sierra's Chairman and CEO throughout the 18 year period from 1979 to 1996."[^ref-17] He described the division of labour in a 2022 interview: "I ran the company while she shipped all of her hits, but other than occasionally being involved in decisions that affected her products, I didn't really work directly with her."[^ref-6] Franchises developed under his supervision included [[1984 - King's Quest - Quest for the Crown|King's Quest]], [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry]], [[1986 - Space Quest - The Sarien Encounter|Space Quest]], Gabriel Knight, Laura Bow and Phantasmagoria.[^ref-1]
 
 Sierra took venture capital in the early 1980s. Williams wrote in his memoir: "Once we had accepted venture capital, it became like any other drug. No one stops after the first hit. ... We brought in a second round of venture capital."[^ref-7]
 
@@ -158,3 +158,5 @@ Credits follow MobyGames unless noted.[^ref-15]
 [^ref-30]: [Open Library – Not All Fairy Tales Have Happy Endings (ISBN 9781716727368)](https://openlibrary.org/isbn/9781716727368) — Lulu.com, paperback, 408 pages, July 24, 2020
 [^ref-31]: [Backerkit Update #56463 - "Project Update: Re-animating the History of Sierra On-Line!" (November 2026)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/56463) - producers licensed CNN archive footage, including early-1980s footage of Ken Williams
 [^ref-32]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) — "Sierra's acquisition closed on July 24, 1996"
+[^ref-33]: [Softalk, September 1980 (Internet Archive)](https://archive.org/details/softalkv1n01sep1980) — News item: "On-Line Systems has relocated" from Simi to Coarsegold
+[^ref-34]: [Softalk, December 1982, p. 280 (Internet Archive)](https://archive.org/details/softalkv3n04dec1982/page/n285/mode/1up) — Tradetalk item on why On-Line changed its name

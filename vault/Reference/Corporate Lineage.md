@@ -1,14 +1,14 @@
 ---
 title: "Corporate Lineage"
 type: reference
-last_updated: "2026-12-27"
+last_updated: '2026-12-28'
 description: "The acquisition chain that took Sierra On-Line from its 1979 founding to Microsoft's Xbox catalog, including dates, dollar amounts, and key executives."
 tags: [reference, sierra-history, acquisitions, corporate]
 ---
 
 # Corporate Lineage
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -28,13 +28,13 @@ The lineage breaks into seven eras:
 
 ## Era 1 — On-Line Systems (1979–1982)
 
-[[Ken Williams]] and [[Roberta Williams]] founded On-Line Systems in 1979 in Simi Valley, California[^ref-1][^ref-3] (MobyGames dates the On-Line Systems name from May 1980).[^ref-6] Ken had registered the company while planning a FORTRAN compiler for personal computers; he later recalled that the couple bought an Apple II for it.[^ref-3][^ref-39] Instead the company took off with Roberta's [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] in May 1980.[^ref-39] The family moved to Coarsegold in October 1980, and on December 1, 1980 the company opened its first office in nearby Oakhurst;[^ref-21] Sierra's own 1990 timeline instead dates the headquarters move from Coarsegold to Oakhurst to 1983.[^ref-39]
+[[Ken Williams]] and [[Roberta Williams]] founded On-Line Systems in 1979 in Simi Valley, California[^ref-1][^ref-3] (MobyGames dates the On-Line Systems name from May 1980).[^ref-6] Ken had registered the company while planning a FORTRAN compiler for personal computers; he later recalled that the couple bought an Apple II for it.[^ref-3][^ref-39] Instead the company took off with Roberta's [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] in May 1980.[^ref-39] *Softalk* reported in September 1980 that the company had moved to Coarsegold (HistoryLink says October),[^ref-84][^ref-21] and on December 1, 1980 it opened its first office in nearby Oakhurst;[^ref-21] Sierra's own 1990 timeline instead dates the headquarters move from Coarsegold to Oakhurst to 1983.[^ref-39]
 
 Early titles included [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|The Wizard and the Princess]], which sold more than sixty thousand copies,[^ref-6] as well as [[1981 - Threshold]] and [[1981 - Softporn Adventure]]. By 1983 the company had sales of $10 million, "making it one of the largest independent publishers of home-computer software",[^ref-21] and by early 1984 InfoWorld estimated it was the world's 12th-largest microcomputer software company.[^ref-1]
 
 ## Era 2 — Sierra On-Line, independent (1982–1996)
 
-In 1982 On-Line Systems was renamed **[[Sierra On-Line|Sierra On-Line, Inc.]]**, after the Sierra Nevada mountains near Oakhurst.[^ref-1][^ref-6] The video-game crash hit Sierra hard: on one day in April 1984 the company shrank "from a company of 120 employees to one of 40".[^ref-8] IBM had come to Sierra in 1983 for software for its new PCjr and funded the development of the AGI engine and the first game written with it, [[1984 - King's Quest - Quest for the Crown|King's Quest]] (1984).[^ref-8]
+In 1982 On-Line Systems was renamed **[[Sierra On-Line|Sierra On-Line, Inc.]]**, after the Sierra Nevada mountains near Oakhurst.[^ref-1][^ref-6][^ref-85] The video-game crash hit Sierra hard: on one day in April 1984 the company shrank "from a company of 120 employees to one of 40".[^ref-8] IBM had come to Sierra in 1983 for software for its new PCjr and funded the development of the AGI engine and the first game written with it, [[1984 - King's Quest - Quest for the Crown|King's Quest]] (1984).[^ref-8]
 
 Through the late 1980s and 1990s, Sierra established flagship adventure franchises (King's Quest, Space Quest, Police Quest, Leisure Suit Larry, Quest for Glory, Gabriel Knight, Laura Bow) and built a stable of acquired studios:
 
@@ -192,3 +192,5 @@ The current state of major Sierra-lineage IPs:
 [^ref-81]: [Rebellion — Empire Earth: Classic strategy series is now available on Steam](https://rebellion.com/empire-earth-classic-strategy-series-is-now-available-on-steam/) — May 26, 2026; "for the first time ever"
 [^ref-82]: [Wikipedia — Activision Blizzard](https://en.wikipedia.org/wiki/Activision_Blizzard) — 2013 share purchase from Vivendi, completed October 12, 2013
 [^ref-83]: [Race Sim Central — Vivendi Shuts Down Sierra, Papyrus](https://racesimcentral.net/vivendi-shuts-down-sierra-papyrus/) — repost of a CNN/Money report, June 21, 2004: "The job cuts follow the May shutdown" of Papyrus and Impressions
+[^ref-84]: [Softalk, September 1980 (Internet Archive)](https://archive.org/details/softalkv1n01sep1980) — News item: "On-Line Systems has relocated" from Simi to Coarsegold
+[^ref-85]: [Softalk, December 1982, p. 280 (Internet Archive)](https://archive.org/details/softalkv3n04dec1982/page/n285/mode/1up) — Tradetalk item on why On-Line changed its name
