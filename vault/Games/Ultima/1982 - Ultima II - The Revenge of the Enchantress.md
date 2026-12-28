@@ -11,7 +11,7 @@ series: Ultima
 engine: Custom (Assembly Language)
 protagonist: The Stranger
 sierra_lineage: Sierra Published
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 description: 'Ultima II: The Revenge of the Enchantress is a fantasy role-playing
   game created by Richard Garriott and released by Sierra On-Line for the Apple II
   in 1982. It is the only new main-series Ultima first published by Sierra.'
@@ -19,7 +19,7 @@ tags: [1980s, rpg, sierra, ultima]
 ---
 # Ultima II: The Revenge of the Enchantress
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -111,7 +111,7 @@ Garriott had written his first games in BASIC on his high school's teletype and 
 - **Atari ST Version:** [[Bob Heitman|Robert Heitman]][^ref-12]
 - **Macintosh Version:** [[Bob Heitman]][^ref-36]
 - **IBM PC Version:** Jay Sullivan[^ref-12]
-- **Commodore 64 Version:** credited to "bobbit"; the Ultima Codex names Bob Heitman,[^ref-43] while Hardcore Gaming 101 says the person is unknown[^ref-12]
+- **Commodore 64 Version:** Robert Bobbio, credited as "Bobbit"[^ref-43] (a handle Bobbio also used on [[1983 - Learning with Leeper|Learning with Leeper]]). The Ultima Codex instead gives Bob Heitman[^ref-47]
 
 ### Technical Achievements
 
@@ -284,6 +284,7 @@ Shay Addams's Official Book says the game "immediately established the state of 
 [^ref-40]: [Softalk, February 1983 (Internet Archive)](https://archive.org/details/softalkv3n06feb1983) – Fantasy 5: Ultima II second, a new entry
 [^ref-41]: [Softalk, May 1983 (Internet Archive)](https://archive.org/details/softalkv3n09may1983) – Fantasy 5: Ultima II second this month and last
 [^ref-42]: [Jimmy Maher, "Playing Ultima II, Part 2", The Digital Antiquarian (October 2012)](https://www.filfre.net/2012/10/playing-ultima-ii-part-2/) – Strength bug and Sierra's patch; later reputation
-[^ref-43]: [Ultima Codex Wiki – Computer ports of Ultima II](https://wiki.ultimacodex.com/wiki/Computer_ports_of_Ultima_II) – Commodore 64 port by Bob "Bobbit" Heitman
+[^ref-43]: [MobyGames – Ultima II credits (Commodore 64)](https://www.mobygames.com/game/880/ultima-ii-the-revenge-of-the-enchantress/credits/c64/) – "Translated to the Com 64 by Robert Bobbio (credited as Bobbit)"
 [^ref-45]: [Game Informer, "Trey Parker And Matt Stone Discuss South Park Video Games" (July 24, 2016)](https://gameinformer.com/b/news/archive/2016/07/24/trey-parker-and-matt-stone-discuss-south-park-video-games-during-sdcc-panel.aspx)
 [^ref-46]: [Ultima Codex Wiki – Ultima Trilogy I II III](https://wiki.ultimacodex.com/wiki/Ultima_Trilogy_I_II_III) – stand-in cover art
+[^ref-47]: [Ultima Codex Wiki – Computer ports of Ultima II](https://wiki.ultimacodex.com/wiki/Computer_ports_of_Ultima_II) – names Bob "Bobbit" Heitman for the Commodore 64 port

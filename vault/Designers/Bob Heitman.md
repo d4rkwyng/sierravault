@@ -5,15 +5,15 @@ birth_year: null
 death_year: null
 notable_games: ["King's Quest IV", "Space Quest III", "Manhunter: New York", "Ringworld: Revenge of the Patriarch", "Blue Force"]
 companies: ["Sierra On-Line", "Tsunami Media", "Triton Interactive", "Legend Entertainment"]
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 ---
 # Bob Heitman
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
-Robert Eric Heitman, known professionally as Bob Heitman, was one of Sierra On-Line's first employees and co-developed the company's SCI game engine.[^ref-1] A hobbyist account of reverse-engineering Sierra's earlier Adventure Game Interpreter (AGI) also names him among its designers,[^ref-7] and MobyGames credits him with the interpreter or development system on dozens of Sierra games from the mid-1980s into the early 1990s.[^ref-16] He directed the group that added the 256-color VGA extensions to SCI.[^ref-3]
+Robert Eric Heitman, known professionally as Bob Heitman, joined Sierra On-Line in 1982 and co-developed the company's SCI game engine.[^ref-3][^ref-1] A hobbyist account of reverse-engineering Sierra's earlier Adventure Game Interpreter (AGI) also names him among its designers,[^ref-7] and MobyGames credits him with the interpreter or development system on dozens of Sierra games from the mid-1980s into the early 1990s.[^ref-16] He directed the group that added the 256-color VGA extensions to SCI.[^ref-3]
 
 Heitman's career at Sierra began in 1982 as a conversion programmer, porting Sierra's early graphics adventures to the Commodore 64.[^ref-3] He later served as VP of Engineering, VP of Product Development, and acting General Manager for The Sierra Network before departing in late 1991.[^ref-3]
 
@@ -25,7 +25,7 @@ After leaving Sierra, Heitman worked under contract to Tsunami Media, and MobyGa
 
 Heitman joined Sierra On-Line in 1982 as a conversion programmer, porting Sierra's early graphics adventures to the Commodore 64.[^ref-3] MobyGames credits him with the Commodore 64 graphics routines for the 1984 versions of Troll's Tale and Dragon's Keep, and with utilities and graphics routines for Mickey's Space Adventure and Winnie the Pooh in the Hundred Acre Wood.[^ref-16] He joined Sierra's original educational software group and was responsible for several titles including a completely revised Commodore 64 version of Learning with Leeper and an original product called Story Maker, a text and graphics editor designed to allow children to create shareable stories.[^ref-3]
 
-He is credited with the Atari ST conversion of Ultima II: The Revenge of the Enchantress (1985).[^ref-16] Computer Gaming World's 1985 review credits Heitman with the Macintosh version too, praising the "good use of the Mac's user interface",[^ref-32] and the Ultima Codex adds the Commodore 64 version.[^ref-33] LaunchBox's community description calls the Atari ST port one of the earliest commercially released games for the system.[^ref-5]
+He is credited with the Atari ST conversion of Ultima II: The Revenge of the Enchantress (1985).[^ref-16] Computer Gaming World's 1985 review credits Heitman with the Macintosh version too, praising the "good use of the Mac's user interface" but faulting the version's "atrocious misspellings" and bugs.[^ref-32]
 
 ### Sierra Years (1982–1991)
 
@@ -47,7 +47,7 @@ For Ringworld: Revenge of the Patriarch (1992), based on Larry Niven's Ringworld
 
 In 1993, Heitman started his own company, Triton Interactive, and did contract consulting and programming for several companies including Interplay, Legend Entertainment, Legacy Software, and Microsoft.[^ref-3]
 
-For Interplay, he is credited with additional system programming on Star Trek: Judgment Rites (1993), and with additional programming on its 1995 CD-ROM edition.[^ref-13][^ref-16] He programmed Tsunami's Man Enough (1994),[^ref-16] and MobyGames credits him with programming on Dinonauts: Animated Adventures in Space (1995), a Windows title developed by Orbital Studios and published by Virgin Sound and Vision.[^ref-19][^ref-23]
+For Interplay, he is credited with additional system programming on Star Trek: Judgment Rites (1993), and with additional programming on its 1995 CD-ROM edition.[^ref-13][^ref-16] He programmed Tsunami's Man Enough (1994),[^ref-16] and MobyGames credits him with programming on Dinonauts: Animated Adventures in Space (1995), a title for Windows and Macintosh developed by Orbital Studios and published by Virgin Sound and Vision.[^ref-19][^ref-23]
 
 For [[1995 - Shannara|Shannara]], Legend Entertainment's game based on Terry Brooks's fantasy novels, Corey and Lori Ann Cole hired several ex-Sierra people.[^ref-9] Corey Cole recalled that "Bob Heitman, who had been my boss at Sierra, programmed the map and combat ('RPG lite')."[^ref-9] MobyGames lists Triton Interactive and FAR Productions as developers (seven of its eight release records name both; one names Triton alone), with Legend Entertainment as publisher, additional developer and game engine provider.[^ref-25]
 
@@ -61,27 +61,21 @@ His later credits are on licensed children's titles: programming on Barbie: Fash
 
 ### Adventure Game Interpreter (AGI)
 
-Heitman is one of four people Edenwaith names as the designers of AGI, the engine behind Sierra's 1980s animated graphic adventures, beginning with King's Quest.[^ref-7] AGI games took typed commands; Edenwaith's article examines the WORDS.TOK vocabulary file that the engine's parser used to interpret them.[^ref-7]
+Sierra's manual for the AGI game [[1988 - Manhunter - New York|Manhunter: New York]] credits its Game Development System to Jeff Stephenson, Robert Heitman and Chris Iden.[^ref-33] Edenwaith likewise names Heitman among AGI's four designers.[^ref-7] Ken Williams has given a different weighting: "Most of the credit for AGI goes to Jeff Stephenson and myself."[^ref-34] AGI games took typed commands; Edenwaith's article examines the WORDS.TOK vocabulary file that the engine's parser used to interpret them.[^ref-7]
 
 ### Sierra's Creative Interpreter (SCI)
 
-Heitman co-developed SCI with Jeff Stephenson,[^ref-3] and King's Quest IV (1988) was the first game to use it.[^ref-8][^ref-24] He directed the group that added the 256-color VGA extensions to SCI.[^ref-3] MobyGames' bio calls SCI "the magic behind all of their adventure games."[^ref-1]
+Heitman's Adventure Game Fan Fair biography says he co-developed SCI with Jeff Stephenson.[^ref-3] Ken Williams called SCI "99% Jeff Stephenson's invention", built with "a fairly large team" that included Heitman.[^ref-34] King's Quest IV (1988) was the first game to use it.[^ref-8][^ref-24] According to the Fan Fair biography, he directed the group that added the 256-color VGA extensions.[^ref-3] MobyGames' bio calls SCI "the magic behind all of their adventure games."[^ref-1]
+
+Al Lowe, interviewed in 1990, credited much of the smoother animation in SCI games to Heitman's development tools, "because it makes people like Roger possible. A good artist with little or no animation experience can easily create terrific animated graphics in SCI." Lowe also passed on Heitman's own line about the new language: "It makes the extremely difficult trivial, and the easy things impossible."[^ref-35]
 
 ### TsAGE (Tsunami Adventure Game Engine)
 
-MobyGames credits Heitman with creating the technology behind Tsunami Media's games.[^ref-1] According to the ScummVM wiki, Tsunami used TsAGE for all of its games except Free Enterpri$e between 1992 and 1996: Ringworld: Revenge of the Patriarch, Wacky Funsters!, Protostar: War on the Frontier, The Geekwad: Games of the Galaxy, Blue Force, Man Enough, Flash Traffic: City of Angels, Return to Ringworld, and Silent Steel.[^ref-12]
-
-### Ringworld: Revenge of the Patriarch (1992)
-
-MobyGames credits Heitman with the game design, game programming and user's manual for Ringworld: Revenge of the Patriarch, Tsunami's adaptation of Larry Niven's Ringworld setting.[^ref-11][^ref-16]
-
-### King's Quest IV: The Perils of Rosella (1988)
-
-[[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV]] was the first game built on SCI,[^ref-8][^ref-24] and Heitman is credited with its game development system.[^ref-16]
+MobyGames credits Heitman with creating the technology behind Tsunami Media's games.[^ref-1] The Blue Force manual names him first of six TsAGE developers, with Eric Hart, John Rettig, Chris Hoyt, John Crane and John Hamilton.[^ref-29] According to the ScummVM wiki, Tsunami used TsAGE for all of its games except Free Enterpri$e between 1992 and 1996: Ringworld: Revenge of the Patriarch, Wacky Funsters!, Protostar: War on the Frontier, The Geekwad: Games of the Galaxy, Blue Force, Man Enough, Flash Traffic: City of Angels, Return to Ringworld, and Silent Steel.[^ref-12]
 
 ## Legacy
 
-Heitman's work sits underneath much of Sierra's catalogue rather than in its credits for story or design: MobyGames lists him on 54 games, most of them for the interpreter or development system.[^ref-23][^ref-16] He is named among AGI's designers,[^ref-7] co-developed SCI,[^ref-3] and created the technology behind Tsunami Media's games.[^ref-1]
+Heitman's work sits underneath much of Sierra's catalogue rather than in its credits for story or design: MobyGames lists him on 55 games (as of December 2026), most of them for the interpreter or development system.[^ref-1][^ref-16]
 
 ScummVM's TsAGE engine recognizes four Tsunami titles: Ringworld: Revenge of the Patriarch, Blue Force, Return to Ringworld and Protostar: War on the Frontier (a demo),[^ref-26] plus the TsAGE-driven intro logo of The Lost Files of Sherlock Holmes.[^ref-17]
 
@@ -92,18 +86,19 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 ### Sierra On-Line (1982–1991)
 
 - Year unconfirmed — [[1983 - Learning with Leeper|Learning with Leeper]] (revised C64 version) — Programmer[^ref-3]
-- Year unconfirmed — Story Maker — Programmer[^ref-3]
+- 1984 — Story Maker — Programmer[^ref-3][^ref-36]
 - **1984** — [[1984 - King's Quest - Quest for the Crown|King's Quest: Quest for the Crown]] — Role: Special Thanks
 - 1984 — [[1983 - Troll's Tale|Troll's Tale]] (C64) — Commodore 64 Graphics Routines
 - 1984 — [[1982 - Dragon's Keep|Dragon's Keep]] (C64) — Commodore 64 Graphic Routines
 - 1984 — [[1984 - Mickey's Space Adventure|Mickey's Space Adventure]] — Utilities and Graphics Routines; also thanked
 - 1984 — [[1984 - Winnie the Pooh in the Hundred Acre Wood|Winnie the Pooh in the Hundred Acre Wood]] — Utilities and Graphics Routines
-- 1985 — [[1982 - Ultima II - The Revenge of the Enchantress|Ultima II: The Revenge of the Enchantress]] (Atari ST, Macintosh) — conversions
+- 1985 — [[1982 - Ultima II - The Revenge of the Enchantress|Ultima II: The Revenge of the Enchantress]] (Atari ST, Macintosh) — conversions[^ref-32]
 - **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II: Romancing the Throne]] — Role: Development System
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III: To Heir Is Human]] — Role: Programming
 - **1987** — [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry in the Land of the Lounge Lizards]] — Role: Game Development System
 - **1987** — [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest: In Pursuit of the Death Angel]] — Role: Interpreter / Development System
 - **1987** — [[1987 - Space Quest II - Vohaul's Revenge|Space Quest II: Vohaul's Revenge]] — Role: Game Development System
+- 1988 — [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] (Apple IIgs) — Development System
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Role: Game Development System
 - **1988** — [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry 2]] — Role: Game Development System
 - **1988** — [[1988 - Police Quest II - The Vengeance|Police Quest II: The Vengeance]] — Role: Game Development System (MobyGames' person credit sheet; the game's own MobyGames credits list "Robert Eric Heitman" under Programming[^ref-30])
@@ -113,7 +108,7 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 - **1989** — [[1989 - Manhunter - San Francisco|Manhunter 2: San Francisco]] — Role: Game System
 - **1989** — [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals|Leisure Suit Larry III]] — Role: Interpreter / Development System
 - **1989** — [[1989 - Quest for Glory I - So You Want to Be a Hero|Hero's Quest: So You Want to Be a Hero]] — Role: Development System
-- **1989** — [[1989 - The Colonel's Bequest|The Colonel's Bequest]] — Role: Authors
+- **1989** — [[1989 - The Colonel's Bequest|The Colonel's Bequest]] — Role: Interpreter / Development System; Authors (Atari ST version)
 - **1989** — [[1990 - Codename - Iceman|Code-Name: Iceman]] — Role: Development System (MobyGames dates the game 1989;[^ref-16] Wikipedia gives 1990[^ref-31])
 - **1989** — [[1989 - Hoyle Official Book of Games - Volume 1|Hoyle: Official Book of Games Vol. 1]] — Role: Development System
 - **1990** — [[1990 - Hoyle Official Book of Games - Volume 2|Hoyle: Official Book of Games Vol. 2]] — Role: Development System
@@ -158,7 +153,6 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 
 [^ref-1]: [MobyGames - Robert Eric Heitman](https://www.mobygames.com/person/2200/robert-eric-heitman/) — Biography: one of Sierra's first employees, SCI co-developer, Tsunami technology, Passport2
 [^ref-3]: [Adventure Game Fan Fair - Robert Heitman](https://adventuregamefanfair.com/guests/robert-heitman/) — Biography, Sierra management roles, and Triton Interactive founding ([Wayback copy, 2026-06-17](https://web.archive.org/web/20260617002802/https://adventuregamefanfair.com/guests/robert-heitman/) carries the full bio)
-[^ref-5]: [LaunchBox - Robert Heitman Games](https://gamesdb.launchbox-app.com/developers/games/29876-robert-heitman) — Ultima II Atari ST port
 [^ref-7]: [Edenwaith - Reverse Engineering AGI](https://www.edenwaith.com/blog/index.php?p=87) — Names Heitman among the designers of AGI ([Wayback copy, 2026-06-14](https://web.archive.org/web/20260614215742/https://www.edenwaith.com/blog/index.php?p=87))
 [^ref-8]: [MobyGames - Game Engine: Sierra's Creative Interpreter (SCI), sorted by date (Wayback, October 2023)](https://web.archive.org/web/20231030174919/https://www.mobygames.com/group/6528/game-engine-sierras-creative-interpreter-sci/sort:date/) — SCI "from 1988 to 1996"; date-sorted list opens with King's Quest IV (1988)
 [^ref-9]: [The Adventurers' Guild - Interview with Corey Cole](https://advgamer.blogspot.com/2018/07/interview-with-corey-cole.html) — "Bob Heitman, who had been my boss at Sierra, programmed the map and combat"
@@ -182,4 +176,7 @@ Roles below follow MobyGames' credit wording.[^ref-16]
 [^ref-30]: [MobyGames - Police Quest 2: The Vengeance](https://www.mobygames.com/game/147/police-quest-2-the-vengeance/) — DOS credits: Programming lists Robert Fischbach, Robert Eric Heitman, Chris Hoyt, Mickie Lee, Jerry Shaw, David Slayback (Moby ID 147)
 [^ref-31]: [Wikipedia - Codename: ICEMAN](https://en.wikipedia.org/wiki/Codename:_ICEMAN) — "published by the American computer game company Sierra On-Line in 1990"
 [^ref-32]: [Computer Gaming World Vol. 5 No. 4 (1985) - Patricia Fitzgibbons, Ultima II for the Macintosh (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_5.4) — Macintosh version by Bob Heitman
-[^ref-33]: [Ultima Codex Wiki - Computer ports of Ultima II](https://wiki.ultimacodex.com/wiki/Computer_ports_of_Ultima_II) — Commodore 64 and Atari ST ports
+[^ref-33]: [Manhunter: New York manual (Internet Archive)](https://archive.org/details/manhunter_-_new_york_-_field_guide) — Game Development System credit
+[^ref-34]: [AGI Wiki - Adventure Game Interpreter (Wayback, 2025)](https://web.archive.org/web/20250702012015/http://agiwiki.sierrahelp.com/index.php/Adventure_Game_Interpreter) — Ken Williams on who created AGI and SCI
+[^ref-35]: [Sierra News Magazine Vol. 3 No. 1 (Spring 1990) - Al Lowe interview (Internet Archive)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_1_Spring_1990) — Heitman's development tools
+[^ref-36]: [Creative Computing, April 1984 - Getting educated at CES](https://www.atarimagazines.com/creative/v10n4/154_Getting_educated_at_CES_.php) — Story Maker announced by Sierra On-Line

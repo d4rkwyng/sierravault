@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Vault Navigation
 
@@ -827,7 +827,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Ultima
 
-- **1982** — [[1982 - Ultima II - The Revenge of the Enchantress|Ultima II: The Revenge of the Enchantress]] — Last Updated: 2026-12-27
+- **1982** — [[1982 - Ultima II - The Revenge of the Enchantress|Ultima II: The Revenge of the Enchantress]] — Last Updated: 2026-12-28
 - **1983** — [[1983 - Ultima - Escape from Mt. Drash|Ultima: Escape from Mt. Drash]] — Last Updated: 2026-12-27
 
 ## Ultimate Soccer Manager
