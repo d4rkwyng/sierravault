@@ -10,7 +10,7 @@ series: 3D Ultra
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 composer: [Christopher Stevens]
 description: 3D Ultra Lionel Traintown is a third-person railroading puzzle game developed
   by Dynamix and published by Sierra Attractions for Windows PC in 1999.
@@ -19,13 +19,13 @@ last_modified: 2026-12-27T07:00:00-07:00
 ---
 # 3D Ultra Lionel Traintown
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
-3D Ultra Lionel Traintown is a third-person railroading puzzle game developed by [[Dynamix]] and published by Sierra Attractions for Windows PC in 1999[^ref-1][^ref-25]. It was licensed by Lionel, LLC[^ref-1][^ref-25]. Sierra announced it in September 1999 alongside Radio Control Racers and Cool Pool as part of a 3-D Ultra trio priced at around $19.95[^ref-26]. Unlike earlier entries in Sierra's 3D Ultra series that focused on quick bursts of arcade fun, Traintown was a departure into puzzle-oriented gameplay, and one retrospective calls it "a worthy entry into the 3D Ultra series"[^ref-3].
+3D Ultra Lionel Traintown is a third-person railroading puzzle game developed by [[Dynamix]] and published by Sierra Attractions for Windows PC in 1999[^ref-1][^ref-25]. It was licensed by Lionel, LLC[^ref-1][^ref-25]. Sierra's website was promising it for the fall by late August 1999[^ref-38], and in September IGN reported it as part of a 3-D Ultra trio with Radio Control Racers and Cool Pool, priced at around $19.95[^ref-26]. Unlike earlier entries in Sierra's 3D Ultra series that focused on quick bursts of arcade fun, Traintown was a departure into puzzle-oriented gameplay, and one retrospective calls it "a worthy entry into the 3D Ultra series"[^ref-3].
 
-The game features over 70 assignments across seven play environments, including a desert, the arctic, a living room, and the moon[^ref-1][^ref-25]. Players control locomotives to deliver cargo from one place to another, and narrators with different accents introduce the jobs[^ref-31]. The jobs range from simple deliveries to tasks like clearing avalanches off the tracks before a passenger train arrives[^ref-22]. The game also has an educational side, with math, word and memory puzzles built into some of its jobs[^ref-1].
+The game features over 70 assignments. The box promises seven worlds[^ref-25], while Sierra's website counted "72 different jobs" across "five wild and surprise-filled landscapes"[^ref-39]. Players control locomotives to deliver cargo from one place to another, and narrators with different accents introduce the jobs[^ref-31]. The jobs range from simple deliveries to tasks like clearing avalanches off the tracks before a passenger train arrives[^ref-22]. The game also has an educational side, with math, word and memory puzzles built into some of its jobs[^ref-1].
 
 The game won Family Entertainment Title of the Year (personal computer category) from the Academy of Interactive Arts and Sciences at the 3rd Annual Interactive Achievement Awards, held on May 11, 2000[^ref-1][^ref-23][^ref-24][^ref-32].
 
@@ -44,7 +44,7 @@ The game won Family Entertainment Title of the Year (personal computer category)
 
 3D Ultra Lionel Traintown takes place in a toy-train world where the player works their way up the railroad career ladder, "from Caboose Washer to Whistle Blower"[^ref-7]. The game presents various scenarios through narrated missions that challenge players to solve railroad-related problems across themed environments.
 
-The jobs take place in locations including Oak Valley, Cactus Valley, The Backyard, North Pole, Living Room, and Planet X[^ref-8]. Each environment presents its own challenges, from the familiarity of a living room train set to railroading on the moon[^ref-1].
+The jobs take place in locations including Oak Valley, Cactus Valley, The Backyard, North Pole, Living Room, and Planet X[^ref-8]. Each environment presents its own challenges, from the familiarity of a living room train set to an alien planet[^ref-8].
 
 One recurring storyline is the "Tourist Project," an episodic series of jobs where Oak Valley's mayor attempts to build a Roman Colosseum to attract tourists[^ref-9]. Each episode introduces obstacles facing construction, including one-way tracks, construction workers going on strike, and hoodlums scattering cars around the map. This storyline carries across multiple difficulty levels.
 
@@ -58,9 +58,9 @@ Gamezilla's review called it "not really a 3D environment"[^ref-22]. Players use
 
 ### Structure and Progression
 
-The game features six difficulty levels, known as "job rosters," each containing 11 standard jobs plus a 12th job that unlocks after completing the previous eleven[^ref-1]. Gamezilla counted seventy-two missions in total, including six tutorials[^ref-22].
+The game has six "job rosters": a set of tutorials and what Sierra called "Five difficulty levels"[^ref-39][^ref-8]. Each contains 11 standard jobs plus a 12th job that unlocks after completing the previous eleven[^ref-1]. Gamezilla counted seventy-two missions in total, including six tutorials[^ref-22].
 
-**Job Rosters (Difficulty Levels):**[^ref-8]
+**Job Rosters:**[^ref-8]
 - **Tutorial Jobs**
 - **Caboose Washer** – Beginner
 - **Hobo Bouncer** – Average
@@ -89,11 +89,15 @@ The game features over 30 different Lionel model trains with animations[^ref-3][
 
 ### Contemporary Reviews
 
+The Croatian magazine *Hacker* reviewed the game in August 1999, before its American release, and made it a recommendation of the month at **86%**. Alan Graf described it as a cross between Railroad Tycoon and [[1992 - The Incredible Machine|The Incredible Machine]], praised the tutorial and the detailed graphics, and complained only about the voice that explains the jobs[^ref-40]. The review names the difficulty levels Caboose Washer, Switchman, Brakeman, Engineer and Master Engineer, which differ from those in the released game[^ref-40][^ref-8].
+
 Gamezilla's Christine and Mike Messersmith gave the game a score of **89** in a review posted on 27 March 2000[^ref-22]. They praised the smoke effects, "ultra smooth" animation, and the "simple, yet intuitive control interface," and wrote that they "struggled with giving this game a score in the 90's, but since it may not appeal to players in all genres, we both happily give this game a score of 89"[^ref-22].
 
 Kids Domain's Carol Welch wrote, "I am delighted with the quality of this game," and praised the attention to detail in "the tutorial, the interface, and the operation of the trains"[^ref-31]. Scott Udell of Computer Games Online gave it 3.5 out of 5 on October 26, 1999, calling it "a lot of fun, even for adults" but finding the educational and non-train jobs less enjoyable and wishing for more free-form modes[^ref-37].
 
-Sierra also reported that Children's Software Revue rated the game 4.9 out of 5 and named it logic puzzle game of the year, and that the December 1999 *Better Homes & Gardens* recommended it on page 118[^ref-33].
+Sierra also reported that Children's Software Revue rated the game 4.9 out of 5 and named it logic puzzle game of the year[^ref-33].
+
+The general press noticed it too. *Billboard* (October 23, 1999) wrote that it "may not be the most exciting game around, but the eye for detail is out of this world"[^ref-41]. Warren Buckleitner put it among the year's best educational software in *Better Homes and Gardens* (December 1999), calling it a "fantastic, playful exercise in logical reasoning"[^ref-42].
 
 ### Modern Assessment
 
@@ -102,6 +106,7 @@ Collection Chamber described it as "insanely addictive. Like the best kind of pu
 One GOG Dreamlist user described it as "a childhood classic that I never completed. I would love the chance to play it again"[^ref-12]. The author of the IGN walkthrough wrote that it "became my favorite train simulation game"[^ref-8].
 
 **Aggregate Scores:**
+- **Hacker (Croatia):** 86%[^ref-40]
 - **Gamezilla:** 89 (contemporary review)[^ref-22]
 - **Computer Games Online:** 3.5/5[^ref-37]
 - **Metacritic:** 6.0/10 (4 user ratings)[^ref-7]
@@ -152,7 +157,6 @@ The game used commercial sound effect libraries, including Hollywood Edge and So
 
 ### Easter Eggs and Trivia
 
-- The game was known as simply "TrainTown" in European releases, according to the Sound Effects Wiki[^ref-16]; MobyGames lists "Mini Train" as an alternate (French) title[^ref-25]
 - The user-submitted GOG Dreamlist entry states that a Sega Dreamcast port was planned but cancelled; no other source found confirms this[^ref-12]
 - Cheat codes are entered after pressing the pipe key; a job finished with a cheat earns only a check mark, not a blue ribbon[^ref-35]
 
@@ -164,8 +168,16 @@ No sales figures are publicly available. Sierra announced the game at a price of
 
 ### Awards
 
-- **Family Entertainment Title of the Year (personal computer category)** – Academy of Interactive Arts and Sciences, 3rd Annual Interactive Achievement Awards (May 11, 2000)[^ref-1][^ref-23][^ref-24]. Sierra's press release called it "Family Title of the Year"[^ref-32]; the Academy's game database says "2000 Family Game of the Year"[^ref-6]
+- **Family Entertainment Title of the Year (personal computer category)** – Academy of Interactive Arts and Sciences, 3rd Annual Interactive Achievement Awards (May 11, 2000)[^ref-1][^ref-23][^ref-24]. The other nominees included *The Sims* and *Pandora's Box*[^ref-23]. Sierra's press release called it "Family Title of the Year"[^ref-32]; the Academy's game database says "2000 Family Game of the Year"[^ref-6]
 - **Logic puzzle game of the year** – Children's Software Revue, December 1999, as reported by Sierra[^ref-33]
+
+### European Editions
+
+Sierra also sold the game in Europe without the Lionel name. Box scans on MobyGames show three versions[^ref-43]:
+
+- *TrainTown*, an English-language release in the "Family Fun Software" range, promising "over 50 specific assignments"
+- *TrainTown*, an Italian release in the "Big Fun Line" range, distributed by Leader
+- *Mini Train*, a French "Family Fun Software" release, promising more than 72 puzzles
 
 ### Collections
 
@@ -215,7 +227,7 @@ The Deluxe version, released in 2000, was an enhanced release. The D.I.C.E. data
 [^ref-9]: [TV Tropes – 3D Ultra Lionel Traintown](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/ThreeDUltraLionelTraintown) – mission types, gameplay mechanics
 [^ref-12]: [GOG.com Dreamlist](https://www.gog.com/dreamlist/game/3d-ultra-lionel-traintown-1999) – user memories, user-submitted Dreamcast claim
 [^ref-15]: [TM Books and Video Fandom Wiki](https://tm-books-and-video.fandom.com/wiki/3D_Ultra_Lionel_Traintown) – opening sequence video sources
-[^ref-16]: [Sound Effects Fandom Wiki](https://soundeffects.fandom.com/wiki/3D_Ultra_Lionel_TrainTown) – sound effects used, European release name
+[^ref-16]: [Sound Effects Fandom Wiki](https://soundeffects.fandom.com/wiki/3D_Ultra_Lionel_TrainTown) – sound effects used
 [^ref-22]: [Gamezilla – 3D Ultra Lionel TrainTown review (Wayback Machine)](https://web.archive.org/web/20000511112845/http://www.gamezilla.com/reviews/t/traintown.asp) – Christine & Mike Messersmith, posted 27 March 2000; score 89, system requirements, 72 missions
 [^ref-23]: [Interactive Achievement Awards PC finalists (Wayback Machine)](https://web.archive.org/web/20001011204415/http://www.interactive.org/iaa/finalists_pc.html) – Personal Computer category, Family Entertainment Title of the Year: 3-D Ultra Lionel Traintown, Dynamix/Sierra On-Line
 [^ref-24]: [Wikipedia – 3rd Annual Interactive Achievement Awards](https://en.wikipedia.org/wiki/3rd_Annual_Interactive_Achievement_Awards) – ceremony held May 11, 2000 in Los Angeles during E3 2000
@@ -232,3 +244,9 @@ The Deluxe version, released in 2000, was an enhanced release. The D.I.C.E. data
 [^ref-35]: [Sierra – TrainTown cheat codes (Wayback, December 2000)](https://web.archive.org/web/20001209060000/http://www.sierra.com/attractions/titles/trains/cheats.html) – how codes are entered; check mark instead of a blue ribbon
 [^ref-36]: [GameSpy – Planes, Trains & Automobiles](http://pc.gamespy.com/pc/planes-trains-automobiles-3-complete-games/) – "Includes Red Baron, 3-D Ultra Lionel: TrainTown, and 3-D Ultra Radio Control Racers"
 [^ref-37]: [Computer Games Online – Train Town review (Wayback)](https://web.archive.org/web/20001010131306/http://www.cdmag.com:80/articles/023/170/traint_review.html) – Scott Udell, posted October 26, 1999; 3.5 of 5
+[^ref-38]: [Sierra – Lionel Train Town teaser (Wayback, August 29, 1999)](https://web.archive.org/web/19990829195210/http://www.sierra.com/attractions/titles/trains/main) – "This fall make tracks for 3D Ultra's Lionel Train Town!"; "over 50 train jobs"
+[^ref-39]: [Sierra – Lionel TrainTown features (Wayback, June 2000)](https://web.archive.org/web/20000612161427/http://www.sierra.com/attractions/titles/trains/features.html) – "over thirty different cars across five wild and surprise-filled landscapes"; "Five difficulty levels"; "72 different jobs"
+[^ref-40]: [Alan Graf, "3D Ultra Lionel Traintown", *Hacker* #51 (Croatia), August 1999, pp. 72-73](https://archive.org/details/hacker-51/page/n71/mode/2up) – 86%; "Preporuka mjeseca" (recommendation of the month)
+[^ref-41]: [*Billboard*, October 23, 1999, p. 32 (Internet Archive)](https://archive.org/details/billboard-magazine-1999) – "Lionel TrainTown" review; six difficulty levels, 72 jobs
+[^ref-42]: [Warren Buckleitner, "Get Smart: The Year's Best Educational Software and Toys", *Better Homes and Gardens*, December 1999, p. 118](https://archive.org/details/betterhomesgarde77juldesm/page/n1527/mode/2up) – "dozens of routing puzzles"; ages 6 and up, $20
+[^ref-43]: [MobyGames – 3-D Ultra Lionel TrainTown covers](https://www.mobygames.com/game/192264/3-d-ultra-lionel-traintown/covers/) – box scans of the English and Italian *TrainTown* and the French *Mini Train*
