@@ -52,7 +52,7 @@ The name did not vanish at once. The manual for *Lode Runner On-Line*, released 
 
 ### [[1993 - Turbo Learning - Mega Math|Turbo Learning: Mega Math]] (1993)
 
-*Mega Math* was the last title in the Turbo Learning series. It teaches simple algebra.[^ref-23]
+*Mega Math* was the last title in the Turbo Learning series.[^ref-23] It drills children in addition, subtraction, multiplication and division.[^ref-49]
 
 ## Key People
 
@@ -94,7 +94,7 @@ Years follow the vault game pages.
 [^ref-13]: [Syntax 2000 Interview](https://www.syntax2000.co.uk/issues/85/jeff_int.art.txt) — JTP founded after Willy Beamish with Ken Williams' support; Tunnell back at Dynamix in 1995
 [^ref-21]: [The Digital Antiquarian - "The Incredible Machine" (Jimmy Maher, June 2018)](https://www.filfre.net/2018/06/the-incredible-machine/) — JTP founded early 1992; Kevin Ryan; office next door to Dynamix; TIM the game Tunnell "wanted to make first"; TIM released 1 Dec 1992; merged back into Dynamix
 [^ref-22]: [MobyGames - Quarky & Quaysoo's Turbo Science](https://www.mobygames.com/game/9821/quarky-quaysoos-turbo-science/) — DOS 1992; game description (Los Turbos, quiz race)
-[^ref-23]: [MobyGames - Turbo Learning: Mega Math](https://www.mobygames.com/game/3415/turbo-learning-mega-math/) — DOS 1993; simple algebra, 3 mini-games; the last Turbo Learning title
+[^ref-23]: [MobyGames - Turbo Learning: Mega Math](https://www.mobygames.com/game/3415/turbo-learning-mega-math/) — DOS 1993; 3 mini-games; the last Turbo Learning title
 [^ref-24]: [InterAction Magazine, Summer 1992 (Sierra On-Line), Internet Archive](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) — JTP profile: "Dynamix's first spin-off division, entitled Jeff Tunnell Productions"; office "only a few blocks from Dynamix's main headquarters in Eugene, Oregon"; "three current projects with a staff of about nine full-time employees"; Turbo Science "the first offering"
 [^ref-26]: [Computer Gaming World #129 (April 1995), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_129) — The Incredible Machine 2 review (p. 178 in the contents), info box: "Developer: Jeff Tunnell Productions", "Publisher: Sierra On-Line"
 [^ref-27]: [Jeff Tunnell - Johnny Castaway Common Questions (Wayback Machine, September 2026)](http://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) — Castaway "one of the first three products" with TIM and Turbo Science; "shipped in November"; "Dynamix (of which JTP was still a part of)"; 3D Ultra Pinball and Trophy Bass called JTP games
@@ -119,3 +119,4 @@ Years follow the vault game pages.
 [^ref-46]: [MobyGames - 3-D Ultra Cool Pool](https://www.mobygames.com/game/38902/3-d-ultra-cool-pool/) — "Developed by Dynamix, Inc."
 [^ref-47]: [Sierra On-Line Form 10-K for the fiscal year ended March 31, 1996 (Wayback Machine)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — 3D Ultra Pinball sales
 [^ref-48]: [PC Gamer - News, week of November 3, 1997 (Wayback Machine)](https://web.archive.org/web/19980218070422/http://www.pcgamer.com/news/news-1997-11-03.html) — Trophy Bass sales
+[^ref-49]: [Sierra Chest - Mega Math box](https://sierrachest.com/index.php?a=games&id=469&title=megamath&fld=box) — box back scan: "You will learn... Addition, Subtraction, Multiplication, Division"
