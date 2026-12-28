@@ -10,14 +10,14 @@ series: Take a Break!
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-22'
+last_updated: '2026-12-28'
 description: Take a Break! Pinball was a 1993 pinball computer game collection developed
   by Dynamix, Inc. and published by Sierra On-Line, Inc. It contains eight tables themed on Sierra and Dynamix adventure games and was the second released title in the Take a Break! series.
 tags: [1990s, dynamix, sierra, take-a-break]
 ---
 # Take a Break! Pinball
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -150,7 +150,7 @@ No documented cut content has been identified in available research materials. T
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | 1993 | Windows 3.x | Initial floppy disk release[^ref-7][^ref-10] |
+| 1.0 | June 29, 1993[^ref-34] | Windows 3.x | Initial floppy disk release[^ref-7][^ref-10] |
 | CD-ROM | 1995 (per Retro365) | Windows | CD-ROM release[^ref-2][^ref-8] |
 | Patch | Unknown | Windows 3.x | KQUEST.DLL update for ball visibility fix[^ref-8] |
 
@@ -168,7 +168,7 @@ The Help system includes a "Dinner Menu", an advertised feature: Sierra's 1992 p
 
 Additional trivia:
 - Take a Break! Pinball was the second released title in the Take a Break! series; HOTUD called it "Second and last"[^ref-5], though a larger Crosswords edition (Volumes I & II) was reviewed in late 1993 and early 1994[^ref-28]
-- It was announced in 1992 as the *first* Take a Break! title, but Crosswords shipped first[^ref-23][^ref-24]
+- It was announced in 1992 as the *first* Take a Break! title, but Crosswords shipped first, in September 1992[^ref-23][^ref-24][^ref-35]
 - MobyGames lists "Dynamix Pinball" as an alternate title[^ref-7]
 - Tables drew on both Dynamix games (Nova 9, The Adventures of Willy Beamish) and Sierra games (King's Quest V, Space Quest, Leisure Suit Larry)[^ref-7][^ref-20]
 
@@ -252,3 +252,5 @@ Computer Gaming World's verdict captured both the ambition and the problem: "Whi
 [^ref-31]: [Power Play, November 1993 – "Pinball for Windows" review – Internet Archive](https://archive.org/details/powerplaymagazine-1993-11) – 44%, Grafik 62%, Sound 60%; tiny, confusing tables; "Windows-Anbeter sollten weiter Solitär spielen"
 [^ref-32]: [PC Joker, November 1993 – Internet Archive](https://archive.org/details/pc_joker_1993_11) – review: Yeti gag, "das ruckelige, kaum berechenbare Verhalten der Kugel"
 [^ref-33]: [MobyGames – Take a Break! Pinball critic reviews](https://www.mobygames.com/game/441/take-a-break-pinball/reviews/) – PC Games 80%, PC Player 61%, PC Joker 50%, Power Play 44%; average 59%
+[^ref-34]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – "Take-a-break! Pinball", PA0000683267, first published June 29, 1993
+[^ref-35]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – "Take a break: crosswords", PA0000643502, first published September 9, 1992
