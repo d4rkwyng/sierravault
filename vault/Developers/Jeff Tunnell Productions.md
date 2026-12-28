@@ -6,11 +6,11 @@ defunct: 1995
 headquarters: "Eugene, Oregon, United States"
 notable_games: ["The Incredible Machine", "Quarky & Quaysoo's Turbo Science", "Turbo Learning: Mega Math"]
 parent_company: "Dynamix (spin-off division; Sierra On-Line published its games)"
-last_updated: "2026-12-03"
+last_updated: "2026-12-28"
 ---
 # Jeff Tunnell Productions
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -78,6 +78,7 @@ Years follow the vault game pages.
 - **1994** — [[1994 - The Incredible Machine 2|The Incredible Machine 2]] — Genre: Puzzle[^ref-26]
 - **1994** — [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]] — Genre: Puzzle
 - **1994** — [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] — Genre: Puzzle-platform (developed by Presage Software; *Computer Gaming World* reported it as released through JTP)[^ref-25]
+- **1995** — [[1995 - Lode Runner On-Line - The Mad Monks' Revenge|Lode Runner On-Line: The Mad Monks' Revenge]] — Genre: Puzzle-platform (developed by Presage Software; the manual credits JTP with executive production)[^ref-40]
 - **1995** — [[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]] — Genre: Puzzle (credit differs between JTP and Dynamix)
 - **1995** — [[1995 - 3-D Ultra Pinball|3-D Ultra Pinball]] — Genre: Pinball (Tunnell calls it a JTP game; it was credited to Dynamix)[^ref-27][^ref-32]
 - **1995** — [[1995 - Trophy Bass|Trophy Bass]] — Genre: Fishing (Tunnell calls it a JTP game; it was credited to Dynamix)[^ref-27][^ref-33]
@@ -107,3 +108,4 @@ Years follow the vault game pages.
 [^ref-37]: [Game Developer - "Garage Games" (Quang Hong, July 21, 2000)](https://www.gamedeveloper.com/game-platforms/garage-games) — Rick Overman, Jeff Tunnell and Tim Gift "starting a new company"; "Garage Games CEO Jeff Tunnell"
 [^ref-38]: [MobyGames - Brian Hahn credit sheet (Wayback Machine, September 2022)](https://web.archive.org/web/20220922074720/https://www.mobygames.com/developer/sheet/view/developerId,422/) — Art Director credits on The Incredible Machine (1993 entry), Turbo Learning: Mega Math (1993) and Quarky & Quaysoo's Turbo Science (1992)
 [^ref-39]: [MobyGames - Richard Tunnell credit sheet (Wayback Machine, December 2020)](http://web.archive.org/web/20201209084041/https://www.mobygames.com/developer/sheet/view/developerId,16748/) — Artists on Turbo Science; Production Art on Mega Math; Puzzlomaniacs on The Incredible Machine; Designers on The Incredible Machine 2
+[^ref-40]: [Lode Runner On-Line manual (Internet Archive, PDF)](https://archive.org/download/Macintosh_Garden_Manuals_2021_J-L/lro_cd.pdf) — "Executive Production: Jeff Tunnell Productions"

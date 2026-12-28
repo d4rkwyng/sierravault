@@ -568,7 +568,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Lode Runner
 
 - **1994** — [[1994 - Lode Runner - The Legend Returns|Lode Runner: The Legend Returns]] — Last Updated: 2026-12-27
-- **1995** — [[1995 - Lode Runner On-Line - The Mad Monks' Revenge|Lode Runner On-Line: The Mad Monks' Revenge]] — Last Updated: 2026-12-27
+- **1995** — [[1995 - Lode Runner On-Line - The Mad Monks' Revenge|Lode Runner On-Line: The Mad Monks' Revenge]] — Last Updated: 2026-12-28
 
 ## Lords of Magic
 
