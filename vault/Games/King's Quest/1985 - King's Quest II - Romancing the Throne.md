@@ -24,14 +24,14 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 
 ## Overview
 
-King's Quest II: Romancing the Throne is the second installment in the King's Quest series, released in 1985 for IBM PC and PCjr—in May according to Wikipedia, while MobyGames dates the PC booter release to June 1985[^ref-2][^ref-1]. Designed by [[Roberta Williams]], it uses the AGI (Adventure Game Interpreter) engine developed for the original King's Quest[^ref-1][^ref-3]. The subtitle parodies the 1984 Robert Zemeckis film Romancing the Stone[^ref-4][^ref-5]. Computer Gaming World's "Taking a Peek" column (June–July 1985) said that "the animated graphics are quite simply the best we have ever seen on a home computer"[^ref-41], while Sierra's packaging quoted Compute! magazine calling it "like playing an animated cartoon"[^ref-7].
+King's Quest II: Romancing the Throne is the second installment in the King's Quest series, released in 1985 for IBM PC and PCjr—in May according to Wikipedia, while MobyGames dates the PC booter release to June 1985[^ref-2][^ref-1]. Designed by [[Roberta Williams]], it uses the AGI (Adventure Game Interpreter) engine developed for the original King's Quest[^ref-1][^ref-3]. The subtitle parodies the 1984 Robert Zemeckis film Romancing the Stone[^ref-4][^ref-5]. Computer Gaming World's product round-up "Taking a Peek" (June–July 1985) said that "the animated graphics are quite simply the best we have ever seen on a home computer"[^ref-41], while Sierra's packaging quoted Compute! magazine calling it "like playing an animated cartoon"[^ref-7].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
 > **Design/Writing:** [[Roberta Williams]][^ref-1]
 > **Publisher:** Sierra On-Line[^ref-1]
 > **Engine:** AGI (Adventure Game Interpreter)[^ref-3]
-> **Platforms:** IBM PC, PCjr, Tandy 1000, Apple II, Apple IIgs, Amiga, Atari ST, Macintosh[^ref-1]
+> **Platforms:** IBM PC, PCjr, Tandy 1000, Apple II, Apple IIgs, Amiga, Atari ST, Macintosh[^ref-1][^ref-19]
 > **Release Year:** 1985[^ref-1]
 > **Series:** King's Quest
 > **Protagonist:** King Graham
@@ -39,13 +39,18 @@ King's Quest II: Romancing the Throne is the second installment in the King's Qu
 
 ## Story Summary
 
-One year after recovering the three stolen treasures and becoming King of Daventry, Graham is urged by the vision of his predecessor, King Edward, to marry and provide an heir[^ref-2][^ref-40]. Looking into the magic mirror, he sees Valanice, a maiden from the kingdom of Kolyma, whom the jealous crone Hagatha has whisked away to an enchanted land and imprisoned in a quartz tower[^ref-40]. The mirror sends Graham to Kolyma, where he must find the three golden keys that unlock the three doors to the enchanted land where Valanice is held[^ref-22][^ref-40].
+One year after recovering the three stolen treasures and becoming King of Daventry, Graham is urged by the vision of his predecessor, King Edward, to marry and provide an heir[^ref-2][^ref-40]. Looking into the magic mirror, he sees Valanice, a maiden from the kingdom of Kolyma. A jealous crone named Hagatha is holding her captive in a quartz tower in another, enchanted land[^ref-40]. The mirror sends Graham to Kolyma, where he must find the three golden keys that unlock the three doors to the enchanted land where Valanice is held[^ref-22][^ref-40].
 
-The land of Kolyma draws from folklore, mythology, and classic literature[^ref-4]. Graham encounters King Neptune in an underwater kingdom, Little Red Riding Hood and her ailing grandmother, and Count Dracula in a haunted castle[^ref-1][^ref-4][^ref-35][^ref-45]. A genie's lamp grants three predetermined wishes: a bridle, a sword, and a magic carpet[^ref-4][^ref-35]. After overcoming these challenges, Graham rescues Valanice and they marry[^ref-2].
+The land of Kolyma draws from folklore, mythology, and classic literature[^ref-4]. Graham encounters King Neptune in an underwater kingdom, Little Red Riding Hood and her ailing grandmother, and Count Dracula in a haunted castle[^ref-1][^ref-4][^ref-35][^ref-45].
+
+> [!warning]- Spoilers: Puzzle Solutions and Ending
+> A genie's lamp grants three predetermined wishes: a bridle, a sword, and a magic carpet[^ref-4][^ref-35]. Putting the bridle on the snake earns 5 points and talking to the freed horse 2 more, plus 1 point for eating a sugar cube; simply killing the snake earns fewer points[^ref-21][^ref-38].
+>
+> At the end of the game, Graham rescues Valanice and they marry[^ref-2].
 
 ## Gameplay
 
-King's Quest II shares the same engine and visual style as its predecessor[^ref-4]. Like Daventry in the first game, Kolyma is a cyclical world where traveling north or south wraps around[^ref-1]. However, unlike King's Quest I where tasks could be completed in any order, this sequel requires finding each key in sequence, creating more linear progression[^ref-4][^ref-10].
+King's Quest II shares the same engine and visual style as its predecessor[^ref-4]. The map wraps around, so walking far enough north or south brings Graham back to where he started[^ref-1]. King's Quest I let players tackle its tasks in any order, but here the keys must be found in sequence[^ref-4][^ref-10].
 
 ### Interface and Controls
 
@@ -53,42 +58,41 @@ Players move Graham using keyboard arrow keys and perform actions by typing verb
 
 ### Structure and Progression
 
-The game features goal-sensitive events where the world changes as the story progresses[^ref-10]. The antique shop remains closed until a specific action is performed, and characters appear only when the story is ready[^ref-10]. Adventure Gamers saw these triggered events as showing "an evolution from KQI's open-ended treasure hunt to the more linear, story-driven model still widely used in adventure games today"[^ref-10].
+Some events wait on the player's progress: the antique shop stays shut until a particular action is done, and some characters appear only later in the story[^ref-10]. Adventure Gamers saw these triggered events as showing "an evolution from KQI's open-ended treasure hunt to the more linear, story-driven model still widely used in adventure games today"[^ref-10].
 
 ### Puzzles and Mechanics
 
-- Puzzles typically involve trading items or using them to bypass obstacles[^ref-1]
-- Knowledge of fairy tales helps solve certain puzzles[^ref-1]
-- Complex solutions earn more points than brute force approaches[^ref-1]
+- Many puzzles draw on fairy tales, and some have more than one solution, with the cleverer one worth more points[^ref-1]
+- Treasure can be traded away to solve certain puzzles, but doing so costs points[^ref-10]
 - **Maximum score: 185 points**[^ref-21]
-- Some points are mutually exclusive—putting the bridle on the snake earns 5 points and talking to the freed horse 2 more (plus a sugar cube worth 1 point when eaten), while simply killing the snake earns fewer points[^ref-21][^ref-38]
-- In a CompuServe designers' conference on August 24, 1990, Roberta Williams named this puzzle as one she had misjudged: "in King's Quest II I thought the bridle-and-snake puzzle was fairly straightforward, but no, it wasn't."[^ref-53]
+- In a CompuServe designers' conference on August 24, 1990, Roberta Williams named one puzzle whose difficulty she had misjudged: "in King's Quest II I thought the bridle-and-snake puzzle was fairly straightforward, but no, it wasn't."[^ref-53]
 
 ### The Bridge Trap
 
-The game's most notorious design element is a rickety bridge leading to the magical doors. The bridge can only be crossed seven times—just enough to complete the game, with a point awarded for each crossing[^ref-21][^ref-4]. There is no warning that the bridge will collapse[^ref-4][^ref-10]. Hardcore Gaming 101 called this "the most remarkably cruel aspect of King's Quest II," noting "it never clues you in, but you can only cross this bridge a very, very limited amount of times"[^ref-4]. Adventure Gamers described it as "a cruel setup that more or less ensures that new players will have to start over near the beginning of the game at some point"[^ref-10]. The bridge trap was later referenced in Sierra's Freddy Pharkas: Frontier Pharmacist[^ref-4].
+A rickety bridge leads to the magical doors. It can only be crossed seven times—just enough to complete the game, with a point awarded for each crossing[^ref-21][^ref-4][^ref-38]. There is no warning that the bridge will collapse[^ref-4][^ref-10]. Hardcore Gaming 101 called this "the most remarkably cruel aspect of King's Quest II," noting "it never clues you in, but you can only cross this bridge a very, very limited amount of times"[^ref-4]. Adventure Gamers wrote: "This cruel setup more or less ensures that new players will have to start over near the beginning of the game at some point"[^ref-10]. The bridge trap was later referenced in Sierra's Freddy Pharkas: Frontier Pharmacist[^ref-4].
 
 ## Reception
 
 ### Contemporary Reviews
 
-King's Quest II received enthusiastic reviews upon release. Computer Entertainer's December 1985 review said it had "all the magic of a favorite fairy tale" and called it "not to be missed"[^ref-43]. According to Wikipedia, a different Computer Entertainer review, by Patrick McGrath, said it had the best animation of any video game[^ref-2]. In Antic (May 1986), Brad Kershaw wrote: "If all adventures could be this enjoyable and visually stimulating, I would have been an adventure game freak long ago"[^ref-44]. Keith Campbell of Computer and Video Games (August 1986) agreed with Sierra's claim that it represented "a totally new approach to computer adventuring"—"Well, almost," he added, citing a similar technique in Melbourne House's Zim Sala Bim[^ref-45]. Aktueller Software Markt (ASM, July 1986) reviewed the Atari ST version, scoring it 10 for graphics, 10 for vocabulary, 9 for story and 10 for atmosphere[^ref-42]; MobyGames records this as 9.75/10[^ref-39]. Sierra's packaging quoted Consumer Software News ("if you liked King's Quest you'll love the sequel"), Computer Entertainment ("Roberta Williams has simply outdone herself") and QuestBusters ("the most lushly painted and highly detailed scenery seen since...well King's Quest I")[^ref-7].
+Contemporary reviews were generally positive[^ref-2]. Computer Entertainer's December 1985 review said it had "all the magic of a favorite fairy tale" and called it "not to be missed"[^ref-43]. According to Wikipedia, a different Computer Entertainer review, by Patrick McGrath, said it had the best animation of any video game[^ref-2]. In Antic (May 1986), Brad Kershaw wrote: "If all adventures could be this enjoyable and visually stimulating, I would have been an adventure game freak long ago"[^ref-44]. Keith Campbell of Computer and Video Games (August 1986) agreed with Sierra's claim that it represented "a totally new approach to computer adventuring"—"Well, almost," Campbell added, citing a similar technique in Melbourne House's Zim Sala Bim[^ref-45]. Aktueller Software Markt (ASM, July 1986) reviewed the Atari ST version, scoring it 10 for graphics, 10 for vocabulary, 9 for story and 10 for atmosphere[^ref-42]; MobyGames records this as 9.75/10[^ref-39]. Sierra's packaging quoted Consumer Software News ("if you liked King's Quest you'll love the sequel"), Computer Entertainment ("Roberta Williams has simply outdone herself") and QuestBusters ("the most lushly painted and highly detailed scenery seen since...well King's Quest I")[^ref-7].
 
 **Contemporary Scores:**
 - **ST Magazine (Atari ST, issue 3, December 1985):** 4/5 (Intérêt ****; Graphisme ***, Bruitage **)[^ref-47][^ref-39]
 - **Computer + Video Games (Atari ST, Aug 1986):** 6/10 (average of four category scores: Vocab 7, Atmosphere 7, Personal 5, Value 5)[^ref-45][^ref-14]
 - **ASM (Atari ST, Jul 1986):** 9.75/10 (average of four category scores)[^ref-42][^ref-39]
+- **Tilt (Apple II, Nov 1986):** 6/6[^ref-1]
 - **Tilt (Atari ST, Jun 1987):** 16/20[^ref-39]
 - **CU Amiga (Amiga, Apr 1994):** 84%[^ref-39]
 
 ### Modern Assessment
 
-Modern retrospectives acknowledge the game's historical importance while noting dated mechanics. Adventure Gamers rated it 3/5 ("Decent"), praising its nostalgic appeal but criticizing the bridge trap[^ref-10]. Hardcore Gaming 101 assessed it as "more of the same" that "does little to improve the formula, but doesn't really screw it up much either"[^ref-4]. The Adventure Gamer blog scored it 53 points on the PISSED rating scale[^ref-6].
+Adventure Gamers rated it 3/5 ("Decent"). The review praised its nostalgic charm and criticized the bridge trap, calling the game "a rehash of the first game, but its small improvements and tentative innovations foreshadow the advances Sierra went on to pioneer over the next decade"[^ref-10]. Hardcore Gaming 101 assessed it as "more of the same" that "does little to improve the formula, but doesn't really screw it up much either"[^ref-4]. The Adventure Gamer blog scored it 53 points on the PISSED rating scale[^ref-6].
 
 **Modern Scores:**
 - **MobyGames:** 7.1/10 MobyScore, 78% critics (14 ratings), 3.5/5 players (109 ratings), as of 2026[^ref-1]
 - **GOG:** 4.1/5 (42 reviews, KQ 1+2+3 bundle)[^ref-26]
-- **Steam:** 87% Very Positive (333 reviews, KQ Collection)[^ref-27]
+- **Steam:** 87% Very Positive (336 reviews, KQ Collection)[^ref-27]
 - **IMDB:** 7.2/10 (140+ votes)[^ref-15]
 - **Adventure Gamers:** 3/5[^ref-10]
 - **Techtite (Apple II, 2000):** 5/5[^ref-39]
@@ -98,9 +102,9 @@ Modern retrospectives acknowledge the game's historical importance while noting 
 
 ### Origins
 
-Sierra had developed the Adventure Game Interpreter (AGI) engine for King's Quest I, and the sequel reused it with an improved parser that understood over three times as many words, especially adjectives, and could handle combining phrases with "and"[^ref-2]. The artists drew the backgrounds for each location first; these were saved as sets of drawing instructions rather than images to save space, so each screen is drawn over a few seconds whenever Graham enters a location[^ref-2]. Roberta Williams wanted a more complex plot but was limited by the memory and space of the computers of the time, which resulted in "treasure hunts with lots of simple goals [...] and fun puzzles"[^ref-2].
+The sequel reused the AGI engine that Sierra had built for King's Quest I[^ref-2]. Roberta Williams wanted a more complex plot but was limited by the memory and space of the computers of the time, which resulted in "treasure hunts with lots of simple goals [...] and fun puzzles"[^ref-2].
 
-Development of King's Quest II served as a training ground for Sierra employees new to the AGI technology[^ref-3]. [[Scott Murphy]] and [[Mark Crowe]], who would later create the Space Quest series, joined the team along with [[Al Lowe]], future creator of Leisure Suit Larry[^ref-3][^ref-17]. As DOS Days documented: "These people included Scott Murphy, Mark Crowe and Al Lowe, who would later become famous adventure game creators themselves"[^ref-3].
+Development of King's Quest II served as a training ground for Sierra employees new to the AGI technology[^ref-3]. [[Scott Murphy]] and [[Mark Crowe]], who would later create the Space Quest series, joined the team along with [[Al Lowe]], future creator of Leisure Suit Larry[^ref-3][^ref-17].
 
 Roberta Williams explained that ideas cut from the original game found their home in the sequel: "I couldn't fit some ideas into King's Quest 1, so I was happy to get a chance to include King Neptune, Dracula, everyone from Little Red Riding Hood, and that infamous rickety old bridge you could only cross so many times"[^ref-18].
 
@@ -130,11 +134,9 @@ The booter version plays music at a slower tempo and louder volume compared to t
 
 ### Technical Achievements
 
-- **Expanded parser:** Understood over three times as many words as King's Quest I, especially adjectives, and handled combining phrases with "and"[^ref-2]
-- **Backgrounds as drawing instructions:** Location backgrounds were stored as drawing instructions rather than images to save space[^ref-2]
-- **Opening cutscene:** The minimal story is told mostly through the manual and an introductory cutscene[^ref-2]
-- **Goal-sensitive events:** The game world dynamically changes as players advance—new characters appear, areas open and close based on story progression[^ref-10]
-- **Linear story structure:** Showed an evolution toward "the more linear, story-driven model still widely used in adventure games today"[^ref-10]
+- **Larger vocabulary:** The parser knew more than three times as many words as the one in King's Quest I, particularly adjectives, and accepted commands joined with "and"[^ref-2]
+- **Compact artwork:** To save space, each background was stored as instructions for drawing it instead of as a finished picture, which is why scenes take a few seconds to draw when Graham walks in[^ref-2]
+- **Opening cutscene:** An introductory scene supplements the manual, which carries most of the story[^ref-2]
 
 ### Music and Audio
 
@@ -146,13 +148,13 @@ Al Lowe composed and arranged the soundtrack—VGMPF lists fourteen pieces (Wiki
 |---------|------|----------|-------|
 | Atari ST | 1985 | Atari ST | MobyGames lists a 1985 first release[^ref-1] |
 | Apple II | November 1985 | Apple II | MobyGames first release date[^ref-1] |
-| 1.0W | 1985 | DOS (Booter) | PC Booter version[^ref-3] |
-| 1.0H | 1985 | DOS (Booter) | PC Booter; changes from 1.0W unknown[^ref-3] |
+| 1.0W | 1985 | PC Booter | MobyGames dates the first PC Booter release June 1985[^ref-3][^ref-1] |
+| 1.0H | 1985 | PC Booter | Changes from 1.0W unknown[^ref-3] |
+| Amiga | April 1987 | Amiga | MobyGames first release date[^ref-1] |
 | 2.1 | April 10, 1987 | DOS | Key disk protection; AGI2 2.411[^ref-3] |
 | 2.2 | May 7, 1987 | DOS | Key disk protection[^ref-3] |
+| Mac | June 1987 (MobyGames) or 1988 (PCGamingWiki) | Macintosh | Mac port[^ref-1][^ref-31] with 4givmeken backdoor[^ref-22] |
 | 2.2 | December 1, 1987 | DOS | AGIMIDI support added[^ref-3] |
-| Amiga | April 1987 | Amiga | MobyGames first release date[^ref-1] |
-| Mac | June 1987 | Macintosh | Mac port[^ref-1] with 4givmeken backdoor[^ref-22] |
 | Apple IIgs | August 1988 | Apple IIgs | MobyGames first release date[^ref-1] |
 
 **UK distribution:** MobyGames lists a 1994 re-release of the Amiga version published by U.S. Gold Ltd. under its Kixx XL label, with the United Kingdom among its release countries, and a Kixx XL 3.5" disk release for DOS in Germany[^ref-1]. Computer and Video Games' August 1986 review of the Atari ST version lists the supplier as Sierra On-Line and Mirrorsoft, at £29.95[^ref-45].
@@ -171,7 +173,7 @@ Al Lowe composed and arranged the soundtrack—VGMPF lists fourteen pieces (Wiki
 
 ## Legacy
 
-In February 1987, Computer Entertainer reported that the first two King's Quest games had each earned Software Publishers Association gold awards for certified sales of over 100,000 units[^ref-46]; the box text of the 1987 King's Quest III release reads "The best-selling 3-D animated adventure series. By Roberta Williams. Over 500,000 sold."[^ref-51]. The game served as a training ground for future Sierra legends—Scott Murphy and Mark Crowe (Space Quest) and Al Lowe (Leisure Suit Larry) all worked on the project[^ref-3][^ref-17].
+In February 1987, Computer Entertainer reported that the first two King's Quest games had each earned Software Publishers Association gold medals for certified sales of over 100,000 units[^ref-46]; the box text of the 1987 King's Quest III release reads "The best-selling 3-D animated adventure series. By Roberta Williams. Over 500,000 sold."[^ref-51], Sierra's own figure for the series as a whole.
 
 ### Remakes
 
@@ -183,7 +185,7 @@ In February 1987, Computer Entertainer reported that the first two King's Quest 
 
 ### The King's Quest Companion
 
-*The King's Quest Companion* by Peter Spear retells the games as narrative accounts framed as being sent from Daventry through a device called the "Eye Between the Worlds", chiefly by the scribe Derek Karlavaegen[^ref-12][^ref-37]. Its first two editions included item and point lists in a chapter called "The Final Score"[^ref-37]. Roberta Williams endorsed the book, calling it "an interesting blend of fiction and helpful information" that anyone wanting the story behind King's Quest "will find ... invaluable"[^ref-37].
+*The King's Quest Companion* by Peter Spear retells the games as narrative accounts framed as being sent from Daventry through a device called the "Eye Between the Worlds"[^ref-12][^ref-37]. The chapter on this game is told by prime minister Gerwain, a character from its manual[^ref-37]. Its first two editions included item and point lists in a chapter called "The Final Score"[^ref-37]. Roberta Williams endorsed the book, calling it "an interesting blend of fiction and helpful information" that anyone wanting the story behind King's Quest "will find ... invaluable"[^ref-37].
 
 ### Easter Eggs and Unused Content
 
@@ -221,7 +223,7 @@ This game has been included in[^ref-1]:
 - [Steam – King's Quest Collection](https://store.steampowered.com/app/10100)[^ref-27]
 
 **Manuals & Extras**
-- [Sierra Help Pages – King's Quest II](https://sierrahelp.com/Games/KingsQuest/KQ2Help.html) – technical support, patches[^ref-30]
+- [Sierra Help Pages – King's Quest II](https://sierrahelp.com/Games/KingsQuest/KQ2Help.html) – technical support[^ref-30]
 - [Sierra Chest – King's Quest II](https://www.sierrachest.com/index.php?a=games&id=2&title=kings-quest-2) – walkthrough, maps[^ref-19]
 - [MobyGames – King's Quest II](https://www.mobygames.com/game/123/kings-quest-ii-romancing-the-throne/) – covers, screenshots, credits[^ref-1]
 - [PCGamingWiki – King's Quest II](https://www.pcgamingwiki.com/wiki/King%27s_Quest_II:_Romancing_the_Throne) – technical fixes[^ref-31]
@@ -244,7 +246,7 @@ This game has been included in[^ref-1]:
 ## References
 
 [^ref-1]: [MobyGames – King's Quest II: Romancing the Throne](https://www.mobygames.com/game/123/kings-quest-ii-romancing-the-throne/) — Comprehensive database entry with credits, ratings, and platform information
-[^ref-2]: [Wikipedia – King's Quest II: Romancing the Throne](https://en.wikipedia.org/wiki/King%27s_Quest_II:_Romancing_the_Throne) — Detailed article with development history and release information
+[^ref-2]: [Wikipedia – King's Quest II](https://en.wikipedia.org/wiki/King%27s_Quest_II) — Detailed article with development history and release information
 [^ref-3]: [DOS Days – King's Quest II](https://www.dosdays.co.uk/topics/Games/game_kq2.php) — Technical specifications, AGI interpreter versions, and development credits
 [^ref-4]: [Hardcore Gaming 101 – King's Quest II (archived January 2025)](https://web.archive.org/web/20250120234213/http://www.hardcoregaming101.net/kings-quest-ii-romancing-the-throne/) — Retrospective of the game and the AGDI remake; Romancing the Stone subtitle, genie's lamp, bridge
 [^ref-5]: [IMDB – Romancing the Stone (1984)](https://www.imdb.com/title/tt0088011/) — Robert Zemeckis film that inspired the game's subtitle
@@ -264,13 +266,13 @@ This game has been included in[^ref-1]:
 [^ref-23]: [AGD Interactive – King's Quest II: About](https://www.agdinteractive.com/games/kq2/about/about.html) — Free VGA remake; AGDI-reported 451,400+ downloads; "no plans were ever made to upgrade King's Quest II"
 [^ref-25]: [CGM – King's Quest Chapter 3 Releases April 26](https://www.cgmagonline.com/news/kings-quest-chapter-3-releases-april-26) — "Once Upon a Climb" release date
 [^ref-26]: [GOG – King's Quest 1+2+3](https://www.gog.com/en/game/kings_quest_1_2_3) — Digital release with 4.1/5 rating (42 reviews)
-[^ref-27]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100) — Digital collection with 87% Very Positive rating (333 reviews)
-[^ref-30]: [Sierra Help Pages – King's Quest II](https://sierrahelp.com/Games/KingsQuest/KQ2Help.html) — Technical support and patch information
+[^ref-27]: [Steam – King's Quest Collection](https://store.steampowered.com/app/10100) — Digital collection with 87% Very Positive rating (336 reviews)
+[^ref-30]: [Sierra Help Pages – King's Quest II](https://sierrahelp.com/Games/KingsQuest/KQ2Help.html) — Technical support and original system requirements
 [^ref-31]: [PCGamingWiki – King's Quest II](https://www.pcgamingwiki.com/wiki/King%27s_Quest_II:_Romancing_the_Throne) — Modern compatibility fixes and technical information
 
 [^ref-35]: [TV Tropes – King's Quest II](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/KingsQuestIIRomancingTheThrone) — Easter eggs including Batmobile and Batman theme; "The official Hintbook by Al Lowe"
 [^ref-36]: [The Adventure Gamer – Game 3: King's Quest II – Graham Treasure](https://advgamer.blogspot.com/2011/12/game-3-kings-quest-ii-graham-treasure.html) — Walking-speed settings compared with King's Quest I
-[^ref-37]: [Wikipedia – The King's Quest Companion](https://en.wikipedia.org/wiki/The_King%27s_Quest_Companion) — Derek Karlavaegen and the Eye Between the Worlds, "The Final Score" chapter, Roberta Williams back-cover endorsements
+[^ref-37]: [Wikipedia – The King's Quest Companion](https://en.wikipedia.org/wiki/The_King%27s_Quest_Companion) — Gerwain as narrator of the King's Quest II chapter, the Eye Between the Worlds, "The Final Score" chapter, Roberta Williams back-cover endorsements
 [^ref-38]: [King's Quest Omnipedia – King's Quest II (1987)](https://kingsquest.fandom.com/wiki/King%27s_Quest_II:_Romancing_the_Throne_%281987%29) — Snake/bridle points note, hidden note in 1987 re-release
 [^ref-39]: [MobyGames – King's Quest II critic reviews (Wayback, Nov 2024)](https://web.archive.org/web/20241128150841/https://www.mobygames.com/game/123/kings-quest-ii-romancing-the-throne/reviews/) — Per-outlet scores: ASM, ST Magazine, Tilt, CU Amiga, Techtite 
 [^ref-40]: [King's Quest II manual (Sierra On-Line, 1985) – Internet Archive](https://archive.org/details/vgmuseum_sierra_kq2-manual) — "Story by Annette Childs"; Valanice "is from the kingdom of Kolyma", imprisoned "in a quartz tower"
