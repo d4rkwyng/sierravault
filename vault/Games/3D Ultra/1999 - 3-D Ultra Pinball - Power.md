@@ -10,7 +10,7 @@ series: 3-D Ultra Pinball
 engine: Unknown/unnamed
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 description: 3-D Ultra Pinball Power! is a 1999 Sierra compilation of Dynamix's 3-D
   Ultra Pinball games, released in two editions with different contents in North America
   and Europe.
@@ -19,7 +19,7 @@ last_modified: 2026-12-27T08:45:00-07:00
 ---
 # 3-D Ultra Pinball Power!
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -47,10 +47,14 @@ The American box carries the Sierra Attractions label[^ref-29][^ref-16]. MobyGam
 | [[1997 - 3-D Ultra Pinball - The Lost Continent\|3-D Ultra Pinball: The Lost Continent]] | Yes | Yes |
 | [[1998 - 3-D Ultra NASCAR Pinball\|3-D Ultra NASCAR Pinball]] (as "Turbo Racing") | No | Yes |
 | The Incredible Machine 3.0 | Yes | No |
-| [[1997 - 3-D Ultra MiniGolf\|3-D Ultra MiniGolf]] demo (three holes) | Yes | Listed by MobyGames[^ref-5] |
+| [[1997 - 3-D Ultra MiniGolf\|3-D Ultra MiniGolf]] demo | Yes, three holes[^ref-36] | Yes, on The Lost Continent's disc[^ref-37] |
 | Tables advertised on the box | 24[^ref-29] | 36[^ref-31] |
 
 Sources: the box fronts[^ref-29][^ref-31], Sierra Chest[^ref-16] and AllGame, which says the bonus game and golf demo came on the fourth CD of the US set[^ref-30]. Sierra's UK catalogue for 2000/2001 sold it as "4 classic pinball products in one great pack, totalling 36 Tables!"[^ref-24]
+
+The US box counts five tables for the original, four for Creep Night and 15 for The Lost Continent, and claims "24 Tables. More Than Any Other Collection!"[^ref-29][^ref-36] The European box holds four CDs in separate jewel cases, one for each game[^ref-38][^ref-37].
+
+Only the UK front says "Windows 95/98 & Macintosh"[^ref-31]. The French and German fronts name Windows 95/98 alone[^ref-39][^ref-40]. Even in the UK set, The Lost Continent is the only disc labelled "Mac/PC"; the original game's disc reads "Windows 95 and 3.1"[^ref-38][^ref-41].
 
 IGN's listing mixes the two versions: it names all four pinball games and *The Incredible Machine*[^ref-3]. Its table counts (5 for the first game, 4 for Creep Night, 15 for The Lost Continent and 12 for Turbo Racing) add up to 24 without Turbo Racing and 36 with it, matching the two boxes[^ref-3]. The 12 Turbo Racing tables are really three layouts with a different background for each of four drivers, according to a collector's review[^ref-27].
 
@@ -95,7 +99,7 @@ Gamepressure credits Dynamix and Jeff Tunnell Productions as developers[^ref-1];
 ### Technical Specifications
 
 **System Requirements:**
-- **US edition (minimum):** Windows: Intel 486 DX2, 8 MB RAM, Windows 95; Windows 16-bit: Intel 486 DX2, 12 MB RAM, Windows 3.1; Macintosh: PowerPC 601, 12 MB RAM, System 7.5; 2x CD-ROM drive[^ref-5]
+- **As listed by MobyGames (minimum):** Windows: Intel 486 DX2, 8 MB RAM, Windows 95; Windows 16-bit: Intel 486 DX2, 12 MB RAM, Windows 3.1; Macintosh: PowerPC 601, 12 MB RAM, System 7.5; 2x CD-ROM drive[^ref-5]
 - **German edition (box):** Windows 95/98, Pentium 90, 16 MB RAM, quad-speed CD-ROM drive, SVGA graphics card, Windows-compatible sound card, mouse and keyboard[^ref-35]
 - **Media:** four CD-ROMs[^ref-29][^ref-31]
 
@@ -113,7 +117,9 @@ No version numbers are documented. Releases listed by MobyGames[^ref-17]:
 | March 1, 2000 | Macintosh | United States | Sierra On-Line[^ref-17] |
 | August 31, 2000 | Windows | Germany | Sierra On-Line, distributed by HAVAS Interactive Deutschland[^ref-17] |
 
-Gamepressure gives a release date of June 30, 1999[^ref-1], IGN gives March 1, 2000, MobyGames' date for the US Macintosh version[^ref-3][^ref-17], and Sierra Gamers' series listing dates Power! to 1998[^ref-13].
+Two discs carry a date at the hub: August 12, 1999 on a UK copy of The Lost Continent, and May 9, 2000 on a German copy of Turbo Racing[^ref-38][^ref-42]. That UK copy was therefore made after the June 30, 1999 release date that Gamepressure gives[^ref-1].
+
+IGN gives March 1, 2000, MobyGames' date for the US Macintosh version[^ref-3][^ref-17]. Its sister site GameSpy has the same date on other games in the series, so it may be a placeholder[^ref-43]. Sierra Gamers' series listing dates Power! to 1998[^ref-13], but the US box is copyright 1996-1999[^ref-36].
 
 ### Easter Eggs and Trivia
 
@@ -175,8 +181,16 @@ One more pinball game followed, [[2000 - 3-D Ultra Pinball - Thrill Ride|3-D Ult
 [^ref-27]: [Collection Chamber – 3D Ultra NASCAR Pinball](https://collectionchamber.blogspot.com/p/3d-ultra-nascar-pinball-aka-3d-ultra.html) – back-of-box "12 inter-linking tables"; reviewer: only three tables (Garage, Speedway, Pitstop) with four driver backgrounds
 [^ref-29]: 3-D Ultra Pinball Power! US retail box, front – "4 CD Set", "24 Tables", "Free Bonus Game: The Incredible Machine 3.0", Sierra Attractions logo
 [^ref-30]: [AllGame – 3D Ultra Pinball Power overview (Wayback)](https://web.archive.org/web/2014/http://www.allgame.com/game.php?id=20010&tab=overview) – contents of the four discs, 1999, publisher Sierra Attractions
-[^ref-31]: [MobyGames – 3-D Ultra Pinball: Power!, European box front](https://cdn.mobygames.com/covers/300212-3-d-ultra-pinball-power-windows-front-cover.jpg) – "4 Pinball Products", "36 Tables", Windows 95/98 and Macintosh
+[^ref-31]: [MobyGames – 3-D Ultra Pinball: Power!, UK box front](https://cdn.mobygames.com/covers/300212-3-d-ultra-pinball-power-windows-front-cover.jpg) – "4 Pinball Products", "36 Tables", Windows 95/98 and Macintosh
 [^ref-32]: [AllGame – 3D Ultra Pinball Power review by Brad Cook (Wayback)](https://web.archive.org/web/20141115125821/http://www.allgame.com/game.php?id=20010&tab=review) – undated
 [^ref-33]: [NewTechReview – 3-D Ultra Pinball: The Lost Continent](https://www.newtechreview.com/NewTechReview/review.asp?ID=3) – "15 inter-linking tables of play, along with one bonus table"
 [^ref-34]: [MobyGames – 3-D Ultra Pinball: Power! critic reviews (Wayback, October 2015)](https://web.archive.org/web/20151016160014/http://www.mobygames.com/game/macintosh/3-d-ultra-pinball-power/mobyrank) – AllGame, 80
 [^ref-35]: [MobyGames – 3-D Ultra Pinball: Power!, German box panels](https://cdn.mobygames.com/covers/10229728-3-d-ultra-pinball-power-windows-spinesides.jpg) – system requirements, copyright 2000
+[^ref-36]: 3-D Ultra Pinball Power! US retail box, back – table counts, "3-D Ultra Minigolf: Three playable holes", "©1996-1999 Sierra On-Line, Inc.", 7087130
+[^ref-37]: [MobyGames – Power!, UK jewel case for The Lost Continent, inside](https://cdn.mobygames.com/covers/6287186-3-d-ultra-pinball-power-windows-other.jpg) – 3-D Ultra MiniGolf: "Try the interactive demo on this CD"
+[^ref-38]: [MobyGames – Power!, UK disc of The Lost Continent](https://cdn.mobygames.com/covers/6284340-3-d-ultra-pinball-power-windows-media.jpg) – "English Mac/PC"; hub text "12 AUG 99"
+[^ref-39]: [MobyGames – Power!, French box front](https://cdn.mobygames.com/covers/5008062-3-d-ultra-pinball-power-windows-front-cover.jpg) – "4 Jeux de Flipper", Windows 95/98
+[^ref-40]: [MobyGames – Power!, German box front](https://cdn.mobygames.com/covers/10222299-3-d-ultra-pinball-power-windows-front-cover.jpg) – "4 Flippersimulationen", "36 Tische", Windows 95/98
+[^ref-41]: [MobyGames – Power!, UK disc of the original game](https://cdn.mobygames.com/covers/6287201-3-d-ultra-pinball-power-windows-media.jpg) – "Windows 95 and 3.1", S4470220Z12ZZ
+[^ref-42]: [MobyGames – Power!, German disc of Turbo Racing](https://cdn.mobygames.com/covers/10242953-3-d-ultra-pinball-power-windows-media.jpg) – hub text "09MAY00"
+[^ref-43]: [GameSpy – 3-D Ultra Pinball Power!](http://pc.gamespy.com/pc/3d-ultra-pinball-power/) – March 1, 2000 on several 3-D Ultra Pinball titles
