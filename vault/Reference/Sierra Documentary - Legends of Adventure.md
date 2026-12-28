@@ -5,9 +5,9 @@ production_company: "Decently Creative / CONTINUE, with MidBoss"
 director: "Dave Hodgson"
 editor: "Adam Schoales"
 producers: [Cade Peterson, Will Perkins, Dave Hodgson]
-status: "Post-production (~2-hour cut, July 2026; picture lock targeted by end of 2026, per November 2026 update)"
+status: "Final stages of post-production (December 2026); private backer screening March 6, 2027"
 announced: 2024
-expected_release: 2026
+expected_release: 2027
 subjects: [Ken Williams, Roberta Williams, Sierra On-Line, Adventure Games]
 last_updated: '2026-12-28'
 ---
@@ -18,9 +18,9 @@ last_updated: '2026-12-28'
 
 ## Overview
 
-*Legends of Adventure: The Story of Sierra On-Line* is a feature-length documentary about [[Ken Williams]], [[Roberta Williams]], and the story of [[Sierra On-Line]] — the company whose first product, Mystery House, is "widely regarded as the first adventure game with graphics",[^ref-23] and which trained a generation of designers whose work the vault catalogs. It comes "From the team behind the Prime Video docuseries Gamebreakers"[^ref-1][^ref-3] and is directed by Dave Hodgson, who also produces it with his "co-executive producers Will Perkins and Cade Peterson".[^ref-20][^ref-26] The producers describe it as the first time "in a documentary format" that the Williamses tell how they founded Sierra, their departure from the industry for more than two decades, "and why they have decided to return to it" — a return that came with [[2023 - Colossal Cave 3D Adventure|Colossal Cave 3D Adventure]].[^ref-7][^ref-13]
+*Legends of Adventure: The Story of Sierra On-Line* is a feature-length documentary about [[Ken Williams]], [[Roberta Williams]], and the story of [[Sierra On-Line]] — the company whose first product, Mystery House, is "widely regarded as the first adventure game with graphics".[^ref-23] It comes "From the team behind the Prime Video docuseries Gamebreakers"[^ref-1][^ref-3] and is directed by Dave Hodgson, who produces it with Will Perkins and Cade Peterson.[^ref-19][^ref-26] The producers describe it as the first time "in a documentary format" that the Williamses tell how they founded Sierra, their departure from the industry for more than two decades, "and why they have decided to return to it" — a return that came with [[2023 - Colossal Cave 3D Adventure|Colossal Cave 3D Adventure]].[^ref-7][^ref-13]
 
-Ken Williams revealed the project on Twitter in May 2024.[^ref-9] Its crowdfunding ran on BackerKit only, from July 9 to August 6, 2024, and raised $357,557 from 2,514 backers against a $75,000 goal.[^ref-19][^ref-3] As of July 2026 the film is in post-production with a "nearly completed two hour cut".[^ref-18]
+Ken Williams revealed the project on Twitter in May 2024.[^ref-9] Its crowdfunding ran on BackerKit only, from July 9 to August 6, 2024, and raised $357,557 from 2,514 backers against a $75,000 goal.[^ref-19][^ref-3] In December 2026 the team said the film was "entering the final stages of post-production", with a private screening for upper-tier backers on March 6, 2027, and that it had begun submitting the film to 2027 festivals.[^ref-27]
 
 This page is a vault-side tracker for the documentary's interviewees, production milestones, and external coverage. Only items confirmed by a cited source appear here.
 
@@ -30,8 +30,9 @@ This page is a vault-side tracker for the documentary's interviewees, production
 > **Production Company:** Decently Creative / CONTINUE, with MidBoss[^ref-7][^ref-19]
 > **Editor:** Adam Schoales[^ref-6]
 > **Crowdfunding:** BackerKit, July 9 – August 6, 2024: $357,557 of a $75,000 goal from 2,514 backers[^ref-19][^ref-3]
-> **Status (July 2026):** Post-production — "nearly completed two hour cut"[^ref-18]
-> **Expected Release:** Producers' target: 2026 ("on track to complete the film in 2026 with official release plans to be announced soon", June 2026)[^ref-21]; an earlier target of Fall 2025 slipped[^ref-10]
+> **Composer:** Jess Forrest (Castle If)[^ref-21]
+> **Status (December 2026):** Final stages of post-production; music, animations, archive licensing, sound and colour still to be finished[^ref-27]
+> **Expected Release:** No public release date announced. Private backer screening March 6, 2027; the team plans access for all backers shortly afterwards[^ref-27] (earlier targets: Fall 2025,[^ref-10] then 2026[^ref-21])
 > **Format:** Feature documentary (February 2026 rough cut: 4 hours, 12 minutes, 38 seconds; since cut to about two hours)[^ref-6][^ref-18]
 
 ## Production Milestones
@@ -41,33 +42,41 @@ This page is a vault-side tracker for the documentary's interviewees, production
 | May 2024 | Ken Williams reveals the documentary on Twitter; Al Lowe and Lori Ann and Corey Cole among the planned interviewees | Time Extension (original story May 17, 2024)[^ref-9] |
 | Jul 9, 2024 | BackerKit campaign launches with a $75,000 goal; Official First Look trailer released | Press release[^ref-19]; YouTube[^ref-14][^ref-5]; GamingOnLinux, Console Creatures, A2Central[^ref-8][^ref-11][^ref-10] |
 | Jul 2024 | Goal reached "in just 19 hours" (the producers' own claim) | Decently Creative[^ref-7] |
-| Aug 6, 2024 | Campaign ends: $357,557 from 2,514 backers; stretch goals include an original soundtrack, a six-part mini-documentary series and a companion book | BackerKit[^ref-3]; BlizzardWatch[^ref-15]; Backerkit Update #38437[^ref-6] |
+| Aug 6, 2024 | Campaign ends: $357,557 from 2,514 backers. The soundtrack and six-part mini-documentary goals were met; the last goal, a companion book at $375,000, was not | BackerKit[^ref-3]; Backerkit Update #9155[^ref-30] |
+| Nov 2024 | First interviews after the campaign: four days around Seattle with six Sierra alumni | Backerkit Update #14849[^ref-29] |
+| Feb–Mar 2025 | Second block of filming: a 15-day trip along the West Coast | Backerkit Update #21501[^ref-28] |
+| Jul 2025 | "almost two dozen amazing interviews, over 40 hours of footage" so far; filming included the Williamses' former home in Oakhurst | Backerkit Update #25332[^ref-31] |
 | Late 2025 | John Romero interviewed at his home in Ireland | Backerkit Update #38437[^ref-6] |
 | Nov 25, 2025 | "Thanksgiving Update" — interviews with Josh Mandel, Mark Seibert, Laine Nooney and Marcus Mera | Backerkit Update #32612[^ref-13] |
 | Feb 24, 2026 | **Rough cut completed (4h 12m 38s); editor Adam Schoales leading the polish** | Backerkit Update #38437[^ref-6][^ref-17] |
 | Jun 19, 2026 | Score by Castle If (Jess Forrest); enamel-pin reveal; post-production update | Backerkit Update #46176[^ref-21][^ref-17] |
 | Jul 9, 2026 | **"a nearly completed two hour cut of the documentary in hand"**, on the crowdfund's two-year anniversary | Executive producer Will Perkins on Bluesky[^ref-18] |
 | Jul 2026 | Core post-production team screens a cut in person in Toronto | Backerkit Update #48022[^ref-22][^ref-17] |
-| Nov 2026 | "Re-animating the History of Sierra On-Line!" update: animated vignettes in the style of Sierra's AGI engine by Ernst Krogtoft (Retro365); licensed CNN archive footage; stated goal of picture lock by the end of 2026 | Backerkit Update #56463[^ref-25] |
-| Dec 2026 | First private screening of the completed film announced for March 6, 2027, in person, for backers at the Premiere Quest tier and above | Backerkit Update #59745[^ref-27] |
+| Nov 9, 2026 | "Re-animating the History of Sierra On-Line!" update: animated vignettes in the style of Sierra's AGI engine by Ernst Krogtoft (Retro365); licensed CNN archive footage; stated goal of picture lock by the end of 2026 | Backerkit Update #56463[^ref-25] |
+| Dec 19, 2026 | First private screening of the completed film announced for March 6, 2027, in person, for backers at the Premiere Quest tier and above | Backerkit Update #59745[^ref-27] |
 
 ## Subject Matter
 
-The film centers on Ken and Roberta Williams, "the unlikely team of designers and storytellers at Sierra On-Line, and the rise of the adventure game genre", with stories behind King's Quest, Space Quest, Quest for Glory, Leisure Suit Larry, Gabriel Knight, Police Quest and Phantasmagoria.[^ref-7] It also covers the Williamses' "departure from the gaming industry for more than two decades, and why they have decided to return to it".[^ref-7]
+The film centers on Ken and Roberta Williams, "the unlikely team of designers and storytellers at Sierra On-Line, and the rise of the adventure game genre", with stories behind King's Quest, Space Quest, Quest for Glory, Leisure Suit Larry, Gabriel Knight, Police Quest and Phantasmagoria.[^ref-7]
 
-Archive materials gathered for the film include personal photographs from key Sierra figures, "contemporary news reports originally broadcast on CNN", and never-seen-in-public promotional footage and b-roll.[^ref-6]
+The film draws on photographs from Sierra figures, unreleased promotional footage and licensed CNN material, including early-1980s footage of Ken Williams and mid-1990s coverage of CUC International's acquisition of Sierra.[^ref-6][^ref-25] Ernst Krogtoft, known as Retro365, is animating scenes that have no surviving photos or video, in the style of Sierra's AGI (Adventure Game Interpreter) games.[^ref-25]
 
-A November 2026 update says the producers have licensed footage from CNN's archives, including early-1980s footage of Ken Williams and mid-1990s coverage of CUC International's acquisition of Sierra.[^ref-25] The same update announces animated scenes for moments with no surviving photos or video, to be produced as "a series of animated vignettes" in the style of Sierra's AGI (Adventure Game Interpreter) by Ernst Krogtoft, known as Retro365, a vintage-game collector and YouTube historian who owns Moose Studio in Copenhagen.[^ref-25] The team states its goal is to complete picture lock, the milestone when the visual cut is finalized, by the end of 2026, and says backer surveys and details of the first screening, a perk for upper backer tiers, are coming soon.[^ref-25]
+In November 2026 the team set a goal of picture lock by the end of the year;[^ref-25] its December update did not say whether that had been reached.[^ref-27]
 
 ## Interviewees
 
-As named by the production team and its press release:
+Interviewed, according to the team's own updates:
 
-- [[Ken Williams]] and [[Roberta Williams]] — Sierra On-Line co-founders[^ref-19]
-- [[Mark Crowe]], [[Al Lowe]], [[Lori Ann Cole]], [[Corey Cole]], [[Christy Marx]], [[Jim Walls]] and Apple co-founder Steve Wozniak[^ref-19]
-- [[Scott Murphy]] and [[Mark Seibert]] (A2Central's July 2024 list of interview subjects)[^ref-10]
-- [[Josh Mandel]], Mark Seibert, NYU media-industries scholar Laine Nooney, and Marcus Mera, artist on and (per the producers) co-producer of Colossal Cave (November 2025)[^ref-24][^ref-13]
-- John Romero, co-founder of id Software, interviewed in late 2025 at his home in Ireland[^ref-6]
+- [[Ken Williams]] and [[Roberta Williams]], Sierra On-Line's co-founders[^ref-29][^ref-28]
+- [[Al Lowe]], [[Jane Jensen]], [[Robert Holmes]] and John Williams[^ref-29]
+- [[Mark Crowe]], [[Christy Marx]], [[Lori Ann Cole]], [[Corey Cole]], [[Jim Walls]], Bill Shockley and Jerry Bowerman, Sierra's executive vice president from 1993 to 1997[^ref-28]
+- [[Josh Mandel]], [[Mark Seibert]], media scholar Laine Nooney and Marcus Mera, an artist on Colossal Cave[^ref-13][^ref-24]
+- John Romero, co-founder of id Software[^ref-6]
+
+Announced in July 2024, but not named as interviewed in those updates:
+
+- [[Scott Murphy]][^ref-10]
+- Apple co-founder Steve Wozniak[^ref-19]
 
 ## See Also
 
@@ -93,10 +102,9 @@ Related vault pages:
 [^ref-11]: [Console Creatures — Legends of Adventure crowdfunding campaign goes live](https://www.consolecreatures.com/legends-of-adventure-crowdfunding/) — launch-week coverage: "almost 50% funded, with 28 days left"
 [^ref-13]: [Backerkit Update #32612 — "Thanksgiving Update with More Exciting Interviews" (November 25, 2025)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/32612) — interviews with Josh Mandel, Mark Seibert, Laine Nooney and Marcus Mera; "still targeting a 2026 release"
 [^ref-14]: [Legends of Adventure — Official First Look (YouTube)](https://www.youtube.com/watch?v=0WqaPCJRwko) — "Legends of Adventure | Official First Look"; release date per the July 9, 2024 press release
-[^ref-15]: [BlizzardWatch — Sierra On-Line documentary crowdfunding (Aug 5, 2024)](https://blizzardwatch.com/2024/08/05/sierra-online-documentary/) — last day; "a full original soundtrack, a six-part mini-documentary series… and a Legends of Adventure book"
 [^ref-17]: [Legends of Adventure on Bluesky](https://bsky.app/profile/gamelegendsdoc.bsky.social) — update announcements dated November 25, 2025, February 24, 2026, June 19, 2026 and July 18, 2026
 [^ref-18]: [Will Perkins on Bluesky (July 9, 2026)](https://bsky.app/profile/williamhperkins.bsky.social/post/3mq7qauk6gs2i) — "We launched the crowdfund for @gamelegendsdoc.bsky.social two years ago today and now we have a nearly completed two hour cut of the documentary in hand"; profile: "EP @gamelegendsdoc"
-[^ref-19]: [Game Developer / Games Press — Legends of Adventure Now Live on BackerKit (July 9, 2024)](https://www.gamedeveloper.com/press-release/legends-of-adventure-now-live-on-backerkit) — produced by Cade Peterson, Will Perkins and Dave Hodgson; "Legends of Adventure is also directed by Hodgson"; interviewees; campaign "will run for 28 days and end on August 6, targeting a $75,000 funding goal"
+[^ref-19]: [Games Press — Legends of Adventure Now Live on BackerKit (July 9, 2024) (Wayback, July 2025)](https://web.archive.org/web/20250720182310/https://www.gamespress.com/Legends-of-Adventure-Now-Live-on-BackerKit) — produced by Cade Peterson, Will Perkins and Dave Hodgson; "Legends of Adventure is also directed by Hodgson"; interviewees; campaign "will run for 28 days and end on August 6, targeting a $75,000 funding goal"
 [^ref-20]: [Letterboxd — Legends of Adventure: The Story of Sierra On-Line](https://letterboxd.com/film/legends-of-adventure-the-story-of-sierra/) — "Directed by Dave Hodgson"; executive producers Cade Peterson, William Perkins
 [^ref-21]: [Backerkit Update #46176 — "The Music of Legends of Adventure, Enamel Pin Reveal, and a Post-Production Update!" (June 19, 2026)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/46176) — Castle If (Jess Forrest) score; "We remain on track to complete the film in 2026 with official release plans to be announced soon"
 [^ref-22]: [Backerkit Update #48022 — "Post-Production Team Screening" (July 2026)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/48022) — "our core post-production team gathered in person in Toronto… to screen a cut of the documentary"
@@ -105,3 +113,7 @@ Related vault pages:
 [^ref-25]: [Backerkit Update #56463 — "Project Update: Re-animating the History of Sierra On-Line!" (November 2026)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/56463) — "Ernst will produce a series of animated vignettes for the doc in the style of Sierra's classic AGI"; "our goal is to complete picture lock of the documentary by the end of this year"
 [^ref-26]: [Decently Creative — "Adventuring to the End of a Legendary Campaign" (Dave Hodgson, August 1, 2024)](https://www.decently.co/newsfeed/sierra-online-documentary-legends-of-adventure) — "Together, with my co-executive producers Will Perkins and Cade Peterson, we created a crowdfunding campaign on BackerKit"
 [^ref-27]: [Backerkit Update #59745 — "Project Update: First Screening Announcement – The Wait is Almost Over!" (December 2026)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/59745) — "first in-person, private screening on March 6, 2027 for our backers at the Premiere Quest tier and above"
+[^ref-28]: [Backerkit Update #21501 — "It's Been a Long Road to Get Here + Post-Production!" (April 28, 2025)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/21501) — West Coast trip and the people interviewed on it
+[^ref-29]: [Backerkit Update #14849 (January 6, 2025)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/14849) — November 2024 interviews with "six Sierra alumni"
+[^ref-30]: [Backerkit Update #9155 — "Thanks from the Legends of Adventure Team" (August 6, 2024)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/9155) — "we didn't reach our final stretch goal"
+[^ref-31]: [Backerkit Update #25332 (July 10, 2025)](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/25332) — progress a year after launch; "Inside the Williams' Oakhurst Home"

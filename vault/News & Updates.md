@@ -1,11 +1,11 @@
 ---
 title: "News & Updates"
 type: guide
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 ---
 # 📰 News & Updates
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 Latest releases, updates, and announcements for Sierra games and fan projects.
 
@@ -31,7 +31,7 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > [!tip] Legends of Adventure — Animated AGI Vignettes, CNN Archive, Picture Lock by Year-End
 > **November 9, 2026** — The [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] team's BackerKit update announced that Ernst Krogtoft (Retro365, owner of Copenhagen's Moose Studio) is producing a series of animated vignettes in the style of Sierra's AGI games, for moments with no surviving photos or video. The film has also licensed footage from CNN's archives, including footage of Ken Williams from the early 1980s and coverage of CUC International's acquisition of Sierra in the mid-1990s. The team's goal is to complete **picture lock by the end of this year**; backer surveys and details of the first screening are to follow.
 >
-> [BackerKit update "Re-animating the History of Sierra On-Line!"](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates)
+> [BackerKit update "Re-animating the History of Sierra On-Line!"](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/56463)
 
 > [!example] Sierra Quest — Free Fan-Made Crossover Released
 > **October 31, 2026** — Craig Harman of Point and Click Studios released *Sierra Quest*, a free, unofficial fan-made adventure for Windows, macOS and Linux (date per the developer). Roger Wilco and King Graham travel through Sierra's worlds; Laura Bow, Sonny Bonds and others appear. About 5–6 hours of play. Adventure Game Hotspot notes that it reuses "background artwork, animations, and music ripped directly from Sierra's games." — [Developer post (Oct 31)](https://pointandclick.studio/news/sierra-quest-is-finally-here) · [Adventure Game Hotspot](https://adventuregamehotspot.com/announcement/7741/sierra-quest-lands-as-a-free-downloadable-adventure)
@@ -79,7 +79,7 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > [Nintendo eShop](https://www.nintendo.com/store/products/gobliiins-collection-switch-2/) · [Gematsu](https://gematsu.com/2026/08/gobliiins-collection-now-available-for-switch-2)
 
 > [!tip] Sierra Documentary — Rough Cut Trimmed to ~2 Hours
-> **July 9, 2026** — On the crowdfund's two-year anniversary, producer William H. Perkins posted that the [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] team now has "a nearly completed two hour cut of the documentary in hand", down from its 4h12m rough cut. The team's June 19 BackerKit update said the cut was "closer to the feature length goal of around two hours" and "We remain on track to complete the film in 2026"; it also covered the film's original score and merch reveals.
+> **July 9, 2026** — On the crowdfund's two-year anniversary, executive producer Will Perkins posted that the [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] team now has "a nearly completed two hour cut of the documentary in hand", down from its 4h12m rough cut. The team's June 19 BackerKit update said the cut was "closer to the feature length goal of around two hours" and "We remain on track to complete the film in 2026"; it also covered the film's original score and merch reveals.
 >
 > [William H. Perkins on Bluesky (Jul 9, 2026)](https://bsky.app/profile/williamhperkins.bsky.social/post/3mq7qauk6gs2i) · [BackerKit Updates](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates) · [Legends of Adventure on Bluesky](https://bsky.app/profile/gamelegendsdoc.bsky.social)
 
