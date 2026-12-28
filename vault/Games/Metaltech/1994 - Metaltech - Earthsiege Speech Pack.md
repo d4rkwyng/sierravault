@@ -10,19 +10,19 @@ series: Metaltech
 engine: null
 protagonist: HERC Pilot (player-named)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-26'
+last_updated: '2026-12-28'
 description: 'The Metaltech Earthsiege Speech Pack was a 1994 floppy-disk add-on from Dynamix and Sierra On-Line that added digitized speech to the floppy version of Metaltech: Earthsiege; the CD-ROM version already included it.'
 tags: [1990s, metaltech, sierra, simulation, add-on]
 ---
 # Metaltech Earthsiege Speech Pack
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
-The **Metaltech Earthsiege Speech Pack** is an add-on for [[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]], developed by Dynamix and published by Sierra On-Line for DOS in 1994.[^ref-1] It shipped on 3.5" floppy disks and adds digitized speech, "like the voices of your commander or your fellow pilots," to the game.[^ref-1]
+The **Metaltech Earthsiege Speech Pack** is an add-on for [[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]], developed by Dynamix and published by Sierra On-Line for DOS in 1994.[^ref-1] It shipped on 3.5" floppy disks and adds digitized speech, "like the voices of your commander or your fellow pilots," to the game.[^ref-1] The printed insert says it "brings full digitized voice to your commanders, squad members, and technicians".[^ref-52]
 
-The pack "works only with the 3.5 floppy version of the game"; the CD version of Earthsiege already has this feature.[^ref-1] The Earthsiege manual says DOS version users "can purchase the Speech Pack separately from Sierra or at their software dealer," and that "the CD version contains the complete Speech Pack supplement."[^ref-44]
+The pack "works only with the 3.5 floppy version of the game"; the CD version of Earthsiege already has this feature.[^ref-1] The Earthsiege manual says DOS version users "can purchase the Speech Pack separately from Sierra or at their software dealer," and that "the CD version contains the complete Speech Pack supplement."[^ref-44] The box carries the Dynamix name and calls Dynamix "a division of Sierra On-Line, Inc."[^ref-53]
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-1]
@@ -35,25 +35,27 @@ The pack "works only with the 3.5 floppy version of the game"; the CD version of
 
 ## Story Summary
 
-The Speech Pack adds no story content of its own. It voices the existing characters of [[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]], where players pilot giant HERCs against the Cybrids, machines that rebelled against humanity.[^ref-5] Tribes Depot describes the pack as providing "audio speech for the characters in the game to accompany the standard text speech."[^ref-10]
+The Speech Pack adds no story content of its own. It voices the existing characters of [[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]], where players pilot giant HERCs against the Cybrids, machines that rebelled against humanity.[^ref-5] Tribes Depot describes the pack as providing "audio speech for the characters in the game to accompany the standard text speech."[^ref-10] The back of the box sketches a battle with two squadmates. Told to attack, Braxton answers "I'm on him!" and Parker "On my way!"; when a Cybrid explodes, Braxton shouts "Scratch one tin can!"[^ref-53]
 
 ## Gameplay
 
 ### Interface and Controls
 
-The pack installs alongside the floppy version of the base game and adds speech audio.[^ref-1][^ref-10] PCGamingWiki lists the base game's storage requirement as 27 MB, with an "extra 8 MB needed for Speech Pack."[^ref-17] The manual gives about 23 MB installed and 27 MB free during installation, adding: "You will need another 8 MB to load the optional Speech Pack."[^ref-44] In the game's preferences, Speech can be set to on-screen "Text, Text and Voice, or Voice only"; the manual notes that "Voice options require the CD version or optional DOS version Speech Pack."[^ref-44][^ref-17]
+The pack installs alongside the floppy version of the base game and adds speech audio.[^ref-1][^ref-10] The box calls it an "expansion disk only" and asks for "a compatible sound card with digitized speech capacity".[^ref-53] To install it, the player types INSTALL from the first disk, then switches the game's Speech setting to "Text and Voice" or "Voice Only".[^ref-52] PCGamingWiki lists the base game's storage requirement as 27 MB, with an "extra 8 MB needed for Speech Pack."[^ref-17] The manual gives about 23 MB installed and 27 MB free during installation, adding: "You will need another 8 MB to load the optional Speech Pack."[^ref-44] In the game's preferences, Speech can be set to on-screen "Text, Text and Voice, or Voice only"; the manual notes that "Voice options require the CD version or optional DOS version Speech Pack."[^ref-44][^ref-17]
 
 ## Reception
 
 ### Contemporary Reviews
 
-These reviews are of the base game, not the Speech Pack. *Computer Gaming World* gave Earthsiege 2.5/5 and called it "the best attempt yet at creating a futuristic simulation of giant armored combat," adding that "it's also the only game of its kind to come out in the last few years."[^ref-9][^ref-47] *Next Generation* gave it 4/5 and called it "Without a doubt, the finest mech simulator available."[^ref-9][^ref-48]
+No review of the pack on its own is known. Germany's *PC Joker* ran a news item in February 1995, saying that the pack "das Game sprachlich auf CD-Niveau hebt" (brings the game's speech up to the level of the CD).[^ref-54] *CyberSurfer*, reviewing the CD version in July 1995, called it "essentially the disk version with a big speech pack tacked onto it".[^ref-55]
+
+The next two reviews are of the base game. *Computer Gaming World* gave Earthsiege 2.5/5 and called it "the best attempt yet at creating a futuristic simulation of giant armored combat," adding that "it's also the only game of its kind to come out in the last few years."[^ref-9][^ref-47] *Next Generation* gave it 4/5 and called it "Without a doubt, the finest mech simulator available."[^ref-9][^ref-48]
 
 ## Development
 
 ### Origins
 
-The base game was designed by [[Mark Crowe]] and [[David Selle]].[^ref-5] Its credits name Jan Paul Moorhead ("Moorehead" in the manual) as audio director and Ken Rogers for "Sound FX and Digitized Speech."[^ref-5][^ref-44] They do not say who worked on the separate pack.
+The base game was designed by [[Mark Crowe]] and [[David Selle]].[^ref-5] Its credits name Jan Paul Moorhead ("Moorehead" in the manual) as audio director and Ken Rogers for "Sound FX and Digitized Speech."[^ref-5][^ref-44] They do not say who worked on the separate pack. The manual also lists six people as "Voice Talent": Ed Raggozino, Bill Barrett, Raisa Fleming, Louis Latorto, Caren Graham and Eric Newsome. It does not say which parts they spoke or whether they are heard in the pack.[^ref-44]
 
 ### Version History
 
@@ -62,9 +64,9 @@ The base game was designed by [[Mark Crowe]] and [[David Selle]].[^ref-5] Its cr
 | Speech Pack | 1994 | DOS (3.5" floppy) | Separate add-on for the floppy version of Earthsiege[^ref-1][^ref-10] |
 | Earthsiege CD-ROM | 1994 | DOS (CD-ROM) | Includes the Speech Pack and a video intro sequence[^ref-17] |
 
-Ken Williams' release list places the pack in November 1994.[^ref-46] Sierra's Holiday 1994 *InterAction* price list, which covers "current and future releases," has it at $24.95, beside Earthsiege itself at $54.95 on floppy disks and $59.95 on CD.[^ref-45] MobyGames, Wikipedia, the Dynamix Wiki and MyAbandonware also date it to 1994;[^ref-1][^ref-9][^ref-50][^ref-51] a 2018 blog, Remember PC DOS Games, gives 1995.[^ref-4]
+Ken Williams' release list places the pack in November 1994.[^ref-46] Sierra's Holiday 1994 *InterAction* price list, which covers "current and future releases," has it at $24.95, beside Earthsiege itself at $54.95 on floppy disks and $59.95 on CD.[^ref-45] A mail-order advertisement in *Computer Gaming World*'s December 1994 issue offered it for $20.[^ref-56] MobyGames, Wikipedia, the Dynamix Wiki and MyAbandonware also date it to 1994;[^ref-1][^ref-9][^ref-50][^ref-51] a 2018 blog, Remember PC DOS Games, gives 1995.[^ref-4]
 
-The pack was still offered in the UK the following year. Sierra's UK mail-order catalogue list dated 11/08/95 lists "EARTHSIEGE SPEECH PACK (for disk" as an add-on in FE/FF/FG (full English, French and German) at £9.99 for PC 3.5" disks.[^ref-49]
+In Germany the pack was sold only as a direct import early in 1995, for 59 DM.[^ref-54] It was still offered in the UK later that year. Sierra's UK mail-order catalogue list dated 11/08/95 lists "EARTHSIEGE SPEECH PACK (for disk" as an add-on in FE/FF/FG (full English, French and German) at £9.99 for PC 3.5" disks.[^ref-49]
 
 ## Legacy
 
@@ -118,3 +120,8 @@ Hi-Rez Studios re-released Earthsiege for free in 2015. PCGamingWiki notes that 
 [^ref-49]: [Internet Archive - Sierra On-Line UK Support Correspondence & Order Form](https://archive.org/details/sierra-on-line-uk-support-correspondence-order-form) - Mail order catalogue list (11/08/95), file kq34b: "EARTHSIEGE SPEECH PACK (for disk", FE/FF/FG, add-on, PC 3.5 £9.99 (page 1 of the kq34b scan; the price is in the "PC 3.5" column; the same sheet states all prices are in UK pounds sterling)
 [^ref-50]: [Dynamix Wiki - Metaltech: Earthsiege](https://dynamix.fandom.com/wiki/Metaltech:_Earthsiege) - "Another disk version was later released within that same year that included a speech pack."
 [^ref-51]: [MyAbandonware - Metaltech: EarthSiege - Speech Pack](https://www.myabandonware.com/game/metaltech-earthsiege-speech-pack-2wc) - Database entry: DOS, 1994, Sierra On-Line, Dynamix; addon requiring the original game (metadata only)
+[^ref-52]: *Metaltech: EarthSiege Speech Pack* printed insert (Dynamix, 1994, no. 006611100) - What is voiced, installation, about 8 MB of disk space, Speech setting
+[^ref-53]: [MobyGames - Metaltech: EarthSiege - Speech Pack covers](https://www.mobygames.com/game/6382/metaltech-earthsiege-speech-pack/covers/) - Back of the box: sample lines, requirements, Dynamix copyright 1994
+[^ref-54]: [Internet Archive - PC Joker 2/95, p. 39](https://archive.org/details/pc-joker-1995-02) - News item on the pack: 59 DM, direct import only
+[^ref-55]: [Internet Archive - CyberSurfer #2 (July 1995)](https://archive.org/details/CyberSurfer02Jul1995) - Kraig Kujawa's review of the CD version
+[^ref-56]: [Internet Archive - Computer Gaming World #125 (December 1994)](https://archive.org/details/Computer_Gaming_World_Issue_125) - Mail-order advertisement: "Metaltch 2: Spch Pack $20"
