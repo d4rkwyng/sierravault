@@ -10,13 +10,13 @@ series: Standalone
 engine: Macromedia Director
 protagonist: The Player
 sierra_lineage: Sierra Published
-last_updated: '2026-12-26'
+last_updated: '2026-12-28'
 description: Stay Tooned! is a 1996 cartoon adventure developed by Funnybone Interactive and published by Sierra On-Line for Windows and Macintosh, in which escaped toons steal the player's TV remote and overrun an apartment building.
 tags: [1990s, adventure, sierra, standalone]
 ---
 # Stay Tooned!
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -75,7 +75,7 @@ MobyGames lists an average critic score of 76% from five ratings: Gamezilla 83% 
 
 Bonnie James of The Electric Playground gave the game 7.5 out of 10 on December 5, 1996. She called it "Itchy and Scratchy meets Tiny Toons" and praised its humour as "truly unique." She concluded: "If you find yourself getting up Saturday mornings to watch cartoons in your pajamas and eat sugar cereal on the couch, then I think you'll like Stay Tooned"[^ref-17].
 
-MacAddict's March 1997 issue (#7) had a panel of ten-year-old Brisbane Elementary School students review it among its kids' CD-ROMs. The magazine listed it for grades "5 to Adult" and its final report read: "Wise-cracking game 'toons' kids in to real quality programming." Holly liked the opening TV channels such as "Whinefeld" and "Frauds," Hilary praised the "very, very good graphics and colors," and Max's one complaint was "This program has a lot of bad words." All eight panelists listed Stay Tooned! as their "Pick of the month," and a demo was on that issue's cover disc[^ref-28].
+MacAddict's March 1997 issue (#7) had a panel of eight schoolchildren review it among its kids' CD-ROMs. The magazine listed it for grades "5 to Adult" and its final report read: "Wise-cracking game 'toons' kids in to real quality programming." The panel liked the opening TV channels such as "Whinefeld" and "Frauds" and the "very, very good graphics and colors"; one complaint was "This program has a lot of bad words." All eight listed Stay Tooned! as their "Pick of the month," and a demo was on that issue's cover disc[^ref-28].
 
 Barry Brenesal's Gamecenter review opened by saying that Stay Tooned "doesn't simply appear on the heels of Toonstruck" but "treads on its corns." He judged that the game "clearly draws its philosophy on life from the Nickelodeon Network, and it has all the sophistication of a purple goop pie hitting you in the face," which he called "a strength, and a weakness"[^ref-31].
 
@@ -247,7 +247,7 @@ Stay Tooned! arrived in 1996, the same year as Burst Studios' *Toonstruck*. Game
 [^ref-25]: [HonestGamers – Stay Tooned! staff review by Zack Little (13 January 2006)](https://www.honestgamers.com/4454/pc/stay-tooned/review.html) – "decade-old graphic adventure that gets wrongly marked as edutainment"; 4/5 on game page
 [^ref-26]: [Official Stay Tooned! website – Stay Tooned Games! (archived 2 March 1997)](https://web.archive.org/web/19970302001630/http://www.stay-tooned.com:80/ARCADE.HTML) – Shockwave web mini-games featuring Frank, the "resident strongman"
 [^ref-27]: [PC Magazine, 17 December 1996, p. 354 (holiday gift guide)](https://archive.org/details/PC-Mag-1996-12-17) – $40, over 30 games, over 50 environments, five 3-D games
-[^ref-28]: [MacAddict, issue 7 (March 1997), p. 86 (kids' CD-ROM panel, Brisbane Elementary School)](https://archive.org/details/MacAddict-007-199703) – Mac requirements, $40 street price, grades 5 to Adult, panel quotes, final report, all eight panelists' "Pick of the month", demo on the cover disc
+[^ref-28]: [MacAddict, issue 7 (March 1997), p. 86 (kids' CD-ROM panel)](https://archive.org/details/MacAddict-007-199703) – Mac requirements, $40 street price, grades 5 to Adult, panel quotes, final report, all eight panelists' "Pick of the month", demo on the cover disc
 [^ref-29]: [PC Computing, March 1998, pp. 162 and 164, Ron White, "The Lost CDs"](https://archive.org/details/PC_Computing_1998_03) – three of five circles, "between a children's game and an adult satire", "take two aspirin"
 [^ref-30]: [Animation World Magazine vol. 1 no. 9 (December 1996), p. 14, Judith Shane, "Lettuce Entertain You: A Visit to Sierra On-Line"](https://archive.org/details/awn-magazine-volume-1-9) – CUC purchase of Sierra and Davidson; Funnybone acquired by Davidson; released under the Sierra label
 [^ref-31]: [Gamecenter – StayTooned review by Barry Brenesal (archived April 1997)](https://web.archive.org/web/19970401005519/http://gamecenter.com/Reviews/Item/0,6,552,00.html) – "treads on its corns" (Toonstruck comparison), Nickelodeon "purple goop pie" line, "a strength, and a weakness"
