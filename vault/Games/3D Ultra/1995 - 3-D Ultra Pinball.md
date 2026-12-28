@@ -10,17 +10,17 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 composer: [LoudMouth Productions]
 description: 3-D Ultra Pinball is a pinball game developed by Dynamix and published
   by Sierra On-Line in 1995, built around three tables themed on Sierra's space game
   Outpost.
 tags: [1990s, 3-d-ultra-pinball, sierra]
-last_modified: 2026-12-27T10:15:00-07:00
+last_modified: 2026-12-27T20:15:00-07:00
 ---
 # 3-D Ultra Pinball
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -56,11 +56,11 @@ The campaign has a simple story: build a starship to send life to another world[
 
 The game has three main tables, which can be played individually or as a campaign[^ref-17][^ref-9]:
 
-- **Colony:** The starting table of the campaign[^ref-17]; Sierra's description calls it "the mother of all manic-action pinball tables"[^ref-9]
-- **Mine:** Described by Sierra as "a cavernous SPACE mine"[^ref-9]
-- **Command Post:** Described by Sierra as "a gritty command post"[^ref-9]
+- **Colony:** The starting table of the campaign[^ref-17]; Sierra's description calls it "the mother of all manic-action pinball tables"[^ref-9]. Challenges: Bulldozer, Orbit Hurry-Up, Meteor Strike, Super Glide and Energy Gem[^ref-42]
+- **Mine:** Described by Sierra as "a cavernous SPACE mine"[^ref-9]. Challenges: Alert, Evacuation, Repair, Gems and Blasting[^ref-42]
+- **Command Post:** Described by Sierra as "a gritty command post"[^ref-9]. Challenges: Discovery, Supply, Energy, Breach and Alert[^ref-42]
 
-Each main table has five challenges, and smaller auxiliary "mini-tables" with their own flippers are attached to either side of each main table[^ref-17][^ref-21]. Players warp from the Colony table to the Mine and Command Post tables as their skill allows, taking the balls in play along with them[^ref-17][^ref-9]. The campaign goal is to complete all 15 challenges while building structures, collecting premium points and extra balls, and discovering two hidden levels; the player then builds a space port and launches a starship to win[^ref-17]. Sierra's 1998 product page spoke of "four different playfields"[^ref-26]. There is no way to save a game in progress[^ref-2].
+Each main table has five challenges, and smaller auxiliary "mini-tables" with their own flippers are attached to either side of each main table[^ref-17][^ref-21]. Players warp from the Colony table to the Mine and Command Post tables as their skill allows, taking the balls in play along with them[^ref-17][^ref-9]. The campaign goal is to complete all 15 challenges while building structures, collecting premium points and extra balls, and discovering two hidden levels; the player then builds a space port and launches a starship to win[^ref-17]. The on-disc manual names the hidden levels as Meteor Strike and Space Port, and lets players start with three balls or five[^ref-42]. Sierra's 1998 product page spoke of "four different playfields"[^ref-26]. There is no way to save a game in progress[^ref-2].
 
 ### Mechanics
 
@@ -70,13 +70,15 @@ Fantasy elements that could not exist on a physical table—attacking tanks, cra
 
 ### Contemporary Reviews
 
-Arinn Dembo reviewed the game in *Computer Gaming World*'s January 1996 pinball roundup "Blazing Paddles." She praised the three-in-one table formation as "something I've never seen before" and wrote that "this is the first pinball title I've seen that integrates so many strategy elements, and that can be 'won' per se"[^ref-17]. On the downside, she found the shots and combinations "extremely easy to make" and the center of each table "surprisingly sparse," concluding that it "is recommended more for newcomers than old pros, but for those who want a pinball trainer, this game is the best I've seen"[^ref-17].
+Arinn Dembo reviewed the game in *Computer Gaming World*'s January 1996 pinball roundup "Blazing Paddles." Dembo praised the three-in-one table formation as "something I've never seen before" and wrote that "this is the first pinball title I've seen that integrates so many strategy elements, and that can be 'won' per se"[^ref-17]. On the downside, the review found the shots and combinations "extremely easy to make" and the center of each table "surprisingly sparse," concluding that the game "is recommended more for newcomers than old pros, but for those who want a pinball trainer, this game is the best I've seen"[^ref-17].
 
 Todd Vaughn of *PC Gamer* (December 1995) called it "a surprisingly good one," listing "Great graphics; innovative table design" as positives but warning that its "physics model may be too forgiving for pinball purists"[^ref-24]. MobyGames records the review's score as 86%[^ref-10].
 
+*Computer Game Review*'s three critics averaged 87 out of 100. Its verdict was "Finally, a good use for all of those Outpost graphics", though it complained of occasional freezes[^ref-43]. *CD-ROM Today* gave it 4½ discs out of 5 and its Critic's Choice badge[^ref-44]. Britain's *PC Zone* disagreed sharply: 40 out of 100, for a ball that is "too big and moves too slowly" and tables with "all the flair and imagination of the average bank statement"[^ref-45].
+
 *Next Generation* wrote of the Macintosh version that "3-D Ultra Pinball works, and it works very well," yet gave it two out of five stars[^ref-21]. *MacUser*'s Bob LeVitus rated it 3.5 mice out of 5 and called it "pretty good"[^ref-31]. *CNET* called it "a great twist on an old classic" for "pinball players who like the idea of computer razzamatazz"[^ref-32].
 
-WorldVillage wrote that "you couldn't want for a better pinball game", while noting complaints that it "is too easy and the physics is not accurate"[^ref-33]. Germany's *PC Games* gave it 65%, comparing the ball to a balloon and complaining that it sometimes stopped without warning; it ranked the music among the worst in any Sierra game[^ref-34].
+WorldVillage wrote that "you couldn't want for a better pinball game", while noting complaints that it "is too easy and the physics is not accurate"[^ref-33]. German scores were moderate. *Power Play* gave it 72%, its reviewer calling it the best PC pinball game so far for their taste, if a little easy for experts[^ref-46], and *PC Player* gave it 69[^ref-47]. *PC Games* gave it 65%, comparing the ball to a balloon and complaining that it sometimes stopped without warning; it ranked the music among the worst in any Sierra game[^ref-34].
 
 Mac reviewers reported crashes. AllGame's Lisa Karen Savignano liked the play but said that quitting the game crashed the system "every single time"[^ref-35]. MacGamer rated it 90% but said it "did crash on occasion"[^ref-36]. A Mac Game Gate roundup found it "pretty buggy", adding: "It would be unfair to call the game poor, but it could use some refining"[^ref-37].
 
@@ -144,7 +146,7 @@ No exact release date has been confirmed. Sierra's Fall 1995 *InterAction* magaz
 
 ### Cut Content
 
-A Sega Saturn port was planned and advertised in Japan but cancelled[^ref-41].
+Sierra Pioneer planned console versions for Japan. *Famitsu* of September 6, 1996 listed a Sega Saturn version for late October and a PlayStation version for that winter, both at 5,800 yen[^ref-48]. A full-page Saturn advertisement in October promised it for December[^ref-49], and *Tech Saturn*'s January 1997 issue had it down for March[^ref-50]. Sega Retro lists the Saturn version as cancelled[^ref-41]; no release of the PlayStation version has been found.
 
 ### Easter Eggs and Trivia
 
@@ -155,7 +157,7 @@ A Sega Saturn port was planned and advertised in Japan but cancelled[^ref-41].
 
 ### Sales and Commercial Impact
 
-Sierra claimed by February 1998 to have sold more than half a million copies of the series[^ref-4], and marketed it as "the bestselling pinball series of all time"[^ref-5]. A Sierra advertisement in the January 1997 *Computer Gaming World* referred to "last year's best-selling 3D Ultra Pinball"[^ref-23].
+Sierra claimed by February 1998 to have sold more than half a million copies of the series[^ref-4], and marketed it as "the bestselling pinball series of all time"[^ref-5]. A Sierra advertisement in the January 1997 *Computer Gaming World* referred to "last year's best-selling 3D Ultra Pinball"[^ref-23]. That spring Jeff Tunnell told *InterAction* that the pinball series "has become Dynamix's most successful product line to date"[^ref-51].
 
 ### Series Expansion
 
@@ -226,11 +228,21 @@ The game was followed by several sequels[^ref-18]:
 [^ref-31]: [MacUser, June 1996 – "The Game Room" by Bob LeVitus (Wayback)](https://web.archive.org/web/19990225083300/http://macuser.zdnet.com/mu_0696/personal/gameroom.html) — 3.5 mice
 [^ref-32]: [CNET – 3-D Ultra Pinball review by Peter Scisco, 1996 (Wayback)](https://web.archive.org/web/19961222163456/http://www.cnet.com/Content/Reviews/Cdcentral/Reviews/0,50,330,00.html)
 [^ref-33]: [WorldVillage Gamer's Zone – 3D Ultra Pinball review (Wayback, 1997)](https://web.archive.org/web/19970709101831/http://www.worldvillage.com:80/wv/gamezone/html/reviews/3dpin.htm)
-[^ref-34]: [MobyGames – 3-D Ultra Pinball critic reviews (Wayback, October 2015)](https://web.archive.org/web/20151009085739/http://www.mobygames.com/game/3-d-ultra-pinball/mobyrank) — PC Games (Germany), 65, German excerpt
+[^ref-34]: [MobyGames – 3-D Ultra Pinball critic reviews (Wayback, October 2015)](https://web.archive.org/web/20151018182809/http://www.mobygames.com/game/3-d-ultra-pinball/mobyrank) — PC Games (Germany), 65, German excerpt
 [^ref-35]: [AllGame – 3D Ultra Pinball review by Lisa Karen Savignano (Wayback)](https://web.archive.org/web/2014/http://www.allgame.com/game.php?id=459&tab=review)
 [^ref-36]: [MacGamer – 3-D Ultra Pinball review (Wayback, August 2002)](https://web.archive.org/web/20020830180946/http://www.macgamer.com/features/?id=381) — undated; 90%, bug report, October 1995 release
 [^ref-37]: [Mac Game Gate – Macintosh pinball roundup (Wayback, February 1999)](https://web.archive.org/web/19990208234607/http://www.macgate.torget.se/Games/reviews/Pinball.html)
 [^ref-38]: [RBXIT wiki – 3-D Ultra Pinball Series](https://github.com/juanitogan/rbxit/wiki/3D-Ultra-Pinball-Series) — running the game on current Windows; last edited May 2019
 [^ref-39]: *3-D Ultra Pinball* CD-ROM (Sierra, 1995), README.WRI — "MIDI Troubleshooting Tips"
 [^ref-40]: [InterAction, Fall 1995 (archive.org)](https://archive.org/details/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US) — "Availability: Fall '95 ... Mac version to follow Price: $44.95"
-[^ref-41]: [Sega Retro – 3D Ultra Pinball (Wayback, December 2024)](https://web.archive.org/web/20241230204852/https://segaretro.org/3D_Ultra_Pinball) — Saturn port advertised in Sega Saturn Magazine (Japan), October 1996, then cancelled
+[^ref-41]: [Sega Retro – 3D Ultra Pinball (Wayback, April 2024)](https://web.archive.org/web/20240429194544/https://segaretro.org/3D_Ultra_Pinball) — Saturn port advertised in Sega Saturn Magazine (Japan), October 1996, then cancelled
+[^ref-42]: *3-D Ultra Pinball* CD-ROM (Sierra, 1995), on-line manual (PINBALL.MVB) — challenge names, hidden levels, number of balls
+[^ref-43]: [Computer Game Review, December 1995, p. 70 (archive.org)](https://archive.org/details/computer-game-review-december-1995) — "Interplanet Pinball": 89, 89 and 84, average 87
+[^ref-44]: [CD-ROM Today, February 1996, pp. 49–50 (archive.org)](https://archive.org/details/cd-rom-today-volume-4-number-2-february-1996) — pinball feature: 4½ discs, Critic's Choice
+[^ref-45]: [PC Zone 35, February 1996, p. 87 (archive.org)](https://archive.org/details/PC_Zone_35_February_1996) — score 40
+[^ref-46]: [Power Play 12/95, p. 62 (archive.org)](https://archive.org/details/powerplaymagazine-1995-12) — in German: 72%
+[^ref-47]: [PC Player 12/95, pp. 140–141 (archive.org)](https://archive.org/details/PC-Player-German-Magazine-1995-12) — in German: 69
+[^ref-48]: [Weekly Famitsu 403, September 6, 1996, pp. 177–179 (archive.org)](https://archive.org/details/Famitsu403Sep61996) — release schedule, in Japanese: Saturn, late October; PlayStation, winter 1996
+[^ref-49]: [Sega Saturn Magazine (Japan), October 25, 1996 (archive.org)](https://archive.org/details/sega-saturn-magazine-ja-1996-10-25) — Sierra Pioneer advertisement: December, 5,800 yen
+[^ref-50]: [Tech Saturn 1997-1, p. 78 (archive.org)](https://archive.org/details/tech-saturn-1997-01) — release schedule, in Japanese: March 1997
+[^ref-51]: [InterAction, Spring 1997 (archive.org)](https://archive.org/details/inter-action-issue-30-spring-1997) — Jeff Tunnell on the Ultra Pinball series
