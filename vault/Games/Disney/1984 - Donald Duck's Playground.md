@@ -10,7 +10,7 @@ series: Disney
 engine: AGI
 protagonist: Donald Duck
 sierra_lineage: Core Sierra
-last_updated: '2026-12-08'
+last_updated: '2026-12-28'
 composer: [Al Lowe]
 description: Donald Duck's Playground is a 1984 educational game designed by Al Lowe and
   published by Sierra On-Line under license from Walt Disney, in which Donald works
@@ -19,7 +19,7 @@ tags: [1980s, agi, al-lowe, disney, educational, sierra]
 ---
 # Donald Duck's Playground
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -81,7 +81,7 @@ Sierra Chest calls the McDuck Airlines job "by far the fastest money-maker of th
 
 *Compute!'s Gazette* reviewed the Commodore 64 version in October 1985. C. Regena wrote that for children ages 7 to 11 it "does an excellent job of teaching the basics of money handling, sorting items, and making logical decisions," and concluded that "the program is so much fun it will hold a child's interest for hours."[^ref-32] The review listed the price as $34.95; the November 1985 issue's corrections column said the suggested retail price "was listed incorrectly" and that "the price is $24.95."[^ref-32][^ref-33]
 
-*Family Computing* (August 1986) reviewed it on the 64K Apple, also for the C64/C128, for ages 7 to 11 at $30. T. A. Summers wrote: "I was impressed with how many learning activities can be packed into one program." She and a ten-year-old named Betsy finished the four jobs with a total of $1.19 to spend.[^ref-34]
+*Family Computing* (August 1986) reviewed it on the 64K Apple, also for the C64/C128, for ages 7 to 11 at $30. T. A. Summers wrote: "I was impressed with how many learning activities can be packed into one program." Summers and a ten-year-old finished the four jobs with a total of $1.19 to spend.[^ref-34]
 
 In *Computer Gaming World* (issue 28, May 1986), Roy Wagner's "The Commodore Key" column covered the C64 version for ages 5 to 10. He wrote that "the Disney characters are well portrayed" and that "the graphics are remarkable, both in appearance and in the fact that hi-res mode was not used," since all graphics were made by redefining most of the C64's 255 character graphics.[^ref-35] Introducing the three Walt Disney/Sierra titles together, Wagner wrote: "These are among the best educational games that I have seen."[^ref-35]
 

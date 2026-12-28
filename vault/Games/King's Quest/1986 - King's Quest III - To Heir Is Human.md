@@ -11,7 +11,7 @@ series: King's Quest
 engine: AGI
 protagonist: Gwydion (Prince Alexander)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2026-12-28'
 composer: [Margaret Lowe]
 description: 'King''s Quest III: To Heir Is Human is the third installment in the
   landmark King''s Quest series of graphic adventure games, released for MS-DOS in
@@ -20,7 +20,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest III: To Heir Is Human
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -93,7 +93,7 @@ Stephen R. Pietrowicz reviewed the Amiga version for *Amazing Computing* (August
 
 Rick Teverbaugh reviewed the Atari ST version for *Atari Explorer* (September/October 1987). He wrote that it "isn't a bad game by any means" and "certainly ranks a cut above the average with graphics that are among the best and most life-like on the market," but was disappointed that the series "follows in its own footsteps a little too closely," calling it "a shame that such a fine game series has undergone so little innovation." He also called it "a game for the patient."[^ref-33]
 
-Sol and Rebecca Guber reviewed the ST version for *Antic* (January 1988) alongside Space Quest and Tass Times in Tonetown. They found that "the graphics are more sophisticated than in earlier games" and called it "the hardest one so far, but it's also the best, and I recommend it strongly."[^ref-34]
+Sol Guber and a young co-reviewer covered the ST version for *Antic* (January 1988) alongside Space Quest and Tass Times in Tonetown. They found that "the graphics are more sophisticated than in earlier games" and called it "the hardest one so far, but it's also the best, and I recommend it strongly."[^ref-34]
 
 MobyGames' critic list shows French magazine *Tilt* scoring it 95% on the Atari ST and 80% on DOS, and *Amiga Action* scoring the Amiga version 85%.[^ref-6]
 
@@ -291,6 +291,6 @@ However, the game also exemplifies the design philosophy that would eventually f
 [^ref-31]: [Computer Gaming World #103 (February 1993), p. 154, "Platinum Plateau" letter](https://archive.org/details/Computer_Gaming_World_Issue_103/page/n153/) – SPA Platinum "indicates that 250,000 units have been sold. King's Quest III, King's Quest V and Battle Chess were the most recent certifications"
 [^ref-32]: [Amazing Computing, Vol. 2 No. 8 (August 1987) – "Exploring the King's Quest Adventure Series" by Stephen R. Pietrowicz](https://archive.org/details/amazing-computing-magazine-1987-08) – Amiga review: animated characters, parser, spells, Manannan's schedule, "much more satisfying"
 [^ref-33]: [Atari Explorer, Vol. 7 No. 5 (September/October 1987), pp. 64–65 – King's Quest III review by Rick Teverbaugh](https://archive.org/details/Atari_Explorer_Volume_7_Number_5_1987-10_Atari_Explorer_Publications_US) – Atari ST review: graphics, seven spells, lack of innovation
-[^ref-34]: [Antic, Vol. 6 No. 9 (January 1988) – "STrange Adventure Worlds" by Sol and Rebecca Guber](https://archive.org/details/1988-01-anticmagazine) – Atari ST review: graphics, clock, difficulty, recommendation
+[^ref-34]: [Antic, Vol. 6 No. 9 (January 1988) – "STrange Adventure Worlds" by Sol Guber and a co-reviewer](https://archive.org/details/1988-01-anticmagazine) – Atari ST review: graphics, clock, difficulty, recommendation
 [^ref-35]: [ST Action, Vol. 1 No. 4 (August 1988) – Sierra feature](https://archive.org/details/ST_Action_Volume_1_Issue_4_1988-08_Gollner_Publishing_GB) – plot summary, pirates' sea voyage, difficulty and size
 [^ref-36]: [King's Quest III Manual](https://archive.org/details/manual_Kings_Quest_3_-_Manual) – original game manual, Internet Archive

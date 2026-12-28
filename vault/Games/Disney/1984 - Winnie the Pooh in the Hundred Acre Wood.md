@@ -11,7 +11,7 @@ series: Disney
 engine: Pre-AGI
 protagonist: Player (unnamed child)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2026-12-28'
 description: '*Winnie the Pooh in the Hundred Acre Wood* is an educational adventure
   game developed by Sierra On-Line with the Walt Disney Personal Computer Software staff,
   released in 1984 for the Apple II and Commodore 64, in which players return lost
@@ -20,7 +20,7 @@ tags: [1980s, adventure, al-lowe, disney, sierra]
 ---
 # Winnie the Pooh in the Hundred Acre Wood
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ The game is designed primarily as an exercise in mapmaking and provides children
 
 *Winnie the Pooh in the Hundred Acre Wood* was well received on release. In *Computer & Video Games* #52 (February 1986), Keith Campbell reviewed U.S. Gold's Commodore 64 disk release, calling it "unashamedly a game for kiddies" and praising the graphics as "excellent, quick to load and draw (especially for a Commodore), full of colour, and in a cartoony style worthy of the Disney name on the label." He concluded it was "a game to be highly recommended for younger children not yet into full-blown adventure games."[^ref-30] The scanned ratings box shows Atmosphere 8 and Personal 10; Lemon64 lists the review as 10/10.[^ref-30][^ref-12] *Your Commodore* No. 16 (January 1986) gave the game 8/10.[^ref-12]
 
-*Antic* (Volume 5, Number 4, August 1986) reviewed the Atari ST version in its ST Resource section. The reviewer, eight-year-old Rebecca Guber, wrote that it "is one of the best kids' adventure games that I have ever played. It has excellent graphics, but I wish that it had more screens."[^ref-33]
+*Antic* (Volume 5, Number 4, August 1986) reviewed the Atari ST version in its ST Resource section. The reviewer, an eight-year-old, wrote that it "is one of the best kids' adventure games that I have ever played. It has excellent graphics, but I wish that it had more screens."[^ref-33]
 
 *Apple User* (Volume 5, Number 8, August 1985) reviewed the Apple II version alongside *Mickey's Space Adventure*. Reviewers Denise and Cliff McKnight gave it 84% and singled it out among licensed titles: "There is a tendency for software houses to create a game around a famous character in the hope that the character sells the game. In the case of these games, they deserve to succeed on merit alone."[^ref-6] They noted that the Space bar cycles through the options and Return selects one, and that even their three-year-old could "exercise her sense of direction with the Pooh game, although the packaging suggests it's appropriate for ages 7 and up."[^ref-6]
 
@@ -258,6 +258,6 @@ Like Lowe's earlier *Troll's Tale*, the game needs no typing: players choose fro
 [^ref-30]: [Internet Archive – Computer and Video Games Issue 52 (February 1986)](https://archive.org/details/Computer_and_Video_Games_Issue_0052) – Keith Campbell's review of the C64 version, ratings box
 [^ref-31]: [ScummVM – AGI engine detection tables](https://github.com/scummvm/scummvm/blob/master/engines/agi/detection_tables.h) – Winnie the Pooh listed as a pre-AGI game (GAMEpre_P / GAMEpre_PO entries)
 [^ref-32]: [Internet Archive – Billboard, December 15, 1984](https://archive.org/details/bub_gb_nSQEAAAAMBAJ/page/n25/mode/2up) – article on the Disney–Sierra deal: Sierra "is selling three of the titles for about $40"; Al Lowe "took charge of" the Pooh game
-[^ref-33]: [Internet Archive – Antic Vol. 5 No. 4 (August 1986), pp. 72–73](https://archive.org/details/1986-08-anticmagazine/page/72/mode/2up) – Atari ST review by Rebecca Guber, age 8; mouse control; $24.95, age 7 and up
+[^ref-33]: [Internet Archive – Antic Vol. 5 No. 4 (August 1986), pp. 72–73](https://archive.org/details/1986-08-anticmagazine/page/72/mode/2up) – Atari ST review by an eight-year-old; mouse control; $24.95, age 7 and up
 [^ref-34]: [MobyGames – Specs (Wayback snapshot, February 2, 2026)](https://web.archive.org/web/20260202104837/https://www.mobygames.com/game/7274/winnie-the-pooh-in-the-hundred-acre-wood/specs/) – DOS: minimum CPU Intel 8088 / 8086; CGA, CGA Composite, Tandy/PCjr; 1 player
 [^ref-35]: [Game Developer – In-Depth: Al Lowe Talks Early-Days Adventure Genre Challenges In New Book](https://www.gamedeveloper.com/game-platforms/in-depth-al-lowe-talks-early-days-adventure-genre-challenges-in-new-book) – interview excerpt (July 30, 2010); Lowe: "They liked what I did on Winnie the Pooh"
