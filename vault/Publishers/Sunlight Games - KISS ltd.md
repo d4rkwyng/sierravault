@@ -4,12 +4,12 @@ type: publisher
 founded: 2008
 headquarters: "Cologne, Germany"
 parent_company: null
-last_updated: '2026-12-04'
+last_updated: '2026-12-28'
 related_companies: ["KISS Publishing Ltd"]
 ---
 # Sunlight Games
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -21,7 +21,7 @@ KISS Ltd. is credited as publisher of *Gold Rush! Anniversary* and *Gold Rush! 2
 
 The original *[[1988 - Gold Rush|Gold Rush!]]* was designed by Ken and Doug MacNeill and released by Sierra On-Line in 1988.[^ref-6][^ref-13] About ten years later, The Software Farm, "run by the original designers, bought the rights to the game from Sierra" and republished it as *California Gold Rush*.[^ref-8] The game opens in Brooklyn in 1848, just before the California Gold Rush.[^ref-6][^ref-8]
 
-According to Wikipedia, Sunlight Games "secured the rights and re-released the original version in July 2014".[^ref-6] Sunlight's Gold Rush! releases are the original game (*Gold Rush! Classic*), a remake (*Gold Rush! Anniversary*) and a sequel (*Gold Rush! 2*).[^ref-1][^ref-2][^ref-16] Sunlight has kept supporting them: on 30 May 2024, "more than nine years after the last update", it released a new update for *Gold Rush! Anniversary* on Steam, and in August 2025 it released version 1.0.5 of *Gold Rush! 2*.[^ref-9][^ref-27]
+According to Wikipedia, Sunlight Games "secured the rights and re-released the original version in July 2014".[^ref-6] Marco Sowa of Sunlight said in 2026 that the MacNeills did not sell the rights but agreed a time-limited deal that could be extended.[^ref-29] Sunlight's Gold Rush! releases are the original game (*Gold Rush! Classic*), a remake (*Gold Rush! Anniversary*) and a sequel (*Gold Rush! 2*).[^ref-1][^ref-2][^ref-16] Sunlight has kept supporting them: on 30 May 2024, "more than nine years after the last update", it released a new update for *Gold Rush! Anniversary* on Steam, and in August 2025 it released version 1.0.5 of *Gold Rush! 2*.[^ref-9][^ref-27]
 
 ## Games Published (Sierra Archive)
 
@@ -67,3 +67,4 @@ According to Wikipedia, Sunlight Games "secured the rights and re-released the o
 [^ref-26]: [Sunlight Games press release 05/2019](https://www.sunlight-games.com/PR/PM19/PM-0519-us.pdf) - 10 October 2019: launch of the "RetroTainment" label, starting with the Special Edition of Gold Rush! for the Amiga
 [^ref-27]: [Steam Community - "8 Years After Release: Gold Rush! 2 Gets an Update!" (Sunlight Games)](https://steamcommunity.com/app/609100/discussions/0/598541076225175026/) - "Version 1.0.5 is now available for PC via Steam"; update released August 2025
 [^ref-28]: [MobyGames - KISS Publishing Ltd.](https://www.mobygames.com/company/19807/kiss-publishing-ltd/) - Company entry: also known as "Kingstill International Software Services Ltd."; UK publisher launched in 2012 by Peter King and Darryl Still
+[^ref-29]: [dasklapptsonicht.de – "Gold Rush! (2)", September 2, 2026](https://www.dasklapptsonicht.de/gold-rush-2/) – in German: interview with Marco Sowa-Israel on the time-limited deal for the rights

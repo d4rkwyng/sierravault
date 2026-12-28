@@ -10,14 +10,14 @@ series: Gold Rush!
 engine: Unity
 protagonist: Jerrod Wilson
 sierra_lineage: Fan Project
-last_updated: '2026-12-21'
+last_updated: '2026-12-28'
 description: Gold Rush! Anniversary is a 2014 remake of the 1988 Sierra On-Line
   adventure game Gold Rush!, developed and published by Sunlight Games.
 tags: [2010s, adventure, gold-rush, sierra]
 ---
 # Gold Rush! Anniversary
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -113,7 +113,7 @@ The iOS App Store shows a 3.0 out of 5 rating from 12 ratings.[^ref-4] Users pra
 
 ### Origins
 
-The original Gold Rush! was among the last games Sierra On-Line produced with the AGI (Adventure Game Interpreter) interface and one of the most complex.[^ref-7][^ref-8] Its rights are held by The Software Farm, run by original designers Ken and Doug MacNeill, who kept the game on sale for years; Just Adventure suggested this was because of its educational value.[^ref-7][^ref-8] Sunlight Games secured the rights and first re-released the original as Gold Rush! Classic on Steam on July 25, 2014, ahead of the remake.[^ref-3][^ref-8]
+The original Gold Rush! was among the last games Sierra On-Line produced with the AGI (Adventure Game Interpreter) interface and one of the most complex.[^ref-7][^ref-8] Its rights are held by The Software Farm, run by original designers Ken and Doug MacNeill, who kept the game on sale for years; Just Adventure suggested this was because of its educational value.[^ref-7][^ref-8] Sunlight Games licensed the game from the MacNeills under a time-limited deal[^ref-28] and first re-released the original as Gold Rush! Classic on Steam on July 25, 2014, ahead of the remake.[^ref-3][^ref-8]
 
 In a July 2014 community interview with Adventure Corner, Marco Sowa of the Cologne studio said that work began in the Wintermute engine before the team switched to Unity in mid-to-late 2013: "Zu Beginn nutzten wir die Wintermute-Engine, sind Mitte/Ende 2013 jedoch auf die Unity-Engine umgestiegen" ("At the start we used the Wintermute engine, but in mid/late 2013 we switched to the Unity engine").[^ref-25] In the same interview the studio said German voice casting would follow: "Bei den deutschen Sprechern wird es in Kürze ebenfalls ein Sprechercasting geben" ("German voice casting will also take place shortly").[^ref-25]
 
@@ -259,7 +259,7 @@ Gold Rush! Anniversary has been bundled with the original game:
 
 ### Fan Projects
 
-Rather than a fan remake, the Anniversary edition is a licensed commercial production: Sunlight Games secured the rights to Gold Rush!, and the MacNeills are credited for the original game.[^ref-8][^ref-18] It was followed by an official sequel, Gold Rush! 2, released on Steam on April 28, 2017, whose story Sunlight Games says "came from the pen of the developers of the original game".[^ref-3]
+Rather than a fan remake, the Anniversary edition is a licensed commercial production, and the MacNeills are credited for the original game.[^ref-8][^ref-18] It was followed by an official sequel, Gold Rush! 2, released on Steam on April 28, 2017, whose story Sunlight Games says "came from the pen of the developers of the original game".[^ref-3]
 
 ### Related Publications
 
@@ -312,3 +312,4 @@ The original Gold Rush! held significant historical importance—Adventure Gamer
 [^ref-25]: [Adventure Corner – Community-Interview mit Sunlight Games](https://www.adventurecorner.de/articles/8284/community-interview-mit-sunlight-games) – 8 July 2014 (German): Wintermute then Unity, Cologne studio, German voice casting, Sebastian Krauß listed as "Lead Designer"
 [^ref-26]: [Gameboomers – Gold Rush Anniversary Edition review](http://www.gameboomers.com/reviews/Gg/Gold%20RushAnniversaryEdition/Gold%20Rush%20Anniversary%20Edition.htm) – flotsam, February 2015: grade C, voice acting "passable at best"
 [^ref-27]: [Steam – Gold Rush! Anniversary news feed](https://store.steampowered.com/feeds/news/app/319230/) – developer posts: Steam Cloud (11 May 2018), version 1.15 changelog (30 May 2024), Steam Cloud re-enabled (19 Aug 2024), 1.15 fix (25 Feb 2025), price cuts (3 Feb and 1 Sep 2015)
+[^ref-28]: [dasklapptsonicht.de – "Gold Rush! (2)", September 2, 2026](https://www.dasklapptsonicht.de/gold-rush-2/) – in German: interview with Marco Sowa-Israel on the time-limited deal for the rights
