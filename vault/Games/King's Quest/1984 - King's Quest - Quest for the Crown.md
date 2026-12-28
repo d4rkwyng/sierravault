@@ -11,7 +11,7 @@ series: King's Quest
 engine: AGI
 protagonist: Sir Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-12-26'
+last_updated: '2026-12-28'
 description: 'King''s Quest: Quest for the Crown is a landmark adventure game, credited
   with saving Sierra On-Line from the effects of the 1983 video game crash and with
   setting the standard for the graphical adventure genre.'
@@ -19,7 +19,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest: Quest for the Crown
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -196,7 +196,7 @@ King's Quest's success, and the reuse of its AGI engine, led to Sierra's success
 
 Reception was controversial—"many reviewers and gamers took offense at what they perceived as an attempt to 'destroy the classics'"[^ref-44]. The project was compared to colorizing classic black-and-white movies[^ref-10][^ref-44]. These reactions "essentially stopped work on future attempts to modernize later King's Quest installments"[^ref-44], though Sierra did go on to remake other AGI games in SCI: Space Quest (1991), Leisure Suit Larry (1991) and Police Quest (1992)[^ref-45].
 
-**AGD Interactive VGA Remake (2001):** Fan developers at AGD Interactive (formerly Tierra Entertainment) created a free VGA remake (2001) with a point-and-click interface and voice acting[^ref-2]; see [[2001 - King's Quest I VGA Remake]]. The King's Quest Omnipedia dates Tierra's version 1.0 to August 7, 2001 and the voice-pack edition to September 1, 2001[^ref-60]. AGDI reported over 5,000 downloads in the first month and nearly half a million in the first year[^ref-34]. The game was later completely remade as King's Quest I: Quest for the Crown Enhanced Edition (version 4.0), published under the AGDI name and dated January 17, 2009[^ref-60].
+**AGD Interactive VGA Remake (2001):** Fan developers at AGD Interactive (formerly Tierra Entertainment) created a free VGA remake (2001) with a point-and-click interface and voice acting[^ref-2]; see [[2001 - King's Quest I VGA Remake]]. The King's Quest Omnipedia dates Tierra's version 1.0 to August 7, 2001[^ref-60]; a separate voice pack followed on September 1, 2001[^ref-64]. AGDI reported over 5,000 downloads in the first month and nearly half a million in the first year[^ref-34]. The game was later completely remade as King's Quest I: Quest for the Crown Enhanced Edition (version 4.0), published under the AGDI name and dated January 17, 2009[^ref-60].
 
 ### Cultural Impact
 
@@ -332,3 +332,4 @@ The 2006 King's Quest Collection, sold on Steam, contains the 1990 SCI remake ra
 [^ref-61]: [US Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – registration TX0001460659, "King's quest (1502265): IBM PN 6024093", claimant International Business Machines Corporation, program code by Sierra On-Line; first published May 10, 1984 (search by registration number)
 [^ref-62]: [Time Extension – interview with Roberta and Ken Williams](https://www.timeextension.com/features/interview-roberta-and-ken-williams-on-how-colossal-cave-led-to-a-life-of-adventure) – Roberta Williams on wanting a third-person character and the limits of the Apple II
 [^ref-63]: [Retro365 – photograph of the Amiga box (Wayback, May 2024)](https://web.archive.org/web/20240523210742/https://retro365.blog/wp-content/uploads/2024/02/billede-10.11.2022-13.17.28-1.jpg) – Software Publishers Association "Certified Gold, over 100,000 sold" seal
+[^ref-64]: [AGD Interactive – King's Quest I release information](https://www.agdinteractive.com/games/kq1/about/aboutrelease.html) – version and voice pack dates

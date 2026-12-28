@@ -23,11 +23,11 @@ tags: [2000s, adventure, king-s-quest, sierra]
 
 ## Overview
 
-King's Quest I: Quest for the Crown VGA Remake is a fan-made reimagining of [[Roberta Williams]]' 1984 adventure game, released on August 7, 2001[^ref-1] by Tierra Entertainment (renamed AGD Interactive on December 10, 2003)[^ref-7]. The remake was created using the free Adventure Game Studio engine developed by Chris Jones; AGDI describes it as "the first complete fan-made adventure remake ever released, and the first to ever include a voice pack"[^ref-1]. According to AGDI, the team had "only intended to remake the game for our own practice and never really intended to show it to anyone else"[^ref-37]. AGDI reports that over 5,000 copies were downloaded in the first month and that "in the first year, that number jumped to nearly half a million"[^ref-2]; in a 2006 interview, Britney Brimhall gave a higher first-month figure, saying "70,000 people had downloaded it within the first month"[^ref-49].
+King's Quest I: Quest for the Crown VGA Remake is a fan-made reimagining of [[Roberta Williams]]' 1984 adventure game, released on August 7, 2001[^ref-1] by Tierra Entertainment (renamed AGD Interactive on December 10, 2003)[^ref-7]. The remake was created using the free Adventure Game Studio engine developed by Chris Jones; AGDI describes it as "the first complete fan-made adventure remake ever released, and the first to ever include a voice pack"[^ref-1]. According to AGDI, the team had "only intended to remake the game for our own practice and never really intended to show it to anyone else"[^ref-37]. AGDI reports that over 5,000 copies were downloaded in the first month[^ref-2].
 
 The remake upgrades the original game with VGA graphics, a point-and-click interface that mimics that of King's Quest V and VI, and full speech for all characters[^ref-44]; for version 2.0 Tom Lewandowski re-recorded the musical score digitally[^ref-46]. Erpy's official game guide on the AGDI site claims that "you'd be hard pressed to tell that it wasn't created by Sierra On-Line in their golden days"[^ref-4]. The game was released free of charge. Permission from Sierra's owner came later: by December 4, 2004 AGDI's legal page said Sierra's material was "used with permission"[^ref-51]. An Enhanced Edition (version 4.0) released on January 17, 2009 re-edited all backgrounds to remove collaged artwork, added narrator speech and lip-synced dialogue portraits, and introduced an optional "No Dead-Ends" gameplay mode[^ref-1][^ref-37].
 
-The remake directly addresses shortcomings of Sierra's own 1990 SCI remake, which featured only 16-color EGA graphics and retained the text parser interface[^ref-4]—a version that was considered a "total market failure"[^ref-2]. AGD Interactive's goal was to create the VGA point-and-click version of King's Quest I that Sierra never made, bringing the classic game to the same quality standard as King's Quest V[^ref-2].
+The remake directly addresses shortcomings of Sierra's own 1990 SCI remake, which featured only 16-color EGA graphics and retained the text parser interface[^ref-4]—a version AGDI calls a "total market failure"[^ref-2]. AGD Interactive's goal was to create the VGA point-and-click version of King's Quest I that Sierra never made, bringing the classic game to the same quality standard as King's Quest V[^ref-2].
 
 > [!info]- Game Info
 > **Developer:** [[AGD Interactive]] (Tierra Entertainment)[^ref-1]
@@ -60,7 +60,7 @@ Collected items are kept in an inventory where they can be examined and manipula
 
 ### Structure and Progression
 
-The remake keeps the non-linear structure of the 1984 original, which AGDI calls "revolutionary" for its time[^ref-2]. Daventry has few boundaries and appears to wrap around, except near certain rivers and islands[^ref-44]; Retro Freak Reviews, writing about the original game, counts "about 48 screens" without interiors[^ref-16]. Players can explore freely and tackle the three treasure quests in any order they choose[^ref-16].
+The remake keeps the non-linear structure of the 1984 original, which AGDI calls "revolutionary" for its time[^ref-2]. AGDI's hints guide notes that "the map of Daventry loops around"[^ref-52]; Retro Freak Reviews, writing about the original game, counts "about 48 screens" without interiors[^ref-16]. Players can explore freely and tackle the three treasure quests in any order they choose[^ref-16].
 
 - **The Magic Mirror:** Guarded by a dragon in a lair reached from the bottom of the old well[^ref-38]
 - **The Magic Chest:** Held by a giant in Cloudland, at the top of the beanstalk[^ref-38]
@@ -82,13 +82,15 @@ Random hazards roam parts of Daventry, including a dwarf who can steal items (ev
 
 ### Contemporary Reviews
 
-Adventure Gamers reviewed the remake in January 2004. Eivind Hagerup wrote that "it's amazing that such a small team (Tierra basically consists of two people) could create a gaming experience that brings memories right back to Sierra's heydays," while finding fault with a save-game list that could "randomly rearrange" itself, and concluded, "I can recommend this free download to any dedicated adventure gamer"[^ref-45]. Tom Hayes's FAQ/walkthrough for the game, hosted on Adventure Gamers, called it a "superb VGA remake" whose "graphics have been given a noteable upgrade and look absolutely stunning in places," adding, "I highly recommended it to all fans of adventure games"[^ref-3]. MobyGames lists a critic average of 86% (from 7 ratings), and a 2004 MobyGames player review by Silverblade called it "a truly professional effort, the graphics on par with Sierra's own Quest for Glory I remake"[^ref-18].
+Adventure Gamers reviewed the remake in January 2004. Eivind Hagerup wrote that "it's amazing that such a small team (Tierra basically consists of two people) could create a gaming experience that brings memories right back to Sierra's heydays," while finding fault with a save-game list that could "randomly rearrange" itself and with Josh Mandel's lines, which "sound like they were spoken through a tin can", and concluded, "I can recommend this free download to any dedicated adventure gamer"[^ref-45]. Tom Hayes's FAQ/walkthrough for the game, hosted on Adventure Gamers, called it a "superb VGA remake" whose "graphics have been given a noteable upgrade and look absolutely stunning in places," adding, "I highly recommended it to all fans of adventure games"[^ref-3]. MobyGames lists a critic average of 86% (from 7 ratings), and a 2004 MobyGames player review by Silverblade called it "a truly professional effort, the graphics on par with Sierra's own Quest for Glory I remake"[^ref-18].
+
+*Game Informer* covered AGDI's first two King's Quest remakes in April 2004, saying they had "been received with surprising enthusiasm" and that "many consider the AGDI versions as a bona fide part of the series"[^ref-53].
 
 User comments on the Adventure Game Studio database were largely positive; one player called it "amazing for a remake," praising it for keeping the same puzzles, dialogue and screens as Sierra's own remake[^ref-19]. Another credited the game with getting them "hooked to point and click adventures"[^ref-19]. The AGS Panel noted that while it "suffers from the same poor storyline and unexpected deaths" as the original, "it does feature original artwork and soundtrack"[^ref-19].
 
 ### Modern Assessment
 
-The game maintains strong ratings across multiple platforms. GamesNostalgia gave the remake an 81/100 editorial score, calling it "a must have for all the old school adventures lovers"[^ref-20]. MyAbandonware users rate it 4.63 out of 5 (8 votes)[^ref-21], while Metacritic shows a user score of 6.3/10 based on 9 ratings[^ref-22].
+GamesNostalgia gave the remake an 81/100 editorial score, calling it "a must have for all the old school adventures lovers"[^ref-20]. MyAbandonware users rate it 4.63 out of 5 (8 votes)[^ref-21], while Metacritic shows a user score of 6.3/10 based on 9 ratings[^ref-22].
 
 Home of the Underdogs (user rating 8.23 from 243 votes) praised the remake: "They have done this with an amazing professionalism. The game has improved in every aspect. If Sierra Studios were to have made this themselves, I doubt they'd have done it much differently"[^ref-43].
 
@@ -105,7 +107,7 @@ Home of the Underdogs (user rating 8.23 from 243 votes) praised the remake: "The
 
 The remake began as a practice project by two anonymous developers who would later be known as Anonymous Game Developer #1 and Anonymous Game Developer #2[^ref-24]. Developer #1 chose the company name "Tierra" because it was "the name of a mythical land that I'd created and written about as a kid. In Spanish, it meant Earth"[^ref-24].
 
-In a 2006 interview with Adventure Classic Gaming, Britney Brimhall said the project began as a King's Quest I parody that the team "assumed we'd be taking a sabbatical for about two weeks" to finish: "It took us nearly 9 months to complete the King's Quest I VGA remake! About halfway into the project, we decided to drop the parody idea altogether and created a one-to-one remake of the first King's Quest game"[^ref-49]. A separate parody, "Royal Quest: Retrieving Lost Shit," which MobyGames describes as featuring a "bad-ass" Graham more interested in fighting than solving puzzles, remained in development after the remake's release[^ref-7][^ref-18]: a developer journal dated August 9, 2001 looks forward to "getting back and working on Royal Quest"[^ref-40]. Royal Quest was cancelled in late 2001 because the developers "believed that it did not promote the values and tone they were trying to preserve in remaking the old Sierra classics"[^ref-7][^ref-40], and Brimhall said the Tierra name, suited to the parody, afterwards seemed "sort of gimmicky" and "relied too much on Sierra's name"[^ref-49]. The pair worked together remotely, preferring anonymity as "it goes against our purpose of releasing these games for a cause rather than for recognition"[^ref-24].
+In a 2006 interview with Adventure Classic Gaming, Britney Brimhall said the project began as a King's Quest I parody that the team "assumed we'd be taking a sabbatical for about two weeks" to finish: "It took us nearly 9 months to complete the King's Quest I VGA remake! About halfway into the project, we decided to drop the parody idea altogether and created a one-to-one remake of the first King's Quest game"[^ref-49]. A separate parody, "Royal Quest: Retrieving Lost Shit," which MobyGames describes as featuring a "bad-ass" Graham more interested in fighting than solving puzzles, remained in development after the remake's release[^ref-7][^ref-18]: a developer journal dated August 10, 2001 looks forward to "getting back and working on Royal Quest"[^ref-40]. Royal Quest was cancelled in late 2001 because the developers "believed that it did not promote the values and tone they were trying to preserve in remaking the old Sierra classics"[^ref-7][^ref-40], and Brimhall said the Tierra name, suited to the parody, afterwards seemed "sort of gimmicky" and "relied too much on Sierra's name"[^ref-49]. The pair worked together remotely, preferring anonymity as "it goes against our purpose of releasing these games for a cause rather than for recognition"[^ref-24].
 
 The developers aimed to create the VGA point-and-click version that Sierra never made. Erpy's guide notes that, unlike the other games Sierra remade, King's Quest I was never remade in VGA with a point-and-click interface[^ref-4]; Sierra's 1990 remake used 16-color EGA graphics[^ref-2] and still required players to type phrases[^ref-4]. AGDI's stated goal was to "remake King's Quest I: Quest for the Crown to the same level of quality as seen in Sierra's King's Quest V"[^ref-2].
 
@@ -113,23 +115,27 @@ The developers aimed to create the VGA point-and-click version that Sierra never
 
 Development was undertaken entirely by volunteers working without pay, which AGDI describes as "months of unpaid hard work", calling the remake and its future projects "our gift to the fans of the adventure gaming community"[^ref-2]. The initial release was built by just the two founding members, with the broader team expanding over subsequent versions[^ref-25].
 
-The team used the free Adventure Game Studio engine, which proved capable of recreating the Sierra adventure game experience faithfully[^ref-4]. Early versions used modified artwork with elements taken from other Sierra games, including King's Quest V[^ref-27] and Quest for Glory IV and V[^ref-44], combined with artwork from Sierra's 1990 SCI remake[^ref-44]. The King's Quest Fandom page for the Tierra version says "Some of the material is ripped from KQ5 (Dark Forest, Forest of Serenia, etc), Quest for Glory (QFG1VGA and QFG4)"[^ref-27]. AGDI later wrote that what it "found particularly jarring were the collaged and ripped elements of some backgrounds that had been taken from other Sierra games"[^ref-37].
+The team used the free Adventure Game Studio engine[^ref-4]. Early versions used modified artwork with elements taken from other Sierra games, including King's Quest V[^ref-27] and Quest for Glory IV and V[^ref-44], combined with artwork from Sierra's 1990 SCI remake[^ref-44]. The King's Quest Fandom page for the Tierra version says "Some of the material is ripped from KQ5 (Dark Forest, Forest of Serenia, etc), Quest for Glory (QFG1VGA and QFG4)"[^ref-27]. AGDI later wrote that what it "found particularly jarring were the collaged and ripped elements of some backgrounds that had been taken from other Sierra games"[^ref-37].
 
 For the Enhanced Edition (version 4.0), artists John Paul Selwood, Emily Selwood, and Johan Botes re-edited all of the original backgrounds; AGDI says "Every collaged area has been removed and re-edited with unique artwork"[^ref-37]. Britney Brimhall also redid the character dialogue pictures, which gained full lip-syncing[^ref-37].
 
 **Development Credits:**[^ref-7][^ref-18][^ref-25]
 - **Game Design:** Britney K. Brimhall, Christopher T. Warren (MobyGames; IMDb credits both as directors[^ref-23])
 - **Background Artists (v4.0):** John Paul Selwood, Emily Selwood, Johan Botes
-- **Music (original KQ1):** [[Ken Allen]]
+- **Original score (Sierra's 1990 version):** [[Ken Allen]][^ref-45]
 - **General MIDI Arrangements:** Tom Lewandowski
 - **Tierra Theme Music:** Rufus the Hat Rack
 - **Engine Creator:** Chris Jones (Adventure Game Studio)
+
+### Voice Recording
+
+The team had not planned any voice acting until a visitor to its site suggested contacting [[Josh Mandel]], Sierra's original voice of King Graham. By the first newsletter Mandel had agreed to "reprise the role of Graham once more"[^ref-54]. Asked why by Just Adventure, Mandel said that "doing voices is just plain fun", that the remake was "a great tribute to the original KQ series", and that "I was extremely flattered that they asked me to participate"[^ref-55].
 
 ### Technical Achievements
 
 The AGS database lists the game's graphics as 320x200 in 32-bit colour, with full narrator and character speech and digital music included in the download[^ref-19].
 
-Version 4.0 introduced several technical improvements including Windows Vista support, native Ogg Theora movies for cutscenes, and full lip-syncing for character dialogue[^ref-37]. AGDI's own announcement said the redone backgrounds made it "really does feel like playing a genuine Sierra game all the more"[^ref-37].
+Version 4.0 introduced several technical improvements including Windows Vista support, native Ogg Theora movies for cutscenes, and full lip-syncing for character dialogue[^ref-37]. AGDI's own announcement said the redone backgrounds meant that "it really does feel like playing a genuine Sierra game all the more"[^ref-37].
 
 The game's statistics reveal its scope: 2,865 sprites out of a 30,000 maximum capacity, 55 sprite folders, 122 views, 20 GUIs, 26 inventory items, 39 characters, and 3 dialog topics[^ref-1].
 
@@ -174,7 +180,7 @@ Certain Easter eggs from the original were not implemented, such as the response
 | 4.0 | January 17, 2009 | Windows | Enhanced Edition: re-edited backgrounds, narration, No Dead-Ends mode[^ref-1][^ref-37] |
 | 4.1 | September 1, 2010 (forum post: September 12) | Windows/Mac | Mac port added, bug fixes, new installer[^ref-1][^ref-37] |
 | 4.1b | November 18, 2010 | Windows | Patch with save-game and GUI fixes[^ref-36][^ref-37] |
-| 4.1c | by February 2011 | Windows | Launcher files merged into a single Launcher.exe[^ref-36] |
+| 4.1c | by February 2011 | Windows/Mac | Launcher files merged into a single Launcher.exe[^ref-36] |
 | 4.2 RC1 | July 21, 2024 | Windows | Engine upgrade to AGS 3.6.1, OpenGL support[^ref-6] |
 
 **AGS Engine Versions:**[^ref-6]
@@ -237,9 +243,9 @@ Josh Mandel reprised his role as Graham, having previously voiced the character 
 
 ### Sales and Commercial Impact
 
-As a free fan project, the remake generated no direct revenue. According to AGDI, the game was downloaded over 5,000 times in its first month of August 2001, with "nearly half a million" in its first year[^ref-2], while Brimhall's 2006 interview puts the first-month figure at 70,000 downloads[^ref-49]; AGDI also states that by September 2010 it had been downloaded over 494,000 times[^ref-1]. In a developer journal dated August 9, 2001, the lead developer wrote that the goal when the project started had been to reach 400 adventure game fans "within the span of my lifetime" and that in less than 48 hours 700 people had downloaded the game, which exceeded 20MB[^ref-40].
+As a free fan project, the remake generated no direct revenue. According to AGDI, the game was downloaded over 5,000 times in its first month of August 2001, and its developer journal counted nearly 7,000 downloads by September 9, 2001[^ref-40]. Brimhall's later recollection of 70,000 in the first month[^ref-49] is about ten times that count. AGDI also reports "nearly half a million" downloads in the first year[^ref-2] and over 494,000 by September 2010[^ref-1]. In a developer journal dated August 9, 2001, Anonymous Game Developer #1 wrote that the goal when the project started had been to reach 400 adventure game fans "within the span of my lifetime" and that in less than 48 hours 700 people had downloaded the game, which exceeded 20MB[^ref-40].
 
-Just Adventure's October 2001 "State of Adventure Gaming" column noted that the nearly three-year-old King's Quest VIII: Mask of Eternity was the top-selling adventure game of August 2001 (19,484 units), and offered only as a theory ("what if...") that players of the remake, which had passed 20,000 downloads through Just Adventure, might have gone on to buy it[^ref-41]. Wikipedia summarizes this as KQ8 sales having "skyrocketed" that month[^ref-7]. AGDI's January 17, 2009 announcement says Vivendi had planned to include the remake in its new King's Quest Collection, but the person who had agreed to include AGDI's remakes was laid off, the new team was never told, and "Vivendi went ahead and released the Collection while we were still working on the revamp"[^ref-37]. The project won multiple AGS Awards in 2001, including Best AGS Documentation, Best Animation in an AGS Game, and Best Room Art in an AGS Game[^ref-19].
+Just Adventure's October 2001 "State of Adventure Gaming" column noted that the nearly three-year-old King's Quest VIII: Mask of Eternity was the top-selling adventure game of August 2001 (19,484 units), and offered only as a theory ("what if...") that players of the remake, which had passed 20,000 downloads through Just Adventure, might have gone on to buy it[^ref-41]. The developers made the same link in *Computer Games* in October 2003, saying the game had "skyrocketed to the top ten best selling games list" in the month after their release[^ref-56]. AGDI's January 17, 2009 announcement says Vivendi had planned to include the remake in its new King's Quest Collection, but the person who had agreed to include AGDI's remakes was laid off, the new team was never told, and "Vivendi went ahead and released the Collection while we were still working on the revamp"[^ref-37]. The project won multiple AGS Awards in 2001, including Best AGS Documentation, Best Animation in an AGS Game, and Best Room Art in an AGS Game[^ref-19].
 
 ### Awards
 
@@ -256,7 +262,7 @@ Just Adventure's October 2001 "State of Adventure Gaming" column noted that the 
 
 AGD Interactive followed this remake with increasingly ambitious projects:
 - **King's Quest II: Romancing the Stones** – A remake of King's Quest II that AGDI says follows the tradition of its King's Quest I remake with updated graphics, the familiar Sierra point-and-click interface, an added storyline, deeper plot and fleshed-out characters, and was first released in December 2002[^ref-48]
-- **King's Quest III Redux: To Heir Is Human** – Reviewed by Destructoid in February 2011, which praised it as potentially "the definitive version of this timeless adventure game"[^ref-33]
+- **King's Quest III Redux: To Heir Is Human** – Released February 24, 2011[^ref-47]; Destructoid praised it as potentially "the definitive version of this timeless adventure game"[^ref-33]
 - **Quest for Glory II: Trial by Fire** – VGA remake released August 24, 2008[^ref-7]
 
 AGDI's Newsletter #7 said the team's future direction would "focus on creating commercial adventure game titles under the Himalaya Studios banner"[^ref-42]. AGDI's home page later announced Mage's Initiation: Reign of the Elements on January 30, 2019, calling it "A lovingly-crafted Adventure/RPG that harkens back to King's Quest and Quest for Glory"[^ref-47].
@@ -268,14 +274,14 @@ However, after Activision acquired Vivendi and the Sierra intellectual property,
 **Official AGDI Documentation:**[^ref-4]
 - **KQ1VGA Game Guide:** Written by Erpy; version 2.1 of the guide is on the AGDI website[^ref-4]
 
-**Original Sierra Publications:**
-- **King's Quest Companion:** Reference guide covering original game lore[^ref-50]
+**Companion Book:**
+- **The King's Quest Companion:** Peter Spear's guide to Sierra's King's Quest games, published by Osborne McGraw-Hill[^ref-50]
 
 ### Critical Perspective
 
-The remake was AGDI's first release and led directly to its later King's Quest II, King's Quest III and Quest for Glory II remakes[^ref-7]. The 2012 Wikipedia article on the remake says other community members were inspired by AGDI to work on their own remakes, such as Infamous Adventures with its King's Quest III and Space Quest II remakes[^ref-44].
+The remake was AGDI's first release, followed by its King's Quest II, Quest for Glory II and King's Quest III remakes[^ref-7]. The 2012 Wikipedia article on the remake says other community members were inspired by AGDI to work on their own remakes, such as Infamous Adventures with its King's Quest III and Space Quest II remakes[^ref-44].
 
-AGDI frames the project as a way to keep playable the game that, in its words, "can be credited as the game that started graphic adventure gaming on the PC"[^ref-2]. Like other AGDI, Phoenix Online and Infamous Adventures projects, it was released for free[^ref-35].
+AGDI presents the remake as a contribution to bringing classic adventure games "back to public attention", and says the original "can be credited as the game that started graphic adventure gaming on the PC"[^ref-2]. [[Roberta Williams]], asked about fan remakes by Just Adventure in 2001, said that as long as their makers did not denigrate her work or try to ruin her reputation, "I should take this as a compliment"[^ref-57]. Like other AGDI, Phoenix Online and Infamous Adventures projects, it was released for free[^ref-35].
 
 ## Purchase
 
@@ -284,7 +290,7 @@ This fan remake is not sold anywhere; AGDI states that "the game is not availabl
 ## Downloads
 
 **Official Download:**
-- [AGD Interactive Official Site](https://www.agdinteractive.com/games/kq1/download/download.html) – Free download, version 4.1[^ref-8]
+- [AGD Interactive Official Site](https://www.agdinteractive.com/games/kq1/download/download.html) – Free download, listed as version 4.1[^ref-8]
 - [AGDI Forum – v4.2 RC1](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) – Open-beta Release Candidate download[^ref-6]
 
 **SierraVault Mirror:**
@@ -365,3 +371,9 @@ This VGA remake reimagines Roberta Williams' original [[1984 - King's Quest - Qu
 [^ref-49]: [Adventure Classic Gaming – Britney Brimhall interview, first posted 26 May 2006 (Wayback, 2013 capture)](https://web.archive.org/web/20130118083146/http://www.adventureclassicgaming.com/index.php/site/interviews/210/) – parody origin, nine months, one-to-one remake, Tierra rename
 [^ref-50]: [Open Library – The King's Quest Companion (Peter Spear, Osborne McGraw-Hill, 3rd ed., 1993)](https://openlibrary.org/books/OL20958292M) – hint and walkthrough guide that retells the stories of the King's Quest games
 [^ref-51]: [AGD Interactive – Legal (Wayback Machine, December 4, 2004)](https://web.archive.org/web/20041204230224/http://www.agdinteractive.com:80/legal.php) – Sierra material "used with permission"
+[^ref-52]: [AGD Interactive – KQ1 Hints: Daventry](https://www.agdinteractive.com/games/kq1/hints/daventry.html) – map notes
+[^ref-53]: [Game Informer, April 2004 – "The Revival of Adventure Gaming" (scan on AGDI's site)](https://www.agdinteractive.com/pressmedia/pub-11.jpg)
+[^ref-54]: [Tierra Entertainment – Newsletter #1 (Wayback, June 2003)](https://web.archive.org/web/20030628012825/http://www.tierraentertainment.com:80/newsletters-01.php) – how Josh Mandel was asked to voice Graham
+[^ref-55]: [Just Adventure – Royal Quest interview (Wayback, December 2003)](https://web.archive.org/web/20031206031306/http://www.justadventure.com/Interviews/Royal_Quest/RQ.shtm) – Josh Mandel's reasons for taking part
+[^ref-56]: [Computer Games, October 2003, pp. 48-50 – "A Fascinating Re-Quest" by Jeff Lackey (scan on AGDI's site)](https://www.agdinteractive.com/pressmedia/pub-09.jpg)
+[^ref-57]: [Just Adventure – The State of Adventure Gaming, May 2001 (Wayback)](https://web.archive.org/web/20060104064142/http://www.justadventure.com/articles/State_of_Adventure_Gaming/01-05/May_01.shtm) – Roberta Williams on fan remakes
