@@ -30,7 +30,7 @@ Despite its historical setting and educational elements, the sequel failed to ac
 > [!info]- Game Info
 > **Developer:** [[Sunlight Games - KISS ltd|Sunlight Games]][^ref-1]
 > **Designer:** Story: Ken & Doug MacNeill, Marco Sowa[^ref-20][^ref-17]
-> **Publisher:** [[Sunlight Games - KISS ltd|Sunlight Games]] (Steam)[^ref-2]; Kiss Ltd listed by 3rd-strike, Just Adventure and Metacritic[^ref-5][^ref-26][^ref-11]
+> **Publisher:** [[Sunlight Games - KISS ltd|Sunlight Games]] (Steam today)[^ref-2]; Kiss Ltd listed by Steam in June 2017, and by 3rd-strike, Just Adventure and Metacritic[^ref-40][^ref-5][^ref-26][^ref-11]
 > **Engine:** Unity[^ref-30]
 > **Platforms:** Windows, macOS, Linux, iOS, Android[^ref-1]
 > **Release Year:** 2017
@@ -305,3 +305,4 @@ Just Adventure said of the game's history that "Its historical aspects are tacke
 [^ref-38]: [Sunlight Games shop (Wayback, January 2, 2018)](https://web.archive.org/web/20180102201308/http://shop.sunlight-games.com/) – "Bundle: 3 x Gold Rush!"
 
 [^ref-39]: [dasklapptsonicht.de – "Gold Rush! (2)", September 2, 2026](https://www.dasklapptsonicht.de/gold-rush-2/) – in German: article and interview with Marco Sowa-Israel; Doug MacNeill quoted from the *Making of Gold Rush! 2*
+[^ref-40]: [Steam – Gold Rush! 2 (archived 2 Jun 2017)](https://web.archive.org/web/20170602111708/http://store.steampowered.com/app/609100) – "Publisher: KISS ltd"

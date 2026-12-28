@@ -3,7 +3,7 @@ title: Gold Rush! Anniversary
 release_year: 2014
 developer: Sunlight Games
 designer: [Doug MacNeill, Ken MacNeill]
-publisher: Sunlight Games
+publisher: Sunlight Games, KISS Ltd
 genre: Adventure
 platforms: [Windows, Mac, Linux, iOS, Android]
 series: Gold Rush!
@@ -21,7 +21,7 @@ tags: [2010s, adventure, gold-rush, sierra]
 
 ## Overview
 
-Gold Rush! Anniversary is a 2014 remake of the 1988 Sierra On-Line adventure game Gold Rush!, developed and published by the German studio Sunlight Games.[^ref-2][^ref-8][^ref-17] Metacritic and Just Adventure's review, however, list KISS Ltd as publisher of the 2014 PC release.[^ref-7][^ref-13] The game takes players back to the California Gold Rush, which its store description calls "one of the most exciting times in American history", as Jerrod Wilson travels from New York to the goldfields of California.[^ref-2] It was released on Steam for Windows on November 7, 2014; the Mac version followed on Steam on November 15 and the Linux version on November 19, 2014, with iPad and Android versions arriving in March 2015.[^ref-3][^ref-17] GamingOnLinux reported the Linux port available on November 22, 2014, finding that it "seems to work almost perfectly".[^ref-24]
+Gold Rush! Anniversary is a 2014 remake of the 1988 Sierra On-Line adventure game Gold Rush!, developed by the German studio Sunlight Games.[^ref-2][^ref-8] The UK publisher KISS Ltd was named as publisher in the 2014 announcement and on the game's Steam page, which still listed it in June 2017; by June 2018 Steam named Sunlight Games instead, as it does today.[^ref-23][^ref-29][^ref-30][^ref-31][^ref-2] MobyGames credits Sunlight Games GmbH.[^ref-17] The game takes players back to the California Gold Rush, which its store description calls "one of the most exciting times in American history", as Jerrod Wilson travels from New York to the goldfields of California.[^ref-2] It was released on Steam for Windows on November 7, 2014; the Mac version followed on Steam on November 15 and the Linux version on November 19, 2014, with iPad and Android versions arriving in March 2015.[^ref-3][^ref-17] GamingOnLinux reported the Linux port available on November 22, 2014, finding that it "seems to work almost perfectly".[^ref-24]
 
 The Anniversary edition is a complete visual overhaul of the original AGI-based adventure, with more than 130 pre-rendered images and animated scenes.[^ref-4][^ref-8][^ref-23] The pixel art was replaced by 3D modelling, though Adventure Gamers felt the graphics looked closer to 2001 than 2014.[^ref-1][^ref-5] Players choose one of three routes to California—across the Isthmus of Panama, around Cape Horn, or overland across the Great Plains—which the developer bills as "3 adventures in one game".[^ref-2][^ref-6][^ref-23]
 
@@ -30,7 +30,7 @@ One of the defining features of the Anniversary edition is its dual control sche
 > [!info]- Game Info
 > **Developer:** Sunlight Games[^ref-2]
 > **Designer:** Doug MacNeill, Ken MacNeill (original game)[^ref-18]
-> **Publisher:** Sunlight Games[^ref-2][^ref-17]
+> **Publisher:** Sunlight Games[^ref-2][^ref-17]; KISS Ltd (Steam, 2014 to at least June 2017)[^ref-29][^ref-30]
 > **Engine:** Unity[^ref-17]
 > **Platforms:** Windows, Mac, Linux, iOS, Android[^ref-3]
 > **Release Year:** 2014
@@ -40,11 +40,11 @@ One of the defining features of the Anniversary edition is its dual control sche
 
 ## Story Summary
 
-Gold Rush! Anniversary follows the story of the 1988 original. Jerrod Wilson, a journalist living in Brooklyn, New York, receives a letter from his long-lost brother just as rumours of gold in California begin to spread.[^ref-7] Adventure Gamers' review names the brother James and notes that Jerrod has waited 11 years for word from him; in the 1988 original he is called Jake.[^ref-5][^ref-8] Just Adventure places the opening in 1848, while the store description frames the adventure around 1849, "when gold was discovered in California".[^ref-2][^ref-7]
+Gold Rush! Anniversary follows the story of the 1988 original. Jerrod Wilson, a journalist living in Brooklyn, New York, receives a letter from his long-lost brother just as rumours of gold in California begin to spread.[^ref-7] Adventure Gamers' review names the brother James and notes that Jerrod has waited 11 years for word from him (the remake's official FAQ says James left the city ten years ago); in the 1988 original he is called Jake.[^ref-5][^ref-8][^ref-32] Just Adventure places the opening in 1848, while the store description frames the adventure around 1849, "when gold was discovered in California".[^ref-2][^ref-7]
 
 Jerrod must first put his affairs in order in Brooklyn. According to Adventure Gamers, the two sea routes are only available to players who manage to sell their house and buy a ticket before news of the gold rush reaches New York.[^ref-5] The journey itself offers three historical routes: overland across the Great Plains and mountain ranges, across the Isthmus of Panama, or around Cape Horn at the tip of South America.[^ref-2]
 
-All routes lead to Sutter's Fort in California, at which point, as the store description puts it, "the adventure is still only half over".[^ref-2] There Jerrod continues the search for his brother while prospecting for gold himself.[^ref-7] Hooked Gamers credited the game with providing "a good education of the period".[^ref-10]
+All routes lead to Sutter's Fort in California, at which point, as the store description puts it, "the adventure is still only half over".[^ref-2] There Jerrod continues the search for his brother while prospecting for gold himself.[^ref-7] Hooked Gamers credited the game with providing "a good education of the period".[^ref-33]
 
 ## Gameplay
 
@@ -72,7 +72,7 @@ Adventure Gamers estimated that the game can be completed in as little as 90 min
 
 Adventure Gamers found "very few individual puzzles", describing the game instead as "one giant puzzle in itself" in which progress depends on having collected the right items.[^ref-5] Sunlight Games announced before release that the dead ends and random deaths of the original had been "optimized", but the same review found the remake "keeps these very frustrating dead ends intact": its reviewer had to consult a walkthrough after missing a gold coin in Brooklyn.[^ref-3][^ref-5] 3rd-strike.com, by contrast, found the remake "less aggressive in its punishments", noting that being run over by a horse carriage no longer kills the player.[^ref-1]
 
-The game uses a point-scoring system, which Just Adventure said makes it fun to replay in search of missed points.[^ref-7] Sunlight Games also added new textures, more detail and real-time shadows to the environments.[^ref-3] The digital storefronts describe the result as "optimized game-flow".[^ref-2][^ref-12]
+The game uses a point-scoring system, which Just Adventure said makes it fun to replay in search of missed points.[^ref-7]
 
 ## Reception
 
@@ -86,34 +86,40 @@ Just Adventure gave the game a B- grade. Reviewer Jeffry Houser described the or
 
 Adventure Gamers gave it 1.5 out of 5 stars. Courtney Ehrenhofler called it "as far as I can tell, a shot-for-shot remake of the original Gold Rush! with updated graphics that, instead of looking like they're circa 2014, seem closer to something released in 2001."[^ref-5] The review concluded: "If you're a hardcore fan of the Gold Rush! original, there might be some value in picking up Anniversary on sale. If you're not, don't waste your hard-earned riches."[^ref-5]
 
-Hooked Gamers scored the game 57/100, summarizing "On its original release in 1988, Gold Rush! would've been an impressive achievement. By today's standards, there's nothing here that would attract someone new to the remake."[^ref-10][^ref-13]
+Hooked Gamers scored the game 57/100, summarizing "On its original release in 1988, Gold Rush! would've been an impressive achievement. By today's standards, there's nothing here that would attract someone new to the remake."[^ref-33][^ref-13]
 
-GameOver.gr rated it 50/100. Metacritic's excerpt of the review calls it "An unreasonably expensive and mediocre remaster of a classic game".[^ref-13] An English translation of the review on the Gold Rush! Wiki describes it as "an amateur, fanmade effort, which under other circumstances would be given free or 4-5 euros."[^ref-10]
+GameOver.gr's review of January 13, 2015 is listed at 50/100 by Metacritic, whose excerpt calls the game "An unreasonably expensive and mediocre remaster of a classic game".[^ref-13][^ref-34] The Greek original describes it as an amateur, "fanmade" effort that in other circumstances would be given away free or sold for 4 to 5 euros.[^ref-34]
+
+Two further European reviews fell in between. Adventurespiele.net (Germany) gave it 64% on February 2, 2015, naming the price as the only major flaw: nearly 30 euros for at most two hours of play per route.[^ref-35] Adventure's Planet (Italy) gave it 60 out of 100 on November 24, 2014.[^ref-36]
 
 ### Modern Assessment
 
-On Steam, 67% of 67 user reviews are positive, a "Mixed" rating (December 2026).[^ref-2] On Metacritic, one user review calls the point-and-click interface "not intelligent" and the voice acting "atrocious".[^ref-13]
+On Steam, 67% of 67 user reviews are positive, a "Mixed" rating (December 2026).[^ref-2]
 
-The iOS App Store shows a 3.0 out of 5 rating from 12 ratings.[^ref-4] Users praised the game concept but criticized the touch controls. One reviewer wrote: "The controls are awful. I keep wishing I was just playing the original. This release just isn't fun to play."[^ref-4] Another called it a "Good game in need for more forgiving touch controls".[^ref-4]
+The iOS App Store shows a 3.0 out of 5 rating from 12 ratings.[^ref-4] Users praised the game concept but criticized the touch controls. One reviewer wrote: "The controls are awful. I keep wishing I was just playing the original. This release just isn't fun to play."[^ref-4] Another called it a "Good game in need for more forgiving touch controls".[^ref-4] On Google Play the game has 3.3 out of 5 from 40 reviews, and was last updated there on March 1, 2016.[^ref-37]
 
 **Aggregate Scores:**
 - **Steam User Reviews:** 67% positive (67 reviews, December 2026)[^ref-2]
 - **Adventure Gamers:** 1.5/5 stars[^ref-5]
 - **3rd-strike.com:** 7.0/10[^ref-1]
 - **Just Adventure:** B-[^ref-7]
-- **Hooked Gamers:** 57/100[^ref-13]
-- **Adventure Gamers (as listed by Metacritic, January 18, 2015):** 30/100[^ref-13]
+- **Adventurespiele.net:** 64%[^ref-35]
+- **Adventure's Planet:** 60/100[^ref-36]
+- **Hooked Gamers:** 5.7/10[^ref-33]
 - **GameOver.gr:** 50/100[^ref-13]
 - **Gameboomers:** C[^ref-26]
 - **Adventure Corner:** 54/100[^ref-10][^ref-22]
 - **App Store:** 3.0/5[^ref-4]
+- **Google Play:** 3.3/5 (40 reviews)[^ref-37]
 - **Metacritic User Score:** 3.3/10 (Generally Unfavorable, 4 ratings)[^ref-13]
 
 ## Development
 
 ### Origins
 
-The original Gold Rush! was among the last games Sierra On-Line produced with the AGI (Adventure Game Interpreter) interface and one of the most complex.[^ref-7][^ref-8] Its rights are held by The Software Farm, run by original designers Ken and Doug MacNeill, who kept the game on sale for years; Just Adventure suggested this was because of its educational value.[^ref-7][^ref-8] Sunlight Games licensed the game from the MacNeills under a time-limited deal with an option to extend it[^ref-28] and first re-released the original as Gold Rush! Classic on Steam on July 25, 2014, ahead of the remake.[^ref-3][^ref-8]
+The original Gold Rush! came late in Sierra's use of its AGI (Adventure Game Interpreter) engine.[^ref-8] Its rights are held by The Software Farm, run by original designers Ken and Doug MacNeill, who kept the game on sale for years; Just Adventure suggested this was because of its educational value.[^ref-7][^ref-8] Sunlight Games licensed the game from the MacNeills under a time-limited deal with an option to extend it[^ref-28] and first re-released the original as Gold Rush! Classic on Steam on July 25, 2014, ahead of the remake.[^ref-3][^ref-8]
+
+Sowa said in 2026 that the contract with the MacNeills was ready in about 2008 or 2009, but that four to five years passed before full work began. In that time the studio made some graphics proposals and a technical demo with six scenes set in Brooklyn. The PC version then took about a year. The studio agreed everything with the brothers, and Sowa said that Doug had the final say.[^ref-28]
 
 In a July 2014 community interview with Adventure Corner, Marco Sowa of the Cologne studio said that work began in the Wintermute engine before the team switched to Unity in mid-to-late 2013: "Zu Beginn nutzten wir die Wintermute-Engine, sind Mitte/Ende 2013 jedoch auf die Unity-Engine umgestiegen" ("At the start we used the Wintermute engine, but in mid/late 2013 we switched to the Unity engine").[^ref-25] In the same interview the studio said German voice casting would follow: "Bei den deutschen Sprechern wird es in Kürze ebenfalls ein Sprechercasting geben" ("German voice casting will also take place shortly").[^ref-25]
 
@@ -121,20 +127,25 @@ A developer diary for the remake went online on July 28, 2014, letting fans foll
 
 ### Production
 
-Adventure Gamers described the remake as "as far as I can tell, a shot-for-shot remake" of the original with modernized presentation.[^ref-5] The backgrounds are pre-rendered, while the animations and characters are shown in real-time 3D. The game was built in Unity.[^ref-8][^ref-17] Sunlight Games announced new textures, more detail and real-time shadows for the environments.[^ref-3]
+The backgrounds are pre-rendered, while the animations and characters are shown in real-time 3D. The game was built in Unity.[^ref-8][^ref-17] Sunlight Games announced new textures, more detail and real-time shadows for the environments.[^ref-3]
 
-The remake added newly recorded voice-overs and re-recorded music.[^ref-2][^ref-8] Adventure Gamers praised the "High quality music recording", but criticized the audio mixing: when music plays under the narrator, it "absolutely drowns out his voice".[^ref-5] The digital release was delayed one week, from October 31 to November 7, 2014.[^ref-3]
+The remake added newly recorded voice-overs and re-recorded music.[^ref-2][^ref-8] Adventure Gamers praised the "High quality music recording", but criticized the audio mixing: when music plays under the narrator, it "absolutely drowns out his voice".[^ref-5]
 
 **Development Credits:**[^ref-18]
 - **Developer:** Sunlight Games
 - **Executive Producer:** Marco Sowa
 - **Lead Programmer:** Tim Polak
+- **Programming:** Ben Hölzemer
+- **Scripting and Logic:** Tim Polak, Marco Sowa
 - **Graphics:** Ben Hölzemer, Marcus Hussock, Michael Schmitz, Marco Sowa, Claudia Zähle
 - **Lead Graphics:** Sebastian Krauß (so credited by MobyGames; Adventure Corner's 2014 interview instead headed him "Lead Designer")[^ref-25]
+- **Animations:** Sebastian Krauß, Angelique Kesselring
 - **Music Production and Arrangements:** Alon Kaplan
+- **Sound Designers:** Alon Kaplan, Arnold Nesis, Daniel Shemer
 - **Violin:** Ariella Zeitlin-Hoffman
 - **Text:** Tim Polak, Marco Sowa, Miriam Wähler
 - **Box Art:** Thomas Kronenberg
+- **Testers:** Christian Heinemann, Marcus Hussock, Lena Israel, Kathrin Meik, Oliver Obertanner, Liron Voormann
 - **Original Game:** Doug MacNeill, Ken MacNeill
 - **Original Composer (1988):** Anita Scott[^ref-8]
 
@@ -152,6 +163,7 @@ The headline features were the dual control system, which lets players switch be
 - **Processor:** Pentium 4 with 2 GHz or better
 - **Graphics:** DirectX-compatible graphics card with 512 MB RAM minimum
 - **Operating System:** Windows Vista, 7, 8, 10 or 11
+- **Mac:** Steam warns that the game is not compatible with macOS 10.15 Catalina or above
 
 Adventure Corner's review lists resolution options of 1280x720, 1366x768 and 1600x900.[^ref-10][^ref-22]
 
@@ -163,7 +175,7 @@ Adventure Corner's review lists resolution options of 1280x720, 1366x768 and 160
 
 ### Cut Content
 
-Players have noted several elements of the original game that were simplified or removed in the remake.[^ref-14][^ref-19] A Steam community thread from March 2015 lists missing content including:
+A player's Steam community thread from March 2015 lists elements of the original game that are missing from the remake, including:
 
 - Stokers on the ship during sea voyages
 - A cut scene in Rio de Janeiro
@@ -171,6 +183,8 @@ Players have noted several elements of the original game that were simplified or
 - Worker interactions at the sawmill
 - Robbers in the woods encounters
 - The gallows scene when players attempt claim jumping[^ref-19]
+
+Sunlight Games replied in the thread that such details had been discussed with the original developers. It said it had optimized the dead ends and cut the random deaths, but kept most of the game, "So only a few parts are missing".[^ref-19]
 
 Adventure Corner's review noted that a German voice-over, repeatedly promised during development, was dropped without comment, and that some German texts were left untranslated or mistranslated.[^ref-22] Steam still lists German for the interface and subtitles only, with full audio in English.[^ref-2]
 
@@ -181,7 +195,7 @@ Adventure Corner's review noted that a German voice-over, repeatedly promised du
 | — | November 7, 2014 | PC Steam | Initial Windows release[^ref-3] |
 | — | November 15, 2014 | Steam | Mac version released[^ref-3][^ref-17] |
 | 1.0.6 | November 18–19, 2014 | Steam | PC patch; Linux version released November 19[^ref-3][^ref-17] |
-| — | December 1, 2014 | PC Box | DRM-free DVD box ready for shipping[^ref-3] |
+| — | December 1, 2014 | PC Box | DRM-free DVD box ready for shipping[^ref-3]; the official FAQ gives November 28 as the box's release date[^ref-32] |
 | 1.1 | January 21, 2015 | Steam/DVD | Update patch for all versions[^ref-3] |
 | 1.1 | January 29, 2015 | Mac App Store | Mac App Store release, including the 1.1 fixes[^ref-3] |
 | 1.1 | March 2, 2015 | iPad | Initial iOS release[^ref-3][^ref-4] |
@@ -219,7 +233,7 @@ The Steam changelog for version 1.15 (May 2024) lists, among its fixes: "Bug in 
 **Audio Problems:**
 - Music sometimes drowns out narrator voice[^ref-5]
 - Minute-long cutscenes with only seconds of music[^ref-10]
-- Voice acting called "terrible" by Adventure Gamers and "atrocious" by a Metacritic user[^ref-5][^ref-13]
+- Voice acting called "terrible" by Adventure Gamers[^ref-5]
 
 ### Easter Eggs and Trivia
 
@@ -243,18 +257,18 @@ Specific sales figures for Gold Rush! Anniversary were not publicly disclosed. T
 The game now sells for $4.99 on Steam and €3.99 on FireFlower Games.[^ref-2][^ref-12][^ref-14] A boxed DRM-free version was ready for shipping on December 1, 2014.[^ref-3]
 
 **Pricing history:**
-- **November 7, 2014:** Steam launch at $34.99 (€29.99), with the digital Special Edition upgrade at €4.99.[^ref-3]
+- **November 7, 2014:** Steam launch at $34.99 (€29.99), with the digital Special Edition upgrade at €4.99.[^ref-3][^ref-7]
 - **February 3, 2015:** Steam price cut to $19.99, and the Special Edition to $24.99.[^ref-27]
 - **May 5, 2015:** The PC box version was reduced to €19.99, and the Special Edition box to €29.99.[^ref-3]
 - **September 1, 2015:** Steam price cut again, to $12.99/€10.99/£9.99, with the Special Edition at $14.99/€12.99/£10.99.[^ref-27]
-- **December 2026:** Steam's regular price is $4.99 for the game, with the Special Edition package at $5.99 and the Special Edition upgrade DLC at $1.99.[^ref-2] The iOS App Store lists it at $0.99.[^ref-4]
+- **December 2026:** Steam's regular price is $4.99 for the game, with the Special Edition package at $5.99 and the Special Edition upgrade DLC at $1.99.[^ref-2] The iOS App Store lists it at $1.99 and Google Play at $2.49.[^ref-4][^ref-37]
 - Gold Rush! Anniversary has no GOG listing as of December 2026.
 
 ### Collections
 
 Gold Rush! Anniversary has been bundled with the original game:
 
-- **Poly.Play Special Edition:** A collector's package containing the original Amiga version on 2 disks alongside a DVD with the PC Anniversary remake, playable without internet connection and DRM-free.[^ref-15]
+- **Gold Rush! Special Edition (Amiga):** A Sunlight Games collector's package, sold by the retailer Poly.Play among others, containing the original Amiga version on 2 disks alongside a DVD with the PC Anniversary remake, playable without internet connection and DRM-free.[^ref-15]
 - The game was sold through Steam, the Mac App Store, the iOS App Store, Google Play and the Amazon Appstore.[^ref-3]
 
 ### Fan Projects
@@ -263,12 +277,12 @@ Rather than a fan remake, the Anniversary edition is a licensed commercial produ
 
 ### Related Publications
 
-- **California Gold: Story of the Rush to Riches:** Written by Lou and Phyllis Zauner, this book was included with the original 1988 game and served as copy protection. A copy on CD is part of the Poly.Play Special Edition.[^ref-8][^ref-15]
-- **Gold Rush! Companion App:** Released for iOS on January 18, 2016, the app covers all three Gold Rush! versions. It includes a complete walkthrough, a making-of and the music of Gold Rush! Anniversary.[^ref-3]
+- **California Gold: Story of the Rush to Riches:** Written by Lou and Phyllis Zauner, this book was included with the original 1988 game and served as copy protection. A copy on CD is part of the Amiga Special Edition.[^ref-8][^ref-15]
+- **Gold Rush! Companion App:** Released for iOS on January 18, 2016, the app covers all three Gold Rush! versions. It offers a complete walkthrough, a making-of and the music of Gold Rush! Anniversary, which a German article describes as paid extras.[^ref-3][^ref-28]
 
 ### Critical Perspective
 
-The original Gold Rush! held significant historical importance—Adventure Gamers ranked it as the 96th-best adventure game ever released in 2011.[^ref-8] Adventure Gamers called the remake "A loyal remake to a fault" and concluded that "very little has been updated for the better".[^ref-5] Just Adventure judged the Anniversary edition "superior to the original" but too expensive.[^ref-7] Hooked Gamers felt that "there's nothing here that would attract someone new to the remake".[^ref-13] Sunlight Games continued to support the game long after launch, with a Steam update in May 2024 and an iOS update in September 2025.[^ref-3][^ref-4]
+In 2011 Adventure Gamers ranked the original Gold Rush! the 96th-best adventure game ever released.[^ref-8] Adventure Gamers called the remake "A loyal remake to a fault" and concluded that "very little has been updated for the better".[^ref-5] Just Adventure judged the Anniversary edition "superior to the original" but too expensive.[^ref-7] Hooked Gamers felt that "there's nothing here that would attract someone new to the remake".[^ref-33] Sunlight Games continued to support the game long after launch, with a Steam update in May 2024 and an iOS update in September 2025.[^ref-3][^ref-4]
 
 ## Downloads
 
@@ -303,13 +317,22 @@ The original Gold Rush! held significant historical importance—Adventure Gamer
 [^ref-15]: [Poly.Play – Gold Rush! Special Edition (Amiga)](https://polyplay.xyz/Gold-Rush_1) – physical collector's edition contents (retail product page, not a download)
 [^ref-17]: [MobyGames – Gold Rush! Anniversary releases](https://www.mobygames.com/game/106598/gold-rush-anniversary/releases/) – publisher/developer Sunlight Games GmbH, Unity engine, Windows/Mac/Linux release dates
 [^ref-18]: [MobyGames – Gold Rush! Anniversary credits (Windows)](https://www.mobygames.com/game/106598/gold-rush-anniversary/credits/windows/) – development team, voice actors, original game credit
-[^ref-19]: [Steam Community – "A lot missing from the original version"](https://steamcommunity.com/app/319230/discussions/0/618457398965959869/) – cut content list, dialogue and digging bugs (bjkatcher, March 2015)
+[^ref-19]: [Steam Community – "A lot missing from the original version"](https://steamcommunity.com/app/319230/discussions/0/618457398965959869/) – cut content list, dialogue and digging bugs, with Sunlight Games' reply (March 2015)
 [^ref-20]: [Steam Community – "Bug in Brooklyn at pier"](https://steamcommunity.com/app/319230/discussions/0/458604254438208210/) – pier walking bug, disappearing menu cursor
 [^ref-21]: [Steam Community – "is it worth it? (constructive discussion)"](https://steamcommunity.com/app/319230/discussions/0/624075036416610774/) – user comment on the $35 launch price
 [^ref-22]: [Adventure Corner – Gold Rush! Anniversary Review](https://www.adventurecorner.de/reviews/8926/gold-rush-anniversary-review) – Tobias Maack, 21 November 2014 (German): 54%, resolutions, promised German voice-over dropped, untranslated texts
 [^ref-23]: [WorthPlaying – Gold Rush Anniversary announced, coming soon, screens, trailer](http://worthplaying.com/article/2014/10/30/news/93987-gold-rush-anniversary-announced-coming-soon-screens-trailer/) – Rainier, 30 October 2014: Nov. 7, 2014 release, KISS Ltd. as publisher, "Over 130 pre-rendered images", three routes, Doug MacNeill quote
-[^ref-24]: [GamingOnLinux – Gold Rush! Anniversary Adventure Game Now Available On Linux](https://gamingonlinux.com/2014/11/gold-rush-anniversary-adventure-game-now-available-on-linux) – Liam Squires-Hand, 22 November 2014: Linux port available, "works almost perfectly"
+[^ref-24]: [GamingOnLinux – Gold Rush! Anniversary Adventure Game Now Available On Linux](https://gamingonlinux.com/2014/11/gold-rush-anniversary-adventure-game-now-available-on-linux) – Liam Squires-Hand, 22 November 2014: Linux port available, "seems to work almost perfectly"
 [^ref-25]: [Adventure Corner – Community-Interview mit Sunlight Games](https://www.adventurecorner.de/articles/8284/community-interview-mit-sunlight-games) – 8 July 2014 (German): Wintermute then Unity, Cologne studio, German voice casting, Sebastian Krauß listed as "Lead Designer"
 [^ref-26]: [Gameboomers – Gold Rush Anniversary Edition review](http://www.gameboomers.com/reviews/Gg/Gold%20RushAnniversaryEdition/Gold%20Rush%20Anniversary%20Edition.htm) – flotsam, February 2015: grade C, voice acting "passable at best"
 [^ref-27]: [Steam – Gold Rush! Anniversary news feed](https://store.steampowered.com/feeds/news/app/319230/) – developer posts: Steam Cloud (11 May 2018), version 1.15 changelog (30 May 2024), Steam Cloud re-enabled (19 Aug 2024), 1.15 fix (25 Feb 2025), price cuts (3 Feb and 1 Sep 2015)
 [^ref-28]: [dasklapptsonicht.de – "Gold Rush! (2)", September 2, 2026](https://www.dasklapptsonicht.de/gold-rush-2/) – in German: interview with Marco Sowa-Israel on the time-limited deal for the rights
+[^ref-29]: [Steam – Gold Rush! Anniversary (archived 31 Dec 2014)](https://web.archive.org/web/20141231201649/http://store.steampowered.com/app/319230/) – "Publisher: KISS ltd"
+[^ref-30]: [Steam – Gold Rush! Anniversary (archived 6 Jun 2017)](https://web.archive.org/web/20170606021255/http://store.steampowered.com/app/319230/) – "Publisher: KISS ltd"
+[^ref-31]: [Steam – Gold Rush! Anniversary (archived 15 Jun 2018)](https://web.archive.org/web/20180615095950/https://store.steampowered.com/app/319230/) – "Publisher: Sunlight Games"
+[^ref-32]: [GoldRush-Game.com – Remake FAQ](https://www.goldrush-game.com/en/remake/faq/) – brother James, box version "released at 28th November 2014"
+[^ref-33]: [Hooked Gamers – Gold Rush! Anniversary review](https://www.hookedgamers.com/pc/gold_rush_anniversary/review/article-1365.html) – Matt Porter, 12 November 2014: 5.7, "Provides a good education of the period"
+[^ref-34]: [GameOver.gr – Gold Rush!: Anniversary review (archived 10 Mar 2015)](https://web.archive.org/web/20150310125814/http://www.gameover.gr/reviews/item/29765-gold-rush-anniversary) – 13 January 2015, in Greek
+[^ref-35]: [Adventurespiele.net – Gold Rush! 1 Anniversary](https://www.adventurespiele.net/module-devReviews-getReview-id-1015.htm) – 2 February 2015, in German: 64% overall; "das einzige große Manko der Preis"
+[^ref-36]: [Adventure's Planet – Gold Rush! Anniversary](https://www.adventuresplanet.it/scheda_recensione.php?game=goldrushanniversary) – Simone Iacovino, 24 November 2014, in Italian: 60
+[^ref-37]: [Google Play – Gold Rush! Anniversary](https://play.google.com/store/apps/details?id=com.sunlightgames.goldrushanniversary) – price, 3.3 from 40 reviews, "Updated on Mar 1, 2016"
