@@ -10,7 +10,7 @@ series: King's Quest
 engine: AGI
 protagonist: King Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2026-12-28'
 composer: [Al Lowe]
 description: 'King''s Quest II: Romancing the Throne is the second installment in
   the King''s Quest series, released by Sierra On-Line in 1985 for IBM PC and PCjr.
@@ -20,7 +20,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest II: Romancing the Throne
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -171,7 +171,7 @@ Al Lowe composed and arranged the soundtrack—VGMPF lists fourteen pieces (Wiki
 
 ## Legacy
 
-In February 1987, Computer Entertainer reported that the first two King's Quest games had each earned Software Publishers Association gold awards for certified sales of over 100,000 units[^ref-46], and by mid-1987 the first three King's Quest games had together sold over 500,000 copies[^ref-2]; the box text of the 1987 King's Quest III release likewise reads "The best-selling 3-D animated adventure series. By Roberta Williams. Over 500,000 sold."[^ref-51]. The game served as a training ground for future Sierra legends—Scott Murphy and Mark Crowe (Space Quest) and Al Lowe (Leisure Suit Larry) all worked on the project[^ref-3][^ref-17].
+In February 1987, Computer Entertainer reported that the first two King's Quest games had each earned Software Publishers Association gold awards for certified sales of over 100,000 units[^ref-46]; the box text of the 1987 King's Quest III release reads "The best-selling 3-D animated adventure series. By Roberta Williams. Over 500,000 sold."[^ref-51]. The game served as a training ground for future Sierra legends—Scott Murphy and Mark Crowe (Space Quest) and Al Lowe (Leisure Suit Larry) all worked on the project[^ref-3][^ref-17].
 
 ### Remakes
 
