@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 description: Hoyle Board Games 2003 is Sierra Entertainment's 18-game Hoyle board
   game collection for Windows and Macintosh, released in autumn 2002 with bonus
   Palm OS and Windows CE handheld games.
@@ -19,7 +19,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Board Games 2003
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -68,7 +68,7 @@ The game was structured around its collection of 18 board games, allowing player
 - **Chinese Checkers:** Star-shaped board marble game
 - **Dominoes:** Tile-matching game
 - **DoubleCross:** Scrabble-style word game, new to Hoyle Board Games in this edition (previously in Hoyle Word Games 2002)[^ref-19][^ref-25]
-- **Gravity Tiles:** "a hybrid of mahjong tiles and Tetris";[^ref-19] MobyGames records it as part of Mahjong in the 2001 edition[^ref-33]
+- **Gravity Tiles:** "a hybrid of mahjong tiles and Tetris";[^ref-19] it was already one of the three Mahjong Tiles games in the 2001 edition[^ref-33]
 - **Mahjong Tiles:** Tile matching
 - **Mancala:** Ancient African counting game
 - **Master Match:** Code-breaking game in the style of Mastermind[^ref-30]
@@ -221,5 +221,5 @@ GameSpot found it well suited "to those quick breaks during the day," but noted 
 [^ref-30]: [MobyGames – Hoyle Table Games 2004](https://www.mobygames.com/game/13166/hoyle-table-games-2004/) – description of Master Match in the next year's edition, which kept the game
 [^ref-31]: [U.S. Copyright Office – Hoyle Board Games](https://publicrecords.copyright.gov/) – Registration PA0001151016; first published September 3, 2002
 [^ref-32]: [GameZone – Hoyle Table Games 2004 review (Wayback)](https://web.archive.org/web/20041220101202/http://pc.gamezone.com:80/gzreviews/r22814.htm) – "the renamed Hoyle Board Games 2003"
-[^ref-33]: [MobyGames – Hoyle Board Games 2001](https://www.mobygames.com/game/31043/hoyle-board-games-2001/) – Mahjong with the sub-games Concentration and Gravity Tiles
+[^ref-33]: [Sierra – Hoyle Board Games manual, 2000 (scan)](https://archive.org/download/Macintosh_Garden_Manuals_2023_G-H-I/hbg4_manual.pdf) – Mahjong Tiles, Memory Tiles and Gravity Tiles
 [^ref-34]: [Sierra – Hoyle support (Wayback, October 2002)](https://web.archive.org/web/20021016180721/http://hoyle.sierra.com/support.html) – Windows, Macintosh and handheld requirements

@@ -10,7 +10,7 @@ series: Hoyle Board Games
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2026-12-28'
 description: Hoyle Board Games 2001 is a sixteen-game
   board game compilation for Windows and Macintosh, developed and published by Sierra
   On-Line and released in 2000.
@@ -19,13 +19,13 @@ tags: [2000s, hoyle-board-games, sierra]
 ---
 # Hoyle Board Games 2001
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
-Hoyle Board Games 2001 is a compilation of classic board games developed and published by [[Sierra On-Line]][^ref-1]. MobyGames lists "Hoyle Board Games 5" as its install title[^ref-1]. It was released in 2000 for Windows and Macintosh[^ref-1]. Macworld credited the Mac version to Sierra Attractions, Sierra's casual gaming division, and gave its price as US$29.99[^ref-3]. The collection features sixteen classic board games, augmented by multimedia and full-color graphics[^ref-3]. TechWithKids listed the Mac and Windows release at 12/15/2000, described it as "a fabulous way to play 16 favorite board games," and named Sierra Attractions as the company[^ref-21].
+Hoyle Board Games 2001 is a compilation of classic board games developed and published by [[Sierra On-Line]][^ref-1]. Sierra's own demo page calls it Hoyle Board Games 4[^ref-26]; "Hoyle Board Games 5", which MobyGames gives as its install title, belongs to the next year's edition[^ref-1][^ref-27]. It was released in 2000 for Windows and Macintosh[^ref-1]. Macworld credited the Mac version to Sierra Attractions, Sierra's casual gaming division, and gave its price as US$29.99[^ref-3]. The collection features sixteen classic board games, augmented by multimedia and full-color graphics[^ref-3]. TechWithKids described it as "a fabulous way to play 16 favorite board games," and named Sierra Attractions as the company[^ref-21].
 
-GameSpot's Tim Soete wrote that the games keep "the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5]. Players can compete against animated computer opponents or play with other people[^ref-1][^ref-3]; most games support up to four players on one computer, and an Internet option lets players challenge live opponents online[^ref-5][^ref-21].
+GameSpot's Tim Soete wrote that the games keep "the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5]. Players can compete against animated computer opponents or play with other people[^ref-1][^ref-3]; most games support up to four players on one computer, and an Internet option lets Windows players challenge live opponents online[^ref-5][^ref-21][^ref-28].
 
 The package includes a manual, both electronic and hard copy, "detailing the rules and histories of all its games," and Macworld concluded that "players of all ages and skill levels will find something to enjoy"[^ref-3]. It is rated E for Everyone by the ESRB[^ref-17].
 
@@ -56,7 +56,7 @@ The game features Sierra's patented "facemaker" character creation system, which
 
 #### Included Games
 
-Hoyle Board Games 2001 contains 16 games, as counted by IGN, Macworld and GameSpot[^ref-6][^ref-3][^ref-5]. MobyGames lists them as follows, adding two Mahjong sub-games that no period source for this edition names (Sierra's own pages first name Gravity Tiles for the 2003 edition[^ref-23]), with its notes on the real-world games they resemble[^ref-1]:
+Hoyle Board Games 2001 contains 16 games, as counted by IGN, Macworld and GameSpot[^ref-6][^ref-3][^ref-5]. They are listed here with MobyGames' notes on the real-world games they resemble[^ref-1]:
 
 - **Backgammon**
 - **Battling Ships**
@@ -65,26 +65,27 @@ Hoyle Board Games 2001 contains 16 games, as counted by IGN, Macworld and GameSp
 - **Chinese Checkers**
 - **Dominoes**
 - **Line 'Em Up** – similar to Connect Four
-- **Mahjong**, with two sub-games using the same tileset:
-  - **Concentration**
-  - **Gravity Tiles** – a tile-matching game
+- **Mahjong Tiles**, which the manual counts as three games[^ref-29]:
+  - **Mahjong Tiles** – the classic pair-matching game
+  - **Memory Tiles** – pairs are found among face-down tiles, as in Concentration
+  - **Gravity Tiles** – groups of matching tiles are removed and those above fall down
 - **Mancala**
 - **Master Match** – Mastermind; GameSpot called it "one of the new additions"[^ref-5]
-- **Parchisi** – Parcheesi
+- **Pachisi** – Parcheesi
 - **Placer Racer** – similar to Puzzle Bobble (Macworld compared it to Breakout instead[^ref-3])
 - **Reversi** – like Othello
 - **Rummy Squares** – Rummikub; Macworld described it as a derivative of the Turkish game Okey[^ref-3]
 - **Snakes & Ladders** – Sierra's version of Chutes & Ladders
 - **Yacht** – Yahtzee
 
-IGN lists Mahjong as "Mahjong Tiles"[^ref-6]. IGN adds that the package includes "three card games" as well[^ref-6].
+IGN adds that the package includes "three card games" as well[^ref-6].
 
 #### Play Modes
 
 The collection supports multiple play modes[^ref-1]:
 - **Solo Play** – Against computer-controlled opponents[^ref-3]
 - **Local Multiplayer** – Most games can be played by up to four players on one computer[^ref-5]
-- **Internet Play** – Challenge and chat with live players over the Internet[^ref-5]; Macworld's reviewer found the in-game Internet button did not work for him, and noted the option was not mentioned in the manual[^ref-3]
+- **Internet Play** – Challenge and chat with live players over the Internet[^ref-5]; Macworld's reviewer found the in-game Internet button did not work for him, and noted the option was not mentioned in the manual[^ref-3]. Sierra's installation guide says that "Hoyle Internet games are not available for Macintosh"[^ref-28]
 
 Some games allow choice between solo play and multiplayer with other people or computer controlled characters[^ref-1].
 
@@ -98,7 +99,7 @@ Macworld pointed players to the manual for the rules: "Don't know the rules to R
 
 ### Contemporary Reviews
 
-MobyGames lists an 83% critic average from three reviews: Tech with Kids 100%, GamePen 80% and GameSpot 70%[^ref-1][^ref-11]. GameSpot's Tim Soete gave the game a score of 7 out of 10 (Good) in his December 14, 2000 review, praising the collection while noting its limited appeal to existing Hoyle fans[^ref-5]. Soete wrote that "the games have the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5].
+MobyGames lists Tech with Kids at 100% and GameSpot at 70%[^ref-11]. It also files a GamePen review here, but that review is of Hoyle Board Games 2002[^ref-27]. GameSpot's Tim Soete gave the game a score of 7 out of 10 (Good) in his December 14, 2000 review, praising the collection while noting its limited appeal to existing Hoyle fans[^ref-5]. Soete wrote that "the games have the same challenging play elements as that of their real-world counterparts, but they are enhanced with graphics and sound for a more engaging PC experience"[^ref-5].
 
 The review noted that "board game fans will appreciate the graphics and easy interface found in Hoyle Board Games, though some of the opponents' chatter may be a bit off-putting"[^ref-5]. However, Soete concluded that "the only real drawback is that if you're not new to the Hoyle Board Game series, you may not find much reason to upgrade to this version"[^ref-5].
 
@@ -111,7 +112,6 @@ GameSpot's Gord Goble reviewed a later edition (the one following Hoyle Board Ga
 ### Modern Assessment
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 83% (3 reviews)[^ref-1][^ref-11]
 - **MobyGames Players:** 4.2 out of 5 (1 rating)[^ref-11]
 - **My Abandonware Users:** about 4.3 out of 5[^ref-12]
 - **GameFAQs Users:** Good (6 ratings)[^ref-13]
@@ -120,7 +120,7 @@ GameSpot's Gord Goble reviewed a later edition (the one following Hoyle Board Ga
 
 ### Origins
 
-Hoyle Board Games 2001 followed the 1998 edition of Hoyle Board Games in Sierra's series[^ref-1][^ref-14]. Sierra's Hoyle board game compilations date back at least to 1991's *Hoyle: Official Book of Games – Volume 3*, which brought six board games to the computer[^ref-20].
+Hoyle Board Games 2001 followed a fourteen-game edition that Sierra sold as Hoyle Board Games 2000[^ref-30], itself the successor to the 1998 Hoyle Board Games[^ref-14]. The new edition added Master Match and Rummy Squares, and Mahjong Tiles took the place of Zen Bones[^ref-30][^ref-29]. Sierra's Hoyle board game compilations date back at least to 1991's *Hoyle: Official Book of Games – Volume 3*, which brought six board games to the computer[^ref-20].
 
 ### Production
 
@@ -133,8 +133,14 @@ The game was developed by Sierra On-Line, Inc.[^ref-1] Its four credited designe
 - **Creative Director:** Herb Perez
 - **Lead Artists:** [[Rabih AbouJaoudé]], Julian Love
 - **Designers:** [[Rabih AbouJaoudé]], Paul Horn, Robert L. Jerauld, Michael Katz
+- **Composers:** Mike Caviezel, Evan Schiller[^ref-29]
+- **Voices:** Allan Batchelder, Jock Blaney, Pat Cashman, Cynthia Doyer, Amy Frazier, William Hall Jr., Jeff Hoyt, M. J. King, Rodney Sherwood; recorded at Clatter and Din Studios, Seattle[^ref-29][^ref-31]
+
+Sierra Chest reports that the menu theme and the Placer Racer song are new, and that the other songs come from 1997's [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]][^ref-32].
 
 ### Technical Specifications
+
+**Windows requirements:** Windows 95, 98, 2000 or ME; Pentium 133; 16 MB RAM; 4X CD-ROM; 640 x 480 in 16-bit color; 90 MB of hard disk space[^ref-33]
 
 **Macintosh minimum requirements:**[^ref-7][^ref-3]
 - **Resolution:** 640 x 480
@@ -166,12 +172,13 @@ However, some users have reported that the game runs well on Windows 10[^ref-12]
 
 | Date | Platform | Notes |
 |------|----------|-------|
-| August 25, 2000 | Windows | Initial release date listed by IGN[^ref-6] |
-| 2000 | Macintosh | Mac release[^ref-1] |
+| August 25, 2000 | Windows | Release date listed by IGN, five weeks before Sierra's own first publication date[^ref-6] |
+| September 30, 2000 | Not stated | First publication date in Sierra's copyright registration, PA0000953940[^ref-34] |
+| October 3, 2000 | Windows, Macintosh | Release date given by Sierra Chest[^ref-35]; hoylegames.com announced that day that the new board games could be bought online[^ref-36] |
 | November 3, 2000 | Windows | European release date listed by GameFAQs[^ref-13] |
 | November 14, 2000 | Windows | Release date listed by GameFAQs and Metacritic[^ref-13][^ref-17] |
 
-No source we could verify gives a version number for any release.
+The US disc is version 1.0.0.0[^ref-37]. Sierra's online shop sold the game at US$29.95 in July 2001[^ref-38].
 
 ### Easter Eggs and Trivia
 
@@ -287,3 +294,16 @@ Reviewing a later edition in 2002, GameSpot's Gord Goble observed that Hoyle Boa
 [^ref-23]: [Sierra Hoyle Board Games page (Wayback, Dec 8, 2002)](https://web.archive.org/web/20021208064612/http://hoyle.sierra.com/boardgames.html) – 2003 edition: "18 classic games," Palm OS and Windows CE bonus games (cited for the 2003 line only)
 [^ref-24]: [Macworld – Sierra releases new Hoyle games for 2002](https://www.macworld.com/article/163096/hoyle.html) – Sep 30, 2001; 2002 edition: 16 games, hybrid PC/Mac CD-ROM, US$29.95 (cited for the 2002 line only)
 [^ref-25]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – series publisher dates (Sierra Entertainment 1996–2003, Encore 2005–2016); series context only
+[^ref-26]: [Sierra – Hoyle demo page (Wayback, Feb 4, 2001)](https://web.archive.org/web/20010204222100/http://hoylegames.com:80/hoyleboard_demo.html) – "Hoyle Board Games 4" demo
+[^ref-27]: [GamePen – Hoyle Board Games 2002 review, Jonah Falcon, Nov 30, 2001 (Wayback)](https://web.archive.org/web/20020701082709/http://gamepen.ugo.com:80/gamepen/review.asp?itemid=3974) – "The game installs as Hoyle Board Games 5" (cited for the 2002 edition only)
+[^ref-28]: [Sierra – Hoyle Board Games installation guide (scan)](https://archive.org/download/Macintosh_Garden_Manuals_2021_G-I/Hoyle_Board_Games_4.pdf) – "Hoyle Internet games are not available for Macintosh"
+[^ref-29]: [Sierra – Hoyle Board Games manual (scan)](https://archive.org/download/Macintosh_Garden_Manuals_2023_G-H-I/hbg4_manual.pdf) – three Mahjong Tiles games, composers, voice actors, recording studio
+[^ref-30]: [Sierra – Hoyle Board Games 2000 product page (Wayback, Nov 2, 2000)](https://web.archive.org/web/20001102131706/http://sierra.com:80/attractions/hoyle/product/standard/0,3217,boardgames,00.html) – previous edition: fourteen games, including Zen Bones
+[^ref-31]: [MobyGames – Hoyle Board Games 2001 credits (Windows)](https://www.mobygames.com/game/31043/hoyle-board-games-2001/credits/windows/) – voice actors
+[^ref-32]: [Sierra Chest – Hoyle Board Games 4, music (Wayback)](https://web.archive.org/web/20230602224825/https://sierrachest.com/index.php?a=games&id=582&title=hoyle-board-games-4&fld=music) – new menu theme and Placer Racer song
+[^ref-33]: [Sierra – Hoyle Board Games page (Wayback, Oct 19, 2000)](https://web.archive.org/web/20001019012437/http://www.hoylegames.com:80/hoyleboard_board.html) – Windows and Macintosh requirements, sixteen games
+[^ref-34]: [US Copyright Office – Public Records](https://publicrecords.copyright.gov/) – PA0000953940, "Hoyle board games.", first published September 30, 2000
+[^ref-35]: [Sierra Chest – Hoyle Board Games 4 (Wayback)](https://web.archive.org/web/20241010130738/https://sierrachest.com/index.php?a=games&id=582&title=hoyle-board-games-4&fld=general) – first release 2000-10-03
+[^ref-36]: [hoylegames.com front page (Wayback, Dec 4, 2000)](https://web.archive.org/web/20001204042900/http://www.hoylegames.com/) – post of 10/03/00: new Word, Card, Board and Casino games available to buy online
+[^ref-37]: [Sierra Chest – Hoyle Board Games 4, packaging (Wayback)](https://web.archive.org/web/20230602215359/https://sierrachest.com/index.php?a=games&id=582&title=hoyle-board-games-4&fld=box) – "PC/Mac CD-ROM, US, version 1.0.0.0"
+[^ref-38]: [Sierra online shop (Wayback, July 9, 2001)](https://web.archive.org/web/20010709055942/http://shop.sierra.com/OMBasketDetail.process?OMAction=AddToBasket&RestartFlow=t&OMLineMerchantId=1&OMQuantity=1&SKU=70988) – US$29.95
