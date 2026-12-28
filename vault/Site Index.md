@@ -509,7 +509,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## IndyCar
 
-- **1989** — [[1989 - Indianapolis 500 - The Simulation|Indianapolis 500: The Simulation]] — Last Updated: 2026-12-21
+- **1989** — [[1989 - Indianapolis 500 - The Simulation|Indianapolis 500: The Simulation]] — Last Updated: 2026-12-28
 - **1993** — [[1993 - IndyCar Racing|IndyCar Racing]] — Last Updated: 2026-12-06
 - **1995** — [[1995 - IndyCar Racing II|IndyCar Racing II]] — Last Updated: 2026-12-07
 - **1997** — [[1997 - CART Racing|CART Racing]] — Last Updated: 2026-12-05
