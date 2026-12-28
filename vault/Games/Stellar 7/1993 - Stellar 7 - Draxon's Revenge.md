@@ -10,7 +10,7 @@ series: Stellar 7
 engine: Unknown/unnamed
 protagonist: Terran Commander (Raven Pilot)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-21'
+last_updated: '2026-12-28'
 description: 'Stellar 7: Draxon''s Revenge is a 1993 first-person sci-fi tank simulation
   game developed and published by Dynamix for the 3DO Interactive Multiplayer. Players
   command the Raven super-tank against Gir Draxon''s Arcturan armada across seven worlds.'
@@ -18,7 +18,7 @@ tags: [1990s, dynamix, sierra, simulation, stellar-7]
 ---
 # Stellar 7: Draxon's Revenge
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -34,7 +34,7 @@ The Raven survives on its energy reserve: when energy reaches zero its shields f
 > **Publisher:** Dynamix (NA), T&E Soft (JP)[^ref-18][^ref-27]
 > **Engine:** Not documented
 > **Platforms:** 3DO Interactive Multiplayer[^ref-1]
-> **Release Year:** 1993 (NA), March 26, 1994 (JP, per MobyGames; March 20, 1994 per Wikipedia)[^ref-27][^ref-1]
+> **Release Year:** 1993 (NA), March 26, 1994 (JP; March 20, 1994 per Wikipedia)[^ref-34][^ref-27][^ref-1]
 > **Series:** Stellar 7[^ref-3]
 > **Protagonist:** Terran Commander (Raven Pilot)
 > **Sierra Lineage:** Sierra Label (Dynamix)
@@ -98,11 +98,13 @@ Stellar 7: Draxon's Revenge received mixed reviews on release. *Entertainment We
 
 *Electronic Gaming Monthly* (January 1994, issue 54) gave it 8, 8, 7, 6 and 7 from its five Review Crew members, 36 out of 50 in total. The capsule said: "Fans of the PC version will be pleasantly surprised by this perspective shooter in the vein of Battlezone! Excellent sounds and graphics (no surprise there) take first chair to the control: it isn't as responsive as it should be."[^ref-29] *GamesMaster* in the UK scored it 61 per cent in its review of the import; MobyGames dates the review to April 1994.[^ref-30][^ref-10] Its verdict was "a stale formula given a smidgen of new life with a flash soundtrack and new graphics. But this isn't enough to salvage this from the retirement home for old games."[^ref-30] *Famitsu* rated the Japanese release 21 out of 40 in its April 29, 1994 issue (no. 280), according to Wikipedia's citation of that review.[^ref-1]
 
+*Die Hard Game Fan* (February 1994) called it "graphically beautiful" but "plagued with problems": "The most troublesome downfall is the sluggish control and slow down." It also found the game short, with seven quick levels and no continues or passwords.[^ref-35] Germany's *MAN!AC* (February 1994) admired the graphics and the intro, but found the controls imprecise ("unpräzise") and weapon selection needlessly complicated.[^ref-36]
+
 The *Los Angeles Times* reviewed the $59.95 3DO disc in September 1994: "This is one great game." Reviewer William Schiffmann said control was "very good," though lining up shots at speed was not always easy and the weapons could not be elevated to hit flying enemies.[^ref-25]
 
 ### Retrospective Assessment
 
-In 2007 The Video Game Critic gave the game a C+. He described it as "much like Battlezone (Atari 2600, 1983) updated for the 90's," with graphics that "are commendable, with clean visuals and an exceptionally smooth frame-rate." He joked that it was "saddled with a ridiculous name that makes people not want to play it!"[^ref-26] He found the special powers "disappointingly lame," adding that "even the 'super cannon' is only a marginal improvement over your default weapon." He concluded that it "could use some pizzazz, but it serves its purpose as a slick arcade shooter for the 3DO."[^ref-26]
+In 2007 The Video Game Critic gave the game a C+. The site described it as "much like Battlezone (Atari 2600, 1983) updated for the 90's," with graphics that "are commendable, with clean visuals and an exceptionally smooth frame-rate." It joked that the game was "saddled with a ridiculous name that makes people not want to play it!"[^ref-26] It found the special powers "disappointingly lame," adding that "even the 'super cannon' is only a marginal improvement over your default weapon." It concluded that the game "could use some pizzazz, but it serves its purpose as a slick arcade shooter for the 3DO."[^ref-26]
 
 The French site Retro Archives gave the 3DO version 13/20. It called the game a "remake du remake" ("remake of the remake") poorly disguised as a sequel, a little prettier and more detailed than the version of three years earlier but with nothing new to offer, and concluded: "Amusant cinq minutes, mais pas beaucoup plus" ("Fun for five minutes, but not much more").[^ref-31] Hardcore Gaming 101 called it "an excellent rendition of Stellar 7" but "brutally difficult", because it has "no extra lives and no continues".[^ref-32]
 
@@ -137,7 +139,7 @@ According to the manual, the game was led by brothers Darek and Peter Lukaszuk, 
 
 ### Technical Achievements
 
-InterAction's Ken Embery wrote that Dynamix's designers "used the machine's three Megs of memory to give players sure-footed control, millions of colors, killer CD-quality techno-rock music, and lightning fast in-game action."[^ref-21] The game uses texture-mapped polygonal graphics with 2D sprites for some objects and full CD audio, including narrated cutscenes.[^ref-5] Computer Gaming World praised its CD audio, its texture mapping and its bit-mapped explosions.[^ref-22]
+InterAction's Ken Embery wrote that Dynamix's designers "used the machine's three Megs of memory to give players sure-footed control, millions of colors, killer CD-quality techno-rock music, and lightning fast in-game action."[^ref-21] The game uses texture-mapped polygonal graphics with 2D sprites for some objects and full CD audio, including narrated cutscenes.[^ref-5] The box promised "blazingly fast arcade action at 24 frames per second".[^ref-37] Computer Gaming World praised its CD audio, its texture mapping and its bit-mapped explosions.[^ref-22]
 
 The movies were made by Peter Lewis and Mark Peasley, and the narration was voiced by Michael Dorn and Sher Alltucker.[^ref-20]
 
@@ -161,9 +163,9 @@ The manual credits both performers under "Narration" without naming roles.[^ref-
 
 ### Sales and Commercial Impact
 
-Stellar 7: Draxon's Revenge was part of the first wave of 3DO software. In the same roundup, Entertainment Weekly set the $699 system against the Super Nintendo, Sega Genesis, Game Boy and Game Gear.[^ref-9] No sales figures for the game have been found.
+Stellar 7: Draxon's Revenge was part of the first wave of 3DO software. In the same roundup, Entertainment Weekly set the $699 system against the Super Nintendo, Sega Genesis, Game Boy and Game Gear.[^ref-9] Sierra's *InterAction* magazine claimed in Spring 1994 that the game was "a megahit for 3DO! Two out of every three owners of the revolutionary new 3DO system purchased it." It gave no number of copies, and no independent sales figure has been found.[^ref-33] The magazine added that the game had appeared in news stories on NBC's *The Today Show* and CNN.[^ref-33] Sierra's own mail-order price that spring was $64.95.[^ref-33]
 
-The game was published in North America by Dynamix and in Japan by T&E Soft as "Stellar 7: Draxon no Gyakushuu."[^ref-7][^ref-27] MobyGames dates the Japanese release to March 26, 1994, at JPY 8,800, and VGChartz also gives March 26, 1994.[^ref-11][^ref-27] Wikipedia and Giant Bomb give March 20, 1994 instead.[^ref-1][^ref-4]
+The game was published in North America by Dynamix and in Japan by T&E Soft as "Stellar 7: Draxon no Gyakushuu."[^ref-7][^ref-27] MobyGames dates the Japanese release to March 26, 1994, at JPY 8,800, and VGChartz also gives March 26, 1994.[^ref-11][^ref-27] The Japanese magazine *GameWalker* printed the same date and price in June 1995.[^ref-34] Wikipedia and Giant Bomb give March 20, 1994 instead.[^ref-1][^ref-4]
 
 ### Collections
 
@@ -171,7 +173,7 @@ Stellar 7: Draxon's Revenge has not been included in any known compilation relea
 
 ### Fan Projects
 
-No significant fan projects, remakes, or mods have been documented for Stellar 7: Draxon's Revenge, likely due to its exclusive release on the 3DO platform and the relative obscurity of that console.
+No significant fan projects, remakes, or mods have been documented for Stellar 7: Draxon's Revenge.
 
 ### Related Publications
 
@@ -229,3 +231,8 @@ Draxon's Revenge arrived as one of the first 3DO games, when critics were still 
 [^ref-30]: [GamesMaster (UK) issue 16, p.71, review by Les Ellis (scan)](https://retrocdn.net/images/b/b6/GamesMaster_UK_016.pdf#page=71) – "Stellar 7" for 3DO, Dynamix, import £40; Judgement 61; review date April 1994 per MobyGames
 [^ref-31]: [Retro Archives – Stellar 7](https://retroarchives.fr/stellar-7/) – French review of each version of the game; 3DO version 13/20
 [^ref-32]: [Hardcore Gaming 101 – Stellar 7: Draxon's Revenge](https://www.hardcoregaming101.net/stellar-7-draxons-revenge/) – gameplay, difficulty, cinemas and CD audio
+[^ref-33]: [InterAction, Spring 1994, pp. 14 and 25 (Internet Archive)](https://archive.org/details/inter-action-issue-20-spring-1994) – News Notes: "Two out of every three owners"; order form: $64.95, prices effective 2/1/94 to 5/31/94
+[^ref-34]: [GameWalker No. 8, June 1995, p. 32 (Internet Archive)](https://archive.org/details/GameWalker-1995-06) – T&E Soft, released March 26, 1994, 8,800 yen
+[^ref-35]: [Die Hard Game Fan vol. 2 no. 2, February 1994, pp. 134–135 (Internet Archive)](https://archive.org/details/GamefanVolume2Issue02) – unscored review
+[^ref-36]: [MAN!AC 2/1994 (Internet Archive)](https://archive.org/details/MANIAC.N004.1994.02-DURiAN) – unscored look at the 3DO version
+[^ref-37]: [MobyGames – Draxon's Revenge, US box back](https://cdn.mobygames.com/covers/3896902-stellar-7-draxons-revenge-3do-back-cover.jpg) – "Dynamix, part of the Sierra family"
