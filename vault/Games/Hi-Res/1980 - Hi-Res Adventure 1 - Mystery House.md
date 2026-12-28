@@ -11,7 +11,7 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: Unnamed protagonist
 sierra_lineage: Core Sierra
-last_updated: '2026-12-06'
+last_updated: '2026-12-28'
 description: Mystery House is the 1980 Apple II murder-mystery adventure designed and
   illustrated by Roberta Williams and programmed by Ken Williams, released by On-Line
   Systems in May 1980 and widely regarded as the first graphical adventure game.
@@ -19,11 +19,11 @@ tags: [1980s, adventure, hi-res-adventure, roberta-williams, sierra]
 ---
 # Hi-Res Adventure #1: Mystery House
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
-Mystery House is an adventure game for the Apple II, released by On-Line Systems in May 1980[^ref-6]. HistoryLink gives the exact date as May 5, 1980[^ref-27]. It was designed, written and illustrated by [[Roberta Williams]] and programmed by [[Ken Williams]][^ref-2]. It was the couple's first game, and its success launched their business, On-Line Systems, which was later renamed [[Sierra On-Line]][^ref-27]. Mystery House is widely regarded as the first adventure game with graphics[^ref-6][^ref-24]. Sierra's own 1987 public-domain notice called it "THE FIRST GRAPHIC ADVENTURE"[^ref-13], and later sources state this as plain fact[^ref-16][^ref-17][^ref-27]. Others qualify it: Wikipedia notes that graphical dungeon-crawl role-playing games such as *pedit5* (1975) used graphics earlier, though no earlier story-based adventure game did[^ref-1]. In his essay on the history of horror in video games, Richard Rouse III names Mystery House as "one of the first graphical adventures" on the path of the genre after *Zork*[^ref-4].
+Mystery House is an adventure game for the Apple II, released by On-Line Systems in May 1980[^ref-6]. HistoryLink gives the exact date as May 5, 1980[^ref-27], the day the company later kept as its anniversary[^ref-35]. It was designed, written and illustrated by [[Roberta Williams]] and programmed by [[Ken Williams]][^ref-2]. It was the couple's first game, and its success launched their business, On-Line Systems, which was later renamed [[Sierra On-Line]][^ref-27]. Mystery House is widely regarded as the first adventure game with graphics[^ref-6][^ref-24]. Sierra's own 1987 public-domain notice called it "THE FIRST GRAPHIC ADVENTURE"[^ref-13], and later sources state this as plain fact[^ref-16][^ref-17][^ref-27]. Others qualify it: Wikipedia notes that graphical dungeon-crawl role-playing games such as *pedit5* (1975) used graphics earlier, though no earlier story-based adventure game did[^ref-1]. In his essay on the history of horror in video games, Richard Rouse III names Mystery House as "one of the first graphical adventures" on the path of the genre after *Zork*[^ref-4].
 
 The player is locked inside an abandoned Victorian mansion with seven other people[^ref-1]. A note found in the entry hall points to a treasure hunt for hidden jewels, but the other guests soon turn up dead around the house[^ref-24]. Writers have linked the setting and story to Agatha Christie's *And Then There Were None* and the board game *Clue*[^ref-6]. *Softalk* reported in February 1981 that Roberta based Mystery House on Christie's *Ten Little Indians* (*And Then There Were None*) and the board game *Clue*[^ref-30], and in a 1988 *Computer Gaming World* interview she confirmed both: "Yes, as well as the game, Clue"[^ref-31].
 
@@ -69,15 +69,20 @@ The player collects objects, finds concealed passages and gets past obstacles wh
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | Computer Gaming World (Jan–Feb 1982) | No score | "Considerably more difficult and provides many traps for the unwary in a wonderfully Victorian setting"[^ref-5] |
-| Softalk (October 1980) | Bestseller list | Ranked seventh: "Hi-Res Adventure: Mystery House was a clear-cut and strong seventh"[^ref-34] |
+| Creative Computing (December 1980) | No score | "The graphics are very nice, showing the rooms and objects in detail"[^ref-36] |
 
 Mark Marlow reviewed Mystery House for *Computer Gaming World*'s January–February 1982 issue, alongside Mission: Asteroid and The Wizard and the Princess. He wrote that "Mystery House is considerably more difficult and provides many traps for the unwary in a wonderfully Victorian setting"[^ref-5].
+
+*Creative Computing* had mentioned the game in December 1980, under the wrong title *Mystery Mansion*. It said the game "should please *Adventure* fans", and the writer admitted: "I keep getting lost in the forest outside the kitchen"[^ref-36].
 
 ### User Ratings
 These are aggregate user scores, not critical reviews. MobyGames lists a Moby Score of 6.7 from 29 player ratings[^ref-13]. MyAbandonware shows 4.07/5 from 15 votes[^ref-12].
 
 ### Sales Performance
+*Softalk*'s monthly Top Thirty, a poll of Apple retailers, first shows Mystery House in October 1980, as "a clear-cut and strong seventh"[^ref-34]. It was tenth the next month[^ref-37] and 23rd in December[^ref-38]. It missed the January and May 1981 lists but made every other one up to August 1981, when it was 23rd again[^ref-39]. In July 1984 *Softalk* called it "a surprisingly strong performer" among adventure games[^ref-40].
+
 Sales figures for Mystery House differ widely, and none comes from audited records:
+- **Softalk (January 1984):** "Within a year, *Mystery House* had grossed an unexpected $167,000 in sales"[^ref-41].
 - **Ken Williams (1995):** "Our goal was to sell 10,000 copies… We wound up selling a LOT more than 10,000 copies"[^ref-28].
 - **Chicago Tribune (1989):** the couple hoped "to sell a hundred copies of it. The game sold 10,000"[^ref-10].
 - **GamePro (2007):** the game sold "copies in the tens of thousands"[^ref-17].
@@ -109,9 +114,11 @@ Sources differ on whose idea the pictures were:
 The Williamses bought a VersaWriter, a tracing tablet for the Apple II, from Peripherals Plus[^ref-30][^ref-9]. A sketch is placed under its transparent surface and traced with a stylus[^ref-9]. Ken wrote his own software to drive it[^ref-9].
 
 Sources disagree on the number of pictures:
+- **On-Line Systems' first advertisement (May 1980):** "over a hundred Hi-Res pictures"[^ref-42].
 - **Maher:** Ken and Roberta provided pictures for every location, "amounting to some 30 illustrations in all"[^ref-9].
 - **Nooney:** "seventy or so" illustrations. Nooney also reports that Roberta first wanted around 100 locations, which Ken negotiated down[^ref-6].
 - **TouchArcade:** "70 simple 2D drawings"[^ref-21].
+- **ScummVM's source code:** 97 picture entries and 41 rooms[^ref-43]. The code does not say how many of the entries are full scenes.
 
 ### Technical Achievements
 Storing that many pictures as bitmaps would not have fit on one floppy disk. Ken's solution was to store each picture as a series of drawing commands, recorded from the stylus movements, which the game replays to redraw the scene each time it is shown[^ref-9].
@@ -120,23 +127,26 @@ Sources also disagree on how long development took:
 - **HistoryLink:** the game "surfaced" "after three weeks"[^ref-27].
 - **Maher:** "In just one month during which Ken continued to hold down a day job, the couple implemented Mystery House in its entirety"[^ref-26].
 - **Ken Williams:** Roberta designed, wrote and illustrated it while he programmed it in the evenings, and "in all, it took about three months"[^ref-2].
+- **Roberta Williams (2022):** work began "in January, at the earliest, of 1980", for a game that shipped that May[^ref-35].
+- **On-Line Systems' first advertisement:** its new products, two shooting games among them, "have been six months in development"[^ref-42].
 
 ### Development Credits
-- **Designer, writer and artist:** [[Roberta Williams]][^ref-2]
+- **Designer, writer and artist:** [[Roberta Williams]][^ref-2] (*Softalk* wrote in 1981 that Ken "illustrated Mystery House with the VersaWriter"[^ref-30])
 - **Programmer:** [[Ken Williams]][^ref-2]
 - **Publisher:** [[On-Line Systems]][^ref-27]
 
 ### Distribution
-The Williamses could not reach an acceptable distribution deal. They decided to sell Mystery House themselves for $24.95, with a full back-page ad in the May 1980 issue of *MICRO: The 6502 Journal*[^ref-6]. HistoryLink gives the release date as May 5, 1980[^ref-27]. Roberta packed disks and photocopied instructions into Ziploc bags and mailed out orders[^ref-6]. Ken recalled: "Driving from store to store, Roberta and I sold Mystery House ourselves"[^ref-2].
+The Williamses could not reach an acceptable distribution deal. They decided to sell Mystery House themselves for $24.95, with a full back-page ad in the May 1980 issue of *MICRO: The 6502 Journal*[^ref-6]. The ad was headed "All new Hi-Res Adventure ('Mystery House')", said the game "understands over 300 words", and took orders by mail and telephone from Simi, California[^ref-42]. HistoryLink gives the release date as May 5, 1980[^ref-27], and Roberta said in 2022: "we always said it was May 5th, and that was our anniversary"[^ref-35]. The copyright registration, made in December 1982, instead gives March 3, 1980 as the date of first publication[^ref-44]. Roberta packed disks and photocopied instructions into Ziploc bags and mailed out orders[^ref-6]. Ken recalled: "Driving from store to store, Roberta and I sold Mystery House ourselves"[^ref-2].
 
 ## Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original release | May 1980 | Apple II | Sold by mail order by On-Line Systems as "Hi-Res Adventure"[^ref-6][^ref-27] |
+| French version | Undated | Apple II | Malibu Microcomputing; ScummVM recognizes two variants[^ref-45] |
 | SierraVenture re-release | 1982 | Apple II | Re-released under the SierraVenture label[^ref-12][^ref-13] |
 | Starcraft remake | 1983 | FM-7, PC-88, PC-98 | Faithful Japanese remake with improved artwork[^ref-19][^ref-13] |
-| Public-domain release | 1987 | Not specified | Released to celebrate Sierra's seventh anniversary, with a notice encouraging copying and sharing[^ref-21][^ref-22][^ref-13] |
+| Public-domain release | 1987 | Apple II | Released to celebrate Sierra's seventh anniversary, with a notice encouraging copying and sharing[^ref-21][^ref-22][^ref-13] |
 | iPhone adaptation | March 2009 | iOS | Released by Artsiness[^ref-21] |
 
 ## Legacy
@@ -150,7 +160,10 @@ Baf's Guide notes that the game "has a lot in common with The Colonel's Bequest"
 Mystery House was re-released in 1982 under the SierraVenture label[^ref-12][^ref-13]. In Japan, MicroCabin released an unrelated game, inspired by the original, also titled *Mystery House*, and later a sequel to its own game for the MSX[^ref-19]. A year after MicroCabin's game, the Japanese company Starcraft released a faithful remake of the On-Line Systems game for Japanese computers. The remake had improved artwork and showed blood where the original drew a cartoonish lump[^ref-19]. MobyGames lists the Starcraft releases for FM-7, PC-88 and PC-98 as 1983[^ref-13].
 
 ### Public Domain Release
-In 1987, Mystery House was released into the public domain to celebrate Sierra's seventh anniversary[^ref-21][^ref-22]. The notice added to the re-released game told players: "We encourage you to copy this game for yourself or to share"[^ref-13].
+In 1987, Mystery House was released into the public domain to celebrate Sierra's seventh anniversary[^ref-21][^ref-22]. The company's announcement, dated June 1987, said it had released "its first software program, 'Mystery House' for Apple II computers, into the public domain". Ken Williams said: "As far as we know, no software publisher has ever before released a commercial software program into the public domain." Roberta called the game "our birthday gift to all those customers who have given us their love and support"[^ref-46]. Sierra also sold copies on disk for five dollars to cover postage and handling[^ref-47]. The notice added to the re-released game told players: "We encourage you to copy this game for yourself or to share"[^ref-13].
+
+### Playing It Today
+ScummVM has supported the game since version 1.9.0, released in 2016[^ref-48].
 
 ### Cultural Impact
 Mystery House inspired the "Mystery House Taken Over" project (2005), a set of remixes of a reverse-engineered version of the game. Its Occupation Kit was made by Nick Montfort, Dan Shiovitz and Emily Short, and the remixes include Short's *Mystery House Possessed*[^ref-23].
@@ -163,7 +176,7 @@ A new game titled *Mystery House*, from Guillotine Games and published by MMMera
 ## Downloads
 
 **Purchase / Digital Stores**
-- Game is in the public domain as of 1987[^ref-21]
+- Sierra released the Apple II version into the public domain in 1987[^ref-46][^ref-21]
 
 **Preservation / Archives**
 - [Internet Archive](https://archive.org/details/Hi-Res_Adventure_1_Mystery_House_1980_On-Line_Systems)
@@ -216,3 +229,17 @@ A new game titled *Mystery House*, from Guillotine Games and published by MMMera
 [^ref-32]: [Steam – Mystery House (Guillotine Games)](https://store.steampowered.com/app/3108560/Mystery_House/) – Store listing, Windows, coming 2027; publisher MMMera, Inc
 [^ref-33]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – "about 15,000 copies sold, earning US$167,000" (mail order, May 1980)
 [^ref-34]: [Softalk, October 1980 (Internet Archive)](https://archive.org/details/softalkv1n02oct1980) – bestseller report: Mystery House "a clear-cut and strong seventh"
+[^ref-35]: [Kotaku – "Sierra Founders Ken & Roberta Williams Talk About Their Past (And Future)" (July 19, 2022)](https://kotaku.com/sierra-roberta-williams-kings-quest-interview-feature-1849192779) – "Mystery House shipped in May of 1980. In fact, we always said it was May 5th"
+[^ref-36]: [Creative Computing, December 1980 (Internet Archive)](https://archive.org/details/CreativeComputingbetterScan198012) – p. 24, notice of On-Line Systems' Skeet and "Mystery Mansion" ($24.95)
+[^ref-37]: [Softalk, November 1980 (Internet Archive)](https://archive.org/details/softalkv1n03nov1980) – Top Thirty: Mystery House 10th
+[^ref-38]: [Softalk, December 1980 (Internet Archive)](https://archive.org/details/softalkv1n04dec1980) – p. 36, Top Thirty: Mystery House 23rd; how the retailer poll was made
+[^ref-39]: [Softalk, August 1981 (Internet Archive)](https://archive.org/details/softalkv1n12aug1981) – Top Thirty: Mystery House 23rd, the same as the month before
+[^ref-40]: [Softalk, July 1984 (Internet Archive)](https://archive.org/details/softalkv4n11jul1984) – adventure best sellers: "A surprisingly strong performer was Hi-Res Adventure #1: Mystery House"
+[^ref-41]: [Softalk, January 1984 (Internet Archive)](https://archive.org/details/softalkv4n05jan1984) – p. 122, "Backtalk" by Tommy Gear, on the history of On-Line Systems
+[^ref-42]: [MICRO: The 6502 Journal No. 24, May 1980 (Internet Archive)](https://archive.org/details/micro-6502-journal-24) – On-Line Systems' full-page advertisement: "Hi-Res Adventure/Disk $24.95"
+[^ref-43]: [ScummVM – source code for Mystery House (GitHub)](https://github.com/scummvm/scummvm/blob/master/engines/adl/hires1.cpp) – constants for the number of rooms (41) and pictures (97)
+[^ref-44]: [U.S. Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – registration PA0000163315, "Mystery House", first published March 3, 1980, registered December 30, 1982
+[^ref-45]: [ScummVM – ADL detection table (GitHub)](https://github.com/scummvm/scummvm/blob/master/engines/adl/detection.cpp) – known Apple II versions, including two French ones from Malibu Microcomputing
+[^ref-46]: [mini'app'les newsletter, December 1987 (Internet Archive)](https://archive.org/details/miniapples-1987-12) – p. 8, quotes Sierra's June 1987 news release
+[^ref-47]: [Family Computing No. 51, November 1987 (Internet Archive)](https://archive.org/details/family-computing-51) – p. 28, "for the small sum of five dollars"
+[^ref-48]: [ScummVM 1.9.0 release notes](https://downloads.scummvm.org/frs/scummvm/1.9.0/ReleaseNotes) – "Added support for Hi-Res Adventure #1: Mystery House"
