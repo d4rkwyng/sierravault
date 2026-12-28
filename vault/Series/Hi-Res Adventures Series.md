@@ -16,9 +16,11 @@ last_updated: '2026-12-28'
 
 ## Overview
 
-The Hi-Res Adventures are the graphic adventure games that On-Line Systems (later [[Sierra On-Line]]) released before *King's Quest*: seven numbered games, #0 to #6, from 1980 to 1983.[^ref-1] HistoryLink describes "a series of six adventures called Hi-Res Adventures published between 1980 and 1983".[^ref-35] They began [[Roberta Williams|Roberta Williams's]] design career and built Ken and Roberta Williams's company. This page also covers On-Line's other Hi-Res-branded titles of the period, from 1980 to 1984. Smithsonian calls Mystery House (1980) "the first home computer game ever to include graphics as well as text".[^ref-2]
+The Hi-Res Adventures are the graphic adventure games that On-Line Systems (later [[Sierra On-Line]]) released before *King's Quest*: seven numbered games, #0 to #6, from 1980 to 1983.[^ref-1] HistoryLink describes "a series of six adventures called Hi-Res Adventures published between 1980 and 1983".[^ref-35] They began [[Roberta Williams|Roberta Williams's]] design career and built Ken and Roberta Williams's company. This page also covers On-Line's other Hi-Res titles and the spin-offs of the period, from 1980 to 1984. Smithsonian calls Mystery House (1980) "the first home computer game ever to include graphics as well as text".[^ref-2]
 
-The games were written for the Apple II's high-resolution graphics mode. Mystery House was written "in 100% assembly language for speed and efficiency, during an era when even most commercial software was still unashamedly coded in BASIC".[^ref-3] Like Sierra's later AGI games, the Hi-Res Adventures drew their pictures as vector graphics rather than bitmaps.[^ref-4] The numbered adventures ran on ADL, Ken Williams's adventure interpreter.[^ref-12][^ref-11][^ref-10]
+The games were written for the Apple II's high-resolution graphics mode. Mystery House was written "in 100% assembly language for speed and efficiency, during an era when even most commercial software was still unashamedly coded in BASIC".[^ref-3] Like Sierra's later AGI games, the Hi-Res Adventures drew their pictures as vector graphics rather than bitmaps.[^ref-4] For The Wizard and the Princess, Ken Williams wrote a reusable adventure engine that kept each game's data separate from the interpreter;[^ref-38] it later became known as ADL.[^ref-10]
+
+The numbering does not follow release order. Mission: Asteroid is #0, but it came out after the first two games: *Softalk* listed it as a new product in December 1980.[^ref-39] Its copyright registration, filed in 1982, gives an earlier first publication date of May 1, 1980, and that of The Wizard and the Princess gives September 1, 1980.[^ref-40]
 
 ## Series Timeline
 
@@ -28,13 +30,13 @@ The games were written for the Apple II's high-resolution graphics mode. Mystery
 |------|--------|-------|----------|-------|
 | 1980 | 0 | [[1980 - Hi-Res Adventure 0 - Mission Asteroid\|Mission Asteroid]] | Ken & Roberta Williams[^ref-22] | "An introduction to the HI-RES ADVENTURE family of games"[^ref-22] |
 | 1980 | 1 | [[1980 - Hi-Res Adventure 1 - Mystery House\|Mystery House]] | Roberta Williams | First home computer game with graphics as well as text[^ref-2] |
-| 1980 | 2 | [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess\|The Wizard and the Princess]] | Roberta Williams | "The first adventure game with color graphics"; the company's first major hit[^ref-26][^ref-7] |
+| 1980 | 2 | [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess\|The Wizard and the Princess]] | Roberta Williams | "The first adventure game with color graphics";[^ref-26] sold over 60,000 copies[^ref-7] |
 | 1981 | 3 | [[1981 - Hi-Res Adventure 3 - Cranston Manor\|Cranston Manor]] | Harold DeWitz, Ken Williams[^ref-18] | First numbered Hi-Res Adventure not designed by Roberta[^ref-18] |
 | 1981 | 4 | [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece\|Ulysses and the Golden Fleece]] | Bob Davis, Ken Williams[^ref-34] | Greek mythology setting[^ref-34] |
 | 1982 | 5 | [[1982 - Hi-Res Adventure 5 - Time Zone\|Time Zone]] | Roberta Williams | Six double-sided disks, 39 scenarios[^ref-9] |
 | 1983 | 6 | [[1983 - Hi-Res Adventure 6 - The Dark Crystal\|The Dark Crystal]] | Roberta Williams | Final numbered entry; based on Jim Henson's 1982 film[^ref-11] |
 
-### Hi-Res-branded sibling titles (1980–1984)
+### Other Hi-Res titles and spin-offs (1980–1984)
 
 | Year | Title | Designer | Type |
 |------|-------|----------|------|
@@ -48,16 +50,17 @@ Hi-Res Cribbage's release date is disputed: a 1986 *Computist* softkey article s
 
 ## Mystery House (1980) — the founding entry
 
-[[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] is the most historically significant entry in the series. Roberta Williams had played *Adventure* on a remote terminal Ken had at the house for one of his jobs.[^ref-3] The couple then implemented Mystery House in a single month. With 100 blank disks, Ziploc bags for packaging and a couple of magazine advertisements, On-Line Systems "was born in earnest in May of 1980".[^ref-3] The [[Ken Williams]] page dates the founding of On-Line Systems to 1979, and the [[Roberta Williams]] page gives 1979–80; Maher's May 1980 date refers to the launch of the business with its first products.
+[[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] is the most historically significant entry in the series. Roberta Williams had played *Adventure* on a remote terminal Ken had at the house for one of his jobs.[^ref-3] Jimmy Maher says the couple then built Mystery House in a single month;[^ref-3] Ken Williams recalled that "in all, it took about three months".[^ref-41] They packed the first copies in Ziploc bags and advertised in a few magazines, and Maher writes that On-Line Systems "was born in earnest in May of 1980".[^ref-3] Other sources date the company's founding to 1979 (see [[Roberta Williams]]).
 
 **Key features:**
-- **Graphics with text**: pictures accompanied the text parser, the first home computer game to combine graphics with text.[^ref-2]
+- **Graphics with text**: the game paired pictures with a text parser.[^ref-2]
 - **Mystery genre**: the story was inspired by Agatha Christie's *And Then There Were None*; the player meets seven people in an abandoned Victorian house.[^ref-2]
-- **Sales**: accounts differ. Jimmy Maher gives 10,000 copies.[^ref-7] The often-quoted figures of about 15,000 copies and $167,000 in revenue come from Wikipedia's Sierra article, whose cited sources do not contain them, so they are unconfirmed (see [[Roberta Williams]]).
+- **Sales**: accounts differ. *Softalk* wrote in January 1984 that within a year the game "had grossed an unexpected $167,000 in sales".[^ref-42] Maher gives 10,000 copies,[^ref-7] but Ken Williams said in 1995 that "we wound up selling a LOT more than 10,000 copies".[^ref-43]
+- **Public domain**: Sierra released the Apple II version into the public domain in 1987.[^ref-44]
 
 ## The Wizard and the Princess (1980)
 
-Roberta Williams's second adventure was the company's first major commercial hit. Set in the fairy-tale kingdom of Serenia, it was "the first adventure game with color graphics".[^ref-26] Softalk's sales chart for September 1980 showed it second among Apple II software, behind only VisiCalc.[^ref-27] It eventually sold over 60,000 copies, against the 10,000 that Maher gives for Mystery House, and by the end of 1980 Ken and Roberta had rented their first office space near their new home in Coarsegold.[^ref-7]
+Roberta Williams's second adventure was, in Maher's words, "an even bigger hit than Mystery House had been".[^ref-7] Set in the fairy-tale kingdom of Serenia, it was "the first adventure game with color graphics".[^ref-26] *Softalk*'s chart of September 1980 sales printed it second among Apple II software, behind only VisiCalc;[^ref-27] the magazine later added Apple's DOS 3.3 to the top of that list, which moves the game to third.[^ref-45] It eventually sold over 60,000 copies, against the 10,000 that Maher gives for Mystery House, and by the end of 1980 the couple had moved to Coarsegold and taken an office nearby.[^ref-7]
 
 The IBM PC booter release of 1982 carried the title [[1982 - Adventure in Serenia|Adventure in Serenia]].[^ref-8]
 
@@ -65,37 +68,35 @@ The IBM PC booter release of 1982 carried the title [[1982 - Adventure in Sereni
 
 [[1982 - Hi-Res Adventure 5 - Time Zone|Time Zone]] (1982) was Roberta Williams's most ambitious Hi-Res Adventure. It shipped on six double-sided floppy disks, and Softalk counted thirty-nine scenarios spanning "fighting dinosaurs in 400 million B.C. to battling on an alien planet in 4082 A.D."[^ref-9][^ref-24] *Computer Gaming World* called it "easily the largest game program commercially available".[^ref-23]
 
-Jimmy Maher writes that Time Zone "met a fairly cool reception" and that its sales were "very disappointing", and that planned Atari 400/800 ports were dropped.[^ref-10] Its commercial record is disputed, however; the game page sets out the contemporary Softalk chart placings.
+Jimmy Maher writes that Time Zone "met a fairly cool reception" and that its sales were "very disappointing", and that planned Atari 400/800 ports were dropped.[^ref-10] Its commercial record is disputed, however: *Softalk*'s Adventure chart ranked it first for March 1982 sales.[^ref-46]
 
 ## The Dark Crystal (1983) and Gelfling Adventure (1984)
 
-[[1983 - Hi-Res Adventure 6 - The Dark Crystal|The Dark Crystal]] (1983), the final numbered Hi-Res Adventure, was based on Jim Henson's 1982 film and was the first Hi-Res Adventure released under the SierraVenture label. An alternative version for younger players, [[1984 - Gelfling Adventure|Gelfling Adventure]], followed in 1984.[^ref-11] Gelfling Adventure was programmed by [[Al Lowe]], with text and educational concepts by Michael and Rae Lynn MacChesney.[^ref-21]
+[[1983 - Hi-Res Adventure 6 - The Dark Crystal|The Dark Crystal]] (1983), the final numbered Hi-Res Adventure, was based on Jim Henson's 1982 film and was the first Hi-Res Adventure released directly under the SierraVenture label; earlier ones had been reissued under it in 1982.[^ref-11][^ref-49] An alternative version for younger players, [[1984 - Gelfling Adventure|Gelfling Adventure]], followed in 1984.[^ref-11] Gelfling Adventure was programmed by [[Al Lowe]], with text and educational concepts by Michael and Rae Lynn MacChesney.[^ref-21]
 
 After *The Dark Crystal*, Sierra's next adventure engine was [[Adventure Game Interpreter|AGI]], which launched with [[1984 - King's Quest - Quest for the Crown|King's Quest]] in 1984.[^ref-1][^ref-4]
 
 ## Technical features
 
 - **Vector-drawn graphics**: each picture was stored as drawing commands rather than a bitmap, as in Sierra's later AGI games.[^ref-4]
-- **Shared engine**: the numbered adventures ran on Ken Williams's ADL interpreter.[^ref-12][^ref-11][^ref-10]
-- **Text parser interface**: players typed short commands. In most games the player saw only a still picture of each location, but The Dark Crystal showed the Gelfling Jen on screen in every scene.[^ref-28]
+- **Text parser interface**: players typed short commands. The Dark Crystal showed the Gelfling Jen on screen in every scene.[^ref-28]
 - **Platforms**: the series appeared on the Apple II, Atari 8-bit, Commodore 64 and IBM PC (booter) and IBM PCjr, the Japanese FM-7, PC-88 and PC-98, and, for Mystery House, iOS (2009).[^ref-12][^ref-36][^ref-37]
 
 ## Critical reception and legacy
 
-Softalk's sales chart for September 1980 already showed The Wizard and the Princess as the second-best-selling piece of Apple II software, behind only VisiCalc.[^ref-27][^ref-7] In its November 1996 fifteenth-anniversary issue, *Computer Gaming World* ranked Mystery House fourth among the most innovative games of all time: "Roberta's first game was the first adventure game to use text and graphics together on the screen".[^ref-25]
+In its November 1996 fifteenth-anniversary issue, *Computer Gaming World* ranked Mystery House fourth among the most innovative games of all time: "Roberta's first game was the first adventure game to use text and graphics together on the screen".[^ref-25]
 
 The series's lasting legacy:
 
 1. **Graphic adventures**: Mystery House is credited as the first home computer game with graphics as well as text,[^ref-2] and The Wizard and the Princess showed the genre could sell.[^ref-7]
 2. **Founding Sierra**: the games launched On-Line Systems, which became Sierra On-Line.[^ref-3][^ref-7]
 3. **Roberta Williams's career**: Mystery House was her first game, followed by The Wizard and the Princess, Time Zone and The Dark Crystal;[^ref-26][^ref-11] she also co-designed Mission Asteroid with Ken.[^ref-22]
-4. **Numbered series**: the games were numbered #0 to #6.[^ref-1]
 
-Ken and Roberta Williams jointly received the inaugural Industry Icon Award at The Game Awards 2014.[^ref-15] Mystery House is not in the World Video Game Hall of Fame; their later *King's Quest* was inducted in 2020.[^ref-16]
+Ken and Roberta Williams jointly received the inaugural Industry Icon Award at The Game Awards 2014.[^ref-15] Their later *King's Quest* entered the World Video Game Hall of Fame in 2020.[^ref-16]
 
 ## Playing Today
 
-The original Hi-Res Adventures were Apple II programs on 5¼-inch disks. Neither Steam nor GOG lists any of the numbered Hi-Res Adventures. The Internet Archive's Software Library offers *Mystery House* as an Apple II disk image that runs in the browser through its emulator, with the 1980 On-Line Systems release listed as the source.[^ref-33]
+The original Hi-Res Adventures were Apple II programs on 5¼-inch disks. Neither Steam nor GOG lists any of the numbered Hi-Res Adventures. The Internet Archive's Software Library offers *Mystery House* as an Apple II disk image that runs in the browser through its emulator, with the 1980 On-Line Systems release listed as the source.[^ref-33] ScummVM, a free program that runs classic adventure games from the player's own copies, added #0 to #2 in version 1.9.0 (2016) and #3 to #6 in version 2.0.0 (2017).[^ref-47][^ref-48]
 
 ### Mystery House (2027) on Steam
 
@@ -150,3 +151,15 @@ A new 3D game based on Roberta Williams's original is listed on Steam as *Myster
 [^ref-35]: [HistoryLink — Williams, Roberta Lynn (b. 1953)](https://www.historylink.org/File/20912) — "Mystery House was the first game in what would become a series of six adventures called Hi-Res Adventures published between 1980 and 1983."
 [^ref-36]: [PC Magazine, 24 January 1984, p. 142 (Internet Archive)](https://archive.org/details/PC-Mag-1984-01-24) — Phil Wiswell, "Coming Soon: Games For The PCjr": Serenia as a PCjr disk package
 [^ref-37]: [TouchArcade (Wayback, Mar 2013)](https://web.archive.org/web/20130307004432/http://toucharcade.com/2009/03/12/1980-adventure-mystery-house-comes-to-the-iphone/) — "1980 Adventure 'Mystery House' Comes to the iPhone"
+[^ref-38]: [The Digital Antiquarian — The Wizard and the Princess, Part 1](https://www.filfre.net/2011/10/the-wizard-and-the-princess-part-1/) — "he coded a reusable adventuring engine, keeping the data that made up the new adventure separate from the interpreter"
+[^ref-39]: [Softalk, December 1980 (Internet Archive)](https://archive.org/details/softalkv1n04dec1980) — New-product listing: "Hi-Res Adventure #0, Mission: Asteroid"
+[^ref-40]: [U.S. Copyright Office – Public Records System](https://publicrecords.copyright.gov/) — PA0000163316, "Mission--asteroid", first published May 1, 1980; PA0000163326, "Wizard and the princess", first published September 1, 1980; both registered December 1982
+[^ref-41]: [Sierra Help (Wayback) — Introduction to the Roberta Williams Anthology](https://web.archive.org/web/20251214145523/https://www.sierrahelp.com/Misc/IntroductionToRWAnth.html) — Ken Williams: "In all, it took about three months"
+[^ref-42]: [Softalk, January 1984 (Internet Archive)](https://archive.org/details/softalkv4n05jan1984) — p. 122, "Backtalk": "Within a year, Mystery House had grossed an unexpected $167,000 in sales"
+[^ref-43]: [PC Multimedia & Entertainment (Wayback)](https://web.archive.org/web/19981206115537/http://www.pcme.com/intrview/kwilliam/kwilliam.htm) — "An Interview with Ken Williams" (1995)
+[^ref-44]: [mini'app'les newsletter, December 1987 (Internet Archive)](https://archive.org/details/miniapples-1987-12) – p. 8, quotes Sierra's June 1987 news release
+[^ref-45]: [Softalk, January 1981 (Internet Archive)](https://archive.org/details/softalkv1n05jan1981) — p. 36, correction to the two previous lists: "place DOS 3.3 at the top of both lists"
+[^ref-46]: [Softalk, May 1982 (Internet Archive)](https://archive.org/details/softalkv2n09may1982) — Adventure chart: Time Zone first
+[^ref-47]: [ScummVM 1.9.0 release notes](https://downloads.scummvm.org/frs/scummvm/1.9.0/ReleaseNotes) — October 17, 2016: Hi-Res Adventures #0, #1 and #2
+[^ref-48]: [ScummVM 2.0.0 release notes](https://downloads.scummvm.org/frs/scummvm/2.0.0/ReleaseNotes) — December 17, 2017: Hi-Res Adventures #3 to #6
+[^ref-49]: [Lysator adventure archive — Sierra On-Line, Inc.](https://www.lysator.liu.se/adventure/Sierra_On-Line,_Inc.html) — "They were rereleased as by SierraVenture in 1982"

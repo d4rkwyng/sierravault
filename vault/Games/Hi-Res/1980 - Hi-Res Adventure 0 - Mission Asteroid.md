@@ -10,7 +10,7 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: Astronaut
 sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-28'
 description: 'Hi-Res Adventure #0: Mission Asteroid is a 1980 Apple II graphic adventure
   by Ken and Roberta Williams for On-Line Systems, an easier introduction to the Hi-Res
   Adventure series in which an astronaut must destroy an asteroid headed for Earth.'
@@ -18,11 +18,11 @@ tags: [1980s, adventure, hi-res-adventure, roberta-williams, sierra]
 ---
 # Hi-Res Adventure #0: Mission Asteroid
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
-Ken and Roberta Williams wrote Mission Asteroid for the Apple II, and On-Line Systems published it in 1980 as Hi-Res Adventure #0[^ref-3][^ref-21][^ref-22]. The manual and title screen spell the name "Mission: Asteroid"[^ref-3][^ref-22]. It belongs to the Hi-Res Adventure series, the early-1980s run of graphic adventures that also includes Mystery House and The Wizard and the Princess[^ref-1][^ref-5]. Despite being numbered "#0," it was published after #1: Mystery House and #2: The Wizard and the Princess[^ref-3][^ref-4]; Wikipedia's Sierra Entertainment article instead calls it the series' second release, ahead of Wizard and the Princess[^ref-16].
+Ken and Roberta Williams wrote Mission Asteroid for the Apple II, and On-Line Systems published it in 1980 as Hi-Res Adventure #0[^ref-3][^ref-21][^ref-22]. The manual and title screen spell the name "Mission: Asteroid"[^ref-3][^ref-22]. It belongs to the Hi-Res Adventure series, the early-1980s run of graphic adventures that also includes Mystery House and The Wizard and the Princess[^ref-1][^ref-5]. Despite being numbered "#0," it was published after #1: Mystery House and #2: The Wizard and the Princess[^ref-3][^ref-4]; Wikipedia's Sierra Entertainment article instead calls it the series' second release, ahead of Wizard and the Princess[^ref-16]. Its copyright registration, filed in December 1982, gives a first publication date of May 1, 1980, which would also place it before that game[^ref-30].
 
 The zero marked its role as an entry-level game. The manual calls it "an introduction to the HI-RES ADVENTURE family of games," "slightly easier and a little shorter than our other HI-RES ADVENTURE games"[^ref-22]. Softalk's December 1980 new-product listing already named it "Hi-Res Adventure #0, Mission: Asteroid" and described it as "Easier than our other hi-res adventure games, but far from easy"[^ref-21]. Gaming After 40 describes the number as "retro-assigned"[^ref-4], but this earliest known listing shows it carried #0 from its first appearance[^ref-21]. Softalk's January 1981 new-product item, which prints the number as "#1," says the game "takes its number from its intended level of difficulty, according to On-Line Systems" and calls it "less expensive to serve as an introduction to hi-res adventures"[^ref-25].
 
@@ -190,3 +190,4 @@ The game is catalogued by databases including IGDB[^ref-19], and its manual and 
 [^ref-27]: [Softalk, March 1981 (Internet Archive)](https://archive.org/details/softalkv1n07mar1981) – Top Thirty list entry for Hi-Res Adventure #0: Mission: Asteroid; On-Line Systems advertisement ("over a hundred hi-res pictures")
 [^ref-28]: [The Giant List of Classic Game Programmers (Dadgum)](https://dadgum.com/giantlist/) – Chris Iden entry: "Mission: Asteroid (1980, A8, On-Line) from AP2"
 [^ref-29]: [Atarimania – Hi-Res Adventure #0 - Mission: Asteroid](http://www.atarimania.com/game-atari-400-800-xl-xe-hi-res-adventure-0-mission-asteroid_2465.html) – Atari 8-bit, Sierra On-Line, 1982; developer Yosemite Software Products; coder Chris Iden; serial HOD-121
+[^ref-30]: [U.S. Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – PA0000163316, "Mission--asteroid", first published May 1, 1980, registered December 17, 1982

@@ -5,11 +5,11 @@ birth_year: 1953
 death_year: null
 notable_games: ["Mystery House", "King's Quest", "Phantasmagoria"]
 companies: ["On-Line Systems", "Sierra On-Line", "Cygnus Entertainment"]
-last_updated: "2026-12-09"
+last_updated: "2026-12-28"
 ---
 # Roberta Williams
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -30,7 +30,7 @@ Drawing inspiration from Agatha Christie's *And Then There Were None* and the bo
 Mystery House was released on May 5, 1980.[^ref-4] On-Line Systems advertised it in *MICRO* No. 24 (May 1980) as an "ALL NEW HI-RES ADVENTURE ("MYSTERY HOUSE")", at $24.95 on disk.[^ref-30][^ref-4] Accounts of its sales differ:
 - Steven Levy's *Hackers*, as quoted by Laine Nooney, says the couple "made eleven thousand dollars that May. In June, they made twenty thousand dollars. July was thirty thousand."[^ref-28] HistoryLink likewise gives $11,000 by the end of the first month.[^ref-4]
 - AIGA Eye on Design and Williams' Wikipedia article give 10,000 copies sold.[^ref-13][^ref-25]
-- Wikipedia's Sierra Entertainment article gives about 15,000 copies and US$167,000 in revenue.[^ref-29] Neither source that article cites for the passage (Nooney 2017; Jimmy Maher's *Digital Antiquarian*) contains those two figures, so treat them as unconfirmed.
+- Wikipedia's Sierra Entertainment article gives about 15,000 copies and US$167,000 in revenue.[^ref-29] The revenue figure matches *Softalk*, which wrote in January 1984 that within a year the game "had grossed an unexpected $167,000 in sales".[^ref-54] Neither source the article cites (Nooney 2017; Jimmy Maher's *Digital Antiquarian*) gives the 15,000 copies, so that number is unconfirmed.
 
 ### Sierra Years (1979–1999)
 
@@ -167,3 +167,4 @@ Roles follow her MobyGames credits.[^ref-15]
 [^ref-51]: [MobyGames – Hi-Res Adventure #0: Mission Asteroid credits, Apple II](https://www.mobygames.com/game/15282/hi-res-adventure-0-mission-asteroid/credits/apple2/) — "By Ken Williams, Roberta Williams"
 [^ref-52]: [MobyGames – King's Quest: Mask of Eternity credits, Windows](https://www.mobygames.com/game/136/kings-quest-mask-of-eternity/credits/windows/) — "Design Mark Seibert, Roberta Williams"; "Writing / Dialogue / Story Roberta Williams"; "Documentation Mark Seibert, Cheryl Sweeney, Roberta Williams"; Producer and Director: Mark Seibert
 [^ref-53]: [PlayStation.Blog – Q&A with Roberta & Ken Williams, developers of reimagined Colossal Cave, out now (January 19, 2023)](https://blog.playstation.com/2023/01/19/qa-with-roberta-ken-williams-developers-of-reimagined-colossal-cave-out-today/) — release-day interview
+[^ref-54]: [Softalk, January 1984 (Internet Archive)](https://archive.org/details/softalkv4n05jan1984) — p. 122, "Backtalk", on the history of On-Line Systems
