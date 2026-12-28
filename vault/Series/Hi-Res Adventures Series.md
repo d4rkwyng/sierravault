@@ -20,7 +20,7 @@ The Hi-Res Adventures are the graphic adventure games that On-Line Systems (late
 
 The games were written for the Apple II's high-resolution graphics mode. Mystery House was written "in 100% assembly language for speed and efficiency, during an era when even most commercial software was still unashamedly coded in BASIC".[^ref-3] Like Sierra's later AGI games, the Hi-Res Adventures drew their pictures as vector graphics rather than bitmaps.[^ref-4] For The Wizard and the Princess, Ken Williams wrote a reusable adventure engine that kept each game's data separate from the interpreter;[^ref-38] it later became known as ADL.[^ref-10]
 
-The numbering does not follow release order. Mission: Asteroid is #0, but it came out after the first two games: *Softalk* listed it as a new product in December 1980.[^ref-39] Its copyright registration, filed in 1982, gives an earlier first publication date of May 1, 1980, and that of The Wizard and the Princess gives September 1, 1980.[^ref-40]
+The numbering does not follow release order. Mission: Asteroid is #0, but it came out third: *Softalk* listed it as a new product in December 1980,[^ref-39] and Roberta Williams said in 1984 that she "just whipped that one out in a couple of weeks because we wanted it on the market by Christmas".[^ref-50] Its copyright registration, filed in 1982, gives May 1, 1980 instead.[^ref-40]
 
 ## Series Timeline
 
@@ -153,7 +153,7 @@ A new 3D game based on Roberta Williams's original is listed on Steam as *Myster
 [^ref-37]: [TouchArcade (Wayback, Mar 2013)](https://web.archive.org/web/20130307004432/http://toucharcade.com/2009/03/12/1980-adventure-mystery-house-comes-to-the-iphone/) — "1980 Adventure 'Mystery House' Comes to the iPhone"
 [^ref-38]: [The Digital Antiquarian — The Wizard and the Princess, Part 1](https://www.filfre.net/2011/10/the-wizard-and-the-princess-part-1/) — "he coded a reusable adventuring engine, keeping the data that made up the new adventure separate from the interpreter"
 [^ref-39]: [Softalk, December 1980 (Internet Archive)](https://archive.org/details/softalkv1n04dec1980) — New-product listing: "Hi-Res Adventure #0, Mission: Asteroid"
-[^ref-40]: [U.S. Copyright Office – Public Records System](https://publicrecords.copyright.gov/) — PA0000163316, "Mission--asteroid", first published May 1, 1980; PA0000163326, "Wizard and the princess", first published September 1, 1980; both registered December 1982
+[^ref-40]: [U.S. Copyright Office – Public Records System](https://publicrecords.copyright.gov/) — PA0000163316, "Mission--asteroid", first published May 1, 1980; registered December 1982
 [^ref-41]: [Sierra Help (Wayback) — Introduction to the Roberta Williams Anthology](https://web.archive.org/web/20251214145523/https://www.sierrahelp.com/Misc/IntroductionToRWAnth.html) — Ken Williams: "In all, it took about three months"
 [^ref-42]: [Softalk, January 1984 (Internet Archive)](https://archive.org/details/softalkv4n05jan1984) — p. 122, "Backtalk": "Within a year, Mystery House had grossed an unexpected $167,000 in sales"
 [^ref-43]: [PC Multimedia & Entertainment (Wayback)](https://web.archive.org/web/19981206115537/http://www.pcme.com/intrview/kwilliam/kwilliam.htm) — "An Interview with Ken Williams" (1995)
@@ -163,3 +163,4 @@ A new 3D game based on Roberta Williams's original is listed on Steam as *Myster
 [^ref-47]: [ScummVM 1.9.0 release notes](https://downloads.scummvm.org/frs/scummvm/1.9.0/ReleaseNotes) — October 17, 2016: Hi-Res Adventures #0, #1 and #2
 [^ref-48]: [ScummVM 2.0.0 release notes](https://downloads.scummvm.org/frs/scummvm/2.0.0/ReleaseNotes) — December 17, 2017: Hi-Res Adventures #3 to #6
 [^ref-49]: [Lysator adventure archive — Sierra On-Line, Inc.](https://www.lysator.liu.se/adventure/Sierra_On-Line,_Inc.html) — "They were rereleased as by SierraVenture in 1982"
+[^ref-50]: [Electronic Fun with Computers & Games, March 1984 (Internet Archive)](https://archive.org/details/electronic-fun-with-computers-and-games-volume-2-number-5-march-1984/page/32/mode/2up) — p. 32, interview with Roberta Williams
