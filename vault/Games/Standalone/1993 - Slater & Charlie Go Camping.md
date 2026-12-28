@@ -104,7 +104,7 @@ In 2020, Xeen Music released an official licensed soundtrack, produced by Andrew
 
 ### Preservation and Availability
 
-The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry has 102 votes[^ref-19]. The Internet Archive holds the 1993 floppy disk images, a CD-ROM image, a playable DOS copy and the manual[^ref-6][^ref-3][^ref-10][^ref-7]. Abandonware sites also offer it for download or browser play[^ref-13][^ref-16][^ref-12][^ref-14].
+The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry has 102 votes[^ref-19]. The Internet Archive holds the 1993 floppy disk images, a CD-ROM image, a playable DOS copy and the manual[^ref-6][^ref-3][^ref-10][^ref-7]. Abandonware sites also offer it for download or browser play[^ref-13][^ref-16][^ref-14].
 
 ## Downloads
 
@@ -116,7 +116,6 @@ The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry h
 - [Internet Archive - MS-DOS Version (browser playable)](https://archive.org/details/msdos_Slater__Charlie_Go_Camping_1993)[^ref-10]
 - [Internet Archive - CD-ROM Image](https://archive.org/details/slater-and-charlie-go-camping-pc)[^ref-3]
 - [MyAbandonware - Slater & Charlie Go Camping](https://www.myabandonware.com/game/slater-charlie-go-camping-2ax)[^ref-13]
-- [DOS Zone - Browser Playable](https://dos.zone/slater-charlie-go-camping-may-19-1993/)[^ref-12]
 - [Play Classic Games - Browser Version](https://playclassic.games/games/educational-dos-games-online/play-slater-charlie-go-camping-online/)[^ref-14]
 
 **Manuals & Extras**
@@ -141,7 +140,6 @@ The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry h
 [^ref-8]: [PCGamingWiki - Slater & Charlie Go Camping](https://www.pcgamingwiki.com/wiki/Slater_&_Charlie_Go_Camping) – SCI1.1 engine; DOS May 19, 1993; Mac OS August 1993
 [^ref-9]: [Elisoftware.org - Slater & Charlie Go Camping](https://elisoftware.org/w/index.php/Slater_%26_Charlie_Go_Camping_%28PC,_1.44MB_3_1/2%22_Disk%29_Sierra_-_1993_USA,_Canada_Release) – Box text transcription, narrator, system requirements, ages 3–8
 [^ref-10]: [Internet Archive - MS-DOS Slater Charlie Go Camping](https://archive.org/details/msdos_Slater__Charlie_Go_Camping_1993) – Browser-playable DOS version
-[^ref-12]: [DOS Zone - Slater Charlie Go Camping](https://dos.zone/slater-charlie-go-camping-may-19-1993/) – Browser-playable version
 [^ref-13]: [MyAbandonware - Slater Charlie Go Camping](https://www.myabandonware.com/game/slater-charlie-go-camping-2ax) – User rating 4.67/5 (9 votes) and description
 [^ref-14]: [Play Classic Games - Slater Charlie Go Camping](https://playclassic.games/games/educational-dos-games-online/play-slater-charlie-go-camping-online/) – Browser-playable version
 [^ref-15]: [Xeen Music - Slater & Charlie Go Camping Official Soundtrack (SC-55)](https://xeenmusic.bandcamp.com/album/slater-charlie-go-camping-official-soundtrack-sc-55) – 2020 licensed soundtrack, SC-55 arrangement, track list incl. unused cues
