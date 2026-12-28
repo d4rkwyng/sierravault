@@ -10,7 +10,7 @@ series: King's Quest
 engine: SCI01
 protagonist: Sir Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2026-12-28'
 description: 'Released in 1990, **Roberta Williams'' King''s Quest I: Quest for
   the Crown** is Sierra On-Line''s official SCI engine remake of its landmark 1984
   adventure game.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, king-s-quest, roberta-williams, sci, sierra]
 ---
 # Roberta Williams' King's Quest I: Quest for the Crown
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
@@ -195,7 +195,7 @@ The SCI remake directly inspired fan developers. In August 2001, Tierra Entertai
 
 The fan remake proved enormously successful: "During the first month of AGDI releasing our King's Quest I remake in August, 2001, over 5,000 copies were downloaded! In the first year, that number jumped to nearly half a million."[^ref-13] Tierra's version 3.0 followed on October 1, 2003, with translation pack support, bug fixes and optimized music and speech packs. The King's Quest Omnipedia records that the game was later completely remade as the Enhanced Edition (version 4.0) under the AGDI name, dated January 17, 2009.[^ref-18] On July 21, 2024, AGDI announced King's Quest I version 4.2 (Release Candidate 1) for Windows. It upgrades the game library from Allegro to SDL2, adds support for Windows 10 and 11, improves compatibility with widescreen monitors and modern video cards, and adds an OpenGL video driver. Save-games from earlier versions are not compatible. AGDI described the build as still in its beta phase, with the final version 4.2 to follow on the game's main website.[^ref-32]
 
-AGDI received a fan license from Activision (or earlier owners of the King's Quest IP) to release its remakes for free, later releasing King's Quest II: Romancing the Stones and King's Quest III Redux.[^ref-19]
+AGDI released its remakes for free, following this one with King's Quest II: Romancing the Stones and King's Quest III Redux.[^ref-19] By December 4, 2004 its legal page said Sierra's material was "used with permission".[^ref-36]
 
 ### Soundtrack
 
@@ -274,3 +274,4 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 [^ref-33]: [Xeen Music – King's Quest I: Quest for the Crown Soundtrack (1990, MT-32)](https://xeenmusic.bandcamp.com/album/kings-quest-i-quest-for-the-crown-soundtrack-1990-mt-32) – Released July 25, 2020; 75 tracks; music composed by Ken Allen; authentic Roland MT-32 recordings by Andrew Harrington
 [^ref-34]: [MobyGames – Roberta Williams' King's Quest I credits (DOS)](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/credits/) – Executive producer, designer, producer, art designer, lead programmer, composer and sound effects, animators, background artists, programmers, special thanks
 [^ref-35]: [Sierra Help – King's Quest Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/KingsQuestUpdates.html) – King's Quest I Patch (KQ1_NRS): "This non-Sierra update is one of NewRisingSun's script level timer bugs patches. Fixes Opening/Closing Credits sequence."
+[^ref-36]: [AGD Interactive – Legal (Wayback Machine, December 4, 2004)](https://web.archive.org/web/20041204230224/http://www.agdinteractive.com:80/legal.php) – Sierra material "used with permission"

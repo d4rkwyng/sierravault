@@ -10,7 +10,7 @@ series: King's Quest
 engine: Adventure Game Studio
 protagonist: Sir Graham
 sierra_lineage: Fan Project
-last_updated: '2026-12-08'
+last_updated: '2026-12-28'
 description: 'King''s Quest I: Quest for the Crown VGA Remake is a free fan-made
   point-and-click remake of Roberta Williams'' 1984 adventure game, released on August
   7, 2001 by Tierra Entertainment (later AGD Interactive) and rebuilt as an Enhanced
@@ -19,13 +19,13 @@ tags: [2000s, adventure, king-s-quest, sierra]
 ---
 # King's Quest I: Quest for the Crown VGA Remake
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
 King's Quest I: Quest for the Crown VGA Remake is a fan-made reimagining of [[Roberta Williams]]' 1984 adventure game, released on August 7, 2001[^ref-1] by Tierra Entertainment (renamed AGD Interactive on December 10, 2003)[^ref-7]. The remake was created using the free Adventure Game Studio engine developed by Chris Jones; AGDI describes it as "the first complete fan-made adventure remake ever released, and the first to ever include a voice pack"[^ref-1]. According to AGDI, the team had "only intended to remake the game for our own practice and never really intended to show it to anyone else"[^ref-37]. AGDI reports that over 5,000 copies were downloaded in the first month and that "in the first year, that number jumped to nearly half a million"[^ref-2]; in a 2006 interview, Britney Brimhall gave a higher first-month figure, saying "70,000 people had downloaded it within the first month"[^ref-49].
 
-The remake upgrades the original game with VGA graphics, a point-and-click interface that mimics that of King's Quest V and VI, and full speech for all characters[^ref-44]; for version 2.0 Tom Lewandowski re-recorded the musical score digitally[^ref-46]. Erpy's official game guide on the AGDI site claims that "you'd be hard pressed to tell that it wasn't created by Sierra On-Line in their golden days"[^ref-4]. AGDI worked under a fan license from the rights holders of the time (Vivendi Universal), allowing the game to be distributed free of charge[^ref-44][^ref-35][^ref-5]. An Enhanced Edition (version 4.0) released on January 17, 2009 re-edited all backgrounds to remove collaged artwork, added narrator speech and lip-synced dialogue portraits, and introduced an optional "No Dead-Ends" gameplay mode[^ref-1][^ref-37].
+The remake upgrades the original game with VGA graphics, a point-and-click interface that mimics that of King's Quest V and VI, and full speech for all characters[^ref-44]; for version 2.0 Tom Lewandowski re-recorded the musical score digitally[^ref-46]. Erpy's official game guide on the AGDI site claims that "you'd be hard pressed to tell that it wasn't created by Sierra On-Line in their golden days"[^ref-4]. The game was released free of charge. Permission from Sierra's owner came later: by December 4, 2004 AGDI's legal page said Sierra's material was "used with permission"[^ref-51]. An Enhanced Edition (version 4.0) released on January 17, 2009 re-edited all backgrounds to remove collaged artwork, added narrator speech and lip-synced dialogue portraits, and introduced an optional "No Dead-Ends" gameplay mode[^ref-1][^ref-37].
 
 The remake directly addresses shortcomings of Sierra's own 1990 SCI remake, which featured only 16-color EGA graphics and retained the text parser interface[^ref-4]—a version that was considered a "total market failure"[^ref-2]. AGD Interactive's goal was to create the VGA point-and-click version of King's Quest I that Sierra never made, bringing the classic game to the same quality standard as King's Quest V[^ref-2].
 
@@ -275,7 +275,7 @@ However, after Activision acquired Vivendi and the Sierra intellectual property,
 
 The remake was AGDI's first release and led directly to its later King's Quest II, King's Quest III and Quest for Glory II remakes[^ref-7]. The 2012 Wikipedia article on the remake says other community members were inspired by AGDI to work on their own remakes, such as Infamous Adventures with its King's Quest III and Space Quest II remakes[^ref-44].
 
-AGDI frames the project as a way to keep playable the game that, in its words, "can be credited as the game that started graphic adventure gaming on the PC"[^ref-2]. Like other AGDI, Phoenix Online and Infamous Adventures projects, it was released for free under a fan license from the rights holders[^ref-35].
+AGDI frames the project as a way to keep playable the game that, in its words, "can be credited as the game that started graphic adventure gaming on the PC"[^ref-2]. Like other AGDI, Phoenix Online and Infamous Adventures projects, it was released for free[^ref-35].
 
 ## Purchase
 
@@ -329,7 +329,6 @@ This VGA remake reimagines Roberta Williams' original [[1984 - King's Quest - Qu
 [^ref-2]: [AGD Interactive – About KQ1](https://www.agdinteractive.com/games/kq1/about/about.html) – development history, download statistics, Sierra remake failure
 [^ref-3]: Tom Hayes – King's Quest I: Quest for the Crown (VGA Version) FAQ/Walkthrough, v1.0 28 August 2004, v1.1 19 June 2008, hosted on Adventure Gamers ([Wayback, May 2021](https://web.archive.org/web/20210512040000/https://adventuregamers.com/walkthrough/full/kings-quest-i-quest-for-the-crown-vga)) – introduction: interface change, graphics, recommendation, plot setup
 [^ref-4]: [AGD Interactive – Hints Guide](https://www.agdinteractive.com/games/kq1/hints/hints.html) – game guide, interface details, version information
-[^ref-5]: [Alchetron – KQ1 AGD Interactive](https://alchetron.com/King's-Quest-I:-Quest-for-the-Crown-(AGD-Interactive)) – mirror of the Wikipedia article (see ref-44): licensing
 [^ref-6]: [AGD Interactive Forum – v4.2 Announcement](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) – engine upgrade, compatibility fixes
 [^ref-7]: [Wikipedia – AGD Interactive](https://en.wikipedia.org/wiki/AGD_Interactive) – company history, designer credits, commercial impact
 [^ref-8]: [AGD Interactive – Download Page](https://www.agdinteractive.com/games/kq1/download/download.html) – system requirements, platform support
@@ -365,3 +364,4 @@ This VGA remake reimagines Roberta Williams' original [[1984 - King's Quest - Qu
 [^ref-48]: [AGD Interactive – KQ2 Romancing the Stones, About the Game](https://www.agdinteractive.com/games/kq2/about/about.html) – KQ2 remake description, December 2002 release
 [^ref-49]: [Adventure Classic Gaming – Britney Brimhall interview, first posted 26 May 2006 (Wayback, 2013 capture)](https://web.archive.org/web/20130118083146/http://www.adventureclassicgaming.com/index.php/site/interviews/210/) – parody origin, nine months, one-to-one remake, Tierra rename
 [^ref-50]: [Open Library – The King's Quest Companion (Peter Spear, Osborne McGraw-Hill, 3rd ed., 1993)](https://openlibrary.org/books/OL20958292M) – hint and walkthrough guide that retells the stories of the King's Quest games
+[^ref-51]: [AGD Interactive – Legal (Wayback Machine, December 4, 2004)](https://web.archive.org/web/20041204230224/http://www.agdinteractive.com:80/legal.php) – Sierra material "used with permission"

@@ -10,7 +10,7 @@ series: King's Quest
 engine: Adventure Game Studio
 protagonist: King Graham
 sierra_lineage: Fan Project
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 description: 'King''s Quest II: Romancing the Stones is a fan-made remake of Sierra''s
  1985 classic *King''s Quest II: Romancing the Throne*, developed and released free
  of charge by AGD Interactive in 2002.'
@@ -19,19 +19,19 @@ composer: [Tom Lewandowski, Dianne Lewandowski]
 ---
 # King's Quest II: Romancing the Stones
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 28, 2026</small>
 
 ## Overview
 
-King's Quest II: Romancing the Stones is a fan-made remake of Sierra's 1985 classic *King's Quest II: Romancing the Throne*, developed and released free of charge by AGD Interactive (then known as Tierra Entertainment) on December 3, 2002[^ref-1][^ref-23][^ref-19][^ref-31]. Unlike the group's earlier King's Quest I remake, which was a content-wise identical presentation upgrade, Romancing the Stones redesigns the original game with a rewritten plot, additional puzzles, new characters and locations including a town, and a point-and-click interface[^ref-26]. Hardcore Gaming 101 describes it as "practically an entirely new game that takes the original and runs in a whole different direction"[^ref-11].
+King's Quest II: Romancing the Stones is a fan-made remake of Sierra's 1985 classic *King's Quest II: Romancing the Throne*, developed and released free of charge by AGD Interactive (then known as Tierra Entertainment) on December 3, 2002[^ref-1][^ref-23][^ref-31]. Unlike the group's earlier King's Quest I remake, which kept the original game's content, Romancing the Stones redesigns the original game with a rewritten plot, additional puzzles, new characters and locations including a town, and a point-and-click interface[^ref-26]. Hardcore Gaming 101 describes it as "practically an entirely new game that takes the original and runs in a whole different direction"[^ref-11].
 
 The original premise is kept: newly crowned King Graham travels to the land of Kolyma to rescue the maiden Valanice from a quartz tower and make her his queen[^ref-5]. Around that skeleton the remake builds a much larger story, with new characters, rival factions and ties to the wider King's Quest series[^ref-26][^ref-25].
 
-The game was built with Adventure Game Studio[^ref-1][^ref-23]. It won six categories at the 2002 AGS Awards: Best Game, Best Story, Best Animation, Best Music, Best Scripting and Best AGS Documentation[^ref-27][^ref-29]. It was later updated into a 2009 Enhanced Edition (version 3.0) with redrawn backgrounds and full narration[^ref-23][^ref-24].
+The game was built with Adventure Game Studio[^ref-1][^ref-23]. It won six 2002 AGS Awards, including Best Game[^ref-27][^ref-29]. It was later updated into a 2009 Enhanced Edition (version 3.0) with redrawn backgrounds and full narration[^ref-23][^ref-24].
 
 > [!info]- Game Info
 > **Developer:** [[AGD Interactive]][^ref-1]
-> **Designer:** Britney Brimhall, Christopher Warren (plot: Daniel Stacey)[^ref-24]
+> **Designer:** Britney Brimhall, Christopher Warren (plot: Daniel Stacey)[^ref-24][^ref-51]
 > **Publisher:** AGD Interactive[^ref-1]
 > **Engine:** Adventure Game Studio[^ref-23]
 > **Platforms:** Windows; Mac (from v3.1, 2010)[^ref-3][^ref-23]
@@ -43,17 +43,17 @@ The game was built with Adventure Game Studio[^ref-1][^ref-23]. It won six categ
 
 ## Story Summary
 
-The story begins with newly crowned King Graham, lonely of heart following his heroic adventures in the original King's Quest[^ref-5]. In the remake, Daventry's new prime minister, Gervain, suggests that Graham look outside Daventry for a bride, and Graham travels to Kolyma after seeing an image of a maiden trapped in a tower in his magic mirror[^ref-26]. AGD Interactive's character list describes Gervain as Graham's Prime Minister and chief of security[^ref-36]. Where the original had Graham simply appear on Kolyma's shores, the remake has him arrive by boat after a new introduction[^ref-11].
+The story begins with newly crowned King Graham, "lonely of heart"[^ref-52]. In the remake, Daventry's new prime minister, Gervain, suggests that Graham look outside Daventry for a bride, and Graham travels to Kolyma after seeing an image of a maiden trapped in a tower in his magic mirror[^ref-26]. AGD Interactive's character list describes Gervain as Graham's Prime Minister and chief of security[^ref-36]. Where the original had Graham simply appear on Kolyma's shores, the remake has him arrive by boat after a new introduction[^ref-11].
 
-Kolyma itself is reworked into a forested nation once ruled by the Counts of Kolyma, most of which has fallen into ruin, with a town added to the north[^ref-26][^ref-11]. The remake introduces the Black Cloak Society, a group of evil mages led by a mysterious figure called The Father[^ref-36], and Graham must contend with them, the witch Hagatha, and a werewolf brotherhood while working to free Valanice[^ref-26]. Characters from the 1985 game are reimagined: Count Dracula becomes Caldaur, a vampire lord who is redeemed with Graham's help, and Little Red Riding Hood becomes Possum, Caldaur's granddaughter[^ref-26][^ref-11].
+Kolyma itself is reworked into a forested nation once ruled by the Counts of Kolyma, most of which has fallen into ruin, with a town added to the north[^ref-26][^ref-11]. The remake introduces the Black Cloak Society, "led by a mysterious being known as 'The Father'"[^ref-36]. Wikipedia describes its members as evil mages, and adds the witch Hagatha and a werewolf brotherhood to Graham's opponents[^ref-26]. Characters from the 1985 game are reimagined: Count Dracula becomes Caldaur, a vampire lord who is redeemed with Graham's help, and Little Red Riding Hood becomes Possum, Caldaur's granddaughter[^ref-26][^ref-11].
 
-The game also contains references to Graham's past and future, including an appearance by Connor, the protagonist of *King's Quest: Mask of Eternity*[^ref-26][^ref-11]. AGD Interactive says that while the fairy-tale elements of the original were retained, "some real connections have been drawn between the characters. They relate to each other and have personal histories"[^ref-25].
+The game also contains references to Graham's past and future, including an appearance by Connor, the protagonist of *King's Quest: Mask of Eternity*[^ref-36][^ref-11]. AGD Interactive says that while the fairy-tale elements of the original were retained, "some real connections have been drawn between the characters. They relate to each other and have personal histories"[^ref-25].
 
 ## Gameplay
 
 ### Interface and Controls
 
-Romancing the Stones abandons the text parser of the original 1985 game in favor of the familiar Sierra point-and-click interface[^ref-5]. Wikipedia describes the interface as functionally identical to an advanced SCI game engine, with VGA graphics and digital sound, including full speech for all characters[^ref-26]. The speech came with the voice pack of April 2003; the first release had none[^ref-23][^ref-40].
+Romancing the Stones abandons the text parser of the original 1985 game in favor of the familiar Sierra point-and-click interface[^ref-5]. The first release had no speech; a voice pack followed in April 2003[^ref-23][^ref-40].
 
 ### Structure and Progression
 
@@ -69,9 +69,9 @@ AGD Interactive's FAQ says players who know the original should not expect an ea
 
 ### Contemporary Reviews
 
-Although it was a free fan project, Romancing the Stones was reviewed by several adventure game sites. Dimitris Manos, in a review first published in the December 2002 issue of *The Inventory* and reprinted by *Just Adventure*, called it "Definitely the best fan-made project made so far". He also noted that it had no voice pack at release and that the version reviewed had "a couple of bugs"[^ref-40]. *The Inventory* printed a score of 93 overall, with 97 for story and 85 for gameplay[^ref-44]; the *Just Adventure* reprint carries an A[^ref-40]. MobyGames lists a critic average of 91% from seven ratings as of December 2026, ranging from 100% (*Just Adventure*, Abandonia Reloaded and GameHippo.com) to 80% (*Quandary* and Jeuxvideo.com)[^ref-43].
+Although it was a free fan project, Romancing the Stones was reviewed by several adventure game sites. Dimitris Manos, in a review first published in the December 2002 issue of *The Inventory* and reprinted by *Just Adventure*, called it "Definitely the best fan-made project made so far". The review also noted that it had no voice pack at release and that the version reviewed had "a couple of bugs"[^ref-40]. *The Inventory* printed a score of 93 overall, with 97 for story and 85 for gameplay[^ref-44]; the *Just Adventure* reprint carries an A[^ref-40]. MobyGames lists a critic average of 91% from seven ratings as of December 2026, ranging from 100% (*Just Adventure*, Abandonia Reloaded and GameHippo.com) to 80% (*Quandary* and Jeuxvideo.com)[^ref-43]. *Quandary*'s Rosemary Young "enjoyed this game immensely" and liked its references to later Sierra games[^ref-53].
 
-Within the Adventure Game Studio community, it won six categories at the 2002 AGS Awards: Best Game Created with AGS, Best Story, Best Animation, Best Music, Best Scripting and Best AGS Documentation[^ref-27]. It was also a nominee, without winning, in Best Dialogue Scripting, Best Supporting Character (for Hagatha and Caldaur), Best Gameplay, Best Puzzles, Best Room Art, Best Character Art and Best Sound Effects[^ref-27]. Wikipedia's article on AGD Interactive reports that Sierra fans greeted the KQ1 and KQ2 remakes with enthusiasm[^ref-1].
+Within the Adventure Game Studio community, it won six categories at the 2002 AGS Awards: Best Game Created with AGS, Best Story, Best Animation, Best Music, Best Scripting and Best AGS Documentation[^ref-27]. It was also a nominee, without winning, in Best Dialogue Scripting, Best Supporting Character (for Hagatha and Caldaur), Best Gameplay, Best Puzzles, Best Room Art, Best Character Art and Best Sound Effects[^ref-27]. *Game Informer* wrote in 2004 that the King's Quest remakes had been "received with surprising enthusiasm" and that "many consider the AGDI versions as a bona fide part of the series"[^ref-54].
 
 ### Modern Assessment
 
@@ -79,9 +79,7 @@ In a 2010 unranked roundup of 30 commercial games released for free, *GamesRadar
 
 Shuva Raha reviewed the game for *Adventure Gamers* on May 2, 2011, calling it "an inspired remake" but "not a perfect game, hobbled in places by vague gameplay, clunky navigation, far too much clueless walking around, and a reliance on sheer luck to trigger randomly-initiated events"[^ref-41]. For fans of classic adventures, Raha concluded, "the numerous moments of brilliance and nostalgia are sure to far outweigh the occasional stretches of frustration"[^ref-42]. The AGS website's panel wrote that Sierra's original "was rather lacking, but this remake brings it up to date"[^ref-29].
 
-Hardcore Gaming 101 concluded that "there's no doubt that the remake is a more engrossing, and ultimately much more enjoyable product," while noting that "some fans have expressed annoyance with the way the writers played with the King's Quest canon"[^ref-11]. On March 3, 2011, the Waterloo-Cedar Falls *Courier* ran Alan Simmer's article "'King's Quest' fan games recall – and rewrite – the good old days" (paywalled)[^ref-28].
-
-By September 2010, AGD Interactive reported the remake had been downloaded over 510,400 times[^ref-23]. MobyGames and LaunchBox both catalogue the game, with MobyGames listing Windows, Linux and Macintosh releases[^ref-6][^ref-20].
+Hardcore Gaming 101 concluded that "there's no doubt that the remake is a more engrossing, and ultimately much more enjoyable product," while noting that "some fans have expressed annoyance with the way the writers played with the King's Quest canon"[^ref-11].
 
 ## Development
 
@@ -89,7 +87,9 @@ By September 2010, AGD Interactive reported the remake had been downloaded over 
 
 AGD Interactive was founded in 2001 by Britney Brimhall and Christopher Warren as Tierra Entertainment; its first release was a remake of King's Quest I in August 2001[^ref-1]. In a January 2003 interview, Stacey put development at "about 18 months", from June 2001 to December 2002, and said the team had had no contact with Roberta Williams[^ref-49]. The team's December 3, 2002 designer journal entry says the game was ready to download "after over a year of nonstop hard work"[^ref-31]. According to AGD Interactive, many people regarded King's Quest II as the King's Quest game most in need of an update, since players felt the puzzles did not vary widely from the first game and the storyline was sparse[^ref-5]. Sierra had made no plans to give it an official upgrade after the commercial failure of its own SCI remake of King's Quest I[^ref-5].
 
-The team retitled the game *Romancing the Stones*: "Aside from bringing it closer to the film from which the original title was derived, the new title more accurately reflects the revamped plot"[^ref-25]. Wikipedia notes the project was meant as a "retelling" of the game, a form of fan fiction[^ref-26]. On December 10, 2003, a year after release, the group stopped using the Tierra name and became AGD Interactive[^ref-1]. In a 2006 Adventure Classic Gaming interview Britney Brimhall said the team was contacted "both by past and present employees, supporting our work, and Vivendi Universal (VU) themselves," and that "we had made it apparent from the get go that we would discontinue our project if VU decided it was inappropriate"; "luckily, this never happened and we now have permission to create these games"[^ref-39]. Wikipedia describes the game as released under a fan license from Vivendi[^ref-26], but the permission appears to have come after the 2002 release. In October 2003 the developers told *Computer Games* that they had put up a notice telling Sierra that "if they felt the need to shut our projects down, we'd respectfully abide by their wishes"[^ref-45], and AGDI's legal page in December 2003 said its games "are not endorsed, sponsored, or affiliated with Sierra"[^ref-46]. AGDI's newsletter for version 3.0 (2009) said Activision, the new owner of Sierra's titles, would honor the outstanding agreements but would not permit "any new Sierra remakes in the future"[^ref-47]. The team's own journal entry says that "after more than 2 years in the remake business" Tierra had become Anonymous Game Developers Interactive, or AGDI[^ref-32].
+The team retitled the game *Romancing the Stones*: "Aside from bringing it closer to the film from which the original title was derived, the new title more accurately reflects the revamped plot"[^ref-25]. Wikipedia notes the project was meant as a "retelling" of the game, a form of fan fiction[^ref-26]. On December 10, 2003, a year after release, the group stopped using the Tierra name and became AGD Interactive, short for Anonymous Game Developers Interactive[^ref-1][^ref-32].
+
+Permission from Sierra's owners came after the release. In June 2003 the group's legal page still said its games "are not endorsed, sponsored, or affiliated with Sierra"[^ref-55]. *Computer Games* reported that October that, with their first remake, the developers had posted a notice telling Sierra that "if they felt the need to shut our projects down, we'd respectfully abide by their wishes"[^ref-45]. By December 4, 2004 the legal page said the King's Quest material was "used with permission"[^ref-46]. In a 2006 interview Britney Brimhall said the team had been contacted by Sierra employees "and Vivendi Universal (VU) themselves", and that "we now have permission to create these games"[^ref-39]. AGDI's newsletter for version 3.0 (2009) said Activision, the new owner of Sierra's titles, would honor the outstanding agreements but would not permit "any new Sierra remakes in the future"[^ref-34].
 
 ### Production
 
@@ -107,9 +107,17 @@ The team retitled the game *Romancing the Stones*: "Aside from bringing it close
 |------|-------|
 | King Graham | Josh Mandel[^ref-24] |
 | Count Caldaur | Richard Aronson[^ref-24] |
+| Cedric | Richard Aronson[^ref-51] |
+| Hagatha, King Neptune, Cloud Spirit, Connor | Christopher Warren[^ref-51] |
+| Possum, Anastasia | Britney Brimhall[^ref-51] |
+| Gervain | Dylan Nagel[^ref-51] |
+| The Father | Tam Tu Bui[^ref-51] |
+| Countess Lavidia | Angelle[^ref-51] |
+| Angelina | Hope Kodman[^ref-51] |
+| Sharkee King | Matthew Meaby[^ref-51] |
 | Narrator (v3.0) | John Bell[^ref-24] |
 
-Josh Mandel also voiced Graham in Sierra's official CD-ROM full-speech versions of *King's Quest V* and *VI*[^ref-26].
+Josh Mandel also voiced Graham in Sierra's official CD-ROM full-speech versions of *King's Quest V* and *VI*[^ref-42].
 
 ### Technical Achievements
 
@@ -132,11 +140,10 @@ The remake replaced the original's 16-color AGI graphics with 256-color graphics
 | 3.0 | March 14, 2009 | Windows | Enhanced Edition: music and speech packs included, redrawn backgrounds, narration[^ref-23][^ref-24] |
 | 3.1 | September 1, 2010 | Windows, Mac | First Mac release; minor bug fixes[^ref-23] |
 
-Wikipedia calls the September 2010 release 3.1a and lists later builds 3.1b and 3.1c without dates[^ref-26]. ScummVM's wiki rates version 3.1 "Good", with small graphical artifacts during the introduction[^ref-50]. AGDI's download page warns that saved games from earlier versions are not compatible with version 3.1 (it says "King's Quest I remake", apparently a slip), and the release no longer supports translation packs[^ref-3].
+Wikipedia calls the September 2010 release 3.1a and lists later builds 3.1b and 3.1c without dates[^ref-26]. MobyGames also lists a Linux version, but AGDI offers only Windows and Mac builds[^ref-6][^ref-3]. ScummVM's wiki rates version 3.1 "Good", with small graphical artifacts during the introduction[^ref-50]. AGDI's download page warns that saved games from earlier versions are not compatible with version 3.1 (it says "King's Quest I remake", apparently a slip), and the release no longer supports translation packs[^ref-3].
 
 ### Easter Eggs and Trivia
 
-- The subtitle "Romancing the Stones" refers to the three stones that replace the original's three keys, and to the film *Romancing the Stone*, from which the original subtitle was derived[^ref-11][^ref-25]
 - Cedric from *King's Quest V* appears as an Easter egg if the player makes the right choices in the Cloud Spirit's trial, voiced by Richard Aronson[^ref-26]
 - Caldaur's name is an anagram of Dracula, and his appearance was modeled on King Ludwig II of Bavaria; Possum's name references the children's book *Possum Magic* by Mem Fox[^ref-37]
 - An April Fools' Day "voice pack" announcement on AGD Interactive's forums preceded the real voice pack's release the next day, April 2, 2003[^ref-23]
@@ -172,6 +179,7 @@ AGD Interactive's *King's Quest III Redux* (2011) continues the non-canon plot a
 ## See Also
 
 - [[King's Quest Series]]
+- [[1985 - King's Quest II - Romancing the Throne]]
 - ← Previous: [[2001 - King's Quest I VGA Remake]]
 - → Next: [[2011 - King's Quest III Redux - To Heir is Human]]
 - [[2001 - Space Quest - The Lost Chapter]]
@@ -193,14 +201,11 @@ AGD Interactive's *King's Quest III Redux* (2011) continues the non-canon plot a
 [^ref-6]: [MobyGames – King's Quest II: Romancing the Stones](https://www.mobygames.com/game/8028/kings-quest-ii-romancing-the-stones/) – database entry; Windows, Linux and Macintosh releases
 [^ref-11]: [Hardcore Gaming 101 – King's Quest II: Romancing the Throne](https://www.hardcoregaming101.net/kings-quest-ii-romancing-the-throne/) – retrospective covering AGD Interactive's 2002 remake, story and puzzle changes ([archived copy, January 20, 2025](https://web.archive.org/web/20250120234213/http://www.hardcoregaming101.net/kings-quest-ii-romancing-the-throne/))
 [^ref-18]: [AGD Interactive official site](https://www.agdinteractive.com/) – developer and distribution site for the free remakes
-[^ref-19]: [DOS Games Archive – Tierra Entertainment / AGD Interactive profile](https://www.dosgamesarchive.com/profile/tierra-entertainment---agd-interactive) – developer profile listing the KQ1 VGA (2001) and KQ2 (2002) freeware remakes
-[^ref-20]: [LaunchBox Games Database – King's Quest II: Romancing the Stones (2002)](https://gamesdb.launchbox-app.com/games/details/24731) – database entry, Windows, homebrew
 [^ref-23]: [AGD Interactive – King's Quest II Release Information](https://www.agdinteractive.com/games/kq2/about/aboutrelease.html) – version dates, AGS statistics, download count
 [^ref-24]: [AGD Interactive – King's Quest II Development Team](https://www.agdinteractive.com/games/kq2/about/aboutdev.html) – team credits, composers, voice actors
 [^ref-25]: [AGD Interactive – King's Quest II FAQ](https://www.agdinteractive.com/games/kq2/faq/faq.html) – title change, map and plot changes
 [^ref-26]: [Wikipedia – King's Quest II: Romancing the Stones](https://en.wikipedia.org/wiki/King%27s_Quest_II:_Romancing_the_Stones) – plot, characters, development, version history
 [^ref-27]: [Adventure Game Studio Wiki – AGS Awards 2002](https://www.adventuregamestudio.co.uk/wiki/AGS_Awards_2002) – award results for games released in 2002
-[^ref-28]: [Waterloo-Cedar Falls Courier – 'King's Quest' fan games recall – and rewrite – the good old days](https://wcfcourier.com/entertainment/games/article_05062ecb-5bcf-5fab-8fb9-c77dddfde71c.html) – Alan Simmer, March 3, 2011 (subscriber article; body not verified)
 [^ref-29]: [Adventure Game Studio – King's Quest II+ VGA](https://www.adventuregamestudio.co.uk/site/games/game/144/) – AGS games database entry: release date, 320x200 graphics, narration, six AGS Awards 2002 wins
 [^ref-30]: [Wikipedia – King's Quest fan games](https://en.wikipedia.org/wiki/King%27s_Quest_fan_games) – KQ3 Redux "continuing ideas that first appeared in Romancing the Stones"
 [^ref-31]: [AGD Interactive – Designer Journals 2002](https://agdinteractive.com/development/2002_Journals.html) – December 3, 2002 release announcement ("after over a year of nonstop hard work"), beta-testing entries
@@ -218,8 +223,12 @@ AGD Interactive's *King's Quest III Redux* (2011) continues the non-canon plot a
 [^ref-43]: [MobyGames – King's Quest II: Romancing the Stones, critic reviews](https://www.mobygames.com/game/8028/kings-quest-ii-romancing-the-stones/reviews/) – seven critic ratings, average 91%
 [^ref-44]: [The Inventory, No. 2 (December 2002), pp. 19-26, Internet Archive](https://archive.org/details/the-inventory-2-december-2002) – review by Dimitris Manos; Story 97, Graphics 93, Sound 91, Gameplay 85, Overall 93
 [^ref-45]: [Computer Games, October 2003, pp. 48-50 – "A Fascinating Re-Quest" by Jeff Lackey (scan on AGDI's site)](https://www.agdinteractive.com/pressmedia/pub-09.jpg) – developers on Sierra and permission
-[^ref-46]: [AGD Interactive – Legal (Wayback Machine, December 19, 2003)](https://web.archive.org/web/20031219051715/http://www.agdinteractive.com:80/legal.php) – "strictly non-commercial, and are not endorsed, sponsored, or affiliated with Sierra"
-[^ref-47]: [AGD Interactive – Newsletter 7](https://agdinteractive.com/development/newsletter7.html) – Activision and the existing Vivendi agreements; no new Sierra remakes
+[^ref-46]: [AGD Interactive – Legal (Wayback Machine, December 4, 2004)](https://web.archive.org/web/20041204230224/http://www.agdinteractive.com:80/legal.php) – Sierra material "used with permission"
 [^ref-48]: [King's Quest II VGA manual, Internet Archive](https://archive.org/details/Kings_Quest_2_VGA_-_Manual) – "Written By Daniel Stacey (AKA Cadbury Wookie)"; screens, characters, points and screenplay length
 [^ref-49]: [The Inventory, No. 3 (January 2003), p. 7, Internet Archive](https://archive.org/details/inventory-3-january-2003) – interview with the Tierra team
 [^ref-50]: [ScummVM Wiki – AGS games](https://wiki.scummvm.org/index.php?title=AGS/Games) – version 3.1 Enhanced rated "Good", tested with 2.6.0pre
+[^ref-51]: [MobyGames – King's Quest II: Romancing the Stones credits (Windows)](https://www.mobygames.com/game/8028/kings-quest-ii-romancing-the-stones/credits/windows/) – game design and voice cast
+[^ref-52]: [AGD Interactive – Games](https://www.agdinteractive.com/games/games.html) – "Newly crowned King Graham is lonely of heart"
+[^ref-53]: [Metzomagic / Quandary – King's Quest II: Romancing the Stones review](https://www.metzomagic.com/showArticle.php?index=463) – Rosemary Young, December 2002
+[^ref-54]: [Game Informer, April 2004 – "The Revival of Adventure Gaming" (scan on AGDI's site)](https://www.agdinteractive.com/pressmedia/pub-11.jpg)
+[^ref-55]: [Tierra Entertainment – Legal (Wayback Machine, June 21, 2003)](https://web.archive.org/web/20030621125750/http://tierraentertainment.com:80/legal.php) – "strictly non-commercial, and are not endorsed, sponsored, or affiliated with Sierra"
