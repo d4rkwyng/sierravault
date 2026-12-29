@@ -10,24 +10,24 @@ series: Half-Life
 engine: GoldSrc
 protagonist: N/A
 sierra_lineage: Spinoff
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 description: Deathmatch Classic (DMC) is a multiplayer first-person shooter that recreates
   Quake's deathmatch in the GoldSrc engine. Valve released it as a free download on
   June 7, 2001, as a mod for the Sierra-published Half-Life; Sierra's July 2001 patch
-  later added it, and Valve has sold it on Steam since 2003.
+  later added it, and Valve now sells it on Steam.
 tags: [2000s, half-life, shooter, sierra]
 ---
 # Deathmatch Classic
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
 Deathmatch Classic (often abbreviated as DMC) is a multiplayer first-person shooter developed by [[Valve Corporation]]. Valve released it as a free 13 MB download on June 7, 2001, as a mod that required the retail version of Half-Life.[^ref-21][^ref-22][^ref-1] Steam's own listing gives the release date as "Jun 1, 2001".[^ref-7] Valve conceived it as a tribute to id Software: it recreates the multiplayer deathmatch of id's Quake in GoldSrc, the engine that powered Half-Life.[^ref-23][^ref-5][^ref-18] Valve's Doug Lombardi told GameSpy the game had taken "about three months to develop".[^ref-23]
 
-About a month later, on July 11, 2001, Sierra released the Half-Life 1.1.0.7 and Half-Life: Counter-Strike 1.0.0.2 updates, which included "the addition of Deathmatch Classic", from Sierra's website and through the AutoUpdate program in the Sierra Utilities.[^ref-25] When Valve moved its games to Steam the game became a standalone release, sold on Steam since September 12, 2003, and Mac OS X and Linux support followed in a Steam update on July 31, 2013.[^ref-13][^ref-26]
+About a month later, on July 11, 2001, Sierra released the Half-Life 1.1.0.7 and Half-Life: Counter-Strike 1.0.0.2 updates, which included "the addition of Deathmatch Classic", from Sierra's website and through the AutoUpdate program in the Sierra Utilities.[^ref-25] When Valve moved its games to Steam the game became a standalone paid release. MobyGames and Glitchwave date that to September 12, 2003, the day Steam itself launched.[^ref-13][^ref-9][^ref-39] Mac OS X and Linux support followed in a Steam update on July 31, 2013.[^ref-13][^ref-26]
 
-GameSpot described the mod as "an updated version of Id Software's classic first-person shooter, Quake", with updated textures, new character and weapon models, more detailed levels and better lighting.[^ref-22] GoldSrc was itself a heavily modified version of the Quake engine, which made the tribute fitting.[^ref-20][^ref-5] Rock Paper Shotgun's 2016 retrospective was blunter, judging that "it doesn't feel quite right".[^ref-5] On Steam, 82% of 1,296 English-language user reviews are positive as of December 2026.[^ref-7]
+GameSpot described the mod as "an updated version of Id Software's classic first-person shooter, Quake", with updated textures, new character and weapon models, more detailed levels and better lighting.[^ref-22] Rock Paper Shotgun's 2016 retrospective was blunter, judging that "it doesn't feel quite right".[^ref-5] On Steam, 82% of 1,296 English-language user reviews are positive as of December 2026.[^ref-7]
 
 > [!info]- Game Info
 > **Developer:** [[Valve Corporation]][^ref-1][^ref-7][^ref-16]
@@ -44,9 +44,9 @@ GameSpot described the mod as "an updated version of Id Software's classic first
 
 Deathmatch Classic is a pure multiplayer game with no narrative campaign or story mode.[^ref-2] It focuses entirely on competitive arena combat in the tradition of id Software's multiplayer shooters.[^ref-2][^ref-23]
 
-GameSpy's preview noted that "All Half-Life models can be used in the game", and that it was "kinda cool to see Gordon running around the maps with a Quake rocket launcher."[^ref-23] MobyGames' trivia notes that the German version replaced three of the human character models with robots.[^ref-2] These characters are purely visual and have no story role.
+GameSpy's preview noted that "All Half-Life models can be used in the game", and that it was "kinda cool to see Gordon running around the maps with a Quake rocket launcher."[^ref-23] MobyGames' trivia notes that the German version replaced three of the human character models with robots.[^ref-2]
 
-Valve's store description sends players into "a collection of futuristic settings".[^ref-1][^ref-7] The original release included five maps based on Quake's DM2, DM3, DM4, DM6 and E1M2.[^ref-33][^ref-34]
+Valve's store description sends players into "a collection of futuristic settings".[^ref-1][^ref-7] The original release included five maps based on Quake's DM2, DM3, DM4, DM6 and E1M2.[^ref-33][^ref-34] Later updates added two maps from Dario Casali's own level sets, DCDM5 and Venom.[^ref-30]
 
 ## Gameplay
 
@@ -67,22 +67,22 @@ Servers populated by bots have been reported by players over the years: a 2012 M
 The arsenal mirrors Quake's. Lombardi told GameSpy, "We have all the original weapons, power-ups, armor -- everything from the original game."[^ref-23]
 
 - **Crowbar:** Half-Life's trademark melee weapon replaces Quake's original axe[^ref-3][^ref-2]
-- **Firearms:** Weapons scale from the basic shotgun to the rocket launcher and the Lightning Gun[^ref-3]
-- **Power-ups:** Quad Damage, Invulnerability and the Ring of Shadows give a temporary special power[^ref-3]
+- **Firearms:** Quake's guns return, among them the shotgun, the rocket launcher and the Lightning Gun[^ref-3]
+- **Power-ups:** Quad Damage, Invulnerability and the Ring of Shadows, each lasting a short time[^ref-3]
 
-DMC also imitates Quake's physics, which lets an advanced player gain extra speed or height with movement skills such as bunny hopping and rocket jumping.[^ref-3]
+Movement follows Quake too: experienced players can bunny hop for speed and rocket jump for height.[^ref-3]
 
 ## Reception
 
 ### Contemporary Coverage
 
-Metacritic lists no critic reviews for the game.[^ref-1] No scored review from the time has been found, but several magazines covered it. *PC Gamer* announced it in August 2001 as "a little present for Quake DM fans", a spare-time project that had not held up Team Fortress 2.[^ref-33] Australia's *PC PowerPlay* was cooler: it reported that the response from Half-Life fans had been "far less enthusiastic than the publicity", with some calling the mod "an insult to their venerable Half-Life" while Team Fortress 2 and Half-Life 2 were still missing from release schedules.[^ref-35]
+Metacritic lists no critic reviews for the game.[^ref-1] No scored review from the time has been found, but several magazines covered it. *PC Gamer* announced it in August 2001 as "a little present for Quake DM fans", a spare-time project that had not held up Team Fortress 2.[^ref-33] Australia's *PC PowerPlay* wrote that many gamers called it "the definitive deathmatch experience bar none", but also that the response from Half-Life fans had been "far less enthusiastic than the publicity", with some finding it "an insult to their venerable Half-Life" while Team Fortress 2 and Half-Life 2 were still missing from release schedules. The magazine itself called the motivation for the mod "questionable".[^ref-35]
 
 After a hands-on demo at Valve, GameSpy wrote that "it brought back memories of late nights gone by playing Quake" and that the redone textures, shadows and lighting "looks really quite incredible."[^ref-23] PC Zone put the mod on the cover CD of its September 2001 issue (#106), noting that it "arrived too late to be reviewed in the Modwatch section".[^ref-27] The magazine described it as "a multiplayer mod for Half-Life that updates the game with all the sounds and weapons from Quake".[^ref-27]
 
 ### Modern Assessment
 
-Rock Paper Shotgun's 2016 retrospective stated: "Interestingly, it's not very good," arguing that GoldSrc's changes to character movement and lighting mean the game "doesn't feel quite right". The piece also noted that "Steam reviews suggest there is maybe only one lost soul still playing it."[^ref-5]
+Rock Paper Shotgun's 2016 retrospective stated: "Interestingly, it's not very good," arguing that GoldSrc's changes to character movement and lighting mean the game does not play like the original. The piece also noted that "Steam reviews suggest there is maybe only one lost soul still playing it."[^ref-5]
 
 User reviews on Metacritic include one calling it "one of the fairest shooters out there" and noting that "Deathmatch Classic is as simple as it gets. Start it up, connect and go shoot people."[^ref-4] Others report a thin player base: a 2012 review said the servers were "just full of bots" and a 2022 review complained of "no players in 2022".[^ref-4]
 
@@ -90,21 +90,19 @@ User reviews on Metacritic include one calling it "one of the fairest shooters o
 - **Steam:** 82% positive (1,296 English-language reviews, December 2026)[^ref-7]
 - **Metacritic:** 7.1/10 user score (28 ratings, December 2026); no critic reviews[^ref-1]
 - **MobyGames:** 2.6/5 (9 player ratings)[^ref-2]
-- **Glitchwave:** 2.80/5.0 (105 ratings, as of November 2026)[^ref-9]
+- **Glitchwave:** 2.82/5.0 (107 ratings, December 2026)[^ref-9]
 
 ## Development
 
 ### Origins
 
-Valve's founder Gabe Newell explained the project to GameSpy: "Many people at Valve cut their teeth on the original Quake deathmatch... Given our existing license agreement with id, we were able to create DMC for our own entertainment." Valve then decided it "would be a great reminder for everyone and a tribute to id's accomplishments if we were to finish it and release it", and John Carmack "gave us the go ahead".[^ref-23] MobyGames describes the idea as letting Half-Life players play deathmatch in the style of Quake and Quake II "but with the enhancements of the GoldSrc engine."[^ref-2]
+Valve's founder Gabe Newell explained the project to GameSpy: "Many people at Valve cut their teeth on the original Quake deathmatch... Given our existing license agreement with id, we were able to create DMC for our own entertainment." Valve then thought it "would be a great reminder for everyone and a tribute to id's accomplishments if we were to finish it and release it", and John Carmack "gave us the go ahead".[^ref-23] MobyGames describes the idea as letting Half-Life players play deathmatch in the style of Quake and Quake II "but with the enhancements of the GoldSrc engine."[^ref-2]
 
 GoldSrc is a heavily modified version of the Quake engine, so DMC brought Quake's deathmatch back to a descendant of its own engine.[^ref-20][^ref-5]
 
 ### Production
 
-Development took about three months, according to Lombardi.[^ref-23] Members of the Holy Wars mod team worked on it: in December 2001 the team explained that "Some of us where hired by Valve for external work on the Deathmatch Classic project", which left them no time for their own mod.[^ref-24] Combine OverWiki also credits the Holy Wars team.[^ref-3]
-
-The game is essentially a remake of Quake's multiplayer, with Half-Life's crowbar substituted for Quake's axe as the melee weapon.[^ref-3][^ref-2]
+Members of the Holy Wars mod team worked on it: in December 2001 the team explained that "Some of us where hired by Valve for external work on the Deathmatch Classic project", which left them no time for their own mod.[^ref-24] Combine OverWiki also credits the Holy Wars team.[^ref-3]
 
 **Development Credits:**[^ref-2][^ref-24]
 - **Developer:** Valve Corporation
@@ -124,7 +122,7 @@ The retail-era game supported Direct3D 7 and OpenGL renderers; Direct3D support 
 ### Technical Specifications
 
 **Windows Version (Steam):**[^ref-7]
-- **Operating System:** Windows XP
+- **Operating System:** Windows XP (Steam itself has needed Windows 10 or later since January 2024)
 - **Processor:** 500 MHz minimum, 800 MHz recommended
 - **RAM:** 96 MB minimum, 128 MB recommended
 - **Video Card:** 16 MB minimum, 32 MB+ recommended
@@ -158,10 +156,9 @@ According to the Valve Developer Community, a port of David "Zoid" Kirsch's capt
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Mod release | June 7, 2001 | Windows | Free 13 MB download from Valve; required retail Half-Life[^ref-21][^ref-22][^ref-28] |
+| Mod release | June 7, 2001 | Windows | Free 13 MB download from Valve; required retail Half-Life. A 9.7 MB Linux server version came out earlier the same day[^ref-40][^ref-21][^ref-22][^ref-28] |
 | Half-Life 1.1.0.7 / Counter-Strike 1.0.0.2 patches | July 11, 2001 | Windows | Sierra's updates added Deathmatch Classic[^ref-25][^ref-2][^ref-28] |
-| Retail Half-Life 1.1.0.8 disc | September 24, 2001 (disc's version file) | Windows | Sierra disc with Deathmatch Classic in its own `DMC` folder[^ref-36] |
-| Steam release | September 12, 2003 | Windows | Standalone Steam release[^ref-13][^ref-9] |
+| Steam release | September 12, 2003 (per MobyGames and Glitchwave) | Windows | Standalone paid release; this is also Steam's own launch date[^ref-39][^ref-13][^ref-9] |
 | SteamPipe beta | March 29, 2013 | Steam | Steam beta announced as adding "Linux and OS X support"[^ref-29] |
 | SteamPipe update | July 31, 2013 | Windows, Mac OS X, Linux | Added Mac OS X and Linux support, Steam Cloud and an improved OpenGL renderer[^ref-26][^ref-13][^ref-28] |
 | Steam update | July 10, 2017 | Steam | Fixes for crashes from malformed console strings, BSP files and custom decals, and for malformed SAV files writing files into the game folder[^ref-29] |
@@ -196,8 +193,6 @@ PCGamingWiki documents these problems and fixes:[^ref-10]
 
 ### Easter Eggs and Trivia
 
-- **Quake Recreation:** The game recreates Quake's multiplayer component in a newer engine[^ref-3][^ref-23]
-- **Crowbar Substitution:** Half-Life's crowbar replaces Quake's axe as the melee weapon[^ref-3][^ref-2]
 - **German Censorship:** The German version had all blood and gore effects removed, and three characters (Gordon, Gina, and Scientist) were replaced with robots[^ref-2]
 - **Engine Heritage:** GoldSrc is a heavily modified version of the Quake engine[^ref-20][^ref-5]
 - **Free Distribution:** The retail game received it free with updates for Half-Life[^ref-10][^ref-25]
@@ -208,7 +203,7 @@ Sierra did not publish Deathmatch Classic's original release. Valve released it 
 
 - **Sierra published the host game.** Deathmatch Classic was a mod for Half-Life, which Sierra published ("Half-Life was developed by Valve Software and published by Sierra"), and it required the retail game to run.[^ref-25][^ref-22]
 - **Sierra distributed the patch that added it.** On July 11, 2001, Sierra's Half-Life news page announced the Half-Life 1.1.0.7 and Counter-Strike 1.0.0.2 updates, which "include feature additions and bug fixes including the addition of Deathmatch Classic", downloadable "from this website or ... through AutoUpdate, a program included as part of the Sierra Utilities."[^ref-25]
-- **A Sierra retail disc carried it.** A later pressing of Half-Life, version 1.1.0.8 (Sierra product number 71176), has the mod in a `DMC` folder, with files dated September 24, 2001.[^ref-36]
+- **A Sierra retail disc carried it.** A later pressing of Half-Life, version 1.1.0.8 (Sierra product number 71176), has the mod in a `DMC` folder. Its version file is dated September 24, 2001, but other files on the disc run to January 2002, so it was made later.[^ref-36]
 - **Only MobyGames credits Sierra as publisher.** MobyGames lists Sierra Entertainment as publisher of the June 7, 2001 Windows "download release", with no source listed.[^ref-13] Metacritic, Steam and the Valve Developer Community list Valve.[^ref-1][^ref-7][^ref-20]
 
 ## Legacy
@@ -219,7 +214,7 @@ Deathmatch Classic was never sold as a separate retail product. It was a free do
 
 The Valve Developer Community notes that when Valve ported its GoldSrc titles to Steam, "the mod was changed to a paid game, along with adding a new map and main menu background", and that "Owners of retail copies of Half-Life that registered their Half-Life CD key via Steam have been grandfathered in, receiving a Steam copy of Deathmatch Classic for free."[^ref-30]
 
-Early snapshots of Valve's own statistics page show a small audience: 47 people playing on December 31, 2004, on 44 servers, and 19 on September 18, 2006.[^ref-37][^ref-38] As one Steam Community member put it: "lets be honest here. nobody actually bought this game. it just came with the valve game collection."[^ref-11] Its Steam App ID is 40.[^ref-7]
+Early snapshots of Valve's own statistics page show a small audience: 47 people playing on December 31, 2004, on 44 servers, and 19 on September 18, 2006.[^ref-37][^ref-38] Its Steam App ID is 40.[^ref-7]
 
 ### Collections
 
@@ -277,7 +272,6 @@ Rock Paper Shotgun framed Deathmatch Classic as "a cover version of another deve
 [^ref-7]: [Steam Store – Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/) – developer and publisher Valve, price, platforms, system requirements, VAC, bundles, user reviews (82% of 1,296 English reviews, December 2026; release date listed as Jun 1, 2001)
 [^ref-9]: [Glitchwave – Deathmatch Classic](https://glitchwave.com/game/deathmatch-classic/) – ratings, 1-32 players, 2003 Steam release
 [^ref-10]: [PCGamingWiki – Deathmatch Classic](https://www.pcgamingwiki.com/wiki/Deathmatch_Classic) – network specifications, renderers, bug documentation, Catalina incompatibility, retail availability via Half-Life updates
-[^ref-11]: [Steam Community Discussions – discussion thread, July 7, 2023](https://steamcommunity.com/app/40/discussions/0/3805028278531860578/) – "lets be honest here. nobody actually bought this game. it just came with the valve game collection."
 [^ref-13]: [MobyGames Releases – Deathmatch Classic](https://www.mobygames.com/game/34748/deathmatch-classic/releases/) – release dates: Windows download release June 7, 2001 (publisher listed as Sierra Entertainment), Steam release September 12, 2003, Mac/Linux August 1, 2013
 [^ref-15]: [ModDB – Deathmatch Classic: Refragged](https://www.moddb.com/mods/deathmatch-classic-refragged) – community Source engine project by CoaXioN; "DMC:R will release on Steam for free"; release date TBD
 [^ref-16]: [IGDB – Deathmatch Classic](https://www.igdb.com/games/deathmatch-classic) — Internet Games Database entry, multi-platform listing, Valve attribution
@@ -297,8 +291,10 @@ Rock Paper Shotgun framed Deathmatch Classic as "a cover version of another deve
 [^ref-31]: [ValveSoftware/halflife – dmc directory (GitHub)](https://github.com/ValveSoftware/halflife/tree/master/dmc) – Half-Life SDK repository folder containing cl_dll, dlls and pm_shared for Deathmatch Classic
 [^ref-32]: [Steam Community Discussions – "I miss when people would play this game." (September 8, 2025)](https://steamcommunity.com/app/40/discussions/0/591781816976946491/) – "The bots are nice and all but I do really miss when people would ACTUALLY play this game and join up the servers."
 [^ref-33]: [PC Gamer (US), August 2001, p. 32 – "Bring Back That Good Ol' Quake" (Internet Archive)](https://archive.org/details/UneditedPCGamer_marktrade) – issue file `PC_Gamer_087u`
-[^ref-34]: [Shacknews – Deathmatch Classic preview (Wayback, December 2001)](https://web.archive.org/web/20011205115506/http://www.shacknews.com/extras/e_dmc/) – list of the five maps in the first release
-[^ref-35]: [PC PowerPlay #64, September 2001, p. 12 – "Quake DeathMatch Revisited" (Internet Archive)](https://archive.org/details/PCPowerplay-064-2001-09)
-[^ref-36]: Half-Life retail disc, version 1.1.0.8, Sierra product 71176 – `VERSION.TXT` dated 9/24/2001; `DMC` folder with `CLIENT.DLL` and `DMC.DLL` of the same date
+[^ref-34]: [Shacknews – "Quake Is Reborn", June 6, 2001 (Wayback, December 2001)](https://web.archive.org/web/20011205115506/http://www.shacknews.com/extras/e_dmc/) – list of the five maps in the first release
+[^ref-35]: [PC PowerPlay #64, September 2001, p. 12 – "Quake DeatchMatch [sic] Revisited" (Internet Archive)](https://archive.org/details/PCPowerplay-064-2001-09)
+[^ref-36]: Half-Life retail disc, version 1.1.0.8, Sierra product 71176 – `VERSION.TXT` dated 9/24/2001; `DMC` folder with `CLIENT.DLL` and `DMC.DLL` of the same date; the disc's manual file is dated January 14, 2002. Read from the file listing of an uploaded disc image titled "Half Life Game Of The Year Edition"
 [^ref-37]: [Valve – Steam game statistics, December 31, 2004 (Wayback)](https://web.archive.org/web/20050101012220/http://www.steampowered.com/status/game_stats.html)
 [^ref-38]: [Valve – Steam game statistics, September 18, 2006 (Wayback)](https://web.archive.org/web/20070102110701/http://www.steampowered.com/status/game_stats.html)
+[^ref-39]: [Wikipedia – Steam (service)](https://en.wikipedia.org/wiki/Steam_(service)) – "Steam was released out of beta on September 12, 2003"
+[^ref-40]: [Shacknews – Half-Life DMC Today (June 7, 2001, 1:09 pm; Wayback)](https://web.archive.org/web/20010830212621/http://shacknews.com/onearticle.x/14403) – Linux server version, "weighing in at 9.7mb"; Windows version to follow the same day
