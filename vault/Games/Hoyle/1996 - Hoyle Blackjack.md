@@ -22,7 +22,7 @@ tags: [1990s, hoyle, sierra, simulation]
 
 ## Overview
 
-Hoyle Blackjack is a blackjack simulation developed and published by Sierra On-Line for Windows on CD-ROM[^ref-6][^ref-21][^ref-22]. It came out in the summer of 1996: Sierra's magazine InterAction later said it was "released last Summer", and game databases give 30 June[^ref-37][^ref-31][^ref-33]. It was part of Sierra's licensed Hoyle line of card and casino games[^ref-6]. InterAction had announced it in Spring 1996, listing it as "Due out late this spring"[^ref-34].
+Hoyle Blackjack is a blackjack simulation developed and published by Sierra On-Line for Windows on CD-ROM[^ref-6][^ref-22]. It came out in the summer of 1996: Sierra's magazine InterAction later said it was "released last Summer", and game databases give 30 June[^ref-37][^ref-31][^ref-33]. It was part of Sierra's licensed Hoyle line of card and casino games[^ref-6]. InterAction had announced it in Spring 1996, listing it as "Due out late this spring"[^ref-34].
 
 The box tagline promised "ANTE UP FOR AUTHENTIC CASINO BLACKJACK!", and the blurb offered "three modes of game play to instruct and challenge you"[^ref-7]. GameSpot's Tal Blevins called it "a full-featured blackjack simulation that captures many of the elements of gambling in a real casino"[^ref-4]. The review opened by placing the Hoyle series as entertainment for players "who enjoy something a little less violent than the slew of enormously popular gorefest games available today for the PC"[^ref-4].
 
@@ -66,7 +66,7 @@ GameSpot also mentions a tutorial and hint mode for beginners[^ref-4]. World Vil
 
 ### Rules and Options
 
-The game offered a choice of casino play styles and a style customizer[^ref-4]. *PC Games* listed the preset rule sets as Vegas Strip, Downtown Vegas, Atlantic City and Reno, alongside a custom rule set (number of decks, insurance and so on), player statistics and betting limits[^ref-38]. Options include:
+The game offered a choice of casino play styles and a style customizer[^ref-4]. *PC Games* listed the preset rule sets as Vegas Strip, Downtown Vegas, Atlantic City and Reno, alongside a custom rule set (number of decks, insurance and so on), player statistics and betting limits[^ref-38]. The same review noted that there was no music, and that a player who wanted company had to take three opponents, not two[^ref-38]. Options include:
 
 - **Decks:** the number of decks at the table[^ref-4][^ref-6]
 - **Splits:** the number of splits allowed[^ref-4][^ref-6]
@@ -79,9 +79,9 @@ An attitude adjuster for the dealer (World Village's "attitude meter") changes t
 
 ### Multiplayer
 
-Internet play required a patch: InterAction's Summer 1996 issue told owners to download the Hoyle Blackjack patch from the SierraWeb, after which "you'll be able to log on to the Sierra Web to play against other Hoyle owners in cyberspace"[^ref-35]. GameSpot notes that "with the Windows 95 network option", up to three other human players could join "via the Sierra Internet Gaming System"[^ref-4]. World Village describes clicking the Network Game option and logging on to "Sierra's WWW blackjack page"[^ref-27]. The credits list a separate Internet Development Team (SIGS)[^ref-24].
+The box advertised an "Internet play option for Windows 95 users"[^ref-7], and GameSpot wrote that it let up to three other people join "via the Sierra Internet Gaming System"[^ref-4]. InterAction's Summer 1996 issue told owners to download a patch from the SierraWeb, after which "you'll be able to log on to the Sierra Web to play against other Hoyle owners in cyberspace"[^ref-35]. The same issue said up to three human players could also share one computer, using the mouse and keyboard[^ref-35]. World Village describes clicking the Network Game option and logging on to "Sierra's WWW blackjack page"[^ref-27]. The credits list a separate Internet Development Team (SIGS)[^ref-24].
 
-Sierra's own Blackjack help page, saved in February 1997, explains how online games worked. When a human player left, a computer player named "Howie" took over the seat. Tournaments ran for a fixed number of hands, and the player with the most money at the end won. The stake set the limits: a $50,000 tournament gave each player $50,000, with a $50,000 maximum bet and a $500 minimum[^ref-41]. By then Sierra also offered a cut-down version of the game as a trial download for Windows 95; the animated opponents and Tutorial Mode were kept for the retail version[^ref-42].
+The Blackjack FAQ on Sierra's Internet gaming site, archived in February 1997, explains how online games worked. When a human player left, a computer player named "Howie" took over the seat. Tournaments ran for a fixed number of hands, and the player with the most money at the end won. The stake set the limits: a $50,000 tournament gave each player $50,000, with a $50,000 maximum bet and a $500 minimum[^ref-41]. By then Sierra also offered a cut-down download of the game for Windows 95 users to try. The animated opponents and Tutorial Mode came only with the retail version[^ref-41][^ref-42].
 
 ## Reception
 
@@ -118,13 +118,13 @@ Hoyle Blackjack was produced in-house at Sierra On-Line[^ref-6]. MobyGames credi
 - **Script:** Rodney Sherwood, Allan Batchelder, Joe Vespaziani
 - **Character Animators:** [[Rabih AbouJaoudé]], Heather Ivy
 - **Artists:** Tina Dickey, Gayle Rowbotham, Julie Pogue Barnes
-- **Composer & Sound Designer:** Jonathan Cunningham
+- **Composer & Sound Designer:** Jonathan Cunningham (MobyGames spells it "Johnathan")
 - **Sound Effects & Editing:** James Ackley, Keith Bowers, Kevin Cannon
 - **Voice Actors:** Pat Cashman, Rodney Sherwood, Kate Myre, Natacha LaFerrière, James Parker
 
-The voices were recorded at Clatter & Din[^ref-24]. Internet play ran on Sierra's Internet Gaming System (SIGS)[^ref-4][^ref-24]. In InterAction's Holiday 1996 profile of the Hoyle team, producer Steve Van Horn said Blackjack, Poker and Casino "all have Internet play capabilities"[^ref-37].
+The voices were recorded at Clatter & Din[^ref-24]. In InterAction's Holiday 1996 profile of the Hoyle team, producer Steve Van Horn said Blackjack, Poker and Casino "all have Internet play capabilities"[^ref-37].
 
-Sierra's own magazine, InterAction (Holiday 1996), names Van Horn as the producer who led the team that made Hoyle Solitaire and Hoyle Blackjack, Earl Malmrose as lead programmer, and the artists [[Rabih AbouJaoudé]] (lead artist) and Heather Ivy, who sketched the table characters; it credits the comedian Rodney Sherwood as the source of the characters' attitude[^ref-37]. InterAction's Fall 1996 issue says the animated characters from Hoyle Blackjack were reused in Hoyle Casino[^ref-36]. It also reports that beta testers played a Sierra Blackjack tournament over the Net in June[^ref-36].
+The same article names Van Horn as the producer who led the team that made Hoyle Solitaire and Hoyle Blackjack, Earl Malmrose as lead programmer, and the artists [[Rabih AbouJaoudé]] (lead artist) and Heather Ivy, who sketched the table characters; it credits the comedian Rodney Sherwood as the source of the characters' attitude[^ref-37]. InterAction's Fall 1996 issue says the animated characters from Hoyle Blackjack were reused in Hoyle Casino[^ref-36]. It also reports that beta testers played a Sierra Blackjack tournament over the Net in June[^ref-36].
 
 The CD also carried the "Larry Pops Up" mini program, in which Larry appears after a period of inactivity and says a funny line. It also included a Hoyle 5: Classic Games trailer and demos of Indy Car Racing 2 and The Lost Mind of Dr. Brain[^ref-28].
 
@@ -135,32 +135,26 @@ Minimum requirements varied by source:
 - **SierraChest:** 486-33 CPU, 4 MB RAM, SVGA 640×480, mouse, 2× CD-ROM, optional sound card[^ref-29].
 - **World Village scorecard:** "486DX/33MHZ or faster, 2X CD-ROM drive, 4MB RAM, Windows 3.1 or Windows 95 (Win 95 required for Internet play)"[^ref-27].
 - **MobyGames:** Intel i486, 4 MB RAM, and Windows 95 as the minimum OS[^ref-26].
+- **PC Games:** Windows 3.1 or Windows 95, 486/33, 4 MB RAM, Super VGA, double-speed CD-ROM drive[^ref-38].
+- **Game Revolution:** 486/33 and 8 MB RAM[^ref-43].
 
 SierraChest's tech-support page explains how to fix an "Unexpected DOS error: 21" when the game runs under Windows 3.x in DOSBox[^ref-29].
 
-### Community View
-
-Sierra fans have debated how far the later Hoyle line belongs to "classic" Sierra. In a 2010 SierraGamers forum thread, one member said the first three Hoyle games were "Definitely Sierra classics". The same member added: "many more titles were eventually released and to me they aren't really an important part of the Sierra we know and love"[^ref-2].
-
 ## Legacy
-
-### Corporate Changes
-
-In a 2001 reorganization that closed the Dynamix studio, Sierra moved the Hoyle franchise, along with Tribes and SWAT, to its Bellevue, Washington studio[^ref-19][^ref-32]. Sierra president Michael Ryder said "this reorganization creates a more efficient operating model"[^ref-19]. Dynamix was closed on August 14, 2001[^ref-32].
 
 ### Collections
 
-MobyGames lists Hoyle Blackjack in the On-Line Games Collection Series, a 1997 set of Sierra games with online play[^ref-44]. Sierra Chest notes that the set covered "on-line play only"[^ref-33].
+MobyGames lists Hoyle Blackjack in the On-Line Games Collection Series, a 1997 set of Sierra games with online play[^ref-44]. Sierra Chest's entry for the game adds the note "On-line play only"[^ref-33].
 
 ### Preservation and Availability
 
-A community upload of the 1996 game (an installer archive) is held at the Internet Archive[^ref-5]. MobyGames lists the 2005 Hoyle Blackjack Series as a separate, later game[^ref-6].
+The Internet Archive holds a community upload titled "Hoyle Classic Blackjack (1996)"[^ref-5]. MobyGames lists the 2005 Hoyle Blackjack Series as a separate, later game[^ref-6].
 
 ## Downloads
 
 **Download / Preservation**
 - [Internet Archive – Hoyle Classic Blackjack (1996)](https://archive.org/details/Blackjack_201905) - Community upload of the 1996 game (installer archive)
-- [Internet Archive – Hoyle Classic Blackjack (1996), second upload](https://archive.org/details/blackjack_202001/) - Second upload of the same 1996 release
+- [Internet Archive – Hoyle Classic Blackjack (1996), second upload](https://archive.org/details/blackjack_202001/) - The same file, uploaded again
 
 ## See Also
 
@@ -219,14 +213,11 @@ A community upload of the 1996 game (an installer archive) is held at the Intern
 
 ## References
 
-[^ref-2]: [SierraGamers Forum – Where does "Sierra" end?](https://www.sierragamers.com/forums/topic/where-does-quot-sierra-quot-end/) - 2010 fan discussion of which Hoyle titles count as classic Sierra
 [^ref-4]: [GameSpot – Hoyle Blackjack Review](https://www.gamespot.com/reviews/hoyle-blackjack-review/1900-2537735/) - Tal Blevins, 1 August 1996, 7.8/10; bankroll, ATM, SIGS network play, attitude adjuster
 [^ref-5]: [Internet Archive – Hoyle Classic Blackjack (1996)](https://archive.org/details/Blackjack_201905) - Community upload of the 1996 game (installer archive)
 [^ref-6]: [MobyGames – Hoyle Blackjack (1996)](https://www.mobygames.com/game/45133/hoyle-blackjack/) - Developer/publisher, platform, description, opponents, related games
 [^ref-7]: [GameFAQs – Hoyle Blackjack (PC)](https://gamefaqs.gamespot.com/pc/197580-hoyle-blackjack) - Box description: tagline, Tutorial/Tournament/Casino modes, play options, Internet play
 [^ref-8]: [Sierra Chest – Hoyle BlackJack: Walkthrough](https://sierrachest.com/index.php?a=games&id=516&title=hoyle-blackjack&fld=walkthrough) - In-game rules text and sample hand
-[^ref-19]: [GameSpot – Sierra reorganizes its operations](https://www.gamespot.com/articles/sierra-reorganizes-its-operations/1100-2804362/) - Dynamix closure; Hoyle moved to Bellevue Studio
-[^ref-21]: [IGDB – Hoyle Blackjack](https://www.igdb.com/games/hoyle-blackjack) — Internet Games Database entry, platform listing (PC Windows), publisher Sierra On-Line
 [^ref-22]: [LaunchBox Games Database – Hoyle Blackjack](https://gamesdb.launchbox-app.com/games/details/430427-hoyle-blackjack) — 1996, Windows, Sierra On-Line developer and publisher
 [^ref-24]: [MobyGames – Hoyle Blackjack credits (Windows)](https://www.mobygames.com/game/45133/hoyle-blackjack/credits/windows/) - 37 people; voices recorded at Clatter & Din; SIGS team
 [^ref-25]: [MobyGames – Hoyle Blackjack reviews](https://www.mobygames.com/game/45133/hoyle-blackjack/reviews/windows/) - Critic average 78% from 3 ratings: GameSpot, World Village, Game Revolution ([archived MobyRank, 2013](http://web.archive.org/web/20130927141005/http://www.mobygames.com/game/windows/hoyle-blackjack/mobyrank))
@@ -236,7 +227,6 @@ A community upload of the 1996 game (an installer archive) is held at the Intern
 [^ref-29]: [Sierra Chest – Hoyle BlackJack: Tech support](https://sierrachest.com/index.php?a=games&id=516&title=hoyle-blackjack&fld=tech) - Minimum requirements and DOSBox/Win3x fix
 [^ref-30]: [Sierra Chest – Hoyle BlackJack: Making of](https://sierrachest.com/index.php?a=games&id=516&title=hoyle-blackjack&fld=making) - Credits list
 [^ref-31]: [GameFAQs – Hoyle Blackjack release data](https://gamefaqs.gamespot.com/pc/197580-hoyle-blackjack/data) - US release 06/30/96, Sierra On-Line, rated K-A
-[^ref-32]: [Wikipedia – Dynamix](https://en.wikipedia.org/wiki/Dynamix) - "The Dynamix studio was closed by Sierra On-Line on August 14, 2001"
 [^ref-33]: [Sierra Chest – Hoyle BlackJack](https://sierrachest.com/index.php?a=games&id=516&title=hoyle-blackjack&fld=general) - First release 1996-06-30; engine unknown/unnamed; included in On-Line Games Collection Series
 [^ref-34]: [InterAction Magazine – Spring 1996](https://archive.org/details/InterAction_Magazine_Spring_1996_1996_Sierra_On-Line_US) - Sierra On-Line's own magazine: "Due out late this spring: Hoyle Blackjack"; characters with adjustable attitude, on-line tutorial, Internet network play
 [^ref-35]: [InterAction Magazine – Summer 1996](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US) - Sierra On-Line's own magazine: Hoyle Blackjack article and ad ($14.95, Win 95 CD / Win 3.1 CD); SierraWeb patch for Internet play
