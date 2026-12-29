@@ -754,7 +754,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-26
 - **1981** — [[1981 - Softporn Adventure|Softporn Adventure]] — Last Updated: 2026-12-08
-- **1983** — [[1985 - Sierra Championship Boxing|Sierra Championship Boxing]] — Last Updated: 2026-12-29
+- **1984** — [[1984 - Sierra Championship Boxing|Sierra Championship Boxing]] — Last Updated: 2026-12-29
 - **1983** — [[1983 - Troll's Tale|Troll's Tale]] — Last Updated: 2026-12-14
 - **1985** — [[1985 - Stunt Flyer|Stunt Flyer]] — Last Updated: 2026-12-27
 - **1985** — [[1985 - The Crimson Crown|The Crimson Crown]] — Last Updated: 2026-12-24

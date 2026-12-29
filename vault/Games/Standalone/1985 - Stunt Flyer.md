@@ -179,7 +179,7 @@ The Space Quest Omnipedia reports that NewRisingSun's Space Quest 4 CD Version U
 
 ## See Also
 
-- [[1985 - Sierra Championship Boxing]]
+- [[1984 - Sierra Championship Boxing]]
 - [[1987 - 3-D Helicopter Simulator]]
 - [[1991 - Space Quest IV - Roger Wilco and the Time Rippers]]
 

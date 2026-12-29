@@ -1,14 +1,14 @@
 ---
 title: "Studio Map"
 type: reference
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 description: "Acquired, partner, alumni, and fan studios in the Sierra extended catalogue, with founding date, status and notable games, plus location and parent company where known. The cross-reference for `developer:` and `publisher:` YAML values."
 tags: [reference, studios, developers, publishers]
 ---
 
 # Studio Map
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -60,7 +60,7 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 | [[Monolith Productions]] | October 25, 1994 | Sierra/VU Games published Aliens versus Predator 2 (2001, with Fox Interactive), No One Lives Forever 2 (2002), Contract J.A.C.K. (2003) and F.E.A.R. (2005) | Closed by Warner Bros. Games in 2025 | Aliens versus Predator 2, No One Lives Forever 2, Contract J.A.C.K., F.E.A.R.[^ref-26][^ref-88][^ref-66][^ref-89][^ref-67] |
 | [[Gearbox Software]] | February 16, 1999 | Sierra published its Half-Life expansions | Active (2K since 2024) | Half-Life: Opposing Force (1999), Blue Shift (2001)[^ref-27][^ref-68][^ref-69] |
 | [[Game Arts]] | March 2, 1985 (Japan) | Sierra published US versions of Thexder (1987), Silpheed (1988–89), Zeliard (1990) and Fire Hawk (1990) | Active | Thexder, Silpheed, Zeliard, Fire Hawk: Thexder – The Second Contact[^ref-28] |
-| [[Evryware]] | 1979 (the Murry brothers' own count of making games together) or 1980 (formation of the company, per the 1992 manual) | Sierra published 1983–1989 | — | Sierra Championship Boxing (1983), Manhunter: New York, Manhunter 2: San Francisco[^ref-29][^ref-90][^ref-115] |
+| [[Evryware]] | 1979 (the Murry brothers' own count of making games together) or 1980 (formation of the company, per the 1992 manual) | Sierra published 1984–1989 | — | Sierra Championship Boxing (1984), Manhunter: New York, Manhunter 2: San Francisco[^ref-29][^ref-90][^ref-115] |
 | [[Barking Dog Studios]] | May 1998 | Developed Homeworld: Cataclysm (2000) | Acquired by Take-Two August 2002 (Rockstar Vancouver; merged into Rockstar Toronto 2012) | Homeworld: Cataclysm[^ref-31] |
 | [[Stainless Steel Studios]] | October 1997 or January 1998 (sources differ) | Sierra published Empire Earth (2001) | Closed November 2005 | Empire Earth[^ref-32][^ref-91][^ref-92] |
 | [[Massive Entertainment]] | 1997 | Sierra Studios published Ground Control (2000); owned by Vivendi Universal Games 2002–2008 | Active (Ubisoft since 2008) | Ground Control series[^ref-33] |

@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -127,7 +127,7 @@ This section lists games published by Sierra On-Line and its subsidiaries.[^ref-
 - **1983** — [[1983 - Aquatron|Aquatron]] — Notes: Shooter
 - **1983** — [[1983 - WallWar|WallWar]] — Notes: Peter Oliphant
 - **1984** — [[1984 - BC II - Grog's Revenge|B.C. II: Grog's Revenge]] — Notes: Sequel
-- **1983** — [[1985 - Sierra Championship Boxing|Sierra Championship Boxing]] — Notes: Sports; Evryware
+- **1984** — [[1984 - Sierra Championship Boxing|Sierra Championship Boxing]] — Notes: Sports; Evryware
 
 #### Educational
 - **1982** — [[1982 - Bop-A-Bet|Bop-A-Bet]] — Notes: Alphabet game

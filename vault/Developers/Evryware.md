@@ -6,11 +6,11 @@ defunct: null
 headquarters: "Sunnyvale, California (1982); Olympia, Washington (by 1997)"
 notable_games: ["Sierra Championship Boxing", "Manhunter: New York", "Manhunter 2: San Francisco"]
 parent_company: null
-last_updated: "2026-12-03"
+last_updated: '2026-12-29'
 ---
 # Evryware
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -54,9 +54,9 @@ Evryware's chronology then lists SpaceKids (1994), Space Dude (1996) and Pyrosau
 
 ## Notable Games
 
-### Sierra Championship Boxing (1983)
+### Sierra Championship Boxing (1984)
 
-Players could build their own boxer or pick from historical fighters, coach from the corner between rounds, or play it arcade style.[^ref-21] InfoWorld called it "by far the most extensive sports game created for a microcomputer."[^ref-24] Retro365 says that Dave did the programming while Barry made the graphics and animation.[^ref-16] The release year is given as 1983 here to match the game's page; see the Sierra Era section for the dated evidence.
+Players could build their own boxer or pick from historical fighters, coach from the corner between rounds, or play it arcade style.[^ref-21] InfoWorld called it "by far the most extensive sports game created for a microcomputer."[^ref-24] Retro365 says that Dave did the programming while Barry made the graphics and animation.[^ref-16]
 
 ### The Ancient Art of War (1984)
 
@@ -83,12 +83,12 @@ Evryware's best-known work outside Sierra is The Ancient Art of War, which Wikip
 
 | Year | Game | Genre |
 |------|------|-------|
-| 1983 | [[1985 - Sierra Championship Boxing\|Sierra Championship Boxing]] | Sports |
+| 1984 | [[1984 - Sierra Championship Boxing\|Sierra Championship Boxing]] | Sports |
 | 1988 | [[1988 - Manhunter - New York\|Manhunter: New York]] | Adventure |
 | 1989 | [[1989 - Manhunter - San Francisco\|Manhunter 2: San Francisco]] | Adventure |
 | Cancelled | [[CXL - Manhunter 3\|Manhunter 3: London]] | Adventure |
 
-Sierra Championship Boxing's year follows the game page's frontmatter (1983); other pages in the archive place it in 1985, and MobyGames lists 1985.[^ref-22][^ref-14]
+Sierra Championship Boxing is dated 1984 from period sources and Evryware's 1992 manual;[^ref-27][^ref-28][^ref-35] Evryware's own chronology says 1983, and MobyGames lists 1985.[^ref-22][^ref-14]
 
 Other Evryware games (not Sierra-published): The Ancient Art of War (Brøderbund, 1984), The Ancient Art of War at Sea (Brøderbund, 1987), The Ancient Art of War in the Skies (MicroProse, 1992), SpaceKids (MicroProse, 1994; MobyGames 1995), Space Dude (FormGen, 1996) and Pyrosaurus (self-published, 1997).[^ref-21][^ref-22][^ref-6][^ref-14] MobyGames also credits Evryware on The Ancient Art of War 2 (2014; Windows, Mac, iOS, Android).[^ref-34]
 

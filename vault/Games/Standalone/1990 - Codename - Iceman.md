@@ -224,7 +224,7 @@ Codename: ICEMAN was the only game Jim Walls designed at Sierra outside the Poli
 
 - [[1981 - Softporn Adventure]]
 - [[1983 - Troll's Tale]]
-- [[1985 - Sierra Championship Boxing]]
+- [[1984 - Sierra Championship Boxing]]
 - [[1985 - Stunt Flyer]]
 - [[1985 - The Crimson Crown]]
 - [[1986 - Kempelen]]
