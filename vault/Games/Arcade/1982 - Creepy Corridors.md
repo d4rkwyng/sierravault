@@ -10,14 +10,14 @@ series: Laf Pak
 engine: Machine Language
 protagonist: Sierra Smith
 sierra_lineage: Core Sierra
-last_updated: '2026-12-27'
+last_updated: '2026-12-29'
 description: Creepy Corridors is a maze-based arcade game originally developed by
   Chuck Bueche and published by Sierra On-Line in 1982 as part of the Laf Pak compilation...
 tags: [1980s, laf-pak, sierra]
 ---
 # Creepy Corridors
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -126,15 +126,15 @@ On the VIC-20, which cannot do sprites in the conventional sense, the port uses 
 
 According to Retro365, the death scream was dropped from the VIC-20 port because the computer and its small cartridge did not leave room for it.[^ref-6]
 
-MobyGames notes that the game "was also advertised for Atari 8-bit and Commodore 64 but these versions were not released."[^ref-4] According to Games That Weren't, "The advert mentions Atari, Com 64 and Vic 20. But the Commodore 64 version is nowere to be seen."[^ref-14] One period source disagrees: the December 1983 *Video Game Update* (Computer Entertainer) marks the Commodore 64 version as "shipped to retailers" in its November list[^ref-30]. Games That Weren't still lists that version as missing[^ref-14]. Sierra's own *Softline* ad of November-December 1983 ended with the platform line "ATARI • COM 64 • VIC 20" and warned, "Those screams you hear might be your own!"[^ref-29] A screenshot that appeared in advertisements seems to be a mockup with a hi-res font compared to the VIC-20 edition, which could well be based on what the C64 version looked like.[^ref-14] The Sierra Chest nonetheless lists Atari 400/800 among the game's platforms, though its only packaging entry is the VIC-20 SierraVision box.[^ref-9]
+MobyGames notes that the game "was also advertised for Atari 8-bit and Commodore 64 but these versions were not released."[^ref-4] According to Games That Weren't, "The advert mentions Atari, Com 64 and Vic 20. But the Commodore 64 version is nowere to be seen."[^ref-14] One period source disagrees. *The Video Game Update* (*Computer Entertainer*) had listed the Commodore 64 version as forthcoming since August 1983,[^ref-38] and in December it marked the game "shipped to retailers."[^ref-30] Games That Weren't still lists that version as missing.[^ref-14] The same magazine listed an Atari computer version for February 1984, but had not marked it as shipped by its March issue.[^ref-39] Sierra's own *Softline* ad of November-December 1983 ended with the platform line "ATARI • COM 64 • VIC 20" and warned, "Those screams you hear might be your own!"[^ref-29] The screenshot in the ad has finer lettering than the VIC-20 game. Games That Weren't takes it for a mockup, possibly modeled on the Commodore 64 version.[^ref-14] The Sierra Chest nonetheless lists Atari 400/800 among the game's platforms, though its only packaging entry is the VIC-20 SierraVision box.[^ref-9]
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original | April 7, 1982[^ref-31] | Apple II | Original release on the Laf Pak compilation (MobyGames gives June 1981)[^ref-1][^ref-6][^ref-21] |
-| VIC-20 port | 1983 | VIC-20 | SierraVision cartridge by Don McGlauflin; advertised as available in *Compute!*, July 1983[^ref-34][^ref-20] |
-| — | (advertised) | Atari 8-bit | Advertised but not released[^ref-4][^ref-14] |
+| VIC-20 port | 1983 | VIC-20 | SierraVision cartridge by Don McGlauflin; advertised as available in *Compute!*, July 1983[^ref-34][^ref-20]; $29.95 in *Compute!'s Gazette*, February 1984[^ref-40] |
+| — | (advertised) | Atari 8-bit | Advertised but not released[^ref-4]; listed for February 1984[^ref-39] |
 | Mine Shaft | December 1, 1983[^ref-36] (Retro365: March 1984)[^ref-6] | IBM PCjr | Retitled IBM cartridge; see [[1983 - Mine Shaft]] |
 
 IBM sold the PCjr version as Mine Shaft in its Entertainment Series.[^ref-6] IBM's copyright registration names "Creepy corridors by On-Line Systems, Inc." as the earlier work it was based on.[^ref-36] *PC Magazine* (24 January 1984) listed it as one of Sierra's two PCjr ROM cartridges and called it "a version of Creepy Corridors."[^ref-24] *PeaNut* (May/June 1984) said it "was originally written for the Apple and released on a disk containing three other games more than a year ago," which fits the Laf Pak disk.[^ref-27] The [[1983 - Mine Shaft|Mine Shaft]] page covers its release and reception.
@@ -217,3 +217,6 @@ Creepy Corridors is a reminder that Sierra released straightforward arcade games
 [^ref-35]: *The Book of Apple Software 1983*, p. 420 – "Lafpak" review: "Probably the best game on the disk is Creepy Corridors"
 [^ref-36]: [US Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – registration TX0001495582, "Mine shaft."; first published December 1, 1983; "Appl. identifies Creepy corridors by On-Line Systems, Inc. as preexisting material" (search by registration number)
 [^ref-37]: [Softalk, Vol. 3 No. 5 (January 1983), p. 140 – Jawbreaker II review](https://archive.org/details/softalkv3n05jan1983/page/n145/mode/2up) – Laf Pak "was greeted by massive indifference in the marketplace"
+[^ref-38]: [The Video Game Update / Computer Entertainer, Vol. 2 No. 5 (August 1983) – "Availability Update" (Internet Archive)](https://archive.org/details/computer-entertainer-2-5) – Creepy Corridors listed for September, not marked as shipped
+[^ref-39]: [The Video Game Update / Computer Entertainer, Vol. 2 No. 12 (March 1984) – "Availability Update" (Internet Archive)](https://archive.org/details/computer-entertainer-2-12) – Atari computers, February: Creepy Corridors, not marked as shipped
+[^ref-40]: [Compute!'s Gazette, February 1984 – new products (Internet Archive)](https://archive.org/details/1984-02-computegazette) – Sierra's VIC-20 cartridges, including Creepy Corridors, at $29.95
