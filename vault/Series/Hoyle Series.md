@@ -7,12 +7,12 @@ first_release: 1989
 last_release: 2016
 total_games: 50
 genre: "Card Games, Casino, Board Games, Puzzle"
-last_updated: '2026-12-26'
+last_updated: '2026-12-29'
 ---
 
 # Hoyle Series
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -33,7 +33,7 @@ Years follow the vault's game pages. The vault holds 51 Hoyle pages, but one is 
 | 1991 | [[1991 - Hoyle Official Book of Games - Volume 3\|Hoyle Official Book of Games: Volume 3]] | Board games instead of card games[^ref-1] |
 | 1993 | [[1993 - Hoyle Classic Card Games\|Hoyle Classic Card Games]] | Hoyle 4; a VGA remake of Volume 1 with speech, adding Bridge and Euchre[^ref-1][^ref-19] |
 | 1995 | Hoyle Classic Games *(no vault page)* | Hoyle 5; first CD-ROM version[^ref-1][^ref-20] |
-| 1996 | [[1996 - Hoyle Blackjack\|Hoyle Blackjack]] | Hoyle Casino spin-off[^ref-17] |
+| 1996 | [[1996 - Hoyle Blackjack\|Hoyle Blackjack]] | Summer 1996, before *Hoyle Casino*[^ref-36] |
 | 1996 | [[1996 - Hoyle Bridge\|Hoyle Bridge]] | MobyGames lists 1996 only[^ref-21] |
 | 1996 | [[1996 - Hoyle Casino\|Hoyle Casino]] | First *Hoyle Casino*[^ref-17] |
 | 1996 | [[1996 - Hoyle Solitaire\|Hoyle Solitaire]] | Win16 June 1996[^ref-22] |
@@ -165,3 +165,4 @@ For more on the founding era, see the [[Warren Schwader]] designer page; for the
 [^ref-33]: [Steam — Encore Classic Casino Games](https://store.steampowered.com/app/1246940/) — Developer Encore, publisher Encore Inc.; released October 5, 2020
 [^ref-34]: [Steam — Encore Classic Puzzle & Board Games](https://store.steampowered.com/app/1217380/) — Developer Webfoot, publisher Encore Software LLC; store page release date Jan 30, 2020
 [^ref-35]: [SteamDB – Encore Casino Games Collection (App 906250)](https://steamdb.info/app/906250/info/) – Store Release Date 24 December 2019; Steam Release Date 30 December 2019 – 06:46:42 UTC
+[^ref-36]: [InterAction Magazine – Holiday 1996](https://archive.org/details/InterAction_Magazine_Holiday_1996_1996_Sierra_On-Line_US) — Hoyle Solitaire and Hoyle Blackjack "were released last Summer"; *Hoyle Casino* described as the latest Hoyle game

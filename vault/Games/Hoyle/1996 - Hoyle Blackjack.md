@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-29'
 description: Hoyle Blackjack was a 1996 Windows CD-ROM blackjack simulation developed
   and published by Sierra On-Line, with talking computer opponents, Tutorial, Tournament
   and Casino modes, and Internet play via the Sierra Internet Gaming System.
@@ -18,13 +18,13 @@ tags: [1990s, hoyle, sierra, simulation]
 ---
 # Hoyle Blackjack
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
-Hoyle Blackjack is a blackjack simulation developed and published by Sierra On-Line for Windows on CD-ROM[^ref-6][^ref-21][^ref-22]. It was first released in the United States on 30 June 1996[^ref-31][^ref-33]. It was part of Sierra's licensed Hoyle line of card and casino games[^ref-6]. Sierra's own magazine InterAction had announced it in Spring 1996, listing it as "Due out late this spring"[^ref-34].
+Hoyle Blackjack is a blackjack simulation developed and published by Sierra On-Line for Windows on CD-ROM[^ref-6][^ref-21][^ref-22]. It came out in the summer of 1996: Sierra's magazine InterAction later said it was "released last Summer", and game databases give 30 June[^ref-37][^ref-31][^ref-33]. It was part of Sierra's licensed Hoyle line of card and casino games[^ref-6]. InterAction had announced it in Spring 1996, listing it as "Due out late this spring"[^ref-34].
 
-The box tagline promised "ANTE UP FOR AUTHENTIC CASINO BLACKJACK!", and the blurb offered "three modes of game play to instruct and challenge you"[^ref-7]. GameSpot's Tal Blevins called it "a full-featured blackjack simulation that captures many of the elements of gambling in a real casino"[^ref-4]. He opened his review by placing the Hoyle series as entertainment for players "who enjoy something a little less violent than the slew of enormously popular gorefest games available today for the PC"[^ref-4].
+The box tagline promised "ANTE UP FOR AUTHENTIC CASINO BLACKJACK!", and the blurb offered "three modes of game play to instruct and challenge you"[^ref-7]. GameSpot's Tal Blevins called it "a full-featured blackjack simulation that captures many of the elements of gambling in a real casino"[^ref-4]. The review opened by placing the Hoyle series as entertainment for players "who enjoy something a little less violent than the slew of enormously popular gorefest games available today for the PC"[^ref-4].
 
 The game sold for $14.95; Sierra's own Summer 1996 InterAction advertisement and PC Games (October 1996) both list that price[^ref-27][^ref-35][^ref-38]. Players could face the dealer alone or share the table with up to three animated, talking computer opponents[^ref-7][^ref-27]. Up to three other human players could join over the Internet through the Sierra Internet Gaming System on Windows 95[^ref-4][^ref-7].
 
@@ -34,7 +34,7 @@ The game sold for $14.95; Sierra's own Summer 1996 InterAction advertisement and
 > **Producer:** Stephen H. Van Horn[^ref-24]
 > **Creative Director:** Julie Pogue Barnes[^ref-24]
 > **Platforms:** Windows (CD-ROM)[^ref-6][^ref-26]
-> **Release Date:** 30 June 1996 (US)[^ref-31][^ref-33]
+> **Release Date:** Summer 1996[^ref-37] (30 June 1996 in databases)[^ref-31][^ref-33]
 > **Series:** Hoyle
 > **Sierra Lineage:** Core Sierra
 > **Engine:** Unknown/unnamed[^ref-33]
@@ -79,7 +79,9 @@ An attitude adjuster for the dealer (World Village's "attitude meter") changes t
 
 ### Multiplayer
 
-Internet play required a patch: InterAction's Summer 1996 issue told owners to download the Hoyle Blackjack patch from the SierraWeb, after which "you'll be able to log on to the Sierra Web to play against other Hoyle owners in cyberspace"[^ref-35]. GameSpot notes that "with the Windows 95 network option", up to three other human players could join "via the Sierra Internet Gaming System"[^ref-4]. World Village describes clicking the Network Game option and logging on to "Sierra's WWW blackjack page"[^ref-27]. The credits list a separate Internet Development Team (SIGS)[^ref-24]. The game was later included in Sierra's On-Line Games Collection Series (1997)[^ref-6][^ref-33].
+Internet play required a patch: InterAction's Summer 1996 issue told owners to download the Hoyle Blackjack patch from the SierraWeb, after which "you'll be able to log on to the Sierra Web to play against other Hoyle owners in cyberspace"[^ref-35]. GameSpot notes that "with the Windows 95 network option", up to three other human players could join "via the Sierra Internet Gaming System"[^ref-4]. World Village describes clicking the Network Game option and logging on to "Sierra's WWW blackjack page"[^ref-27]. The credits list a separate Internet Development Team (SIGS)[^ref-24].
+
+Sierra's own Blackjack help page, saved in February 1997, explains how online games worked. When a human player left, a computer player named "Howie" took over the seat. Tournaments ran for a fixed number of hands, and the player with the most money at the end won. The stake set the limits: a $50,000 tournament gave each player $50,000, with a $50,000 maximum bet and a $500 minimum[^ref-41]. By then Sierra also offered a cut-down version of the game as a trial download for Windows 95; the animated opponents and Tutorial Mode were kept for the retail version[^ref-42].
 
 ## Reception
 
@@ -89,18 +91,20 @@ Internet play required a patch: InterAction's Summer 1996 issue told owners to d
 |-------------|-------|-------|
 | GameSpot (Tal Blevins, 1 Aug 1996) | 7.8/10 | "Sierra has once again released an addictive, economical card game"[^ref-4] |
 | World Village – Gamer's Zone (Robert Coffey) | Scorecard: Fun Factor 4, Graphics 3, Sound 4, Interface 4, Replayability 5; overall shown as four globe icons | "All this for just $15? It's a real bargain."[^ref-25][^ref-27] |
-| PC Games (Barry Brenesal, Oct 1996) | Grade C (as listed by Videogame Advisor) | "a decent value-priced blackjack simulation devoid of excitement"[^ref-38][^ref-40] |
+| PC Games (Barry Brenesal, Oct 1996) | C (Gameplay B, Getting Started B, Graphics C-, Sound C-) | "a decent value-priced blackjack simulation devoid of excitement"[^ref-38][^ref-40] |
 | Game Informer (#41, Sep 1996) | 6.25 (no scale stated) | "Blackjack with lots of options. The animated players are obnoxious."[^ref-39] |
-| Game Revolution | 75/100 | Joint review of two Hoyle games ("offering two well-planned games"), as listed on MobyGames[^ref-25] |
+| Game Revolution ("Dr. Moo") | B | Joint review with *Hoyle Solitaire*: "two well-planned games"[^ref-43] (75% on MobyGames)[^ref-25] |
 | MobyGames critic average | 78% | Based on 3 ratings[^ref-25] |
 
 ### Critical Analysis
 
-Blevins praised the extras. He wrote that the table "is textured so realistically you nearly feel the felt under your mouse", and that the dealer and the other characters comment on your play[^ref-4]. He concluded: "If you're searching for a blackjack simulation that won't break the bank, Hoyle Blackjack is the finest you'll find"[^ref-4].
+Blevins praised the extras. The review said the table "is textured so realistically you nearly feel the felt under your mouse", and that the dealer and the other characters comment on your play[^ref-4]. It concluded: "If you're searching for a blackjack simulation that won't break the bank, Hoyle Blackjack is the finest you'll find"[^ref-4].
 
-Robert Coffey of World Village called it "a new addictive time-waster on the hard drive". He noted that the game could be installed fully to the hard drive, but that "all the smart-alecky audio files are played off the CD"[^ref-27]. He summed it up: "Hoyle Blackjack provides simple, addictive fun, pleasant Internet socializing, and, through its charts and tips, a very real chance of improving your blackjack play as well"[^ref-27].
+Robert Coffey of World Village called it "a new addictive time-waster on the hard drive". Coffey noted that the game could be installed fully to the hard drive, but that "all the smart-alecky audio files are played off the CD"[^ref-27]. The review summed it up: "Hoyle Blackjack provides simple, addictive fun, pleasant Internet socializing, and, through its charts and tips, a very real chance of improving your blackjack play as well"[^ref-27].
 
-Not every contemporary reviewer was as warm. Barry Brenesal of PC Games found the Internet option the game's high point, but said the Tutorial Mode "isn't a teaching tutorial at all, but very brief directions on what to do at any given moment". He added that there was "no printed documentation with the game", and that the animated players, advertised as "interactive characters", were not: each one "speaks a few individualized comments" depending on the hand[^ref-38]. Game Informer's capsule, in the same period, was similarly lukewarm: "Nothing too remarkable"[^ref-39].
+Game Revolution's reviewer, "not a big fan of PC card games", was "delightfully surprised". The review thought the strongest part of Blackjack was "its attempt to create a realistic environment for the gamer", but wanted more computer-controlled characters and a picture of the dealer[^ref-43].
+
+Not every contemporary reviewer was as warm. Barry Brenesal of PC Games found the Internet option the game's high point, but said the Tutorial Mode "isn't a teaching tutorial at all, but very brief directions on what to do at any given moment". The review added that there was "no printed documentation with the game", and that the animated players, advertised as "interactive characters", were not: each one "speaks a few individualized comments" depending on the hand[^ref-38]. Game Informer's capsule, in the same period, was similarly lukewarm: "Nothing too remarkable"[^ref-39].
 
 ## Development
 
@@ -136,7 +140,7 @@ SierraChest's tech-support page explains how to fix an "Unexpected DOS error: 21
 
 ### Community View
 
-Sierra fans have debated how far the later Hoyle line belongs to "classic" Sierra. In a 2010 SierraGamers forum thread, one member said the first three Hoyle games were "Definitely Sierra classics". He added: "many more titles were eventually released and to me they aren't really an important part of the Sierra we know and love"[^ref-2].
+Sierra fans have debated how far the later Hoyle line belongs to "classic" Sierra. In a 2010 SierraGamers forum thread, one member said the first three Hoyle games were "Definitely Sierra classics". The same member added: "many more titles were eventually released and to me they aren't really an important part of the Sierra we know and love"[^ref-2].
 
 ## Legacy
 
@@ -146,7 +150,7 @@ In a 2001 reorganization that closed the Dynamix studio, Sierra moved the Hoyle 
 
 ### Collections
 
-Hoyle Blackjack is listed as included in the On-Line Games Collection Series[^ref-33].
+MobyGames lists Hoyle Blackjack in the On-Line Games Collection Series, a 1997 set of Sierra games with online play[^ref-44]. Sierra Chest notes that the set covered "on-line play only"[^ref-33].
 
 ### Preservation and Availability
 
@@ -238,6 +242,10 @@ A community upload of the 1996 game (an installer archive) is held at the Intern
 [^ref-35]: [InterAction Magazine – Summer 1996](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US) - Sierra On-Line's own magazine: Hoyle Blackjack article and ad ($14.95, Win 95 CD / Win 3.1 CD); SierraWeb patch for Internet play
 [^ref-36]: [InterAction Magazine – Fall 1996](https://archive.org/details/InterAction_Magazine_Fall_1996_1996_Sierra_On-Line_US) - Sierra On-Line's own magazine: June beta Blackjack tournament; Blackjack characters also appear in Hoyle Casino
 [^ref-37]: [InterAction Magazine – Holiday 1996](https://archive.org/details/InterAction_Magazine_Holiday_1996_1996_Sierra_On-Line_US) - Sierra On-Line's own magazine: Hoyle team profile (Van Horn, Malmrose, AbouJaoudé, Ivy, Sherwood); Internet play capabilities
-[^ref-38]: [PC Games – October 1996 (Vol. 3 No. 10)](https://archive.org/details/pc-games-vol.-3-no.-10-october-1996) - Barry Brenesal's Hoyle Blackjack review; Tutorial Mode, no printed documentation; list price $14.95
-[^ref-39]: [Game Informer – Issue 41 (September 1996)](https://archive.org/details/Game_Informer_Issue_041_September_1996) - PC capsule: "Hoyle Blackjack - Sierra 6.25"; no scale stated
+[^ref-38]: [PC Games – October 1996 (Vol. 3 No. 10)](https://archive.org/details/pc-games-vol.-3-no.-10-october-1996) - p. 90, Barry Brenesal's Hoyle Blackjack review, overall C; Tutorial Mode, no printed documentation; list price $14.95
+[^ref-39]: [Game Informer – Issue 41 (September 1996)](https://archive.org/details/Game_Informer_Issue_041_September_1996) - p. 46, PC capsule: "Hoyle Blackjack - Sierra 6.25"; no scale stated
 [^ref-40]: [Videogame Advisor – October 1996](https://archive.org/details/videogame-advisor-october-1996) - Review-grade table lists Hoyle Blackjack, PC Games, October, C
+[^ref-41]: [Sierra Internet Gaming System – Blackjack FAQ (archived February 1997)](http://web.archive.org/web/19970205131057/http://smc.sierra.com:80/blackjac.htm) - Howie, tournament rules, extra features of the retail game
+[^ref-42]: [Sierra Internet Gaming System – Downloads (archived February 1997)](http://web.archive.org/web/19970205130927/http://smc.sierra.com:80/download.htm) - "small downloads of the full product" for Windows 95
+[^ref-43]: [Game Revolution – Hoyle Blackjack & Solitaire Review (archived June 1997)](http://web.archive.org/web/19970606091339/http://www.game-revolution.com:80/games/pc/hoyle.htm) - "Dr. Moo", Report Card B
+[^ref-44]: [MobyGames – On-Line Games Collection Series (1997)](https://www.mobygames.com/game/214954/on-line-games-collection-series/) - contents list, including Hoyle Blackjack
