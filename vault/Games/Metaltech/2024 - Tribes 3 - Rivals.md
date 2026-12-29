@@ -9,147 +9,108 @@ series: Tribes
 engine: Unreal Engine 5
 protagonist: null
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 description: "Tribes 3: Rivals is a 2024 first-person shooter continuing the Tribes series, developed by Prophecy Games using Unreal Engine 5."
 tags: [2020s, fps, multiplayer, tribes, dynamix]
 ---
 # Tribes 3: Rivals
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
-Tribes 3: Rivals is a first-person shooter developed and published by Prophecy Games for Windows.[^ref-1][^ref-5][^ref-36] Released into Early Access on Steam on March 12, 2024, it is the latest entry in the Tribes franchise, which began with Dynamix's [[1998 - Starsiege - Tribes|Starsiege: Tribes]], published by Sierra.[^ref-5][^ref-29]
+Tribes 3: Rivals is a team-based first-person shooter developed and published by Prophecy Games for Windows.[^ref-5][^ref-36] It entered Early Access on Steam on March 12, 2024,[^ref-5] and is the latest game in the series that began with Dynamix's [[1998 - Starsiege - Tribes|Starsiege: Tribes]], published by Sierra.[^ref-29]
 
-Built on Unreal Engine 5, Tribes 3: Rivals is a team-based capture-the-flag shooter built around the series' jetpack flight and "skiing" movement.[^ref-1][^ref-2][^ref-5]
+Teams fight over flags while flying with jetpacks and "skiing" down slopes to build speed.[^ref-5][^ref-26] In June 2024, three months after launch, Prophecy said the game had not done well enough to remain its main focus.[^ref-34] It is still in Early Access, and Steam says its last update came more than two years ago.[^ref-5]
 
 > [!info]- Game Info
-> **Developer:** Prophecy Games[^ref-1][^ref-36]
-> **Publisher:** Prophecy Games[^ref-1]
-> **Engine:** Unreal Engine 5[^ref-1]
-> **Platforms:** Windows[^ref-1]
-> **Release Year:** 2024[^ref-2][^ref-36]
+> **Developer:** Prophecy Games[^ref-5][^ref-36]
+> **Publisher:** Prophecy Games[^ref-5]
+> **Engine:** Unreal Engine 5[^ref-9]
+> **Platforms:** Windows[^ref-36]
+> **Release Year:** 2024 (Early Access)[^ref-5]
 > **Series:** Tribes (Starsiege)
 > **Protagonist:** N/A
 > **Sierra Lineage:** Post-Sierra (Dynamix IP)
-
-## Story Summary
-
-Tribes 3: Rivals is a team-based competitive shooter built around capture-the-flag matches rather than a story campaign.[^ref-5][^ref-27]
 
 ## Gameplay
 
 ### Interface and Controls
 
-Holding Shift, the key usually used to sprint in other shooters, makes the player ski down slopes to build speed.[^ref-26] For accessibility, players can change weapon reticle colors and adjust in-game volume.[^ref-26] The game has no passive health regeneration: players regain health by collecting health nuggets dropped by players they eliminate, or by recalling to base.[^ref-26]
-
-### Structure and Progression
-
-Tribes 3: Rivals keeps the core elements of the Dynamix-era games:[^ref-5]
-
-- **Skiing:** Players build speed on downhill slopes by holding Shift.[^ref-26]
-- **Jetpacks:** Jetpack flight gives aerial mobility across the battlefield.[^ref-5]
-- **Spinfusors:** The series' signature disc launchers return in light, medium and heavy versions.[^ref-26]
-- **Capture the Flag:** The core mode, in which teams steal the enemy flag while defending their own.[^ref-5][^ref-27]
-
-Weapons do not need to be unlocked, and all non-cosmetic items are accessible to every player.[^ref-26]
+Holding Shift, the sprint key in many other shooters, makes the player ski, and steeper slopes give more speed.[^ref-26] Health does not come back over time. Players collect health nuggets dropped by the enemies they eliminate, or recall to base.[^ref-26] Weapon reticle colors can be changed.[^ref-26]
 
 ### Classes and Loadouts
 
-Players choose from three armor classes:[^ref-26]
+There are three armor classes:[^ref-26]
 
-- **Light:** The fastest and most agile class, specialized in capturing the flag or chasing enemy flag carriers[^ref-26]
-- **Medium:** The most balanced and versatile class[^ref-26]
-- **Heavy:** The most durable class, with some of the hardest-hitting weapons[^ref-26]
+- **Light:** the fastest, suited to capturing the flag and chasing enemy carriers
+- **Medium:** the most balanced
+- **Heavy:** the most durable, with some of the hardest-hitting weapons
 
-There are six perks: Pathfinder, Sentinel, Raider, Technician, Doombringer and Juggernaut.[^ref-26] Weapon and equipment categories include spinfusors, launchers, grenades, packs, shields, a sniper rifle, a pistol and a shotgun, the chain gun and the shocklance.[^ref-26] A Plasma Gun was added in April 2024.[^ref-40] All weapons fire projectiles except the shotgun and shocklance, which are hitscan.[^ref-26]
+Players also pick one of six perks: Pathfinder, Sentinel, Raider, Technician, Doombringer or Juggernaut.[^ref-26] Weapons include spinfusors, the series' disc launchers, along with grenades, a sniper rifle, a chain gun and the shocklance. Most fire projectiles; only the shotgun and shocklance hit instantly.[^ref-26] A Plasma Gun was added in April 2024.[^ref-40] Weapons do not have to be unlocked.[^ref-26]
 
 ### Maps and Modes
 
-The official guide lists seven maps: Katabatic, Wavemist, DryDock, Dangerous Crossing, Torment, Hollow and Raindance.[^ref-26] A further map, Moonrise, was added in the June 17, 2024 patch, which also added NVIDIA Reflex and a friendly-fire mutator.[^ref-35] Modes include:[^ref-27][^ref-33]
+The official guide lists seven maps: Katabatic, Wavemist, DryDock, Dangerous Crossing, Torment, Hollow and Raindance.[^ref-26] An eighth, Moonrise, came with the June 2024 patch.[^ref-35] Three small arena maps, Honor Dome, Ice Dome and Magma Dome, are for custom matches.[^ref-26]
 
-- 16v16 casual Capture the Flag (CTF)
-- Ranked 7v7 CTF
-- Time trials
-- Shooting range
-- Tutorial
-- Custom lobbies with adjustable team sizes, physics and settings
-- 4v4 Team Deathmatch on small arena maps (Honor Dome, Ice Dome and Magma Dome), in the main Play screen since March 2024[^ref-39]
-- HonorBall, added in April 2024[^ref-40]
+- **Capture the Flag:** casual matches launched at 16v16[^ref-28] and were cut to 12v12 in April 2024.[^ref-44] Ranked matches are 7v7.[^ref-28]
+- **Team Deathmatch:** a 4v4 queue was added to the main Play screen in March 2024.[^ref-39] The April patch moved the mode back to custom matches.[^ref-44]
+- **HonorBall:** a 4v4 arena mode, brought back in April 2024.[^ref-44][^ref-40]
+- **Other modes:** time trials, a shooting range, a tutorial and custom lobbies with adjustable team sizes and physics.[^ref-27][^ref-33]
 
-Vehicles were not included during Early Access.[^ref-26]
+The guide says vehicles may come "in the far future" but not during Early Access.[^ref-26]
 
 ## Reception
 
 ### Contemporary Reviews
 
-Rock Paper Shotgun covered the Early Access launch as "another shot at making Tribes popular".[^ref-2] IGN reviewed the Early Access release on March 15, 2024; Travis Northup's review was subtitled "This rocket-powered sequel packs some serious horsepower, but is short on fuel."[^ref-28] Metacritic records it as an "Early Access Provisional Score" of 70, with the excerpt "Tribes 3: Rivals is a rocket-powered sequel that packs some serious horsepower, but its current Early Access options run out of fuel quite quickly."[^ref-8]
-
-PC Gamer reported that the game's greatest number of simultaneous players was 890 at launch, and that by late June 2024 there were 27 players in the game.[^ref-4] SteamDB lists an all-time peak of 890 concurrent players, on March 12, 2024,[^ref-43] while SteamCharts lists an all-time peak of 536 players.[^ref-3]
+IGN's Travis Northup gave the Early Access release 7 out of 10 on March 15, 2024. The review said the game "absolutely nails the most essential parts of this iconic high-speed murder fiesta" but was missing much that earlier Tribes games had, including vehicles and more game modes.[^ref-28] It is the only critic review Metacritic lists, so there is no Metascore.[^ref-8]
 
 ### Modern Assessment
 
-On June 26, 2024, Prophecy Games posted an announcement on Steam. It said that neither Tribes 3: Rivals nor its other title, Starsiege: Deadzone, "had enough success yet to support the studio and can't be our main development focus right now".[^ref-34] Prophecy said it would support Tribes 3 with "limited updates", and gave players a dollar-for-dollar credit, for anything spent on either game before June 27, 2024, towards its next game, Ultra Strikers.[^ref-34] PC Gamer covered the announcement the next day under the headline "The latest attempt to revive Tribes looks cooked after three months".[^ref-4] As of November 2026, the Steam store page carries the notice "The last update made by the developers was over 2 years ago."[^ref-5]
+On June 26, 2024, Prophecy wrote that neither Tribes 3 nor its earlier game, Starsiege: Deadzone, "had enough success yet to support the studio". It was "doing our best to support TRIBES 3 with limited updates (along with an upcoming discount sale to bring in more players)", but the game "can't be our main development focus right now".[^ref-34] Players were promised a dollar of credit in its next game, Ultra Strikers, for every dollar they had spent on either title.[^ref-34] PC Gamer's headline the next day was "The latest attempt to revive Tribes looks cooked after three months".[^ref-4] Rock Paper Shotgun noted that daily player counts had fallen into the low hundreds within days of launch.[^ref-46]
 
-| Metric | Status |
-|--------|--------|
-| Peak Players | 890 at launch (PC Gamer)[^ref-4]; 890 all-time peak, March 12, 2024 (SteamDB)[^ref-43]; 536 all-time peak (SteamCharts)[^ref-3] |
-| Current Status | Early Access; no updates posted since June 2024[^ref-35] |
-| Steam Reviews | Mixed[^ref-5] |
+SteamDB records a peak of 890 players at once, on launch day.[^ref-43][^ref-4] SteamCharts, which counts separately, shows a peak of 536 and an average of about 8 players in November 2026.[^ref-3]
 
 **Aggregate Scores:**
-- **Steam User Reviews:** "Mixed": 61% positive of 1,329 reviews on the store page, as of December 23, 2026 (the count changes daily)[^ref-5]
-- **Metacritic:** No Metascore ("tbd"; a score appears only after 4 critic reviews)[^ref-8]
-- **IGN:** 7/10 (Early Access review)[^ref-28]
+- **Steam User Reviews:** "Mixed", 61% positive of 1,329 (December 2026)[^ref-5]
+- **IGN:** 7/10[^ref-28]
 
 ## Development
 
 ### Origins
 
-Hi-Rez Studios bought the Tribes IP from InstantAction in October 2010 and released Tribes: Ascend in 2012.[^ref-29] Prophecy Games was founded in late 2019 as a studio within Hi-Rez and spun off as a fully independent studio in early 2020, taking Tribes with it.[^ref-16][^ref-30] IGN reported the full reveal of Tribes 3: Rivals on November 29, 2023. At that point it was a 5v5 game, with vehicles planned for later, and Prophecy expected to launch on PC through Steam and the Epic Games Store, with PlayStation and Xbox versions "at a later time".[^ref-30] The game went through several betas before its Early Access launch.[^ref-2]
+Hi-Rez Studios acquired the Tribes license in October 2010 and released Tribes: Ascend in 2012.[^ref-45][^ref-29] Prophecy Games was founded within Hi-Rez in late 2019 and became independent in early 2020.[^ref-16] IGN reported that it took Tribes with it.[^ref-30]
 
-Rock Paper Shotgun's notes from the December 2023 alpha playtest called it "heavily Ascend-inspired", noting that it copied over much of Tribes: Ascend's sound effects and music, and that vehicles and the VGS voice-command system were planned but not yet present. The default Capture the Flag mode was 5v5, with a 12v12 option tucked into custom lobbies.[^ref-31] IGN's hands-on with the same alpha build enjoyed the speed of play but worried about "somewhat claustrophobic maps and tiny teams".[^ref-32] In February 2024 the game took part in Steam Next Fest with a free playable demo.[^ref-37] A Steam FAQ posted on March 2, 2024 confirmed the Early Access date of March 12, 2024 and a launch price of $17.99, a 10% discount on the full price of $19.99.[^ref-33]
+IGN carried the full reveal of Tribes 3: Rivals on November 29, 2023. The game was then 5v5, with vehicles planned for later and console versions expected after the PC release.[^ref-30] Rock Paper Shotgun played an alpha that December and called it "heavily Ascend-inspired". It noticed sound effects and music from Tribes: Ascend, though it added that these might be placeholders.[^ref-31] IGN enjoyed the speed of the same build but worried about its "somewhat claustrophobic maps and tiny teams".[^ref-32] A free demo followed in Steam Next Fest in February 2024.[^ref-37]
 
-Prophecy describes the game as "crafted with input from the TRIBES community", aiming to honor the series' legacy while adding new elements.[^ref-5] At launch, the studio published an Early Access roadmap of new weapons, maps and class abilities, and hoped to stay in Early Access for six to twelve months.[^ref-2]
+The game launched at $17.99, a 10% discount on its full price of $19.99.[^ref-33] Prophecy expected Early Access to last at least six to twelve months.[^ref-5][^ref-2]
 
 ### Version History
 
 | Date | Update |
 |------|--------|
 | March 12, 2024 | Early Access release[^ref-5][^ref-33] |
-| March 21, 2024 | QOL/DLC update: 4x4 Team Deathmatch queue on small arena maps, first-time voice chat, language and region select[^ref-39] |
-| April 5, 2024 | Plasma Gun/Honor Ball update[^ref-40] |
-| April 5, 2024 | 4/5 Emergency Patch: fix for server crashes in 12v12 CTF; Plasma Gun added to the Heavy Defense and Heavy Offense loadouts[^ref-41] |
-| April 30, 2024 | April patch delayed (developer notice)[^ref-42] |
-| June 17, 2024 | Moonrise patch[^ref-35] |
-
-Rock Paper Shotgun reported at launch that the roadmap put a Plasma Gun and a new CTF map called "Moonrise" in April; the Plasma Gun arrived on April 5, and Moonrise shipped on June 17.[^ref-2][^ref-40][^ref-35]
+| March 21, 2024 | Team Deathmatch queue, voice chat, language and region select[^ref-39] |
+| April 5, 2024 | Plasma Gun and HonorBall; casual Capture the Flag cut to 12v12[^ref-40][^ref-44] |
+| June 17, 2024 | Moonrise map, NVIDIA Reflex, friendly-fire option[^ref-35] |
 
 ### Technical Achievements
 
-The game runs on Unreal Engine 5.[^ref-1][^ref-9] Skiing, the series' defining movement mechanic, returns: holding Shift builds momentum while moving downhill, and steeper slopes give more speed.[^ref-26] The game is PC-only on Steam, with dedicated servers in North America, Europe, Asia, Latin America and Oceania; Prophecy has said it is considering PlayStation and Xbox versions.[^ref-27][^ref-33] It uses Denuvo Anti-Cheat, which Prophecy notes is separate from Denuvo's anti-tamper DRM.[^ref-26]
+The game runs on Unreal Engine 5[^ref-9] and uses Denuvo Anti-Cheat.[^ref-26] In its FAQ, Prophecy listed servers in North America, Europe, Asia, Latin America and Oceania, and said it was considering PlayStation and Xbox versions.[^ref-27]
 
 ## Legacy
 
-### Tribes Franchise Revival Attempts
-
-Tribes 3: Rivals is the most recent release in the Tribes series, following Tribes: Ascend (2012).[^ref-29] Earlier entries were developed by Dynamix, Inevitable Entertainment, Irrational Games and Hi-Rez Studios.[^ref-29] This one comes from Prophecy Games, a studio spun off from Hi-Rez.[^ref-2][^ref-16]
-
-The game kept the classic Tribes formula of skiing, jetpacks and Capture the Flag, but within three months Prophecy said it had not done well enough to remain the studio's main focus.[^ref-34] The June 17, 2024 "Moonrise" update is the last patch announcement in the game's Steam news feed, and as of November 11, 2026 nothing newer than the June 2024 posts had been published there.[^ref-35]
-
-### Community Preservation
-
-The game is still sold in Early Access on Steam.[^ref-5] The official website still hosts the game's how-to-play guide and FAQ.[^ref-6]
+Tribes 3 was the first new Tribes game since Tribes: Ascend.[^ref-29] Prophecy moved on to other work, and released the shooter Deadzone: Rogue in 2025.[^ref-47]
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- [Steam (Early Access)](https://store.steampowered.com/app/2687970/TRIBES_3_Rivals/)
+- [Steam (Early Access)](https://store.steampowered.com/app/2687970/TRIBES_3_Rivals/) - $19.99 (December 2026)[^ref-5]
 
 **Official Links**
-- [Official Website](https://www.tribes3rivals.com/)
-- [SteamCharts](https://steamcharts.com/app/2687970)
-- [SteamDB Charts](https://steamdb.info/app/2687970/charts/)
+- [How to play](https://www.tribes3rivals.com/how-to-play)
+- [FAQ](https://www.tribes3rivals.com/faq)
 
 ## See Also
 
@@ -169,12 +130,10 @@ The game is still sold in Early Access on Steam.[^ref-5] The official website st
 
 ## References
 
-[^ref-1]: [Wikipedia – Tribes 3: Rivals](https://en.wikipedia.org/wiki/Tribes_3:_Rivals) – developer, publisher, engine, platform
 [^ref-2]: [Rock Paper Shotgun – Tribes 3: Rivals is out in Early Access now, for another shot at making Tribes popular](https://www.rockpapershotgun.com/tribes-3-rivals-is-out-in-early-access-now-for-another-shot-at-making-tribes-popular) – Graham Smith, March 12, 2024; launch, betas, roadmap
 [^ref-3]: [SteamCharts – TRIBES 3: Rivals](https://steamcharts.com/app/2687970) – player counts; all-time peak 536; March 2024 monthly peak 536
 [^ref-4]: [PC Gamer – The latest attempt to revive Tribes looks cooked after three months](https://www.pcgamer.com/games/fps/the-latest-attempt-to-revive-tribes-looks-cooked-after-three-months/) – Rich Stanton, June 27, 2024; development-focus announcement, player counts
 [^ref-5]: [Steam Store Page](https://store.steampowered.com/app/2687970/TRIBES_3_Rivals/) – game description, release date, developer/publisher, user review summary
-[^ref-6]: [Official Website](https://www.tribes3rivals.com/) – how to play, FAQ
 [^ref-8]: [Metacritic – Tribes 3: Rivals](https://www.metacritic.com/game/tribes-3-rivals/) – Metascore "tbd", available after 4 critic reviews
 [^ref-9]: [PCGamingWiki – Tribes 3: Rivals](https://www.pcgamingwiki.com/wiki/Tribes_3:_Rivals) – technical info (Unreal Engine 5, Denuvo Anti-Cheat)
 [^ref-16]: [Prophecy Games Official](https://www.prophecygames.com/) – studio founded late 2019 within Hi-Rez, independent from early 2020
@@ -192,6 +151,8 @@ The game is still sold in Early Access on Steam.[^ref-5] The official website st
 [^ref-37]: [Steam – TRIBES 3: Rivals: Steam Next Fest Demo & Patch Notes](https://store.steampowered.com/news/app/2687970/view/4035856766971095834) – Prophecy Games, February 5, 2024; free Next Fest demo
 [^ref-39]: [Steam – QOL/DLC Update Patch Notes](https://store.steampowered.com/news/app/2687970/view/4134940230102686849) – Prophecy Games, March 21, 2024; 4x4 Team Deathmatch queue, first-time voice chat, language and region select
 [^ref-40]: [Steam – Plasma Gun/Honor Ball Update](https://store.steampowered.com/news/app/2687970/view/4204747292686906805) – Prophecy Games, April 5, 2024; Plasma Gun and HonorBall game mode released
-[^ref-41]: [Steam – 4/5 Emergency Patch](https://store.steampowered.com/news/app/2687970/view/4204747292690004348) – Prophecy Games, April 5, 2024; 12v12 CTF server crash fix, Plasma Gun on Heavy loadouts
-[^ref-42]: [Steam – April Patch Update](https://store.steampowered.com/news/app/2687970/view/4201371495622063032) – Prophecy Games, April 30, 2024; developer notice that the upcoming patch was pushed back
 [^ref-43]: [SteamDB – Tribes 3: Rivals Charts](https://steamdb.info/app/2687970/charts/) – player counts; all-time peak 890 on 12 March 2024
+[^ref-44]: [Steam – Patch Notes for Upcoming Plasma Gun/Honorball Update](https://steamcommunity.com/games/2687970/announcements/detail/4204747292683009043) – Prophecy Games, April 3, 2024; "CTF Reduced match size to 12v12", Honorball "back as a 4v4 arena mode", Deathmatch Arena "Moved to Custom Matches only"
+[^ref-45]: [Rock Paper Shotgun – Hi-Rez announce Tribes Universe](https://www.rockpapershotgun.com/2010/10/24/hi-rez-announce-tribes-universe/) – October 24, 2010; Hi-Rez "now own the Tribes licence"
+[^ref-46]: [Rock Paper Shotgun – Tribes 3: Rivals already in trouble as developers shift focus elsewhere](https://www.rockpapershotgun.com/tribes-3-rivals-already-in-trouble-as-developers-shift-focus-elsewhere) – James Archer, June 27, 2024
+[^ref-47]: [Steam – Deadzone: Rogue](https://store.steampowered.com/app/3228590/) – Prophecy Games; released August 11, 2025
