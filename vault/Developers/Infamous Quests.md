@@ -7,11 +7,11 @@ headquarters: "Syracuse, New York, United States"
 notable_games: ["Quest for Infamy", "Order of the Thorne: The King's Challenge"]
 parent_company: null
 predecessor_company: "Infamous Adventures"
-last_updated: '2026-12-23'
+last_updated: '2026-12-29'
 ---
 # Infamous Quests
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -31,7 +31,7 @@ The project began under Infamous Adventures: *Quest for Infamy: So You Want to b
 
 ### Order of the Thorne and Roehm to Ruin (2015–present)
 
-In March 2015 Infamous Quests announced *Order of the Thorne: The King's Challenge* and a *Quest for Infamy* prequel, *Roehm to Ruin*. A Kickstarter for both succeeded on 3 May 2015, raising $30,943 from 836 backers,[^ref-25] and the studio then added a third game, *Order of the Thorne: Fortress of Fire*.[^ref-9] *The King's Challenge* was released on 26 January 2016, self-published on Steam and GOG.[^ref-1][^ref-22][^ref-27][^ref-31]
+In March 2015 Infamous Quests announced *Order of the Thorne: The King's Challenge* and a *Quest for Infamy* prequel, *Roehm to Ruin*. A Kickstarter for both succeeded on 3 May 2015, raising $30,943 from 836 backers.[^ref-25] During the campaign the studio revealed a third game, *Order of the Thorne: Fortress of Fire*.[^ref-39] *The King's Challenge* was released on 26 January 2016, self-published on Steam and GOG.[^ref-1][^ref-22][^ref-27][^ref-31]
 
 In the October 2025 Patreon post, the studio wrote that the game's "financial turnout… was, to say, way under expectations". The post said that "Most folks moved on to other jobs" and that for a long time "it has been primarily me doing any work on these games". *Roehm to Ruin* "has been completed for a while, except for some voice acting", above all sessions with the lead actor for Roehm.[^ref-21] An April 2026 post on the studio's Patreon said studio time was booked for May to finish recording Mr. Roehm's lines.[^ref-23] Its itch.io page still lists *Roehm to Ruin* as "In development".[^ref-28] *Fortress of Fire* "is in a real state of limbo".[^ref-21] The vault tracks both as [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] and [[TBD - Order of the Thorne - Fortress of Fire|Fortress of Fire]]. The studio also has a Patreon page.[^ref-5] In September 2026 it posted on Bluesky: "RetroGameCon in Syracuse is this weekend and we have a booth!"[^ref-29]
 
@@ -92,3 +92,4 @@ Hardcore Gaming 101 reports that *Quest for Infamy* "was honored with four Adven
 [^ref-36]: [Bluesky - Infamous Quests profile](https://bsky.app/profile/infamousquests.bsky.social) — bio reads "Posts by Steven Alexander"
 [^ref-37]: [Quest for Glory Fandom - Quest for Infamy (Wayback copy, 20 Aug 2022)](https://web.archive.org/web/20220820013847/https://questforglory.fandom.com/wiki/Quest_for_Infamy) — "Quest for Infamy: So You Want to be a Villain? was first announced around December 2003"; "suspended production" for many years
 [^ref-38]: [Wikipedia - Infamous Adventures](https://en.wikipedia.org/wiki/Infamous_Adventures) — a post on the studio's website dated 27 July 2012 announced it was no longer producing games and that Mills and Alexander had started Infamous Quests
+[^ref-39]: [Kickstarter – campaign updates, April–May 2015 (archived 2016-03-09)](https://web.archive.org/web/20160309055133/https://www.kickstarter.com/projects/1992695780/order-of-the-thorne-and-roehm-to-ruin-by-infamous) – April 7, 2015: Fortress of Fire revealed; April 13: $35,000 stretch goal
