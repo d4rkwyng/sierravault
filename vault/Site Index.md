@@ -485,7 +485,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1995** — [[1995 - Breach 3|Breach 3]] — Last Updated: 2026-12-05
 - **1995** — [[1995 - Casino De Luxe|Casino De Luxe]] — Last Updated: 2026-12-27
 - **1995** — [[1995 - Conqueror - A.D. 1086|Conqueror: A.D. 1086]] — Last Updated: 2026-12-06
-- **1995** — [[1995 - Powerhouse|PowerHouse]] — Last Updated: 2026-12-03
+- **1995** — [[1995 - Powerhouse|PowerHouse]] — Last Updated: 2026-12-29
 - **1996** — [[1996 - Casino Deluxe 2|Casino Deluxe 2]] — Last Updated: 2026-12-03
 - **2002** — [[2002 - Emperor - Rise of the Middle Kingdom|Emperor: Rise of the Middle Kingdom]] — Last Updated: 2026-12-08
 

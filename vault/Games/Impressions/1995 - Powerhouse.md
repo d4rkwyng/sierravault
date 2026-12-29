@@ -10,7 +10,7 @@ series: Standalone
 engine: WinG
 protagonist: Player as Powerhouse CEO
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-03'
+last_updated: '2026-12-29'
 description: PowerHouse is a 1995 Windows business simulation about competing energy
   megacorporations, developed by Edward Grabowski Communications Ltd. and published
   by Impressions Games.
@@ -18,13 +18,13 @@ tags: [1990s, impressions, sierra, simulation, standalone]
 ---
 # PowerHouse
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
-PowerHouse is a business simulation game released in 1995, developed by Edward Grabowski Communications Ltd. and published by Impressions Games[^ref-1][^ref-2][^ref-3]. The game places players in the role of a CEO managing a mega-corporation competing to dominate the global energy market in a dystopian near-future setting[^ref-1][^ref-19][^ref-20]. Drawing inspiration from both cyberpunk fiction and films like RoboCop, PowerHouse represented Impressions Games' first venture into Windows-based gaming, utilizing the WinG interface to overcome the graphics overhead challenges common to Windows 3.x applications[^ref-5][^ref-8][^ref-11].
+PowerHouse is a business simulation game released in 1995, developed by Edward Grabowski Communications Ltd. and published by Impressions Games, which the manual names as Impressions Software[^ref-1][^ref-2][^ref-24]. The game places players in the role of a CEO managing a mega-corporation competing to dominate the global energy market in a dystopian near-future setting[^ref-1][^ref-19][^ref-20]. The manual calls it "our first major Windows product"[^ref-11].
 
-After simulating the automobile industry with Detroit, Impressions turned its attention to the energy sector[^ref-4][^ref-21]. PC Gamer's T. Liam McDonald wrote that with "a handsome Windows interface, Super-VGA graphics, and some multimedia tinsel, they have created their most streamlined, attractive, and playable game yet"[^ref-17]. The game was distributed on CD-ROM and puts nine forms of power at the player's disposal, alongside sabotage, espionage and other "unique operations" against rival companies[^ref-5][^ref-17]. Reviews were mixed: PC Gamer, PC Games and Next Generation were positive, while Computer Gaming World rated it 2 out of 5, faulting its play balance and bugs, and German magazines PC Player and Power Play scored it lower still[^ref-5][^ref-17][^ref-18][^ref-19].
+After simulating the automobile industry with Detroit, Impressions turned its attention to the energy sector[^ref-4][^ref-21]. PC Gamer's T. Liam McDonald wrote that with "a handsome Windows interface, Super-VGA graphics, and some multimedia tinsel, they have created their most streamlined, attractive, and playable game yet"[^ref-17]. The game was distributed on CD-ROM and puts nine forms of power at the player's disposal, alongside sabotage, espionage and other "unique operations" against rival companies[^ref-5][^ref-17]. Reviews were mixed: PC Gamer, PC Games and Next Generation were positive, while Computer Gaming World rated it 2 out of 5, faulting its play balance and bugs, and German magazines PC Player and Power Play gave it 56 out of 100 and 41%[^ref-17][^ref-18][^ref-14][^ref-19][^ref-26][^ref-28].
 
 > [!info]- Game Info
 > **Developer:** Edward Grabowski Communications Ltd.[^ref-1]
@@ -49,15 +49,15 @@ MobyGames' description of the game asks which resources the player will research
 
 ### Interface and Controls
 
-PowerHouse features a Windows-based point-and-click interface with top-down perspective, utilizing mouse input for all interactions[^ref-1]. The game was specifically designed to take advantage of the WinG interface, which allowed Impressions to bypass the graphics overhead problems that plagued many early Windows games[^ref-5]. Super VGA was chosen to allow crisper graphics than most strategy games of the era[^ref-5].
+PowerHouse features a Windows-based point-and-click interface with top-down perspective, utilizing mouse input for all interactions[^ref-1]. The game was specifically designed to take advantage of the WinG interface, which allowed Impressions to bypass the graphics overhead problems that plagued many early Windows games[^ref-5]. The designers chose Super VGA for a "crisper, cleaner look" and to fit more information on each of fewer screens[^ref-11].
 
 The interface presents players with "countless charts, graphics, pie charts, and monthly reports" to track progress, in PC Gamer's words[^ref-17]; Next Generation called it a "mind-boggling array of charts and graphs"[^ref-14]. The designers emphasized, "We make games, not spreadsheets with graphics"[^ref-5][^ref-8].
 
 ### Structure and Progression
 
-PowerHouse operates as a turn-based strategy game where players manage every aspect of their energy corporation[^ref-1]. The player and three opponents start in a single territory and must meet its energy needs, hiring surveyors to determine the most profitable form of energy for each square[^ref-17]. PC Gamer lists nine forms of power: coal, oil, gas, solar, nuclear, wind, wave, tidal, and geothermal; "Some are more profitable than others, some more environmentally sound, some cheaper to maintain or easier to exploit"[^ref-17]. Governments vary in their tolerance of pollution, and researchers can improve each technology[^ref-17].
+PowerHouse is turn-based, a choice the designers said they made "in response to customer requests"[^ref-11]. The player and three opponents start in a single territory and must meet its energy needs, hiring surveyors to determine the most profitable form of energy for each square[^ref-17]. PC Gamer lists nine forms of power: coal, oil, gas, solar, nuclear, wind, wave, tidal, and geothermal; "Some are more profitable than others, some more environmentally sound, some cheaper to maintain or easier to exploit"[^ref-17]. Governments vary in their tolerance of pollution, and researchers can improve each technology[^ref-17].
 
-Players begin with nothing but money and must decide which forms of energy to invest in[^ref-1][^ref-17]. The game incorporates a wide variety of economic variables as players attempt to build their corporate empire[^ref-7].
+Up to four people could play, taking turns on one PC, according to the German magazines *PC Player* and *PC Joker*[^ref-26][^ref-27]. *Computer Gaming World*'s review lists it for one player[^ref-19], and the magazine had earlier regretted that there was no network or modem play[^ref-32].
 
 ### Puzzles and Mechanics
 
@@ -79,7 +79,7 @@ PowerHouse received mixed reviews upon release in 1995, ranging from Power Play'
 
 **Hyper** magazine's Chris Wheeler rated the game 75/100 in September 1995, saying it offered what many business simulations ignore: "great graphics, superb presentation, full-motion video inserts and a quality soundtrack"[^ref-5][^ref-22].
 
-The German publication **PC Games** was particularly enthusiastic, with Petra Maueröder awarding an 82% score in September 1995 and calling it "Empfehlenswert!" (recommended)[^ref-5][^ref-18]. Wikipedia's review table lists other German magazines in September 1995 as cooler: PC Joker's Joachim Nettelbeck gave 67%, PC Player's Jörg Langer 56/100 and Power Play's Peter Schwindt 41%[^ref-5].
+The German publication **PC Games** was particularly enthusiastic, with Petra Maueröder awarding an 82% score in September 1995 and calling it "Empfehlenswert!" (recommended)[^ref-5][^ref-18]. Other German magazines that month were cooler, and all three complained about the German translation or the program's reliability. **PC Joker** gave it 67%, finding it fun and long-lasting but heavy on clicking, and reported that it would not run on two of the magazine's computers[^ref-27]. **PC Player** gave it 56 out of 100: it liked the unusual, topical idea but said two more weeks of bug fixing would have helped[^ref-26]. **Power Play** gave it 41%, criticizing text errors and awkward map scrolling, and asked what use a nice concept was without gameplay[^ref-28].
 
 **Next Generation** gave the game 4 out of 5 stars in October 1995, noting that "Looking at the mind-boggling array of charts and graphs in the game will provide some answers, but when all is said and done, making those decisions is up to you, and that's where the real fun in this economic simulation lies."[^ref-5][^ref-14]
 
@@ -90,8 +90,8 @@ Home of the Underdogs was critical, writing that "The game's over-ambitious atte
 The review hosted on Old-Games.com was kinder, noting that "PowerHouse comes close to being that game but for an inexplicable reason one of the most important and obvious ingredients is missing which knocks the game down a peg or two" (the missing ingredient being meaningful help in learning the game), and praising its "good AI competition" once learned[^ref-7].
 
 **Aggregate Scores:**
-- **MobyGames Critics:** 66% average (9 ratings, as of January 2026)[^ref-1]
-- **MobyGames Players:** 2 ratings[^ref-1]
+- **MobyGames Critics:** 66% average (10 ratings, as of December 2026)[^ref-33]
+- **MobyGames Players:** 3.6 out of 5 (2 ratings)[^ref-33]
 - **MobyGames Moby Score:** 6.8[^ref-1]
 - **GameFAQs:** Fair (4 user ratings)[^ref-9]
 - **My Abandonware:** 4 out of 5 (1 vote)[^ref-4]
@@ -106,11 +106,9 @@ The design team of Edward Grabowski, David Lester and Chris Foster drew inspirat
 
 ### Production
 
-Development of PowerHouse was completed in May 1995[^ref-2][^ref-3]. Sierra Chest lists the game's first release as June 12, 1995[^ref-13]. On June 20, 1995, Sierra On-Line merged with Software Inspiration Ltd., the parent company of Impressions, in a share exchange[^ref-23]. PC Gamer's September 1995 news pages reported the acquisition, naming Powerhouse among Impressions' titles and as part of its fall lineup, "backed by Sierra's big-time marketing resources"[^ref-25]. The game represented a significant technical milestone for Impressions Games, being their first product developed for Microsoft Windows rather than DOS[^ref-5][^ref-8][^ref-11].
+Sources differ on when PowerHouse came out. Grabowski's own website dates it May 1995[^ref-2][^ref-3], while Sierra Chest gives June 12, 1995, without a source[^ref-13]. *PC Gamer*'s August 1995 issue expected it to be in stores by the time readers saw the magazine[^ref-34], and Sierra's Fall 1995 InterAction said "PowerHouse is now shipping"[^ref-31]. On June 20, 1995, Sierra On-Line merged with Software Inspiration Ltd., the parent company of Impressions, in a share exchange[^ref-23]. PC Gamer's September 1995 news pages reported the acquisition, naming Powerhouse among Impressions' titles and as part of its fall lineup, "backed by Sierra's big-time marketing resources"[^ref-25].
 
-The team's solution was to utilize the WinG interface, which allowed PowerHouse to bypass Windows' graphics overhead problems while still taking advantage of the operating system's features[^ref-5]. The developers emphasized their philosophy of creating engaging games rather than mere "spreadsheets with graphics," striving to make the complex economic simulation accessible and entertaining[^ref-5].
-
-An Amiga version of PowerHouse was previewed during development by publications including Amiga Action and CU Amiga, but was never released[^ref-5][^ref-15][^ref-16].
+In the manual, Lester and Foster wrote that users had been asking for Windows versions since Air Bucks, but that Windows' graphics overhead "would slow our games to a crawl". Microsoft showed WinG, which recovered much of DOS's speed, just as they began to code PowerHouse[^ref-11].
 
 **Development Credits:**[^ref-1]
 
@@ -123,11 +121,9 @@ An Amiga version of PowerHouse was previewed during development by publications 
 - **Voice Cast:** Robert Cook as Todd Peterson, Lezli Whitehouse as Kate Bell, Chris Bamford as Charles Milner[^ref-24]
 - **Research and Documentation:** Todd Capute, Jennifer Hawthorne[^ref-24]
 - **Testing:** Phillip Conrad, Jeff Fiske, Ken Ford, Gregor Koomey, Mike Lescault, Joe McGuire, Edward Pugsley, Steve Serafino[^ref-24]
-- **Additional Credits:** 31 people total credited
+- **Additional Credits:** 30 people in all, including five external testers[^ref-24][^ref-35]
 
 ### Technical Achievements
-
-PowerHouse ran on Windows 3.x using the WinG graphics interface[^ref-5]. Impressions had previously avoided Windows because of the graphics overhead, and WinG let PowerHouse bypass that problem, making it their first Windows product[^ref-5][^ref-11].
 
 The CD-ROM format allowed extensive photographs, full-motion video and digitized voice acting[^ref-5]. PC Gamer was unimpressed by the video, calling the clips "small, and mostly useless"[^ref-17].
 
@@ -137,6 +133,7 @@ The CD-ROM format allowed extensive photographs, full-motion video and digitized
 - **Resolution:** Super VGA
 - **Input:** Mouse
 - **Perspective:** Top-down
+- **Players:** 1 to 4, taking turns[^ref-26]
 - **Interface:** Point and select
 - **Media:** CD-ROM
 - **Operating System:** Windows 3.1[^ref-18][^ref-20]
@@ -147,13 +144,13 @@ Computer Game Review (386, 4 MB RAM; 486, 8 MB recommended), Computer Gaming Wor
 
 ### Cut Content
 
-An Amiga version of PowerHouse was previewed during the development period but was never released[^ref-5][^ref-15][^ref-16].
+An Amiga version was previewed by *Amiga Action* and *CU Amiga* in 1995 but never released[^ref-5][^ref-15][^ref-16]. *CU Amiga* reported in August 1995 that Daze Marketing had abandoned it after realizing it "could never be anything less than A1200 only"[^ref-29]. The next issue still called it a planned title, one that Sierra's purchase of Impressions could jeopardize[^ref-30].
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | 1995 | Windows 3.x/16-bit | Initial release; Grabowski dates the game May 1995[^ref-2][^ref-3] |
+| 1.0 | 1995 | Windows 3.x/16-bit | Initial release; Grabowski dates it May 1995, Sierra Chest June 12[^ref-2][^ref-13] |
 | 1.1 | — | Windows 3.x/16-bit | Patch (POWER11.ZIP): game length option of 20, 40, 60, 80 or 100 years; fixes general protection faults in POWER.EXE and USER.EXE and pipe-removal errors; addresses palette issues in Windows 95[^ref-10] |
 
 ### Technical Issues
@@ -161,23 +158,21 @@ An Amiga version of PowerHouse was previewed during the development period but w
 Reviewers disagreed about several aspects of PowerHouse:
 
 - **Play balance and economy:** Computer Gaming World found the game "so out of balance with itself" that players grow too rich for problems to matter, with a "completely useless" stock market and overly generous debt[^ref-19]; Home of the Underdogs called the economic model "dubious"[^ref-21]. The v1.1 patch's game-length option allows shorter games than the 100-year default[^ref-10][^ref-19].
-- **Bugs:** Computer Gaming World called the program "pretty buggy," noting it sometimes dropped to DOS when exiting a game[^ref-19]; v1.1 fixed several general protection faults[^ref-10].
+- **Bugs:** Computer Gaming World called the program "pretty buggy," noting it sometimes dropped to DOS when exiting a game[^ref-19]; *PC Joker* met general protection faults on two computers[^ref-27], and v1.1 fixed several[^ref-10].
 - **AI:** Home of the Underdogs called the AI weak[^ref-21], but PC Gamer found "a respectable enough computer opponent"[^ref-17] and the Old-Games.com review praised its "good AI competition"[^ref-7].
 - **Random events:** Home of the Underdogs wrote that "random events hardly occur"[^ref-21], whereas PC Games credited countless random events (wars, natural disasters) with keeping play varied[^ref-18].
 - **Help and documentation:** Computer Game Review noted the lack of on-line help within the program[^ref-20], and the Old-Games.com review found a "Frustrating lack of meaningful help (either in-game or manual based)"[^ref-7].
 
 ### Easter Eggs and Trivia
 
-- PowerHouse was Impressions Games' first Windows product, marking their transition from DOS-based development[^ref-5][^ref-11]
+- The disc also installs a separate "Historical Supplement", which the manual describes as "an overview of energy development in modern times"[^ref-11]
 - PC Gamer noted that its "unique operations" (sabotage, espionage, slander, bribery) were "a twist that was promised for, but left out of, Transport Tycoon"[^ref-17]
-- The designers said the game "takes its cues from both cyberpunk fiction and the Robocop films"[^ref-5][^ref-8]
-- The game was included in the "Game Addict's Massive Pack" compilation released in 1997[^ref-1]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-No sales figures for PowerHouse have been found. It was later bundled in the "Game Addict's Massive Pack" (1997)[^ref-1].
+No sales figures for PowerHouse have been found. A GamesNostalgia profile of David Lester groups it with two other 1995 Impressions titles that it says were each "basically a flop", without giving numbers[^ref-36].
 
 ### Collections
 
@@ -192,7 +187,7 @@ PowerHouse appeared in the following compilation:
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold digitally (no GOG or Steam listing as of October 2026)
+- Not currently sold digitally (no GOG or Steam listing as of December 2026)
 
 **Download / Preservation**
 - [MyAbandonware – PowerHouse](https://www.myabandonware.com/game/powerhouse-ff4)
@@ -252,3 +247,14 @@ PowerHouse appeared in the following compilation:
 [^ref-23]: [Sierra On-Line Form 10-K for fiscal year ended March 31, 1996 (SEC EDGAR, Wayback Machine)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "On June 20, 1995 the Company also merged with Inspiration, a developer of strategy games, in exchange for 730,352 shares of Sierra's common stock"
 [^ref-24]: [Internet Archive – PowerHouse Manual, credits page](https://archive.org/details/powerhouse-manual/page/n3/mode/1up) – manual credits: designers, producer, programming, graphics, sound and music, voice cast, research and documentation, testing
 [^ref-25]: [PC Gamer, Issue 16 (September 1995), "Sierra acquires Impressions Software" (Internet Archive)](https://archive.org/details/pc-gamer-issue-16-september-1995) – Sierra "recently announced they've acquired Impressions Software, creators of the popular strategy titles Front Lines, High Seas Trader, and Powerhouse"
+[^ref-26]: [PC Player (Germany), September 1995](https://archive.org/details/PC-Player-German-Magazine-1995-09) – Jörg Langer review, 56; one to four players taking turns; bugs and translation errors
+[^ref-27]: [PC Joker (Germany), September 1995](https://archive.org/details/pc_joker_1995_09) – review, p. 49: 67%; any number of the four corporations can be human; general protection faults
+[^ref-28]: [Power Play (Germany), September 1995](https://archive.org/details/powerplaymagazine-1995-09) – review, p. 128: 41%
+[^ref-29]: [CU Amiga, August 1995 (Issue 66)](https://archive.org/details/cuamiga-magazine-066) – Daze Marketing abandons the Amiga version
+[^ref-30]: [CU Amiga, September 1995 (Issue 67)](https://archive.org/details/cuamiga-magazine-067) – Sierra's purchase of Impressions and the "planned Amiga titles" Front Lines and Powerhouse
+[^ref-31]: [InterAction, Fall 1995](https://archive.org/details/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US) – Sierra's introduction to Impressions: "PowerHouse is now shipping"
+[^ref-32]: [Computer Gaming World, August 1995 (Issue 133)](https://archive.org/details/Computer_Gaming_World_Issue_133) – first look: "We only wish network or modem play was included"
+[^ref-33]: [MobyGames – PowerHouse reviews](https://www.mobygames.com/game/2896/powerhouse/reviews/) – critic and player averages
+[^ref-34]: [PC Gamer US, August 1995 (Issue 15)](https://archive.org/details/pc-gamer-issue-15-august-1995) – E3 report: Powerhouse and Breach 3 "should be on shelves by the time you read this"
+[^ref-35]: [MobyGames – PowerHouse credits](https://www.mobygames.com/game/2896/powerhouse/credits/) – "30 people with 33 credits"
+[^ref-36]: [GamesNostalgia – David Lester](https://gamesnostalgia.net/person/david-lester) – designer profile; calls Casino De Luxe, Powerhouse and the first Ultimate Soccer Manager flops
