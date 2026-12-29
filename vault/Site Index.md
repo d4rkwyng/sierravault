@@ -857,7 +857,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## XBLA
 
-- **2007** — [[2007 - Carcassonne|Carcassonne]] — Last Updated: 2026-12-25
+- **2007** — [[2007 - Carcassonne|Carcassonne]] — Last Updated: 2026-12-29
 - **2008** — [[2008 - Gin Rummy|Gin Rummy]] — Last Updated: 2026-12-27
 - **2008** — [[2008 - Lost Cities|Lost Cities]] — Last Updated: 2026-12-27
 

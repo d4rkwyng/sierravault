@@ -10,20 +10,20 @@ series: "Standalone"
 engine: "Unknown"
 protagonist: null
 sierra_lineage: Sierra Published
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 description: "Carcassonne is a 2007 Xbox Live Arcade adaptation of Klaus-Jürgen Wrede's tile-laying board game, developed by Sierra Online Seattle and published by Sierra Online, with The River expansion included."
 tags: [2000s, board-game, xbla, xbox-360, sierra-online]
 ---
 
 # Carcassonne
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
-**Carcassonne** is a turn-based strategy video game for the Xbox 360's Xbox Live Arcade, developed by Sierra Online Seattle (formerly Secret Lair Studios) and published by Sierra Online, a division of Vivendi Games.[^ref-23][^ref-3][^ref-25] Released on June 27, 2007 for 800 Microsoft Points, it is a digital adaptation of Klaus-Jürgen Wrede's tile-laying board game of the same name, which won the Spiel des Jahres in 2001.[^ref-24][^ref-17][^ref-19]
+**Carcassonne** is a turn-based strategy video game for the Xbox 360's Xbox Live Arcade, developed by Sierra Online Seattle (formerly Secret Lair Studios) and published by Sierra Online, a division of Vivendi Games.[^ref-23][^ref-3][^ref-25] Released on June 27, 2007 for 800 Microsoft Points, it is a digital adaptation of Klaus-Jürgen Wrede's tile-laying board game of the same name, which won the Spiel des Jahres in 2001.[^ref-24][^ref-19][^ref-46]
 
-The game was the second German-style designer board game on Xbox Live Arcade, following Catan, and one of a trio of board games Microsoft had announced for the service at the 2006 Games Convention in Leipzig.[^ref-1][^ref-11][^ref-25] Unlike Catan's initial release, which included only the base game, Carcassonne shipped with the board game's "The River" expansion included in the download.[^ref-1][^ref-11][^ref-6]
+It was the second board game on Xbox Live Arcade, a month after Catan.[^ref-44][^ref-11] Microsoft had announced both, along with Alhambra, at the 2006 Games Convention in Leipzig.[^ref-45][^ref-11] The download includes the 12-tile expansion "The River" as well as the original 72 tiles.[^ref-11]
 
 > [!info]- Game Info
 > **Developer:** Sierra Online Seattle[^ref-6][^ref-3]
@@ -34,16 +34,16 @@ The game was the second German-style designer board game on Xbox Live Arcade, fo
 > **Series:** Standalone
 > **Designer:** N/A
 > **Protagonist:** N/A
-> **Based On:** Carcassonne board game by Klaus-Jürgen Wrede[^ref-7][^ref-17]
+> **Based On:** Carcassonne board game by Klaus-Jürgen Wrede[^ref-7][^ref-36]
 > **Sierra Lineage:** Sierra Published
 
 ## Gameplay
 
 ### Interface and Controls
 
-The Xbox 360 version features a controller-based interface for tile placement and follower deployment; the triggers rotate a tile, the bumpers zoom, and the right stick moves the camera.[^ref-13] Each player has independent camera controls for panning and zooming across the growing city landscape.[^ref-4] When zoomed out, the cursor automatically follows the active player by default.[^ref-4] The playing field cannot be rotated, only zoomed and panned.[^ref-27]
+The Xbox 360 version features a controller-based interface for tile placement and follower deployment; the triggers rotate a tile, the bumpers zoom, and the right stick moves the camera.[^ref-13] Each player has independent camera controls for panning and zooming across the growing city landscape.[^ref-4] When zoomed out, the cursor automatically follows the active player by default.[^ref-4] According to a May 2007 preview, the playing field cannot be rotated.[^ref-27]
 
-The game offers placement hints after a tile is drawn, and a step-by-step tutorial teaches the rules.[^ref-16][^ref-23] Eurogamer found the interface "nice and streamlined", though it noted that on-screen text was often too small to read and that a zoomed-out board was hard to make out on standard-definition TVs.[^ref-8]
+A step-by-step tutorial teaches the rules,[^ref-23] and a preview said the game would offer placement hints after a tile is drawn.[^ref-16] Eurogamer found the interface "nice and streamlined", though it noted that on-screen text was often too small to read.[^ref-8]
 
 ### Core Mechanics
 
@@ -54,32 +54,44 @@ Each turn, players draw a random tile and must place it adjacent to existing til
 ### Scoring
 
 Points are earned by completing features:
-- **Cities** - Score based on the number of tiles and pennants
-- **Roads** - Score based on length
-- **Monasteries** - Score when completely surrounded by tiles
-- **Fields** - Score at game end based on completed cities they touch
+- **Cities** - Score based on the number of tiles and pennants[^ref-2]
+- **Roads** - Score based on length[^ref-2]
+- **Monasteries** - Score when completely surrounded by tiles[^ref-2]
+- **Fields** - Score at game end based on completed cities they touch[^ref-2]
 
-The game ends when all tiles have been placed. Players then score their remaining claimed features, and the player with the most points wins.[^ref-2] Both the American and the international rule sets are included, with the American rules as the default.[^ref-16]
+The game ends when all tiles have been placed. Players then score their remaining claimed features, and the player with the most points wins.[^ref-2] All rule sets are included;[^ref-24] a preview said the American rules would be the default.[^ref-16]
 
 ### Multiplayer Features
 
-Up to four players can play on a single Xbox 360, and up to five over Xbox Live.[^ref-23][^ref-24][^ref-6] Ranked matches use skill-based matchmaking and are limited to two players.[^ref-24][^ref-13] The game supports the Xbox Live Vision camera, letting players see each other during play, and offers custom AI settings for any skill level.[^ref-24][^ref-23]
+Up to four players can play on a single Xbox 360, and up to five over Xbox Live.[^ref-23][^ref-24][^ref-6] Ranked matches use skill-based matchmaking and are limited to two players.[^ref-24][^ref-13] The game supports the Xbox Live Vision camera, letting players see each other during play, and the computer opponents' settings can be adjusted.[^ref-24][^ref-23]
 
 ## Reception
 
 ### Contemporary Reviews
 
-Carcassonne received generally favorable reviews, with a Metacritic score of 79 based on 20 critic reviews.[^ref-5]
+Metacritic gives the game 79 out of 100 from 20 critics,[^ref-5] and MobyGames an average of 81% from 20 ratings.[^ref-47]
 
-IGN awarded the game an 8/10 ("great"). Reviewer Daemon Hatfield wrote: "The question was whether or not an Xbox Live Arcade version would retain what made the real-world game fun, and the answer is 'indeed.'"[^ref-3][^ref-4] He criticised the thin single-player mode, saying that apart from a handful of achievements "there isn't any compelling reason to play by yourself."[^ref-4]
+| Publication | Score | Verdict |
+|-------------|-------|---------|
+| The A.V. Club | A- | "proof that cleverly designed, imaginative strategy games not only have a place in the video-game world, they're direly needed"[^ref-46] |
+| Thunderbolt (February 2008) | 9/10 | "highly unlikely that you'll find a better value on Live Arcade"; faults the "mundane and repetitive audio"[^ref-48] |
+| GameShark (September 2007) | 12/15 | "It plays fast, has good AI and best of all there is no clean up"[^ref-49] |
+| IGN (June 2007) | 8/10 | Keeps what made the board game fun, but "there isn't much of a single-player mode"[^ref-4] |
+| GameSpot (June 2007) | 7.5/10 | "a simple, yet effective translation of the German board game"[^ref-10] |
+| Jolt (July 2007) | 7.2/10 | "a bit of fast-paced and fun strategy that's actually quite relaxing to play"[^ref-44] |
+| Eurogamer (July 2007) | 7/10 | "despite being a better adaptation, Carcassonne just isn't based on a board game quite as good as the one Catan is"[^ref-8] |
 
-GameSpot's Alex Navarro gave it 7.5, calling it "a simple, yet effective translation of the German board game" and "an oddly addictive experience".[^ref-10] Eurogamer's Mathew Kumar gave it 7/10. He praised the offline multiplayer mode for up to four players, but judged that it "just isn't based on a board game quite as good as the one Catan is."[^ref-8]
+Several reviews found the board hard to read as it grows and the camera pulls back. Jolt wrote that "it can be hard to keep a track of who has placed a follower where",[^ref-44] and GameSpot and Eurogamer said standard-definition TVs made it worse.[^ref-10][^ref-8] IGN's Daemon Hatfield also noticed some lag online, and said that apart from a handful of achievements "there isn't any compelling reason to play by yourself."[^ref-4]
+
+### Sales Charts
+
+Carcassonne was fifth among full-version arcade titles on Xbox Live in the week of June 25, 2007, when it came out,[^ref-50] and tenth in the week of July 16.[^ref-51]
 
 ## Development
 
 ### Origins
 
-Carcassonne was developed by Sierra Online Seattle, a studio in Issaquah, Washington, formerly known as Secret Lair Studios. Vivendi Games bought the studio on September 28, 2006, together with Studio Ch'in in Shanghai.[^ref-25][^ref-26] At the time of the purchase, Sierra Online already had Carcassonne in development for Xbox Live Arcade, alongside Assault Heroes.[^ref-26] MobyGames credits Sierra Online – Shanghai with additional development and graphics, SomaTone Interactive Audio with music, and VMC Game Labs with testing.[^ref-6]
+Carcassonne was developed by Sierra Online Seattle, a studio in Issaquah, Washington, formerly known as Secret Lair Studios. Vivendi Games announced on September 28, 2006 that it had bought the studio, along with Studio Ch'in in Shanghai, a deal that still needed approval in China.[^ref-26][^ref-25] Sierra Online already had Carcassonne in development for Xbox Live Arcade, alongside Assault Heroes.[^ref-26] The Seattle studio was later absorbed into Activision Blizzard and dissolved.[^ref-52]
 
 ### Development Credits
 
@@ -99,7 +111,7 @@ Sierra Online Shanghai provided production support (Lu Renji), art, engineering 
 
 ### Production
 
-Sierra Online game designer Isaac Barry described the guiding principle at a May 2007 preview: "Because of the fact that there are so many loyal Carcassonne fans, the first and foremost ethic behind the design is that we don't change anything."[^ref-16] The cel-shaded visuals were meant to resemble the board game's hand-drawn pieces.[^ref-16]
+Sierra Online game designer Isaac Barry described the guiding principle at a May 2007 preview: "Because of the fact that there are so many loyal Carcassonne fans, the first and foremost ethic behind the design is that we don't change anything."[^ref-16] The cel-shaded look was meant to resemble the board game's hand-drawn pieces.[^ref-16]
 
 ### Technical Specifications
 
@@ -114,9 +126,9 @@ Sierra Online game designer Isaac Barry described the guiding principle at a May
 ### Downloadable Content
 
 As with the board game, expansion packs were made available; each can be switched on or off in the options.[^ref-13]
-- **"The River"** - 12 river tiles, included with the main download[^ref-23][^ref-8]. Microsoft's launch press release called this set "Rivers II",[^ref-24] but Xbox.com listed it as "Rivers 1"[^ref-23] and The River II was sold separately in August
-- **"The River II"** - released August 8, 2007 for 300 Microsoft Points; 12 more river tiles, including a fork[^ref-29][^ref-13]
-- **"King & Baron"** - released October 3, 2007 for 300 Microsoft Points; 7 new tiles and King and Baron bonus scoring[^ref-30][^ref-13] (Shacknews counted five new tiles[^ref-43])
+- **The River** - 12 river tiles, included in the main download.[^ref-11] Xbox.com called this set "Rivers 1",[^ref-23] while Microsoft's launch press release called it "Rivers II",[^ref-24] the name of the later paid pack.
+- **Rivers II** - released August 8, 2007 for 300 Microsoft Points; 12 more river tiles, including a fork.[^ref-29][^ref-13]
+- **King & Baron** - released October 3, 2007 for 300 Microsoft Points; 7 new tiles and King and Baron bonus scoring.[^ref-30][^ref-13] Shacknews counted five new tiles.[^ref-43]
 
 Major Nelson's marketplace listings noted that both paid packs were not available in Korea,[^ref-29][^ref-30] and the launch listing said the same of the game itself.[^ref-42] Before launch, Sierra Online said that further board game add-ons such as "Inns & Cathedrals" and "The Tower" would be released through Xbox Live.[^ref-27][^ref-1]
 
@@ -126,11 +138,9 @@ Carcassonne was one of several Xbox Live Arcade titles from Sierra Online, which
 
 Microsoft gave Carcassonne away free to Xbox Live members for 48 hours from November 15, 2007, to mark the service's fifth anniversary; Korean members received Hexic 2 instead.[^ref-37][^ref-38]
 
-In late February 2016 Carcassonne joined the Xbox One backward compatibility program: *Windows Central* reported on February 26 that Xbox One owners could now buy and download the Xbox 360 version for $9.99,[^ref-39] and Microsoft's Major Nelson announced it as "now playable on Xbox One" the same day.[^ref-40] TrueAchievements also lists it as backward compatible.[^ref-14]
-
 ### Availability
 
-The game was added to Xbox One backward compatibility in 2016.[^ref-31] As of December 2026 it is still sold on the Microsoft Store for Xbox One and Xbox Series X|S at $9.99, now listed under Microsoft Studios as publisher, with the King & Baron and Rivers II expansion packs as separate add-ons.[^ref-41] Later Carcassonne video games for other platforms, including Nintendo DS (2009), iOS (2010) and Android (2011), are separate products.[^ref-33][^ref-34][^ref-35]
+Carcassonne became playable on Xbox One through backward compatibility on February 26, 2016.[^ref-39][^ref-40][^ref-31][^ref-14] As of December 2026 it is still sold on the Microsoft Store for Xbox One and Xbox Series X|S at $9.99, now listed under Microsoft Studios as publisher, with the King & Baron and Rivers II expansion packs as separate add-ons.[^ref-41] Later Carcassonne video games for other platforms, including Nintendo DS (2009), iOS (2010) and Android (2011), are separate products.[^ref-33][^ref-34][^ref-35]
 
 ## Downloads
 
@@ -138,19 +148,14 @@ The game was added to Xbox One backward compatibility in 2016.[^ref-31] As of De
 
 | Store | Link | Notes |
 |-------|------|-------|
-| Microsoft Store (Xbox One, Series X\|S) | $9.99 | Xbox 360 version via backward compatibility; King & Baron and Rivers II add-ons sold separately (December 2026)[^ref-41] |
+| Microsoft Store (Xbox One, Series X\|S) | [Carcassonne](https://www.microsoft.com/en-us/p/carcassonne/c4d1l5zrjd31) | $9.99; Xbox 360 version via backward compatibility; King & Baron and Rivers II add-ons sold separately (December 2026)[^ref-41] |
 
 ## See Also
 
-Carcassonne (June 2007) came before the two other Sierra Online Xbox Live Arcade releases covered in the vault, [[2008 - Lost Cities|Lost Cities (XBLA, April 2008)]] and [[2008 - Gin Rummy|Gin Rummy (XBLA, September 2008)]]. Sierra Online's XBLA output also included titles not covered here, such as Assault Heroes.[^ref-26][^ref-25]
+**Other Sierra Online games for Xbox Live Arcade:**
 
-**Sierra XBLA releases in the vault**
-
-- [[2007 - Carcassonne]] — board game adaptation, Sierra Online Seattle (this page)
-- [[2008 - Lost Cities]] — Reiner Knizia card game adaptation
+- [[2008 - Lost Cities]] — adapted from Reiner Knizia's card game
 - [[2008 - Gin Rummy]] — card game adaptation
-
-**Previous / Next in the vault's XBLA folder:** *— first of the three in the vault —* | *[[2008 - Lost Cities|Lost Cities (April 2008) →]]* then *[[2008 - Gin Rummy|Gin Rummy (September 2008) →]]*
 
 ## References
 
@@ -165,10 +170,9 @@ Carcassonne (June 2007) came before the two other Sierra Online Xbox Live Arcade
 [^ref-9]: [Carcassonne for Xbox 360 - GameFAQs](https://gamefaqs.gamespot.com/xbox360/935186-carcassonne) - GameFAQs game page, developer/publisher Sierra On-Line
 [^ref-10]: [Carcassonne Review - GameSpot](https://www.gamespot.com/reviews/carcassonne-review/1900-6173330/) - Alex Navarro, June 28, 2007, 7.5
 [^ref-11]: [Carcassonne builds out XBLA - GameSpot](https://www.gamespot.com/articles/carcassonne-builds-out-xbla/1100-6173055/) - Brendan Sinclair, June 25, 2007 release announcement
-[^ref-13]: [Carcassonne FAQ - GameFAQs](https://gamefaqs.gamespot.com/xbox360/935186-carcassonne/faqs/50178) - FAQ by JaKhajiit (v1.5, 2008): controls, ranked matches two players, expansions
+[^ref-13]: [Carcassonne FAQ - GameFAQs](https://gamefaqs.gamespot.com/xbox360/935186-carcassonne/faqs/50178) - Player-written FAQ (v1.5, 2008): controls, ranked matches two players, expansions
 [^ref-14]: [Carcassonne - TrueAchievements](https://www.trueachievements.com/game/Carcassonne) - Achievement list; flags the game as Backwards Compatible (its publisher field reflects a later Xbox Game Studios record, not the 2007 publisher)
 [^ref-16]: [Xbox 360 Preview - Carcassonne - WorthPlaying](https://www.worthplaying.com/article/2007/5/15/previews/42023-xbox-360-preview-carcassonne/) - Andrew Hayward, May 15, 2007; Isaac Barry interview, publisher/developer Sierra Online
-[^ref-17]: [Carcassonne - BoardGameGeek](https://boardgamegeek.com/boardgame/822/carcassonne) - Original board game reference, designer Klaus-Jürgen Wrede, publisher Hans im Glück
 [^ref-19]: [Spiel des Jahres (Wikipedia)](https://en.wikipedia.org/wiki/Spiel_des_Jahres#2000s) - Carcassonne listed as the 2001 Spiel des Jahres winner
 [^ref-23]: [Carcassonne - Game Detail Page - Xbox.com (Wayback, June 4, 2007)](https://web.archive.org/web/20070604182126/http://www.xbox.com/en-US/games/c/carcassonnexboxlivearcade/) - "Developer: Sierra Online Publisher: Sierra Online"; "Published by Sierra Online, a division of Vivendi Games, Inc."; 72 tiles, players 1-4, online 2-5
 [^ref-24]: [Build a Medieval Empire on Xbox LIVE Arcade with the Popular German Board Game Carcassonne - Gamerscore Blog (Wayback)](https://web.archive.org/web/20070701165045/http://gamerscoreblog.com/team/archive/2007/06/25/551618.aspx) - Microsoft, June 25, 2007: release June 27, 800 Microsoft Points, rated E, 12 achievements / 200 Gamerscore
@@ -191,3 +195,12 @@ Carcassonne (June 2007) came before the two other Sierra Online Xbox Live Arcade
 [^ref-41]: [Microsoft Store – Carcassonne](https://www.microsoft.com/en-us/p/carcassonne/c4d1l5zrjd31) – listing as of December 2026: $9.99; Published by Microsoft Studios, Developed by Sierra Online, release date 6/27/2007; Xbox One and Xbox Series X|S; King & Baron and Rivers II add-ons
 [^ref-42]: [Arcade: Carcassonne - Xbox Wire](https://news.xbox.com/en-us/2007/06/27/arcade-carcassonne/) - Major Nelson, June 27, 2007: 800 Points; "Not available in South Korea"
 [^ref-43]: [Kings and Barons Invade Carcassonne - Shacknews](https://www.shacknews.com/article/49279/kings-and-barons-invade-carcassonne) - "in addition to five new tiles"; 300 Microsoft Points
+[^ref-44]: [Review: Carcassonne (X360) - Jolt Online Gaming (Wayback)](https://web.archive.org/web/20071225193949/http://www.jolt.co.uk/index.php?articleid=9050) - Colin J Barnwell, July 7, 2007, 7.2: "Live Arcade's second board game", a month after Catan
+[^ref-45]: [Microsoft Offers More Ways to Play at German Games Convention - Microsoft press release](https://news.microsoft.com/source/2006/08/24/microsoft-offers-more-ways-to-play-games-for-windows-and-xbox-360-at-german-games-convention/) - Leipzig, August 24, 2006: Settlers of Catan, Carcassonne and Alhambra for Xbox Live Arcade
+[^ref-46]: [Carcassonne - The A.V. Club (Wayback)](https://web.archive.org/web/20080921164604/http://www.avclub.com/content/games/carcassonne) - Review, A-; the board game took the Spiel des Jahres in 2001
+[^ref-47]: [Carcassonne (Xbox 360) reviews - MobyGames](https://www.mobygames.com/game/29452/carcassonne/reviews/) - Critic average 81% from 20 ratings (December 2026)
+[^ref-48]: [Carcassonne review - Thunderbolt (Wayback)](https://web.archive.org/web/20090201235652/http://thunderboltgames.com/reviews/article/carcassonne-review-for-xbox360.html) - Calvin Kemph, February 25, 2008, nine out of ten
+[^ref-49]: [Carcassonne Review - GameShark (Wayback)](https://web.archive.org/web/20100224093007/http://www.gameshark.com/reviews/2740/Carcassonne-Review.htm) - Dan Spezzano, September 13, 2007, 12 out of 15
+[^ref-50]: [LIVE Activity for week of 6/25 - Major Nelson, Xbox Wire](https://news.xbox.com/en-us/2007/06/30/live-activity-for-week-of-6-25/) - June 30, 2007: Carcassonne fifth in Top Arcade Titles (Full Versions)
+[^ref-51]: [LIVE Activity for week of 7/16 - Major Nelson, Xbox Wire](https://news.xbox.com/en-us/?p=181287) - July 21, 2007: Carcassonne tenth in Top Arcade Titles (Full Versions)
+[^ref-52]: [Sierra Online - Seattle - MobyGames](https://www.mobygames.com/company/14873/sierra-online-seattle/) - Company history: Secret Lair Studios, founded 2005; bought by Vivendi Games; later dissolved
