@@ -10,7 +10,7 @@ series: None
 engine: Machine Language
 protagonist: Unnamed spaceship pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-12-23'
+last_updated: '2026-12-29'
 description: 'Lunar Leeper is a horizontally scrolling arcade shooter written by Chuck
   Bueche for the Apple II and published by Sierra On-Line under its SierraVision label in 1982,
   in which a pilot rescues stranded crewmates from the one-eyed Leepers before descending into a cave to destroy a giant eyeball.'
@@ -18,7 +18,7 @@ tags: [1980s, shooter, sierra]
 ---
 # Lunar Leeper
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -67,31 +67,42 @@ While primarily an action game rather than a puzzle experience, Lunar Leeper inc
 
 A notable scoring mechanic encourages skilled play: "Fire if you must to save men and your ship, but you'll get more points if you give them the slip"[^ref-6]. This risk-reward system means players who can successfully avoid Leepers without shooting receive higher scores than those who rely heavily on weapons[^ref-6].
 
-The Leepers themselves present a dynamic threat. Lemon64 reviewer Northlander recalled flying "far above the enemies" when one "jumped up to my ship, grabbed it in its jaws and proceeded to consume it"[^ref-9]. As *Softline* put it, "the Lunar Leepers live up to their name, so you had better look before they leap"[^ref-22].
+The Leepers themselves present a dynamic threat. A Lemon64 reviewer recalled flying "far above the enemies" when one "jumped up to my ship, grabbed it in its jaws and proceeded to consume it"[^ref-9]. As *Softline* put it, "the Lunar Leepers live up to their name, so you had better look before they leap"[^ref-22].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Period coverage of the Apple II version was favorable: *Softline*[^ref-22], *Personal Computer News*[^ref-26] and *Personal Computer Games*[^ref-28] all praised it. *Ahoy!* was friendly toward the VIC-20 cartridge[^ref-23] but lukewarm about the Commodore 64 version[^ref-24].
+Reviews of the Apple II version ranged from delighted to lukewarm, and the later Atari and Commodore 64 versions had a cooler reception than the VIC-20 cartridge.
 
-*Softline* (January 1983) reviewed the Apple II version and found the game "very addictive, and you'll probably lose hours of sleep over it"[^ref-22].
+| Publication | Version | Score |
+|---|---|---|
+| Personal Computer News (April 22, 1983) | Apple II | 5 out of 5 icons in all four categories[^ref-26] |
+| Arcade Express (April 24, 1983) | Apple II | 6[^ref-32] |
+| The Book of Apple Software 1984 | Apple II | B-[^ref-33] |
+| The Book of Atari Software 1984 | Atari 8-bit | B-[^ref-34] |
+| Computer Entertainer (September 1983) | VIC-20 | 3 stars for graphics, 3 for play action; "Recommended"[^ref-35] |
+| The Commodore 64 Software Buyer's Guide (1984) | Commodore 64 | C[^ref-36] |
 
-*Ahoy!* (March 1984) called the VIC-20 cartridge "one of the newer VIC cartridges" and said the game "is best described as original, 'cute,' and hard as hell"[^ref-23]. In April 1984, *Ahoy!*'s Tim Moriarty reviewed the Commodore 64 version, calling personality "the game's strong point" but concluding that "With no graphic or gameplay breakthroughs and a lack of variation or long-range playability (even though there are seven levels), there is less here than meets the eye"[^ref-24]. *Personal Computer Games* gave the title favorable coverage in its first issue in 1983[^ref-28]; that issue's software listing records the game from supplier Sierra Vision for the Apple II at £19.95[^ref-28].
+*Softline* (January 1983) found the Apple II version "very addictive, and you'll probably lose hours of sleep over it"[^ref-22]. *Softalk*, the same month, put it among the select few arcade games that are "well, delightful"[^ref-37]. *Arcade Express* thought it "more fun than Chuckles' earlier 'Laff Pak' disk" but "a sheep in wolf's clothing", much more sedate than it first looked[^ref-32].
 
-*Personal Computer News* reviewed the Apple II version on 22 April 1983 under the headline "Game for a laugh." Reviewer Nigel Cross wrote: "I so thoroughly enjoyed this game I assumed I was being biased. However, I coerced a couple of non-game players to have a go. Result — addiction"[^ref-26]. The review carries a printed rating in four categories (lasting appeal, playability, use of machine, overall)[^ref-26], which UVList records as 20/20[^ref-11].
+*Computer Entertainer* praised the VIC-20 cartridge's graphics and called the motion of the Leepers "terrific"[^ref-35]. *Compute!'s Gazette* (April 1984) called it "an excellent game"[^ref-38]. *Ahoy!* (March 1984) called the VIC-20 cartridge "one of the newer VIC cartridges" and said the game "is best described as original, 'cute,' and hard as hell"[^ref-23]. In April 1984, *Ahoy!*'s Tim Moriarty reviewed the Commodore 64 version, calling personality "the game's strong point" but concluding that "With no graphic or gameplay breakthroughs and a lack of variation or long-range playability (even though there are seven levels), there is less here than meets the eye"[^ref-24]. The *Commodore 64 Software Buyer's Guide* called it "a rather routine scenario of rescue and fuel limits, but still somewhat challenging at the more advanced levels"[^ref-36].
+
+Reviewing the Atari disk in *Electronic Games* (March 1984), Vincent Puglia found the Leepers too easily defeated and called it "an amusing game for an inexperienced gamer, but not for someone who loves Defender or Choplifter!"[^ref-39]
+
+*Personal Computer News* reviewed the Apple II version on 22 April 1983 under the headline "Game for a laugh." Reviewer Nigel Cross wrote: "I so thoroughly enjoyed this game I assumed I was being biased. However, I coerced a couple of non-game players to have a go. Result — addiction"[^ref-26]. It gave full marks for lasting appeal, playability, use of machine and overall[^ref-26], which UVList records as 20/20[^ref-11]. *Personal Computer Games* ran a shortened version of Cross's review in its first issue, listing the game at £19.95[^ref-28].
 
 ### Modern Assessment
 
-Lemon64 reviewer Northlander (June 2014) gave the Commodore 64 version 5/10 overall, writing that it "is basically made up of one fairly good sequence and one kind of slow and pokey" and would be "an entirely forgettable game if not for its one novelty"[^ref-9]. User comments on the same page are split: one (Spector, 2011) called it "Basically two uncompelling minigames looped with increasing difficulty," while another (Pjallabais, 2003) described it as an "Early defender-like game with parallax scrolling (in 1983!)"[^ref-9].
+A Lemon64 review (June 2014) gave the Commodore 64 version 5/10 overall, writing that it "is basically made up of one fairly good sequence and one kind of slow and pokey" and would be "an entirely forgettable game if not for its one novelty"[^ref-9]. User comments on the same page are split: one (2011) called it "Basically two uncompelling minigames looped with increasing difficulty," while another (2003) described it as an "Early defender-like game with parallax scrolling (in 1983!)"[^ref-9].
 
 User reviews on MyAbandonware have been more charitable, with one player noting: "Don't let the simplicity and the small file size fool you... This Game Is HARD!!! and Fun!"[^ref-12]. The site aggregates a user score of 4/5 (2 votes) for the title[^ref-12].
 
-Glitchwave users provided a more critical assessment, with the Commodore 64 version holding a weighted average of 2.18/5 from 3 user ratings[^ref-13]. Reviewer Clownboss characterized it as "a Defender clone, somewhat also reminiscent of Choplifter where you have to shoot at ground-based leapers and lead hostages into a safety zone"[^ref-13].
+Glitchwave users provided a more critical assessment, with the Commodore 64 version holding a weighted average of 2.18/5 from 3 user ratings[^ref-13]. One user review there calls it "a Defender clone, somewhat also reminiscent of Choplifter where you have to shoot at ground-based leapers and lead hostages into a safety zone"[^ref-13].
 
 **Aggregate Scores:**
 - **MobyGames:** 7.1/10 (13 votes)[^ref-5]
-- **Lemon64:** 5/10 (Northlander review)[^ref-9]
+- **Lemon64:** 5/10 (site review)[^ref-9]
 - **MyAbandonware:** 4/5 (2 votes)[^ref-12]
 - **Glitchwave:** 2.18/5 (3 ratings)[^ref-13]
 - **C64Online:** 1/5 (2 votes)[^ref-14]
@@ -100,7 +111,7 @@ Glitchwave users provided a more critical assessment, with the Commodore 64 vers
 
 ### Origins
 
-Lunar Leeper was written by Chuck Bueche, known by his nickname "Chuckles," for the Apple II; Sierra's January 1983 *Softline* advertisement billed *Lunar Leepers* as "a fantastic new APPLE arcade game from CHUCKLES, creator of Laff Pak"[^ref-22]. That advertisement priced the game at $29.95 (the same price *Softline*'s review listed for the Apple II disk) and announced it for the Atari 800 (40K disk) as well as the Apple II and II Plus (48K disk)[^ref-22]. Bueche, a University of Texas roommate of Richard Garriott, had earlier published *Laf Pak* through On-Line Systems[^ref-21]. He later co-founded Origin Systems, in 1983[^ref-21]. In a ROM magazine interview (issue 9, December/January 1985) he listed *Lunar Leepers* among the programs he had written, alongside *Laugh Pack*, *Jawbreaker* and *Caverns of Callisto*, and said he picked up the nickname Chuckles at high school and thought it "appropriate for arcade game type of stuff"[^ref-30].
+Lunar Leeper was written by Chuck Bueche, known by his nickname "Chuckles," for the Apple II; Sierra's January 1983 *Softline* advertisement billed *Lunar Leepers* as "a fantastic new APPLE arcade game from CHUCKLES, creator of Laff Pak"[^ref-22]. It was not the first: an October 1982 *Softalk* advertisement already offered *Lunar Leepers* at $29.95, "Available on APPLE and ATARI"[^ref-40]. The January advertisement priced the game at $29.95 (the same price *Softline*'s review listed for the Apple II disk) and announced it for the Atari 800 (40K disk) as well as the Apple II and II Plus (48K disk)[^ref-22]. Bueche, a University of Texas roommate of Richard Garriott, had earlier published *Laf Pak* through On-Line Systems[^ref-21]. He later co-founded Origin Systems, in 1983[^ref-21]. In a ROM magazine interview (issue 9, December/January 1985) he listed *Lunar Leepers* among the programs he had written, alongside *Laugh Pack*, *Jawbreaker* and *Caverns of Callisto*, and said he picked up the nickname Chuckles at high school and thought it "appropriate for arcade game type of stuff"[^ref-30].
 
 Sierra's software catalog describes the game as: "Keep up with the fast pace of this colorful game or your comrades are goners! The leepers don't really mean any harm; they're just hungry!"[^ref-29] In autumn 1982 Sierra introduced SierraVision, a brand aimed at action and cartridge-based games, and Lunar Leeper was part of its first batch[^ref-21]. The game "blended elements of Williams Electronics' Defender with its own unique twists"; Retro365 reports that Ken Williams admired *Defender*'s technical ingenuity and saw potential in Bueche's work[^ref-21].
 
@@ -151,12 +162,16 @@ An interesting visual quirk appeared in the Commodore 64 port: Sierra On-Line's 
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 | Late 1982 | Apple II | Original by Chuck Bueche; box back and title screen read "Lunar Leepers"[^ref-21][^ref-22] |
-| 1.0 | c. 1982–83 | Atari 8-bit | Port by Kevin Hunt; "Lunar Leepers" on box back only[^ref-21] (already advertised as available in *Softline*'s January 1983 issue[^ref-22]) |
-| 1.0 | 1983 | VIC-20 | Cartridge by Robert Rassmussen[^ref-5][^ref-16]; sold only a small number of copies[^ref-21] |
-| 1.0 | November 1983 | Commodore 64 | By Robert Rassmussen[^ref-5][^ref-16]; new box art by Mark Crowe[^ref-21] |
+| Original | Late 1982 | Apple II | Original by Chuck Bueche; box back and title screen read "Lunar Leepers"[^ref-21][^ref-22] |
+| Port | c. 1982–83 | Atari 8-bit | Port by Kevin Hunt; "Lunar Leepers" on box back only[^ref-21] (advertised as available from October 1982[^ref-40]; MobyGames dates it 1983[^ref-5]) |
+| Port | 1983 | VIC-20 | Cartridge by Robert Rassmussen[^ref-5][^ref-16]; reviewed in September 1983[^ref-35]; sold only a small number of copies[^ref-21] |
+| Port | Late 1983 | Commodore 64 | By Robert Rassmussen[^ref-5][^ref-16]; *Computer Entertainer* reported the cartridge as just shipped in December 1983[^ref-41]; new box art by Mark Crowe[^ref-21] |
 
 Note: MobyGames lists the VIC-20 version as 1981[^ref-5], and Rassmussen recalled writing it "early in 1981"[^ref-16], but the same post says Rassmussen "was given access to the Apple ][ source code" (though none of it could be used), which implies the Apple II game already existed[^ref-16], *Ahoy!* called it "one of the newer VIC cartridges" in March 1984[^ref-23], and Retro365 dates the VIC-20 release to 1983[^ref-21].
+
+### Planned Versions
+
+Sierra planned an IBM PC version for the second half of 1983, according to *Computer Entertainer*[^ref-42]. The same newsletter listed a ColecoVision version as coming in October 1983, and later in early 1984[^ref-42][^ref-43]. No evidence has been found that Sierra released either one.
 
 ### Technical Issues
 
@@ -189,7 +204,7 @@ The educational game included randomly generated mazes in its third activity and
 
 Lunar Leeper was one of the arcade-action titles in Sierra On-Line's SierraVision line[^ref-6][^ref-21]. Retro365 notes that abandoning SierraVision was "as much a strategic choice as a response to market forces," since the company's strength lay in its "critically acclaimed and commercially successful graphic adventures"[^ref-21].
 
-Modern user assessments are mixed: Glitchwave reviewer Clownboss called it "a Defender clone"[^ref-13], while a MyAbandonware player found it "HARD!!! and Fun!"[^ref-12]. *Ahoy!* in 1984 likewise credited its personality while finding "less here than meets the eye"[^ref-24]. The Leeper itself later returned as the friendly host of *Learning with Leeper*[^ref-4][^ref-24].
+Modern user assessments are mixed: a Glitchwave user called it "a Defender clone"[^ref-13], while a MyAbandonware player found it "HARD!!! and Fun!"[^ref-12]. *Ahoy!* in 1984 likewise credited its personality while finding "less here than meets the eye"[^ref-24]. The Leeper itself later returned as the friendly host of *Learning with Leeper*[^ref-4][^ref-24].
 
 
 ## Downloads
@@ -239,10 +254,10 @@ Modern user assessments are mixed: Glitchwave reviewer Clownboss called it "a De
 [^ref-6]: [Sierra Chest – Lunar Leeper](https://sierrachest.com/index.php?a=games&id=267&title=lunar-leeper&fld=general) – box copy quote, engine, genre classification
 [^ref-7]: [Internet Archive – Learning with Leeper (ColecoVision)](https://archive.org/details/Learning_with_Leeper_1983_Sierra_On_Line) – character connection, educational spin-off
 [^ref-8]: [Lemon64 – Lunar Leeper Game Page](https://www.lemon64.com/game/lunar-leeper) – technical specs (control port, language)
-[^ref-9]: [Lemon64 – Lunar Leeper Review](https://www.lemon64.com/review/lunar-leeper/1136) – Northlander's 2014 review (5/10) and user comments
+[^ref-9]: [Lemon64 – Lunar Leeper Review](https://www.lemon64.com/review/lunar-leeper/1136) – 2014 review (5/10) and user comments
 [^ref-11]: [UVList – Lunar Leeper](https://www.uvlist.net/game-180016-Lunar+Leeper) – Personal Computer News perfect score, display specs
 [^ref-12]: [MyAbandonware – Lunar Leeper](https://www.myabandonware.com/game/lunar-leeper-4ev) – file sizes, user ratings, preservation downloads
-[^ref-13]: [Glitchwave – Lunar Leeper](https://glitchwave.com/game/lunar-leeper/) – 2.18/5 from 3 user ratings, Clownboss review
+[^ref-13]: [Glitchwave – Lunar Leeper](https://glitchwave.com/game/lunar-leeper/) – 2.18/5 from 3 user ratings, user review
 [^ref-14]: [C64Online – Lunar Leeper](https://c64online.com/c64-games/lunar-leeper/) – C64 version details, emulation
 [^ref-16]: [Lemon64 Forums – Dr. Bob Development Account](https://www.lemon64.com/forum/viewtopic.php?t=27753) – Rassmussen's 2008 account of writing the VIC-20 and C64 versions
 [^ref-17]: [Internet Archive – Computist Issue #83](https://archive.org/details/computist-scan-83) – copy protection softkey coverage
@@ -252,9 +267,21 @@ Modern user assessments are mixed: Glitchwave reviewer Clownboss called it "a De
 [^ref-23]: [Ahoy! #3, March 1984 (Internet Archive)](https://archive.org/details/ahoy-magazine-03) – VIC-20 cartridge coverage
 [^ref-24]: [Ahoy! #4, April 1984 (Internet Archive)](https://archive.org/details/ahoy-magazine-04) – Tim Moriarty's Commodore 64 review
 [^ref-25]: [Lunar Leeper C64 Manual (Internet Archive)](https://archive.org/details/Lunar_Leeper_1982_Sierra_Online) – story, controls, refueling, scoring, levels 1–7
-[^ref-26]: [Personal Computer News, 22 April 1983 (Internet Archive)](https://archive.org/details/Personal_Computer_News_1983_04_22.pdf) – Nigel Cross's Apple II review "Game for a laugh" (p. 52): control options, eight levels, verdict
+[^ref-26]: [Personal Computer News, 22 April 1983 (Internet Archive)](https://archive.org/details/Personal_Computer_News_1983_04_22.pdf) – Nigel Cross's Apple II review "Game for a laugh" (p. 52): control options, eight levels, verdict, full marks
 [^ref-27]: [CollectorVision – Lunar Leeper](https://collectorvision.com/games/lunarleeper.php) – ColecoVision cartridge, programmer Nanochess, product code LLQ-901, release date 2020
-[^ref-28]: [Personal Computer Games, issue 1, 1983 (Internet Archive)](https://archive.org/details/personalcomputergames-magazine-01) – first-issue coverage and software listing: "GAME: LUNAR LEEPER, SUPPLIER: SIERRA VISION, PRICE: £19.95, MACHINE: APP"
+[^ref-28]: [Personal Computer Games, issue 1, 1983 (Internet Archive)](https://archive.org/details/personalcomputergames-magazine-01) – shortened reprint of Nigel Cross's review, with listing: "GAME: LUNAR LEEPER, SUPPLIER: SIERRA VISION, PRICE: £19.95, MACHINE: APP"
 [^ref-29]: [Sierra On-Line Software Catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) – official game blurb; announcement of the educational title starring Lunar Leeper and Dusty Dog
 [^ref-30]: [ROM magazine, issue 9, December/January 1985 – Interview: Chuckles (Charles Bueche)](https://www.atarimagazines.com/rom/issue9/interview.php) – Bueche lists *Lunar Leepers* among his programs; the Chuckles nickname; Origin Systems co-founder
 [^ref-31]: [Nanochess – Archive](https://nanochess.org/archive.html) – ColecoVision *Lunar Leeper* developed (update of May 3, 2019); on sale at CollectorVision and sold out in a day (update of Aug 29, 2020)
+[^ref-32]: [Arcade Express, April 24, 1983, p. 7 (Internet Archive)](https://archive.org/details/arcade_express_v1n19) – Apple II review, rating 6
+[^ref-33]: [The Book of Apple Software 1984, pp. 434–435 (Internet Archive)](https://archive.org/details/tboas1984) – overall rating B-
+[^ref-34]: [The Book of Atari Software 1984, p. 75 (Internet Archive)](https://archive.org/details/the-book-of-atari-software-1984) – overall rating B-
+[^ref-35]: [Computer Entertainer, September 1983, p. 93 (Internet Archive)](https://archive.org/details/computer-entertainer-2-6) – VIC-20 cartridge review
+[^ref-36]: [The Commodore 64 Software Buyer's Guide, p. 120 (Internet Archive)](https://archive.org/details/the-commodore-64-software-buyers-guide) – overall rating C
+[^ref-37]: [Softalk, January 1983, p. 143 (Internet Archive)](https://archive.org/details/softalkv3n05jan1983) – Apple II review
+[^ref-38]: [Compute!'s Gazette, April 1984, p. 82 (Internet Archive)](https://archive.org/details/computes-gazette-issue-010-april-1984) – Harvey B. Herman's VIC-20 review
+[^ref-39]: [Electronic Games, March 1984, p. 41 (Internet Archive)](https://archive.org/details/Electronic_Games_Volume_02_Number_12_1984-03_Reese_Communications_US) – Vincent Puglia's Atari review
+[^ref-40]: [Softalk, October 1982 (Internet Archive)](https://archive.org/details/softalkv3n02oct1982) – Sierra advertisement: $29.95, "Available on APPLE and ATARI"
+[^ref-41]: [Computer Entertainer, December 1983 (Internet Archive)](https://archive.org/details/computer-entertainer-2-9) – Commodore 64 cartridge "just shipped"
+[^ref-42]: [Computer Entertainer, August 1983 (Internet Archive)](https://archive.org/details/computer-entertainer-2-5) – IBM PC plans; ColecoVision release list
+[^ref-43]: [Computer Entertainer, February 1984 (Internet Archive)](https://archive.org/details/computer-entertainer-2-11) – ColecoVision version listed for the first quarter of 1984
