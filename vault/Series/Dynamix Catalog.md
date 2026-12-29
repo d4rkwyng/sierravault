@@ -7,12 +7,12 @@ first_release: 1985
 last_release: 2001
 total_games: 112
 genre: "Multiple (flight sim, mech, adventure, puzzle, sports, action)"
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 ---
 
 # Dynamix Catalog
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -213,7 +213,7 @@ After the buyout the studio grew from around 30 people to more than 100 by 1993.
 
 ### CUC, Havas and closure (1996–2001)
 
-Shortly after Tunnell's return, Ken Williams sold Sierra to CUC International in 1996.[^ref-2] CUC merged with HFS to form Cendant in December 1997, and on November 20, 1998, Cendant announced the sale of its consumer software division, Sierra included, to Havas; Havas was renamed Vivendi Universal Publishing in 2000.[^ref-23] A Sierra restructuring in September 1999 "resulted in the end of Dynamix as a brand and a separate business entity".[^ref-2] Sierra closed the studio on August 14, 2001; GameSpot reported that the closure "includes lay-offs for 97 Dynamix employees".[^ref-22][^ref-1] Shacknews had posted the announcement on the evening of August 13.[^ref-52]
+In February 1996 Sierra agreed to be bought by CUC International, and the deal closed on July 24, 1996.[^ref-23] CUC merged with HFS to form Cendant in December 1997, and on November 20, 1998, Cendant announced the sale of its consumer software division, Sierra included, to Havas; Havas was renamed Vivendi Universal Publishing in 2000.[^ref-23] MobyGames says a Sierra restructuring in September 1999 "resulted in the end of Dynamix as a brand and a separate business entity",[^ref-2] though in May 2001 the studio's website still called it "a division of Sierra Entertainment".[^ref-54] Sierra closed the studio on August 14, 2001; GameSpot reported that the closure "includes lay-offs for 97 Dynamix employees".[^ref-22][^ref-1] Shacknews had posted the announcement on the evening of August 13.[^ref-52]
 
 ### Legacy
 
@@ -279,3 +279,4 @@ Several Dynamix veterans, Tunnell among them, stayed in Eugene and founded Garag
 [^ref-51]: [Sierra News Magazine Vol. 3 No. 2 (Summer 1990)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990) — Marti McKenna on the Dynamix purchase: Sierra "announced intent to acquire" on March 27, 1990
 [^ref-52]: [Shacknews — Dynamix Closing Official](https://www.shacknews.com/article/15418/dynamix-closing-official) — Steve Gibson, August 13, 2001 9:27 PM
 [^ref-53]: [Game Developer — Garage Games](https://www.gamedeveloper.com/game-platforms/garage-games) — Quang Hong, July 21, 2000: Rick Overman, Jeff Tunnell and Tim Gift start Garage Games
+[^ref-54]: [Dynamix.com (Wayback Machine, May 16, 2001)](https://web.archive.org/web/20010516024202/http://www.dynamix.com:80/) — "Dynamix, a division of Sierra Entertainment"

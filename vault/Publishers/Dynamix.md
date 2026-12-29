@@ -5,11 +5,11 @@ founded: 1984
 defunct: 2001
 headquarters: "Eugene, Oregon, United States"
 parent_company: "Sierra On-Line (acquired 1990)"
-last_updated: '2026-12-04'
+last_updated: '2026-12-29'
 ---
 # Dynamix
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ After the acquisition most Dynamix-developed games carried Sierra On-Line as pub
 
 Some adventures were credited to Dynamix in part. MobyGames lists the 1990 DOS release of [[1990 - Rise of the Dragon|Rise of the Dragon]] as published by Sierra On-Line, but its 1993 US Sega CD release as published by Dynamix, while the earlier Japanese Sega CD release (September 1992) was published by Sega.[^ref-29] It lists [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] with Dynamix as publisher on some 1991 DOS releases (US and Canada) and Sierra On-Line on others, with Sega of America publishing the Sega CD version.[^ref-30] MobyGames lists the 1991 DOS releases of [[1991 - Heart of China|Heart of China]] in the US, UK and Spain as published by Dynamix, and the Amiga release as published by Sierra On-Line.[^ref-34]
 
-The Dynamix label ended with the company itself: a restructuring of Sierra On-Line in September 1999 "resulted in the end of Dynamix as a brand and a separate business entity."[^ref-2]
+MobyGames says a restructuring of Sierra On-Line in September 1999 "resulted in the end of Dynamix as a brand and a separate business entity."[^ref-2] The studio kept its name, though: in May 2001 its website still called it "a division of Sierra Entertainment".[^ref-35]
 
 ## Notable Franchises
 
@@ -85,3 +85,4 @@ Dynamix developed numerous franchises for Sierra:[^ref-1][^ref-18]
 [^ref-32]: [Wikipedia - Stellar 7](https://en.wikipedia.org/wiki/Stellar_7) - Infobox lists "Dynamix (remake)"; "then remade in the early 1990s for MS-DOS, Amiga, and Classic Mac OS"
 [^ref-33]: [IGN - Sierra Shuts Down Dynamix](https://www.ign.com/articles/2001/08/13/sierra-shuts-down-dynamix) - August 13, 2001; Sierra representative confirmed "the rumors are true"; Eugene studio "with a staff of 97, has been shut down"
 [^ref-34]: [MobyGames - Heart of China releases](https://www.mobygames.com/game/164/heart-of-china/releases/) - DOS 1991 (US, UK, Spain) published by Dynamix, Inc.; Amiga 1991 published by Sierra On-Line, Inc.
+[^ref-35]: [Dynamix.com (Wayback Machine, May 16, 2001)](https://web.archive.org/web/20010516024202/http://www.dynamix.com:80/) — "Dynamix, a division of Sierra Entertainment"
