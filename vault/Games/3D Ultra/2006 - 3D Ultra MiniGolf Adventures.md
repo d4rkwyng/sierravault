@@ -10,14 +10,14 @@ series: 3D Ultra Minigolf
 engine: Unknown
 protagonist: Customizable Golfer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-29'
 description: "3D Ultra Minigolf Adventures is an arcade-style miniature golf video game developed by Wanako Games and published by Vivendi Games under the Sierra Online label, released for Windows in 2006 and Xbox 360 in 2007."
 tags: [2000s, 3d-ultra-minigolf, sierra]
 last_modified: 2026-12-03T00:00:00-07:00
 ---
 # 3D Ultra Minigolf Adventures
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -125,7 +125,7 @@ One TrueAchievements reviewer wrote that the game was "no longer overpriced" aft
 
 Sierra Online announced the development of 3D Ultra Minigolf Adventures on September 27, 2006.[^ref-1] The game was developed by Wanako Games, a Latin American studio that would later be acquired by Vivendi in early 2007.[^ref-14] It followed the original 3-D Ultra Minigolf by ten years.[^ref-3]
 
-The game's development has interesting roots in an earlier, unreleased title. 3D Ultra Minigolf Adventures was originally planned for release in 2001 under the name "Minigolf Maniacs" for PC and PlayStation 2.[^ref-2] However, the closure of Dynamix left the game unfinished, and many level designs and mechanics were later re-fitted for Adventures.[^ref-2] The original Minigolf Maniacs eventually received a fan completion project in collaboration with the original developers and was released as freeware in 2007.[^ref-2]
+The game's development has interesting roots in an earlier, unreleased title. 3D Ultra Minigolf Adventures was originally planned for release in 2001 under the name "Minigolf Maniacs" for PC and PlayStation 2.[^ref-2] However, the closure of Dynamix left the game unfinished, and many level designs and mechanics were later re-fitted for Adventures.[^ref-2] A fan team later made the unfinished game playable (see Fan Projects).
 
 ### Production
 
@@ -203,7 +203,7 @@ The "Lost Island" expansion was released for Xbox Live on July 25, 2007, adding 
 
 ### Fan Projects
 
-The original "Minigolf Maniacs" project, which served as the foundation for 3D Ultra Minigolf Adventures, received a fan completion project.[^ref-2] In collaboration with the original Dynamix developers, fans finished the cancelled 2001 title and released it as freeware in 2007, the same year Adventures launched on Xbox 360.[^ref-2]
+A fan team made a mod "for the unfinished Minigolf Maniacs to make it playable"[^ref-32] and released it in June 2007.[^ref-31] Wikipedia says the original developers helped,[^ref-2] but the team's own archived home and About pages do not mention that.[^ref-31][^ref-32]
 
 ### Critical Perspective
 
@@ -264,3 +264,5 @@ GameSpot summed the game up as "a bit of fun when played with friends, but the s
 [^ref-24]: [MobyGames – 3D Ultra Mini Golf Adventures 2](https://www.mobygames.com/game/53716/3d-ultra-mini-golf-adventures-2/) – Xbox 360 release 2010-10-27, PlayStation 3 release 2010-11-16
 [^ref-25]: [Xbox Wire – Arcade: 3D Ultra MiniGolf Adventures 2 (October 27, 2010)](https://news.xbox.com/en-us/2010/10/27/arcade-3d-ultra-minigolf-adventures-2/) – Microsoft's Xbox 360 launch listing dated October 27, 2010
 [^ref-26]: [3D Ultra Minigolf Adventures official site (Internet Archive, May 18, 2007)](http://web.archive.org/web/20070518185011/http://www.3dultraminigolf.com:80/) – archived official site advertising the free trial and 36 holes across the Classic Carnival, Old West and Outer Space
+[^ref-31]: [Minigolf Maniacs mod – home page (Wayback Machine)](https://web.archive.org/web/20230101000000/https://minigolfmaniacs.sourceforge.net/index.htm) – June 18, 2007 post: "the true version of MGM, the way the game was meant to be released!"
+[^ref-32]: [Minigolf Maniacs mod – About (Wayback Machine, September 2009)](https://web.archive.org/web/20090917162439/http://minigolfmaniacs.sourceforge.net/about.htm) – "creating a mod for the unfinished Minigolf Maniacs to make it playable"
