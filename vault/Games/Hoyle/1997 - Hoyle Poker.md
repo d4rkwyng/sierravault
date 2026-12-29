@@ -11,9 +11,9 @@ engine: Proprietary (Windows)
 protagonist: N/A
 sierra_lineage: Core Sierra
 last_updated: '2026-12-29'
-description: '**Hoyle Poker**, released in 1997, was a stand-alone Sierra poker game
+description: 'Hoyle Poker, released in 1997, was a stand-alone Sierra poker game
   that followed 1996''s Hoyle Casino: a Friday-night home game against animated,
-  wisecracking opponents...'
+  wisecracking opponents.'
 tags: [1990s, hoyle, sierra]
 ---
 # Hoyle Poker
@@ -24,14 +24,14 @@ tags: [1990s, hoyle, sierra]
 
 **Hoyle Poker**, released in 1997 for Windows 95 and Windows 3.1, was a stand-alone poker game that followed 1996's *Hoyle Casino*; Sierra's own magazine said in late 1996: "The latest Hoyle game, Hoyle Casino, has just been released and Poker lovers, mark your calendars because Hoyle Poker is next." Poker had already been part of *Hoyle Casino*, where it was played strictly by casino rules with fixed bets.[^ref-25][^ref-22] Rather than a casino, it recreates a neighborhood Friday-night home game in which the dealer changes with each hand and picks the variant to be played.[^ref-5] It was published under the Hoyle name as part of Sierra's series of card games,[^ref-1][^ref-5] and was later repackaged as **Hoyle Classic Poker**.[^ref-1][^ref-21] Sierra sold it for $24.95 under order number 83741.[^ref-24][^ref-27] Sierra's own announcement billed it as "Poker with an attitude!" and called it "the newest addition to the best-selling Hoyle series."[^ref-32]
 
-GameSpot's Walter Morbeck wrote that Sierra "has done an admirable job of creating a sharp and faithful rendition of poker."[^ref-4] The game pairs real poker rules with Sierra's humour: a table of animated opponents, each with their own personality, playing style and skill level, who toss out a steady stream of one-liners.[^ref-1][^ref-4]
+GameSpot's Walter Morbeck wrote that Sierra "has done an admirable job of creating a sharp and faithful rendition of poker."[^ref-4] The game pairs real poker rules with Sierra's humour: the animated opponents around the table keep up a running supply of jokes.[^ref-1][^ref-4]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
 > **Designer:** Jim Love[^ref-1]
 > **Publisher:** Sierra On-Line[^ref-1]
 > **Platforms:** Windows, Windows 3.1[^ref-1]
-> **Release Year:** 1997 (announced April 14; databases give March 1 or April 30)[^ref-32][^ref-31][^ref-21]
+> **Release Year:** 1997 (announced April 14; other sources give March 1 or April 30)[^ref-32][^ref-31][^ref-21]
 > **Series:** Hoyle
 > **Sierra Lineage:** Core Sierra
 > **Engine:** Proprietary (Windows)
@@ -40,7 +40,7 @@ GameSpot's Walter Morbeck wrote that Sierra "has done an admirable job of creati
 
 ## Story Summary
 
-Hoyle Poker has no narrative. The player sits down at a friendly home game with a bankroll of $1,000 in cash, plus another $9,000 in a bank account that can be reached through an ATM.[^ref-4] The ATM, like the other characters, has a personality of its own.[^ref-1] The "story" is the banter of the opponents around the table.[^ref-4][^ref-5]
+Hoyle Poker has no narrative. The player sits down at a friendly home game with a bankroll of $1,000 in cash, plus another $9,000 in a bank account that can be reached through an ATM.[^ref-4] Even the ATM is played as a character.[^ref-1] The "story" is the banter of the opponents around the table.[^ref-4][^ref-5]
 
 ## Gameplay
 
@@ -65,9 +65,9 @@ The rules can be switched from one variant to another between hands, and the Hel
 
 ### Opponents and the Attitude Meter
 
-In single-player mode the player can choose up to seven opponents, each with their own personality, playing style and skill level.[^ref-1] AllGame's reviewer described a cowboy, a bartender and "a James Dean guy" among the cast, picked at random for each table.[^ref-29] CGW's tips page listed the computer players as Anna, Bart, Elayne, Kathryn, Mrs. O'Shea, Rick, Sterling and T-Bone the dog.[^ref-22] GameSpot named several of them: James, Elayne (with her New Jersey accent), the James Bond-like Sterling, the motherly Mrs. O'Shea, Anna, and a bulldog named T-Bone.[^ref-4] Sierra's 1998 product page for the game listed nine opponents: Sterling, Kathryn, Rick, Bart, Mrs. O'Shea, Mel, T-bone, Anna and Elayne, whereas its 1997 release announcement spoke of seven.[^ref-33][^ref-32] Sierra's own preview instead introduced Elayne as a New Yorker and Manhattan advertising executive.[^ref-24] The GamesDomain reviewer described the cast as "spirited stereotypes all with their own corny jokes, egos and style of play", including a college professor and a snobby rich guy.[^ref-5]
+In single-player mode the player can choose up to seven opponents, who differ in temperament, tactics and skill.[^ref-1] AllGame's reviewer described a cowboy, a bartender and "a James Dean guy" among the cast, picked at random for each table.[^ref-29] CGW's tips page listed the computer players as Anna, Bart, Elayne, Kathryn, Mrs. O'Shea, Rick, Sterling and T-Bone the dog.[^ref-22] GameSpot named several of them: James, Elayne (with her New Jersey accent), the James Bond-like Sterling, the motherly Mrs. O'Shea, Anna, and a bulldog named T-Bone.[^ref-4] Sierra's 1998 product page for the game listed nine opponents: Sterling, Kathryn, Rick, Bart, Mrs. O'Shea, Mel, T-bone, Anna and Elayne, whereas its 1997 release announcement spoke of seven.[^ref-33][^ref-32] The published lists do not match: GameSpot's James is on neither Sierra's list nor CGW's, and CGW leaves out Mel. Sierra's preview describes Elayne as a New Yorker and Manhattan advertising executive.[^ref-24] The GamesDomain reviewer described the cast as "spirited stereotypes all with their own corny jokes, egos and style of play", including a college professor and a snobby rich guy.[^ref-5]
 
-Studying the characters can reveal each player's *tell*.[^ref-1] GamesDomain found that some physical tells exist but that most are "hidden within the phrases spoken by the other players."[^ref-5] The **Attitude Meter** sets the pace: higher settings bring more animation and comments from the AI players, lower ones keep them quiet for a faster game.[^ref-1] Sierra marketed the game as "Poker with an attitude!"[^ref-28][^ref-32] *PC Gamer* quoted quips such as "I've got more guts than a meat packing plant" and "Kiss my call", and noted the chatter could be turned off altogether.[^ref-23]
+Watching an opponent closely can give away that player's *tell*.[^ref-1] GamesDomain found that some physical tells exist but that most are "hidden within the phrases spoken by the other players."[^ref-5] The **Attitude Meter** controls how much the opponents talk and move; turning it down makes for a quicker game.[^ref-1][^ref-32] *PC Gamer* quoted quips such as "I've got more guts than a meat packing plant" and "Kiss my call", and noted the chatter could be turned off altogether.[^ref-23]
 
 ### Bluffing
 
@@ -75,7 +75,7 @@ CGW's tips page offered per-opponent advice, such as "Elayne: When she winks at 
 
 ### Multiplayer
 
-MobyGames lists Internet and same-screen multiplayer, with 1–8 players offline and 2–8 online.[^ref-1] Online play ran through the Sierra Internet Gaming System (SIGS), which in 1997 also hosted *Hoyle Blackjack*, *Hoyle Casino*, *Power Chess* and *Shivers 2*, among others.[^ref-26] *PC Gamer* described SIGS as "a free web site where you can play real people, though 5 Card Draw is the only game currently provided."[^ref-23] Sierra also promoted Internet tournaments.[^ref-24] In June 1997 InterAction invited readers to Friday Night Poker on the Sierra Interactive Gaming System, with two developers from the Hoyle Poker team in the "Big Game": at most seven players per game, each starting with $5,000 in virtual money, and prizes of four Sierra titles for first place, two for second, and Hoyle baseball caps for third and fourth, awarded in the games played with the developers.[^ref-27] The Fall 1997 issue reported results, with first-place winners taking four Sierra games.[^ref-35] By summer 1998 "Friday Night Hoyle Poker" was listed among the weekly events on Sierra's World Opponent Network (WON), and Hoyle Poker was among the 12 games in Sierra's late-1997 online compilation.[^ref-37][^ref-38] An on-line play mode let players test their skills against real players from around the world;[^ref-1] the GamesDomain reviewer noted it was for play with friends out of town, adding, "Please, no exchange of money, this is a friendly game of poker."[^ref-5]
+MobyGames lists Internet and same-screen multiplayer, with 1–8 players offline and 2–8 online.[^ref-1] Online play ran through the Sierra Internet Gaming System (SIGS; Sierra's magazine also wrote "Interactive"), which in 1997 also hosted *Hoyle Blackjack*, *Hoyle Casino*, *Power Chess* and *Shivers 2*, among others.[^ref-26] *PC Gamer* described SIGS as "a free web site where you can play real people, though 5 Card Draw is the only game currently provided."[^ref-23] Sierra also promoted Internet tournaments.[^ref-24] InterAction's Summer 1997 issue invited readers to Friday Night Poker, held on Friday evenings in June on SIGS, with two developers from the Hoyle Poker team in the "Big Game": at most seven players per game, each starting with $5,000 in virtual money, and prizes of four Sierra titles for first place, two for second, and Hoyle baseball caps for third and fourth, awarded in the games played with the developers.[^ref-27] The Fall 1997 issue reported results, with first-place winners taking four Sierra games.[^ref-35] By summer 1998 "Friday Night Hoyle Poker" was listed among the weekly events on Sierra's World Opponent Network (WON), and Hoyle Poker was among the 12 games in Sierra's late-1997 online compilation.[^ref-37][^ref-38] The GamesDomain reviewer noted that on-line mode was for play with friends out of town, adding, "Please, no exchange of money, this is a friendly game of poker."[^ref-5]
 
 ## Reception
 
@@ -106,21 +106,31 @@ A 2024 user comment on MyAbandonware reports that, from a mounted ISO, the Windo
 
 Producer Steve Van Horn, who from early 1995 had led the team reworking Sierra's *Hoyle Classic Games*, explained in late 1996 why Sierra sold Poker and Blackjack as separate games alongside *Hoyle Casino*: "because they are not the same games." The stand-alone titles offered tutorials and wild-card variants, whereas in *Hoyle Casino* "Poker is played strictly according to casino rules with fixed bets." Van Horn added that Sierra had "Beta tested Poker and Blackjack on the Net. One regular player was from Scotland."[^ref-25]
 
-Sierra first advertised the game in InterAction's Summer 1996 issue as "Available Oct. 96" at $14.95 for Windows 95 and Windows 3.1 CD, a "Saturday night poker game" with an on-line tutorial and five-card draw, five-card stud, seven-card stud, Texas Hold 'em and Baseball among its variants; the Holiday 1996 issue then said "Hoyle Poker is next" after Hoyle Casino. It shipped in spring 1997 at $24.95.[^ref-34][^ref-25][^ref-24]
+Sierra first advertised the game in InterAction's Summer 1996 issue as "Available Oct. 96" at $14.95 for Windows 95 and Windows 3.1 CD, a "Saturday night poker game" with an on-line tutorial and five-card draw, five-card stud, seven-card stud, Texas Hold 'em and Baseball among its variants; the Holiday 1996 issue then said "Hoyle Poker is next" after Hoyle Casino. It followed in spring 1997 at $24.95.[^ref-34][^ref-25][^ref-24][^ref-32]
 
-In Sierra's spring 1997 preview, Van Horn said: "Hoyle Poker has plenty of attitude, multiple game variations and a depth of game play unmatched by any other card games." The article said Sierra had researched what players wanted and heard that they wanted "Friday-night games" rather than only casino-style ones.[^ref-24] In the same issue, Ken Williams wrote that he played *Hoyle Blackjack* over the Internet and would "be standing in line to buy one of the first copies of our Hoyle Poker when it comes out."[^ref-24]
-
-GamesDomain framed the game as part of Sierra's case for card games: not every computer gamer has the reflexes for action games or wants "the emotional drain of a complex adventure game", and some players have older computers.[^ref-5] Hoyle went on to be counted among Sierra's popular software titles,[^ref-3] and in 1998 Sierra grouped the Hoyle license under its new Sierra Attractions brand for family and board-style games. GameSpot's archive dates that report to April 2000, but its release slate (*Half-Life* in summer, *King's Quest: Mask of Eternity* in fall, *Babylon 5* in early 1999) places it in 1998.[^ref-15]
+In Sierra's spring 1997 preview, Van Horn said: "Hoyle Poker has plenty of attitude, multiple game variations and a depth of game play unmatched by any other card games." The article said Sierra had researched what players wanted and heard that they wanted "Friday-night games" rather than only casino-style ones.[^ref-24] In the same issue, Ken Williams joked about it, writing that he played *Hoyle Blackjack* over the Internet and would "be standing in line to buy one of the first copies of our Hoyle Poker when it comes out. (Not really. I'll get a free copy.)"[^ref-24]
 
 ### Credits
 
-MobyGames credits 39 people.[^ref-1] Jim Love designed the game, and Stephen H. Van Horn produced it. Earl Malmrose was lead engineer, with Frank T. Hollander as senior software engineer. Character animation was by [[Rabih AbouJaoudé]], Heather Ivy and Gayle Rowbotham; Rabih AbouJaoudé also did the background animations, and Julian Love did the intro animation. The artists were Rabih AbouJaoudé, Heather Ivy, Jim Love, Julian Love, Gayle Rowbotham and Robert Sanchez. Evan Schiller composed the music, with additional music and sound by Jim Love, and Keith Bowers, Kevin Cannon and Dennis Ham handled sound-effects editing. The voice actors were Pat Cashman, Amy De Bourget, Jeff Hoyt, Linda Mathews and Kate Myre. The credits listed are those for the Windows 16-bit version.[^ref-1]
+MobyGames credits 39 people.[^ref-1] Jim Love designed the game, and Stephen H. Van Horn produced it. Earl Malmrose was lead engineer, with Frank T. Hollander as senior software engineer. Character animation was by [[Rabih AbouJaoudé]], Heather Ivy and Gayle Rowbotham; Rabih AbouJaoudé also did the background animations, and Julian Love did the intro animation. The artists were Rabih AbouJaoudé, Heather Ivy, Jim Love, Julian Love, Gayle Rowbotham and Robert Sanchez. Evan Schiller composed the music, with additional music and sound by Jim Love, and Keith Bowers, Kevin Cannon and Dennis Ham handled sound-effects editing. The voice actors were Pat Cashman, Amy De Bourget, Jeff Hoyt, Linda Mathews, Kate Myre, James Parker, Rodney Sherwood, Jane Smith and David Frederick White. Rodney Sherwood, Allan Batchelder and Jeff Hoyt wrote the script, and Harold E. Van Horn, Brad Wong and Stewart Wolpin were poker consultants. The credits listed are those for the Windows 16-bit version.[^ref-1]
 
 ### Package and Requirements
 
-The box included Stewart Wolpin's 358-page book *The Rules of Neighborhood Poker According to Hoyle*, which covers all of the game's variants plus others not in the game.[^ref-4][^ref-23] The game runs on Windows 95 or Windows 3.1 with very low requirements: a 486 with 4 MB of RAM, a 2× CD-ROM drive, and 640×480 graphics.[^ref-1][^ref-5][^ref-23][^ref-33] *PC Gamer* gave the requirement as a 486/33 and recommended a Pentium 90 with 8 MB of RAM.[^ref-23] Sierra's spring 1997 InterAction feature listed it as "Available in March".[^ref-24] The Sierra Chest records a first release date of 1 March 1997, while MobyGames lists Windows and Windows 16-bit releases in the United States and Canada on 30 April 1997, the date GameSpot also gave.[^ref-21][^ref-31][^ref-4] The Sierra Chest also lists a 1998 re-release and a 1999 *Classic Poker* re-release (UPC 0-20626-83741-5).[^ref-21] MobyGames instead describes *Hoyle Classic Poker* as a "1998 repackaging"; the sources do not settle which year the Classic edition first appeared.[^ref-1] Sierra's press release announcing the game, which its press index lists under 14 April 1997, described it as "currently available" for $24.95 on CD-ROM for Windows 3.1 and Windows 95; as an announcement, its date is not a confirmed ship date.[^ref-32] Sierra's February 1998 product page still listed it as "available now" at $24.95, with minimum requirements of a 486/33 and 4 MB of RAM and SVGA at 640x480 with 256 colors.[^ref-33] InterAction's Spring 1998 issue named Hoyle Poker among Sierra's "current value Hoyle titles",[^ref-36] and its Summer 1998 issue listed Hoyle Poker among the games with recent downloadable patches.[^ref-37] MobyGames also lists it as part of the 1997 *On-Line Games Collection Series*.[^ref-1]
+The box included Stewart Wolpin's 358-page book *The Rules of Neighborhood Poker According to Hoyle*, which covers all of the game's variants plus others not in the game.[^ref-4][^ref-23] The game needs Windows 95 or Windows 3.1, a 486/33 with 4 MB of RAM, a 2× CD-ROM drive and 640×480 graphics in 256 colors.[^ref-1][^ref-23][^ref-33] *PC Gamer* recommended a Pentium 90 with 8 MB of RAM.[^ref-23]
+
+### Releases
+
+Sources disagree on when the game first went on sale:
+
+- **March 1997:** Sierra's spring 1997 InterAction feature listed it as "Available in March",[^ref-24] and The Sierra Chest gives 1 March.[^ref-21]
+- **14 April 1997:** Sierra's press index lists the release announcement under this date. The announcement calls the game "currently available", which suggests it was on sale by then.[^ref-32]
+- **30 April 1997:** MobyGames gives this date for the United States and Canada, as did GameSpot.[^ref-31][^ref-4]
+
+The Sierra Chest also lists a 1998 re-release and a 1999 *Classic Poker* re-release,[^ref-21] while MobyGames describes *Hoyle Classic Poker* as a "1998 repackaging"; the sources do not settle which year the Classic edition first appeared.[^ref-1] InterAction's Summer 1998 issue listed Hoyle Poker among the games with recent downloadable patches.[^ref-37]
 
 ## Legacy
+
+In spring 1998 InterAction still counted Hoyle Poker among Sierra's "current value Hoyle titles",[^ref-36] and MobyGames lists it as part of the 1997 *On-Line Games Collection Series*.[^ref-1]
 
 MobyGames notes that elements of the gameplay of the 2005 *[[2005 - Hoyle Poker Series|Hoyle Poker Series]]* can be traced back to this game.[^ref-20]
 
@@ -194,10 +204,8 @@ MobyGames notes that elements of the gameplay of the 2005 *[[2005 - Hoyle Poker 
 ## References
 
 [^ref-1]: [MobyGames - Hoyle Poker](https://www.mobygames.com/game/26796/hoyle-poker/) – Release date, platforms, description (20 variants, Attitude Meter, $1,000 + $9,000 ATM), specs, 72% critic average, 39-person credits
-[^ref-3]: [Company Histories - Sierra On-Line](https://www.company-histories.com/Sierra-OnLine-Inc-Company-History.html) – Hoyle listed among Sierra's popular software titles
 [^ref-4]: [GameSpot - Hoyle Poker Review](https://www.gamespot.com/reviews/hoyle-poker-review/1900-2537745/) – Walter Morbeck, 8/10; characters, variants, bankroll, Wolpin rulebook. Original posting (06/04/97, all subscores 8) in a [2003 Wayback capture](https://web.archive.org/web/20031207020148/http://www.gamespot.com:80/pc/puzzle/hoylepoker/review.html)
 [^ref-5]: [MyAbandonware - Hoyle Poker](https://www.myabandonware.com/game/hoyle-poker-dk4) – GamesDomain review (reproduced), requirements, download sizes, user comments
-[^ref-15]: [GameSpot - Sierra Plans for the Future](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) – Sierra Attractions brand built around the Hoyle license; Sierra Studios slate of Half-Life (summer), Mask of Eternity (fall) and Babylon 5 Space Combat (early 1999)
 [^ref-20]: [MobyGames - Hoyle Poker Series (2005)](https://www.mobygames.com/game/56707/hoyle-poker-series/) – "elements of the gameplay can be traced back to Sierra's 'Hoyle Poker' (1997)"
 [^ref-21]: [The Sierra Chest - Hoyle Poker: Packaging & content](https://sierrachest.com/index.php?a=games&id=523&title=hoyle-poker-1997&fld=box&pid=2) – First release 1997-03-01; 1998 and 1999 Classic Poker re-releases
 [^ref-22]: [Computer Gaming World #158 (September 1997)](https://archive.org/details/Computer_Gaming_World_Issue_158) – Charles Ardai, "Ante Matter" review ($24.95, Internet 1–7 players, two dozen variants, 3 of 5 stars, p. 224) and Hoyle Poker tips (opponent roster and tells)
