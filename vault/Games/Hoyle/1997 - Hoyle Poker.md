@@ -10,7 +10,7 @@ series: Hoyle
 engine: Proprietary (Windows)
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-11'
+last_updated: '2026-12-29'
 description: '**Hoyle Poker**, released in 1997, was a stand-alone Sierra poker game
   that followed 1996''s Hoyle Casino: a Friday-night home game against animated,
   wisecracking opponents...'
@@ -18,7 +18,7 @@ tags: [1990s, hoyle, sierra]
 ---
 # Hoyle Poker
 
-<small style="color: gray">Last updated: December 11, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -31,7 +31,7 @@ GameSpot's Walter Morbeck wrote that Sierra "has done an admirable job of creati
 > **Designer:** Jim Love[^ref-1]
 > **Publisher:** Sierra On-Line[^ref-1]
 > **Platforms:** Windows, Windows 3.1[^ref-1]
-> **Release Year:** 1997 (April 14, per Sierra's press index)[^ref-32][^ref-31][^ref-21]
+> **Release Year:** 1997 (announced April 14; databases give March 1 or April 30)[^ref-32][^ref-31][^ref-21]
 > **Series:** Hoyle
 > **Sierra Lineage:** Core Sierra
 > **Engine:** Proprietary (Windows)
@@ -46,7 +46,7 @@ Hoyle Poker has no narrative. The player sits down at a friendly home game with 
 
 ### Variants
 
-Sources differ on the count of poker variants. Sierra's own InterAction magazine and *Computer Games* both said "over 20", CGW counted "two dozen", MobyGames lists 20, the GamesDomain review says 24, Sierra's 1998 product page for the game says "24 poker variations",[^ref-33] and Sierra's release announcement said "over 20 variations",[^ref-32] while GameSpot and *PC Gamer* both said "more than a dozen".[^ref-24][^ref-28][^ref-22][^ref-1][^ref-5][^ref-4][^ref-23] MobyGames names, among others:[^ref-1]
+Sources differ on the number of poker variants. Sierra's 1998 product page and the GamesDomain review say 24,[^ref-33][^ref-5] and CGW counted "two dozen".[^ref-22] Sierra's release announcement, its InterAction magazine and *Computer Games* say "over 20",[^ref-32][^ref-24][^ref-28] MobyGames lists 20,[^ref-1] and GameSpot and *PC Gamer* say "more than a dozen".[^ref-4][^ref-23] The "Friday Night" menu in a *PC Gamer* screenshot shows 15 named games plus Dealer's Choice.[^ref-23] Sierra's announcement named ten games "along with additional wild card versions".[^ref-32] MobyGames names, among others:[^ref-1]
 
 - Texas Hold 'Em
 - Omaha and Omaha Hi/Lo
@@ -82,17 +82,17 @@ MobyGames lists Internet and same-screen multiplayer, with 1–8 players offline
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | GameSpot | 8/10 | "Sharp and faithful rendition of poker"; 8 in all five subscores[^ref-4] |
-| All Game Guide | 80/100 (MobyRank) | "This is a haven for poker lovers"[^ref-30][^ref-29] |
-| Computer Gaming World | 60/100 (MobyRank) | Sep 1997; "Annoying AI; unreliable Internet competition"[^ref-30][^ref-22] |
+| AllGame | 4/5 | "This is a haven for poker lovers"; 4.5 for enjoyment, 1 for documentation[^ref-29] |
+| Computer Gaming World | 3/5 | Sep 1997, p. 224; "Annoying AI; unreliable Internet competition"[^ref-22] |
 | Computer Games Magazine | 60/100 (MobyRank figure only; the review page shows no score) | Radcliffe: opponents "somewhat annoying" at high attitude; the game "reasonably priced"[^ref-30][^ref-28] |
 | PC Gamer | 80/100 | "Fun poker simulation"; attitude "gets tiresome real fast"; Final Verdict box on the scanned page[^ref-23] |
 | MobyGames critic average | 72% | Based on 5 critic ratings[^ref-1] |
 
-Morbeck opened his GameSpot review by observing that "what makes poker enjoyable are the strictly human elements", which seemed to make a computer version farfetched; he concluded that the game could serve "either as a temporary surrogate or as a replacement for the real thing."[^ref-4] He praised the cast's diversity and fast pacing, but found the bundled rulebook less useful for the computer game than one written for it would have been.[^ref-4] The review was first posted on 4 June 1997;[^ref-4] MobyGames dates it June 1998.[^ref-30]
+Morbeck opened his GameSpot review by observing that "what makes poker enjoyable are the strictly human elements", which seemed to make a computer version farfetched, but concluded that the game could serve "either as a temporary surrogate or as a replacement for the real thing."[^ref-4] Morbeck praised the cast's diversity and fast pacing, but found the bundled rulebook less useful for the computer game than one written for it would have been.[^ref-4] The review was first posted on 4 June 1997;[^ref-4] MobyGames dates it June 1998.[^ref-30]
 
-Charles Ardai's CGW review, "Ante Matter", opened: "After Hoyle Casino and Hoyle Blackjack, it was inevitable that Sierra would further milk the venerable Hoyle name with Hoyle Poker." He praised the game's "trademark slickness" but added, "It's almost too slick, though; the high gloss seems intended to distract you from the basic fact that this is just a poker game." He found the computer players "extremely annoying" for their "Central Casting appearance" and "puerile comments", and complained that they could not easily be replaced with human opponents "given Sierra's buggy link." He recommended it to "Poker enthusiasts who found Hoyle Casino tame."[^ref-22]
+Charles Ardai's CGW review, "Ante Matter", opened: "After Hoyle Casino and Hoyle Blackjack, it was inevitable that Sierra would further milk the venerable Hoyle name with Hoyle Poker." Ardai praised the game's "trademark slickness" but added, "It's almost too slick, though; the high gloss seems intended to distract you from the basic fact that this is just a poker game." The review found the computer players "extremely annoying" for their "Central Casting appearance" and "puerile comments", and complained that they could not easily be replaced with human opponents "given Sierra's buggy link." It recommended the game to "Poker enthusiasts who found Hoyle Casino tame."[^ref-22]
 
-*PC Gamer*'s Joseph Novicki judged that Sierra "seems to really have its act together with this edition" and that the many variants and adjustable rules made it "much better than your average poker sim."[^ref-23] AllGame's Mark Kanarick called it "one of the most fun computer games I have played in a long time"; his one complaint was the documentation, with rules found only through the help index.[^ref-29] Doug Radcliffe in *Computer Games* found the opponents' one-liners "somewhat annoying" at high attitude settings.[^ref-28]
+*PC Gamer*'s Joseph Novicki judged that Sierra "seems to really have its act together with this edition" and that the many variants and adjustable rules made it "much better than your average poker sim."[^ref-23] AllGame's Mark Kanarick called it "one of the most fun computer games I have played in a long time"; the one complaint was the documentation, with rules found only through the help index.[^ref-29] Doug Radcliffe in *Computer Games* found the opponents' one-liners "somewhat annoying" at high attitude settings.[^ref-28]
 
 The GamesDomain review, reproduced on MyAbandonware, called it "a great game for all skill levels" and good for learning the basics of poker.[^ref-5] Comparing it with *Golden Nugget*, whose opponents were "basically like playing against robots", the reviewer judged Hoyle Poker better for "its fully developed characters and their bluffing and attitudes," and concluded that it was "a decent enough game for the price."[^ref-5]
 
@@ -104,7 +104,7 @@ A 2024 user comment on MyAbandonware reports that, from a mounted ISO, the Windo
 
 ### Origins
 
-Producer Steve Van Horn, who from early 1995 had led the team reworking Sierra's *Hoyle Classic Games*, explained in late 1996 why Sierra sold Poker and Blackjack as separate games alongside *Hoyle Casino*: "because they are not the same games." The stand-alone titles offered tutorials and wild-card variants, whereas in *Hoyle Casino* "Poker is played strictly according to casino rules with fixed bets." He added that Sierra had "Beta tested Poker and Blackjack on the Net. One regular player was from Scotland."[^ref-25]
+Producer Steve Van Horn, who from early 1995 had led the team reworking Sierra's *Hoyle Classic Games*, explained in late 1996 why Sierra sold Poker and Blackjack as separate games alongside *Hoyle Casino*: "because they are not the same games." The stand-alone titles offered tutorials and wild-card variants, whereas in *Hoyle Casino* "Poker is played strictly according to casino rules with fixed bets." Van Horn added that Sierra had "Beta tested Poker and Blackjack on the Net. One regular player was from Scotland."[^ref-25]
 
 Sierra first advertised the game in InterAction's Summer 1996 issue as "Available Oct. 96" at $14.95 for Windows 95 and Windows 3.1 CD, a "Saturday night poker game" with an on-line tutorial and five-card draw, five-card stud, seven-card stud, Texas Hold 'em and Baseball among its variants; the Holiday 1996 issue then said "Hoyle Poker is next" after Hoyle Casino. It shipped in spring 1997 at $24.95.[^ref-34][^ref-25][^ref-24]
 
@@ -118,7 +118,7 @@ MobyGames credits 39 people.[^ref-1] Jim Love designed the game, and Stephen H. 
 
 ### Package and Requirements
 
-The box included Stewart Wolpin's 358-page book *The Rules of Neighborhood Poker According to Hoyle*, which covers all of the game's variants plus others not in the game.[^ref-4][^ref-23] The game runs on Windows 95 or Windows 3.1 with very low requirements: a 486 with 4 MB of RAM, a 2× CD-ROM drive, and 640×480 graphics.[^ref-1][^ref-5][^ref-23][^ref-33] *PC Gamer* gave the requirement as a 486/33 and recommended a Pentium 90 with 8 MB of RAM.[^ref-23] Sierra's spring 1997 InterAction feature listed it as "Available in March".[^ref-24] The Sierra Chest records a first release date of 1 March 1997, while MobyGames lists Windows and Windows 16-bit releases in the United States and Canada on 30 April 1997.[^ref-21][^ref-31] The Sierra Chest also lists a 1998 re-release and a 1999 *Classic Poker* re-release (UPC 0-20626-83741-5).[^ref-21] MobyGames instead describes *Hoyle Classic Poker* as a "1998 repackaging"; the sources do not settle which year the Classic edition first appeared.[^ref-1] Sierra's press release announcing the game, which its press index lists under 14 April 1997, described it as "currently available" for $24.95 on CD-ROM for Windows 3.1 and Windows 95; as an announcement, its date is not a confirmed ship date.[^ref-32] Sierra's February 1998 product page still listed it as "available now" at $24.95, with minimum requirements of a 486/33 and 4 MB of RAM and SVGA at 640x480 with 256 colors.[^ref-33] InterAction's Spring 1998 issue named Hoyle Poker among Sierra's "current value Hoyle titles",[^ref-36] and its Summer 1998 issue listed Hoyle Poker among the games with recent downloadable patches.[^ref-37] MobyGames also lists it as part of the 1997 *On-Line Games Collection Series*.[^ref-1]
+The box included Stewart Wolpin's 358-page book *The Rules of Neighborhood Poker According to Hoyle*, which covers all of the game's variants plus others not in the game.[^ref-4][^ref-23] The game runs on Windows 95 or Windows 3.1 with very low requirements: a 486 with 4 MB of RAM, a 2× CD-ROM drive, and 640×480 graphics.[^ref-1][^ref-5][^ref-23][^ref-33] *PC Gamer* gave the requirement as a 486/33 and recommended a Pentium 90 with 8 MB of RAM.[^ref-23] Sierra's spring 1997 InterAction feature listed it as "Available in March".[^ref-24] The Sierra Chest records a first release date of 1 March 1997, while MobyGames lists Windows and Windows 16-bit releases in the United States and Canada on 30 April 1997, the date GameSpot also gave.[^ref-21][^ref-31][^ref-4] The Sierra Chest also lists a 1998 re-release and a 1999 *Classic Poker* re-release (UPC 0-20626-83741-5).[^ref-21] MobyGames instead describes *Hoyle Classic Poker* as a "1998 repackaging"; the sources do not settle which year the Classic edition first appeared.[^ref-1] Sierra's press release announcing the game, which its press index lists under 14 April 1997, described it as "currently available" for $24.95 on CD-ROM for Windows 3.1 and Windows 95; as an announcement, its date is not a confirmed ship date.[^ref-32] Sierra's February 1998 product page still listed it as "available now" at $24.95, with minimum requirements of a 486/33 and 4 MB of RAM and SVGA at 640x480 with 256 colors.[^ref-33] InterAction's Spring 1998 issue named Hoyle Poker among Sierra's "current value Hoyle titles",[^ref-36] and its Summer 1998 issue listed Hoyle Poker among the games with recent downloadable patches.[^ref-37] MobyGames also lists it as part of the 1997 *On-Line Games Collection Series*.[^ref-1]
 
 ## Legacy
 
@@ -200,14 +200,14 @@ MobyGames notes that elements of the gameplay of the 2005 *[[2005 - Hoyle Poker 
 [^ref-15]: [GameSpot - Sierra Plans for the Future](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) – Sierra Attractions brand built around the Hoyle license; Sierra Studios slate of Half-Life (summer), Mask of Eternity (fall) and Babylon 5 Space Combat (early 1999)
 [^ref-20]: [MobyGames - Hoyle Poker Series (2005)](https://www.mobygames.com/game/56707/hoyle-poker-series/) – "elements of the gameplay can be traced back to Sierra's 'Hoyle Poker' (1997)"
 [^ref-21]: [The Sierra Chest - Hoyle Poker: Packaging & content](https://sierrachest.com/index.php?a=games&id=523&title=hoyle-poker-1997&fld=box&pid=2) – First release 1997-03-01; 1998 and 1999 Classic Poker re-releases
-[^ref-22]: [Computer Gaming World #158 (September 1997)](https://archive.org/details/Computer_Gaming_World_Issue_158) – Charles Ardai, "Ante Matter" review ($24.95, Internet 1–7 players, two dozen variants, APPEAL/PROS/CONS) and Hoyle Poker tips (opponent roster and tells)
+[^ref-22]: [Computer Gaming World #158 (September 1997)](https://archive.org/details/Computer_Gaming_World_Issue_158) – Charles Ardai, "Ante Matter" review ($24.95, Internet 1–7 players, two dozen variants, 3 of 5 stars, p. 224) and Hoyle Poker tips (opponent roster and tells)
 [^ref-23]: [PC Gamer #39 (August 1997)](https://archive.org/details/pc-gamer-issue-039-august-1997) – Joseph Novicki review: variants, 358-page Wolpin book, quips, SIGS, Dealer's Choice, requirements
 [^ref-24]: [InterAction Magazine, Spring 1997 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Spring_1997_1997_Sierra_On-Line_US) – Nancy King, "Betcha 20 Bucks": Van Horn quote, over 20 variants, tutorial, Internet tournaments, Available in March, $24.95, order 83741; Ken Williams column
 [^ref-25]: [InterAction Magazine, Holiday 1996 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Holiday_1996_1996_Sierra_On-Line_US) – Nancy King on the Hoyle line: Van Horn on stand-alone Poker vs Hoyle Casino's casino-rules poker, Internet beta test
 [^ref-26]: [ePlay #1 (August 1997)](https://archive.org/details/e-play-issue-1-august-1997) – Sierra Internet Gaming System (SIGS) games include Hoyle Poker
 [^ref-27]: [InterAction Magazine, Summer 1997 (Sierra On-Line)](https://archive.org/details/InterAction_Magazine_Summer_1997_1997_Sierra_On-Line_US) – Order list: "83741 Hoyle Poker (Win)"; "Friday Night Poker" invitation (seven players, $5,000 virtual money)
 [^ref-28]: [Computer Games Online - Hoyle Poker Review (Wayback, 2003)](https://web.archive.org/web/20030709054307/http://www.cdmag.com/articles/018/073/hoylepoker_review.html) – Doug Radcliffe, posted 8/20/1997: "Poker with an attitude!", over 20 variations
-[^ref-29]: [AllGame - Hoyle Poker Review (Wayback, 2014)](https://web.archive.org/web/20141115180825/http://www.allgame.com/game.php?id=13093&tab=review) – Mark Kanarick: "a haven for poker lovers", random opponents, documentation complaint
+[^ref-29]: [AllGame - Hoyle Poker Review (Wayback, 2014)](https://web.archive.org/web/20141115180825/http://www.allgame.com/game.php?id=13093&tab=review) – Mark Kanarick: "a haven for poker lovers", 4 of 5 stars, random opponents, documentation complaint
 [^ref-30]: [MobyGames - Hoyle Poker MobyRank (Wayback, 2019)](https://web.archive.org/web/20190719225942/https://www.mobygames.com/game/windows/hoyle-poker/mobyrank) – Critic scores: All Game Guide 80, GameSpot 80, CGW 60, Computer Games 60
 [^ref-31]: [MobyGames - Hoyle Poker Releases](https://www.mobygames.com/game/26796/hoyle-poker/releases/) – Windows and Windows 16-bit, Apr 30, 1997, United States and Canada
 [^ref-32]: [Sierra On-Line - "Sierra Announces Release of Hoyle: Poker" (Wayback, Feb 1998)](https://web.archive.org/web/19980214123917/http://sierra.com/info/press/0055.html) – Press release headed "Poker with an attitude!": "over 20 variations", seven animated opponents, Attitude Meter, $24.95 on CD-ROM for Windows 3.1 and Windows '95. The press index lists it as 14 April 1997 ([index](https://web.archive.org/web/19980214123917/http://sierra.com/info/press.html))
