@@ -28,6 +28,11 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 >
 > [Bitmap Books](https://www.bitmapbooks.com/products/questing-for-glory-the-definitive-history-of-the-quest-for-glory-series) · [The Otaku Authority (Dec 8)](https://theotakuauthority.com/quest-for-glory-getting-a-536-page-history-book-from-bitmap-books/) · [Time Extension (Dec 9)](https://www.timeextension.com/news/2026/12/bitmap-books-to-release-lavish-tome-on-classic-rpg-series-quest-for-glory-in-february)
 
+> [!tip] Mystery House — 3D Revival Dated May 5, 2027
+> **November 17, 2026** — Guillotine Games, the studio making the new Space Quest, announced its plans to bring that game and a revival of [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] to Steam. Steam lists the new *Mystery House* for May 5, 2027, with a demo available, and describes it as "a first- and third-person horror revival of Roberta Williams' 1980 classic."
+>
+> [Guillotine Games press page](https://www.guillotine.tv/press) · [Steam](https://store.steampowered.com/app/3108560/Mystery_House/)
+
 > [!tip] Legends of Adventure — Animated AGI Vignettes, CNN Archive, Picture Lock Goal
 > **November 9, 2026** — The [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] team's BackerKit update announced that Ernst Krogtoft (Retro365, owner of Copenhagen's Moose Studio) is producing a series of animated vignettes in the style of Sierra's AGI games, for moments with no surviving photos or video. The film has also licensed footage from CNN's archives, including footage of Ken Williams from the early 1980s and coverage of CUC International's acquisition of Sierra in the mid-1990s. The team's goal was to complete picture lock by the end of 2026.
 >
@@ -227,6 +232,7 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > [!abstract] Coming in 2027
 > - **February 1** — [[Questing for Glory (Book)|Questing for Glory]], the Quest for Glory history book ([Bitmap Books](https://www.bitmapbooks.com/products/questing-for-glory-the-definitive-history-of-the-quest-for-glory-series))
 > - **March 6** — First private screening of [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] ([BackerKit](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/59745))
+> - **May 5** — *Mystery House*, a 3D revival from Guillotine Games ([Steam](https://store.steampowered.com/app/3108560/Mystery_House/))
 > - **Late spring or early summer** — Summer Daze: Ifeyo's Adventure, by Corey and Lori Cole ([BackerKit](https://summerdaze.backerkit.com/hosted_preorders/project_updates))
 > - **2027, no date given** — A new [[Space Quest Series|Space Quest]] from Guillotine Games ([Guillotine Games](https://www.guillotine.tv/sqtm))
 
@@ -237,7 +243,7 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > | Project | Team | Status |
 > |---------|------|--------|
 > | [[TBD - King's Quest IV Remake (Infamous Adventures)\|KQ4 Remake]] | Infamous Adventures | ❓ Unverified — only source is a [patron-only post](https://www.patreon.com/posts/147963671) (Jan 2026) |
-> | [[TBD - Quest for Infamy - Roehm to Ruin\|Roehm to Ruin]] | Infamous Quests | 🎙️ Last Mr. Roehm voice session [booked for May 2026](https://www.patreon.com/posts/154760603); no public confirmation it was finished; developer reports [waning momentum](https://bsky.app/profile/infamousquests.bsky.social/post/3mr4upnsfpc2t) (Jul 2026); still unreleased after RetroGameCon (Oct 2026) |
+> | [[TBD - Quest for Infamy - Roehm to Ruin\|Roehm to Ruin]] | Infamous Quests | 🎙️ Last Mr. Roehm voice session [booked for May 2026](https://www.patreon.com/posts/154760603); no public confirmation it was finished; developer reports [waning momentum](https://bsky.app/profile/infamousquests.bsky.social/post/3mrakewn53k2n) (Jul 2026); still unreleased after RetroGameCon (Oct 2026) |
 > | [[TBD - Order of the Thorne - Fortress of Fire\|Fortress of Fire]] | Infamous Quests | ⏸️ In limbo — [no team or budget to finish](https://www.patreon.com/posts/141274312) (Oct 2025) |
 > | [[2025 - SCP Sierra Conversion Project\|SCP Conquests of Longbow]] | DaRaSCo/kikems | 🚧 ~90% (IndieRetroNews, Jan 5, 2026); release promised "soon" (English Amiga Board, Feb 17, 2026); no release reported as of December 2026 |
 

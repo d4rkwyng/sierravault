@@ -10,7 +10,7 @@ series: King's Quest (Fan Remake)
 engine: Adventure Game Studio
 protagonist: Princess Rosella
 sierra_lineage: Fan Project
-last_updated: '2026-12-10'
+last_updated: '2026-12-29'
 description: 'King''s Quest IV Retold is a fan-made point-and-click remake of Sierra
   On-Line''s 1988 adventure game King''s Quest IV: The Perils of Rosella, made by DrSlash
   in Adventure Game Studio and released in 2021.'
@@ -18,7 +18,7 @@ tags: [2020s, adventure, king-s-quest-fan-remake, sierra]
 ---
 # King's Quest IV Retold
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -157,7 +157,7 @@ The VGA Talkie's own release notes state that, because the code was not built fo
 | VGA Talkie Basic Classic | November 29, 2025 | Windows | RAR file, no installer, no character portraits[^ref-1] |
 | VGA Talkie Basic Light | November 29, 2025 | Windows | No installer, no portraits, no speech[^ref-1] |
 
-The VGA Talkie was revised through 2026. Version 2.0 (July 13, 2026) touched up a few screens and voice lines and made the portrait frames uniform; versions 3.2 and 3.3 (October 2026) updated the closeups of Rosella and Genesta at the mirror and some forest backgrounds, and added a fifth download, the Legacy Version "WITHOUT experimental portraits". Version 4.0 (November 21, 2026) fixed closeups in the intro and outro, the Legacy Rosella portrait and the manual graphics; Jorge Pecador called it "probably the last update"[^ref-26]. In August 2026 the Legacy and Basic Complete downloads disappeared from the download server and were restored[^ref-1]. The Adventure Game Studio page lists all five download packages as last updated on November 21, 2026[^ref-1].
+The VGA Talkie was revised through 2026. Version 2.0 (July 13, 2026) touched up a few screens and voice lines and made the portrait frames uniform; versions 3.2 and 3.3 (October 2026) updated the closeups of Rosella and Genesta at the mirror and some forest backgrounds, and added a fifth download, the Legacy Version "WITHOUT experimental portraits". Version 4.1 (announced November 21, 2026, in a post last edited December 16) fixed closeups in the intro and outro, the Legacy Rosella portrait and the manual graphics; Jorge Pecador called it "probably the last update"[^ref-26]. In August 2026 the Legacy and Basic Complete downloads disappeared from the download server and were restored[^ref-1]. The Adventure Game Studio page lists all five download packages as last updated on November 21, 2026[^ref-1].
 
 ### Technical Issues
 
@@ -267,6 +267,6 @@ King's Quest IV Retold reimagines the 1988 Sierra adventure [[1988 - King's Ques
 [^ref-23]: [ScummVM Tracker – #12519: Unknown game variant for AGS (King's Quest IV: The Perils of Rosella Retold)](https://lists.scummvm.org/pipermail/scummvm-tracker/2021-May/029272.html) – May 6, 2021 report that the game was not detected
 [^ref-24]: [ScummVM Tracker – #15235 closure, July 1, 2024](https://lists.scummvm.org/pipermail/scummvm-tracker/2024-July/045912.html) – status closed, resolution fixed, component Engine: AGS, commit "AGS: Update The Shivah GOG version and KQ4 Retold"
 [^ref-25]: [Wikipedia – King's Quest fan games](https://en.wikipedia.org/wiki/King%27s_Quest_fan_games) – lists Retold as a point-and-click remake and the 2025 Magic Quest update with VGA graphics and voice acting
-[^ref-26]: [Adventure Game Studio Forums – King's Quest IV Retold (VGA + Talkie) NEW VERSION](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/) – Jorge Pecador's announcement thread opened November 29, 2025: four versions, ScummVM 2026.1.0 support, credits; later posts (page 2) on versions 2.0, 3.2/3.3 and 4.0
+[^ref-26]: [Adventure Game Studio Forums – King's Quest IV Retold (VGA + Talkie) NEW VERSION](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/) – Jorge Pecador's announcement thread opened November 29, 2025: four versions, ScummVM 2026.1.0 support, credits; later posts (page 2) on versions 2.0, 3.2/3.3 and 4.1
 [^ref-27]: [Speedrun.com API – King's Quest IV Retold records](https://www.speedrun.com/api/v1/games/k6qw4oo6/records?top=1) – top records: Any% PT8M19S, 100% PT8M52S
 [^ref-28]: [GameSpot – 15 Most Influential Games of All Time: King's Quest (Wayback)](https://web.archive.org/web/20050525124359/http://gamespot.com/gamespot/features/pc/most_influential/p13.html) – "From the fourth game, the series would go on to sell in the US between 300,000 and 400,000 copies per game in the US, according to PC Data."

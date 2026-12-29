@@ -345,7 +345,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2011** — [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]] — Last Updated: 2026-12-29
 - **2011** — [[2011 - Space Quest - Vohaul Strikes Back|Space Quest: Vohaul Strikes Back]] — Last Updated: 2026-12-05
 - **2012** — [[2012 - Space Quest - Incinerations|Space Quest: Incinerations]] — Last Updated: 2026-12-04
-- **2021** — [[2021 - King's Quest IV Retold|King's Quest IV Retold]] — Last Updated: 2026-12-10
+- **2021** — [[2021 - King's Quest IV Retold|King's Quest IV Retold]] — Last Updated: 2026-12-29
 - **2026** — [[2025 - SCP Sierra Conversion Project|SCP - Sierra Conversion Project]] — Last Updated: 2026-12-21
 - **TBA** — [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake (Infamous Adventures)]] — Last Updated: 2026-12-24
 
