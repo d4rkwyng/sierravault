@@ -2,7 +2,7 @@
 title: Casino Deluxe 2
 release_year: 1996
 developer: Impressions Games
-designer: [Glenn Oliver, Dean Lawson]
+designer: [Glenn Oliver, Dean Lawson, David Lester]
 publisher: Sierra On-Line
 genre: Casino
 platforms: [Windows 3.1, Windows 95]
@@ -22,11 +22,11 @@ tags: [1990s, casino-deluxe, sierra, simulation]
 
 ## Overview
 
-Casino Deluxe 2 is a gambling simulation game for Windows, developed by [[Impressions Games]] and published by [[Sierra On-Line]] in autumn 1996[^ref-1][^ref-24][^ref-27]. Sierra previewed it as "the upcoming Casino Deluxe II" in the Summer 1996 issue of its InterAction magazine[^ref-20], a mail-order advertisement in the November 1996 issue of Computer Games Strategy Plus listed it at $25[^ref-24], and Sierra's website offered the Windows CD at $29.95 as "available now" in December 1996[^ref-18]. Sierra Chest and PriceCharting give October 22, 1996[^ref-1][^ref-27]. The readme file on the disc is marked "Last Revised October 22, 1996", so that date may be the readme's and not the day the game went on sale[^ref-29]. Its box copy invites players to face the "intensity, allure and passion of authentic casino gambling," under the tagline "Beat the odds...to a pulp!"[^ref-2]. The sequel to [[1995 - Casino De Luxe|Casino De Luxe]] (1995), it advertises 3-D SVGA graphics and eighteen casino games[^ref-2][^ref-19].
+Casino Deluxe 2 is a gambling simulation game for Windows, developed by [[Impressions Games]] and published by [[Sierra On-Line]] in autumn 1996[^ref-1][^ref-24][^ref-27]. Sierra previewed it as "the upcoming Casino Deluxe II" in the Summer 1996 issue of its InterAction magazine[^ref-20], a mail-order advertisement in the November 1996 issue of Computer Games Strategy Plus listed it at $25[^ref-24], and Sierra's website offered the Windows CD at $29.95 as "available now" in December 1996[^ref-18]. Sierra Chest and PriceCharting give October 22, 1996, without naming a source[^ref-1][^ref-27]. The readme file on the disc is marked "Last Revised October 22, 1996", so they may have taken the readme's date[^ref-29]. Its box copy invites players to face the "intensity, allure and passion of authentic casino gambling," under the tagline "Beat the odds...to a pulp!"[^ref-2]. The sequel to [[1995 - Casino De Luxe|Casino De Luxe]] (1995), it advertises 3-D SVGA graphics and eighteen casino games[^ref-2][^ref-19].
 
-The game lets players gamble without risking real money[^ref-4]. Its headline feature is on-screen professional advice, described on the box as "like having a casino expert right by your side"[^ref-2]. A Gambling Academy offers lessons on the games and their histories[^ref-4].
+Its headline feature is on-screen professional advice, described on the box as "like having a casino expert right by your side"[^ref-2]. A Gambling Academy offers lessons on the games and their histories[^ref-29].
 
-The credits on the disc name [[David Lester]] for the concept and Glenn Oliver and Dean Lawson for the design[^ref-28]. Casino Deluxe 2 ran on Windows 3.1 and Windows 95[^ref-5][^ref-29]. Sierra's catalogue said the CD "Includes a Blackjack Internet version for head-to-head play and a free laptop version"[^ref-21]. Sierra listed it in The Game Catalogue 1996-1997[^ref-6]. Sierra's Fall 1996 catalogue shows its rating as Kids to Adults, ages 6 and up[^ref-31].
+The credits on the disc name [[David Lester]] for the concept and Glenn Oliver and Dean Lawson for the design[^ref-28]. Casino Deluxe 2 ran on Windows 3.1 and Windows 95[^ref-5][^ref-29]. Sierra's Fall 1996 Buyer's Guide shows its rating as Kids to Adults, ages 6 and up[^ref-31].
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-1]
@@ -41,19 +41,15 @@ The credits on the disc name [[David Lester]] for the concept and Glenn Oliver a
 
 ## Story Summary
 
-Casino Deluxe 2 has no narrative; it is a gambling simulation set in a 3D casino environment[^ref-4]. Players enter a lobby and take an elevator to the floor of the game they want to play, each floor accompanied by casino ambience such as the murmur of gamblers and the sound of slot machines[^ref-9].
-
-The dealers talk to the player, and advice can be requested during play[^ref-4]. Tips and strategies appear as on-screen text messages, which the product description says can be used "anytime you play games of chance - even if they're for real"[^ref-4].
-
-The Gambling Academy offers audio and visual instruction on how to play games such as red dog poker and craps, along with the history behind them[^ref-9].
+Casino Deluxe 2 has no narrative; it is a gambling simulation set in a rendered casino[^ref-32]. Players enter a lobby and take an elevator, which plays muzak, to the floor of the game they want to play. Each floor has the low murmur of gamblers, and the slot-machine floor adds the sound of the machines[^ref-9].
 
 ## Gameplay
 
 ### Interface and Controls
 
-The game is controlled with mouse and keyboard[^ref-15], and the box promises a "Player-Friendly Interface - so even beginners can start winning right away"[^ref-2]. MobyGames classifies its perspectives as first-person and top-down[^ref-2]. Players move between games via an elevator that plays muzak, with different games on different floors[^ref-9].
+The game is controlled with mouse and keyboard[^ref-15], and the box promises a "Player-Friendly Interface - so even beginners can start winning right away"[^ref-2]. MobyGames classifies its perspectives as first-person and top-down[^ref-2].
 
-Advice is available any time, "even during play," and the box calls it a "secret weapon"[^ref-2]. It appears as on-screen text messages when the player asks for help[^ref-4].
+Advice is available any time, "even during play," and the box calls it a "secret weapon"[^ref-2]. Players ask for it with a button that looks like a professor, in the upper right corner of the screen[^ref-29], and it appears as text[^ref-4]. A player whose starting money runs out has to start again[^ref-32].
 
 ### Structure and Progression
 
@@ -64,17 +60,15 @@ The game offers eighteen casino games[^ref-2]. Sierra's 1996 product page lists 
 - **Table Poker:** 5 Card Draw, 5 Card Stud, and 7 Card Stud[^ref-11] (Sierra's page calls the last "7 Card Draw"[^ref-18])
 - **Table Games:** Blackjack, Craps, Pai Gow Poker, Red Dog[^ref-11], and Roulette[^ref-18]
 
-Players choose which floor and game to visit[^ref-9].
-
 ### Puzzles and Mechanics
 
-As a gambling simulation, Casino Deluxe 2 has no traditional puzzles[^ref-4]. The Gambling Academy teaches the rules of each game, with tips and game histories[^ref-9]. Sierra's 1.01 patch notes warn that version 1.0 saved games affected by the money errors will not work with 1.01, and show that version 1.0 let players split, double down or raise without sufficient funds[^ref-13].
+As a gambling simulation, Casino Deluxe 2 has no traditional puzzles. The Gambling Academy, reached by the elevator or the Help menu, holds what the readme calls "interactive multimedia strategy supplements" on betting systems, odds, payoffs and the history of each game[^ref-29]. Old-Games.com's writer, who had not known how to play red dog poker or craps, called it their favorite part[^ref-9].
 
 ## Reception
 
 ### Contemporary Reviews
 
-The German magazine *PC Action* gave it 30% in January 1997, with 55% for graphics and 70% for sound. Christian Müller found the pictures acceptable but not up to date and the croupiers' speech clear, and summed the game up as only for extremely bored people ("Nur für ultragelangweilte Zeigenossen" [sic])[^ref-32].
+The German magazine *PC Action* gave it 30% in January 1997, with 55% for graphics and 70% for sound. Christian Müller found the pictures acceptable but not up to date and the speech of the croupiers and advisers clear. The review ends by saying that the point of such a simulation may escape some people, but that it is still better than losing real money. The line printed under the score is harsher: "Nur für ultragelangweilte Zeigenossen" [sic], roughly "only for extremely bored people"[^ref-32].
 
 MobyGames lists three more critic reviews: All Game Guide (70%), Gamecenter (70%) and an unscored one from GamePower[^ref-17].
 
@@ -84,7 +78,7 @@ Reviews of the first game are covered on [[1995 - Casino De Luxe]].
 
 ### Modern Assessment
 
-Old-Games.com's write-up calls it "a nice little game for players who enjoy gambling but don't want to use real money" and a "useful tool if you want to hit some real casinos," concluding: "Overall, this game is a must for anyone who wants a casino on their computer."[^ref-9]
+Old-Games.com's write-up calls it "a nice little game for players who enjoy gambling but don't want to use real money" and a "useful tool if you want to hit some real casinos," concluding: "Overall, this game is a must for anyone who wants a casino on their computer." Of the graphics it says that, for a 1996 release, "they could have been better"[^ref-9].
 
 **Aggregate Scores:**
 - **MobyGames:** 70% critic average (2 ratings)[^ref-17]
@@ -100,7 +94,7 @@ Sierra's Summer 1996 preview promised "eight gaming categories with 18 unique ga
 
 ### Production
 
-The box lists 3-D SVGA graphics, "movie quality music" and dealer voices as features[^ref-2][^ref-19]. The CD-ROM included a free laptop version[^ref-5][^ref-19]. The "Blackjack Internet version" in Sierra's catalogue[^ref-21] was Sierra's own [[1996 - Hoyle Blackjack|Hoyle Blackjack]], included on the same disc. It connected players to the Sierra Internet Gaming System and needed Windows 95[^ref-29][^ref-30]. The laptop version ran without sound and had to be copied from the CD to a set of floppy disks first[^ref-29]. A modern reseller's compatibility listing notes that internet play is not supported[^ref-11].
+The box lists 3-D SVGA graphics, "movie quality music" and dealer voices as features[^ref-2][^ref-19]. The CD-ROM included a free laptop version[^ref-5][^ref-19]. Sierra's Spring 1997 catalogue also promised "a Blackjack Internet version for head-to-head play"[^ref-21]. This was Sierra's own [[1996 - Hoyle Blackjack|Hoyle Blackjack]], included on the same disc. It connected players to the Sierra Internet Gaming System and needed Windows 95[^ref-29][^ref-30]. The laptop version ran without sound and had to be copied from the CD to a set of floppy disks first[^ref-29].
 
 **Development Credits:**[^ref-28]
 
@@ -117,13 +111,15 @@ The box lists 3-D SVGA graphics, "movie quality music" and dealer voices as feat
 - **Documentation and Research:** Todd Capute, Jennifer Hawthorne
 - **Quality Assurance Manager:** Steve Grammont
 - **Lead Tester:** Ken Parker
+- **Beta Testing:** Forrest Joyner, Nicholas P. Leone, Gary Kelly
+- **Additional Testing:** Edward Pugsley, Steve Grammont
 
 ### Technical Specifications
 
 **CD-ROM Version:**[^ref-15]
 - **Colors:** 256 colors[^ref-9]
 - **Media:** CD-ROM[^ref-8]
-- **Requirements:** 486DX-33 or better, Windows 3.1 or newer, 8 MB RAM, 10 MB hard-disk space, SVGA 256-color graphics, double-speed CD-ROM drive[^ref-31]
+- **Requirements:** 486DX-33 or better, Windows 3.1 or newer, 8 MB RAM, 10 MB hard-disk space, SVGA 256-color graphics, double-speed CD-ROM drive[^ref-31]; *PC Action* gives 20 MB of hard-disk space[^ref-32]
 - **Other Hardware:** VESA compatible display, mouse[^ref-15]
 - **CD Image Size:** About 159 MB (159,330,304 bytes)[^ref-8][^ref-12]
 - **Control:** Mouse, Keyboard[^ref-15]
@@ -140,7 +136,7 @@ The initial release (version 1.0) contained several bugs that were addressed in 
 - Video Poker graphical issues and payout problems[^ref-13]
 - Problems with cash totals over $40,000[^ref-13]
 
-A note from Sierra Help Pages warned: "Version 1.0 saved games WILL NOT work with version 1.01 if you have experienced any of the money errors!"[^ref-13]
+The patch notes, as reproduced on Sierra Help Pages, warned: "Version 1.0 saved games WILL NOT work with version 1.01 if you have experienced any of the money errors!"[^ref-13]
 
 The 256-color palette causes images to "wash out" momentarily when the game switches between modes, according to Old-Games.com's write-up[^ref-9]. Internet play is not supported in the reseller's modern compatibility release[^ref-11].
 
@@ -153,20 +149,18 @@ The 256-color palette causes images to "wash out" momentarily when the game swit
 
 ### Easter Eggs and Trivia
 
-- The casino's elevator plays muzak[^ref-9]
 - Sierra's Windows CD carried catalogue number 83734 and listed at $29.95[^ref-21]
-- The UPC code for the product was 020626837347[^ref-5]
-- The EAN barcode number was 0020626837347[^ref-15]
+- The product's UPC was 020626837347[^ref-5][^ref-26]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-Casino Deluxe 2 appeared in Sierra's The Game Catalogue 1996-1997[^ref-6]. No sales figures are available.
+No sales figures are available.
 
 ### Collections
 
-Casino Deluxe 2 was also included in the compilation Grand Casino Deluxe[^ref-1]. Sierra's Fall 1998 catalogue sold that set at $19.95 as "18 great games on two CDs", combining the original Casino Deluxe with the sequel[^ref-33]. In late 1997 Sierra offered it in a free-bonus Sports 3-Pack (Windows CD, \#W07354) with YOU DON'T KNOW JACK Sports and 3D Ultra Pinball, promising "blackjack, roulette, slots and more!"[^ref-22] Sierra's Spring 1997 "Buy 1 Get 1 Free" offer also listed it (Win CD #83734) among the games that could be chosen as the free bonus[^ref-21].
+Casino Deluxe 2 was also included in the compilation Grand Casino Deluxe[^ref-1]. Sierra's Fall 1998 Buyer's Guide sold that set at $19.95 as "18 great games on two CDs", combining the original Casino Deluxe with the sequel[^ref-33]. In late 1997 Sierra offered it in a free-bonus Sports 3-Pack (Windows CD, \#W07354) with YOU DON'T KNOW JACK Sports and 3D Ultra Pinball, promising "blackjack, roulette, slots and more!"[^ref-22] Sierra's Spring 1997 "Buy 1 Get 1 Free" offer also listed it (Win CD #83734) among the games that could be chosen as the free bonus[^ref-21].
 
 ### Preservation
 
@@ -179,7 +173,7 @@ The game has been preserved through Internet Archive uploads, all of the same di
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on major digital storefronts
+- Not sold on GOG or Steam as of December 2026
 
 **Download / Preservation**
 - [Internet Archive - Casino Deluxe 2](https://archive.org/details/casino-deluxe-2)[^ref-12]
@@ -206,7 +200,7 @@ The game has been preserved through Internet Archive uploads, all of the same di
 
 ## References
 
-[^ref-1]: [Sierra Chest – Casino Deluxe 2](https://sierrachest.com/index.php?a=games&id=401&fld=general) – current entry gives release date October 22, 1996 (a 2019 snapshot gave only 1996), developer Impressions Games, IBM PC platform, engine "Unknown/unnamed", Casino Deluxe series, included in Grand Casino Deluxe
+[^ref-1]: [Sierra Chest – Casino Deluxe 2](https://sierrachest.com/index.php?a=games&id=401&fld=general) – current entry gives release date October 22, 1996, developer Impressions Games, IBM PC platform, engine "Unknown/unnamed", Casino Deluxe series, included in Grand Casino Deluxe
 [^ref-2]: [MobyGames – Casino Deluxe 2](https://www.mobygames.com/game/157317/casino-deluxe-2/) – back-of-box text, features, 3-D SVGA graphics, 1st-person/top-down perspectives, developer Impressions, publisher Sierra On-Line, previous: Casino De Luxe
 [^ref-4]: [eBay Product Page](https://www.ebay.com/p/53914700) – 3D environment, 18 games, no real money, dealer communication, advice system, Gambling Academy feature
 [^ref-5]: [Amazon – Casino Deluxe 2](https://www.amazon.com/Casino-Deluxe-Cd-rom-Version-Internet/dp/B00ENQAV8I) – Windows 3.1/95 platforms, laptop version, UPC 020626837347
@@ -232,7 +226,7 @@ The game has been preserved through Internet Archive uploads, all of the same di
 [^ref-28]: [Casino Deluxe 2 disc, INTRO.TXT (Internet Archive)](https://archive.org/download/casino-deluxe-2/Casino%20Deluxe%202.iso/INTRO.TXT) – the script for the game's credits screens
 [^ref-29]: [Casino Deluxe 2 disc, README.TXT (Internet Archive)](https://archive.org/download/casino-deluxe-2/Casino%20Deluxe%202.iso/README.TXT) – "Last Revised October 22, 1996"; Hoyle Blackjack on the disc; laptop installation without sound
 [^ref-30]: [Casino Deluxe 2 disc, INTERNET/README.WRI (Internet Archive)](https://archive.org/download/casino-deluxe-2/Casino%20Deluxe%202.iso/INTERNET/README.WRI) – Hoyle Blackjack network play over the Sierra Internet Gaming System; Windows 95 only
-[^ref-31]: [Sierra Buyer's Guides (Internet Archive collection)](https://archive.org/details/RetroGamingProductCatalogs) – Fall 1996 issue: Casino Deluxe 2, $29.95, system requirements, "kids to adults ages 6+"
+[^ref-31]: [Sierra Buyer's Guide, Fall 1996 (Internet Archive)](https://archive.org/details/RetroGamingProductCatalogs/Sierra%20Buyer%27s%20Guide%20%28Fall%201996%29/page/n2/mode/1up) – Casino Deluxe 2, $29.95, system requirements, "kids to adults ages 6+"
 [^ref-32]: [PC Action (Germany), January 1997, p. 85 (Internet Archive)](https://archive.org/details/pc-action-1997-01) – Christian Müller review: 30%, graphics 55%, sound 70%
-[^ref-33]: [Sierra Buyer's Guides (Internet Archive collection)](https://archive.org/details/RetroGamingProductCatalogs) – Fall 1998 issue: Grand Casino Deluxe, #70588, $19.95
+[^ref-33]: [Sierra Buyer's Guide, Fall 1998, p. 31 (Internet Archive)](https://archive.org/details/RetroGamingProductCatalogs/Sierra%20Buyer%27s%20Guide%20%28Fall%201998%29/page/n30/mode/1up) – Grand Casino Deluxe, #70588, $19.95
 [^ref-34]: [MobyGames – Casino De Luxe](https://www.mobygames.com/game/1145/casino-de-luxe/) – credits of the first game

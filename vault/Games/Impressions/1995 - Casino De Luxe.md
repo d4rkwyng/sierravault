@@ -273,4 +273,4 @@ Casino De Luxe was a departure for Impressions, a studio better known for strate
 [^ref-37]: [Casino De Luxe disc – third credits screen (Internet Archive)](https://archive.org/download/casino-de-luxe/Casino%20De%20Luxe%20%281995%29%28Sierra%29.iso/HD%2FLBMS%2FCRED3F.LBM)
 [^ref-38]: [Redump – Casino De Luxe: Las Vegas](http://redump.org/disc/43435/) – Germany, "Game-Pack"; volume created January 23, 1997; "Game is english, help files are German only"
 [^ref-39]: [Redump – Casino De Luxe, version 1.01](http://redump.org/disc/59030/) – US, "Rerelease"; volume created August 5, 1998; playable demos
-[^ref-40]: [Sierra Buyer's Guides (Internet Archive collection)](https://archive.org/details/RetroGamingProductCatalogs) – Fall 1998 issue: Grand Casino Deluxe, "18 great games on two CDs", #70588, $19.95
+[^ref-40]: [Sierra Buyer's Guide, Fall 1998, p. 31 (Internet Archive)](https://archive.org/details/RetroGamingProductCatalogs/Sierra%20Buyer%27s%20Guide%20%28Fall%201998%29/page/n30/mode/1up) – Grand Casino Deluxe, "18 great games on two CDs", #70588, $19.95
