@@ -10,7 +10,7 @@ series: Casino Deluxe
 engine: Unknown
 protagonist: N/A (Player)
 sierra_lineage: Sierra Label (Impressions)
-last_updated: '2026-12-27'
+last_updated: '2026-12-29'
 description: Casino De Luxe is a casino gambling simulation game developed and published
   by Impressions Games in 1995 for Windows 3.x. Conceived by Impressions founder David
   Lester, it collects seven casino games in a single SVGA virtual casino.
@@ -18,7 +18,7 @@ tags: [1990s, casino-deluxe, impressions, sierra]
 ---
 # Casino De Luxe
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -176,7 +176,7 @@ Reviewers singled out the presentation. PC Gamer noted that the games were "lovi
 | Sierra-branded editions | Late 1995–1996 | Windows 3.x | Sierra listed as publisher in France (Joystick, Nov 1995) and Germany (PC Joker, Apr 1996); in Sierra's Spring 1996 catalog[^ref-17][^ref-19][^ref-16] |
 | *Casino De Luxe: Las Vegas* | 1997 | Windows | German "Game-Pack" edition; disc dated January 23, 1997. The game is in English, the help files in German[^ref-38] |
 | 1.01 | 1998 | Windows | US re-release; disc dated August 5, 1998. Includes demos of *Civil War Generals II*, *Lords of Magic* and *Caesar II*[^ref-39] |
-| Grand Casino Deluxe | Unknown | Compilation | Listed by Sierra Chest among the compilations that include the game[^ref-7] |
+| Grand Casino Deluxe | By fall 1998 | Compilation | Two-CD set with [[1996 - Casino Deluxe 2\|Casino Deluxe 2]], $19.95 in Sierra's Fall 1998 catalogue[^ref-7][^ref-40] |
 | Best of Sierra Nr. 7 | July/August 1998 | Windows | Included in compilation alongside 3-D Ultra Pinball[^ref-2][^ref-13] |
 
 ### Technical Issues
@@ -273,3 +273,4 @@ Casino De Luxe was a departure for Impressions, a studio better known for strate
 [^ref-37]: [Casino De Luxe disc – third credits screen (Internet Archive)](https://archive.org/download/casino-de-luxe/Casino%20De%20Luxe%20%281995%29%28Sierra%29.iso/HD%2FLBMS%2FCRED3F.LBM)
 [^ref-38]: [Redump – Casino De Luxe: Las Vegas](http://redump.org/disc/43435/) – Germany, "Game-Pack"; volume created January 23, 1997; "Game is english, help files are German only"
 [^ref-39]: [Redump – Casino De Luxe, version 1.01](http://redump.org/disc/59030/) – US, "Rerelease"; volume created August 5, 1998; playable demos
+[^ref-40]: [Sierra Buyer's Guides (Internet Archive collection)](https://archive.org/details/RetroGamingProductCatalogs) – Fall 1998 issue: Grand Casino Deluxe, "18 great games on two CDs", #70588, $19.95

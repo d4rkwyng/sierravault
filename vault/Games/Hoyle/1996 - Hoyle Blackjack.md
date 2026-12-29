@@ -144,7 +144,7 @@ SierraChest's tech-support page explains how to fix an "Unexpected DOS error: 21
 
 ### Collections
 
-MobyGames lists Hoyle Blackjack in the On-Line Games Collection Series, a 1997 set of Sierra games with online play[^ref-44]. Sierra Chest's entry for the game adds the note "On-line play only"[^ref-33].
+MobyGames lists Hoyle Blackjack in the On-Line Games Collection Series, a 1997 set of Sierra games with online play[^ref-44]. Sierra Chest's entry for the game adds the note "On-line play only"[^ref-33]. Hoyle Blackjack was also included on the disc of [[1996 - Casino Deluxe 2|Casino Deluxe 2]] so that its owners could play blackjack over the Internet[^ref-45].
 
 ### Preservation and Availability
 
@@ -239,3 +239,4 @@ The Internet Archive holds a community upload titled "Hoyle Classic Blackjack (1
 [^ref-42]: [Sierra Internet Gaming System – Downloads (archived February 1997)](http://web.archive.org/web/19970205130927/http://smc.sierra.com:80/download.htm) - "small downloads of the full product" for Windows 95
 [^ref-43]: [Game Revolution – Hoyle Blackjack & Solitaire Review (archived June 1997)](http://web.archive.org/web/19970606091339/http://www.game-revolution.com:80/games/pc/hoyle.htm) - "Dr. Moo", Report Card B
 [^ref-44]: [MobyGames – On-Line Games Collection Series (1997)](https://www.mobygames.com/game/214954/on-line-games-collection-series/) - contents list, including Hoyle Blackjack
+[^ref-45]: [Casino Deluxe 2 disc, README.TXT (Internet Archive)](https://archive.org/download/casino-deluxe-2/Casino%20Deluxe%202.iso/README.TXT) – "The enclosed game disc also includes Hoyle ® Blackjack, which supports multiplayer internet play"
