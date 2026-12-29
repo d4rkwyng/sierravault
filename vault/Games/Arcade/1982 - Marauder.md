@@ -10,39 +10,37 @@ series: None
 engine: Not documented
 protagonist: The Marauder
 sierra_lineage: Core Sierra
-last_updated: '2026-12-27'
+last_updated: '2026-12-29'
 description: '*Marauder* is a top-down arcade shooter developed by On-Line Systems
   and released in 1982 for the Apple II, Atari 2600, and Atari 8-bit computers. Designed by Eric Hammond and Rorke Weigandt, it pairs a rocket-shooter stage with a Berzerk-style robot maze.'
 tags: [1980s, shooter, sierra]
 ---
 # Marauder
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
 *Marauder* is a top-down arcade shooter developed by [[On-Line Systems]] and released in 1982 for the Apple II, Atari 2600, and Atari 8-bit computers[^ref-3][^ref-5][^ref-12]. Designed by Eric Hammond and Rorke Weigandt[^ref-17][^ref-23], the game draws heavy inspiration from Stern's *Berzerk*, placing players in the role of an intruder who must navigate robot-infested mazes to destroy an alien power center[^ref-3][^ref-15]. The Atari 2600 version was published by Tigervision, after Tiger Electronics approached On-Line Systems in 1982 with a proposal to convert some of its computer games for the Atari 2600[^ref-3].
 
-The game occupies an interesting position in Sierra's early history, releasing the same year that On-Line Systems formally renamed itself to Sierra On-Line[^ref-3][^ref-7]. While never achieving the commercial success or critical acclaim of the company's adventure titles, *Marauder* represents Sierra's attempts to diversify into the action game market during the golden age of arcade gaming[^ref-3]. According to Retro365, weeks before release a copy was given to a joystick manufacturer to use at a tradeshow, and days later copies showed up on pirate boards[^ref-3].
-
-The Apple II version spent three months on *Softalk*'s Top Thirty in 1982, entering at number 12[^ref-28][^ref-29], though Retro365 says it "only saw modest success"[^ref-3]. Some retro gaming enthusiasts call the cartridge an underrated title in the Atari 2600 library[^ref-8]. Collectors value the Tigervision cartridge highly; as of 2019, loose copies were listed on eBay for $55-130 and boxed copies had sold for $70-400[^ref-9].
+The Apple II version spent three months on *Softalk*'s Top Thirty in 1982, entering at number 12[^ref-28][^ref-29], though Retro365 says it "only saw modest success"[^ref-3]. Adam Trionfo of Orphaned Computers & Game Systems calls the Atari 2600 cartridge one of that console's most underrated games[^ref-8].
 
 > [!info]- Game Info
 > **Developer:** [[On-Line Systems]][^ref-1]
 > **Designer:** Eric Hammond, Rorke Weigandt[^ref-3][^ref-12]
 > **Publisher:** On-Line Systems, Tigervision, SierraVision[^ref-1][^ref-5]
-> **Engine:** Not documented (Hammond was a self-taught 6502 assembly programmer)[^ref-3]
+> **Engine:** Not documented (6502 assembly language)[^ref-3]
 > **Platforms:** Apple II, Atari 2600, Atari 8-bit[^ref-1][^ref-5][^ref-12]
-> **Release Year:** 1982 (first published April 15, 1982, per copyright registration)[^ref-30]
+> **Release Year:** 1982 (copyright registration gives April 15[^ref-30]; advertised in March[^ref-36])
 > **Series:** None
 > **Protagonist:** The Marauder
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-The narrative premise of *Marauder* is straightforward science fiction action fare typical of early 1980s arcade games. The player takes on the role of an unnamed space operative who has landed on an alien planet and successfully infiltrated an enemy base defended by armed attack robots[^ref-5]. The mission objective is simple but deadly: navigate through the hostile facility to locate and destroy the power center of the enemy's weapon system[^ref-5].
+In the Atari 2600 manual the player is the attacker: "You've landed on an alien planet and penetrated the enemy base defended by armed attack robots." The goal is to find and destroy the power center of the enemy's weapon system[^ref-5][^ref-8].
 
-According to the game's manual, robots pursue the player through halls and corridors, from room to room, as their sensors detect intrusion into their territory[^ref-8]. The aliens fire from all corners as the player desperately seeks the power center while defending against the robotic onslaught[^ref-8]. The box description dramatically proclaims: "Alien robots have invaded! You must make your way to safety and recapture the cosmic treasure. Maneuver your way through six different mazes. Watch out for the alien robots hidden throughout the mazes. Shoot them or they will shoot you. Time is against you. The ultimate experience in alien invasion on Tigervision"[^ref-4][^ref-8].
+According to the game's manual, robots pursue the player through halls and corridors, from room to room, as their sensors detect intrusion into their territory[^ref-8]. The aliens fire from all corners as the player desperately seeks the power center while defending against the robotic onslaught[^ref-8]. The box tells a different story, with the robots as the invaders: "Alien robots have invaded! You must make your way to safety and recapture the cosmic treasure. Maneuver your way through six different mazes. Watch out for the alien robots hidden throughout the mazes. Shoot them or they will shoot you. Time is against you. The ultimate experience in alien invasion on Tigervision"[^ref-4][^ref-8].
 
 On the Atari 2600, destroying the power center starts the game anew on a harder difficulty level[^ref-5][^ref-15]. In the Apple II original it sets off a countdown: *Microcomputing* explained that "you have 2000 time units to get your little body back to your ship and leave the planet"[^ref-31].
 
@@ -50,11 +48,11 @@ On the Atari 2600, destroying the power center starts the game anew on a harder 
 
 ### Interface and Controls
 
-The Atari 2600 version is played with a digital joystick; the Apple II original accepted either keyboard or joystick[^ref-17][^ref-31]. The game uses a top-down perspective with a fixed flip-screen visual presentation[^ref-5]. Players control a small character sprite navigating through maze-like rooms while shooting at enemy robots. According to the manual, the Marauder can move in eight directions (up, down, left, right and diagonally) and fires a bullet in the direction he is facing[^ref-14].
+The Atari 2600 version is played with a digital joystick; the Apple II original accepted either keyboard or joystick[^ref-17][^ref-31]. The game uses a top-down perspective with a fixed flip-screen visual presentation[^ref-5]. According to the manual, the Marauder can move in eight directions (up, down, left, right and diagonally) and fires a bullet in the direction he is facing[^ref-14].
 
 ### Structure and Progression
 
-The Atari 2600 version consists of six distinct screens arranged in a 2x3 grid that players must navigate to locate and destroy the power center[^ref-8][^ref-9]. Unlike *Berzerk*, where all enemies are visible immediately upon entering a screen, *Marauder* features a more sophisticated enemy visibility system where robots only appear on screen when they enter the player's line of sight[^ref-11][^ref-15]. This was considered an advanced feature for the time[^ref-11].
+The Atari 2600 version consists of six distinct screens arranged in a 2x3 grid that players must navigate to locate and destroy the power center[^ref-8][^ref-9]. Unlike *Berzerk*, where all enemies are visible immediately upon entering a screen, *Marauder* features a more sophisticated enemy visibility system where robots only appear on screen when they enter the player's line of sight[^ref-11][^ref-15]. 
 
 The game features randomized room arrangement and starting positions, adding replay variety[^ref-9]. On the Atari 2600, each cleared round escalates the difficulty (these are 2600 rounds, not the two gameplay phases of the Apple II and Atari 8-bit versions):
 
@@ -69,7 +67,7 @@ Destroyed robots generally stay dead, allowing players to systematically clear r
 
 The primary mechanical challenge involves navigating the maze structure while managing encounters with robot enemies. Players can move freely between rooms to strategically approach the power center[^ref-9]. In the Atari 2600 version, a power-up called "magic armor" provides temporary invulnerability[^ref-5][^ref-11]; the Apple II manual does not mention it[^ref-22].
 
-The Apple II and Atari 8-bit versions feature a two-phase gameplay structure that was condensed to a single phase for the Atari 2600 version due to memory limitations[^ref-3][^ref-6]. The Apple II manual says the first two levels "can be played either separately or simultaneously"; its main menu offers "Play level one only", "Play level two only" and "Play levels one and two", plus an option to enter a starting skill level, and it states that the game "offers 16 skill levels"[^ref-22]. In that version's Level I the player pilots a ship against an alien planet's defenses, and a boost button has a "four second interval" between uses[^ref-22]. *Softline*'s 1982 review of the Apple II original notes that players could choose to play the first part or the second part exclusively, or the full game[^ref-16]. This removed first phase represents significant cut content from the console port[^ref-3].
+The Apple II and Atari 8-bit versions feature a two-phase gameplay structure that was condensed to a single phase for the Atari 2600 version due to memory limitations[^ref-3][^ref-6]. The Apple II manual says the first two levels "can be played either separately or simultaneously"; its main menu offers "Play level one only", "Play level two only" and "Play levels one and two", plus an option to enter a starting skill level, and it states that the game "offers 16 skill levels"[^ref-22]. In that version's Level I the player pilots a ship against an alien planet's defenses, and a boost button has a "four second interval" between uses[^ref-22]. *Softline*'s 1982 review of the Apple II original notes that players could choose to play the first part or the second part exclusively, or the full game[^ref-16].
 
 ## Reception
 
@@ -93,16 +91,16 @@ The only online review that Orphaned Games could find (in 2011) was negative: Th
 
 ### Modern Assessment
 
-Modern retrospectives have been kinder to *Marauder*, with several reviewers highlighting its underappreciated qualities. The Video Game Critic revised their assessment to a **C+** in November 2016, noting: "Marauder may be a Berzerk clone but there's more than enough innovative elements to set it apart"[^ref-11]. The reviewer specifically praised the line-of-sight enemy visibility system as "a pretty advanced feature"[^ref-11].
+The Video Game Critic revised their assessment to a **C+** in November 2016, noting: "Marauder may be a Berzerk clone but there's more than enough innovative elements to set it apart"[^ref-11]. The reviewer specifically praised the line-of-sight enemy visibility system as "a pretty advanced feature"[^ref-11].
 
-Adam Trionfo of Orphaned Computers & Game Systems declared: "Without doubt, this is easily one of the most underrated games in the Atari 2600 collection"[^ref-8]. His co-reviewer Chris Federico concurred, calling it "an extremely well-made Atari VCS game, and certainly one of TigerVision's best"[^ref-8].
+Adam Trionfo of Orphaned Computers & Game Systems declared: "Without doubt, this is easily one of the most underrated games in the Atari 2600 collection", though "not without fault"[^ref-8]. Co-reviewer Chris Federico was more reserved, wishing for more than six rooms and finding "the enjoyment is reduced by the ease of prime-target location", but concluded: "limited area notwithstanding, Marauder is an extremely well-made Atari VCS game, and certainly one of TigerVision's best"[^ref-8].
 
 The Doctor Spuds review blog offered a more tempered assessment, rating it as "thoroughly 'MEH'" and concluding "Straight to the Collector's Zone for Marauder, the game simply doesn't justify the price"[^ref-9]. The reviewer noted that "this entire game is made up of six screens and six different flavors of blob"[^ref-9].
 
 **Aggregate Scores:**
 - **MobyGames Critics Score:** 57% (based on 6 ratings)[^ref-5]
 - **MobyGames Player Score:** 3.0/5.0 (based on 7 ratings)[^ref-5]
-- **Glitchwave:** 2.33/5.0 (3 ratings, as of October 2026)[^ref-1]
+- **Glitchwave:** 2.33/5.0 (3 ratings, as of December 2026)[^ref-1]
 - **GameFAQs:** "Good" (based on 13 user ratings)[^ref-4]
 - **IGN:** Not Rated[^ref-6]
 
@@ -110,17 +108,17 @@ The Doctor Spuds review blog offered a more tempered assessment, rating it as "t
 
 ### Origins
 
-*Marauder* was created by Eric Hammond and Rorke Weigandt on Weigandt's Apple II computer, and was then picked up by On-Line Systems, which published it for the Apple II in 1982[^ref-3]. Retro365 calls it Hammond and Weigandt's first game[^ref-3]; the same article notes that when Hammond wrote *One-on-One* for Electronic Arts in 1983, he had only a year of experience and two simple commercial releases behind him[^ref-3]. Hammond was self-taught, having learned both BASIC and 6502 Assembly Language independently before contributing to this project[^ref-3]. After *Marauder* he spent eight weeks creating *Maze Craze Construction Set*, a *Pac-Man*-style game with a construction set for players, enemies and mazes, which Data Trek, Inc. published for the Apple II in 1983; he joined Lucasfilm Games in 1989 to work on sound effects and music[^ref-3].
+*Marauder* was created by Eric Hammond and Rorke Weigandt on Weigandt's Apple II computer, and was then picked up by On-Line Systems, which published it for the Apple II in 1982[^ref-3]. *Softline* called it Hammond's first published program and said the pair had begun by writing a game in BASIC and trying to convert it to machine language[^ref-35]. Retro365 notes that when Hammond wrote *One-on-One* for Electronic Arts in 1983, he had only a year of experience and two simple commercial releases behind him[^ref-3]. Hammond learned BASIC on the Apple II in a few days and was self-taught in 6502 assembly language[^ref-3]. After *Marauder* he spent eight weeks creating *Maze Craze Construction Set*, a *Pac-Man*-style game with a construction set for players, enemies and mazes, which Data Trek, Inc. published for the Apple II in 1983; he joined Lucasfilm Games in 1989 to work on sound effects and music[^ref-3].
 
-The creative inspiration for *Marauder* drew directly from the most successful arcade games of the era. Retro365 describes the original game's first part as a hybrid of *Space Invaders* and *Missile Command*, and its second part as a variation of *Berzerk*[^ref-3]. Kotaku's game summary calls *Marauder* "a Berzerk-clone with some minor alterations"[^ref-15].
+Retro365 describes the original game's first part as a hybrid of *Space Invaders* and *Missile Command*, and its second part as a variation of *Berzerk*[^ref-3]. Kotaku's game summary calls *Marauder* "a Berzerk-clone with some minor alterations"[^ref-15].
 
 In a Backerkit discussion of NBC Magazine footage of Sierra On-Line from autumn 1982, researcher Lance Ewing identifies Eric Hammond, "Co-author of Marauder", among those on screen[^ref-2].
 
 ### Production
 
-The original Apple II version utilized most of the platform's 48KB of memory to accommodate the full two-phase gameplay experience[^ref-3]. When the game was ported to the Atari 400/800 computers, Hammond told *Softline* in 1984 that "when we rewrote it for the Atari, it took only 20K", and said of the original's code, "I'm surprised the game worked, it was so badly written"[^ref-35]. Retro365 repeats the 20 KB figure[^ref-3]. Other period sources give different figures. *Electronic Fun*'s July 1983 review says the two games "together they take up only 32K of memory"[^ref-19], while Sierra's own advertisement in *Computer Gaming World* (March-April 1983) lists the game as available for "Apple II/II+ (48K) and Atari 400/800 (40K)"[^ref-20]. The three figures do not agree.
+The original Apple II version utilized most of the platform's 48KB of memory to accommodate the full two-phase gameplay experience[^ref-3]. When the game was ported to the Atari 400/800 computers, Hammond told *Softline* in 1984 that "when we rewrote it for the Atari, it took only 20K", and said of the original's code, "I'm surprised the game worked, it was so badly written"[^ref-35]. Retro365 repeats the 20 KB figure[^ref-3]. Other period sources give different figures. *Electronic Fun*'s July 1983 review says the two games "together they take up only 32K of memory"[^ref-19], while Sierra's own advertisement in *Computer Gaming World* (March-April 1983) lists the game as available for "Apple II/II+ (48K) and Atari 400/800 (40K)"[^ref-20]. The figures may not measure the same thing: Hammond was describing the program's size, while the advertisement gives the computer memory required.
 
-The Atari 2600 version presented the greatest technical challenge, as the console featured only 128 bytes of internal memory and this cartridge held 4KB of data[^ref-3][^ref-13]. This severe constraint necessitated removing the first phase entirely, resulting in a version that contains only the second part of the original game[^ref-3].
+The Atari 2600 has only 128 bytes of internal memory, and this cartridge held 4KB of data[^ref-3][^ref-13]. The port kept only the second part of the original game (see Cut Content)[^ref-3].
 
 **Development Credits:**[^ref-3][^ref-5][^ref-12]
 - **Apple II (MobyGames credits):** Eric Hammond (programmer), Rorke Weigandt (designer); the Apple II manual and Woz-a-Day item credit both authors jointly[^ref-22][^ref-23]
@@ -129,9 +127,7 @@ The Atari 2600 version presented the greatest technical challenge, as the consol
 
 ### Technical Achievements
 
-The most notable technical innovation in *Marauder* was its line-of-sight enemy visibility system[^ref-11][^ref-15]. Rather than displaying all enemies immediately when entering a room (as in *Berzerk*), robots only appear when they fall within the player's field of view[^ref-15]. This created a more suspenseful gameplay experience and was considered technically impressive for the era[^ref-11]. The feature was not new to the Atari 2600 port: the Apple II manual says "you will not be able to see the robots until they are within your field of vision"[^ref-22], and *Softalk* and *Creative Computing* described it for the Apple II original in 1982-83[^ref-17][^ref-18].
-
-The game also managed to implement room persistence within the constraints of the Atari 2600 hardware, allowing destroyed robots to remain eliminated rather than respawning, except in the power center room[^ref-9][^ref-14].
+The Video Game Critic called the line-of-sight robots "a pretty advanced feature" for the Atari 2600[^ref-11]. The idea was not new to that port: the Apple II manual says "you will not be able to see the robots until they are within your field of vision"[^ref-22], and *Softalk* and *Creative Computing* described it for the Apple II original in 1982-83[^ref-17][^ref-18].
 
 ### Technical Specifications
 
@@ -158,37 +154,34 @@ The game also managed to implement room persistence within the constraints of th
 
 ### Cut Content
 
-The Atari 2600 version represents the most significant content reduction in the game's release history. Due to the platform's severe memory limitations, the entire first phase of gameplay present in the Apple II and Atari 8-bit versions was removed[^ref-3][^ref-6]. This effectively made the console version a condensed experience compared to its computer counterparts.
+The Atari 2600 version drops the whole first phase of the Apple II and Atari 8-bit versions because of the console's memory limits[^ref-3][^ref-6].
 
 ### Version History
 
 | Version | Date | Platform | Publisher | Notes |
 |---------|------|----------|-----------|-------|
-| 1.0 | April 15, 1982[^ref-30] | Apple II | On-Line Systems | Original release with two parts; $34.95[^ref-3][^ref-12][^ref-17] |
-| 1.0 | 1982 | Atari 2600 | Tigervision | Single phase only, 4KB[^ref-3][^ref-6] |
+| - | April 15, 1982 (registered date)[^ref-30] | Apple II | On-Line Systems | Original release with two parts; $34.95[^ref-3][^ref-12][^ref-17] |
+| - | 1982 | Atari 2600 | Tigervision | Single phase only, 4KB[^ref-3][^ref-6] |
 | - | Late 1982 | Atari 8-bit (400/800) | SierraVision (Sierra On-Line) | Rewritten by Hammond and Weigandt; memory figures vary by source (see Production)[^ref-3][^ref-12][^ref-26] |
 | - | Late 1982 | Apple II | SierraVision (Sierra On-Line) | Rerelease alongside the Atari 400/800 version[^ref-3] |
 
-The copyright registration does not name a platform, but the Apple II version came first; dealer Calsoft was already listing it at $34.95 in *Softline*'s March 1982 issue[^ref-36]. Glitchwave lists the Apple II release as 1981[^ref-1], but Retro365 and MobyGames both give 1982[^ref-3][^ref-12]. MobyGames' later *Marauder* entries (1988, for Commodore 64, ZX Spectrum and Amstrad CPC, and 2009, for Windows) are unrelated games that share the title.
+The copyright registration does not name a platform, but the Apple II version came first. Its April 15 date may be late: dealer Calsoft was already listing the game at $34.95 in *Softline*'s March 1982 issue[^ref-36]. Glitchwave lists the Apple II release as 1981[^ref-1], but Retro365 and MobyGames both give 1982[^ref-3][^ref-12]. MobyGames' later *Marauder* entries (1988, for Commodore 64, ZX Spectrum and Amstrad CPC, and 2009, for Windows) are unrelated games that share the title.
 
 ### Technical Issues
 
 Several bugs and design issues have been documented in the Atari 2600 version:
 
-- **Spawn Point Issues:** Upon respawning, players are sometimes placed directly in front of converging robots, leading to unavoidable deaths[^ref-8][^ref-11]
+- **Spawn Point Issues:** Upon respawning, players are sometimes placed directly in front of converging robots, leading to what The Video Game Critic calls "cheap deaths"[^ref-11]. Orphaned Games says ducking into the room to the right avoids this[^ref-8]
 - **Wall Clipping:** Robots and magic armor power-ups can occasionally appear inside walls when entering rooms[^ref-8][^ref-9]
 - **Robot Pathfinding:** Orphaned Games says robots cannot normally walk through walls, but one that appears inside a wall can walk through the rest of it, which lets it exit the wall and then proceed normally[^ref-8]
-- **Starting Position Variance:** The random room generation sometimes places the player in the power cell room first, making for extremely easy rounds[^ref-11]
+- **Starting Position Variance:** The random room generation sometimes places the player in the power center room first. The Video Game Critic says this makes for "a really easy round"[^ref-11], but Orphaned Games calls it the best-guarded room, where the player often dies quickly[^ref-8]
 
 ### Easter Eggs and Trivia
 
-Several hidden mechanics and interesting facts about *Marauder* have been documented:
-
 - **Deadly Last Shots:** Players can fire bullets and destroy the power center even after their character has died, allowing for posthumous victory[^ref-8]
-- **Robot Collision:** Walking directly through robots allows players to avoid their shots, exploiting collision detection quirks[^ref-8]
+- **Robot Collision:** The player can walk through robots, and a robot being walked over cannot kill the player with its shot, though other robots still can[^ref-8]
 - **Friendly Fire:** Robot shots can inadvertently destroy other robots, creating tactical opportunities[^ref-8]
 - **Musical Recycling:** The Doctor Spuds reviewer believes, with a "correct me if I'm wrong", that the game shares its entire musical lineup with *Custer's Revenge*, another 1982 Atari 2600 title[^ref-9]
-- **Piracy Origins:** Weeks before release, a copy was given to a joystick manufacturer for a tradeshow; days later, copies showed up on pirate boards[^ref-3]
 - **Company Transition:** *Marauder* released the same year On-Line Systems officially became Sierra On-Line[^ref-3][^ref-7]
 
 The game's wrap-around box art depicts robots chasing the titular marauder through the facility[^ref-8]. Orphaned Games notes that Tigervision has only two other space-related Atari 2600 games, *Espial* and *Threshold*[^ref-8].
@@ -197,9 +190,9 @@ The game's wrap-around box art depicts robots chasing the titular marauder throu
 
 ### Sales and Commercial Impact
 
-Retro365 says *Marauder* "only saw modest success"[^ref-3]. Retro365 attributes this partly to piracy: the game was "widely pirated from the get-go", after a pre-release copy lent to a joystick manufacturer for a tradeshow reached pirate boards within days[^ref-3]. As one retrospective noted: "The shelf life of games in the early '80s was merely a few weeks, that was all it took before the copy protection was cracked and piracy took over"[^ref-3].
+Retro365 says *Marauder* "only saw modest success"[^ref-3]. Retro365 attributes this partly to piracy: the game was "widely pirated from the get-go", after a pre-release copy lent to a joystick manufacturer for a tradeshow reached pirate boards within days[^ref-3].
 
-*Marauder* nevertheless sold well enough to chart. *Softalk*'s Top Thirty, drawn from a poll of Apple-franchised retail stores, placed it at number 12 for June 1982, its first month[^ref-28]; it was 30th for July and tied for 27th in August[^ref-29]. The September column, covering July, said of Sierra On-Line (then On-Line Systems) that "Cannonball Blitz and Marauder joined Screen Writer on the Top Thirty"[^ref-17].
+*Marauder* nevertheless sold well enough to chart. *Softalk*'s Top Thirty, drawn from a poll of Apple-franchised retail stores, placed it at number 12 for June 1982, its first month[^ref-28]; it was 30th for July and tied for 27th in August[^ref-29]. The September column, covering July, said of Sierra On-Line (then On-Line Systems) that "Cannonball Blitz and Marauder joined Screen Writer on the Top Thirty"[^ref-17], although *Marauder* had already charted in June[^ref-28].
 
 In late 1982 the Atari 400/800 version was released under Sierra's new SierraVision action label, alongside a rerelease of the Apple II version[^ref-3]. A year later, after the North American video game market crash, the SierraVision label was dropped for good[^ref-3].
 
@@ -211,6 +204,7 @@ The Tigervision Atari 2600 cartridge has become a sought-after collectible:
 
 - **Loose Cartridges:** $55-130 on eBay (listings as of 2019)[^ref-9]
 - **Boxed Copies:** $70-400 in historical sales (as of 2019)[^ref-9]
+- **December 2026:** PriceCharting values a loose cartridge at $57.48 and a complete copy at $292.30[^ref-39]
 
 The Doctor Spuds blog notes that "since this is a Tigervision game the prices are going to be a bit ludicrous"[^ref-9].
 
@@ -222,16 +216,14 @@ The Doctor Spuds blog notes that "since this is a Tigervision game the prices ar
 
 ### Critical Perspective
 
-*Marauder* occupies a curious position in Sierra's history as one of their early action game experiments before the company fully committed to the adventure genre that would define their legacy. While games like *Mystery House* and *Wizard and the Princess* were establishing Sierra as adventure game pioneers, titles like *Marauder* represented attempts to capture the arcade action market that dominated early 1980s gaming[^ref-3].
+The game's reception arc—from mixed to good reviews in 1982-83, through a dismissive 2002 online review, to modern reappraisal—differs by version. *Softline* judged the Apple II original "as good as any mindless arcade game"[^ref-16] and The Video Game Critic first called it a "cakewalk"[^ref-11], while its revised review and Orphaned Games both praised the Atari 2600 version[^ref-8][^ref-11].
 
-The game's reception arc—from mixed to good reviews in 1982-83, through a dismissive 2002 online review, to modern reappraisal—differs by version. *Softline* judged the Apple II original "as good as any mindless arcade game"[^ref-16] and The Video Game Critic first called it a "cakewalk"[^ref-11], while later assessments have recognized its technical innovations and solid gameplay within the severe constraints of Atari 2600 hardware[^ref-8][^ref-11]. As of October 2026, MobyGames ranks the Atari 2600 *Marauder* #143 among Atari 2600 titles[^ref-5].
-
-The comparison to *Berzerk*, *Venture*, and *Room of Doom* provides useful context for understanding *Marauder*'s place in the maze shooter genre[^ref-9]. While not revolutionary, the game's line-of-sight mechanics and room persistence represented meaningful iterations on established formulas[^ref-11][^ref-15].
+Doctor Spuds says it "borrows fairly heavily from room-based exploration games like Berzerk and Venture"[^ref-9].
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not available digitally; as of 2019, loose Tigervision cartridges were listed at $55-130 and boxed copies had sold for $70-400[^ref-9]
+- Not available digitally
 
 **Download / Preservation**
 - [My Abandonware](https://www.myabandonware.com/game/marauder-h9y) – ROM download[^ref-10]
@@ -300,6 +292,7 @@ The comparison to *Berzerk*, *Venture*, and *Room of Doom* provides useful conte
 [^ref-33]: [Arcade Express, December 19, 1982, p. 6](https://archive.org/details/arcade_express_v1n10) – Atari 2600 review, rating 8
 [^ref-34]: [Electronic Games, 1983 Software Encyclopedia, p. 27](https://archive.org/details/1983_Software_Encyclopedia_Number_1_1983_Reese_Communications_US) – Atari 2600 entry, overall rating 8
 [^ref-35]: [Softline, March/April 1984](https://archive.org/details/Softline_1984_03_04) – profile of Eric Hammond
-[^ref-36]: *Softline*, March 1982 – Calsoft advertisement: Marauder under On-Line Systems, retail price $34.95, Calsoft's price $29.70
+[^ref-36]: [Softline, March 1982 (archive.org scan)](https://archive.org/details/Softline_1982_03/page/n50/mode/2up) – Calsoft advertisement: Marauder under On-Line Systems, retail price $34.95, Calsoft's price $29.70
 [^ref-37]: [TeleMatch, 2/1983, p. 22 (archive.org scan)](https://archive.org/details/TeleMatch.N02.1983.02-KCz.pdf) – Atari 2600 test, overall grade 4
 [^ref-38]: [Tilt, No. 4, p. 27 (archive.org scan)](https://archive.org/details/Tilt004) – Atari 2600 review: interest 3/6, graphics 2/6, sound 2/6
+[^ref-39]: [PriceCharting – Marauder (Atari 2600)](https://www.pricecharting.com/game/atari-2600/marauder) – loose and complete prices, December 2026
