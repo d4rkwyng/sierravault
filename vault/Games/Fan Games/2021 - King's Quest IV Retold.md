@@ -22,7 +22,7 @@ tags: [2020s, adventure, king-s-quest-fan-remake, sierra]
 
 ## Overview
 
-King's Quest IV Retold is a free fan remake of [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]], made by DrSlash with Adventure Game Studio and released on May 5, 2021.[^ref-2] It replaces the 1988 game's typed commands with mouse controls and keeps its 320x200 EGA graphics.[^ref-17] It was nominated for Best Game Created with AGS at the AGS Awards 2021.[^ref-2]
+King's Quest IV Retold is a free fan remake of [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]], made by DrSlash with Adventure Game Studio and released on May 5, 2021.[^ref-2] It replaces the 1988 game's typed commands with mouse controls and keeps its 320x200 EGA graphics.[^ref-17] It was one of five nominees for Best Game Created with AGS at the AGS Awards 2021, which *If On A Winter's Night, Four Travelers* won.[^ref-2][^ref-29]
 
 A second version, King's Quest IV Retold VGA + Talkie, followed on November 29, 2025. It was made by Magic Quest Entertainment with DrSlash's blessing, and adds 256-color graphics and recorded speech.[^ref-1][^ref-26]
 
@@ -80,7 +80,7 @@ Figures are from December 29, 2026.
 
 ### Origins
 
-DrSlash made the remake alone, as a spare-time project.[^ref-17] It started in September 2018 as a one-room exercise to mark ten years since DrSlash first used AGS. Months later DrSlash picked it up again and finished about 90% of the game in two months; the rest took two more years.[^ref-17] DrSlash chose King's Quest IV because it had "a number of major flaws that I wanted to fix" and was historically important.[^ref-17]
+DrSlash made the remake alone, as a spare-time project.[^ref-17] It started in September 2018 as a one-room exercise to mark ten years since DrSlash first used AGS. Months later DrSlash picked it up again and finished about 90% of the game in two months; the rest took two more years.[^ref-17] DrSlash chose King's Quest IV because it had "a number of major flaws that I wanted to fix" and was historically important.[^ref-17] IGN calls the 1988 game "one of the first games to ever feature both a female protagonist as well as sound card support."[^ref-20]
 
 Keeping the EGA graphics halved the work, but it was also a matter of taste. DrSlash felt that many earlier VGA remakes had come out blurry and lost much of the original's charm.[^ref-17]
 
@@ -134,9 +134,9 @@ Retold's code was not written for speech, so in the VGA + Talkie version charact
 | 1.0.5 | May 4, 2024 | — | Localization support, nighttime swamp backdrops[^ref-17] |
 | VGA + Talkie | November 29, 2025 | Windows | First release, in Legacy and Basic versions[^ref-26] |
 | VGA + Talkie | December 2025 | Windows | Version without voices added December 7; downloads reorganized into four versions December 14[^ref-26] |
-| VGA + Talkie 2.0 | July 13, 2026 | Windows | A few screens and voice lines touched up; later updated to 3.1[^ref-26] |
-| VGA + Talkie 3.2, 3.3 | October–November 2026 | Windows | New mirror closeups of Rosella and Genesta, forest backgrounds; Legacy version without portraits added[^ref-26] |
-| VGA + Talkie 4.1 | November 21, 2026 | Windows | Closeups in the intro and outro and the manual's graphics corrected; "probably the last update"[^ref-26] |
+| VGA + Talkie 2.0 | July 13, 2026 | Windows | A few screens and voice lines touched up; later updated to 3.1[^ref-30] |
+| VGA + Talkie 3.2, 3.3 | October–November 2026 | Windows | New mirror closeups of Rosella and Genesta, forest backgrounds; Legacy version without portraits added[^ref-30] |
+| VGA + Talkie 4.1 | November 21, 2026 | Windows | Closeups in the intro and outro and the manual's graphics corrected; "probably the last update"[^ref-30] |
 
 The VGA + Talkie version is offered in these forms:[^ref-1]
 
@@ -203,5 +203,8 @@ Wikipedia's list of King's Quest fan games includes both versions.[^ref-25]
 [^ref-23]: [ScummVM Tracker – #12519: Unknown game variant for AGS (King's Quest IV: The Perils of Rosella Retold)](https://lists.scummvm.org/pipermail/scummvm-tracker/2021-May/029272.html) – May 6, 2021 report that the game was not detected
 [^ref-24]: [ScummVM Tracker – #15235 closure, July 1, 2024](https://lists.scummvm.org/pipermail/scummvm-tracker/2024-July/045912.html) – status closed, resolution fixed, component Engine: AGS, commit "AGS: Update The Shivah GOG version and KQ4 Retold"
 [^ref-25]: [Wikipedia – King's Quest fan games](https://en.wikipedia.org/wiki/King%27s_Quest_fan_games) – lists Retold as a point-and-click remake and the 2025 Magic Quest update with VGA graphics and voice acting
-[^ref-26]: [Adventure Game Studio Forums – King's Quest IV Retold (VGA + Talkie) NEW VERSION](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/) – Jorge Pecador's announcement thread opened November 29, 2025: four versions, ScummVM 2026.1.0 support, credits; later posts (page 2) on versions 2.0 to 4.1; https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/20/
+[^ref-26]: [Adventure Game Studio Forums – King's Quest IV Retold (VGA + Talkie) NEW VERSION](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/) – Jorge Pecador's announcement thread opened November 29, 2025: four versions, ScummVM 2026.1.0 support, credits
 [^ref-27]: [Speedrun.com API – King's Quest IV Retold records](https://www.speedrun.com/api/v1/games/k6qw4oo6/records?top=1) – top records: Any% PT8M19S, 100% PT8M52S
+[^ref-29]: [AGS Wiki – AGS Awards 2021](https://www.adventuregamestudio.co.uk/wiki/AGS_Awards_2021) – winners and nominees, announced April 9, 2022
+[^ref-20]: [IGN – Revisiting King's Quest IV: The Perils of Rosella (Kosta Andreadis, 2014)](https://web.archive.org/web/20260214005638/https://www.ign.com/articles/2014/05/26/revisiting-kings-quest-iv-the-perils-of-rosella-) – the original game's place in history
+[^ref-30]: [Adventure Game Studio Forums – King's Quest IV Retold (VGA + Talkie), page 2](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/20/) – Jorge Pecador's posts on versions 2.0 to 4.1, July to December 2026
