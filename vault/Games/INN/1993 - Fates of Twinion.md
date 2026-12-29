@@ -11,7 +11,7 @@ series: Shadow of Yserbius
 engine: Shadow of Yserbius game engine
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-29'
 composer: [Russell Lieblich]
 description: Fates of Twinion is a 1993 fantasy RPG dungeon crawler developed by Ybarra
   Productions and published by Sierra On-Line. Built on the Shadow of Yserbius engine,
@@ -21,7 +21,7 @@ tags: [1990s, rpg, shadow-of-yserbius, sierra]
 ---
 # Fates of Twinion
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -100,12 +100,17 @@ The game has complex dungeon exploration with hidden doors, teleport squares, an
 |-------------|-------|-------|
 | Computer Gaming World (February 1994) | No score | Boxed-set review of *Yserbius* and *Twinion* by Bernie Yee[^ref-27] |
 | Computer Gaming World (June 1994) | Finalist | On-Line Game of the Year, listed as "Shadow of Yserbius: Fates of Twinion"[^ref-31] |
+| Power Play (Germany, December 1993) | 61% | *Fates of Twinion* reviewed on its own; graphics 67%, sound 54%[^ref-32] |
+| Joystick (France, December 1993) | 45% | Boxed set of both games[^ref-33] |
+| PC Joker (Germany, December 1993) | 42% | Boxed set of both games; graphics 61%, sound 64%, atmosphere 48%, motivation 39%[^ref-34] |
 | MobyGames Critics | 61% | Based on one critic review[^ref-18] |
 | MyAbandonware | 4.2/5 (16 votes) | Reviewed by HOTUD[^ref-14] |
 
 ### Critical Assessment
 
 Reviewing the boxed set, Bernie Yee of *Computer Gaming World* (February 1994) called it "a hollow shell of its vibrant on-line self", adding that "Playing Yserbius without fellow on-line gamers is like being in an amusement park after hours, one in which the rides aren't all that fun to begin with".[^ref-27]
+
+European reviewers had the same complaint. Germany's *Power Play* found the puzzles exciting and the playing area large, but said the monster hordes were designed for a whole group, so a lone hero had a very hard time; it also missed a network option for private users.[^ref-32] *Joystick*'s reviewer thought *Yserbius* would deserve 85% or more when played online with a team, but called it a slog alone, and pointed out what a modem call from France to the United States would cost.[^ref-33] *PC Joker* said online play was not yet possible from Europe and found the solo versions deadly dull.[^ref-34]
 
 Repeating his verdict on Yserbius, the CRPG Addict said his impression of Twinion was identical: "a competent enough dungeon crawler, not terribly far from Wizardry or The Bard's Tale in quality, except for the baffling decision not to allow the single player to create a full party".[^ref-4] However, they also noted it "feels like an empty, unfinished, single-player Wizardry".[^ref-4]
 
@@ -119,7 +124,15 @@ Modern reviewers have been more positive about the game's qualities as a dungeon
 
 ### Origins
 
-Fates of Twinion was developed as part of Sierra's ambitious early online gaming initiative through The Sierra Network.[^ref-2] The game was designed to build upon the success of The Shadow of Yserbius, following it on the same engine.[^ref-2] *Computer Gaming World* called it "not so much a sequel to Yserbius as a parallel game", with "no plot relation between the two".[^ref-27] Reusing the original game engine, Sierra aimed to get the most story and diversity out of it.[^ref-18]
+Fates of Twinion was developed as part of Sierra's ambitious early online gaming initiative through The Sierra Network.[^ref-2] The game was designed to build upon the success of The Shadow of Yserbius, following it on the same engine.[^ref-2] Reusing the original game engine, Sierra aimed to get the most story and diversity out of it.[^ref-18]
+
+### Release
+
+The network's own newsletter, the *TSN Times*, said in August 1993 that Fates of Twinion was "projected for release in September" and took orders at $9.95, shipping included.[^ref-35] Sierra's copyright registration gives September 29, 1993 as the date of first publication; the record is catalogued as "The shadow of Yserbius", with "The fates of Twinion" as the title on the application.[^ref-36] The October 1993 newsletter, by then renamed *ImagiNings*, carried the game's back story, in which Queen Aeowyn returns to Twinion and learns of the Dralkarians, five guardians of a Portal of Time.[^ref-37]
+
+For offline players the game came in the *Shadow of Yserbius* box. Its manual lists "five integrated pieces of software: Yserbius offline, Yserbius online, Twinion offline, Twinion online, and ImagiNation".[^ref-38] Sierra's Holiday 1993 *InterAction* described the boxed set as "finally available", while network members could still order the online version alone for $9.95.[^ref-39]
+
+The network was still promoting the game in 1995: it planned to teach newcomers to play it at that August's GenCon,[^ref-40] and by winter offered the software as a download from its website.[^ref-41]
 
 ### Production Challenges
 
@@ -227,3 +240,13 @@ GOG wishlist requests demonstrate ongoing interest, with users sharing memories 
 [^ref-29]: [Sierra Help - ImagiNation Network Revival Project](https://sierrahelp.com/Misc/INNRevival.html) - "This project is no longer active"; points to the INN Barn project
 [^ref-30]: [InterAction Magazine (Summer 1993) – Yserbius boxed-set advertisement](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) - "Your Yserbius boxed set also comes with The Fates of Twinion, another on-line adventure in the tradition of Yserbius"
 [^ref-31]: [Computer Gaming World #119 (June 1994), On-Line Game of the Year finalists](https://archive.org/details/Computer_Gaming_World_Issue_119) - "The Imagination Network brought out a new version of Shadow of Yserbius: Fates of Twinion, their extremely successful on-line fantasy role-playing game" (finalists paragraph)
+[^ref-32]: [Power Play 12/93 (December 1993), pp. 60–61 – Fates of Twinion review](https://archive.org/details/powerplaymagazine-1993-12) - MS-DOS 61%, graphics 67%, sound 54%, about 120 marks (in German)
+[^ref-33]: [Joystick #44 (December 1993), p. 160 – "Shadow of Yserbius / Fates of Twinion"](https://archive.org/details/joystick044) - 45% (in French)
+[^ref-34]: [PC Joker 12/93 (December 1993) – "Shadow of Yserbius/Fates of Twinion"](https://archive.org/details/pc_joker_1993_12) - overall 42%; online play not yet possible from Europe (in German)
+[^ref-35]: [TSN Times, vol. 1 no. 4 (August 1993)](https://archive.org/details/3_TSN_Times_Volume_1_Issue_04-August_1993) - planned September release, $9.95 including shipping and handling
+[^ref-36]: [US Copyright Office – PA0000683314](https://publicrecords.copyright.gov/detailed-record/voyager_11500656) - registered February 10, 1994; published September 29, 1993; claimant Sierra On-Line, Inc.
+[^ref-37]: [ImagiNings, vol. 1 no. 5 (October 1993)](https://archive.org/details/Imaginings_Volume_1_Issue_05-October_1993) - back story of Queen Aeowyn and the Dralkarians
+[^ref-38]: [The Shadow of Yserbius – boxed-set manual](https://archive.org/details/Shadow_of_Yserbius_-_Manual) - package contents; also covers Fates of Twinion
+[^ref-39]: [InterAction Magazine (Holiday 1993)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_3_Holiday_1993_1993_Sierra_On-Line_US) - "finally available in a deluxe boxed set"; online version $9.95 for current members
+[^ref-40]: [ImagiNings, vol. 3 no. 6 (August 1995)](https://archive.org/details/Imaginings_Volume_3_Issue_06-August_1995) - GenCon plans
+[^ref-41]: [ImagiNings, vol. 3 no. 8 (Winter 1995)](https://archive.org/details/Imaginings_Volume_3_Issue_08-Winter_1995) - software download from the network's website
