@@ -79,13 +79,15 @@ Lead programmer Louie McCrady's tips for InterAction describe the tables as load
 
 Reviews were mixed. Chris Lombardi's December 1993 *Computer Gaming World* pinball round-up, "Bumper Crop", found that structuring the machines like adventure games "lends them charm", but that the graphic and sound extras "carry a huge CPU overhead": "It can be so bad as to be unplayable on a 386, and irritating on a 486."[^ref-20] Apart from the speed problem, Lombardi judged the pinball mechanics "realistic for the most part", although if a ball starts up a ramp it continues up even without the momentum to make it[^ref-20]. The review found the Quest for Daventry table "actually a bit drab" and Larry's Big Score "a fun machine to play"[^ref-20].
 
-Boris Schneider of the German *PC Player* (September 1993) scored it 61, praising the table design and variety but criticising the ball movement: "Der hakelige Kugellauf kostet ganz schön Punkte" (the jerky ball movement costs quite a few points)[^ref-26]. In Britain, *PC Review*'s Cal Jones (October 1993) gave it 4 out of 10 and compared it unfavourably with Pinball Dreams. Jones couldn't resize the window, leaving "a doll-house sized table", called the music "not bad at all" but unlike a real pinball machine's, and concluded that as Windows entertainment "it's just about all right, but frankly I'd sooner play Solitaire"[^ref-27].
+Boris Schneider of the German *PC Player* (September 1993) scored it 61, praising the table design and variety but criticising the ball movement: "Der hakelige Kugellauf kostet ganz schön Punkte" (the jerky ball movement costs quite a few points)[^ref-26]. In Britain, *PC Review*'s Cal Jones (October 1993) gave it 4 out of 10 and compared it unfavourably with Pinball Dreams. Jones couldn't resize the window, leaving "a doll-house sized table", called the music "not bad at all" but unlike a real pinball machine's, and concluded that as Windows entertainment "it's just about all right, but frankly I'd sooner play Solitaire"[^ref-27]. The magazine's verdict box read "Less interesting than an episode of Bread"[^ref-27].
 
-T. Pajari of the Finnish *Com Club* (September 1993, p. 30) was harsher on speed. On an 8 MB 486, Pajari found the game "epämiellyttävän hidas" (unpleasantly slow) with a ball that "nykii epätoivoisesti" (jerks desperately), though the tables were "todella hienoja" (really good) and the sound effects "erinomaisia" (excellent). Pajari was not sure whether the computer's own settings were to blame. The review called it "aika heppoinen tekele" (a rather feeble effort) overall, but advised Pentium owners to get it, and noted that setting the display to 800x600 at 65 thousand colours made it fast enough to play. The review's rating box gives graphics 3+, sound 4-, playability 1+/3+ and appeal 2+[^ref-30].
+The American *Game Players PC Entertainment* (November/December 1993) gave it two silver balls in a pinball round-up where *Silverball* earned four. It liked the humour but wrote that the game "just doesn't cut it as a pinball game": the tables were small and crowded with artwork, the ball was "nearly impossible to track", and the animation was choppy "even on a 486/50MHz". Its advice was that "Hardcore pinball fans, however, will want to steer clear of this one"[^ref-38].
+
+T. Pajari of the Finnish *Com Club* (September 1993, p. 30) was harsher on speed. On an 8 MB 486, Pajari found the game "epämiellyttävän hidas" (unpleasantly slow) with a ball that "nykii epätoivoisesti" (jerks desperately), though the tables were "todella hienoja" (really good) and the sound effects "erinomaisia" (excellent). Pajari was not sure whether the computer's own settings were to blame. The review called it "aika heppoinen tekele" (a rather feeble effort) overall, but advised Pentium owners to get it, and noted that setting the display to 800x600 at 65 thousand colours made it fast enough to play. The review's rating box gives graphics 3+, sound 4-, playability 1+/3+ and appeal 2+. *Com Club* graded games with one to five faces, plus or minus; this one got two faces and a plus, "tai" (or) three and a plus on a 486[^ref-30].
 
 Other German magazines were split. *Power Play* (November 1993) gave it 44%, calling it a "piefige Flippersammlung" (stuffy pinball collection) whose "gerade mal zigarettenschachtelgroßen Spielfelder" (tables barely the size of a cigarette pack) were confusingly laid out. Its advice: "Windows-Anbeter sollten weiter Solitär spielen oder gleich einen ausgewachsenen DOS-Flipper der Konkurrenz laden" (Windows devotees should keep playing Solitaire or load a full-grown DOS pinball game from the competition)[^ref-31]. *PC Joker* (November 1993) liked the gags, such as the Yeti who can turn up and kidnap the ball, but complained of "das ruckelige, kaum berechenbare Verhalten der Kugel" (the jerky, barely predictable behaviour of the ball), which changing the game speed did not cure. It also wanted more room for the playfield, but found the sound effects and controls decent. Its 50% verdict came with the line "nur für Fans" (for fans only)[^ref-32].
 
-The German *PC Games* (October 1993) was the warmest. Wilfred Lindo wrote that, with few reservations, it "nimmt ... mit Sicherheit einen der vorderen Plätze bei den Flipper Simulationen ein" (certainly takes one of the leading places among pinball simulations). The main reservation was size: the table became tiny at higher Windows resolutions[^ref-36]. MobyGames lists its score as 80%[^ref-33].
+The German *PC Games* (October 1993) was the warmest. Wilfred Lindo wrote that, with few reservations, it "nimmt ... mit Sicherheit einen der vorderen Plätze bei den Flipper Simulationen ein" (certainly takes one of the leading places among pinball simulations). The main reservation was size: the table became tiny at higher Windows resolutions[^ref-36]. The magazine printed no overall score, only four bars: graphics 85%, sound 73%, handling 75% and "Spielspaß" (fun) 80%[^ref-36]. MobyGames uses the 80%[^ref-33].
 
 ### Modern Assessment
 
@@ -125,7 +127,7 @@ The game required Windows 3.1[^ref-20][^ref-26]. PC Player noted that it detecte
 
 **System Requirements (CGW review box):**[^ref-20]
 - **Processor:** 386SX or better
-- **Memory:** 2MB RAM
+- **Memory:** 2MB RAM (*PC Player* says at least 4MB[^ref-26])
 - **Graphics:** VGA
 - **Hard drive space:** 6MB
 - **Operating System:** Windows 3.1
@@ -152,7 +154,7 @@ No cut content is documented. The game was announced in 1992 with five pinball g
 |---------|------|----------|-------|
 | Original release | June 29, 1993 (first publication, per the copyright record)[^ref-34] | Windows 3.x | Initial floppy disk release[^ref-7][^ref-10] |
 | CD-ROM | 1995 (per Retro365) | Windows | CD-ROM release[^ref-2][^ref-8] |
-| Patch | Unknown | Windows 3.x | KQUEST.DLL update for ball visibility fix[^ref-8] |
+| Patch | August 24, 1993 (per CGW's patch list)[^ref-39] | Windows 3.x | KQUEST.DLL update for ball visibility fix[^ref-8][^ref-38] |
 
 ### Technical Issues
 
@@ -250,5 +252,7 @@ Computer Gaming World's verdict captured both the ambition and the problem: "Whi
 [^ref-33]: [MobyGames – Take a Break! Pinball critic reviews](https://www.mobygames.com/game/441/take-a-break-pinball/reviews/) – PC Games 80%, PC Player 61%, PC Joker 50%, Power Play 44%; average 59%
 [^ref-34]: [US Copyright Office public records](https://publicrecords.copyright.gov/detailed-record/voyager_11500609) – "Take-a-break! Pinball", PA0000683267, first published June 29, 1993
 [^ref-35]: [US Copyright Office public records](https://publicrecords.copyright.gov/detailed-record/voyager_11472553) – "Take a break: crosswords", PA0000643502, first published September 9, 1992
-[^ref-36]: [PC Games (Germany), October 1993 – Wilfred Lindo, "Take-A-Break-Pinball", p. 40 (Internet Archive)](https://archive.org/details/pcg-1093) – favourable verdict; small table at higher resolutions
+[^ref-36]: [PC Games (Germany), October 1993 – Wilfred Lindo, "Take-A-Break-Pinball", pp. 40–41 (Internet Archive)](https://archive.org/details/pcg-1093) – favourable verdict; four category bars, no overall score; small table at higher resolutions
 [^ref-37]: [InterAction Vol. VI No. 2 (Summer 1993)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) – "Coming soon" preview; order form with prices effective July 1 to September 1, 1993
+[^ref-38]: [Game Players PC Entertainment Vol. 6 No. 6 (November/December 1993) – "Take-A-Break! Pinball For Windows", p. 40](https://archive.org/details/game-players-pc-entertainment-vol.-6-no.-6-november-december-1993) – two silver balls; small tables, choppy ball; the same issue describes the KQUEST.DLL patch
+[^ref-39]: [Computer Gaming World #114 (January 1994) – patch list](https://archive.org/details/Computer_Gaming_World_Issue_114) – "Take-A-Break! Pinball Patch", 8/24/93
