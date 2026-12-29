@@ -10,7 +10,7 @@ series: City Building Series
 engine: 'Zeus: Master of Olympus engine (requires base game)'
 protagonist: Player as ruler of Atlantis
 sierra_lineage: Sierra Published
-last_updated: '2026-12-22'
+last_updated: '2026-12-29'
 composer: [Henry Beckett]
 description: 'Poseidon: Master of Atlantis is the official expansion pack for Zeus:
   Master of Olympus, developed by Impressions Games and published by Sierra. It adds the Atlantis civilization, with new gods, heroes and
@@ -19,13 +19,13 @@ tags: [2000s, city-building-series, sierra]
 ---
 # Poseidon: Master of Atlantis
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
 Poseidon: Master of Atlantis is the official expansion pack for [[2000 - Zeus - Master of Olympus|Zeus: Master of Olympus]], developed by [[Impressions Games]] and published by [[Sierra On-Line]] in 2001[^ref-1]. The expansion invites players to "Return to ancient Greece and rule Atlantis as described by Plato!"[^ref-2], and its new adventures are based on Plato's stories of Atlantis[^ref-9]. It continues Impressions' city-building series, which grew out of the studio's Caesar games[^ref-3].
 
-The expansion adds the Atlantis civilization to the mythological world of Zeus, with its own unique gods, monuments, heroes, monsters and industries[^ref-1]. Its box copy promises more than 45 episodes in six adventures, new gods such as Atlas and Hera, and the chance to "conquer or trade with Mayans, Egyptians, Phoenicians, and more"[^ref-2]. Missions are set around the ancient world, with new cities to build in Europe, Africa, Asia and the Americas[^ref-3].
+The expansion adds the Atlantis civilization to the mythological world of Zeus, with its own unique gods, monuments, heroes, monsters and industries[^ref-1]. Its box copy promises more than 45 episodes in six adventures, new gods such as Atlas and Hera, and the chance to "conquer or trade with Mayans, Egyptians, Phoenicians, and more"[^ref-2]. Missions are set around the ancient world, with new cities to build in Europe, Africa, Asia and the Americas[^ref-38].
 
 Poseidon received "generally favorable" reviews according to Metacritic, where it holds a score of 84 based on 8 critic reviews[^ref-33]. Critics agreed that it changed little of Zeus's underlying design; Computer Games Magazine wrote that "Though none of Poseidon's new features changes Zeus' core gameplay in any meaningful way, there is an awful lot of new content here"[^ref-25].
 
@@ -92,11 +92,11 @@ The game also includes an Adventure Editor that lets players design their own my
 | Metacritic | 84/100[^ref-33] |
 | GameSpot | 8.5/10[^ref-24] |
 | IGN | 8.5/10[^ref-27] |
-| Gamers' Temple | 88%[^ref-36] |
+| Gamers' Temple | 88%[^ref-39] |
 | GameSpy | 85%[^ref-36] |
 | GameVortex | 85%[^ref-11] |
-| GameStar (Germany) | 84%[^ref-36] |
-| PC Games (Germany) | 81%[^ref-36] |
+| GameStar (Germany) | 84%[^ref-40] |
+| PC Games (Germany) | 81% per MobyGames; 8.0/10 on its website[^ref-36][^ref-41] |
 | Game Informer | 8/10[^ref-37] |
 | 4Players | 80%[^ref-36][^ref-35] |
 | Gamezilla | 79%[^ref-36] |
@@ -110,7 +110,7 @@ IGN's Steve Butts (July 3, 2001) wrote that "with 45 missions spread out across 
 
 GameSpy's William Harms (July 2001) put Poseidon among expansions that "simply offer more of the same," saying it "offers the same great gameplay that Zeus provided"[^ref-26]. GameVortex's Phil Bordelon wrote that "Poseidon keeps up the solid gameplay of the original release of Zeus as well"[^ref-11]. Computer Gaming World's Tom Price (November 2001, p. 108) gave it three stars out of five; he thought the new goodies "seem like nothing more than a bunch of new icons that don't have any impact on the gameplay," and called the adventure editor "the one thing serious ZEUS fans will have to fall back on"[^ref-32].
 
-*Game Informer* (September 2001, p. 91) gave it 8, with a Second Opinion of 7. Kristian called it "basically the same thing" as Zeus but said "there's no denying this game is fun to play," and concluded: "Definitely get this game if you're done with Zeus and looking to expand on the knowledge you've garnered thus far." Jay's Second Opinion was cooler: "Considering that you can play a single episode for eight hours only to find out that you must start over, the fact that Poseidon doesn't truly add much to the Zeus formula seems more of a blessing than anything else"[^ref-37]. Gamezilla (79%) wrote that "Poseidon is much more about prettying the game up than it is about changing gameplay or adding new features," and the German *PC Action* (79%) complained: "Ärgerlich aber, dass Sierra satte 50 Märker verlangt und noch immer kein Mehrspielermodus vorhanden ist" (Annoyingly, Sierra asks a hefty 50 marks and there is still no multiplayer mode)[^ref-36].
+*Game Informer* (September 2001, p. 91) gave it 8, with a Second Opinion of 7. Kristian called it "basically the same thing" as Zeus but said "there's no denying this game is fun to play," and concluded: "Definitely get this game if you're done with Zeus and looking to expand on the knowledge you've garnered thus far." Jay's Second Opinion was cooler: "Considering that you can play a single episode for eight hours only to find out that you must start over, the fact that Poseidon doesn't truly add much to the Zeus formula seems more of a blessing than anything else"[^ref-37]. In Germany, *GameStar*'s Markus Schwerdtel (October 2001, p. 96) found the 45 missions varied and entertaining but regretted its "inzwischen wahrhaft antike Grafik" (by now truly antique graphics), and summed the game up as good missions for a technically outdated city-builder[^ref-40]. The Gamers' Temple recommended it to anyone who had liked Zeus and warned off those who had not, since "it does not change the game significantly enough"[^ref-39]. Gamezilla (79%) wrote that "Poseidon is much more about prettying the game up than it is about changing gameplay or adding new features," and the German *PC Action* (79%) complained: "Ärgerlich aber, dass Sierra satte 50 Märker verlangt und noch immer kein Mehrspielermodus vorhanden ist" (Annoyingly, Sierra asks a hefty 50 marks and there is still no multiplayer mode)[^ref-36].
 
 The base game had been reviewed separately; see [[2000 - Zeus - Master of Olympus]] for its reception.
 
@@ -134,7 +134,7 @@ Poseidon was developed as the official expansion to Zeus: Master of Olympus, an 
 
 ### Production
 
-Impressions Games developed the expansion. MobyGames credits Tony Leier as designer, Ken Parker as producer, [[Chris Beatrice]] as director of design and development, Keith Zizza as audio director, Henry Beckett for music and Lisa Gagnon as writer[^ref-1]. It also lists Jim Solomon for programming, Mike Gingerich as director of technology, Darrin Horbal as art director and Andrea Muzeroll as lead artist[^ref-34].
+Word of the expansion was out by April 12, 2001, when the Polish site GRYOnline.pl reported that Sierra had announced it, with 25 new episodes[^ref-42]. Later that month Impressions signed up beta testers: it planned a group of 250, starting on May 18[^ref-43]. On June 20, GameSpot reported that Sierra had shipped the game to stores at about $19.95. That report still gave 25 episodes[^ref-38], while the box and the reviews say 45[^ref-2][^ref-27].
 
 **Development Credits:**[^ref-1]
 - **Designer:** Tony Leier
@@ -180,7 +180,7 @@ Steam's listing gives lower minimums for the same bundle: Windows XP through 10,
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Retail | June 22, 2001 (US) | Windows | Initial release; GameSpot reviewed version 2.0[^ref-16][^ref-24] |
+| Retail | June 2001 (US) | Windows | Shipped to stores by June 20[^ref-38]; MobyGames dates the release June 22[^ref-16]. GameSpot reviewed version 2.0[^ref-24] |
 | 2.1 | November 21, 2001 | Windows | Bug fix patch[^ref-30] |
 
 **Patch 2.1 Details:**[^ref-30]
@@ -203,9 +203,9 @@ MobyGames lists the version 2.1 patch as fixing:
 
 ### Technical Issues
 
-GameSpot rated the reviewed version's stability as "minor problems"[^ref-24]. The 2.1 patch later addressed pyramid corruption after delete/undo, pauses when deleting certain structures, Hera's response to Zeus, Dionysus's unrest prevention, and Greek custom adventures appearing as Atlantean ones[^ref-30].
+GameSpot rated the reviewed version's stability as "minor problems"[^ref-24].
 
-Combat remained the weakest area. GameSpy observed that "combat has always been the weakest part of Impressions' games," and wondered whether the reduced military role was a response to Zeus's problematic combat[^ref-26]. The 2.1 patch also fixed an uncommon situation where armies got stuck on the world level[^ref-30].
+Combat remained the weakest area. GameSpy observed that "combat has always been the weakest part of Impressions' games," and wondered whether the reduced military role was a response to Zeus's problematic combat[^ref-26].
 
 ### Easter Eggs and Trivia
 
@@ -225,31 +225,27 @@ The expansion was released under various localized titles[^ref-19]:
 - **Polish:** Posejdon: Bóg Atlantydy
 - **English alternate titles:** Master of Atlantis: Poseidon, God of Atlantis: Poseidon, Official Master of Olympus: Zeus Expansion Master of Atlantis: Poseidon
 
-MobyGames lists release dates of June 22, 2001 in the United States, June 2001 in the United Kingdom, June 25, 2001 in Italy, August 31, 2001 in Germany and September 21, 2001 in France[^ref-16]. Wikipedia gives June 25, 2001 for North America and August 24, 2001 for Europe[^ref-9].
+MobyGames lists release dates of June 22, 2001 in the United States, June 2001 in the United Kingdom, June 25, 2001 in Italy, August 31, 2001 in Germany and September 21, 2001 in France[^ref-16]. *Game Informer* printed June 24[^ref-37], and Wikipedia gives June 25, 2001 for North America and August 24, 2001 for Europe[^ref-9].
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-The original US retail price was $19.99[^ref-16]; IGN noted the "twenty drachmae asking price" as part of its value[^ref-27].
+The US price was about $20: GameSpot reported $19.95 and MobyGames lists $19.99[^ref-38][^ref-16]; IGN noted the "twenty drachmae asking price" as part of its value[^ref-27].
 
 ### Collections
 
-The Acropolis collection bundles Zeus: Master of Olympus with the Poseidon expansion, and is credited to publishers Sierra On-Line and Activision Publishing[^ref-13]. MobyGames also lists Poseidon in The Great Empires Collection II (2001) and The Biggest Creators of Empires (2003)[^ref-1].
+The Acropolis collection bundles Zeus: Master of Olympus with the Poseidon expansion; MobyGames credits it to Sierra and Activision Publishing[^ref-13]. MobyGames also lists Poseidon in The Great Empires Collection II (2001) and The Biggest Creators of Empires (2003)[^ref-1].
 
 The Zeus + Poseidon bundle is sold on GOG.com[^ref-7], where it was added to the catalog on May 10, 2012[^ref-20], and on Steam, where it was released on December 15, 2016 and lists at $9.99[^ref-28].
 
 ### Fan Projects
 
-The Adventure Editor included with Poseidon lets players design their own myths and scenarios[^ref-2]. IGN described it as a robust editor that is "less about scripting specific events than it is about creating a landscape, deciding what will and won't be available to the player and picking victory conditions"[^ref-27].
+IGN described the included adventure editor as robust, a tool that is "less about scripting specific events than it is about creating a landscape, deciding what will and won't be available to the player and picking victory conditions"[^ref-27].
 
 ### Related Publications
 
 - **Manual, reference card and adventure editor guide:** Included as goodies with the GOG release[^ref-7]
-
-### Critical Perspective
-
-Critics treated Poseidon as an evolutionary expansion rather than a reinvention. GameSpy placed it among expansions that "simply offer more of the same"[^ref-26], and Computer Games Magazine said that none of its new features changed Zeus's core gameplay in any meaningful way[^ref-25]. Reviewers still valued it for the sheer amount of new content and for setting the series in a fantastical Atlantis; GameSpot credited that setting with giving the designers "more creative license with the mission design"[^ref-24].
 
 ## Downloads
 
@@ -292,3 +288,9 @@ Critics treated Poseidon as an evolutionary expansion rather than a reinvention.
 [^ref-35]: [4Players – Poseidon review (David, October 4, 2001; Wayback Machine, February 17, 2008)](https://web.archive.org/web/20080217012206/http://www.4players.de/4players.php/dispbericht/PC-CDROM/Test/1401/731/2/Poseidon.html) – German review listing 45 new missions and a dated graphics engine
 [^ref-36]: [MobyGames – Poseidon critic reviews (Wayback Machine, July 20, 2023)](https://web.archive.org/web/20230720184124/https://www.mobygames.com/game/4293/poseidon-zeus-official-expansion/reviews/) – Gamers' Temple 88, GameSpy 85, GameStar 84, PC Games 81, 4Players 80, Gamezilla 79, PC Action 79, CGW 60%
 [^ref-37]: [Game Informer #101 (September 2001), "Poseidon: Medusa Is Ugly", p. 91 (Internet Archive)](https://archive.org/details/game-informer-issue-101-september-2001) – Kristian 8, Second Opinion (Jay) 7; publisher Sierra Studios, developer Impressions Games, release June 24
+[^ref-38]: [GameSpot – "Poseidon ships" (Trey Walker, June 20, 2001)](https://www.gamespot.com/articles/poseidon-ships/1100-2778715) – Sierra's announcement that the game had shipped to stores, map regions, 25 episodes, $19.95
+[^ref-39]: [The Gamers' Temple – Poseidon review, page 2 (Wayback Machine, November 10, 2002)](https://web.archive.org/web/20021110205006/http://www.gamerstemple.com:80/games/000064/000064r02.asp) – 88%, recommendation
+[^ref-40]: [GameStar (Germany), October 2001, p. 96 – Markus Schwerdtel (publisher's PDF)](https://download.gamestar.de/public/31700/31716/10_2001_strategie.pdf) – 84%, 45 missions, dated graphics
+[^ref-41]: [PC Games (Germany) – Poseidon test, August 27, 2001](https://www.pcgames.de/Zeus-Herrscher-des-Olymp-Poseidon-Spiel-43831/Tests/Gelungene-und-aeusserst-umfangreiche-Erweiterung-des-genialen-Aufbauknallers-11747/) – 8.0/10
+[^ref-42]: [GRYOnline.pl – "Oficjalny dodatek do Zeus: Master of Olympus" (April 12, 2001)](https://www.gry-online.pl/newsroom/oficjalny-dodatek-do-zeus-master-of-olympus/za415) – Polish news report of Sierra's announcement
+[^ref-43]: [GRYOnline.pl – "Amerykański izolacjonizm" (April 21, 2001)](https://www.gry-online.pl/newsroom/amerykanski-izolacjonizm/zc471) – beta test sign-ups, 250 testers from May 18

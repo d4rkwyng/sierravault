@@ -864,4 +864,4 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Zeus
 
 - **2000** — [[2000 - Zeus - Master of Olympus|Zeus: Master of Olympus]] — Last Updated: 2026-12-09
-- **2001** — [[2001 - Poseidon - Master of Atlantis|Poseidon: Master of Atlantis]] — Last Updated: 2026-12-22
+- **2001** — [[2001 - Poseidon - Master of Atlantis|Poseidon: Master of Atlantis]] — Last Updated: 2026-12-29
