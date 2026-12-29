@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-27'
+last_updated: '2026-12-29'
 description: 'Hoyle Poker Series is a poker simulation video game released in 2005
   for Windows, credited to Sierra Entertainment as developer and published by Encore
   Software.'
@@ -18,7 +18,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Poker Series
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -84,7 +84,7 @@ The game has no puzzles. Its challenge comes from poker strategy against compute
 
 The only critic review found is from GameArena, Telstra BigPond's Australian games site, where a reviewer credited as Dan rated it 6 out of 10 on 17 December 2007[^ref-26]; MobyGames lists that review as its sole critic score, 60/100[^ref-25]. GameArena concluded that the game "isn't going to win any awards for visuals, however it is an accessible poker option that will appeal to anyone keen on the card game", and that "as far as poker games go, its ease of play and character go a long way to making it one of the better options available"[^ref-26]. Among its good points the review listed 14 variations of poker, a colourful cast of characters and a great tutorial; among its bad ones, that it "was difficult for me to get online" and was "not even close to being a visual treat"[^ref-26]. IGN lists the game without a review ("NR")[^ref-4], and Metacritic has no critic reviews for it[^ref-7].
 
-Later Amazon customer reviews (2010–2016) are mixed. One 2010 reviewer called it "an excellent Poker simulation that's easy and intuitive to use"[^ref-3]. Another, in July 2010, could not connect to the online servers[^ref-3], and a 2015 reviewer found it too complicated for a non-computer-savvy relative[^ref-6].
+Later Amazon customer reviews are mixed. One 2010 reviewer called it "an excellent Poker simulation that's easy and intuitive to use"[^ref-3]. Another, in July 2010, could not connect to the online servers[^ref-3].
 
 ### Modern Assessment
 
@@ -115,6 +115,7 @@ MobyGames credits 67 people on the Windows release, including an Encore Software
 - **Designers:** Paul Horn, [[Rabih AbouJaoudé]], Michael Katz, Robert L. Jerauld
 - **Lead Engineers:** Earl Malmrose, Michael Katz[^ref-24]
 - **Software Engineers:** Paul Horn, John Tighe, Tim Weiss, Eric Tangborn[^ref-13]
+- **Senior Software Engineers:** John Gilmore, Mark Seminatore
 - **Lead Artist / 3D Illustrator:** [[Rabih AbouJaoudé]]
 - **Senior 3D Artists:** Julian Love, Eric Hook[^ref-12]
 - **Composer:** Evan Schiller
@@ -177,12 +178,12 @@ Encore, Inc. continued the Hoyle line from 2005 to 2016[^ref-22]. This game also
 
 Hoyle Poker Series was sold on its own. Known retail releases, with the dates each source gives, are:
 
-- US release by Encore Software: March 30, 2005 per IGN[^ref-4]; May 11, 2005 per GameSpot and Metacritic[^ref-33][^ref-7]. Encore's online catalog listed it by April 18, 2005[^ref-30]
+- US release by Encore Software: March 30, 2005 per IGN[^ref-4]; May 11, 2005 per GameSpot and Metacritic[^ref-33][^ref-7]. Australia's GameArena lists the same day for the Encore edition, classified G8+, without saying which country's release it means[^ref-26]. Encore's online catalog listed it by April 18, 2005[^ref-30]
 - UK release by Greenstreet Software (June 2006)[^ref-3]
-- Australian release by Encore (11 May 2005), classified G8+[^ref-26]
 
 ### Related Publications
 
+- **Rulebook:** Encore's catalog said the game "includes official rulebook"[^ref-30]
 - **In-game tutorials:** a built-in help function teaching the official rules for every game variant[^ref-6]
 
 ### Critical Perspective
@@ -279,7 +280,7 @@ The early Hoyle volumes used Sierra adventure game characters as opponents; Comp
 [^ref-23]: [Amazon Singapore – Hoyle Products](https://www.amazon.sg/Video-Games-Hoyle/s?rh=n%3A6315182051%2Cp_4%3AHoyle) – publisher information, platform compatibility
 [^ref-24]: [MobyGames – Hoyle Poker Series credits (Windows)](https://www.mobygames.com/game/56707/hoyle-poker-series/credits/windows/) – full credits: 67 people, designers, engineers, voice cast, Clatter and Din, WON.NET team ([archived copy, July 2015](https://web.archive.org/web/20150711174751/http://www.mobygames.com:80/game/windows/hoyle-poker-series/credits))
 [^ref-25]: [MobyGames – Hoyle Poker Series MobyRank (archived July 2015)](https://web.archive.org/web/20150711173605/http://www.mobygames.com:80/game/windows/hoyle-poker-series/mobyrank) – critic reviews: GameArena 60; one critic review listed
-[^ref-26]: [GameArena – Hoyle Poker Series review (archived October 2009)](https://web.archive.org/web/20091025011319/http://www.gamearena.com.au/pc/games/title/hoyle-poker-series/reviews.php) – review by Dan, 17/12/07, score 6; 14 variations, $10,000 bankroll, table settings, G8+, Australian release 11 May 2005
+[^ref-26]: [GameArena – Hoyle Poker Series review (archived October 2009)](https://web.archive.org/web/20091025011319/http://www.gamearena.com.au/pc/games/title/hoyle-poker-series/reviews.php) – review by Dan, 17/12/07, score 6; 14 variations, $10,000 bankroll, table settings, G8+, release date 11 May 2005
 [^ref-27]: [Worthplaying – Vivendi Passes On 'Hoyle' Brand to Encore (December 21, 2004)](https://www.worthplaying.com/article/2004/12/21/news/21356-vivendi-passes-on-hoyle-brand-to-encore/) – "assignment of the Hoyle games license"; "Effective December 23, 2004, Encore will be responsible for sales, distribution and marketing activities for the Hoyle family of products"
 [^ref-28]: [Encore (Navarre) press release – exclusive Hoyle licensing agreement with The United States Playing Card Company (December 21, 2004; Wayback copy archived April 2005)](https://web.archive.org/web/20050428205939/http://www.encoreusa.com:80/PressRelease/Press263.htm) – exclusive licensing agreement for Hoyle-branded properties; worldwide retail and electronic download PC publishing
 [^ref-29]: *Hoyle Friday Night Poker* disc, text files (VERSION.TXT and ReadMe.txt) – "Version 2.0.0.0 / Sierra Entertainment, Inc. / June 30, 2004"; readme headed "Hoyle Friday Night Poker (Hoyle Poker 2005) Version 2.0.0.1 January 4, 2005"
