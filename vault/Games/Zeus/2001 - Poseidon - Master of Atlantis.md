@@ -13,8 +13,8 @@ sierra_lineage: Sierra Published
 last_updated: '2026-12-29'
 composer: [Henry Beckett]
 description: 'Poseidon: Master of Atlantis is the official expansion pack for Zeus:
-  Master of Olympus, developed by Impressions Games and published by Sierra. It adds the Atlantis civilization, with new gods, heroes and
-  monsters, and more than 45 episodes in six adventures.'
+  Master of Olympus, developed by Impressions Games and published by Sierra. Its six campaigns let players build Atlantis,
+  with pyramids, science buildings and two new heroes.'
 tags: [2000s, city-building-series, sierra]
 ---
 # Poseidon: Master of Atlantis
@@ -23,11 +23,11 @@ tags: [2000s, city-building-series, sierra]
 
 ## Overview
 
-Poseidon: Master of Atlantis is the official expansion pack for [[2000 - Zeus - Master of Olympus|Zeus: Master of Olympus]], developed by [[Impressions Games]] and published by [[Sierra On-Line]] in 2001[^ref-1]. The expansion invites players to "Return to ancient Greece and rule Atlantis as described by Plato!"[^ref-2], and its new adventures are based on Plato's stories of Atlantis[^ref-9]. It continues Impressions' city-building series, which grew out of the studio's Caesar games[^ref-3].
+Poseidon: Master of Atlantis is the official expansion pack for [[2000 - Zeus - Master of Olympus|Zeus: Master of Olympus]], developed by [[Impressions Games]] and published by [[Sierra On-Line]] in 2001[^ref-1]. The expansion invites players to "Return to ancient Greece and rule Atlantis as described by Plato!"[^ref-2], and its new adventures are based on Plato's stories of Atlantis[^ref-9]. It continues Impressions' city-building series, a line that had already run through the Caesar games and Pharaoh[^ref-24].
 
-The expansion adds the Atlantis civilization to the mythological world of Zeus, with its own unique gods, monuments, heroes, monsters and industries[^ref-1]. Its box copy promises more than 45 episodes in six adventures, new gods such as Atlas and Hera, and the chance to "conquer or trade with Mayans, Egyptians, Phoenicians, and more"[^ref-2]. Missions are set around the ancient world, with new cities to build in Europe, Africa, Asia and the Americas[^ref-38].
+Where Zeus was about Greek cities, Poseidon is mostly about Atlantis, which has its own buildings, industries and pyramids[^ref-24][^ref-26]. The product description on Amazon promises "more than 45 exciting episodes in six epic adventures" and the chance to "conquer or trade with Mayans, Egyptians, Phoenicians, and more"[^ref-2]. Missions are set around the ancient world, with new cities to build in Europe, Africa, Asia and the Americas[^ref-38].
 
-Poseidon received "generally favorable" reviews according to Metacritic, where it holds a score of 84 based on 8 critic reviews[^ref-33]. Critics agreed that it changed little of Zeus's underlying design; Computer Games Magazine wrote that "Though none of Poseidon's new features changes Zeus' core gameplay in any meaningful way, there is an awful lot of new content here"[^ref-25].
+Poseidon received "generally favorable" reviews according to Metacritic, where it holds a score of 84 based on 8 critic reviews[^ref-33]. Several critics found that it changed little of Zeus's underlying design. Computer Games Magazine wrote that "Though none of Poseidon's new features changes Zeus' core gameplay in any meaningful way, there is an awful lot of new content here"[^ref-25]. GameSpot thought the additions "enough to revitalize Zeus"[^ref-24], and Germany's *PC Games* called it far more than a mere mission disc[^ref-41].
 
 > [!info]- Game Info
 > **Developer:** [[Impressions Games]][^ref-1]
@@ -45,7 +45,7 @@ Poseidon received "generally favorable" reviews according to Metacritic, where i
 
 The expansion draws on Plato's *Critias*, in which the gods "distributed the whole earth into portions" and Poseidon, "receiving for his lot the island of Atlantis," fell in love with the mortal Cleito, for whom he enclosed her mountain home in alternating rings of land and sea[^ref-29]. The game's first city is Atlantis itself, its landscape based on Plato's description of the city as a series of concentric rings[^ref-24].
 
-According to IGN, the player takes the role of a son of Atlas and grandson of Poseidon ("the mythology gets a little loose here"), entrusted with building Atlantis into a great city[^ref-27]. The expansion features more than 45 episodes spread across six adventures[^ref-2]. From Atlantis, the campaigns turn west and then east to establish relations with the Mayans and Phoenicians; a plague later sweeps the Mediterranean, and the player founds a new city in remembrance of Atlantis' former glory[^ref-27]. In the later adventures the player switches sides and must fight against the Atlantean invasion of the eastern Mediterranean[^ref-26][^ref-27].
+According to IGN, the player takes the role of a son of Atlas and grandson of Poseidon ("the mythology gets a little loose here"), entrusted with building Atlantis into a great city[^ref-27]. From Atlantis, the campaigns turn west and then east to establish relations with the Mayans and Phoenicians; a plague later sweeps the Mediterranean, and the player founds a new city in remembrance of Atlantis' former glory[^ref-27]. In the later adventures the player switches sides and must fight against the Atlantean invasion of the eastern Mediterranean[^ref-26][^ref-27].
 
 The Birth of Atlantis adventure's main challenge is managing housing and industry within the limited land of the ringed island, although Atlantis "has access to just about every resource imaginable"[^ref-8]. Heroes such as Theseus and Atalanta and gods such as Artemis and Poseidon figure in its episodes[^ref-8].
 
@@ -73,15 +73,13 @@ The core gameplay remains city-building and resource management, with these addi
 
 **Resource Management:** Two new raw materials, orichalc and black marble, are mined and traded and are needed to build pyramids[^ref-24]. Players can also raise cattle and grow oranges[^ref-27].
 
-**Science instead of entertainment:** Atlantis replaces Zeus's entertainment buildings with scientific ones, such as bibliothekes, observatories, laboratories and museums, which "play the same role as entertainment structures did in Zeus"[^ref-24]. The Hippodrome, a horse-racing track that brings in money and happiness, is the main new entertainment structure[^ref-24].
+**Science instead of entertainment:** Atlantis replaces Zeus's entertainment buildings with scientific ones, such as bibliothekes, observatories, laboratories and museums, which "play the same role as entertainment structures did in Zeus"[^ref-24]. The Hippodrome, a horse-racing track that brings in money and happiness, is the one new entertainment building[^ref-24][^ref-26].
 
 **Pyramids:** Pyramids of various sizes boost the appeal of nearby areas, and completing the Pyramid of the Pantheon ensures that no wrathful deity will attack the city[^ref-25].
 
 **Gods, heroes and monsters:** Hera and Atlas join the pantheon; Hera is the only god able to stop Zeus when he invades a city[^ref-27]. Two new heroes, Bellerophon and Atalanta, face new monsters including the Sphinx, Chimera, Echidna and Harpies[^ref-27].
 
-**Trade:** Players can conquer or trade with Mayans, Egyptians, Phoenicians and other cultures[^ref-2].
-
-The game also includes an Adventure Editor that lets players design their own myths and scenarios[^ref-2], although an editor had already been made freely available on Impressions' website[^ref-9].
+**Adventure Editor:** Players can build their own adventures[^ref-2]. IGN called the tool "less about scripting specific events than it is about creating a landscape, deciding what will and won't be available to the player and picking victory conditions"[^ref-27]. An editor had already been free to download from Impressions' website[^ref-9].
 
 ## Reception
 
@@ -104,24 +102,20 @@ The game also includes an Adventure Editor that lets players design their own my
 | Computer Games Magazine | 4/5[^ref-25] |
 | Computer Gaming World | 3/5[^ref-32] |
 
-GameSpot's Ron Dulin (July 3, 2001) found that the expansion "doesn't include many new features, but it does include some significant ones," adding that "the fantastical setting has allowed the designers to take more creative license with the mission design"[^ref-24]. He welcomed the near-removal of combat, which "helps alleviate the problem of Zeus' subpar combat interface," but found building the Hippodrome "a chore"[^ref-24].
+GameSpot's Ron Dulin (July 3, 2001) found that the expansion "doesn't include many new features, but it does include some significant ones," adding that "the fantastical setting has allowed the designers to take more creative license with the mission design"[^ref-24]. Dulin welcomed the near-removal of combat, which "helps alleviate the problem of Zeus' subpar combat interface," but found building the Hippodrome "a chore"[^ref-24].
 
 IGN's Steve Butts (July 3, 2001) wrote that "with 45 missions spread out across six campaigns, Poseidon rivals Zeus for depth," and concluded that "Poseidon is a great value"[^ref-27]. Computer Games Magazine's Dave Markell judged that "Poseidon is merely (much) more of the same, but you'll be having too much fun to care"[^ref-25].
 
-GameSpy's William Harms (July 2001) put Poseidon among expansions that "simply offer more of the same," saying it "offers the same great gameplay that Zeus provided"[^ref-26]. GameVortex's Phil Bordelon wrote that "Poseidon keeps up the solid gameplay of the original release of Zeus as well"[^ref-11]. Computer Gaming World's Tom Price (November 2001, p. 108) gave it three stars out of five; he thought the new goodies "seem like nothing more than a bunch of new icons that don't have any impact on the gameplay," and called the adventure editor "the one thing serious ZEUS fans will have to fall back on"[^ref-32].
+GameSpy's William Harms (July 2001) put Poseidon among expansions that "simply offer more of the same," saying it "offers the same great gameplay that Zeus provided"[^ref-26]. GameVortex's Phil Bordelon wrote that "Poseidon keeps up the solid gameplay of the original release of Zeus as well"[^ref-11]. Computer Gaming World's Tom Price (November 2001, p. 108) gave it three stars out of five. Price thought the new goodies "seem like nothing more than a bunch of new icons that don't have any impact on the gameplay," though "hardcore fans will probably delight" in the new buildings, and gave Impressions "major props" for the adventure editor[^ref-32].
 
-*Game Informer* (September 2001, p. 91) gave it 8, with a Second Opinion of 7. Kristian called it "basically the same thing" as Zeus but said "there's no denying this game is fun to play," and concluded: "Definitely get this game if you're done with Zeus and looking to expand on the knowledge you've garnered thus far." Jay's Second Opinion was cooler: "Considering that you can play a single episode for eight hours only to find out that you must start over, the fact that Poseidon doesn't truly add much to the Zeus formula seems more of a blessing than anything else"[^ref-37]. In Germany, *GameStar*'s Markus Schwerdtel (October 2001, p. 96) found the 45 missions varied and entertaining but regretted its "inzwischen wahrhaft antike Grafik" (by now truly antique graphics), and summed the game up as good missions for a technically outdated city-builder[^ref-40]. The Gamers' Temple recommended it to anyone who had liked Zeus and warned off those who had not, since "it does not change the game significantly enough"[^ref-39]. Gamezilla (79%) wrote that "Poseidon is much more about prettying the game up than it is about changing gameplay or adding new features," and the German *PC Action* (79%) complained: "Ärgerlich aber, dass Sierra satte 50 Märker verlangt und noch immer kein Mehrspielermodus vorhanden ist" (Annoyingly, Sierra asks a hefty 50 marks and there is still no multiplayer mode)[^ref-36].
-
-The base game had been reviewed separately; see [[2000 - Zeus - Master of Olympus]] for its reception.
+*Game Informer* (September 2001, p. 91) gave it 8, with a Second Opinion of 7. Kristian called it "basically the same thing" as Zeus but said "there's no denying this game is fun to play," and concluded: "Definitely get this game if you're done with Zeus and looking to expand on the knowledge you've garnered thus far." Jay's Second Opinion was cooler: "Considering that you can play a single episode for eight hours only to find out that you must start over, the fact that Poseidon doesn't truly add much to the Zeus formula seems more of a blessing than anything else." Jay still told Zeus players to "check it out"[^ref-37]. In Germany, *GameStar*'s Markus Schwerdtel (October 2001, p. 96) found the 45 missions varied and entertaining but regretted its "inzwischen wahrhaft antike Grafik" (by now truly antique graphics), and summed the game up as good missions for a technically outdated city-builder[^ref-40]. The Gamers' Temple recommended it to anyone who had liked Zeus and warned off those who had not: "It does not change the game significantly enough that it is likely to sway your opinion"[^ref-39]. Gamezilla (79%) wrote that "Poseidon is much more about prettying the game up than it is about changing gameplay or adding new features," and the German *PC Action* (79%) complained: "Ärgerlich aber, dass Sierra satte 50 Märker verlangt und noch immer kein Mehrspielermodus vorhanden ist" (Annoyingly, Sierra asks a hefty 50 marks and there is still no multiplayer mode)[^ref-36].
 
 ### Modern Assessment
 
-The Zeus + Poseidon bundle holds a 4.7/5 user rating from 329 reviews on GOG.com[^ref-7] and an "Overwhelmingly Positive" rating (96% of 1,955 user reviews) on Steam[^ref-28], as of December 2026.
+The Zeus + Poseidon bundle holds a 4.7/5 user rating from 329 reviews on GOG.com[^ref-7] and an "Overwhelmingly Positive" rating (96% positive) on Steam[^ref-28], as of December 2026.
 
 **Aggregate Scores:**
-- **Metacritic:** 84/100[^ref-33]
 - **MobyGames (Poseidon):** 79% critic average from 13 critics, as of November 2026[^ref-1]
-- **MobyGames (Acropolis compilation):** 81%[^ref-13]
 - **GOG.com (Zeus + Poseidon):** 4.7/5[^ref-7]
 - **Glitchwave:** 3.36/5.0 from 7 ratings, as of November 2026[^ref-14]
 - **Amazon Customer Reviews:** 4.0/5[^ref-2]
@@ -130,11 +124,11 @@ The Zeus + Poseidon bundle holds a 4.7/5 user rating from 329 reviews on GOG.com
 
 ### Origins
 
-Poseidon was developed as the official expansion to Zeus: Master of Olympus, an installment in Impressions Games' City Building series[^ref-9]. That series traced its roots to the Caesar games[^ref-3]. The expansion moved the setting to Atlantis, with new adventures based on Plato's accounts of the island[^ref-9].
+Poseidon was developed as the official expansion to Zeus: Master of Olympus, an installment in Impressions Games' City Building series[^ref-9]. The expansion moved the setting to Atlantis, with new adventures based on Plato's accounts of the island[^ref-9].
 
 ### Production
 
-Word of the expansion was out by April 12, 2001, when the Polish site GRYOnline.pl reported that Sierra had announced it, with 25 new episodes[^ref-42]. Later that month Impressions signed up beta testers: it planned a group of 250, starting on May 18[^ref-43]. On June 20, GameSpot reported that Sierra had shipped the game to stores at about $19.95. That report still gave 25 episodes[^ref-38], while the box and the reviews say 45[^ref-2][^ref-27].
+Word of the expansion was out by April 12, 2001, when the Polish site GRYOnline.pl reported that Sierra had announced it, with 25 new episodes[^ref-42]. Later that month Impressions signed up beta testers: it planned a group of 250, starting on May 18[^ref-43]. On June 20, GameSpot reported that Sierra had shipped the game to stores at about $19.95. That report still gave 25 episodes[^ref-38], while reviewers of the finished game counted 45[^ref-25][^ref-27].
 
 **Development Credits:**[^ref-1]
 - **Designer:** Tony Leier
@@ -211,7 +205,6 @@ Combat remained the weakest area. GameSpy observed that "combat has always been 
 
 - Although Zeus was translated and released in Sweden, the Poseidon expansion never received a Swedish release[^ref-31]
 - The game's orichalc resource shares its name with the orichalcum of Plato's *Critias*, which describes orichalcum as "more precious in those days than anything except gold"[^ref-29]
-- The game explains the reduced role of the military through a decree of the gods that forbids the Atlanteans from waging war[^ref-26]
 - The new pyramids combine Egyptian, Mayan and Greek design elements[^ref-25]
 
 ### International Releases
@@ -239,10 +232,6 @@ The Acropolis collection bundles Zeus: Master of Olympus with the Poseidon expan
 
 The Zeus + Poseidon bundle is sold on GOG.com[^ref-7], where it was added to the catalog on May 10, 2012[^ref-20], and on Steam, where it was released on December 15, 2016 and lists at $9.99[^ref-28].
 
-### Fan Projects
-
-IGN described the included adventure editor as robust, a tool that is "less about scripting specific events than it is about creating a landscape, deciding what will and won't be available to the player and picking victory conditions"[^ref-27].
-
 ### Related Publications
 
 - **Manual, reference card and adventure editor guide:** Included as goodies with the GOG release[^ref-7]
@@ -263,13 +252,12 @@ IGN described the included adventure editor as robust, a tool that is "less abou
 
 [^ref-1]: [MobyGames – Poseidon: Zeus Official Expansion](https://www.mobygames.com/game/4293/poseidon-zeus-official-expansion/) – developer, publisher, designer, credits, critic average, compilations
 [^ref-2]: [Amazon – Zeus Expansion Poseidon](https://www.amazon.com/Zeus-Expansion-Poseidon-PC/dp/B00005B44T) – product description, episode count, Adventure Editor feature, customer rating
-[^ref-3]: [eBay Product Listing](https://www.ebay.com/itm/154464147118) – Caesar series roots, geographical scope
 [^ref-7]: [GOG – Zeus + Poseidon](https://www.gog.com/en/game/zeus_poseidon) – user rating, system requirements, goodies
 [^ref-8]: [Tripod Walkthrough – Birth of Atlantis](https://web.archive.org/web/20190820120550/http://kheitmann-1.tripod.com/zeus/walkthru/poracle-walkthrough-print-birthofatlantis.htm) – episode list and goals, resource availability, mythological figures
 [^ref-9]: [Wikipedia – Zeus: Master of Olympus (Expansion section)](https://en.wikipedia.org/wiki/Zeus:_Master_of_Olympus#Expansion) – Poseidon review scores, Metacritic, Plato basis, adventure editor, release dates, series
 [^ref-10]: [MobyGames – Technical Specifications](https://www.mobygames.com/game/4293/poseidon-zeus-official-expansion/specs/windows/) – resolution, input devices, save methods, base-game requirement
 [^ref-11]: [GameVortex – Poseidon Review (Phil Bordelon)](https://www.gamevortex.com/gamevortex/soft_rev.php/409/poseidon-zeus-official-expansion-pc.html) – 85% score, new features, combat, requirements
-[^ref-13]: [MobyGames – Acropolis](https://www.mobygames.com/game/5968/acropolis/) – compilation contents, publishers, rating
+[^ref-13]: [MobyGames – Acropolis](https://www.mobygames.com/game/5968/acropolis/) – compilation contents, publishers
 [^ref-14]: [Glitchwave – Poseidon](https://glitchwave.com/game/poseidon-zeus-official-expansion/) – community rating
 [^ref-16]: [MobyGames – Release Information](https://www.mobygames.com/game/4293/poseidon-zeus-official-expansion/releases/) – release dates by region, retail price
 [^ref-19]: [MobyGames – Poseidon: Zeus Official Expansion](https://www.mobygames.com/game/4293/poseidon-zeus-official-expansion/) – alternate international titles
