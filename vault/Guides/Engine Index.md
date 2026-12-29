@@ -1,27 +1,27 @@
 ---
 title: "Engine Index"
 type: index
-last_updated: '2026-12-26'
+last_updated: '2026-12-29'
 ---
 # Engine Index
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
-A listing of Sierra games organized by engine, with technical specifications and compatibility information. It is not exhaustive: some vault games are not listed yet, and games whose engine no source documents are grouped at the end. Use ScummVM for most adventure games, DOSBox for simulations and sports titles.
+A listing of Sierra games organized by engine, with technical specifications and compatibility information. Games whose engine is unknown or disputed are grouped at the end. ScummVM runs most of the adventure games, and DOSBox runs the DOS simulations and sports titles.
 
 ---
 
 ## Quick Reference
 
-| Engine | Years | Resolution | Colors | Interface | Best Emulator |
+| Engine | Years | Resolution | Colors | Interface | Runs in |
 |--------|-------|------------|--------|-----------|---------------|
 | AGI | 1984–1989 | 160×200 | 16 | Text parser | ScummVM |
-| SCI0 | 1988–1990 | 320×200 | 16 (EGA) | Text parser + mouse | ScummVM |
+| SCI0 | 1988–1990 | 320×200 | 16 (EGA) | Text parser | ScummVM |
 | SCI1 | 1990–1992 | 320×200 | 256 (VGA), some 16-color EGA versions | Point-and-click (QfG II kept the text parser)[^ref-26] | ScummVM |
 | SCI1.1 | 1992–1993 | 320×200 | 256 (VGA) | Point-and-click | ScummVM |
 | SCI2/SCI32 | 1993–1996 | Up to 640×480 | 256 | — | ScummVM |
-| DGDS | 1990–1993 | 320×200 | 16 (EGA) / 256 (VGA) | Point-and-click | ScummVM |
-| 3-Space | Listed games 1989–1998 | Various | Various | Sim controls | DOSBox |
+| DGDS | 1990–1993 | — | 16 (EGA) / 256 (VGA) | — | ScummVM (three games) |
+| 3-Space | Listed games 1989–1998 | Various | Various | — | DOSBox (DOS games) |
 
 Engine years and colors: AGI[^ref-6], SCI[^ref-7][^ref-1]; DGDS colors per ScummVM's DGDS detection table, which includes a 16-color EGA Rise of the Dragon.[^ref-4] DGDS and 3-Space years are the span of the games listed below; Sierra Chest's engine pages give no years or colors.[^ref-11][^ref-10]
 
@@ -52,7 +52,7 @@ The engine Sierra created for King's Quest I on the IBM PCjr, used for 14 games 
 
 | Spec | Details |
 |------|---------|
-| Resolution | 160×200 (displayed 320×200) |
+| Resolution | 160×200 |
 | Colors | 16 |
 | Interface | Text parser |
 
@@ -98,12 +98,12 @@ First SCI version, doubling AGI's resolution with sound card support.[^ref-7]
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]]
 - **1988** — [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry 2]]
 - **1988** — [[1988 - Police Quest II - The Vengeance|Police Quest II: The Vengeance]]
-- **1989** — [[1990 - Codename - Iceman|Codename: Iceman]][^ref-16]
 - **1989** — [[1989 - Hoyle Official Book of Games - Volume 1|Hoyle Volume 1]]
 - **1989** — [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals|Leisure Suit Larry 3]]
 - **1989** — [[1989 - Quest for Glory I - So You Want to Be a Hero|Quest for Glory I]]
 - **1989** — [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]]
 - **1989** — [[1989 - The Colonel's Bequest|The Colonel's Bequest]]
+- **1990** — [[1990 - Codename - Iceman|Codename: Iceman]] (first published March 2, 1990, per its copyright record; MobyGames gives 1989)[^ref-29][^ref-16]
 - **1990** — [[1990 - Conquests of Camelot - The Search for the Grail|Conquests of Camelot]]
 - **1990** — [[1990 - Hoyle Official Book of Games - Volume 2|Hoyle Volume 2]]
 - **1990** — [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose (SCI)]]
@@ -126,13 +126,13 @@ First VGA engine, with 256 colors and point-and-click interfaces. SCI1 games wer
 
 **Play with:** ScummVM (recommended), DOSBox
 
+- **1990** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] (Sierra's Fall 1990 magazine says it "has just hit the streets"; MobyGames gives 1991)[^ref-30][^ref-17]
 - **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]]
 - **1990** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II]] (SCI1, EGA only)
 - **1991** — [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]]
 - **1991** — [[1991 - Conquests of the Longbow - The Legend of Robin Hood|Conquests of the Longbow]]
-- **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest]]
+- **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest]] (floppy SCI1; CD version SCI1.1)[^ref-27]
 - **1991** — [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Volume 3]]
-- **1991** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]][^ref-17]
 - **1991** — [[1991 - Leisure Suit Larry 1 - In the Land of the Lounge Lizards (VGA)|Leisure Suit Larry 1 VGA]]
 - **1991** — [[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|Leisure Suit Larry 5]]
 - **1991** — [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]]
@@ -146,7 +146,7 @@ SCI1 assignments per the ScummVM version list.[^ref-1]
 
 ### SCI1.1 — 1992–1993
 
-Revised SCI1 with enhanced animation and sprite scaling; many SCI1.1 games also had CD-ROM talkie versions.[^ref-7][^ref-1]
+Revised SCI1 with enhanced animation and sprite scaling; many SCI1.1 games also had CD-ROM talkie versions.[^ref-7][^ref-1] The years are those of the first releases; ScummVM's list dates some CD and translated versions to 1994 and 1995.[^ref-1]
 
 | Spec | Details |
 |------|---------|
@@ -169,20 +169,19 @@ Revised SCI1 with enhanced animation and sprite scaling; many SCI1.1 games also 
 - **1992** — [[1992 - The Island of Dr. Brain|Island of Dr. Brain]]
 - **1993** — [[1993 - EcoQuest - Lost Secret of the Rainforest|EcoQuest 2]]
 - **1993** — [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas]]
-- **1993** — [[1991 - Hoyle Official Book of Games - Volume 4|Hoyle Volume 4 (Hoyle Classic Card Games)]][^ref-18]
-- **1993** — [[1993 - Hoyle Classic Card Games|Hoyle Classic Card Games]] (a second vault page for the same product as Hoyle Volume 4)[^ref-18]
+- **1993** — [[1991 - Hoyle Official Book of Games - Volume 4|Hoyle Volume 4]], also titled [[1993 - Hoyle Classic Card Games|Hoyle Classic Card Games]][^ref-18]
 - **1993** — [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!|Leisure Suit Larry 6]] (the original low-resolution release is SCI1.1; the hi-res CD versions are SCI2.1, interpreter 2.100.002)[^ref-1][^ref-27]
 - **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]]
 - **1993** — [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping]]
 - **1993** — [[1993 - Space Quest V - The Next Mutation|Space Quest V]]
 
-SCI1.1 assignments per the ScummVM version list.[^ref-1]
+SCI1.1 assignments per the ScummVM version list.[^ref-1] ScummVM's source code groups the five Crazy Nick's games under SCI1 instead.[^ref-27]
 
 ---
 
 ### SCI2 / SCI2.1 / SCI3 (SCI32) — 1993–1996
 
-SCI2, SCI2.1 and SCI3 are together called SCI32 because the original interpreters were 32-bit executables. They brought SVGA graphics and full-motion video, and shipped for DOS as well as Windows; SCI3 (1996) added native Windows 95 support. Sierra abandoned SCI after 1997.[^ref-1][^ref-7]
+SCI2, SCI2.1 and SCI3 are together called SCI32 because the original interpreters were 32-bit executables. They brought SVGA graphics and full-motion video, and shipped for DOS as well as Windows; SCI3 (1996) added native Windows 95 support. SCI3 was the last version.[^ref-1][^ref-7]
 
 | Spec | Details |
 |------|---------|
@@ -191,7 +190,7 @@ SCI2, SCI2.1 and SCI3 are together called SCI32 because the original interpreter
 | Platform | 32-bit DOS, Windows 3.1/95 and Macintosh[^ref-1] |
 | New Features | FMV cutscenes, higher resolution |
 
-**Play with:** ScummVM (recommended), Windows compatibility mode
+**Play with:** ScummVM
 
 - **1993** — [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight]] (SCI2; only the demo was SCI1.1)
 - **1993** — [[1993 - Police Quest - Open Season|Police Quest: Open Season]] (SCI2 for the floppy release; the CD and Windows CD versions are SCI2.1, interpreter 2.100.002; only the demo was SCI1.1)[^ref-1][^ref-27]
@@ -246,7 +245,7 @@ DGDS members per Sierra Chest and ScummVM's DGDS detection table.[^ref-11][^ref-
 
 Designed by Damon Slye with David McClurg; Slye lists Stellar 7, Arcticfox, Abrams Battletank, Nova 9, A-10 Tank Killer, Red Baron, Aces of the Pacific, Aces Over Europe, David Wolf: Secret Agent, MechWarrior, EarthSiege, EarthSiege 2, Silent Thunder, Red Baron II and Red Baron 3D as 3-Space games.[^ref-10]
 
-**Play with:** DOSBox
+**Play with:** DOSBox for the DOS games. Earthsiege 2, Silent Thunder, Red Baron II and Red Baron 3D are Windows games.
 
 - **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]]
 - **1989** — [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]]
@@ -270,9 +269,7 @@ Designed by Damon Slye with David McClurg; Slye lists Stellar 7, Arcticfox, Abra
 
 ### 3-D Ultra Series
 
-No source names a shared engine for the series: Sierra Chest lists the 3-D Ultra series under "Unknown/unnamed".[^ref-12] See each game page for what is documented.
-
-**Play with:** DOSBox, Windows compatibility mode
+Sierra Chest lists the 3-D Ultra series under "Unknown/unnamed".[^ref-12] These are Windows games, and some also came out for the Mac.
 
 - **1995** — [[1995 - 3-D Ultra Pinball|3-D Ultra Pinball]] — Type: Pinball
 - **1996** — [[1996 - 3-D Ultra Pinball - Creep Night|3-D Ultra Pinball: Creep Night]] — Type: Pinball
@@ -290,7 +287,7 @@ No source names a shared engine for the series: Sierra Chest lists the 3-D Ultra
 
 ### Dynamix Sports Titles (engine unnamed)
 
-No source names a shared engine for these; Sierra Chest lists them under "Unknown/unnamed".[^ref-12]
+Sierra Chest lists these under "Unknown/unnamed".[^ref-12]
 
 - **1992** — [[1992 - Front Page Sports Football 92|Front Page Sports: Football]]
 - **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports: Football Pro]]
@@ -307,9 +304,9 @@ No source names a shared engine for these; Sierra Chest lists them under "Unknow
 
 ## Papyrus Racing Titles
 
-Papyrus used its own in-house engines; no source gives them consistent names, and Sierra Chest lists NASCAR Racing, IndyCar Racing II and Grand Prix Legends under "Unknown/unnamed".[^ref-12] See each game page for what is documented.
+Sierra Chest lists NASCAR Racing, IndyCar Racing II and Grand Prix Legends under "Unknown/unnamed".[^ref-12]
 
-**Play with:** DOSBox (early), Windows compatibility (later)
+**Play with:** DOSBox for the DOS games. Grand Prix Legends and the games from NASCAR Racing 3 onward are Windows games.
 
 - **1989** — [[1989 - Indianapolis 500 - The Simulation|Indianapolis 500: The Simulation]]
 - **1993** — [[1993 - IndyCar Racing|IndyCar Racing]]
@@ -331,7 +328,7 @@ Papyrus used its own in-house engines; no source gives them consistent names, an
 
 Impressions' 2D city-builders; Emperor was the last to use the same 2D-sprite engine as the earlier titles.[^ref-22]
 
-**Play with:** DOSBox (Caesar I-II), Windows (Caesar III+)
+**Play with:** DOSBox for the DOS versions of Caesar and Caesar II. The later games are for Windows.
 
 - **1992** — [[1992 - Caesar|Caesar]][^ref-20]
 - **1995** — [[1995 - Caesar II|Caesar II]]
@@ -351,7 +348,7 @@ The original Titan engine was used in Empire Earth (Stainless Steel Studios):[^r
 
 ### Strategy Titles (engine unnamed)
 
-No source names a shared engine; Sierra Chest lists these under "Unknown/unnamed".[^ref-12]
+Sierra Chest lists these under "Unknown/unnamed".[^ref-12]
 
 - **1994** — [[1994 - Lords of the Realm|Lords of the Realm]]
 - **1996** — [[1996 - Lords of the Realm II|Lords of the Realm II]]
@@ -366,7 +363,9 @@ No source names a shared engine; Sierra Chest lists these under "Unknown/unnamed
 
 ## Coktel Vision / Gob Engine
 
-**Play with:** ScummVM. Inca II and The Last Dynasty are detected by ScummVM's Gob engine but do not appear on its compatibility list.[^ref-5][^ref-23]
+ScummVM's Gob engine runs adventure games made by Coktel Vision.[^ref-31]
+
+**Play with:** ScummVM. Its Gob engine also covers Inca II, The Last Dynasty and Playtoons 1 to 5, but they are not on its compatibility list.[^ref-31][^ref-5][^ref-23]
 
 - **1991** — [[1991 - Fascination|Fascination]]
 - **1991** — [[1991 - Gobliiins|Gobliiins]]
@@ -391,6 +390,8 @@ No source names a shared engine; Sierra Chest lists these under "Unknown/unnamed
 
 ## Valve / GoldSrc Engine
 
+All nine games are in Wikipedia's account of the engine.[^ref-32]
+
 - **1998** — [[1998 - Half-Life|Half-Life]]
 - **1999** — [[1999 - Half-Life - Opposing Force|Half-Life: Opposing Force]]
 - **1999** — [[1999 - Team Fortress Classic|Team Fortress Classic]]
@@ -403,18 +404,20 @@ No source names a shared engine; Sierra Chest lists these under "Unknown/unnamed
 
 ---
 
-## Homeworld Engines
+## Homeworld Series (engine unnamed)
 
-- **1999** — [[1999 - Homeworld|Homeworld]] — Engine: Homeworld
-- **2000** — [[2000 - Homeworld - Cataclysm|Homeworld: Cataclysm]] — Engine: Homeworld
-- **2003** — [[2003 - Homeworld 2|Homeworld 2]] — Engine: Homeworld 2
-- **2015** — [[2015 - Homeworld Remastered Collection|Homeworld Remastered]] — Engine: Homeworld 2
-- **2016** — [[2016 - Homeworld - Deserts of Kharak|Homeworld: Deserts of Kharak]] — Engine: Unity 5
-- **2024** — [[2024 - Homeworld 3|Homeworld 3]] — Engine: Unreal Engine 4
+Later games in the series used [[#Unity Engine (Modern Projects)|Unity]] and [[#Unreal Engine|Unreal]].
+
+- **1999** — [[1999 - Homeworld|Homeworld]]
+- **2000** — [[2000 - Homeworld - Cataclysm|Homeworld: Cataclysm]]
+- **2003** — [[2003 - Homeworld 2|Homeworld 2]]
+- **2015** — [[2015 - Homeworld Remastered Collection|Homeworld Remastered]]
 
 ---
 
 ## LithTech Engine (Monolith)
+
+Wikipedia lists all three among the engine's games.[^ref-33]
 
 - **2000** — [[2000 - No One Lives Forever|No One Lives Forever]]
 - **2002** — [[2002 - No One Lives Forever 2|No One Lives Forever 2]]
@@ -423,6 +426,8 @@ No source names a shared engine; Sierra Chest lists these under "Unknown/unnamed
 ---
 
 ## Unreal Engine
+
+Versions per Wikipedia and PCGamingWiki.[^ref-34][^ref-35]
 
 - **2004** — [[2004 - Tribes - Vengeance|Tribes: Vengeance]] — Version: Unreal 2 (modified; Vengeance engine)
 - **2005** — [[2005 - SWAT 4|SWAT 4]] — Version: Unreal 2 (Vengeance)
@@ -434,7 +439,9 @@ No source names a shared engine; Sierra Chest lists these under "Unknown/unnamed
 
 ---
 
-## Adventure Game Studio (Fan Projects)
+## Adventure Game Studio (Fan and Independent Projects)
+
+Sources for nine of these games are in the note;[^ref-36] the rest are on each game's page.
 
 - **2001** — [[2001 - King's Quest I VGA Remake|King's Quest I VGA (AGDI)]]
 - **2002** — [[2002 - King's Quest II+ - Romancing the Stones|King's Quest II: Romancing the Stones (AGDI)]]
@@ -465,6 +472,8 @@ Fan games built with Sierra's AGI; MobyGames lists both in its AGI engine group.
 
 ## Unity Engine (Modern Projects)
 
+Sources for twelve of these games are in the note;[^ref-37] the rest are on each game's page.
+
 - **2012** — [[2012 - Cognition - An Erica Reed Thriller|Cognition]]
 - **2013** — [[2013 - Fester Mudd - Curse of the Gold|Fester Mudd: Curse of the Gold]]
 - **2013** — [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry: Reloaded]]
@@ -473,6 +482,7 @@ Fan games built with Sierra's AGI; MobyGames lists both in its AGI engine group.
 - **2014** — [[2014 - Gold Rush Anniversary|Gold Rush! Anniversary]]
 - **2014** — [[2014 - Moebius - Empire Rising|Moebius: Empire Rising]]
 - **2015** — [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger]]
+- **2016** — [[2016 - Homeworld - Deserts of Kharak|Homeworld: Deserts of Kharak]] (Unity 5)
 - **2018** — [[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]]
 - **2018** — [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]]
 - **2018** — [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|LSL: Wet Dreams Don't Dry]]
@@ -492,38 +502,22 @@ Fan games built with Sierra's AGI; MobyGames lists both in its AGI engine group.
 ## Torque Game Engine
 
 - **2001** — [[2001 - Tribes 2|Tribes 2]] — Torque was originally developed by Dynamix for Tribes 2[^ref-24]
-- **2008** — [[2008 - Ace of Aces|Ace of Aces]]
-- **2010** — [[2010 - The Silver Lining|The Silver Lining]]
+- **2008** — [[2008 - Ace of Aces|Ace of Aces]][^ref-38]
+- **2010** — [[2010 - The Silver Lining|The Silver Lining]][^ref-39]
 
 ---
 
 ## Engine Unconfirmed
 
-These games were listed under an engine above in earlier versions of this index, but no source confirms it. Sierra Chest lists them under "Unknown/unnamed".[^ref-12]
+Sierra Chest lists these games under "Unknown/unnamed".[^ref-12]
 
-- **1992** — [[1992 - Inca|Inca]] — ScummVM's Gob engine detects only Inca II[^ref-23]
+- **1992** — [[1992 - Inca|Inca]] — shares file formats with Coktel's other games but "uses a different engine", per ScummVM[^ref-31]
 - **1994** — [[1994 - Aces of the Deep|Aces of the Deep]]
-- **1994** — [[1994 - Metaltech - Battledrome|Metaltech: Battledrome]]
+- **1994** — [[1994 - Metaltech - Battledrome|Metaltech: Battledrome]] — the Dynamix Wiki files it under 3Space[^ref-40]
 - **1995** — [[1995 - The Lost Mind of Dr. Brain|Lost Mind of Dr. Brain]] — not in ScummVM's SCI version list[^ref-1]
 - **1996** — [[1996 - The Time Warp of Dr. Brain|Time Warp of Dr. Brain]] — not in ScummVM's SCI version list[^ref-1]
 - **1999** — [[1999 - Curse You! Red Baron|Curse You! Red Baron]]
 - **2006** — [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra MiniGolf Adventures]] — developed by Wanako Games, not Dynamix; Sierra Chest lists its Deluxe edition under "Unknown/unnamed"[^ref-12]
-
----
-
-## Emulator Quick Reference
-
-| Engine Type | Best Emulator/Runtime |
-|-------------|----------------------|
-| ADL (1980–1983) | ScummVM |
-| AGI (1984–1989) | ScummVM |
-| SCI (1988–1996) | ScummVM |
-| Dynamix Adventures (DGDS) | ScummVM |
-| Coktel/Gob | ScummVM |
-| DOS Flight/Racing Sims | DOSBox |
-| Windows 95/98 Games | dgVoodoo2 + Compatibility Mode |
-| GoldSrc (Half-Life) | Native Steam |
-| Modern Unity/AGS | Native Windows/Mac/Linux |
 
 ---
 
@@ -568,4 +562,15 @@ These games were listed under an engine above in earlier versions of this index,
 [^ref-26]: [Wikipedia – Quest for Glory II: Trial by Fire](https://en.wikipedia.org/wiki/Quest_for_Glory_II:_Trial_by_Fire) – "The game's interface is a text parser"
 [^ref-27]: [ScummVM source – engines/sci/detection.cpp](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection.cpp) – under "SCI2.1 games": "hoyle5" "Hoyle Classic Games", "hoyle5bridge" "Hoyle Bridge", "hoyle5solitaire" "Hoyle Solitaire", "realm" "The Realm"; source comments "floppy is SCI1, CD SCI1.1" (sq4) and "floppy is SCI2, CD SCI2.1" (pq4)
 [^ref-28]: [ScummVM Wiki – ADL (archived May 2024)](http://web.archive.org/web/20240505215014/https://wiki.scummvm.org/index.php/ADL) – "ADL stands for 'Adventure Development Language'. It was created by Ken Williams"; "known as the Hi-Res Adventure series"; "Hi-Res Adventure #2 - Wizard and the Princess/Adventure in Serenia (1980)"
-
+[^ref-29]: [US Copyright Office – Codename Iceman, PA0000659027](https://publicrecords.copyright.gov/detailed-record/voyager_11477182) – first published March 2, 1990
+[^ref-30]: [The Sierra News Magazine, Vol. 3 No. 3 (Fall 1990), Internet Archive](https://archive.org/details/Sierra_News_Magazine_The_Volume_3_Number_3_Fall_1990_1990_Sierra_On-Line_US) – "Bill Davis, whose Jones in the Fast Lane has just hit the streets"
+[^ref-31]: [ScummVM Wiki – Gob](https://wiki.scummvm.org/index.php/Gob) – "Engine to run adventure games created by Coktel Vision"; list of games; "Inca 1 also uses the same file formats as the other games, but it uses a different engine"
+[^ref-32]: [Wikipedia – GoldSrc](https://en.wikipedia.org/wiki/GoldSrc) – table of games using the engine
+[^ref-33]: [Wikipedia – LithTech](https://en.wikipedia.org/wiki/LithTech) – games made with the engine
+[^ref-34]: Wikipedia – [Tribes: Vengeance](https://en.wikipedia.org/wiki/Tribes:_Vengeance); [SWAT 4](https://en.wikipedia.org/wiki/SWAT_4); [King's Quest (2015)](https://en.wikipedia.org/wiki/King%27s_Quest_(2015_video_game)) – engine given in each infobox
+[^ref-35]: PCGamingWiki – [Leisure Suit Larry: Box Office Bust](https://www.pcgamingwiki.com/wiki/Leisure_Suit_Larry:_Box_Office_Bust); [Homeworld 3](https://www.pcgamingwiki.com/wiki/Homeworld_3); [Tribes 3: Rivals](https://www.pcgamingwiki.com/wiki/Tribes_3:_Rivals) – engine given for each game
+[^ref-36]: AGD Interactive – [King's Quest I](https://www.agdinteractive.com/games/kq1/about/aboutrelease.html); [King's Quest II](https://www.agdinteractive.com/games/kq2/about/aboutrelease.html); Wikipedia – [Al Emmo](https://en.wikipedia.org/wiki/Al_Emmo_and_the_Lost_Dutchman%27s_Mine); [Vohaul Strikes Back](https://en.wikipedia.org/wiki/Space_Quest:_Vohaul_Strikes_Back); PCGamingWiki – [Quest for Infamy](https://www.pcgamingwiki.com/wiki/Quest_for_Infamy); [Order of the Thorne](https://www.pcgamingwiki.com/wiki/Order_of_the_Thorne:_The_King%27s_Challenge); [Mage's Initiation](https://www.pcgamingwiki.com/wiki/Mage%27s_Initiation:_Reign_of_the_Elements); [ScummVM compatibility list](https://www.scummvm.org/compatibility/) – Space Quest: Incinerations and Gobliiins 5, listed with "ags:" IDs
+[^ref-37]: Wikipedia – [Cognition](https://en.wikipedia.org/wiki/Cognition:_An_Erica_Reed_Thriller); [Hero-U](https://en.wikipedia.org/wiki/Hero-U:_Rogue_to_Redemption); PCGamingWiki – [Fester Mudd](https://www.pcgamingwiki.com/wiki/Fester_Mudd:_Curse_of_the_Gold_-_Episode_1); [Leisure Suit Larry: Reloaded](https://www.pcgamingwiki.com/wiki/Leisure_Suit_Larry_in_the_Land_of_the_Lounge_Lizards:_Reloaded); [Gold Rush! Anniversary](https://www.pcgamingwiki.com/wiki/Gold_Rush!_Anniversary); [Moebius](https://www.pcgamingwiki.com/wiki/Moebius:_Empire_Rising); [Cluck Yegger](https://www.pcgamingwiki.com/wiki/Cluck_Yegger_in_Escape_From_The_Planet_of_The_Poultroid); [Deserts of Kharak](https://www.pcgamingwiki.com/wiki/Homeworld:_Deserts_of_Kharak); [Wet Dreams Don't Dry](https://www.pcgamingwiki.com/wiki/Leisure_Suit_Larry:_Wet_Dreams_Don%27t_Dry); [Wet Dreams Dry Twice](https://www.pcgamingwiki.com/wiki/Leisure_Suit_Larry:_Wet_Dreams_Dry_Twice); [Colossal Cave](https://www.pcgamingwiki.com/wiki/Colossal_Cave); [Pharaoh: A New Era](https://www.pcgamingwiki.com/wiki/Pharaoh:_A_New_Era) – engine given for each game
+[^ref-38]: [Giant Bomb – Ace of Aces (Wayback, June 2013)](https://web.archive.org/web/20130628092553/http://www.giantbomb.com/ace-of-aces/3030-31893/) – "built on Garage Game's 'Torque' engine"
+[^ref-39]: [PCGamingWiki – The Silver Lining](https://www.pcgamingwiki.com/wiki/The_Silver_Lining) – Torque Game Engine
+[^ref-40]: [Dynamix Wiki – Metaltech: Battledrome](https://dynamix.fandom.com/wiki/Metaltech:_Battledrome) – "3Space Games" category
