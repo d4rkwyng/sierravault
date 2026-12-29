@@ -10,7 +10,7 @@ series: Crazy Nick's Software Picks
 engine: SCI1.1
 protagonist: Robin Hood
 sierra_lineage: Core Sierra
-last_updated: '2026-12-20'
+last_updated: '2026-12-29'
 description: 'Crazy Nick''s Software Picks: Robin Hood''s Games of Skill and Chance
   is a 1992 Sierra On-Line budget compilation for DOS that repackages three mini-games
   from Conquests of the Longbow: Archery, Nine Men''s Morris and Sticks.'
@@ -18,7 +18,7 @@ tags: [1990s, crazy-nick-s-software-picks, sci, sierra, strategy]
 ---
 # Crazy Nick's Software Picks: Robin Hood's Games of Skill and Chance
 
-<small style="color: gray">Last updated: December 20, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -78,7 +78,7 @@ No full or scored review of this pack from 1992 has been found, but the press di
 | *PC Games* #17, "Software for $9.95" | October 1992 | News item | Lists all five packs[^ref-26] |
 | *Game Players PC Entertainment* Vol. 5 No. 4, news column | 1992 (cover: "Display Until September 8, 1992") | News item | Line "on shelves now"[^ref-27] |
 
-*Computer Gaming World*'s September 1992 survey of budget software gave the line's price as $9.95, "pre-printed on the packaging as 'marked down' from $14.95 — although we know of no copies released at the higher price". It said each pack had "two or three games of varying quality with VGA / EGA graphics and full sound support", and listed this one as "Robin Hood's Games of Skill & Chance (with Archery, Nine Men's Morris and Sticks to make the Rennassiance [sic] fair)". It gave no verdict on this pack.[^ref-24]
+*Computer Gaming World*'s September 1992 survey of budget software gave the line's price as $9.95, "pre-printed on the packaging as 'marked down' from $14.95 — although we know of no copies released at the higher price". It said each pack had "two or three games of varying quality with VGA / EGA graphics and full sound support", and listed this one as "Robin Hood's Games of Skill & Chance (with Archery, Nine Men's Morris and Sticks to make the Rennassiance [sic] fair)". It gave no verdict on this pack.[^ref-24] *Computer Game Review* mentioned the line in an October 1992 news item: "there are some fine games," it said, but owners of Sierra's Hoyle series would "be picking up a lot of the same products."[^ref-32]
 
 The magazine's October 1992 "Taking A Peek" column gave the pack a short descriptive entry: "Brave Sir Robin invites all-comers to a little tournament commemorating his heroic deeds in Conquest of the Longbow. Included in this package are all three major action sequences from Longbow, including the archery practice sequence, the Nine Men's Morris strategy game (a medieval board game of skill) and the famous stick fighting 'game,' played first by Robin and Little John." It listed the price as $9.95.[^ref-25]
 
@@ -86,7 +86,7 @@ The magazine's October 1992 "Taking A Peek" column gave the pack a short descrip
 
 *PC Games* (Germany) also ran a short news preview in its December 1992 issue, headed "Nick's Picks Crazy Software", on the line's arrival. It described the packs as holding the action sequences of larger Sierra games and said buyers could spend hours "beim Bogenschießen mit Robin Hood im Wald" (roughly, "shooting arrows with Robin Hood in the forest"). The line was expected at a budget price of "zwischen zehn und zwanzig Mark" (between ten and twenty marks), and a caption credits the pictured sequences to Conquests of the Longbow. It was a news preview, not a review.[^ref-29]
 
-Sierra had announced the line in InterAction's Summer 1992 News Notes[^ref-3][^ref-21]. In its Winter 1992 issue, Sierra's magazine said that "Bargain software lovers made the first five titles of Nick's Picks such a hit" that five new titles were following[^ref-23]. That is Sierra's own promotional claim, not an independent sales figure. By Spring 1993 Sierra's own magazine carried an advertisement offering any two Nick's Picks for $14.95 or all five for $29.95, against a listed "Reg. Price $9.95 ea." for each, on VGA 3.5" low-density disks that "will also support EGA or Tandy VGA"; the offer expired on April 15, 1993[^ref-28].
+Sierra had announced the line in InterAction's Summer 1992 News Notes[^ref-3][^ref-21]. In its Winter 1992 issue, Sierra's magazine said that "Bargain software lovers made the first five titles of Nick's Picks such a hit" that five new titles were following[^ref-23]. That is Sierra's own promotional claim, not an independent sales figure. By Spring 1993 Sierra's own magazine carried an advertisement offering any two Nick's Picks for $14.95 or all five for $29.95, against a listed "Reg. Price $9.95 ea." for each, on VGA 3.5" low-density disks that "will also support EGA or Tandy VGA"; the offer expired on April 15, 1993[^ref-28]. In Britain, a price list in *PC Review*'s September 1992 issue had the pack at £6.96[^ref-33].
 
 ### Modern Assessment
 
@@ -94,7 +94,7 @@ Later coverage is thin. In the 2011 Super Adventures in Gaming guest post, mecha
 
 **User ratings:**
 - **MyAbandonware:** 3.67/5 (3 votes)[^ref-4]
-- **MobyGames:** no Moby Score; collected by 6 players as of December 2026[^ref-1]
+- **MobyGames:** no Moby Score[^ref-1]
 
 ## Development
 
@@ -104,7 +104,7 @@ InterAction described the first five Crazy Nick's packs as sequences "extracted 
 
 ### Production
 
-The pack was developed and published by Sierra On-Line[^ref-1]. Sierra Chest gives its first release as June 5, 1992[^ref-2], which is consistent with InterAction's "May or June" forecast[^ref-3]. It shipped in a blister card on a single 3.5" floppy[^ref-2]. InterAction compared the blister packs to Sierra/Dynamix hint book packaging[^ref-3].
+The pack was developed and published by Sierra On-Line[^ref-1]. Sierra Chest and LaunchBox date it to June 5, 1992, but neither says where that comes from[^ref-2][^ref-30]. MobyGames gives only the year[^ref-1], and Sierra had promised the line for "May or June"[^ref-3]. It was in shops by late summer, when *Game Players PC Entertainment* reported the line "on shelves now"[^ref-27]. It shipped in a blister card on a single 3.5" floppy[^ref-2]. InterAction compared the blister packs to Sierra/Dynamix hint book packaging[^ref-3].
 
 **Development Credits:**[^ref-17]
 - **Director:** [[Bill Davis]]
@@ -117,7 +117,7 @@ The pack was developed and published by Sierra On-Line[^ref-1]. Sierra Chest giv
 ### Technical Specifications
 
 **DOS Version:**
-- **Engine:** SCI1.1[^ref-6]
+- **Engine:** SCI1.1, per PCGamingWiki, which relies on an old Wikipedia list of SCI games[^ref-6][^ref-31]
 - **Graphics:** EGA and VGA[^ref-24][^ref-26]; Sierra's announcement mentioned only VGA[^ref-3]
 - **Audio:** "major sound card support" per InterAction[^ref-3]; MIDI title music[^ref-8]
 - **Media:** Single 3.5" low-density floppy disk[^ref-2][^ref-26]
@@ -138,7 +138,7 @@ No cut content has been documented for this compilation.
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original release | June 5, 1992 | DOS | Initial release[^ref-2] |
+| Original release | Mid-1992 (June 5 per Sierra Chest and LaunchBox) | DOS | Initial release[^ref-2][^ref-30] |
 
 ScummVM's SCI engine detects this pack under the game ID `cnick-longbow`, as an English DOS release[^ref-22].
 
@@ -209,7 +209,7 @@ No dedicated hint book or strategy guide is known for this budget release.
 
 ## References
 
-[^ref-1]: [MobyGames – Crazy Nick's Software Picks: Robin Hood's Games of Skill and Chance](https://www.mobygames.com/game/95474/crazy-nicks-software-picks-robin-hoods-games-of-skill-and-chance/) – release year, developer, publisher, description of the three mini-games, perspective/interface/pacing, collected-by count
+[^ref-1]: [MobyGames – Crazy Nick's Software Picks: Robin Hood's Games of Skill and Chance](https://www.mobygames.com/game/95474/crazy-nicks-software-picks-robin-hoods-games-of-skill-and-chance/) – release year, developer, publisher, description of the three mini-games, perspective/interface/pacing
 [^ref-2]: [Sierra Chest – Crazy Nick's Software Picks: Robin Hood](https://sierrachest.com/index.php?a=games&id=719&title=crazy-nick-robin&fld=general) – first release 1992-06-05, series context, origin in Conquests of the Longbow, Archery/Nine Men's Morris/Sticks rules and controls
 [^ref-3]: [InterAction Magazine, Vol. V No. 2, Summer 1992 (Sierra On-Line), "News Notes"](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) – announcement of the Crazy Nick's line: VGA, May/June availability, contents, about $10, blister packs, sound card support
 [^ref-4]: [MyAbandonware – Robin Hood's Games of Skill and Chance (1992)](https://www.myabandonware.com/game/crazy-nick-s-software-picks-robin-hood-s-games-of-skill-and-chance-bo2) – user rating, download size
@@ -230,3 +230,7 @@ No dedicated hint book or strategy guide is known for this budget release.
 [^ref-27]: [Game Players PC Entertainment Vol. 5 No. 4, 1992 (Internet Archive)](https://archive.org/details/GPPCEVol5No4) – news column, Sierra item: $9.95 Nick's Picks "on shelves now", five packs named; cover marked "Display Until September 8, 1992"
 [^ref-28]: [InterAction Magazine, Vol. VI No. 1, Spring 1993 (Sierra On-Line), p. 21, "Nick's Picks Special!" advertisement (Internet Archive)](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) – Sierra's own ad (the archive.org item is labelled June 1993; the printed issue date is Spring 1993): "Reg. Price $9.95 ea.", any 2 for $14.95 or all 5 for $29.95, VGA 3.5" LD disks that also support EGA or Tandy VGA, offer expires 4/15/93. Promotional material, not independent reporting
 [^ref-29]: [PC Games (Germany), December 1992 (Internet Archive)](https://archive.org/details/PC.Games.N003.1992.12-fl0n) – NEWS section, p. 12 (unnumbered): "Nick's Picks Crazy Software" preview; quoted German "beim Bogenschießen mit Robin Hood im Wald vergnügen" and "zwischen zehn und zwanzig Mark"
+[^ref-30]: [LaunchBox Games Database – Robin Hood's Games of Skill and Chance](https://gamesdb.launchbox-app.com/games/details/108482) – release date June 5, 1992, no source given
+[^ref-31]: [Wikipedia – List of Sierra's Creative Interpreter games (Wayback Machine, 2019)](https://web.archive.org/web/20190817233101/https://en.wikipedia.org/wiki/List_of_Sierra%27s_Creative_Interpreter_games) – "Crazy Nick's (All 5 of them)" listed under SCI1.1, interpreter 1.001.029
+[^ref-32]: [Computer Game Review #15, October 1992 (Internet Archive)](https://archive.org/details/computer-game-review-issue-15-october-1992) – news item on budget software, including the Crazy Nick's line at around $10
+[^ref-33]: [PC Review (UK) #11, September 1992 (Internet Archive)](https://archive.org/details/PC_Review_Issue_11_1992-09_EMAP_Images_GB) – price list: "Games of Skill & Chance (Nicks Picks) £6.96"
