@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: High-resolution SVGA graphics engine
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-11-12'
+last_updated: '2026-12-29'
 description: '*Front Page Sports: Football Pro ''96* was an American football
   simulation developed by Dynamix and published by Sierra On-Line on CD-ROM for
   DOS in late 1995.'
@@ -19,7 +19,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports Football Pro '96
 
-<small style="color: gray">Last updated: November 12, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ tags: [1990s, front-page-sports, sierra]
 
 MobyGames describes the changes as "mostly cosmetic": new high-resolution SVGA graphics, made of rotoscoped sprites over polygonal stadiums, plus the yearly stats update, which added the expansion Carolina Panthers and Jacksonville Jaguars.[^ref-1] IGN credits it with "crisp new SVGA graphics, extensive play calling options, and perhaps a deeper career mode than any other football game before."[^ref-2]
 
-Critics in 1995–96 still rated it the best football simulation available, while many noted how little had changed from '95.[^ref-34][^ref-35][^ref-41] *Computer Gaming World*'s November 1996 readers' poll ranked it the #2 sports game, with a 7.78 rating.[^ref-33]
+Several critics in 1995–96 still rated it the best football simulation available, while many noted how little had changed from '95.[^ref-34][^ref-35][^ref-41] *Computer Gaming World*'s November 1996 readers' poll ranked it the #2 sports game, with a 7.78 rating.[^ref-33]
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-1]
@@ -66,7 +66,7 @@ The game covers all 30 NFL teams, including the new Carolina and Jacksonville fr
 
 ### Career Mode
 
-*Computer Gaming World* called career leagues "the heart of the game's system."[^ref-34] Players draft and build a franchise, assign training-camp time to develop skills, make trades, sign free agents and cut players. Each new season brings retirements, and new players come from the college and supplemental drafts.[^ref-34] The reviewer found the trade AI "much improved," but trades were still one-for-one. Looking ahead, he named modem play as a must for Sierra's future versions, along with "perhaps a salary cap feature that would impact team management much as it does in the real NFL."[^ref-34]
+*Computer Gaming World* called career leagues "the heart of the game's system."[^ref-34] Players draft and build a franchise, assign training-camp time to develop skills, make trades, sign free agents and cut players. Each new season brings retirements, and new players come from the college and supplemental drafts.[^ref-34] The reviewer found the trade AI "much improved," but trades were still one-for-one. Looking ahead, the review named modem play as a must for Sierra's future versions, along with "perhaps a salary cap feature that would impact team management much as it does in the real NFL."[^ref-34]
 
 ### Multiplayer
 
@@ -82,14 +82,18 @@ Two players can play on the same machine.[^ref-1][^ref-34] *Computer Gaming Worl
 | GameSpot (May 1996) | 8.1/10 | By Hugo Foster[^ref-35] |
 | *Digitiser* (Feb 1996) | 83% | "Without question the best US footer around"[^ref-37] |
 | *PC Player* (Denmark) | 85% | Per MobyGames[^ref-39][^ref-41] |
-| *High Score* (Sweden) | 4/5 | Per MobyGames[^ref-39][^ref-41] |
+| *High Score* (Sweden) | 80% | Per MobyGames[^ref-39][^ref-41] |
+| *CGR* (Feb 1996) | 88, 87 and 90 | Three editors' scores: Frank Snyder, Ted Chapman and Scott Gehrs[^ref-32] |
+| *Génération 4* (France, Feb 1996) | 4 stars, "Hit" | Short review[^ref-43] |
+| *PC Joker* (Germany, May 1996) | 63% | Compared with *NFL Quarterback Club 96* (65%) and *Unnecessary Roughness '96* (64%)[^ref-44] |
+| *PC Action* (Germany) | 75% | Per MobyGames[^ref-39] |
 | *Online Gaming Review* (Nov 1995) | 5/10 | First-look preliminary rating[^ref-36] |
-| MobyGames critic average | 73% | From 7 ratings, as of September 2025;[^ref-40] Moby Score 7.1[^ref-1] |
+| MobyGames critic average | 74% | From 9 ratings, as of December 2026 (73% from 7 in September 2025);[^ref-39][^ref-40] Moby Score 7.1[^ref-1] |
 | MyAbandonware | 4.6/5 | User rating, 5 votes[^ref-8] |
 
-*Computer Gaming World*'s Dennis McCauley wrote that the game had "run circles around its competition every fall since its release in 1992." He found it hard to recommend to '95 owners: "First time buyers or owners of older editions, however, should look no further than Football Pro '96. Warts and all, its still the best of the bunch, by far."[^ref-34] He also reported sound problems, mouse problems and a crash to DOS after a simulated Super Bowl, which lost that game's results and statistics. Sierra "quickly released a patch."[^ref-34] To test how authentically the game replays a real NFL season, the review ran a simulated season. Its results included the Carolina Panthers making the playoffs, which the review called a huge surprise, and San Francisco beating Miami 7-6 in the game's own Super Bowl; the Green Bay Packers missed the playoffs.[^ref-34] The review also called the kicking game "a little skewed," with "way too many missed field goals and punt return touchdowns, and no kickoff return touchdowns."[^ref-34]
+*Computer Gaming World*'s Dennis McCauley wrote that the game had "run circles around its competition every fall since its release in 1992." The review left '95 owners to decide whether the improved look was worth the price: "First time buyers or owners of older editions, however, should look no further than Football Pro '96. Warts and all, its still the best of the bunch, by far."[^ref-34] It also reported sound problems, mouse problems and a crash to DOS after a simulated Super Bowl, which lost that game's results and statistics. Sierra "quickly released a patch."[^ref-34] To test how authentically the game replays a real NFL season, the review ran a simulated season. Its results included the Carolina Panthers making the playoffs, which the review called a huge surprise, and San Francisco beating Miami 7-6 in the game's own Super Bowl; the Green Bay Packers missed the playoffs.[^ref-34] The review also called the kicking game "a little skewed," with "way too many missed field goals and punt return touchdowns, and no kickoff return touchdowns."[^ref-34]
 
-GameSpot called it "arguably the best football game available for the PC" but warned: "If Football Pro '96 has a major flaw, it's that it bears too close a resemblance to its immediate predecessor."[^ref-35] *CGR* wrote, "It's difficult to conceive how this game could be made better."[^ref-32] *Online Gaming Review*'s first look was harsher: "Overall, FPS96 is just FPS95 with a facelift, and the facelift is likely to be painful for those without a hefty machine."[^ref-36]
+GameSpot called it "arguably the best football game available for the PC" but warned: "If Football Pro '96 has a major flaw, it's that it bears too close a resemblance to its immediate predecessor."[^ref-35] *CGR* wrote, "It's difficult to conceive how this game could be made better."[^ref-32] *Online Gaming Review*'s first look was harsher: "Overall, FPS96 is just FPS95 with a facelift, and the facelift is likely to be painful for those without a hefty machine."[^ref-36] France's *Génération 4* called it indispensable for enthusiasts, though it regretted that the game was only in English and wanted a Pentium with 16 MB to run comfortably.[^ref-43] *PC Joker* saw little difference between the game and *Unnecessary Roughness '96*, complained that owners of older versions had no upgrade offer, and thought none of the three football games it compared was a must-have.[^ref-44]
 
 In *Computer Gaming World*'s November 1996 readers' poll, *FPS Football Pro '96* placed #2 among sports games (7.78) and #33 overall.[^ref-33]
 
@@ -101,11 +105,11 @@ MobyGames lists a Moby Score of 7.1.[^ref-1] A Vogons forum user, posting in 200
 
 ### Origins
 
-[[Dynamix]] built the Front Page Sports football line for Sierra. The Digital Antiquarian calls Dynamix "the most consistent of Sierra's subsidiary studios," and notes its 1994 releases, which included *Football Pro '95*.[^ref-5] *Football Pro '96* was the series' fourth version.[^ref-42] *Online Gaming Review* reported that it reached stores "after several delays." In an online conference earlier that year, the developers had said that "the only major improvement to this year's version would be the new graphics."[^ref-36]
+[[Dynamix]] built the Front Page Sports football line for Sierra. The Digital Antiquarian calls Dynamix "the most consistent of Sierra's subsidiary studios," and notes its 1994 releases, which included *Football Pro '95*.[^ref-5] *Football Pro '96* was the series' fourth version.[^ref-42] *Online Gaming Review* reported that it reached stores "after several delays." By its account, the developers "essentially said" in an online conference earlier that year that the new graphics would be the only major improvement.[^ref-36]
 
 ### Production
 
-MobyGames credits 37 people.[^ref-1][^ref-31] Key credits:[^ref-31]
+MobyGames credits 36 people.[^ref-1][^ref-31] Key credits:[^ref-31]
 - **Original Design:** Patrick Cook
 - **Additional Design:** Scott Youngblood, Doug Johnson
 - **Associate Producer:** Scott Youngblood
@@ -213,7 +217,7 @@ The game is preserved on the Internet Archive, and the v1.01 patch is archived s
 
 ## References
 
-[^ref-1]: [MobyGames – Front Page Sports: Football Pro '96 Season](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/) – DOS 1995, Dynamix/Sierra, game description, Moby Score 7.1, 37 credited people, 1–2 offline players
+[^ref-1]: [MobyGames – Front Page Sports: Football Pro '96 Season](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/) – DOS 1995, Dynamix/Sierra, game description, Moby Score 7.1, 1–2 offline players
 [^ref-2]: [IGN – Front Page Sports: Football Pro '96](https://www.ign.com/games/front-page-sports-football-pro-96) – "perhaps a deeper career mode than any other football game before"; initial release listed Dec 30, 1995
 [^ref-3]: [En-Academic – Front Page Sports Football Pro](https://en-academic.com/dic.nsf/enwiki/4856623) – Mirror of an earlier Wikipedia revision: the '96 version's problems, play editor RAM needs and slow simulations
 [^ref-5]: [The Digital Antiquarian – Making Sierra Pay](https://www.filfre.net/2021/08/making-sierra-pay/) – Dynamix as "the most consistent of Sierra's subsidiary studios" (1994, Football Pro '95)
@@ -223,14 +227,16 @@ The game is preserved on the Internet Archive, and the v1.01 patch is archived s
 [^ref-26]: [Sierra Help – FPS Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/FPSSeriesUpdates.html) – Lists the fbp9611 (1.01) patch and the lgeupdat league update for Football Pro '96
 [^ref-29]: [Internet Archive – Front Page Sports Football Pro '96 Season](https://archive.org/details/msdos_Front_Page_Sports_Football_Pro_96_Season_1995) – DOS version archive
 [^ref-31]: [MobyGames – Football Pro '96 Season credits (DOS)](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/credits/dos/) – Original Design Patrick Cook; Additional Design Scott Youngblood, Doug Johnson; music Christopher Stevens, Timothy Steven Clarke; motion data by Biovision; also Simulation, Play Editor and Shell & Stats Programming, Lead Production Artist, 3D Artist and Testing credits
-[^ref-32]: [CGR Reviews – Front Page Sports: Football Pro '96 (Feb 1996, archived)](https://web.archive.org/web/19961221184947/http://www.nuke.com/cgr/reviews/9602/fpsfoot/fpsfoot.htm) – Editors, STATS Inc. data, league converter, requirements, "One Player"
+[^ref-32]: [CGR Reviews – Front Page Sports: Football Pro '96 (Feb 1996, archived)](https://web.archive.org/web/19961221184947/http://www.nuke.com/cgr/reviews/9602/fpsfoot/fpsfoot.htm) – Editors, STATS Inc. data, league converter, requirements, "One Player"; three editors' scores (88, 87, 90)
 [^ref-33]: [Computer Gaming World #148 (November 1996), full text](https://archive.org/download/computer-gaming-world-i148/computer-gaming-world-i148_djvu.txt) – Readers' poll: Top Sports Games "2 FPS Football Pro '96 Sierra 7.78"; overall #33; all-time list "11. FPS Football 1995 Sierra, 1994"
 [^ref-34]: [Computer Gaming World #140 (March 1996), full text](https://archive.org/download/Computer_Gaming_World_Issue_140/Computer_Gaming_World_Issue_140_djvu.txt) – Dennis McCauley, "Winner And Still Champion": requirements, modes, CAMS, motion capture, no modem play, career leagues, bugs and patch
 [^ref-35]: [GameSpot – Football Pro '96 Review (archived)](https://web.archive.org/web/20030802034231/http://www.gamespot.com:80/pc/sports/footballpro96/review.html) – Hugo Foster, 8.1, posted 05/01/96; release date 10/31/1995
 [^ref-36]: [Online Gaming Review – Front Page Sports Football Pro '96 Season first-look review (archived)](https://web.archive.org/web/19980208080007/http://ogr.com/reviews/fpsf.shtml) – Drew Hess, 11/30/95, preliminary 5/10; new features, 640×480, CAMS angles, Win95 support
 [^ref-37]: [Digitiser – Front Page Sports Football Pro '96 (12/2/96)](https://www.superpage58.com/digitiser-video-game-reviews-archive-front-page-sports-football-pro-96-pc-1996.htm) – Teletext review, 83%, "10,000 plays and all 30 NFL teams"
 [^ref-38]: [Computer Gaming World #138 (January 1996), full text](https://archive.org/download/Computer_Gaming_World_Issue_138/Computer_Gaming_World_Issue_138_djvu.txt) – Sierra advertisement for Football Pro '96: 10,000-combination playbook, CompuServe league play, motion-capture animation
-[^ref-39]: [MobyGames – Football Pro '96 Season critic reviews (DOS)](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/reviews/dos/) – Critic ratings incl. CGW 4/5, PC Player (DK) 85, High Score 4/5
+[^ref-39]: [MobyGames – Football Pro '96 Season critic reviews (DOS)](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/reviews/dos/) – Average 74% from 9 ratings (December 2026), incl. CGW 80, PC Player (Denmark) 85, High Score 80, PC Action 75
 [^ref-40]: [MobyGames – Football Pro '96 Season critic reviews (archived September 2025)](http://web.archive.org/web/20250914143258/https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/reviews/) – "Average score: 73% (based on 7 ratings)"
 [^ref-41]: [MobyGames – Football Pro '96 Season MobyRank (DOS, archived June 2021)](http://web.archive.org/web/20210618114000/https://www.mobygames.com/game/dos/front-page-sports-football-pro-96-season/mobyrank) – Review excerpts: PC Player (Denmark) 85, "uden tvivl det bedste spil i genren lige nu"; High Score 80 (Jun 1996), "den mest heltäckande och kompletta simulatorn av amerikansk fotboll"
 [^ref-42]: [Wikipedia – Front Page Sports Football](https://en.wikipedia.org/wiki/Front_Page_Sports_Football) – Series history: '96 the fourth version and first with the new high-resolution engine, real NFL players and teams from '95, '99 recall (January 21, 1999), 2000 edition cancelled
+[^ref-43]: [Génération 4 #85 (February 1996), p. 132 – "Football Pro 96"](https://archive.org/details/generation4-magazine-085) – Test Express capsule: four stars and a "Hit" badge (in French)
+[^ref-44]: [PC Joker (May 1996), p. 94 – football comparison](https://archive.org/details/pcjokermai1996images) – Football Pro '96 63% (graphics 62, sound 62, controls 68, motivation 62), 89 DM (in German)
