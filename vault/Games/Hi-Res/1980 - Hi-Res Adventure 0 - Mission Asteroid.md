@@ -10,7 +10,7 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: Astronaut
 sierra_lineage: Core Sierra
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 description: 'Hi-Res Adventure #0: Mission Asteroid is a 1980 Apple II graphic adventure
   by Ken and Roberta Williams for On-Line Systems, an easier introduction to the Hi-Res
   Adventure series in which an astronaut must destroy an asteroid headed for Earth.'
@@ -18,7 +18,7 @@ tags: [1980s, adventure, hi-res-adventure, roberta-williams, sierra]
 ---
 # Hi-Res Adventure #0: Mission Asteroid
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -63,13 +63,18 @@ Items found along the way must be collected and used. The manual's own example i
 
 Games are saved to a separate diskette. The manual warns that the save routine "will blindly clobber any data you may have on the disk"[^ref-22]. Gaming After 40 counts 15 save slots and notes that saving to the original game disk by mistake corrupts it[^ref-4].
 
+> [!warning]- Spoiler: a bug after the ending
+> The game keeps running after the victory message, and its countdown is never switched off. Carl Muckenhoupt found in 2007 that "A few turns after I won, the asteroid impact happened anyway"[^ref-32], and Jason Dyer hit the same bug in 2019[^ref-40].
+
 ## Reception
 
 ### Contemporary Reviews
 
 Mark Marlow reviewed Mission: Asteroid together with Mystery House and The Wizard and the Princess in Computer Gaming World's January–February 1982 issue. Marlow wrote that "MISSION: ASTEROID is the simplest of the group and only requires a few hours to solve," and said of the three games that "The color graphics are superb"[^ref-23].
 
-The Addison-Wesley Book of Atari Software 1984 rated it B- overall. It called the game "a very easy adventure game, at least right up to almost the very end", where the fixed number of moves makes winning "a real bear", and concluded that it was "a well-done winner, totally straightforward and solvable"[^ref-33]. By 1985 the British magazine Computer Gamer found the £9.95 Commodore 64 version, sold there by US Gold, "a bit long in the tooth": "Why buy an old so-so adventure when there are so many good new ones?" It gave 3 each for story line, atmosphere and difficulty, and 2 for value for money[^ref-34].
+The Addison-Wesley Book of Atari Software 1984 rated it B- overall. It called the game "a very easy adventure game, at least right up to almost the very end", where the fixed number of moves makes winning "a real bear", and concluded that it was "a well-done winner, totally straightforward and solvable"[^ref-33]. Garry Francis reviewed the Atari version in the British magazine Page 6 (May/June 1985). Francis disliked its pictures, which "look like they've been drawn by a kindergarten child", and its constant bell, and noted that the color effects did not work on PAL televisions. The verdict on the adventure itself was warmer: "As far as Adventures go, Mission: Asteroid is very good!" Francis thought the simple, logical puzzles ideal for beginners and called the time limit "the real killer"[^ref-39].
+
+By 1985 the British magazine Computer Gamer found the £9.95 Commodore 64 version, sold there by US Gold, "a bit long in the tooth": "Why buy an old so-so adventure when there are so many good new ones?" It gave 3 each for story line, atmosphere and difficulty, and 2 for value for money[^ref-34].
 
 ### Sales Chart
 
@@ -85,8 +90,11 @@ It was eighth for February 1981 sales, missed the March list, and returned at si
 | MyAbandonware | 4.1/5 | 11 votes[^ref-8] |
 | Glitchwave | 2.06/5 | 10 ratings[^ref-14] |
 | IGDB | 6.0/10 | 5 ratings[^ref-19] |
+| The Adventurers' Guild | 25/100 | Joe Pranevich[^ref-41] |
 
 The single MobyGames player review calls it a "short game introducing users to Hi-Res adventures" and says its color graphics are "awful" but "were remarkable for its time" and "a refreshing change to other black-and-white, text-only adventures at the time"[^ref-6].
+
+Joe Pranevich, on The Adventurers' Guild, found the art "uninspired" but thought the time limit "brings a nice dose of tension into an otherwise pretty simple game"[^ref-41]. On Renga in Blue, Jason Dyer called it easy but "absolutely not what I would ever give a beginner", citing awkward parser phrasing[^ref-40].
 
 ## Development
 
@@ -200,3 +208,6 @@ The game is catalogued by databases including IGDB[^ref-19], and its manual and 
 [^ref-36]: [Softalk, June 1981 (Internet Archive)](https://archive.org/details/softalkv1n10jun1981) – Top Thirty for April: sixteenth
 [^ref-37]: [Softalk, July 1981 (Internet Archive)](https://archive.org/details/softalkv1n11jul1981) – Top Thirty for May: 24th
 [^ref-38]: [Softalk, April 1982 (Internet Archive)](https://archive.org/details/softalkv2n08apr1982) – p. 166, readers' poll, Adventure 5
+[^ref-39]: [Page 6, issue 15, May/June 1985](https://page6.org/archive/issue_15/page_16.htm) – Garry Francis, Atari 8-bit review
+[^ref-40]: [Renga in Blue – Mission: Asteroid (1980)](https://bluerenga.blog/2019/08/04/mission-asteroid-1980/) – Jason Dyer, August 4, 2019
+[^ref-41]: [The Adventurers' Guild – Missed Classic: Mission: Asteroid](https://advgamer.blogspot.com/2015/05/missed-classic-8-mission-asteroid-1980.html) – Joe Pranevich; final rating 25
