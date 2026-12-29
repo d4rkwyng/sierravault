@@ -676,7 +676,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1996** — [[1996 - Power Chess|Power Chess]] — Last Updated: 2026-12-21
 - **1997** — [[1998 - Power Chess 98|Power Chess 98]] — Last Updated: 2026-12-07
-- **1999** — [[1999 - Power Chess 2.0|Power Chess 2.0]] — Last Updated: 2026-12-05
+- **1999** — [[1999 - Power Chess 2.0|Power Chess 2.0]] — Last Updated: 2026-12-29
 
 ## Quest for Glory
 
