@@ -342,7 +342,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2008** — [[2008 - Quest for Glory II VGA Remake|Quest for Glory II VGA Remake]] — Last Updated: 2026-12-26
 - **2010** — [[2010 - The Silver Lining|The Silver Lining]] — Last Updated: 2026-12-28
 - **2011** — [[2011 - King's Quest III Redux - To Heir is Human|King's Quest III Redux: To Heir is Human]] — Last Updated: 2026-12-08
-- **2011** — [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]] — Last Updated: 2026-12-21
+- **2011** — [[2011 - Space Quest II VGA Remake|Space Quest II VGA Remake]] — Last Updated: 2026-12-29
 - **2011** — [[2011 - Space Quest - Vohaul Strikes Back|Space Quest: Vohaul Strikes Back]] — Last Updated: 2026-12-05
 - **2012** — [[2012 - Space Quest - Incinerations|Space Quest: Incinerations]] — Last Updated: 2026-12-04
 - **2021** — [[2021 - King's Quest IV Retold|King's Quest IV Retold]] — Last Updated: 2026-12-10
