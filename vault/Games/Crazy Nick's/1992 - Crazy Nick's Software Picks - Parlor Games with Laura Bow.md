@@ -10,7 +10,7 @@ series: Crazy Nick's Software Picks, Laura Bow
 engine: SCI1.1
 protagonist: Laura Bow (opponent)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-13'
+last_updated: '2026-12-29'
 description: 'Crazy Nick''s Software Picks: Parlor Games with Laura Bow is a 1992
   Sierra On-Line budget release that pairs Yacht and Dominoes, taken from Hoyle 3,
   with Laura Bow as the opponent.'
@@ -18,15 +18,15 @@ tags: [1990s, crazy-nick-s-software-picks-laura-bow, sci, sierra]
 ---
 # Crazy Nick's Software Picks: Parlor Games with Laura Bow
 
-<small style="color: gray">Last updated: December 13, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
 Crazy Nick's Software Picks: Parlor Games with Laura Bow is a budget compilation title released by [[Sierra On-Line]] in 1992 as part of their Crazy Nick's Software Picks series[^ref-3]. The game features Laura Bow, the protagonist of Sierra's [[Laura Bow Series|mystery adventure series]], as the player's opponent in two classic parlor games: Yacht (a dice game based on Yahtzee) and Dominoes[^ref-2]. In the summer of 1992, Sierra combined mini arcade sequences, casino, and board games that were originally included in various adventure and Hoyle games, releasing these mini compilations as budget releases in blister cards under the Crazy Nick's Software Picks banner[^ref-3].
 
-Both games were originally included in [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Official Book of Games Volume 3]]: Great Board Games, and the pack's music comes from the same source[^ref-3][^ref-20]. Players can challenge Laura at three different difficulty levels[^ref-2]. Sierra's own InterAction magazine announced the line in its Summer 1992 issue as low-priced VGA games that would retail for around $10[^ref-17].
+Both games were originally included in [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Official Book of Games Volume 3]]: Great Board Games, and the pack's music comes from the same source[^ref-3][^ref-20]. Players can challenge Laura at three different difficulty levels[^ref-2]. Sierra's own InterAction magazine announced the line in its Summer 1992 issue as low-priced VGA games that would retail for around $10[^ref-17], and was still selling this pack by mail in late 1994[^ref-29].
 
-Contemporary coverage consisted of short notices in *Computer Gaming World* and *PC Games* in 1992[^ref-22][^ref-23][^ref-24]. Neither the Sierra Chest nor MobyGames lists a review[^ref-16][^ref-19]. The only full review is a 2011 retrospective guest post by "mecha-neko" on the Super Adventures in Gaming blog, which was negative[^ref-1].
+Contemporary coverage consisted of short notices in *Computer Gaming World* and *PC Games* in 1992[^ref-22][^ref-23][^ref-24]. Neither the Sierra Chest nor MobyGames lists a review[^ref-16][^ref-19]. The only full review found is a 2011 guest post on the Super Adventures in Gaming blog, which was negative[^ref-1].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]], Inc.[^ref-2]
@@ -34,8 +34,8 @@ Contemporary coverage consisted of short notices in *Computer Gaming World* and 
 > **Producer:** [[Tammy Dargan]], Tony Caudill[^ref-13][^ref-15]
 > **Publisher:** Sierra On-Line, Inc.[^ref-2]
 > **Engine:** SCI1.1 (per PCGamingWiki)[^ref-5]
-> **Platforms:** DOS, IBM PC[^ref-2][^ref-3]
-> **Release Date:** June 5, 1992[^ref-3]
+> **Platforms:** DOS[^ref-2][^ref-3]
+> **Release Date:** June 1992 (June 5 per the Sierra Chest)[^ref-3][^ref-30]
 > **Release Year:** 1992[^ref-3]
 > **Series:** Crazy Nick's Software Picks, Laura Bow
 > **Protagonist:** Laura Bow (opponent)
@@ -44,8 +44,6 @@ Contemporary coverage consisted of short notices in *Computer Gaming World* and 
 ## Story Summary
 
 As a budget compilation of board games, Crazy Nick's Software Picks: Parlor Games with Laura Bow does not feature a traditional narrative story. Instead, the game presents Laura Bow as the player's opponent in classic parlor games[^ref-2]. MobyGames describes the pack as introducing "Laura Bow of The Dagger of Amon Ra" and lists [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]] (1992) as the previous entry in the Laura Bow series[^ref-2]. *The Dagger of Amon Ra* was already on Sierra's price list in the same Summer 1992 InterAction issue that announced the Crazy Nick's line[^ref-17].
-
-Laura serves as the computer opponent at three difficulty levels; there is no two-player mode[^ref-2][^ref-1].
 
 ## Gameplay
 
@@ -61,13 +59,11 @@ The game offers two parlor games:
 
 - **Dominoes:** Each player takes either 5 or 7 dominoes from the Boneyard, then plays onto two Forks, matching the end of the last domino played there. A player with no play must draw from the Boneyard one at a time; a hand ends when a player plays their last domino or both players pass in turn[^ref-3]. Games are played to 100 points[^ref-1].
 
-Each game can be played at three difficulty levels[^ref-2].
-
 ### Puzzles and Mechanics
 
 As straightforward implementations of traditional parlor games, Parlor Games with Laura Bow does not feature adventure-style puzzles. In Yacht, players decide which dice to keep across up to three rolls, then choose a category in which to score the turn; they may also score after only one or two rolls[^ref-3].
 
-The SAiG reviewer found an option to disable the pulsing background, and wrote "I don't think you can save your progress and continue later"[^ref-1]. ScummVM's source code lists the game among "Demos/mini-games with no saving functionality"[^ref-25]. Competition is exclusively against Laura; there is no two-player mode[^ref-1].
+The SAiG reviewer found an option to disable the pulsing background, and wrote "I don't think you can save your progress and continue later"[^ref-1]. ScummVM's source code lists the game among "Demos/mini-games with no saving functionality"[^ref-25]. There is no two-player mode[^ref-1].
 
 ## Reception
 
@@ -83,15 +79,13 @@ The magazine's October 1992 "Taking A Peek" column gave the pack a short entry: 
 
 *Game Players PC Entertainment* Vol. 5 No. 4 (cover: "Display Until September 8, 1992") reported in its news column that "on shelves now is a new line of $9.95 titles called Nick's Picks", whose sections Sierra had "extracted" from earlier games and coupled with famous Sierra personas, and named Parlor Games with Laura Bow in the lineup[^ref-27].
 
-The Sierra Chest's reviews tab reads "No reviews yet"[^ref-16], and MobyGames has no critic reviews recorded ("Be the first to add a critic review for this title!")[^ref-19]. The pack was a budget release sold in blister cards[^ref-3], which Sierra's own magazine said would retail for around $10[^ref-17].
-
 ### Modern Assessment
 
-The only full review is a 2011 guest post by "mecha-neko" on the Super Adventures in Gaming blog, the last entry in that writer's look at the Crazy Nick's line[^ref-1]. It was negative: "These Picks are noticeably worse than King Graham's. There's absolutely no need for the hideous Yacht game to exist, and you'd have to be some kind of hard-core dominomaniac to want to play single player dominoes versus the computer"[^ref-1]. The post closes by saying readers almost certainly have access to better versions of the games across the whole series (Nine Men's Morris, Backgammon, Checkers, Yacht and Dominoes)[^ref-1].
+The only full review found is a 2011 guest post by "mecha-neko" on the Super Adventures in Gaming blog, the last entry in that writer's look at the Crazy Nick's line[^ref-1]. It was negative: "These Picks are noticeably worse than King Graham's. There's absolutely no need for the hideous Yacht game to exist, and you'd have to be some kind of hard-core dominomaniac to want to play single player dominoes versus the computer"[^ref-1]. The post closes by saying readers almost certainly have access to better versions of the games across the whole series (Nine Men's Morris, Backgammon, Checkers, Yacht and Dominoes)[^ref-1].
 
 **User ratings:**
-- **MyAbandonware:** 5/5 from 1 vote on one entry[^ref-4], and 5/5 from 10 votes on a second entry for the same game[^ref-10]
-- **MobyGames:** No rating; collected by 6 players[^ref-2]
+- **MyAbandonware:** 5/5 from 1 vote[^ref-4]. A second entry shows 5/5 from 10 votes, but it dates the game to 1993 and once linked to a different Crazy Nick's pack[^ref-10]
+- **MobyGames:** No rating; collected by 7 players as of December 2026[^ref-2]
 
 ## Development
 
@@ -103,9 +97,9 @@ Parlor Games with Laura Bow drew its games from Hoyle Official Book of Games Vol
 
 ### Production
 
-The pack credits seven people[^ref-13][^ref-15]: Director Bill Davis, Producers Tammy Dargan and Tony Caudill, Software Supervisor J. Mark Hood, Lead Programmer Thaddeus M. Pritchard, Quality Assurance by Michael Brosius, and special thanks to Randy MacNeill. The Sierra Chest also credits the original Hoyle parlor game team separately[^ref-15].
+The Sierra Chest gives a release date of June 5, 1992, without naming a source[^ref-3]. Sierra's own trademark filing for the name "Crazy Nick's Software Picks", made on February 16, 1993, claims first use on June 8, 1992[^ref-30]. That covers the line as a whole, and it fits the "May or June" that InterAction had promised[^ref-17]. The magazine called Crazy Nick "the hack 'n' slash hero of discount software buyers everywhere"[^ref-17].
 
-The game was built on Sierra's SCI engine; PCGamingWiki lists the version as SCI1.1[^ref-5].
+The game's own credits name seven people for the pack[^ref-13][^ref-15]. The games themselves came from the Hoyle Volume 3 team: MobyGames credits its design to Marti McKenna and Bridget McKenna, with Warren Schwader as lead programmer and Robert Atesalp as composer[^ref-34].
 
 **Development Credits:**[^ref-13][^ref-15]
 - **Director:** Bill Davis
@@ -130,7 +124,7 @@ The Yacht game uses prerendered dice, which the SAiG reviewer said at least dist
 - **Interface:** Point and select
 - **Perspective:** Side view, fixed/flip-screen
 - **Pacing:** Turn-based
-- **Sound:** VGA graphics and "major sound card support" per Sierra's announcement[^ref-17]; music in MT-32 and Sound Blaster versions[^ref-20]
+- **Sound:** "Major sound card support", per Sierra's announcement[^ref-17]; music in MT-32 and Sound Blaster versions[^ref-20]
 - **Media:** Single 3.5" low-density floppy disk in a blister card[^ref-3][^ref-21][^ref-24]
 - **Documentation:** Generic installation instructions; how to play the games is on-line only[^ref-23]
 - **Price:** $9.95, printed on the package as marked down from $14.95[^ref-22][^ref-23]
@@ -144,7 +138,7 @@ No cut content has been documented for this title.
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original | June 5, 1992 | IBM PC/DOS | Initial release, single 3.5" floppy, blister card[^ref-3][^ref-21] |
+| Original | June 1992 | DOS | Initial release, single 3.5" floppy, blister card[^ref-3][^ref-21] |
 
 No version number has been documented for this release.
 
@@ -153,13 +147,12 @@ No version number has been documented for this release.
 No bugs specific to this release have been documented. Limitations noted by the SAiG reviewer:
 
 - **Saving:** The reviewer did not think progress could be saved and resumed later[^ref-1]; ScummVM's source groups the game with "Demos/mini-games with no saving functionality"[^ref-25]
-- **No Two-Player Mode:** The game only supports single-player competition against Laura[^ref-1]
 - **Background:** The pulsating, colour-cycling background was called "hideous", though it can be disabled[^ref-1]
 
 ### Easter Eggs and Trivia
 
 - **Character Origin:** Laura Bow is the protagonist of Sierra's mystery adventure series; MobyGames lists The Dagger of Amon Ra (1992) as the previous Laura Bow entry[^ref-2]
-- **Asset Reuse:** Both games and the music come from Hoyle Official Book of Games Volume 3[^ref-3][^ref-20]
+- **Box Card:** The front of the card reads "Yacht & Dominoes" and "Based on the Laura Bow Mystery Series"[^ref-31]
 - **Budget Release Format:** The game was sold in blister card packaging, with UPC 0-20626-81870[^ref-21]
 
 ## Voice Cast
@@ -170,7 +163,9 @@ This game does not feature voice acting.
 
 ### Sales and Commercial Impact
 
-Specific sales figures have not been documented. Sierra's announcement put the expected retail price at around $10[^ref-17]; in the shops it sold for $9.95[^ref-22][^ref-24]. By Spring 1993 Sierra's magazine carried a "Nick's Picks Special!" advertisement that listed Parlor Games with Laura Bow among the five packs, on VGA 3.5" low-density disks, with the offer expiring April 15, 1993[^ref-28].
+Specific sales figures have not been documented. Sierra's announcement put the expected retail price at around $10[^ref-17]; in the shops it sold for $9.95[^ref-22][^ref-24]. By Spring 1993 Sierra's magazine carried a "Nick's Picks Special!" advertisement that listed Parlor Games with Laura Bow among the five packs, on VGA 3.5" low-density disks, with the offer expiring April 15, 1993[^ref-28]. In Britain a mail-order dealer listed "Yacht & Dominoes (Nick's Picks)" at £6.96 in September 1992[^ref-32].
+
+Sierra said in its Winter 1992 issue that bargain buyers had made the first five Nick's Picks "such a hit" that five more were coming, though those were new arcade games and not selections from older titles[^ref-33]. The Holiday 1994 InterAction still offered "Laura Bow Parlor Games" on a "Crazy Nick's" order form, at two packs for $9.90[^ref-29].
 
 ### Collections
 
@@ -181,8 +176,6 @@ Parlor Games with Laura Bow was one of five Crazy Nick's Software Picks titles, 
 - Leisure Suit Larry's Casino
 - Roger Wilco's Spaced Out Game Pack
 - Robin Hood's Games of Skill and Chance
-
-Its games come from Hoyle Official Book of Games: Volume 3: Great Board Games[^ref-3].
 
 ### Fan Projects
 
@@ -241,3 +234,9 @@ No hint book or strategy guide for this title is known. Sierra's InterAction mag
 [^ref-26]: [InterAction Magazine, Vol. VI No. 1, Spring 1993 (Sierra On-Line), Hoyle Book of Games, Volume 3 description (Internet Archive)](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) – Sierra's own description: "six of the best board games around: Checkers, Backgammon, Pachisi, Yacht, Dominoes, and Snakes & Ladders", "the first Hoyle game to be rendered in VGA", "18 animated opponents". Promotional material
 [^ref-27]: [Game Players PC Entertainment Vol. 5 No. 4, 1992 (Internet Archive)](https://archive.org/details/GPPCEVol5No4) – news column, Sierra item: $9.95 Nick's Picks "on shelves now", five packs named including Parlor Games with Laura Bow; cover marked "Display Until September 8, 1992"
 [^ref-28]: [InterAction Magazine, Vol. VI No. 1, Spring 1993 (Sierra On-Line), "Nick's Picks Special!" advertisement (Internet Archive)](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) – Sierra's own ad naming the five packs including Parlor Games with Laura Bow, "VGA 3.5" LD disks", Offer No. 01381, expires 4/15/93. Promotional material, not independent reporting
+[^ref-29]: [InterAction Magazine, Vol. VII No. 2, Holiday 1994 (Sierra On-Line), "Crazy Nick's" order form, p. 78 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_2_Holiday_1994_1994_Sierra_On-Line_US_partial) – "Limited Play Games 2/$9.90": "Laura Bow Parlor Games: play Dominoes and Yacht with Laura (Req. 286 640K)", item 8187011209
+[^ref-30]: [Official Gazette of the United States Patent and Trademark Office: Trademarks, September 28, 1993 (Internet Archive)](https://archive.org/details/sim_official-gazette-us-patent-trademark-office-trademarks_1993-09-28_1154_4) – SN 74-358,960, "Crazy Nick's Software Picks", Sierra On-Line, filed 2-16-1993, "First use 6-8-1992; in commerce 6-8-1992"
+[^ref-31]: [MobyGames – Parlor Games with Laura Bow covers](https://www.mobygames.com/game/95473/crazy-nicks-software-picks-parlor-games-with-laura-bow/covers/) – scan of the front of the DOS blister card
+[^ref-32]: [PC Review #11, September 1992 (Internet Archive)](https://archive.org/details/PC_Review_Issue_11_1992-09_EMAP_Images_GB) – mail-order dealer's price list: "Yacht & Dominoes (Nick's Picks) £6.96"
+[^ref-33]: [InterAction Magazine, Vol. V No. 4, Winter 1992 (Sierra On-Line), "New Nick's Picks" (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US) – "Bargain software lovers made the first five titles of Nick's Picks such a hit"; the new titles are "all-new arcade adventures"
+[^ref-34]: [MobyGames – Hoyle: Official Book of Games - Volume 3 credits (DOS)](https://www.mobygames.com/game/2124/hoyle-official-book-of-games-volume-3/credits/dos/) – designers, lead programmer and composer of the source game
