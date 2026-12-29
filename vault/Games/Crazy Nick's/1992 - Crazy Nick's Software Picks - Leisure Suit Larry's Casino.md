@@ -14,7 +14,7 @@ last_updated: '2026-12-29'
 description: 'Crazy Nick''s Software Picks: Leisure Suit Larry''s Casino is a budget
   gambling title released by Sierra On-Line in mid-1992 for MS-DOS, one of the first five
   Crazy Nick''s Software Picks packs.'
-tags: [1990s, leisure-suit-larry, sci, sierra]
+tags: [1990s, crazy-nick-s-software-picks, leisure-suit-larry, sci, sierra]
 ---
 # Crazy Nick's Software Picks: Leisure Suit Larry's Casino
 
@@ -24,9 +24,9 @@ tags: [1990s, leisure-suit-larry, sci, sierra]
 
 ## Overview
 
-Crazy Nick's Software Picks: Leisure Suit Larry's Casino is a budget gambling title released by [[Sierra On-Line]] for MS-DOS in mid-1992; game databases give June 5, 1992, without naming a source.[^ref-1][^ref-15] It was one of the first five "Crazy Nick's Software Picks" packs, which Sierra released in the summer of 1992 as budget compilations of mini arcade sequences, casino games and board games originally included in its adventure and Hoyle games, sold in blister cards on a single 3.5" floppy.[^ref-2] This pack takes its Slot Machine and Blackjack from the 1991 VGA remake of Leisure Suit Larry 1 and its Poker from Leisure Suit Larry 5.[^ref-2]
+Crazy Nick's Software Picks: Leisure Suit Larry's Casino is a budget gambling title released by [[Sierra On-Line]] for MS-DOS in mid-1992.[^ref-1][^ref-19] It was one of the first five "Crazy Nick's Software Picks" packs, a cheap line that reissued small games lifted from Sierra's adventures and Hoyle titles. Each pack fit on one floppy disk and came on a blister card.[^ref-2] This pack takes its Slot Machine and Blackjack from the 1991 VGA remake of Leisure Suit Larry 1 and its Poker from Leisure Suit Larry 5.[^ref-2]
 
-Sierra's own InterAction magazine announced the line in its Summer 1992 issue, listing "Leisure Suit Larry's Casino: With blackjack, Poker, and Slot Machine, all rendered in the incomparable [[Al Lowe]] style," and saying the packs would come in blister packs and retail for around $10.[^ref-19] The player starts with 100.00 "Larry Dollars" and can take out a loan after losing everything.[^ref-1] The pack was later included in the Leisure Suit Larry: Collection Series (1997) and the Leisure Suit Larry: Ultimate Pleasure Pack (1999).[^ref-1]
+Sierra's own InterAction magazine announced the line in its Summer 1992 issue, listing "Leisure Suit Larry's Casino: With blackjack, Poker, and Slot Machine, all rendered in the incomparable [[Al Lowe]] style," and saying the packs would come in blister packs and retail for around $10.[^ref-19]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
@@ -41,27 +41,27 @@ Sierra's own InterAction magazine announced the line in its Summer 1992 issue, l
 
 ## Story Summary
 
-The pack has no story. It is a set of three casino games (Slot Machine, Blackjack and Poker), and the player gambles with Larry Dollars, playing with Larry's hand on screen to operate the buttons.[^ref-1][^ref-15] InterAction described the Nick's Picks packs as "favorite arcade and strategy sequences extracted from best-selling Sierra games and featuring Sierra characters as opponents."[^ref-19]
+The pack has no story. It is a set of three casino games (Slot Machine, Blackjack and Poker), played for "Larry Dollars."[^ref-1]
 
 ## Gameplay
 
 ### Interface and Controls
 
-MobyGames classifies the interface as point and select. The player operates the games' buttons with Larry's hand, and a text window gives information about the bets and odds during each game.[^ref-1]
+MobyGames classifies the interface as point and select. The player presses the buttons with Larry's hand, and a text box explains the stakes and odds.[^ref-1]
 
 ### Structure and Progression
 
 The pack contains three games:[^ref-1][^ref-2]
 
-- **Slot Machine** (from the LSL1 VGA remake): pull the handle of the one-armed bandit; winning combinations are one or more cherries, two or more bells or sevens, or three Bars for the jackpot.[^ref-2]
-- **Blackjack** (from the LSL1 VGA remake): beat the dealer without going over 21; face cards count 10 and aces 1 or 11; the player can Hit until Standing or Busting.[^ref-2]
-- **Video Poker** (from Leisure Suit Larry 5): winning hands run from a pair of Jacks or Better up to a Straight Flush; after the deal the player chooses which cards to keep and draws replacements.[^ref-2]
+- **Slot Machine** (from the LSL1 VGA remake): even one cherry pays out, bells and sevens pay from two upward, and three Bars win the jackpot.[^ref-2]
+- **Blackjack** (from the LSL1 VGA remake): the usual rules against a dealer, with a choice to hit or stand.[^ref-2]
+- **Video Poker** (from Leisure Suit Larry 5): one draw to improve the dealt hand. The lowest hand that pays is a pair of jacks.[^ref-2]
 
-Players begin with 100.00 Larry Dollars, and a loan is available to a player who loses everything.[^ref-1] *Game Players PC Entertainment*'s 1992 review described this as asking the "loan shark" for "another C-note".[^ref-26] Money won in one game carries over to the others.[^ref-11] The game has no save feature.[^ref-5]
+Players begin with 100.00 Larry Dollars, and a loan is available to a player who loses everything.[^ref-1] *Game Players PC Entertainment*'s 1992 review described this as asking the "loan shark" for "another C-note".[^ref-26] Money won in one game carries over to the others.[^ref-11]
 
 ### Puzzles and Mechanics
 
-There are no puzzles. Each game is a straightforward casino game, played against the house for Larry Dollars.[^ref-1][^ref-2]
+All three are plain casino games played against the house.[^ref-1][^ref-2]
 
 ## Reception
 
@@ -71,28 +71,28 @@ The pack got two short reviews and several notices in the 1992 press. Only *Comp
 
 | Source | Date | Type | Notes |
 |--------|------|------|-------|
-| *Game Players PC Entertainment* Vol. 5 No. 5, "Nick's Picks — Leisure Suit Larry's Casino", by Stephen Poole | 1992 (cover: "Display Until November 3, 1992") | Short review, no score | "Easy to play and fun to look at"[^ref-26] |
+| *Game Players PC Entertainment* Vol. 5 No. 5, "Nick's Picks — Leisure Suit Larry's Casino", by Stephen Poole | 1992 (cover: "Display Until November 3, 1992") | Short review, no score | Fun to look at, but teaches nothing about the games[^ref-26] |
 | *Computer Game Review* #15, "The Best of the Rest" | October 1992 | Short review by three critics | 72, 79 and 70 out of 100[^ref-32] |
-| *Computer Gaming World* #98, "Gaming Lite" survey | September 1992 | Survey of budget software | Advised gamblers to "stay clear"[^ref-27] |
+| *Computer Gaming World* #98, "Gaming Lite" survey | September 1992 | Survey of budget software | Said gamblers "may want to stay clear"[^ref-27] |
 | *Computer Gaming World* #99, "Taking A Peek" | October 1992 | Capsule preview | Describes the three games[^ref-28] |
 | *PC Games* #17, "Software for $9.95" | October 1992 | News item | Lists all five packs[^ref-29] |
-| *PC Games* #19, holiday gift guide | December 1992 | Gift-guide blurb | "Straightforward and not very flashy"[^ref-31] |
+| *PC Games* #19, holiday gift guide | December 1992 | Gift-guide blurb | "Straightforward and not very flashy"; not a substitute for Vegas[^ref-31] |
 
-*Computer Game Review*'s three critics scored it 72, 79 and 70. Alex called it "a good casino game for the price, though simplistic" and would have liked more games. Rick praised the "nice graphics and sound" and thought the slots were best. Steve wrote: "Graphically nice, these games are for the beginning gambler only. If you're a pro, you'll be bored."[^ref-32]
+*Computer Game Review*'s three critics each gave a score. Alex (72) called it "a good casino game for the price, though simplistic" and would have liked more games. Rick (79) praised the "nice graphics and sound" and thought the slots were best. Steve (70) wrote: "Graphically nice, these games are for the beginning gambler only. If you're a pro, you'll be bored."[^ref-32]
 
-Stephen Poole's review in *Game Players PC Entertainment* gave the price as $9.95 and noted that the player enters the casino "alone — there is no two-player option" with $100. He found that "Rules for each game aren't included", which mattered most for blackjack, that "There are only four game screens in Larry's Casino", and that "the redraw time on a 386SX is just a bit slow". He called it "the debut in the series" of Nick's Picks, and noted that a short primer on blackjack's "finer points" such as splitting, doubling down and buying insurance would help novices; he added that the program "will make use of any extended memory to speed things up". He concluded: "You won't learn anything about these three games by picking up Larry's Casino, but they do offer a quick dose of gambling action that's easy to play and fun to look at."[^ref-26] MobyGames' screenshot set for the pack includes a "Rules description" screen, which sits oddly beside Game Players' remark that the rules are not included.[^ref-1]
+Stephen Poole's review in *Game Players PC Entertainment* gave the price as $9.95 and noted that the player enters the casino "alone — there is no two-player option" with $100. He found that "Rules for each game aren't included", which mattered most for blackjack, that "There are only four game screens in Larry's Casino", and that "the redraw time on a 386SX is just a bit slow". He called it "the debut in the series" of Nick's Picks, and noted that a short primer on blackjack's "finer points" such as splitting, doubling down and buying insurance would help novices; he added that the program "will make use of any extended memory to speed things up". He concluded: "You won't learn anything about these three games by picking up Larry's Casino, but they do offer a quick dose of gambling action that's easy to play and fun to look at."[^ref-26]
 
-*Computer Gaming World*'s September 1992 survey of budget software gave the line's price as $9.95, "pre-printed on the packaging as 'marked down' from $14.95 — although we know of no copies released at the higher price", with "VGA / EGA graphics and full sound support". It was blunt about this pack: "Gambling aficionados may want to stay clear of this latter product, for Leisure Suit Larry's Casino is to gambling games what Larry himself is to a desirable date for your 15-year old daughter (the Poker game, by the way, is really Video Poker)."[^ref-27]
+*Computer Gaming World*'s September 1992 survey of budget software gave the line's price as $9.95, "pre-printed on the packaging as 'marked down' from $14.95 — although we know of no copies released at the higher price", with "VGA / EGA graphics and full sound support". It was blunt about this pack: "Gambling aficionados may want to stay clear of this latter product." It also pointed out that the poker game "is really Video Poker."[^ref-27]
 
 The magazine's October 1992 "Taking A Peek" column was lighter: "It seems as if Larry Laffer has purchased the Tramp Casino in Atlantic City at a foreclosure sale." It listed "a slot machine, a Black Jack table and a video poker machine" and added, "Surprisingly (and thankfully), the package does not include a lounge act."[^ref-28] *PC Games* summed the pack up in an October 1992 news item: "Take a break from the typical Larry pastime of chasing babes, and try your hand at poker, blackjack, or slots."[^ref-29]
 
-*PC Games*' December 1992 gift guide called the three games "Straightforward and not very flashy", noting that "all three send sound effects from the PC speaker and work well with the mouse" and that a player can take a "loan" to keep playing.[^ref-31]
+*PC Games*' December 1992 gift guide called the three games "Straightforward and not very flashy", noting that "all three send sound effects from the PC speaker and work well with the mouse" and that a player can take a "loan" to keep playing. It ended: "Christmas in Vegas? No way, not with this budget casino on your PC."[^ref-31]
 
 ### Modern Assessment
 
 A 2012 user comment on MyAbandonware reads: "Just as it's name suggests, this is a collection of all the video poker and slots games from Larry 1 and 5. Recommended if you are a fan of both Leisure Suit Larry and video gambling. However, If you were bored with the gambling sequences in the Larry games, don't bother."[^ref-3]
 
-A 2012 editor note on the Universal Videogame List says the pack "was also included in the Leisure Suit Larry Collectors Edition CD-ROM compilation" and that its three casino games "are not really 'new' games however. They appeared in the Leisure Suit Larry 1 remake as well."[^ref-4]
+A 2012 editor note on the Universal Videogame List says the pack "was also included in the Leisure Suit Larry Collectors Edition CD-ROM compilation" and that its three casino games "are not really 'new' games however. They appeared in the Leisure Suit Larry 1 remake as well." The Sierra Chest traces the poker game to Leisure Suit Larry 5 instead.[^ref-4][^ref-2]
 
 **User ratings:**
 - **MobyGames:** 3.0 out of 5 from a single player rating, with no written reviews[^ref-22]
@@ -102,11 +102,11 @@ A 2012 editor note on the Universal Videogame List says the pack "was also inclu
 
 ### Origins
 
-InterAction introduced Crazy Nick as "the hack 'n' slash hero of discount software buyers everywhere" and Nick's Picks as "a line of low-priced (but high-quality) VGA games" due in software stores in May or June 1992. The magazine said all five packs were "contained on a single disk for quick bursts of computer entertainment" and featured "VGA graphics and major sound card support."[^ref-19] *Game Players PC Entertainment* Vol. 5 No. 4 later reported in its news pages that "a new line of $9.95 titles called Nick's Picks" was "on shelves now", naming this pack among the five.[^ref-30] In Germany, *PC Joker* listed it in September 1992 at DM 29.[^ref-33]
+InterAction introduced Crazy Nick as "the hack 'n' slash hero of discount software buyers everywhere" and Nick's Picks as "a line of low-priced (but high-quality) VGA games" due in software stores in May or June 1992. The magazine said all five packs were "contained on a single disk for quick bursts of computer entertainment" and featured "VGA graphics and major sound card support."[^ref-19] *Game Players PC Entertainment* Vol. 5 No. 4 later reported in its news pages that "a new line of $9.95 titles called Nick's Picks" was "on shelves now", naming this pack among the five.[^ref-30] In Germany, *PC Joker* listed it in September 1992 at DM 29.[^ref-33] In Britain, a *PC Review* price list for October 1992 had it at £6.96.[^ref-36]
 
-Sierra's Winter 1992 InterAction called the first five packs "such a hit" that five more were coming. Those were original EGA arcade games rather than extracts from Sierra adventures, among them *Rescue Rover* and *Dangerous Dave in the Haunted Mansion*.[^ref-34] InterAction's next issue still offered the Larry pack by mail order, until April 15, 1993.[^ref-35]
+Sierra's Winter 1992 InterAction called the first five packs "such a hit" that five more were coming. Those were original EGA arcade games rather than extracts from Sierra adventures, among them *Rescue Rover* and *Dangerous Dave in the Haunted Mansion*.[^ref-34] InterAction's next issue still offered the Larry pack by mail order until April 15, 1993, at $14.95 for any two packs or $29.95 for all five.[^ref-35]
 
-The sources disagree on where the art came from. The Sierra Chest says the slot machine and blackjack come from the LSL1 VGA remake and the poker game from Leisure Suit Larry 5.[^ref-2] *Game Players PC Entertainment*'s review said instead that "The interface and cartoonish graphics for each game are lifted straight from the VGA versions of Space Quest I and Leisure Suit Larry I, as well as Leisure Suit Larry V."[^ref-26] It is the only source to name Space Quest I.
+The sources disagree on where the art came from. The Sierra Chest says the slot machine and blackjack come from the LSL1 VGA remake and the poker game from Leisure Suit Larry 5.[^ref-2] *Game Players PC Entertainment*'s review said instead that "The interface and cartoonish graphics for each game are lifted straight from the VGA versions of Space Quest I and Leisure Suit Larry I, as well as Leisure Suit Larry V."[^ref-26] The Sierra Chest does not mention Space Quest I in connection with this pack.[^ref-2]
 
 ### Production
 
@@ -120,14 +120,14 @@ The sources disagree on where the art came from. The Sierra Chest says the slot 
 
 *Computer Game Review* listed the pack as "Designed by: Al Lowe", but MobyGames' credits, taken from the game, do not name him.[^ref-32][^ref-1]
 
-MobyGames credits the same seven-person team on the other Crazy Nick's packs, including King Graham's Board Game Challenge, Roger Wilco's Spaced Out Game Pack and Parlor Games with Laura Bow.[^ref-1]
+MobyGames credits the same seven people on the Roger Wilco pack.[^ref-37]
 
 The music also comes from the LSL1 VGA remake: the Sierra Chest says "the songs are also taken from the soundtrack of Leisure Suit Larry 1 VGA, although the main theme is a shortened version." It lists two pieces, the game-selection music (the Larry Theme) and a Casino Theme, each in Roland MT-32 and Sound Blaster versions.[^ref-20]
 
 ### Technical Specifications
 
 **DOS Version:**
-- **Engine:** SCI1.1[^ref-5]; ScummVM's detection table records interpreter "1.001.029" and a VERSION file of "1.000" for the copy from the Leisure Suit Larry Collection[^ref-24]
+- **Engine:** SCI1.1, per PCGamingWiki, which relies on an old Wikipedia list of SCI games[^ref-5][^ref-38]
 - **Video Modes:** PCGamingWiki lists EGA as the minimum and VGA as recommended[^ref-5]; period sources give "VGA / EGA graphics"[^ref-27] and "EGA, VGA graphics and major sound cards"[^ref-29]
 - **Minimum system:** 286 processor, 640K of RAM and half a megabyte of hard disk space[^ref-29][^ref-32]
 - **Media:** single 3.5" low-density floppy in a blister card[^ref-2][^ref-21][^ref-29]
@@ -140,17 +140,17 @@ The music also comes from the LSL1 VGA remake: the Sierra Chest says "the songs 
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Unknown | June 5, 1992 (per game databases) | MS-DOS | Original blister-card release[^ref-1][^ref-21] |
+| 1.000 | June 5, 1992 (per game databases) | MS-DOS | Original blister-card release[^ref-1][^ref-21][^ref-39] |
 | Collection | 1997 | — | Included in Leisure Suit Larry: Collection Series[^ref-1] |
 | Collection | 1999 | — | Included in Leisure Suit Larry: Ultimate Pleasure Pack[^ref-1] |
 
-**SCI Interpreter Version:**[^ref-24]
+**SCI Interpreter Version:**[^ref-24][^ref-39]
 
 | Game Version | Interpreter | Type | Notes |
 |--------------|-------------|------|-------|
-| 1.000 | 1.001.029 | SCI1.1 | Copy from the Leisure Suit Larry Collection |
+| 1.000 | 1.001.029 | SCI1.1[^ref-38] | Interpreter dated June 1, 1992; copy from the Leisure Suit Larry Collection |
 
-MobyGames, the Sierra Chest and LaunchBox give June 5, 1992, but none says where the date comes from. Sierra's Summer 1992 magazine only promised the line for "May or June".[^ref-19] MyAbandonware's duplicate listing and the Universal Videogame List give 1993.[^ref-1][^ref-21][^ref-15][^ref-3][^ref-4]
+MobyGames, the Sierra Chest, PCGamingWiki and LaunchBox give June 5, 1992, but none says where the date comes from.[^ref-1][^ref-2][^ref-5][^ref-15] Sierra's Summer 1992 magazine only promised the line for "May or June".[^ref-19] MyAbandonware's duplicate listing and the Universal Videogame List give 1993.[^ref-3][^ref-4]
 
 ### Technical Issues
 
@@ -174,8 +174,7 @@ The Larry Theme heard in the pack was first written for the 1987 original Leisur
 - Not currently sold. PCGamingWiki lists retail only.[^ref-5]
 
 **Download / Preservation**
-- [MobyGames entry](https://www.mobygames.com/game/92556/crazy-nicks-software-picks-leisure-suit-larrys-casino/)
-- [MyAbandonware listing](https://www.myabandonware.com/game/crazy-nick-s-software-picks-leisure-suit-larry-s-casino-bo0). A user comment there reports that the file actually contains Roger Wilco's Spaced Out Game Pack.
+- [MyAbandonware listing](https://www.myabandonware.com/game/crazy-nick-s-software-picks-leisure-suit-larry-s-casino-bo0). A June 2026 user comment there says the file contains Roger Wilco's Spaced Out Game Pack instead.[^ref-6]
 
 ## Series Continuity
 
@@ -243,3 +242,11 @@ MobyGames places the pack in the Leisure Suit Larry series between [[1991 - Leis
 [^ref-34]: [InterAction Magazine Vol. V No. 4, Winter 1992 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US) – "New Nick's Picks"
 
 [^ref-35]: [InterAction Magazine Vol. VI No. 1, 1993 (Internet Archive)](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) – "Nick's Picks Special!" mail-order offer, expiring 4/15/93
+
+[^ref-36]: [PC Review (UK) #12, October 1992 (Internet Archive)](https://archive.org/details/pc-review-12) – price list: "Casino (Nick's picks) £6.96"
+
+[^ref-37]: [MobyGames – Roger Wilco's Spaced Out Game Pack credits](https://www.mobygames.com/game/95475/crazy-nicks-software-picks-roger-wilcos-spaced-out-game-pack/credits/) – the same seven names as this pack
+
+[^ref-38]: [Wikipedia – List of Sierra's Creative Interpreter games (Wayback Machine, 2019)](https://web.archive.org/web/20190817233101/https://en.wikipedia.org/wiki/List_of_Sierra%27s_Creative_Interpreter_games) – "Crazy Nick's (All 5 of them)" listed under SCI1.1, interpreter 1.001.029
+
+[^ref-39]: [Sierra Classic Gaming Wiki – Sierra Game Versions (Wayback Machine, October 22, 2019)](https://web.archive.org/web/20191022122735/https://wiki.sierraclassicgaming.com/sierra:versions) – version 1.000, interpreter 1.001.029, dated 06/01/92
