@@ -10,7 +10,7 @@ series: Standalone
 engine: Proprietary (DOS)
 protagonist: Player-created Knight
 sierra_lineage: Sierra Published
-last_updated: '2026-12-06'
+last_updated: '2026-12-29'
 composer: [David Milner]
 description: 'Conqueror: A.D. 1086 is an ambitious hybrid strategy, role-playing,
   and action game released in 1995, developed by Software Sorcery and published by
@@ -19,7 +19,7 @@ tags: [1990s, rpg, sierra, standalone, strategy]
 ---
 # Conqueror: A.D. 1086
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
@@ -83,13 +83,15 @@ During castle raids, the player's accompanying soldiers follow orders "for a sho
 
 ### Contemporary Reviews
 
-Peter Olafson reviewed the game for *Computer Gaming World* (issue #139, February 1996), comparing it with Cinemaware's *Defender of the Crown* and concluding that it is "an above-average entry that preserves the graphic highs of Defender, while filling in the gameplay the original sorely lacked"[^ref-23]. He found the SVGA graphics "almost always eye-catching" and the castle raid "the game's most ambitious and most successful sub-game", but criticised "the rather dim-witted AI" and noted that "Oddly enough, what you build has no bearing on the main map"[^ref-23]. His verdict: Conqueror "isn't the last word in medieval strategy, but it's more prince than pretender"[^ref-23].
+Peter Olafson reviewed the game for *Computer Gaming World* (issue #139, February 1996), comparing it with Cinemaware's *Defender of the Crown* and concluding that it is "an above-average entry that preserves the graphic highs of Defender, while filling in the gameplay the original sorely lacked"[^ref-23]. Olafson found the SVGA graphics "almost always eye-catching" and the castle raid "the game's most ambitious and most successful sub-game", but criticised "the rather dim-witted AI" and noted that "Oddly enough, what you build has no bearing on the main map"[^ref-23]. The verdict: Conqueror "isn't the last word in medieval strategy, but it's more prince than pretender". The magazine rated it 2½ stars out of 5, listing among its cons that "All the disparate elements are poorly executed"[^ref-23].
 
-*Computer Game Review* (February 1996) was harsher: "It's a game with high ambitions. It doesn't meet any of them. The scope of this project was more than either its budget or its talent could handle."[^ref-25] Wikipedia records the magazine's three critics as scoring it 60, 58 and 79 (66/100 overall).[^ref-2]
+*Computer Game Review* (February 1996) was harsher: "It's a game with high ambitions. It doesn't meet any of them. The scope of this project was more than either its budget or its talent could handle."[^ref-25] Its three critics scored it 60 (Frank Snyder), 58 (Ted Chapman) and 79 (Scott Gehrs)[^ref-25].
 
-*Coming Soon Magazine* gave it 80% overall (graphics 80%, sound 84%, music 85%, gameplay 76%, interest 80%). Its reviewer called it "an ambitious title with various facets that could have been a top-quality game, if only it had more diversity in the graphics and a better AI during battles", and noted the "poor control you have on your soldiers" in field battles, which "ended in a general melee"[^ref-33]. Craig Majaski reviewed it for Worldvillage's Gamer's Zone, describing the melee tournament as "designed a bit like Doom" and the castle fighting as "similar to Doom except that you can give your men orders"; he rated fun factor 3, interface 3, replayability 5, graphics 4 and sound 4[^ref-34].
+The online *Coming Soon Magazine* gave it 80% overall (graphics 80%, sound 84%, music 85%, gameplay 76%, interest 80%). Its reviewer called it "an ambitious title with various facets that could have been a top-quality game, if only it had more diversity in the graphics and a better AI during battles", and noted the "poor control you have on your soldiers" in field battles, which "ended in a general melee"[^ref-33]. Craig Majaski reviewed it for Worldvillage's Gamer's Zone, describing the melee tournament as "designed a bit like Doom" and the castle fighting as "similar to Doom except that you can give your men orders"; the scorecard gives fun factor 3, interface 3, replayability 5, graphics 4 and sound 4[^ref-34].
 
-In Australia, Julian Schoffel of *Hyper* (issue #29, March 1996) gave the game 60[^ref-2], summarising: "1086 looks promising but ultimately fails to deliver. It tries to do too many things at once"[^ref-26]. He found the field battles lacking the depth of *Command & Conquer* or *Warcraft II* and called the jousting "fairly boring after a couple of attempts"[^ref-26].
+In Australia, Julian Schoffel of *Hyper* (issue #29, March 1996) gave the game 60 out of 100, summarising: "1086 looks promising but ultimately fails to deliver. It tries to do too many things at once"[^ref-26]. Schoffel found the field battles lacking the depth of *Command & Conquer* or *Warcraft II* and called both the jousting and the melee "fairly boring after a couple of attempts"[^ref-26].
+
+In Britain, *PC Zone* (March 1996) gave it 80 and a Recommended badge in a short review: "some of the 3D combat sections are laughable – but on the whole, it's an absorbing, unusual game"[^ref-36]. In Germany, Adrian Vogler of *PC Action* (February 1996) gave the English version 75%, with 65% each for graphics and sound. The magazine did not recommend it to fans of pure action or pure strategy, finding it too shallow in both, but thought it interesting for players who like variety[^ref-37].
 
 ### Modern Assessment
 
@@ -98,18 +100,20 @@ Benito Moretti of 336GameReviews gave the game 3/5 in 2019, calling it "an extre
 One GameFAQs guide author wrote that "Despite the various flaws of the game, it provided hours and months and years of entertainment"[^ref-12]. The game was described as having been "certainly expensive, priced at $55, but ended up being a great investment"[^ref-12].
 
 **Aggregate Scores:**
-- **MobyGames:** 65% critic average (14 ratings); players 2.5/5 (6 ratings), as of 28 November 2025[^ref-32]
+- **MobyGames:** 59% critic average (17 ratings), as of December 2026; individual scores run from 8% to 82%[^ref-32]
 - **GameFAQs:** "Good" (14 user ratings), estimated 42 hours gameplay length[^ref-4]
 
 ## Development
 
 ### Origins
 
-Conqueror: A.D. 1086 started life as a Time Warner title. *Computer Game Review* (March 1995) reported from Winter CES that Time Warner's affiliate Software Sorcery had announced two games, the submarine simulation *Fast Attack* and *Conqueror*, which "takes place in medieval England, with players trying to bring their fiefdom to heights of glory"[^ref-35]. *Computer Gaming World*'s February 1995 issue (#127) ran a sneak preview of it as "Time-Warner's new strategy game", one that evoked memories of *Defender of the Crown*[^ref-24]. MobyGames' credits still list the voice cast under Time Warner Interactive and thank "the TWI Marketing Department"[^ref-27]. By its release the game was published by Sierra On-Line, with *Hyper* describing developer Software Sorcery as "one of Sierra's new strategy recruits"[^ref-26]. The studio had earlier self-published the World War I naval game *Jutland* (1993)[^ref-29], and also made *Fast Attack* for Sierra[^ref-6].
+Conqueror: A.D. 1086 started life as a Time Warner title. *Computer Game Review* (March 1995) reported from Winter CES that Time Warner's affiliate Software Sorcery had announced two games, the submarine simulation *Fast Attack* and *Conqueror*, which "takes place in medieval England, with players trying to bring their fiefdom to heights of glory"[^ref-35]. *Computer Gaming World*'s February 1995 issue (#127) ran a sneak preview of it as "Time-Warner's new strategy game", one that evoked memories of *Defender of the Crown*[^ref-24]. MobyGames' credits still list the voice cast under Time Warner Interactive and thank "the TWI Marketing Department"[^ref-27]. By its release the game was published by Sierra On-Line, with *Hyper* describing developer Software Sorcery as "one of Sierra's new strategy recruits"[^ref-26]. A disc-magazine review in *Interactive Entertainment* also says it "was originally scheduled to be released by Time Warner Interactive", and blamed "the disrupted development pipeline" for a poor manual, crashes and disjointed play[^ref-38]. No source found says why or when it changed hands. James R. Jones III and his wife founded Software Sorcery in 1989, according to an Italian magazine profile, which names *Sea Rogue* as its first game[^ref-39]. The studio had earlier self-published the World War I naval game *Jutland* (1993)[^ref-29], and also made *Fast Attack* for Sierra[^ref-6].
 
 The design emphasized player freedom in a historically-grounded setting: as one retro site puts it, "you can marry and peacefully develop your lands, you can start a war with Wilhelm himself and become the ruler of all of England, or you can even delve into fantasy adventures"[^ref-8].
 
 ### Production
+
+The exact release date is not known. Sierra's Holiday 1995 InterAction presented it as "Sierra's engrossing new strategy/action game"[^ref-40], and the first dated reviews found are from February 1996[^ref-23][^ref-25][^ref-37].
 
 Sierra On-Line served as the publisher for the North American and European releases, with the game distributed in box format across multiple regions including the United States, Canada, United Kingdom, Germany, and France[^ref-16]. The German retail version was released on CD-ROM with localized documentation including a manual, Sierra catalogue and registration card, whose scans are on MobyGames[^ref-16]; the German manual is also preserved on the Internet Archive[^ref-30]. MobyGames credits Kai Brinkmann and Antje Hink with the German localisation and Mireille Wheeldon with the French[^ref-27][^ref-28].
 
@@ -223,7 +227,7 @@ The game was made available digitally through GOG.com on November 8, 2017, packa
 
 ### Fan Projects
 
-A comprehensive fan-created guide by user "mikel123456" was on GameFAQs by 2015 (version 2.00, updated 29 April 2015; since revised)[^ref-31], providing detailed gameplay strategies, character builds, and walkthrough information[^ref-12]. The guide includes technical setup instructions for running the game on modern systems through DOSBox emulation. User communities on GOG.com forums have shared memories and gameplay tips since the 2017 re-release[^ref-6].
+A fan-written guide was on GameFAQs by 2015 (version 2.00, updated 29 April 2015; since revised)[^ref-31], providing detailed gameplay strategies, character builds, and walkthrough information[^ref-12]. The guide includes technical setup instructions for running the game on modern systems through DOSBox emulation. User communities on GOG.com forums have shared memories and gameplay tips since the 2017 re-release[^ref-6].
 
 ### Related Publications
 
@@ -233,7 +237,7 @@ A comprehensive fan-created guide by user "mikel123456" was on GameFAQs by 2015 
 
 ### Critical Perspective
 
-Conqueror: A.D. 1086 occupies a unique position in gaming history as an ambitious but flawed attempt to merge multiple genres into a medieval life simulation. Its combination of strategic territory management, first-person combat, and RPG character development has led to it being called "the grandfather to Mount and Blade"[^ref-3]. Period critics split on whether the ambition paid off, from *Computer Gaming World*'s "more prince than pretender"[^ref-23] to *Computer Game Review*'s verdict that the scope exceeded "either its budget or its talent"[^ref-25].
+Period critics split on whether the ambition paid off, from *Computer Gaming World*'s "more prince than pretender"[^ref-23] to *Computer Game Review*'s verdict that the scope exceeded "either its budget or its talent"[^ref-25].
 
 Conqueror has maintained a fan following. The 2017 digital re-release drew long-time fans to share memories of the game[^ref-6], and a 2019 retrospective argued that it deserves a remake or remaster[^ref-3].
 
@@ -271,7 +275,7 @@ Conqueror has maintained a fan following. The 2017 digital re-release drew long-
 [^ref-7]: [PCGamingWiki – Conqueror: A.D. 1086](https://www.pcgamingwiki.com/wiki/Conqueror:_A.D._1086) – middleware, availability, genre classifications
 [^ref-8]: Retrogames.onl – Conqueror 1086 *(download link removed: the game is sold commercially)* – historical setting, genre description
 [^ref-9]: [NeverDieMedia – Product Listing](https://www.neverdiemedia.com/products/conqueror-a-d-1086-w-manual) – gameplay sections, combat descriptions
-[^ref-12]: [GameFAQs – Fan Guide by mikel123456](https://gamefaqs.gamespot.com/pc/574792-conqueror-1086-ad/faqs/66730) – character attributes, DOSBox settings, pricing, gameplay length, fan assessment
+[^ref-12]: [GameFAQs – Fan Guide](https://gamefaqs.gamespot.com/pc/574792-conqueror-1086-ad/faqs/66730) – character attributes, DOSBox settings, pricing, gameplay length, fan assessment
 [^ref-14]: [IGN – Conqueror 1086 A.D. Cheats](https://www.ign.com/wikis/pc-cheats/Conqueror_1086_A.D._Cheats) – jousting exploit, life after death exploit
 [^ref-15]: [Giant Bomb – Conqueror: A.D. 1086](https://www.giantbomb.com/conqueror-ad-1086/3030-7086/) – victory conditions, basic game description
 [^ref-16]: [MobyGames – Covers/Releases](https://www.mobygames.com/game/4658/conqueror-ad-1086/covers/) – regional releases, packaging formats
@@ -286,8 +290,13 @@ Conqueror has maintained a fan following. The 2017 digital re-release drew long-
 [^ref-28]: [MobyGames – Conqueror: A.D. 1086 credits (DOS), Wayback Machine capture of 7 December 2015](https://web.archive.org/web/20151207231116/http://www.mobygames.com/game/dos/conqueror-ad-1086/credits) – Software Sorcery & Havokware credits, Time Warner Interactive voice cast with spellings, localisation
 [^ref-29]: [MobyGames – Jutland](https://www.mobygames.com/game/5248/jutland/) – 1993 DOS release, published and developed by Software Sorcery
 [^ref-30]: [Internet Archive – Conqueror AD 1086 (1995) German manual](https://archive.org/details/conqueror-ad-1086-1995-manual-de) – German manual scans (gamemanuals collection)
-[^ref-31]: [GameFAQs – Fan Guide by mikel123456 (Wayback Machine, 29 May 2019)](https://web.archive.org/web/20190529185940/https://gamefaqs.gamespot.com/pc/574792-conqueror-1086-ad/faqs/66730) – "Version: 2.00 | Updated: 04/29/15"
-[^ref-32]: [MobyGames – Conqueror: A.D. 1086 (Wayback Machine capture of 28 November 2025)](https://web.archive.org/web/20251128164329/https://www.mobygames.com/game/4658/conqueror-ad-1086/) – "Average score: 65% (based on 14 ratings)"; players 2.5 out of 5 (6 ratings)
-[^ref-33]: [Coming Soon Magazine – Conqueror: A.D. 1086 review (Wayback Machine capture of 4 April 2006)](https://web.archive.org/web/20060404120522/http://www.csoon.com/issue13/conqad86.htm) – 80% overall, subscores, conclusion, battle-control criticism
+[^ref-31]: [GameFAQs – Fan Guide (Wayback Machine, 29 May 2019)](https://web.archive.org/web/20190529185940/https://gamefaqs.gamespot.com/pc/574792-conqueror-1086-ad/faqs/66730) – "Version: 2.00 | Updated: 04/29/15"
+[^ref-32]: [MobyGames – Conqueror: A.D. 1086 reviews](https://www.mobygames.com/game/4658/conqueror-ad-1086/reviews/) – "Average score: 59% (based on 17 ratings)", all platforms; list of critic scores
+[^ref-33]: [Coming Soon Magazine – Conqueror: A.D. 1086 review (Wayback Machine capture of 28 February 2006)](https://web.archive.org/web/20060228130623/http://www.csoon.com/issue13/conqad86.htm) – 80% overall, subscores, conclusion, battle-control criticism
 [^ref-34]: [Worldvillage Gamer's Zone – "Quest for the English Crown: A Review of Conqueror A.D. 1086" by Craig Majaski (Wayback Machine capture of 9 March 2009)](https://web.archive.org/web/20090309095126/http://www2.worldvillage.com/wv/gamezone/html/reviews/conq.htm) – review text and scorecard
 [^ref-35]: [Computer Game Review #44 (March 1995)](https://archive.org/details/computer-game-review-issue-44-march-1995) – Winter CES report: Time Warner affiliate Software Sorcery announces Fast Attack and Conqueror, set in medieval England
+[^ref-36]: [PC Zone #36 (March 1996), "Pick 'n' Mix", p. 74 (Internet Archive)](https://archive.org/details/PC_Zone_36_March_1996) – short review, score 80, £34.99, PC Zone Recommended badge
+[^ref-37]: [PC Action 2/96 (Germany), "Der erste Ritter" by Adrian Vogler, p. 28 (Internet Archive)](https://archive.org/details/pc-action-1996-02) – 75%, graphics 65%, sound 65%; English version, about DM 120
+[^ref-38]: [Interactive Entertainment disc magazine – Conqueror A.D. 1086 review text (Discmaster)](https://discmaster.textfiles.com/view/11566/Interactive%20Entertainment%2068.ISO/archives/21/conq.txt) – undated review; Time Warner Interactive origin, manual and stability complaints
+[^ref-39]: [K (Italy), No. 53, Software Sorcery profile (Internet Archive)](https://archive.org/details/k_guida_al_divertimento_elettronico) – founding by James R. Jones III and his wife in 1989, first game Sea Rogue, staff of 20
+[^ref-40]: [InterAction Magazine, Holiday 1995 (Sierra On-Line), Conqueror feature (Internet Archive)](https://archive.org/details/InterAction_Magazine_Holiday_1995_1995_Sierra_On-Line_US) – Sierra's own description of the game as new
