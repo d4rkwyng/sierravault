@@ -10,7 +10,7 @@ series: You Don't Know Jack
 engine: null
 protagonist: N/A
 sierra_lineage: Sierra Published
-last_updated: '2026-12-10'
+last_updated: '2026-12-29'
 description: Head Rush, also known as You Don't Know Jack HeadRush, is a 1998 teen-oriented
   trivia spin-off of the You Don't Know Jack series, developed by Berkeley Systems and
   Jellyvision and published by Sierra On-Line under its Sierra Attractions label.
@@ -18,11 +18,11 @@ tags: [1990s, sierra, you-don-t-know-jack]
 ---
 # Head Rush
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: December 29, 2026</small>
 
 ## Overview
 
-Head Rush, also known as *You Don't Know Jack HeadRush*, is a trivia video game released on August 31, 1998 as a teen-oriented spin-off of the *You Don't Know Jack* series[^ref-1][^ref-14]. The game's official website, as captured in December 1998, was titled "HeadRush - Twisted Teen Trivia"[^ref-24]. Developed by [[Berkeley Systems]] and Jellyvision, the game was published by Sierra On-Line under its Sierra Attractions label[^ref-2][^ref-4]. The game targeted a younger audience than its predecessors, and promotional copy quoted on Metacritic billed it as "The Twisted Trivia Game That Will Make You Pee in Your Pants!"[^ref-3]
+Head Rush, also known as *You Don't Know Jack HeadRush*, is a trivia video game released on August 31, 1998 as a teen-oriented spin-off of the *You Don't Know Jack* series[^ref-1][^ref-29]. The game's official website, as captured in December 1998, was titled "HeadRush - Twisted Teen Trivia"[^ref-24]. Developed by [[Berkeley Systems]] and Jellyvision, the game was published by Sierra On-Line under its Sierra Attractions label[^ref-2][^ref-4]. Berkeley Systems called it "the first pop-culture trivia game tailored for the next generation" and said it shipped with more than 550 questions[^ref-29]. Promotional copy quoted on Metacritic billed it as "The Twisted Trivia Game That Will Make You Pee in Your Pants!"[^ref-3]
 
 The game keeps the basic format of the *You Don't Know Jack* series, the major difference being a shift from sexual humor to toilet humor and a change in art style to cartoons[^ref-4]. Head Rush came with a set of three stickers for players to place on their Q, P, and B keys, the keys used to buzz in and answer a question. What was on the stickers was simply the letters Q, P, and B[^ref-22].
 
@@ -30,7 +30,7 @@ The game features entirely new graphics and new questions while greatly resembli
 
 > [!info]- Game Info
 > **Developer:** [[Berkeley Systems]], Jellyvision[^ref-4]
-> **Designer:** Michelle Gorchow and Andy Poland (directors)[^ref-1]
+> **Designer:** Michelle Gorchow and Andy Poland (directors)[^ref-1][^ref-34]
 > **Publisher:** [[Sierra On-Line]] (Sierra Attractions)[^ref-2]
 > **Platforms:** Windows, Macintosh[^ref-4]
 > **Release Year:** 1998
@@ -78,11 +78,13 @@ Once each round, a player who is stuck on a question can force an opponent to an
 
 ### Contemporary Reviews
 
-MobyGames records a critic average of 78% from nine critic ratings[^ref-5]. In the January/February 2001 issue of the Washington Apple Pi Journal, reviewer Brian Mason gave the game six slices out of a pie of eight. He found the questions fairly simple apart from those on 1990s TV and movie culture, and said the game was entertaining[^ref-7].
+*Computer Gaming World*'s Charles Ardai gave it three and a half stars out of five in April 1999. Ardai found it "a reasonable Jack knock-off, but it doesn't have the Jack magic," with a "jangly and loud" soundtrack and questions of "a high school flavor"[^ref-30]. *Electric Games* also gave it three and a half out of five, and summed it up as "You Don't Know Jack for teenagers." Its reviewer disliked the opinion questions, which the game marked right or wrong, and the lack of a short game[^ref-31].
+
+In the January/February 2001 issue of the Washington Apple Pi Journal, reviewer Brian Mason gave the game six slices out of a pie of eight. He found the questions fairly simple apart from those on 1990s TV and movie culture, and said the game was entertaining[^ref-7].
 
 Macworld's January 1999 games roundup gave the Mac version four mice out of five. It called HeadRush "the latest mind-bender from the maker of You Don't Know Jack", aimed "at a younger crowd", and listed it at $29.95[^ref-28].
 
-In a 2001 player review on MobyGames, Adam Baratz was more critical: "Head Rush on the other hand assumes that teenagers have the maturity and intelligence of someone in Kindergarten. The humor takes a big shift towards the low-brow toilet end of the humor spectrum, assuming that teens think that gross-out humor is the name of the game"[^ref-5].
+A 2001 player review on MobyGames was more critical: "Head Rush on the other hand assumes that teenagers have the maturity and intelligence of someone in Kindergarten. The humor takes a big shift towards the low-brow toilet end of the humor spectrum, assuming that teens think that gross-out humor is the name of the game"[^ref-5].
 
 ### Modern Assessment
 
@@ -102,15 +104,20 @@ The game kept the series' basic format but used new graphics and questions[^ref-
 
 ### Production
 
+Berkeley Systems announced the game at the Electronic Entertainment Expo in May 1998, as part of the new Sierra Attractions brand[^ref-32]. On August 18 it announced a deal with Mercury Records to put songs by three of the label's new acts on the disc[^ref-33]. The game shipped on August 31, 1998 for Windows 95, Windows 98 and Macintosh, at a street price of $29.95. A demo was promised for the game's website from September 3[^ref-29].
+
+"We knew that kids loved to play Jack but couldn't relate to the crusty old 70s trivia and corny puns so we created a game just for them," said Michelle Gorchow, Jellyvision's creative director for the game[^ref-29].
+
 Jellyvision was a Chicago-based studio[^ref-18]. IMDb lists Michelle Gorchow and Andy Poland as directors[^ref-1], and Andy Poland also as the game's one credited cast member[^ref-1]; Wikipedia's list of the franchise's hosts names Bob, voiced by Andy Poland[^ref-14]. The official website's footer, as captured in December 1998, credits the software screen graphics to Berkeley Systems and all text and sound to Jellyvision, and names HeadRush as a trademark of Jellyvision[^ref-24].
 
 **Development Credits:**
-- **Directors:** Michelle Gorchow, Andy Poland[^ref-1]
+- **Director:** Michelle Gorchow[^ref-34]
+- **Co-Director and Host:** Andy Poland[^ref-34]
 - **Producers:** Christopher York, Michelle Gorchow[^ref-21]
 - **Technical Director:** Nathan Bamberger[^ref-21]
 - **Executive Producers:** Igor Gasowski, Christopher York (Berkeley Systems); Terry Hackett (Jellyvision)[^ref-21]
 - **Contributing Writers:** Michelle Gorchow, Terry Hackett, Steve Heinrich, Shannon Miller, Andy Poland, Phil Ridarelli[^ref-21]
-- **Writers:** Lina Chern, Terry Hackett, Steve Heinrich[^ref-1]
+- **Lead Writers:** Lena Chern (Lina Chern on IMDb), Joel Husenits, Joe Janes, Matthew B. Kelly, Edmund O'Brien, Sara Stewart, Traci Todd, John Wodynski[^ref-34][^ref-1]
 
 The CD also contains three audio tracks that can be played in any audio CD player: "Lose Your Mind" by Motorbaby, "Don't Shake My World" by Swirl 360, and "The Whammy" by 2 Skinnee J's. These tracks cannot be played from within the game[^ref-7].
 
@@ -118,7 +125,7 @@ Sierra On-Line published the game under its Sierra Attractions label[^ref-2], an
 
 ### Technical Achievements
 
-Compared to the main *You Don't Know Jack* games, Head Rush changed its art style to cartoons[^ref-4]. Baratz's review also mentions interstitial cartoons between questions[^ref-5].
+Compared to the main *You Don't Know Jack* games, Head Rush changed its art style to cartoons[^ref-4]. Each question is introduced by a short cartoon, and every game includes an animated commercial for an invented sponsor such as Puppy Farm or Humpy Cola[^ref-29].
 
 ### Technical Specifications
 
@@ -152,9 +159,9 @@ Compared to the main *You Don't Know Jack* games, Head Rush changed its art styl
 
 | Release | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original | August 31, 1998 | Windows | Release date per Wikipedia and Metacritic[^ref-14][^ref-3]; Sierra's May 1998 lineup listed it for August[^ref-23]; PCGamingWiki lists April 20, 1998[^ref-11] |
-| Original | 1998 | Macintosh | Mac release[^ref-4] |
-| Steam | Undated | Windows | Digital re-release by Jackbox Games; the store page displays the original release date, Apr 20, 1998[^ref-10] |
+| Original | August 31, 1998 | Windows, Macintosh | Ship date per Berkeley Systems' press release[^ref-29]. Steam and PCGamingWiki show April 20, 1998, before the game was announced[^ref-10][^ref-11] |
+| Jellyvision re-release | By February 2004 | Windows | Version for Windows XP, sold on the company's website[^ref-35] |
+| Steam | November 5, 2013 | Windows | Digital re-release by Jackbox Games[^ref-36] |
 
 ### Technical Issues
 
@@ -189,7 +196,7 @@ The Sierra Chest hosts the playable demo, which contains a short set of question
 
 ### Critical Perspective
 
-Head Rush adapted the *You Don't Know Jack* format for teenagers by swapping sexual humor for toilet humor[^ref-4]. Opinions differed. The WAP Journal's reviewer found it entertaining[^ref-7]. Baratz thought it insulted the intelligence of its teenage audience[^ref-5].
+Head Rush adapted the *You Don't Know Jack* format for teenagers by swapping sexual humor for toilet humor[^ref-4]. Opinions differed. The WAP Journal's reviewer found it entertaining[^ref-7]. *Computer Gaming World* thought it lacked the original's magic[^ref-30], and a MobyGames player review said it insulted the intelligence of its teenage audience[^ref-5].
 
 One of the game's two developers was already part of Sierra: Berkeley Systems had been acquired by the Sierra On-Line division of CUC International in 1997[^ref-19].
 
@@ -214,9 +221,9 @@ The Steam store pitches the game to players who were teens in the late 1990s, as
 
 [^ref-1]: [IMDB – Head Rush](https://www.imdb.com/title/tt5995744/) – teen spin-off, directors, writers, crazy credits
 [^ref-2]: [The Sierra Chest – Head Rush](https://sierrachest.com/index.php?a=games&id=631&title=head-rush) – publisher Sierra Attractions, developers, platforms
-[^ref-3]: [Metacritic – Head Rush](https://www.metacritic.com/game/head-rush/) – tagline, Aug 31, 1998 release date
+[^ref-3]: [Metacritic – Head Rush](https://www.metacritic.com/game/head-rush/) – tagline
 [^ref-4]: [MobyGames – Head Rush](https://www.mobygames.com/game/3639/head-rush/) – developers, publishers, platforms, 1-3 players, media, ESRB Teen rating, original Windows minimum specs, series order, description of humor and art-style shift
-[^ref-5]: [MobyGames – Head Rush Reviews](https://www.mobygames.com/game/3639/head-rush/reviews/) – 78% critic average (9 ratings); 2001 player review by Adam Baratz
+[^ref-5]: [MobyGames – Head Rush Reviews](https://www.mobygames.com/game/3639/head-rush/reviews/) – 78% critic average (9 ratings); 2001 player review
 [^ref-6]: [Never Die Media – Head Rush](https://www.neverdiemedia.com/products/head-rush) – retailer listing: resemblance to The Ride, color assignment, six icons, question values, eleven questions, compatibility note
 [^ref-7]: [Washington Apple Pi Journal – Head Rush: A Review (Jan/Feb 2001)](https://www.wap.org/journal/headrush/headrush.html) – Brian Mason's review: question types, Bite Your Neighbor™, Mac requirements and installed size, CD audio tracks, box warning, 6/8 rating
 [^ref-9]: [My Abandonware – Head Rush](https://www.myabandonware.com/game/head-rush-d94) – alternate title, no longer abandonware, user rating
@@ -234,3 +241,11 @@ The Steam store pitches the game to players who were teens in the late 1990s, as
 [^ref-26]: [Wired – Berkeley Systems Acquired by CUC (Apr 1997)](https://web.archive.org/web/20191121034022/https://www.wired.com/1997/04/berkeley-systems-acquired-by-cuc/) – maker of YDKJ and After Dark acquired by CUC International; financial details not announced
 [^ref-27]: [Steam – YOU DON'T KNOW JACK Classic Pack](https://store.steampowered.com/sub/33692/) – package of nine YDKJ games including HEADRUSH
 [^ref-28]: [Macworld – Name Your Game, by Michael Gowan (Jan 31, 1999)](https://www.macworld.com/article/1014791/gamesgames.html) – games roundup: HeadRush rated 4.0 mice, "aims at a younger crowd", Berkeley Systems, $29.95
+[^ref-29]: [Berkeley Systems press release, "Berkeley Systems Ships First Teen Pop-Culture Trivia Game HeadRush," August 31, 1998 (Wayback Machine)](https://web.archive.org/web/19990825035048/http://toaster.berksys.com:80/newsroom/press/prteengame.html) – ship date, platforms, price, question count, Gorchow quote
+[^ref-30]: [Computer Gaming World no. 177, April 1999, p. 217 – Charles Ardai, "Two Jacks in the After Dark" (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_177) – review, 3.5 of 5 stars
+[^ref-31]: [Electric Games – Headrush review (Wayback Machine, January 28, 1999)](https://web.archive.org/web/19990128141125/http://www.electricgames.com:80/reviews/headrush.html) – review, overall 3.5 of 5 stars
+[^ref-32]: [Berkeley Systems press release, fall lineup at E3, May 28, 1998 (Wayback Machine)](https://web.archive.org/web/20001217175300/http://toaster.berksys.com/newsroom/press/e3lineup.html) – announcement under the Sierra Attractions brand
+[^ref-33]: [Berkeley Systems and Mercury Records press release, August 18, 1998 (Wayback Machine)](https://web.archive.org/web/19991023073514/http://www.berksys.com:80/news/newsroom/HRmerc.html) – three songs by Mercury acts on the CD-ROM
+[^ref-34]: [MobyGames – Head Rush Credits](https://www.mobygames.com/game/3639/head-rush/credits/) – director, co-director, host, lead writers
+[^ref-35]: [The Shot Sheet, week of February 22, 2004 (Wayback Machine)](https://web.archive.org/web/20050416214036/http://www.jason-montgomery.com/ydkj/archives/week_2004_02_22.htm) – You Don't Know Jack fan site: Windows XP versions sold on the company's website, HeadRush among them
+[^ref-36]: [MobyGames – Head Rush Releases](https://www.mobygames.com/game/3639/head-rush/releases/) – Steam release, November 5, 2013

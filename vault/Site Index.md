@@ -704,7 +704,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Sierra Attractions
 
 - **1997** — [[1997 - Eat My Dust|Eat My Dust]] — Last Updated: 2026-12-21
-- **1998** — [[1998 - Head Rush|Head Rush]] — Last Updated: 2026-12-10
+- **1998** — [[1998 - Head Rush|Head Rush]] — Last Updated: 2026-12-29
 
 ## Sierra Pro Pilot
 
