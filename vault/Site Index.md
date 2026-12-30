@@ -352,7 +352,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Front Page Sports
 
-- **1992** — [[1992 - Front Page Sports Football 92|Front Page Sports: Football]] — Last Updated: 2026-12-06
+- **1992** — [[1992 - Front Page Sports Football 92|Front Page Sports: Football]] — Last Updated: 2026-12-30
 - **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports Football Pro]] — Last Updated: 2026-12-06
 - **1994** — [[1994 - Front Page Sports - Baseball Pro|Front Page Sports: Baseball '94]] — Last Updated: 2026-12-25
 - **1994** — [[1994 - Front Page Sports - Football Pro '95|Front Page Sports: Football Pro '95]] — Last Updated: 2026-12-27
