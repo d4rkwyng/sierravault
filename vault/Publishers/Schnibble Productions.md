@@ -4,11 +4,11 @@ type: publisher
 founded: null
 headquarters: null
 parent_company: null
-last_updated: '2026-12-13'
+last_updated: '2026-12-30'
 ---
 # Schnibble Productions
 
-<small style="color: gray">Last updated: December 13, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -27,7 +27,7 @@ The label's name shares the word "Schnibble" with *[[1995 - The Bizarre Adventur
 
 ## Console Release of Games 1-5
 
-Schnibble Productions is not the publisher of the console *Gobliiins Collection*. Red Art Games published it for PS5, Xbox Series and Switch on May 27, 2026, with a Switch 2 version on August 17, 2026; it contains games 1 to 5 only, so *Gobliins 6* is not in it.[^ref-26][^ref-27] The sources do not say who holds the console rights.
+Schnibble Productions is not the publisher of the console *Gobliiins Collection*. Red Art Games published it for PS5, Xbox Series and Switch on May 27, 2026, with a Switch 2 version in August 2026; it contains games 1 to 5 only, so *Gobliins 6* is not in it.[^ref-26][^ref-27] The sources do not say who holds the console rights.
 
 ## Related
 

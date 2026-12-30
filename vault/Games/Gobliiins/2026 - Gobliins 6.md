@@ -11,7 +11,7 @@ series: Gobliiins
 engine: Adventure Game Studio
 protagonist: Fingus, Winkle
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-30'
 description: '*Gobliins 6: The Madmen of the Year 1000* is a 2026 2D point-and-click puzzle adventure and a direct
   sequel to *Gobliins 2: The Prince Buffoon*, reuniting the goblin duo Fingus and Winkle.'
 tags: [adventure, gobliiins, puzzle, sierra]
@@ -19,7 +19,7 @@ composer: [Butterfly Tea Music]
 ---
 # Gobliins 6: The Madmen of the Year 1000
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -191,7 +191,7 @@ Gilhodes created the visual look of the series and its characters at Coktel Visi
 
 ### Collections
 
-*Gobliins 6* is not part of the *Gobliiins Collection* published by Red Art Games, released May 27, 2026 on PS5, Xbox Series and Switch (Switch 2 later, on August 17, 2026). The collection contains the first five games: *Gobliiins* (1991), *Gobliins 2* (1992), *Goblins 3* (1993), *Gobliiins 4* (2009) and *Gobliiins 5* (2023).[^ref-31] A review of the collection states that it "does not feature the sixth installment due to its recency."[^ref-32]
+*Gobliins 6* is not part of the *Gobliiins Collection* published by Red Art Games, released May 27, 2026 on PS5, Xbox Series and Switch (Switch 2 later, in August 2026). The collection contains the first five games: *Gobliiins* (1991), *Gobliins 2* (1992), *Goblins 3* (1993), *Gobliiins 4* (2009) and *Gobliiins 5* (2023).[^ref-31] A review of the collection states that it "does not feature the sixth installment due to its recency."[^ref-32]
 
 ## Downloads
 

@@ -2,7 +2,7 @@
 title: "Timeline 2000–present"
 type: reference
 last_updated: '2026-12-30'
-description: "Post-acquisition Sierra catalog timeline — Vivendi era through Activision Blizzard mothballing, alumni studios continuing the lineage, and Microsoft Gaming acquisition. Year by year through 2026."
+description: "The Sierra name year by year from 2000 to 2026: releases, studio closures, owners from Havas to Microsoft, and later games by former Sierra designers."
 tags: [reference, timeline, post-sierra-history]
 ---
 
@@ -12,9 +12,9 @@ tags: [reference, timeline, post-sierra-history]
 
 ## Overview
 
-This is the year-by-year chronology of Sierra's post-acquisition era — from the Havas Interactive years and the 2001 renaming to Vivendi Universal Games through the brand's mothballing, periodic revivals, and absorption into Microsoft Gaming in 2023. Where the 1980s-1990s era is dominated by Sierra-direct releases under stable ownership, this timeline charts a more fragmented landscape: a few large Sierra-published titles in the early 2000s, then a long dormant period punctuated by alumni-led projects and occasional licensed revivals.
+This page follows the Sierra name year by year after 1999, through its owners Havas, Vivendi, Activision Blizzard and Microsoft. Sierra was a working publisher until 2008. Most of the later entries come from other companies, former Sierra designers or fans; they are here because they continue a Sierra series or its designers' work, and each row names the maker.
 
-For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, see [[Corporate Lineage]].
+Only main releases are listed. The [[Release Timeline]] has the complete list of games, the [[Hoyle Series]] page the yearly card and casino editions, [[Fan Remake Projects]] the fan games, and [[Corporate Lineage]] the ownership history. For earlier years, see [[Timeline 1980-1999]].
 
 ---
 
@@ -26,9 +26,12 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2000 - Homeworld - Cataclysm|Homeworld: Cataclysm]] (Barking Dog Studios / Sierra)[^ref-75]
 - [[2000 - Zeus - Master of Olympus|Zeus: Master of Olympus]] (Impressions / Sierra)[^ref-76]
 - [[2000 - Return of The Incredible Machine - Contraptions|Return of the Incredible Machine: Contraptions]] (Dynamix / Sierra)[^ref-77]
-- [[2000 - 3-D Ultra Pinball - Thrill Ride|3-D Ultra Pinball: Thrill Ride]] (Dynamix)[^ref-78]
+- [[2000 - 3-D Ultra Pinball - Thrill Ride|3-D Ultra Pinball: Thrill Ride]] (Dynamix / Sierra)[^ref-78]
 - [[2000 - Ground Control|Ground Control]] (Massive Entertainment / Sierra Studios; May 31, 2000)[^ref-50]
+- [[2000 - Cleopatra - Queen of the Nile|Cleopatra: Queen of the Nile]] (BreakAway Games and Impressions / Sierra; *Pharaoh* expansion, July 2000)[^ref-136]
 - [[2000 - Counter-Strike|Counter-Strike]] (Valve / Sierra Studios; version 1.0 released November 9, 2000, as Sierra's retail edition went gold)[^ref-51]
+- [[2000 - Gunman Chronicles|Gunman Chronicles]] (Rewolf Software / Sierra Studios; November 2000)[^ref-137]
+- [[2000 - Ground Control - Dark Conspiracy|Ground Control: Dark Conspiracy]] (High Voltage Software with Massive Entertainment / Sierra Studios; expansion, December 2000)[^ref-138]
 
 ## 2001
 
@@ -41,7 +44,7 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2001 - Arcanum|Arcanum: Of Steamworks & Magick Obscura]] (Troika Games / Sierra; August 21, 2001)[^ref-53]
 - [[2001 - Empire Earth|Empire Earth]] (Stainless Steel Studios / Sierra; November 13, 2001 in the US)[^ref-52]
 
-**Corporate:** On May 16, 2001, Havas Interactive was renamed Vivendi Universal Interactive Publishing, and on November 13, 2001 its parts were brought together as **Vivendi Universal Games** (VUG); Sierra became one of its labels.[^ref-1] [[Dynamix]] was closed by Sierra on August 14, 2001, as part of that restructuring; several veterans stayed in Eugene, Oregon and founded a new studio.[^ref-2]
+**Corporate:** On May 16, 2001, Havas Interactive was renamed Vivendi Universal Interactive Publishing, and on November 13, 2001 its parts were brought together as **Vivendi Universal Games** (VUG); Sierra became one of its labels.[^ref-1] Sierra announced the closing of its Dynamix studio in Eugene, Oregon, with 97 employees, on August 13, 2001[^ref-139] (Wikipedia gives August 14). Several veterans stayed in Eugene and founded a new studio, GarageGames.[^ref-2]
 
 ## 2002
 
@@ -51,15 +54,20 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] (Sierra)[^ref-85]
 - [[2002 - Hoyle Card Games 2003|Hoyle Card Games]] (Sierra; released September 2002)[^ref-86]
 - [[2002 - No One Lives Forever 2|No One Lives Forever 2: A Spy in H.A.R.M.'s Way]] (Monolith Productions / Sierra; October 1, 2002)[^ref-55]
+- [[2002 - Empire Earth - The Art of Conquest|Empire Earth: The Art of Conquest]] (Mad Doc Software / Sierra; expansion, September 2002)[^ref-140]
+- [[2002 - Tribes - Aerial Assault|Tribes: Aerial Assault]] (Inevitable Entertainment / Sierra; PlayStation 2, September 2002)[^ref-141]
+
+**Corporate:** On February 19, 2002, Sierra On-Line announced that it was becoming Sierra Entertainment, Inc.[^ref-5] On October 3, Vivendi announced that it had acquired Massive Entertainment through its NDA Productions studio.[^ref-69]
 
 ## 2003
 
 **Major releases:**
-- [[2003 - Homeworld 2|Homeworld 2]] (Relic / Sierra) — Last Sierra-published Relic title before THQ bought the studio[^ref-87]
-- [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] (Papyrus / Sierra) — Final entry in the series[^ref-88]
+- [[2003 - Homeworld 2|Homeworld 2]] (Relic / Sierra)[^ref-87]
+- [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] (Papyrus / Sierra) — Papyrus's last NASCAR game[^ref-88]
 - [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] (Sierra; released September 2, 2003)[^ref-89]
 - [[2003 - Hoyle Puzzle Games 2004|Hoyle Puzzle Games]] (Sierra; released September 2, 2003)[^ref-90]
 - [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]] (Argonaut Games / Sierra; PlayStation 2 and Xbox, October 28, 2003)[^ref-56]
+- [[2003 - Contract J.A.C.K.|Contract J.A.C.K.]] (Monolith Productions / Sierra; November 2003)[^ref-142]
 
 ## 2004
 
@@ -69,8 +77,9 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2004 - Lords of the Realm III|Lords of the Realm III]] (Impressions Games / Sierra; March 2004)[^ref-59]
 - [[2004 - Ground Control II - Operation Exodus|Ground Control II: Operation Exodus]] (Massive Entertainment / Sierra; June 23, 2004)[^ref-57]
 - [[2004 - Half-Life 2|Half-Life 2]] (Valve; November 16, 2004; retail copies distributed by Vivendi Universal Games through Sierra)[^ref-58]
+- [[2004 - Counter-Strike - Condition Zero|Counter-Strike: Condition Zero]] (Valve and others / Sierra; March 2004)[^ref-149][^ref-143]
 
-**Corporate:** On April 27, 2004, THQ announced it was acquiring [[Relic Entertainment]].[^ref-3] [[Impressions Games]] was shut down in spring 2004 when Vivendi Universal closed most of its development studios: Wikipedia gives April,[^ref-17] while a June 21, 2004 CNN/Money report said it was "closed last month".[^ref-118] Impressions veterans, led by former lead designer Chris Beatrice, had already founded Tilted Mill Entertainment in 2002.[^ref-44] The [[Papyrus Design Group]] website was shut down on April 5, 2004, and on May 28, 2004 Vivendi and Papyrus sold the *NASCAR Racing 2003 Season* copyrights to FIRST.net.[^ref-4] By June 2004 Vivendi had shut down Sierra's Bellevue location, and on August 24, 2004 Sierra was disestablished as a company, continuing as a division of Vivendi.[^ref-5] VU Games assigned the Hoyle games licence to Encore, effective December 23, 2004.[^ref-43]
+**Corporate:** On April 27, 2004, THQ announced it was acquiring [[Relic Entertainment]].[^ref-3] [[Impressions Games]] was shut down in spring 2004 when Vivendi Universal closed most of its development studios: Wikipedia gives April,[^ref-17] while a June 21, 2004 CNN/Money report said it was "closed last month".[^ref-118] Impressions veterans, led by former lead designer Chris Beatrice, had already founded Tilted Mill Entertainment in 2002.[^ref-44] The [[Papyrus Design Group]] website was shut down on April 5, 2004, and on May 28, 2004 Vivendi and Papyrus sold the *NASCAR Racing 2003 Season* copyrights to FIRST.net.[^ref-4] On June 21, 2004 Vivendi told staff at Sierra's Bellevue studios that the office would close within two months,[^ref-118] and on August 24 Sierra was disestablished as a company, continuing as a division of Vivendi.[^ref-5] VU Games assigned the Hoyle games licence to Encore, effective December 23, 2004.[^ref-43]
 
 ## 2005
 
@@ -79,7 +88,7 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2005 - SWAT 4|SWAT 4]] (Irrational Games / Sierra; April 5, 2005)[^ref-60]
 - [[2006 - SWAT Force|SWAT Force]] (Kaolink / Vivendi Universal Games — mobile SWAT spin-off; Europe and other international markets from July 2005, North America February 28, 2006)[^ref-47][^ref-48][^ref-46]
 
-**Corporate:** In late 2005 the Sierra brand was relaunched from Los Angeles, and a new subsidiary, **Sierra Online**, was founded to focus on downloadable and online-only games.[^ref-5]
+**Corporate:** In late 2005 the Sierra brand was relaunched from Los Angeles, and a new subsidiary, **Sierra Online**, was founded to focus on downloadable and online-only games. During 2005 and 2006 Vivendi bought High Moon Studios, Radical Entertainment, Secret Lair Studios / Studio Ch'in and Swordfish Studios and placed them under Sierra.[^ref-5]
 
 ## 2006
 
@@ -89,6 +98,8 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2007 - Hoyle Casino|Hoyle Casino 2007]] (Encore; released August 8 or September 11, 2006, as sources differ)[^ref-94][^ref-119]
 - [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]] (Encore; released November 15, 2006)[^ref-95]
 - [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra MiniGolf Adventures]] (Wanako Games; Windows December 20, 2006, Xbox Live Arcade April 18, 2007)[^ref-96]
+
+**Corporate:** Vivendi Universal Games becomes Vivendi Games.[^ref-5]
 
 ## 2007
 
@@ -104,20 +115,20 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 **Major releases:**
 - [[2008 - Lost Cities|Lost Cities]] (XBLA / Sierra Online)[^ref-100]
 - [[2008 - Gin Rummy|Gin Rummy]] (XBLA / Sierra Online; released September 3, 2008)[^ref-101]
-- [[2008 - Red Baron Arcade|Red Baron Arcade]] (Stainless Games / Sierra; Windows and PlayStation 3)[^ref-102]
+- [[2008 - Red Baron Arcade|Red Baron Arcade]] (Stainless Games / Sierra; Windows in 2008, PlayStation 3 in 2009)[^ref-102]
 - [[2008 - Ace of Aces|Ace of Aces]] (browser game by Mad Otter Games, designed by Dynamix co-founder Damon Slye; published by InstantAction)[^ref-103][^ref-123]
 
-**Corporate:** **July 9, 2008** — Activision and Vivendi Games complete their merger to form **Activision Blizzard**, valued at about USD 18.9 billion. Blizzard kept its autonomy, while other Vivendi Games divisions such as Sierra ceased operation.[^ref-7]
+**Corporate:** **July 9, 2008** — Activision and Vivendi Games complete their merger to form **Activision Blizzard**, valued at about USD 18.9 billion. Blizzard kept its autonomy, while other Vivendi Games divisions such as Sierra ceased operation.[^ref-7] The new company called most of Sierra's planned titles, and the Sierra Online division, "non-strategic".[^ref-5] It put Massive Entertainment up for sale on August 6, and Ubisoft bought the studio on November 10.[^ref-144]
 
 ## 2009
 
 **Major releases:**
 - [[2009 - Gobliiins 4|Gobliiins 4]] (Société Pollene / Pierre Gilhodes — independent, not Activision-published; released March 11, 2009)[^ref-18]
-- [[2009 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra MiniGolf Adventures Deluxe]] (Wanako Games / Activision; Steam, July 23, 2009)[^ref-104][^ref-120]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra MiniGolf Adventures Deluxe]] (Wanako Games / Activision; Steam, July 23, 2009)[^ref-120]
 - [[2009 - Leisure Suit Larry - Box Office Bust|Leisure Suit Larry: Box Office Bust]] (Team17 / Codemasters; Europe March 27, 2009, North America March 31, 2009)[^ref-62]
 - [[2009 - Thexder Neo|Thexder Neo]] (Zereo / Square Enix; PlayStation Portable, October 1, 2009)[^ref-63]
 
-**Corporate:** Sierra brand dormant under Activision Blizzard, which deemed most Vivendi Games properties, including the Sierra Online division, "non-strategic"; in February 2009 Codemasters bought the *Leisure Suit Larry* IP.[^ref-5]
+**Corporate:** In February 2009 Codemasters bought the *Leisure Suit Larry* IP. In July Rebellion acquired *Empire Earth*, *Evil Genius*, *Ground Control*, *Lords of Magic* and *Lords of the Realm*.[^ref-5]
 
 ## 2010
 
@@ -125,7 +136,7 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2010 - Gray Matter|Gray Matter]] (Wizarbox / dtp entertainment — designed by Jane Jensen)[^ref-105]
 - [[2010 - 3-D Ultra MiniGolf Adventures 2|3-D Ultra MiniGolf Adventures 2]] (Wanako Games / Konami; XBLA, October 27, 2010; PSN, November 16, 2010)[^ref-127]
 
-**Corporate:** [[Phoenix Online Studios]]' fan-made *[[2010 - The Silver Lining|The Silver Lining]]*: Activision declined to license the game, and on February 28, 2010 the team announced that it was closing down.[^ref-134] On June 26, 2010 the team announced that Activision had granted a non-commercial licence after all.[^ref-135] Its episodes appeared from July 10, 2010 to November 6, 2011.[^ref-19][^ref-45]
+**Corporate:** [[Phoenix Online Studios]]' fan-made *[[2010 - The Silver Lining|The Silver Lining]]*: Activision declined to license the game, and on February 28, 2010 the team announced that it was closing down.[^ref-134] On June 26, 2010 the team announced that Activision had granted a non-commercial licence after all.[^ref-135] Four episodes appeared from July 10, 2010 to November 6, 2011.[^ref-19][^ref-45]
 
 ## 2011
 
@@ -138,12 +149,12 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 **Major releases:**
 - [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] (Phoenix Online — Jane Jensen as story consultant)[^ref-39]
 
-**Corporate:** On April 5, 2012, Jane Jensen and Robert Holmes announce Pinkerton Road Studio.[^ref-39] Scott Murphy and Mark Crowe announce SpaceVenture in April 2012 and fund it on Kickstarter later that year.[^ref-40][^ref-41]
+**Corporate:** Scott Murphy and Mark Crowe announced SpaceVenture on March 25, 2012 and funded it on Kickstarter later that year.[^ref-40][^ref-41] On April 5, Jane Jensen and Robert Holmes announced Pinkerton Road Studio.[^ref-39]
 
 ## 2013
 
 **Major releases:**
-- [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry: Reloaded]] (N-Fusion / Replay Games — crowdfunded HD remake designed by Al Lowe and Josh Mandel)[^ref-108]
+- [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry: Reloaded]] (N-Fusion / Replay Games — crowdfunded HD remake made with Al Lowe and Josh Mandel)[^ref-108]
 - [[2013 - Fester Mudd - Curse of the Gold|Fester Mudd: Curse of the Gold]] (Prank Ltd. / Replay Games)[^ref-109]
 
 **Corporate:** Gearbox Software wins the *Homeworld* IP at the THQ bankruptcy auction for USD 1.35 million, then lets [[Blackbird Interactive]] use the IP for its *Homeworld* prequel.[^ref-8]
@@ -157,7 +168,7 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[Front Page Sports Series|Front Page Sports Football]] (Cyanide Studio — a new game under the Front Page Sports name; Steam, October 2, 2014)[^ref-64]
 - [[2014 - Gold Rush Anniversary|Gold Rush! Anniversary]] (Sunlight Games — remake of the 1988 *Gold Rush!*; Steam, November 7, 2014)[^ref-65]
 
-**Corporate:** **Activision announces the revival of the Sierra label at Gamescom 2014.** First titles announced: King's Quest (The Odd Gentlemen) and Geometry Wars 3.[^ref-9]
+**Corporate:** Sierra's website hinted on August 7, 2014 that the name was coming back,[^ref-5] and **Activision announced the revival of the Sierra label at Gamescom** the following week. The first titles were *King's Quest* (The Odd Gentlemen) and *Geometry Wars 3*,[^ref-9] which came out that November.[^ref-145]
 
 **Awards:** [[Ken Williams]] and [[Roberta Williams]] receive the Industry Icon Award at The Game Awards 2014.[^ref-10]
 
@@ -174,7 +185,7 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2016 - Homeworld - Deserts of Kharak|Homeworld: Deserts of Kharak]] (Blackbird Interactive / Gearbox)[^ref-114]
 - [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] (Infamous Quests; January 26, 2016)[^ref-32]
 - [[2016 - Hoyle Casino Games Collection|Hoyle Casino Games Collection]] (Encore)[^ref-115]
-- *King's Quest* (2015) Chapter V released October 25, 2016, followed by an epilogue on December 20, 2016[^ref-33]
+- [[2015 - King's Quest|King's Quest (2015)]], Chapter V (October 25, 2016) and epilogue (December 20, 2016)[^ref-33]
 
 ## 2017
 
@@ -184,9 +195,11 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 ## 2018
 
 **Major releases:**
-- [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] (Transolar / Coles — Quest for Glory spiritual successor; July 10, 2018)[^ref-29]
+- [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] (Transolar, the studio of Corey and Lori Ann Cole — Quest for Glory spiritual successor; July 10, 2018)[^ref-29]
 - [[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]] (Adventure Mob / Corbomite Games; February 8, 2018)[^ref-31]
 - [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Leisure Suit Larry: Wet Dreams Don't Dry]] (CrazyBunch / Assemble Entertainment)[^ref-20]
+
+**Corporate:** In August 2018 the retailer TJX bought the sierra.com domain from Activision for its Sierra Trading Post stores.[^ref-5]
 
 ## 2019
 
@@ -233,9 +246,11 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 
 **Major releases:**
 - [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] (PlayStation 4 and 5 editions; Silesia Games; April 24, 2025)[^ref-128]
-- Assemble Entertainment announces that the classic Leisure Suit Larry games will soon leave Steam (April 30, 2025)[^ref-129]
-- *Warhammer 40,000: Dawn of War — Definitive Edition* (Relic Entertainment; August 14, 2025)[^ref-26]
 - [[2021 - King's Quest IV Retold|King's Quest IV Retold VGA Talkie]] (enhanced version of the freeware fan remake; November 29, 2025)[^ref-125]
+
+**Delistings:** On April 30, 2025 Assemble Entertainment announced that the classic *Leisure Suit Larry* games would soon leave Steam.[^ref-129]
+
+**Trademark:** The Space Quest name for video game software was registered in the US to MMMera, Inc. on December 16, 2025, after Activision withdrew its opposition.[^ref-146]
 
 ## 2026
 
@@ -243,29 +258,29 @@ For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, s
 - [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] (Amiga conversions; first release January 3, 2026)[^ref-130]
 - [[2026 - Gobliins 6|GOBLiiNS6]] (Pierre Gilhodes; itch.io February 10, 2026; Steam February 13, 2026)[^ref-121][^ref-49][^ref-27]
 - [[2001 - Empire Earth|Empire Earth: Gold Edition]] (Steam release by Rebellion; May 26, 2026)[^ref-131]
-- *Gobliiins Collection* (Red Art Games; [[1991 - Gobliiins|Gobliiins]], [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]], [[1993 - Goblins Quest 3|Goblins 3]], [[2009 - Gobliiins 4|Gobliiins 4]] and [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] for PlayStation 5, Xbox Series and Switch; May 27, 2026; Switch 2, August 17, 2026)[^ref-72][^ref-124]
+- *Gobliiins Collection* (Red Art Games; [[1991 - Gobliiins|Gobliiins]], [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]], [[1993 - Goblins Quest 3|Goblins 3]], [[2009 - Gobliiins 4|Gobliiins 4]] and [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]] for PlayStation 5, Xbox Series and Switch; May 27, 2026; Switch 2 in August, dated August 6 by Nintendo and reported by Gematsu on August 17)[^ref-72][^ref-124][^ref-148]
 - [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] (joins the GOG Preservation Program, with DOS and Windows versions; October 29, 2026)[^ref-132]
 
 **Delistings:** Assemble Entertainment's [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Leisure Suit Larry: Wet Dreams Don't Dry]] and [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] were removed from Steam and GOG on October 23, 2026.[^ref-70][^ref-21]
 
+**Announced:** On October 12, 2026 MMMera announced a new *Space Quest* from its Guillotine Games studio.[^ref-146] It has a new hero, characters and story, because the original games' copyright stays with Microsoft.[^ref-147]
+
 **Obituary:** Tim Curry, the voice of Gabriel Knight in [[1993 - Gabriel Knight - Sins of the Fathers|Sins of the Fathers]] (1993) and [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] (1999), died on August 25, 2026, aged 80.[^ref-71]
 
-**Current state (December 2026):**
-Most of the Sierra IP catalog sits with Microsoft's Xbox division (called Microsoft Gaming until April 2026)[^ref-133] after the Activision Blizzard acquisition.[^ref-12] Exceptions include *Homeworld* (Gearbox bought the series in 2013 and Take-Two now owns it),[^ref-8][^ref-35] *Leisure Suit Larry* (Codemasters bought the IP in February 2009; Electronic Arts bought Codemasters in 2021),[^ref-5][^ref-42] *Empire Earth*, *Evil Genius*, *Ground Control*, *Lords of Magic* and *Lords of the Realm* (acquired by Rebellion in July 2009),[^ref-5] *Tribes* (sold to Hi-Rez Studios in 2010, now with its spin-off Prophecy Games)[^ref-24] and the *Hoyle* games licence (assigned to Encore effective December 23, 2004).[^ref-43] *Leisure Suit Larry*'s two newest games left Steam and GOG on October 23, 2026, after the classic titles had already been delisted from Steam.[^ref-70][^ref-42] Alumni projects continue (Jane Jensen, the Guys from Andromeda, the Coles, Pierre Gilhodes).
+## Who Owns What (December 2026)
 
----
+The Sierra name belongs to Microsoft's Xbox division,[^ref-5] which was called Microsoft Gaming until April 2026.[^ref-133] Several series have other owners:
 
-## Patterns across the 2000-present era
-
-Three patterns characterize this period:
-
-1. **Acquired-studio attrition (1999-2004)** — Oakhurst (by then Yosemite Entertainment) closed in February 1999, Dynamix in 2001, and Impressions and Papyrus in 2004.[^ref-38][^ref-2][^ref-17][^ref-4] Vivendi shut Sierra's Bellevue location by June 2004, and Sierra was disestablished as a company on August 24, 2004.[^ref-5]
-2. **Label era and revivals (2005-2016)** — Sierra continued as a division and label of Vivendi Games rather than a separate company. Vivendi had already acquired Massive Entertainment on October 3, 2002, through its NDA Productions studio.[^ref-69] Throughout 2005 and 2006 Vivendi acquired studios including High Moon Studios, Radical Entertainment, Secret Lair Studios / Studio Ch'in and Swordfish Studios and integrated them into Sierra, while the new Sierra Online subsidiary focused on downloadable and online-only games.[^ref-5] After the 2008 Activision merger the label went dormant until the 2014 indie-publishing revival.[^ref-7][^ref-9]
-3. **Alumni-led continuation (2010-present)** — The most authentic Sierra-tradition output of this era has come from former Sierra designers working outside Sierra: Jane Jensen (Gray Matter, Moebius, the GK 20th Anniversary), the Coles (Hero-U), the Guys from Andromeda (SpaceVenture), Ken and Roberta Williams (Colossal Cave).
+- *Homeworld*: Take-Two, through Gearbox[^ref-35]
+- *Leisure Suit Larry*: Electronic Arts, which bought Codemasters in 2021[^ref-42]
+- *Empire Earth*, *Evil Genius*, *Ground Control*, *Lords of Magic* and *Lords of the Realm*: Rebellion[^ref-5]
+- *Tribes*: Prophecy Games, spun off from Hi-Rez Studios[^ref-24]
+- *Space Quest*: the name for video games belongs to MMMera, the original games to Microsoft[^ref-147]
+- *Hoyle*: the games licence went to Encore in December 2004[^ref-43]
 
 ## See Also
 
-- [[Timeline 1980-1999]] — Independent-era chronology
+- [[Timeline 1980-1999]] — Sierra's first two decades
 - [[Corporate Lineage]] — Ownership transitions
 - [[Cancelled Game Index]] — Cancelled projects from this era (Middle-earth Online, SWAT: Urban Justice, Red Baron 2013, Precinct and others)
 - [[Studio Map]] — Every studio's founding/closure context
@@ -293,7 +308,6 @@ Three patterns characterize this period:
 [^ref-23]: [Steam — TRIBES 3: Rivals](https://store.steampowered.com/app/2687970/) — developer and publisher Prophecy Games; "Mar 12, 2024"; still listed as an Early Access game
 [^ref-24]: [Wikipedia — Tribes (video game series)](https://en.wikipedia.org/wiki/Tribes_(video_game_series)) — "InstantAction sold the Tribes IP to Hi-Rez Studios in October 2010"; Hi-Rez spun off Prophecy Games by early 2020
 [^ref-25]: [Steam — SpaceVenture](https://store.steampowered.com/app/1374960/) — developer Guys from Andromeda; "Early Access Release Date: Apr 1, 2025"; "Release Date: Dec 23, 2025"
-[^ref-26]: [Steam — Warhammer 40,000: Dawn of War - Definitive Edition](https://store.steampowered.com/app/3556750/) — developer Relic Entertainment; "Aug 14, 2025"
 [^ref-27]: [Steam — GOBLiiNS6](https://store.steampowered.com/app/4293620/) — developer Pierre Gilhodes, publisher Schnibble Productions; "Feb 13, 2026"
 [^ref-28]: [Steam — Colossal Cave](https://store.steampowered.com/app/2215540/) — developer Cygnus Entertainment; "Jan 19, 2023"
 [^ref-29]: [Steam — Hero-U: Rogue to Redemption](https://store.steampowered.com/app/375440/) — developer Transolar Games; "Jul 10, 2018"
@@ -305,9 +319,8 @@ Three patterns characterize this period:
 [^ref-35]: [Engadget — Take-Two is buying Gearbox from Embracer for $460 million](https://www.engadget.com/take-two-is-buying-gearbox-from-embracer-for-460-million-145711528.html) — March 28, 2024; Take-Two "will fully own the… Homeworld" franchise
 [^ref-36]: [Adventure Game Hotspot — Jane Jensen releases Gabriel Knight short story Five Hearts (November 19, 2024)](https://adventuregamehotspot.com/announcement/3108/jane-jensen-releases-gabriel-knight-short-story-five-hearts) — "First chapter of original new story available to download from Robert Holmes' website"
 [^ref-37]: [Wikipedia — Homeworld 3](https://en.wikipedia.org/wiki/Homeworld_3) — "developed by Blackbird Interactive and published by Gearbox Software"; released May 13, 2024; "After their victory over the Vaygr (as played out in Homeworld 2), Hiigara entered a golden age that lasted for over a century"
-[^ref-38]: [The Digital Antiquarian — The End of Sierra as We Knew It, Part 4: Chainsaw Monday](https://www.filfre.net/2025/05/the-end-of-sierra-as-we-knew-it-part-4-chainsaw-monday/) — Oakhurst office known as Yosemite Entertainment; layoffs "February 22, 1999"
 [^ref-39]: [Wikipedia — Jane Jensen](https://en.wikipedia.org/wiki/Jane_Jensen_(video_game_designer)) — story consultant on Cognition (2012); "On April 5, 2012, Jensen and her husband… Robert Holmes, announced the formation of Pinkerton Road Studio"
-[^ref-40]: [Guys from Andromeda — Join Scott and Mark in their Epic new SpaceVenture](https://guysfromandromeda.com/uncategorized/new-game/) — announcement post (reader comments from April 15, 2012)
+[^ref-40]: [Guys from Andromeda — Join Scott and Mark in their Epic new SpaceVenture](https://guysfromandromeda.com/uncategorized/new-game/) — announcement post dated March 25, 2012
 [^ref-41]: [Time Extension — SpaceVenture Releasing To Backers Next Month After A Decade In Development (August 24, 2022)](https://www.timeextension.com/news/2022/08/spaceventure-releasing-to-backers-next-month-after-a-decade-in-development) — "Back in 2012… took to Kickstarter"; Windows version to backers "Friday 16th September"
 [^ref-42]: [Time Extension — Leisure Suit Larry's last releases to be delisted from Steam and GOG this month (October 2026)](https://www.timeextension.com/news/2026/10/get-them-now-or-never-leisure-suit-larrys-last-releases-to-be-delisted-from-steam-and-gog-this-month) — "Electronic Arts' 2021 purchase of Codemasters"
 [^ref-43]: [Worthplaying — Vivendi Passes On 'Hoyle' Brand to Encore (December 21, 2004)](https://www.worthplaying.com/article/2004/12/21/news/21356-vivendi-passes-on-hoyle-brand-to-encore/) — "assignment of the Hoyle games license"; "Effective December 23, 2004, Encore will be responsible for sales, distribution and marketing"
@@ -371,7 +384,6 @@ Three patterns characterize this period:
 [^ref-101]: [Wikipedia — Gin Rummy (video game)](https://en.wikipedia.org/wiki/Gin_Rummy_(video_game)) — developer Sierra Online Shanghai, Sierra Online label of Vivendi Games, released September 3, 2008
 [^ref-102]: [MobyGames — Red Baron: Arcade](https://www.mobygames.com/game/106856/red-baron-arcade/) — developer, publisher, platforms, release dates
 [^ref-103]: [Wikipedia — Damon Slye](https://en.wikipedia.org/wiki/Damon_Slye) — Dynamix co-founder; founded Mad Otter Games in 2007; Ace of Aces (2008)
-[^ref-104]: [Steam — 3D Ultra Minigolf Adventures](https://store.steampowered.com/app/10140/3D_Ultra_Minigolf_Adventures/) — developer Wanako Games, publisher Activision; "Released Dec 20, 2006"
 [^ref-105]: [Wikipedia — Gray Matter (video game)](https://en.wikipedia.org/wiki/Gray_Matter_(video_game)) — release dates, development timeline
 [^ref-106]: [Wikipedia — Dr. Brain](https://en.wikipedia.org/wiki/Dr._Brain) — series history, Knowledge Adventure continuation
 [^ref-107]: [MobyGames — The Incredible Machine (2011)](https://www.mobygames.com/game/54831/the-incredible-machine/) — developer Playdom, publisher Disney Mobile
@@ -402,3 +414,17 @@ Three patterns characterize this period:
 [^ref-133]: [Xbox Wire — We Are XBOX (April 23, 2026)](https://news.xbox.com/en-us/2026/04/23/we-are-xbox/) — Microsoft's gaming team drops the name "Microsoft Gaming"
 [^ref-134]: [The Silver Lining — "To Our Fans", February 28, 2010 (Wayback Machine)](https://web.archive.org/web/20100309090054/http://www.tsl-game.com:80/) — "The Silver Lining project is closing down"
 [^ref-135]: [Phoenix Online Studios blog — To Our Fans (Katie Hallahan, June 26, 2010)](https://www.postudios.com/blog/to-our-fans/) — "granted a non-commercial license to release The Silver Lining"
+[^ref-136]: [GameFAQs — Cleopatra: Queen of the Nile](https://gamefaqs.gamespot.com/pc/354592-cleopatra-queen-of-the-nile) — July 11, 2000; developer and publisher
+[^ref-137]: [Wikipedia — Gunman Chronicles](https://en.wikipedia.org/wiki/Gunman_Chronicles) — developer, publisher, release date
+[^ref-138]: [Wikipedia — Ground Control: Dark Conspiracy](https://en.wikipedia.org/wiki/Ground_Control%3A_Dark_Conspiracy) — developer, publisher, release date
+[^ref-139]: [Shacknews — Dynamix Closing Official (August 13, 2001)](https://www.shacknews.com/article/15418/dynamix-closing-official) — "Sierra On-Line announced today the closing of its Dynamix studio"; 97 employees
+[^ref-140]: [Wikipedia — Empire Earth: The Art of Conquest](https://en.wikipedia.org/wiki/Empire_Earth%3A_The_Art_of_Conquest) — developer, publisher, release date
+[^ref-141]: [Wikipedia — Tribes: Aerial Assault](https://en.wikipedia.org/wiki/Tribes:_Aerial_Assault) — developer, publisher, release date
+[^ref-142]: [Wikipedia — Contract J.A.C.K.](https://en.wikipedia.org/wiki/Contract_J.A.C.K.) — developer, publisher, release date
+[^ref-143]: [Eurogamer — Counter-Strike: Condition Zero review](https://www.eurogamer.net/r-conditionzero-pc) — Tom Bramwell; the game's four successive developers
+[^ref-144]: [Wikipedia — Massive Entertainment](https://en.wikipedia.org/wiki/Massive_Entertainment) — put up for sale August 6, 2008; acquired by Ubisoft November 10, 2008
+[^ref-145]: [Wikipedia — Geometry Wars 3: Dimensions](https://en.wikipedia.org/wiki/Geometry_Wars_3:_Dimensions) — Lucid Games; released from November 25, 2014
+[^ref-146]: [Gamesfinity — A new Space Quest is announced (October 13, 2026)](https://www.gamesfinity.com/news/space-quest-new-game-announced/) — opposition dismissed November 25, 2025; US Registration No. 8,064,494, December 16, 2025; game announced October 12, 2026
+[^ref-147]: [Adventure Game Hotspot — Space Quest brand to relaunch in 2027 with original installment](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) — MMMera owns the trademark; Microsoft/Activision own the copyright to the original games and characters
+[^ref-148]: [Nintendo — Gobliiins Collection, Switch 2](https://www.nintendo.com/us/store/products/gobliiins-collection-switch-2/) — "Release date August 6, 2026"
+[^ref-149]: [Counter-Strike Wiki — Counter-Strike: Condition Zero](https://counterstrike.fandom.com/wiki/Counter-Strike:_Condition_Zero) — release dates, developers

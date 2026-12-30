@@ -87,7 +87,7 @@ Gilhodes then made [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5: Th
 
 - **GOG** sells a *Gobliiins* pack.[^ref-56]
 - **Steam** has *Gobliiins 5* (July 20, 2023) and *Gobliins 6* (February 13, 2026).[^ref-7][^ref-8]
-- **Consoles:** the *Gobliiins Collection*, from Red Art Games and Red Art Studios, holds the first five games.[^ref-49] It came out on May 27, 2026 for PlayStation 5, Xbox Series and Switch,[^ref-47] and on August 17, 2026 for Switch 2.[^ref-49]
+- **Consoles:** the *Gobliiins Collection*, from Red Art Games and Red Art Studios, holds the first five games.[^ref-49] It came out on May 27, 2026 for PlayStation 5, Xbox Series and Switch,[^ref-47] and in August 2026 for Switch 2.[^ref-49]
 
 ## Designer Profiles
 
