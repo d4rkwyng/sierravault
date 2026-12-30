@@ -6,11 +6,11 @@ defunct: 2011
 headquarters: "Paris, France"
 notable_games: ["Gobliiins", "Lost in Time", "The Bizarre Adventures of Woodruff and the Schnibble"]
 parent_company: "Sierra On-Line (1993-1996); CUC Software, Havas and Vivendi Universal (1996-2005); Mindscape (2005-2011)"
-last_updated: '2026-12-26'
+last_updated: '2026-12-30'
 ---
 # Coktel Vision
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ Muriel Tramis joined in 1986 and became the studio's leading designer, later ear
 
 ### Sierra Era
 
-Sierra acquired Coktel Vision S.A. on 29 October 1993, for an initial purchase price of about $5.3 million.[^ref-22] When Les Echos reported the deal on 4 May 1994, Coktel had just finalised the merger; the paper reported that Coktel's revenue had risen to 75 million francs in 1993, from 30 million in 1992.[^ref-16] Ken Williams later said Sierra was more interested in expanding its European educational sales than in Coktel's games.[^ref-8]
+Sierra announced in June 1992 that it had acquired the North American publishing rights to Coktel's products.[^ref-54] It acquired Coktel Vision S.A. itself on 29 October 1993, under an agreement dated 13 October, for an initial purchase price of about $5.3 million.[^ref-22][^ref-55] When Les Echos reported the deal on 4 May 1994, Coktel had just finalised the merger; the paper reported that Coktel's revenue had risen to 75 million francs in 1993, from 30 million in 1992.[^ref-16] Ken Williams later said Sierra was more interested in expanding its European educational sales than in Coktel's games.[^ref-8]
 
 Coktel also contributed to Dynamix's [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer]] (1994): the credits list Philippe Evrard of Coktel for European production and Charles Callet of Coktel for the music.[^ref-51] The French magazine Amiga Concept wrote that Coktel published the game in France.[^ref-52]
 
@@ -133,3 +133,5 @@ Coktel titles with SierraVault pages are listed below; Adventure Gamers keeps a 
 [^ref-51]: [MobyGames – Sierra Soccer: World Challenge Edition credits](https://www.mobygames.com/game/55121/sierra-soccer-world-challenge-edition/credits/amiga/) — European production Philippe Evrard and music Charles Callet, both Coktel Vision
 [^ref-52]: [Amiga Concept issue 5, June 1994 (Internet Archive)](https://archive.org/details/amiga-concept-05) — "en France, est édité par Coktel Vision"
 [^ref-53]: [Gematsu – Gobliiins Collection now available for Switch 2, 17 August 2026](https://www.gematsu.com/2026/08/gobliiins-collection-now-available-for-switch-2) — a free upgrade for Switch owners
+[^ref-54]: [InterAction, Fall 1992, "A New French Connection" (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) — North American publishing rights announced at the June 1992 Consumer Electronics Show
+[^ref-55]: [Sierra On-Line Form 10-Q, filed 14 February 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000124.txt) — acquisition agreement dated October 13, 1993
