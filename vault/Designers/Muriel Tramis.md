@@ -5,15 +5,15 @@ birth_year: 1958
 death_year: null
 notable_games: ["Freedom: Rebels in the Darkness", "Méwilo", "Gobliiins", "Lost in Time", "The Bizarre Adventures of Woodruff and the Schnibble"]
 companies: ["Coktel Vision", "Tomahawk", "Avantilles"]
-last_updated: "2026-12-26"
+last_updated: "2026-12-30"
 ---
 # Muriel Tramis
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
-Muriel Tramis is recognized as the first credited Black female game designer.[^ref-4] Born in 1958 in Fort-de-France, Martinique,[^ref-2] she made adventure games that took on themes the industry usually left alone, such as colonisation and slavery.[^ref-11] She joined Coktel Vision in 1986 and quickly became the studio's leading talent, earning the informal title of "the Roberta Williams of France."[^ref-3] Tramis herself has said: "I've often been compared to Roberta Williams."[^ref-8]
+Muriel Tramis is recognized as the first credited Black female game designer.[^ref-4] Born in 1958 in Fort-de-France, Martinique,[^ref-2] she made adventure games that took on themes the industry usually left alone, such as colonisation and slavery.[^ref-11] She joined Coktel Vision in 1986. Wikipedia says she quickly became the studio's leading talent, with the informal title of "Roberta Williams of France".[^ref-3] Tramis herself has said: "I've often been compared to Roberta Williams."[^ref-8]
 
 Tramis describes her approach to design simply: "I don't design a game for a particular message or meaning. I create what I think would be fun. Games are meant to be enjoyable, and if you learn something along the way, that's great."[^ref-4] Phil Salvador of The Obscuritory notes that although she is best known for adventure games such as The Bizarre Adventures of Woodruff and the Schnibble and the Gobliiins series, her earlier games are "more provocative, often dealing explicitly with race and sexuality at a time when few games approached either subject."[^ref-5] She co-created the Gobliiins series with Pierre Gilhodes.[^ref-3] As USC Games put it, while her design philosophy begins with the joy of play, "her games often spark deeper conversations about real-world issues."[^ref-4]
 
