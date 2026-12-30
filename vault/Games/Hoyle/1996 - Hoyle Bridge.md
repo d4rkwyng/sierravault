@@ -10,7 +10,7 @@ series: Hoyle's Official Book of Games
 engine: SCI2.1
 protagonist: Player
 sierra_lineage: Core Sierra
-last_updated: '2026-12-23'
+last_updated: '2026-12-30'
 aliases: ["1992 - Hoyle Bridge", "games/hoyle/1992-hoyle-bridge"]
 composer: [Johnathan Cunningham]
 description: Hoyle Bridge is a 1996 contract bridge game for Windows 3.x and Windows
@@ -20,7 +20,7 @@ tags: [1990s, hoyle-s-official-book-of-games, sci, sierra]
 ---
 # Hoyle Bridge
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -82,8 +82,6 @@ Player ratings are few:
 - **MyAbandonware:** 4.1/5, from 7 votes (December 2026)[^ref-10]
 - **Amazon (Sierra Originals listing):** 1.0/5, from a single rating[^ref-2]
 
-The only written user review found is on eBay's product page for the Sierra Originals release. That reviewer gave it one star and wrote: "This product will not work on my computer. Requires 64 bit."[^ref-12]
-
 ## Development
 
 ### Origins
@@ -93,6 +91,8 @@ The Hoyle series began with Hoyle's Official Book of Games: Volume 1 (1989), des
 Bridge had earlier been a priority on Sierra's online service: when The Sierra Network was announced, [[Ken Williams]] had been inspired by his mother, an avid bridge player, to make the game a special priority[^ref-15].
 
 In the mid-1990s Sierra released two derived products alongside Hoyle Classic Games: Hoyle Bridge and Hoyle Children's Collection, the latter including Crazy 8's, Old Maid and Checkers[^ref-3][^ref-36].
+
+The readme for Hoyle Classic Games asked bridge players to save interesting hands and send them to the Hoyle development team with their comments, and told them to "keep an eye out for a new release of Hoyle® Bridge in the near future"[^ref-42].
 
 ### Production
 
@@ -132,16 +132,14 @@ The game runs on Sierra's SCI2.1 engine[^ref-5]. Hoyle Classic Games, from which
 
 ### Technical Issues
 
-One version is a Windows 16-bit release[^ref-1], and a modern buyer reported it would not run on their computer[^ref-12]. PCGamingWiki notes that the "Windows 3.x version might be playable on a 64-bit OS using ScummVM"[^ref-5]. ScummVM detects the Windows release under the ID `hoyle5bridge`[^ref-28].
+One version is a Windows 16-bit release[^ref-1], and one eBay buyer reported it would not run on a 64-bit computer[^ref-12]. PCGamingWiki notes that the "Windows 3.x version might be playable on a 64-bit OS using ScummVM"[^ref-5]. ScummVM detects the Windows release under the ID `hoyle5bridge`[^ref-28].
 
 ### Content Rating
 
-MobyGames lists the ESRB rating as Kids to Adults[^ref-1]. The ESRB's own database lists Hoyle Bridge (Sierra Entertainment, Windows PC) as rated E for Everyone, with no content descriptors; the entry is undated and does not say which Hoyle Bridge release it covers[^ref-34]. LaunchBox also gives E[^ref-24].
+MobyGames lists the ESRB rating as Kids to Adults[^ref-1]. The ESRB's own database lists Hoyle Bridge (Sierra Entertainment, Windows PC) as rated E for Everyone, with no content descriptors; the entry is undated and does not say which Hoyle Bridge release it covers[^ref-34]; there was also a 2000 edition (see Version History). LaunchBox also gives E[^ref-24].
 
 ### Easter Eggs and Trivia
 
-- The animated opponents include a pirate and a puppy; MobyGames remarks that "why a pirate and a puppy enjoy playing bridge is left up to your imagination"[^ref-1]
-- Amazon's product description calls bridge the "Chess of card games"[^ref-2]
 - The first Hoyle volume (1989) had 18 computer opponents, including Sierra characters such as King Graham, Roger Wilco and Larry Laffer[^ref-14]
 
 ### Version History
@@ -156,7 +154,7 @@ ScummVM's detection entry for the Windows release lists the same `resource.aud` 
 
 No exact release date has been found. MobyGames gives only the year 1996[^ref-1]. A release table printed in Videogame Advisor's October and November 1996 issues still listed Sierra's "Hoyle Bridge" with an estimated ship date of "Early 1997"[^ref-32][^ref-33], but Sierra's own Holiday 1996 InterAction already listed "Bridge by Hoyle" among its Sierra Originals[^ref-30]. Wikipedia's list of other games in the Hoyle's Official Book of Games series gives "Hoyle Bridge (1997)"[^ref-41].
 
-Hoyle Bridge should not be confused with Hoyle Bridge and Euchre, a separate two-game product that Sierra introduced in 1998 alongside Hoyle Battling Ships and War and Hoyle Hearts and Spades; InterAction noted that its bridge had four variations[^ref-38].
+Hoyle Bridge should not be confused with Hoyle Bridge and Euchre, a separate two-game product that Sierra introduced in 1998 alongside Hoyle Battling Ships and War and Hoyle Hearts and Spades; InterAction noted that its bridge had four variations[^ref-38]. The Sierra Chest also lists a Hoyle Bridge published by Sierra Attractions on August 25, 2000[^ref-43]; no source found says how far it differs from the 1996 game.
 
 ## Legacy
 
@@ -252,7 +250,7 @@ Hoyle Bridge was a budget-priced spinoff of Hoyle Classic Games[^ref-3][^ref-26]
 [^ref-12]: [eBay – Hoyle Bridge: Sierra Originals](https://www.ebay.com/p/128176800) – product page with single 1-star user review (64-bit incompatibility)
 [^ref-14]: [MobyGames – Hoyle's Official Book of Games Volume 1](https://www.mobygames.com/game/759/hoyle-official-book-of-games-volume-1/) – series origin (1989), credits, 18 opponents
 [^ref-15]: [The Digital Antiquarian – The Sierra Network](https://www.filfre.net/2018/02/the-sierra-network/) – TSN testing (Oct 1990) and launch (May 1991), Ken Williams's bridge-playing mother
-[^ref-23]: No Steam listing found for Hoyle Bridge
+[^ref-23]: Steam Store search – no listing for Hoyle Bridge
 [^ref-24]: [LaunchBox Games Database – Hoyle Bridge](https://gamesdb.launchbox-app.com/games/details/105629-hoyle-bridge) – 1996 Windows 3.x entry, ESRB E, character details
 [^ref-26]: [eBay Listing – Sealed 1996](https://www.ebay.com/itm/184974204908) – sealed 1996 box with Sierra Originals branding
 [^ref-28]: [ScummVM – SCI detection tables](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) – "hoyle5bridge" Windows entry and its resource files
@@ -269,3 +267,5 @@ Hoyle Bridge was a budget-priced spinoff of Hoyle Classic Games[^ref-3][^ref-26]
 [^ref-39]: [ScummVM – Game compatibility list (DEV)](https://www.scummvm.org/compatibility/DEV/) – lists hoyle1–hoyle4, hoyle5 and hoyle5solitaire; no hoyle5bridge entry
 [^ref-40]: [MobyGames – Hoyle Bridge credits (Windows 16-bit)](https://www.mobygames.com/game/17466/hoyle-bridge/credits/win3x/) – full credits from in-game screens, including Sound & Lip Synching, Voice Talent and Quality Testing; Hoyle name licensed from Brown & Bigelow
 [^ref-41]: [Wikipedia – Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle%27s_Official_Book_of_Games) – lists "Hoyle Bridge (1997)" under other games in the series
+[^ref-42]: [Hoyle Classic Games readme, shipped with Hoyle Bridge and Hoyle Children's Collection – Old Games Download](https://oldgamesdownload.com/readme/hoyle-bridge-hoyle-children-s-collection-windows-readme-english/) – "Attention bridge players" note
+[^ref-43]: [Sierra Chest – Hoyle Bridge (2000)](https://sierrachest.com/index.php?a=games&id=577&title=hoyle-2000-bridge&fld=general) – Sierra Attractions, August 25, 2000
