@@ -1,21 +1,21 @@
 ---
 title: "Fan Remake Projects"
 type: guide
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 ---
 # Fan Remake Projects
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
-When Sierra Entertainment stopped making classic adventure games, the fan community stepped in. These dedicated groups have spent decades creating faithful VGA remakes, enhanced editions, and spiritual successors to Sierra's beloved franchises; the fan remakes themselves are free downloads.
+This guide covers fan-made remakes of Sierra's adventure games, the teams behind them, and related projects by former Sierra designers. The fan remakes are free; the commercial games listed alongside them are not.
 
 ---
 
 ## Overview
 
-The Sierra fan remake community emerged in the early 2000s, when AGD Interactive (founded 2001) began releasing VGA remakes of Sierra's early games.[^ref-2] Infamous Adventures' King's Quest III remake (2006) followed the same model, with a point-and-click interface and updated VGA graphics, and later received a voice pack.[^ref-17]
+AGD Interactive, founded in 2001, released VGA remakes of Sierra's early King's Quest games in 2001 and 2002.[^ref-2] Infamous Adventures' King's Quest III remake (2006) followed the same model, with a point-and-click interface and updated VGA graphics, and later received a voice pack.[^ref-17]
 
-Several of the best-known remakes were built with **Adventure Game Studio (AGS)**, an engine used by teams working in the classic Sierra and LucasArts adventure style, including AGDI's King's Quest II and the games of Infamous Adventures.[^ref-3][^ref-17]
+Many of the remakes were built with **Adventure Game Studio (AGS)**, an engine used by teams working in the classic Sierra and LucasArts adventure style, including AGDI's King's Quest II and the games of Infamous Adventures.[^ref-3][^ref-17]
 
 ---
 
@@ -27,7 +27,7 @@ Several of the best-known remakes were built with **Adventure Game Studio (AGS)*
 **Website:** [agdinteractive.com](https://www.agdinteractive.com/)
 **Status:** The newest news item on the AGDI site is dated January 30, 2019, announcing the release of Mage's Initiation: Reign of the Elements;[^ref-1] on the AGDI forum, a test build of the King's Quest I remake (Version 4.2, Release Candidate 1) was posted on July 21, 2024[^ref-52]
 
-[[AGD Interactive|AGD Interactive]] is known for its King's Quest and Quest for Glory remakes. The company was founded by Britney K. Brimhall and Christopher T. Warren.[^ref-2][^ref-13]
+[[AGD Interactive]] is known for its King's Quest and Quest for Glory remakes. The company was founded by Britney K. Brimhall and Christopher T. Warren.[^ref-2][^ref-13]
 
 On December 10, 2003, they rebranded from "Tierra Entertainment" to "AGD Interactive" (AGD stands for "Anonymous Game Developer"), with the lead designers credited as "Anonymous Game Designer #1" and "Anonymous Game Developer #2."[^ref-2]
 
@@ -50,7 +50,7 @@ On December 10, 2003, they rebranded from "Tierra Entertainment" to "AGD Interac
 
 **Commercial Work:**
 AGDI also formed **Himalaya Studios**, a commercial company focused on original point-and-click adventure games:[^ref-2]
-- [[2019 - Mage's Initiation - Reign of the Elements|Mage's Initiation - Reign of the Elements]] (2019) — Announced as released on January 30, 2019 as an Adventure/RPG that "harkens back to King's Quest and Quest for Glory"[^ref-1]
+- [[2019 - Mage's Initiation - Reign of the Elements|Mage's Initiation - Reign of the Elements]] (2019) — Announced as released as an Adventure/RPG that "harkens back to King's Quest and Quest for Glory"[^ref-1]
 
 ---
 
@@ -60,7 +60,7 @@ AGDI also formed **Himalaya Studios**, a commercial company focused on original 
 **Website:** [infamousadventures.itch.io](https://infamousadventures.itch.io/) (formerly infamous-adventures.com, which now redirects there)
 **Status:** Stopped making games in July 2012 and continued as Infamous Quests; the remakes are still distributed on itch.io[^ref-17]
 
-[[Infamous Adventures|Infamous Adventures]] (later [[Infamous Quests|Infamous Quests]]) made VGA remakes and original adventure games. It was known for its Space Quest II and King's Quest III remakes, and its games were made with the AGS engine and offered as free downloads.[^ref-17]
+[[Infamous Adventures]] (later [[Infamous Quests]]) made VGA remakes and original adventure games. It was known for its Space Quest II and King's Quest III remakes, and its games were made with the AGS engine and offered as free downloads.[^ref-17]
 
 **Released Remakes:**
 
@@ -69,7 +69,7 @@ AGDI also formed **Himalaya Studios**, a commercial company focused on original 
 
 **In Development (Remakes):**
 
-- TBD — [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake]] — Unverified — only source is a patron-only post (Jan 2026); separate from the KQ4 Retold games below, though MQE's 2025 Retold graphics draw on unfinished KQ4 projects, with support from Steven Alexander[^ref-8][^ref-20]
+- TBD — [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake]] — Unverified; the only source is a patron-only post (Jan 2026).[^ref-8] Separate from the KQ4 Retold games below
 
 **Original Games:**
 
@@ -83,7 +83,7 @@ AGDI also formed **Himalaya Studios**, a commercial company focused on original 
 - **2010 (announced)** — King's Quest: Kingdom of Sorrow — A fan sequel based on the King's Quest novel *Kingdom of Sorrow* by the writing team "Kenyon Morr"; Infamous Adventures revealed in June 2010 (June 18, per Wikipedia) that its secret "Project X" was this game, and Wikipedia says it "was announced to be cancelled on 27 July 2012"; see the [[Cancelled Game Index]][^ref-17]
 
 **Notes:**
-- Space Quest II VGA filled a gap that AGDI left when it put its SQ2 remake on indefinite hold[^ref-2]
+- AGDI had started a Space Quest II remake of its own but put it on indefinite hold; Infamous Adventures released its version in December 2011[^ref-2]
 - Quest for Infamy was inspired by Quest for Glory; the player takes the role of a charming villain, choosing one of three anti-hero classes (brigand, rogue or sorcerer)[^ref-17][^ref-34]
 - The Order of the Thorne follows Finn the bard, who undertakes a ten-yearly challenge set by the ruler of the Faerie Realm in the land of Uir[^ref-19]
 
@@ -93,9 +93,9 @@ AGDI also formed **Himalaya Studios**, a commercial company focused on original 
 
 **Founded:** 2004, as Phoenix Freeware Online;[^ref-18] The Silver Lining's production began in October 2000, and the team that became Phoenix was organized in January 2002[^ref-16]
 **Website:** [postudios.com](https://postudios.com/)
-**Status:** No new in-house original game since the Cognition series; the studio site's most recent news (September 3, 2020) announces a third-party game it published[^ref-29]
+**Status:** The newest item on the studio's news page (September 3, 2020) announces *Bleeding Moons*, a game by another developer[^ref-29]
 
-Originally created "King's Quest IX: Every Cloak Has a Silver Lining" as an unofficial ninth King's Quest game. After receiving a cease-and-desist from Vivendi (September 2005), they negotiated a fan license and released the game under a new title.[^ref-16]
+Originally created "King's Quest IX: Every Cloak Has a Silver Lining" as an unofficial ninth King's Quest game. It was released under a new title after a legal dispute with the rights holders (see Legal Status).[^ref-16]
 
 **Released Games:**
 
@@ -103,9 +103,6 @@ Originally created "King's Quest IX: Every Cloak Has a Silver Lining" as an unof
 - **2012–2013** — [[2012 - Cognition - An Erica Reed Thriller|Cognition - An Erica Reed Thriller]] — Episodes: 4 episodes, released October 30, 2012 to September 19, 2013,[^ref-33] Download: [Steam](https://store.steampowered.com/app/242780/Cognition_An_Erica_Reed_Thriller/)
 
 **The Silver Lining History:**
-- Originally titled "King's Quest IX: Every Cloak Has a Silver Lining"
-- Received a cease-and-desist from Vivendi in September 2005, right after the first trailer[^ref-16]
-- Granted a fan license on November 29, 2005, on condition that "King's Quest" be removed from the title[^ref-16]
 - Episode 1 released July 10, 2010; Episode 4 on November 6, 2011[^ref-16]
 - Episodes 1–4 are free; Phoenix's store lists the combined four-episode installer at $0.00[^ref-49]
 - Episode 5 was announced for 2017; no release has followed, and Wikipedia describes it as possibly abandoned[^ref-16]
@@ -134,13 +131,14 @@ Multiple teams have created Space Quest fan games over the years:
 
 - King's Quest IV Retold was made by DrSlash and released as freeware in May 2021[^ref-28][^ref-20]
 - November 2025: Magic Quest Entertainment (with Jorge Pecador) released a VGA + Talkie version "patched with 256 colored graphics and voices", made "by courtesy of Dr Slash… and with his blessing"; Download: [AGS Forums](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/)[^ref-20]
+- Version 4.1 of the VGA + Talkie edition followed on November 21, 2026; Pecador called it "probably the last update"[^ref-58]
 - Separate from Infamous Adventures' KQ4 remake project, though MQE's 2025 graphics draw on unfinished KQ4 projects, with support from Infamous Quests' Steven Alexander[^ref-20]
 
 ### Leisure Suit Larry for the Commodore 64 (RetroBytes)
 
 **Website:** [itch.io page](https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards)
 
-- **2026** — *Leisure Suit Larry in the Land of the Lounge Lizards* (C64) — Original: [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards]], Status: Released December 25, 2026[^ref-55]
+- **2026** — *Leisure Suit Larry in the Land of the Lounge Lizards* (C64) — Original: [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards]], Status: Released December 25, 2026;[^ref-55] version 1.0.1 has since fixed several bugs and added a Tapecart version[^ref-53]
 - A free, unofficial port with graphics reworked for the C64, SID music and some changed puzzles; players type commands as in the 1987 original[^ref-53]
 - Runs on a Commodore 64, a C128 in C64 mode, a C64 Ultimate or the VICE emulator, with five save slots[^ref-53]
 - Generation Amiga reports that it uses the team's own engine, not Sierra's AGI, and took about 31 months[^ref-54]
@@ -160,20 +158,20 @@ Pierre Gilhodes, the artist of Coktel Vision's Gobliiins series,[^ref-51] has ma
 
 ### Al Emmo
 
-- **2006** — [[2006 - Al Emmo and the Lost Dutchman's Mine|Al Emmo and the Lost Dutchman's Mine]] — Creator: [[Himalaya Studios|Himalaya Studios]], Status: Released
+- **2006** — [[2006 - Al Emmo and the Lost Dutchman's Mine|Al Emmo and the Lost Dutchman's Mine]] — Creator: [[Himalaya Studios]], Status: Released
 - **2013** — Al Emmo Enhanced Edition (version 4.0) — Himalaya Studios — Released November 26, 2013[^ref-22]
 
-A comedy adventure by the AGDI team under their commercial studio; Hardcore Gamer's review called Al "the Larry Laffer of the wild west".[^ref-30]
+Hardcore Gamer's review called Al "the Larry Laffer of the wild west".[^ref-30]
 
 ---
 
 ## Sierra Alumni Projects
 
-Many original Sierra designers have created spiritual successors, many through crowdfunding:
+Several former Sierra designers have made new adventure games or returned to their old series:
 
 ### Guys from Andromeda (SpaceVenture)
 
-[[Scott Murphy]] and [[Mark Crowe]], creators of Space Quest, launched SpaceVenture via Kickstarter in 2012:
+[[Scott Murphy]] and [[Mark Crowe]], creators of Space Quest:
 
 - [[2022 - SpaceVenture|SpaceVenture]] — Status: Released Dec 23, 2025, Platform: Steam[^ref-27]
 - [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape From The Planet of The Poultroid]] — Status: Released November 9, 2015, Platform: Steam ($2.99)[^ref-23]
@@ -193,7 +191,7 @@ Many original Sierra designers have created spiritual successors, many through c
 - [[2014 - Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition|Gabriel Knight - Sins of the Fathers – 20th Anniversary Edition]] — Status: Steam release October 15, 2014, Platform: Steam,[^ref-41] GOG[^ref-42]
 - [[2014 - Moebius - Empire Rising|Moebius - Empire Rising]] — Status: Steam release April 15, 2014, Platform: Steam,[^ref-39] GOG[^ref-40]
 - [[2010 - Gray Matter|Gray Matter]] — Status: Released November 2010 in Continental Europe,[^ref-44] Platform: Steam;[^ref-43] its former GOG page now redirects to the store's general catalogue[^ref-50]
-- [[TBD - Gabriel Knight 4 - Five Hearts|Gabriel Knight 4: Five Hearts]] — Pitch only; Jensen discussed the unreleased GK pitch, set in Salzburg, in December 2025[^ref-10]
+- [[TBD - Gabriel Knight 4 - Five Hearts|Gabriel Knight 4: Five Hearts]] — Pitch only; Jensen discussed the unreleased pitch, set in Salzburg, in December 2025[^ref-10][^ref-59]
 
 ### Ken & Roberta Williams (Colossal Cave)
 
@@ -205,7 +203,7 @@ Many original Sierra designers have created spiritual successors, many through c
 
 [[Al Lowe]], creator of Leisure Suit Larry:
 
-- [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry - Reloaded]] — Status: Released June 27, 2013,[^ref-46] Platform: GOG,[^ref-47] Android and iOS[^ref-46] (no Steam listing)
+- [[2013 - Leisure Suit Larry - Reloaded|Leisure Suit Larry - Reloaded]] — Status: Released June 27, 2013 (Android and iOS: July 17, 2013),[^ref-46] Platform: GOG;[^ref-47] no longer on Steam
 
 ---
 
@@ -217,7 +215,7 @@ Many original Sierra designers have created spiritual successors, many through c
 **Key Members:** DaRaSCo of SCP, with kikems (AmigaWave)
 **Status:** Latest release January 15, 2026 (Space Quest IV);[^ref-25] Conquests of the Longbow reported at about 90% in January 2026[^ref-11]
 
-The [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] enhances Sierra's notoriously poor Amiga ports by modifying their graphics and re-injecting them into the game; the group has also announced a graphics injection tool.[^ref-11][^ref-12]
+The [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] enhances Sierra's Amiga ports by modifying their graphics and re-injecting them into the game; the group has also announced a graphics injection tool.[^ref-11][^ref-12]
 
 **Released Enhancements:**
 
@@ -245,16 +243,16 @@ The [[2025 - SCP Sierra Conversion Project|SCP Sierra Conversion Project]] enhan
 
 ### ScummVM Support
 
-ScummVM has supported AGS games (versions 2.5 and later) since ScummVM 2.5.0 in October 2021,[^ref-26] so AGS fan games can be run through ScummVM.
+ScummVM has supported AGS games since version 2.5.0 in October 2021.[^ref-26] Its wiki lists AGDI's four remakes and both Infamous Adventures remakes as completable or better.[^ref-60]
 
 ---
 
 ## Legal Status
 
-Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
+What the teams have said about permission from the rights holders:
 
-- **AGDI** — Contacted by Vivendi Universal, which gave the team permission to make its remakes; co-founder Britney Brimhall said in 2006 that "we now have permission to create these games"[^ref-13]
-- **Phoenix Online** — Received a cease-and-desist from Vivendi in September 2005, then a fan license on November 29, 2005 on condition that "King's Quest" be removed from the title.[^ref-16] Activision, which took over the franchise, refused a license of its own and asked the team to stop, and Phoenix announced on February 28, 2010 that the project was closing;[^ref-56] on June 26, 2010 Phoenix announced that Activision had relented and granted a non-commercial license[^ref-57]
+- **AGDI** — Co-founder Britney Brimhall said in 2006 that Vivendi Universal had contacted the team and that "we now have permission to create these games".[^ref-13] In August 2008 the Coles wrote that AGDI "was able to get a limited license from Sierra" for the Quest for Glory II remake, on condition that it be given away free[^ref-61]
+- **Phoenix Online** — Received a cease-and-desist from Vivendi in September 2005, right after the first trailer, then a fan license on November 29, 2005 on condition that "King's Quest" be removed from the title.[^ref-16] Activision, which took over the franchise, refused a license of its own and asked the team to stop, and Phoenix announced on February 28, 2010 that the project was closing;[^ref-56] on June 26, 2010 Phoenix announced that Activision had relented and granted a non-commercial license[^ref-57]
 
 ---
 
@@ -341,3 +339,7 @@ Most fan remakes operate under unofficial tolerance or negotiated fan licenses:
 [^ref-55]: [GamersExtra – Leisure Suit Larry Brings Lost Wages to the Commodore 64 (December 26, 2026)](https://gamersextra.com/news/leisure-suit-larry-brings-lost-wages-to-the-commodore-64/) — "released on Christmas Day, December 25, 2026"
 [^ref-56]: [The Silver Lining – "To Our Fans", February 28, 2010 (Wayback Machine)](https://web.archive.org/web/20100309090054/http://www.tsl-game.com:80/) — Activision "not interested in granting a non-commercial license"
 [^ref-57]: [Phoenix Online Studios blog – To Our Fans (Katie Hallahan, June 26, 2010)](https://www.postudios.com/blog/to-our-fans/) — "the C&D has been officially rescinded"
+[^ref-58]: [AGS Forums – King's Quest IV Retold (VGA + Talkie), version 4.1 post (Jorge Pecador, November 21, 2026)](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/20/) — "The version 4.1 is out!"; "It is probably the last update"
+[^ref-59]: [Multiplayer.it – Gabriel Knight 4 è un progetto già avviato dall'autrice Jane Jensen (December 7, 2025)](https://multiplayer.it/notizie/gabriel-knight-4-e-un-progetto-gia-avviato-dallautrice-jane-jensen-che-spera-di-poterlo-concludere.html) — title "Five Hearts", Salzburg setting
+[^ref-60]: [ScummVM Wiki – AGS games](https://wiki.scummvm.org/index.php?title=AGS/Games) — test results for individual AGS games
+[^ref-61]: [The School for Heroes – Trial by Fire Reborn (August 2008; Wayback)](https://web.archive.org/web/20100203064114/http://www.theschoolforheroes.com/questlog/trial-by-fire-reborn/) — "a limited license from Sierra allowing them to distribute the game with its original name and characters as long as they give it away free"
