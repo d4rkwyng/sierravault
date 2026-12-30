@@ -10,7 +10,7 @@ series: Standalone
 engine: Pre-AGI
 protagonist: Young child adventurer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-30'
 description: Troll's Tale is a 1983 children's adventure game programmed by Al Lowe
   and published by Sierra On-Line, in which young players recover sixteen treasures
   stolen from the Dwarf King using only the spacebar and RETURN key.
@@ -18,7 +18,7 @@ tags: [1980s, adventure, al-lowe, sierra, standalone]
 ---
 # Troll's Tale
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 
 ## Overview
@@ -31,7 +31,7 @@ Lowe says Troll's Tale "was the inspiration for 'The Black Cauldron' game": Disn
 
 > [!info]- Game Info
 > **Developer:** Sunnyside Soft[^ref-25][^ref-2]; MobyGames credits Sierra On-Line[^ref-7]
-> **Designer:** [[Al Lowe]][^ref-1][^ref-2]; text and graphics by Michael MacChesney with Al Lowe, Margaret Lowe and Rae Lynn MacChesney[^ref-7]
+> **Designer:** [[Al Lowe]][^ref-1][^ref-2]; text and graphics by Michael MacChesney, Al Lowe, Margaret Lowe and Rae Lynn MacChesney[^ref-28]
 > **Publisher:** [[Sierra On-Line]][^ref-7]
 > **Engine:** Pre-AGI[^ref-12]
 > **Platforms:** Apple II (1983); Atari 8-bit, Commodore 64, IBM PC/PCjr booter (1984)[^ref-7]
@@ -66,11 +66,17 @@ The CGW review describes "a large paper map" that "is incomplete and must be fin
 
 ### Contemporary Reviews
 
+Softalk reviewed the Apple II version in May 1983, calling it "a totally delightful experience for young children." It found that "the graphics aren't the greatest" but that any lack of polish was "more than compensated for by the adventure itself and delightful touches in the text."[^ref-34] In Personal Computing that July, Lee Thé suggested that children of five or six could play with an adult's help and that even teenagers new to computers could enjoy it.[^ref-35] Peelings II gave both Troll's Tale and Dragon's Keep an AA rating; its reviewer, Sandy Abernathy, found Troll's Tale "challenging but not insurmountable" for a child who could read at third-grade level.[^ref-36]
+
 Creative Computing's November 1983 "Hi-Res Learning Games" evaluation, by Betsy Staples, covered Troll's Tale alongside Dragon's Keep. It calls the game "very similar to Dragon's Keep," "for slightly older children--ages eight and up," with "Reading is at the third grade level." Its criticisms are that "the appearance of the troll on a scene is tiresome and pointless, and the keyboard control could be improved," but it concludes: "Troll's Tale is a good game. It seems to be effective in accomplishing the educational objectives it sets for itself, and it does so in an entertaining non-drill-oriented way."[^ref-33]
+
+In inCider's March 1984 issue Janet O'Neill, who used the game at an elementary school, praised its bright, detailed pictures. Fourth to sixth graders there used the outline map well, while children younger than third grade had difficulty and wandered at random.[^ref-37]
 
 Computer Gaming World's "Learning Game" column (Vol. 4 No. 3, June 1984) calls the game "very similar to Dragon's Keep," with a slightly "older" vocabulary, and closes: "Another winner from Sierra On-line!"[^ref-23]
 
 Antic's November 1984 "Adventure Trends" column, by Michael Ciraolo, describes Dragon's Keep and Troll's Tale as "graphics/text adventures intended for kids as young as seven," and describes a typical Troll's Tale screen: "the top 80 percent of the display filled with a picture of a room or a field," with lines of text and a menu of options below. Its manufacturer list gives "48K disk with BASIC, $29.95 each" for the two Sierra titles.[^ref-32]
+
+The 1984 conversions were reviewed too. Computer Entertainer covered the Atari version in August, awarding three and three and a half stars and a "Recommended" verdict.[^ref-38] ANALOG Computing, in its November issue, liked that a child could never be stranded or killed and that the map and stickers built map-reading skills.[^ref-39] COMPUTE!'s Gazette wrote in December that the Commodore 64 versions of both games were "well designed and fun to play."[^ref-40]
 
 ### Modern and User Ratings
 
@@ -91,11 +97,11 @@ MyAbandonware's HOTUD review calls it "a charming, early kid's game from Al Lowe
 
 ### Origins
 
-Arcade Express reported on April 10, 1983 that Sierra On-Line had "acquired the product line originally developed by Sunnyside Soft," naming the three educational programs Bop-A-Bet, Dragon's Keep and Troll's Tale, "all aimed at elementary students." In the same report Ken Williams predicted they would "fit in very nicely with our plans to enter the home educational software market"[^ref-25]. Jimmy Maher writes that Sierra also hired Lowe as a designer and programmer, and that "Al learned assembly language at Ken's insistence and wrote a children's adventure game in it called Troll's Tale"[^ref-15]. Lowe programmed Dragon's Keep, his first game, in Applesoft BASIC in 1982[^ref-3]. Lowe's own "Disc-O-Graphy" list of his Sierra products dates Dragon's Keep, Bop-A-Bet and Troll's Tale to 1982 ("Troll's Tale | Children's adventure game"), a year earlier than the 1983 Apple II date MobyGames gives[^ref-29][^ref-7]. Creative Computing reviewed the game in its November 1983 issue[^ref-33].
+Arcade Express reported on April 10, 1983 that Sierra On-Line had "acquired the product line originally developed by Sunnyside Soft," naming the three educational programs Bop-A-Bet, Dragon's Keep and Troll's Tale, "all aimed at elementary students." The Lowes and the MacChesneys had approached Sierra themselves, Softalk reported that month, because they did not want to give up more of their time as educators to selling software.[^ref-41] In the Arcade Express report Ken Williams predicted they would "fit in very nicely with our plans to enter the home educational software market"[^ref-25]. Jimmy Maher writes that Sierra also hired Lowe as a designer and programmer, and that "Al learned assembly language at Ken's insistence and wrote a children's adventure game in it called Troll's Tale"[^ref-15]. Lowe's own recollection differs: the games Lowe brought to Sierra were written in BASIC, Williams asked for "the next game in assembler," and "so I did Winnie the Pooh and several of my other games in assembly language."[^ref-42] Lowe programmed Dragon's Keep, his first game, in Applesoft BASIC in 1982[^ref-3]. Lowe's own "Disc-O-Graphy" list of his Sierra products dates Dragon's Keep, Bop-A-Bet and Troll's Tale to 1982 ("Troll's Tale | Children's adventure game"), a year earlier than the 1983 date MobyGames gives[^ref-29][^ref-7]. The other evidence points to 1983: the Parent Guide is copyrighted that year[^ref-27], the earliest review found is Softalk's of May 1983[^ref-34], and Sunnyside Soft took only Dragon's Keep and Bop-A-Bet to Applefest in San Francisco in late 1982[^ref-43].
 
 ### Production
 
-MobyGames' Apple II credits list Al Lowe as programmer. Text and graphics are credited to Michael MacChesney, Al Lowe, Margaret Lowe and Rae Lynn MacChesney, and the Graphics Magician routines to Mark Pelczarski, David Lubar and Chris Jochumson[^ref-7]. Pixelated Arcade's credits for the IBM PC version list Michael MacChesney (written by), Peter Oliphant (conversion), Doug MacNeill (graphic art) and Al Lowe (original version)[^ref-4]. Sierra's 1984 multi-platform manual gives the credits for each port: the Atari version was "Programmed by Dave Scruton", the Commodore 64 version has "Program and Graphics by Al Lowe", and the IBM PC/PCjr version was programmed by Peter Oliphant with graphics by Doug MacNeill[^ref-28].
+The 1983 Parent Guide credits the program to Al Lowe and the text and graphics to Michael MacChesney[^ref-27]. The 1984 manual shares the text and graphics among MacChesney, Al Lowe, Margaret Lowe and Rae Lynn MacChesney[^ref-28]. The Graphics Magician routines are credited to Mark Pelczarski, David Lubar and Chris Jochumson[^ref-7][^ref-28]. Lowe drew with a joystick this time, having drawn Dragon's Keep and Bop-A-Bet with game paddles[^ref-42]. Pixelated Arcade's credits for the IBM PC version list Michael MacChesney (written by), Peter Oliphant (conversion), Doug MacNeill (graphic art) and Al Lowe (original version)[^ref-4]. Sierra's 1984 multi-platform manual gives the credits for each port: the Atari version was "Programmed by Dave Scruton", the Commodore 64 version has "Program and Graphics by Al Lowe", and the IBM PC/PCjr version was programmed by Peter Oliphant with graphics by Doug MacNeill[^ref-28].
 
 ### Technical Notes
 
@@ -113,7 +119,7 @@ Gaming After 40 notes that the graphics were drawn with Penguin's The Graphics M
 | PC download (freeware[^ref-12]) | 82 kB[^ref-10] |
 | Engine | Pre-AGI[^ref-12] |
 | Recommended age | 7 and up (CGW, 1984)[^ref-23] |
-| Price | $29.95 (Apple II, 1984)[^ref-23] |
+| Price | $29.95[^ref-34][^ref-23]; Personal Computing gave $27.95 in July 1983[^ref-35] |
 
 ### Version History
 
@@ -128,13 +134,13 @@ Gaming After 40 notes that the graphics were drawn with Penguin's The Graphics M
 
 The game appeared on the Apple II in 1983, then on the Atari 8-bit, Commodore 64 and IBM PC (as a self-booting disk) in 1984[^ref-7]. A 1992 Computer Gaming World profile of Peter Oliphant says that at Sierra "he programmed the conversions of Troll's Tale and Dragon's Keep"[^ref-26].
 
-Coleco also planned a version. In September 1983 Electronic Fun reported that Coleco had dropped its Super Game Module and that the games slated for it, Troll's Tale among them, would instead be released for the Adam computer[^ref-24]. Gaming After 40 says the game appeared on the Coleco Adam[^ref-14]. No ColecoVision release is documented, and no Adam release has been confirmed in a primary source.
+Coleco also planned a version. In September 1983 Electronic Fun reported that Coleco had dropped its Super Game Module and that the games slated for it, Troll's Tale among them, would instead be released for the Adam computer[^ref-24]. Gaming After 40 says the game appeared on the Coleco Adam[^ref-14]. In April 1984 Computer Entertainer still listed it among five Adam titles Sierra planned for that summer[^ref-44]. No ColecoVision release is documented, and no Adam release has been confirmed in a primary source.
 
 ## Legacy
 
 Troll's Tale's lasting influence came through Disney. In Lowe's account, Disney "had seen my very early game, 'Troll's Tale.' They asked me to do a movie spinoff using its simplified Spacebar & Enter key-only interface," which became The Black Cauldron[^ref-3]. Lowe also reused what he calls his "Troll's Tale" engine for Winnie the Pooh in the Hundred Acre Wood[^ref-3].
 
-ScummVM's AGI engine lists Troll's Tale (ID agi:troll) and detects the PC booter disk image; its detection table states that "MS-DOS versions of Troll's Tale are not currently supported"[^ref-31]. ScummVM's development-version compatibility chart rates it "Good" ("Games can be played all the way through"), lists the supported platform as DOS and notes "Game lacks sound"[^ref-30].
+ScummVM has supported Troll's Tale since version 0.11.0, released in January 2008[^ref-45]. Its AGI engine detects the PC booter disk image; its detection table states that "MS-DOS versions of Troll's Tale are not currently supported"[^ref-31]. ScummVM's development-version compatibility chart rates it "Good" ("Games can be played all the way through"), lists the supported platform as DOS and notes "Game lacks sound"[^ref-30].
 
 In 2023 Tyler Wright ("Outgrabe") released Troll's Tale 2023, a fan remake/demake built in the Bitsy engine. It is unrelated to Sierra or Lowe[^ref-20].
 
@@ -198,3 +204,15 @@ In 2023 Tyler Wright ("Outgrabe") released Troll's Tale 2023, a fan remake/demak
 [^ref-31]: [ScummVM source, engines/agi/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/agi/detection_tables.h) – Troll's Tale (PC Booter) entries; "MS-DOS versions of Troll's Tale are not currently supported."
 [^ref-32]: [Antic Vol. 3 No. 7 (November 1984), "Adventure Trends" by Michael Ciraolo](https://www.atarimagazines.com/v3n7/Adventure_Trends.php) – Dragon's Keep and Troll's Tale for kids as young as seven; 48K disk, $29.95
 [^ref-33]: [Creative Computing Vol. 9 No. 11 (November 1983), p. 114, "Hi-Res Learning Games" by Betsy Staples](https://www.atarimagazines.com/creative/v9n11/114_HiRes_Learning_Games.php) – Ages eight and up, third-grade reading, package contents; "Troll's Tale is a good game."
+[^ref-34]: [Softalk Vol. 3 No. 9 (May 1983), Troll's Tale review](https://archive.org/details/softalkv3n09may1983) – "a totally delightful experience for young children"; $29.95
+[^ref-35]: [Personal Computing (July 1983), review by Lee Thé, pp. 199–203](https://archive.org/details/PersonalComputing198307) – third-grade reading level, adult help for younger children, $27.95
+[^ref-36]: [Peelings II Vol. 4 No. 8 (1983), "Elementary Adventure Games" by Sandy Abernathy, pp. 15–17](https://archive.org/details/peelings-ii-v4n8-1983) – rating AA; 48K, one disk drive; $29.95
+[^ref-37]: [inCider (March 1984), review by Janet O'Neill, pp. 144–145](https://archive.org/details/inCider_84-03) – classroom use, graphics, map
+[^ref-38]: [Computer Entertainer Vol. 3 No. 5 (August 1984), p. 68](https://archive.org/details/computer-entertainer-3-5) – Atari version; "Recommended"; $29.95
+[^ref-39]: [ANALOG Computing No. 24 (November 1984), pp. 10–11](https://archive.org/details/ANALOG-Computing-24-600DPI) – Atari version; no dead ends or deaths, map and stickers
+[^ref-40]: [COMPUTE!'s Gazette No. 18 (December 1984), "Dragon's Keep And Troll's Tale"](https://archive.org/details/computes-gazette-issue-18-december-1984) – Commodore 64 versions; ages eight and up
+[^ref-41]: [Softalk Vol. 3 No. 8 (April 1983), p. 227](https://archive.org/details/softalkv3n08apr1983) – Sierra acquires rights to Sunnyside Soft's present and future programs
+[^ref-42]: [Game Developer – In-Depth: Al Lowe Talks Early Days, Adventure Genre Challenges](https://www.gamedeveloper.com/game-platforms/in-depth-al-lowe-talks-early-days-adventure-genre-challenges-in-new-book) – Philipp Lenssen's interview: BASIC and assembly language, drawing with paddles and joystick
+[^ref-43]: [Retro365 – Leisure Suit Larry, Al Lowe's Gaming Legacy, Part 1](https://retro365.blog/2021/10/01/bits-from-my-personal-collection-leisure-suit-larry-al-lowes-gaming-legacy-part-1/) – Sunnyside Soft at the 1982 Applefest with two games; Troll's Tale released by Sierra in 1983
+[^ref-44]: [Computer Entertainer Vol. 3 No. 1 (April 1984), p. 8](https://archive.org/details/computer-entertainer-3-1) – five planned Adam data packs
+[^ref-45]: [ScummVM – release notes](https://github.com/scummvm/scummvm/blob/master/NEWS.md) – 0.11.0 (January 15, 2008): "Added support for preAGI game Troll's Tale"
