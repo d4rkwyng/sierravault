@@ -7,12 +7,12 @@ first_release: 1991
 last_release: 1995
 total_games: 3
 genre: "MMO / Online Gaming Platform"
-last_updated: "2026-12-04"
+last_updated: '2026-12-30'
 ---
 
 # Sierra Network / ImagiNation Network Series
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -30,7 +30,7 @@ The vault catalogs the three TSN/INN role-playing games — *The Shadow of Yserb
 | 1989 | Development begins | Work on the service starts; early tests run on networked board games[^ref-1][^ref-11] |
 | 1990 | Testing announced | On October 31, 1990, Sierra announces it has begun testing; Sierra later cited 1,000 users in the Los Angeles area[^ref-4][^ref-21] |
 | 1991 | TSN launches | Announced May 6, 1991 as a wholly-owned Sierra subsidiary; opens in California first, after testing with about 800 players[^ref-2][^ref-4] |
-| 1992 | [[1991 - The Shadow of Yserbius\|Shadow of Yserbius]] launches | First of three graphical MUDs (Ybarra Productions / Sierra On-Line); debuts online as the first game in MedievaLand, which Sierra's Fall 1992 magazine calls "the newest area on TSN" (Wikipedia gives 1991)[^ref-7][^ref-19] |
+| 1992 | [[1992 - The Shadow of Yserbius\|Shadow of Yserbius]] launches | First of three graphical MUDs (Ybarra Productions / Sierra On-Line); debuts online as the first game in MedievaLand, which Sierra's Fall 1992 magazine calls "the newest area on TSN" (Wikipedia gives 1991)[^ref-7][^ref-19] |
 | 1993 | [[1993 - Fates of Twinion\|Fates of Twinion]] launches | Yserbius follow-up on the same engine[^ref-7][^ref-25] |
 | 1993 | AT&T investment | AT&T and General Atlantic Partners each buy 20%; service renamed The ImagiNation Network[^ref-3][^ref-4] |
 | 1994 | AT&T buyout | AT&T buys the remaining shares for $40 million (November 15)[^ref-4] |
@@ -43,7 +43,7 @@ The vault catalogs the three TSN/INN role-playing games — *The Shadow of Yserb
 
 The vault catalogs three games built for TSN/INN's MedievaLand:
 
-### [[1991 - The Shadow of Yserbius|Shadow of Yserbius]] (1992)
+### [[1992 - The Shadow of Yserbius|Shadow of Yserbius]] (1992)
 
 The centerpiece of MedievaLand, which Jimmy Maher describes as "a more limited but better-looking multiplayer CRPG" than America Online's *Neverwinter Nights*.[^ref-4] Developed by Joe Ybarra of Ybarra Productions, it was the first of three graphical MUDs for the service: players explored the dungeons of the volcano Yserbius in groups of up to four, with turn-based combat, and many joined guilds.[^ref-6][^ref-7] Sierra's own Fall 1992 magazine introduced MedievaLand as "the newest area on TSN," with *The Shadow of Yserbius* as its first game; Wikipedia dates the game to 1991.[^ref-19][^ref-7] In a May 1993 report from inside the game, *Computer Gaming World* concluded that "those who possess the money would be well served to try out TSN and Yserbius."[^ref-16] Sierra also sold a single-player, non-networked version.[^ref-6]
 
@@ -119,7 +119,7 @@ TSN presented itself as a "cyberspace theme park,"[^ref-1] divided into themed a
 - [[Jeff Stephenson]] — Networked interpreter
 - [[Sierra On-Line]] — Parent company
 - [[Hoyle Series]] — Sierra's card-game line, which predates TSN
-- [[1991 - The Shadow of Yserbius]], [[1993 - Fates of Twinion]], [[1995 - The Ruins of Cawdor]] — The three TSN/INN MUDs
+- [[1992 - The Shadow of Yserbius]], [[1993 - Fates of Twinion]], [[1995 - The Ruins of Cawdor]] — The three TSN/INN MUDs
 - [[1996 - The Realm Online]] — Sierra's later online RPG, launched outside INN
 
 ## References

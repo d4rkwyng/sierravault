@@ -1,11 +1,11 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are among the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
@@ -159,7 +159,6 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - **[[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I - Roger Wilco in the Sarien Encounter]]** — Series: Space Quest, Type: Adventure
 - **[[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV - Roger Wilco and the Time Rippers]]** — Series: Space Quest, Type: Adventure
 - [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Type: Adventure
-- [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]] — Series: Shadow of Yserbius, Type: Role-Playing Game[^ref-39] (online 1992 per InterAction)[^ref-42]
 
 ### 1992
 - [[1992 - Aces of the Pacific - WWII 1946|Aces of the Pacific - WWII 1946]] — Series: Aces, Type: Expansion
@@ -187,6 +186,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - **[[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]]** — Series: Laura Bow, Type: Adventure
 - [[1992 - The Incredible Machine|The Incredible Machine]] — Series: The Incredible Machine, Type: Puzzle
 - [[1992 - The Island of Dr. Brain|The Island of Dr. Brain]] — Series: Dr. Brain, Type: Educational
+- [[1992 - The Shadow of Yserbius|The Shadow of Yserbius]] — Series: Shadow of Yserbius, Type: Role-Playing Game[^ref-42]
 - [[1992 - Ween - The Prophecy|Ween - The Prophecy]] — Series: Standalone, Type: Adventure
 
 ### 1993
@@ -640,7 +640,6 @@ Entries follow each linked game page's `release_year`. Most year footnotes cite 
 [^ref-36]: [Steam – GOBLiiNS6](https://store.steampowered.com/app/4293620/GOBLiiNS6/) – Release date Feb 13, 2026
 [^ref-37]: [Wikipedia – Sierra Entertainment](https://en.wikipedia.org/wiki/Sierra_Entertainment) – "Formerly On-Line Systems (1979–1982)"; sale "to Paris-based Havas S.A." announced November 20, 1998; "continued to operate through Vivendi Games's merger with Activision ... on July 10, 2008, but was shut down later that year". Note: Wikipedia's July 10 date is wrong; the merger closed July 9, 2008 per Activision Blizzard's [SEC Form 8-K](https://www.sec.gov/Archives/edgar/data/718877/000110465908045739/a08-18354_18k.htm): "On July 9, 2008, Activision completed the merger"
 [^ref-38]: [Wikipedia – Mystery House](https://en.wikipedia.org/wiki/Mystery_House) – "Mystery House is the first graphical adventure game and the first game produced by On-Line Systems"
-[^ref-39]: [Massively Overpowered – The Game Archaeologist: Sierra's Fates of Twinion and Ruins of Cawdor](https://massivelyop.com/2019/06/22/the-game-archaeologist-sierras-fates-of-twinion-and-ruins-of-cawdor/) – Yserbius "came out in 1991 as part of The Sierra Network"
 [^ref-40]: Indie Retro News – "Police Quest III - Another Amiga Adventure game by Sierra gets an enhancement by SCP" (Monday, January 05, 2026) *(link removed: the post links to a download of a modified copy of a commercially sold game)* – SCP's Police Quest III Amiga enhancement released
 [^ref-41]: [MobyGames – Frogger](https://www.mobygames.com/game/1540/frogger/) – Sierra On-Line's Atari 8-bit release, United States 1982 (the Konami arcade original is 1981)
 [^ref-42]: [InterAction Magazine Vol. V No. 3 (Fall 1992)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) – "MedievaLand is the newest area on TSN… The Shadow of Yserbius, the first game in MedievaLand"

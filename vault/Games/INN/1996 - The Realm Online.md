@@ -10,7 +10,7 @@ series: Standalone
 engine: Sierra Creative Interpreter (SCI)
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-30'
 composer: [Chance Thomas]
 description: 'The Realm Online is one of the earliest graphical MMORPGs, launched by
   Sierra On-Line in December 1996 and still online today under Digital Alchemy.'
@@ -18,7 +18,7 @@ tags: [1990s, rpg, sierra, standalone]
 ---
 # The Realm Online
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -262,7 +262,7 @@ Ken Williams later said the game "needed an engineer to lead it more than a crea
 
 ## See Also
 
-- [[1991 - The Shadow of Yserbius]]
+- [[1992 - The Shadow of Yserbius]]
 - [[1993 - Fates of Twinion]]
 - [[Sierra Network Series]]
 

@@ -10,7 +10,7 @@ series: Shadow of Yserbius
 engine: Shadow of Yserbius game engine
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 composer: [Russell Lieblich]
 description: Fates of Twinion is a 1993 fantasy RPG dungeon crawler developed by Ybarra
   Productions and published by Sierra On-Line. Built on the Shadow of Yserbius engine,
@@ -20,11 +20,11 @@ tags: [1990s, rpg, shadow-of-yserbius, sierra]
 ---
 # Fates of Twinion
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
-Fates of Twinion is a fantasy RPG dungeon crawler developed by Ybarra Productions, published by [[Sierra On-Line]] and released in 1993.[^ref-18][^ref-4] Originally designed as an online multiplayer game for The Sierra Network (later renamed ImagiNation Network), the game followed [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]].[^ref-2] Reviewing the boxed set, *Computer Gaming World* described it as "not so much a sequel to Yserbius as a parallel game", and saw no apparent plot link between them.[^ref-27]
+Fates of Twinion is a fantasy RPG dungeon crawler developed by Ybarra Productions, published by [[Sierra On-Line]] and released in 1993.[^ref-18][^ref-4] Originally designed as an online multiplayer game for The Sierra Network (later renamed ImagiNation Network), the game followed [[1992 - The Shadow of Yserbius|The Shadow of Yserbius]].[^ref-2] Reviewing the boxed set, *Computer Gaming World* described it as "not so much a sequel to Yserbius as a parallel game", and saw no apparent plot link between them.[^ref-27]
 
 The same game could also be played alone, from a boxed set.[^ref-18][^ref-38] The CRPG Addict, after five posts on *Yserbius*, concluded that Sierra likely "intended it not for authentic offline play but to whet the player's appetite for an online account", and found *Twinion* much the same.[^ref-4] Sierra's Summer 1993 *InterAction* magazine told players that "Your Yserbius boxed set also comes with The Fates of Twinion, another on-line adventure in the tradition of Yserbius".[^ref-30] In its June 1994 awards issue, *Computer Gaming World* listed "Shadow of Yserbius: Fates of Twinion" among the finalists for On-Line Game of the Year, crediting the Imagination Network with "a new version of Shadow of Yserbius: Fates of Twinion, their extremely successful on-line fantasy role-playing game".[^ref-31]
 
@@ -155,7 +155,7 @@ Ken Williams, ImagiNation Network testers, ImagiNation Network friends, Sierra-O
 
 ### Technical Achievements
 
-Fates of Twinion was built on the same engine as **The Shadow of Yserbius**, which opened on The Sierra Network in 1991 or 1992, depending on the source (Wikipedia gives 1991[^ref-2]; The CRPG Addict gives 1992[^ref-4]; InterAction's Fall 1992 issue called its MedievaLand "the newest area on TSN")[^ref-28]; the network was renamed the ImagiNation Network after AT&T bought a 20 percent stake in July 1993, more than a year before its November 1994 buyout.[^ref-6][^ref-24] It did not stray far from Yserbius' model, offering a different dungeon to explore, and many graphics are reused between the two games.[^ref-6][^ref-12] Sound uses the AIL / Miles Sound System.[^ref-18]
+Fates of Twinion was built on the same engine as **The Shadow of Yserbius**, which opened on The Sierra Network in late 1992, when Sierra's *InterAction* called its MedievaLand "the newest area on TSN"[^ref-28][^ref-4] (Wikipedia gives 1991[^ref-2]); the network was renamed the ImagiNation Network after AT&T bought a 20 percent stake in July 1993, more than a year before its November 1994 buyout.[^ref-6][^ref-24] It did not stray far from Yserbius' model, offering a different dungeon to explore, and many graphics are reused between the two games.[^ref-6][^ref-12] Sound uses the AIL / Miles Sound System.[^ref-18]
 
 ### Technical Specifications
 
@@ -178,7 +178,7 @@ The Shadow of Yserbius "was the first of three graphical MUDs for the online com
 
 ### Network History
 
-The Sierra Network (later ImagiNation Network) opened in 1991, and America Online bought it from AT&T on August 7, 1996, for an undisclosed amount;[^ref-24] Al Lowe later put the price at "10 million".[^ref-26] By 1998 the service was discontinued.[^ref-25] Fan-revived online play via the ImagiNation Network Revival Project has since ended; Sierra Help now says the project "is no longer active" and points to INN Barn,[^ref-29] a recreation of the network's servers that has run since May 2019.[^ref-42]
+The Sierra Network (later ImagiNation Network) opened in 1991, and America Online bought it from AT&T on August 7, 1996, for an undisclosed amount;[^ref-24] Al Lowe later put the price at "10 million".[^ref-26] Accounts differ on when it closed: Massively OP says it was taken offline in 1996,[^ref-6] while Wikipedia says the service was discontinued by 1998.[^ref-25] Fan-revived online play via the ImagiNation Network Revival Project has since ended; Sierra Help now says the project "is no longer active" and points to INN Barn,[^ref-29] a recreation of the network's servers that has run since May 2019.[^ref-42]
 
 ### Modern Revival
 
@@ -212,7 +212,7 @@ One visitor to GOG's Dreamlist recalled in 2025 that the two games "were my firs
 
 ## See Also
 
-- [[1991 - The Shadow of Yserbius]]
+- [[1992 - The Shadow of Yserbius]]
 - [[1996 - The Realm Online]]
 - [[Sierra Network Series]]
 

@@ -20,7 +20,7 @@ tags: [1990s, rpg, sierra, the-sierra-network-mud-trilogy]
 
 ## Overview
 
-The Ruins of Cawdor was the last of three graphical MUDs made for [[Sierra On-Line]]'s online service The Sierra Network, which later became The ImagiNation Network (INN).[^ref-1] It was released online in late 1995,[^ref-37] developed by Ybarra Productions and published by Sierra On-Line.[^ref-2] Richard Aronson designed it and co-programmed it.[^ref-3] It followed [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]] and [[1993 - Fates of Twinion|The Fates of Twinion]] (1993).[^ref-7] It ran on the engine of the earlier games but told a new story drawn from Shakespeare's *Macbeth*.[^ref-3]
+The Ruins of Cawdor was the last of three graphical MUDs made for [[Sierra On-Line]]'s online service The Sierra Network, which later became The ImagiNation Network (INN).[^ref-1] It was released online in late 1995,[^ref-37] developed by Ybarra Productions and published by Sierra On-Line.[^ref-2] Richard Aronson designed it and co-programmed it.[^ref-3] It followed [[1992 - The Shadow of Yserbius|The Shadow of Yserbius]] and [[1993 - Fates of Twinion|The Fates of Twinion]] (1993).[^ref-7] It ran on the engine of the earlier games but told a new story drawn from Shakespeare's *Macbeth*.[^ref-3]
 
 Parties of players explored the six levels of Cawdor's castle together, mixing combat with puzzles.[^ref-41][^ref-3] The French website Abandonware France described the game as "bourré de pièges, d'énigmes et de téléporteurs" (packed with traps, puzzles and teleporters). It added that Cawdor "semble nettement moins basique que les deux autres" (seems clearly less basic than the other two).[^ref-6]
 
@@ -171,7 +171,7 @@ Cawdor was the last of the three graphical MUDs from Sierra's online network.[^r
 
 ## See Also
 
-- [[1991 - The Shadow of Yserbius]]
+- [[1992 - The Shadow of Yserbius]]
 - [[1993 - Fates of Twinion]]
 - [[1996 - The Realm Online]]
 - [[Sierra Network Series]]

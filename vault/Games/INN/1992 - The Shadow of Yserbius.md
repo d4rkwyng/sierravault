@@ -1,6 +1,7 @@
 ---
 title: The Shadow of Yserbius
-release_year: 1991
+release_year: 1992
+aliases: ["games/inn/1991-the-shadow-of-yserbius"]
 developer: Ybarra Productions
 designer: [Joe Ybarra, Michael E. Moore, Karl Buiter]
 publisher: Sierra On-Line
@@ -10,22 +11,21 @@ series: Shadow of Yserbius
 engine: Multiplayer graphical MUD engine
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-30'
 description: The Shadow of Yserbius was an early graphical multi-user dungeon (MUD)
-  developed by Ybarra Productions that launched on The Sierra Network in 1991 or 1992
-  depending on the source, with an offline single-player version released by Sierra
-  On-Line in 1992 or 1993.
+  developed by Ybarra Productions that launched on The Sierra Network in late 1992,
+  with an offline single-player version released by Sierra On-Line in 1993.
 tags: [1990s, rpg, shadow-of-yserbius, sierra]
 ---
 # The Shadow of Yserbius
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
-The Shadow of Yserbius was a graphical multi-user dungeon (MUD) game for The Sierra Network. Sources differ on its release dates: Wikipedia gives 1991 for the online release and 1992 for the offline port[^ref-1], The CRPG Addict gives 1992 for the online version and 1993 for the solo offline version[^ref-2], and MobyGames lists the DOS release as 1993[^ref-6]. Sierra's Fall 1992 *InterAction* magazine introduced it as "the first game in MedievaLand", which it called "the newest area on TSN"[^ref-36]. It was designed by Joe Ybarra, a former Apple and Electronic Arts employee, with a team that included Karl Buiter and Michael E. Moore[^ref-2]. Computer Gaming World (February 1994) said Ybarra, "a Bard's Tale implementor, contributed to the Yserbius design"[^ref-37]. The game was developed by Ybarra Productions for Sierra On-Line[^ref-6].
+The Shadow of Yserbius was a graphical multi-user dungeon (MUD) game for The Sierra Network. It opened in late 1992 as the first game in MedievaLand, a new area of the network[^ref-36]. The network's October 1992 newsletter said version 2.0 of its software, which added MedievaLand, would begin shipping at the end of that month[^ref-39]. A boxed version for offline play followed in 1993[^ref-40][^ref-2]. Wikipedia dates the two releases a year earlier, to 1991 and 1992[^ref-1]. It was designed by Joe Ybarra, a former Apple and Electronic Arts employee, with a team that included Karl Buiter and Michael E. Moore[^ref-2]. Computer Gaming World (February 1994) said Ybarra, "a Bard's Tale implementor, contributed to the Yserbius design"[^ref-37]. The game was developed by Ybarra Productions for Sierra On-Line[^ref-6].
 
-The game served as the centerpiece of The Sierra Network's "MedievaLand" service, described as the network's "better-looking answer to Neverwinter Nights"[^ref-2]. The CRPG Addict notes there was little else in online RPGs at the time: "basically this and AOL's Neverwinter Nights (1991)"[^ref-5]. When the Sierra Network went online in 1991 it offered flat-rate access for $12 a month to California residents and $5 a month plus $2 an hour elsewhere[^ref-2]. Players explored dungeons in parties, and player-versus-player sparring was another popular pastime[^ref-1]. Rooms held up to 30 players (later 60), who could adventure together in groups of up to four[^ref-1].
+The game served as the centerpiece of The Sierra Network's "MedievaLand" service, described as the network's "better-looking answer to Neverwinter Nights"[^ref-2]. The CRPG Addict notes there was little else in online RPGs at the time: "basically this and AOL's Neverwinter Nights (1991)"[^ref-5]. When the Sierra Network went online in 1991 it offered flat-rate access for $12 a month to California residents and $5 a month plus $2 an hour elsewhere[^ref-2]. Players explored dungeons in parties, and player-versus-player sparring was another popular pastime[^ref-1]. They could adventure together in groups of up to four[^ref-1]. *Electronic Games* reported in February 1994 that more than half of all use of the network went to this one game[^ref-41].
 
 A single-player, non-networked boxed version followed, though critics were far less enthusiastic about the solo experience. Computer Gaming World's Bernie Yee observed, "Playing Yserbius without fellow on-line gamers is like being in an amusement park after hours, one in which the rides aren't all that fun to begin with"[^ref-37][^ref-5]. James V. Trunzo of White Wolf magazine similarly noted that "once you take away interaction with live friends and foes, Yserbius is just another hack-and-slay adventure game, lacking most of the features considered standard in other games of its ilk"[^ref-1].
 
@@ -35,7 +35,7 @@ A single-player, non-networked boxed version followed, though critics were far l
 > **Publisher:** Sierra On-Line[^ref-7]
 > **Engine:** Multiplayer graphical MUD engine[^ref-6]
 > **Platforms:** DOS, The Sierra Network, ImagiNation Network[^ref-1]
-> **Release Year:** 1991 (online, per Wikipedia; The CRPG Addict gives 1992 online and 1993 offline)[^ref-1][^ref-2]
+> **Release Year:** 1992 (online)[^ref-39][^ref-2]; 1993 (boxed)[^ref-40]
 > **Series:** Shadow of Yserbius
 > **Protagonist:** Player-created character
 > **Sierra Lineage:** Core Sierra
@@ -66,13 +66,13 @@ The manual states that characters could be one of eight races and six guilds, ma
 
 The game featured dungeon levels measuring 16 x 16 in size[^ref-5]. Combat is turn-based[^ref-8], and CGW called it "simple and straightforward"[^ref-37]; in the online version, as one GameSpot user reviewer put it, "the only twist is, your party members are other players"[^ref-14].
 
-The online version initially supported 30 players per room, later expanded to 60[^ref-1]. Players could form parties of up to four members[^ref-1], and after battles they often relaxed and role-played in the tavern[^ref-14].
+The online game ran as 11 identical areas, which *Computer Gaming World* said split the players into communities of 50 to 80[^ref-17]; Wikipedia gives 30 players per room, later 60[^ref-1]. Players could form parties of up to four members[^ref-1], and after battles they often relaxed and role-played in the tavern[^ref-14].
 
 ### Multiplayer Dynamics
 
 The multiplayer experience was the game's defining feature. Players could engage in both cooperative dungeon crawling and player-versus-player combat, though PvP, originally unrestricted, was limited to consensual fights "due to abuse"[^ref-14]. The social element extended beyond combat: the developer of the MedievaLands remake, who played it as a child, called it "one of the first online 'third spaces' - a home away from home"[^ref-11].
 
-As MobyGames user reviewer Travis Owens put it: "If you had played this online, you were really ahead of your time as network games weren't not common, nor well known"[^ref-6].
+As one MobyGames user reviewer put it: "If you had played this online, you were really ahead of your time as network games weren't not common, nor well known"[^ref-6].
 
 ## Reception
 
@@ -83,6 +83,7 @@ As MobyGames user reviewer Travis Owens put it: "If you had played this online, 
 | White Wolf #41 (March 1994) | Below Average (solo), Excellent (online) | James V. Trunzo noted that solo play lacked standard RPG features[^ref-1] |
 | Computer Gaming World (May 1993) | Positive (online version) | Samuel Baker: "Those who possess the money would be well served to try out TSN and Yserbius"[^ref-17] |
 | Computer Gaming World (Feb 1994) | Negative (offline version) | Bernie Yee: "the boxed set is a hollow shell of its vibrant on-line self"[^ref-37][^ref-5] |
+| Electronic Games (Feb 1994) | 84% | Al Giovetti called the online and offline games "addicting and entertaining", but wanted fewer limits on moving characters between them and more inventory space[^ref-41] |
 | MobyGames | 6.4/10 | Moby Score[^ref-6] |
 | MyAbandonware | 4.7/5 | User rating, 25 votes[^ref-18] |
 | Abandonware DOS | 3.72/5 | User rating, 32 votes[^ref-8] |
@@ -124,9 +125,9 @@ One MobyGames user reviewer recalled paying "$13 for 30 hours" to play on TSN, "
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Online (TSN) | 1991 per Wikipedia[^ref-1]; 1992 per The CRPG Addict[^ref-2] | The Sierra Network | Introduced as the first game in MedievaLand; Sierra's Fall 1992 *InterAction* called MedievaLand "the newest area on TSN"[^ref-36] |
-| Boxed stand-alone | 1992 per Wikipedia[^ref-1]; 1993 per The CRPG Addict[^ref-2] and MobyGames[^ref-6]; Sierra's Summer 1993 *InterAction* advertised the boxed set: "Your Yserbius boxed set also comes with The Fates of Twinion"[^ref-38] | DOS | Solo version sold with Fates of Twinion, with a 30-hour free trial of on-line time reported by Computer Gaming World[^ref-37] |
-| ImagiNation Network | 1994/5 per Wikipedia[^ref-1] | ImagiNation Network | Included with the renamed network[^ref-1] |
+| Online (TSN) | Late 1992 | The Sierra Network | Part of TSN version 2.0, due to begin shipping at the end of October 1992[^ref-39]. *Electronic Games* (December 1992) put version 2.0 in late summer[^ref-42]; Wikipedia gives 1991[^ref-1] |
+| Boxed stand-alone | September 29, 1993 (first publication, per the copyright record)[^ref-40] | DOS | Sierra's Summer 1993 *InterAction* said it would reach stores "in a few short months"[^ref-38]; Wikipedia gives 1992[^ref-1]. Sold with Fates of Twinion, with a 30-hour free trial of on-line time reported by Computer Gaming World[^ref-37] |
+| ImagiNation Network | 1993 | ImagiNation Network | The network was renamed in 1993[^ref-2]; the boxed set included version 2.2 of its access software[^ref-41] |
 
 ### Technical Specifications
 
@@ -138,7 +139,6 @@ One MobyGames user reviewer recalled paying "$13 for 30 hours" to play on TSN, "
 | Dungeon Size | 16 x 16 per level[^ref-5] |
 | Online/offline transfer limit | Level 20[^ref-9] |
 | Party Size | Up to 4 players[^ref-1] |
-| Room Capacity | 30 players (later 60)[^ref-1] |
 | Connection | Modem[^ref-32] |
 | Sound | AIL/Miles Sound System[^ref-6] |
 | Minimum System | Intel 80286, 640 KB RAM, VGA per MobyGames[^ref-32]; 386-16MHz or better, VGA and a mouse per Computer Gaming World's boxed-version review[^ref-37] |
@@ -167,13 +167,13 @@ The Shadow of Yserbius spawned a series that included The Fates of Twinion (1993
 
 ### Network History and Closure
 
-The Sierra Network was renamed the ImagiNation Network in 1993[^ref-2], and AT&T purchased it from Sierra in 1994[^ref-5]. AOL bought the service from AT&T on August 7, 1996, for an undisclosed amount[^ref-33]; Al Lowe later put the price at "10 million"[^ref-35]. AOL soon abandoned the game[^ref-1][^ref-4], and by 1998 the service was discontinued[^ref-34].
+The Sierra Network was renamed the ImagiNation Network in 1993[^ref-2], after AT&T bought a 20 percent stake that July[^ref-33]. AT&T took full ownership in 1994[^ref-5]. AOL bought the service from AT&T on August 7, 1996, for an undisclosed amount[^ref-33]; Al Lowe later put the price at "10 million"[^ref-35]. AOL soon abandoned the game[^ref-1][^ref-4]. Accounts differ on when it went offline: Massively OP says the network was taken offline in 1996[^ref-24], while Wikipedia says the service was discontinued by 1998[^ref-34].
 
 ### Revival Efforts
 
 The ImagiNation Revival Project resurrected the game in late 2007 using original client software with DOSBox, bringing the online game back for returning players[^ref-1]. However, this server shut down in early 2016[^ref-1].
 
-A more ambitious modern remake called MedievaLands was developed by ZaneDubya as a personal hobby project[^ref-11]. MedievaLands is a complete remake of Yserbius and its sequel Fates of Twinion for modern Windows and macOS systems[^ref-1], and includes a new Treasure System: "The original games each had a total of 252 items. The new Treasure System adds seven million new items while keeping almost all of the items from the original games"[^ref-29]. The developer estimates he has spent "more than 3,500 hours" on the project[^ref-11]. It also received a complete overhaul of the dungeon user interface, intended to be more understandable to new players[^ref-29].
+A more ambitious modern remake called MedievaLands was developed by ZaneDubya as a personal hobby project[^ref-11]. MedievaLands is a complete remake of Yserbius and its sequel Fates of Twinion for modern Windows and macOS systems[^ref-1], and includes a new Treasure System: "The original games each had a total of 252 items. The new Treasure System adds seven million new items while keeping almost all of the items from the original games"[^ref-29]. The developer estimates having spent "more than 3,500 hours" on the project[^ref-11]. It also received a complete overhaul of the dungeon user interface, intended to be more understandable to new players[^ref-29].
 
 ### Historical Significance
 
@@ -224,9 +224,13 @@ The Shadow of Yserbius was the first of three graphical MUDs for the online comm
 [^ref-30]: [Computer Gaming World Issue 119 (June 1994)](https://archive.org/details/Computer_Gaming_World_Issue_119) – "Announcing The New Premier Awards": Fates of Twinion finalist, Multi-Player BattleTech winner
 [^ref-31]: [Archive.org – Shadow of Yserbius Manual](https://archive.org/details/Shadow_of_Yserbius_-_Manual) – Manual scan, 36 pages
 [^ref-32]: [MobyGames – Tech Specs](https://www.mobygames.com/game/1653/shadow-of-yserbius/specs/) – Minimum requirements, sound devices, multiplayer options
-[^ref-33]: [The Digital Antiquarian – The Sierra Network](https://www.filfre.net/2018/02/the-sierra-network/) – "On August 7, 1996, America Online bought the service from AT&T for an undisclosed amount"
+[^ref-33]: [The Digital Antiquarian – The Sierra Network](https://www.filfre.net/2018/02/the-sierra-network/) – "On August 7, 1996, America Online bought the service from AT&T for an undisclosed amount"; AT&T's 20 percent stake of July 28, 1993
 [^ref-34]: [Wikipedia – The Sierra Network](https://en.wikipedia.org/wiki/The_Sierra_Network) – "AT&T sold the ImagiNation Network in 1996 to America Online. By 1998, the service was discontinued."
 [^ref-35]: [Al Lowe – Where's LSL4?](https://allowe.com/games/larry/inside-stories/wheres-lsl4.html) – AT&T sold "the whole thing to America On-Line for 10 million"
 [^ref-36]: [InterAction Magazine, Vol. V No. 3 (Fall 1992)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) – "MedievaLand is the newest area on TSN"; Yserbius is "the first game in MedievaLand"
 [^ref-37]: [Computer Gaming World Issue 115 (February 1994)](https://archive.org/details/Computer_Gaming_World_Issue_115) – Bernie Yee, "Role-Playing Reversal", pp. 144–146; boxed-version review and specs box ("Yserbius-9MB HD space")
 [^ref-38]: [InterAction Magazine, Vol. VI No. 2 (Summer 1993)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) – Yserbius boxed-set advertisement: "Your Yserbius boxed set also comes with The Fates of Twinion, another on-line adventure in the tradition of Yserbius"
+[^ref-39]: [The TSN Times, Vol. 2 No. 13 (October 1992) – Internet Archive](https://archive.org/details/The_Sierra_Network_Times_Volume_2_Issue_13) – network newsletter: MedievaLand and The Shadow of Yserbius arrive with version 2.0; "TSN Version 2.0 begins shipping the end of October"
+[^ref-40]: [US Copyright Office – PA0000683314, "The shadow of Yserbius"](https://publicrecords.copyright.gov/detailed-record/voyager_11500656) – claimant Sierra On-Line, Inc.; created 1993; first published September 29, 1993
+[^ref-41]: [Electronic Games, February 1994, pp. 100–101 – Internet Archive](https://archive.org/details/ElectronicGamesLC2) – Al Giovetti's review: overall 84%; "Over one-half of the usage of INN is devoted to playing" the game; five games in the box, including network software version 2.2
+[^ref-42]: [Electronic Games, December 1992 – Internet Archive](https://archive.org/details/Electronic-Games-1992-12) – Russ Ceccola on The Sierra Network: "TSN Release 2.0 was unleashed late this summer"; Yserbius is new to Release 2.0

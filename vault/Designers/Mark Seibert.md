@@ -5,12 +5,12 @@ birth_year: 1960
 death_year: null
 notable_games: ["King's Quest V", "King's Quest VI", "Phantasmagoria", "King's Quest: Mask of Eternity"]
 companies: ["Sierra On-Line", "Gentle Revolution Software", "Breakaway Games"]
-last_updated: "2026-12-02"
+last_updated: '2026-12-30'
 ---
 
 # Mark Seibert
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -118,7 +118,7 @@ Credits follow MobyGames unless noted.[^ref-2] Entries marked "self-reported" co
 - **1992** — [[1992 - Crazy Nick's Software Picks - King Graham's Board Game Challenge|Crazy Nick's Software Picks: King Graham's Board Game Challenge]] — Role: Music Director
 - **1993** — [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] — Role: Sound
 - **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Role: Producer, Music
-- **1993** — [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]] (boxed version) — Role: Producer (self-reported)
+- **1993** — [[1992 - The Shadow of Yserbius|The Shadow of Yserbius]] (boxed version) — Role: Producer (self-reported)
 - **1993** — [[1993 - Take a Break! Pinball|Take-a-Break! Pinball]] — Role: Music
 - **1993** — [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory IV: Shadows of Darkness]] — Role: "Hero's Theme" (VGMPF)[^ref-3]
 - **1994** — [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII: The Princeless Bride]] — Role: Producer, Musician

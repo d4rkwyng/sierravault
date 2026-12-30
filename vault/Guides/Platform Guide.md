@@ -1,11 +1,11 @@
 ---
 title: "Platform Guide"
 type: guide
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 ---
 # Platform Guide
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 Sierra games were released across dozens of platforms from 1980 to the present. This guide organizes releases by platform type, with example titles for each. Release platforms and dates below come from each game's MobyGames entry unless another source is cited.
 
@@ -106,7 +106,7 @@ The primary platforms for Sierra's catalog.
 
 ## Online Services
 
-- [[1991 - The Shadow of Yserbius|Shadow of Yserbius]] (1991 or 1992; sources differ)[^ref-40][^ref-41][^ref-48], [[1993 - Fates of Twinion|Fates of Twinion]] (1993)[^ref-41] — Platform: **The Sierra Network / ImagiNation Network**. Both were later sold as standalone DOS releases in 1993.[^ref-42][^ref-43]
+- [[1992 - The Shadow of Yserbius|Shadow of Yserbius]] (1992)[^ref-40][^ref-48], [[1993 - Fates of Twinion|Fates of Twinion]] (1993)[^ref-41] — Platform: **The Sierra Network / ImagiNation Network**. Both were later sold as standalone DOS releases in 1993.[^ref-42][^ref-43]
 
 [[1996 - The Realm Online|The Realm Online]] was a separate Windows online game, not part of TSN/INN. Its CD version shipped in December 1996,[^ref-65] though MobyGames lists May 1997.[^ref-44] Its current operator released native macOS and Linux clients in beta in November 2026.[^ref-64]
 

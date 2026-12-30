@@ -254,7 +254,7 @@ This section lists games published by Sierra On-Line and its subsidiaries, inclu
 
 #### Online Games
 
-- **1991** — [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]] — Notes: Online role-playing; developed by Ybarra Productions
+- **1992** — [[1992 - The Shadow of Yserbius|The Shadow of Yserbius]] — Notes: Online role-playing; developed by Ybarra Productions
 - **1993** — [[1993 - Fates of Twinion|Fates of Twinion]] — Notes: Online role-playing; developed by Ybarra Productions
 - **1995** — [[1995 - The Ruins of Cawdor|The Ruins of Cawdor]] — Notes: Online role-playing; developed by Ybarra Productions
 - **1996** — [[1996 - The Realm Online|The Realm Online]] — Notes: Online role-playing
