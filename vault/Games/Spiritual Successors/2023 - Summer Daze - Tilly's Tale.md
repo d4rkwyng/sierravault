@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity and Ink
 protagonist: Tilly Appleberry
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-25'
+last_updated: '2026-12-30'
 composer: [Brandon Blume, Paul Korman, Ryan Grogan]
 description: '*Summer Daze: Tilly''s Tale* is a visual novel set at Hero University,
   designed by Lori Ann Cole and Corey Cole and released by Transolar Games on March
@@ -19,16 +19,15 @@ tags: [2020s, coles, hero-u, sierra]
 ---
 # Summer Daze: Tilly's Tale
 
-<small style="color: gray">Last updated: December 25, 2026</small>
-
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
-*Summer Daze: Tilly's Tale* is a visual novel adventure game developed and published by Transolar Games, released on March 28, 2023 for PC platforms and June 15, 2023 for Nintendo Switch[^ref-1][^ref-2]. Created by legendary adventure game designers [[Lori Ann Cole]] and [[Corey Cole]]—the husband-and-wife team behind Sierra On-Line's acclaimed *Quest for Glory* series—the game represents their return to more modestly scaled game development following the financially challenging production of *Hero-U: Rogue to Redemption*[^ref-3][^ref-4].
+*Summer Daze: Tilly's Tale* is a visual novel adventure game developed and published by Transolar Games, released on March 28, 2023 for PC platforms and June 15, 2023 for Nintendo Switch[^ref-1][^ref-2]. It was designed by [[Lori Ann Cole]] and [[Corey Cole]], the husband-and-wife team behind Sierra On-Line's *Quest for Glory* series, as a smaller project after the costly *Hero-U: Rogue to Redemption*[^ref-3][^ref-4].
 
 The game is set before the events of *Hero-U: Rogue to Redemption*[^ref-12] and has been called an "airy spiritual sequel" to it[^ref-6]. It takes place at Hero University, "a school where famous adventurers teach young people how to be heroes"[^ref-1]. Players take on the role of Tilly Appleberry, a mischievous Rogue student who values people and fun above rules and authority[^ref-1][^ref-2]. The Coles deliberately chose the visual novel format to create a lower-budget project after losing money on their previous large-scale RPG[^ref-3].
 
-Billed by its store description as "a funny and charming visual novel adventure"[^ref-2], *Tilly's Tale* was successfully funded through Kickstarter in November 2019, with 1,639 backers pledging $106,155 USD[^ref-7]. Choicest Games' reviewer put development at four years and noted that it came at a time when many studios struggled during COVID-19[^ref-8]; Corey Cole later said Tilly's Tale took "another three years" after *Hero-U*[^ref-24]. As the Coles explained, the visual novel format allowed them to strip out many of the more costly and time-consuming parts of game creation[^ref-3][^ref-20].
+Billed by its store description as "a funny and charming visual novel adventure"[^ref-2], *Tilly's Tale* was funded through Kickstarter in November 2019, with 1,639 backers pledging $106,155 USD[^ref-7]. Choicest Games' reviewer put development at four years and noted that it came at a time when many studios struggled during COVID-19[^ref-8]; Corey Cole later said Tilly's Tale took "another three years" after *Hero-U*[^ref-24]. As the Coles explained, the visual novel format allowed them to strip out many of the more costly and time-consuming parts of game creation[^ref-3][^ref-20].
 
 > [!info]- Game Info
 > **Developer:** [[Transolar Games]][^ref-1]
@@ -65,7 +64,7 @@ The game follows a semester at Hero University over a series of days, with class
 - **Mid Game:** Tilly navigates social situations and festival preparations
 - **Endgame:** The Harvest Festival itself, with outcomes determined by choices made throughout
 
-A single playthrough is short: Adventure Game Hotspot's reviewer finished his first run in less than an hour[^ref-3], and the Adventure Gamer blog called it "a fun way to spend a couple of hours"[^ref-6]. The game is designed to be replayed to discover different paths and endings[^ref-1][^ref-3]. Steam user reviewers also call it short; one reports finishing it in roughly 2 hours[^ref-23].
+A single playthrough is short: Adventure Game Hotspot's reviewer finished a first run in less than an hour[^ref-3], and the Adventure Gamer blog called it "a fun way to spend a couple of hours"[^ref-6]. The game is designed to be replayed to discover different paths and endings[^ref-1][^ref-3]. Steam user reviewers also call it short; one reports finishing it in roughly 2 hours[^ref-23].
 
 ### Puzzles and Mechanics
 
@@ -80,15 +79,15 @@ The game includes:
 
 ### Contemporary Reviews
 
-*Summer Daze: Tilly's Tale* received a mixed reception from critics upon release. Adventure Gamers awarded the game 70/100, praising it as "an enjoyable game that boasts expert voice-overs, colorfully stylized visuals, and rollicking background melodies, all complemented by a humorous, pun-filled narrative"[^ref-15]. The review noted that "fans of Lori and Corey Cole will surely be delighted, but it may be a tougher sell for those new to their previous work"[^ref-15].
+*Summer Daze: Tilly's Tale* received a mixed reception from critics upon release. Erik Parkin of Adventure Gamers gave it 3.5 stars out of 5 on April 26, 2023, calling it "an enjoyable game that boasts expert voice-overs, colorfully stylized visuals, and rollicking background melodies, all complemented by a humorous, pun-filled narrative"[^ref-28]. The review listed limited interactivity and an unlabelled map screen as its drawbacks, and judged the game "a tougher sell for those new to their previous work"[^ref-28]. Metacritic lists the review as 70[^ref-15].
 
 Adventure Game Hotspot gave a more reserved 60/100, with reviewer Nicholas Fuller describing it as "a pleasant but undemanding little visual novel"[^ref-3]. Fuller acknowledged that while fans of *Quest for Glory* and *Hero-U* would enjoy spending time in the Coles' universe again, "those who want the same kind of intricate gameplay might be disappointed"[^ref-3].
 
-Choicest Games gave the game a score of 7, with Mark Goninon writing that "at times, Tilly's Tale feels like a high quality visual novel, with great artwork, voice acting and a punny story based on a universe rich in lore that Quest for Glory fans are very familiar with"[^ref-8]. However, he noted "it's debatable on whether this game offers anything new to visual novel fans in general and bugs can potentially ruin the experience too"[^ref-8].
+Choicest Games gave the game a score of 7, with Mark Goninon writing that "at times, Tilly's Tale feels like a high quality visual novel, with great artwork, voice acting and a punny story based on a universe rich in lore that Quest for Glory fans are very familiar with"[^ref-8]. However, Goninon added, "it's debatable on whether this game offers anything new to visual novel fans in general and bugs can potentially ruin the experience too"[^ref-8].
 
 ### Modern Assessment
 
-Steam user reviews show a "Mixed" rating, with 69% of 13 reviews being positive[^ref-1]. The game's small review count reflects its niche appeal to fans of the Coles' previous work.
+Steam user reviews show a "Mixed" rating, with 69% of 13 reviews being positive[^ref-1].
 
 **Aggregate Scores:**
 - **MobyGames:** 67% (based on 3 ratings)[^ref-5]
@@ -101,19 +100,20 @@ Steam user reviews show a "Mixed" rating, with 69% of 13 reviews being positive[
 
 Following the release of *Hero-U: Rogue to Redemption* on July 10, 2018, a project whose total budget exceeded $1 million as of April 2018[^ref-22], [[Lori Ann Cole]] and [[Corey Cole]] found it "hard to consider committing to another large-scale game" after the financial losses they experienced[^ref-3]. The couple, who had been designing games together for over 30 years at Sierra On-Line and later at their independent studio Transolar Games, sought a more sustainable approach to game development[^ref-1][^ref-5].
 
-The project was originally conceived as *Summer Daze at Hero-U*, featuring two playable characters: a rogue named Tilly and a wizard named Ifeyo[^ref-7][^ref-8]. Due to the scope of development and various delays, the project was split into two separate games, with *Tilly's Tale* releasing first and *Ifeyo's Adventure* planned for later release[^ref-7][^ref-8]. The Coles have also named a third game, *Summer Daze: Sami's Story*, featuring Sami, whom Corey Cole's September 2026 BackerKit update describes as "an anthropomorphic Corgi" and a member of the Warrior school at Hero-U[^ref-20][^ref-21][^ref-24].
+The project was originally conceived as *Summer Daze at Hero-U*, featuring two playable characters: a rogue named Tilly and a wizard named Ifeyo[^ref-7][^ref-8]. The Coles announced on October 20, 2020 that it had become two games. The two halves had grown "much more distinct", each with its own characters and events[^ref-29]. *Tilly's Tale* would come first and *Ifeyo's Adventure* later[^ref-7][^ref-8]. The Coles have also named a third game, *Summer Daze: Sami's Story*, featuring Sami, whom Corey Cole's September 2026 BackerKit update describes as "an anthropomorphic Corgi" and a member of the Warrior school at Hero-U[^ref-20][^ref-21][^ref-24].
 
 ### Production
 
-The Kickstarter campaign ran from October 1 to November 5, 2019, and was successfully funded, with 1,639 backers pledging $106,155 USD[^ref-7][^ref-25]. The Coles chose the visual novel format because it allowed them to create a quality experience "with fixed sets and minimal animation" while keeping their development budget "slightly more reasonable"[^ref-17].
+The Kickstarter campaign ran from October 1 to November 5, 2019, and was funded, with 1,639 backers pledging $106,155 USD against a goal of $99,999[^ref-7][^ref-25]. That unlocked two stretch goals, mini-games and additional animation, but fell short of the $110,000 set for full voice acting[^ref-30][^ref-31]. The Coles said they would try to pay for voices with outside funding, and recording sessions directed by Dave Gilbert of Wadjet Eye Games finished in December 2020[^ref-30][^ref-32]. The Coles chose the visual novel format because it allowed them to create a quality experience "with fixed sets and minimal animation" while keeping their development budget "slightly more reasonable"[^ref-17].
 
-Choicest Games' reviewer gave the development time as four years[^ref-8], while Corey Cole's September 2026 BackerKit update says Tilly's Tale took "another three years" after the more than five years spent on *Hero-U: Rogue to Redemption*[^ref-24]. The Coles say Lori finished writing the game in under a year[^ref-20]. In January 2022 the game was announced for a March 31, 2022 release[^ref-7], but it did not ship until March 28, 2023[^ref-1]. Cole cited the "90/90 Rule", under which the last 10% of a game takes as long as the first 90%, and wrote that for *Tilly's Tale* it "was close to accurate until we decided to add professional voiceovers"[^ref-24]. Choicest Games' reviewer noted that many studios struggled with development during COVID-19[^ref-8]. Voice acting management was handled by Dave Gilbert of Wadjet Eye Games, ensuring professional quality across the fully voiced cast[^ref-8].
+Choicest Games' reviewer gave the development time as four years[^ref-8], while Corey Cole's September 2026 BackerKit update says Tilly's Tale took "another three years" after the more than five years spent on *Hero-U: Rogue to Redemption*[^ref-24]. The Coles say Lori finished writing the game in under a year, while separating out the recorded voice lines took another year[^ref-20]. The original target was October 1, 2020[^ref-30]. In January 2022 the game was announced for March 31, 2022[^ref-7], then held back by "stubborn bugs" in its La Boomba! card game[^ref-33]. Backers received it on Steam on March 21, 2023[^ref-34], a week before the public release on March 28[^ref-1]. Cole cited the "90/90 Rule", under which the last 10% of a game takes as long as the first 90%, and wrote that for *Tilly's Tale* it "was close to accurate until we decided to add professional voiceovers"[^ref-24]. Choicest Games' reviewer noted that many studios struggled with development during COVID-19[^ref-8].
 
 **Development Credits:**[^ref-5][^ref-1]
 - **Designer:** [[Lori Ann Cole]], [[Corey Cole]]
-- **Programming:** Cidney Hamilton, Philip Elder
-- **Background Art and Animation:** JP Selwood
-- **Character Design:** Al Eufrasio
+- **Lead Programmer:** Cidney Hamilton
+- **Scripting Fixes:** Philip Elder
+- **Lead Artist and Opening Cinematic:** John-Paul (JP) Selwood
+- **Animation and Character Concept Design:** Al Eufrasio
 - **Music:** Brandon Blume (original soundtrack), Paul Korman, Ryan Grogan
 - **Voice Direction:** Dave Gilbert (Wadjet Eye Games)
 
@@ -147,14 +147,15 @@ The Coles told RPGFan that working "with fixed sets and minimal animation" kept 
 
 ### Cut Content
 
-The most significant cut content involved the splitting of the original project. The game was initially designed to allow players to choose between two playable characters: Tilly (a rogue) and Ifeyo (a wizard)[^ref-7][^ref-8]. After numerous delays, Ifeyo's story was separated into a standalone sequel titled *Ifeyo's Adventure*[^ref-7][^ref-8]. It was announced for 2023 in January 2022[^ref-7], and in May 2023 Adventure Game Hotspot expected it "in a year or so"[^ref-3]. In a September 16, 2026 BackerKit update, Corey Cole wrote: "Expect Ifeyo's Adventure in late Spring or early Summer 2027"[^ref-24].
+The most significant cut content involved the splitting of the original project. The game was initially designed to allow players to choose between two playable characters: Tilly (a rogue) and Ifeyo (a wizard)[^ref-7][^ref-8]. Ifeyo's story became a separate sequel, *Ifeyo's Adventure*[^ref-7][^ref-29]. It was announced for 2023 in January 2022[^ref-7], and in May 2023 Adventure Game Hotspot expected it "in a year or so"[^ref-3]. In a September 16, 2026 BackerKit update, Corey Cole wrote: "Expect Ifeyo's Adventure in late Spring or early Summer 2027"[^ref-24].
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | March 28, 2023 | Windows, macOS, Linux | Initial Steam release[^ref-1] |
-| 1.0.7 | April 2023 | Steam | Adds Steam Achievements[^ref-26] |
+| 1.0.7 | April 6, 2023 | Steam | Adds Steam Achievements[^ref-26] |
+| 1.0.8 | April 13, 2023 | Steam | Fixes a character storyline that caused crashes or early game overs[^ref-26] |
 | 1.0 | June 15, 2023 | Nintendo Switch | Console release via Silesia Games[^ref-2] |
 | 1.0.10 | September 6, 2023 | Steam | Audio compression fix to reduce memory use and prevent freezes and crashes[^ref-26] |
 | 1.1.0 | January 23, 2025 | Steam | "Complete audio system rebuilt for the full game"[^ref-26] |
@@ -203,25 +204,23 @@ The store descriptions encourage players to "play again (and again!) to meet dif
 | Kalbin | Cyrus Nemati[^ref-9] |
 | Gerhard von Urwald | Steven Kelly[^ref-5] |
 
-Voice direction was managed by Dave Gilbert of Wadjet Eye Games[^ref-8]. Zehra Fazal, known for *Voltron: Legendary Defender* and *Young Justice: Outsiders*, voices Tilly[^ref-1].
+Dave Gilbert of Wadjet Eye Games directed the voices[^ref-8][^ref-32]. Zehra Fazal, known for *Voltron: Legendary Defender* and *Young Justice: Outsiders*, voices Tilly[^ref-1].
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-While specific sales figures are not publicly available, the game represents the Coles' continued presence in adventure gaming after their challenging experience with *Hero-U: Rogue to Redemption*[^ref-3][^ref-4]. The lower-budget visual novel approach allowed them to continue creating games without the financial risks of larger productions[^ref-3].
-
-With two critic reviews listed on Metacritic[^ref-15] and 13 Steam user reviews[^ref-1], the game has remained a niche title, aimed mainly at fans of the Coles' earlier work[^ref-3][^ref-15].
+With two critic reviews listed on Metacritic[^ref-15] and 13 Steam user reviews[^ref-1], the game has remained a niche title. GOG declined to carry it as "too much of a niche game for their site", in Corey Cole's words, and backers who had chosen GOG were promised DRM-free itch.io keys instead[^ref-33][^ref-35].
 
 ### Collections
 
-*Summer Daze: Tilly's Tale* has not been included in any compilation packages. The game remains available as a standalone purchase on digital storefronts.
+The game is sold on its own through Steam, itch.io and the Nintendo eShop[^ref-1][^ref-10][^ref-2].
 
 ### Planned Sequels
 
 The game is described as "the first game in a new series of interactive visual novels set at Hero-U"[^ref-1][^ref-12]. *Ifeyo's Adventure*, featuring the wizard character originally planned for this game, was announced as the next installment[^ref-7][^ref-8]. The Hero-U site lists Ifeyo, a Wizard Apprentice, and Sami as protagonists of the Summer Daze series, each assigned to organize the Harvest Festival[^ref-21].
 
-In his September 16, 2026 BackerKit update, Corey Cole wrote that "we still plan to finish all three games" (*Tilly's Tale*, *Ifeyo's Adventure* and *Sami's Story*), though he called them "an expensive hobby rather than money-making professional productions"[^ref-24]. He said *Ifeyo's Adventure* takes place "a year after Tilly's Tale, and just after the events of Hero-U: Rogue to Redemption", with Lori Ann Cole as lead writer and designer, and that the principal art for the second and third games and the music for *Ifeyo's Adventure* are done[^ref-24]. Its Steam page lists release as "Q2 2027"[^ref-27]. He also wrote that *Tilly's Tale* had been updated "a few months ago with improvements to the endgame and faster loading times"[^ref-24].
+In a September 16, 2026 BackerKit update, Corey Cole wrote that "we still plan to finish all three games" (*Tilly's Tale*, *Ifeyo's Adventure* and *Sami's Story*), while calling them "an expensive hobby rather than money-making professional productions"[^ref-24]. *Ifeyo's Adventure* takes place "a year after Tilly's Tale, and just after the events of Hero-U: Rogue to Redemption", with Lori Ann Cole as lead writer and designer. Corey Cole said the principal art for the second and third games and the music for *Ifeyo's Adventure* were done[^ref-24]. Its Steam page lists release as "Q2 2027"[^ref-27]. The same update says *Tilly's Tale* had been updated "a few months ago with improvements to the endgame and faster loading times"[^ref-24].
 
 ### Related Publications
 
@@ -229,11 +228,9 @@ In his September 16, 2026 BackerKit update, Corey Cole wrote that "we still plan
 
 ### Critical Perspective
 
-*Summer Daze: Tilly's Tale* represents an interesting chapter in the ongoing evolution of adventure gaming from Sierra veterans. The game demonstrates how classic adventure game designers have adapted to changing market conditions and personal circumstances—creating smaller, more focused experiences rather than attempting to compete with large-budget productions[^ref-3][^ref-4].
-
 Jimmy Maher of The Digital Antiquarian, writing about the Coles' return to game-making with *Hero-U*, described *Tilly's Tale* as "more modestly scaled but equally warm-hearted"[^ref-4]. Reviewers noted that it lacks the puzzles of *Quest for Glory*[^ref-3] but keeps the Coles' humorous, pun-filled writing[^ref-15].
 
-[[Corey Cole]] told Maher that he and Lori Ann have other ideas in the pipeline, but that they "are pushing 70, and spending more time on ourselves"[^ref-4].
+[[Corey Cole]] told Maher that the couple have other ideas in the pipeline, but that they "are pushing 70, and spending more time on ourselves"[^ref-4].
 
 ## Downloads
 
@@ -277,5 +274,13 @@ Jimmy Maher of The Digital Antiquarian, writing about the Coles' return to game-
 [^ref-23]: [Steam Community – Summer Daze: Tilly's Tale user reviews](https://steamcommunity.com/app/1139490/reviews/) – one reviewer completed the game in roughly 2 hours
 [^ref-24]: [BackerKit – Summer Daze at Hero-U project updates](https://summerdaze.backerkit.com/hosted_preorders/project_updates) – Corey Cole, "What We Did Last Summer... and What We're Doing for Next Summer", September 16, 2026; Ifeyo's Adventure timing, three games, Sami as a Corgi, development time, team size, endgame update, voiceovers
 [^ref-25]: [Kickstarter – Summer Daze at Hero-U (Wayback Machine, December 2019)](https://web.archive.org/web/20191216093500/https://www.kickstarter.com/projects/transolargames/summer-daze-at-hero-u/) – funding period Oct 1 – Nov 5, 2019; 1,639 backers
-[^ref-26]: [Steam News – Summer Daze: Tilly's Tale](https://store.steampowered.com/news/app/1139490) – developer patch notes: Build 1.0.7, Build 1.0.10, 1.1.0, and "endgame improvements June 2, 2026"
+[^ref-26]: [Steam News – Summer Daze: Tilly's Tale](https://store.steampowered.com/news/app/1139490) – developer patch notes: Build 1.0.7, Build 1.0.8, Build 1.0.10, 1.1.0, and "endgame improvements June 2, 2026"
 [^ref-27]: [Steam – Summer Daze: Ifeyo's Adventure](https://store.steampowered.com/app/3898030/) – store page, release "Q2 2027"
+[^ref-28]: [Adventure Gamers – Summer Daze at Hero-U: Tilly's Tale review (Wayback, April 26, 2023)](https://web.archive.org/web/20230426175034/https://adventuregamers.com/articles/view/summer-daze-at-hero-u-tillys-tale) – Erik Parkin; 3.5 stars, "Good"; good and bad points
+[^ref-29]: [BackerKit – "Summer Daze at Hero-U is now two games!", October 20, 2020](https://summerdaze.backerkit.com/hosted_preorders/project_updates?page=9) – the split into *Tilly's Tale* and *Ifeyo's Adventure*
+[^ref-30]: [BackerKit – "Summer Daze at Hero-U is Funded!", November 7, 2019](https://summerdaze.backerkit.com/hosted_preorders/project_updates?page=12) – two stretch goals reached, voice tier missed, October 1, 2020 target date
+[^ref-31]: [BackerKit – campaign update, November 4, 2019](https://summerdaze.backerkit.com/hosted_preorders/project_updates?page=12) – stretch goals: mini-games above $99,999, animation at $105,000, voices at $110,000
+[^ref-32]: [BackerKit – update, December 31, 2020](https://summerdaze.backerkit.com/hosted_preorders/project_updates?page=8) – Dave Gilbert "completed the sessions this week"
+[^ref-33]: [BackerKit – update, March 31, 2022](https://summerdaze.backerkit.com/hosted_preorders/project_updates?page=4) – La Boomba! bugs delay release; GOG calls it "too much of a niche game"
+[^ref-34]: [BackerKit – update, March 21, 2023](https://summerdaze.backerkit.com/hosted_preorders/project_updates?page=2) – "backer-only release on Steam"
+[^ref-35]: [BackerKit – update, December 22, 2022](https://summerdaze.backerkit.com/hosted_preorders/project_updates?page=3) – "GOG.com has chosen not to carry the title"; itch.io keys for GOG backers
