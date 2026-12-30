@@ -10,7 +10,7 @@ series: Space Quest (Fan Game)
 engine: Adventure Game Studio
 protagonist: Roger Wilco
 sierra_lineage: Fan Project
-last_updated: '2026-12-04'
+last_updated: '2026-12-30'
 description: 'Space Quest: Incinerations is a fan-made sequel to Sierra''s
   Space Quest series, released free on January 11, 2012 by Chris Ushko under
   his Box of Mystery label.'
@@ -18,15 +18,15 @@ tags: [2010s, adventure, sierra, space-quest-fan-game]
 ---
 # Space Quest: Incinerations
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
 Space Quest: Incinerations is a fan-made sequel to Sierra's Space Quest series, released on January 11, 2012 by Chris Ushko under his Box of Mystery studio label[^ref-1][^ref-2]. It features over 45 minutes of fully-animated cinematics, 3D-rendered sprites and backgrounds, multiple endings, an achievement system, and over an hour of original music[^ref-3][^ref-7]. Set approximately ten years after the events of Space Quest 6: Roger Wilco in the Spinal Frontier, the game follows the continuing misadventures of space janitor Roger Wilco as he battles to rescue his beloved Beatrice, recover his stolen luggage, and save the universe from destruction[^ref-5][^ref-6].
 
-The project was six years in development[^ref-3], originally started as a team project in 1999 before being cancelled and revived in 2006[^ref-7]. Ushko ended up working largely as a solo developer[^ref-16], and at release described himself as "still in school" with no serious commercial work yet[^ref-9]. The game re-imagines the Space Quest universe in the style of a modern sci-fi action-thriller while maintaining the comedic sensibilities and puzzle-based gameplay that defined the original series[^ref-3]. As one reviewer noted, "it packs every bit as much charm, considerably more action, and isn't afraid to poke a little fun at itself where necessary"[^ref-10].
+Ushko called it "six years in the making"[^ref-3]. The fan-run Space Quest Omnipedia adds that an earlier version began as a team project in 1999 and was cancelled, and that Ushko worked alone for most of the later game's development[^ref-7]. At release he described himself as "still in school" with no serious commercial work yet[^ref-9]. The game re-imagines the Space Quest universe in the style of a modern sci-fi action-thriller while maintaining the comedic sensibilities and puzzle-based gameplay that defined the original series[^ref-3]. As Rock, Paper, Shotgun put it, "it packs every bit as much charm, considerably more action, and isn't afraid to poke a little fun at itself where necessary"[^ref-10].
 
-Incinerations was released alongside Space Quest: Vohaul Strikes Back and the Space Quest 2 Remake as part of what the Space Quest Omnipedia calls "The Big Three" fan sequels[^ref-7]; Both Rock, Paper, Shotgun and Adventure Gamers covered it, the latter comparing it to what could have been a commercial Space Quest 6 follow-up[^ref-10][^ref-11].
+Incinerations was released alongside Space Quest: Vohaul Strikes Back and the Space Quest 2 Remake as part of what the Space Quest Omnipedia calls "The Big Three" fan sequels[^ref-7]. Both Rock, Paper, Shotgun and Adventure Gamers covered it, the latter comparing it to what could have been a commercial Space Quest 6 follow-up[^ref-10][^ref-11].
 
 > [!info]- Game Info
 > **Developer:** Box of Mystery[^ref-1]
@@ -43,11 +43,11 @@ Incinerations was released alongside Space Quest: Vohaul Strikes Back and the Sp
 
 The narrative begins ten years after Roger Wilco was demoted from his commanding position back down to janitor[^ref-12]. The galaxy is now under the rule of a powerful trigger-happy government, and Roger's days as a hapless point-and-click hero seem numbered[^ref-6]. The story opens with Roger thinking things are finally looking up when he lands a job interview for a prestigious position at a military base on his home planet Xenon[^ref-12].
 
-However, Roger's optimism is short-lived when a time-traveling troublemaker arrives to steal his beloved Beatrice, his future destiny, and—most tragically of all—his luggage[^ref-6][^ref-13]. This elaborate scheme is orchestrated by a rival captain seeking to kidnap Roger's girlfriend and ultimately destroy the universe[^ref-13]. The Space Quest Omnipedia lists "a convoluted time-travel conspiracy" among the "newer cliches" the game includes[^ref-7], and calls the game "an indirect follow-up to the dark ending of Vohaul Strikes Back"[^ref-7].
+However, Roger's optimism is short-lived when a time-traveling troublemaker arrives to steal his beloved Beatrice, his future destiny, and—most tragically of all—his luggage[^ref-6][^ref-13]. Behind the scheme is Roger's rival and Beatrice's new love interest, General Havoc, who means to destroy the universe[^ref-11][^ref-12]. Much of this is told in retrospect: the game begins with Roger aboard a space cruiser that has just been attacked, and he recounts how he lost Beatrice while making his escape[^ref-11]. The Space Quest Omnipedia lists "a convoluted time-travel conspiracy" among the "newer cliches" the game includes[^ref-7], and calls the game "an indirect follow-up to the dark ending of Vohaul Strikes Back"[^ref-7].
 
 Roger must team up with various allies, including a robot companion named Doomtron, to navigate this dangerous adventure[^ref-6]. The game features dozens of original characters[^ref-14], and one GOG forum reviewer noted that "most of the memorable characters from the official games are in this game"[^ref-15]. That reviewer found the storyline "a little confusing, but great"[^ref-15], while Adventure Gamers judged that it "never becomes overly convoluted"[^ref-11].
 
-Rock, Paper, Shotgun wrote that "everyone feels like they're playing for high stakes in this one", and that the game packs "considerably more action" than the classic series[^ref-10].
+Rock, Paper, Shotgun wrote that "everyone feels like they're playing for high stakes in this one"[^ref-10].
 
 ## Gameplay
 
@@ -71,7 +71,7 @@ The puzzle design received praise for being "perfectly fair, and very well hinte
 
 The game features an elaborate scoring system with 899 possible points to achieve[^ref-18][^ref-19]. Endings are chosen mostly through dialogue near the end of the game; a complete 899-point score unlocks a secret ending, and the minimum possible score of 624 points gives a "Hilariously Terrible Roger Ending"[^ref-7][^ref-18]. The death system implements an auto-retry feature that tracks the player's death counter for an end-game tally, and one room alone contains 14 different ways to achieve the same death[^ref-9].
 
-True to Space Quest tradition, the game embraces "fun death" with numerous creative ways for Roger to meet his demise—22 documented death scenarios in total[^ref-19]. As the original Space Quest creator Scott Murphy explained about the philosophy the fan game honors: "We even liked the idea of 'fun death'! I mean, if the player is gonna die or fail, they should at least get a laugh out of it"[^ref-20].
+A trophy walkthrough counts 22 ways for Roger to die[^ref-19].
 
 ## Reception
 
@@ -79,7 +79,7 @@ True to Space Quest tradition, the game embraces "fun death" with numerous creat
 
 Rock, Paper, Shotgun's Richard Cobbett called it "a wonderful surprise" and, comparing it with Vohaul Strikes Back, concluded: "Both of Roger's new adventures are worth a play, but if you only have time for one, download this"[^ref-10]. He also wrote that "it has no trouble impressing with the kind of action the Space Quest series never came close to, and to a scale that goes above and beyond the call of duty for any fan-made game"[^ref-10].
 
-Adventure Gamers covered the game in its January 2012 "Following Freeware" column, whose teaser read "A killer quest through time and space yielded another great batch of indie games"[^ref-4]. Reviewer Rob Murrant praised "the superb 45-plus minutes of cinematics" and concluded that "Space Quest: Incinerations is one of the best fan made adventure games out there" and that "had it been released in the late '90s, it could easily have been a commercial spiritual sequel to Space Quest 6, with its top notch visuals, clever puzzles and an intriguing storyline that keep you coming back for more"[^ref-11].
+Adventure Gamers covered the game in its January 2012 "Following Freeware" column, whose teaser read "A killer quest through time and space yielded another great batch of indie games"[^ref-4]. Reviewer Rob Murrant praised "the superb 45-plus minutes of cinematics" and concluded that "Space Quest: Incinerations is one of the best fan made adventure games out there" and that "had it been released in the late '90s, it could easily have been a commercial spiritual sequel to Space Quest 6, with its top notch visuals, clever puzzles and an intriguing storyline that keep you coming back for more"[^ref-11]. Murrant's complaints were the lack of a voice pack, "a disappointing omission", and music that seemed "mismatched in places"[^ref-11].
 
 GameFAQs user reviewer Menbailee awarded the game 9.2/10, declaring it "Space Quest gets the Unofficial Finale it Deserves"[^ref-2]. The reviewer went so far as to state that "Sierra needs to acquire and market commercially, and they should reward creator Chris Ushko handsomely for almost singlehandedly providing them with a sequel that rivals the studio's own best work during its glory days"[^ref-2]. The review concluded that "This game doesn't just rank among my favorite fan-produced games; it ranks among my favorite Space Quests"[^ref-2].
 
@@ -87,7 +87,7 @@ GameCola's Nathaniel Hoover was more measured in his assessment, awarding the ga
 
 ### Modern Assessment
 
-GOG.com forum user cbingham gave the game a 10/10, asserting that "It is possible that the best 'Space Quest' game ever is a fan game and not an official game"[^ref-15]. The same reviewer specifically praised the soundtrack as "AMAZING! One of the top soundtracks I have ever experienced in a game, official or fan-made" and noted that "The puzzles are perfectly fair, and very well hinted-at"[^ref-15].
+A GOG.com forum user gave the game a 10/10, asserting that "It is possible that the best 'Space Quest' game ever is a fan game and not an official game"[^ref-15]. The same reviewer specifically praised the soundtrack as "AMAZING! One of the top soundtracks I have ever experienced in a game, official or fan-made" and noted that "The puzzles are perfectly fair, and very well hinted-at"[^ref-15].
 
 On Telltale Games' community forum, players praised Ushko's animation work, with one user commenting: "Are you a professional animator, Datadog? I think if you ever wanted to get a job as an animator at Telltale or something, this game is the only resume you'd need"[^ref-9].
 
@@ -95,19 +95,19 @@ On Telltale Games' community forum, players praised Ushko's animation work, with
 - **MobyGames:** 70% critics average (2 reviews), 4.2/5 players average (2 ratings)[^ref-5]
 - **Adventure Game Studio database:** 13 ratings, listed as freeware, released 11 January 2012[^ref-25]
 - **GameFAQs:** Fair (1 rating)[^ref-6]
-- **AGS Awards 2012:** Nominee in categories including Best Animation, Best Game Created with AGS for 2012, Best Original Story and Best Puzzles[^ref-25]
+- **AGS Awards 2012:** Nominated in 13 categories, including Best Game, Best Original Story, Best Puzzles, Best Animation and Best Music, without winning any; *Resonance* took most of them[^ref-29]
 
 ## Development
 
 ### Origins
 
-The origins of Space Quest: Incinerations trace back to 1999, when it was started as a team project following the cancellation of the official Space Quest 7[^ref-7]. That project was cancelled, then revived in 2006 by its original team lead, leading to a six-year development cycle before its 2012 release[^ref-3][^ref-7]. According to the Omnipedia, the new version and style of the story were conceived while the team leader was working as a mall janitor[^ref-7].
+According to the Omnipedia, the game was started as a team project in 1999, after the official Space Quest 7 was cancelled. That version was cancelled too, and its team lead began again in 2006 with "an almost completely different game"[^ref-7], which fits Ushko's own "six years in the making"[^ref-3]. The Omnipedia says the new version and style of the story were conceived while the team leader was working as a mall janitor[^ref-7].
 
 Ushko, known in the fan community by his handle "Datadog," had previously been involved in the creation of Space Quest: Vohaul Strikes Back[^ref-3]. With Incinerations, he aimed to make a game that would "re-imagine the SQ universe in the style of a modern sci-fi action-thriller"[^ref-3]. According to the Omnipedia, that new story took shape while he spent two weeks listening to the Halo 2 soundtrack on loop, and was originally inspired by "Halo"[^ref-7].
 
 ### Production
 
-GameCola's reviewer had read that Incinerations "had a troubled development, ended up basically being a solo project"[^ref-16]. Asked on the Telltale forum whether he was a professional animator, Ushko replied that he hadn't "done any serious commercial work yet (still in school)"[^ref-9]. As he reflected upon release: "As an animator, this game has been a real thrill ride to make"[^ref-3]. The AGD announcement called the project "six years in the making"[^ref-3], while Box of Mystery's release page described it as "almost a decade in the making"[^ref-27].
+GameCola's reviewer had read that Incinerations "had a troubled development, ended up basically being a solo project"[^ref-16]. The Omnipedia says Ushko was alone for most of it, and that Frederik Olsen, a colleague from Vohaul Strikes Back, offered three years in to write the soundtrack[^ref-7]. Asked on the Telltale forum whether he was a professional animator, Ushko replied that he hadn't "done any serious commercial work yet (still in school)"[^ref-9]. As he reflected upon release: "As an animator, this game has been a real thrill ride to make"[^ref-3]. Box of Mystery's release page gives a longer count, "almost a decade in the making"[^ref-27].
 
 The Omnipedia describes the game as released as part of "The Big Three", its name for three major Space Quest fan games released in close proximity. These included Vohaul Strikes Back and the Space Quest 2 Remake by Infamous Adventures; Ushko's release announcement described Incinerations as "following hot in the footsteps" of both[^ref-3][^ref-7]. Rock, Paper, Shotgun called three fan-made sequels in one month "unprecedented"[^ref-10].
 
@@ -116,15 +116,12 @@ Two reviewers relayed a report, without naming a source, about the game's design
 **Development Credits:**
 - **Director/Writer:** Chris Ushko (credited as Datadog)[^ref-25]
 - **Lead Artist/Animator:** Chris Ushko[^ref-7]
-- **Programming:** mjomble, pcj[^ref-25]
+- **Programming:** Chris Ushko; additional programming by Andres "mjomble" Kalle and Patrick "pcj" Johnston[^ref-7][^ref-25]
 - **Concept Art:** Akril15[^ref-25]
 
-**Composers:**[^ref-7]
-- Frederik Olsen
-- Matthew Chastney
-- Petros Tsoulkas
-- Robert Bäckman
-- Peter Engel
+**Composers:**
+- Frederik Olsen and Matthew Chastney, who wrote the opening title theme[^ref-7][^ref-24]
+- Additional music: Petros Tsoulkas, Robert Bäckman and Peter Engel[^ref-7]
 
 ### Technical Achievements
 
@@ -160,11 +157,11 @@ Ushko said the game was "lighter on deaths than is tradition" because animating 
 | n/a | January 11, 2012 | Linux | Linux port (ported by Brian Seligman)[^ref-5][^ref-24] |
 | n/a | January 11, 2012 | Macintosh | Mac port (ported by Brian Seligman)[^ref-5][^ref-24] |
 
-No game version numbers are documented in the sources consulted.
+ScummVM's compatibility chart rates the Windows version "Good": it can be completed, possibly with minor issues[^ref-30].
 
 ### Technical Issues
 
-One Telltale-forum user reported that Norton thought the download was a threat and removed it[^ref-9]. The achievement system had a noted limitation where achievements and progress data were kept within manual saves—restoring an earlier save would lose achievement progress[^ref-2]. Some engine limitations prevented certain action sequences from being fully realized as intended[^ref-2].
+The official FAQ admits to a scoring bug: using the card on the trunk in the travel pod near the end gives 4 points instead of 5, so a perfect score requires using it on the lid[^ref-24]. One Telltale-forum user reported that Norton thought the download was a threat and removed it[^ref-9]. The achievement system had a noted limitation where achievements and progress data were kept within manual saves—restoring an earlier save would lose achievement progress[^ref-2]. Some engine limitations prevented certain action sequences from being fully realized as intended[^ref-2].
 
 Reviewers noted issues with the interface appearing unfinished, music loops being too short and recycling too quickly, and excessive reuse of music from previous Space Quest games[^ref-16].
 
@@ -192,15 +189,15 @@ The game has multiple endings based on the player's decisions[^ref-14]. Along wi
 
 ## Legacy
 
-### Sales and Commercial Impact
+### Coverage
 
-As a free fan game, Space Quest: Incinerations had no traditional sales figures. The Omnipedia reports it was featured on G4TV[^ref-7]; it also received coverage from gaming sites including Rock, Paper, Shotgun and Adventure Gamers[^ref-10][^ref-11]. Adventure Gamers covered it in its January 2012 "Following Freeware" column[^ref-4][^ref-11].
+The Omnipedia reports it was featured on G4TV[^ref-7]; it also received coverage from gaming sites including Rock, Paper, Shotgun and Adventure Gamers[^ref-10][^ref-11].
 
 The game's release alongside Vohaul Strikes Back and the SQ2 Remake gave Space Quest fans three substantial fan games within a short timeframe[^ref-7][^ref-10], arriving "over fifteen years after Sierra's last official Space Quest"[^ref-2].
 
-### Collections
+### Availability
 
-Space Quest: Incinerations was not included in any commercial collections due to its fan-made status. The game remains available as a free download from the Box of Mystery website[^ref-24].
+The game remains available as a free download from the Box of Mystery website[^ref-24].
 
 ### Fan Projects
 
@@ -212,16 +209,6 @@ The Space Quest Omnipedia wiki maintains documentation of these fan games while 
 
 - **Trophy Guide:** Written by Flashman85 (Nathaniel Hoover), version 1.00 updated January 19, 2015 on GameFAQs (Neoseeker lists it under January 20, 2015)[^ref-18][^ref-22]
 - **Video Walkthrough:** Created by MrWhitman, uploaded February 15, 2018, spanning 7 chapters[^ref-8]
-
-### Critical Perspective
-
-Adventure Gamers called it "one of the best fan made adventure games out there"[^ref-11]. It arrived before Mark Crowe and Scott Murphy, the original Two Guys from Andromeda, announced their own spiritual successor in March 2012[^ref-20].
-
-Rock, Paper, Shotgun singled out its scale and action[^ref-10], while GameCola criticized its unpolished interface, "unprofessional mishmash of 2D and 3D" and recycled music[^ref-16]. GameFAQs reviewer Menbailee wrote: "This game doesn't just rank among my favorite fan-produced games; it ranks among my favorite Space Quests"[^ref-2].
-
-Rock, Paper, Shotgun and GameCola both relayed an unsourced report that the game was designed so that its Space Quest elements could be removed in the event of a cease-and-desist[^ref-10][^ref-16].
-
-The Two Guys' crowd-funded successor, SpaceVenture, reached Steam Early Access in April 2025 and a full release in December 2025, and received negative reviews[^ref-20].
 
 ## Downloads
 
@@ -258,7 +245,6 @@ The game features the return of Beatrice Wankmeister, who appears in Space Quest
 - [[2008 - Quest for Glory II VGA Remake]]
 - [[2010 - The Silver Lining]]
 - [[2011 - King's Quest III Redux - To Heir is Human]]
-- [[2011 - Space Quest - Vohaul Strikes Back]]
 - [[2011 - Space Quest II VGA Remake]]
 - [[2021 - King's Quest IV Retold]]
 - [[2025 - SCP Sierra Conversion Project]]
@@ -267,7 +253,7 @@ The game features the return of Beatrice Wankmeister, who appears in Space Quest
 
 [^ref-1]: [Metacritic – Space Quest: Incinerations](https://www.metacritic.com/game/space-quest-incinerations/) – developer, publisher information
 [^ref-2]: [GameFAQs – User Review by Menbailee](https://gamefaqs.gamespot.com/pc/660661-space-quest-incinerations/reviews/149760) – 9.2/10 rating, Chris Ushko credit, release date, resolution, critical praise
-[^ref-3]: [AGD Interactive Forum – Release Announcement](http://www.agdinteractive.com/forum/viewtopic.php?t=15617) – six-year development, cinematics, music, 3D graphics, Datadog quotes
+[^ref-3]: [AGD Interactive Forum – Release Announcement](https://web.archive.org/web/20210710195216/http://www.agdinteractive.com/forum/viewtopic.php?t=15617) – posted by Chris Ushko, January 15, 2012 (Wayback Machine copy, 2021); six-year development, cinematics, music, 3D graphics, Datadog quotes
 [^ref-4]: [Adventure Gamers – Game Database](https://web.archive.org/web/20240222084405/https://adventuregamers.com/games/view/17400) – plot description, Following Freeware coverage (Feb 29, 2012)
 [^ref-5]: [MobyGames – Space Quest: Incinerations](https://www.mobygames.com/game/146101/space-quest-incinerations/) – platforms, engine, ratings, technical specs, timeline placement
 [^ref-6]: [GameFAQs – Game Page](https://gamefaqs.gamespot.com/pc/660661-space-quest-incinerations) – plot description, Doomtron character, government storyline
@@ -284,7 +270,6 @@ The game features the return of Beatrice Wankmeister, who appears in Space Quest
 [^ref-17]: [Wikipedia – Vohaul Strikes Back](https://en.wikipedia.org/wiki/Space_Quest:_Vohaul_Strikes_Back) – nine-year volunteer development, December 2011 release
 [^ref-18]: [GameFAQs – Trophy Guide by Flashman85](https://gamefaqs.gamespot.com/pc/660661-space-quest-incinerations/faqs/71038) – 899 points, trophies, floor licking, endings
 [^ref-19]: [Neoseeker – Trophy Walkthrough](https://www.neoseeker.com/space-quest-incinerations/faqs/1390548-walkthrough.html) – death count, garbage piles, trophy names, ending requirements
-[^ref-20]: [Wikipedia – Space Quest Series](https://en.wikipedia.org/wiki/Space_Quest) – Scott Murphy quote on fun death, SpaceVenture announcement, release and reception
 [^ref-21]: [TV Tropes – Space Quest: Incinerations](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SpaceQuestIncinerations) – ending descriptions, cameo references, Datadog alias
 [^ref-22]: [Neoseeker – FAQ Index](https://www.neoseeker.com/space-quest-incinerations/faqs/) – trophy guide date
 [^ref-24]: [Box of Mystery – Space Quest: Incinerations](https://boxofmystery.com/games/incinerations/) – official download (approx. 700 MB, PC/Mac/Linux), Brian Seligman Mac/Linux ports, tools FAQ
@@ -292,3 +277,5 @@ The game features the return of Beatrice Wankmeister, who appears in Space Quest
 [^ref-26]: [Internet Archive – Space Quest Incinerations](https://archive.org/details/space-quest-incinerations) – third-party upload of the Windows installer, added 2016-12-30
 [^ref-27]: [Box of Mystery – Incinerations (Wayback Machine copy, 2012)](https://web.archive.org/web/20120212191013/http://www.boxofmystery.com/games/incinerations/) – release post dated January 11 2012, "almost a decade in the making", "nearly 100 CG-rendered backgrounds", AGS engine
 [^ref-28]: [Space Quest Omnipedia – Beatrice Wankmeister](https://spacequest.fandom.com/wiki/Beatrice_Wankmeister) – Beatrice's role in Space Quest 5 and her future with Roger
+[^ref-29]: [AGS Wiki – AGS Awards 2012](https://www.adventuregamestudio.co.uk/wiki/AGS_Awards_2012) – winners and nominees by category
+[^ref-30]: [ScummVM Compatibility – Space Quest: Incinerations (ags:sqinc)](https://www.scummvm.org/compatibility/DEV/ags:sqinc/) – support level "Good", Windows
