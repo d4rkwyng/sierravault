@@ -10,7 +10,7 @@ series: Hero-U
 engine: Unity
 protagonist: Shawn O'Conner
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-30'
 composer: [Ryan Grogan]
 description: 'Hero-U: Rogue to Redemption is an epic fantasy adventure and role-playing
   game created by Lori Ann Cole and Corey Cole, the designers behind Sierra On-Line''s
@@ -19,7 +19,7 @@ tags: [2010s, adventure, coles, hero-u, rpg, sierra]
 ---
 # Hero-U: Rogue to Redemption
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -45,7 +45,7 @@ The game places players in the role of Shawn O'Conner, a young wannabe thief who
 
 The story begins with Shawn O'Conner, a would-be thief whose very first burglary attempt goes wrong[^ref-46]. When he is caught, rather than facing imprisonment, he receives an unusual sentence: attendance at Hero University, ostensibly to become a better citizen[^ref-9]. However, beneath this surface story lies a deeper mystery that Shawn must unravel over the course of his education. The school operates under the Latin motto "Per Lucem Tenabras Frangimus"[^ref-10].
 
-Hero University is no ordinary academy. It houses multiple schools training different types of heroes, though Shawn specifically enters the Rogues class—which operates undercover as Bard students to conceal their true nature[^ref-11]. The castle itself sits atop a labyrinth of abandoned wine cellars, stunning sea caves, creepy catacombs, and deadly dungeons, all of which Shawn must explore during his nighttime adventures[^ref-5]. As he navigates both the social hierarchy of the university and the physical dangers beneath it, Shawn encounters supernatural threats including ghosts who require his help—though communicating with them first requires crafting a special gris-gris charm with the cook's assistance[^ref-12].
+Hero University is no ordinary academy. It houses multiple schools training different types of heroes, though Shawn specifically enters the Rogues class—which operates undercover as Bard students to conceal their true nature[^ref-11]. The castle itself stands above disused wine cellars, sea caves, catacombs and dungeons, which Shawn can explore at night[^ref-5]. As he navigates both the social hierarchy of the university and the physical dangers beneath it, Shawn encounters supernatural threats including ghosts who require his help—though communicating with them first requires crafting a special gris-gris charm with the cook's assistance[^ref-12].
 
 Over the game's 50 days[^ref-24], Shawn strives to become "Rogue of the Year" while making friends and enemies among his fellow students, engaging in romance, and uncovering the secrets of his own hidden past[^ref-3]. The story changes based on how the player chooses to play; as Eurogamer described the 2012 pitch, players "must decide if you want to work towards becoming a rogue hero or a thief"[^ref-32]. Major storyline events include battling creatures that threaten the school, leading zombie pirates to defeat a kraken[^ref-14], and confronting the Wraith King, whom the game lets players face by combat or by a "pacifist" route[^ref-39]. The choices players make throughout shape not only the immediate story but were planned to carry forward into later games set at the university through a "save your decisions" system[^ref-9].
 
@@ -268,7 +268,7 @@ Hero-U was planned as the beginning of a series, with the Coles planning additio
 [^ref-1]: [Wikipedia – Hero-U: Rogue to Redemption](https://en.wikipedia.org/wiki/Hero-U%3A_Rogue_to_Redemption) – release dates, developers, engine, Metacritic score, development history
 [^ref-2]: [The Digital Antiquarian – The End of Sierra as We Knew It, Part 4: Chainsaw Monday](https://www.filfre.net/2025/05/the-end-of-sierra-as-we-knew-it-part-4-chainsaw-monday/) – Jimmy Maher, May 23, 2025; "Quest for Glory VI in all but name"
 [^ref-3]: [GOG.com – Hero-U: Rogue to Redemption](https://www.gog.com/en/game/herou_rogue_to_redemption) – game description (Rogue of the Year, hidden past), 4.4/5 user rating, release information
-[^ref-5]: [Marvin Games Walkthrough](https://marvingames.com/10564-hero-u-rogue-to-redemption-walkthrough-part-1-to-3/) – game locations, structure, combat details
+[^ref-5]: [Marvin Games Walkthrough (Wayback, February 9, 2025)](https://web.archive.org/web/20250209112016/https://marvingames.com/10564-hero-u-rogue-to-redemption-walkthrough-part-1-to-3/) – game locations, structure, combat details
 [^ref-6]: [Hero-U Official Website](https://www.hero-u.com/RtR/) – game description, genre flexibility
 [^ref-7]: [Gamedeveloper Postmortem](https://www.gamedeveloper.com/production/hero-u-rogue-to-redemption-postmortem) – Cidney Hamilton's postmortem: budget, 3D switch, scrapped stretch goals, pricing and sales
 [^ref-9]: [New York Post Interview (Archive.org)](https://web.archive.org/web/20130207163851/http://www.nypost.com/p/blogs/gamereport/interview_with_cori_cole_creator_fo3JcablCc214MdZhtEh1M) – Oct 16, 2012 interview: design philosophy, story setup, QfG VI/licensing, 2D tile-map plan, "save your decisions" plan
