@@ -290,6 +290,8 @@ Content is provided for educational and archival purposes. All trademarks belong
 
 This is an unofficial fan archive with no affiliation to rights holders.
 
+SierraVault is built with a combination of AI models, under d4rkwyng's direction, with quality checks and review before publishing.
+
 ---
 
 *Built with 🎮 by Sierra fans, for Sierra fans.*
