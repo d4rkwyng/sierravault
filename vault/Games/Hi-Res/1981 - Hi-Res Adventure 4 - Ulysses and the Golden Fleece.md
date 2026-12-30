@@ -10,13 +10,13 @@ series: Hi-Res Adventure
 engine: ADL
 protagonist: Ulysses
 sierra_lineage: Core Sierra
-last_updated: '2026-12-08'
+last_updated: '2026-12-30'
 description: 'Hi-Res Adventure #4: Ulysses and the Golden Fleece (1981) is a graphic adventure for the Apple II from On-Line Systems, in which Ulysses sets out to recover the Golden Fleece for his king.'
 tags: [1980s, adventure, hi-res-adventure, sierra]
 ---
 # Hi-Res Adventure #4: Ulysses and the Golden Fleece
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -81,6 +81,8 @@ Player None picked out examples of more logical puzzle design: sharpening a bran
 
 **PC Magazine** (20 March 1984) ran Phil Wiswell's "Greek And Egyptian Adventures" in its PC Arcade column, reviewing the IBM PC version alongside Infocom's Infidel. Wiswell found both games "well designed, challenging, and a lot of fun to play". He judged Ulysses' two-word parser limited next to Infidel's, calling that limit one of "the trade-offs for the gorgeous graphics". It scored Fun 5.0, Challenge 6.0 and Graphics/Sound 3.0 (sound not applicable), for a total of 14.0 on PC's scale of one to six per category[^ref-37][^ref-18].
 
+**The British Commodore 64 release** met a cooler reception. Zzap!64's "White Wizard" gave it 45% overall in December 1985, finding a vocabulary that was "virtually non-existent" and "endless disk accesses". The verdict was "too much time here has been spent on crummy graphics and too little on game design"[^ref-46]. Commodore User's John Ransley was kinder in February 1986, giving three stars for graphics, literary merit, intelligence and value and four for toughness. Ransley called the pictures "bright and brassy" and warned that saving a game reformatted the disk, wiping anything already on it[^ref-47].
+
 ### Modern Assessment
 
 Player None (2017) wrote that "as an adventure game, it actually feels a tad fairer than the previous entries in the series". The same review concluded that it "hasn't aged particularly well", citing its clunky parser[^ref-5]. A MobyGames user review of the Commodore 64 version praised the character art and the jungle scenes. It criticized the way the game snaps back to graphic mode whenever the scene changes, and called the Commodore 64 version "the third and final Hi-Res adventure for the Commodore 64"[^ref-6].
@@ -138,7 +140,7 @@ Softalk's May 1982 software directory listed the game as a "re-creation of the G
 | PC-88 | December 1983 | NEC PC-88 | Japanese release by StarCraft, Inc.[^ref-27] |
 | PC-98 | December 1983 | NEC PC-98 | Japanese release by StarCraft, Inc.[^ref-27] |
 | Commodore 64 | 1984 | C64 | US release by Sierra On-Line[^ref-27] |
-| Commodore 64 (UK) | 1985 | C64 | All American Adventures release[^ref-27] |
+| Commodore 64 (UK) | 1985 | C64 | Released on US Gold's All American Adventures label, £14.95 on disk[^ref-27][^ref-47] |
 | Atari re-release | 1986 | Atari 400/800 | Green Valley Publishing edition, £9.99[^ref-16] |
 
 **Package Variations:** Sierra Gamers documents two releases, an Orange Folder and a Black Box edition[^ref-10][^ref-26]. PixelatedArcade also lists the black Sierra packaging style[^ref-11].
@@ -160,7 +162,7 @@ The game's copy protection used a key disk[^ref-11]. Its two-word parser expects
 
 Ulysses was a bestseller for On-Line. In January 1982 Softalk noted that Ken Williams shared in each of the top three titles on the Adventure 5 list, with Ulysses a new entry at No. 2[^ref-32]. It slipped to No. 3 in February, reached No. 1 in March 1982, when it also returned to Softalk's Top Thirty, held No. 1 in April, and was No. 2 in May behind Time Zone[^ref-43][^ref-33][^ref-34][^ref-44].
 
-The game was later published by StarCraft, Inc. in Japan and by All American Adventures in the UK[^ref-27][^ref-21]. Green Valley Publishing released an Atari version as late as 1986, at £9.99[^ref-16].
+The game was later published by StarCraft, Inc. in Japan and on US Gold's All American Adventures label in the UK[^ref-27][^ref-47]. Green Valley Publishing released an Atari version as late as 1986, at £9.99[^ref-16].
 
 ### Collections
 
@@ -246,3 +248,5 @@ The game is also documented on Wikipedia[^ref-18], PixelatedArcade[^ref-21] and 
 [^ref-43]: [Softalk, February 1982 (Internet Archive)](https://archive.org/details/softalkv2n06feb1982) – Adventure 5 list: No. 3 (No. 2 last month), behind Cranston Manor and The Wizard and the Princess
 [^ref-44]: [Softalk, May 1982 (Internet Archive)](https://archive.org/details/softalkv2n09may1982) – Adventure 5 list: No. 2 (No. 1 last month), behind Time Zone
 [^ref-45]: [ScummVM – NEWS.md](https://github.com/scummvm/scummvm/blob/master/NEWS.md) – 2026.1.0 (2026-01-31), ADL: "Added Text-to-Speech support."
+[^ref-46]: [Zzap!64 #8 (December 1985), p. 107, Internet Archive](https://archive.org/details/ZZap64Issue0081985Dec) – Commodore 64 review: atmosphere 60%, interaction 42%, lasting interest 60%, value 38%, overall 45%
+[^ref-47]: [Commodore User #29 (February 1986), pp. 58-59, Internet Archive](https://archive.org/details/Commodore_User_Magazine_Issue_029) – John Ransley review: "now available in the UK on US Gold's All American Adventures label", £14.95 disk
