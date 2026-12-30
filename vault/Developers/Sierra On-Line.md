@@ -6,15 +6,15 @@ defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 notable_games: ["King's Quest", "Space Quest", "Leisure Suit Larry"]
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
-Sierra On-Line was founded in 1979 by Ken and Roberta Williams as On-Line Systems. It is known for pioneering the graphic adventure genre, starting with Mystery House (1980), the first such game.[^ref-9][^ref-7] Its adventure series included King's Quest, Space Quest, Police Quest, Gabriel Knight, Leisure Suit Larry and Quest for Glory, and it was the original publisher of Valve's Half-Life.[^ref-9] Ken Williams, a former compiler programmer, said his background led him "to look at building a game from the perspective of building tools for game creation, including an engine".[^ref-1] Sierra's adventures ran on its own interpreters: AGI from King's Quest (1984) and SCI from 1988.[^ref-9]
+Sierra On-Line was founded in 1979 by Ken and Roberta Williams as On-Line Systems. It is known for pioneering the graphic adventure genre, starting with Mystery House (1980), which Wikipedia and Gale both call the first computer adventure game with graphics.[^ref-9][^ref-7] Its adventure series included King's Quest, Space Quest, Police Quest, Gabriel Knight, Leisure Suit Larry and Quest for Glory, and it was the original publisher of Valve's Half-Life.[^ref-9] Ken Williams, a former compiler programmer, said his background led him "to look at building a game from the perspective of building tools for game creation, including an engine".[^ref-1] Sierra's adventures ran on its own interpreters: AGI from King's Quest (1984) and SCI from 1988.[^ref-9]
 
 Sierra was independent for seventeen years. CUC International bought it in 1996, and it then passed through Cendant, Havas and Vivendi. In 2008, after Vivendi Games merged with Activision, Sierra was shut down. Activision revived the name as a publishing label in 2014.[^ref-9][^ref-41][^ref-10]
 
@@ -22,27 +22,27 @@ Sierra was independent for seventeen years. CUC International bought it in 1996,
 
 ### Founding and Early Years
 
-Ken Williams, a Los Angeles programmer, and his wife Roberta founded the company as On-Line Systems in 1979, in Simi Valley, California.[^ref-9][^ref-7] Ken had come across text adventures on a remote mainframe. Roberta was soon "hooked on an early text-only, interactive game called Colossal Cave" and wanted to add graphics to the form.[^ref-7] She wrote Mystery House, and Ken wrote the code. Released by mail order in May 1980, it was the first computer adventure game to have graphics.[^ref-7][^ref-9] Roberta "stuffed disks into ziplock bags along with an instruction sheet run off at a copy shop."[^ref-15] Gale's company history gives more than 3,000 copies in the first six months.[^ref-7] Ken Williams recalled in 1995: "Our goal was to sell 10,000 copies. ... We wound up selling a LOT more than 10,000 copies."[^ref-57]
+Ken Williams, a Los Angeles programmer, and his wife Roberta founded the company as On-Line Systems in 1979, in Simi Valley, California.[^ref-9][^ref-7] Some accounts give 1980 instead, including one in Sierra's own magazine.[^ref-10][^ref-50] Ken had come across text adventures on a remote mainframe. Roberta was soon "hooked on an early text-only, interactive game called Colossal Cave" and wanted to add graphics to the form.[^ref-7] She wrote Mystery House, Ken wrote the code, and it was released by mail order in May 1980.[^ref-7][^ref-9] Roberta "stuffed disks into ziplock bags along with an instruction sheet run off at a copy shop."[^ref-15] Gale's company history gives more than 3,000 copies in the first six months.[^ref-7] Ken Williams recalled in 1995: "Our goal was to sell 10,000 copies. ... We wound up selling a LOT more than 10,000 copies."[^ref-57]
 
-More Hi-Res Adventures followed. The Wizard and the Princess sold more than 60,000 copies and offered color graphics.[^ref-7] Time Zone (1982) shipped on six double-sided floppy disks.[^ref-46] *Softalk*'s September 1980 issue reported that the company had moved from Simi to Coarsegold, near Yosemite, and Ken Williams recalled the move as done by August.[^ref-70][^ref-57] HistoryLink dates the family's move to October and says they opened the company's first official headquarters in nearby Oakhurst on December 1, 1980;[^ref-63] Gale also places the company in Oakhurst that year.[^ref-7] It was renamed Sierra On-Line in 1982, after the nearby Sierra Nevada.[^ref-9][^ref-10] In 1983, at investors' urging, Sierra began making cartridges for early Atari game machines. Gale calls the result a "disaster" that forced Sierra to cut its staff from 120 to 30.[^ref-7]
+More Hi-Res Adventures followed. The Wizard and the Princess sold more than 60,000 copies and offered color graphics.[^ref-7] Time Zone (1982) shipped on six double-sided floppy disks.[^ref-46] *Softalk*'s September 1980 issue reported that the company had moved from Simi to Coarsegold, near Yosemite, and Ken Williams recalled the move as done by August.[^ref-70][^ref-57] Sources disagree on when it reached nearby Oakhurst. HistoryLink says a first headquarters opened there on December 1, 1980, and a new building in 1983.[^ref-63] A timeline in Sierra's own magazine puts the headquarters move from Coarsegold to Oakhurst in 1983.[^ref-50] It was renamed Sierra On-Line in 1982, after the nearby Sierra Nevada.[^ref-9][^ref-10] In 1983, at investors' urging, Sierra began making cartridges for early Atari game machines. Gale calls the result a "disaster" that forced Sierra to cut its staff from 120 to 30.[^ref-7]
 
 ### The Golden Age of Adventure Games
 
 In 1983, IBM asked Sierra to make a game for its new PCjr and offered to fund development and marketing. For that game Sierra built the Adventure Game Interpreter (AGI), and King's Quest: Quest for the Crown came out in mid-1984.[^ref-9] Roberta Williams designed every King's Quest game until the series' 2015 reboot.[^ref-45]
 
-While finishing The Black Cauldron, art director Mark Crowe and programmer Scott Murphy pitched an adventure of their own.[^ref-53] Space Quest: The Sarien Encounter followed in October 1986.[^ref-9] The pair called themselves the "Two Guys from Andromeda".[^ref-44] The six Space Quest games (1986–1995) follow the janitor Roger Wilco; the pair made the first four together, and Crowe continued the series with Space Quest 5 at Dynamix.[^ref-44][^ref-53] Former police officer Jim Walls designed the first three Police Quest games.[^ref-49][^ref-3]
+While working on The Black Cauldron, art director Mark Crowe began thinking about making a game of his own and approached programmer Scott Murphy.[^ref-53] Space Quest: The Sarien Encounter followed in October 1986.[^ref-9] The pair called themselves the "Two Guys from Andromeda".[^ref-44] The six Space Quest games (1986–1995) follow the janitor Roger Wilco; the pair made the first four together, and Crowe continued the series with Space Quest 5 at Dynamix.[^ref-44][^ref-53] Former police officer Jim Walls designed the first three Police Quest games.[^ref-49][^ref-3]
 
-Ken Williams asked Al Lowe to write a modern version of Chuck Benton's 1981 Softporn Adventure. The result, Leisure Suit Larry in the Land of the Lounge Lizards, won the Software Publishers Association's Best Adventure Game award for 1987.[^ref-9][^ref-47] By 1995 the Larry series had sold more than one million copies.[^ref-7] Corey and Lori Ann Cole created Quest for Glory, an adventure/role-playing hybrid first released in 1989. The series was first called Hero's Quest, but Sierra had not trademarked the name, and Milton Bradley's trademark on an electronic version of its unrelated HeroQuest board game forced a change.[^ref-48][^ref-9]
+Ken Williams asked Al Lowe to write a modern version of Chuck Benton's 1981 Softporn Adventure. The result, Leisure Suit Larry in the Land of the Lounge Lizards, won the Software Publishers Association's Best Adventure Game award for 1987.[^ref-9][^ref-47] Guinness World Records says it sold 2,000 copies in its first month and 250,000 in its first year.[^ref-65] By 1995 the Larry series had sold more than one million copies.[^ref-7] Corey and Lori Ann Cole created Quest for Glory, an adventure/role-playing hybrid first released in 1989. The series was first called Hero's Quest, but Sierra had not trademarked the name, and Milton Bradley's trademark on an electronic version of its unrelated HeroQuest board game forced a change.[^ref-48][^ref-9]
 
 ### Technological Innovation and Expansion
 
-In 1988 the Sierra Creative Interpreter (SCI) replaced AGI, starting with King's Quest IV. That game was released under both engines.[^ref-9] According to Gale, Sierra developed SCI "to allow artists and musicians to contribute without being mired in programming details."[^ref-7] Sierra went public in October 1988, according to its own Sierra News Magazine;[^ref-50] Gale and Wikipedia date the IPO to 1989.[^ref-7][^ref-9] Wikipedia's Sierra Entertainment article calls King's Quest V (1990) Sierra's first game to sell more than 500,000 copies, but gives no source for the figure; the Software Publishers Association certified it at over 250,000 units by early 1993.[^ref-9]
+In 1988 the Sierra Creative Interpreter (SCI) replaced AGI, starting with King's Quest IV. That game was released under both engines.[^ref-9] According to Gale, Sierra developed SCI "to allow artists and musicians to contribute without being mired in programming details."[^ref-7] Sierra went public in October 1988, according to its own Sierra News Magazine;[^ref-50] Gale and Wikipedia date the IPO to 1989.[^ref-7][^ref-9] Wikipedia's Sierra Entertainment article calls King's Quest V (1990) Sierra's first game to sell more than 500,000 copies, but gives no source for the figure.[^ref-9] Sierra claimed 300,000 by early 1992, and by February 1993 the Software Publishers Association had certified more than 250,000.[^ref-71] Sierra put sales of the whole King's Quest series at more than 3.8 million by the end of March 1996.[^ref-45]
 
-Sierra grew by acquisition. On March 27, 1990, Sierra announced its intent to acquire Dynamix of Eugene, Oregon,[^ref-50] a flight-simulation specialist founded in 1984 by Jeff Tunnell and Damon Slye.[^ref-7] On July 6, 1992, it acquired the educational developer Bright Star Technology for an initial $1,000,000 plus $87,000 in transaction costs.[^ref-7][^ref-62] In August 1993 Sierra began moving its corporate headquarters to Bellevue, near Seattle; the move ran into 1994, and game development stayed in the Oakhurst area.[^ref-58][^ref-59][^ref-60] Gale says Ken Williams found it hard to convince senior executives to move to rural Oakhurst. On October 29, 1993, Sierra bought the Paris-based Coktel Vision for an initial price of about $5,332,000.[^ref-7][^ref-61] In 1995 it bought Impressions Software, Papyrus Design Group and SubLogic, along with several home-productivity developers.[^ref-7] Sierra merged with Impressions' parent, Software Inspiration Ltd., on June 20, 1995, in exchange for 730,352 shares of Sierra stock, and with Papyrus on November 30, 1995, for 1,169,404 shares.[^ref-61]
+Sierra grew by acquisition. On March 27, 1990, Sierra announced its intent to acquire Dynamix of Eugene, Oregon,[^ref-50] a flight-simulation specialist founded in 1984 by Jeff Tunnell and Damon Slye.[^ref-7] On July 6, 1992, it acquired the educational developer Bright Star Technology for an initial $1,000,000.[^ref-7][^ref-62] In August 1993 Sierra began moving its corporate headquarters to Bellevue, near Seattle; the move ran into 1994, and game development stayed in the Oakhurst area.[^ref-58][^ref-59][^ref-60] Gale says Ken Williams found it hard to convince senior executives to move to rural Oakhurst. On October 29, 1993, Sierra bought the Paris-based Coktel Vision for an initial price of about $5,332,000.[^ref-7][^ref-61] In 1995 it bought Impressions Software, Papyrus Design Group and SubLogic, along with several home-productivity developers.[^ref-7] The Impressions deal closed on June 20, 1995, and the Papyrus deal on November 30.[^ref-61]
 
 ### Multimedia and the CD-ROM Era
 
-Gale says CD-ROM titles made up 36 percent of Sierra's game sales in 1994 and 65 percent in 1995.[^ref-7] Roberta Williams designed Phantasmagoria (1995), a live-action horror adventure released on seven CD-ROMs.[^ref-7][^ref-42] Wikipedia says more than 200 people worked on it. It was budgeted at $800,000 but cost $4.5 million.[^ref-42] CompUSA declined to stock it.[^ref-42][^ref-7] Wikipedia says it ultimately sold more than one million copies, Sierra's first to reach that mark,[^ref-42] but the only contemporary figure is Sierra's own: its 10-K for the fiscal year ending March 31, 1996, reported "more than 600,000 copies" sold by then.[^ref-61]
+Gale says CD-ROM titles made up 36 percent of Sierra's game sales in 1994 and 65 percent in 1995.[^ref-7] Roberta Williams designed Phantasmagoria (1995), a live-action horror adventure released on seven CD-ROMs.[^ref-7][^ref-42] Wikipedia says more than 200 people worked on it. It was budgeted at $800,000 but cost $4.5 million.[^ref-42] CompUSA declined to stock it.[^ref-42][^ref-7] Sierra reported more than 600,000 copies sold in its annual report for the year ending March 31, 1996.[^ref-61] Roberta Williams later said it passed a million in under a year, and Wikipedia calls it Sierra's first game to reach that mark.[^ref-68][^ref-42]
 
 ### Corporate Changes and Decline
 
@@ -50,13 +50,13 @@ On February 19, 1996, Sierra signed a merger agreement to be acquired by CUC Int
 
 ### Chainsaw Monday
 
-On Monday, February 22, 1999, Oakhurst staff arrived to find notices on the doors announcing a 10:00 all-hands meeting. They could not get into their email, and Pinkerton Security personnel were on the property.[^ref-39] In the building's central common room, they were told that the Oakhurst office was closing.[^ref-39] Management read out the names of the third of Oakhurst employees who would be offered relocation to Bellevue. Meanwhile Pinkerton staff changed the building's security codes. Those laid off had until noon to clear their desks.[^ref-39] Former employee Eric Lengyel, whose corrections the Digital Antiquarian added after the article was first published, recalled in an April 8, 2026 comment on the article: "There were no envelopes handed out. A list of names was read aloud at the front of the room."[^ref-39]
+On Monday, February 22, 1999, Oakhurst staff arrived to find notices on the doors announcing a 10:00 all-hands meeting. They could not get into their email, and Pinkerton Security personnel were on the property.[^ref-39] In the building's central common room, they were told that the Oakhurst office was closing.[^ref-39] Management read out the names of the third of Oakhurst employees who would be offered relocation to Bellevue. Meanwhile Pinkerton staff changed the building's security codes. Those laid off had until noon to clear their desks.[^ref-39]
 
 Scott Murphy, a Space Quest designer, coined the name "Chainsaw Monday".[^ref-39] Wikipedia puts the total job losses across Sierra at about 250.[^ref-9] Oakhurst had three major projects in development: a *Babylon 5* space simulator, a Middle-earth MMORPG, and an Unreal-engine shooter made with a former Navy SEAL commander. The first two moved to Bellevue and the shooter was cancelled. The two survivors were cancelled six months later.[^ref-39] The Digital Antiquarian sums up the outcome: "The emerging new business model for Sierra was that of a publisher and distributor of games only, not an active developer of them."[^ref-39]
 
 ### Final Years
 
-Sierra kept publishing other studios' games, including Relic Entertainment's Homeworld in September 1999.[^ref-9] Havas became Vivendi Universal Publishing after the 2000 Vivendi–Seagram merger. Gale dates the rename to early 2001.[^ref-9][^ref-7] In August 2001[^ref-9] Sierra closed its Dynamix studio in Eugene, Oregon, with layoffs of 97 Dynamix employees.[^ref-64] Sierra's August 14, 2001 announcement also eliminated another 148 positions at its Bellevue office.[^ref-69][^ref-9] On February 19, 2002, Sierra On-Line announced its name change to Sierra Entertainment.[^ref-9] In May 2004 Vivendi shut Impressions and Papyrus.[^ref-67] By June 2004 it had closed the Bellevue office, and in August 2004 Sierra was formally disestablished as a company and re-formed as a division.[^ref-9]
+Sierra kept publishing other studios' games, including Relic Entertainment's Homeworld in September 1999.[^ref-9] Havas became Vivendi Universal Publishing after the 2000 Vivendi–Seagram merger. Gale dates the rename to early 2001.[^ref-9][^ref-7] In August 2001[^ref-9] Sierra closed its Dynamix studio in Eugene, Oregon, with layoffs of 97 Dynamix employees.[^ref-64] Sierra's August 14, 2001 announcement also eliminated another 148 positions at its Bellevue office.[^ref-69][^ref-9] On February 19, 2002, Sierra On-Line announced its name change to Sierra Entertainment.[^ref-9] In May 2004 Vivendi shut Impressions and Papyrus.[^ref-67] On June 21 it told staff in Bellevue that their office would close within two months; CNN/Money put the job losses across Vivendi's games division at 350.[^ref-67] In August 2004 Sierra was formally disestablished as a company and re-formed as a division.[^ref-9]
 
 Vivendi Games merged with Activision to form Activision Blizzard on July 9, 2008.[^ref-51] Sierra was shut down later that year.[^ref-9]
 
@@ -64,21 +64,21 @@ Vivendi Games merged with Activision to form Activision Blizzard on July 9, 2008
 
 On August 7, 2014, Sierra's website was updated with a new logo and a promise of more news at Gamescom 2014. Activision presented the revived Sierra as a label for re-releases, re-imagined franchises and indie games.[^ref-9][^ref-10] Its first two announced games were Geometry Wars 3: Dimensions and a new King's Quest.[^ref-9][^ref-10] The Odd Gentlemen developed King's Quest as an episodic "re-imagining" released from 2015 to 2016.[^ref-45]
 
-## Corporate Names and Divisions
+Activision sold the sierra.com address to the retailer TJX in August 2018.[^ref-9] The Sierra name passed to Microsoft when it bought Activision Blizzard.[^ref-9] The Xbox store still sells a bundle of the revived label's games, listed as published by Sierra.[^ref-72]
 
-Sierra operated under several corporate names and set up a number of internal divisions. These help explain how games from different eras are credited.[^ref-9]
+## Corporate Names and Divisions
 
 ### Corporate Name Evolution
 
 | Period | Name | Notes |
 |--------|------|-------|
-| 1979–1982 | **On-Line Systems** | Original name, founded in Simi Valley, California |
-| 1982–2002 | **Sierra On-Line** | Renamed after relocating to Oakhurst; named after Sierra Nevada mountains |
-| 2002–2008 | **Sierra Entertainment** | Final corporate name under Vivendi ownership |
+| 1979–1982 | **On-Line Systems** | Original name, in Simi Valley, California[^ref-9] |
+| 1982–2002 | **Sierra On-Line** | Named after the nearby Sierra Nevada[^ref-9] |
+| 2002–2008 | **Sierra Entertainment** | A company until August 2004, then a division of its parent[^ref-9] |
 
 ### Internal Divisions (1998)
 
-In 1998, while Sierra was part of Cendant Software, Wikipedia lists a split into five sub-brands and divisions:[^ref-9]
+Wikipedia lists five divisions set up in 1998, when Sierra was part of Cendant Software:[^ref-9]
 
 - **Sierra Studios** — General publishing division based at Sierra Northwest/Bellevue, including PyroTechnix and [[Impressions Games]]
 - **Sierra FX** — Adventure games and online multiplayer, based at the original Oakhurst headquarters (publicly known as Yosemite Entertainment)
@@ -93,148 +93,181 @@ Gale's company history describes four brands instead (Sierra Attractions, Sierra
 - **Sierra Northwest** — Bellevue, Washington. Sierra began moving its headquarters to Bellevue in August 1993, and the move continued into 1994.[^ref-58][^ref-60]
 - **Yosemite Entertainment** — The original Oakhurst, California location, operated as a named division from 1998 until closure in February 1999[^ref-9]
 
-Games from this era may be credited to these division names in historical records. The Games list below links each title's own page. Titles developed by other studios and published by Sierra are marked with their developer.
-
 ## Notable Games
 
-### King's Quest Series (1984-1998)
-
-Roberta Williams designed the King's Quest games, which follow the royal family of the Kingdom of Daventry, from Quest for the Crown (1984) to Mask of Eternity (1998). The Odd Gentlemen's King's Quest (2015–2016) re-imagined the series.[^ref-45] Wikipedia credits the series as "primarily responsible for building the reputation of Sierra."[^ref-45]
-
-### Space Quest Series (1986-1995)
-
-Mark Crowe and Scott Murphy created Space Quest, six comic science-fiction adventures that follow the janitor Roger Wilco. The games parody science fiction such as *Star Wars* and *Star Trek*.[^ref-44]
-
-### Phantasmagoria (1995)
-
-Roberta Williams' live-action horror adventure was "by far the largest project ever undertaken by Sierra."[^ref-9] Retailers declined to stock it, and religious organizations and politicians condemned it. Wikipedia credits it as Sierra's first game to sell more than a million copies,[^ref-42] and Roberta Williams later recalled that it "sold more than a million copies in less than a year";[^ref-68] Sierra's own 10-K reported "more than 600,000 copies" sold by March 1996.[^ref-61]
-
-### Leisure Suit Larry Series (1987-1996)
-
-Al Lowe created Leisure Suit Larry, which draws on Chuck Benton's text adventure Softporn Adventure.[^ref-47] Guinness World Records calls the first game, Leisure Suit Larry in the Land of the Lounge Lizards (1987), the biggest sleeper hit in adventure gaming history: it sold 2,000 copies in its first month and 250,000 over its first year.[^ref-65] Lowe's Sierra biography says the series "spawned a new computer gaming genre of 'adult' titles".[^ref-66] The Software Publishers Association named the first game Best Adventure Game of 1987,[^ref-9] and by 1995 the series had sold more than one million copies.[^ref-7]
+- **[[King's Quest Series|King's Quest]]** (1984–1998): Roberta Williams' adventures about the royal family of Daventry.[^ref-45]
+- **[[Space Quest Series|Space Quest]]** (1986–1995): six comic science-fiction adventures about the janitor Roger Wilco.[^ref-44]
+- **[[Leisure Suit Larry Series|Leisure Suit Larry]]** (1987–1996): Al Lowe's adult comedies, which drew on Softporn Adventure.[^ref-47]
+- **[[Police Quest Series|Police Quest]]** (from 1987): police procedurals begun by former officer Jim Walls.[^ref-49]
+- **[[Quest for Glory Series|Quest for Glory]]** (from 1989): Corey and Lori Ann Cole's mix of adventure and role-playing.[^ref-48]
+- **[[Gabriel Knight Series|Gabriel Knight]]** (from 1993): supernatural mysteries created by Jane Jensen.[^ref-3]
+- **[[1995 - Phantasmagoria|Phantasmagoria]]** (1995): a live-action horror adventure that some retailers refused to stock.[^ref-42]
 
 ## Key People
 
-[[Ken Williams]] was Sierra's chairman and CEO from 1979 until the July 1996 sale to CUC International, and stayed on to guide its strategic direction until November 1997.[^ref-54][^ref-55][^ref-43] He approached games as tool-building, including engines, and said: "I was an unusual CEO, in that I had the engineering skills to be able to hold the respect of the engineers who worked for Sierra".[^ref-1] [[Roberta Williams]] designed Mystery House, the King's Quest series and Phantasmagoria.[^ref-7][^ref-45][^ref-42] Michael Brochu, hired as chief financial officer in 1994, became president and chief operating officer in October 1995.[^ref-54]
+[[Ken Williams]] was Sierra's chairman and CEO from 1979 until the July 1996 sale to CUC International, and stayed on to guide its strategic direction until November 1997.[^ref-54][^ref-55][^ref-43] In a later interview Ken said: "I was an unusual CEO, in that I had the engineering skills to be able to hold the respect of the engineers who worked for Sierra".[^ref-1] [[Roberta Williams]] designed Mystery House, the King's Quest series and Phantasmagoria.[^ref-7][^ref-45][^ref-42] Michael Brochu, hired as chief financial officer in 1994, became president and chief operating officer in October 1995.[^ref-54]
 
 Other key figures included [[Al Lowe]], creator of Leisure Suit Larry;[^ref-47] [[Jim Walls]], designer of the first three Police Quest games;[^ref-49] [[Corey Cole|Corey]] and [[Lori Ann Cole]], creators of Quest for Glory;[^ref-48] [[Jane Jensen]], who worked with Roberta Williams on King's Quest VI's story and then created Gabriel Knight;[^ref-3] and [[Mark Crowe]] and [[Scott Murphy]], the "Two Guys from Andromeda" behind Space Quest.[^ref-44]
 
 ## Legacy
 
-The Digital Antiquarian notes that after 1999, "surprisingly few of the prominent names who had built Sierra's original brand ... continued to work in the industry."[^ref-39] Some came back for crowdfunded and independent projects. In 2012 Mark Crowe and Scott Murphy reunited as Two Guys from Andromeda to make an original space adventure. Their game, SpaceVenture, narrowly met its Kickstarter funding goal on June 12, 2012.[^ref-44]
+The Digital Antiquarian notes that after 1999, "surprisingly few of the prominent names who had built Sierra's original brand ... continued to work in the industry."[^ref-39] Mark Crowe and Scott Murphy reunited in 2012 to make a new space adventure, [[2022 - SpaceVenture|SpaceVenture]]. It narrowly met its Kickstarter goal that June. Backers received it in 2022, after long delays. It reached Steam in early access on April 1, 2025, where reviewers found it buggy and unfinished, and had its full release that December.[^ref-44]
 
 ## Games
 
+Released games made by Sierra's own teams. Games it only published are on the [[Publishers/Sierra On-Line|publisher page]].
+
+- **1980** — [[1980 - Hi-Res Adventure 0 - Mission Asteroid|Hi-Res Adventure 0: Mission Asteroid]] — Genre: Adventure
 - **1980** — [[1980 - Hi-Res Adventure 1 - Mystery House|Hi-Res Adventure 1: Mystery House]] — Genre: Adventure
 - **1980** — [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|Hi-Res Adventure 2: The Wizard and the Princess]] — Genre: Adventure
 - **1980** — [[1980 - Hi-Res Football|Hi-Res Football]] — Genre: Sports
-- **1981** — [[1981 - Hi-Res Soccer|Hi-Res Soccer]] — Genre: Sports
-- **1981** — [[1981 - Crossfire|Crossfire]] — Genre: Arcade
-- **1981** — [[1981 - Jawbreaker|Jawbreaker]] — Genre: Arcade
-- **1981** — [[1981 - Pegasus II|Pegasus II]] — Genre: Arcade
-- **1981** — [[1981 - Threshold|Threshold]] — Genre: Arcade
+- **1981** — [[1981 - Crossfire|Crossfire]] — Genre: Shooter
+- **1981** — [[1981 - Hi-Res Adventure 3 - Cranston Manor|Hi-Res Adventure 3: Cranston Manor]] — Genre: Adventure
 - **1981** — [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece|Hi-Res Adventure 4: Ulysses and the Golden Fleece]] — Genre: Adventure
-- **1982** — [[1982 - Cannonball Blitz|Cannonball Blitz]] — Genre: Arcade
-- **1982** — [[1982 - Creepy Corridors|Creepy Corridors]] — Genre: Arcade
+- **1981** — [[1981 - Hi-Res Soccer|Hi-Res Soccer]] — Genre: Sports
+- **1981** — [[1981 - Jawbreaker|Jawbreaker]] — Genre: Action
+- **1981** — [[1981 - Pegasus II|Pegasus II]] — Genre: Shooter
+- **1981** — [[1981 - Threshold|Threshold]] — Genre: Shooter
 - **1982** — [[1982 - Adventure in Serenia|Adventure in Serenia]] — Genre: Adventure
+- **1982** — [[1982 - Cannonball Blitz|Cannonball Blitz]] — Genre: Action Platformer
+- **1982** — [[1982 - Creepy Corridors|Creepy Corridors]] — Genre: Arcade
 - **1982** — [[1982 - Hi-Res Adventure 5 - Time Zone|Hi-Res Adventure 5: Time Zone]] — Genre: Adventure
+- **1982** — [[1982 - Jawbreaker II|Jawbreaker II]] — Genre: Arcade
+- **1982** — [[1982 - Lunar Leeper|Lunar Leeper]] — Genre: Shooter
+- **1982** — [[1982 - Marauder|Marauder]] — Genre: Shooter
+- **1982** — [[1982 - Mouskattack|Mouskattack]] — Genre: Action
+- **1983** — [[1983 - Apple Cider Spider|Apple Cider Spider]] — Genre: Action Platformer
 - **1983** — [[1983 - Hi-Res Adventure 6 - The Dark Crystal|Hi-Res Adventure 6: The Dark Crystal]] — Genre: Adventure
-- **1983** — [[1983 - Learning with Leeper|Learning with Leeper]] — Genre: Education
-- **1983** — [[1983 - Mr. Cool|Mr. Cool]] — Genre: Arcade
-- **1983** — [[1983 - Oils Well|Oils Well]] — Genre: Arcade
-- **1983** — [[1983 - Sammy Lightfoot|Sammy Lightfoot]] — Genre: Arcade
+- **1983** — [[1983 - Learning with Leeper|Learning with Leeper]] — Genre: Educational
+- **1983** — [[1983 - Mine Shaft|Mine Shaft]] — Genre: Arcade
+- **1983** — [[1983 - Mr. Cool|Mr. Cool]] — Genre: Action Platformer
+- **1983** — [[1983 - Oils Well|Oil's Well]] — Genre: Arcade
+- **1983** — [[1983 - Sammy Lightfoot|Sammy Lightfoot]] — Genre: Platformer
+- **1983** — [[1983 - Ultima - Escape from Mt. Drash|Ultima: Escape from Mt. Drash]] — Genre: RPG
+- **1983** — [[1983 - WallWar|WallWar]] — Genre: Arcade
+- **1984** — [[1984 - Donald Duck's Playground|Donald Duck's Playground]] — Genre: Educational
+- **1984** — [[1984 - Gelfling Adventure|Gelfling Adventure]] — Genre: Adventure
 - **1984** — [[1984 - King's Quest - Quest for the Crown|King's Quest: Quest for the Crown]] — Genre: Adventure
+- **1984** — [[1984 - Learning with FuzzyWOMP|Learning with FuzzyWOMP]] — Genre: Educational
+- **1984** — [[1984 - Mickey's Space Adventure|Mickey's Space Adventure]] — Genre: Educational
+- **1984** — [[1984 - Winnie the Pooh in the Hundred Acre Wood|Winnie the Pooh in the Hundred Acre Wood]] — Genre: Adventure
 - **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II: Romancing the Throne]] — Genre: Adventure
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III: To Heir Is Human]] — Genre: Adventure
 - **1986** — [[1986 - Space Quest - The Sarien Encounter|Space Quest: The Sarien Encounter]] — Genre: Adventure
 - **1986** — [[1986 - The Black Cauldron|The Black Cauldron]] — Genre: Adventure
 - **1987** — [[1987 - 3-D Helicopter Simulator|3-D Helicopter Simulator]] — Genre: Simulation
 - **1987** — [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry in the Land of the Lounge Lizards]] — Genre: Adventure
-- **1987** — [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] — Genre: Adventure
+- **1987** — [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] — Genre: Educational
 - **1987** — [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest: In Pursuit of the Death Angel]] — Genre: Adventure
 - **1987** — [[1987 - Space Quest II - Vohaul's Revenge|Space Quest II: Vohaul's Revenge]] — Genre: Adventure
-- **1988** — [[1988 - Gold Rush|Gold Rush]] — Genre: Adventure
+- **1988** — [[1988 - Gold Rush|Gold Rush!]] — Genre: Adventure
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Genre: Adventure
 - **1988** — [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)]] — Genre: Adventure
 - **1988** — [[1988 - Police Quest II - The Vengeance|Police Quest II: The Vengeance]] — Genre: Adventure
-- **1989** — [[1989 - Hoyle Official Book of Games - Volume 1|Hoyle Official Book of Games: Volume 1]] — Genre: Card/Board Games
+- **1989** — [[1989 - Hoyle Official Book of Games - Volume 1|Hoyle Official Book of Games: Volume 1]] — Genre: Card Game
 - **1989** — [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals|Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals]] — Genre: Adventure
-- **1989** — [[1989 - Quest for Glory I - So You Want to Be a Hero|Quest for Glory I: So You Want to Be a Hero]] — Genre: Adventure/RPG
+- **1989** — [[1989 - Quest for Glory I - So You Want to Be a Hero|Quest for Glory I: So You Want to Be a Hero]] — Genre: Adventure RPG
 - **1989** — [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III: The Pirates of Pestulon]] — Genre: Adventure
 - **1989** — [[1989 - The Colonel's Bequest|The Colonel's Bequest]] — Genre: Adventure
-- **1990** — [[1990 - Hoyle Official Book of Games - Volume 2|Hoyle Official Book of Games: Volume 2]] — Genre: Card/Board Games
+- **1990** — [[1990 - Codename - Iceman|Codename: ICEMAN]] — Genre: Adventure
 - **1990** — [[1990 - Conquests of Camelot - The Search for the Grail|Conquests of Camelot: The Search for the Grail]] — Genre: Adventure
-- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder]] — Genre: Adventure
-- **1990** — [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose (SCI Remake)]] — Genre: Adventure
-- **1990** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II: Trial by Fire]] — Genre: Adventure/RPG
-- **1990** — [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|Roberta Williams' King's Quest I: Quest for the Crown]] — Genre: Adventure
+- **1990** — [[1990 - Hoyle Official Book of Games - Volume 2|Hoyle Official Book of Games: Volume 2]] — Genre: Card Game
 - **1990** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] — Genre: Simulation
-- **1991** — [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Official Book of Games: Volume 3]] — Genre: Card/Board Games
-- **1991** — [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]] — Genre: Puzzle/Education
+- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder]] — Genre: Adventure
+- **1990** — [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose (SCI Remake)]] — Genre: Educational
+- **1990** — [[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II: Trial by Fire]] — Genre: Adventure RPG
+- **1990** — [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|Roberta Williams' King's Quest I: Quest for the Crown]] — Genre: Adventure
+- **1991** — [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]] — Genre: Educational
 - **1991** — [[1991 - Conquests of the Longbow - The Legend of Robin Hood|Conquests of the Longbow: The Legend of Robin Hood]] — Genre: Adventure
-- **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest: The Search for Cetus]] — Genre: Adventure
+- **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest: The Search for Cetus]] — Genre: Educational
+- **1991** — [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Official Book of Games: Volume 3]] — Genre: Board Game
+- **1991** — [[1991 - Leisure Suit Larry 1 - In the Land of the Lounge Lizards (VGA)|Leisure Suit Larry 1: In the Land of the Lounge Lizards (VGA)]] — Genre: Adventure
 - **1991** — [[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work]] — Genre: Adventure
-- **1991** — [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Genre: Adventure
+- **1991** — [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Genre: Educational
 - **1991** — [[1991 - Police Quest III - The Kindred|Police Quest III: The Kindred]] — Genre: Adventure
 - **1991** — [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I: Roger Wilco in the Sarien Encounter]] — Genre: Adventure
 - **1991** — [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV: Roger Wilco and the Time Rippers]] — Genre: Adventure
-- **1991** — [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]] — Genre: MMORPG (developed by Ybarra Productions)
-- **1992** — [[1992 - Crazy Nick's Software Picks - King Graham's Board Game Challenge|Crazy Nick's Software Picks: King Graham's Board Game Challenge]] — Genre: Card/Board Games
-- **1992** — [[1992 - Crazy Nick's Software Picks - Robin Hood's Games of Skill and Chance|Crazy Nick's Software Picks: Robin Hood's Games of Skill and Chance]] — Genre: Card/Board Games
-- **1992** — [[1992 - Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack|Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack]] — Genre: Card/Board Games
-- **1992** — [[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino|Crazy Nick's Software Picks: Leisure Suit Larry's Casino]] — Genre: Card/Board Games
-- **1992** — [[1992 - Crazy Nick's Software Picks - Parlor Games with Laura Bow|Crazy Nick's Software Picks: Parlor Games with Laura Bow]] — Genre: Card/Board Games
+- **1992** — [[1992 - Crazy Nick's Software Picks - King Graham's Board Game Challenge|Crazy Nick's Software Picks: King Graham's Board Game Challenge]] — Genre: Board Game
+- **1992** — [[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino|Crazy Nick's Software Picks: Leisure Suit Larry's Casino]] — Genre: Casino
+- **1992** — [[1992 - Crazy Nick's Software Picks - Parlor Games with Laura Bow|Crazy Nick's Software Picks: Parlor Games with Laura Bow]] — Genre: Board Game
+- **1992** — [[1992 - Crazy Nick's Software Picks - Robin Hood's Games of Skill and Chance|Crazy Nick's Software Picks: Robin Hood's Games of Skill and Chance]] — Genre: Strategy
+- **1992** — [[1992 - Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack|Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack]] — Genre: Arcade
 - **1992** — [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI: Heir Today, Gone Tomorrow]] — Genre: Adventure
 - **1992** — [[1992 - Police Quest - In Pursuit of the Death Angel VGA|Police Quest: In Pursuit of the Death Angel VGA]] — Genre: Adventure
-- **1992** — [[1992 - Quest for Glory I - So You Want to Be a Hero VGA|Quest for Glory I: So You Want to Be a Hero VGA]] — Genre: Adventure/RPG
-- **1992** — [[1992 - Quest for Glory III - Wages of War|Quest for Glory III: Wages of War]] — Genre: Adventure/RPG
+- **1992** — [[1992 - Quest for Glory I - So You Want to Be a Hero VGA|Quest for Glory I: So You Want to Be a Hero VGA]] — Genre: Adventure RPG
+- **1992** — [[1992 - Quest for Glory III - Wages of War|Quest for Glory III: Wages of War]] — Genre: Adventure RPG
 - **1992** — [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]] — Genre: Adventure
-- **1992** — [[1992 - The Island of Dr. Brain|The Island of Dr. Brain]] — Genre: Puzzle/Education
-- **1993** — [[1991 - Hoyle Official Book of Games - Volume 4|Hoyle Official Book of Games: Volume 4]] — Genre: Card/Board Games (same game as Hoyle Classic Card Games)
-- **1993** — [[1993 - EcoQuest - Lost Secret of the Rainforest|EcoQuest: Lost Secret of the Rainforest]] — Genre: Adventure
-- **1993** — [[1993 - Fates of Twinion|Fates of Twinion]] — Genre: MMORPG (developed by Ybarra Productions)
+- **1992** — [[1992 - The Island of Dr. Brain|The Island of Dr. Brain]] — Genre: Educational
+- **1993** — [[1993 - EcoQuest - Lost Secret of the Rainforest|EcoQuest: Lost Secret of the Rainforest]] — Genre: Educational
 - **1993** — [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas: Frontier Pharmacist]] — Genre: Adventure
 - **1993** — [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight: Sins of the Fathers]] — Genre: Adventure
+- **1993** — [[1993 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Genre: Card Game
+- **1993** — [[1991 - Hoyle Official Book of Games - Volume 4|Hoyle Official Book of Games: Volume 4]] — Genre: Card Game (same game as Hoyle Classic Card Games)
 - **1993** — [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!|Leisure Suit Larry 6: Shape Up or Slip Out!]] — Genre: Adventure
+- **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Genre: Educational
 - **1993** — [[1993 - Police Quest - Open Season|Police Quest: Open Season]] — Genre: Adventure
-- **1993** — [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory IV: Shadows of Darkness]] — Genre: Adventure/RPG
-- **1993** — [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping]] — Genre: Adventure
-- **1993** — [[1993 - Space Quest V - The Next Mutation|Space Quest V: The Next Mutation]] — Genre: Adventure (developed by Dynamix)
-- **1993** — [[1993 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Genre: Card/Board Games
+- **1993** — [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory IV: Shadows of Darkness]] — Genre: Adventure RPG
+- **1993** — [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping]] — Genre: Educational
 - **1994** — [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII: The Princeless Bride]] — Genre: Adventure
-- **1994** — [[1994 - Outpost|Outpost]] — Genre: Strategy
-- **1995** — [[1995 - Mixed-Up Mother Goose Deluxe|Mixed-Up Mother Goose Deluxe]] — Genre: Adventure
-- **1995** — [[1995 - Phantasmagoria|Phantasmagoria]] — Genre: Adventure/Horror
-- **1995** — [[1995 - Police Quest - SWAT|Police Quest: SWAT]] — Genre: Tactical
+- **1994** — [[1994 - Outpost|Outpost]] — Genre: City-Building
+- **1995** — [[1995 - Mixed-Up Mother Goose Deluxe|Mixed-Up Mother Goose Deluxe]] — Genre: Educational
+- **1995** — [[1995 - Phantasmagoria|Phantasmagoria]] — Genre: Horror Adventure
+- **1995** — [[1995 - Police Quest - SWAT|Police Quest: SWAT]] — Genre: Tactical Simulation
 - **1995** — [[1995 - Shivers|Shivers]] — Genre: Adventure
 - **1995** — [[1995 - Space Quest 6 - Roger Wilco in the Spinal Frontier|Space Quest 6: Roger Wilco in the Spinal Frontier]] — Genre: Adventure
 - **1995** — [[1995 - The Beast Within - A Gabriel Knight Mystery|The Beast Within: A Gabriel Knight Mystery]] — Genre: Adventure
 - **1995** — [[1995 - Torin's Passage|Torin's Passage]] — Genre: Adventure
-- **1996** — [[1996 - Hoyle Bridge|Hoyle Bridge]] — Genre: Card/Board Games
-- **1996** — [[1996 - Hoyle Casino|Hoyle Casino]] — Genre: Card/Board Games
+- **1996** — [[1996 - Hoyle Blackjack|Hoyle Blackjack]] — Genre: Casino
+- **1996** — [[1996 - Hoyle Bridge|Hoyle Bridge]] — Genre: Card Game
+- **1996** — [[1996 - Hoyle Casino|Hoyle Casino]] — Genre: Casino
+- **1996** — [[1996 - Hoyle Solitaire|Hoyle Solitaire]] — Genre: Card Game
 - **1996** — [[1996 - Leisure Suit Larry 7 - Love for Sail|Leisure Suit Larry 7: Love for Sail]] — Genre: Adventure
 - **1996** — [[1996 - Lighthouse - The Dark Being|Lighthouse: The Dark Being]] — Genre: Adventure
-- **1996** — [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria: A Puzzle of Flesh]] — Genre: Adventure/Horror
-- **1996** — [[1996 - Power Chess|Power Chess]] — Genre: Card/Board Games
-- **1996** — [[1996 - Space Bucks|Space Bucks]] — Genre: Strategy (developed by Impressions Games)
+- **1996** — [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria: A Puzzle of Flesh]] — Genre: Adventure
+- **1996** — [[1996 - Power Chess|Power Chess]] — Genre: Board Game
 - **1996** — [[1996 - The Realm Online|The Realm Online]] — Genre: MMORPG
-- **1996** — [[1996 - The Time Warp of Dr. Brain|The Time Warp of Dr. Brain]] — Genre: Puzzle/Education
-- **1997** — [[1997 - Eat My Dust|Eat My Dust]] — Genre: Racing (developed by Funnybone Interactive)
+- **1996** — [[1996 - The Time Warp of Dr. Brain|The Time Warp of Dr. Brain]] — Genre: Educational
 - **1997** — [[1997 - Betrayal in Antara|Betrayal in Antara]] — Genre: RPG
-- **1997** — [[1997 - Hoyle Poker|Hoyle Poker]] — Genre: Card/Board Games
-- **1997** — [[1997 - Civil War Generals 2 - Grant–Lee–Sherman|Civil War Generals 2: Grant–Lee–Sherman]] — Genre: Strategy (developed by Impressions Games)
+- **1997** — [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]] — Genre: Board Game
+- **1997** — [[1997 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Genre: Card Game
+- **1997** — [[1997 - Hoyle Poker|Hoyle Poker]] — Genre: Casino
 - **1997** — [[1997 - Shivers Two - Harvest of Souls|Shivers Two: Harvest of Souls]] — Genre: Adventure
-- **1997** — [[1998 - Power Chess 98|Power Chess 98]] — Genre: Card/Board Games
-- **1998** — [[1998 - King's Quest - Mask of Eternity|King's Quest: Mask of Eternity]] — Genre: Adventure/RPG
-- **1998** — [[1998 - Quest for Glory V - Dragon Fire|Quest for Glory V: Dragon Fire]] — Genre: Adventure/RPG
-- **1998** — [[1998 - Police Quest - SWAT 2|Police Quest: SWAT 2]] — Genre: Tactical
+- **1997** — [[1998 - Power Chess 98|Power Chess 98]] — Genre: Board Game
+- **1998** — [[1998 - Hoyle Battling Ships and War|Hoyle Battling Ships and War]] — Genre: Board Game
+- **1998** — [[1998 - King's Quest - Mask of Eternity|King's Quest: Mask of Eternity]] — Genre: Action-Adventure
+- **1998** — [[1998 - Leisure Suit Larry's Casino|Leisure Suit Larry's Casino]] — Genre: Casino
+- **1998** — [[1998 - Police Quest - SWAT 2|Police Quest: SWAT 2]] — Genre: Real-Time Tactics
+- **1998** — [[1998 - Quest for Glory V - Dragon Fire|Quest for Glory V: Dragon Fire]] — Genre: Action RPG
+- **1998** — [[1999 - Hoyle Casino|Hoyle Casino 1999]] — Genre: Casino
 - **1999** — [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] — Genre: Adventure
-- **1999** — [[1999 - Power Chess 2.0|Power Chess 2.0]] — Genre: Card/Board Games
-- **1999** — [[1999 - SWAT 3 - Close Quarters Battle|SWAT 3: Close Quarters Battle]] — Genre: Tactical
-- **2000** — [[2000 - Hoyle Crosswords|Hoyle Crosswords]] — Genre: Card/Board Games
-- **2000** — [[2000 - Return of The Incredible Machine - Contraptions|Return of The Incredible Machine: Contraptions]] — Genre: Puzzle (developed by Dynamix)
-- **2001** — [[2001 - The Incredible Machine - Even More Contraptions|The Incredible Machine: Even More Contraptions]] — Genre: Puzzle (developed by Dynamix)
-- **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Genre: Card/Board Games (published by Encore Software)
+- **1999** — [[1999 - Hoyle Backgammon and Cribbage|Hoyle Backgammon & Cribbage]] — Genre: Board Game
+- **1999** — [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]] — Genre: Casino
+- **1999** — [[1999 - Hoyle Word Games|Hoyle Word Games]] — Genre: Puzzle
+- **1999** — [[1999 - Power Chess 2.0|Power Chess 2.0]] — Genre: Board Game
+- **1999** — [[1999 - Professional Bull Rider|Professional Bull Rider]] — Genre: Sports
+- **1999** — [[1999 - SWAT 3 - Close Quarters Battle|SWAT 3: Close Quarters Battle]] — Genre: Tactical Shooter
+- **2000** — [[2000 - Hoyle Board Games 2001|Hoyle Board Games 2001]] — Genre: Board Game
+- **2000** — [[2000 - Hoyle Casino|Hoyle Casino 2001]] — Genre: Casino
+- **2000** — [[2000 - Hoyle Crosswords|Hoyle Crosswords]] — Genre: Puzzle
+- **2000** — [[2000 - Hoyle Kids Games|Hoyle Kids Games 2000]] — Genre: Board Game
+- **2000** — [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles 2000]] — Genre: Board Game
+- **2000** — [[2000 - Hoyle Word Games 2001|Hoyle Word Games 2001]] — Genre: Puzzle
+- **2001** — [[2001 - Hoyle Card Games 2002|Hoyle Card Games 2002]] — Genre: Card Game
+- **2001** — [[2001 - Hoyle Casino|Hoyle Casino 2002]] — Genre: Casino
+- **2001** — [[2001 - Hoyle Kids Games|Hoyle Kids Games 2001]] — Genre: Puzzle
+- **2002** — [[2002 - Hoyle Board Games 2003|Hoyle Board Games 2003]] — Genre: Board Game
+- **2002** — [[2002 - Hoyle Card Games 2003|Hoyle Card Games 2003]] — Genre: Card Game
+- **2002** — [[2002 - Hoyle Casino 2003|Hoyle Casino 2003]] — Genre: Casino
+- **2002** — [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] — Genre: Business Simulation
+- **2002** — [[2002 - Hoyle Puzzle Games|Hoyle Puzzle Games 2002]] — Genre: Puzzle
+- **2003** — [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] — Genre: Casino
+- **2003** — [[2003 - Hoyle Puzzle Games 2004|Hoyle Puzzle Games 2004]] — Genre: Puzzle
+- **2003** — [[2003 - Hoyle Table Games 2004|Hoyle Table Games 2004]] — Genre: Board Game
+- **2004** — [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] — Genre: Card Game
+- **2004** — [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle & Board Games 2005]] — Genre: Puzzle
+- **2005** — [[2005 - Hoyle Board Games|Hoyle Board Games 2005]] — Genre: Board Game
+- **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Genre: Card Game
+- **2005** — [[2006 - Hoyle Casino|Hoyle Casino 2006]] — Genre: Casino
 
 ## References
 
@@ -271,8 +304,9 @@ The Digital Antiquarian notes that after 1999, "surprisingly few of the prominen
 [^ref-63]: [HistoryLink - Williams, Roberta Lynn (b. 1953)](https://www.historylink.org/File/20912) — acquisition "completed on July 26, 1996"; "On December 1, 1980, they opened their first official headquarters in Oakhurst"
 [^ref-64]: [GameSpot - Sierra closes Dynamix (Wayback copy)](https://web.archive.org/web/20190718152841/https://www.gamespot.com/articles/sierra-closes-dynamix/1100-2804068/) — "The closure includes lay-offs for 97 Dynamix employees"
 [^ref-65]: [Guinness World Records - Best-selling videogame sleeper hit](https://www.guinnessworldrecords.com/world-records/88873-best-selling-videogame-sleeper-hit) — "sold just 2,000 copies in the first month ... over the first year, went onto sell 250,000 copies"
-[^ref-66]: [Al Lowe - Biography](https://allowe.com/al/bio1.html) — Leisure Suit Larry "spawned a new computer gaming genre of 'adult' titles"
-[^ref-67]: [CNN/Money - Vivendi cuts 40 percent of U.S. gaming workforce (Wayback, June 21, 2004)](https://web.archive.org/web/20050306231307/http://money.cnn.com/2004/06/21/technology/vugames/index.htm) — "The job cuts follow the May shutdown of a pair of longtime development studios. Papyrus Studios ... and Impressions Games ... were closed last month"
+[^ref-67]: [CNN/Money - Vivendi cuts 40 percent of U.S. gaming workforce (Wayback, June 21, 2004)](https://web.archive.org/web/20050306231307/http://money.cnn.com/2004/06/21/technology/vugames/index.htm) — Bellevue staff told "that the office would close within two months"; 350 jobs lost; "The job cuts follow the May shutdown of a pair of longtime development studios. Papyrus Studios ... and Impressions Games ... were closed last month"
 [^ref-68]: [Adventure Classic Gaming – Interview with Roberta Williams (July 2006, Wayback)](https://web.archive.org/web/20130310053850/http://www.adventureclassicgaming.com/index.php/site/interviews/198/) — Phantasmagoria "sold more than a million copies in less than a year"
 [^ref-69]: [Sierra On-Line Announces Reorganization (press release, August 14, 2001; Stomped.com copy via Wayback)](https://web.archive.org/web/20011215113350/http://www.stomped.com/published/redwood997819940_1_1.html) — "In total, 97 positions will be eliminated with the closing of Dynamix, and another 148 will be eliminated in Sierra's Bellevue office"
 [^ref-70]: [Softalk, September 1980 (Internet Archive)](https://archive.org/details/softalkv1n01sep1980) — News item: "On-Line Systems has relocated" from Simi to Coarsegold
+[^ref-71]: [Wikipedia - King's Quest V](https://en.wikipedia.org/wiki/King%27s_Quest_V) — "sold 300,000 copies by early 1992 according to Sierra"; Software Publishers Association certification of more than 250,000 copies, reported in February 1993
+[^ref-72]: [Xbox store - Sierra Games Collection](https://www.xbox.com/en-US/games/store/sierra-games-collection/c28ftzgkjkd5) — "Published by Sierra"; Geometry Wars 3, King's Quest and Shiftlings among the games
