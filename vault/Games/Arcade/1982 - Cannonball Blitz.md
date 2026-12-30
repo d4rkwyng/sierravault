@@ -10,14 +10,14 @@ series: N/A
 engine: Machine Language
 protagonist: Rebel Soldier
 sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+last_updated: '2026-12-30'
 description: Cannonball Blitz is a 1982 action platformer developed by Olaf Lubeck
   and published by On-Line Systems, the company that would later become Sierra On-Line.
 tags: [1980s, sierra]
 ---
 # Cannonball Blitz
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Cannonball Blitz is a 1982 action platformer developed by Olaf Lubeck and publis
 
 The game was released during Sierra's prolific period of creating arcade-style action games, following its earlier clones Crossfire (a Targ clone) and Jawbreaker (a Pac-Man clone).[^ref-2] Players control a rebel soldier attempting to scale Nutcracker Hill to reach and destroy Cannonball Castle, facing rough terrain, enemy troops, and the titular constant rain of cannonballs.[^ref-4] The game featured three distinct screens that mirrored the structure of Donkey Kong while introducing unique mechanics like balloon rides to reach higher platforms.[^ref-2]
 
-Cannonball Blitz achieved some notoriety in the Apple hacking community as being difficult to crack.[^ref-3] The game ran on any Apple II with 48K of memory,[^ref-1] and was ported to the VIC-20[^ref-21][^ref-22] and TI-99/4A.[^ref-3][^ref-5]
+Cannonball Blitz achieved some notoriety in the Apple hacking community as being difficult to crack.[^ref-3] The game ran on any Apple II with 48K of memory,[^ref-1] and was ported to the VIC-20[^ref-29][^ref-25] and TI-99/4A.[^ref-3][^ref-5] *Softalk* listed it among the thirty best-selling Apple programs in every issue from July 1982 to February 1983.[^ref-30][^ref-31][^ref-32]
 
 > [!info]- Game Info
 > **Developer:** [[On-Line Systems]] ([[Sierra On-Line]])[^ref-1]
@@ -33,7 +33,7 @@ Cannonball Blitz achieved some notoriety in the Apple hacking community as being
 > **Publisher:** On-Line Systems (Sierra On-Line)[^ref-1]
 > **Engine:** Machine Language[^ref-4]
 > **Platforms:** Apple II, VIC-20, TI-99/4A[^ref-5]
-> **Release Year:** 1982
+> **Release Year:** 1982[^ref-33]
 > **Series:** N/A
 > **Protagonist:** Rebel Soldier
 > **Sierra Lineage:** Core Sierra
@@ -58,7 +58,7 @@ The game features three distinct screens that players must complete sequentially
 
 - **Level 1:** Features seesaws instead of traditional ladders, requiring players to use timing and momentum to ascend. The objective is to reach a flag at the top of the screen, accomplished by grabbing onto a balloon that carries the player to the goal platform.[^ref-2][^ref-6]
 
-- **Level 2:** The player starts on the lowest of six floors connected by ladders and must run over all twelve rivets to bring the structure down, while cannons pursue the player up and down ladders; hammers on two floors can be used to smash the cannons.[^ref-24] MobyGames describes the same stage differently: the player crosses a series of trapdoors to open holes in the platforms and remove the supports beneath the redcoat, mobile cannons can be jumped over or destroyed with a hammer, and completing the level awards an extra life.[^ref-5]
+- **Level 2:** *Softalk* describes six level floors patrolled by cannons that can go up and down the ladders. The five upper floors each have two trap doors, and the player "must spring all five traps in a vertical row so that the giant soldier patrolling the top floor will fall through."[^ref-30] *Computer Gaming World* calls them rivets: the player starts on the lowest of six floors connected by ladders and must run over all twelve rivets to bring the structure down, while cannons pursue the player up and down ladders; hammers on two floors can be used to smash the cannons.[^ref-24] Completing the level earns an extra character.[^ref-30][^ref-29]
 
 - **Level 3:** *Computer Gaming World* describes the player starting on a ledge surrounded by ladders, steps, and two large elevators (one going up, one going down); cannons, bouncing bombs, flying cannonballs, and a big soldier with a very big cannon stand between the player and the flag.[^ref-24] MobyGames describes separated platforms and moving elevators, with the player timing jumps between them, avoiding the cannons, and using a second balloon to reach the final position; after all three levels the sequence restarts with more aggressive timing, additional cannonballs, and increased cannon fire.[^ref-5] The screen is described as "particularly challenging" and, by one MobyGames reviewer, as "just impossible."[^ref-3][^ref-2]
 
@@ -71,6 +71,8 @@ The game's difficulty was noted as exceptional even among Sierra's catalog: "Out
 ## Reception
 
 ### Contemporary Reviews
+
+*Softalk* reviewed the game in July 1982, calling it "a combination of capture the flag, dodge ball, and ladder climbing" and the result "highly entertaining." It found the graphics "simple but good" and warned that "there's very little margin for error." It also noted that a game cannot be restarted early, that each reload takes a few moments and that high scores are not saved.[^ref-30] In January 1983 the magazine's review of *Miner 2049er* saw "a touch of *Cannonball Blitz*" in that game, "but, where *Cannonball* became frustrating, *Miner* succumbs to logical solution as well as practice."[^ref-34]
 
 Cannonball Blitz received positive attention from gaming publications of its era. Ron Brinkmann of *Computer Gaming World* gave the game an enthusiastic endorsement, writing: "In the final analysis, Cannonball Blitz is a game every bit as challenging and fun as the arcade original. It will give you hours (days, months, years) of enjoyment."[^ref-3][^ref-24] The same review listed the Apple II disk at $34.95.[^ref-24]
 
@@ -98,7 +100,7 @@ Lubeck wrote Cannonball Blitz in his spare time while working at Los Alamos Nati
 
 ### Production
 
-The game was written in machine language.[^ref-4] Sources disagree on the year: Sierra Chest lists a first release of 1981 and an Internet Archive physical-media item is dated 1981, while others list the commercial release as 1982.[^ref-4][^ref-26][^ref-1]
+The game was written in machine language.[^ref-4] The copyright registration gives April 1, 1982 as the date of first publication.[^ref-33] *Softalk* announced the game in its May 1982 issue at $34.95[^ref-35] and reviewed it in July.[^ref-30] Sierra Chest and an Internet Archive physical-media item give 1981 instead.[^ref-4][^ref-26]
 
 **Development Credits:**[^ref-5]
 - **Written by:** Olaf Lubeck
@@ -120,15 +122,11 @@ After the game loads, an animation shows a soldier shooting a cannonball at the 
 - **Players:** 1 Player
 - **Price:** $34.95
 
-**VIC-20 Version:** Cartridge[^ref-25]
+**VIC-20 Version:** ROM cartridge, played with a joystick; the F1, F3 and F5 keys restart, pause and mute the game, and the player can choose the starting level[^ref-29]
 
 **File Sizes:**[^ref-10]
 - Apple II version: 25 KB
 - VIC-20 version: 24 KB
-
-### Cut Content
-
-No documented cut content has been identified in the available research materials.
 
 ### Version History
 
@@ -136,9 +134,7 @@ No documented cut content has been identified in the available research material
 |---------|------|----------|-------|
 | Original | 1982 | Apple II | Initial release by On-Line Systems[^ref-1] |
 | VIC-20 Port | 1983 | VIC-20 | Cartridge, released under Sierra's short-lived SierraVision label[^ref-23][^ref-25] |
-| TI-99/4A Port | 1984 | TI-99/4A | Published by Sierra On-Line[^ref-5] |
-
-**Platform Notes:** Games Database lists a Commodore VIC-20 version alongside the Apple II original.[^ref-14][^ref-21]
+| TI-99/4A Port | 1984 | TI-99/4A | Published by Sierra On-Line, according to MobyGames;[^ref-5] a TI-99 collectors' list says it was released on a Romox ECPC cartridge[^ref-36] |
 
 ### Technical Issues
 
@@ -146,7 +142,7 @@ The Apple II version's keyboard controls were cited as a source of gameplay fric
 
 ### Easter Eggs and Trivia
 
-Cannonball Blitz achieved some notoriety in the Apple hacking community as being difficult to crack.[^ref-3] The game contained a hidden message on track 17, sector D of the disk that taunted would-be crackers:
+The game contained a hidden message on track 17, sector D of the disk that taunted would-be crackers:
 
 - **Copy Protection Message:** Accounts of the wording differ. The cracking tutorial *Krakowicz's Kracking Korner* quotes "Olaf Lubeck's challenge in track 17, sector D" as "YOU'LL NEVER CRACK IT",[^ref-27][^ref-3] while The Cutting Room Floor, citing 4am, gives "YOU'LL NEVER BREAK IT (TRY IT ON ANOTHER MACHINE)".[^ref-15]
 
@@ -157,7 +153,7 @@ Cannonball Blitz achieved some notoriety in the Apple hacking community as being
 
 ### Sales and Commercial Impact
 
-No sales figures for Cannonball Blitz have been found. The game was ported to the VIC-20 (1983) and TI-99/4A (1984).[^ref-5] It has a community "Dreamlist" entry on GOG.com, where users request re-releases; it is not sold there.[^ref-7]
+No unit sales figures have been found, but *Softalk*'s monthly poll of Apple dealers shows how the game sold. It entered the Top Thirty at thirteenth in the July 1982 issue,[^ref-30] tied for twelfth in September, its best position,[^ref-31] and was still tied for fifteenth in February 1983, when it also placed seventh on the magazine's list of arcade games.[^ref-32] In *Softalk*'s readers' poll of the most popular programs of 1982, published in April 1983, it was ranked third, behind *Choplifter* and *Wizardry*.[^ref-37]
 
 ### Collections
 
@@ -166,21 +162,11 @@ Cannonball Blitz appears on several multi-game Apple II disk images in the Inter
 - Disk with Sneakers, Asteroids, and Centipede[^ref-19]
 - Disk with Night Crawler, Snack Attack, Sn0ggle, and Tranquility Base[^ref-13]
 
-### Fan Projects
-
-No significant fan remake or mod projects have been documented in the available research materials.
-
 ### Related Publications
 
 **Original Documentation:**
 - The game's retail package included back cover promotional copy describing the Revolutionary War setting and gameplay challenges.[^ref-4]
 - The promotional text described the game as "an exciting new arcade game that will have you climbing the walls (the walls of Cannonball Castle) over and over again."[^ref-4]
-
-### Critical Perspective
-
-Cannonball Blitz is, in Wikipedia's words, "an historic military spin on Donkey Kong": rolling cannonballs replace barrels, a soldier stands in for the large ape, and the first level's objective is a flag rather than a kidnapped woman.[^ref-3]
-
-On-Line Systems had published action games from its start, but the company "was first and foremost known for its hugely successful Hi-Res Adventure series."[^ref-23] Alongside those adventures it released many arcade games based on coin-op originals, including Crossfire and Jawbreaker before Cannonball Blitz.[^ref-2] John Romero called Cannonball Blitz "the best Donkey Kong clone on the Apple II when it debuted" and "the closest Donkey Kong clone (other than Atarisoft's)" on the platform,[^ref-2] while *Ahoy!* found the VIC-20 version had "Not a bloody thing new here" but was "a barrel of fun."[^ref-25]
 
 ## Downloads
 
@@ -231,16 +217,22 @@ On-Line Systems had published action games from its start, but the company "was 
 [^ref-10]: [My Abandonware – Cannonball Blitz](https://www.myabandonware.com/game/cannonball-blitz-74f) – file sizes, user ratings, release dates
 [^ref-12]: [Internet Archive – 4am Crack Collection](https://archive.org/details/CannonballBlitz_4amCrack) – crack number, preservation details
 [^ref-13]: [Internet Archive – Apple II Compilation](https://archive.org/details/a2_cple_Cannonball_Blitz_Night_Crawler_Snack_Attack_Sn0ggle_Tranquility_Base) – disk format specifications
-[^ref-14]: [Games Database – VIC-20 Version](https://www.gamesdatabase.org/game/commodore-vic-20/cannonball-blitz) – VIC-20 version listing
 [^ref-15]: [The Cutting Room Floor – Cannonball Blitz](https://tcrf.net/Cannonball_Blitz) – hidden copy protection message
 [^ref-17]: [Internet Archive – Choplifter Compilation](https://archive.org/details/Compilation_Choplifter_Cannonball_Blitz_Zenith) – compilation appearance
 [^ref-19]: [Internet Archive – Games Collection](https://archive.org/details/Games_Sneakers_Cannonball_Blitz_Asteroids_Centepede) – compilation appearance
 [^ref-20]: [VideoGameGeek – Cannonball Blitz](https://videogamegeek.com/videogame/105085/cannonball-blitz) – user ratings, platform list
-[^ref-21]: [Games Database – Apple II Version](https://www.gamesdatabase.org/game/apple-ii/cannonball-blitz) – publisher/developer Sierra On-Line; "Also on: Commodore VIC-20"
-[^ref-22]: [Wikidata – Cannonball Blitz](https://www.wikidata.org/wiki/Q5032821) – structured metadata; platform VIC-20
 [^ref-23]: [Retro365 – Gobbler and Cannonball Blitz, clones, Lawsuits, clones](https://retro365.blog/2020/10/10/bits-from-my-personal-collection-cannonball-blitz-clones-lawsuits-clones/) – Ernst Krogtoft, 2020; Lubeck's Gobbler and Jawbreaker port, Atari legal fight, Los Alamos origin, 1983 SierraVision VIC-20 release
 [^ref-24]: [Computer Gaming World Issue 2.5 (Sept–Oct 1982)](https://archive.org/details/Computer_Gaming_World_Issue_2.5) – Ron Brinkmann review; price, system, disk format, level descriptions
 [^ref-25]: [Ahoy! #1 (January 1984)](https://archive.org/stream/ahoy_magazine/Ahoy-001_djvu.txt) – E.C. Meade review of the VIC-20 cartridge
 [^ref-26]: [Internet Archive – Cannonball Blitz physical preservation](https://archive.org/details/on-line-cannonball-blitz-a2-ph) – On-Line Systems original disk, item dated 1981
 [^ref-27]: [Krakowicz's Kracking Korner: The Basics of Kracking II (textfiles.com)](http://www.textfiles.com/100/krckwczt.app) – cracking tutorial quoting Lubeck's track 17, sector D challenge "YOU'LL NEVER CRACK IT"
 [^ref-28]: [Wikipedia – John Romero](https://en.wikipedia.org/wiki/John_Romero) – co-founded id Software; designed Doom (1993) and Quake (1996)
+[^ref-29]: [Cannonball Blitz VIC-20 instruction manual (PDF scan, PixelatedArcade)](https://pixelatedarcade.s3.us-east-005.dream.io/pictures/package-contents/2131/Cannonball-Blitz-Commodore-VIC-20-Instruction-Manual.pdf) – cartridge loading, controls, level goals, scoring
+[^ref-30]: [Softalk, July 1982](https://archive.org/details/softalkv2n11jul1982) – review, p. 142; Top Thirty, p. 196 (Cannonball Blitz thirteenth)
+[^ref-31]: [Softalk, September 1982](https://archive.org/details/softalkv3n01sep1982) – Top Thirty, p. 220 (tied for twelfth; seventeenth the month before)
+[^ref-32]: [Softalk, February 1983](https://archive.org/details/softalkv3n06feb1983) – Arcade 10, p. 249 (seventh); Top Thirty, p. 256 (tied for fifteenth)
+[^ref-33]: [US Copyright Office – Cannonball Blitz, PA0000163321](https://publicrecords.copyright.gov/detailed-record/voyager_11023054) – Sierra On-Line, Inc.; first published April 1, 1982; registered December 20, 1982
+[^ref-34]: [Softalk, January 1983](https://archive.org/details/softalkv3n05jan1983) – Miner 2049er review comparing it with Cannonball Blitz
+[^ref-35]: [Softalk, May 1982](https://archive.org/details/softalkv2n09may1982) – new-product notice for Cannonball Blitz, $34.95
+[^ref-36]: [99er.net – TI-99 Rarity List](http://www.99er.net/rarity.html) – "Cannonball Blitz (ECPC Release) ROM06062" under Romox; "Released on Romox ECPC" under Sierra On-Line
+[^ref-37]: [Softalk, April 1983](https://archive.org/details/softalkv3n08apr1983) – readers' poll, The Top Thirty–1982, p. 81
