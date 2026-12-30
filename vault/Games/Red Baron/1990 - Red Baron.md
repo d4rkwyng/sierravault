@@ -10,7 +10,7 @@ series: Red Baron
 engine: 3-Space
 protagonist: Player-created WWI pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-08'
+last_updated: '2026-12-30'
 composer: [Cayanie Music]
 description: Red Baron is a World War I flight combat simulation developed by Dynamix
   and published by Sierra On-Line in 1990, in which players fly for the Royal Flying
@@ -20,7 +20,7 @@ tags: [1990s, dynamix, red-baron, sierra, simulation]
 ---
 # Red Baron
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -120,7 +120,7 @@ The campaign system earned particular praise for its execution. As one MobyGames
 
 Red Baron emerged from Dynamix, the studio Jeff Tunnell and Damon Slye founded in Eugene, Oregon in 1984.[^ref-21] [[Damon Slye]] created the game at Dynamix. He later said "we weren't just building a flight simulator, but we were building interactive history," with story and character "while also being realistic and authentic as much as possible."[^ref-32] In another interview Slye said: "We had built interactive history, a time-machine that allowed people to experience WWI air combat in a way that a history book or video could not."[^ref-44] Sierra On-Line acquired Dynamix while Red Baron was being developed, and it became the first game in Dynamix's "Great Warplanes Series" that Sierra published.[^ref-4] Slye recalled in 1994: "We were probably six months from completion when the deal went through, so Red Baron went out through the Sierra deal... There wasn't a lot of impact. The biggest thing was they had more capital."[^ref-45][^ref-4]
 
-Rather than stringing together contrived set-pieces, Slye and his Oregon-based team opted for a career mode that was "far more low-key, far more historical."[^ref-8] The game was the first installment in Dynamix's "Great War Planes" brand.[^ref-1]
+Rather than stringing together contrived set-pieces, Slye and his Oregon-based team opted for a career mode that was "far more low-key, far more historical."[^ref-8] The game was the first installment in Dynamix's "Great War Planes" brand.[^ref-1] Slye later called it "the cleanest design I've done", with a final product that was "pretty much a straight manifestation of that design."[^ref-47]
 
 ### Production
 
@@ -200,7 +200,7 @@ The XBaron patch package for Red Baron with Mission Builder provides frame rate 
 
 ### Sales and Commercial Impact
 
-Red Baron sold over 500,000 copies.[^ref-4] The game remained commercially viable for years after release, with Denny Atkin noting that a discounted version was still on store shelves seven years after its release.[^ref-7]
+Red Baron sold over 500,000 copies.[^ref-4] The game remained commercially viable for years after release, with Denny Atkin noting that a discounted version was still on store shelves seven years after its release.[^ref-7] Slye recalled that competing games had all come out first, yet "we outsold all the competitors combined by a wide margin."[^ref-47] Sierra's 1996 annual report said its four Aces-series simulations (Red Baron, Aces of the Pacific, Aces Over Europe and Aces of the Deep), plus an anthology, had together sold more than 1 million copies.[^ref-48]
 
 Interestingly, despite Red Baron's critical acclaim and cultural impact, it was not Dynamix's most profitable game. As gaming historian Jimmy Maher noted: "Do you know what Dynamix's most profitable game of all was? It was not any of the ones that are still discussed today: not Arcticfox or Rise of the Dragon, not The Red Baron, not The Incredible Machine, not Betrayal at Krondor, definitely not Rama. No, it was a little something called Trophy Bass."[^ref-20]
 
@@ -307,3 +307,5 @@ Sierra considered it the first in its Aces line of simulations; according to the
 [^ref-44]: [American McGee's Blog – American Interview: Damon Slye](https://www.americanmcgee.com/?p=1634) – Slye: "We had built interactive history, a time-machine that allowed people to experience WWI air combat in a way that a history book or video could not."
 [^ref-45]: [Computer Gaming World #118 (May 1994), p. 73 – "Ace Over The PC: Dynamix's Damon Slye Speaks", interview by Tom "KC" Basham](https://archive.org/details/Computer_Gaming_World_Issue_118/page/n72/mode/1up) – DS on Dynamix joining Sierra: "We were probably six months from completion when the deal went through, so Red Baron went out through the Sierra deal."
 [^ref-46]: [MobyGames – Red Baron credits (Wayback 2024-11-30)](https://web.archive.org/web/20241130134350/https://www.mobygames.com/game/1766/red-baron/credits/dos/?autoplatform=true) – Executive Producer: Jeffrey Tunnell
+[^ref-47]: [Rock Paper Shotgun – The Flare Path: Slye and the Familiar Stone (October 25, 2013)](https://www.rockpapershotgun.com/2013/10/25/the-flare-path-slye-and-the-familiar-stone/) – Damon Slye interview: Red Baron outsold its competitors "by a wide margin"; "the cleanest design I've done"
+[^ref-48]: [SEC – Sierra On-Line Form 10-K, 1996 (Wayback)](https://web.archive.org/web/2020/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – Aces series: four products plus an anthology, "more than 1 million copies in this series"
