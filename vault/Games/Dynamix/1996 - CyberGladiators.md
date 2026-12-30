@@ -10,14 +10,14 @@ series: K.A.A. series
 engine: Unknown
 protagonist: Player-selected fighter
 sierra_lineage: Core Sierra
-last_updated: '2026-12-24'
+last_updated: '2026-12-30'
 description: CyberGladiators is a one-on-one 3D fighting game released in November
   1996 for Windows 95, developed by Dynamix, Inc. under its short-lived k.a.a. action label and published by Sierra On-Line.
 tags: [1990s, k-a-a-series, sierra]
 ---
 # CyberGladiators
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ CyberGladiators is a one-on-one 3D fighting game for Windows 95, developed by [[
 
 The premise centers on a freak cosmic storm that turned fallen heroes and imprisoned villains alike into cyborg warriors known as CyberGladiators[^ref-7]. Players can choose to fight on the side of the Quaaflax Alliance[^ref-7] or the Gy Djin[^ref-1], the terrorists behind the assault on Planet Id[^ref-7]. Its 3D graphics, running through Microsoft DirectX, drew the most praise; GameSpot called it "one of the best fighter games the PC has ever enjoyed, mostly due to the outstanding 3-D graphics," but added that "as for the fighting, it's standard fare"[^ref-27]. Critics were divided overall, with the critic scores collected on MobyGames ranging from 30% to 92% as of December 2026[^ref-31].
 
-CyberGladiators evolved from a cancelled Sierra project called CRY.SYS[^ref-3]. It offers single-player play against the computer and two-player matches on the same PC; it has no LAN or online play[^ref-6].
+According to MobyGames, it grew out of Cry.Sys, a robot-combat game that Sierra previewed and then cancelled[^ref-3][^ref-41]. CyberGladiators offers single-player play against the computer and two-player matches on the same PC; it has no LAN or online play[^ref-6].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix|Dynamix, Inc.]][^ref-1]
@@ -131,7 +131,9 @@ The game received an ESRB rating of Teen[^ref-1].
 
 ### Origins
 
-CyberGladiators is what Sierra's cancelled project CRY.SYS evolved into[^ref-3]. It was one of two games released under k.a.a., a label of Dynamix, the other being Hunter Hunted[^ref-3][^ref-17]. MobyGames expands the name as "Knot another adventure game"[^ref-3]. Lead programmer Rhett Anderson[^ref-3] (InterAction Magazine prints the surname as "Andersen"[^ref-29]) explained the joke to Sierra's InterAction magazine: "You could say that k.a.a. stands for 'knot another adventure game...Sierra makes enough of those..."[^ref-29].
+Sierra previewed Cry.Sys in its Holiday 1995 magazine as a game of "your warrior robots versus the AI's in a virtual world", with levels the player could build and play over a modem or network[^ref-41]. MobyGames says that project became CyberGladiators[^ref-3].
+
+CyberGladiators was one of two games released under k.a.a., a label of Dynamix, the other being Hunter Hunted[^ref-3][^ref-17]. MobyGames expands the name as "Knot another adventure game"[^ref-3]. Lead programmer Rhett Anderson[^ref-3] (InterAction Magazine prints the surname as "Andersen"[^ref-29]) explained the joke to Sierra's InterAction magazine: "You could say that k.a.a. stands for 'knot another adventure game...Sierra makes enough of those..."[^ref-29].
 
 ### Production
 
@@ -187,6 +189,8 @@ CyberGladiators supports Direct3D 2 and 3dfx Glide for 3D acceleration, and fall
 
 Sources differ on the exact release day. Wikipedia gives November 18, 1996[^ref-4], and Online Gaming Review's news for November 18, 1996 reported that Sierra had released the game[^ref-30]. GameSpot lists November 30, 1996 as the first release[^ref-27], as do Giant Bomb[^ref-2] and Sierra Chest[^ref-40].
 
+Sierra first aimed for early October[^ref-42]. It also planned a Sony PlayStation version: InterAction promised PlayStation owners one in spring 1996, and Sierra's 1996–1997 catalogue still listed it[^ref-43][^ref-44]. MobyGames lists only the Windows version[^ref-3].
+
 The game was released in multiple regional editions, with confirmed releases in the United States, Germany, and France[^ref-18].
 
 **Screamin' 3D Bundle:** Sierra packaged CyberGladiators with its Screamin' 3D graphics card, a Rendition Vérité-based board with 4 MB of EDO DRAM sold for under $200 through Sierra's own offer. Sierra's InterAction advertisement lists Indy Car Racing II, Silent Thunder, CyberGladiators and a Rendition-ready version of Quake as the bundled games[^ref-37]. NEXT Generation listed the $199 card in its February 1997 issue with a bundle of shareware Quake, Indy Car Racing II, Silent Thunder: A10 Tank Killer and Cyber Gladiators, and remarked that "Cybergladiators is rather plain without 3D acceleration, with it, it is gorgeous"[^ref-36].
@@ -221,7 +225,6 @@ Users on MyAbandonware report that the best method for playing the game on moder
 
 ### Easter Eggs and Trivia
 
-- The game evolved from Sierra's cancelled project CRY.SYS[^ref-3]
 - CyberGladiators was one of only two games released under Dynamix's k.a.a. action game label[^ref-3]
 - Completing the game without using continue unlocks boss character codes, but only if fighter strength is not set to "Strong"[^ref-7]
 - Players can control the Player 2 character in single-player games[^ref-8]
@@ -231,7 +234,7 @@ Users on MyAbandonware report that the best method for playing the game on moder
 
 ### Sales and Commercial Impact
 
-No sales figures for CyberGladiators have been found. The k.a.a. label it was released under was short-lived, with only two titles[^ref-3]. The game is not available digitally[^ref-6].
+Sierra advertised CyberGladiators at $49.95[^ref-29] and by summer 1997 was selling it for $19.95[^ref-45]. The game is not available digitally[^ref-6].
 
 ### Collections
 
@@ -305,3 +308,8 @@ Reviewers mostly agreed on the game's strengths and weaknesses. Its 3D graphics 
 [^ref-38]: [MobyGames – CyberGladiators Credits](https://www.mobygames.com/game/2858/cybergladiators/credits/) – Windows credits, 46 people with 52 credits (executive producer, producer, director, programmers, art, motion actors, voices, QA)
 [^ref-39]: [Computer Games Strategy Plus, Issue 75 (February 1997)](https://archive.org/details/computer-games-strategy-plus-issue-75-february-1997) – Tim Royal's CyberGladiators review: "may not win the blue ribbon at the fair," 3Dfx frame rate, "enemies that learn your fighting style"
 [^ref-40]: [Sierra Chest – CyberGladiators](https://sierrachest.com/index.php?a=games&id=216&title=cybergladiators) – First release listed as 1996-11-30
+[^ref-41]: [InterAction Magazine, Holiday 1995 - Internet Archive](https://archive.org/details/InterAction_Magazine_Holiday_1995_1995_Sierra_On-Line_US) – Preview of Cry.Sys: "your warrior robots versus the AI's in a virtual world where you can create your own levels and play your friends via modem or network"
+[^ref-42]: [InterAction Magazine, Summer 1996 - Internet Archive](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US) – "When Cybergladiators hits the shelves in early October"
+[^ref-43]: [InterAction Magazine, Spring 1996 - Internet Archive](https://archive.org/details/InterAction_Magazine_Spring_1996_1996_Sierra_On-Line_US) – "If your friends are owners of the new Sony Playstation, they can also expect a hot version of CyberGladiator"
+[^ref-44]: [Sierra Catalogue 1996–1997 - Internet Archive](https://archive.org/details/sierracalalogue19961997) – Release list: "CyberGladiators Christmas 96 PC/Sony PlayStation"
+[^ref-45]: [InterAction Magazine, Summer 1997 - Internet Archive](https://archive.org/details/InterAction_Magazine_Summer_1997_1997_Sierra_On-Line_US) – CyberGladiators, Win 95 CD, $19.95
