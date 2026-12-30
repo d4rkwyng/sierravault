@@ -1,20 +1,20 @@
 ---
 title: "Timeline 2000–present"
 type: reference
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 description: "Post-acquisition Sierra catalog timeline — Vivendi era through Activision Blizzard mothballing, alumni studios continuing the lineage, and Microsoft Gaming acquisition. Year by year through 2026."
 tags: [reference, timeline, post-sierra-history]
 ---
 
 # Timeline 2000–present
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
 This is the year-by-year chronology of Sierra's post-acquisition era — from the Havas Interactive years and the 2001 renaming to Vivendi Universal Games through the brand's mothballing, periodic revivals, and absorption into Microsoft Gaming in 2023. Where the 1980s-1990s era is dominated by Sierra-direct releases under stable ownership, this timeline charts a more fragmented landscape: a few large Sierra-published titles in the early 2000s, then a long dormant period punctuated by alumni-led projects and occasional licensed revivals.
 
-For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership context, see [[Corporate Lineage]].
+For the earlier chronology, see [[Timeline 1980-1999]]; for ownership context, see [[Corporate Lineage]].
 
 ---
 
