@@ -338,7 +338,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2001** — [[2001 - King's Quest I VGA Remake|King's Quest I: Quest for the Crown VGA Remake]] — Last Updated: 2026-12-28
 - **2001** — [[2001 - Space Quest - The Lost Chapter|Space Quest: The Lost Chapter]] — Last Updated: 2026-12-14
 - **2002** — [[2002 - King's Quest II+ - Romancing the Stones|King's Quest II: Romancing the Stones]] — Last Updated: 2026-12-28
-- **2003** — [[2003 - Space Quest 0 - Replicated|Space Quest 0: Replicated]] — Last Updated: 2026-12-13
+- **2003** — [[2003 - Space Quest 0 - Replicated|Space Quest 0: Replicated]] — Last Updated: 2026-12-30
 - **2006** — [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III: To Heir Is Human (Infamous Adventures Remake)]] — Last Updated: 2026-12-21
 - **2008** — [[2008 - Quest for Glory II VGA Remake|Quest for Glory II VGA Remake]] — Last Updated: 2026-12-26
 - **2010** — [[2010 - The Silver Lining|The Silver Lining]] — Last Updated: 2026-12-28
@@ -533,7 +533,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III: To Heir Is Human]] — Last Updated: 2026-12-28
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Last Updated: 2026-12-26
 - **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder!]] — Last Updated: 2026-12-09
-- **1990** — [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|Roberta Williams' King's Quest I: Quest for the Crown]] — Last Updated: 2026-12-28
+- **1990** — [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|Roberta Williams' King's Quest I: Quest for the Crown]] — Last Updated: 2026-12-30
 - **1992** — [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI: Heir Today, Gone Tomorrow]] — Last Updated: 2026-12-10
 - **1994** — [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII: The Princeless Bride]] — Last Updated: 2026-12-08
 - **1998** — [[1998 - King's Quest - Mask of Eternity|King's Quest: Mask of Eternity]] — Last Updated: 2026-12-10

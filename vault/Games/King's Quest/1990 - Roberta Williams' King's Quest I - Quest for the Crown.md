@@ -10,7 +10,7 @@ series: King's Quest
 engine: SCI01
 protagonist: Sir Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 description: 'Released in 1990, **Roberta Williams'' King''s Quest I: Quest for
   the Crown** is Sierra On-Line''s official SCI engine remake of its landmark 1984
   adventure game.'
@@ -18,7 +18,7 @@ tags: [1990s, adventure, king-s-quest, roberta-williams, sci, sierra]
 ---
 # Roberta Williams' King's Quest I: Quest for the Crown
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -113,6 +113,8 @@ Ellen Guon Beeman had "worked on it for some time" but had left Sierra by then.[
 
 Mandel introduced the remake to customers in *Sierra News Magazine* in Fall 1990, asking: "Will purists think we're fiddling with the classics?" The article promised that "the new version does not change the storyline one whit, nor have extra puzzles been shoehorned in simply for puzzle's sake", and said of the rest of the catalog: "Our eventual aim is to put all our early games through the same process."[^ref-45]
 
+QuestBusters saw the remake in development and reported in September 1990 that it "now looks like a whole new game, thanks to new graphics, intricately scored music and a full range of sound effects".[^ref-48]
+
 The project coincided with Roberta Williams being "heavily involved with King's Quest V, which was in progress at the same time."[^ref-8]
 
 The credits list [[Ken Williams]] as executive producer, William D. Skirvin as art designer, Jerry Shaw as lead programmer and [[Ken Allen]] as composer and sound effects creator. Jeff Crowe and Cheryl Loyd are credited as animators; Cindy Walker, Jeff Crowe and Jennifer Terry as background artists; and Gary Kamigawachi, Randy MacNeill, Raoul Said, Chad Bye, Oliver Brelsford and Mark Wilden as programmers. Ellen Guon Beeman appears under special thanks.[^ref-8][^ref-4][^ref-34]
@@ -155,6 +157,8 @@ The SCI engine represented a significant advancement over AGI. While AGI support
 | 1.000.051 | September 19, 1990 | MS-DOS | Original release[^ref-3][^ref-37] |
 | — | 1990 | Amiga | Port with enhanced audio[^ref-4] |
 
+In Spring 1991 Sierra also announced an Atari ST version, with the same $20 upgrade offer.[^ref-49] MobyGames lists only DOS and Amiga releases.[^ref-25]
+
 **SCI Interpreter Version:**[^ref-3][^ref-46]
 
 | Game Version | Interpreter | Notes |
@@ -177,6 +181,8 @@ Sierra Help lists poor or missing sound as a common problem when running the gam
 Josh Mandel later said that Sierra's remakes cost more and sold less than hoped: "So while I think the thought was, 'Oh, we already know this game inside and out, so doing a remake will be cheaper,' that turned out not to be the case. So we were putting almost as much effort into creating the remakes as we put into making new games."[^ref-15]
 
 He added: "And customers would much rather have a new game than a retread of an old game; the remakes were quite not the automatic purchases that I think the company expected."[^ref-15] Though Mandel said he was "not sure I'd describe their sales as 'poor,'" they were "certainly not as good as the same budget poured into a new game."[^ref-15]
+
+The remake is not on Sierra's own list of its ten best sellers for September 1, 1990 to January 31, 1991, which *King's Quest V* led.[^ref-49]
 
 Sierra's remake program continued: Space Quest I, Leisure Suit Larry I and Police Quest 1 were remade afterwards.[^ref-3] What was dropped were the King's Quest II and III remakes. Donald B. Trivette noted in The Official Book of King's Quest VI (1993) that Sierra had planned to re-do II and III, "but at this writing that has not been done."[^ref-15]
 
@@ -273,7 +279,7 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 [^ref-34]: [MobyGames – Roberta Williams' King's Quest I credits (DOS)](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/credits/) – Executive producer, designer, producer, art designer, lead programmer, composer and sound effects, animators, background artists, programmers, special thanks
 [^ref-35]: [Sierra Help – King's Quest Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/KingsQuestUpdates.html) – King's Quest I Patch (KQ1_NRS): "This non-Sierra update is one of NewRisingSun's script level timer bugs patches. Fixes Opening/Closing Credits sequence."
 [^ref-36]: [AGD Interactive – Legal (Wayback Machine, December 4, 2004)](https://web.archive.org/web/20041204230224/http://www.agdinteractive.com:80/legal.php) – Sierra material "used with permission"
-[^ref-37]: [US Copyright Office public records, PA0000659020](https://publicrecords.copyright.gov/) – "King's quest I": first published September 19, 1990; registered August 25, 1992
+[^ref-37]: [US Copyright Office public records, PA0000659020](https://publicrecords.copyright.gov/detailed-record/voyager_11477175) – "King's quest I": first published September 19, 1990; registered August 25, 1992
 [^ref-38]: [Sierra News Magazine, Summer 1990 (Internet Archive)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990) – "New Versions of Sierra Classics": prices, requirements, upgrade offer
 [^ref-39]: [King's Quest anthology notes, Sierra On-Line, 1994 (Museum of Computer Adventure Game History, PDF)](https://mocagh.org/sierra/kqcollectors-note.pdf) – "King's Quest I: VGA, September 1990"
 [^ref-40]: [Amiga Joker Sonderheft 4 (Internet Archive)](https://archive.org/details/AmigaJokerSonderheft4Adventures) – p. 12, in German: PC 55%; the rating "refers to the revised Part I"
@@ -284,3 +290,5 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 [^ref-45]: [Sierra News Magazine, Fall 1990 (Internet Archive)](https://archive.org/details/Sierra_Vol_03_03_News_Magazine_1990_Fall) – pp. 28–29, Josh Mandel, "Classics Reillustrated"
 [^ref-46]: [ScummVM – SCI detection tables](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) – DOS and Amiga interpreter versions; DOS disk label dated 9.19.90
 [^ref-47]: [AGD Interactive – King's Quest I release information](https://www.agdinteractive.com/games/kq1/about/aboutrelease.html) – version 2.0 and voice pack dates
+[^ref-48]: [QuestBusters, September 1990 (Internet Archive)](https://archive.org/details/questbusters-v7n09) – p. 4, "King's Quest I: the SCI upgrade" preview
+[^ref-49]: [Sierra News Magazine, Spring 1991 (Internet Archive)](https://archive.org/details/Sierra_News_Magazine_Volume_4_Number_1_Spring_1991) – pp. 13 and 22, Atari ST versions and upgrade offer; p. 38, top ten best sellers
