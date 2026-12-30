@@ -7,18 +7,20 @@ first_release: 1987
 last_release: 2020
 total_games: 14
 genre: "Adventure, Comedy"
-last_updated: '2026-12-25'
+last_updated: '2026-12-30'
 ---
 
 # Leisure Suit Larry Series
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
-The Leisure Suit Larry series is Sierra On-Line's adult comedy adventure franchise. Created by [[Al Lowe]] in 1987, it follows Larry Laffer, whom MobyGames describes as "a short, tacky, balding, forty-year-old man" who "used to be in the software business".[^ref-9] What began as a graphical update to Chuck Benton's 1981 text adventure Softporn Adventure became "the biggest sleeper hit in adventure gaming history" according to Guinness World Records: it sold 2,000 copies in its first month and 250,000 in its first year.[^ref-2] Lowe himself recalls a different first month: "In its first month, it sold 4,000 copies—the worst sales of any game in Sierra history."[^ref-41]
+Leisure Suit Larry is an adult comedy adventure series that began at Sierra On-Line. Created by [[Al Lowe]] in 1987, it follows Larry Laffer, a middle-aged would-be ladies' man in a white leisure suit. The first game took its puzzles and locations from Chuck Benton's 1981 text adventure Softporn Adventure; Lowe says he "threw out every line of text" and invented Larry because the original had no central character.[^ref-9][^ref-41]
 
-The series "spawned a new computer gaming genre of 'adult' titles", according to Lowe's official biography.[^ref-3] Lowe recalled that the first game's sales doubled every month "until after 8 months, it was in the top 10".[^ref-5] Lowe designed the Sierra-era adventures through Leisure Suit Larry 7 (1996) and wrote the 1997 design document for the 1998 Casino spin-off.[^ref-1][^ref-43] Magna Cum Laude and Box Office Bust, the two games starring Larry's nephew, were made without him,[^ref-21][^ref-22] but he headed the 2013 *Reloaded* remake.[^ref-40]
+Guinness World Records calls the first game "the biggest sleeper hit in adventure gaming history": it sold 2,000 copies in its first month and 250,000 in its first year.[^ref-2] Lowe put the first month at 4,000 copies in a 2006 interview, still "the worst sales of any game in Sierra history",[^ref-41] and recalled in 1997 that sales doubled every month "until after 8 months, it was in the top 10".[^ref-5] His official biography says the series "spawned a new computer gaming genre of 'adult' titles".[^ref-3]
+
+Lowe designed the Sierra adventures through Leisure Suit Larry 7 (1996). Other studios have made the games since 2004, and all but the 2013 remake went ahead without him (see Lowe's Involvement in Later Games).
 
 ## Series Timeline
 
@@ -26,30 +28,30 @@ The series "spawned a new computer gaming genre of 'adult' titles", according to
 |------|-------|--------|-------|
 | 1987 | [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards\|Leisure Suit Larry 1]] | AGI | Series debut, based on [[1981 - Softporn Adventure\|Softporn Adventure]][^ref-9] |
 | 1988 | [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)\|Leisure Suit Larry 2]] | SCI0 | Larry is pursued around the globe by KGB agents[^ref-28] |
-| 1989 | [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals\|Leisure Suit Larry 3]] | SCI0 | Same text interface and engine as LSL2; Patti becomes playable[^ref-17] |
+| 1989 | [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals\|Leisure Suit Larry 3]] | SCI0 | Same text interface and engine as LSL2[^ref-17] |
 | 1991 | [[1991 - Leisure Suit Larry 1 - In the Land of the Lounge Lizards (VGA)\|Leisure Suit Larry 1 VGA]] | SCI1 | Remake with an icon interface, touted on the box as "point and grope"[^ref-18] |
 | 1991 | [[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work\|Leisure Suit Larry 5]] | SCI1 | Skips "4"; first new Larry with an icon-based interface[^ref-16] |
 | 1992 | [[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino\|Crazy Nick's Software Picks: Leisure Suit Larry's Casino]] | SCI1.1 | Budget casino pack: slot machine, blackjack and poker[^ref-36] |
-| 1993 | [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!\|Leisure Suit Larry 6]] | SCI1.1 | Set at the spa resort La Costa Lotta[^ref-29] |
+| 1993 | [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!\|Leisure Suit Larry 6]] | SCI1.1 (1994 CD edition: SCI2.1) | Set at the spa resort La Costa Lotta[^ref-29][^ref-35] |
 | 1996 | [[1996 - Leisure Suit Larry 7 - Love for Sail\|Leisure Suit Larry 7]] | SCI3 | Cruise ship setting[^ref-30] |
 | 1998 | [[1998 - Leisure Suit Larry's Casino\|Leisure Suit Larry's Casino]] | Custom (Hoyle-based)[^ref-43] | Casino spin-off with online play via WON (World Opponent Network)[^ref-37] (Activision announced the closure of the remaining WON servers in 2008)[^ref-38] |
 | 2004 | [[2004 - Leisure Suit Larry - Magna Cum Laude\|Leisure Suit Larry: Magna Cum Laude]] | Proprietary | Larry Lovage (nephew); first full-3D entry and first on consoles[^ref-23] |
-| 2009 | [[2009 - Leisure Suit Larry - Box Office Bust\|Leisure Suit Larry: Box Office Bust]] | Unreal Engine 3[^ref-25] | Widely panned[^ref-21] |
+| 2009 | [[2009 - Leisure Suit Larry - Box Office Bust\|Leisure Suit Larry: Box Office Bust]] | Unreal Engine 3[^ref-25] | Larry Lovage returns;[^ref-23] made by Team17, published by Codemasters[^ref-25] |
 | 2013 | [[2013 - Leisure Suit Larry - Reloaded\|Leisure Suit Larry: Reloaded]] | Unity | Kickstarter-funded HD remake of LSL1[^ref-24] |
 | 2018 | [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry\|Wet Dreams Don't Dry]] | Unity | Revival by CrazyBunch, published by Assemble Entertainment[^ref-31] |
 | 2020 | [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice\|Wet Dreams Dry Twice]] | Unity | Direct sequel by CrazyBunch[^ref-32] |
 
 ## Al Lowe's Vision
 
-[[Al Lowe]] joined Sierra in 1982.[^ref-3] His early Sierra work included children's titles such as Dragon's Keep (1982) and Troll's Tale (1983),[^ref-4] and Disney-licensed games including The Black Cauldron, his first 3-D animated graphic adventure.[^ref-3] When asked to look at updating Softporn Adventure, his reaction was: "This game is so out of date, anybody who plays it would have to wear a leisure suit."[^ref-5]
+[[Al Lowe]] joined Sierra in 1982.[^ref-3] His early Sierra work included children's titles such as Dragon's Keep (1982) and Troll's Tale (1983),[^ref-4] and Disney-licensed games including The Black Cauldron, his first 3-D animated graphic adventure.[^ref-3] After looking at Softporn Adventure for a possible graphic version, he told Ken Williams: "This game is so out of date, anybody who plays it would have to wear a leisure suit."[^ref-5]
 
-Lowe described the result as "a game about a loser who thinks he's really with it but who really is out of it, who wants to be a ladies' man but never will be".[^ref-5] He has long argued that, next to Larry, "the women were always smarter, better read, more knowledgeable, and hipper".[^ref-6]
+Lowe described the result as "a game about a loser who thinks he's really with it but who really is out of it, who wants to be a ladies' man but never will be".[^ref-5] Some early reviews called the first game sexist: *MacWorld* wrote that it "contributes nothing to enlightened male attitudes toward women". Lowe has long answered that the joke is on Larry, and that "the women were always smarter, better read, more knowledgeable, and hipper". Jimmy Maher, who quotes both sides, finds neither fully convincing.[^ref-6]
 
 ## The Missing "Larry 4"
 
-Leisure Suit Larry 5 (1991) followed Larry 3, and no Larry 4 was ever released.[^ref-16] Lowe gives several reasons. He had made Larry 3's ending "air tight", with Larry and Patti together at last, because he assumed the series would be a trilogy, and after the Larry 3 crunch he "grew tired. And tired of Larry."[^ref-13] Larry 4 had also been planned as "the first multi-player on-line adventure game"; Lowe recalls that he, Jeff Stephenson and Matthew George began coding it in January 1991, and that the project grew into Sierra's online service instead: "Constant Companion became The Sierra Network".[^ref-14] Sierra's own magazine, however, was already reporting talk of a modem-based Larry in spring 1990.[^ref-39] After six months, Lowe "begged off the project": as he was not salaried and was paid only a percentage of sales, it "was going to be years before I would see income", and "the sales department was clamoring for Larry 4".[^ref-15]
+Leisure Suit Larry 5 (1991) followed Larry 3, and no Larry 4 was ever released.[^ref-16] Lowe tells joke versions of the story on his website (the floppies were stolen, or his dog ate them), but also gives several serious reasons.[^ref-13][^ref-14] He had made Larry 3's ending "air tight", with Larry and Patti together at last, because he assumed the series would be a trilogy, and after the Larry 3 crunch he "grew tired. And tired of Larry."[^ref-13] Larry 4 had also been planned as "the first multi-player on-line adventure game"; Lowe recalls that he, Jeff Stephenson and Matthew George began coding it in January 1991, and that the project grew into Sierra's online service instead: "Constant Companion became The Sierra Network".[^ref-14] Other evidence puts the start earlier: a rumor column in Sierra's own magazine mentioned a Larry game needing a modem in spring 1990,[^ref-39] and Lowe's 1997 design document for the Casino dates the online game to "eight years ago".[^ref-43] After six months, Lowe "begged off the project": as he was not salaried and was paid only a percentage of sales, it "was going to be years before I would see income", and "the sales department was clamoring for Larry 4".[^ref-15]
 
-The numbering began as a hallway quip ("No, Larry 5! Of course I'm working on Larry 4!"), and Lowe kept it because it solved the "mind share" problem: "how to grab people's attention and make them think about the next Larry game and had they missed something?"[^ref-13] In Larry 5, Larry has amnesia and has forgotten what happened in the never-released Larry 4.[^ref-16] MobyGames notes that the missing episode nonetheless has an official name, "Leisure Suit Larry 4: The Missing Floppies".[^ref-1]
+The numbering began as a hallway quip ("No, Larry 5! Of course I'm working on Larry 4!"), and Lowe kept it because it solved the "mind share" problem: "how to grab people's attention and make them think about the next Larry game and had they missed something?"[^ref-13] In Larry 5, Larry has amnesia and has forgotten what happened in the never-released Larry 4.[^ref-16] The packaging of the *Leisure Suit Larry Collection* later gave the missing game a joke title, "Leisure Suit Larry 4: The Missing Floppies".[^ref-14][^ref-1]
 
 ## Character Evolution
 
@@ -57,12 +59,13 @@ The numbering began as a hallway quip ("No, Larry 5! Of course I'm working on La
 - **Appearance:** Short, tacky and balding, clad in a white polyester leisure suit[^ref-9]
 - **Age:** Forty in the first game[^ref-9]
 - **Occupation:** Formerly "in the software business"[^ref-9]
+- **Voice:** Jan Rabson, starting with the 1994 CD-ROM edition of LSL6;[^ref-20] Jeffrey Tambor in Box Office Bust[^ref-23]
 
 ### Passionate Patti
 Introduced in LSL3 as a pianist, Patti is playable in the second half of that game, the first Larry game in which the player controls a character other than Larry.[^ref-17] In LSL5 she takes a break from her career as a performing pianist to become an FBI undercover agent, and the game alternates between her case and Larry's.[^ref-16]
 
 ### Larry Lovage
-Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 3D graphics and the first released on consoles.[^ref-23] Lowe had no part in its making.[^ref-22]
+Larry's nephew, introduced in Magna Cum Laude (2004), and the lead again in Box Office Bust (2009).[^ref-23]
 
 ## Technical Evolution
 
@@ -77,10 +80,9 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 ### SCI1 and Later (1991–1996)
 - The 1991 LSL1 remake used SCI with "256 colors and VGA graphics" and replaced the parser with an icon-driven interface[^ref-18]
 - LSL5 was the first new Larry game with an icon-based interface[^ref-16]
-- LSL6's 1994 CD-ROM edition[^ref-35] was "the first installment to feature voice acting"[^ref-19], with Jan Rabson as Larry[^ref-20]
+- LSL6's 1994 CD-ROM edition[^ref-35] was "the first installment to feature voice acting"[^ref-19]
 
 ### Later Entries (2004–2020)
-- Magna Cum Laude moved the series to full 3D and consoles[^ref-23]; Box Office Bust used Unreal Engine 3[^ref-25]
 - Reloaded (2013), headed by Lowe, was funded on Kickstarter by 14,081 backers who pledged $655,182 against a $500,000 goal[^ref-24][^ref-40]
 - CrazyBunch's Wet Dreams games (2018, 2020) are point-and-click adventures[^ref-31][^ref-32]
 
@@ -88,27 +90,28 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 
 | Game | Notable Reception |
 |------|-------------------|
-| LSL1 | "The biggest sleeper hit in adventure gaming history" - Guinness World Records[^ref-2] |
-| LSL3 | First Larry game in which the player also controls Patti[^ref-17] |
-| LSL7 | Lowe's own favourite: asked which game he is proudest of, he answered "Easy: Leisure Suit Larry 7: Love For Sail!"[^ref-5] |
-| Magna Cum Laude | Mixed reviews[^ref-23]; Lowe: "Those who fondly remember my games will be severely disappointed."[^ref-22] |
-| Box Office Bust | GameRankings placed it in "next to last place among all games" at 16%, the PlayStation 3 version's score;[^ref-49] Lowe thanked "VU Games, for keeping me completely away from this latest disaster!"[^ref-21] |
-| Reloaded | Funded on Kickstarter[^ref-24]; "mixed to average reviews"[^ref-23] |
+| LSL7 | Asked which game he was proudest of, Lowe answered in 1997 "Easy: Leisure Suit Larry 7: Love For Sail!"[^ref-5] |
+| Magna Cum Laude | Mixed reviews;[^ref-23] Metacritic 59 on PC.[^ref-51] Lowe: "Those who fondly remember my games will be severely disappointed."[^ref-22] |
+| Box Office Bust | Metacritic 20 on PC.[^ref-52] Lowe wrote that GameRankings had it "in next to last place among all games" at 16%, the PlayStation 3 score,[^ref-21][^ref-49] and thanked "VU Games, for keeping me completely away from this latest disaster!"[^ref-21] |
+| Reloaded | "Mixed to average reviews";[^ref-23] Metacritic 56 on PC[^ref-53] |
+| Wet Dreams Don't Dry | Metacritic 72 on PC[^ref-54] |
+| Wet Dreams Dry Twice | Metacritic 73 on PC[^ref-55] |
 
 ## Legacy
 
 ### Industry Impact
-- Spawned "a new computer gaming genre of 'adult' titles"[^ref-3]
-- According to Sierra and Al Lowe, more hint books were sold for the first game than copies of the game itself, which Guinness attributes to widespread piracy[^ref-7]
+- According to Sierra and Al Lowe, more hint books were sold for the first game than copies of the game itself, which Guinness says is believed to be due to widespread piracy[^ref-7]
 
 ### Cultural Significance
 - The New York Times' review of the 2023 anthology *Critical Hits* describes Octavia Bright's essay as reproducing the game's "profoundly lonely" projection of American masculinity[^ref-8]
 
 ### Controversies
-- The age quiz at the start of the first game[^ref-18]
 - The California legislature once introduced a "Leisure Suit Larry" bill to prohibit adult themes in computer games; it died in committee[^ref-3]
 - In a message on the games' Steam pages, reported on May 1, 2025, Assemble Entertainment announced that LSL1, 2, 3, 5, 6, 7 and Magna Cum Laude would soon leave the Steam store; it gave no reason;[^ref-10][^ref-11] Video Game History Foundation's Phil Salvador suggested the Codemasters licence, now owned by EA, may not have been renewed[^ref-10]
-- On October 23, 2026, publisher Assemble Entertainment removed both Wet Dreams games, Wet Dreams Don't Dry and Wet Dreams Dry Twice, from Steam and GOG. It gave no reason, adding "we can't share anything about [Larry's] future"[^ref-12][^ref-33]
+- On October 23, 2026, both Wet Dreams games left Steam and GOG.[^ref-50] Assemble Entertainment, the publisher, had announced the removal two weeks earlier without a reason, adding "we can't share anything about [Larry's] future".[^ref-12][^ref-33]
+
+### Rights
+- GOG's pages for the classic games carry a 2013 Codemasters copyright notice, and Electronic Arts bought Codemasters in 2021.[^ref-56][^ref-33]
 
 ## Playing Today
 
@@ -120,29 +123,24 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 | Leisure Suit Larry 7 | [GOG](https://www.gog.com/game/leisure_suit_larry_love_for_sail) |
 | LSL: Reloaded | [GOG](https://www.gog.com/game/leisure_suit_larry_reloaded) |
 | LSL: Magna Cum Laude (Uncut and Uncensored) | [GOG](https://www.gog.com/en/game/leisure_suit_larry_magna_cum_laude_uncut_and_uncensored) |
-| LSL: Wet Dreams Don't Dry | Delisted October 23, 2026 (Steam and GOG)[^ref-33] |
-| LSL: Wet Dreams Dry Twice | Delisted October 23, 2026 (Steam and GOG)[^ref-33] |
+| LSL: Wet Dreams Don't Dry | Delisted October 23, 2026 (Steam and GOG)[^ref-50] |
+| LSL: Wet Dreams Dry Twice | Delisted October 23, 2026 (Steam and GOG)[^ref-50] |
 
 > [!tip] Buying Notes
 > - **LSL1** - The GOG bundle includes both the 1987 original and the 1991 VGA remake, plus LSL2, 3, 5 and both versions of LSL6[^ref-26]
-> - **Steam** - LSL1, 2, 3, 5, 6, 7 and Magna Cum Laude were announced on April 30, 2025 as leaving the Steam store (existing owners keep them in their libraries);[^ref-44][^ref-10] Reloaded had already left Steam on November 24, 2017.[^ref-34] Both Wet Dreams games were removed from Steam and GOG on October 23, 2026.[^ref-12][^ref-33] The GOG versions of the classic games remained on sale after the 2025 Steam delisting.[^ref-12]
+> - **Steam** - No Larry game is sold there now: the classics and Magna Cum Laude left in 2025 (existing owners keep them in their libraries),[^ref-44][^ref-10] and Reloaded had left on November 24, 2017.[^ref-34] The classics remained on sale at GOG.[^ref-12]
 
 ### Compatibility
 - **[ScummVM](https://www.scummvm.org/)** - Supports LSL1 (both the AGI original and the SCI remake), 2, 3, 5, 6 (both versions) and 7[^ref-27]
 
-### Remakes & Modern Entries
+## Lowe's Involvement in Later Games
 
-- **2013** — [[2013 - Leisure Suit Larry - Reloaded|LSL: Reloaded]] — Developer: N-Fusion, Notes: HD remake of LSL1
-- **2018** — [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Wet Dreams Don't Dry]] — Developer: CrazyBunch, Notes: Modern sequel
-- **2020** — [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] — Developer: CrazyBunch, Notes: Sequel
-
-### Lowe's Involvement in Later Games
-[[Al Lowe]] designed LSL1–7 and returned to head *Reloaded* in 2013.[^ref-40] He had "absolutely no part in the making of Magna Cum Laude"[^ref-22], and says the companies behind Box Office Bust "did not consult me nor discuss anything about this game with me".[^ref-21]
+[[Al Lowe]] had "absolutely no part in the making of Magna Cum Laude",[^ref-22] and says the companies behind Box Office Bust "did not consult me nor discuss anything about this game with me".[^ref-21] He returned to head the *Reloaded* remake for Replay Games in 2013,[^ref-40] but news broke that December that he had left the company.[^ref-57] He was not involved in *Wet Dreams Don't Dry* (2018).[^ref-58]
 
 ## Cancelled Projects
 
 - **Leisure Suit Larry 8: Lust in Space.** Lowe says that "at the end of 1998, while Sierra and I were negotiating a contract for Leisure Suit Larry 8: Lust in Space, Sierra cancelled production."[^ref-42] He dates Sierra's formal notice to February 22, 1999.[^ref-48] See [[CXL - Leisure Suit Larry 8]].
-- **Leisure Suit Larry: Island Tale.** High Voltage Software's sequel to Magna Cum Laude, for PlayStation 2, Xbox and PC, was "cancelled at about 70% complete," according to its user interface lead.[^ref-46] An earlier, 2016 version of the same portfolio page says about 90%.[^ref-47] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs followed the cancellation of an untitled console sequel, apparently this one, and of a PSP spin-off.[^ref-45] See [[CXL - Leisure Suit Larry - Island Tale]].
+- **Leisure Suit Larry: Island Tale.** High Voltage Software's sequel to Magna Cum Laude, for PlayStation 2, Xbox and PC, was "cancelled at about 70% complete," according to its user interface lead.[^ref-46] An earlier, 2016 version of the same portfolio page says about 90%.[^ref-47] A former High Voltage staffer told GameSpot in January 2006 that the studio's layoffs followed the cancellation of an untitled console sequel, possibly this one, and of a PSP spin-off.[^ref-45] See [[CXL - Leisure Suit Larry - Island Tale]].
 
 ## See Also
 
@@ -162,7 +160,7 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 
 ## References
 
-[^ref-1]: [MobyGames - Leisure Suit Larry Series (Wayback, 2023-10-06)](https://web.archive.org/web/20231006110849/https://www.mobygames.com/group/6/leisure-suit-larry-series/) – Series scope, Larry Lovage, Larry 4's official name "The Missing Floppies"
+[^ref-1]: [MobyGames - Leisure Suit Larry Series (Wayback, 2023-10-06)](https://web.archive.org/web/20231006110849/https://www.mobygames.com/group/6/leisure-suit-larry-series/) – Series scope, Larry 4's official name "The Missing Floppies"
 [^ref-2]: [Guinness World Records - Best-Selling Sleeper Hit](https://www.guinnessworldrecords.com/world-records/88873-best-selling-videogame-sleeper-hit) – Official record documentation
 [^ref-3]: [Al Lowe Biography](https://allowe.com/al/bio1.html) – Joined Sierra 1982, Disney titles, "adult" genre, California "Leisure Suit Larry" bill
 [^ref-4]: [Sierra Gamers - Al Lowe](https://www.sierragamers.com/al-lowe/) – "Designer & Programmer 1982-1998"; gameography incl. Dragon's Keep (1982), Troll's Tale (1983)
@@ -211,3 +209,12 @@ Larry's nephew, introduced in Magna Cum Laude (2004), the first entry with full 
 [^ref-47]: [Chad Mirshak – Leisure Suit Larry 2: Island Tale (portfolio, Wayback, November 6, 2016)](https://web.archive.org/web/20161106091440/http://superpixelsprite.com/leisure-suit-larry-2-island-tale) – earlier version of the portfolio page: "Cancelled at about 90% complete"
 [^ref-48]: [Al Lowe – Is Larry Dead?](https://allowe.com/games/larry/history-of-larry/is-larry-dead.html) – "On February 22, 1999, Sierra informed me they were going to stop development of Leisure Suit Larry 8: Lust in Space"
 [^ref-49]: [GameRankings – Leisure Suit Larry: Box Office Bust, PlayStation 3 (Wayback, May 1, 2013)](https://web.archive.org/web/20130501082351/http://www.gamerankings.com/ps3/944567-leisure-suit-larry-box-office-bust/index.html) – 16.00%
+[^ref-50]: [Delisted Games – The last two Leisure Suit Larry games are being delisted on October 23rd](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) – update of October 23, 2026: "GOG has confirmed that the games will be leaving their storefront today as well"
+[^ref-51]: [Metacritic – Leisure Suit Larry: Magna Cum Laude (PC)](https://www.metacritic.com/game/leisure-suit-larry-magna-cum-laude/critic-reviews/?platform=pc) – Metascore 59
+[^ref-52]: [Metacritic – Leisure Suit Larry: Box Office Bust (PC)](https://www.metacritic.com/game/leisure-suit-larry-box-office-bust/critic-reviews/?platform=pc) – Metascore 20
+[^ref-53]: [Metacritic – Leisure Suit Larry: Reloaded (PC)](https://www.metacritic.com/game/leisure-suit-larry-reloaded/critic-reviews/?platform=pc) – Metascore 56
+[^ref-54]: [Metacritic – Leisure Suit Larry: Wet Dreams Don't Dry (PC)](https://www.metacritic.com/game/leisure-suit-larry-wet-dreams-dont-dry/critic-reviews/?platform=pc) – Metascore 72
+[^ref-55]: [Metacritic – Leisure Suit Larry: Wet Dreams Dry Twice (PC)](https://www.metacritic.com/game/leisure-suit-larry-wet-dreams-dry-twice/critic-reviews/?platform=pc) – Metascore 73
+[^ref-56]: [GOG – Leisure Suit Larry](https://www.gog.com/en/game/leisure_suit_larry) – "© 2013 The Codemasters Software Company Limited"
+[^ref-57]: [VentureBeat – Leisure Suit Larry creator Al Lowe leaves Replay Games (December 11, 2013, Wayback)](http://web.archive.org/web/20131217173524/http://venturebeat.com:80/2013/12/11/leisure-suit-larry-creator-al-lowe-leaves-replay-games-exclusive/?author=Dean) – with Lowe's corrected statement
+[^ref-58]: [PC Gamer – Watch a gameplay trailer for Leisure Suit Larry: Wet Dreams Don't Dry](https://www.pcgamer.com/watch-a-gameplay-trailer-for-leisure-suit-larry-wet-dreams-dont-dry/) – "series creator Al Lowe is not involved"
