@@ -10,7 +10,7 @@ series: Hi-Res Learning
 engine: Dragon's Keep engine
 protagonist: Unnamed Child
 sierra_lineage: Core Sierra
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 description: Dragon's Keep is a children's educational adventure game by Al Lowe and
   friends, written in 1982 and first sold by SunnySide Soft for the Apple II, re-released
   by Sierra On-Line in 1983 and ported to the Atari 8-bit and Commodore 64 in 1984.
@@ -18,7 +18,7 @@ tags: [1980s, adventure, al-lowe, hi-res-learning, sierra]
 ---
 # Dragon's Keep
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -57,7 +57,7 @@ Each screen offers up to three choices[^ref-18][^ref-24]. This choose-your-own-a
 
 ### Structure and Progression
 
-The game includes an interactive color and music exercise at startup[^ref-8]. Players navigate through a house and its surroundings, encountering each of the sixteen animals in various hiding spots[^ref-24]. *Renga in Blue* notes that not every path works both ways: after going into the back yard there is no option to return to the front of the house, and leaving the school sends the player back to the front of the house[^ref-18].
+The game includes an interactive color and music exercise at startup[^ref-8]. Players navigate through a house and its surroundings, 26 locations in all by *Ahoy!*'s count[^ref-42], encountering each of the sixteen animals in various hiding spots[^ref-24]. *Renga in Blue* notes that not every path works both ways: after going into the back yard there is no option to return to the front of the house, and leaving the school sends the player back to the front of the house[^ref-18].
 
 - **House Interior:** A few rooms on the first and second floors, the basement and the roof[^ref-24]
 - **Surrounding Areas:** Several spots outside, including a field, a barn and a tall tree in *Peelings II*'s sample text[^ref-24]; *Renga in Blue* also describes a zoo and a school, the latter reached from the back yard via a river, a mountain with a train station and a bus stop[^ref-18]
@@ -68,13 +68,13 @@ An animal cannot be freed while the dragon is in the same picture, so the player
 
 Some situations require careful consideration of safety. For example, when encountering a sleeping bear, the game warns: "That is not a good idea! Bears can hurt you. Maybe you can help him without waking him"[^ref-8].
 
-The game included a large map with peel-off stickers as part of its packaging, allowing children to track their progress in rescuing animals[^ref-7]. As the child finds animals, he or she can place the matching sticker on the labeled circles on the map[^ref-25].
+The game included a large map with peel-off stickers as part of its packaging, allowing children to track their progress in rescuing animals[^ref-7]. As children find animals, they can place the matching sticker on the labeled circles on the map[^ref-25].
 
 ## Reception
 
 ### Contemporary Reviews
 
-The earliest review found, in *Softalk* (February 1983), said the game "really works": "The level of the vocabulary is appropriate and the content is challenging, yet manageable." It singled out the mood and tone, noting that children "are never put down for making moves that don't achieve the results they expected"[^ref-35]. *Softalk* gave SunnySide's price as $39.95[^ref-35]; Sierra's Apple II version was listed at $29.95[^ref-24][^ref-26], as was the Atari version in ANALOG[^ref-28]. The SCAT Newsletter gave $34.95 for the Atari version[^ref-29].
+The earliest review found, in *Softalk* (February 1983), said the game "really works": "The level of the vocabulary is appropriate and the content is challenging, yet manageable." It singled out the mood and tone, noting that children "are never put down for making moves that don't achieve the results they expected"[^ref-35]. *Softalk* gave SunnySide's price as $39.95[^ref-35]; Sierra's Apple II version was listed at $29.95[^ref-24][^ref-26], as was the Atari version in ANALOG[^ref-28]. The SCAT Newsletter gave $34.95 for the Atari version[^ref-29], and *Softalk*'s November 1983 buying guide listed the game from Sierra at the same price[^ref-41].
 
 *Computer Gaming World* reviewed the Apple II version in its July–August 1983 issue. Bob Proctor noted that the game was "originally published by Sunnyside Software but now being marketed by Sierra On-line" at $29.95, and that it was "designed especially for second-graders". Proctor judged it "very well done" and concluded: "It is highly recommended"[^ref-16]. *Renga in Blue* also describes a long 1983 *InfoWorld* review by Jay Lucas, which opens with a complaint about the limited vocabularies of parser adventures and says the game "cleverly avoids" such issues[^ref-18].
 
@@ -82,9 +82,9 @@ The earliest review found, in *Softalk* (February 1983), said the game "really w
 
 *Electronic Games* (March 1984) also approved. Joyce Worley found the sound track "quite unpretentious" and thought "a few dragonish roars might have added a little spice," but concluded: "There's hardly any young arcader who wouldn't get a kick out of Dragon's Keep. It's a good introduction to adventure gaming that's guaranteed to be easy enough to keep from daunting any youthful spirits, yet offers an entertaining challenge that kids will want to play over and over again."[^ref-23]
 
-Not every contemporary review was as warm. *Family Computing* (December 1983) reported that "some kids complain that the map in Dragon's Keep is confusing and unclear," noting that several routes, such as those between the school and the front of the house or the field and the zoo, were left off it. It also observed that the lack of a save option means each game must be started again from the beginning, and judged that "the actual educational value of these games is limited." Its closing line: "Better these two be regarded as simple introductions to fantasy adventures for young children, and leave it at that"[^ref-26]. In *Creative Computing*'s November 1983 evaluation of the Hi-Res Learning Games, Betsy Staples described each scene as "depicted in splendid hi-res graphics," but wrote that the dragon's hi-res image slows play "as his hi-res image spreads out on the screen pixel-by-pixel," that "we did, however, get tired of waiting for the hi-res pictures to materialize," and that players "had trouble remembering whether to press RETURN or the spacebar" (Staples suggested choosing by number key instead). Staples also found that the dragon "becomes tiresome very quickly." The verdict was still favorable: "We like Dragon's Keep," adding that it "could certainly be useful in the classroom as a cooperative venture"[^ref-25].
+Not every contemporary review was as warm. *Family Computing* (December 1983) reported that "some kids complain that the map in Dragon's Keep is confusing and unclear," noting that several routes, such as those between the school and the front of the house or the field and the zoo, were left off it. It also observed that the lack of a save option means each game must be started again from the beginning, and judged that "the actual educational value of these games is limited." Its closing line: "Better these two be regarded as simple introductions to fantasy adventures for young children, and leave it at that"[^ref-26]. In *Creative Computing*'s November 1983 evaluation of the Hi-Res Learning Games, Betsy Staples described each scene as "depicted in splendid hi-res graphics," but wrote that the dragon's hi-res image slows play "as his hi-res image spreads out on the screen pixel-by-pixel," that "we did, however, get tired of waiting for the hi-res pictures to materialize," and that players "had trouble remembering whether to press RETURN or the spacebar" (Staples suggested choosing by number key instead). Staples also found that the dragon "becomes tiresome very quickly." The verdict was still favorable: "We like Dragon's Keep," adding that it "could certainly be useful in the classroom as a cooperative venture"[^ref-25]. The magazine's 1984 *Software Buyer's Guide* reused much of the review and gave the game a "Silver" seal[^ref-39].
 
-A commenter on the Gaming After 40 playthrough wrote in 2014: "This was my favorite computer game when I was in elementary school"[^ref-8].
+*Compute!'s Gazette* (December 1984) reviewed the Commodore 64 versions of Dragon's Keep and Troll's Tale together: "Both games are well designed and fun to play." It noted that Dragon's Keep, meant for ages seven and up, teaches compass directions, and that the programs "provide guidance to those who may get frustrated"[^ref-40].
 
 ### Modern Assessment
 
@@ -167,7 +167,7 @@ Dragon's Keep's pictures were made with The Graphics Magician, Penguin Software'
 
 ### Technical Issues
 
-The IBM PC/PCjr version is unconfirmed. The © 1984 multi-platform manual has IBM PC/PCjr loading instructions and credits[^ref-20], and *Computer Entertainer*'s August 1984 review says the game was "also available for" the IBM PC[^ref-27]. In a MobyGames forum discussion, one contributor objected that a manual is "not proof of existence; there have been many manuals published with instructions for ports that never surfaced"[^ref-13]. The original submitter then cited 1984 mail-order ads, a 1985 book listing it for the PCjr and 1986 graphics-card ads, and a site approver restored the entry "until further notice". Another participant added: "Let's hope we eventually find this one"[^ref-13].
+The IBM PC/PCjr version is unconfirmed. The © 1984 multi-platform manual has IBM PC/PCjr loading instructions and credits[^ref-20], and *Computer Entertainer*'s August 1984 review says the game was "also available for" the IBM PC[^ref-27]. *Creative Computing*'s 1984 *Software Buyer's Guide* lists the game for the IBM PC and PCjr in two places, and its Sierra directory adds the Coleco Adam, at $29.95 on disk[^ref-39]. These are listings, not surviving copies. In a MobyGames forum discussion, one contributor objected that a manual is "not proof of existence; there have been many manuals published with instructions for ports that never surfaced"[^ref-13]. The original submitter then cited 1984 mail-order ads, a 1985 book listing it for the PCjr and 1986 graphics-card ads, and a site approver restored the entry "until further notice". Another participant added: "Let's hope we eventually find this one"[^ref-13].
 
 The Gaming After 40 blog noted one specific issue: the victory message blinks by too quickly for young readers[^ref-8].
 
@@ -199,8 +199,7 @@ Internet Archive hosts several versions of the game, including Apple II and Atar
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam as of December 29, 2026
-- 1984 release is considered abandonware[^ref-10]
+- Not sold on GOG or Steam
 
 **Download / Preservation**
 - [Internet Archive – Apple II 4am Crack](https://archive.org/details/DragonsKeep4amCrack) – Preserved Apple II version
@@ -259,3 +258,7 @@ Internet Archive hosts several versions of the game, including Apple II and Atar
 [^ref-36]: [Al Lowe – Games and Downloads](https://allowe.com/downloads/games.html) – "the first computer game I ever programmed"; written in Applesoft BASIC "in the summer of 1982"
 [^ref-37]: [Sierra Chest – Dragon's Keep engine (Wayback, 2025)](https://web.archive.org/web/2025/https://www.sierrachest.com/index.php?a=engines&id=38) – engine description and the games that used it
 [^ref-38]: [Sierra Chest – Dragon's Keep credits (Wayback, 2025)](https://web.archive.org/web/2025/https://www.sierrachest.com/index.php?a=games&id=357&title=dragons-keep&fld=making) – programming, text and graphics credits by platform
+[^ref-39]: [Creative Computing Software Buyer's Guide 1984](https://archive.org/details/creative-computing-software-buyers-guide-1984) – p. 31: profile with "Silver" seal, "48K Apple, IBM PC, PCjr", $29.95; p. 84: Sierra directory, "Apple, Adam, IBM PC & PCjr"
+[^ref-40]: [Compute!'s Gazette, no. 18 (December 1984)](https://archive.org/details/computes-gazette-issue-18-december-1984) – joint review of the Commodore 64 versions of Dragon's Keep and Troll's Tale, ending on p. 86; $29.95
+[^ref-41]: [Softalk, November 1983](https://archive.org/details/softalkv4n03nov1983) – software listing: Dragon's Keep, Sierra On-Line, $34.95
+[^ref-42]: [Ahoy!, July 1984](https://archive.org/stream/ahoy_magazine/Ahoy-007_djvu.txt) – educational software article, p. 66: "Twenty-six different locations can be explored"; grades 2 to 4
