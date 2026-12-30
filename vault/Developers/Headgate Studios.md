@@ -6,11 +6,11 @@ defunct: 2017
 headquarters: "Bountiful, Utah, United States (Salt Lake City from 2010)"
 notable_games: ["Front Page Sports: Golf", "PGA Championship Golf series", "Tiger Woods PGA Tour (Windows versions)"]
 parent_company: "Sierra On-Line (1996-1999); Electronic Arts (2006-2017)"
-last_updated: '2026-12-23'
+last_updated: '2026-12-30'
 ---
 # Headgate Studios
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -39,7 +39,7 @@ Sources disagree on when Sierra sold the studio back to Cook:
 
 No period source for the sale has been found.
 
-The vault's pages for PGA Championship Golf 2000, its Titanium Edition and the 2001 Collector's Edition all list Sierra as publisher.
+Sierra Sports was still publishing Headgate's golf games in December 2000, when it released the PGA Championship Golf 2000 Titanium Edition.[^ref-33]
 
 ### Electronic Arts (2000 onward)
 
@@ -104,3 +104,4 @@ Other work (not Sierra-published): Tiger Woods PGA Tour for Windows (EA Sports, 
 [^ref-30]: [MobyGames - Front Page Sports: Golf - Add on Course: Black Diamond Ranch](https://www.mobygames.com/game/247557/front-page-sports-golf-add-on-course-black-diamond-ranch/) — 1997, Windows
 [^ref-31]: [MobyGames - Front Page Sports: Golf - Add on Course: Pasatiempo Golf Club](https://www.mobygames.com/game/247558/front-page-sports-golf-add-on-course-pasatiempo-golf-club/) — 1997, Windows
 [^ref-32]: [MobyGames - PGA Championship Golf](https://www.mobygames.com/game/32505/pga-championship-golf/) — Windows, 1998, United Kingdom; common title "PGA Championship Golf '99"; developed by Headgate Studios Inc., distributed by Cendant Software UK Ltd.
+[^ref-33]: [GameSpot – In Stores: PGA Championship Golf 2000 Titanium](https://www.gamespot.com/articles/in-stores-pga-championship-golf-2000-titanium/1100-2663592/) – December 11, 2000; released by Sierra Sports, developed by Headgate Studios
