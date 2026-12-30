@@ -511,7 +511,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2008 - Red Baron Arcade|Red Baron Arcade]] — Series: Red Baron, Type: Arcade Flight Combat Simulator
 
 ### 2009
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Series: 3-D Ultra Minigolf, Type: Sports
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Series: 3-D Ultra Minigolf, Type: Sports
 - [[2009 - Gobliiins 4|Gobliiins 4]] — Series: Gobliiins, Type: Adventure
 - **[[2009 - Leisure Suit Larry - Box Office Bust|Leisure Suit Larry - Box Office Bust]]** — Series: Leisure Suit Larry, Type: Action-Adventure
 - [[2009 - Thexder Neo|Thexder Neo]] — Series: Thexder, Type: Action/Shooter

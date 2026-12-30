@@ -158,7 +158,7 @@ Adventures 2 is documented across multiple gaming databases including MobyGames[
 
 ## See Also
 
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe|← Previous: 3D Ultra Minigolf Adventures Deluxe]]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe|← Previous: 3D Ultra Minigolf Adventures Deluxe]]
 
 - [[1995 - 3-D Ultra Pinball]]
 - [[1996 - 3-D Ultra Pinball - Creep Night]]

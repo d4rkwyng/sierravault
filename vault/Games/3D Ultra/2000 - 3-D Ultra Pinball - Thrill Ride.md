@@ -188,7 +188,7 @@ The game was included in two compilations from 2004, *10 Spiele-Hits Vol. 2* and
 - [[1999 - 3-D Ultra Radio Control Racers]]
 - [[2000 - Maximum Pool]]
 - [[2006 - 3D Ultra MiniGolf Adventures]]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe]]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe]]
 - [[2010 - 3-D Ultra MiniGolf Adventures 2]]
 
 ## References

@@ -212,7 +212,7 @@ The Deluxe version, released in 2000, was an enhanced release. The D.I.C.E. data
 - [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition]]
 - [[2000 - Maximum Pool]]
 - [[2006 - 3D Ultra MiniGolf Adventures]]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe]]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe]]
 - [[2010 - 3-D Ultra MiniGolf Adventures 2]]
 
 - **Related:** [[1995 - 3-D Ultra Pinball]], [[1998 - 3-D Ultra MiniGolf Deluxe]]

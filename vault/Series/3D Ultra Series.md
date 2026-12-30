@@ -39,7 +39,7 @@ The 3D Ultra series is Sierra's casual-game line of pinball, mini-golf, model-tr
 | 2000 | [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition\|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] | Racing | Windows | Dynamix / Sierra On-Line |
 | 2000 | [[2000 - Maximum Pool\|Maximum Pool]] | Pool (successor to Cool Pool) | Windows, Dreamcast, Mac[^ref-15] | Dynamix / Sierra Sports[^ref-17] |
 | 2006 | [[2006 - 3D Ultra MiniGolf Adventures\|3D Ultra MiniGolf Adventures]] | Mini-golf | Windows (2006), Xbox 360 (2007), Xbox One (2017)[^ref-4][^ref-20] | Wanako Games / Vivendi Games (Sierra Online) |
-| 2009 | [[2007 - 3D Ultra Minigolf Adventures Deluxe\|3D Ultra MiniGolf Adventures Deluxe]] | Mini-golf (Adventures plus its *Lost Island* expansion)[^ref-30] | Windows (Steam)[^ref-22] | Wanako Games / Activision[^ref-22] |
+| 2009 | [[2009 - 3D Ultra Minigolf Adventures Deluxe\|3D Ultra MiniGolf Adventures Deluxe]] | Mini-golf (Adventures plus its *Lost Island* expansion)[^ref-30] | Windows (Steam)[^ref-22] | Wanako Games / Activision[^ref-22] |
 | 2010 | [[2010 - 3-D Ultra MiniGolf Adventures 2\|3-D Ultra MiniGolf Adventures 2]] | Mini-golf | Xbox 360, PlayStation 3 | Wanako Games / Konami[^ref-18] |
 
 Platforms, years and companies follow each game's SierraVault page; the *Adventures Deluxe* page dates its Steam release to 2009, while the Steam store page shows the original December 20, 2006 release date (see Playing Today).[^ref-22]

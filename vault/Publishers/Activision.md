@@ -52,7 +52,7 @@ Microsoft completed its acquisition of Activision Blizzard on October 13, 2023,[
 
 - **1989** — [[1989 - Die Hard|Die Hard]] — Notes: Developed by Dynamix
 - **1989** — MechWarrior — Notes: Developed by Dynamix
-- **2009** — [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Notes: Developed by Wanako Games; Windows PC via Steam[^ref-27]
+- **2009** — [[2009 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra Minigolf Adventures Deluxe]] — Notes: Developed by Wanako Games; Windows PC via Steam[^ref-27]
 - **2015** — [[2015 - King's Quest|King's Quest]] — Notes: Episodic reboot by The Odd Gentlemen, Sierra label
 
 ### Other Activision-Published (Synergistic)

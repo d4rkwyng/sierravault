@@ -1,6 +1,7 @@
 ---
 title: 3D Ultra Minigolf Adventures Deluxe
 release_year: 2009
+aliases: ["games/3d-ultra/2007-3d-ultra-minigolf-adventures-deluxe"]
 developer: Wanako Games
 designer: null
 publisher: Activision
@@ -10,7 +11,7 @@ series: 3-D Ultra Minigolf
 engine: null
 protagonist: Hector, Rosie, Joe, or Kate (player-selected)
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 description: '*3D Ultra Minigolf Adventures Deluxe* is a miniature golf game developed by
   Wanako Games and published by Activision on Steam on July 23, 2009, a re-release of the
   2006 game 3D Ultra Minigolf Adventures.'
@@ -19,7 +20,7 @@ last_modified: 2026-03-15T15:49:44-07:00
 ---
 # 3D Ultra Minigolf Adventures Deluxe
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 

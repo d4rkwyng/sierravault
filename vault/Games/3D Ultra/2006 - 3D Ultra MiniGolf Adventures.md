@@ -191,7 +191,7 @@ The Xbox 360 version sold 11,049 units worldwide by January 2011, rising to 34,4
 
 ### Collections
 
-The game was released on Steam on July 23, 2009, published by Activision.[^ref-21] The store page lists it as "3D Ultra Minigolf Adventures",[^ref-4] while its Steam Community hub is titled "3D Ultra Minigolf Adventures Deluxe".[^ref-20] It is still sold on Steam.[^ref-4] The Steam listing corresponds to the separate page [[2007 - 3D Ultra Minigolf Adventures Deluxe]]. MobyGames also lists an Xbox One release dated April 20, 2017.[^ref-16]
+The game was released on Steam on July 23, 2009, published by Activision.[^ref-21] The store page lists it as "3D Ultra Minigolf Adventures",[^ref-4] while its Steam Community hub is titled "3D Ultra Minigolf Adventures Deluxe".[^ref-20] It is still sold on Steam.[^ref-4] The Steam listing corresponds to the separate page [[2009 - 3D Ultra Minigolf Adventures Deluxe]]. MobyGames also lists an Xbox One release dated April 20, 2017.[^ref-16]
 
 ### Sequel
 
@@ -223,7 +223,7 @@ GameSpot summed the game up as "a bit of fun when played with friends, but the s
 ## See Also
 
 - [[3D Ultra Series]]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe|Next: 3D Ultra Minigolf Adventures Deluxe]]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe|Next: 3D Ultra Minigolf Adventures Deluxe]]
 - [[1995 - 3-D Ultra Pinball]]
 - [[1996 - 3-D Ultra Pinball - Creep Night]]
 - [[1997 - 3-D Ultra MiniGolf]]

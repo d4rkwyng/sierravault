@@ -156,7 +156,7 @@ In Germany the game was sold as *Funk-Flitzer*.[^ref-37] The full game was on th
 - [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition]]
 - [[2000 - Maximum Pool]]
 - [[2006 - 3D Ultra MiniGolf Adventures]]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe]]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe]]
 - [[2010 - 3-D Ultra MiniGolf Adventures 2]]
 
 ## References

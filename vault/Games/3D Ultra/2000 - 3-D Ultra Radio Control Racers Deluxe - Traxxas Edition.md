@@ -213,7 +213,7 @@ RC Racers LAN Mod, an unofficial fan mod released in November 2026 and updated t
 - [[1999 - 3-D Ultra Radio Control Racers]]
 - [[2000 - 3-D Ultra Lionel TrainTown Deluxe]]
 - [[2006 - 3D Ultra MiniGolf Adventures]]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe]]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe]]
 - [[2010 - 3-D Ultra MiniGolf Adventures 2]]
 
 ## References

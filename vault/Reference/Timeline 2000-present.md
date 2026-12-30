@@ -113,7 +113,7 @@ For the independent-era chronology, see [[Timeline 1980-1999]]; for ownership co
 
 **Major releases:**
 - [[2009 - Gobliiins 4|Gobliiins 4]] (Société Pollene / Pierre Gilhodes — independent, not Activision-published; released March 11, 2009)[^ref-18]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra MiniGolf Adventures Deluxe]] (Wanako Games / Activision; Steam, July 23, 2009)[^ref-104][^ref-120]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe|3D Ultra MiniGolf Adventures Deluxe]] (Wanako Games / Activision; Steam, July 23, 2009)[^ref-104][^ref-120]
 - [[2009 - Leisure Suit Larry - Box Office Bust|Leisure Suit Larry: Box Office Bust]] (Team17 / Codemasters; Europe March 27, 2009, North America March 31, 2009)[^ref-62]
 - [[2009 - Thexder Neo|Thexder Neo]] (Zereo / Square Enix; PlayStation Portable, October 1, 2009)[^ref-63]
 

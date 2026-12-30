@@ -219,7 +219,7 @@ Modern players can run the Windows version, though manual cue control may cause 
 - [[1999 - 3-D Ultra Radio Control Racers]]
 - [[2000 - 3-D Ultra Lionel TrainTown Deluxe]]
 - [[2000 - 3-D Ultra Pinball - Thrill Ride]]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe]]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe]]
 - [[2010 - 3-D Ultra MiniGolf Adventures 2]]
 
 ## References

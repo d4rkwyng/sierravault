@@ -204,7 +204,7 @@ The game is not sold on major digital stores. GOG's Dreamlist entry for the orig
 - [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition]]
 - [[2000 - Maximum Pool]]
 - [[2006 - 3D Ultra MiniGolf Adventures]]
-- [[2007 - 3D Ultra Minigolf Adventures Deluxe]]
+- [[2009 - 3D Ultra Minigolf Adventures Deluxe]]
 - [[2010 - 3-D Ultra MiniGolf Adventures 2]]
 
 ## References
