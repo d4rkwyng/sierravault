@@ -11,9 +11,7 @@ engine: null
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
 last_updated: '2026-12-30'
-description: 'Front Page Sports: Football (often referred to as Front Page Sports
-  Football 92 or simply FPS Football) was the inaugural entry in Dynamix''s Front
-  Page Sports football series, released for DOS in 1992.'
+description: 'Front Page Sports: Football (1992) is a DOS football simulation from Dynamix that joined arcade play, a play editor and multi-season leagues. It was the first game in the Front Page Sports series.'
 tags: [1990s, dynamix, front-page-sports, sierra]
 ---
 # Front Page Sports: Football
@@ -22,11 +20,9 @@ tags: [1990s, dynamix, front-page-sports, sierra]
 
 ## Overview
 
-Front Page Sports: Football (often referred to as Front Page Sports Football 92 or simply FPS Football) was the first in a series of football simulations from Sierra's [[Dynamix]] studio, and that studio's first sports simulation[^ref-1]. MobyGames describes it as "an ambitious simulation of North American football that tried to combine the arcade, coaching, and simulation football game experiences into a single package"[^ref-25]. It was released for DOS in 1992, developed and published by Dynamix, Inc.;[^ref-25] the company's copyright registration gives November 19, 1992 as the date of first publication.[^ref-39]
+Front Page Sports: Football is a football simulation for DOS from Sierra's [[Dynamix]] studio. It was the studio's first sports game[^ref-33] and the first in the [[Front Page Sports Series]]. MobyGames describes it as "an ambitious simulation of North American football that tried to combine the arcade, coaching, and simulation football game experiences into a single package"[^ref-25]. Dynamix's copyright registration gives November 19, 1992 as the date of first publication[^ref-39].
 
-The Front Page Sports series was notable for being one of the first football simulations to include a career mode where players aged and retired, and for the number of statistics it offered[^ref-1]. The game shipped with about two hundred stock plays and a play editor for creating new plays or editing existing ones[^ref-25]. Computer Gaming World named it the 1993 Sports Game of the Year, citing "the ability to design and implement custom plays"[^ref-28].
-
-The game rated players from 0 to 99 in eight performance classifications and recorded more than 300 statistical categories[^ref-1][^ref-34]. Play styles ranged from joystick control of individual players to simulating an entire game in a few seconds[^ref-25].
+The game shipped with about 200 stock plays and an editor for changing them or drawing new ones[^ref-25][^ref-40]. Its leagues could run for many seasons, with players who aged and retired[^ref-41]. Computer Gaming World named it the 1993 Sports Game of the Year, citing "the ability to design and implement custom plays"[^ref-28].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-25]
@@ -41,80 +37,69 @@ The game rated players from 0 to 99 in eight performance classifications and rec
 
 ## Story Summary
 
-As a sports simulation game, Front Page Sports: Football does not feature a traditional narrative story. The game divides itself into three separate but directly connected sections: on-field action, coaching playbook, and team management[^ref-1][^ref-34]. The "story" emerges through career/league play, in which a franchise is built and managed over multiple seasons[^ref-1].
+Front Page Sports: Football has no story. The player runs a fictional football franchise, on the field, in the playbook and in the front office[^ref-34].
 
-In career leagues, players' potential and actual ratings could be affected by training, injuries and aging[^ref-1][^ref-34].
-
-The first game had no license from the NFL or its players' association, so all teams and players were fictional[^ref-1]. Almost every detail of a franchise could be customized: team name, nickname, head coach, jersey colors, stadium type (domed or outdoor) and nearest city[^ref-1]. Rosters featured 47-man teams with injured reserve, free-agent pools, drafting, training camp and trading[^ref-1][^ref-34].
+The game had no license from the NFL or its players' association, so its teams and players were invented[^ref-1][^ref-42]. Owners could choose a team's name, nickname, head coach, jersey colors, home city and stadium, domed or open[^ref-34].
 
 ## Gameplay
 
 ### Interface and Controls
 
-The game supported keyboard, mouse and dual joysticks[^ref-1]; MobyGames lists mouse and analog joystick support[^ref-27]. The on-field/arcade play offered three skill levels with full or partial control of the action and coaching duties[^ref-1]. The view of the action could be switched between nine fixed camera positions[^ref-1].
-
-The play editor used a point-and-click drawing interface to alter any of the more than 200 stock plays, which were divided among standard offensive and defensive formations, or to create new ones[^ref-1]. A VCR-style instant-replay system let players view, edit and save key plays as a highlight film[^ref-1].
+The game could be played with keyboard, mouse or two joysticks, at three skill levels that gave the player full or partial control of the action and the coaching[^ref-34]. Nine fixed camera positions were available during play, and a free-floating camera in the instant replay. Replays could be edited and saved as a highlight film[^ref-34].
 
 ### Structure and Progression
 
-The game offered several modes of play:
+- **Exhibition:** a single game against the computer or a second player[^ref-34]
+- **Single season:** a league in one of five sizes, ending in playoffs and a championship game[^ref-34]
+- **Career league:** season after season, with training, injuries and aging changing each player's ratings[^ref-34]
 
-- **Exhibition:** Single games against the computer or head to head against another player[^ref-1]
-- **Single Season:** League seasons in one of five league sizes, with one or two conferences of up to three divisions each, ending in playoffs and a Super Bowl-style final[^ref-1]
-- **Career/League Play:** Multi-season play with player aging, injuries and development[^ref-1]
-- **Multiplayer:** Same/split-screen for 1-2 players[^ref-27]
+Teams carried 47 players, plus injured reserve, and could draft, trade and sign free agents[^ref-34]. A league could hold up to 1,400 players, each rated in eight categories[^ref-43]. Home city and stadium type affected the weather, which in turn affected the field and the players[^ref-34].
 
-Stadium type and nearest city directly influenced weather, temperature, humidity and precipitation, which in turn affected field conditions and player performance[^ref-1].
+COMPUTE! counted more than 300 categories of statistics[^ref-34]. Sierra's own magazine gave both "over 300" and "over 350" in the same issue[^ref-43].
 
 ### Puzzles and Mechanics
 
-While not featuring traditional puzzles, Front Page Sports: Football presented strategic challenges through its play design and management systems. Players faced decisions about:
+The play editor worked by pointing and clicking. Each athlete's path was drawn as a line, with "logic boxes" setting how that athlete would react as the play unfolded[^ref-34]. New plays could be tried in practice, with or without an opposing side[^ref-34].
 
-- **Play Calling and Design:** Choosing from, editing, or adding to the roughly 200 stock plays[^ref-25]
-- **Roster Management:** Injured reserve, free agents, drafting, training camp and trades[^ref-1]
-- **Player Development:** Training, injuries and aging affected ratings in career leagues[^ref-1]
+Sierra said the computer coach could "learn" from its human opponent "by noting patterns and counteracting the human's strategy"[^ref-43]. Computer teams also had different "personalities", such as aggressive or conservative, that could change with their results[^ref-41].
 
-The game did not include a player editor, but the community produced shareware utilities for editing players and user-created rosters[^ref-1].
+Players' names and skills could be edited for an exhibition game, but not for a full season[^ref-42]. Other programs filled the gap: shareware editors and unofficial files for the 1992 NFL season were soon in circulation[^ref-34][^ref-42].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Computer Gaming World's October 1993 issue (#111) announced: "The winner of 1993 Sports Game of the Year is: Front Page Sports: Football (Dynamix), Patrick Cook, designer. This football game literally brought an extra dimension to the look of computer football games and extra depth to such games with the ability to design and implement custom plays."[^ref-28][^ref-37] As of December 2026 MobyGames lists a critics' average of 80% from 9 ratings and a Moby Score of 7.7[^ref-25].
+Computer Gaming World's October 1993 issue (#111) announced: "The winner of 1993 Sports Game of the Year is: Front Page Sports: Football (Dynamix), Patrick Cook, designer. This football game literally brought an extra dimension to the look of computer football games and extra depth to such games with the ability to design and implement custom plays."[^ref-28][^ref-37] As of December 2026 MobyGames lists a critics' average of 80% from 9 ratings and a Moby Score of 7.7, which includes only two player ratings[^ref-25].
 
-Computer Gaming World's March 1993 issue (#104) reviewed it alongside two other football games. Wallace Poulter wrote that it "represents the first foray into sports by the Dynamix, part of the Sierra stable. A better debut would be harder to imagine," and called the play editor "the real breakthrough," since "both offensive and defensive plays can be crafted"[^ref-33]. He also listed problems: "With a 386/33 and 2 megs of RAM, the animation speed was slow," the program "takes forever to simulate a single game and simulating an entire weekly schedule is terribly slow," and the 120-page manual "could actually use more information and more diagrams." He concluded that with some fine tuning it "will be a contender for best Sports game on the market"[^ref-33].
+Computer Gaming World's March 1993 issue (#104) reviewed it alongside two other football games. Wallace Poulter wrote that it "represents the first foray into sports by the Dynamix, part of the Sierra stable. A better debut would be harder to imagine," and called the play editor "the real breakthrough," since "both offensive and defensive plays can be crafted"[^ref-33]. Poulter also listed problems: "With a 386/33 and 2 megs of RAM, the animation speed was slow," the program "takes forever to simulate a single game and simulating an entire weekly schedule is terribly slow," and the 120-page manual, though full of tutorials, "could actually use more information and more diagrams." The review expected a tuned-up sequel to be "a contender for best Sports game on the market" and closed by calling this one "the Super Bowl of Football Simulations"[^ref-33].
 
-*PC Games* compared it with *John Madden Football II* in January 1993, working from an unfinished copy. Wayne Kawamoto wrote that in "play creation and editing, Front Page can't be touched" and concluded: "If you have to pick, pick Front Page."[^ref-40]
+*PC Games* compared it with *John Madden Football II* in January 1993, working from an unfinished copy. Wayne Kawamoto wrote that in "play creation and editing, Front Page can't be touched," though choosing between the two was "almost a coin toss" and "the hard-core strategic player may enjoy Madden more." The verdict: "If you have to pick, pick Front Page."[^ref-40]
 
-In *Computer Games Strategy Plus* (February 1993), Richard Lawrence called it "the best combination of action and coaching available on the market today." The only things missing, Lawrence wrote, were real NFL names and rosters and a modem option.[^ref-41]
+*Computer Game Review* ran three staff opinions in January 1993, scoring it 85, 95 and 88. One reviewer wrote that it "has about the best animation I've seen in a football game on the PC"; another that "there is no better football game on the market!"[^ref-45]
 
-*Game Players PC Entertainment*, which had voted it the best sports game of 1992, reviewed it in its March/April 1993 issue. Lee Buchanan thought its graphics and animation the best yet in a PC football game and its team management ahead of the competition, but warned that animation was "choppy and sluggish" on the minimum 386SX. Buchanan also regretted that a single game's statistics could not be seen while it was being played.[^ref-42]
+In *Computer Games Strategy Plus* (February 1993), Richard Lawrence called it "the best combination of action and coaching available on the market today." About the only things missing, Lawrence wrote, were real NFL names and rosters and a modem option.[^ref-41]
 
-COMPUTE! reviewed it in September 1993 (issue #156). Scott A. May called it "the most comprehensive and intuitive yet seen" in describing the playbook editor, whose "logic boxes" are "instructional scripts that tell each player how to react as a play unfolds"[^ref-34]. He also noted shortcomings: playbooks had to be memorized by "cryptic eight-character abbreviations," and simulating a weekly league schedule meant "agonizingly long periods of computer inactivity," averaging 11 minutes per game on a 25-MHz 80386[^ref-34]. His verdict: the game "kicks our perception of computer sports simulations into another dimension"[^ref-34].
+*Game Players PC Entertainment*, which had voted it the best sports game of 1992, reviewed it in its March/April 1993 issue. Lee Buchanan thought its graphics and animation the best yet in a PC football game and its team management ahead of the competition, but warned that animation was "choppy and sluggish" on the minimum 386SX. Buchanan also found the computer opponent weak: a touchdown behind with a minute to play, it would kick a field goal every time.[^ref-42]
 
-The series' reputation grew with its sequels. Computer Gaming World named the 1993 follow-up, Football Pro, its "PREMIER Sports Game of the Year" in June 1994 (issue #119)[^ref-35] and introduced it into its Hall of Fame in March 1996[^ref-36], and in November 1996 it ranked "FPS Football 1995" (Football Pro '95) 11th on its list of the best games of all time, noting the series had improved "up through FPS Football 95, winning an unprecedented three CGW Premier awards"[^ref-29]. That ranking belongs to the '95 edition, not the 1992 original.
+COMPUTE! reviewed it in September 1993 (issue #156). Scott A. May called the playbook editor "the most comprehensive and intuitive yet seen"[^ref-34]. May also noted shortcomings: playbooks had to be memorized by "cryptic eight-character abbreviations," and simulating a weekly league schedule meant "agonizingly long periods of computer inactivity," averaging 11 minutes per game on a 25-MHz 80386[^ref-34]. May's verdict: the game "kicks our perception of computer sports simulations into another dimension"[^ref-34].
 
 ### Modern Assessment
 
-Retrospective attention has mostly focused on the later Football Pro editions rather than the 1992 original. On VOGONS, in a thread about Front Page Sports Football Pro '96, one user called it "the BEST American Football Sim ever"[^ref-9], and a MyAbandonware user wrote of Football Pro '96, "This was the greatest game I ever had"[^ref-10].
-
-**Aggregate Scores:**
-- **MobyGames (Critics):** 80% (9 ratings), as of December 2026[^ref-25]
-- **MobyGames (Moby Score):** 7.7, as of December 2026[^ref-25]
+Allen McPheeters, the game's assistant director, later said that it "changed the face of computer sports by putting all the elements of the game (play design, lots of statistics, arcade play) into one package"; until then, "you'd have to buy two or three games to get all of them"[^ref-46].
 
 ## Development
 
 ### Origins
 
-Front Page Sports: Football was Dynamix's first sports simulation[^ref-1]. By then Sierra had acquired the "Oregon-based jack-of-all-trades games studio Dynamix"[^ref-2]. The game was designed to combine the arcade, coaching and simulation football experiences in one package[^ref-25].
+The game's two leads had both worked at Cinemaware. [[Patrick Cook]]'s earlier credits included *TV Sports Football*[^ref-43], and [[Allen Mcpheeters|Allen McPheeters]] came to Dynamix in August 1991, according to Sierra's magazine[^ref-43]. McPheeters later said that of the Cinemaware games, *TV Sports Football* had "probably had the most impact on my career," because it led to this one[^ref-46].
 
-Its two leads had both worked at Cinemaware. Patrick Cook's earlier credits included *TV Sports Football*, and Allen McPheeters, a former Sierra programmer, joined Dynamix in August 1991 after working at Cinemaware as an associate producer.[^ref-43] Cook told Sierra's magazine that the team wanted "a simulation of what happens in real pro football, not be an NFL simulator," and joked that "we considered calling it Kitchen Sink Football."[^ref-43]
+Cook told the magazine that the team wanted "a simulation of what happens in real pro football, not be an NFL simulator," and that "we considered calling it Kitchen Sink Football"[^ref-43]. The manual's designer's notes say they wanted "one sports game that had it all" and could not find one: "We decided to build it"[^ref-33].
 
 ### Production
 
-Development was handled in-house at Dynamix[^ref-25]. MobyGames credits 28 people on the DOS version (26 professional roles, 2 thanks)[^ref-26]. Patrick Cook directed, with L. Allen McPheeters as assistant director[^ref-26].
+MobyGames credits 28 people on the DOS version (26 professional roles, 2 thanks)[^ref-26]. Patrick Cook directed, with L. Allen McPheeters as assistant director[^ref-26].
 
-According to Sierra's magazine, the team filmed semi-pro football players and turned the footage into animation through video capture and electronic rotoscoping, for more than 8,000 frames in all.[^ref-43] The magazine's Fall 1992 issue expected the game in early October.[^ref-43]
+According to Sierra's magazine, the team filmed semi-pro football players and turned the footage into animation through video capture and electronic rotoscoping, for more than 8,000 frames in all.[^ref-43] The same issue said the game would "probably be released in early October"[^ref-43]; the copyright record puts first publication six weeks later[^ref-39].
 
 **Development Credits (DOS, 1992):**[^ref-26]
 - **Director:** Patrick Cook
@@ -137,7 +122,7 @@ According to Sierra's magazine, the team filmed semi-pro football players and tu
 
 ### Technical Achievements
 
-The game combined arcade play, coaching and full statistical simulation[^ref-25]. Its player ratings ran from 0 to 99 in eight performance classifications, and it recorded more than 300 statistical categories that could be shown onscreen or printed, with box scores available during and after games[^ref-1][^ref-34]. In career leagues, training, injuries and aging affected both potential and actual ratings[^ref-1].
+The rotoscoped figures moved in a way COMPUTE! called "astonishingly lifelike"[^ref-34]. A 1988 football game by Cook and McPheeters had treated the offensive line as a single unit; here, McPheeters said, each lineman was "a separate decision-making entity"[^ref-43].
 
 ### Technical Specifications
 
@@ -150,68 +135,38 @@ The game combined arcade play, coaching and full statistical simulation[^ref-25]
 - **Input Devices:** Mouse, analog joystick
 - **Multiplayer:** 1-2 Players, Same/Split-Screen
 
+PC Games listed higher requirements in January 1993: a 386SX or faster, 2 MB of RAM, VGA and a hard disk, at a price of $69.95[^ref-40].
+
 **Media Format:**
 - 3.5" Floppy Disk[^ref-27]
 
 ### Version History
 
-The series was re-released and updated annually. Later editions are covered on their own pages.
-
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original release | November 19, 1992[^ref-39] | MS-DOS | Initial release with fictional teams[^ref-1] |
+| Original release | November 19, 1992 (first published, copyright record)[^ref-39] | MS-DOS | Fictional teams[^ref-1] |
 | Re-release | 1993 | MS-DOS | Re-release by Dynamix[^ref-38] |
-| Pro (1993) | 1993 | MS-DOS | NFLPA license for real player names; about one thousand stock plays[^ref-3]; online league play[^ref-1] |
-| Pro '95 | 1994 | DOS | Real NFL players and teams; 3,000 stock plays (10,000 on CD)[^ref-1] |
-| Pro '96 | 1995 | DOS | High-res SVGA graphics, expansion teams added[^ref-11] |
-| Pro '97 | 1996 | Windows | Windows edition; box copy touts motion-captured player movements[^ref-5] |
-| Pro '98 | 1997 | Windows | Synergistic Software credited as developer[^ref-15] |
-| [[CXL - Front Page Sports - Football Pro '99\|NFL Football Pro '99]] | December 1998 | Windows | Final version; recalled January 1999[^ref-30][^ref-31] |
 
 ### Technical Issues
 
-No patch history or technical problems specific to the 1992 release were found in the sources consulted. Later editions had well-documented issues: Football Pro (1993) used manual page-number copy protection[^ref-13], the Pro '96 v1.01 patch fixed problems such as excessive punt and field-goal blocks[^ref-16], and Pro '98 shipped with enough bugs that three patches appeared within weeks of release[^ref-7].
+Speed was the common complaint. On slower machines, COMPUTE! wrote, players moved "as if they're running underwater"; turning off sound and graphic effects helped[^ref-34]. Every league game was played out in full behind the scenes, so a 28-team week took two to three hours on a 25-MHz 386 and about 30 minutes on a 66-MHz 486[^ref-34].
 
-In a 2002 VOGONS thread, a player reported garbled graphics when running Front Page Sports Football 96 under Windows XP[^ref-9].
-
-### Easter Eggs and Trivia
-
-- The original 1992 release featured fictional teams[^ref-1]; real player names arrived with the 1993 Football Pro edition's NFLPA license[^ref-3]
-- Football Pro '95 introduced 2-point conversions and kickoffs from the 30-yard line, reflecting actual NFL rule changes[^ref-6]
-- The '96 version added the Carolina Panthers and Jacksonville Jaguars as expansion teams[^ref-11]
-- Barry Sanders appeared on the boxes of the two Football Pro editions before '98; Pro '98 switched to Dan Marino[^ref-7]
+*Game Players PC Entertainment* also reported far too many fumbles and too few interceptions, and said Dynamix had promised a quick fix[^ref-42]. COMPUTE! later gave the company "high marks for their quick response to customer-reported bugs"[^ref-34].
 
 ## Legacy
 
-### Sequels and Commercial Impact
+### Sales and Commercial Impact
 
 The game ranked second, behind *King's Quest VI*, among MS-DOS games on the PC Research chart of top-selling software for December 1992.[^ref-44]
 
-Front Page Sports: Football was followed by yearly Football Pro editions through NFL Football Pro '99, released in December 1998[^ref-30]; Football Pro '98 ranked as the 8th best-selling football game from January to October 1997[^ref-15]. That final edition was recalled in January 1999, four weeks after it shipped[^ref-31], and a planned 2000 version was cancelled[^ref-1]. Dynamix remained, in Jimmy Maher's words about 1994, "the most consistent of Sierra's subsidiary studios," with Football Pro '95 among its "solid performers"[^ref-2].
+### Sequels
 
-Later editions added features the 1992 game lacked, including Pro '95's free-placement camera and adaptive AI[^ref-1] (the 1992 game already offered nine fixed camera positions for live play and a free-floating camera for instant replay[^ref-34]), Pro Bowl selections[^ref-6], and up to 16 camera angles in Pro '98[^ref-7]. Football Pro '98 shipped without the player ratings editor, prompting GameSpot to note that "Sierra seems to have taken a cavalier attitude toward the player ratings editor issue"[^ref-7]. GameSpot nonetheless concluded that "for gamers who revel in the challenges of play design, draft and trade decisions, game plans, and even practice-camp priorities, FPS: FP '98 is still the only game in town"[^ref-7].
-
-### Collections
-
-The Front Page Sports games were released individually. Several series entries are preserved in digital archives:
-
-- Internet Archive holds the 1992 original (see Downloads) and Football Pro '96 items[^ref-17][^ref-18]
-- MyAbandonware hosts later editions[^ref-10][^ref-13]
-
-### Fan Projects
-
-The community kept later editions alive with mods. The VPNFL99 mod for Football Pro '98 addressed player-rating imbalances and play-effectiveness issues[^ref-19], with contributions from Jim Henley, Isamu Maruhashi, Charlie Rogers, Ken Parker, Jim Hansen, John Frisby and Nick Cowie[^ref-19].
-
-Fans have also run the games on Android tablets using DOSBox; in a thread about Football Pro '95 and '96, one user wrote, "It is WONDERFUL to have a decent football sim that can play franchise play on a portable tablet!"[^ref-20]
-
-### Critical Perspective
-
-Front Page Sports: Football stands out for trying to unite arcade play, coaching and deep statistical simulation in a single package[^ref-25]. Its career mode with aging and retirement, one of the first in a football simulation[^ref-1], became the series' defining feature, carried forward through every Football Pro edition.
+[[1993 - Front Page Sports - Football Pro|Football Pro]] followed in 1993 with real player names under a license from the NFL players' association[^ref-3]. Computer Gaming World gave it a Premier award in June 1994[^ref-35] and a place in its Hall of Fame in March 1996[^ref-36]. New editions appeared until [[CXL - Front Page Sports - Football Pro '99|NFL Football Pro '99]], released in December 1998[^ref-30] and recalled in January 1999[^ref-31].
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on Steam, GOG, or other modern digital storefronts
+- Not sold on Steam or GOG as of December 2026. Steam's *Front Page Sports Football* is a different game, released by Cyanide in 2014
 
 **Download / Preservation**
 - [Internet Archive – FP Sports Football](https://archive.org/details/msdos_Front_Page_Sports_Football_1992) — DOS edition preservation
@@ -240,29 +195,14 @@ Front Page Sports: Football stands out for trying to unite arcade play, coaching
 ## References
 
 [^ref-1]: [Wikipedia – Front Page Sports Football](https://en.wikipedia.org/wiki/Front_Page_Sports_Football) – series history, 1992 features, career mode, version history
-[^ref-2]: [The Digital Antiquarian – Making Sierra Pay](https://www.filfre.net/2021/08/making-sierra-pay/) – Dynamix as Oregon-based Sierra subsidiary; "most consistent" studio in 1994
 [^ref-3]: [MobyGames – Front Page Sports: Football Pro (1993)](https://www.mobygames.com/game/18766/front-page-sports-football-pro/) – sequel: NFLPA license, ~1,000 plays
-[^ref-5]: [MobyGames – Front Page Sports: Football Pro '97](https://www.mobygames.com/game/145353/front-page-sports-football-pro-97/) – Pro '97 features
-[^ref-6]: [MobyGames – Front Page Sports: Football Pro '95](https://www.mobygames.com/game/116779/front-page-sports-football-pro-95/) – Pro '95 features, rule changes, Pro Bowl
-[^ref-7]: [GameSpot – FPS Football Pro '98 Review](https://www.gamespot.com/reviews/front-page-sports-football-pro-98-review/1900-2536101/) – Pro '98 review, bugs, patches, box cover
-[^ref-9]: [VOGONS Forum – Front Page Sports Football 96](http://www.vogons.org/viewtopic.php?t=870) – Pro '96 compatibility issues, user praise
-[^ref-10]: [MyAbandonware – FPS Football Pro '96](https://www.myabandonware.com/game/front-page-sports-football-pro-96-season-bqh) – Pro '96 user reviews
-[^ref-11]: [MobyGames – FPS Football Pro '96 Season](https://www.mobygames.com/game/4657/front-page-sports-football-pro-96-season/) – Pro '96 specs, features
-[^ref-13]: [MyAbandonware – FPS Football Pro](https://www.myabandonware.com/game/front-page-sports-football-pro-22k) – Football Pro (1993) copy protection, user memories
-[^ref-15]: [Wikipedia – FPS Football Pro '98](https://en.wikipedia.org/wiki/Front_Page_Sports:_Football_Pro_%2798) – Pro '98 release details, sales, developer
-[^ref-16]: [Internet Archive – FPS Football Pro '96 v1.01 Patch](https://archive.org/details/FBP9611) – Pro '96 patch notes
-[^ref-17]: [Internet Archive – FPS Football Pro '96 Demo](https://archive.org/details/FBPRO96) – Pro '96 demo preservation
-[^ref-18]: [Internet Archive – FPS Football Pro '96 Full](https://archive.org/details/msdos_Front_Page_Sports_Football_Pro_96_Season_1995) – Pro '96 preservation
-[^ref-19]: [GM Games Forum – VPNFL99 Mod](https://web.archive.org/web/20260131055418/https://forums.gmgames.org/files/file/60-fb-pro-98-essential-mod-fix-stats-vpnfl99/) – Pro '98 mod details, contributors
-[^ref-20]: [Football Idiot Forum](https://www.footballidiot.com/forum/viewtopic.php?t=5242) – Pro '95 on Android tablets via DOSBox
 [^ref-25]: [MobyGames – Front Page Sports: Football (1992)](https://www.mobygames.com/game/18574/front-page-sports-football/) – description, ~200 stock plays, nine camera angles, critics 80% (9 ratings) and Moby Score 7.7 (as of December 2026)
-[^ref-26]: [MobyGames – Front Page Sports: Football credits (DOS, 1992)](https://www.mobygames.com/game/18574/front-page-sports-football/credits/dos/) – full 28-person credits
+[^ref-26]: [MobyGames – Front Page Sports: Football credits (DOS, 1992)](https://www.mobygames.com/game/18574/front-page-sports-football/credits/dos/) – 26 professional credits and 2 thanks
 [^ref-27]: [MobyGames – Front Page Sports: Football specs](https://www.mobygames.com/game/18574/front-page-sports-football/specs/) – DOS system requirements, sound and input devices
 [^ref-28]: [Computer Gaming World #111 (October 1993), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_111) – "The winner of 1993 Sports Game of the Year is: Front Page Sports: Football (Dynamix), Patrick Cook, designer"
-[^ref-29]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) – best games of all time: "11. FPS Football 1995 Sierra, 1994"
 [^ref-30]: [MobyGames – NFL Football Pro '99](https://www.mobygames.com/game/219695/nfl-football-pro-99/) – Windows release 22 December 1998
 [^ref-31]: [CNNfn – "Sierra recalls popular game" (January 21, 1999), Wayback Machine](https://web.archive.org/web/20021023224738/http://money.cnn.com/1999/01/21/life/sierra/) – NFL Football Pro '99, "which shipped to retailers just four weeks ago, has been pulled from retail shelves"
-[^ref-33]: [Computer Gaming World #104 (March 1993), p. 48, Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_104) – Wallace Poulter, "Three Computer Football Games": "A better debut would be harder to imagine"; animation speed, simulation speed and manual criticisms
+[^ref-33]: [Computer Gaming World #104 (March 1993), p. 48, Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_104) – Wallace Poulter, football game roundup: "A better debut would be harder to imagine"; animation speed, simulation speed and manual criticisms
 [^ref-34]: [COMPUTE! #156 (September 1993), p. 80, Scott A. May review](https://www.atarimagazines.com/compute/issue156/80_Front_Page_Sports_F.php) – playbook editor "logic boxes", nine fixed cameras plus a free-floating replay camera, slow weekly simulation; scan at [Internet Archive](https://archive.org/details/1993-09-compute-magazine/page/80)
 [^ref-35]: [Computer Gaming World #119 (June 1994) – Internet Archive scan](https://archive.org/details/Computer_Gaming_World_Issue_119/page/n56/mode/1up) – "The winner of the PREMIER Sports Game of the Year is Front Page Sports Football Pro from Dynamix"
 [^ref-36]: [Computer Gaming World #140 (March 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_140) – Hall of Fame, "Front Page Sports Football Pro (Sierra/Dynamix, 1993)": "Welcome to the Cooperstown of Computer Games"; "Project leader Patrick Cook"; "he founded a dynasty"
@@ -271,6 +211,8 @@ Front Page Sports: Football stands out for trying to unite arcade play, coaching
 [^ref-39]: [US Copyright Office – registration PA0000643504, "Front page sports: football"](https://publicrecords.copyright.gov/detailed-record/voyager_11472555) – claimant Dynamix, Inc.; first published November 19, 1992; registered June 29, 1993
 [^ref-40]: [PC Games (January 1993), Internet Archive](https://archive.org/details/pcgames-1993.01_202203) – Wayne Kawamoto, "John Madden Football II vs. Front Page Sports: Football", from p. 64
 [^ref-41]: [Computer Games Strategy Plus #27 (February 1993), Internet Archive](https://archive.org/details/computer-games-strategy-plus-1993-02) – Richard Lawrence, "Every Night Football", from p. 90
-[^ref-42]: [Game Players PC Entertainment, Vol. 6 No. 2 (March/April 1993), Internet Archive](https://archive.org/details/game-players-pc-entertainment-vol.-6-no.-2-march-april-1993) – Lee Buchanan review, pp. 69-71; "voted PC Entertainment's Best Sports Game for 1992"
-[^ref-43]: [InterAction Magazine, Vol. V No. 3 (Fall 1992), Internet Archive](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) – Barbara Ray, "Front Page Sports: Football", from p. 44: interviews with Cook and McPheeters, filming and rotoscoping; early October target
+[^ref-42]: [Game Players PC Entertainment, Vol. 6 No. 2 (March/April 1993), Internet Archive](https://archive.org/details/game-players-pc-entertainment-vol.-6-no.-2-march-april-1993) – Lee Buchanan review, pp. 70-71; "voted PC Entertainment's Best Sports Game for 1992"
+[^ref-43]: [InterAction Magazine, Vol. V No. 3 (Fall 1992), Internet Archive](https://archive.org/details/InterAction_Magazine_Vol._V_Number_3_Fall_1992_1992_Sierra_On-Line_US) – Barbara Ray, "Front Page Sports: Football", from p. 44: interviews with Cook and McPheeters, filming and rotoscoping, league size, computer coach; the early October estimate is in the issue's news column
 [^ref-44]: [Computer Gaming World #105 (April 1993), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_105) – PC Research Hits List of Top-Selling Software, December 1992: 2. Front Page Sports: Football
+[^ref-45]: [Computer Game Review #18 (January 1993), Internet Archive](https://archive.org/details/computer-game-review-issue-018-january-1993) – three staff reviews on p. 57, scores 85, 95 and 88
+[^ref-46]: [Just Adventure – Cinemaware interview (Wayback Machine, June 2011)](https://web.archive.org/web/20110610151100/http://www.justadventure.com/Interviews/Cinemaware/Cinemaware_Interview.shtm) – Allen McPheeters on moving from Cinemaware to Dynamix and on the game's design
