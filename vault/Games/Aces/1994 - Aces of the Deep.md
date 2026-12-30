@@ -10,7 +10,7 @@ series: Aces
 engine: null
 protagonist: U-Boat Commander
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
+last_updated: '2026-12-30'
 description: Aces of the Deep is a World War II U-boat simulator developed by Dynamix
   and published by Sierra On-Line for MS-DOS in 1994, set in the Battle of the Atlantic
   and the last game in Dynamix's Aces series.
@@ -18,7 +18,7 @@ tags: [1990s, aces-series, sierra, simulation]
 ---
 # Aces of the Deep
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ Aces of the Deep is a World War II submarine simulator developed by Dynamix for 
 
 Players take the role of a U-boat commander, stalking enemy convoys in what the game describes as "a battle where the hunter quickly becomes the hunted"[^ref-2]. As a GOG Dreamlist summary puts it, players "take command of one of seven German U-Boats during WWII and hunt down and destroy allied convoys," with campaigns that can span the entire war[^ref-4]. The game is single-player only[^ref-8].
 
-The game shipped with a Kriegsmarine War Grid map that players used to find their patrol zones, alongside an extensive in-game manual and time-line maps showing kill-to-loss ratios[^ref-14]. The CD-ROM version added video interviews with German submariners, an on-line manual and historical maps, movies and photos[^ref-31][^ref-14]. The 1995 Windows re-release, Command: Aces of the Deep, also includes video interviews with German submariners[^ref-14]. MobyGames lists "Atlantic Wolves" and "Seawolf" as alternate titles ("aka")[^ref-31].
+The game shipped with a Kriegsmarine War Grid map that players used to find their patrol zones, alongside an extensive in-game manual and time-line maps showing kill-to-loss ratios[^ref-14]. The CD-ROM version added video interviews with German submariners, an on-line manual and historical maps, movies and photos[^ref-31][^ref-14]. The 1995 Windows re-release, Command: Aces of the Deep, also includes video interviews with German submariners[^ref-14]. MobyGames lists "Atlantic Wolves" and "Seawolf" as working titles[^ref-31].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-1]
@@ -66,11 +66,15 @@ The game includes merchant ships, troop ships, escorts such as corvettes, frigat
 
 ### Contemporary Reviews
 
-SUBSIM Review wrote that "Aces was received with critical acclaim upon its release"[^ref-11]. Computer Gaming World ranked it 71st in its 1996 list of the best games of all time, calling it a "U-boat simulator" that "is still unrivaled for creating an authentic atmosphere"[^ref-29]. In the "Playing lately?" reader poll in Computer Gaming World's March 1995 issue (#128), reporting results for the January 1995 issue (#126), Aces of the Deep ranked tenth[^ref-32]. In the magazine's April 1995 wargame survey, "A Wargaming Tour Of WWII In Europe", it was listed as a 1994 "War At Sea" title and graded A- for graphics, A for realism, A for solo play, N/A for two-player, A for replay value and A overall[^ref-33]. PC Gamer's William R. Trotter called it "the most ambitious U-boat simulation ever published" and summed up: "Aces of the Deep is a worthy, ambitious, and detailed submarine simulation"[^ref-28].
+Kevin Turner's December 1994 review in Computer Gaming World called it "the new, undisputed champion of submarine simulations"[^ref-36][^ref-37]. Computer Game Review's three reviewers scored it 86, 91 and 88: one found "little atmosphere to speak of" and called it "limited (and buggy)", while another praised graphics in which "the sea swells realistically in front of you"[^ref-38]. SUBSIM Review wrote that "Aces was received with critical acclaim upon its release"[^ref-11]. Computer Gaming World ranked it 71st in its 1996 list of the best games of all time, calling it a "U-boat simulator" that "is still unrivaled for creating an authentic atmosphere"[^ref-29]. In the "Playing lately?" reader poll in Computer Gaming World's March 1995 issue (#128), reporting results for the January 1995 issue (#126), Aces of the Deep ranked tenth[^ref-32]. In the magazine's April 1995 wargame survey, "A Wargaming Tour Of WWII In Europe", it was listed as a 1994 "War At Sea" title and graded A- for graphics, A for realism, A for solo play, N/A for two-player, A for replay value and A overall[^ref-33]. PC Gamer's William R. Trotter called it "the most ambitious U-boat simulation ever published" and summed up: "Aces of the Deep is a worthy, ambitious, and detailed submarine simulation"[^ref-28].
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
+| Computer Gaming World | 5/5 stars | Kevin Turner, December 1994; stars per MobyGames[^ref-37] |
+| Computer Game Review | 88% | December 1994[^ref-38] |
+| Power Play (Germany) | 86% | December 1994; graphics 69%, sound 74%[^ref-39] |
 | PC Gamer | 82% | William R. Trotter, February 1995[^ref-28] |
+| Computer and Video Games | 62% | February 1995, per MobyGames[^ref-37] |
 | MobyGames Critics | 85% | Based on 18 ratings[^ref-13] |
 | MobyGames Critics (Expansion Disk) | 75% | Based on 2 ratings[^ref-10] |
 
@@ -84,7 +88,7 @@ The German Videospiele Wiki calls it "spielerisch der Vorläufer aller modernere
 
 Mike Jones was producer and lead designer, and one of the programmers[^ref-11]. He told SUBSIM that a submarine simulation was one of the projects he proposed when he joined Dynamix in 1992, and that the team chose the Battle of the Atlantic because "I didn't think that the few titles out that modeled U-boats had come close to doing justice to that side of the war"[^ref-11]. He said: "Working on a product like AOD was labor of love. Our entire development team was immersed in the history of the U-boat campaign for two years"[^ref-11].
 
-For the CD version the team interviewed U-boat veterans. MobyGames credits list the interviewees as Admiral Erich Topp, Reinhard Hardegen, Admiral Otto Kretschmer, Gerd Thäter (spelled "Thater" by MobyGames), Hans-Georg Hess, Jürgen Oesten, Otto Westphalen and Wilhelm Grap, with translation by Barbara Beyer, Kai Brinkmann and Mireille Wheeldon[^ref-1]. Jones described going to Germany to interview Topp, Kretschmer and others as "an amazing experience for the team members that went"[^ref-11].
+The team made two trips to Washington, D.C. for archive material and one to England, then spent nine days in Germany in June 1994 interviewing U-boat captains[^ref-40]. Dennis Kilgore was the team's historian[^ref-40]. The interviews went into the CD version, and photographs of the commanders into the floppy version[^ref-41]. MobyGames credits list the interviewees as Admiral Erich Topp, Reinhard Hardegen, Admiral Otto Kretschmer, Gerd Thäter (spelled "Thater" by MobyGames), Hans-Georg Hess, Jürgen Oesten, Otto Westphalen and Wilhelm Grap, with translation by Barbara Beyer, Kai Brinkmann and Mireille Wheeldon[^ref-1]. Jones described going to Germany to interview Topp, Kretschmer and others as "an amazing experience for the team members that went"[^ref-11].
 
 ### Production
 
@@ -94,14 +98,14 @@ The game had two art directors. Kyle Miller came first, from a cartoon-animation
 
 The Videospiele Wiki describes its 3D graphics engine as "für ihre Zeit revolutionär" (revolutionary for its time). It showed ships and aircraft as textured 3D objects in place of the "holprige Rastergrafiken" (choppy raster graphics) of earlier games such as Silent Service and 688 Attack Sub. Explosions and coastlines were still 2D bitmaps[^ref-3]. The game's music plays from the boat's gramophone and only while cruising, not during combat[^ref-3]. The MobyGames credits list "3Space Shape Modeling" by Damon Mitchell and Vance Naegle[^ref-1].
 
-PCGamingWiki lists a minimum of DOS 5.0, an Intel 386DX 33 MHz and 4 MB RAM[^ref-8]. The Videospiele Wiki gives "MS-DOS ab Version 5.0" and hard disk space of "min 200 KByte, normal 4 MByte, max 11 MByte"[^ref-3].
+PCGamingWiki lists a minimum of DOS 5.0, an Intel 386DX 33 MHz and 4 MB RAM[^ref-8]. The manual asks for about 10 MB of hard disk space[^ref-9]. Computer Gaming World listed the game at $69.95 on floppy disk and $59.95 on CD[^ref-36].
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | 1.0 | 1994 | DOS | Initial release. Sierra Chest gives 1994-09-25[^ref-6]; PCGamingWiki gives October 1994[^ref-8] |
-| Expansion Disk | 1995 | DOS | Six historical missions, Mediterranean, Type XXI[^ref-10] |
+| Expansion Disk | 1995 | DOS | Six historical missions, Mediterranean, Type XXI[^ref-10]; "nearing release" in Computer Gaming World's March 1995 issue[^ref-32] |
 | Command: Aces of the Deep | 1995 | Windows (see below) | Windows CD re-release[^ref-14]; the manual covers Windows 3.1 and 95, but a Sierra insert said Windows 95 only[^ref-5][^ref-27] |
 
 Command: Aces of the Deep updated the graphics to a higher resolution and integrated the Type XXI and Type XXIII U-boats[^ref-14]. It added voice recognition for commands through IBM VoiceType, limited to Windows 95, and needed "Microsoft Win32s and WinG extensions" under Windows 3.1[^ref-5]. The platform record is contradictory. The Command manual gives install steps for both Windows 95 and Windows 3.1[^ref-5], and the box listed Windows 3.1, but a printed correction from Sierra found inside the box said the game "is only designed for and will run on Windows 95"[^ref-27]. See [[1995 - Command Aces of the Deep]].
@@ -156,7 +160,7 @@ That same report says the Aces series (Red Baron, Aces of the Pacific, Aces Over
 [^ref-9]: [Internet Archive Manual](https://archive.org/details/Aces_of_the_Deep_-_Manual) – Control Room, charts and quick keys
 [^ref-10]: [MobyGames Expansion](https://www.mobygames.com/game/10053/aces-of-the-deep-expansion-disk/) – Expansion content
 [^ref-11]: [SUBSIM Interview](https://www.subsim.com/ssr/mikejone.html) – Mike Jones interview, October 1998
-[^ref-12]: [GameSpot User Review](https://www.gamespot.com/aces-of-the-deep/user-reviews/2200-574412/) – thebubbleprince user review (2007)
+[^ref-12]: [GameSpot User Review](https://www.gamespot.com/aces-of-the-deep/user-reviews/2200-574412/) – user review (2007)
 [^ref-13]: [MobyGames Reviews](https://www.mobygames.com/game/1171/aces-of-the-deep/reviews/) – Critic average and player review
 [^ref-14]: [Wikipedia Aces of the Deep](https://en.wikipedia.org/wiki/Aces_of_the_Deep) – Series, modes, CGW ranking, Command re-release, War Grid map, CD-ROM video interviews
 [^ref-15]: [Internet Archive French Version](https://archive.org/details/Command_Aces_Of_The_Deep_-_French_Version_SierraFR) – Game preservation
@@ -169,8 +173,14 @@ That same report says the Aces series (Red Baron, Aces of the Pacific, Aces Over
 [^ref-28]: [PC Gamer Online - Aces of the Deep review (Wayback, 1999)](https://web.archive.org/web/19990820035627/http://www.pcgamer.com:80/reviews/1340.html) – William R. Trotter, February 1995: Final Verdict 82%, "most ambitious U-boat simulation ever published"
 [^ref-29]: [Computer Gaming World Issue 148 (November 1996)](https://archive.org/details/Computer_Gaming_World_Issue_148) – "150 Best Games of All Time": #71 Aces of the Deep; Aces games as extensions of Red Baron
 [^ref-30]: [Sierra On-Line Form 10-K, fiscal 1996 (Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – Aces series sold more than 1 million copies; Pioneer JV list with "Aces of the Deep II*" and "Aces over Mountains*"
-[^ref-31]: [MobyGames - Aces of the Deep](https://www.mobygames.com/game/1171/aces-of-the-deep/) – Alternate titles ("aka") "Atlantic Wolves" and "Seawolf"; CD-ROM version's video interviews, on-line manual and historical maps
+[^ref-31]: [MobyGames - Aces of the Deep](https://www.mobygames.com/game/1171/aces-of-the-deep/) – Working titles "Atlantic Wolves" and "Seawolf"; CD-ROM version's video interviews, on-line manual and historical maps
 [^ref-32]: [Computer Gaming World Issue 128 (March 1995)](https://archive.org/details/Computer_Gaming_World_Issue_128) – "Playing lately?" reader poll, results for CGW #126 (January 1995): #10 Aces of the Deep (Dynamix)
 [^ref-33]: [Computer Gaming World Issue 129 (April 1995)](https://archive.org/details/Computer_Gaming_World_Issue_129) – "A Wargaming Tour Of WWII In Europe" survey grid: Aces of the Deep, 1994, War At Sea; A-, A, A, N/A, A, A
 [^ref-34]: [Computer Gaming World, Issue 120 (July 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_120) – Kevin Turner's preview of Aces of the Deep: "will set the new standard for submarine simulations, perhaps even simulations in general"
 [^ref-35]: [Computer Gaming World, Issue 130 (May 1995), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_130) – CGW Premier Awards: "And the winners are: NASCAR Racing and Aces of the Deep… winners of the Premier Simulations of the Year"
+[^ref-36]: [Computer Gaming World Issue 125 (December 1994)](https://archive.org/details/Computer_Gaming_World_Issue_125) – Kevin Turner, "Run With The Wolf Pack": review and specs box ("$69.95 Floppy, $59.95 CD")
+[^ref-37]: [MobyGames – Aces of the Deep critic reviews (Wayback, October 2025)](https://web.archive.org/web/20251010011139/https://www.mobygames.com/game/1171/aces-of-the-deep/reviews/) – Computer Gaming World 5/5 with quotation; Computer and Video Games 62
+[^ref-38]: [Computer Game Review, December 1994, p. 40 – Internet Archive](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-december-1994) – "Ship Bearing 90 Degrees, Prepare to Dive!": overall rating 88%
+[^ref-39]: [Power Play 12/1994, p. 37 – Internet Archive](https://archive.org/details/powerplaymagazine-1994-12) – German review: 86%
+[^ref-40]: [InterAction, Spring 1995 – Dennis Kilgore, "The Real Aces of the Deep"](https://archive.org/details/InterAction_Magazine_Spring_1995_1995_Sierra_On-Line_US) – research trips; "a nine-day marathon to Germany to interview U-boat captains"
+[^ref-41]: [InterAction Vol. VII No. 1, Fall 1994](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_1_Fall_1994_1994_Sierra_On-Line_US) – "Dynamix Torpedoes WWII German U-Boats": video in the CD version, photographs in the floppy version
