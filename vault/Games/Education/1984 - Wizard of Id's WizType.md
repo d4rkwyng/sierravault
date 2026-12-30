@@ -10,14 +10,14 @@ series: Wizard of Id
 engine: Unknown
 protagonist: The Wizard
 sierra_lineage: Sierra Published
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 description: Wizard of Id's WizType is a 1984 typing tutor from Sierra On-Line, in which the
  Wizard of Id teaches touch-typing through drills, a game and paragraph practice.
 tags: [1980s, educational, sierra, wizard-of-id]
 ---
 # Wizard of Id's WizType
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -174,7 +174,7 @@ COMPUTE! described a crowded typing-tutor market ("practically any respectable c
 
 - [[1982 - Alphabet Blocks]]
 - [[1982 - Bop-A-Bet]]
-- [[1983 - Early Math]]
+- [[1993 - Early Math]]
 - [[1983 - Learning with Leeper]]
 - [[1984 - Learning with FuzzyWOMP]]
 - [[1984 - Wizard of Id's WizMath]]

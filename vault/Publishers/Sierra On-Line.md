@@ -272,7 +272,7 @@ This section lists games published by Sierra On-Line and its subsidiaries, inclu
 #### Bright Star Technology Titles
 
 - **1992** — [[1982 - Alphabet Blocks|Alphabet Blocks]] — Notes: Preschool; Bright Star (acquired 1992)
-- **1993** — [[1983 - Early Math|Early Math]] — Notes: Educational; Bright Star
+- **1993** — [[1993 - Early Math|Early Math]] — Notes: Educational; Bright Star
 - **1993** — [[1993 - Kids' Typing|Kids' Typing]] — Notes: Typing tutor; Bright Star
 - **1993** — [[1992 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read with Bananas & Jack]] — Notes: Educational; Bright Star
 - **1993** — [[1993 - Spelling Jungle|Spelling Jungle]] — Notes: Spelling; Bright Star

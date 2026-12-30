@@ -6,11 +6,11 @@ defunct: "1999 (merged into Sierra On-Line)"
 headquarters: "Bellevue, Washington"
 notable_games: ["Spelling Jungle", "The Lost Mind of Dr. Brain", "Ready, Set, Read with Bananas & Jack"]
 parent_company: "Sierra On-Line"
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 ---
 # Bright Star Technology
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -76,7 +76,7 @@ Maher writes that King's Quest VI "became the first Sierra game to make use of" 
 | Year | Game | Genre |
 |------|------|-------|
 | 1988 (Sierra edition 1992) | [[1982 - Alphabet Blocks\|Alphabet Blocks]] | Educational |
-| 1993 | [[1983 - Early Math\|Early Math]] | Educational |
+| 1993 | [[1993 - Early Math\|Early Math]] | Educational |
 | 1993 | [[1993 - Kids' Typing\|Kid's Typing]] | Educational |
 | 1993 | [[1992 - Ready, Set, Read with Bananas & Jack\|Ready, Set, Read with Bananas & Jack]] | Educational |
 | 1993 | [[1993 - Spelling Jungle\|Spelling Jungle]] | Educational |

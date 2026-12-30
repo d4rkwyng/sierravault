@@ -10,7 +10,7 @@ series: Talking Tutor
 engine: Unknown
 protagonist: Spooky the Ghost
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-30'
 composer: [Gordon van Ekström]
 description: Kid's Typing is a 1993 touch-typing tutor for children, developed by
   Bright Star Technology and published by Sierra On-Line in the Talking Tutor series,
@@ -19,7 +19,7 @@ tags: [1990s, educational, sierra, talking-tutor]
 ---
 # Kid's Typing
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -195,7 +195,7 @@ As of November 2026, Kid's Typing is not sold on any digital storefront. Copies 
 
 - [[1982 - Alphabet Blocks]]
 - [[1982 - Bop-A-Bet]]
-- [[1983 - Early Math]]
+- [[1993 - Early Math]]
 - [[1983 - Learning with Leeper]]
 - [[1984 - Learning with FuzzyWOMP]]
 - [[1984 - Wizard of Id's WizMath]]

@@ -10,7 +10,7 @@ series: Sierra Discovery Series
 engine: Unknown/unnamed
 protagonist: Bananas and Jack (coaches)
 sierra_lineage: Sierra Label (Bright Star)
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 description: Alphabet Blocks is an interactive multimedia educational program designed
  to teach young children the letters and sounds of the English alphabet, developed by
  Bright Star Technology and published by Sierra On-Line in its Sierra Discovery Series.
@@ -18,7 +18,7 @@ tags: [1990s, educational, sierra, sierra-discovery-series]
 ---
 # Alphabet Blocks
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -221,7 +221,7 @@ Sierra's edition is the earliest of the seven games MobyGames credits to Bright 
 ## See Also
 
 - [[1982 - Bop-A-Bet|Bop-A-Bet]] (1982) - Maze game about alphabetical order
-- [[1983 - Early Math|Early Math]] (1993) - Mathematics fundamentals for young learners
+- [[1993 - Early Math|Early Math]] (1993) - Mathematics fundamentals for young learners
 - [[1983 - Learning with Leeper|Learning with Leeper]] (1983) - Multi-subject educational activities
 - [[1984 - Learning with FuzzyWOMP|Learning with FuzzyWOMP]] (1984) - Interactive learning companion
 - [[1992 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read with Bananas & Jack]] (1993) - Sequel featuring the same coach characters

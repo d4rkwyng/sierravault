@@ -13,13 +13,13 @@ series: Sierra Discovery Series
 engine: Unknown/unnamed
 protagonist: Player (child)
 sierra_lineage: Sierra Label (Bright Star)
-last_updated: '2026-12-22'
+last_updated: '2026-12-30'
 description: 'Ready, Set, Read with Bananas & Jack (also sold as Beginning Reading) is a 1993 early-reading program for ages 4 to 7, developed by Bright Star Technology and published by Sierra On-Line, in which a chimp named Bananas and a jack-in-the-box named Jack coach six reading games.'
 tags: [1990s, educational, sierra, sierra-discovery-series, talking-tutor]
 ---
 # Ready, Set, Read with Bananas & Jack
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -210,7 +210,7 @@ The game's reliance on Windows 3.x makes it hard to run today, as 16-bit softwar
 
 - [[1982 - Alphabet Blocks]]
 - [[1982 - Bop-A-Bet]]
-- [[1983 - Early Math]]
+- [[1993 - Early Math]]
 - [[1983 - Learning with Leeper]]
 - [[1984 - Learning with FuzzyWOMP]]
 - [[1993 - Kids' Typing]]

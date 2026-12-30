@@ -10,7 +10,7 @@ series: Sierra Educational
 engine: Machine language
 protagonist: Fuzzywomp
 sierra_lineage: Core Sierra
-last_updated: '2026-12-25'
+last_updated: '2026-12-30'
 description: Learning With Fuzzywomp is an educational software package developed
   and published by Sierra On-Line in 1984 for the Apple II computer. It collects four
   wordless, joystick-driven learning games for pre-readers aged three to six.
@@ -18,7 +18,7 @@ tags: [1980s, educational, sierra, sierra-educational]
 ---
 # Learning With Fuzzywomp
 
-<small style="color: gray">Last updated: December 25, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -167,7 +167,7 @@ No hint books or strategy guides are known.
 
 - [[1982 - Alphabet Blocks]]
 - [[1982 - Bop-A-Bet]]
-- [[1983 - Early Math]]
+- [[1993 - Early Math]]
 - [[1983 - Learning with Leeper]]
 - [[1984 - Wizard of Id's WizMath]]
 - [[1984 - Wizard of Id's WizType]]

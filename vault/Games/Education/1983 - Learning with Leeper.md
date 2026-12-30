@@ -10,7 +10,7 @@ series: Leeper
 engine: Machine Language
 protagonist: Leeper
 sierra_lineage: Core Sierra
-last_updated: '2026-12-04'
+last_updated: '2026-12-30'
 description: Learning with Leeper is a 1983 educational game developed and published
   by Sierra On-Line for children aged three to six, offering four activities that need no reading
   (counting, shape matching, a maze and screen painting) and winning the 1984 Arkie
@@ -19,7 +19,7 @@ tags: [1980s, educational, leeper, sierra]
 ---
 # Learning with Leeper
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -210,7 +210,7 @@ Learning with Leeper is not currently sold on any digital storefront.
 - [[1982 - Alphabet Blocks]]
 - [[1982 - Bop-A-Bet]]
 - [[1982 - Lunar Leeper]]
-- [[1983 - Early Math]]
+- [[1993 - Early Math]]
 - [[1984 - Learning with FuzzyWOMP]]
 - [[1984 - Wizard of Id's WizMath]]
 - [[1984 - Wizard of Id's WizType]]

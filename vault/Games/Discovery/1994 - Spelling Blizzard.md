@@ -10,7 +10,7 @@ series: Spelling Tricks
 engine: Unknown
 protagonist: Wali
 sierra_lineage: Sierra Label (Bright Star)
-last_updated: '2026-12-03'
+last_updated: '2026-12-30'
 composer: [Gordon van Ekström]
 description: Spelling Blizzard is an educational adventure game developed by Bright
   Star Technology and published by Sierra On-Line in 1994 for Windows 3.x and Macintosh,
@@ -20,7 +20,7 @@ tags: [1990s, educational, sierra, spelling-tricks]
 ---
 # Spelling Blizzard
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -196,7 +196,7 @@ Spelling Blizzard belongs to the educational line Sierra gained when it acquired
 
 - [[1992 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Spelling Jungle]]
-- [[1983 - Early Math]]
+- [[1993 - Early Math]]
 - [[1993 - Kids' Typing]]
 - [[1982 - Alphabet Blocks]]
 

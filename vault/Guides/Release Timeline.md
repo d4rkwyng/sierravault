@@ -194,7 +194,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1993 - Betrayal at Krondor|Betrayal at Krondor]] — Series: Krondor, Type: Role-Playing Game
 - [[1993 - Blue Force|Blue Force]] — Developer: Tsunami Media, Type: Adventure[^ref-28]
 - [[1993 - Cohort II - Fighting for Rome|Cohort II - Fighting for Rome]] — Series: Cohort, Type: Strategy / Tactics
-- [[1983 - Early Math|Early Math]] — Series: Talking Tutor, Type: Educational[^ref-3]
+- [[1993 - Early Math|Early Math]] — Series: Talking Tutor, Type: Educational[^ref-3]
 - [[1993 - EcoQuest - Lost Secret of the Rainforest|EcoQuest 2: Lost Secret of the Rainforest]] — Series: EcoQuest, Type: Adventure
 - [[1993 - Fates of Twinion|Fates of Twinion]] — Series: Shadow of Yserbius, Type: RPG
 - [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas - Frontier Pharmacist]] — Series: Freddy Pharkas, Type: Adventure
