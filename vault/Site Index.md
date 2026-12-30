@@ -275,8 +275,8 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Discovery
 
 - **1992** — [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]] — Last Updated: 2026-12-25
-- **1993** — [[1993 - Spelling Jungle|Spelling Jungle]] — Last Updated: 2026-12-04
-- **1993** — [[1993 - Turbo Learning - Mega Math|Turbo Learning: Mega Math]] — Last Updated: 2026-12-28
+- **1993** — [[1993 - Spelling Jungle|Spelling Jungle]] — Last Updated: 2026-12-30
+- **1993** — [[1993 - Turbo Learning - Mega Math|Turbo Learning: Mega Math]] — Last Updated: 2026-12-30
 - **1994** — [[1994 - Spelling Blizzard|Spelling Blizzard]] — Last Updated: 2026-12-30
 
 ## Disney
@@ -326,7 +326,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1982 - Alphabet Blocks|Alphabet Blocks]] — Last Updated: 2026-12-30
 - **1993** — [[1993 - Early Math|Early Math]] — Last Updated: 2026-12-30
 - **1993** — [[1993 - Kids' Typing|Kid's Typing]] — Last Updated: 2026-12-30
-- **1993** — [[1992 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read with Bananas & Jack]] — Last Updated: 2026-12-30
+- **1993** — [[1993 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read with Bananas & Jack]] — Last Updated: 2026-12-30
 
 ## Empire Earth
 

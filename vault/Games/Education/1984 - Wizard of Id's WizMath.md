@@ -210,7 +210,7 @@ WizMath and WizType are the only two Wizard of Id educational games known to hav
 - [[1983 - Learning with Leeper]]
 - [[1984 - Learning with FuzzyWOMP]]
 - [[1984 - Wizard of Id's WizType]]
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Kids' Typing]]
 - [[1983 - BC's Quest for Tires]]
 - [[1984 - BC II - Grog's Revenge]]

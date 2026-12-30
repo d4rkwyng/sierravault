@@ -189,7 +189,7 @@ Early Math is preserved on the Internet Archive as a CD-ROM ISO image of the Win
 ## See Also
 
 - [[1982 - Alphabet Blocks]]
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Kids' Typing]]
 - [[1993 - Spelling Jungle]]
 - [[1994 - Spelling Blizzard]]

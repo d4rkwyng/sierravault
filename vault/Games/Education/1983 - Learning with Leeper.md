@@ -214,7 +214,7 @@ Learning with Leeper is not currently sold on any digital storefront.
 - [[1984 - Learning with FuzzyWOMP]]
 - [[1984 - Wizard of Id's WizMath]]
 - [[1984 - Wizard of Id's WizType]]
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Kids' Typing]]
 
 ## References

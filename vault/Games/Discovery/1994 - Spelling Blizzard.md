@@ -194,7 +194,7 @@ Spelling Blizzard belongs to the educational line Sierra gained when it acquired
 
 ## See Also
 
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Spelling Jungle]]
 - [[1993 - Early Math]]
 - [[1993 - Kids' Typing]]

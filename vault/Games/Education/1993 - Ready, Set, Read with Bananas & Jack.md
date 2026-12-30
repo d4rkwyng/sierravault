@@ -1,6 +1,6 @@
 ---
 title: Ready, Set, Read with Bananas & Jack
-aliases: ['Ready, Set, Read!', Beginning Reading]
+aliases: ['Ready, Set, Read!', Beginning Reading, 'games/education/1992-ready,-set,-read-with-bananas-and-jack']
 release_year: 1993
 developer: Bright Star Technology
 designer: [Mark Swardstrom]
@@ -149,7 +149,7 @@ The demo version allowed access to all puzzle rooms but limited the number of pu
 | — | 1993 | Windows 16-bit | Release date per MobyGames (United States, Canada)[^ref-1][^ref-24] |
 | 1.0 | 1993-05-19 | Macintosh | Version 1.0 per MobyGames releases list[^ref-24] |
 
-MobyGames notes that the game was rebranded as *Beginning Reading*[^ref-1]. Sierra's *InterAction* order form for Holiday 1993 lists "Beginning Reading (formerly Ready, Set, Read with Bananas & Jack)" at $42.45, and the Spring 1994 issue lists it as *Beginning Reading* at $39.95[^ref-36][^ref-37].
+MobyGames notes that the game was rebranded as *Beginning Reading*[^ref-1]. Bright Star registered it under that name, giving September 30, 1993 as first publication[^ref-41]. Sierra's *InterAction* order form for Holiday 1993 lists "Beginning Reading (formerly Ready, Set, Read with Bananas & Jack)" at $42.45, and the Spring 1994 issue lists it as *Beginning Reading* at $39.95[^ref-36][^ref-37].
 
 ### Technical Issues
 
@@ -250,3 +250,4 @@ The game's reliance on Windows 3.x makes it hard to run today, as 16-bit softwar
 [^ref-38]: [ERIC EJ483967 – Gladhart, "Technology in the Classroom," Childhood Education v70 n4 p255, Summer 1994](https://eric.ed.gov/?id=EJ483967) – abstract only: reviews "Ready, Set, Read with Bananas and Jack" (Sierra Discovery Series) for Windows or Macintosh, which "uses animation and sound to teach early reading skills," and Word Connection
 [^ref-39]: [Eli's Software Encyclopedia – Ready, Set, Read With Bananas & Jack (PC, 1.44MB 3 1/2" Disk) Sierra, 1993 USA, Canada Release](https://elisoftware.org/w/index.php/Ready,_Set,_Read_With_Bananas_%26_Jack_%28PC,_1.44MB_3_1/2%22_Disk%29_Sierra_-_1993_USA,_Canada_Release) – retail box, 3.5" disks, copyright 1993, ages 4-7, system requirements, packaging text
 [^ref-40]: [Corum Group – Sierra On-Line / Bright Star transaction](https://www.corumgroup.com/transactions/sierra-line-bright-star) – "Sierra On-Line - Bright Star | July 1992"; Corum advised Bright Star on the sale
+[^ref-41]: [US Copyright Office – PA0000761990, "Beginning reading: ages 4-7"](https://publicrecords.copyright.gov/detailed-record/voyager_11579436) – claimant Bright Star Technology, Inc.; first published September 30, 1993; registered May 2, 1995

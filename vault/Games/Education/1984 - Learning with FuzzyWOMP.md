@@ -171,7 +171,7 @@ No hint books or strategy guides are known.
 - [[1983 - Learning with Leeper]]
 - [[1984 - Wizard of Id's WizMath]]
 - [[1984 - Wizard of Id's WizType]]
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Kids' Typing]]
 
 ## References

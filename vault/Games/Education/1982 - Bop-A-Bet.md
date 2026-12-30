@@ -184,7 +184,7 @@ Bop-A-Bet was one of the small independent titles that Sierra bought in 1983 to 
 - [[1984 - Learning with FuzzyWOMP]]
 - [[1984 - Wizard of Id's WizMath]]
 - [[1984 - Wizard of Id's WizType]]
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Kids' Typing]]
 
 ## References

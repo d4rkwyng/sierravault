@@ -224,7 +224,7 @@ Sierra's edition is the earliest of the seven games MobyGames credits to Bright 
 - [[1993 - Early Math|Early Math]] (1993) - Mathematics fundamentals for young learners
 - [[1983 - Learning with Leeper|Learning with Leeper]] (1983) - Multi-subject educational activities
 - [[1984 - Learning with FuzzyWOMP|Learning with FuzzyWOMP]] (1984) - Interactive learning companion
-- [[1992 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read with Bananas & Jack]] (1993) - Sequel featuring the same coach characters
+- [[1993 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read with Bananas & Jack]] (1993) - Sequel featuring the same coach characters
 - [[1984 - Wizard of Id's WizMath]]
 - [[1984 - Wizard of Id's WizType]]
 - [[1993 - Kids' Typing]]

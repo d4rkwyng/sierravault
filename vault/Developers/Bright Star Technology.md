@@ -78,7 +78,7 @@ Maher writes that King's Quest VI "became the first Sierra game to make use of" 
 | 1988 (Sierra edition 1992) | [[1982 - Alphabet Blocks\|Alphabet Blocks]] | Educational |
 | 1993 | [[1993 - Early Math\|Early Math]] | Educational |
 | 1993 | [[1993 - Kids' Typing\|Kid's Typing]] | Educational |
-| 1993 | [[1992 - Ready, Set, Read with Bananas & Jack\|Ready, Set, Read with Bananas & Jack]] | Educational |
+| 1993 | [[1993 - Ready, Set, Read with Bananas & Jack\|Ready, Set, Read with Bananas & Jack]] | Educational |
 | 1993 | [[1993 - Spelling Jungle\|Spelling Jungle]] | Educational |
 | 1993 | [[1993 - Turbo Learning - Mega Math\|Turbo Learning: Mega Math]] (developed by Jeff Tunnell Productions for Bright Star, per the box)[^ref-48] | Educational |
 | 1994 | [[1994 - Spelling Blizzard\|Spelling Blizzard]] | Educational |

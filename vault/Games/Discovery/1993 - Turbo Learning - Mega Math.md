@@ -10,7 +10,7 @@ series: Turbo Learning
 engine: Dynamix Game Development System (DGDS)
 protagonist: Player (child)
 sierra_lineage: Sierra Label (Discovery)
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 composer: [Timothy Steven Clarke (Tim Clark)]
 description: 'Turbo Learning: Mega Math is a 1993 math-facts practice game for DOS, developed
   by Jeff Tunnell Productions and published by Sierra On-Line as the second and last
@@ -19,7 +19,7 @@ tags: [1990s, dgds, educational, sierra, turbo-learning]
 ---
 # Turbo Learning: Mega Math
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -213,7 +213,7 @@ Mega Math is a straightforward drill-and-practice title. Its own description sum
 ## See Also
 
 - [[1992 - Quarky & Quaysoo's Turbo Science]]
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Spelling Jungle]]
 - [[1994 - Spelling Blizzard]]
 

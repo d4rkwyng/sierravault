@@ -200,7 +200,7 @@ As of November 2026, Kid's Typing is not sold on any digital storefront. Copies 
 - [[1984 - Learning with FuzzyWOMP]]
 - [[1984 - Wizard of Id's WizMath]]
 - [[1984 - Wizard of Id's WizType]]
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Spelling Jungle]]
 - [[1994 - Spelling Blizzard]]
 

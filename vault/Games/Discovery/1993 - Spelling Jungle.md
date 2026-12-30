@@ -10,7 +10,7 @@ series: Spelling Tricks
 engine: null
 protagonist: Wali
 sierra_lineage: Sierra Label (Discovery)
-last_updated: '2026-12-04'
+last_updated: '2026-12-30'
 composer: [Gordon van Ekström]
 description: Spelling Jungle is an educational spelling game developed by Bright
   Star Technology and published by Sierra On-Line in 1993 for Windows 3.x and Macintosh,
@@ -20,7 +20,7 @@ tags: [1990s, educational, sierra, spelling-tricks]
 ---
 # Spelling Jungle
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -192,7 +192,7 @@ Spelling Jungle was one of the Bright Star titles Sierra gained when it acquired
 
 ## See Also
 
-- [[1992 - Ready, Set, Read with Bananas & Jack]]
+- [[1993 - Ready, Set, Read with Bananas & Jack]]
 - [[1993 - Turbo Learning - Mega Math]]
 - [[1994 - Spelling Blizzard]]
 
