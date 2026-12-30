@@ -10,7 +10,7 @@ series: Front Page Sports
 engine: null
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-27'
+last_updated: '2026-12-30'
 description: 'Front Page Sports: Football Pro ''95 is the third version of Dynamix''s
   Front Page Sports: Football simulation series, released for DOS on October 25, 1994
   with an official NFL licence, the CAMS camera system and an expanded play editor.'
@@ -18,13 +18,13 @@ tags: [1990s, dynamix, front-page-sports, sierra]
 ---
 # Front Page Sports: Football Pro '95
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
 Front Page Sports: Football Pro '95 is the third version of [[Dynamix]]'s Front Page Sports: Football simulation series, released on October 25, 1994 for DOS[^ref-1]. It was officially licensed by the NFL and came with rosters for all 28 teams[^ref-1], though some stars who were not NFLPA members were missing from them[^ref-30]. It was the first game in the series with an NFL team licence, Sierra's licensing agreement being with both the NFL and the NFLPA[^ref-1][^ref-30][^ref-33]. The 1993 *Football Pro* had already added real player names under an NFLPA agreement, but with fictional team names[^ref-24][^ref-33]. The game was published by [[Sierra On-Line]][^ref-1].
 
-It was sold on diskette and CD-ROM, with more stock plays on the CD-ROM (10,000 against the floppy's 3,000)[^ref-1][^ref-6]. *Computer Gaming World* gave it five stars and its Sports Game of the Year award, the series' third in a row[^ref-30][^ref-32].
+It was sold on diskette and CD-ROM, with more stock plays on the CD-ROM (over 10,000 against the floppy's 3,000)[^ref-1][^ref-43]. *Computer Gaming World* gave it five stars and its Sports Game of the Year award, the series' third in a row[^ref-30][^ref-32].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-1]
@@ -59,7 +59,7 @@ League play is set up from the main menu, where players choose Career or Single 
 
 While not a puzzle game in the traditional sense, Front Page Sports: Football Pro '95 presents strategic challenges across several interconnected systems.
 
-**Play Design and Selection:** The stock plays cover over 2,500 play situations[^ref-1]. Home of the Underdogs called the play editor the game's best feature, letting players "edit existing plays or create virtually any type of play that you would like to use"[^ref-4]. Custom plays can be inserted into game plans through the play editor, and plays from the earlier Football Pro can be re-saved as custom plays and imported[^ref-11].
+**Play Design and Selection:** Coaches set play-calling logic for over 2,500 situations, defined by down, yardage, score, time remaining and other conditions[^ref-43]. Home of the Underdogs called the play editor the game's best feature, letting players "edit existing plays or create virtually any type of play that you would like to use"[^ref-4]. Custom plays can be inserted into game plans through the play editor, and plays from the earlier Football Pro can be re-saved as custom plays and imported[^ref-11].
 
 **Adaptive AI:** The AI was improved over the previous version: "your computer opponent will adjust his strategy if you follow the same play week after week"[^ref-4].
 
@@ -69,13 +69,17 @@ While not a puzzle game in the traditional sense, Front Page Sports: Football Pr
 
 ### Contemporary Reviews
 
+Terry Lee Coleman previewed an unfinished version in *Computer Gaming World* for November 1994. Coleman praised the rotoscoped animation carried over from *Front Page Sports: Baseball* and wrote that it would be "hard not to consider" the game "a must for any football fan", but found the action mode tougher to master and the advanced play-calling not as intuitive as it could be[^ref-44].
+
 Computer Gaming World's February 1995 review, by Dennis McCauley, gave it five stars out of five. It said the new version offered "enough enhancements to shake the most ardent football fan out of his post-season depression", and that Sierra had "come up with the best looking football game ever to break the pane of a graphical goal line". It judged that the CAMS camera system "may be the best viewing and replay setup in the sports sim field", called the play editor "perhaps the best of any in the computer football genre", and named cycling through receivers and throwing the ball away among the biggest improvements. McCauley wrote that in a simulated league he "found no hint of statistical bugs", though computer coaches called too many passing plays, which adjusting their profiles could moderate[^ref-30].
 
-The review also listed flaws. The stands were empty even though crowd sounds were included ("there isn't one!"), team uniforms lacked helmet insignia, computer-controlled teams proposed "strangely lopsided trades", the extra plays on the CD-ROM version could not be found by the game and had to be copied to the hard drive (where they stayed read-only until changed with DOS commands), there was no modem play, and the plays from the manual's tutorial were missing from the game. Its verdict was that Football Pro '95 was "deep enough, solid enough, and good looking enough" to pull the most ardent fan out of his post-Superbowl depression; the editors' box credited a "great ratings editor, more play selection options, and rotoscoped player animation" that "improve what was already the best football game available", and noted "minor bugs" and AI trouble with player trades[^ref-30].
+The review also listed flaws. The stands were empty even though crowd sounds were included ("there isn't one!"), team uniforms lacked helmet insignia, computer-controlled teams proposed "strangely lopsided trades", the extra plays on the CD-ROM version could not be found by the game and had to be copied to the hard drive (where they stayed read-only until changed with DOS commands), there was no modem play, and the plays from the manual's tutorial were missing from the game. The verdict was that it was "deep enough, solid enough, and good looking enough"; the editors' box credited a "great ratings editor, more play selection options, and rotoscoped player animation" that "improve what was already the best football game available", and noted "minor bugs" and AI trouble with player trades[^ref-30].
 
 *Computer Game Review* (January 1995) gave it 87%, the average of three reviewers who disagreed sharply. One scored it 95 and concluded that "A great game just got better"; another gave 75, admired "the excellence with which it was programmed" but "garnered no joy from playing with it", and called the interface "uniquely unsuited to any sort of intuitive thinking"[^ref-37].
 
-*Computer Games Strategy Plus* (February 1995) called it "arguably not only the best overall football game on the market, but the best sports product available for the PC", while noting that the first release had too many kicks returned for touchdowns[^ref-36]. *Electronic Entertainment* (March 1995) wrote: "If you're looking for a computer-football game, this is the MVP"[^ref-38]. German magazines were cooler: MobyGames records 72% from both *PC Player* and *PC Games* and 70% from *Play Time*[^ref-39].
+*Computer Games Strategy Plus* (February 1995) called it "arguably not only the best overall football game on the market, but the best sports product available for the PC", while noting that the first release had too many kicks returned for touchdowns[^ref-36]. *Electronic Entertainment* (March 1995) wrote: "If you're looking for a computer-football game, this is the MVP"[^ref-38]. Britain's *PC Games* gave the CD-ROM version 82%. Dean Evans called its player animation "probably the best I've seen in any football game" but doubted that owners of *Football Pro* would want to pay £40 for new rosters and a couple of rule changes[^ref-45].
+
+German magazines were cooler. *PC Player* (February 1995) gave it 72, recommended it only to experts, and saw little reason for owners of the previous game to buy it[^ref-46]. MobyGames also records 72% from the German *PC Games* and 70% from *Play Time*[^ref-39].
 
 In its May 1995 sports round-up, Computer Gaming World wrote: "if you buy one sports game all year, Front Page Sports: Football '95 is the one for you. Patrick Cook and his Dynamix team have won CGW's best sports game three years running for a reason", and, in the same issue's Premier Awards section, that "This year's championship ring will be worn by FPS: Football '95, for an unprecedented third year in a row"[^ref-32].
 
@@ -89,7 +93,7 @@ Home of the Underdogs says the game "has everything you could ever want in a foo
 - **MobyGames:** 78% (4 critics)[^ref-39]
 - **Home of the Underdogs:** 9.02 (76 user votes)[^ref-4]
 - **OldGames.sk:** 70%[^ref-5]
-- **My Abandonware:** 4.54/5 (13 votes, as of October 26, 2026)[^ref-17]
+- **My Abandonware:** 4.54/5 (13 votes)[^ref-17]
 
 ## Development
 
@@ -99,7 +103,9 @@ The Front Page Sports: Football series began in 1992 as [[Dynamix]]'s entry into
 
 ### Production
 
-Dynamix built the game around that season's rule changes, the two-point conversion and kickoffs from the 30-yard line, and added Pro Bowl selections based on either statistics or ratings[^ref-1]. Sierra announced it in the Fall 1994 *InterAction* for October, both as a complete package and as an upgrade for owners of *Football Pro*[^ref-40]. Sound used Human Machine Interfaces' Sound Operating System, and football statistics were supplied by STATS Inc.[^ref-23]
+Cook told *Electronic Games* in 1995 that the original *Front Page Sports: Football* was "light-years ahead of everything" when it came out, and that "we use that as a basis for what we built into Football Pro and Football Pro '95"[^ref-47]. The rotoscoped animation came from the baseball game, which was in development at the same time. When *Computer Gaming World* previewed the game that autumn, the NFLPA licence was still being negotiated[^ref-44].
+
+Dynamix built the game around that season's rule changes, the two-point conversion and kickoffs from the 30-yard line, and added Pro Bowl selections based on either statistics or ratings[^ref-1]. Sierra announced it in the Fall 1994 *InterAction* for October, both as a complete package and as an upgrade for owners of *Football Pro*[^ref-40]. The Spring 1995 catalog priced the game at $54.95 on floppy disk and $59.95 on CD-ROM, and the upgrade at $34.95[^ref-48]. Sound used Human Machine Interfaces' Sound Operating System, and football statistics were supplied by STATS Inc.[^ref-23]
 
 **Development Credits:**[^ref-23]
 - **Executive Producer / Designer:** Patrick Cook
@@ -123,7 +129,7 @@ Home of the Underdogs describes the 360-degree, fully rotoscoped VGA animation a
 
 **CD-ROM Version:**[^ref-1][^ref-4]
 - **Graphics:** VGA, 360-degree rotoscoped animation
-- **Play Database:** 10,000 stock plays
+- **Play Database:** Over 10,000 stock plays[^ref-43]
 
 **Floppy Version:**[^ref-1][^ref-4]
 - **Play Database:** 3,000 stock plays
@@ -169,7 +175,7 @@ The *Front Page Sports Football* sold on Steam from October 2014 is an unrelated
 ## Downloads
 
 **Download / Preservation**
-- [My Abandonware](https://www.myabandonware.com/game/front-page-sports-football-pro-95-season-2ru) - Full game download (not sold on GOG or Steam as of October 26, 2026)
+- [My Abandonware](https://www.myabandonware.com/game/front-page-sports-football-pro-95-season-2ru) - Full game download (not sold on GOG or Steam)
 
 **Patches & Updates**
 - [Sierra Help](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/FPSSeriesUpdates.html) - Lists the official updates fbp95 (1.02) and fbp95_13 (1.03)[^ref-19]
@@ -199,7 +205,7 @@ The *Front Page Sports Football* sold on Steam from October 2014 is an unrelated
 [^ref-5]: [OldGames.sk](https://www.oldgames.sk/en/game/front-page-sports-football-pro-95/download/2192/) – version differences, camera system, rating
 [^ref-6]: [Wikipedia – Front Page Sports Football](https://en.wikipedia.org/wiki/Front_Page_Sports_Football) – series history, '95 section, CGW awards, Sierra all-sports sales figure, industry impact
 [^ref-11]: [GameFAQs – Football '95 Game Play Tips (Sierra Technical Support)](https://gamefaqs.gamespot.com/pc/564575-front-page-sports-football-pro-95/faqs/1781) – league setup, camera, action modes, trade limits, tutorial plays, play import
-[^ref-17]: My Abandonware – Front Page Sports: Football Pro '95 Season (myabandonware.com) – user rating 4.54/5 from 13 votes (October 26, 2026)
+[^ref-17]: My Abandonware – Front Page Sports: Football Pro '95 Season (myabandonware.com) – user rating 4.54/5 from 13 votes
 [^ref-19]: [Sierra Help – FPS Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/FPSSeriesUpdates.html) – fbp95 (1.02) and fbp95_13 update files
 [^ref-20]: [Steam – Front Page Sports Football (Cyanide Studio, 2014)](https://store.steampowered.com/app/316700/) – unrelated 2014 game; developer Cyanide Studio, released Oct 2, 2014
 [^ref-23]: [MobyGames – Front Page Sports: Football Pro '95 DOS credits](https://www.mobygames.com/game/116779/front-page-sports-football-pro-95/credits/dos/) – full credits, Sound Operating System, STATS Inc.
@@ -222,3 +228,9 @@ The *Front Page Sports Football* sold on Steam from October 2014 is an unrelated
 [^ref-40]: [InterAction, Fall 1994](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_1_Fall_1994_1994_Sierra_On-Line_US) – "Sierra will be releasing Front Page Sports: Football PRO '95 in October"
 [^ref-41]: [Sierra – Football Pro '95 Version 1.03 patch, README.TXT and FB95TS.TXT (Wayback, zip file)](https://web.archive.org/web/20130130162912/http://sierrahelp.com/Files/Patches/FrontPageSports/FPSFootballPro95(FBP95_13).zip) – fixes, new features and Sierra's troubleshooting guide
 [^ref-42]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC)](https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "The Company has sold more than 500,000 copies in this series"
+[^ref-43]: [Computer Gaming World, Issue 123 (October 1994), p. 21 – Sierra advertisement](https://archive.org/details/Computer_Gaming_World_Issue_123) – "play-calling logic for over 2,500 play situations"; 3,000 stock plays on floppy, over 10,000 on CD; licensed by the NFL Players Association
+[^ref-44]: [Computer Gaming World, Issue 124 (November 1994), pp. 146–147 – "Three-peat?" by Terry Lee Coleman](https://archive.org/details/Computer_Gaming_World_Issue_124) – preview of the unfinished game; rotoscoping, licences
+[^ref-45]: [PC Games (UK), Issue 7, p. 74 – "CD Updates" by Dean Evans](https://archive.org/details/pcgames-07) – CD-ROM version, 82%, £39.99
+[^ref-46]: [PC Player (Germany), February 1995, pp. 106–107 – review by Thomas Drechsel](https://archive.org/details/PC-Player-German-Magazine-1995-02) – CD-ROM version, 72
+[^ref-47]: [Electronic Games, April 1995, pp. 51–52 – interview with Pat Cook by John Wesley Hardin](https://archive.org/details/electronic-games-1995-04) – the original game as the basis for Football Pro and Football Pro '95
+[^ref-48]: [InterAction, Spring 1995, p. 83](https://archive.org/details/InterAction_Magazine_Spring_1995_1995_Sierra_On-Line_US) – catalog prices: $54.95 disk, $59.95 CD-ROM, $34.95 upgrade
