@@ -1,10 +1,10 @@
 ---
 title: "Site Index"
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 ---
 # Site Index
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Vault Navigation
 
@@ -17,11 +17,12 @@ Long-form research aids — timelines, bibliographies, indexes, corporate histor
 - [[Bibliography]] — Six-tier source hierarchy for verifying any claim in the vault
 - [[Awards]] — Major industry awards won across the catalog (Hall of Fame, DICE, CGW, etc.)
 - [[Cancelled Game Index]] — All 11 CXL- entries, with the recurring patterns behind the cancellations
-- [[Corporate Lineage]] — On-Line Systems → Sierra → CUC → Vivendi → Activision → Microsoft acquisition chain
+- [[Corporate Lineage]] — Sierra's owners from On-Line Systems to Microsoft: CUC/Cendant, Havas/Vivendi and Activision in between
 - [[Engine History]] — Hi-Res → AGI → SCI generations through 2015 reboot
-- [[Sierra Documentary - Legends of Adventure]] — The feature-length documentary on Ken and Roberta Williams and Sierra On-Line
+- [[Questing for Glory (Book)]] — Bitmap Books' history of the Quest for Glory series, due February 2027
+- [[Sierra Documentary - Legends of Adventure]] — A feature-length documentary on Ken and Roberta Williams and Sierra On-Line, expected in 2027
 - [[Sales Figures]] — Series unit totals, per-title figures, development budgets, corporate revenue
-- [[Studio Map]] — Every internal/acquired/partner/alumni/fan studio
+- [[Studio Map]] — Internal, acquired, partner, alumni and fan studios
 - [[Timeline 1980-1999]] — Year-by-year independent-era chronology
 - [[Timeline 2000-present]] — Post-acquisition era through current state
 - [[Versions|GOG and compilation version tables (2015 SCG snapshot)]]
@@ -40,26 +41,26 @@ Engine documentation, audio history, preservation tools.
 
 ### Series overviews
 
-Tier-1 flagship series plus umbrella overviews for major non-flagship lines.
+The seven flagship series, followed by overviews of Sierra's other main lines.
 
 - [[King's Quest Series]], [[Space Quest Series]], [[Quest for Glory Series]], [[Police Quest Series]], [[Leisure Suit Larry Series]], [[Gabriel Knight Series]], [[Laura Bow Series]]
-- [[Hoyle Series]] — Casual-gaming franchise (51 vault pages, one flagged as a duplicate)
-- [[3D Ultra Series]] — 17-entry casual line (1995–2010)
+- [[Hoyle Series]] — Casual-gaming franchise (51 vault pages, one of them a duplicate)
+- [[3D Ultra Series]] — 16 casual games and a compilation (1995–2010)
 - [[City Builders Series]] — Caesar / Pharaoh / Zeus / Emperor (Impressions)
 - [[Coktel Adventures Series]] — French studio umbrella (Gobliiins, Inca, Lost in Time, etc.)
 - [[NASCAR Racing Series]] — Papyrus's 13-entry sim-racing line (9 with vault pages)
 - [[Dynamix Catalog]] — Umbrella for Dynamix's catalogue (112 games per MobyGames) across 10 sub-franchises
-- [[Front Page Sports Series]] — Sports-sim line (14 entries)
+- [[Front Page Sports Series]] — Sports-sim line (16 games)
 - [[Phantasmagoria Series]], [[Shivers Series]], [[Manhunter Series]], [[EcoQuest Series]], [[Conquests Series]], [[Dr. Brain Series]], [[Krondor Series]]
 - [[Hi-Res Adventures Series]] — On-Line Systems' Hi-Res Adventures #0–#6 (1980–1983)
-- [[Sierra Network Series]] — The Sierra Network / ImagiNation Network online service (1991–)
+- [[Sierra Network Series]] — The Sierra Network / ImagiNation Network online service (1991–1998)
 - [[Spiritual Successors Catalog]] — Non-Sierra games by Sierra alumni and Sierra-style indies
 
 ### Designers, Developers, Publishers, Guides
 
 - **Designers** — 57 biographical pages: [[Al Lowe]], [[Allen Mcpheeters|Allen McPheeters]], [[Andy Hoyos]], [[Bill Davis]], [[Bob Heitman]], [[Brian Hahn]], [[Bruce Balfour]], [[Carlos Escobar]], [[Chris Beatrice]], [[Chris Braymen]], [[Christy Marx]], [[Chuck Benton]], [[Corey Cole]], [[Damon Slye]], [[Daryl Gates]], [[Dave Kaemmer]], [[David Lester]], [[David Selle]], [[Doug Johnson]], [[Doug Oldfield]], [[Douglas Herring]], [[Gano Haine]], [[Guruka Singh Khalsa]], [[Hibiki Godai]], [[Jane Jensen]], [[Jeff Stephenson]], [[Jeff Tunnell]], [[Jerry Moore]], [[Jim Walls]], [[John Cutter]], [[Josh Mandel]], [[Ken Allen]], [[Ken Williams]], [[Kevin Ryan]], [[Leslie Balfour]], [[Lorelei Shannon]], [[Lori Ann Cole]], [[Mark Crowe]], [[Mark Seibert]], [[Muriel Tramis]], [[Neal Hallford]], [[Pablo Ghenis]], [[Patrick Cook]], [[Peter Ledger]], [[Pierre Gilhodes]], [[Rabih AbouJaoudé]], [[Randy Dersham]], [[Richard Tunnell]], [[Robert Clardy]], [[Robert Holmes]], [[Roberta Williams]], [[Scott Murphy]], [[Scott Youngblood]], [[Simon Bradbury]], [[Stuart Moulder]], [[Tammy Dargan]], [[Warren Schwader]]
 - **Developers** — 28 studio profiles: [[Developers/AGD Interactive|AGD Interactive]], [[Developers/Barking Dog Studios|Barking Dog Studios]], [[Developers/Berkeley Systems|Berkeley Systems]], [[Developers/Blackbird Interactive|Blackbird Interactive]], [[Developers/Bright Star Technology|Bright Star Technology]], [[Developers/Coktel Vision|Coktel Vision]], [[Developers/Dynamix|Dynamix]], [[Developers/Evryware|Evryware]], [[Developers/Game Arts|Game Arts]], [[Developers/Gearbox Software|Gearbox Software]], [[Developers/Headgate Studios|Headgate Studios]], [[Developers/Himalaya Studios|Himalaya Studios]], [[Developers/Impressions Games|Impressions Games]], [[Developers/Infamous Adventures|Infamous Adventures]], [[Developers/Infamous Quests|Infamous Quests]], [[Developers/Jeff Tunnell Productions|Jeff Tunnell Productions]], [[Developers/Knowledge Adventure|Knowledge Adventure]], [[Developers/Massive Entertainment|Massive Entertainment]], [[Developers/Monolith Productions|Monolith Productions]], [[Developers/On-Line Systems|On-Line Systems]], [[Developers/Papyrus Design Group|Papyrus Design Group]], [[Developers/Phoenix Online Studios|Phoenix Online Studios]], [[Developers/Relic Entertainment|Relic Entertainment]], [[Developers/Sierra On-Line|Sierra On-Line]], [[Developers/Stainless Steel Studios|Stainless Steel Studios]], [[Developers/Synergistic Software|Synergistic Software]], [[Developers/Valve Corporation|Valve Corporation]], [[Developers/Yosemite Entertainment|Yosemite Entertainment]]
-- **Publishers** — 23 publisher pages: [[Publishers/AGD Interactive|AGD Interactive]], [[Publishers/Activision|Activision]], [[Publishers/Assemble Entertainment|Assemble Entertainment]], [[Publishers/Berkeley Systems|Berkeley Systems]], [[Publishers/Broderbund Software|Broderbund Software]], [[Publishers/Coktel Vision - Sierra On-Line|Coktel Vision - Sierra On-Line]], [[Publishers/Disney|Disney]], [[Publishers/Dynamix|Dynamix]], [[Publishers/Electronic Arts|Electronic Arts]], [[Publishers/Encore Software|Encore Software]], [[Publishers/Gearbox Publishing|Gearbox Publishing]], [[Publishers/Himalaya Studios|Himalaya Studios]], [[Publishers/Infamous Adventures|Infamous Adventures]], [[Publishers/Infamous Quests|Infamous Quests]], [[Publishers/Knowledge Adventure|Knowledge Adventure]], [[Publishers/Phoenix Online Publishing|Phoenix Online Publishing]], [[Publishers/Replay Games|Replay Games]], [[Publishers/Schnibble Productions|Schnibble Productions]], [[Publishers/Sierra On-Line|Sierra On-Line]], [[Publishers/Sunlight Games - KISS ltd|Sunlight Games - KISS ltd]], [[Publishers/Tomahawk|Tomahawk]], [[Publishers/Transolar Games|Transolar Games]], [[Publishers/Virgin Games|Virgin Games]]
+- **Publishers** — 23 publisher pages: [[Publishers/Activision|Activision]], [[Publishers/AGD Interactive|AGD Interactive]], [[Publishers/Assemble Entertainment|Assemble Entertainment]], [[Publishers/Berkeley Systems|Berkeley Systems]], [[Publishers/Broderbund Software|Broderbund Software]], [[Publishers/Coktel Vision - Sierra On-Line|Coktel Vision - Sierra On-Line]], [[Publishers/Disney|Disney]], [[Publishers/Dynamix|Dynamix]], [[Publishers/Electronic Arts|Electronic Arts]], [[Publishers/Encore Software|Encore Software]], [[Publishers/Gearbox Publishing|Gearbox Publishing]], [[Publishers/Himalaya Studios|Himalaya Studios]], [[Publishers/Infamous Adventures|Infamous Adventures]], [[Publishers/Infamous Quests|Infamous Quests]], [[Publishers/Knowledge Adventure|Knowledge Adventure]], [[Publishers/Phoenix Online Publishing|Phoenix Online Publishing]], [[Publishers/Replay Games|Replay Games]], [[Publishers/Schnibble Productions|Schnibble Productions]], [[Publishers/Sierra On-Line|Sierra On-Line]], [[Publishers/Sunlight Games - KISS ltd|Sunlight Games - KISS ltd]], [[Publishers/Tomahawk|Tomahawk]], [[Publishers/Transolar Games|Transolar Games]], [[Publishers/Virgin Games|Virgin Games]]
 - **Guides** — 19 how-to/reference guides: [[Buying Guide]], [[Cancelled Games]], [[Collections Guide]], [[Compatibility Guide]], [[Designer Index]], [[Easter Eggs and Secrets]], [[Engine Index]], [[Fan Remake Projects]], [[Fan Resources]], [[Parser Commands]], [[Platform Guide]], [[Playing Sierra Games Today]], [[Projects in Progress]], [[Protagonist Guide]], [[Release Timeline]], [[Sierra Deaths]], [[Sierra History]], [[Sierra Music and Composers]], [[Voice Acting in Sierra Games]]
 - **News** — [[News & Updates]] — latest releases, updates and announcements for Sierra games and fan projects
 
@@ -754,8 +755,8 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-26
 - **1981** — [[1981 - Softporn Adventure|Softporn Adventure]] — Last Updated: 2026-12-08
-- **1984** — [[1984 - Sierra Championship Boxing|Sierra Championship Boxing]] — Last Updated: 2026-12-29
 - **1983** — [[1983 - Troll's Tale|Troll's Tale]] — Last Updated: 2026-12-14
+- **1984** — [[1984 - Sierra Championship Boxing|Sierra Championship Boxing]] — Last Updated: 2026-12-29
 - **1985** — [[1985 - Stunt Flyer|Stunt Flyer]] — Last Updated: 2026-12-27
 - **1985** — [[1985 - The Crimson Crown|The Crimson Crown]] — Last Updated: 2026-12-24
 - **1986** — [[1986 - Kempelen|Kempelen]] — Last Updated: 2026-12-26
