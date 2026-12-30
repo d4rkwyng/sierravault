@@ -10,21 +10,21 @@ series: The Sierra Network MUD Trilogy
 engine: Shadow of Yserbius Engine
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2026-12-30'
 description: The Ruins of Cawdor (1995) was the third and last graphical MUD from The Sierra Network / ImagiNation Network, a Macbeth-inspired dungeon game designed by Richard Aronson on the Shadow of Yserbius engine.
 tags: [1990s, rpg, sierra, the-sierra-network-mud-trilogy]
 ---
 # The Ruins of Cawdor
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
-The Ruins of Cawdor was the last of three graphical MUDs made for [[Sierra On-Line]]'s online service The Sierra Network, which later became The ImagiNation Network (INN).[^ref-1] It was released online in 1995, developed by Ybarra Productions and published by Sierra On-Line.[^ref-2] Richard Aronson designed it and co-programmed it.[^ref-3] It followed [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]] and [[1993 - Fates of Twinion|The Fates of Twinion]] (1993).[^ref-7] It used the same engine as its predecessors, but it had a completely new plot based on William Shakespeare's *Macbeth*.[^ref-3]
+The Ruins of Cawdor was the last of three graphical MUDs made for [[Sierra On-Line]]'s online service The Sierra Network, which later became The ImagiNation Network (INN).[^ref-1] It was released online in late 1995,[^ref-37] developed by Ybarra Productions and published by Sierra On-Line.[^ref-2] Richard Aronson designed it and co-programmed it.[^ref-3] It followed [[1991 - The Shadow of Yserbius|The Shadow of Yserbius]] and [[1993 - Fates of Twinion|The Fates of Twinion]] (1993).[^ref-7] It used the same engine as its predecessors, but it had a completely new plot based on William Shakespeare's *Macbeth*.[^ref-3]
 
 The game ran on the same engine as the earlier games. Players created a character from one of six guilds (thief, barbarian, cleric, knight, wizard or ranger) and explored the six floors of Castle Cawdor. Along the way they fought battles, solved puzzles, and found secret doors and magic items.[^ref-3][^ref-5] The French website Abandonware France described the game as "bourré de pièges, d'énigmes et de téléporteurs" (packed with traps, puzzles and teleporters). It added that Cawdor "semble nettement moins basique que les deux autres" (seems clearly less basic than the other two).[^ref-6]
 
-Cawdor came out only about a year before AT&T sold INN to AOL in August 1996, and AOL discontinued the service by 1998.[^ref-30][^ref-31] Yserbius and Twinion were sold as offline boxed versions,[^ref-27] but Cawdor never got an offline release.[^ref-1][^ref-6] It could not be played offline until a patch appeared in 2006.[^ref-6][^ref-34]
+Cawdor had been out for less than a year when AT&T sold INN to AOL in early August 1996,[^ref-30][^ref-38] and the service was discontinued by 1998.[^ref-31] Yserbius and Twinion were sold as offline boxed versions,[^ref-27] but Cawdor never got an offline release.[^ref-1][^ref-6] It could not be played offline until a patch appeared in 2006.[^ref-6][^ref-34]
 
 > [!info]- Game Info
 > **Developer:** Ybarra Productions[^ref-2]
@@ -39,7 +39,7 @@ Cawdor came out only about a year before AT&T sold INN to AOL in August 1996, an
 
 ## Story Summary
 
-The Ruins of Cawdor took its story from Shakespeare's *Macbeth*. Massively OP called it "essentially Macbeth redone for an online gaming audience."[^ref-3][^ref-4] One player who finished the earlier games described Cawdor as a "Macbeth-inspired place of madness". He said its NPCs talk in Early Modern English and its encounter descriptions "constantly break the 4th wall".[^ref-12]
+The Ruins of Cawdor took its story from Shakespeare's *Macbeth*. Massively OP called it "essentially Macbeth redone for an online gaming audience."[^ref-3][^ref-4] One player who finished the earlier games described Cawdor as a "Macbeth-inspired place of madness". They said its NPCs talk in Early Modern English and its encounter descriptions "constantly break the 4th wall".[^ref-12]
 
 Its setting was separate from the earlier games: Yserbius and Twinion "are fantasy games set on the same island", while Cawdor moved the action to its own Macbeth-themed location.[^ref-12] Players faced an army of enemies and NPCs across the six floors of the castle.[^ref-4]
 
@@ -57,7 +57,7 @@ In *Yserbius*, each player ran one character. Up to three other players could jo
 
 The game took place on the six floors of Castle Cawdor.[^ref-4][^ref-5] Each player created a character from one of six guilds: thief, barbarian, cleric, knight, wizard or ranger.[^ref-5]
 
-Aronson later said he built two pathways through each floor of Cawdor Castle, one that required mostly puzzle solving and one that was a more traditional combat path. He also said the Wyrd Sisters were the final boss and Lady Macbeth the penultimate one.[^ref-32] Apart from that account, the game's sources do not describe a floor-by-floor progression or a set role for each guild.
+In 1995 Aronson described a multilevel medieval castle built around a central stair, where "you're never more than two rooms away from any spot in the castle."[^ref-39] Aronson later described building two pathways through each floor of Cawdor Castle, one that required mostly puzzle solving and one that was a more traditional combat path. The Wyrd Sisters were the final boss and Lady Macbeth the penultimate one.[^ref-32] Apart from that account, the game's sources do not describe a floor-by-floor progression or a set role for each guild.
 
 An RPG Codex forum player gave some notes on how the trilogy played:[^ref-12]
 - Maps usually regenerate when you enter them again.
@@ -66,7 +66,7 @@ An RPG Codex forum player gave some notes on how the trilogy played:[^ref-12]
 
 ### Puzzles and Mechanics
 
-Abandonware France singled out the game's traps, puzzles and teleporters.[^ref-6] The same RPG Codex player offered a different view. He found the dungeons of Yserbius and Twinion very complex, with backdoors and teleports. By contrast, he said "Cawdor maps are easy and don't have this kind of complexity."[^ref-12]
+Abandonware France singled out the game's traps, puzzles and teleporters.[^ref-6] Aronson said that the hints were "written in Elizabethan quatrains," and that players who disliked those puzzles could ignore them.[^ref-39] The same RPG Codex player offered a different view, and found the dungeons of Yserbius and Twinion very complex, with backdoors and teleports. By contrast, they said, "Cawdor maps are easy and don't have this kind of complexity."[^ref-12]
 
 Combat was turn-based and party-based.[^ref-5][^ref-12] The forum notes describe some details of the system. Protection spells take effect on the next round. The "Control" spell is recommended as the best opening spell because it lets the enemies "take care of themselves".[^ref-12]
 
@@ -74,10 +74,12 @@ Combat was turn-based and party-based.[^ref-5][^ref-12] The forum notes describe
 
 ### Contemporary Reviews
 
-*Fusion* reviewed the game in its February 1996 roundup of online role-playing games and rated it A- (the same page gave *Kingdom of Drakkar* a C+). It wrote: "Surprisingly detailed for a graphical online adventure game, Cawdor allows users to fashion a character with D&D-like attributes (strength, dexterity, etc.) and choose from a variety of classes and races, including spellcasters and purely, beef-headed fighters." It also noted a "group battle" mode in which players compete against opposing guilds, and concluded: "Continuous chat capabilities are probably the most enjoyable part of Cawdor, as you can taunt opponents as you hack away their insides."[^ref-35] MobyGames lists no critic reviews.[^ref-3] The period *Computer Gaming World* coverage (issues 106, 115 and 119) is about its predecessors, which ran on the same engine, and does not mention Cawdor.[^ref-25][^ref-26][^ref-27]
+*Fusion* reviewed the game in its February 1996 roundup of online role-playing games and rated it A- (the same page gave *Kingdom of Drakkar* a C+). It wrote: "Surprisingly detailed for a graphical online adventure game, Cawdor allows users to fashion a character with D&D-like attributes (strength, dexterity, etc.) and choose from a variety of classes and races, including spellcasters and purely, beef-headed fighters." It also noted a "group battle" mode in which players compete against opposing guilds, and concluded: "Continuous chat capabilities are probably the most enjoyable part of Cawdor, as you can taunt opponents as you hack away their insides."[^ref-35] *Electronic Entertainment* had previewed it in December 1995 as a game "designed to be heavy on teamwork," for which INN promised better art, a stronger story and more puzzles than its older role-playing games.[^ref-40]
 
-- **Shadow of Yserbius (May 1993):** Samuel Baker wrote a feature article on the online version of *Yserbius* in *Computer Gaming World*. He concluded that "those who possess the money would be well served to try out TSN and *Yserbius*."[^ref-26]
-- **The 1994 offline boxed sets (February 1994):** Bernie Yee reviewed the boxed versions of *Yserbius* and *Twinion* for *CGW*. He was much cooler about them: "Playing *Yserbius* without fellow on-line gamers is like being in an amusement park after hours, one in which the rides aren't all that fun to begin with."[^ref-27]
+The period *Computer Gaming World* coverage (issues 106, 115 and 119) is about its predecessors, which ran on the same engine, and does not mention Cawdor.[^ref-25][^ref-26][^ref-27]
+
+- **Shadow of Yserbius (May 1993):** Samuel Baker wrote a feature article on the online version of *Yserbius* in *Computer Gaming World*. Baker concluded that "those who possess the money would be well served to try out TSN and *Yserbius*."[^ref-26]
+- **The 1994 offline boxed sets (February 1994):** Bernie Yee reviewed the boxed versions of *Yserbius* and *Twinion* for *CGW*. Yee was much cooler about them: "Playing *Yserbius* without fellow on-line gamers is like being in an amusement park after hours, one in which the rides aren't all that fun to begin with."[^ref-27]
 - **Online Game of the Year (June 1994):** *CGW* named its finalists for On-Line Game of the Year. The ImagiNation Network's entry was "a new version of *Shadow of Yserbius: Fates of Twinion*". The award went to *Multi-Player BattleTech*.[^ref-25] This was the year before Cawdor's 1995 release, so Cawdor itself was not part of that nomination.
 
 ### Modern Assessment
@@ -86,7 +88,7 @@ Combat was turn-based and party-based.[^ref-5][^ref-12] The forum notes describe
 - **MobyGames:** player average 4.7 out of 5, from 2 ratings. There is no critic MobyScore.[^ref-3]
 - **MyAbandonware:** 5/5 user rating, from 8 votes.[^ref-16]
 
-On RPG Codex, a player who played the trilogy offline (Cawdor needs the patch) noted that solo play means a "one man party". Because of that, he said, the games "are hard, but not really hard".[^ref-12] Other posters in the same thread regretted that the offline versions do not allow full party creation.[^ref-12]
+On RPG Codex, a player who played the trilogy offline (Cawdor needs the patch) noted that solo play means a "one man party". Because of that, they said, the games "are hard, but not really hard".[^ref-12] Other posters in the same thread regretted that the offline versions do not allow full party creation.[^ref-12]
 
 ## Development
 
@@ -94,17 +96,17 @@ On RPG Codex, a player who played the trilogy offline (Cawdor needs the patch) n
 
 Massively OP describes the background. *The Shadow of Yserbius* was a big hit for Sierra on The Sierra Network. After AT&T took over the service and renamed it The ImagiNation Network, the new owner greenlit two sequels on the same engine: *The Fates of Twinion* and *The Ruins of Cawdor*.[^ref-4]
 
-Richard Aronson posted his own account on Wikipedia in 2009: "I designed "The Ruins of Cawdor" for TSN (when I started on it) and INN (as it was named when the dungeon game shipped)." He also said he worked at TSN/INN/WorldPlay "as the Bridge/RPG designer/programmer from April 1993 until November 1997". He named Stuart Moulder as his producer "until he left for Microsoft in 1994 or so".[^ref-10]
+Richard Aronson posted an account on Wikipedia in 2009: "I designed "The Ruins of Cawdor" for TSN (when I started on it) and INN (as it was named when the dungeon game shipped)." Aronson also reported working at TSN/INN/WorldPlay "as the Bridge/RPG designer/programmer from April 1993 until November 1997". The post named Stuart Moulder as producer "until he left for Microsoft in 1994 or so".[^ref-10]
 
-Massively OP quotes Aronson, in a passage that appears in Raph Koster's online-world timeline, on how he fixed the Twinion code: "I fixed all the system code fatals in *Twinion* … since [*Ruins of Cawdor*] was on the same code base, but I seriously redesigned everything for more balance."[^ref-4][^ref-32]
+Massively OP quotes Aronson, in a passage that appears in Raph Koster's online-world timeline, on fixing the Twinion code: "I fixed all the system code fatals in *Twinion* … since [*Ruins of Cawdor*] was on the same code base, but I seriously redesigned everything for more balance."[^ref-4][^ref-32]
 
-The decision to base the plot on *Macbeth* gave Cawdor a different literary source from the earlier games.[^ref-3]
+Aronson told INN's newsletter, *Imaginings*, in spring 1995 about rereading *Macbeth* "a couple or three times" and using histories of Saxon England and Celtic myth to keep the magic items accurate. Every monster had "some historical basis of having been known in Scotland at the time of Macbeth." The Rampant Cat tavern was modelled on a real inn in Broadway, England, and a snapshot of it went into the artwork.[^ref-39] The job was taking 50 to 60 hours a week.[^ref-39]
 
 ### Production
 
-MobyGames credits the game to Ybarra Productions.[^ref-3] Joe Ybarra had been an Electronic Arts producer. In 1992 Sierra's *InterAction* magazine described him as "the product leader on the original Bard's Tale games" and on Konami's *Spellcaster*.[^ref-28] *Computer Gaming World* later noted that "Joe Ybarra, a *Bard's Tale* implementor, contributed to the *Yserbius* design."[^ref-27]
+MobyGames credits the game to Ybarra Productions.[^ref-3] Joe Ybarra had been an Electronic Arts producer. In 1992 Sierra's *InterAction* magazine described Ybarra as "the product leader on the original Bard's Tale games" and on Konami's *Spellcaster*.[^ref-28] *Computer Gaming World* later noted that "Joe Ybarra, a *Bard's Tale* implementor, contributed to the *Yserbius* design."[^ref-27]
 
-Cawdor's development spanned the change from The Sierra Network to the AT&T-owned ImagiNation Network.[^ref-4][^ref-10] Aronson said he named INN's newsletter, *Imaginings*, and that it carried a preview interview with him about Cawdor.[^ref-10]
+Cawdor's development spanned the change from The Sierra Network to the AT&T-owned ImagiNation Network.[^ref-4][^ref-10] Aronson later claimed credit for naming the *Imaginings* newsletter.[^ref-10]
 
 Aronson had also been working on systems that would be useful in online RPGs, including chat features, a quest generator and behavioural AI. Massively OP's account does not say whether these systems shipped in Cawdor.[^ref-4]
 
@@ -153,7 +155,7 @@ The Ruins of Cawdor depended on The ImagiNation Network. Unlike its two predeces
 
 ### Sales and Commercial Impact
 
-Cawdor was released only about a year before AT&T sold The ImagiNation Network to AOL in 1996; the service itself was discontinued by 1998.[^ref-30][^ref-31] Partly because of its short time online, it "isn't as well remembered or discussed today" as its predecessors.[^ref-4] No sales figures are known, although Aronson said Cawdor "was an absurdly cheap game, and definitely made money".[^ref-32]
+Partly because of its short time online, it "isn't as well remembered or discussed today" as its predecessors.[^ref-4] No sales figures are known. Aronson said Cawdor "was an absurdly cheap game, and definitely made money", and that players spent more hours in it in its first week than *Front Page Sports: Football*, released on the network the same year, drew in its lifetime.[^ref-32]
 
 ### Collections
 
@@ -167,7 +169,7 @@ The game has been preserved at MyAbandonware, ClassicReload and the Internet Arc
 
 ### Related Publications
 
-No hint book or strategy guide for The Ruins of Cawdor has been found. Aronson recalled that INN's *Imaginings* newsletter ran a preview interview with him about the game.[^ref-10]
+*Imaginings*, INN's newsletter, ran an interview with Aronson about the game in its March/April 1995 issue.[^ref-39]
 
 ### Critical Perspective
 
@@ -225,3 +227,6 @@ Cawdor was the last of the three graphical MUDs from Sierra's online network.[^r
 [^ref-35]: [Fusion, February 1996, p. 28 ("The Net") – Internet Archive](https://archive.org/details/fusion-1996-02) – Ruins of Cawdor review, Rating: A-; character creation, Rampant Cat Tavern, group battle, chat
 [^ref-36]: [Imaginings, Vol. 3 Issue 7, September 1995 – Internet Archive](https://archive.org/details/Imaginings_Volume_3_Issue_07-September_1995) – INN newsletter: Aronson "game designer for the upcoming game The Ruins of Cawdor"; "soon-to-be released" at an August 10–13, 1995 game fair in Milwaukee
 [^ref-37]: [Imaginings, Vol. 3 Issue 8, Winter 1995 – Internet Archive](https://archive.org/details/Imaginings_Volume_3_Issue_08-Winter_1995) – INN newsletter: "The Ruins of Cawdor is now available"
+[^ref-38]: [SFGate – "AOL Buys Burlingame's Imagination Network" (August 7, 1996)](https://www.sfgate.com/business/article/AOL-Buys-Burlingame-s-Imagination-Network-2971406.php) – America Online "has acquired the money-losing Imagination Network from AT&T for an undisclosed amount"; 105 employees
+[^ref-39]: [Imaginings, Vol. 3 Issue 3, March/April 1995 – Internet Archive](https://archive.org/details/Imaginings_Volume_3_Issue_03-March-April_1995) – INN newsletter: interview with Richard Aronson on the design, sources and layout of the game
+[^ref-40]: [Electronic Entertainment #24 (December 1995) – Internet Archive](https://archive.org/details/ElectronicEntertainment24Dec1995) – online column: Cawdor "is due in Medievaland"

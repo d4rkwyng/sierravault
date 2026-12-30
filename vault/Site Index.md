@@ -772,7 +772,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1994** — [[1994 - Battle Bugs|Battle Bugs]] — Last Updated: 2026-12-28
 - **1995** — [[1995 - Fast Attack - High Tech Submarine Warfare|Fast Attack: High Tech Submarine Warfare]] — Last Updated: 2026-11-12
 - **1995** — [[1995 - Shannara|Shannara]] — Last Updated: 2026-12-11
-- **1995** — [[1995 - The Ruins of Cawdor|The Ruins of Cawdor]] — Last Updated: 2026-12-22
+- **1995** — [[1995 - The Ruins of Cawdor|The Ruins of Cawdor]] — Last Updated: 2026-12-30
 - **1995** — [[1995 - Torin's Passage|Torin's Passage]] — Last Updated: 2026-12-11
 - **1996** — [[1996 - Lighthouse - The Dark Being|Lighthouse: The Dark Being]] — Last Updated: 2026-12-21
 - **1996** — [[1996 - Stay Tooned!|Stay Tooned!]] — Last Updated: 2026-12-28
