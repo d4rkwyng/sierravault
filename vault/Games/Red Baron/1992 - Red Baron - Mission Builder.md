@@ -10,14 +10,14 @@ series: Red Baron
 engine: 3-Space
 protagonist: Player-created WWI pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-04'
+last_updated: '2026-12-30'
 description: 'Red Baron: Mission Builder is a 1992 add-on for Dynamix''s World War I
   flight simulator Red Baron that adds a custom mission editor, new planes and new aces.'
 tags: [1990s, dynamix, red-baron, sierra, simulation]
 ---
 # Red Baron: Mission Builder
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 30, 2026</small>
 
 ## Overview
 
@@ -61,7 +61,7 @@ The add-on brings these additions to Red Baron[^ref-23]:
 
 - **Mission Builder:** Create, load, save, fly and delete custom missions. The builder can list up to 200 custom missions.
 - **New aircraft:** MobyGames lists the Fokker D.VIII, Halberstadt D.II, Nieuport 11, Nieuport 28 and Siemens-Schuckert D.III for the add-on[^ref-2]. The base game already has 28 aircraft[^ref-14].
-- **New aces:** These are added to the "Dogfight a Famous Ace" menu.
+- **New aces:** Five join the "Dogfight a Famous Ace" menu: D. M. MacLaren, William George Barker, Roderic Stanley Dallas, Karl Degelow and Ritter von Schleich[^ref-31][^ref-32].
 - **Delete a pilot:** You can remove pilots from the career roster.
 - **Dual joystick and rudder support:** A second joystick or rudder pedals, toggled with ALT-J.
 - **Restart mission:** Replay a mission straight away, discarding the previous result.
@@ -93,7 +93,11 @@ Red Baron: Mission Builder is a combat flight simulator, so it has no puzzles. T
 
 *Computer Gaming World*'s December 1992 holiday buyer's guide gave it "Two flaps up", calling it "just what the players wanted" and "worthy of the Pour Le Merite". The review also noted that several new aces and many "rare, little used and experimental airplanes" had been added[^ref-28]. In the January 1993 issue, Doug Pick reviewed it as "Red Baron Mission Builder in the Crosshairs". He noted "several new aces and five new aircraft" and found that "expanded or extended memory seemed to make no difference to the size of scenario available". His verdict: "While the program is not essential to enjoy an already excellent program, it sure does a nice job of spicing the game up for the true connoisseur"[^ref-26].
 
-M. Evan Brooks's October 1993 wargame survey in *Computer Gaming World* gave it four stars, describing it as "a scenario design kit for Red Baron that adds additional planes"[^ref-27][^ref-6]. MobyGames lists a critics' average of 76% from 5 ratings and a Moby Score of 7.4[^ref-2].
+M. Evan Brooks's October 1993 wargame survey in *Computer Gaming World* gave it four stars, describing it as "a scenario design kit for Red Baron that adds additional planes"[^ref-27][^ref-6]. *Computer Game Review* printed three short staff opinions in December 1992, scoring it 82, 90 and 83. One said it "makes Baron fun to play again"; another called the mission builder "easy to use"[^ref-33].
+
+European magazines were a little cooler. Germany's *Play Time* gave it 70% in January 1993: not a must, it said, but a welcome addition[^ref-32]. *Power Play*, also German, rated it "empfehlenswert" (recommended)[^ref-34]. France's *Joystick* gave it 80%, liking the new aircraft best and doubting that players would enjoy flying missions they had written themselves[^ref-35].
+
+MobyGames lists a critics' average of 76% from 5 ratings and a Moby Score of 7.4[^ref-2].
 
 ### Base Game (Red Baron, 1990)
 
@@ -123,7 +127,7 @@ Slye recalled that the team shipped the original game on "Dec.31", after competi
 
 Computer Gaming World's period coverage credits Chris Shen and Damon Slye as the Mission Builder's designers[^ref-26][^ref-27]. MobyGames' credits list Slye as producer and Shen as designer. The programmers were Steve VanDevender and Joseph Wingard, and Mark Peasley was art director. Historical research was by John Bruning Sr. and Dennis A. Kilgore. Support credits include photography, quality assurance, testing, editing and package design[^ref-25]. The add-on runs on Dynamix's 3-Space engine[^ref-9].
 
-It was released on September 11, 1992, for IBM PC[^ref-9]. It came on 3.5" floppy disks[^ref-24] and requires the original Red Baron to run[^ref-23]. A German release came on a 720 KB 3.5" DD floppy disk[^ref-18].
+It was released on September 11, 1992, for IBM PC[^ref-9]; Dynamix's copyright registration gives the same date for first publication[^ref-36]. The list price was $29.95[^ref-27][^ref-33]. It came on 3.5" floppy disks[^ref-24] and requires the original Red Baron to run[^ref-23]. A German release came on a 720 KB 3.5" DD floppy disk[^ref-18].
 
 **Development Credits:**[^ref-25]
 - **Designers:** Christopher Shen, [[Damon Slye]] (per CGW[^ref-26][^ref-27]; MobyGames lists Shen as designer)
@@ -172,13 +176,15 @@ No cut content has been documented for the Mission Builder. On the base game, Sl
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original release | September 11, 1992 | IBM PC/DOS | Initial release[^ref-9] |
+| Original release | September 11, 1992 | IBM PC/DOS | Initial release[^ref-9][^ref-36] |
 | German release | Date not established | IBM PC/DOS | Localized version on 720 KB floppy[^ref-18] |
 | Aces: Collection Series | 1997 | — | Compilation that includes Mission Builder[^ref-2] |
 | Red Baron with Mission Builder | 1997 | DOS/Windows | CD bundle of Red Baron and Mission Builder, with an AVI preview of Red Baron II[^ref-10] |
 | Red Baron Pack | 2009 | Windows | Compilation of Red Baron, Mission Builder and Red Baron 3D[^ref-10][^ref-13] |
 
 ### Technical Issues
+
+*Play Time* warned German buyers that the add-on, though labelled an international version, did not work with the German edition of Red Baron[^ref-32]. *Joystick* complained of a very slow installer[^ref-35].
 
 The 1997 *Red Baron with Mission Builder* CD installs the DOS game under Windows. MobyGames notes "the advice to run under DOS if there are any problems"[^ref-10]. In that release the Mission Builder installs as a separate .exe rather than being reached from the main game's menu[^ref-10].
 
@@ -273,3 +279,9 @@ Mission Builder made one change to Red Baron that mattered more than any other: 
 [^ref-28]: [Computer Gaming World #101 (December 1992) – holiday buyer's guide](https://archive.org/details/Computer_Gaming_World_Issue_101) – "Two flaps up for Red Baron Mission Builder"
 [^ref-29]: [Polygon – The Red Baron is ready to fly again](https://www.polygon.com/2015/9/22/9354153/the-red-baron-is-ready-to-fly-again) – 2015, notes the 2013 Kickstarter failed
 [^ref-30]: [Dragon Magazine #188 (December 1992), "The Role of Computers" by Hartley, Patricia and Kirk Lesser](https://archive.org/details/dragon-magazine) – reviews Red Baron (Dynamix) for the Macintosh
+[^ref-31]: [InterAction Magazine, Vol. V No. 4 (Winter 1992), p. 68, Internet Archive](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US) – feature naming the five new aircraft and five new aces
+[^ref-32]: [Play Time, January 1993, p. 33, Internet Archive](https://archive.org/details/play-time-1993-01) – German review, 70% overall; "nicht mit der deutschen Version von Red Baron kompatibel"
+[^ref-33]: [Computer Game Review, December 1992, p. 62, Internet Archive](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-december-1992) – three staff scores (82, 90, 83); "Designed by: Chris Shen"; $29.95
+[^ref-34]: [Power Play, January 1993, p. 131, Internet Archive](https://archive.org/details/powerplay_1993-01) – "Scenery Corner" column, rating "empfehlenswert"
+[^ref-35]: [Joystick #32, p. 237, Internet Archive](https://archive.org/details/joystick032) – French review, 80%
+[^ref-36]: [US Copyright Office – registration PA0000643507, "Red Baron expansion disk--mission builder"](https://publicrecords.copyright.gov/detailed-record/voyager_11472558) – claimant Dynamix, Inc.; first published September 11, 1992; registered June 29, 1993
