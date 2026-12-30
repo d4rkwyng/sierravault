@@ -7,7 +7,7 @@ last_updated: '2026-12-30'
 
 <small style="color: gray">Last updated: December 30, 2026</small>
 
-Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees, Frogger (listed under Sierra's 1982 port) and Sierra Championship Boxing (release year disputed) are among the footnoted exceptions. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
+Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
 ---
 
@@ -17,8 +17,8 @@ Sierra (On-Line Systems until 1982)[^ref-37] pioneered the graphic adventure wit
 
 ### 1980
 - [[1980 - Hi-Res Adventure 0 - Mission Asteroid|Hi-Res Adventure 0 - Mission Asteroid]] — Series: Hi-Res Adventure, Type: Adventure
-- [[1980 - Hi-Res Adventure 1 - Mystery House|Hi-Res Adventure 1 - Mystery House]] — Series: Hi-Res Adventure #1
-- [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|Hi-Res Adventure 2 - The Wizard and the Princess]] — Series: Hi-Res Adventure #2, Type: Adventure
+- [[1980 - Hi-Res Adventure 1 - Mystery House|Hi-Res Adventure 1 - Mystery House]] — Series: Hi-Res Adventure, Type: Adventure
+- [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|Hi-Res Adventure 2 - The Wizard and the Princess]] — Series: Hi-Res Adventure, Type: Adventure
 - [[1980 - Hi-Res Cribbage|Hi-Res Cribbage]] — Series: Hi-Res Series, Type: Casino & Card Games
 - [[1980 - Hi-Res Football|Hi-Res Football]] — Series: Hi-Res Sports, Type: Sports
 
@@ -36,15 +36,15 @@ Sierra (On-Line Systems until 1982)[^ref-37] pioneered the graphic adventure wit
 
 ### 1982
 - [[1982 - Adventure in Serenia|Adventure in Serenia]] — Series: Hi-Res Adventure, Type: Adventure
-- [[1982 - Bop-A-Bet|Bop-A-Bet]] — Series: Hi-Res Learning Series, Type: Educational
+- [[1982 - Bop-A-Bet|Bop-A-Bet]] — Series: Hi-Res Learning, Type: Educational
 - [[1982 - Cannonball Blitz|Cannonball Blitz]] — Type: Action/Platform
 - [[1982 - Creepy Corridors|Creepy Corridors]] — Series: Laf Pak, Type: Arcade[^ref-47]
-- [[1982 - Dragon's Keep|Dragon's Keep]] — Series: Hi-Res Learning, Type: Adventure
+- [[1982 - Dragon's Keep|Dragon's Keep]] — Series: Hi-Res Learning, Type: Educational
 - [[1981 - Frogger|Frogger]] — Series: Frogger, Type: Arcade[^ref-41]
-- [[1982 - Hi-Res Adventure 5 - Time Zone|Hi-Res Adventure 5 - Time Zone]] — Series: Hi-Res Adventures, Type: Adventure
+- [[1982 - Hi-Res Adventure 5 - Time Zone|Hi-Res Adventure 5 - Time Zone]] — Series: Hi-Res Adventure, Type: Adventure
 - [[1982 - Jawbreaker II|Jawbreaker II]] — Series: Jawbreaker, Type: Arcade
 - [[1982 - Laf Pak|Laf Pak]] — Type: Action/Compilation
-- [[1982 - Lunar Leeper|Lunar Leeper]] — Type: Arcade
+- [[1982 - Lunar Leeper|Lunar Leeper]] — Type: Shooter
 - [[1982 - Marauder|Marauder]] — Type: Action / Arcade Shooter
 - [[1982 - Mouskattack|Mouskattack]] — Type: Action
 - [[1982 - Pest Patrol|Pest Patrol]] — Type: Fixed Shooter
@@ -52,27 +52,27 @@ Sierra (On-Line Systems until 1982)[^ref-37] pioneered the graphic adventure wit
 
 ### 1983
 - [[1983 - Apple Cider Spider|Apple Cider Spider]] — Series: SierraVision, Type: Platform/Action
-- [[1983 - Aquatron|Aquatron]] — Type: Action
+- [[1983 - Aquatron|Aquatron]] — Type: Shooter
 - [[1983 - BC's Quest for Tires|BC's Quest for Tires]] — Series: B.C., Type: Action
 - [[1983 - Hi-Res Adventure 6 - The Dark Crystal|Hi-Res Adventure 6 - The Dark Crystal]] — Series: Hi-Res Adventure, Type: Adventure
 - [[1983 - Learning with Leeper|Learning with Leeper]] — Series: Leeper, Type: Educational
 - [[1983 - Mine Shaft|Mine Shaft]] — Type: Arcade
 - [[1983 - Mr. Cool|Mr. Cool]] — Type: Action/Platform
-- [[1983 - Oils Well|Oils Well]] — Type: Maze/Arcade
+- [[1983 - Oils Well|Oil's Well]] — Type: Maze/Arcade
 - [[1983 - Sammy Lightfoot|Sammy Lightfoot]] — Type: Platform
 - [[1983 - Troll's Tale|Troll's Tale]] — Type: Adventure
 - [[1983 - Ultima - Escape from Mt. Drash|Ultima - Escape from Mt. Drash]] — Series: Ultima, Type: RPG
-- [[1983 - WallWar|WallWar]] — Type: Action
+- [[1983 - WallWar|WallWar]] — Type: Arcade
 
 ### 1984
 - [[1984 - BC II - Grog's Revenge|BC II - Grog's Revenge]] — Series: B.C., Type: Action
 - [[1984 - Donald Duck's Playground|Donald Duck's Playground]] — Series: Disney, Type: Educational
-- [[1984 - Gelfling Adventure|Gelfling Adventure]] — Series: Hi-Res Adventures, Type: Adventure
+- [[1984 - Gelfling Adventure|Gelfling Adventure]] — Series: Hi-Res Adventure, Type: Adventure
 - **[[1984 - King's Quest - Quest for the Crown|King's Quest - Quest for the Crown]]** — Series: King's Quest, Type: Adventure
 - [[1984 - Learning with FuzzyWOMP|Learning with FuzzyWOMP]] — Series: Sierra Educational, Type: Educational
-- [[1984 - Mickey's Space Adventure|Mickey's Space Adventure]] — Series: Disney Educational Series, Type: Adventure
-- [[1984 - Winnie the Pooh in the Hundred Acre Wood|Winnie the Pooh in the Hundred Acre Wood]] — Series: Disney Edutainment Series, Type: Adventure / Edutainment
+- [[1984 - Mickey's Space Adventure|Mickey's Space Adventure]] — Series: Disney Educational Series, Type: Educational
 - [[1984 - Sierra Championship Boxing|Sierra Championship Boxing]] — Type: Sports Simulation[^ref-46]
+- [[1984 - Winnie the Pooh in the Hundred Acre Wood|Winnie the Pooh in the Hundred Acre Wood]] — Series: Disney Edutainment Series, Type: Adventure / Edutainment
 - [[1984 - Wizard of Id's WizMath|Wizard of Id's WizMath]] — Type: Educational / Puzzle
 - [[1984 - Wizard of Id's WizType|Wizard of Id's WizType]] — Series: Wizard of Id, Type: Educational
 
@@ -122,7 +122,7 @@ Sierra (On-Line Systems until 1982)[^ref-37] pioneered the graphic adventure wit
 
 ## 1990s: The Golden Age
 
-Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Impressions joined the family, and Sierra expanded into simulations, strategy, and online gaming. This timeline lists 250 releases for the decade.
+Sierra bought Dynamix in 1990 and Impressions in 1995,[^ref-37][^ref-49] which brought flight simulations and strategy games into the catalog. This timeline lists 250 releases for the decade.
 
 ### 1990
 - [[1990 - Codename - Iceman|Codename - Iceman]] — Series: Codename (standalone), Type: Adventure
@@ -131,7 +131,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] — Type: Life Simulation
 - **[[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V - Absence Makes the Heart Go Yonder]]** — Series: King's Quest, Type: Adventure
 - [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose (SCI Remake)]] — Series: Mixed-Up, Type: Adventure/Educational
-- [[1990 - Oils Well|Oils Well]] — Type: Action
+- [[1990 - Oils Well|Oil's Well]] — Type: Action
 - **[[1990 - Quest for Glory II - Trial by Fire|Quest for Glory II - Trial by Fire]]** — Series: Quest for Glory, Type: Adventure
 - [[1990 - Red Baron|Red Baron]] — Series: Red Baron, Type: Flight Simulation
 - [[1990 - Rise of the Dragon|Rise of the Dragon]] — Series: Dynamix Adventures, Type: Adventure
@@ -140,8 +140,8 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1990 - Zeliard|Zeliard]] — Type: Action RPG
 
 ### 1991
-- [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Series: Adibou, Type: Educational
 - [[1991 - A-10 Tank Killer v1.5|A-10 Tank Killer v1.5]] — Series: A-10 Tank Killer Series, Type: Flight Simulation
+- [[1991 - A.J.'s World of Discovery|A.J.'s World of Discovery]] — Series: Adibou, Type: Educational
 - [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]] — Series: Dr. Brain, Type: Educational Puzzle
 - [[1991 - Cohort Fighting for Rome|Cohort Fighting for Rome]] — Series: Cohort, Type: Strategy/Tactics
 - [[1991 - Conquests of the Longbow - The Legend of Robin Hood|Conquests of the Longbow - The Legend of Robin Hood]] — Series: Conquests, Type: Adventure
@@ -152,8 +152,8 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1991 - Hoyle Official Book of Games - Volume 3|Hoyle Official Book of Games - Volume 3]] — Series: Hoyle Official Book of Games, Type: Board Games
 - **[[1991 - Leisure Suit Larry 1 - In the Land of the Lounge Lizards (VGA)|Leisure Suit Larry 1 - In the Land of the Lounge Lizards (VGA)]]** — Series: Leisure Suit Larry, Type: Adventure
 - **[[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work]]** — Series: Leisure Suit Larry, Type: Adventure
-- [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Series: Mixed-Up, Type: Adventure
-- [[1991 - More After Dark|More After Dark]] — Series: After Dark, Type: Action
+- [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Series: Mixed-Up, Type: Educational
+- [[1991 - More After Dark|More After Dark]] — Series: After Dark, Type: Screensaver
 - [[1991 - Nova 9 - The Return of Gir Draxon|Nova 9 - The Return of Gir Draxon]] — Series: Stellar 7, Type: Action
 - **[[1991 - Police Quest III - The Kindred|Police Quest III - The Kindred]]** — Series: Police Quest, Type: Adventure
 - **[[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I - Roger Wilco in the Sarien Encounter]]** — Series: Space Quest, Type: Adventure
@@ -161,8 +161,8 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Type: Adventure
 
 ### 1992
-- [[1992 - Aces of the Pacific - WWII 1946|Aces of the Pacific - WWII 1946]] — Series: Aces, Type: Expansion
-- [[1992 - Aces of the Pacific|Aces of the Pacific]] — Series: Aces Series, Type: Flight Simulation
+- [[1992 - Aces of the Pacific|Aces of the Pacific]] — Series: Aces, Type: Flight Simulation
+- [[1992 - Aces of the Pacific - WWII 1946|Aces of the Pacific - WWII 1946]] — Series: Aces, Type: Flight Simulation (expansion)
 - [[1992 - Air Bucks|Air Bucks]] — Series: Bucks, Type: Business Simulation
 - [[1982 - Alphabet Blocks|Alphabet Blocks]] — Series: Sierra Discovery Series, Type: Educational[^ref-2]
 - [[1992 - Bargon Attack|Bargon Attack]] — Type: Adventure
@@ -171,7 +171,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - **[[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino|Crazy Nick's Software Picks - Leisure Suit Larry's Casino]]** — Series: Leisure Suit Larry, Type: Casino/Gambling
 - **[[1992 - Crazy Nick's Software Picks - Parlor Games with Laura Bow|Crazy Nick's Software Picks - Parlor Games with Laura Bow]]** — Series: Laura Bow, Type: Board game
 - [[1992 - Crazy Nick's Software Picks - Robin Hood's Games of Skill and Chance|Crazy Nick's Software Picks - Robin Hood's Games of Skill and Chance]] — Type: Action
-- [[1992 - Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack|Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack]] — Type: Action
+- [[1992 - Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack|Crazy Nick's Software Picks - Roger Wilco's Spaced Out Game Pack]] — Type: Arcade
 - [[1992 - Front Page Sports Football 92|Front Page Sports: Football]] — Series: Front Page Sports, Type: Sports Simulation
 - [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2 - The Prince Buffoon]] — Series: Gobliiins, Type: Puzzle Adventure
 - [[1992 - Inca|Inca]] — Series: Inca, Type: Adventure/Action
@@ -195,7 +195,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1993 - Blue Force|Blue Force]] — Developer: Tsunami Media, Type: Adventure[^ref-28]
 - [[1993 - Cohort II - Fighting for Rome|Cohort II - Fighting for Rome]] — Series: Cohort, Type: Strategy / Tactics
 - [[1993 - Early Math|Early Math]] — Series: Talking Tutor, Type: Educational[^ref-3]
-- [[1993 - EcoQuest - Lost Secret of the Rainforest|EcoQuest 2: Lost Secret of the Rainforest]] — Series: EcoQuest, Type: Adventure
+- [[1993 - EcoQuest - Lost Secret of the Rainforest|EcoQuest 2: Lost Secret of the Rainforest]] — Series: EcoQuest, Type: Educational
 - [[1993 - Fates of Twinion|Fates of Twinion]] — Series: Shadow of Yserbius, Type: RPG
 - [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas - Frontier Pharmacist]] — Series: Freddy Pharkas, Type: Adventure
 - [[1993 - Front Page Sports - Football Pro|Front Page Sports - Football Pro]] — Series: Front Page Sports, Type: Sports Simulation
@@ -210,7 +210,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Type: Educational Adventure
 - **[[1993 - Police Quest - Open Season|Police Quest - Open Season]]** — Series: Police Quest, Type: Adventure
 - **[[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory IV - Shadows of Darkness]]** — Series: Quest for Glory, Type: Adventure
-- [[1993 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read!]] — Series: Sierra Discovery Series, Type: Edutainment[^ref-4]
+- [[1993 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read with Bananas & Jack]] — Series: Sierra Discovery Series, Type: Edutainment[^ref-4]
 - [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] — Series: The Incredible Machine, Type: Puzzle
 - [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping]] — Series: Sierra Discovery Series, Type: Educational
 - **[[1993 - Space Quest V - The Next Mutation|Space Quest V - The Next Mutation]]** — Series: Space Quest, Type: Adventure
@@ -223,13 +223,13 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1993 - Turbo Learning - Mega Math|Turbo Learning - Mega Math]] — Series: Turbo Learning, Type: Educational
 
 ### 1994
-- [[1994 - Aces of the Deep|Aces of the Deep]] — Series: Aces Series, Type: Simulation
+- [[1994 - Aces of the Deep|Aces of the Deep]] — Series: Aces, Type: Simulation
 - [[1994 - Alien Legacy|Alien Legacy]] — Type: Real-time strategy
 - [[1994 - Battle Bugs|Battle Bugs]] — Type: Real-Time Tactics
 - [[1994 - Bouncers|Bouncers]] — Type: Sports
 - [[1994 - D-Day - The Beginning of the End|D-Day - The Beginning of the End]] — Series: Micro Miniatures, Type: Turn-Based Strategy[^ref-30]
 - [[1994 - Detroit|Detroit]] — Type: Business Simulation
-- [[1994 - Front Page Sports - Baseball Pro|Front Page Sports: Baseball '94]] — Series: Front Page Sports, Type: Sports
+- [[1994 - Front Page Sports - Baseball Pro|Front Page Sports - Baseball '94]] — Series: Front Page Sports, Type: Sports
 - [[1994 - Front Page Sports - Football Pro '95|Front Page Sports - Football Pro '95]] — Series: Front Page Sports, Type: Sports Simulation
 - **[[1994 - King's Quest VII - The Princeless Bride|King's Quest VII - The Princeless Bride]]** — Series: King's Quest, Type: Adventure
 - [[1994 - Lode Runner - The Legend Returns|Lode Runner - The Legend Returns]] — Series: Lode Runner, Type: Puzzle/Platform
@@ -298,7 +298,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - **[[1996 - Leisure Suit Larry 7 - Love for Sail|Leisure Suit Larry 7 - Love for Sail]]** — Series: Leisure Suit Larry, Type: Adventure
 - [[1996 - Lighthouse - The Dark Being|Lighthouse - The Dark Being]] — Series: Lighthouse, Type: Adventure
 - [[1996 - Lords of the Realm II|Lords of the Realm II]] — Series: Lords of the Realm, Type: Strategy
-- [[1996 - MissionForce - Cyberstorm|MissionForce - Cyberstorm]] — Series: Earthsiege/Starsiege, Type: Strategy
+- [[1996 - MissionForce - Cyberstorm|MissionForce - Cyberstorm]] — Series: Earthsiege / Starsiege, Type: Strategy
 - [[1996 - NASCAR Racing 2|NASCAR Racing 2]] — Series: NASCAR Racing, Type: Racing Simulation
 - [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria - A Puzzle of Flesh]] — Series: Phantasmagoria, Type: Adventure
 - [[1996 - Power Chess|Power Chess]] — Series: Power Chess, Type: Chess
@@ -316,7 +316,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 ### 1997
 - [[1997 - 3-D Ultra MiniGolf|3-D Ultra MiniGolf]] — Series: 3D Ultra, Type: Sports
 - [[1997 - 3-D Ultra Pinball - The Lost Continent|3-D Ultra Pinball - The Lost Continent]] — Series: 3-D Ultra Pinball, Type: Pinball
-- [[1997 - Betrayal in Antara|Betrayal in Antara]] — Series: Krondor Series, Type: Role-Playing Game
+- [[1997 - Betrayal in Antara|Betrayal in Antara]] — Series: Krondor, Type: Role-Playing Game
 - [[1997 - Birthright - The Gorgon's Alliance|Birthright - The Gorgon's Alliance]] — Series: Birthright, Type: Strategy/RPG[^ref-11]
 - [[1997 - CART Racing|CART Racing]] — Series: IndyCar Racing, Type: Racing Simulation
 - [[1997 - Civil War Generals 2 - Grant–Lee–Sherman|Civil War Generals 2 - Grant–Lee–Sherman]] — Series: Civil War Generals, Type: Strategy
@@ -330,7 +330,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1997 - Front Page Sports Golf - Tour Course Add-On|Front Page Sports Golf - Tour Course Add-On]] — Series: Front Page Sports, Type: Sports Simulation
 - [[1997 - Hoyle Classic Board Games|Hoyle Classic Board Games]] — Series: Hoyle, Type: Board Games[^ref-14]
 - [[1997 - Hoyle Classic Card Games|Hoyle Classic Card Games]] — Series: Hoyle, Type: Card Games[^ref-13]
-- [[1997 - Hoyle Poker|Hoyle Poker]] — Series: Hoyle Casino, Type: Cards / Gambling
+- [[1997 - Hoyle Poker|Hoyle Poker]] — Series: Hoyle, Type: Cards / Gambling
 - [[1997 - Lords of Magic|Lords of Magic]] — Series: Lords of Magic, Type: Fantasy Strategy
 - [[1997 - Lords of the Realm II - Siege Pack|Lords of the Realm II - Siege Pack]] — Series: Lords of the Realm, Type: Strategy
 - [[1997 - NASCAR Racing 2 - Grand National Series Expansion|NASCAR Racing 2 - Grand National Series Expansion]] — Series: NASCAR Racing, Type: Racing Simulation
@@ -363,7 +363,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1998 - Return to Krondor|Return to Krondor]] — Series: Krondor, Type: Role-Playing Game
 - [[1998 - Sierra Pro Pilot '99|Sierra Pro Pilot '99]] — Series: Pro Pilot, Type: Flight Simulation
 - [[1998 - Sierra Pro Pilot USA|Sierra Pro Pilot USA]] — Series: Pro Pilot, Type: Flight Simulator
-- [[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports Skiing 1999 Edition]] — Series: Front Page Sports, Type: Sports Simulation
+- [[1998 - Sierra Sports Skiing 1999 Edition|Sierra Sports Skiing 1999 Edition]] — Series: Sierra Sports, Type: Sports Simulation
 - [[1998 - Starsiege - Tribes|Starsiege - Tribes]] — Series: Starsiege, Type: First-Person Shooter
 - [[1998 - Ultimate Soccer Manager 98|Ultimate Soccer Manager 98]] — Series: Ultimate Soccer Manager, Type: Sports Management Simulation
 
@@ -380,7 +380,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 - [[1999 - Half-Life - Opposing Force|Half-Life - Opposing Force]] — Series: Half-Life, Type: First-Person Shooter
 - [[1999 - Homeworld|Homeworld]] — Series: Homeworld, Type: Real-time Strategy
 - [[1999 - Hoyle Backgammon and Cribbage|Hoyle Backgammon and Cribbage]] — Series: Hoyle, Type: Board/Card Game
-- [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]] — Series: Hoyle Series, Type: Casino & Card Games
+- [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]] — Series: Hoyle, Type: Casino & Card Games
 - [[1999 - Hoyle Word Games|Hoyle Word Games]] — Series: Hoyle, Type: Puzzle
 - [[1999 - NASCAR Craftsman Truck Series Racing|NASCAR Craftsman Truck Series Racing]] — Series: NASCAR Racing, Type: Racing Simulation
 - [[1999 - NASCAR Legends|NASCAR Legends]] — Series: NASCAR Racing, Type: Racing Simulation
@@ -398,7 +398,7 @@ Sierra's peak decade. SCI engine games reached artistic heights, Dynamix and Imp
 
 ## 2000s: Corporate Transitions
 
-Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant sold its consumer software division to Havas in 1998–99; after Vivendi Games merged with Activision in July 2008, the Sierra division was shut down.[^ref-37] Adventure game development ended, but Valve titles thrived and city builders continued. Fan projects began filling the void.
+Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant sold its consumer software division to Havas in 1998–99; after Vivendi Games merged with Activision in July 2008, the Sierra division was shut down.[^ref-37] The earliest fan remake listed here dates from 2001.
 
 ### 2000
 - [[2000 - 3-D Ultra Lionel TrainTown Deluxe|3-D Ultra Lionel TrainTown Deluxe]] — Series: 3D Ultra, Type: Puzzle
@@ -414,15 +414,15 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2000 - Hoyle Board Games 2001|Hoyle Board Games 2001]] — Series: Hoyle Board Games, Type: Board Game Compilation[^ref-16]
 - [[2000 - Hoyle Casino|Hoyle Casino 2001]] — Series: Hoyle, Type: Gambling
 - [[2000 - Hoyle Crosswords|Hoyle Crosswords]] — Series: Hoyle, Type: Puzzle
-- [[2000 - Hoyle Kids Games|Hoyle Kids Games 2000]] — Series: Hoyle Series, Type: Board and Card Games
-- [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] — Series: Hoyle Series, Type: Board games
+- [[2000 - Hoyle Kids Games|Hoyle Kids Games 2000]] — Series: Hoyle, Type: Board and Card Games
+- [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] — Series: Hoyle, Type: Board games
 - [[2000 - Hoyle Word Games 2001|Hoyle Word Games 2001]] — Series: Hoyle, Type: Puzzle
 - [[2000 - Maximum Pool|Maximum Pool]] — Series: 3D Ultra, Type: Sports/Pool
 - [[2000 - No One Lives Forever|No One Lives Forever]] — Series: No One Lives Forever, Type: First-Person Shooter/Stealth
 - [[2000 - PGA Championship Golf 2000|PGA Championship Golf 2000]] — Series: PGA Championship Golf, Type: Sports
-- [[2000 - PGA Championship Golf 2000 - Titanium Edition|PGA Championship Golf 2000 - Titanium Edition]] — Series: PGA Championship Golf series, Type: Sports
+- [[2000 - PGA Championship Golf 2000 - Titanium Edition|PGA Championship Golf 2000 - Titanium Edition]] — Series: PGA Championship Golf, Type: Sports
 - [[2000 - Return of The Incredible Machine - Contraptions|Return of The Incredible Machine - Contraptions]] — Series: The Incredible Machine, Type: Puzzle
-- [[2000 - Ricochet|Ricochet]] — Series: Half-Life, Type: Action
+- [[2000 - Ricochet|Ricochet]] — Series: Half-Life, Type: First-Person Shooter
 - [[2000 - Zeus - Master of Olympus|Zeus - Master of Olympus]] — Series: City Building Series, Type: City-building simulation
 
 ### 2001
@@ -432,7 +432,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2001 - Half-Life - Blue Shift|Half-Life - Blue Shift]] — Series: Half-Life, Type: First-Person Shooter
 - [[2001 - Hoyle Card Games 2002|Hoyle Card Games 2002]] — Series: Hoyle Card Games, Type: Card Games[^ref-44]
 - [[2001 - Hoyle Casino|Hoyle Casino 2002]] — Series: Hoyle Casino, Type: Casino & Card Games
-- [[2001 - Hoyle Kids Games|Hoyle Kids Games 2001]] — Series: Hoyle Games, Type: Strategy/Puzzle
+- [[2001 - Hoyle Kids Games|Hoyle Kids Games 2001]] — Series: Hoyle, Type: Strategy/Puzzle
 - **[[2001 - King's Quest I VGA Remake|King's Quest I VGA Remake]]** *(Fan)* — Series: King's Quest, Type: Adventure
 - [[2001 - NASCAR Racing 4|NASCAR Racing 4]] — Series: NASCAR Racing, Type: Racing Simulation
 - [[2001 - PGA Championship Golf - Collector's Edition|PGA Championship Golf - Collector's Edition]] — Series: PGA Championship Golf, Type: Sports Simulation
@@ -449,7 +449,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2002 - Hoyle Card Games 2003|Hoyle Card Games 2003]] — Series: Hoyle, Type: Card Games
 - [[2002 - Hoyle Casino 2003|Hoyle Casino 2003]] — Series: Hoyle, Type: Casino Simulation[^ref-17]
 - [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] — Series: Hoyle Casino, Type: Casino Simulation
-- [[2002 - Hoyle Puzzle Games|Hoyle Puzzle Games 2002]] — Series: Hoyle Series, Type: Puzzle
+- [[2002 - Hoyle Puzzle Games|Hoyle Puzzle Games 2002]] — Series: Hoyle, Type: Puzzle
 - **[[2002 - King's Quest II+ - Romancing the Stones|King's Quest II+ - Romancing the Stones]]** *(Fan)* — Series: King's Quest, Type: Adventure
 - [[2002 - NASCAR Racing 2002 Season|NASCAR Racing 2002 Season]] — Series: NASCAR Racing, Type: Racing Simulation
 - [[2002 - No One Lives Forever 2|No One Lives Forever 2]] — Series: No One Lives Forever, Type: First-Person Shooter/Stealth
@@ -500,7 +500,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 - [[2007 - Hoyle Card Games 2008|Hoyle Card Games 2008]] — Series: Hoyle, Type: Card Game / Board Game
 - [[2007 - Hoyle Casino 2008|Hoyle Casino 2008]] — Series: Hoyle Casino, Type: Gambling/Casino
 - [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games 2008]] — Series: Hoyle, Type: Puzzle/Board Game Compilation
-- [[2007 - SWAT - Target Liberty|SWAT - Target Liberty]] — Series: Police Quest/SWAT, Type: Tactical Shooter
+- [[2007 - SWAT - Target Liberty|SWAT - Target Liberty]] — Series: Police Quest / SWAT, Type: Tactical Shooter
 - [[2007 - World in Conflict|World in Conflict]] — Series: World in Conflict, Type: Real-Time Tactics
 
 ### 2008
@@ -520,7 +520,7 @@ Sierra had been part of Havas, later Vivendi Universal Publishing, since Cendant
 
 ## 2010s: Fan Renaissance & Alumni Projects
 
-Sierra as a development entity was gone, but fans kept classics alive with remakes. Sierra alumni launched spiritual successors through crowdfunding.
+Fans kept remaking the classics, and Sierra alumni released new adventures of their own. In 2014 Activision revived the Sierra brand to re-release older games and publish some independent ones.[^ref-37]
 
 ### 2010
 - [[2010 - 3-D Ultra MiniGolf Adventures 2|3-D Ultra MiniGolf Adventures 2]] — Series: 3D Ultra, Type: Sports
@@ -576,7 +576,7 @@ Sierra as a development entity was gone, but fans kept classics alive with remak
 
 ## 2020s: The Legacy Continues
 
-Sierra alumni continue creating. Ken and Roberta Williams returned with Colossal Cave. The Coles released Summer Daze. Homeworld got a third installment.
+Ken and Roberta Williams returned with Colossal Cave, and Lori and Corey Cole released Summer Daze. Homeworld got a third installment.
 
 ### 2020
 - **[[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Leisure Suit Larry - Wet Dreams Dry Twice]]** — Series: Leisure Suit Larry, Type: Adventure
@@ -609,7 +609,7 @@ For cancelled games like Space Quest VII, King's Quest IX, and Leisure Suit Larr
 
 ## References
 
-Entries follow each linked game page's `release_year`. Most year footnotes cite MobyGames' earliest listed release; where MobyGames gives a different year than the game page, the footnote says so. Frogger is a deliberate exception: it is listed under Sierra's 1982 Atari 8-bit release rather than the page's 1981 arcade year. Sierra Championship Boxing's year is disputed (see its footnote).
+Each game is listed under the release year on its own page. Most year footnotes cite MobyGames' earliest listed release; where MobyGames gives a different year than the game page, the footnote says so. Frogger is a deliberate exception: it is listed under Sierra's 1982 Atari 8-bit release rather than the page's 1981 arcade year. Sierra Championship Boxing's year is disputed (see its footnote).
 
 [^ref-1]: [MobyGames – Hi-Res Soccer](https://www.mobygames.com/game/77451/hi-res-soccer/) – Apple II 1981
 [^ref-2]: [MobyGames – Alphabet Blocks](https://www.mobygames.com/game/113498/alphabet-blocks/) – Macintosh 1992-10-16, Windows 16-bit 1993-05-11
@@ -649,3 +649,4 @@ Entries follow each linked game page's `release_year`. Most year footnotes cite 
 [^ref-46]: [MobyGames – Sierra Championship Boxing](https://www.mobygames.com/game/4172/sierra-championship-boxing/) – earliest dated releases 1985; the IBM PC version was reviewed in 1984 (InfoWorld, June; PC Magazine, November), and Evryware's 1992 manual dates the game to 1984
 [^ref-47]: [US Copyright Office – Public Records System](https://publicrecords.copyright.gov/) – registration PA0000163314, "Laf pak.", first published April 7, 1982; Creepy Corridors was first released on that Apple II disk. The VIC-20 cartridge followed in 1983 ([MobyGames](https://www.mobygames.com/game/55566/creepy-corridors/))
 [^ref-48]: [Sierra Newsletter, Vol. 1 No. 3, Spring 1988 – Ken Williams, "Sierra Visits Japan!"](https://archive.org/details/003_Sierra_Newsletter_Volume_1_Number_3_Spring_1988/page/n2/mode/1up) – Sierra's US release "was released in September of 1987". Listed here under 1985, the year Game Arts released the original on the NEC PC-8801 ([MobyGames – Thexder](https://www.mobygames.com/game/49/thexder/)); the Sierra US release came in 1987
+[^ref-49]: [Encyclopedia.com – Sierra On-Line, Inc.](https://www.encyclopedia.com/books/politics-and-business-magazines/sierra-line-inc) – company history: Dynamix 1990, Impressions 1995
