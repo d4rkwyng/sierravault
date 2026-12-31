@@ -59,29 +59,6 @@ Missions are not all shooting. In one, a satellite guards a planet, and the way 
 
 Iron's station has more than 100 locations[^ref-28][^ref-27]. Arrows show the ways out of a room, and objects go into an inventory opened with the right mouse button[^ref-22]. Movement between rooms is animated, "handled very much like in 7th Guest"[^ref-1]. Most puzzles are about combining objects, with some against the clock[^ref-22]. *Computer Gaming World* found them "generally straightforward"[^ref-1].
 
-## Gameplay
-
-### Interface and Controls
-
-The Last Dynasty uses a first-person perspective.[^ref-2] In the adventure sequences the player examines rooms with the cursor to find and take objects, uses them from an inventory, and follows on-screen arrows showing which directions are open.[^ref-4] Movement is not a slideshow: Computer Gaming World said it "is handled very much like in 7th Guest," with scenes that "flow past in a cinematic way,"[^ref-1] and The Collection Chamber notes each step is "animated from point to point," unlike "the slide-show photographs of titles like Myst."[^ref-10]
-
-Combat sequences switch to a space combat simulator with a customizable cockpit: windows for speed, shields, nearby friends and enemies and more can be configured or removed, and a 3D map can be rotated and zoomed.[^ref-4] An on-board computer provides permanent help in the cockpit.[^ref-4] Computer Gaming World liked the HUD but found the enemy ships to be "2D cutouts" and complained that combat is repeatedly interrupted by short animated replays.[^ref-1]
-
-### Structure and Progression
-
-The game is divided into a space combat phase and a first-person adventure phase, with full-motion video sequences advancing the plot:[^ref-2]
-
-- **Adventure Phase:** First-person exploration and puzzle-solving where players search for clues, interact with characters, and collect items necessary for progression
-- **Combat Phase:** Space combat simulation where players pilot their customized cockpit against Lord Iron's fleet, featuring over 20 different types of vessels including both allies and enemies[^ref-4]
-
-Although the demo's marketing spoke of playing both phases "simultaneously,"[^ref-5] the first seven combat missions must be completed before the adventure phase opens;[^ref-9] after that, the player can return to the space action at any time.[^ref-10] The demo copy also warns players to "Move decisively" in the adventure phase, since "All of the action is in real time."[^ref-5]
-
-Reviewers disagreed about the switches between modes. Coming Soon Magazine wrote that "the transitions are so fast that you don't have time to realize you are not shooting anymore at the enemy vessel."[^ref-4] Computer Gaming World countered that the game ships on two CDs, one for each mode, so that "'Seamless' is not a word to be used here," and listed among its cons: "Having to swap CDs whenever the game shifts to its alternate mode is a nuisance."[^ref-1]
-
-### Puzzles and Mechanics
-
-The adventure portions involve collecting items and solving puzzles.[^ref-2] Computer Gaming World found the puzzles "generally straightforward," requiring "only cleverness" rather than clairvoyance, with weapons used only to solve particular situations.[^ref-1] The Collection Chamber felt the mix of action and adventure "sits uneasily for both action gamers and adventurers."[^ref-10]
-
 ## Reception
 
 ### Contemporary Reviews
@@ -224,12 +201,10 @@ No sales figures for The Last Dynasty have been found. The Saturn conversion rea
 
 [^ref-1]: [Computer Gaming World #136 (November 1995) – "Mel and Dok's Annoying Adventure" by Martin E. Cirulis](https://archive.org/details/Computer_Gaming_World_Issue_136) – review (pp. 176–178; rating box on p. 178 shows 2 of 5 stars): story, 7th Guest-style movement, two-CD swapping, puzzles, price, requirements, "big hit in Europe" quote
 [^ref-3]: [MAN!AC 10/96 (October 1996), "Cutthroat Dynastie", p. 12 (German)](https://archive.org/details/MANiAC.N036.1996.10/page/n11/mode/1up) – preview of the Saturn/PlayStation conversions; nearly a year of planning, 30 days of blue-screen filming with professional actors
-[^ref-2]: [MobyGames – The Last Dynasty](https://www.mobygames.com/game/1230/the-last-dynasty/) – gameplay description, credits, technical specs, ratings, version info, trivia
 [^ref-4]: [Coming Soon Magazine – The Last Dynasty Review](https://csoon.com/issue6/lastd.html) – review score, production budget, technical requirements, gameplay features
 [^ref-5]: [Internet Archive – Dynasty Demo](https://archive.org/details/dynasty_zip) – demo description, gameplay features
 [^ref-7]: [PCGamingWiki – The Last Dynasty](https://www.pcgamingwiki.com/wiki/The_Last_Dynasty) – engine, technical specifications, compatibility info
 [^ref-8]: [MyAbandonware – The Last Dynasty](https://www.myabandonware.com/game/the-last-dynasty-dpz) – platform, release regions, user rating
-[^ref-9]: [NeverDieMedia – The Last Dynasty](https://www.neverdiemedia.com/products/the-last-dynasty-w-manual) – plot summary, gameplay description
 [^ref-10]: [The Collection Chamber – The Last Dynasty](https://collectionchamber.blogspot.com/2017/01/the-last-dynasty.html) – 2017 retrospective review, character analysis, movement, DOSBox installer
 [^ref-11]: [Behind The Voice Actors – The Last Dynasty](https://www.behindthevoiceactors.com/video-games/the-last-dynasty/) – English voice cast
 [^ref-17]: [Sega Saturn Shiro – The Last Dynasty](https://www.segasaturnshiro.com/2021/04/01/unreleased-last-dynasty-dumped-no-april-fools/) – unreleased Saturn port, cancellation, prototype dump

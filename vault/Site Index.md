@@ -266,7 +266,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Crazy Nick's
 
-- **1992** — [[1992 - Crazy Nick's Software Picks - King Graham's Board Game Challenge|Crazy Nick's Software Picks: King Graham's Board Game Challenge]] — Last Updated: 2026-12-21
+- **1992** — [[1992 - Crazy Nick's Software Picks - King Graham's Board Game Challenge|Crazy Nick's Software Picks: King Graham's Board Game Challenge]] — Last Updated: 2026-12-31
 - **1992** — [[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino|Crazy Nick's Software Picks: Leisure Suit Larry's Casino]] — Last Updated: 2026-12-29
 - **1992** — [[1992 - Crazy Nick's Software Picks - Parlor Games with Laura Bow|Crazy Nick's Software Picks: Parlor Games with Laura Bow]] — Last Updated: 2026-12-29
 - **1992** — [[1992 - Crazy Nick's Software Picks - Robin Hood's Games of Skill and Chance|Crazy Nick's Software Picks: Robin Hood's Games of Skill and Chance]] — Last Updated: 2026-12-29
