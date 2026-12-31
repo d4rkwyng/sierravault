@@ -1,14 +1,14 @@
 ---
 title: "Timeline 2000–present"
 type: reference
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 description: "The Sierra name year by year from 2000 to 2026: releases, studio closures, owners from Havas to Microsoft, and later games by former Sierra designers."
 tags: [reference, timeline, post-sierra-history]
 ---
 
 # Timeline 2000–present
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -263,7 +263,7 @@ Only main releases are listed. The [[Release Timeline]] has the complete list of
 
 **Delistings:** Assemble Entertainment's [[2018 - Leisure Suit Larry - Wet Dreams Don't Dry|Leisure Suit Larry: Wet Dreams Don't Dry]] and [[2020 - Leisure Suit Larry - Wet Dreams Dry Twice|Wet Dreams Dry Twice]] were removed from Steam and GOG on October 23, 2026.[^ref-70][^ref-21]
 
-**Announced:** On October 12, 2026 MMMera announced a new *Space Quest* from its Guillotine Games studio.[^ref-146] It has a new hero, characters and story, because the original games' copyright stays with Microsoft.[^ref-147]
+**Announced:** On October 12, 2026 MMMera announced a new *Space Quest* from its Guillotine Games studio.[^ref-146] It has a new hero, Mayday McCoy, and is unrelated to Sierra's games.[^ref-147]
 
 **Obituary:** Tim Curry, the voice of Gabriel Knight in [[1993 - Gabriel Knight - Sins of the Fathers|Sins of the Fathers]] (1993) and [[1999 - Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned|Gabriel Knight 3: Blood of the Sacred, Blood of the Damned]] (1999), died on August 25, 2026, aged 80.[^ref-71]
 
@@ -275,7 +275,7 @@ The Sierra name belongs to Microsoft's Xbox division,[^ref-5] which was called M
 - *Leisure Suit Larry*: Electronic Arts, which bought Codemasters in 2021[^ref-42]
 - *Empire Earth*, *Evil Genius*, *Ground Control*, *Lords of Magic* and *Lords of the Realm*: Rebellion[^ref-5]
 - *Tribes*: Prophecy Games, spun off from Hi-Rez Studios[^ref-24]
-- *Space Quest*: the name for video games belongs to MMMera, the original games to Microsoft[^ref-147]
+- *Space Quest*: MMMera holds the US trademark on the name for video game software;[^ref-146] Activision still sells the original games[^ref-150]
 - *Hoyle*: the games licence went to Encore in December 2004[^ref-43]
 
 ## See Also
@@ -425,6 +425,7 @@ The Sierra name belongs to Microsoft's Xbox division,[^ref-5] which was called M
 [^ref-144]: [Wikipedia — Massive Entertainment](https://en.wikipedia.org/wiki/Massive_Entertainment) — put up for sale August 6, 2008; acquired by Ubisoft November 10, 2008
 [^ref-145]: [Wikipedia — Geometry Wars 3: Dimensions](https://en.wikipedia.org/wiki/Geometry_Wars_3:_Dimensions) — Lucid Games; released from November 25, 2014
 [^ref-146]: [Gamesfinity — A new Space Quest is announced (October 13, 2026)](https://www.gamesfinity.com/news/space-quest-new-game-announced/) — opposition dismissed November 25, 2025; US Registration No. 8,064,494, December 16, 2025; game announced October 12, 2026
-[^ref-147]: [Adventure Game Hotspot — Space Quest brand to relaunch in 2027 with original installment](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) — MMMera owns the trademark; Microsoft/Activision own the copyright to the original games and characters
+[^ref-147]: [Adventure Game Hotspot — Space Quest brand to relaunch in 2027 with original installment](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) — "New game unrelated to Sierra's classics"; pilot Mayday McCoy in the lead role
 [^ref-148]: [Nintendo — Gobliiins Collection, Switch 2](https://www.nintendo.com/us/store/products/gobliiins-collection-switch-2/) — "Release date August 6, 2026"
 [^ref-149]: [Counter-Strike Wiki — Counter-Strike: Condition Zero](https://counterstrike.fandom.com/wiki/Counter-Strike:_Condition_Zero) — release dates, developers
+[^ref-150]: [Steam — Space Quest Collection](https://store.steampowered.com/app/10110/) — publisher Activision (December 2026)
