@@ -5,11 +5,11 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -64,7 +64,7 @@ Gale's company history describes four brands instead: Sierra Attractions, Sierra
 - **The Pixellite Group** (merged May 31, 1995) - Print Artist and other personal printing software[^ref-28][^ref-16]
 - **Green Thumb Software** (acquired July 1995) - LandDesigner garden software, from Boulder, Colorado[^ref-43]
 - **Arion Software** (acquired 1995) - MasterCook recipe software[^ref-16][^ref-29]
-- **[[Headgate Studios]]** (merger agreement dated April 12, 1996; sold back to its original owner in 1999) - Golf games[^ref-29][^ref-1]
+- **[[Headgate Studios]]** (merger agreement dated April 12, 1996; sold back to its original owner in 1999 or 2000; sources differ) - Golf games[^ref-29][^ref-1]
 - **Books That Work** (April 1997) and **PyroTechnix** (December 1997)[^ref-1]
 
 Sierra also published games from outside studios, including Valve's *Half-Life* (November 19, 1998) and Relic Entertainment's *Homeworld*.[^ref-1]

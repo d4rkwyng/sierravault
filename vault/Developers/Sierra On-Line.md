@@ -6,11 +6,11 @@ defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 notable_games: ["King's Quest", "Space Quest", "Leisure Suit Larry"]
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -28,7 +28,7 @@ More Hi-Res Adventures followed. The Wizard and the Princess sold more than 60,0
 
 ### The Golden Age of Adventure Games
 
-In 1983, IBM asked Sierra to make a game for its new PCjr and offered to fund development and marketing. For that game Sierra built the Adventure Game Interpreter (AGI), and King's Quest: Quest for the Crown came out in mid-1984.[^ref-9] Roberta Williams designed every King's Quest game until the series' 2015 reboot.[^ref-45]
+In late 1982 or 1983 (sources differ), IBM asked Sierra to make a game for its new PCjr and offered to fund development and marketing. For that game Sierra built the Adventure Game Interpreter (AGI), and King's Quest: Quest for the Crown came out in mid-1984.[^ref-9][^ref-73] Roberta Williams designed every King's Quest game until the series' 2015 reboot.[^ref-45]
 
 While working on The Black Cauldron, art director Mark Crowe began thinking about making a game of his own and approached programmer Scott Murphy.[^ref-53] Space Quest: The Sarien Encounter followed in October 1986.[^ref-9] The pair called themselves the "Two Guys from Andromeda".[^ref-44] The six Space Quest games (1986–1995) follow the janitor Roger Wilco; the pair made the first four together, and Crowe continued the series with Space Quest 5 at Dynamix.[^ref-44][^ref-53] Former police officer Jim Walls designed the first three Police Quest games.[^ref-49][^ref-3]
 
@@ -310,3 +310,4 @@ Released games made by Sierra's own teams. Games it only published are on the [[
 [^ref-70]: [Softalk, September 1980 (Internet Archive)](https://archive.org/details/softalkv1n01sep1980) — News item: "On-Line Systems has relocated" from Simi to Coarsegold
 [^ref-71]: [Wikipedia - King's Quest V](https://en.wikipedia.org/wiki/King%27s_Quest_V) — "sold 300,000 copies by early 1992 according to Sierra"; Software Publishers Association certification of more than 250,000 copies, reported in February 1993
 [^ref-72]: [Xbox store - Sierra Games Collection](https://www.xbox.com/en-US/games/store/sierra-games-collection/c28ftzgkjkd5) — "Published by Sierra"; Geometry Wars 3, King's Quest and Shiftlings among the games
+[^ref-73]: [The Digital Antiquarian - The Unmaking and Remaking of Sierra On-Line](https://www.filfre.net/2013/07/the-unmaking-and-remaking-of-sierra-on-line/) — "Late in 1982 IBM… humbly came knocking at the Williams' door"
