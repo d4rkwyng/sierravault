@@ -1,50 +1,50 @@
 ---
 title: "Corporate Lineage"
 type: reference
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 description: "The acquisition chain that took Sierra On-Line from its 1979 founding to Microsoft's Xbox catalog, including dates, dollar amounts, and key executives."
 tags: [reference, sierra-history, acquisitions, corporate]
 ---
 
 # Corporate Lineage
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-The Sierra On-Line brand has changed hands repeatedly over four-plus decades, passing through a consumer-services rollup, a French media group and finally into the catalog of one of the world's largest video-game publishers. This page traces the ownership chain in chronological order, with the dollar values and dates that sources state, so that any game page's `sierra_lineage` field can be cross-referenced against a single timeline.[^ref-1]
+[[Ken Williams|Ken]] and [[Roberta Williams]] founded On-Line Systems, which became [[Sierra On-Line]] in 1982. The company was sold to CUC International in 1996 and has since passed to Havas and Vivendi, to Activision Blizzard and, in 2023, to Microsoft. The table gives each change of owner; the sections below give the details.
 
-The lineage breaks into seven eras:
-
-1. **On-Line Systems** (1979–1982) — Founding, in the Williams' Simi Valley home, then Coarsegold and Oakhurst, CA.
-2. **Sierra On-Line, independent** (1982–1996) — IPO era, flagship-series creation, acquired-studio growth.
-3. **CUC International / Cendant** (1996–1999) — Acquisition by a consumer-services rollup that collapsed in an accounting scandal.
-4. **Havas Interactive** (1999–2001) — Sale to Vivendi's French media subsidiary Havas.
-5. **Vivendi Universal Games** (2001–2008) — Sierra Entertainment label inside Vivendi's games division.
-6. **Activision Blizzard / Activision** (2008–2023) — Sierra divisions passed to Activision in the 2008 merger; the brand was briefly revived as an indie label in 2014.
-7. **Xbox, formerly Microsoft Gaming** (2023–present) — The Sierra IPs that Activision still held passed to Microsoft with Activision Blizzard; others had been sold earlier.
+| Dates | Owner | How it changed hands | Price |
+|-------|-------|----------------------|-------|
+| 1979 or 1980 to July 1996 | The Williamses; public company from October 1988 | Founded as On-Line Systems, renamed Sierra On-Line in 1982[^ref-1][^ref-6][^ref-39] | — |
+| July 24, 1996 to December 1997 | CUC International | Merger announced February 20, 1996[^ref-18][^ref-19] | About USD 1.06 billion in CUC shares |
+| December 1997 to January 12, 1999 | Cendant | CUC merged with HFS[^ref-20] | — |
+| January 12, 1999 to 2001 | Havas, a Vivendi subsidiary | Sale announced November 20, 1998[^ref-24][^ref-57] | USD 800 million, with up to USD 200 million more |
+| 2001 to July 9, 2008 | Vivendi Universal Games (Vivendi Games from 2006) | Havas's games business renamed[^ref-27] | — |
+| July 9, 2008 to October 13, 2023 | Activision Blizzard | Activision and Vivendi Games merged[^ref-32][^ref-78] | Whole deal valued at USD 18.9 billion |
+| Since October 13, 2023 | Microsoft | Bought Activision Blizzard[^ref-65] | USD 75.4 billion for the whole company |
 
 ---
 
 ## Era 1 — On-Line Systems (1979–1982)
 
-[[Ken Williams]] and [[Roberta Williams]] founded On-Line Systems in 1979 in Simi Valley, California[^ref-1][^ref-3] (MobyGames dates the On-Line Systems name from May 1980).[^ref-6] Ken had registered the company while planning a FORTRAN compiler for personal computers; he later recalled that the couple bought an Apple II for it.[^ref-3][^ref-39] Instead the company took off with Roberta's [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] in May 1980.[^ref-39] *Softalk* reported in September 1980 that the company had moved to Coarsegold (HistoryLink says October),[^ref-84][^ref-21] and on December 1, 1980 it opened its first office in nearby Oakhurst;[^ref-21] Sierra's own 1990 timeline instead dates the headquarters move from Coarsegold to Oakhurst to 1983.[^ref-39]
+[[Ken Williams]] and [[Roberta Williams]] founded On-Line Systems in Simi Valley, California, in 1979 according to Wikipedia[^ref-1] or 1980 according to MobyGames, which dates the name from May 1980.[^ref-6] Ken had registered the company while planning a FORTRAN compiler for personal computers; he later recalled that the couple bought an Apple II for it.[^ref-3][^ref-39] Instead the company took off with Roberta's [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] in May 1980.[^ref-39] *Softalk* reported in September 1980 that the company had moved to Coarsegold (HistoryLink says October),[^ref-84][^ref-21] and on December 1, 1980 it opened its first office in nearby Oakhurst;[^ref-21] Sierra's own 1990 timeline instead dates the headquarters move from Coarsegold to Oakhurst to 1983.[^ref-39]
 
 Early titles included [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|The Wizard and the Princess]], which sold more than sixty thousand copies,[^ref-6] as well as [[1981 - Threshold]] and [[1981 - Softporn Adventure]]. By 1983 the company had sales of $10 million, "making it one of the largest independent publishers of home-computer software",[^ref-21] and by early 1984 InfoWorld estimated it was the world's 12th-largest microcomputer software company.[^ref-1]
 
 ## Era 2 — Sierra On-Line, independent (1982–1996)
 
-In 1982 On-Line Systems was renamed **[[Sierra On-Line|Sierra On-Line, Inc.]]**, after the Sierra Nevada mountains near Oakhurst.[^ref-1][^ref-6][^ref-85] The video-game crash hit Sierra hard: on one day in April 1984 the company shrank "from a company of 120 employees to one of 40".[^ref-8] IBM had come to Sierra in 1983 for software for its new PCjr and funded the development of the AGI engine and the first game written with it, [[1984 - King's Quest - Quest for the Crown|King's Quest]] (1984).[^ref-8]
+In 1982 On-Line Systems was renamed **[[Sierra On-Line|Sierra On-Line, Inc.]]**, after the Sierra Nevada mountains near Oakhurst.[^ref-1][^ref-6][^ref-85] The video-game crash hit Sierra hard: on one day in April 1984 the company shrank "from a company of 120 employees to one of 40".[^ref-8] IBM had come to Sierra for software for its new PCjr, in late 1982 or in 1983 (the historian Jimmy Maher gives both), and funded the development of the AGI engine and the first game written with it, [[1984 - King's Quest - Quest for the Crown|King's Quest]] (1984).[^ref-8][^ref-86]
 
-Through the late 1980s and 1990s, Sierra established flagship adventure franchises (King's Quest, Space Quest, Police Quest, Leisure Suit Larry, Quest for Glory, Gabriel Knight, Laura Bow) and built a stable of acquired studios:
+Through the late 1980s and 1990s, Sierra built up its main adventure series (King's Quest, Space Quest, Police Quest, Leisure Suit Larry, Quest for Glory, Gabriel Knight, Laura Bow) and bought a string of other companies:
 
 - **1990**: On March 27, 1990, Sierra announced its intent to acquire [[Dynamix|Dynamix]] of Eugene, Oregon, whose 3Space technology it had already licensed.[^ref-39][^ref-10]
-- **1992**: Acquired [[Bright Star Technology]] (educational software).[^ref-11]
+- **1992**: Acquired [[Bright Star Technology]], "a developer and publisher of educational computer software", on July 6, 1992, for an initial $1,000,000 plus $87,000 in transaction costs.[^ref-87]
 - **1993**: Acquired [[Coktel Vision]], a French developer and publisher of educational and entertainment software, on October 29, 1993, for an initial $5,332,000.[^ref-12][^ref-16]
 - **1993–1996**: Sierra sold its online service, [[Sierra Network Series|The Sierra Network]], in stages. On July 28, 1993 AT&T bought a 20% stake (General Atlantic Partners another 20%) and the service was renamed The ImagiNation Network; on November 15, 1994 AT&T bought all remaining shares from Sierra and General Atlantic for USD 40 million; on August 7, 1996 America Online bought the service from AT&T.[^ref-59]
 - **1995**: Merged with The Pixellite Group, "a developer of personal printing software", on May 31, 1995.[^ref-16]
 - **1995**: Merged with Inspiration, parent of [[Impressions Games]] (British strategy developer of the City Building and Lords of the Realm series), on June 20, 1995.[^ref-13][^ref-16]
-- **1995**: Acquired Arion Software of Austin, Texas (September 1995) and Green Thumb Software, which, with Pixellite, took Sierra into the home-productivity market.[^ref-16][^ref-41]
+- **1995**: Acquired Green Thumb Software (July 1995) and Arion Software of Austin, Texas (September 1995), which, with Pixellite, took Sierra into the home-productivity market.[^ref-16][^ref-41]
 - **1995**: Merged with [[Papyrus Design Group]], "developers of NASCAR Racing and Indy Car Racing", on November 30, 1995.[^ref-14][^ref-16]
 - **1995**: Acquired SubLogic of Champaign, Illinois (November 1995), a 12-person maker of non-military flight simulators.[^ref-41]
 - **1996**: Signed a merger agreement with Headgate, Inc. (later [[Headgate Studios]]) on April 12, 1996.[^ref-16]
@@ -53,37 +53,39 @@ Sierra went public in October 1988 at $9.00 a share, trading on NASDAQ as "Sier"
 
 ## Era 3 — CUC International / Cendant (1996–1999)
 
-On February 20, 1996, **CUC International** — a Connecticut-based consumer-services company best known for its Comp-U-Card discount-shopping membership business — announced that it would acquire Sierra On-Line in a transaction "valued at approximately $1.06 billion", based on CUC's share price.[^ref-19] The merger agreement was dated February 19, 1996, and the merger was completed on July 24, 1996.[^ref-18] CUC grouped Sierra with Davidson & Associates (owner of Blizzard Entertainment) and, from 1997, [[Knowledge Adventure|Knowledge Adventure]] and [[Berkeley Systems|Berkeley Systems]].[^ref-20][^ref-1] Studio changes in the CUC years:
+On February 20, 1996, **CUC International**, a membership-services company in Stamford, Connecticut, that began as Comp-U-Card of America,[^ref-20] announced that it would acquire Sierra On-Line in a transaction "valued at approximately $1.06 billion", based on CUC's share price.[^ref-19] The merger agreement was dated February 19, 1996, and the merger was completed on July 24, 1996, with each Sierra share becoming 1.225 CUC shares.[^ref-18] CUC grouped Sierra with Davidson & Associates (owner of Blizzard Entertainment) and, from 1997, [[Knowledge Adventure|Knowledge Adventure]] and [[Berkeley Systems|Berkeley Systems]].[^ref-20][^ref-1] Studio changes in the CUC years:
 
 - **1996**: Seattle's [[Synergistic Software]] (Thexder 95, Birthright, Diablo: Hellfire) joined Sierra later in 1996 and was shut down on February 22, 1999.[^ref-15][^ref-40][^ref-69][^ref-70][^ref-71] Sierra's fiscal-1996 annual report does not list it among the year's acquisitions,[^ref-16] and Sierra's *InterAction* magazine called it "the newest member of the Sierra family" in its Holiday 1996 issue.[^ref-64]
-- **1997**: CUC completed its purchase of Knowledge Adventure, maker of the JumpStart series, on January 31, 1997, issuing 3,461,551 shares valued at USD 86.1 million.[^ref-60] In April 1997 CUC agreed to acquire Berkeley Systems; financial terms were not announced.[^ref-1][^ref-75]
+- **1997**: On February 3, 1997, CUC announced that it had completed its purchase of Knowledge Adventure, maker of the JumpStart series, for 3,461,551 CUC shares valued at USD 86.1 million.[^ref-60] In April 1997 CUC agreed to acquire Berkeley Systems; financial terms were not announced.[^ref-1][^ref-75] Sierra bought Books That Work the same month.[^ref-1]
 - **1997**: On December 8, 1997, 7th Level announced an agreement in principle to sell its Cincinnati-based PyroTechnix games unit, with the rights to *[[1998 - Return to Krondor|Return to Krondor]]*, to Sierra for USD 1.2 million.[^ref-61]
 
 Ken Williams stayed on after the sale to guide Sierra's strategic direction until November 1997;[^ref-76] Roberta Williams remained with Sierra until [[1998 - King's Quest - Mask of Eternity|Mask of Eternity]] shipped on November 24, 1998,[^ref-1][^ref-58] and retired from Sierra in 1999.[^ref-21] Valve's [[1998 - Half-Life|Half-Life]] was published by Sierra Studios on November 19, 1998.[^ref-53]
 
-In December 1997 CUC merged with HFS Incorporated to form **Cendant Corporation**. On April 15, 1998, Cendant announced that it had discovered accounting irregularities in certain former CUC business units;[^ref-57][^ref-58] the SEC later found that the scheme had added more than USD 500 million to CUC's pre-tax operating income over the fiscal years ended January 1996, January 1997 and December 1997.[^ref-79] Former vice chairman E. Kirk Shelton was convicted of conspiracy and securities fraud and sentenced to 10 years in September 2005; former chairman Walter A. Forbes was convicted on October 31, 2006 of conspiracy and making false statements to the SEC.[^ref-80] Cendant later sold its consumer-software business.
+In December 1997 CUC merged with HFS Incorporated to form **Cendant Corporation**. On April 15, 1998, Cendant announced that it had discovered accounting irregularities in certain former CUC business units;[^ref-57][^ref-58] the SEC later found that the scheme had added more than USD 500 million to CUC's pre-tax operating income over the fiscal years ended January 1996, January 1997 and December 1997.[^ref-79] Two former CUC executives, E. Kirk Shelton and Walter A. Forbes, were later convicted.[^ref-80] Cendant later sold its consumer-software business.
 
 ## Era 4 — Havas Interactive (1999–2001)
 
 On November 20, 1998, Cendant confirmed it would sell its consumer software unit — Sierra On-Line, Davidson & Associates and Knowledge Adventure — to the French media group **Havas** for USD 800 million, plus up to USD 200 million more under a contingency, giving "Havas and its parent Vivendi" control.[^ref-24] The sale to "Paris-based Havas SA, a subsidiary of Vivendi SA" closed on January 12, 1999, ending the Cendant years.[^ref-57] Wikipedia dates the **Havas Interactive** name from 1998 to 2001.[^ref-27]
 
-On February 22, 1999 ("Chainsaw Monday"), mass layoffs hit Oakhurst, where the original Sierra office was by then known as [[Yosemite Entertainment]]; about a third of the staff were offered relocation to Bellevue, and two of its projects were to resume there.[^ref-26][^ref-1] Relic's [[1999 - Homeworld|Homeworld]] was published by Sierra Studios on September 28, 1999.[^ref-33]
+On February 22, 1999 ("Chainsaw Monday"), mass layoffs hit Oakhurst, where the original Sierra office was by then known as [[Yosemite Entertainment]]; about a third of the Oakhurst staff were offered jobs in Bellevue, where two of the projects were to resume.[^ref-26][^ref-1] Relic's [[1999 - Homeworld|Homeworld]] was published by Sierra Studios on September 28, 1999.[^ref-33]
 
 ## Era 5 — Vivendi Universal Games / Sierra Entertainment label (2001–2008)
 
-In 2001 Havas Interactive became Vivendi Universal Interactive Publishing (Wikipedia gives May 16, 2001) and then **Vivendi Universal Games**, the name it kept until 2006, when it became Vivendi Games.[^ref-27] The company itself was renamed from Sierra On-Line, Inc. to **Sierra Entertainment, Inc.** around the turn of 2001–2002: Sierra announced the new name on February 19, 2002,[^ref-1] though MobyGames lists the old name as used until December 2001.[^ref-6]
+In 2001 Havas Interactive became Vivendi Universal Interactive Publishing (Wikipedia gives May 16, 2001) and then **Vivendi Universal Games**, the name it kept until 2006, when it became Vivendi Games.[^ref-27] On August 14, 2001, Sierra announced that it would close [[Dynamix|Dynamix]], cutting 97 jobs there and 148 in Bellevue.[^ref-88]
+
+Sierra On-Line, Inc. became **Sierra Entertainment, Inc.** on February 19, 2002. "We have adopted a name that signifies our commitment to creating extraordinary entertainment," said its president, Michael Ryder.[^ref-1][^ref-89]
 
 Sierra-label releases of this era included *[[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry: Magna Cum Laude]]* (2004), published by Vivendi Universal Games and its subsidiary Sierra Entertainment,[^ref-56] and [[2005 - SWAT 4|SWAT 4]] (2005), developed by Irrational Games and published by Sierra Entertainment.[^ref-47]
 
-In spring 2004 Vivendi shut Sierra's last owned studios, Impressions and Papyrus (May, according to CNN), and in June 2004 it announced the closure of Sierra's Bellevue office.[^ref-83] Sierra was disestablished as a company on August 24, 2004, and continued as a division of Vivendi's games business.[^ref-1] VU Games assigned the Hoyle games license to [[Encore Software]]; effective December 23, 2004, Encore took over sales, distribution and marketing of the [[Hoyle Series|Hoyle]] products.[^ref-62]
+In spring 2004 Vivendi shut Sierra's last owned studios, Impressions and Papyrus (May, according to CNN), and in June 2004 it announced the closure of Sierra's Bellevue office.[^ref-83] Wikipedia says Sierra was disestablished as a company on August 24, 2004, and continued as a division of Vivendi's games business.[^ref-1] VU Games assigned the Hoyle games license to [[Encore Software]]; effective December 23, 2004, Encore took over sales, distribution and marketing of the [[Hoyle Series|Hoyle]] products.[^ref-62]
 
-In late 2005 the Sierra brand was relaunched from Los Angeles, and a new subsidiary, **Sierra Online**, was founded to focus on downloadable and online-only games.[^ref-1]
+According to Wikipedia, the Sierra brand was relaunched from Los Angeles in late 2005, and a new subsidiary, **Sierra Online**, was founded to focus on downloadable and online-only games.[^ref-1]
 
 ## Era 6 — Activision Blizzard / Activision (2008–2023)
 
 **[[Activision]]** and **Vivendi Games** completed their merger to form **Activision Blizzard** on July 9, 2008, a day after Activision's stockholders approved it; Activision Publishing then included "the Sierra Entertainment, Sierra Online and Vivendi Games Mobile divisions".[^ref-32] When it was announced on December 2, 2007, the total transaction was valued at **USD 18.9 billion**.[^ref-78]
 
-Activision deemed most of the former Vivendi Games properties, including the Sierra Online division, "non-strategic". Several were sold — Codemasters bought the Leisure Suit Larry IP in February 2009, and in July 2009 Rebellion acquired Evil Genius, Ground Control, Empire Earth, Lords of Magic and Lords of the Realm — and the Sierra Online division was closed.[^ref-1] Later events:
+Activision deemed most of the former Vivendi Games properties, including the Sierra Online division, "non-strategic". Several were sold — Codemasters bought the Leisure Suit Larry IP in February 2009, and in July 2009 Rebellion acquired Evil Genius, Ground Control, Empire Earth, Lords of Magic and Lords of the Realm — and the Sierra Online division was closed. In October 2009 Jeff Tunnell's PushButton Labs acquired The Incredible Machine.[^ref-1] Later events:
 
 - **2013** — [[Gearbox Software]] bought the *Homeworld* rights at the THQ bankruptcy auction for **USD 1.35 million** (after which [[Blackbird Interactive]] continued the franchise).[^ref-33] *Homeworld* had not passed to Activision: THQ confirmed in 2007 that it had acquired the series rights from Relic and Sierra.[^ref-33]
 - **2013** — Activision Blizzard bought back 429 million shares from Vivendi for USD 5.83 billion, a deal announced on July 25 and completed in October, and became independent of Vivendi.[^ref-82]
@@ -92,32 +94,37 @@ Activision deemed most of the former Vivendi Games properties, including the Sie
 
 ## Era 7 — Xbox, formerly Microsoft Gaming (2023–present)
 
-On October 13, 2023, **Microsoft** completed its acquisition of Activision Blizzard, announced at **USD 68.7 billion** in January 2022, for a total purchase price of USD 75.4 billion, bringing the Sierra IPs that Activision still held under Microsoft Gaming.[^ref-31][^ref-37][^ref-65] Microsoft's gaming team dropped that name for Xbox on April 23, 2026.[^ref-77] Microsoft has not announced plans for the dormant Sierra adventure-game IPs. [[2024 - Homeworld 3|Homeworld 3]] (developed by [[Blackbird Interactive]], published by Gearbox, May 13, 2024)[^ref-50] and *[[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]]* (Prophecy Games, 2024)[^ref-51] were released by other companies.
+On October 13, 2023, **Microsoft** completed its acquisition of Activision Blizzard, announced at **USD 68.7 billion** in January 2022, for a total purchase price of USD 75.4 billion, bringing the Sierra IPs that Activision still held under Microsoft Gaming.[^ref-31][^ref-37][^ref-65] Microsoft's gaming team dropped that name for Xbox on April 23, 2026.[^ref-77] [[2024 - Homeworld 3|Homeworld 3]] (developed by [[Blackbird Interactive]], published by Gearbox, May 13, 2024)[^ref-50] and *[[2024 - Tribes 3 - Rivals|Tribes 3: Rivals]]* (Prophecy Games, 2024)[^ref-51] were released by other companies.
 
-The current state of major Sierra-lineage IPs:
+### Who has each series now (December 2026)
 
-| IP | Current rights holder | Status |
-|----|-----------------------|--------|
-| King's Quest | Microsoft (via Activision Blizzard) | Last release: *King's Quest* (2015), published by Activision under the Sierra brand[^ref-52] |
-| Space Quest | Microsoft (via Activision Blizzard) | Dormant; the creators' spiritual successor *[[2022 - SpaceVenture\|SpaceVenture]]* was fully released December 23, 2025[^ref-44] |
-| Quest for Glory | Microsoft (via Activision Blizzard) | Dormant; the Coles' *[[2018 - Hero-U - Rogue to Redemption\|Hero-U: Rogue to Redemption]]* released July 10, 2018[^ref-45] |
-| Police Quest | Microsoft (via Activision Blizzard) | Dormant; *SWAT: Urban Justice* discontinued in 2004 in favour of *SWAT 4* (2005)[^ref-46][^ref-47] |
-| Leisure Suit Larry | Codemasters (bought the IP in February 2009;[^ref-1] Electronic Arts purchased Codemasters in 2021[^ref-63]) | Assemble Entertainment published *[[2018 - Leisure Suit Larry - Wet Dreams Don't Dry\|Wet Dreams Don't Dry]]* (2018) and *[[2020 - Leisure Suit Larry - Wet Dreams Dry Twice\|Wet Dreams Dry Twice]]* (2020);[^ref-43] both were scheduled for removal from Steam and GOG on October 23, 2026,[^ref-63][^ref-72] and both Steam store pages state that the game is no longer available on the Steam store[^ref-73][^ref-74] |
-| Gabriel Knight | Microsoft (Jane Jensen, 2024: "the licenses are with Microsoft")[^ref-42] | Dormant; Jensen's *[[TBD - Gabriel Knight 4 - Five Hearts\|Five Hearts]]* short story released November 2024[^ref-55] |
-| Laura Bow | Microsoft (via Activision Blizzard) | Dormant since *[[1992 - The Dagger of Amon Ra\|The Dagger of Amon Ra]]* (1992)[^ref-48] |
-| Phantasmagoria | Microsoft (via Activision Blizzard) | Dormant |
+Activision, now part of Microsoft, is still the listed publisher of most of the old Sierra adventure collections and city-builders.
+
+| Series | Owner or seller | Latest |
+|--------|-----------------|--------|
+| King's Quest | Sold by Activision[^ref-90] | *King's Quest* (The Odd Gentlemen): five chapters in 2015 and 2016, and an epilogue on December 20, 2016[^ref-52] |
+| Space Quest | The six Sierra games are sold by Activision.[^ref-90] MMMera, Inc. has held the US trademark on the name for video game software since December 16, 2025, after Activision withdrew its opposition[^ref-91] | MMMera announced an unrelated new *Space Quest* on October 12, 2026.[^ref-91] The original creators' *[[2022 - SpaceVenture\|SpaceVenture]]* was fully released on December 23, 2025[^ref-44] |
+| Quest for Glory | Sold by Activision[^ref-90] | The Coles made *[[2018 - Hero-U - Rogue to Redemption\|Hero-U: Rogue to Redemption]]* (July 10, 2018) as a separate series[^ref-45] |
+| Police Quest and SWAT | Sold by Activision[^ref-90] | *SWAT: Urban Justice* was dropped in 2004 in favour of *SWAT 4* (2005)[^ref-46][^ref-47] |
+| Leisure Suit Larry | Codemasters bought the series in February 2009;[^ref-1] Electronic Arts bought Codemasters in 2021[^ref-63] | Assemble Entertainment published *[[2018 - Leisure Suit Larry - Wet Dreams Don't Dry\|Wet Dreams Don't Dry]]* (2018) and *[[2020 - Leisure Suit Larry - Wet Dreams Dry Twice\|Wet Dreams Dry Twice]]* (2020);[^ref-43] both were scheduled for removal from Steam and GOG on October 23, 2026,[^ref-63][^ref-72] and both Steam store pages state that the game is no longer available on the Steam store[^ref-73][^ref-74] |
+| Gabriel Knight | Sold by Activision;[^ref-90] Jane Jensen said in 2024 that "the licenses are with Microsoft"[^ref-42] | Jensen's short story *[[TBD - Gabriel Knight 4 - Five Hearts\|Five Hearts]]*, November 2024[^ref-55] |
+| Laura Bow | Activision, which claims the *Colonel's Bequest* trademark[^ref-92] | *[[1992 - The Dagger of Amon Ra\|The Dagger of Amon Ra]]* (1992)[^ref-48] |
+| Phantasmagoria | Sold by Activision[^ref-90] | *[[1996 - Phantasmagoria - A Puzzle of Flesh\|Phantasmagoria: A Puzzle of Flesh]]* (1996) |
+| Caesar and Pharaoh | Sold by Activision[^ref-90] | Dotemu licensed *Pharaoh* from Activision for *[[2023 - Pharaoh - A New Era\|Pharaoh: A New Era]]* (2023)[^ref-49] |
 | Homeworld | Take-Two (bought Gearbox from Embracer; closed June 2024)[^ref-54] | *Homeworld 3* released May 13, 2024[^ref-50] |
-| Caesar / Pharaoh / Zeus | Microsoft (via Activision Blizzard) | Dotemu licensed *Pharaoh* from Activision for *[[2023 - Pharaoh - A New Era\|Pharaoh: A New Era]]* (2023)[^ref-49] |
 | Empire Earth | Rebellion (acquired July 2009)[^ref-1] | Series released on Steam for the first time on May 26, 2026[^ref-81] |
+| Tribes | Prophecy Games, spun off from Hi-Rez Studios by early 2020[^ref-93] | *[[2024 - Tribes 3 - Rivals\|Tribes 3: Rivals]]* (2024)[^ref-51] |
+| F.E.A.R. | Warner Bros. acquired the publishing rights in 2008[^ref-94] | *F.E.A.R. Online* (October 17, 2014)[^ref-94] |
+| The Incredible Machine | PushButton Labs (October 2009)[^ref-1] | — |
 | Half-Life | Valve | Valve developed it; Sierra Studios published the original[^ref-53] |
 
-## Cross-references
+## See Also
 
-- **Studio profiles** with their own acquisition timelines: [[Dynamix|Dynamix]], [[Coktel Vision]], [[Impressions Games]], [[Papyrus Design Group]], [[Bright Star Technology]], [[Synergistic Software]], [[Yosemite Entertainment]], [[Relic Entertainment]], [[Blackbird Interactive]]
-- **Designer departures** in the CUC and Havas years (see each page for dates): [[Ken Williams]], [[Roberta Williams]], [[Al Lowe]], [[Jane Jensen]], [[Mark Crowe]], [[Scott Murphy]]
-- **Related reference pages:** [[Studio Map]], [[Timeline 1980-1999]], [[Timeline 2000-present]]
-- **Further reading:** Ken Williams' memoir *Not All Fairy Tales Have Happy Endings: The rise and fall of Sierra On-Line* (Lulu.com, 2020)[^ref-2]
-- **Sierra-lineage YAML values** are defined in the repository's `docs/STYLE_GUIDE.md` and `docs/INCLUSION_CRITERIA.md`
+- [[Studio Map]]
+- [[Timeline 1980-1999]]
+- [[Timeline 2000-present]]
+- [[Sales Figures]]
+- Ken Williams, *Not All Fairy Tales Have Happy Endings: The rise and fall of Sierra On-Line* (2020)[^ref-2]
 
 ## References
 
@@ -127,7 +134,6 @@ The current state of major Sierra-lineage IPs:
 [^ref-6]: [MobyGames — Sierra Entertainment, Inc. (Moby ID 17)](https://www.mobygames.com/company/17/sierra-entertainment-inc/) — AKA "Sierra On-Line, Inc. (from 1982 to 2001-12)"; Wizard and the Princess "sold more than sixty thousand copies"; name from the Sierra Nevada foothills
 [^ref-8]: [The Digital Antiquarian — Splendid Isolation: Sierra at Mid-Decade](https://www.filfre.net/2015/08/splendid-isolation-sierra-at-mid-decade/) — April 1984 "from a company of 120 employees to one of 40"; IBM funded AGI and King's Quest for the PCjr
 [^ref-10]: [Wikipedia — Dynamix](https://en.wikipedia.org/wiki/Dynamix) — Eugene, Oregon; parent Sierra On-Line (1990–2001)
-[^ref-11]: [Wikipedia — Bright Star Technology](https://en.wikipedia.org/wiki/Bright_Star_Technology) — "acquired by Sierra On-Line in 1992"
 [^ref-12]: [Wikipedia — Coktel Vision](https://en.wikipedia.org/wiki/Coktel_Vision) — acquired by Sierra On-Line; "the deal was finalised on 29 October 1993"
 [^ref-13]: [Wikipedia — Impressions Games](https://en.wikipedia.org/wiki/Impressions_Games) — British developer founded by David Lester; "He sold the company to Sierra On-Line in 1995"
 [^ref-14]: [Wikipedia — Papyrus Design Group](https://en.wikipedia.org/wiki/Papyrus_Design_Group) — "acquired by Sierra On-Line in late 1995"; Watertown, Massachusetts
@@ -145,7 +151,7 @@ The current state of major Sierra-lineage IPs:
 [^ref-33]: [Wikipedia — Homeworld](https://en.wikipedia.org/wiki/Homeworld) — Published by Sierra Studios September 28, 1999; THQ 2007 rights; April 22, 2013 Gearbox auction purchase for US$1.35 million
 [^ref-34]: [Game Developer (formerly Gamasutra) — Sierra returns as Activision's new indie label](https://www.gamedeveloper.com/business/sierra-returns-as-activision-s-new-indie-label) — Kris Graft, August 12, 2014
 [^ref-35]: [Activision Blog — Sierra Returns with Geometry Wars 3: Dimensions, King's Quest, and More](https://blog.activision.com/more-games/archives/sierra-returns-with-geometry-wars-3-dimensions-kings-quest-and-more) — August 12, 2014; "Introduced this week at Gamescom"
-[^ref-36]: [MCV/DEVELOP — Activision denies Sierra closure](https://www.mcvuk.com/business-news/publishing/activision-denies-sierra-closure/) — July 8, 2016; label "responsible for King's Quest, Geometry Wars 3: Dimensions Evolved, Shiftlings and Velocity 2K"
+[^ref-36]: [MCV/DEVELOP — Activision denies Sierra closure](https://www.mcvuk.com/business-news/publishing/activision-denies-sierra-closure/) — July 8, 2016; label "responsible for King's Quest, Geometry Wars 3: Dimensions Evolved, Shiftlings and Velocity 2K" [sic; the game is Velocity 2X]
 [^ref-37]: [Xbox Wire — Welcoming the Legendary Teams at Activision Blizzard King to Team Xbox](https://news.xbox.com/en-us/2023/10/13/xbox-activision-blizzard/) — Phil Spencer, October 13, 2023 closing announcement
 [^ref-39]: [Sierra News Magazine, Vol. 3 No. 2 (Summer 1990) — Internet Archive](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990/page/n11/) — p.12: "In October of 1988… Sierra did finally go public, at $9.00 a share… NASDAQ… 'Sier'"; p.43: "On March 27, 1990, Sierra announced intent to acquire… Dynamix"; Ken Williams: "We bought an Apple 2"; timeline: May 1980 Mystery House, 1983 move from Coarsegold to Oakhurst
 [^ref-40]: [Wikipedia — Synergistic Software](https://en.wikipedia.org/wiki/Synergistic_Software) — Seattle; "acquired by Sierra On-Line in 1996"; World Builders engine games War in Middle Earth (1988), Conan: The Cimmerian (1991)
@@ -194,3 +200,12 @@ The current state of major Sierra-lineage IPs:
 [^ref-83]: [Race Sim Central — Vivendi Shuts Down Sierra, Papyrus](https://racesimcentral.net/vivendi-shuts-down-sierra-papyrus/) — repost of a CNN/Money report, June 21, 2004: "The job cuts follow the May shutdown" of Papyrus and Impressions
 [^ref-84]: [Softalk, September 1980 (Internet Archive)](https://archive.org/details/softalkv1n01sep1980) — News item: "On-Line Systems has relocated" from Simi to Coarsegold
 [^ref-85]: [Softalk, December 1982, p. 280 (Internet Archive)](https://archive.org/details/softalkv3n04dec1982/page/n285/mode/1up) — Tradetalk item on why On-Line changed its name
+[^ref-86]: [The Digital Antiquarian — The Unmaking and Remaking of Sierra On-Line](https://www.filfre.net/2013/07/the-unmaking-and-remaking-of-sierra-on-line/) — "Late in 1982 IBM… humbly came knocking at the Williams' door"
+[^ref-87]: [Sierra On-Line SEC filing, 1995 (Wayback)](https://web.archive.org/web/20180917034309/https://www.sec.gov/Archives/edgar/data/724991/0000891020-95-000357.txt) — "On July 6, 1992, the Company acquired Bright Star… for an initial purchase price of $1,000,000 plus transaction costs of $87,000"
+[^ref-88]: [Stomped — Sierra On-Line Announces Reorganization (press release, August 14, 2001)](https://web.archive.org/web/20011215113350/http://www.stomped.com/published/redwood997819940_1_1.html) — "97 positions will be eliminated with the closing of Dynamix, and another 148 will be eliminated in Sierra's Bellevue office"
+[^ref-89]: [IGN — Sierra On-Line Changes Name (February 19, 2002)](https://www.ign.com/articles/2002/02/19/sierra-on-line-changes-name) — quotes Michael Ryder, President of Sierra
+[^ref-90]: Steam store pages, publisher "Activision" (December 2026) — [King's Quest Collection](https://store.steampowered.com/app/10100/), [Space Quest Collection](https://store.steampowered.com/app/10110/), [Quest for Glory 1-5](https://store.steampowered.com/app/502750/), [Police Quest Collection](https://store.steampowered.com/app/494740/), [SWAT 2](https://store.steampowered.com/app/607120/), [Gabriel Knight](https://store.steampowered.com/app/495700/), [Phantasmagoria](https://store.steampowered.com/app/501990/), [Caesar 3](https://store.steampowered.com/app/517790/), [Pharaoh + Cleopatra](https://store.steampowered.com/app/564530/)
+[^ref-91]: [Games Press — MMMera, Inc. Announces Federal SPACE QUEST Trademark Registration and First Teaser for Original New Game (October 12, 2026, Wayback)](https://web.archive.org/web/20261014072236/https://www.gamespress.com/MMMera-Inc-Announces-Federal-SPACE-QUEST-Trademark-Registration-and-Fi) — "Registration No. 8,064,494 was issued to MMMera, Inc. on December 16, 2025. The registration followed the withdrawal of an opposition filed by Activision Publishing, Inc."
+[^ref-92]: [GOG — The Colonel's Bequest](https://www.gog.com/en/game/the_colonels_bequest) — "The Colonel's Bequest is a trademark of Activision Publishing, Inc."
+[^ref-93]: [Wikipedia — Tribes (video game series)](https://en.wikipedia.org/wiki/Tribes_(video_game_series)) — "In 2019, Hi-Rez sold rights to the Tribes IP to a subsidiary, which by early 2020, Hi-Rez had spun off, forming the independent studio Prophecy Games"
+[^ref-94]: [Wikipedia — F.E.A.R.](https://en.wikipedia.org/wiki/F.E.A.R.) — "In 2008, Warner Bros. Interactive Entertainment acquired the publishing rights"; latest release F.E.A.R. Online, October 17, 2014
