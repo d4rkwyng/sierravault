@@ -10,7 +10,7 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-27'
+last_updated: '2026-12-31'
 description: Hoyle Texas Hold 'Em is a poker game for Windows developed and published
   by Encore Software, released in the US in February 2005, with 14 poker games
   including Texas Hold 'Em.
@@ -18,7 +18,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Texas Hold 'Em 2005
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -91,7 +91,7 @@ GameFAQs, GameSpot and Metacritic all credit Encore Software as developer and pu
 
 ### Collections
 
-According to MobyGames, the Hoyle Friday Night Poker part of the later Hoyle Poker Series is based on Hoyle Texas Hold 'Em[^ref-2]. The dates suggest otherwise: the version file on a Friday Night Poker disc is signed Sierra Entertainment and dated June 30, 2004, eight months before this game's release[^ref-33].
+According to MobyGames, the Hoyle Friday Night Poker part of the later Hoyle Poker Series is based on Hoyle Texas Hold 'Em[^ref-2]. Friday Night Poker was in buyers' hands first, though: it came with [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] by October 2004[^ref-36], and the version file on one copy of the disc is dated June 30, 2004[^ref-33].
 
 Hoyle Classic Games [2006], an Encore compilation, included the 2005 edition of Hoyle Texas Hold 'Em along with Hoyle Slots & Video Poker, Hoyle Board Games and Hoyle Card Games[^ref-34].
 
@@ -187,6 +187,7 @@ Sierra's own earlier Hoyle Poker, released for Windows on April 30, 1997 and des
 [^ref-30]: [ESRB – Hoyle Card Games 2005](https://www.esrb.org/ratings/10997/hoyle-card-games-2005/) – Encore Software; Palm Pilot, Windows PC, Pocket PC; E for Everyone, Comic Mischief and Simulated Gambling
 [^ref-31]: [GameSpy – Hoyle Casino [2005] (Wayback)](https://web.archive.org/web/20160309064005/http://pc.gamespy.com/pc/hoyle-casino-2005/) – developer and publisher Sierra; December 1, 2004 (US)
 [^ref-32]: [socalTECH – Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) – "divested its Hoyle branded software products to Navarre Corp's Encore subsidiary"
-[^ref-33]: *Hoyle Friday Night Poker* disc, text files (VERSION.TXT and ReadMe.txt), read on December 27, 2026 – "Version 2.0.0.0 / Sierra Entertainment, Inc. / June 30, 2004"; readme headed "Hoyle Friday Night Poker (Hoyle Poker 2005) Version 2.0.0.1 January 4, 2005"
+[^ref-33]: *Hoyle Friday Night Poker* disc, text files (VERSION.TXT and ReadMe.txt) – "Version 2.0.0.0 / Sierra Entertainment, Inc. / June 30, 2004"; readme headed "Hoyle Friday Night Poker (Hoyle Poker 2005) Version 2.0.0.1 January 4, 2005"
 [^ref-34]: [GameSpy – Hoyle Classic Games [2006]](http://pc.gamespy.com/pc/hoyle-classic-games-2006/) – Encore compilation with "the 2005 editions of Hoyle Slots & Video Poker, Hoyle Board Games, Hoyle Card Games and Hoyle Texas Hold 'em"
 [^ref-35]: [Encore support forum – Hoyle Texas Hold'em Poker](https://forums.encoreusa.com/t/2784) – support no longer provided
+[^ref-36]: [Amazon – Hoyle Card Games 2005 (Wayback Machine, February 2008)](https://web.archive.org/web/20080229101218/http://www.amazon.com/gp/product/B0001BR9Q6%3ftag=mobygames%26link_code=xm2%26camp=2025%26dev-t=D12JEXH87B4VLK) – October 3, 2004 customer review: "Friday Night Poker which was included"
