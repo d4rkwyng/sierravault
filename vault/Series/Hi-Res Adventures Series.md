@@ -7,12 +7,12 @@ first_release: 1980
 last_release: 1984
 total_games: 12
 genre: "Adventure (pre-AGI)"
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 ---
 
 # Hi-Res Adventures Series
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -20,7 +20,7 @@ The Hi-Res Adventures are the graphic adventure games that On-Line Systems (late
 
 The games were written for the Apple II's high-resolution graphics mode. Mystery House was written "in 100% assembly language for speed and efficiency, during an era when even most commercial software was still unashamedly coded in BASIC".[^ref-3] Like Sierra's later AGI games, the Hi-Res Adventures drew their pictures as vector graphics rather than bitmaps.[^ref-4] For The Wizard and the Princess, Ken Williams wrote a reusable adventure engine that kept each game's data separate from the interpreter;[^ref-38] it later became known as ADL.[^ref-10]
 
-The numbering does not follow release order. Mission: Asteroid is #0, but it came out third: *Softalk* listed it as a new product in December 1980,[^ref-39] and Roberta Williams said in 1984 that she "just whipped that one out in a couple of weeks because we wanted it on the market by Christmas".[^ref-50] Its copyright registration, filed in 1982, gives May 1, 1980 instead.[^ref-40]
+The numbering does not follow release order. Mission: Asteroid is #0, but it came out third: it appeared in *Softalk*'s December 1980 gift guide,[^ref-39] and Roberta Williams said in 1984 that she "just whipped that one out in a couple of weeks because we wanted it on the market by Christmas".[^ref-50] Its copyright registration, filed in 1982, gives May 1, 1980 instead.[^ref-40]
 
 ## Series Timeline
 
@@ -135,7 +135,7 @@ A new 3D game based on Roberta Williams's original is listed on Steam as *Myster
 [^ref-19]: [Internet Archive — Hi-Res Football manual](https://archive.org/stream/Hi-Res_Football/Hi-Res_Football_djvu.txt) — "HI-RES FOOTBALL By Jay Sullivan & Ken Williams"
 [^ref-20]: [Softalk, April 1981 (Vol. 1 No. 8), Internet Archive OCR text](https://archive.org/stream/softalkv1n08apr1981/softalkv1n08apr1981_djvu.txt) — "Ken Williams and Jay Sullivan have jumped from the football gridiron to the soccer field"
 [^ref-21]: [MOCAGH — Gelfling Adventure manual (PDF)](https://mocagh.org/sierra/gelfling-manual.pdf) — "Programmed by: Al Lowe"; "Text and educational concepts by: Michael MacChesney and Rae Lynn MacChesney"
-[^ref-22]: [Internet Archive — Mission: Asteroid manual](https://archive.org/details/Mission_Asteroid_Hi-Res_Adventure_0) — "an introduction to the HI-RES ADVENTURE family of games"; signed "KEN AND ROBERTA WILLIAMS"
+[^ref-22]: [Internet Archive — Mission: Asteroid manual and sales sheet](https://archive.org/details/Mission_Asteroid_Hi-Res_Adventure_0) — "an introduction to the HI-RES ADVENTURE family of games"; signed "KEN AND ROBERTA WILLIAMS"
 [^ref-23]: [Computer Gaming World Vol. 2 No. 3 (May–June 1982), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_2.3) — "TIME ZONE is easily the largest game program commercially available"
 [^ref-24]: [Softalk, June 1982, Internet Archive](https://archive.org/details/softalkv2n10jun1982) — Time Zone review: "thirty-nine separate scenarios … 400 million B.C. to … 4082 A.D."
 [^ref-25]: [Computer Gaming World #148 (November 1996), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) — Most innovative games: "4. Mystery House … the first adventure game to use text and graphics together on the screen"
@@ -152,7 +152,7 @@ A new 3D game based on Roberta Williams's original is listed on Steam as *Myster
 [^ref-36]: [PC Magazine, 24 January 1984, p. 142 (Internet Archive)](https://archive.org/details/PC-Mag-1984-01-24) — Phil Wiswell, "Coming Soon: Games For The PCjr": Serenia as a PCjr disk package
 [^ref-37]: [TouchArcade (Wayback, Mar 2013)](https://web.archive.org/web/20130307004432/http://toucharcade.com/2009/03/12/1980-adventure-mystery-house-comes-to-the-iphone/) — "1980 Adventure 'Mystery House' Comes to the iPhone"
 [^ref-38]: [The Digital Antiquarian — The Wizard and the Princess, Part 1](https://www.filfre.net/2011/10/the-wizard-and-the-princess-part-1/) — "he coded a reusable adventuring engine, keeping the data that made up the new adventure separate from the interpreter"
-[^ref-39]: [Softalk, December 1980 (Internet Archive)](https://archive.org/details/softalkv1n04dec1980) — New-product listing: "Hi-Res Adventure #0, Mission: Asteroid"
+[^ref-39]: [Softalk, December 1980 (Internet Archive)](https://archive.org/details/softalkv1n04dec1980) — Holiday gift guide: "Hi-Res Adventure #0, Mission: Asteroid"
 [^ref-40]: [U.S. Copyright Office – Public Records System](https://publicrecords.copyright.gov/) — PA0000163316, "Mission--asteroid", first published May 1, 1980; registered December 1982
 [^ref-41]: [Sierra Help (Wayback) — Introduction to the Roberta Williams Anthology](https://web.archive.org/web/20251214145523/https://www.sierrahelp.com/Misc/IntroductionToRWAnth.html) — Ken Williams: "In all, it took about three months"
 [^ref-42]: [Softalk, January 1984 (Internet Archive)](https://archive.org/details/softalkv4n05jan1984) — p. 122, "Backtalk": "Within a year, Mystery House had grossed an unexpected $167,000 in sales"
