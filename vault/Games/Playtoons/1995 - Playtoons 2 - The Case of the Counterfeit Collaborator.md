@@ -10,7 +10,7 @@ series: Playtoons
 engine: Gob
 protagonist: Spirou and Fantasio
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-04'
+last_updated: '2026-12-31'
 composer: [Charles Callet]
 description: 'Playtoons 2: The Case of the Counterfeit Collaborator is an interactive
   storybook and creativity game developed by Coktel Vision and published by Sierra On-Line in 1995.'
@@ -18,7 +18,7 @@ tags: [1990s, coktel, educational, playtoons, sierra]
 ---
 # Playtoons 2: The Case of the Counterfeit Collaborator
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -72,10 +72,9 @@ Wikipedia describes the series as focused on teaching children school topics in 
 
 ### Contemporary Reviews
 
-MobyGames records one critic review. It is from the German magazine *Fun Online* (January 1996), which MobyGames normalises to 83%[^ref-24]. The magazine reviewed Playtoons 2 and 3 together on pages 56-57. A "So funktioniert Playtoons" box on page 57 gives words, not a number: "Grafik: super gut", "Sound: super gut", "Fun-Faktor: sehr gut", and "Alter: ab 8"[^ref-28]. The box is a joint Playtoons box, not specific to this game. It also lists memory of 6-8 megabytes ("Speicher: 6 - 8 Megabyte"), one player ("Mitspieler: 1"), and a pie chart splitting the experience 30% exploring ("Erforschen") and 70% story-making ("Geschichten Erfinden")[^ref-28]. The review notes that every character, room and object from the story is available in the comic construction kit ("Sämtliche Figuren, Räume und Gegenstände aus der Story stehen euch zur Verfügung")[^ref-28].
+The French magazine *Joystick* covered the first two Playtoons together in its children's column in January 1995. Cyrille Baron explained both halves of the programs, the ready-made story and the animation tools, and had "une nette préférence" (a clear preference) for *Micmac à Champignac* as a former devoted reader of *Spirou*[^ref-31].
 
-**Aggregate Scores:**
-- **MobyGames:** 83%, based on one review (*Fun Online*)[^ref-24]
+MobyGames records one critic review. It is from the German magazine *Fun Online* (January 1996), which MobyGames normalises to 83%[^ref-24]. The magazine reviewed Playtoons 2 and 3 together on pages 56-57. A "So funktioniert Playtoons" box on page 57 gives words, not a number: "Grafik: super gut", "Sound: super gut", "Fun-Faktor: sehr gut", and "Alter: ab 8"[^ref-28]. The box is a joint Playtoons box, not specific to this game. It also lists memory of 6-8 megabytes ("Speicher: 6 - 8 Megabyte"), one player ("Mitspieler: 1"), and a pie chart splitting the experience 30% exploring ("Erforschen") and 70% story-making ("Geschichten Erfinden")[^ref-28]. The review notes that every character, room and object from the story is available in the comic construction kit ("Sämtliche Figuren, Räume und Gegenstände aus der Story stehen euch zur Verfügung")[^ref-28].
 
 ## Development
 
@@ -131,7 +130,7 @@ MobyGames lists these releases (no version numbers given)[^ref-13]:
 | 1995 | Windows 16-bit, Macintosh | Germany | Sierra Coktel Deutschland GmbH; also Sierra On-Line, distributed by Sierra Coktel Deutschland |
 | 1996 | Windows 16-bit, Macintosh | United States | Sierra On-Line |
 
-**Release year:** MobyGames, Sierra Chest and GameFAQs date the game to 1995[^ref-1][^ref-22][^ref-18]. The Internet Archive item for the French disc image is dated 1994[^ref-7], and the French Wikipedia's Spirou navigation box lists "Micmac à Champignac (jeu vidéo, 1994)"[^ref-23].
+The French version was the first. *Joystick*'s January 1995 issue says it was already out[^ref-31], and the Internet Archive's copy of the French disc is dated 1994[^ref-7]. The French national library's copy was deposited in 1995[^ref-32]. MobyGames, Sierra Chest and GameFAQs also give 1995[^ref-1][^ref-22][^ref-18].
 
 ScummVM's detection table lists Windows builds in English, French, German and Italian. The English, French and German entries include builds marked "v1.002"; the Italian entry has no version string[^ref-25].
 
@@ -139,16 +138,9 @@ ScummVM's detection table lists Windows builds in English, French, German and It
 
 The Internet Archive hosts a disc image of the French release[^ref-7]. ScummVM's Gob engine includes detection entries for this game[^ref-25], but Playtoons 2 does not appear on ScummVM's official compatibility list (the only Playtoons-branded title there is "Playtoons Limited Edition - Bambou le sauveur de la jungle")[^ref-26]. The Internet Archive item notes that emulation is possible with ScummVM on other platforms[^ref-7].
 
-### Easter Eggs and Trivia
-
-- **Cross-Title Integration:** Installing multiple Playtoons games combines their assets in the editor[^ref-4]
-- **Animated Source Material:** Sierra Chest says the story uses the same voice actors, art and animations as the 1993 "Micmac à Champignac" cartoon[^ref-22]
-- **Unlisted Pages:** Across the series, some story pages lead to unlisted pages[^ref-3]
-- **Regional Titles:** The game was sold as "Rummelsdorf Hoch Zwei" in Germany and "Micmac à Champignac" in France[^ref-1]
-
 ## Voice Cast
 
-Sierra Chest says the story uses the same voice actors as the original cartoon[^ref-22]. MobyGames' credits, taken from the manual, list Brigitta Scholtz and Peter Semmler under "Voices (Stimmen)" without naming the characters they voice[^ref-8].
+Sierra Chest says the story uses the same voice actors as the original cartoon[^ref-22]. MobyGames' credits, taken from the manual, list Brigitta Scholtz and Peter Semmler under "Voices (Stimmen)" without naming the characters they voice[^ref-8]. The French national library's record names Pierre-Alain de Garrigues as the voice of the French version[^ref-32].
 
 ## Legacy
 
@@ -156,22 +148,10 @@ Sierra Chest says the story uses the same voice actors as the original cartoon[^
 
 Sierra On-Line published the game in the United States (1996). Coktel Vision published it in France, and in Germany it was released by Sierra Coktel Deutschland GmbH[^ref-13]. No sales figures have been found.
 
-### Collections
-
-MobyGames' releases page lists only standalone releases, with no compilation[^ref-13].
-
 ### Related Publications
 
 - **Creator Kit add-ons:** Sierra Chest says the construction game grows with the "Creator Kit add-ons" you install[^ref-22]. The "Monsters" construction kit add-on is tied to Playtoons 1: Uncle Archibald, not this game[^ref-11]
 - **Animated Film Tools:** A built-in camera function allows creation of animated films with voice-overs[^ref-22]
-
-### Critical Perspective
-
-The one contemporary review on record, from *Fun Online*, focused on the construction kit, noting that players get the full fun of making their own comics alongside the story ("den vollen Spaß am Selbermachen")[^ref-28].
-
-## Purchase
-
-- Not currently sold on GOG or Steam
 
 ## Downloads
 
@@ -218,3 +198,5 @@ The one contemporary review on record, from *Fun Online*, focused on the constru
 [^ref-28]: [Fun Online, January 1996, pp. 56–57 (Internet Archive scan)](https://archive.org/details/fun-online-1996-01/page/n55) – joint German-language review of Playtoons 2 and 3; "So funktioniert Playtoons" box on p. 57: Grafik "super gut", Sound "super gut", Fun-Faktor "sehr gut", Alter "ab 8"
 [^ref-29]: [MobyGames – Playtoons 2 Specs](https://www.mobygames.com/game/185154/playtoons-2-the-case-of-the-counterfeit-collaborator/specs/) – Windows 16-bit and Macintosh system requirements, free disk space, USK rating
 [^ref-30]: [The Sierra Chest – Sierra 1996-1997 Edutainment Catalogue](https://www.sierrachest.com/index.php?a=publications&id=341) – page 17, "Playtoons 2 & 4: Spirou": age band 4-10 years, "over 80 elements including Spirou and Fantasio"
+[^ref-31]: [Joystick no. 56, January 1995, Kid's Corner (Cyrille Baron; Internet Archive scan)](https://archive.org/details/joystick056/page/n171/mode/1up) – "Deux titres ont déjà paru": *Micmac à Champignac* and *Oncle Archibald*; for ages 4 to 10, Windows CD-ROM
+[^ref-32]: [Bibliothèque nationale de France – Spirou: micmac à Champignac (CD-ROM)](https://catalogue.bnf.fr/ark:/12148/cb384019435) – Coktel Vision, "1995 (DL)"; Playtoons collection no. 2; Windows 3.1; voice P. A. de Garrigues
