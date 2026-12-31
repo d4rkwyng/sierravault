@@ -740,7 +740,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2013** — [[2013 - Fester Mudd - Curse of the Gold|Fester Mudd: Curse of the Gold]] — Last Updated: 2026-12-29
 - **2014** — [[2014 - Moebius - Empire Rising|Moebius: Empire Rising]] — Last Updated: 2026-12-24
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]] — Last Updated: 2026-12-24
-- **2015** — [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape from the Planet of the Poultroid]] — Last Updated: 2026-12-06
+- **2015** — [[2015 - Cluck Yegger in Escape From The Planet of The Poultroid|Cluck Yegger in Escape from the Planet of the Poultroid]] — Last Updated: 2026-12-31
 - **2016** — [[2016 - Order of the Thorne - The King's Challenge|Order of the Thorne: The King's Challenge]] — Last Updated: 2026-12-31
 - **2018** — [[2018 - Bolt Riley - A Reggae Adventure|Bolt Riley: A Reggae Adventure]] — Last Updated: 2026-12-23
 - **2018** — [[2018 - Hero-U - Rogue to Redemption|Hero-U: Rogue to Redemption]] — Last Updated: 2026-12-30
