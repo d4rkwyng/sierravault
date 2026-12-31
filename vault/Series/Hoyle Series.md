@@ -18,7 +18,7 @@ last_updated: '2026-12-31'
 
 The Hoyle series is a long line of computer card, board, casino and puzzle games that began at Sierra On-Line in 1989 with *Hoyle Official Book of Games: Volume 1*. The last game sold under the name came out in 2016.[^ref-1][^ref-26] The series takes its name from Edmond Hoyle, author of *A Short Treatise on the Game of Whist* (1742).[^ref-2] Encore's notices give The United States Playing Card Company as owner of the Hoyle trademarks, which were used under licence.[^ref-27][^ref-28]
 
-The idea came from [[Warren Schwader]], one of the first programmers at On-Line Systems, who had returned to Sierra in March 1988 to work with its new SCI language and pitched the game to Ken Williams.[^ref-1][^ref-3] Schwader designed and programmed the first volume, was lead programmer and designer on the next two, and designed *Hoyle Classic Card Games* (1993), a remake of the first.[^ref-1][^ref-19] Sierra said in its Fall 1990 magazine that Volume 1 had sold more than 250,000 copies worldwide.[^ref-8]
+The series began with [[Warren Schwader]], one of the first programmers at On-Line Systems, who had returned to Sierra in March 1988 to work with its new SCI language.[^ref-3] Schwader designed and programmed the first volume, was lead programmer and designer on the next two, and designed *Hoyle Classic Card Games* (1993), a remake of the first.[^ref-1][^ref-19] Sierra said in its Fall 1990 magazine that Volume 1 had sold more than 250,000 copies worldwide.[^ref-8]
 
 From the mid-1990s Sierra brought out new editions almost every year and split the line into separate card, board, puzzle, word and casino games. *Hoyle Casino*, first released in 1996, became a series of its own.[^ref-1][^ref-17] Encore took over at the end of 2004 and published Hoyle games until 2016.[^ref-18][^ref-1]
 
@@ -128,7 +128,7 @@ Sierra Online also released three card and board games on Xbox Live Arcade witho
 
 ## References
 
-[^ref-1]: [Wikipedia — Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle's_Official_Book_of_Games) — Released 1989–2016; Brown & Bigelow licence; Schwader's concept; Hoyle 4 = Classic Card Games, Hoyle 5 = Classic Games; yearly releases from the mid-1990s; Encore 2005–2016
+[^ref-1]: [Wikipedia — Hoyle's Official Book of Games](https://en.wikipedia.org/wiki/Hoyle's_Official_Book_of_Games) — Released 1989–2016; Brown & Bigelow licence; Hoyle 4 = Classic Card Games, Hoyle 5 = Classic Games; yearly releases from the mid-1990s; Encore 2005–2016
 [^ref-2]: [Britannica — Edmond Hoyle](https://www.britannica.com/biography/Edmond-Hoyle) — "A Short Treatise on the Game of Whist (1742)"
 [^ref-3]: [Halcyon Days — Warren Schwader Interview](https://dadgum.com/halcyon/BOOK/SCHWADER.HTM) — "The first programmer hired on at Sierra"; returned in March 1988 "to work with a new proprietary language called SCI"; "went on to do the 'Hoyle' series"
 [^ref-4]: [Sierra Chest — Hoyle group members (Wayback, April 30, 2023)](https://web.archive.org/web/20230430175923/https://sierrachest.com/index.php?a=groups&id=42&fld=members) — "Hoyle 4: Classic Card Games", "Hoyle 5: Classic Games"; Sierra-era single titles (no 1992 Bridge)
