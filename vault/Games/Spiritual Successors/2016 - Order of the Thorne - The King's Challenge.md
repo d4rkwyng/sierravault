@@ -10,7 +10,7 @@ series: Order of the Thorne
 engine: Adventure Game Studio
 protagonist: Finn the Bard
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 description: '**Order of the Thorne: The King''s Challenge** is a point-and-click
   adventure game developed by Infamous Quests and released on January 26, 2016, for
   Windows, Mac and Linux. Inspired by King''s Quest, it follows Finn the Bard through
@@ -20,7 +20,7 @@ aliases: ["games/spiritual-successors/2015-order-of-the-thorne-the-king's-challe
 ---
 # Order of the Thorne: The King's Challenge
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -109,7 +109,7 @@ Beyond the musical elements, most puzzles are conventional inventory-based ones[
 | Adventure Gamers | 3.5/5 | Praised nostalgic design elements[^ref-6] |
 | Cubed3 | 4/10 | Criticized as overly simplistic[^ref-9] |
 | Hardcore Gamer | 2.5/5 | Listed by OpenCritic[^ref-24] |
-| TechRaptor | 4.5/10 | Listed by OpenCritic[^ref-24] |
+| TechRaptor | 4.5/10 | Found little of value beyond nostalgia[^ref-27] |
 | ActionTrip | 8/10 | Listed by OpenCritic[^ref-24] |
 | Metacritic | 71 | Score shown on the Steam store listing[^ref-23] |
 | GOG.com User Reviews | 4.1/5 | Average of 128 ratings; 31 written reviews[^ref-4] |
@@ -124,7 +124,7 @@ Beyond the musical elements, most puzzles are conventional inventory-based ones[
 
 The critical reception was divided. Adventure Gamers praised its faithful recreation of classic Sierra aesthetics: "this feels as much like a 1991 release as you could hope for"[^ref-6]. Hardcore Gamer's Alexander Chatziioannou found the plot, setting and central characters strong enough to keep adventure fans pleased. The review also faulted the dialogue and descriptions for "all the verbosity of a paid-by-the-word freelancer," while calling the game "a perfectly serviceable old school point 'n' click adventure" and scoring it 2.5/5[^ref-10].
 
-Cubed3's Athanasios Aravositas was more critical, giving the game only 4/10 and calling it "mediocre to the point of annoyance"[^ref-9]. GamingOnLinux's reviewer "greatly enjoyed" it and wrote, "I wished I could have continued playing when it was over"[^ref-21].
+Cubed3's Athanasios Aravositas was more critical, giving the game only 4/10 and calling it "mediocre to the point of annoyance"[^ref-9]. TechRaptor said the game "tastes like candy", but found "little else of value once the nostalgia rush fades"[^ref-27]. GamingOnLinux's reviewer "greatly enjoyed" it and wrote, "I wished I could have continued playing when it was over"[^ref-21].
 
 ### Community Response
 
@@ -136,9 +136,13 @@ GOG.com users rate the game 4.1 out of 5[^ref-4]. One GOG.com user wrote, "Playi
 
 The King's Challenge was developed by Infamous Quests, which Steven Alexander and Shawn Mills founded in 2012. The two had earlier run Infamous Adventures, an amateur group that made free remakes of Sierra adventure games[^ref-22], among them *King's Quest III* and *Space Quest 2*[^ref-3]. Infamous Quests released *Quest for Infamy* in 2014[^ref-22]. In March 2015 the studio announced The King's Challenge as the first game in a planned anthology series[^ref-22].
 
+Some of the artwork is older than the studio. Mills said a number of the backgrounds in The King's Challenge and *Fortress of Fire* "did start out as backgrounds for fan-games we were making once-upon-a-time", and had been updated for the new series. That fan game was never released[^ref-28].
+
 ### Production and Crowdfunding
 
-Following the March 2015 announcement, Infamous Quests ran a Kickstarter campaign for The King's Challenge and the *Quest for Infamy* prequel *Roehm to Ruin*. During the campaign, on April 7, 2015, the studio revealed a third game, *Order of the Thorne: Fortress of Fire*, and set a stretch goal for it[^ref-26]. The campaign closed on May 3 with $30,943[^ref-25]. GamingOnLinux likewise notes that the campaign funded two further games[^ref-21].
+Infamous Quests turned to Kickstarter to finish The King's Challenge and the *Quest for Infamy* prequel *Roehm to Ruin*, and hoped to release both by November 2015[^ref-29]. The campaign ran from April 3 to May 3, 2015, and raised $30,943 from 836 backers against a goal of $11,225[^ref-25]. On April 7 the studio revealed a third game, *Order of the Thorne: Fortress of Fire*. Its stretch goal of $35,000 was not reached[^ref-26][^ref-25].
+
+Steam users voted The King's Challenge through the store's Greenlight process in October 2015[^ref-26]. It was released on January 26, 2016[^ref-23][^ref-4].
 
 Kickstarter backers are commemorated in the game itself (see Easter Eggs below)[^ref-10]. Cliqist writer Serena Nelson was one of the testers near the end of development[^ref-3].
 
@@ -189,15 +193,15 @@ The game is built on Adventure Game Studio[^ref-5], the engine by Chris Jones[^r
 
 | Date | Event |
 |------|-------|
-| May 3, 2015 | Kickstarter campaign succeeds[^ref-22] |
-| January 26, 2016 | Release date listed on Steam[^ref-23] and GOG[^ref-4] |
-| January 26, 2016 | MobyGames lists first release on Linux, Macintosh and Windows[^ref-1] |
+| May 3, 2015 | Kickstarter campaign succeeds[^ref-25] |
+| October 30, 2015 | Greenlight approval on Steam announced[^ref-26] |
+| January 26, 2016 | Released on Steam[^ref-23] and GOG[^ref-4] |
 
 ## Legacy
 
 ### Series Ambitions
 
-The King's Challenge is "An original adventure game in a planned anthology series titled 'Order of the Thorne'"[^ref-14]. Its follow-up, *Fortress of Fire*, was announced during the 2015 Kickstarter campaign[^ref-26], and the 2016 reviews named it as the next installment[^ref-3][^ref-9].
+A week before release, Mills said four *Order of the Thorne* games were planned. Each would tell its own story in the same world. *Fortress of Fire* was in production, a third game called *The Monk and the Mountain* was in early pre-production, and there was "a strong plan for the final game as well"[^ref-28]. The plan has since shrunk: the studio's Patreon page now calls *Fortress of Fire* "the second and final game" in the series[^ref-30].
 
 As Serena Nelson concluded, "While still a bit on the short side, especially for those used to playing games of this type, The King's Challenge is a polished game and perfectly sets the stage for the next installment"[^ref-3].
 
@@ -292,3 +296,7 @@ The King's Challenge is the first installment of the *Order of the Thorne* antho
 [^ref-24]: [OpenCritic](https://opencritic.com/game/2258/the-order-of-the-thorne-the-kings-challenge) – Average critic score 54 from 4 reviews (Hardcore Gamer 2.5/5, TechRaptor 4.5/10, ActionTrip 8/10, Cubed3 4/10)
 [^ref-25]: [Kickstarter – "Order of the Thorne" & "Roehm To Ruin" by Infamous Quests](https://www.kickstarter.com/projects/1992695780/order-of-the-thorne-and-roehm-to-ruin-by-infamous) – "836 backers pledged $30,943 to help bring this project to life"
 [^ref-26]: [Kickstarter – campaign updates, April–May 2015 (archived 2016-03-09)](https://web.archive.org/web/20160309055133/https://www.kickstarter.com/projects/1992695780/order-of-the-thorne-and-roehm-to-ruin-by-infamous) – April 7, 2015: Fortress of Fire revealed; April 13: $35,000 stretch goal
+[^ref-27]: [TechRaptor – Order of the Thorne review: Hide and Seek](https://techraptor.net/gaming/reviews/order-of-thorne-review-hide-and-seek) – 4.5; "tastes like candy, it is clear that there is little else of value once the nostalgia rush fades"
+[^ref-28]: [Infamous Quests – Order of the Thorne Q&A (January 19, 2016; Wayback)](https://web.archive.org/web/20160125061610/http://www.infamous-quests.com/home/2016/01/order-of-the-thorne-qa-7-days-to-go/) – interview with Shawn Mills: four games planned, *The Monk and the Mountain*, reused fan-game backgrounds
+[^ref-29]: [Infamous Quests – development blog, page 2 (Wayback, February 2016)](https://web.archive.org/web/20160220000000/http://www.infamous-quests.com/home/blog/page/2/) – pre-campaign post: "we aim to have these games completed, released and available on Steam, GoG.com, Humble and Desura by November 2015"
+[^ref-30]: [Infamous Quests on Patreon](https://www.patreon.com/InfamousQuests) – "the second and final game in The Order of the Thorne series: Fortress of Fire" (as of December 2026)
