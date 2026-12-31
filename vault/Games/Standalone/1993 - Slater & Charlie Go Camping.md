@@ -10,17 +10,17 @@ series: Sierra Discovery Series
 engine: SCI1.1
 protagonist: Slater the Petrosaur
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
-description: Slater & Charlie Go Camping is a talking interactive storybook for children aged 3 to 8, written and directed by Bill Davis for Sierra On-Line's Red Dog Software label and released for DOS on May 19, 1993, with a Macintosh version in August 1993.
+last_updated: '2026-12-31'
+description: Slater & Charlie Go Camping is a talking interactive storybook for children aged 3 to 8, written and directed by Bill Davis for Sierra On-Line's Red Dog Software label and released for DOS in May 1993, with a Macintosh version listed for August 1993.
 tags: [1990s, educational, sierra-discovery-series, sci, sierra]
 ---
 # Slater & Charlie Go Camping: A Talking Book I Can Read "All By Myself."
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-Slater & Charlie Go Camping is an interactive storybook developed and published by Sierra On-Line. It was released for DOS on May 19, 1993, and for the Macintosh in August 1993[^ref-5][^ref-28][^ref-8]. The book stars Slater the Petrosaur, the protagonist of Sierra's Oil's Well remake, who "has got himself a buddy in the form of Charlie, another dinosaur of indeterminate species"[^ref-5]. Sierra's 1992 previews described it as an "interactive children's book about the comic misadventures of two cartoon dinosaurs", meant to introduce computers to children from preschool through third grade[^ref-25][^ref-26]. It was the work of Red Dog Software, one of the developers Sierra profiled under its Sierra Discovery Series banner[^ref-24].
+Slater & Charlie Go Camping is an interactive storybook developed and published by Sierra On-Line. It came out for DOS in May 1993: Sierra's copyright registration gives May 20 as the date of first publication[^ref-32]. MobyGames lists a Macintosh version for August 1993[^ref-28]. The book stars Slater the Petrosaur, the dinosaur from the between-level cartoons of Sierra's 1990 [[1990 - Oils Well|Oil's Well]] remake, who "has got himself a buddy in the form of Charlie, another dinosaur of indeterminate species"[^ref-5]. Sierra's 1992 previews described it as an "interactive children's book about the comic misadventures of two cartoon dinosaurs", meant to introduce computers to children from preschool through third grade[^ref-25][^ref-26]. It was the work of Red Dog Software, one of the developers Sierra profiled under its Sierra Discovery Series banner[^ref-24].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]] (Red Dog Software)[^ref-5][^ref-24]
@@ -62,13 +62,12 @@ The game has no puzzles. Once a page has played out, the "great big white hand t
 | Publication | Score | Notes |
 |-------------|-------|-------|
 | Computer Gaming World (Dec 1993) | Unscored (favourable) | Virginia Soper: "a remarkably smooth blend of children's storybooks with Saturday morning cartoons"[^ref-22] |
+| Aktueller Software Markt (Germany, Feb 1994) | 5, "mangelhaft" (poor) | Graphics 6, sound 8, humour 10[^ref-33] |
 | PC Magazine (Dec 7, 1993) | Unscored (gift-guide capsule) | "Not quite as richly animated as the Living Books, the story still has lots of hot spots for younger children."[^ref-23] |
 
-*Computer Gaming World*'s review appeared in its Kids & Computers section (issue 113, page 152). It praised the cartoon slapstick and noted that Sierra packed a working compass and a picture-book version of the story in the box, "for those times when they can't use the computer"[^ref-22]. *PC Magazine*'s holiday gift guide by Donald B. Trivette and Julie Cohen said Sierra "brings the electronic children's book concept to the hard disk"[^ref-23]. Both reviews are summarized on Wikipedia[^ref-1].
+*Computer Gaming World*'s review appeared in its Kids & Computers section (issue 113, page 152). It praised the cartoon slapstick and noted that Sierra packed a working compass and a picture-book version of the story in the box, "for those times when they can't use the computer"[^ref-22]. *PC Magazine*'s holiday gift guide by Donald B. Trivette and Julie Cohen said Sierra "brings the electronic children's book concept to the hard disk"[^ref-23].
 
-### Modern Assessment
-
-MobyGames records a critic average of 42% based on a single critic rating, from the German magazine *ASM (Aktueller Software Markt)*, and a player average of 3.7 out of 5 from six ratings[^ref-29]. Its one player review, written by Katakis in 2016, found the graphics "a bit dull" and page navigation tedious but praised the sound effects. He concluded that it "is a good game with cartoonish graphics and great sound effects, and worth playing again, just in case you were missing some animations on a specific page the first time around."[^ref-29] MyAbandonware users rate the game 4.67 out of 5 from nine votes, and the site's description calls it "a colorful and fun interactive storybook"[^ref-13]. ScummVM's compatibility list rates its support for the DOS and Macintosh versions as "Excellent"[^ref-30].
+The German magazine *Aktueller Software Markt* was much harsher. Its February 1994 review, headed "Vorsintflutlich" (antediluvian), found the idea funny and the speech crystal clear, but wrote that "die Grafik ist einfach zum Weinen" ("the graphics are enough to make you weep"). The same pictures looked far better, it said, in the little book packed in the box. With English speech only, the program had no real audience in Germany, and Brøderbund's Living Books were in another class[^ref-33].
 
 ## Development
 
@@ -94,17 +93,17 @@ Sierra's box claimed that "using patented technology, Sierra brings CD quality a
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.0 (Int. 5.19.93) | May 19, 1993 | DOS / Windows 3.1 | Original 1.44MB floppy release[^ref-6][^ref-28][^ref-9] |
-| — | August 1993 | Macintosh | Macintosh release[^ref-28][^ref-8] |
-| CD-ROM | Later reissue | DOS / Windows 3.1 | SierraOriginals CD; the archived disc and its manual are catalogued as 1995[^ref-7][^ref-3][^ref-29] |
+| 1.0 (Int. 5.19.93) | May 1993 | DOS / Windows 3.1 | Original 1.44MB floppy release[^ref-6][^ref-9]; first published May 20 according to the copyright registration[^ref-32], May 19 according to MobyGames[^ref-28] |
+| — | August 1993 | Macintosh | Date listed by MobyGames[^ref-28] |
+| CD-ROM | Later reissue | DOS / Windows 3.1 | SierraOriginals CD; the archived disc and its manual are catalogued as 1995[^ref-7][^ref-3] |
 
 ## Legacy
 
-In 2020, Xeen Music released an official licensed soundtrack, produced by Andrew Harrington and Neal Grandstaff. It was recorded on an authentic SC-55 from the original archived MIDI files[^ref-15]. The 35-track album includes unused cues, among them an unused "Sierra Discovery Series Logo Fanfare #2" and two prototype versions of "Little Guy" labelled for *Twisty History*[^ref-15]. The game is supported by ScummVM[^ref-30].
+In April 2020, Xeen Music released an official licensed soundtrack, produced by Andrew Harrington and Neal Grandstaff. It was recorded on an authentic SC-55 from the original archived MIDI files[^ref-15]. The 35-track album includes unused cues, among them an unused "Sierra Discovery Series Logo Fanfare #2" and two prototype versions of "Little Guy" labelled for *Twisty History*[^ref-15]. ScummVM rates its support for the DOS and Macintosh versions as "Excellent"[^ref-30].
 
 ### Preservation and Availability
 
-The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry has 102 votes[^ref-19]. The Internet Archive holds the 1993 floppy disk images, a CD-ROM image, a playable DOS copy and the manual[^ref-6][^ref-3][^ref-10][^ref-7]. Abandonware sites also offer it for download or browser play[^ref-13][^ref-16][^ref-14].
+The game is not sold on Steam or GOG[^ref-20][^ref-21]. The Internet Archive holds the 1993 floppy disk images, a CD-ROM image, a playable DOS copy and the manual[^ref-6][^ref-3][^ref-10][^ref-7]. Abandonware sites also offer it for download or browser play[^ref-13][^ref-16][^ref-14].
 
 ## Downloads
 
@@ -124,7 +123,7 @@ The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry h
 
 ## See Also
 
-- [[1990 - Oils Well]] (Slater's earlier appearance)
+- [[1990 - Oils Well|Oil's Well]] (1990; Slater's earlier appearance)
 - [[Bill Davis]]
 - [[1990 - Mixed-Up Mother Goose (SCI Remake)]]
 - [[1991 - Castle of Dr. Brain]]
@@ -132,7 +131,6 @@ The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry h
 
 ## References
 
-[^ref-1]: [Wikipedia - Slater & Charlie Go Camping](https://en.wikipedia.org/wiki/Slater_&_Charlie_Go_Camping) – Summary of the CGW and PC Magazine reviews (secondary; primary scans are refs 22–23)
 [^ref-3]: [Internet Archive - Slater and Charlie Go Camping PC](https://archive.org/details/slater-and-charlie-go-camping-pc) – CD-ROM ISO for Windows 3.1/MS-DOS, item dated 1995 (description copied from MobyGames)
 [^ref-5]: [MobyGames - Slater & Charlie Go Camping](https://www.mobygames.com/game/22337/slater-charlie-go-camping/) – Official description, release date, developer/publisher, SCI engine group
 [^ref-6]: [Internet Archive - Sierra On-Line PC Floppy Disk Image Collection](https://archive.org/details/20220303_20220303_0527) – Disk image "Slater & Charlie Go Camping (1993) (v1.0, Int. 5.19.93) (1.44M)"
@@ -140,7 +138,7 @@ The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry h
 [^ref-8]: [PCGamingWiki - Slater & Charlie Go Camping](https://www.pcgamingwiki.com/wiki/Slater_&_Charlie_Go_Camping) – SCI1.1 engine; DOS May 19, 1993; Mac OS August 1993
 [^ref-9]: [Elisoftware.org - Slater & Charlie Go Camping](https://elisoftware.org/w/index.php/Slater_%26_Charlie_Go_Camping_%28PC,_1.44MB_3_1/2%22_Disk%29_Sierra_-_1993_USA,_Canada_Release) – Box text transcription, narrator, system requirements, ages 3–8
 [^ref-10]: [Internet Archive - MS-DOS Slater Charlie Go Camping](https://archive.org/details/msdos_Slater__Charlie_Go_Camping_1993) – Browser-playable DOS version
-[^ref-13]: [MyAbandonware - Slater Charlie Go Camping](https://www.myabandonware.com/game/slater-charlie-go-camping-2ax) – User rating 4.67/5 (9 votes) and description
+[^ref-13]: [MyAbandonware - Slater Charlie Go Camping](https://www.myabandonware.com/game/slater-charlie-go-camping-2ax) – Download page
 [^ref-14]: [Play Classic Games - Slater Charlie Go Camping](https://playclassic.games/games/educational-dos-games-online/play-slater-charlie-go-camping-online/) – Browser-playable version
 [^ref-15]: [Xeen Music - Slater & Charlie Go Camping Official Soundtrack (SC-55)](https://xeenmusic.bandcamp.com/album/slater-charlie-go-camping-official-soundtrack-sc-55) – 2020 licensed soundtrack, SC-55 arrangement, track list incl. unused cues
 [^ref-16]: [Abandonware France - Slater & Charlie Go Camping](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=2638&fic=liens) – Release date 19/05/1993; download listing
@@ -154,6 +152,7 @@ The game is not sold on Steam or GOG[^ref-20][^ref-21]. Its GOG wishlist entry h
 [^ref-26]: [InterAction Magazine, Winter 1992, p.16 – "New Games Update"](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US/page/n16/) – Layout about 85% complete; pencil-sketch animation cel
 [^ref-27]: [MobyGames - Slater & Charlie Go Camping DOS credits](https://www.mobygames.com/game/22337/slater-charlie-go-camping/credits/dos/) – Full credits, 48 people (41 professional roles, 7 thanks)
 [^ref-28]: [MobyGames - Slater & Charlie Go Camping releases](https://www.mobygames.com/game/22337/slater-charlie-go-camping/releases/) – DOS May 19, 1993; Macintosh Aug 1993
-[^ref-29]: [MobyGames - Slater & Charlie Go Camping reviews](https://www.mobygames.com/game/22337/slater-charlie-go-camping/reviews/) – Critic average 42% (1 rating); players 3.7/5 (6 ratings); Katakis player review (2016)
 [^ref-30]: [ScummVM - Compatibility: Slater & Charlie Go Camping](https://www.scummvm.org/compatibility/DEV/sci:slater/) – Support level "Excellent"; DOS and Macintosh
 [^ref-31]: [InterAction Magazine, Summer 1993, p.14 – "New Games Update"](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US/page/n13/) – Slater and Charlie Go Camping: Living Story Book category, "a sure winner", "Now Available"
+[^ref-32]: [US Copyright Office – registration PA0000683243, "Slater & Charlie go camping"](https://publicrecords.copyright.gov/detailed-record/voyager_11500585) – Claimant Sierra On-Line, Inc.; first published May 20, 1993; registered January 19, 1994
+[^ref-33]: [*Aktueller Software Markt* 2/94, February 1994, p. 64 (Internet Archive)](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1994.02/page/n63/mode/1up) – "Vorsintflutlich": verdict 5, "mangelhaft"; about 110 DM
