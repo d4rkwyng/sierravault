@@ -146,6 +146,11 @@ Sierra's annual report for the year ended March 31, 1996 said that the A-10 Tank
 
 - **Sierra Win95 Ultimate Game Pack** (1996), a mail-order offer with [[1996 - Earthsiege 2|Earthsiege 2]] and Command: Aces of the Deep[^ref-31]
 - **Action Pack: Earthsiege 2 + Silent Thunder** (Germany, April 30, 1997)[^ref-24]
+- **Aces Collection Series** (1997), with A-10 Tank Killer v1.5 and other Dynamix flight simulations[^ref-46]
+
+### Playing Today
+
+The Sierra Help Pages offer a replacement installer for owners of the CD that works on 64-bit Windows.[^ref-46]
 
 ## Downloads
 
@@ -200,3 +205,4 @@ Sierra's annual report for the year ended March 31, 1996 said that the A-10 Tank
 [^ref-43]: [MobyGames – Silent Thunder releases](https://www.mobygames.com/game/632/silent-thunder-a-10-tank-killer-ii/releases/) – U.S. and German editions, 1996–1997
 [^ref-44]: [InterAction Magazine, Holiday 1996 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Holiday_1996_1996_Sierra_On-Line_US) – Screamin' 3D at $199 with "specially optimized Rendition versions" of four games
 [^ref-45]: [Boot, November 1996 (Internet Archive)](https://archive.org/details/boot-magazine-issue03-nov-1996) – Sierra's plans for the Screamin' 3D card and its bundle
+[^ref-46]: [Sierra Help – New Sierra Installers](https://sierrahelp.com/Patches-Updates/NewSierraInstallers.html) – installers for Silent Thunder and the 1997 Aces Collection Series
