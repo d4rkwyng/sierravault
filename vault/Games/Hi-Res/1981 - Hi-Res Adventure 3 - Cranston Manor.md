@@ -10,14 +10,14 @@ series: Hi-Res Adventure
 engine: Adventure Development Language (ADL)
 protagonist: Unnamed treasure hunter
 sierra_lineage: Core Sierra
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 description: 'Hi-Res Adventure #3: Cranston Manor is a text-and-graphics adventure
   game released in 1981 by On-Line Systems, the company that would later become Sierra On-Line.'
 tags: [1980s, adventure, hi-res-adventure, sierra]
 ---
 # Hi-Res Adventure #3: Cranston Manor
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -25,7 +25,7 @@ Hi-Res Adventure #3: Cranston Manor is a text-and-graphics adventure game for th
 
 The game is an adaptation of Larry Ledden's earlier text adventure *The Cranston Manor Adventure*, published in 1981 by Artworx and Dynacomp[^ref-45][^ref-33].
 
-The player must enter the estate of the late old man Cranston, recover the sixteen treasures he hid there, and carry them outside the gates to revive the deserted town of Coarsegold[^ref-32][^ref-31]. Coarsegold was a real place, and On-Line Systems' own home town[^ref-32][^ref-4]. Like other Hi-Res Adventures, the game lets players switch between its colour graphics and a text-only display[^ref-1][^ref-4].
+The player must enter the estate of the late old man Cranston, recover the sixteen treasures he hid there, and carry them outside the gates to revive the deserted town of Coarsegold[^ref-32][^ref-31]. Coarsegold was a real place, and On-Line Systems' own home town[^ref-32][^ref-4]. Like other Hi-Res Adventures, the game lets players switch between its color graphics and a text-only display[^ref-1][^ref-4].
 
 > [!info]- Game Info
 > **Developer:** [[On-Line Systems]][^ref-1]
@@ -36,13 +36,14 @@ The player must enter the estate of the late old man Cranston, recover the sixte
 > **Engine:** Adventure Development Language (ADL)[^ref-2][^ref-37]
 > **Platforms:** Apple II, FM-7, PC-88, PC-98[^ref-3]
 > **Release Year:** 1981
+> **Release Date:** On sale by July 1981[^ref-31]
 > **Series:** Hi-Res Adventure
 > **Protagonist:** Unnamed treasure hunter
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-The manual opens: "Old man Cranston trusted no one. He accumulated his immense wealth through questionable means." Before being "dragged to his grave by cancer, he hid his treasures on his estate," and he is suspected of still haunting the mansion and grounds to guard them[^ref-32]. The Sierra Chest's synopsis adds that he "had lived a life of excessive luxury, pleasure and sin, and knew that soon he would end up 'paying the piper'", and that rumour has his "disembodied spirit" roaming the estate[^ref-2].
+The manual opens: "Old man Cranston trusted no one. He accumulated his immense wealth through questionable means." Before being "dragged to his grave by cancer, he hid his treasures on his estate," and he is suspected of still haunting the mansion and grounds to guard them[^ref-32]. The Sierra Chest's synopsis adds that he "had lived a life of excessive luxury, pleasure and sin, and knew that soon he would end up 'paying the piper'", and that rumor has his "disembodied spirit" roaming the estate[^ref-2].
 
 The player begins in "the deserted town of Coarsegold, which was strangled to death through old man Cranston's greed and plotting"[^ref-32]. The goal is to enter Cranston Manor, find the treasures and put them outside the gates so they can be used to rejuvenate the town. The player even has a list of the 16 treasures Cranston stole and hid, but "it is not legible!"[^ref-32]
 
@@ -58,11 +59,13 @@ Games are saved to a separate disk; the player is prompted for a letter from A t
 
 ### Structure and Progression
 
-Each location is shown in colour with a brief description below the picture. Asking for a closer look at part of a scene may bring up a close-up, and dropped objects appear in the picture[^ref-32]. The manual notes that "the Apple-II only provides for four lines of text on the display"; pressing Return on an empty line shows the last twenty-four lines of the conversation[^ref-32]. The MobyGames reviewer used this as a text-only mode, but noted that moving to a new location switches the display back to graphics[^ref-4].
+Each location is shown in color with a brief description below the picture. Asking for a closer look at part of a scene may bring up a close-up, and dropped objects appear in the picture[^ref-32]. The manual notes that "the Apple-II only provides for four lines of text on the display"; pressing Return on an empty line shows the last twenty-four lines of the conversation[^ref-32]. The MobyGames reviewer used this as a text-only mode, but noted that moving to a new location switches the display back to graphics[^ref-4].
 
 ### Puzzles and Mechanics
 
 The manual warns that Cranston Manor "is not a game that will be solved at one sitting. Even slight progress may take weeks," and advises keeping a map and trying every direction from every location[^ref-32]. *Softalk* found it "riddled with good stumping riddles"[^ref-31].
+
+A suit of armor follows the player around the house, and a dangerous toy soldier hunts them in the basement[^ref-54]. Collecting all sixteen treasures earns the title of "Class 3 Adventurer"[^ref-54].
 
 ## Reception
 
@@ -74,9 +77,13 @@ Not every reader was satisfied. In its April 1982 issue *Softalk* printed a read
 
 On-Line answered in the June 1982 issue. Howard Luthy of On-Line Customer Support, who had spoken to the reader, wrote that "this game does not deserve the bad rating that he gave it": Cranston's spirit is never seen, but "his influence is felt in the fact that there are strange forces in the house." Against the reader's twenty-five rooms, Luthy counted "over thirty rooms in the house, over thirty rooms in the labyrinth in the basement, and over thirty rooms outside," and reported "many questions each day concerning this adventure from people who are stumped and in need of help." The same issue's software directory summed the game up as "Long on great riddles, short on plot."[^ref-51]
 
+Kim Schuette's *The Book of Adventure Games* (1984) found "a few sticky puzzles and several interesting interconnections", but called "the inability to restore or restart the game after getting killed off" a serious problem. For a game of its size, Schuette wrote, "it seems to lack the imagination and freshness which marked The Wizard and the Princess"[^ref-54].
+
 ### Modern Assessment
 
-A 2011 MobyGames user review places the game in context: "Before they became famous for their King's Quest series, On-Line Systems (or Sierra On-Line, as they were called later) released a number of adventure games for the Apple ][ called Hi-Res Adventures"[^ref-4]. The reviewer praised the colour graphics as more colourful than *Mystery House*'s, and said of the absence of sound, "I don't care if there is or if there isn't." The only complaint listed under "The Bad" was the text-only mode switching back to graphics[^ref-4]. The reviewer recommended it to Sierra fans who "want to know what Sierra was capable of in the early Eighties"[^ref-4].
+Jason Dyer, who played both versions in 2020 for the blog *Renga in Blue*, preferred the text original. Its writing, Dyer felt, "somehow painted the world more vividly"[^ref-55].
+
+A 2011 MobyGames user review places the game in context: "Before they became famous for their King's Quest series, On-Line Systems (or Sierra On-Line, as they were called later) released a number of adventure games for the Apple ][ called Hi-Res Adventures"[^ref-4]. The reviewer praised the color graphics as more colorful than *Mystery House*'s, and said of the absence of sound, "I don't care if there is or if there isn't." The only complaint listed under "The Bad" was the text-only mode switching back to graphics[^ref-4]. The reviewer recommended it to Sierra fans who "want to know what Sierra was capable of in the early Eighties"[^ref-4].
 
 **Aggregate Scores:**
 - **MobyGames:** 7.3/10 Moby Score, from player ratings[^ref-3]
@@ -89,6 +96,17 @@ Larry Ledden wrote *The Cranston Manor Adventure* as a text adventure, and Artwo
 
 *Softalk* reported that Roberta Williams was "spending all her time now on number four — a giant multidisk adventure that will take you all over history in living color"[^ref-31]. That description appears to match *Time Zone*, a multi-disk time-travel adventure released in 1982, which shipped as Hi-Res Adventure #5 rather than #4 (Hi-Res Adventure #4 was *Ulysses and the Golden Fleece*)[^ref-38][^ref-37][^ref-39].
 
+### Changes from the Text Game
+
+Both versions ask for sixteen treasures[^ref-44][^ref-31]. Dyer's comparison found that On-Line made the game simpler in most ways[^ref-55]:
+
+- The mazes are gone and the map is much smaller.
+- There is no limit on what the player can carry, and no need to rest.
+- The tin soldiers can no longer be killed.
+- The word that opens the library's secret passage is now in a book in the library itself.
+- Playing the organ now opens a secret passage.
+- A pot needed for two puzzles appears only in a picture, not in the text.
+
 ### Production
 
 The manual credits the game to Harold DeWitz and [[Ken Williams]][^ref-32]. It was built with the Adventure Development Language (ADL), Ken Williams's engine for the Hi-Res Adventure series[^ref-2][^ref-37]. MobyGames credits the cover artwork to Duke Haubelt[^ref-35], and the first issue of the company's own magazine, dated June 1981, put Haubelt's "rendition of Cranston Manor" on its cover, calling the game the company's "most recent addition" to its adventures[^ref-52]. An On-Line Systems advertisement in *Softalk*'s August 1981 issue billed the game as "set in contemporary times in Coarsegold" with "over 200 pictures in living Hi-Res Color", and named Harold DeWitz as its author[^ref-42].
@@ -97,6 +115,10 @@ The manual credits the game to Harold DeWitz and [[Ken Williams]][^ref-32]. It w
 - **By:** Harold DeWitz, Ken Williams
 - **Cover artwork:** Duke Haubelt
 - **Original text adventure (uncredited):** Larry Ledden[^ref-33]
+
+### Release
+
+The exact release date is unknown. *Softalk*'s survey of Apple dealers counted the game among July 1981's best sellers, new to the list that month[^ref-31]. On-Line's full-page advertisement followed in the August issue[^ref-42].
 
 ### Technical Specifications
 
@@ -111,17 +133,34 @@ The manual credits the game to Harold DeWitz and [[Ken Williams]][^ref-32]. It w
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original | 1981 | Apple II | Released in a black and white On-Line Systems folder[^ref-2] |
-| Reissue | Undated | Apple II | Same folder in colour[^ref-2] |
-| SierraVenture | Undated | Apple II | Re-released as a SierraVenture title in a large folder[^ref-2] |
+| Reissue | Undated | Apple II | Same folder in color[^ref-2] |
+| SierraVenture | By 1982 | Apple II | Re-released as a SierraVenture title in a large folder[^ref-2]; advertised in *Nibble* in 1982 at $34.95[^ref-56] |
 | Japanese | 1983 | FM-7 | Published by StarCraft, Inc.; listed at ¥12,800 on 5-inch disks in *LOGiN*, November 1983[^ref-3][^ref-43] |
 | Japanese | October 1983 | PC-88 | Published by StarCraft, Inc.[^ref-3][^ref-53] |
-| Japanese | October 1983 | PC-98 | Published by StarCraft, Inc.[^ref-3] |
+| Japanese | October 1983 | PC-98 | Published by StarCraft, Inc., according to MobyGames[^ref-3] |
+
+*LOGiN* also mentions a version for the PC-8001mkII, but not one for the PC-98[^ref-43].
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-*Softalk*'s poll of Apple retailers put Cranston Manor in the top ten for July 1981[^ref-31]. The October 1981 issue ranked it first on the Adventure chart and third in the overall Top Thirty, remarking that it "proved its heritage as an On-Line offspring by joining VisiCalc and Gorgon ahead of the fallen monarch", *Raster Blaster*[^ref-40]. In November it was still first among adventures but had slipped to a tie for tenth overall[^ref-41]. It led the Adventure chart again in the December 1981, January 1982 and February 1982 issues[^ref-46][^ref-47][^ref-48], then stood fourth in March and April 1982[^ref-49][^ref-50]. That April issue's tabulation of reader ballots for the best software of 1981 ranked it second among adventures, behind *Zork*[^ref-50]. The Japanese magazine *LOGiN* (November 1983) covered the FM-7 edition in its new-software pages, giving the price as ¥12,800 and the publisher as StarCraft. It called the port, if anything, better finished as a game than the Apple original[^ref-43].
+*Softalk* polled Apple dealers every month and printed the results about two months later. By that count, Cranston Manor was the best-selling Apple II adventure for five months running, and the third best-selling program of any kind in August 1981:
+
+| Sales month | All software | Adventures |
+|-------------|--------------|------------|
+| July 1981 | 9th (tie) | No separate list[^ref-31] |
+| August 1981 | 3rd | 1st[^ref-40] |
+| September 1981 | 10th (tie) | 1st[^ref-41] |
+| October 1981 | 16th | 1st[^ref-46] |
+| November 1981 | 30th | 1st[^ref-47] |
+| December 1981 | Not in the top 30 | 1st[^ref-48] |
+| January 1982 | Not in the top 30 | 4th[^ref-49] |
+| February 1982 | Not in the top 30 | 4th[^ref-50] |
+
+In August only *VisiCalc* and *Gorgon* sold better; the game had "proved its heritage as an On-Line offspring", *Softalk* wrote[^ref-40]. When the magazine's readers voted for the most popular programs of 1981, they ranked it second among adventures, behind *Zork*[^ref-50].
+
+In Japan, *LOGiN* called StarCraft's version, if anything, better finished as a game than the Apple original[^ref-43].
 
 ### Preservation
 
@@ -168,7 +207,7 @@ The game is not currently sold; GOG has only a [wishlist page](https://www.gog.c
 [^ref-10]: [Stanford SearchWorks – Cabrinety Collection](https://searchworks.stanford.edu/view/ky378tt5201) – archival copy, one 5 1/4 inch floppy, Apple DOS 3.2/3.3
 [^ref-11]: [Internet Archive – Sierra On-Line Hi-Res Adventures Catalog](https://archive.org/details/Sierra_On-Line_Hi-Res_Adventures_Catalog) – Sierra On-Line Inc. catalog (Sierra On-Line Bldg., Coarsegold) advertising Cranston Manor and "Old Man Cranston"'s treasures
 [^ref-12]: [ScummVM – NEWS.md](https://raw.githubusercontent.com/scummvm/scummvm/master/NEWS.md) – 2.0.0 (2017-12-17): "Added support for Hi-Res Adventure #3: Cranston Manor"
-[^ref-31]: [Softalk, September 1981 (Vol. 2 No. 1)](https://archive.org/details/softalkv2n01sep1981) – review of Cranston Manor (p. 66); July 1981 bestseller report and top ten
+[^ref-31]: [Softalk, September 1981 (Vol. 2 No. 1)](https://archive.org/details/softalkv2n01sep1981) – review of Cranston Manor (p. 66); bestseller report for July 1981, tied ninth (p. 116)
 [^ref-32]: [MOCAGH – Hi-Res Adventure #3 instructions (PDF)](https://mocagh.org/sierra/cranston-alt3.pdf) – original manual: $34.95, 48K, DOS 3.2/3.3, parser, save slots A–O, story
 [^ref-33]: [Museum of Computer Adventure Game History – Cranston Manor Adventure (Artworx)](https://www.mocagh.org/loadpage.php?getgame=cranston-alt) – Larry Ledden's account of selling Sierra the rights, royalties, no credit
 [^ref-34]: [The Giant List of Classic Game Programmers](https://dadgum.com/giantlist/) – Larry Ledden: Cranston Manor Adventure (1981, A8, Artworx); Cranston Manor w/ Harold DeWitz, Ken Williams (On-Line)
@@ -182,11 +221,14 @@ The game is not currently sold; GOG has only a [wishlist page](https://www.gog.c
 [^ref-43]: [LOGiN, November 1983, p. 14](https://archive.org/details/login-november-1983) – Japanese magazine new-software page: FM-7, StarCraft, ¥12,800 (5D)
 [^ref-44]: [DYNACOMP, The Cranston Manor Adventure users' guide](https://archive.org/details/DYNACOMPCranstonManorUG) – "(C) 1981 by DYNACOMP, Inc."; "Program code (C) 1980 by Larry Ledden"; vocabulary "of over 130 words"
 [^ref-45]: [MobyGames – The Cranston Manor Adventure](https://www.mobygames.com/game/121794/the-cranston-manor-adventure/) – Atari 8-bit, CP/M and North Star, all 1981
-[^ref-46]: [Softalk, December 1981 (Vol. 2 No. 4)](https://archive.org/details/softalkv2n04dec1981) – bestseller report: Adventure chart #1; index lists the Cranston Manor review (September 1981) on p. 66
-[^ref-47]: [Softalk, January 1982 (Vol. 2 No. 5)](https://archive.org/details/softalkv2n05jan1982) – bestseller report: Adventure chart #1
-[^ref-48]: [Softalk, February 1982 (Vol. 2 No. 6)](https://archive.org/details/softalkv2n06feb1982) – bestseller report: Adventure chart #1
-[^ref-49]: [Softalk, March 1982 (Vol. 2 No. 7)](https://archive.org/details/softalkv2n07mar1982) – bestseller report: Adventure chart #4, previous month #1
-[^ref-50]: [Softalk, April 1982 (Vol. 2 No. 8)](https://archive.org/details/softalkv2n08apr1982) – reader letter "Not a Good Rating"; bestseller report: Adventure chart #4 (last month #4); reader-ballot results: second among adventures
+[^ref-46]: [Softalk, December 1981 (Vol. 2 No. 4)](https://archive.org/details/softalkv2n04dec1981) – bestseller report: Adventure chart #1 (p. 205), Top Thirty #16 (p. 208), October sales; index lists the Cranston Manor review (September 1981) on p. 66
+[^ref-47]: [Softalk, January 1982 (Vol. 2 No. 5)](https://archive.org/details/softalkv2n05jan1982) – bestseller report: Adventure chart #1 (p. 173), Top Thirty #30 (p. 176), November sales
+[^ref-48]: [Softalk, February 1982 (Vol. 2 No. 6)](https://archive.org/details/softalkv2n06feb1982) – bestseller report: Adventure chart #1 (p. 185), Top Thirty (p. 188), December sales
+[^ref-49]: [Softalk, March 1982 (Vol. 2 No. 7)](https://archive.org/details/softalkv2n07mar1982) – bestseller report: Adventure chart #4 (p. 185), Top Thirty (p. 188), January sales
+[^ref-50]: [Softalk, April 1982 (Vol. 2 No. 8)](https://archive.org/details/softalkv2n08apr1982) – reader letter "Not a Good Rating"; bestseller report: Adventure chart #4 (last month #4); reader ballot for 1981: second among adventures (p. 164)
 [^ref-51]: [Softalk, June 1982 (Vol. 2 No. 10)](https://archive.org/details/softalkv2n10jun1982) – p. 21 letter "Murderous Mansion Still on Rampage" by Howard Luthy, On-Line Customer Support, answering the April letter; software directory entry: "Long on great riddles, short on plot", $34.95
 [^ref-52]: [InterAction Magazine Archive – Cranston Manor preview, issue 1, June 1981](http://sierrainteraction.wikidot.com/cranston-manor-preview) – text of the first issue: "ON THE COVER … artist Duke Haubelt's rendition of CRANSTON MANOR, On-Line System's most recent addition"
 [^ref-53]: [Game Preservation Society – PC-88 library, October 1983](http://www.gamepres.org/pc88/library/1983/1983_10.htm) – in Japanese; Cranston Manor, StarCraft, October 1983
+[^ref-54]: [Kim Schuette – The Book of Adventure Games (Arrays, 1984), p. 34 (Internet Archive)](https://archive.org/details/the-book-of-adventure-games) – description and playability notes; no score
+[^ref-55]: [Renga in Blue – Cranston Manor (1981), September 17, 2020](https://bluerenga.blog/2020/09/17/cranston-manor-1981/) – Jason Dyer's comparison with Larry Ledden's text game
+[^ref-56]: [Nibble Vol. 3 No. 7, 1982 (Internet Archive)](https://archive.org/details/nibble-magazine-v3-n7) – SierraVenture advertisement: "How would you get past a pink bull?", $34.95
