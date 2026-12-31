@@ -74,17 +74,17 @@ The original release has five aircraft:[^ref-4][^ref-5]
 - **Beechcraft King Air B200** (twin-engine)
 - **Cessna CitationJet 525** (jet)
 
-A sixth, the newer Cessna 172R, came later. Games Domain found it in a beta of the second patch,[^ref-31] and *PC Joker* counted six aircraft in the German release.[^ref-29] *PC Player* explained that in the European edition the 172R had to be unlocked with an entry in an INI file.[^ref-36]
+A sixth, the newer Cessna 172R, came later. Games Domain found it in a beta of the second patch,[^ref-31] and *PC Joker* counted six aircraft in the German release.[^ref-29] *PC Player* called it the "Geheimflugzeug" (secret plane), because it had to be unlocked with an entry in the Flight.ini file.[^ref-42]
 
 ### World and Scenery
 
-- **Airports:** over 3,000 across the continental U.S. and parts of Canada, according to Dynamix's launch release;[^ref-4] Sierra's Spring 1998 catalog says more than 2,500.[^ref-35]
+- **Airports:** over 3,000 across the continental U.S. and parts of Canada, according to Dynamix's launch release;[^ref-4] Sierra's Spring 1998 catalog says more than 2,500,[^ref-35] and its Holiday 1997 advertisement over 2,300.[^ref-46]
 - **Cities:** 29 metropolitan areas.[^ref-4] Landmarks include the Statue of Liberty, the Grand Canyon and Toronto's CN Tower.[^ref-23][^ref-25]
 - **Terrain:** over 27 million elevation points from U.S. Geological Survey data.[^ref-4]
 
 GameSpot said the terrain looked "much better than the giant pyramids of Flight Simulator", but the airports lacked taxiways and runway numbers.[^ref-5]
 
-The European edition added Western Europe.[^ref-36] Sierra UK advertised "over 3000 U.S and European" airports and 35 cities for it.[^ref-34] The U.S. and European maps came on separate CDs and could not be installed at the same time.[^ref-12][^ref-22]
+The European edition added Western Europe on an extra CD.[^ref-36][^ref-41][^ref-42] *PC Player* counted ten detailed European cities beside the 29 American ones.[^ref-42] Sierra UK advertised "over 3000 U.S and European" airports and 35 cities for it.[^ref-34] The U.S. and European maps came on separate CDs and could not be installed at the same time.[^ref-12][^ref-22]
 
 ## Reception
 
@@ -98,6 +98,11 @@ The European edition added Western Europe.[^ref-36] Sierra UK advertised "over 3
 | CombatSim.com (August 20, 1998) | 58%[^ref-37] | David Lian |
 | *PC Joker* (Germany, September 1998) | 58%[^ref-29] | n/a |
 | *Computer Games Magazine* | 3/5[^ref-23][^ref-1] | Jim Pedicord |
+| *PC Games* (US, April 1998) | C+[^ref-43] | Marc Dultz |
+| *Power Play* (Germany, August 1998) | 80%[^ref-40] | Thomas Ziebarth |
+| *PC Player* (Germany, August 1998) | 4 stars[^ref-42] | Martin Schnelle |
+| *Joystick* (France, September 1998) | 65%[^ref-41] | Bob Arctor |
+| Game Revolution (January 1998) | n/a[^ref-44] | Thomas Garcia |
 | Games Domain | No score[^ref-31] | Craig Strachan |
 
 GameSpot found that Pro Pilot "bests the civilian sim classic in a number of specific areas" but "has an unfinished feel". Its verdict: "As it stands now, it's primarily of interest to potential student pilots looking for a good instrument flying simulator."[^ref-5]
@@ -106,7 +111,9 @@ John Nolan of *Computer Gaming World* criticized the flight model: the Cessna 17
 
 *Computer Games Magazine* wrote that "a handful of bugs and lack of consideration for the casual user diminish what could be an outstanding product".[^ref-23] *PC Gamer*'s bottom line was that "Pro Pilot had plenty of potential but is an incomplete, average simulation".[^ref-25] David Lian, a licensed commercial pilot, gave the documentation 4 out of 5 and the graphics 2, and found the good elements "insufficient to distinguish an outstanding product from just another mediocre offering".[^ref-37]
 
-Games Domain was warmer: "If you enjoyed Flight Simulator but wished that it was just that little bit more realistic, then Pro Pilot will be right up your taxiway."[^ref-31] *PC Joker* called it a stale civil flight sim for fast computers ("Altbackener Zivilflugi für schnelle Rechner").[^ref-29]
+Marc Dultz of *PC Games* praised the cockpits but could "fly right through buildings" even with crash detection on. The review ranked the game "a close second after Flight Unlimited II but a disappointing third behind what I consider Microsoft's crown jewel".[^ref-43] Game Revolution was blunter: "The very first thing I have to say about Pro Pilot is don't buy it."[^ref-44]
+
+Games Domain was warmer: "If you enjoyed Flight Simulator but wished that it was just that little bit more realistic, then Pro Pilot will be right up your taxiway."[^ref-31] The European editions divided critics. *Power Play* gave it the highest of these scores, calling it a treat for real flying fanatics ("für echte Fliegerei-Fanatiker ein Leckerbissen") and more an entertaining training program for future private pilots than a game.[^ref-40] *PC Player* found the flight model fairly authentic, but said the lack of 3D card support and of small missions kept it below Flight Simulator 98.[^ref-42] *Joystick* liked the instrument panels and engine sounds, but summed it up as "une terrible catastrophe aérienne" (a terrible air disaster).[^ref-41] *PC Joker* called it a stale civil flight sim for fast computers ("Altbackener Zivilflugi für schnelle Rechner").[^ref-29]
 
 ### Commercial Performance
 
@@ -116,13 +123,15 @@ On PC Data's list of top-selling games, Sierra Pro Pilot ranked 11th in January 
 
 ### Origins
 
-According to GameSpot's preview, Sierra bought subLOGIC, the creator of the original Flight Simulator, and its staff moved from Illinois to Eugene, Oregon, to join Dynamix. They brought no code, but they did bring "a huge geographical database 'massaged' from USGS maps".[^ref-2] The credits thank Randy Dersham and Jeffrey Tunnell "for welcoming subLOGIC staff to Dynamix".[^ref-28]
+Sierra bought subLOGIC, the creator of the original Flight Simulator, in November 1995, according to its own magazine *InterAction*.[^ref-45][^ref-2] *Next Generation* reported the purchase in February 1996, together with that of [[Papyrus Design Group|Papyrus]].[^ref-47] GameSpot's preview says the staff moved from Illinois to Eugene, Oregon, to join Dynamix. They brought no code, but they did bring "a huge geographical database 'massaged' from USGS maps".[^ref-2] The credits thank Randy Dersham and Jeffrey Tunnell "for welcoming subLOGIC staff to Dynamix".[^ref-28]
+
+Mark Pechnick, the head of subLOGIC, said Dynamix "provided the perfect graphics engine to allow us to focus on the sheer realism of flight. It was a match made in heaven."[^ref-48]
 
 "We wanted to combine Dynamix's proprietary 3-D tool set with the sharp minds and massive data of Sub-Logic," Bayless said. "Pro Pilot is not based on the old Sub-Logic technology."[^ref-2]
 
 ### Production
 
-MobyGames credits Neil Haldar as producer;[^ref-28] GameSpot's preview gives Bayless that title.[^ref-2] Sierra UK's website said the game's technology was "designed by Mark Peschnik, head of Sublogic";[^ref-34] MobyGames spells the director's name Mark R. Pechnick.[^ref-28] A contracted team wrote the Flight Companion handbook.[^ref-28]
+MobyGames and the credits in the German handbook name Neil Haldar as producer;[^ref-28][^ref-49] GameSpot's preview gives Bayless that title.[^ref-2] Sierra UK's website said the game's technology was "designed by Mark Peschnik, head of Sublogic";[^ref-34] the credits spell the director's name Mark R. Pechnick.[^ref-28][^ref-49] The German handbook credits Brian Gallardo with the game design.[^ref-49] A contracted team wrote the Flight Companion handbook.[^ref-28]
 
 Dynamix used 3D Studio for the urban landmarks and PhotoShop for the overlays. The preview promised 20 metropolitan areas and 2,500 airports, fewer than Dynamix claimed at launch.[^ref-2][^ref-4]
 
@@ -134,7 +143,7 @@ Dynamix used 3D Studio for the urban landmarks and PhotoShop for the overlays. T
 
 ### Known Technical Issues
 
-- **Bugs:** GameSpot said the game "shows definite signs of having been rushed to market for the holidays".[^ref-5] *PC Gamer* said it "shipped with more than 90 bugs, 34 of which were repaired" by the first patch.[^ref-25]
+- **Bugs:** GameSpot said the game "shows definite signs of having been rushed to market for the holidays".[^ref-5] *PC Gamer* said it "shipped with more than 90 bugs, 34 of which were repaired" by the first patch.[^ref-25] *PC Games* said a 6 MB patch fixed sound, nosewheel and braking faults, but not the missing collision detection.[^ref-43]
 - **No 3D acceleration:** the game "has no support for 3D cards".[^ref-5]
 - **Flight model:** it "goes haywire if you pull the nose up past 90 degrees", GameSpot warned.[^ref-5]
 - **Performance:** before the patch, GameSpot found the sim "slower on a Pentium II/266 than on a Pentium 166".[^ref-5]
@@ -149,7 +158,8 @@ GameSpot later wrote that "a series of patches eventually fixed the major flight
 | First patch | Within days of release[^ref-31] | *PC Gamer* calls it 1.01;[^ref-25] Sierra Help's archive has a 1.1 update[^ref-38] |
 | 1.2 | n/a | Games Domain reviewed a beta, which improved the flight model[^ref-31][^ref-38] |
 | 1.3a | n/a | Changes to the air traffic control interface; installs only over 1.2[^ref-38] |
-| German release | By September 1998 | About 99 DM; *PC Joker* said it reached German shops half a year late[^ref-29] |
+| German release | By August 1998 | About 90 to 99 DM;[^ref-40][^ref-29] *PC Player* put it over half a year after the U.S. release[^ref-42] |
+| French release | By September 1998 | French text and voices, with Europe on a bonus CD[^ref-41] |
 
 ## Legacy
 
@@ -177,6 +187,9 @@ The game was included in X:Treme Flight Pack (1998) and Gold Games 4 (1999).[^re
 **Download / Preservation**
 - [Internet Archive](https://archive.org/details/sierra-pro-pilot-98-the-complete-flight-simulator) - Disc images
 - [MyAbandonware](https://www.myabandonware.com/game/sierra-pro-pilot-98-the-complete-flight-simulator-gxy) - Game plus updates 1.1, 1.2 and 1.3a
+
+**Manuals & Extras**
+- [German handbook and quick-start guide](https://archive.org/details/propilot) - Internet Archive scans[^ref-49]
 
 ## See Also
 
@@ -213,3 +226,13 @@ The game was included in X:Treme Flight Pack (1998) and Gold Games 4 (1999).[^re
 [^ref-37]: [CombatSim.com – Pro Pilot: Review](https://www.combatsim.com/review.php?id=140) – David Lian, August 20, 1998; 58% overall, with category scores
 [^ref-38]: [Sierra Help – Pro Pilot updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/ProPilotUpdates.html) – descriptions of the 1.1, 1.2 and 1.3a updates
 [^ref-39]: [U.S. Copyright Office – registration TX0004726959](https://publicrecords.copyright.gov/detailed-record/voyager_15467393) – "Pro Pilot: the official strategy guide", Douglas Kiang, Prima Publishing; first published January 21, 1998
+[^ref-40]: [Power Play 8/98, pp. 80-81 (Internet Archive)](https://archive.org/details/powerplaymagazine-1998-08) – Thomas Ziebarth, "Flugschule der Extraklasse"; 80%, graphics 55%, sound 85%; German version, ca. 90 DM
+[^ref-41]: [Joystick no. 96, September 1998, p. 104 (Internet Archive)](https://archive.org/details/joystick096) – Bob Arctor; technique 70, design 60, interest 65; French version with a Europe CD
+[^ref-42]: [PC Player (Germany) 8/98, p. 136 (Internet Archive)](https://archive.org/details/PC-Player-German-Magazine-1998-08) – Martin Schnelle; four stars; extra Europe CD, Cessna 172R, ten European cities
+[^ref-43]: [PC Games (US), April 1998, pp. 53-54 (Internet Archive)](https://archive.org/details/pc-games-april-1998) – Marc Dultz; C+; collision detection, 6 MB patch
+[^ref-44]: [Game Revolution – Pro Pilot review (Wayback Machine)](https://web.archive.org/web/19980613213134/http://www.game-revolution.com:80/games/pc/propilot.htm) – Thomas Garcia, January 1998
+[^ref-45]: [InterAction, Fall 1997 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Fall_1997_1997_Sierra_On-Line_US) – Sierra Pro Pilot feature; subLOGIC "acquired in November 1995" and later blended with Dynamix
+[^ref-46]: [InterAction, Holiday 1997 (Internet Archive)](https://archive.org/details/033_interaction_volume_10_number_4_holiday_1997) – Sierra Pro Pilot advertisement: 29 cities, over 2,300 airports
+[^ref-47]: [Next Generation no. 14, February 1996 (Internet Archive)](https://archive.org/details/nextgen-issue-014) – "Sierra Acquires Papyrus, subLOGIC"
+[^ref-48]: [InterAction, Fall 1996 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Fall_1996_1996_Sierra_On-Line_US) – Mark Pechnick on working with Dynamix
+[^ref-49]: [Sierra Pro Pilot – German handbook, pp. 278-281 (Internet Archive)](https://archive.org/details/propilot) – credits: Mark R. Pechnick, Brian Gallardo, Neil Haldar
