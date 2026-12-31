@@ -1,47 +1,28 @@
 ---
 title: "Patch & Compatibility Guide"
 type: guide
-last_updated: "2026-12-26"
+last_updated: "2026-12-31"
 ---
 # Patch & Compatibility Guide
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
-This guide highlights essential fixes, installers, and configuration tips for running Sierra-era games on modern systems. Combine these with the [[Platform Guide]] and [[Buying Guide]] for best results.
+This guide highlights essential fixes, installers, and configuration tips for running Sierra-era games on modern systems. [[Playing Sierra Games Today]] gives step-by-step setups, the [[Platform Guide]] covers the original machines, and the [[Buying Guide]] lists where the games are sold.
 
 ## Essential Sources
 - [SierraHelp.com](https://sierrahelp.com/) – Community-made installers that set games up in DOSBox or ScummVM, plus official and third-party patch mirrors for a long list of Sierra releases.[^ref-18][^ref-20]
-- [ScummVM](https://www.scummvm.org/) – Preferred runtime for AGI/SCI games; includes fixes for original game bugs.[^ref-1][^ref-4]
-- [DOSBox Staging](https://www.dosbox-staging.org/) – Modern DOSBox fork with enhanced features for games not supported by ScummVM.[^ref-11]
-- [SpaceQuest.net](https://spacequest.net/) – *Space Quest* fansite with news, links and a message board.[^ref-48]
-- [QuestForMoreGlory.com (archived)](https://web.archive.org/web/20240322150642/http://www.questformoreglory.com/) – *Quest for Glory* game help, downloads, new installers, and 64-bit patches for *Quest for Glory V*.[^ref-29]
+- [ScummVM](https://www.scummvm.org/) – Runs Sierra's AGI and SCI adventures, with fixes for bugs in the original games.[^ref-1][^ref-4]
+- [DOSBox Staging](https://www.dosbox-staging.org/) – A DOSBox fork with built-in MT-32 and FluidSynth music, for DOS games ScummVM does not support.[^ref-11]
+- [SpaceQuest.net](https://spacequest.net/) – *Space Quest* tribute site with a news archive, links and a message board.[^ref-48]
+- [QuestForMoreGlory.com (archived)](https://web.archive.org/web/20240322150642/http://www.questformoreglory.com/) – Fan site, no longer online at its old address: *Quest for Glory* game help, downloads, new installers, and 64-bit patches for *Quest for Glory V*.[^ref-29]
 
 ## Steam Deck Compatibility
 
-The Steam Deck provides excellent compatibility for Sierra games through multiple methods:
+On the Steam Deck, ScummVM covers most Sierra adventures and DOSBox Staging covers the DOS games ScummVM does not support. Both are on Flathub, as `org.scummvm.ScummVM`[^ref-12] and `io.github.dosbox-staging`.[^ref-13] The steps for installing them and adding games are in [[Playing Sierra Games Today]].
 
-### ScummVM on Steam Deck
-The **recommended approach** for most Sierra adventure games. ScummVM is available through:
-- **Flathub** (Desktop Mode): `flatpak install flathub org.scummvm.ScummVM`[^ref-12]
-- **Discover Software Center**: Desktop Mode's app installer, which installs applications as Flatpaks[^ref-37]
-- **EmuDeck**: Includes ScummVM as part of its retro gaming suite[^ref-14]
-
-**Setup tips:**
-1. Install ScummVM in Desktop Mode, through Discover or a `flatpak` command[^ref-37][^ref-12]
-2. In ScummVM's Launcher, click **Add Game** and select the folder that holds the game's data files[^ref-38]
-3. To launch ScummVM from Gaming Mode, open the Steam client in Desktop Mode, click "add a game", then "add a Non-Steam game", and pick ScummVM from the list[^ref-37]
-4. ScummVM's **Keymaps** tab (Global Options) can assign actions to keyboard keys, mouse buttons or joystick buttons[^ref-39]
-5. For the Deck's 1280×800 screen,[^ref-17] ScummVM's **Stretch mode** setting (Graphics tab) controls how the game fills the screen; the OpenGL renderer offers "Fit to window" (its default) and "Fit to window (4:3)", among others[^ref-35]
-
-### DOSBox on Steam Deck
-For DOS-based Sierra games not supported by ScummVM (flight sims, strategy games):
-- **DOSBox Staging** – Available via Flathub (`io.github.dosbox-staging`)[^ref-13]
-- **RetroDECK** – Runs DOS games through RetroArch's DOSBox Pure core[^ref-15]
-
-### Proton/Wine for Windows Versions
-For Windows 95/98 Sierra titles:
-- Steam runs Windows games through Proton on the Deck
-- The `PROTON_USE_WINED3D=1` launch option, sometimes suggested for old games, only changes how Direct3D 9, 10 and 11 are handled,[^ref-16] so don't expect it to fix a Windows 95/98-era game
+- **All-in-one packages:** EmuDeck includes ScummVM,[^ref-14] and RetroDECK runs DOS games through RetroArch's DOSBox Pure core.[^ref-15]
+- **Screen size:** the Deck's display is 1280×800.[^ref-17] ScummVM's **Stretch mode** setting (Graphics tab) controls how a game fills it; with the OpenGL renderer the choices include "Fit to window" (the default) and "Fit to window (4:3)".[^ref-35]
+- **Windows games:** Windows 95/98 titles run through Proton, Steam's compatibility layer for Windows games.
 
 ### Sierra Game Compatibility Summary (Steam Deck)
 
@@ -54,13 +35,14 @@ For Windows 95/98 Sierra titles:
 
 ## ScummVM Version & Engine Support
 
-**Current stable version:** 2026.4.0, released October 2026, per the [downloads page](https://www.scummvm.org/downloads/)[^ref-7]
-- [Compatibility list](https://www.scummvm.org/compatibility/)
+**Current stable version:** 2026.4.0, dated October 10, 2026[^ref-4][^ref-7]
+- [Compatibility list for 2026.4.0](https://www.scummvm.org/compatibility/2026.4.0/)
+- [Compatibility list for the development version](https://www.scummvm.org/compatibility/)
 
 ### Sierra-Specific Engines
 ScummVM provides dedicated engines for Sierra games, with compatibility ratings of **Good** to **Excellent** on its compatibility list:[^ref-1]
 
-**AGI Engine** – Sierra's Adventure Game Interpreter (1984–1989; 14 games)[^ref-9] – all rated "Good" except *King's Quest II* ("Excellent"):[^ref-1]
+**AGI Engine** – Sierra's Adventure Game Interpreter (1984–1989; 14 games)[^ref-9][^ref-55] – all rated "Good" except *King's Quest II* ("Excellent"):[^ref-1]
 - *King's Quest I–IV*
 - *Space Quest I–II*
 - *Leisure Suit Larry 1* (original)
@@ -89,11 +71,15 @@ ScummVM provides dedicated engines for Sierra games, with compatibility ratings 
 - *Torin's Passage*
 - *Shivers 1*[^ref-1]
 
+Most of Sierra's other SCI games are on the list too. *Jones in the Fast Lane*, *Code-Name: Iceman*, both Dr. Brain SCI games, *Mixed-Up Fairy Tales*, *Slater & Charlie Go Camping* and *Hoyle* Volume 1 are "Excellent"; *RAMA* and *Hoyle Classic Games* are "Good".[^ref-1]
+
 **ADL Engine** – the *Hi-Res Adventure* series #0–#6 (*Mission Asteroid*, *Mystery House*, *The Wizard and the Princess*, *Cranston Manor*, *Ulysses and the Golden Fleece*, *Time Zone*, *The Dark Crystal*), all rated "Good"[^ref-1]
+
+**Gob Engine** – Coktel Vision's adventures, including *Gobliiins*, *Lost in Time*, *The Bizarre Adventures of Woodruff and the Schnibble* and *Urban Runner*, all rated "Excellent"[^ref-1]
 
 ### Recent ScummVM Releases
 
-Since 2026.1.0, ScummVM uses year-based version numbers and releases more often, roughly every three months: 2026.1.0 "Like a Version" (Jan 31), 2026.2.0 "Railmonicon" (Mar 28), 2026.3.0 "Carousels & Killer Whales" (Jun 20) and 2026.4.0 "Never-slop" (Oct 2026).[^ref-2][^ref-5][^ref-6][^ref-4]
+Since 2026.1.0, ScummVM uses year-based version numbers and releases more often, roughly every three months: 2026.1.0 "Like a Version" (Jan 31), 2026.2.0 "Railmonicon" (Mar 28), 2026.3.0 "Carousels & Killer Whales" (Jun 20) and 2026.4.0 "Never-slop" (Oct 10).[^ref-2][^ref-5][^ref-6][^ref-4]
 
 **Sierra-relevant additions:**
 - **Dynamix DGDS engine** — *Rise of the Dragon* added in 2.9.0 (Dec 2024); *Heart of China* and *The Adventures of Willy Beamish* added in 2026.1.0. All three are rated "Good".[^ref-3][^ref-4][^ref-1]
@@ -113,13 +99,13 @@ Since 2026.1.0, ScummVM uses year-based version numbers and releases more often,
 - Fixed SQ5 introduction comets not appearing on machines faster than a 386
 
 ### GOG Packaging
-GOG's own Sierra releases now use ScummVM in places. The *Police Quest Collection* (*Police Quest 1–4*) switched emulation from DOSBox to ScummVM and gained cloud saves in the 20 February 2026 changelog.[^ref-46] *Gabriel Knight: Sins of the Fathers* v2 (29 October 2026) added a Windows version running on ScummVM, booting in SVGA mode, alongside the DOS version on DOSBox, with a launcher to pick between the two.[^ref-47] See the [[Buying Guide]] for which stores sell which games.
+Many of GOG's Sierra releases run on ScummVM. Its pages say so for *King's Quest 1+2+3*[^ref-56] and *4+5+6*,[^ref-57] *Space Quest 1+2+3*[^ref-58] and *4+5+6*,[^ref-59] *Gabriel Knight 2*[^ref-60] and *Phantasmagoria*,[^ref-61] while the *Quest for Glory* collection still runs on DOSBox.[^ref-62] On 20 February 2026 the first *Space Quest* pack was updated to ScummVM 2026.1.0 and gained the VGA version of *Space Quest I*.[^ref-58] The *Police Quest Collection* (*Police Quest 1–4*) switched from DOSBox to ScummVM and gained cloud saves the same day.[^ref-46] *Gabriel Knight: Sins of the Fathers* v2 (29 October 2026) added a Windows version running on ScummVM, booting in SVGA mode, alongside the DOS version on DOSBox, with a launcher to pick between the two.[^ref-47] See the [[Buying Guide]] for which stores sell which games.
 
 ### Games NOT in ScummVM (Use DOSBox or Windows)
 These titles do not appear on ScummVM's compatibility list:[^ref-1]
-- *Quest for Glory V: Dragon Fire* (3D engine)
-- *Gabriel Knight 3* (3D engine)
-- *King's Quest: Mask of Eternity* (3D engine)
+- *Quest for Glory V: Dragon Fire*
+- *Gabriel Knight 3*
+- *King's Quest: Mask of Eternity*
 - *Shivers Two* (its game logic lives in native DLLs, not SCI scripts, so ScummVM detects it but marks it not implemented)[^ref-8]
 - All Dynamix flight/mech sims
 - *SWAT 2* and *SWAT 3* (*Police Quest: SWAT* is supported)
@@ -127,7 +113,7 @@ These titles do not appear on ScummVM's compatibility list:[^ref-1]
 
 ## DOSBox Staging
 
-**Current version:** DOSBox Staging 0.83.1 (Nov 14, 2026)[^ref-50]; check [dosbox-staging.org](https://www.dosbox-staging.org/) for the latest release[^ref-11]
+**Current version:** DOSBox Staging 0.83.1 (Nov 14, 2026)[^ref-50]
 - [Download page](https://www.dosbox-staging.org/download/)
 - Modern fork with built-in MIDI support[^ref-11]
 
@@ -140,18 +126,24 @@ These titles do not appear on ScummVM's compatibility list:[^ref-1]
 
 If a game runs too fast or too slow, see "Speed Problems" in [[Playing Sierra Games Today]].
 
-If you own the original discs or floppies, SierraHelp's installers can set a game up to start in DOSBox from a Windows shortcut. They do not include the games. They use standard DOSBox, and download it if it is missing.[^ref-18]
+If you own the original discs or floppies, SierraHelp's installers can set a game up to start in DOSBox from a Windows shortcut. They do not include Sierra's commercial games, and they download DOSBox if it is missing.[^ref-18]
 
 ## Windows 11 Compatibility
 
 ### Known Issues
 - **16-bit installers fail** – x64-based versions of Windows don't support 16-bit programs.[^ref-51] Use:
-  - [OTVDM (winevdm)](https://github.com/otya128/winevdm) – a 16-bit Windows emulator ported to 64-bit Windows, for running `SETUP.EXE`: download it, run its "install" shortcut (or right-click `install.inf` and select "Install"), and 16-bit programs will then run directly[^ref-24]
-  - SierraHelp's modern installers, if you own the original discs (they download and install DOSBox or ScummVM if needed)[^ref-18]
+  - [OTVDM (winevdm)](https://github.com/otya128/winevdm) – a 16-bit Windows emulator ported to 64-bit Windows, for running `SETUP.EXE`: download it, run its "install" shortcut (or right-click `install.inf` and select "Install"), and 16-bit programs will then run directly. Repeat the install if a Windows update resets the registry[^ref-24]
+  - SierraHelp's own installers, if you own the original discs[^ref-18]
 - **Antivirus false positives** – SierraHelp notes that some anti-virus programs may give a false positive for some of its installers, "particularly true of Avast, Norton and McAfee"[^ref-18]
 
 ### Windows 95/98 Titles on Windows 11
-- Use a current dgVoodoo2 release (v2.87.8 as of December 2026) for DirectDraw/Direct3D games[^ref-25]
+- Use a current dgVoodoo2 release (v2.87.8 as of December 2026) for DirectDraw/Direct3D games. It re-creates old graphics interfaces on Windows 7 and later[^ref-25]
+- SierraHelp has an installer for *King's Quest: Mask of Eternity* that works on 64-bit Windows and includes the official patch, and an experimental one for *Gabriel Knight 3* written for Windows XP and Vista. Both copy the whole game to the hard drive[^ref-18]
+
+### City-Builders
+Fan-made engines run two of [[Impressions Games]]' city-builders on current systems. All need the files from your own copy of the game.
+- *Caesar III*: **Julius** keeps the original rules and improves the interface;[^ref-63] **Augustus** builds on it with gameplay changes[^ref-64]
+- *Pharaoh*: **Akhenaten** is unfinished, but its authors say the early campaign missions play without major issues[^ref-65]
 
 ## macOS Compatibility (Sonoma/Sequoia/Tahoe/Golden Gate)
 
@@ -169,8 +161,8 @@ Apple Silicon Macs require specific approaches:
 
 **CrossOver** (v26.3.0, July 2026) – For Windows Sierra games
 - CrossOver 26 is based on Wine 11.0 and added UI updates for macOS Tahoe[^ref-26]
-- Based on Wine; runs Windows programs on macOS
-- Apple says Rosetta, which runs Intel apps on Apple Silicon, is available up to macOS 27; from macOS 28 it will work only for "certain older, unmaintained games".[^ref-52] Check CodeWeavers' site before moving to macOS 28
+- Runs Windows programs on macOS without Windows itself
+- Apple says Rosetta, which runs Intel apps on Apple Silicon, is available up to macOS 27; from macOS 28 it will work only for "certain older, unmaintained games".[^ref-52]
 - [CrossOver compatibility database](https://www.codeweavers.com/compatibility)
 
 **Boxer** – macOS-native DOSBox wrapper
@@ -180,7 +172,7 @@ Apple Silicon Macs require specific approaches:
 
 ### macOS-Specific Issues
 - **Gatekeeper**: In macOS 15 Sequoia and later, Control-click no longer overrides Gatekeeper for software that isn't signed correctly or notarized.[^ref-32] Try to open the app first, then open System Settings → Privacy & Security, scroll down and click **Open Anyway**.[^ref-33] On macOS 14 Sonoma and earlier, Control-click the app in the Finder and choose Open from the shortcut menu.[^ref-34]
-- **32-bit apps**: No longer work on macOS 10.15+ (use ScummVM/DOSBox instead of original Mac ports)[^ref-27]
+- **32-bit apps**: These no longer run on macOS 10.15 or later, including any 32-bit Mac port of a Sierra game; use ScummVM or DOSBox[^ref-27]
 
 ### Classic Mac Games (68k/PPC)
 For original Macintosh Sierra games:
@@ -198,20 +190,8 @@ For original Macintosh Sierra games:
 - *3-D Ultra* series – SierraHelp hosts the official updates (for example, *MiniGolf* 1.1 and *Pinball: Thrillride* 1.01).[^ref-36]
 
 ## Windows 95/98 Releases
-- Many Win95 titles rely on 16-bit installers; use SierraHelp or *OTVDM* (a 16-bit Windows emulator) to run setup programs.[^ref-24]
+- Many Windows 95 titles have 16-bit installers; see [[#Known Issues]] above.
 - SierraHelp hosts the official updates for *Phantasmagoria: A Puzzle of Flesh* (including DOS support and a sound-driver update), *Lighthouse* (2.0/2.0a patches), *Torin's Passage* and *SWAT 3*.[^ref-21][^ref-23][^ref-22][^ref-20]
-
-## Fan Remakes & Spiritual Successors
-- *SpaceVenture* (released December 2025) updates roll out through Steam and itch.io; watch the Guys from Andromeda site for news.[^ref-30]
-
-## External References
-- [ScummVM Downloads](https://www.scummvm.org/downloads/) – Official builds for all platforms
-- [ScummVM Compatibility](https://www.scummvm.org/compatibility/) – Full game support list with ratings
-- [DOSBox Staging](https://www.dosbox-staging.org/) – Modern DOSBox fork
-- [SierraHelp.com](https://sierrahelp.com/) – Community patches and installers
-- [CrossOver](https://www.codeweavers.com/crossover) – Wine-based Windows compatibility layer for macOS/Linux
-- [dgVoodoo2](http://dege.freeweb.hu/dgVoodoo2/) – DirectX wrapper for older Windows games
-- [OTVDM (winevdm)](https://github.com/otya128/winevdm) – 16-bit Windows app compatibility layer
 
 ## References
 
@@ -220,7 +200,7 @@ For original Macintosh Sierra games:
 [^ref-3]: [ScummVM – 2.9.0 release news (Dec 22, 2024)](https://www.scummvm.org/news/20241222/) – Rise of the Dragon newly supported
 [^ref-4]: [ScummVM – NEWS.md](https://github.com/scummvm/scummvm/blob/master/NEWS.md) – release dates for 2.9.0, 2.9.1, 2026.1.0–2026.4.0; 2026.1.0 "Added support for The Adventures of Willy Beamish… Heart of China"; 2026.1.0 SCI fixes ("Fixed PHANT1 losing save files", "Fixed PQ2 phone when dialing wrong numbers", "Fixed script bugs in ECO1, LSL6, PEPPER") and AGI/ADL "Added Text-to-Speech support"; 2.9.1 SCI fixes
 [^ref-5]: [ScummVM – 2026.2.0 "Railmonicon" (Mar 28, 2026)](https://www.scummvm.org/news/20260328/) – "Three months have passed since the last release… with our new release approach"
-[^ref-6]: [ScummVM – 2026.4.0 "Never-slop" (Oct 2026)](https://www.scummvm.org/news/20261011/) – latest release at time of writing; "we continue to follow our new release cadence"
+[^ref-6]: [ScummVM – 2026.4.0 "Never-slop" (Oct 2026)](https://www.scummvm.org/news/20261011/) – release announcement, October 11, 2026; "we continue to follow our new release cadence"
 [^ref-7]: [ScummVM – Downloads](https://www.scummvm.org/downloads/) – "The latest STABLE release of ScummVM is 2026.4.0"; "macOS 10.13+ for Intel and Apple Silicon"; Flatpak package on flathub.org; daily builds
 [^ref-8]: [ScummVM source – engines/sci/detection_tables.h](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) – "Shivers 2 doesn't contain SCI scripts… classifies Shivers 2 as 'not SCI'"; marked GAME_NOT_IMPLEMENTED
 [^ref-9]: [Wikipedia – Adventure Game Interpreter](https://en.wikipedia.org/wiki/Adventure_Game_Interpreter) – used "in 14 of their games between 1984 and 1989"
@@ -230,7 +210,6 @@ For original Macintosh Sierra games:
 [^ref-13]: [Flathub – DOSBox Staging](https://flathub.org/apps/io.github.dosbox-staging) – Flatpak ID io.github.dosbox-staging
 [^ref-14]: [EmuDeck – Supported emulators (SteamOS)](https://emudeck.github.io/emulators/steamos/supported-emulators/) – ScummVM listed
 [^ref-15]: [RetroDECK Wiki – RetroArch general guide](https://retrodeck.readthedocs.io/en/latest/wiki_multi_emulator_guides/retroarch/retroarch-guide/) – DOS system mapped to the DOSBox Pure core
-[^ref-16]: [Valve – Proton README](https://github.com/ValveSoftware/Proton/blob/proton_10.0/README.md) – PROTON_USE_WINED3D: "Use OpenGL-based wined3d instead of Vulkan-based DXVK for d3d11, d3d10, and d3d9"
 [^ref-17]: [Steam Deck – Tech specs](https://www.steamdeck.com/en/tech) – display 1280 x 800
 [^ref-18]: [SierraHelp – New Sierra Installers](https://sierrahelp.com/Patches-Updates/NewSierraInstallers.html) – installers set games up in DOSBox from a Windows shortcut; download DOSBox if missing; check online for current DOSBox/ScummVM; antivirus false positives noted
 [^ref-19]: [SierraHelp – New Timer Bug Updates](https://sierrahelp.com/Patches-Updates/NewTimerBugUpdates.html) – "fan made patches that fix these bugs, most notably from NewRisingSun"
@@ -244,16 +223,12 @@ For original Macintosh Sierra games:
 [^ref-27]: [Apple Support – 32-bit app compatibility with macOS](https://support.apple.com/en-us/103076) – "Starting with macOS Catalina 10.15, 32-bit apps are no longer compatible with macOS"
 [^ref-28]: [MaddTheSane/Boxer – Releases](https://github.com/MaddTheSane/Boxer/releases) – "This is a beta release that adds Apple Silicon support" (AS-beta-4.1, Apr 2022)
 [^ref-29]: [QuestForMoreGlory.com – news box (archived Mar 22, 2024)](https://web.archive.org/web/20240322150642if_/http://www.questformoreglory.com/sections/menu-textbox7.html) – "Collector's New Quest for Glory Installers… Quest for Glory V Patches x64-bit… Our Downloads Section… Our Game Help Section"
-[^ref-30]: [Steam – SpaceVenture](https://store.steampowered.com/app/1374960/) – released Dec 23, 2025, developer Guys from Andromeda; also on [itch.io](https://guysfromandromeda.itch.io/spaceventure)
 [^ref-31]: [alinebee/Boxer – GitHub](https://github.com/alinebee/Boxer) – original Boxer repository; [commit history](https://github.com/alinebee/Boxer/commits/64bit/master): last commit Aug 7, 2019 on the 64bit/master branch (master's last commit is Mar 18, 2017)
 [^ref-32]: [Apple Developer – Updates to runtime protection in macOS Sequoia (Aug 6, 2024)](https://developer.apple.com/news/?id=saqachfa) – "In macOS Sequoia, users will no longer be able to Control-click to override Gatekeeper… They'll need to visit System Settings > Privacy & Security"
 [^ref-33]: [Apple Support – Safely open apps on your Mac](https://support.apple.com/en-us/102445) – "After you've tried to open the app… Open System Settings. Click Privacy & Security, scroll down, and click the Open Anyway button"
 [^ref-34]: [Apple – macOS Sonoma User Guide: Open a Mac app from an unidentified developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/14.0/mac/14.0) – "Control-click the app icon, then choose Open from the shortcut menu"; the macOS Ventura 13 edition gives the same steps
 [^ref-35]: [ScummVM Documentation – Graphics settings](https://docs.scummvm.org/en/latest/settings/graphics.html) – "Stretch mode: Changes the way the game is displayed in relation to the window or screen size"; [ScummVM source – opengl-graphics.cpp](https://github.com/scummvm/scummvm/blob/master/backends/graphics/opengl/opengl-graphics.cpp): modes "Center", "Pixel-perfect scaling", "Even pixels scaling", "Fit to window", "Stretch to window", "Fit to window (4:3)"; default STRETCH_FIT
 [^ref-36]: [SierraHelp – 3-D Ultra Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html) – MGPAT11 "will officially update 3-D Ultra Minigolf, v1.0 to version 1.1"; Pinball: Thrillride 1.00 to 1.01 update
-[^ref-37]: [Steam Support – Steam Deck and Steam Machine Desktop: FAQ](https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C) – "You can use the Discover Software Center (on the taskbar) to install apps… using flatpak"; "click the 'add a game' button… click 'add a Non-Steam game'"
-[^ref-38]: [ScummVM Documentation – Adding and playing a game](https://docs.scummvm.org/en/latest/use_scummvm/add_play_games.html) – "In the Launcher window, click Add Game… locate the folder containing the game data files"
-[^ref-39]: [ScummVM Documentation – Keymaps](https://docs.scummvm.org/en/latest/settings/keymaps.html) – "Use the Keymaps tab to assign actions to keyboard keys or shortcuts, or to mouse or joystick buttons"
 [^ref-40]: [SierraHelp – Earthsiege/Starsiege/Tribes Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetaltechUpdates.html) – "Starsiege Windows 2000 Update… fixes problems with the Starsiege install on Windows 2000 machines"
 [^ref-41]: [SierraHelp – Aces Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/AcesSeriesUpdates.html) – Aces over Europe update "also includes new joystick drivers which should help joystick control on faster systems"
 [^ref-42]: [SierraHelp – Red Baron Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/RedBaronSeriesUpdates.html) – Red Baron patch "Improves joystick response in Red Baron (VGA version only!) on faster systems"
@@ -266,6 +241,9 @@ For original Macintosh Sierra games:
 [^ref-49]: [9to5Mac – Apple confirms macOS 27 Golden Gate launch date: September 14 (Sep 9, 2026)](https://9to5mac.com/2026/09/09/apple-confirms-macos-27-golden-gate-launch-date-september-14/) – macOS 27 Golden Gate "will launch on September 14"
 [^ref-50]: [DOSBox Staging – GitHub releases](https://github.com/dosbox-staging/dosbox-staging/releases) – v0.83.1 marked "Latest", published 2026-11-14 (v0.83.0 was 2026-08-27)
 [^ref-51]: [Microsoft Learn – 64-bit versions of Windows don't support 16-bit components, 16-bit processes, or 16-bit applications](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/x64-windows-not-support-16-bit-programs) – "The x64-based versions of Windows don't support 16-bit programs, 16-bit processes, or 16-bit components."
+[^ref-52]: [Apple Support – Using Intel-based apps on a Mac with Apple silicon](https://support.apple.com/en-us/102527) – Rosetta "is available for any Mac with Apple silicon using macOS 27 or earlier"; limited from macOS 28
+[^ref-53]: [alinebee/Boxer – README](https://github.com/alinebee/Boxer) – "Boxer currently does not compile for 64-bit because DOSBox is not fully 64-bit compatible"
+[^ref-54]: [alinebee/Boxer – Releases](https://github.com/alinebee/Boxer/releases) – v1.4.0, February 16, 2016
 
 ## See Also
 - [[ScummVM]]
@@ -275,6 +253,14 @@ For original Macintosh Sierra games:
 - [[Playing Sierra Games Today]]
 - [[Platform Guide]]
 - [[Engine Index]]
-[^ref-52]: [Apple Support – Using Intel-based apps on a Mac with Apple silicon](https://support.apple.com/en-us/102527) – Rosetta "is available for any Mac with Apple silicon using macOS 27 or earlier"; limited from macOS 28
-[^ref-53]: [alinebee/Boxer – README](https://github.com/alinebee/Boxer) – "Boxer currently does not compile for 64-bit because DOSBox is not fully 64-bit compatible"
-[^ref-54]: [alinebee/Boxer – Releases](https://github.com/alinebee/Boxer/releases) – v1.4.0, February 16, 2016
+[^ref-55]: [ScummVM Wiki – AGI](https://wiki.scummvm.org/index.php/AGI) – lists the 14 games, *King's Quest* (1984) to *Manhunter 2* (1989)
+[^ref-56]: [GOG.com – King's Quest 1+2+3](https://www.gog.com/en/game/kings_quest_1_2_3) – "This game is powered by ScummVM"
+[^ref-57]: [GOG.com – King's Quest 4+5+6](https://www.gog.com/en/game/kings_quest_4_5_6) – "This game is powered by ScummVM"
+[^ref-58]: [GOG.com – Space Quest 1+2+3](https://www.gog.com/en/game/space_quest_1_2_3) – "This game is powered by ScummVM"; changelog (20 February 2026): "Updated ScummVM to version 2026.1.0. Space Quest 1: Added VGA version of the game"
+[^ref-59]: [GOG.com – Space Quest 4+5+6](https://www.gog.com/en/game/space_quest_4_5_6) – "This game is powered by ScummVM"
+[^ref-60]: [GOG.com – Gabriel Knight 2: The Beast Within](https://www.gog.com/en/game/gabriel_knight_2_the_beast_within) – "This game is powered by ScummVM"
+[^ref-61]: [GOG.com – Phantasmagoria](https://www.gog.com/en/game/phantasmagoria) – "This game is powered by ScummVM"
+[^ref-62]: [GOG.com – Quest for Glory](https://www.gog.com/en/game/quest_for_glory) – "This game is powered by DOSBox"
+[^ref-63]: [Julius – GitHub](https://github.com/bvschaik/julius) – "open-source version of Caesar 3, with the same logic as the original, but with some UI enhancements"; "will not run without the original Caesar 3 files"
+[^ref-64]: [Augustus – GitHub](https://github.com/Keriew/augustus) – "requires the original assets (graphics, sounds, etc) from Caesar 3 to run"
+[^ref-65]: [Akhenaten – GitHub](https://github.com/dalerank/Akhenaten) – "Status: work in progress. The early campaign missions play without major issues"; "You need the original game data"
