@@ -1,11 +1,11 @@
 ---
 title: "Fan Remake Projects"
 type: guide
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 ---
 # Fan Remake Projects
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 This guide covers fan-made remakes of Sierra's adventure games, the teams behind them, and related projects by former Sierra designers. The fan remakes are free; the commercial games listed alongside them are not.
 
@@ -341,5 +341,5 @@ What the teams have said about permission from the rights holders:
 [^ref-57]: [Phoenix Online Studios blog – To Our Fans (Katie Hallahan, June 26, 2010)](https://www.postudios.com/blog/to-our-fans/) — "the C&D has been officially rescinded"
 [^ref-58]: [AGS Forums – King's Quest IV Retold (VGA + Talkie), version 4.1 post (Jorge Pecador, November 21, 2026)](https://www.adventuregamestudio.co.uk/forums/completed-game-announcements/kings-quest-iv-retold-vga-talkie-new-version/20/) — "The version 4.1 is out!"; "It is probably the last update"
 [^ref-59]: [Multiplayer.it – Gabriel Knight 4 è un progetto già avviato dall'autrice Jane Jensen (December 7, 2025)](https://multiplayer.it/notizie/gabriel-knight-4-e-un-progetto-gia-avviato-dallautrice-jane-jensen-che-spera-di-poterlo-concludere.html) — title "Five Hearts", Salzburg setting
-[^ref-60]: [ScummVM Wiki – AGS games](https://wiki.scummvm.org/index.php?title=AGS/Games) — test results for individual AGS games
+[^ref-60]: ScummVM Wiki, "AGS/Games" compatibility table — test results for individual AGS games
 [^ref-61]: [The School for Heroes – Trial by Fire Reborn (August 2008; Wayback)](https://web.archive.org/web/20100203064114/http://www.theschoolforheroes.com/questlog/trial-by-fire-reborn/) — "a limited license from Sierra allowing them to distribute the game with its original name and characters as long as they give it away free"
