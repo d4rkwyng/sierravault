@@ -1,11 +1,11 @@
 ---
 title: "Collections & Anthologies Guide"
 type: guide
-last_updated: "2026-12-09"
+last_updated: "2026-12-31"
 ---
 # Collections & Anthologies Guide
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 This guide tracks official collections, anthology boxes, and modern digital bundles that gather multiple Sierra (or Sierra-adjacent) games into one release. Contents are taken from each product's MobyGames record or store page. Use it to see which packages include a full series and which versions are shipped.
 
@@ -39,7 +39,7 @@ This guide tracks official collections, anthology boxes, and modern digital bund
 - **Aces: The Complete Collector's Edition (1995)** – Dynamix's *A-10 Tank Killer*, *Aces of the Pacific*, *Aces Over Europe* and *Red Baron* on one CD-ROM, plus *The Aviation Pioneers 1903–1939* documentary program.[^ref-15]
 - **Aces: Collection Series (1997)** – Two CDs and six games: *A-10 Tank Killer* v1.5, *Command: Aces of the Deep*, *Aces of the Pacific* with its *WWII: 1946* expansion, *Aces Over Europe*, *Red Baron* with *Mission Builder*, and *Silent Thunder*.[^ref-16]
 - **Inca I & II: Collector's Edition (1995)** – *Inca* and *Inca II: Nations of Immortality*, plus a soundtrack disc.[^ref-19]
-- **Front Page Sports: All Pro Collection – Collection Series (1997)** – *FPS: Baseball Pro '96*, *FPS: Football Pro '97*, *FPS: Golf*, *Trophy Bass* and *You Don't Know Jack: Sports*.[^ref-20]
+- **Front Page Sports: All Pro Collection – Collection Series (1997)** – *FPS: Baseball Pro '96*, *FPS: Football Pro '97*, *Trophy Bass*, *You Don't Know Jack: Sports* and *FPS: Golf*,[^ref-20] the last as a three-hole demo, according to Sierra's magazine.[^ref-44]
 - **3-D Ultra Pinball (Collector's Edition) (1998)** – *3-D Ultra Pinball*, *Creep Night* and *The Lost Continent*, plus a VHS copy of *The History of Pinball*.[^ref-17]
 - **3-D Ultra Pinball Pack (1999)** – *3-D Ultra Pinball* and *Creep Night*, with a demo of *The Lost Continent*.[^ref-18]
 - **[[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball: Power!]] (1999)** – Windows/Mac compilation listed by MobyGames as *3-D Ultra Pinball*, *Creep Night*, *The Lost Continent* and *Turbo Racing* (the NASCAR Pinball game, in the European edition only; the North American edition instead carried *The Incredible Machine 3.0*), plus a three-hole demo of *3-D Ultra Minigolf*.[^ref-35][^ref-43]
@@ -127,3 +127,4 @@ Use this guide alongside the [[Site Index]] and [[Platform Guide]] to decide whi
 [^ref-41]: [Steam – Hoyle Official Card Games](https://store.steampowered.com/app/397420/) – Nov 18, 2015, Viva Media; "Hoyle Official Card Games includes all of your favorite authentic card games!"
 [^ref-42]: [Steam – Hoyle Official Casino Games](https://store.steampowered.com/app/532950/) – Oct 14, 2016, Encore; "Hoyle Official Casino Games Collection"
 [^ref-43]: [Sierra Chest – 3-D Ultra Pinball Power](https://sierrachest.com/index.php?a=games&id=105&fld=general) – US vs EU edition contents, as cited on [[1999 - 3-D Ultra Pinball - Power]]
+[^ref-44]: [InterAction Magazine, Fall 1997 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Fall_1997_1997_Sierra_On-Line_US) – All Pro Collection: "a three-hole demo of FPS: Golf"
