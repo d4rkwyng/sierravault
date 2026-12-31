@@ -1,11 +1,11 @@
 ---
 title: "Projects in Progress"
 type: guide
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 ---
 # Projects in Progress
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 Sierra-affiliated games currently in development or recently updated. Statuses checked December 29, 2026 (AGD Interactive: December 22).
 
@@ -69,7 +69,7 @@ Sierra-affiliated games currently in development or recently updated. Statuses c
 - **Series:** New 3D version of [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]]
 - **Team:** Guillotine Games (publisher MMMera, Inc.)
 - **Status:** Demo available on Steam, full game planned for May 5, 2027, as of Dec 29, 2026 ([Steam](https://store.steampowered.com/app/3108560/Mystery_House/)).
-- **Latest:** (Nov 17, 2026) The studio announced the game's Steam release plans together with the new Space Quest ([Guillotine Games press page](https://www.guillotine.tv/press)). Steam describes it as "a first- and third-person horror revival of Roberta Williams' 1980 classic."
+- **Latest:** (Nov 17, 2026) The studio presented the game together with the new Space Quest in a [press release](https://www.guillotine.tv/press-space-quest-mystery-house-steam), planned for Steam in 2027. Its [press page](https://www.guillotine.tv/press) lists an earlier announcement dated May 5, 2025. Steam describes it as "a first- and third-person horror revival of Roberta Williams' 1980 classic."
 
 ---
 
