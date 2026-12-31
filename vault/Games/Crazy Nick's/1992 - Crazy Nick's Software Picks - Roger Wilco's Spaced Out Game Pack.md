@@ -10,7 +10,7 @@ series: Crazy Nick's Software Picks, Space Quest
 engine: SCI1.1
 protagonist: Roger Wilco
 sierra_lineage: Core Sierra
-last_updated: '2026-12-14'
+last_updated: '2026-12-31'
 description: 'Crazy Nick''s Software Picks: Roger Wilco''s Spaced Out Game Pack is
   a budget-priced mini-game compilation released by Sierra On-Line in 1992 as part
   of the Crazy Nick''s Software Picks series, collecting three arcade mini-games from
@@ -19,13 +19,13 @@ tags: [1990s, crazy-nick-s-software-picks-space-quest, sci, sierra]
 ---
 # Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack is a budget-priced mini-game compilation released by [[Sierra On-Line]] in 1992 as part of the Crazy Nick's Software Picks series[^ref-1][^ref-16]. It collects three arcade-style mini-games from the Space Quest adventure series, featuring Roger Wilco[^ref-1]. It was one of five Crazy Nick's titles, alongside packs built around King Graham, Leisure Suit Larry, Laura Bow and Robin Hood[^ref-3][^ref-18].
+Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack is a budget collection of three arcade games, released by [[Sierra On-Line]] in 1992[^ref-1][^ref-16]. All three were lifted from the Space Quest adventures. Ms. Astro Chicken and Monolith Burger come from [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV: Roger Wilco and the Time Rippers]], and Sand Skimmer comes from the VGA remake of the first [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest]][^ref-16][^ref-21].
 
-Sierra's InterAction magazine announced the line in its Summer 1992 issue as low-priced VGA games made of "favorite arcade and strategy sequences extracted from best-selling Sierra games," sold in blister packs[^ref-18]. Two of the pack's games, Ms. Astro Chicken and Monolith Burger, come from [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV: Roger Wilco and the Time Rippers]], and the third, Sand Skimmer, comes from the VGA remake of the original [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest]][^ref-16][^ref-21].
+The pack sold for $9.95[^ref-28]. It was one of five Crazy Nick's titles that Sierra launched together, each built around a familiar character[^ref-18]. *Computer Gaming World* judged it to be "for the truly masochistic"[^ref-28].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
@@ -40,35 +40,31 @@ Sierra's InterAction magazine announced the line in its Summer 1992 issue as low
 
 ## Story Summary
 
-The compilation has no overarching storyline. It offers three separate mini-games that the player picks from a main menu[^ref-21].
-
-In Ms. Astro Chicken, the player flies a chicken that must avoid being shot down by a farmer or eaten by a dog, while watching out for a flying weasel[^ref-16]. In Monolith Burger, the player assembles burgers on a conveyor belt at the Space Quest series' fast-food chain[^ref-16][^ref-20]. In Sand Skimmer, the player steers a skimmer across the desert of planet Kerona toward Ulence Flats[^ref-1][^ref-16].
-
-The arcade games tie into the wider Space Quest universe. Ms. Astro Chicken is presented as the mate of the original Astro Chicken[^ref-19], whose arcade game first appeared in [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]][^ref-23]. Monolith Burger is the series' ubiquitous fast-food franchise[^ref-20].
+There is no story, only three games to pick from a menu[^ref-21]. They keep their Space Quest settings. Ms. Astro Chicken is presented as the mate of Astro Chicken[^ref-19], the star of an arcade game inside [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]][^ref-23]. Monolith Burger is the series' fast-food chain[^ref-20], and Sand Skimmer crosses the desert planet Kerona to the town of Ulence Flats[^ref-1][^ref-16].
 
 ## Gameplay
 
-### Interface and Controls
+The main menu also has an "About Games" button, which shows instructions and credits[^ref-21]. Every game can be played with the mouse or the keyboard[^ref-21]. ScummVM's developers list the pack among the Sierra titles with no way to save[^ref-34].
 
-A main menu lets the player choose a game. An "About Games" button shows instructions, information on other Crazy Nick's and Sierra titles, and the credits, and "Quit Games" exits[^ref-21]. Unlike some other Crazy Nick's compilations, this pack has no menu bar or options screen[^ref-21]. All three games can be played with a mouse or the keyboard. Ms. Astro Chicken and Monolith Burger use the arrow keys plus Enter/Return, while Sand Skimmer uses only the left and right arrow keys; the walkthrough's instructions for each game give F9 as the quit key[^ref-21].
+- **Ms. Astro Chicken: Flight of the Pullet:** The player flies a chicken and drops eggs on the farmer and the dog, while avoiding a flying weasel. Eggs run out and are replaced by eating corn. A score of 300 or more completes the game[^ref-16][^ref-21].
+- **Monolith Burger:** Patties move along a conveyor belt. The player adds the condiments, in any order, and puts the bun on last. Unfinished burgers are zapped, and too many of them get the player fired[^ref-16][^ref-21].
+- **Sand Skimmer:** The player steers a hovering skimmer around rocks. Small ones add to a damage meter, and large ones "cut you NO slack!"[^ref-21] Pressing the same arrow key twice stops the skimmer's drift[^ref-21].
 
-MobyGames lists the pack's perspectives as side view, top-down and behind view[^ref-1].
+## Reception
 
-### Structure and Progression
+### Contemporary Reviews
 
-The compilation offers three standalone mini-games without interconnected progression:
+The magazines gave the pack short notices, not full reviews.
 
-- **Ms. Astro Chicken: Flight of the Pullet:** The player flies the chicken overhead and drops eggs on the farmer and the dog. The egg supply is limited and is refilled by eating corn. Scoring 300 or more points completes the game[^ref-16][^ref-21]. The in-game title is credited to the fictional "ScumSoft"[^ref-8]
-- **Monolith Burger:** The player puts all the condiments on a patty as it moves down the conveyor belt, then a bun on top at the end. Condiments can go on "in any order", but the bun must go on last. Incomplete burgers are zapped by the Master Burger 2000, and too many rejects get the player fired[^ref-16][^ref-21]
-- **Sand Skimmer:** The player steers the skimmer across the sand toward Ulence Flats, avoiding obstacles. Small rocks cause damage, which a damage meter tracks, and large rocks "cut you NO slack!"[^ref-16][^ref-21]
+*Computer Gaming World*'s "Taking A Peek" column of October 1992 gave it an entry of its own: "If you didn't have enough quarters to play Ms. Astro Chicken in Space Quest IV, if you didn't get enough quality time with the Monolith Burger assembly machine, or if you just didn't get to see the gory death screen enough times in the sand skimmer sequence, then Sierra opens up this little space portal of opportunity to give expression to unsatisfied drives. Cut and pasted out of the Space Quest game, this package is for the truly masochistic"[^ref-28].
 
-### Puzzles and Mechanics
+A month earlier the magazine had surveyed budget software. It said the Crazy Nick's packs held "two or three games of varying quality", and gave no verdict on this one[^ref-27].
 
-In Ms. Astro Chicken, the player has to manage a limited egg supply and refill it with corn while using the eggs against ground enemies[^ref-21]. Super Adventures in Gaming's guest reviewer found the chicken extremely slow: "I played this for ten minutes; that is how slow she moves"[^ref-8].
+*PC Games* and *Game Players PC Entertainment* listed the pack in news items about the new line[^ref-29][^ref-30].
 
-In Monolith Burger, the same reviewer noted the condiment sequence is shown once and "you don't get told it again in game." The reviewer found it "isn't particularly difficult to make a burger" and that "it doesn't seem like the belt gets any faster when you make them"[^ref-8].
+### Modern Assessment
 
-In Sand Skimmer, the player positions the skimmer by mouse or with the left and right arrow keys, and pressing the same key again stops the drift[^ref-21].
+A guest reviewer on the blog Super Adventures in Gaming tried the pack in 2011 and complained of slow movement and poor controls: "If the games responded to your controls in a timely manner, they might have been entertaining for a minute or two. As they stand, they're a horrible, horrible mess and a complete waste of time"[^ref-8].
 
 ## Reception
 
@@ -105,13 +101,13 @@ User comments on MyAbandonware are more fond. One commenter called it "An absolu
 
 ### Origins
 
-InterAction's Summer 1992 News Notes announced that "Crazy Nick... has launched his own line of games." Nick's Picks were to be "a line of low-priced (but high-quality) VGA games" that would start appearing in stores "in May or June"[^ref-18]. The first five were "favorite arcade and strategy sequences extracted from best-selling Sierra games and featuring Sierra characters as opponents," each on a single disk[^ref-18]. The magazine described this pack as "Featuring Skimmer Ride, Monolith Burger Maker, and the ever-popular Ms. Astro Chicken"[^ref-18].
+"Crazy Nick" was the bargain salesman who fronted special offers in Sierra's customer magazine, *InterAction*[^ref-32]. In Summer 1992 the magazine announced that Nick had "launched his own line of games": low-priced VGA titles made of "favorite arcade and strategy sequences extracted from best-selling Sierra games", due in stores "in May or June"[^ref-18].
 
-The source games' comic tone goes back to Space Quest's origins. Series co-creator Scott Murphy recalled: "Sierra was in a mindset where everything was medieval and it was all fairly serious. I wanted to do a game that was more fun"[^ref-10].
+The magazine called this pack's games "Skimmer Ride, Monolith Burger Maker, and the ever-popular Ms. Astro Chicken"[^ref-18]. *Computer Gaming World* printed the name Sand Skimmer[^ref-27].
 
 ### Production
 
-The pack was developed by Sierra On-Line and directed by Bill Davis[^ref-2][^ref-24]. It reuses mini-games from Space Quest IV and the Space Quest I VGA remake[^ref-16]. Its music also comes from those games[^ref-22].
+Bill Davis directed the pack[^ref-2][^ref-24]. The music was reused along with the games: the menu theme and the tunes for Ms. Astro Chicken and Monolith Burger are from Space Quest IV, and the Sand Skimmer tune is from the Space Quest I remake[^ref-22].
 
 **Development Credits:**[^ref-2][^ref-24]
 - **Director:** Bill Davis
@@ -121,98 +117,36 @@ The pack was developed by Sierra On-Line and directed by Bill Davis[^ref-2][^ref
 - **Quality Assurance:** Michael Brosius
 - **Special Thanks:** Randy MacNeill
 
-### Technical Achievements
+### Release
 
-The pack runs on Sierra's SCI1.1 interpreter[^ref-6]. InterAction said all five Crazy Nick's collections "feature VGA graphics and major sound card support"[^ref-18].
-
-ScummVM's SCI engine has a detection entry for the pack (game ID `cnick-sq`)[^ref-17].
+The exact day is uncertain. The Sierra Chest gives June 5, 1992[^ref-21], while Sierra's own trademark application says the Crazy Nick's name was first used on June 8[^ref-33]. The price, $9.95, was printed on the package as marked down from $14.95, though *Computer Gaming World* knew of "no copies released at the higher price"[^ref-27].
 
 ### Technical Specifications
 
-**MS-DOS Version:**
 - **Engine:** SCI1.1[^ref-6]
-- **Media:** One 3.5" low-density floppy disk in a blister card[^ref-16][^ref-25][^ref-29]
-- **Graphics:** EGA and VGA[^ref-27][^ref-29]; Sierra's announcement mentioned only VGA[^ref-18]
-- **Minimum system:** 286 processor, 640K of RAM[^ref-29]
-- **Price:** $9.95, printed on the package as marked down from $14.95[^ref-27][^ref-28]
-- **Audio:** Sierra promoted "major sound card support"[^ref-18]. The 2011 reviewer could not get the game off PC speaker music[^ref-8]. A 2025 MyAbandonware commenter said that site's download is not configured for Sound Blaster music[^ref-4]
-- **Data files (ScummVM detection):** resource.map (879 bytes), resource.001 (364,921 bytes)[^ref-17]
-- **MyAbandonware download:** 442 KB (the size of the site's download, not of the installed game)[^ref-4]
+- **Media:** One low-density 3.5" floppy disk, sold in a blister card[^ref-29][^ref-25]
+- **Minimum System:** 286 processor, 640K of memory[^ref-29]
+- **Graphics:** EGA or VGA[^ref-27][^ref-29]
+- **Audio:** "Major sound card support", according to Sierra[^ref-18]
 
-MyAbandonware's browser-play page lists the executables PLAY.BAT, PLAY2.EXE and SCIDHUV.EXE[^ref-11].
-
-### Cut Content
-
-No documented cut content exists for this compilation. The games were taken from existing Space Quest titles rather than made as original content[^ref-16].
-
-### Version History
-
-| Version | Date | Platform | Notes |
-|---------|------|----------|-------|
-| Original | June 5, 1992 | IBM PC | First release per The Sierra Chest[^ref-21]. InterAction expected it in stores in May or June 1992[^ref-18] |
-
-No version number has been documented. MyAbandonware lists the year as 1993[^ref-4], but this conflicts with Sierra's own Summer 1992 announcement[^ref-18].
-
-**SCI Interpreter Version:**[^ref-6]
-
-| Game Version | Interpreter | Type | Notes |
-|--------------|-------------|------|-------|
-| Original | SCI1.1 | SCI1.1 | Only known release |
-
-### Technical Issues
-
-The 2011 Super Adventures in Gaming reviewer complained about very slow character movement and poor response to controls. The reviewer wrote that the main difficulty in Monolith Burger was "trying to get a shitty old serial ball mouse to do what you tell it to"[^ref-8].
-
-### Easter Eggs and Trivia
-
-- **Ms. Astro Chicken** and **Monolith Burger** were originally mini-games in Space Quest IV. **Sand Skimmer** comes from the Space Quest I VGA remake[^ref-16][^ref-21]
-- The original *Astro Chicken* arcade game is a mini-game in Space Quest III, and Sierra released it as a demo to promote that game[^ref-23]
-- The main menu theme, the Ms. Astro Chicken song and the Monolith Burger theme come from Space Quest 4. The Sand Skimmer song comes from Space Quest 1 VGA[^ref-22]
-- InterAction's announcement called the Sand Skimmer game "Skimmer Ride" and Monolith Burger "Monolith Burger Maker"[^ref-18]
+ScummVM recognizes the pack's files[^ref-17].
 
 ## Legacy
 
-### Sales and Commercial Impact
-
-No sales figures for Roger Wilco's Spaced Out Game Pack have been documented. Sierra said the Crazy Nick's packs would retail for around $10[^ref-18]; in the shops they sold for $9.95[^ref-27][^ref-29]. Sierra was still promoting the line a year later: its Spring 1993 InterAction carried a "Nick's Picks Special!" advertisement that offered a choice among the five packs, including Roger Wilco's Spaced Out Game Pack, on "VGA 3.5" LD disks", with the offer expiring April 15, 1993[^ref-31].
-
-The Space Quest series as a whole had combined sales of more than 1.2 million units by the end of March 1996[^ref-12]. That figure covers the main series, not budget compilations like this one.
+No sales figures have been found. Sierra said in its Winter 1992 magazine that "bargain software lovers made the first five titles of Nick's Picks such a hit" that five more were on the way. Those were new action games, not pieces of older ones[^ref-32]. The original five were still being advertised in Spring 1993[^ref-31].
 
 ### Collections
 
-Roger Wilco's Spaced Out Game Pack was one of five Crazy Nick's Software Picks titles[^ref-3][^ref-18]:
-- King Graham's Board Game Challenge
-- Parlor Games with Laura Bow
-- Robin Hood's Games of Skill and Chance
-- Leisure Suit Larry's Casino
-- Roger Wilco's Spaced Out Game Pack
-
-### Fan Projects
-
-Quest Studios has published recordings of Ken Allen's Space Quest IV and Space Quest I soundtracks. These include the Main Title Theme and Monolith Burger (Space Quest IV) and Skimmer Ride (Space Quest I), which are the sources of this pack's music[^ref-13][^ref-14][^ref-22]. A 2020 reorchestrated and remixed Space Quest IV soundtrack was produced by Troels Pleimert[^ref-15].
-
-### Related Publications
-
-- **InterAction Magazine Vol. 5, No. 2 (Summer 1992):** Covered the pack in the News Notes section, pages 14–15[^ref-5][^ref-18]
-- ***Computer Gaming World* #98 (September 1992):** "Gaming Lite" budget-software survey covering the line[^ref-27]
-- ***Computer Gaming World* #99 (October 1992):** "Taking A Peek" entry for this pack[^ref-28]
-- ***PC Games* #17 (October 1992):** news item "Software for $9.95"[^ref-29]
-- ***Game Players PC Entertainment* Vol. 5 No. 4 (1992):** news column item on the line's arrival in shops[^ref-30]
-- **InterAction Magazine Vol. 6, No. 1 (Spring 1993):** "Nick's Picks Special!" advertisement naming the five packs, Offer No. 01381, expiring April 15, 1993. Promotional material, not independent reporting[^ref-31]
-
-### Critical Perspective
-
-Sierra built the pack from "favorite arcade and strategy sequences extracted from best-selling Sierra games"[^ref-18]. *Computer Gaming World*'s 1992 capsule called the pack "for the truly masochistic"[^ref-28], and a 2011 retrospective found that, taken out of their adventures, the games were slow and unresponsive[^ref-8]. The Space Quest series they came from has been called "beloved cult classics"[^ref-10].
-
-## Series Continuity
-
-The pack is a spin-off of the [[Space Quest Series]], built from sequences in three of its games. Ms. Astro Chicken and Monolith Burger come from [[1991 - Space Quest IV - Roger Wilco and the Time Rippers|Space Quest IV]], and Sand Skimmer comes from the VGA remake of [[1991 - Space Quest I - Roger Wilco in the Sarien Encounter|Space Quest I]][^ref-16][^ref-21]. The original Astro Chicken arcade game, which Ms. Astro Chicken is presented as the mate of, is a mini-game in [[1989 - Space Quest III - The Pirates of Pestulon|Space Quest III]][^ref-19][^ref-23].
+The other four packs in the first series are[^ref-3][^ref-18]:
+- [[1992 - Crazy Nick's Software Picks - King Graham's Board Game Challenge|King Graham's Board Game Challenge]]
+- [[1992 - Crazy Nick's Software Picks - Leisure Suit Larry's Casino|Leisure Suit Larry's Casino]]
+- [[1992 - Crazy Nick's Software Picks - Parlor Games with Laura Bow|Parlor Games with Laura Bow]]
+- [[1992 - Crazy Nick's Software Picks - Robin Hood's Games of Skill and Chance|Robin Hood's Games of Skill and Chance]]
 
 ## Purchase
 
 **Purchase / Digital Stores**
-- Not currently available on GOG or Steam. PCGamingWiki lists retail as the only availability[^ref-6]
-- Originally sold at retail in a blister card[^ref-25]
+- Not currently sold
 - [GOG Dreamlist](https://www.gog.com/dreamlist)
 
 ## Downloads
@@ -240,15 +174,9 @@ The pack is a spin-off of the [[Space Quest Series]], built from sequences in th
 [^ref-6]: [PCGamingWiki – Roger Wilco's Spaced Out Game Pack](https://www.pcgamingwiki.com/wiki/Roger_Wilco's_Spaced_Out_Game_Pack) – engine (SCI1.1), availability (retail)
 [^ref-7]: [Free Game Empire – Roger Wilco's Spaced Out Game Pack](https://www.freegameempire.com/games/Crazy-Nick-s-Software-Picks-Roger-Wilco-s-Spaced-Out-Game-Pack) – user rating (3/5 from 1 rating)
 [^ref-8]: [Super Adventures in Gaming – Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack (guest post, 2011)](http://superadventuresingaming.blogspot.com/2011/04/crazy-nicks-software-picks-roger-wilcos.html) – retrospective review by mecha-neko; control and sound complaints
-[^ref-10]: [Wikipedia – Space Quest](https://en.wikipedia.org/wiki/Space_Quest) – Scott Murphy quote; "beloved cult classics"
-[^ref-11]: [MyAbandonware – Play Page](https://www.myabandonware.com/game/crazy-nick-s-software-picks-roger-wilco-s-spaced-out-game-pack-36v/play-36v) – game executable list
-[^ref-12]: [Wikipedia – Space Quest 6](https://en.wikipedia.org/wiki/Space_Quest_6) – series sales data (Sierra 10-K, March 1996)
-[^ref-13]: [Quest Studios – Space Quest IV Soundtrack](https://www.midimusicadventures.com/queststudios/digital-soundtracks/sq4/) – Ken Allen's SQ4 score recordings, incl. Main Title Theme and Monolith Burger
-[^ref-14]: [Quest Studios – Space Quest I Soundtrack](https://www.midimusicadventures.com/queststudios/digital-soundtracks/sq1/) – Ken Allen's SQ1 score recordings, incl. Skimmer Ride
-[^ref-15]: [KHInsider – Space Quest IV Reorchestrated](https://downloads.khinsider.com/game-soundtracks/album/space-quest-iv-roger-wilco-and-the-time-rippers-reorchestrated-remixed-2020) – 2020 fan arrangement produced by Troels Pleimert
 [^ref-16]: [Sierra Chest – Roger Wilco's Spaced Out Game Pack: General](https://www.sierrachest.com/index.php?a=games&id=720&title=crazy-nick-roger&fld=general) – series background, source games, game objectives, single 3.5" floppy
 [^ref-17]: [ScummVM – SCI detection table (engines/sci/detection_tables.h)](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/detection_tables.h) – `cnick-sq` detection entry and data-file sizes
-[^ref-18]: [InterAction Magazine Vol. V No. 2, Summer 1992 (full text, Internet Archive)](https://archive.org/download/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US_djvu.txt) – News Notes: "Crazy Nick Launches Budget Software Line"
+[^ref-18]: [InterAction Magazine Vol. V No. 2, Summer 1992 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) – News Notes: "Crazy Nick Launches Budget Software Line"
 [^ref-19]: [Space Quest Wiki – Ms. Astro Chicken](https://spacequest.fandom.com/wiki/Ms._Astro_Chicken) – character background
 [^ref-20]: [Space Quest Wiki – Monolith Burger](https://spacequest.fandom.com/wiki/Monolith_Burger) – fast-food chain in the Space Quest universe
 [^ref-21]: [Sierra Chest – Crazy Nick Roger Walkthrough](https://sierrachest.com/index.php?a=games&id=720&title=crazy-nick-roger&fld=walkthrough) – first release date, main menu, controls, mini-game origins and rules
@@ -262,3 +190,6 @@ The pack is a spin-off of the [[Space Quest Series]], built from sequences in th
 [^ref-29]: [PC Games #17, October 1992 (Internet Archive)](https://archive.org/details/pcgames-issue-17-october-1992) – news item "Software for $9.95" (signed D.M.), p. 14: lineup, one 3.5" low-density disk, EGA/VGA, 286 and 640K minimum
 [^ref-30]: [Game Players PC Entertainment Vol. 5 No. 4, 1992 (Internet Archive)](https://archive.org/details/GPPCEVol5No4) – news column, Sierra item: $9.95 Nick's Picks "on shelves now", five packs named; cover marked "Display Until September 8, 1992"
 [^ref-31]: [InterAction Magazine, Vol. VI No. 1, Spring 1993 (Sierra On-Line), "Nick's Picks Special!" advertisement (Internet Archive)](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) – Sierra's own ad naming the five packs including Roger Wilco's Spaced Out Game Pack, "VGA 3.5" LD disks", Offer No. 01381, expires 4/15/93 (the archive.org item is labelled June 1993; the printed issue date is Spring 1993). Promotional material, not independent reporting
+[^ref-32]: [InterAction Magazine Vol. V No. 4, Winter 1992 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US) – News Notes, "New Nick's Picks", p. 14: the first five "such a hit", five all-new titles to follow; "Crazy Nick" holiday offers
+[^ref-33]: [Official Gazette of the US Patent and Trademark Office: Trademarks, September 28, 1993 (Internet Archive)](https://archive.org/details/sim_official-gazette-us-patent-trademark-office-trademarks_1993-09-28_1154_4) – "Crazy Nick's Software Picks", Sierra On-Line, filed February 16, 1993; first use June 8, 1992
+[^ref-34]: [ScummVM – SCI engine source (engines/sci/engine/features.cpp)](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/engine/features.cpp) – the Crazy Nick's packs are listed under "Demos/mini-games with no saving functionality"
