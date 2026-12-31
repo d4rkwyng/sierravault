@@ -10,187 +10,147 @@ series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 description: Hoyle Board Games 2003 is Sierra Entertainment's 18-game Hoyle board
-  game collection for Windows and Macintosh, released in autumn 2002 with bonus
+  game collection for Windows and Macintosh, released in September 2002 with bonus
   Palm OS and Windows CE handheld games.
 aliases: ["games/hoyle/2003-hoyle-board-games"]
 tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Board Games 2003
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-Hoyle Board Games 2003 is Sierra Entertainment's 18-game edition of its Hoyle board game collection, first published on September 3, 2002, according to Sierra's copyright registration.[^ref-31] GameSpot lists a first release of September 7 and reviewed it that October.[^ref-29][^ref-19] "2003" is the edition name, though some databases date the game to January 2003.[^ref-1][^ref-7] The collection features 18 games, from Backgammon, Checkers, Chess and Pachisi to Gravity Tiles and Rummy Squares.[^ref-6][^ref-9][^ref-20] Sierra's Hoyle catalog page (captured February 2003) still described it as "Backgammon, Checkers, Chess, Dominoes, Pachisi, Mahjong Tiles, or 12 other classics."[^ref-27] The next year's edition was renamed [[2003 - Hoyle Table Games 2004|Hoyle Table Games]], with Mancala replaced by Maximum Pool.[^ref-32]
+*Hoyle Board Games 2003* is Sierra Entertainment's collection of 18 board games for Windows and Macintosh, first published on September 3, 2002, according to its U.S. copyright registration.[^ref-31] The "2003" is an edition name, though some databases take it for the year.[^ref-1] The games run from Backgammon, Checkers and Chess to the computer-only Gravity Tiles.[^ref-6][^ref-19]
 
-The ESRB rated the game E for Everyone (Comic Mischief) and lists it for Macintosh, Palm Pilot, Windows PC and Pocket PC.[^ref-4] The handheld entries reflect bonus PDA versions of two of the games, Mahjong Tiles and Backgammon, which could be uploaded to a Palm or Windows handheld.[^ref-19] Sierra's product page says these bonus games were "available in specially marked versions," so not every copy included them.[^ref-20] The package included Webster's New World College Dictionary and a free Hoyle rulebook and strategy guide.[^ref-6]
-
-The game offers 10 interactive AI opponents, support for up to four players on the same computer, and free internet play on Windows; Sierra noted that "Internet play is not available for Macintosh."[^ref-6][^ref-20] GameSpot's Gord Goble judged it a solid package for newcomers but noted that it was "so similar to Hoyle Board Games 2002–which itself was almost a dead ringer for Hoyle Board Games 2001–that it may only appeal to players who are unfamiliar with any of the previous editions."[^ref-19]
+It has ten animated computer opponents, seats up to four players at one computer and offered free internet play on Windows.[^ref-6][^ref-20] GameSpot thought it "a great choice for newcomers" but too close to the previous two editions for anyone who owned them.[^ref-19] The next edition was renamed [[2003 - Hoyle Table Games 2004|Hoyle Table Games]], with Maximum Pool in place of Mancala.[^ref-32]
 
 > [!info]- Game Info
-> **Developer:** Sierra Entertainment[^ref-1]
+> **Developer:** Sierra Entertainment[^ref-31]
 > **Designer:** Unknown
 > **Publisher:** Sierra Entertainment[^ref-4]
 > **Engine:** Unknown
 > **Platforms:** Windows, Macintosh, Palm Pilot, Pocket PC[^ref-4]
-> **Release Year:** 2002 (September 3); UK listing February 2003[^ref-31][^ref-2]
+> **Release Year:** 2002 (September 3)[^ref-31]
 > **Series:** Hoyle
 > **Protagonist:** N/A (Player-created characters)
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-As a board game compilation, Hoyle Board Games 2003 does not feature a traditional narrative story. Instead, the game provides a virtual environment where players can engage in classic board game experiences against AI opponents or human players.
-
-Players can build a custom character with the Facemaker tool, then choose from the 18 available board games.[^ref-6] GameSpot describes Facemaker as "a Sierra staple" that lets the player "construct a customized mug completely from scratch."[^ref-19]
-
-Sierra billed them as "ten sharp-tongued, animated opponents, each with adjustable skill levels and attitudes," among them jazz artist Jasper, Harley the bear, Forest Service Ranger Robin and the retired alien janitor Roswell.[^ref-21] The Hungarian magazine 576 KByte's reviewer named Roswell as a favourite.[^ref-23] The 10 AI opponents are "capable of restricted animated movements and scores of spoken phrases," though GameSpot found that "the AI crew often seems uninteresting and bland."[^ref-19]
+There is no story, but there is a cast. Sierra promised "ten sharp-tongued, animated opponents, each with adjustable skill levels and attitudes," among them jazz artist Jasper, Harley the bear, Forest Service Ranger Robin and the retired alien janitor Roswell.[^ref-21] Players can build a face of their own to sit beside them with the Facemaker tool.[^ref-19]
 
 ## Gameplay
 
 ### Interface and Controls
 
-Each game is reached through "a single, no-frills main menu," and apart from choosing beginner, intermediate or expert difficulty, the remaining options are largely cosmetic: alternative music styles and the Facemaker character builder.[^ref-19] The product description also advertises "various backgrounds and music options."[^ref-6]
-
-Although some games such as Battling Ships, Chess and Checkers "offer an illusion of 3D," GameSpot notes that "the Hoyle Board Games world is strictly two-dimensional," with each game in the center of the screen surrounded by animated headshots of the players.[^ref-19]
+One main menu leads to every game. Players choose beginner, intermediate or expert difficulty, a style of music and a background.[^ref-19][^ref-6] Each game sits in the middle of the screen, surrounded by the animated heads of the players.[^ref-19] Tutorials explain the rules, and a Facemaker portrait can be loaded into the other 2003 Hoyle games.[^ref-35]
 
 ### Structure and Progression
 
-The game was structured around its collection of 18 board games, allowing players complete freedom to choose which games to play and in what order:[^ref-6]
+The 18 games are Backgammon, Battling Ships, Bump 'em, Checkers, Chess, Chinese Checkers, Dominoes, DoubleCross, Gravity Tiles, Mahjong Tiles, Mancala, Master Match, Pachisi, Reversi, Rummy Squares, Wordox, Word Yacht and Yacht.[^ref-6][^ref-9][^ref-35]
 
-- **Backgammon:** Classic race game with dice and strategy elements
-- **Battling Ships:** Sierra's adaptation of Battleship[^ref-19]
-- **Bump 'em:** Racing car board game, new to Hoyle Board Games in this edition (previously in Hoyle Kids' Games 2002)[^ref-19][^ref-25]
-- **Checkers:** Traditional strategy game
-- **Chess:** The classic game of kings
-- **Chinese Checkers:** Star-shaped board marble game
-- **Dominoes:** Tile-matching game
-- **DoubleCross:** Scrabble-style word game, new to Hoyle Board Games in this edition (previously in Hoyle Word Games 2002)[^ref-19][^ref-25]
-- **Gravity Tiles:** "a hybrid of mahjong tiles and Tetris";[^ref-19] it was already one of the three Mahjong Tiles games in the 2001 edition[^ref-33]
-- **Mahjong Tiles:** Tile matching
-- **Mancala:** Ancient African counting game
-- **Master Match:** Code-breaking game in the style of Mastermind[^ref-30]
-- **Pachisi:** Traditional Indian cross-and-circle game
-- **Reversi:** Strategy game of disc flipping
-- **Rummy Squares:** Tile game
-- **Wordox:** Scrabble-style word game, new to Hoyle Board Games in this edition (previously in Hoyle Word Games 2002)[^ref-19][^ref-25]
-- **Word Yacht:** Word-based derivative of Yahtzee, new to Hoyle Board Games in this edition (previously in Hoyle Word Games 2002)[^ref-19][^ref-25]
-- **Yacht:** Classic dice game (Yahtzee variant)
+Some are familiar games under other names:
+
+- **Battling Ships** is Sierra's version of *Battleship*.[^ref-19]
+- **Master Match** is a code-breaking game in the style of *Mastermind*.[^ref-30]
+- **Gravity Tiles** is "a hybrid of mahjong tiles and Tetris".[^ref-19] It was already one of the Mahjong Tiles games in the 2001 edition.[^ref-33]
 
 ### Puzzles and Mechanics
 
-Each of the 18 games follows its own ruleset based on its real-world counterpart. Four games made their Hoyle Board Games debut here, though none was brand new: Wordox, DoubleCross and Word Yacht had appeared in Hoyle Word Games 2002, and Bump 'em in Hoyle Kids' Games 2002.[^ref-19][^ref-25] GameSpot called Wordox and DoubleCross "variations on the old standby Scrabble," said Word Yacht asks players "to assemble words from individual letters, place them into categories, and deal with a constantly ticking timer," and found Bump 'em "more geared to children than adults."[^ref-19]
+Four games were new to *Hoyle Board Games*, though Sierra had used them all a year earlier in *Hoyle Word Games 2002* or *Hoyle Kids' Games 2002*:[^ref-19][^ref-25]
 
-Multiplayer options extend beyond solo play, with up to four players on a single computer and free internet play (Windows only; not available for Macintosh).[^ref-6][^ref-20]
+- **Wordox** and **DoubleCross** are variations on *Scrabble*.
+- **Word Yacht** is *Yahtzee* with letters: players build words, place them in categories and race a timer.
+- **Bump 'em** is a racing-car board game, the only one of the four to come from the children's collection.
+
+### Multiplayer
+
+Up to four people can share one computer. Internet play was free, but Sierra noted that it was "not available for Macintosh."[^ref-6][^ref-20]
 
 ## Reception
 
 ### Contemporary Reviews
 
-GameSpot's Gord Goble reviewed the game on October 22, 2002, and scored it 7.5 ("Good").[^ref-19] The review said that "the latest edition of Hoyle Board Games proves just how enduring and intriguing some classic strategy and board games can be," and called it "One of four new Hoyle titles–and quite probably the most addictive."[^ref-19] It praised individual games ("Battling ships... is far more fun on the PC than it ever was with a pen and paper") but criticized Bump 'em as "generally dull and uninspired."[^ref-19]
+| Publication | Score |
+|-------------|-------|
+| *Game Chronicles*, October 12, 2002 | 8.5 (Gameplay 8, Graphics 7, Sound 7, Value 10)[^ref-35] |
+| *GameSpot*, October 22, 2002 | 7.5 ("Good")[^ref-19] |
 
-The main reservation was technical and editorial: "because the game does not install animations and speech to the hard drive, it slows noticeably to access its CD whenever such situations arise," and returning games were unchanged, so that "Although the package is a great choice for newcomers, it probably won't be as satisfying to old hands."[^ref-19]
+Gord Goble of *GameSpot* called it "quite probably the most addictive" of that year's four Hoyle titles, and found Battling Ships "far more fun on the PC than it ever was with a pen and paper." Bump 'em was "generally dull and uninspired", and the computer opponents seemed "uninteresting and bland". The main complaint was how little had changed: the game was "so similar to Hoyle Board Games 2002–which itself was almost a dead ringer for Hoyle Board Games 2001–that it may only appeal to players who are unfamiliar with any of the previous editions."[^ref-19]
 
-The Hungarian magazine 576 KByte reviewed it in its October 2002 issue. Its reviewer praised the 3D intro, in which an Indiana Jones-like figure flees two giant dice, along with the face editor and the animated opponents, and listed it as attractive and undemanding on hardware, but faulted its fixed 640x480 resolution.[^ref-23]
+Mark Smith of *Game Chronicles*, a self-described fan of the series, took the opposite view of the opponents, finding them "quite clever" and enjoying their taunts. Marvin the dinosaur, who drinks a soda and then swallows the cup, was a favorite. Smith expected little of the chess but found "an excellent tactical challenge".[^ref-35]
 
-### Modern Assessment
-
-GameFAQs users rate it "Good" based on 4 ratings.[^ref-6]
-
-**Aggregate Scores:**
-- **GameSpot:** 7.5/10 ("Good")[^ref-19]
-- **GameFAQs:** "Good" rating (4 user ratings)[^ref-6]
-- **IGN:** NR (Not Rated)[^ref-1]
-- **Metacritic:** No critic or user reviews available[^ref-9]
-- **LaunchBox Games Database:** No community rating shown on the game page[^ref-7]
+The Hungarian magazine *576 KByte* reviewed it in October 2002. It liked the 3D intro, in which an Indiana Jones-like figure flees two giant dice, as well as the face editor and the opponents, Roswell above all. It faulted the fixed 640x480 resolution.[^ref-23]
 
 ## Development
 
 ### Origins
 
-Hoyle Board Games 2003 continued Sierra's annual Hoyle board game line; GameSpot describes it as closely following Hoyle Board Games 2002 and 2001, with "four new games, an equal number of new AI characters, and two PDA games" added;[^ref-19] a Palm version of Backgammon had already come with the previous edition.[^ref-25] On September 20, 2002, Sierra announced an official website for the 2003 line, which also included Hoyle Casino, Hoyle Card Games and the new Hoyle Puzzle Games. The announcement listed "the brand new additions of Bump 'em, Double Cross, Word Ox, and Word Yacht" and new PDA content for Palm OS and Windows CE.[^ref-19][^ref-22]
+Sierra issued a new edition every year.[^ref-35] The one before this, *Hoyle Board Games 2002*, had 16 games. Three of them, Line 'em Up, Placer Racer and Snakes & Ladders, are missing from the 2003 list.[^ref-25][^ref-28][^ref-6]
 
-The previous year's edition, as described by Macworld in September 2001, had 16 games, among them Line 'em Up, Placer Racer and Snakes & Ladders, which do not appear in the 2003 list, plus a Palm version of Backgammon. Macworld also noted that the 2002 Hoyle titles shipped "as hybrid PC/Mac games on one CD-ROM."[^ref-25] An April 2002 announcement reported by WorthPlaying listed 16 games for that edition too.[^ref-28]
+On September 20, 2002, Sierra announced a website for the 2003 line, which also included Hoyle Casino, Hoyle Card Games and Hoyle Puzzle Games.[^ref-22]
 
-Individual designers and writers for this edition are not documented in the sources consulted.
+No designer, writer or programmer is named in the sources consulted. The copyright registration names only the company.[^ref-31]
 
-### Production
+### Handheld Versions
 
-Sierra Entertainment is credited as developer and publisher.[^ref-1][^ref-4] The game carries an E for Everyone ESRB rating.[^ref-4] The Facemaker character tool is included; GameSpot calls it "a Sierra staple."[^ref-19]
+Some copies came with bonus versions of Backgammon and Mahjong Tiles for Palm and Windows handhelds. Sierra said they were "available in specially marked versions."[^ref-20] They needed Palm OS 3.1 or later, or a color Pocket PC.[^ref-34]
 
 ### Technical Specifications
 
-**Macintosh (hybrid Mac/PC CD-ROM):**[^ref-11]
-- **Resolution:** 640 x 480
-- **Color Depth:** Thousands of colors (millions recommended)
-- **Media:** CD-ROM (Hybrid Mac/PC disc)
-- **CD-ROM Drive:** 4x speed required
-- **Disk Space:** 85 MB
-- **RAM (Minimum):** 16 MB (with Virtual Memory enabled)
-- **RAM (Recommended):** 32 MB
-- **Processor:** PowerPC or PowerMac G3 (including iMac) for Macintosh
-- **Operating System (Mac):** System 7.5.3 minimum, System 8.1 or higher recommended, up to Mac OS 9.2
-- **Additional Software:** QuickTime 3 or later required to view intro movie
+| | Windows | Macintosh |
+|---|---------|-----------|
+| **System** | Windows 95, 98, 2000, Me or XP | System 7.5.3 or later |
+| **Processor** | 133 MHz Pentium | PowerPC or G3, including iMac |
+| **Memory** | 16 MB | 16 MB, with virtual memory on |
+| **Disk space** | 136 MB | 85 MB |
+| **Display** | 640 x 480, 16-bit color | 640 x 480, thousands of colors |
+| **CD-ROM** | 4x | 4x |
 
-**Windows:** Sierra's support page asked for Windows 95, 98, 2000, Me or XP, a 133 MHz Pentium, 16 MB RAM, a 4x CD-ROM drive, a 640x480 display in 16-bit color and 136 MB of disk space.[^ref-34] The magazine 576 KByte listed the system configuration as a Pentium 133 with 16 MB RAM ("P133, 16 MB RAM"), and noted the game runs at a fixed 640x480 resolution.[^ref-23] GameSpot notes that, like other Hoyle games, it "runs nearly as well on an old beater desktop or laptop as it does on a graphically accelerated top-of-the-line computer."[^ref-19]
-
-**Handheld Versions:**
-- Bonus PDA versions of Mahjong Tiles and Backgammon for Palm or Windows handhelds, in specially marked versions only[^ref-19][^ref-20]
-- They needed Palm OS 3.1 or later, or a color Pocket PC[^ref-34]
+These are Sierra's own figures.[^ref-34] Both versions are on one disc.[^ref-11]
 
 ### Version History
 
-| Version | Date | Platform | Notes |
-|---------|------|----------|-------|
-| First publication | September 3, 2002 | — | Sierra's U.S. copyright registration[^ref-31] |
-| US release | September 7, 2002 | PC | GameSpot "First Released" date[^ref-19][^ref-29] |
-| US retail | September 9, 2002 | PC/Mac | Amazon.com listing (brand Vivendi Universal)[^ref-26] |
-| Database listing | January 1, 2003 | — | IGN initial release date[^ref-1] |
-| Database listing | January 17, 2003 | Windows | LaunchBox documented date[^ref-7] |
-| UK Release | February 28, 2003 | Mac/Windows | Amazon UK release date[^ref-2] |
+| Date | Event |
+|------|-------|
+| September 3, 2002 | First publication, per the copyright registration[^ref-31] |
+| September 7, 2002 | First release, per GameSpot[^ref-29] |
+| September 9, 2002 | U.S. release, per Amazon.com[^ref-26] |
+| February 28, 2003 | UK release, per Amazon UK[^ref-2] |
 
-A second ESRB listing for the game names Encore Software as publisher.[^ref-24]
+The ESRB rated it E for Everyone, with a note for Comic Mischief.[^ref-4] A second, undated ESRB listing names Encore Software as publisher.[^ref-24]
 
 ### Technical Issues
 
-GameSpot reported that because animations and speech are not installed to the hard drive, the game "slows noticeably to access its CD"; both speech and animations can be turned off to speed play.[^ref-19]
-
-### Easter Eggs and Trivia
-
-- Each copy came with Webster's New World College Dictionary.[^ref-2]
+Speech and animations stay on the CD, so the game "slows noticeably" whenever it plays them. Both can be turned off.[^ref-19] The game also runs without the CD, minus those features.[^ref-35]
 
 ## Legacy
 
 ### Sales and Commercial Impact
 
-Sales figures are not documented in the sources consulted.
+Sales figures are not documented in the sources consulted. Sierra still listed the game in its Hoyle catalog in February 2003.[^ref-27]
 
 ### Related Publications
 
-- **Hoyle Rulebook and Strategy Guide:** Included free with the game[^ref-6]
-
-### Critical Perspective
-
-GameSpot found it well suited "to those quick breaks during the day," but noted that Sierra had "not, however, altered the general presentation or changed the appearance or operation of its returning games."[^ref-19]
+- **Manual:** the copyright registration describes a 148-page instruction booklet.[^ref-31]
+- ***Hoyle's 8 Favorite Games*:** an abridged version of the third revised edition came with every 2003 Hoyle game, according to *Game Chronicles*.[^ref-35]
+- **Webster's New World College Dictionary** was also included.[^ref-2]
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam
+- No listing found on GOG or Steam (December 2026)
 
 **Download / Preservation**
-- [Macintosh Repository](https://www.macintoshrepository.org/19810-hoyle-board-games-2003) - Mac version preservation
-
-**Manuals & Extras**
-- Original Hoyle rulebook and strategy guide included with game[^ref-6]
+- [Macintosh Repository](https://www.macintoshrepository.org/19810-hoyle-board-games-2003) – Mac version[^ref-11]
 
 ## See Also
 
 - [[2002 - Hoyle Puzzle Games|← Previous: Hoyle Puzzle Games]]
 - [[2002 - Hoyle Card Games 2003|→ Next: Hoyle Card Games]]
-
 - [[Hoyle Series]]
 - [[1997 - Hoyle Classic Board Games]]
 - [[2000 - Hoyle Board Games 2001]]
@@ -205,7 +165,6 @@ GameSpot found it well suited "to those quick breaks during the day," but noted 
 [^ref-9]: [Metacritic – Hoyle Board Games 2003](https://www.metacritic.com/game/hoyle-board-games-2003/) – complete game list
 [^ref-4]: [ESRB – Hoyle Board Games 2003](https://www.esrb.org/ratings/7889/hoyle-board-games-2003/) – ESRB rating, publisher, platform list including handhelds
 [^ref-6]: [GameFAQs – Hoyle Board Games 2003](https://gamefaqs.gamespot.com/pc/929726-hoyle-board-games-2003) – complete game list, features, multiplayer options, included extras, user rating
-[^ref-7]: [LaunchBox Games Database – Hoyle Board Games 2003](https://gamesdb.launchbox-app.com/games/details/169576-hoyle-board-games-2003) – game page: release date January 17, 2003, ESRB E, Windows, Sierra Entertainment as developer and publisher; its game-page description carries the same "games themselves belong to history" sentence; no community rating shown
 [^ref-11]: [Macintosh Repository – Hoyle Board Games 2003](https://www.macintoshrepository.org/19810-hoyle-board-games-2003) – Mac system requirements, hybrid disc information
 [^ref-19]: [GameSpot – Hoyle Board Games Review](https://www.gamespot.com/reviews/hoyle-board-games-review/1900-2895435/) – Gord Goble, October 22, 2002; 7.5 Good; game list, new games, PDA bonuses, first release date
 [^ref-20]: [Sierra – Hoyle Board Games (Wayback Machine, 9 Oct 2002)](https://web.archive.org/web/20021009201539/http://www.sierra.com:80/games/hoyle/boardgames.html) – official product page: 18 games, up to four players, bonus PDA games "in specially marked versions", "Internet play is not available for Macintosh"
@@ -219,7 +178,8 @@ GameSpot found it well suited "to those quick breaks during the day," but noted 
 [^ref-28]: [WorthPlaying – Sierra Goes 'Hoyle' Crazy (April 15, 2002)](https://worthplaying.com/article/2002/4/15/news/3235-sierra-goes-hoyle-crazy) – Hoyle Board Games (previous edition): "Platform: PC/Mac Available: May 31st 2002"; 16 games including Line 'em Up, Placer Racer and Snakes & Ladders
 [^ref-29]: [GameSpot – Hoyle Board Games](https://www.gamespot.com/games/hoyle-board-games/) – game hub: first released September 7, 2002, PC
 [^ref-30]: [MobyGames – Hoyle Table Games 2004](https://www.mobygames.com/game/13166/hoyle-table-games-2004/) – description of Master Match in the next year's edition, which kept the game
-[^ref-31]: [U.S. Copyright Office – Hoyle Board Games](https://publicrecords.copyright.gov/) – Registration PA0001151016; first published September 3, 2002
+[^ref-31]: [U.S. Copyright Office – Hoyle Board Games](https://publicrecords.copyright.gov/detailed-record/voyager_11959488) – registration PA0001151016; first published September 3, 2002; author Sierra Entertainment, Inc. as employer for hire; "instruction booklet (148 p.)"
 [^ref-32]: [GameZone – Hoyle Table Games 2004 review (Wayback)](https://web.archive.org/web/20041220101202/http://pc.gamezone.com:80/gzreviews/r22814.htm) – "the renamed Hoyle Board Games 2003"
 [^ref-33]: [Sierra – Hoyle Board Games manual, 2000 (scan)](https://archive.org/download/Macintosh_Garden_Manuals_2023_G-H-I/hbg4_manual.pdf) – Mahjong Tiles, Memory Tiles and Gravity Tiles
 [^ref-34]: [Sierra – Hoyle support (Wayback, October 2002)](https://web.archive.org/web/20021016180721/http://hoyle.sierra.com/support.html) – Windows, Macintosh and handheld requirements
+[^ref-35]: [Game Chronicles – Hoyle Board Games (Wayback, January 2003)](https://web.archive.org/web/20030116id_/http://www.gamechronicles.com/reviews/pc/hoy-board/body.htm) – Mark Smith, October 12, 2002; 8.5; game list, manual, play without the CD
