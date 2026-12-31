@@ -5,12 +5,12 @@ developer: Sierra On-Line
 designer: []
 publisher: Sierra On-Line
 genre: Casino
-platforms: [Windows]
+platforms: [Windows 3.x, Windows 95]
 series: Hoyle
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 description: Hoyle Blackjack was a 1996 Windows CD-ROM blackjack simulation developed
   and published by Sierra On-Line, with talking computer opponents, Tutorial, Tournament
   and Casino modes, and Internet play via the Sierra Internet Gaming System.
@@ -18,7 +18,7 @@ tags: [1990s, hoyle, sierra, simulation]
 ---
 # Hoyle Blackjack
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -52,7 +52,7 @@ The flavour comes from the people at the table. MobyGames lists "the sultry Kath
 
 Players started with "$5,000 in chips and $5,000 in the bank", which they could draw on through an ATM in the casino[^ref-4]. MobyGames classes the game as first-person card play[^ref-6].
 
-SierraChest's sample hand shows the shoe at the top right of the screen. A yellow marker shows when the deck will be reshuffled[^ref-8]. Play instructions were supplied as a Windows help (.hlp) file on the CD-ROM rather than a printed manual[^ref-28].
+SierraChest's sample hand shows the shoe at the top right of the screen. A yellow marker shows when the deck will be reshuffled[^ref-8]. Play instructions were supplied as a Windows help (.hlp) file on the CD-ROM rather than a printed manual[^ref-28][^ref-38].
 
 ### Game Modes
 
@@ -83,6 +83,8 @@ The box advertised an "Internet play option for Windows 95 users"[^ref-7], and G
 
 The Blackjack FAQ on Sierra's Internet gaming site, archived in February 1997, explains how online games worked. When a human player left, a computer player named "Howie" took over the seat. Tournaments ran for a fixed number of hands, and the player with the most money at the end won. The stake set the limits: a $50,000 tournament gave each player $50,000, with a $50,000 maximum bet and a $500 minimum[^ref-41]. By then Sierra also offered a cut-down download of the game for Windows 95 users to try. The animated opponents and Tutorial Mode came only with the retail version[^ref-41][^ref-42].
 
+InterAction's Spring 1998 issue announced that Sierra had "hooked up with World Opponent Network", an online game-matching service due to go live on April 1, 1998. The same issue listed Hoyle Blackjack in a $19.95 collection of Internet-only games with unlimited play on won.net[^ref-46].
+
 ## Reception
 
 ### Contemporary Reviews
@@ -110,7 +112,7 @@ Not every contemporary reviewer was as warm. Barry Brenesal of PC Games found th
 
 ### Production
 
-Hoyle Blackjack was produced in-house at Sierra On-Line[^ref-6]. MobyGames credits 37 people[^ref-24]. No designer is credited. The key credits are[^ref-24][^ref-30]:
+Hoyle Blackjack was produced in-house at Sierra On-Line[^ref-6]. MobyGames credits 37 people[^ref-24]. The credits name no designer, though Van Horn told InterAction about hiring "Our Hoyle Designer Jim Love", without saying which games Love worked on[^ref-37]. The key credits are[^ref-24][^ref-30]:
 
 - **Producer:** Stephen H. Van Horn
 - **Creative Director:** Julie Pogue Barnes
@@ -122,21 +124,17 @@ Hoyle Blackjack was produced in-house at Sierra On-Line[^ref-6]. MobyGames credi
 - **Sound Effects & Editing:** James Ackley, Keith Bowers, Kevin Cannon
 - **Voice Actors:** Pat Cashman, Rodney Sherwood, Kate Myre, Natacha LaFerrière, James Parker
 
-The voices were recorded at Clatter & Din[^ref-24]. In InterAction's Holiday 1996 profile of the Hoyle team, producer Steve Van Horn said Blackjack, Poker and Casino "all have Internet play capabilities"[^ref-37].
+The voices were recorded at Clatter & Din[^ref-24].
 
-The same article names Van Horn as the producer who led the team that made Hoyle Solitaire and Hoyle Blackjack, Earl Malmrose as lead programmer, and the artists [[Rabih AbouJaoudé]] (lead artist) and Heather Ivy, who sketched the table characters; it credits the comedian Rodney Sherwood as the source of the characters' attitude[^ref-37]. InterAction's Fall 1996 issue says the animated characters from Hoyle Blackjack were reused in Hoyle Casino[^ref-36]. It also reports that beta testers played a Sierra Blackjack tournament over the Net in June[^ref-36].
+InterAction's Holiday 1996 profile of the Hoyle team names Van Horn as the producer who led the team that made Hoyle Solitaire and Hoyle Blackjack, Earl Malmrose as lead programmer, and the artists [[Rabih AbouJaoudé]] (lead artist) and Heather Ivy, who sketched the table characters; it credits the comedian Rodney Sherwood as the source of the characters' attitude[^ref-37]. InterAction's Fall 1996 issue says the animated characters from Hoyle Blackjack were reused in Hoyle Casino[^ref-36]. It also reports that beta testers played a Sierra Blackjack tournament over the Net in June[^ref-36].
 
 The CD also carried the "Larry Pops Up" mini program, in which Larry appears after a period of inactivity and says a funny line. It also included a Hoyle 5: Classic Games trailer and demos of Indy Car Racing 2 and The Lost Mind of Dr. Brain[^ref-28].
 
 ### Technical Details
 
-Minimum requirements varied by source:
+The game needed a 486/33 processor, a double-speed CD-ROM drive and Super VGA[^ref-29][^ref-38]. It ran on Windows 3.1 or Windows 95, but Internet play required Windows 95[^ref-27][^ref-38]. Sierra's own technical notes for the game agree on this: they include boot disk instructions for Windows 3.1 and 3.11, and say the game was "designed to play in a full screen with a 640X480 256 color Windows video driver"[^ref-47]. MobyGames gives Windows 95 as the minimum[^ref-26].
 
-- **SierraChest:** 486-33 CPU, 4 MB RAM, SVGA 640×480, mouse, 2× CD-ROM, optional sound card[^ref-29].
-- **World Village scorecard:** "486DX/33MHZ or faster, 2X CD-ROM drive, 4MB RAM, Windows 3.1 or Windows 95 (Win 95 required for Internet play)"[^ref-27].
-- **MobyGames:** Intel i486, 4 MB RAM, and Windows 95 as the minimum OS[^ref-26].
-- **PC Games:** Windows 3.1 or Windows 95, 486/33, 4 MB RAM, Super VGA, double-speed CD-ROM drive[^ref-38].
-- **Game Revolution:** 486/33 and 8 MB RAM[^ref-43].
+Most sources ask for 4 MB of RAM[^ref-26][^ref-27][^ref-29][^ref-38], but Game Revolution says 8 MB[^ref-43]. Sierra's notes admit that some players had "difficulty getting enough memory to run Hoyle Blackjack", usually on 4 MB machines[^ref-47].
 
 SierraChest's tech-support page explains how to fix an "Unexpected DOS error: 21" when the game runs under Windows 3.x in DOSBox[^ref-29].
 
@@ -148,12 +146,12 @@ MobyGames lists Hoyle Blackjack in the On-Line Games Collection Series, a 1997 s
 
 ### Preservation and Availability
 
-The Internet Archive holds a community upload titled "Hoyle Classic Blackjack (1996)"[^ref-5]. MobyGames lists the 2005 Hoyle Blackjack Series as a separate, later game[^ref-6].
+The Internet Archive holds a community upload titled "Hoyle Classic Blackjack (1996)", although its description says the game is "based on Hoyle Casino 98", a later release[^ref-5]. MobyGames lists the 2005 Hoyle Blackjack Series as a separate, later game[^ref-6].
 
 ## Downloads
 
 **Download / Preservation**
-- [Internet Archive – Hoyle Classic Blackjack (1996)](https://archive.org/details/Blackjack_201905) - Community upload of the 1996 game (installer archive)
+- [Internet Archive – Hoyle Classic Blackjack (1996)](https://archive.org/details/Blackjack_201905) - Community upload, labelled as the 1996 game; contents not checked
 - [Internet Archive – Hoyle Classic Blackjack (1996), second upload](https://archive.org/details/blackjack_202001/) - The same file, uploaded again
 
 ## See Also
@@ -214,7 +212,7 @@ The Internet Archive holds a community upload titled "Hoyle Classic Blackjack (1
 ## References
 
 [^ref-4]: [GameSpot – Hoyle Blackjack Review](https://www.gamespot.com/reviews/hoyle-blackjack-review/1900-2537735/) - Tal Blevins, 1 August 1996, 7.8/10; bankroll, ATM, SIGS network play, attitude adjuster
-[^ref-5]: [Internet Archive – Hoyle Classic Blackjack (1996)](https://archive.org/details/Blackjack_201905) - Community upload of the 1996 game (installer archive)
+[^ref-5]: [Internet Archive – Hoyle Classic Blackjack (1996)](https://archive.org/details/Blackjack_201905) - Community upload; its description calls the game "based on Hoyle Casino 98"
 [^ref-6]: [MobyGames – Hoyle Blackjack (1996)](https://www.mobygames.com/game/45133/hoyle-blackjack/) - Developer/publisher, platform, description, opponents, related games
 [^ref-7]: [GameFAQs – Hoyle Blackjack (PC)](https://gamefaqs.gamespot.com/pc/197580-hoyle-blackjack) - Box description: tagline, Tutorial/Tournament/Casino modes, play options, Internet play
 [^ref-8]: [Sierra Chest – Hoyle BlackJack: Walkthrough](https://sierrachest.com/index.php?a=games&id=516&title=hoyle-blackjack&fld=walkthrough) - In-game rules text and sample hand
@@ -240,3 +238,5 @@ The Internet Archive holds a community upload titled "Hoyle Classic Blackjack (1
 [^ref-43]: [Game Revolution – Hoyle Blackjack & Solitaire Review (archived June 1997)](http://web.archive.org/web/19970606091339/http://www.game-revolution.com:80/games/pc/hoyle.htm) - "Dr. Moo", Report Card B
 [^ref-44]: [MobyGames – On-Line Games Collection Series (1997)](https://www.mobygames.com/game/214954/on-line-games-collection-series/) - contents list, including Hoyle Blackjack
 [^ref-45]: [Casino Deluxe 2 disc, README.TXT (Internet Archive)](https://archive.org/download/casino-deluxe-2/Casino%20Deluxe%202.iso/README.TXT) – "The enclosed game disc also includes Hoyle ® Blackjack, which supports multiplayer internet play"
+[^ref-46]: [InterAction Magazine – Spring 1998 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Spring_1998_1998_Sierra_On-Line_US) - "All for WON"; Internet-only Games Collection including Hoyle Blackjack
+[^ref-47]: [Hoyle Blackjack technical notes, README.WRI, on the Casino Deluxe 2 disc (Internet Archive)](https://archive.org/download/casino-deluxe-2/Casino%20Deluxe%202.iso/INTERNET/README.WRI) - "Blackjack Tips and Suggestions": Windows 3.1/3.11 boot disk instructions, memory troubleshooting, Internet play
