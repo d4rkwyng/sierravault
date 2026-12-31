@@ -783,7 +783,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Stellar 7
 
 - **1990** — [[1990 - Stellar 7|Stellar 7]] — Last Updated: 2026-12-22
-- **1991** — [[1991 - Nova 9 - The Return of Gir Draxon|Nova 9: The Return of Gir Draxon]] — Last Updated: 2026-12-21
+- **1991** — [[1991 - Nova 9 - The Return of Gir Draxon|Nova 9: The Return of Gir Draxon]] — Last Updated: 2026-12-31
 - **1993** — [[1993 - Stellar 7 - Draxon's Revenge|Stellar 7: Draxon's Revenge]] — Last Updated: 2026-12-28
 - **1993** — [[1993 - Stellar-Fire|Stellar-Fire]] — Last Updated: 2026-12-29
 
