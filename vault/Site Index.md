@@ -206,7 +206,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1981** — [[1981 - Threshold|Threshold]] — Last Updated: 2026-12-04
 - **1982** — [[1982 - Cannonball Blitz|Cannonball Blitz]] — Last Updated: 2026-12-30
 - **1982** — [[1982 - Creepy Corridors|Creepy Corridors]] — Last Updated: 2026-12-31
-- **1982** — [[1982 - Dragon's Keep|Dragon's Keep]] — Last Updated: 2026-12-30
+- **1982** — [[1982 - Dragon's Keep|Dragon's Keep]] — Last Updated: 2026-12-31
 - **1982** — [[1982 - Laf Pak|Laf Pak]] — Last Updated: 2026-12-29
 - **1982** — [[1982 - Lunar Leeper|Lunar Leeper]] — Last Updated: 2026-12-29
 - **1982** — [[1982 - Marauder|Marauder]] — Last Updated: 2026-12-29
@@ -318,7 +318,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Education
 
-- **1982** — [[1982 - Bop-A-Bet|Bop-A-Bet]] — Last Updated: 2026-12-30
+- **1982** — [[1982 - Bop-A-Bet|Bop-A-Bet]] — Last Updated: 2026-12-31
 - **1983** — [[1983 - Learning with Leeper|Learning with Leeper]] — Last Updated: 2026-12-30
 - **1984** — [[1984 - Learning with FuzzyWOMP|Learning With Fuzzywomp]] — Last Updated: 2026-12-30
 - **1984** — [[1984 - Wizard of Id's WizMath|Wizard of Id's WizMath]] — Last Updated: 2026-12-30

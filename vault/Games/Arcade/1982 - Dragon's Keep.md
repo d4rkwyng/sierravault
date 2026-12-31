@@ -10,7 +10,7 @@ series: Hi-Res Learning
 engine: Dragon's Keep engine
 protagonist: Unnamed Child
 sierra_lineage: Core Sierra
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 description: Dragon's Keep is a children's educational adventure game by Al Lowe and
   friends, written in 1982 and first sold by SunnySide Soft for the Apple II, re-released
   by Sierra On-Line in 1983 and ported to the Atari 8-bit and Commodore 64 in 1984.
@@ -18,11 +18,11 @@ tags: [1980s, adventure, al-lowe, hi-res-learning, sierra]
 ---
 # Dragon's Keep
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-Dragon's Keep is a children's educational adventure game originally developed by SunnySide Soft and later published by Sierra On-Line[^ref-1]. Al Lowe wrote it in the summer of 1982[^ref-36], and SunnySide sold it for the Apple II for a few months[^ref-19]. Databases date that first release to 1982[^ref-1]; the earliest review found is in *Softalk*'s February 1983 issue, which lists it from Sunnyside Soft at $39.95[^ref-35]. Sierra re-released it for the Apple II in 1983 as a "Hi-Res Learning" title, and ported it to the Atari 8-bit and Commodore 64 in 1984[^ref-19][^ref-14][^ref-20]. A December 1983 *Windfall* report on the new educational titles says Sierra "acquired a product line developed by Sunnyside Soft" and that the Sunnyside founders, Michael and Rae Lynn MacChesney and Al and Margaret Lowe, "all wrote Dragon's Keep"[^ref-22]. The trade newsletter *Arcade Express* reported on 10 April 1983 that Sierra On-Line "has acquired the product line originally developed by Sunnyside Soft," naming Bop-A-Bet, Dragon's Keep and Troll's Tale[^ref-30]; Sierra Chest's page on the studio instead gives its status as "Absorbed by Sierra On-Line in 1982," so the sources disagree on the timing[^ref-32]. MobyGames compares it to Sierra's Hi-Res Adventures, such as Mission: Asteroid and Mystery House, but made for young children[^ref-1]. Creative Computing's November 1983 evaluation called it a game for children aged "seven and up"[^ref-25], and Family Computing listed it as ages 7+[^ref-26]. Not every source agrees: ANALOG's joint Atari review of *Dragon's Keep* and *Troll's Tale* describes the pair as a junior adventure for "children ages eight years and older"[^ref-28]. The player must find and free sixteen animals held by a magical dragon[^ref-1].
+Dragon's Keep is a children's educational adventure game originally developed by SunnySide Soft and later published by Sierra On-Line[^ref-1]. Al Lowe wrote it in the summer of 1982[^ref-36], and SunnySide sold it for the Apple II for a few months[^ref-19]. Databases date that first release to 1982[^ref-1]; the earliest review found is in *Softalk*'s February 1983 issue, which lists it from Sunnyside Soft at $39.95[^ref-35]. Sierra re-released it for the Apple II in 1983 as a "Hi-Res Learning" title, and ported it to the Atari 8-bit and Commodore 64 in 1984[^ref-19][^ref-14][^ref-20]. A December 1983 *Windfall* report on the new educational titles says Sierra "acquired a product line developed by Sunnyside Soft" and that the Sunnyside founders, Michael and Rae Lynn MacChesney and Al and Margaret Lowe, "all wrote Dragon's Keep"[^ref-22]. The trade newsletter *Arcade Express* reported on 10 April 1983 that Sierra On-Line "has acquired the product line originally developed by Sunnyside Soft," naming Bop-A-Bet, Dragon's Keep and Troll's Tale[^ref-30]; Sierra Chest's page on the studio instead gives its status as "Absorbed by Sierra On-Line in 1982," so the sources disagree on the timing[^ref-32]. Creative Computing's November 1983 evaluation called it a game for children aged "seven and up"[^ref-25], and Family Computing listed it as ages 7+[^ref-26]. Not every source agrees: ANALOG's joint Atari review of *Dragon's Keep* and *Troll's Tale* describes the pair as a junior adventure for "children ages eight years and older"[^ref-28]. The player must find and free sixteen animals held by a magical dragon[^ref-1].
 
 [[Al Lowe]], who later created the Leisure Suit Larry series, calls Dragon's Keep "the first computer game I ever programmed"[^ref-36]. In an Adventure Classic Gaming interview, Lowe said it was "an educational game for children, written for my son who was then 4 years old", and that "I made three games and published them myself before I ever met Ken Williams"[^ref-31]. Sierra Chest says the game was developed in the summer of 1982 with his wife Margaret Lowe and friends Mike and Rae Lynn MacChesney through their small software company Sunnyside Soft, and that it caught the attention of Sierra On-Line founders Ken and Roberta Williams[^ref-4].
 
@@ -74,7 +74,7 @@ The game included a large map with peel-off stickers as part of its packaging, a
 
 ### Contemporary Reviews
 
-The earliest review found, in *Softalk* (February 1983), said the game "really works": "The level of the vocabulary is appropriate and the content is challenging, yet manageable." It singled out the mood and tone, noting that children "are never put down for making moves that don't achieve the results they expected"[^ref-35]. *Softalk* gave SunnySide's price as $39.95[^ref-35]; Sierra's Apple II version was listed at $29.95[^ref-24][^ref-26], as was the Atari version in ANALOG[^ref-28]. The SCAT Newsletter gave $34.95 for the Atari version[^ref-29], and *Softalk*'s November 1983 buying guide listed the game from Sierra at the same price[^ref-41].
+The earliest review found, in *Softalk* (February 1983), said the game "really works": "The level of the vocabulary is appropriate and the content is challenging, yet manageable." It singled out the mood and tone, noting that children "are never put down for making moves that don't achieve the results they expected"[^ref-35]. *Softalk* gave SunnySide's price as $39.95[^ref-35]; Sierra's Apple II version was listed at $29.95[^ref-24][^ref-26], as was the Atari version in ANALOG[^ref-28]. The SCAT Newsletter gave $34.95 for the Atari version[^ref-29], and *Softalk*'s November 1983 buying guide, still giving Sunnyside Soft's name but now Sierra's address, also said $34.95[^ref-41].
 
 *Computer Gaming World* reviewed the Apple II version in its July–August 1983 issue. Bob Proctor noted that the game was "originally published by Sunnyside Software but now being marketed by Sierra On-line" at $29.95, and that it was "designed especially for second-graders". Proctor judged it "very well done" and concluded: "It is highly recommended"[^ref-16]. *Renga in Blue* also describes a long 1983 *InfoWorld* review by Jay Lucas, which opens with a complaint about the limited vocabularies of parser adventures and says the game "cleverly avoids" such issues[^ref-18].
 
@@ -94,7 +94,6 @@ A 2011 MobyGames player review of the Commodore 64 version, titled "Hours of fun
 
 **Aggregate Scores:**
 - **MobyGames:** 3.6/5 (7 player ratings)[^ref-1]
-- **My Abandonware:** 3/5[^ref-10]
 
 ## Development
 
@@ -108,7 +107,7 @@ Al Lowe was a music teacher when he bought an Apple II, around 1978-9 by his own
 
 Electronic Games' March 1984 listing credits the Apple II game as "Programmed by Al Lowe, Written by Mike MacChesney" and describes 16 captive animals[^ref-23]; *Peelings II* credits it "by Al Lowe and Michael MacChesney"[^ref-24].
 
-By later accounts, Sierra On-Line founders Ken and Roberta Williams came across the game at SunnySide's small booth at the San Francisco Applefest in December 1982[^ref-4][^ref-18]. *Softalk* reported in April 1983 that the Lowes and MacChesneys had "approached them with the proposition" that Sierra take over the rights, "saying they did not wish to give up any more of their time as professional educators to the business of software marketing"[^ref-34]. *Softalk*'s report on the show pictured Margaret Lowe of Sunnyside Soft demonstrating the company's other title, Bop-A-Bet[^ref-17]. Sierra re-released Dragon's Keep, and the deal launched Al Lowe's career in the game industry[^ref-4].
+By later accounts, Sierra On-Line founders Ken and Roberta Williams came across the game at SunnySide's small booth at the San Francisco Applefest in 1982[^ref-4][^ref-18]; the show was advertised for November 18–21[^ref-43]. *Softalk* reported in April 1983 that the Lowes and MacChesneys had "approached them with the proposition" that Sierra take over the rights, "saying they did not wish to give up any more of their time as professional educators to the business of software marketing"[^ref-34]. *Softalk*'s report on the show pictured Margaret Lowe of Sunnyside Soft demonstrating the company's other title, Bop-A-Bet[^ref-17]. Sierra re-released Dragon's Keep, and the deal launched Al Lowe's career in the game industry[^ref-4].
 
 Sierra Chest says the agreement covered a Sierra re-release and conversions for the Commodore 64, the Atari 400/800 and, with enhanced graphics, the IBM PC/PCjr[^ref-4].
 
@@ -135,7 +134,7 @@ Sierra Chest says the agreement covered a Sierra re-release and conversions for 
 
 ### Technical Achievements
 
-Dragon's Keep's pictures were made with The Graphics Magician, Penguin Software's graphics tool kit[^ref-22][^ref-8][^ref-19]. Sierra Chest calls the program behind it the "Dragon's Keep engine", written by Lowe in Applesoft BASIC, and says later Lowe games for young children reused it, namely Troll's Tale, Gelfling Adventure and Winnie the Pooh in the Hundred Acre Wood[^ref-37].
+Dragon's Keep's pictures were made with The Graphics Magician, Penguin Software's graphics tool kit[^ref-22][^ref-8][^ref-19]. Sierra Chest groups it with Troll's Tale, Gelfling Adventure and Winnie the Pooh in the Hundred Acre Wood under one "Dragon's Keep engine"[^ref-37]. How much code they shared isn't clear: Lowe wrote Dragon's Keep in Applesoft BASIC[^ref-36], while Jimmy Maher says that Troll's Tale was written in assembly language[^ref-44].
 
 ### Technical Specifications
 
@@ -162,7 +161,8 @@ Dragon's Keep's pictures were made with The Graphics Magician, Penguin Software'
 | Sierra Hi-Res Learning | 1983 | Apple II | Sierra re-release with map and stickers; parent guide © 1983 (DKD-001)[^ref-14][^ref-16][^ref-11] |
 | Sierra | 1984 | Atari 8-bit | Dave Scruton port[^ref-1][^ref-20] |
 | Sierra | 1984 | Commodore 64 | Al Lowe conversion[^ref-1][^ref-20] |
-| Sierra | 1984 | Apple II | Re-release alongside the ports, according to Retro365[^ref-19] |
+| Sierra | 1984 | Apple II | Re-release alongside the ports, according to Retro365[^ref-19]; comments in one surviving copy's program are dated June 5, 1984[^ref-47] |
+| Britannica | 1985 | Apple II | School edition with Britannica's own title screens[^ref-46] |
 | Sierra | 1984 (listed by MobyGames as PC Booter; unconfirmed) | IBM PC/PCjr | Peter Oliphant and Greg Rowland port listed in the © 1984 manual[^ref-20][^ref-13] |
 
 ### Technical Issues
@@ -184,7 +184,7 @@ Sierra hired Al Lowe after the deal, and Sierra Chest describes the game as the 
 
 ### Collections
 
-Dragon's Keep was originally published independently by Sunnyside Soft before being picked up by Sierra On-Line for wider distribution[^ref-4][^ref-16]. The game was part of Sierra's early 1980s educational software catalog and was included in their Hi-Res Learning series[^ref-11][^ref-14]; Giant Bomb files it under "Sierra's Hi-Res franchise"[^ref-12].
+In 1985 Encyclopaedia Britannica's educational arm sold Dragon's Keep to schools as part of *Early Learning Adventures*, with Learning with Leeper, Troll's Tale and Gelfling Adventure. The package had a teacher's manual and a workbook for each game[^ref-45][^ref-46].
 
 ### Fan Projects
 
@@ -199,7 +199,7 @@ Internet Archive hosts several versions of the game, including Apple II and Atar
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not sold on GOG or Steam
+- Not sold on GOG or Steam as of December 2026
 
 **Download / Preservation**
 - [Internet Archive – Apple II 4am Crack](https://archive.org/details/DragonsKeep4amCrack) – Preserved Apple II version
@@ -230,9 +230,7 @@ Internet Archive hosts several versions of the game, including Apple II and Atar
 [^ref-6]: [Internet Archive – Apple II 4am Crack](https://archive.org/details/DragonsKeep4amCrack) – credits, Apple II release date, preservation details
 [^ref-7]: [Pixelated Arcade – Dragon's Keep](https://www.pixelatedarcade.com/games/dragons-keep) – complete credits by platform, control information, packaging details
 [^ref-8]: [Gaming After 40 – Dragon's Keep Playthrough](http://gamingafter40.blogspot.com/2013/11/adventure-of-week-dragons-keep-1984.html) – detailed gameplay analysis, technical notes, related games
-[^ref-10]: [My Abandonware – Dragon's Keep](https://www.myabandonware.com/game/dragon-s-keep-4v3) – user rating
 [^ref-11]: [Glitchwave – Dragon's Keep](https://glitchwave.com/game/dragons-keep-a-hi-res-learning-game/) – version history, ratings, technical specifications
-[^ref-12]: [Giant Bomb – Dragon's Keep](https://www.giantbomb.com/dragons-keep/3030-10510/) – series classification ("Sierra's Hi-Res franchise")
 [^ref-13]: [MobyGames Forums – Dragon's Keep PC Version Discussion](https://www.mobygames.com/game/dragons-keep/forums/dga,2/dgm,230279) – PC version debate, preservation research
 [^ref-14]: [Internet Archive – Dragon's Keep Parent Guide](https://archive.org/stream/vgmuseum_sierra_dragonskeep-manual/dragonskeep-manual_djvu.txt) – Sierra Apple II parent guide DKD-001, "Dragon's Keep © 1983, Sierra On-Line, Inc."
 [^ref-16]: [Computer Gaming World Issue 3.4 (July–August 1983)](https://archive.org/details/Computer_Gaming_World_Issue_3.4) – Bob Proctor review: Apple II, $29.95, "originally published by Sunnyside Software but now being marketed by Sierra On-line"
@@ -262,3 +260,8 @@ Internet Archive hosts several versions of the game, including Apple II and Atar
 [^ref-40]: [Compute!'s Gazette, no. 18 (December 1984)](https://archive.org/details/computes-gazette-issue-18-december-1984) – joint review of the Commodore 64 versions of Dragon's Keep and Troll's Tale, ending on p. 86; $29.95
 [^ref-41]: [Softalk, November 1983](https://archive.org/details/softalkv4n03nov1983) – software listing: Dragon's Keep, Sierra On-Line, $34.95
 [^ref-42]: [Ahoy!, July 1984](https://archive.org/stream/ahoy_magazine/Ahoy-007_djvu.txt) – educational software article, p. 66: "Twenty-six different locations can be explored"; grades 2 to 4
+[^ref-43]: [Softalk, November 1982 (Internet Archive)](https://archive.org/details/softalkv3n03nov1982/page/n302) – advertisement: "Applefest/San Francisco will be held Thursday through Sunday, November 18-21, 1982 at San Francisco's Brooks Hall/Civic Center"
+[^ref-44]: [The Digital Antiquarian – Splendid Isolation: Sierra at Mid-Decade](https://www.filfre.net/2015/08/splendid-isolation-sierra-at-mid-decade/) – Jimmy Maher on Lowe writing Troll's Tale in assembly language at Sierra
+[^ref-45]: [MOCAGH – Early Learning Adventures](http://www.mocagh.org/loadpage.php?query=[publisher]Britannica) – Britannica's classroom package: four Sierra games, teacher's manual, student workbooks
+[^ref-46]: [Internet Archive – Early Learning Adventures: Dragon's Keep](https://archive.org/details/EarlyLearningAdventuresDragonsKeep4amCrack) – item notes: 1985 re-release "distributed by Encyclopaedia Britannica Educational Corporation"
+[^ref-47]: [Internet Archive – Dragon's Keep 1984](https://archive.org/details/DragonsKeep1984_4amCrack) – item notes: "This update is dated 1984-06-05 according to program comments"
