@@ -10,7 +10,7 @@ series: Metaltech
 engine: 3Space
 protagonist: HERC Pilot (player-named)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 description: 'Metaltech: Earthsiege is a 1994 mech combat simulation developed by Dynamix
   and published by Sierra On-Line for DOS, in which players pilot giant HERCs against
   the rebel Cybrid war machines.'
@@ -18,7 +18,7 @@ tags: [1990s, metaltech, sierra, simulation, two-guys]
 ---
 # Metaltech: Earthsiege
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -51,7 +51,7 @@ The player pilots a HERC for the Resistance.[^ref-9][^ref-11] Next Generation no
 
 ### Interface and Controls
 
-Earthsiege is played from a first-person perspective inside the cockpit of the HERCs.[^ref-1][^ref-4] There are eight HERCs. Their cockpits are laid out differently, but all show the same information, including speed, compass, energy, shields and weapons.[^ref-37]
+Earthsiege is played from a first-person perspective inside the cockpit of the HERCs.[^ref-1][^ref-4] There are eight HERCs, from the Roadrunner to the Colossus.[^ref-40] Their cockpits are laid out differently, but all show the same information, including speed, compass, energy, shields and weapons.[^ref-37]
 
 The game supports various input devices including keyboard, mouse, analog joystick, and specialized flight controllers like the Thrustmaster WCS, FCS and rudders, and Flightstick Pro.[^ref-13][^ref-26] The game is single-player only.[^ref-1][^ref-4]
 
@@ -63,19 +63,19 @@ Walking and aiming are separate: the torso turns and tilts independently of the 
 
 There are three modes of play. Instant Action starts a battle at once, Single Mission offers a choice of separate missions, and Career mode links missions into a campaign in which the player salvages parts and builds up a squad.[^ref-6] *PC Player* noted that some campaigns allow only three saves.[^ref-37]
 
-Computer Gaming World stressed that matching the correct HERC to the mission, and "equipping the right HERC with the correct weaponry," were vital to success.[^ref-26] The combat takes place across multiple locations including North America, South America, Antarctica, and Asia.[^ref-11] The game has at least 5 campaigns of about 7 missions each; success or failure can trigger secondary missions and campaigns, for 45 missions in 8 campaigns in all.[^ref-4][^ref-26]
+Computer Gaming World stressed that matching the correct HERC to the mission, and "equipping the right HERC with the correct weaponry," were vital to success.[^ref-26] The combat takes place across multiple locations including North America, South America, Antarctica, and Asia.[^ref-11] The career runs to 45 missions by *Computer Gaming World*'s count.[^ref-26] *PC Joker* wrote of 30.[^ref-44] Wikipedia divides the 45 into eight campaigns, with success or failure deciding which ones follow.[^ref-4]
 
 ### Combat and Tactics
 
-The Collection Chamber's reviewer singled out the enemy AI: Cybrids circle for a better position or use buildings as cover, and it is possible to "imagine tactical thoughts going through your opponent's minds."[^ref-6] Limbs, weapons and torso can each be shot away, though a heavily damaged enemy leaves less to salvage.[^ref-6]
+The Collection Chamber's reviewer singled out the enemy AI: Cybrids circle for a better position or use buildings as cover, and it is possible to "imagine tactical thoughts going through your opponent's minds."[^ref-6] Weapons can be linked into three firing chains, which can be changed in the middle of a fight.[^ref-43] Limbs, weapons and torso can each be shot away, though a heavily damaged enemy leaves less to salvage.[^ref-6]
 
-Up to three squad mates can join a mission.[^ref-36] The same reviewer found them capable enough to win some missions unaided, but poor against aircraft.[^ref-6] Computer Gaming World noted that a brief list of commands lets the player order comrades to patrol waypoints, attack targets or provide cover, but found that most "charge blindly into combat regardless of the pilot's skill level."[^ref-26]
+Up to three squad mates can join a mission.[^ref-36] The Collection Chamber's reviewer found them capable enough to win some missions unaided, but poor against aircraft.[^ref-6] Computer Gaming World noted that a short list of commands lets the player order comrades to patrol waypoints, attack targets or provide cover, but found that most "charge blindly into combat regardless of the pilot's skill level."[^ref-26]
 
 The pace drew complaints. The Collection Chamber's reviewer disliked the long walks between fights, sometimes to a waypoint with a single building.[^ref-6] *PC Games* (UK) summed up the routine: "You amble to waypoint A, you shoot the bad guys, you leg it to waypoint B, you shoot the bad guys again."[^ref-38]
 
 ### Salvage and Customization
 
-In Career mode, parts recovered from destroyed enemies supply the player's own HERCs and weapons. *Power Play* warned that a player who loses too many HERCs without building replacements may not have enough for the next mission.[^ref-36] Next Generation noted that the game "forces players to carefully target their powerful weaponry... to cripple their opponents without blowing them up," since "only by collecting salvage and new technology from the husks of their foes' bots can an outclassed human army stand against inevitable defeat."[^ref-27] Computer Gaming World added that salvage is used "to build new HERCs and repair damaged ones."[^ref-26]
+In Career mode, parts recovered from destroyed enemies supply the player's own HERCs and weapons. *Power Play* warned that a player who loses too many HERCs without building replacements may not have enough for the next mission.[^ref-36] Next Generation noted that the game "forces players to carefully target their powerful weaponry... to cripple their opponents without blowing them up," since "only by collecting salvage and new technology from the husks of their foes' bots can an outclassed human army stand against inevitable defeat."[^ref-27] Computer Gaming World added that salvage is used "to build new HERCs and repair damaged ones", but complained that a player could finish the career by aborting about two-thirds of its missions.[^ref-26]
 
 ## Reception
 
@@ -87,8 +87,11 @@ In Career mode, parts recovered from destroyed enemies supply the player's own H
 | Computer Gaming World | 2.5/5 | Praised the "stunning graphics and animation"; criticized "overly difficult career missions" and "tiny, but irritating, glitches"[^ref-26][^ref-4] |
 | Power Play (Germany), January 1995 | 86% (Graphics 76%, Sound 64%) | Signed "mh"; about DM 120, with the speech pack sold separately[^ref-36] |
 | PC Player (Germany), January 1995 | 74/100 | Florian Stangl liked the "Mischung aus Action und Strategie" (mix of action and strategy), but found the graphics plain and missed a multiplayer mode[^ref-37] |
+| PC Joker (Germany), January 1995 | 72% | Keen robot fans would enjoy it, but ordinary simulation players should think twice[^ref-44] |
+| Play Time (Germany), January 1995 | Graphics 81%, Sound 79%, Fun 83% | Short notice; praised the battle atmosphere with the speech pack added[^ref-45] |
 | Joystick #56 (France), January 1995 | Technique 83, Intérêt 83 | "Plus inspiré de X-Wing que de Battledrome" (inspired more by X-Wing than by Battledrome)[^ref-39] |
 | PC Games (UK) #8 | 89% | "I think it's the best robot simulation in town"; warned that "you might just get bored of the gameplay after a while"[^ref-38] |
+| PC Zone #24 (UK), March 1995 | 87 | Review of the CD-ROM version: "The best of the bunch in terms of gameplay and presentation"[^ref-43] |
 | Electronic Entertainment, March 1995 | No overall score | Vox Day: "a good game that disappoints only because it contains the elements of a great game — but doesn't quite deliver on its promise"[^ref-32] |
 | Computer Player, April 1995 | 8/10 | Bernard Dy: it "does up the ante in the giant robot games", though the plot is "a little thin"[^ref-33] |
 | PC Games (UK) #9, April 1995 | 85% | Review of the CD-ROM version[^ref-34] |
@@ -106,7 +109,7 @@ The Collection Chamber retrospective concludes that "EarthSiege is one of the mo
 
 ### Origins
 
-Dynamix had developed MechWarrior (1989) under its earlier publishing agreement with Activision.[^ref-2] The author of Remember PC DOS Games found no details about the decision to build a BattleTech competitor and guesses that Activision still held the BattleTech rights; on that reading, Dynamix created the Metaltech Universe as a setting it could develop over multiple games.[^ref-2] *The Encyclopedia of Science Fiction* states outright that Dynamix lost the Battletech licence to Activision and made its own version in response.[^ref-42] MobyGames notes that Earthsiege is not part of FASA's BattleTech universe, "though the resemblances are too close for legal comfort."[^ref-1] Sources differ on series order: Wikipedia and The Collection Chamber call Earthsiege the first Metaltech game,[^ref-4][^ref-6] while the Sierra Wiki names Metaltech: Battledrome as the first, released the same year.[^ref-5]
+Dynamix had developed MechWarrior (1989) under its earlier publishing agreement with Activision.[^ref-2] The author of Remember PC DOS Games found no details about the decision to build a BattleTech competitor and guesses that Activision still held the BattleTech rights; on that reading, Dynamix created the Metaltech Universe as a setting it could develop over multiple games.[^ref-2] *The Encyclopedia of Science Fiction* states outright that Dynamix lost the Battletech licence to Activision and made its own version in response.[^ref-42] MobyGames notes that Earthsiege is not part of FASA's BattleTech universe, "though the resemblances are too close for legal comfort."[^ref-1] Sources differ on series order: Wikipedia and The Collection Chamber call Earthsiege the first Metaltech game,[^ref-4][^ref-6] while the Sierra Wiki names Metaltech: Battledrome as the first, released the same year.[^ref-5] Sierra's own British advertisement called Battledrome "the sequel to EarthSiege".[^ref-46]
 
 Game design is credited to Mark Crowe and David Selle, with Crowe also producing; Paul Bowman was lead programmer and Robert Caracol art director, and Tim Gift and Caedmon Irias are credited for the HERC animation technology.[^ref-1] Crowe, best known for creating the Space Quest series with his fellow "Guy from Andromeda" Scott Murphy, had moved to Dynamix after Space Quest IV and worked on the Earthsiege series there.[^ref-25]
 
@@ -141,11 +144,15 @@ Credits for the DOS version, as listed by MobyGames:[^ref-28]
 
 Earthsiege was built on Dynamix's 3-Space engine.[^ref-12]
 
-The Sierra Help Pages' wiki lists the minimum requirements as an Intel i386 DX33 processor, 4 MB RAM and MS-DOS 5.0, matching Computer Gaming World's spec box (386-33 MHz, 4 MB RAM, MS-DOS 5.0),[^ref-13][^ref-26] while The Sierra Help Pages give a 386SX minimum.[^ref-14] Supported sound hardware included Sound Blaster, Pro Audio Spectrum, AdLib, Gravis Ultra Sound, Ensoniq SoundScape, and General MIDI.[^ref-14]
+The manual asks for a 33 MHz 386DX, 4 MB of RAM, MS-DOS 5.0 and a VGA display, and recommends a 486/33.[^ref-40] The floppy version takes about 23 MB of hard disk space, plus 8 MB for the speech pack; a full install of the CD version takes about 4 MB.[^ref-40] The manual names the Sound Blaster, AdLib and Roland cards and General MIDI.[^ref-40] The Sierra Help Pages add the Pro Audio Spectrum, Gravis Ultrasound and Ensoniq SoundScape.[^ref-14]
+
+### Release Date
+
+October 25, 1994 comes from GameFAQs and The Sierra Chest.[^ref-9][^ref-29] We found no Sierra document that gives the day. In Britain, a Sierra advertisement promised the floppy version for November 1994.[^ref-46]
 
 ### Editions and Re-releases
 
-Earthsiege was sold for DOS on 3.5" floppy disks and on CD-ROM. Sierra's Holiday 1994 price list has them at $54.95 and $59.95.[^ref-41] The Sierra Help Pages' wiki gives the floppy edition as five 3.5" diskettes and the CD-ROM edition as one disc.[^ref-13] In 1994 a speech pack was released that adds digitized speech for some characters, and Wikipedia states that the CD-ROM version was released with this feature; see [[1994 - Metaltech - Earthsiege Speech Pack|Metaltech Earthsiege Speech Pack]].[^ref-4]
+Earthsiege was sold for DOS on 3.5" floppy disks and on CD-ROM. Sierra's Holiday 1994 price list has them at $54.95 and $59.95.[^ref-41] The Sierra Help Pages' wiki gives the floppy edition as five 3.5" diskettes and the CD-ROM edition as one disc.[^ref-13] The CD-ROM version includes the whole speech pack, which adds digitized voices to messages and dialog. Owners of the floppy version had to buy it separately; see [[1994 - Metaltech - Earthsiege Speech Pack|Metaltech Earthsiege Speech Pack]].[^ref-40]
 
 MyAbandonware lists releases in Germany and the United States (1994), the United States (1996), Brazil (1997), Germany (1999) and worldwide (2015).[^ref-15] The Sierra Chest lists Earthsiege on page 21 of The Game Catalogue 1996-1997 under "Sierra Originals".[^ref-30] It was also included in the German releases *Best of Sierra: Limited Edition* and *Best of Sierra Nr.1*,[^ref-29] and MobyGames dates Best of Sierra Nr. 1 to 1997.[^ref-28]
 
@@ -168,7 +175,7 @@ The sequel, EarthSiege II, was "HUGE when it was released in 1996, garnering mos
 
 ### Preservation Status
 
-Hi-Rez Studios made the Earthsiege series available for free; PC Gamer's report, archived in October 2015, said "Hi-Rez has made all the Tribes games available for free, as well as the Earthsiege series that predated it."[^ref-31] The Collection Chamber has created a custom installer using DOSBox DAUM that brings the game to modern systems, with the manual, reference card, and expansion pack included.[^ref-6] Version 2 of this preservation package (released January 27, 2023) fixed the Campaign 4, Mission 8 crash issue and improved the installer package.[^ref-6]
+Hi-Rez Studios made the Earthsiege series available for free; PC Gamer's report, archived in October 2015, said "Hi-Rez has made all the Tribes games available for free, as well as the Earthsiege series that predated it", and added that it was not clear whether the offer was temporary.[^ref-31] The game is not sold on Steam or GOG as of December 2026. The Collection Chamber has created a custom installer using DOSBox DAUM that brings the game to modern systems, with the manual, reference card, and expansion pack included.[^ref-6] Version 2 of this preservation package (released January 27, 2023) fixed the Campaign 4, Mission 8 crash issue and improved the installer package.[^ref-6]
 
 ## Downloads
 
@@ -231,6 +238,10 @@ Hi-Rez Studios made the Earthsiege series available for free; PC Gamer's report,
 [^ref-37]: [PC Player 1/95, p. 115 (Internet Archive scan)](https://archive.org/details/PC-Player-German-Magazine-1995-01) – review, 74; eight HERCs, cockpit elements, save limit
 [^ref-38]: [PC Games (UK) issue 8, p. 65 (Internet Archive scan)](https://archive.org/details/pcgames-08) – review, 89%
 [^ref-39]: [Joystick #56, January 1995, p. 204 (Internet Archive scan)](https://archive.org/details/joystick056) – ratings guide; full test on p. 84
-[^ref-40]: [Earthsiege manual, p. 77 (Internet Archive)](https://archive.org/details/EarthSiege_Manual) – cast and voice talent credits
+[^ref-40]: [Earthsiege manual (Internet Archive)](https://archive.org/details/EarthSiege_Manual) – pp. 7–8: speech pack, CD version and system requirements; pp. 50–53: the eight HERCs; p. 77: cast and voice talent
 [^ref-41]: [InterAction, Holiday 1994 (Internet Archive scan)](https://archive.org/details/022_interaction_volume_7_number_2_holiday_1994) – price list: MS DOS $54.95, MS DOS CD $59.95
 [^ref-42]: [The Encyclopedia of Science Fiction – Metaltech](https://sf-encyclopedia.com/entry/metaltech) – loss of the Battletech licence to Activision; origin of the Metaltech setting
+[^ref-43]: [PC Zone #24, March 1995 (Internet Archive scan)](https://archive.org/details/PCZONE024) – review of the CD-ROM version, pp. 88–90: score 87, firing chains, salvage, 386DX33 minimum
+[^ref-44]: [PC Joker 1/95, p. 34 (Internet Archive scan)](https://archive.org/details/pcjokerdezember1994images) – review signed "mic": 72%, "In 30 Einsätzen", eight HERCs
+[^ref-45]: [Play Time, January 1995, p. 42 (Internet Archive scan)](https://archive.org/details/play-time-1995-01) – short review: Grafik 81%, Sound 79%, Fun 83%
+[^ref-46]: [PC Zone #21, December 1994 (Internet Archive scan)](https://archive.org/details/PC_Zone_21_December_1994) – Sierra advertisement: "Available on PC 3.5 November '94"; calls Battledrome "the sequel to EarthSiege"
