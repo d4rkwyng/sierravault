@@ -66,37 +66,6 @@ A month earlier the magazine had surveyed budget software. It said the Crazy Nic
 
 A guest reviewer on the blog Super Adventures in Gaming tried the pack in 2011 and complained of slow movement and poor controls: "If the games responded to your controls in a timely manner, they might have been entertaining for a minute or two. As they stand, they're a horrible, horrible mess and a complete waste of time"[^ref-8].
 
-## Reception
-
-### Contemporary Reviews
-
-Contemporary press coverage of the pack came in short notices, one of which passed a one-line verdict.
-
-| Source | Date | Type | Notes |
-|--------|------|------|-------|
-| *Computer Gaming World* #98, "Gaming Lite" survey | September 1992 | Survey of budget software | Covers all five Crazy Nick's packs[^ref-27] |
-| *Computer Gaming World* #99, "Taking A Peek" | October 1992 | Capsule preview | "For the truly masochistic"[^ref-28] |
-| *PC Games* #17, "Software for $9.95" | October 1992 | News item | Lists all five packs[^ref-29] |
-| *Game Players PC Entertainment* Vol. 5 No. 4, news column | 1992 (cover: "Display Until September 8, 1992") | News item | Line "on shelves now"[^ref-30] |
-
-*Computer Gaming World*'s September 1992 survey of budget software gave the line's price as $9.95, "pre-printed on the packaging as 'marked down' from $14.95 — although we know of no copies released at the higher price". It said each pack had "two or three games of varying quality with VGA / EGA graphics and full sound support", and listed this one as "Roger Wilco's Spaced Out Game Pack (with Ms. Astro Chicken, Monolith Burger and Sand Skimmer)". It gave no verdict on this pack.[^ref-27]
-
-The magazine's October 1992 "Taking A Peek" column gave the pack its own entry: "If you didn't have enough quarters to play Ms. Astro Chicken in Space Quest IV, if you didn't get enough quality time with the Monolith Burger assembly machine, or if you just didn't get to see the gory death screen enough times in the sand skimmer sequence, then Sierra opens up this little space portal of opportunity to give expression to unsatisfied drives. Cut and pasted out of the Space Quest game, this package is for the truly masochistic." It listed the price as $9.95.[^ref-28]
-
-*PC Games* listed the pack in an October 1992 news item on the line: "From the galaxy of Space Quest adventures comes Skimmer Ride, Monolith Burger, and the Scumsoft exclusive Ms. Astro Chicken."[^ref-29] *Game Players PC Entertainment*'s news column reported that "on shelves now is a new line of $9.95 titles called Nick's Picks", in which "Sierra has extracted sections of games from previous titles and coupled them with some famous Sierra personas", and named this pack among the five. It was a news mention, not a review.[^ref-30]
-
-Sierra had announced the line in InterAction, Summer 1992 (News Notes, pages 14–15)[^ref-5][^ref-18]. The Sierra Chest's reviews tab reads "No reviews yet"[^ref-26].
-
-### Modern Assessment
-
-A 2011 retrospective, a guest post by mecha-neko on the Super Adventures in Gaming blog, was strongly negative[^ref-8]. It concluded: "If the games responded to your controls in a timely manner, they might have been entertaining for a minute or two. As they stand, they're a horrible, horrible mess and a complete waste of time"[^ref-8].
-
-User comments on MyAbandonware are more fond. One commenter called it "An absolute must have for Space Quest fans," and another remembered playing it at a parent's office[^ref-4]. The page shows a 5/5 rating from 4 votes[^ref-4].
-
-**Aggregate Scores:**
-- **MyAbandonware:** 5/5 (4 votes)[^ref-4]
-- **FreeGameEmpire:** 3/5 (1 rating)[^ref-7]
-
 ## Development
 
 ### Origins
@@ -133,7 +102,7 @@ ScummVM recognizes the pack's files[^ref-17].
 
 ## Legacy
 
-No sales figures have been found. Sierra said in its Winter 1992 magazine that "bargain software lovers made the first five titles of Nick's Picks such a hit" that five more were on the way. Those were new action games, not pieces of older ones[^ref-32]. The original five were still being advertised in Spring 1993[^ref-31].
+Sierra said in its Winter 1992 magazine that "bargain software lovers made the first five titles of Nick's Picks such a hit" that five more were on the way. Those were new action games, not pieces of older ones[^ref-32]. The original five were still being advertised in Spring 1993[^ref-31].
 
 ### Collections
 
@@ -169,10 +138,7 @@ The other four packs in the first series are[^ref-3][^ref-18]:
 [^ref-1]: [MobyGames – Roger Wilco's Spaced Out Game Pack](https://www.mobygames.com/game/95475/crazy-nicks-software-picks-roger-wilcos-spaced-out-game-pack/) – game description, developer/publisher, release year, perspectives
 [^ref-2]: [MobyGames – Roger Wilco's Spaced Out Game Pack: DOS credits](https://www.mobygames.com/game/95475/crazy-nicks-software-picks-roger-wilcos-spaced-out-game-pack/credits/dos/) – 7 people credited; Director Bill Davis
 [^ref-3]: [PCGamingWiki – Crazy Nick's Software Picks (series)](https://www.pcgamingwiki.com/wiki/Series:Crazy_Nick%27s_Software_Picks) – lists the five series titles, all 1992
-[^ref-4]: [MyAbandonware – Roger Wilco's Spaced Out Game Pack](https://www.myabandonware.com/game/crazy-nick-s-software-picks-roger-wilco-s-spaced-out-game-pack-36v) – user rating, DOSBox note, download size, user comments
-[^ref-5]: [Sierra Chest – Publications](https://sierrachest.com/index.php?a=games&id=720&title=crazy-nick-roger&fld=publications) – InterAction Summer 1992, pages 14–15, News Notes
 [^ref-6]: [PCGamingWiki – Roger Wilco's Spaced Out Game Pack](https://www.pcgamingwiki.com/wiki/Roger_Wilco's_Spaced_Out_Game_Pack) – engine (SCI1.1), availability (retail)
-[^ref-7]: [Free Game Empire – Roger Wilco's Spaced Out Game Pack](https://www.freegameempire.com/games/Crazy-Nick-s-Software-Picks-Roger-Wilco-s-Spaced-Out-Game-Pack) – user rating (3/5 from 1 rating)
 [^ref-8]: [Super Adventures in Gaming – Crazy Nick's Software Picks: Roger Wilco's Spaced Out Game Pack (guest post, 2011)](http://superadventuresingaming.blogspot.com/2011/04/crazy-nicks-software-picks-roger-wilcos.html) – retrospective review by mecha-neko; control and sound complaints
 [^ref-16]: [Sierra Chest – Roger Wilco's Spaced Out Game Pack: General](https://www.sierrachest.com/index.php?a=games&id=720&title=crazy-nick-roger&fld=general) – series background, source games, game objectives, single 3.5" floppy
 [^ref-17]: [ScummVM – SCI detection table (engines/sci/detection_tables.h)](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/detection_tables.h) – `cnick-sq` detection entry and data-file sizes
@@ -184,7 +150,6 @@ The other four packs in the first series are[^ref-3][^ref-18]:
 [^ref-23]: [Wikipedia – Space Quest III](https://en.wikipedia.org/wiki/Space_Quest_III) – Astro Chicken mini-game and demo
 [^ref-24]: [Sierra Chest – Roger Wilco's Spaced Out Game Pack: Making of](https://www.sierrachest.com/index.php?a=games&id=720&title=crazy-nick-roger&fld=making) – credits
 [^ref-25]: [Sierra Chest – Roger Wilco's Spaced Out Game Pack: Packaging & content](https://www.sierrachest.com/index.php?a=games&id=720&title=crazy-nick-roger&fld=box) – PC, 3.5" floppy, blister card
-[^ref-26]: [Sierra Chest – Roger Wilco's Spaced Out Game Pack: Reviews](https://www.sierrachest.com/index.php?a=games&id=720&title=crazy-nick-roger&fld=reviews) – "No reviews yet"
 [^ref-27]: [Computer Gaming World #98, September 1992 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_98) – "Plays Great, Less Filling: Welcome To Gaming Lite" budget-software survey (pp. 74–78); Crazy Nick's line and this pack on p. 76
 [^ref-28]: [Computer Gaming World #99, October 1992 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_99) – "Taking A Peek", pp. 12 and 14: Roger Wilco's Spaced Out Game Pack entry
 [^ref-29]: [PC Games #17, October 1992 (Internet Archive)](https://archive.org/details/pcgames-issue-17-october-1992) – news item "Software for $9.95" (signed D.M.), p. 14: lineup, one 3.5" low-density disk, EGA/VGA, 286 and 640K minimum
