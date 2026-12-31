@@ -10,7 +10,7 @@ series: Hi-Res Learning Series
 engine: Unknown
 protagonist: Boxing Glove (player-controlled)
 sierra_lineage: Sierra Published
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 description: Bop-A-Bet is an Apple II alphabet game for young children, created in 1982 by Al and
   Margaret Lowe and Mike and Rae Lynn MacChesney as Sunnyside Soft and republished by Sierra
   On-Line in 1983 in its Hi-Res Learning series.
@@ -18,7 +18,7 @@ tags: [1980s, educational, hi-res-learning-series, sierra]
 ---
 # Bop-A-Bet
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -139,7 +139,7 @@ All but one of the original 200 Sunnyside Soft copies sold.[^ref-2] The Sierra O
 
 Period sources differ on the price, and Softalk printed both figures in its February 1983 issue: $29.95 in its Home Education listing and $34.95 at the foot of its own review. Computer Gaming World and InfoWorld also gave $34.95.[^ref-27][^ref-32][^ref-41] Sierra's edition was $29.95 in Family Computing's January 1984 guide.[^ref-42] Softalk's December 1983 listing of Sierra's educational titles gave Bop-A-Bet at $27.95.[^ref-35]
 
-The game's main legacy is its connection to Al Lowe's career. Sunnyside Soft took a booth at the San Francisco Applefest in late 1982. *Renga in Blue* dates the show to early December, while Retro365 gives both November and December. Softalk's January 1983 show report pictured Margaret Lowe demonstrating Bop-A-Bet there.[^ref-3][^ref-28][^ref-29] Retro365 says Ken and Roberta Williams met the Sunnyside Soft team there, before Sierra acquired the product line and eventually hired Al Lowe.[^ref-3] Lowe went on to create the Leisure Suit Larry series.
+The game's main legacy is its connection to Al Lowe's career. Sunnyside Soft took a booth at the San Francisco Applefest in late 1982. The show was advertised in *Softalk* for November 18–21, although *Renga in Blue* places it in early December.[^ref-60] Softalk's January 1983 show report pictured Margaret Lowe demonstrating Bop-A-Bet there.[^ref-3][^ref-28][^ref-29] Retro365 says Ken and Roberta Williams met the Sunnyside Soft team there, before Sierra acquired the product line and eventually hired Al Lowe.[^ref-3] Lowe went on to create the Leisure Suit Larry series.
 
 ### Collections
 
@@ -217,3 +217,4 @@ Bop-A-Bet was one of the small independent titles that Sierra bought in 1983 to 
 [^ref-42]: [Family Computing, January 1984 (Internet Archive)](https://archive.org/details/family-computing-05) – p. 136, Software Guide: Sierra edition, ratings, $29.95, "joystick optional"
 [^ref-43]: [Al Lowe – Disc-O-Graphy](https://allowe.com/al/disc-o-graphy.html) – "1982 Bop-A-Bet", with the comment "The cult classic"
 [^ref-44]: Sunnyside Soft box, front cover (1982) – "An A-mazing Alphabet Game"
+[^ref-60]: [Softalk, November 1982 (Internet Archive)](https://archive.org/details/softalkv3n03nov1982/page/n302) – advertisement: "Applefest/San Francisco will be held Thursday through Sunday, November 18-21, 1982"
