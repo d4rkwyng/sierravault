@@ -24,10 +24,10 @@ last_modified: 2026-11-12T12:00:00-07:00
 
 3-D Ultra MiniGolf Deluxe is a miniature golf game for Windows, developed by [[Dynamix]] and published by [[Sierra On-Line]] in July 1998[^ref-28][^ref-30]. It is an expanded edition of [[1997 - 3-D Ultra MiniGolf|3-D Ultra MiniGolf]]: nine new holes join the original eighteen, for 27 in all, along with a choice of clubs and built-in online play[^ref-28][^ref-32][^ref-47].
 
-The Personal Caddy PC Golf Software Library, quoted on Sierra's site, called it "a strange hybrid of golf, pool, and pinball"[^ref-33]. Reviewers liked the wild new courses but were split on whether nine of them justified a full release[^ref-39][^ref-34][^ref-40]. It was reissued in 1999 as *MaxiMiniGolf* in Germany and *MiniGolf Fantasy* in France[^ref-36][^ref-37].
+The Personal Caddy PC Golf Software Library, quoted on Sierra's site, called it "a strange hybrid of golf, pool, and pinball"[^ref-33]. Several reviewers thought nine new holes too few for a stand-alone release[^ref-39][^ref-34][^ref-40]. It was reissued in 1999 as *MaxiMiniGolf* in Germany and *MiniGolf Fantasy* in France[^ref-36][^ref-37].
 
 > [!info]- Game Info
-> **Developer:** [[Dynamix]][^ref-2]
+> **Developer:** [[Dynamix]][^ref-28]
 > **Designer:** Kevin Ryan; Jeffrey Tunnell (co-designer)[^ref-18]
 > **Publisher:** [[Sierra On-Line]][^ref-30]
 > **Platforms:** Windows[^ref-10]
