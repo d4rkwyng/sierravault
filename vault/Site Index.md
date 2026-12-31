@@ -323,7 +323,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1984** — [[1984 - Learning with FuzzyWOMP|Learning With Fuzzywomp]] — Last Updated: 2026-12-30
 - **1984** — [[1984 - Wizard of Id's WizMath|Wizard of Id's WizMath]] — Last Updated: 2026-12-30
 - **1984** — [[1984 - Wizard of Id's WizType|Wizard of Id's WizType]] — Last Updated: 2026-12-30
-- **1992** — [[1982 - Alphabet Blocks|Alphabet Blocks]] — Last Updated: 2026-12-30
+- **1992** — [[1982 - Alphabet Blocks|Alphabet Blocks]] — Last Updated: 2026-12-31
 - **1993** — [[1993 - Early Math|Early Math]] — Last Updated: 2026-12-30
 - **1993** — [[1993 - Kids' Typing|Kid's Typing]] — Last Updated: 2026-12-30
 - **1993** — [[1993 - Ready, Set, Read with Bananas & Jack|Ready, Set, Read with Bananas & Jack]] — Last Updated: 2026-12-30
