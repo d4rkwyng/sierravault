@@ -11,16 +11,15 @@ series: 3-D Ultra
 engine: Unknown/unnamed
 protagonist: N/A (Player-controlled RC cars)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-27'
+last_updated: '2026-12-31'
 description: '3-D Ultra Radio Control Racers Deluxe: Traxxas Edition is an arcade-style
   RC racing game developed by Dynamix and published by Sierra On-Line in 2000, an expanded
   update of the 1999 original with sixteen tracks and new Soccer and Battle Ball modes.'
 tags: [2000s, 3-d-ultra, racing, sierra]
-last_modified: 2026-11-12T12:00:00-07:00
 ---
 # 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -113,7 +112,7 @@ The six power-ups are the same as in the original, and they can be disabled:[^re
 | *Computer Shopper* | January 2001 | 7.0/10 | Rick Broida[^ref-40] |
 | Neoseeker | November 23, 2000 | 78% | Adam Byrant[^ref-2] |
 | All Game Guide | — | 60% | —[^ref-22] |
-| Gamekult | September 2000 | 50% | Christian Sonnic[^ref-22][^ref-32] |
+| Gamekult | September 2000 | 5/10 | Christian Sonnic[^ref-46] |
 
 MobyGames averages the All Game Guide and Gamekult scores at 55%.[^ref-22]
 
@@ -121,7 +120,7 @@ GameSpot wrote that "While the graphics and sound could have been better, the fa
 
 IGN called it "an excellent title that the whole family will go head over heels for", but wanted Internet play and "more vicious weaponry".[^ref-37] *Computer Shopper* thought adults were "likely to tire of it fairly quickly, but the game is fun while it lasts".[^ref-40]
 
-Neoseeker called the tracks "very well crafted" but the cars "incredibly small and pixilated", and named the sound as its biggest problem. It judged that "the weak points tend to outweigh the strong ones, therefore making this game better left on the shelves of the local game retailer rather than your home shelves," though it allowed that younger players might enjoy it.[^ref-2]
+Neoseeker called the tracks "very well crafted" but the cars "incredibly small and pixilated", and named the sound as its biggest problem. It judged that "the weak points tend to outweigh the strong ones, therefore making this game better left on the shelves of the local game retailer rather than your home shelves," though it allowed that younger players might enjoy it.[^ref-2] Gamekult liked the low price and the football mode, but found the tracks too alike and the game soon exhausted.[^ref-46]
 
 ## Development
 
@@ -170,7 +169,7 @@ A later Sierra product page lists Windows 95, 98 and 2000, and 90 MB of disk spa
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
 | Original (3-D Ultra Radio Control Racers) | September 16, 1999 | Windows | First publication date in Sierra's copyright registration;[^ref-24] initial release with 8 tracks[^ref-28] |
-| Deluxe: Traxxas Edition (2.0) | August 2000 | Windows | On sale by August 16;[^ref-25] databases give dates from August 9 (Amazon) to September 4 (The Sierra Chest) and November 2 (GameSpy)[^ref-5][^ref-9][^ref-7] |
+| Deluxe: Traxxas Edition (2.0) | August 2000 | Windows | On sale by August 16;[^ref-25] databases give August 9 (Amazon),[^ref-5] August 11 (IGN),[^ref-47] September 4 (The Sierra Chest)[^ref-9] and November 2 (GameSpy)[^ref-7] |
 
 ## Legacy
 
@@ -182,7 +181,7 @@ GameSpy's page for this edition mentions the compilation *Planes, Trains & Autom
 
 ### Fan Projects
 
-RC Racers LAN Mod, an unofficial fan mod released in November 2026 and updated that December, adds local-network multiplayer for up to four players to the Deluxe edition, with computer players filling empty slots, plus a borderless window and full-screen races. It supports three version 2.0 builds: the English Deluxe, the English Traxxas Edition and the German Graupner Edition. Its author says it has only been tested on Linux with Wine/Proton.[^ref-23]
+RC Racers LAN Mod, an unofficial fan mod released in November 2026 and updated that December, adds local-network multiplayer for up to four players to the Deluxe edition, with computer players filling empty slots (Soccer and Battle Ball stay limited to two), plus a borderless window and full-screen races. It supports three version 2.0 builds: the English Deluxe, the English Traxxas Edition and the German Graupner Edition. Its author says it has only been tested on Linux with Wine/Proton.[^ref-23]
 
 ## Downloads
 
@@ -239,9 +238,9 @@ RC Racers LAN Mod, an unofficial fan mod released in November 2026 and updated t
 [^ref-21]: [Sierra Entertainment – 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition (Wayback, 2003)](https://web.archive.org/web/20031003001620/http://www.sierra.com/product.do?gamePlatformId=292) – Sierra's product page: "hot-selling" original, eight new tracks, Windows 95/98/2000, Pentium 90 MHz, 32 MB RAM, 4X CD-ROM, 90 MB hard drive space
 
 [^ref-22]: [MobyGames – 3-D Ultra Radio Control Racers Deluxe: Traxxas Edition reviews](https://www.mobygames.com/game/192321/3-d-ultra-radio-control-racers-deluxe-traxxas-edition/reviews/) – critic average 55% based on 2 ratings (All Game Guide 60%, Gamekult 50%)
-[^ref-23]: [GitHub – Berny23/rcracers-lan](https://github.com/Berny23/rcracers-lan) – unofficial LAN multiplayer mod for the Deluxe edition: up to 4 players, Traxxas (English, built June 6, 2000) and Graupner (German, built July 28, 2000) editions, version 2.0; v1.0.0 released November 4, 2026; v1.1.0 December 13, 2026
+[^ref-23]: [GitHub – Berny23/rcracers-lan](https://github.com/Berny23/rcracers-lan) – unofficial LAN multiplayer mod for the Deluxe edition: up to 4 players, English Traxxas Edition (built June 6, 2000), English Deluxe (June 28, 2000) and German Graupner Edition (July 28, 2000), all version 2.0; v1.0.0 released November 4, 2026; v1.1.0 December 13, 2026
 
-[^ref-24]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – PA0000967779, 3D Ultra Radio Control Racers; first published September 16, 1999
+[^ref-24]: [US Copyright Office public records](https://publicrecords.copyright.gov/detailed-record/voyager_11784653) – PA0000967779, 3D Ultra Radio Control Racers; first published September 16, 1999
 [^ref-25]: [Sierra – RC Racers Deluxe home page (Wayback, August 16, 2000)](https://web.archive.org/web/20000816000106/http://www.nowthisisfun.com:80/rcracers/home.html) – "Now Available!"; July 17 demo; full version "coming August 2000"
 [^ref-26]: [Sierra – The RC Racers Tracks (Wayback, December 2000)](https://web.archive.org/web/20001214234500/http://www.nowthisisfun.com:80/rcracers/tracks.html) – all sixteen tracks
 [^ref-27]: [GameSpot – Radio Control Racers Deluxe: Traxxas Edition review](https://www.gamespot.com/reviews/radio-control-racers-deluxe-traxxas-edition-review/1900-2630568/) – Trey Walker, 7.1 (published September 20, 2000 per the page's metadata; its byline shows 2006)
@@ -249,7 +248,6 @@ RC Racers LAN Mod, an unofficial fan mod released in November 2026 and updated t
 [^ref-29]: [The Adrenaline Vault – review, page 2 (Wayback)](https://web.archive.org/web/20030926130255/http://www.avault.com/reviews/review_temp.asp?game=rcrd&page=2) – power-ups, vehicles, hazards
 [^ref-30]: [The Adrenaline Vault – review, page 3 (Wayback)](https://web.archive.org/web/20041120230747/http://www.avault.com/reviews/review_temp.asp?game=rcrd&page=3) – graphics, controls, multiplayer
 [^ref-31]: [Sierra – RC Racers power-ups (Wayback, January 2001)](https://web.archive.org/web/20010118233500/http://www.nowthisisfun.com:80/rcracers/powerups.html)
-[^ref-32]: [German Wikipedia – Funk-Flitzer](https://de.wikipedia.org/wiki/Funk-Flitzer) – cites the Gamekult review by Christian Sonnic
 [^ref-33]: [MobyGames – 3-D Ultra Radio Control Racers (1999)](https://www.mobygames.com/game/3044/3-d-ultra-radio-control-racers/) – project leader Randy Thompson; the original game
 [^ref-34]: [Sierra – RC Racers system requirements (Wayback, August 2000)](https://web.archive.org/web/20000818044554/http://www.nowthisisfun.com:80/rcracers/sysreqs.html)
 [^ref-35]: [The Sierra Chest – Traxxas Edition box scans](https://www.sierrachest.com/index.php?a=games&id=250&fld=box) – back: Rustler, Bandit and Traxxas trademarks "used with permission"; bottom: supported controllers
@@ -263,3 +261,5 @@ RC Racers LAN Mod, an unofficial fan mod released in November 2026 and updated t
 [^ref-43]: [GameSpy – Planes, Trains & Automobiles](http://pc.gamespy.com/pc/planes-trains-automobiles-3-complete-games/) – "Includes Red Baron, 3-D Ultra Lionel: TrainTown, and 3-D Ultra Radio Control Racers"
 [^ref-44]: [The Sierra Chest – Radio Control Racers (1999)](https://www.sierrachest.com/index.php?a=games&id=111&title=radio-control-racers) – "also included in: 3-D Ultra: Planes, Trains and Automobiles"
 [^ref-45]: [GameZone – 3-D Ultra RC Racers Deluxe review (Wayback, December 2001)](https://web.archive.org/web/20011223110620/http://www.gamezone.com/gzreviews/r15414.htm) – Michael Lafferty
+[^ref-46]: [Gamekult – 3D Ultra Radio Control Racers Deluxe review, September 8, 2000](https://www.gamekult.com/jeux/3d-ultra-radio-control-racers-deluxe-traxxas-edition-336/test.html) – in French; 5 out of 10
+[^ref-47]: [IGN – RC Racers Deluxe: Traxxas Edition](https://www.ign.com/games/rc-racers-deluxe-traxxas-edition) – "Initial Release: Aug 11, 2000"
