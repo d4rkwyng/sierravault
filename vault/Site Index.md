@@ -256,7 +256,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1992 - Bargon Attack|Bargon Attack]] — Last Updated: 2026-12-06
 - **1992** — [[1992 - Ween - The Prophecy|The Prophecy]] — Last Updated: 2026-12-08
 - **1993** — [[1993 - Lost in Time|Lost in Time]] — Last Updated: 2026-12-07
-- **1995** — [[1995 - The Last Dynasty|The Last Dynasty]] — Last Updated: 2026-12-02
+- **1995** — [[1995 - The Last Dynasty|The Last Dynasty]] — Last Updated: 2026-12-31
 - **1996** — [[1996 - Urban Runner|Urban Runner]] — Last Updated: 2026-12-07
 
 ## Conquests

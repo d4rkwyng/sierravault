@@ -10,7 +10,7 @@ series: Coktel
 engine: Gob
 protagonist: Mel Raauq
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-02'
+last_updated: '2026-12-31'
 description: The Last Dynasty is a hybrid action-adventure game developed by Coktel
   Vision and published by Sierra On-Line in 1995, combining space combat with first-person
   adventure segments.
@@ -18,20 +18,20 @@ tags: [1990s, adventure, coktel, sierra]
 ---
 # The Last Dynasty
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-The Last Dynasty is a hybrid action-adventure game developed by [[Coktel Vision]] and published by [[Sierra On-Line]] in 1995.[^ref-6] The game ambitiously combines space combat simulation sequences reminiscent of Wing Commander with first-person puzzle-solving adventure segments in the style of Myst.[^ref-2] Players assume the role of Mel Raauq, an intergalactic hero tasked with preserving the "Ultimate Knowledge" while battling the villainous Lord Iron across the galaxy.[^ref-1][^ref-9]
+The Last Dynasty is a science-fiction game for Windows 3.1, developed by [[Coktel Vision]] and published by [[Sierra On-Line]] in 1995[^ref-22][^ref-1]. Half of it is a space-combat game in the manner of *Wing Commander*, and the other half a first-person adventure set aboard an enemy space station[^ref-27][^ref-22]. The player is Mel Raauq, a young man on Earth who learns that he is the heir to a distant throne and carries half of the "Ultimate Knowledge" that the tyrant Iron wants[^ref-26][^ref-28].
 
-Coming Soon Magazine called it "probably the largest production from Sierra On-Line to this day with a budget of over two million dollars," featuring several hours of dialogue, SVGA graphics throughout, and extensive video sequences.[^ref-4] The demo's marketing promised players could "Play the adventure and combat phases simultaneously and experience total gaming freedom," with all action in real time.[^ref-5] Reviews were split: Coming Soon Magazine scored it 91%, while Computer Gaming World gave it 2/5 stars (40% in Wikipedia's conversion) and found its endless video clips and two-CD structure wearing.[^ref-4][^ref-1][^ref-6]
+Sierra said the game was "two years and $2 million in the making"[^ref-28]. Reviewers could not agree about it. Scores ran from 91% in *Coming Soon Magazine* to 49% in Germany's *PC Joker* and two stars out of five in *Computer Gaming World*[^ref-4][^ref-27][^ref-1]. Many liked the rendered graphics, and the filmed scenes drew the most complaints[^ref-26][^ref-23][^ref-22]. A Sega Saturn version was nearly finished but never released[^ref-17].
 
 > [!info]- Game Info
-> **Developer:** [[Coktel Vision]][^ref-6]
-> **Designer:** Philippe Lamarque, Frédéric Chauvelot[^ref-2]
-> **Publisher:** [[Sierra On-Line]][^ref-6]
-> **Engine:** Gob[^ref-7][^ref-20]
-> **Platforms:** Windows 3.x[^ref-7][^ref-1]
+> **Developer:** [[Coktel Vision]][^ref-22]
+> **Designer:** Philippe Lamarque, Frédéric Chauvelot[^ref-31]
+> **Publisher:** [[Sierra On-Line]][^ref-1]
+> **Engine:** Gob[^ref-30]
+> **Platforms:** Windows 3.x[^ref-22][^ref-1]
 > **Release Year:** 1995
 > **Series:** Coktel
 > **Protagonist:** Mel Raauq
@@ -39,11 +39,25 @@ Coming Soon Magazine called it "probably the largest production from Sierra On-L
 
 ## Story Summary
 
-The game opens on Earth, with Mel and his friend Dok "engaged in some sort of satellite launch, from what looks like their Hamburg apartment," as Computer Gaming World put it; Mel then receives an alien message, and an alien starship arrives on Earth.[^ref-1] The Collection Chamber describes the same opening as the pair's attempt to blast a miniature rocket ship into outer space.[^ref-10] Mel is secretly an alien prince with valuable data locked within his mind.[^ref-10] Players take on the role of Mel Raauq, a space pilot who receives what is described as "the mission of a lifetime"—to locate and ultimately destroy Lord Iron, whose minions have spread across space in an attempt to subjugate the inhabitants of the galaxy.[^ref-2] Lord Iron's dark forces threaten "peace and tranquility in the galaxy."[^ref-9]
+Mel and his friend Dok are launching a toy rocket on Earth when a message from space appears on their computer[^ref-10][^ref-28]. It sends them to a mountaintop, where an alien ship collects them and carries them to the planet Symest 4[^ref-28]. There Mel learns that he is no Earthman but a prince of the ruling family, and that Dok is an Imperial Squire who was sent to protect him[^ref-26][^ref-1].
 
-Throughout the adventure, Mel is accompanied by his companion Dok, who is revealed to be an Imperial Squire sent to protect him on Earth.[^ref-1] The Collection Chamber blog's 2017 retrospective asked of the pair, "Are they the first representation of a gay couple in videogames? It's not explicit but it looks commendably likely."[^ref-10] The adventure phase takes place on a large space station.[^ref-10]
+The family guards the "Ultimate Knowledge". Out of fear of Iron it was split in two, and each of the king's two sons was given half[^ref-26]. Iron has already taken the brother's half and keeps it on his space station[^ref-26]. Mel sets out to destroy the clone that holds it, but Iron captures Mel's father, Yannis, and offers the father's life for the son's knowledge[^ref-23].
 
-Other characters include Vanna, the Colonel, Lord Yannis, Malchus, Malinka, Vaid, Ike and the Hoja.[^ref-11] Coming Soon Magazine's reviewer deliberately left the scenario undescribed, noting only that the game "features several hours of dialogue" and "lots of video sequences."[^ref-4]
+On the way the pair win over the Ferrailleurs, a band of mercenaries[^ref-23].
+
+## Gameplay
+
+### Space Combat
+
+The player flies a fighter called the Arrow, armed with a laser, rockets, guided missiles and rear mines[^ref-23]. The cockpit can be rearranged: nine instruments can be moved, hidden or shown in five different styles[^ref-22]. A 3D map can be turned and zoomed, and wingmen are given their orders there[^ref-26]. An on-board computer offers advice during a fight[^ref-22].
+
+Missions are not all shooting. In one, a satellite guards a planet, and the way past it is to destroy a transport's escort and follow the transport down[^ref-26][^ref-24]. The ships are flat images, not true 3D models[^ref-23][^ref-1], and the player's ship cannot roll[^ref-22].
+
+### The Space Station
+
+*Joystick* wrote that the adventure opens after the first three missions[^ref-23]. From then on the player can switch between the two halves at will, and both must be finished to win[^ref-22].
+
+Iron's station has more than 100 locations[^ref-28][^ref-27]. Arrows show the ways out of a room, and objects go into an inventory opened with the right mouse button[^ref-22]. Movement between rooms is animated, "handled very much like in 7th Guest"[^ref-1]. Most puzzles are about combining objects, with some against the clock[^ref-22]. *Computer Gaming World* found them "generally straightforward"[^ref-1].
 
 ## Gameplay
 
@@ -72,93 +86,90 @@ The adventure portions involve collecting items and solving puzzles.[^ref-2] Com
 
 ### Contemporary Reviews
 
-Contemporary reviews of The Last Dynasty were sharply split.
+| Publication | Issue | Score |
+|-------------|-------|-------|
+| *Coming Soon Magazine* | July 1995 | 91%[^ref-4] |
+| *Joystick* (France) | July-August 1995 | Interest 90, technique 92[^ref-23] |
+| *PC Player* (Germany) | August 1995 | 77[^ref-22] |
+| *Génération 4* (France) | July-August 1995 | 72%[^ref-24] |
+| *Power Play* (Germany) | August 1995 | 65%[^ref-26] |
+| *PC Joker* (Germany) | September 1995 | 49%[^ref-27] |
+| *Computer Gaming World* (US) | November 1995 | 2 out of 5 stars[^ref-1] |
 
-**Coming Soon Magazine** awarded the game an exceptional **91%** score, writing that it "blends action and adventure into a fabulous story throughout space that will rave you from the beginning to the end."[^ref-4]
+*Coming Soon* said the game "blends action and adventure into a fabulous story throughout space"[^ref-4]. *Joystick* found it less beautiful than *Wing Commander III* but more interesting, and praised the music. Its main complaint was the poor quality of the video[^ref-23].
 
-**Computer Gaming World** (November 1995) was far less enthusiastic, giving the game **2/5 stars** (Wikipedia converts this to 40%).[^ref-1][^ref-6] Reviewer Martin E. Cirulis treated it as an odd Euro-import, writing: "If this game was a big hit in Europe, then I guess it all comes back to the mystery of different sensibilities and expectations of a game. For all the glitter, The Last Dynasty doesn't offer anything more than you could have found on an Atari ST ten years ago, and the endless video clips leave the player feeling like flotsam carried away on the raging current of unchecked multimedia."[^ref-1][^ref-6]
+*PC Player* called it "not a top product, but at least high-quality multimedia entertainment" (translated from German). It ranked the game below *Wing Commander III* and mocked the stilted German dubbing[^ref-22]. *Génération 4* admired the finish, but thought that when each part is only average "the whole cannot be excellent" (translated from French)[^ref-24].
+
+*Power Play* saw a good game spoiled. It liked the space battles and the station, and blamed "a botched story, trivial actors and a terrible German dub" (translated from German)[^ref-26]. *PC Joker* complained of amateurish acting, awkward controls and a station in which it was easy to get lost[^ref-27].
+
+In *Computer Gaming World*, Martin E. Cirulis wrote that the game "doesn't offer anything more than you could have found on an Atari ST ten years ago, and the endless video clips leave the player feeling like flotsam carried away on the raging current of unchecked multimedia". Cirulis also disliked having to swap discs between the two halves[^ref-1]. *Coming Soon* had thought the changes "so fast that you don't have time to realize you are not shooting anymore"[^ref-4].
 
 ### Modern Assessment
 
-The Collection Chamber blog's 2017 retrospective concluded that "The Last Dynasty ultimately ends up being a rather schizophrenic game meant for everyone but caters to no-one."[^ref-10]
-
-**Aggregate Scores:**
-- **MobyGames:** Critics 64% (10 reviews, as archived December 2025)[^ref-13]
-- **MyAbandonware:** 3.71/5[^ref-8]
-- **GameFAQs User Rating:** Fair (10 ratings)[^ref-14]
-- **GameFAQs Difficulty:** Just Right (6 votes)[^ref-14]
-- **GameFAQs Length:** 11 Hours (4 votes)[^ref-14]
+A 2017 retrospective on The Collection Chamber called it "a rather schizophrenic game meant for everyone but caters to no-one"[^ref-10]. MobyGames lists 11 critics' scores, from 40% to 91%[^ref-32].
 
 ## Development
 
 ### Origins
 
-Coktel Vision, a French developer that had been acquired by Sierra On-Line in 1993, was already known for innovative adventure games including the Goblins series, the Inca series, Lost in Time, and Ween.[^ref-15] Sierra's 1996 annual report dates the acquisition to October 29, 1993.[^ref-21]
+Sierra had bought Coktel Vision in October 1993[^ref-21]. The French studio had already made two eccentric action-adventures, the Inca games, and *Power Play* called The Last Dynasty their "unofficial successor" (translated from German)[^ref-26]. *Computer Gaming World* also suspected a "direct lineage"[^ref-1].
+
+Philippe Lamarque led the project and wrote the scenario with Frédéric Chauvelot[^ref-31]. Coktel hired a professional writer, Silvan Boris Schmid, to rework the script for film[^ref-25]. Schmid also directed the live scenes, chose the cast and played a small part[^ref-31].
 
 ### Production
 
-Coming Soon Magazine reported a budget of over two million dollars, calling the game "probably the largest production from Sierra On-Line to this day."[^ref-4] MobyGames likewise records a $2 million budget.[^ref-2] The German magazine MAN!AC reported that Sierra hired professional actors: nearly a year of planning was followed by 30 days of filming in front of a blue screen, after which the backgrounds were replaced with rendered sets, sound was added and the dialogue was dubbed into all languages.[^ref-3]
+Filming took about a month, with professional actors in front of a blue screen, and followed almost a year of planning[^ref-25][^ref-3]. The actors were then placed in computer-generated sets. Recording the voices took more than a week[^ref-25]. Sierra compared the process to the one used for its own [[1995 - Phantasmagoria|Phantasmagoria]][^ref-28].
 
-**Development Credits:**[^ref-2]
+The adventure half was built in 3D Studio and fills one of the two CDs[^ref-25]. Charles Callet's music changes with the action[^ref-31][^ref-28].
+
+**Development Credits:**[^ref-31]
 - **Project Supervisor:** Philippe Lamarque
 - **Scenario:** Frédéric Chauvelot, Philippe Lamarque
-- **Dialogues and Adaptation:** Silvan Boris Schmid
-- **Live-Action Director; Casting & Voice Casting:** Silvan Boris Schmid
+- **Dialogue, Direction and Casting:** Silvan Boris Schmid
 - **Director of Photography:** Alain Youcef Khoudja
+- **Art Director:** Yannick Chosse
+- **Programming:** Denis Besson, Hervé Denis, Philippe Lamarque, Mathieu Marciacq
+- **3D Graphics:** Frédéric Chauvelot, Pascal Legrand, Dan Rapaport
+- **Music:** Charles Callet
+- **Sound Effects:** Charles Callet, Scott MacLeay
 
-### Technical Achievements
+### Release
 
-The Last Dynasty runs on the Gob engine, Coktel Vision's in-house engine.[^ref-7][^ref-20] It requires 640x480 graphics in 256 colors.[^ref-7] Coming Soon Magazine praised the combat graphics as fast despite running under Windows, and a soundtrack that "changes according the action" instead of looping one track.[^ref-4] The game ships on two CD-ROMs, one for the space-combat mode and one for the adventure, and Computer Gaming World found the disc swapping a nuisance.[^ref-1]
+The game was on sale in France by the summer of 1995, for about 400 francs[^ref-24], and cost about 120 marks in Germany[^ref-22][^ref-26]. In the United States Sierra announced it for the fall at $59.95[^ref-29], then advertised it as available at $54.95 in its Holiday 1995 magazine[^ref-28].
 
 ### Technical Specifications
 
-**CD-ROM Version:**[^ref-4][^ref-7][^ref-1]
-- **Media:** Two CD-ROMs
-- **Price:** $59.99 (US, per Computer Gaming World)
-- **Resolution:** 640x480, 256 colors (SVGA)
-- **Operating System:** Windows 3.1 (Coming Soon also lists MS-DOS 5.0 or later)
-- **Processor:** 486 DX-33 MHz minimum
-- **RAM:** 8 MB
-- **Hard Drive Space:** 4 MB free
-- **Copy Protection:** None (CD must be in drive)
-- **CD-ROM:** Double-speed or faster
-- **Input:** Microsoft Mouse or compatible
-- **Audio:** Sound card compatible
+- **Media:** Two CD-ROMs[^ref-22]
+- **Operating System:** Windows 3.1[^ref-22][^ref-1]
+- **Processor:** 486 at 33 MHz or faster[^ref-1][^ref-27]
+- **RAM:** 8 MB[^ref-1][^ref-22]
+- **Hard Drive Space:** 4 MB[^ref-1][^ref-22]
+- **Graphics:** 640x480 in 256 colors[^ref-30]
+- **Input:** Mouse, keyboard or joystick[^ref-27]
 
-### Cut Content
+*Power Play* printed lower requirements, a 386 with 4 MB of RAM[^ref-26].
 
-In October 1996 MAN!AC previewed Saturn and PlayStation conversions as Sierra's first console title, whose summary box gives a German (BRD) release of November.[^ref-3] MAN!AC described the console version as Sierra's first spaceship simulation, in which the player is the prince of a strong space clan that cooperates with pirates; the preview mentions docking at a space station with a bar, informants and paid repairs, outfitting the ship in a shipyard, and an outside view that can be toggled for the scanner.[^ref-3] The Sega Saturn version was "all but complete" but never released.[^ref-17] According to Sega Saturn Shiro, the port was "basically finished and ready to go (minus a few bug fixes here and there)" but was pulled at the last minute, which the site speculates was "most likely" due to the Saturn's poor market performance.[^ref-17] Prototype CD-Rs had been auctioned off some years earlier, and the game was finally dumped publicly in March 2021.[^ref-17][^ref-18]
+### Unreleased Console Versions
+
+In October 1996 the German magazine *MAN!AC* previewed versions for the Sega Saturn and PlayStation, which it called Sierra's first console title. It gave November as the German release date[^ref-3]. Neither is known to have come out.
+
+According to Sega Saturn Shiro, the Saturn version was "basically finished and ready to go (minus a few bug fixes here and there)" when it was dropped. The site guesses that the console's poor sales were the reason[^ref-17]. A prototype built on November 12, 1996 was made public in March 2021[^ref-18][^ref-17].
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| Original release | 1995 (reviewed July 1995) | Windows 3.x | Two CD-ROMs[^ref-4] |
-| Retail | 1995 | Windows 3.x | Released in the US, UK and Germany[^ref-12] |
-| Limited Edition | 1995 | Windows 3.x | Germany; shipped with a baseball cap[^ref-12][^ref-2] |
-| Sierra Originals | 1995 | Windows 3.x | German budget re-release[^ref-12] |
-| Prototype | Nov 12, 1996 | Sega Saturn | Unreleased, dumped March 2021[^ref-18] |
+| Original release | By summer 1995 | Windows 3.x | France and Germany[^ref-24][^ref-22] |
+| US release | By the end of 1995 | Windows 3.x | $54.95 from Sierra[^ref-28] |
+| Limited Edition | 1995 | Windows 3.x | Germany, with a baseball cap[^ref-12] |
+| Sierra Originals | 1995 | Windows 3.x | German re-release[^ref-12] |
+| Prototype | November 12, 1996 | Sega Saturn | Never released[^ref-18] |
 
 ### Technical Issues
 
-The original Windows 3.x release does not function on 64-bit versions of Windows without emulation or compatibility layers.[^ref-7] PCGamingWiki lists winevdm as a workaround,[^ref-7] and The Collection Chamber's installer runs Windows 3.1 inside DOSBox.[^ref-10] The Sega Saturn prototype, despite being nearly complete, contained some minor bugs that would have required fixes prior to commercial release.[^ref-17]
-
-### Easter Eggs and Trivia
-
-Hidden debug functionality remains embedded within the game's executable files:[^ref-19]
-
-- **Cheat Code:** TCRF suggests typing "_CHEAT_" (with underscores) during gameplay; its effect is unconfirmed
-- **Debug Functions:** Hidden French-language debug text in WLOADER.EXE lists functions for killing all enemies, becoming immortal, high player speed and winning the game, plus debug statistics
-- **Configuration Mystery:** The game checks for a file called "WMDO.CFG" but doesn't appear to actually utilize it for any purpose
-
-Additional trivia:
-- The game featured over 20 different types of vessels, encompassing both allied and enemy craft[^ref-4]
-- A limited edition release shipped with a baseball cap[^ref-2]
-- Coktel Vision was acquired by Sierra in 1993, making The Last Dynasty part of the Sierra family of games[^ref-15]
+The game does not run directly on 64-bit Windows. PCGamingWiki suggests winevdm, a compatibility layer[^ref-7], and The Collection Chamber runs it under Windows 3.1 in DOSBox[^ref-10]. ScummVM does not support it[^ref-30].
 
 ## Voice Cast
-
-The Last Dynasty featured extensive voice acting to support its several hours of dialogue.[^ref-4]
 
 **English Voice Cast:**[^ref-11]
 
@@ -169,7 +180,7 @@ The Last Dynasty featured extensive voice acting to support its several hours of
 | Lord Iron / Lord Yannis / Malchus / Vaid / Ike | Mike Marshall |
 | Vanna / Malinka | Judith Burnett |
 
-**Live-Action (FMV) Cast:**[^ref-2][^ref-16]
+**Live-Action Cast:**[^ref-31]
 
 | Character | Actor |
 |-----------|-------|
@@ -184,31 +195,11 @@ The Last Dynasty featured extensive voice acting to support its several hours of
 
 ## Legacy
 
-### Sales and Commercial Impact
-
-No sales figures for The Last Dynasty have been found. Computer Gaming World's review mentions European success only conditionally ("If this game was a big hit in Europe..."), so claims of a European hit remain unconfirmed.[^ref-1]
-
-### Collections
-
-The game was re-released in Germany under the Sierra Originals budget label.[^ref-12]
-
-### Fan Projects
-
-In March 2021, a preservation milestone was achieved when the previously unreleased Sega Saturn prototype was publicly released by user "olsaturndev" on Hidden Palace.[^ref-18] The prototype has a build date of November 12, 1996,[^ref-18] and represents a nearly complete port that was pulled at the last minute.[^ref-17] Saturn collector "Saturn Guru" had possessed official pre-production silver discs of the game for several years before the public dump occurred.[^ref-17]
-
-### Related Publications
-
-- **Game Manual:** Shipped with the retail release; copies still circulate with secondhand boxes (NeverDieMedia lists it with the manual)[^ref-9]
-
-### Critical Perspective
-
-Computer Gaming World saw the game as a product of mid-1990s multimedia excess, saying its "endless video clips leave the player feeling like flotsam carried away on the raging current of unchecked multimedia," and, while noting the game claimed no official connection to Coktel's Inca games, suspected a "direct lineage" and found most of what had made Inca annoying present in it.[^ref-1]
-
-The Collection Chamber argued that the game's "'action-packed' and 'adventure' elements are mutually exclusive," leaving a game that "has something of an identity crisis."[^ref-10]
+No sales figures for The Last Dynasty have been found. The Saturn conversion reached the public only through the 2021 prototype[^ref-17].
 
 ## Purchase
 
-The Last Dynasty is not currently sold digitally on GOG or Steam.
+- Not currently sold
 
 ## Downloads
 
@@ -232,7 +223,6 @@ The Last Dynasty is not currently sold digitally on GOG or Steam.
 ## References
 
 [^ref-1]: [Computer Gaming World #136 (November 1995) – "Mel and Dok's Annoying Adventure" by Martin E. Cirulis](https://archive.org/details/Computer_Gaming_World_Issue_136) – review (pp. 176–178; rating box on p. 178 shows 2 of 5 stars): story, 7th Guest-style movement, two-CD swapping, puzzles, price, requirements, "big hit in Europe" quote
-[^ref-6]: [Wikipedia – The Last Dynasty](https://en.wikipedia.org/wiki/The_Last_Dynasty) – developer, publisher, platform, release year, review scores
 [^ref-3]: [MAN!AC 10/96 (October 1996), "Cutthroat Dynastie", p. 12 (German)](https://archive.org/details/MANiAC.N036.1996.10/page/n11/mode/1up) – preview of the Saturn/PlayStation conversions; nearly a year of planning, 30 days of blue-screen filming with professional actors
 [^ref-2]: [MobyGames – The Last Dynasty](https://www.mobygames.com/game/1230/the-last-dynasty/) – gameplay description, credits, technical specs, ratings, version info, trivia
 [^ref-4]: [Coming Soon Magazine – The Last Dynasty Review](https://csoon.com/issue6/lastd.html) – review score, production budget, technical requirements, gameplay features
@@ -244,11 +234,16 @@ The Last Dynasty is not currently sold digitally on GOG or Steam.
 [^ref-11]: [Behind The Voice Actors – The Last Dynasty](https://www.behindthevoiceactors.com/video-games/the-last-dynasty/) – English voice cast
 [^ref-17]: [Sega Saturn Shiro – The Last Dynasty](https://www.segasaturnshiro.com/2021/04/01/unreleased-last-dynasty-dumped-no-april-fools/) – unreleased Saturn port, cancellation, prototype dump
 [^ref-12]: [MobyGames – The Last Dynasty Releases](https://www.mobygames.com/game/1230/the-last-dynasty/releases/) – US/UK/German releases, Limited Edition with baseball cap, Sierra Originals release (1995, Germany)
-[^ref-13]: [MobyGames – The Last Dynasty (Wayback Machine, 13 December 2025)](http://web.archive.org/web/20251213210656/https://www.mobygames.com/game/1230/the-last-dynasty/) – critic average 64% based on 10 ratings
-[^ref-14]: [GameFAQs – The Last Dynasty](https://gamefaqs.gamespot.com/pc/918466-the-last-dynasty) – user ratings, difficulty, length, similar games
-[^ref-15]: [Sierra Gamers Forum](https://www.sierragamers.com/forums/topic/where-does-quot-sierra-quot-end/) – Coktel Vision acquisition, game catalog
-[^ref-16]: [IMDB – The Last Dynasty](https://www.imdb.com/title/tt5554828/) – live-action cast, writers, production country
-[^ref-18]: Hidden Palace – "The Last Dynasty (Nov 12, 1996 prototype)" (prototype database entry; not linked because the page offers the leaked build) – build date Nov 12, 1996; dumped and released by olsaturndev; file release date March 31, 2021
-[^ref-19]: [The Cutting Room Floor – The Last Dynasty](https://tcrf.net/The_Last_Dynasty) – cheat codes, debug functions, hidden content
-[^ref-20]: [Wikidata – The Last Dynasty](https://www.wikidata.org/wiki/Q18201842) – metadata; software engine: Gob
+[^ref-18]: Hidden Palace – "The Last Dynasty (Nov 12, 1996 prototype)" (prototype database entry; not linked because the page offers the leaked build) – build date Nov 12, 1996; released March 31, 2021
 [^ref-21]: [Sierra On-Line Form 10-K for fiscal 1996, filed July 1, 1996 (Wayback Machine copy of SEC EDGAR)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "On October 29, 1993, the Company acquired Coktel Vision S.A."
+[^ref-22]: [PC Player (Germany) 8/95, pp. 72-74](https://archive.org/details/PC-Player-German-Magazine-1995-08) – review, 77: cockpit, map, station, puzzles, dubbing; data box (Windows 3.1, two CDs, DM 120) (German)
+[^ref-23]: [Joystick no. 62 (July-August 1995), pp. 56-60](https://archive.org/details/joystick062) – review, interest 90 and technique 92: story, weapons, missions, music, video quality (French)
+[^ref-24]: [Génération 4 no. 79 (July-August 1995), pp. 128-131](https://archive.org/details/generation4-magazine-079) – review by Éric Ernaux, 72%; about 400 francs, available (French)
+[^ref-25]: [Génération 4 no. 76 (April 1995), pp. 48-49](https://archive.org/details/generation4-magazine-076) – preview: a month of filming, blue screen, voice recording, scriptwriter, 3D Studio (French)
+[^ref-26]: [Power Play 8/95, pp. 104-105](https://archive.org/details/powerplaymagazine-1995-08) – review, 65%: story, map and wingmen, satellite mission, "inoffiziellen Nachfolger" to Inca, requirements (German)
+[^ref-27]: [PC Joker 9/95, p. 78](https://archive.org/details/pc_joker_1995_09) – review, 49%: acting, controls, over 100 rooms, requirements (German)
+[^ref-28]: [InterAction, Holiday 1995, pp. 33-35](https://archive.org/details/InterAction_Magazine_Holiday_1995_1995_Sierra_On-Line_US) – Sierra's own feature by Geoff M. Keighley: story, music, blue screen, "Two years and $2 million in the making", $54.95
+[^ref-29]: [InterAction, Fall 1995](https://archive.org/details/InterAction_Magazine_Fall_1995_1995_Sierra_On-Line_US) – announced for fall 1995 on two CDs at $59.95
+[^ref-30]: [ScummVM Wiki – The Last Dynasty](https://wiki.scummvm.org/index.php/The_Last_Dynasty) – Gob engine, Windows 3.1, 640x480 in 256 colors, not supported
+[^ref-31]: [MobyGames – The Last Dynasty credits](https://www.mobygames.com/game/1230/the-last-dynasty/credits/) – full credits, taken from the manual
+[^ref-32]: [MobyGames – The Last Dynasty critic reviews](https://www.mobygames.com/game/1230/the-last-dynasty/reviews/) – 11 critic scores
