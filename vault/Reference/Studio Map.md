@@ -1,20 +1,20 @@
 ---
 title: "Studio Map"
 type: reference
-last_updated: '2026-12-29'
-description: "Acquired, partner, alumni, and fan studios in the Sierra extended catalogue, with founding date, status and notable games, plus location and parent company where known. The cross-reference for `developer:` and `publisher:` YAML values."
+last_updated: '2026-12-31'
+description: "The studios behind the games Sierra made, published or licensed: its own labels, the studios it bought, its partners, and the alumni and fan teams that followed, with dates, fate and notable games."
 tags: [reference, studios, developers, publishers]
 ---
 
 # Studio Map
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-This is an index of the game-development studios represented in the Sierra extended catalogue — Sierra's own internal studios and labels, the studios Sierra acquired, partner studios whose games Sierra published, studios founded by Sierra alumni, and the fan and independent studios that have produced remakes and spiritual successors. Each row gives founding and closure dates, status and notable credits, with the source for each row. A dash (—) marks a value the cited sources do not give.
+This page lists the studios behind the games Sierra made, published or licensed, and the alumni and fan teams that came after. For who owned Sierra itself, and when, see [[Corporate Lineage]].
 
-Used together with [[Corporate Lineage]] and the per-studio Developer pages, this gives a single-page answer to questions like "Which studios contributed to the Sierra catalogue, and when were they each active?"
+A dash (—) means none of the sources cited here gives the value.
 
 ---
 
@@ -23,13 +23,13 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 | Studio | Founded | Status | HQ | Notes |
 |--------|---------|--------|-----|-------|
 | [[On-Line Systems]] | 1979–80 | Renamed 1982 → Sierra On-Line | Simi Valley → Coarsegold → Oakhurst, CA | Founding entity; published Mystery House and the Hi-Res Adventures. MobyGames dates the On-Line Systems name "from 1980-05 to 1982"[^ref-2][^ref-1] |
-| [[Sierra On-Line]] | 1982 | Acquired by CUC 1996; renamed Sierra Entertainment (announced February 19, 2002); divisions passed to Activision 2008 | Oakhurst, CA; Bellevue, WA (move began August 1993 and continued into 1994)[^ref-116] | Main brand; King's Quest, Space Quest, etc.[^ref-2][^ref-1][^ref-17][^ref-16] |
+| [[Sierra On-Line]] | 1982 | Acquired by CUC 1996; renamed Sierra Entertainment (announced February 19, 2002); divisions passed to Activision 2008 | Oakhurst, CA; Bellevue, WA (move began August 1993 and continued into 1994)[^ref-116][^ref-17][^ref-16] | Main brand; King's Quest, Space Quest, etc.[^ref-2][^ref-1] |
 | [[Yosemite Entertainment]] | 1998 | Folded into Sierra February 1999 ("Chainsaw Monday", February 22, 1999) | Oakhurst, CA | The renamed original Oakhurst office, not a Bellevue successor[^ref-1][^ref-3] |
-| Sierra Attractions | 1998 (label) | Ended 2001 | — | Casual-games label[^ref-1] |
-| Sierra Studios | 1998 (label) | Ended 2001 | — | General publishing label; published Half-Life (1998) and Homeworld (1999)[^ref-1][^ref-63][^ref-64] |
-| Sierra Sports | February 1998 (label) | Ended 2000[^ref-1] | — | Sports label combining the Front Page Sports, Dynamix and Papyrus brands[^ref-71] |
+| Sierra Attractions | 1998 (label) | Ended 2001, according to Wikipedia | — | Casual-games label[^ref-1] |
+| Sierra Studios | 1998 (label) | Ended 2001, according to Wikipedia | — | General publishing label; published Half-Life (1998) and Homeworld (1999)[^ref-1][^ref-63][^ref-64] |
+| Sierra Sports | February 1998 (label) | Ended 2000, according to Wikipedia[^ref-1] | — | Sports label combining the Front Page Sports, Dynamix and Papyrus brands[^ref-71] |
 | Sierra FX | By July 1998 (label; SWAT 2 was its first release)[^ref-113] | — | — | Brand into which Yosemite Entertainment's projects (Middle-earth Online, Navy SEALs, a Babylon 5 space combat simulator) were folded in February 1999[^ref-72] |
-| Sierra Home | 1996 (label) | Ended 2004 | — | Home and lifestyle label, built from Sierra's gardening, home design and cooking software divisions[^ref-1] |
+| Sierra Home | 1996 (label) | Ended 2004, according to Wikipedia | — | Home and lifestyle label, built from Sierra's gardening, home design and cooking software divisions[^ref-1] |
 | Sierra Northwest | By the mid-1990s | — | Bellevue, WA | One of Sierra's autonomous development divisions, grouped under Sierra Studios in 1998 with PyroTechnix and Impressions[^ref-1] |
 | [[Jeff Tunnell Productions]] | Early 1992 | Merged back into Dynamix in 1995 | Eugene, OR | Dynamix's first spin-off division, in its own office near Dynamix; The Incredible Machine[^ref-34][^ref-110] |
 
@@ -37,19 +37,21 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 
 | Studio | Founded | Acquired by Sierra | Status | HQ | Notable Games |
 |--------|---------|----------|--------|-----|---------------|
-| [[Dynamix\|Dynamix]] | 1984 | 1990 | Closed August 14, 2001 | Eugene, OR | Stellar 7, Red Baron, Aces, 3-D Ultra, Heart of China, Willy Beamish, Tribes, Starsiege[^ref-59][^ref-1] |
-| [[Bright Star Technology]] | Early 1980s (Wikipedia's Sierra article says 1980) | July 1992[^ref-73][^ref-104] | Subsidiary; merged into Sierra October 29, 1999 (USPTO assignment records)[^ref-103][^ref-105][^ref-106] | Bellevue, WA | Alphabet Blocks, Talking Tutor series[^ref-61][^ref-73][^ref-1] |
+| [[Dynamix\|Dynamix]] | 1984 | 1990 (intent announced March 27)[^ref-122] | Closure announced August 14, 2001[^ref-123] | Eugene, OR | Stellar 7, Red Baron, Aces, 3-D Ultra, Heart of China, Willy Beamish, Tribes, Starsiege[^ref-59][^ref-1] |
+| [[Bright Star Technology]] | Early 1980s | July 1992[^ref-73][^ref-104] | Subsidiary; merged into Sierra October 29, 1999 (USPTO assignment records)[^ref-103][^ref-105][^ref-106] | Bellevue, WA | Alphabet Blocks, Talking Tutor series[^ref-61][^ref-73][^ref-1] |
 | [[Coktel Vision]] | 1984 | October 1993 | Sold to Mindscape October 2005;[^ref-117] Mindscape kept the Coktel brand until 2011 | Paris, France | Gobliiins, Inca, Lost in Time, Bizarre Adventures of Woodruff[^ref-18][^ref-1] |
-| [[Impressions Games]] | 1988 or 1989 (sources differ) | 1995 | Closed 2004 | United Kingdom; US studio in Cambridge, MA | Caesar, Pharaoh, Zeus, Emperor, Lords of the Realm[^ref-19][^ref-74][^ref-75][^ref-1] |
-| [[Papyrus Design Group]] | 1987 | 1995 | Closed by Vivendi Universal Games May 2004; NASCAR Racing 2003 Season copyrights sold to FIRST.net May 28, 2004 | Watertown, MA | NASCAR Racing series, IndyCar Racing, Grand Prix Legends[^ref-60][^ref-76][^ref-1] |
+| [[Impressions Games]] | 1988 or 1989 (sources differ) | June 1995[^ref-124] | Closed 2004 | United Kingdom; US studio in Cambridge, MA | Caesar, Pharaoh, Zeus, Emperor, Lords of the Realm[^ref-19][^ref-74][^ref-75][^ref-1] |
+| [[Papyrus Design Group]] | 1987 | Late 1995 | Closed by Vivendi Universal Games May 2004; NASCAR Racing 2003 Season copyrights sold to FIRST.net May 28, 2004 | Watertown, MA | NASCAR Racing series, IndyCar Racing, Grand Prix Legends[^ref-60][^ref-76][^ref-1] |
 | [[Synergistic Software]] | 1978 | 1996 | Closed February 22, 1999 | Seattle, WA (Renton offices from 1982) | Thexder 95, Birthright: The Gorgon's Alliance, Diablo: Hellfire[^ref-20][^ref-77][^ref-78][^ref-79][^ref-1] |
-| [[Headgate Studios]] | 1992 | April 1996 | Sold back to founder Vance Cook in 1999 (CBR) or 2000 (Cook's own company summary); later EA Salt Lake; closed April 2017 according to Wikipedia, which gives no source | Bountiful, then Salt Lake City, UT | Front Page Sports: Golf, PGA Championship Golf series[^ref-1][^ref-30][^ref-107][^ref-108][^ref-114] |
+| [[Headgate Studios]] | 1992 | April 1996 | Sold back to founder Vance Cook in 2000, by Cook's own account (CBR says 1999);[^ref-125][^ref-114] bought by Electronic Arts in 2006 and later named EA Salt Lake; closed April 2017, according to Wikipedia | Bountiful, then Salt Lake City, UT | Front Page Sports: Golf, PGA Championship Golf series[^ref-1][^ref-30][^ref-107][^ref-108] |
 | PyroTechnix | — | Agreement in principle December 8, 1997 (with the Return to Krondor rights, USD 1.2 million, from 7th Level) | Folded into Sierra's Bellevue headquarters February 1999 | Cincinnati, OH | Return to Krondor[^ref-81][^ref-72] |
-| SubLogic | October 1977 (Bruce Artwick) | November 1995 (Seattle Times); Next Generation reported it in February 1996, after the Papyrus deal | — | Champaign, IL | Flight Simulator series (pre-Sierra)[^ref-17][^ref-82][^ref-83] |
-| Arion Software | 1991 (David McDonald) | September 1995 (Seattle Times; the founder sold it to Sierra in May) | Absorbed into Sierra On-Line | Austin, TX | Cooking software; with Green Thumb Software, part of Sierra's 1995 home-productivity push[^ref-17][^ref-1] |
+| SubLogic | October 1977 (Bruce Artwick) | November 1995 (assets) | — | Champaign, IL | Flight Simulator series (pre-Sierra)[^ref-17][^ref-82][^ref-83] |
+| Arion Software | 1991 (David McDonald) | September 1995 | Absorbed into Sierra On-Line | Austin, TX | Cooking software[^ref-17][^ref-1][^ref-107] |
+| Green Thumb Software | — | July 1995 | Merged into Sierra | Boulder, CO | Landscape-design software[^ref-107][^ref-17] |
+| The Pixellite Group | — | May 31, 1995 | Merged into Sierra | — | Personal printing software[^ref-124] |
 | Books That Work | — | April 1997 | Folded into Sierra's Bellevue headquarters February 1999 | — | —[^ref-1][^ref-72] |
 
-**CUC acquisitions outside Sierra's founding studio list.** [[Knowledge Adventure|Knowledge Adventure]] (founded 1991; Glendale, CA (1990s), later Torrance) was bought by CUC International, announced November 5, 1996 and completed January 31, 1997; renamed JumpStart Games, it closed July 1, 2023.[^ref-21][^ref-111][^ref-112] [[Berkeley Systems|Berkeley Systems]] (founded 1987, Berkeley, CA; After Dark screensavers) was bought by CUC in April 1997; unlike Knowledge Adventure it was placed under Sierra, with its new general manager to "report to executives at Sierra Online".[^ref-1][^ref-98] Wikipedia says it was folded into iWin.com in early 2000.[^ref-22]
+**Bought by CUC, Sierra's parent company.** [[Knowledge Adventure|Knowledge Adventure]] (founded 1991; Glendale, CA (1990s), later Torrance) was bought by CUC International, announced November 5, 1996 and completed by February 3, 1997; renamed JumpStart Games, it closed July 1, 2023.[^ref-21][^ref-111][^ref-112] [[Berkeley Systems|Berkeley Systems]] (founded 1987, Berkeley, CA; After Dark screensavers) was bought by CUC in April 1997; unlike Knowledge Adventure it was placed under Sierra, with its new general manager to "report to executives at Sierra Online".[^ref-1][^ref-98] Wikipedia says it was folded into iWin.com in early 2000.[^ref-22]
 
 ## Partner studios (Sierra published, independently owned)
 
@@ -57,10 +59,10 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 |--------|---------|---------------------|--------|--------------------------|
 | [[Valve Corporation]] | August 24, 1996 | Sierra published Half-Life (1998), Team Fortress Classic (1999), the retail Counter-Strike (2000) and Counter-Strike: Condition Zero (2004), and handled retail distribution of Half-Life 2 (2004) | Active | Half-Life, Team Fortress Classic, Counter-Strike, Condition Zero, Half-Life 2 (retail)[^ref-23][^ref-63][^ref-84][^ref-85][^ref-86][^ref-87]; the retail Day of Defeat (2003) was published by Activision[^ref-24] |
 | [[Relic Entertainment]] | May 1997 | Sierra published Homeworld (1999) and Homeworld 2 (2003) | Active; independent since 2024 | Homeworld, Homeworld 2[^ref-25][^ref-64][^ref-65] |
-| [[Monolith Productions]] | October 25, 1994 | Sierra/VU Games published Aliens versus Predator 2 (2001, with Fox Interactive), No One Lives Forever 2 (2002), Contract J.A.C.K. (2003) and F.E.A.R. (2005) | Closed by Warner Bros. Games in 2025 | Aliens versus Predator 2, No One Lives Forever 2, Contract J.A.C.K., F.E.A.R.[^ref-26][^ref-88][^ref-66][^ref-89][^ref-67] |
-| [[Gearbox Software]] | February 16, 1999 | Sierra published its Half-Life expansions | Active (2K since 2024) | Half-Life: Opposing Force (1999), Blue Shift (2001)[^ref-27][^ref-68][^ref-69] |
+| [[Monolith Productions]] | October 25, 1994 | Sierra/VU Games published Aliens versus Predator 2 (2001, with Fox Interactive), No One Lives Forever 2 (2002), Contract J.A.C.K. (2003) and F.E.A.R. (2005) | Closed by Warner Bros. Games, February 2025[^ref-126] | Aliens versus Predator 2, No One Lives Forever 2, Contract J.A.C.K., F.E.A.R.[^ref-26][^ref-88][^ref-66][^ref-89][^ref-67] |
+| [[Gearbox Software]] | February 16, 1999 | Sierra published its Half-Life expansions | Active; owned by 2K since 2024 | Half-Life: Opposing Force (1999), Blue Shift (2001)[^ref-27][^ref-68][^ref-69] |
 | [[Game Arts]] | March 2, 1985 (Japan) | Sierra published US versions of Thexder (1987), Silpheed (1988–89), Zeliard (1990) and Fire Hawk (1990) | Active | Thexder, Silpheed, Zeliard, Fire Hawk: Thexder – The Second Contact[^ref-28] |
-| [[Evryware]] | 1979 (the Murry brothers' own count of making games together) or 1980 (formation of the company, per the 1992 manual) | Sierra published 1984–1989 | — | Sierra Championship Boxing (1984), Manhunter: New York, Manhunter 2: San Francisco[^ref-29][^ref-90][^ref-115] |
+| [[Evryware]] | 1979 (the Murry brothers' own count of making games together) or 1980 (formation of the company, per the 1992 manual) | Sierra published 1984–1989 | — | Sierra Championship Boxing (1983 or 1984; sources differ), Manhunter: New York, Manhunter 2: San Francisco[^ref-29][^ref-90][^ref-115] |
 | [[Barking Dog Studios]] | May 1998 | Developed Homeworld: Cataclysm (2000) | Acquired by Take-Two August 2002 (Rockstar Vancouver; merged into Rockstar Toronto 2012) | Homeworld: Cataclysm[^ref-31] |
 | [[Stainless Steel Studios]] | October 1997 or January 1998 (sources differ) | Sierra published Empire Earth (2001) | Closed November 2005 | Empire Earth[^ref-32][^ref-91][^ref-92] |
 | [[Massive Entertainment]] | 1997 | Sierra Studios published Ground Control (2000); owned by Vivendi Universal Games 2002–2008 | Active (Ubisoft since 2008) | Ground Control series[^ref-33] |
@@ -70,40 +72,39 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 | Studio | Founded | Sierra relationship | Status | Notes |
 |--------|---------|---------------------|--------|-------|
 | Tilted Mill Entertainment | 2002 | Sierra published Caesar IV (2006) | No announcements after a 2016 Facebook post; declared active again May 21, 2025 | Children of the Nile (2004) was published through Myelin Media, not Sierra[^ref-35] |
-| BreakAway Games | 1998 | Developed the Pharaoh expansion Cleopatra: Queen of the Nile (2000); co-developed Emperor: Rise of the Middle Kingdom (2002) with Impressions | Active | Hunt Valley, MD[^ref-36][^ref-93] |
-| [[Encore Software]] | 1994 | Took over sales, distribution and marketing of the Hoyle products from December 23, 2004 | Active | Hoyle card, casino and puzzle titles[^ref-37][^ref-38] |
+| BreakAway Games | 1998 | Developed the Pharaoh expansion Cleopatra: Queen of the Nile (2000); also worked on Emperor: Rise of the Middle Kingdom (2002) | Active | Hunt Valley, MD[^ref-36][^ref-93][^ref-127] |
+| [[Encore Software]] | 1994 | Took over sales, distribution and marketing of the Hoyle products from December 23, 2004 | Active; the Hoyle card and casino games are now sold as Encore Card Games and Encore Casino Games[^ref-128] | Hoyle card, casino and puzzle titles[^ref-37][^ref-38] |
 
 ## Alumni and Sierra-tradition studios
 
 | Studio | Founded | Founders | Status | Notable games |
 |--------|---------|----------|--------|---------------|
 | Pinkerton Road Studio | Announced April 5, 2012 | [[Jane Jensen]], [[Robert Holmes]] | No games in development since 2016[^ref-118] | Gabriel Knight 20th Anniversary, Moebius[^ref-39] |
-| [[Phoenix Online Studios]] | 2004 (as Phoenix Freeware Online) | — | — | The Silver Lining (KQ fan game), Cognition, Moebius: Empire Rising, Gabriel Knight: Sins of the Fathers 20th Anniversary Edition[^ref-62][^ref-94] |
+| [[Phoenix Online Studios]] | 2004 (as Phoenix Freeware Online) | — | Newest post on its news page is from September 2020[^ref-129] | The Silver Lining (KQ fan game), Cognition, Moebius: Empire Rising, Gabriel Knight: Sins of the Fathers 20th Anniversary Edition[^ref-62][^ref-94] |
 | [[Phoenix Online Publishing]] | Announced February 20, 2014 | — | — | Publishing label of Phoenix Online Studios[^ref-40] |
-| [[Transolar Games]] | Online as "TranSolar Games" by May 1999 | [[Lori Ann Cole]], [[Corey Cole]] | Active | Hero-U: Rogue to Redemption (2018)[^ref-41][^ref-42] |
+| [[Transolar Games]] | Online as "TranSolar Games" by May 1999 | [[Lori Ann Cole]], [[Corey Cole]] | Active; its next game, Summer Daze: Ifeyo's Adventure, is expected in 2027[^ref-130] | Hero-U: Rogue to Redemption (2018)[^ref-41][^ref-42] |
 | Guys From Andromeda | — | [[Mark Crowe]], [[Scott Murphy]] | Active | SpaceVenture (full release December 23, 2025)[^ref-43] |
-| Tsunami Media (also called Tsunami Games) | 1991 (Oakhurst, CA) | Edmond Heinbockel, former Sierra CFO | Defunct; published games 1992–1996 | Ringworld: Revenge of the Patriarch, Blue Force (designed by [[Jim Walls]]), Return to Ringworld. Sources differ on the name: Wikipedia and the Wikipedia reference on the Police Quest Series page say "Tsunami Games"; the Blue Force page, the Fresno Bee (1992) and The Adventurers Guild say "Tsunami Media" or "Tsunami Media, Inc."[^ref-95][^ref-96][^ref-97] |
+| Tsunami Media (also called Tsunami Games) | 1991 (Oakhurst, CA) | Edmond Heinbockel, former Sierra CFO | Defunct; published games 1992–1996 | Ringworld: Revenge of the Patriarch, Blue Force (designed by [[Jim Walls]]), Return to Ringworld[^ref-95][^ref-96][^ref-97] |
 
 ## Other publishers and developers of Sierra-licensed games
 
 | Studio | Founded | Founders | Status | Notable games |
 |--------|---------|----------|--------|---------------|
 | [[Replay Games]] | 2008 (Austin, TX) | Paul Trowe, "the first teenage beta tester at Sierra On-Line" according to GamesBeat | — | Leisure Suit Larry: Reloaded (with Al Lowe)[^ref-44] |
-| [[Assemble Entertainment]] | 2016 (Wiesbaden, Germany) | Stefan Marcinek (Kalypso Media co-founder) | Active | LSL: Wet Dreams Don't Dry (2018), Wet Dreams Dry Twice (2020)[^ref-45][^ref-46] |
-| Société Pollene | — | — | — | Gobliiins 4 (2009)[^ref-47] |
-| [[Schnibble Productions]] | — | [[Pierre Gilhodes]] (Coktel alumnus) | Active | GOBLiiiNS5 (2023), GOBLiiNS6 (2026)[^ref-48][^ref-49] |
-| [[Sunlight Games - KISS ltd\|Sunlight Games]] | 2008 (Cologne, Germany) | — | — | Gold Rush! Classic (2014 re-release), Gold Rush! Anniversary (2014), Gold Rush! 2 (2017)[^ref-120] |
-| [[Blackbird Interactive]] | 2007 per the studio's 2015 site; 2010 per its current site, MobyGames and Rob Cunningham[^ref-100][^ref-121][^ref-101][^ref-102] | Former Relic and EA Canada staff | Active | Homeworld: Deserts of Kharak (2016), Homeworld 3, Hardspace: Shipbreaker[^ref-50] |
+| [[Assemble Entertainment]] | 2016 (Wiesbaden, Germany) | Stefan Marcinek (Kalypso Media co-founder) | Both of its Larry games were withdrawn from sale on October 23, 2026[^ref-131] | LSL: Wet Dreams Don't Dry (2018), Wet Dreams Dry Twice (2020), both made by CrazyBunch[^ref-45][^ref-46][^ref-131] |
+| [[Schnibble Productions]] | — | [[Pierre Gilhodes]]'s own label | Active | GOBLiiiNS5 (2023), GOBLiiNS6 (February 2026);[^ref-48][^ref-49] Gobliiins 4 (2009) was made by Société Pollene[^ref-47] |
+| [[Sunlight Games - KISS ltd\|Sunlight Games]] | 2008 (Cologne, Germany) | — | — | Gold Rush! Classic (2014 re-release),[^ref-132] Gold Rush! Anniversary (2014), Gold Rush! 2 (2017)[^ref-120] |
+| [[Blackbird Interactive]] | 2007 or 2010 (the studio itself has given both)[^ref-100][^ref-121][^ref-101][^ref-102] | Former Relic and EA Canada staff | Active; over 160 staff joined a union in December 2026[^ref-133] | Homeworld: Deserts of Kharak (2016), Homeworld 3, Hardspace: Shipbreaker[^ref-50] |
 
 ## Fan / community studios (Sierra remakes and spiritual successors)
 
 | Studio | Founded | Status | Notable games |
 |--------|---------|--------|---------------|
-| [[AGD Interactive\|AGD Interactive]] | 2001 (as Tierra Entertainment) | Active | King's Quest I, II and III remakes (KQ3 Redux), Quest for Glory II remake[^ref-51] |
+| [[AGD Interactive\|AGD Interactive]] | 2001 (as Tierra Entertainment) | Updating its King's Quest I remake as of July 2024[^ref-134] | King's Quest I, II and III remakes (KQ3 Redux), Quest for Glory II remake[^ref-51] |
 | [[Infamous Adventures\|Infamous Adventures]] | 2004 | Stopped producing games July 2012 | King's Quest III remake (2006), Space Quest II VGA[^ref-52] |
 | [[Infamous Quests\|Infamous Quests]] | 2012 | Active, no longer full-time[^ref-99] | Quest for Infamy series, Order of the Thorne[^ref-53] |
 | [[Himalaya Studios\|Himalaya Studios]] | 2004 | Newest post on its news page is from March 2019[^ref-119] | Al Emmo and the Lost Dutchman's Mine (2006), Mage's Initiation: Reign of the Elements (2019)[^ref-54][^ref-109] |
-| SCP Sierra Conversion Project | — | Active | Amiga OCS enhanced conversions of Sierra games, beginning with Space Quest IV (2025–26)[^ref-55] |
+| [[2025 - SCP Sierra Conversion Project\|SCP (Sierra Conversion Project)]] | — | Released three games in January 2026 | Enhanced Amiga versions of Police Quest III, King's Quest V and Space Quest IV[^ref-135][^ref-55] |
 
 ## Licensed remake and revival studios
 
@@ -165,7 +166,7 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 [^ref-52]: [Wikipedia — Infamous Adventures](https://en.wikipedia.org/wiki/Infamous_Adventures) — founded 2004; King's Quest III remake June 19, 2006; Space Quest II; "July 27, 2012… no longer producing games"
 [^ref-53]: [Wikipedia — Infamous Quests](https://en.wikipedia.org/wiki/Infamous_Quests) — "founded in 2012 by Steven Alexander and Shawn Mills"; Quest for Infamy; Order of the Thorne
 [^ref-54]: [Wikipedia — Himalaya Studios](https://en.wikipedia.org/wiki/Himalaya_Studios) — founded 2004; Al Emmo (2006); Wikipedia gives September 5, 2006, but Himalaya's own press release is datelined September 6, 2006; Mage's Initiation: Reign of the Elements (2019)
-[^ref-55]: IndieRetroNews — "Space Quest IV gets an Amiga OCS Enhanced version via DaRaSCo / SCP" (December 2025, updated January 2026) — SCP's first Amiga OCS enhanced conversion
+[^ref-55]: IndieRetroNews — "Space Quest IV gets an Amiga OCS Enhanced version via DaRaSCo / SCP" (full release January 15, 2026). No link: the article points to modified copies of a game still on sale
 [^ref-56]: [Wikipedia — The Odd Gentlemen](https://en.wikipedia.org/wiki/The_Odd_Gentlemen) — "founded by Matt Korba and Paul Bellezza in 2008"; King's Quest
 [^ref-57]: [Wikipedia — Pharaoh: A New Era](https://en.wikipedia.org/wiki/Pharaoh:_A_New_Era) — developer Triskell Interactive, publisher Dotemu; "Dotemu licensed it from Activision"; February 15, 2023
 [^ref-58]: [Wikipedia — Wizarbox](https://en.wikipedia.org/wiki/Wizarbox) — founded 2003, Sèvres; Gray Matter; "declared bankruptcy in December 2012"
@@ -230,4 +231,18 @@ Used together with [[Corporate Lineage]] and the per-studio Developer pages, thi
 [^ref-118]: [Wikipedia — Moebius: Empire Rising](https://en.wikipedia.org/wiki/Moebius:_Empire_Rising) — "In 2016, Jane Jensen announced that Pinkerton had no games currently under development and the website was closing"
 [^ref-119]: [Himalaya Studios — News](https://www.himalayastudios.com/news.php) — newest post dated March 23, 2019
 [^ref-120]: [Sunlight Games — Company](https://web.archive.org/web/20260216165127/https://www.sunlight-games.com/en/company.php) — founded 2008 in Cologne; release years from [Steam: Gold Rush! Classic](https://store.steampowered.com/app/308000/), [Steam: Anniversary](https://store.steampowered.com/app/319230/Gold_Rush_Anniversary/) and [Steam: Gold Rush! 2](https://store.steampowered.com/app/609100/Gold_Rush_2/)
-[^ref-121]: [Blackbird Interactive — home page (read December 2026)](https://www.blackbirdinteractive.com/) — "Established in 2010"
+[^ref-121]: [Blackbird Interactive — home page](https://www.blackbirdinteractive.com/) — "Established in 2010"
+[^ref-122]: [Sierra News Magazine, Vol. 3 No. 2 (Summer 1990)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990) — "On March 27, 1990, Sierra announced intent to acquire … Dynamix, Inc."
+[^ref-123]: [Stomped — Sierra On-Line Announces Reorganization (press release, August 14, 2001)](https://web.archive.org/web/20011215113350/http://www.stomped.com/published/redwood997819940_1_1.html) — "97 positions will be eliminated with the closing of Dynamix"
+[^ref-124]: [Sierra On-Line Form 10-Q, quarter ended June 30, 1995 (SEC EDGAR)](https://web.archive.org/web/20180917034309/https://www.sec.gov/Archives/edgar/data/724991/0000891020-95-000357.txt) — "On May 31, 1995 the Company merged with The Pixellite Group"; "On June 20, 1995 the Company also merged with Software Inspiration, Ltd." (Impressions)
+[^ref-125]: [Gust — Headgate Studios, Inc.](https://gust.com/companies/headgate-studios-inc) — company summary: "Sold it to Sierra Online in 1996. Bought it back in 2000." … "Sold it to EA Sports in 2006"
+[^ref-126]: [Variety — Warner Bros. Games Kills 'Wonder Woman' Title, Shutters 3 Studios (February 25, 2025)](https://variety.com/2025/digital/news/warner-bros-games-wonder-woman-studios-shutdown-1236320244/) — Monolith Productions, Player First Games and Warner Bros. Games San Diego
+[^ref-127]: [BreakAway Games — Who We Are](https://www.breakawaygames.com/who-we-are/) — "Founded in 1998"
+[^ref-128]: [Encore Software — home page](https://www.encore.com/) — "Encore Card Games (formerly Hoyle)", "Encore Casino Games (formerly Hoyle)"
+[^ref-129]: [Phoenix Online Studios — News blog](https://www.postudios.com/blog/) — newest listed post "Bleeding Moons is available now!", dated September 3, 2020
+[^ref-130]: [Summer Daze project updates (BackerKit)](https://summerdaze.backerkit.com/hosted_preorders/project_updates) — September 16, 2026: "Expect Ifeyo's Adventure in late Spring or early Summer 2027"
+[^ref-131]: [Delisted Games — The last two Leisure Suit Larry games are being delisted on October 23rd](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) — Steam and GOG, October 23, 2026; Assemble Entertainment, CrazyBunch
+[^ref-132]: [Choicest Games — Gold Rush! Classic review](https://www.choicestgames.com/2019/10/gold-rush-classic-review.html) — release date of the Classic edition
+[^ref-133]: [CWA Canada — Blackbird Interactive game workers unionize (December 16, 2026)](https://cwacanada.ca/2026/12/16/blackbird-interactive-game-workers-unionize-with-cwa-canada/) — "Over 160 Blackbird staff in B.C., Ontario and Quebec were certified"
+[^ref-134]: [AGD Interactive Forum — King's Quest I Remake v4.2 Release Candidate 1](https://www.agdinteractive.com/forum/viewtopic.php?t=27004) — July 21, 2024: "we've decided to update our remakes, starting with King's Quest I"
+[^ref-135]: English Amiga Board — release posts by Estrayk: "Police Quest III enhanced by SCP" (January 3, 2026) and "King Quest V enhanced by SCP" (January 4, 2026). No link: the posts point to modified copies of games still on sale
