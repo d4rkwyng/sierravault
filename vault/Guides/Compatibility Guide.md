@@ -53,6 +53,8 @@ ScummVM provides dedicated engines for Sierra games, with compatibility ratings 
 - *The Black Cauldron*
 - *Donald Duck's Playground*
 
+ScummVM also runs three earlier games that used parts of the AGI engine before it was finished: *Troll's Tale*, *Mickey's Space Adventure* and *Winnie the Pooh in the Hundred Acre Wood*, all rated "Good".[^ref-1][^ref-66]
+
 **SCI Engine** – Sierra's Creative Interpreter (1988–1996):[^ref-10]
 - *King's Quest I* SCI remake, *King's Quest IV* (SCI version), *King's Quest V–VII* (KQ7 rated "Good")
 - *Space Quest I* VGA remake, *Space Quest III–VI* (SQ6 rated "Good")
@@ -71,11 +73,11 @@ ScummVM provides dedicated engines for Sierra games, with compatibility ratings 
 - *Torin's Passage*
 - *Shivers 1*[^ref-1]
 
-Most of Sierra's other SCI games are on the list too. *Jones in the Fast Lane*, *Code-Name: Iceman*, both Dr. Brain SCI games, *Mixed-Up Fairy Tales*, *Slater & Charlie Go Camping* and *Hoyle* Volume 1 are "Excellent"; *RAMA* and *Hoyle Classic Games* are "Good".[^ref-1]
+Most of Sierra's other SCI games are on the list too. *Jones in the Fast Lane*, *Code-Name: Iceman*, both Dr. Brain SCI games, *Mixed-Up Fairy Tales*, *Slater & Charlie Go Camping*, *King's Questions* and *Hoyle* Volumes 1–3 are "Excellent"; *RAMA* and *Hoyle Classic Games* are "Good".[^ref-1]
 
 **ADL Engine** – the *Hi-Res Adventure* series #0–#6 (*Mission Asteroid*, *Mystery House*, *The Wizard and the Princess*, *Cranston Manor*, *Ulysses and the Golden Fleece*, *Time Zone*, *The Dark Crystal*), all rated "Good"[^ref-1]
 
-**Gob Engine** – Coktel Vision's adventures, including *Gobliiins*, *Lost in Time*, *The Bizarre Adventures of Woodruff and the Schnibble* and *Urban Runner*, all rated "Excellent"[^ref-1]
+**Gob Engine** – Coktel Vision's adventures, including the three *Gobliiins* games, *Ween: The Prophecy*, *Fascination*, *Bargon Attack*, *Lost in Time*, *The Bizarre Adventures of Woodruff and the Schnibble* and *Urban Runner*, all rated "Excellent"; *Geisha* and two *Adibou* games are "Good"[^ref-1]
 
 ### Recent ScummVM Releases
 
@@ -264,3 +266,4 @@ For original Macintosh Sierra games:
 [^ref-63]: [Julius – GitHub](https://github.com/bvschaik/julius) – "open-source version of Caesar 3, with the same logic as the original, but with some UI enhancements"; "will not run without the original Caesar 3 files"
 [^ref-64]: [Augustus – GitHub](https://github.com/Keriew/augustus) – "requires the original assets (graphics, sounds, etc) from Caesar 3 to run"
 [^ref-65]: [Akhenaten – GitHub](https://github.com/dalerank/Akhenaten) – "Status: work in progress. The early campaign missions play without major issues"; "You need the original game data"
+[^ref-66]: [ScummVM Wiki – AGI](https://wiki.scummvm.org/index.php/AGI) – "PreAGI": "several games that used some parts of this engine, before it was mature enough"
