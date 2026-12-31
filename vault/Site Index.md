@@ -387,7 +387,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Gold Rush
 
-- **1988** — [[1988 - Gold Rush|Gold Rush!]] — Last Updated: 2026-12-28
+- **1988** — [[1988 - Gold Rush|Gold Rush!]] — Last Updated: 2026-12-31
 - **2014** — [[2014 - Gold Rush Anniversary|Gold Rush! Anniversary]] — Last Updated: 2026-12-28
 - **2017** — [[2017 - Gold Rush 2|Gold Rush! 2]] — Last Updated: 2026-12-31
 

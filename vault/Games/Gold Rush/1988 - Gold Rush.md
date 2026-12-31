@@ -10,7 +10,7 @@ series: Gold Rush
 engine: AGI
 protagonist: Jerrod Wilson
 sierra_lineage: Core Sierra
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 description: Gold Rush! is a 1988 AGI adventure game by Doug and Ken MacNeill for
   Sierra On-Line, in which Brooklyn newspaperman Jerrod Wilson travels to the California
   Gold Rush by one of three historical routes.
@@ -18,15 +18,13 @@ tags: [1980s, adventure, agi, sierra]
 ---
 # Gold Rush!
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-Gold Rush! is a graphic adventure game developed by Sierra On-Line and released in 1988, set during the California Gold Rush of 1848-1849[^ref-33]. The game chronicles the adventures of Jerrod Wilson, a Brooklyn journalist[^ref-3] who receives a letter from his long-lost brother Jake asking him to join him in Sacramento, California[^ref-1][^ref-2]. Designed by brothers Doug and Ken MacNeill, it was released late in the lifespan of Sierra's Adventure Game Interpreter (AGI) engine[^ref-2], though MobyGames notes it was "not the last Sierra adventure to use the AGI engine"[^ref-22].
+Gold Rush! is a graphic adventure game developed by Sierra On-Line and released in 1988, set during the California Gold Rush of 1848-1849[^ref-33]. The game chronicles the adventures of Jerrod Wilson, a Brooklyn journalist[^ref-3] who receives a letter from his long-lost brother Jake asking him to join him in Sacramento, California[^ref-1][^ref-2]. Designed by brothers Doug and Ken MacNeill, it was released late in the lifespan of Sierra's Adventure Game Interpreter (AGI) engine[^ref-2].
 
-The game is notable for its structure offering three different routes from New York to California: by ship around Cape Horn, overland by stagecoach and wagon train, or by ship to Panama and then overland[^ref-4][^ref-3]. George Starostin writes that the studio heavily exploited the structure with a "three games in one!" slogan, calling it "a bit of an exaggeration" because the opening and closing parts of the game are the same on every route, though the middle parts are completely different[^ref-5]. All routes converge at Sacramento and the gold fields[^ref-1].
-
-The Home of the Underdogs review, reproduced on MyAbandonware, called it "One of Sierra's best but least-known games", praising its "real-world puzzles and intriguing plot" and calling it "one of the first adventure games that are truly replayable"[^ref-13].
+The game is notable for its structure offering three different routes from New York to California: by ship around Cape Horn, overland by stagecoach and wagon train, or by ship to Panama and then overland[^ref-4][^ref-3]. All routes converge at Sacramento and the gold fields[^ref-1].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
@@ -41,13 +39,13 @@ The Home of the Underdogs review, reproduced on MyAbandonware, called it "One of
 
 ## Story Summary
 
-The game opens in Brooklyn Heights, New York, in 1848, before the California Gold Rush begins[^ref-1]. Players control Jerrod Wilson, a newspaper journalist[^ref-3]. DOSdays' introduction frames the choice: "Will he continue with the nine to five routine (yawn) of a secure yet somehow unsatisfying career? Or will he break free of his chains and head out west to where the action is?"[^ref-3]
+The game opens in Brooklyn Heights, New York, in 1848, before news of the gold strike has spread[^ref-34][^ref-1]. Players control Jerrod Wilson, a newspaper journalist[^ref-3]. DOSdays' introduction frames the choice: "Will he continue with the nine to five routine (yawn) of a secure yet somehow unsatisfying career? Or will he break free of his chains and head out west to where the action is?"[^ref-3]
 
 The catalyst for adventure comes when Jerrod collects a letter from his brother Jake at the post office. A gold flake is hidden under the stamp, and reading only the letter's capitalised words reveals the hidden message "GREAT FIND IN THE AMERICAN RIVER"[^ref-25].
 
-Travellers face starvation, scurvy, and cholera and other diseases that can strike at any time with no warning or cure[^ref-1]. Players must choose one of three routes to reach California. The Cape Horn route involves a long sea voyage around the southern tip of South America, with storms and the threat of starvation and scurvy[^ref-1]. On the overland route, "Cholera might strike as you make your way across the Northern states"[^ref-2]. The Panama route combines sea travel to Panama with a crossing of the isthmus on foot through the jungle[^ref-1] and a second ship on the Pacific side[^ref-2]. Much of the historical detail comes during the journey west[^ref-9].
+Travellers face starvation, scurvy, and cholera and other diseases that can strike at any time with no warning or cure[^ref-1]. Players must choose one of three routes to reach California. The Cape Horn route involves a long sea voyage around the southern tip of South America, with storms on the way[^ref-1]. On the overland route, "Cholera might strike as you make your way across the Northern states"[^ref-2]. The Panama route combines sea travel to Panama with a crossing of the isthmus on foot through the jungle[^ref-1] and a second ship on the Pacific side[^ref-2]. Much of the historical detail comes during the journey west[^ref-9].
 
-The game has a real-time element. News of the gold strike arrives 14 minutes into play and sends prices soaring, so Jerrod's affairs need settling before then[^ref-1].
+The game has a real-time element. News of the gold strike arrives 14 minutes into play and sends prices soaring, so Jerrod's affairs need settling before then[^ref-1][^ref-10].
 
 ## Gameplay
 
@@ -57,11 +55,11 @@ Gold Rush! uses Sierra's traditional AGI text parser interface, where players ty
 Players move Jerrod with the keyboard, a joystick or, on the Amiga and Atari ST, a mouse[^ref-37][^ref-38]. *Compute!* noted that the game used Sierra's standard hi-res graphics, which "may be a letdown" next to the double-hi-res graphics of newer Sierra games such as *Police Quest II*. It added that Sierra's "usual attention to animation" made the story feel realistic[^ref-23].
 
 ### Structure and Progression
-The game's most distinctive feature is its three-route structure. As MobyGames puts it, the game has an "unusual replay value" for an adventure game, "as there are three different routes you can take to get to California"[^ref-22]. Starostin notes that the three-way split came much earlier than the Team/Wits/Fists paths of *Indiana Jones and the Fate of Atlantis* and added "a ton of replay value, for the first time in Sierra history"[^ref-5].
+The game's most distinctive feature is its three-route structure. The studio advertised "three games in one!", which George Starostin calls "a bit of an exaggeration": the opening and closing parts are the same on every route, though the middle parts are completely different[^ref-5]. As MobyGames puts it, the game has an "unusual replay value" for an adventure game, "as there are three different routes you can take to get to California"[^ref-22]. Starostin notes that the three-way split came much earlier than the Team/Wits/Fists paths of *Indiana Jones and the Fate of Atlantis* and added "a ton of replay value, for the first time in Sierra history"[^ref-5].
 
-During long travel sequences the computer takes over, with messages describing the areas Jerrod passes through and the experiences of other early American travellers[^ref-23]. The Cape Horn route includes descriptions such as "The food on board is not as bad as expected... The usual fare is hard-baked biscuit, salted beef, and boiled pudding once a week"[^ref-5]. Sea voyages include random events: the ship can randomly hit an iceberg during the Cape Horn route[^ref-9][^ref-5][^ref-12], and companions may die during the journey. When a sick fellow passenger disappears, typing "find Eric" brings only the reply "Eric was buried at sea"[^ref-5].
+During long travel sequences the computer takes over, with messages describing the areas Jerrod passes through and the experiences of other early American travellers[^ref-23]. The Cape Horn route includes descriptions such as "The food on board is not as bad as expected... The usual fare is hard-baked biscuit, salted beef, and boiled pudding once a week"[^ref-5]. Sea voyages include random events: the ship can randomly hit an iceberg on the Cape Horn route[^ref-9][^ref-5][^ref-12]. When a sick fellow passenger disappears, typing "find Eric" brings only the reply "Eric was buried at sea"[^ref-5].
 
-The overland route brings threats from Native Americans, unruly oxen, deserts, mountain passes and winter storms in the Sierra Nevada. The more expensive Panama route crosses a jungle full of snakes, quicksand, alligators and malaria[^ref-1]. According to the Sierra Chest, the MacNeill brothers did "a tremendous amount of research to keep the game as historically accurate as possible"[^ref-6].
+The overland route brings unruly oxen, deserts, mountain passes and winter storms in the Sierra Nevada; Wikipedia also lists Native Americans among its dangers. The more expensive Panama route crosses a jungle of snakes, quicksand and alligators, where local people take most of the traveller's possessions[^ref-1]. Starostin says this is the game's only hostile encounter with native people, and that they appear "merely as one more natural disaster to be brushed off"[^ref-5]. According to the Sierra Chest, the MacNeill brothers did "a tremendous amount of research to keep the game as historically accurate as possible"[^ref-6].
 
 Starostin also observes that the narrator changes speech style on reaching California, adopting a mock-Southern accent: "That hammerin' fool can't hear ya over the poundin' of his hammer!"[^ref-5]
 
@@ -80,16 +78,16 @@ The text parser does not pause while commands are typed. Starostin notes this "c
 |-------------|-------|-------|
 | *Dragon* #145 (May 1989) | 4½ out of 5 stars | Score only[^ref-1] |
 | *Computer Gaming World* #58 (April 1989, pp. 59-60) | — | Positive review by Michael Chaut: "stimulating, enriching and entertaining, a welcome addition to the Sierra library"[^ref-27] |
-| *Compute!* (August 1989, p. 73) | — | "Entertaining, somewhat educational", but may disappoint veterans[^ref-23] |
+| *Compute!* (August 1989, p. 73) | — | Recommended for first-time adventure players[^ref-23] |
 | *Commodore User* (July 1989, p. 65; Amiga) | 68% | Parser trouble "well worth putting up with"; graphics worse than on the ST[^ref-39] |
 | *Amiga Computing* (September 1989; Amiga) | 61% | "The sound effects are terrible"[^ref-37] |
 | *ASM* (June/July 1989, p. 74; Atari ST) | No overall score | Out of 12: atmosphere 10, graphics 9, sound 9, value 9, vocabulary 5[^ref-38] |
-| *The Games Machine* #20 (July 1989; Amiga) | 88% | Score only[^ref-40] |
-| *Zzap!64* #51 (July 1989; Amiga) | 68% | Score only[^ref-40] |
+| *The Games Machine* #20 (July 1989, p. 68; Amiga) | 88% | Found it "very entertaining with impressive animation", though it does "lack a little finesse"[^ref-49] |
+| *Zzap!64* #51 (July 1989, p. 49; Amiga) | 68% | Says it "hardly makes use of the Amiga's graphics and sound capabilities"[^ref-50] |
 | *Amiga Format* #3 (October 1989; Amiga) | 38% | Score only[^ref-40] |
-| *Datormagazin* (February 1990; Amiga) | 8/10 | Score only[^ref-40] |
+| *Datormagazin* (Sweden, No. 3, 1990, p. 16; Amiga) | 8/10 | Brilliant opening, monotonous once in the gold fields[^ref-51] |
 
-British scores for the Amiga version ran from 38% to 88%.
+British scores for the Amiga version ran from 38% to 88%. *Zzap!64* thought enjoyment depended "on whether you love or loathe the Sierra 3-D adventure style", but praised the "authentic atmosphere of the time"[^ref-50]. Lennart Nilsson of the Swedish *Datormagazin* found the start in Brooklyn and the journey west brilliant and the mining section monotonous, and wondered whether someone else had finished the game or it had been rushed[^ref-51].
 
 In *Computer Gaming World*, Michael Chaut noted that "The designers put over 250 man hours of research into this product, as well as verifying its preciseness with an expert on the historical era", and that Gold Rush is "linear in nature", though players should not think of it as "one-dimensional". Chaut judged the game's more than 160 scenes "as large an undertaking as Kings Quest IV"[^ref-27]. *Compute!*'s Bob Guerra called it "entertaining, somewhat educational, and a terrific escapade for first-time adventure game players". Guerra added that "hard-core fans of Sierra's 3-D adventures may be disappointed by the game's simplicity", since most players could finish it in two or three sessions[^ref-23]. Looking back, Starostin summarised the contemporary assessments as "largely positive"[^ref-5].
 
@@ -103,6 +101,8 @@ Gold Rush! appeared in Sierra's own top-ten best-seller lists for January-March 
 
 Modern retrospectives have been mixed. Martijn van Es of Adventure Gamers gave the original 4 out of 5 stars in 2005, calling it "a fun and educational high adventure that's still well worth playing after all these years"[^ref-41]. In 2011 the site ranked Gold Rush! #96 in its Top 100 All-Time Adventure Games, noting that the game is "full of dead-ends and the gameplay can be incredibly unforgiving", but adding that players "can't help but have a good time discovering a mine full of secrets and interesting facts about the real California Gold Rush of 1848"[^ref-24]. Choicest Games' 2019 review of the Classic re-release scored it 5/10 ("Average")[^ref-12].
 
+A description credited to Home of the Underdogs (HOTUD) on MyAbandonware called it "One of Sierra's best but least-known games"[^ref-13].
+
 George Starostin's 2024 Substack review was lukewarm. Its verdict was "Historical realism undermined by technological (and inspirational) limitations." Starostin found that replaying the game "was not a very fun experience", and its "alleged «historicity» today looks rather cartoonish"[^ref-5].
 
 ## Development
@@ -115,7 +115,7 @@ In Sierra's Winter 1988 newsletter, Ken MacNeill said that "in the process of pl
 ### Production
 The game was built on Sierra's AGI engine. MobyGames writes that it "certainly tried pushing the old EGA technology to the limit"[^ref-22]. Gold Rush! uses two versions of Jerrod's sprite: a smaller one for outdoor sequences and a much larger one for indoor ones, according to Starostin[^ref-5]. MobyGames likewise notes that "Certain scenes involve a much larger character walking around"[^ref-22].
 
-The game shipped with an 88-page booklet, *California Gold: The Story of the Rush to Riches*. *Compute!* noted that it "not only provides a wealth of background information but also serves as copy protection"[^ref-23]. Starostin notes that this paperback, by Phyllis and Lou Zauner, was a small 1980 book[^ref-5].
+The game shipped with an 88-page booklet, *California Gold: The Story of the Rush to Riches*. *Compute!* said it "provides a wealth of background information"[^ref-23]. Starostin notes that this paperback, by Phyllis and Lou Zauner, was a small 1980 book[^ref-5].
 
 **Development Credits:**[^ref-34]
 - **Created and designed by:** Ken and Doug MacNeill
@@ -135,15 +135,15 @@ The original release came on five 5.25" or two 3.5" floppy disks. It requires an
 
 | Platform | Release |
 |----------|---------|
-| DOS | 23 December 1988 (version 2.01) |
+| DOS | December 1988 (version 2.01)[^ref-28][^ref-44] |
+| Apple IIGS | 1989, by August[^ref-23] |
+| Amiga | 1989, by July[^ref-39][^ref-49] |
+| Atari ST | 1989, by June/July[^ref-38] |
+| Macintosh | 1989 (September, according to MobyGames)[^ref-28] |
 | Apple II | Late 1989 (MobyGames lists 1988)[^ref-32][^ref-44] |
-| Amiga | 1989 |
-| Atari ST | 1989 |
-| Apple IIgs | 1989 |
-| Macintosh | September 1989 |
-| Windows (*Gold Rush! Classic*) | 25 July 2014 |
+| Windows (*Gold Rush! Classic*) | 25 July 2014[^ref-12] |
 
-Release dates are those listed by MobyGames[^ref-28]; the Windows date matches the Choicest Games review of the Classic edition[^ref-12]. The DOS version uses AGI interpreter 3.002.149, and its files are stamped 22 December 1988[^ref-30][^ref-44].
+MobyGames gives 23 December 1988 for the DOS release[^ref-28]. That may be the date the disks were finished rather than a day it went on sale: the DOS files are stamped 22 December 1988[^ref-30][^ref-44], and DOSdays' disk listing shows a file named "GR122388 QA" stamped the next day[^ref-3]. The DOS version uses AGI interpreter 3.002.149[^ref-30][^ref-44].
 
 The Apple II version came about a year later. ScummVM's copy, version 1.0M, is dated 16 November 1989[^ref-44], and Sierra's Autumn 1989 magazine scheduled it for December, while admitting that software publishers "have a very poor track record of meeting projected shipping schedules"[^ref-32].
 
@@ -158,7 +158,7 @@ The game's copy protection uses text from the included manual: before play the g
 
 The MacNeill brothers received the rights to the game from Ken Williams in the 1990s, according to Marco Sowa of Sunlight Games[^ref-36]; Hardcore Gaming 101 says their company bought the rights from Sierra[^ref-48]. Starostin notes that Williams does not mention the game in his book[^ref-5].
 
-Starostin wrote that the MacNeills "seem to have vanished" after the game shipped and apparently left the industry[^ref-5]. In fact, MobyGames notes that the designers re-released the game in 1998 as *California Gold Rush!*[^ref-22]. Their company, The Software Farm, sold it as a $19.95 Economy Pack and a $39.95 Collector's Edition[^ref-45] in a wooden box that Doug MacNeill made by hand[^ref-46].
+Starostin wrote that the MacNeills "seem to have vanished" after the game shipped and apparently left the industry[^ref-5]. MobyGames notes that the designers re-released the game in 1998 as *California Gold Rush!*[^ref-22]. Their company, The Software Farm, offered a $19.95 Economy Pack and a $39.95 Collector's Edition[^ref-45]. The Collector's Edition, which Wikipedia dates to 2000[^ref-1], came in a wooden box that Doug MacNeill made by hand; a 2014 note says its sales are on hold because few boxes are left[^ref-46].
 
 German developer [[Sunlight Games - KISS ltd|Sunlight Games]] later licensed the game. Sowa said in 2026 that the MacNeills did not sell the rights but agreed a time-limited deal that could be extended[^ref-47]. Sunlight re-released the original game on Steam as *Gold Rush! Classic* on 25 July 2014[^ref-12]. Sunlight's *Gold Rush! Anniversary*, a 2014 remake with pre-rendered HD graphics, new voiceovers and remade music, kept the original story[^ref-1][^ref-3][^ref-18]. Adventure Gamers gave the remake 1½ stars out of 5[^ref-1].
 
@@ -194,9 +194,9 @@ The game contains at least one documented Easter egg. According to fan-documente
 [^ref-6]: [Sierra Chest](https://sierrachest.com/index.php?a=games&id=223&fld=general) – Developer credits; "tremendous amount of research"
 [^ref-7]: [PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/Gold_Rush!) – Technical specifications (graphics modes, CPU, RAM), Classic packaged with DOSBox
 [^ref-9]: [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/GoldRush) – Historical references, iceberg event, Boston Blackie reference
-[^ref-10]: [GameFAQs Walkthrough](https://gamefaqs.gamespot.com/pc/564731-gold-rush/faqs/37856) – Points system: 250/255 points, 50 gold points "entirely optional"
+[^ref-10]: [GameFAQs Walkthrough – basics](https://gamefaqs.gamespot.com/pc/564731-gold-rush/faqs/37856/basics) – 250/255 points, 50 gold points "entirely optional", Gold Rush begins 14 minutes into the game
 [^ref-12]: [Choicest Games](https://www.choicestgames.com/2019/10/gold-rush-classic-review.html) – Gold Rush! Classic review (5/10); Dragon magazine score; Classic release date
-[^ref-13]: MyAbandonware *(download link removed: the game is sold commercially)* – Home of the Underdogs (HOTUD) review text, quoted
+[^ref-13]: MyAbandonware, "Gold Rush!" – description marked "Review By HOTUD" (Home of the Underdogs)
 [^ref-14]: [Steam Store](https://store.steampowered.com/app/308000/Gold_Rush_Classic/) – User review percentage (87% of 77)
 [^ref-16]: [3rd-Strike – Gold Rush! 2 Review](https://3rd-strike.com/gold-rush-2-review/) – Gold Rush! 2 (2017) score and voice-acting criticism
 [^ref-18]: [Sunlight Games](https://www.goldrush-game.com/) – Anniversary remake, Gold Rush! 2 story by the original developers, 2019 Amiga Special Edition
@@ -227,3 +227,6 @@ The game contains at least one documented Easter egg. According to fan-documente
 [^ref-46]: [The Software Farm – Collector's Edition](https://www.softwarefarm.com/gr_collector.htm) – note from Doug MacNeill
 [^ref-47]: [dasklapptsonicht.de – "Gold Rush! (2)", September 2, 2026](https://www.dasklapptsonicht.de/gold-rush-2/) – in German: interview with Marco Sowa-Israel
 [^ref-48]: [Hardcore Gaming 101 – Gold Rush!](https://www.hardcoregaming101.net/gold-rush/) – The Software Farm "bought the rights to the game from Sierra"
+[^ref-49]: [The Games Machine #20, July 1989, p. 68 (Internet Archive)](https://archive.org/details/TheGamesMachineIssue20Jul89/page/n67) – review by Paul Rigby: Presentation 90%, Interaction 80%, Atmosphere 88%, System 83%, Overall 88%
+[^ref-50]: [Zzap!64 #51, July 1989, p. 49 (Internet Archive)](https://archive.org/details/zzap64-magazine-051/page/n48) – Atmosphere 78%, Puzzle Factor 66%, Interaction 49%, Lastability 68%, Overall 68%
+[^ref-51]: [Datormagazin No. 3, 1990, p. 16 (Internet Archive)](https://archive.org/details/Datormagazin1990/Datormagazin_1990_nr03/page/n15) – in Swedish: review by Lennart Nilsson, 8 out of 10
