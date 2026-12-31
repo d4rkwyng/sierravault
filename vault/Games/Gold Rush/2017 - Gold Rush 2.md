@@ -10,22 +10,20 @@ series: Gold Rush!
 engine: Unity
 protagonist: Jerrod Wilson
 sierra_lineage: Spiritual Successor
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 description: Gold Rush! 2 is a point-and-click adventure game developed and published
-  by Sunlight Games, released on April 28, 2017 for Windows, with Mac, Linux and iOS versions following in May 2017 and Android in June 2017.
+  by Sunlight Games, released on April 28, 2017 for Windows, with Mac and Linux versions following in May 2017 and iOS and Android by mid-June 2017.
 tags: [2010s, adventure, gold-rush, sierra]
 ---
 # Gold Rush! 2
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-Gold Rush! 2 is a point-and-click adventure game developed and published by Sunlight Games, released on April 28, 2017 for Windows, with Mac, Linux, iOS, and Android versions following shortly after[^ref-1]. The game serves as a direct sequel to the 1988 Sierra On-Line classic Gold Rush!, continuing the story of the Wilson brothers twenty years after their original adventure to California's Mother Lode[^ref-2]. Notably, Sunlight Games says the sequel's story "came from the pen of the developers of the original game"[^ref-2]; Doug and Ken MacNeill designed the 1988 original[^ref-17].
+Gold Rush! 2 is a point-and-click adventure game developed and published by Sunlight Games, released on April 28, 2017 for Windows, with Mac, Linux, iOS and Android versions following by mid-June[^ref-1]. The game serves as a direct sequel to the 1988 Sierra On-Line classic Gold Rush!, continuing the story of the Wilson brothers twenty years after their original adventure to California's Mother Lode[^ref-2]. Sunlight Games says the sequel's story "came from the pen of the developers of the original game"[^ref-2]; Doug and Ken MacNeill designed the 1988 original[^ref-17].
 
-Set in 1869, the game takes place during a pivotal time in American history, featuring the newly constructed Transcontinental Railroad and incorporating real historical figures such as William "Boss" Tweed[^ref-4]. The game flew largely under the radar upon release, becoming something of a niche title within the adventure gaming community[^ref-5]. As one reviewer noted, "You know you've a niche game on your hands when after a certain amount of time there still aren't any reviews to find about it"[^ref-5].
-
-Despite its historical setting and educational elements, the sequel failed to achieve the critical acclaim of its Sierra predecessor, with reviewers citing overly simplistic puzzles and poor voice acting as significant drawbacks[^ref-7].
+The story is set in 1869, travels on the new Transcontinental Railroad, and has a real historical figure, William "Boss" Tweed, as its villain[^ref-4][^ref-18]. Reviews ranged from lukewarm to poor. *Adventure Gamers* found it disappointing "both as a sequel to the Sierra classic and as a standalone adventure"[^ref-7], and 3rd-strike wrote that the game "did fly under the radar"[^ref-5].
 
 > [!info]- Game Info
 > **Developer:** [[Sunlight Games - KISS ltd|Sunlight Games]][^ref-1]
@@ -46,8 +44,6 @@ By 1869, twenty years of hard work have made their mine extraordinarily successf
 
 The game's villain, William "Boss" Tweed, was a real historical figure, the political boss of New York's Tammany Hall machine during this period[^ref-18], though Just Adventure noted that the game "does not explore his real history"[^ref-6]. The brothers travel home on the newly constructed Transcontinental Railroad[^ref-2], completed in 1869[^ref-28].
 
-One Steam reviewer found it "more like an epilogue to the original story rather than a full on game itself"[^ref-9].
-
 ## Gameplay
 
 ### Interface and Controls
@@ -56,7 +52,7 @@ Gold Rush! 2 uses a standard point-and-click interface[^ref-7]. Sunlight describ
 
 ### Structure and Progression
 
-The game follows a linear adventure structure, guiding players through the story of the Wilson brothers as they confront the criminal gang threatening Brooklyn. Unlike the original Gold Rush!, which featured three distinct routes to California (overland by stagecoach, by sea around Cape Horn, or by ship to Panama and then on foot through the jungle)[^ref-17], Gold Rush! 2 presents a more straightforward narrative path[^ref-6].
+Unlike the original Gold Rush!, which featured three distinct routes to California (overland by stagecoach, by sea around Cape Horn, or by ship to Panama and then on foot through the jungle)[^ref-17], Gold Rush! 2 has a single route[^ref-6].
 
 The game is short: Just Adventure's reviewer finished with a full score in under three hours[^ref-6], and GameBoomers estimated three to four[^ref-31]. The player character can die, but the game saves automatically before the dangerous moment[^ref-31].
 
@@ -72,23 +68,21 @@ Just Adventure's reviewer met several faults in the puzzle logic: a success mess
 
 ### Contemporary Reviews
 
-Gold Rush! 2 received a mixed to poor reception from critics upon release. Adventure Gamers awarded the game only 2 out of 5 stars, noting that "there are some good elements that shine through occasionally, but generally the game is not a positive experience"[^ref-7]. That review appears on Metacritic as a score of 40, the only critic review listed there, so the game has no Metascore (shown as "tbd")[^ref-11].
+Gold Rush! 2 had a mixed to poor reception. Adventure Gamers, reviewing it in August 2019, gave it 2 out of 5 stars, noting that "there are some good elements that shine through occasionally, but generally the game is not a positive experience"[^ref-7]. That review appears on Metacritic as a score of 40, the only critic review listed there, so the game has no Metascore (shown as "tbd")[^ref-11].
 
-3rd-strike.com provided a more moderate assessment, awarding the game 6.1 out of 10, though user reviews on the site averaged only 4.7 out of 10 from 3 votes[^ref-5]. Reviewer "Q" praised the story, the soundtrack and a "really good" price for the content, but not the voice acting[^ref-5].
+3rd-strike.com was kinder in May 2017, awarding the game 6.1 out of 10[^ref-5]. Reviewer "Q" praised the story, the soundtrack and a "really good" price for the content, but not the voice acting[^ref-5].
 
 Just Adventure gave the game a "C" grade in a review first published May 8, 2017 and republished April 12, 2018[^ref-6][^ref-26]. Reviewer Jeffry Houser criticized the game's value proposition, stating it "gave me 15% of the gameplay for 75% of the cost"[^ref-6]. Houser also disliked the voice acting, but listed the story and music as strengths and wrote: "Despite its numerous flaws and short game-time, I enjoyed my time with Gold Rush! 2"[^ref-6].
 
-Two German sites were also lukewarm. Adventure Corner gave it 49%, faulting reused backgrounds and character models, very short music loops and bugs that multiply towards the end[^ref-32]. Adventures-Kompakt gave it 57%, enjoying the train chapter but not the long walks through near-identical screens at the start[^ref-33]. GameBoomers, which gave no score, called the graphics "flat and lifeless" and suggested it was "perhaps one for fans of the first game"[^ref-31].
+Two German sites were also lukewarm. Adventure Corner gave it 49% in August 2017, faulting reused backgrounds and character models, very short music loops and bugs in the last scenes[^ref-32]. Adventures-Kompakt gave it 57% that June, enjoying the train chapter but not the long walks through near-identical screens at the start[^ref-33]. GameBoomers, which gave no score, called the graphics "flat and lifeless" and suggested it was "perhaps one for fans of the first game"[^ref-31].
 
 ### Modern Assessment
 
-Steam user reviews show a "Mixed" rating, with 61% of 13 user reviews positive as of December 2026[^ref-2].
-
 **Aggregate Scores:**
-- **Steam:** 61% positive (13 reviews, December 2026)[^ref-2]
+- **Steam:** "Mixed", 61% positive (13 reviews, December 2026)[^ref-2]
 - **Metacritic:** No Metascore ("tbd"); one critic review, Adventure Gamers, 40[^ref-11]
 - **MobyGames:** Critics 40% (1 rating)[^ref-13]
-- **3rd-strike.com:** 6.1/10 (site), 4.7/10 (users, 3 votes)[^ref-5]
+- **3rd-strike.com:** 6.1/10[^ref-5]
 
 ## Development
 
@@ -108,7 +102,7 @@ Development took longer than initially anticipated. The Gold Rush! Companion App
 
 Sunlight Games, a German development studio, handled all aspects of development and initial digital publishing[^ref-13].
 
-The game was designed to follow the graphic style of Gold Rush! Anniversary[^ref-6], maintaining visual consistency within the rebooted franchise.
+The game was designed to follow the graphic style of Gold Rush! Anniversary[^ref-6].
 
 A boxed PC version, DRM-free, was released in German retail on June 30, 2017[^ref-1]. It also contained Gold Rush! Anniversary, a printed manual, a poster map of the game's California and Brooklyn, and unpublished developer material from the 1980s[^ref-37]. Adventures-Kompakt, reviewing the game that month, names Rokapublish as its publisher[^ref-33].
 
@@ -119,7 +113,7 @@ A boxed PC version, DRM-free, was released in German retail on June 30, 2017[^re
 
 ### Technical Achievements
 
-Gold Rush! 2 represented an effort to modernize the classic adventure game formula with contemporary presentation standards. The game features full HD resolution graphics with more than 80 pre-rendered images and animated scenes[^ref-2]. However, critics noted the graphics appeared dated, with Adventure Gamers comparing the Anniversary remake's visuals to "something released in 2001"[^ref-10], and the sequel inherited this aesthetic.
+The game has full HD resolution graphics with more than 80 pre-rendered images and animated scenes[^ref-2]. Adventure Gamers listed "Graphics are dated for a modern adventure" among its faults, though it found the pre-rendered backgrounds "competently designed"[^ref-7]. Just Adventure thought the characters blocky and wrote that "the animation feels 10 years old"[^ref-6].
 
 Sunlight's official FAQ describes the technical approach: "The back rounds are prerendered in 3D and are shown as 2D. All animations in the game are implemented in real time in 3D. Technically we speak of an implementation in 2.5D"[^ref-20].
 
@@ -145,15 +139,15 @@ The voice acting is in English only; German is offered for the interface and sub
 - **Storage:** 1800 MB available space
 
 **Mobile Version:**[^ref-4]
-- **Android:** Minimum 1 GB RAM (512 MB devices not supported)
+- **Android:** Minimum 1 GB RAM (it will not work on some 512 MB devices)
 - **Recommended Screen:** 7 inches or larger
 - **iOS:** iOS 12.0 or later[^ref-19]
 
 ### Technical Issues
 
-Several technical problems affected the player experience. On some systems the game returned to the desktop after the two splash screens. In August 2023 Sunlight traced this crash to Intel Ice Lake (10th gen or newer) CPUs and "a bug in OpenSSL"[^ref-23], and said it "was fixed with the latest update on August 2025" (v1.0.5)[^ref-23]. Adventure Corner met blocking bugs in the last scenes that could be bypassed by lowering the graphics resolution[^ref-32], and a Steam user reported misaligned hotspots caused by the resolution setting[^ref-9].
+Reviewers' experience varied. Adventure Gamers finished a four-hour playthrough without "any glitches or bugs"[^ref-7], and Adventures-Kompakt met hardly any[^ref-33]. On some systems the game returned to the desktop after the two splash screens. In August 2023 Sunlight traced this crash to Intel Ice Lake (10th gen or newer) CPUs and "a bug in OpenSSL"[^ref-23], and said it "was fixed with the latest update on August 2025" (v1.0.5)[^ref-23]. Adventure Corner met blocking bugs in the last scenes that could be bypassed by lowering the graphics resolution[^ref-32], and a Steam user reported misaligned hotspots caused by the resolution setting[^ref-9].
 
-Steam lists MacOS X Lion as the minimum Mac version, but warns that the game is "not compatible with macOS 10.15 Catalina or above"[^ref-2].
+Steam lists MacOS X Lion as the minimum Mac version, but warns that the game is "not compatible with macOS 10.15 Catalina or above"[^ref-2]. The iOS app can also run on Macs with an Apple M1 chip or later[^ref-19].
 
 ### Version History
 
@@ -168,7 +162,7 @@ Steam lists MacOS X Lion as the minimum Mac version, but warns that the game is 
 | Box | June 30, 2017 | PC | German retail release[^ref-1] |
 | 1.0.5 | August 19, 2025 | Windows (Steam) | Engine updated to latest version, save system rebuilt with converter, start crash on some processors fixed, mouse locked to game screen[^ref-22][^ref-24] |
 | Steam Cloud | October 21, 2025 | Windows (Steam) | Steam Cloud saves re-enabled[^ref-25] |
-| 1.0.5 | April 9, 2026 | iOS | App Store update; requires iOS 12.0 or later[^ref-19] |
+| 1.0.5 | April 9, 2026 | iOS | App Store update; requires iOS 12.0 or later[^ref-19]. The Android version is still the one of June 12, 2017[^ref-4] |
 
 ### Easter Eggs and Trivia
 
@@ -179,7 +173,7 @@ Steam lists MacOS X Lion as the minimum Mac version, but warns that the game is 
 
 ## Voice Cast
 
-The game is fully voiced in English[^ref-2]. No voice credits have been found. Adventure Gamers called the voice work "awful"[^ref-7], and 3rd-strike and Just Adventure agreed:
+The game is fully voiced in English[^ref-2]. Adventure Gamers called the voice work "awful"[^ref-7], and 3rd-strike and Just Adventure agreed:
 
 - "The voice acting is about as captivating as listening to sandpaper grinding along a wooden 2 by 4"[^ref-5]
 - "The voice actors fall flat, and if you were to tell me they were created using a text-to-speech program, I'd believe it"[^ref-6]
@@ -192,11 +186,9 @@ Others were milder. GameBoomers wrote that the voices "aren't too bad, but don't
 
 The Google Play Store listing shows "100+ Downloads" for the Android version[^ref-4].
 
-The game represents the continuation of Sunlight Games' efforts to revive the Gold Rush! franchise, following Gold Rush! Anniversary's release in 2014[^ref-10].
-
 ### Collections
 
-Sunlight's own shop sold all three Gold Rush! games together as a boxed bundle in January 2018[^ref-38].
+Sunlight's own shop sold all three Gold Rush! games together as a boxed bundle by August 2017[^ref-41][^ref-38].
 
 ### Companion App
 
@@ -208,7 +200,7 @@ An official companion app was released by Sunlight Games in January 2016, provid
 
 ### Related Publications
 
-The original Gold Rush! (1988) used copy protection requiring players to reference "California Gold: Story of the Rush to Riches" by Lou and Phyllis Zauner[^ref-17]. No equivalent publications for Gold Rush! 2 have been documented.
+The original Gold Rush! (1988) used copy protection requiring players to reference "California Gold: Story of the Rush to Riches" by Lou and Phyllis Zauner[^ref-17].
 
 ### Critical Perspective
 
@@ -241,7 +233,6 @@ Just Adventure said of the game's history that "Its historical aspects are tacke
 
 [^ref-2]: [Steam Store – Gold Rush! 2](https://store.steampowered.com/app/609100/Gold_Rush_2/) – release date, platforms, system requirements, user reviews, technical specifications
 
-
 [^ref-4]: [Google Play Store – Gold Rush! 2](https://play.google.com/store/apps/details?id=com.sunlightgames.goldrush2&hl=en_US) – mobile version details, historical setting, technical requirements, story details
 
 [^ref-5]: [3rd-strike.com – Gold Rush 2 Review](https://3rd-strike.com/gold-rush-2-review/) – review score 6.1/10, voice acting criticism, developer analysis, reviewer quotes
@@ -255,7 +246,6 @@ Just Adventure said of the game's history that "Its historical aspects are tacke
 [^ref-10]: [Adventure Gamers – Gold Rush! Anniversary review (Wayback, 5 February 2015)](https://web.archive.org/web/20150205182234/http://www.adventuregamers.com/articles/view/27820) – remake review, original game features, graphics comparison
 
 [^ref-11]: [Metacritic – Gold Rush! 2](https://www.metacritic.com/game/gold-rush-2/) – single critic review (Adventure Gamers, 40), Metascore tbd, publisher listing
-
 
 [^ref-13]: [MobyGames – Gold Rush! 2](https://www.mobygames.com/game/106599/gold-rush-2/) – developer information, platforms, rating
 
@@ -306,3 +296,4 @@ Just Adventure said of the game's history that "Its historical aspects are tacke
 
 [^ref-39]: [dasklapptsonicht.de – "Gold Rush! (2)", September 2, 2026](https://www.dasklapptsonicht.de/gold-rush-2/) – in German: article and interview with Marco Sowa-Israel; Doug MacNeill quoted from the *Making of Gold Rush! 2*
 [^ref-40]: [Steam – Gold Rush! 2 (archived 2 Jun 2017)](https://web.archive.org/web/20170602111708/http://store.steampowered.com/app/609100) – "Publisher: KISS ltd"
+[^ref-41]: [Adventure Corner – "Der zweite Goldrausch im Test", August 3, 2017](https://www.adventurecorner.de/news/7057/der-zweite-goldrausch-im-test) – in German: the three-game bundle in the developer's shop
