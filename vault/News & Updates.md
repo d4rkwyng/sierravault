@@ -1,11 +1,11 @@
 ---
 title: "News & Updates"
 type: guide
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 ---
 # 📰 News & Updates
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 Latest releases, updates, and announcements for Sierra games and fan projects.
 
@@ -28,13 +28,13 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 >
 > [Bitmap Books](https://www.bitmapbooks.com/products/questing-for-glory-the-definitive-history-of-the-quest-for-glory-series) · [The Otaku Authority (Dec 8)](https://theotakuauthority.com/quest-for-glory-getting-a-536-page-history-book-from-bitmap-books/) · [Time Extension (Dec 9)](https://www.timeextension.com/news/2026/12/bitmap-books-to-release-lavish-tome-on-classic-rpg-series-quest-for-glory-in-february)
 
-> [!tip] Mystery House — 3D Revival Dated May 5, 2027
-> **November 17, 2026** — Guillotine Games, the studio making the new Space Quest, announced its plans to bring that game and a revival of [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] to Steam. Steam lists the new *Mystery House* for May 5, 2027, with a demo available, and describes it as "a first- and third-person horror revival of Roberta Williams' 1980 classic."
+> [!tip] Mystery House — 3D Revival Planned for May 5, 2027
+> **November 17, 2026** — Guillotine Games, the studio making the new Space Quest, issued a press release presenting that game and its revival of [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]], both for Steam. The revival itself isn't new: the studio's press page lists an announcement from May 5, 2025. The press release says only "2027"; Steam lists the new *Mystery House* for May 5, 2027, with a demo available, and describes it as "a first- and third-person horror revival of Roberta Williams' 1980 classic."
 >
-> [Guillotine Games press page](https://www.guillotine.tv/press) · [Steam](https://store.steampowered.com/app/3108560/Mystery_House/)
+> [Press release (Nov 17)](https://www.guillotine.tv/press-space-quest-mystery-house-steam) · [Guillotine Games press page](https://www.guillotine.tv/press) · [Steam](https://store.steampowered.com/app/3108560/Mystery_House/)
 
 > [!tip] Legends of Adventure — Animated AGI Vignettes, CNN Archive, Picture Lock Goal
-> **November 9, 2026** — The [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] team's BackerKit update announced that Ernst Krogtoft (Retro365, owner of Copenhagen's Moose Studio) is producing a series of animated vignettes in the style of Sierra's AGI games, for moments with no surviving photos or video. The film has also licensed footage from CNN's archives, including footage of Ken Williams from the early 1980s and coverage of CUC International's acquisition of Sierra in the mid-1990s. The team's goal was to complete picture lock by the end of 2026.
+> **November 9, 2026** — The [[Sierra Documentary - Legends of Adventure|Legends of Adventure]] team's BackerKit update announced that Ernst Krogtoft (Retro365, owner of Copenhagen's Moose Studio) is producing a series of animated vignettes in the style of Sierra's AGI games, for moments with no surviving photos or video. The film has also licensed footage from CNN's archives, including footage of Ken Williams from the early 1980s and coverage of CUC International's acquisition of Sierra in the mid-1990s. The team's goal was to complete picture lock by the end of 2026; its December 19 update did not say whether it had.
 >
 > [BackerKit update "Re-animating the History of Sierra On-Line!"](https://www.backerkit.com/c/projects/legends-of-adventure/legends-of-adventure/updates/56463)
 
@@ -57,14 +57,14 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > **Update, October 23, 2026** — Both games were removed from Steam and GOG on October 23; GOG confirmed it would remove them that day as well. — [Delisted Games (Oct 23 update)](https://delistedgames.com/the-last-two-leisure-suit-larry-games-are-being-delisted-on-october-23rd/) · Steam: [Don't Dry](https://store.steampowered.com/app/765870/), [Dry Twice](https://store.steampowered.com/app/1373430/) ("no longer available on the Steam store")
 
 > [!example] Infamous Quests at RetroGameCon
-> **October 2–4, 2026** — [[Infamous Quests]] announced a booth at RetroGameCon in Syracuse ("RetroGameCon in Syracuse is this weekend and we have a booth!"); SierraVault has found no post-show source confirming attendance. [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] remains unreleased — [Bluesky (Sep 28)](https://bsky.app/profile/infamousquests.bsky.social/post/3mwlj77fgcs2r)
+> **October 2–4, 2026** — [[Infamous Quests]] announced a booth at RetroGameCon in Syracuse ("RetroGameCon in Syracuse is this weekend and we have a booth!"); no report from the show confirms that they attended. [[TBD - Quest for Infamy - Roehm to Ruin|Roehm to Ruin]] remains unreleased — [Bluesky (Sep 28)](https://bsky.app/profile/infamousquests.bsky.social/post/3mwlj77fgcs2r)
 
 ---
 
 ## 🔥 Q3 2026 (Jul–Sep)
 
 > [!success] AGI-64 & AGI-ANTIC — Sierra's AGI Adventures on Commodore 64 and Atari 8-bit
-> **September 21, 2026** — Mean Hamster Software released **AGI-64** and **AGI-ANTIC**, free tools that build cartridge images for the Commodore 64 and Atari XL/XE from the original game files of Sierra's AGI-engine games. You supply the game data from your own copies; no Sierra game data is bundled. The C64 list covers 14 Sierra titles: [[1984 - King's Quest - Quest for the Crown|King's Quest I]], [[1985 - King's Quest II - Romancing the Throne|II]], [[1986 - King's Quest III - To Heir Is Human|III]] and [[1988 - King's Quest IV - The Perils of Rosella|IV]] (AGI edition), [[1986 - Space Quest - The Sarien Encounter|Space Quest I]] and [[1987 - Space Quest II - Vohaul's Revenge|II]], [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest]], [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry]], [[1988 - Manhunter - New York|Manhunter: New York]], [[1989 - Manhunter - San Francisco|Manhunter 2: San Francisco]], [[1986 - The Black Cauldron|The Black Cauldron]], [[1988 - Gold Rush|Gold Rush!]], [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] and [[1984 - Donald Duck's Playground|Donald Duck's Playground]]. The project page now also lists three fan-made adventures: Space Quest 0: Replicated, a King's Quest VI AGI demake and Space Quest: The Lost Chapter. AGI-ANTIC launched with King's Quest I. The tool has since been renamed "Sierra Game Compiler" and covers more computers, including the Commodore 128 and, experimentally, the MSX2, TI-99/4A and Coleco ADAM. The C64 interpreter was first announced on August 15.
+> **September 21, 2026** — Mean Hamster Software released **AGI-64** and **AGI-ANTIC**, free tools that build cartridge images for the Commodore 64 and Atari XL/XE from the original game files of Sierra's AGI-engine games. You supply the game data from your own copies; no Sierra game data is bundled. The C64 list covers 14 Sierra titles: [[1984 - King's Quest - Quest for the Crown|King's Quest I]], [[1985 - King's Quest II - Romancing the Throne|II]], [[1986 - King's Quest III - To Heir Is Human|III]] and [[1988 - King's Quest IV - The Perils of Rosella|IV]] (AGI edition), [[1986 - Space Quest - The Sarien Encounter|Space Quest I]] and [[1987 - Space Quest II - Vohaul's Revenge|II]], [[1987 - Police Quest - In Pursuit of the Death Angel|Police Quest]], [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry]], [[1988 - Manhunter - New York|Manhunter: New York]], [[1989 - Manhunter - San Francisco|Manhunter 2: San Francisco]], [[1986 - The Black Cauldron|The Black Cauldron]], [[1988 - Gold Rush|Gold Rush!]], [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] and [[1984 - Donald Duck's Playground|Donald Duck's Playground]]. The project page now also lists three fan-made adventures: Space Quest 0: Replicated, a King's Quest VI AGI demake and Space Quest: The Lost Chapter. AGI-ANTIC launched with King's Quest I. The tool has since been renamed "Sierra Game Compiler" and covers more computers, including the Commodore 128 and, experimentally, the MSX2, TI-99/4A and Coleco ADAM.
 >
 > [Mean Hamster (Sep 21, 2026)](https://meanhamster.com/news/agi-64-is-now-available) · [Announcement (Aug 15, 2026)](https://meanhamster.com/news/agi-64-brings-sierra-adventures-to-the-commodore-64) · [AGI-64 project page](https://meanhamster.com/games/agi-64)
 
@@ -110,12 +110,12 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > [GitHub Releases](https://github.com/d4rkwyng/johnny-castaway-mac/releases)
 
 > [!success] Gobliiins Collection Comes to Consoles
-> **May 27, 2026** — Red Art Games released the **Gobliiins Collection**, available now for PS5, Xbox Series, and Switch, bundling [[1991 - Gobliiins|Gobliiins]], [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]], [[1993 - Goblins Quest 3|Goblins Quest 3]], [[2009 - Gobliiins 4|Gobliiins 4]], and [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]]. Extras include a **new Pierre Gilhodes interview**, a mini-series gallery, and a music player. A physical PS5 edition was announced for September 2026 (Limited Game News gave September 24); SierraVault has not confirmed that it shipped.
+> **May 27, 2026** — Red Art Games released the **Gobliiins Collection**, available now for PS5, Xbox Series, and Switch, bundling [[1991 - Gobliiins|Gobliiins]], [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2]], [[1993 - Goblins Quest 3|Goblins Quest 3]], [[2009 - Gobliiins 4|Gobliiins 4]], and [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5]]. Extras include a **new Pierre Gilhodes interview**, a mini-series gallery, and a music player. A physical PS5 edition was announced for September 2026 (Limited Game News gave September 24); no source found confirms that it shipped.
 >
 > [Gematsu](https://www.gematsu.com/2026/05/gobliiins-collection-announced-for-ps5-xbox-series-and-switch-now-available) · [Limited Game News (physical)](https://limitedgamenews.com/2026/06/05/gobliiins-collection-playstation-5/)
 
 > [!note] GOG Delists The Incredible Machine Mega Pack
-> **Between March 13 and May 4, 2026** — GOG removed *The Incredible Machine Mega Pack*, the bundle that included [[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]]. A Wayback Machine capture of its store page from March 13, 2026 shows it live; a capture from May 4, 2026 shows the page redirecting (HTTP 302). SierraVault has found no announcement explaining the removal.
+> **Between March 13 and May 4, 2026** — GOG removed *The Incredible Machine Mega Pack*, the bundle that included [[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]]. A Wayback Machine capture of its store page from March 13, 2026 shows it live; a capture from May 4, 2026 shows the page redirecting (HTTP 302). No announcement explaining the removal has been found.
 >
 > [GOG page, live (Wayback, Mar 13, 2026)](https://web.archive.org/web/20260313030618/https://www.gog.com/en/game/the_incredible_machine_mega_pack) · [GOG page, redirecting (Wayback, May 4, 2026)](https://web.archive.org/web/20260504163616/https://www.gog.com/en/game/the_incredible_machine_mega_pack)
 
@@ -182,7 +182,7 @@ Latest releases, updates, and announcements for Sierra games and fan projects.
 > Sources: English Amiga Board, "King Quest V enhanced by SCP" (Jan 4, 2026) · IndieRetroNews, "King's Quest V - A great adventure game by Sierra gets an Amiga OCS remaster" (Jan 4, 2026) · IndieRetroNews, "Police Quest III - Another Amiga Adventure game by Sierra gets an enhancement by SCP" (Jan 5, 2026) · IndieRetroNews, "Space Quest IV gets an Amiga OCS Enhanced version via DaRaSCo / SCP" (Jan 15, 2026) · English Amiga Board, "Space Quest IV enhanced by SCP" (Jan 14, 2026)
 
 > [!example] Infamous Adventures — KQ4 Remake Development Update
-> **January 11, 2026** — A "Small Development Update" was posted on the [[Infamous Quests]] Patreon about [[Infamous Adventures]]' [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake]]. The post is patron-only, so SierraVault cannot verify its contents publicly; it reportedly said the remake had resumed active development.
+> **January 11, 2026** — A "Small Development Update" was posted on the [[Infamous Quests]] Patreon about [[Infamous Adventures]]' [[TBD - King's Quest IV Remake (Infamous Adventures)|King's Quest IV Remake]]. The post is for patrons only; it reportedly said the remake had resumed active development.
 > 
 > [Infamous Quests Patreon (Jan 11, 2026)](https://www.patreon.com/posts/147963671)
 
