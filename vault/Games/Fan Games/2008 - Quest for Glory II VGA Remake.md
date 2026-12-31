@@ -10,7 +10,7 @@ series: Quest for Glory
 engine: Adventure Game Studio
 protagonist: The Hero
 sierra_lineage: Fan Project
-last_updated: '2026-12-26'
+last_updated: '2026-12-31'
 description: 'Quest for Glory II VGA Remake is AGD Interactive''s free 2008 fan remake
   of Sierra On-Line''s 1990 adventure-RPG *Quest for Glory II: Trial by Fire*, rebuilt
   in Adventure Game Studio with VGA-style art and a point-and-click interface.'
@@ -18,7 +18,7 @@ tags: [2000s, adventure, quest-for-glory, rpg, sierra]
 ---
 # Quest for Glory II VGA Remake
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -238,5 +238,5 @@ This remake reimagines the original [[1990 - Quest for Glory II - Trial by Fire]
 [^ref-30]: [MobyGames – Quest for Glory II: Trial by Fire (2008) credits](https://www.mobygames.com/game/35907/quest-for-glory-ii-trial-by-fire/credits/windows/) – in-game credits, 17 people
 [^ref-31]: [AGD Interactive Forum – "Update for Mountain Lion 10.8.2"](https://www.agdinteractive.com/forum/viewtopic.php?t=15839&start=25) – May 16, 2013: updated Mac versions uploaded
 [^ref-32]: [AGD Interactive Forum – "32-bit apps no longer run on OSX"](https://www.agdinteractive.com/forum/viewtopic.php?t=25848) – October–November 2019: Mac versions are 32-bit; a 64-bit version doubtful
-[^ref-33]: [ScummVM Wiki – AGS games](https://wiki.scummvm.org/index.php?title=AGS/Games) – "Quest for Glory II: Trial by Fire Remake", Completable
+[^ref-33]: ScummVM Wiki, "AGS/Games" compatibility table – "Quest for Glory II: Trial by Fire Remake", Completable
 [^ref-34]: [AGD Interactive Forum – "Version 2.0 Released on PC and Mac!"](http://www.agdinteractive.com/forum/viewtopic.php?f=30&t=12133) – January 20, 2011 changelog
