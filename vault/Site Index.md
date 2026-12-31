@@ -173,7 +173,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]] — Last Updated: 2026-12-05
 - **1991** — [[1991 - A-10 Tank Killer v1.5|A-10 Tank Killer v1.5]] — Last Updated: 2026-12-03
-- **1996** — [[1996 - Silent Thunder - A-10 Tank Killer II|Silent Thunder: A-10 Tank Killer II]] — Last Updated: 2026-12-07
+- **1996** — [[1996 - Silent Thunder - A-10 Tank Killer II|Silent Thunder: A-10 Tank Killer II]] — Last Updated: 2026-12-31
 
 ## Aces
 
