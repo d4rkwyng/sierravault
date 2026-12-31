@@ -355,7 +355,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1992 - Front Page Sports Football 92|Front Page Sports: Football]] — Last Updated: 2026-12-30
 - **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports Football Pro]] — Last Updated: 2026-12-06
 - **1994** — [[1994 - Front Page Sports - Baseball Pro|Front Page Sports: Baseball '94]] — Last Updated: 2026-12-25
-- **1994** — [[1994 - Front Page Sports - Football Pro '95|Front Page Sports: Football Pro '95]] — Last Updated: 2026-12-30
+- **1994** — [[1994 - Front Page Sports - Football Pro '95|Front Page Sports: Football Pro '95]] — Last Updated: 2026-12-31
 - **1995** — [[1995 - Front Page Sports - Football Pro '96|Front Page Sports Football Pro '96]] — Last Updated: 2026-12-29
 - **1996** — [[1996 - Front Page Sports - Football Pro '97|Front Page Sports Football Pro '97]] — Last Updated: 2026-12-22
 - **1996** — [[1996 - Front Page Sports - Baseball Pro '96|Front Page Sports: Baseball Pro '96 Season]] — Last Updated: 2026-12-21
@@ -442,7 +442,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - Hoyle Word Games|Hoyle Word Games]] — Last Updated: 2026-12-10
 - **2000** — [[2000 - Hoyle Board Games 2001|Hoyle Board Games 2001]] — Last Updated: 2026-12-28
 - **2000** — [[2000 - Hoyle Casino|Hoyle Casino 2001]] — Last Updated: 2026-12-10
-- **2000** — [[2000 - Hoyle Crosswords|Hoyle Crosswords]] — Last Updated: 2026-12-27
+- **2000** — [[2000 - Hoyle Crosswords|Hoyle Crosswords]] — Last Updated: 2026-12-31
 - **2000** — [[2000 - Hoyle Kids Games|Hoyle Kids Games 2000]] — Last Updated: 2026-12-02
 - **2000** — [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire And Mahjong Tiles 2000]] — Last Updated: 2026-12-26
 - **2000** — [[2000 - Hoyle Word Games 2001|Hoyle Word Games 2001]] — Last Updated: 2026-12-11
