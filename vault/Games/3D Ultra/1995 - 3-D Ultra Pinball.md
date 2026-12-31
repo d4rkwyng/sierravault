@@ -10,23 +10,22 @@ series: 3-D Ultra Pinball
 engine: null
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 composer: [LoudMouth Productions]
 description: 3-D Ultra Pinball is a pinball game developed by Dynamix and published
   by Sierra On-Line in 1995, built around three tables themed on Sierra's space game
   Outpost.
 tags: [1990s, 3-d-ultra-pinball, sierra]
-last_modified: 2026-12-27T20:15:00-07:00
 ---
 # 3-D Ultra Pinball
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-3-D Ultra Pinball is a pinball game developed by [[Dynamix]] and published by [[Sierra On-Line]] in 1995[^ref-1]. *PC Gamer* called it Sierra's first computer pinball game since [[1993 - Take a Break! Pinball|Take a Break! Pinball]][^ref-24]. MobyGames' description says some would call it "Impossible Pinball"—"not that it is difficult to play, rather that you could never build a pinball machine that could do the type of things that this game does"[^ref-1].
+3-D Ultra Pinball is a pinball game developed by [[Dynamix]] and published by [[Sierra On-Line]] in 1995[^ref-1]. *PC Gamer* called it Sierra's first venture into computer pinball since [[1993 - Take a Break! Pinball|Take a Break! Pinball]][^ref-24]. MobyGames' description says some would call it "Impossible Pinball"—"not that it is difficult to play, rather that you could never build a pinball machine that could do the type of things that this game does"[^ref-1].
 
-Sierra's product page said it was "Designed with help from pinball pros"[^ref-26]. Its three main tables—Colony, Mine and Command Post—have a theme, graphics and sound inspired by Sierra's 1994 space simulation game Outpost[^ref-1][^ref-17][^ref-21]. Tanks can attack the ball, and comets can fly in and create a crater in the middle of the board[^ref-1].
+Sierra's product page said it was "Designed with help from pinball pros"[^ref-26]. Its three main tables—Colony, Mine and Command Post—have a theme, graphics and sound inspired by Sierra's 1994 space simulation game Outpost[^ref-1][^ref-17][^ref-21].
 
 Sierra's annual report for the year ending March 31, 1996 said the game had sold more than 250,000 copies[^ref-22], and PC Data ranked it the 18th-best-selling computer game in the United States for 1996[^ref-28].
 
@@ -60,11 +59,11 @@ The game has three main tables, which can be played individually or as a campaig
 - **Mine:** Described by Sierra as "a cavernous SPACE mine"[^ref-9]. Challenges: Alert, Evacuation, Repair, Gems and Blasting[^ref-42]
 - **Command Post:** Described by Sierra as "a gritty command post"[^ref-9]. Challenges: Discovery, Supply, Energy, Breach and Alert[^ref-42]
 
-Each main table has five challenges, and smaller auxiliary "mini-tables" with their own flippers are attached to either side of each main table[^ref-17][^ref-21]. Players warp from the Colony table to the Mine and Command Post tables as their skill allows, taking the balls in play along with them[^ref-17][^ref-9]. The campaign goal is to complete all 15 challenges while building structures, collecting premium points and extra balls, and discovering two hidden levels; the player then builds a space port and launches a starship to win[^ref-17]. The on-disc manual names the hidden levels as Meteor Strike and Space Port, and lets players start with three balls or five[^ref-42]. Sierra's 1998 product page spoke of "four different playfields"[^ref-26]. There is no way to save a game in progress[^ref-2].
+Each main table has five challenges, and smaller auxiliary "mini-tables" with their own flippers are attached to either side of each main table[^ref-17][^ref-21]. Players warp from the Colony table to the Mine and Command Post tables as their skill allows, taking the balls in play along with them[^ref-17][^ref-9]. The campaign goal is to complete all 15 challenges while building structures, collecting premium points and extra balls, and discovering two hidden levels; the player then builds a space port and launches a starship to win[^ref-17]. The on-disc manual describes a hidden Meteor Strike table, reached from the Colony challenge of the same name, and a hidden Space Port level; it lets players start with three balls or five[^ref-42]. Sierra's 1998 product page spoke of "four different playfields"[^ref-26]. There is no way to save a game in progress[^ref-2].
 
 ### Mechanics
 
-Fantasy elements that could not exist on a physical table—attacking tanks, crater-forming comets—are part of the design[^ref-1]. A 2014 Fun With Bonus retrospective said "the physics are subpar, and some of the shot paths are so predictable that you can actually know when you are about to lose the ball way before it's over," adding: "Once you learn the patterns, you will never die, because you will know exactly where the ball is going"[^ref-20]. The same piece called it "a fun diversion since it is mode based and has a quest mode that spans multiple tables"[^ref-20].
+Some elements could not exist on a physical table: rebel bulldozers to blow up, meteors to shoot down, and comets that leave a crater in the middle of the board[^ref-43][^ref-1]. A 2014 Fun With Bonus retrospective said "the physics are subpar, and some of the shot paths are so predictable that you can actually know when you are about to lose the ball way before it's over," adding: "Once you learn the patterns, you will never die, because you will know exactly where the ball is going"[^ref-20]. The same piece called it "a fun diversion since it is mode based and has a quest mode that spans multiple tables"[^ref-20].
 
 ## Reception
 
@@ -74,7 +73,7 @@ Arinn Dembo reviewed the game in *Computer Gaming World*'s January 1996 pinball 
 
 Todd Vaughn of *PC Gamer* (December 1995) called it "a surprisingly good one," listing "Great graphics; innovative table design" as positives but warning that its "physics model may be too forgiving for pinball purists"[^ref-24]. MobyGames records the review's score as 86%[^ref-10].
 
-*Computer Game Review*'s three critics averaged 87 out of 100. Its verdict was "Finally, a good use for all of those Outpost graphics", though it complained of occasional freezes[^ref-43]. *CD-ROM Today* gave it 4½ discs out of 5 and its Critic's Choice badge[^ref-44]. Britain's *PC Zone* disagreed sharply: 40 out of 100, for a ball that is "too big and moves too slowly" and tables with "all the flair and imagination of the average bank statement"[^ref-45].
+*Computer Game Review*'s three critics averaged 87 out of 100. Its verdict was "Finally, a good use for all of those Outpost graphics", though it complained of occasional freezes[^ref-43]. *CD-ROM Today* gave it 4½ discs out of 5 and its Critic's Choice badge[^ref-44]. *InfoWorld* said it "surpasses many of the other computer pinball games I have seen", though the ball "occasionally appears sluggish or moves unrealistically"[^ref-52]. Britain's *PC Zone* disagreed sharply: 40 out of 100, for a ball that is "too big and moves too slowly" and tables with "all the flair and imagination of the average bank statement"[^ref-45].
 
 *Next Generation* wrote of the Macintosh version that "3-D Ultra Pinball works, and it works very well," yet gave it two out of five stars[^ref-21]. *MacUser*'s Bob LeVitus rated it 3.5 mice out of 5 and called it "pretty good"[^ref-31]. *CNET* called it "a great twist on an old classic" for "pinball players who like the idea of computer razzamatazz"[^ref-32].
 
@@ -88,16 +87,13 @@ A later, undated NewTechReview piece regretted the lack of saves: "It would have
 
 Kurt Kalata's 2011 Hardcore Gaming 101 review described a strategy layer in Play All mode, where completing bonus modes lets the player construct and upgrade structures and eventually launch a starship, but found it "almost inexcusable how bad the ball physics are." The review noted that the game offers a "bozo ball" if no points are scored after a launch, that it can be played entirely with two mouse buttons, and that its music, played through Windows MIDI, tends to get notes stuck on a Sound Blaster[^ref-25].
 
-**Aggregate Scores:**
-- **MobyGames Critics:** 69% (16 ratings)[^ref-10]
-- **MobyGames Players:** 4.1 out of 5 (27 ratings)[^ref-10]
-- **MyAbandonware:** 4.79 out of 5 (38 votes)[^ref-6]
+MobyGames' average of 16 critic scores is 69%[^ref-10].
 
 ## Development
 
 ### Origins
 
-MobyGames' credits list Jerry Carathers as pinball design consultant[^ref-1].
+In 1994 producer Ken Embery went looking for a pinball player who also understood programming, and found Jerry Carathers, a founder of the alt.games.pinball newsgroup, whom Sierra's *InterAction* called its "Pinball Pro"[^ref-53]. MobyGames' credits list Carathers as pinball design consultant[^ref-1].
 
 MobyGames credits [[Dynamix]] as developer. [[Jeff Tunnell]], who is credited as executive producer, has said that "3D Ultra Pinball was labeled Sierra, but it was a JTP game, and was the biggest seller ever for Dynamix (of which JTP was still a part of)"; the "biggest seller" figure is Tunnell's own claim[^ref-27]. [[Jeff Tunnell Productions]] was Tunnell's Dynamix division.
 
@@ -121,11 +117,9 @@ MobyGames credits [[Dynamix]] as developer. [[Jeff Tunnell]], who is credited as
 ### Technical Specifications
 
 **CD-ROM Version:**[^ref-1]
-- **Media:** CD-ROM
 - **Rating:** ESRB Kids to Adults[^ref-1]
-- **Multiplayer:** Same/Split-Screen, 1-4 Players Offline[^ref-1]
 - **Requirements (PC Gamer listing, December 1995):** double-speed CD-ROM drive, 486/33, 8 MB RAM, Windows 3.1 or higher, SVGA; recommended 486/66 with Windows 95 and a supported sound card[^ref-24]
-- **List price:** $39.95 M.S.R.P.[^ref-24]
+- **Price:** $44.95 from Sierra[^ref-40]; *PC Gamer* listed $39.95[^ref-24] and *CD-ROM Today* $49.95[^ref-44]
 
 ### Technical Issues
 
@@ -136,17 +130,17 @@ A community guide for current Windows advises copying the game's folder from the
 | Date | Platform / Region | Notes |
 |------|-------------------|-------|
 | 1995 | Windows, Windows 3.x | Original release[^ref-1]; program file on the disc dated September 15, 1995[^ref-7] |
-| 1995 | Macintosh | Mac release[^ref-1] |
+| 1995 | Macintosh | Listed as a platform by *InfoWorld* on November 20, 1995[^ref-52] |
 | 1995 | Germany | Released in Germany[^ref-1][^ref-6] |
 | 1996 | Italy | "CD-ROM Classic Collection 1" release, distributed by Leader S.p.a.[^ref-1][^ref-6] |
 | 1999 | Australia, New Zealand | Distributed by Wolf Interactive[^ref-1] |
 | December 2000 | Poland | Bundled with *Komputer Świat GRY* magazine 09/2000, distributed by Axel Springer Polska[^ref-1] |
 
-No exact release date has been confirmed. Sierra's Fall 1995 *InterAction* magazine listed the game for "Fall '95" at $44.95, with a Mac version "to follow"[^ref-40]. MacGamer recalled a simultaneous release for all three systems in October 1995[^ref-36].
+No exact release date has been confirmed. Sierra's Fall 1995 *InterAction* magazine listed the game for "Fall '95", with a Mac version "to follow"[^ref-40], and *PC Gamer*'s September issue expected it "sometime in November"[^ref-54]. *InfoWorld* reviewed the Windows and Macintosh versions in its November 20 issue[^ref-52]. MacGamer recalled a simultaneous release for all three systems in October 1995[^ref-36].
 
 ### Cut Content
 
-Sierra Pioneer planned console versions for Japan. *Famitsu* of September 6, 1996 listed a Sega Saturn version for late October and a PlayStation version for that winter, both at 5,800 yen[^ref-48]. A full-page Saturn advertisement in October promised it for December[^ref-49], and *Tech Saturn*'s January 1997 issue had it down for March[^ref-50]. Sega Retro lists the Saturn version as cancelled[^ref-41]; no release of the PlayStation version has been found.
+Sierra Pioneer planned console versions for Japan. *Famitsu* of September 6, 1996 listed a Sega Saturn version for late October and a PlayStation version for that winter[^ref-48]. A full-page Saturn advertisement in October promised it for December at 5,800 yen before tax[^ref-49], and *Tech Saturn*'s January 1997 issue had it down for March[^ref-50]. Sega Retro lists the Saturn version as cancelled[^ref-41]; no release of the PlayStation version has been found.
 
 ### Easter Eggs and Trivia
 
@@ -164,10 +158,14 @@ Sierra claimed by February 1998 to have sold more than half a million copies of 
 The game was followed by several sequels[^ref-18]:
 
 - **[[1996 - 3-D Ultra Pinball - Creep Night|3-D Ultra Pinball: Creep Night]]** (1996) – Horror themed[^ref-18]
-- **[[1997 - 3-D Ultra Pinball - The Lost Continent|3-D Ultra Pinball: The Lost Continent]]** (1997) – Dinosaur adventure themed; Sierra's product description advertised "15 interlinked tables"[^ref-5][^ref-18]
+- **[[1997 - 3-D Ultra Pinball - The Lost Continent|3-D Ultra Pinball: The Lost Continent]]** (1997) – Dinosaur adventure themed[^ref-18]
 - **[[1998 - 3-D Ultra NASCAR Pinball|3-D Ultra NASCAR Pinball]]** (1998) – NASCAR themed[^ref-18]
 - **[[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball: Power]]** (1999) – A compilation of the first game, Creep Night and The Lost Continent, with The Incredible Machine 3.0 as a bonus in the US edition[^ref-18] and 3-D Ultra NASCAR Pinball, renamed Turbo Racing, in the European one[^ref-30]
 - **[[2000 - 3-D Ultra Pinball - Thrill Ride|3-D Ultra Pinball: Thrillride]]** (2000) – Hersheypark amusement-park themed; also released on Game Boy Color[^ref-18]
+
+### Collections
+
+Besides *Power*, MobyGames lists the game in several compilations: *3 Free* and *Family Fun Pack: Collection Series* (1997); a Collector's Edition, *486 Game Pack*, *Best of Sierra Nr. 7* and *MacPak* (1998); *3-D Ultra Pinball Pack* (1999); and *Pinball Collection* (2002)[^ref-1].
 
 ## Downloads
 
@@ -186,21 +184,6 @@ The game was followed by several sequels[^ref-18]:
 
 - [[3D Ultra Series]]
 - [[1996 - 3-D Ultra Pinball - Creep Night|→ Next: 3-D Ultra Pinball - Creep Night]]
-- [[1997 - 3-D Ultra MiniGolf]]
-- [[1997 - 3-D Ultra Pinball - The Lost Continent]]
-- [[1998 - 3-D Ultra MiniGolf Deluxe]]
-- [[1998 - 3-D Ultra NASCAR Pinball]]
-- [[1999 - 3-D Ultra Cool Pool]]
-- [[1999 - 3-D Ultra Lionel TrainTown]]
-- [[1999 - 3-D Ultra Pinball - Power]]
-- [[1999 - 3-D Ultra Radio Control Racers]]
-- [[2000 - 3-D Ultra Lionel TrainTown Deluxe]]
-- [[2000 - 3-D Ultra Pinball - Thrill Ride]]
-- [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition]]
-- [[2000 - Maximum Pool]]
-- [[2006 - 3D Ultra MiniGolf Adventures]]
-- [[2009 - 3D Ultra Minigolf Adventures Deluxe]]
-- [[2010 - 3-D Ultra MiniGolf Adventures 2]]
 
 ## References
 
@@ -246,3 +229,6 @@ The game was followed by several sequels[^ref-18]:
 [^ref-49]: [Sega Saturn Magazine (Japan), October 25, 1996 (archive.org)](https://archive.org/details/sega-saturn-magazine-ja-1996-10-25) — Sierra Pioneer advertisement: December, 5,800 yen
 [^ref-50]: [Tech Saturn 1997-1, p. 78 (archive.org)](https://archive.org/details/tech-saturn-1997-01) — release schedule, in Japanese: March 1997
 [^ref-51]: [InterAction, Spring 1997 (archive.org)](https://archive.org/details/inter-action-issue-30-spring-1997) — Jeff Tunnell on the Ultra Pinball series
+[^ref-52]: [InfoWorld, November 20, 1995, p. 103 – Chris Uiterwijk, "Hey pinball wizard, how do you tilt this computer?" (archive.org)](https://archive.org/details/bub_gb_WTgEAAAAMBAJ) — Windows 3.x, Windows 95, Macintosh, Power Macintosh; $44.95 street
+[^ref-53]: [InterAction, Summer 1996 (archive.org)](https://archive.org/details/InterAction_Magazine_Summer_1996_1996_Sierra_On-Line_US) — "The Pinball Pro": Ken Embery and Jerry Carathers
+[^ref-54]: [PC Gamer, September 1995 (archive.org)](https://archive.org/details/UneditedPCGamer_marktrade) — file PC_Gamer_016u, preview: "Expect 3D Ultra Pinball sometime in November"
