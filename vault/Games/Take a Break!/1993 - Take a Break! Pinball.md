@@ -10,24 +10,26 @@ series: Take a Break!
 engine: Unknown
 protagonist: N/A
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 description: Take a Break! Pinball was a 1993 pinball computer game collection developed
   by Dynamix, Inc. and published by Sierra On-Line, Inc. It contains eight tables themed on Sierra and Dynamix adventure games and was the second released title in the Take a Break! series.
+composer: [Christopher Stevens, Ken Allen, Don Latarski, Craig Safan, Mark Seibert]
 tags: [1990s, dynamix, sierra, take-a-break]
 ---
 # Take a Break! Pinball
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
 Take a Break! Pinball was a 1993 pinball computer game collection for Windows 3.1, developed by [[Dynamix|Dynamix, Inc.]] and published by [[Sierra On-Line|Sierra On-Line, Inc.]][^ref-7][^ref-20] The game was the second released title in the Take a Break! series, a line of quick games for Windows users that began with [[1992 - Take a Break! Crosswords|Crosswords]] in 1992[^ref-23][^ref-35]. The publisher's description opened with "Take a break and have some fun!" and promised "Amazingly real Pinball action!" that was Windows compatible, allowing users to "jump from work to play in a nanosecond"[^ref-3][^ref-14].
 
-The collection contains eight full-screen pinball tables, each themed on a Sierra or Dynamix game[^ref-20][^ref-21]: three Space Quest tables (Planet Pinball, Levels One to Three), two Nova 9 tables (Draxon, Levels One and Two), the King's Quest table Quest for Daventry, the Leisure Suit Larry table Larry's Big Score, and Flipped Out Willy, based on The Adventures of Willy Beamish[^ref-7]. Up to four people could play[^ref-20][^ref-23], and the description promised three balls in play at once[^ref-3]. The game is listed as a 1993 release in IGDB, GameFAQs, Giant Bomb and Wikidata[^ref-13][^ref-14][^ref-4][^ref-15].
+The collection contains eight full-screen pinball tables, each themed on a Sierra or Dynamix game[^ref-20][^ref-21]: three for Space Quest, two for Nova 9 and one each for King's Quest, Leisure Suit Larry and The Adventures of Willy Beamish[^ref-7]. Up to four people could play[^ref-20][^ref-23], and the description promised three balls in play at once[^ref-3]. It was first published on June 29, 1993, according to its copyright registration[^ref-34].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-7]
 > **Designer:** Scott Wallin[^ref-20][^ref-6]
+> **Composer:** Christopher Stevens (original music); [[Ken Allen]], Don Latarski, Craig Safan, [[Mark Seibert]][^ref-7]
 > **Publisher:** [[Sierra On-Line]], Inc.[^ref-7]
 > **Engine:** Unknown
 > **Platforms:** Windows 3.x (Windows 3.1; MobyGames: "Windows 16-bit")[^ref-7][^ref-20]
@@ -56,13 +58,13 @@ The game's version of nudging is called "grunching", done by pressing Ctrl and S
 
 The eight tables are[^ref-7][^ref-20]:
 
-- **Planet Pinball: Level One – Planet Xenon in the Beginning** (Space Quest)
-- **Planet Pinball: Level Two – Spaced Travel** (Space Quest IV)
-- **Planet Pinball: Level Three – Reformation Day** (Space Quest)
+- **Planet Pinball: Level One – Planet Xenon in the Beginning** (Space Quest IV)[^ref-40]
+- **Planet Pinball: Level Two – Spaced Travel** (Space Quest IV)[^ref-20][^ref-40]
+- **Planet Pinball: Level Three – Reformation Day** (Space Quest IV)[^ref-40]
 - **Draxon: Level One – Nova 9** (Nova 9: The Return of Gir Draxon)
 - **Draxon: Level Two – Lots in Space** (Nova 9: The Return of Gir Draxon)
 - **Quest for Daventry** (King's Quest V)
-- **Larry's Big Score** ([[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|Leisure Suit Larry 5]], according to Wikipedia)[^ref-9]
+- **Larry's Big Score** ([[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|Leisure Suit Larry 5]], according to Wikipedia; its aim is to score with Passionate Patti)[^ref-9][^ref-23]
 - **Flipped Out Willy** ([[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]])
 
 PC Player counted these as five machines, two of which have several levels; a new level opens at a set score, but all eight can be picked straight from the main menu[^ref-26]. The game can pause and save mid-game and keeps high scores[^ref-23][^ref-26].
@@ -78,6 +80,8 @@ Lead programmer Louie McCrady's tips for InterAction describe the tables as load
 ### Contemporary Reviews
 
 Reviews were mixed. Chris Lombardi's December 1993 *Computer Gaming World* pinball round-up, "Bumper Crop", found that structuring the machines like adventure games "lends them charm", but that the graphic and sound extras "carry a huge CPU overhead": "It can be so bad as to be unplayable on a 386, and irritating on a 486."[^ref-20] Apart from the speed problem, Lombardi judged the pinball mechanics "realistic for the most part", although if a ball starts up a ramp it continues up even without the momentum to make it[^ref-20]. The review found the Quest for Daventry table "actually a bit drab" and Larry's Big Score "a fun machine to play"[^ref-20].
+
+*Computer Game Review* (September 1993) was kinder, at 74% overall from three reviewers who gave it 75, 74 and 72. All three liked the extras but had trouble with the play. Alex thought it went "further toward taking advantage of the computer format than any other computer pinball game" but suffered from "serious playability problems", with a ball that was hard to see and changed speed without reason. Rick wrote that "this one does not cut it"[^ref-41].
 
 Boris Schneider of the German *PC Player* (September 1993) scored it 61, praising the table design and variety but criticising the ball movement: "Der hakelige Kugellauf kostet ganz schön Punkte" (the jerky ball movement costs quite a few points)[^ref-26]. In Britain, *PC Review*'s Cal Jones (October 1993) gave it 4 out of 10 and compared it unfavourably with Pinball Dreams. Jones couldn't resize the window, leaving "a doll-house sized table", called the music "not bad at all" but unlike a real pinball machine's, and concluded that as Windows entertainment "it's just about all right, but frankly I'd sooner play Solitaire"[^ref-27]. The magazine's verdict box read "Less interesting than an episode of Bread"[^ref-27].
 
@@ -95,13 +99,12 @@ Retro365 (2025) judged that "The overall execution was lacking, with clunky game
 
 **Aggregate Scores:**
 - **MobyGames:** 59% (critics, based on 4 ratings)[^ref-7]
-- **MyAbandonware:** 4.67/5 (user rating, 3 votes)[^ref-5]
 
 ## Development
 
 ### Origins
 
-Sierra introduced the Take a Break! line in InterAction's Summer 1992 issue as a series for Windows users who want a game that doesn't "take a huge investment of time or energy to get into or out of"[^ref-23]. The article announced Take-A-Break Pinball as "The first game in the series", "coming in April", with five pinball games "each based on a hit Sierra/Dynamix adventure game character", two of them with multiple playfields[^ref-23]. The announced date moved: InterAction's Fall 1992 preview still described "five fast-loading pinball games for Windows" but said it was "Slated for late fall", while Take-A-Break! Crosswords was due in September[^ref-24]. The date then moved again: InterAction's Spring 1993 issue reported that a working copy had been shown at the Consumer Electronics Show in Las Vegas, where "it got a terrific response", and that the game was "scheduled to be released this spring"[^ref-29]. Sierra's Summer 1993 issue still called it "Coming soon", while its order form, with prices effective from July 1, already offered the game, marked "New!", at $42.45[^ref-37]. The copyright registration gives June 29, 1993 as the date of first publication, about nine months after Crosswords[^ref-34][^ref-35].
+Sierra first announced the game in InterAction's Spring 1992 issue: *Pinball*, "the first in a series of Windows-only games", would have six tables, ship in April and cost $49.95[^ref-42]. The Summer 1992 issue gave the series its Take-A-Break name and described it as being for Windows users who want a game that doesn't "take a huge investment of time or energy to get into or out of"[^ref-23]. Take-A-Break Pinball was still "The first game in the series" and still "coming in April", now with five pinball games "each based on a hit Sierra/Dynamix adventure game character", two of them with multiple playfields[^ref-23]. The announced date moved: InterAction's Fall 1992 preview still described "five fast-loading pinball games for Windows" but said it was "Slated for late fall", while Take-A-Break! Crosswords was due in September[^ref-24]. The date then moved again: InterAction's Spring 1993 issue reported that a working copy had been shown at the Consumer Electronics Show in Las Vegas, where "it got a terrific response", and that the game was "scheduled to be released this spring"[^ref-29]. Sierra's Summer 1993 issue still called it "Coming soon", while its order form, with prices effective from July 1, already offered the game, marked "New!", at $42.45[^ref-37]. The copyright registration gives June 29, 1993 as the date of first publication, about nine months after Crosswords[^ref-34][^ref-35].
 
 According to CGW, "Microsoft said 'it couldn't be done' when Dynamix approached the programmers of Windows about a pinball game for that operating system", and it "took several years of hard work (a lot longer than they had expected)" for Dynamix to prove them wrong[^ref-20].
 
@@ -127,12 +130,12 @@ The game required Windows 3.1[^ref-20][^ref-26]. PC Player noted that it detecte
 
 **System Requirements (CGW review box):**[^ref-20]
 - **Processor:** 386SX or better
-- **Memory:** 2MB RAM (*PC Player* says at least 4MB[^ref-26])
+- **Memory:** 2MB RAM (*PC Player* asks for at least 4MB for Windows 3.1[^ref-26])
 - **Graphics:** VGA
 - **Hard drive space:** 6MB
 - **Operating System:** Windows 3.1
 - **Players:** 1–4
-- **Price:** $49.95
+- **Price:** $49.95; *Computer Game Review* gives $39.95[^ref-41]
 
 **Media and Distribution:**[^ref-10]
 - **Original Media:** 2 x 3.5" floppy disks
@@ -143,10 +146,11 @@ The game required Windows 3.1[^ref-20][^ref-26]. PC Player noted that it detecte
 
 **Modern Compatibility:**[^ref-10]
 - Amazon's listing says it "Requires older PC or expertise in getting older Windows games to work under Windows XP"
+- 64-bit Windows can't start Windows 3.1 programs. MyAbandonware's general guide suggests winevdm or Windows 3.1 inside DOSBox-X; it doesn't say whether this game has been tested[^ref-43]
 
 ### Cut Content
 
-No cut content is documented. The game was announced in 1992 with five pinball games; the released version counts eight tables because two machines span several levels[^ref-23][^ref-26].
+One table was dropped before release. In Spring 1992 Sierra promised six, including "a spoof on climbing the corporate ladder called Mr. Hosehead"[^ref-42]. By summer there were five, without that one[^ref-23]. The released game has the same five themes, and counts eight tables because two of them span several levels[^ref-26].
 
 ### Version History
 
@@ -162,7 +166,7 @@ A bug in the Quest for Daventry table made the ball invisible after it entered t
 
 The CD edition could show a "COULD NOT FIND DIB.DRV" error, also seen with the Lode Runner demo; a DIB.DRV patch (a 20.6 KB ZIP) fixed it[^ref-8].
 
-Performance was the most criticised technical problem. CGW found the game unplayable on a 386 and irritating on a 486[^ref-20], and PC Player and PC Review respectively faulted the jerky ball movement and the small, fixed-size window[^ref-26][^ref-27].
+Performance was the most criticised technical problem. CGW warned that it could be unplayable on a 386[^ref-20], and PC Player and PC Review respectively faulted the jerky ball movement and the small, fixed-size window[^ref-26][^ref-27].
 
 ### Easter Eggs and Trivia
 
@@ -171,7 +175,6 @@ The Help system includes a "Dinner Menu", an advertised feature: Sierra's 1992 p
 Additional trivia:
 - It was announced in 1992 as the *first* Take a Break! title, but Crosswords shipped first, in September 1992[^ref-23][^ref-24][^ref-35]
 - MobyGames lists "Dynamix Pinball" as an alternate title[^ref-7]
-- Tables drew on both Dynamix games (Nova 9, The Adventures of Willy Beamish) and Sierra games (King's Quest V, Space Quest, Leisure Suit Larry)[^ref-7][^ref-20]
 
 ## Legacy
 
@@ -181,7 +184,10 @@ Take a Break! Pinball appeared at No. 16 in the PC Games (MS-DOS) category of th
 
 ### Collections
 
-No compilation release is documented.
+Sierra sold the game in several packages:
+- **Holiday 1993:** with *Crosswords Deluxe*, both for $49.95[^ref-25]
+- **Spring 1994:** one *Pinball* table in the *Take Three Game Pack*, with six crosswords and ten *Even More Incredible Machine* puzzles, free with a sale purchase apart from shipping[^ref-44]
+- **Fall 1994:** the *Windows Family Bundle*, with *Hoyle Classic Card Games* and *Crosswords*[^ref-45]
 
 ### Fan Projects
 
@@ -225,7 +231,6 @@ Computer Gaming World's verdict captured both the ambition and the problem: "Whi
 [^ref-1]: [ClassicReload – Take a Break! Pinball](https://classicreload.com/win3x-take-a-break-pinball.html) – browser-playable version
 [^ref-2]: [Retro365 – 3-D Ultra Pinball Article](https://retro365.blog/2025/02/16/3-d-ultra-pinball-revitalizing-a-classic-game-in-the-multimedia-age/) – Ernst Krogtoft, 2025; series history, "clunky gameplay", and a 1995 CD-ROM release date
 [^ref-3]: [Metacritic – Take a Break! Pinball Details](https://www.metacritic.com/game/take-a-break-pinball/details/) – box description: "jump from work to play in a nanosecond", "three balls in play at once"
-[^ref-4]: [Giant Bomb – Take a Break! Pinball](https://www.giantbomb.com/take-a-break-pinball/3030-10948/) – database entry: 1993, PC, Dynamix, Inc., Sierra
 [^ref-5]: [MyAbandonware – Take a Break! Pinball](https://www.myabandonware.com/game/take-a-break-pinball-f0j) – Home of the Underdogs review text; site user rating 4.67/5 from 3 votes
 [^ref-6]: [IMDB – Take a Break! Pinball](https://www.imdb.com/title/tt9676628/) – Scott Wallin credited as director
 [^ref-7]: [MobyGames – Take a Break! Pinball](https://www.mobygames.com/game/441/take-a-break-pinball/) – credits (26 people), table names, platform (Windows 16-bit, 1993), critic average 59% from 4 ratings, Dinner Menu trivia
@@ -233,9 +238,7 @@ Computer Gaming World's verdict captured both the ambition and the problem: "Whi
 [^ref-9]: [Wikipedia – Take a Break! Pinball](https://en.wikipedia.org/wiki/Take_a_Break%21_Pinball) – summary of contemporary reviews; Leisure Suit Larry 5 as the source of Larry's Big Score
 [^ref-10]: [Amazon – Take a Break! Pinball](https://www.amazon.com/Pinball-Take-a-Break/dp/B000L6SB72) – "2 3.5 inch floppy disks and 23 page manual", package dimensions, compatibility note
 [^ref-11]: [Internet Archive – Take a Break! Pinball](https://archive.org/details/take-a-break-pinball) – 3.5" floppy disk images (Greaseweazle F1) for Windows 3.1
-[^ref-13]: [IGDB – Take a Break! Pinball](https://www.igdb.com/games/take-a-break-pinball) – Internet Game Database entry, Take a Break! Pinball (1993)
 [^ref-14]: [GameFAQs – Take a Break! Pinball](https://gamefaqs.gamespot.com/pc/922022-take-a-break-pinball) – PC, Dynamix / Sierra On-Line, release 1993; box description
-[^ref-15]: [Wikidata – Take a Break! Pinball (Q4050671)](https://www.wikidata.org/wiki/Q4050671) – structured metadata: 1993 video game; MobyGames game ID 441, and MobyGames game ID (former scheme) take-a-break-pinball
 [^ref-20]: [Computer Gaming World #113 (December 1993) – Chris Lombardi, "Bumper Crop", pp. 110, 112, 114](https://archive.org/details/Computer_Gaming_World_Issue_113) – Take A Break Pinball review and spec box (p. 110); Microsoft "it couldn't be done" (p. 112); 386/486 performance, grunching, tilt (p. 114)
 [^ref-21]: [Computer Gaming World #110 (September 1993) – "Inside the Industry", p. 22](https://archive.org/details/Computer_Gaming_World_Issue_110) – "eight different pinball games in the same product, each built around the theme from a Sierra or Dynamix game"
 [^ref-22]: [Computer Gaming World #112 (November 1993) – "PC Research Hits List of Top-Selling Software, July, 1993", p. 224](https://archive.org/details/Computer_Gaming_World_Issue_112) – PC Games (MS-DOS) list, rank 16: "Take A Break! Pinball (Sierra On-Line, Inc.)"
@@ -256,3 +259,9 @@ Computer Gaming World's verdict captured both the ambition and the problem: "Whi
 [^ref-37]: [InterAction Vol. VI No. 2 (Summer 1993)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_2_Summer_1993_1993_Sierra_On-Line_US) – "Coming soon" preview; order form with prices effective July 1 to September 1, 1993
 [^ref-38]: [Game Players PC Entertainment Vol. 6 No. 6 (November/December 1993) – "Take-A-Break! Pinball For Windows", p. 40](https://archive.org/details/game-players-pc-entertainment-vol.-6-no.-6-november-december-1993) – two silver balls; small tables, choppy ball; the same issue describes the KQUEST.DLL patch
 [^ref-39]: [Computer Gaming World #114 (January 1994) – patch list](https://archive.org/details/Computer_Gaming_World_Issue_114) – "Take-A-Break! Pinball Patch", 8/24/93
+[^ref-40]: [Hardcore Gaming 101 – Space Quest VI](https://www.hardcoregaming101.net/space-quest-vi/) – section on Take-A-Break Pinball: "three Space Quest tables, all based on various locations from Space Quest IV"
+[^ref-41]: [Computer Game Review, September 1993, p. 42 – "Pinball for Windows" (Internet Archive)](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-september-1993/page/n41) – 74% overall; reviewers' scores 75, 74 and 72; "the second game in the Take-A-Break series"; retail price $39.95
+[^ref-42]: [InterAction Vol. V No. 1 (Spring 1992) – Kurt Busch, "Great New Game Buys for Windows Shoppers" (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_1_Spring_1992_1992_Sierra_On-Line_US/page/n49) – first announcement: six games, "scheduled to ship in April", $49.95
+[^ref-43]: [MyAbandonware – How to Play Windows 3.1/95/98/XP Games](https://www.myabandonware.com/howto/windows) – "64-bit Windows can't start programs made for Windows 3.1"; winevdm and DOSBox-X
+[^ref-44]: [InterAction Vol. VI No. 4 (Spring 1994) (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_4_Spring_1994_1994_Sierra_On-Line_US/page/n42) – "Take Three Game Pack": "Pinball (1 game)", "Crosswords (6 puzzles)"
+[^ref-45]: [InterAction Vol. VII No. 1 (Fall 1994) (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._VII_Number_1_Fall_1994_1994_Sierra_On-Line_US/page/n66) – order list: "Windows Family Bundle (Hoyle Classic Card Games, Crosswords, Pinball)"
