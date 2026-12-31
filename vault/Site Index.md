@@ -709,7 +709,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Sierra Pro Pilot
 
-- **1997** — [[1997 - Sierra Pro Pilot 98|Sierra Pro Pilot 98]] — Last Updated: 2026-12-27
+- **1997** — [[1997 - Sierra Pro Pilot 98|Sierra Pro Pilot 98]] — Last Updated: 2026-12-31
 - **1998** — [[1998 - Sierra Pro Pilot '99|Sierra Pro Pilot '99]] — Last Updated: 2026-12-27
 - **1998** — [[1998 - Sierra Pro Pilot USA|Sierra Pro Pilot USA]] — Last Updated: 2026-12-27
 
