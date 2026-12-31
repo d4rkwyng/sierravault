@@ -2,83 +2,81 @@
 title: "Encore Software"
 type: publisher
 founded: 1994
-headquarters: "San Francisco Bay Area, California, United States"
-parent_company: "Navarre Corporation (2002-2014); Wynit Distribution / WD Navarre Holdings (2014-2017); Sereno Ventures, LLC (2017)"
-last_updated: "2026-12-26"
+headquarters: "Novato, California, United States"
+parent_company: "Navarre Corporation (2002-2014); Wynit Distribution (2014-2017); Sereno Ventures, LLC (from 2017)"
+last_updated: "2026-12-31"
 ---
 # Encore Software
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-Encore Software, LLC is an American software publisher; its own site lists personal productivity, utility, education and gaming titles.[^ref-1][^ref-2] It was founded in October 1994 by Michael Bell and Michael Wegmann in a basement apartment in Venice, California.[^ref-4][^ref-2]
+Encore Software, LLC is an American software publisher in Novato, California, selling productivity, utility, educational and game titles.[^ref-2][^ref-10] Michael Bell and Michael Wegmann founded it in 1994 in a basement apartment in Venice, California.[^ref-2][^ref-4]
 
-Encore matters to the Sierra archive because it continued the Hoyle series. In December 2004 Encore signed an exclusive five-year licence for the Hoyle brand with The United States Playing Card Company, and VU Games assigned it the Hoyle games licence; Encore went on to publish Hoyle card, casino, and puzzle and board game titles.[^ref-22][^ref-15][^ref-16]
+Encore took over the Hoyle series, which [[Sierra On-Line]] had begun in 1989.[^ref-21] At the end of 2004 it licensed the Hoyle brand from The United States Playing Card Company, and VU Games, Sierra's parent, assigned it the Hoyle games license.[^ref-22][^ref-15] It published Hoyle card, casino, puzzle and board games from 2005 to 2016, and still sells some of them without the Hoyle name.[^ref-21][^ref-40]
 
 ## History
 
 ### Founding and Early Growth (1994-2001)
 
-Encore's early business came from bundling previously released software.[^ref-4][^ref-2] It then began developing original content and entered the educational market, in 1998 according to MobyGames and in 2000 according to Encore's own history page,[^ref-4][^ref-2] with titles such as the *Math Advantage* series.[^ref-2][^ref-8] MobyGames says the company grew an average of 80% per year during its first six years,[^ref-4][^ref-3] and Encore says it made Inc. Magazine's list of the fastest-growing privately held companies.[^ref-2]
+Encore's early business came from bundling previously released software.[^ref-2][^ref-4] It then began developing its own titles and entered the educational market with series such as *Math Advantage*.[^ref-2][^ref-8] Company histories date that step to 1998 or 2000.[^ref-4][^ref-2] Inc. magazine named Encore one of America's 500 fastest-growing private companies two years running, according to a 2002 press release.[^ref-24]
 
 ### Navarre Era (2002-2014)
 
-In 2002 Encore became a majority-owned subsidiary of Navarre Corporation, a Minneapolis-based distributor of home entertainment and multimedia software. On August 5, 2002, Navarre announced that it had acquired "the primary assets of Encore Software, Inc." from the United States Bankruptcy Court for the Central District of California, with founder Mike Bell staying on to run Encore day to day.[^ref-24] MobyGames and Encore date this to August 2002, while Navarre's own annual report says "we acquired Encore" in July 2002.[^ref-4][^ref-2][^ref-19] On March 31, 2003, Encore signed a publishing agreement with JoWooD Productions Software AG for the marketing and distribution of nine games throughout North America.[^ref-4]
+By 2002 Encore was in bankruptcy. That July the Minneapolis distributor Navarre Corporation bought its main assets for cash and put them in a majority-owned subsidiary, also named Encore Software, Inc.[^ref-19][^ref-24][^ref-42] Navarre announced the purchase on August 5, with founder Mike Bell staying on to run the company.[^ref-24] It bought the remaining 20 percent in March 2005.[^ref-43]
 
-On April 13, 2004, Navarre announced that Encore had reached "an exclusive co-publishing agreement for the sales and marketing of Riverdeep products in the United States for a majority of the retail marketplace", with full management to begin in early 2005.[^ref-18] Riverdeep owned [[Broderbund Software|Broderbund]] at the time.[^ref-18]
+On March 31, 2003, Encore agreed to market and distribute nine games from the Austrian publisher JoWooD in North America.[^ref-4] In April 2004 it reached "an exclusive co-publishing agreement for the sales and marketing of Riverdeep products in the United States for a majority of the retail marketplace".[^ref-18] Riverdeep then owned [[Broderbund Software|Broderbund]].[^ref-18]
 
-On December 21, 2004, Navarre announced that Encore had reached an exclusive licensing agreement with The United States Playing Card Company giving it "the worldwide publishing rights to the Hoyle brand for PC within the majority of the retail and electronic download channels" for five years.[^ref-22] Navarre's 2009 credit agreement dates this "Licensing and Distribution Agreement" between Encore and the card company to December 17, 2004, and still listed it among Encore's licences in November 2009.[^ref-23] The same month VU Games announced an agreement with Encore that included "the assignment of the Hoyle games license and a worldwide perpetual license for certain family entertainment software content and technology". From December 23, 2004, Encore handled sales, distribution and marketing for the Hoyle products, while VU Games kept certain OEM, foreign, digital distribution and online gaming rights.[^ref-15][^ref-16]
+### The Hoyle License (2004)
 
-### Broderbund License
+On December 21, 2004, Navarre announced that The United States Playing Card Company had given Encore "the worldwide publishing rights to the Hoyle brand for PC within the majority of the retail and electronic download channels" for five years.[^ref-22] The agreement itself is dated December 17, and Navarre still listed it among Encore's licenses in November 2009.[^ref-23]
 
-On November 11 (2008, per Wikipedia), Navarre announced an expanded agreement giving Encore "the exclusive publishing rights in North American for the Broderbund(R) line of products in the retail, direct-to-consumer and OEM channels". Encore also took over online sales at Broderbund.com; before this it had exclusively distributed those titles in US and Canadian retail.[^ref-17][^ref-1] The archived release shows only "Nov. 11"; the year comes from Wikipedia and fits the two Encore–Riverdeep licence agreements (a "Channel License Agreement" and a manufacturing-rights licence) that Navarre's 2009 credit agreement dates to July 1, 2008.[^ref-1][^ref-23]
+VU Games announced its own agreement with Encore the same week. It covered "the assignment of the Hoyle games license and a worldwide perpetual license for certain family entertainment software content and technology". Encore took over sales, distribution and marketing of the Hoyle games on December 23, while VU Games kept certain OEM, foreign, digital distribution and online gaming rights.[^ref-15][^ref-16]
+
+### Broderbund License (2008)
+
+Encore already distributed Broderbund titles to shops in the US and Canada. On November 11, 2008, Navarre announced a wider agreement that made it the exclusive North American publisher of the Broderbund line in retail, direct-to-consumer and OEM sales, and put it in charge of online sales at Broderbund.com.[^ref-17][^ref-44]
 
 ### After Navarre (2014-2017)
 
-On July 9, 2014, Speed Commerce, Inc. sold substantially all of the assets of its retail distribution and software publishing business (the "Navarre Business Assets") to Wynit Distribution, LLC.[^ref-25] Wikipedia says the company changed its name from Navarre Corporation to Speed Commerce after a 2013 merger, and that the July 2014 sale included Encore.[^ref-26] By 2017 the business was held as WD Encore Software, LLC, one of the Wynit companies that filed for Chapter 11 bankruptcy in Minnesota on September 8, 2017. On November 9, 2017, the court approved the sale of Encore's business and assets to Sereno Ventures, LLC for $1.7 million; the sale closed on November 13, 2017.[^ref-27] Before the sale, in July 2017, Encore's Hoyle store described the publisher as "WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC".[^ref-35]
-
-## Sierra Connection
-
-The Hoyle series began in 1989 and was initially developed and published by Sierra On-Line.[^ref-21] VU Games handed the Hoyle licence to Encore at the end of 2004.[^ref-15] Encore released Hoyle-branded card, casino, and puzzle and board game titles from 2005 through 2016.[^ref-21]
+Navarre Corporation renamed itself Speed Commerce in 2013.[^ref-26] On July 9, 2014, it sold its retail distribution and software publishing business, Encore included, to Wynit Distribution, LLC.[^ref-25][^ref-26] Wynit and its companies, among them WD Encore Software, LLC, filed for Chapter 11 bankruptcy in Minnesota on September 8, 2017. The court approved the sale of Encore to Sereno Ventures, LLC for $1.7 million on November 9, and the sale closed four days later.[^ref-27]
 
 ## Games Published (Sierra Archive)
 
-- **2004** — [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] — Notes: Sierra-built; VU Games released it September 14, 2004;[^ref-36] Encore reissued it in 2005, as a slipcase[^ref-30] and as a two-disc box titled *Hoyle Card Games*[^ref-37]
-- **2005** — [[2005 - Hoyle Board Games|Hoyle Board Games 2005]] — Notes: Sierra-built; Encore US retail (IGN dates it July 13, 2005)[^ref-28][^ref-29]
-- **2005** — [[2005 - Hoyle Casino 3D|Hoyle Casino 3D]] — Notes: 3D casino games
-- **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Notes: Sierra-built; poker compilation
-- **2005** — [[2005 - Hoyle Texas Hold Em|Hoyle Texas Hold 'Em 2005]] — Notes: Texas Hold'em focus
-- **2005** — [[2006 - Hoyle Casino|Hoyle Casino 2006]] — Notes: Sierra-built; updated casino collection
-- **2006** — [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]] — Notes: Solitaire compilation
-- **2006** — [[2007 - Hoyle Casino|Hoyle Casino 2007]] — Notes: Annual update
-- **2007** — [[2007 - Hoyle Card Games 2008|Hoyle Card Games 2008]] — Notes: Card game collection; Greenstreet Games published the European release
-- **2007** — [[2007 - Hoyle Casino 2008|Hoyle Casino 2008]] — Notes: Casino games update
-- **2007** — [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games 2008]] — Notes: Puzzle compilation
-- **2010** — [[2010 - Hoyle Puzzle and Board Games 2011|Hoyle Puzzle and Board Games 2011]] — Notes: Updated edition
-- **2010** — [[2010 - Hoyle Swashbucklin Slots|Hoyle Swashbucklin' Slots]] — Notes: Pirate-themed slots
-- **2015** — [[2015 - Hoyle Official Card Games Collection|Hoyle Official Card Games Collection 2015]] — Notes: Webfoot-developed; Viva Media on Steam, Encore US retail edition dated November 6, 2015[^ref-31]
-- **2016** — [[2016 - Hoyle Casino Games Collection|Hoyle Official Casino Games Collection]] — Notes: Casino collection
+These are the Encore releases with a SierraVault page. Encore developed the games itself unless noted.
 
-Years follow each game's SierraVault page. Hoyle Board Games was developed by Sierra Entertainment; GameFAQs lists Encore Software as publisher of the US release (barcode 705381100270), while MobyGames credits Sierra Entertainment as its publisher.[^ref-28][^ref-20]
+- **2004** — [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] — Notes: Developed by Sierra Entertainment; VU Games released it on September 14, 2004,[^ref-36] and Encore reissued it in 2005, as a slipcase[^ref-30] and as a two-disc box titled *Hoyle Card Games*[^ref-37]
+- **2005** — [[2005 - Hoyle Board Games|Hoyle Board Games 2005]] — Notes: Developed by Sierra Entertainment; IGN dates Encore's US release to July 13, 2005[^ref-28][^ref-29][^ref-20]
+- **2005** — [[2005 - Hoyle Casino 3D|Hoyle Casino 3D]] — Notes: Developer not known
+- **2005** — [[2005 - Hoyle Poker Series|Hoyle Poker Series]] — Notes: Developed by Sierra Entertainment
+- **2005** — [[2005 - Hoyle Texas Hold Em|Hoyle Texas Hold 'Em 2005]]
+- **2005** — [[2006 - Hoyle Casino|Hoyle Casino 2006]] — Notes: Developed by Sierra Entertainment
+- **2006** — [[2006 - Hoyle Miami Solitaire|Hoyle Miami Solitaire]]
+- **2006** — [[2007 - Hoyle Casino|Hoyle Casino 2007]]
+- **2007** — [[2007 - Hoyle Card Games 2008|Hoyle Card Games 2008]] — Notes: Greenstreet Games published the European release
+- **2007** — [[2007 - Hoyle Casino 2008|Hoyle Casino 2008]]
+- **2007** — [[2008 - Hoyle Puzzle and Board Games|Hoyle Puzzle and Board Games 2008]]
+- **2010** — [[2010 - Hoyle Puzzle and Board Games 2011|Hoyle Puzzle and Board Games 2011]]
+- **2010** — [[2010 - Hoyle Swashbucklin Slots|Hoyle Swashbucklin' Slots]]
+- **2015** — [[2015 - Hoyle Official Card Games Collection|Hoyle Official Card Games Collection 2015]] — Notes: Developed by Webfoot; Viva Media published it on Steam, and Encore's US retail edition is dated November 6, 2015[^ref-31]
+- **2016** — [[2016 - Hoyle Casino Games Collection|Hoyle Official Casino Games Collection]]
 
-Encore also sold older Sierra titles. Its online catalogue in April 2005 offered [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] and [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle and Board Games 2005]] at $19.99 each,[^ref-38] and it reissued [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] under its own name.[^ref-39] Its 2005 *Hoyle Slots & Video Poker* was a reissue of a 2001 Sierra edition of [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]].[^ref-41]
+Encore also sold older Sierra titles. Its online catalogue in April 2005 offered [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] and [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle and Board Games 2005]] at $19.99 each,[^ref-38] and it reissued [[2000 - Hoyle Solitaire and Mahjong Tiles|Hoyle Solitaire and Mahjong Tiles]] under its own name.[^ref-39] It also sold [[1999 - Hoyle Slots and Video Poker|Hoyle Slots and Video Poker]] in 2005, with a credit to Sierra Entertainment for part of the content and technology.[^ref-38][^ref-41]
 
 ## Current Status
 
-Encore Software, LLC continues to operate as a software publisher. Besides retail publishing, it sells directly to customers through its managed sites.[^ref-2] Its contact page gives an address in Novato, California.[^ref-10]
+Encore still sells software through its own website.[^ref-10][^ref-40] In August 2022 it told a player on Steam that "Due to licensing rights we are unable to use the Hoyle trademark or fix the Hoyle games."[^ref-45]
 
-The Hoyle line has stayed on sale under Encore's own name. In December 2019 the 2015 card collection returned on Steam as *Encore Card Games Collection*, with Encore Software as publisher,[^ref-32] and the 2016 casino collection returned there as *Encore Casino Games Collection*, also in December 2019.[^ref-34][^ref-33] In 2020 Encore re-released further Hoyle titles as its *Encore Classic Games* line, including *Encore Classic Card Games*, *Encore Classic Puzzle & Board Games* and *Encore Classic Casino Games*.[^ref-33][^ref-21] As of December 2026, Encore's own store sells casino and puzzle and board game downloads for Windows and Macintosh labelled "formerly Hoyle".[^ref-40]
+The games live on under other names. The 2015 card collection and 2016 casino collection returned to Steam in December 2019 as *Encore Card Games Collection* and *Encore Casino Games Collection*.[^ref-32][^ref-34][^ref-33] In 2020 Encore added *Encore Classic Card Games*, *Encore Classic Puzzle & Board Games* and *Encore Classic Casino Games*.[^ref-46][^ref-47][^ref-48] As of December 2026 its own store sells card, casino, and puzzle and board game downloads for Windows and Macintosh, each marked "formerly Hoyle".[^ref-40]
 
 ## References
 
-[^ref-1]: [Wikipedia - Encore, Inc.](https://en.wikipedia.org/wiki/Encore,_Inc.) - Delaware LLC; "In November 2008, Encore announced an expanded license with Riverdeep"; Broderbund family of products
-[^ref-2]: [Encore Software About Page (Wayback Machine, September 2026)](https://web.archive.org/web/20260911102531/https://www.encore.com/about-us) - History: 1994 founding by Mike Bell and Michael Wegmann in Venice; 2000 original content, Math Advantage, Inc. Magazine list; 2002 Navarre
-[^ref-3]: [RPGWatch - Encore Software Inc.](https://rpgwatch.com/publishers/encore-software-inc-1180.html) - Company profile (same text as MobyGames): 80% average yearly growth
+[^ref-2]: [Encore Software - company history (Wayback Machine, September 2026)](https://web.archive.org/web/20260911102531/https://www.encore.com/about-us) - History: 1994 founding by Mike Bell and Michael Wegmann in Venice; 2000 original content, Math Advantage, Inc. Magazine list; 2002 Navarre
 [^ref-4]: [MobyGames - Encore, Inc. (Wayback, April 2023)](https://web.archive.org/web/20230411080121/https://www.mobygames.com/company/1334/encore-inc/) - Moby ID 1334; founded October 1994; 1998 original content; August 2002 Navarre; March 31, 2003 JoWooD agreement
 [^ref-8]: [Duke Gifted Letter – Product Tips: Math Software (Spring 2001)](https://dukegiftedletter.com/articles/vol1no3_pt.html) ([archived](https://web.archive.org/web/20071013114452/http://www.dukegiftedletter.com/articles/vol1no3_pt.html)) - Math Advantage 2001 by Encore Software
 [^ref-10]: [Encore Contact Page](https://www.encore.com/contact-us/) - Encore Software, LLC, Novato CA 94949
-[^ref-15]: [Worthplaying - Vivendi Passes On 'Hoyle' Brand to Encore (December 21, 2004)](https://www.worthplaying.com/article/2004/12/21/news/21356-vivendi-passes-on-hoyle-brand-to-encore/) - Assignment of the Hoyle games licence; effective December 23, 2004; rights reserved by VU Games
+[^ref-15]: [Worthplaying - Vivendi Passes On 'Hoyle' Brand to Encore (December 21, 2004)](https://www.worthplaying.com/article/2004/12/21/news/21356-vivendi-passes-on-hoyle-brand-to-encore/) - Assignment of the Hoyle games license; effective December 23, 2004; rights reserved by VU Games
 [^ref-16]: [socaltech - Vivendi Sells Hoyle Brand (December 23, 2004)](https://www.socaltech.com/vivendi_sells_hoyle_brand/s-0001362.html) - Vivendi Universal Games divested its Hoyle branded software products to Navarre's Encore subsidiary
 [^ref-17]: [Navarre Corporation - Expanded License Agreement Between Encore and Riverdeep (Wayback)](https://web.archive.org/web/20151106090040/http://ir.navarre.com/phoenix.zhtml?c=105157&p=irol-newsArticle&ID=1225252&highlight=) - "Encore now the Exclusive North American Publisher of Broderbund Products"; dated Nov. 11
 [^ref-18]: [Navarre Corporation - Form 8-K Exhibit 99.1, press release of April 13, 2004 (SEC)](https://www.sec.gov/Archives/edgar/data/0000911650/000095013404005302/c84536exv99w1.txt) - "Navarre's Encore Subsidiary Signs Exclusive Co-Publishing Agreement with Riverdeep Inc."
@@ -98,10 +96,16 @@ The Hoyle line has stayed on sale under Encore's own name. In December 2019 the 
 [^ref-32]: [Steam - Encore Card Games Collection (App 906240)](https://store.steampowered.com/app/906240/) - Developer Webfoot; publisher Encore Software; released December 20, 2019
 [^ref-33]: [Wikipedia - Hoyle Casino](https://en.wikipedia.org/wiki/Hoyle_Casino) - "re-released as Encore Casino Games Collection (2019)"; Hoyle Casino Games (2011) "re-released as Encore Classic Casino Games (2020)"
 [^ref-34]: [Steam - Encore Casino Games Collection (App 906250)](https://store.steampowered.com/app/906250/) - Release date Dec 24, 2019; publisher Encore Software
-[^ref-35]: [Hoyle Gaming (Encore) - Hoyle Official Casino Games Collection product page (Wayback Machine, July 6, 2017)](https://web.archive.org/web/20170706024035/http://www.hoylegaming.com/p-153-hoyle-official-casino-games-collection.aspx?utm_source=Home-Page&utm_medium=Banner&utm_campaign=Casino%20Games&utm_nooverride=1) - "Published by WD Encore Software LLC, a subsidiary of WD Navarre Holdings, LLC"
 [^ref-36]: [Metacritic - Hoyle Card Games 2005](https://www.metacritic.com/game/hoyle-card-games-2005/) - Released September 14, 2004; publisher VU Games
 [^ref-37]: [MobyGames - Hoyle Card Games (Encore, 2005) covers](https://www.mobygames.com/game/246913/hoyle-card-games/covers/) - Encore box and discs, including Friday Night Poker
 [^ref-38]: [Encore - Hoyle product list (Wayback Machine, April 18, 2005)](https://web.archive.org/web/20050418111017/http://www.encoreusa.com/products.aspx?ChannelID=2&BrandID=9) - Hoyle Casino (2004) and Hoyle Puzzle and Board Games (2005) among the titles on sale
 [^ref-39]: [ESRB - Hoyle Solitaire and Mahjong Tiles (Encore Software)](https://www.esrb.org/ratings/11000/hoyle-solitaire-and-mahjong-tiles/) - Company shown: Encore Software; Windows PC
-[^ref-40]: [Encore - Games store](https://www.encore.com/encore-games) - "Encore Casino Games (formerly Hoyle)", "Encore Puzzle & Board Games (formerly Hoyle)", Macintosh and Windows downloads
-[^ref-41]: Hoyle Slots & Video Poker, Encore Software, 2005 – CD-ROM ("Version 1.0.0.2 / Encore Software / June 2005") and back cover ("Portions of the content and technology provided by Sierra Entertainment"); data files match Sierra's May 2001 disc
+[^ref-40]: [Encore - Games store](https://www.encore.com/encore-games) - "Encore Card Games", "Encore Casino Games" and "Encore Puzzle & Board Games", each "(formerly Hoyle)"; Windows and Macintosh downloads
+[^ref-41]: Hoyle Slots & Video Poker, Encore Software, 2005 – CD-ROM ("Version 1.0.0.2 / Encore Software / June 2005") and back cover ("Portions of the content and technology provided by Sierra Entertainment")
+[^ref-42]: [Navarre Corporation - Form 10-K, fiscal 2003 (SEC)](https://www.sec.gov/Archives/edgar/data/911650/000095013403009676/0000950134-03-009676.txt) - Asset purchase agreement effective July 10, 2002; "The assets are held by a majority-owned Navarre subsidiary, which has been named Encore Software, Inc."
+[^ref-43]: [Navarre Corporation - Form 10-K, fiscal 2007 (SEC)](https://www.sec.gov/Archives/edgar/data/911650/000095013707008769/0000950137-07-008769.txt) - "Prior to March 2005, Encore was a majority-owned subsidiary"; $5.8 million "to acquire the remaining twenty percent ownership position in Encore"
+[^ref-44]: [MobyGames - Riverdeep Interactive Learning Limited](https://www.mobygames.com/company/7746/riverdeep-interactive-learning-limited/) - Company history entry dated November 11, 2008
+[^ref-45]: [Steam Community - Encore's reply on the Hoyle name (August 22, 2022)](https://steamcommunity.com/app/397420/discussions/0/3434577854911511114/) - "All games are now published under our new trademark Encore Classic or Encore Collection"
+[^ref-46]: [Steam - Encore Classic Card Games](https://store.steampowered.com/app/1246930/) - Developer Webfoot; publisher Encore Inc.; 2020
+[^ref-47]: [Steam - Encore Classic Puzzle & Board Games](https://store.steampowered.com/app/1217380/) - Developer Webfoot; publisher Encore Software LLC; 2020
+[^ref-48]: [Steam - Encore Classic Casino Games](https://store.steampowered.com/app/1246940/) - Developer and publisher Encore; October 5, 2020
