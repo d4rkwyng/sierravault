@@ -10,7 +10,7 @@ series: King's Quest
 engine: SCI01
 protagonist: Sir Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 description: 'Released in 1990, **Roberta Williams'' King''s Quest I: Quest for
   the Crown** is Sierra On-Line''s official SCI engine remake of its landmark 1984
   adventure game.'
@@ -18,18 +18,18 @@ tags: [1990s, adventure, king-s-quest, roberta-williams, sci, sierra]
 ---
 # Roberta Williams' King's Quest I: Quest for the Crown
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
-Released in 1990, **Roberta Williams' King's Quest I: Quest for the Crown** is Sierra On-Line's official SCI engine remake of its landmark 1984 adventure game.[^ref-2][^ref-4] Its US copyright record gives September 19, 1990 as the date of first publication.[^ref-37] Adventure Gamers' Emily Morganti wrote that it was "released in 1990 to celebrate the company's tenth anniversary."[^ref-7] Often referred to as "King's Quest I SCI" or occasionally "King's Quest I VGA" (though it uses 16-color EGA graphics rather than true 256-color VGA),[^ref-4] the remake was announced in Summer 1990 together with a new version of Mixed-Up Mother Goose, both rewritten for SCI.[^ref-38] Sierra itself later called it a project "widely viewed as a critical failure".[^ref-39]
+Released in 1990, **Roberta Williams' King's Quest I: Quest for the Crown** is Sierra On-Line's official SCI engine remake of its landmark 1984 adventure game.[^ref-2][^ref-4] Its US copyright record gives September 19, 1990 as the date of first publication,[^ref-37] though a users' group newsletter dated November still said Sierra would "soon be re-releasing" it.[^ref-50] Adventure Gamers' Emily Morganti wrote that it was "released in 1990 to celebrate the company's tenth anniversary."[^ref-7] Often referred to as "King's Quest I SCI" or occasionally "King's Quest I VGA" (though it uses 16-color EGA graphics rather than true 256-color VGA),[^ref-4] the remake was announced in Summer 1990 together with a new version of Mixed-Up Mother Goose, both rewritten for SCI.[^ref-38] Sierra itself later called it a project "widely viewed as a critical failure".[^ref-39]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-2]
 > **Designer:** [[Roberta Williams]][^ref-4]
 > **Producer/Writer:** [[Josh Mandel]][^ref-4]
 > **Publisher:** Sierra On-Line[^ref-2]
-> **Engine:** SCI0 (SCI01 variant)[^ref-3]
+> **Engine:** SCI01, a late version of SCI0[^ref-3]
 > **Platforms:** MS-DOS, Amiga[^ref-2]
 > **Release Year:** 1990[^ref-2]
 > **Series:** King's Quest
@@ -56,9 +56,9 @@ Players explore the open world of Daventry, collecting items and solving puzzles
 
 ### Puzzles and Mechanics
 
-Several puzzles received modifications in response to long-standing player complaints. Most famously, the gnome's name puzzle was simplified. In the original, players had to spell "Rumpelstiltskin" using a backwards alphabet cipher—what Williams herself later admitted was "an awfully nasty puzzle" typical of early adventure games.[^ref-9] The remake requires players simply to spell the name backward.[^ref-9]
+Several puzzles received modifications in response to long-standing player complaints. Most famously, the gnome's name puzzle was simplified. In the original, players had to spell "Rumpelstiltskin" using a backwards alphabet cipher—what Williams herself later admitted was "an awfully nasty puzzle" typical of early adventure games.[^ref-9] The remake asks only for the name spelled backward, "Nikstlitselpmur". Three wrong guesses earn a golden key instead of the gnome's magic beans, so the game can still be finished; Williams said the original also had "an alternate path".[^ref-9][^ref-51]
 
-Other puzzle changes included alterations to point values and alternate solutions.[^ref-4] The King's Quest Companion (3rd edition), as excerpted by the King's Quest Omnipedia, notes that in the SCI version only, the gnome's name puzzle "can be answered in more than one way", the condor does not appear until late in the game, and the pebbles by the river move to "a more visible home by a lake."[^ref-4][^ref-10]
+Other puzzle changes included alterations to point values and alternate solutions.[^ref-4] The King's Quest Companion (3rd edition), as excerpted by the King's Quest Omnipedia, notes that in the SCI version only, the gnome's name problem "can be answered in more than one way" (it does not explain how), the condor does not appear until late in the game, and the pebbles by the river move to "a more visible home by a lake."[^ref-4][^ref-10]
 
 ## Reception
 
@@ -79,17 +79,17 @@ Two later reviews of the 1984 original also discuss the remake: Adventure Classi
 
 **Amiga Reviews (1993–94 Kixx budget re-release):**
 
-MobyGames files these under the SCI remake,[^ref-23] and the screenshots in *The One Amiga* show the remake's redrawn castle.[^ref-41] That magazine's text is less reliable: it describes a point-and-click game about "a beautiful Princess".[^ref-41]
+MobyGames files these under the SCI remake.[^ref-23] The screenshots in *Amiga Force*, *Amiga Computing*, *CU Amiga* and *The One Amiga* all show the remake's redrawn art.[^ref-52][^ref-53][^ref-54][^ref-41] *The One*'s text is less reliable: it describes a point-and-click game about "a beautiful Princess".[^ref-41]
 
 | Publication | Issue | Score | Reviewer |
 |-------------|-------|-------|----------|
-| Amiga Force | Dec 1993 | 81% | Mark Smith[^ref-11] |
-| Amiga Computing | Mar 1994 | 67% | Tina Hackett[^ref-22] |
-| Amiga Format | Apr 1994 | 60% | Stephen Bradley[^ref-11] |
+| Amiga Force | Dec 1993 | 81% | Mark Smith[^ref-52] |
+| Amiga Computing | Mar 1994 | 67% | Tina Hackett[^ref-22][^ref-53] |
+| Amiga Format | Apr 1994 | 60% (Amiga Magazine Rack lists 6/10) | Stephen Bradley[^ref-23][^ref-11] |
 | The One Amiga | Feb 1994 | 57% | Simon Byron[^ref-11][^ref-41] |
-| CU Amiga | Mar 1994 | 45% | Hayleigh Rodgers[^ref-11] |
+| CU Amiga | Mar 1994 | 45% | Hayleigh Rodgers[^ref-11][^ref-54] |
 
-MobyGames lists a Moby Score of 6.7 and a critics average of 59% from 11 ratings (as of September 2026).[^ref-2][^ref-29]
+*Amiga Force* called it "a good introduction to the world of Sierra".[^ref-52] *Amiga Computing* liked effects "such as birds tweeting in the background" but thought it "can't compete with today's high standards".[^ref-53] *CU Amiga* found it unbearably slow: "The game moves like a snail Superglued and stapled to the floor".[^ref-54]
 
 All Game Guide's Chris Couper called the remake "a game that never should have been made."[^ref-26]
 
@@ -97,11 +97,11 @@ Adventure Classic Gaming's Joppe Bos offered a defense of the remake, writing: "
 
 ### Modern Assessment
 
-Later accounts are unkind. AGD Interactive calls the remake "a total market failure."[^ref-13] Planned SCI remakes of King's Quest II and III never materialized; the King's Quest Omnipedia records that the KQII remake was scrapped, "perhaps due to fan criticism, while others claim disappointing sales."[^ref-15]
+Later accounts are unkind. AGD Interactive calls the remake "a total market failure."[^ref-13] Planned SCI remakes of King's Quest II and III never materialized; the King's Quest Omnipedia records that the KQII remake was scrapped, "perhaps due to fan criticism, while others claim disappointing sales."[^ref-15] The King's Quest Companion, however, says that most copies of the first game then being bought were the new version, though the original stayed on sale beside it.[^ref-4]
 
 The notes in Sierra's 1994 King's Quest anthology say that "many reviewers and gamers took offense" at what they saw as an attempt to "destroy the classics", and that the project was compared to colorizing black-and-white movies.[^ref-39] "Valid or not," the notes add, "these reactions essentially stopped work on future attempts to modernize later King's Quest installments."[^ref-39]
 
-MobyGames players rate it 3.5 out of 5 from 48 ratings (as of September 2026).[^ref-2][^ref-29]
+MobyGames lists a Moby Score of 6.7, a critics' average of 59% from 11 ratings (two of them for reviews of the 1984 game) and a player average of 3.5 out of 5 from 48 ratings, as of September 2026.[^ref-2][^ref-23][^ref-29]
 
 ## Development
 
@@ -148,23 +148,16 @@ According to the King's Quest Omnipedia, the ending reuses the throne room from 
 
 ### Technical Achievements
 
-The SCI engine represented a significant advancement over AGI. While AGI supported only 160x200 resolution, SCI offered 320x200 with 16-color EGA graphics.[^ref-9] Perhaps more significantly, Adventure Classic Gaming notes that SCI was "the first interpreter to support sound cards."[^ref-9]
+Sierra promoted "new, improved higher resolution graphics and better animation", along with optional support for AdLib, Roland MT-32 and LAPC-1, Game Blaster and Sound Blaster music cards.[^ref-38] The original game's AGI graphics were 160x200; the remake runs at 320x200 in 16 colors.[^ref-9]
 
 ### Version History
 
 | Version | Date | Platform | Notes |
 |---------|------|----------|-------|
-| 1.000.051 | September 19, 1990 | MS-DOS | Original release[^ref-3][^ref-37] |
-| — | 1990 | Amiga | Port with enhanced audio[^ref-4] |
+| 1.000.051 | 1990; one 5.25-inch disk set is labelled 9.19.90 | MS-DOS | Interpreter S.old.010, also used by the demo[^ref-3][^ref-46] |
+| — | 1990, according to MobyGames; no period source found | Amiga | Own audio; interpreter 1.003.007[^ref-25][^ref-4][^ref-46] |
 
 In Spring 1991 Sierra also announced an Atari ST version, with the same $20 upgrade offer.[^ref-49] MobyGames lists only DOS and Amiga releases.[^ref-25]
-
-**SCI Interpreter Version:**[^ref-3][^ref-46]
-
-| Game Version | Interpreter | Notes |
-|--------------|-------------|-------|
-| 1.000.051 (DOS) | S.old.010 | Demo uses the same interpreter |
-| — (Amiga) | 1.003.007 | — |
 
 **Regional Releases:**[^ref-25]
 - United States: 1990 (DOS and Amiga); 1991 (DOS dual-media release)
@@ -178,7 +171,7 @@ Sierra Help lists poor or missing sound as a common problem when running the gam
 
 ### Cost and Cancellation
 
-Josh Mandel later said that Sierra's remakes cost more and sold less than hoped: "So while I think the thought was, 'Oh, we already know this game inside and out, so doing a remake will be cheaper,' that turned out not to be the case. So we were putting almost as much effort into creating the remakes as we put into making new games."[^ref-15]
+In 1990 Josh Mandel told Sierra's customers that "these conversions require much less time and energy than brand new games."[^ref-45] Mandel later said that Sierra's remakes cost more and sold less than hoped: "So while I think the thought was, 'Oh, we already know this game inside and out, so doing a remake will be cheaper,' that turned out not to be the case. So we were putting almost as much effort into creating the remakes as we put into making new games."[^ref-15]
 
 He added: "And customers would much rather have a new game than a retread of an old game; the remakes were quite not the automatic purchases that I think the company expected."[^ref-15] Though Mandel said he was "not sure I'd describe their sales as 'poor,'" they were "certainly not as good as the same budget poured into a new game."[^ref-15]
 
@@ -229,7 +222,7 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 - [AGD Interactive: King's Quest I VGA](https://www.agdinteractive.com/games/kq1/about/about.html) – Free VGA point-and-click remake with voice acting[^ref-13]
 
 **Manuals & Extras**
-- [Sierra Help: King's Quest I SCI](https://sierrahelp.com/Games/KingsQuest/KQ1SCIHelp.html) – PDF manual and walkthrough[^ref-16]
+- [Sierra Help: King's Quest I SCI](https://sierrahelp.com/Games/KingsQuest/KQ1SCIHelp.html) – PDF story booklet and walkthrough[^ref-16]
 
 ## See Also
 
@@ -248,7 +241,7 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 ## References
 
 [^ref-2]: [MobyGames – Roberta Williams' King's Quest I](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/) – Developer, publisher, platforms, collections, Moby Score, critic and player averages
-[^ref-3]: [SCI Wiki – King's Quest I SCI](https://sciwiki.sierrahelp.com/index.php/King%27s_Quest_I:_Quest_for_the_Crown_%28SCI_remake%29) – Interpreter versions, technical specs, release date (Dec 1990)
+[^ref-3]: [SCI Wiki – King's Quest I SCI](https://sciwiki.sierrahelp.com/index.php/King%27s_Quest_I:_Quest_for_the_Crown_%28SCI_remake%29) – Interpreter versions, technical specs
 [^ref-4]: [King's Quest Omnipedia – KQ1 MS-DOS](https://kingsquest.fandom.com/wiki/King%27s_Quest_I:_Quest_for_the_Crown_%28MS-DOS%29) – Development, credits, changes, reception, King's Quest Companion (3rd ed.) "autumn of 1990" excerpt, "KQ1 VGA" alias
 [^ref-6]: [GOG – King's Quest 1+2+3](https://www.gog.com/en/game/kings_quest_1_2_3) – Story summary
 [^ref-7]: [Adventure Gamers – King's Quest: Quest for the Crown review (Wayback, Oct 2005)](https://web.archive.org/web/20051023090350/http://www.adventuregamers.com/article/id,562) – Emily Morganti's review (mainly of the original), SCI remake improvements, interface, tenth anniversary, three-star verdict
@@ -278,7 +271,7 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 [^ref-33]: [Xeen Music – King's Quest I: Quest for the Crown Soundtrack (1990, MT-32)](https://xeenmusic.bandcamp.com/album/kings-quest-i-quest-for-the-crown-soundtrack-1990-mt-32) – Released July 25, 2020; 75 tracks; music composed by Ken Allen; authentic Roland MT-32 recordings by Andrew Harrington
 [^ref-34]: [MobyGames – Roberta Williams' King's Quest I credits (DOS)](https://www.mobygames.com/game/439/roberta-williams-kings-quest-i-quest-for-the-crown/credits/) – Executive producer, designer, producer, art designer, lead programmer, composer and sound effects, animators, background artists, programmers, special thanks
 [^ref-35]: [Sierra Help – King's Quest Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/KingsQuestUpdates.html) – King's Quest I Patch (KQ1_NRS): "This non-Sierra update is one of NewRisingSun's script level timer bugs patches. Fixes Opening/Closing Credits sequence."
-[^ref-36]: [AGD Interactive – Legal (Wayback Machine, December 4, 2004)](https://web.archive.org/web/20041204230224/http://www.agdinteractive.com:80/legal.php) – Sierra material "used with permission"
+[^ref-36]: [AGD Interactive – Legal (Wayback copy, December 4, 2004)](https://web.archive.org/web/20041204230224/http://www.agdinteractive.com:80/legal.php) – Sierra material "used with permission"
 [^ref-37]: [US Copyright Office public records, PA0000659020](https://publicrecords.copyright.gov/detailed-record/voyager_11477175) – "King's quest I": first published September 19, 1990; registered August 25, 1992
 [^ref-38]: [Sierra News Magazine, Summer 1990 (Internet Archive)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990) – "New Versions of Sierra Classics": prices, requirements, upgrade offer
 [^ref-39]: [King's Quest anthology notes, Sierra On-Line, 1994 (Museum of Computer Adventure Game History, PDF)](https://mocagh.org/sierra/kqcollectors-note.pdf) – "King's Quest I: VGA, September 1990"
@@ -292,3 +285,8 @@ The SCI remake was included in several Sierra compilations. The 1994, 1995, 1996
 [^ref-47]: [AGD Interactive – King's Quest I release information](https://www.agdinteractive.com/games/kq1/about/aboutrelease.html) – version 2.0 and voice pack dates
 [^ref-48]: [QuestBusters, September 1990 (Internet Archive)](https://archive.org/details/questbusters-v7n09) – p. 4, "King's Quest I: the SCI upgrade" preview
 [^ref-49]: [Sierra News Magazine, Spring 1991 (Internet Archive)](https://archive.org/details/Sierra_News_Magazine_Volume_4_Number_1_Spring_1991) – pp. 13 and 22, Atari ST versions and upgrade offer; p. 38, top ten best sellers
+[^ref-50]: [Eugene PCjr Club News, November 1990 (Internet Archive)](https://archive.org/details/Eugene_PCjr_Club_News_199011_Vol6No11) – $59.95 price, $20 upgrade; Sierra "will soon be re-releasing" King's Quest I
+[^ref-51]: [Sierra Help – King's Quest I SCI walkthrough](https://sierrahelp.com/Walkthroughs/KQ1SCIWalktrough.html) – "Nikstlitselpmur"; a golden key after three wrong guesses
+[^ref-52]: [Amiga Force 12, December 1993, p. 26 (Internet Archive)](https://archive.org/details/amiga-force-12/page/n25) – 81, with a screenshot
+[^ref-53]: [Amiga Computing 71, March 1994, p. 127 (Internet Archive)](https://archive.org/details/amiga-computing-magazine-071/page/n126) – "The Cheap Seats": 67%, with two screenshots
+[^ref-54]: [CU Amiga, March 1994, p. 94 (Internet Archive)](https://archive.org/details/cuamiga-magazine-049/page/n93) – 45%, with a screenshot
