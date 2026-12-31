@@ -7,12 +7,12 @@ first_release: 1989
 last_release: 2016
 total_games: 50
 genre: "Card Games, Casino, Board Games, Puzzle"
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 ---
 
 # Hoyle Series
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -108,7 +108,7 @@ Encore no longer uses the name. It re-released its card and casino collections o
 
 - **Hoyle-branded games:** the 2015 card and 2016 casino collections are unlisted on Steam at the publisher's request and can no longer be bought there.[^ref-29][^ref-13]
 - **Encore's versions on Steam:** *Encore Card Games Collection*, *Encore Casino Games Collection*, *Encore Classic Card Games*, *Encore Classic Casino Games* and *Encore Classic Puzzle & Board Games* were all on sale in December 2026.[^ref-30][^ref-31][^ref-32][^ref-33][^ref-34]
-- **Encore's own store:** it sells "Encore Card Games (formerly Hoyle)" and "Encore Casino Games (formerly Hoyle)" for Windows and Macintosh.[^ref-48]
+- **Encore's own store:** it sells *Encore Card Games*, *Encore Casino Games* and *Encore Puzzle & Board Games*, each marked "formerly Hoyle", for Windows and Macintosh.[^ref-48]
 
 ## Related Sierra Online Games
 
@@ -168,7 +168,7 @@ Sierra Online also released three card and board games on Xbox Live Arcade witho
 [^ref-45]: [US Copyright Office — Hoyle Solitaire and Mahjong Tiles](https://publicrecords.copyright.gov/detailed-record/voyager_11768698) — Registration PA0000951811; first published May 18, 1999
 [^ref-46]: [US Copyright Office — Hoyle Board Games](https://publicrecords.copyright.gov/detailed-record/voyager_11959488) — Registration PA0001151016; first published September 3, 2002
 [^ref-47]: [Steam Community — Encore's reply on the Hoyle name (August 22, 2022)](https://steamcommunity.com/app/397420/discussions/0/3434577854911511114/) — "Due to licensing rights we are unable to use the Hoyle trademark or fix the Hoyle games. All games are now published under our new trademark Encore Classic or Encore Collection."
-[^ref-48]: [Encore — games store](https://www.encore.com/encore-games) — "Encore Card Games (formerly Hoyle)" and "Encore Casino Games (formerly Hoyle)", Windows and Macintosh, $19.99 (December 2026)
+[^ref-48]: [Encore — games store](https://www.encore.com/encore-games) — "Encore Card Games", "Encore Casino Games" and "Encore Puzzle & Board Games", each "(formerly Hoyle)"; Windows and Macintosh (December 2026)
 [^ref-49]: [Steam Community – v 1.07 patch notes](https://steamcommunity.com/app/397420/discussions/0/494631873668293834/) – December 9, 2015; reply of May 17, 2016: "Licensing restrictions prevent us from using the characters found in the older games unfortunately"
 [^ref-50]: [GameFAQs – Hoyle Official Card Games Collection (PC) Release Data](https://gamefaqs.gamespot.com/pc/203237-hoyle-official-card-games-collection/data) – US retail release by Encore Software, 11/06/15, UPC 705381412502
 [^ref-51]: [Steam Community – Hoyle Official Card Games announcements](https://steamcommunity.com/app/397420/announcements/) – September 30, 2016 update ("brand new interface ... a fully voiced character cast"); "Windows 10 Creator Update fix released", June 23, 2017
