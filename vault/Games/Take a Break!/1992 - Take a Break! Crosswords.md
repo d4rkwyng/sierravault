@@ -10,7 +10,7 @@ series: Take a Break!
 engine: Unknown
 protagonist: ''
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 composer: [Tom McMail]
 description: Take a Break! Crosswords is a 1992 Windows 3.x crossword game developed
   by Dynamix and N8 Productions and published by Sierra On-Line, with 375 puzzles
@@ -19,7 +19,7 @@ tags: [1990s, puzzle, sierra, take-a-break]
 ---
 # Take a Break! Crosswords
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: December 31, 2026</small>
 
 ## Overview
 
@@ -198,7 +198,7 @@ The game is not sold on GOG or Steam. The Windows version is available from aban
 [^ref-37]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – "Take a break: crosswords", PA0000643502, first published September 9, 1992
 [^ref-38]: ["Take A Break! Crosswords, Volumes I & II", *Computer Gaming World* #113, December 1993, p. 64](https://archive.org/details/Computer_Gaming_World_Issue_113/page/n63/mode/2up) – "With over 750 puzzles"; "Dynamix, IBM with Windows and Macintosh ($49.95)"
 [^ref-39]: [Sierra order form, *InterAction* Vol. VI No. 3 (Winter 1993), p. 59](https://archive.org/details/InterAction_Magazine_Vol._VI_Number_3_Holiday_1993_1993_Sierra_On-Line_US/page/n58/mode/2up) – "Take-a-Break! Crosswords Deluxe - New!" $34.95 under Windows and Mac; prices effective November 1, 1993 to January 31, 1994
-[^ref-40]: [US Copyright Office public records](https://publicrecords.copyright.gov/) – "Take-a-break! Pinball", PA0000683267, first published June 29, 1993
+[^ref-40]: [US Copyright Office public records](https://publicrecords.copyright.gov/detailed-record/voyager_11500609) – "Take-a-break! Pinball", PA0000683267, first published June 29, 1993
 [^ref-41]: [Take-A-Break! Crosswords manual, 1992 (Internet Archive, PDF)](https://archive.org/download/Macintosh_Garden_Manuals_2021_S-T/TakeABreakManual.pdf) – introduction, p. 3; credits, p. 16
 [^ref-42]: [Barry Brenesal, *PCGames*, February/March 1993, pp. 74, 76 (Internet Archive)](https://archive.org/details/pcgames-february-march-1993/page/n77/mode/2up) – review; printed score 6, contents page 7
 [^ref-43]: [Charles Matou, "Puzzelen onder Windows!", *Hoog Spel* 16 (Internet Archive)](https://archive.org/details/hoogspel-16/page/n21/mode/2up) – in Dutch
