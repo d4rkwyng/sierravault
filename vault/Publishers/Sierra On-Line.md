@@ -506,7 +506,7 @@ The [[Hoyle Series]] page covers the line in full. Encore took over Hoyle sales 
 - **1994** — [[1994 - Alien Legacy|Alien Legacy]] — Notes: Space colony sim
 - **1994** — [[1994 - Battle Bugs|Battle Bugs]] — Notes: Real-time tactics; developed by Epyx
 - **1995** — [[1995 - Conqueror - A.D. 1086|Conqueror: A.D. 1086]] — Notes: Medieval strategy; developed by Software Sorcery
-- **1995** — [[1995 - Fast Attack - High Tech Submarine Warfare|Fast Attack: High Tech Submarine Warfare]] — Notes: Submarine sim; developed by Software Sorcery
+- **1996** — [[1996 - Fast Attack - High Tech Submarine Warfare|Fast Attack: High Tech Submarine Warfare]] — Notes: Submarine sim; developed by Software Sorcery
 - **1996** — [[1996 - The Rise & Rule of Ancient Empires|Rise & Rule of Ancient Empires]] — Notes: Strategy
 - **1996** — [[1996 - Robert E. Lee - Civil War General|Civil War General]] — Notes: Wargame
 - **1997** — [[1997 - Birthright - The Gorgon's Alliance|Birthright]] — Notes: D&D strategy

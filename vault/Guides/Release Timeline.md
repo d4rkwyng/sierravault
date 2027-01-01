@@ -1,11 +1,11 @@
 ---
 title: "Release Timeline"
 type: guide
-last_updated: '2026-12-30'
+last_updated: '2027-01-01'
 ---
 # Release Timeline
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 Sierra games, games from studios Sierra owned, later releases under the Sierra name, alumni projects and fan games, organized chronologically—470 entries from 1980 to 2026. Each entry is listed under its game page's release year; footnotes give sources and flag where MobyGames disagrees. **Flagship series** are shown in **bold**. Fan projects marked *(Fan)*. For browsing by series, see the [[Site Index]].
 
@@ -252,7 +252,6 @@ Sierra bought Dynamix in 1990 and Impressions in 1995,[^ref-37][^ref-49] which b
 - [[1995 - Casino De Luxe|Casino De Luxe]] — Series: Casino Deluxe, Type: Casino / Gambling Simulation
 - [[1995 - Command Aces of the Deep|Command Aces of the Deep]] — Series: Aces, Type: Submarine Simulation
 - [[1995 - Conqueror - A.D. 1086|Conqueror - A.D. 1086]] — Type: Strategy/RPG/Action
-- [[1995 - Fast Attack - High Tech Submarine Warfare|Fast Attack - High Tech Submarine Warfare]] — Type: Simulation
 - [[1995 - Front Page Sports - Football Pro '96|Front Page Sports - Football Pro '96]] — Series: Front Page Sports, Type: Sports Simulation
 - [[1995 - High Seas Trader|High Seas Trader]] — Type: Naval Strategy/Trading Simulation
 - [[1995 - IndyCar Racing II|IndyCar Racing II]] — Series: IndyCar Racing, Type: Racing Simulation
@@ -287,6 +286,7 @@ Sierra bought Dynamix in 1990 and Impressions in 1995,[^ref-37][^ref-49] which b
 - [[1996 - Casino Deluxe 2|Casino Deluxe 2]] — Series: Casino Deluxe, Type: Gambling Simulation
 - [[1996 - CyberGladiators|CyberGladiators]] — Type: Fighting
 - [[1996 - Earthsiege 2|Earthsiege 2]] — Series: Earthsiege, Type: Mech Simulation
+- [[1996 - Fast Attack - High Tech Submarine Warfare|Fast Attack - High Tech Submarine Warfare]] — Type: Simulation
 - [[1996 - Front Page Sports - Baseball Pro '96|Front Page Sports - Baseball Pro '96]] — Series: Front Page Sports, Type: Sports Simulation
 - [[1996 - Front Page Sports - Football Pro '97|Front Page Sports - Football Pro '97]] — Series: Front Page Sports, Type: Sports Simulation
 - [[1996 - Front Page Sports - Trophy Bass 2|Front Page Sports - Trophy Bass 2]] — Series: Front Page Sports, Type: Sports

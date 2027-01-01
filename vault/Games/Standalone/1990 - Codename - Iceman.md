@@ -10,7 +10,7 @@ series: Codename (standalone)
 engine: SCI0
 protagonist: Johnny Westland
 sierra_lineage: Core Sierra
-last_updated: '2026-12-29'
+last_updated: '2027-01-01'
 composer: [Mark Seibert]
 description: 'Codename: ICEMAN is a 1990 naval spy adventure from Sierra On-Line, designed
   by Jim Walls, the former California Highway Patrol officer behind the first three
@@ -19,7 +19,7 @@ tags: [1990s, adventure, codename-standalone, sci, sierra]
 ---
 # Codename: ICEMAN
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -227,7 +227,7 @@ The fan game includes "a bunch of jokes that poke fun at JW's frequently naive a
 - [[1993 - Pepper's Adventures in Time]]
 - [[1993 - Slater & Charlie Go Camping]]
 - [[1994 - Battle Bugs]]
-- [[1995 - Fast Attack - High Tech Submarine Warfare]]
+- [[1996 - Fast Attack - High Tech Submarine Warfare]]
 - [[1995 - Shannara]]
 - [[1995 - The Ruins of Cawdor]]
 - [[1995 - Torin's Passage]]

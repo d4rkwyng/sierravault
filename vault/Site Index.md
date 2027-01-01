@@ -485,7 +485,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1994** — [[1994 - Detroit|Detroit]] — Last Updated: 2026-12-21
 - **1995** — [[1995 - Breach 3|Breach 3]] — Last Updated: 2026-12-05
 - **1995** — [[1995 - Casino De Luxe|Casino De Luxe]] — Last Updated: 2026-12-31
-- **1995** — [[1995 - Conqueror - A.D. 1086|Conqueror: A.D. 1086]] — Last Updated: 2026-12-29
+- **1995** — [[1995 - Conqueror - A.D. 1086|Conqueror: A.D. 1086]] — Last Updated: 2027-01-01
 - **1995** — [[1995 - Powerhouse|PowerHouse]] — Last Updated: 2026-12-29
 - **1996** — [[1996 - Casino Deluxe 2|Casino Deluxe 2]] — Last Updated: 2026-12-29
 - **2002** — [[2002 - Emperor - Rise of the Middle Kingdom|Emperor: Rise of the Middle Kingdom]] — Last Updated: 2026-12-08
@@ -763,17 +763,17 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1986** — [[1986 - Wrath of Denethenor|Wrath of Denethenor]] — Last Updated: 2026-12-28
 - **1987** — [[1987 - 3-D Helicopter Simulator|3-D Helicopter Simulator]] — Last Updated: 2026-12-27
 - **1988** — [[1988 - Silpheed|Silpheed]] — Last Updated: 2026-12-11
-- **1990** — [[1990 - Codename - Iceman|Codename: ICEMAN]] — Last Updated: 2026-12-29
+- **1990** — [[1990 - Codename - Iceman|Codename: ICEMAN]] — Last Updated: 2027-01-01
 - **1990** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] — Last Updated: 2026-12-22
 - **1990** — [[1990 - Zeliard|Zeliard]] — Last Updated: 2026-12-11
 - **1993** — [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas: Frontier Pharmacist]] — Last Updated: 2026-12-11
 - **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Last Updated: 2026-12-07
 - **1993** — [[1993 - Slater & Charlie Go Camping|Slater & Charlie Go Camping: A Talking Book I Can Read]] — Last Updated: 2026-12-31
 - **1994** — [[1994 - Battle Bugs|Battle Bugs]] — Last Updated: 2026-12-28
-- **1995** — [[1995 - Fast Attack - High Tech Submarine Warfare|Fast Attack: High Tech Submarine Warfare]] — Last Updated: 2026-11-12
 - **1995** — [[1995 - Shannara|Shannara]] — Last Updated: 2026-12-11
 - **1995** — [[1995 - The Ruins of Cawdor|The Ruins of Cawdor]] — Last Updated: 2026-12-30
 - **1995** — [[1995 - Torin's Passage|Torin's Passage]] — Last Updated: 2026-12-11
+- **1996** — [[1996 - Fast Attack - High Tech Submarine Warfare|Fast Attack: High Tech Submarine Warfare]] — Last Updated: 2027-01-01
 - **1996** — [[1996 - Lighthouse - The Dark Being|Lighthouse: The Dark Being]] — Last Updated: 2026-12-21
 - **1996** — [[1996 - Stay Tooned!|Stay Tooned!]] — Last Updated: 2026-12-28
 - **1997** — [[1997 - Diablo - Hellfire|Diablo: Hellfire]] — Last Updated: 2026-12-25

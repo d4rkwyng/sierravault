@@ -10,7 +10,7 @@ series: Standalone
 engine: Proprietary (DOS)
 protagonist: Player-created Knight
 sierra_lineage: Sierra Published
-last_updated: '2026-12-29'
+last_updated: '2027-01-01'
 composer: [David Milner]
 description: 'Conqueror: A.D. 1086 is an ambitious hybrid strategy, role-playing,
   and action game released in 1995, developed by Software Sorcery and published by
@@ -19,7 +19,7 @@ tags: [1990s, rpg, sierra, standalone, strategy]
 ---
 # Conqueror: A.D. 1086
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -109,7 +109,7 @@ One GameFAQs guide author wrote that "Despite the various flaws of the game, it 
 
 ### Origins
 
-Conqueror: A.D. 1086 started life as a Time Warner title. *Computer Game Review* (March 1995) reported from Winter CES that Time Warner's affiliate Software Sorcery had announced two games, the submarine simulation *Fast Attack* and *Conqueror*, which "takes place in medieval England, with players trying to bring their fiefdom to heights of glory"[^ref-35]. *Computer Gaming World*'s February 1995 issue (#127) ran a sneak preview of it as "Time-Warner's new strategy game"[^ref-24]. MobyGames' credits still list the voice cast under Time Warner Interactive and thank "the TWI Marketing Department"[^ref-27]. By its release the game was published by Sierra On-Line, with *Hyper* describing developer Software Sorcery as "one of Sierra's new strategy recruits"[^ref-26]. A disc-magazine review in *Interactive Entertainment* also says it "was originally scheduled to be released by Time Warner Interactive", and blamed "the disrupted development pipeline" for a poor manual, crashes and disjointed play[^ref-38]. The reviewer still called it "a beautiful game"[^ref-38]. James R. Jones III and his wife founded Software Sorcery in 1989, according to an Italian magazine profile, which names *Sea Rogue* as its first game[^ref-39]. The studio had earlier self-published the World War I naval game *Jutland* (1993)[^ref-29], and also made [[1995 - Fast Attack - High Tech Submarine Warfare|Fast Attack]] for Sierra[^ref-6].
+Conqueror: A.D. 1086 started life as a Time Warner title. *Computer Game Review* (March 1995) reported from Winter CES that Time Warner's affiliate Software Sorcery had announced two games, the submarine simulation *Fast Attack* and *Conqueror*, which "takes place in medieval England, with players trying to bring their fiefdom to heights of glory"[^ref-35]. *Computer Gaming World*'s February 1995 issue (#127) ran a sneak preview of it as "Time-Warner's new strategy game"[^ref-24]. MobyGames' credits still list the voice cast under Time Warner Interactive and thank "the TWI Marketing Department"[^ref-27]. By its release the game was published by Sierra On-Line, with *Hyper* describing developer Software Sorcery as "one of Sierra's new strategy recruits"[^ref-26]. A disc-magazine review in *Interactive Entertainment* also says it "was originally scheduled to be released by Time Warner Interactive", and blamed "the disrupted development pipeline" for a poor manual, crashes and disjointed play[^ref-38]. The reviewer still called it "a beautiful game"[^ref-38]. James R. Jones III and his wife founded Software Sorcery in 1989, according to an Italian magazine profile, which names *Sea Rogue* as its first game[^ref-39]. The studio had earlier self-published the World War I naval game *Jutland* (1993)[^ref-29], and also made [[1996 - Fast Attack - High Tech Submarine Warfare|Fast Attack]] for Sierra[^ref-6].
 
 ### Production
 
@@ -237,7 +237,7 @@ A fan-written guide was on GameFAQs by 2015 (version 2.00, updated 29 April 2015
 - [[1995 - Casino De Luxe|← Previous: Casino De Luxe]]
 - [[1995 - Powerhouse|→ Next: Powerhouse]]
 
-- [[1995 - Fast Attack - High Tech Submarine Warfare]]
+- [[1996 - Fast Attack - High Tech Submarine Warfare]]
 - [[1991 - Cohort Fighting for Rome]]
 - [[1992 - Air Bucks]]
 - [[1993 - Cohort II - Fighting for Rome]]
