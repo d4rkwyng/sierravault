@@ -10,116 +10,101 @@ series: Metaltech
 engine: 3Space
 protagonist: Player-created HERC pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-05'
-description: 'Metaltech: Battledrome is a mecha-style combat simulation game developed
-  by Dynamix and published by Sierra On-Line in 1994 for DOS, built around one-on-one
-  HERC arena duels over modem or network.'
+last_updated: '2027-01-01'
+description: 'Metaltech: Battledrome is a 1994 DOS game by Dynamix and Sierra On-Line, in which
+  giant robots called HERCs duel one-on-one in an arena, over modem or network.'
 tags: [1990s, dynamix, metaltech, sierra, simulation]
 ---
 # Metaltech: Battledrome
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-Metaltech: Battledrome is a mecha-style combat simulation game developed by [[Dynamix]] and published by [[Sierra On-Line]] in 1994 for DOS[^ref-1]. The game puts players in command of giant robotic fighting machines known as Herculeans, or "HERCs" for short, engaging in gladiatorial one-on-one arena combat for power, pride, and money[^ref-2]. The Collection Chamber calls it "an early online battle arena"—while conceding "it's not the first of its type"—and credits it as "the precursor to Activision's NetMech"[^ref-3].
+Metaltech: Battledrome is a robot-dueling game for DOS, developed by [[Dynamix]] and published by [[Sierra On-Line]] in 1994[^ref-1][^ref-21]. Players buy and arm giant machines called HERCs, then fight one-on-one in an arena for prize money and a place on a ladder of pilots[^ref-26][^ref-31]. Opponents can be computer pilots or another person on a modem, serial cable or network[^ref-26][^ref-34].
 
-The game was released as a companion title to [[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]]; Wikipedia says the two share roughly the same gaming mechanics and strategy, though Battledrome "takes place in a completely different setting"[^ref-4], while MobyGames groups the two in its "Metaltech / Tribes universe"[^ref-1]. Computer Gaming World's reviewer wished for "a single Metaltech product sporting the graphics, realism and campaign options of Earthsiege, combined with the multi-player options and directness of Battledrome"[^ref-26]. Where the Collection Chamber says it drops the career modes of the previous game[^ref-3], MobyGames says Battledrome was meant from the outset as a two-player head-to-head game, playable over a network or modem[^ref-1]. MobyGames notes that it "was apparently never designed to satisfy single-player urges"[^ref-1], and Computer Gaming World's verdict box listed "a weak single player mode" among its cons[^ref-26].
+It followed [[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]] by only weeks[^ref-35][^ref-30]. The two share a fictional world and an engine, but Battledrome drops Earthsiege's war and missions in favor of sport[^ref-33][^ref-34].
 
-The Dynamix Wiki files the game under its "3Space Games" category[^ref-17], and a retail listing advertises "3Space animation"[^ref-8]. The game offered fully three-dimensional graphics with textured in-game items and rudimentary physics[^ref-17]. Players could customize their cockpit displays, deploy controllable remote camera probes, and choose from ten customizable HERC chassis equipped with a broad weapons arsenal[^ref-8]. The game's marketing emphasized its intense robotic combat with the tagline "Thundering robotic combat for those who have the guts!"[^ref-9]
-
-MobyGames dates the original US release to 1994, with US, UK and French CD-ROM releases in 1995[^ref-21]. Some databases give 1995 instead: Metacritic lists "Released On: Apr 30, 1995"[^ref-9], and OldGames.sk dates the game 1995[^ref-5]. Computer Gaming World reviewed it in February 1995[^ref-26].
+Reviews ranged from 84 in Computer Game Review[^ref-30] to 20% in France's Joystick[^ref-38]. Most critics agreed that it was dull alone and better with a friend[^ref-26][^ref-31][^ref-34].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]], Inc.[^ref-1]
 > **Designer:** [[David Selle]], Tim Gift[^ref-4]
 > **Publisher:** [[Sierra On-Line]], Inc.[^ref-1]
-> **Engine:** 3Space[^ref-17][^ref-8]
+> **Engine:** 3Space[^ref-17]
 > **Platforms:** DOS[^ref-1]
-> **Release Year:** 1994
+> **Release Year:** 1994[^ref-21]
 > **Series:** Metaltech
 > **Protagonist:** Player-created HERC pilot
 > **Sierra Lineage:** Sierra Label (Dynamix)
 
 ## Story Summary
 
-Metaltech: Battledrome is set within the broader Metaltech universe, which shares similarities with the BattleTech franchise in its depiction of giant robot combat[^ref-10]. The game presents a future where massive Herculean fighting machines compete in sanctioned gladiatorial combat within the "Battledrome Robotic Combat Network"[^ref-11]. The Collection Chamber describes it as removing "the career modes and strategic elements of the previous game" to focus on multiplayer[^ref-3].
-
-Players enter this world of "virtual carnage and real adrenaline" as aspiring HERC pilots seeking to climb the ranks of the Battledrome circuit[^ref-11]. The goal is straightforward yet compelling: fight your way to the top of the rankings, where "only one fighter can be ranked #1"[^ref-9]. Victory brings not only glory but also substantial financial rewards, as players can bet in-game prize money—or even wager their own HERC—on the outcome of battles[^ref-2].
-
-The game's own description sets out the goal as "pure, sweet victory," reducing your opponent "to a quivering mass of broken neural connections, while your Herculan fighting machine stands triumphant above the wreckage, glowing in the data-streams of cyberspace"[^ref-11].
-
-The Metaltech series would later expand into the Earthsiege, Cyberstorm, and eventually the Tribes game series, establishing a connected universe of futuristic warfare[^ref-10].
+The war against the machine Cybrids is over, and humanity has hundreds of HERCs left standing idle[^ref-34]. They find a new use on television, in a gladiatorial contest called the Battledrome Robotic Combat Network[^ref-34]. The player starts at the bottom as a cadet with a little money and tries to become its top pilot[^ref-26][^ref-31].
 
 ## Gameplay
 
 ### Interface and Controls
 
-Metaltech: Battledrome utilizes a first-person perspective that places players directly inside the cockpit of their HERC[^ref-12]. The game features a customizable cockpit display that allows pilots to arrange their instrumentation according to personal preference[^ref-8]. One notable feature is the controllable remote camera probes[^ref-8]; Computer Gaming World describes the probe as "essentially a piloted camera that allows you to see different parts of the arena, usually used as recon vessels," while a computer-controlled referee hovers above the arena, making sure both players "follow the rules and don't use any illegal weapons or run out of bounds"[^ref-26].
+The fights are seen from the cockpit, with outside views also available[^ref-30][^ref-33]. Gauges around the edge of the screen show speed, heading and shield strength[^ref-26]. Three keys shift power between engines, shields and weapons[^ref-36].
 
-The control scheme supports multiple input devices including keyboard, mouse, analog joystick, and Thrustmaster flight control systems (FCS and/or WCS)[^ref-13]. Computer Gaming World's reviewer found "the controls to be a bit unwieldy—a problem shared with Earthsiege—especially when playing with the keyboard," adding that "the ultimate control experience can only be had using a Thrustmaster joystick and throttle control"[^ref-26]. Computer and Video Games was kinder: "while it all looks very complex in the instruction manual, getting the hang of the game isn't all that hard"[^ref-28]. Looking back, The Collection Chamber also judged "the complex controls that seem to come with every mid-nineties mech title" to be "counter-intuitive to the twitch-based gameplay that this genre demands"[^ref-3].
+Players can also launch probes, which are flying cameras for finding the opponent[^ref-26][^ref-32]. A hovering robot referee punishes pilots who leave the arena or use a banned weapon[^ref-26][^ref-36].
+
+Critics found the robots hard to handle. Computer Gaming World thought the controls "a bit unwieldy", above all on the keyboard, and recommended a Thrustmaster joystick and throttle[^ref-26].
 
 ### Structure and Progression
 
-The game offers multiple modes of engagement designed to accommodate both quick battles and extended play:
+There are ten HERCs, from light and fast to heavy and heavily armed[^ref-30][^ref-32]. A new pilot can use only the lightest, such as the Stryder[^ref-26]. The ladder has ten tiers and five ranks, and pilots may challenge only others in their own tier[^ref-26][^ref-31].
 
-- **Instant Action Mode:** Allows players to immediately jump into combat against computer-controlled opponents without the management elements[^ref-14]
-- **Ongoing Play:** Players enter an alias and fight multiple matches, betting money on each one[^ref-14]; winning matches advances them through the ranking system[^ref-26], and they purchase and upgrade equipment between fights[^ref-4]
-- **Multiplayer Mode:** Head-to-head combat via modem or local area network. DOSGames lists "Up to 2 players"[^ref-14]; Computer Gaming World explains that "only two players can compete in each match," but the network mode supports several matches at once, so "if you have six players attached to the network, three sets of head-to-head games could be played"[^ref-26]
+Before each match, the two sides negotiate. They settle the wager, the permitted weapons, the size and lighting of the arena, the number of obstacles and laser turrets, and how much damage ends the fight[^ref-26][^ref-33]. Winnings pay for repairs, better weapons and stronger HERCs[^ref-33].
 
-Computer Gaming World describes the flow: players log in and create a pilot, then choose local play (versus the computer) or remote play, and pick opponents from a challenge board that lists the available players, with the best at the top[^ref-26]. Once a challenge is accepted, a negotiation window lets the two sides agree on a monetary wager, restrict each other's weapons, set the layout of the arena, and end the match at a chosen damage level[^ref-26]. Free Game Empire's description says players can challenge up to 50 computer-controlled opponents or human opponents over a modem or network[^ref-11]. Computer and Video Games adds that the network mode allows a face-to-face match against a human challenger "from any part of the world" and "even has facilities to establish globe-spanning tournaments, with each player ranked or relegated as appropriate"; players can send messages to one another, and "it's possible to check the past form of any challenger before you accept their gauntlet"[^ref-28].
-
-A unique progression mechanic ties success to advancement: winning fights improves a player's ranking and unlocks access to heavier and more powerful HERC chassis[^ref-16]. Computer Gaming World compares the hierarchy to "the system used to rank professional boxers": "There are ten tiers in the ranking system, plus five ranks." At the first rank, cadet, a pilot can buy and use only the lightest HERCs, such as the Stryder, and the game begins with a single Stryder[^ref-26]. The risk-reward system allows pilots to bet substantial sums, with the possibility of even wagering their own mech on the outcome of particularly high-stakes matches[^ref-2].
+There are 50 computer opponents[^ref-35]. An instant action mode skips the money and the ladder[^ref-14]. Only two people can take part in one match, though a network can carry several matches at once[^ref-26].
 
 ### Puzzles and Mechanics
 
-Rather than traditional puzzles, Battledrome focuses on tactical combat mechanics and resource management. Each player can "redistribute priority between engine, shield and weapons"[^ref-16].
+Weapons include lasers, blasters, plasma guns, autocannons, missiles and mines[^ref-33][^ref-37]. Electronic Entertainment advised aiming at the legs, which are less well armored than the body[^ref-31].
 
-The equipment system requires players to purchase various components including HERC chassis, generators, shields, servos, and weapons[^ref-4]. The ten customizable HERC chassis each offer different characteristics, and the broad weapons arsenal allows for diverse combat styles[^ref-8]. Wikipedia notes that energy distribution, weapon limitations, the terms agreed in negotiation, HERC chassis qualities and arena hazards combine to allow tactics such as hit-and-run, direct assault and outsmarting an opponent by weapon range[^ref-4].
+Negotiation has a loophole. Two of Computer Game Review's critics reported that computer pilots would agree to enter the arena unarmed[^ref-30].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Metaltech: Battledrome received mixed reviews upon release, with critics generally praising its multiplayer play while criticizing its single-player limitations. Computer Gaming World reviewed it in its February 1995 issue (#127, p. 112), in a piece by Jeff James; the "Editors Speak" box on p. 116 rated it three out of five stars[^ref-26], the score the Dynamix Wiki also records[^ref-17]. James judged Earthsiege the more visually attractive of the two Metaltech games but felt Battledrome's modem and network play put it ahead, and the review's verdict box summed up its cons as "Awkward controls and a weak single player mode"[^ref-26].
+Computer Gaming World's Jeff James called it "an average game" for one player but said that on a network with friends it "quickly becomes an addiction". James regretted "Dynamix's decision to split Metaltech into two seperate [sic] games"[^ref-26]. Britain's Computer and Video Games was the warmest: "Battledrome is a superb product, but only if you've got the kit"[^ref-28].
 
-Computer and Video Games was more enthusiastic. Its review in issue #161 (April 1995, p. 65), by Rad Automatic, listed the game at £44.99 and noted "CD-ROM version planned". It scored the game 86 percent overall, with 88 for graphics, 86 for sound, 90 for playability and 83 for value[^ref-28]. The verdict opened by warning that "you need a very hi-spec PC to run it properly" and closed with a significant caveat: without a modem, "one-on-one combat against faceless computer opponents loses its appeal quite rapidly, no matter how well it's dressed. Battledrome is a superb product, but only if you've got the kit"[^ref-28]. This observation highlighted the game's fundamental design philosophy—it was built for multiplayer, and those without network or modem access would find the experience diminished.
+Electronic Entertainment pointed out that Doom had offered four-player network games more than a year earlier. Its verdict was that "Battledrome is a solid concept, but it simply isn't complete"[^ref-31]. PC Games in Britain liked the robots but called the arenas "incredibly dull"[^ref-34].
 
-DOSGames.com rated the demo 4 out of 5, saying it "will be of interest to mech fans," though its reviewer added, "Personally I don't enjoy this kind of deathmatch game"[^ref-14]. Abandonware DOS similarly rated it 4.08 out of 5.00 (12 votes)[^ref-18]. OldGames.sk shows an 85% score of its own alongside a 69% average from 17 user votes[^ref-5]. MobyGames' description calls the two-player aspect "ahead of its time as a predecessor to NetMech" while noting the game "was apparently never designed to satisfy single-player urges"[^ref-1].
+German critics made the same complaint about the mostly black backgrounds[^ref-35][^ref-36][^ref-39]. Power Play's reviewer warmed to the game after several hours and thought its music the best heard on a PC for a long time[^ref-33]. Joystick, reviewing a beta version, suggested that the most interesting option was "exit to dos"[^ref-38].
+
+| Publication | Score | Notes |
+|-------------|-------|-------|
+| Electronic Games | A- | April 1995, p. 92, Bill Kunkel[^ref-40] |
+| Computer and Video Games (UK) | 86% | April 1995, p. 65, Rad Automatic[^ref-28] |
+| Computer Game Review | 84 | February 1995, p. 58; average of 87, 82 and 83[^ref-30] |
+| PC Games (UK) | 73% | Issue 9, p. 62, Dean Evans[^ref-34] |
+| Pelit (Finland) | 70 | March 1995, p. 35[^ref-37] |
+| PC Joker (Germany) | 63% | February 1995, p. 76[^ref-35] |
+| Power Play (Germany) | 62% | January 1995, p. 46[^ref-33] |
+| Play Time (Germany) | 61% | January 1995, p. 43; rating for fun[^ref-39] |
+| Computer Gaming World | 3/5 | February 1995, pp. 112-116, Jeff James[^ref-26] |
+| PC Player (Germany) | 51 | February 1995, p. 70, Florian Stangl[^ref-36] |
+| Electronic Entertainment | 2/5 for game play | April 1995, p. 74, Vox Day; no overall score[^ref-31] |
+| Joystick (France) | 20% | December 1994, p. 154; beta version[^ref-38] |
+| MobyGames | 6.8/10 | Moby Score; critics average 63% from 15 ratings (January 2027)[^ref-1] |
 
 ### Modern Assessment
 
-In retrospective assessments, The Collection Chamber characterized it as "an early online battle arena," adding that "it's not the first of its type nor is it the best, but it is important in the history of online gaming"[^ref-3]. Fan communities have expressed strong nostalgia, with one GOG wishlist commenter writing "This game was WAY ahead of it's time in terms of design, fun, and playability"[^ref-15].
-
-A 2012 thread on the Starsiege community forums calls it "one of those awesome LAN games that shouldn't just be left to hide on a shelf"[^ref-19]. MyAbandonware users rate it 4.71 out of 5 (14 votes)[^ref-12].
-
-**Aggregate Scores:**
-- **MobyGames:** Critics average 62% (14 ratings); Players 4.6/5 (7 ratings), April 2026[^ref-1]
-- **OldGames.sk:** 85% (the site's own score); user average 69% (17 votes)[^ref-5]
-- **DOSGames.com:** 4/5[^ref-14]
-- **Abandonware DOS:** 4.08/5.00 (12 votes)[^ref-18]
-- **MyAbandonware:** 4.71/5 (14 votes)[^ref-12]
-- **Free Game Empire:** 4/5 (3 user ratings)[^ref-11]
+The Collection Chamber calls it "an early online battle arena", adding that "it's not the first of its type nor is it the best, but it is important in the history of online gaming"[^ref-3]. MobyGames' description considers its two-player side "ahead of its time as a predecessor to NetMech"[^ref-1].
 
 ## Development
 
 ### Origins
 
-Metaltech: Battledrome was developed by Dynamix. The company, originally founded as the Software Entertainment Company by Jeff Tunnell and Damon Slye (graduates from the University of Oregon), was located in Eugene, Oregon[^ref-11]. Free Game Empire's company note says the games "weren't making enough money to keep Dynamix going," and that the company was sold to Sierra On-Line in August 1990[^ref-11].
-
-Wikipedia describes the game as published alongside its companion game Earthsiege, with roughly the same gaming mechanics and strategy[^ref-4]. MobyGames says Battledrome "was meant from the outset as a two-player head-to-head game"[^ref-1], and the Collection Chamber says it removes the career modes and strategic elements of the previous game to focus on multi-player "and the recent upsurge in popularity of this new-fangled technology known as The Internet"[^ref-3].
-
-The design centered on gladiatorial mech combat; the Sierra Fandom wiki notes the game's "similarities to the BattleTech universe and games"[^ref-10]. Computer Gaming World's reviewer questioned the split itself, regretting "Dynamix's decision to split Metaltech into two seperate [sic] games"[^ref-26].
-
-Sources differ on series order: the Sierra Wiki names Metaltech: Battledrome as the first game in the MetalTech series, released within 1994[^ref-10], while the Collection Chamber says it removes "the career modes and strategic elements of the previous game" and was released "in the same year as EarthSiege"[^ref-3]. See [[1994 - Metaltech - Earthsiege]] for the companion title.
+Battledrome was announced first. In Sierra's Spring 1994 magazine, designer [[David Selle]] called it "the first game in the Metaltech product line" and named Earthsiege as the next[^ref-32]. Another article in the same issue expected it in April and said it would be put on [[Sierra Network Series|The ImagiNation Network]] if it sold well[^ref-32]. A Sega version was also in the works[^ref-32]. Neither is known to have been released.
 
 ### Production
 
-Development was led by designers David Selle and Tim Gift, with Tim Gift also serving as lead programmer[^ref-17][^ref-29]. [[Mark Crowe]] served as producer and art director[^ref-17][^ref-1]. The writing team included Neal Hallford, David Selle, Gregory Rucka, and Kurt Weber, who crafted the game's universe and flavor text[^ref-17].
-
-The Dynamix Wiki lists Battledrome among its 3Space games[^ref-17] and a retail listing advertises "3Space animation"[^ref-8]; the game has fully three-dimensional graphics, textured in-game items and rudimentary physics[^ref-17]. Sierra Chest's engine index, by contrast, lists it among the unknown or unnamed engines[^ref-27]. Christopher Stevens and Timothy Steven Clarke are credited with the original music[^ref-1]; the Mirsoft Game Music Base lists 17 MIDI tunes from the game[^ref-20].
-
-One cause for criticism was the game's high hardware requirements for typical PCs of the time[^ref-17]; Computer and Video Games said "you need a very hi-spec PC to run it properly"[^ref-28], though MobyGames notes it "would run respectably on a 486-33"[^ref-1].
+[[Mark Crowe]], co-creator of *Space Quest*, was the producer and art director[^ref-17][^ref-1].
 
 **Development Credits:**[^ref-17][^ref-29]
 - **Producer:** [[Mark Crowe]]
@@ -129,111 +114,37 @@ One cause for criticism was the game's high hardware requirements for typical PC
 - **Additional Programming:** Nels Bruckner, James Domico, Miles Smith
 - **3D Simulation Artist:** Damon Mitchell
 - **Additional Art:** Mark Peasley
-- **Art Direction:** Mark Crowe[^ref-1]
-- **Box Design:** Mark Crowe
-- **3D Cover Art:** Bruce Powell
 - **Audio Director:** Jan Paul Moorhead
 - **Composers:** Christopher Stevens, Timothy Steven Clarke
-- **Sound FX:** Ken Rogers
+- **Sound Effects:** Ken Rogers
 - **Writers:** [[Neal Hallford]], David Selle, Gregory Rucka, Kurt Weber
-- **Voice Talent Coordinator:** Sher Alltucker
-- **Voice Actors:** Ed Raggozino, Sher Alltucker
-- **QA Manager:** David Steele
-- **Lead Tester:** John Wolf
-- **Testers:** Gerald Azenaro, Daniel Hinds, James Domico, Christopher K. Singleton
-- **Additional Testing:** Jan Carpenter
-- **Manual Design:** Cameron Mitchell
-- **Manual Layout:** Cameron Mitchell, Sue Roberts
-- **Publications Manager:** Kevin Lamb
-
-### Voice Cast
-
-DOSGames.com notes the game includes "voices for various aspects of the game"[^ref-14]; MobyGames credits Ed Raggozino and Sher Alltucker as voice talent[^ref-1], and the Dynamix Wiki also lists Sher Alltucker as voice talent coordinator[^ref-17].
-
-**Principal Cast:**[^ref-1]
-
-| Actor | Characters |
-|-------|------------|
-| Ed Raggozino | Various |
-| Sher Alltucker | Various |
+- **Voices:** Ed Raggozino, Sher Alltucker
 
 ### Technical Achievements
 
-Battledrome's engine featured textured in-game items and rudimentary physics[^ref-17]. Vital HERC information such as speed, heading and shield strength is displayed HUD-fashion around the edges of the viewscreen[^ref-26].
+PC Games in Britain reported that Battledrome used "the same, impressive 3D engine as its sister game EarthSiege"[^ref-34]. Electronic Entertainment supposed that the arenas were kept plain so that the game would run fast enough on slower machines[^ref-31].
 
-The game supported both modem and IPX network play[^ref-13]. The Collection Chamber notes that its LAN and modem modes were "two-player only experiences due to the limited technology of the time," that it "performed quite well with a modest connection," and that it became "the precursor to Activision's NetMech"[^ref-3].
-
-MobyGames credits the sound engine to Human Machine Interfaces, Inc.[^ref-21], with support for General MIDI, Pro Audio Spectrum, Roland RAP-10, and Sound Blaster devices[^ref-13]. On the Mirsoft Game Music Base, ripper "Locutus" wrote that "Battledrome used to play the MIDIs at half the speed, so I slowed 'em down for you" when converting the tunes to standard MIDI files[^ref-20].
-
-### Technical Specifications
-
-**DOS Version:**[^ref-13]
-- **Minimum CPU:** Intel i386 DX (runs "respectably" on a 486-33[^ref-1])
-- **Operating System:** PC/MS-DOS 5.0
-- **Minimum RAM:** 4 MB
-- **Resolution:** 320×200 VGA[^ref-14]
-- **Sound Support:** General MIDI, Pro Audio Spectrum, Roland RAP-10, Sound Blaster
-- **Input Devices:** Keyboard, Mouse, Analog Joystick, Thrustmaster FCS/WCS
-- **Media:** 3.5" Floppy Disk, CD-ROM[^ref-1]
-
-**Multiplayer Specifications:**[^ref-13]
-- **Connection Methods:** IPX Network, Modem
-- **Players:** 2 per match[^ref-14][^ref-26]; CGW's spec box lists "1-4 (modem and network)," and a network can host several head-to-head matches at once[^ref-26]
-- **Game Modes:** Free-for-all / One-on-one (VS)
-
-**Content Ratings:**[^ref-13]
-- **ESRB:** Kids to Adults (Animated Violence)
-- **USK:** 16
-- **ACB:** G
-- **ELSPA:** 11+
+**System Requirements:** a 33 MHz 386, 4 MB of memory, VGA graphics and DOS 5.0[^ref-31][^ref-30]. PC Player recommended a 50 MHz 486 with 8 MB[^ref-36].
 
 ### Version History
 
-| Version | Date | Platform | Region | Notes |
-|---------|------|----------|--------|-------|
-| Original | 1994 | DOS | United States | Initial release[^ref-21] |
-| CD-ROM | 1995 | DOS | United States | CD-ROM release[^ref-21] |
-| CD-ROM | 1995 | DOS | United Kingdom | CD-ROM release[^ref-21] |
-| CD-ROM | 1995 | DOS | France | CD-ROM release, distributed by Coktel Vision[^ref-21] |
+| Version | Date | Notes |
+|---------|------|-------|
+| Floppy disk | By early 1995 | MobyGames dates the US release to 1994;[^ref-21] reviewed in January and February 1995[^ref-33][^ref-30] |
+| Demo | 1995 | Instant action against the computer only[^ref-14][^ref-2] |
+| CD-ROM | 1995 | US, UK and France; Coktel Vision distributed it in France[^ref-21] |
 
-The game was also released as a demo version that allowed players to "battle your mech one-on-one against another mech" in Instant Action mode against computer opponents[^ref-14].
-
-### Technical Issues
-
-The high hardware requirements drew criticism at the time of release[^ref-17]; C&VG's verdict began by noting that "you need a very hi-spec PC to run it properly"[^ref-28]. Modern players need DOSBox emulation to run the game on current operating systems[^ref-19]. A 2012 Starsiege forum thread gives detailed instructions for running Battledrome on modern systems, including LAN play via LogMeIn Hamachi[^ref-19].
-
-### Easter Eggs and Trivia
-
-- **Warlord Cheat:** Using an asterisk (*) as the first letter in the player's name grants the "Warlord" rank and extra starting cash, effectively providing a significant advantage at the beginning of the game[^ref-15][^ref-22]
-- **Half-Speed Music:** The ripper who converted the soundtrack to standard MIDI files reports that the game's MIDIs played at half speed, and slowed his conversions to correct it[^ref-20]
-- **BattleTech Similarities:** The Sierra Fandom wiki describes it as a "giant robot combat game with similarities to the BattleTech universe and games"[^ref-10]
-- **Alternative Title:** The full title was "Metaltech: Battledrome - Robotic Combat Network," reflecting its focus on networked competition[^ref-17]
+Metacritic's date of April 30, 1995 is too late, since magazines had already reviewed the game by then[^ref-9][^ref-26].
 
 ## Legacy
 
-### Collections
+Sierra encouraged owners to find opponents through a modem-gaming forum on CompuServe[^ref-41]. By autumn 1995 it was including Battledrome "absolutely free" with Earthsiege[^ref-42].
 
-The game has been preserved through various abandonware archives and retro gaming communities. It is available through the Internet Archive[^ref-23], MyAbandonware[^ref-12], and other preservation sites. The game remains on community wishlists for digital distribution platforms like GOG[^ref-15], though it has not yet received an official re-release.
+The Metaltech line continued with [[1996 - Earthsiege 2|Earthsiege 2]], the [[1996 - MissionForce - Cyberstorm|Cyberstorm]] games and [[1999 - Starsiege|Starsiege]], and led to the Tribes series[^ref-10].
 
-### Fan Projects
+### Running It Today
 
-On the Starsiege community forums, a July 2012 thread gives a detailed guide for running Battledrome on modern systems with LAN multiplayer support[^ref-19]. Its author, forum member "mairujyat," compiled instructions for network play using DOSBox and Hamachi[^ref-19].
-
-The game's MIDI soundtrack was extracted and converted to standard format by community member "Locutus," who noted "I sort of liked some of the music from this old DOS game, so I converted the MIDI tunes from Battledrome to the widely known MIDI format"[^ref-20].
-
-### Series Context
-
-Metaltech: Battledrome represents an early entry in what would become an extensive game universe. The Metaltech series spawned the Earthsiege games, which in turn led to Cyberstorm and eventually the Tribes series[^ref-10]. While Battledrome focused on arena dueling, it shared roughly the same gaming mechanics and strategy with its companion title Earthsiege[^ref-4].
-
-MobyGames places the game in its "Metaltech / Tribes universe" group[^ref-1]. 
-
-### Critical Perspective
-
-Metaltech: Battledrome prioritized networked head-to-head competition over single-player content[^ref-3][^ref-26]. MobyGames calls its two-player aspect "ahead of its time as a predecessor to NetMech"[^ref-1], while the Collection Chamber notes the LAN and modem modes were "two-player only experiences due to the limited technology of the time"[^ref-3].
-
-The game's critical reception reflected this tension. Computer Gaming World called it "an average game" in single-player mode, but said that on a network with friends it "quickly becomes an addiction"[^ref-26]. Computer and Video Games called it "a superb product, but only if you've got the kit"[^ref-28].
-
-From a modern perspective, The Collection Chamber places it in the history of online gaming as "an early online battle arena," though "not the first of its type"[^ref-3]. The broader Metaltech universe it belongs to later led to the Earthsiege, Cyberstorm and Tribes games[^ref-10].
+The game runs in DOSBox, and a 2012 guide on the Starsiege forums explains how to play it over a network[^ref-19]. Typing an asterisk as the first letter of the pilot's name gives the rank of Warlord and extra money[^ref-22].
 
 ## Downloads
 
@@ -272,25 +183,30 @@ From a modern perspective, The Collection Chamber places it in the history of on
 [^ref-2]: [Internet Archive – Battledrome Demo](https://archive.org/details/bdrome) – game description, betting mechanics, release year
 [^ref-3]: [Collection Chamber – Metaltech: Battledrome](https://collectionchamber.blogspot.com/p/metaltech-battledrome.html) – "early online battle arena", two-player LAN/modem, "precursor to Activision's NetMech", control criticism
 [^ref-4]: [Wikipedia – Metaltech: Battledrome](https://en.wikipedia.org/wiki/Metaltech:_Battledrome) – designers, Earthsiege companion status, equipment purchase mechanics
-[^ref-5]: [OldGames.sk – Metaltech: Battledrome](https://www.oldgames.sk/en/game/metaltech-battledrome/) – 85% OldGames score (user average 69%, 17 votes; page dates the game 1995)
-[^ref-8]: [Amazon – Metaltech Battledrome](https://www.amazon.com/Metaltech-Battledrome-PC/dp/B000S8E8EI) – 3Space engine, customizable features, HERC chassis count, weapons arsenal
 [^ref-9]: [Metacritic – Metaltech: Battledrome](https://www.metacritic.com/game/metaltech-battledrome/) – marketing tagline, ranking competition; "Released On: Apr 30, 1995"
 [^ref-10]: [Sierra Fandom Wiki – Dynamix](https://sierra.fandom.com/wiki/Dynamix) – BattleTech similarities, series evolution to Tribes; "the first game in the new MetalTech series"
-[^ref-11]: [Free Game Empire – Metaltech Battledrome](https://www.freegameempire.com/games/Metaltech-Battledrome) – Battledrome Robotic Combat Network description, game atmosphere, Dynamix company history; 4/5 stars from 3 ratings
 [^ref-12]: [MyAbandonware – Metaltech: Battledrome](https://www.myabandonware.com/game/metaltech-battledrome-2wd) – first-person perspective, user rating (4.71/5, 14 votes, October 29, 2026), regional release dates
-[^ref-13]: [MobyGames – Technical Specs](https://www.mobygames.com/game/1401/metaltech-battledrome/specs/dos/) – minimum system requirements, input devices, sound devices, multiplayer options (IPX, modem), content ratings
 [^ref-14]: [DOSGames.com – Metaltech: Battledrome](https://dosgames.com/game/metaltech-battledrome/) – 4/5 demo review, "Up to 2 players", resolution, voices, Instant Action mode
-[^ref-15]: [GOG Wishlist – Metaltech: Battledrome](https://www.gog.com/wishlist/games/metaltech_battledrome) – user comments: negotiation mechanics, Warlord name trick, "WAY ahead of it's time"
 [^ref-16]: [ClassicReload – Metaltech: Battledrome](https://classicreload.com/metaltech-battledrome.html) – energy distribution mechanic, ranking progression
 [^ref-17]: [Dynamix Fandom Wiki – Metaltech: Battledrome](https://dynamix.fandom.com/wiki/Metaltech:_Battledrome) – credits, 3D graphics, rudimentary physics, "3Space Games" category, CGW 3/5 score, hardware-requirement criticism
-[^ref-18]: [Abandonware DOS – Metaltech: Battledrome](https://www.abandonwaredos.com/abandonware-game.php?abandonware=Metaltech:+Battledrome&gid=3323) – rating, designers, game modes
 [^ref-19]: [Starsiege Forums – LAN Instructions](https://starsiege1.proboards.com/thread/791/metaltech-battledrome-plus-lan-instructions) – modern DOSBox + Hamachi LAN play instructions
-[^ref-20]: [Mirsoft Game Music Base](http://www.mirsoft.info/gmb/music_info.php?id_ele=MjEzNA%3D%3D) ([archived May 2024](https://web.archive.org/web/20240510022205/http://www.mirsoft.info/gmb/music_info.php?id_ele=MjEzNA==)) – 17 tunes; ripper Locutus: "Battledrome used to play the MIDIs at half the speed, so I slowed 'em down for you"
 [^ref-21]: [MobyGames – Release Information](https://www.mobygames.com/game/1401/metaltech-battledrome/releases/dos/) – US 1994 release; US/UK/France 1995 CD-ROM releases; Coktel Vision (France); HMI sound engine
 [^ref-22]: [IGN – PC Cheats](https://www.ign.com/wikis/pc-cheats/Metaltech:_Battledrome_Cheats) – asterisk name cheat
 [^ref-23]: [Internet Archive – DOS Version](https://archive.org/details/msdos_Metaltech_Battledrome_1994) – preservation
 [^ref-25]: [DOS Games Archive – Demo Download](https://www.dosgamesarchive.com/download/metaltech-battledrome) – demo details, executable information
 [^ref-26]: [Computer Gaming World #127 (February 1995) – Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_127) – Jeff James, "Battling For Bucks In Dynamix' Multiplayer METALTECH: BATTLEDROME", pp. 112–116: log-in, local vs. remote play, challenge board, negotiation window, rank ladder ("ten tiers in the ranking system, plus five ranks"; first rank limited to the lightest HERCs, such as the Stryder), HUD layout, probe and referee description, "campaign options" remark, spec box ("# of Players: 1-4 (modem and network)"), two players per match with multiple matches per network, controls "a bit unwieldy", "Editors Speak" box (3/5 stars, pros/cons); separate network-games table in the same issue lists Battledrome as 1–2 players, IPX
-[^ref-27]: [Sierra Chest – Engine: Unknown/unnamed (archived May 2019)](https://web.archive.org/web/20190512153148/http://sierrachest.com/index.php?a=engines&id=15) – lists "Metaltech: Battledrome" among games with an unknown or unnamed engine
 [^ref-28]: [Computer and Video Games #161 (April 1995) – Internet Archive](https://archive.org/details/computer-and-video-games-uk-161) – PC review by Rad Automatic, p. 65: verdict box ("you need a very hi-spec PC to run it properly"; "Battledrome is a superb product, but only if you've got the kit"); Graphics 88, Sound 86, Playability 90, Value 83, Overall 86; £44.99, "CD-ROM version planned"; network tournaments, messaging, challenger past form
 [^ref-29]: [MobyGames – Credits (archived July 2018)](https://web.archive.org/web/20180701160059/http://www.mobygames.com:80/game/dos/metaltech-battledrome/credits) – full DOS credits list: programming, art, audio, QA, writers, manual and box design, publications
+[^ref-30]: [Computer Game Review, February 1995](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-february-1995) – p. 58: average score 84; ten HERCs; "second release in the Metaltech lineup in less than two months"
+[^ref-31]: [Electronic Entertainment, April 1995](https://archive.org/details/ElectronicEntertainment16Apr1995) – p. 74, Vox Day: category ratings, ten-tier ladder, requirements
+[^ref-32]: [InterAction, Spring 1994 (Sierra On-Line)](https://archive.org/details/020_InterAction_Volume_6_Number_4_Spring_1994) – David Selle article; second article on probes, "ten Hercs", April target and INN
+[^ref-33]: [Power Play (Germany), January 1995](https://archive.org/details/powerplaymagazine-1995-01) – p. 46: 62%; negotiation screen, weapons
+[^ref-34]: [PC Games (UK), issue 9](https://archive.org/details/pcgames-09_202012) – p. 62, Dean Evans: 73%; setting after Earthsiege, shared engine
+[^ref-35]: [PC Joker (Germany), February 1995](https://archive.org/details/pc-joker-1995-02) – p. 76: 63%; barely four weeks after Earthsiege; 50 computer opponents
+[^ref-36]: [PC Player (Germany), February 1995](https://archive.org/details/PC-Player-German-Magazine-1995-02) – p. 70, Florian Stangl: 51
+[^ref-37]: [Pelit (Finland), March 1995](https://archive.org/details/pelit199503) – p. 35: 70
+[^ref-38]: [Joystick (France), No. 55 (December 1994)](https://archive.org/details/joystick055) – p. 154: technique 20, interest 20; beta version
+[^ref-39]: [Play Time (Germany), January 1995](https://archive.org/details/play-time-1995-01) – p. 43: graphics 50%, sound 49%, fun 61%
+[^ref-40]: [Electronic Games, April 1995](https://archive.org/details/electronic-games-1995-04) – p. 92, Bill Kunkel: A-
+[^ref-41]: [InterAction, Spring 1995 (Sierra On-Line)](https://archive.org/details/023_InterAction_Volume_8_Number_1_Spring_1995) – CompuServe forum, "GO MTMGAMES"
+[^ref-42]: [InterAction, Fall 1995 (Sierra On-Line)](https://archive.org/details/024_InterAction_Volume_8_Number_2_Fall_1995) – p. 93: Earthsiege "also includes Metaltech: Battledrome absolutely free"

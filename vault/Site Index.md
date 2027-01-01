@@ -591,7 +591,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Metaltech
 
 - **1994** — [[1994 - Metaltech - Earthsiege Speech Pack|Metaltech Earthsiege Speech Pack]] — Last Updated: 2026-12-30
-- **1994** — [[1994 - Metaltech - Battledrome|Metaltech: Battledrome]] — Last Updated: 2026-12-05
+- **1994** — [[1994 - Metaltech - Battledrome|Metaltech: Battledrome]] — Last Updated: 2027-01-01
 - **1994** — [[1994 - Metaltech - Earthsiege|Metaltech: Earthsiege]] — Last Updated: 2026-12-31
 - **1995** — [[1995 - Metaltech - Earthsiege Expansion Pack|Metaltech Earthsiege Expansion Pack]] — Last Updated: 2026-12-28
 - **1996** — [[1996 - Earthsiege 2|Earthsiege 2]] — Last Updated: 2026-12-03
