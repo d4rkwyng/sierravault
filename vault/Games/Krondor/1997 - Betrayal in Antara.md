@@ -5,147 +5,137 @@ developer: Sierra On-Line
 designer: [Peter Sarrett]
 publisher: Sierra On-Line
 genre: RPG
-platforms: [Windows, PC, Windows 95, Windows 3.1, Windows for Workgroups]
+platforms: [Windows 3.1, Windows 95]
 series: Krondor Series
-engine: Updated version of Betrayal at Krondor engine
+engine: Enhanced Betrayal at Krondor engine
 protagonist: William Escobar, Aren Cordelaine, Kaelyn Usher
 sierra_lineage: Core Sierra
-last_updated: '2026-12-24'
-description: Betrayal in Antara is a 1997 role-playing game developed and published
-  by Sierra On-Line as a follow-up to the acclaimed 1993 title Betrayal at
-  Krondor.
+last_updated: '2027-01-01'
+description: Betrayal in Antara is a 1997 role-playing game by Sierra On-Line, a follow-up in style to Betrayal at Krondor set in the new world of Ramar. Its making, story, reviews and sales.
 tags: [1990s, krondor-series, rpg, sierra]
 ---
 # Betrayal in Antara
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-Betrayal in Antara is a 1997 role-playing game developed and published by Sierra On-Line as a follow-up to the acclaimed 1993 title Betrayal at Krondor[^ref-1][^ref-6]. While utilizing an updated version of Betrayal at Krondor's game engine, the game takes place in an entirely new fantasy world called Ramar rather than Raymond E. Feist's Midkemia universe[^ref-7]. As author Raymond E. Feist himself clarified, "Betrayal in Antara by Sierra is a 'sequel' to BaK only insofar as it's using the same general game engine and is created by the company that owned Dynamix. Other than that it has nothing to do with my work"[^ref-3].
+Betrayal in Antara is a 1997 role-playing game for Windows, developed and published by [[Sierra On-Line]].[^ref-1][^ref-5] It follows *[[1993 - Betrayal at Krondor|Betrayal at Krondor]]* in style, interface and combat, but not in story. Sierra no longer had the rights to Raymond E. Feist's books, so designer Peter Sarrett invented a new world called Ramar.[^ref-5][^ref-17]
 
-The game emerged from Sierra's need to create a new RPG after losing the rights to produce another game based on Raymond Feist's The Riftwar Cycle[^ref-1]. Designer Peter Sarrett became involved with the project in an unusual way: during one of the long lunch breaks Sarrett spent playing Betrayal at Krondor, CEO Ken Williams stopped by and the two talked about the game and computer RPGs; later Sarrett wondered aloud to Williams why Sierra had not followed up on its success, and soon afterwards received an email from Ken saying simply "Come see me in my office", where Sarrett was asked to design Sierra's next role-playing game[^ref-5]. Sierra positioned the game as their return to role-playing games, with PC Gamer reporting on June 30, 1997 that "Sierra On-Line has begun shipping Betrayal in Antara, a follow-up to their award-winning roleplaying game Betrayal at Krondor"[^ref-6].
+Feist wrote that the game is "a 'sequel' to BaK only insofar as it's using the same general game engine and is created by the company that owned Dynamix. Other than that it has nothing to do with my work".[^ref-3]
+
+Reviews were split. Most critics liked the long story and its side quests, and most complained about the dated graphics.[^ref-35][^ref-17][^ref-39][^ref-41] Scores ran from 40% to 90%.[^ref-18]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
-> **Designer:** Peter Sarrett[^ref-23]
-> **Publisher:** Sierra On-Line[^ref-1]
-> **Engine:** Updated Betrayal at Krondor engine[^ref-7]
-> **Platforms:** Windows, PC, Windows 95, Windows 3.1, Windows for Workgroups[^ref-5]
-> **Release Year:** 1997 (shipping by June 30, 1997)[^ref-6]
-> **Series:** Krondor Series
-> **Protagonist:** William Escobar, Aren Cordelaine, Kaelyn Usher[^ref-1][^ref-5][^ref-7]
+> **Designer:** Peter Sarrett[^ref-5]
+> **Publisher:** [[Sierra On-Line]][^ref-1]
+> **Engine:** Enhanced version of the Betrayal at Krondor engine[^ref-17]
+> **Platforms:** Windows 3.1, Windows 95[^ref-35]
+> **Release Year:** 1997[^ref-6]
+> **Series:** [[Krondor Series]]
+> **Protagonists:** William Escobar, Aren Cordelaine, Kaelyn Usher[^ref-40]
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-Set in the Empire of Antara in the fantasy world of Ramar, players follow William Escobar, Aren Cordelaine and Kaelyn Usher as they become embroiled in a conspiracy involving a dying man named Gregor who presses a medallion into William's hand while speaking his last word: "Consort"[^ref-8]. Near Panizo William and Aren rescue Kaelyn from bandits and she joins them[^ref-1], making up the three-character party the player navigates[^ref-7]. The story unfolds across nine chapters[^ref-8] as players work to "save the empire of Antara from corruption and war"[^ref-9]. Unlike its predecessor, the game does not continue Raymond E. Feist's Riftwar saga but instead starts a new tale in a different fantasy world[^ref-7].
+William Escobar, a nobleman's youngest son, reaches the shore after pirates attack his ship. A flying monster mortally wounds his companion, Gregor. Aren Cordelaine, an innkeeper's adopted son out fishing, kills the beast with magic he never knew he had.[^ref-1][^ref-40] Before he dies, Gregor gives William a medallion and speaks of "The Consort".[^ref-31]
 
-The narrative explores themes of political intrigue and betrayal as the protagonists navigate the crumbling Antaran Empire. The game features 34 interactive characters throughout the adventure[^ref-10], with players seeking "power, fortune and glory" while uncovering the larger conspiracy threatening the realm[^ref-10].
+William takes Aren home to Panizo to learn to control his power. On the way they rescue Kaelyn Usher, a trapper's daughter and archer, from bandits, and she joins them.[^ref-1][^ref-40] The three are drawn into a conspiracy against the rulers of the Empire of Antara.[^ref-1] Raal, a wolf-like Grrrlf and a friend of Kaelyn's, is the fourth playable character.[^ref-17][^ref-1]
+
+The story has nine chapters.[^ref-35] Each begins and ends with a narrated storybook of drawings.[^ref-5][^ref-40]
 
 ## Gameplay
 
-### Interface and Controls
+The player explores in first person and controls up to three characters at a time.[^ref-5] Each chapter sets a goal, with five or six optional side quests alongside it.[^ref-17] Most towns can be walked through, where *Betrayal at Krondor* used menu screens.[^ref-7] An automap marks inns, shops, chests and people, and the player can add notes.[^ref-35][^ref-45]
 
-Designer Peter Sarrett made a conscious decision to maintain familiarity with the predecessor, stating "I decided early on not to fix what wasn't broken, and BAK players will find the interface and combat system of Betrayal in Antara familiar"[^ref-5]. The game requires a 2-button PC compatible mouse for navigation[^ref-5] and features both first-person exploration and third-person turn-based combat on a hexagonal grid[^ref-5][^ref-8].
+There are no experience levels. Most skills improve with use, and the player divides each character's spare time among up to five skills to study.[^ref-5] The party must carry food, or its members starve and lose stamina.[^ref-5] Some chests are locked with word puzzles, others with bead puzzles.[^ref-45]
 
-Unlike Betrayal at Krondor, most towns in Antara can be physically explored rather than accessed through menu screens[^ref-7]. The game also offers an optional full-screen view that was not available in its predecessor[^ref-7]. The world has day/night cycles with simulated light levels[^ref-8], and the party needs torches to see at night or underground[^ref-5].
+### Combat and Magic
 
-### Structure and Progression
+Fights are turn-based on a grid of hexagons, where *Krondor* used squares.[^ref-46] Each character controls the space in front of them, and an enemy who enters it must stop.[^ref-46] The computer can fight for the player.[^ref-35]
 
-The game employs a skill-based progression system without traditional experience points or levels[^ref-8][^ref-12]. Spells are cast using health and stamina points instead of a separate magic point system[^ref-8]. Aren is the only party member capable of casting magic, and players can increase his magic stat by sleeping at his home in Briara[^ref-13].
+Aren is the only spellcaster. He learns 20 spell skills from books, conversations and enemy magic, and combines them to research new spells.[^ref-35][^ref-40]
 
-Gameplay tips from community guides suggest that "Scouting is most important for the other guy and gals...combine its with stealth...it will virtually negate any ambush by enemy"[^ref-13]. The party must carry food, and characters who go without it begin to starve and lose stamina; the world also contains chests sealed with unusual puzzle locks[^ref-5][^ref-8].
-
-### Puzzles and Mechanics
-
-The game includes various cheat codes. Players can enter "Ask a glass of water" to teleport to the start of a chapter, "Why am I so dull" to learn skills faster, or "Some call me tim" to kill all opponents in combat[^ref-14]. A user comment on the Easter egg database ties "Ask a glass of water" to Ford Prefect's line in Douglas Adams' Hitchhiker's Guide to the Galaxy and suggests "Why am I so dull" refers to Marvin the robot[^ref-14].
-
-Combat maintains the turn-based tactical approach of its predecessor, with battles playing out on hexagonal grids. The game features both battle themes and location-specific music, including tavern songs and "The Ballad Of The Cyrilan" musical sequence[^ref-15].
+Cheat codes work after pressing Ctrl, Shift and Z. "some call me tim" kills every enemy in a battle, and "gotta have magic" gives Aren all the spells.[^ref-47]
 
 ## Reception
 
 ### Contemporary Reviews
 
-Betrayal in Antara received mixed reviews from critics: MobyGames lists an average of 69% from 23 ratings, ranging from 40% (PC Player, Germany) to 90% (Game.EXE).[^ref-18] The game achieved a Metacritic user score of 7.4/10 based on 7 user ratings[^ref-16].
-
-| Publication | Score | Notes |
+| Publication | Score | Reviewer |
 |-------------|-------|-------|
-| GameSpot | 6.6/10 (Fair) | Criticized graphics quality and linearity[^ref-17] |
-| Next Generation (Oct 1997) | 3 stars | "Antara succeeds it in the fashion of Doom II"[^ref-32] |
-| Computer Gaming World (Nov 1997) | 3 of 5 stars | "a fair-to-middling role-playing game that lovers of Krondor should enjoy, but others probably won't"[^ref-35] |
-| MobyGames Critics | 69% average (23 ratings) | Mixed professional reception[^ref-18] |
-| IMDb | 6.9/10 (14 ratings) | User rating[^ref-19] |
+| *PC Games* (US), October 1997 | B+[^ref-45] | Barry Brenesal |
+| *PC Gamer* (US), October 1997 | 81%[^ref-40] | Michael Wolf |
+| *PC Action* (Germany), August 1997 | 80%[^ref-39] | Alexander Geltenpoth |
+| *PC Games* (Germany), August 1997 | 77%[^ref-41] | Oliver Menne |
+| *Power Play* (Germany), September 1997 | 72%[^ref-42] | Jan Binsmaier |
+| *GameStar* (Germany), October 1997 | 71%[^ref-43] | Heinrich Lenhardt |
+| *PC PowerPlay* (Australia), no. 16 | 71%[^ref-44] | David Wildgoose |
+| *Hyper* (Australia), no. 47 | 70[^ref-48] | Dan Toose |
+| GameSpot | 6.6/10[^ref-17] | Desslock |
+| *Computer Gaming World*, November 1997 | 3/5[^ref-35] | Petra Schlunk |
+| *Next Generation*, October 1997 | 3 stars[^ref-32] | — |
+| *Génération 4* (France), no. 101 | 3 stars[^ref-49] | Éric Ernaux |
+| *PC Zone* (UK), December 1997 | 43[^ref-50] | Richie Shoemaker |
+| *Computer Games Strategy Plus*, October 1997 | 2/5[^ref-51] | Tim Royal |
+| *PC Player* (Germany), September 1997 | 2/5[^ref-52] | Volker Schütz |
 
-Computer Gaming World's Petra Schlunk reviewed the game in issue #160 (November 1997) under the headline "Not Feisty: Betrayal in Antara Tells a Good, Strong Tale, But It's Not Quite Krondor"[^ref-35]. The review called it "a strong spiritual descendent" of Betrayal at Krondor, but wrote that "the world is dark and dreary-looking, the characters and their voices are not particularly interesting, the music is uninspired, and the interface feels dated and often counterintuitive," and that it is "a very long game," made longer by slow combat[^ref-35]. The review also reported a bug that stops a party from entering chapter 9 if it completed all the chapter 5 side quests, with no patch available at the time of writing, and concluded: "Overall, Antara is a fair-to-middling role-playing game that lovers of Krondor should enjoy, but others probably won't."[^ref-35] Early in the review Schlunk notes that Antara "is not the sequel to Krondor", an honor she gives to the upcoming Return to Krondor, then in development with 7th Level[^ref-35]. Its verdict box lists as pros "A fine automap; interesting spell system; numerous side quests; and a long, involved story," and as cons "Lengthy and extremely slow combat; a cumbersome interface, an overly large world, dreary graphics, and uninteresting heroes," and gives the game three stars out of five[^ref-35].
+MobyGames' critic average is 69% from 23 ratings. The highest is 90% from the Russian magazine *Game.EXE*.[^ref-18]
 
-GameSpot's reviewer Desslock noted that "For gamers willing to tolerate substandard graphics and linear gameplay, Betrayal in Antara succeeds in providing an enjoyable role-playing experience"[^ref-17]. However, the review criticized the visuals severely, stating the graphics are "frankly, as ugly as an orc" and describing the color palette as "muddy Monet"[^ref-17].
+Petra Schlunk wrote in *Computer Gaming World*: "Overall, Antara is a fair-to-middling role-playing game that lovers of Krondor should enjoy, but others probably won't." The review liked the automap, the spell system and the side quests. It disliked the slow combat, the "dark and dreary-looking" world and the "uninteresting heroes".[^ref-35]
+
+*PC Gamer* was warmer: "It's deep, it's engrossing, and it's fun." Michael Wolf found the constant roadside fights repetitive, but called the high-resolution graphics "beautiful".[^ref-40] Few agreed. GameSpot's Desslock called them "frankly, as ugly as an orc", though the review concluded that the game "ultimately provides over 100 hours of entertaining storytelling".[^ref-17] *PC Games* in Germany found that the story gripped at once but the engine stuttered even on a Pentium 166.[^ref-41]
+
+The harshest reviews found it dull. *PC Zone*'s verdict was "dated, badly implemented and, quite frankly, dull", with the advice to buy *Lands of Lore 2* instead.[^ref-50] Tim Royal called it "just a well-qualified, nameless candidate vying for space on your game shelf".[^ref-51]
+
+Several reviewers reported a bug that kept players out of the ninth and last chapter.[^ref-35][^ref-17][^ref-48] *Computer Gaming World* traced it to completing all the side quests in chapter 5.[^ref-35]
 
 ### Sales
 
-A list of the top 12 best-selling adventure games for 1998 "as of July", attributed to PC Data and printed in Computer Gaming World issue #172, includes the game (printed there as "Betrayal at Antara") at 52,309 copies and $674,058[^ref-36].
+PC Data counted 52,309 copies sold in the first seven months of 1998, worth $674,058. That placed the game among the 12 best-selling adventure games of the year to date.[^ref-36]
 
 ### Modern Assessment
 
-Player reviews on MobyGames and other platforms reflect a divided opinion. One reviewer noted that "The game doesn't make a good impression graphically from the word go" and criticized the voice acting as "Very bad"[^ref-18]. However, another player defended the game, writing "This is a great game and deserves great reviews. It's not fair to mark it down for not playing on newer systems"[^ref-10].
-
-On the RPG Codex forum, one poster summed it up: "Game's not as good as BaK but worth playing"[^ref-21]. Technical issues have been a persistent complaint: GameSpot's reviewer hit a fatal error at the beginning of chapter 9 in the initial release, along with crashes when acting outside the linear plot[^ref-17], and forum users later reported major issues running the game on Windows XP[^ref-21].
+Jimmy Maher wrote in 2019 that the game "copied some of the interface elements and gameplay approaches of its predecessor, but moved the action to a generic fantasy world, to less satisfying effect".[^ref-4]
 
 ## Development
 
-### Origins
+Sierra's agreement with Feist ended before the CD-ROM edition of *Betrayal at Krondor* brought a surge in sales, according to *PC Gamer*. Feist took the licence to 7th Level, which began work on *[[1998 - Return to Krondor|Return to Krondor]]*.[^ref-40]
 
-The development of Betrayal in Antara arose from Sierra's desire to capitalize on the success of Betrayal at Krondor while navigating licensing constraints. As gaming historian Jimmy Maher noted, the game "copied some of the interface elements and gameplay approaches of its predecessor, but moved the action to a generic fantasy world, to less satisfying effect"[^ref-4]. Sierra had lost the rights to produce another game based on Raymond Feist's Midkemia, requiring them to create the new world of Ramar[^ref-1].
+Peter Sarrett joined Sierra in 1994 and was soon playing *Krondor* through long lunch breaks and past midnight. On one of those lunch breaks Ken Williams stopped by to talk about the game. When they next met in an elevator, Sarrett wondered aloud why Sierra had not followed it up. An email came back: "Come see me in my office." Sarrett spent the elevator ride there "wondering where I could send my resume", but Williams wanted a new role-playing game.[^ref-5]
 
-Peter Sarrett's involvement as designer grew out of enthusiasm for Betrayal at Krondor after Sarrett joined Sierra in 1994. Sarrett wrote in the manual: "Loading it up at lunch time, I'd wind up playing well into the afternoon before I realized the time had passed. Many evenings I stayed at work past midnight hacking my way through just one more group of enemies"[^ref-5]. A conversation with Ken Williams during one of those lunch breaks, and Sarrett's later question about why Sierra had not followed up on the game, led to Williams asking him to design Sierra's next RPG[^ref-5].
+"I decided early on not to fix what wasn't broken," Sarrett wrote in the manual.[^ref-5] The team worked on three things that had won *Krondor* its praise: story, interface and combat. In place of *Krondor*'s digitized actors, the artists rendered scenes in 3D and painted over them.[^ref-46]
 
-### Production
+The game slipped several times. Sierra's magazine announced it for October 1996, then for winter 1996 and then for spring 1997.[^ref-53][^ref-54][^ref-46] In that last issue Sarrett declined to name a date, and producer Steve Miles said: "When the beta testers have played the game and all agree that Betrayal in Antara is better than everything else out there — we'll ship it."[^ref-46] Testers found there was too much fighting, so the team cut about 15% of the combat.[^ref-55]
 
-The development team included lead programmer Rikki Cleland-Hura, who helped flesh out world details, while the art team created the visual look for the Antaran Empire setting[^ref-5]. The score was composed by David Henry, who also handled dialogue and sound effects[^ref-5][^ref-23]; the soundtrack archived at KHInsider runs to 72 files totaling 1 hour and 25 minutes[^ref-15].
-
-#### Development Credits
-
-The manual's credits list the following team members[^ref-5]:
-
+**Credits**[^ref-5]
 - **Producer:** Steven Lee Miles
-- **Lead Programmers:** Rikki Cleland-Hura, Emmanuel Schilling
-- **Art Director:** Jimmy Kowalski
-- **Music, Dialogue, and Sound Effects:** David Henry
-- **Dialogue Writers / Voice Direction:** Susan Frischer, Peter Sarrett
-- **Game Programmers:** Michael Stahl, Brendan Vanous, Peter Sarrett
-- **Game Artists:** Rob Johnson, Tracy Boyd, Barry Sundt, Deane Marston
-- **Manual and Supplementary Game Text:** Cindy Vanous
+- **Designer:** Peter Sarrett
+- **Lead programmers:** Rikki Cleland-Hura, Emmanuel Schilling
+- **Programmers:** Michael Stahl, Brendan Vanous, Peter Sarrett
+- **Art director:** Jimmy Kowalski
+- **Artists:** Rob Johnson, Tracy Boyd, Barry Sundt, Deane Marston
+- **Music, dialogue and sound effects:** David Henry
+- **Dialogue and voice direction:** Susan Frischer, Peter Sarrett
+- **Manual and game text:** Cindy Vanous
+- **Voices:** Andrew Thacher (Aren), Jason Cottle (William), Anne Christianson (Kaelyn)
 
-The manual's "Cast of Characters" lists Andrew Thacher with Aren Cordelaine, Jason Cottle with William Escobar, and Anne Christianson with Kaelyn Usher[^ref-5].
+### System Requirements
 
-Sierra released the game on multiple CD-ROMs, installed to the hard drive from the first disc[^ref-5]. The minimum requirements were Windows 3.1 or Windows 95, an 80486DX2 66 MHz processor, 16 MB RAM, 20 MB of hard drive space, 256-color video and a 4X CD-ROM drive[^ref-11], plus a standard 2-button mouse[^ref-5].
+Published requirements vary. *Computer Gaming World* and *PC Games* both list a 486DX4/100, 16 MB of memory, a 4X CD-ROM drive, and Windows 3.1 or Windows 95.[^ref-35][^ref-45]
 
-### Technical Achievements
+## Release History
 
-GameSpot's Desslock noted that "Even though Antara is one of the first RPGs to utilize high-resolution SVGA graphics, the graphics are, frankly, as ugly as an orc"[^ref-17]; a MobyGames player review likewise points out that the game is "limited to 640x480 resolution in 256 colors, outdated at the time of release"[^ref-18]. To create the backgrounds, the development team took photos of different landscapes and touched them up with 3D tools to make them look like paintings[^ref-1].
+*PC Gamer*'s website reported on June 30, 1997 that Sierra had "begun shipping" the game.[^ref-6] It came on three CDs and cost $54.95.[^ref-45][^ref-35] A version in German was on sale by that autumn.[^ref-43]
 
-A significant patch (version 1.10) was released to address "the problem some users have had when loading chapters, as well as a few other issues"[^ref-24]. The patch is preserved in patch archives[^ref-25]. GameSpot reported that Sierra had released a beta patch "that should squash most of these bugs (including the chapter 9 bug)"[^ref-17]. Full walkthroughs document the game's content[^ref-31].
+A version 1.10 patch fixed "the problem some users have had when loading chapters, as well as a few other issues".[^ref-24] *GameStar* included it on the cover disc of its November 1997 issue.[^ref-56]
 
-### Version History
-
-| Version | Date | Platform | Notes |
-|---------|------|----------|-------|
-| 1.0 | June 30, 1997 | Windows | Initial release; PC Gamer reported it shipping on this date[^ref-6]; Steam and GOG list July 31, 1997 as the original release date[^ref-33][^ref-34] |
-| 1.10 | 1997 | Windows | Chapter loading fix patch[^ref-24] |
+Sierra's *Fantasy Pack* (1998) bundled the game with *Rama*, *Birthright: The Gorgon's Alliance* and *Outpost 2: Divided Destiny*.[^ref-37] GOG and Steam both sell it in one pack with *Betrayal at Krondor*.[^ref-33][^ref-34]
 
 ## Legacy
 
-Betrayal in Antara represents Sierra's attempt to create a successor without the licensed intellectual property that made the original successful. While it maintained the gameplay mechanics that players enjoyed, the generic fantasy setting and technical issues prevented it from achieving the same critical acclaim as Betrayal at Krondor.
-
-The game is sold digitally on GOG.com and Steam in a pack bundled with Betrayal at Krondor[^ref-33][^ref-34]. Gaming wikis provide technical compatibility information for modern systems[^ref-11], and community forums continue to offer technical fixes for Windows XP and later operating systems[^ref-21].
-
-Despite mixed reception, the game provided "over 100 hours of entertaining storytelling"[^ref-17] according to contemporary reviews. Sarrett concluded in the game manual: "We hope this is but the first of many visits you'll be making to Ramar, just as this is Sierra's first step in our return to role playing games"[^ref-5].
-
-### Collections
-
-- **GOG.com:** the "Betrayal at Krondor Pack" includes Betrayal at Krondor and Betrayal in Antara; the store page lists a release date of March 30, 2010[^ref-33].
-- **Steam:** "Betrayal Collection" (app 559640) was released on Steam on December 15, 2016 according to SteamDB[^ref-38]; its store page shows July 31, 1997[^ref-34].
-- **Fantasy Pack (Sierra, 1998):** a compilation of Rama, Birthright: The Gorgon's Alliance, Betrayal in Antara and Outpost 2: Divided Destiny, released for DOS and Windows[^ref-37].
+Sarrett ended the manual's introduction with a hope: "We hope this is but the first of many visits you'll be making to Ramar, just as this is Sierra's first step in our return to role playing games."[^ref-5] The next game with the Krondor name, *[[1998 - Return to Krondor|Return to Krondor]]* (1998), went back to Feist's world.[^ref-40]
 
 ## Downloads
 
@@ -168,35 +158,39 @@ Despite mixed reception, the game provided "over 100 hours of entertaining story
 
 ## References
 
-[^ref-1]: [Wikipedia - Betrayal in Antara](https://en.wikipedia.org/wiki/Betrayal_in_Antara) – Basic game information and development details
+[^ref-1]: [Wikipedia – Betrayal in Antara](https://en.wikipedia.org/wiki/Betrayal_in_Antara) – plot summary, developer and publisher
 [^ref-3]: [Crydee.com - Raymond E. Feist FAQ](https://www.crydee.com/raymond-feist/faq/2589/is-betrayal-at-antara-by-dynamix-based-in-midkemia) – Author's clarification on game relationship
 [^ref-4]: [The Digital Antiquarian - Betrayal at Krondor](https://www.filfre.net/2019/10/betrayal-at-krondor/) – Jimmy Maher's assessment of the follow-up
-[^ref-5]: [Archive.org - Game Manual](https://archive.org/stream/vgmuseum_sierra_antara-manual/antara-manual_djvu.txt) – Designer introduction and development story
+[^ref-5]: [Betrayal in Antara manual (Internet Archive)](https://archive.org/details/betrayal-antara-manual) – designer's introduction, rules, credits (p. 42), cast (p. 43)
 [^ref-6]: [Web Archive - PC Gamer News 1997](https://web.archive.org/web/19980218070614/http://www.pcgamer.com/news/news-1997-06-30.html) – Contemporary shipping announcement
 [^ref-7]: [MobyGames - Betrayal in Antara](https://www.mobygames.com/game/695/betrayal-in-antara/) – Game description: updated engine, Ramar setting, explorable towns, full-screen view
-[^ref-8]: [TV Tropes - Betrayal in Antara](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BetrayalinAntara) – Story details and character dialogue
-[^ref-9]: [Sierra Gamers - Betrayal in Antara](https://www.sierragamers.com/betrayal-in-antara/) – Game plot description
-[^ref-10]: [Amazon - Sierra Betrayal in Antara](https://www.amazon.com/Sierra-Betrayal-in-Antara/dp/B00083B6DE) – Customer reviews and game features
-[^ref-11]: [PC Gaming Wiki - Betrayal in Antara](https://www.pcgamingwiki.com/wiki/Betrayal_in_Antara) – System requirements and modern compatibility
-[^ref-12]: [GOG Forum - Betrayal in Antara Guide](https://www.gog.com/forum/krondor_series/betrayal_in_antara_what_you_need_to_know/page1) – Gameplay mechanics information
-[^ref-13]: [RPG Gamers - Betrayal in Antara Hints](https://rpggamers.com/walkthrough/betrayal-in-antara-hints-2) – Gameplay tips and character development
-[^ref-14]: [Easter Eggs Database](https://eeggs.com/items/31623.html) – Cheat codes and cultural references
-[^ref-15]: [KHInsider - Betrayal in Antara Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/betrayal-in-antara-1997-windows) – Audio file details and soundtrack information
-[^ref-16]: [Metacritic - Betrayal in Antara](https://www.metacritic.com/game/betrayal-in-antara/) – User review aggregation
-[^ref-17]: [GameSpot Review](https://www.gamespot.com/reviews/betrayal-in-antara-review/1900-2537979/) – Professional review and critique
-[^ref-18]: [MobyGames Reviews](https://www.mobygames.com/game/695/betrayal-in-antara/reviews/) – Player reviews and critiques
-[^ref-19]: [IMDb - Betrayal in Antara (Video Game 1997)](https://www.imdb.com/title/tt1569924/) – User rating information
-[^ref-21]: [RPG Codex Forum](https://rpgcodex.net/forums/threads/betrayal-in-antara-fix-for-xp.41740/) – Community discussion and assessment
-[^ref-23]: [MobyGames - Betrayal in Antara Credits (Windows)](https://www.mobygames.com/game/695/betrayal-in-antara/credits/windows/) – Design and music credits
+[^ref-17]: [GameSpot – Betrayal in Antara review, by Desslock](https://www.gamespot.com/reviews/betrayal-in-antara-review/1900-2537979/) – 6.6; "uses an enhanced version of the Krondor engine"
+[^ref-18]: [MobyGames – Betrayal in Antara reviews](https://www.mobygames.com/game/695/betrayal-in-antara/reviews/) – critic list, 69% from 23 ratings
 [^ref-24]: [Archive.org - Patch ANTAR110](https://archive.org/details/ANTAR110) – Official patch documentation
-[^ref-25]: [Patches Scrolls](https://www.patches-scrolls.com/betrayal_in_antara.php) – Patch archive information
 [^ref-26]: [Archive.org - Betrayal in Antara (Windows) Manual](https://archive.org/details/betrayal-antara-manual) – Scanned manual
 [^ref-27]: [Sierra Chest - Betrayal in Antara Demos](https://sierrachest.com/index.php?a=games&id=208&title=betrayal-in-antara&fld=demos) – Official demo download (25.5 MB)
-[^ref-31]: [GameFAQs Walkthrough](https://gamefaqs.gamespot.com/pc/196753-betrayal-in-antara/faqs/2206) – Complete gameplay guide
+[^ref-31]: [GameFAQs – Betrayal in Antara walkthrough](https://gamefaqs.gamespot.com/pc/196753-betrayal-in-antara/faqs/2206) – Gregor, the medallion and "The Consort"
 [^ref-32]: [Next Generation, October 1997 (Internet Archive scan)](https://archive.org/details/next-generation-1997-10/page/n180/mode/1up) – Review of Betrayal in Antara (PC), "Rating: ★★★"; "Antara succeeds it in the fashion of Doom II"
 [^ref-33]: [GOG.com - Betrayal at Krondor](https://www.gog.com/en/game/betrayal_at_krondor) – "This Betrayal pack includes two games: Betrayal at Krondor and Betrayal in Antara."
 [^ref-34]: [Steam - Betrayal Collection](https://store.steampowered.com/app/559640/Betrayal_Collection/) – "This Betrayal pack includes two games: Betrayal at Krondor and Betrayal in Antara."
-[^ref-35]: [Computer Gaming World, issue #160, November 1997 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_160) – Petra Schlunk's review, "Not Feisty: Betrayal in Antara Tells a Good, Strong Tale, But It's Not Quite Krondor"
-[^ref-36]: [Computer Gaming World, issue #172 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_172) – PC Data top 12 best-selling adventure games for 1998, as of July; "Betrayal at Antara", 52,309 copies, $674,058
+[^ref-35]: [Computer Gaming World #160, November 1997, pp. 286–287 – "Not Feisty", by Petra Schlunk (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_160/page/n289/mode/1up) – three stars
+[^ref-36]: [Computer Gaming World #172, November 1998, p. 34 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_172/page/n37/mode/1up) – PC Data, "top 12 best-selling adventure games for 1998, as of July"; printed as "Betrayal at Antara"
 [^ref-37]: [MobyGames - Fantasy Pack](https://www.mobygames.com/game/2908/fantasy-pack/) – Sierra compilation (1998, DOS/Windows) listing Betrayal in Antara
-[^ref-38]: [SteamDB – Betrayal Collection (app 559640)](https://steamdb.info/app/559640/info/) – "Steam Release Date 15 December 2016"; store release date 31 July 1997
+[^ref-39]: [PC Action 8/97, p. 84 (Internet Archive)](https://archive.org/details/pc-action-1997-08/page/n83/mode/1up) – Alexander Geltenpoth; 80%; "Das erste wirkliche Rollenspielerlebnis dieses Jahr"
+[^ref-40]: [PC Gamer (US), October 1997, pp. 214–215 (Internet Archive)](https://archive.org/details/pc-gamer-issue-041-october-1997/page/n217/mode/1up) – Michael Wolf; 81%; character profiles; the end of Sierra's agreement with Feist
+[^ref-41]: [PC Games (Germany) 8/97, pp. 100–102 (Internet Archive)](https://archive.org/details/PC.Games.N059.1997.08-fl0n) – Oliver Menne; Spielspaß 77%
+[^ref-42]: [Power Play 9/97, pp. 90–91 (Internet Archive)](https://archive.org/details/powerplaymagazine-1997-09/page/n89/mode/1up) – Jan Binsmaier; 72%
+[^ref-43]: [GameStar 10/97, pp. 176–177 (Internet Archive)](https://archive.org/details/GameStar.N001.1997.10/page/n175/mode/1up) – Heinrich Lenhardt; 71%; "Sprache: Deutsch"
+[^ref-44]: [PC PowerPlay no. 16, p. 55 (Internet Archive)](https://archive.org/details/pcpowerplay-016/page/n54/mode/1up) – David Wildgoose; 71%
+[^ref-45]: [PC Games (US), October 1997, p. 132 (Internet Archive)](https://archive.org/details/pc-games-vol.-04-no.-08-october-1997/page/n134/mode/1up) – Barry Brenesal; B+; "this three-CD adventure"
+[^ref-46]: [InterAction, Spring 1997, pp. 17–21 – interview with Peter Sarrett and Steve Miles, by John Williams (Internet Archive)](https://archive.org/details/030_interaction_volume_10_number_1_spring_1997/page/n18/mode/1up) – "Available Spring"; story, hex combat, artwork
+[^ref-47]: [PC Games (US), October 1997 – cheat codes (Internet Archive, scan leaf 161)](https://archive.org/details/pc-games-vol.-04-no.-08-october-1997/page/n161/mode/1up)
+[^ref-48]: [Hyper no. 47, p. 63 (Internet Archive)](https://archive.org/details/hyper-047/page/n62/mode/1up) – Dan Toose; 70
+[^ref-49]: [Génération 4 no. 101, pp. 180–184 (Internet Archive)](https://archive.org/details/generation4-magazine-101/page/n183/mode/1up) – Éric Ernaux; three stars
+[^ref-50]: [PC Zone no. 57, December 1997, p. 116 (Internet Archive)](https://archive.org/details/PC_Zone_57_December_1997/page/n119/mode/1up) – Richie Shoemaker; 43; "Buy LOL2 instead"
+[^ref-51]: [Computer Games Strategy Plus, October 1997, p. 180 (Internet Archive)](https://archive.org/details/computer-games-strategy-plus-october-1997/page/n179/mode/1up) – Tim Royal; two stars
+[^ref-52]: [PC Player (Germany) 9/97, p. 146 (Internet Archive)](https://archive.org/details/PC-Player-German-Magazine-1997-09/page/n107/mode/1up) – Volker Schütz; two stars
+[^ref-53]: [InterAction, Summer 1996 – "First Look: Betrayal in Antara", by John Sauer (Internet Archive)](https://archive.org/details/027_interaction_volume_9_number_2_summer_1996/page/n45/mode/1up) – "Available Oct. 96 $44.95"
+[^ref-54]: [InterAction, Holiday 1996 (Internet Archive)](https://archive.org/details/029_interaction_volume_9_number_4_holiday_1996/page/n118/mode/1up) – "$54.95 ... Available Winter 96"
+[^ref-55]: [InterAction, Summer 1997 – cover story by William R. Trotter (Internet Archive)](https://archive.org/details/031_interaction_volume_10_number_2_summer_1997/page/n19/mode/1up) – editor's note: "the team cut about 15% of the combat sequences"
+[^ref-56]: [GameStar 11/97 – cover disc contents (Internet Archive, scan leaf 169)](https://archive.org/details/GameStar.N002.1997.11/page/n169/mode/1up) – "Beseitigt kleinere Bugs der Version 1.0"
