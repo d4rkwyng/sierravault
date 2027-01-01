@@ -531,7 +531,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1984** — [[1984 - King's Quest - Quest for the Crown|King's Quest: Quest for the Crown]] — Last Updated: 2026-12-31
 - **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II: Romancing the Throne]] — Last Updated: 2026-12-28
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III: To Heir Is Human]] — Last Updated: 2026-12-28
-- **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Last Updated: 2026-12-26
+- **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Last Updated: 2027-01-01
 - **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder!]] — Last Updated: 2026-12-09
 - **1990** — [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|Roberta Williams' King's Quest I: Quest for the Crown]] — Last Updated: 2026-12-31
 - **1992** — [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI: Heir Today, Gone Tomorrow]] — Last Updated: 2026-12-10
@@ -552,7 +552,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Leisure Suit Larry
 
-- **1987** — [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry in the Land of the Lounge Lizards]] — Last Updated: 2026-12-27
+- **1987** — [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry in the Land of the Lounge Lizards]] — Last Updated: 2027-01-01
 - **1988** — [[1988 - Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)|Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)]] — Last Updated: 2026-12-08
 - **1989** — [[1989 - Leisure Suit Larry III - Passionate Patti in Pursuit of the Pulsating Pectorals|Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals]] — Last Updated: 2026-12-06
 - **1991** — [[1991 - Leisure Suit Larry 1 - In the Land of the Lounge Lizards (VGA)|Leisure Suit Larry 1: In the Land of the Lounge Lizards (VGA)]] — Last Updated: 2026-12-27
@@ -619,7 +619,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## NASCAR
 
-- **1994** — [[1994 - NASCAR Racing|NASCAR Racing]] — Last Updated: 2026-12-07
+- **1994** — [[1994 - NASCAR Racing|NASCAR Racing]] — Last Updated: 2027-01-01
 - **1996** — [[1996 - NASCAR Racing 2|NASCAR Racing 2]] — Last Updated: 2026-12-09
 - **1997** — [[1997 - NASCAR Racing 2 - Grand National Series Expansion|NASCAR Racing 2 Grand National Series Expansion]] — Last Updated: 2026-12-27
 - **1999** — [[1999 - NASCAR Craftsman Truck Series Racing|NASCAR Craftsman Truck Series Racing]] — Last Updated: 2026-12-27

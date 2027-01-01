@@ -10,13 +10,13 @@ series: Leisure Suit Larry
 engine: AGI
 protagonist: Larry Laffer
 sierra_lineage: Core Sierra
-last_updated: '2026-12-27'
+last_updated: '2027-01-01'
 description: 'Sierra On-Line''s 1987 AGI adventure, Al Lowe''s comedic remake of the text game Softporn Adventure, in which Larry Laffer tries to lose his virginity in the neon city of Lost Wages, Nevada.'
 tags: [1980s, adventure, agi, al-lowe, leisure-suit-larry, sierra]
 ---
 # Leisure Suit Larry in the Land of the Lounge Lizards
 
-<small style="color: gray">Last updated: December 27, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -65,7 +65,7 @@ Sierra's John Williams wrote in January 1988 that "there were many good reviews,
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| Software Publishers Association | Best Adventure, or Fantasy/Role-Playing Program of 1987 | Award[^ref-8] |
+| Software Publishers Association | Best Adventure, or Fantasy/Role-Playing Program of 1987 | Award[^ref-8][^ref-58] |
 | Computer Gaming World (Roy Wagner) | — | November 1987: "a lot of fun to play and is very humorous ... With good graphics, good design, and good fun provided, who needs 'good taste'?"[^ref-40] |
 | The Games Machine (Rob Steel) | 83% | April 1988: "wholeheartedly sexist, but nonetheless a jolly good romp"[^ref-54] |
 | Computer + Video Games | Vocabulary 7, Atmosphere 8, Personal 8, Value 8 | September 1988: "a thoroughly entertaining adventure"[^ref-53] |
@@ -229,3 +229,4 @@ The game was bundled in several compilations, among them *3-D Animated Adventure
 [^ref-55]: [Info #17 (November 1987), p. 14 (Internet Archive)](https://archive.org/details/Info_Issue_17_1987-11_Info_Publications_US) – four-star review
 [^ref-56]: [Macworld, December 1987 (Internet Archive)](https://archive.org/details/MacWorld_8712_December_1987) – review of the Macintosh version
 [^ref-57]: [GamersExtra – Leisure Suit Larry Brings Lost Wages to the Commodore 64 (December 26, 2026)](https://gamersextra.com/news/leisure-suit-larry-brings-lost-wages-to-the-commodore-64/) – "released on Christmas Day, December 25, 2026"
+[^ref-58]: [Sierra News Magazine, Spring 1991, p. 26](https://archive.org/details/Sierra_News_Magazine_Volume_4_Number_1_Spring_1991/page/n25/mode/1up) – lists Sierra's Software Publishers Association awards: 1987 Leisure Suit Larry I, 1988 King's Quest IV, 1989 Space Quest III

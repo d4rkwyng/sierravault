@@ -10,7 +10,7 @@ series: King's Quest
 engine: AGI/SCI0
 protagonist: Princess Rosella
 sierra_lineage: Core Sierra
-last_updated: '2026-12-26'
+last_updated: '2027-01-01'
 composer: [William Goldstein]
 description: 'King''s Quest IV: The Perils of Rosella (1988) is Roberta Williams''s
   fourth King''s Quest adventure, starring Princess Rosella. It introduced Sierra''s
@@ -19,7 +19,7 @@ tags: [1980s, adventure, agi, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest IV: The Perils of Rosella
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -80,7 +80,7 @@ A maximum score of 230 points rewards thorough exploration and optimal puzzle so
 
 King's Quest IV received critical acclaim upon release, with Computer & Video Games (issue 91, May 1989) giving it 91% overall, with 95% for graphics and 90% for playability. Keith Campbell's review text describes the Atari ST and PC disks; the Everygamegoing transcription shows the same scores for the ST, Amiga 500 and PC versions. Campbell called it "surely the most advanced animated adventure yet from Sierra" and ranked it as Sierra's "finest game to date."[^ref-9] QuestBusters confirmed the game "went gold" with 100,000 copies sold in its first two weeks, a remarkable achievement for 1988.[^ref-23]
 
-The Amiga version earned strong reviews averaging 82% across seven publications, including Datormagazin's 9/10 and CU Amiga's 85%.[^ref-24] King's Quest IV won "Best Adventure or Fantasy/Role-Playing Program" at the Software Publishers Association's 1989 awards.[^ref-46][^ref-47]
+The Amiga version earned strong reviews averaging 82% across seven publications, including Datormagazin's 9/10 and CU Amiga's 85%.[^ref-24] King's Quest IV won "Best Adventure or Fantasy/Role-Playing Program" at the Software Publishers Association's 1989 awards.[^ref-63][^ref-64]
 
 Computer Gaming World's Scorpia was far cooler. Her review used words like "exasperating," "tedious," and "boring," and it concluded that "it's a matter of personal taste."[^ref-6] Her review, "Hints and Harangues for 'Rosella'" in the December 1988 issue, also summed the game up this way: "Bottom line: Excellent graphics, good music, uneven puzzles, and deliberate pace."[^ref-55]
 
@@ -350,3 +350,5 @@ Rosella returned in King's Quest VII: The Princeless Bride. Edgar appears in tha
 [^ref-60]: [MobyGames – King's Quest IV specs](https://www.mobygames.com/game/129/kings-quest-iv-the-perils-of-rosella/specs/) – DOS: Intel 8088/8086 minimum, 512 KB
 [^ref-61]: [Sierra newsletter, winter 1988 (PDF, Museum of Computer Adventure Game History)](https://www.mocagh.org/sierra/sierranews-winter88.pdf) – pre-release Roberta Williams interview (Perils of Pauline, animating Rosella); enhanced animation on 80286/80386
 [^ref-62]: [Sierra Chest – King's Quest IV Easter eggs](https://sierrachest.com/index.php?a=games&id=4&fld=eggs) – "beam me," "rap kq," "pirate," profanity replies in AGI and SCI
+[^ref-63]: [Sierra News Magazine, Summer 1990](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990/page/n7/mode/1up) – photo caption on the 1989 awards banquet
+[^ref-64]: [Sierra News Magazine, Spring 1991, p. 26](https://archive.org/details/Sierra_News_Magazine_Volume_4_Number_1_Spring_1991/page/n25/mode/1up) – lists Sierra's Software Publishers Association awards: 1987 Leisure Suit Larry I, 1988 King's Quest IV, 1989 Space Quest III

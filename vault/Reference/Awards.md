@@ -101,7 +101,7 @@ The magazine renamed its Game of the Year Awards the Premier Awards in 1994.[^re
 | March 2000 | [[1999 - Homeworld\|Homeworld]] (Relic) | Strategy Game of the Year[^ref-cgw-188] |
 | March 2000 | [[1999 - Team Fortress Classic\|Team Fortress Classic]] (Valve) | Multiplayer Game of the Year[^ref-cgw-188] |
 
-Papyrus made its two winning games before Sierra bought the studio.
+[[Papyrus Design Group|Papyrus]] made its two winning games before Sierra bought the studio in 1995.
 
 ---
 

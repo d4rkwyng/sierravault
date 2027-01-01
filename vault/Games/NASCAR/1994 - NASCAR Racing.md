@@ -10,7 +10,7 @@ series: NASCAR Racing
 engine: Papy3D
 protagonist: Player-controlled NASCAR driver
 sierra_lineage: Sierra Label (Papyrus)
-last_updated: '2026-12-07'
+last_updated: '2027-01-01'
 composer: [George Alistair Sanger (The Fat Man)]
 description: NASCAR Racing is Papyrus Design Group's 1994 stock car racing simulation,
   described as the first true simulation-style 3D NASCAR video game, which sold over
@@ -19,7 +19,7 @@ tags: [1990s, nascar-racing, papyrus, racing, sierra]
 ---
 # NASCAR Racing
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -88,7 +88,7 @@ The PlayStation port divided reviewers. GameSpot's Jeff Kitts gave it an 8.1 out
 The game earned numerous industry accolades including:
 - **PC Gamer 1994:** Best Sports Game (winner); nominated for Best Simulation[^ref-1]
 - **Computer Gaming World 1994:** Premier Simulations of the Year (shared with Aces of the Deep)[^ref-35][^ref-1]
-- **CODiE Awards 1995:** Best Sports Program[^ref-3][^ref-11]
+- **CODiE Awards 1995:** Best Sports Program[^ref-39]
 - **Computer Game Review:** Golden Triad Award[^ref-3]
 
 Computer Gaming World later ranked NASCAR Racing as the 31st best computer game ever released in their November 1996 retrospective of the 150 greatest games.[^ref-3]
@@ -271,7 +271,6 @@ That lineage resurfaced with NASCAR 25 in 2025, produced by iRacing, "known in a
 [^ref-6]: [PCGamingWiki – NASCAR Racing](https://www.pcgamingwiki.com/wiki/NASCAR_Racing) – technical specifications, system requirements, engine info
 [^ref-8]: [Internet Archive – NASCAR Racing (MobyGames metadata)](https://archive.org/details/msdos_NASCAR_Racing_1994) – MobyGames description mirrored: drafting, lap count, driving aids
 [^ref-10]: [Internet Archive – NASCAR Racing PC/DOS](https://archive.org/details/NASCAR_RACING_PCDOS) – v1.21 readme, as quoted in the item description: version changes, sound card setup, technical issues, music credits
-[^ref-11]: [Abandonware DOS – NASCAR Racing](https://www.abandonwaredos.com/abandonware-game.php?abandonware=NASCAR+Racing&gid=979) – awards listing (CODiE 1995)
 [^ref-12]: [My Abandonware – NASCAR Racing](https://www.myabandonware.com/game/nascar-racing-28z) – user reviews, version info, technical notes
 [^ref-13]: [Top Gear – Remembering Classic Games: NASCAR Racing](https://www.topgear.com/car-news/gaming/remembering-classic-games-nascar-racing-1994) – historical retrospective, "Hawaii" online service
 [^ref-14]: [IMDb – NASCAR Racing (Video Game 1994)](https://www.imdb.com/title/tt6053476/) – user ratings
@@ -297,3 +296,4 @@ That lineage resurfaced with NASCAR 25 in 2025, produced by iRacing, "known in a
 [^ref-36]: [Next Generation, issue 4 (April 1995), p. 92, Internet Archive](https://archive.org/details/nextgen-issue-004) – NASCAR Racing review: "Flying around tracks at 170 mph and up will make you respect those drivers who do this for a living."
 [^ref-37]: [Computer Gaming World, issue 127 (February 1995), p. 152, Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_127) – "The Editors Speak" box: NASCAR Racing, five-star rating
 [^ref-38]: [Wikipedia – Ned Jarrett](https://en.wikipedia.org/wiki/Ned_Jarrett) – two-time NASCAR Grand National Series champion; death date June 4, 2026
+[^ref-39]: [Computer Gaming World no. 130, May 1995, p. 26](https://archive.org/details/Computer_Gaming_World_Issue_130/page/n27/mode/1up) – Software Publishers Association awards: "Best Sports Program… NASCAR Racing"
