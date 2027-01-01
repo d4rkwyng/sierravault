@@ -694,7 +694,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1992** — [[1992 - Red Baron - Mission Builder|Red Baron: Mission Builder]] — Last Updated: 2026-12-30
 - **1997** — [[1997 - Red Baron II|Red Baron II]] — Last Updated: 2026-12-31
 - **1998** — [[1998 - Red Baron 3D|Red Baron 3D]] — Last Updated: 2026-12-27
-- **1999** — [[1999 - Curse You! Red Baron|Curse You! Red Baron]] — Last Updated: 2026-12-22
+- **1999** — [[1999 - Curse You! Red Baron|Curse You! Red Baron]] — Last Updated: 2027-01-01
 - **2008** — [[2008 - Red Baron Arcade|Red Baron Arcade]] — Last Updated: 2026-12-29
 
 ## Shivers
