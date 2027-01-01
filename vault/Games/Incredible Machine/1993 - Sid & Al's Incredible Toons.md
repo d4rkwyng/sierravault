@@ -10,108 +10,109 @@ series: The Incredible Machine
 engine: The Incredible Machine engine
 protagonist: Sid E. Mouse / Al E. Cat
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
-description: Sid & Al's Incredible Toons is a cartoon-themed puzzle spin-off of The
-  Incredible Machine, developed by Jeff Tunnell Productions (credited to Dynamix in
-  some sources) and published by Sierra On-Line in 1993 for MS-DOS.
+last_updated: '2027-01-01'
+description: Sid & Al's Incredible Toons is a 1993 DOS puzzle game from Jeff Tunnell Productions
+  and Sierra On-Line, which hands the contraptions of The Incredible Machine to a cartoon cat and mouse.
 tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # Sid & Al's Incredible Toons
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-Sid & Al's Incredible Toons is a puzzle game published by Sierra On-Line in 1993 for MS-DOS[^ref-1][^ref-19]. The Sierra Chest and PCGamingWiki credit its development to [[Jeff Tunnell]]'s label Jeff Tunnell Productions[^ref-34][^ref-19], while MobyGames, Wikipedia and the contemporary reviews credit [[Dynamix]][^ref-1][^ref-2][^ref-32]. Described by *Electronic Entertainment* as "Rube Goldberg meets Wile E. Coyote," it is a spin-off of The Incredible Machine that replaces the original's machine parts with animated cartoon characters[^ref-32]. *Computer Gaming World* called it "a difficult game to describe because it moves beyond the boundaries of the genre into a new generation of software toys"[^ref-30].
+Sid & Al's Incredible Toons is a puzzle game for DOS, published by [[Sierra On-Line]] in November 1993[^ref-37][^ref-1]. It takes the contraption-building of [[1992 - The Incredible Machine|The Incredible Machine]] and hands it to a cartoon cat and mouse[^ref-32]. *Electronic Entertainment* summed it up as "Rube Goldberg meets Wile E. Coyote"[^ref-32].
 
-The game has about 100 puzzles, each a Rube Goldberg-style machine with crucial parts missing[^ref-4]. The title characters, Sid E. Mouse and Al E. Cat, are both puzzle pieces and protagonists; a Home of the Underdogs review reproduced on MyAbandonware credits Tunnell with having "catapulted the already addictive concept of The Incredible Machines" into new territory by adding "two hapless cartoon characters"[^ref-5]. Classic Gaming Network reviewer Bokkie wrote that "While TIM might get credit for the originality of the idea, Sid and Al definitely gets glory for perfecting it"[^ref-6].
+It was designed by [[Jeff Tunnell]], Chris Cole and [[Brian Hahn]][^ref-29]. The work was done at [[Jeff Tunnell Productions]], while the copyright belonged to [[Dynamix]][^ref-34][^ref-37].
 
-The retail box included 8 trading cards and a poster[^ref-1], and the game has a puzzle editor for building new challenges[^ref-4][^ref-29]. It was followed in 1994 by The Incredible Toon Machine for Windows, which added head-to-head play[^ref-34][^ref-8][^ref-21].
+Most reviews were strong, with several scores between 82% and 89%[^ref-15][^ref-36][^ref-40]. The main complaint was that it changed too little from the earlier games[^ref-38][^ref-43]. An updated version, [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]], followed for Windows and Macintosh in 1994[^ref-21].
 
 > [!info]- Game Info
-> **Developer:** [[Jeff Tunnell Productions]][^ref-34] (credited to [[Dynamix]] by MobyGames and Wikipedia[^ref-1][^ref-2])
+> **Developer:** [[Jeff Tunnell Productions]][^ref-34] (copyright and box credit: [[Dynamix]][^ref-37][^ref-1])
 > **Designer:** [[Jeff Tunnell]], Chris Cole, [[Brian Hahn]][^ref-33]
 > **Publisher:** [[Sierra On-Line]][^ref-1]
 > **Engine:** The Incredible Machine engine[^ref-30]
 > **Platforms:** MS-DOS[^ref-1][^ref-19]
-> **Release Year:** 1993
+> **Release Year:** 1993[^ref-37]
 > **Series:** The Incredible Machine
 > **Protagonist:** Sid E. Mouse / Al E. Cat
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-Sid & Al's Incredible Toons has a simple premise: a mouse and a cat at war. MobyGames' description says Sid Mouse and Al E. Cat "have probably never heard of Tom & Jerry, but they're just as single-minded: any means to hurt the adversary is a good one"[^ref-1]. *Computer Gaming World* described the pair as looking "like washed up rejects of a by-gone cartoon era"; depending on the puzzle, Al may have to catch Sid, or Sid may have to destroy Al[^ref-29].
+There is no plot beyond the feud between Al E. Cat and Sid Mouse. In some puzzles Al has to catch Sid, and in others Sid has to destroy Al[^ref-29]. Both can be lured about the screen with food, Al with fish and Sid with cheese[^ref-32].
 
-TV Tropes notes that the game treats its puzzles less as gadgets and more as cartoon productions the player is directing[^ref-11]. Al is a greedy cat[^ref-5] who will eat Sid given the chance[^ref-6]; CGW noted that he will also wolf down dead fish, bananas and bubble gum[^ref-29].
-
-The supporting cast includes Eunice the elephant, Bik the dragon and Hildegard Hen[^ref-29]. According to CGW, Bik spews fire when bumped, Eunice vacuums up peanuts, tosses objects and runs from Sid in terror, and Hildegard lays an egg when bumped[^ref-29].
+They share the stage with Bik Dragon, who breathes fire when bumped, and Eunice Elephant, who sucks up peanuts and runs from Sid in terror. Hildegard Hen lays an egg when bumped[^ref-29].
 
 ## Gameplay
 
 ### Interface and Controls
 
-Sid & Al's Incredible Toons uses a point-and-select interface[^ref-1]. Players choose parts from a separate window, position them on the screen and start the machine to see whether it works[^ref-4]. Each puzzle is shown as a single fixed 2D screen[^ref-12].
+Each puzzle fills one screen and states a goal. The player drags parts from a panel into the scene, then starts the action to see whether the contraption works[^ref-41][^ref-38]. Small icons on each part flip, stretch or turn it[^ref-41][^ref-28].
 
-Placed parts sprout small handles: the turtle flips a part horizontally, the dog flips it vertically, and other handles stretch or remove it[^ref-28]. Seven programmable "Pro-Parts" have functions that can be changed before a puzzle starts[^ref-28]. CGW gave the Ratapult (which can fire one or several boulders) and the timer as examples of adjustable parts[^ref-29].
+The game saves progress automatically, replacing the codes used in The Incredible Machine[^ref-29].
 
 ### Structure and Progression
 
-The 90 puzzles (including 15 padlocked bonus puzzles) are spread across four levels, and 10 more bonus puzzles can be unlocked[^ref-28]. The levels are[^ref-28][^ref-29]:
+There are 100 puzzles in four levels: Cake Walk, All Brawn, No Brains, Really, Really Hard and Looney Bin[^ref-29][^ref-41]. The first 30 are a tutorial[^ref-41][^ref-38].
 
-- **Cake Walk:** 30 tutorial puzzles that introduce the parts
-- **All Brawn, No Brains:** 15 regular puzzles plus 5 locked bonus puzzles
-- **Really, Really Hard:** 15 regular plus 5 locked bonus puzzles
-- **Looney Bin:** 15 regular plus 5 locked bonus puzzles
-
-Each solved puzzle reveals another piece of a picture on the Special Jigsaw screen. Solving all 90 puzzles gives the player a password, and entering it on the Jigsaw screen unlocks ten further puzzles in the Really, Really Hard and Looney Bin levels[^ref-28]. SuperCheats gives the password as "WIND"[^ref-14]. Solving those last ten earns a closing "victory celebration"[^ref-28].
+Most puzzles can be tried in any order. Some are locked until the others in their group are solved[^ref-41], and the last ten open only when the other 90 are done[^ref-29]. Each solved puzzle also uncovers a piece of a jigsaw picture, which reveals a password[^ref-28].
 
 ### Puzzles and Mechanics
 
-The goal of each puzzle is reached by filling in a Rube Goldberg-style device[^ref-4]. MobyGames' example is a piano hanging from a rope that has to fall on Al: open scissors placed next to the rope and a ball dropped onto them will cut it[^ref-4][^ref-1]. *Electronic Entertainment* listed tasks such as dropping an anvil on Al or feeding Sid a piece of cheese[^ref-32].
+*Computer Gaming World*'s reviewer counted 66 objects, not including the characters[^ref-29]. Gears, pulleys, belts and ropes return from The Incredible Machine. New parts include the Ratapult, which fires boulders, and the Chow-Man Motor, a man who runs on a treadmill once he is fed[^ref-29].
 
-The Sierra Chest counts 71 different parts[^ref-28]; CGW's reviewer counted "66 different objects, not counting the characters"[^ref-29]. Parts include ropes, pulleys, balloons, trapdoors, catapults, bombs, electric hairdryers and motors[^ref-4]. CGW noted that gears, pulleys, conveyor belts, rope and the teeter-totter work much like their Incredible Machine counterparts, while new parts include the Chow-Man Motor and a two-part tunnel[^ref-29]. The game follows cartoon physics[^ref-11]; CGW's one quibble was that some characters and objects are "arbitrarily immune to the effects of gravity"[^ref-29].
+Seven parts can be programmed before the action starts, for example to set how many eggs Hildegard lays[^ref-15][^ref-28]. Unlike the earlier games, there is no time limit and no control over gravity[^ref-41][^ref-42].
 
-The built-in editor, HomeToons, offers a blank stage and every part. Players can save their puzzles and trade them, but the game cannot be set to recognize when a custom puzzle has been solved[^ref-29]. *Electronic Entertainment* noted that designers choose the parts, state the goal and pick the music[^ref-32]. User levels are saved as *.ITL files[^ref-19].
-
-CGW also praised smaller improvements over The Incredible Machine: progress saves automatically, the old password codes are gone, and Alt-S saves a screen dump to disk[^ref-29].
+An editor called HomeToons lets players build and save puzzles of their own. It can't tell when a homemade puzzle has been solved[^ref-29][^ref-36].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Sid & Al's Incredible Toons was well reviewed. Wayne Kawamoto of *Electronic Entertainment* (March 1994) called it "Rube Goldberg meets Wile E. Coyote" and "one of the best puzzle games on the market"[^ref-32]; Wikipedia records the magazine's score as 8 out of 10[^ref-2]. According to Wikipedia, the German magazine *PC Games* scored it 89 and *Wiz* 90[^ref-2]. The German magazine *Power Play* (issue 1/94) scored it 89% and gave it its "Besonders empfehlenswert" (especially recommended) badge[^ref-15], and the French magazine *Tilt* (issue 122, January 1994) gave it an "Intérêt" rating of 86%, with sub-scores of 85 for animation, 85 for sound effects and 78 for music[^ref-36].
+In *Computer Gaming World*, Neil Harris wrote: "It's exactly what I wanted from a sequel to The Incredible Machine. The puzzles are more challenging, the animation and sound effects are hysterically funny"[^ref-29]. *Electronic Entertainment* called it "one of the best puzzle games on the market"[^ref-32]. *PC Zone*'s verdict was "Zany, silly and highly addictive"[^ref-38].
 
-In *Computer Gaming World* #115 (February 1994), Neil Harris wrote: "It's exactly what I wanted from a sequel to The Incredible Machine. The puzzles are more challenging, the animation and sound effects are hysterically funny, and there are a host of small improvements"[^ref-29]. He praised the manual by Michael Waite and Richard Tunnell and predicted that the game "will certainly show up on best game of the year lists"[^ref-29]. In its June 1994 awards, CGW named the game one of two titles that "put new subject matter in the strategic orbit" in the Strategy Game of the Year category, which *Master of Orion* won[^ref-30]. Wikipedia describes it as a runner-up for that award[^ref-2].
+Others had seen it before. Ciarán Brennan of *PC Review* wrote that it was "just The Incredible Machine by another name – and third time around it doesn't really seem so incredible any more"[^ref-43]. One of *Computer Game Review*'s three critics called it "little more than a cartoon rehash", though another judged it "a definite keeper"[^ref-40]. Germany's *PC Player* thought it the best-presented game of the series but missed brilliant ideas in the puzzles[^ref-41].
 
-According to Wikipedia, *PC Gamer UK* ranked Sid & Al's Incredible Toons 24th in its 1994 list of the best computer games of all time[^ref-2].
+| Publication | Score | Notes |
+|-------------|-------|-------|
+| PC Games (Germany) | 89% | March 1994, p. 33, Lars Geiger; rating for fun[^ref-44] |
+| Power Play (Germany) | 89% | January 1994, pp. 30-33[^ref-15] |
+| Computer Game Review | 86% | January 1994, p. 56; three critics gave 85, 92 and 82[^ref-40] |
+| Tilt (France) | 86% | January 1994, pp. 38-40; rating for interest[^ref-36] |
+| Génération 4 (France) | 85% | January 1994, p. 97, Yann Renouard[^ref-45] |
+| Pelit (Finland) | 85 | February 1994, p. 27, Ossi Mäntylahti[^ref-46] |
+| ASM (Germany) | 10/12 | February 1994, p. 26[^ref-47] |
+| Play Time (Germany) | 83% | February 1994, p. 41, Herbert Aichinger; rating for fun[^ref-48] |
+| PC Zone (UK) | 82 | March 1994, p. 80, Chris Anderson[^ref-38] |
+| Electronic Entertainment | 8/10 | March 1994, p. 90, Wayne Kawamoto[^ref-32] |
+| PC Player (Germany) | 78 | February 1994, p. 77, Heinrich Lenhardt[^ref-41] |
+| PC Joker (Germany) | 77% | January 1994, p. 71[^ref-42] |
+| PC Action (UK) | 67% | Issue 3, p. 46, Paul McNally[^ref-49] |
+| PC Review (UK) | 6/10 | March 1994, p. 95, Ciarán Brennan[^ref-43] |
+| Computer Gaming World | No score | February 1994, pp. 148-150, Neil Harris[^ref-29] |
+| MobyGames | 7.9/10 | Moby Score; critics average 82% from 17 ratings[^ref-1][^ref-16] |
+
+### Awards and Rankings
+
+- *Computer Gaming World* discussed the game alongside the finalists for its 1994 Strategy Game of the Year, which went to *Master of Orion*. It called the game "a strategic tribute to cartoon violence and invention"[^ref-30].
+- *Power Play* named it the best puzzle game of 1994[^ref-50].
+- *PC Gamer UK* placed it 24th in a 1994 list of the best computer games, according to Wikipedia[^ref-2].
+- In November 1996, *Computer Gaming World* listed it 12th among the funniest games of all time. It was also second in the magazine's reader poll of classic and puzzle games[^ref-31].
 
 ### Modern Assessment
 
-Retro sites still rate the game well. Users of Abandonware DOS rate it 4.07/5.00 (29 votes)[^ref-12], and MyAbandonware users rate it 4.48/5 (56 votes)[^ref-5]. Bokkie's April 2005 review on Classic Gaming Network gave it 65 points, and the site's users gave it 85.5% across 21 ratings[^ref-6].
-
-**Aggregate Scores:**
-- **MobyGames:** Moby Score 7.9; critics 82% (17 ratings); players 3.9/5 (14 ratings)[^ref-1][^ref-16]
-- **Abandonware DOS:** 4.07/5.00 (users)[^ref-12]
-- **MyAbandonware:** 4.48/5 (users)[^ref-5]
-- **GamePressure:** 8.1 (users)[^ref-7]
-- **Classic Gaming Network:** 65 points (staff review); 85.5% (users)[^ref-6]
-
-*Computer Gaming World*'s November 1996 fifteenth-anniversary issue placed the game 12th in "The Funniest Games Of All Time," writing that "Bouncing cartoon characters around Rube Goldberg-style devices was never this amusing before or since"[^ref-31]. The same issue's Computer Gaming Poll, a survey of CGW subscribers, ranked it second in "Top Classic/Puzzle Games" with a score of 7.18, behind *You Don't Know Jack* (8.06)[^ref-31]. MobyGames also lists a *Power Play* "Best Puzzle Game in 1994" award (issue 02/1995)[^ref-1].
+Jimmy Maher, in a history of the series, writes that the game "moved the gameplay into more forthrightly cartoon territory"[^ref-9].
 
 ## Development
 
 ### Origins
 
-*Series background (from The Digital Antiquarian's history of The Incredible Machine):* Jeff Tunnell and Damon Slye first discussed a machine construction set when they founded Dynamix in 1983, while Electronic Arts' *Pinball Construction Set* was popular[^ref-9]. Jimmy Maher names the *Mouse Trap* board game and DMA Design's *Lemmings* as further influences on The Incredible Machine[^ref-9]. Tunnell stepped down as head of Dynamix to found Jeff Tunnell Productions in early 1992 and made The Incredible Machine its first project[^ref-9].
-
-Sid & Al's Incredible Toons followed. Maher writes that it "moved the gameplay into more forthrightly cartoon territory"[^ref-9]. CGW's awards coverage likewise says Tunnell "turned his fascinating The Incredible Machine engine into a strategic tribute to cartoon violence and invention"[^ref-30]. MobyGames credits Ryan Hahn with the original game concept[^ref-33].
+Jeff Tunnell left the running of Dynamix in early 1992 to start Jeff Tunnell Productions, whose first project was The Incredible Machine[^ref-9]. Incredible Toons reused its engine[^ref-30]. MobyGames credits the original concept to Ryan Hahn[^ref-33].
 
 ### Production
 
-Sources differ on the developer credit. The Sierra Chest, PCGamingWiki and the Dynamix Wiki name Jeff Tunnell Productions[^ref-34][^ref-19][^ref-22], while MobyGames and Wikipedia name Dynamix[^ref-1][^ref-2]. Contemporary reviews called it a Dynamix game[^ref-29][^ref-32], and *Electronic Entertainment* listed it as a DOS release priced at $49.95[^ref-32]. Sierra On-Line published it[^ref-1].
-
-The Sierra Chest dates the release to November 5, 1993[^ref-28], while GamePressure lists June 7, 1993[^ref-7]. The finished game has about 100 puzzles, 71 parts, 99 sound effects and 30 songs[^ref-28]. It was one of three Sierra games, along with The Even More Incredible Machine and *Gabriel Knight: Sins of the Fathers*, sold in an unusually shaped "origami box"[^ref-34].
+Sources split over the developer's name. The copyright record lists Dynamix as author and owner, and nearly every magazine called it a Dynamix game[^ref-37][^ref-32][^ref-41]. *PC Review* and the Sierra Chest name Jeff Tunnell Productions[^ref-43][^ref-34].
 
 **Development Credits (DOS version):**[^ref-33]
 - **Producer:** Jeffrey Tunnell
@@ -120,89 +121,38 @@ The Sierra Chest dates the release to November 5, 1993[^ref-28], while GamePress
 - **Art Director:** Brian Hahn
 - **Animation:** Brian Hahn, Sherry Wheeler
 - **Artists:** Rhonda Conley, Brian Thompson
-- **Puzzlomaniacs:** Ryan Carothers, Chris Cole, Eli Hayworth, Kevin Ryan, Jeffrey Tunnell, [[Richard Tunnell]], Michael Wayte
-- **Music / Sound Effects:** Timothy Steven Clarke, Brian Hahn, Jan Paul Moorhead, Ken Rogers, Christopher Stevens
-- **Manual Writing:** Richard Tunnell, Michael Waite
-- **Manual, Poster & Trading Cards Design:** Shawn Bird
+- **Puzzle Designers:** Ryan Carothers, Chris Cole, Eli Hayworth, [[Kevin Ryan]], Jeffrey Tunnell, [[Richard Tunnell]], Michael Wayte
+- **Music and Sound Effects:** Timothy Steven Clarke, Brian Hahn, Jan Paul Moorhead, Ken Rogers, Christopher Stevens
+- **Manual:** Richard Tunnell, Michael Waite
 - **Original Game Concept:** Ryan Hahn
-
-### Voice Cast
-
-In the DOS original some sound effects are spoken (a gun says "Bang")[^ref-6]. The CD-ROM release of The Incredible Toon Machine has voice-over animations before each puzzle[^ref-34].
 
 ### Technical Achievements
 
-The game runs on The Incredible Machine's engine[^ref-30]. Seven parts carry a "computer" handle that lets them be programmed, for example to set how many eggs Hildegard will lay[^ref-28].
+The game runs in 640×480 with 16 colors, which *Tilt* said allowed fine control over where objects were placed[^ref-36]. Players can choose from 30 tunes[^ref-42][^ref-28].
 
-The 30-track soundtrack includes pieces listed as "Bach," "Mozart," "Strauss" and "Where Has My Little Dog Gone"[^ref-18].
-
-### Technical Specifications
-
-**DOS Version:**
-- **Processor:** Intel 386SX (GamePressure lists 25 MHz)[^ref-7][^ref-19]
-- **RAM:** 2 MB[^ref-7][^ref-19]
-- **Operating System:** DOS 5.0[^ref-19]
-- **Graphics:** VGA[^ref-19]
-- **Sound:** Adlib, General MIDI, Pro Audio Spectrum, PS/1 Audio Card, Roland MT-32 (and LAPC-I), Sound Blaster, Sound Blaster Pro[^ref-1]
-- **Input:** Mouse[^ref-1]
-- **Media:** 3.5" Floppy Disk, 5.25" Floppy Disk[^ref-1]
-
-**Save System:**
-- Configuration file: RESOURCE.CFG[^ref-19]
-- Save game file: TOONS.SAV; user puzzles: *.ITL[^ref-19]
-
-Sierra released an STB video card update (STBVID) to fix the "blank video" problem that some Sierra Family (Dynamix) games had on STB video cards[^ref-35][^ref-22].
-
-### Cut Content
-
-No cut content is documented in the available sources.
+**System Requirements:** a 386SX with 2 MB of memory, VGA graphics, a mouse and about 3.5 MB of disk space[^ref-38][^ref-40]. One *Computer Game Review* critic found it "aggravatingly slow" on a 386[^ref-40].
 
 ### Version History
 
-| Version | Date | Platform | Notes |
-|---------|------|----------|-------|
-| 1.0 | November 5, 1993 | IBM PC/DOS | Initial release[^ref-28] |
-| STBVID patch | Undated | DOS | Fix for STB video card "blank video" issue[^ref-35][^ref-22] |
+| Version | Date | Notes |
+|---------|------|-------|
+| US release | November 11, 1993 | First publication date in the copyright record;[^ref-37] the Sierra Chest gives November 5[^ref-28] |
+| French version | By January 1994 | Game and manual in French, distributed by Coktel Vision[^ref-36] |
+| STB update | Undated | Cures a blank screen on STB video cards[^ref-35] |
 
-### Technical Issues
-
-Players with STB video cards could get a blank screen, which the STBVID update fixed[^ref-35][^ref-22]. The game uses manual-based "Toon Box" copy protection: you fill in empty windows using the manual[^ref-28][^ref-19].
+The list price was $49.95 in the United States and £39.99 in Britain[^ref-32][^ref-38]. Sierra sold it by mail for $34.99 that winter[^ref-51]. The box included eight trading cards and a poster[^ref-1]. A Macintosh version was announced for February 1994[^ref-36], but none is listed by MobyGames[^ref-1].
 
 ### Easter Eggs and Trivia
 
-- **Quarky Balloon Character:** The character inside the balloons is Quarky from *Quarky and Quaysoo's Turbo Science*[^ref-13].
-
-- **Johnny Castaway References:** The icon for programming an item is a little island, a nod to *Screen Antics: Johnny Castaway*. Several sounds also come from that screensaver, including Johnny's humming and Mermaid Marie's chirping[^ref-13].
-
-- **Secret Bonus Puzzles:** Solving all 90 puzzles (including the padlocked bonus puzzles) reveals a password that unlocks 10 more puzzles[^ref-28][^ref-14].
-
-- **Tom & Jerry Comparison:** MobyGames' description and The Digital Antiquarian both compare Sid and Al to Tom & Jerry[^ref-1][^ref-9].
-
-- **Japanese Crossover:** In 1996 a Japan-only version of this game for PlayStation and Sega Saturn replaced the toon characters and objects with monsters and items from Capcom's *Ghosts 'n Goblins*[^ref-11]; see [[1996 - Arthur to Astaroth no Nazo Makaimura - Incredible Toons]].
+- The face inside the balloons is Quarky, from [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]][^ref-13].
+- Some sounds come from the screen saver *Johnny Castaway*, including Johnny's humming[^ref-13].
+- The manual's cover is a parody of *TV Guide*[^ref-29].
 
 ## Legacy
 
-### Sales and Commercial Impact
+The Incredible Toon Machine updated the game in 1994 with 130 new puzzles and a mode for two players to compete[^ref-21].
 
-No sales figures were found. The game was followed by an expanded re-release, The Incredible Toon Machine (1994)[^ref-34][^ref-8].
-
-### Collections
-
-The game is no longer sold and circulates on abandonware sites[^ref-12][^ref-5]. The Incredible Toon Machine, the expanded follow-up, was released in 1994 for Windows 3.x and the classic Mac OS[^ref-8]. The 1996 Japanese PlayStation and Saturn version was based on this game[^ref-11].
-
-### Fan Projects
-
-No organized fan projects are documented. The HomeToons editor lets players save their own puzzles to disk and trade them[^ref-29].
-
-### Related Publications
-
-- **Game Manual:** Written by Richard Tunnell and Michael Waite and needed for the Toon Box copy protection[^ref-33][^ref-28]
-- **Trading Cards:** 8 cards included with retail packaging[^ref-1]
-- **Poster:** Included with retail packaging[^ref-1]
-
-### Critical Perspective
-
-Writing about the whole series, Jimmy Maher says it was "more than just one of the pioneers of casual games in the abstract: it became the urtext of the entire genre of so-called 'physics simulators'"[^ref-9]. For this entry specifically, *Computer Gaming World* said the game "moves beyond the boundaries of the genre into a new generation of software toys"[^ref-30], and Classic Gaming Network's reviewer credited it with "perfecting" The Incredible Machine's idea[^ref-6].
+In 1996 Capcom released a Japanese version for PlayStation and Sega Saturn, with characters from *Ghosts 'n Goblins*[^ref-52]. See [[1996 - Arthur to Astaroth no Nazo Makaimura - Incredible Toons]].
 
 ## Downloads
 
@@ -235,22 +185,12 @@ Writing about the whole series, Jimmy Maher says it was "more than just one of t
 
 [^ref-1]: [MobyGames – Sid & Al's Incredible Toons](https://www.mobygames.com/game/3116/sid-als-incredible-toons/) – developer/publisher, game description (Tom & Jerry comparison, piano example), ratings, awards, specs, packaging contents, related games
 [^ref-2]: [Wikipedia – Sid & Al's Incredible Toons](https://en.wikipedia.org/wiki/Sid_%26_Al%27s_Incredible_Toons) – developer, review scores (Electronic Entertainment, PC Games, Wiz), CGW award, PC Gamer UK ranking
-[^ref-4]: [Internet Archive – MS-DOS Version](https://archive.org/details/msdos_Sid__Als_Incredible_Toons_1993) – game description: ~100 puzzles, parts list, supporting characters, editor
-[^ref-5]: [MyAbandonware – Sid & Al's Incredible Toons](https://www.myabandonware.com/game/sid-al-s-incredible-toons-1md) – user rating, Home of the Underdogs review text, DOSBox compatibility
-[^ref-6]: [Classic Gaming Network – Sid & Al's Incredible Toons (Wayback, 5 July 2022)](https://web.archive.org/web/20220705043310/http://www.classic-gaming.net/game/64/) – Bokkie review (65 points, April 2005), user rating 85.5% (21 ratings)
-[^ref-7]: [GamePressure – Sid & Al's Incredible Toons](https://www.gamepressure.com/games/sid-als-incredible-toons/zbdbe) – system requirements, release date, user rating
-[^ref-8]: [PCGamingWiki – The Incredible Toon Machine](https://www.pcgamingwiki.com/wiki/The_Incredible_Toon_Machine) – sequel release (Windows 3.x and Mac OS, 1994)
 [^ref-9]: [The Digital Antiquarian – The Incredible Machine](https://www.filfre.net/2018/06/the-incredible-machine/) – Jimmy Maher, series origins, Jeff Tunnell Productions, sequels, influence
-[^ref-11]: [TV Tropes – Sid and Al's Incredible Toons](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SidAndAlsIncredibleToons) – toon physics, Incredible Toon Machine cutscenes, 1996 Japanese version
-[^ref-12]: [Abandonware DOS](https://www.abandonwaredos.com/abandonware-game.php?abandonware=Sid+&gid=2512) – user rating, graphics description, series info
 [^ref-13]: [Sierra Chest – Easter Eggs](https://sierrachest.com/index.php?a=games&id=319&title=sid-and-als-incredible-toons&fld=eggs) – Quarky reference, Johnny Castaway sounds
-[^ref-14]: [SuperCheats – Bonus Levels](https://www.supercheats.com/pc/sidalsincredibletoons.htm) – WIND password cheat
-[^ref-15]: [Kultboy – Power Play 1/94](https://www.kultboy.com/index.php?site=t&id=3347) – scan of the Power Play review (p. 30–32): 89% overall, graphics 66%, sound 87%
+[^ref-15]: [Power Play (Germany), January 1994](https://archive.org/details/Power.Play.N70.1994.01) – pp. 30-33: 89%, graphics 66%, sound 87%; seven programmable parts
 [^ref-16]: [MobyGames – Reviews](https://www.mobygames.com/game/3116/sid-als-incredible-toons/reviews/) – critic average 82% (17 ratings), player average 3.9/5 (14 ratings)
-[^ref-18]: [Sierra Chest – Music](https://www.sierrachest.com/index.php?a=games&id=319&title=sid-and-als-incredible-toons&fld=music) – soundtrack track listing
 [^ref-19]: [PCGamingWiki – Sid & Al's Incredible Toons](https://www.pcgamingwiki.com/wiki/Sid_%26_Al%27s_Incredible_Toons) – developer, save file locations, system requirements, copy protection
 [^ref-21]: [MobyGames – The Incredible Toon Machine](https://www.mobygames.com/game/9601/the-incredible-toon-machine/) – sequel: 130 new puzzles, player-versus-player mode
-[^ref-22]: [Dynamix Fandom Wiki](https://dynamix.fandom.com/wiki/Sid_%26_Al%27s_Incredible_Toons) – developer credit, STBVID patch
 [^ref-28]: [Sierra Chest – Walkthrough](https://sierrachest.com/index.php?a=games&id=319&title=sid-and-als-incredible-toons&fld=walkthrough) – release date, puzzle counts, 71 parts, Pro-Parts, 99 sound effects, 30 songs, Toon Box, bonus puzzles
 [^ref-29]: [Computer Gaming World #115 (February 1994), pp. 148–150](https://archive.org/details/Computer_Gaming_World_Issue_115) – Neil Harris, "Saturday Morning Fever!" review
 [^ref-30]: [Computer Gaming World #119 (June 1994)](https://archive.org/details/Computer_Gaming_World_Issue_119) – Premier Awards, Strategy Game of the Year coverage
@@ -260,3 +200,18 @@ Writing about the whole series, Jimmy Maher says it was "more than just one of t
 [^ref-34]: [Sierra Chest – Sid & Al's Incredible Toons](https://sierrachest.com/index.php?a=games&id=319&title=sid-and-als-incredible-toons) – developer, origami box, Incredible Toon Machine re-release details
 [^ref-35]: [Sierra Help Pages – The Incredible Machine Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/TheIncredibleMachineUpdates.html) – STB video card Update (STBVID) listed under Sid & Al's Incredible Toons
 [^ref-36]: [Tilt #122 (January 1994), pp. 38–40](https://archive.org/details/Tilt122) – review of Incredible Toons: Intérêt 86% (graphics 82, animation 85, music 78, sound effects 85)
+[^ref-37]: [US Copyright Office – Sid & Al's incredible toons, PA0000691829](https://publicrecords.copyright.gov/detailed-record/voyager_11509170) – author and claimant Dynamix, Inc.; first published November 11, 1993
+[^ref-38]: [PC Zone (UK), March 1994](https://archive.org/details/PC_Zone_12_March_1994) – p. 80, Chris Anderson: 82; requirements, price
+[^ref-40]: [Computer Game Review, January 1994](https://archive.org/details/computer-game-review-and-cd-rom-entertainment-january-1994) – p. 56: 86%
+[^ref-41]: [PC Player (Germany), February 1994](https://archive.org/details/PC-Player-German-Magazine-1994-02) – pp. 76-77, Heinrich Lenhardt: 78; levels and locked puzzles
+[^ref-42]: [PC Joker (Germany), January 1994](https://archive.org/details/pc_joker_1994_01) – p. 71: 77%; 30 tunes, no time limit or gravity setting
+[^ref-43]: [PC Review (UK), March 1994](https://archive.org/details/pc-review-29) – p. 95, Ciarán Brennan: 6
+[^ref-44]: [PC Games (Germany), March 1994](https://archive.org/details/PC.Games.N018.1994.03-fl0n) – pp. 32-33, Lars Geiger: 89% for fun
+[^ref-45]: [Génération 4 (France), No. 62 (January 1994)](https://archive.org/details/generation4-magazine-062) – p. 97, Yann Renouard: interest 85%
+[^ref-46]: [Pelit (Finland), February 1994](https://archive.org/details/pelit199402) – p. 27, Ossi Mäntylahti: 85
+[^ref-47]: [Aktueller Software Markt (Germany), February 1994](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1994.02) – p. 26: 10 of 12
+[^ref-48]: [Play Time (Germany), February 1994](https://archive.org/details/play-time-1994-02) – pp. 40-41, Herbert Aichinger: fun 83
+[^ref-49]: [PC Action (UK), issue 3](https://archive.org/details/pc-action-03) – p. 46, Paul McNally: 67%
+[^ref-50]: [Power Play (Germany), February 1995](https://archive.org/details/powerplaymagazine-1995-02) – p. 124: "Bestes Denkspiel: The Incredible Toons"
+[^ref-51]: [InterAction, Winter 1993 (Sierra On-Line)](https://archive.org/details/019_InterAction_Volume_6_Number_3_Holiday_1993) – p. 59: order form, "New!", $34.99
+[^ref-52]: [Japanese Wikipedia – Arthur to Astaroth no Nazo Makaimura](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%81%A8%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%AD%E3%83%88%E3%81%AE%E8%AC%8E%E9%AD%94%E7%95%8C%E6%9D%91) – Capcom arrangement of "Incredible Toons", August 30, 1996

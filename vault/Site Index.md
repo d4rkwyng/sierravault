@@ -498,7 +498,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Incredible Machine
 
 - **1992** — [[1992 - The Incredible Machine|The Incredible Machine]] — Last Updated: 2026-12-24
-- **1993** — [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] — Last Updated: 2026-12-05
+- **1993** — [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] — Last Updated: 2027-01-01
 - **1993** — [[1993 - The Even More Incredible Machine|The Even More Incredible Machine]] — Last Updated: 2026-12-31
 - **1994** — [[1994 - The Incredible Machine 2|The Incredible Machine 2]] — Last Updated: 2026-12-20
 - **1994** — [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]] — Last Updated: 2026-12-24
