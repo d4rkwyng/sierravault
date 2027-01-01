@@ -10,7 +10,7 @@ series: Trophy Bass
 engine: Proprietary (Dynamix)
 protagonist: Player-created angler
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-22'
+last_updated: '2027-01-01'
 description: Trophy Bass is a 1995 bass fishing simulation developed by Dynamix and
   published by Sierra On-Line for Windows and Macintosh, endorsed by the Bass Anglers
   Sportsman Society and set on five real American bass lakes.
@@ -18,7 +18,7 @@ tags: [1990s, dynamix, sierra, trophy-bass]
 ---
 # Trophy Bass
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -192,7 +192,7 @@ MobyGames lists both a "Windows" and a "Windows 16-bit" release, and Computer Ga
 
 ### Sales and Commercial Impact
 
-By November 1997, Trophy Bass and its sequel had sold over half a million units combined.[^ref-23] In July 1999, CNET Gamecenter reported that Field & Stream Trophy Bass and Trophy Bass 2 Deluxe "have sold more than 1.5 million copies to date."[^ref-44] Maher counts the Trophy Bass line as Dynamix's most profitable, writing that it was "eclipsed, in fact, only by the unrivaled king of Wal-Mart software: *Deer Hunter*."[^ref-6]
+By November 1997, Trophy Bass and its sequel had sold over half a million units combined.[^ref-23] Its lead programmer, Steve Letsom, gave a higher figure in a letter to *PC Games* the next year: over 750,000 copies of the first game alone, 500,000 of them for less than $10.[^ref-47] In July 1999, CNET Gamecenter reported that Field & Stream Trophy Bass and Trophy Bass 2 Deluxe "have sold more than 1.5 million copies to date."[^ref-44] Maher counts the Trophy Bass line as Dynamix's most profitable, writing that it was "eclipsed, in fact, only by the unrivaled king of Wal-Mart software: *Deer Hunter*."[^ref-6]
 
 ### Franchise Evolution
 
@@ -273,3 +273,4 @@ MobyGames lists Trophy Bass as included in six compilations: 3 Free (King's Ques
 [^ref-44]: [CNET Gamecenter – "Trophy Bass 3D Hits the Shelves" (Bill McClendon, July 6, 1999; Archive.org)](https://web.archive.org/web/20000817165812/http://www.gamecenter.com/News/Item/0,3,0-2946,00.html) – predecessors sold more than 1.5 million copies; Trophy Bass 3D's 15 lakes and 30 species
 [^ref-45]: [MobyGames – Trophy Bass 2 Deluxe](https://www.mobygames.com/game/20481/) – Windows and Windows 16-bit releases dated 1998
 [^ref-46]: [MobyGames – Trophy Bass critic list (archived January 2026)](https://web.archive.org/web/20260117044345/https://www.mobygames.com/game/4831/trophy-bass/) – PC Gamer 90, Coming Soon 84, World Village 80, CGW 80, GameSpot 76, Joystick 72, Power Play 67, PC Joker 67, PC Player 53, PC Games (Germany) 42
+[^ref-47]: [PC Games (US), October 1998, p. 24 – letter from Steve Letsom (Internet Archive)](https://archive.org/details/pc-games-october-1998/page/n23/mode/1up) – "The original Trophy Bass (not TB2) has sold over 750,000 copies, but 500,000 of those were at below $10"

@@ -91,6 +91,10 @@ GameSpot's 2004 history of the studio gave totals to that date.[^ref-gs-papyrus]
 
 David Lester, who founded Impressions Games, recalled in an interview that Caesar II and Caesar III "both sold about 2.5 million copies around the world", several times what Sierra reported in the 1990s.[^ref-lester]
 
+### Fishing games
+
+Steve Letsom, lead programmer of the original *[[1995 - Trophy Bass|Trophy Bass]]*, wrote in 1998 that it had sold over 750,000 copies, 500,000 of them for less than $10.[^ref-letsom] CNET Gamecenter reported in July 1999 that *Field & Stream Trophy Bass* and *[[1996 - Front Page Sports - Trophy Bass 2|Trophy Bass 2 Deluxe]]* had sold more than 1.5 million copies between them.[^ref-gc-bass]
+
 ### Half-Life and Counter-Strike
 
 Valve's totals for copies sold in shops, published in December 2008, leave out downloads through Steam.[^ref-hl-sales][^ref-hl-gd]
@@ -194,3 +198,5 @@ On February 20, 1996, CUC International announced that it would buy Sierra in a 
 [^ref-vu-c4]: [GamesIndustry.biz — Vivendi Universal Games Announces Development of Caesar IV (August 18, 2005)](https://www.gamesindustry.biz/vivendi-universal-games-announces-development-of-sierra-entertainments-caesartm-iv) — "the million unit plus selling Caesar III"
 [^ref-gs-ee]: [GameSpot — Empire Earth Expansion Ships (September 17, 2002)](https://www.gamespot.com/articles/empire-earth-expansion-ships/1100-2880491/) — "sold more than 1 million copies worldwide, according to Sierra"
 [^ref-lester]: [Companies Made Simple — Real Business Case Study: David Lester](https://www.companiesmadesimple.com/blogs/inspiration-start-up-stories/real-business-case-study-david-lester)
+[^ref-letsom]: [PC Games (US), October 1998, p. 24 — letter from Steve Letsom (Internet Archive)](https://archive.org/details/pc-games-october-1998/page/n23/mode/1up) — "The original Trophy Bass (not TB2) has sold over 750,000 copies, but 500,000 of those were at below $10"
+[^ref-gc-bass]: [CNET Gamecenter — Trophy Bass 3D Hits the Shelves (Bill McClendon, July 6, 1999; Wayback)](https://web.archive.org/web/20000817165812/http://www.gamecenter.com/News/Item/0,3,0-2946,00.html) — "have sold more than 1.5 million copies to date"
