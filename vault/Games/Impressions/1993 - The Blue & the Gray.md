@@ -11,14 +11,14 @@ series: "Micro Miniatures"
 engine: null
 protagonist: null
 sierra_lineage: "Sierra Label (Impressions)"
-last_updated: '2026-12-04'
+last_updated: '2027-01-01'
 description: "Edward Grabowski's The Blue & The Gray is a 1993 American Civil War wargame from Impressions that combines a turn-based strategic campaign with real-time Micro Miniatures battles; Sierra later reissued it for Windows 95."
 tags: [1990s, impressions, strategy, wargame, civil-war, micro-miniatures, edward-grabowski]
 composer: ["William Sherman Barnard"]
 ---
 # Edward Grabowski's The Blue & The Gray
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -42,13 +42,13 @@ Reception was sharply divided. Electronic Games gave the DOS version 87%, while 
 
 ## Story Summary
 
-The game has no story in the adventure-game sense. It is a historical campaign that begins with the war's opening months.[^ref-1] According to MobyGames, the player "control[s] either the Federal (blue) or Confederate (gray) army, starting in July 1861" and has four years to win by capturing the other side's cities and defeating its armies.[^ref-1] The computer uses historical records to set the recruitment of forces and the availability of weapons over time, so that both sides have roughly the resources they had in the real war.[^ref-1] At significant dates, a screen describes a historical battle of the actual war. Brooks found these interludes interesting but noted that they rarely matched what was happening in the player's own campaign.[^ref-6]
+The game has no story in the adventure-game sense. It is a historical campaign that begins with the war's opening months.[^ref-1] According to MobyGames, the player "control[s] either the Federal (blue) or Confederate (gray) army, starting in July 1861" (a strategic-map screenshot in CU Amiga is dated July 4, 1861[^ref-26]) and has four years to win by capturing the other side's cities and defeating its armies.[^ref-1] The computer uses historical records to set the recruitment of forces and the availability of weapons over time, so that both sides have roughly the resources they had in the real war.[^ref-1] At significant dates, a screen describes a historical battle of the actual war. Brooks found these interludes interesting but noted that they rarely matched what was happening in the player's own campaign.[^ref-6]
 
 ## Gameplay
 
 ### Interface and Controls
 
-The game is mouse-driven. On the strategic map, the right mouse button selects a unit and the left button issues movement orders, in what Computer Gaming World likened to a Windows-style interface.[^ref-6] Ships and railroad units often have to be moved hex by hex, and an "undo" command reverses the most recent order.[^ref-6] Amiga reviewers found the controls the weakest point. Amiga Format complained that the system was "so insensitive you find yourself having to click three or four times", and CU Amiga's Paul Presley said the battle interface needed to be "more useable".[^ref-11]
+The game is mouse-driven. On the strategic map, the right mouse button selects a unit and the left button issues movement orders, in what Computer Gaming World likened to a Windows-style interface.[^ref-6] Ships and railroad units often have to be moved hex by hex, and an "undo" command reverses the most recent order.[^ref-6] Amiga reviewers found the controls the weakest point. Amiga Format complained that the system was "so insensitive you find yourself having to click three or four times", and CU Amiga's Paul Presley said the game "needs a more usable battle interface".[^ref-11][^ref-26] Battles run at one of ten speed settings.[^ref-27]
 
 ### Structure and Progression
 
@@ -72,23 +72,25 @@ In battle, units can be grouped into large formations or used individually. Amig
 |---|---|---|
 | ASM 12/93 (December 1993) | DOS | 10/12[^ref-1][^ref-23] |
 | Electronic Games (January 1994), Ed Dille | DOS | 87%[^ref-9] |
-| PC Zone #10 (January 1994) | DOS | 78%[^ref-1][^ref-10] |
+| PC Zone #10 (January 1994) | DOS | 78%[^ref-10] |
 | Computer Gaming World #114 (January 1994), M. Evan Brooks | DOS | No score[^ref-6] |
 | PC Joker | DOS | 28%[^ref-1] |
 | The One #67 (April 1994), Matt Broughton | Amiga | 72%[^ref-12] |
-| CU Amiga (April 1994), Paul Presley | Amiga | 69%[^ref-11][^ref-12] |
+| CU Amiga (April 1994), Paul Presley | Amiga | 69%[^ref-26] |
 | Amiga Power #36 (April 1994), Steve Faragher | Amiga | 66%[^ref-11][^ref-12] |
-| Amiga Dream #5 (March 1994) | Amiga | 65%[^ref-12] |
-| Amiga Computing #74 (June 1994), Stevie Kennedy | Amiga | 60%[^ref-11][^ref-12] |
+| Amiga Dream #5 (March 1994), Gregory Halliday | Amiga | 65%[^ref-12][^ref-28] |
+| Amiga Computing #74 (June 1994), Stevie Kennedy | Amiga | 60%[^ref-11][^ref-27] |
 | Amiga Format #57 (March 1994), Rob Mead | Amiga | 52%[^ref-11][^ref-12][^ref-24] |
 | Amiga Joker (March 1994), Manfred Duy | Amiga | 19%[^ref-11][^ref-12] |
-| Amiga Games (May 1994), Markus Geltenpoth | Amiga | 5%[^ref-12][^ref-21] |
+| Amiga Games (May 1994), Markus Geltenboth | Amiga | 5%[^ref-29] |
 
 Electronic Games' Ed Dille called it "a very satisfying look at the Civil War". He added that purists "will appreciate the loyalty the system maintains to the essence of combat during the period".[^ref-9] PC Zone concluded: "Despite these criticisms and a strange bug that prevented units from leaving trains this is a great effort from Impressions that will go a long way towards erasing the memory of the earlier games."[^ref-10]
 
 Computer Gaming World's M. Evan Brooks praised the graphics as "well executed" and the sound as "superb". He noted that the background music includes "Battle Hymn of the Republic, Roll, Alabama, Roll, Fall of Charleston and Goober Peas".[^ref-6] His objection was historical: "It looks like A House Divided, but it plays like Parcheesi." He argued that missing economics, foreign recognition and leadership rules "make any similarities of B&G to the American Civil War merely coincidental".[^ref-6] His verdict: "First 'impressions' do count, and I initially was very impressed with B&G. It was only after delving into the system that I discovered its shortcomings."[^ref-6]
 
-The Amiga press was split. CU Amiga's Paul Presley called it "A good wargame, let down by the actual combat section", and Amiga Power's Steve Faragher summed it up as "Interesting, informative and uniformly dull".[^ref-11] Amiga Format's Rob Mead found it "too tedious for anyone but the most ardent wargamers". Amiga Joker gave it 19% and the verdict "Schrott" ("junk").[^ref-11] Amiga Computing's Stevie Kennedy, by contrast, decided that "the war gaming fan will find enough in this game to warrant buying it".[^ref-11]
+The Amiga press was split. CU Amiga's Paul Presley called it "A good wargame, let down by the actual combat section"[^ref-26], and Amiga Power's Steve Faragher summed it up as "Interesting, informative and uniformly dull".[^ref-11] Amiga Format's Rob Mead found it "too tedious for anyone but the most ardent wargamers". Amiga Joker gave it 19% and the verdict "Schrott" ("junk").[^ref-11] Amiga Computing's Stevie Kennedy, by contrast, decided that "the war gaming fan will find enough in this game to warrant buying it".[^ref-27]
+
+The lowest mark came from Germany's Amiga Games, which scored the game's motivation at 0%. The magazine listed the two disks as its one good point, since they could be reused as blanks, and its reviewer called the game a historic low.[^ref-29]
 
 ### Commercial Performance
 
@@ -104,7 +106,7 @@ Home of the Underdogs calls it "Probably one of the worst Civil War games ever m
 
 Computer Gaming World reported on the game in its June 1993 issue as "the next proposed title in Impressions' 'Miniature Series'", due in the second quarter. Impressions promised "superb graphics, a campaign game and fully animated battles", with up to 200 animated figures in each battle.[^ref-2] At the European Computer Trade Show that year, Grabowski told CGW: "We are using some of the best people available to ensure the most historical accurate miniatures wargame...this will be the best release, and we are very excited by it."[^ref-3] By November 1993, CGW reported that the title would carry the designer's name, "not to be outdone by Sid Meier in the name recognition department".[^ref-5]
 
-In an interview printed with the Electronic Games review, Grabowski said: "I've played miniatures for about 20 years, so this system has been influenced by a lot of different rules. The closest ancestor of The Blue & Gray model is a game I did about three years ago called Rourke's Drift."[^ref-9] He added that a first battleset with Gettysburg, Antietam and Second Bull Run was in the works, "as well as an option for modem play".[^ref-9]
+In an interview printed with the Electronic Games review, Grabowski said: "I've played miniatures for about 20 years, so this system has been influenced by a lot of different rules. The closest ancestor of The Blue & Gray model is a game I did about three years ago called Rourke's Drift."[^ref-9] He added that a first battleset with Gettysburg, Antietam and Second Bull Run was in the works, "as well as an option for modem play".[^ref-9] No sign of either being released has been found.
 
 ### Production
 
@@ -118,12 +120,12 @@ MobyGames lists the DOS team as follows:[^ref-1]
 - **Testing:** Christopher J. Foster, Louis Ely
 - **Manuals:** Christopher J. Foster, Hosea Battles Jr.
 
-The package contained four manuals: a technical supplement and tutorial, a campaign manual, a Micro Miniatures battle manual, and a history of the Civil War.[^ref-6] Impressions' advertising promised "a FREE copy of a specially commissioned book on the Civil War". Brooks reported that limited editions also included a video about the war.[^ref-4][^ref-6] Amiga Computing described the history as "an excellent 180-page history of the Civil War".[^ref-11]
+The package contained four manuals: a technical supplement and tutorial, a campaign manual, a Micro Miniatures battle manual, and a history of the Civil War.[^ref-6] Impressions' advertising promised "a FREE copy of a specially commissioned book on the Civil War". Brooks reported that limited editions also included a video about the war.[^ref-4][^ref-6] Amiga Computing described the history as "an excellent 180-page history of the Civil War".[^ref-27]
 
 ### Technical Specifications
 
-- **DOS:** 286 or better, VGA graphics, 2.6 MB hard drive space and a mouse. Sound support included AdLib (Gold), Aria, Gravis UltraSound, Roland and Sound Blaster (Pro). One or two players, no copy protection.[^ref-6]
-- **Amiga:** 1 MB RAM. Lemon Amiga and Amiga Computing list it on two disks, while CU Amiga lists three. It could be installed to hard disk.[^ref-11][^ref-12]
+- **DOS:** 286 or better, VGA graphics, 2.6 MB hard drive space and a mouse; Electronic Games and PC Zone both give 4 MB of hard drive space.[^ref-6][^ref-9][^ref-10] Sound support included AdLib (Gold), Aria, Gravis UltraSound, Roland and Sound Blaster (Pro). One or two players, no copy protection.[^ref-6]
+- **Amiga:** 1 MB RAM. Lemon Amiga and Amiga Computing list it on two disks, while CU Amiga lists three. It could be installed to hard disk.[^ref-12][^ref-26][^ref-27]
 
 ### Version History
 
@@ -136,7 +138,7 @@ The package contained four manuals: a technical supplement and tutorial, a campa
 
 ## Legacy
 
-The Blue & The Gray's engine became the basis for Grabowski's next Impressions wargame. In its CES report for March 1994, Computer Gaming World said that *D-Day* was "Based on an improved The Blue & The Gray engine" and would add distinctions between leaders.[^ref-8]
+The Blue & The Gray's engine became the basis for Grabowski's next Impressions wargame. In its CES report for March 1994, Computer Gaming World said that *D-Day* was "Based on an improved The Blue & The Gray engine" and would add distinctions between leaders. Impressions was not yet sure whether that game would support modem play.[^ref-8]
 
 After Sierra acquired Impressions, the game returned under the Sierra name. *The Great Civil War* (1998), published by Sierra On-Line, bundled "an updated, native Windows 95 version" of The Blue & The Gray with Impressions' *Robert E. Lee: Civil War General* and *Grant – Lee – Sherman: Civil War Generals 2*.[^ref-15] Sierra also sold it on its own as a 1998 Windows 95 CD-ROM.[^ref-16]
 
@@ -147,7 +149,7 @@ After Sierra acquired Impressions, the game returned under the Sierra name. *The
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently sold on GOG or Steam.
+- Not listed on Steam or GOG when last checked (Steam in January 2027, GOG in December 2026).
 
 **Download / Preservation**
 - [Internet Archive – Edward Grabowski's The Blue & The Gray (DOS)](https://archive.org/details/msdos_Edward_Grabowskis_The_Blue__The_Gray_1993)[^ref-22]
@@ -186,8 +188,11 @@ After Sierra acquired Impressions, the game returned under the Sierra name. *The
 [^ref-18]: [Wikipedia – Impressions Games](https://en.wikipedia.org/wiki/Impressions_Games) – founded by David Lester, sold to Sierra On-Line in 1995, catalogue listing The Blue & The Gray (1993)
 [^ref-19]: [MyAbandonware – Edward Grabowski's The Blue & The Gray](https://www.myabandonware.com/game/edward-grabowski-s-the-blue-the-gray-22c) – alternate title Edward Grabowski's Nord et Sud, Germany and US release, scanned manuals
 [^ref-20]: [GameFAQs – Edward Grabowski's The Blue & The Gray](https://gamefaqs.gamespot.com/pc/631629-edward-grabowskis-the-blue-and-the-gray) – 1993 release, Edward Grabowski Communications Ltd. developer, Impressions Games publisher
-[^ref-21]: [Kultboy – Amiga Games 5/94 test](http://www.kultboy.com/index.php?site=t&id=4819) – scan of the Amiga Games review (5%)
 [^ref-22]: [Internet Archive – Edward Grabowski's The Blue & The Gray (DOS)](https://archive.org/details/msdos_Edward_Grabowskis_The_Blue__The_Gray_1993) – DOS preservation item, Impressions Games, 1993
 [^ref-23]: [Internet Archive – Aktueller Software Markt 12/93](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1993.12/page/n158/mode/1up) – "Last Minute" review of The Blue and The Gray (PC, Impressions), Urteil 10, ASM Hit; page folio "12/93"
 [^ref-24]: [Amiga Magazine Rack – The Blue and the Gray review, Amiga Format 57 (Mar 1994)](https://amr.abime.net/review_3009) – page 68 scan, Rob Mead, 52%; folio reads "March 1994"
 [^ref-25]: [MobyGames – Edward Grabowski](https://www.mobygames.com/person/31791/edward-grabowski/) – biography: "Ed founded Edward Grabowski Communications Ltd. in October 1994"
+[^ref-26]: [CU Amiga, April 1994 (Internet Archive)](https://archive.org/details/cuamiga-magazine-050/page/n72) – p. 74, Paul Presley: 69%, £29.99, three disks; map screenshot dated July 4, 1861
+[^ref-27]: [Amiga Computing #74, June 1994 (Internet Archive)](https://archive.org/details/amiga-computing-magazine-074/page/n148) – p. 149: 60%, £34.99, two disks, ten battle speed settings, "an excellent 180-page history"
+[^ref-28]: [Amiga Magazine Rack – The Blue and the Gray](https://amr.abime.net/review_9348) – magazine review index for the Amiga version
+[^ref-29]: [Amiga Games, May 1994 (Internet Archive)](https://archive.org/details/Amiga_Games_1994-05/page/n38) – review signed Markus Geltenboth: Gameplay 10%, Grafik 19%, Sound 5%, Motivation 0%, Gesamt 5%
