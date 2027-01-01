@@ -10,20 +10,20 @@ series: Mixed-Up Mother Goose
 engine: SCI2.1
 protagonist: Child Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-21'
+last_updated: '2027-01-01'
 description: Mixed-Up Mother Goose Deluxe is Sierra On-Line's 1995 Windows and Macintosh remake of Roberta Williams' nursery-rhyme adventure for pre-school children, with new graphics and a soundtrack that sets each rhyme in a different musical style.
 composer: [Guy Whitmore]
 tags: [1990s, educational, mixed-up-mother-goose, roberta-williams, sci, sierra]
 ---
 # Mixed-Up Mother Goose Deluxe
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-Mixed-Up Mother Goose Deluxe is a 1995 remake of Roberta Williams' children's adventure Mixed-Up Mother Goose, developed and published by Sierra On-Line for Windows and Macintosh[^ref-1]. MobyGames describes it as "another updated version" of the game with "a new set of graphics" and "a redone soundtrack that has all of the nursery rhymes played in different musical styles"[^ref-1]. Sierra pitched it at children aged 3 to 6, teaching "logic, organization and memory skills"[^ref-4]. Sierra's own *InterAction* magazine listed it as "Ages 3 to 6" at $39.95 for Windows and Macintosh CD-ROM[^ref-27], and a 1996 MacAddict order-card listing also gives ages 3-6[^ref-30].
+Mixed-Up Mother Goose Deluxe is a CD-ROM game for preschool children, published by [[Sierra On-Line]] in 1995 for Windows and Macintosh[^ref-1][^ref-34]. It is a remake of [[Roberta Williams]]' [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]], with new high-resolution artwork and a new set of songs by composer Guy Whitmore[^ref-27].
 
-Sierra Chest counts it as the fourth installment of the game and describes it as "updated for multimedia computers" with high-resolution graphics and digitized music and voice[^ref-4]. The version before it was the 1991 VGA/Multimedia CD remake[^ref-12]. The box also included a music CD of the game's songs, which Sierra's advertising called "a free bonus audio CD of the 18 songs in the game"[^ref-4][^ref-25].
+The child explores Mother Goose Land and returns lost objects to 18 nursery-rhyme characters, each of whom then sings[^ref-27][^ref-35]. Sierra aimed it at ages 3 to 6[^ref-35][^ref-36]. The box also held an audio CD of the songs[^ref-27][^ref-11].
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-1]
@@ -40,88 +40,90 @@ Sierra Chest counts it as the fourth installment of the game and describes it as
 
 ## Story Summary
 
-The player's chosen character starts out tucked up in bed, and after a short dream sequence arrives outside the house of Mother Goose, who laments that her rhymes are mixed up because the nursery rhyme characters have lost the items they need[^ref-11]. "Little Bo Peep has lost her sheep; the cat's lost his fiddle; there's lots of trouble in Mother Goose Land"[^ref-8]. The child reunites 18 animated characters with their lost items, and each character then performs its song with animation and text so the child can sing along[^ref-4][^ref-7].
+The player's character starts out tucked up in bed and dreams of arriving at Mother Goose's house[^ref-11]. Her rhymes are mixed up because the characters have lost the things they need: "Little Bo Peep has lost her sheep; the cat's lost his fiddle; there's lots of trouble in Mother Goose Land"[^ref-35]. The child puts each rhyme right by finding the missing object[^ref-11].
 
 ## Gameplay
 
 ### Interface and Controls
 
-The child picks a boy or girl character and enters a name, then starts in a bedroom filled with objects to click on; the adventure begins when the child clicks the book[^ref-1]. Movement is point-and-click, and the game saves automatically on quitting[^ref-11]. There is no on-screen text for the spoken dialogue, but when a character asks for an item, a picture of it is shown[^ref-11].
+The child picks one of 12 on-screen children, then clicks the book in the bedroom to begin[^ref-34][^ref-27]. The mouse controls all movement, and the game saves itself on quitting[^ref-11]. Progress is stored under the chosen character, so the manual advises each child in a household to pick a different one[^ref-35].
+
+Small windows along the edges of the screen control walking speed, volume and conversation, and open a map[^ref-34]. Dialogue is spoken rather than written, but a picture appears of any item a character asks for[^ref-11]. The words of each song are shown as it plays[^ref-34][^ref-35].
 
 ### Structure and Progression
 
-There are 18 mini-quests, such as finding Jack and Jill's pail or Bo Peep's sheep[^ref-11]. Items are picked up when the character walks near them, and there is only one inventory slot: picking up a new item drops the one already held on that screen[^ref-11]. An egg carton at the bottom left of the screen fills with golden eggs as quests are completed[^ref-11]. A world map can be used for navigation and to hear completed rhymes again, and Mother Goose can tell the player where each object is[^ref-1]. Sierra's *InterAction* preview says the player selects one of 12 player characters, who are "hipper" than in the original and "physically and culturally diverse"[^ref-27].
+There are 18 errands, such as finding Jack and Jill's pail or Bo Peep's sheep[^ref-11]. An egg carton at the bottom of the screen gains a golden egg for each rhyme repaired[^ref-11][^ref-34].
 
 ### Puzzles and Mechanics
 
-The items, and at least one of the nursery rhyme characters, are placed randomly, so they are not in the same place each time a game is started[^ref-11]. Metzomagic's reviewer noted that children need to remember where the characters and objects are, and where they have dropped items[^ref-11].
+Walking close to an item picks it up. The child can hold only one thing at a time, so a new item replaces the old one, which is left behind on that screen[^ref-11][^ref-34]. Objects are placed at random in each new game[^ref-11][^ref-27].
 
 ## Reception
 
 ### Contemporary Reviews
 
+Frank Sereno of the online magazine ST Report wrote that the characters were "more lifelike" than in the original and that the game was "filled with many humorous animations". Sereno's only complaint was that the child's character could get caught behind objects[^ref-34]. Metzomagic's Rosemary Young called it "the perfect title to buy as a starting out computer game"[^ref-11].
+
+Reviewers for teachers were a little cooler. *ACTTive Technology* praised the graphics and sound but thought the game "better suited for children four to eight"[^ref-36]. Children's Software Revue found it "clearly more of a game than an educational endeavor", and its reviewers worried that there was too little to do. Their young testers "loved this program"[^ref-37].
+
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| Metzomagic (Rosemary Young, Feb 1996) | 4 out of 5 stars | "This is the perfect title to buy as a starting out computer game"[^ref-11] |
-| Quandary (as listed by MobyGames) | 80% | MobyGames' only critic score for the game[^ref-1] |
+| ST Report | 8.75/10 | June 9, 1995, Frank Sereno; average of six ratings[^ref-34] |
+| Metzomagic | 4/5 | February 1996, Rosemary Young[^ref-11] |
+| Children's Software Revue | "Good" | August/September 1995, as listed in a 1998 guide for teachers[^ref-37] |
+| ACTTive Technology | No score | Fall 1995, p. 9, Letha Clark[^ref-36] |
 
-### Modern Assessment
+### Awards
 
-| Site | Score |
-|------|-------|
-| MobyGames players | 4.0 out of 5 (2 ratings)[^ref-1] |
-| GameFAQs users | "Great" (8 ratings)[^ref-10] |
-| MyAbandonware users | 4.29 out of 5 (35 votes)[^ref-3] |
-| OldGames.sk | 75%; user average 82% (3 votes)[^ref-13] |
+In 1997 the Developmental Software Awards and the Florida Department of Education both rated Deluxe "Excellent"[^ref-37].
 
-In July 2026 MyAbandonware called it "still a popular pre-school / toddler title amongst retrogamers"[^ref-33].
+Sierra's advertising for Deluxe also lists prizes from the Parents' Choice Foundation, *Child* magazine and the Software Publishers Association[^ref-38]. Those were won by earlier versions, as Sierra's own magazine makes clear[^ref-27].
 
 ## Development
 
 ### Origins
 
-Sierra had remade Mixed-Up Mother Goose twice before Deluxe: an SCI version in 1990, and a VGA/Multimedia CD version in 1991 in which the rhymes were given voices and sung[^ref-12]. MobyGames describes that 1991 version as featuring "VGA graphics, complete digitized speech along with improved animations"[^ref-26]. Wikipedia calls Deluxe the final remake, with "further improved SVGA graphics and a bonus audio CD, as well as the introduction of different melodies and styles of music"[^ref-12]. A MobyGames user review compares Deluxe with the earlier "CD/Disk version" and calls it "similar to the last version released, with most of the assets from that game reused here"[^ref-1].
+Sierra had already remade the 1987 game twice, in 1990 and again in 1991 as a CD-ROM with recorded speech[^ref-12][^ref-26]. Sierra said the original had sold more than 500,000 copies[^ref-27]. In a 1996 German interview, Roberta Williams put the figure at over 200,000[^ref-39].
 
 ### Production
 
-MobyGames credits 37 people (32 professional roles and 5 thanks)[^ref-16]. Roberta Williams is credited as designer, Wendy Albee as producer, Marcia Bales as lead artist, and Ellen Ratajak, Robert W. Lindsley and Oliver Brelsford as lead programmers[^ref-16]. Guy Whitmore composed the music[^ref-16][^ref-7]; *InterAction* credits him with 18 all-new songs, each in a different musical style, and says an audio CD of the new songs, with an instrumental-only version of each and printed lyrics, was included[^ref-27]. Rhonda Matson is credited as Spanish expert[^ref-16].
+The backgrounds began as paintings. They were converted to digital form, and five artists then retouched them pixel by pixel[^ref-27].
 
-The bonus soundtrack CD, composed by Guy Whitmore, is catalogued on VGMdb with a release date of June 1, 1995, as a Sierra On-Line enclosure marked "Not for Sale (U.S.)" and "Comes with the game"[^ref-31]. The Sierra Help Pages describe it as the extra audio CD that came with the game, with music that can be played separately and instrumental versions that a child can sing along with (karaoke)[^ref-32]. Both sources list the 18 songs followed by an instrumental version of each[^ref-31][^ref-32].
+Whitmore wrote 18 new songs, each in its own style. Little Jack Horner sings reggae, the Old Woman Who Lives in the Shoe sings the blues, and others use zydeco, rap, bluegrass and country. Roberta Williams is heard as a digital sample in one of them[^ref-27].
 
-The nursery rhymes are set in many popular music styles, "from Reggae to Blues to Country and Western," according to Metzomagic[^ref-11]. Sierra's own advertisement told readers: "Imagine 'Little Jack Horner' done in reggae"[^ref-25]. *InterAction* also named zydeco, rap and bluegrass among the styles, said the Old Woman Who Lives in the Shoe sings her "Livin' In the Shoe Blues", and noted that Roberta Williams herself "makes an appearance as a digital sample in one of the songs"[^ref-27].
-
-According to *InterAction*, the backgrounds were first created as original paintings and then transferred to a digital format, after which five artists retouched them pixel by pixel[^ref-27].
-
-### Voice Cast
-
-New voice and singing talent is credited alongside "all the character voices from previous versions"[^ref-16]:
-
-| Actor | Role |
-|-------|------|
-| Kayce Glasse | Voice/singing talent[^ref-16] |
-| September Luketz | Voice/singing talent[^ref-16] |
-| Sione Unga | Voice/singing talent[^ref-16] |
-| Bob Wickline | Voice/singing talent[^ref-16] |
+**Development Credits:**[^ref-16]
+- **Designer:** [[Roberta Williams]]
+- **Producer:** Wendy Albee
+- **Lead Artist:** Marcia Bales
+- **Lead Programmers:** Ellen Ratajak, Robert W. Lindsley, Oliver Brelsford
+- **Composer:** Guy Whitmore
+- **Audio Engineer:** Kevin Cannon
+- **Voices and Singing:** Kayce Glasse, September Luketz, Sione Unga, Bob Wickline, and voices from the earlier versions
+- **Spanish Expert:** Rhonda Matson
 
 ### Technical Achievements
 
-| Feature | Specification |
-|---------|--------------|
-| Engine | SCI2.1; ScummVM's detection notes report interpreter version 2.100.002[^ref-23], which the ScummVM wiki lists under SCI21 (middle) for the Windows release; the wiki's 1995-03-27 date belongs to its separate "Windows interpreter only" entry[^ref-24] |
-| Media | CD-ROM[^ref-1] |
-| Input | Mouse[^ref-1] |
-| Requirements (1996 retail listings) | A 386 PC running Windows 3.1, or a Macintosh, with 8 MB of RAM and a mouse, per Columbia House CD-ROM Direct order cards in *Computer Gaming World* (April 1996) and *MacAddict* (November 1996)[^ref-29][^ref-30] |
-| Languages | English and Spanish[^ref-11][^ref-25]; in Spanish mode the songs are sung in English with subtitles, according to Sierra's *InterAction* magazine[^ref-27]; the European release adds French and German[^ref-9] |
+The game can be played in English or Spanish. In Spanish the songs are still sung in English, with subtitles[^ref-27].
 
-Most of the game's resources stay on the CD. The Windows executable must be launched with the path to its RESOURCE.CFG file, or it fails with a "Title not found" error[^ref-18]. In user comments on MyAbandonware, one player reports running the Windows 3.x version under DOSBox, which boots the Windows 3.1 included in the download, and another used winevdm but found the game stuck at 640x480; a third reports that the Mac download would not open on OS X 10.10.5, with a message that it "may be damaged or incomplete"[^ref-3].
+It uses version 2.100.002 of Sierra's SCI engine[^ref-23]. ScummVM rates the Windows version "Excellent" and does not support the Macintosh version[^ref-22].
+
+**System Requirements:** published figures vary. ST Report gave a 386/33 with 4 MB of memory and Windows 3.1, or a color Macintosh with System 6.0.7[^ref-34]. Mail-order listings in 1996 asked for 8 MB[^ref-29][^ref-30].
+
+### Version History
+
+| Version | Date | Notes |
+|---------|------|-------|
+| US release | By June 9, 1995 | Sierra had announced it for May;[^ref-27] reviewed for Windows and Macintosh on June 9[^ref-34] |
+| German edition | 1995 | *Gänseliesel: Musikalisches Suchspiel*, Coktel; for ages 4 to 8[^ref-40][^ref-41] |
+| French edition | Copyright 1998 | *Ballades au pays de Mère l'Oie*, Coktel Vision, as catalogued by France's national library[^ref-42] |
+
+*ACTTive Technology* said the game "hit the market" in September 1995, writing about the Macintosh version[^ref-36]. A European disc carries English, French, German and Spanish[^ref-9].
 
 ## Legacy
 
-Sierra's own *InterAction* magazine (Spring 1995) said the original Mixed-Up Mother Goose had sold over 500,000 copies and "won numerous awards", naming the Software Publishers Association's Best Early Education Program and the "Parents' Choice Award: Best Classic Program"; these are Sierra's claims about the original game, not an independent record[^ref-27]. The Amazon product listing for Deluxe says it is the "Winner of the Parent's Choice Classic Software Award" and lists the "Children's Software Award for Preschoolers - Parenting Magazine"[^ref-19]. Sierra's December 1995 advertisement for Deluxe in *PC Gamer* did not name individual awards, saying only that the list of awards Mixed-Up Mother Goose had won "could fill up the rest of this page", and claimed the game had "introduced more than 500,000 little ones to the computer"[^ref-25].
+Williams said in 1996 that Deluxe had sold "quite well" in the United States ("recht gut verkauft")[^ref-39]. Sierra included it in the *King's Quest Collection Series* in 1997[^ref-28].
 
-According to the archive.org uploader, Coktel Vision released the game in Europe with English, Latin American Spanish, French and German options[^ref-9]. MobyGames lists Coktel Vision as distributor of the 1995 Windows releases in France, with Sierra On-Line as publisher[^ref-1]. The archive.org uploader's description says the French and German options are "fully dubbed, even the songs"[^ref-9], and the ISO's file list shows RESOURCE.AUD files in the disc root and in its French, German and Spanish folders[^ref-9]. The localized titles were *Ballades au pays de Mère l'Oie* (French), *Gänseliesel Musikalisches Suchspiel* (German) and *Baladas en el País de la Madre Ganso* (Spanish)[^ref-1]. The game was also included in *King's Quest: Collection Series* (1997)[^ref-1], which Sierra's Fall 1997 *InterAction* described as all seven King's Quest adventures plus three more Roberta Williams games, Deluxe among them (#73120, DOS/Win CD, $39.95)[^ref-28].
-
-ScummVM supports the Windows version (game ID `sci:mothergoosehires`) at "Excellent" level; the Macintosh version is listed as unsupported[^ref-22].
+Its random placement of objects influenced Sierra's [[1995 - Shivers|Shivers]]. Marcia Bales, who designed that game, wrote: "I liked the way that Mixed-Up Mother Goose Deluxe played, which is what inspired me to do Shivers this way"[^ref-43]. Whitmore brought September Luketz back to sing in the sequel, [[1997 - Shivers Two - Harvest of Souls|Shivers Two]][^ref-44].
 
 ## Downloads
 
@@ -142,18 +144,11 @@ ScummVM supports the Windows version (game ID `sci:mothergoosehires`) at "Excell
 ## References
 
 [^ref-1]: [MobyGames - Mixed-Up Mother Goose Deluxe](https://www.mobygames.com/game/3327/mixed-up-mother-goose-deluxe/) – Description, platforms, critic and player scores, user review, alternate titles
-[^ref-3]: [MyAbandonware - Mixed-Up Mother Goose Deluxe](https://www.myabandonware.com/game/mixed-up-mother-goose-deluxe-3n7) – User rating and description; user comments on running the game
 [^ref-4]: [Sierra Chest - Mixed-Up Mother Goose Deluxe](https://www.sierrachest.com/index.php?a=games&id=236) – Target age, release history, platforms, music CD
-[^ref-7]: [NeverDieMedia - Mixed-Up Mother Goose Deluxe Soundtrack](https://www.neverdiemedia.com/products/mixed-up-mothergoose-deluxe-soundtrack-w-no-artwork) – Soundtrack CD listing, composer, premise
-[^ref-8]: [Sierra Chest - General](https://sierrachest.com/index.php?a=games&id=236&fld=general) – Story premise
 [^ref-9]: [Archive.org - Mixed-Up Mother Goose Deluxe (EU Multi4)](https://archive.org/details/mother_go) – European Coktel Vision release and languages (uploader's description; ISO file list shows RESOURCE.AUD in the root and the FRENCH, GERMAN and SPANISH folders)
-[^ref-10]: [GameFAQs - Mixed-Up Mother Goose Deluxe](https://gamefaqs.gamespot.com/pc/955308-mixed-up-mother-goose-deluxe) – User rating
 [^ref-11]: [Metzomagic - Mixed-up Mother Goose Deluxe Review](https://www.metzomagic.com/showArticle.php?index=118) – Rosemary Young, February 1996
 [^ref-12]: [Wikipedia - Mixed-Up Mother Goose](https://en.wikipedia.org/wiki/Mixed-Up_Mother_Goose) – Deluxe remake and the earlier 1990 and 1991 remakes
-[^ref-13]: [OldGames.sk - Mixed-Up Mother Goose Deluxe](https://www.oldgames.sk/en/game/mixed-up-mother-goose-deluxe/) – Site and user scores
 [^ref-16]: [MobyGames - Credits](https://www.mobygames.com/game/3327/mixed-up-mother-goose-deluxe/credits/windows/) – Windows credits
-[^ref-18]: [Vogons - Mixed-Up Mother Goose Deluxe thread](https://www.vogons.org/viewtopic.php?t=49581) – Launch requirements
-[^ref-19]: [Amazon - Mixed-up Mother Goose Deluxe](https://www.amazon.com/Mixed-up-Mother-Goose-Deluxe/dp/B00424KWVC) – Awards listed on the product page
 [^ref-22]: [ScummVM - Compatibility: Mixed-Up Mother Goose Deluxe](https://www.scummvm.org/compatibility/DEV/sci:mothergoosehires/) – Support level and platforms
 [^ref-23]: [ScummVM - SCI detection tables](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/detection_tables.h) – Mixed-Up Mother Goose Deluxe entries, interpreter version
 [^ref-24]: [ScummVM Wiki – Sierra Game Versions (Wayback, May 2024)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – SCI21 (middle) table: "Mixed-Up Mother Goose Deluxe (Windows interpreter only)", 2.100.002, 1995-03-27
@@ -163,6 +158,14 @@ ScummVM supports the Windows version (game ID `sci:mothergoosehires`) at "Excell
 [^ref-28]: [InterAction Magazine, Fall 1997](https://archive.org/details/InterAction_Magazine_Fall_1997_1997_Sierra_On-Line_US) – King's Quest Collection Series listing includes Mixed-Up Mother Goose Deluxe (#73120)
 [^ref-29]: [Computer Gaming World Issue 141 (April 1996) – Columbia House CD-ROM Direct order card](https://archive.org/details/Computer_Gaming_World_Issue_141) – Deluxe listed as Windows 3.1 or Macintosh, 8 MB, mouse
 [^ref-30]: [MacAddict Issue 3 (November 1996) – Columbia House CD-ROM Direct order card](https://archive.org/details/MacAddict-003-199611) – Deluxe listed for Windows 3.1 or Macintosh, 8 MB, mouse, ages 3-6
-[^ref-31]: [VGMdb - Mixed-Up Mother Goose Deluxe Bonus Soundtrack CD](https://vgmdb.net/album/3246) – Release date Jun 01, 1995, "Not for Sale (U.S.)", composer Guy Whitmore, tracklist with instrumental versions
-[^ref-32]: [Sierra Help Pages - Mixed-Up Mother Goose Deluxe Soundtrack](https://sierrahelp.com/Music/Mixed-UpMotherGooseDeluxeSoundtrack.html) – Bonus audio CD by Guy Whitmore, karaoke versions, tracklist
-[^ref-33]: [MyAbandonware - Mixed-Up Mother Goose Deluxe (Wayback Machine, July 20, 2026)](https://web.archive.org/web/20260720033153/https://www.myabandonware.com/game/mixed-up-mother-goose-deluxe-3n7) – Description since removed from the live page
+[^ref-34]: [ST Report No. 1123, June 9, 1995](https://archive.org/details/st-report-1123) – Frank Sereno, "The Kids' Computing Corner": review, ratings, requirements
+[^ref-35]: [King's Quest Collection Series manual (1997)](https://archive.org/details/Kings_Quest_-_Collection_Series_-_Manual) – p. 93: ages 3-6, 18 characters, saving
+[^ref-36]: [ACTTive Technology, Fall 1995 (ERIC)](https://archive.org/details/ERIC_ED414685) – p. 9, Letha Clark: review
+[^ref-37]: [Only the Best, 1998-99 (ASCD)](https://archive.org/details/micro_IA41155107_0697) – early childhood section, p. 7: evaluators' ratings and Children's Software Revue quotes
+[^ref-38]: [InterAction, Holiday 1995 (Sierra On-Line)](https://archive.org/details/025_InterAction_Volume_8_Number_3_Holiday_1995) – advertisement for Deluxe with awards list
+[^ref-39]: [PC Joker (Germany), 1996](https://archive.org/details/pcjoker-juli-1996-images) – p. 70: Roberta Williams interview
+[^ref-40]: [Gänseliesel: Musikalisches Suchspiel, German box scans](https://archive.org/details/gaenseliesel-mixed-up-mother-goose-deluxe-1995-pc) – "Copyright 1995 COKTEL", ages 4-8
+[^ref-41]: [PC Spiel (Germany), June 1996](https://archive.org/details/pc-spiel-1996-06) – p. 8: news item, ages four to eight, 89 DM
+[^ref-42]: [Bibliothèque nationale de France – Ballades au pays de mère l'oie](https://catalogue.bnf.fr/ark:/12148/cb384256860) – Coktel Vision, 1998 (cop.); parallel title Mixed-up Mother Goose Deluxe
+[^ref-43]: [Shivers manual](https://archive.org/details/Shivers_-_Manual) – Marcia Bales on the random-play style
+[^ref-44]: [Shivers Two: Harvest of Souls – The Official Strategy Guide (1997)](https://archive.org/details/shivers-two-harvest-of-souls-the-official-strategy-guide-1997-pc) – Guy Whitmore on September Luketz

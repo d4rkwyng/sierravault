@@ -609,7 +609,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1987** — [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] — Last Updated: 2026-12-07
 - **1990** — [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose]] — Last Updated: 2026-12-26
 - **1991** — [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Last Updated: 2026-12-30
-- **1995** — [[1995 - Mixed-Up Mother Goose Deluxe|Mixed-Up Mother Goose Deluxe]] — Last Updated: 2026-12-21
+- **1995** — [[1995 - Mixed-Up Mother Goose Deluxe|Mixed-Up Mother Goose Deluxe]] — Last Updated: 2027-01-01
 
 ## Monolith
 
