@@ -7,16 +7,16 @@ first_release: 1987
 last_release: 1993
 total_games: 5
 genre: "Adventure, Simulation"
-last_updated: '2026-12-14'
+last_updated: '2027-01-01'
 ---
 
 # Police Quest Series
 
-<small style="color: gray">Last updated: December 14, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-The Police Quest series is Sierra On-Line's police procedural adventure series. MobyGames describes the first three games as following Sonny Bonds, "a police officer in the fictional city of Lytton, California", designed under the supervision of former Highway Patrol officer Jim Walls.[^ref-1] The first game was created in 1987 and was reported to have been used as a training tool for police officers.[^ref-2]
+The Police Quest series is Sierra On-Line's police procedural adventure series. MobyGames describes the first three games as following Sonny Bonds, "a police officer in the fictional city of Lytton, California", designed under the supervision of former Highway Patrol officer Jim Walls.[^ref-1] The first game was created in 1987 and was reported to have been used as a training tool for police officers.[^ref-2] Sierra's annual reports put sales of the series at more than 400,000 copies in 1992, 700,000 in 1994 and 1.2 million in 1996.[^ref-37][^ref-38][^ref-39]
 
 Police Quest asks players to follow real police procedure. In the first game, "you'll also be late for the morning briefing, which will end the game abruptly" if you go it alone, and there is "a manual of department regulations you must virtually memorize in order to keep the game in motion for long."[^ref-12] One modern reviewer notes that "the game ends prematurely if you forget to check the tyres of your car before going out on patrol."[^ref-13]
 
@@ -178,3 +178,6 @@ The series' best-known legacy is its reported use in law enforcement training.[^
 [^ref-34]: [PCGamingWiki – Police Quest III: The Kindred](https://www.pcgamingwiki.com/wiki/Police_Quest_III:_The_Kindred) – Engines: SCI1
 [^ref-35]: [PCGamingWiki – Police Quest: Open Season](https://www.pcgamingwiki.com/wiki/Police_Quest:_Open_Season) – Engines: SCI2
 [^ref-36]: [Adventure Gamers – Police Quest 2: The Vengeance](https://web.archive.org/web/20250609145841/https://adventuregamers.com/article/police_quest_2_the_vengeance) – "The shift to the SCI0 interface was a time of overhaul for Sierra"
+[^ref-37]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1992, p. 6 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_1137/micro_IA41159622_1137%2007.%20G/page/n5/mode/1up) — "The Company has sold more than 400,000 copies of Police Quest products"
+[^ref-38]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1994, p. 4 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159616_0487/micro_IA41159616_0487%202.%20B/page/n3/mode/1up) — "The Company has released four titles and sold more than 700,000 copies in this series"
+[^ref-39]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — "five titles and sold more than 1.2 million copies"

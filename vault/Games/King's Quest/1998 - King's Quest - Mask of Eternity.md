@@ -11,13 +11,13 @@ series: King's Quest
 engine: 3Space (modified)
 protagonist: Connor
 sierra_lineage: Core Sierra
-last_updated: '2026-12-10'
+last_updated: '2027-01-01'
 description: 'King''s Quest: Mask of Eternity (1998) is a 3D action-adventure from Sierra Studios in which Connor, a tanner from Daventry, travels through seven worlds to recover the pieces of a shattered mask, the first King''s Quest not to star a member of the royal family.'
 tags: [1990s, adventure, king-s-quest, roberta-williams, sierra]
 ---
 # King's Quest: Mask of Eternity
 
-<small style="color: gray">Last updated: December 10, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -266,7 +266,7 @@ The speedrunning community has documented extensive workarounds, though guide au
 
 ### Sales and Commercial Impact
 
-Mask of Eternity's sales are disputed. Roberta Williams claimed in 1999 that it outsold LucasArts' Grim Fandango two-to-one, while admitting she was not privy to exact figures,[^ref-1] though its sales in the US by November 2000 were reportedly "only a fraction" of the 300,000-400,000 units sold by its immediate predecessors according to GameSpot.[^ref-1] In North America alone, the game sold 69,976 units in 2001.[^ref-1] In a 2002 interview, Westwood's Louis Castle, recalling the late-1990s adventure market, said "The best seller was King's Quest at 750,000". He did not name a specific title.[^ref-43]
+Mask of Eternity's sales are disputed. Roberta Williams claimed in 1999 that it outsold LucasArts' Grim Fandango two-to-one, while admitting she was not privy to exact figures,[^ref-1] though GameSpot later reported that its US sales were "only a fraction" of the 300,000 to 400,000 copies each of its predecessors had sold.[^ref-1] In North America alone, the game sold 69,976 units in 2001.[^ref-1] In a 2002 interview, Westwood's Louis Castle, recalling the late-1990s adventure market, said "The best seller was King's Quest at 750,000". He did not name a specific title.[^ref-43]
 
 **Awards and Nominations:**[^ref-1][^ref-24][^ref-36]
 - **Won:** Adventure Game of the Year – Digital Entertainment On-line

@@ -171,7 +171,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## A-10 Tank Killer
 
-- **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]] — Last Updated: 2026-12-05
+- **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]] — Last Updated: 2027-01-01
 - **1991** — [[1991 - A-10 Tank Killer v1.5|A-10 Tank Killer v1.5]] — Last Updated: 2026-12-03
 - **1996** — [[1996 - Silent Thunder - A-10 Tank Killer II|Silent Thunder: A-10 Tank Killer II]] — Last Updated: 2026-12-31
 
@@ -353,7 +353,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Front Page Sports
 
 - **1992** — [[1992 - Front Page Sports Football 92|Front Page Sports: Football]] — Last Updated: 2026-12-30
-- **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports Football Pro]] — Last Updated: 2026-12-06
+- **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports Football Pro]] — Last Updated: 2027-01-01
 - **1994** — [[1994 - Front Page Sports - Baseball Pro|Front Page Sports: Baseball '94]] — Last Updated: 2026-12-25
 - **1994** — [[1994 - Front Page Sports - Football Pro '95|Front Page Sports: Football Pro '95]] — Last Updated: 2026-12-31
 - **1995** — [[1995 - Front Page Sports - Football Pro '96|Front Page Sports Football Pro '96]] — Last Updated: 2026-12-29
@@ -532,11 +532,11 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II: Romancing the Throne]] — Last Updated: 2026-12-28
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III: To Heir Is Human]] — Last Updated: 2026-12-28
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Last Updated: 2027-01-01
-- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder!]] — Last Updated: 2026-12-09
+- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder!]] — Last Updated: 2027-01-01
 - **1990** — [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|Roberta Williams' King's Quest I: Quest for the Crown]] — Last Updated: 2026-12-31
 - **1992** — [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI: Heir Today, Gone Tomorrow]] — Last Updated: 2026-12-10
 - **1994** — [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII: The Princeless Bride]] — Last Updated: 2026-12-08
-- **1998** — [[1998 - King's Quest - Mask of Eternity|King's Quest: Mask of Eternity]] — Last Updated: 2026-12-10
+- **1998** — [[1998 - King's Quest - Mask of Eternity|King's Quest: Mask of Eternity]] — Last Updated: 2027-01-01
 - **2015** — [[2015 - King's Quest|King's Quest]] — Last Updated: 2026-12-25
 
 ## Krondor
@@ -606,7 +606,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Mixed Up
 
-- **1987** — [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] — Last Updated: 2026-12-07
+- **1987** — [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]] — Last Updated: 2027-01-01
 - **1990** — [[1990 - Mixed-Up Mother Goose (SCI Remake)|Mixed-Up Mother Goose]] — Last Updated: 2026-12-26
 - **1991** — [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Last Updated: 2026-12-30
 - **1995** — [[1995 - Mixed-Up Mother Goose Deluxe|Mixed-Up Mother Goose Deluxe]] — Last Updated: 2027-01-01
@@ -690,7 +690,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Red Baron
 
-- **1990** — [[1990 - Red Baron|Red Baron]] — Last Updated: 2026-12-30
+- **1990** — [[1990 - Red Baron|Red Baron]] — Last Updated: 2027-01-01
 - **1992** — [[1992 - Red Baron - Mission Builder|Red Baron: Mission Builder]] — Last Updated: 2026-12-30
 - **1997** — [[1997 - Red Baron II|Red Baron II]] — Last Updated: 2026-12-31
 - **1998** — [[1998 - Red Baron 3D|Red Baron 3D]] — Last Updated: 2026-12-27
@@ -803,7 +803,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2003** — [[2003 - SWAT - Global Strike Team|SWAT: Global Strike Team]] — Last Updated: 2026-12-08
 - **2005** — [[2005 - SWAT 4|SWAT 4]] — Last Updated: 2026-12-10
 - **2006** — [[2006 - SWAT 4 - The Stetchkov Syndicate|SWAT 4: The Stetchkov Syndicate]] — Last Updated: 2026-12-11
-- **2006** — [[2006 - SWAT Force|SWAT Force]] — Last Updated: 2026-12-21
+- **2006** — [[2006 - SWAT Force|SWAT Force]] — Last Updated: 2027-01-01
 - **2007** — [[2007 - SWAT - Target Liberty|SWAT: Target Liberty]] — Last Updated: 2026-12-08
 - **Cancelled** — [[CXL - SWAT - Urban Justice|SWAT: Urban Justice]] — Last Updated: 2026-12-11
 

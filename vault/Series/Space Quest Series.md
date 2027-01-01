@@ -7,12 +7,12 @@ first_release: 1986
 last_release: 1995
 total_games: 7
 genre: "Adventure, Comedy"
-last_updated: '2026-12-08'
+last_updated: '2027-01-01'
 ---
 
 # Space Quest Series
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -76,7 +76,7 @@ The games give Roger many ways to die. In *Space Quest II*, "there are many ways
 
 ## Critical Reception
 
-Sierra's annual report for the year ended March 31, 1996 said the company had "released six titles plus an anthology, and sold more than 1.2 million copies in this series."[^ref-41] *Space Quest II* was well received and seen by critics as an improvement over the first game.[^ref-2] In November 1996 *Computer Gaming World* named *Space Quest IV* the funniest game of all time: "Roger Wilco and friends transformed every sci-fi time-travel cliche".[^ref-25] The two games made after the Two Guys split, *Space Quest V* and *Space Quest 6*, "were never as well-regarded as those the Two Guys From Andromeda developed together," according to Game Developer.[^ref-4] The series as a whole has been called a set of "beloved cult classics" and influential adventure games of their era.[^ref-2]
+Sierra's annual report for the year ended March 31, 1996 said the company had "released six titles plus an anthology, and sold more than 1.2 million copies in this series."[^ref-41] The total had been 700,000 in the 1992 report and 850,000 in the 1994 one.[^ref-42][^ref-43] *Space Quest II* was well received and seen by critics as an improvement over the first game.[^ref-2] In November 1996 *Computer Gaming World* named *Space Quest IV* the funniest game of all time: "Roger Wilco and friends transformed every sci-fi time-travel cliche".[^ref-25] The two games made after the Two Guys split, *Space Quest V* and *Space Quest 6*, "were never as well-regarded as those the Two Guys From Andromeda developed together," according to Game Developer.[^ref-4] The series as a whole has been called a set of "beloved cult classics" and influential adventure games of their era.[^ref-2]
 
 ## Cancelled Projects
 
@@ -202,3 +202,5 @@ On October 12, 2026, MMMera, Inc. announced a new, original *Space Quest*, devel
 [^ref-39]: [Adventure Game Hotspot - Space Quest brand to relaunch in 2027 with original installment](https://adventuregamehotspot.com/announcement/7541/space-quest-brand-to-relaunch-in-2027-with-original-installment) – Jack Allin, October 13, 2026: "Release date 2027"; "players won't be walking in the space boots of Roger Wilco this time. Instead it's pilot Mayday McCoy"
 [^ref-40]: [Time Extension – SpaceVenture releasing to backers next month after a decade in development (August 2022)](https://www.timeextension.com/news/2022/08/spaceventure-releasing-to-backers-next-month-after-a-decade-in-development) – "This will arrive next month on Friday 16th September via email"
 [^ref-41]: [Sierra On-Line, Form 10-K for fiscal year ended March 31, 1996 (SEC EDGAR, Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "SPACE QUEST … The Company has released six titles plus an anthology, and sold more than 1.2 million copies in this series"
+[^ref-42]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1992, p. 6 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_1137/micro_IA41159622_1137%2007.%20G/page/n5/mode/1up) — "The Company has sold more than 700,000 copies of Space Quest products"
+[^ref-43]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1994, p. 4 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159616_0487/micro_IA41159616_0487%202.%20B/page/n3/mode/1up) — "The Company has released five titles and sold more than 850,000 copies in this series"

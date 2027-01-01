@@ -10,7 +10,7 @@ series: Police Quest / SWAT
 engine: Java
 protagonist: SWAT Team (Artilleryman and Expert)
 sierra_lineage: Post-Sierra
-last_updated: '2026-12-21'
+last_updated: '2027-01-01'
 description: SWAT Force is a 2D side-scrolling tactical action game for Java mobile
   phones, developed by Kaolink and published by Vivendi Universal Games; it was announced
   for European release from July 2005 and released in the United States on February 28, 2006.
@@ -18,7 +18,7 @@ tags: [2000s, police-quest-swat, sierra]
 ---
 # SWAT Force
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -162,7 +162,7 @@ SWAT Force was released as a standalone mobile title[^ref-1][^ref-17]. It should
 
 ### Related Games
 
-The series' later mobile title was SWAT Elite Troops (2008)[^ref-11]. The PC game Police Quest: SWAT (1995)[^ref-8][^ref-11] was designed by Tammy Dargan[^ref-8] and used full-motion video across four CD-ROMs[^ref-8]. It sold over 1 million units by March 2000[^ref-8] and was the 17th best-selling game of 1998 in the United States[^ref-8].
+The series' later mobile title was SWAT Elite Troops (2008)[^ref-11]. The PC game Police Quest: SWAT (1995)[^ref-8][^ref-11] was designed by Tammy Dargan[^ref-8] and used full-motion video across four CD-ROMs[^ref-8]. That game had sold over 1 million copies by March 2000[^ref-8].
 
 ### Related Publications
 

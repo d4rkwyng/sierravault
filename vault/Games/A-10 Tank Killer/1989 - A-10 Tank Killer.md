@@ -10,7 +10,7 @@ series: A-10 Tank Killer
 engine: 3Space
 protagonist: Unnamed A-10 Pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-05'
+last_updated: '2027-01-01'
 composer: [Alan McKean]
 description: A-10 Tank Killer is a combat flight simulation developed and published
   by Dynamix in December 1989 for DOS, with an Amiga port following in 1990-1991.
@@ -18,7 +18,7 @@ tags: [1980s, a-10-tank-killer, dynamix, sierra, simulation]
 ---
 # A-10 Tank Killer
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -177,7 +177,7 @@ The Amiga version was noted to have slower 3D graphics routines compared to the 
 
 ### Sales and Commercial Impact
 
-Sierra On-Line's annual report for the year ended March 31, 1996 describes an A-10 Tank Killer series of two titles that had sold more than 250,000 copies[^ref-23]; Wikipedia identifies the two as A-10 Tank Killer and Silent Thunder: A-10 Tank Killer II[^ref-10].
+Sierra said A-10 Tank Killer had sold more than 150,000 copies in its annual report for the year ended March 31, 1992, and more than 200,000 two years later.[^ref-34][^ref-35] The report for the year ended March 31, 1996 describes an A-10 Tank Killer series of two titles that had sold more than 250,000 copies[^ref-23]; Wikipedia identifies the two as A-10 Tank Killer and Silent Thunder: A-10 Tank Killer II[^ref-10].
 
 ### Collections
 
@@ -249,3 +249,5 @@ While the Amiga version disappointed some critics who found it technically infer
 [^ref-31]: [Wikipedia – Activision](https://en.wikipedia.org/wiki/Activision) – Activision changed its corporate name to Mediagenic in 1988 (Mediagenic era 1988–1991)
 [^ref-32]: [MobyGames – A-10 Tank Killer: Trivia](https://www.mobygames.com/game/2467/a-10-tank-killer/trivia/) – Damon Slye on a single multi-era game, Ken Williams' suggestion, and 256-color VGA
 [^ref-33]: [MobyGames – A-10 Tank Killer: DOS credits](https://www.mobygames.com/game/2467/a-10-tank-killer/credits/dos/) – 1989 credits and separate Version 1.5 credits
+[^ref-34]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1992, p. 6 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_1137/micro_IA41159622_1137%2007.%20G/page/n5/mode/1up) — "The Company has sold more than 150,000 copies of A-10 Tank Killer"
+[^ref-35]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1994, p. 5 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159616_0487/micro_IA41159616_0487%202.%20B/page/n4/mode/1up) — "The Company has sold more than 200,000 copies of this product"

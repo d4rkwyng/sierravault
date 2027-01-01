@@ -7,12 +7,12 @@ first_release: 1992
 last_release: 1999
 total_games: 16
 genre: "Sports Simulation"
-last_updated: "2026-12-08"
+last_updated: "2027-01-01"
 ---
 
 # Front Page Sports Series
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -76,7 +76,7 @@ Three entries: *Baseball '94* (DOS), *Baseball Pro '96* (June 30, 1996) and *Bas
 
 ## Commercial Performance
 
-Sierra's annual report for the fiscal year ended March 31, 1996 said the company had "sold more than 500,000 copies" in the Front Page Sports series across all its sports.[^ref-12]
+Sierra's annual report for the fiscal year ended March 31, 1996 said the company had "sold more than 500,000 copies" in the Front Page Sports series across all its sports.[^ref-12] Two years earlier, when the series was two football games, the figure was 150,000.[^ref-48]
 
 ## Later History
 
@@ -160,3 +160,4 @@ The original Dynamix and Synergistic titles are not sold on GOG or Steam. The on
 [^ref-45]: [MobyGames — Front Page Sports: Golf - Add on Course: Pasatiempo Golf Club](https://www.mobygames.com/game/247558/front-page-sports-golf-add-on-course-pasatiempo-golf-club/) — ID 247558: Windows, 1997; add-on for Front Page Sports: Golf
 [^ref-46]: [Computer Gaming World, Issue 130 (May 1995) — Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_130) — Premier Awards: "This year's championship ring will be worn by FPS: Football '95, for an unprecedented third year in a row"
 [^ref-47]: [Computer Gaming World, Issue 148 (November 1996) — Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_148) — "11. FPS Football 1995 … winning an unprecedented three CGW Premier awards in the process"
+[^ref-48]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1994, p. 5 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159616_0487/micro_IA41159616_0487%202.%20B/page/n4/mode/1up) — "This series consists of two titles that simulate football games… The Company has sold more than 150,000 copies in this series"

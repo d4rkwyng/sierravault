@@ -10,7 +10,7 @@ series: Mixed-Up Mother Goose
 engine: AGI
 protagonist: Player-created child character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2027-01-01'
 description: Mixed-Up Mother Goose is Roberta Williams' 1987 educational adventure
   game for young children, in which the player returns lost items to 18 nursery-rhyme
   characters in Mother Goose Land.
@@ -18,7 +18,7 @@ tags: [1980s, agi, educational, mixed-up-mother-goose, roberta-williams, sierra]
 ---
 # Mixed-Up Mother Goose
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -199,7 +199,7 @@ The CD-ROM version featured complete digitized speech, with each nursery rhyme s
 
 ### Sales and Commercial Impact
 
-Sierra's December 1995 *PC Gamer* advertisement for the Deluxe edition said the game had "introduced more than 500,000 little ones to the computer" (Wikipedia renders this as over 500,000 copies sold).[^ref-1][^ref-39] Computer Gaming World's June 1991 coverage of the Software Publishers Association awards lists Roberta Williams for Best Early Education Program "for the multimedia version of Mixed-Up Mother Goose"; Wikipedia gives the award as the 1991 Excellence in Software Award.[^ref-34][^ref-1]
+Sierra said in its 10-K filing for the year ended March 31, 1992 that it had sold over 100,000 copies.[^ref-41] Its annual report to stockholders that year said over 300,000 had been distributed under license by companies including MediaVision, Sony and IBM.[^ref-42] Sierra's December 1995 *PC Gamer* advertisement for the Deluxe edition said the game had "introduced more than 500,000 little ones to the computer" (Wikipedia renders this as over 500,000 copies sold).[^ref-1][^ref-39] Computer Gaming World's June 1991 coverage of the Software Publishers Association awards lists Roberta Williams for Best Early Education Program "for the multimedia version of Mixed-Up Mother Goose"; Wikipedia gives the award as the 1991 Excellence in Software Award.[^ref-34][^ref-1]
 
 MobyGames groups the 1991 VGA remake into the Sierra Discovery Series, alongside EcoQuest: The Search for Cetus.[^ref-2] That short-lived (1991–93) educational line also included Pepper's Adventures in Time.[^ref-25]
 
@@ -282,3 +282,5 @@ With three remakes, TV Tropes calls it "Probably the contender for 'Most Remade 
 [^ref-38]: [MobyGames – Mixed-Up Mother Goose credits, DOS (entry 1085)](https://www.mobygames.com/game/1085/mixed-up-mother-goose/credits/dos/) – "Producer (Floppy Disk) Stuart Moulder"; "Producer (CD-ROM) Josh Mandel"; Character Voices (CD-ROM) and Singers
 [^ref-39]: [PC Gamer US #19, December 1995 (archive.org scan)](https://archive.org/details/pc-gamer-usa-019-december-1995) – Sierra ad, p.62: Mixed-Up Mother Goose Deluxe "has introduced more than 500,000 little ones to the computer"
 [^ref-40]: [Sierra Newsletter, Vol. 1 No. 2 (1987)](https://archive.org/details/Sierra_Newsletter_The_Volume_1_Number_2_1987_Sierra_On-Line_US) – "In November, Sierra shipped its first-ever 3-D adventure game for young children"; box cover "accompanied by a couple of Sierra children and a temperamental goose"; "free full color map of Mother Goose Land"; leaves n7 and n11 also give the "first 3-D animated adventure game for young children" wording, no reading skills, projected ages 4 to 8, playtesting, 12 saved games and character choices
+[^ref-41]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1992, p. 6 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_1137/micro_IA41159622_1137%2007.%20G/page/n5/mode/1up) — "The Company has sold over 100,000 copies of Mixed-up Mother Goose"
+[^ref-42]: [Sierra On-Line Annual Report 1992 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_0186/micro_IA41159622_0186%2006.%20F/page/n8/mode/1up) — "Over 300,000 units have been distributed by licensors including MediaVision, Sony and IBM"

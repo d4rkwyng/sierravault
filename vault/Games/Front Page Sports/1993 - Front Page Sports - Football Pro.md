@@ -10,14 +10,14 @@ series: Front Page Sports
 engine: Front Page Sports engine
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-06'
+last_updated: '2027-01-01'
 description: 'Front Page Sports: Football Pro is a classic sports simulation game
   that was first released in 1993 for DOS. Developed and published by Dynamix, a Sierra subsidiary, it added real NFL player names and statistics to the series and won Computer Gaming World''s Premier Sports Game of the Year award in 1994.'
 tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports Football Pro
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -74,7 +74,7 @@ Football Pro won Computer Gaming World's Premier Sports Game of the Year award i
 
 ### Modern Assessment
 
-The game has maintained a strong reputation among retro gaming enthusiasts. MyAbandonware users rated the original 1992 Front Page Sports: Football at 4.43 out of 5[^ref-5], and the 1993 Pro release at 3.86 out of 5[^ref-1]. MyAbandonware's description calls the original FPS Football "one of the best sports games ever made, period"[^ref-5]. According to Sierra's own filings, combined sales of the Front Page Sports series for all sports surpassed 500,000 units by the end of March 1996[^ref-13].
+The game has maintained a strong reputation among retro gaming enthusiasts. MyAbandonware users rated the original 1992 Front Page Sports: Football at 4.43 out of 5[^ref-5], and the 1993 Pro release at 3.86 out of 5[^ref-1]. MyAbandonware's description calls the original FPS Football "one of the best sports games ever made, period"[^ref-5]. Sierra's annual report for the year ended March 31, 1994 said its first two Front Page Sports football games had sold more than 150,000 copies[^ref-34]; by the 1996 report the series, then covering several sports, had passed 500,000[^ref-35].
 
 ## Development
 
@@ -181,3 +181,5 @@ Wikipedia's series article concludes that Front Page Sports Football "made it po
 [^ref-31]: [MobyGames – NFL Football Pro '99](https://www.mobygames.com/game/219695/nfl-football-pro-99/) – Windows release 22 December 1998
 [^ref-32]: [CNNfn – "Sierra recalls popular game" (January 21, 1999), Wayback Machine](https://web.archive.org/web/20021023224738/http://money.cnn.com/1999/01/21/life/sierra/) – NFL Football Pro '99, "which shipped to retailers just four weeks ago, has been pulled from retail shelves"
 [^ref-33]: [GM Games forums - FB Pro 98 Essential Mod Fix Stats VPNFL99 (Wayback)](http://web.archive.org/web/20260131055418/https://forums.gmgames.org/files/file/60-fb-pro-98-essential-mod-fix-stats-vpnfl99/)
+[^ref-34]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1994, p. 5 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159616_0487/micro_IA41159616_0487%202.%20B/page/n4/mode/1up) — "This series consists of two titles that simulate football games… The Company has sold more than 150,000 copies in this series"
+[^ref-35]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — "sold more than 500,000 copies in this series"

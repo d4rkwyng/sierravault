@@ -11,7 +11,7 @@ series: King's Quest
 engine: SCI1
 protagonist: King Graham
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2027-01-01'
 description: 'King''s Quest V: Absence Makes the Heart Go Yonder! (1990) was the
   first King''s Quest with an icon-based, point-and-click interface and the first King''s Quest in 256-color
   VGA, later reissued as a fully voiced CD-ROM "talkie."'
@@ -19,7 +19,7 @@ tags: [1990s, adventure, king-s-quest, roberta-williams, sci, sierra]
 ---
 # King's Quest V: Absence Makes the Heart Go Yonder!
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -229,7 +229,7 @@ Many of the voices were provided by Sierra staff, including the game's own devel
 
 ### Sales and Commercial Impact
 
-According to Jimmy Maher of The Digital Antiquarian, King's Quest V sold 160,000 copies in its first three months and more than 300,000 copies within fifteen months of release.[^ref-15] By February 1993 it had been certified Platinum by the Software Publishers Association, a designation requiring audited sales of at least 250,000 units.[^ref-58] GameSpot's "15 Most Influential Games of All Time" feature reported, citing PC Data, that from the fourth game on the series sold between 300,000 and 400,000 copies per game in the US.[^ref-71]
+Sierra claimed that King's Quest V sold 160,000 copies in its first three months and more than 300,000 in its first fifteen, according to Jimmy Maher of The Digital Antiquarian.[^ref-15] By February 1993 it had been certified Platinum by the Software Publishers Association, a designation requiring audited sales of at least 250,000 units.[^ref-58] GameSpot's "15 Most Influential Games of All Time" feature reported, citing PC Data, that from the fourth game on the series sold between 300,000 and 400,000 copies per game in the US.[^ref-71]
 
 Sierra claimed it was the fastest-selling single computer game in the industry's history.[^ref-15] According to Wikipedia, citing the Software Publishers Association, it was the best-selling computer game of January and February 1991 and remained in the top ten through the end of the year.[^ref-70]
 

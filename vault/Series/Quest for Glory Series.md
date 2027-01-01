@@ -7,16 +7,16 @@ first_release: 1989
 last_release: 1998
 total_games: 6
 genre: "Adventure RPG"
-last_updated: '2026-12-24'
+last_updated: '2027-01-01'
 ---
 
 # Quest for Glory Series
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-The Quest for Glory series (originally titled "Hero's Quest"; Wikipedia says Milton Bradley's trademark on an electronic version of the board game HeroQuest forced Sierra to change the name,[^ref-1] while Choicest Games puts it down to the original name "sounding very similar to the HeroQuest board game published by Milton Bradley and Games Workshop"[^ref-28]) is a series of "role-playing/adventure hybrids" originally developed and published by Sierra.[^ref-2] Computer Gaming World named the first game, *Hero's Quest*, its 1990 Adventure Game of the Year: "In combining the adventure game and role-playing genres, this introductory level game has an interesting story, fascinating encounters and intriguing puzzles."[^ref-9] Created by husband-and-wife team [[Corey Cole]] and [[Lori Ann Cole]],[^ref-12] the series spans five mainline games and one VGA remake, each set in a world drawn from a different culture: medieval Germany, the Middle East, Africa, Eastern Europe and ancient Greece.[^ref-2]
+The Quest for Glory series (originally titled "Hero's Quest"; Wikipedia says Milton Bradley's trademark on an electronic version of the board game HeroQuest forced Sierra to change the name,[^ref-1] while Choicest Games puts it down to the original name "sounding very similar to the HeroQuest board game published by Milton Bradley and Games Workshop"[^ref-28]) is a series of "role-playing/adventure hybrids" originally developed and published by Sierra.[^ref-2] Computer Gaming World named the first game, *Hero's Quest*, its 1990 Adventure Game of the Year: "In combining the adventure game and role-playing genres, this introductory level game has an interesting story, fascinating encounters and intriguing puzzles."[^ref-9] Created by husband-and-wife team [[Corey Cole]] and [[Lori Ann Cole]],[^ref-12] the series spans five mainline games and one VGA remake, each set in a world drawn from a different culture: medieval Germany, the Middle East, Africa, Eastern Europe and ancient Greece.[^ref-2] Sierra's annual report for the year ended March 31, 1994 said the first four games had sold over 400,000 copies.[^ref-38]
 
 A distinctive feature is character import: players can carry their hero from one game to the next, "including the skills and wealth they had acquired".[^ref-1] Not every critic sees it as an unmixed blessing: The Digital Antiquarian's Jimmy Maher suspects the later games "may actually be more satisfying to play if you don't import your old character".[^ref-3]
 
@@ -175,3 +175,4 @@ The Coles continued their work after Sierra:
 [^ref-35]: [The Otaku Authority — Quest for Glory Is Getting a 536-Page History Book From Bitmap Books (December 8, 2026)](https://theotakuauthority.com/quest-for-glory-getting-a-536-page-history-book-from-bitmap-books/) — Bitmap Books announcement; author Jason Mical; 536 pages; scheduled for February 1, 2027; interviews with Lori and Corey Cole, Ken Williams and more than 35 others
 [^ref-36]: [Bitmap Books — Questing for Glory: The Definitive History of the Quest for Glory Series](https://www.bitmapbooks.com/products/questing-for-glory-the-definitive-history-of-the-quest-for-glory-series) — publisher's product page: Jason Mical, 536 pages, hardback, interviews with the Coles and more than 35 others
 [^ref-37]: [Infamous Quests Patreon – "Updates on RtR and Fortress of Fire" (October 15, 2025)](https://www.patreon.com/posts/141274312) – "Roehm to Ruin - this game has been completed for a while, except for some voice acting"
+[^ref-38]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1994, p. 4 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159616_0487/micro_IA41159616_0487%202.%20B/page/n3/mode/1up) — "The Company has released four titles and sold over 400,000 copies in this series"

@@ -7,18 +7,18 @@ first_release: 1987
 last_release: 2020
 total_games: 14
 genre: "Adventure, Comedy"
-last_updated: '2026-12-30'
+last_updated: '2027-01-01'
 ---
 
 # Leisure Suit Larry Series
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
 Leisure Suit Larry is an adult comedy adventure series that began at Sierra On-Line. Created by [[Al Lowe]] in 1987, it follows Larry Laffer, a middle-aged would-be ladies' man in a white leisure suit. The first game took its puzzles and locations from Chuck Benton's 1981 text adventure Softporn Adventure; Lowe says he "threw out every line of text" and invented Larry because the original had no central character.[^ref-9][^ref-41]
 
-Guinness World Records calls the first game "the biggest sleeper hit in adventure gaming history": it sold 2,000 copies in its first month and 250,000 in its first year.[^ref-2] Lowe put the first month at 4,000 copies in a 2006 interview, still "the worst sales of any game in Sierra history",[^ref-41] and recalled in 1997 that sales doubled every month "until after 8 months, it was in the top 10".[^ref-5] His official biography says the series "spawned a new computer gaming genre of 'adult' titles".[^ref-3]
+Guinness World Records calls the first game "the biggest sleeper hit in adventure gaming history": it sold 2,000 copies in its first month and 250,000 in its first year.[^ref-2] Lowe put the first month at 4,000 copies in a 2006 interview, still "the worst sales of any game in Sierra history",[^ref-41] and recalled in 1997 that sales doubled every month "until after 8 months, it was in the top 10".[^ref-5] Sierra's annual reports put sales of the whole series at more than 1 million copies in 1992, 1.1 million in 1994 and 1.4 million in 1996.[^ref-59][^ref-60][^ref-61] His official biography says the series "spawned a new computer gaming genre of 'adult' titles".[^ref-3]
 
 Lowe designed the Sierra adventures through Leisure Suit Larry 7 (1996). Other studios have made the games since 2004, and all but the 2013 remake went ahead without him (see Lowe's Involvement in Later Games).
 
@@ -218,3 +218,6 @@ Larry's nephew, introduced in Magna Cum Laude (2004), and the lead again in Box 
 [^ref-56]: [GOG – Leisure Suit Larry](https://www.gog.com/en/game/leisure_suit_larry) – "© 2013 The Codemasters Software Company Limited"
 [^ref-57]: [VentureBeat – Leisure Suit Larry creator Al Lowe leaves Replay Games (December 11, 2013, Wayback)](http://web.archive.org/web/20131217173524/http://venturebeat.com:80/2013/12/11/leisure-suit-larry-creator-al-lowe-leaves-replay-games-exclusive/?author=Dean) – with Lowe's corrected statement
 [^ref-58]: [PC Gamer – Watch a gameplay trailer for Leisure Suit Larry: Wet Dreams Don't Dry](https://www.pcgamer.com/watch-a-gameplay-trailer-for-leisure-suit-larry-wet-dreams-dont-dry/) – "series creator Al Lowe is not involved"
+[^ref-59]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1992, p. 6 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_1137/micro_IA41159622_1137%2007.%20G/page/n5/mode/1up) — "The Company has sold more than 1,000,000 copies of Leisure Suit Larry products"
+[^ref-60]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1994, p. 4 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159616_0487/micro_IA41159616_0487%202.%20B/page/n3/mode/1up) — "The Company has released five titles and sold more than 1.1 million copies in this series"
+[^ref-61]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — "five titles plus an anthology, and sold more than 1.4 million copies"

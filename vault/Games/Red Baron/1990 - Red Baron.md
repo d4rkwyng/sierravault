@@ -10,7 +10,7 @@ series: Red Baron
 engine: 3-Space
 protagonist: Player-created WWI pilot
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-30'
+last_updated: '2027-01-01'
 composer: [Cayanie Music]
 description: Red Baron is a World War I flight combat simulation developed by Dynamix
   and published by Sierra On-Line in 1990, in which players fly for the Royal Flying
@@ -20,7 +20,7 @@ tags: [1990s, dynamix, red-baron, sierra, simulation]
 ---
 # Red Baron
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -174,7 +174,7 @@ Sierra Help notes that, as with many Sierra VGA games, Red Baron has a speed bug
 
 ### Sales and Commercial Impact
 
-Sierra put worldwide sales of the original game at more than 500,000 copies.[^ref-49] Slye recalled in 2013 that competing games had all come out first, yet "we outsold all the competitors combined by a wide margin."[^ref-47] Within Dynamix's own line, Slye said in 1994 that Aces of the Pacific had outsold it.[^ref-33] Sierra's annual report for the year to March 31, 1996 said its Aces series (Red Baron, Aces of the Pacific, Aces Over Europe and Aces of the Deep), plus an anthology, had sold more than 1 million copies in all.[^ref-48]
+Sierra's annual report for the year ended March 31, 1992 said Red Baron had sold more than 100,000 copies.[^ref-55] Sierra later put worldwide sales of the original game at more than 500,000.[^ref-49] Slye recalled in 2013 that competing games had all come out first, yet "we outsold all the competitors combined by a wide margin."[^ref-47] Within Dynamix's own line, Slye said in 1994 that Aces of the Pacific had outsold it.[^ref-33] Sierra's annual report for the year to March 31, 1996 said its Aces series (Red Baron, Aces of the Pacific, Aces Over Europe and Aces of the Deep), plus an anthology, had sold more than 1 million copies in all.[^ref-48]
 
 Jimmy Maher writes that Dynamix's most profitable game was not Red Baron or any of its other well-remembered titles, but "a little something called Trophy Bass."[^ref-20]
 
@@ -270,3 +270,4 @@ Red Baron was one of four World War I flight games announced in 1990, with Wings
 [^ref-52]: [Wings of Honour – Red Baron official releases (Wayback)](https://web.archive.org/web/2015/http://www.wingsofhonour.com/redbaron/resources/html_woh_redbaron_resources_files_releases.en.html) – 16-color version, "10-Feb-1997 (public free release)"
 [^ref-53]: [InterAction Magazine Vol. V No. 1 (Spring 1992)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_1_Spring_1992_1992_Sierra_On-Line_US) – "Choose from 17 classic airplanes"; Stuart Moulder on the flight models; multiplayer Red Baron for up to four on The Sierra Network
 [^ref-54]: [PCGamingWiki – Red Baron](https://www.pcgamingwiki.com/wiki/Red_Baron) – "Some releases also include A-10 Tank Killer"
+[^ref-55]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1992, p. 6 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_1137/micro_IA41159622_1137%2007.%20G/page/n5/mode/1up) — "The Company has sold more than 100,000 copies of Red Baron"

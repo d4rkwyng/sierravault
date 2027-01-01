@@ -7,16 +7,16 @@ first_release: 1984
 last_release: 2016
 total_games: 10
 genre: "Adventure"
-last_updated: '2026-12-08'
+last_updated: '2027-01-01'
 ---
 
 # King's Quest Series
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-The King's Quest series is one of the most influential franchises in adventure game history. MobyGames calls it "Sierra's longest-running and largest adventure game series",[^ref-1] and Wikipedia credits it as "primarily responsible for building the reputation of Sierra".[^ref-2] Created by [[Roberta Williams]] in 1984, the series introduced players to the fairy tale kingdom of Daventry and its royal family across eight mainline entries, a 1990 SCI remake of the first game, and a 2015 episodic re-imagining.[^ref-2] By 1994 the series had sold 2.5 million copies, which Wikipedia describes as "the bestselling computer game series at that time"; Sierra reported more than 3.8 million by March 1996, and by 1997 the total had reached 7 million.[^ref-2]
+The King's Quest series is one of the most influential franchises in adventure game history. MobyGames calls it "Sierra's longest-running and largest adventure game series",[^ref-1] and Wikipedia credits it as "primarily responsible for building the reputation of Sierra".[^ref-2] Created by [[Roberta Williams]] in 1984, the series introduced players to the fairy tale kingdom of Daventry and its royal family across eight mainline entries, a 1990 SCI remake of the first game, and a 2015 episodic re-imagining.[^ref-2] Sierra's annual reports put sales of the series at more than 1.6 million copies in 1992, 2.2 million in 1994 and 3.8 million in 1996.[^ref-28][^ref-29][^ref-30] Wikipedia gives 2.5 million for 1994, calling it "the bestselling computer game series at that time", and 7 million by 1997.[^ref-2]
 
 The original King's Quest was commissioned by IBM as a showcase adventure for its PCjr computer, and it let players walk an animated Sir Graham around a full-colour scene, behind and in front of objects, while still typing commands.[^ref-3][^ref-7] Wikipedia calls it "the first in the genre enabling players to, in third-person perspective, move their character behind and in front of on-screen objects",[^ref-2] MobyGames says the first game "is widely regarded as the progenitor of third-person perspective adventures",[^ref-1] and IEEE Spectrum describes it as "the first animated 3D adventure game".[^ref-11] In 2020 King's Quest was inducted into the World Video Game Hall of Fame at The Strong, which says it "set the standard for the graphical adventure game genre".[^ref-10]
 
@@ -213,3 +213,6 @@ The series maintains an active fan community decades after the original games:
 [^ref-25]: [Phoenix Online Studios blog - The Silver Lining updates (Katie Hallahan, January 31, 2019)](https://www.postudios.com/blog/the-silver-lining-updates/) – "No, this isn't a release date announcement. It's a progress report!"
 [^ref-26]: [Adventure Game Studio - King's Quest IV Retold VGA Talkie](https://www.adventuregamestudio.co.uk/play/game/2907-king-s-quest-iv-retold-vga-talkie-/) – released 29 November 2025; developer Magic Quest Entertainment
 [^ref-27]: [GameSpot – 15 Most Influential Games of All Time: King's Quest (Wayback)](https://web.archive.org/web/20050525124359/http://gamespot.com/gamespot/features/pc/most_influential/p13.html) – "From the fourth game, the series would go on to sell in the US between 300,000 and 400,000 copies per game in the US, according to PC Data."; Mask of Eternity "sold only a fraction of this number"
+[^ref-28]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1992, p. 6 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159622_1137/micro_IA41159622_1137%2007.%20G/page/n5/mode/1up) — "Sierra has sold more than 1,600,000 copies of King's Quest products"
+[^ref-29]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1994, p. 4 (SEC microfiche, Internet Archive)](https://archive.org/details/micro_IA41159616_0487/micro_IA41159616_0487%202.%20B/page/n3/mode/1up) — "The Company has released six titles and sold more than 2.2 million copies in this series"
+[^ref-30]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) — "seven titles plus an anthology and sold more than 3.8 million copies"
