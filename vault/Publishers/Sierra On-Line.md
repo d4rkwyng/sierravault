@@ -5,15 +5,15 @@ founded: 1979
 defunct: 2008
 headquarters: "Oakhurst, California / Bellevue, Washington, United States"
 parent_company: "CUC International (1996–1997); Cendant (1997–1999); Havas, later Vivendi Universal (1999–2008); Activision Blizzard (July 2008)"
-last_updated: '2026-12-31'
+last_updated: '2027-01-01'
 ---
 # Sierra On-Line
 
-<small style="color: gray">Last updated: December 31, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-Sierra On-Line (originally On-Line Systems, later Sierra Entertainment) was an American video game publisher founded in 1979 by [[Ken Williams|Ken Williams]] and [[Roberta Williams|Roberta Williams]].[^ref-1][^ref-6][^ref-7] It pioneered the graphic adventure game genre, starting with *Mystery House* (1980), and published the King's Quest, Space Quest, Police Quest, Leisure Suit Larry, Gabriel Knight and Quest for Glory series.[^ref-1]
+Sierra On-Line (originally On-Line Systems, later Sierra Entertainment) was an American video game publisher founded in 1979 by [[Ken Williams|Ken Williams]] and [[Roberta Williams|Roberta Williams]].[^ref-1][^ref-6][^ref-7] Its *Mystery House* (1980) is widely regarded as the first graphic adventure, and it went on to publish the King's Quest, Space Quest, Police Quest, Leisure Suit Larry, Gabriel Knight and Quest for Glory series.[^ref-1]
 
 ## Corporate History
 
@@ -23,33 +23,35 @@ Sierra On-Line (originally On-Line Systems, later Sierra Entertainment) was an A
 | 1982–2002 | Sierra On-Line | Renamed in 1982[^ref-1][^ref-2] |
 | 2002–2008 | Sierra Entertainment | Name change announced February 19, 2002[^ref-1] |
 
-Most accounts date the company to 1979; MobyGames gives 1980.[^ref-1][^ref-2] HistoryLink says it opened its first Oakhurst headquarters on December 1, 1980, and that a new building there was due to open in 1983.[^ref-32]
+Most accounts, including a Standard & Poor's report of 1989, date the company to 1979; MobyGames gives 1980.[^ref-1][^ref-50][^ref-2] HistoryLink says it opened its first Oakhurst headquarters on December 1, 1980, and that a new building there was due to open in 1983.[^ref-32]
 
-Sierra went public in October 1988 at $9.00 a share, trading on NASDAQ as "SIER", according to its own magazine.[^ref-24] Gale dates the offering to 1989.[^ref-16]
+Sierra went public in October 1988, selling 1,610,000 shares at $9 each.[^ref-50] The shares traded on NASDAQ as "SIER".[^ref-24] Gale and Wikipedia wrongly date the offering to 1989.[^ref-16][^ref-1]
 
 On March 8, 1991, Sierra and Broderbund announced a letter of intent to merge. The combined company was to be called Sierra-Broderbund, Inc., with Ken Williams as CEO. The talks were terminated on March 27, 1991.[^ref-18][^ref-19]
 
-Sierra was independent until 1996. On February 19, 1996 it signed an agreement to be acquired by CUC International in a stock swap valued at about $1.06 billion.[^ref-3][^ref-16][^ref-29] The deal closed on July 24, 1996, the day set for Sierra's shareholder meeting on the merger;[^ref-1][^ref-33] HistoryLink gives July 26, 1996 as the completion date.[^ref-32] Ken Williams, Sierra's founder, chairman and CEO,[^ref-25][^ref-26] stayed on to guide its strategic direction until November 1997.[^ref-6] Michael Brochu had been Sierra's president and chief operating officer since October 1995.[^ref-25] In December 1997 CUC merged with HFS Incorporated to form Cendant.[^ref-1] On April 15, 1998, Cendant announced that it had discovered accounting irregularities in certain former CUC business units.[^ref-17] Cendant completed the sale of its consumer software division, Sierra included, to Havas SA, a subsidiary of Vivendi, on January 12, 1999.[^ref-17][^ref-22] Havas was later renamed Vivendi Universal Publishing.[^ref-1][^ref-16]
+Sierra was independent until 1996. On February 19, 1996 it signed an agreement to be acquired by CUC International in a stock swap valued at about $1.06 billion.[^ref-3][^ref-16][^ref-29] The merger took effect on July 24, 1996, the day of Sierra's shareholder meeting, and the CUC shares issued for it were then worth about $1.06 billion.[^ref-51][^ref-33] HistoryLink gives July 26, 1996 as the completion date.[^ref-32] Ken Williams, Sierra's founder, chairman and CEO,[^ref-25][^ref-26] was to remain its chief executive and become a vice chairman of CUC under the merger terms.[^ref-33] Williams left in November 1997.[^ref-6] Michael Brochu had been Sierra's president and chief operating officer since October 1995.[^ref-25] In December 1997 CUC merged with HFS Incorporated to form Cendant.[^ref-1] On April 15, 1998, Cendant announced that it had discovered accounting irregularities in certain former CUC business units.[^ref-17] Cendant completed the sale of its consumer software division, Sierra included, to Havas SA, a subsidiary of Vivendi, on January 12, 1999.[^ref-17][^ref-22] Havas was later renamed Vivendi Universal Publishing.[^ref-1][^ref-16]
 
-On February 22, 1999 ("Chainsaw Monday"), Sierra closed its Oakhurst office.[^ref-22] About 250 people in total lost their jobs in that reorganization.[^ref-1] Sierra was formally disestablished as a company and re-formed as a division in August 2004. The division continued until Vivendi Games merged with Activision on July 9, 2008,[^ref-23] and was shut down later that year.[^ref-1]
+On February 22, 1999 ("Chainsaw Monday"), Sierra closed its Oakhurst office.[^ref-22] Four studios were folded into the Bellevue headquarters: Yosemite Entertainment in Oakhurst, Synergistic, PyroTechnix and Books That Work.[^ref-52] Wikipedia puts the job losses at about 250, without naming a source.[^ref-1] Sierra was formally disestablished as a company and re-formed as a division in August 2004. The division continued until Vivendi Games merged with Activision on July 9, 2008,[^ref-23] and was shut down later that year.[^ref-1]
 
-Activision revived the Sierra name in August 2014 as a label for older Sierra games and independent titles, and sold the sierra.com address to the retailer TJX in August 2018. The brand now belongs to Microsoft, which bought Activision Blizzard.[^ref-1]
+Activision revived the Sierra name in August 2014 as a label for re-released Sierra games, new versions of old series and independent titles, and sold the sierra.com address to the retailer TJX in August 2018. The brand now belongs to Microsoft, which bought Activision Blizzard.[^ref-1]
 
-Sierra's headquarters moved from Oakhurst to the West Lake Hills neighborhood of Bellevue, Washington, beginning in August 1993 and continuing into 1994.[^ref-30] MobyGames says a September 1999 restructuring ended Dynamix as a separate business.[^ref-35] Under Vivendi, Sierra announced on August 14, 2001 the closure of Dynamix, eliminating 97 positions there and another 148 at its Bellevue office.[^ref-39][^ref-1] Sierra's last owned studios, [[Impressions Games|Impressions Games]] and [[Papyrus Design Group|Papyrus Design Group]], were shut down in May 2004,[^ref-40] and on June 21, 2004 Vivendi told staff in Bellevue that their office would close within two months. CNN/Money put the job losses across Vivendi's games division at 350.[^ref-40]
+Sierra began moving its corporate headquarters from Oakhurst to Bellevue, Washington, in August 1993 and finished in 1994.[^ref-30] MobyGames says a September 1999 restructuring ended Dynamix as a separate business.[^ref-35] Under Vivendi, Sierra announced on August 14, 2001 the closure of Dynamix, eliminating 97 positions there and another 148 at its Bellevue office.[^ref-39][^ref-1] Sierra's last owned studios, [[Impressions Games|Impressions Games]] and [[Papyrus Design Group|Papyrus Design Group]], were shut down in May 2004,[^ref-40] and on June 21, 2004 Vivendi told staff in Bellevue that their office would close within two months. CNN/Money put the job losses across Vivendi's games division at 350.[^ref-40]
 
 ## Sub-Labels and Divisions
 
-- **SierraVision** - The label on Sierra's Atari cartridge releases, such as [[1983 - Mr. Cool|Mr. Cool]];[^ref-42] Sierra began making cartridges for Atari machines in 1983.[^ref-16]
+- **SierraVision** (by 1982) - Arcade-style games on disk, cassette and cartridge. An undated Sierra catalog lists Frogger, Crossfire, Jawbreaker, [[1982 - Pest Patrol|Pest Patrol]] and ten others under the name,[^ref-53] and [[1983 - Mr. Cool|Mr. Cool]] carried it too.[^ref-42] The label disappeared after the video game crash of 1983-84.[^ref-54] Its adventure counterpart was **SierraVenture**.[^ref-53][^ref-54]
 
-In 1998, while part of Cendant Software, Sierra was split into five sub-brands and divisions:[^ref-1]
+In 1998, while part of Cendant Software, Sierra sorted its games into brands. Wikipedia counts five:[^ref-1]
 
-- **Sierra Studios** (1998–2001) - General publishing division: Sierra Northwest/Bellevue, PyroTechnix and Impressions[^ref-1]
-- **Sierra FX** (1998) - Adventure games and online multiplayer games, based at the original Oakhurst headquarters, publicly known as Yosemite Entertainment[^ref-1]
-- **Sierra Sports** (February 1998–2000) - Sports games: Dynamix's sports titles, Synergistic Software and Papyrus[^ref-1]
-- **Sierra Attractions** (1998–2001) - Casual games such as poker, made up of Berkeley Systems; MobyGames also places the 3-D Ultra line under it[^ref-1][^ref-2]
-- **Sierra Home** (1996–2004) - Home and lifestyle software (gardening, home design, cooking)[^ref-1]
+- **Sierra Studios** (1998–2001) - Games from Impressions, PyroTechnix and Sierra's own staff in Washington state[^ref-1][^ref-55]
+- **Sierra FX** (1998) - Games from [[Yosemite Entertainment]] in Oakhurst, including the online game The Realm[^ref-55]
+- **Sierra Sports** (February 1998–2000) - Front Page Sports, Dynamix's other sports games and Papyrus's racing games[^ref-56][^ref-1]
+- **Sierra Attractions** (1998–2001) - Family and board-style games, mostly from Berkeley Systems and the Hoyle line;[^ref-55] MobyGames adds the 3-D Ultra games[^ref-2]
+- **Sierra Home** (1996–2004) - Household and productivity software such as MasterCook, Generations and LandDesigner 3D[^ref-55][^ref-1]
 
 Gale's company history describes four brands instead: Sierra Attractions, Sierra Home, Sierra Sports and Sierra Studios.[^ref-16]
+
+**Sierra Online** (2005–2008) was a later and separate company. Vivendi set it up for downloadable and online games, and it released Carcassonne and other titles on Xbox Live Arcade.[^ref-1]
 
 ## Acquired Studios
 
@@ -58,13 +60,13 @@ Gale's company history describes four brands instead: Sierra Attractions, Sierra
 - **[[Coktel Vision|Coktel Vision]]** (acquired October 29, 1993 for an initial price of about $5,332,000) - French adventure and educational games[^ref-16][^ref-29]
 - **[[Impressions Games|Impressions Games]]** (acquired June 20, 1995, through a merger with its parent, Software Inspiration Ltd.) - Strategy and city-building games[^ref-16][^ref-29]
 - **[[Papyrus Design Group|Papyrus Design Group]]** (acquired November 30, 1995) - Racing simulations[^ref-16][^ref-29]
-- **SubLogic** (acquired 1995) - Flight simulation[^ref-16]
-- **[[Synergistic Software|Synergistic Software]]** (acquired 1996; closed February 22, 1999) - Sports simulations, RPGs[^ref-1][^ref-21]
+- **SubLogic** (assets acquired after Papyrus, in late 1995 or early 1996) - Flight simulation[^ref-16][^ref-57]
+- **[[Synergistic Software|Synergistic Software]]** (acquired 1996; folded into the Bellevue headquarters in February 1999[^ref-52]) - Sports simulations, RPGs[^ref-1][^ref-21]
 - **[[Publishers/Berkeley Systems|Berkeley Systems]]** - Bought by CUC International in April 1997 and placed under Sierra[^ref-1][^ref-20]
 - **The Pixellite Group** (merged May 31, 1995) - Print Artist and other personal printing software[^ref-28][^ref-16]
 - **Green Thumb Software** (acquired July 1995) - LandDesigner garden software, from Boulder, Colorado[^ref-43]
 - **Arion Software** (acquired 1995) - MasterCook recipe software[^ref-16][^ref-29]
-- **[[Headgate Studios]]** (merger agreement dated April 12, 1996; sold back to its original owner in 1999 or 2000; sources differ) - Golf games[^ref-29][^ref-1]
+- **[[Headgate Studios]]** (merger agreement dated April 12, 1996; later sold back to its founder, in 1999 or 2000; sources differ) - Golf games[^ref-29][^ref-1]
 - **Books That Work** (April 1997) and **PyroTechnix** (December 1997)[^ref-1]
 
 Sierra also published games from outside studios, including Valve's *Half-Life* (November 19, 1998) and Relic Entertainment's *Homeworld*.[^ref-1]
@@ -80,12 +82,12 @@ This section lists games published by Sierra On-Line and its subsidiaries, inclu
 #### Adventures
 
 - **1980** — [[1980 - Hi-Res Adventure 0 - Mission Asteroid|Mission Asteroid]] — Notes: Hi-Res Adventure #0
-- **1980** — [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] — Notes: First graphic adventure[^ref-1]
+- **1980** — [[1980 - Hi-Res Adventure 1 - Mystery House|Mystery House]] — Notes: Hi-Res Adventure #1; widely regarded as the first graphic adventure[^ref-1]
 - **1980** — [[1980 - Hi-Res Adventure 2 - The Wizard and the Princess|The Wizard and the Princess]] — Notes: Hi-Res Adventure #2
 - **1981** — [[1981 - Hi-Res Adventure 3 - Cranston Manor|Cranston Manor]] — Notes: Hi-Res Adventure #3
 - **1981** — [[1981 - Hi-Res Adventure 4 - Ulysses and the Golden Fleece|Ulysses and the Golden Fleece]] — Notes: Hi-Res Adventure #4
 - **1981** — [[1981 - Softporn Adventure|Softporn Adventure]] — Notes: Text adventure
-- **1982** — [[1982 - Hi-Res Adventure 5 - Time Zone|Time Zone]] — Notes: Hi-Res Adventure #5, 6 disks
+- **1982** — [[1982 - Hi-Res Adventure 5 - Time Zone|Time Zone]] — Notes: Hi-Res Adventure #5, on six double-sided disks
 - **1982** — [[1982 - Adventure in Serenia|Adventure in Serenia]] — Notes: PCjr version; published by IBM
 
 #### Arcade and Sports Games
@@ -200,7 +202,7 @@ This section lists games published by Sierra On-Line and its subsidiaries, inclu
 - **1991** — [[1991 - Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work|Leisure Suit Larry 5]] — Notes: LSL series
 - **1991** — [[1991 - Police Quest III - The Kindred|Police Quest III]] — Notes: PQ series
 - **1991** — [[1991 - Conquests of the Longbow - The Legend of Robin Hood|Conquests of the Longbow]] — Notes: Christy Marx
-- **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest]] — Notes: Jane Jensen debut
+- **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest]] — Notes: Designed by Gano Haine and Jane Jensen
 - **1991** — [[1991 - Mixed-Up Fairy Tales|Mixed-Up Fairy Tales]] — Notes: Children's
 - **1992** — [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]] — Notes: Jane Jensen co-wrote
 - **1992** — [[1992 - Quest for Glory I - So You Want to Be a Hero VGA|Quest for Glory I VGA]] — Notes: Remake
@@ -210,7 +212,7 @@ This section lists games published by Sierra On-Line and its subsidiaries, inclu
 - **1993** — [[1993 - Gabriel Knight - Sins of the Fathers|Gabriel Knight]] — Notes: Jane Jensen
 - **1993** — [[1993 - Quest for Glory IV - Shadows of Darkness|Quest for Glory IV]] — Notes: QFG series
 - **1993** — [[1993 - Space Quest V - The Next Mutation|Space Quest V]] — Notes: Dynamix developed
-- **1993** — [[1993 - Police Quest - Open Season|Police Quest: Open Season]] — Notes: Daryl Gates
+- **1993** — [[1993 - Police Quest - Open Season|Police Quest: Open Season]] — Notes: Designed by Tammy Dargan with former LAPD chief Daryl Gates
 - **1993** — [[1993 - Leisure Suit Larry 6 - Shape Up or Slip Out!|Leisure Suit Larry 6]] — Notes: LSL series
 - **1993** — [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas]] — Notes: Al Lowe
 - **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Notes: Lorelei Shannon
@@ -586,8 +588,8 @@ The [[Hoyle Series]] page covers the line in full. Encore took over Hoyle sales 
 
 #### Casual & Party Games
 
-- **2004** — [[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry: Magna Cum Laude]] — Notes: Comedy reboot
-- **2006** — [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra MiniGolf Adventures]] — Notes: Windows December 20, 2006; Xbox 360 April 18, 2007
+- **2004** — [[2004 - Leisure Suit Larry - Magna Cum Laude|Leisure Suit Larry: Magna Cum Laude]] — Notes: Published by Vivendi Universal Games
+- **2006** — [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra MiniGolf Adventures]] — Notes: Published by Vivendi Games under the Sierra Online label; Windows December 20, 2006; Xbox 360 April 18, 2007
 - **2007** — [[2007 - Carcassonne|Carcassonne]] — Notes: Released under the Sierra Online label
 - **2008** — [[2008 - Gin Rummy|Gin Rummy]] — Notes: Released under the Sierra Online label
 - **2008** — [[2008 - Lost Cities|Lost Cities]] — Notes: Released under the Sierra Online label
@@ -597,8 +599,8 @@ Sierra or its divisions also published these games:
 
 | Year | Game | Developer | Notes |
 |------|------|-----------|-------|
-| 1997 | [[1997 - Diablo - Hellfire\|Diablo: Hellfire]] | Synergistic | Expansion; Synergistic was a Sierra division, and Sierra published it on November 24, 1997[^ref-1] |
-| from 1995 | You Don't Know Jack series | Jellyvision and Berkeley Systems | Trivia games; Berkeley Systems came under Sierra in 1997[^ref-45][^ref-1] |
+| 1997 | [[1997 - Diablo - Hellfire\|Diablo: Hellfire]] | Synergistic | Expansion; Synergistic was a Sierra division, and Sierra published it on November 24 or 25, 1997; sources differ[^ref-1] |
+| from 1997 | You Don't Know Jack series | Jellyvision and Berkeley Systems | Trivia games; the series began in 1995, and Berkeley Systems came under Sierra in 1997[^ref-45][^ref-1] |
 | 1988 | [[1988 - Silpheed\|Silpheed]] | Game Arts | Japanese shooter; the Japanese original came out on the PC-8801 on December 5, 1986, and Sierra's North American versions followed in 1988-1989[^ref-37] |
 | 1990 | [[1990 - Zeliard\|Zeliard]] | Game Arts | Action RPG; the Japanese original came out on the PC-88 on December 19, 1987, and Sierra's MS-DOS release followed in 1990[^ref-38] |
 | 1990 | Sorcerian | Nihon Falcom | RPG; the Japanese original came out in 1987, and Sierra's English MS-DOS version followed in 1990[^ref-46] |
@@ -649,7 +651,7 @@ Ken Williams tells the company's story in his memoir, *Not All Fairy Tales Have 
 [^ref-30]: [HistoryLink - Seattle Times reports Sierra On-Line's move to Bellevue (File 20919)](https://www.historylink.org/File/20919) - "move to the West Lake Hills neighborhood of Bellevue begins in August 1993 and continues into 1994"
 [^ref-31]: [ROM Magazine, Issue 9 - Interview with Chuckles (Charles Bueche)](https://www.atarimagazines.com/rom/issue9/interview.php) - Bueche, known for Jawbreaker II and Atari conversions; his first Atari conversion was "Jawbreaker II for Sierra-Online"
 [^ref-32]: [HistoryLink - Williams, Roberta Lynn (b. 1953)](https://www.historylink.org/File/20912) - First Oakhurst office December 1, 1980; name changed from On-Line Systems to Sierra On-Line when the new Victoria Lane headquarters (opening 1983) was planned in 1982; acquisition "completed on July 26, 1996"
-[^ref-33]: [CUC International Form S-4 with Sierra proxy statement (SEC EDGAR, Wayback)](https://web.archive.org/web/20180903215537/https://www.sec.gov/Archives/edgar/data/723612/0000950112-96-002113.txt) - Filed June 21, 1996: special meeting of Sierra shareholders "on Wednesday, July 24, 1996"
+[^ref-33]: [CUC International Form S-4 with Sierra proxy statement (SEC EDGAR, Wayback)](https://web.archive.org/web/20180903215537/https://www.sec.gov/Archives/edgar/data/723612/0000950112-96-002113.txt) - Filed June 21, 1996: special meeting of Sierra shareholders "on Wednesday, July 24, 1996"; Ken Williams "will continue as the surviving corporation's Chief Executive Officer"
 [^ref-34]: [Sierra News Magazine, Vol. 3 No. 2 (Summer 1990), p. 43 (archive.org scan)](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990/page/n38/mode/1up) - Marti McKenna: "On March 27, 1990, Sierra announced intent to acquire a small but exceptionally innovative software company — Dynamix, Inc."
 [^ref-35]: [MobyGames - Dynamix, Inc. (Wayback, June 2023)](https://web.archive.org/web/20230606025610/https://www.mobygames.com/company/42/dynamix-inc/) - "A restructuring of Sierra On-Line in September 1999 resulted in the end of Dynamix as a brand and a separate business entity"
 [^ref-36]: [Wikipedia - Tribes: Aerial Assault](https://en.wikipedia.org/wiki/Tribes:_Aerial_Assault) - Released for PlayStation 2 in 2002 by Sierra Entertainment; "developed by Inevitable Entertainment" as a port of Tribes 2
@@ -665,3 +667,11 @@ Ken Williams tells the company's story in his memoir, *Not All Fairy Tales Have 
 [^ref-47]: [Wikipedia - Viper Racing](https://en.wikipedia.org/wiki/Viper_Racing) - North American release November 1998
 [^ref-48]: [Wikipedia - Throne of Darkness](https://en.wikipedia.org/wiki/Throne_of_Darkness) - Developed by Click Entertainment, published by Sierra On-Line, September 25, 2001
 [^ref-49]: [Retro365 - Sabotage, an original idea in a time of clones (April 7, 2021)](https://retro365.blog/2021/04/07/bits-from-my-personal-collection-sabotage-an-original-idea-in-a-time-of-clones/) - Skeet Shoot and Trap Shoot, "both developed by a third party", were in the 1980 Mystery House advertisement
+[^ref-50]: [Standard & Poor's Standard OTC Stock Reports, April 14, 1989 (SierraGamers, PDF)](https://www.sierragamers.com/wp-content/uploads/2019/12/1989_xx_Sierra_On-Line_Standard_OTC_Stock_Report.pdf) - "During October 1988, in its initial public stock offering, the company sold 1,610,000 common shares ... at $9 per share"; "founded in 1979"
+[^ref-51]: [CUC International Form 8-K, July 24, 1996 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/723612/0000909518-96-000251.txt) - "an aggregate market value of approximately $1,060,946,545.50 at the Sierra Effective Time"
+[^ref-52]: [IGN - Sierra Shuts Down Studios (February 1999)](https://www.ign.com/articles/1999/02/22/sierra-shuts-down-studios) - "folding four external studios into its main headquarters in Bellevue, WA"
+[^ref-53]: [Sierra On-Line software catalog (Internet Archive)](https://archive.org/details/Sierra_Online_Software_Catalog) - SierraVision section, pp. 3-10; SierraVenture section, pp. 11-20; formats chart with disk, cassette and cartridge
+[^ref-54]: [Retro365 - Pest Patrol (August 15, 2025)](https://retro365.blog/2025/08/15/pest-patrol-a-small-piece-of-sierras-quest-to-conquer-the-action-market/) - SierraVision for "arcade-style and cartridge-based games"; the label "quietly disappeared"
+[^ref-55]: [GameSpot - Sierra Plans for the Future (1998)](https://www.gamespot.com/articles/sierra-plans-for-the-future/1100-2463775/) - divisions and their planned 1998 titles
+[^ref-56]: [Wired - Sierra Gears Up With New Sports Brand (February 1998)](https://www.wired.com/1998/02/sierra-gears-up-with-new-sports-brand/) - Sierra Sports formed from the "Front Page Sports, Dynamix, and Papyrus brands"
+[^ref-57]: [Next Generation, issue 14 (February 1996)](https://archive.org/details/nextgen-issue-014) - "Sierra Acquires Papyrus, SubLogic": Papyrus "and subsequently all the assets of flight sim developer Sub Logic"
