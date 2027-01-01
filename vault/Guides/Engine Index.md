@@ -1,11 +1,11 @@
 ---
 title: "Engine Index"
 type: index
-last_updated: '2026-12-29'
+last_updated: '2027-01-01'
 ---
 # Engine Index
 
-<small style="color: gray">Last updated: December 29, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 A listing of Sierra games organized by engine, with technical specifications and compatibility information. Games whose engine is unknown or disputed are grouped at the end. ScummVM runs most of the adventure games, and DOSBox runs the DOS simulations and sports titles.
 
@@ -516,7 +516,7 @@ Sierra Chest lists these games under "Unknown/unnamed".[^ref-12]
 - **1994** — [[1994 - Metaltech - Battledrome|Metaltech: Battledrome]] — the Dynamix Wiki files it under 3Space[^ref-40]
 - **1995** — [[1995 - The Lost Mind of Dr. Brain|Lost Mind of Dr. Brain]] — not in ScummVM's SCI version list[^ref-1]
 - **1996** — [[1996 - The Time Warp of Dr. Brain|Time Warp of Dr. Brain]] — not in ScummVM's SCI version list[^ref-1]
-- **1999** — [[1999 - Curse You! Red Baron|Curse You! Red Baron]]
+- **1999** — [[1999 - Curse You! Red Baron|Curse You! Red Baron]] — runs on the *Red Baron 3D* engine (listed above under 3-Space), according to period reviews[^ref-41]
 - **2006** — [[2006 - 3D Ultra MiniGolf Adventures|3D Ultra MiniGolf Adventures]] — developed by Wanako Games, not Dynamix; Sierra Chest lists its Deluxe edition under "Unknown/unnamed"[^ref-12]
 
 ---
@@ -574,3 +574,4 @@ Sierra Chest lists these games under "Unknown/unnamed".[^ref-12]
 [^ref-38]: [Giant Bomb – Ace of Aces (Wayback, June 2013)](https://web.archive.org/web/20130628092553/http://www.giantbomb.com/ace-of-aces/3030-31893/) – "built on Garage Game's 'Torque' engine"
 [^ref-39]: [PCGamingWiki – The Silver Lining](https://www.pcgamingwiki.com/wiki/The_Silver_Lining) – Torque Game Engine
 [^ref-40]: [Dynamix Wiki – Metaltech: Battledrome](https://dynamix.fandom.com/wiki/Metaltech:_Battledrome) – "3Space Games" category
+[^ref-41]: [Xtreme PC (Argentina) #21 (July 1999), p. 60](https://archive.org/details/xtreme-pc-21-julio-1999/page/n61) – "el viejo engine de Red Baron 3D"; CD-Action (Poland) 11/99, p. 82, calls the engine identical
