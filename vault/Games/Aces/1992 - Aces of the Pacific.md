@@ -10,7 +10,7 @@ series: Aces Series
 engine: 3-Space
 protagonist: WWII Pacific Theater Pilot
 sierra_lineage: Core Sierra
-last_updated: '2026-12-06'
+last_updated: '2027-01-01'
 description: Aces of the Pacific is a World War II combat flight simulator developed
   by Dynamix and published by Sierra On-Line in 1992 for DOS, directed and designed
   by Damon Slye.
@@ -18,13 +18,15 @@ tags: [1990s, aces-series, sierra, simulation]
 ---
 # Aces of the Pacific
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-Aces of the Pacific is a World War II combat flight simulator developed by Dynamix and published by Sierra On-Line in 1992[^ref-1]. It belongs to Dynamix's Great War Planes series, which Computer Gaming World called a series of which this was the "latest entry"[^ref-30]; Sierra's own advertising billed the line as "The Great War Planes™ Series"[^ref-31]. Directed and designed by Damon Slye[^ref-5], the game transports players to the Pacific Theater of World War II, where they can experience aerial combat from December 7, 1941, through the end of the war[^ref-1][^ref-2]. The game allows players to fly for either the Allied or Japanese forces, featuring over 25 meticulously researched vintage aircraft including the A6M Zero, F4U Corsair, F6F Hellcat, and P-47 Thunderbolt[^ref-2].
+Aces of the Pacific is a World War II combat flight simulator for DOS, developed by Dynamix and published by Sierra On-Line. Its copyright registration gives May 22, 1992 as the date of first publication[^ref-41]. Damon Slye directed and designed it[^ref-42] as a follow-up to his World War I simulator *Red Baron*, in the line Sierra advertised as "The Great War Planes™ Series"[^ref-30][^ref-31].
 
-Set against the backdrop of Pearl Harbor's aftermath, Aces of the Pacific spans the entire Pacific theater with "mighty 'floating airfields' carrying the battle out across the seas"[^ref-1]. Players can engage with legendary aces such as Greg "Pappy" Boyington, Hiroyoshi Nishizawa, and Richard Bong[^ref-12]; Sierra's promotional text billed Bong as "America's highest-ranking ace"[^ref-2]. The game was a commercial hit, selling 350,000 units according to Retro Gamer[^ref-12], and its success led Dynamix to create the very similar follow-up Aces Over Europe in 1993[^ref-12].
+The player flies for the United States or Japan, from the attack on Pearl Harbor to the end of the war[^ref-2][^ref-43]. Sierra's demo text promised "over 25" vintage aircraft[^ref-2]. Computer Gaming World counted twenty fighters and seven bombers to fly, with heavy bombers to escort or attack[^ref-30].
+
+It topped the PC Research list of best-selling MS-DOS games printed in Computer Gaming World's October and November 1992 issues[^ref-44][^ref-45]. Wikipedia, citing Retro Gamer, puts sales at 350,000[^ref-12]. Dynamix followed it with the very similar Aces Over Europe in 1993[^ref-12].
 
 > [!info]- Game Info
 > **Developer:** [[Dynamix]][^ref-12][^ref-23]
@@ -32,82 +34,93 @@ Set against the backdrop of Pearl Harbor's aftermath, Aces of the Pacific spans 
 > **Publisher:** [[Sierra On-Line]] (Dynamix label)[^ref-12][^ref-23][^ref-29]
 > **Engine:** 3-Space[^ref-23]
 > **Platforms:** DOS[^ref-7][^ref-12]
-> **Release Year:** 1992
+> **Release Year:** 1992 (first published May 22)[^ref-41]
 > **Series:** Aces Series
 > **Protagonist:** WWII Pacific Theater Pilot
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-Aces of the Pacific places players in the cockpit during one of history's most pivotal aerial conflicts. Beginning with Pearl Harbor in smoking ruin on December 7, 1941, "aerial history would continue and new legends would be born as American pilots launched into battle against the Japanese Empire"[^ref-1]. The game covers the complete Pacific War timeline from 1941-1945, allowing players to participate in both historical battles and create their own character to survive the brutal Pacific Theater of Operations[^ref-3].
+There is no scripted plot. In career mode the player creates a pilot and tries to survive the Pacific war, from December 1941 to 1945[^ref-3][^ref-2]. Five services are open: the U.S. Navy, Army Air Forces and Marines, and the Japanese Army and Navy[^ref-12][^ref-43].
 
-The narrative encompasses major Pacific engagements, with one of the most memorable missions being the shoot-down of Admiral Yamamoto[^ref-3]. Players can take a career path in the U.S. Army Air Forces, Navy or Marines, or with the Imperial Japanese Army or Navy[^ref-12], launching ground attacks, intercepting bombers and dogfighting enemy aces[^ref-2]. The WWII: 1946 expansion disk extends the timeline into alternate history scenarios based on extensive research of historical and never-realized Allied war plans and documents[^ref-2].
+Single missions recreate Pearl Harbor, the Coral Sea, Midway, Leyte Gulf and the interception of Admiral Yamamoto[^ref-12]. The WWII: 1946 expansion carries the war into an invented 1946[^ref-10].
 
 ## Gameplay
 
 ### Interface and Controls
 
-Aces of the Pacific offers comprehensive control options supporting keyboard, mouse, joystick, and rudder pedals[^ref-8]. The game features multiple control schemes with general commands including F10 for the Preference Panel, ALT-R for the Realism Panel, and ALT-J for joystick toggle[^ref-8]. Flight controls utilize keys 1-9 or +/- for throttle management, with joystick and rudder pedal support for authentic flight simulation[^ref-8].
-
-The viewpoint system provides F1-F5 cockpit viewing angles and F1-F7 external aircraft views, with right mouse button support for view panning[^ref-8]. Weapons systems are controlled via SPACEBAR or Joystick Button 1 for guns, and BACKSPACE for bomb deployment[^ref-8]. The interface accommodates both arcade and realistic difficulty settings, with one GOG Dreamlist user describing the realistic mode as "outright brutal"[^ref-3].
+The game can be played with keyboard, mouse, joystick or rudder pedals[^ref-8]. Keys 1-9 or +/- set the throttle, the spacebar or first joystick button fires the guns, and Backspace drops bombs[^ref-8]. F1-F5 look around the cockpit, and a second set of views, F1-F7, shows the aircraft from outside[^ref-8]. F10 opens the Preference Panel and Alt-R the Realism Panel[^ref-8].
 
 ### Structure and Progression
 
-The game offers both historical reenactments and career mode progression where players create their own pilot character[^ref-3]. Mission types include ground attacks, bomber interceptions, and dogfighting scenarios across the vast Pacific theater[^ref-2]. Players can also choose a single or instant mission instead of a full career[^ref-3].
+The player can fly a career, a historic mission or a single mission of a chosen type[^ref-3][^ref-42]. "Dogfight a Famous Ace" pits the player against a named pilot of either side, and "Dogfight a Squadron" sends a flight against an enemy flight[^ref-42]. Sierra's text names Greg "Pappy" Boyington, Hiroyoshi Nishizawa and Richard Bong among the aces[^ref-2][^ref-12].
 
-The expansion pack WWII: 1946 introduces Operation Coronet, the planned U.S. invasion of Japan, featuring experimental jets and prototype aircraft that might have been used in extended Pacific operations[^ref-9]. This expansion is "premised on what might have happened in the pacific theater if WWII had not ended in 1945" and is "based on research of the allied war plans and documents"[^ref-10].
+The Mission Recorder saves a flight to be replayed or edited. The manual suggests sending recordings to friends by modem or floppy disk[^ref-42]; it describes no way for two people to fly together.
 
 ### Puzzles and Mechanics
 
-The Pacific setting is built around aircraft carriers, the "mighty 'floating airfields' carrying the battle out across the seas"[^ref-1]. Historical missions include the attack on Pearl Harbor, the Battle of Midway, the Battle of the Coral Sea, the Battle of Leyte Gulf and the interception of Admiral Yamamoto[^ref-12].
-
-Realism is adjustable through the Realism Panel (ALT-R)[^ref-8]; one player recalls that "Arcade was a blast, and realistic could be outright brutal"[^ref-3]. The game runs on Dynamix's 3-Space engine[^ref-23][^ref-5], requiring minimum specifications of an Intel i386 SX processor, 2MB RAM, and VGA graphics[^ref-7].
+Ten realism settings can be switched on or off, among them sun glare, weather, gun jams, blackouts, engine burnouts, limited ammunition and collisions[^ref-42]. Carrier landings are guided by a landing signal officer who waves paddles[^ref-30]. One player recalls that "Arcade was a blast, and realistic could be outright brutal"[^ref-3].
 
 ## Reception
 
 ### Contemporary Reviews
 
-Aces of the Pacific was well received after early performance complaints. Dragon magazine awarded the game 5 out of 5 stars in its December 1992 issue, in a review by Hartley, Patricia and Kirk Lesser[^ref-9][^ref-12]. Computer Gaming World initially found the game "simultaneously awesome and disappointing" in their September 1992 review[^ref-30][^ref-12], but after updates, Doug Fick declared in the December 1992 issue that "as updated, Aces of the Pacific lives up to its tremendous advanced billing and is now superior to Red Baron in almost every category"[^ref-31]. COMPUTE!'s Scott A. May wrote in November 1992 that the game "soars above and beyond" Slye's "best-selling World War I combat simulation, Red Baron", and counted "more than 30 types of vintage fighters and bombers" where Sierra's own text claimed over 25[^ref-38]. The editors of PCGames nominated it for their best flight simulator of 1992 award, which went to Falcon 3.0[^ref-12].
+Reviewers liked the game's range and complained about its speed. Computer Gaming World's Douglas Fick found it "simultaneously awesome and disappointing" in September 1992, reporting that it bogged down even on a 50 MHz 486[^ref-30]. In December, after Dynamix had revised it, Fick wrote that "as updated, Aces of the Pacific lives up to its tremendous advanced billing and is now superior to Red Baron in almost every category"[^ref-31].
+
+Germany's Power Play gave it 86% but warned that without a 386 running at 25 MHz or more, play would be jerky[^ref-46]. Britain's Zero called it "fantastic stuff throughout"[^ref-47]. PC Review praised the 230-page manual as "an absolute gem"[^ref-43]. In Game Players PC Entertainment, Stephen Poole wrote that for air-combat fans with the right hardware it "is a must"[^ref-48].
+
+COMPUTE!'s Scott A. May wrote in November 1992 that the game "soars above and beyond" *Red Baron*[^ref-38]. The editors of PCGames nominated it as the best flight simulator of 1992, an award that went to Falcon 3.0[^ref-12].
 
 | Publication | Score | Notes |
 |-------------|-------|-------|
-| Dragon | 5/5 stars | December 1992[^ref-9] |
-| Zero | 93/100 | Contemporary review[^ref-12] |
+| Zero | 93/100 | Issue 35, September 1992, pp. 70-71[^ref-47] |
+| Computer Game Review | 92% | July 1992, p. 12; Golden Triad Award[^ref-49] |
+| Power Play (Germany) | 86% | June 1992, p. 39[^ref-46] |
+| PC Joker (Germany) | 85% | May 1992, p. 16; "Hit"[^ref-50] |
+| PC Review (UK) | 8/10 | Issue 11, September 1992, Robin Matthews[^ref-43] |
+| Dragon | 5/5 stars | December 1992, per Wikipedia[^ref-12] |
 | Computer Gaming World | 4/5 | September 1993 by M. Evan Brooks[^ref-39][^ref-12] |
 | GameFAQs User Average | Good (17 ratings) | User community rating[^ref-1] |
-| MobyGames | 8.1/10 | Moby Score, 28 player ratings[^ref-13] |
+| MobyGames | 7.9/10 | Moby Score, 29 player ratings (December 2026)[^ref-13] |
+
+### Commercial Performance
+
+Computer Gaming World printed PC Research's list of top-selling software, based on sales at four American store chains. Aces of the Pacific was first among MS-DOS games in the October and November 1992 issues, both of which head the list "June, 1992"[^ref-44][^ref-45].
 
 ### Modern Assessment
 
-The game's lasting impact is evidenced by its inclusion in multiple "best of" lists between 1994 and 2003. PC Gamer US ranked Aces of the Pacific as the 12th best computer game ever in 1994, stating "With its unsurpassed variety of aircraft and mission types, Aces of the Pacific may well be the most gratifying air-combat simulation ever made"[^ref-12]. Computer Gaming World later ranked it as the 47th best game of all time in 1996[^ref-12].
+PC Gamer US ranked Aces of the Pacific as the 12th best computer game ever in 1994, stating "With its unsurpassed variety of aircraft and mission types, Aces of the Pacific may well be the most gratifying air-combat simulation ever made"[^ref-12]. Computer Gaming World later ranked it as the 47th best game of all time in 1996[^ref-12].
 
-IGN's 2003 retrospective ranked the game 92nd among top games, noting "Realism, aircraft, technology, multiplayer and many ways to kill many a folk made Aces of the Pacific an immediate hit. (...) Better flight sims have come and gone, but this was one of the first truly glorious ones and its brand is still burnt in our minds"[^ref-40]. Modern gaming communities continue to request the title for digital distribution, with active wishlists on platforms like GOG demonstrating ongoing interest[^ref-3].
+IGN ranked the game 92nd in its 2003 top 100, writing: "Better flight sims have come and gone, but this was one of the first truly glorious ones and its brand is still burnt in our minds"[^ref-40]. IGN also praised its multiplayer, although the manual describes no such mode[^ref-40][^ref-42].
 
 ## Development
 
 ### Origins
 
-Aces of the Pacific was developed by Dynamix, with Damon Slye credited as both Director and Lead Designer[^ref-5]. The credits list Christopher Shen as Assistant to the Director, John Bruning Sr. on historical research, David McClurg on the 3 Space modules, and Jan Paul Moorhead for the original music score[^ref-5]. Bob Lindstrom is credited as Director of Programming and Mark Peasley as Art Director[^ref-5]. Sierra's own promotional text described the game's more than 25 vintage aircraft as "meticulously researched"[^ref-2].
+The manual credits Damon Slye as director and designer and Bob Lindstrom as director of programming, with Lincoln Hutton as lead simulation programmer. Mark Peasley was art director, and Cyrus Kanga led the 3D graphics. Jan Paul Moorhead wrote the score, and John Bruning did the historical research. David McClurg is credited with the "3 Space Modules"[^ref-42].
 
 ### Production
 
-After the initial 1992 release, Dynamix significantly improved the game's performance, opponent AI, sound and aircraft realism, as Computer Gaming World reported in December 1992[^ref-31]. The game shipped on 5.25" and 3.5" floppy disks[^ref-15], followed by a 1994 CD-ROM release[^ref-29]. An Amiga version was previewed but ultimately not released[^ref-12].
+The game slipped before release. Sierra's Spring 1992 magazine said it "should be shipping by the time you read this", and the Summer issue said it was shipping "as this goes to print"[^ref-51][^ref-52].
 
-Technical specifications required an Intel i386 SX processor minimum, PC/MS-DOS 5.0, and 2MB RAM, with support for various sound devices including Sound Blaster, Roland MT-32, and Adlib[^ref-7]. The game supported multiple input devices including keyboard, mouse, analog and digital joysticks, and specialized flight controllers like the Thrustmaster FCS[^ref-7].
+Dynamix then spent months fixing it. By December 1992, Computer Gaming World reported better speed, opponents, sound and aircraft behavior[^ref-31]. Sierra sent version 1.2 to owners by mail and through its bulletin board[^ref-37].
+
+Two expansions were announced, RAF in the Pacific and WWII: 1946[^ref-52][^ref-50]. Only WWII: 1946 is known to have been released. An Amiga version was "in preparation" in June 1992, according to Power Play[^ref-46]. By September, Zero was reporting that "there aren't any definite plans" for one[^ref-47], and it never appeared[^ref-12].
+
+The PC version needed a 386 processor, MS-DOS 5.0, 2 MB of memory, VGA graphics and about 8 MB of hard disk space[^ref-43]. It supported Sound Blaster, Roland and AdLib sound, and controllers such as the Thrustmaster FCS[^ref-7].
 
 ### Technical Achievements
 
-The game was built on Dynamix's 3-Space engine[^ref-23][^ref-5]. Technical features included VGA graphics support and compatibility with multiple sound devices[^ref-7]. In 1996 Computer Gaming World credited it with setting "new standards for graphics and performance"[^ref-12].
-
-Version 1.2 included "refinements to aircraft performance, graphics, sound, radio messages, scoring, weapons performance, and several other features"[^ref-37]. The WWII: 1946 expansion pack introduced experimental aircraft and extended campaign scenarios[^ref-16]. Manuals for both the game and the WWII: 1946 expansion are archived at Sierra Help[^ref-17].
+The game was built on Dynamix's 3-Space engine[^ref-23][^ref-42]. In 1996 Computer Gaming World credited it with setting "new standards for graphics and performance"[^ref-12].
 
 ### Version History
 
 | Version | Year | Notes |
 |---------|------|-------|
-| 1.0 | 1992 | Initial release on floppy disk[^ref-15] |
+| 1.0 | May 1992 | First release; copyright record gives May 22[^ref-41][^ref-15] |
 | 1.01 | – | 3.5" floppy, US slipcover box release[^ref-32] |
-| 1.2 | 1992 | 3.5" disk release, dated September 10, 1992 (US)[^ref-29]; refinements to aircraft performance, graphics, sound, radio messages, scoring and weapons performance[^ref-37]; improved performance, AI, sound and aircraft realism[^ref-31]; listed as "Aces of the Pacific version 1.2" in InterAction, Winter 1992, p. 69[^ref-35] |
+| 1.1 | 1992 | Named in Sierra's update notice; no date found[^ref-37] |
+| 1.2 | September 1992 | First published September 10[^ref-53][^ref-29]; "refinements to aircraft performance, graphics, sound, radio messages, scoring, weapons performance, and several other features"[^ref-37] |
 | CD-ROM | 1994 | CD-ROM release; includes the WWII: 1946 expansion[^ref-29][^ref-26] |
 | [[1992 - Aces of the Pacific - WWII 1946\|WWII: 1946]] | 1992 | Expansion with alternate history scenarios[^ref-22] |
 
@@ -115,7 +128,7 @@ The Sierra Chest archives the game's details[^ref-23], its trailers[^ref-24] and
 
 ## Legacy
 
-Players' memories on its GOG Dreamlist page recall reenacting historical battles and the mission to shoot down Yamamoto[^ref-3]. Community-created content continues to be preserved and distributed through archive sites, demonstrating the game's lasting appeal among flight simulation enthusiasts[^ref-18]. A GOG forum user reported that the game can lose mouse input under DOSBox, the same bug seen in Red Baron[^ref-19]. Sierra Help offers a DOSBox installer that works with both the CD and floppy versions[^ref-26]. On 2008-03-06 the game was released as a GameTap download in the US and Canada, published by Sierra Entertainment[^ref-29].
+Fans on GOG's Dreamlist still ask for a re-release[^ref-3], and player-made files for the game are kept at the Internet Archive[^ref-18]. A GOG forum user reported that the game can lose mouse input under DOSBox, the same bug seen in Red Baron[^ref-19]. Sierra Help offers a DOSBox installer that works with both the CD and floppy versions[^ref-26]. On March 6, 2008 the game was released as a GameTap download in the US and Canada, published by Sierra Entertainment[^ref-29].
 
 ### Collections
 
@@ -125,7 +138,7 @@ The game was also included in the compilations "Aces: The Complete Collector's E
 
 **Purchase / Digital Stores**
 
-- Not currently sold on Steam or GOG as of 2026-11-12; GOG hosts only a Dreamlist wish entry[^ref-3]
+- Not currently sold on Steam or GOG as of December 2026; GOG hosts only a Dreamlist wish entry[^ref-3]
 
 **Download / Preservation**
 
@@ -134,7 +147,7 @@ The game was also included in the compilations "Aces: The Complete Collector's E
 
 **Manuals & Extras**
 
-- [Sierra Help Manuals](http://sierrahelp.com/Documents/Manuals.html) – game and WWII: 1946 manuals[^ref-17]
+- [Aces of the Pacific manual](https://archive.org/details/aotp-manual-light) – Internet Archive scan of a later edition that also covers WWII: 1946[^ref-42]
 
 ## See Also
 
@@ -153,13 +166,10 @@ The game was also included in the compilations "Aces: The Complete Collector's E
 [^ref-5]: [MobyGames - Aces of the Pacific Credits (DOS)](https://www.mobygames.com/game/1419/aces-of-the-pacific/credits/dos/) – Director/Lead Designer Damon Slye, Original Music Score Jan Paul Moorhead, 3 Space Modules David McClurg
 [^ref-7]: [MobyGames - Aces of the Pacific Specs](https://www.mobygames.com/game/1419/aces-of-the-pacific/specs/) – Platform compatibility
 [^ref-8]: [AbandonwareDOS - Aces of the Pacific "Quick Dox" key reference (third-party text, not the original manual)](https://www.abandonwaredos.com/docawd.php?sf=acespacificmanual.txt&st=manual&sg=Aces+of+the+Pacific&idg=1739) – Control specifications
-[^ref-9]: [Gamicus Wiki - Aces of the Pacific](https://gamicus.fandom.com/wiki/Aces_of_the_Pacific) – Expansion pack details
 [^ref-10]: [MobyGames - WWII 1946 Expansion](https://www.mobygames.com/game/1420/aces-of-the-pacific-expansion-disk-wwii-1946/) – Alternate history premise
 [^ref-12]: [Wikipedia - Aces of the Pacific](https://en.wikipedia.org/wiki/Aces_of_the_Pacific) – Computer Gaming World reviews
 [^ref-13]: [MobyGames - Aces of the Pacific](https://www.mobygames.com/game/1419/) – Database rating
 [^ref-15]: [Internet Archive - Version 1.0](https://archive.org/details/aces-of-the-pacific-v-1.0-1992) – Media format information
-[^ref-16]: [Metacritic - WWII 1946 Expansion](https://www.metacritic.com/game/aces-of-the-pacific-expansion-disk-wwii-1946/) – Version 1.2 features
-[^ref-17]: [Sierra Help - Manuals](http://sierrahelp.com/Documents/Manuals.html) – Technical documentation availability
 [^ref-18]: [Internet Archive - Community Files](https://archive.org/details/wargamer-depot_aces-of-the-pacific) – Community content preservation
 [^ref-19]: [GOG Forum - RB1 - No input?](https://www.gog.com/forum/red_baron_pack/rb1_no_input) – A user in the Red Baron thread reports Aces of the Pacific and Aces Over Europe have the same DOSBox mouse-input bug
 [^ref-22]: [Internet Archive - WWII 1946](https://archive.org/details/001054-AcesOfThePacificWwii1946) – Expansion preservation
@@ -179,3 +189,16 @@ The game was also included in the compilations "Aces: The Complete Collector's E
 [^ref-38]: [COMPUTE! Issue 146 (November 1992), p. 96 - Aces of the Pacific, Scott A. May](https://atarimagazines.com/compute/issue146/96_Aces_of_the_Pacific.php) – Review; Red Baron comparison; "more than 30 types of vintage fighters and bombers"
 [^ref-39]: [Computer Gaming World Issue 110 (September 1993)](https://archive.org/details/Computer_Gaming_World_Issue_110) – M. Evan Brooks' Book of Wargames entry on Aces of the Pacific: the initial release was "plagued with a slow frame rate", fixed in later versions
 [^ref-40]: [IGN Top 100 Games of All Time 2003, #92 (Wayback Machine)](https://web.archive.org/web/20131104104413/http://uk.top100.ign.com/2003/91-100.html) – "Why it Made the Top 100 List" entry for Aces of the Pacific
+[^ref-41]: [U.S. Copyright Office - PA0000679242](https://publicrecords.copyright.gov/detailed-record/voyager_11496589) – "Aces of the Pacific.", Dynamix, Inc.; first published May 22, 1992, registered November 4, 1992
+[^ref-42]: [Aces of the Pacific manual (Internet Archive)](https://archive.org/details/aotp-manual-light) – simulation credits, mission types, Mission Recorder, ten realism settings
+[^ref-43]: [PC Review, issue 11 (September 1992)](https://archive.org/details/PC_Review_Issue_11_September_1992) – pp. 46-49, Robin Matthews: 8/10; five services, manual, hardware requirements
+[^ref-44]: [Computer Gaming World Issue 99 (October 1992)](https://archive.org/details/Computer_Gaming_World_Issue_99) – p. 158, PC Research Hits List "June, 1992": no. 1
+[^ref-45]: [Computer Gaming World Issue 100 (November 1992)](https://archive.org/details/Computer_Gaming_World_Issue_100) – p. 192, PC Research Hits List "June, 1992": no. 1
+[^ref-46]: [Power Play, June 1992](https://archive.org/details/powerplay_1992-06) – p. 39: MS-DOS 86%; Amiga "in Vorbereitung"
+[^ref-47]: [Zero, issue 35 (September 1992)](https://archive.org/details/zero-magazine-35) – pp. 70-71, Duncan MacDonald: 93; no definite plans for an Amiga version
+[^ref-48]: [Game Players PC Entertainment, vol. 5 no. 5 (1992)](https://archive.org/details/GPPCEVol5No5) – Stephen Poole review, from p. 34
+[^ref-49]: [Computer Game Review, July 1992](https://archive.org/details/computer-game-review-july-1992) – p. 12: overall rating 92%, Golden Triad Award, $69.95
+[^ref-50]: [PC Joker, May 1992](https://archive.org/details/pcjokermai1992images) – p. 16: 85%; two mission disks planned, one on the Royal Air Force and one set in 1946
+[^ref-51]: [InterAction, Spring 1992](https://archive.org/details/InterAction_Magazine_Vol._V_Number_1_Spring_1992_1992_Sierra_On-Line_US) – "Aces over Oregon" item
+[^ref-52]: [InterAction, Summer 1992](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) – Dynamix feature announcing RAF in the Pacific and WWII: 1946
+[^ref-53]: [U.S. Copyright Office - PA0000643501](https://publicrecords.copyright.gov/detailed-record/voyager_11472552) – "Aces of the Pacific.", Dynamix, Inc.; first published September 10, 1992

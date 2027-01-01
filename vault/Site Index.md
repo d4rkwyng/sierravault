@@ -177,7 +177,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Aces
 
-- **1992** — [[1992 - Aces of the Pacific|Aces of the Pacific]] — Last Updated: 2026-12-06
+- **1992** — [[1992 - Aces of the Pacific|Aces of the Pacific]] — Last Updated: 2027-01-01
 - **1992** — [[1992 - Aces of the Pacific - WWII 1946|Aces of the Pacific: WWII: 1946]] — Last Updated: 2026-12-20
 - **1993** — [[1993 - Aces Over Europe|Aces Over Europe]] — Last Updated: 2026-12-30
 - **1994** — [[1994 - Aces of the Deep|Aces of the Deep]] — Last Updated: 2026-12-30
