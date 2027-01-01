@@ -700,7 +700,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Shivers
 
 - **1995** — [[1995 - Shivers|Shivers]] — Last Updated: 2026-12-08
-- **1997** — [[1997 - Shivers Two - Harvest of Souls|Shivers Two: Harvest of Souls]] — Last Updated: 2026-12-07
+- **1997** — [[1997 - Shivers Two - Harvest of Souls|Shivers Two: Harvest of Souls]] — Last Updated: 2027-01-01
 
 ## Sierra Attractions
 
