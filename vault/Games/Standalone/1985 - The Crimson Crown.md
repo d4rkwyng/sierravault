@@ -5,12 +5,12 @@ developer: Polarware
 designer: [Antonio Antiochia]
 publisher: Polarware
 genre: Adventure
-platforms: [Apple II, C64, DOS, Amiga, Atari ST, Mac, FM-7, PC-88, PC-98]
+platforms: [Apple II, C64, DOS, Amiga, Atari ST, Atari 8-bit, Mac, FM-7, PC-88, PC-98]
 series: Transylvania
 engine: COMPREHEND
 protagonist: The Hero of Transylvania
 sierra_lineage: Third-Party Published
-last_updated: '2026-12-24'
+last_updated: '2027-01-01'
 description: 'The Crimson Crown (Transylvania II), Antonio Antiochia''s 1985 illustrated
   text adventure for Polarware and the sequel to Transylvania, with an IBM PC port
   by Dynamix.'
@@ -18,179 +18,170 @@ tags: [1980s, adventure, sierra, transylvania]
 ---
 # The Crimson Crown
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-The Crimson Crown, also known as *Transylvania II: The Crimson Crown* and *Further Adventures in Transylvania*, is an illustrated text adventure published by Polarware and written by Antonio Antiochia.[^ref-1] The Digital Antiquarian says it and the rewritten *Transylvania* "became the first two Comprehend releases from Penguin in the fall of 1985."[^ref-27] It was released in October 1985 for the Apple II and Commodore 64, followed by ports to other platforms through 1986.[^ref-1][^ref-18] It is the sequel to *Transylvania*, which Penguin Software first published for the Apple II in 1982.[^ref-5] The game was marketed as "a spine-tingling illustrated interactive novel".[^ref-3]
+The Crimson Crown is an illustrated text adventure written and drawn by Antonio Antiochia and published by Polarware, the new name of Penguin Software, in the fall of 1985.[^ref-33][^ref-34] The box gives it the subtitle "Further Adventures in Transylvania", because it is the sequel to Antiochia's *Transylvania* of 1982.[^ref-33][^ref-5] It was the first game written entirely in Comprehend, the company's own adventure language.[^ref-34]
 
-The game renders the current location as a picture, which Giant Bomb says gives the player "a sense of presence" that the more common text adventures of the era lacked.[^ref-4] The player sets out to defeat a magical vampire with the help of Princess Sabrina, now a fledgling magician, and Prince Erik, the heir to the throne.[^ref-5] Giant Bomb calls the game "unique among graphical text adventures of the era, in that companions interact with, and accompany the player."[^ref-4]
+The player sets out to recover a stolen crown from a vampire, helped by Princess Sabrina and Prince Erik.[^ref-33] Reviewers praised the puzzles and the parser. They disagreed about the pictures, which looked better on some computers than on others.[^ref-35][^ref-36][^ref-37]
 
-The Graphics Magician archive site, which hosts the old Penguin and Polarware programs, states that their copyrights are held by Mark Pelczarski, except that Antonio Antiochia holds copyright to the game portions of Transylvania, Crimson Crown and Transylvania III.[^ref-31] Wikipedia says the rights to the old Penguin Software and Polarware titles were bought back after Merit Software acquired Polarware in 1988.[^ref-24]
+Sierra did not publish the game. It belongs in this archive because [[Dynamix]], which Sierra later bought, made the IBM PC version.[^ref-20][^ref-26]
 
 > [!info]- Game Info
-> **Developer:** Polarware[^ref-1]
-> **Designer:** Antonio Antiochia[^ref-1]
-> **Publisher:** Polarware / StarCraft, Inc. (Japan)[^ref-1]
-> **Engine:** COMPREHEND / The Graphics Magician[^ref-1]
-> **Platforms:** Apple II, Commodore 64, DOS, Amiga, Atari ST, Macintosh, FM-7, PC-88, PC-98[^ref-1]
-> **Release Year:** 1985
+> **Developer:** Polarware (Penguin Software)[^ref-33]
+> **Designer:** Antonio Antiochia[^ref-33]
+> **Publisher:** Polarware / StarCraft, Inc. (Japan)[^ref-33][^ref-1]
+> **Engine:** Comprehend / The Graphics Magician[^ref-33]
+> **Platforms:** Apple II, Commodore 64, Macintosh, Atari ST, Amiga, DOS, Atari 8-bit, PC-88, PC-98, FM-7[^ref-38][^ref-39][^ref-40][^ref-1]
+> **Release Year:** 1985[^ref-34]
 > **Series:** Transylvania
 > **Protagonist:** The Hero of Transylvania
 > **Sierra Lineage:** Third-Party Published (Polarware; IBM PC port by [[Dynamix]])
 
 ## Story Summary
 
-The game continues from the original *Transylvania*, in which the player rescued Princess Sabrina and met Crown Prince Erik.[^ref-1] The hero and the royal siblings return when they hear that King John the Good has died, and they find that the crown has vanished.[^ref-1] The Vampire Lord Drakul has taken the crown and is trying to uncover its secrets so he can become King, threatening the whole land.[^ref-1][^ref-4]
+King John the Good of Wallachia is dead, and the Vampyr has stolen his Crimson Crown.[^ref-33][^ref-36] Without it Prince Erik cannot take the throne. Worse, the crown holds magical powers, and if the Vampyr learns to use them "the kingdom is most certainly doomed."[^ref-33][^ref-36]
 
-The game opens with the party on a lake shore. Erik remarks: "We have only what we started with -- ourselves!"[^ref-11] Early on, a crystal ball in a cave brings a vision of the vampire, who snarls: "Your life means nothing to me, nor can you do anything to stop me."[^ref-10] A friendly figure then warns the party: "You must go there and destroy the vampire before he learns the secrets of the crown!"[^ref-10] The trio travel across Transylvania, gathering items and solving puzzles on their way to confront Drakul in his lair.[^ref-16]
-
-The Home of the Underdogs review, reproduced on MyAbandonware, says the game "follows in its predecessor's all-too-predictable plot": the vampire is back, and the player must keep him from obtaining the crown that signifies rulership of Transylvania.[^ref-12] The same review finds that the puzzles "are more interesting with the addition of your allies Princess Sabrina and Prince Erik."[^ref-12] Sabrina understands magic, and Erik can use items that rightfully belong to the heir to the throne.[^ref-1]
+The royal chamberlain, Mikhail, begs the player for help. Erik and his sister Sabrina, the princess rescued in the first game, come along on the journey.[^ref-33][^ref-41] The party starts beside the water where *Transylvania* ended and must find its way to the vampire's castle.[^ref-35] The Digital Antiquarian notes that Sabrina is no longer a damsel in distress. She has learned sorcery since the last adventure.[^ref-27]
 
 ## Gameplay
 
 ### Interface and Controls
 
-The Crimson Crown is a parser-driven graphic adventure. DOSGames.com describes it as "Really, a text adventure game with pictures."[^ref-13] Players type their commands. The game's marketing claimed that the parser "understands full-and multiple-sentence commands" and has a "vocabulary of over 1000 words."[^ref-3] Pressing ENTER on a blank line switches between graphics and text, so players can see either the picture or more of the text.[^ref-1]
+Players type commands in full sentences. The box promised a parser that "understands full- and multiple-sentence commands", a "vocabulary of over 1000 words" and "over 100 beautifully-detailed graphics".[^ref-33] Each location is shown as a picture with a few lines of text below it, and the picture can be switched off to see more text.[^ref-35][^ref-42]
 
-Input is by keyboard.[^ref-1] The COMPREHEND engine handles the parser. Giant Bomb calls it a new Infocom-style full-sentence parser that allows more complex phrasing than the verb-object commands of the first game.[^ref-4] The marketing promised "Over 100 beautifully-detailed graphics."[^ref-3] On the Apple II, the pictures are drawn with vector-and-fill techniques and take a few seconds to render.[^ref-11]
+Some versions added mouse controls. The Macintosh screen had a compass and buttons for the inventory, notes and both companions.[^ref-43] On the Atari ST, the player could click to move, save, load or list the inventory.[^ref-42]
 
 ### Structure and Progression
 
-The game is split into two parts, and the Digital Antiquarian calls it effectively two adventure games, one on each side of its disk, with a bottleneck at the midpoint where the player loses their inventory and is moved to an entirely new area.[^ref-27] The first half takes place in much the same world as the first *Transylvania*.[^ref-7][^ref-10] One retrospective reviewer estimated that there are no more than 30 screens in either Transylvania or The Crimson Crown.[^ref-15] Most of the gameplay is item collection and backtracking.[^ref-16] Players have to say which character should perform an action, because Princess Sabrina and Prince Erik have abilities the hero lacks.[^ref-16][^ref-1]
+The adventure fills both sides of its disk, and each side is almost a game of its own. At the halfway point the player loses everything carried so far and arrives somewhere entirely new.[^ref-35][^ref-27] The first half revisits places from *Transylvania*, including the tree stump in the forest and the wizard's castle.[^ref-35]
 
-The main goal is to reach and defeat the Vampire Lord Drakul before he unlocks the secrets of the Crimson Crown.[^ref-1] Players must:
-
-- **Explore Transylvania:** visit familiar places such as the ancient tree stump, along with new ones such as a wizard's castle and underground caverns.[^ref-1]
-- **Use companion abilities:** direct Sabrina's magic and Erik's skills at particular obstacles.[^ref-1][^ref-16]
-- **Gather items:** collect the objects needed to defeat the vampire, while managing a limited inventory.[^ref-16]
+*Commodore Microcomputers* counted more than 50 locations.[^ref-41] The game has no time limit, which the first one did.[^ref-35]
 
 ### Puzzles and Mechanics
 
-Some puzzles are timed.[^ref-16] In one, Prince Erik turns into a frog after drinking a potion. A GameFAQs walkthrough says this happens after four moves in the original version but after two in the abandonware version.[^ref-10] Inventory space is limited, so items sometimes have to be dropped. Saving often is necessary, and the Atari ST version provides four save slots.[^ref-16]
-
-The copy protection is part of the gameplay. A Gryphon tells the player to answer riddles that came on a parchment in the original packaging.[^ref-15][^ref-17] Gaming After 40 notes that the game "can't readily be finished without it."[^ref-11] The illustrations often show objects and possibilities that the text does not mention, so players need to study them.[^ref-11]
+- **Companions:** The player can give orders by name, as in "Erik, take the ring".[^ref-44] Sabrina knows some magic, while Erik is better at physical tasks.[^ref-41] Telling Sabrina to talk to Erik sometimes produces a hint.[^ref-35]
+- **The sage:** A "spectral sage" appears from time to time and offers advice in verse.[^ref-35]
+- **Riddles:** A gryphon poses riddles that are printed on a sealed parchment in the box. This doubled as copy protection, because the game cannot readily be finished without it.[^ref-35][^ref-11]
+- **Inventory:** The party can carry only a few things at once.[^ref-35]
+- **Saving:** The number of saved games varied by version, with three on the Commodore 64 and four on the Atari ST and Macintosh.[^ref-41][^ref-32][^ref-43]
 
 ## Reception
 
 ### Contemporary Reviews
 
-*Page 6* (issue 20, March/April 1986) reviewed the Atari ST version, priced at £39.95 and requiring a colour monitor. The reviewer called it "an interesting adventure but it is not in the class of Infocom" and noted that the mouse is used for movement, loading, saving and quitting. The graphics were "good, but no better than on an 8-bit system" and "hardly live up to the box description of 'beautifully detailed'". The review concluded: "Definitely one for Adventure addicts but Graphics freaks should wait awhile."[^ref-28]
+| Publication | Version | Verdict |
+|---|---|---|
+| *Computer Entertainer*, February 1986 | Apple II, Commodore 64, Mac | 3½ of 4 for graphics, 4 of 4 for play; "Recommended"[^ref-36] |
+| *Family Computing*, September 1986 | Apple II | 2 of 4 stars overall, 3 for play and for value[^ref-45] |
+| *Tilt* (France), February 1987 | Amiga | 7/20 for interest; "À éviter!" ("Avoid!")[^ref-46] |
+| *Génération 4* (France), late 1987 | Amiga, Atari ST | Scenario 16, graphics 21, commands 53[^ref-47] |
+| *QuestBusters*, November 1985 | – | No score; very positive[^ref-35] |
+| *The MACazine*, February 1986 | Mac | No score; "superb sequel"[^ref-43] |
+| *Page 6* (UK), March/April 1986 | Atari ST | No score; mixed[^ref-28] |
+| *Antic*, April 1986 | Atari ST | No score; positive[^ref-32] |
+| *Commodore Microcomputers*, May/June 1986 | Commodore 64 | No score; positive[^ref-41] |
+| *Ahoy!*, July 1986 | Commodore 64 | No score; positive[^ref-44] |
+| *Midnite Software Gazette*, August/September 1986 | Commodore 64, Amiga | "Recommended"[^ref-48] |
+| *ANALOG Computing*, December 1986 | Atari ST | No score; mixed on story, positive overall[^ref-42] |
+| *Computer Gaming World*, December 1986 | Amiga | No score; negative[^ref-37] |
 
-*Antic*'s April 1986 "ST Product News" reviewed the Atari ST version at $34.95 alongside Transylvania. Mike Fleischmann rated The Crimson Crown "definitely harder" than Transylvania, "especially if you have trouble with riddles," and found its screens "somewhat superior". Fleischmann wrote that the Comprehend parser "has a vocabulary of over 1,000 words" and understood the reviewer's commands "about 80 percent of the time".[^ref-32]
+**Puzzles and parser.** Shay Addams of *QuestBusters* had not "had so much fun inside a graphic adventure in months", and called the puzzles carefully planned, with clues "cleverly but fairly concealed."[^ref-35] *Ahoy!* judged it "a marvelous entertainment", but warned that anyone who dislikes riddles would find it "tough sledding."[^ref-44] *Antic*'s Mike Fleischmann found it "definitely harder" than *Transylvania*, and said the parser understood about 80 percent of what was typed.[^ref-32]
 
-Period scans also show the game on sale. A Polarware advertisement in *Antic* (May 1986) promoted The Crimson Crown among its "Interactive Novels", advertising their "stunning graphics", and a mail-order discounter in the same issue listed "Crimson Crown 520ST" for the Atari ST at $25.[^ref-25]
+**Graphics.** Addams noted that some pictures were simple line drawings while others were richly colored, with none of the small animations seen in earlier Penguin games.[^ref-35] *Page 6* thought the Atari ST version looked "no better than on an 8-bit system".[^ref-28] *ANALOG* disagreed, calling the same version's graphics "great", but the story "failed to engage" its reviewer, Steve Panak.[^ref-42]
+
+**The Amiga version** divided critics most. *Midnite Software Gazette* saw "spectacular graphics", while *Computer Gaming World* saw "slow graphics that are sometimes good but often poor" and headed its notice "Left Me Cold".[^ref-48][^ref-37] The two French magazines disliked its pictures too. *Génération 4* still thought it a good game for beginners.[^ref-46][^ref-47]
 
 ### Modern Assessment
 
-Modern retrospectives are mixed. Alex Bevilacqua gave the game 40%. Bevilacqua criticized its heavy reliance on item collection and backtracking, found its loop of gathering items, trying them on each screen and moving on "a bit tedious", and noted that the parser requires precise input, but called it "an upgrade from the first title."[^ref-16] The Home of the Underdogs review called the plot predictable, but judged the game "a marked improvement over the first game" and recommended it to players who like the other games in the series.[^ref-12]
-
-DOSGames.com gives the game a site rating of 3.5 out of 5.[^ref-13] GameFAQs users rate it "Great" from 12 ratings.[^ref-3]
-
-**Aggregate Scores:**
-- **MobyGames:** 7.0/10 Moby Score from 37 player ratings; critic average 73% from 2 ratings[^ref-1]
-- **MyAbandonware (users):** 4.38/5 from 13 votes (December 2026)[^ref-12]
-- **Gamepressure (users):** 4.8/10 from 5 ratings[^ref-8]
-- **DOSGames.com (site rating):** 3.5/5[^ref-13]
+Jimmy Maher of The Digital Antiquarian calls the game "quite fair and even progressive in its design", and solving it "both possible and very, very enjoyable". The exception is the set of riddles near the start, which Maher finds absurdly abstract.[^ref-27] Alex Bevilacqua gave it 40%, finding the constant collecting and backtracking "a bit tedious", though "an upgrade from the first title."[^ref-16] The Home of the Underdogs called the plot predictable, but thought it "a marked improvement over the first game."[^ref-12]
 
 ## Development
 
 ### Origins
 
-Antonio Antiochia also wrote *Transylvania* (1982), one of the first two games Penguin Software published.[^ref-24] MobyGames credits Antiochia with both writing and illustrating The Crimson Crown.[^ref-1] Bevilacqua described the game as essentially a one-man show.[^ref-16] The Lysator archive, however, also credits Dallas Snell with the game's animations,[^ref-7] and the Dynamix Fandom wiki lists Snell for "Parser and Animation".[^ref-6]
+Antiochia was 16 when *Transylvania* was written in 1981.[^ref-49] It was one of the first games Penguin Software published.[^ref-24]
 
-The company behind the game began as Penguin Software. Penguin Books challenged it over the name, and founder Mark Pelczarski phased in the new name "Polarware".[^ref-24] Lysator says the company was called Penguin Software "until late 1985" and that the COMPREHEND system was finished at about the same time as the name change.[^ref-7] The Digital Antiquarian adds that Antiochia finished the sequel first, then returned to the original and made a new COMPREHEND version of it with more text, locations and puzzles.[^ref-27] According to the Digital Antiquarian, Penguin Software began introducing the public to the name "Polarware" as 1985 drew to a close, and a final agreement severing it from the Penguin name was signed in 1986.[^ref-30] Polarware's 1986 advertising still credited "Polarware/Penguin Software, Inc." and called the illustrations "Penguin Software's longtime specialty."[^ref-25]
+Penguin made its name with graphics programs. Its founder, Mark Pelczarski, later explained that the market had split between too many kinds of computer, so the company wanted "new technologies that were not platform-dependent".[^ref-34] It also admired Infocom's text adventures. The answer was Comprehend, a language in which a whole game, pictures included, became a set of data files. Each computer then needed only its own interpreter to run them.[^ref-34]
+
+Pelczarski and Jeffrey Jay designed and programmed Comprehend.[^ref-34] Antiochia wrote the sequel with it first, then returned to *Transylvania* and made a larger Comprehend edition of that game as well.[^ref-27]
 
 ### Production
 
-The game was built with COMPREHEND, Polarware's adventure development system, and all games released under the Polarware name used it.[^ref-1][^ref-7] Its illustrations were made with The Graphics Magician.[^ref-1] Penguin Software's graphics programs were among the industry's best-sellers in the early 1980s.[^ref-24] Graphics Magician images were compact and could be used on several platforms. COMPREHEND was designed to be system-independent, which allowed Polarware to release games on several computers without reprogramming each one from scratch.[^ref-24]
-
-**Development Credits (Commodore 64 version):**[^ref-1]
+**Credits (from the box):**[^ref-33]
 - **Written and illustrated by:** Antonio Antiochia
-- **Commodore 64 version by:** Peter Schmitt
-- **Project Manager:** Mary Beth Miller
-- **Assistant Project Managers:** Bruce Hoffman, Mark Pelczarski
-- **COMPREHEND written by:** Mark Pelczarski, Jeffrey Allan Jay
-- **The Graphics Magician written by:** Mark Pelczarski
-- **Other versions of COMPREHEND and The Graphics Magician:** Robert Hardy, Peter Schmitt, Eagle Berns
-- **Cover and documentation art and design:** Stephen F. Wedemeyer
+- **Project manager:** Mary Beth Miller, assisted by Bruce Hoffman and Mark Pelczarski
+- **Comprehend:** Mark Pelczarski and Jeffrey Jay
+- **The Graphics Magician:** Mark Pelczarski
+- **Conversions of both programs:** Robert Hardy, Peter Schmitt and Eagle Berns
+- **Cover and documentation art and design:** Steve Wedemeyer
 
-### Technical Achievements
+Robert Hardy adapted the Macintosh version, and MobyGames credits the Commodore 64 one to Peter Schmitt.[^ref-43][^ref-1]
 
-MobyGames notes that the IBM PC version "is one of the few PC titles that supports 16 colors exclusively in PCjr computers."[^ref-1]
+An adventure-game archive at Lysator also credits Dallas Snell with the animations.[^ref-7] The box does not mention Snell, and two reviews by Addams say the game has no spot animation.[^ref-33][^ref-35][^ref-49]
 
-Players can direct either Princess Sabrina or Prince Erik to act by naming them at the start of a command, for example SABRINA, CAST SPELL or ERIK, TAKE SWORD.[^ref-16]
+### The Dynamix Version
 
-### Technical Specifications
+Pelczarski lists "Jeff Tunnell's group at dynamix" among those who converted Comprehend to other computers.[^ref-34] The collector's site Retro365 says [[Dynamix]] ported The Crimson Crown, *Transylvania* and *Oo-Topos* to the IBM PC.[^ref-20] The manual for Dynamix's *MechWarrior* (1989) supports this, listing "Crimson Crown" among programmer Paul Bowman's earlier projects there.[^ref-26]
 
-**DOS Version:**
-- **Graphics:** CGA, Hercules, Tandy/PCjr[^ref-19]
-- **Resolution:** 320×200[^ref-13]
-- **RAM:** 128 KB minimum[^ref-19]
-- **CPU:** Intel 8088/8086[^ref-19]
-- **Input:** Keyboard[^ref-1]
-- **Download size (MyAbandonware DOS package):** 155 KB[^ref-12]
+The PC version shows four-color CGA graphics.[^ref-34] MobyGames adds that it could display 16 colors on an IBM PCjr.[^ref-1]
 
-### Version History
+### Release
 
-| Version | Date | Platform | Notes |
-|---------|------|----------|-------|
-| 1.0 | October 1985 | Apple II | Initial release[^ref-1] |
-| 1.0 | October 1985 | Commodore 64 | Initial release[^ref-1] |
-| 1.0 | January 1986 | Atari ST | Port release[^ref-1] |
-| 1.0 | January 1986 | Macintosh | Port release[^ref-1] |
-| 1.0 | January 1986 | DOS | Ported by Dynamix[^ref-1][^ref-6] |
-| 1.0 | January 1986 | PC-88 | Japanese release by StarCraft[^ref-1] |
-| 1.0 | February 1986 | PC-98 | Japanese release by StarCraft[^ref-1] |
-| 1.0 | August 1986 | Amiga | Port release[^ref-1] |
-| 1.0 | 1986 | FM-7 | Japanese release by StarCraft[^ref-1] |
+In July 1985 *Computer Entertainer* expected the game in August.[^ref-50] Advertisements that fall described it as new for Apple and Macintosh.[^ref-51] In January 1986 *Computer Entertainer* reported that four versions had "just shipped".[^ref-38]
 
-### Technical Issues
+| Platform | When | Evidence |
+|---------|------|----------|
+| Apple II, Macintosh | Fall 1985 | On sale in advertisements for October/November 1985[^ref-51] |
+| Commodore 64, Atari ST | By January 1986 | Reported as shipped;[^ref-38] *QuestBusters* already listed both in November 1985[^ref-35] |
+| Amiga, IBM PC | By February 1986 | Marked as shipped in *Computer Entertainer*'s release list[^ref-39] |
+| Atari 8-bit | By July 1986 | Marked as shipped in a later list[^ref-40] |
+| PC-88, PC-98, FM-7 (Japan) | 1986 | StarCraft, according to MobyGames[^ref-1] |
 
-The GameFAQs walkthrough lists many differences between the original release and the version that circulates as abandonware. The abandonware version has missing graphics, a game that ends after Part 1, and changed puzzle timing.[^ref-10] The frog transformation, for example, triggers after two moves instead of four.[^ref-10] The abandonware version also shows a picture of a floppy disk with "OH SHIT!" on it instead of the real title screen.[^ref-10]
+MobyGames gives October 1985 for the Apple II and Commodore 64, and August 1986 for the Amiga.[^ref-1]
 
-In the original release, a "Please put in side 2 of your disk" prompt appears when Part 1 ends.[^ref-10]
+It cost $34.95 at first, or $39.95 for Macintosh and Atari ST.[^ref-36] In June 1986 Polarware cut its prices, bringing the game down to $17.95 for the Apple II and Commodore 64 and $19.95 for the Macintosh, Atari ST and IBM PC.[^ref-52][^ref-37]
 
-### Easter Eggs and Trivia
+### In the Box
 
-- The Crimson Crown of the title is the crown that signifies rulership of Transylvania.[^ref-12]
-- The text uses mixed case, which Gaming After 40 calls unusual for an Apple II adventure.[^ref-11]
-- A sword in the crypt bears the name "KADASH", which Gaming After 40 identifies as a reference to the earlier Polarware title *The Sword of Kadash*.[^ref-11]
+The package held a manual, a journal written by Mikhail, a map of Wallachia and its surroundings, a poster, and the sealed parchment.[^ref-41][^ref-32][^ref-33] Polarware also sent out a free hint book to anyone who mailed a stamped envelope.[^ref-41]
+
+### Trivia
+
+- A 1986 guide, *The Book of Adventure Games II*, printed wrong maps and hints for the game. Its publisher apologized, admitting that they came from "an illegally acquired pre-release version of the first half".[^ref-53]
+- A sword in the game bears the name "KADASH", which the blog Gaming After 40 takes as a nod to another Penguin title, *The Sword of Kadash*.[^ref-11]
 
 ## Legacy
 
-### Sales and Commercial Impact
+### Sales
 
-No sales figures for the game have been found. It was released on nine platforms, including Japanese versions published by StarCraft.[^ref-1] The series continued with *Transylvania III: Vanquish the Night* for the Apple IIGS and PC.[^ref-5] Wikidata lists The Crimson Crown as the second entry in the Transylvania series.[^ref-23]
+No sales figures for the game have been found. At the end of 1986 Polarware said that customers were buying five times as many of its titles as before the price cut.[^ref-52]
 
-### Collections
+The series ended with *Transylvania III: Vanquish the Night* in 1989.[^ref-5]
 
-The Internet Archive hosts a playable copy of the Commodore 64 version.[^ref-2] MyAbandonware offers the DOS version to play in a browser.[^ref-22] ScummVM supports the game as `glk:crimsoncrown`, rated "Good" (minor issues that do not impact the experience) for the DOS version; its compatibility page notes that "Animations during scene rendering are not supported".[^ref-29]
+### Rights and Preservation
 
-### Dynamix PC Port
+Pelczarski later bought back the rights to most of the Penguin and Polarware library, and runs an archive site that offers the programs for download. Antiochia holds the copyright to the game portion of The Crimson Crown.[^ref-54][^ref-31] The site warns against "cracked" copies found elsewhere. Some Penguin games were built so that such a copy would work only up to a point, then become impossible to finish.[^ref-31]
 
-Dynamix, which Sierra On-Line later acquired, ported The Crimson Crown, *Transylvania* and *Oo-Topos* to the IBM PC for Polarware.[^ref-20] MobyGames lists Dynamix, Inc. as the porting company for the January 1986 DOS release.[^ref-1] The 1989 *MechWarrior* manual confirms this early work. It lists "Crimson Crown" among the previous Dynamix projects of programmer Paul Bowman.[^ref-26] Sierra On-Line bought Dynamix in August 1990.[^ref-21]
-
-### Fan Projects
-
-After official support ended, an enthusiast reconstructed a source-code variant of the Comprehend engine so that the Polarware games could be ported to modern platforms.[^ref-5][^ref-24]
-
-### Related Publications
-
-- **Parchment Journal and map:** Lysator's description of the Apple II package lists a 12-page parchment Journal "as chronicled by His Majesty's Loyal Chamberlain Mikhail" and a 15" x 11" fold-out parchment map.[^ref-7]
-- **Other package contents:** The Digital Antiquarian says the game also shipped with a sealed letter to be opened at a certain point in the game, a map of Wallachia and Moldavia, and a poster.[^ref-27]
+ScummVM runs the DOS version as `glk:crimsoncrown` and rates its support "Good".[^ref-29]
 
 ## Purchase
 
-As of November 2026 the game has no digital storefront listing. GOG does not sell it; it has only a community [GOG Dreamlist entry](https://www.gog.com/wishlist/games/the_crimson_crown_transylvania_ii) asking for it to be added.
+The game is not sold by any digital store. GOG has only a [Dreamlist entry](https://www.gog.com/wishlist/games/the_crimson_crown_transylvania_ii) asking for it.
 
 ## Downloads
 
 **Download / Preservation**
-- [Internet Archive – Crimson Crown (1985)](https://archive.org/details/Crimson_Crown_1985_Penguin_Software)
+- [Polarware archive – The Comprehend Adventures](http://graphicsmagician.com/polarware/comprehend.htm) – Apple II and PC versions, offered by Mark Pelczarski[^ref-34]
+- [Internet Archive – Crimson Crown (1985)](https://archive.org/details/Crimson_Crown_1985_Penguin_Software) – Commodore 64 version
 - [MyAbandonware – The Crimson Crown](https://www.myabandonware.com/game/the-crimson-crown-9b)
-- [ClassicReload – Browser Playable Version](https://classicreload.com/transylvania-ii-the-crimson-crown.html)
+- [ClassicReload – browser version](https://classicreload.com/transylvania-ii-the-crimson-crown.html)
 - [DOSGames.com – The Crimson Crown](https://dosgames.com/game/crimson-crown-the/)
+
+**Manuals & Extras**
+- [Box, manual, journal and map scans (PDF)](http://graphicsmagician.com/polarware/download/adventures/Crimson%20Crown%20Comprehend.pdf) – Polarware archive[^ref-33]
+- [Hint booklet (PDF)](http://graphicsmagician.com/polarware/download/adventures/Crimson%20Crown%20hintsheet.pdf) – Polarware archive
 
 ## See Also
 
@@ -198,33 +189,39 @@ As of November 2026 the game has no digital storefront listing. GOG does not sel
 
 ## References
 
-[^ref-1]: [MobyGames – The Crimson Crown](https://www.mobygames.com/game/86/the-crimson-crown/) – developer, publishers, credits, engine, platforms and release dates (DOS port by Dynamix), PCjr and ENTER-toggle trivia, ratings
-[^ref-2]: [Internet Archive – Crimson Crown 1985](https://archive.org/details/Crimson_Crown_1985_Penguin_Software) – playable Commodore 64 disk image
-[^ref-3]: [GameFAQs – The Crimson Crown](https://gamefaqs.gamespot.com/pc/976714-the-crimson-crown) – marketing blurb (vocabulary, sentence parser, 100 graphics), user ratings
-[^ref-4]: [Giant Bomb – The Crimson Crown](https://www.giantbomb.com/the-crimson-crown/3030-5131/) – rendered locations, companions, Comprehend full-sentence parser, plot
-[^ref-5]: [Wikipedia – Transylvania (series)](https://en.wikipedia.org/wiki/Transylvania_(series)) – series overview, 1982 original, companions, Transylvania III, engine reconstruction
-[^ref-6]: [Dynamix Fandom Wiki – The Crimson Crown](https://dynamix.fandom.com/wiki/The_Crimson_Crown) – release dates, Dynamix DOS port, credits (Dallas Snell, "Parser and Animation")
+[^ref-1]: [MobyGames – The Crimson Crown](https://www.mobygames.com/game/86/the-crimson-crown/) – Japanese versions by StarCraft, release months, Commodore 64 credits, PCjr note
+[^ref-5]: [Wikipedia – Transylvania (series)](https://en.wikipedia.org/wiki/Transylvania_(series)) – the 1982 original and Transylvania III (1989)
 [^ref-7]: [Lysator – PolarWare adventures](https://www.lysator.liu.se/adventure/PolarWare.html) ([archived](https://web.archive.org/web/20260818213437/http://www.lysator.liu.se/adventure/PolarWare.html)) – credits (Antiochia; Dallas Snell, animations), Penguin-to-PolarWare name change, packaging
-[^ref-8]: [Gamepressure – The Crimson Crown](https://www.gamepressure.com/games/the-crimson-crown/zd2a6d) – user rating (4.8/10, 5 ratings)
-[^ref-10]: [GameFAQs – Walkthrough](https://gamefaqs.gamespot.com/appleii/976646-the-crimson-crown/faqs/59450) – version differences, frog transformation, story quotes, Part 2 disk prompt
-[^ref-11]: [Gaming After 40 – Adventure of the Week](http://gamingafter40.blogspot.com/2014/01/adventure-of-week-crimson-crown-1985.html) – copy-protection parchment, vector-and-fill graphics, mixed-case text, Erik quote, Kadash sword
-[^ref-12]: [MyAbandonware – The Crimson Crown](https://www.myabandonware.com/game/the-crimson-crown-9b) – HOTUD review text, MyAbandonware user rating, DOS download size
-[^ref-13]: [DOSGames.com – The Crimson Crown](https://dosgames.com/game/crimson-crown-the/) – site rating, review description, resolution
-[^ref-15]: [Daemon Master – Retro PC Review](https://daemonmaster.wordpress.com/2022/11/01/retro-pc-review-transylvania-the-crimson-crown/) – Gryphon copy protection, screen-count estimate
+[^ref-11]: [Gaming After 40 – Adventure of the Week: The Crimson Crown](http://gamingafter40.blogspot.com/2014/01/adventure-of-week-crimson-crown-1985.html) – parchment as copy protection, Kadash sword
+[^ref-12]: [MyAbandonware – The Crimson Crown](https://www.myabandonware.com/game/the-crimson-crown-9b) – reproduces the Home of the Underdogs review
 [^ref-16]: [Alex Bevilacqua – The Crimson Crown Review](https://alexbevi.com/blog/2023/02/15/the-crimson-crown-further-adventures-in-transylvania/) – rating, gameplay criticism, character commands, Atari ST save slots
-[^ref-17]: [MobyGames Screenshots – PC-88](https://www.mobygames.com/game/86/the-crimson-crown/screenshots/pc88/507354/) – Gryphon riddle screenshot
-[^ref-18]: [GameSpot – The Crimson Crown](https://www.gamespot.com/games/the-crimson-crown/cheats/) – first release date (October 1985), platform list
-[^ref-19]: [PCGamingWiki – The Crimson Crown](https://www.pcgamingwiki.com/wiki/The_Crimson_Crown) – DOS video modes, CPU and RAM requirements
-[^ref-20]: [Retro365 Blog – Dynamix Before Dynamix](https://retro365.blog/2019/07/27/bits-from-my-personal-collection-dynamix-before-dynamix/) – Dynamix's PC ports for Polarware
-[^ref-21]: [Sierra Fandom Wiki – Dynamix](https://sierra.fandom.com/wiki/Dynamix) – Dynamix company history, Sierra acquisition
-[^ref-22]: [MyAbandonware – Play Online](https://www.myabandonware.com/game/the-crimson-crown-9b/play-9b) – browser-playable DOS version
-[^ref-23]: [Wikidata – Q57164149](https://www.wikidata.org/wiki/Q57164149) – series ordinal, platform list
-[^ref-24]: [Wikipedia – Penguin Software](https://en.wikipedia.org/wiki/Penguin_Software) – name change to Polarware, Comprehend and Graphics Magician, Merit acquisition, freeware re-release, engine reconstruction
-[^ref-25]: [Antic Magazine Vol. 5 No. 1 (May 1986)](https://archive.org/details/1986-05-anticmagazine) – Polarware advertisement "COMPREHEND Interactive Novels with graphics" (p. 50, unnumbered, facing p. 51); Software Discounters of America listing "Crimson Crown 520ST . . $25" (p. 114, unnumbered, facing p. 115)
-[^ref-27]: [The Digital Antiquarian – Comprehend](https://www.filfre.net/2014/06/comprehend/) – Jimmy Maher, June 20, 2014: The Crimson Crown and the rewritten Transylvania "became the first two Comprehend releases from Penguin in the fall of 1985"; Antiochia finished the sequel before reworking the original; the game is effectively two adventures, one on each side of the disk, with inventory lost at the midpoint; package included a sealed letter, a map of Wallachia and Moldavia and a poster
+[^ref-20]: [Retro365 – Dynamix, "Before" Dynamix](https://retro365.blog/2019/07/27/bits-from-my-personal-collection-dynamix-before-dynamix/) – Dynamix's PC ports for Polarware; sale to Sierra in 1990
+[^ref-24]: [Wikipedia – Penguin Software](https://en.wikipedia.org/wiki/Penguin_Software) – Transylvania among the company's first two games
+[^ref-27]: [The Digital Antiquarian – Comprehend](https://www.filfre.net/2014/06/comprehend/) – Jimmy Maher, June 20, 2014, with thanks to Pelczarski and Antiochia: development order, two-part structure, assessment
 [^ref-28]: [Page 6 – Issue 20 (Mar/Apr 1986), The Crimson Crown](https://page6.org/archive/issue_20/page_21b.htm) – contemporary review of the Atari ST version (£39.95), verdict and graphics comments
 [^ref-29]: [ScummVM Compatibility – The Crimson Crown: Further Adventures in Transylvania](https://scummvm.org/compatibility/DEV/glk:crimsoncrown/) – ID glk:crimsoncrown, support level "Good", DOS, animations note
 [^ref-26]: [MechWarrior manual (Activision/Dynamix, 1989)](https://archive.org/details/Mechwarrior) – "The Developers of MECHWARRIOR": Paul Bowman's previous Dynamix projects include "Crimson Crown"
-[^ref-30]: [The Digital Antiquarian – The Magnificent Penguin Hangs Up His Tuxedo](https://www.filfre.net/2014/09/the-magnificient-penguin-hangs-up-his-tuxedo/) – Jimmy Maher, September 12, 2014: Penguin Software began introducing the Polarware name as 1985 drew to a close; final agreement severing the Penguin name signed in 1986
-[^ref-31]: [Graphics Magician – Polarware archive](http://graphicsmagician.com/polarware/archive.htm) – copyright holders of the archived Penguin/Polarware programs
-[^ref-32]: [Antic, April 1986 – "ST Product News" (AtariMagazines.com)](https://www.atarimagazines.com/v4n12/STProductNews.php) – Mike Fleischmann on Transylvania and Crimson Crown for the Atari ST
+[^ref-31]: [Polarware archive – Archive Links](http://graphicsmagician.com/polarware/archive.htm) – copyright holders; warning about cracked copies
+[^ref-32]: [Antic, April 1986, "ST Product News"](https://www.atarimagazines.com/v4n12/STProductNews.php) – Mike Fleischmann; also [scanned, pp. 73–74](https://archive.org/details/1986-04-anticmagazine/page/n75/mode/1up)
+[^ref-33]: [The Crimson Crown box, manual, journal and map (Polarware, 1985; PDF)](http://graphicsmagician.com/polarware/download/adventures/Crimson%20Crown%20Comprehend.pdf) – Polarware archive: feature list, story text, credits
+[^ref-34]: [Polarware archive – The Comprehend Adventures](http://graphicsmagician.com/polarware/comprehend.htm) – the company's own history: reasons for Comprehend, who wrote and converted it, "released in the Fall of 1985"
+[^ref-35]: [QuestBusters, November 1985, pp. 1 and 3](https://archive.org/details/questbusters-v2n10/page/n0/mode/1up) – signed SA (Shay Addams): review, versions and prices
+[^ref-36]: [Computer Entertainer, February 1986, p. 6](https://archive.org/details/computer-entertainer-4-11/page/n5/mode/1up) – review; first rating is for graphics, second for play and entertainment, out of four
+[^ref-37]: [Computer Gaming World #33 (December 1986), p. 45](https://archive.org/details/Computer_Gaming_World_Issue_33/page/n44/mode/1up) – "Left Me Cold"; reduced prices
+[^ref-38]: [Computer Entertainer, January 1986, p. 6](https://archive.org/details/computer-entertainer-4-10/page/n5/mode/1up) – "four versions have just shipped (Apple, Macintosh, Atari ST, and Commodore 64/128)"
+[^ref-39]: [Computer Entertainer, February 1986, "Availability Update", p. 14](https://archive.org/details/computer-entertainer-4-11/page/n13/mode/1up) – Amiga and IBM PC versions marked as shipped
+[^ref-40]: [Computer Entertainer, July 1986, "Availability Update", p. 14](https://archive.org/details/computer-entertainer-5-4/page/n13/mode/1up) – Atari 8-bit version marked as shipped
+[^ref-41]: [Commodore Microcomputers #41 (May/June 1986), p. 30](https://archive.org/details/Commodore_MicroComputer_Issue_41_1986_May_Jun) – Gary Fields
+[^ref-42]: [ANALOG Computing #49 (December 1986), pp. 98–99](https://archive.org/details/analog-computing-magazine-49/page/n115/mode/1up) – Steve Panak
+[^ref-43]: [The MACazine, February 1986, p. 27](https://archive.org/details/macazine-3-2/page/n28/mode/1up) – Hartley and Patricia Lesser
+[^ref-44]: [Ahoy! #31 (July 1986), pp. 47–48](https://archive.org/details/ahoy-magazine-31/page/n51/mode/1up) – unsigned review of the Commodore 64 version
+[^ref-45]: [Family Computing #37 (September 1986), p. 89](https://archive.org/details/FamilyComputingIssue041983Dec) – James Delson: overall 2, documentation 2, play system 3, graphics 2, value 3, out of four stars
+[^ref-46]: [Tilt no. 39 (February 1987), "Coup d'œil", p. 28](https://archive.org/details/Tilt039/page/n27/mode/1up) – "Intérêt : 7"; the column marks games out of 20 (in French)
+[^ref-47]: [Génération 4 no. 1 (1987), p. 101](https://archive.org/details/Generation.4.FR.N001.1987.10.12/page/n100/mode/1up) – category marks for both versions (in French)
+[^ref-48]: [Midnite Software Gazette #36 (August/September 1986), pp. 13–14](https://archive.org/details/midnite-software-gazette-36/page/n14/mode/1up) – Art Lewis Kimball
+[^ref-49]: [Commodore Power/Play #19 (February/March 1986), "Adventure Road", p. 44](https://archive.org/details/commodore-power-play-19/page/n45/mode/1up) – Shay Addams: Antiochia's age, no "spot animation"
+[^ref-50]: [Computer Entertainer, July 1985](https://archive.org/details/computer-entertainer-4-4/page/n1/mode/1up) – release list with the game under August
+[^ref-51]: [II Computing, October/November 1985, Polarware advertisement](https://archive.org/details/II_Computing_Vol_1_No_1_Oct_Nov_85_Premiere/page/n87/mode/1up) – "New"; "Available on Apple and Macintosh computers"
+[^ref-52]: [A+, December 1986, "Polarware Praises Pricing", p. 21](https://archive.org/details/a-plus-magazine-1986-12/page/n22/mode/1up) – June price cut; five times as many titles sold
+[^ref-53]: [Computer Entertainer, May 1986, "Error in The Book of Adventure Games II", p. 6](https://archive.org/details/computer-entertainer-5-2/page/n5/mode/1up) – letter from Arrays, Inc.
+[^ref-54]: [Polarware archive – Introduction](http://graphicsmagician.com/polarware/index.htm) – "Mark bought back the rights to most of the old Penguin Software/Polarware library"
