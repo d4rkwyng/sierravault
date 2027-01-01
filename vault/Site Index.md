@@ -478,7 +478,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Impressions
 
 - **1991** — [[1991 - Cohort Fighting for Rome|Cohort: Fighting for Rome]] — Last Updated: 2026-12-28
-- **1992** — [[1992 - Air Bucks|Air Bucks]] — Last Updated: 2026-12-06
+- **1992** — [[1992 - Air Bucks|Air Bucks]] — Last Updated: 2027-01-01
 - **1993** — [[1993 - Cohort II - Fighting for Rome|Cohort II: Fighting for Rome]] — Last Updated: 2026-12-22
 - **1993** — [[1993 - The Blue & the Gray|Edward Grabowski's The Blue & The Gray]] — Last Updated: 2027-01-01
 - **1994** — [[1994 - D-Day - The Beginning of the End|D-Day: The Beginning of the End]] — Last Updated: 2026-12-21

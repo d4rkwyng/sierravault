@@ -10,7 +10,7 @@ series: Bucks
 engine: null
 protagonist: Airline CEO (Player Character)
 sierra_lineage: Sierra Published
-last_updated: '2026-12-06'
+last_updated: '2027-01-01'
 composer: [Christopher J. Denman (credited as Chris Denman on Atari ST version)]
 description: Air Bucks is a business simulation game developed and published by Impressions
   Games in 1992 that tasks players with building a successful airline empire, starting
@@ -19,281 +19,212 @@ tags: [1990s, bucks, sierra, simulation]
 ---
 # Air Bucks
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
-Air Bucks is a business simulation game developed and published by [[Impressions Games]] in 1992 that tasks players with building a successful airline empire starting in the post-World War II era[^ref-10][^ref-28]. The game begins in October 1946 with players assuming the role of a 25-year-old entrepreneur who has invested their last hard-earned dollar to found a fledgling airline company, starting with only $100,000 and one small DC-3 Dakota aircraft[^ref-2][^ref-3]. The goal is to expand this modest operation into a globe-spanning empire over the course of 40 years until the player's retirement in 1985[^ref-3].
+Air Bucks is a business simulation about running an airline, made and published by [[Impressions Games]] in 1992 for DOS, Amiga and Atari ST.[^ref-36][^ref-37] The player starts in 1946 with $100,000 and one DC-3, and has 40 years to build a worldwide airline.[^ref-3]
 
-MobyGames describes it as a simulation that "tries to capture the ins and outs of the airline industry without bogging the player down with details"[^ref-4], and MyAbandonware calls it "one of the first airline company simulation game[s]"[^ref-18]. Players manage various aspects of airline operations including purchasing landing rights at airports, arranging seat configurations for first and economy class passengers, determining in-flight food quality and entertainment, designing global routes, and setting ticket fares for each leg of travel[^ref-5]. The game also features special events similar to those found in Sid Meier's Railroad Tycoon, which require quick adjustments to plane operations to accommodate them[^ref-6].
+Almost every reviewer compared it with *Railroad Tycoon*. Scores for the first version ran from 35% to 88%.[^ref-38][^ref-39] Impressions answered the complaints with an improved version 1.2 in 1993, free to owners of the original.[^ref-8]
 
-Air Bucks was part of Impressions Games' early catalog of strategy and business simulations, released when the company was still a fledgling studio before its acquisition by Sierra On-Line in 1995[^ref-34]. The game received mixed contemporary reviews[^ref-28][^ref-29] and was followed by an enhanced version 1.2, which COMPUTE! said reflected "a host of user-suggested changes"[^ref-8]; Impressions advertised the upgrade as offering better VGA graphics, interface, computer AI and economic model[^ref-10]. The game was also published under the titles "Air Buck$" (the title used in the manual), "Air Bucks v.1.2." (the Sierra Originals re-release title) and "Air Bucks: Build Your Own Airline" (a tag-lined title)[^ref-4]. Impressions later released [[1996 - Space Bucks|Space Bucks]] (1996), a space trading simulation[^ref-9].
+[[Sierra On-Line]] bought Impressions in 1995 and later sold the game again on its budget label, Sierra Originals.[^ref-34][^ref-40]
 
 > [!info]- Game Info
-> **Developer:** [[Impressions Games]][^ref-10]
-> **Designer:** Edward Grabowski[^ref-29]
-> **Publisher:** Impressions Games (later [[Sierra On-Line]])[^ref-11]
-> **Engine:** Unknown
-> **Platforms:** MS-DOS, Amiga, Atari ST[^ref-10]
-> **Release Year:** 1992
+> **Developer:** [[Impressions Games]][^ref-36]
+> **Designer:** Edward Grabowski[^ref-39]
+> **Publisher:** [[Impressions Games]]; later [[Sierra On-Line]][^ref-11]
+> **Engine:** Unknown[^ref-11]
+> **Platforms:** DOS, Amiga, Atari ST[^ref-37]
+> **Release Date:** Summer 1992 in Europe, later that year in the United States[^ref-41][^ref-29]
 > **Series:** Bucks
-> **Protagonist:** Airline CEO (Player Character)
+> **Protagonist:** Airline owner (the player)
 > **Sierra Lineage:** Sierra Published
 
 ## Story Summary
 
-Air Bucks is set against the backdrop of post-World War II commercial aviation history, beginning immediately after the end of the conflict in 1946[^ref-2]. The game's narrative premise places the player as an ambitious young entrepreneur at age 25 who has scraped together every last dollar to launch their own airline company in Miami, the only airport initially available to all carriers[^ref-12][^ref-3]. With just $100,000 in starting capital and a single Douglas DC-3 Dakota aircraft with a 1,000-mile range[^ref-3], the player must make strategic decisions that will determine whether their airline grows into a dominant force or withers into failure[^ref-2].
+The player is 25 years old in 1946 and owns a new airline, also called Air Bucks. It has landing rights in one city, Miami. The game lasts until the end of 1985, when its founder is ready to retire.[^ref-3]
 
-The game's historical setting provides an authentic framework for the simulation, as players witness the evolution of commercial aviation technology throughout the decades[^ref-3]. Starting with propeller-driven aircraft like the DC-3, players eventually gain access to newer and more capable planes as technology progresses, including the revolutionary jet aircraft that transform the industry[^ref-13]. Historical tech-stop destinations like Wake Island feature in the game, reflecting the real-world limitations and routing requirements of early commercial aviation[^ref-10].
-
-The world map features 128 airport sites worldwide, with a limitation of only two airlines per airport[^ref-10]. MobyGames describes the world map as randomly generated with every new game[^ref-5]; the manual describes an optional "Randomize" city setting that resets each airport city to small, medium or large[^ref-3]. Up to four players—human or AI-controlled—vie for control of lucrative routes and markets[^ref-12][^ref-3]. As the game progresses through the decades, real-world events, new competitors, worker strikes, and seat pricing wars present ongoing challenges that test the player's management abilities[^ref-15].
+Three rivals compete for the same skies: Trans Global International, International GT and Great Times Inc.[^ref-3] On the PC, a newspaper reports events from history at the end of each year, such as the first jet airliner or the death of a leader.[^ref-3]
 
 ## Gameplay
 
-### Interface and Controls
+### Goal
 
-Air Bucks features a pull-down menu interface that can be controlled by either mouse or keyboard[^ref-3]. The game is designed to be accessible even without manuals, with reviewer Peter Olafson of COMPUTE! noting that "It's easy to play, even without the manuals, and easy to enjoy"[^ref-8]. The interface allows players to manage all aspects of their airline operations through intuitive menu selections, though one Lemon Amiga user commented that "Not everything is straightforward"[^ref-28].
+Each year the airline industry gives awards for the highest turnover, the largest fleet and the most routes. The aim is to finish first in all three.[^ref-3]
 
-The DOS version supports various display modes including EGA and VGA graphics, with version 1.2 featuring 256 colors[^ref-8]. Sound support includes Adlib, Adlib Gold, Roland MT-32, and Sound Blaster audio devices[^ref-17]. The game includes save/load functionality, though at least one MyAbandonware user reported that saving did not work in the copy hosted there[^ref-18].
+Up to four people can play at one computer, and the computer runs any airline without a player.[^ref-3] There are several difficulty levels, and the size of each city can be randomized.[^ref-3]
 
-### Structure and Progression
+### Running the Airline
 
-The game spans 40 years of simulated time, beginning in October 1946 and continuing until the player's character retires[^ref-12]. The game runs in real time rather than in turns, at a selectable game speed, and PC users receive newspaper updates at the end of each game year to inform them of significant events and industry developments[^ref-3]. The structure allows for both short-term tactical decisions and long-term strategic planning as the airline industry evolves over decades.
+- **Landing rights:** an airline must buy rights before using an airport. Only two airlines may hold rights in each city.[^ref-3]
+- **Routes:** a route can have up to eight stops, and the player sets the fare for every leg.[^ref-41]
+- **Planes:** each plane is fitted out with first-class seats, economy seats and cargo space. Passengers prefer faster planes.[^ref-42]
+- **Comfort:** better meals and service attract passengers, but cost money.[^ref-43][^ref-44]
+- **Money:** airlines can borrow from the bank or sell shares. Owners who sell too many shares lose control.[^ref-3]
 
-**Aircraft introduction dates (from the manual's plane table, which lists year, cost, range, capacity and speed for 22 planes):**[^ref-3]
-- **Douglas DC-3 (1936):** the starting plane, 1,000-mile range, 21 seats
-- **Douglas DC-6 (1947) and Vickers Viscount (1950):** the first types introduced after the game's 1946 start
-- **Boeing 707 (1958) and Douglas DC-8 (1960):** 4,000- and 3,500-mile ranges at about 600 mph
-- **Boeing 747 (1970) and Douglas DC-10 (1971):** 370 and 380 seats
-- **Aerospatiale/BAC Concorde (1976):** listed at 1,350 mph and $80,000,000
-- **Boeing 767 (1982), Boeing 757 (1983) and British Aerospace BA146 (1984):** the last planes in the table
+Strikes, bad weather and changing fuel prices get in the way.[^ref-39]
 
-### Puzzles and Mechanics
+### Aircraft
 
-Rather than traditional puzzles, Air Bucks presents players with complex business management challenges that require balancing multiple competing priorities[^ref-4]. The core mechanics involve purchasing landing rights to airports, designing efficient route networks, configuring aircraft seating for first and economy class passengers, setting appropriate ticket prices, and managing in-flight service quality including food and entertainment[^ref-5].
+The manual lists 22 planes, each available from a set year. They include:[^ref-3]
 
-A stock-market sub-phase allows sale and acquisition of shares in the competing airlines, though Computer Gaming World found the computer opponents "notoriously reluctant to issue shares in their companies"[^ref-29]. One Lemon Amiga user recalled making the computer airlines "go bust by selling all their shares"[^ref-16].
+| Aircraft | Year |
+|---|---|
+| Douglas DC-3 | 1936 |
+| Douglas DC-6 | 1947 |
+| Boeing 707 | 1958 |
+| Boeing 747 | 1970 |
+| Concorde | 1976 |
+| British Aerospace BA146 | 1984 |
 
-The game requires careful attention to aircraft range and route planning, as the early DC-3 can only fly 1,000 miles[^ref-10]. Players must also manage their fleet composition, deciding when to retire older aircraft and purchase newer models as technology advances. The two-airline-per-airport limitation creates strategic bottlenecks that become increasingly challenging as the game progresses into later years[^ref-13].
+The DC-3 can fly only 1,000 miles, so the first routes are short.[^ref-3]
 
 ## Reception
 
-### Contemporary Reviews
+### Version 1.0
 
-Air Bucks received mixed reviews upon its 1992 release. Seven Amiga magazine reviews collected by Lemon Amiga range from 35% to 75% (62% average)[^ref-28], and Computer Gaming World's review was negative[^ref-29]; COMPUTE!'s later review of version 1.2 was strongly positive[^ref-8].
+| Publication | Version | Score | Reviewer |
+|---|---|---|---|
+| *Computer Game Review*, October 1992 | PC | 88% | Three reviewers[^ref-39] |
+| *Génération 4* no. 46 (France) | PC | 83% | Unsigned[^ref-37] |
+| *Amiga Action*, September 1992 | Amiga | 75% | "Alan"[^ref-30] |
+| *Amiga Format*, September 1992 | Amiga | 72% | Tim Smith[^ref-45] |
+| *Amiga User International*, April 1993 | Amiga | 71% (from Lemon Amiga) | –[^ref-28] |
+| *Amiga Power*, September 1992 | Amiga | 70% | Mark Ramshaw[^ref-46] |
+| *ST Format*, September 1992 | Atari ST | 65% | Andy Lowe[^ref-44] |
+| *Amiga Joker*, August 1992 (Germany) | Amiga | 61% | "pb"[^ref-47] |
+| *PC Joker*, September 1992 (Germany) | PC | 60% | "pb"[^ref-48] |
+| *PC Games* (US), February/March 1993 | PC | 6/10 | Wayne Kawamoto[^ref-42] |
+| *ASM*, September 1992 (Germany) | PC | 7/12 | Klaus Trafford[^ref-50] |
+| *Power Play*, September 1992 (Germany) | PC | 56% | "vw"[^ref-51] |
+| *Australian Commodore and Amiga Review*, October 1992 | Amiga | 51% | Juris Graney[^ref-52] |
+| *Datormagazin* no. 16, 1992 (Sweden) | Amiga | 35% | Johan Burén[^ref-38] |
+| *Tilt*, September 1992 (France) | PC | No overall score; negative | Thomas Alexandre[^ref-43] |
+| *Strategy Plus*, December 1992 | PC | No score; negative | Mike Woodhouse[^ref-53] |
+| *Computer Gaming World*, January 1993 | PC | No score; negative | M. Evan Brooks[^ref-29] |
 
-COMPUTE! magazine's Peter Olafson reviewed version 1.2 in September 1993, describing it as "a substantially improved version of Impressions' well-received airline simulator, and it's first class all the way"[^ref-8]. Olafson praised the game's accessibility and addictive quality, noting that "the hours spent in Air Bucks drift by unbidden," while also acknowledging it functioned as "a broad business simulation as opposed to a toy"[^ref-8].
+*Computer Game Review* was the keenest: "With good graphics and fair sound, this game is a real joy to play."[^ref-39] *ST Format* found it "surprisingly absorbing", but warned that "you do feel like you're getting nowhere slowly".[^ref-44]
 
-The Amiga version received varied scores from multiple publications[^ref-28]:
-- **Amiga Action:** 75% (Alan Bunker, September 1992)
-- **Amiga Format:** 72% (Tim Smith, September 1992)
-- **Amiga Power:** 70% (Mark Ramshaw, September 1992)
-- **Amiga User International:** 71% (April 1993)
-- **Amiga Joker:** 61% (Peter Braun, August 1992)
-- **ACAR:** 51% (Juris Graney, October 1992)
-- **Datormagazin:** 35% (Johan Burén, September 1992)
+Most critics liked the idea and disliked the presentation. *Amiga Power* complained of "one of the nastiest menu systems" its reviewer had used in some time, but concluded that the game "isn't half bad".[^ref-46] *Strategy Plus* found "a genuinely good game idea", adding: "Sadly, the implementation is still lacking."[^ref-53]
 
-Amiga Action's Alan Bunker concluded that "Air Bucks is reasonably comfortable second class entertainment," adding that it "isn't intricate enough to attract your attention for months to come"[^ref-30].
+Brooks gave it "a resounding negative" in *Computer Gaming World*, citing its slow pace and confusing economics. The review praised Impressions for listening to customers, and ended: "Right now, my feeling is that this flight has been delayed."[^ref-29]
 
-In the same CGW issue, Jennifer Schlickbernd's strategy feature "The High & Dry Way to Fly: Stealthy Strategies for Happier Landings in Air Bucks" (headed "Soaring Profits Strategy for Impression's Air Bucks") advised concentrating on large cities early and opening with New York-Miami runs[^ref-29].
+### Version 1.2
 
-Computer Gaming World's January 1993 review by M. Evan Brooks recalled that Alan Emrich had christened the game "Railroad Tycoon with Wings" in an earlier sneak preview, but Brooks's own verdict was "a resounding negative," even though, as he noted, "Other magazines have rated the simulation highly." He criticised the minimalist graphics, slow pace and confusing economic model, praised Impressions' customer support, and concluded: "Right now, my feeling is that this flight has been delayed"[^ref-29].
+| Publication | Score | Reviewer |
+|---|---|---|
+| *PC Review*, July 1993 (UK) | 5 (scale not printed) | Simon Shaw[^ref-54] |
+| *PC Zone*, August 1993 (UK) | 49% | Unsigned[^ref-55] |
+| *Compute!*, September 1993 | No score; positive | Peter Olafson[^ref-8] |
 
-### Modern Assessment
+Olafson called it "a substantially improved version" and "first class all the way". The review did point out that the game never asks "Are you sure?", so a plane can fly its passengers for free if no fare is set.[^ref-8]
 
-User ratings on retro archive sites are generally favourable (4.45/5 from 51 votes at MyAbandonware[^ref-18]), while MobyGames' critic average stands at 62%[^ref-4].
+British reviewers were cooler. Shaw thought it "a good business simulation" with too much unnecessary detail.[^ref-54] *PC Zone* found it "more than a tad unexciting" and advised readers to avoid it.[^ref-55]
 
-Users have noted both strengths and weaknesses in hindsight. One Lemon Amiga user described it as "Very good, but a one time play, unfortunately. Once you've done it once..."[^ref-28], suggesting limited replay value. MyAbandonware's write-up criticizes the difficulty balance, noting that "the financial model is somewhat flawed" and "The computer manages to take over the world really fast"[^ref-18].
-
-**Aggregate Scores:**
-- **MobyGames Critics:** 62% (16 reviews)[^ref-4]
-- **MobyGames Players:** 3.3/5 (13 ratings)[^ref-13]
-- **MyAbandonware:** 4.45/5 (51 votes)[^ref-18]
-- **Abandonware DOS:** 4.24/5 (17 votes, December 2026)[^ref-23]
-- **Gamepressure.com:** 6.4[^ref-12]
+When the budget edition came out in 1996, *PC Review* described it as "basically, a competent strategy game" with no visual frills.[^ref-40]
 
 ## Development
 
 ### Origins
 
-Air Bucks was developed by [[Impressions Games]], a company that David Lester, who founded it with Edward Grabowski[^ref-35], dates to 1988[^ref-34] and Free Game Empire to 1989[^ref-2], focused on strategy and business games including sport simulations[^ref-2]. The game represented one of the original titles released by the then-fledgling studio as it established its reputation in the simulation genre[^ref-20]. MyAbandonware's write-up says "Impression wanted to keep a fun factor in it" rather than pushing far on the financial side[^ref-18].
+David Lester and Edward Grabowski founded Impressions because they were unhappy with the licensed action games that filled the European market.[^ref-35] Grabowski programmed Air Bucks.[^ref-36]
 
-The design philosophy prioritized enjoyment over strict realism, with the game manual explicitly stating that "Air Bucks is first and foremost an enjoyable, fun game, and secondly an airline simulation"[^ref-3]. This approach differentiated it from more hardcore economic simulations of the era while still providing sufficient depth for strategic engagement.
+*Computer Gaming World* previewed it in September 1992, reporting that people in its office called it "Railroad Tycoon with wings".[^ref-41] The magazine also influenced the design. An early version showed planes moving along their routes. Two of its editors thought this "too juvenile", and it was taken out.[^ref-29] *PC Games* later complained that the map had no moving planes.[^ref-42]
 
-### Production
-
-Comparisons with Sid Meier's Railroad Tycoon were made from the start: MobyGames notes "special events" similar to Railroad Tycoon's[^ref-4], and Computer Gaming World's Alan Emrich christened the game "Railroad Tycoon with Wings" after a sneak preview[^ref-29]. CGW's review also records a production change prompted by the magazine itself: "Initially, the game did have a plane traversing its routes. However, both Johnny Wilson and Alan Emrich suggested that it was 'too juvenile' and it was deleted from the final product"[^ref-29]. The game was designed in Britain, with Brooks remarking that "The manual was written by the British designers"[^ref-29].
-
-**Development Credits:**[^ref-10]
-- **Programmer:** Edward Grabowski
-- **Artist:** Erik Casey
-
-**Music Credits:**[^ref-24]
-- **Composer:** Christopher J. Denman (credited as Chris Denman on Atari ST version)
-
-The Atari ST version featured six distinct music tracks composed by Chris Denman[^ref-24]. The DOS version utilized the AIL/Miles Sound System for audio implementation[^ref-4].
-
-### Technical Achievements
-
-MobyGames describes the world map as randomly generated with every new game[^ref-5]. The manual itself describes an optional "Randomize" city setting that resets each airport city to small, medium or large, which "demands different strategies from the players"[^ref-3]. Computer Gaming World criticized version 1.0's computer AI[^ref-10].
-
-The inclusion of special events similar to Railroad Tycoon added dynamic elements to gameplay, requiring players to respond to changing circumstances such as real-world events, new competitors, new plane stock, worker strikes and seat pricing wars[^ref-15]. The newspaper system provided narrative context and information about these events at the end of each game year[^ref-3].
-
-### Technical Specifications
-
-Computer Gaming World's January 1993 spec box lists Air Bucks for IBM at $49.95, for 0-4 players, with AdLib sound and EGA graphics, from Impressions of Farmington, CT[^ref-29]. The 1992 Technical Support and Tutorial booklet states that the game "cannot be run from a floppy drive - it must be installed to a hard disk" and takes up "about 2 megabytes of hard drive space" when fully installed[^ref-31].
-
-**DOS Version:**[^ref-17]
-- **Minimum CPU:** Intel 80286
-- **Minimum OS:** PC/MS-DOS 3.0
-- **Minimum RAM:** 640 KB
-- **Display Modes:** EGA, VGA (256 colors in version 1.2)
-- **Sound Devices:** Adlib, Adlib Gold, Roland MT-32 (and LAPC-I), Sound Blaster
-- **Media:** 3.5" Floppy Disk, CD-ROM
-- **Input:** Keyboard, Mouse
-- **Players:** 1-4 Players
-
-**Sierra CD-ROM Version Requirements:**[^ref-17]
-- **CPU:** 80486SX 25 MHz
-- **RAM:** 4 MB
-- **OS:** MS-DOS 5.0 or higher
-
-**Amiga Version:**[^ref-17]
-- **Minimum System:** Amiga 500/2000
-- **Minimum OS:** Kickstart 1.3
-- **Minimum RAM:** 1 MB
-- **Video Modes:** OCS/ECS, AGA[^ref-17] (Lemon Amiga lists OCS/ECS for version 1.0[^ref-28] and AGA for version 1.2[^ref-16])
-- **Media:** 2x 3.5" Floppy Disks
-- **Players:** 1-4 Players per MobyGames[^ref-17]; Lemon Amiga lists "1 Only" for both Amiga versions[^ref-28][^ref-16]
-- **Language:** English
-
-### Cut Content
-
-Computer Gaming World reported that the game initially showed a plane traversing its routes, but the animation was deleted from the final product after Johnny Wilson and Alan Emrich called it "too juvenile"[^ref-29].
+**Credits (from the manual):**[^ref-36]
+- **Programming:** Edward Grabowski
+- **Graphics:** Erik Casey
+- **Prototype Graphics:** Jon Baker
+- **Graphics Preparation:** Margaret Grabowski
+- **Sound:** Christopher Denman
+- **Manual:** "Sven" Bamford, Chris Foster, David Lester
+- **Research:** Mark Saunders
 
 ### Version History
 
-| Version | Date | Platform | Notes |
-|---------|------|----------|-------|
-| 1.0 | 1992 | DOS, Amiga, Atari ST | Initial release with known AI and economic model issues[^ref-10] |
-| 1.0 | 1992 | Amiga | OCS/ECS chipset version[^ref-4] |
-| 1.01 | 1992 | DOS | Available to registered users; CGW said it "ostensibly" ran about two-and-a-half times faster, fixed (R)eplicate fare command and spelling errors[^ref-29] |
-| 1.2 | 1993 | DOS | "Substantially improved version"[^ref-8]; advertised with better VGA graphics, interface, computer AI and economic model[^ref-10] |
-| 1.2 | 1993 | Amiga | Listed by Lemon Amiga as an AGA release; one user comment says the AGA version had enhanced graphics[^ref-16] |
-| 1.21 | 1993 | DOS | Patch from 1.2 to 1.21[^ref-33] |
-| Sierra Originals | Later | CD-ROM | Re-release version[^ref-11] |
+| Version | Date | Notes |
+|---|---|---|
+| 1.0 | 1992 | DOS, Amiga and Atari ST[^ref-37] |
+| 1.01 | 1992–93 | DOS; faster, with spelling mistakes fixed[^ref-29] |
+| 1.2 | 1993 | DOS; better graphics, changes suggested by players[^ref-8] |
+| 1.2 | 1993 | Amiga, for newer models with AGA graphics[^ref-16] |
+| 1.21 | 1993 | DOS patch[^ref-33] |
+| Sierra Originals | 1996 (UK) | DOS CD-ROM of version 1.2, £9.99[^ref-11][^ref-40] |
 
-The version 1.2 update was made available as a free upgrade for registered owners of the original game, and Impressions also offered upgrades through its CompuServe support area[^ref-8]. COMPUTE! said "There have been a host of user-suggested changes, so basically it's smarter, prettier, and better stocked with info"[^ref-8].
+The game first came out in Europe. Impressions used the comments it received there to change the American version.[^ref-41]
 
-### Technical Issues
+### Price
 
-The original version 1.0 suffered from several notable issues that were addressed in version 1.2[^ref-10]:
-- Slow game speed
-- Poor computer AI decision-making
-- Flawed economic model
+In the United States it was listed at $49.95 and $59.95.[^ref-29][^ref-42] In Britain the PC version cost £34.99 and the Atari ST version £24.99.[^ref-54][^ref-44]
 
-One MobyGames player review adds[^ref-13]:
-- Game slows down exponentially after a year or two of play
-- Competing airlines cut their fleets drastically when jet planes are invented and fail to replace them
-- The two-airline-per-airport limitation becomes a significant drag after 10 years of gameplay
+### Technical Specifications
 
-The COMPUTE! review noted interface issues such as the ability to assign a plane to a route that exceeds its range and the lack of "Are you sure?" confirmation dialogs that could prevent costly mistakes like neglecting to assign ticket prices, causing passengers to fly for free[^ref-8].
+| | Version 1.0 | Version 1.2 |
+|---|---|---|
+| Processor | 286, 12 MHz | 386, 16 MHz |
+| Memory | 640 KB | 640 KB |
+| Graphics | EGA or VGA | VGA |
 
-### Easter Eggs and Trivia
-
-No easter eggs have been documented for Air Bucks. The items below are trivia.
-
-- The game's music was noted by COMPUTE! reviewer Peter Olafson as seeming "to take off from Ultima VI"[^ref-8]
-- Players start with the ability to create their own airline slogan[^ref-8]
-- The default starting base of operations is Miami[^ref-8]
-- Historical tech-stop destinations like Wake Island are included in the game world[^ref-10]
+These are the figures reviewers printed for the PC.[^ref-51][^ref-55] The game must be installed on a hard disk.[^ref-31]
 
 ## Legacy
 
-### Sales and Commercial Impact
+Impressions returned to the idea with [[1996 - Space Bucks|Space Bucks]] in 1996, which moved the trade routes into space.[^ref-9]
 
-No sales figures for Air Bucks have been found. Impressions followed it with the free version 1.2 upgrade[^ref-8] and later released Space Bucks (1996), a space trading simulation that one reviewer saw as having "the obvious connection to Air bucks v1.2"[^ref-9]. Impressions itself was acquired by Sierra On-Line in 1995[^ref-34].
-
-The game later received a re-release as part of Sierra's "Sierra Originals" budget line on CD-ROM[^ref-11].
-
-### Collections
-
-Air Bucks was re-released in Sierra's Sierra Originals budget series on CD-ROM[^ref-11]. The game remains available through various abandonware archives and retro gaming preservation sites[^ref-18].
-
-### Fan Projects
-
-No significant fan remake or modification projects have been documented in the available research materials.
-
-### Related Publications
-
-- **Air Bucks Manual and Strategy Guide:** Published by Impressions, 118 pages[^ref-25]
-- **Technical Support and Tutorial booklet (1992):** Impressions' installation and tutorial guide for the PC version[^ref-31]
-- **Game Manual:** Comprehensive documentation covering gameplay mechanics, interface details, and strategic information[^ref-3]
-
-### Critical Perspective
-
-Air Bucks was an early airline business simulation[^ref-18]. The game attempted to fill a niche for players interested in the commercial aviation industry, offering an accessible yet engaging management experience that could consume hours of play[^ref-8].
-
-The game's legacy is somewhat mixed. Contemporary reviews were mixed[^ref-28][^ref-29], though the game retains nostalgia value—with one commenter noting "This was my first PC game... what a nostalgic moment I just had..."[^ref-26]—and players have noted limited replay value[^ref-28]. Space Bucks (1996) fared poorly with Next Generation, which awarded it 1 out of 5 stars[^ref-9].
+No sales figures have been found.
 
 ## Purchase
 
-**Purchase / Digital Stores**
-- Not currently sold on any digital storefront (not available on GOG or Steam).
+The game is not sold by any digital store.
 
 ## Downloads
 
 **Download / Preservation**
-- [Internet Archive – Air Bucks MS-DOS](https://archive.org/details/msdos_Air_Bucks_1992)[^ref-5]
-- [MyAbandonware](https://www.myabandonware.com/game/air-bucks-1bv)[^ref-18]
+- [Internet Archive](https://archive.org/details/msdos_Air_Bucks_1992) – DOS version, playable in the browser
+- [MyAbandonware](https://www.myabandonware.com/game/air-bucks-1bv)
 
 **Manuals & Extras**
-- [Internet Archive – Manual and Strategy Guide](https://archive.org/details/air-bucks-manual-and-strategy-guide)[^ref-27]
-- [Sierra Help – Manual Text](http://sierrahelp.com/Documents/Manuals/Air_Bucks_-_Manual.txt)[^ref-3]
-- [Scribd – Game Manual](https://www.scribd.com/document/120481106/Air-Bucks)[^ref-25]
+- [Manual scan](https://archive.org/details/air-bucks-build-your-own-airline) – Internet Archive
+- [Manual and Strategy Guide](https://archive.org/details/air-bucks-manual-and-strategy-guide) – Internet Archive
+- [Manual for version 1.2, as text](http://sierrahelp.com/Documents/Manuals/Air_Bucks_-_Manual.txt) – Sierra Help
 
 ## See Also
 
 - [[1991 - Cohort Fighting for Rome|← Previous: Cohort Fighting for Rome]]
 - [[1993 - Cohort II - Fighting for Rome|→ Next: Cohort II - Fighting for Rome]]
-
-- [[1991 - Cohort Fighting for Rome]]
-- [[1993 - Cohort II - Fighting for Rome]]
+- [[1996 - Space Bucks]]
 - [[1994 - Detroit]]
-- [[1995 - Breach 3]]
-- [[1995 - Casino De Luxe]]
-- [[1995 - Conqueror - A.D. 1086]]
-- [[1995 - Powerhouse]]
-- [[1996 - Casino Deluxe 2]]
-- [[2002 - Emperor - Rise of the Middle Kingdom]]
 
 ## References
 
-[^ref-2]: [Free Game Empire – Air Bucks](https://www.freegameempire.com/games/Air-Bucks) – game description, starting conditions
-[^ref-3]: [Sierra Help – Air Bucks Manual](http://sierrahelp.com/Documents/Manuals/Air_Bucks_-_Manual.txt) – text of the Air Bucks Ver. 1.2 manual (header: "Air Bucks Ver. 1.2 by Impressions"); gameplay mechanics, manual quotes, game duration
-[^ref-4]: [MobyGames – Air Bucks](https://www.mobygames.com/game/2693/air-bucks/) – critic scores, technical specs, developer credits
-[^ref-5]: [Internet Archive – Air Bucks MS-DOS](https://archive.org/details/msdos_Air_Bucks_1992) – gameplay features, world generation, Mobygames description
-[^ref-6]: [NeverDieMedia – Air Bucks](https://www.neverdiemedia.com/products/air-bucks-w-manual) – special events, industry details
-[^ref-8]: [COMPUTE! Magazine #156 (September 1993)](https://www.atarimagazines.com/compute/issue156/100_Air_Bucks_version_1.php) – Peter Olafson review, version 1.2 improvements
-[^ref-9]: [Wikipedia – Space Bucks](https://en.wikipedia.org/wiki/Space_Bucks) – sequel information, comparative reviews
-[^ref-10]: [Wikipedia – Air Bucks](https://en.wikipedia.org/wiki/Air_Bucks) – developer, publisher, platforms, release year
-[^ref-11]: [Sierra Chest – Air Bucks](https://sierrachest.com/index.php?a=games&id=405&title=213air-bucks&fld=box&pid=30) – publisher variants, version information
-[^ref-12]: [Gamepressure.com – Air Bucks](https://www.gamepressure.com/games/air-bucks/z418c8) – release date, gameplay details, user rating
-[^ref-13]: [MobyGames – Air Bucks MobyRank](https://www.mobygames.com/game/air-bucks/mobyrank) – player ratings, bug reports
-[^ref-15]: [PlayClassic Games – Air Bucks](https://playclassic.games/games/business-simulation-dos-games-online/play-air-bucks-online/) – gameplay challenges, world events
-[^ref-16]: [Lemon Amiga – Air Bucks v1.2](https://www.lemonamiga.com/games/details.php?id=221) – AGA version, stock market mechanics
-[^ref-17]: [MobyGames – Air Bucks Tech Info](https://www.mobygames.com/game/air-bucks/techinfo) – system requirements, platform specifications
-[^ref-18]: [MyAbandonware – Air Bucks](https://www.myabandonware.com/game/air-bucks-1bv) – user ratings, known issues, development notes
-[^ref-20]: [Giant Bomb – Air Bucks](https://www.giantbomb.com/air-bucks/3030-5198/) – release history, version information
-[^ref-23]: [Abandonware DOS – Air Bucks](https://www.abandonwaredos.com/abandonware-game.php?abandonware=Air+Bucks&gid=3275) – user rating, platforms
-[^ref-24]: [Atari Legend – Air Bucks](https://www.atarilegend.com/games/air-bucks) – composer credits, music tracks
-[^ref-25]: [Scribd – Air Bucks Manual](https://www.scribd.com/document/120481106/Air-Bucks) – manual metadata
-[^ref-26]: [MyAbandonware – User Comments](https://www.myabandonware.com/game/air-bucks-1bv/play-1bv) – nostalgic user comment
-[^ref-27]: [Internet Archive – Manual and Strategy Guide](https://archive.org/details/air-bucks-manual-and-strategy-guide) – manual availability
-[^ref-28]: [Lemon Amiga – Air Bucks](https://www.lemonamiga.com/games/details.php?id=50) – Amiga magazine reviews, user comments
-[^ref-29]: [Computer Gaming World #102 (January 1993)](https://archive.org/details/Computer_Gaming_World_Issue_102) – M. Evan Brooks, "Impressions' Air Bucks" review, pp. 72–73; v1.01 changes, cut plane animation
-[^ref-30]: [Amiga Action #36 (September 1992)](https://archive.org/details/Amiga_Action_Issue_36_1992-09_Europress_Interactive_GB) – Alan Bunker review, 75%
-[^ref-31]: [Internet Archive – Air Bucks Technical Support and Tutorial (1992)](https://archive.org/details/air-bucks-technical-support-and-tutorial) – Impressions booklet; hard-disk installation, about 2 MB
-[^ref-33]: [Internet Archive – Air Bucks 1.2 to 1.21 Patch](https://archive.org/details/AB121P_ZIP) – item titled "Air Bucks 1.2 to 1.21 Patch", dated 1993
+[^ref-3]: [Air Bucks version 1.2 manual (Sierra Help)](http://sierrahelp.com/Documents/Manuals/Air_Bucks_-_Manual.txt) – fan transcription of the printed manual: rules, rivals, aircraft table
+[^ref-8]: [Compute!, September 1993, "Air Bucks Version 1.2", pp. 100, 102](https://archive.org/details/1993-09-compute-magazine/page/n141/mode/1up) – Peter Olafson
+[^ref-9]: [Wikipedia – Space Bucks](https://en.wikipedia.org/wiki/Space_Bucks)
+[^ref-11]: [Sierra Chest – Air Bucks packaging](https://sierrachest.com/index.php?a=games&id=405&title=213air-bucks&fld=box&pid=30) – list of editions; Sierra Originals CD holds version 1.2
+[^ref-16]: [Lemon Amiga – Air Bucks v1.2](https://www.lemonamiga.com/games/details.php?id=221) – AGA release, 1993
+[^ref-28]: [Lemon Amiga – Air Bucks](https://www.lemonamiga.com/games/details.php?id=50) – Amiga User International score
+[^ref-29]: [Computer Gaming World no. 102, January 1993, pp. 72–74](https://archive.org/details/Computer_Gaming_World_Issue_102/page/n71/mode/1up) – M. Evan Brooks
+[^ref-30]: [Amiga Action no. 36, September 1992, p. 34](https://archive.org/details/Amiga_Action_Issue_36_1992-09_Europress_Interactive_GB/page/n33/mode/1up)
+[^ref-31]: [Air Bucks Technical Support and Tutorial (1992)](https://archive.org/details/air-bucks-technical-support-and-tutorial) – Impressions booklet
+[^ref-33]: [Air Bucks 1.2 to 1.21 Patch](https://archive.org/details/AB121P_ZIP) – dated 1993
 [^ref-34]: [Companies Made Simple – Real Business Case Study: David Lester (Wayback Machine, 2014)](https://web.archive.org/web/20140209164123/http://www.companiesmadesimple.com/project/blog/real-business-case-study-david-lester) – Lester founded Impressions Software "in 1988 when just 22"; "In 1995 David sold Impressions Software to Sierra On-Line"
-[^ref-35]: [Computer Gaming World #103 (February 1993), p. 98, "No 'Impressions' Of Lion Tamers For U.K. Expatriate David Lester"](https://archive.org/details/Computer_Gaming_World_Issue_103) – "David Lester and Edward Grabowski established their company"
+[^ref-35]: [Computer Gaming World no. 103, February 1993, p. 98](https://archive.org/details/Computer_Gaming_World_Issue_103/page/n97/mode/1up) – profile of David Lester
+[^ref-36]: [Air Bucks manual (Impressions, 1992)](https://archive.org/details/air-bucks-build-your-own-airline) – credits page
+[^ref-37]: [Génération 4 no. 46, p. 98](https://archive.org/details/generation4-magazine-046/page/n105/mode/1up) – "Testé sur PC – Disponible sur Amiga, PC et ST" (in French)
+[^ref-38]: [Datormagazin no. 16, 1992, p. 58](https://archive.org/details/Datormagazin1992) – Johan Burén (in Swedish)
+[^ref-39]: [Computer Game Review, October 1992, p. 40](https://archive.org/details/computer-game-review-october-1992/page/n39/mode/1up) – overall rating 88%; "Designed by: Edward Grabowski"
+[^ref-40]: [PC Review no. 58, August 1996, "Re-issues", p. 56](https://archive.org/details/pc-review-58/page/n55/mode/1up) – Sierra Originals edition, £9.99
+[^ref-41]: [Computer Gaming World no. 98, September 1992, pp. 68–69](https://archive.org/details/Computer_Gaming_World_Issue_98/page/n67/mode/1up) – Alan Emrich, preview
+[^ref-42]: [PC Games (US), February/March 1993, pp. 62, 64](https://archive.org/details/pcgames-february-march-1993/page/n65/mode/1up) – Wayne Kawamoto
+[^ref-43]: [Tilt no. 105, September 1992, p. 92](https://archive.org/details/Tilt105/page/n91/mode/1up) – Thomas Alexandre (in French)
+[^ref-44]: [ST Format no. 38, September 1992](https://archive.org/details/stformat18jan91) – Andy Lowe
+[^ref-45]: [Amiga Format no. 38, September 1992, p. 81](https://archive.org/details/AmigaFormatMagazine_201902) – Tim Smith
+[^ref-46]: [Amiga Power no. 17, September 1992, p. 74](https://archive.org/details/amiga-power) – Mark Ramshaw
+[^ref-47]: [Amiga Joker, August 1992, p. 74](https://archive.org/details/Amiga_Joker_1992-08_Joker_Verlag_DE/page/n73/mode/1up) – (in German)
+[^ref-48]: [PC Joker, September 1992, p. 72](https://archive.org/details/pcjokerseptember1992images/page/n71/mode/1up) – (in German)
+[^ref-50]: [ASM, September 1992, p. 104](https://archive.org/details/asm_magazine-1992-09/page/n99/mode/1up) – Klaus Trafford, "Gesamtnote 7" on a scale of 0 to 12 (in German)
+[^ref-51]: [Power Play, September 1992](https://archive.org/details/powerplay_1992-09/page/n116/mode/1up) – (in German)
+[^ref-52]: [Australian Commodore and Amiga Review, October 1992, p. 82](https://archive.org/details/Australian_Commodore_Amiga_Review_1992-10/page/n83/mode/1up) – Juris Graney
+[^ref-53]: [Strategy Plus no. 25, December 1992, p. 18](https://archive.org/details/computer-games-strategy-plus-1992-12/page/n17/mode/1up) – Mike Woodhouse
+[^ref-54]: [PC Review no. 21, July 1993, p. 88](https://archive.org/details/pc-review-21/page/n87/mode/1up) – Simon Shaw
+[^ref-55]: [PC Zone no. 5, August 1993, pp. 54–55](https://archive.org/details/PCZone005/page/n54/mode/1up)
