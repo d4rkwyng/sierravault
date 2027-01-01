@@ -10,7 +10,7 @@ series: B.C.
 engine: Custom
 protagonist: Thor
 sierra_lineage: Sierra Published
-last_updated: '2026-12-07'
+last_updated: '2027-01-01'
 description: B.C.'s Quest for Tires is a 1983 side-scrolling action game based on
   Johnny Hart's newspaper comic strip *B.C.*, published by Sierra On-Line and developed
   by Sydney Development Corp.
@@ -18,7 +18,7 @@ tags: [1980s, b-c, sierra]
 ---
 # B.C.'s Quest for Tires
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: January 1, 2027</small>
 
 ## Overview
 
@@ -95,10 +95,10 @@ The German *Rombachs C64-Spieleführer* scored the game 8 in September 1984.[^re
 
 ### Awards
 
-- **Arkie Award:** Most Humorous Video/Computer Game (*Electronic Games*)[^ref-3][^ref-25]
+- **Arkie Award (1985):** Most Humorous Video/Computer Game (*Electronic Games*)[^ref-36]
 - **Critic's Choice Award:** Best Game for Youngsters (*Family Computing*)[^ref-3][^ref-25]
 - **ColecoVision Game of the Year** (*Video Game Update*)[^ref-3][^ref-25]
-- **Best Use of Graphics and Sound in a Video Game** (*Billboard*)[^ref-3][^ref-25]
+- **Best Sound and Graphics for a Video Game Title** (*Billboard*, March 1984).[^ref-37] [[Ken Williams]] and Sydney's Michael Bate accepted it in San Francisco. *Billboard*'s caption spells the name "Michael Bates" and says that Bate "wrote the game".[^ref-38]
 - **1984 Golden Floppy Award for Excellence:** Funniest Game of the Year, Video Games Category (*Computer Games*)[^ref-3]
 - **Software Publishers Association best game award (1989):** reported by the *Ottawa Citizen* in 1997 and listed by Wikipedia[^ref-3][^ref-31]
 
@@ -232,7 +232,7 @@ No specific cut content has been documented in available sources.
 
 ### Sales and Commercial Impact
 
-B.C.'s Quest for Tires achieved significant commercial success for its era, though sources disagree on the scale. Wikipedia, citing a 1997 *Ottawa Citizen* article, says the game sold "a million copies."[^ref-3] *The New Yorker* describes it as "a sizeable hit for its time, selling over fifty thousand copies."[^ref-21] A sequel, *B.C. II: Grog's Revenge*, followed in 1984.[^ref-3][^ref-27]
+B.C.'s Quest for Tires achieved significant commercial success for its era, though sources disagree on the scale. Wikipedia, citing a 1997 *Ottawa Citizen* article, says the game sold "a million copies."[^ref-3] *The New Yorker* describes it as "a sizeable hit for its time, selling over fifty thousand copies."[^ref-21] The ColecoVision cartridge entered *Billboard*'s Top 25 Video Games chart at number 24 in the week ending April 14, 1984.[^ref-38] A sequel, *B.C. II: Grog's Revenge*, followed in 1984.[^ref-3][^ref-27]
 
 Two years after the game's release, DARPA approached Benton to create training games (work that led to the SIMNET simulation) and he left the consumer games industry. He later reflected with some wistfulness: "It makes me shake my head," adding, "I've always wondered how life might have gone if I stayed in the game business."[^ref-21] Despite the game's commercial success, *The New Yorker* noted that "its unique auto-runner design wasn't copied" at the time.[^ref-21]
 
@@ -314,3 +314,9 @@ The game also exemplifies the rapid multi-platform development practices of the 
 [^ref-33]: [Wikipedia – Sydney Development Corporation](https://en.wikipedia.org/wiki/Sydney_Development_Corporation) – company article: first publicly traded software company in Canada, founded 1978 by Tarrnie Williams
 [^ref-34]: [Internet Archive – Electronic Fun with Computers & Games, Vol. 2 No. 4 (February 1984)](https://archive.org/details/electronic-fun-with-computers-and-games-volume-2-number-4-february-1984) – George Kopp's Atari review: Sydney Development graphics, flaws, obstacles
 [^ref-35]: [Internet Archive – Electronic Games, Vol. 2 No. 12 (May 1984)](https://archive.org/details/Electronic_Games_Volume_02_Number_12_1984-05_Reese_Communications_US) – Arnie Katz's Atari review: four skill levels, speed control, "polished gem"
+
+[^ref-36]: [Internet Archive – Electronic Games, January 1985](https://archive.org/details/Electronic_Games_Volume_03_Number_01_1985-01_Reese_Communications_US/page/n25/mode/1up) – 1985 Arkie Awards, p. 26
+
+[^ref-37]: [Internet Archive – Billboard, March 31, 1984](https://archive.org/details/billboard-magazine-1984) – "Packages, Titles Honored", p. 29 (in the 1984 collection, choose the March 31 file)
+
+[^ref-38]: [Internet Archive – Billboard, April 14, 1984](https://archive.org/details/billboard-magazine-1984) – "Photo News", p. 32; Top 25 Video Games, p. 28 (in the 1984 collection, choose the April 14 file)

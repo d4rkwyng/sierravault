@@ -62,6 +62,16 @@ The magazine's awards were nicknamed the "Arkies".
 
 ---
 
+## *Billboard* Awards
+
+*Billboard* gave awards at its Computer Software/Video Games Conference in San Francisco in March 1984.[^ref-billboard-1984]
+
+| Year | Game | Award |
+|------|------|-------|
+| 1984 | [[1983 - BC's Quest for Tires\|B.C.'s Quest for Tires]] | Best sound and graphics for a video game title[^ref-billboard-1984] |
+
+---
+
 ## Software Publishers Association Awards
 
 The Excellence in Software Awards, later called the Codies, were presented each spring for the previous year's software. Sierra won the adventure category four years in a row.[^ref-sn-1991]
@@ -204,3 +214,4 @@ These games and people were finalists but did not win.
 [^ref-fresno-1990]: [The Fresno Bee, April 2, 1990, p. 40 — "Sierra's 15th award" (scan)](https://wiw.org/~jess/publications/SQ3_Excellence%20in%20Software%20Awards_The_Fresno_Bee_1990_04_02_40.png) — Space Quest III takes first place
 [^ref-gca-1998]: [Game Critics Awards — 1998 Winners](https://www.gamecriticsawards.com/1998winners.html)
 [^ref-gca-1999]: [Game Critics Awards — 1999 Winners](https://www.gamecriticsawards.com/1999winners.html)
+[^ref-billboard-1984]: [Billboard, March 31, 1984 — "Packages, Titles Honored", p. 29](https://archive.org/details/billboard-magazine-1984) — "best sound and graphics for a video game title, awarded to 'B.C. Quest For Tires' from Sierra On-Line and authored by Sydney"

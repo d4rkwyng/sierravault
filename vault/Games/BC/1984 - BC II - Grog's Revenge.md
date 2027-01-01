@@ -22,7 +22,7 @@ tags: [1980s, b-c, sierra]
 
 ## Overview
 
-B.C. II: Grog's Revenge is a 1984 action game created by Sydney Development Corp. of Canada and published on the Commodore 64 by [[Sierra On-Line]].[^ref-32][^ref-33] It also came out for ColecoVision, Coleco Adam and MSX.[^ref-30] It is the sequel to *[[1983 - BC's Quest for Tires|B.C.'s Quest for Tires]]*, which won *Electronic Games*' 1985 Arkie Award for Most Humorous Video/Computer Game.[^ref-34] Both games are based on Johnny Hart's newspaper comic strip *B.C.*[^ref-3]
+B.C. II: Grog's Revenge is a 1984 action game created by Sydney Development Corp. of Canada and published on the Commodore 64 by [[Sierra On-Line]].[^ref-32][^ref-33] It also came out for ColecoVision, Coleco Adam and MSX.[^ref-30] It is the sequel to *[[1983 - BC's Quest for Tires|B.C.'s Quest for Tires]]*, which won *Billboard*'s 1984 award for best sound and graphics in a video game[^ref-51] and *Electronic Games*' 1985 Arkie Award for Most Humorous Video/Computer Game.[^ref-34] Both games are based on Johnny Hart's newspaper comic strip *B.C.*[^ref-3]
 
 The caveman Thor rides his stone wheel around a maze of mountain paths, gathering clams to pay tolls and looking for the Meaning of Life.[^ref-35] The first game was a side-scrolling obstacle course. This one is about exploring, and about keeping away from Grog.[^ref-36]
 
@@ -267,3 +267,5 @@ The game is not currently sold on any digital store.
 [^ref-49]: [Internet Archive – The Logical Gamer, September 1983](https://archive.org/details/logical_gamer_sep83) – Sydney and Sierra license announced July 28, 1983; Ottawa division
 
 [^ref-50]: [Internet Archive – Popular Computing Weekly, 25 April 1985](https://archive.org/details/NH2021_Popular_Computing_Weekly_Issue850425.pdf) – U.S. Gold advertisement with prices and planned versions
+
+[^ref-51]: [Internet Archive – Billboard, March 31, 1984](https://archive.org/details/billboard-magazine-1984) – "Packages, Titles Honored", p. 29 (in the 1984 collection, choose the March 31 file)

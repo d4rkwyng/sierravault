@@ -221,7 +221,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## BC
 
-- **1983** — [[1983 - BC's Quest for Tires|B.C.'s Quest for Tires]] — Last Updated: 2026-12-07
+- **1983** — [[1983 - BC's Quest for Tires|B.C.'s Quest for Tires]] — Last Updated: 2027-01-01
 - **1984** — [[1984 - BC II - Grog's Revenge|B.C. II: Grog's Revenge]] — Last Updated: 2027-01-01
 
 ## Caesar
