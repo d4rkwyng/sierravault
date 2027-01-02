@@ -10,7 +10,7 @@ series: Krondor
 engine: 3Space
 protagonist: Gorath, Locklear, Owyn, James, Patrus, Pug
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-09'
+last_updated: '2027-01-02'
 composer: [Jan Paul Moorhead]
 description: 'Betrayal at Krondor is a role-playing game developed by Dynamix and
   published by Sierra On-Line, released on June 22, 1993 for MS-DOS. Set in Raymond
@@ -20,7 +20,7 @@ tags: [1990s, dynamix, krondor, rpg, sierra]
 ---
 # Betrayal at Krondor
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -250,7 +250,7 @@ According to Raymond E. Feist himself: "Betrayal at Krondor won awards, sat atop
 The game accumulated numerous accolades:
 
 - **Computer Gaming World Premier Role-Playing Game of the Year** (June 1994, issue #119)[^ref-40]
-- **Computer Games Strategy Plus Best RPG and Game of the Year** (1993)[^ref-1]
+- **Computer Games Strategy Plus Best RPG and Game of the Year** (for 1993; February 1994, issue #39)[^ref-44]
 - **Compute Magazine Best Fantasy Role-playing/Adventure Game of the Year**[^ref-6]
 - **Computer Gaming World Hall of Fame** (inducted February 1996, issue #139)[^ref-2]
 - **Computer Gaming World #43 on 150 Best Games of All Time** (November 1996)[^ref-24][^ref-1]
@@ -354,3 +354,4 @@ Betrayal at Krondor spawned both official and unofficial successors:
 [^ref-41]: [GameRankings – Betrayal at Krondor (archived 2019)](https://web.archive.org/web/20191209012808/https://www.gamerankings.com/pc/564546-betrayal-at-krondor/) – "87.50%", "Score based on 2 reviews"
 [^ref-42]: [Computer Gaming World #111 (October 1993), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_111) – Jay Kee's review "The Krondor Passes": "a fantasy role-playing game unlike any other", "a new high-watermark in RPG design", "the best I've seen in a fantasy CRPG", "a rare gem"
 [^ref-43]: [xBaK – A fan-made remake of Betrayal at Krondor](https://xbak.sourceforge.net/) – project page: fan-made engine, alpha stage, data files not distributed, release news through 0.1.5 (2010-02-17)
+[^ref-44]: [Computer Games Strategy Plus #39 (February 1994), p. 65, Internet Archive](https://archive.org/details/computer-games-strategy-plus-issue-39-february-1994/page/n64/mode/1up) – "The winner of the 1993 Strategy Plus Game of the Year goes to our pick, Dynamix' Betrayal at Krondor"

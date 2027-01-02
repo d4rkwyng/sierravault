@@ -1,14 +1,14 @@
 ---
 title: "Awards"
 type: reference
-last_updated: "2027-01-01"
+last_updated: "2027-01-02"
 description: "Industry awards won by Sierra On-Line, its studios and its people: Arcade Awards, Software Publishers Association awards, Computer Gaming World awards, Game Critics Awards, Interactive Achievement Awards and hall-of-fame inductions, with a separate list of nominations."
 tags: [reference, awards, recognition, hall-of-fame]
 ---
 
 # Awards
 
-<small style="color: gray">Last updated: January 1, 2027</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -115,6 +115,13 @@ The magazine renamed its Game of the Year Awards the Premier Awards in 1994.[^re
 
 ---
 
+## *Computer Games Strategy Plus* Awards
+
+| Issue | Game | Award |
+|------|-------|----------|
+| February 1994 | [[1993 - Betrayal at Krondor\|Betrayal at Krondor]] (Dynamix) | Game of the Year and best role-playing game of 1993[^ref-csp-39] |
+| February 1994 | [[1993 - Front Page Sports - Football Pro\|Front Page Sports: Football Pro]] (Dynamix) | Best sports game of 1993[^ref-csp-39] |
+
 ## Game Critics Awards (Best of E3)
 
 These go to games shown at the E3 trade show, usually before release.
@@ -215,3 +222,4 @@ These games and people were finalists but did not win.
 [^ref-gca-1998]: [Game Critics Awards — 1998 Winners](https://www.gamecriticsawards.com/1998winners.html)
 [^ref-gca-1999]: [Game Critics Awards — 1999 Winners](https://www.gamecriticsawards.com/1999winners.html)
 [^ref-billboard-1984]: [Billboard, March 31, 1984 — "Packages, Titles Honored", p. 29](https://archive.org/details/billboard-magazine-1984) — "best sound and graphics for a video game title, awarded to 'B.C. Quest For Tires' from Sierra On-Line and authored by Sydney"
+[^ref-csp-39]: [Computer Games Strategy Plus #39 (February 1994), p. 65, Internet Archive](https://archive.org/details/computer-games-strategy-plus-issue-39-february-1994/page/n64/mode/1up) – awards for 1993, by vote of the magazine's writers

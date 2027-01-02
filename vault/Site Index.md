@@ -353,7 +353,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Front Page Sports
 
 - **1992** — [[1992 - Front Page Sports Football 92|Front Page Sports: Football]] — Last Updated: 2026-12-30
-- **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports Football Pro]] — Last Updated: 2027-01-01
+- **1993** — [[1993 - Front Page Sports - Football Pro|Front Page Sports Football Pro]] — Last Updated: 2027-01-02
 - **1994** — [[1994 - Front Page Sports - Baseball Pro|Front Page Sports: Baseball '94]] — Last Updated: 2026-12-25
 - **1994** — [[1994 - Front Page Sports - Football Pro '95|Front Page Sports: Football Pro '95]] — Last Updated: 2026-12-31
 - **1995** — [[1995 - Front Page Sports - Football Pro '96|Front Page Sports Football Pro '96]] — Last Updated: 2026-12-29
@@ -541,7 +541,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Krondor
 
-- **1993** — [[1993 - Betrayal at Krondor|Betrayal at Krondor]] — Last Updated: 2026-12-09
+- **1993** — [[1993 - Betrayal at Krondor|Betrayal at Krondor]] — Last Updated: 2027-01-02
 - **1997** — [[1997 - Betrayal in Antara|Betrayal in Antara]] — Last Updated: 2027-01-01
 - **1998** — [[1998 - Return to Krondor|Return to Krondor]] — Last Updated: 2026-12-25
 
