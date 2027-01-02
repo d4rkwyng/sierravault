@@ -5,11 +5,11 @@ birth_year: null
 death_year: null
 notable_games: ["Gobliiins", "The Bizarre Adventures of Woodruff and the Schnibble", "Gobliiins 5: The Morgloton Invasion", "Gobliins 6"]
 companies: ["Coktel Vision", "Sierra", "Wizarbox", "Société Pollene", "Schnibble Productions"]
-last_updated: '2026-12-07'
+last_updated: '2027-01-02'
 ---
 # Pierre Gilhodes
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -41,7 +41,7 @@ At the French studio Wizarbox he contributed character animation and 3D art to S
 
 #### Return to Gobliiins
 
-Disappointed by the lack of effort to produce another Gobliiins game, Gilhodes assembled a team called Société Pollene and designed [[2009 - Gobliiins 4|Gobliiins 4]] (2009).[^ref-6] He crowdfunded [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5: The Morgloton Invasion]] on Ulule, where the campaign ran from February 19 to March 21, 2022 and raised €6,950 against a €3,000 goal.[^ref-33] He released the game in 2023 as an independent developer, credited for its scenario, programming, graphics and animations.[^ref-21]
+Disappointed by the lack of effort to produce another Gobliiins game, Gilhodes assembled a team called Société Pollene and designed [[2009 - Gobliiins 4|Gobliiins 4]] (2009).[^ref-6] He crowdfunded [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5: The Morgloton Invasion]] on Ulule, where the campaign ran from February 19 to March 21, 2022 and raised €6,950 against a €3,000 goal.[^ref-33] A Kickstarter campaign in August and September 2022 added €7,774.[^ref-45] He released the game in 2023 as an independent developer, credited for its scenario, programming, graphics and animations.[^ref-21]
 
 On itch.io he announced its successor: "Le suivant est commencé, Gobliins6, qui est la suite de Gobliins2. Il y aura un crowdfunding dans quelques temps."[^ref-4] [[2026 - Gobliins 6|Gobliins 6]] was crowdfunded on two platforms. The Ulule campaign ran from October 9 to November 13, 2024 and raised €5,040 against a €4,000 goal.[^ref-32] The Kickstarter campaign ran from October 10 to November 9, 2024, also against a €4,000 goal; its page now shows €11,448 pledged by 470 backers.[^ref-25] According to a Planète Aventure forum post relaying his August 2025 Kickstarter update, Muriel Tramis helped write the scenario of two of its levels, the 2nd and the 12th.[^ref-38] The game was released on itch.io on February 10, 2026, and on Steam on February 13, 2026, where the publisher is [[Schnibble Productions]].[^ref-26][^ref-37]
 
@@ -148,3 +148,4 @@ Credits per MobyGames unless noted.[^ref-21][^ref-28]
 [^ref-42]: [Kickstarter – BOUZOUK MegaDreamPark the Comic with 3 Other Schnibble Books](https://www.kickstarter.com/projects/pierregilhodes/bouzouk-megadreampark-the-comic-with-3-other-schnibble-books) — Campaign by Pierre Gilhodes: the four books, their formats, print-only edition, delivery expected January 2027
 [^ref-43]: [Kicktraq – BOUZOUK MegaDreamPark](http://www.kicktraq.com/projects/pierregilhodes/bouzouk-megadreampark-the-comic-with-3-other-schnibble-books/) — Dates Nov 17 – Dec 17 (30 days); €3,089 of €3,000 from 26 backers as of November 18, 2026
 [^ref-44]: [Pierre Gilhodes Gobliiins5 itch.io – comments](https://pierre-gilhodes.itch.io/gobliiins5/comments?before=20) — linear-interpolation suggestion and reply: "It's true, it's smoother like that, but less pixel art"
+[^ref-45]: [Kickstarter – GOBLiiiNS5 PC](https://www.kickstarter.com/projects/pierregilhodes/gobliiins5-pc) — August 9 – September 8, 2022; €7,774 from 450 backers
