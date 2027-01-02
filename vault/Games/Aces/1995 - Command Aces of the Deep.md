@@ -63,6 +63,8 @@ The manual lists what was added to the original game:[^ref-33]
 - **Voice commands:** under Windows 95 only
 - **Expansion Disk content:** Mediterranean missions and the advanced Type XXI U-boat
 
+Sierra's British catalog counted seven U-boats, more than 20 warships and eight kinds of aircraft.[^ref-45]
+
 The Type XXI is offered only to successful captains whose careers last beyond January 1943.[^ref-33] Computer Gaming World pointed out that there were no wholly new missions.[^ref-34]
 
 ### Voice Commands
@@ -114,7 +116,7 @@ SUBSIM, a website devoted to submarine games, still called it "the best of all U
 
 ### Release
 
-Reviews of the finished game appeared from October 1995, and Sierra's InterAction magazine listed it as "now shipping" in its Holiday 1995 issue.[^ref-35][^ref-40] It cost $54.95. Owners of the original could send in their disk or CD with $15 and get the new version.[^ref-40]
+Mail-order dealers were advertising the game in October 1995, and the first review appeared the same month.[^ref-48][^ref-35] Sierra's InterAction magazine listed it as "now shipping" in its Holiday 1995 issue.[^ref-40] It cost $54.95. Owners of the original could send in their disk or CD with $15 and get the new version.[^ref-40] The German edition had its game text and manual in German.[^ref-49]
 
 Although the game was sold for Windows 95, its manual also explains how to install it under Windows 3.1.[^ref-33] Computer Gaming World said that it ran only on Windows 95.[^ref-34] According to MobyGames, the box named Windows 3.1 too, and Sierra put a printed correction inside.[^ref-7]
 
@@ -150,7 +152,9 @@ These are the figures given by Computer Gaming World and PC Games.[^ref-34][^ref
 
 ## Legacy
 
-In 1996 Sierra sold the game in its Battle Bundle with [[1996 - Earthsiege 2|EarthSiege 2]] and [[1996 - Silent Thunder - A-10 Tank Killer II|Silent Thunder]], for $99.85.[^ref-41] MobyGames also lists it in Aces: Collection Series (1997) and in the German set Legendäre Asse (2000).[^ref-7] Sierra's German catalog for 2000 shows that set as Red Baron 2 and Asse der Tiefe, the German title of Aces of the Deep.[^ref-46][^ref-7]
+In 1996 Sierra sold the game in mail-order bundles with [[1996 - Earthsiege 2|EarthSiege 2]] and [[1996 - Silent Thunder - A-10 Tank Killer II|Silent Thunder]], for about $100.[^ref-47][^ref-41] MobyGames also lists it in Aces: Collection Series (1997) and in the German set Legendäre Asse (2000).[^ref-7] Sierra's German catalog for 2000 shows that set as Red Baron 2 and Asse der Tiefe, the German title of Aces of the Deep.[^ref-46][^ref-7]
+
+A true sequel never came. Computer Gaming World listed Aces of the Deep 2 for November 1995, and Sierra's annual report for 1996 still mentioned it.[^ref-50][^ref-51] Mike Jones said in 1998, "I would have liked to see the AOD line continue, but it didn't".[^ref-52]
 
 ## Downloads
 
@@ -191,3 +195,10 @@ In 1996 Sierra sold the game in its Battle Bundle with [[1996 - Earthsiege 2|Ear
 [^ref-43]: [PC Joker (Germany) 3/96](https://archive.org/details/pcjoker-maerz-1996-images) – article on Windows 95 versions of games (in German)
 [^ref-44]: [Power Play (Germany) 6/96](https://archive.org/details/powerplaymagazine-1996-06) – review of Silent Hunter with a comparison (in German)
 [^ref-46]: [Sierra Katalog 2000 (Germany)](https://archive.org/details/sierra-katalog-2000) – "Legendäre Asse: Red Baron 2 + Asse der Tiefe"
+[^ref-45]: [Sierra Games Catalogue 1995–96 (UK)](https://archive.org/details/vgmuseum_sierra_sierra-95-96catalog) – p. 13
+[^ref-47]: [InterAction, Spring 1996](https://archive.org/details/InterAction_Magazine_Spring_1996_1996_Sierra_On-Line_US) – Sierra Win95 Ultimate Game Pack, $99.95
+[^ref-48]: [Computer Gaming World #135, October 1995](https://archive.org/details/Computer_Gaming_World_Issue_135) – mail-order advert, CD $47
+[^ref-49]: [Sierra catalog, German edition](https://archive.org/details/conqueror-ad-1086-1995-extra-sierra-catalogue-de) – "Spiel und Handbuch auf Deutsch"
+[^ref-50]: [Computer Gaming World Issue 129 (April 1995)](https://archive.org/details/Computer_Gaming_World_Issue_129) – release list: "Aces of the Deep 2, Sierra, 11/95"
+[^ref-51]: [Sierra On-Line Form 10-K, fiscal 1996 (Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – Aces series sold more than 1 million copies; Pioneer JV list with "Aces of the Deep II*" and "Aces over Mountains*"
+[^ref-52]: [SUBSIM Interview](https://www.subsim.com/ssr/mikejone.html) – Mike Jones interview, October 1998
