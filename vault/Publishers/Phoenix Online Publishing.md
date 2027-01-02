@@ -4,11 +4,11 @@ type: publisher
 founded: 2014
 headquarters: "San Jose, California, USA"
 parent_company: "Phoenix Online Studios"
-last_updated: '2026-12-28'
+last_updated: '2027-01-02'
 ---
 # Phoenix Online Publishing
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -26,7 +26,7 @@ Phoenix also worked with Sierra designer [[Jane Jensen]]. This label published *
 
 ## Games Published (Sierra Archive)
 
-- **2013** — [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] — Notes: MobyGames credits this label as publisher of the *Game of the Year Edition*'s Steam release (19 September 2013), and Steam's page shows the same.[^ref-20][^ref-32] Episode 1 (2012) is credited to Reverb Publishing,[^ref-19] while the App Store lists "Phoenix Online Publishing LLC" as the seller of the iOS version of *Cognition Episode 1*, with a "Game of the Year Edition" update in version 4.0 (8 February 2018).[^ref-27] Jane Jensen was the game's story consultant.[^ref-18]
+- **2013** — [[2012 - Cognition - An Erica Reed Thriller|Cognition: An Erica Reed Thriller]] — Notes: Steam's page names this label as publisher and gives the game's release date as 19 September 2013; MobyGames files that under the *Game of the Year Edition*.[^ref-20][^ref-32] The edition itself came out on 31 July 2014.[^ref-49] Episode 1 (2012) is credited to Reverb Publishing,[^ref-19] while the App Store lists "Phoenix Online Publishing LLC" as the seller of the iOS version of *Cognition Episode 1*, with a "Game of the Year Edition" update in version 4.0 (8 February 2018).[^ref-27] Jane Jensen was the game's story consultant.[^ref-18]
 - **2014** — [[2014 - Moebius - Empire Rising|Moebius: Empire Rising]] — Notes: Jane Jensen original; part of the label's launch lineup (15 April 2014)[^ref-17][^ref-11][^ref-22]
 - **2014** — [[2014 - Quest for Infamy|Quest for Infamy]] — Notes: Steam release published for [[Publishers/Infamous Quests|Infamous Quests]] (10 July 2014).[^ref-23][^ref-8] Wikipedia describes it as inspired by Sierra's Quest for Glory series.[^ref-46]
 
@@ -107,3 +107,4 @@ The company's About page, with a 2014 copyright line, lists:[^ref-3]
 [^ref-46]: [Wikipedia - Infamous Quests](https://en.wikipedia.org/wiki/Infamous_Quests) - Quest for Infamy "inspired by Sierra's Quest for Glory series"
 [^ref-47]: [Steam - Lost Civilization](https://store.steampowered.com/app/264580/) - Developer Icarus Games; publisher Phoenix Online Publishing; 15 Apr 2014
 [^ref-48]: [Phoenix Online Studios - Questrun Available Now for iOS and Android! (12 March 2015)](https://www.postudios.com/blog/questrun-available-now-for-ios-and-android/) - "Phoenix Online Publishing presents Cuve's Questrun for Android and iOS"
+[^ref-49]: [Steam - Cognition news](https://store.steampowered.com/feeds/news/app/242780/) - Phoenix's post of 31 July 2014 announcing the Game of the Year Edition
