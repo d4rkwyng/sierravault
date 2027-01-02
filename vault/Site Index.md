@@ -253,7 +253,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Coktel
 
 - **1991** — [[1991 - Fascination|Fascination]] — Last Updated: 2026-12-09
-- **1992** — [[1992 - Bargon Attack|Bargon Attack]] — Last Updated: 2026-12-06
+- **1992** — [[1992 - Bargon Attack|Bargon Attack]] — Last Updated: 2027-01-02
 - **1992** — [[1992 - Ween - The Prophecy|The Prophecy]] — Last Updated: 2026-12-08
 - **1993** — [[1993 - Lost in Time|Lost in Time]] — Last Updated: 2026-12-07
 - **1995** — [[1995 - The Last Dynasty|The Last Dynasty]] — Last Updated: 2026-12-31

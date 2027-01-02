@@ -11,232 +11,155 @@ engine: Gob
 composer: [Charles Callet]
 protagonist: Bob
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-06'
-description: Bargon Attack is a French point-and-click adventure game released in
-  1992 by Coktel Vision, one of the lesser-known titles from the studio best remembered
-  for the Gobliiins series.
+last_updated: '2027-01-02'
+description: 'Bargon Attack is a 1992 French adventure game by Coktel Vision, based on a comic strip from Micro News, about a young computer fan who finds that the aliens in his new game are real.'
 tags: [1990s, adventure, coktel, sierra]
 ---
 # Bargon Attack
 
-<small style="color: gray">Last updated: December 6, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
-Bargon Attack is a French point-and-click adventure game released in 1992 by [[Coktel Vision]], one of the lesser-known titles from the studio best remembered for the Gobliiins series.[^ref-1] The game is an adaptation of a French comic strip ("bande dessinée") of the same name that was originally published in the computer magazine Micro News between 1989 and 1990/91 (sources differ), created by artist Rachid Chebli (known as "Rasheed") and writers Claude and Serge Marc.[^ref-2][^ref-7] As one of the first Coktel Vision games to introduce the unique interface that would be used in many of the company's subsequent titles, and among the earliest to utilize FMV technology in its cut-scenes, Bargon Attack represented a technical step forward for the French developer.[^ref-1]
+Bargon Attack is a 1992 adventure game by the French company [[Coktel Vision]], released under its Tomahawk label.[^ref-29][^ref-31] The player is Bob, a young computer fan in Paris. He buys a shooting game and finds that the aliens in it are real.[^ref-32][^ref-33]
 
-Hardcore Gaming 101 calls it "a fairly typical Coktel game" in structure, notes that "everything evokes B-level sci-fi movies," and says the plot "actually does get somewhat interesting by the end."[^ref-6] Set in a near-future Paris where an alien race called the Bargon has conquered Earth and enslaved humanity, players take on the role of a young programmer who decides to fight back against the extraterrestrial invaders.[^ref-1] The game features approximately 20 locations, each consisting of one to three screens, and incorporates both traditional adventure game puzzles and arcade sequences.[^ref-1]
+It is based on a comic strip from the French computer magazine Micro News. The comic's artist, Rasheed, also drew the game.[^ref-34][^ref-30]
 
-Contemporary French reviewers compared Bargon Attack favorably to American adventure games, with one critic from Génération 4 magazine noting that "Coktel Vision ne cesse de nous surprendre cette année, prouvant s'il en était besoin, que les sociétés françaises sont largement capables d'évincer les monstres sacrés dans le domaine du jeu d'aventure que sont Lucasfilm ou Sierra On-Line par exemple."[^ref-5] However, the game's English localization was notably poor, with one retrospective analysis stating that "there isn't a single line of dialogue that makes any real sense in the English version."[^ref-6]
+French magazines liked it, with scores as high as 95%. German ones ranged from 58% to 78%.[^ref-32][^ref-35][^ref-36] Later players have been harsher, mainly about its confusing puzzles and poor English translation.[^ref-6][^ref-37]
 
 > [!info]- Game Info
 > **Developer:** [[Coktel Vision]][^ref-1]
-> **Designer:** Claude Marc, Serge Marc[^ref-7]
-> **Publisher:** Coktel Vision[^ref-1]
-> **Engine:** Gob[^ref-8]
+> **Designer:** Claude Marc, Serge Marc[^ref-1]
+> **Artist:** Rachid Chebli (Rasheed)[^ref-1]
 > **Composer:** Charles Callet[^ref-29]
+> **Publisher:** Coktel Vision (Tomahawk)[^ref-29]
+> **Engine:** Gob[^ref-8]
 > **Platforms:** DOS, Amiga, Atari ST[^ref-1]
-> **Release Year:** 1992
+> **Release Year:** 1992[^ref-30]
 > **Series:** Coktel
 > **Protagonist:** Bob
 > **Sierra Lineage:** Sierra Label (Coktel)
 
 ## Story Summary
 
-In the near future, an alien race known as the Bargon has managed to infiltrate Earth's solar system through an insidious method—through computers and video games, they have found a way to get into human minds.[^ref-9][^ref-11] The Bargonians have conquered Earth and enslaved its human population, while mysterious cultists appear throughout Paris.[^ref-1][^ref-11] The game opens with the player character, Bob, deciding to investigate the alien invasion.[^ref-11]
+Bob has just bought a new game called Bargon Attack. It is a trap. Every alien he shoots on the screen comes back to life in Paris, and the shop assistant who sold it was an alien in a rubber mask.[^ref-32]
 
-Bob hopes the guys at the micro club (a computer enthusiasts' club) in Paris will be of some help.[^ref-11] His investigation begins as he leaves the "Théâtre des égorgeurs" ("Cutthroat Theatre") and takes him to streets with the Arc de Triomphe in the background.[^ref-11] Along the way, Hardcore Gaming 101 describes "a strange church filled with mask-wearing preachers"[^ref-6] (Génération 4 names it "l'Église Réformée du Partenariat Cosmique"[^ref-5]), and Bob must gather items and solve puzzles[^ref-4] while avoiding deadly alien technology and creatures.[^ref-1]
+He notices hooded people handing out leaflets for a strange church, the Reformed Church of the Cosmic Partnership. He follows them through the city: to a computer club, a friend's flat, a bar and a garage. He sees a murder, but the body vanishes.[^ref-32][^ref-31]
 
-The story incorporates meta-narrative elements, as Bob himself is a video game enthusiast—during one arcade sequence, he even remarks "it's like I'm in a video game".[^ref-12] The game features nods to Coktel's own Fascination and to Delphine Software's Operation Stealth, the latter apparently a friendly nod to a competitor.[^ref-11] Eventually, Bob tracks the aliens through the streets of Paris, down through their secret underground lairs, and finally to their home planet.[^ref-6]
+The trail leads to the planet Bargon and back again. Bob comes up in the Saint-Michel fountain and finds a way into the tunnels under Paris, where the cult has its base.[^ref-38][^ref-39]
 
-The game's plot was described by scholar Neal Roger Tringham in his book "Science Fiction Video Games" as "largely incomprehensible."[^ref-2] The story draws heavy inspiration from B-movie science fiction, with one reviewer noting it was "evidently inspired by 'B' science fiction series (Dr. Who comes to mind), as it has a lot of cheesy jokes and weird aliens in Latex."[^ref-13]
+> [!warning]- Ending
+> Sark, a member of the church, tells Bob that the Earth has already been destroyed. It can be brought back from a disk that Bob found under Paris. On Bargon, where billions are out of work, Sark wants to start a revolution. He is arrested and the revolt fails, but Bob reaches the central computer and puts in the disk. The Earth is restored. The aliens are still there, though, and the ending leaves room for a sequel.[^ref-40][^ref-35][^ref-29]
 
 ## Gameplay
 
-### Interface and Controls
+Everything is done with the mouse. The left button walks, looks and picks things up, and the right button opens the list of objects.[^ref-32][^ref-41] The controls come from Coktel's earlier [[1991 - Fascination|Fascination]], but here the player sees Bob on the screen.[^ref-30][^ref-6]
 
-Bargon Attack utilizes a third-person perspective, which distinguished it from some other Coktel Vision titles that employed first-person or other viewpoints.[^ref-6] The game introduced a unique point-and-click interface that would become a template for many subsequent Coktel Vision games.[^ref-1] Players interact with the environment using a mouse-controlled cursor, similar to the interface used in the company's earlier title Fascination.[^ref-5]
+There are about 20 places, each one to three screens wide.[^ref-1] They work almost as separate puzzles. Bob can't leave until he has everything he needs, and he can't go back.[^ref-32][^ref-5] Some of the objects are only a pixel wide.[^ref-41]
 
-The game supports keyboard and mouse input.[^ref-22] At least one Lemon Amiga user has criticized the interface as slow.[^ref-15] Players must carefully examine each screen for interactive hotspots, as the game features numerous tiny, nearly invisible objects that must be found to progress.[^ref-6]
+Later on, Bob wears an alien weapon on his arm. He shoots, changes or translates things with it, depending on the program he has loaded.[^ref-38] There is also a shooting game against a giant crab, which asks him to insert coins.[^ref-38] At one point a statue asks questions about the poet Rimbaud and the painters Van Gogh and Yves Klein.[^ref-39][^ref-42]
 
-### Structure and Progression
-
-Bargon Attack features a strictly linear progression system—players cannot return to previous areas once they have moved forward in the game.[^ref-16] Génération 4 noted that you cannot go back and that the next screen opens only after you have picked up all the useful objects.[^ref-5] The game consists of approximately 20 distinct locations, each containing one to three individual screens to explore.[^ref-1]
-
-BBB's walkthrough, following the format of an earlier Italian solution, divides the game into 23 numbered phases.[^ref-16] The journey runs from the streets of Paris, through the aliens' underground lairs, to the Bargon home planet.[^ref-6]
-
-### Puzzles and Mechanics
-
-The puzzle design in Bargon Attack combines traditional inventory-based adventure game challenges with more action-oriented sequences.[^ref-4] Players must find items scattered throughout the environment and figure out how to use them in the correct locations. The game also includes several arcade-style mini-games, including a notable underwater crab shooting sequence where players must "shoot the small crabs without hitting the big crab".[^ref-4]
-
-The game features numerous instant death scenarios—players can die suddenly and often, sometimes "without a reason" according to one Lemon Amiga user.[^ref-15] When the player dies, the option to replay the level is always available.[^ref-1] The puzzle logic was frequently criticized, with one reviewer calling it "Adventure game logic at its worst."[^ref-11] Particularly notorious is what one player described as "a strong contender for the award of the most ridiculous puzzle of the year," involving illogical item combinations.[^ref-11]
-
-One infamous puzzle interaction involves the game text responding "Use nougat on a locked door?! You must be mad!"[^ref-12] when players attempt nonsensical combinations. The game requires extensive pixel hunting, with some reviewers noting that "a few items to be found in the game are literally only one pixel in size, so all you see is a very small dot or glint!!!"[^ref-17]
+Bob dies often and without warning. Tilt wrote that "you get used to dying", and that the many ways to do it give the game a morbid mood.[^ref-29]
 
 ## Reception
 
-### Contemporary Reviews
+| Publication | Version | Score |
+|---|---|---|
+| Atari Magazine (France), July–August 1992 | Atari ST | 95%[^ref-32] |
+| Joystick (France), May 1992 | PC | 94%[^ref-30] |
+| Joystick (France), July–August 1992 | Amiga | 90%[^ref-28] |
+| The Games Machine (Italy), June 1992 | PC | 88%[^ref-41] |
+| Génération 4 (France), no. 45 | PC | 80%[^ref-31] |
+| Génération 4 (France), no. 46 | Amiga | 79%[^ref-43] |
+| Tilt (France), July 1992 | PC | 16/20[^ref-29] |
+| Tilt (France), July 1992 | Amiga | 13/20[^ref-44] |
+| PC Joker (Germany), 7/92 | PC | 78%[^ref-33] |
+| Amiga Joker special issue (Germany), November 1992 | Amiga, ST, PC | 78%[^ref-35] |
+| ASM (Germany), 7/92 | PC | 9/12[^ref-42] |
+| Power Play (Germany), 8/92 | PC | 59%[^ref-45] |
+| Power Play (Germany), 11/92 | Amiga | 58%[^ref-36] |
+| MobyGames average | All | 76%[^ref-1] |
 
-French gaming publications responded positively to Bargon Attack upon its 1992 release. Wikipedia, citing MobyGames' MobyRank, lists Joystick at 94/100 and Génération 4 at 80%, without naming an issue or platform for either.[^ref-2] Joystick's July/August 1992 issue (p. 270) printed a re-test of the Amiga version by Moulinex, marked "DEJA TESTE DANS JOY N°17" and "DISPONIBLE SUR AMIGA, PC, ST", with Graphisme 15, Animation 14, Son 15, Difficulté 16 and "VERDICT:90%"; the reviewer wrote that the character and cursor movements "sont lents" on Amiga, while noting that "Coktel a apporté le plus grand soin à la conversion".[^ref-28] The Obligement reprint of Génération 4's June 1992 article, written by Didier Latil, prints a data sheet reading "NOTE : 6,5/10" without saying who assigned that mark, so the 80% and the 6,5/10 are both recorded here with their sources and are not reconciled.[^ref-5] Latil praised the game as "Un jeu d'aventure tout ce qu'il y a de plus français" (An adventure game that is completely French) and comparing its humor favorably to American classics like Zak McKracken and Maniac Mansion.[^ref-5] He found the mouse-driven system "légèrement trop facile" for genre veterans, adding that "Il est très rare de rester bloqué à un endroit".[^ref-5]
+Génération 4 saw the game as proof that French companies could match Lucasfilm and Sierra.[^ref-5] Tilt put it on the cover and called it one of the best French adventures, though "a notch" below Monkey Island 2.[^ref-29] Léopold Braunstein of Atari Magazine compared it to [[1991 - Gobliiins|Gobliiins]], because each screen holds all that is needed to solve it.[^ref-32]
 
-Tilt no. 104 (July 1992) reviewed both versions. Its PC test (pp. 115-117, with the game on the cover) credits the publisher as Tomahawk and gave "Intérêt" 16, calling it "un des meilleurs jeux d'aventure français".[^ref-29] A side-box on p. 116, "Un singe ou un Bargon ?", compares it with Monkey Island 2: "Monkey II est tout de même un cran au-dessus de Bargon Attack", though "le jeu de Lucasfilm est sans doute le meilleur jeu d'aventure du moment, et Bargon Attack ne démérite pas !"[^ref-29] Its Amiga test (p. 84, "Editeur COKTEL VISION", by Jean-Loup Jovanovic) said "La version PC était excellente" but that the Amiga version "souffre d'une conversion imparfaite. Les animations vidéo en un tiers d'écran de la version PC ont disparu, et ont été remplacées par des images peu animées", with the character moving "au ralenti", and closed with "Encore une victime de la conversion sauvage".[^ref-29]
+In Germany, PC Joker congratulated Coktel on a "surprise success".[^ref-33] Power Play liked the pictures but not its "remarkably stupid puzzles".[^ref-45]
 
-German publications were more measured in their assessments. Joker Verlag präsentiert: Sonderheft awarded 78%.[^ref-2] The German magazine Amiga Joker, reviewed by Carsten Borgmeier, also gave the game 78%.[^ref-15] Power Play scored it lower at 59%, while Gamezone (Germany) awarded 60%.[^ref-2]
+The Amiga version was slower and lost the video scenes. Tilt's Jean-Loup Jovanovic called it "another victim of savage conversion".[^ref-44]
 
-### Modern Assessment
+### Later Views
 
-Retrospective assessments of Bargon Attack have been decidedly mixed. Critics have consistently highlighted its numerous design flaws. Abandonia (as quoted by Wikipedia) delivered a particularly harsh verdict: "In the end, this game deserved to be forgotten by history. This is Coktel's Pandora's Box, with nearly every sin an adventure game can make all rolled into this one game."[^ref-2]
-
-Home of the Underdogs offered a more balanced perspective: "Bargon Attack is a fun, campy adventure that would probably appeal to Coktel fans more than anyone else. The game's longer-than-average length and some hunt-the-pixel puzzles also makes for many hair-pulling sessions where you desperately try every inventory object with everything on the screen."[^ref-13]
-
-Modern reviewer Alex Bevilacqua noted that while "the game's visuals are extremely well done", ultimately "the game really isn't fun, the story isn't compelling and the experience is lackluster at best".[^ref-18]
-
-Hardcore Gaming 101's retrospective emphasized the game's flaws: "filled with tiny, nearly invisible objects which need to be found, insta-death situations, a few timed sequences, numerous lock-and-key bits, and logic puzzles which aren't quite logical."[^ref-6]
-
-**Aggregate Scores:**
-- **MobyGames Critics:** 76%[^ref-1]
-- **Home of the Underdogs:** 8.08/10 (60 votes)[^ref-13]
-- **My Abandonware:** 4.08/5 (24 votes)[^ref-19]
-- **Abandonware DOS:** 3.62/5 (34 votes, December 2026)[^ref-3]
-- **Atari Legend:** 2.50 out of 5 (1 vote)[^ref-7]
-- **Alex Bevilacqua Review:** 21%[^ref-18]
+Kurt Kalata of Hardcore Gaming 101 wrote in 2011 that "there isn't a single line of dialogue that makes any real sense in the English version".[^ref-6] The Adventurers' Guild gave it 35 out of 100. Its reviewer enjoyed the half set in Paris, but found the rest "a long and difficult slog".[^ref-37] Alex Bevilacqua gave it 21% in 2024.[^ref-18]
 
 ## Development
 
-### Origins
+### The Comic
 
-Bargon Attack originated not as a video game concept but as a comic strip published in the French computer magazine Micro News between 1989 and 1990/91 (sources differ).[^ref-2][^ref-10] The comic was created by artist Rachid Chebli, working under the pseudonym "Rasheed," in collaboration with writers Claude Marc and Serge Marc.[^ref-7] French site Je Ne Suis believes it is, to its knowledge, the only game adapted from a comic strip published in a computer magazine.[^ref-20]
+The comic began in Micro News no. 25, in October 1989. It was signed by Rasheed and the "Marc Brothers", Claude and Serge Marc. All three had worked for the magazine Professeur Choron.[^ref-34][^ref-46] It was still running in no. 50, in September 1991.[^ref-47] Micro News had closed by the time the game was reviewed.[^ref-30]
 
-Claude Marc himself reflected on the project's origins, stating: "Ca a été un très grand honneur pour moi de collaborer avec Rasheed sur la bande dessinée Bargon Attack, qui est devenue par la suite un jeu vidéo chez Coktel, grâce à l'enthousiasme de Roland Oskian" (It was a great honor for me to collaborate with Rasheed on the comic strip Bargon Attack, which later became a video game at Coktel, thanks to the enthusiasm of Roland Oskian).[^ref-21] 
-### Production
+In the comic's first page, two boys walk into a new computer shop, and the salesman recommends a game called Bargon Attack.[^ref-34]
 
-Muriel Tramis is credited as Product Manager and Philippe Lamarque as Program Manager.[^ref-1] Tramis was also behind Coktel's "erotic" trilogy of Emmanuelle, Geisha and Fascination.[^ref-10]
+Claude Marc says on the official website that the comic became a game "thanks to the enthusiasm" of Roland Oskian at Coktel.[^ref-21]
 
-Programming was credited to "M.D.O."[^ref-14] The game was released in 1992 on DOS, Amiga, and Atari ST.[^ref-14]
+### Video and Sound
 
-**Development Credits:**[^ref-7]
+The PC version opens with video of real people mixed with drawings, and has recorded voices.[^ref-30][^ref-29] Tilt was impressed that the voices could be heard on a simple AdLib card, and called that a first.[^ref-29]
+
+### Credits
+
+From MobyGames:[^ref-1]
+
 - **Concept:** Claude Marc, Serge Marc
-- **Product Manager:** [[Muriel Tramis]]
-- **Program Manager:** Philippe Lamarque
-- **Programming:** M.D.O.
 - **Graphics:** Rachid Chebli (Rasheed)
-- **Music & Sound FX:** Charles Callet
+- **Product manager:** [[Muriel Tramis]]
+- **Program manager:** Philippe Lamarque
+- **Programming:** M.D.O.
+- **Music and sound effects:** Charles Callet
 
-### Technical Achievements
+### Release
 
-Bargon Attack was notable for being one of the first Coktel Vision games to utilize FMV (Full Motion Video) technology in its cut-scenes.[^ref-1] The VGA version of the game featured a fully voiced introduction, which one reviewer remembered as "horribly acted and barely audible but still mind-blowing for me in 1992."[^ref-10] The game introduced a new interface paradigm that Coktel Vision would subsequently employ in many of their later titles.[^ref-1]
+Joystick announced the game in June 1991, and a German magazine expected it that autumn. It came out the next year.[^ref-48][^ref-49]
 
-The game was built using the Gob engine, which Coktel Vision utilized for several of their adventure game productions.[^ref-8] 
+| Version | Available by |
+|---|---|
+| PC, France | May 1992[^ref-30] |
+| PC, Italy | June 1992[^ref-41] |
+| Amiga and Atari ST, France | July 1992[^ref-44][^ref-32] |
+| PC, Germany | July 1992[^ref-33] |
+| Amiga, Germany | November 1992[^ref-36] |
 
-### Technical Specifications
+MobyGames also lists a Spanish PC version and an Atari ST release in the United Kingdom.[^ref-14]
 
-**DOS (all versions):**[^ref-22]
-- **Video Modes:** CGA, EGA, Hercules, VGA
-- **Audio:** Sound Blaster, AdLib, Pro Audio Spectrum, PC Speaker (Tweaked), Intersound MDO
-- **Minimum OS:** MS-DOS 2.11
-- **Minimum RAM:** 512 KB (640 KB for Tandy)
-- **Input:** Keyboard, mouse
+Coktel advertised versions for CD-ROM, CD-i and CDTV as coming soon, but MobyGames lists none of them.[^ref-50][^ref-1] The ScummVM wiki names Sierra as the publisher. Sierra did not buy Coktel until October 1993, after the game was out.[^ref-8][^ref-26]
 
-**VGA DOS Version:**
-- **Resolution:** 320x200, 256 colors[^ref-8]
-- **Media:** 6 × 5.25" HD disks; high quality graphics and video, plus some additional voices[^ref-16]
-- **Hard Drive Space:** 7 to 8 MB according to Mr. Bill's Adventureland;[^ref-17] 9 MB including saved games according to Tilt no. 104[^ref-29]
+### Technical Details
 
-**CGA/EGA DOS Version:**[^ref-16]
-- **Media:** 8 × 5.25" DD disks
+| Item | PC version |
+|---|---|
+| Processor | 286[^ref-45] |
+| Graphics | Hercules, EGA or VGA[^ref-45] |
+| Sound | AdLib, Sound Blaster[^ref-33] |
+| Hard disk | 9 MB, with saved games[^ref-29] |
+| Price | About 89 DM in Germany[^ref-33] |
 
-**Amiga Version:**[^ref-15]
-- **Hardware:** OCS/ECS
-- **Media:** 4 disks
-- **Development Tools:** C Code, Gob engine
-- **Conversion notes:** Tilt no. 104 reports that the PC version's video animations were replaced by barely animated images and that the character moves slowly[^ref-29]
+The Atari ST version cost 279 francs.[^ref-32]
 
-### Version History
+ScummVM has been able to run the game since version 0.10.0.[^ref-8]
 
-| Date | Platform | Notes |
-|------|----------|-------|
-| 1992 | DOS (CGA/EGA) | 8 DD disks[^ref-16] |
-| 1992 | DOS (VGA) | 6 HD disks, additional voices[^ref-16] |
-| 1992 | Amiga | OCS/ECS[^ref-15] |
-| 1992 | Atari ST | France, Germany, Italy, UK[^ref-14] |
+### Jokes
 
-A Coktel Vision advertisement in Tilt no. 104 (p. 41) reads "Disponible sur PC, PC-HD, ST, AMIGA et bientôt sur PC CD-ROM, CDI, CDTV."[^ref-29] The platforms MobyGames lists are DOS, Amiga and Atari ST.[^ref-1]
-
-**Regional Releases:**[^ref-14]
-- **France:** DOS, Amiga, Atari ST versions
-- **Spain:** DOS version
-- **Germany:** Atari ST version
-- **Italy:** Atari ST version
-- **United Kingdom:** Atari ST version
-
-### Technical Issues
-
-The game suffers from several notable technical issues and design problems:
-
-- **Pixel Hunting:** Items as small as a single pixel must be found, making some objects nearly invisible[^ref-17]
-- **Instant Deaths:** Frequent and often unpredictable death scenarios[^ref-15]
-- **Bug in Phase 9:** A known bug prevents players from leaving a certain area; the workaround is to "try using the gloves several times"[^ref-16]
-- **Underground Passages Bug:** This section is "heavily bugged"—dying resets progress incorrectly and can create duplicate items[^ref-12]
-- **Translation Quality:** Hardcore Gaming 101 noted there "isn't a single line of dialogue that makes any real sense in the English version"[^ref-6]
-- **Save Game Limitation:** Only 14 saved game slots available[^ref-17]
-- **Slow Interface:** One Lemon Amiga user called the user interface "slow"[^ref-15]
-
-For modern players, the game runs successfully under ScummVM (supported since version 0.10.0) and requires several files from the original installation, including *.snd, *.ang (English version), *.imd, intro.stk, and traduc.cat.[^ref-8]
-
-### Easter Eggs and Trivia
-
-- **Operation Stealth Reference:** When interacting with a pay toilet, the game nods to Delphine Software's Operation Stealth (a competitor's game, not a Coktel one) with the character saying "we're not in Operation Stealth anyway…"[^ref-11]
-- **Fascination Reference:** Using a newspaper on a garage door prompts the comment "It's a bit heavy, like the news in Fascination", another Coktel game reference[^ref-11]
-- **Meta-Humor:** The protagonist Bob makes fourth-wall-breaking comments, including "it's like I'm in a video game" during an arcade sequence[^ref-12]
-- **Tight Suit Comment:** Bob remarks "it's a tight fit, this suit" when donning certain clothing[^ref-12]
-- **French Cannabis Joke:** The French version contains crude humor, including dialogue mocking someone's joint-rolling abilities: "mais regarde-moi ce con-là, il sait même pas s'en rouler une, il lui faut deux feuilles et elle est conique!"[^ref-20]
-- **Game Within a Game:** Hardcore Gaming 101 notes "some amusing meta-references (there is a game within this game after all)"[^ref-6]
+- A public toilet makes Bob say "we're not in Operation Stealth anyway", a reference to an adventure by the rival company Delphine.[^ref-11]
+- He complains that a newspaper is "a bit heavy, like the news in Fascination", Coktel's own game.[^ref-11]
 
 ## Legacy
 
-### Sales and Commercial Impact
-
-MobyGames calls Bargon Attack "one of the less known adventures" from Coktel Vision.[^ref-1] MobyGames lists 1992 releases in Spain and France, and Atari ST releases in Germany, Italy and the United Kingdom.[^ref-14] No sales figures have been publicly documented.
-
-Coktel Vision was acquired by Sierra on October 29, 1993.[^ref-26] In October 2005, Vivendi Universal Games sold Coktel and its Adibou licences to Mindscape.[^ref-27] Mr. Bill's Adventureland notes the game was "later published by Sierra On-Line",[^ref-17] and the ScummVM wiki lists Sierra as publisher.[^ref-8]
-
-### Collections
-
-No compilation release of Bargon Attack has been documented. The ScummVM wiki lists it as not available for purchase,[^ref-8] and as of December 2026 it is not sold on Steam or GOG.com.
-
-### Fan Projects
-
-Due to the game's obscurity, fan engagement has been limited primarily to preservation efforts and walkthroughs. Notable fan contributions include:
-
-- **BBB's Walkthrough (2000):** An English walkthrough whose author started from a complete Italian walkthrough and ran it through a free online dictionary site (Spanish-English standing in for the unavailable Italian), which "worked with only 20-30 percent accuracy"; the author then replayed the game to finish it and rewrite the solution in English[^ref-16]
-- **jimfish's HTML Walkthrough (2020):** A more comprehensive 37KB guide available through GameFAQs[^ref-24]
-- **Russian Fan Translation:** A fan translation by "Бюро переводов Old-Games.Ru" made the game accessible to Russian-speaking audiences[^ref-25]
-- **ScummVM Compatibility:** The game has been supported by ScummVM since version 0.10.0[^ref-8]
-
-### Related Publications
-
-No official hint books, strategy guides, or novelizations for Bargon Attack have been documented. One reviewer wrote that a few puzzles "apparently rely on being able to look up things in the manual", which the reviewer could not find online.[^ref-17]
-
-The original comic strip that inspired the game was published in Micro News magazine between 1989 and 1990/91 (sources differ).[^ref-2][^ref-10] The comic's artist, Rasheed, and the Marc brothers are also credited on the game, for graphics and concept respectively.[^ref-7]
-
-### Critical Perspective
-
-Bargon Attack occupies an interesting position in adventure gaming history as a product of the French gaming industry during a period when French developers were actively competing with American studios like LucasArts and Sierra On-Line.[^ref-5] Génération 4 saw the game as evidence that French companies could match their American counterparts, while German magazines scored it lower.[^ref-2]
-
-The game represents both the ambitions and the limitations of Coktel Vision's approach to adventure game design. While the studio was innovative in introducing new interface paradigms and early FMV technology, the game also exemplifies the kind of "tiny, nearly invisible objects" and insta-death puzzle design that would eventually fall out of favor.[^ref-6] Its English localization was poor,[^ref-6] and modern reviewers range from Home of the Underdogs' "fun, campy adventure" to Alex Bevilacqua's "the game really isn't fun".[^ref-13][^ref-18]
-
-For French gamers of a certain generation, Bargon Attack holds nostalgic significance. As one reviewer noted, "My youth as a French adventure gamer who couldn't speak English was strictly limited to a few games"—and Bargon Attack was one of the accessible titles for non-English speakers in an era dominated by American adventure games.[^ref-10] The game's adaptation from a computer magazine comic strip also gives it an unusual origin, highlighting the interconnected nature of computer culture and gaming in France during the early 1990s.[^ref-20]
+Old-Games.Ru made a Russian fan translation.[^ref-25] The comic's authors have a website with sketches by Rasheed and the words "Tremble, earthling, they are back!"[^ref-21]
 
 ## Downloads
 
 **Download / Preservation**
-- [Internet Archive – MS-DOS Version](https://archive.org/details/msdos_Bargon_Attack_1992)
+- [Internet Archive – DOS version](https://archive.org/details/msdos_Bargon_Attack_1992)
 - [My Abandonware](https://www.myabandonware.com/game/bargon-attack-1cb)
-- [Classic Reload – Browser Playable](https://classicreload.com/bargon-attack.html)
-
-**Technical Resources**
-- [ScummVM Wiki – Bargon Attack](https://wiki.scummvm.org/index.php?title=Bargon_Attack)
-- [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Bargon_Attack)
+- [Classic Reload – playable in the browser](https://classicreload.com/bargon-attack.html)
 
 ## See Also
 
@@ -249,31 +172,36 @@ For French gamers of a certain generation, Bargon Attack holds nostalgic signifi
 
 ## References
 
-[^ref-1]: [MobyGames – Bargon Attack](https://www.mobygames.com/game/13178/bargon-attack/) – developer info, platform details, interface innovations, FMV technology
-[^ref-2]: [Wikipedia – Bargon Attack](https://en.wikipedia.org/wiki/Bargon_Attack) – comic origins, review scores, critical assessments
-[^ref-3]: [Abandonware DOS – Bargon Attack](https://www.abandonwaredos.com/abandonware-game.php?abandonware=Bargon+Attack&gid=1738) – user rating
-[^ref-4]: [Classic Reload / Mr Bill's Adventure Land](https://classicreload.com/bargon-attack.html) – gameplay mechanics, structure, mini-games
-[^ref-5]: [Obligement – Génération 4 Review](http://obligement.free.fr/articles/bargonattack.php) – French review, Didier Latil quotes, contemporary reception
-[^ref-6]: [Hardcore Gaming 101 – Bargon Attack](http://www.hardcoregaming101.net/bargon-attack/) ([archived 2025-01-21](https://web.archive.org/web/20250121052629/http://www.hardcoregaming101.net/bargon-attack/)) – English translation quality, puzzle criticism, gameplay analysis
-[^ref-7]: [Atari Legend – Bargon Attack](https://www.atarilegend.com/games/bargon-attack) – development credits, designer info, composer credit
-[^ref-8]: [ScummVM Wiki – Bargon Attack](https://wiki.scummvm.org/index.php?title=Bargon_Attack) – engine info, compatibility, required files
-[^ref-9]: [Adventure Gamers – Bargon Attack](https://web.archive.org/web/20230322171548/https://adventuregamers.com/games/view/23886) – plot premise, game description
-[^ref-10]: [The Adventure Gamer – Introduction](https://advgamer.blogspot.com/2016/11/game-79-bargon-attack-introduction-1992.html) – French gaming context, audio issues, comic origins
-[^ref-11]: [The Adventure Gamer – Paris is Burning](https://advgamer.blogspot.com/2016/12/bargon-attack-paris-is-burning.html) – Paris locations, easter eggs, puzzle criticism
-[^ref-12]: [GameFAQs – jimfish Walkthrough](https://gamefaqs.gamespot.com/pc/576708-bargon-attack/faqs/78841/walkthrough) – in-game quotes, bugs, puzzle commentary
-[^ref-13]: [Home of the Underdogs – Bargon Attack (archived 2026-03-04)](https://web.archive.org/web/20260304100353/https://homeoftheunderdogs.net/game.php?id=98) – B-movie inspiration, user rating, critical assessment
-[^ref-14]: [MobyGames – Release Info](https://www.mobygames.com/game/bargon-attack/release-info) – regional releases, platforms, additional programming credits
-[^ref-15]: [Lemon Amiga – Bargon Attack](https://www.lemonamiga.com/games/details.php?id=1659) – Amiga specs, Amiga Joker review, user comments
-[^ref-16]: [GameFAQs – BBB Walkthrough](https://gamefaqs.gamespot.com/pc/576708-bargon-attack/faqs/6449) – version info, linear gameplay, Phase 9 bug
-[^ref-17]: [Mr. Bill's Adventureland – Review](https://web.archive.org/web/20140702072624/http://www.mrbillsadventureland.com/reviews/a-b/bargonattackR/bargonattackR.htm) – pixel hunting, technical specs, Wendy Mann review
-[^ref-18]: [Alex Bevilacqua Blog](https://alexbevi.com/blog/2024/08/06/bargon-attack/) – modern review, graphics praise, overall criticism
-[^ref-19]: [My Abandonware – Bargon Attack](https://www.myabandonware.com/game/bargon-attack-1cb) – user rating, download availability
-[^ref-20]: [Je Ne Suis – Amiga Review (archived 2025-01-26)](https://web.archive.org/web/20250126125852/http://www.jenesuis.net/tests/amiga/433-bargon-attack) – comic magazine origin, French dialogue, Amiga market
-[^ref-21]: [Official Bargon Attack Website](http://www.bargon-attack.com/) – Claude Marc statement, Roland Oskian credit, development origins
-[^ref-22]: [MobyGames – Specs](https://www.mobygames.com/game/13178/bargon-attack/specs/) – technical requirements, audio support, version differences
-[^ref-24]: [GameFAQs – Guides List](https://gamefaqs.gamespot.com/pc/576708-bargon-attack/faqs) – available walkthroughs, guide metadata
-[^ref-25]: [PCGamingWiki – Bargon Attack](https://www.pcgamingwiki.com/wiki/Bargon_Attack) – localizations, Russian fan translation, system requirements
+[^ref-1]: [MobyGames – Bargon Attack](https://www.mobygames.com/game/13178/bargon-attack/) – credits, platforms, locations, critics' average
+[^ref-5]: [Obligement – Bargon Attack](http://obligement.free.fr/articles/bargonattack.php) – reprint of Didier Latil's review in Génération 4, June 1992 (in French); the 6.5/10 there is not the magazine's score
+[^ref-6]: [Hardcore Gaming 101 – Bargon Attack (May 20, 2011)](http://www.hardcoregaming101.net/bargon-attack/) – Kurt Kalata
+[^ref-8]: [ScummVM Wiki – Bargon Attack](https://wiki.scummvm.org/index.php?title=Bargon_Attack) – engine, support, publisher
+[^ref-11]: [The Adventurers' Guild – Paris Is Burning](https://advgamer.blogspot.com/2016/12/bargon-attack-paris-is-burning.html) – in-game jokes
+[^ref-14]: [MobyGames – releases](https://www.mobygames.com/game/13178/bargon-attack/releases/) – countries
+[^ref-18]: [Alex Bevilacqua – Bargon Attack (August 6, 2024)](https://alexbevi.com/blog/2024/08/06/bargon-attack/) – 21%
+[^ref-21]: [Official Bargon Attack website](http://www.bargon-attack.com/) – Claude Marc (in French)
+[^ref-25]: [PCGamingWiki – Bargon Attack](https://www.pcgamingwiki.com/wiki/Bargon_Attack) – Russian fan translation
 [^ref-26]: [Sierra On-Line Form 10-K, fiscal year ended March 31, 1996 (SEC EDGAR, Wayback)](https://web.archive.org/web/20180416004925/https://www.sec.gov/Archives/edgar/data/724991/0000891020-96-000721.txt) – "On October 29, 1993, the Company acquired Coktel Vision S.A."
-[^ref-27]: [Gamekult – VU Games cède Coktel à Mindscape (archived 2018)](https://web.archive.org/web/20180722125622/https://www.gamekult.com/actualite/vu-games-cede-coktel-a-mindscape-44419.html) – Mindscape acquires Coktel and its Adibou licences from VU Games, 21 October 2005
-[^ref-28]: [Joystick no. 29 (July/August 1992), p. 270 – scan](http://download.abandonware.org/magazines/Joystick/joystick_numero029/page%20270.jpg) – Amiga re-test by Moulinex, 90%, "Déjà testé dans Joy n°17"
-[^ref-29]: [Tilt no. 104 (July 1992) – Internet Archive](https://archive.org/details/Tilt104) – PC test pp. 115-117, Amiga test p. 84, Coktel Vision advertisement p. 41
+[^ref-28]: [Joystick no. 29 (July–August 1992), p. 270](https://archive.org/details/joystick029/page/n269/mode/1up) – Amiga version, Moulinex, 90% (in French)
+[^ref-29]: [Tilt no. 104 (July 1992), pp. 115–117](https://archive.org/details/Tilt104/page/n114/mode/2up) – PC version, Jean-Loup Jovanovic, 16; credits (in French)
+[^ref-30]: [Joystick no. 27 (May 1992), pp. 230–231](https://archive.org/details/joystick027/page/n230/mode/1up) – PC version, Moulinex, 94% (in French)
+[^ref-31]: [Génération 4 no. 45 (June 1992), pp. 40–42](https://archive.org/details/generation4-magazine-045/page/n41/mode/1up) – PC version, 80% (in French)
+[^ref-32]: [Atari Magazine no. 36 (July–August 1992), p. 80](https://archive.org/details/atari-magazine-fr-s2-36/page/n113/mode/1up) – Léopold Braunstein, 95% (in French)
+[^ref-33]: [PC Joker 7/92](https://archive.org/details/pcjokerjuli1992images/page/n48/mode/1up) – C. Borgmeier, 78% (in German)
+[^ref-34]: [Micro News no. 25 (October 1989), p. 98](https://archive.org/details/micro-news-25/page/n97/mode/1up) – first page of the comic (in French)
+[^ref-35]: [Amiga Joker special issue 4, Adventures (November 1992), p. 34](https://archive.org/details/Amiga_Joker_Special_Issue_No_4_Adventures_1992-11_Joker_Verlag_DE/page/n33/mode/1up) – C. Borgmeier, 78% for all three versions (in German)
+[^ref-36]: [Power Play 11/92, p. 128](https://archive.org/details/powerplaymagazine-1992-11/page/n127/mode/1up) – Amiga version, 58% (in German)
+[^ref-37]: [The Adventurers' Guild – Final Rating](https://advgamer.blogspot.com/2017/01/bargon-attack-final-rating.html) – 35
+[^ref-38]: [The Adventurers' Guild – Gargoyle's Quest](https://advgamer.blogspot.com/2016/12/bargon-attack-gargoyles-quest.html) – Bargon, the crab and the return to Paris
+[^ref-39]: [The Adventurers' Guild – The Kessel Run](https://advgamer.blogspot.com/2016/12/bargon-attack-kessel-run.html) – under Paris; the statue's questions
+[^ref-40]: [The Adventurers' Guild – Won!](https://advgamer.blogspot.com/2017/01/bargon-attack-won.html) – the ending
+[^ref-41]: [The Games Machine no. 43 (Italy, June 1992), pp. 92–93](https://archive.org/details/the-games-machine-italia-43/page/n92/mode/1up) – PC version, 88% (in Italian)
+[^ref-42]: [ASM 7/92](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1992.07/page/n65/mode/1up) – Antje Hink, 9 out of 12 (in German)
+[^ref-43]: [Génération 4 no. 46 (1992), p. 120](https://archive.org/details/generation4-magazine-046/page/n127/mode/1up) – Amiga version, 79% (in French)
+[^ref-44]: [Tilt no. 104 (July 1992), p. 84](https://archive.org/details/Tilt104/page/n83/mode/1up) – Amiga version, Jean-Loup Jovanovic, 13 (in French)
+[^ref-45]: [Power Play 8/92, p. 104](https://archive.org/details/powerplaymagazine-1992-08/page/n103/mode/1up) – PC version, 59% (in German)
+[^ref-46]: [Micro News no. 25 (October 1989)](https://archive.org/details/micro-news-25/page/n7/mode/1up) – editorial introducing the comic (in French)
+[^ref-47]: [Micro News no. 50 (September 1991)](https://archive.org/details/micro-news-50/page/n2/mode/1up) – contents page, comic on p. 128 (in French)
+[^ref-48]: [Joystick no. 17 (June 1991)](https://archive.org/details/joystick017/page/n28/mode/1up) – announcement (in French)
+[^ref-49]: [Power Play 9/91](https://archive.org/details/powerplaymagazine-1991-09/page/n32/mode/1up) – preview (in German)
+[^ref-50]: [Tilt no. 104 (July 1992), p. 41](https://archive.org/details/Tilt104/page/n40/mode/1up) – Coktel Vision advertisement (in French)
