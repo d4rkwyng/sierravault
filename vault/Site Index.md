@@ -823,7 +823,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1995** — [[1995 - Trophy Bass|Trophy Bass]] — Last Updated: 2027-01-01
 - **1996** — [[1996 - Front Page Sports - Trophy Bass 2|Front Page Sports Trophy Bass 2]] — Last Updated: 2027-01-01
-- **1999** — [[1999 - Field & Stream - Trophy Bass 3D|Field & Stream Trophy Bass 3D]] — Last Updated: 2026-12-21
+- **1999** — [[1999 - Field & Stream - Trophy Bass 3D|Field & Stream Trophy Bass 3D]] — Last Updated: 2027-01-02
 - **2000** — [[2000 - Field & Stream - Trophy Bass 4|Field & Stream: Trophy Bass 4]] — Last Updated: 2026-12-25
 
 ## Ultima
