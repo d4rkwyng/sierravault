@@ -72,7 +72,7 @@ He is the only person credited with the game's design.[^ref-21] He shared the de
 | 2000 | [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition\|3-D Ultra Radio Control Racers Deluxe: Traxxas Edition]] | Game design, one of three[^ref-27] |
 | 2001 | [[2001 - The Incredible Machine - Even More Contraptions\|The Incredible Machine: Even More Contraptions]] | Contraption design[^ref-3] |
 
-[[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]] is a Windows and Macintosh version of The Incredible Machine 2, and its credits name him again.[^ref-4][^ref-19] He is also credited on [[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball: Power!]], a set of the first two pinball games.[^ref-3]
+[[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]] is a Windows and Macintosh version of The Incredible Machine 2, and its credits name him again.[^ref-4][^ref-19] He is also credited on [[1999 - 3-D Ultra Pinball - Power|3-D Ultra Pinball: Power!]], a set of the earlier pinball games.[^ref-3]
 
 ### Other Credits (2009)
 
