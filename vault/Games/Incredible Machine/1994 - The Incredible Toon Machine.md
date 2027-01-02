@@ -10,14 +10,14 @@ series: The Incredible Machine
 engine: Physics simulation engine
 protagonist: Sid E. Mouse / Al E. Cat
 sierra_lineage: Core Sierra
-last_updated: '2026-12-24'
+last_updated: '2027-01-02'
 composer: [Christopher Stevens, Kenneth Rogers, Timothy Steven Clarke, Jan Paul Moorhead, Brian Hahn]
 description: "The Incredible Toon Machine is a 1994 Rube Goldberg-style puzzle game for Windows and Macintosh, published by Sierra On-Line and developed by Jeff Tunnell Productions and Presage Software as an update of Sid & Al's Incredible Toons."
 tags: [1990s, puzzle, sierra, the-incredible-machine]
 ---
 # The Incredible Toon Machine
 
-<small style="color: gray">Last updated: December 24, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -141,9 +141,9 @@ IMDb credits Rob Paulsen as the voice of Sid.[^ref-34] TV Tropes' page for Sid &
 
 ### Technical Achievements
 
-The game's physics simulator engine allowed for complex chain-reaction puzzles with multiple possible solutions.[^ref-11] The Windows CD version introduced animated cut scenes and CD music tracks.[^ref-13] The soundtrack rip's track titles include four classical pieces: "Tocatta en Fugue", "Blue Danube", "The Can Can" and "Barber of Seville".[^ref-29]
+The game's physics simulator engine allowed for complex chain-reaction puzzles with multiple possible solutions.[^ref-11] The Windows CD version introduced animated cut scenes and CD music tracks.[^ref-13] The soundtrack's track titles include four classical pieces: "Tocatta en Fugue", "Blue Danube", "The Can Can" and "Barber of Seville".[^ref-29]
 
-The KHInsider soundtrack rip lists 21 tracks totalling 45 minutes and 55 seconds.[^ref-29] The cartoon animations were noted for their entertainment value, with MobyGames observing that "the Toons adds a whole range of in-puzzle animations that increase the entertainment value of this release."[^ref-1]
+The cartoon animations were noted for their entertainment value, with MobyGames observing that "the Toons adds a whole range of in-puzzle animations that increase the entertainment value of this release."[^ref-1]
 
 ### Version History
 
@@ -265,7 +265,7 @@ The original games remain available through abandonware preservation sites and g
 [^ref-23]: [MobyGames – The Incredible Machine](https://www.mobygames.com/game/2473/the-incredible-machine/) – series objective: Rube Goldberg-type contraptions built from a provided set of parts
 [^ref-24]: [IGN Cheats – The Incredible Toon Machine](https://www.ign.com/wikis/pc-cheats/The_Incredible_Toon_Machine_Cheats) – "WIND" password for secret puzzles
 [^ref-28]: [Sierra Fandom Wiki – Dynamix](https://sierra.fandom.com/wiki/Dynamix) – "Jeff Tunnell had left Dynamix in 1991 ... to start his own company Jeff Tunnell Productions"
-[^ref-29]: [KHInsider – The Incredible Toon Machine Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/the-incredible-toon-machine) – 21 tracks, 45:55 duration, 70MB size; track titles "Tocatta en Fugue", "Blue Danube", "The Can Can", "Barber of Seville"
+[^ref-29]: The Incredible Toon Machine soundtrack, fan recording, KHInsider – track titles "Tocatta en Fugue", "Blue Danube", "The Can Can", "Barber of Seville"
 [^ref-30]: [Internet Archive – Original Documentation](https://archive.org/details/incredibletoonma00sier) – system requirements, technical specifications
 [^ref-31]: [PCGamingWiki – The Incredible Toon Machine](https://www.pcgamingwiki.com/wiki/The_Incredible_Toon_Machine) – system requirements, platform versions
 [^ref-32]: [Sierra Help Pages – New Installers](https://sierrahelp.com/Patches-Updates/NewSierraInstallers.html) – 16-bit compatibility issues, installer information

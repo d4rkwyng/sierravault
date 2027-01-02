@@ -10,7 +10,7 @@ series: A-10 Tank Killer
 engine: 3Space
 protagonist: Jack Haggart
 sierra_lineage: Core Sierra
-last_updated: '2026-12-31'
+last_updated: '2027-01-02'
 description: '**Silent Thunder: A-10 Tank Killer II** is a flight simulation video
   game developed by Dynamix and published by Sierra On-Line in 1996 for Windows
   95 and Windows 3.1, the sequel to 1989''s A-10 Tank Killer.'
@@ -18,7 +18,7 @@ tags: [1990s, a-10-tank-killer, sierra, simulation]
 ---
 # Silent Thunder: A-10 Tank Killer II
 
-<small style="color: gray">Last updated: December 31, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -183,7 +183,7 @@ The Sierra Help Pages offer a replacement installer for owners of the CD that wo
 [^ref-10]: [Silent Thunder 1.01 patch (Internet Archive)](https://archive.org/details/SILENT_201604) – patch readme
 [^ref-14]: [Wikipedia](https://en.wikipedia.org/wiki/Silent_Thunder:_A-10_Tank_Killer_II) – Review score compilation; release listed as March 1996
 [^ref-15]: [MobyGames Reviews](https://www.mobygames.com/game/632/silent-thunder-a-10-tank-killer-ii/reviews/) – Critic average 72% (13 ratings); player average 4.1/5
-[^ref-20]: [KHInsider](https://downloads.khinsider.com/game-soundtracks/album/silent-thunder) – Soundtrack details
+[^ref-20]: Silent Thunder soundtrack, fan recording, KHInsider – number of tracks and length
 [^ref-24]: [MobyGames – Action Pack releases](https://www.mobygames.com/game/41881/action-pack-earthsiege-2-silent-thunder/releases/) – April 30, 1997, Germany
 [^ref-25]: [MobyGames Credits (Windows)](https://www.mobygames.com/game/632/silent-thunder-a-10-tank-killer-ii/credits/windows/) – Full 55-person credits list; credit overlap with Aces of the Deep (21 people)
 [^ref-26]: [Computer Gaming World #143, June 1996, pp. 154–156 (Internet Archive)](https://archive.org/details/Computer_Gaming_World_Issue_143) – Scott A. May, "Silent Thud"; two stars; requirements, price, planned patch

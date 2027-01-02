@@ -10,7 +10,7 @@ series: Lords of the Realm
 engine: Unknown
 protagonist: Medieval Lord (player-named)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-21'
+last_updated: '2027-01-02'
 description: 'Lords of the Realm II: Siege Pack is the official expansion pack to
   Lords of the Realm II, developed by Impressions Games and released in June 1997
   by Sierra On-Line, adding a Skirmish mode, new castles and battle maps, Internet
@@ -19,7 +19,7 @@ tags: [1990s, lords-of-the-realm, sierra, strategy]
 ---
 # Lords of the Realm II: Siege Pack
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -97,7 +97,7 @@ Home of the Underdogs reviewed the pack favourably, calling it "An excellent exp
 
 Lords of the Realm II, released in November 1996, was described by Sierra as its best-selling strategy game ever, and the Siege Pack was created by Impressions as an add-on for its owners[^ref-20]. Sierra sold it on CD-ROM for Windows 95 at a street price of $29.95[^ref-20].
 
-MobyGames credits David Lester, Chris Beatrice, Simon Bradbury and Eric Ouellette as game designers, with Eric Ouellette as producer, Simon Bradbury on programming and Chris Beatrice as creative director[^ref-22]. Music and sound effects are credited to Edward Saltzman and Keith Zizza[^ref-22]. A rip of the soundtrack on KHInsider runs to 65 files totalling 52 minutes and 5 seconds[^ref-16].
+MobyGames credits David Lester, Chris Beatrice, Simon Bradbury and Eric Ouellette as game designers, with Eric Ouellette as producer, Simon Bradbury on programming and Chris Beatrice as creative director[^ref-22]. Music and sound effects are credited to Edward Saltzman and Keith Zizza[^ref-22].
 
 A fan-made Windows XP/Vista installer covering Lords of the Realm II and the Siege Pack scales the game to the full screen using Direct3D bilinear interpolation[^ref-17].
 
@@ -134,7 +134,6 @@ The Siege Pack remains available today as part of digital re-releases: the Steam
 [^ref-9]: [GameFAQs - Lords of the Realm II: Siege Pack](https://gamefaqs.gamespot.com/pc/961708-lords-of-the-realm-ii-siege-pack) – game description
 [^ref-12]: [GameFAQs - Lords of the Realm II: Siege Pack Cheats](https://gamefaqs.gamespot.com/pc/961708-lords-of-the-realm-ii-siege-pack/cheats) – integer rollover glitch
 [^ref-13]: [Home of the Underdogs - Lords of the Realm II: Siege Pack](https://www.homeoftheunderdogs.net/game.php?id=4600) – review, feature list, map editor limits, user rating
-[^ref-16]: [KH Insider - Lords of the Realm II: Siege Pack Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/lords-of-the-realm-ii-siege-pack-1997-pc) – soundtrack file count and running time
 [^ref-17]: [Sierra Chest - Lords of the Realm II: Siege Pack Tech Support](https://sierrachest.com/index.php?a=games&id=163&title=lords-of-the-realm-2-siege-pack&fld=tech) – original requirements, engine listing, XP/Vista installer
 [^ref-20]: [Sierra On-Line - Sierra Announces Release of Lords of the Realm II Siege Pack (Wayback Machine)](https://web.archive.org/web/19980214050816/http://sierra.com/info/press/0060.html) – features, David Lester quote, price, requirements
 [^ref-21]: [GameSpot News - Lords of the Realm II Enhanced (Wayback Machine)](https://web.archive.org/web/19990209055722/http://headline.gamespot.com/news/97_06/10_lord/index.html) – release news posted June 10, 1997

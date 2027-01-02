@@ -10,7 +10,7 @@ series: Dr. Brain
 engine: SCI1
 protagonist: Unnamed Player Character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2027-01-02'
 description: Castle of Dr. Brain is a 1991 educational puzzle game designed by Corey
   Cole and published by Sierra On-Line, the first Dr. Brain game and the best-selling
   title of Sierra's Discovery Series.
@@ -18,7 +18,7 @@ tags: [1990s, coles, dr-brain, educational, sci, sierra]
 ---
 # Castle of Dr. Brain
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -271,7 +271,6 @@ Cole has said that Dr. Cranium, the mad scientist of Quest for Glory IV: Shadows
 
 **Soundtracks**
 - [Xeen Music – MT-32 Original Soundtrack](https://xeenmusic.bandcamp.com/album/castle-of-dr-brain-original-soundtrack-mt-32)
-- [KHInsider – DOS Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/castle-of-dr.-brain-dos)
 
 ## See Also
 

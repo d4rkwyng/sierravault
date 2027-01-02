@@ -10,14 +10,14 @@ series: Gobliiins
 engine: Gob
 protagonist: Blount
 sierra_lineage: Sierra Label (Coktel)
-last_updated: '2026-12-09'
+last_updated: '2027-01-02'
 composer: [Charles Callet]
 description: "Goblins Quest 3 is the third installment in Coktel Vision's Gobliiins puzzle-adventure series, released in 1993 for MS-DOS, Amiga and Macintosh and published in the United States by Sierra On-Line in 1994."
 tags: [1990s, coktel, gobliiins, puzzle, sierra]
 ---
 # Goblins Quest 3
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -181,7 +181,6 @@ The Gobliiins series has inspired continued development. Pierre Gilhodes himself
 - **Game Manual:** Included with original release, containing story background and control instructions[^ref-33]
 - **Universal Hint System:** UHS offered hints for Goblins 3, providing progressive clue reveals to avoid spoilers[^ref-25]
 - **Various Walkthrough Guides:** Multiple fan-created walkthroughs are available on GameFAQs and dedicated gaming sites[^ref-14][^ref-15][^ref-28]
-- **Soundtrack:** A rip of the PC game's music is hosted on KHInsider[^ref-30]
 
 ### Critical Perspective
 
@@ -238,7 +237,6 @@ Retrospective reviews have been warm. Adventure Classic Gaming called it "a grea
 [^ref-27]: [Wayback Machine – MobyGames Goblins Quest 3 (2008)](https://web.archive.org/web/20080227152555/http://www.mobygames.com/game/goblins-quest-3) – historical review scores, goblinish speech details
 [^ref-28]: [GameFAQs Walkthrough by Gameesh](https://gamefaqs.gamespot.com/pc/564709-goblins-quest-3/faqs/69053) – personal retrospective, version history
 [^ref-29]: [Lutris – Goblins Quest 3](https://lutris.net/games/goblins-quest-3/) – plot summary, platform information
-[^ref-30]: [Downloads.KHInsider – Goblins 3 Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/goblins-3-pc-game-rip) – soundtrack track listing
 [^ref-31]: [ScummVM – NEWS.md](https://github.com/scummvm/scummvm/blob/master/NEWS.md) – "Tic-tac-toe edition" (2007-06-20): "Added support for Goblins 3"
 [^ref-32]: [Steam – GOBLiiNS6](https://store.steampowered.com/app/4293620/GOBLiiNS6/) – release date Feb 13, 2026; developer Pierre Gilhodes
 [^ref-33]: [Sierra Chest – Goblins 3 Walkthrough](https://sierrachest.com/index.php?a=games&id=146&title=goblins-3&fld=walkthrough) – manual text: five jokers, werewolf personality, "double personality" / champion of Xina and Bodd

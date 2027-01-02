@@ -10,7 +10,7 @@ series: Standalone
 engine: Proprietary (DOS)
 protagonist: Player-created Knight
 sierra_lineage: Sierra Published
-last_updated: '2027-01-01'
+last_updated: '2027-01-02'
 composer: [David Milner]
 description: 'Conqueror: A.D. 1086 is an ambitious hybrid strategy, role-playing,
   and action game released in 1995, developed by Software Sorcery and published by
@@ -19,7 +19,7 @@ tags: [1990s, rpg, sierra, standalone, strategy]
 ---
 # Conqueror: A.D. 1086
 
-<small style="color: gray">Last updated: January 1, 2027</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -148,7 +148,7 @@ The German manual uses shorter forms of some names: Jim O'Keene, Mac MacGibbon a
 
 The game uses SVGA graphics, and the tactical map can be run at resolutions up to 1024 x 768[^ref-26]; *Computer Gaming World* likewise noted "SVGA modes up to 1024 x 768" for the field battles[^ref-23]. Cut scenes are pre-rendered, with Smacker Video Technology used for video playback[^ref-7][^ref-26]. The landscape changes with the seasons, from green summer through autumn to winter[^ref-3].
 
-*Computer Gaming World* found the music, especially the portions played from CD, "often poignant"[^ref-23]. A five-file rip of the soundtrack is catalogued on KHInsider[^ref-22].
+*Computer Gaming World* found the music, especially the portions played from CD, "often poignant"[^ref-23].
 
 ### Technical Specifications
 
@@ -259,7 +259,6 @@ A fan-written guide was on GameFAQs by 2015 (version 2.00, updated 29 April 2015
 [^ref-16]: [MobyGames – Covers/Releases](https://www.mobygames.com/game/4658/conqueror-ad-1086/covers/) – regional releases, packaging formats
 [^ref-18]: [IMDB – Conqueror: A.D. 1086](https://www.imdb.com/title/tt0427090/) – voice cast listing
 [^ref-20]: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/details/85600-conqueror-ad-1086) – ESRB rating, gameplay description, genre
-[^ref-22]: [KHInsider – Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/conqueror-ad-1086-msdos-gamerip-1995) – soundtrack gamerip, file count
 [^ref-23]: [Computer Gaming World #139 (February 1996) – "The Road To Camelot" by Peter Olafson](https://archive.org/details/Computer_Gaming_World_Issue_139) – review, price, system requirements, designer credit, verdict
 [^ref-24]: [Computer Gaming World #127 (February 1995) – Sneak Preview: Conqueror: AD 1086](https://archive.org/details/Computer_Gaming_World_Issue_127) – preview of "Time-Warner's new strategy game", Defender of the Crown comparison
 [^ref-25]: [Computer Game Review (February 1996) – Conqueror A.D. 1086 (Wayback Machine)](https://web.archive.org/web/19961221184224/http://www.nuke.com/cgr/reviews/9602/conquer/conquer.htm) – editors' verdict, developer, requirements, street price

@@ -10,14 +10,14 @@ series: Half-Life
 engine: Source
 protagonist: Gordon Freeman
 sierra_lineage: Sierra Published
-last_updated: '2026-12-26'
+last_updated: '2027-01-02'
 composer: [Kelly Bailey]
 description: "Half-Life 2 is a first-person shooter developed and published by Valve Corporation, released on November 16, 2004 for Windows PC, in which physicist Gordon Freeman fights the Combine occupation of Earth."
 tags: [2000s, half-life, shooter, sierra]
 ---
 # Half-Life 2
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -422,7 +422,7 @@ The game's unresolved narrative has become part of gaming culture. After canceli
 [^ref-46]: [Polygon – Minerva: Metastasis is the best Half-Life game Valve never made](https://www.polygon.com/what-to-play/482810/minerva-metastasis-half-life-2-mod) – mod praise, Adam Foster hired by Valve
 [^ref-47]: [TechSpot – Half-Life 2 VR Mod adds Episode One support](https://www.techspot.com/news/97985-well-regarded-half-life-2-vr-mod-adds.html) – "full room-scale VR gameplay to the seminal 2004 shooter"
 [^ref-48]: [Amazon – Source SDK Game Development Essentials](https://www.amazon.com/Source-SDK-Game-Development-Essentials/dp/184969592X) – modding guide
-[^ref-49]: [KHInsider – Half-Life 2 Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/half-life-2-official-soundtrack) – track listings
+[^ref-49]: [Steam – Half-Life 2 Soundtrack](https://store.steampowered.com/app/323140/HalfLife_2_Soundtrack/) – Valve's official album, track listing
 [^ref-50]: [Half-Life Wiki – Soundtrack](https://half-life.fandom.com/wiki/Half-Life_2_soundtrack) – soundtrack release details
 [^ref-51]: [ModDB – Missing Information](https://www.moddb.com/mods/missing-information) – "for our own admiration and interest in the old content"
 [^ref-52]: [Combine OverWiki – Seven Hour War](https://combineoverwiki.net/wiki/Seven_Hour_War) – "defeating all of its armed forces in only seven hours"

@@ -10,14 +10,14 @@ series: NASCAR Racing
 engine: Papy3D
 protagonist: Player-created driver
 sierra_lineage: Core Sierra
-last_updated: '2026-12-30'
+last_updated: '2027-01-02'
 description: NASCAR Racing 2003 Season (commonly abbreviated as NR2003) is a stock
   car racing simulator developed by Papyrus Design Group and published by Sierra.
 tags: [2000s, nascar-racing, racing, sierra]
 ---
 # NASCAR Racing 2003 Season
 
-<small style="color: gray">Last updated: December 30, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -264,7 +264,6 @@ Original physical copies remain collectible, and PriceCharting estimated about $
 
 **Download / Preservation**
 - [Internet Archive – Game Manual](https://archive.org/details/nascar-racing-2003-season-manual)
-- [MyAbandonware](https://www.myabandonware.com/game/nascar-racing-2003-season-cox)
 
 **Community Resources**
 - [NR2K3 Weebly](https://nr2k3.weebly.com/) – Mods, tracks, and car sets
@@ -306,7 +305,7 @@ Original physical copies remain collectible, and PriceCharting estimated about $
 [^ref-19]: [Wayback Machine – Metacritic Archive](https://web.archive.org/web/20230918041746/https://www.metacritic.com/game/nascar-racing-2003-season/) – archived reviews
 [^ref-20]: [Daily Downforce – Complete History of NASCAR Gaming](https://dailydownforce.com/a-complete-history-of-nascar-gaming/) – legacy assessment, modding community
 [^ref-21]: [Speedrun.com – NR2003](https://www.speedrun.com/nr2003) – speedrun statistics, categories
-[^ref-22]: [MyAbandonware – NASCAR Racing 2003 Season](https://www.myabandonware.com/game/nascar-racing-2003-season-cox) – user rating, download info
+[^ref-22]: MyAbandonware – NASCAR Racing 2003 Season – user rating
 [^ref-24]: [Wayback Machine – IGN Ship Announcement](https://web.archive.org/web/20230204235336/https://www.ign.com/articles/2003/02/11/nascar-racing-season-2003-ships) – publisher quotes, release announcement
 [^ref-25]: [WorthPlaying – Q&A with Producer](https://worthplaying.com/article/2002/12/5/interviews/7216-qa-with-nascar-racing-2003-season-producer/) – Steve Myers quotes, development details
 [^ref-26]: [MacTech – NASCAR Racing 2003 Coming to Mac](https://www.mactech.com/2003/04/02/nascar-racing-2003-coming-to-the-mac/) – Aspyr announcement, Mac port details

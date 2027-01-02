@@ -11,7 +11,7 @@ series: King's Quest
 engine: SCI1
 protagonist: King Graham
 sierra_lineage: Core Sierra
-last_updated: '2027-01-01'
+last_updated: '2027-01-02'
 description: 'King''s Quest V: Absence Makes the Heart Go Yonder! (1990) was the
   first King''s Quest with an icon-based, point-and-click interface and the first King''s Quest in 256-color
   VGA, later reissued as a fully voiced CD-ROM "talkie."'
@@ -19,7 +19,7 @@ tags: [1990s, adventure, king-s-quest, roberta-williams, sci, sierra]
 ---
 # King's Quest V: Absence Makes the Heart Go Yonder!
 
-<small style="color: gray">Last updated: January 1, 2027</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -122,7 +122,7 @@ The game was built on the new SCI1 interpreter.[^ref-1] [[Corey Cole]], credited
 
 King's Quest V brought 256-color VGA graphics at 320x200 to the series via the new SCI1 interpreter.[^ref-1] The Digital Antiquarian calls it "the most dramatic single visual leap forward" Sierra had made.[^ref-15] The CD-ROM version shipped in August 1991 (some sources give 1992),[^ref-15][^ref-10] and added full voice acting;[^ref-15] Ken Williams coined the term "talkies" for such CD re-releases.[^ref-15]
 
-The game's audio system supported multiple sound cards including Game Blaster, Ad Lib, Sound Blaster, and Roland MT-32.[^ref-10] The soundtrack was MIDI-based, composed by Mark Seibert and Ken Allen, and KHInsider's rip of the soundtrack runs to 42 tracks.[^ref-18] Beyond the voices, the CD version added music and sound effects not found in the floppy disk versions.[^ref-6]
+The game's audio system supported multiple sound cards including Game Blaster, Ad Lib, Sound Blaster, and Roland MT-32.[^ref-10] The soundtrack was MIDI-based, composed by Mark Seibert and Ken Allen.[^ref-18] Xeen Music released a licensed recording of it, made on a Roland MT-32, in 2020.[^ref-18] Beyond the voices, the CD version added music and sound effects not found in the floppy disk versions.[^ref-6]
 
 ### Technical Specifications
 
@@ -297,7 +297,7 @@ On the other hand, the game also exemplifies design philosophies that would even
 [^ref-10]: [DOS Days – King's Quest V](https://www.dosdays.co.uk/topics/Games/game_kq5.php) – technical specifications, installation details
 [^ref-15]: [The Digital Antiquarian – Sierra at the Cusp of the Multimedia Age](https://www.filfre.net/2018/01/sierra-at-the-cusp-of-the-multimedia-age/) – sales data, development methodology, marketing
 [^ref-17]: [Choicest Games – King's Quest V Review](https://www.choicestgames.com/2021/09/kings-quest-v-review.html) – modern review, technical achievements
-[^ref-18]: [KHInsider – King's Quest V Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/king-s-quest-5-soundtrack) – track listing, location themes
+[^ref-18]: [Xeen Music – King's Quest V Soundtrack (MT-32)](https://xeenmusic.bandcamp.com/album/kings-quest-v-absence-makes-the-heart-go-yonder-soundtrack-mt-32) – licensed by Activision Blizzard; composers, track titles by location
 [^ref-19]: [GameFAQs – NES Walkthrough](https://gamefaqs.gamespot.com/nes/587388-kings-quest-v/faqs/46976) – point system, NES version differences
 [^ref-22]: [Adventure Gamers – King's Quest V Game Page](https://web.archive.org/web/20230814193134/https://adventuregamers.com/games/view/16044) – rating, system requirements, review
 [^ref-23]: [GameCola – King's Quest V Review](https://gamecola.net/2013/11/kings-quest-v-absence-makes-the-heart-go-yonder-pc/) – modern critique, voice acting comments

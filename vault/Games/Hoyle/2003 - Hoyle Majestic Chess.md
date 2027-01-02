@@ -12,7 +12,7 @@ series: Hoyle
 engine: WChess 2000
 protagonist: The King
 sierra_lineage: Core Sierra
-last_updated: '2026-12-23'
+last_updated: '2027-01-02'
 composer: [Clockwork Productions]
 description: Hoyle Majestic Chess is a chess video game developed by Fluent Entertainment,
   Inc. and published by Sierra Entertainment in North America in 2003. Its Chess
@@ -21,7 +21,7 @@ tags: [2000s, hoyle, sierra]
 ---
 # Hoyle Majestic Chess
 
-<small style="color: gray">Last updated: December 23, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -232,9 +232,6 @@ Contemporary critics framed the game as a teaching tool rather than a serious an
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/hoyle-majestic-chess-dk5)
 
-**Soundtrack**
-- [KHInsider](https://downloads.khinsider.com/game-soundtracks/album/hoyle-majestic-chess-2003)
-
 **Community Requests**
 - [GOG.com Dreamlist](https://www.gog.com/dreamlist/game/hoyle-majestic-chess-2003) - Ongoing requests for digital re-release
 
@@ -305,7 +302,7 @@ Contemporary critics framed the game as a teaching tool rather than a serious an
 [^ref-9]: [GOG.com Dreamlist – Hoyle Majestic Chess](https://www.gog.com/dreamlist/game/hoyle-majestic-chess-2003) – publishers, user quotes, compatibility issues
 [^ref-12]: [MobyGames – Bill Forster Credits](https://www.mobygames.com/person/101460/bill-forster/credits/) – online design and programming credits
 [^ref-13]: [IMDB – Hoyle Majestic Chess](https://www.imdb.com/title/tt9782314/) – director, writers, production company, release date
-[^ref-14]: [KHInsider – Hoyle Majestic Chess Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/hoyle-majestic-chess-2003) – soundtrack track listing, durations
+[^ref-14]: Hoyle Majestic Chess soundtrack, fan recording, KHInsider – soundtrack track listing, durations
 [^ref-15]: [BelongPlay.ru – Strange Chess Games](https://belongplay.ru/the-strangest-chess-games/) – inclusion in chess games compilation
 [^ref-17]: [Metacritic – Chessaria](https://www.metacritic.com/game/chessaria-the-tactical-adventure/) – user review comparing Chessaria to Hoyle Majestic Chess
 [^ref-21]: [IGN – Hoyle Majestic Chess review (Steve Butts, September 8, 2003, archived)](https://web.archive.org/web/20090414124026/http://pc.ign.com/articles/437/437259p1.html) – 8.5/10, Adventure Mode, Heroes of Might and Magic comparison

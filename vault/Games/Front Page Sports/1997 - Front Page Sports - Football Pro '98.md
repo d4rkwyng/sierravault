@@ -11,7 +11,7 @@ series: Front Page Sports
 engine: Unnamed 3D engine (unchanged from previous edition)
 protagonist: Team Manager/Coach (player-controlled)
 sierra_lineage: Core Sierra
-last_updated: '2026-12-03'
+last_updated: '2027-01-02'
 description: 'Front Page Sports: Football Pro ''98 is a comprehensive American football
   simulation game from Synergistic Software and Sierra On-Line, played as commissioner,
   general manager, coach or player.'
@@ -19,7 +19,7 @@ tags: [1990s, front-page-sports, sierra]
 ---
 # Front Page Sports Football Pro 98
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -128,7 +128,7 @@ MobyGames lists 108 people (107 professional roles, 1 thanks) in the game's cred
 - **Original Concept:** Patrick Cook
 - **Additional Design:** D'Andre Pritchett, Will Furrer, Jim Edmunds, Mark Madland[^ref-2]
 
-The box notes that "Every NFL team's playbook is designed by the NFL's Will Furrer"[^ref-6]. Play-by-play commentary was provided by CBS Radio's Howard David[^ref-6][^ref-2]. MobyGames credits sound effects to Craig Utterback and Christopher Barker and lists no composer[^ref-2]; KHInsider catalogues a five-file game rip of the soundtrack, credited to Synergistic Software, without naming a composer[^ref-21].
+The box notes that "Every NFL team's playbook is designed by the NFL's Will Furrer"[^ref-6]. Play-by-play commentary was provided by CBS Radio's Howard David[^ref-6][^ref-2]. MobyGames credits sound effects to Craig Utterback and Christopher Barker and lists no composer[^ref-2].
 
 ### Technical Issues
 
@@ -212,7 +212,6 @@ These community efforts:
 [^ref-15]: [GMGames](https://gmgames.org/front-page-sports-football-fb-pro-98/) - Enthusiast community rating
 [^ref-16]: [Web Archive - GameSpot Review (1998)](https://web.archive.org/web/19980121164911/http://www.gamespot.com/sports/fpsfbp98/review.html) - Patches, interface, joystick, camera angles, Marino/Sanders comment
 [^ref-18]: [GOG Community](https://www.gog.com/dreamlist/game/front-page-sports-football-pro-98-1997) - Fan memories
-[^ref-21]: [KHInsider](https://downloads.khinsider.com/game-soundtracks/album/front-page-sports-football-pro-98-windows-gamerip-1997) - Soundtrack game rip, developer credit
 [^ref-22]: [Sierra Help - FPS Series Updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/FPSSeriesUpdates.html) - Official Football 98 updates, v1.08
 [^ref-23]: [GMGames Forums](https://web.archive.org/web/20260131055418/https://forums.gmgames.org/files/file/60-fb-pro-98-essential-mod-fix-stats-vpnfl99/) - VPNFL99 mod description
 [^ref-26]: [Steam Community](https://steamcommunity.com/app/316700) - User post on the Front Page Sports Football (2014) hub recalling FPS Football 98

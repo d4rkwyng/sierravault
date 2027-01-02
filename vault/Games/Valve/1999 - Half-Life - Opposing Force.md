@@ -10,7 +10,7 @@ series: Half-Life
 engine: GoldSrc
 protagonist: Corporal Adrian Shephard
 sierra_lineage: Sierra Published
-last_updated: '2026-12-09'
+last_updated: '2027-01-02'
 composer: [Chris Jensen]
 description: 'Half-Life: Opposing Force is the first official expansion pack for Valve''s
   acclaimed 1998 first-person shooter Half-Life, developed by Gearbox Software and
@@ -19,7 +19,7 @@ tags: [1990s, half-life, shooter, sierra]
 ---
 # Half-Life: Opposing Force
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -187,7 +187,7 @@ Gearbox brought in talent from across the video games industry to bolster the de
 
 Gearbox utilized Valve's GoldSrc engine without major modifications, but implemented several new features[^ref-25]. "We managed to use the engine hooks already in place to create our new special effects like the Night Vision Goggles, and the Shock Roach weapon effect. The new effects really look great and don't break a thing the end users have worked so hard on," Pitchford explained[^ref-25].
 
-The music was composed by Chris Jensen using analog equipment, including "an old analog 4-track recorder"[^ref-28]. Jensen's atmospheric soundtrack differs significantly from Kelly Bailey's work on the original Half-Life; one KHInsider commenter praised its "great bass, and creeeepy synths" in 2023[^ref-29]. Interestingly, the soundtrack was later reused for Half-Life: Blue Shift[^ref-28].
+The music was composed by Chris Jensen using analog equipment, including "an old analog 4-track recorder"[^ref-28]. Jensen's atmospheric soundtrack differs significantly from Kelly Bailey's work on the original Half-Life. Interestingly, the soundtrack was later reused for Half-Life: Blue Shift[^ref-28].
 
 The game introduced more than 20 new characters and monsters[^ref-25], including the entire Race X alien faction. Technical optimizations were made throughout development—notably, the female ninja assassins were reduced from over 1,000 polygons to improve performance[^ref-10].
 
@@ -349,7 +349,6 @@ For Gearbox Software, Opposing Force was the start of a long run of work with Va
 [^ref-26]: [IGN – Levelord Announcement (Archive.org)](https://web.archive.org/web/20081229210603/http://uk.pc.ign.com/articles/068/068460p1.html) – Richard Gray joining team
 [^ref-27]: [Manual Machine – User Manual](https://manualmachine.com/gamespc/halflifeopposingforce/1119490-user-manual/) – retail system requirements, Murphy's Laws
 [^ref-28]: [Combine OverWiki – Soundtrack](https://combineoverwiki.net/wiki/Half-Life:_Opposing_Force_soundtrack) – Chris Jensen, analog equipment, cut tracks, Steam music issues
-[^ref-29]: [KHInsider Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/half-life-opposing-force-gamerip-1999) – track listing, user comments
 [^ref-30]: [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Half-Life:_Opposing_Force) – technical specs, API support, known issues, version history
 [^ref-31]: [Speed Demos Archive](https://speeddemosarchive.com/HalfLifeOpposingForce.html) – version differences, speedrunning
 [^ref-32]: [EEggs.com – Easter Eggs](https://eeggs.com/tree/764.html) – hidden secrets collection

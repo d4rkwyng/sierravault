@@ -10,14 +10,14 @@ series: Hoyle
 engine: Unknown
 protagonist: ''
 sierra_lineage: Core Sierra
-last_updated: '2026-12-09'
+last_updated: '2027-01-02'
 description: Hoyle Puzzle Games 2004 is a collection of 17 puzzle and arcade games, including two new games, Rays and Word Searches, released by Sierra Entertainment on September 2, 2003 for Windows.
 aliases: ["games/hoyle/2004-hoyle-puzzle-games"]
 tags: [2000s, hoyle, puzzle, sierra]
 ---
 # Hoyle Puzzle Games 2004
 
-<small style="color: gray">Last updated: December 9, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -79,7 +79,7 @@ All the games can be played alone, and several, including Hangman, Maze Racer an
 
 The **Facemaker Tool** lets players create characters "from hundreds of features"[^ref-6][^ref-8]. A GameSpot user reviewer noted options for the music and difficulty level, and the ability to print some puzzles, but found fewer choices than in Hoyle's card and table games[^ref-7].
 
-Sierra Chest lists 32 songs that can be taken straight from the CD as WAV or MP3 files, including an intro, a Puzzle Games theme and themes for Placer Racer, Time Breaker, Anagrams and Maze Raider, and calls them "a whole set of new songs for a Hoyle game"[^ref-35]. The partial game rip on KHInsider has five tracks totalling 4 minutes 18 seconds[^ref-9].
+Sierra Chest lists 32 songs that can be taken straight from the CD as WAV or MP3 files, including an intro, a Puzzle Games theme and themes for Placer Racer, Time Breaker, Anagrams and Maze Raider, and calls them "a whole set of new songs for a Hoyle game"[^ref-35].
 
 ## Reception
 
@@ -109,11 +109,6 @@ The manual credits Executive Producer Stephen H. Van Horn, Producer Cara Ely, an
 - **Operating Systems:** Windows 95, Windows 98, Windows Me, Windows 2000, Windows XP
 - **Media:** CD-ROM[^ref-25]
 - **ESRB Rating:** E for Everyone (No Descriptors)[^ref-8][^ref-34]
-
-**Soundtrack (KHInsider rip):**[^ref-9]
-- **Number of Tracks:** 5
-- **Total Duration:** 4 minutes 18 seconds
-- **Total File Size:** 4 MB (MP3)
 
 ### Technical Issues
 
@@ -215,7 +210,6 @@ In a December 21, 2004 announcement, VU Games said it had reached an agreement w
 [^ref-6]: [Metacritic – Hoyle Puzzle Games 2004](https://www.metacritic.com/game/hoyle-puzzle-games-2004/details/) – initial release Sep 2, 2003, publisher, official description (Facemaker, print puzzles)
 [^ref-7]: [GameSpot – Hoyle Puzzle Games 2004 User Review](https://www.gamespot.com/hoyle-puzzle-games-2004/user-reviews/2200-350201/) – user review, April 4, 2006, 8/10; game list; 2005 version comparison
 [^ref-8]: [GameSpy – Hoyle Puzzle Games 2004](http://pc.gamespy.com/pc/hoyle-puzzle-games-2004/) – publisher Sierra Attractions, ESRB E (No Descriptors), list of 17 games, new High Score list, Facemaker
-[^ref-9]: [KHInsider – Hoyle Puzzle Games 2004 Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/hoyle-puzzle-games-2004-gamerip-2003) – gamerip: 5 tracks, 4m 18s, 4 MB
 [^ref-12]: [PCReview Forums – Hoyle Puzzle Games 2004](https://www.pcreview.co.uk/threads/hoyle-puzzle-games-2004.510229/) – December 2003 user report of the game not starting on Windows XP, with an MVP's general advice
 [^ref-13]: [Best Buy – Hoyle Puzzle Games 2004](https://www.bestbuy.com/site/hoyle-puzzle-games-2004-windows/5884457.p?skuId=5884457) – Windows listing, SKU 5884457, no longer available new
 [^ref-20]: [LaunchBox Games Database – Hoyle Puzzle Games 2004](https://gamesdb.launchbox-app.com/games/details/122498-hoyle-puzzle-games-2004) – release date September 02, 2003, Windows, Sierra Entertainment, box text: feature list and the 17 included games

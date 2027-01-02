@@ -173,7 +173,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]] — Last Updated: 2027-01-01
 - **1991** — [[1991 - A-10 Tank Killer v1.5|A-10 Tank Killer v1.5]] — Last Updated: 2026-12-03
-- **1996** — [[1996 - Silent Thunder - A-10 Tank Killer II|Silent Thunder: A-10 Tank Killer II]] — Last Updated: 2026-12-31
+- **1996** — [[1996 - Silent Thunder - A-10 Tank Killer II|Silent Thunder: A-10 Tank Killer II]] — Last Updated: 2027-01-02
 
 ## Aces
 
@@ -199,7 +199,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Arcade
 
 - **1981** — [[1981 - Crossfire|Crossfire]] — Last Updated: 2026-12-04
-- **1981** — [[1981 - Frogger|Frogger]] — Last Updated: 2026-12-08
+- **1981** — [[1981 - Frogger|Frogger]] — Last Updated: 2027-01-02
 - **1981** — [[1981 - Gobbler|Gobbler]] — Last Updated: 2026-12-26
 - **1981** — [[1981 - Pegasus II|Pegasus II]] — Last Updated: 2026-12-22
 - **1981** — [[1981 - Sabotage|Sabotage]] — Last Updated: 2026-12-30
@@ -288,7 +288,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Dr. Brain
 
-- **1991** — [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]] — Last Updated: 2026-12-09
+- **1991** — [[1991 - Castle of Dr. Brain|Castle of Dr. Brain]] — Last Updated: 2027-01-02
 - **1992** — [[1992 - The Island of Dr. Brain|The Island of Dr. Brain]] — Last Updated: 2026-12-07
 - **1995** — [[1995 - The Lost Mind of Dr. Brain|The Lost Mind of Dr. Brain]] — Last Updated: 2026-11-12
 - **1996** — [[1996 - The Time Warp of Dr. Brain|The Time Warp of Dr. Brain]] — Last Updated: 2026-12-31
@@ -309,7 +309,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1994** — [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer: World Challenge Edition]] — Last Updated: 2026-12-25
 - **1996** — [[1996 - CyberGladiators|CyberGladiators]] — Last Updated: 2026-12-30
 - **1996** — [[1996 - Hunter Hunted|Hunter Hunted]] — Last Updated: 2027-01-01
-- **1996** — [[1996 - Rama|Rama]] — Last Updated: 2026-12-24
+- **1996** — [[1996 - Rama|Rama]] — Last Updated: 2027-01-02
 
 ## EcoQuest
 
@@ -359,7 +359,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1995** — [[1995 - Front Page Sports - Football Pro '96|Front Page Sports Football Pro '96]] — Last Updated: 2026-12-29
 - **1996** — [[1996 - Front Page Sports - Football Pro '97|Front Page Sports Football Pro '97]] — Last Updated: 2026-12-22
 - **1996** — [[1996 - Front Page Sports - Baseball Pro '96|Front Page Sports: Baseball Pro '96 Season]] — Last Updated: 2026-12-31
-- **1997** — [[1997 - Front Page Sports - Football Pro '98|Front Page Sports Football Pro 98]] — Last Updated: 2026-12-03
+- **1997** — [[1997 - Front Page Sports - Football Pro '98|Front Page Sports Football Pro 98]] — Last Updated: 2027-01-02
 - **1997** — [[1997 - Front Page Sports - Baseball Pro '98|Front Page Sports: Baseball Pro '98]] — Last Updated: 2026-12-05
 - **1997** — [[1997 - Front Page Sports - Golf|Front Page Sports: Golf]] — Last Updated: 2026-12-06
 - **1997** — [[1997 - Front Page Sports Golf - Tour Course Add-On|Front Page Sports: Golf – Add-on Courses]] — Last Updated: 2026-12-26
@@ -379,7 +379,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1991** — [[1991 - Gobliiins|Gobliiins]] — Last Updated: 2026-12-09
 - **1992** — [[1992 - Gobliins 2 - The Prince Buffoon|Gobliins 2: The Prince Buffoon]] — Last Updated: 2026-12-08
-- **1993** — [[1993 - Goblins Quest 3|Goblins Quest 3]] — Last Updated: 2026-12-09
+- **1993** — [[1993 - Goblins Quest 3|Goblins Quest 3]] — Last Updated: 2027-01-02
 - **1995** — [[1995 - The Bizarre Adventures of Woodruff and the Schnibble|The Bizarre Adventures of Woodruff and the Schnibble]] — Last Updated: 2026-12-08
 - **2009** — [[2009 - Gobliiins 4|Gobliiins 4]] — Last Updated: 2026-12-08
 - **2023** — [[2023 - Gobliiins 5 - The Morgloton Invasion|Gobliiins 5: The Morgloton Invasion]] — Last Updated: 2027-01-02
@@ -455,8 +455,8 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2002** — [[2002 - Hoyle Casino Empire|Hoyle Casino Empire]] — Last Updated: 2026-12-25
 - **2002** — [[2002 - Hoyle Puzzle Games|Hoyle Puzzle Games 2002]] — Last Updated: 2026-12-10
 - **2003** — [[2003 - Hoyle Casino 2004|Hoyle Casino 2004]] — Last Updated: 2026-12-29
-- **2003** — [[2003 - Hoyle Majestic Chess|Hoyle Majestic Chess]] — Last Updated: 2026-12-23
-- **2003** — [[2003 - Hoyle Puzzle Games 2004|Hoyle Puzzle Games 2004]] — Last Updated: 2026-12-09
+- **2003** — [[2003 - Hoyle Majestic Chess|Hoyle Majestic Chess]] — Last Updated: 2027-01-02
+- **2003** — [[2003 - Hoyle Puzzle Games 2004|Hoyle Puzzle Games 2004]] — Last Updated: 2027-01-02
 - **2003** — [[2003 - Hoyle Table Games 2004|Hoyle Table Games 2004]] — Last Updated: 2026-12-27
 - **2004** — [[2004 - Hoyle Card Games 2005|Hoyle Card Games 2005]] — Last Updated: 2026-12-26
 - **2004** — [[2004 - Hoyle Puzzle and Board Games 2005|Hoyle Puzzle & Board Games 2005]] — Last Updated: 2026-12-27
@@ -485,7 +485,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1994** — [[1994 - Detroit|Detroit]] — Last Updated: 2026-12-21
 - **1995** — [[1995 - Breach 3|Breach 3]] — Last Updated: 2026-12-05
 - **1995** — [[1995 - Casino De Luxe|Casino De Luxe]] — Last Updated: 2026-12-31
-- **1995** — [[1995 - Conqueror - A.D. 1086|Conqueror: A.D. 1086]] — Last Updated: 2027-01-01
+- **1995** — [[1995 - Conqueror - A.D. 1086|Conqueror: A.D. 1086]] — Last Updated: 2027-01-02
 - **1995** — [[1995 - Powerhouse|PowerHouse]] — Last Updated: 2026-12-29
 - **1996** — [[1996 - Casino Deluxe 2|Casino Deluxe 2]] — Last Updated: 2026-12-29
 - **2002** — [[2002 - Emperor - Rise of the Middle Kingdom|Emperor: Rise of the Middle Kingdom]] — Last Updated: 2026-12-08
@@ -501,10 +501,10 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1993** — [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] — Last Updated: 2027-01-01
 - **1993** — [[1993 - The Even More Incredible Machine|The Even More Incredible Machine]] — Last Updated: 2026-12-31
 - **1994** — [[1994 - The Incredible Machine 2|The Incredible Machine 2]] — Last Updated: 2026-12-20
-- **1994** — [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]] — Last Updated: 2026-12-24
+- **1994** — [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]] — Last Updated: 2027-01-02
 - **1995** — [[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]] — Last Updated: 2026-12-05
 - **1996** — [[1996 - Arthur to Astaroth no Nazo Makaimura - Incredible Toons|Arthur to Astaroth no Nazo Makaimura: Incredible Toons]] — Last Updated: 2026-12-22
-- **2000** — [[2000 - Return of The Incredible Machine - Contraptions|Return of the Incredible Machine: Contraptions]] — Last Updated: 2026-12-04
+- **2000** — [[2000 - Return of The Incredible Machine - Contraptions|Return of the Incredible Machine: Contraptions]] — Last Updated: 2027-01-02
 - **2001** — [[2001 - The Incredible Machine - Even More Contraptions|The Incredible Machine: Even More Contraptions]] — Last Updated: 2026-12-11
 - **2011** — [[2011 - The Incredible Machine (2011)|The Incredible Machine]] — Last Updated: 2026-12-21
 
@@ -532,7 +532,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1985** — [[1985 - King's Quest II - Romancing the Throne|King's Quest II: Romancing the Throne]] — Last Updated: 2026-12-28
 - **1986** — [[1986 - King's Quest III - To Heir Is Human|King's Quest III: To Heir Is Human]] — Last Updated: 2026-12-28
 - **1988** — [[1988 - King's Quest IV - The Perils of Rosella|King's Quest IV: The Perils of Rosella]] — Last Updated: 2027-01-01
-- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder!]] — Last Updated: 2027-01-01
+- **1990** — [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V: Absence Makes the Heart Go Yonder!]] — Last Updated: 2027-01-02
 - **1990** — [[1990 - Roberta Williams' King's Quest I - Quest for the Crown|Roberta Williams' King's Quest I: Quest for the Crown]] — Last Updated: 2026-12-31
 - **1992** — [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI: Heir Today, Gone Tomorrow]] — Last Updated: 2026-12-10
 - **1994** — [[1994 - King's Quest VII - The Princeless Bride|King's Quest VII: The Princeless Bride]] — Last Updated: 2026-12-08
@@ -580,7 +580,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1994** — [[1994 - Lords of the Realm|Lords of the Realm]] — Last Updated: 2026-12-04
 - **1996** — [[1996 - Lords of the Realm II|Lords of the Realm II]] — Last Updated: 2026-12-09
-- **1997** — [[1997 - Lords of the Realm II - Siege Pack|Lords of the Realm II: Siege Pack]] — Last Updated: 2026-12-21
+- **1997** — [[1997 - Lords of the Realm II - Siege Pack|Lords of the Realm II: Siege Pack]] — Last Updated: 2027-01-02
 - **2004** — [[2004 - Lords of the Realm III|Lords of the Realm III]] — Last Updated: 2026-12-06
 
 ## Manhunter
@@ -627,7 +627,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1999** — [[1999 - NASCAR Racing 3|NASCAR Racing 3]] — Last Updated: 2026-12-04
 - **2001** — [[2001 - NASCAR Racing 4|NASCAR Racing 4]] — Last Updated: 2026-12-14
 - **2002** — [[2002 - NASCAR Racing 2002 Season|NASCAR Racing 2002 Season]] — Last Updated: 2026-12-07
-- **2003** — [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] — Last Updated: 2026-12-30
+- **2003** — [[2003 - NASCAR Racing 2003 Season|NASCAR Racing 2003 Season]] — Last Updated: 2027-01-02
 
 ## Oils Well
 
@@ -841,7 +841,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Valve
 
 - **1998** — [[1998 - Half-Life|Half-Life]] — Last Updated: 2026-12-25
-- **1999** — [[1999 - Half-Life - Opposing Force|Half-Life: Opposing Force]] — Last Updated: 2026-12-09
+- **1999** — [[1999 - Half-Life - Opposing Force|Half-Life: Opposing Force]] — Last Updated: 2027-01-02
 - **1999** — [[1999 - Team Fortress Classic|Team Fortress Classic]] — Last Updated: 2026-12-11
 - **2000** — [[2000 - Gunman Chronicles|Gunman Chronicles]] — Last Updated: 2026-12-09
 - **2000** — [[2000 - Counter-Strike|Half-Life: Counter-Strike]] — Last Updated: 2026-12-11
@@ -849,7 +849,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2001** — [[2001 - Deathmatch Classic|Deathmatch Classic]] — Last Updated: 2026-12-29
 - **2001** — [[2001 - Half-Life - Blue Shift|Half-Life: Blue Shift]] — Last Updated: 2026-12-25
 - **2004** — [[2004 - Counter-Strike - Condition Zero|Counter-Strike: Condition Zero]] — Last Updated: 2026-12-11
-- **2004** — [[2004 - Half-Life 2|Half-Life 2]] — Last Updated: 2026-12-26
+- **2004** — [[2004 - Half-Life 2|Half-Life 2]] — Last Updated: 2027-01-02
 
 ## Wizard of Id
 

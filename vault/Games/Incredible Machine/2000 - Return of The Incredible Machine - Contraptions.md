@@ -10,7 +10,7 @@ series: The Incredible Machine
 engine: Physics simulation engine
 protagonist: N/A
 sierra_lineage: Core Sierra
-last_updated: '2026-12-04'
+last_updated: '2027-01-02'
 description: '**Return of the Incredible Machine: Contraptions** is a 2000 puzzle
   game from Dynamix and Sierra, called by the New York Times the first new Incredible Machine game in five years,
   with about 250 Rube Goldberg-style puzzles, a freeform invention mode and a two-player
@@ -19,7 +19,7 @@ tags: [2000s, puzzle, sierra, the-incredible-machine]
 ---
 # Return of the Incredible Machine: Contraptions
 
-<small style="color: gray">Last updated: December 4, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -115,7 +115,7 @@ GamePressure's database entry presents the game as Sierra's attempt to win back 
 
 ### Music
 
-Christopher Stevens, Timothy Steven Clarke and Sage Freeman are credited with the music and voice work[^ref-49][^ref-30]. A game rip of the soundtrack contains 27 tracks[^ref-44]. Players can choose digital or MIDI background music in the preferences menu[^ref-6].
+Christopher Stevens, Timothy Steven Clarke and Sage Freeman are credited with the music and voice work[^ref-49][^ref-30]. Players can choose digital or MIDI background music in the preferences menu[^ref-6].
 
 ### Technical Specifications
 
@@ -195,7 +195,6 @@ Contraptions was later included in The Incredible Machine Mega Pack, released on
 [^ref-34]: [Academy of Interactive Arts & Sciences - Return of the Incredible Machine: Contraptions](https://www.interactive.org/games/video_game_details.asp?idAward=2001&idGame=619) - Awards won: PC Family
 [^ref-36]: [GamePressure - Return of the Incredible Machine: Contraptions](https://www.gamepressure.com/games/return-of-the-incredible-machine-contraptions/za112f) - Game description and system requirements
 [^ref-42]: [Web Archive - VGRequirements: Return of the Incredible Machine Contraptions (PC) System Requirements](https://web.archive.org/web/20131105101320/http://forums.vgrequirements.info/showthread.php?t=6476) - System requirements
-[^ref-44]: [KHInsider - Return of the Incredible Machine: Contraptions (Windows) (gamerip)](https://downloads.khinsider.com/game-soundtracks/album/return-of-the-incredible-machine-contraptions-windows-gamerip-2001) - 27 tracks
 [^ref-46]: [Amazon - Return of the Incredible Machine: Contraptions](https://www.amazon.com/dp/B00065FD3S) - Sierra product description
 [^ref-47]: [Absolute Games - Return of the Incredible Machine: Contraptions (archived)](https://web.archive.org/web/20071215031604/http://www.ag.ru/reviews/return_of_the_incredible_machine_contraptions) - Russian-language review, 80%
 [^ref-48]: [Steemit - Interesting People #25: Kevin Ryan on The Incredible Machine (February 2018)](https://steemit.com/gaming/@badastroza/interesting-people-25-kevin-ryan-on-the-incredible-machine) - Ryan: "I was actually involved in that one at first"; "ultimately I wasn't all that involved"

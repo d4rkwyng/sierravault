@@ -12,7 +12,7 @@ series: Frogger
 engine: Galaxian-derived arcade hardware
 protagonist: Frogger (the frog)
 sierra_lineage: Sierra Published
-last_updated: '2026-12-08'
+last_updated: '2027-01-02'
 description: Frogger is Konami's 1981 arcade game, distributed by Sega/Gremlin, for
   which Sierra On-Line held the home-computer disk and tape rights and published ports
   for the Atari 8-bit, Apple II, Commodore 64, IBM PC, VIC-20 and Macintosh.
@@ -20,7 +20,7 @@ tags: [1980s, frogger, sierra]
 ---
 # Frogger
 
-<small style="color: gray">Last updated: December 8, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -314,7 +314,7 @@ The 1997 3D remake published by Hasbro Interactive and developed by Sony Compute
 [^ref-30]: [Apple II Games – Ribbit](https://web.archive.org/web/20240716023404/https://apple2games.com/wiki/Ribbit) – clone history, legal dispute
 [^ref-31]: [C64-Wiki – Frogger Arcade (Homebrew)](https://www.c64-wiki.com/wiki/Frogger_Arcade) – fan remake details
 [^ref-32]: [Retro365 – Frogger, finally an officially licensed game](https://retro365.blog/2023/02/01/bits-from-my-personal-collection-frogger-finally-an-officially-licensed-game/) – Sierra's 10% royalty licence, John Harris's Atari 8-bit port and stolen code, Olaf Lubeck's Apple II/IBM PC ports, Chuck Benton's C64 port, SierraVision label, Spanky's Saloon playtest
-[^ref-35]: [KHInsider – Frogger Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/frogger-arcade-gamerip-1981) – music track identification
+[^ref-35]: Frogger (arcade, 1981) soundtrack, fan recording, KHInsider – music track identification
 [^ref-36]: [MAME source – galaxian.cpp (Galaxian-derived hardware driver)](https://github.com/mamedev/mame/blob/master/src/mame/galaxian/galaxian.cpp) – Frogger driver: Galaxian-derived board, sound Z80 + one AY-8910, ROT90 display, CPU clocks
 [^ref-37]: [The Digital Antiquarian – The Unmaking and Remaking of Sierra On-Line](https://www.filfre.net/2013/07/the-unmaking-and-remaking-of-sierra-on-line/) – Jimmy Maher on John Harris's Frogger port as Sierra's hit
 [^ref-38]: [Wikipedia – Electronic Games (Arcade Awards)](https://en.wikipedia.org/wiki/Electronic_Games) – 1983 and 1984 Arcade Awards winners lists
