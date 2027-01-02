@@ -357,7 +357,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1994** — [[1994 - Front Page Sports - Baseball Pro|Front Page Sports: Baseball '94]] — Last Updated: 2026-12-25
 - **1994** — [[1994 - Front Page Sports - Football Pro '95|Front Page Sports: Football Pro '95]] — Last Updated: 2026-12-31
 - **1995** — [[1995 - Front Page Sports - Football Pro '96|Front Page Sports Football Pro '96]] — Last Updated: 2026-12-29
-- **1996** — [[1996 - Front Page Sports - Football Pro '97|Front Page Sports Football Pro '97]] — Last Updated: 2026-12-22
+- **1996** — [[1996 - Front Page Sports - Football Pro '97|Front Page Sports Football Pro '97]] — Last Updated: 2027-01-02
 - **1996** — [[1996 - Front Page Sports - Baseball Pro '96|Front Page Sports: Baseball Pro '96 Season]] — Last Updated: 2026-12-31
 - **1997** — [[1997 - Front Page Sports - Football Pro '98|Front Page Sports Football Pro 98]] — Last Updated: 2027-01-02
 - **1997** — [[1997 - Front Page Sports - Baseball Pro '98|Front Page Sports: Baseball Pro '98]] — Last Updated: 2026-12-05
