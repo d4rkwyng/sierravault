@@ -10,179 +10,158 @@ series: Manhunter
 engine: Adventure Game Interpreter (AGI)
 protagonist: Unnamed Manhunter
 sierra_lineage: Sierra Published
-last_updated: '2026-12-07'
+last_updated: '2027-01-02'
 composer: [Barry Murry]
-description: 'Manhunter 2: San Francisco is a 1989 science fiction adventure game
-  developed by Evryware and published by Sierra On-Line. Picking up immediately where
-  Manhunter: New York left off, it has the player crash-land a stolen Orb ship in San
-  Francisco and continue the covert fight against the alien occupation.'
+description: 'Manhunter 2: San Francisco is a 1989 science fiction adventure game by Evryware, published by Sierra On-Line. The player poses as a detective for the alien Orbs while hunting a killer through an occupied San Francisco.'
 tags: [1980s, adventure, agi, manhunter, sierra]
 ---
 # Manhunter 2: San Francisco
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
-Manhunter 2: San Francisco is a 1989 science fiction adventure game developed by Evryware and published by Sierra On-Line.[^ref-15] Picking up immediately where Manhunter: New York left off, the game has the player crash-landing their stolen Orb ship in the City by the Bay, continuing their covert rebellion against the alien occupation.[^ref-2] MobyGames also lists it as "Man Hunter: San Francisco" (the Macintosh in-game title) and "Manhunter S.F."[^ref-2] Like the first game, it is a huge departure from Sierra's normal adventure games, offering a dystopian horror theme with a first-person interface and mixing minigames with puzzles.[^ref-3]
+Manhunter 2: San Francisco is a 1989 science fiction adventure game by [[Evryware]], published by [[Sierra On-Line]].[^ref-15][^ref-36] Alien eyeballs called Orbs rule the Earth, and the player poses as one of their human detectives while hunting a killer named Phil.[^ref-36][^ref-37] It starts where [[1988 - Manhunter - New York|Manhunter: New York]] (1988) ended.[^ref-29]
 
-The Manhunter series stands as one of the weirdest science fiction adventures ever made.[^ref-4] It presents a post-alien invasion apocalyptic dystopia with no dialogue at all.[^ref-3] The alien Orbs that terrorised New York have now spread to San Francisco, where humans must wear hooded robes and may not speak to one another on pain of death.[^ref-28] As a Manhunter working for orb-shaped aliens, players must find and join the underground movement to free the Earth from slavery while maintaining their cover.[^ref-6]
+Like the first game, it shows most scenes through the player's eyes and has no text parser.[^ref-36][^ref-38] It mixes detective work with short arcade games, and it is bloody.[^ref-29][^ref-39]
 
-Many of the things the Manhunter games did would later become popular in adventure gaming: first-person adventures, puzzles of the kind seen in Ripper and Black Dahlia, graphic horror, and detective-based gameplay.[^ref-3] The games foreshadowed later landmark titles like Myst with their first-person perspective.[^ref-7] Though not among Sierra's best-remembered titles, lacking the recognizability of Space Quest and Leisure Suit Larry, the series retains a cult following.[^ref-4]
+Reviews were divided. Several magazines gave it more than 80%, while others thought its graphics old-fashioned and its arcade games poor.[^ref-40][^ref-41][^ref-42][^ref-43] Sierra's catalogs called it "Manhunter: San Francisco", without the number.[^ref-44]
 
 > [!info]- Game Info
 > **Developer:** [[Evryware]][^ref-15]
-> **Designer:** Barry Murry, Dave Murry[^ref-15]
-> **Publisher:** [[Sierra On-Line]][^ref-15]
-> **Engine:** Adventure Game Interpreter (AGI)[^ref-15]
-> **Platforms:** MS-DOS, Amiga, Atari ST, Macintosh[^ref-15]
-> **Release Year:** 1989
+> **Designer:** Barry Murry, Dave Murry[^ref-36]
+> **Publisher:** [[Sierra On-Line]][^ref-36]
+> **Engine:** Adventure Game Interpreter (AGI)[^ref-38]
+> **Platforms:** DOS, Amiga, Atari ST, Macintosh[^ref-2]
+> **Release Year:** 1989[^ref-45]
 > **Series:** Manhunter
 > **Protagonist:** Unnamed Manhunter
 > **Sierra Lineage:** Sierra Published
 
 ## Story Summary
 
-The game opens with a dramatic continuation from the first game's cliffhanger: the player character, having stolen an Orb ship at the end of Manhunter: New York, crash-lands in San Francisco while pursuing the serial killer Phil.[^ref-2] Another Manhunter on the ground is killed in the crash, and the player assumes his identity.[^ref-15] The Earth has been invaded by the Orb Alliance, and a tightly restricted regime has been instituted for the humans that remain.[^ref-8] Two years after the invasion, humanity lives enslaved by the Orbs, forbidden from communicating with one another.[^ref-9]
+It is 2004, two years after the invasion.[^ref-46] People must wear hooded robes and may not speak to each other, on pain of death.[^ref-28] Disks in their necks show the Orbs where everyone is, but not who they are. So the Orbs choose a few humans, the Manhunters, to track down lawbreakers.[^ref-36]
 
-The Orbs, who look like giant floating eyeballs, have implanted all humans with global tracking devices, forced them to wear nondescript robes, and forbidden them from speaking or communicating.[^ref-10] Speaking is forbidden, brown robes must be worn at all times, and human activity is monitored through the MAD (Manhunter Assignment Device).[^ref-11] In San Francisco the Orbs' rule is the same: speaking to another human is punishable by death.[^ref-28]
+The hero is a Manhunter who turned against the Orbs in New York. Chasing Phil Cook across the country in a stolen ship, he crashes in San Francisco and lands on another Manhunter, Peter Brown. He takes the dead man's ID card and tracking computer, and with them his place.[^ref-36][^ref-41]
 
-Manhunters are individuals equipped with a tracking device by the Orbs and selected to track down humans who have broken the Orbs' laws.[^ref-28] The player solves more crimes for the Orbs while searching for Phil and working for the local human resistance.[^ref-2]
+Over three days he finds more than Phil's murders.[^ref-37] The Orbs are digging under the city, and a scientist working for them has been turning people into half-human mutants.[^ref-37][^ref-47] A secret society in Chinatown, the Brotherhood of the Dragon, is at war with the creatures, and there is a traitor in its ranks.[^ref-48][^ref-47]
 
-The game reaches its climax when the player is on the verge of catching Phil Cook. Phil narrowly escapes in an Orb ship with the player hanging on to the outside, flying off towards London.[^ref-15] A third game set in London was planned but never produced.[^ref-14]
+At the end the hero frees the mutants held on Alcatraz, and they turn on the Orbs across the city. Phil escapes in a ship with the hero hanging from it, and flies off towards London.[^ref-49][^ref-15]
 
 ## Gameplay
 
-### Interface and Controls
+### Tracking Suspects
 
-Computer and Video Games described the game as controlled by cursor keys, joystick, or mouse, with options accessed from pull-down menus.[^ref-28] Text input is not entirely gone, though: Scorpia noted in Computer Gaming World that "Aside from the few occasions where names have to be typed in, the keyboard is hardly used at all."[^ref-29] The Murrys have said the first game made them "the first at Sierra to not use the annoying parser", and that "Manhunter was the first Sierra title with that interface."[^ref-30] The game uses a very Myst-like first-person perspective, at a time when all other Sierra games were third-person.[^ref-16]
+The main tool is the Manhunter Assignment Device, or MAD, a portable computer. It replays where a suspect went that day on a map of San Francisco. Each place the suspect visited can then be searched.[^ref-50][^ref-41] The MAD also looks up names, which are among the few things the player ever types.[^ref-36][^ref-29]
 
-The interface again centres on the MAD tracking device, which lets players tag and follow other characters' movements throughout the day and unlock additional locations to investigate.[^ref-17][^ref-2] As in the first game, there is no dialogue at all, and the story is conveyed through the visuals.[^ref-16]
+Missing a suspect can make the game impossible to finish, and the manual warns about it.[^ref-36] A day ends only when everything needed has been done.[^ref-37]
 
-### Structure and Progression
+### Searching and Controls
 
-MobyGames player reviews describe the game as split into three days, each structured as in Manhunter: New York;[^ref-2] the first game had four days.[^ref-17][^ref-9] Each day begins by tracking as many humans as possible to reveal new locations; the rest of the day is spent on adventuring and getting through arcade sequences.[^ref-2]
+The player moves a marker around each picture. It turns into a magnifying glass, an arrow or a hand when there is something to look at, somewhere to go or something to take.[^ref-50][^ref-51] It can be moved with the keyboard, a joystick or, on some versions, a mouse.[^ref-28][^ref-38]
 
-### Puzzles and Mechanics
+Now and then the view changes to show the hero from outside.[^ref-36]
 
-Like its predecessor, the game combines adventure and arcade action, with investigative puzzles punctuated by action-oriented minigames.[^ref-11] The Manhunter series mixed adventure puzzle solving with mazes, math puzzles, and arcade sequences.[^ref-3]
+### Arcade Games
 
-The core detective gameplay involves tracking suspects using the MAD device and using clues found through first-person location investigation to discover the suspects' names.[^ref-2] The game has less frustrating arcade sequences (and fewer mazes) than the first game.[^ref-6] The one big change, according to Computer Gaming World, is selectable difficulty levels for the arcade sequences, with an "Easy" level that makes most of them a breeze.[^ref-29] When the player dies, the game backs up to just before the fatal moment,[^ref-29] and the Murrys appear on screen to give a hint on how to get past the obstacle, as they did in the first game (where a walkthrough calls this the "OOPS" feature).[^ref-23][^ref-20]
+The arcade games include fighting off rats and bats in a tunnel, dodging robots in a warehouse, and a maze of lava.[^ref-42][^ref-48][^ref-29] They have to be won to go on.[^ref-37] New in this game was a choice of three difficulty levels. The game goes back to "hard" before each one, so the player has to choose again.[^ref-41][^ref-36]
+
+### Dying
+
+Death is not the end: the game goes back to just before the mistake.[^ref-29] A few puzzles even require a fatal mistake.[^ref-41]
+
+The designers mock the player along the way. Three robed figures appear on screen with rhymes such as "Too far ahead, they ate your face! Don't be dead, it ain't no race."[^ref-39] The Adventure Gamer blog identifies them as the Murrys, who had posed in similar robes for Sierra's magazine.[^ref-52][^ref-46]
 
 ## Reception
 
-### Contemporary Reviews
+| Publication | Version | Score |
+|---|---|---|
+| Joystick (France), July–August 1990 | Amiga | 89%[^ref-51] |
+| CU Amiga (UK), July 1990 | Amiga | 87%[^ref-40] |
+| Amiga Computing (UK), August 1990 | Amiga | 86%[^ref-41] |
+| Tilt (France), November 1989 | DOS | 17 for interest[^ref-47] |
+| The Games Machine (UK), November 1989 | DOS | 82%[^ref-50] |
+| Power Play (Germany), 12/1989 | DOS | 82[^ref-53] |
+| Power Play (Germany), 7/1990 | Amiga | 82%[^ref-54] |
+| Videogame & Computer World (Italy), November 1989 | DOS | 8.2[^ref-55] |
+| Amiga Action (UK), August 1990 | Amiga | 80%[^ref-48] |
+| Amiga Joker (Germany), 8–9/1990 | Amiga | 63%[^ref-56] |
+| Computer and Video Games (UK), February 1990 | Atari ST | 61%[^ref-28] |
+| Zzap!64 (UK), August 1990 | Amiga | 57%[^ref-43] |
+| ACE (UK), August 1990 | Amiga | 550/1000[^ref-39] |
+| Amiga Format (UK), August 1990 | Amiga | 54%[^ref-42] |
+| Amiga-Magazin (Germany), 8/1990 | Amiga | 4.9/12[^ref-57] |
+| MobyGames average | All | 61% (14 ratings)[^ref-2] |
 
-Scorpia reviewed the game in Computer Gaming World issue 64 (October 1989). She found it more gruesome than the first game, writing that it "might well have been titled, 'Manhunter 2: Choice Cuts'", and called the lava maze "definitely tiresome", but concluded that, while "somewhat on the gruesome side, and therefore not for everyone", it was "an excellent followup to the previous game; a definite 'must have' for Manhunter fans."[^ref-29]
+In Computer Gaming World, Scorpia found the sequel "rather more gruesome than the last one" and suggested calling it "Manhunter 2: Choice Cuts". She welcomed the easy setting and thought the lava maze "definitely tiresome". For fans of the first game it was still "a definite 'must have'".[^ref-29]
 
-Keith Campbell reviewed the Atari ST version for Computer and Video Games issue 100, scoring it 61% overall (graphics 61%, sound 49%, value 60%, playability 64%) and noting the PC and Amiga versions were identical. He felt that the arcade sequences too often brought progress "to a grinding halt", and wrote: "Personally, I prefer the more orthodox Sierra adventures."[^ref-28]
+Gary Meredith of Game Player's called it "frustratingly difficult (and more than a little gory)" but expected it to "keep you spellbound to the end".[^ref-37] QuestBusters thought it "an excellent game of its type, but very definitely slanted toward adult players".[^ref-38] Tilt praised the controls and the story, and called it "Le must!"[^ref-47]
 
-The first game had fared well with critics: Power Play Issue 01/1990 named Manhunter: New York the #2 Best Adventure of 1989,[^ref-8] and Scorpia's review of it in Computer Gaming World's December 1988 issue said that "In spite of the arcade sequences, this is a clever game that requires you to really look at the screen and remember what you see."[^ref-19]
+The Amiga version looked much like the DOS one, and critics noticed.[^ref-39][^ref-54] Nick Walkland of Amiga Format called it "a let-down" that was closer to "early Commodore 64 software than a game for the Amiga in the Nineties", and hated the arcade games.[^ref-42] Keith Campbell of Computer and Video Games also found that they brought the story "to a grinding halt".[^ref-28]
 
-### Modern Assessment
+### Later Views
 
-PC Gamer's Richard Cobbett wrote that "these were not particularly good adventures, but it's easy to see why people remember them so fondly."[^ref-4] Kurt Kalata of Hardcore Gaming 101 wrote that the game "doesn't really fix many of the problems of its predecessor – it plays exactly the same, just with a new scenario", with the difficulty select for the arcade segments the only real improvement.[^ref-34] Jeremiah Kauffman of Adventure Classic Gaming, who rated it 3 out of 5, wrote that, like the first game, Manhunter 2 "show some potentials in its delivery, but so much more is needed to develop this game to be considered more than just a worthy peculiarity."[^ref-32]
-
-The games are considered solid underdogs, but not for the faint of heart or anyone who is reflex-impaired due to the arcade sequences.[^ref-6] On GOG's old community wishlist page for the series, one player wrote in 2013 that the two Manhunter games were "great atmospheric games, with a superb story line and universe."[^ref-21]
-
-**Aggregate Scores:**
-- **MobyGames:** 61% (14 critic ratings); players 3.5/5 (47 ratings)[^ref-2]
-- **Abandonware DOS:** 4.00/5.00[^ref-5]
-- **MyAbandonware:** 3.9/5 (42 votes)[^ref-6]
+Kurt Kalata of Hardcore Gaming 101 wrote in 2017 that the game "doesn't really fix many of the problems of its predecessor – it plays exactly the same, just with a new scenario".[^ref-34] Adventure Classic Gaming gave it 3 out of 5.[^ref-32]
 
 ## Development
 
-### Origins
+[[Ken Williams]] had asked the brothers Dave and Barry Murry to make a game with Sierra's adventure system after the success of their Ancient Art of War games. Their sister Dee Dee joined them for the first Manhunter.[^ref-46]
 
-The Manhunter series was created by Evryware, a small development team consisting of siblings Dave Murry, Barry Murry, and Dee Dee Murry.[^ref-15][^ref-3] The Murrys had previously developed The Ancient Art of War before moving to adventure game development.[^ref-23] Sierra offered the brothers the use of its game system to make whatever kind of game they wanted, and according to the Murrys, Sierra "didn't even see the game until it was almost done."[^ref-30]
+For the second, they said, they chose San Francisco because "we wanted it on the west coast, and that city had the most recognizable landmarks". They went there when the story was almost done: "[We] went to each of the locations and reenacted the game one scene at a time and took pictures to keep it realistic."[^ref-46] The Ferry Building, the Embarcadero fountain, Ghirardelli Square, Coit Tower and Alcatraz are all in the game.[^ref-28][^ref-29][^ref-49]
 
-The Adventure Gamer blog describes Blade Runner as an obvious inspiration for Manhunter: New York.[^ref-12] The Murrys have said both Manhunter games sold "more than 100,000 of each".[^ref-30] Manhunter: New York was nominated for Computer Gaming World's Adventure Game of the Year, an award won by Interplay's Neuromancer.[^ref-29]
+They wanted to surprise players and "to have a lot of visual impact", and added: "In a few spots, we went for the grossout."[^ref-46]
 
-### Production
+Sierra had already moved its own adventures to a newer system, SCI, but this game still used the older AGI.[^ref-38] It was the last new game Sierra released with it.[^ref-33]
 
-According to a MobyGames player review, Evryware visited San Francisco and based the game on the city's layout and real locations.[^ref-2] For the original game, the Murrys had spent two days photographing New York locations.[^ref-12] The Murrys said that using real locations (New York and San Francisco) added realism to the game.[^ref-30]
+### Credits
 
-Development used Sierra's Adventure Game Interpreter (AGI), despite the newer SCI system being available by the time of Manhunter 2's development.[^ref-7] Wikipedia calls it Sierra's final AGI-based title,[^ref-33] while Alex Bevilacqua writes that only King's Quest 4 and Manhunter 2 came out afterwards as AGI games.[^ref-17] Wikipedia's list of Sierra's AGI games dates Manhunter: New York, King's Quest IV and Gold Rush! to 1988 on MS-DOS.[^ref-33] The fan modder Banjo calls Evryware's technical accomplishments with AGI "quite impressive, making a kind of game it was definitely not designed for".[^ref-3]
+From the manual:[^ref-36]
 
-**Development Credits (DOS version):**[^ref-2]
-- **Lead Design:** Barry Murry, Dave Murry
-- **Design:** Barbara Ward
-- **Programming:** Barry Murry, Dave Murry
-- **Graphics / Artwork:** Barry Murry, Dee Dee Murry
+- **Written and designed by:** Dave Murry, Barry Murry
+- **Additional story:** Barbara Ward
+- **Programming:** Dave Murry, Barry Murry
+- **Animation and backgrounds:** Barry Murry, Dee Dee Murry
 - **Music:** Barry Murry
-- **Producer:** Ken Williams
-- **Engine:** Sierra Adventure Game Interpreter (AGI)
+- **Documentation:** Dave Murry, Barry Murry
+- **Game development system:** [[Jeff Stephenson]], [[Bob Heitman|Robert Heitman]], Chris Iden
+- **Executive producer:** [[Ken Williams]]
 
-Barry Murry handled design, programming, artwork and music for the game.[^ref-2] Writing in 2020, the fan modder Banjo noted that "sadly, Barry passed away in the mid-2000's, I believe".[^ref-3]
+Sierra's magazine called Ward a co-designer.[^ref-46]
 
-### Technical Achievements
+### Release
 
-The Murrys have said Manhunter used "unusual camera angles, extreme close-ups, first person views, long pans, aerial views, picture in a picture and many other things that hadn't been used before but became standard soon after."[^ref-30] The first-person perspective set the games apart from other Sierra titles of the era, all of which used third-person views.[^ref-16] According to the Murrys, Manhunter: New York was the first Sierra game without a text parser.[^ref-30]
+Sierra gave July 18, 1989, as the date of first publication when it registered the copyright three years later.[^ref-45] It was already among Sierra's ten best sellers for April to July 1989.[^ref-58]
 
-The MAD tracking device was the series' signature mechanic, allowing players to observe suspect movements throughout the day and unlock new investigation areas.[^ref-17] The Adventure Gamer blog lists the first game's "first person perspective, bizarre camera angles, picture-in-a-picture, long pans, extreme close-ups, overhead shots and a faux 3-D sequence" as making it unique in the Sierra canon.[^ref-12]
+| Version | First evidence |
+|---|---|
+| DOS | July 1989, by the copyright record[^ref-45] |
+| Atari ST | Reviewed in November 1989[^ref-59] |
+| Macintosh | On sale by spring 1990[^ref-44] |
+| Amiga | Reviewed in July 1990[^ref-40] |
 
-### Cut Content
+An Apple IIGS version was announced for early fall 1989 and then for early 1990.[^ref-60][^ref-44] It was gone from Sierra's catalog by summer 1990.[^ref-61]
 
-Manhunter 3: London was planned as the conclusion to the trilogy but was never created.[^ref-14] Hardcore Gaming 101 notes that posters throughout the series imply it was meant to be a trilogy, teasing a third installment called Manhunter: London.[^ref-34] Manhunter 2 ends unresolved, with the player literally hanging onto Phil's spaceship as it takes off.[^ref-4] The Murrys also had plans for a fourth and final game, if Sierra wanted one, set on the Orbs' home planet.[^ref-7]
+All versions cost $49.95 in the United States.[^ref-44] In Britain the game was sold with Activision, at £19.99 for the Atari ST and £29.99 for the Amiga.[^ref-28][^ref-42]
 
-A Sierra Gamers forum thread records several accounts of why no third game appeared.[^ref-25] In posts from 2003 and 2004, Ken Williams recalled planning Manhunter 3 with the Murrys before they took The Ancient Art of War to Broderbund, which he thought had offered them a higher royalty; another poster pointed out that Ancient Art of War (1984) predated Manhunter. A 2004 poster noted that an old Evryware products page mentioned "Manhunter 3: Ultimate Online Adventure". In August 2008 Mike Murry, Barry's son, wrote that Evryware had pursued Manhunter 3 about ten years earlier but post-Ken Sierra was not interested and would not release the rights, and that since April 2008 the family had been building a prototype "featuring Day One, of Manhunter: New York" to test a new concept.[^ref-25]
+### Technical Details
 
-### Release History
+| Item | DOS version |
+|---|---|
+| Memory | 256 KB[^ref-37] |
+| Graphics | CGA, Hercules, Tandy, EGA, MCGA or VGA[^ref-38] |
+| Sound | PC speaker or Tandy[^ref-38] |
+| Disks | Eight 5.25-inch and three 3.5-inch, both in the box[^ref-38] |
+| Copy protection | None[^ref-38] |
 
-| Platform | Release |
-|----------|---------|
-| MS-DOS | 1989 |
-| Atari ST | September 1989 |
-| Macintosh | December 1989 |
-| Amiga | 1990 |
-
-Release dates per MobyGames.[^ref-2]
-
-### Technical Issues
-
-The original games had no game-breaking bugs but a number of small glitches, particularly graphical ones, and fan-made unofficial patches address them.[^ref-3]
-
-Fixes in Banjo's unofficial Manhunter: San Francisco patch include:[^ref-3]
-- All MAD/HDS profiles reformatted to match those in the first game
-- Miscolored hand pixels corrected in the close-up of the player holding the MAD
-- The image of the body on the sign better matched to the image shown when using the stick
-- The date on one of Noah's files changed to fit the game's timeline
-
-### Easter Eggs and Trivia
-
-The Murrys make creator cameos in both games, appearing after the player dies to give a hint on how to get past the obstacle.[^ref-23] The first game also has a limerick: step on a mine and the death description is a "There once was a Manhunter from New York" limerick.[^ref-23]
-
-- The game contains no dialogue whatsoever, telling its entire story through visuals.[^ref-16]
-- The series was notable for heavy gore, especially for its era;[^ref-16] Scorpia found this game "rather more gruesome than the last one".[^ref-29]
-- Wikipedia describes Manhunter 2 as Sierra's final AGI-based title.[^ref-33]
-- Manhunter: New York is set in 2004, two years after an alien invasion that its opening dates to 2002;[^ref-31] the sequel picks up immediately where it left off.[^ref-2] The Adventure Gamer blog notes the first game was set 16 years after its 1988 release.[^ref-12]
+The Amiga version needed 1 MB of memory.[^ref-56] The manual is called the "Official Manhunter Field Guide", and the box also held a Manhunter ID card.[^ref-36][^ref-38]
 
 ## Legacy
 
-### Sales and Commercial Impact
+The Murrys said in 1997 that both Manhunter games sold more than 100,000 copies each.[^ref-30]
 
-Manhunter 2: San Francisco sold more than 100,000 copies,[^ref-15] matching its predecessor; the Murrys said both Manhunter games sold more than 100,000 each.[^ref-30][^ref-31] The game's intellectual property is currently owned by Activision, following their 2008 acquisition of Sierra's catalog.[^ref-15]
+Posters in the games hinted at a third part, set in London, and the German Amiga-Magazin was already telling readers to look forward to it in 1990.[^ref-34][^ref-57] It was never made; see [[CXL - Manhunter 3|Manhunter 3]].
 
-### Collections
-
-Unlike many Sierra titles, the Manhunter games were never released in CD-ROM collections and remain available only in their original retail floppy versions.[^ref-3] The series has not appeared on digital distribution platforms like GOG or Steam, despite fan requests for a Manhunter Bundle containing both games.[^ref-21]
-
-### Fan Projects
-
-Unofficial fix patches have been created to address minor glitches and graphical issues in both Manhunter games.[^ref-3] On September 21, 2026, Mean Hamster Software announced that its AGI-64 tool for building Commodore 64 versions of Sierra AGI games supports both Manhunter games, and its AGI-64 page lists Manhunter 2: San Francisco among the supported titles; users supply their own game files.[^ref-35]
-
-Fan sites like the Manhunter Shrine continue to host documentation, patches, and preservation resources for both games.[^ref-27]
-
-### Related Publications
-
-- **Official Manhunter's Field Guide:** The manual of the first game, Manhunter: New York,[^ref-12] which sets up the series' dystopian setting through the protagonist's journal, opening with "It's been two long, tedious years since the invasion. They came suddenly, like a thief in the night... it was all over by dawn's first light."[^ref-23]
-- **Manhunter 2 manual:** Scorpia found this game's own manual "on the skimpy side, telling you just the bare essentials necessary to get started", with a short walkthrough of the opening in the back.[^ref-29]
-
-### Critical Perspective
-
-The Manhunter Fandom wiki says the games were recognized for their "real-world" settings and distinctive gameplay;[^ref-24] the Murrys themselves said that using real locations (New York and San Francisco) added realism.[^ref-30]
-
-Many of the things the series did later became popular, from first-person adventures and graphic horror to puzzles of the kind seen in Ripper and Black Dahlia.[^ref-3] PC Gamer's Cobbett calls the first game "not one of its best, honestly" among Sierra's titles, but says it keeps a cult following "mostly because there's nothing else quite like it."[^ref-4]
+The fan modder Banjo has released a patch that fixes small graphical glitches and errors in the game.[^ref-3] In 2026 Mean Hamster Software's AGI-64 tool made it possible to build a Commodore 64 version from the original files.[^ref-35]
 
 ## Downloads
 
@@ -190,10 +169,11 @@ Many of the things the series did later became popular, from first-person advent
 - [GOG Dreamlist – Manhunter 2: San Francisco](https://www.gog.com/dreamlist/game/manhunter-2-san-francisco) – Community Dreamlist (vote to request)
 
 **Download / Preservation**
+- [Manual (Museum of Computer Adventure Game History)](https://www.mocagh.org/sierra/manhunter2-manual.pdf)
 - [Internet Archive](https://archive.org/details/msdos_Manhunter_2_-_San_Francisco_1989)
 - [MyAbandonware – Manhunter 2: San Francisco](https://www.myabandonware.com/game/manhunter-2-san-francisco-p5)
 
-Note: The Manhunter games are not currently available on GOG or Steam. The series rights are held by Activision.[^ref-15][^ref-21]
+The Manhunter games are not sold on GOG or Steam.[^ref-3]
 
 ## See Also
 
@@ -204,33 +184,39 @@ Note: The Manhunter games are not currently available on GOG or Steam. The serie
 
 ## References
 
-[^ref-2]: [MobyGames – Manhunter 2: San Francisco](https://www.mobygames.com/game/25/manhunter-2-san-francisco/) – release dates, credits, gameplay description, aggregate scores
-[^ref-3]: [Banjo's Mods – Manhunter](https://banjosmods.wordpress.com/category/manhunter/) – unofficial patch changelogs, Evryware background, AGI accomplishments, influence
-[^ref-4]: [PC Gamer – Saturday Crapshoot: Manhunter](https://www.pcgamer.com/saturday-crapshoot-man-hunter-new-york/) – retrospective analysis, critical assessment
-[^ref-5]: [Abandonware DOS – Manhunter 2: San Francisco](https://www.abandonwaredos.com/abandonware-game.php?abandonware=Manhunter+2:+San+Francisco&gid=1885) – user rating (4.00/5)
-[^ref-6]: [MyAbandonware – Manhunter 2: San Francisco](https://www.myabandonware.com/game/manhunter-2-san-francisco-p5) – HOTUD review, user rating
-[^ref-7]: [Classic Reload – Manhunter: New York](https://classicreload.com/manhunter-new-york.html) – Myst comparison, planned sequels, engine history
-[^ref-8]: [MobyGames – Manhunter: New York](https://www.mobygames.com/game/24/manhunter-new-york/) – interface innovation, awards, platform details
-[^ref-9]: [Retro Freak Reviews – Manhunter: New York](https://retrofreakreviews.com/2018/11/09/manhunter-new-york-review/) – setting description, historical context
-[^ref-10]: [OldGames.sk – Manhunter: New York](https://www.oldgames.sk/en/game/manhunter-new-york/download/9719/) – game description, Orb mechanics
-[^ref-11]: [MobyGames User Review – Katakis](https://www.mobygames.com/game/24/manhunter-new-york/user-review/2520942/) – gameplay description, MAD mechanics
-[^ref-12]: [Adventure Gamer Blog – Manhunter 1 Introduction](https://advgamer.blogspot.com/2012/06/game-20-manhunter-1-introduction.html) – development notes, Blade Runner influence, location photography
-[^ref-14]: [Sierra Fandom – Manhunter](https://sierra.fandom.com/wiki/Manhunter) – series overview, planned third game
-[^ref-15]: [Wikipedia – Manhunter 2: San Francisco](https://en.wikipedia.org/wiki/Manhunter_2:_San_Francisco) – developer, publisher, designers, platforms, plot, sales, rights
-[^ref-16]: [Banjo's Mods – DOS Games/Manhunter](https://banjosmods.wordpress.com/category/dos-games/manhunter/) – first-person perspective, no dialogue, gore
-[^ref-17]: [Alex Bevilacqua Blog – Manhunter: New York](https://alexbevi.com/blog/2023/02/18/manhunter-new-york/) – MAD tracking mechanic, AGI history
-[^ref-19]: [Computer Gaming World Issue 54, December 1988 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_54) – Scorpia's review of Manhunter: New York, pp. 24–26
-[^ref-20]: [Lemon Amiga – Manhunter: New York Walkthrough](https://www.lemonamiga.com/games/docs.php?id=1045) – OOPS feature in the first game
-[^ref-21]: [GOG Community Wishlist – Manhunter: New York (Wayback Machine, 2025)](http://web.archive.org/web/20250821100207/https://www.gog.com/wishlist/games/manhunter_new_york) – fan comments 2013–2018: Manhunter Bundle request, Activision copyright, community appreciation
-[^ref-23]: [TV Tropes – Manhunter](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/Manhunter) – developer history, creator cameos, limerick, Manhunter's Field Guide quote
-[^ref-24]: [Manhunter Fandom – Evryware](https://manhunter.fandom.com/wiki/Evryware) – real-world settings
-[^ref-25]: [Sierra Gamers Forum – Why Was There Never a Third Game](https://www.sierragamers.com/forums/topic/why-was-there-never-a-third-game/) – posts by Ken Williams (2003–04) and Mike Murry (2008) on Manhunter 3
-[^ref-27]: [Larry Laffer.net – Manhunter Shrine](http://larrylaffer.net/non-lsl-games/the-manhunter-shrine/manhunter-i-ii-unofficial-patch-fixes-by-banjos-mods) – fan patches, preservation efforts
-[^ref-28]: [Computer and Video Games Issue 100 (Internet Archive scan)](https://archive.org/details/ComputerAndVideoGamesIssue100Feb90) – Keith Campbell's review, Atari ST, 61% overall
-[^ref-29]: [Computer Gaming World Issue 64, October 1989 (Internet Archive scan)](https://archive.org/details/Computer_Gaming_World_Issue_64) – Scorpia, "Manhunter 2: San Francisco", pp. 60–61; Adventure Game of the Year nominees and winner
+[^ref-2]: [MobyGames – Manhunter 2: San Francisco](https://www.mobygames.com/game/25/manhunter-2-san-francisco/) – platforms, critics' average
+[^ref-3]: [Banjo's Mods – Manhunter](https://banjosmods.wordpress.com/category/manhunter/) – unofficial patch; not sold by GOG or Steam
+[^ref-15]: [Wikipedia – Manhunter 2: San Francisco](https://en.wikipedia.org/wiki/Manhunter_2:_San_Francisco) – developer, ending
+[^ref-28]: [Computer and Video Games #100 (February 1990), p. 67](https://archive.org/details/ComputerAndVideoGamesIssue100Feb90/page/n66/mode/1up) – Keith Campbell, Atari ST, 61%
+[^ref-29]: [Computer Gaming World #64 (October 1989), pp. 60–62](https://archive.org/details/Computer_Gaming_World_Issue_64/page/n59/mode/1up) – Scorpia, review and hints
 [^ref-30]: [Games Domain – Interview with Evryware (Part 1), 1997 (Wayback Machine)](https://web.archive.org/web/20020213224051/http://www.gamesdomain.com/gdreview/depart/jun97/evryware.html) – Barry and Dave Murry on Manhunter's design, sales, and Sierra
-[^ref-31]: [Wikipedia – Manhunter: New York](https://en.wikipedia.org/wiki/Manhunter:_New_York) – 2002 invasion and 2004 setting, sales
 [^ref-32]: [Adventure Classic Gaming – Manhunter 2: San Francisco Review (Wayback Machine)](https://web.archive.org/web/20130508065520/http://www.adventureclassicgaming.com/index.php/site/reviews/183/) – Jeremiah Kauffman's review
 [^ref-33]: [Wikipedia – Adventure Game Interpreter](https://en.wikipedia.org/wiki/Adventure_Game_Interpreter) – "final AGI-based title" statement and list of AGI games with release years
 [^ref-34]: [Hardcore Gaming 101 – Manhunter 2: San Francisco, by Kurt Kalata, 11 September 2017 (Wayback Machine)](https://web.archive.org/web/20260430210813/https://www.hardcoregaming101.net/manhunter-2-san-francisco/) – "plays exactly the same, just with a new scenario"; Manhunter: London poster teaser
 [^ref-35]: [Mean Hamster Software: AGI-64 and AGI-ANTIC are here](https://meanhamster.com/news/agi-64-is-now-available) – Sept 21, 2026 announcement; supports both Manhunter games, no Sierra game data bundled. Also [AGI-64](https://meanhamster.com/games/agi-64) – lists Manhunter 2: San Francisco among C64 titles
+[^ref-36]: [Manhunter: San Francisco manual (Museum of Computer Adventure Game History)](https://www.mocagh.org/sierra/manhunter2-manual.pdf) – credits, story, walk-through of the opening, special notes
+[^ref-37]: [Game Player's, February 1990, p. 90](https://archive.org/details/game-players-issue-08-vol.-2-numb.-2-february-1990/page/n91/mode/1up) – Gary Meredith, DOS
+[^ref-38]: [QuestBusters, December 1989, p. 14](https://archive.org/details/questbusters-v6n12/page/n13/mode/1up) – Stephen King, DOS: AGI, graphics and sound support, box contents
+[^ref-39]: [ACE #35 (August 1990), p. 83](https://archive.org/details/ACE_Issue_35_1990-08_Future_Publishing_GB/page/n82/mode/1up) – Tony Dillon, Amiga, 550
+[^ref-40]: [CU Amiga, July 1990](https://archive.org/details/cuamiga-magazine-005/page/n58/mode/1up) – Mark Patterson, 87%
+[^ref-41]: [Amiga Computing, August 1990, pp. 40–41](https://archive.org/details/amiga-computing-issue-27-august-1990-optimized-1/page/n39/mode/1up) – Jeff Walker, 86%
+[^ref-42]: [Amiga Format #13 (August 1990), p. 63](https://archive.org/details/AmigaFormatMagazine_201902/Amiga_Format_Issue_013_1990_08_Future_Publishing_GB/page/n62/mode/1up) – Nick Walkland, 54%
+[^ref-43]: [Zzap!64 #64 (August 1990)](https://archive.org/details/zzap064-aug90/page/n22/mode/1up) – Amiga, 57%
+[^ref-44]: [Sierra News Magazine, Spring 1990, pp. 42–43](https://archive.org/details/007_Sierra_News_Magazine_Volume_3_Number_1_Spring_1990/page/n41/mode/1up) – order form: $49.95; Amiga and Apple IIGS versions due in the first quarter
+[^ref-45]: [U.S. Copyright Office, PA0000661725](https://publicrecords.copyright.gov/detailed-record/voyager_11479880) – Manhunter II.; first published July 18, 1989; registered August 25, 1992
+[^ref-46]: [Sierra News Magazine, Autumn 1989, p. 8](https://archive.org/details/006_Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989/page/n7/mode/1up) – "Manhunter San Francisco", with the Murrys
+[^ref-47]: [Tilt #71 (November 1989), pp. 136–137](https://archive.org/details/Tilt071/page/n136/mode/1up) – Dany Boolauck, DOS, interest 17 (in French)
+[^ref-48]: [Amiga Action #11 (August 1990), pp. 72–73](https://archive.org/details/amiga-action-11/page/n74/mode/1up) – 80%
+[^ref-49]: [The Adventure Gamer – Game 30: Manhunter 2 – Won! (April 10, 2013)](https://advgamer.blogspot.com/2013/04/game-30-manhunter-2-won.html) – the last day and the ending
+[^ref-50]: [The Games Machine #24 (November 1989), p. 68](https://archive.org/details/thegamesmachine-24/page/n67/mode/1up) – DOS, 82%
+[^ref-51]: [Joystick #7 (July–August 1990), p. 200](https://archive.org/details/joystick007/page/n199/mode/1up) – Duy Minh, Amiga, 89% (in French)
+[^ref-52]: [The Adventure Gamer – Game 30: Manhunter 2 – Merry Murry Mockery (March 24, 2013)](https://advgamer.blogspot.com/2013/03/game-30-manhunter-2-merry-murry-mockery.html) – the Murrys' messages on screen
+[^ref-53]: [Power Play 12/1989, p. 66](https://archive.org/details/powerplay_1989-12/page/n65/mode/1up) – DOS, 82 (in German)
+[^ref-54]: [Power Play 7/1990, p. 117](https://archive.org/details/powerplay_1990-07/page/n116/mode/1up) – Amiga, 82% (in German)
+[^ref-55]: [Videogame & Computer World, November 1989](https://archive.org/details/VCW-1989-11/page/n21/mode/1up) – DOS, 8.2 (in Italian)
+[^ref-56]: [Amiga Joker 8–9/1990, p. 55](https://archive.org/details/AmigaJoker199008_and_09/page/n54/mode/1up) – 63% (in German)
+[^ref-57]: [Amiga-Magazin 8/1990, p. 92](https://archive.org/details/AmigaMagazin199008/page/n89/mode/1up) – Rainer Burhenne, 4.9 out of 12 (in German)
+[^ref-58]: [Sierra News Magazine, Autumn 1989, p. 13](https://archive.org/details/006_Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989/page/n12/mode/1up) – "Sierra's Top Ten Best Sellers", April 1 to July 31, 1989
+[^ref-59]: [Aktueller Software Markt 11/1989, p. 88](https://archive.org/details/asm_magazine-1989-11/page/n87/mode/1up) – Torsten Blum, Atari ST (in German)
+[^ref-60]: [Sierra News Magazine, Autumn 1989](https://archive.org/details/006_Sierra_News_Magazine_Volume_2_Number_2_Autumn_1989/page/n27/mode/1up) – the Apple IIGS version, "scheduled for release in early fall"
+[^ref-61]: [Sierra News Magazine, Summer 1990](https://archive.org/details/008_sierra_news_magazine_volume_3_number_2_summer_1990/page/n54/mode/1up) – order form without the Apple IIGS version

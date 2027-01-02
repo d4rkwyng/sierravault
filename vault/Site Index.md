@@ -586,7 +586,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Manhunter
 
 - **1988** — [[1988 - Manhunter - New York|Manhunter: New York]] — Last Updated: 2026-11-12
-- **1989** — [[1989 - Manhunter - San Francisco|Manhunter 2: San Francisco]] — Last Updated: 2026-12-07
+- **1989** — [[1989 - Manhunter - San Francisco|Manhunter 2: San Francisco]] — Last Updated: 2027-01-02
 
 ## Metaltech
 
