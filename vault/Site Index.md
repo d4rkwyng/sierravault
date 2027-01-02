@@ -648,7 +648,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Phantasmagoria
 
-- **1995** — [[1995 - Phantasmagoria|Phantasmagoria]] — Last Updated: 2026-12-07
+- **1995** — [[1995 - Phantasmagoria|Phantasmagoria]] — Last Updated: 2027-01-02
 - **1996** — [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria: A Puzzle of Flesh]] — Last Updated: 2026-12-23
 
 ## Pharaoh

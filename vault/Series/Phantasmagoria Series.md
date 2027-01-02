@@ -7,18 +7,18 @@ first_release: 1995
 last_release: 1996
 total_games: 2
 genre: "Horror, FMV Adventure"
-last_updated: "2026-12-03"
+last_updated: "2027-01-02"
 ---
 
 # Phantasmagoria Series
 
-<small style="color: gray">Last updated: December 3, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
 The Phantasmagoria series is Sierra's two-game foray into mature-rated full-motion-video horror — [[1995 - Phantasmagoria|Phantasmagoria]] (1995) designed by [[Roberta Williams]] and [[1996 - Phantasmagoria - A Puzzle of Flesh|Phantasmagoria: A Puzzle of Flesh]] (1996) designed by [[Lorelei Shannon]]. The two titles share branding and atmosphere but tell unrelated stories — Sierra initially intended the Phantasmagoria title to be a horror anthology, with each installment telling a different story in a different style.[^ref-1][^ref-2]
 
-The series is significant for three reasons: it represents [[Roberta Williams]]'s pivot away from family-fairy-tale adventure into horror aimed at adults; it produced Sierra's best-selling game to that point (the original *Phantasmagoria* sold 300,000 units in its first weekend;[^ref-1][^ref-11] Sierra's July 1996 10-K reported more than 600,000 copies sold, and Roberta Williams later recalled more than a million in less than a year; the Digital Antiquarian calls it "the best-selling game ever released by an independent Sierra")[^ref-25][^ref-26][^ref-3]; and it tested the commercial limits of mature adventure-game content. The first game carried an ESRB "M" rating, was refused classification in Australia, was declined by CompUSA before release, and was condemned by religious organizations and politicians.[^ref-1][^ref-3]
+The series is significant for three reasons: it represents [[Roberta Williams]]'s pivot away from family-fairy-tale adventure into horror aimed at adults; it produced Sierra's best-selling game to that point (the original *Phantasmagoria* sold 300,000 units in its first weekend, according to a Business Wire article cited by IEEE Spectrum;[^ref-11] Sierra's July 1996 10-K reported more than 600,000 copies sold, and Roberta Williams later recalled more than a million in less than a year; the Digital Antiquarian calls it "the best-selling game ever released by an independent Sierra")[^ref-25][^ref-26][^ref-3]; and it tested the commercial limits of mature adventure-game content. The first game carried an ESRB "M" rating, was refused classification in Australia, was declined by CompUSA before release, and was condemned by religious organizations and politicians.[^ref-1][^ref-3]
 
 ## Series Timeline
 
