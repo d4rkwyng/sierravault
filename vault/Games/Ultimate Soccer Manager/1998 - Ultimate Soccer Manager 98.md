@@ -9,150 +9,192 @@ platforms: [Windows]
 series: Ultimate Soccer Manager
 engine: null
 protagonist: Football Club Manager
-sierra_lineage: Sierra Published
-last_updated: '2026-12-21'
-description: Ultimate Soccer Manager 98 is a 1998 football management game for Windows
-  95, developed by Impressions and published by Sierra, covering six European national
-  leagues in the 1997-98 season.
+sierra_lineage: Sierra Label (Impressions)
+last_updated: '2027-01-02'
+description: Ultimate Soccer Manager 98 is a 1998 football management game for Windows by Impressions and Sierra, with leagues from six European countries.
 tags: [1990s, sierra, impressions, ultimate-soccer-manager, sports-management]
 ---
 # Ultimate Soccer Manager 98
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
-Ultimate Soccer Manager 98 (USM 98) is a football management game for Windows 95, developed by Impressions and published by Sierra in 1998[^ref-61][^ref-55]. It was the third game in the series, and the first in the series to run the national leagues of six countries in one executable: England, Scotland, Italy, Germany, France and Spain[^ref-61][^ref-56][^ref-59][^ref-50]. The player can take charge as a coach, who handles only the team, or as a manager, who also runs the club's finances and stadium[^ref-50][^ref-55]. The series' optional "darker side" remained, with betting on matches and "bungs"[^ref-51][^ref-55].
+Ultimate Soccer Manager 98 is a 1998 football management game for Windows 95, made by [[Impressions Games]] in Britain and published by Sierra.[^ref-55][^ref-58] It is the third game in the series.[^ref-51]
 
-UK reviews were split. Ultimate PC gave it 88 out of 100 and called it "level on points with Championship Manager 2", while PC Zone gave it 60% and concluded "CM2 good, other bad"[^ref-59][^ref-56]. Across 13 reviews, MobyGames' critic average is 71%[^ref-63]. PC Gamer's UK top 20 for August 1998 showed it at number nine, down from number one the month before[^ref-60].
+The player runs a football club, either as a coach who looks after the team or as a manager who also handles the money and the stadium.[^ref-55] There are six countries to choose from: England, Scotland, Italy, France, Spain and Germany.[^ref-56] Players can also bet on matches and offer bribes.[^ref-55]
+
+Reviews were split. Ultimate PC gave it 88 out of 100, but PC Zone gave it 60 and Germany's PC Player only 40.[^ref-59][^ref-56][^ref-67] It sold well in Britain, where it topped PC Gamer's chart in the summer of 1998.[^ref-60]
 
 > [!info]- Game Info
-> **Developer:** [[Impressions Games]] (Impressions UK)[^ref-61][^ref-55][^ref-58]
+> **Developer:** [[Impressions Games]][^ref-55]
 > **Designer:** Mark Howman, Andrew Prime, Neal Sumsion[^ref-62]
-> **Publisher:** [[Sierra On-Line]][^ref-61][^ref-56]
-> **Platforms:** Windows 95[^ref-61][^ref-53]
+> **Producer:** Mark Howman[^ref-52]
+> **Executive Producer:** [[David Lester]][^ref-52]
+> **Programmer:** Andrew Prime[^ref-62]
+> **Art Director:** Martin Povey[^ref-62]
+> **Composer:** Andi McGinty, Richard Parret[^ref-62]
+> **Publisher:** [[Sierra On-Line]][^ref-56]
+> **Platforms:** Windows[^ref-61]
 > **Release Year:** 1998[^ref-61]
 > **Series:** Ultimate Soccer Manager
 > **Protagonist:** Football Club Manager
-> **Producer:** Mark Howman; [[David Lester]] (executive producer)[^ref-62][^ref-52]
-> **Programmer:** Andrew Prime[^ref-62][^ref-52]
-> **Artist:** Martin Povey (art director)[^ref-62][^ref-52]
-> **Composer:** Andi McGinty, Richard Parret[^ref-62]
-> **Sierra Lineage:** Sierra Published
+> **Sierra Lineage:** Sierra Label (Impressions)
 
 ## Gameplay
 
-### Interface and Controls
+### Running the Club
 
-USM 98 keeps the series' presentation, in which each part of the club is a room and options are reached by clicking objects in it[^ref-61][^ref-50]. The official site said the rooms had "all-new, lovely pictures" and that the player was never "more than 2 or 3 mouse-clicks away" from any task[^ref-50]. The television in the office brings up "Sierratext", the game's teletext service with results and statistics[^ref-55][^ref-61]. PC Zone noted that drop-down menus were much quicker than the rooms, "Which makes you wonder why they bothered"[^ref-56]. The game runs at 640×480 and is controlled with the mouse[^ref-64][^ref-53].
+Each part of the club is a room, and clicking on things in it opens the options.[^ref-61] PC Zone pointed out that the drop-down menus were much quicker, "which makes you wonder why they bothered" with the rooms.[^ref-56] The office television shows results and statistics on "Sierratext", the game's version of teletext.[^ref-55][^ref-61]
 
-### Structure and Progression
+At the start, the player picks one of two jobs, and can't change it later:[^ref-12]
 
-At the start the player chooses to play as manager or coach. A coach deals with the squad, contracts and training. A manager also sets ticket prices, sells sponsorship and rebuilds the ground[^ref-59][^ref-55][^ref-50]. Fuller FM notes that the choice cannot be changed later[^ref-12]. The difficulty level sets the starting transfer budget. PC Zone reported £20 million on the easiest setting, even for a club like Doncaster[^ref-56][^ref-12]. Up to eight people can play on one PC, taking turns[^ref-59][^ref-61]. MobyGames lists the leagues as all five nationwide leagues in England, four in Scotland, both Bundesligas and the Regionalliga in Germany, and two divisions each in Spain, France and Italy[^ref-61].
+- **Coach:** Looks after the squad, contracts and training.[^ref-59]
+- **Manager:** Does all that, and also sets prices, sells advertising and improves the ground.[^ref-59][^ref-55]
 
-All six leagues run every week, so the player can follow results in every division, apply for jobs abroad and buy players from any of them[^ref-50]. PC Review counted "half a dozen different countries" to choose from[^ref-58]. The game covers the 1997–98 season. The Cutting Room Floor describes version 1.0 as "the original 97/98 version"[^ref-9][^ref-12]. The chairman sets a target for the season and for each match, and reports how happy he is with the manager[^ref-50].
+The chairman sets targets for the season and for each match.[^ref-50] The difficulty level decides how much money there is to spend. On the easiest one, even a small club like Doncaster starts with £20 million.[^ref-56] Up to eight people can take turns on one PC.[^ref-59]
 
-Players now have positions defined by their skills, and a favoured side. Intensive training can retrain a player for a new position[^ref-61]. An in-game editor can change almost every statistic, except a player's potential[^ref-61]. MobyGames notes that players no longer have a personality trait[^ref-61]. Ultimate PC explained that the statistics "can be taken at face value", unlike those in Championship Manager 2[^ref-59].
+### Leagues and Players
 
-### Transfers, Tactics and Matches
+All six countries' leagues run at the same time, so the player can follow any of them, buy from any club and apply for jobs abroad.[^ref-50] PC Joker counted 21 leagues in all.[^ref-66] The teams are those of the 1997–98 season.[^ref-67]
 
-The official site said the transfer system of USM 2 had been "replaced with an 'exciting new one'"[^ref-50]. A search screen finds players by criteria such as nationality, age, contract length and ratings, and scouts can be sent to watch them[^ref-50]. The manager first agrees a fee with the club, possibly including other players or staged payments, and then negotiates the contract and bonuses with the player's agent[^ref-50][^ref-58]. Offers and replies go back and forth by fax, which MobyGames notes can delay a transfer by two weeks[^ref-61][^ref-12]. PC Review listed "Very realistic transfer negotiations" as the game's main strength[^ref-58].
+Players now have set positions and a favored side, though training can teach them a new position. An editor can change most of their statistics.[^ref-61] Ultimate PC liked that the numbers "can be taken at face value", unlike those in Championship Manager 2.[^ref-59]
 
-A tactics editor lets the player set where each player stands depending on where the ball is, and create special moves and set pieces[^ref-59][^ref-56][^ref-55]. Matches can be watched or skipped with an instant result[^ref-56][^ref-12]. PC Review described a side-on view that scrolls to show about half the pitch[^ref-58]. The official site stressed that the player could give instructions and make substitutions but "can't control the players directly"[^ref-50]. Matches have full commentary[^ref-50]. After important games, a newspaper journalist may ask the manager questions[^ref-55][^ref-58].
+Some later sources say there were only five countries, and that Spain arrived with the 98-99 update.[^ref-4][^ref-12] Magazines from 1998 and the official site all include Spain.[^ref-50][^ref-56][^ref-58][^ref-68]
 
-### Finances and the "Darker Side"
+### Transfers
 
-In manager mode, the player prices everything from burgers and lager to team bobble hats, and sells advertising in the programme and around the pitch[^ref-55][^ref-58]. The official site said the financial data had been "completely redone, using real club accounts". It also said a club could apply for a grant to improve its stadium or float on the Stock Exchange[^ref-50].
+The transfer system was new.[^ref-50] The manager first agrees a fee with the other club, then settles the contract with the player's agent.[^ref-50][^ref-58] Offers go back and forth by fax, which can take two weeks.[^ref-61] PC Review thought this was the best part of the game.[^ref-58]
 
-The game's description on the official site admitted to "the darker side of football". The player could bet on matches and offer bungs, and would see player fights and crowd violence. It added: "We're not in favour of these elements, but we do admit that they exist and play a part in the game of football today."[^ref-51] CVG listed betting on games, paying teams to lose and offering bungs among the game's "little touches"[^ref-55]. Fuller FM reports that the game opens with a disclaimer saying that the use of real names "does not imply and should not be taken to imply… that any of them have engaged or are liable to engage in any corrupt practice"[^ref-12].
+### Tactics and Matches
+
+A tactics editor sets where each player stands depending on where the ball is. It can also be used to plan set pieces and special moves.[^ref-59][^ref-56] PC Action called it brilliant.[^ref-69]
+
+Matches are shown from the side or from above, with spoken commentary. They can be sped up to 16 times normal speed or skipped.[^ref-70][^ref-56] The player can give orders and make substitutions, but doesn't control the footballers.[^ref-50]
+
+### The Darker Side
+
+Players can bet on games, pay other teams to lose and offer "bungs", or bribes.[^ref-55] The official site defended this: "We're not in favour of these elements, but we do admit that they exist and play a part in the game of football today."[^ref-51]
+
+The game opens with a notice saying that using real names does not mean that any real person has taken part in "any corrupt practice".[^ref-12]
 
 ## Reception
 
-### Contemporary Reviews
+| Publication | Score |
+|---|---|
+| Privat Computer PC (Denmark) | 90%[^ref-63] |
+| Ultimate PC (UK), May 1998 | 88/100[^ref-59] |
+| GamesMaster (Italy), July 1998 | 88[^ref-70] |
+| PC Jeux (France) | 88%[^ref-63] |
+| Génération 4 (France), 1998 | 5/6[^ref-68] |
+| Computer and Video Games (UK), June 1998 | 4/5[^ref-55] |
+| PC Review (UK), July 1998 | 8/10[^ref-58] |
+| PC Player (Denmark) | 8/10[^ref-63] |
+| Joystick (France), July–August 1998 | 78[^ref-71] |
+| Game World Navigator (Russia) | 75%[^ref-63] |
+| PC Action (Germany), August 1998 | 68%[^ref-69] |
+| PC Games (Germany), August 1998 | 64%[^ref-72] |
+| PC Joker (Germany), August 1998 | 63%[^ref-66] |
+| PC Zone (UK), June 1998 | 60[^ref-56] |
+| Game Express (Austria) | 52%[^ref-63] |
+| GameStar (Germany), August 1998 | 48%[^ref-73] |
+| PC Player (Germany), August 1998 | 40[^ref-67] |
+| MobyGames average | 71% from 13 reviews[^ref-63] |
 
-| Publication | Score | Notes |
-|-------------|-------|-------|
-| Privat Computer PC (Denmark) | 90% | Via MobyGames[^ref-63] |
-| Ultimate PC #9 (May 1998) | 88/100 | "Hot Property" award[^ref-59] |
-| Games Master (June 1998) | 88% | Via MobyGames[^ref-63] |
-| PC Jeux (July 1998) | 88% | As *Football Manager 98*; via MobyGames[^ref-63] |
-| Génération 4 #112 (July 1998) | 83% | As *Football Manager 98*; via MobyGames[^ref-63] |
-| PC Review #83 (July 1998) | 8/10 | Reviewed by Graham Southorn[^ref-58] |
-| Computer and Video Games #199 (June 1998) | 4/5 | Reviewed by Ed Lomas[^ref-55] |
-| PC Player (Denmark) | 8/10 | Via MobyGames[^ref-63] |
-| Game World Navigator | 75% | Via MobyGames[^ref-63] |
-| PC Action (Germany, July 1998) | 68% | Via MobyGames[^ref-63] |
-| PC Games (Germany, July 1998) | 64% | Via MobyGames[^ref-63] |
-| PC Joker (July 1998) | 63% | As *DSF Manager '98*; via MobyGames[^ref-63] |
-| PC Zone #64 (June 1998) | 60% | Reviewed by Patrick McCarthy[^ref-56] |
-| Game Express (Austria, June 1998) | 52% | Via MobyGames[^ref-63] |
-| GameStar (Germany, July 1998) | 48% | Via MobyGames[^ref-63] |
-| PC Player (Germany, July 1998) | 40% | Via MobyGames[^ref-63] |
+### Britain
 
-UK reviewers mostly measured the game against Eidos' Championship Manager 2. Ultimate PC concluded that it "certainly holds its own against this tough opposition", and praised its "excellent match engine"[^ref-59]. CVG's Ed Lomas called it "The easiest PC football management sim to play", and wrote: "Hardcore management fans will still probably favour Championship Manager, but USM 98 is definitely a worthy alternative."[^ref-55] PC Review gave it eight out of ten, but noted that "Players run in straight lines on the field"[^ref-58].
+British critics compared it with Championship Manager 2. Ultimate PC called the two games level, and gave this one its "Hot Property" award.[^ref-59] Ed Lomas of Computer and Video Games found it "the easiest PC football management sim to play", but expected serious fans to stay with Championship Manager.[^ref-55]
 
-PC Zone's Patrick McCarthy was much harsher. He listed faults such as wrong player names and slow substitutions, and wrote that the game had "probably taken a step backwards in real terms". His verdict: "I started off not minding it. Now I want to watch it die a horrible death."[^ref-56] In The Independent of 8 May 1998, David Gordon said the game lacked "addiction" and "falls just short of being a complete success"[^ref-45]. The official site quoted 9/10 from BBC's *Live and Kicking*, and The Daily Telegraph's "Connected" section saying the game "exudes quality"[^ref-54].
+Patrick McCarthy of PC Zone complained of wrong player names and slow substitutions, and ended: "I started off not minding it. Now I want to watch it die a horrible death."[^ref-56] David Gordon of The Independent wrote that it "falls just short of being a complete success".[^ref-45]
 
-German magazines scored it lower. PC Games and PC Player both complained that the German version used heavily altered club and player names. PC Games put this down to the lack of a licence[^ref-63]. MobyGames' critic average is 71% from 13 reviews[^ref-63].
+### France and Italy
 
-### Sales
+Cedric Gasperini of Génération 4 called it "une pure merveille" ("a pure marvel") for football fans.[^ref-68] Joystick thought it a success, though its player data was thinner than Championship Manager's.[^ref-71] Italy's GamesMaster found it deeper than its rival Premier Manager.[^ref-70]
 
-In PC Gamer's official UK top 20 for its August 1998 issue, USM 98 stood at number nine, down from number one the previous month[^ref-60].
+### Germany
 
-### Modern Assessment
+German magazines liked it least. The game had no license from the German football association, so clubs and players had garbled names. 1. FC Kaiserslautern, for example, became "1. FC Keosirsleatirn".[^ref-73][^ref-72] Players could repair the names in the editor, but PC Player thought it was hardly worth the effort.[^ref-66][^ref-67] GameStar summed the game up as "more options, less fun".[^ref-73]
 
-In a 2022 retrospective, Fuller FM rated the game four stars ("Premier League"). The writer called it "a very fun, quirky game that looked and (often) played great at the time". He added: "Nearly 25 years on, the usage of obsolete technology such as teletext and faxes really dates this game."[^ref-12] He also noted that it will not run on Windows 10 or 11 but works in a Windows 95 or 98 virtual machine[^ref-12].
+### Later Views
+
+Chris Fuller of Fuller FM gave it four stars in 2022, and called it "a very fun, quirky game that looked and (often) played great at the time".[^ref-12]
 
 ## Development
 
-### Origins
+### Making the Game
 
-In February 1998, PC Zone described Impressions as "on the verge of releasing their third management game in as many years". Its preview listed a February 1998 release[^ref-57]. The preview reported that player data had been gathered "with the co-operation of some 120 footie fanzines", and that the transfer market would hold "some 10,000 players"[^ref-57]. The official site said that USM 98 was "a very substantially revised game from USM2", with "most of the changes … beneath the surface"[^ref-51].
+The official site called it "a very substantially revised game from USM2", with most of the changes "beneath the surface".[^ref-51] Impressions gathered its player data with help from about 120 football fanzines.[^ref-57]
 
-The game was developed by Impressions' UK studio[^ref-55][^ref-58]. CVG listed it as "Released by Sierra", while PC Review and Ultimate PC named Cendant as the publisher[^ref-55][^ref-58][^ref-59]. In the US, Sierra's InterAction catalogue for Spring 1998 listed "Ultimate Soccer Manager '98" among the Sierra Sports titles "Coming Soon!"[^ref-49].
+The official site lists the team:[^ref-52]
 
-### Production
-
-MobyGames credits the design to Mark Howman, Andrew Prime and Neal Sumsion[^ref-62]. The official site's team page gives these roles[^ref-52]:
-- **Executive producer:** [[David Lester]], who founded Impressions in 1988
-- **Producer and designer:** Mark Howman, who joined the company in 1990 as a technical support assistant
-- **Lead programmer:** Andy Prime, who had worked on the series since December 1993
+- **Executive producer:** David Lester
+- **Producer and designer:** Mark Howman
+- **Lead programmer:** Andy Prime
 - **QA manager:** Neal Sumsion
 - **Art director:** Martin Povey
-- **Graphic artists:** Gary Bendelow and Daniel Shutt
-- **Research:** Mark Murray, who researched player and team data and coordinated the licensing of the real company logos used in the game
+- **Artists:** Gary Bendelow, Daniel Shutt
+- **Research:** Mark Murray
 
-MobyGames adds music by Andi McGinty and Richard Parret, sound effects by Matinee Sound and Vision, and voiceovers by Steve Brennan[^ref-62].
+MobyGames adds music by Andi McGinty and Richard Parret, and voices by Steve Brennan.[^ref-62]
 
-### Technical Specifications
+### Release
 
-The official requirements were Windows 95, a Pentium 75 (Pentium 120 recommended) and 16 MB of RAM. The game also needed a 2× CD-ROM drive, 60 MB of free disk space plus about 5 MB per saved game, and a DirectX 5–compatible graphics card with at least 1 MB of memory[^ref-53]. MobyGames lists 640×480 full-screen video, mouse control and printer support[^ref-64]. It was rated Everyone by the ESRB, 11+ by ELSPA, G by the ACB and 0 by the USK[^ref-64].
+PC Zone's preview expected the game in February 1998.[^ref-57] The readme on the CD is dated March 26, and reviews appeared in Britain by early May.[^ref-7][^ref-45] The German and French versions were on sale by the summer.[^ref-74][^ref-71] Sierra also listed the game as "coming soon" in its American magazine, but no sign of a release there has been found.[^ref-49]
 
-### Version History
+| Country | Title | Price |
+|---|---|---|
+| Britain | Ultimate Soccer Manager 98 | £34.99 to £39.99[^ref-55][^ref-59] |
+| Germany | DSF Fußball Manager 98 | About 40 to 70 marks[^ref-67][^ref-72] |
+| France | Football Manager 98 | About 300 francs[^ref-75] |
+| Italy | Ultimate Soccer Manager '98 | 90,000 lire[^ref-70] |
 
-| Version | Date | Notes |
-|---------|------|-------|
-| 1.0 | 1998 | Original release with 1997–98 season data[^ref-9] |
-| 1.0.1 patch | — | Changes undocumented[^ref-9] |
-| 1.0.1.1 patch | — | Said to fix a crash in the eighth season, plus some video-card and processor bugs[^ref-9][^ref-12] |
-| *DSF Fussball Manager '98* | — | German title[^ref-61][^ref-63] |
-| *Football Manager 98* | — | French title[^ref-61][^ref-63] |
+DSF was a German sports television channel. The game carried its logo.[^ref-73]
 
-Version 2.00 became [[1999 - Ultimate Soccer Manager 98-99]][^ref-9]. The Cutting Room Floor also documents unused sound files for the underground garage screen. Their `.old` extension disables them[^ref-9].
+### Updates
 
-**League count:** Wikipedia says USM 98 had five leagues[^ref-4], and Fuller FM lists five European leagues (England, France, Germany, Italy and Scotland), adding that the update disk also allows managing in the Netherlands or Spain[^ref-12]. The Cutting Room Floor says v2.00 added the Spanish and Dutch top two divisions[^ref-9]. The official site and contemporary reviews all list six, including Spain[^ref-50][^ref-56][^ref-58][^ref-59][^ref-45], so the sources conflict on whether Spain shipped with the original release.
+A patch to version 1.0.1.1 fixed a crash in the eighth season.[^ref-76] Version 2.00 was sold as [[1999 - Ultimate Soccer Manager 98-99|Ultimate Soccer Manager 98-99]].[^ref-9]
+
+### System Requirements
+
+| Item | Minimum | Recommended |
+|---|---|---|
+| Processor | Pentium 75 | Pentium 120 |
+| Memory | 16 MB | |
+| CD-ROM | Double speed | Quad speed |
+| Hard disk | 65 MB | 90 MB free |
+| Graphics | 1 MB, DirectX 5 | |
+
+These come from the readme on the CD.[^ref-7]
 
 ## Legacy
 
-Series: USM 98 followed [[1995 - Ultimate Soccer Manager]] and [[1996 - Ultimate Soccer Manager 2]], and was followed by [[1999 - Ultimate Soccer Manager 98-99]][^ref-61]. A planned USM 2000 was cancelled. Games That Weren't reports that "some of the old team decided to leave Impressions". It says Sierra cancelled the game when its Christmas 2000 deadline could not be met[^ref-43].
+### Sales
+
+No sales figures have been found, but the game did well in the charts:
+
+- **PC Gamer (UK):** Number one, then ninth in the August 1998 issue.[^ref-60]
+- **Chart-Track (UK):** Fourth in PC Zone's July issue and fifth in August, after nine weeks on the chart.[^ref-77][^ref-78]
+- **Germany:** New at number 11 in GameStar's August chart.[^ref-79]
+
+"We still can't believe Ultimate Soccer Manager is doing so well," wrote PC Zone.[^ref-77]
+
+### The Cancelled Sequel
+
+Ultimate Soccer Manager 2000 was planned but never released. According to Games That Weren't, some of the old team had left Impressions, and the new one started the game again. Sierra cancelled it when it could not be ready for Christmas 2000.[^ref-43]
+
+### Playing It Today
+
+The game doesn't run on Windows 10 or 11. Fuller FM says it works in a virtual machine with Windows 95 or 98.[^ref-12]
 
 ## Downloads
 
-The game is not sold on Steam or GOG as of December 21, 2026.
+**Purchase / Digital Stores**
+- Not sold on GOG or Steam
 
 **Download / Preservation**
-- [MyAbandonware – Ultimate Soccer Manager 98](https://www.myabandonware.com/game/ultimate-soccer-manager-98-yo0)[^ref-65]
-- [Internet Archive – Ultimate Soccer Manager 98 (CD image)](https://archive.org/details/ultimate-soccer-manager-98)[^ref-7]
+- [My Abandonware](https://www.myabandonware.com/game/ultimate-soccer-manager-98-yo0)
+- [Internet Archive – CD image](https://archive.org/details/ultimate-soccer-manager-98)
+- [Sierra Help – updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/UltimateSoccerManagerUpdates.html)
 
 ## See Also
 
@@ -163,26 +205,36 @@ The game is not sold on Steam or GOG as of December 21, 2026.
 
 ## References
 
-[^ref-4]: [Wikipedia – Ultimate Soccer Manager](https://en.wikipedia.org/wiki/Ultimate_Soccer_Manager) – USM 98 section gives five leagues (marked "citation needed")
-[^ref-7]: [Internet Archive – Ultimate Soccer Manager 98 PC](https://archive.org/details/ultimate-soccer-manager-98) – preserved CD image (USM98PC.iso)
-[^ref-9]: [The Cutting Room Floor – Ultimate Soccer Manager '98](https://tcrf.net/Ultimate_Soccer_Manager_'98) – version 1.0 "the original 97/98 version"; patches 1.0.1 and 1.0.1.1; v2.00; unused sounds
-[^ref-12]: [Fuller FM – Retro Review: Ultimate Soccer Manager 98 (2022)](https://fullerfm.com/2022/10/19/retro-review-ultimate-soccer-manager-98/) – disclaimer text, manager/coach choice, fax transfers, instant result, eighth-season crash, four-star rating
-[^ref-43]: [Games That Weren't – Ultimate Soccer Manager 2000](https://www.gamesthatwerent.com/2020/12/ultimate-soccer-manager-2000/) – cancelled USM 2000
-[^ref-45]: [The Independent – PC Review: Ultimate Soccer Manager '98 (8 May 1998)](https://web.archive.org/web/20220706232447/http://www.independent.co.uk/life-style/pc-review-ultimate-soccer-manager-98-sierra-cdrom-1160508.html) – David Gordon's review; six countries; up to eight players; £34.99
-[^ref-49]: [InterAction Issue 34 (Spring 1998), "Pure Sport, Pure Realism", p. 43](https://archive.org/details/inter-action-issue-34-spring-1998/page/n44/mode/2up) – Sierra Sports "Coming Soon!" list includes "Ultimate Soccer Manager '98"
-[^ref-50]: [Official site – "What's New for '98" (Wayback, 6 December 1998)](https://web.archive.org/web/19981206022418/http://www.ultimatesoccer.com:80/new'98.htm) – six leagues, new transfer system, coach mode, match view, chairman objectives, finances
-[^ref-51]: [Official site – Game Description (Wayback, 3 February 1999)](https://web.archive.org/web/19990203180715/http://www.ultimatesoccer.com/game.htm) – "third installment"; "darker side of football" statement
-[^ref-52]: [Official site – Development Team (Wayback, 6 December 1998)](https://web.archive.org/web/19981206101334/http://www.ultimatesoccer.com/bio.htm) – team roles and biographies
-[^ref-53]: [Official site – Tech Info (Wayback, 8 February 1999)](https://web.archive.org/web/19990208233716/http://www.ultimatesoccer.com/techinfo.htm) – system requirements
-[^ref-54]: [Official site – Press (Wayback, 6 December 1998)](https://web.archive.org/web/19981206043229/http://www.ultimatesoccer.com/press.htm) – press quotes (BBC Live and Kicking, The Daily Telegraph)
-[^ref-55]: [Computer and Video Games #199 (June 1998), review, p. 56](https://archive.org/details/Computer_and_Video_Games_Issue_199_1998-06_EMAP_Images_GB/page/n80/mode/2up) – Ed Lomas review, 4/5; by Impressions UK, released by Sierra, £34.99, 1–8 players
-[^ref-56]: [PC Zone #64 (June 1998), review, pp. 92–93](https://archive.org/details/PC_Zone_64_June_1998/page/n91/mode/2up) – Patrick McCarthy review, 60%; six leagues; publisher Sierra, £39.95
-[^ref-57]: [PC Zone #60 (February 1998), "First Encounter" preview, p. 38](https://archive.org/details/PC_Zone_60_February_1998/page/n39/mode/2up) – Steve Hill preview; six leagues, 120 fanzines, 10,000 players; release "February 98"
-[^ref-58]: [PC Review #83 (July 1998), review, p. 47](https://archive.org/details/pc-review-83/page/n46/mode/2up) – Graham Southorn review, eight out of ten; developer Impressions UK, publisher Cendant, £34.99
-[^ref-59]: [Ultimate PC #9 (May 1998), review, pp. 84–86](https://archive.org/details/ultimate-pc-09/page/n83/mode/2up) – 88/100 "Hot Property"; six leagues; up to eight players; publisher Cendant
-[^ref-60]: [PC Gamer UK #58 (August 1998), "The Official PC Gamer Top 20", p. 54](https://archive.org/details/pc-gamer-uk-issue-58-august-1998/page/n56/mode/2up) – "9 (1) Ultimate Soccer Manager 98 – Sierra"
-[^ref-61]: [MobyGames – Ultimate Soccer Manager 98](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/) – Windows 1998; Sierra On-Line / Impressions Games; alternate titles; description (leagues, positions, personality trait, fax transfers, editor); series order
-[^ref-62]: [MobyGames – Ultimate Soccer Manager 98 credits (Windows)](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/credits/windows/) – design, programming, music, art director, producer credits
-[^ref-63]: [MobyGames – Ultimate Soccer Manager 98 reviews](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/reviews/) – 71% critic average from 13 ratings; individual magazine scores and excerpts
-[^ref-64]: [MobyGames – Ultimate Soccer Manager 98 specs](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/specs/) – Pentium, Windows 95, 16 MB, CD-ROM 2×, 640×480, 1–8 players, age ratings
-[^ref-65]: [MyAbandonware – Ultimate Soccer Manager 98](https://www.myabandonware.com/game/ultimate-soccer-manager-98-yo0) – preserved Windows release
+[^ref-4]: [Wikipedia – Ultimate Soccer Manager](https://en.wikipedia.org/wiki/Ultimate_Soccer_Manager) – five leagues
+[^ref-7]: [Internet Archive – CD image](https://archive.org/details/ultimate-soccer-manager-98) – Readme.txt, version 1.07, March 26, 1998
+[^ref-9]: [The Cutting Room Floor – Ultimate Soccer Manager '98](https://tcrf.net/Ultimate_Soccer_Manager_'98) – versions
+[^ref-12]: [Fuller FM – "Retro Review: Ultimate Soccer Manager 98" (October 19, 2022)](https://fullerfm.com/2022/10/19/retro-review-ultimate-soccer-manager-98/) – Chris Fuller
+[^ref-43]: [Games That Weren't – Ultimate Soccer Manager 2000](https://www.gamesthatwerent.com/2020/12/ultimate-soccer-manager-2000/)
+[^ref-45]: [The Independent – review (May 8, 1998)](https://web.archive.org/web/20220706232447/http://www.independent.co.uk/life-style/pc-review-ultimate-soccer-manager-98-sierra-cdrom-1160508.html) – David Gordon
+[^ref-49]: [InterAction, Spring 1998, p. 43](https://archive.org/details/inter-action-issue-34-spring-1998/page/n44/mode/1up) – "Coming Soon!" list
+[^ref-50]: [Official site – "What's New for '98"](https://web.archive.org/web/19981206022418/http://www.ultimatesoccer.com:80/new'98.htm)
+[^ref-51]: [Official site – game description](https://web.archive.org/web/19990203180715/http://www.ultimatesoccer.com/game.htm)
+[^ref-52]: [Official site – development team](https://web.archive.org/web/19981206101334/http://www.ultimatesoccer.com/bio.htm)
+[^ref-55]: [Computer and Video Games no. 199 (June 1998), p. 56](https://archive.org/details/Computer_and_Video_Games_Issue_199_1998-06_EMAP_Images_GB/page/n80/mode/1up) – review by Ed Lomas, 4/5; £34.99
+[^ref-56]: [PC Zone no. 64 (June 1998), pp. 92–93](https://archive.org/details/PC_Zone_64_June_1998/page/n91/mode/1up) – review by Patrick McCarthy, 60
+[^ref-57]: [PC Zone no. 60 (February 1998), p. 38](https://archive.org/details/PC_Zone_60_February_1998/page/n39/mode/1up) – preview by Steve Hill
+[^ref-58]: [PC Review no. 83 (July 1998), p. 47](https://archive.org/details/pc-review-83/page/n46/mode/1up) – review by Graham Southorn, 8/10
+[^ref-59]: [Ultimate PC no. 9 (May 1998), pp. 84–86](https://archive.org/details/ultimate-pc-09/page/n83/mode/1up) – review, 88/100; £39.99
+[^ref-60]: [PC Gamer (UK) no. 58 (August 1998), p. 54](https://archive.org/details/pc-gamer-uk-issue-58-august-1998/page/n56/mode/1up) – "The Official PC Gamer Top 20", compiled with PC World
+[^ref-61]: [MobyGames – Ultimate Soccer Manager 98](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/)
+[^ref-62]: [MobyGames – credits](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/credits/windows/)
+[^ref-63]: [MobyGames – critic reviews](https://www.mobygames.com/game/568/ultimate-soccer-manager-98/reviews/)
+[^ref-66]: [PC Joker 8/98, p. 88](https://archive.org/details/pcjoker-juli-1998-images/page/n89/mode/1up) – review, 63% (in German)
+[^ref-67]: [PC Player 8/98, p. 130](https://archive.org/details/PC-Player-German-Magazine-1998-08/page/n95/mode/1up) – review by Thierry Miguet, 40; 40 marks (in German)
+[^ref-68]: [Génération 4 no. 112 (1998), pp. 142–144](https://archive.org/details/generation4-magazine-112/page/n143/mode/1up) – review by Cedric Gasperini, five stars out of six (in French)
+[^ref-69]: [PC Action 8/98, p. 112](https://archive.org/details/pc-action-1998-08/page/n111/mode/1up) – review, 68% (in German)
+[^ref-70]: [GamesMaster (Italy), July 1998, p. 76](https://archive.org/details/GamesMaster-1998-07/page/n77/mode/1up) – review, 88; 90,000 lire (in Italian)
+[^ref-71]: [Joystick no. 95 (July–August 1998), p. 150](https://archive.org/details/joystick095/page/n150/mode/1up) – review by Ivan Le Fou, 78 (in French)
+[^ref-72]: [PC Games 8/98, p. 142](https://archive.org/details/PC.Games.N071.1998.08-fl0n/page/n142/mode/1up) – review, 64%; 70 marks (in German)
+[^ref-73]: [GameStar 8/98, p. 105](https://archive.org/details/GameStar.N011.1998.08/page/n104/mode/1up) – review by Christian Schmidt, 48% (in German)
+[^ref-74]: [PC Action 7/98, p. 180](https://archive.org/details/pc-action-1998-07/page/n131/mode/1up) – Karstadt store chart, new at no. 18 (in German)
+[^ref-75]: [Génération 4 no. 112 (1998), p. 142](https://archive.org/details/generation4-magazine-112/page/n141/mode/1up) – price (in French)
+[^ref-76]: [Sierra Help – Ultimate Soccer Manager updates](https://sierrahelp.com/Patches-Updates/Patches-Updates-Games/UltimateSoccerManagerUpdates.html)
+[^ref-77]: [PC Zone no. 65 (July 1998), p. 32](https://archive.org/details/PC_Zone_65_July_1998/page/n31/mode/1up) – chart
+[^ref-78]: [PC Zone no. 66 (August 1998), p. 28](https://archive.org/details/pczone-066/page/n27/mode/1up) – chart
+[^ref-79]: [GameStar 8/98, p. 18](https://archive.org/details/GameStar.N011.1998.08/page/n17/mode/1up) – sales chart (in German)

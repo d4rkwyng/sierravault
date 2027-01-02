@@ -835,7 +835,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 - **1995** — [[1995 - Ultimate Soccer Manager|Ultimate Soccer Manager]] — Last Updated: 2026-12-20
 - **1996** — [[1996 - Ultimate Soccer Manager 2|Ultimate Soccer Manager 2]] — Last Updated: 2026-12-28
-- **1998** — [[1998 - Ultimate Soccer Manager 98|Ultimate Soccer Manager 98]] — Last Updated: 2026-12-21
+- **1998** — [[1998 - Ultimate Soccer Manager 98|Ultimate Soccer Manager 98]] — Last Updated: 2027-01-02
 - **1999** — [[1999 - Ultimate Soccer Manager 98-99|Ultimate Soccer Manager 98-99]] — Last Updated: 2026-12-31
 
 ## Valve
