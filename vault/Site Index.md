@@ -483,7 +483,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1993** — [[1993 - The Blue & the Gray|Edward Grabowski's The Blue & The Gray]] — Last Updated: 2027-01-01
 - **1994** — [[1994 - D-Day - The Beginning of the End|D-Day: The Beginning of the End]] — Last Updated: 2026-12-21
 - **1994** — [[1994 - Detroit|Detroit]] — Last Updated: 2026-12-21
-- **1995** — [[1995 - Breach 3|Breach 3]] — Last Updated: 2026-12-05
+- **1995** — [[1995 - Breach 3|Breach 3]] — Last Updated: 2027-01-02
 - **1995** — [[1995 - Casino De Luxe|Casino De Luxe]] — Last Updated: 2026-12-31
 - **1995** — [[1995 - Conqueror - A.D. 1086|Conqueror: A.D. 1086]] — Last Updated: 2027-01-02
 - **1995** — [[1995 - Powerhouse|PowerHouse]] — Last Updated: 2026-12-29
