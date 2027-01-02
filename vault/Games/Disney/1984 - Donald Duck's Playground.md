@@ -115,6 +115,7 @@ Sources disagree about who programmed the Commodore 64 original.
 |---|---|
 | Commodore 64 manual | "Designed by Al Lowe and the Walt Disney Personal Computer Software Staff"; no programmer named[^ref-37] |
 | Billboard, December 1984 | Chuck Benton "wrote" it[^ref-40] |
+| Al Lowe's Official Book of Leisure Suit Larry | Lists the Commodore 64 version among Benton's games[^ref-55] |
 | Chuck Benton, 2025 | Says they made it, but thinks it was for Atari and Apple computers, and isn't sure[^ref-54] |
 | MobyGames | Program by Chuck Benton, music by Al Lowe[^ref-26] |
 | Lemon64 | Coded by Al Lowe[^ref-14] |
@@ -232,3 +233,4 @@ Al Lowe offers the game as a free download. He writes that, as far as he knows, 
 [^ref-52]: [Sierra News Magazine, Summer 1990, p. 10](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990/page/n9/mode/1up) – company timeline
 [^ref-53]: [Computer Entertainer, July 1985, p. 14](https://archive.org/details/computer-entertainer-4-4/page/n1/mode/1up) – Apple II version listed as shipped in June
 [^ref-54]: [Spillhistorie – Chuck Benton and Softporn Adventure (December 5, 2025)](https://spillhistorie.no/2025/12/05/chuck-benton-and-softporn-adventure/) – interview
+[^ref-55]: [The Official Book of Leisure Suit Larry](https://archive.org/details/official-book-lsl) – Al Lowe and Ralph Roberts, p. 40
