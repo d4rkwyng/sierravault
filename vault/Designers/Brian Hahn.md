@@ -5,155 +5,134 @@ birth_year: null
 death_year: null
 notable_games: ["The Incredible Machine", "Sid & Al's Incredible Toons", "The Adventures of Willy Beamish", "Johnny Castaway"]
 companies: ["Dynamix", "Sierra On-Line", "GarageGames", "Spotkin"]
-last_updated: "2026-12-02"
+last_updated: "2027-01-02"
 ---
 # Brian Hahn
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
-Brian Hahn is an artist, art director and game designer, best known for his long run at Dynamix.[^ref-16] He was art director on [[1992 - The Incredible Machine|The Incredible Machine]] (the series was originally designed and coded by [[Kevin Ryan]] and produced by [[Jeff Tunnell]])[^ref-16][^ref-10] and went on to co-design its follow-ups, including [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]], [[1994 - The Incredible Machine 2|The Incredible Machine 2]] and the Contraptions games.[^ref-16] MobyGames credits him on 38 games.[^ref-18]
+Brian Hahn is an artist, art director and game designer who worked at Dynamix from 1987 to 2001.[^ref-1][^ref-16] He was art director of [[1992 - The Incredible Machine|The Incredible Machine]] and helped design most of the games that followed it, including [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]].[^ref-28][^ref-16]
 
-At Dynamix he was also an artist on adventure games such as [[1990 - Rise of the Dragon|Rise of the Dragon]], [[1991 - Heart of China|Heart of China]] and [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]], and art director on Trophy Bass (1995), Front Page Sports: Trophy Rivers (1997) and the 3-D Ultra Minigolf games.[^ref-16] Jeff Tunnell credits him with most of the gags in the Johnny Castaway screensaver (1992).[^ref-6] In 2013 he rejoined Tunnell and Ryan to work on Contraption Maker, the spiritual successor to The Incredible Machine.[^ref-17]
-
-His MobyGames biography says "His specialty is getting people excited about an idea and having a positive, upbeat attitude. He loves collaboration and encourages lots of communication and team-building."[^ref-3]
+Hahn also had a hand in two of Dynamix's best-known comic characters. [[Jeff Tunnell]] says [[1991 - The Adventures of Willy Beamish|Willy Beamish]] was Hahn's idea, and that Hahn came up with most of the gags in the [[1992 - Johnny Castaway|Johnny Castaway]] screensaver.[^ref-6]
 
 ## Career
 
-### Early Work
+### Early Career
 
-Hahn's first credit is as one of the team artists who "provided the computer graphics" for the Commodore 64 version of Dave Winfield's Batter Up! (1985).[^ref-16]
+Hahn's first known credit is on the Commodore 64 version of Dave Winfield's Batter Up! (1985), as one of the artists who drew its graphics.[^ref-16]
 
-### Dynamix Years (1987–2001)
+### Dynamix and Sierra Years (1987–2001)
 
-According to the Dynamix Wiki, Hahn joined Dynamix in December 1987 and left in October 2001.[^ref-1] His MobyGames biography says he worked as an art director, producer, music director and SFX director, worked with marketing, PR and QA, and directed localization.[^ref-3] His early Dynamix credits include graphics and animation for *Caveman Ugh-Lympics* (1988), graphics for Motocross (1989), and animation for [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]] (1989).[^ref-16]
+The Dynamix Wiki says Hahn joined the company in December 1987 and left in October 2001.[^ref-1] He began with graphics for Caveman Ugh-Lympics and Motocross, and animation for [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]].[^ref-16] He also appeared on screen twice in 1989: as Dr. Johnson in David Wolf, and as Lieutenant Jake Styles in [[1989 - A-10 Tank Killer|A-10 Tank Killer]].[^ref-22][^ref-23]
 
-He also appears in the cast of two 1989 Dynamix games: as Dr. Johnson in David Wolf: Secret Agent and as Lieutenant Jake Styles in [[1989 - A-10 Tank Killer|A-10 Tank Killer]].[^ref-16][^ref-2][^ref-22][^ref-23] The game itself, David Wolf, merges "digitized cinematic cutscenes" with bitmap and 3D animation.[^ref-19]
+He was then an artist on [[1990 - Stellar 7|Stellar 7]] and on Dynamix's three adventure games.[^ref-29][^ref-16] For [[1990 - Rise of the Dragon|Rise of the Dragon]], Robert Caracol drew the characters and settings in pen and ink. Hahn and a fellow artist then brought them to the screen, "with just the right color palette", as Computer Gaming World put it.[^ref-30]
 
-#### Adventure Game Era (1990–1991)
+From 1992 he was usually an art director. Besides The Incredible Machine and its sequels, he directed the art for two educational games, [[1992 - Quarky & Quaysoo's Turbo Science|Turbo Science]] and [[1993 - Turbo Learning - Mega Math|Mega Math]]. He did the same for [[1996 - Hunter Hunted|Hunter Hunted]] and [[1997 - 3-D Ultra MiniGolf|3-D Ultra Minigolf]], and shared the job on two fishing games.[^ref-16] His MobyGames biography says he also worked as a producer, music director and sound effects director.[^ref-3]
 
-Hahn was one of the artists on [[1990 - Rise of the Dragon|Rise of the Dragon]] (1990), [[1991 - Heart of China|Heart of China]] (1991) and [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] (1991), and an EGA artist on [[1991 - Nova 9 - The Return of Gir Draxon|Nova 9: The Return of Gir Draxon]] (1991); he is also credited as an artist on [[1990 - Stellar 7|Stellar 7]] (1990).[^ref-16] On Willy Beamish, Tunnell "joined forces with artist Brian Hahn and animator Sheri Wheeler",[^ref-8][^ref-9] and Tunnell has said "the original idea for Willy Beamish was Brian": a game about "a little kid frying ants with a magnifying glass".[^ref-6]
+### Post-Sierra Career
 
-#### The Incredible Machine Era (1992–1995)
+Hahn is credited on two 2002 games from GarageGames, Marble Blast and Chain Reaction.[^ref-16]
 
-[[1992 - The Incredible Machine|The Incredible Machine]] was designed and coded by [[Kevin Ryan]] and produced by [[Jeff Tunnell]];[^ref-10] Hahn was its art director.[^ref-16] He then designed and art-directed its follow-ups: MobyGames credits him among the designers of [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] (1993), [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]] (1994, original designers) and [[1994 - The Incredible Machine 2|The Incredible Machine 2]] (1994), and as art director on all three and on The Even More! Incredible Machine (1993). On Sid & Al's and The Incredible Toon Machine he also did the music and sound effects, and MobyGames lists a separate animation credit for him on The Incredible Toon Machine.[^ref-16][^ref-2] MobyGames files the 1995 Windows release of The Incredible Machine 2 under the alternate title "The Incredible Machine Version 3.0", the game the vault covers as [[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]]; Hahn is credited there as one of the designers, as art director and for manual artwork.[^ref-26][^ref-2]
+In May 2013 Tunnell announced Contraption Maker, a successor to The Incredible Machine, and said Hahn and [[Kevin Ryan]] were both working on it: "we have the entire original team that worked on TIM."[^ref-17] Hahn designed its cartoon characters.[^ref-31] The game went on sale in Steam Early Access in August 2013 and was finished in July 2014.[^ref-20][^ref-21][^ref-27]
 
-In 1992, Hahn also worked on [[1992 - Johnny Castaway|Johnny Castaway]]; the Dynamix Wiki credits him as art director and for the gags.[^ref-1] Asked about the "Gags" credit, Tunnell wrote: "Brian Hahn and I, but mostly Brian, came up with most of the gags. Brian is so funny, he is always the guy when thinking up funny characters and almost Vaudvillian stunts and pranks."[^ref-6]
-
-Hahn also art-directed educational titles including Quarky & Quaysoo's Turbo Science (1992) and Turbo Learning: Mega Math (1993), and was one of the art directors of Trophy Bass (1995).[^ref-16]
-
-#### Later Sierra Era (1996–2001)
-
-He art-directed [[1996 - Hunter Hunted|Hunter Hunted]] (1996) and was one of the art directors of Front Page Sports: Trophy Rivers (1997).[^ref-16] His work on the 3-D Ultra games included:[^ref-16]
-- 3-D Ultra Minigolf (1997) as Art Director
-- 3-D Ultra MiniGolf Deluxe (1998) as Managing Art Director
-- 3-D Ultra NASCAR Pinball (1998) as Managing Art Director
-- 3-D Ultra Pinball: Thrillride (2000) as Art Assistance
-
-[[2000 - Return of The Incredible Machine - Contraptions|Return of the Incredible Machine: Contraptions]] (2000) and [[2001 - The Incredible Machine - Even More Contraptions|The Incredible Machine: Even More Contraptions]] (2001) saw him return as designer and art director; he also did the box art for Contraptions, and MobyGames lists a separate "Contraption Design" credit for him on the 2000 game.[^ref-16][^ref-2]
-
-### After Dynamix
-
-MobyGames credits him on GarageGames' Marble Blast (2002, "The Marble Blast Team") and as an artist on Chain Reaction (2002).[^ref-16] It also lists him among the artists on the November 2017 Windows release of [[1991 - Heart of China|Heart of China]].[^ref-2][^ref-25]
-
-On May 13, 2013, Jeff Tunnell announced Contraption Maker, "the spiritual successor to The Incredible Machine", adding that "Kevin Ryan and Brian Hahn are both working on the project (along with the rest of the incredibly talented people at Spotkin), so we have the entire original team that worked on TIM."[^ref-17] Contraption Maker entered Steam Early Access in August 2013[^ref-20][^ref-10] and reached its 1.0 release on July 7, 2014.[^ref-21][^ref-27]
-
-MobyGames' profile for Hahn also lists FX Artist credits on The Elder Scrolls Online expansions from 2018 onward.[^ref-16][^ref-18] It has not been confirmed that these belong to the same Brian Hahn: his own MobyGames biography does not mention ZeniMax.
-
-### Current Activities
-
-Hahn's MobyGames biography says he runs his own graphic design business, producing artwork for computer games, mobile apps and businesses, and teaches acrylic painting and drawing and does caricatures at events in Oregon, Washington and California.[^ref-3]
+His MobyGames biography, which was last updated in 2014, says he ran his own graphic design business and taught painting and drawing.[^ref-3][^ref-16]
 
 ## Notable Works
 
+### The Adventures of Willy Beamish (1991)
+
+Tunnell recalled that "the original idea for Willy Beamish was Brian", who suggested "a game about a little kid frying ants with a magnifying glass".[^ref-6] The official hint book prints one of Hahn's sketches as the "original concept" for Willy, and says it "went through changes".[^ref-32] Tunnell then worked with Hahn and the animator Sheri Wheeler on the finished design.[^ref-8][^ref-9]
+
 ### The Incredible Machine (1992)
 
-Hahn was art director on [[1992 - The Incredible Machine|The Incredible Machine]],[^ref-16] the Rube Goldberg puzzle game designed and coded by Kevin Ryan and produced by Jeff Tunnell.[^ref-10] He later co-designed its sequels and spin-offs.[^ref-16]
+Ryan and Tunnell designed this puzzle game, Ryan programmed it, and Hahn was its art director. The manual lists the credits as a recipe, with Hahn supplying the "Purified Art Director".[^ref-28] Computer Gaming World named the three of them as its developers.[^ref-33]
+
+Hahn was one of the designers of [[1994 - The Incredible Machine 2|The Incredible Machine 2]], and was designer and art director of both [[2000 - Return of The Incredible Machine - Contraptions|Contraptions]] (2000) and [[2001 - The Incredible Machine - Even More Contraptions|Even More Contraptions]] (2001).[^ref-16]
 
 ### Johnny Castaway (1992)
 
-For the Johnny Castaway screensaver, the Dynamix Wiki credits Hahn as art director and for the gags, and Tunnell says he came up with most of the gags.[^ref-1][^ref-6] Tunnell describes it as having been "pitched as the world's first story telling screen saver."[^ref-6]
+Asked who thought up the gags for this screensaver about a man on a desert island, Tunnell wrote: "Brian Hahn and I, but mostly Brian, came up with most of the gags. Brian is so funny, he is always the guy when thinking up funny characters and almost Vaudvillian stunts and pranks."[^ref-6] The Dynamix Wiki also credits Hahn as art director.[^ref-1]
 
 ### Sid & Al's Incredible Toons (1993)
 
-On [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]], Hahn is credited as one of the designers, art director, animation (with Sherry Wheeler), music and sound effects, and manual art.[^ref-16][^ref-24]
+Hahn did several jobs on this cartoon version of The Incredible Machine. He was a designer and the art director, and he also worked on the animation, music, sound effects and manual art.[^ref-24] The French magazine Tilt listed him under both graphics and sound.[^ref-34] He had the same mix of roles on its 1994 follow-up, [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]].[^ref-16]
+
+## Legacy
+
+Hahn, Ryan and Tunnell made The Incredible Machine together in 1992, and all three came back 21 years later for Contraption Maker.[^ref-17][^ref-33] Hahn told Eugene Weekly in 2014, "I grew up on cartoons."[^ref-35]
 
 ## Games
 
-Roles follow MobyGames' credit wording unless another source is cited.[^ref-16] Animator Wheeler's first name appears as "Sheri" in the Tunnell, Retro365 and Sega Wiki sources and as "Sherry" in MobyGames' credit wording; each is given here as its source spells it.
+Roles are from MobyGames unless another source is given.[^ref-16]
 
-### Early Career (1985–1989)
+### Dynamix and Sierra On-Line (1988–2001)
 
-- 1985 — Dave Winfield's Batter Up! — Team artists (C64 graphics)
-- 1988 — Caveman Ugh-Lympics — Graphics & Animation
-- 1989 — Motocross — Graphics / Artwork
-- **1989** — [[1989 - David Wolf - Secret Agent|David Wolf: Secret Agent]] — Role: Animation; The Cast (as Dr. Johnson)
-- **1989** — [[1989 - A-10 Tank Killer|A-10 Tank Killer]] — Role: Cast (as Lt. Jake Styles)
+| Year | Title | Role |
+|------|-------|------|
+| 1988 | Caveman Ugh-Lympics | Graphics and animation |
+| 1989 | Motocross | Graphics |
+| 1989 | [[1989 - David Wolf - Secret Agent\|David Wolf: Secret Agent]] | Animation; cast (Dr. Johnson)[^ref-22] |
+| 1989 | [[1989 - A-10 Tank Killer\|A-10 Tank Killer]] | Cast (Lieutenant Jake Styles)[^ref-23] |
+| 1990 | [[1990 - Stellar 7\|Stellar 7]] | Artist[^ref-29] |
+| 1990 | [[1990 - Rise of the Dragon\|Rise of the Dragon]] | Artist |
+| 1991 | [[1991 - Heart of China\|Heart of China]] | Artist |
+| 1991 | [[1991 - The Adventures of Willy Beamish\|The Adventures of Willy Beamish]] | Artist; original concept sketch[^ref-32] |
+| 1991 | [[1991 - Nova 9 - The Return of Gir Draxon\|Nova 9: The Return of Gir Draxon]] | EGA artist |
+| 1992 | [[1992 - Quarky & Quaysoo's Turbo Science\|Quarky & Quaysoo's Turbo Science]] | Art director |
+| 1992 | [[1992 - Johnny Castaway\|Johnny Castaway]] | Art director, gags[^ref-1][^ref-6] |
+| 1992 | [[1992 - The Incredible Machine\|The Incredible Machine]] | Art director[^ref-28] |
+| 1993 | [[1993 - Turbo Learning - Mega Math\|Turbo Learning: Mega Math]] | Art director |
+| 1993 | [[1993 - Sid & Al's Incredible Toons\|Sid & Al's Incredible Toons]] | Designer, art director, animation, music and sound effects, manual art[^ref-24] |
+| 1993 | [[1993 - The Even More Incredible Machine\|The Even More! Incredible Machine]] | Art director |
+| 1994 | [[1994 - The Incredible Toon Machine\|The Incredible Toon Machine]] | Original designer, art director, animation, music and sound effects, manual art |
+| 1994 | [[1994 - The Incredible Machine 2\|The Incredible Machine 2]] | Designer, art director, manual artwork |
+| 1995 | [[1995 - The Incredible Machine 3.0\|The Incredible Machine 3.0]] | Designer, art director[^ref-26] |
+| 1995 | [[1995 - Trophy Bass\|Trophy Bass]] | Art director (shared) |
+| 1996 | [[1996 - Hunter Hunted\|Hunter Hunted]] | Art director |
+| 1997 | [[1997 - Front Page Sports - Trophy Rivers\|Front Page Sports: Trophy Rivers]] | Art director (shared) |
+| 1997 | [[1997 - 3-D Ultra MiniGolf\|3-D Ultra Minigolf]] | Art director |
+| 1998 | [[1998 - 3-D Ultra MiniGolf Deluxe\|3-D Ultra MiniGolf Deluxe]] | Managing art director |
+| 1998 | [[1998 - 3-D Ultra NASCAR Pinball\|3-D Ultra NASCAR Pinball]] | Managing art director (MobyGames lists the credit under 1999) |
+| 1999 | [[1999 - 3-D Ultra Radio Control Racers\|3-D Ultra Radio Control Racers]] | Special thanks |
+| 1999 | [[1999 - Field & Stream - Trophy Bass 3D\|Field & Stream: Trophy Bass 3D]] | Past contributions |
+| 2000 | [[2000 - Return of The Incredible Machine - Contraptions\|Return of the Incredible Machine: Contraptions]] | Designer, art director, box art |
+| 2000 | [[2000 - 3-D Ultra Pinball - Thrill Ride\|3-D Ultra Pinball: Thrillride]] | Art assistance |
+| 2000 | [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition\|3-D Ultra Radio Control Racers Deluxe]] | Special thanks (art) |
+| 2000 | [[2000 - Field & Stream - Trophy Bass 4\|Field & Stream: Trophy Bass 4]] | Past contributions |
+| 2001 | [[2001 - The Incredible Machine - Even More Contraptions\|The Incredible Machine: Even More Contraptions]] | Designer, art director, parts artist |
 
-### Adventure Era (1990–1992)
-
-- **1990** — [[1990 - Stellar 7|Stellar 7]] — Role: Artist
-- **1990** — [[1990 - Rise of the Dragon|Rise of the Dragon]] — Role: Artists (the 1992 Sega CD release credits him "as Erian Hahn")[^ref-2]
-- **1991** — [[1991 - Heart of China|Heart of China]] — Role: Artists
-- **1991** — [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Role: Artists
-- **1991** — [[1991 - Nova 9 - The Return of Gir Draxon|Nova 9: The Return of Gir Draxon]] — Role: Artists EGA
-
-### The Incredible Machine Era (1992–1995)
-
-- **1992** — [[1992 - Quarky & Quaysoo's Turbo Science|Quarky & Quaysoo's Turbo Science]] — Role: Art Director
-- **1992** — [[1992 - Johnny Castaway|Johnny Castaway]] — Role: Art Director, Gags[^ref-1][^ref-6]
-- **1992** — [[1992 - The Incredible Machine|The Incredible Machine]] — Role: Art Director
-- **1993** — [[1993 - Turbo Learning - Mega Math|Turbo Learning: Mega Math]] — Role: Art Director
-- **1993** — [[1993 - Sid & Al's Incredible Toons|Sid & Al's Incredible Toons]] — Role: Designers, Art Director, Animation, Music / Sound Effects, Manual Art[^ref-24]
-- **1993** — [[1993 - The Even More Incredible Machine|The Even More! Incredible Machine]] — Role: Art Director
-- **1994** — [[1994 - The Incredible Toon Machine|The Incredible Toon Machine]] — Role: Original Designers, Art Directors, Animation, Music & Sound Effects, Manual Art[^ref-2]
-- **1994** — [[1994 - The Incredible Machine 2|The Incredible Machine 2]] — Role: Designers, Art Director, Manual Artwork
-- **1995** — [[1995 - The Incredible Machine 3.0|The Incredible Machine 3.0]] — Role: Designers, Art Director, Manual Artwork (MobyGames lists this Windows release under The Incredible Machine 2)[^ref-26]
-- **1995** — [[1995 - Trophy Bass|Trophy Bass]] — Role: Art Directors
-
-### Later Sierra Era (1996–2001)
-
-- **1996** — [[1996 - Hunter Hunted|Hunter Hunted]] — Role: Art Director
-- **1997** — [[1997 - Front Page Sports - Trophy Rivers|Front Page Sports: Trophy Rivers]] — Role: Art Directors
-- **1997** — [[1997 - 3-D Ultra MiniGolf|3-D Ultra Minigolf]] — Role: Art Director
-- **1998** — [[1998 - 3-D Ultra MiniGolf Deluxe|3-D Ultra MiniGolf Deluxe]] — Role: Managing Art Director
-- **1998** — [[1998 - 3-D Ultra NASCAR Pinball|3-D Ultra NASCAR Pinball]] — Role: Managing Art Director
-- **1999** — [[1999 - 3-D Ultra Radio Control Racers|3-D Ultra Radio Control Racers]] — Role: Special Thanks
-- **1999** — [[1999 - Field & Stream - Trophy Bass 3D|Field & Stream: Trophy Bass 3D]] — Role: Past Contributions
-- **2000** — [[2000 - Return of The Incredible Machine - Contraptions|Return of the Incredible Machine: Contraptions]] — Role: Designer, Art Director, Contraption Design, Box Art[^ref-2]
-- **2000** — [[2000 - 3-D Ultra Pinball - Thrill Ride|3-D Ultra Pinball: Thrillride]] — Role: Art Assistance
-- **2000** — [[2000 - 3-D Ultra Radio Control Racers Deluxe - Traxxas Edition|3-D Ultra Radio Control Racers Deluxe]] — Role: Art Special Thanks
-- **2000** — [[2000 - Field & Stream - Trophy Bass 4|Field & Stream: Trophy Bass 4]] — Role: Past Contributions
-- **2001** — [[2001 - The Incredible Machine - Even More Contraptions|The Incredible Machine: Even More Contraptions]] — Role: Designer/Art Director, Parts Artists
-
-### After Dynamix
+### Other Credits (1985–2014)
 
 | Year | Title | Company | Role |
 |------|-------|---------|------|
-| 2002 | Marble Blast | GarageGames | The Marble Blast Team |
-| 2002 | Chain Reaction | GarageGames | Artists |
-| 2013 | Contraption Maker | Spotkin | Worked on the project, per Jeff Tunnell[^ref-17] |
-| 2017 | Heart of China (Windows re-release of the 1991 game) | Original game: Dynamix | Artists[^ref-2][^ref-25] |
+| 1985 | Dave Winfield's Batter Up! | — | Artist (Commodore 64 graphics) |
+| 2002 | Marble Blast | GarageGames | Team member |
+| 2002 | Chain Reaction | GarageGames | Artist |
+| 2014 | Contraption Maker | Spotkin | Character and graphic design[^ref-31][^ref-35] |
 
 ## References
 
 [^ref-1]: [Dynamix Wiki - Brian Hahn](https://dynamix.fandom.com/wiki/Brian_Hahn) — Fan wiki: Dynamix tenure December 1987 – October 2001
-[^ref-2]: [MobyGames - Brian Hahn Credits](https://www.mobygames.com/person/422/brian-hahn/credits/) — Game development credits (live page)
-[^ref-3]: [MobyGames - Brian Hahn Profile](https://www.mobygames.com/person/422/brian-hahn/) — Biography (roles at Dynamix, design business, teaching)
-[^ref-6]: [Jeff Tunnell - Johnny Castaway Common Questions (Wayback, September 2026; post dated August 4, 2022)](https://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) — "Brian Hahn and I, but mostly Brian, came up with most of the gags"; Willy Beamish idea. Original URL: [jefftunnell.com](https://jefftunnell.com/johnny-castaway-common-questions/) (as of 2026-11-11 it serves his home page, not this post)
+[^ref-3]: [MobyGames - Brian Hahn Profile](https://www.mobygames.com/person/422/brian-hahn/) — biography: roles at Dynamix, design business, teaching
+[^ref-6]: [Jeff Tunnell - Johnny Castaway Common Questions (Wayback, September 2026)](https://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) — post dated August 4, 2022; the gags and the idea for Willy Beamish
 [^ref-8]: [Retro365 - Dynamix's Adventures](https://retro365.blog/2024/08/23/dynamixs-adventures/) — Tunnell "joined forces with artist Brian Hahn and animator Sheri Wheeler" on Willy Beamish
 [^ref-9]: [Sega Wiki - The Adventures of Willy Beamish](https://sega.fandom.com/wiki/The_Adventures_of_Willy_Beamish) — Hahn and Sheri Wheeler on character design
-[^ref-10]: [Wikipedia - The Incredible Machine (series)](https://en.wikipedia.org/wiki/The_Incredible_Machine_%28series%29) — Creator Kevin Ryan; produced by Jeff Tunnell; Contraption Maker with Ryan and Hahn
-[^ref-16]: [MobyGames - Brian Hahn credit sheet (Wayback, September 2022)](https://web.archive.org/web/20220922074720/https://www.mobygames.com/developer/sheet/view/developerId,422/) — Full credits with role wording and biography
+[^ref-16]: [MobyGames - Brian Hahn credit sheet (Wayback, September 2022)](https://web.archive.org/web/20220922074720/https://www.mobygames.com/developer/sheet/view/developerId,422/) — credits with role wording; biography "Last updated: Dec 25, 2014"
 [^ref-17]: [Contraption Maker blog - Old Team, Exciting New Product (Wayback)](https://web.archive.org/web/20140727015927/http://contraptionmaker.com/old-team-exciting-new-product/) — Jeff Tunnell, May 13, 2013: "Kevin Ryan and Brian Hahn are both working on the project"
-[^ref-18]: [MobyGames - Brian Hahn (Wayback, January 2025)](https://web.archive.org/web/20250116182226/https://www.mobygames.com/person/422/brian-hahn/) — Profile snapshot with game count
-[^ref-19]: [MobyGames - David Wolf: Secret Agent](https://www.mobygames.com/game/1610/david-wolf-secret-agent/) — "merges digitized cinematic cutscenes with bitmap and 3D animation" (ID 1610)
-[^ref-20]: [MobyGames - Contraption Maker](https://www.mobygames.com/game/83394/contraption-maker/) — Windows/Macintosh release August 28, 2013 (ID 83394)
+[^ref-20]: [MobyGames - Contraption Maker](https://www.mobygames.com/game/83394/contraption-maker/) — released August 28, 2013 on Windows
 [^ref-21]: [Contraption Maker blog - Goodbye Early Access, Hello 1.0! (Wayback)](https://web.archive.org/web/20140727012407/http://contraptionmaker.com/goodbye-early-access-hello-1-0/) — July 7, 2014: "Today is the day that we shed the Early Access name and move to our 1.0 Release!"
 [^ref-22]: [MobyGames - David Wolf: Secret Agent credits (Wayback, July 2010)](https://web.archive.org/web/20100716191040/http://www.mobygames.com:80/game/dos/david-wolf-secret-agent/credits) — "Animation Brian Hahn"; cast "Brian Hahn (as Dr. Johnson)"
 [^ref-23]: [MobyGames - A-10 Tank Killer credits (Wayback, October 2015)](https://web.archive.org/web/20151024034846/http://www.mobygames.com/game/dos/a-10-tank-killer/credits) — Cast "Brian Hahn (as Lieutenant Jake Styles)"
 [^ref-24]: [MobyGames - Sid & Al's Incredible Toons credits (Wayback, April 2016)](https://web.archive.org/web/20160409132045/http://www.mobygames.com/game/dos/sid-als-incredible-toons/credits) — Designers, Art Director, "Animation Brian Hahn, Sherry Wheeler", Music / Sound Effects, Manual Art
-[^ref-25]: [MobyGames - Heart of China](https://www.mobygames.com/game/164/heart-of-china/) — Windows release 2017-11-08; Brian Hahn in the credits (ID 164)
-[^ref-26]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — Windows 1995; alternate title "The Incredible Machine Version 3.0"; Brian Hahn credited as designer and art director (ID 1605)
+[^ref-26]: [MobyGames - The Incredible Machine 2](https://www.mobygames.com/game/1605/the-incredible-machine-2/) — also covers the 1995 Windows release as "The Incredible Machine Version 3.0"; Hahn is designer and art director
 [^ref-27]: [Steam - Contraption Maker](https://store.steampowered.com/app/241240/) — Release date Jul 7, 2014; developer Kevin Ryan
+[^ref-28]: [The Incredible Machine manual (DOS)](https://archive.org/details/the-incredible-machine-dos-manual) — credits, p. 17: "Purified Art Director: Brian Hahn"; design by Kevin Ryan and Jeff Tunnell
+[^ref-29]: [Stellar 7 manual](https://archive.org/details/Stellar_7_Manual) — credits, p. 1: artists Robert Caracol, Mark Peasley, Brian Hahn and Kobi Miller
+[^ref-30]: [Computer Gaming World #79, February 1991](https://archive.org/details/computer-gaming-world-i79) — Rise of the Dragon: "Brian Hahn and Mike Brenneman brought the images to the computer screen"
+[^ref-31]: [Eugene Weekly - Ahead of the Game](https://eugeneweekly.com/2014/09/25/ahead-of-the-game/) — September 25, 2014: "cartoonish characters designed by game artist Brian Hahn"
+[^ref-32]: [The Adventures of Willy Beamish hint book](https://archive.org/details/extras_msdos_Adventures_of_Willy_Beamish_The_1991) — p. 4: "Artist Brian Hahn's original concept (top center) went through changes."
+[^ref-33]: [Computer Gaming World #108, July 1993](https://archive.org/details/Computer_Gaming_World_Issue_108) — "The Incredible Machine was developed by Jeff Tunnell, Kevin Ryan, and Brian Hahn."
+[^ref-34]: [Tilt #122](https://archive.org/details/Tilt122) — review of Incredible Toons with credits for graphics and sound (in French)
+[^ref-35]: [Eugene Weekly, print edition, September 25, 2014](https://archive.org/details/20140925EW) — caption: "'I grew up on cartoons,' says game artist Brian Hahn, who designed the graphics for Contraption Maker"

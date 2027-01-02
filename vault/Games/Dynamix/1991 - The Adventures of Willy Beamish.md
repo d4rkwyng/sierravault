@@ -11,13 +11,13 @@ engine: Dynamix Game Development System (DGDS)
 composer: [Christopher Stevens, Jan Paul Moorhead, Don Latarski]
 protagonist: Willy Beamish
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-26'
+last_updated: '2027-01-02'
 description: 'The Adventures of Willy Beamish is a graphic adventure game developed by Dynamix and released in 1991 under the Dynamix label, then part of Sierra On-Line. The game puts players in control of nine-year-old Willy Beamish, a mischievous kid navigating the last day of school before summer vacation and the chaotic days that follow.'
 tags: [1990s, adventure, dgds, dynamix, sierra, standalone]
 ---
 # The Adventures of Willy Beamish
 
-<small style="color: gray">Last updated: December 26, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -108,7 +108,7 @@ Hardcore Gaming 101's retrospective praised the visual presentation: "Its bright
 
 ### Origins
 
-The concept for The Adventures of Willy Beamish originated with [[Jeff Tunnell]], who wanted to create an interactive Saturday morning cartoon on a computer.[^ref-3] Tunnell, who had co-founded Dynamix with Damon Slye in 1984[^ref-6] would later design puzzle classics such as The Incredible Machine.[^ref-35]
+The concept for The Adventures of Willy Beamish originated with [[Jeff Tunnell]], who wanted to create an interactive Saturday morning cartoon on a computer.[^ref-3] He later credited the original idea to the artist [[Brian Hahn]], who had suggested "a game about a little kid frying ants with a magnifying glass".[^ref-64] The hint book prints Hahn's original concept sketch of Willy.[^ref-53] Tunnell, who had co-founded Dynamix with Damon Slye in 1984[^ref-6] would later design puzzle classics such as The Incredible Machine.[^ref-35]
 
 Tunnell started the concept in 1990,[^ref-3] around the time Dynamix was purchased by Sierra On-Line.[^ref-14] According to The Digital Antiquarian, Tunnell was allowed to continue his experiments with narrative games even though Sierra, which already had many adventures of its own, "had hardly acquired Dynamix with an eye to publishing still more of them."[^ref-18]
 
@@ -334,7 +334,7 @@ The introduction to a Neoseeker walkthrough complains that the adventure "ends t
 [^ref-50]: [ComicBook.com – Xbox Game Pass](https://comicbook.com/gaming/news/xbox-game-pass-sega-cd-new-games/) – Activision acquisition
 [^ref-51]: [TrueAchievements – Retro Classics August 2025](https://www.trueachievements.com/news/xbox-game-pass-retro-classics-august-2025) – first Sega CD game in the Retro Classics app
 [^ref-52]: [Reddit – Nostalgia](https://www.reddit.com/r/nostalgia/comments/1c0s0aq/one_of_my_favorite_computer_games_the_adventures/) – fan memories
-[^ref-53]: [Internet Archive – Hint Book](https://archive.org/stream/extras_msdos_Adventures_of_Willy_Beamish_The_1991) – hint book existence
+[^ref-53]: [Internet Archive – Hint Book](https://archive.org/stream/extras_msdos_Adventures_of_Willy_Beamish_The_1991) – official hint book; early sketches of Willy, pp. 4–5
 [^ref-54]: [Sierra Chest – Willy Beamish](https://www.sierrachest.com/index.php?a=games&id=337) – release date, Frumpton setting, mature themes, third DGDS game
 [^ref-55]: [GOG.com News – Release: The Adventures of Willy Beamish](https://web.archive.org/web/20170327151907/https://www.gog.com/news/release_the_adventures_of_willy_beamish) – "foul-smelling catastrophe" plot summary
 [^ref-56]: [ScummVM News – v2026.1.0 "Like a Version"](https://www.scummvm.org/news/20260131/) – Willy Beamish listed under Newly Supported Games
@@ -345,3 +345,4 @@ The introduction to a Neoseeker walkthrough complains that the adventure "ends t
 [^ref-61]: [Computer Gaming World Issue 117 (April 1994)](https://archive.org/details/Computer_Gaming_World_Issue_117) – capsule on the CD version's voice acting
 [^ref-62]: [Computer Gaming World Issue 148 (November 1996)](https://archive.org/details/Computer_Gaming_World_Issue_148) – Most Innovative Games of All Time, #10
 [^ref-63]: [Aktueller Software Markt, February 1992](https://archive.org/details/Aktueller_Software_Markt_-_Ausgabe_1992.02) – "Guido meint!" box: "Ein erfrischender Neuling !"
+[^ref-64]: [Jeff Tunnell – Johnny Castaway Common Questions (Wayback, September 2026)](https://web.archive.org/web/20260927171540/https://jefftunnell.com/johnny-castaway-common-questions/) – the original idea for Willy Beamish

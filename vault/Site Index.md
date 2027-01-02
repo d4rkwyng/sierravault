@@ -303,7 +303,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1989** — [[1989 - Die Hard|Die Hard]] — Last Updated: 2026-12-23
 - **1990** — [[1990 - Rise of the Dragon|Rise of the Dragon]] — Last Updated: 2026-12-24
 - **1991** — [[1991 - Heart of China|Heart of China]] — Last Updated: 2026-12-24
-- **1991** — [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Last Updated: 2026-12-26
+- **1991** — [[1991 - The Adventures of Willy Beamish|The Adventures of Willy Beamish]] — Last Updated: 2027-01-02
 - **1992** — [[1992 - Johnny Castaway|Johnny Castaway]] — Last Updated: 2026-12-02
 - **1994** — [[1994 - Bouncers|Bouncers]] — Last Updated: 2026-12-23
 - **1994** — [[1994 - Sierra Soccer - World Challenge Edition|Sierra Soccer: World Challenge Edition]] — Last Updated: 2026-12-25
@@ -782,7 +782,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## Stellar 7
 
-- **1990** — [[1990 - Stellar 7|Stellar 7]] — Last Updated: 2026-12-22
+- **1990** — [[1990 - Stellar 7|Stellar 7]] — Last Updated: 2027-01-02
 - **1991** — [[1991 - Nova 9 - The Return of Gir Draxon|Nova 9: The Return of Gir Draxon]] — Last Updated: 2026-12-31
 - **1993** — [[1993 - Stellar 7 - Draxon's Revenge|Stellar 7: Draxon's Revenge]] — Last Updated: 2026-12-28
 - **1993** — [[1993 - Stellar-Fire|Stellar-Fire]] — Last Updated: 2026-12-29

@@ -10,14 +10,14 @@ series: Stellar 7
 engine: 3Space
 protagonist: Terran Commander (Raven Pilot)
 sierra_lineage: Sierra Label (Dynamix)
-last_updated: '2026-12-22'
+last_updated: '2027-01-02'
 description: Stellar 7 is Dynamix's 1990 remake of Damon Slye's 1983 Battlezone-inspired
   tank game, rebuilt with 256-color graphics for DOS and later ported to the Amiga and Macintosh.
 tags: [1990s, dynamix, sierra, simulation, stellar-7]
 ---
 # Stellar 7
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -137,6 +137,7 @@ Dynamix became part of Sierra On-Line in spring 1990, and Sierra News Magazine l
 - **Producer / Designer:** [[Damon Slye]][^ref-15]
 - **Lead Programmer:** Piotr Lukaszuk[^ref-15]
 - **Art Director:** Mark Peasley[^ref-15]
+- **Artists:** Robert Caracol, Mark Peasley, [[Brian Hahn]], Kobi Miller[^ref-40]
 - **Additional Designer/Playtester:** David Selle[^ref-24]
 - **Composers:** Don Latarski, Kim Nagel,[^ref-18] Dale Cooper[^ref-15]
 
@@ -289,3 +290,4 @@ Mark Ramshaw's 1991 Amiga Power review was warm despite its 67% score: "It may h
 [^ref-37]: [Zzap!64 #3, July 1985, p. 81](https://archive.org/details/zzap64-magazine-003/page/n80/mode/1up) – Julian Rignall's ratings for Stellar 7: Graphics 82%, Sound 31%, Arcade feel 84%, Accuracy 87%; "The graphics are superb"
 [^ref-38]: [Dragon Magazine #167, March 1991, pp. 51–52 (Internet Archive item; issue 167 file)](https://archive.org/details/DragonMagazine260_201801) – "The Role of Computers" column: Stellar 7 (Dynamix) PC/MS-DOS review, $34.95, power-module descriptions, "a must buy"
 [^ref-39]: [MobyGames – Stellar 7 MobyRank (archived May 2022)](https://web.archive.org/web/20220525151431/https://www.mobygames.com/game/stellar-7/mobyrank) – 15 critic scores with excerpts, including Raze 87, PC-Spiele '92 70, Play Time 51, Power Play 40, Amiga Power (Aug 1991) 33
+[^ref-40]: [Stellar 7 manual](https://archive.org/details/Stellar_7_Manual) – credits, p. 1
