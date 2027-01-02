@@ -5,203 +5,203 @@ developer: Sierra On-Line
 designer: [Gano Haine, Jane Jensen]
 publisher: Sierra On-Line
 genre: Educational
-platforms: [DOS]
+platforms: [DOS, Windows 3.x]
 series: EcoQuest
 engine: SCI1
 protagonist: Adam Greene
 sierra_lineage: Core Sierra
-last_updated: '2026-12-05'
-description: '**EcoQuest: The Search for Cetus** is an educational adventure game
-  that teaches environmental ethics and marine conservation.'
+last_updated: '2027-01-02'
+description: 'EcoQuest: The Search for Cetus is a 1991 Sierra adventure game for children
+  in which a boy and a talking dolphin search a polluted undersea city for its missing king.'
 tags: [1990s, ecoquest, educational, jane-jensen, sci, sierra]
 ---
 # EcoQuest: The Search for Cetus
 
-<small style="color: gray">Last updated: December 5, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
-**EcoQuest: The Search for Cetus** is an educational adventure game that teaches environmental ethics and marine conservation[^ref-1]. Released by Sierra On-Line in 1991[^ref-3], the game casts the player as young Adam Greene, whom Adventure Gamers describes as "the only son of a biological researcher and ecologist"[^ref-4]. The exact release date differs between sources: The Sierra Chest gives a first release of December 23, 1991[^ref-3], while the Digital Antiquarian says the game was "Released in early 1992"[^ref-27]. Alternate titles listed by MobyGames include "EcoQuest 1: The Search for Cetus", the German "EcoQuest: Die Suche nach Cetus" and the French "Le Secret de la Cité Engloutie"[^ref-23]. Its intended audience is given differently by different sources: Wikipedia says it introduces "children ages 12 and up" to marine biology and marine conservation[^ref-1], while the box text reads "For ages 10 and up"[^ref-25][^ref-32].
+EcoQuest: The Search for Cetus is an adventure game about ocean pollution, made for children by [[Sierra On-Line]]. A boy named Adam follows a talking dolphin to an undersea city to find its missing king, a whale.[^ref-33] Sierra's box recommended it for ages 10 and up.[^ref-25]
 
-Adventure Gamers' verdict called it "a rare example of well-done edutainment: it's a pleasure to play and does a great job in creating awareness of environmental issues"[^ref-4]. A 2023 MobyGames review by SAGA_ observed that "Sierra takes their years of adventure-game experience -- arguably some of the best in the business -- and applies its familiar formula to an educational game for the kids"[^ref-5]. Player reviewer Tomer Gabel called it "one of the best adventure games ever made"[^ref-5], while Mickey Gabel described "a fun, informative game, that manages to teach you without being didactic even a bit"[^ref-5].
+It was designed by [[Gano Haine]] and [[Jane Jensen]], who would later create the [[Gabriel Knight Series|Gabriel Knight series]].[^ref-33][^ref-27] The game was first published on December 23, 1991, according to its copyright registration.[^ref-34] Most magazines reviewed it in the spring of 1992.[^ref-33][^ref-46]
 
-EcoQuest launched Sierra's edutainment-oriented "Discovery Series" in 1991 as an adventure game aimed at a young audience[^ref-4]. The box carried the tagline "Adventure, Danger and Discovery Beneath the Sea"[^ref-25].
+Magazines admired its art and sound, and mostly agreed that it was short and easy.[^ref-35][^ref-36][^ref-37] A CD version with full speech followed in 1993,[^ref-38] as did a sequel, [[1993 - EcoQuest - Lost Secret of the Rainforest|Lost Secret of the Rainforest]].[^ref-27]
 
 > [!info]- Game Info
-> **Developer:** [[Sierra On-Line]][^ref-3]
-> **Designer:** [[Gano Haine]] (lead), [[Jane Jensen]][^ref-27]
-> **Publisher:** Sierra On-Line[^ref-3]
-> **Engine:** SCI1[^ref-8]
-> **Platforms:** DOS (floppy disk; full-speech CD-ROM version 1992)[^ref-23][^ref-1]
-> **Release Year:** 1991[^ref-3]
-> **Composer:** Chris Braymen[^ref-24]
+> **Developer:** [[Sierra On-Line]][^ref-34]
+> **Designer:** [[Gano Haine]], [[Jane Jensen]][^ref-33]
+> **Director:** William D. Skirvin[^ref-39]
 > **Producer:** [[Tammy Dargan]][^ref-31]
-> **Series:** EcoQuest
+> **Composer:** [[Chris Braymen]][^ref-24]
+> **Publisher:** [[Sierra On-Line]][^ref-34]
+> **Engine:** SCI1 (floppy disk), SCI1.1 (CD)[^ref-40]
+> **Platforms:** DOS; Windows 3.x (CD version)[^ref-38]
+> **Release Year:** 1991[^ref-34]
+> **Series:** [[EcoQuest Series|EcoQuest]]
 > **Protagonist:** Adam Greene
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-The game follows Adam Greene, whose age is disputed between sources: a 1992 Game Bytes review[^ref-29], PC Review, which calls him "a 12-year-old boy"[^ref-32], and Collection Chamber[^ref-25] each give twelve, as do the MobyGames[^ref-23] and Bevilacqua[^ref-17] descriptions, while Wikipedia[^ref-1] and The Sierra Chest[^ref-3] make him ten. A young dolphin named Delphineus set out to search for Cetus, the missing king of his land, and became entangled in an abandoned fishing net; Adam's father rescued him, and with his assistants and son nursed the dolphin back to health[^ref-11]. Adam's attempts to help the dolphin take a strange turn when it starts speaking[^ref-10].
+Adam is twelve.[^ref-41] His father is an ecologist who travels from one environmental emergency to the next, which makes Adam's life exciting but lonely.[^ref-41] He befriends Delphineus, a dolphin his father is treating after it was caught in a drift net, and finds that the animal can talk.[^ref-33]
 
-Adam, a trained scuba diver, is picked to go down to Eluria, an undersea realm of marine animals, to help the creatures who live there[^ref-12], who are threatened by human pollution. Cetus is the great sperm whale whom the undersea creatures look to for guidance, and he has gone missing[^ref-27]. On the way there, the player sees at first hand how human activity harms marine life[^ref-9].
+Delphineus comes from Eluria, a sunken city of sea creatures. Its king, the sperm whale Cetus, has vanished.[^ref-27] Without him the water is growing foul, and Flesh-Eater, a mutated manta ray, hunts the citizens.[^ref-42][^ref-33]
 
-The underwater realm of Eluria serves as both a fantastical setting and an allegory for real-world ocean ecosystems. Throughout his journey, Adam encounters marine creatures affected by human pollution, from swordfish and dolphins entangled in plastic six-pack rings to coral killed by tar and oil[^ref-27]. The game's villain, Flesh-Eater, is a manta ray that preys on Eluria's inhabitants[^ref-11], though the underlying message emphasizes human carelessness; co-designer Jane Jensen described the characters as "giving a voice to the faceless victims of our carelessness"[^ref-27].
+Adam dives down to help. He frees animals caught in plastic, clears away poison and looks for the king.[^ref-27] He finds Cetus wounded by a harpoon, heals him, and defeats Flesh-Eater with the spine of a lionfish.[^ref-11]
 
 ## Gameplay
 
-### Interface and Controls
+### Interface
 
-EcoQuest uses Sierra's point-and-click icon interface, with cursor actions for Walk/Swim, Look, Touch/Take, Talk, Item and a special "Recycle" action[^ref-14]. Once Adam picks up a recycling bag early in the game, the Recycle cursor lets him pick up trash and earn points[^ref-14]. The game runs on Sierra's Creative Interpreter (SCI)[^ref-20]; PCGamingWiki lists the engine as SCI1[^ref-8], while Alex Bevilacqua's 2024 review describes it as SCI1.1[^ref-17].
+The game uses Sierra's icon bar, with one addition: a recycling symbol for picking up trash. Every piece is worth points, and the full score is 725.[^ref-36][^ref-43]
 
-Compared to most other Sierra adventures, the difficulty is lower to suit younger players; in MobyGames' words, "it is impossible to 'die' or get irrevocably stuck"[^ref-23]. Jensen put it this way: "You can't die in the game, but other than that, it's a real Sierra adventure"[^ref-27]. HOTUD's MyAbandonware description says its educational elements are "ingeniously blended into gameplay"[^ref-13].
+### Puzzles
 
-### Structure and Progression
+Most puzzles involve using one object on another. There are also a maze of seaweed and a sliding picture puzzle, which the help button makes much easier.[^ref-43] Many are problems that people have caused. Adam uses wire mesh, for example, to build a cage around a boat's propeller so that it stops injuring manatees.[^ref-44][^ref-27]
 
-The game has a maximum score of 725 points[^ref-19][^ref-20]. Points are awarded not only for solving puzzles but also for picking up trash with the Recycle cursor[^ref-14]. The README of the EQ1-CDR fan patch calls "the 256 color undersea kingdom of Eluria" "a sight to behold even by today's standards"[^ref-16].
+Adam cannot die. "Other than that, it's a real Sierra adventure," said Jensen.[^ref-45] Some puzzles score points but can be skipped.[^ref-27]
 
-The game opens with Adam helping his father clean an oil-coated seagull[^ref-11]. In the non-linear middle section, Adam solves a series of pollution problems for Eluria's inhabitants and marks a major chemical spill for cleanup[^ref-27]. Examples include freeing a sea turtle's throat from a swallowed balloon with tweezers[^ref-11] and devising a protective cage for a fishing boat's propeller so it stops injuring manatees and other ocean life[^ref-27].
+### Copy Protection
 
-### Puzzles and Mechanics
-
-One IGN walkthrough sums it up as "an educational point and click adventure game by Sierra, with a large focus on saving the environment"[^ref-18]. Jensen described the puzzles as "traditional Sierra adventure-game puzzles, with an ecological and educational slant"[^ref-27], and the game includes a number of optional puzzles that score points but are not required to finish it[^ref-27].
-
-Alex Bevilacqua found most of the game to be fetch quests and item-combination puzzles, with "no dead ends and no red herrings"; clicking the Help button on the sliding-tile puzzle makes the game solve it automatically[^ref-17].
-
-The "Recycle" cursor adds the recycling symbol to Sierra's standard set of command icons, and the player earns extra points for clearing rubbish out of the sea[^ref-1].
+The floppy disk version asks for a door code, which is printed in *Adam's EcoNews*, a newsletter in the box.[^ref-32][^ref-50]
 
 ## Reception
 
 ### Contemporary Reviews
 
-| Publication | Score | Notes |
-|-------------|-------|-------|
-| MobyGames | 73% (16 critic ratings), 3.8/5 (48 player ratings) | Aggregate scores[^ref-23] |
-| Adventure Gamers | 4/5 | "A rare example of well-done edutainment"[^ref-4] |
-| Game Bytes #2 (May 1992) | Recommended | Review by Vic Witek[^ref-29] |
-| PC Review (Issue 8, June 1992) | 7/10 | Review by Sue James; praised the artwork, but felt the price was high given limited replay value[^ref-32][^ref-20] |
-| Abandonware DOS | 4.02/5.00 | Community rating, 41 votes[^ref-20] |
-| MyAbandonware | 4.41/5 | User rating, 67 votes; HOTUD description "Highly recommended"[^ref-13] |
-| IMDb | 8.0/10 | User rating, 23 votes (November 2026)[^ref-21] |
-| Alex Bevilacqua (2024) | 36% | Retrospective review[^ref-17] |
+| Publication | Score |
+|---|---|
+| VCW (Italy), April 1992 | 94.3%[^ref-46] |
+| Joystick (France), April 1992 | 90%[^ref-47] |
+| Computer Game Review, March 1992 | 85%[^ref-33] |
+| ACE, March 1992 | 820/1000[^ref-35] |
+| Pelit (Finland), 2/1992 | 80/100[^ref-48] |
+| Tilt (France), 1992 | 15/20[^ref-37] |
+| Power Play (Germany), June 1992 | 73%[^ref-36] |
+| PC Games (Germany), July 1993, CD version | 72%[^ref-38] |
+| PC Review, 1992 | 7/10[^ref-32] |
+| PC Joker (Germany), May 1992 | 58%[^ref-49] |
+| Game Bytes, May 1992 | Recommended[^ref-29] |
+| Game Players PC Entertainment, 1992 | Not scored[^ref-50] |
+| Compute, January 1993 | Not scored[^ref-42] |
 
-Game Bytes' Vic Witek wrote that "EcoQuest is very delightful in the way the plot unfolds" and that "The graphics (VGA) and animation are equal to or better than any release from Sierra", concluding "Recommended as part of your gaming library"[^ref-29]. PC Review's Sue James was more guarded: "Like many adventure games, Eco Quest is a once-only program; when you have finished it you are unlikely to want to start over", adding that while the price "does not seem expensive for the variety and the quality of the graphics", it "does seem a lot for a game which you'll only want to play a limited number of times"[^ref-32][^ref-20]. The review's header listed the price as £39.99, while its closing paragraph discussed £34.99[^ref-32]. Sue James also wrote that she felt "'educational' was not a particularly appropriate label" because the game "has to be considered first and foremost as a challenging and enjoyable game", and that the supplementary booklet *I Helped Save The Earth* had contents "inapplicable (even inexplicable) to a UK audience"[^ref-32]. Her testers, aged eight to adult, finished the game in five to nine hours, with scores ranging from 659 to 704 of a possible 725 points[^ref-32].
+**Art and sound.** ACE wrote of "simply stunning visuals and an atmospheric soundtrack".[^ref-35] Tilt thought the undersea city sumptuous and wondered whether the sounds had been recorded in the sea itself.[^ref-37]
+
+**Length and difficulty.** Tilt's Thomas Alexandre finished it in three and a half hours and said that only its short life kept it from an 18.[^ref-37] ACE called it "painfully easy" for experts but "a genuinely successful attempt to produce a family game with a message".[^ref-35] PC Joker was harsher, finding a green fairy tale with good ideas but too little in it.[^ref-49] Sue James of PC Review liked its variety and graphics but thought £34.99 a lot for a "once-only program".[^ref-32]
+
+**The message.** "Parents should enjoy playing right alongside their kids," wrote one of Computer Game Review's three critics.[^ref-33] Leslie Eiser of Game Players praised the accuracy of its science and expected it to hold "anyone from 9 to 99".[^ref-50]
 
 ### Modern Assessment
 
-Modern retrospective opinion is mixed. Alex Bevilacqua gave it 36% in 2024; he praised the artwork as excellent but concluded that "it's really not all that much fun to play", while recommending the CD version for its voice acting[^ref-17].
-
-The Digital Antiquarian described EcoQuest as a "rather delightful educational adventure"[^ref-28], and praised the game's concessions to its young audience, "a lack of pointless deaths, a lack of unwinnable states", as simply good design[^ref-27].
-
-Collection Chamber's retrospective review notes that "Adam does shuffle a little too slow" and that the need to pick up trash on almost every screen "gets a bit tedious too", yet adds that "there is a charm that exudes for each and every pixel"[^ref-25].
+Jimmy Maher of The Digital Antiquarian praised its sweetness, its characters and its fair design, and judged in 2018 that the science "still holds up".[^ref-27] Alex Bevilacqua gave it 36% in 2024. Bevilacqua enjoyed the voice acting but found the game "really not all that much fun to play".[^ref-17] Collection Chamber thought that picking up trash "gets a bit tedious", yet found charm in every pixel.[^ref-25]
 
 ## Development
 
 ### Origins
 
-According to the Digital Antiquarian, Gano Haine pitched EcoQuest when Sierra invited designers to propose ideas for its new Discovery line. The idea grew from a teenage memory of a beach she visited with children's summer camps, which she later found covered with litter and with sewage running into the ocean[^ref-27]. After the idea was accepted, Sierra assigned Jane Jensen to work with her as co-designer; the Digital Antiquarian's Jimmy Maher calls EcoQuest "the first computer game in history that was the product of an all-female design team"[^ref-27]. Bill Davis is credited as the game's Creative Director[^ref-30]; Wikipedia credits him with the original concept[^ref-1], but the Digital Antiquarian's more detailed account attributes the idea to Haine[^ref-27].
+Sierra's designers wanted an educational game and liked the idea of an underwater adventure. Haine, a former teacher, gave it a purpose. "I worked a lot in children's summer camps," Haine recalled, describing a beautiful beach that was covered with litter and sewage a year later. "To see that beautiful place trashed was tremendously painful to me."[^ref-41]
 
-Jimmy Maher places the game alongside the wave of environmental media attention that followed the first international Earth Day on April 22, 1990[^ref-27].
+Jensen was assigned to work with Haine. Maher calls the result "the first computer game in history that was the product of an all-female design team".[^ref-27] Jensen said that the sea creatures were made to talk in order to give "a voice to the faceless victims of our carelessness".[^ref-45]
 
-### Production
+### The Marine Mammal Center
 
-Haine and Jensen worked with the Marine Mammal Center of Sausalito, California, to get the science right, and Sierra agreed to donate a portion of the profits to the organization[^ref-27]. The box promised that "extensive research and attention to detail create a realistic play environment"[^ref-25]. The game shipped with a booklet by Michael O'Brian, "I helped save the Earth – 55 fun ways kids can make a world of difference"[^ref-4].
+The designers consulted the Marine Mammal Center in Sausalito, California, on the science.[^ref-27] Sierra promised it a portion of the proceeds from each copy. Haine and Jensen visited in January 1992 and met its seals and sea lions.[^ref-51]
 
-For [[Jane Jensen]], who would later create the [[Gabriel Knight Series|Gabriel Knight series]], EcoQuest was an early Sierra project, which she had just finished when Sierra assigned her to King's Quest VI[^ref-27][^ref-28]. Game Bytes' May 1992 review listed the game as "Coming soon for Mac and Amiga"[^ref-29], but those ports were never published[^ref-1]; MobyGames lists only a DOS release[^ref-23].
+### Speech
 
-### Technical Achievements
+Sierra auditioned dozens of young actors for the part of Adam on the CD. It chose Dylan Skirvin, whose father Bill had directed the original game.[^ref-39] Brittany Benov plays Delphineus, Walt Danneman plays Cetus, and [[Josh Mandel]] plays Hippocrates.[^ref-30]
 
-The game was built on Sierra's SCI engine[^ref-8], with 256-color graphics[^ref-16], and supports MCGA, EGA, Tandy/PCjr and VGA video modes[^ref-8]; the floppy release offered VGA and EGA versions separately[^ref-29]. A full-speech CD-ROM version followed in 1992[^ref-1]; the Digital Antiquarian places it "about a year later" than the floppy release[^ref-27]. Its credited voice cast includes Dylan Skirvin as Adam, Brittany Benov as Delphineus, Walt Danneman as Cetus and Josh Mandel as Hippocrates[^ref-30]; a MobyGames review notes that Adam was voiced by William Skirvin's son[^ref-5]. William D. Skirvin is credited as the game's director and art designer[^ref-30], and [[Tammy Dargan]] as producer under executive producer Ken Williams[^ref-31]. The music was composed by Chris Braymen[^ref-24][^ref-30], and Mark Seibert, Aubrey Hodges, Dan Kehler and Orpheus Hanley share the sound-effects credit with him[^ref-30].
-
-The CD version removed the copy protection from the first scene[^ref-3]. Opinions differ on its graphics. One player review felt the CD release had "slightly better graphics in certain areas"[^ref-5]. The README of the EQ1-CDR fan patch disagrees, calling the CD artwork "objectivly worse compared to the original Floppy Disk version" because many graphics "were scaled-down or altered in undesirable ways"[^ref-16].
-
-### Technical Specifications
-
-PC Review's 1992 hardware box states that the game requires "an 80286 based machine or better with 640K of base memory and a hard disk", and that "EGA is available in a separate version"[^ref-32]. The reviewer installed it on a 20MHz 386 with 2MB of RAM and a VGA monitor, where it "ran reasonably quickly and the graphics (in 256 colours) were very good"[^ref-32]. The software supports "a comprehensive range of sound boards (and Sierra recommends Thunderboard)"; some sound effects, such as bubbles rising through the ocean, are audible only with a sound board, and the music can be heard without one[^ref-32]. Separate controls cover sound effects and the level of graphical detail, and switching these off makes the game run faster[^ref-32].
-
-### Cut Content
-
-The Cutting Room Floor records that only traces of the game's debug file `800.scr` survived, with the file itself missing; an SCI fan forum later restored it based on the sequel's restored debug file, and the restored mode adds key commands such as Alt+T to teleport and Alt+I to get an inventory item[^ref-9].
-
-### Copy Protection
-
-The original floppy disk version asks for a four-digit security code[^ref-11], found in the included "Adam's Eco News" guide[^ref-10]. The later multimedia (CD) version removed this check[^ref-3]; the EQ1-CDR fan patch restores it[^ref-16].
+PC Games reported that only the speech and some extra music were new, and that the CD was therefore of interest mainly to people who had not played the original.[^ref-38]
 
 ### Version History
 
 | Version | Date | Notes |
-|---------|------|-------|
-| Floppy 1.000 | 1991 | Original release; separate VGA and EGA versions[^ref-9][^ref-29] |
-| Floppy 1.1 | — | Later floppy revision[^ref-9] |
-| CD 1.1 | 1992 | Full-speech CD-ROM version[^ref-9][^ref-1] |
-| EQ1-CDR v1.0 (fan patch) | July 2023 | Community restoration for the CD version[^ref-16] |
-| EQ1-CDR v1.1 (fan patch) | February 2024 | Updated release of the restoration[^ref-16] |
+|---|---|---|
+| Floppy disk | December 23, 1991 | 256-color VGA, with a separate EGA version[^ref-34][^ref-50] |
+| Floppy disk 1.10 | Not known | Newer build of the engine[^ref-40] |
+| German floppy disk | 1992 | *Die Suche nach Cetus*; Play Time found the translation full of errors[^ref-44] |
+| CD-ROM 1.1 | Spring 1993 | Full speech; runs in a window under Windows[^ref-38][^ref-40][^ref-52] |
 
-### Technical Issues
+Versions for the Amiga and Macintosh were announced, and Power Play listed one for the Atari ST, but none is known to have been released.[^ref-29][^ref-36][^ref-1]
 
-Running the CD version under DOSBox requires the game's RESOURCE.CFG to point to the correct path for speech to be heard[^ref-15].
+### Technical Specifications
+
+- **Processor:** 286 or faster[^ref-50]
+- **Memory:** 640 KB, with a hard disk[^ref-32]
+- **Sound:** AdLib, Sound Blaster, Roland, Disney Sound Source[^ref-33][^ref-50]
+- **Price:** $59.95[^ref-33]
+
+### Cut Content
+
+The game's debug file is missing from the release, apart from traces. Fans later rebuilt it from the sequel's.[^ref-9]
 
 ## Easter Eggs and Trivia
 
-- The game includes Easter eggs referencing [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] (on the office computer) and [[Space Quest Series|Space Quest]] (in a cave)[^ref-11], and even LeChuck from *Monkey Island*[^ref-5]
-- One modern reviewer felt that a number of the game's characters seem inspired by Disney's "The Little Mermaid"[^ref-17]
-- The box advertised "a FREE book with 55 fun ways to help save our planet"[^ref-25]
+- Sierra's magazine gives Adam's age as twelve, but several reviewers, among them PC Joker, made him ten.[^ref-41][^ref-49]
+- MobyGames lists a French title, *Le Secret de la Cité Engloutie*.[^ref-23]
+- The computer in the father's office has [[1990 - King's Quest V - Absence Makes the Heart Go Yonder|King's Quest V]] on it, and there is a plug for [[Space Quest Series|Space Quest]] in a cave.[^ref-11]
+- The box included a booklet of 55 ways to help save the Earth. Computer Game Review pointed out that it told children to avoid shrink-wrapped products, and that the game itself was shrink-wrapped.[^ref-33]
 
 ## Legacy
 
-Collection Chamber observes that "in the pantheon of Sierra classics, the EcoQuest series has been somewhat forgotten compared to King's Quest, Space Quest or Police Quest"[^ref-25]. The game inspired community restoration work, including a collaboration between Doomlazer and Threepwang to restore the CD version's graphics and fix its bugs; version 1.1 followed in February 2024[^ref-16].
+Maher reports that the game sold well enough for Sierra to pay for both the CD version and the sequel. Children in Finland wrote to Sierra to say that it had led them to clean up a polluted lake, and the research persuaded the company to start printing on recycled paper.[^ref-27]
 
-EcoQuest spawned a sequel, Lost Secret of the Rainforest, released in 1993[^ref-1], in which Adam and his father head for the Amazon[^ref-27]. Jensen did not work on the sequel, and the series ended with it[^ref-27].
+Jensen moved on to [[1992 - King's Quest VI - Heir Today, Gone Tomorrow|King's Quest VI]], and the series ended after the second game.[^ref-28][^ref-27]
 
-The Digital Antiquarian judges that "the science behind the two games still holds up", and records that Sierra received a letter from children in Finland who had played The Search for Cetus and been motivated to organize a cleanup at a polluted lake[^ref-27].
+### Fan Restoration
+
+The artwork on the CD was scaled down or altered in places. A fan patch by Doomlazer and others, *EcoQuest 1 - CD Recycled*, restores the original pictures and fixes bugs.[^ref-16]
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Currently not available on modern digital platforms
+- Not sold on GOG or Steam
 - [GOG Dreamlist](https://www.gog.com/dreamlist/game/ecoquest-the-search-for-cetus) - Community Dreamlist entry
 
 **Download / Preservation**
 - [MyAbandonware](https://www.myabandonware.com/game/ecoquest-the-search-for-cetus-1ra)
-- [Internet Archive](https://archive.org/details/eco-quest-1-the-search-for-cetus)
-
-**Manuals & Extras**
-- The booklet "I helped save the Earth – 55 fun ways kids can make a world of difference" by Michael O'Brian shipped with the game[^ref-4]
-- The newsletter "Adam's Eco News" holds the security code for the floppy version[^ref-10]; PC Review's tester was told to "look up the code on the newsletter"[^ref-32]
+- [Internet Archive](https://archive.org/details/eco-quest-1-the-search-for-cetus) - CD version
 
 ## See Also
 
 - **Series:** [[EcoQuest Series]]
 - **Next:** [[1993 - EcoQuest - Lost Secret of the Rainforest|Lost Secret of the Rainforest]] (1993)
 - **Related Educational Games:** [[1987 - Mixed-Up Mother Goose|Mixed-Up Mother Goose]], [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]]
-- **Technology:** [[Sierra On-Line]], [[Sierra Creative Interpreter]]
+- **Technology:** [[Sierra Creative Interpreter]]
 
 ## References
 
-[^ref-1]: [Wikipedia](https://en.wikipedia.org/wiki/EcoQuest%3A_The_Search_for_Cetus) – Environmental ethics and marine conservation, "children ages 12 and up", 10-year-old Adam, recycling icon, Bill Davis concept claim, unpublished Amiga/Mac ports, 1992 CD-ROM release, 1993 sequel
-[^ref-3]: [The Sierra Chest – Ecoquest 1: The Search for Cetus](https://www.sierrachest.com/index.php?a=games&id=177&fld=general) – First release 1991-12-23, developer/publisher, Discovery Series, 10-year-old Adam, copy protection removed in multimedia version
-[^ref-4]: Adventure Gamers *(Adventure Gamers; site sold in 2025 and now a casino affiliate; no pre-sale archived copy found)* – Adam as only son of a biological researcher and ecologist, verdict, 4-star score, Discovery Series launch, 55-ways booklet
-[^ref-5]: [MobyGames Reviews](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/reviews/) – Player reviews by SAGA_ (LeChuck reference), Katakis (Skirvin's son as Adam), Mickey Gabel, Tomer Gabel and matt cohen
-[^ref-8]: [PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/EcoQuest:_The_Search_for_Cetus) – SCI1 engine, DOS video modes
-[^ref-9]: [The Cutting Room Floor](https://tcrf.net/EcoQuest:_The_Search_for_Cetus) – Game summary, floppy and CD version numbers
-[^ref-10]: [EcoQuest Fandom](https://ecoquest.fandom.com/wiki/EcoQuest:_The_Search_for_Cetus) – Plot setup, "Adam's Eco News" copy protection
-[^ref-11]: [IGN](https://www.ign.com/articles/2002/09/03/ecoquest-the-search-for-cetus-walkthroughfaq-369792) – Backstory, Flesh-Eater, seagull and turtle puzzles, four-digit code, King's Quest V and Space Quest references
-[^ref-12]: [Play Classic Games](https://playclassic.games/games/adventure-dos-games-online/play-ecoquest-search-cetus-online/) – Plot synopsis
-[^ref-13]: [MyAbandonware](https://www.myabandonware.com/game/ecoquest-the-search-for-cetus-1ra) – HOTUD description, user rating
-[^ref-14]: [Just Adventure – EcoQuest walkthrough by Bananagirl](https://www.justadventure.com/walkthrough/ecoquest/) – Interface actions, Recycle cursor
-[^ref-15]: [DOSBox Wiki](https://www.dosbox.com/wiki/GAMES:EcoQuest:_The_Search_for_Cetus) – CD version RESOURCE.CFG setup
-[^ref-16]: [GitHub - Doomlazer/EQ1-CDR](https://github.com/Doomlazer/EQ1-CDR) – Version history and restoration details
-[^ref-17]: [Alex Bevilacqua – EcoQuest review (2024)](https://alexbevi.com/blog/2024/02/28/ecoquest/) – 36% score, gameplay notes, SCI1.1, twelve-year-old Adam
-[^ref-18]: [IGN Walkthrough](https://www.ign.com/articles/2003/11/14/ecoquest-the-search-for-cetus-walkthrough-435827) – Introduction describing the game
-[^ref-19]: [Just Adventure – EcoQuest points list by Avi Machness](https://www.justadventure.com/walkthrough/eco-quest-2/) – 725-point scoring
-[^ref-20]: [Abandonware DOS](https://www.abandonwaredos.com/abandonware-game.php?abandonware=EcoQuest:+The+Search+for+Cetus&gid=2593) – Community rating, SCI engine, PC Review Issue 8 excerpt
-[^ref-21]: [IMDb – EcoQuest 1: The Search for Cetus (Video Game 1991)](https://www.imdb.com/title/tt1654817/) – User rating 8.0/10 from 23 votes (November 2026)
-[^ref-23]: [MobyGames](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/) – Description (twelve-year-old Adam, no death or unwinnable states), DOS release, critic and player scores
+[^ref-1]: [Wikipedia – EcoQuest: The Search for Cetus](https://en.wikipedia.org/wiki/EcoQuest%3A_The_Search_for_Cetus) – unreleased Amiga and Macintosh versions
+[^ref-9]: [The Cutting Room Floor](https://tcrf.net/EcoQuest:_The_Search_for_Cetus) – debug file
+[^ref-11]: [IGN – walkthrough and FAQ](https://www.ign.com/articles/2002/09/03/ecoquest-the-search-for-cetus-walkthroughfaq-369792) – plot and ending, security code, King's Quest V and Space Quest references
+[^ref-16]: [GitHub – EcoQuest 1 - CD Recycled](https://github.com/Doomlazer/EQ1-CDR) – fan patch for the CD version
+[^ref-17]: [Alex Bevilacqua – EcoQuest review](https://alexbevi.com/blog/2024/02/28/ecoquest/) – February 28, 2024, 36%
+[^ref-23]: [MobyGames – EcoQuest: The Search for Cetus](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/) – alternate titles
 [^ref-24]: [Sierra Music Central](http://www.sierramusiccentral.com/eq.html) – "Composer: Chris Braymen"
-[^ref-25]: [Collection Chamber](https://collectionchamber.blogspot.com/p/ecoquest-search-for-cetus.html) – Box text, series legacy assessment, review
-[^ref-27]: [The Digital Antiquarian – The Sierra Discovery Adventures](https://www.filfre.net/2018/10/the-sierra-discovery-adventures/) – Haine's pitch and Jensen co-design, Cetus as sperm whale, pollution examples, Jensen quotes, Marine Mammal Center, sequel
-[^ref-28]: [The Digital Antiquarian – The Mortgaging of Sierra Online](https://www.filfre.net/2019/07/the-mortgaging-of-sierra-online/) – "rather delightful educational adventure", Jensen moving to King's Quest VI
-[^ref-29]: [Game Bytes #2 (May 1992) – EcoQuest review by Vic Witek](https://archive.org/details/game-bytes-2) – 12-year-old Adam, review verdict, VGA/EGA versions, "Coming soon for Mac and Amiga"
-[^ref-30]: [MobyGames – DOS credits](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/credits/dos/) – Creative Director Bill Davis, director William D. Skirvin, composer, sound effects, CD voice cast
+[^ref-25]: [Collection Chamber – EcoQuest: The Search for Cetus](https://collectionchamber.blogspot.com/p/ecoquest-search-for-cetus.html) – review and box text
+[^ref-27]: [The Digital Antiquarian – The Sierra Discovery Adventures](https://www.filfre.net/2018/10/the-sierra-discovery-adventures/) – Jimmy Maher, October 2018
+[^ref-28]: [The Digital Antiquarian – The Mortgaging of Sierra Online](https://www.filfre.net/2019/07/the-mortgaging-of-sierra-online/) – Jensen's move to King's Quest VI
+[^ref-29]: [Game Bytes #2, May 1992](https://archive.org/details/game-bytes-2) – Vic Witek; "Coming soon for Mac and Amiga"
+[^ref-30]: [MobyGames – DOS credits](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/credits/dos/) – CD voice cast
 [^ref-31]: [MobyGames – DOS credits (Wayback, December 9, 2024)](https://web.archive.org/web/20241209104911/https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/credits/dos/) – "Executive Producer Ken Williams; Producer Tammy Dargan; Director William D. Skirvin"
-[^ref-32]: [PC Review Issue 8 (June 1992), pp. 66–67 – Eco Quest review by Sue James](https://archive.org/details/pc-review-08) – Period magazine scan; 7/10 rating badge, requirements box, 659–704 of 725 score range, £39.99 header price and £34.99 in text, "once-only program", "does not seem expensive for the variety and the quality of the graphics"
+[^ref-32]: [PC Review #8, 1992](https://archive.org/details/pc-review-08/page/n65/mode/1up) – Sue James, pp. 66-67, 7/10
+[^ref-33]: [Computer Game Review, March 1992](https://archive.org/details/computer-game-review-issue-08-march-1992/page/n27/mode/1up) – p. 28, 85% (83, 86, 85)
+[^ref-34]: [U.S. Copyright Office – PA0000659024](https://publicrecords.copyright.gov/detailed-record/voyager_11477179) – "Eco quest", published December 23, 1991, registered August 25, 1992
+[^ref-35]: [ACE #54, March 1992](https://archive.org/details/Ace_Magazine_Issue_54/page/n52/mode/1up) – Jim Douglas, pp. 48-53, 820
+[^ref-36]: [Power Play 6/92 (Germany)](https://archive.org/details/powerplay_1992-06/page/n36/mode/1up) – pp. 36-37, 73%; Amiga and Atari ST versions "in Vorbereitung" (German)
+[^ref-37]: [Tilt #102 (France)](https://archive.org/details/Tilt102/page/n121/mode/1up) – Thomas Alexandre, p. 122, 15/20 (French)
+[^ref-38]: [PC Games 7/93 (Germany)](https://archive.org/details/PC.Games.N010.1993.07-fl0n/page/n81/mode/1up) – Thomas Borovskis, p. 82, CD version, 72% (German)
+[^ref-39]: [InterAction, Winter 1992](https://archive.org/details/016_InterAction_Volume_5_Number_4_Winter_1992) – "A CD Search for Cetus": casting of Adam; Bill Skirvin as director
+[^ref-40]: [ScummVM – SCI detection tables](https://github.com/scummvm/scummvm/blob/master/engines/sci/detection_tables.h) – interpreter versions of the floppy and CD releases
+[^ref-41]: [InterAction, Spring 1992](https://archive.org/details/013_InterAction_Volume_5_Number_1_Spring_1992/page/n15/mode/1up) – Lorelei Shannon, "Evolution of an Idea", p. 16
+[^ref-42]: [Compute #148, January 1993](https://archive.org/details/1993-01-compute-magazine) – David Sears, pp. 108-109
+[^ref-43]: [QuestBusters, March 1992](https://archive.org/details/vgmuseum_questbusters_qbustersIX3) – Shay Addams: puzzles, help feature, 725 points
+[^ref-44]: [Play Time special issue 2/1992 (Germany)](https://archive.org/details/play-time-sonderausgabe-1992-02/page/n44/mode/1up) – p. 45, German version (German)
+[^ref-45]: [InterAction, Spring 1992](https://archive.org/details/013_InterAction_Volume_5_Number_1_Spring_1992/page/n16/mode/1up) – Jensen on the puzzles and characters
+[^ref-46]: [VCW, April 1992 (Italy)](https://archive.org/details/VCW-1992-04/page/n5/mode/1up) – 94.3% (Italian)
+[^ref-47]: [Joystick #26, April 1992 (France)](https://archive.org/details/joystick026/page/n170/mode/1up) – "Moulinex", pp. 170-171, 90% (French)
+[^ref-48]: [Pelit 2/1992 (Finland)](https://archive.org/details/pelit-1992-02/page/n36/mode/1up) – Ossi Mäntylahti, pp. 36-37, 80 (Finnish)
+[^ref-49]: [PC Joker 5/92 (Germany)](https://archive.org/details/pcjokermai1992images/page/n45/mode/1up) – "pb", p. 46, 58% (German)
+[^ref-50]: [Game Players PC Entertainment Vol. 5 No. 3](https://archive.org/details/GPPCEVol5No3/page/n65/mode/1up) – Leslie Eiser, p. 64
+[^ref-51]: [InterAction, Spring 1992](https://archive.org/details/013_InterAction_Volume_5_Number_1_Spring_1992/page/n19/mode/1up) – Lorelei Shannon, "A Partnership for the Planet", p. 20
+[^ref-52]: [InterAction, Spring 1993](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) – CD version "should be out the door as the magazine hits the stands"

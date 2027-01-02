@@ -313,7 +313,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 
 ## EcoQuest
 
-- **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest: The Search for Cetus]] — Last Updated: 2026-12-05
+- **1991** — [[1991 - EcoQuest - The Search for Cetus|EcoQuest: The Search for Cetus]] — Last Updated: 2027-01-02
 - **1993** — [[1993 - EcoQuest - Lost Secret of the Rainforest|EcoQuest 2: Lost Secret of the Rainforest]] — Last Updated: 2026-12-09
 
 ## Education

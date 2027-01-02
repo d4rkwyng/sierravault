@@ -7,12 +7,12 @@ first_release: 1991
 last_release: 1993
 total_games: 2
 genre: "Adventure, Educational"
-last_updated: "2026-12-02"
+last_updated: '2027-01-02'
 ---
 
 # EcoQuest Series
 
-<small style="color: gray">Last updated: December 2, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -31,7 +31,7 @@ EcoQuest was one of the Discovery Series of educational adventures. Jimmy Maher 
 
 ## EcoQuest: The Search for Cetus (1991)
 
-Haine drew the idea from a beach she had seen covered with litter and sewage, so the first game was set in the ocean.[^ref-17] Wikipedia credits the original concept to Sierra's Bill Davis, whereas Maher credits Haine's pitch.[^ref-4][^ref-17] The game first shipped on floppy disk in 1991, and a CD-ROM version with full speech followed in 1992.[^ref-4] It was one of Jensen's first two Sierra projects, alongside *Police Quest III*.[^ref-12][^ref-3] Adam is helping to rehabilitate a dolphin his father has rescued when it begins to talk, and the two set out to find Cetus, the sperm whale king of the undersea kingdom of Eluria.[^ref-4] The game confronts players with human activities such as dumping litter, releasing helium balloons and abandoning fishing gear.[^ref-4] Haine and Jensen worked with the Marine Mammal Center of Sausalito, California, to get the science right, and Sierra donated a portion of the proceeds from each EcoQuest to the Center.[^ref-17][^ref-25]
+Haine drew the idea from a beach she had seen covered with litter and sewage, so the first game was set in the ocean.[^ref-17] Wikipedia credits the original concept to Sierra's Bill Davis, whereas Maher credits Haine's pitch.[^ref-4][^ref-17] The game first shipped on floppy disk in 1991, and a CD-ROM version with full speech followed in the spring of 1993.[^ref-29] It was one of Jensen's first two Sierra projects, alongside *Police Quest III*.[^ref-12][^ref-3] Adam is helping to rehabilitate a dolphin his father has rescued when it begins to talk, and the two set out to find Cetus, the sperm whale king of the undersea kingdom of Eluria.[^ref-4] The game confronts players with human activities such as dumping litter, releasing helium balloons and abandoning fishing gear.[^ref-4] Haine and Jensen worked with the Marine Mammal Center of Sausalito, California, to get the science right, and Sierra donated a portion of the proceeds from each EcoQuest to the Center.[^ref-17][^ref-25]
 
 The game added a recycling symbol to Sierra's command icons, giving bonus points for removing litter from the sea.[^ref-4]
 
@@ -84,3 +84,4 @@ ScummVM's compatibility chart rates both games "Excellent": *EcoQuest: The Searc
 [^ref-26]: [ScummVM — Game Compatibility Chart (DEV)](https://www.scummvm.org/compatibility/DEV/) — EcoQuest II: Lost Secret of the Rainforest (sci:ecoquest2) Excellent; EcoQuest: The Search for Cetus (sci:ecoquest) Excellent; read November 11, 2026
 [^ref-27]: [InterAction Magazine, Vol. V No. 4, Winter 1992 (Internet Archive)](https://archive.org/details/InterAction_Magazine_Vol._V_Number_4_Winter_1992_1992_Sierra_On-Line_US) — National Geographic World feature; "The team interviewed designer Gano Haine"
 [^ref-28]: [Sierra On-Line Form 10-Q, quarter ended June 30, 1995, filed 1995-08-14 (SEC accession 0000891020-95-000357; Wayback)](https://web.archive.org/web/2020/https://www.sec.gov/Archives/edgar/data/724991/0000891020-95-000357.txt) — "On July 6, 1992, the Company acquired Bright Star, a developer and publisher of educational computer software"
+[^ref-29]: [InterAction, Spring 1993 (Internet Archive)](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) — CD versions of EcoQuest I and others "should be out the door as the magazine hits the stands"
