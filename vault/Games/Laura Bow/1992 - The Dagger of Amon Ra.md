@@ -10,7 +10,7 @@ series: Laura Bow
 engine: SCI 1.1
 protagonist: Laura Bow
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
+last_updated: '2027-01-02'
 composer: [Christopher G. Braymen]
 description: '*The Dagger of Amon Ra* is a murder mystery adventure game developed
   and published by Sierra On-Line in 1992, serving as the second and final installment
@@ -19,7 +19,7 @@ tags: [1990s, adventure, laura-bow, roberta-williams, sci, sierra]
 ---
 # The Dagger of Amon Ra
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -119,7 +119,7 @@ The Egyptian setting emerged organically from the team's brainstorming. "Somethi
 
 [[Bruce Balfour]] served as producer, director and game designer[^ref-29], handling writing and puzzle designs, while Williams worked on concept design and character development so that the art, style, look and feel matched the first game[^ref-3]. Balfour reportedly worked on the game while watching Gulf War coverage on television in a hotel room[^ref-17]. He brought his background from *Neuromancer* and *Wasteland* to the project[^ref-4].
 
-PC Gamer's account says Mandel, who had been asked by Williams to design the game, felt Balfour was better suited to a murder mystery and ended up recommending Balfour to Williams for the design role[^ref-25]. In Mandel's recollection in the Campo Santo Quarterly, the then-head of Sierra's design and writing department had already swapped the assignments, giving Laura Bow to Balfour and the Larry spin-off to Mandel, without Williams's permission and was fired for it; Mandel, put in charge of the department, then asked Williams for the same swap, and she agreed as long as he oversaw it[^ref-17]. Mandel also describes working closely with Balfour on the game's writing[^ref-25]. Balfour pored over various art styles before finding inspiration in J.C. Leyendecker's work[^ref-25]. The game's Egyptology is heavily fictionalised; as TV Tropes notes, "Writer Josh Mandel admitted they didn't exactly have the budget to conduct extensive research"[^ref-27].
+PC Gamer's account says Mandel, who had been asked by Williams to design the game, felt Balfour was better suited to a murder mystery and ended up recommending Balfour to Williams for the design role[^ref-25]. In Mandel's recollection in the Campo Santo Quarterly, the then-head of Sierra's design and writing department had already swapped the assignments, giving Laura Bow to Balfour and the Larry spin-off to Mandel, without Williams's permission and was fired for it; Mandel, put in charge of the department, then asked Williams for the same swap, and she agreed as long as he oversaw it[^ref-17]. Balfour's own account, from 1994, doesn't mention a swap: producer Michael Feinberg asked to see his design for a second Laura Bow game, and the 100-page document he wrote in four days became, "with some minor modifications", the final design[^ref-41]. He also said the game sold "well over 100,000 units"[^ref-41]. Mandel describes working closely with Balfour on the game's writing[^ref-25]. Balfour pored over various art styles before finding inspiration in J.C. Leyendecker's work[^ref-25]. The game's Egyptology is heavily fictionalised; as TV Tropes notes, "Writer Josh Mandel admitted they didn't exactly have the budget to conduct extensive research"[^ref-27].
 
 The elaborate death scenes, in which each victim meets a gruesome end tied to a museum exhibit, were "Bruce's (slightly perverse) imagination at work," according to Mandel; he recalled that [[Lorelei Shannon]] "provided the inspiration for one of them: the Dermestid beetles"[^ref-25]. The game's mature content led some fans to observe that "some of the verbal content was raunchier than the Leisure Suit Larry games"[^ref-28].
 
@@ -345,3 +345,4 @@ Josh Mandel later said he thought the game "got too hard at the end" and that it
 [^ref-38]: [Sierra Chest – Laura Bow 2](https://www.sierrachest.com/index.php?a=games&id=34&title=laura-bow-2) – "also included in the 1997 King's Quest Collection, as well as in the Roberta Williams Anthology"; CD-ROM voices by Leslie Balfour and other Sierra employees
 [^ref-39]: [MobyGames – Stuart Moulder credits](https://www.mobygames.com/person/6024/stuart-moulder/credits/) – "Special Thanks" for The Dagger of Amon Ra (1992, DOS)
 [^ref-40]: [Sierra Chest – Laura Bow 2 Walkthrough (Act I, Oakhurst and "buy Sierra products")](https://www.sierrachest.com/index.php?a=games&id=34&title=laura-bow-2&fld=walkthrough&pid=100) – Daily Register News Tribune as Act I opening, Oakhurst glass reference, hieroglyphics "buy Sierra products"
+[^ref-41]: [Outpost: The Official Strategy Guide (Prima, 1994)](https://archive.org/details/outpost-the-official-strategy-guide-1994-pc) – interview with Bruce Balfour by Leslie Wilson, pp. 351–352

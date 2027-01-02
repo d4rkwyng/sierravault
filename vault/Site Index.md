@@ -548,7 +548,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 ## Laura Bow
 
 - **1989** — [[1989 - The Colonel's Bequest|The Colonel's Bequest]] — Last Updated: 2026-12-09
-- **1992** — [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]] — Last Updated: 2026-12-07
+- **1992** — [[1992 - The Dagger of Amon Ra|The Dagger of Amon Ra]] — Last Updated: 2027-01-02
 
 ## Leisure Suit Larry
 
