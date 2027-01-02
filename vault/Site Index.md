@@ -671,7 +671,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1988** — [[1988 - Police Quest II - The Vengeance|Police Quest II: The Vengeance]] — Last Updated: 2026-12-06
 - **1991** — [[1991 - Police Quest III - The Kindred|Police Quest III: The Kindred]] — Last Updated: 2026-12-08
 - **1992** — [[1992 - Police Quest - In Pursuit of the Death Angel VGA|Police Quest: In Pursuit of the Death Angel (VGA Remake)]] — Last Updated: 2026-12-08
-- **1993** — [[1993 - Police Quest - Open Season|Police Quest: Open Season]] — Last Updated: 2026-12-07
+- **1993** — [[1993 - Police Quest - Open Season|Police Quest: Open Season]] — Last Updated: 2027-01-02
 
 ## Power Chess
 

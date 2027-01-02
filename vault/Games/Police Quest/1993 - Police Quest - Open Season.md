@@ -10,144 +10,141 @@ series: Police Quest
 engine: SCI2
 protagonist: Detective John Carey
 sierra_lineage: Core Sierra
-last_updated: '2026-12-07'
-description: 'Police Quest: Open Season, released in 1993, marked a radical departure
-  from the established Police Quest series. Produced by Sierra On-Line in cooperation
-  with former LAPD chief Daryl F. Gates.'
+last_updated: '2027-01-02'
+description: 'Police Quest: Open Season is a 1993 adventure game by Sierra On-Line about a Los Angeles murder investigation, designed by Tammy Dargan and sold under the name of former police chief Daryl F. Gates.'
 tags: [1990s, adventure, police-quest, sci, sierra]
 ---
 # Police Quest: Open Season
 
-<small style="color: gray">Last updated: December 7, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
-Police Quest: Open Season, released in November 1993, marked a radical departure from the established Police Quest series, with a new plot, new protagonist, new location and new look[^ref-11]. Produced by Sierra On-Line in cooperation with former LAPD chief [[Daryl Gates|Daryl F. Gates]][^ref-18], this fourth installment abandoned the story arc of the previous three games[^ref-15], introducing Los Angeles as its setting and a new protagonist, homicide detective John Carey of the Los Angeles Police Department[^ref-11].
+Police Quest: Open Season is a 1993 adventure game about a murder investigation, made and published by [[Sierra On-Line]].[^ref-15][^ref-58] It is the fourth Police Quest, though the box leaves out the number.[^ref-60] The player is John Carey, a Los Angeles homicide detective hunting a serial killer.[^ref-59]
 
-As part of Ken Williams' ambitious Reality Role-Playing series, the game represented Sierra's attempt to create serious simulations of real-world events rather than traditional games[^ref-4]. Williams explained his vision: "I want to find the top cop, lawyer, airline pilot, fireman, race-car driver, politician, military hero, schoolteacher, white-water rafter, mountain climber, etc., and have them work with us on a simulation of their world. Chief Gates gives us the cop game"[^ref-4]. The retro blog Retro365 describes the result as Sierra's "first fully photo-realistic game", with realistic settings and digitally captured actors[^ref-47].
+The game is best known for the name on its box: [[Daryl Gates|Daryl F. Gates]]. He had been chief of the Los Angeles police during the beating of Rodney King and the riots of 1992.[^ref-55] He was credited as author, but [[Tammy Dargan]] did most of the writing and design.[^ref-55][^ref-54]
+
+The scenes were made from digital photographs of real places, with filmed actors.[^ref-56][^ref-59] Critics admired the pictures. They disagreed about the slow police routine, and several objected to the way it shows Black characters.[^ref-63][^ref-64][^ref-54]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-15]
 > **Designer:** [[Tammy Dargan]][^ref-15]
 > **Author:** [[Daryl Gates|Daryl F. Gates]][^ref-15]
-> **Publisher:** Sierra On-Line[^ref-18]
+> **Publisher:** [[Sierra On-Line]][^ref-15]
 > **Engine:** SCI2[^ref-9]
 > **Platforms:** DOS, Windows 3.x, Mac[^ref-15]
-> **Release Year:** 1993[^ref-11]
+> **Release Year:** 1993[^ref-58]
 > **Series:** Police Quest
 > **Protagonist:** Detective John Carey
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-The game opens at a crime scene described by the narrator: "The tortured and tormented body of Bob Hickman, LAPD, lies lifeless among the alley debris. An obvious case of felonious homicide"[^ref-6]. Detective John Carey must investigate the murder of his best friend Officer Bob Hickman and 8-year-old Bobby Washington[^ref-15], whose body is found in a dumpster at the start of the game[^ref-7]. As one reviewer noted, "the game's gritty realism greatly depicts the gory life of a homicide detective. This in turn made some scenarios down-right gruesome to investigate"[^ref-7].
+John Carey is called to an alley in South Central Los Angeles in the middle of the night. His friend and former partner, Bob Hickman, has been tortured and killed. The body of a young boy lies in a dumpster nearby.[^ref-56][^ref-61][^ref-55]
 
-The story involves Carey tracking down a mass murderer, which takes elements from several books, such as Silence of the Lambs[^ref-7]. According to IMDb's trivia page, the killer is believed to be based on the serial murderer Jeffrey Dahmer[^ref-8]. Throughout the investigation, players are expected to follow LAPD procedure[^ref-18].
+More murders follow. Carey's search takes him among rap stars, exotic dancers, street gangs and white supremacists, while his lieutenant and a reporter press him for answers.[^ref-60][^ref-55]
 
-> [!warning]- Plot Spoiler - Ending
-> Carey assembles a makeshift flamethrower, incinerates the killer and rescues the woman, and the game ends with the Los Angeles mayor presenting him with the LAPD Medal of Valor.[^ref-18]
+> [!warning]- Ending
+> Carey follows a stray dog to the killer's house. He makes a flamethrower from what he finds there, burns the killer to death and rescues a captive woman. He is given a medal for valor.[^ref-64][^ref-18]
 
 ## Gameplay
 
-### Interface and Controls
+The player clicks on icons along the bottom of the screen to walk, look, touch and talk.[^ref-59][^ref-61] Carey drives between places in Los Angeles by choosing them on a map.[^ref-67]
 
-Police Quest: Open Season utilized Sierra's new SCI2 engine and featured a point-and-click interface[^ref-9]. Unlike most Sierra games, the maximum score does not appear in either version, making it difficult for players to track their progress traditionally[^ref-8].
+Following the rules matters more than solving puzzles. Carey has to show his badge, write everything in his notebook, mark and bag evidence, and file reports.[^ref-61][^ref-63] Mistakes can end the game at once. Drawing a gun on a grieving widow, for example, brings up the message "Deadly use of force was not tactically correct!"[^ref-12]
 
-Like earlier Police Quest games, Open Season emphasizes following "realistic" police procedure and penalizes the player for violating protocol, failing to file paperwork, or committing sexual harassment[^ref-18]. Instead of a procedure handbook with gameplay information, it shipped with an actual LAPD policy handbook covering radio codes, uniform dress and legal regulations, which largely lacked information relevant to the game itself[^ref-18].
+There are a few shooting scenes, and Carey must also practice at the police range.[^ref-59][^ref-67] Some reviewers complained that the sights used at the range are missing in the real gunfights.[^ref-59][^ref-60]
 
-### Structure and Progression
-
-Points are awarded for finding key information and clues, and PC Gamer notes that the final score "is determined by how many clues you gathered and how closely you followed procedure"[^ref-12]. Breaking protocol can end the game outright, with game-over messages like "Deadly use of force was not tactically correct!" when the player, for example, draws a gun on a grieving widow[^ref-12]. This realistic approach meant that "the sheer level of realism in this game is groundbreaking, if not a bit annoying at times"[^ref-13].
-
-The investigation took players through multiple floors of Parker Center (LAPD headquarters), which were recreated in the game[^ref-22]. Chief Gates wanted to keep the game as realistic as possible and insisted on using actual LA locations; some were only available to the police, and the designers could photograph them only thanks to Gates' connections[^ref-15]. Just Games Retro's reviewer supposed that having Gates attached "opened a lot of doors" and won cooperation from the department and the mayor's office, and lists apparently authentic locations from the county morgue, civic center and police academy[^ref-22].
-
-### Puzzles and Mechanics
-
-The puzzles mix police procedure with conventional adventure-game logic. MobyGames reviewer ETJB wrote that "some puzzles are entirely logical, but do require a basic understanding of professional police procedures", while "other puzzles are so illogical and bizarre, that you can only solve them by trial and error repetition or cheating"[^ref-34].
-
-The game's dialogue has drawn criticism for its stereotyped portrayal of Asian and African American characters[^ref-12]. Daryl Gates told Vibe magazine in 1994 that the colloquialisms were not his idea: "I told [Sierra] that these people use the same language that you and I use. A lot of that was changed."[^ref-54] PC Gamer's Andy Kelly concluded that "it seems this advice fell on deaf ears"[^ref-12].
+The box included a shortened copy of the real Los Angeles police manual, a little over 100 pages long. It covers such things as uniforms and how the department is organized.[^ref-60][^ref-67][^ref-41] Little of it is needed to play.[^ref-64]
 
 ## Reception
 
-### Contemporary Reviews
+| Publication | Version | Score |
+|---|---|---|
+| Hi Score Professionel (Denmark), March 1994 | PC | 95%[^ref-68] |
+| Electronic Games, April 1994 | DOS | 85%[^ref-59] |
+| Electronic Games, October 1994 | CD-ROM | B+[^ref-50] |
+| Electronic Entertainment, May 1994 | CD-ROM | 8/10[^ref-61] |
+| High Score (Sweden), July 1994 | PC | 4/5[^ref-69] |
+| Computer Game Review, February 1994 | PC | 77%[^ref-70] |
+| PC Games (Germany), 3/94 | PC | 76%[^ref-71] |
+| PC Review (UK), March 1994 | PC | 7/10[^ref-62] |
+| Power Play (Germany), 3/94 | DOS | 62%[^ref-65] |
+| Power Play (Germany), 10/94 | CD-ROM | 63%[^ref-72] |
+| CD-ROM Today, November 1994 | CD-ROM | 3 discs[^ref-63] |
+| PC Joker (Germany), 2/94 | PC | 59%[^ref-73] |
+| Game Players PC Entertainment, 1994 | PC | 2.5/5[^ref-64] |
+| PC Player (Germany), 2/94 | PC | 48[^ref-67] |
+| Next Generation, September 1995 | Macintosh | 2/5[^ref-51] |
+| MobyGames average | All | 73%[^ref-26] |
 
-| Publication | Score | Notes |
-|-------------|-------|-------|
-| Computer Gaming World (Mar 1994) | — | Dennis Owens: "Open Season tells that story magnificently"[^ref-49] |
-| Electronic Games (Oct 1994) | B+ | Clayton Walnum: "a rewarding and eye-opening experience"[^ref-50] |
-| White Wolf (May 1994) | Very Good | James V. Trunzo[^ref-18] |
-| Next Generation #9 (Sept 1995) | 2/5 | Macintosh version[^ref-51] |
+In Computer Gaming World, Dennis Owens wrote that the realism of the pictures "adds to the grimness and sense of pressure", and called Neal Grandstaff's music "moody and evocative". Owens saw in it a story about "class warfare and poverty", and wrote that "Open Season tells that story magnificently".[^ref-49] Denmark's Hi Score Professionel thought it Sierra's best game so far.[^ref-68]
 
-Open Season received mixed reviews on release[^ref-18]. Computer Gaming World's Dennis Owens called the photo-realistic graphics a source of "grimness and sense of pressure", described Neal Grandstaff's score as "moody and evocative", and wrote that the contemporary detective story is "about class warfare and poverty" and that "Open Season tells that story magnificently"[^ref-49]. Electronic Games (B+) warned that "the subject matter can be disturbing" but called it "a rewarding and eye-opening experience" for tougher players[^ref-50]; Next Generation (2/5) concluded that "the ultimate Sierra police-based game is still a fond dream to look forward to"[^ref-51]; White Wolf rated it Very Good.[^ref-18] Writing in 1997, Randolph G. Potts called it a "particularly disturbing example" of stereotyping of Black men, and a 2018 Vice retrospective by Duncan Fyfe called it "the most reactionary game of the 90s".[^ref-18] Dargan defended the dialogue as based on Fab Five Freddy's rap dictionary *Fresh Fly Flavor*.[^ref-18]
+Electronic Entertainment's reviewer, George Fontaine, was a police lieutenant on Maui. Fontaine called it "the most realistic police simulation yet" and then listed what it gets wrong about a crime scene.[^ref-61] QuestBusters recommended it, but warned fans of the earlier games that they would "find little resemblance".[^ref-60]
 
-The game carries an ESRB rating of Teen.[^ref-15]
+Others were bored. "Police Quest 4 proves just how boring it can be," Steven Kent of CD-ROM Today wrote of a detective's life.[^ref-63] PC Joker called it the worst of the series.[^ref-73] PC Games in Germany thought Sierra had gone "a step too far" by making the player search the body of a murdered child.[^ref-71]
 
-### Modern Assessment
+### The Treatment of Black Characters
 
-Modern retrospective reviews have been largely critical of the game[^ref-18].
+Some critics raised this at once. Matthew Firme of Game Players noted that the police, only one of whom is Black, speak correct English "while the Black witnesses are incapable of anything but jive".[^ref-64] Joseph Tirella wrote in Vibe that the young Black men "invariably respond in Amos 'n' Andy–style dialect". Dargan told the magazine that the slang came from a book by the hip-hop figure Fab 5 Freddy. Gates said it was not his idea: "I told [Sierra] that these people use the same language that you and I use. A lot of that was changed. It's not intended to offend anyone."[^ref-54]
 
-| Aggregate | Score | Notes |
-|-----------|-------|-------|
-| MobyGames Critics | 73% | 23 ratings[^ref-26] |
-| IMDb | 6.8/10 | 93 votes[^ref-20] |
+### Later Views
 
-In a 2013 review, Scott Bruner of Adventure Gamers gave it 2 stars ("There are some good elements that shine through occasionally, but generally the game is not a positive experience")[^ref-23]. The review criticized the "voice acting Ed Wood would love" and noted that "with a conclusion that borders on incomprehensible, Police Quest 4 offers impressive technological advances from previous games in the series, but loses their simpler charms"[^ref-23].
+Duncan Fyfe's 2018 article for Vice was headed "How Sierra and a Disgraced Cop Made the Most Reactionary Game of the 90s". Fyfe also objected that the killer is a cross-dresser, as if that explained the crimes.[^ref-55] Andy Kelly of PC Gamer wrote: "There's no doubt about it: this is a bad game. But it's an interesting one too".[^ref-12]
 
-Alex Bevilacqua was even harsher in his 2024 retrospective, giving the game 40% and stating "The graphics are blocky and just overall look shitty" and "Sierra should have left this series alone after Police Quest 3"[^ref-24]. Space Quest Historian described the game as a "depressingly goofy trainwreck" with "mushy, pixelated" graphics and an "absolute slog" of gameplay[^ref-25].
-
-However, some reviewers found merit in the game's ambitious approach. MobyGames user ETJB noted that it was "very much ahead of its time. It attempts to provide an interactive and realistic experience as to what a police detective actually does during a murder investigation. This is years before, 'Grand Theft Auto' would attempt a similar interactive and realistic experience"[^ref-34].
+Scott Bruner of Adventure Gamers gave it 2 stars out of 5 in 2013, and Alex Bevilacqua gave it 40% in 2024.[^ref-23][^ref-24]
 
 ## Development
 
-### Origins
+### Choosing Gates
 
-The game's development began after Jim Walls, creator of the original Police Quest series, left Sierra. As Walls explained on his personal website: "after PQ 3, circumstances developed causing me to decide it was time that I leave"[^ref-16]. Ken Williams wanted the police games to transition into tactical simulations more than just being interactive stories, leading him to seek out Daryl Gates, who had knowledge of police procedures and tactics that were well beyond what any one field officer could bring to the table[^ref-14].
+[[Jim Walls]], who created Police Quest, left Sierra after the third game.[^ref-16] [[Ken Williams]] wanted to replace him with another real expert, as part of a series he called "Reality Role-Playing". "I wanted to find the top cop, lawyer, airline pilot, fireman, race car driver," he told Sierra's customers. "Chief Gates gives us the cop game."[^ref-57] He expected to receive "angry letters over this decision many years from now".[^ref-57]
 
-Sierra brought long-time LA Police Chief [[Daryl Gates|Daryl F. Gates]], who had recently resigned following the 1992 LA riots, into the team "as author of the game"; he joined "to show gamers the true face of police work"[^ref-11]. MobyGames credits Gates as "Author" and [[Tammy Dargan]] as "Producer \ Director" and "Designer \ Writer"[^ref-15]. According to Wikipedia, although Gates' name was on the cover, the game was largely written and designed by Dargan, who received some notes from Gates; Gates claims not to have written the game's storyline and said its depictions were not his idea[^ref-18]. Dargan, a former producer on the TV show America's Most Wanted, had previously produced the remake of the first game[^ref-30].
+Many at Sierra were against it. [[Josh Mandel]], then director of product design, suggested the crime writer and former detective Joseph Wambaugh instead. Some staff stayed home on the day Gates visited, and the game was nicknamed "Rodney King's Quest" inside the company.[^ref-55] Sierra's own magazine admitted to "some pretty strong negative opinions". Ken's brother John Williams said there that Ken had "decided the whole controversy over Gates would ultimately help the game sell better".[^ref-56]
 
-### Production
+John Mack of the Los Angeles Urban League condemned the choice: "That anyone would hire him for a project like us proves that some companies will do anything for the almighty dollar." Mandel thought the game drew less attention than Williams had hoped for.[^ref-55]
 
-The development team utilized significant technology for its time. They digitally photographed each scene and scanned them into the computer[^ref-30], producing what Retro365 calls Sierra's "first fully photo-realistic game"[^ref-47]. Character imagery was based on video recordings of actors (one retrospective calls it motion capture) and on real photographs of Los Angeles locations[^ref-18][^ref-14].
+Gates told Vibe that he had not written the story but had insisted on changes to Dargan's script.[^ref-54] He advised the actors on police procedure and handling weapons, and appears in the game as Carey's chief.[^ref-56][^ref-59]
 
-The credited cast included Brandon Massey as Detective John Carey, Andrew Witches as Mitchell Thurman, and Jeff Bianchi as Sam Nobles[^ref-20]. Several Sierra On-Line employees also appeared as actors, including Dana Dean (animator), Barry T. Smith (animator and writer), Rod Fung (cinematographer), and Neal Grandstaff (music)[^ref-8]. The game featured extensive voice acting, with the CD version containing 10,000 lines of dialogue[^ref-22].
+### Photography
 
-### Technical Achievements
+Dargan had been a producer on the television show America's Most Wanted. She and cameraman Rod Fung wanted real pictures rather than painted ones, and used digital cameras. Sierra believed no computer game had done so before.[^ref-56] The actors were filmed at Sierra's own studio in Oakhurst.[^ref-61]
 
-Open Season runs on Sierra's SCI2 engine[^ref-9]; MobyGames reviewer Katakis believes it was the first game to use SCI2, whose main features include support for 640×480 resolution, and calls it "the first Sierra game to feature photo-realistic backgrounds, long before the likes of Phantasmagoria and its sequel"[^ref-30].
+Not all of the Los Angeles in the game is Los Angeles:[^ref-59]
 
-ScummVM's compatibility chart (ID `sci:pq4`) rates the game "Good" support: "Game may have minor issues that do not impact the experience. Games can be played all the way through." The DOS version is listed as supported and the Macintosh version as unsupported[^ref-52].
+| Place in the game | Where it was photographed |
+|---|---|
+| Police headquarters and detectives' office | The real ones, in Parker Center |
+| City Hall | Los Angeles City Hall |
+| Bar | The Shortstop, a real bar |
+| Morgue | Fresno County morgue |
+| Opening alley | Fresno |
+| Theater | Roxy Theater, San Francisco |
 
-The game came with an abridged LAPD manual of about 50 pages[^ref-14], which contained detailed regulations such as "the prescribed trousers belt shall be worn under the Police Equipment Belt. It shall be adjusted so that no part other than the top edge is visible"[^ref-14]. This manual served as both a reference guide and an attempt to add authenticity to the gaming experience.
+### Credits
 
-### Technical Specifications
+From MobyGames' list for the DOS version:[^ref-53]
 
-MobyGames reviewer Katakis writes that the game came on twelve floppy disks or one CD-ROM, with the CD version containing full speech throughout. The disk version offers a choice of 320x200 or 640x480 resolution, which the same reviewer says is selectable through the installation program[^ref-30].
-
-### Development Credits
-
-MobyGames lists the following among the DOS version's credits[^ref-53]:
-
-- **Producer / Director / Designer / Writer:** [[Tammy Dargan]]
+- **Producer, director, designer and writer:** [[Tammy Dargan]]
 - **Author:** [[Daryl Gates|Daryl F. Gates]]
-- **Art Designer:** Darrin Fuller
-- **Lead Programmer:** Doug Oldfield
-- **Composer:** Neal Grandstaff
+- **Art designer:** Darrin Fuller
 - **Cinematographer:** Rod Fung
-- **Artists:** Dana Moody, Barry T. Smith, Donald Waller
+- **Lead programmer:** [[Doug Oldfield]]
 - **Programmers:** David Artis, Cynthia Joseph, [[Scott Murphy]]
+- **Artists:** Dana Moody, Barry T. Smith, Donald Waller
+- **Composer:** Neal Grandstaff
 
 ### Cast
 
-**Principal Cast (in-game credits):**[^ref-6][^ref-20]
+Several parts were played by people who worked at Sierra.[^ref-8]
 
-| Actor | Character |
-|-------|-----------|
+| Actor | Character[^ref-6][^ref-20] |
+|---|---|
 | Brandon Massey | Detective John Carey |
 | Andrew Witches | Mitchell Thurman |
 | Jeff Bianchi | Sam Nobles |
 | Dan Rogers | Bob Hickman |
 | Patty Felix | Katherine Hickman |
-| Charissa Felix | Valerie Hickman |
 | Roger Griffith | Lieutenant Block |
 | Dana Dean | Kristy Bilden |
 | Frank Shears | Hal Bottoms |
@@ -157,27 +154,45 @@ MobyGames lists the following among the DOS version's credits[^ref-53]:
 | Liz Jacobs | Electra |
 | Keith Arthur Bolden | Ragtopp Spiff |
 
-### Version History
+### Release
 
-| Version | Date | Platform | Notes |
-|---------|------|----------|-------|
-| Floppy | November 27, 1993 | DOS | Original floppy release[^ref-11] |
-| CD-ROM | 1994 | DOS/Windows | Recorded audio replaces on-screen text[^ref-18]; 10,000 lines of dialogue[^ref-22]; also included a two-minute promotional video and copies of official LAPD documents[^ref-18] |
-| — | 1993 | Mac OS | Macintosh release[^ref-15] |
-| Digital | 2011 | Windows | GOG.com release as part of Police Quest Collection[^ref-9][^ref-40] |
-| Digital | February 20, 2026 | Windows | GOG update to the Police Quest Collection: "Switched emulation from DOSBox to ScummVM. Added Cloud Saves support. Validated stability. Verified compatibility with Windows 10 and 11."[^ref-40] |
+Sierra had hoped to release the game in September 1993, but its magazine says it came out in late November.[^ref-74][^ref-75] Sierra Chest gives November 27. The copyright registration says December 2.[^ref-11][^ref-58]
+
+| Version | Date |
+|---|---|
+| DOS and Windows, on disk | Late November 1993[^ref-75] |
+| DOS and Windows, on CD-ROM | By May 1994[^ref-61] |
+| Macintosh | Planned for January 1994; a CD-ROM was on sale by spring 1995[^ref-76][^ref-77] |
+| GOG, in the Police Quest Collection | January 18, 2011[^ref-9] |
+
+The CD-ROM added spoken dialogue, with more than 10,000 lines, as well as new animation, music and action scenes, and a film about the making of the game.[^ref-50] It also has video interviews with Gates.[^ref-55]
+
+GOG switched its version to ScummVM on February 20, 2026.[^ref-40]
+
+### Technical Details
+
+| Item | Disk version |
+|---|---|
+| Processor | 386[^ref-70] |
+| Memory | 4 MB[^ref-70] |
+| Hard disk | 22 MB[^ref-70] |
+| Graphics | VGA; Super VGA optional[^ref-65] |
+| Disks | 12[^ref-65] |
+| Price | $69.95[^ref-70] |
+
+The Super VGA setting made little difference. Most pictures were only enlarged, though some objects are sharper, and the CD-ROM has more of these.[^ref-65][^ref-72]
+
+The box carried the warning "This game contains adult subject matter. Parental guidance is suggested".[^ref-54]
 
 ## Legacy
 
-Police Quest: Open Season marked the end of the traditional Police Quest adventure game series, though the franchise would continue with the SWAT tactical series[^ref-11]. By 1995, the first four Police Quest games had sold a combined 850,000 copies[^ref-18].
+In August 1994 it was tenth among the best-selling CD-ROM titles in American stores, according to PC Data.[^ref-78] The four Police Quest games had sold 850,000 copies in all by late 1995. PC Games wrote then that interest had fallen after the fourth.[^ref-79]
 
-PC Gamer's Andy Kelly summed up the game in a retrospective review: "There's no doubt about it: this is a bad game. But it's an interesting one too, and one of the few detective games on PC that deals with the profession in a realistic manner"[^ref-12].
-
-The game also serves as a historical artifact of early 1990s attitudes toward policing and urban crime. As Jimmy Maher noted in The Digital Antiquarian: "the jingoistic Gates game is a prime case in point" when discussing games that failed to handle complex social questions with appropriate nuance[^ref-48].
+It was the last Police Quest adventure in the old style. The next game, [[1995 - Police Quest - SWAT|Police Quest: SWAT]], turned the series toward tactics.[^ref-11]
 
 ### Collections
 
-MobyGames lists Open Season as included in these compilations[^ref-15]:
+MobyGames lists the game in these collections:[^ref-15]
 
 - Daryl F. Gates' Police Quest Collection: The 4 Most Wanted (1995)
 - Adventure: 3 Out-Of-This-World Games (1996)
@@ -189,14 +204,11 @@ MobyGames lists Open Season as included in these compilations[^ref-15]:
 ## Downloads
 
 **Purchase / Digital Stores**
-- [Steam – Police Quest™ Collection](https://store.steampowered.com/app/494740/) – includes Open Season[^ref-39]
-- [GOG – Police Quest Collection](https://www.gog.com/en/game/police_quest_collection) – includes Open Season[^ref-40]
+- [GOG – Police Quest Collection](https://www.gog.com/en/game/police_quest_collection)[^ref-40]
+- [Steam – Police Quest Collection](https://store.steampowered.com/app/494740/)[^ref-39]
 
 **Manuals & Extras**
-- [Internet Archive - Manual](https://archive.org/details/Police_Quest_4_-_Manual)[^ref-41]
-
-**Download / Preservation**
-- [Internet Archive - Video playthrough](https://archive.org/details/live-wire-police-quest-open-season)[^ref-42]
+- [Los Angeles police manual from the box (Internet Archive)](https://archive.org/details/Police_Quest_4_-_Manual)[^ref-41]
 
 ## See Also
 
@@ -209,35 +221,47 @@ MobyGames lists Open Season as included in these compilations[^ref-15]:
 
 ## References
 
-[^ref-4]: [The Digital Antiquarian – Chief Gates Comes to Oakhurst](https://www.filfre.net/2019/07/chief-gates-comes-to-oakhurst-a-cop-drama/) – Ken Williams' Reality Role-Playing vision and quote
 [^ref-6]: [Police Quest Fandom - Transcript](https://policequest.fandom.com/wiki/PQ4CD_transcript) – Game script and crime scene descriptions
-[^ref-7]: [The Toybox Blog](http://thetoybox1138.blogspot.com/2013/02/sierra-adventure-games-sierra.html) – Plot summary and content descriptions
 [^ref-8]: [IMDb - Police Quest: Open Season Trivia](https://www.imdb.com/title/tt0289401/trivia) – Development details and cast information
-[^ref-9]: [PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/Police_Quest:_Open_Season) – Technical specifications and compatibility information
+[^ref-9]: [PCGamingWiki – Police Quest: Open Season](https://www.pcgamingwiki.com/wiki/Police_Quest:_Open_Season) – SCI2 engine; GOG release date
 [^ref-11]: [Sierra Chest - General Info](https://www.sierrachest.com/index.php?a=games&id=23&fld=general) – First release 1993-11-27; Dargan as designer/writer/director/producer; Gates brought in "as author of the game" "to show gamers the true face of police work"; SWAT follow-up
-[^ref-12]: [PC Gamer - Police Quest: Open Season](https://www.pcgamer.com/police-quest-open-season/) – Andy Kelly retrospective: scoring, stereotyped dialogue, Gates' 1994 Vibe quote, verdict
-[^ref-13]: [MobyGames User Review - ETJB](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/user-review/2556724/) – User review on realism and gameplay
-[^ref-14]: [Only Solitaire Substack](https://onlysolitaire.substack.com/p/game-review-police-quest-open-season) – Detailed technical and design analysis
-[^ref-15]: [MobyGames - Main Entry](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/) – Credits (Tammy Dargan "Producer \ Director", "Designer \ Writer"; Daryl F. Gates "Author"), 1993 DOS/Windows/Mac releases, ESRB Teen, location trivia
-[^ref-16]: [The Adventurers' Guild – Game 149: Police Quest: Open Season](https://advgamer.blogspot.com/2024/10/game-149-police-quest-open-season.html) – Development background; quotes Jim Walls on leaving Sierra
-[^ref-18]: [Wikipedia - Police Quest: Open Season](https://en.wikipedia.org/wiki/Police_Quest:_Open_Season) – Release, platforms, imagery from video recordings and LA photographs, contemporary reception, criticism, sales
-[^ref-20]: [IMDb - Main Entry](https://www.imdb.com/title/tt0289401/) – Cast, crew, and user ratings (6.8/10 from 93 votes)
-[^ref-22]: [Just Games Retro](https://www.justgamesretro.com/dos/police-quest-open-season) – Retrospective review: LAPD/mayor's office cooperation, Parker Center, 10,000 lines of dialogue
+[^ref-12]: [PC Gamer – Police Quest: Open Season](https://www.pcgamer.com/police-quest-open-season/) – Andy Kelly
+[^ref-15]: [MobyGames – Police Quest: Open Season](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/) – credits, platforms, collections
+[^ref-16]: [The Adventurers' Guild – Game 149: Police Quest: Open Season](https://advgamer.blogspot.com/2024/10/game-149-police-quest-open-season.html) – Jim Walls on leaving Sierra
+[^ref-18]: [Wikipedia – Police Quest: Open Season](https://en.wikipedia.org/wiki/Police_Quest:_Open_Season) – plot
+[^ref-20]: [IMDb – Police Quest: Open Season](https://www.imdb.com/title/tt0289401/) – cast
 [^ref-23]: [Adventure Gamers – Police Quest: Open Season review (Scott Bruner, May 10, 2013; Wayback Machine copy)](https://web.archive.org/web/20130608013207/http://www.adventuregamers.com/articles/view/24244) – 2 stars; archived pre-sale copy (the live site is now a casino affiliate)
-[^ref-24]: [Alex Bevilacqua Blog](https://alexbevi.com/blog/2024/04/25/police-quest-open-season/) – Personal retrospective review
-[^ref-25]: [Adventure Game Hotspot](https://adventuregamehotspot.com/feature/4691/police-quest-iv-open-season-a-fair-balanced-retrospective) – Critical retrospective analysis
-[^ref-26]: [MobyGames Reviews](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/reviews/) – Critics average 73% from 23 ratings
-[^ref-30]: [MobyGames User Review - Katakis](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/user-review/2433116/) – SCI2 engine and 640×480 support, Dargan background
-[^ref-34]: [MobyGames User Review - ETJB, "Ahead of Its Time" (2010)](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/user-review/2302018/) – Puzzles and procedure; comparison with Grand Theft Auto
+[^ref-24]: [Alex Bevilacqua – Police Quest: Open Season (April 25, 2024)](https://alexbevi.com/blog/2024/04/25/police-quest-open-season/) – 40%
+[^ref-26]: [MobyGames – reviews](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/reviews/) – critics' average
 [^ref-39]: [Steam – Police Quest™ Collection](https://store.steampowered.com/app/494740/) – Current digital availability
 [^ref-40]: [GOG – Police Quest Collection](https://www.gog.com/en/game/police_quest_collection) – Digital distribution platform availability; changelog dated 20 February 2026 (ScummVM switch, Cloud Saves)
-[^ref-41]: [Internet Archive Manual](https://archive.org/details/Police_Quest_4_-_Manual) – Game manual preservation
-[^ref-42]: [Internet Archive – Live Wire: Police Quest Open Season (Noah Antwiler)](https://archive.org/details/live-wire-police-quest-open-season) – Video playthrough preservation
-[^ref-48]: [The Digital Antiquarian – Spycraft: The Great Game, Part 1](https://www.filfre.net/2023/03/spycraft-the-great-game-part-1-or-parallel-spies/) – "the jingoistic Gates game is a prime case in point"
-[^ref-47]: [Retro365 Blog - Police Quest History](https://retro365.blog/2021/09/06/bits-from-my-personal-collection-police-quest-police-officer-turned-game-designer/) – "first fully photo-realistic" Sierra game, historical context *(note: this post's MA-17 rating and 1996 CD-ROM date conflict with MobyGames' ESRB Teen and Wikipedia's 1994 CD release)*
-[^ref-49]: [Computer Gaming World Issue 116 (March 1994), Internet Archive](https://archive.org/details/Computer_Gaming_World_Issue_116) – Dennis Owens, "Book 'em, Daryl!", p. 45: "moody and evocative" score; "Open Season tells that story magnificently"
-[^ref-50]: [Electronic Games, October 1994, Internet Archive](https://archive.org/details/electronic-games-1994-10z) – Clayton Walnum review, B+: "a rewarding and eye-opening experience"
-[^ref-51]: [Next Generation Issue #9 (September 1995), Internet Archive](https://archive.org/details/nextgen-issue-009) – Macintosh review, two stars: "the ultimate Sierra police-based game is still a fond dream to look forward to"
-[^ref-52]: [ScummVM – Compatibility (DEV): Police Quest IV: Open Season](https://www.scummvm.org/compatibility/DEV/sci:pq4) – Support level "Good"; DOS supported, Macintosh unsupported
+[^ref-41]: [Abridged Manual of the Los Angeles Police Department (Internet Archive)](https://archive.org/details/Police_Quest_4_-_Manual) – pages 120 to 227 of the printed book
+[^ref-49]: [Computer Gaming World #116 (March 1994), pp. 44–45](https://archive.org/details/Computer_Gaming_World_Issue_116/page/n43/mode/1up) – Dennis Owens
+[^ref-50]: [Electronic Games, October 1994, p. 112](https://archive.org/details/electronic-games-1994-10z/page/n111/mode/1up) – Clayton Walnum, CD-ROM version, B+
+[^ref-51]: [Next Generation #9 (September 1995), p. 99](https://archive.org/details/nextgen-issue-009/page/n100/mode/1up) – Macintosh version, two stars
 [^ref-53]: [MobyGames – Credits (DOS, 1993)](https://www.mobygames.com/game/149/daryl-f-gates-police-quest-open-season/credits/) – Development credits: Fuller, Oldfield, Grandstaff, Fung, Moody, Smith, Waller, Artis, Joseph, Murphy
-[^ref-54]: [Vibe, April 1994 (Internet Archive)](https://archive.org/details/bub_gb_1SsEAAAAMBAJ) – Joseph V. Tirella, "Video Vigilante": Gates on the game's dialogue ("I told [Sierra] that these people use the same language that you and I use. A lot of that was changed.")
+[^ref-54]: [Vibe, April 1994](https://archive.org/details/bub_gb_1SsEAAAAMBAJ/page/n24/mode/1up) – Joseph V. Tirella, "Video Vigilante"; picture of the box
+[^ref-55]: [Vice – How Sierra and a Disgraced Cop Made the Most Reactionary Game of the 90s (January 18, 2018)](https://www.vice.com/en/article/how-sierra-and-a-disgraced-cop-made-the-most-reactionary-game-of-the-90s/) – Duncan Fyfe, with Josh Mandel and other former Sierra staff
+[^ref-56]: [InterAction, Holiday 1993, pp. 14–15](https://archive.org/details/inter-action-issue-19-holiday-1993/page/n13/mode/2up) – "Decisions Behind the Scenes of Police Quest: Open Season"
+[^ref-57]: [InterAction, Summer 1993](https://archive.org/details/sierra-inter-action-summer-1993/page/n9/mode/1up) – Ken Williams's column
+[^ref-58]: [U.S. Copyright Office, PA0000683269](https://publicrecords.copyright.gov/detailed-record/voyager_11500611) – first published December 2, 1993; registered February 7, 1994
+[^ref-59]: [Electronic Games, April 1994, p. 70](https://archive.org/details/Electronic-Games-1994-04/page/n69/mode/1up) – Russ Ceccola, 85%; where the locations were photographed
+[^ref-60]: [QuestBusters #108, pp. 3 and 14](https://archive.org/details/questbusters-108/page/n2/mode/1up) – Al Giovetti; 104-page police manual
+[^ref-61]: [Electronic Entertainment, May 1994, pp. 94–95](https://archive.org/details/ElectronicEntertainment05May1994/page/n97/mode/2up) – George Fontaine, CD-ROM version, 8
+[^ref-62]: [PC Review #29 (March 1994), pp. 86–87](https://archive.org/details/pc-review-29/page/n86/mode/1up) – Dean Evans, 7
+[^ref-63]: [CD-ROM Today, November 1994, p. 94](https://archive.org/details/cd-rom-today-volume-2-number-6-november-1994/page/n99/mode/1up) – Steven Kent
+[^ref-64]: [Game Players PC Entertainment, March–April 1994, p. 78](https://archive.org/details/game-players-pc-entertainment-vol.-7-no.-02-march-april-1994/page/n79/mode/1up) – Matthew A. Firme, two and a half out of five
+[^ref-65]: [Power Play 3/94, pp. 42–43](https://archive.org/details/Power.Play.N72.1994.03/page/n42/mode/1up) – 62% (in German)
+[^ref-67]: [PC Player 2/94, pp. 52–53](https://archive.org/details/PC-Player-German-Magazine-1994-02/page/n52/mode/1up) – 48 (in German)
+[^ref-68]: [Hi Score Professionel #6 (1994), p. 59](https://archive.org/details/hi-score-professionel-06/page/n58/mode/1up) – Christian Koerner, 95% (in Danish)
+[^ref-69]: [High Score, July 1994, p. 20](https://archive.org/details/high-score-199407/page/n19/mode/1up) – Göran Fröjdh (in Swedish)
+[^ref-70]: [Computer Game Review, February 1994, p. 32](https://archive.org/details/computer-game-review-issue-31-february-1994/page/n31/mode/1up) – 77%; requirements and price
+[^ref-71]: [PC Games 3/94, pp. 42–44](https://archive.org/details/PC.Games.N018.1994.03-fl0n/page/n43/mode/1up) – Petra Maueröder, 76% (in German)
+[^ref-72]: [Power Play 10/94, p. 86](https://archive.org/details/Power.Play.N79.1994.10/page/n85/mode/1up) – CD-ROM version, 63% (in German)
+[^ref-73]: [PC Joker 2/94, p. 30](https://archive.org/details/pcjoker_2_94/page/n30/mode/1up) – 59% (in German)
+[^ref-74]: [InterAction, Summer 1993, p. 29](https://archive.org/details/sierra-inter-action-summer-1993/page/n28/mode/1up) – due "around September this year"
+[^ref-75]: [InterAction, Spring 1994](https://archive.org/details/inter-action-issue-20-spring-1994/page/n17/mode/1up) – "in late November of 1993"
+[^ref-76]: [InterAction, Holiday 1993, p. 59](https://archive.org/details/inter-action-issue-19-holiday-1993/page/n60/mode/1up) – order form with expected dates
+[^ref-77]: [InterAction, Spring 1995](https://archive.org/details/023_InterAction_Volume_8_Number_1_Spring_1995/page/n74/mode/1up) – "now available on Disk on PC and CD and on CD for the Macintosh"
+[^ref-78]: [Electronic Entertainment, January 1995](https://archive.org/details/ElectronicEntertainment13Jan1995/page/n19/mode/1up) – PC Data list for August 1994
+[^ref-79]: [PC Games 11/95](https://archive.org/details/PC.Games.N038.1995.11-fl0n/page/n39/mode/1up) – Police Quest: SWAT preview, series sales (in German)
