@@ -10,229 +10,180 @@ series: Disney
 engine: AGI
 protagonist: Donald Duck
 sierra_lineage: Core Sierra
-last_updated: '2026-12-28'
+last_updated: '2027-01-02'
 composer: [Al Lowe]
-description: Donald Duck's Playground is a 1984 educational game designed by Al Lowe and
-  published by Sierra On-Line under license from Walt Disney, in which Donald works
-  four jobs to earn money for his nephews' playground.
+description: "Donald Duck's Playground is a 1984 educational game by Al Lowe, Sierra On-Line and Walt Disney, in which Donald works four jobs to earn money for his nephews' playground."
 tags: [1980s, agi, al-lowe, disney, educational, sierra]
 ---
 # Donald Duck's Playground
 
-<small style="color: gray">Last updated: December 28, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
-Donald Duck's Playground is an educational video game published by [[Sierra On-Line]] in 1984, designed by [[Al Lowe]] and licensed from Walt Disney Productions.[^ref-13][^ref-18] C64-Wiki calls it "one of the best early edutainment games", and it teaches children money handling and making change through a set of mini-games starring the Disney character.[^ref-2] Al Lowe's website says it "won several awards from educational software magazines as best educational game of the year", without naming them.[^ref-1]
+Donald Duck's Playground is a 1984 educational game from [[Sierra On-Line]], made with Walt Disney's own software staff.[^ref-37][^ref-40] Donald works four jobs to earn money, then spends it on a playground for his nephews Huey, Dewey and Louie.[^ref-42] It teaches children to count money and make change.[^ref-43]
 
-The player controls Donald Duck as he works four jobs around town to earn money, which is then spent on playground equipment for his nephews Huey, Dewey, and Louie.[^ref-4] Originally written for the Commodore 64, the game was later remade in Sierra's Adventure Game Interpreter (AGI) for other platforms, an unusual non-adventure use of that engine.[^ref-5][^ref-15] The FRGCB blog called the C64 version "one of the most classic examples of properly good use of a comic book/cartoon character in making children more interested in edutainment, without even noticing it."[^ref-6]
+[[Al Lowe]] designed it with Disney's staff, before he created [[1987 - Leisure Suit Larry in the Land of the Lounge Lizards|Leisure Suit Larry]].[^ref-37] It first came out on the Commodore 64. Sierra later remade it for other computers with [[Adventure Game Interpreter|AGI]], the system behind its adventure games.[^ref-15]
+
+Reviewers in the United States and Britain mostly liked it, above all for its graphics. Sierra had to stop selling it at the end of 1987, when its Disney license ran out.[^ref-44]
 
 > [!info]- Game Info
 > **Developer:** [[Sierra On-Line]][^ref-26]
-> **Designer:** [[Al Lowe]][^ref-13]
-> **Publisher:** Sierra On-Line, U.S. Gold[^ref-5]
-> **Engine:** Custom engine (original C64 version); AGI (Amiga, Atari ST, IBM PC versions)[^ref-2][^ref-15]
-> **Platforms:** Commodore 64, Apple II, IBM PC, PCjr, Amiga, Atari ST, TRS-80 Color Computer[^ref-5]
-> **Release Year:** 1984
+> **Designer:** [[Al Lowe]], Walt Disney Personal Computer Software Staff[^ref-37]
+> **Composer:** Al Lowe[^ref-45]
+> **Publisher:** Sierra On-Line; U.S. Gold (UK)[^ref-26]
+> **Engine:** Custom (Commodore 64); AGI (PC, Atari ST, Amiga)[^ref-15][^ref-30]
+> **Platforms:** Commodore 64, Apple II, IBM PC, PCjr, Amiga, Atari ST, TRS-80 Color Computer[^ref-26]
+> **Release Year:** 1984[^ref-26]
 > **Series:** [[Disney]]
 > **Protagonist:** Donald Duck
 > **Sierra Lineage:** Core Sierra
 
 ## Story Summary
 
-Huey, Dewey and Louie want a playground of their own, and Donald sets out to pay for one.[^ref-8] A GameFAQs walkthrough gives him a motive: he "has always had a record of being kind of a jerk with a short temper," and hopes the playground will improve his public image.[^ref-7]
+Huey, Dewey and Louie want a playground, but it has to be paid for.[^ref-46] Donald goes to work on Main Street, where there are four places to earn money and three shops to spend it in. Mickey, Minnie and Goofy run the shops.[^ref-46]
 
-To raise the money he works shifts at four workplaces.[^ref-4] The jobs range from sorting produce to stocking shelves at a toy store, and the pay for each depends on the selected difficulty level.[^ref-9]
-
-Lemon64 reviewer Northlander wrote, "If you play this as a parent, you can appreciate the hard work Donald goes through for his nephews, while children might learn to appreciate the work that their parents do for them."[^ref-10] The same reviewer felt the game captures the midpoint of Donald's life when he put everything into raising his nephews and became a better duck for it.[^ref-10] *The Rainbow* likewise noted that the game teaches "the concept of 'labor for pay'".[^ref-25]
+There is no ending to reach. The Rainbow pointed out that "this is not a win/lose type game", and play goes on until the child wants to stop.[^ref-25]
 
 ## Gameplay
 
-### Interface and Controls
+The player picks one of three skill levels, then walks Donald into a building to start work. Each shift lasts as long as the player chooses, from one to eight minutes on the Commodore 64.[^ref-47] On the Atari ST it is two to nine.[^ref-48]
 
-The original Commodore 64 version is played with a joystick in Port 2.[^ref-7][^ref-14] The AGI version is played with the arrow keys, Enter to clear dialog boxes, and X or F10 as the action button.[^ref-27] Al Lowe's site notes that "You can use the 'X' key instead of the F10 key," because when the game was written all function keys were on the left of the keyboard, with F10 at the bottom.[^ref-1]
+### The Four Jobs
 
-C64-Wiki reports that Al Lowe "had mentioned how certain aspects of doing the AGI port were pretty ridiculous because of the way the AGI engine handled certain things, the cash register sequence being a prime example".[^ref-2]
+- **McDuck Airlines:** Throw each package into the cart with the same three-letter airport code.[^ref-43]
+- **Produce market:** Catch fruit and vegetables thrown from a truck and put them in the right bins. Donald quacks angrily if he drops one.[^ref-46]
+- **Toy store:** Put each toy on the matching shelf. When a train is due, Donald must close the shelves or the toys fall and break, and the cost comes out of his pay.[^ref-43]
+- **Amquack Railroad:** Set the track switches so the train reaches the right towns.[^ref-43]
 
-### Structure and Progression
+### Money and the Playground
 
-The game is structured around four work mini-games and a playground construction area:[^ref-4]
+At the end of a shift, the pay is counted out in bills and coins.[^ref-46] In the shops, the player moves money onto the counter to pay. If it is too much, the player takes the right change from the till.[^ref-47]
 
-- **Toy Store (Becky's Toy Store):** Players place toys in their correct spots on the shelves, and must close the shelves before a passing train knocks toys off.[^ref-11][^ref-9]
-- **Greengrocer:** Catch produce thrown from a truck and sort it into the correct bins.[^ref-6]
-- **McDuck Airlines (Airport):** Pick packages off a conveyor belt and throw each one into the tram car marked with the matching three-letter airport code.[^ref-9]
-- **Amquack Railroad:** Operate the junction switches to route the Amquack Special between towns for pickups and deliveries.[^ref-9]
+The Commodore 64 playground has three floors, so it needs ladders or nets to reach the top.[^ref-47] The player can then guide a nephew around it to climb, slide and bounce.[^ref-43] The AGI version has a larger playground, with a treehouse, a fort and a rocket.[^ref-9]
 
-The player sets the length of each shift, from one to eight minutes (nine in the AGI version), and Donald is paid for every item he handles correctly.[^ref-12][^ref-6][^ref-27][^ref-9] Most jobs pay double on Intermediate and triple on Advanced, but the playground equipment costs more at those levels too.[^ref-5][^ref-9] *The Rainbow* noted that "this is not a win/lose type game"; play continues until the player decides to quit. The magazine called this "an excellent way to present an educational-type game as it avoids causing a great deal of frustration in the user."[^ref-25]
-
-After earning money, players visit the stores to buy equipment for the playground. The playground in the AGI version is much more elaborate, with a treehouse, a fort and a huge rocket, while the Commodore 64 version's playground is a single screen.[^ref-9] Each of Donald's money stacks holds up to ten of any coin or bill, and an overflowing stack is automatically changed into the next highest denomination.[^ref-9]
-
-### Puzzles and Mechanics
-
-The educational mechanics focus on money handling.[^ref-4] When buying equipment, players count out Donald's money at the cash register and, if they pay too much, must take the correct change from the drawer.[^ref-2][^ref-25] The greengrocer job tests quick reactions as produce is thrown and must be sorted rapidly.[^ref-6] C64-Wiki notes that the game slips in small lessons, such as Donald looking left and right before crossing the rails.[^ref-2]
-
-Sierra Chest calls the McDuck Airlines job "by far the fastest money-maker of the game."[^ref-9] Difficulty affects game speed as well as pay.[^ref-27]
+Small lessons are slipped in too. Donald looks both ways before he crosses the railroad tracks.[^ref-43]
 
 ## Reception
 
-### Contemporary Reviews
+| Publication | Version | Rating |
+|---|---|---|
+| Computer Entertainer, March 1986 | Apple II | 4 and 4 diamonds, "Recommended"[^ref-42] |
+| Your Computer (UK), November 1985 | Commodore 64 | 3 of 5 stars[^ref-49] |
+| Your Commodore (UK), December 1985 | Commodore 64 | Originality 7, playability 5, graphics 7, value 7[^ref-47] |
+| MobyGames average | All | 63% from 4 reviews[^ref-26] |
 
-*Compute!'s Gazette* reviewed the Commodore 64 version in October 1985. C. Regena wrote that for children ages 7 to 11 it "does an excellent job of teaching the basics of money handling, sorting items, and making logical decisions," and concluded that "the program is so much fun it will hold a child's interest for hours."[^ref-32] The review listed the price as $34.95; the November 1985 issue's corrections column said the suggested retail price "was listed incorrectly" and that "the price is $24.95."[^ref-32][^ref-33]
+### United States
 
-*Family Computing* (August 1986) reviewed it on the 64K Apple, also for the C64/C128, for ages 7 to 11 at $30. T. A. Summers wrote: "I was impressed with how many learning activities can be packed into one program." Summers and a ten-year-old finished the four jobs with a total of $1.19 to spend.[^ref-34]
+Joyce Worley of Commodore Microcomputers called it "undoubtedly one of the best educational games ever devised".[^ref-43] In Compute!'s Gazette, C. Regena said it was so much fun that "it will hold a child's interest for hours".[^ref-32]
 
-In *Computer Gaming World* (issue 28, May 1986), Roy Wagner's "The Commodore Key" column covered the C64 version for ages 5 to 10. Wagner wrote that "the Disney characters are well portrayed" and that "the graphics are remarkable, both in appearance and in the fact that hi-res mode was not used," since all graphics were made by redefining most of the C64's 255 character graphics.[^ref-35] Introducing the three Walt Disney/Sierra titles together, the column said: "These are among the best educational games that I have seen."[^ref-35]
+Roy Wagner of Computer Gaming World found the graphics "remarkable". They were made by redrawing the computer's letters and symbols, without its high-resolution mode.[^ref-35] Family Computing was impressed by "how many learning activities can be packed into one program".[^ref-34]
 
-*Page 6* reviewed the Atari ST version in its July/August 1987 issue (issue 28), listing it at £24.95. Les Ellingham, the magazine's editor, called it "probably one of the few, and one of the finest, educational programs filling the gap that seems to exist for the over fives." Ellingham found the character control "unnecessarily difficult, especially with a mouse," and noted that each scene loads from disk, which makes the action "extremely slow."[^ref-36]
+Kerry Armstrong reviewed the Color Computer version for The Rainbow: "You might not realize that this program was intentionally designed to be an educational tool, it is just that much fun to play."[^ref-25] On the Atari ST, Betsy Staples of Atari Explorer said that even adults were frustrated by the keyboard controls, and told readers to buy a joystick.[^ref-48]
 
-*Home Computing Weekly* gave the game 5/5 in its October 1985 issue.[^ref-14] *Your Commodore* gave it 7/10, in a review by Eric Doyle in the December 1985 issue.[^ref-14] *Your Computer* gave it 3/5 in November 1985.[^ref-14]
+### United Kingdom
 
-*The Rainbow* reviewed the TRS-80 Color Computer version in September 1987. Reviewer Kerry Armstrong said of Tandy's new Disney/Sierra software line as a whole that "the programs contain some of the best graphics and animation that I have seen on the CoCo."[^ref-25] He wrote that "you might not realize that this program was intentionally designed to be an educational tool, it is just that much fun to play," and reported that his schoolteacher wife gave it "a solid 'A+'" for educational content. He concluded, "I would certainly recommend this one." The review listed it at $34.95 from Radio Shack stores.[^ref-25]
+Home Computing Weekly said it was "difficult to beat" as an educational package.[^ref-46] Commodore User thought it the best of three children's games it tried.[^ref-50] Zzap!64 praised the graphics but doubted that it taught very much.[^ref-51]
 
-### Modern Assessment
+Two British reviews complained that the money was still in dollars. The manual said this would teach children about other cultures. Home Computing Weekly called that "probably marketing hogwash".[^ref-46][^ref-47]
 
-Modern retrospectives have been mixed. The *Data Driven Gamer* blog gave the C64 version a GAB rating of "Average, but only regarding edutainment value to small children," adding that "anyone older than the target demographic is certain to find this too easy, unsubstantial, and boring." Small children, it said, "let's face it, aren't likely to be impressed by the Commodore 64 any longer."[^ref-15] The same post notes that Sierra produced three licensed Disney computer games in 1984.[^ref-15]
+Les Ellingham of Page 6 joked, "I hate Donald Duck's Playground!", because children would be better at it. The review called it one of the finest programs for its age group, but found the Atari ST version slow and hard to control.[^ref-36]
 
-One Lemon64 user comment reads: "This kind of game just has no business being as good as it is."[^ref-10] Lemon64 reviewer Northlander scored it 8/10 overall, with 7/10 for graphics, 7/10 for sound and 8/10 for playability.[^ref-10]
+### Awards
 
-**Aggregate Scores:**
-- **MobyGames Critics:** 63% (4 ratings)[^ref-26]
-- **Lemon64 Users:** 7.77/10 (155 votes)[^ref-14]
-- **Lemon Amiga Users:** 6.57/10 (30 votes)[^ref-23]
-- **MyAbandonware Users:** 4.49/5 (35 votes)[^ref-16]
-- **MobyGames Players:** 3.9/5 (62 ratings)[^ref-26]
-- **GameFAQs Users:** "Great" (17 ratings for C64; 15 ratings for PC)[^ref-8][^ref-17]
-- **Atarimania Users:** 6.0/10 (2 votes)[^ref-18]
+A history of Sierra printed in its own magazine in 1990 lists "The Movers Award" from Computer Software Service.[^ref-52] Al Lowe's website says the game won several awards from educational software magazines, but doesn't name them.[^ref-1]
+
+### Later Views
+
+The Data Driven Gamer blog rated the Commodore 64 version "Average" in 2023, and only for small children. Anyone older, it said, would find it "too easy, unsubstantial, and boring".[^ref-15] The FRGCB blog compared the versions in 2014 and praised the original for getting children interested in learning "without even noticing it".[^ref-6]
 
 ## Development
 
-### Origins
+### The Disney Deal
 
-Al Lowe's official biography says Donald Duck's Playground and his other early Disney titles were "produced after Sierra acquired the rights to several Disney characters in the early 1980s."[^ref-29] It was one of three Disney-licensed computer games Sierra produced in 1984, alongside *Winnie the Pooh* and *Mickey's Space Adventure*.[^ref-15]
+Billboard reported the partnership in December 1984. Sierra would sell the games to homes and Disney would sell them to schools. The first three took nearly seven months to make: this one, [[1984 - Mickey's Space Adventure|Mickey's Space Adventure]] and [[1984 - Winnie the Pooh in the Hundred Acre Wood|Winnie the Pooh in the Hundred Acre Wood]].[^ref-40]
 
-The FRGCB blog describes it as "the first exclusively C64-released Disney-licenced game," and also says it was the first of only two games Al Lowe coded for the C64, the other being *Winnie the Pooh in the Hundred Acre Wood*.[^ref-6] The game was originally advertised as educational entertainment.[^ref-6]
+Disney's Richard Boehning said the two teams kept "revising, updating and changing" the games. "It was like writing a book. We sent work back and forth through the mail."[^ref-40]
 
-### Production
+### Who Wrote It?
 
-Sources disagree about who programmed the C64 original. Lemon64 lists Al Lowe as coder and FRGCB states: "Written by Al Lowe for the Commodore 64."[^ref-14][^ref-6] MobyGames' C64 credits instead list [[Chuck Benton]] for the "Commodore 64 program", with Al Lowe credited for music.[^ref-26] *Billboard* reported in December 1984 that "Chuck Benton wrote 'Donald Duck's Playground,'" while Al Lowe "took charge of" the Winnie the Pooh game.[^ref-40] The U.S. Gold manual, meanwhile, credits the game as "Designed by Al Lowe and the Walt Disney Personal Computer Software Staff."[^ref-37] According to FRGCB, Lowe told Hardcore Gaming 101 that he wrote the music very quickly because there was no budget for another person to do it.[^ref-6] He transcribed the music in assembly and implemented it in his own sound driver, which drives the Commodore 64's SID chip.[^ref-20]
+Sources disagree about who programmed the Commodore 64 original.
 
-Disney's Richard Boehning, vice president of educational media/computer software, told *Billboard* that Disney's own software design team worked on the titles alongside Sierra's: "we had our software design team as well as Sierra's working on the titles."[^ref-40]
+| Source | What it says |
+|---|---|
+| Commodore 64 manual | "Designed by Al Lowe and the Walt Disney Personal Computer Software Staff"; no programmer named[^ref-37] |
+| Billboard, December 1984 | [[Chuck Benton]] "wrote" it[^ref-40] |
+| MobyGames | Program by Chuck Benton, music by Al Lowe[^ref-26] |
+| Lemon64 | Coded by Al Lowe[^ref-14] |
+| FRGCB | Written by Al Lowe[^ref-6] |
 
-**Development Credits:**
-- **Designer:** [[Al Lowe]][^ref-13]
-- **Programmers (AGI version):** Al Lowe, [[Jeff Stephenson]], Chris Iden[^ref-13]
-- **C64 program:** Al Lowe (per Lemon64 and FRGCB) or Chuck Benton (per MobyGames and *Billboard*)[^ref-14][^ref-6][^ref-26][^ref-40]
-- **Graphics (AGI version):** [[Mark Crowe]][^ref-13]
-- **TRS-80 CoCo graphics:** Gerald Moore, Doug MacNeill (per MobyGames' CoCo credits)[^ref-31]
-- **Additional Design:** Walt Disney Personal Computer Software Design and Development Staff[^ref-6]
-- **Player's Guide:** Annette Childs (per MobyGames' CoCo credits)[^ref-31]
-- **Apple II / TRS-80 CoCo conversion:** Al Lowe, Jerry Moore, Doug MacNeill[^ref-6]
-- **Composer:** Al Lowe[^ref-13]
+### Credits
 
-### Technical Achievements
+- **Graphics:** Jerry Moore, Doug MacNeill (Color Computer manual)[^ref-45]
+- **Music:** Al Lowe[^ref-45]
+- **Player's guide:** Annette Childs[^ref-45]
+- **Manual illustrations:** [[Mark Crowe]][^ref-45]
+- **AGI version programming:** Al Lowe, [[Jeff Stephenson]], Chris Iden[^ref-13]
+- **AGI version graphics:** Mark Crowe[^ref-13]
 
-According to C64-Wiki, AGI debuted in the original 1984 release of *King's Quest*.[^ref-2] Data Driven Gamer notes that the AGI engine always needed 128KB, twice what the Commodore 64 had, so the C64 original "isn't AGI at all"; the AGI versions were remakes for later platforms.[^ref-15]
+### Versions
 
-The Commodore 64 cassette release used the Novaload tape loader.[^ref-14] MobyGames' trivia describes the AGI version as v2.001, "really a hybrid of AGI v1 and v2". It is "not a true AGI v2 system."[^ref-26] ScummVM's detection table gives interpreter v2.001 only for the PC booter release. The Atari ST, Amiga and 1987 DOS releases use 2.272.[^ref-30]
+| Version | Date | Notes |
+|---|---|---|
+| Commodore 64 | 1984[^ref-26] | Original version, not AGI[^ref-15] |
+| Commodore 64, UK | By October 1985[^ref-46] | U.S. Gold's "Kids!" label[^ref-51] |
+| Apple II | June 1985[^ref-53] | Separate version, neither the original nor AGI, according to FRGCB[^ref-6] |
+| Atari ST | By August 1986[^ref-41] | AGI[^ref-30] |
+| IBM PC and PCjr | 1986 or later[^ref-34] | AGI[^ref-30] |
+| Amiga | 1987 | AGI; files dated April 27, 1987[^ref-30] |
+| IBM PC, version 1.50 | 1987 | AGI; files dated June 22, 1987[^ref-30] |
+| TRS-80 Color Computer | 1987[^ref-45] | Sold by Radio Shack; runs under OS-9[^ref-25] |
 
-### Technical Specifications
+MobyGames dates the first PC version to 1985, but that looks too early. Magazines still listed it as planned in March and August 1986, and its files are dated June 9, 1986.[^ref-26][^ref-42][^ref-34][^ref-30] The March report also promised a version for Atari's 8-bit computers. MobyGames doesn't list one.[^ref-42][^ref-26]
 
-**PC Booter Version:**[^ref-22][^ref-26]
-- **Resolution:** 320x200
-- **Video Support:** CGA (including composite), EGA, Tandy/PCjr
-- **Minimum CPU:** Intel 8088
-- **Recommended CPU:** Intel 8086
-- **Media:** 5.25" floppy disk
+The versions play differently. FRGCB found the AGI train far too fast on the hardest level. In the Apple and Color Computer version, the toy store curtain takes seven seconds to close.[^ref-6]
 
-**Commodore 64 Version:**[^ref-14]
-- **Audio:** SID chip via custom Al Lowe sound driver[^ref-20]
-- **Controls:** Joystick (Port 2)
-- **Players:** 1 Only
-- **Language:** English
-- **Tape Loader:** Novaload
+### Price
 
-**Atari ST Version:**[^ref-18]
-- **Resolution:** Low/High
-- **Memory:** 0.5MB required
-- **Media:** 1 Single Sided Disk
-- **Controls:** Joystick, Keyboard
+| Version | Price |
+|---|---|
+| Commodore 64, US | $24.95[^ref-33] |
+| Commodore 64, UK | £9.95 on tape[^ref-46] |
+| Apple II | $29.95[^ref-42] |
+| Atari ST | $24.95; £24.95 in the UK[^ref-41][^ref-36] |
+| Color Computer | $34.95[^ref-25] |
 
-**Amiga Version:**[^ref-23]
-- **Hardware:** OCS
-- **Media:** 1 disk
-- **Engine:** AGI
-
-**TRS-80 Color Computer Version:**[^ref-25]
-- **Requirements:** 64K CoCo 1 or 2 (also runs on CoCo 3); one joystick
-- **System:** Written to run under OS-9 Level I, Version 2.0
-
-### Version History
-
-| Version | Date | Platform | Notes |
-|---------|------|----------|-------|
-| Original | 1984 | Commodore 64 | Initial release, custom engine[^ref-26][^ref-2] |
-| PC Booter | May 1985 (MobyGames); "planned" in August 1986 (*Family Computing*) | IBM PC | AGI version; MobyGames dates the release May 1985, while *Family Computing*'s August 1986 listing still shows the PC/PCjr version as "planned." ScummVM lists a booter build 1.0Q dated 1986-06-09 (its wiki table gives 1986-06-08)[^ref-26][^ref-34][^ref-30][^ref-39] |
-| Apple II | June 1985 (MobyGames) | Apple II | AGI (disputed). FRGCB describes the Apple II/CoCo release as a separate non-AGI version; a GameFAQs guide lists it with the AGI versions[^ref-26][^ref-6][^ref-27] |
-| Atari ST | December 1986 (MobyGames) | Atari ST | AGI; version 1.00c per Atarimania. The ST version may have been out earlier: *Antic* listed it in August 1986, and ScummVM lists a build 1.0A dated 1986-08-08[^ref-26][^ref-18][^ref-41][^ref-30] |
-| Amiga | 1987 or May 1988 | Commodore Amiga | AGI; ScummVM lists build 1.0C dated 1987-04-27, MobyGames gives May 1988, while FRGCB says 1986[^ref-30][^ref-26][^ref-6] |
-| DOS | 1987 | IBM PC | AGI version 1.50, dated 1987-06-22. ScummVM notes that the DOS download on Al Lowe's site is a different build, 1.0C: the Amiga game files packaged with a DOS interpreter[^ref-30][^ref-26] |
-| TRS-80 CoCo | 1987 | TRS-80 Color Computer | Sold through Radio Shack; written for OS-9[^ref-25][^ref-26] |
-
-**AGI Interpreter Versions:**[^ref-30]
-
-| Game Version | Interpreter | Type | Notes |
-|--------------|-------------|------|-------|
-| PC Booter | v2.001 | AGI v1/v2 Hybrid | Not a true AGI v2 system[^ref-26] |
-| Atari ST, Amiga, DOS 1.50 | 2.272 | AGI v2 | |
-| C64 Original | Custom | Non-AGI | Original C64 engine[^ref-15] |
-
-### Technical Issues
-
-According to a Lemon64 user comment, the Commodore 64 version can soft-lock if players collect enough money, as the game converts between 10 and 20 dollar bills forever. The same commenter says Al Lowe didn't expect anyone to play the game that long.[^ref-10]
-
-FRGCB found that in the AGI version the train is "insanely quick compared to Donald's walking speed" on Advanced, which makes the Amquack Railroad job frustrating. This happened on the Amiga and Atari ST as well as under DOSBox.[^ref-6] The Tandy/Apple version's toy store curtain is "ridiculously slow, taking 7 seconds in each direction". FRGCB describes that version as a separate non-AGI release for the Apple II and TRS-80 CoCo,[^ref-6] although ScummVM's detection table classes the CoCo build as an early AGI game.[^ref-30] In the greengrocer job, both the AGI and Apple/Tandy versions suffer from badly responding controls and framerate problems.[^ref-6]
-
-One MyAbandonware user reported that the DOS version ran too fast, with keys acting as if held down, and fixed the speed with Ctrl+F11 in DOSBox.[^ref-16]
-
-### Easter Eggs and Trivia
-
-- C64-Wiki quotes an anecdote from duckipedia.de: when Al Lowe founded his website in 1998, he asked his friends at Disney if he could offer this and other games as freeware. "According to Al Lowe, they agreed without batting an eye."[^ref-2]
-- MobyGames user reviewer Katakis joked: "There is no doubt if Maxis had developed the game rather than Sierra, it would have been called SimPlayground."[^ref-26]
+Compute!'s Gazette first printed $34.95 for the Commodore 64 version, and corrected it a month later.[^ref-32][^ref-33]
 
 ## Legacy
 
-### Sales and Commercial Impact
+### Sales
 
-*Billboard* reported in December 1984 that Sierra was selling three of the Disney titles for about $40 and that "it is believed that initial orders numbered about 40,000"; the figures cover the first three titles together, not this game alone, and the titles were geared for ages seven and up.[^ref-40]
+Billboard wrote that "it is believed that initial orders numbered about 40,000". That figure covers the first three Disney games together. No sales figure for this game alone has been found.[^ref-40]
 
-Sierra On-Line published the game, and U.S. Gold also released the Commodore 64 version.[^ref-26][^ref-6] Lemon64 also lists a European release under the Kids! label, and C64-Wiki lists Aackosoft among its publishers.[^ref-14][^ref-2] Releases followed on seven platforms between 1984 and 1988.[^ref-26]
+### End of the License
 
-### Collections
+Sierra's right to make and sell Disney products ended on December 31, 1987, except for [[1986 - The Black Cauldron|The Black Cauldron]]. Sierra stopped taking orders, and sent customers to four store chains that still had copies.[^ref-44]
 
-The game is preserved on the Internet Archive[^ref-4] and can be downloaded from preservation sites including MyAbandonware.[^ref-16] Al Lowe offers it as a free download on his personal website, writing: "As far as I know, these games are no longer of any interest to my friends at Disney or Sierra, so feel free to copy them and share them with your friends."[^ref-1]
+### Freeware
 
-### Fan Projects
-
-Donald Duck's Playground has a small leaderboard on Speedrun.com with five verified runs, all submitted between 2021 and 2023.[^ref-24] The record for "Play on All Equipment (PAL)" is 9 minutes 16 seconds, set by MilkToast in July 2023.[^ref-24] There is also an NTSC category, which has no runs.[^ref-24]
-
-### Related Publications
-
-- **Game Manual:** Included with retail releases. *The Rainbow* points to the manual's note to parents on page 3, which explains the educational purpose.[^ref-25]
+Al Lowe offers the game as a free download. He writes that, as far as he knows, it is "no longer of any interest to my friends at Disney or Sierra".[^ref-1] C64-Wiki tells a story that he asked Disney in 1998, and they agreed "without batting an eye".[^ref-2]
 
 ## Downloads
 
 **Purchase / Digital Stores**
-- Not currently available on Steam, GOG, or other modern digital storefronts
-- [GOG Dreamlist entry](https://www.gog.com/dreamlist/game/donald-duck-s-playground-1984) — vote for the game to come to GOG[^ref-38]
+- Not sold on Steam or GOG
+- [GOG Dreamlist](https://www.gog.com/dreamlist/game/donald-duck-s-playground-1984) – vote for the game to come to GOG[^ref-38]
 
-**Download / Preservation (Freeware)**
-- [Al Lowe's Personal Website – Donald Duck's Playground](https://allowe.com/downloads/games.html) — original designer's freeware download[^ref-1]
-- [MyAbandonware – Donald Duck's Playground](https://www.myabandonware.com/game/donald-duck-s-playground-fk) — multi-platform preservation downloads[^ref-16]
-- [Internet Archive – DOS Version](https://archive.org/details/msdos_donald_ducks_playground_1984_sierra) — DOS edition preservation[^ref-4]
-- [ClassicReload – Browser-Playable](https://classicreload.com/donald-ducks-playground.html) — DOS-era browser emulation[^ref-3]
+**Download / Preservation**
+- [Al Lowe's website](https://allowe.com/downloads/games.html) – the designer's own free download
+- [Internet Archive – DOS version](https://archive.org/details/msdos_donald_ducks_playground_1984_sierra)
+- [My Abandonware](https://www.myabandonware.com/game/donald-duck-s-playground-fk)
+- [Classic Reload – playable in the browser](https://classicreload.com/donald-ducks-playground.html)
 
-**Manuals & Extras**
-- [Internet Archive – U.S. Gold Instruction Manual (C64)](https://archive.org/details/Donald_Ducks_Playground_198x_U.S._Gold_1240_Instructions) — scan of the U.S. Gold edition manual, including the design credit[^ref-37]
+**Manuals**
+- [Commodore 64 manual (U.S. Gold)](https://archive.org/details/Donald_Ducks_Playground_198x_U.S._Gold_1240_Instructions)
+- [Color Computer manual](https://archive.org/details/vgmuseum_sierra_donald-manual)
 
 ## See Also
 
@@ -246,41 +197,34 @@ Donald Duck's Playground has a small leaderboard on Speedrun.com with five verif
 
 ## References
 
-[^ref-1]: [Al Lowe's Personal Website – Games Download Page](https://allowe.com/downloads/games.html) – awards description, X/F10 key note, how-to-play notes, freeware availability
-[^ref-2]: [C64-Wiki – Donald Duck's Playground](https://www.c64-wiki.com/wiki/Donald_Duck%27s_Playground) – "one of the best early edutainment games", publishers (incl. Aackosoft), AGI versions vs. C64 original, AGI porting quote, freeware anecdote (from duckipedia.de), educational details
-[^ref-3]: [ClassicReload.com – Donald Duck's Playground](https://classicreload.com/donald-ducks-playground.html) – awards description, gameplay description, money management focus
-[^ref-4]: [Internet Archive – Donald Duck's Playground](https://archive.org/details/msdos_donald_ducks_playground_1984_sierra) – game description, platform list, awards
-[^ref-5]: [Wikipedia – Donald Duck's Playground](https://en.wikipedia.org/wiki/Donald_Duck%27s_Playground) – publishers, platforms, C64 original and AGI ports, difficulty wage scaling
-[^ref-6]: [FRGCB Blog – Donald Duck's Playground Multi-Platform Comparison](http://frgcb.blogspot.com/2014/04/donald-ducks-playground-us-goldsierra.html) – platform comparison, conversion credits, AGI porting issues, Apple/Tandy version, music anecdote
-[^ref-7]: [GameFAQs – C64 Walkthrough by Frankomatic](https://gamefaqs.gamespot.com/c64/568792-donald-ducks-playground/faqs/38109) – story premise, controls
-[^ref-8]: [GameFAQs – Commodore 64 Database Entry](https://gamefaqs.gamespot.com/c64/568792-donald-ducks-playground) – game description, user ratings
-[^ref-9]: [Sierra Chest – Walkthrough](https://sierrachest.com/index.php?a=games&id=262&title=donald-ducks-playground&fld=walkthrough) – job descriptions and wages, money stacks, AGI vs. C64 playground
-[^ref-10]: [Lemon64 – User Review by Northlander](https://www.lemon64.com/review/donald-ducks-playground/1412) – review, ratings, user comments (soft-lock bug)
-[^ref-11]: [PDXtra Blog – Donald Duck's Playground Retrospective](http://pdxtra.blogspot.com/2016/06/donald-ducks-playground.html) – mini-game descriptions, personal memories
-[^ref-12]: [StrategyWiki – Donald Duck's Playground](https://strategywiki.org/wiki/Donald_Duck%27s_Playground) – job shift length
-[^ref-13]: [Sierra Chest – Making Of](https://sierrachest.com/index.php?a=games&id=262&title=donald-ducks-playground&fld=making) – credits: designer, programmers, graphics, composer
-[^ref-14]: [Lemon64 – Game Database Entry](https://www.lemon64.com/game/donald-ducks-playground) – magazine reviews, C64 specifications, publishers (incl. Kids!), coder credit, user rating
-[^ref-15]: [Data Driven Gamer – Donald Duck's Playground Analysis](https://datadrivengamer.blogspot.com/2023/08/game-382-donald-ducks-playground.html) – modern review, C64 vs. AGI versions, Disney context, GAB rating
-[^ref-16]: [MyAbandonware – Donald Duck's Playground](https://www.myabandonware.com/game/donald-duck-s-playground-fk) – user rating, user comments (DOSBox speed fix)
-[^ref-17]: [GameFAQs – PC Database Entry](https://gamefaqs.gamespot.com/pc/582556-donald-ducks-playground) – user ratings, platform list
-[^ref-18]: [Atarimania – Donald Duck's Playground Atari ST](https://www.atarimania.com/game-atari-st-donald-duck-s-playground_9147.html) – technical specifications, Disney license, user rating, version number
-[^ref-20]: [VGMPF Wiki – Donald Duck's Playground (C64)](https://vgmpf.com/Wiki/index.php?title=Donald_Duck's_Playground_(C64)) – audio technical details, SID chip, Al Lowe's sound driver
-[^ref-22]: [PCGamingWiki – Donald Duck's Playground](https://www.pcgamingwiki.com/wiki/Donald_Duck%27s_Playground) – PC booter resolution, CPU requirements
-[^ref-23]: [Lemon Amiga – Donald Duck's Playground](https://www.lemonamiga.com/games/details.php?id=1423) – Amiga specifications, user rating, AGI engine
-[^ref-24]: [Speedrun.com – Donald Duck's Playground](https://www.speedrun.com/donald_ducks_playground) – speedrun categories and records
-[^ref-25]: [The Rainbow, September 1987 – Kerry Armstrong, "Donald Duck's Playground — Teaches the Value of Money" (pp. 129–130)](https://archive.org/details/rainbowmagazine-1987-09) – TRS-80 CoCo version review, OS-9, price, "not a win/lose type game"
-[^ref-26]: [MobyGames – Donald Duck's Playground](https://www.mobygames.com/game/3491/donald-ducks-playground/) – critic aggregate score, release dates, C64 credits, PC booter specs, AGI version trivia, user review
-[^ref-27]: [GameFAQs – PC FAQ by Forteblast](https://gamefaqs.gamespot.com/pc/582556-donald-ducks-playground/faqs/70976) – AGI version controls, difficulty and game speed
-[^ref-29]: [Al Lowe – Biography](https://allowe.com/al/bio1.html) – Disney license context for Lowe's early Sierra titles
-[^ref-30]: [ScummVM – AGI detection table (detection_tables.h)](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/agi/detection_tables.h) – release builds, dates and interpreter versions for the PC booter, Atari ST, Amiga and DOS versions; CoCo build listed as an early AGI game
-[^ref-31]: [MobyGames – Donald Duck's Playground Credits (TRS-80 CoCo)](https://web.archive.org/web/20201024122615/https://www.mobygames.com/game/trs-80-coco/donald-ducks-playground/credits) – Wayback, October 2020: "Graphics by Gerald Moore, Doug MacNeill" on the CoCo release
-[^ref-32]: [Compute!'s Gazette, October 1985 – C. Regena, "Donald Duck's Playground" (p. 73)](https://archive.org/details/computes.gazette/Compute_Gazette_Issue_28_1985_Oct) – C64 review, ages 7 to 11, "excellent job of teaching the basics of money handling", jobs and shops, $34.95
-[^ref-33]: [Compute!'s Gazette, November 1985 – Corrections](https://archive.org/details/computes.gazette/Compute_Gazette_Issue_29_1985_Nov) – "The price is $24.95" correction for the October review
-[^ref-34]: [Family Computing, August 1986 – T. A. Summers, "Donald Duck's Playground"](https://archive.org/details/FamilyComputingIssue041983Dec/Family_Computing_Issue_36_1986_Aug) – reviewed on 64K Apple, also C64/128, "Planned for IBM PC/PCjr", $30, ages 7-11
-[^ref-35]: [Computer Gaming World, issue 28 (May 1986) – Roy Wagner, "The Commodore Key"](https://archive.org/details/cgw_museum_pdfs/cgw_28) – C64 review, ages 5 to 10, character-graphics note, Becky's Toy Store
-[^ref-36]: [Page 6 Magazine, issue 28 (July/August 1987) – Les Ellingham, "Donald Duck's Playground" (p. 54)](https://archive.org/details/Page630Nov87/Page6/Page6-28-Jul87) – Atari ST review, £24.95, control and disk-loading criticisms
-[^ref-37]: [Internet Archive – Donald Duck's Playground (U.S. Gold) Instructions](https://archive.org/details/Donald_Ducks_Playground_198x_U.S._Gold_1240_Instructions) – C64 manual title page: "Designed by Al Lowe and the Walt Disney Personal Computer Software Staff", (c) Walt Disney Productions, 1984
+[^ref-1]: [Al Lowe's website – game downloads](https://allowe.com/downloads/games.html) – awards, free download
+[^ref-2]: [C64-Wiki – Donald Duck's Playground](https://www.c64-wiki.com/wiki/Donald_Duck%27s_Playground) – freeware story, from duckipedia.de
+[^ref-6]: [FRGCB – Donald Duck's Playground (April 2014)](http://frgcb.blogspot.com/2014/04/donald-ducks-playground-us-goldsierra.html) – comparison of the versions
+[^ref-9]: [Sierra Chest – walkthrough](https://sierrachest.com/index.php?a=games&id=262&title=donald-ducks-playground&fld=walkthrough) – the two playgrounds
+[^ref-13]: [Sierra Chest – making of](https://sierrachest.com/index.php?a=games&id=262&title=donald-ducks-playground&fld=making) – credits
+[^ref-14]: [Lemon64 – Donald Duck's Playground](https://www.lemon64.com/game/donald-ducks-playground) – coder credit
+[^ref-15]: [Data Driven Gamer – Game 382: Donald Duck's Playground (August 2023)](https://datadrivengamer.blogspot.com/2023/08/game-382-donald-ducks-playground.html) – Commodore 64 and AGI versions
+[^ref-25]: [The Rainbow, September 1987, pp. 129–130](https://archive.org/details/rainbowmagazine-1987-09/page/n128/mode/1up) – Color Computer version, Kerry Armstrong
+[^ref-26]: [MobyGames – Donald Duck's Playground](https://www.mobygames.com/game/3491/donald-ducks-playground/) – release dates, credits, critics' average
+[^ref-30]: [ScummVM – AGI detection table](https://raw.githubusercontent.com/scummvm/scummvm/master/engines/agi/detection_tables.h) – versions and file dates
+[^ref-32]: [Compute!'s Gazette, October 1985, p. 73](https://archive.org/details/computes.gazette/Compute_Gazette_Issue_28_1985_Oct) – Commodore 64 version, C. Regena
+[^ref-33]: [Compute!'s Gazette, November 1985, p. 18](https://archive.org/details/computes.gazette/Compute_Gazette_Issue_29_1985_Nov) – price correction
+[^ref-34]: [Family Computing, August 1986, p. 88](https://archive.org/details/FamilyComputingIssue041983Dec/Family_Computing_Issue_36_1986_Aug) – Apple version; PC version planned
+[^ref-35]: [Computer Gaming World no. 28 (May 1986), p. 29](https://archive.org/details/cgw_museum_pdfs/cgw_28) – Commodore 64 version, Roy Wagner
+[^ref-36]: [Page 6 no. 28 (July–August 1987), p. 54](https://archive.org/details/Page630Nov87/Page6/Page6-28-Jul87) – Atari ST version, Les Ellingham
+[^ref-37]: [Commodore 64 manual (U.S. Gold)](https://archive.org/details/Donald_Ducks_Playground_198x_U.S._Gold_1240_Instructions) – design credit
 [^ref-38]: [GOG Dreamlist – Donald Duck's Playground](https://www.gog.com/dreamlist/game/donald-duck-s-playground-1984) – the game's Dreamlist entry
-[^ref-39]: [ScummVM Wiki – Sierra Game Versions (Wayback, May 18, 2024)](http://web.archive.org/web/20240518064410/https://wiki.scummvm.org/index.php/Sierra_Game_Versions) – lists Donald Duck's Playground interpreter 2.001 as 1986-06-08 and the PC release as a booter, version 1.0Q
-[^ref-40]: [Internet Archive – Billboard, December 15, 1984, p. 26](https://archive.org/details/bub_gb_nSQEAAAAMBAJ/page/n25/mode/2up) – Faye Zuckerman, "Walt Disney Productions teams with Sierra On-Line on five programs": Chuck Benton wrote "Donald Duck's Playground"; about $40 for three titles, about 40,000 initial orders; Boehning on the joint design teams
-[^ref-41]: [Antic, August 1986 (Vol. 5, No. 4)](https://archive.org/download/1986-08-anticmagazine/Antic_Vol_5-04_1986-08_Going_Online_djvu.txt) – lists the game as "Sierra's second ST educational game"
+[^ref-40]: [Billboard, December 15, 1984, p. 26](https://archive.org/details/bub_gb_nSQEAAAAMBAJ/page/n25/mode/1up) – Faye Zuckerman on Disney and Sierra
+[^ref-41]: [Antic, August 1986, p. 75](https://archive.org/details/1986-08-anticmagazine/page/n74/mode/1up) – Atari ST version on sale, $24.95
+[^ref-42]: [Computer Entertainer, March 1986, p. 13](https://archive.org/details/computer-entertainer-4-12/page/n12/mode/1up) – Apple II review; versions to come
+[^ref-43]: [Commodore Microcomputers, July–August 1985, pp. 82–83](https://archive.org/details/Commodore_MicroComputer_Issue_36_1985_Jul_Aug/page/n83/mode/1up) – Commodore 64 version, Joyce Worley
+[^ref-44]: [Sierra Newsletter, Spring 1988, p. 2](https://archive.org/details/Sierra_Newsletter_Volume_1_Number_3_Spring_1988/page/n1/mode/1up) – "Sierra's Contract With Disney Expires"
+[^ref-45]: [Color Computer manual (1987)](https://archive.org/details/vgmuseum_sierra_donald-manual) – credits
+[^ref-46]: [Home Computing Weekly, October 1, 1985, p. 8](https://archive.org/details/home-computing-weekly-132/page/n7/mode/1up) – Commodore 64 version, no score
+[^ref-47]: [Your Commodore, December 1985](https://archive.org/details/15-your-commodore-magazine) – Commodore 64 version, four part-scores
+[^ref-48]: [Atari Explorer, November–December 1986, p. 66](https://archive.org/details/Atari_Explorer_Volume_6_Number_3_1986-12_Atari_Explorer_Publications_US/page/n67/mode/1up) – Atari ST version, Betsy Staples
+[^ref-49]: [Your Computer, November 1985, p. 39](https://archive.org/details/your-computer-magazine-1985-11/page/n38/mode/1up) – Commodore 64 version, Lee Paddon
+[^ref-50]: [Commodore User, January 1986, pp. 102–103](https://archive.org/details/Commodore_User_Magazine_Issue_028/page/n101/mode/2up) – Commodore 64 version, Valerie Day
+[^ref-51]: [Zzap!64 no. 8 (December 1985), pp. 61–64](https://archive.org/details/ZZap64Issue0081985Dec/page/n60/mode/1up) – Commodore 64 version; the Kids! label
+[^ref-52]: [Sierra News Magazine, Summer 1990, p. 10](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990/page/n9/mode/1up) – company timeline
+[^ref-53]: [Computer Entertainer, July 1985, p. 14](https://archive.org/details/computer-entertainer-4-4/page/n1/mode/1up) – Apple II version listed as shipped in June
