@@ -137,7 +137,7 @@ MobyGames says the game was almost ready in late 1994, when Sierra called the ca
 
 ### Art and Effects
 
-Art director [[Andy Hoyos]] had to "think in terms of sets instead of pictures".[^ref-59] The game has more than 1,000 3D backgrounds. Kronos, an effects company that had worked on Batman Returns, made the special effects.[^ref-41]
+Art director [[Andy Hoyos]] had to "think in terms of sets instead of pictures".[^ref-59] He designed each room, and artists such as Kim White and Brandee Prugh built it on a computer.[^ref-66] The game has more than 1,000 3D backgrounds. Kronos, an effects company that had worked on Batman Returns, made the special effects.[^ref-41]
 
 ### Budget
 
@@ -314,3 +314,4 @@ A sequel by [[Lorelei Shannon]], [[1996 - Phantasmagoria - A Puzzle of Flesh|A P
 [^ref-63]: [CD-ROM Today (January 1996), p. 34](https://archive.org/details/cd-rom-today-volume-4-number-1-january-1996/page/n35/mode/1up) – PC Data's Top 20
 [^ref-64]: [Sierra Chest – A Puzzle of Flesh](https://www.sierrachest.com/index.php?a=games&id=41&fld=general) – no link to the first story
 [^ref-65]: [IEEE Spectrum – Roberta Williams profile (September 28, 2020)](https://spectrum.ieee.org/meet-roberta-williams-the-queen-of-graphic-adventure-video-games) – Joanna Goodrich; first-weekend sales
+[^ref-66]: [Phantasmagoria: The Official Sierra Insider's Guide, 1995](https://archive.org/details/Phantasmagoria_Insiders_Guide) – "The Look of Horror: An Interview with Andy Hoyos", p. 97, and "The Architecture of Fear", p. 102

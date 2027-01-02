@@ -10,13 +10,13 @@ series: King's Quest
 engine: Adventure Game Studio
 protagonist: Gwydion (Prince Alexander)
 sierra_lineage: Fan Project
-last_updated: '2026-12-21'
+last_updated: '2027-01-02'
 description: 'King''s Quest III: To Heir Is Human is a free 2006 fan remake of Sierra On-Line''s 1986 adventure, rebuilt by Infamous Adventures in Adventure Game Studio with redrawn graphics, a point-and-click interface, new music and a voice pack.'
 tags: [2000s, adventure, king-s-quest, sierra]
 ---
 # King's Quest III: To Heir Is Human (Infamous Adventures Remake)
 
-<small style="color: gray">Last updated: December 21, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -136,7 +136,7 @@ In reply, the Infamous Quests account said that "it IS an older program, so it m
 Problems also surfaced around the 2006 release itself:
 - **Launcher scare (June 2006):** The team's June 18, 2006 release post carried an "Important" notice that there "was a fault in the Launcher which had a potential virus." It said the file had been fixed and scanned repeatedly, that it "isn't a spreadable virus," and that players should still run a virus scan. Players were told to download a new launcher and replace the old one in Program Files\IA\King's Quest III[^ref-3]. Version 2.0 later removed the launcher altogether, so the game could be installed anywhere rather than only in Program Files[^ref-18].
 - **Old saves:** A July 1, 2006 update on the planned patch warned that "due to this patch you can't restore old games so it'd be a fresh new start"[^ref-3].
-- **Lost voice files:** While assembling the voice pack, the team found it had "lost some of the voice files, in particular Andy Hoyos' performance of about half of the Manannan files," which everyone had assumed were still on the forums "which had been hacked a few months ago." Those lines were re-recorded[^ref-18].
+- **Lost voice files:** While assembling the voice pack, the team found it had "lost some of the voice files, in particular Andy Hoyos' performance of about half of the Manannan files," which everyone had assumed were still on the forums "which had been hacked a few months ago." Those lines were re-recorded[^ref-18]. The manual credits Hoyos with the voices of both Manannan and Mordack[^ref-26].
 - **Rebuild instead of a patch:** Klytos wrote that "the patch isn't really a patch," because the patch "was going to be nearly the same size as the entire build"[^ref-18].
 
 ### Version History
@@ -209,3 +209,4 @@ This fan remake reimagines Sierra's original [[1986 - King's Quest III - To Heir
 [^ref-23]: [Wayback Machine – Adventure Gamers, "Infamous classic starts an old Quest anew" (June 19, 2006)](https://web.archive.org/web/20120320053935/http://www.adventuregamers.com/newsitem.php?id=1229) – Gunnar Harboe; "Unlike the VGA remakes of the first two games, which were made by Tierra/AGDInteractive, King's Quest III VGA is produced by a team calling themselves Infamous Adventures"; game listing dated June 19, 2006
 [^ref-24]: [Wayback Machine – Adventure Gamers, "King's Quest III VGA updated" (September 6, 2006)](https://web.archive.org/web/20120320053923/http://www.adventuregamers.com/newsitem.php?id=1271) – Luke Jensen; version 2.0 and voice pack; "Chris Skelton providing the voice of Gwydion and Josh Mandel of Sierra fame once again voicing King Graham"
 [^ref-25]: [MobyGames – King's Quest III: To Heir Is Human](https://www.mobygames.com/game/23393/kings-quest-iii-to-heir-is-human/) – Windows, June 19, 2006; "a complete voice pack using a mix of fans and professional actors"; Josh Mandel reprises King Graham; Andy Hoyos voices Manannan
+[^ref-26]: [King's Quest III VGA manual](https://archive.org/details/Kings_Quest_3_VGA_-_Manual) – cast list

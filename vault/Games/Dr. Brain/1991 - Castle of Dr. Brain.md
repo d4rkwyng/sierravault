@@ -126,7 +126,7 @@ Development proved remarkably smooth by Sierra standards. Cole later reflected t
 
 Research for the puzzle design proved challenging. Cole discovered that "The puzzle books were useless. A book advertising 'over 60 puzzles and brainteasers' typically had four formats, and 15 puzzles in each format."[^ref-4] Cole instead came up with original ideas and "brainstormed a few more with Lori" ([[Lori Ann Cole]], credited with Additional Material).[^ref-2][^ref-34]
 
-Cole recalls that Ken Williams first assigned artist Jon Bock to build the prototype, then "a different lead artist ([[Andy Hoyos]])" for production.[^ref-2] In the credits, Hoyos is listed for Art Design and [[Douglas Herring]] as Lead Artist.[^ref-34] Cole also recalls that "Sierra took the sequel away from me and assigned it to a junior member of the writing staff."[^ref-2]
+Cole recalls that Ken Williams first assigned artist Jon Bock to build the prototype, then "a different lead artist ([[Andy Hoyos]])" for production.[^ref-2] MobyGames lists Hoyos for Art Design and [[Douglas Herring]] as Lead Artist.[^ref-34] The manual credits Hoyos as production designer and Herring as art designer.[^ref-52] Cole also recalls that "Sierra took the sequel away from me and assigned it to a junior member of the writing staff."[^ref-2]
 
 **Development Credits** (DOS release):[^ref-34]
 - **Executive Producer:** [[Ken Williams]]
@@ -333,3 +333,4 @@ Cole has said that Dr. Cranium, the mad scientist of Quest for Glory IV: Shadows
 [^ref-49]: [Computer Gaming World Issue 88 (November 1991)](https://archive.org/details/Computer_Gaming_World_Issue_88) – release chart lists "Castle of Dr. Brain" (IBM, $34) under PAST
 [^ref-50]: [InterAction Magazine, Fall 1991](https://archive.org/details/InterAction_Magazine_Vol._IV_Number_3_Fall_1991_1991_Sierra_On-Line_US) – "now available for MS/DOS personal computers, coming soon on the Macintosh and Amiga"
 [^ref-51]: [InterAction Magazine, Summer 1992](https://archive.org/details/InterAction_Magazine_Vol._V_Number_2_Summer_1992_1992_Sierra_On-Line_US) – reprint of Cynthia E. Field's PC Games review; Software Publishers Association nominations
+[^ref-52]: [Castle of Dr. Brain manual](https://archive.org/details/castle-of-dr-brain_199105) – credits

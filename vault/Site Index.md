@@ -339,7 +339,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **2001** — [[2001 - Space Quest - The Lost Chapter|Space Quest: The Lost Chapter]] — Last Updated: 2027-01-02
 - **2002** — [[2002 - King's Quest II+ - Romancing the Stones|King's Quest II: Romancing the Stones]] — Last Updated: 2026-12-31
 - **2003** — [[2003 - Space Quest 0 - Replicated|Space Quest 0: Replicated]] — Last Updated: 2026-12-30
-- **2006** — [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III: To Heir Is Human (Infamous Adventures Remake)]] — Last Updated: 2026-12-21
+- **2006** — [[2006 - King's Quest III Remake (Infamous Adventures)|King's Quest III: To Heir Is Human (Infamous Adventures Remake)]] — Last Updated: 2027-01-02
 - **2008** — [[2008 - Quest for Glory II VGA Remake|Quest for Glory II VGA Remake]] — Last Updated: 2026-12-31
 - **2010** — [[2010 - The Silver Lining|The Silver Lining]] — Last Updated: 2026-12-28
 - **2011** — [[2011 - King's Quest III Redux - To Heir is Human|King's Quest III Redux: To Heir is Human]] — Last Updated: 2026-12-08
@@ -764,7 +764,7 @@ This archive contains **486 game pages** in 75 folders, listed below in 76 secti
 - **1987** — [[1987 - 3-D Helicopter Simulator|3-D Helicopter Simulator]] — Last Updated: 2026-12-27
 - **1988** — [[1988 - Silpheed|Silpheed]] — Last Updated: 2026-12-11
 - **1990** — [[1990 - Codename - Iceman|Codename: ICEMAN]] — Last Updated: 2027-01-01
-- **1990** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] — Last Updated: 2026-12-22
+- **1990** — [[1990 - Jones in the Fast Lane|Jones in the Fast Lane]] — Last Updated: 2027-01-02
 - **1990** — [[1990 - Zeliard|Zeliard]] — Last Updated: 2026-12-11
 - **1993** — [[1993 - Freddy Pharkas - Frontier Pharmacist|Freddy Pharkas: Frontier Pharmacist]] — Last Updated: 2026-12-11
 - **1993** — [[1993 - Pepper's Adventures in Time|Pepper's Adventures in Time]] — Last Updated: 2026-12-07

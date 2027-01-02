@@ -10,7 +10,7 @@ series: Standalone
 engine: SCI1
 protagonist: Player-created character
 sierra_lineage: Core Sierra
-last_updated: '2026-12-22'
+last_updated: '2027-01-02'
 composer: [Ken Allen]
 description: Jones in the Fast Lane is a computerized board game and life simulation
   published by Sierra On-Line in 1990, based on an outside design by the Whaley family and Kelly Walker.
@@ -18,7 +18,7 @@ tags: [1990s, sci, sierra, simulation, standalone]
 ---
 # Jones in the Fast Lane
 
-<small style="color: gray">Last updated: December 22, 2026</small>
+<small style="color: gray">Last updated: January 2, 2027</small>
 
 ## Overview
 
@@ -104,7 +104,7 @@ Schwader, the lead programmer[^ref-8], recalled that "Jones had a four-person de
 - **Creative Director:** Bill Davis
 - **Producer:** [[Guruka Singh Khalsa]]
 - **Lead Programmer:** Warren Schwader
-- **Artists:** Jim Larsen and Andy Hoyos
+- **Artists:** Jim Larsen and [[Andy Hoyos]]
 - **Composer and sound effects:** Ken Allen
 - **Dialogue:** Josh Mandel, Sol Ackerman and Warren Schwader
 
