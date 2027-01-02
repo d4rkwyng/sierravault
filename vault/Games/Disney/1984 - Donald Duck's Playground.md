@@ -105,6 +105,8 @@ Billboard reported the partnership in December 1984. Sierra would sell the games
 
 Disney's Richard Boehning said the two teams kept "revising, updating and changing" the games. "It was like writing a book. We sent work back and forth through the mail."[^ref-40]
 
+Programmer [[Chuck Benton]] remembered it in 2025 as the last game they did for Sierra. Seven child psychologists from Disney advised on how it should work, and Disney mailed drawings on paper with more detail than the screen could show. Benton had about 15 people to manage, and spent as much time on that as on programming.[^ref-54]
+
 ### Who Wrote It?
 
 Sources disagree about who programmed the Commodore 64 original.
@@ -112,7 +114,8 @@ Sources disagree about who programmed the Commodore 64 original.
 | Source | What it says |
 |---|---|
 | Commodore 64 manual | "Designed by Al Lowe and the Walt Disney Personal Computer Software Staff"; no programmer named[^ref-37] |
-| Billboard, December 1984 | [[Chuck Benton]] "wrote" it[^ref-40] |
+| Billboard, December 1984 | Chuck Benton "wrote" it[^ref-40] |
+| Chuck Benton, 2025 | Says they made it, but thinks it was for Atari and Apple computers, and isn't sure[^ref-54] |
 | MobyGames | Program by Chuck Benton, music by Al Lowe[^ref-26] |
 | Lemon64 | Coded by Al Lowe[^ref-14] |
 | FRGCB | Written by Al Lowe[^ref-6] |
@@ -228,3 +231,4 @@ Al Lowe offers the game as a free download. He writes that, as far as he knows, 
 [^ref-51]: [Zzap!64 no. 8 (December 1985), pp. 61–64](https://archive.org/details/ZZap64Issue0081985Dec/page/n60/mode/1up) – Commodore 64 version; the Kids! label
 [^ref-52]: [Sierra News Magazine, Summer 1990, p. 10](https://archive.org/details/Sierra_News_Magazine_Volume_3_Number_2_Summer_1990/page/n9/mode/1up) – company timeline
 [^ref-53]: [Computer Entertainer, July 1985, p. 14](https://archive.org/details/computer-entertainer-4-4/page/n1/mode/1up) – Apple II version listed as shipped in June
+[^ref-54]: [Spillhistorie – Chuck Benton and Softporn Adventure (December 5, 2025)](https://spillhistorie.no/2025/12/05/chuck-benton-and-softporn-adventure/) – interview
